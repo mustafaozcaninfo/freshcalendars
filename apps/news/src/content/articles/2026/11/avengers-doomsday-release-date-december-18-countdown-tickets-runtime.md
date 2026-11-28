@@ -3,7 +3,7 @@ title: "Avengers: Doomsday Release Date: Dec. 18, Runtime and Countdown"
 description: "Avengers: Doomsday opens in theaters Friday, Dec. 18, 2026, says Disney. The reported runtime is 2 hours and 45 minutes. Free printable countdown."
 type: explainer
 publishedAt: "2026-11-01T04:55:00-05:00"
-updatedAt: "2026-11-28T09:35:00-05:00"
+updatedAt: "2026-11-28T15:45:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["avengers doomsday release date", "avengers doomsday tickets", "avengers doomsday runtime", "how many days until avengers doomsday"]
@@ -20,7 +20,7 @@ assets:
     layout: list
     rows:
       - ["Mon., July 20", "Infinity Vision tickets reported on sale (MPA, citing The Hollywood Reporter)"]
-      - ["Fri., Sept. 25", "Avengers Endgame: Encore, with a sneak peek (Disney)"]
+      - ["Fri., Sept. 25", "Avengers Endgame: Encore, with a sneak peek, played (Disney)"]
       - ["Wed., Nov. 4", "Dunkin' lineup started (Dunkin')"]
       - ["Mon., Nov. 9", "Fandango premiere trip sweepstakes ended (Fandango)"]
       - ["Wed., Dec. 16", "Avengers: Doomsday opens in UK cinemas (Disney UK)"]
@@ -63,7 +63,7 @@ faq:
   - q: "How long is Avengers: Doomsday?"
     a: "The Motion Picture Association blog, citing The Hollywood Reporter, reported two hours and 45 minutes in July 2026 and said it could change before the final cut."
   - q: "Are Avengers: Doomsday tickets on sale?"
-    a: "Premium-format Infinity Vision tickets were reported on sale from July 20, 2026. Fandango shows a notify-me message for some locations, and a general on-sale date is not announced."
+    a: "Premium-format Infinity Vision tickets were reported on sale from July 20, 2026. Fandango, checked Nov. 28, still shows no ticket on-sale and a notify-me message for some locations, and a general on-sale date is not announced."
   - q: "Is Avengers: Doomsday in IMAX?"
     a: "Disney said Endgame Encore in IMAX and Infinity Vision-certified theaters would carry a sneak peek. IMAX showings of Doomsday itself are not announced."
   - q: "What is the UK release date?"
@@ -84,7 +84,7 @@ sources:
   - title: "Avengers: Doomsday (2026) movie overview"
     url: "https://www.fandango.com/avengers-doomsday-2026-237176/movie-overview"
     publisher: "Fandango"
-    date: "2026-11-14"
+    date: "2026-11-28"
   - title: "Avengers: Doomsday"
     url: "https://www.cinemark.com/movies/avengers-doomsday"
     publisher: "Cinemark"
@@ -106,7 +106,7 @@ draft: false
 
 ## When is the Avengers: Doomsday release date?
 
-Disney's "Disney Movies Coming to Theaters Fall 2026" says "Marvel Studios' Avengers: Doomsday, arriving in theaters December 18." Dunkin' repeats it in its Oct. 6, 2026 release ("releases in theaters December 18, 2026"), and the Fandango movie page lists "Friday, Dec 18, 2026."
+Disney's "Disney Movies Coming to Theaters Fall 2026" says "Marvel Studios' Avengers: Doomsday, arriving in theaters December 18." Disney also states: "'Avengers: Doomsday' releases exclusively in theaters December 18, 2026." Dunkin' repeats it in its Oct. 6, 2026 release ("releases in theaters December 18, 2026"), and the Fandango movie page lists "Friday, Dec 18, 2026."
 
 In the UK, the Disney UK page says "Only in cinemas 16 December 2026" and lists "Release Date: 16 December 2026." That is a Wednesday, two days before the U.S. opening.
 
@@ -133,7 +133,7 @@ The MPA blog post of July 14, 2026, citing The Hollywood Reporter, gives a runti
 
 Partly. The MPA blog, citing The Hollywood Reporter, says premium-format tickets became available July 20, 2026, "five months ahead of the release date." The format is Infinity Vision, which the post describes as "the new large-format designation that Disney announced would be available for select Doomsday theater screens." The Cinemark page for the film says "See it in Infinity Vision."
 
-For other showings, the Fandango page says "We'll notify you when tickets go on sale in your area" for some locations. A general on-sale date for standard showings is not announced on the pages we checked.
+For other showings, the Fandango page, checked Nov. 28, shows no ticket on-sale and says "We'll notify you when tickets go on sale in your area" for some locations. A general on-sale date for standard showings is not announced on the pages we checked.
 
 ## What is the road to Avengers: Doomsday?
 

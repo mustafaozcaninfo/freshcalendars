@@ -1,9 +1,9 @@
 ---
 title: "Christmas Parades 2026: Chicago Nov. 21, Hollywood Nov. 29"
-description: "Christmas parades 2026 start with Chicago on Nov. 21 at 5:30 p.m. Central Time. One table lists five cities' dates, start times and how to watch."
+description: "Christmas parades 2026 began with Chicago on Nov. 21 at 5:30 p.m. Central Time. One table lists five cities' dates, start times and how to watch."
 type: explainer
 publishedAt: "2026-11-04T18:35:00-05:00"
-updatedAt: "2026-11-21T15:46:00-05:00"
+updatedAt: "2026-11-28T15:45:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["christmas parade 2026", "christmas parade near me", "holiday parade 2026", "parade of lights 2026", "hollywood christmas parade 2026"]
@@ -20,19 +20,19 @@ hero:
     author: "Mjrmtg"
     authorUrl: "https://commons.wikimedia.org/wiki/User:Mjrmtg"
 summary:
-  - "Chicago's Magnificent Mile Lights Festival parade is today, Saturday, Nov. 21, 2026, and steps off at 5:30 p.m. Central Time (CT) on Michigan Avenue, according to the organizer."
-  - "The Hollywood Christmas Parade is Sunday, Nov. 29; its start time and TV plans are not announced, but the parade's road-closure page lists closing times."
+  - "Chicago's Magnificent Mile Lights Festival parade was Saturday, Nov. 21, 2026, and stepped off at 5:30 p.m. Central Time (CT) on Michigan Avenue, according to the organizer."
+  - "The Hollywood Christmas Parade is tomorrow, Sunday, Nov. 29; its start time and TV plans are not announced, but the parade's road-closure page lists closing times."
   - "Denver's 9NEWS Parade of Lights and the Dallas Holiday Parade are both Saturday, Dec. 5, and the Fort Lauderdale boat parade is Saturday, Dec. 12."
   - "Each organizer's page lists what is still missing, such as Denver's step-off time and Dallas's route; a printable below keeps all five parades on one sheet."
 faq:
   - q: "When is the Christmas parade in Chicago in 2026?"
-    a: "The Wintrust Magnificent Mile Lights Festival parade is on Saturday, Nov. 21, 2026. The organizer says it steps off at 5:30 p.m. CT at Oak Street and Michigan Avenue and runs south along the Magnificent Mile."
+    a: "The Wintrust Magnificent Mile Lights Festival parade was on Saturday, Nov. 21, 2026. The organizer said it stepped off at 5:30 p.m. CT at Oak Street and Michigan Avenue and ran south along the Magnificent Mile."
   - q: "What time does the Hollywood Christmas Parade start in 2026?"
-    a: "The organizer lists Sunday, Nov. 29, 2026, and has not posted a start time. Its road-closure page says Sunday street closures start between 1:00 p.m. and 4:00 p.m., and some Hollywood Freeway (U.S. 101) ramps close at 3:00 p.m. and reopen at 10:00 p.m."
+    a: "The organizer lists tomorrow, Sunday, Nov. 29, 2026, and has not posted a start time. Its road-closure page says Sunday street closures start between 1:00 p.m. and 4:00 p.m., and some Hollywood Freeway (U.S. 101) ramps close at 3:00 p.m. and reopen at 10:00 p.m."
   - q: "Is there a Parade of Lights in Denver in 2026?"
     a: "Yes. The Downtown Denver Partnership lists the 9NEWS Parade of Lights for Saturday, Dec. 5, 2026, live on 9NEWS from 6:00 p.m. to 7:00 p.m. Mountain Time (MT). The step-off time is not posted."
   - q: "Can you buy seats for the Dallas Holiday Parade?"
-    a: "The organizer says bleacher and grandstand seats are for sale and tickets are on sale. Prices are not stated on the page we read. The parade is Saturday, Dec. 5, 2026, with a step-off at 8:30 a.m. CT."
+    a: "The organizer says bleacher and grandstand seats are for sale and tickets are on sale. The page we read gives no prices. The parade is Saturday, Dec. 5, 2026, with a step-off at 8:30 a.m. CT."
 sources:
   - title: "Wintrust Magnificent Mile Lights Festival"
     url: "https://www.themagnificentmile.com/Lights-Festival"
@@ -115,7 +115,7 @@ assets:
     note: "Source: The Magnificent Mile, Hollywood Christmas Parade, Downtown Denver Partnership, Dallas Holiday Parade, Winterfest Boat Parade, read Nov. 14, 2026. Times are local; the sheet converts them to Eastern Time."
 ---
 
-**Chicago's Christmas parade steps off today, Saturday, Nov. 21, 2026, at 5:30 p.m. Central Time (CT)**, according to the Magnificent Mile Lights Festival organizer, and four more big-city parades follow: Hollywood on Sunday, Nov. 29, Denver and Dallas on Saturday, Dec. 5, and Fort Lauderdale's boat parade on Saturday, Dec. 12.
+**Chicago's Christmas parade stepped off on Saturday, Nov. 21, 2026, at 5:30 p.m. Central Time (CT)**, according to the Magnificent Mile Lights Festival organizer, and four more big-city parades follow: Hollywood tomorrow, Sunday, Nov. 29, Denver and Dallas on Saturday, Dec. 5, and Fort Lauderdale's boat parade on Saturday, Dec. 12.
 
 The table below puts the five in date order with each local start time, our Eastern Time (ET) conversion, where the route starts and how to watch. Where an organizer has not posted a detail, the table says so instead of guessing. A one-page [printable schedule](#printable) is at the end. Thanksgiving week has its own list in our [Thanksgiving parades 2026 story](/news/thanksgiving-parades-2026-detroit-houston-philadelphia-chicago-start-times-tv/).
 
@@ -123,8 +123,8 @@ The table below puts the five in date order with each local start time, our East
 
 | Date | City and parade | Local start | Eastern Time (ET) | Route start | How to watch |
 |---|---|---|---|---|---|
-| Sat., Nov. 21 (today) | Chicago, Wintrust Magnificent Mile Lights Festival | 5:30 p.m. CT | 6:30 p.m. ET | Oak Street and Michigan Avenue | Stream on abc7chicago.com; rebroadcast Sun., Nov. 22, 6 p.m. to 7 p.m. on ABC7 |
-| Sun., Nov. 29 | Hollywood Christmas Parade | Not announced | Not announced | Not posted as text; the organizer shows a map image | TV for 2026 not announced |
+| Sat., Nov. 21 (past) | Chicago, Wintrust Magnificent Mile Lights Festival | 5:30 p.m. CT | 6:30 p.m. ET | Oak Street and Michigan Avenue | Streamed on abc7chicago.com; rebroadcast Sun., Nov. 22, 6 p.m. to 7 p.m. on ABC7 |
+| Sun., Nov. 29 (tomorrow) | Hollywood Christmas Parade | Not announced | Not announced | Not posted as text; the organizer shows a map image | TV for 2026 not announced |
 | Sat., Dec. 5 | Denver, 9NEWS Parade of Lights | Step-off not posted; telecast 6 p.m. to 7 p.m. Mountain Time (MT) | Telecast 8 p.m. to 9 p.m. ET | Not labeled on the 2026 map | Live on 9NEWS |
 | Sat., Dec. 5 | Dallas Holiday Parade | 8:30 a.m. CT | 9:30 a.m. ET | Downtown Dallas; route not posted | No 2026 channel or air time named |
 | Sat., Dec. 12 | Fort Lauderdale, Seminole Hard Rock Winterfest Boat Parade | 6 p.m. to 8:30 p.m. ET | 6 p.m. to 8:30 p.m. ET | Stranahan House | Viewing areas by ticket; livestream on YouTube and Facebook; TV special on Channel 7 in South Florida Fri., Dec. 18, 7 p.m. to 8 p.m. |
@@ -133,13 +133,13 @@ The Eastern Time column is our conversion from the organizers' local times: Chic
 
 ## Chicago: Magnificent Mile Lights Festival parade
 
-The organizer says the 35th Annual Wintrust Magnificent Mile Lights Festival is Saturday, Nov. 21, and lists the parade at 5:30 p.m. It starts at Oak Street and Michigan Avenue and runs south along the Magnificent Mile; the page does not state an end point. The Wintrust Fireworks Spectacular follows at 7:30 p.m. over the Chicago River at Michigan Avenue.
+The organizer said the 35th Annual Wintrust Magnificent Mile Lights Festival was Saturday, Nov. 21, and listed the parade at 5:30 p.m. It started at Oak Street and Michigan Avenue and ran south along the Magnificent Mile; the page does not state an end point. The Wintrust Fireworks Spectacular followed at 7:30 p.m. over the Chicago River at Michigan Avenue.
 
-The organizer says you can watch the parade stream live on abc7chicago.com or Disney+ (under the Live tab), with a rebroadcast on Sunday, Nov. 22, from 6 p.m. to 7 p.m. on ABC7. One sweepstakes line on the page gives Saturday, Nov. 22; every other line on it says Nov. 21, so we use Nov. 21.
+The organizer said the parade streamed live on abc7chicago.com or Disney+ (under the Live tab), with a rebroadcast on Sunday, Nov. 22, from 6 p.m. to 7 p.m. on ABC7. One sweepstakes line on the page gives Saturday, Nov. 22; every other line on it says Nov. 21, so we use Nov. 21.
 
 ## Hollywood Christmas Parade road closures on Nov. 27, 28 and 29
 
-The Hollywood Christmas Parade's home page lists Sunday, Nov. 29, 2026. It has not posted a start time or a written route; the route appears only as a map image, and the 2026 TV page was not available. Its "Road Closures 2026" page does give closing times:
+The Hollywood Christmas Parade's home page lists tomorrow, Sunday, Nov. 29, 2026. It has not posted a start time or a written route; the route appears only as a map image, and the 2026 TV page was not available. Its "Road Closures 2026" page does give closing times:
 
 | Closure | When |
 |---|---|
@@ -149,7 +149,7 @@ The Hollywood Christmas Parade's home page lists Sunday, Nov. 29, 2026. It has n
 | Other Sunday street closures | Start between 1:00 p.m. and 4:00 p.m. |
 | Hollywood Freeway (U.S. 101) ramps: Cahuenga Boulevard off-ramps and the southbound Vine Street off-ramp | Close 3:00 p.m.; reopen 10:00 p.m. |
 
-The closure page also carries a reopening line with a Dec. 1 date that does not match the calendar (Dec. 1, 2026 is a Tuesday), so we do not repeat it. "No Parking" signs go up along the routes from Thursday, Nov. 26, and enforcement runs from Saturday, Nov. 28 to Monday morning, Nov. 30. Check the organizer's page before you drive in. The full closure table, route and TV dates are in our [Hollywood Christmas Parade 2026 guide](/news/hollywood-christmas-parade-2026-date-route-tv/).
+The closure page also carries a reopening line with a Dec. 1 date that does not match the calendar (Dec. 1, 2026 is a Tuesday), so we do not repeat it. "No Parking" signs went up along the routes from Thursday, Nov. 26, and enforcement runs from Saturday, Nov. 28 to Monday morning, Nov. 30. Check the organizer's page before you drive in. The full closure table, route and TV dates are in our [Hollywood Christmas Parade 2026 guide](/news/hollywood-christmas-parade-2026-date-route-tv/).
 
 ## Denver Parade of Lights: route and TV
 
@@ -159,7 +159,7 @@ The page says the parade "now turns left from 17th street to Curtis Street rathe
 
 ## Dallas Holiday Parade: start time and seats
 
-The organizer lists Saturday, Dec. 5, 2026, with a step-off at 8:30 a.m. CT in downtown Dallas. It says bleacher and grandstand seats are for sale and tickets are on sale; the page we read gives no prices. It says more than 350 television stations in 159 markets have syndicated the parade, but it names no 2026 channel or air time, and the route is not stated in the text.
+The organizer lists Saturday, Dec. 5, 2026, with a step-off at 8:30 a.m. CT in downtown Dallas. It says bleacher and grandstand seats are for sale and tickets are on sale; the page we read gives no prices. It says more than 350 television stations in 159 markets have syndicated the parade, but it names no 2026 channel or air time, and the route is not given in the text.
 
 ## Fort Lauderdale Winterfest Boat Parade: viewing and route
 
