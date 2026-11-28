@@ -5,7 +5,8 @@
 
 How it decides. Every enabled product's ASIN is looked up with the Creators API (10 a call, about
 12 minutes for 6,000 products). A product is "dead today" when Amazon returns no item, no featured
-offer, no price or OUT_OF_STOCK (LEADTIME, a later ship date, counts as sold). One bad day can be a seller between shipments, so a product is hidden
+offer, no price or OUT_OF_STOCK (LEADTIME, a later ship date, counts as sold), or when the shop holds no
+offer for it at all (such a page shows a placeholder image). A product sold only by another retailer is skipped. One bad day can be a seller between shipments, so a product is hidden
 only on its second dead day in a row (strikes are kept in .cache/shop/audit/stock-strikes.json).
 
 What it never does. A product that a live article shows with a [product id="N"] shortcode is not
@@ -42,14 +43,20 @@ def write(method, path, body):
     return s, r
 
 
+def entry(p):
+    """The Amazon offer when there is one; asin None means the product has no offer at all (its page shows a
+    placeholder image); 'other' marks a product sold only by another retailer, which this pass leaves alone."""
+    offs = p.get('offers') or []
+    am = next((o for o in offs if o.get('merchant') == 'amazon' and o.get('merchant_product_id')), None)
+    return {'asin': am['merchant_product_id'] if am else None, 'other': bool(offs) and not am, 'slug': p['slug'], 'cat': p['categories'][0]['slug']}
+
+
 def asin_map():
     """Enabled products with their ASIN. Seeds from products-now.json, reads only new ids from the API."""
     m = load(MAP, {})
     if not m and (A / 'products-now.json').exists():
         for p in json.load(open(A / 'products-now.json')):
-            o = (p.get('offers') or [{}])[0]
-            if o.get('merchant_product_id') and p.get('categories'):
-                m[str(p['id'])] = {'asin': o['merchant_product_id'], 'slug': p['slug'], 'cat': p['categories'][0]['slug']}
+            if p.get('categories'): m[str(p['id'])] = entry(p)
     live, page = {}, 1
     while True:
         s, r = get(f'products?per_page=100&page={page}&enabled=true')
@@ -58,9 +65,8 @@ def asin_map():
         page += 1
     for i in [i for i in live if i not in m]:
         s, r = get(f'products/{i}?include=offers,categories')
-        d = r.get('data') or {}; o = (d.get('offers') or [{}])[0]
-        if s == 200 and o.get('merchant_product_id') and d.get('categories'):
-            m[i] = {'asin': o['merchant_product_id'], 'slug': d['slug'], 'cat': d['categories'][0]['slug']}
+        d = r.get('data') or {}
+        if s == 200 and d.get('categories'): m[i] = entry(d)
     for i in live:
         if i in m: m[i]['slug'] = live[i]
     json.dump(m, open(MAP, 'w'))
@@ -82,8 +88,9 @@ def in_articles():
 def main(apply):
     today = dt.date.today().isoformat()
     m, live = asin_map()
-    ids = sorted(live & set(m), key=int)
-    dead, checked = {}, 0
+    known = live & set(m)
+    dead = {i: 'no offer in the shop' for i in known if not m[i]['asin'] and not m[i].get('other')}
+    ids = sorted((i for i in known if m[i]['asin']), key=int); checked = 0
     for k in range(0, len(ids), 10):
         chunk = ids[k:k + 10]
         got, err = ac.items([m[i]['asin'] for i in chunk])
@@ -115,7 +122,7 @@ def main(apply):
         if done: call('POST', 'store/clear-cache')
         json.dump(hidden, open(HIDDEN, 'w'))
     back = []
-    old = [i for i in hidden if i not in done]
+    old = [i for i in hidden if i not in done and hidden[i].get('asin')]
     for k in range(0, len(old), 10):
         got, err = ac.items([hidden[i]['asin'] for i in old[k:k + 10]])
         back += [i for i in old[k:k + 10] if (got or {}).get(hidden[i]['asin'], {}).get('stock') in ('IN_STOCK', 'IN_STOCK_SCARCE') and (got or {})[hidden[i]['asin']].get('price')]

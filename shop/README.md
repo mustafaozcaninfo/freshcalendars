@@ -597,6 +597,12 @@ Checked live (robots, sitemap, nine page types, structured data), the settings e
 - Not changed: `product_listing_per_page` (a category page is already about 1 MB at 60 products; the fix for page two is the platform's canonical, not a longer page).
 - Found while doing this: spec page `/2027-appointment-books-15-minute` (18 books, Nov. 13) and the new guide `/articles/appointment-books-15-minute-slots` answer the same query. Check spec pages (`GET pages`) as well as the registry before a new guide; link the two and decide which one keeps the query at the Dec. 5 read.
 
+**Guides repaired and blank pages hidden (Nov. 28, 2026, night).**
+- 25 guides showed a product Amazon no longer sells (25 products, re-confirmed dead before the work). Five Sonnet writers repaired them from `.cache/shop/prune/art3/` (same brief and checker as the morning rounds; candidates were checked in stock through the Creators API when the files were built and again before publishing): 20 replacements, 8 removals where no in-stock product of the right kind existed. Counts and titles changed on seven: toddlers 7, LEGO "1 Set and 7 Block Alternatives", Disney 11, Funko Pop 8, diamond painting 8, cat 4, tool 6.
+- **Blank-image pages.** A product whose offer the platform has dropped stays enabled: its page shows a placeholder image and it leaves the category listings and the product list of the API carries no sign of it. 11 such pages were live. Found by comparing enabled products with their offers (`.cache/shop/audit/unlisted.py`); a crawl of the listings does not show them, because the platform already leaves them out there.
+- Hidden with a 301 to the category: the 25 repaired-out products, the 11 with no offer, and 23 that were sold out on Amazon and had an unusable offer in the shop; none was shown in a live guide. Recorded in `.cache/shop/audit/stock-hidden.json`.
+- `stock_pass.py` now counts "no offer in the shop" as dead (so tomorrow's blank pages are caught by the daily run) and skips the 15 products sold only by another retailer (Walmart, AliExpress, Etsy, eBay offers from the launch week; they still show an image and a price and are the owner's call).
+
 ### Prompt panel in ChatGPT itself (Nov. 26, 2026)
 
 Six buying questions asked by hand in ChatGPT (five in temporary chat, US stated, "search the web and include links"), then the linked hosts counted. One answer per question, so this is a first read, not a rate.
