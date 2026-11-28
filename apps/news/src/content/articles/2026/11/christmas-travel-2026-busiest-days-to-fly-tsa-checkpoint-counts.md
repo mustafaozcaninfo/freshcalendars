@@ -3,7 +3,7 @@ title: "Busiest Christmas Travel Days 2026: Last Year's Peak Maps to Dec. 27"
 description: "Last year's busiest airport day after Christmas was Sunday, Dec. 28. Daily screening counts matched to Dec. 18-30, 2026, plus a day-by-day printable."
 type: explainer
 publishedAt: "2026-11-10T05:17:00-05:00"
-updatedAt: "2026-11-10T05:17:00-05:00"
+updatedAt: "2026-11-28T15:19:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["busiest travel days Christmas 2026", "best day to fly for Christmas 2026", "Christmas travel 2026", "busiest day to fly Christmas", "TSA checkpoint numbers Christmas"]
@@ -34,7 +34,7 @@ assets:
       - ["Mon., Dec. 28", "2025 match, Dec. 29: 2,811,757 screened. INRIX 2025: worst 12 to 8 p.m."]
       - ["Tue., Dec. 29", "2025 match, Dec. 30: 2,827,572 screened. INRIX 2025: worst 12 to 7 p.m."]
       - ["Wed., Dec. 30", "2025 match, Dec. 31: 2,291,360 screened. INRIX 2025: minimal impact"]
-    note: "Source: Transportation Security Administration, 2025 checkpoint travel numbers; American Automobile Association (AAA) with INRIX, Dec. 10, 2025; U.S. Office of Personnel Management. 2025 data; 2026 forecasts not yet released as of Nov. 10, 2026."
+    note: "Source: Transportation Security Administration, 2025 checkpoint travel numbers; American Automobile Association (AAA) with INRIX, Dec. 10, 2025; U.S. Office of Personnel Management. 2025 data; TSA had posted no Christmas 2026 forecast as of Nov. 28, 2026."
     noKit: "Day-by-day sheet that matches last year's counts to 2026 weekdays; the source quotes carry 2025 dates, so no dated kit can hold them."
     description: "A Christmas 2026 travel calendar for Dec. 18-30 with last year's airport screening count and drive-time window beside each matching weekday."
     alt: "Christmas 2026 travel calendar printable for Dec. 18-30 with 2025 screening counts by day"
@@ -53,17 +53,21 @@ summary:
   - "Christmas Day 2026 is Friday, Dec. 25, and New Year's Day 2027 is Friday, Jan. 1, both federal holidays."
   - "The Transportation Security Administration (TSA) screened 2,924,593 people on Sunday, Dec. 28, 2025, its highest count of Dec. 18-31 that year; the same weekday in 2026 is Sunday, Dec. 27."
   - "Christmas Day was the lowest of those days in 2025 (2,066,118) and in 2024 (2,039,342)."
-  - "No 2026 TSA or American Automobile Association (AAA) year-end forecast was out as of Nov. 10; last year's AAA forecast came out Dec. 10, 2025."
+  - "TSA's page lists 2026 daily counts through Nov. 27 (2,818,714 on Nov. 25, 1,394,436 on Nov. 26, 2,370,651 on Nov. 27) and no Christmas 2026 forecast as of Nov. 28; last year's American Automobile Association (AAA) forecast came out Dec. 10, 2025."
 faq:
   - q: "Which day should I fly to avoid crowds at Christmas 2026?"
     a: "The 2025 counts show Christmas Eve and Christmas Day with the fewest screenings, 2,236,205 and 2,066,118. In 2026 those weekdays are Thursday, Dec. 24 and Friday, Dec. 25. The count on Dec. 26, 2025 was already 2,716,278, so the dip lasted two days."
   - q: "Is Christmas travel 2026 forecast to be a record?"
-    a: "No forecast exists yet. For comparison, in its Dec. 10, 2025 forecast AAA projected 122.4 million Americans would travel at least 50 miles from home and a record 8.03 million would take domestic flights over a thirteen-day period."
+    a: "TSA's page has posted no Christmas 2026 forecast as of Nov. 28, 2026. For comparison, in its Dec. 10, 2025 forecast AAA projected 122.4 million Americans would travel at least 50 miles from home and a record 8.03 million would take domestic flights over a thirteen-day period."
   - q: "Do I need a REAL ID to fly at Christmas?"
     a: "TSA says REAL ID enforcement began May 7, 2025, and travelers without an acceptable form of ID must pay a $45 fee. Its ConfirmID page says the fee lets you use ConfirmID for 10 days from the date of travel on the receipt."
   - q: "Do federal employees get Dec. 24 or Dec. 26 off in 2026?"
     a: "Not as of Nov. 10, 2026. The Office of Personnel Management lists Dec. 25 as the holiday, and no executive order adding Dec. 24 or Dec. 26 has been announced."
 sources:
+  - title: "TSA checkpoint travel numbers"
+    url: "https://www.tsa.gov/travel/passenger-volumes"
+    publisher: "Transportation Security Administration (TSA)"
+    date: "2026-11-28"
   - title: "2025 TSA checkpoint travel numbers"
     url: "https://www.tsa.gov/travel/passenger-volumes/2025"
     publisher: "Transportation Security Administration (TSA)"
@@ -103,7 +107,7 @@ draft: false
 
 **The Transportation Security Administration (TSA) screened 2,924,593 people on Sunday, Dec. 28, 2025, its highest count of the Dec. 18-31 stretch last year, and the same weekday in 2026 is Sunday, Dec. 27.** Christmas Day 2026 is Friday, Dec. 25, according to the U.S. Office of Personnel Management (OPM). The table below pairs every day from Dec. 18 to 30, 2026 with the same weekday 364 days earlier, using TSA's published daily checkpoint numbers.
 
-These are last year's counts, not a forecast. Neither TSA nor the American Automobile Association (AAA) had released a 2026 year-end projection as of Nov. 10, 2026.
+These are last year's counts, not a forecast. As of Nov. 28, 2026, TSA's [checkpoint numbers page](https://www.tsa.gov/travel/passenger-volumes) lists 2026 daily counts through Nov. 27 and no Christmas 2026 forecast. For Thanksgiving week 2026, it shows 2,818,714 people screened on Nov. 25, 1,394,436 on Thanksgiving Day, Nov. 26, and 2,370,651 on Nov. 27. The American Automobile Association (AAA) published last year's year-end forecast on Dec. 10, 2025.
 
 ## Christmas 2026 airport screening counts by matching weekday
 
@@ -177,7 +181,7 @@ AAA's 2025 forecast, built with the traffic-analytics company INRIX, gave the wo
 | Tue., Dec. 29 | Dec. 30 | 12 to 7 p.m. | not listed |
 | Wed., Dec. 30 | Dec. 31 | minimal traffic impact | minimal traffic impact |
 
-In that Dec. 10, 2025 forecast, AAA projected 122.4 million Americans would travel at least 50 miles from home over the thirteen-day period, including 109.5 million by car and a record 8.03 million on domestic flights. No 2026 forecast was out as of Nov. 10; last year's came out Dec. 10, 2025.
+In that Dec. 10, 2025 forecast, AAA projected 122.4 million Americans would travel at least 50 miles from home over the thirteen-day period, including 109.5 million by car and a record 8.03 million on domestic flights. TSA's page had no Christmas 2026 forecast as of Nov. 28; AAA's came out Dec. 10 last year.
 
 ## Holidays, ID rules and a printable travel calendar
 

@@ -3,7 +3,7 @@ title: "Christmas Tree Lighting 2026: National Dec. 3, Rockefeller Dec. 2"
 description: "Christmas tree lighting 2026: National Tree and Boston Common Dec. 3; Rockefeller Center Dec. 2, live on NBC at 8 p.m. ET. A table covers tickets and cost."
 type: news
 publishedAt: "2026-11-03T06:48:00-05:00"
-updatedAt: "2026-11-27T19:26:00-05:00"
+updatedAt: "2026-11-28T15:45:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["christmas tree lighting 2026", "tree lighting 2026 near me", "rockefeller tree lighting 2026 date", "boston common tree lighting 2026"]
@@ -23,7 +23,7 @@ summary:
   - "The National Christmas Tree lighting is Thursday, Dec. 3, 2026, on the Ellipse in Washington, D.C., according to the National Park Service (NPS); the free ticket lottery closed at 3 p.m. Eastern Time (ET) on Wednesday, Nov. 4."
   - "Boston Common's tree lighting is Dec. 3, 2026, 6 p.m. to 8 p.m., and Copley Square's is Monday, Nov. 30, 5 p.m. to 6 p.m., both free, according to boston.gov."
   - "NBCUniversal says the Rockefeller Center tree lights Wednesday, Dec. 2, 2026, during 'Christmas in Rockefeller Center', live on NBC and Peacock at 8 p.m. ET; NBC-owned stations add an hour from 7 p.m. ET, so check local listings."
-  - "The Architect of the Capitol (AOC) says the U.S. Capitol Christmas Tree is lit during a ceremony Wednesday, Dec. 2, 2026, on the West Front Lawn; Chicago lit its tree Friday, Nov. 20, and The Grove in Los Angeles lit its tree Nov. 16."
+  - "The Architect of the Capitol (AOC) says the U.S. Capitol Christmas Tree is lit during a ceremony beginning at 5 p.m. ET Wednesday, Dec. 2, 2026, on the West Front Lawn; Chicago lit its tree Friday, Nov. 20, and The Grove in Los Angeles lit its tree Nov. 16."
 faq:
   - q: "When is the Rockefeller Center tree lighting in 2026?"
     a: "Wednesday, Dec. 2, 2026, during NBC's Christmas in Rockefeller Center, according to NBCUniversal. The two-hour special airs live at 8 p.m. ET on NBC and streams on Peacock; Telemundo airs it live at 9 p.m. ET. NBC-owned stations add a live hour from 7 p.m. ET, so check local listings. The release gives no clock time for the tree lighting itself."
@@ -34,7 +34,7 @@ faq:
   - q: "When is the Chicago Christmas tree lighting in 2026?"
     a: "The City of Chicago said the ceremony was Friday, Nov. 20, 2026, in Millennium Park. Festivities began at 4 p.m., the ceremony at 6 p.m. and the official lighting at about 6:30 p.m."
   - q: "When is the Capitol Christmas Tree lighting in 2026?"
-    a: "The Architect of the Capitol says the lighting takes place during a ceremony Wednesday, Dec. 2, on the West Front Lawn, and no start time is given. The tree will then be lit from dusk until 11 p.m. each evening through early January 2027. It arrived Friday, Nov. 20."
+    a: "The Architect of the Capitol says the lighting takes place during a ceremony on the West Front Lawn beginning at 5 p.m. ET on Wednesday, Dec. 2. The tree will then be lit from dusk until 11 p.m. each evening through early January 2027. It arrived Friday, Nov. 20."
 sources:
   - title: "2026 National Christmas Tree Lighting Ticket Lottery Opens Oct. 28"
     url: "https://www.nps.gov/whho/learn/news/2026-national-christmas-tree-lighting-ticket-lottery-opens-oct-28.htm"
@@ -115,7 +115,7 @@ assets:
       - ["Fri., Nov. 20, 10 a.m.", "U.S. Capitol Christmas Tree arrived"]
       - ["Fri., Nov. 20, 6 p.m.", "Chicago Christmas tree lighting, Millennium Park; festivities began at 4 p.m., lighting at about 6:30 p.m."]
       - ["Mon., Nov. 30, 5 p.m.", "Copley Square tree lighting, 560 Boylston Street, Boston (free)"]
-      - ["Wed., Dec. 2", "U.S. Capitol Christmas Tree lighting ceremony, West Front Lawn; no start time given; lit dusk to 11 p.m. nightly after"]
+      - ["Wed., Dec. 2, 5 p.m.", "U.S. Capitol Christmas Tree lighting ceremony, West Front Lawn; lit dusk to 11 p.m. nightly after"]
       - ["Wed., Dec. 2", "Rockefeller Center tree lighting during NBC special, live 8 p.m. ET on NBC and Peacock (extra local hour from 7 p.m. ET on NBC-owned stations)"]
       - ["Thu., Dec. 3", "National Christmas Tree lighting, Ellipse, Washington, D.C.; start time not announced"]
       - ["Thu., Dec. 3, 6 p.m.", "Boston Common tree lighting, 139 Tremont Street (free), 6 p.m. to 8 p.m."]
@@ -142,7 +142,7 @@ This story puts the confirmed dates in one table, shows how to attend each in pe
 | Boston, Copley Square | Mon., Nov. 30 | 5 p.m. to 6 p.m. ET | Free | Free event at 560 Boylston Street | City of Boston |
 | Chicago, Millennium Park (past) | Fri., Nov. 20 | Festivities 4 p.m.; ceremony 6 p.m.; lighting about 6:30 p.m. | Not said in our sources | Millennium Park | City of Chicago |
 | Los Angeles, The Grove (past) | Mon., Nov. 16 | Not posted | Ticket terms not posted | Hosted by Lance Bass; terms not posted | The Grove |
-| Washington, D.C., U.S. Capitol Christmas Tree | Wed., Dec. 2 | No start time given; lit each evening from dusk until 11 p.m. | Free, no ticket required | West Front Lawn, through early January 2027 | Architect of the Capitol (Nov. 20, 2026) |
+| Washington, D.C., U.S. Capitol Christmas Tree | Wed., Dec. 2 | 5 p.m. ET ceremony; lit each evening from dusk until 11 p.m. | Free, no ticket required | West Front Lawn, through early January 2027 | Architect of the Capitol (Nov. 20, 2026) |
 
 Weekdays are our computation from the dates in each source.
 
@@ -156,11 +156,11 @@ Cynthia Erivo makes her debut as host. NBCUniversal lists Kelly Clarkson, Kirk F
 
 The NPS says the ceremony takes place Dec. 3 on the Ellipse in Washington, D.C. Tickets came from a lottery on Recreation.gov that opened at 10 a.m. ET on Wednesday, Oct. 28 and closed at 3 p.m. ET on Wednesday, Nov. 4, 2026. There is no charge to receive tickets, and each winner can get up to five. The NPS said it would notify winners on Thursday, Nov. 12, and the lottery is over, so the tickets are not on sale.
 
-The NPS release does not give a start time, and we found none elsewhere. The National Park Foundation's thenationaltree.org says the ceremony premieres nationwide on Saturday, Dec. 5 on the foundation's YouTube channel and will air on other national and local media channels. The page gives public visiting from Dec. 5 in one place and from Dec. 7 in another, running through Jan. 1, 2027, so check it before you go.
+The NPS release does not give a start time, and we found none elsewhere. The National Park Foundation's thenationaltree.org says the ceremony premieres nationwide on Saturday, Dec. 5 on the foundation's YouTube channel and will air on other national and local media channels. The foundation says the grounds are open to the public from Dec. 5, 2026, through Jan. 1, 2027.
 
 ## When is the Boston Common tree lighting in 2026?
 
-The City of Boston lists the Boston Common Tree Lighting for Dec. 3, 2026, 6 p.m. to 8 p.m., at 139 Tremont Street, and calls it free. The tree is a gift from the Province of Nova Scotia; the city says 2026 marks the 55th year Nova Scotia has given Boston a tree in thanks for relief efforts. Mayor Michelle Wu hosts with Nova Scotia Premier Tim Houston. At about 8:15 p.m., right after the Common ceremony, the lights on the Commonwealth Avenue Mall are switched on. The city says the arrival of the tree, a 46-foot white spruce, will be celebrated on Boston Common at approximately 11 a.m. on Tuesday, Nov. 24. The 2026 TV broadcast is not yet announced.
+The City of Boston lists the Boston Common Tree Lighting for Dec. 3, 2026, 6 p.m. to 8 p.m., at 139 Tremont Street, and calls it free. The tree is a gift from the Province of Nova Scotia; the city says 2026 marks the 55th year Nova Scotia has given Boston a tree in thanks for relief efforts. Mayor Michelle Wu hosts with Nova Scotia Premier Tim Houston. At about 8:15 p.m., right after the Common ceremony, the lights on the Commonwealth Avenue Mall are switched on. The city said the arrival of the tree, a 46-foot white spruce, would be celebrated on Boston Common at approximately 11 a.m. on Tuesday, Nov. 24. The 2026 TV broadcast is not yet announced.
 
 For comparison, in 2025 the Parks Department said the lighting was Thursday, Dec. 4, 6 to 8 p.m., with a Channel 5 broadcast from 7 p.m. Treat that as last year's schedule until the city posts a 2026 broadcast.
 
@@ -168,7 +168,7 @@ Copley Square has its own event on Monday, Nov. 30, 2026, 5 p.m. to 6 p.m. at 56
 
 ## When is the Capitol Christmas Tree lighting in 2026?
 
-The Architect of the Capitol (AOC) says the lighting takes place during a ceremony Wednesday, Dec. 2, on the West Front Lawn, and gives no start time. The tree, a 76-foot Engelmann spruce from the Nez Perce-Clearwater National Forests in Idaho, arrived Friday, Nov. 20 at 10 a.m. After the ceremony, the tree is lit each evening from dusk until 11 p.m. through early January 2027, and visiting is free with no ticket. The cross-country trip is in our [Capitol Christmas Tree tour story](/news/us-capitol-christmas-tree-2026-tour-schedule-stops-dates/).
+The Architect of the Capitol (AOC) says the lighting takes place during a ceremony Wednesday, Dec. 2, on the West Front Lawn, beginning at 5 p.m. ET. The tree, a 76-foot Engelmann spruce from the Nez Perce-Clearwater National Forests in Idaho, arrived Friday, Nov. 20 at 10 a.m. After the ceremony, the tree is lit each evening from dusk until 11 p.m. through early January 2027, and visiting is free with no ticket. The cross-country trip is in our [Capitol Christmas Tree tour story](/news/us-capitol-christmas-tree-2026-tour-schedule-stops-dates/).
 
 ## When is the Chicago Christmas tree lighting in 2026?
 
@@ -194,4 +194,4 @@ We found no official 2026 date for these trees, so none is printed. Check the ve
 
 ## Which tree lighting dates fit the 2026 calendar?
 
-Mark Monday, Nov. 30 for Copley Square, and Wednesday, Dec. 2 and Thursday, Dec. 3 for the big lightings, including the Capitol tree on the [November 2026](/november-calendars.html) and December calendars. The printable checklist has the dates and blank lines for the cities still to announce. Christmas itself is on our [When is Christmas Day?](/when-is/christmas-day/) page.
+Mark Monday, Nov. 30 for Copley Square, and Wednesday, Dec. 2 (the Capitol tree at 5 p.m. ET) and Thursday, Dec. 3 for the big lightings, on the [November 2026](/november-calendars.html) and December calendars. The printable checklist has the dates and blank lines for the cities still to announce. Christmas itself is on our [When is Christmas Day?](/when-is/christmas-day/) page.

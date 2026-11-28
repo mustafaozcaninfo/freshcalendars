@@ -3,7 +3,7 @@ title: "PlayStation Black Friday 2026: PS Store Sale Runs to Nov. 30"
 description: "The PlayStation Store Black Friday sale runs through Monday, Nov. 30, and some items leave earlier. Sony's dates, other stores' sales, a printable list."
 type: news
 publishedAt: "2026-11-09T11:10:00-05:00"
-updatedAt: "2026-11-25T16:52:00-05:00"
+updatedAt: "2026-11-28T15:50:00-05:00"
 authors: [jessica-hartwell]
 category: gaming-tech
 keywords: ["playstation black friday 2026", "ps5 black friday 2026", "ps store black friday sale 2026 end date", "when does playstation black friday sale end"]
@@ -111,7 +111,7 @@ The version of the post we read on Nov. 14 labeled every time with Pacific Stand
 | Certain discounts were set to end | Fri., Nov. 20 | Nov. 3 version: ends at 23:59 PM PST/GMT/JST |
 | Sale ends | Mon., Nov. 30 | Revised post: runs through Monday, November 30; Nov. 3 version: ends at 23:59 PM PST/GMT/JST |
 
-Black Friday is Friday, Nov. 27, and the sale's last day, Nov. 30, is also Cyber Monday. Our [when is Black Friday](/when-is/black-friday/) page has the retail date.
+Black Friday was Friday, Nov. 27, and the sale's last day, Nov. 30, is also Cyber Monday. From today, Saturday, Nov. 28, the Nov. 30 finish is 2 days away. Our [when is Black Friday](/when-is/black-friday/) page has the retail date.
 
 ## What time does the PlayStation Black Friday sale end in ET, PT and GMT?
 

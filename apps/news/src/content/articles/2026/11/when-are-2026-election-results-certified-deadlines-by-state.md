@@ -3,7 +3,7 @@ title: "When Are 2026 Election Results Certified? Nov. 19 to Dec. 10"
 description: "2026 election results are certified from Nov. 19 in Minnesota to Dec. 10 in Oregon. County canvasses began Nov. 6; a table gives the dates for 12 states."
 type: explainer
 publishedAt: "2026-11-02T07:09:00-05:00"
-updatedAt: "2026-11-21T15:47:00-05:00"
+updatedAt: "2026-11-28T15:19:00-05:00"
 authors: [christina-gerland]
 category: elections
 keywords: ["when are election results certified 2026", "election certification deadline 2026", "county canvass deadline 2026", "when will election results be official"]
@@ -18,13 +18,13 @@ hero:
     source: "https://commons.wikimedia.org/wiki/File:Washington_State_Capitol_aerial_view_in_summer.jpg"
     author: "Nils Huenerfuerst"
 summary:
-  - "Results from the Nov. 3, 2026 general election are unofficial until each state certifies them; in the 12 states we confirmed, state-level dates run from Thu., Nov. 19 (Minnesota, now passed) to Thu., Dec. 10 (Oregon)."
+  - "Results from the Nov. 3, 2026 general election are unofficial until each state certifies them; in the 12 states we confirmed, state-level dates run from Thu., Nov. 19 (Minnesota, which certified that day) to Thu., Dec. 10 (Oregon). North Carolina certified on Tue., Nov. 24."
   - "County canvasses come first: North Carolina counties were set to meet at 11 a.m. on Fri., Nov. 13, and Virginia's local canvass was due the same day, according to each state's election office or code."
-  - "Michigan's Board of State Canvassers and Arizona's Secretary of State both have until Mon., Nov. 23; Wisconsin's Elections Commission chairperson has until Tue., Dec. 1, Washington's Secretary of State until Thu., Dec. 3 and Virginia's State Board of Elections meets by Mon., Dec. 7."
+  - "Michigan's Board of State Canvassers and Arizona's Secretary of State had until Mon., Nov. 23; Wisconsin's Elections Commission chairperson has until Tue., Dec. 1, Washington's Secretary of State until Thu., Dec. 3 and Virginia's State Board of Elections meets by Mon., Dec. 7."
   - "Florida, Ohio and Pennsylvania have no fixed state certification date in the sources we checked. All other states are not in this table yet; check your state election office."
 faq:
   - q: "When are election results certified in 2026?"
-    a: "It depends on the state. Counties canvass first, from Fri., Nov. 6 (Pennsylvania's latest start day) to Tue., Nov. 24 (Ohio). In the states we confirmed, state-level dates run from Thu., Nov. 19 in Minnesota (now passed) to Thu., Dec. 10 in Oregon."
+    a: "It depends on the state. Counties canvass first, from Fri., Nov. 6 (Pennsylvania's latest start day) to Tue., Nov. 24 (Ohio). In the states we confirmed, state-level dates run from Thu., Nov. 19 in Minnesota, which certified that day, to Thu., Dec. 10 in Oregon."
   - q: "What is a canvass?"
     a: "The official count. Election officials review every valid ballot, including provisional ballots and, where state law allows, mail ballots that arrive after Election Day, and reconcile the totals. Certification is the formal sign-off on that count."
   - q: "Are Election Night results official?"
@@ -80,6 +80,14 @@ sources:
   - title: "NRS: Chapter 293 - Elections"
     url: "https://www.leg.state.nv.us/nrs/nrs-293.html"
     publisher: "Nevada Legislature"
+  - title: "State Board Unanimously Certifies Midterm Elections"
+    url: "https://www.ncsbe.gov/news/press-releases"
+    publisher: "North Carolina State Board of Elections"
+    date: "2026-11-24"
+  - title: "Session Daily: State Canvassing Board certifies 2026 General Election results"
+    url: "https://www.house.mn.gov/sessiondaily/Story/19215"
+    publisher: "Minnesota House Public Information Services"
+    date: "2026-11-19"
 internalLinks:
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
@@ -106,9 +114,9 @@ assets:
       rows:
         - { date: "2026-11-16", cells: { "County or local": "Florida: county canvassing boards' deadline to file official results was noon (passed)" }, src: 5 }
         - { date: "2026-11-17", cells: { "County or local": "Michigan: county certification deadline. Wisconsin: county statements due (passed)" }, src: 6 }
-        - { date: "2026-11-19", cells: { "County or local": { text: "Arizona: county canvass deadline (passed)", src: 12 }, "State level": { text: "Minnesota: State Canvassing Board meeting date (passed)", src: 11 } }, src: 12 }
-        - { date: "2026-11-23", cells: { "County or local": { text: "Pennsylvania: county boards certify returns", src: 4 }, "State level": { text: "Michigan: Board of State Canvassers. Arizona: Secretary of State", src: 6 } }, src: 6 }
-        - { date: "2026-11-24", cells: { "County or local": { text: "Ohio: county canvass deadline. Washington: counties certify", src: 8 }, "State level": { text: "North Carolina: state canvass. Nevada: Supreme Court canvass", src: 2 } }, src: 8 }
+        - { date: "2026-11-19", cells: { "County or local": { text: "Arizona: county canvass deadline (passed)", src: 12 }, "State level": { text: "Minnesota: State Canvassing Board certified", src: 17 } }, src: 12 }
+        - { date: "2026-11-23", cells: { "County or local": { text: "Pennsylvania: county boards certify returns (passed)", src: 4 }, "State level": { text: "Michigan: Board of State Canvassers. Arizona: Secretary of State (passed)", src: 6 } }, src: 6 }
+        - { date: "2026-11-24", cells: { "County or local": { text: "Ohio: county canvass deadline. Washington: counties certify (passed)", src: 8 }, "State level": { text: "North Carolina: State Board certified. Nevada: Supreme Court canvass date (passed)", src: 16 } }, src: 8 }
         - { date: "2026-11-30", cells: { "County or local": "Oregon: county abstracts delivered" }, src: 3 }
         - { date: "2026-12-01", cells: { "State level": "Wisconsin: Elections Commission chairperson's last day to certify" }, src: 14 }
         - { date: "2026-12-03", cells: { "State level": "Washington: Secretary of State's last day to certify" }, src: 1 }
@@ -127,7 +135,7 @@ downloads:
     pages: 1
 ---
 
-**Results from the Nov. 3, 2026 general election are unofficial until each state certifies them, and in the 12 states we confirmed, state-level dates run from Thu., Nov. 19 in Minnesota (now passed) to Thu., Dec. 10 in Oregon, according to each state's election code or official calendar.** Counties canvass first. North Carolina's county canvass meetings were set for 11 a.m. on Fri., Nov. 13, per the North Carolina State Board of Elections. Other states are not in this table yet; check your state election office.
+**Results from the Nov. 3, 2026 general election are unofficial until each state certifies them, and in the 12 states we confirmed, state-level dates run from Thu., Nov. 19 in Minnesota, which certified that day, to Thu., Dec. 10 in Oregon, according to each state's election code or official calendar.** Minnesota House Public Information Services (Session Daily, Nov. 19, 2026) wrote: "The State Canvassing Board unanimously certified the 2026 General Election results Thursday." The North Carolina State Board of Elections, in "State Board Unanimously Certifies Midterm Elections" (Tuesday, Nov. 24, 2026), wrote: "The State Board of Elections on Tuesday unanimously certified the results of the 2026 midterm elections in North Carolina." Counties canvass first. North Carolina's county canvass meetings were set for 11 a.m. on Fri., Nov. 13, per the North Carolina State Board of Elections. Other states are not in this table yet; check your state election office.
 
 ## What does certification mean?
 
@@ -141,27 +149,27 @@ The table is sorted by state-level date. Dates are for the Nov. 3, 2026 election
 
 | State | State certification | County or local canvass | Rule |
 |---|---|---|---|
-| Minnesota | Thu., Nov. 19 (State Canvassing Board meeting date; passed) | Fri., Nov. 6 to Wed., Nov. 11 (passed) | County boards meet between the 3rd and 8th day after the election; the State Canvassing Board meets "on the 16th day following the state general election" (Minn. Stat. 204C.33) |
-| Michigan | Mon., Nov. 23 | Tue., Nov. 17 (passed) | County boards of canvassers certify "by the fourteenth day after the election"; the Board of State Canvassers "not later than the twentieth day" (Michigan Compiled Laws (MCL) 168.822) |
-| Arizona | Mon., Nov. 23 | Thu., Nov. 19 (passed) | County boards of supervisors "not later than the third Thursday after the election"; Secretary of State "not later than the third Monday" (Arizona Revised Statutes (A.R.S.) 16-642) |
-| North Carolina | Tue., Nov. 24 (state canvass scheduled) | Fri., Nov. 13, 11 a.m. (passed) | Dates from the State Board of Elections' Oct. 27, 2026 reporter's primer |
-| Nevada | Tue., Nov. 24 (Supreme Court canvass) | Canvass deadline was Fri., Nov. 13 (passed) | "The canvass must be completed on or before the 10th day following the election" (Nevada Revised Statutes (NRS) 293.387(1)); the justices of the Supreme Court canvass the vote on "the fourth Tuesday of November after each general election" (NRS 293.395(2)) |
+| Minnesota | Thu., Nov. 19 (State Canvassing Board certified) | Fri., Nov. 6 to Wed., Nov. 11 (passed) | County boards meet between the 3rd and 8th day after the election; the State Canvassing Board meets "on the 16th day following the state general election" (Minn. Stat. 204C.33) |
+| Michigan | Mon., Nov. 23 (passed) | Tue., Nov. 17 (passed) | County boards of canvassers certify "by the fourteenth day after the election"; the Board of State Canvassers "not later than the twentieth day" (Michigan Compiled Laws (MCL) 168.822) |
+| Arizona | Mon., Nov. 23 (passed) | Thu., Nov. 19 (passed) | County boards of supervisors "not later than the third Thursday after the election"; Secretary of State "not later than the third Monday" (Arizona Revised Statutes (A.R.S.) 16-642) |
+| North Carolina | Tue., Nov. 24 (State Board of Elections certified) | Fri., Nov. 13, 11 a.m. (passed) | Dates from the State Board of Elections' Oct. 27, 2026 reporter's primer |
+| Nevada | Tue., Nov. 24 (Supreme Court canvass date; passed) | Canvass deadline was Fri., Nov. 13 (passed) | "The canvass must be completed on or before the 10th day following the election" (Nevada Revised Statutes (NRS) 293.387(1)); the justices of the Supreme Court canvass the vote on "the fourth Tuesday of November after each general election" (NRS 293.395(2)) |
 | Wisconsin | Tue., Dec. 1 (Elections Commission chairperson's last day) | County boards were to convene by 9 a.m. Tue., Nov. 10; county statements were due Tue., Nov. 17 (both passed) | Wisconsin Elections Commission (WEC) calendar: county canvass "no later than 9:00 a.m. on the Tuesday after the election" (Wis. Stat. 7.60(3)); statements due "14 days after election" (7.60(5)); chairperson certifies by "December 1" (7.70(3)(a)) |
-| Washington | Thu., Dec. 3 (Secretary of State's last day) | Tue., Nov. 24 | County canvassing boards certify and transmit by Nov. 24 (Washington Secretary of State elections calendar) |
+| Washington | Thu., Dec. 3 (Secretary of State's last day) | Tue., Nov. 24 (passed) | County canvassing boards certify and transmit by Nov. 24 (Washington Secretary of State elections calendar) |
 | Virginia | Mon., Dec. 7 (State Board of Elections meets by this day) | Fri., Nov. 13 (passed) | Local canvass "not to exceed 10 calendar days," extendable for a risk-limiting audit (Va. Code 24.2-671); State Board "shall meet by the first Monday in December" (24.2-679) |
 | Oregon | Thu., Dec. 10 (Secretary of State's last day) | Mon., Nov. 30 | County abstracts by Nov. 30 (Oregon Revised Statutes (ORS) 254.545); Secretary of State canvasses votes and delivers certificates by Dec. 10 (ORS 254.555) |
 | Florida | No fixed date in Fla. Stat. 102.112 | Mon., Nov. 16, noon (passed) | County canvassing boards file official results "no later than noon on the 13th day following the general election" |
-| Ohio | Set by the Secretary of State's directive | Tue., Nov. 24 | Boards of elections complete the canvass "not later than the twenty-first day after the day of the election" (Ohio Revised Code (ORC) 3505.32) |
-| Pennsylvania | No fixed date in the state's 2026 calendar | Began by Fri., Nov. 6; county boards certify by Mon., Nov. 23 | County boards begin the official canvass no later than the third day after the election; the calendar lists Nov. 23 as the last day for county boards to certify returns to the Secretary of the Commonwealth and notes dates are subject to change |
+| Ohio | Set by the Secretary of State's directive | Tue., Nov. 24 (passed) | Boards of elections complete the canvass "not later than the twenty-first day after the day of the election" (Ohio Revised Code (ORC) 3505.32) |
+| Pennsylvania | No fixed date in the state's 2026 calendar | Began by Fri., Nov. 6; county boards' last day to certify was Mon., Nov. 23 | County boards begin the official canvass no later than the third day after the election; the calendar lists Nov. 23 as the last day for county boards to certify returns to the Secretary of the Commonwealth and notes dates are subject to change |
 
-Michigan and Arizona share Mon., Nov. 23, the same day Pennsylvania's county boards must certify. North Carolina's state canvass and Nevada's Supreme Court canvass share Tue., Nov. 24 with Washington's counties and Ohio's county canvass.
+Michigan and Arizona shared Mon., Nov. 23, the same day Pennsylvania's county boards had to certify. North Carolina's certification and Nevada's Supreme Court canvass date shared Tue., Nov. 24 with Washington's counties and Ohio's county canvass.
 
 ## What happens in what order?
 
 1. **Nov. 3:** Election Day. Counts released that night are unofficial.
 2. **Nov. 6 to Nov. 17:** County and local canvasses. Pennsylvania counties began by Nov. 6, Minnesota's boards met Nov. 6 to Nov. 11, Wisconsin's county boards convened by Nov. 10, North Carolina's and Virginia's were set for Nov. 13 (as was Nevada's canvass), Florida's results were due at noon on Nov. 16 and Michigan's counties and Wisconsin's county statements were due by Nov. 17.
-3. **Nov. 19 to Nov. 24:** The first state-level dates: Minnesota's meeting date was Nov. 19, Michigan and Arizona on Nov. 23, North Carolina and Nevada on Nov. 24.
-4. **Nov. 24 to Nov. 30:** Ohio's county canvass is due Nov. 24 and Washington's counties certify by then; Oregon's county abstracts are due Nov. 30.
+3. **Nov. 19 to Nov. 24:** The first state-level dates: Minnesota's board certified Nov. 19, Michigan and Arizona had until Nov. 23, North Carolina certified on Nov. 24 and Nevada's canvass date was Nov. 24.
+4. **Nov. 24 to Nov. 30:** Ohio's county canvass was due Nov. 24 and Washington's counties had until then; Oregon's county abstracts are due Nov. 30.
 5. **Dec. 1 to Dec. 10:** Wisconsin's Elections Commission chairperson on Dec. 1, Washington's Secretary of State on Dec. 3, Virginia's State Board of Elections by Dec. 7, Oregon's Secretary of State on Dec. 10.
 
 Runoffs follow in some states; see [the runoff dates for Georgia on Dec. 1 and Louisiana on Dec. 12](/news/runoff-elections-2026-dates-georgia-december-1-louisiana-december-12/).
@@ -185,6 +193,6 @@ The new Congress's terms begin at noon on Jan. 3, 2027, under Section 1 of the 2
 
 ## Which states are not in the table?
 
-All other states, including [California](/news/california-election-results-2026-polls-close-8-p-m-pt-when-the-count-ends/) (counties by Dec. 3, the Secretary of State by Dec. 11), [Texas](/news/texas-election-results-2026-polls-close-where-to-follow-canvass-dates/) (counties by Nov. 17, now passed; state canvass from today, Nov. 21), Georgia, New York and Illinois, are not in this table yet. We list a date only when we confirmed it in state law or an official state calendar. Check your state or county election office. For when results are expected to come in, see [when we will know the 2026 midterm results](/news/when-will-we-know-election-results-2026-midterms/).
+All other states, including [California](/news/california-election-results-2026-polls-close-8-p-m-pt-when-the-count-ends/) (counties by Dec. 3, the Secretary of State by Dec. 11), [Texas](/news/texas-election-results-2026-polls-close-where-to-follow-canvass-dates/) (counties by Nov. 17, now passed; state canvass from Nov. 21), Georgia, New York and Illinois, are not in this table yet. We list a date only when we confirmed it in state law or an official state calendar. Check your state or county election office. For when results are expected to come in, see [when we will know the 2026 midterm results](/news/when-will-we-know-election-results-2026-midterms/).
 
 To mark the dates, use our [November 2026 printable calendar](/november-calendars.html) and [December 2026 printable calendar](/december-calendars.html), and the printable below.

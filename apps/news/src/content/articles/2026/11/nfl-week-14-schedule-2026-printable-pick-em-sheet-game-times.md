@@ -3,7 +3,7 @@ title: "NFL Week 14 Schedule 2026: Dec. 10-14 Times, Two Byes"
 description: "NFL Week 14 schedule 2026: 15 games from Dec. 10 to 14, with the Cardinals and Cowboys on bye. ET kickoffs, TV channels and a free pick'em sheet."
 type: news
 publishedAt: "2026-11-02T01:22:00-05:00"
-updatedAt: "2026-11-05T09:22:00-05:00"
+updatedAt: "2026-11-28T15:18:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["NFL Week 14 schedule 2026", "NFL Week 14 pick em sheet printable", "NFL Week 14 game times", "NFL Week 14 bye teams 2026"]
@@ -14,6 +14,7 @@ assets:
   card: { top: "Week 14 opens Thu., Dec. 10", big: "8:15 p.m. ET", bottom: "Vikings at Patriots on Prime Video" }
   printable:
     slug: nfl-week-14-pick-em-sheet-2026
+    noKit: "pick-em sheet rows are kept as written; this silent update only removes the ink-saver copy"
     group: nfl-week-14-2026
     title: "NFL Week 14 Pick'em Sheet 2026"
     subtitle: "15 games, Dec. 10 to 14. All times Eastern (EST). Write your pick and the final score."
@@ -37,7 +38,6 @@ assets:
       - ["Mon., Dec. 14 · 8:15 p.m.", "Steelers at Jaguars (ESPN)  Pick: ______  Score: ______"]
       - ["Tiebreaker · Mon., Dec. 14", "Total points, Steelers at Jaguars: ______"]
     note: "Source: NFL.com Week 14 schedule; times ET. Byes: Cardinals, Cowboys."
-    inkSaver: true
     description: "A one-page NFL Week 14 2026 pick'em sheet with all 15 games, Eastern Time kickoffs, TV networks, blanks for picks and scores, and a tiebreaker line."
     alt: "Printable NFL Week 14 2026 pick'em sheet listing 15 games with kickoff, network and blanks for picks and scores"
 hero:
@@ -76,14 +76,6 @@ downloads:
     alt: "Printable NFL Week 14 2026 pick'em sheet listing 15 games with kickoff, network and blanks for picks and scores"
     pdf: "/news/downloads/nfl-week-14-2026/nfl-week-14-pick-em-sheet-2026.pdf"
     png: "/news/downloads/nfl-week-14-2026/nfl-week-14-pick-em-sheet-2026.png"
-    pages: 1
-  - group: "NFL Week 14 Pick'em Sheet 2026 printables"
-    title: "NFL Week 14 Pick'em Sheet 2026 (ink saver)"
-    description: "A one-page NFL Week 14 2026 pick'em sheet with all 15 games, Eastern Time kickoffs, TV networks, blanks for picks and scores, and a tiebreaker line. Ink-saver version."
-    preview: ../../../../assets/news/nfl-week-14-2026/nfl-week-14-pick-em-sheet-2026-ink.png
-    alt: "Printable NFL Week 14 2026 pick'em sheet listing 15 games with kickoff, network and blanks for picks and scores, ink-saver version"
-    pdf: "/news/downloads/nfl-week-14-2026/nfl-week-14-pick-em-sheet-2026-ink.pdf"
-    png: "/news/downloads/nfl-week-14-2026/nfl-week-14-pick-em-sheet-2026-ink.png"
     pages: 1
 sources:
   - title: "NFL Week 14 Schedule 2026: Games, Times, Matchups & Tickets"
@@ -156,7 +148,7 @@ NFL.com says dates and times for the designated Week 16 matchups will be announc
 
 ## Week 14 rest days: Vikings and Patriots on four days, four teams back from bye
 
-The Vikings at Patriots game on Thursday, Dec. 10 has the week's shortest gap. Both teams played on Sunday, Dec. 6, so they have four days. The Seattle Seahawks played Monday, Dec. 7 and have six before their Dec. 13 game. The Kansas City Chiefs and Los Angeles Rams played Thursday, Dec. 3 and wait 10 days. The New York Jets, Indianapolis Colts, Baltimore Ravens and Las Vegas Raiders were on bye in Week 13 and last played on Nov. 29, 14 days before Dec. 13.
+The Vikings at Patriots game on Thursday, Dec. 10 has the week's shortest gap. Both teams play on Sunday, Dec. 6, so they will have four days. The Seattle Seahawks play Monday, Dec. 7 and will have six before their Dec. 13 game. The Kansas City Chiefs and Los Angeles Rams play Thursday, Dec. 3 and will wait 10 days. The New York Jets, Indianapolis Colts, Baltimore Ravens and Las Vegas Raiders are on bye in Week 13 and play on Sun., Nov. 29, 14 days before Dec. 13.
 
 | Team | Previous game | Days of rest | Week 14 game (ET) |
 |---|---|---|---|
@@ -170,7 +162,7 @@ The Vikings at Patriots game on Thursday, Dec. 10 has the week's shortest gap. B
 | Ravens | Sun., Nov. 29 at Texans | 14 | Sun., Dec. 13, 1 p.m., vs. Buccaneers |
 | Raiders | Sun., Nov. 29 at Browns | 14 | Sun., Dec. 13, 4:05 p.m., vs. Chargers |
 
-Days of rest are calendar days between the two dates, counted by us from the NFL.com data.
+Days of rest are calendar days between the two dates, counted by us from the NFL.com data. All the previous games in the table are still to be played.
 
 ## How many Week 14 games share the 1 p.m. window?
 

@@ -1,9 +1,9 @@
 ---
 title: "Xbox Game Pass November 2026 Wave 2: 10 Games, 8 Leave Nov. 30"
-description: "Xbox Wire's Game Pass wave 2 adds 10 games from Nov. 17 to Dec. 1 and drops 8 on Nov. 30. Day-by-day table, tier matrix and a free printable."
+description: "Xbox Wire's Game Pass wave 2 added 8 games Nov. 17-27, adds 2 on Dec. 1 and drops 8 on Nov. 30. Day-by-day table, tier matrix and a free printable."
 type: news
 publishedAt: "2026-11-18T22:36:00-05:00"
-updatedAt: "2026-11-18T22:36:00-05:00"
+updatedAt: "2026-11-28T15:18:00-05:00"
 authors: [jessica-hartwell]
 category: gaming-tech
 keywords: ["xbox game pass november 2026", "game pass november 2026 wave 2", "leaving game pass november 30 2026", "game pass december 2026"]
@@ -43,7 +43,7 @@ assets:
         - { date: "2026-12-01", title: "The Outlast Trials", platforms: ["Cloud", "Xbox Series X|S", "PC"], note: "Ultimate, Premium, PC Game Pass", src: 1, quote: ["The Outlast Trials (Cloud, XBOX Series X|S, and PC) – December 1"] }
         - { date: "2026-12-01", title: "Hela: of Mice & Magic", platforms: ["Cloud", "Xbox Series X|S", "PC"], note: "Ultimate, PC Game Pass; day one", src: 1, quote: ["Hela: of Mice & Magic (Cloud, XBOX Series X|S, and PC) – December 1"] }
       unconfirmed:
-        - { label: "December wave 1 list", why: "Xbox Wire had not posted it as of Nov. 18, 2026" }
+        - { label: "December wave 1 list", why: "Xbox Wire had not posted it as of Nov. 28, 2026" }
 hero:
   src: ../../../../assets/news/xbox-game-pass-november-2026-wave-2-new-games-leaving-november-30/xbox-game-pass-november-2026-wave-2-new-games-leaving-november-30.webp
   alt: "An Xbox Series S console with a white controller, for Xbox Game Pass November 2026"
@@ -55,7 +55,7 @@ hero:
     source: "https://commons.wikimedia.org/wiki/File:Xbox_Series_S_with_controller_and_box.jpg"
     author: "AsmodeanUnderscore"
 summary:
-  - "Xbox Wire's Nov. 17, 2026 post lists 10 games for Game Pass between Nov. 17 and Dec. 1, 2026, from Paw Patrol: Dino World to The Outlast Trials."
+  - "Xbox Wire's Nov. 17, 2026 post lists 10 games for Game Pass between Nov. 17 and Dec. 1, 2026: eight arrived Nov. 17-27, from Paw Patrol: Dino World to Arkheron, and two arrive Dec. 1."
   - "Eight games leave the Game Pass library on Nov. 30, 2026: Aliens: Dark Descent, Banishers: Ghosts of New Eden, DreamWorks Gabby's Dollhouse: Ready to Party, Generation Zero, Kill It With Fire! 2, Moving Out 2, Star Trucker and Totally Reliable Delivery Service."
   - "Eight of the 10 arrivals list Game Pass Premium. Arkheron and Hela: of Mice & Magic list Game Pass Ultimate and PC Game Pass only."
   - "Xbox Wire gives dates and no time of day for arrivals or removals."
@@ -67,7 +67,7 @@ faq:
   - q: "Does Game Pass Essential get any of the new games?"
     a: "No. Essential appears only on the two Dec. 1 In-Game Benefits, World of Tanks Blitz and World of Tanks Modern Armor."
   - q: "When will Xbox Wire list the December 2026 Game Pass games?"
-    a: "A December wave 1 list had not been announced when this was published. Xbox Wire usually posts the next list in early December."
+    a: "A December wave 1 list had not been announced as of Saturday, Nov. 28."
 sources:
   - title: "Coming to XBOX Game Pass: Hela: of Mice & Magic, The Outlast Trials, Sniper Ghost Warrior Contracts 2, and More"
     url: "https://news.xbox.com/en-us/2026/11/17/xbox-game-pass-november-2026-wave-2/"
@@ -91,9 +91,9 @@ downloads:
 draft: false
 ---
 
-**Xbox Wire's Nov. 17, 2026 Game Pass post lists 10 games arriving from Nov. 17 to Dec. 1 and eight games leaving the library on Nov. 30.** Paw Patrol: Dino World was listed as available Nov. 17, and The Outlast Trials and Hela: of Mice & Magic close the list on Dec. 1. Xbox Wire gives dates only, with no time of day. A day-by-day table, a tier matrix and a free printable follow.
+**Xbox Wire's Nov. 17, 2026 Game Pass post lists 10 games arriving from Nov. 17 to Dec. 1 and eight games leaving the library on Monday, Nov. 30.** Eight of the 10 arrivals are out, from Paw Patrol: Dino World on Nov. 17 to Arkheron on Nov. 27; The Outlast Trials and Hela: of Mice & Magic close the list on Dec. 1. Xbox Wire gives dates only, with no time of day. A day-by-day table, a tier matrix and a free printable follow.
 
-## Which games come to Xbox Game Pass from Nov. 17 to Dec. 1?
+## Which games came to Xbox Game Pass from Nov. 17 to Dec. 1?
 
 Weekdays are computed from the dates. "Game Preview" is Xbox Wire's label for a game that is not finished.
 
@@ -110,7 +110,7 @@ Weekdays are computed from the dates. "Game Preview" is Xbox Wire's label for a 
 | Tue., Dec. 1 | The Outlast Trials | Cloud, Xbox Series X\|S, PC |
 | Tue., Dec. 1 | Hela: of Mice & Magic | Cloud, Xbox Series X\|S, PC |
 
-Three games land on Wed., Nov. 18 and two on Tue., Nov. 24, counted from the table. Handheld is listed for six of the 10 games.
+Three games landed on Wed., Nov. 18 and two on Tue., Nov. 24, counted from the table. Handheld is listed for six of the 10 games.
 
 ## Which Game Pass tier includes each new game?
 
@@ -142,7 +142,7 @@ Xbox Wire's In-Game Benefits section lists two bonuses for Tue., Dec. 1:
 
 ## Which games leave Xbox Game Pass on Nov. 30, 2026?
 
-Xbox Wire's "Leaving November 30" list has eight titles, each marked "Cloud, Console, and PC". Xbox Wire says the games are leaving the Game Pass library and suggests saving on them before they go. The post names no hour, so Monday, Nov. 30 is the last day to count on playing them.
+Xbox Wire's "Leaving November 30" list has eight titles, each marked "Cloud, Console, and PC". Xbox Wire says the games are leaving the Game Pass library and suggests saving on them before they go. The post names no hour, so Monday, Nov. 30 is the last day to count on playing them. From Saturday, Nov. 28, that is 2 days away.
 
 | Game | Leaves | Platforms listed |
 |---|---|---|
@@ -159,7 +159,7 @@ The earlier removals are in our [Game Pass leaving Oct. 31 story](/news/xbox-gam
 
 ## When is the next Xbox Game Pass list for December 2026?
 
-No December wave 1 list has been announced. Xbox Wire usually posts the next list in early December, and this story will be updated with the first dates when it appears.
+No December wave 1 list has been announced as of Saturday, Nov. 28.
 
 ## Print the Xbox Game Pass dates for Nov. 18 to Dec. 1
 
