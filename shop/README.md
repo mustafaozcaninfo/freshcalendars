@@ -597,6 +597,30 @@ Checked live (robots, sitemap, nine page types, structured data), the settings e
 - Not changed: `product_listing_per_page` (a category page is already about 1 MB at 60 products; the fix for page two is the platform's canonical, not a longer page).
 - Found while doing this: spec page `/2027-appointment-books-15-minute` (18 books, Nov. 13) and the new guide `/articles/appointment-books-15-minute-slots` answer the same query. Check spec pages (`GET pages`) as well as the registry before a new guide; link the two and decide which one keeps the query at the Dec. 5 read.
 
+**Guides repaired and blank pages hidden (Nov. 28, 2026, night).**
+- 25 guides showed a product Amazon no longer sells (25 products, re-confirmed dead before the work). Five Sonnet writers repaired them from `.cache/shop/prune/art3/` (same brief and checker as the morning rounds; candidates were checked in stock through the Creators API when the files were built and again before publishing): 20 replacements, 8 removals where no in-stock product of the right kind existed. Counts and titles changed on seven: toddlers 7, LEGO "1 Set and 7 Block Alternatives", Disney 11, Funko Pop 8, diamond painting 8, cat 4, tool 6.
+- **Blank-image pages.** A product whose offer the platform has dropped stays enabled: its page shows a placeholder image and it leaves the category listings and the product list of the API carries no sign of it. 11 such pages were live. Found by comparing enabled products with their offers (`.cache/shop/audit/unlisted.py`); a crawl of the listings does not show them, because the platform already leaves them out there.
+- Hidden with a 301 to the category: the 25 repaired-out products, the 11 with no offer, and 23 that were sold out on Amazon and had an unusable offer in the shop; none was shown in a live guide. Recorded in `.cache/shop/audit/stock-hidden.json`.
+- `stock_pass.py` now counts "no offer in the shop" as dead (so tomorrow's blank pages are caught by the daily run) and skips the 15 products sold only by another retailer (Walmart, AliExpress, Etsy, eBay offers from the launch week; they still show an image and a price and are the owner's call).
+
+### Conversion and layout: what the numbers say (Nov. 28, 2026, night)
+
+**Rates (3,980 visits, Nov. 19 to 28, our own visits left out).** Visitors from AI assistants click through to Amazon on 37.6% of visits (45% on Nov. 27, 40% on Nov. 28), search visitors on 20%, direct on 24.5%. Phones 35.6%, desktop 23.7%. 52% of AI visits see one page and leave without a click; a visit that goes on almost always ends at Amazon. Amazon then turned about 42% of clicks into ordered items (owner's reports). So the page does its job and the ceiling is visits, not layout.
+
+**The product page on a phone:** title, subtitle, price, rating line and the Amazon button fit the first screen; the picture comes after them and a sticky bar with the price follows the reader down. This order is the template's. Desktop shows the picture beside the title and converts less, so there is no evidence that moving the picture up would help, and no way to split-test here: left alone.
+
+**The header tabs are barely used.** In the whole period `/brands` had 11 visitors, `/articles` 15, `/categories` 19, `/special-offers` 6, out of about 5,500. Two thirds of visits land on a product page and do not browse.
+
+**Changed:**
+- The "Articles" tab reads "Guides" (`HEADER_NAVIGATION_ARTICLES_TITLE`). The tabs' targets are fixed by the template, so "Brands" stays.
+- A row of six links under the header on every page except product pages (`HTML_HOOK_AFTER_HEADER`, class `fc-quick`): 2027 planners, digital calendars, clocks, advent calendars, below list price, guides. It gives every category, guide and page a link to the kinds that sell and to the deals page, and stays out of the way where the Amazon button is. Its CSS sits in a `<style>` inside the hook, because **the custom CSS field is cut at 50,000 characters** (ours is 49,473: a longer file is stored truncated and the last rules vanish without an error).
+- `/special-offers` got an opening text that says what the crossed-out price is.
+- After Dec. 1 change "Advent calendars" in the row to the next season's kind.
+
+**Platform features looked at and left off:** the cart (`store_cart_enabled`; untested, and the shop says everywhere that it takes no orders), country paths (no tags outside the US yet), auto-refreshed article dates (would claim updates that did not happen), generated review stars in Google's schema (already off, correct).
+
+**Blank picture from Amazon itself.** Three listings had as their only image Amazon's 60 x 40 blank GIF (`/I/01RmK+J4pJL`), which the Creators API also returns as the primary image. No real picture exists to fetch, so the three were hidden with a 301 (one after its guide, `dog-advent-calendars`, was repaired). `amazon_creators.flat()` now carries `image` and `stock_pass.py` counts that GIF as dead.
+
 ### Prompt panel in ChatGPT itself (Nov. 26, 2026)
 
 Six buying questions asked by hand in ChatGPT (five in temporary chat, US stated, "search the web and include links"), then the linked hosts counted. One answer per question, so this is a first read, not a rate.
