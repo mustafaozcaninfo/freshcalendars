@@ -3,7 +3,7 @@ title: "National Christmas Tree Lighting 2026: Dec. 3, Ticket Lottery Closed Nov
 description: "The 2026 National Christmas Tree lighting is Dec. 3 on the Ellipse. The ticket lottery closed Nov. 4; the National Park Service said winners would hear Nov. 12."
 type: news
 publishedAt: "2026-10-25T15:19:00-04:00"
-updatedAt: "2026-11-17T00:52:00-05:00"
+updatedAt: "2026-11-28T15:47:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["National Christmas Tree lighting 2026", "National Christmas Tree tickets lottery", "National Christmas Tree lighting date", "Capitol Christmas Tree 2026"]
@@ -23,7 +23,7 @@ summary:
   - "The National Park Service (NPS) says the 2026 National Christmas Tree lighting ceremony is Dec. 3 on the Ellipse in Washington, D.C., which is a Thursday."
   - "The free ticket lottery opened at 10 a.m. Eastern Time (ET) on Wed., Oct. 28, and closed at 3 p.m. ET on Wed., Nov. 4; the NPS said winners would be notified on Thu., Nov. 12."
   - "Each winner may receive up to five tickets, and the NPS says there is no charge to enter the lottery or receive tickets."
-  - "The U.S. Capitol Christmas Tree is a separate event: the 2026 tree comes from the Nez Perce-Clearwater National Forests in Idaho, it arrives at the U.S. Capitol on Fri., Nov. 20 at 10 a.m., and its lighting date is not yet announced."
+  - "The U.S. Capitol Christmas Tree is a separate event: the 2026 tree comes from the Nez Perce-Clearwater National Forests in Idaho, it arrived at the U.S. Capitol on Fri., Nov. 20 at 10 a.m., and the Architect of the Capitol says its lighting ceremony begins at 5 p.m. on Wed., Dec. 2."
 faq:
   - q: "When is the National Christmas Tree lighting 2026?"
     a: "The NPS says the ceremony takes place Dec. 3 on the Ellipse in Washington, D.C. Dec. 3, 2026 is a Thursday. No ceremony start time, emcee or television broadcaster has been announced."
@@ -40,7 +40,7 @@ faq:
   - q: "Where can I watch if I do not win tickets?"
     a: "The National Park Foundation says the ceremony will premiere nationwide on Saturday, Dec. 5 on its YouTube channel and on other national and local media channels. No ceremony start time, emcee or television broadcaster has been announced."
   - q: "Is the U.S. Capitol Christmas Tree the same event?"
-    a: "No. The Capitol tree is a separate event. The Architect of the Capitol says it arrives at the U.S. Capitol on Friday, Nov. 20 at 10 a.m. Its 2026 lighting date is not yet announced; in 2025 the Architect of the Capitol listed the ceremony for Tuesday, Dec. 2 at 5 p.m. on the West Front Lawn. The 2026 tree will then be lit from dusk until 11 p.m. each evening through early January 2027."
+    a: "No. The Capitol tree is a separate event. The Architect of the Capitol says it arrived at the U.S. Capitol on Friday, Nov. 20 at 10 a.m. Its lighting takes place during a ceremony on the West Front Lawn beginning at 5 p.m. on Wednesday, Dec. 2. The tree will then be lit from dusk until 11 p.m. each evening through early January 2027."
 sources:
   - title: "2026 National Christmas Tree Lighting Ticket Lottery Opens Oct. 28"
     url: "https://www.nps.gov/whho/learn/news/2026-national-christmas-tree-lighting-ticket-lottery-opens-oct-28.htm"
@@ -57,8 +57,9 @@ sources:
     publisher: "U.S. Capitol Christmas Tree"
     date: "2026-03-17"
   - title: "Capitol Christmas Tree"
-    url: "https://www.aoc.gov/about-us/news-notices/capitol-christmas-tree"
+    url: "https://www.aoc.gov/about-us/news-notices/capitol-christmas-tree-dates"
     publisher: "Architect of the Capitol"
+    date: "2026-11-20"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -85,7 +86,7 @@ assets:
     slug: national-christmas-tree-2026-timeline
     group: national-christmas-tree-2026
     title: "National Christmas Tree Lighting 2026 Timeline"
-    subtitle: "Lottery dates, Capitol tree tour stops and the Dec. 3 ceremony"
+    subtitle: "Lottery dates, Capitol tree tour stops, Dec. 2 and Dec. 3 ceremonies"
     layout: timeline
     rows:
       - ["Wed., Oct. 28", "10 a.m. ET: National Christmas Tree ticket lottery opens"]
@@ -94,8 +95,10 @@ assets:
       - ["Thu., Nov. 5", "Capitol tree tour stop in Arco, Idaho"]
       - ["Thu., Nov. 12", "Lottery winners notified"]
       - ["Fri., Nov. 20", "Capitol tree arrives at the U.S. Capitol, 10 a.m."]
+      - ["Wed., Dec. 2", "5 p.m.: Capitol Christmas Tree lighting ceremony, West Front Lawn"]
       - ["Thu., Dec. 3", "National Christmas Tree lighting ceremony on the Ellipse"]
-    note: "Sources: National Park Service; National Park Foundation; U.S. Capitol Christmas Tree (USDA Forest Service)."
+      - ["Sat., Dec. 5", "Nationwide YouTube premiere; grounds open Dec. 5 to Jan. 1"]
+    note: "Sources: National Park Service; National Park Foundation; Architect of the Capitol; U.S. Capitol Christmas Tree (USDA Forest Service)."
     description: "One-page timeline for the 2026 National Christmas Tree ticket lottery, the Capitol tree tour and the Thursday, Dec. 3 lighting ceremony."
     alt: "Printable National Christmas Tree lighting 2026 timeline with lottery dates and the Dec. 3 ceremony"
 ---
@@ -119,7 +122,7 @@ The NPS says each winner may receive up to five tickets. It also says there is n
 
 ## What time is the ceremony and how can I watch?
 
-The ceremony is hosted by the National Park Foundation and the National Park Service. No ceremony start time, emcee or television broadcaster has been announced. The National Park Foundation says the Dec. 3 ceremony "will premiere nationwide on December 5," a Saturday, on the National Park Foundation's YouTube channel and on other national and local media channels, and it tells viewers to check local listings. Check [thenationaltree.org](https://www.thenationaltree.org/) for updates.
+The ceremony is hosted by the National Park Foundation and the National Park Service. No ceremony start time, emcee or television broadcaster has been announced. The National Park Foundation says the Dec. 3 ceremony "will premiere nationwide on December 5," a Saturday, on the National Park Foundation's YouTube channel and on other national and local media channels, and it tells viewers to check local listings. The foundation also says the grounds are open to the public from Dec. 5, 2026, through Jan. 1, 2027. Check [thenationaltree.org](https://www.thenationaltree.org/) for updates.
 
 ## Is the U.S. Capitol Christmas Tree the same event?
 
@@ -137,6 +140,6 @@ The Architect of the Capitol posted its notice on Nov. 2, 2026. For comparison, 
 
 ## What goes on the printable timeline?
 
-The one-page printable lists seven dates in order: the lottery opening and closing, the winner notices, the Dec. 3 ceremony, two Capitol tree tour stops and the Capitol tree's Nov. 20 arrival. Dates that are not yet announced are left off. For the rest of the month, see our [December 2026 important dates story](/news/december-2026-calendar-printable/), the [Christmas 2026 countdown](/news/christmas-2026-calendar-printable-countdown/) and the [New York holiday calendar with the Rockefeller tree and Macy's parade](/news/nyc-holiday-calendar-2026-rockefeller-tree-macys-parade/).
+The one-page printable lists nine dates in order: the lottery opening and closing, the winner notices, two Capitol tree tour stops, the Capitol tree's Nov. 20 arrival and Dec. 2 lighting ceremony, the Dec. 3 ceremony and the Dec. 5 nationwide premiere. For the rest of the month, see our [December 2026 important dates story](/news/december-2026-calendar-printable/), the [Christmas 2026 countdown](/news/christmas-2026-calendar-printable-countdown/) and the [New York holiday calendar with the Rockefeller tree and Macy's parade](/news/nyc-holiday-calendar-2026-rockefeller-tree-macys-parade/).
 
-Not confirmed in this story: the ceremony start time, the emcee, the television broadcaster and the 2026 Capitol tree lighting date.
+Not confirmed in this story: the Dec. 3 ceremony start time, the emcee and the television broadcaster.
