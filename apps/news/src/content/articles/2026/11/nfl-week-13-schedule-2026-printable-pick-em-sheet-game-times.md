@@ -3,7 +3,7 @@ title: "NFL Week 13 Schedule 2026: Dec. 3-7 Times, Four Byes"
 description: "NFL Week 13 schedule 2026: 14 games from Dec. 3 to 7, with the Ravens, Colts, Raiders and Jets on bye. ET kickoffs, TV channels and a free pick'em sheet."
 type: news
 publishedAt: "2026-11-01T14:44:00-05:00"
-updatedAt: "2026-11-05T09:22:00-05:00"
+updatedAt: "2026-11-28T15:45:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["NFL Week 13 schedule 2026", "NFL Week 13 pick em sheet printable", "NFL Week 13 game times", "NFL Week 13 bye teams 2026"]
@@ -14,6 +14,7 @@ assets:
   card: { top: "Week 13 opens Thu., Dec. 3", big: "8:15 p.m. ET", bottom: "Chiefs at Rams on Prime Video" }
   printable:
     slug: nfl-week-13-pick-em-sheet-2026
+    noKit: "blank pick-em sheet with a score and tiebreaker line for each game; it is a fill-in sheet, not a watch guide or fact table"
     group: nfl-week-13-2026
     title: "NFL Week 13 Pick'em Sheet 2026"
     subtitle: "14 games, Dec. 3 to 7. All times Eastern (EST). Write your pick and the final score."
@@ -36,7 +37,6 @@ assets:
       - ["Mon., Dec. 7 · 8:15 p.m.", "Cowboys at Seahawks (ESPN)  Pick: ______  Score: ______"]
       - ["Tiebreaker · Mon., Dec. 7", "Total points, Cowboys at Seahawks: ______"]
     note: "Source: NFL.com Week 13 schedule; times ET. Byes: Ravens, Colts, Raiders, Jets."
-    inkSaver: true
     description: "A one-page NFL Week 13 2026 pick'em sheet with all 14 games, Eastern Time kickoffs, TV networks, blanks for picks and scores, and a tiebreaker line."
     alt: "Printable NFL Week 13 2026 pick'em sheet listing 14 games with kickoff, network and blanks for picks and scores"
 hero:
@@ -61,6 +61,8 @@ faq:
     a: "NFL.com lists Chiefs at Rams at 8:15 p.m. ET on Thursday, Dec. 3, 2026, on Prime Video."
   - q: "Which teams have a bye in NFL Week 13 2026?"
     a: "NFL.com lists four teams on bye: the Baltimore Ravens, Indianapolis Colts, Las Vegas Raiders and New York Jets."
+  - q: "Can the NFL Week 13 Sunday schedule still change?"
+    a: "No Week 13 Sunday game was flexed by the Nov. 24 deadline, 12 days before Dec. 6, and NFL.com's Week 13 page matches the times in this story."
   - q: "How many games are in NFL Week 13, 2026?"
     a: "NFL.com lists 14 games, so 28 of the 32 teams play."
   - q: "What channel is Monday Night Football in Week 13?"
@@ -75,14 +77,6 @@ downloads:
     alt: "Printable NFL Week 13 2026 pick'em sheet listing 14 games with kickoff, network and blanks for picks and scores"
     pdf: "/news/downloads/nfl-week-13-2026/nfl-week-13-pick-em-sheet-2026.pdf"
     png: "/news/downloads/nfl-week-13-2026/nfl-week-13-pick-em-sheet-2026.png"
-    pages: 1
-  - group: "NFL Week 13 Pick'em Sheet 2026 printables"
-    title: "NFL Week 13 Pick'em Sheet 2026 (ink saver)"
-    description: "A one-page NFL Week 13 2026 pick'em sheet with all 14 games, Eastern Time kickoffs, TV networks, blanks for picks and scores, and a tiebreaker line. Ink-saver version."
-    preview: ../../../../assets/news/nfl-week-13-2026/nfl-week-13-pick-em-sheet-2026-ink.png
-    alt: "Printable NFL Week 13 2026 pick'em sheet listing 14 games with kickoff, network and blanks for picks and scores, ink-saver version"
-    pdf: "/news/downloads/nfl-week-13-2026/nfl-week-13-pick-em-sheet-2026-ink.pdf"
-    png: "/news/downloads/nfl-week-13-2026/nfl-week-13-pick-em-sheet-2026-ink.png"
     pages: 1
 sources:
   - title: "NFL Week 13 Schedule 2026: Games, Times, Matchups & Tickets"
@@ -135,7 +129,7 @@ We computed the CT, MT and PT columns from the ET kickoffs on NFL.com; they are 
 
 ## Week 13 rest after Thanksgiving: Chiefs return in seven days, Bears and Lions in ten
 
-Thanksgiving week left uneven gaps. The Kansas City Chiefs played on Thursday, Nov. 26 and open Week 13 on Thursday, Dec. 3, seven days later. The Los Angeles Rams played Wednesday, Nov. 25 and host them with eight. The Tampa Bay Buccaneers and Carolina Panthers played the Monday game on Nov. 30 and have six days. The Chicago Bears, Detroit Lions, Philadelphia Eagles and Buffalo Bills had 10 days since Thanksgiving, and the Dallas Cowboys and Green Bay Packers 11. The Denver Broncos and Pittsburgh Steelers, who played on Black Friday, Nov. 27, have nine.
+Thanksgiving week left uneven gaps. The Kansas City Chiefs played on Thursday, Nov. 26 and open Week 13 on Thursday, Dec. 3, seven days later. The Los Angeles Rams played Wednesday, Nov. 25 and host them with eight. The Tampa Bay Buccaneers and Carolina Panthers play the Monday game on Nov. 30 and will have six days. The Chicago Bears, Detroit Lions, Philadelphia Eagles and Buffalo Bills had 10 days since Thanksgiving, and the Dallas Cowboys and Green Bay Packers 11. The Denver Broncos and Pittsburgh Steelers, who played on Black Friday, Nov. 27, have nine.
 
 | Team | Previous game | Days of rest | Week 13 game (ET) |
 |---|---|---|---|
@@ -152,7 +146,7 @@ Thanksgiving week left uneven gaps. The Kansas City Chiefs played on Thursday, N
 | Packers | Wed., Nov. 25 at Rams | 11 | Sun., Dec. 6, 1 p.m., at Saints |
 | Cowboys | Thu., Nov. 26 vs. Eagles | 11 | Mon., Dec. 7, 8:15 p.m., at Seahawks |
 
-Days of rest are calendar days between the two dates, counted by us from the NFL.com data.
+Days of rest are calendar days between the two dates, counted by us from the NFL.com data. The Nov. 30 game is still to be played.
 
 ## Which teams are on bye in NFL Week 13?
 

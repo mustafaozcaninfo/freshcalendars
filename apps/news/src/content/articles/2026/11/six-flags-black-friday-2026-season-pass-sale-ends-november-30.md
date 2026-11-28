@@ -1,24 +1,24 @@
 ---
 title: "Six Flags Black Friday 2026: 2027 Passes From $59, Ends Nov. 27"
-description: "Six Flags park pages say the Black Friday deal ends Nov. 27; its release says Nov. 30. Silver Pass price at 12 parks, bring-a-friend dates and a printable."
+description: "Six Flags park pages said the Black Friday deal ends Nov. 27; its release says Nov. 30. Silver Pass price at 12 parks, bring-a-friend dates and a printable."
 type: news
 publishedAt: "2026-11-18T21:26:00-05:00"
-updatedAt: "2026-11-25T16:50:00-05:00"
+updatedAt: "2026-11-28T15:52:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["six flags black friday 2026", "six flags black friday sale 2026", "cedar point black friday 2026", "six flags season pass black friday", "kings island black friday 2026"]
 dateline: "Arlington, Texas"
 assets:
   overlay: true
-  kicker: "Six Flags Black Friday, ends Nov. 27, 2026"
+  kicker: "Six Flags Black Friday, Nov. 27-30, 2026"
   date: "2026-11-27"
-  card: { top: "2027 Silver Pass", big: "From $59", bottom: "Buy by Nov. 27" }
+  card: { top: "2027 Silver Pass", big: "From $59", bottom: "Release: through Nov. 30" }
   printable:
     kit: fact-table
     slug: six-flags-black-friday-2026-silver-pass-prices
     group: six-flags-black-friday-2026
     title: "Six Flags Black Friday 2026 Silver Pass Prices by Park"
-    subtitle: "Silver Pass price at 12 parks, read Nov. 25, 2026; park pages say the sale ends Nov. 27"
+    subtitle: "Silver Pass price at 12 parks, read Nov. 25, 2026; park pages said the sale ends Nov. 27"
     note: "Source: Six Flags Entertainment Corporation release, Nov. 4, 2026, and each park's page on sixflags.com, read Nov. 25, 2026. Plus processing fee of up to $9.99 and applicable taxes; prices can change."
     description: "One-page list of the Six Flags Black Friday 2026 Silver Pass price at 12 parks, cheapest first, with the sale end date."
     alt: "Printable table of Six Flags Black Friday 2026 Silver Pass prices at 12 parks, from $59 to $99"
@@ -39,14 +39,14 @@ assets:
         - { cells: { park: "Six Flags Great Adventure", pass: "$79" }, src: "https://www.sixflags.com/greatadventure/black-friday-deal", quote: "Silver Pass Unlimited Visits & Free Parking $79 /ea*" }
         - { cells: { park: "Cedar Point", pass: "$89" }, src: "https://www.sixflags.com/cedarpoint/black-friday-deal", quote: "Silver Pass Unlimited Visits & Free Parking $89 /ea*" }
         - { cells: { park: "Kings Island", pass: "$99" }, src: "https://www.sixflags.com/kingsisland/season-passes", quote: "Silver Pass Thru Labor Day 2027 $99" }
-      note: "Park pages say Ends 11/27; the Nov. 4 release says through Nov. 30. Knott's Berry Farm and Canada's Wonderland are excluded. Prices can change."
+      note: "Park pages said Ends 11/27; the Nov. 4 release says through Nov. 30. Knott's Berry Farm and Canada's Wonderland are excluded. Prices can change."
       unconfirmed:
         - { label: "Sale start date", why: "Six Flags published no chain-wide start date" }
-        - { label: "Final sale end date", why: "park pages say Nov. 27; the release says Nov. 30" }
+        - { label: "Final sale end date", why: "park pages said Nov. 27; the release says Nov. 30" }
 hero:
   src: ../../../../assets/news/six-flags-black-friday-2026-season-pass-sale-ends-november-30/six-flags-black-friday-2026-season-pass-sale-ends-november-30.webp
   alt: "File photo of the Viper and X2 roller coasters at Six Flags Magic Mountain in Valencia, Calif., for the Six Flags Black Friday 2026 sale"
-  caption: "File photo: the Viper and X2 coasters at Six Flags Magic Mountain, Valencia, Calif., seen from Sky Tower. Park pages say the Black Friday deal ends Nov. 27; the Nov. 4 release says Nov. 30."
+  caption: "File photo: the Viper and X2 coasters at Six Flags Magic Mountain, Valencia, Calif., seen from Sky Tower. Park pages said the Black Friday deal ends Nov. 27; the Nov. 4 release says Nov. 30."
   credit: "Photo: Jeff Turner from Santa Clarita, CA, United States / Wikimedia Commons, cropped, edited"
   license:
     name: "CC BY 2.0"
@@ -55,13 +55,13 @@ hero:
     author: "Jeff Turner from Santa Clarita, CA, United States"
     authorUrl: "https://www.flickr.com/people/40518938@N00"
 summary:
-  - "Six Flags says guests at participating parks can buy a day and get the 2027 spring and summer season included. Park pages read Nov. 25 say Ends 11/27; the Nov. 4 release says Nov. 30."
+  - "Six Flags says guests at participating parks can buy a day and get the 2027 spring and summer season included. Park pages read Nov. 25 said Ends 11/27; the Nov. 4 release says Nov. 30."
   - "On Nov. 25, 2026, the Silver Pass cost $59 at Six Flags New England and $99 at Kings Island; the other 10 parks checked were $65 to $89."
   - "Each new and renewing season pass and new membership gets a free bring-a-friend ticket; use-by dates run from Dec. 31, 2026 to May 31, 2027, depending on the park."
   - "Knott's Berry Farm and Canada's Wonderland are excluded from the offer."
 faq:
   - q: "When does the Six Flags Black Friday sale end?"
-    a: "Park pages read on Nov. 25 show \"Ends 11/27,\" which is Black Friday. The Nov. 4 release says the offer is valid through Nov. 30, and Cedar Point's page still reads \"by 11/30\" for the bring-a-friend ticket. Buy by Nov. 27 to be sure. The release gives no chain-wide start date."
+    a: "Park pages read on Nov. 25 show \"Ends 11/27,\" which is Black Friday. The Nov. 4 release says the offer is valid through Nov. 30, and Cedar Point's page still reads \"by 11/30\" for the bring-a-friend ticket. Nov. 27 has passed; the release's Nov. 30 is Monday. The release gives no chain-wide start date."
   - q: "What does \"buy a day, get the 2027 season\" mean?"
     a: "Six Flags says guests at participating parks can buy a day and get the 2027 spring and summer season included. At Kings Island, Kings Dominion and Carowinds the pass page reads \"Thru Labor Day 2027\"; the Fiesta Texas banner reads \"Get the Year Free.\" Check your park's page for what the pass covers."
   - q: "Does the Silver Pass cover the 2026 holiday events?"
@@ -141,7 +141,7 @@ downloads:
 draft: false
 ---
 
-**Six Flags says guests at participating parks can "buy a day" and get the 2027 spring and summer season included. Park pages read on Nov. 25 say the Black Friday deal "Ends 11/27," while the Nov. 4 release says it is valid through Nov. 30, 2026.** On Nov. 25, the Silver Pass cost $59 at Six Flags New England and $99 at Kings Island, with 10 other parks between $65 and $89 on their own pages. Black Friday is Nov. 27, so buying by then matches both the park pages and the release.
+**Six Flags says guests at participating parks can "buy a day" and get the 2027 spring and summer season included. Park pages read on Nov. 25 said the Black Friday deal "Ends 11/27," while the Nov. 4 release says it is valid through Nov. 30, 2026.** On Nov. 25, the Silver Pass cost $59 at Six Flags New England and $99 at Kings Island, with 10 other parks between $65 and $89 on their own pages. Black Friday was Nov. 27, the date on the park pages; the release's Nov. 30 is Monday.
 
 ## Six Flags Silver Pass price by park, cheapest first
 
@@ -202,14 +202,14 @@ The release also says guests who book two nights at participating Six Flags reso
 
 ## Which Six Flags parks have holiday events this season?
 
-The release lists Holiday in the Park at Great Adventure and Over Georgia from Nov. 21, 2026, to Jan. 3, 2027, and WinterFest at Carowinds from Nov. 27 to Jan. 3. The full list is in [Six Flags Holiday in the Park 2026 dates by park](/news/six-flags-holiday-in-the-park-2026-dates-by-park/).
+The release lists Holiday in the Park at Great Adventure and Over Georgia from Nov. 21, 2026, to Jan. 3, 2027, and WinterFest at Carowinds from Nov. 27 to Jan. 3. Both events have started and run to Jan. 3. The full list is in [Six Flags Holiday in the Park 2026 dates by park](/news/six-flags-holiday-in-the-park-2026-dates-by-park/).
 
 ## What has Six Flags not announced?
 
-- A chain-wide start date for the sale, and one end date: park pages say Nov. 27, the release says Nov. 30; Kings Island's page says "Buy between 11/2 and 11/30."
+- A chain-wide start date for the sale, and one end date: park pages said Nov. 27, the release says Nov. 30; Kings Island's page says "Buy between 11/2 and 11/30."
 - Whether a Silver Pass bought now covers 2026 holiday events.
 
-For other Black Friday deadlines, see the [cruise Black Friday 2026 dates](/news/cruise-black-friday-2026-princess-cunard-royal-caribbean-dates/) and the [Cyber Monday 2026 date and sale start times](/news/cyber-monday-2026-date-sale-start-times-by-store/). Black Friday's date is on the [when is Black Friday page](/when-is/black-friday/), and the [November 2026 calendar](/november-calendars.html) has room to mark Nov. 27.
+For other Black Friday deadlines, see the [cruise Black Friday 2026 dates](/news/cruise-black-friday-2026-princess-cunard-royal-caribbean-dates/) and the [Cyber Monday 2026 date and sale start times](/news/cyber-monday-2026-date-sale-start-times-by-store/). Black Friday's date is on the [when is Black Friday page](/when-is/black-friday/), and the [November 2026 calendar](/november-calendars.html) has room to mark Nov. 30.
 
 ## Print the Six Flags Silver Pass prices
 

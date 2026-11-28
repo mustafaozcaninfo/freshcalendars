@@ -3,7 +3,7 @@ title: "SNL Hosts December 2026: Amanda Seyfried and Don Toliver Dec. 5"
 description: "Saturday Night Live hosts in December 2026: Amanda Seyfried Dec. 5, Robert De Niro Dec. 12, Timothée Chalamet Dec. 19, per NBC. Plus a printable."
 type: news
 publishedAt: "2026-11-20T06:10:00-05:00"
-updatedAt: "2026-11-28T09:20:00-05:00"
+updatedAt: "2026-11-28T15:53:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["snl host december 5 2026", "snl hosts december 2026", "who is hosting snl", "is snl new tonight"]
@@ -44,10 +44,10 @@ summary:
   - "Amanda Seyfried hosts Saturday Night Live (SNL) for the first time on Saturday, Dec. 5, 2026, with Don Toliver making his SNL debut as musical guest, per TheWrap and TVLine."
   - "The cold open starts at 11:30 p.m. ET (10:30 p.m. CT, 8:30 p.m. PT) on NBC, with a live stream on Peacock."
   - "NBC named the last two 2026 hosts on Nov. 23: Robert De Niro with Slayyyter on Dec. 12, and Timothée Chalamet with Charli xcx on Dec. 19."
-  - "No new episode has been announced for Nov. 21 or Nov. 28, and no source lists a Dec. 26 episode."
+  - "NBC had not announced a new episode for Nov. 21 and has announced none for Saturday, Nov. 28, and no source lists a Dec. 26 episode."
 faq:
-  - q: "Is SNL new tonight, Nov. 21 or Nov. 28, 2026?"
-    a: "NBC has not announced a new episode for either Saturday. Music Times reported there will be none on Nov. 21 or Nov. 28; NBC has not said anything about either date."
+  - q: "Is SNL new tonight, Saturday, Nov. 28, 2026?"
+    a: "As of Nov. 28, NBC had not announced a new episode for Nov. 21 or Nov. 28. Music Times reported there would be none on either date; NBC had not said anything about either date."
   - q: "Who hosts SNL on Dec. 12 and Dec. 19, 2026?"
     a: "NBC announced on Nov. 23, 2026 that Robert De Niro hosts Dec. 12 with musical guest Slayyyter, and Timothée Chalamet hosts Dec. 19 with Charli xcx. TheWrap says Dec. 19 is the last episode of the year."
   - q: "Is Amanda Seyfried a first-time SNL host?"
@@ -139,9 +139,9 @@ TVLine says the cold open "begins at 11:30 p.m. ET, which is 10:30 p.m. CT or 8:
 | Mountain (MT) | 9:30 p.m. |
 | Pacific (PT) | 8:30 p.m. |
 
-## Is SNL new on Nov. 21, Nov. 28, Dec. 12 and Dec. 19?
+## Is SNL new on Nov. 28, and who hosts Dec. 12 and Dec. 19?
 
-NBC has not announced a new episode for Nov. 21 or Nov. 28, and has not said whether the show is off those nights. Music Times reports "There will be no new episode on November 21 or November 28." TVLine wrote on Nov. 14 that "It's possible the show may take a break until after Thanksgiving." The 2026 Thanksgiving date is on the [when is Thanksgiving page](/when-is/thanksgiving/).
+As of Nov. 28, NBC had not announced a new episode for Nov. 21 or Nov. 28, and had not said whether the show was off those nights. Music Times reported "There will be no new episode on November 21 or November 28." TVLine wrote on Nov. 14 that "It's possible the show may take a break until after Thanksgiving." The 2026 Thanksgiving date is on the [when is Thanksgiving page](/when-is/thanksgiving/).
 
 NBC announced the last two hosts of 2026 on Nov. 23. NBC Insider lists "Dec 12 | Robert De Niro | Slayyyter" and "Dec 19 | Timothée Chalamet | Charli xcx," and says De Niro "will host Saturday Night Live for his fourth time" and Chalamet "will make his fourth turn hosting SNL." NBC Insider's musical guest page calls Slayyyter's turn a "First-ever SNL Musical Guest appearance" and Charli xcx's a "Fourth Musical Guest appearance." TheWrap wrote that Chalamet "will host the last episode of the year on Dec. 19" with Charli xcx as musical guest. LateNighter also reported both hosts on Nov. 23.
 
@@ -149,8 +149,8 @@ No source we checked lists a Dec. 26 episode, and no January 2027 return date is
 
 | Date | Host | Musical guest | Status on Nov. 28, 2026 |
 |---|---|---|---|
-| Sat., Nov. 21 | None announced | None announced | No new episode announced |
-| Sat., Nov. 28 | None announced | None announced | No new episode announced |
+| Sat., Nov. 21 | None announced | None announced | No new episode was announced |
+| Sat., Nov. 28 (today) | None announced | None announced | No new episode announced |
 | Sat., Dec. 5 | Amanda Seyfried | Don Toliver | Confirmed by TheWrap and TVLine |
 | Sat., Dec. 12 | Robert De Niro | Slayyyter | Announced by NBC on Nov. 23 |
 | Sat., Dec. 19 | Timothée Chalamet | Charli xcx | Announced by NBC on Nov. 23; last episode of 2026 per TheWrap |
