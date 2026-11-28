@@ -29,7 +29,7 @@ export const BF_HOURS: [string, string, "2026" | "2025"][] = [
 ];
 /** [store, Christmas Eve closing, source year]. */
 export const XMAS_EVE: [string, string, "2026" | "2025"][] = [
-  ["Home Depot", "5 p.m.", "2026"], ["Walmart", "6 p.m.", "2025"], ["Sam's Club", "6 p.m.", "2025"], ["Costco", "5 p.m.", "2025"],
+  ["Home Depot", "5 p.m.", "2026"], ["Walmart", "6 p.m.", "2026"], ["Sam's Club", "6 p.m.", "2025"], ["Costco", "5 p.m.", "2025"],
   ["H-E-B", "8 p.m.", "2025"], ["Trader Joe's", "5 p.m.", "2025"], ["Target", "8 p.m.", "2026"], ["Whole Foods", "Varies by store", "2025"],
 ];
 
@@ -90,7 +90,7 @@ function christmasEve(fonts: string, t: Theme): string {
       <h2>Christmas Day plan</h2><table class="lines"><tbody>${["Morning", "Midday", "Dinner", "Calls and visits"].map((x) => `<tr><td class="s" style="width:34%">${x}</td><td></td></tr>`).join("")}</tbody></table></div>
       <div><h2>Last errands</h2><ul class="chk">${["Pick up the last gifts (by the store's closing time)", "Batteries, tape, gift bags and wrapping paper", "Groceries for Christmas Eve and Christmas Day", "Prescriptions refilled before the holiday", "Gas in the car; cash for tips", "Gift receipts in an envelope", "Holiday cards for anyone missed", "Charge phones, cameras and new devices"].map((x) => `<li>${x}</li>`).join("")}</ul>
       <h2>My own list</h2><table class="lines"><tbody>${Array.from({ length: 9 }, () => "<tr><td></td><td style='width:24%'></td></tr>").join("")}</tbody></table></div></div>
-    <p class="note">Home Depot 2026 hours from its newsroom; the others are 2025 Christmas Eve hours as reported by Spectrum News on Dec. 23, 2025, and will be updated when 2026 hours are announced. Hours vary by location. USPS 2026 holiday shipping deadlines; NYSE 2026 calendar.</p>
+    <p class="note">Home Depot, Walmart and Target 2026 hours from each chain's own pages; the others are 2025 Christmas Eve hours as reported by Spectrum News on Dec. 23, 2025, and will be updated when 2026 hours are announced. Hours vary by location. USPS 2026 holiday shipping deadlines; NYSE 2026 calendar.</p>
     <div class="foot">Free printable from Fresh Calendars · freshcalendars.com/news/christmas-eve-christmas-day-2026-store-hours/</div></section>`;
   return doc(fonts, LETTER, css(t, c), [page]);
 }

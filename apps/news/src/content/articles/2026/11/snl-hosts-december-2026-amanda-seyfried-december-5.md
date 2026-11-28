@@ -1,9 +1,9 @@
 ---
 title: "SNL Hosts December 2026: Amanda Seyfried and Don Toliver Dec. 5"
-description: "Amanda Seyfried hosts Saturday Night Live on Dec. 5, 2026 with Don Toliver. All season 52 hosts so far, times by zone and a free printable tracker."
+description: "Saturday Night Live hosts in December 2026: Amanda Seyfried Dec. 5, Robert De Niro Dec. 12, Timothée Chalamet Dec. 19, per NBC. Plus a printable."
 type: news
 publishedAt: "2026-11-20T06:10:00-05:00"
-updatedAt: "2026-11-20T06:10:00-05:00"
+updatedAt: "2026-11-28T09:20:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["snl host december 5 2026", "snl hosts december 2026", "who is hosting snl", "is snl new tonight"]
@@ -17,18 +17,18 @@ assets:
     slug: snl-december-2026-host-tracker
     group: snl-season-52-2026
     title: "SNL December 2026 Host Tracker"
-    subtitle: "Dec. 5 with Amanda Seyfried and Don Toliver, plus space for Dec. 12 and Dec. 19"
-    note: "Source: TheWrap and TVLine, Nov. 14-15, 2026, for the date; TVLine, Nov. 14, 2026, for the air time. Central, Mountain and Pacific times are computed from the Eastern Time start. NBC can change an episode."
-    description: "One-page tracker for Saturday Night Live in December 2026: the Dec. 5 host and musical guest with times in four U.S. zones and blanks for Dec. 12 and Dec. 19."
-    alt: "Printable Saturday Night Live December 2026 host tracker with Dec. 5 times in four zones"
+    subtitle: "Dec. 5 Amanda Seyfried, Dec. 12 Robert De Niro, Dec. 19 Timothée Chalamet"
+    note: "Source: TheWrap and TVLine, Nov. 14-15, 2026, for Dec. 5; NBC Insider, Nov. 23, 2026, for Dec. 12 and Dec. 19; TVLine, Nov. 14, 2026, for the air time. Central, Mountain and Pacific times are computed from the Eastern Time start. NBC can change an episode."
+    description: "One-page tracker for Saturday Night Live in December 2026: the Dec. 5, Dec. 12 and Dec. 19 hosts and musical guests, with Dec. 5 times in four U.S. zones."
+    alt: "Printable Saturday Night Live December 2026 host tracker with Dec. 5, Dec. 12 and Dec. 19 hosts and Dec. 5 times in four zones"
     data:
       pick: false
       events:
         - { start: "2026-12-05T23:30-05:00", title: "Saturday Night Live: Amanda Seyfried hosts", detail: "Musical guest Don Toliver", channel: "NBC", stream: "Peacock", airing: live, src: 2, quote: ["will make her \"SNL\" hosting debut on Saturday, December 5.", "begins at 11:30 p.m. ET"] }
-      fill: { title: "Fill in when NBC announces", labels: ["Dec. 12 host", "Dec. 12 musical guest", "Dec. 19 host", "Dec. 19 musical guest"] }
+      fill: { title: "Announced by NBC on Nov. 23, 2026", labels: ["Dec. 12: Robert De Niro, with Slayyyter", "Dec. 19: Timothée Chalamet, with Charli xcx"] }
       unconfirmed:
-        - { label: "Nov. 21 and Nov. 28 episodes", why: "NBC had not announced a new episode for either Saturday as of Nov. 20, 2026" }
-        - { label: "Dec. 12 and Dec. 19 host and musical guest", why: "not yet announced as of Nov. 20, 2026" }
+        - { label: "Nov. 21 and Nov. 28 episodes", why: "NBC had not announced a new episode for either Saturday as of Nov. 28, 2026" }
+        - { label: "Dec. 26 episode and January 2027 return", why: "no source lists an episode for Dec. 26 or a return date, as of Nov. 28, 2026" }
 hero:
   src: ../../../../assets/news/snl-hosts-december-2026-amanda-seyfried-december-5/snl-hosts-december-2026-amanda-seyfried-december-5.webp
   alt: "SNL hosts December 2026: 30 Rockefeller Plaza lit at night, seen from the Channel Gardens in New York, home of NBC and Saturday Night Live"
@@ -41,20 +41,28 @@ hero:
     author: "Kai Pilger"
     authorUrl: "https://commons.wikimedia.org/w/index.php?title=User:Xlayor&action=edit&redlink=1"
 summary:
-  - "Amanda Seyfried hosts Saturday Night Live (SNL) on Saturday, Dec. 5, 2026, with Don Toliver as musical guest, per TheWrap and TVLine."
-  - "It is Seyfried's hosting debut and Toliver's first time performing on SNL, TheWrap reported."
+  - "Amanda Seyfried hosts Saturday Night Live (SNL) for the first time on Saturday, Dec. 5, 2026, with Don Toliver making his SNL debut as musical guest, per TheWrap and TVLine."
   - "The cold open starts at 11:30 p.m. ET (10:30 p.m. CT, 8:30 p.m. PT) on NBC, with a live stream on Peacock."
-  - "No new episode has been announced for Nov. 21 or Nov. 28, and hosts for Dec. 12 and Dec. 19 are not yet announced."
+  - "NBC named the last two 2026 hosts on Nov. 23: Robert De Niro with Slayyyter on Dec. 12, and Timothée Chalamet with Charli xcx on Dec. 19."
+  - "No new episode has been announced for Nov. 21 or Nov. 28, and no source lists a Dec. 26 episode."
 faq:
   - q: "Is SNL new tonight, Nov. 21 or Nov. 28, 2026?"
     a: "NBC has not announced a new episode for either Saturday. Music Times reported there will be none on Nov. 21 or Nov. 28; NBC has not said anything about either date."
   - q: "Who hosts SNL on Dec. 12 and Dec. 19, 2026?"
-    a: "Not yet announced. Music Times wrote that more episodes are expected on those dates, but no host or musical guest has been named."
+    a: "NBC announced on Nov. 23, 2026 that Robert De Niro hosts Dec. 12 with musical guest Slayyyter, and Timothée Chalamet hosts Dec. 19 with Charli xcx. TheWrap says Dec. 19 is the last episode of the year."
   - q: "Is Amanda Seyfried a first-time SNL host?"
     a: "Yes. TheWrap and TVLine both call Dec. 5 her hosting debut, and Music Times counts her as season 52's fourth first-time host."
   - q: "How can I watch SNL without cable?"
     a: "TVLine says the show airs on NBC and streams live on Peacock. Peacock lists Saturdays at 11:30 p.m. ET and 8:30 p.m. PT, live coast to coast."
 sources:
+  - title: "Timothée Chalamet and Charli XCX Team Up for Final 'SNL' Episode of the Year"
+    url: "https://www.thewrap.com/creative-content/tv-shows/snl-timothee-chalamet-host-charli-xcx-musical-guest/"
+    publisher: "TheWrap"
+    date: "2026-11-23"
+  - title: "Robert De Niro, Timothée Chalamet to Host SNL's Final Two Episodes of 2026"
+    url: "https://latenighter.com/news/snl-robert-de-niro-timothee-chalamet-december-2026/"
+    publisher: "LateNighter"
+    date: "2026-11-23"
   - title: "'SNL' Taps Amanda Seyfried to Host Next Season 52 Episode"
     url: "https://thewrap.com/creative-content/tv-shows/snl-amanda-seyfried-host-don-toliver-musical-guest/"
     publisher: "TheWrap"
@@ -85,11 +93,11 @@ sources:
   - title: "Every Host of Saturday Night Live Season 52 for 2026-2027"
     url: "https://www.nbc.com/nbc-insider/every-season-52-snl-host-2026-2027"
     publisher: "NBC Insider"
-    date: "2026-11-14"
+    date: "2026-11-23"
   - title: "Get to Know Every Musical Guest of Saturday Night Live Season 52"
     url: "https://www.nbc.com/nbc-insider/every-snl-musical-guest-season-52"
     publisher: "NBC Insider"
-    date: "2026-11-14"
+    date: "2026-11-23"
   - title: "'SNL' Taps Josh O'Connor and Ariana Grande to Host December Episodes"
     url: "https://www.thewrap.com/snl-hosts-december-josh-oconnor-ariana-grande"
     publisher: "TheWrap"
@@ -103,16 +111,16 @@ related: [snl-hosts-november-2026-halloween-episode-inde-navarrette-schedule]
 downloads:
   - group: "SNL December 2026 Host Tracker printables"
     title: "SNL December 2026 Host Tracker"
-    description: "One-page tracker for Saturday Night Live in December 2026: the Dec. 5 host and musical guest with times in four U.S. zones and blanks for Dec. 12 and Dec. 19."
+    description: "One-page tracker for Saturday Night Live in December 2026: the Dec. 5, Dec. 12 and Dec. 19 hosts and musical guests, with Dec. 5 times in four U.S. zones."
     preview: ../../../../assets/news/snl-season-52-2026/snl-december-2026-host-tracker.png
-    alt: "Printable Saturday Night Live December 2026 host tracker with Dec. 5 times in four zones"
+    alt: "Printable Saturday Night Live December 2026 host tracker with Dec. 5, Dec. 12 and Dec. 19 hosts and Dec. 5 times in four zones"
     pdf: "/news/downloads/snl-season-52-2026/snl-december-2026-host-tracker.pdf"
     png: "/news/downloads/snl-season-52-2026/snl-december-2026-host-tracker.png"
     pages: 1
 draft: false
 ---
 
-**Amanda Seyfried hosts Saturday Night Live (SNL) on Saturday, Dec. 5, 2026, with Don Toliver as musical guest, according to TheWrap and TVLine.** The cold open starts at 11:30 p.m. ET on NBC. The tables below add the full season 52 host list, the December calendar with each date's status, and last December's hosts for comparison. A free printable tracker follows.
+**Amanda Seyfried hosts Saturday Night Live (SNL) on Saturday, Dec. 5, 2026, with Don Toliver as musical guest, according to TheWrap and TVLine.** NBC named the last two hosts of 2026 on Nov. 23: Robert De Niro on Dec. 12 and Timothée Chalamet on Dec. 19. The cold open starts at 11:30 p.m. ET on NBC. The tables add the season 52 host list, the December calendar with each date's status, and last December's hosts for comparison. A free printable tracker follows.
 
 ## Who hosts SNL on Dec. 5, 2026?
 
@@ -135,19 +143,22 @@ TVLine says the cold open "begins at 11:30 p.m. ET, which is 10:30 p.m. CT or 8:
 
 NBC has not announced a new episode for Nov. 21 or Nov. 28, and has not said whether the show is off those nights. Music Times reports "There will be no new episode on November 21 or November 28." TVLine wrote on Nov. 14 that "It's possible the show may take a break until after Thanksgiving." The 2026 Thanksgiving date is on the [when is Thanksgiving page](/when-is/thanksgiving/).
 
-For Dec. 12 and Dec. 19, no host or musical guest is announced. Music Times says more episodes "are expected" on those dates; NBC has not confirmed them in the sources we checked on Nov. 20, 2026.
+NBC announced the last two hosts of 2026 on Nov. 23. NBC Insider lists "Dec 12 | Robert De Niro | Slayyyter" and "Dec 19 | Timothée Chalamet | Charli xcx," and says De Niro "will host Saturday Night Live for his fourth time" and Chalamet "will make his fourth turn hosting SNL." NBC Insider's musical guest page calls Slayyyter's turn a "First-ever SNL Musical Guest appearance" and Charli xcx's a "Fourth Musical Guest appearance." TheWrap wrote that Chalamet "will host the last episode of the year on Dec. 19" with Charli xcx as musical guest. LateNighter also reported both hosts on Nov. 23.
 
-| Date | Host | Musical guest | Status on Nov. 20, 2026 |
+No source we checked lists a Dec. 26 episode, and no January 2027 return date is announced.
+
+| Date | Host | Musical guest | Status on Nov. 28, 2026 |
 |---|---|---|---|
 | Sat., Nov. 21 | None announced | None announced | No new episode announced |
 | Sat., Nov. 28 | None announced | None announced | No new episode announced |
 | Sat., Dec. 5 | Amanda Seyfried | Don Toliver | Confirmed by TheWrap and TVLine |
-| Sat., Dec. 12 | Not yet announced | Not yet announced | Not yet announced |
-| Sat., Dec. 19 | Not yet announced | Not yet announced | Not yet announced |
+| Sat., Dec. 12 | Robert De Niro | Slayyyter | Announced by NBC on Nov. 23 |
+| Sat., Dec. 19 | Timothée Chalamet | Charli xcx | Announced by NBC on Nov. 23; last episode of 2026 per TheWrap |
+| Sat., Dec. 26 | None announced | None announced | No episode listed |
 
 ## Who has hosted SNL season 52 so far?
 
-NBC Insider's host and musical guest guides list these six episodes. TVLine counts John Mulaney's Nov. 14 turn as his seventh time hosting. More on the first three months is in the [November 2026 SNL host story](/news/snl-hosts-november-2026-halloween-episode-inde-navarrette-schedule/).
+NBC Insider's host and musical guest guides list these six episodes so far, plus the three December dates. TVLine counts John Mulaney's Nov. 14 turn as his seventh time hosting. More on the first three months is in the [November 2026 SNL host story](/news/snl-hosts-november-2026-halloween-episode-inde-navarrette-schedule/).
 
 | Date | Host | Musical guest |
 |---|---|---|
@@ -158,6 +169,8 @@ NBC Insider's host and musical guest guides list these six episodes. TVLine coun
 | Sat., Nov. 7 | Druski | The Strokes |
 | Sat., Nov. 14 | John Mulaney | Phoebe Bridgers |
 | Sat., Dec. 5 | Amanda Seyfried | Don Toliver |
+| Sat., Dec. 12 | Robert De Niro | Slayyyter |
+| Sat., Dec. 19 | Timothée Chalamet | Charli xcx |
 
 ## Who hosted SNL in December 2025?
 
@@ -171,8 +184,8 @@ Last year, TheWrap reported on Nov. 17, 2025 that Josh O'Connor and Ariana Grand
 
 ## Print the SNL December 2026 host tracker
 
-The one-page sheet shows the Dec. 5 episode with times in four U.S. zones and leaves lines for the Dec. 12 and Dec. 19 host and musical guest. It also lists Nov. 21 and Nov. 28 as no new episode announced. Keep it next to the [December 2026 printable calendar](/december-calendars.html) and the [November 2026 printable calendar](/november-calendars.html).
+The one-page sheet shows the Dec. 5, Dec. 12 and Dec. 19 episodes with hosts, musical guests and times in four U.S. zones. It also lists Nov. 21 and Nov. 28 as no new episode announced. Keep it next to the [December 2026 printable calendar](/december-calendars.html) and the [November 2026 printable calendar](/november-calendars.html).
 
 ## Sources and recheck
 
-The Dec. 5 lineup rests on two newsrooms, TheWrap and TVLine. NBC Insider's season 52 guides supply the earlier episodes. We checked the sources on Nov. 20, 2026. Hosts and dates can change, and this story will change with them.
+The Dec. 5 lineup rests on two newsrooms, TheWrap and TVLine. NBC Insider's season 52 guides supply the earlier episodes. The Dec. 12 and Dec. 19 lineups come from NBC Insider (updated Nov. 23, 2026), backed by TheWrap and LateNighter. We checked the sources on Nov. 28, 2026. Hosts and dates can change, and this story will change with them.
