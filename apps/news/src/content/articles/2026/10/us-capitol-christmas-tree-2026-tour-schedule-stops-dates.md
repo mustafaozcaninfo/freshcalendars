@@ -1,9 +1,9 @@
 ---
 title: "Capitol Christmas Tree 2026 Schedule: 21 Stops, Oct. 29 to Nov. 19"
-description: "Capitol Christmas Tree 2026: Joint Base Andrews is today, Nov. 19, and arrival at the Capitol is Nov. 20 at 10 a.m. All 21 stops, times and a printable."
+description: "The 2026 Capitol Christmas Tree lighting is Wed., Dec. 2, 5 p.m. ET on the West Front Lawn. The tree arrived Nov. 20. All 21 tour stops and a printable."
 type: news
 publishedAt: "2026-10-31T15:45:00-04:00"
-updatedAt: "2026-11-19T01:42:00-05:00"
+updatedAt: "2026-11-28T15:29:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["Capitol Christmas Tree 2026 tour schedule", "Capitol Christmas Tree 2026 stops", "Capitol Christmas Tree tour near me", "2026 Capitol Christmas Tree Idaho"]
@@ -11,7 +11,7 @@ dateline: "Kamiah, Idaho"
 hero:
   src: ../../../../assets/news/us-capitol-christmas-tree-2026-tour-schedule-stops-dates/us-capitol-christmas-tree-2026-tour-schedule-stops-dates.webp
   alt: "Capitol Christmas Tree lit at dusk on the West Front Lawn of the U.S. Capitol, the destination of the 2026 tour"
-  caption: "File photo of an earlier Capitol Christmas Tree at dusk on the West Lawn. The 2026 tree, a 76-foot Engelmann spruce from Idaho, is on a 21-stop tour."
+  caption: "File photo of an earlier Capitol Christmas Tree at dusk on the West Lawn. The 2026 tree is a 76-foot Engelmann spruce from Idaho that toured 21 stops."
   credit: "Photo: Sdkb / Wikimedia Commons, cropped, edited"
   license:
     name: "CC BY-SA 4.0"
@@ -20,20 +20,20 @@ hero:
     author: "Sdkb"
     authorUrl: "https://commons.wikimedia.org/wiki/User:Sdkb"
 summary:
-  - "The last of the 21 stops on the 2026 U.S. Capitol Christmas Tree tour is today, Thu., Nov. 19, at Joint Base Andrews, Maryland (military ID access only). The tree stopped in Richmond, Indiana (Sat., Nov. 14), Morgantown, West Virginia (Mon., Nov. 16), and Hagerstown, Maryland, and Littlestown, Pennsylvania (both Tue., Nov. 17)."
-  - "The tour began Oct. 29 in Grangeville, Idaho; the project's events page lists a time and venue for every stop from Lewiston on, such as Richmond, 5 to 7 p.m. ET at 814 E. Main St."
-  - "The Architect of the Capitol (AOC) lists the tree's arrival at the Capitol for Fri., Nov. 20 at 10 a.m. The lighting ceremony date is still to be announced."
+  - "The Architect of the Capitol (AOC) says the 2026 Capitol Christmas Tree lighting ceremony begins at 5 p.m. on Wed., Dec. 2, on the West Front Lawn of the U.S. Capitol. The tree is then lit from dusk until 11 p.m. each evening through early January 2027."
+  - "The tree arrived at the Capitol on Fri., Nov. 20. The 21-stop tour began Oct. 29 in Grangeville, Idaho, and ended with a stop scheduled for Nov. 19 at Joint Base Andrews, Maryland."
+  - "Visiting the tree is free and open to the public; no ticket is required. The AOC has not announced who lights it, and the ornament count is not announced."
 faq:
-  - q: "Where is the Capitol Christmas Tree on Thu., Nov. 19, 2026?"
-    a: "At Joint Base Andrews, Maryland, today, Nov. 19, for the last stop of the tour; access is for military ID holders only. The tree stopped in Richmond, Indiana, on Saturday, Nov. 14, Morgantown, West Virginia, on Monday, Nov. 16, and Hagerstown, Maryland, and Littlestown, Pennsylvania, on Tuesday, Nov. 17. It arrives at the U.S. Capitol on Friday, Nov. 20, at 10 a.m."
+  - q: "When is the 2026 Capitol Christmas Tree lighting?"
+    a: "On Wednesday, Dec. 2, 2026, beginning at 5 p.m. ET (Washington, D.C. time), during a ceremony on the West Front Lawn of the U.S. Capitol, according to the AOC page \"The 2026 Capitol Christmas Tree Arrival and Lighting Ceremonies.\" The tree is then lit from dusk until 11 p.m. each evening through early January 2027."
+  - q: "Where is the Capitol Christmas Tree now?"
+    a: "On the West Front Lawn of the U.S. Capitol in Washington, D.C. It arrived on Friday, Nov. 20, 2026, according to the AOC. The tour's last stop was scheduled for Thursday, Nov. 19, at Joint Base Andrews, Maryland (military ID access only); the project's events page lists Littlestown, Pennsylvania, on Nov. 17 as its last stop with a time and venue."
   - q: "Where did the 2026 Capitol Christmas Tree come from?"
     a: "The Architect of the Capitol (AOC) lists the 2026 tree as a 76-foot Engelmann spruce from the Nez Perce-Clearwater National Forests in Idaho."
   - q: "Is the Capitol Christmas Tree tour free?"
-    a: "The route announcement says festivities are free and open to the public. Joint Base Andrews, Maryland, is open to military ID holders only."
+    a: "Yes. The route announcement said festivities at the stops were free and open to the public, and the AOC says visiting the tree at the Capitol is free, with no ticket required. Joint Base Andrews, Maryland, was open to military ID holders only."
   - q: "What time does the tree arrive at each stop?"
-    a: "The project's events page lists a two-hour window for each stop. The most recent ones were Richmond, Nov. 14, 5 to 7 p.m. ET; Morgantown, Nov. 16, 5 to 7 p.m. ET; Hagerstown, Nov. 17, 11 a.m. to 1 p.m. ET; and Littlestown, Nov. 17, 4 to 6 p.m. ET. No time is listed for Joint Base Andrews."
-  - q: "When is the 2026 Capitol Christmas Tree lighting?"
-    a: "Not yet announced. The AOC page \"Coming Soon: the 2026 Capitol Christmas Tree\" says the tree arrives at the Capitol on Friday, Nov. 20, 2026 at 10 a.m. and lists the ceremony date as to be announced. Once lit, the tree stays lit from dusk until 11 p.m. each evening through early January 2027."
+    a: "The project's events page lists a two-hour window for each stop. The last ones listed were Richmond, Nov. 14, 5 to 7 p.m. ET; Morgantown, Nov. 16, 5 to 7 p.m. ET; Hagerstown, Nov. 17, 11 a.m. to 1 p.m. ET; and Littlestown, Nov. 17, 4 to 6 p.m. ET. No time is listed for Joint Base Andrews."
   - q: "Is this the same as the National Christmas Tree?"
     a: "No. The National Christmas Tree is lit on the Ellipse near the White House; the Capitol tree goes to the West Lawn of the U.S. Capitol Building."
 sources:
@@ -52,10 +52,10 @@ sources:
   - title: "U.S. Capitol Christmas Tree"
     url: "https://www.aoc.gov/christmas"
     publisher: "Architect of the Capitol"
-  - title: "Coming Soon: the 2026 Capitol Christmas Tree"
+  - title: "The 2026 Capitol Christmas Tree Arrival and Lighting Ceremonies"
     url: "https://www.aoc.gov/about-us/news-notices/capitol-christmas-tree-dates"
     publisher: "Architect of the Capitol"
-    date: "2026-11-13"
+    date: "2026-11-20"
   - title: "2026 U.S. Capitol Christmas Tree selected from Nez Perce-Clearwater National Forests"
     url: "https://www.fs.usda.gov/r01/nezperce-clearwater/newsroom/releases/2026-us-capitol-christmas-tree-selected-nez-perce"
     publisher: "USDA Forest Service, Nez Perce-Clearwater National Forests"
@@ -80,14 +80,14 @@ downloads:
 draft: false
 assets:
   overlay: true
-  kicker: "Capitol Christmas Tree · Nov. 19, 2026"
-  date: "2026-11-19"
-  card: { top: "Capitol tree tour, 21 stops", big: "Ends Thu., Nov. 19", bottom: "Joint Base Andrews, Maryland" }
+  kicker: "Capitol Christmas Tree · Dec. 2, 2026"
+  date: "2026-12-02"
+  card: { top: "Capitol tree lighting, 5 p.m. ET", big: "Wed., Dec. 2", bottom: "West Front Lawn, Washington, D.C." }
   printable:
     slug: capitol-christmas-tree-tour-tracker-2026
     group: capitol-christmas-tree-2026
     title: "Capitol Christmas Tree Tour Tracker 2026"
-    subtitle: "All 21 tour stops by date; tick each one you visit"
+    subtitle: "All 21 tour stops by date; lighting Wed., Dec. 2, 5 p.m. ET"
     layout: list
     noKit: "Dated tour-stop tracker with a tick box per stop; no planner, deadline or watch-guide data fits."
     rows:
@@ -111,28 +111,30 @@ assets:
       - ["Mon., Nov. 16", "Morgantown, West Virginia"]
       - ["Tue., Nov. 17", "Hagerstown, Maryland"]
       - ["Tue., Nov. 17", "Littlestown, Pennsylvania"]
-      - ["Thu., Nov. 19", "Joint Base Andrews, Maryland (military ID access only)"]
-    note: "Source: U.S. Capitol Christmas Tree (uscapitolchristmastree.com), route announcement of Oct. 1, 2026; Architect of the Capitol. Times and venues: events page at uscapitolchristmastree.com."
+      - ["Thu., Nov. 19", "Joint Base Andrews, Maryland (military ID access only; scheduled)"]
+    note: "Source: U.S. Capitol Christmas Tree (uscapitolchristmastree.com), route announcement of Oct. 1, 2026; Architect of the Capitol (lighting: Wed., Dec. 2, 5 p.m., West Front Lawn). Times and venues: events page at uscapitolchristmastree.com."
     description: "One-page tracker of the 21 stops on the 2026 U.S. Capitol Christmas Tree tour, by date and town, with a Done box for each stop."
     alt: "Printable Capitol Christmas Tree 2026 tour tracker listing 21 stops from Grangeville, Idaho, to Joint Base Andrews, Maryland"
 ---
 
-The U.S. Capitol Christmas Tree makes its last tour stop today, Thursday, Nov. 19, at Joint Base Andrews, Maryland (military ID access only). The Architect of the Capitol (AOC) lists its arrival at the Capitol for Friday, Nov. 20, at 10 a.m.; the lighting ceremony date is to be announced. Before that, the tree stopped in Richmond, Indiana, on Saturday, Nov. 14, Morgantown, West Virginia, on Monday, Nov. 16, and Hagerstown, Maryland, and Littlestown, Pennsylvania, on Tuesday, Nov. 17. Below are today's stop and the arrival, the 20 stops already made with times and venues, and a one-page printable tracker.
+The 2026 U.S. Capitol Christmas Tree lighting ceremony begins at 5 p.m. ET on Wednesday, Dec. 2, on the West Front Lawn of the U.S. Capitol, according to the Architect of the Capitol (AOC). The tree arrived at the Capitol on Friday, Nov. 20, after a 21-stop tour that began Oct. 29 in Grangeville, Idaho; the last stop was scheduled for Thursday, Nov. 19, at Joint Base Andrews, Maryland (military ID access only). Below are the lighting and arrival dates, the 20 stops with times and venues, and a one-page printable tracker.
 
-## Capitol Christmas Tree: Joint Base Andrews today and Capitol arrival
+## Capitol Christmas Tree lighting and arrival dates
 
-The project's events page gives a two-hour window and a venue for each stop. Times are local to the stop. The page lists no time or venue for Joint Base Andrews, which the Oct. 1 route announcement limits to people with military ID.
+The AOC page "The 2026 Capitol Christmas Tree Arrival and Lighting Ceremonies" (updated Nov. 20, 2026) gives the lighting and the nightly hours. The project's events page lists no time or venue for Joint Base Andrews, which the Oct. 1 route announcement limits to people with military ID.
 
-| Date | Town and state | Time | Venue |
-|---|---|---|---|
-| Thu., Nov. 19 (today) | Joint Base Andrews, Maryland (military ID access only) | Not listed | Not listed |
-| Fri., Nov. 20 | U.S. Capitol, Washington, D.C. (arrival) | 10 a.m. | West Lawn |
+| Date | What | Time |
+|---|---|---|
+| Thu., Nov. 19 | Last tour stop, Joint Base Andrews, Maryland (military ID access only), scheduled | Not listed |
+| Fri., Nov. 20 | Tree arrived at the U.S. Capitol, Washington, D.C. | Not listed on the current AOC page |
+| Wed., Dec. 2 | Lighting ceremony, West Front Lawn | 5 p.m. ET |
+| Each evening through early January 2027 | Tree lit | Dusk until 11 p.m. |
 
-Festivities at the stops are free and open to the public. The route lists no stop on Sun., Nov. 15 or Wed., Nov. 18. Mark the Nov. 20 arrival on the [November 2026 printable calendar](/november-calendars.html).
+Visiting the tree is free and open to the public, and no ticket is required. Mark the Dec. 2 lighting on the [December 2026 printable calendar](/december-calendars.html).
 
-## Capitol Christmas Tree 2026 tour stops already made
+## Capitol Christmas Tree 2026 tour stops
 
-The route announcement lists 21 stops in 10 states: Idaho (nine stops), Montana (two), South Dakota (two), Maryland (two), and Wyoming, Minnesota, Illinois, Indiana, West Virginia and Pennsylvania (one each). The tree made the 20 stops below, the last one in Littlestown on Nov. 17; Joint Base Andrews, today, is the 21st. Times and venues are from the project's events page.
+The route announcement lists 21 stops in 10 states: Idaho (nine stops), Montana (two), South Dakota (two), Maryland (two), and Wyoming, Minnesota, Illinois, Indiana, West Virginia and Pennsylvania (one each). The 20 stops below have times and venues, the last one in Littlestown on Nov. 17; Joint Base Andrews, scheduled for Nov. 19, was the 21st. Times and venues are from the project's events page.
 
 | Date | Town and state | Time and venue |
 |---|---|---|
@@ -165,9 +167,9 @@ The Architect of the Capitol (AOC) lists the 2026 tree as an Engelmann spruce, 7
 
 ## When will the Capitol tree arrive and be lit?
 
-The tree arrives at the Capitol on Friday, Nov. 20, 2026, at 10 a.m., according to the AOC page "Coming Soon: the 2026 Capitol Christmas Tree." The same page says the lighting ceremony on the West Front Lawn has a date "to be announced." The lighting date and time are not yet announced. The AOC says the tree will then be lit from dusk until 11 p.m. each evening through early January 2027. Visiting the tree is free, and no ticket is required.
+The tree arrived at the Capitol on Friday, Nov. 20, 2026, and the lighting ceremony on the West Front Lawn begins at 5 p.m. on Wednesday, Dec. 2, according to the AOC. An earlier AOC notice had the arrival scheduled for 10 a.m.; the current page gives no clock time. The AOC says the tree will then be lit from dusk until 11 p.m. each evening through early January 2027. Visiting the tree is free, and no ticket is required. The AOC page says Dec. 2 at 5 p.m.; it does not name who lights the tree, and the ornament count is not announced.
 
-When a date is set, mark it on the [December 2026 printable calendar](/december-calendars.html); the day it falls near is also on our [When is Christmas?](/when-is/christmas/) page.
+The December date is also on our [When is Christmas?](/when-is/christmas/) page.
 
 ## How is the Capitol tree different from the National Christmas Tree?
 
@@ -175,6 +177,6 @@ They are two separate trees and two separate events. The Capitol tree travels fr
 
 ## What is on the tour tracker printable?
 
-The one-page tracker lists all 21 stops in date order, with the weekday, the town and state, and a Done box for each stop. It carries only what the route announcement states, so it has no times; write them in from the table above.
+The one-page tracker lists all 21 stops in date order, with the weekday, the town and state, and a Done box for each stop, and its subtitle gives the Dec. 2 lighting at 5 p.m. ET. It carries only what the route announcement states, so it has no stop times; write them in from the table above.
 
-Not confirmed in this story: the 2026 lighting date and time, a Joint Base Andrews time, a livestream and the ornament count.
+Not confirmed in this story: who lights the tree, a Joint Base Andrews time, a livestream and the ornament count.
