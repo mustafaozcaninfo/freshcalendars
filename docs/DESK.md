@@ -139,6 +139,25 @@ The owner asked for the research to start from what earns readers here, by conte
 - **Model B, the complete list:** every case of the question compiled from official sources, the count in the headline (every state, every stop, every game with its time), 60 rows or more when the subject has that many, and the searcher's question as the headline when it is one ("Are liquor stores open on Thanksgiving?").
 - **Not written:** the mid-size roundup that names a few cases of many, and a page whose answer is one date or one time that the search engine shows in its own box.
 
+### Why Bing wins (manager, Nov. 28, 2026)
+
+The owner asked whether the Bing result comes from how the stories are written or from something hidden. Measured on `bing.json` (28 days to Nov. 26; Bing lists only its 216 largest pages and 300 largest queries) against Search Console (Oct. 29 to Nov. 25).
+
+- **No writing trick was found.** The 54 non-puzzle stories with 20 or more Bing clicks and the 1,133 others have the same length (median 1,028 and 929 words), table size (18 and 19 rows), headline length (61 and 63) and share of question headlines (6% and 4%). A query whose every word is in the headline or slug ranks no better (position 5.1 against 4.7).
+- **Bing ranks the same page higher.** All 167 stories in Bing's list are on Google too: Bing's position is better on 146, the median is 6 on Bing and 8.2 on Google, and these pages earned 7,318 Bing clicks and 2,774 Google clicks. The gap is widest on short head queries: "veterans day 2026 free meals" is at 4.9 on Bing with 25,697 impressions and at 50.8 on Google with 6; "army navy game 2026" 3.8 and 31.0. Google does not yet show a new site for the head query; Bing does.
+- **Bing indexes on the day.** /news/ opened on Oct. 18, 2026: 15 Bing clicks that day, 693 on Oct. 26. Every deploy sends the new and changed URLs with IndexNow; the index grew from 809 pages on Oct. 29 to 5,147 on Nov. 27.
+- **What separates the winners is the subject and the age of the page.** Bing clicks by category: holidays 3,550, sports 935, uk-canada 655, retail-dates 480; school-calendars 53 from 143 stories, money-benefits 36 from 70, gaming-tech 0 from 38. By publication date: 35 of the 464 stories of Oct. 18 to 31 reached 20 clicks, 18 of 469 of Nov. 1 to 10, 1 of 254 of Nov. 11 to 20, and none of the 156 published from Nov. 21 is in Bing's list yet. The older stories also had the larger events (Veterans Day, Day of the Dead, the clock change), so age and subject are not separated here.
+- **The result is narrow.** One page is 27% of the Bing clicks, ten pages are half.
+- **PDFs are results of their own on Bing:** 1,066 of 8,437 clicks (13%) went straight to a printable (week numbers 2027 183, federal pay periods 82, Social Security chart 75).
+- **Bing's report counts Bing only.** Beacon readers in two weeks: DuckDuckGo 4,149, Bing 3,573, Yahoo 1,946. The Bing ranking brings about twice what `bing.json` shows.
+
+What the desk does with it:
+
+1. **Large dated subjects, early.** A national holiday, a big game or a large chain, published one to two weeks before the day. The 3 to 7 day lead group already leads on readers; a story of the same day may be indexed by Bing in hours and still not reach a clicking position before the event ends.
+2. **The daily lane is scored on this.** The Monday review also reports, for the daily-lane stories, how many appear in `bing.json` within seven days. When none does by Dec. 14, the lane widens to seven days or ends.
+3. **Every printable keeps a title and a file name that state the query**, since the PDF ranks alone.
+4. **The Bing opportunities list is update work:** a live query with 1,000 or more impressions at positions 5 to 8 goes to the update desk before a new story is planned for it ("winter solstice 2026", 4,130 impressions at 6).
+
 ## Growth plan (manager, from Nov. 14, 2026)
 
 The owner handed the steering of /news/ to the manager sessions of the research account on Nov. 14, 2026: the phase line, the queues' priorities and this plan. The goal is readers, counted by the first-party beacon (`docs/desk/traffic.md`), with Google and Bing clicks as the second and third numbers.
