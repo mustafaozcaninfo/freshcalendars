@@ -3,7 +3,7 @@ title: "Hollywood Christmas Parade 2026: Nov. 29 Route, CW Airs Dec. 18"
 description: "The 94th Hollywood Christmas Parade is Sunday, Nov. 29, 2026, with a 6 p.m. PT start; The CW airs it Dec. 18. Street closure times and a printable."
 type: news
 publishedAt: "2026-11-14T11:15:00-05:00"
-updatedAt: "2026-11-18T11:30:00-05:00"
+updatedAt: "2026-11-28T15:18:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["hollywood christmas parade 2026", "hollywood christmas parade route", "hollywood christmas parade tv", "hollywood christmas parade road closures"]
@@ -20,17 +20,17 @@ hero:
     author: "U.S. Space Force image by Van Ha"
     authorUrl: "https://www.dvidshub.net/portfolio/1197816"
 summary:
-  - "The 94th Hollywood Christmas Parade is Sunday, Nov. 29, 2026. The organizer lists the date; MyNewsLA and the Beverly Press give a 6 p.m. start, with pre-parade entertainment at 5:30 p.m."
+  - "The 94th Hollywood Christmas Parade is tomorrow, Sunday, Nov. 29, 2026. The organizer lists the date; MyNewsLA and the Beverly Press give a 6 p.m. start, with pre-parade entertainment at 5:30 p.m."
   - "The CW airs the parade on Friday, Dec. 18, from 8:00 to 10:00 p.m. ET/PT, with an encore on Thursday, Dec. 24, per The CW's Oct. 27 release."
   - "The U-shaped route runs east on Hollywood Boulevard from Orange Drive to Vine Street, south to Sunset Boulevard and west back to Orange Drive."
-  - "The organizer's closure table starts with Sycamore Avenue at 11:00 p.m. on Friday, Nov. 27 and Hollywood Boulevard at 12:01 a.m. on Saturday, Nov. 28; the Hollywood Freeway ramps close at 3:00 p.m. on Sunday."
+  - "The organizer's closure table began with Sycamore Avenue at 11:00 p.m. on Friday, Nov. 27 and Hollywood Boulevard at 12:01 a.m. today, Saturday, Nov. 28, and both closures are in effect; the Hollywood Freeway ramps close at 3:00 p.m. on Sunday."
 faq:
   - q: "How long is the Hollywood Christmas Parade route?"
     a: "The Beverly Press describes a 3.2-mile U-shaped route. The organizer's text gives the streets: Hollywood Boulevard east from Orange Drive to Vine Street, south on Vine Street, and west on Sunset Boulevard back to Orange Drive."
   - q: "Is the 2026 Hollywood Christmas Parade shown live on TV?"
     a: "The CW's release lists a Friday, Dec. 18 airing from 8:00 to 10:00 p.m. ET/PT and an encore on Thursday, Dec. 24. In 2025, ABC7 reported the parade was not televised live and aired on The CW on Dec. 12."
   - q: "Which streets close for the Hollywood Christmas Parade?"
-    a: "Sycamore Avenue closes from 11:00 p.m. on Friday, Nov. 27 and Hollywood Boulevard between Orange Drive and Highland Avenue from 12:01 a.m. on Saturday, Nov. 28. Sunday closures start between 6:00 a.m. and 4:00 p.m. The full table is above."
+    a: "Sycamore Avenue closed from 11:00 p.m. on Friday, Nov. 27 and Hollywood Boulevard between Orange Drive and Highland Avenue from 12:01 a.m. on Saturday, Nov. 28; both are in effect today. Sunday closures start between 6:00 a.m. and 4:00 p.m. The full table is above."
   - q: "How much do Hollywood Christmas Parade tickets cost?"
     a: "The organizer lists a regular price of $120 for adults and $60 for children under 16 for grandstand seats through Ticketmaster, and says curbside viewing is free along the majority of the route. It lists no refunds or exchanges."
   - q: "Who are the grand marshals of the 2026 parade?"
@@ -131,7 +131,7 @@ downloads:
 draft: false
 ---
 
-**The 94th Hollywood Christmas Parade is Sunday, Nov. 29, 2026, according to the organizer, and The CW airs it on Friday, Dec. 18, from 8:00 to 10:00 p.m. ET/PT.** The organizer's pages show no 2026 start time. MyNewsLA and the Beverly Press both report a 6 p.m. start, with pre-parade entertainment at 5:30 p.m. Below: the full closure table by street and time, the route, the parade-day order of events, the TV dates and the 2025 comparison. A one-page plan is at the end.
+**The 94th Hollywood Christmas Parade is tomorrow, Sunday, Nov. 29, 2026, according to the organizer, and The CW airs it on Friday, Dec. 18, from 8:00 to 10:00 p.m. ET/PT.** The organizer's pages show no 2026 start time. MyNewsLA and the Beverly Press both report a 6 p.m. start, with pre-parade entertainment at 5:30 p.m. Below: the full closure table by street and time, the route, the parade-day order of events, the TV dates and the 2025 comparison. A one-page plan is at the end.
 
 ## Hollywood Christmas Parade 2026 start time and TV dates
 
@@ -159,7 +159,7 @@ The organizer's Parade Details page describes a U-shaped route: "Starting on Hol
 
 ## Hollywood Christmas Parade road closures by street and time
 
-The organizer's Road Closures 2026 page says "No Parking" signs go up from Thursday, Nov. 26. Parking enforcement begins Saturday, Nov. 28 and continues through Monday morning, Nov. 30. No parking is allowed on Sycamore between Franklin and Hollywood Boulevard from Saturday, Nov. 28 through Sunday, Nov. 29. The table below is the organizer's, in its order.
+The organizer's Road Closures 2026 page says "No Parking" signs went up from Thursday, Nov. 26. Parking enforcement began today, Saturday, Nov. 28 and continues through Monday morning, Nov. 30. No parking is allowed on Sycamore between Franklin and Hollywood Boulevard from Saturday, Nov. 28 through Sunday, Nov. 29. The table below is the organizer's, in its order; the Friday and Saturday closures are already in effect.
 
 | Closes | Street or ramp | Reopens |
 |---|---|---|
@@ -179,7 +179,7 @@ The organizer's Road Closures 2026 page says "No Parking" signs go up from Thurs
 | Sun., Nov. 29, 4:00 p.m. | Vine St., Franklin to Santa Monica | 9:00 p.m. |
 | Sun., Nov. 29, 4:00 p.m. | Sunset Blvd., Highland to Gower | About 10:00 p.m. |
 
-The Sycamore row says the street is closed Friday, Nov. 27, Saturday, Nov. 28 and all day Sunday, Nov. 29. Its reopening line gives a date and time that does not match the 2026 calendar, so we leave it out. The organizer's page says "Sun Dec 1st"; Dec. 1, 2026 is a Tuesday.
+The Sycamore row says the street is closed from Friday, Nov. 27, Saturday, Nov. 28 and all day Sunday, Nov. 29. Its reopening line gives a date and time that does not match the 2026 calendar, so we leave it out. The organizer's page says "Sun Dec 1st"; Dec. 1, 2026 is a Tuesday.
 
 ## What is the order of events on parade day?
 

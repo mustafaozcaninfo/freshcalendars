@@ -3,7 +3,7 @@ title: "25 Days of Christmas 2026 Schedule: Freeform, Dec. 1-25"
 description: "Freeform's 25 Days of Christmas 2026 schedule runs Tuesday, Dec. 1 to Dec. 25. See all 235 airings by night in ET and PT, plus a free printable calendar."
 type: explainer
 publishedAt: "2026-11-04T06:43:00-05:00"
-updatedAt: "2026-11-14T01:14:00-05:00"
+updatedAt: "2026-11-28T15:20:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["christmas movies on tv tonight 2026", "25 days of christmas 2026 schedule", "freeform 25 days of christmas 2026", "christmas movies on tv 2026 schedule"]
@@ -74,7 +74,7 @@ summary:
   - "Turner Broadcasting System (TBS) and Turner Network Television (TNT) list their 'A Christmas Story' 24-hour marathons for Dec. 24-25. ABC, American Movie Classics (AMC), CBS and NBC had not posted 2026 holiday schedules on official sites on Nov. 14, 2026."
 faq:
   - q: "What Christmas movies are on TV tonight in 2026?"
-    a: "From Tuesday, Dec. 1 the night-by-night table lists every Freeform film with its time. Before Dec. 1 the Freeform schedule has not started; for Hallmark and Lifetime premieres, see our separate stories linked above."
+    a: "From Tuesday, Dec. 1 the night-by-night table lists every Freeform film with its time. Freeform's schedule starts Dec. 1; for Hallmark and Lifetime premieres, see our separate stories linked above."
   - q: "When does Freeform's 25 Days of Christmas 2026 start?"
     a: "It returns Tuesday, Dec. 1, 2026, and Freeform lists films each night through Dec. 25, according to its schedule published Nov. 2, 2026."
   - q: "What time zone are the Freeform times in?"
@@ -188,11 +188,11 @@ Counted by family, the three Santa Clause films air 36 times, the first two Home
 
 ## What is not posted yet for other channels?
 
-Warner Bros. Discovery posted the Turner Broadcasting System (TBS) and Turner Network Television (TNT) holiday schedule on Nov. 10, 2026. TBS's "All I Watch for Christmas" and TNT's "Christmas Maximus" began Friday, Nov. 13. The three 24-hour marathons, in Eastern Time (ET), are:
+Warner Bros. Discovery posted the Turner Broadcasting System (TBS) and Turner Network Television (TNT) holiday schedule on Nov. 10, 2026. TBS's "All I Watch for Christmas" and TNT's "Christmas Maximus" began Friday, Nov. 13. The four 24-hour marathons, in Eastern Time (ET), are below. The Elf marathon started Friday, Nov. 27 and runs until 8 p.m. today, Saturday, Nov. 28, when the Christmas Vacation marathon starts.
 
 | Marathon | Network | Runs |
 |---|---|---|
-| Elf | TBS | Fri., Nov. 27, 8 p.m. to Sun., Nov. 28, 8 p.m. |
+| Elf | TBS | Fri., Nov. 27, 8 p.m. to Sat., Nov. 28, 8 p.m. |
 | National Lampoon's Christmas Vacation | TNT | Sat., Nov. 28, 8 p.m. to Sun., Nov. 29, 8 p.m. |
 | A Christmas Story | TBS | Thu., Dec. 24, 8 p.m. to Fri., Dec. 25, 8 p.m. |
 | A Christmas Story | TNT | Thu., Dec. 24, 9 p.m. to Fri., Dec. 25, 9 p.m. |
