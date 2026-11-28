@@ -201,6 +201,52 @@ export const SHOP_CAMPAIGNS = {
     ],
     utm: "planners-2027",
     until: "2027-01-31T23:59:00-05:00",
+    then: "digital-calendars",
+  },
+  // Year-round cards (Nov. 28, 2026): kinds that sell outside a season, shown by default on the
+  // categories in CATEGORY_CAMPAIGN below. Counts in the text come from the guides' titles.
+  "digital-calendars": {
+    href: `${SHOP}/articles/best-digital-wall-calendars`,
+    kicker: "Digital wall calendars",
+    title: "Touchscreen family calendars compared by price per inch",
+    text: "Digital wall calendars from 10 to 32 inches, with the screen size, storage, the calendar apps each one syncs and whether the listing names a subscription.",
+    cta: "Compare digital calendars",
+    items: [
+      { name: "No subscription", href: `${SHOP}/articles/digital-calendars-without-subscription` },
+      { name: "15 inch screens", href: `${SHOP}/articles/15-inch-digital-calendars` },
+      { name: "Under $150", href: `${SHOP}/articles/digital-calendars-under-150` },
+      { name: "2027 appointment books", href: `${SHOP}/articles/appointment-books-15-minute-slots` },
+    ],
+    utm: "digital-calendars",
+    until: "2027-06-30T23:59:00-04:00",
+  },
+  clocks: {
+    href: `${SHOP}/articles/atomic-wall-clocks`,
+    kicker: "Clocks that set themselves",
+    title: "Atomic wall clocks ranked by size and price per inch",
+    text: "Twelve atomic wall clocks in one table, plus guides to day clocks that spell out the weekday and date, large digital wall clocks and sunrise alarm clocks.",
+    cta: "Compare the 12 clocks",
+    items: [
+      { name: "Day clocks with reminders", href: `${SHOP}/articles/day-clocks-with-reminders` },
+      { name: "Large digital wall clocks", href: `${SHOP}/articles/large-digital-wall-clocks` },
+      { name: "Sunrise alarm clocks", href: `${SHOP}/articles/best-sunrise-alarm-clocks` },
+    ],
+    utm: "clocks",
+    until: "2027-06-30T23:59:00-04:00",
+  },
+  "academic-planners": {
+    href: `${SHOP}/academic-planners-2026-2027-8-5-x-11`,
+    kicker: "2026-2027 school year",
+    title: "Academic planners for 2026-2027 compared by dates and layout",
+    text: "Academic planners in 8.5 x 11 inches and A5, teacher planners and family planners with a column per person, each with its dates, tabs and pages read from the listing.",
+    cta: "Compare academic planners",
+    items: [
+      { name: "A5 academic planners", href: `${SHOP}/academic-planners-2026-2027-a5` },
+      { name: "Teacher planners", href: `${SHOP}/teacher-planners-2026-2027` },
+      { name: "Family planners", href: `${SHOP}/articles/best-family-planners` },
+    ],
+    utm: "academic-2026-27",
+    until: "2027-06-30T23:59:00-04:00",
   },
 } satisfies Record<string, ShopCampaign>;
 
@@ -215,6 +261,22 @@ export function shopCampaign(id: string | undefined, now = new Date()): ShopCamp
     if (now <= new Date(c.until)) return c;
   }
   return null;
+}
+
+/**
+ * The card a category shows when a story names none. Only categories whose readers are choosing a
+ * calendar, a planner or a clock anyway; news, puzzles, sports and the rest get no card by default.
+ */
+export const CATEGORY_CAMPAIGN: Record<string, ShopCampaignId> = {
+  "time-change": "clocks",
+  "calendar-guides": "digital-calendars",
+  planning: "planners-2027",
+  "school-calendars": "academic-planners",
+};
+
+/** A story's card: its own `shop:` campaign first, else its category's default; null when neither runs. */
+export function shopCampaignFor(id: string | undefined, category: string | undefined, now = new Date()): ShopCampaign | null {
+  return shopCampaign(id, now) ?? shopCampaign(category ? CATEGORY_CAMPAIGN[category] : undefined, now);
 }
 
 /** A shop link tagged with where the reader came from. */

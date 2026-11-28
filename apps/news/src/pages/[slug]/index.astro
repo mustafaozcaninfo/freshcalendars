@@ -25,7 +25,7 @@ import NewsBar from "../../components/NewsBar.astro";
 import StoryNav from "../../components/StoryNav.astro";
 import Trending from "../../components/Trending.astro";
 import ShopCard from "../../components/ShopCard.astro";
-import { shopCampaign } from "../../lib/shop";
+import { shopCampaignFor } from "../../lib/shop";
 import { authorHref, getPublishedArticles, lastModified, type Article } from "../../lib/articles";
 import { authorImage, heroImages } from "../../lib/images";
 import { SITE_ORIGIN, absNewsUrl } from "../../lib/site";
@@ -212,7 +212,7 @@ const puzzleDay = pzThis ? {
     </div>
     <ReadNext items={puzzleDay ? puzzleDay.links.slice(0, 4) : related.slice(0, 3)} label={puzzleDay ? "More puzzles for this date" : "Read next"} />
     <DownloadGrid items={d.downloads} pageUrl={absNewsUrl(articlePath(article.id))} />
-    <ShopCard campaign={shopCampaign(d.shop)} slug={article.id} />
+    <ShopCard campaign={shopCampaignFor(d.shop, category.id)} slug={article.id} />
     <div class="after">
       <ShareBar url={absNewsUrl(articlePath(article.id))} title={d.title} image={shareImage} />
       <a class="top-link" href="#main">Back to top ↑</a>
