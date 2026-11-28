@@ -90,7 +90,7 @@ internalLinks:
     label: "When is Black Friday?"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [thanksgiving-football-schedule-2026-nfl-college-games, thanksgiving-2026-tv-schedule-macys-parade-nfl-games, nhl-winter-classic-2027-date-time-avalanche-mammoth-salt-lake-city]
+related: [thanksgiving-football-schedule-2026-nfl-college-games, thanksgiving-2026-tv-schedule-macys-parade-nfl-games, nhl-games-today-november-30-2026]
 downloads:
   - group: "NHL Black Friday 2026 Game Schedule printables"
     title: "NHL Black Friday 2026 Game Schedule, Nov. 27"
