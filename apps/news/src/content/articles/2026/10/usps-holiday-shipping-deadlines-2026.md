@@ -3,7 +3,7 @@ title: "USPS Holiday Shipping Deadlines 2026: Dec. 17 Ground, Dec. 19 Express"
 description: "USPS holiday shipping deadlines 2026: Ground Advantage Dec. 17, Priority Mail Dec. 18, Express Dec. 19. International dates and a free printable sheet."
 type: news
 publishedAt: "2026-10-19T10:55:00-04:00"
-updatedAt: "2026-11-14T15:43:00-05:00"
+updatedAt: "2026-11-28T15:45:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 shop: advent-calendars
@@ -166,7 +166,7 @@ Post offices close on federal holidays. The ones that matter for holiday shippin
 
 | Date | Day | Holiday |
 |---|---|---|
-| Nov. 26 | Thursday | Thanksgiving Day |
+| Nov. 26 | Thursday | Thanksgiving Day (passed) |
 | Dec. 25 | Friday | Christmas Day |
 | Jan. 1, 2027 | Friday | New Year's Day |
 
@@ -181,10 +181,10 @@ Print the one-page sheet of these dates and pin it where the wrapping happens. I
 | If you are sending | Aim to ship by |
 |---|---|
 | Hanukkah gifts (first night Dec. 4) | Late November |
-| Advent calendars for Dec. 1 | The week before Thanksgiving |
+| Advent calendars for Dec. 1 | The week before Thanksgiving (passed) |
 | Christmas gifts by Ground Advantage | Dec. 14-17 |
 | Last-minute gifts | Dec. 19 by Priority Mail Express |
 
-Advent calendars are a common early send because the first door opens on Tuesday, Dec. 1; our [advent calendar 2026 guide](/news/advent-calendar-2026-dates-free-printable/) has the dates and free printables. Black Friday is Nov. 27 and Cyber Monday Nov. 30, so online orders placed then usually have time to arrive (see [when Black Friday falls](/when-is/black-friday/) and [Black Friday 2026 store hours](/news/black-friday-2026-store-hours-walmart-target-best-buy/)).
+Advent calendars are a common early send because the first door opens on Tuesday, Dec. 1; our [advent calendar 2026 guide](/news/advent-calendar-2026-dates-free-printable/) has the dates and free printables. Black Friday was Nov. 27 and Cyber Monday is Monday, Nov. 30 (see [when Black Friday falls](/when-is/black-friday/) and [Black Friday 2026 store hours](/news/black-friday-2026-store-hours-walmart-target-best-buy/)).
 
 Shopping in person instead? Our list of [Costco's 2026 holiday closures](/news/costco-holiday-hours-closures-2026-2027/) shows the days its warehouses are shut. To keep track of every deadline, print a [December 2026 calendar](/december-calendars.html) or a [weekly calendar](/printable-weekly-calendar.html); [Christmas Day](/when-is/christmas-day/) falls on a Friday this year, and our [Christmas Eve and Christmas Day store hours](/news/christmas-eve-christmas-day-2026-store-hours/) show what closes early.

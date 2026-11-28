@@ -1,9 +1,9 @@
 ---
 title: "UK Snooker Championship 2026: Nov. 28-Dec. 6, Session Times in ET"
-description: "UK Championship snooker runs Nov. 28 to Dec. 6, 2026 at York Barbican, with sessions at 8 a.m. and 2 p.m. ET. A table converts all 18 sessions to US time."
+description: "UK Championship snooker started Nov. 28 and runs to Dec. 6, 2026 at York Barbican, with sessions at 8 a.m. and 2 p.m. ET. All 18 sessions in US time."
 type: news
 publishedAt: "2026-11-03T06:00:00-05:00"
-updatedAt: "2026-11-27T21:30:00-05:00"
+updatedAt: "2026-11-28T15:47:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["uk championship snooker 2026", "uk snooker championship 2026 schedule", "uk championship 2026 dates", "uk championship snooker times us"]
@@ -20,7 +20,7 @@ hero:
     author: "Snooker Spot"
     authorUrl: "https://www.flickr.com/people/192927703@N08"
 summary:
-  - "York Barbican lists the UK Championship snooker for Sat., Nov. 28 to Sun., Dec. 6, 2026, nine days with a 13:00 and a 19:00 session each day."
+  - "York Barbican lists the UK Championship snooker for Sat., Nov. 28 to Sun., Dec. 6, 2026, nine days with a 13:00 and a 19:00 session each day; it started today."
   - "The 18 sessions run at 8 a.m. and 2 p.m. Eastern Time (ET), 7 a.m. and 1 p.m. Central Time (CT), and 5 a.m. and 11 a.m. Pacific Time (PT)."
   - "Mark Selby is the defending champion after a 10-8 win over Judd Trump on Dec. 7, 2025, his third UK title."
   - "York Barbican names BBC, Turner Network Television (TNT) Sports and World Snooker Tour (WST) Play as broadcasters; the Round 1 matches for Nov. 28 to Dec. 1 pair the seeds with qualifiers, and SnookerHQ names eight of the 16 qualifiers (qualifying ended Nov. 26); prize money, frame formats, session-by-session channels and a U.S. or Canada stream are not yet announced."
@@ -106,7 +106,7 @@ assets:
 draft: false
 ---
 
-**The UK Championship snooker runs from Saturday, Nov. 28 to Sunday, Dec. 6, 2026 at the York Barbican in York, England, with a 13:00 and a 19:00 session each day, according to the venue's event page.** York is on Greenwich Mean Time (GMT) then, so the opening session is 8 a.m. Eastern Time (ET) and the evening session is 2 p.m. ET. The table below converts all 18 sessions for four U.S. time zones. The venue page says the event is shown on BBC, Turner Network Television (TNT) Sports and World Snooker Tour (WST) Play; the venue lists the Round 1 matches for Nov. 28 to Dec. 1, with each of the top 16 facing a qualifier; the rounds after that, prize money and the channel for each session are not yet announced.
+**The UK Championship snooker runs from Saturday, Nov. 28 to Sunday, Dec. 6, 2026 at the York Barbican in York, England, with a 13:00 and a 19:00 session each day, according to the venue's event page.** The event started today, Saturday, Nov. 28. York is on Greenwich Mean Time (GMT) then, so the opening session is 8 a.m. Eastern Time (ET) and the evening session is 2 p.m. ET. The table below converts all 18 sessions for four U.S. time zones. The venue page says the event is shown on BBC, Turner Network Television (TNT) Sports and World Snooker Tour (WST) Play; the venue lists the Round 1 matches for Nov. 28 to Dec. 1, with each of the top 16 facing a qualifier; the rounds after that, prize money and the channel for each session are not yet announced.
 
 ## UK Championship 2026 session times in GMT, ET, CT and PT
 
@@ -156,7 +156,7 @@ York Barbican says: "Due to a First Bus driver strike on Sat 28 and Sun 29 Nov s
 
 ## When do the UK Championship qualifiers and main draw start?
 
-SnookerHQ, reporting the WST calendar for 2026-27 on May 19, 2026, gave the main event as Nov. 28 to Dec. 6 at York Barbican and the qualifying as Nov. 21-26 at the Mattioli Arena in Leicester. SnookerHQ also wrote that "Dates and other information are provisional and subject to change." The venue page and the calendar agree on the main event dates.
+SnookerHQ, reporting the WST calendar for 2026-27 on May 19, 2026, gave the main event as Nov. 28 to Dec. 6 at York Barbican and the qualifying as Nov. 21-26 at the Mattioli Arena in Leicester. The qualifying rounds are past. SnookerHQ also wrote that "Dates and other information are provisional and subject to change." The venue page and the calendar agree on the main event dates.
 
 ## Who plays in the UK Championship 2026 and how do they enter?
 
@@ -168,7 +168,7 @@ Mark Selby beat Judd Trump 10-8 in the 2025 final at the York Barbican on Dec. 7
 
 ## Where can you watch the UK Championship snooker in the US and UK?
 
-York Barbican's event page says the UK Championship is shown "on BBC, TNT Sports, WST Play and many other broadcasters." The page does not say which channel shows which session, and it names no U.S. or Canada stream, so those listings are not yet announced. North American readers can check World Snooker Tour's site at [wst.tv](https://wst.tv) and their local broadcaster before the first session.
+York Barbican's event page says the UK Championship is shown "on BBC, TNT Sports, WST Play and many other broadcasters." The page does not say which channel shows which session, and it names no U.S. or Canada stream, so those listings are not yet announced. North American readers can check World Snooker Tour's site at [wst.tv](https://wst.tv) and their local broadcaster for the sessions ahead.
 
 ## What is still not announced for the UK Championship 2026?
 

@@ -3,7 +3,7 @@ title: "Travel Tuesday 2026 Is Dec. 1: Hopper's Up to 50% Off Hotels"
 description: "Travel Tuesday 2026 is Tue., Dec. 1, with Hopper offering up to 50% off hotels. Booking windows by brand, partner airlines and a printable deadline sheet."
 type: news
 publishedAt: "2026-11-20T15:33:00-05:00"
-updatedAt: "2026-11-25T16:49:00-05:00"
+updatedAt: "2026-11-28T15:45:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["travel tuesday 2026", "travel deal tuesday 2026", "when is travel tuesday 2026", "travel tuesday deals", "hopper travel deal tuesday"]
@@ -27,11 +27,11 @@ assets:
       columns: ["Marriott Bonvoy", "eDreams", "Hopper"]
       rows:
         - date: "2026-11-19"
-          cells: { eDreams: { text: "Deals go live on the app", src: 5 } }
+          cells: { eDreams: { text: "Deals went live on the app", src: 5 } }
           src: 5
           quote: "deals go live on the app from Thursday 19 November 2026"
         - date: "2026-11-24"
-          cells: { "Marriott Bonvoy": { text: "Cyber Week Sale opens", src: 4 } }
+          cells: { "Marriott Bonvoy": { text: "Cyber Week Sale opened", src: 4 } }
           src: 4
           quote: "Marriott Bonvoy's Cyber Week Sale runs from November 24 through Travel Tuesday, December 1, 2026."
         - date: "2026-11-29"
@@ -128,7 +128,7 @@ draft: false
 
 ## When is Travel Tuesday 2026?
 
-Dec. 1 is the Tuesday after Thanksgiving weekend. Thanksgiving is Thursday, Nov. 26, per the U.S. Office of Personnel Management (OPM) federal holiday list, which puts Black Friday on Nov. 27 and Cyber Monday on Nov. 30. See [when is Thanksgiving](/when-is/thanksgiving/) and [when is Cyber Monday](/when-is/cyber-monday/) for those dates; store-side sale times are in the [Cyber Monday 2026 guide](/news/cyber-monday-2026-date-sale-start-times-by-store/).
+Dec. 1 is the Tuesday after Thanksgiving weekend. Thanksgiving was Thursday, Nov. 26, per the U.S. Office of Personnel Management (OPM) federal holiday list, which put Black Friday on Nov. 27 and Cyber Monday on Nov. 30. See [when is Thanksgiving](/when-is/thanksgiving/) and [when is Cyber Monday](/when-is/cyber-monday/) for those dates; store-side sale times are in the [Cyber Monday 2026 guide](/news/cyber-monday-2026-date-sale-start-times-by-store/).
 
 ## Travel Tuesday 2026 booking windows by brand
 
@@ -167,8 +167,8 @@ As of Nov. 20, 2026, Southwest, Alaska, JetBlue, Frontier, Spirit, Allegiant, De
 |---|---|---|
 | Nov. 19 | Thursday | eDreams app deals went live |
 | Nov. 24 | Tuesday | Marriott Bonvoy's Cyber Week Sale opened |
-| Nov. 26 | Thursday | Thanksgiving |
-| Nov. 27 | Friday | Black Friday |
+| Nov. 26 | Thursday | Thanksgiving (past) |
+| Nov. 27 | Friday | Black Friday (past) |
 | Nov. 29 | Sunday | Marriott app stay window opens (runs to May 2, 2027) |
 | Nov. 30 | Monday | Cyber Monday |
 | Dec. 1 | Tuesday | Travel Tuesday: Hopper hotel deals, Marriott and eDreams offers end |
