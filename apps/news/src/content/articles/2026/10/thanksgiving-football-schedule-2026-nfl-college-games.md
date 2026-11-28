@@ -1,9 +1,9 @@
 ---
-title: "Thanksgiving College Football 2026: Every Game, Nov. 26-28"
-description: "College football games on Thanksgiving 2026: a Texas Tech game Nov. 26 at 8 p.m. ET on ESPN. Every college and NFL game Nov. 25-28 in one table."
+title: "Thanksgiving College Football 2026: Scores, Saturday Kickoff Times"
+description: "Thanksgiving football 2026 scores: Bears 39, Lions 35; Eagles 39, Cowboys 38; Bills 13, Chiefs 10; Texas Tech won 48-27. Saturday rivalry kickoff times."
 type: news
 publishedAt: "2026-10-23T15:00:00-04:00"
-updatedAt: "2026-11-25T14:29:00-05:00"
+updatedAt: "2026-11-28T14:17:00-05:00"
 authors: [jessica-hartwell]
 corrections:
   - date: "2026-10-24T01:40:00-04:00"
@@ -15,9 +15,9 @@ keywords: ["Thanksgiving football schedule 2026", "college football Thanksgiving
 dateline: "New York"
 assets:
   scene: thanksgiving
-  kicker: "Thanksgiving weekend 2026 · football"
-  date: "2026-11-27"
-  card: { top: "Black Friday football", big: "Fri., Nov. 27", bottom: "Egg Bowl, Steelers, Lone Star Showdown" }
+  kicker: "Rivalry Saturday · Nov. 28, 2026"
+  date: "2026-11-28"
+  card: { top: "Rivalry Saturday", big: "Sat., Nov. 28", bottom: "The Game, Georgia, Iron Bowl" }
   title: "Thanksgiving football 2026"
   printable:
     kit: watch-guide
@@ -46,25 +46,25 @@ assets:
         - { start: "2026-11-28T18:30-06:00", title: "Iron Bowl: Auburn at Alabama", detail: "Bryant-Denny Stadium, Tuscaloosa", channel: "ABC", src: 17, quote: "Sat Nov 28 at Iron Bowl Alabama Tuscaloosa, AL Bryant-Denny Stadium 6:30 PM CST" }
 hero:
   src: ../../../../assets/news/thanksgiving-football-schedule-2026-nfl-college-games/thanksgiving-football-schedule-2026-nfl-college-games.jpg
-  alt: "Thanksgiving football schedule 2026 illustration with a Nov. 27 date tile and a card for the Black Friday games"
+  alt: "Thanksgiving football 2026 illustration with a Nov. 28 date tile and a card for the Saturday rivalry games"
   title: "Thanksgiving football 2026"
-  caption: "Black Friday, Nov. 27, 2026, stacks the Egg Bowl, Broncos at Steelers and the Lone Star Showdown; the college rivalries close out on Saturday, Nov. 28."
+  caption: "Thanksgiving weekend football closes on Saturday, Nov. 28, 2026, with Michigan at Ohio State, Georgia Tech at Georgia and the Iron Bowl."
 summary:
-  - "The National Football League (NFL) plays five games across Thanksgiving weekend 2026, starting with its first Thanksgiving Eve game, Packers at Rams, on Wednesday, Nov. 25."
-  - "One Football Bowl Subdivision (FBS) game is on Thanksgiving Day: Texas Christian University (TCU) at Texas Tech, Thursday, Nov. 26, 2026, at 7 p.m. Central Time (CT), 8 p.m. Eastern Time (ET), on ESPN, per Texas Tech Athletics."
-  - "Black Friday, Nov. 27, pairs the NFL's Broncos at Steelers with the Egg Bowl at noon Eastern Time (ET) and the Lone Star Showdown at 7:30 p.m. ET."
-  - "The college rivalry weekend finishes on Saturday, Nov. 28, led by Michigan at Ohio State at noon ET on FOX; Georgia Tech at Georgia is at 3:30 p.m. ET and the Iron Bowl at 7:30 p.m. ET, both on ABC per ESPN's schedule."
+  - "Thanksgiving Day, Nov. 26, 2026, in the National Football League (NFL): the Bears beat the Lions 39-35, the Eagles beat the Cowboys 39-38 and the Bills beat the Chiefs 13-10, per ESPN's scoreboard."
+  - "The one Football Bowl Subdivision (FBS) game on Thanksgiving night went to Texas Tech, 48-27 over Texas Christian University (TCU)."
+  - "Black Friday, Nov. 27: Ole Miss won the Egg Bowl 41-17, Iowa beat Nebraska 31-7, Texas beat Texas A&M 16-6 and the Steelers beat the Broncos 27-5."
+  - "Saturday, Nov. 28: Michigan at Ohio State at noon Eastern Time (ET) on FOX, Georgia Tech at Georgia at 3:30 p.m. ET and the Iron Bowl at 7:30 p.m. ET, both on ABC."
 faq:
-  - q: "Is there college football on Thanksgiving Day 2026?"
-    a: "Yes, one Football Bowl Subdivision (FBS) game. TCU plays at Texas Tech on Thursday, Nov. 26, 2026, at 7 p.m. Central Time, which is 8 p.m. Eastern Time, at Jones AT&T Stadium in Lubbock, Texas, on ESPN, per Texas Tech Athletics. The college rivalry games land on Friday, Nov. 27 and Saturday, Nov. 28."
-  - q: "What time is the Egg Bowl 2026?"
-    a: "Mississippi State at Ole Miss kicks off at 11 a.m. Central Time, which is noon Eastern Time, on Friday, Nov. 27, 2026, on ABC, according to Mississippi State Athletics. It is the 123rd Egg Bowl and the second straight year the game has opened Black Friday."
+  - q: "Who won the Thanksgiving football games in 2026?"
+    a: "The Bears beat the Lions 39-35, the Eagles beat the Cowboys 39-38 and the Bills beat the Chiefs 13-10 on Thursday, Nov. 26, 2026. The Rams beat the Packers 26-13 on Thanksgiving Eve, and Texas Tech beat TCU 48-27 in the college game, per ESPN's scoreboards."
+  - q: "Was there college football on Thanksgiving Day 2026?"
+    a: "Yes, one Football Bowl Subdivision (FBS) game. Texas Tech beat TCU 48-27 on Thursday, Nov. 26, 2026, at Jones AT&T Stadium in Lubbock, Texas, on ESPN. The college rivalry games were set for Friday, Nov. 27 and Saturday, Nov. 28."
+  - q: "Who won the Egg Bowl in 2026?"
+    a: "Ole Miss beat Mississippi State 41-17 on Friday, Nov. 27, 2026, in Oxford, Mississippi. It was the 123rd Egg Bowl and the second straight year the game opened Black Friday."
   - q: "What channel is Ohio State vs. Michigan on in 2026?"
-    a: "FOX, at noon Eastern Time on Saturday, Nov. 28, 2026, at Ohio Stadium in Columbus, per FOX Sports and the schedule reporting on the game."
-  - q: "What NFL games are on Thanksgiving weekend 2026?"
-    a: "Packers at Rams on Wednesday night, Bears at Lions, Eagles at Cowboys and Chiefs at Bills on Thanksgiving Day, and Broncos at Steelers on Black Friday. Our Thanksgiving TV schedule story has the parade and channel details."
-  - q: "Is the Apple Cup on Thanksgiving weekend in 2026?"
-    a: "No. Washington and Washington State moved the 2026 Apple Cup to the season opener in September, so it is not part of rivalry weekend this year, according to the schools."
+    a: "FOX, at noon Eastern Time on Saturday, Nov. 28, 2026, at Ohio Stadium in Columbus, per FOX Sports and ESPN's schedule."
+  - q: "What time is the Iron Bowl in 2026?"
+    a: "Auburn at Alabama kicks off at 6:30 p.m. Central Time, which is 7:30 p.m. Eastern Time, on Saturday, Nov. 28, 2026, at Bryant-Denny Stadium in Tuscaloosa, on ABC, per Auburn Athletics and ESPN's schedule."
 sources:
   - title: "2026 NFL schedule release: Packers-Rams, Chiefs-Bills, Broncos-Steelers highlight Thanksgiving Week"
     url: "https://www.nfl.com/news/thanksgiving-2026-nfl-schedule-release"
@@ -143,7 +143,15 @@ sources:
   - title: "College Football Schedule, Week 13, 2026"
     url: "https://www.espn.com/college-football/schedule/_/week/13/year/2026/seasontype/2"
     publisher: "ESPN"
-    date: "2026-11-25"
+    date: "2026-11-28"
+  - title: "NFL Scoreboard, Week 12, 2026"
+    url: "https://www.espn.com/nfl/scoreboard/_/week/12/year/2026/seasontype/2"
+    publisher: "ESPN"
+    date: "2026-11-28"
+  - title: "College Football Scoreboard, Week 13, 2026"
+    url: "https://www.espn.com/college-football/scoreboard/_/week/13/year/2026/seasontype/2"
+    publisher: "ESPN"
+    date: "2026-11-28"
 internalLinks:
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
@@ -164,53 +172,52 @@ downloads:
 draft: false
 ---
 
-**The three Thanksgiving Day National Football League (NFL) games on Thursday, Nov. 26, 2026 are Bears at Lions at 1 p.m. Eastern Time (ET) on CBS, Eagles at Cowboys at 4:30 p.m. on FOX and Chiefs at Bills at 8:20 p.m. on NBC, and Packers at Rams opens the weekend on Wednesday, Nov. 25.** Thanksgiving weekend 2026 runs four days of football, from Wednesday, Nov. 25 to Saturday, Nov. 28, and this story puts every game, professional and college, in one table. One college game shares Thursday night, and college football takes over on Friday and Saturday.
+**The Thanksgiving Day 2026 football scores: the Bears beat the Lions 39-35, the Eagles beat the Cowboys 39-38 and the Bills beat the Chiefs 13-10 in the National Football League (NFL) on Thursday, Nov. 26, and Texas Tech beat Texas Christian University (TCU) 48-27 in the one college game, per ESPN's scoreboards.** Thanksgiving weekend 2026 runs four days of football, from Wednesday, Nov. 25 to Saturday, Nov. 28. Nine games are final. Three college rivalry games fill Saturday, Nov. 28: Michigan at Ohio State at noon Eastern Time (ET), Georgia Tech at Georgia at 3:30 p.m. and the Iron Bowl at 7:30 p.m.
 
-Where a source gives a Central Time (CT) kickoff, both times are shown. Two of the college games air on the American Broadcasting Company (ABC). Where a game's network is not yet announced, the table says so.
+Where a source gives a Central Time (CT) kickoff, both times are shown. Scores are from ESPN's NFL and college football scoreboards, read on Saturday, Nov. 28. Four of the college games are on the American Broadcasting Company (ABC).
 
-## Every Thanksgiving weekend 2026 game
+## Every Thanksgiving weekend 2026 game and score
 
-| When (ET) | Game | Where to watch |
-|---|---|---|
-| Wed., Nov. 25, 8 p.m. | Packers at Rams (NFL, Thanksgiving Eve) | Netflix |
-| Thu., Nov. 26, 1 p.m. | Bears at Lions (NFL) | CBS |
-| Thu., Nov. 26, 4:30 p.m. | Eagles at Cowboys (NFL) | FOX |
-| Thu., Nov. 26, 8 p.m. | Texas Christian University (TCU) at Texas Tech (college) | ESPN |
-| Thu., Nov. 26, 8:20 p.m. | Chiefs at Bills (NFL) | NBC |
-| Fri., Nov. 27, 12 noon | Egg Bowl: Mississippi State at Ole Miss | ABC |
-| Fri., Nov. 27, 12 noon | Nebraska at Iowa | CBS |
-| Fri., Nov. 27, 3 p.m. | Broncos at Steelers (NFL, Black Friday) | Prime Video |
-| Fri., Nov. 27, 7:30 p.m. | Lone Star Showdown: Texas at Texas A&M | ABC |
-| Sat., Nov. 28, 12 noon | The Game: Michigan at Ohio State | FOX |
-| Sat., Nov. 28, 3:30 p.m. | Georgia Tech at Georgia | ABC |
-| Sat., Nov. 28, 7:30 p.m. | Iron Bowl: Auburn at Alabama | ABC |
+| When (ET) | Game | Where to watch | Result |
+|---|---|---|---|
+| Wed., Nov. 25, 8 p.m. | Packers at Rams (NFL, Thanksgiving Eve) | Netflix | Rams 26, Packers 13 |
+| Thu., Nov. 26, 1 p.m. | Bears at Lions (NFL) | CBS | Bears 39, Lions 35 |
+| Thu., Nov. 26, 4:30 p.m. | Eagles at Cowboys (NFL) | FOX | Eagles 39, Cowboys 38 |
+| Thu., Nov. 26, 8 p.m. | TCU at Texas Tech (college) | ESPN | Texas Tech 48, TCU 27 |
+| Thu., Nov. 26, 8:20 p.m. | Chiefs at Bills (NFL) | NBC | Bills 13, Chiefs 10 |
+| Fri., Nov. 27, 12 noon | Egg Bowl: Mississippi State at Ole Miss | ABC | Ole Miss 41, Mississippi State 17 |
+| Fri., Nov. 27, 12 noon | Nebraska at Iowa | CBS | Iowa 31, Nebraska 7 |
+| Fri., Nov. 27, 3 p.m. | Broncos at Steelers (NFL, Black Friday) | Prime Video | Steelers 27, Broncos 5 |
+| Fri., Nov. 27, 7:30 p.m. | Lone Star Showdown: Texas at Texas A&M | ABC | Texas 16, Texas A&M 6 |
+| Sat., Nov. 28, 12 noon | The Game: Michigan at Ohio State | FOX | Saturday game |
+| Sat., Nov. 28, 3:30 p.m. | Georgia Tech at Georgia | ABC | Saturday game |
+| Sat., Nov. 28, 7:30 p.m. | Iron Bowl: Auburn at Alabama | ABC | Saturday game |
 
-## The NFL part, in brief
+## NFL Thanksgiving 2026 results
 
-The NFL stacks five games across three days. For the first time, it plays on Thanksgiving Eve: the Green Bay Packers visit the Los Angeles Rams at SoFi Stadium at 8 p.m. ET on Wednesday, Nov. 25, streaming on Netflix. Thanksgiving Day keeps its tripleheader, with Bears at Lions at 1 p.m., Eagles at Cowboys at 4:30 p.m. and Chiefs at Bills at 8:20 p.m. The Denver Broncos play the Pittsburgh Steelers at 3 p.m. ET on Black Friday, Nov. 27, on Prime Video; see the [Steelers' remaining schedule](/news/pittsburgh-steelers-schedule-2026-printable-remaining-games/).
+The NFL played five games across three days, and four of them were decided by 13 points or fewer. In the league's first Thanksgiving Eve game, the Los Angeles Rams beat the Green Bay Packers 26-13 at SoFi Stadium on Wednesday, Nov. 25, on Netflix.
 
-Those are the facts the league confirmed in its 2026 schedule release. For the parade, channels, streaming services and Thanksgiving Day viewing order, see our [Thanksgiving 2026 TV schedule](/news/thanksgiving-2026-tv-schedule-macys-parade-nfl-games/). U2 will headline the halftime show of the Thanksgiving Eve game, Packers at Rams, live on Netflix, the NFL says; the show is produced by Jesse Collins Entertainment. Miranda Lambert will perform at halftime of the Cowboys' Thanksgiving Day game against the Eagles at AT&T Stadium, the Dallas Cowboys announced on Oct. 25, 2026. Wu-Tang Clan will headline halftime of the Lions' Thanksgiving Day game against the Bears at Ford Field, the Detroit Lions announced on Nov. 1, 2026; Eminem and Paul Rosenberg are the executive producers. The Goo Goo Dolls will perform at halftime of the Chiefs at Bills game at Highmark Stadium, according to Sports Video Group and FOX 9, which both report the NFL's halftime lineup. If you want the full season on paper, our [printable 2026-27 NFL schedule](/news/printable-nfl-schedule-2026-2027-pdf/) covers every week.
+On Thanksgiving Day, the Chicago Bears won 39-35 at Detroit after scoring 29 points in the second half. The Philadelphia Eagles beat the Dallas Cowboys 39-38: Dallas led 28-10 at halftime, and Philadelphia scored 22 points in the fourth quarter. The Buffalo Bills beat the Kansas City Chiefs 13-10 in the night game. On Black Friday, Nov. 27, the Pittsburgh Steelers beat the Denver Broncos 27-5 on Prime Video; see the [Steelers' remaining schedule](/news/pittsburgh-steelers-schedule-2026-printable-remaining-games/).
 
-## College football on Thanksgiving Day
+For the parade, channels and streaming services from Thanksgiving Day, see our [Thanksgiving 2026 TV schedule](/news/thanksgiving-2026-tv-schedule-macys-parade-nfl-games/). The halftime acts were announced ahead of the games: U2 for the Thanksgiving Eve game, Packers at Rams, on Netflix, per the NFL; Miranda Lambert for the Cowboys' game against the Eagles at AT&T Stadium, per the Dallas Cowboys on Oct. 25, 2026; and Wu-Tang Clan for the Lions' game against the Bears at Ford Field, per the Detroit Lions on Nov. 1, 2026. Sports Video Group and FOX 9 both reported the Goo Goo Dolls for the Chiefs at Bills game at Highmark Stadium. If you want the full season on paper, our [printable 2026-27 NFL schedule](/news/printable-nfl-schedule-2026-2027-pdf/) covers every week.
 
-One Football Bowl Subdivision (FBS) game is on Thanksgiving Day: TCU at Texas Tech on Thursday, Nov. 26, 2026, at 7 p.m. CT, which is 8 p.m. ET, at Jones AT&T Stadium in Lubbock, Texas, on ESPN. Texas Tech Athletics said in May 2026 that "the Thanksgiving kickoff between the Red Raiders and TCU is slated for 7 p.m. CT on ESPN." FOX34 Lubbock reported on May 12, 2026 that it is the first time since 2015 that the Red Raiders will play on Thanksgiving.
+## College football on Thanksgiving Day: Texas Tech 48, TCU 27
 
-## Black Friday college games, Nov. 27
+One Football Bowl Subdivision (FBS) game was on Thanksgiving Day: TCU at Texas Tech on Thursday, Nov. 26, 2026, at 7 p.m. CT, which is 8 p.m. ET, at Jones AT&T Stadium in Lubbock, Texas, on ESPN. Texas Tech won 48-27. TCU led 10-0 after the first quarter, and Texas Tech scored 27 points in the second. FOX34 Lubbock reported in May that it was the first time since 2015 that the Red Raiders played on Thanksgiving.
 
-Black Friday has grown into a day of college rivalries.
+## Black Friday college scores, Nov. 27
 
-- **Egg Bowl: Mississippi State at Ole Miss, 11 a.m. CT / noon ET, ABC.** The 123rd meeting runs at Vaught-Hemingway Stadium in Oxford, Mississippi, per Mississippi State Athletics. It is the second straight year the Egg Bowl has opened Black Friday at 11 a.m. and the seventh Friday meeting in the series.
-- **Lone Star Showdown: Texas at Texas A&M, 6:30 p.m. CT / 7:30 p.m. ET, ABC.** Texas A&M Athletics listed the kickoff in its television windows release. The game is at Kyle Field in College Station.
-- **Nebraska at Iowa, 11 a.m. CT / noon ET, CBS.** Iowa's regular-season finale is at Kinnick Stadium in Iowa City. Iowa Athletics announced the 11 a.m. Central kickoff and the CBS broadcast on May 27, 2026.
+- **Egg Bowl: Ole Miss 41, Mississippi State 17.** The 123rd meeting kicked off at 11 a.m. CT, noon ET, on ABC at Vaught-Hemingway Stadium in Oxford, Mississippi. Mississippi State led 10-6 at halftime, and Ole Miss scored 35 points in the second half. It was the second straight year the Egg Bowl opened Black Friday and the seventh Friday meeting in the series.
+- **Iowa 31, Nebraska 7.** Iowa's regular-season finale kicked off at 11 a.m. CT, noon ET, on CBS at Kinnick Stadium in Iowa City.
+- **Lone Star Showdown: Texas 16, Texas A&M 6.** The game kicked off at 6:30 p.m. CT, 7:30 p.m. ET, on ABC at Kyle Field in College Station. Neither team scored more than seven points in a quarter.
 
-## Saturday rivalry weekend, Nov. 28
+## Saturday rivalry games, Nov. 28: times and channels
 
 The last Saturday of November carries the sport's oldest rivalries.
 
 - **The Game: Michigan at Ohio State, noon ET, FOX.** Ohio Stadium in Columbus hosts the Big Ten rivalry, with the noon kickoff on FOX reported by FOX Sports.
 - **Georgia Tech at Georgia, 3:30 p.m. ET, ABC.** The in-state rivalry between an Atlantic Coast Conference (ACC) team and a Southeastern Conference (SEC) team, known as Clean, Old-Fashioned Hate, is at Sanford Stadium in Athens; Georgia Athletics lists the 3:30 p.m. kickoff, and ESPN's schedule lists ABC.
 - **Iron Bowl: Auburn at Alabama, 6:30 p.m. CT / 7:30 p.m. ET, ABC.** Auburn Athletics lists the 6:30 p.m. Central kickoff at Bryant-Denny Stadium in Tuscaloosa, and ESPN's schedule lists ABC.
-
 
 ## Not on this weekend
 
@@ -222,4 +229,4 @@ Rivalry weekend sets the field for the 12-team College Football Playoff (CFP). B
 
 ## Plan your weekend
 
-Print the one-page schedule below and keep it by the television, or mark the games on our [November 2026 calendar](/november-calendars.html). For the date itself, see [when Thanksgiving falls](/when-is/thanksgiving/) and [when Black Friday falls](/when-is/black-friday/); our explainer on [why Thanksgiving 2026 is Nov. 26](/news/why-thanksgiving-2026-is-november-26/) covers the fourth-Thursday rule.
+The one-page schedule below lists every kickoff time and channel from the weekend, and the remaining games fit on our [November 2026 calendar](/november-calendars.html). For the date itself, see [when Thanksgiving falls](/when-is/thanksgiving/) and [when Black Friday falls](/when-is/black-friday/); our explainer on [why Thanksgiving 2026 is Nov. 26](/news/why-thanksgiving-2026-is-november-26/) covers the fourth-Thursday rule.
