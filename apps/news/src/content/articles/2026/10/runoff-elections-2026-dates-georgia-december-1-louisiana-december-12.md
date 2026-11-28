@@ -3,7 +3,7 @@ title: "Runoff Election 2026 Dates: Georgia Dec. 1, Louisiana Dec. 12"
 description: "Runoff election 2026 dates: Georgia and Mississippi Dec. 1 if required, Louisiana Saturday, Dec. 12. Early voting and deadlines by state, with a printable."
 type: news
 publishedAt: "2026-10-30T19:45:00-04:00"
-updatedAt: "2026-11-21T15:47:00-05:00"
+updatedAt: "2026-11-28T15:19:00-05:00"
 authors: [christina-gerland]
 category: elections
 keywords: ["runoff election 2026 dates", "georgia runoff 2026 date", "when is the georgia runoff", "louisiana december 12 election"]
@@ -31,21 +31,21 @@ assets:
     layout: list
     rows:
       - ["Fri., Nov. 20", "Georgia: last day to request a runoff absentee ballot (passed)"]
-      - ["Sat., Nov. 21", "Louisiana: last day to register online (GeauxVote)"]
-      - ["Mon., Nov. 23 to Wed., Nov. 25", "Georgia: runoff early voting (shortened for Thanksgiving)"]
-      - ["Sat., Nov. 28", "Mississippi: in-person absentee voting ends at noon"]
-      - ["Sat., Nov. 28 to Sat., Dec. 5", "Louisiana: early voting, 8:30 a.m. to 6 p.m., no Sunday, Nov. 29"]
+      - ["Sat., Nov. 21", "Louisiana: last day to register online (GeauxVote) (passed)"]
+      - ["Mon., Nov. 23 to Wed., Nov. 25", "Georgia: runoff early voting, shortened for Thanksgiving (ended)"]
+      - ["Sat., Nov. 28", "Mississippi: in-person absentee voting ends at noon today"]
+      - ["Sat., Nov. 28 to Sat., Dec. 5", "Louisiana: early voting starts today, 8:30 a.m. to 6 p.m., no Sunday, Nov. 29"]
       - ["Tue., Dec. 1", "Georgia and Mississippi runoff day, if required; Georgia mail ballots due 7 p.m."]
       - ["Tue., Dec. 8", "Louisiana: request a mail ballot; Mississippi: mail ballots due 5 p.m."]
       - ["Fri., Dec. 11", "Louisiana: mail ballot must be received"]
       - ["Sat., Dec. 12", "Louisiana: open general and special primary election day"]
-    note: "Source: georgia.gov; Louisiana Secretary of State; Mississippi Secretary of State, checked Nov. 21, 2026."
+    note: "Source: georgia.gov; Louisiana Secretary of State; Mississippi Secretary of State, checked Nov. 28, 2026."
     noKit: "printable predates the kits; a silent update keeps its layout and changes the facts only"
     description: "Registration, mail ballot, early voting and election-day dates for the Georgia, Louisiana and Mississippi runoffs on Dec. 1 and Dec. 12, 2026."
     alt: "Printable list of 2026 runoff election dates for Georgia, Louisiana and Mississippi"
 summary:
-  - "Georgia's General Election Runoff, if needed, is Tuesday, Dec. 1, 2026, four weeks after the Nov. 3 election. Early voting is Monday, Nov. 23 to Wednesday, Nov. 25."
-  - "Louisiana's second round is Saturday, Dec. 12, with early voting from Nov. 28 to Dec. 5, except Sunday, Nov. 29."
+  - "Georgia's General Election Runoff, if needed, is Tuesday, Dec. 1, 2026, four weeks after the Nov. 3 election. Early voting ran Monday, Nov. 23 to Wednesday, Nov. 25."
+  - "Louisiana's second round is Saturday, Dec. 12, with early voting from Saturday, Nov. 28 (today) to Dec. 5, except Sunday, Nov. 29."
   - "Mississippi holds runoffs on Tuesday, Dec. 1, if required, for judge and school board races."
   - "The registration deadline for the Georgia and Mississippi runoffs was Monday, Nov. 2, the day before the general election."
 faq:
@@ -54,7 +54,7 @@ faq:
   - q: "What is the deadline to register for the Georgia runoff?"
     a: "Monday, Nov. 2, 2026, which has passed, according to georgia.gov. Confirm your status with your county registrar."
   - q: "How long is early voting for the Georgia runoff?"
-    a: "Monday, Nov. 23 to Wednesday, Nov. 25, 2026. georgia.gov says the window is abbreviated due to the Thanksgiving holiday."
+    a: "Monday, Nov. 23 to Wednesday, Nov. 25, 2026, which has ended. georgia.gov said the window was abbreviated due to the Thanksgiving holiday."
   - q: "What happens in Louisiana on Dec. 12, 2026?"
     a: "The Louisiana Secretary of State lists Saturday, Dec. 12 as the Open U.S. Representative General, Open General and a Special Primary for State Senator, 14th Senatorial District, Parish of East Baton Rouge."
   - q: "Is there a general election runoff in Alabama?"
@@ -87,7 +87,7 @@ sources:
   - title: "Election Dates"
     url: "https://www.sos.la.gov/elections-voting/election-dates"
     publisher: "Louisiana Secretary of State"
-    date: "2026-11-14"
+    date: "2026-11-28"
   - title: "2026 Elections (calendar, revised 07/2026)"
     url: "https://www.sos.la.gov/media/p31j4zkc/elections-calendar-2026.pdf"
     publisher: "Louisiana Secretary of State"
@@ -173,9 +173,9 @@ draft: false
 | Milestone | Georgia | Louisiana | Mississippi |
 |---|---|---|---|
 | Election Nov. 3 | General election | U.S. Senate General, open U.S. Representative primary | General election |
-| Register to vote | Mon., Nov. 2 (passed) | Thu., Nov. 12 (passed; in person, by mail or at an Office of Motor Vehicles (OMV) office); Sat., Nov. 21 (today; online, GeauxVote) | Mon., Nov. 2 (passed) |
+| Register to vote | Mon., Nov. 2 (passed) | Thu., Nov. 12 (passed; in person, by mail or at an Office of Motor Vehicles (OMV) office); Sat., Nov. 21 (passed; online, GeauxVote) | Mon., Nov. 2 (passed) |
 | Request a mail or absentee ballot | Fri., Nov. 20 (passed) | Tue., Dec. 8, 4:30 p.m. | Not covered here |
-| Early or in-person absentee voting | Mon., Nov. 23-Wed., Nov. 25 | Sat., Nov. 28-Sat., Dec. 5 (no Sunday, Nov. 29), 8:30 a.m. to 6 p.m. | In-person absentee ends Sat., Nov. 28 at noon |
+| Early or in-person absentee voting | Mon., Nov. 23-Wed., Nov. 25 (ended) | Sat., Nov. 28 (today)-Sat., Dec. 5 (no Sunday, Nov. 29), 8:30 a.m. to 6 p.m. | In-person absentee ends today, Sat., Nov. 28, at noon |
 | Runoff or second-round day | Tue., Dec. 1 (if required) | Sat., Dec. 12, polls open 7 a.m. to 8 p.m. | Tue., Dec. 1 (if required), polls open 7 a.m. to 7 p.m. |
 | Mail ballot must arrive | 7 p.m. on Dec. 1 | Fri., Dec. 11, 4:30 p.m. | Tue., Dec. 8 at 5 p.m. if postmarked by Dec. 1 |
 
@@ -183,11 +183,11 @@ Dates come from georgia.gov, the Louisiana Secretary of State's 2026 elections c
 
 ## When is the Georgia runoff and what are the deadlines?
 
-georgia.gov lists the General Election Runoff for Tuesday, Dec. 1, 2026, if needed. That is four weeks after the Nov. 3 election. The georgia.gov early-voting page says hours are "generally, Monday through Friday, 9 a.m. to 5 p.m.," and that counties may open as early as 7 a.m. and close as late as 7 p.m. It calls the window "very short" because of the Thanksgiving holiday. The state's pages we read do not give Election Day poll hours for the runoff, so check with your county election office.
+georgia.gov lists the General Election Runoff for Tuesday, Dec. 1, 2026, if needed. That is four weeks after the Nov. 3 election. The georgia.gov early-voting page says hours are "generally, Monday through Friday, 9 a.m. to 5 p.m.," and that counties may open as early as 7 a.m. and close as late as 7 p.m. It called the window "very short" because of the Thanksgiving holiday. The state's pages we read do not give Election Day poll hours for the runoff, so check with your county election office.
 
 - **Register:** georgia.gov says Monday, Nov. 2 "is the last day eligible Georgians can register to vote in the Runoff Election, if one is required." That deadline has passed; confirm your status with your county registrar.
 - **Absentee ballot:** the last day to request one was Friday, Nov. 20. Absentee ballots must be received by 7 p.m. on Dec. 1.
-- **Early voting:** Monday, Nov. 23 to Wednesday, Nov. 25. georgia.gov calls it "a very short early voting window, abbreviated due to the Thanksgiving holiday."
+- **Early voting:** Monday, Nov. 23 to Wednesday, Nov. 25, now ended. georgia.gov called it "a very short early voting window, abbreviated due to the Thanksgiving holiday."
 
 The Current and CBS News reported that the U.S. Senate race in Georgia was decided on Nov. 3 without a runoff, so it will not go to Dec. 1. As of Saturday, Nov. 7, none of the sources we read reported a Georgia statewide runoff. Atlanta News First reported on Nov. 4 that state House District 151 goes to the Dec. 1 runoff between Republican incumbent Mike Cheokas and Democrat Ethan Wolfe, with independent Travis Lockhart third. It wrote that no candidate crossed 50%, so the two "will advance to a general election runoff on Tuesday, Dec. 1, 2026." CBS News Atlanta also reported on Nov. 4 that neither Cheokas nor Wolfe passed 50%. The Georgia Secretary of State had not posted a runoff list we could open, and other local or legislative contests may also go to Dec. 1. The full official list is not yet posted.
 
@@ -204,35 +204,24 @@ The Louisiana Secretary of State's Election Dates page lists Nov. 3 as "U.S. Sen
 | Louisiana deadline for Dec. 12 | Date |
 |---|---|
 | Register in person, by mail or at an Office of Motor Vehicles (OMV) office | Thu., Nov. 12 (passed) |
-| Register online (GeauxVote) | Sat., Nov. 21 (today) |
-| Early voting, 8:30 a.m. to 6 p.m. | Sat., Nov. 28-Sat., Dec. 5, except Sun., Nov. 29 |
+| Register online (GeauxVote) | Sat., Nov. 21 (passed) |
+| Early voting, 8:30 a.m. to 6 p.m. | Sat., Nov. 28 (starts today)-Sat., Dec. 5, except Sun., Nov. 29 |
 | Request a mail ballot | Tue., Dec. 8, by 4:30 p.m. |
 | Mail ballot must be received | Fri., Dec. 11, by 4:30 p.m. |
 
 As of Nov. 7, two Louisiana congressional districts go to the Saturday, Dec. 12 runoff. The Rapides Parish Journal and KPLC reported that the 5th District runoff is between state Rep. Patricia "Pat" Moore (Democrat) and state Rep. Gabe Firment (Republican), and KALB (Nov. 4) and WBRZ (Nov. 3) also reported the 5th District runoff. WBRZ (Nov. 3 and Nov. 4) reported that the 6th District runoff is between Chauna Banks (Democrat) and Blake Miguez (Republican). The Rapides Parish Journal and KPLC said no candidate won more than 50% in the nine-candidate Nov. 3 open primary in the 5th District. The Rapides Parish Journal noted that "all results from the Nov. 3 election remain unofficial and subject to certification." The Louisiana Secretary of State had not posted a runoff list we could open, so other contests may be added to the Dec. 12 ballot.
 
-The Dec. 12 vote is only the first round for the 14th Senatorial District seat in East Baton Rouge Parish. The same Secretary of State page lists a "January 9, 2027 - Special General (State Senator, 14th Senatorial District, Parish of East Baton Rouge) Election."
-
-| Louisiana deadline for the Jan. 9, 2027 special general (Senate District 14) | Date |
-|---|---|
-| Register in person, by mail or at an OMV office | Wed., Dec. 9, 2026 |
-| Register online (GeauxVote) | Sat., Dec. 19, 2026 |
-| Early voting, 8:30 a.m. to 6 p.m. | Wed., Dec. 23, 2026-Sat., Jan. 2, 2027, except Dec. 24, Dec. 25, Dec. 27, Dec. 31 and Jan. 1 |
-| Request a mail ballot | Tue., Jan. 5, 2027, by 4:30 p.m. |
-| Mail ballot must be received | Fri., Jan. 8, 2027, by 4:30 p.m. |
-| Election day, polls open 7 a.m. to 8 p.m. | Sat., Jan. 9, 2027 |
-
-The mail ballot deadlines on that page do not apply to military and overseas voters.
+The Louisiana Secretary of State's election-dates page, read Nov. 28, lists no Jan. 9, 2027 election. The next later date it lists is "February 6, 2027 - Special Primary Election."
 
 Louisiana readers can also look at our [Louisiana sample ballot guide](/news/louisiana-sample-ballot-2026-senate-amendments/) for the Nov. 3 ballot.
 
 ## What is on the Mississippi runoff calendar for Dec. 1?
 
-The Mississippi Secretary of State lists Tuesday, Dec. 1 as "General Election/Special Election Runoff Day (if required) for Mississippi Supreme Court, Court of Appeals, Chancery, Circuit, and County Court Judges; School Board Members/Trustees," with polls open 7 a.m. to 7 p.m. The runoff registration deadline was Nov. 2. Circuit clerks' offices are open today, Saturday, Nov. 21, from 8 a.m. to 12 p.m. for runoff absentee voting, and in-person absentee voting ends Saturday, Nov. 28 at noon. The calendar also notes: "The regularly scheduled election for Mississippi Supreme Court is currently enjoined due to a federal court order." We could not confirm which contests, if any, will be on the Dec. 1 runoff ballot. Mail ballots must be postmarked by runoff day and received by Dec. 8 at 5 p.m.
+The Mississippi Secretary of State lists Tuesday, Dec. 1 as "General Election/Special Election Runoff Day (if required) for Mississippi Supreme Court, Court of Appeals, Chancery, Circuit, and County Court Judges; School Board Members/Trustees," with polls open 7 a.m. to 7 p.m. The runoff registration deadline was Nov. 2. Circuit clerks' offices were open Saturday, Nov. 21, from 8 a.m. to 12 p.m. for runoff absentee voting, and in-person absentee voting ends today, Saturday, Nov. 28, at noon. The calendar also notes: "The regularly scheduled election for Mississippi Supreme Court is currently enjoined due to a federal court order." We could not confirm which contests, if any, will be on the Dec. 1 runoff ballot. Mail ballots must be postmarked by runoff day and received by Dec. 8 at 5 p.m.
 
 ## Do Texas and Alabama have general election runoffs?
 
-Texas local runoffs are called by each city, school district or other local body, so check its own page. Two cities have announced Saturday, Dec. 12, 2026 for runoffs from the Nov. 3 local elections, according to their own pages. The City of Austin listed Thursday, Nov. 12, now past, as the last day to register, early voting in person from Monday, Nov. 30 to Tuesday, Dec. 8, and Tuesday, Dec. 1 as the last day to apply for a ballot by mail (it must be received by the early voting clerk). The Austin Chronicle reported on Nov. 4 that City Council Districts 1, 3 and 5 go to the runoff, and Austin's calendar showed the canvass of the Nov. 3 results for Nov. 17, so those pairings were unofficial until then. The calendar schedules the canvass of the runoff results for Wednesday, Dec. 23 at 10 a.m. in Council Chambers at City Hall, and says the actual date could be earlier. The City of Corpus Christi will hold its runoff from 7:00 a.m. to 7:00 p.m. for Mayor, At-Large Council Member (two positions) and Council Member Districts 1 to 5. Its City Council was to canvass the Nov. 3 results on Nov. 17, early voting for the runoff runs from Monday, Nov. 30 through Tuesday, Dec. 8, and the city says early voting and election day locations will be announced later. The City Council canvasses the runoff results on Monday, Dec. 21 at 10 a.m. in Council Chambers, the city says, and the 2026-2028 council is sworn in at 5 p.m. on Monday, Jan. 11, 2027. For other Texas cities and counties, check their own election pages. Our [Texas election calendar](/news/texas-election-calendar-2026-early-voting-dates-deadlines/) covers the state's other dates. Alabama has runoffs only in primaries, and the Alabama Secretary of State lists the 2026 primary runoff as June 16. No Alabama general election runoff appears in that calendar.
+Texas local runoffs are called by each city, school district or other local body, so check its own page. Two cities have announced Saturday, Dec. 12, 2026 for runoffs from the Nov. 3 local elections, according to their own pages. The City of Austin listed Thursday, Nov. 12, now past, as the last day to register, early voting in person from Monday, Nov. 30 to Tuesday, Dec. 8, and Tuesday, Dec. 1 as the last day to apply for a ballot by mail (it must be received by the early voting clerk). The Austin Chronicle reported on Nov. 4 that City Council Districts 1, 3 and 5 go to the runoff, and Austin's calendar showed the canvass of the Nov. 3 results for Nov. 17, so those pairings were unofficial until that date. The calendar schedules the canvass of the runoff results for Wednesday, Dec. 23 at 10 a.m. in Council Chambers at City Hall, and says the actual date could be earlier. The City of Corpus Christi will hold its runoff from 7:00 a.m. to 7:00 p.m. for Mayor, At-Large Council Member (two positions) and Council Member Districts 1 to 5. Its City Council was to canvass the Nov. 3 results on Nov. 17, early voting for the runoff runs from Monday, Nov. 30 through Tuesday, Dec. 8, and the city says early voting and election day locations will be announced later. The City Council canvasses the runoff results on Monday, Dec. 21 at 10 a.m. in Council Chambers, the city says, and the 2026-2028 council is sworn in at 5 p.m. on Monday, Jan. 11, 2027. For other Texas cities and counties, check their own election pages. Our [Texas election calendar](/news/texas-election-calendar-2026-early-voting-dates-deadlines/) covers the state's other dates. Alabama has runoffs only in primaries, and the Alabama Secretary of State lists the 2026 primary runoff as June 16. No Alabama general election runoff appears in that calendar.
 
 ## Print the runoff dates
 

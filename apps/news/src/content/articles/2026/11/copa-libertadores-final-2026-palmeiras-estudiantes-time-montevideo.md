@@ -1,9 +1,9 @@
 ---
 title: "Copa Libertadores Final 2026: Palmeiras vs Estudiantes at 3 p.m. ET"
-description: "The Libertadores final is Nov. 28 at 3 p.m. ET in Montevideo, live on beIN Sports. Kickoff in every U.S. zone and abroad, plus a printable watch card."
+description: "The Libertadores final kicked off Nov. 28 at 3 p.m. ET in Montevideo, live on beIN Sports. Kickoff in every U.S. zone and abroad, plus a watch card."
 type: news
 publishedAt: "2026-11-17T10:40:00-05:00"
-updatedAt: "2026-11-17T10:40:00-05:00"
+updatedAt: "2026-11-28T15:18:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["copa libertadores final 2026 time", "libertadores final 2026 date", "where to watch libertadores final", "palmeiras vs estudiantes time"]
@@ -31,7 +31,7 @@ assets:
 hero:
   src: ../../../../assets/news/copa-libertadores-final-2026-palmeiras-estudiantes-time-montevideo/copa-libertadores-final-2026-palmeiras-estudiantes-time-montevideo.webp
   alt: "Estadio Centenario in Montevideo, host of the 2026 Copa Libertadores final, wide view of the stadium interior, file photo"
-  caption: "File photo of the Estadio Centenario in Montevideo, the stadium for the 2026 Copa Libertadores final on Saturday, Nov. 28."
+  caption: "File photo of the Estadio Centenario in Montevideo, the stadium for the 2026 Copa Libertadores final, played on Saturday, Nov. 28."
   credit: "Photo: TitiNicola / Wikimedia Commons, cropped, edited"
   license:
     name: "CC BY-SA 4.0"
@@ -40,10 +40,10 @@ hero:
     author: "TitiNicola"
     authorUrl: "https://commons.wikimedia.org/wiki/User:TitiNicola"
 summary:
-  - "The 2026 Copa Libertadores final is Saturday, Nov. 28, 2026, at the Estadio Centenario in Montevideo, Uruguay, with kickoff at 3 p.m. ET, per beIN Sports, the U.S. rights holder."
-  - "Kickoff is 3 p.m. ET, 2 p.m. CT, 1 p.m. MT and noon PT; 5 p.m. in Brasília, Montevideo and Buenos Aires, 8 p.m. in London and 9 p.m. in Madrid."
+  - "The 2026 Copa Libertadores final was today, Saturday, Nov. 28, 2026, at the Estadio Centenario in Montevideo, Uruguay, with kickoff at 3 p.m. ET (17:00 local), per beIN Sports, the U.S. rights holder."
+  - "Kickoff was 3 p.m. ET, 2 p.m. CT, 1 p.m. MT and noon PT; 5 p.m. in Brasília, Montevideo and Buenos Aires, 8 p.m. in London and 9 p.m. in Madrid."
   - "Palmeiras of Brazil plays Estudiantes de La Plata of Argentina; both won their semifinals on penalties, per CONMEBOL."
-  - "In the U.S. the final is live and exclusive on beIN Sports; Brazil, Argentina and UK broadcasters are not yet announced on the broadcasters' own pages."
+  - "In the U.S. the final was live and exclusive on beIN Sports; Brazil, Argentina and UK broadcasters are not yet announced on the broadcasters' own pages."
 faq:
   - q: "Why does beIN Sports list 1 p.m. PT?"
     a: "beIN's article prints \"1:00 PM PT\" next to 3:00 PM ET. Three hours before 3 p.m. ET on Nov. 28 is noon PT, so this page uses noon PT, computed from the 3 p.m. ET and 5 p.m. Brasília times."
@@ -100,9 +100,9 @@ downloads:
 draft: false
 ---
 
-**The 2026 Copa Libertadores final is Saturday, Nov. 28, 2026, with Palmeiras and Estudiantes de La Plata kicking off at 3 p.m. ET at the Estadio Centenario in Montevideo, Uruguay, according to beIN Sports, the U.S. rights holder.** beIN's Nov. 16 article describes the match as live and exclusive on beIN Sports and does not give a channel number. The South American Football Confederation (CONMEBOL) lists the final at 17:00 local time.
+**The 2026 Copa Libertadores final kicked off today, Saturday, Nov. 28, 2026, with Palmeiras and Estudiantes de La Plata starting at 3 p.m. ET at the Estadio Centenario in Montevideo, Uruguay, according to beIN Sports, the U.S. rights holder.** beIN's Nov. 16 article described the match as live and exclusive on beIN Sports and does not give a channel number. The South American Football Confederation (CONMEBOL) lists the final at 17:00 local time.
 
-Brazilian outlets agree on the hour for Brazil: two Brazilian outlets, dgabc.com.br and Tribuna do Sertão, both reported on Oct. 31 that the match is at 5 p.m. Brasília time. On Nov. 28 Montevideo, Buenos Aires and Brasília are all three hours ahead of ET, which gives the table below.
+Brazilian outlets agree on the hour for Brazil: two Brazilian outlets, dgabc.com.br and Tribuna do Sertão, both reported on Oct. 31 that the match was set for 5 p.m. Brasília time. On Nov. 28 Montevideo, Buenos Aires and Brasília are all three hours ahead of ET, which gives the table below.
 
 ## Libertadores final kickoff by time zone
 
@@ -128,7 +128,7 @@ In 2025, Flamengo beat Palmeiras 1-0 in the final on Nov. 29 at the Estadio Monu
 
 ## Where to watch the Libertadores final
 
-In the U.S., beIN Sports has the final live and exclusively, per its own article. Broadcasters in Brazil, Argentina and the UK are not yet announced on the broadcasters' own pages, so none is listed here. CONMEBOL's site does not list ticket or gate details for the final in the pages checked.
+In the U.S., beIN Sports had the final live and exclusively, per its own article. Broadcasters in Brazil, Argentina and the UK are not yet announced on the broadcasters' own pages, so none is listed here. CONMEBOL's site does not list ticket or gate details for the final in the pages checked.
 
 ## What the Libertadores champion earns
 
@@ -138,4 +138,4 @@ The winner then goes on to the club competition run by Fédération Internationa
 
 ## Using the Libertadores watch card
 
-The printable has the 3 p.m. ET kickoff in four U.S. time zones, the stadium, beIN Sports as the channel and a box for the final score. Mark Saturday, Nov. 28 on the [November 2026 printable calendar](/november-calendars.html) or the [printable weekly calendar](/printable-weekly-calendar.html). A week earlier, the [Copa Sudamericana final](/news/copa-sudamericana-final-2026-atletico-mineiro-boca-time-barranquilla/) is on Sat., Nov. 21.
+The printable has the 3 p.m. ET kickoff in four U.S. time zones, the stadium, beIN Sports as the channel and a box for the final score. Find Saturday, Nov. 28 on the [November 2026 printable calendar](/november-calendars.html) or the [printable weekly calendar](/printable-weekly-calendar.html). A week earlier, the [Copa Sudamericana final](/news/copa-sudamericana-final-2026-atletico-mineiro-boca-time-barranquilla/) was on Sat., Nov. 21.

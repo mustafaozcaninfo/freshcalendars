@@ -1,9 +1,9 @@
 ---
 title: "Apple Black Friday 2026: Gift Cards up to $300, Nov. 27-30"
-description: "Apple's Black Friday 2026 event runs Nov. 27-30 with gift cards up to $300. Every eligible model and its amount in one table, plus a printable."
+description: "Apple's Black Friday 2026 event runs through Nov. 30 with gift cards up to $300. Every eligible model and its amount in one table, plus a printable."
 type: news
 publishedAt: "2026-11-19T15:25:00-05:00"
-updatedAt: "2026-11-25T16:49:00-05:00"
+updatedAt: "2026-11-28T15:44:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["apple black friday 2026", "apple shopping event 2026", "apple black friday gift card", "apple black friday 2026 dates"]
@@ -26,8 +26,8 @@ assets:
         - { key: "item", label: "Product" }
         - { key: "card", label: "Gift card", align: "right" }
       rows:
-        - { cells: { item: "Event starts Fri., Nov. 27, 2026, 12:00 a.m. Pacific Time", card: "-" }, src: 1, quote: "The promotion begins on November 27, 2026, at 12:00 a.m. PT and ends on November 30, 2026, at 11:59 p.m. PT." }
-        - { cells: { item: "Event ends Mon., Nov. 30, 2026, 11:59 p.m. Pacific Time", card: "-" }, src: 1, quote: "The promotion begins on November 27, 2026, at 12:00 a.m. PT and ends on November 30, 2026, at 11:59 p.m. PT." }
+        - { cells: { item: "Event started Fri., Nov. 27, 2026, 12:00 a.m. Pacific Time", card: "-" }, src: 1, quote: "The promotion begins on November 27, 2026, at 12:00 a.m. PT and ends on November 30, 2026, at 11:59 p.m. PT." }
+        - { cells: { item: "Event ends Mon., Nov. 30, 2026, 11:59 p.m. Pacific Time (running now)", card: "-" }, src: 1, quote: "The promotion begins on November 27, 2026, at 12:00 a.m. PT and ends on November 30, 2026, at 11:59 p.m. PT." }
         - { cells: { item: "iPhone 17e", card: "$50" }, src: 1, quote: "iPhone 17e $50" }
         - { cells: { item: "iPhone 16, iPhone 17", card: "$75" }, src: 1, quote: "iPhone 16, iPhone 17 $75" }
         - { cells: { item: "iPhone Air", card: "$100" }, src: 1, quote: "iPhone Air $100" }
@@ -63,13 +63,13 @@ hero:
     source: "https://commons.wikimedia.org/wiki/File:Apple_Store,_Maine_Mall.jpg"
     author: "Seasider53"
 summary:
-  - "Apple's terms say the Black Friday event runs from Nov. 27, 2026 at 12:00 a.m. Pacific Time to Nov. 30, 2026 at 11:59 p.m. Pacific Time, in the U.S."
+  - "Apple's terms say the Black Friday event began Nov. 27, 2026 at 12:00 a.m. Pacific Time and runs through Nov. 30, 2026 at 11:59 p.m. Pacific Time, in the U.S. It is running now."
   - "The offer is a gift card for future purchases with an eligible product: $25 to $300, with the most on the MacBook Pro 16-inch. Apple's terms add a discount equal to the card's value off the product, with all items in the cart charged."
   - "Each purchaser can get two promotion products per eligible product category. Refurbished, open-box and end-of-life items, resellers and carrier-connected purchases do not qualify."
   - "In 2025, MacRumors reported gift cards up to $250 for Nov. 28 to Dec. 1; the 2026 Mac maximum is $300."
 faq:
   - q: "When does Apple's Black Friday 2026 event start and end?"
-    a: "Apple's terms say it begins Nov. 27, 2026 at 12:00 a.m. Pacific Time and ends Nov. 30, 2026 at 11:59 p.m. Pacific Time. Converted, that is 3:00 a.m. ET on Nov. 27 and 2:59 a.m. ET on Dec. 1."
+    a: "Apple's terms say it began Nov. 27, 2026 at 12:00 a.m. Pacific Time and ends Nov. 30, 2026 at 11:59 p.m. Pacific Time. Converted, that is 3:00 a.m. ET on Nov. 27 and 2:59 a.m. ET on Dec. 1."
   - q: "Does Apple take money off during Black Friday?"
     a: "Apple's terms say qualifying buyers receive a discount equal to the value of the promotion product off the price of the eligible product at purchase, and are charged for all items in the cart, including the promotion product. The terms call it redeemable for future purchases, and the pages list no discount percentage."
   - q: "How many gift cards can one person get?"
@@ -77,7 +77,7 @@ faq:
   - q: "Can you use an Apple Upgrade plan or carrier deal?"
     a: "No. Apple's terms say carrier-connected purchases and Apple Upgrade purchases do not qualify."
   - q: "Are Apple Stores open on Thanksgiving or Black Friday 2026?"
-    a: "Apple has not posted hours for Thursday, Nov. 26 or Friday, Nov. 27 on its pages we read. Check your store's page."
+    a: "Apple had not posted hours for Thursday, Nov. 26 or Friday, Nov. 27 on its pages we read on Nov. 25. Check your store's page."
   - q: "Is the Apple Black Friday offer the same in Canada and the UK?"
     a: "The Canadian and UK Apple pages show the same Nov. 27-30 dates. The Canadian page says \"Get an Apple Gift Card for up to $420\" with an eligible product and shows no per-product chart; the UK page showed no gift card amount when we read it on Nov. 25."
 sources:
@@ -121,7 +121,7 @@ downloads:
 draft: false
 ---
 
-**Apple's Black Friday 2026 event runs from Nov. 27 to Nov. 30, 2026 in the U.S., with gift cards of $25 to $300 on eligible products, according to the terms Apple posted on apple.com, which we read on Nov. 25.** The terms give the start as 12:00 a.m. Pacific Time (PT) on Nov. 27 and the end as 11:59 p.m. PT on Nov. 30. The table below lists every eligible model with its gift card, and the terms hold two limits most coverage skips.
+**Apple's Black Friday 2026 event began Nov. 27 and runs through Nov. 30, 2026 in the U.S., with gift cards of $25 to $300 on eligible products, according to the terms Apple posted on apple.com, which we read on Nov. 25.** The terms give the start as 12:00 a.m. Pacific Time (PT) on Nov. 27 and the end as 11:59 p.m. PT on Nov. 30, so the event is running now. The table below lists every eligible model with its gift card, and the terms hold two limits most coverage skips.
 
 ## When does Apple's Black Friday 2026 event start and end?
 
@@ -129,8 +129,8 @@ Apple's terms say: "The promotion begins on November 27, 2026, at 12:00 a.m. PT 
 
 | Moment | Apple's time (PT) | Eastern Time (our conversion) |
 |---|---|---|
-| Event starts, Fri., Nov. 27 (Black Friday) | 12:00 a.m. | 3:00 a.m. |
-| Event ends, Mon., Nov. 30 (Cyber Monday) | 11:59 p.m. | 2:59 a.m. on Tue., Dec. 1 |
+| Event started, Fri., Nov. 27 (Black Friday) | 12:00 a.m. | 3:00 a.m. |
+| Event ends, Mon., Nov. 30 (Cyber Monday; running now) | 11:59 p.m. | 2:59 a.m. on Tue., Dec. 1 |
 
 Per the terms, the offer applies at Apple Store locations, Apple Store Online, the Apple Store app and Apple's phone sales line. Apple's event page says "From November 27 through November 30, 2026" and adds "While supplies last." See the dates on our [November 2026 printable calendar](/november-calendars.html), and the dates of [Black Friday](/when-is/black-friday/) and [Cyber Monday](/when-is/cyber-monday/).
 
@@ -182,7 +182,7 @@ In 2025, MacRumors reported Apple's event ran from Fri., Nov. 28 to Mon., Dec. 1
 
 ## What has Apple not posted for Black Friday 2026?
 
-- Apple Store hours on Thanksgiving, Nov. 26, and Black Friday, Nov. 27: not posted on the apple.com pages we read; check your store's page.
+- Apple Store hours on Thanksgiving, Nov. 26, and Black Friday, Nov. 27: not posted on the apple.com pages we read on Nov. 25; check your store's page.
 - Gift card amounts in the UK, and a per-product chart for Canada. Both country pages show the same Nov. 27-30 dates; the Canadian page says an Apple Gift Card for up to $420 and the UK page shows no amount.
 - A release from Apple Newsroom: we found none as of Nov. 19.
 

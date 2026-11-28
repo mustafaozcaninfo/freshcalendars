@@ -1,9 +1,9 @@
 ---
 title: "UK Christmas Markets 2026: York and Cardiff Open Nov. 12"
-description: "UK Christmas markets 2026: York and Cardiff opened 12 November, Belfast on the 14th, Bath on 26 November, Lincoln on 3 December. Hours and a printable."
+description: "UK Christmas markets 2026: York and Cardiff opened 12 November, Belfast on the 14th, Bath on 26 November, Lincoln (sold out) on 3 December. Hours, printable."
 type: explainer
 publishedAt: "2026-11-04T06:00:00-05:00"
-updatedAt: "2026-11-21T15:46:00-05:00"
+updatedAt: "2026-11-28T15:19:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["york christmas market 2026", "bath christmas market 2026", "cardiff christmas market 2026", "belfast christmas market 2026", "lincoln cathedral christmas market 2026"]
@@ -20,7 +20,7 @@ hero:
 summary:
   - "York's Christmas market runs 12 November to 21 December 2026, 10.30am to 7pm Wednesday to Monday and closed on Tuesdays, according to Visit York."
   - "Cardiff's market opened Thursday 12 November and runs to Wednesday 23 December; Bath's runs Thursday 26 November to Sunday 13 December, per the organisers' own sites."
-  - "Lincoln Cathedral calls its 3 to 5 December market its first-ever, with tickets on sale; Belfast's market opened at noon on Saturday 14 November and runs to Tuesday 22 December."
+  - "Lincoln Cathedral calls its 3 to 5 December market its first-ever, which is sold out; Belfast's market opened at noon on Saturday 14 November and runs to Tuesday 22 December."
   - "By our count, York is open on 35 of its 40 dates, and all of York, Bath and Cardiff are open in the week of Monday 30 November, the same week as Lincoln."
 faq:
   - q: "When does the York Christmas market open in 2026?"
@@ -31,8 +31,8 @@ faq:
     a: "Yes. The Cardiff Christmas Market site lists Sundays 10am to 5pm, with Monday to Saturday 10am to 6pm and a late night to 7pm every Thursday in December."
   - q: "When does the Belfast Christmas market close in 2026?"
     a: "Tuesday 22 December 2026, according to Belfast City Council's Christmas page, which lists the market from Saturday 14 November in the City Hall grounds. The council has not yet announced daily hours."
-  - q: "Is the Lincoln Cathedral Christmas market free?"
-    a: "The cathedral's homepage says tickets are on sale for the market on 3 to 5 December 2026. It does not print a price or opening hours, so check the cathedral's site."
+  - q: "Can you still get tickets for the Lincoln Cathedral Christmas market?"
+    a: "No. The cathedral's homepage, read on 28 November 2026, says \"the event is sold out\", that it will not sell tickets at the door and that admission is not permitted without an event ticket. The cathedral is closed for general sightseeing from Thursday 3 to Saturday 5 December 2026. It does not print opening hours."
 sources:
   - title: "York Christmas Market 2026 | Visit York"
     url: "https://visityork.org/experiences/york-christmas-market-2026"
@@ -49,7 +49,7 @@ sources:
   - title: "Lincoln Cathedral"
     url: "https://www.lincolncathedral.com/"
     publisher: "Lincoln Cathedral"
-    date: "2026-11-14"
+    date: "2026-11-28"
   - title: "Christmas Lights Switch-on"
     url: "https://www.belfastcity.gov.uk/christmaslights"
     publisher: "Belfast City Council"
@@ -102,14 +102,14 @@ assets:
         - { name: "York", status: open, detail: "Nov. 12 to Dec. 21, 10.30am to 7pm Wednesday to Monday, closed Tuesdays", src: 1, quote: "10.30am – 7pm, Wednesday–Monday" }
         - { name: "Cardiff", status: open, detail: "Nov. 12 to Dec. 23, 10am to 6pm Monday to Saturday, Sundays 10am to 5pm", src: 3, quote: "From Thursday 12 November to Wednesday 23 December" }
         - { name: "Bath", status: open, detail: "Nov. 26 to Dec. 13, hours vary by day", src: 2, quote: "Thursday 26th November to Sunday 13th December 2026 (inclusive)" }
-        - { name: "Lincoln Cathedral", status: limited, detail: "Ticketed, Dec. 3 to 5", src: 4, quote: "taking place 3–5 December" }
+        - { name: "Lincoln Cathedral", status: limited, detail: "Sold out, Dec. 3 to 5; closed to sightseers", src: 4, quote: "Please note that the event is sold out!" }
         - { name: "Belfast", status: limited, detail: "Nov. 14 to Dec. 22, switch-on Nov. 14 at 6.30pm", src: 6, quote: "Saturday 14 November to Tuesday 22 December 2026" }
       unconfirmed:
         - { label: "Belfast Christmas market daily hours", why: "Not yet announced by Belfast City Council" }
-        - { label: "Lincoln Cathedral market ticket price and hours", why: "Not printed on the cathedral homepage" }
+        - { label: "Lincoln Cathedral market opening hours", why: "Not printed on the cathedral homepage" }
 ---
 
-**York's Christmas market opened Thursday 12 November 2026 and runs to 21 December, and Cardiff's opened the same day and runs to Wednesday 23 December**, according to Visit York and the Cardiff Christmas Market's own site. Bath's follows on Thursday 26 November, Lincoln Cathedral holds a ticketed market on 3 to 5 December and Belfast's opened at noon on 14 November and closes on 22 December. Our comparison table, a week-by-week grid and a one-page printable are below.
+**York's Christmas market opened Thursday 12 November 2026 and runs to 21 December, and Cardiff's opened the same day and runs to Wednesday 23 December**, according to Visit York and the Cardiff Christmas Market's own site. Bath's opened on Thursday 26 November, Lincoln Cathedral holds a sold-out ticketed market on 3 to 5 December and Belfast's opened at noon on 14 November and closes on 22 December. Our comparison table, a week-by-week grid and a one-page printable are below.
 
 We also cover [Manchester and Birmingham](/news/manchester-birmingham-christmas-markets-2026-dates-opening-times/), [Edinburgh](/news/edinburghs-christmas-2026-dates-big-wheel-hogmanay-torchlight/), Newcastle's [Fenwick Christmas window](/news/fenwick-christmas-window-2026-newcastle-public-viewing-monday-2-november/) and [London's Hyde Park Winter Wonderland](/news/hyde-park-winter-wonderland-2026-dates-opening-times-tickets/) in separate stories.
 
@@ -120,10 +120,10 @@ We also cover [Manchester and Birmingham](/news/manchester-birmingham-christmas-
 | York | 12 Nov. to 21 Dec. | Tuesdays | 10.30am to 7pm, Wednesday to Monday | Same hours | Closes 5pm Monday 21 Dec. |
 | Bath | 26 Nov. to 13 Dec. | None listed | Mon. to Wed. 10am to 7pm; Thu. to Sat. 10am to 8pm | Sunday 10am to 6pm | Sunday 13 Dec. |
 | Cardiff | 12 Nov. to 23 Dec. | None listed | Mon. to Sat. 10am to 6pm; Thursdays in December to 7pm | Sundays 10am to 5pm | Wednesday 23 Dec. |
-| Lincoln Cathedral | 3 to 5 Dec. | Not applicable | Not printed | Not printed | Saturday 5 Dec. |
+| Lincoln Cathedral | 3 to 5 Dec., sold out; closed to sightseers | Not applicable | Not printed | Not printed | Saturday 5 Dec. |
 | Belfast | 14 Nov. to 22 Dec., opened noon on 14 Nov. | Not announced | Not announced | Not announced | Tuesday 22 Dec. |
 
-Sources: Visit York, the Bath Christmas Market and Cardiff Christmas Market sites, Lincoln Cathedral and Belfast City Council, all seen between 4 and 14 November 2026 (Visit York's page was last read on 4 November, as it now blocks automated access). Saturday 5 December for Lincoln is our reading of the cathedral's "3 to 5 December" and its weekday; the cathedral prints no hours.
+Sources: Visit York, the Bath Christmas Market and Cardiff Christmas Market sites, Lincoln Cathedral and Belfast City Council, seen between 4 and 14 November 2026, and Lincoln Cathedral on 28 November (Visit York's page was last read on 4 November, as it now blocks automated access). Saturday 5 December for Lincoln is our reading of the cathedral's "3 to 5 December" and its weekday; the cathedral prints no hours.
 
 ## What are the York Christmas market 2026 dates and hours?
 
@@ -149,7 +149,7 @@ The Cardiff Christmas Market runs "from Thursday 12 November to Wednesday 23 Dec
 
 ## Is there a Christmas market at Lincoln Cathedral in 2026?
 
-Lincoln Cathedral's homepage announces "Lincoln's first-ever Cathedral Christmas Market", "taking place 3–5 December", and says tickets are on sale. That is Thursday to Saturday in 2026. The page does not print a ticket price or opening hours, so check the cathedral's site before you plan a trip.
+Lincoln Cathedral's homepage announces "Lincoln's first-ever Cathedral Christmas Market", "taking place 3–5 December", and says: "Please note that the event is sold out! We will not be selling tickets at the door, and admission is not permitted without an event ticket." That is Thursday to Saturday in 2026. The cathedral adds that it "will be closed for general sightseeing visits from Thursday 3 to Saturday 5 December 2026, while our Christmas Market takes place." The page, read on 28 November, does not print opening hours.
 
 ## When does the Belfast Christmas market open in 2026?
 
@@ -173,6 +173,6 @@ The week of Monday 30 November is the only one in which York, Bath, Cardiff and 
 
 ## UK Christmas market dates to mark: openings, last days and Belfast switch-on
 
-The printable lists each opening, York's 5pm close on 21 December, Lincoln's dates and Belfast's switch-on at 6.30pm, market opening at noon and closing on 22 December. Print it, then add the dates to the [November 2026 printable calendar](/november-calendars.html) and the [December 2026 printable calendar](/december-calendars.html).
+The printable lists each opening, York's 5pm close on 21 December, Lincoln's sold-out dates and Belfast's switch-on at 6.30pm, market opening at noon and closing on 22 December. Print it, then add the dates to the [November 2026 printable calendar](/november-calendars.html) and the [December 2026 printable calendar](/december-calendars.html).
 
-Dates and hours can change, and we checked the organisers' pages on 14 November 2026. Belfast's daily hours and the Lincoln hours and prices are still to come.
+Dates and hours can change, and we checked the organisers' pages on 14 November 2026 and Lincoln Cathedral's on 28 November. Belfast's daily hours and the Lincoln hours are still to come.

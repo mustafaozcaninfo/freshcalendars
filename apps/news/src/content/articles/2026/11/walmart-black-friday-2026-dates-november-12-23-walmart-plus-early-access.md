@@ -3,7 +3,7 @@ title: "Walmart Black Friday 2026: Online Nov. 23, Stores Nov. 27, 6 a.m."
 description: "Walmart Black Friday 2026 deals began online Nov. 23 at 12:01 a.m. ET; stores open 6 a.m. Nov. 27, closed Thanksgiving. Time zone table, printable."
 type: news
 publishedAt: "2026-10-31T23:41:00-04:00"
-updatedAt: "2026-11-25T16:49:00-05:00"
+updatedAt: "2026-11-28T15:45:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["walmart black friday 2026", "when does walmart black friday start 2026", "walmart+ early access black friday 2026", "walmart cyber monday 2026"]
@@ -12,7 +12,7 @@ assets:
   overlay: true
   kicker: "Walmart Black Friday 2026 · Nov. 27"
   date: "2026-11-27"
-  card: { top: "Stores open Black Friday at", big: "6 a.m.", bottom: "Nov. 27; closed Thanksgiving" }
+  card: { top: "Stores opened Black Friday at", big: "6 a.m.", bottom: "Nov. 27; closed Thanksgiving" }
   printable:
     kit: fact-table
     slug: walmart-black-friday-2026-fact-table
@@ -33,12 +33,12 @@ assets:
         - { key: stores, label: "Stores" }
       rows:
         - { cells: { event: "Early Black Friday Deals", dates: "Nov. 12 to Nov. 15 (ended)", online: "12:01 a.m. ET, Nov. 12 (began)", early: "12:01 a.m. ET, Nov. 12 (began)", stores: "6 a.m. local time" }, src: 1 }
-        - { cells: { event: "Black Friday Deals", dates: "Nov. 23 to Nov. 29", online: "12:01 a.m. ET, Nov. 23 (began)", early: "12:01 a.m. ET, Nov. 23 (began)", stores: "Nov. 27 at 6 a.m. local time" }, src: 1 }
+        - { cells: { event: "Black Friday Deals", dates: "Nov. 23 to Nov. 29 (ends Nov. 29)", online: "12:01 a.m. ET, Nov. 23 (began)", early: "12:01 a.m. ET, Nov. 23 (began)", stores: "Nov. 27 at 6 a.m. local time (past)" }, src: 1 }
         - { cells: { event: "Cyber Monday Deals", dates: "Nov. 30 to Dec. 2", online: "12:01 a.m. ET, Nov. 30", early: "Not listed", stores: "Not listed" }, src: 1 }
       note:
         - "Remaining hot Deal drop items opened to all customers at 12:01 a.m. ET on Nov. 24."
         - "The Nov. 12, Nov. 13, Nov. 23 and Nov. 24 times have passed."
-        - "Walmart stores are closed on Thursday, Nov. 26."
+        - "Walmart stores were closed on Thursday, Nov. 26."
         - "12:01 a.m. ET is 9:01 p.m. the evening before in Pacific Time; in-store openings do not shift."
 hero:
   src: ../../../../assets/news/walmart-black-friday-2026-dates-november-12-23-walmart-plus-early-access/walmart-black-friday-2026-dates-november-12-23-walmart-plus-early-access.webp
@@ -52,20 +52,20 @@ hero:
     author: "Winnebaggo"
 summary:
   - "Walmart's three 2026 holiday shopping events run from Nov. 12 through Dec. 2, according to its Oct. 26 press release."
-  - "Online starts are 12:01 a.m. Eastern Time (ET) on Nov. 12, Nov. 23 and Nov. 30; for Pacific Time (PT) shoppers that is 9:01 p.m. the evening before."
+  - "Online starts are 12:01 a.m. Eastern Time (ET) on Nov. 12, Nov. 23 and Nov. 30 (the first two have passed); for Pacific Time (PT) shoppers that is 9:01 p.m. the evening before."
   - "Walmart+ early access to hot Deal drops began at 12:01 a.m. ET on Nov. 12 and again on Nov. 23, a change from 7 p.m. ET the evening before in 2025."
-  - "Walmart stores are closed on Thanksgiving Day, Thursday, Nov. 26, and open at 6 a.m. local time on Friday, Nov. 27, per Walmart's holiday hours page; it gives no Black Friday closing time."
+  - "Walmart stores were closed on Thanksgiving Day, Thursday, Nov. 26, and opened at 6 a.m. local time on Friday, Nov. 27, per Walmart's holiday hours page; it gives no Black Friday closing time."
 faq:
   - q: "When does Walmart Black Friday 2026 start?"
-    a: "Walmart's first event, Early Black Friday Deals, began on Walmart.com at 12:01 a.m. ET on Thursday, Nov. 12, 2026, and ran through Nov. 15. The Black Friday Deals event began online at 12:01 a.m. ET on Monday, Nov. 23, and begins in stores on Nov. 27 at 6 a.m. local time. The release also lists the Early Black Friday Deals event as beginning in stores at 6 a.m. local time, with no separate in-store date."
+    a: "Walmart's first event, Early Black Friday Deals, began on Walmart.com at 12:01 a.m. ET on Thursday, Nov. 12, 2026, and ran through Nov. 15. The Black Friday Deals event began online at 12:01 a.m. ET on Monday, Nov. 23, and in stores on Nov. 27 at 6 a.m. local time, and ends Nov. 29. The release also lists the Early Black Friday Deals event as beginning in stores at 6 a.m. local time, with no separate in-store date."
   - q: "When does Walmart+ early access start in 2026?"
     a: "At 12:01 a.m. ET on Nov. 12 and again on Nov. 23 for hot Deal drops (both already past), per Walmart's release. Remaining hot Deal drop items opened to all customers at 12:01 a.m. ET on Nov. 13 and Nov. 24."
   - q: "When is Walmart Cyber Monday 2026?"
-    a: "Cyber Monday Deals run Monday, Nov. 30, through Wednesday, Dec. 2, 2026. The release says the event begins on Walmart.com at 12:01 a.m. ET. That moment is 11:01 p.m. Central Time (CT), 10:01 p.m. Mountain Time (MT), 9:01 p.m. Pacific Time (PT), 8:01 p.m. in Alaska and 7:01 p.m. in Hawaii on Sunday, Nov. 29 (our conversion)."
-  - q: "Is Walmart open on Thanksgiving 2026?"
-    a: "No. Walmart's holiday 2026 store hours page says stores are closed on Thanksgiving Day, Thursday, Nov. 26, after closing at the regular 11 p.m. on Wednesday, Nov. 25. They open at 6 a.m. local time on Friday, Nov. 27. Hours may vary by location."
-  - q: "What time do Walmart stores open on Black Friday 2026?"
-    a: "Stores open at 6 a.m. local time on Friday, Nov. 27, per the release and Walmart's holiday hours page. Neither gives a Black Friday closing time."
+    a: "Cyber Monday Deals run Monday, Nov. 30, through Wednesday, Dec. 2, 2026, and have not started yet. The release says the event begins on Walmart.com at 12:01 a.m. ET. That moment is 11:01 p.m. Central Time (CT), 10:01 p.m. Mountain Time (MT), 9:01 p.m. Pacific Time (PT), 8:01 p.m. in Alaska and 7:01 p.m. in Hawaii on Sunday, Nov. 29 (our conversion)."
+  - q: "Was Walmart open on Thanksgiving 2026?"
+    a: "No. Walmart's holiday 2026 store hours page said stores were closed on Thanksgiving Day, Thursday, Nov. 26, after closing at the regular 11 p.m. on Wednesday, Nov. 25. They opened at 6 a.m. local time on Friday, Nov. 27. Hours may vary by location."
+  - q: "What time did Walmart stores open on Black Friday 2026?"
+    a: "Stores opened at 6 a.m. local time on Friday, Nov. 27, per the release and Walmart's holiday hours page. Neither gave a Black Friday closing time."
 sources:
   - title: "Walmart Unwraps Three Major Holiday Shopping Events, Bringing Big Savings on Gifts and Seasonal Favorites"
     url: "https://corporate.walmart.com/news/2026/10/walmart-unwraps-three-major-holiday-shopping-events"
@@ -103,14 +103,14 @@ downloads:
 draft: false
 ---
 
-**Walmart's three 2026 holiday shopping events run from Nov. 12 through Dec. 2, and each one begins on Walmart.com at 12:01 a.m. Eastern Time (ET), according to the company's Oct. 26 press release.** Early Black Friday Deals ran from Thursday, Nov. 12, through Sunday, Nov. 15. Black Friday Deals began Monday, Nov. 23, and Cyber Monday Deals start Monday, Nov. 30. Stores are closed on Thursday, Nov. 26, and open at 6 a.m. local time on Friday, Nov. 27. Walmart+ members get early access to hot Deal drops at the same minute the first two events open. The tables below add a time zone conversion and a 2025 comparison, and there is a one-page printable.
+**Walmart's three 2026 holiday shopping events run from Nov. 12 through Dec. 2, and each one begins on Walmart.com at 12:01 a.m. Eastern Time (ET), according to the company's Oct. 26 press release.** Early Black Friday Deals ran from Thursday, Nov. 12, through Sunday, Nov. 15. Black Friday Deals began Monday, Nov. 23, and run through Sunday, Nov. 29; Cyber Monday Deals start Monday, Nov. 30. Stores were closed on Thursday, Nov. 26, and opened at 6 a.m. local time on Friday, Nov. 27. Walmart+ members got early access to hot Deal drops at the same minute the first two events opened. The tables below add a time zone conversion and a 2025 comparison, and there is a one-page printable.
 
 ## Walmart Black Friday 2026 dates and start times
 
 | Event | Dates (2026) | Walmart.com start | Stores |
 |---|---|---|---|
 | Early Black Friday Deals | Thu., Nov. 12 to Sun., Nov. 15 (ended) | 12:01 a.m. ET, Nov. 12 (began) | 6 a.m. local time |
-| Black Friday Deals | Mon., Nov. 23 to Sun., Nov. 29 | 12:01 a.m. ET, Nov. 23 (began) | Nov. 27 at 6 a.m. local time |
+| Black Friday Deals | Mon., Nov. 23 to Sun., Nov. 29 (running now, ends tomorrow) | 12:01 a.m. ET, Nov. 23 (began) | Nov. 27 at 6 a.m. local time (past) |
 | Cyber Monday Deals | Mon., Nov. 30 to Wed., Dec. 2 | 12:01 a.m. ET, Nov. 30 | Not listed in the release |
 
 For Early Black Friday Deals the release said the event begins "in stores at 6 a.m. local time" and gives no separate in-store date, so we list no date for it. For Cyber Monday the release says only "Event begins on Walmart.com at 12:01 a.m. ET" and does not mention stores or an end time. The weekdays are our computation. Our [Black Friday date page](/when-is/black-friday/) confirms Nov. 27 as Black Friday, and you can mark each start on the [November 2026 printable calendar](/november-calendars.html) and the [December 2026 printable calendar](/december-calendars.html).
@@ -134,7 +134,7 @@ Walmart gives its online start in ET. Because 12:01 a.m. ET falls late the eveni
 | Alaska | 8:01 p.m. | Wed., Nov. 11 | Sun., Nov. 29 |
 | Hawaii | 7:01 p.m. | Wed., Nov. 11 | Sun., Nov. 29 |
 
-Arizona does not change its clocks and is on Mountain Standard Time, so it matches the Mountain row (10:01 p.m.) at this time of year. The same shift applies to the Nov. 23 and Nov. 30 starts, one calendar day earlier for every zone except ET. In-store openings are at 6 a.m. local time, so they do not shift.
+Arizona does not change its clocks and is on Mountain Standard Time, so it matches the Mountain row (10:01 p.m.) at this time of year. The same shift applied to the Nov. 23 start and applies to the Nov. 30 start, one calendar day earlier for every zone except ET. In-store openings are at 6 a.m. local time, so they do not shift.
 
 ## How do Walmart's 2026 events compare with 2025?
 
@@ -151,9 +151,9 @@ Walmart's 2025 release, from Oct. 27, 2025, listed these events and times. The W
 
 In 2025 members got early access at 7 p.m. ET the evening before; in 2026 it began at 12:01 a.m. ET on the first day.
 
-## Are Walmart stores open on Thanksgiving 2026, and what is still not given?
+## Were Walmart stores open on Thanksgiving 2026, and what is still not given?
 
-Walmart's holiday 2026 store hours page says stores are closed on Thursday, Nov. 26, after closing at the regular 11 p.m. on Wednesday, Nov. 25, and open at 6 a.m. local time on Friday, Nov. 27. Hours may vary by location. For other chains, see our [Black Friday 2026 store hours guide](/news/black-friday-2026-store-hours-walmart-target-best-buy/). The Oct. 26 release and the hours page do not give:
+Walmart's holiday 2026 store hours page said stores were closed on Thursday, Nov. 26, after closing at the regular 11 p.m. on Wednesday, Nov. 25, and opened at 6 a.m. local time on Friday, Nov. 27. Hours may vary by location. For other chains, see our [Black Friday 2026 store hours guide](/news/black-friday-2026-store-hours-walmart-target-best-buy/). The Oct. 26 release and the hours page do not give:
 
 - A Black Friday closing time.
 - A 2026 price match or holiday price guarantee. Our [price match policy story](/news/black-friday-2026-price-match-policy-stores/) tracks the stores that have published one.

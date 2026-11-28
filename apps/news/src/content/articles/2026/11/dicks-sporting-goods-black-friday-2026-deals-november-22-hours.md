@@ -1,8 +1,8 @@
 ---
 title: "Dick's Black Friday 2026: Deals Nov. 22-Dec. 5, Doors at 6 a.m."
-description: "Dick's Black Friday 2026 deals run Nov. 22 to Dec. 5; doors open 6 a.m. Nov. 27. Day-by-day timeline, Golf Galaxy hours, 2025 comparison, printable."
+description: "Dick's Black Friday 2026 deals run Nov. 22 to Dec. 5; doors opened 6 a.m. Nov. 27. Day-by-day timeline, Golf Galaxy hours, 2025 comparison, printable."
 type: news
-updatedAt: "2026-11-25T16:50:00-05:00"
+updatedAt: "2026-11-28T15:47:00-05:00"
 publishedAt: "2026-11-14T20:45:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
@@ -25,21 +25,21 @@ assets:
     data:
       holiday: { date: "2026-11-26", name: "Thanksgiving Day", src: 2, quote: "all DICK'S Sporting Goods, Inc. stores and distribution centers in the U.S. will be closed on Thanksgiving Day, November 26, 2026" }
       status:
-        - { name: "Dick's stores, Thanksgiving Day", status: closed, detail: "All locations closed Thu., Nov. 26", src: 1, quote: "All DICK'S locations will be closed on Thanksgiving Day" }
-        - { name: "Dick's stores, Black Friday", status: open, detail: "Doors open 6 a.m. local time; closing time not announced", src: 1, quote: "doors open on Black Friday at 6:00 a.m local time" }
-        - { name: "Golf Galaxy, Black Friday", status: limited, detail: "Open 7 a.m. to 8 p.m. local time", src: 3, quote: "Stores will open on Black Friday at 7 a.m. and close at 8 p.m. local time." }
+        - { name: "Dick's stores, Thanksgiving Day", status: closed, detail: "All locations were closed Thu., Nov. 26", src: 1, quote: "All DICK'S locations will be closed on Thanksgiving Day" }
+        - { name: "Dick's stores, Black Friday", status: open, detail: "Doors opened 6 a.m. local time; closing time not announced", src: 1, quote: "doors open on Black Friday at 6:00 a.m local time" }
+        - { name: "Golf Galaxy, Black Friday", status: limited, detail: "Opened 7 a.m. to 8 p.m. local time", src: 3, quote: "Stores will open on Black Friday at 7 a.m. and close at 8 p.m. local time." }
         - { name: "dicks.com and app", status: open, detail: "Shop 24/7, including Thanksgiving Day", src: 1, quote: "Athletes can shop 24/7 at DICKS.com" }
       tasks:
         - { daysBefore: 4, task: "Sale began Sunday, Nov. 22 and ends Saturday, Dec. 5" }
-        - { daysBefore: 1, task: "Check your store page for Black Friday hours" }
-        - { daysBefore: 0, task: "Thanksgiving: stores closed; Black Friday doors open at 6 a.m." }
+        - { daysBefore: 1, task: "Checked your store page for Black Friday hours" }
+        - { daysBefore: 0, task: "Thanksgiving: stores closed; Black Friday doors opened at 6 a.m." }
       fill: ["Deals I want", "Store hours I checked", "Price match receipts"]
       unconfirmed:
         - { label: "Dick's 2026 Black Friday closing time", why: "The Nov. 10 release gives the opening time only" }
 hero:
   src: ../../../../assets/news/dicks-sporting-goods-black-friday-2026-deals-november-22-hours/dicks-sporting-goods-black-friday-2026-deals-november-22-hours.webp
   alt: "A wall of sneakers in a New York City shoe store, a file photo for Dick's Black Friday 2026"
-  caption: "File photo, 2011: a sneaker wall in a New York shoe store, not a Dick's store. Dick's says its doors open at 6 a.m. on Black Friday, Nov. 27, 2026."
+  caption: "File photo, 2011: a sneaker wall in a New York shoe store, not a Dick's store. Dick's said its doors opened at 6 a.m. on Black Friday, Nov. 27, 2026."
   credit: "Photo: Jaysin Trevino / Wikimedia Commons, cropped, edited"
   license:
     name: "CC BY 2.0"
@@ -47,13 +47,13 @@ hero:
     source: "https://commons.wikimedia.org/wiki/File:Flight_Club_Wall_of_Shoes_New_York_City_2011.jpg"
     author: "Jaysin Trevino"
 summary:
-  - "Dick's Sporting Goods says its 2026 holiday deals are valid Nov. 22 to Dec. 5, a 14-day run that began five days before Black Friday."
-  - "All Dick's locations are closed on Thanksgiving Day, Nov. 26, and doors open on Black Friday, Nov. 27, at 6 a.m. local time; the closing time is not announced."
-  - "Golf Galaxy stores open at 7 a.m. and close at 8 p.m. on Black Friday, with a first-ever Pick a Tag. Win Some Swag. giveaway for the first 30 participants."
-  - "Dick's Deal Days run Dec. 6 to 11 on dicks.com and the app, for ScoreCard loyalty members and app users."
+  - "Dick's Sporting Goods said its 2026 holiday deals are valid Nov. 22 to Dec. 5, a 14-day run that started five days before Black Friday."
+  - "All Dick's locations were closed on Thanksgiving Day, Nov. 26, and doors opened on Black Friday, Nov. 27, at 6 a.m. local time; the closing time was not announced."
+  - "Golf Galaxy stores opened at 7 a.m. and closed at 8 p.m. on Black Friday, with a first-ever Pick a Tag. Win Some Swag. giveaway for the first 30 participants."
+  - "Dick's Deal Days follow on Dec. 6 to 11 on dicks.com and the app, for ScoreCard loyalty members and app users."
 faq:
   - q: "Is Dick's Sporting Goods open on Thanksgiving 2026?"
-    a: "No. Dick's said in its Oct. 15 release that all Dick's Sporting Goods, Inc. stores and distribution centers in the U.S. are closed on Thanksgiving Day, Nov. 26. dicks.com stays open for online orders."
+    a: "No. Dick's said in its Oct. 15 release that all Dick's Sporting Goods, Inc. stores and distribution centers in the U.S. were closed on Thanksgiving Day, Nov. 26. dicks.com stayed open for online orders."
   - q: "Is the Dick's Black Friday sale online only on Cyber Monday?"
     a: "Dick's has not announced separate Cyber Monday deals. Monday, Nov. 30, falls inside the Nov. 22 to Dec. 5 deal window."
   - q: "What is the difference between the Nov. 22 deals and Deal Days?"
@@ -99,15 +99,15 @@ downloads:
 draft: false
 ---
 
-**Dick's Sporting Goods says its 2026 holiday deals are valid Sunday, Nov. 22, through Saturday, Dec. 5, and that doors open on Black Friday, Nov. 27, at 6 a.m. local time, according to its Nov. 10 release.** The sale runs 14 days. All Dick's locations are closed on Thanksgiving Day, Nov. 26, and the company has not said when stores close on Black Friday. The timeline, the deals, a 2025 comparison and a one-page printable follow.
+**Dick's Sporting Goods said its 2026 holiday deals are valid Sunday, Nov. 22, through Saturday, Dec. 5, and that doors opened on Black Friday, Nov. 27, at 6 a.m. local time, according to its Nov. 10 release.** The sale runs 14 days. All Dick's locations were closed on Thanksgiving Day, Nov. 26, and the company did not say when stores close on Black Friday. The timeline, the deals, a 2025 comparison and a one-page printable follow.
 
 ## Dick's Black Friday 2026 timeline, Nov. 22 to Dec. 11
 
 | Date | Day | What Dick's and Golf Galaxy published |
 |---|---|---|
 | Nov. 22, 2026 | Sunday | Holiday deals began |
-| Nov. 26, 2026 | Thursday | Thanksgiving: all Dick's stores closed; dicks.com open |
-| Nov. 27, 2026 | Friday | Black Friday: Dick's doors open at 6 a.m. local time; Golf Galaxy open 7 a.m. to 8 p.m. with the giveaway |
+| Nov. 26, 2026 | Thursday | Thanksgiving: all Dick's stores were closed; dicks.com open |
+| Nov. 27, 2026 | Friday | Black Friday: Dick's doors opened at 6 a.m. local time; Golf Galaxy was open 7 a.m. to 8 p.m. with the giveaway |
 | Nov. 30, 2026 | Monday | Cyber Monday: the Nov. 22 to Dec. 5 deals are still valid |
 | Dec. 5, 2026 | Saturday | Holiday deals end |
 | Dec. 6 to 11, 2026 | Sunday to Friday | Deal Days on dicks.com and the app |
@@ -116,9 +116,9 @@ The weekdays are our computation. Our [Black Friday date page](/when-is/black-fr
 
 ## Is Dick's open on Thanksgiving 2026?
 
-No. The Nov. 10 release says all Dick's locations "will be closed on Thanksgiving Day to allow teammates to spend time with their families before doors open on Black Friday at 6:00 a.m local time." The Oct. 15 hiring release says the same for all Dick's Sporting Goods, Inc. stores and distribution centers in the U.S. on Nov. 26. Shoppers can order at dicks.com and in the Dick's app, which the release says are open 24/7.
+No. The Nov. 10 release said all Dick's locations "will be closed on Thanksgiving Day to allow teammates to spend time with their families before doors open on Black Friday at 6:00 a.m local time." The Oct. 15 hiring release said the same for all Dick's Sporting Goods, Inc. stores and distribution centers in the U.S. on Nov. 26. Shoppers could order at dicks.com and in the Dick's app, which the release says are open 24/7.
 
-The release adds that extended hours will be available "across most" Dick's, House of Sport, Public Lands, Going Going Gone! and Golf Galaxy stores through the season, and points shoppers to dicks.com or the app for local schedules. Dick's store locator blocked our automated check, so look up your own store's page for its Black Friday closing time and its December hours. Christmas Eve and Christmas Day hours are not announced.
+The release added that extended hours will be available "across most" Dick's, House of Sport, Public Lands, Going Going Gone! and Golf Galaxy stores through the season, and points shoppers to dicks.com or the app for local schedules. Dick's store locator blocked our automated check, so look up your own store's page for its Black Friday closing time and its December hours. Christmas Eve and Christmas Day hours are not announced.
 
 ## What are the Dick's Black Friday 2026 deals?
 
@@ -142,7 +142,7 @@ The release also lists a Best Price Guarantee and says local store inventory is 
 
 ## What are Golf Galaxy's Black Friday 2026 hours?
 
-Golf Galaxy stores are closed on Thanksgiving Day and "will open on Black Friday at 7 a.m. and close at 8 p.m. local time," according to its Nov. 10 release. That is an hour after Dick's 6 a.m. opening. At store open on Nov. 27, every Golf Galaxy location holds its first-ever "Pick a Tag. Win Some Swag." giveaway, and the first 30 participants are guaranteed to win.
+Golf Galaxy stores were closed on Thanksgiving Day and "will open on Black Friday at 7 a.m. and close at 8 p.m. local time," according to its Nov. 10 release. That is an hour after Dick's 6 a.m. opening. At store open on Nov. 27, every Golf Galaxy location was to hold its first-ever "Pick a Tag. Win Some Swag." giveaway, and the first 30 participants were guaranteed to win.
 
 Golf Galaxy's listed deals are up to 60% off golf apparel, up to 50% off golf shoes, $500 off the Garmin Approach R50 launch monitor, $100 off Ghost Golf bags, and Buy More Save More with free personalization on select golf balls.
 
@@ -172,4 +172,4 @@ The 2026 sale is eight days longer and began five days before Black Friday. The 
 
 ## Print the Dick's Black Friday 2026 dates and hours
 
-The one-page printable lists the Thanksgiving closure, the 6 a.m. opening, Golf Galaxy's 7 a.m. to 8 p.m. day and the sale dates, with room to note the hours you confirm at your store.
+The one-page printable lists the Thanksgiving closure, the 6 a.m. opening, Golf Galaxy's 7 a.m. to 8 p.m. day and the sale dates, with room to note the hours you confirmed at your store.

@@ -1,9 +1,9 @@
 ---
-title: "Tube Strike Dates: 8 Walkouts From Nov. 26, Noon to Noon"
-description: "Rail, Maritime and Transport (RMT) union Tube drivers plan 8 strikes, first Thu., Nov. 26 from noon. Start and end of each, mornings hit, a printable."
+title: "Tube Strike Dates: 8 Walkouts, Nov. 26 to Feb. 25, Next Dec. 17"
+description: "Rail, Maritime and Transport (RMT) union Tube drivers plan 8 strikes; the first was Nov. 26. Next: noon Thu., Dec. 17. Start and end of each strike."
 type: news
 publishedAt: "2026-11-16T18:37:00-05:00"
-updatedAt: "2026-11-16T18:37:00-05:00"
+updatedAt: "2026-11-28T15:47:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["tube strike dates", "tube strike november 2026", "tube strike december 2026", "london underground strike 2027"]
@@ -20,19 +20,19 @@ hero:
     author: "citytransportinfo"
     authorUrl: "https://www.flickr.com/people/47739225@N08"
 summary:
-  - "Time Out London, IanVisits and Railnews all list eight 24-hour strikes by London Underground train drivers, each starting at noon, from Thu., Nov. 26, 2026 to Thu., Feb. 25, 2027."
-  - "Time Out says each strike ends at noon the next day, so every strike reaches into the following morning."
-  - "Friday, Nov. 27 (Black Friday) and Saturday, Dec. 19, the last Saturday before Christmas, fall inside strikes; there is no strike on Dec. 24 to 26 or Jan. 1."
+  - "Time Out London, IanVisits and Railnews list eight 24-hour strikes by London Underground train drivers, each starting at noon, from Thu., Nov. 26, 2026 to Thu., Feb. 25, 2027. The first has taken place; the next starts at noon on Thu., Dec. 17."
+  - "Time Out London and London Journal give 11:59 the next day as the end of the Nov. 26, Dec. 17, Dec. 19, Jan. 4 and Jan. 6 strikes; Time Out's Nov. 16 list gave 12pm for all eight."
+  - "Friday, Nov. 27 (Black Friday) fell inside the first strike and Saturday, Dec. 19, the last Saturday before Christmas, falls inside the third; there is no strike on Dec. 24 to 26 or Jan. 1."
   - "Which lines run on each date is not confirmed; IanVisits says the impact will be confirmed closer to the date."
 faq:
   - q: "When is the next Tube strike?"
-    a: "Thursday, Nov. 26, 2026, from noon to noon on Friday, Nov. 27, according to Time Out London, IanVisits and Railnews."
+    a: "Thursday, Dec. 17, 2026, from 12:00 to 11:59 on Friday, Dec. 18, according to London Journal. The first strike, from noon on Thursday, Nov. 26 to 11.59am on Friday, Nov. 27, has taken place, according to Time Out London."
   - q: "Do Tube strikes affect the Elizabeth line?"
     a: "Time Out London says the Elizabeth line is \"not a London Underground service\" and runs normally on Tube strike days, and that no London Overground strikes are planned."
   - q: "Which Tube lines will run during the strikes?"
     a: "Not confirmed. IanVisits says the impact will be confirmed closer to the date. Check Transport for London (TfL) before you travel."
   - q: "Is there a Tube strike at Christmas or New Year?"
-    a: "No strike is listed on Dec. 24, 25 or 26, or on Jan. 1. The strikes in the lists run Dec. 17 to 18, Dec. 19 to 20 and from Jan. 4."
+    a: "No strike is listed on Dec. 24, 25 or 26, or on Jan. 1. The strikes still to come in the lists run Dec. 17 to 18, Dec. 19 to 20 and from Jan. 4."
 sources:
   - title: "London Tube Strikes Winter and Christmas 2026/2027: Full List of Dates, Lines Impacted and Travel Advice"
     url: "https://www.timeout.com/london/news/tube-and-train-strikes-christmas-winter-2026-2027-full-list-of-dates-and-lines-110626"
@@ -46,6 +46,14 @@ sources:
     url: "https://railnews.mobi/news/2026/11/06-rmt-calls-underground-strikes-but.html"
     publisher: "Railnews"
     date: "2026-11-06"
+  - title: "November 2026 Tube strikes: how to travel today"
+    url: "https://www.timeout.com/london/news/november-2026-tube-strikes-how-to-travel-today-112626"
+    publisher: "Time Out London"
+    date: "2026-11-27"
+  - title: "Tube strike dates London"
+    url: "https://londonjournal.co.uk/2026/11/26/tube-strike-dates-london/"
+    publisher: "London Journal"
+    date: "2026-11-26"
 internalLinks:
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
@@ -76,25 +84,25 @@ assets:
   overlay: true
   kicker: "Tube strikes, from Thu., 26 Nov."
   date: "2026-11-26"
-  card: { top: "First strike Thu. 26 Nov.", big: "Noon", bottom: "8 dates to 26 Feb. 2027" }
+  card: { top: "Next strike Thu. 17 Dec.", big: "Noon", bottom: "8 dates to 26 Feb. 2027" }
   printable:
     kit: deadline-matrix
     slug: london-tube-strike-dates-2026-2027
     group: london-tube-strikes-2026-2027
     title: "London Tube Strike Dates 2026-2027: Planner"
-    subtitle: "Eight RMT Tube driver strikes, each from noon to noon"
-    note: "Source: Time Out London, London Tube Strikes Winter and Christmas 2026/2027; IanVisits; Railnews. Check Transport for London before you travel."
+    subtitle: "Eight RMT Tube driver strikes, each starting at noon"
+    note: "Source: Time Out London (16 and 27 Nov.); London Journal; IanVisits; Railnews. Check Transport for London before you travel."
     description: "One page listing the eight London Tube driver strikes from Nov. 26, 2026 to Feb. 26, 2027, with the start and end of each."
     alt: "Printable planner of eight London Underground strike dates from Nov. 26, 2026 to Feb. 26, 2027"
     data:
       target: { date: "2027-02-25", label: "Last listed strike starts" }
       columns: ["Starts", "Ends"]
       rows:
-        - { date: "2026-11-26", cells: { Starts: "Thu. Nov. 26, 12pm", Ends: "Fri. Nov. 27, 12pm" }, src: 1, quote: ["Thu 26 Nov 2026, 12pm", "Fri 27 Nov 2026, 12pm"] }
-        - { date: "2026-12-17", cells: { Starts: "Thu. Dec. 17, 12pm", Ends: "Fri. Dec. 18, 12pm" }, src: 1, quote: ["Thu 17 Dec 2026, 12pm", "Fri 18 Dec 2026, 12pm"] }
-        - { date: "2026-12-19", cells: { Starts: "Sat. Dec. 19, 12pm", Ends: "Sun. Dec. 20, 12pm" }, src: 1, quote: ["Sat 19 Dec 2026, 12pm", "Sun 20 Dec 2026, 12pm"] }
-        - { date: "2027-01-04", cells: { Starts: "Mon. Jan. 4, 12pm", Ends: "Tue. Jan. 5, 12pm" }, src: 1, quote: ["Mon 4 Jan 2027, 12pm", "Tue 5 Jan 2027, 12pm"] }
-        - { date: "2027-01-06", cells: { Starts: "Wed. Jan. 6, 12pm", Ends: "Thu. Jan. 7, 12pm" }, src: 1, quote: ["Wed 6 Jan 2027, 12pm", "Thu 7 Jan 2027, 12pm"] }
+        - { date: "2026-11-26", cells: { Starts: "Thu. Nov. 26, 12pm (took place)", Ends: "Fri. Nov. 27, 11:59am" }, src: 4, quote: ["from 12pm on Thursday November 26", "until 11.59am on Friday November 27"] }
+        - { date: "2026-12-17", cells: { Starts: "Thu. Dec. 17, 12pm", Ends: "Fri. Dec. 18, 11:59" }, src: 5, quote: ["17-18 Dec 2026", "12:00", "11:59"] }
+        - { date: "2026-12-19", cells: { Starts: "Sat. Dec. 19, 12pm", Ends: "Sun. Dec. 20, 11:59" }, src: 5, quote: ["19-20 Dec 2026", "12:00", "11:59"] }
+        - { date: "2027-01-04", cells: { Starts: "Mon. Jan. 4, 12pm", Ends: "Tue. Jan. 5, 11:59" }, src: 5, quote: ["4-5 Jan 2027", "12:00", "11:59"] }
+        - { date: "2027-01-06", cells: { Starts: "Wed. Jan. 6, 12pm", Ends: "Thu. Jan. 7, 11:59" }, src: 5, quote: ["6-7 Jan 2027", "12:00", "11:59"] }
         - { date: "2027-02-17", cells: { Starts: "Wed. Feb. 17, 12pm", Ends: "Thu. Feb. 18, 12pm" }, src: 1, quote: ["Wed 17 Feb 2027, 12pm", "Thu 18 Feb 2027, 12pm"] }
         - { date: "2027-02-23", cells: { Starts: "Tue. Feb. 23, 12pm", Ends: "Wed. Feb. 24, 12pm" }, src: 1, quote: ["Tue 23 Feb 2027, 12pm", "Wed 24 Feb 2027, 12pm"] }
         - { date: "2027-02-25", cells: { Starts: "Thu. Feb. 25, 12pm", Ends: "Fri. Feb. 26, 12pm" }, src: 1, quote: ["Thu 25 Feb 2027, 12pm", "Fri 26 Feb 2027, 12pm"] }
@@ -102,33 +110,33 @@ assets:
         - { label: "Which Tube lines run", why: "Not confirmed; IanVisits says the impact will be confirmed closer to the date" }
 ---
 
-**Train drivers on the London Underground who belong to the Rail, Maritime and Transport (RMT) union plan eight 24-hour strikes, the first starting at noon on Thursday, Nov. 26, 2026**, according to Time Out London, IanVisits and Railnews. Time Out lists the dates through Thursday, Feb. 25, 2027, and says each strike ends at noon the next day. The table below adds the day each strike ends and the days it covers, and a printable planner is attached.
+**Train drivers on the London Underground who belong to the Rail, Maritime and Transport (RMT) union plan eight 24-hour strikes, the first from noon on Thursday, Nov. 26, 2026 to 11.59am on Friday, Nov. 27, and the next starting at noon on Thursday, Dec. 17**, according to Time Out London, London Journal, IanVisits and Railnews. Time Out lists the dates through Thursday, Feb. 25, 2027. The table below adds the day each strike ends and the days it covers, and a printable planner is attached.
 
 ## Tube strike dates from November 2026 to February 2027
 
-All three outlets give the same eight start dates and the same noon start. Time Out London, published Monday, Nov. 16, prints "12pm" for every start and end and gives the end of each strike. IanVisits and Railnews, both published Friday, Nov. 6, say each strike lasts 24 hours from noon.
+All three outlets give the same eight start dates and the same noon start. IanVisits and Railnews, both published Friday, Nov. 6, say each strike lasts 24 hours from noon. Time Out London's list of Monday, Nov. 16 printed "12pm" for every start and end. Two later reports give the end as 11:59: Time Out London on Friday, Nov. 27 says the Tube staff were "walking out from 12pm on Thursday November 26 until 11.59am on Friday November 27", and London Journal's list of Nov. 26 gives each window as 12:00 to 11:59 the next day for Nov. 26 to 27, Dec. 17 to 18, Dec. 19 to 20, Jan. 4 to 5 and Jan. 6 to 7, and lists strikes from Feb. 17, 2027 onward. The February rows below keep the 12pm end from Time Out's Nov. 16 list.
 
-| Strike | Starts (noon) | Ends (noon) | Days it touches |
+| Strike | Starts (noon) | Ends | Days it touches |
 |---|---|---|---|
-| 1 | Thu., Nov. 26, 2026 | Fri., Nov. 27, 2026 | Thursday evening, Friday morning |
-| 2 | Thu., Dec. 17, 2026 | Fri., Dec. 18, 2026 | Thursday evening, Friday morning |
-| 3 | Sat., Dec. 19, 2026 | Sun., Dec. 20, 2026 | Saturday afternoon and evening, Sunday morning |
-| 4 | Mon., Jan. 4, 2027 | Tue., Jan. 5, 2027 | Monday evening, Tuesday morning |
-| 5 | Wed., Jan. 6, 2027 | Thu., Jan. 7, 2027 | Wednesday evening, Thursday morning |
-| 6 | Wed., Feb. 17, 2027 | Thu., Feb. 18, 2027 | Wednesday evening, Thursday morning |
-| 7 | Tue., Feb. 23, 2027 | Wed., Feb. 24, 2027 | Tuesday evening, Wednesday morning |
-| 8 | Thu., Feb. 25, 2027 | Fri., Feb. 26, 2027 | Thursday evening, Friday morning |
+| 1 (took place) | Thu., Nov. 26, 2026 | Fri., Nov. 27, 2026, 11:59 | Thursday evening, Friday morning |
+| 2 | Thu., Dec. 17, 2026 | Fri., Dec. 18, 2026, 11:59 | Thursday evening, Friday morning |
+| 3 | Sat., Dec. 19, 2026 | Sun., Dec. 20, 2026, 11:59 | Saturday afternoon and evening, Sunday morning |
+| 4 | Mon., Jan. 4, 2027 | Tue., Jan. 5, 2027, 11:59 | Monday evening, Tuesday morning |
+| 5 | Wed., Jan. 6, 2027 | Thu., Jan. 7, 2027, 11:59 | Wednesday evening, Thursday morning |
+| 6 | Wed., Feb. 17, 2027 | Thu., Feb. 18, 2027, noon | Wednesday evening, Thursday morning |
+| 7 | Tue., Feb. 23, 2027 | Wed., Feb. 24, 2027, noon | Tuesday evening, Wednesday morning |
+| 8 | Thu., Feb. 25, 2027 | Fri., Feb. 26, 2027, noon | Thursday evening, Friday morning |
 
-The last column is our own reading of the noon-to-noon times: a strike that starts at noon covers the evening of its first day, and one that ends at noon the next day covers that morning. The sources do not list individual rush hours.
+The last column is our own reading of the times: a strike that starts at noon covers the evening of its first day, and one that ends at 11:59 or noon the next day covers that morning. The sources do not list individual rush hours.
 
 ## Which mornings and holiday dates fall inside a strike?
 
-Because every strike ends at noon, the morning of the second day falls inside it each time: Friday, Nov. 27, Friday, Dec. 18, Sunday, Dec. 20, Tuesday, Jan. 5, Thursday, Jan. 7, Thursday, Feb. 18, Wednesday, Feb. 24 and Friday, Feb. 26. That is our calculation from the Time Out times.
+Because every strike ends at 11:59 or noon the next day, the morning of the second day falls inside it each time: Friday, Nov. 27, Friday, Dec. 18, Sunday, Dec. 20, Tuesday, Jan. 5, Thursday, Jan. 7, Thursday, Feb. 18, Wednesday, Feb. 24 and Friday, Feb. 26. That is our calculation from the start and end times above.
 
 Three dates stand out on a calendar:
 
-- **Friday, Nov. 27, 2026** is Black Friday, and the morning after the first strike begins.
-- **Saturday, Dec. 19, 2026** is the last Saturday before Christmas, and the third strike starts at noon.
+- **Friday, Nov. 27, 2026** was Black Friday, and fell inside the first strike, which ended at 11.59am, according to Time Out London.
+- **Saturday, Dec. 19, 2026** is the last Saturday before Christmas, and the third strike starts at noon on it.
 - **Monday, Jan. 4 and Wednesday, Jan. 6, 2027** are the first Monday and Wednesday of 2027, and a strike starts at noon on each.
 
 No strike appears in the lists on Christmas Eve, Christmas Day or Boxing Day, or on Friday, Jan. 1. For rail closures on those days, see our story on [UK trains at Christmas 2026](/news/uk-trains-christmas-2026-no-trains-december-25-26-paddington-closed/). If you are going to the [London New Year's Day Parade](/news/london-new-years-day-parade-2027-start-time-route-tickets/), Jan. 1 is not a strike day in any of the three lists.

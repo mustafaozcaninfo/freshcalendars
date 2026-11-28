@@ -3,7 +3,7 @@ title: "New on Disney+ December 2026: Percy Jackson Finale on Dec. 11"
 description: "Percy Jackson season 3 finale episodes land Fri., Dec. 11, per Disney. Disney+ titles by date, live-event times in ET and a free printable watch list."
 type: news
 publishedAt: "2026-11-20T16:40:00-05:00"
-updatedAt: "2026-11-20T16:40:00-05:00"
+updatedAt: "2026-11-28T15:47:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["new on Disney+ December 2026", "Disney Plus December 2026", "what's coming to Disney+ in December 2026", "Percy Jackson season 3 finale date"]
@@ -64,7 +64,7 @@ hero:
     authorUrl: "https://commons.wikimedia.org/wiki/User:Coolcaesar"
 summary:
   - "Disney's post of Nov. 19, 2026 lists finale episodes of Percy Jackson and the Olympians season 3 on Disney+ and Hulu for Friday, Dec. 11, after new episodes on Friday, Dec. 4."
-  - "Counting the post, 28 rows are tagged Disney+ only once podcast episodes are set aside; five of them are premieres on Monday, Dec. 21."
+  - "Counting the post, 29 rows are tagged Disney+ only once podcast episodes are set aside; six of them are on Monday, Dec. 21."
   - "Four live events are listed with a time in ET: Asia Artist Awards 2026 (Dec. 5 and 6), The Game Awards 2026 (Dec. 10), Dunk the Halls (Dec. 25) and Dick Clark's New Year's Rockin' Eve with Ryan Seacrest 2027 (Dec. 31)."
   - "Disney's sign-up page of Nov. 20 lists Disney+ With Ads at $12.49 a month and Premium, No Ads at $21.49 a month."
 faq:
@@ -115,7 +115,7 @@ Disney can update the list, so confirm a date on Disney+ before you plan a watch
 
 ## What is new on Disney+ only in December 2026?
 
-The table keeps every row the post labels "Disney+" and sets podcast episodes aside, which a later section covers. Titles keep the post's spelling and labels. Counting the rows, that is 28 entries, and Monday, Dec. 21 has five of them.
+The table keeps every row the post labels "Disney+" and sets podcast episodes aside, which a later section covers. Titles keep the post's spelling and labels. Counting the rows, that is 29 entries, and Monday, Dec. 21 has six of them.
 
 | Day and date | Disney+ only title | What the post says |
 |---|---|---|
@@ -143,6 +143,7 @@ The table keeps every row the post labels "Disney+" and sets podcast episodes as
 | Monday, Dec. 21 | Long Vacation (Season 1) | Premiere |
 | Monday, Dec. 21 | TheConfidence Man (Season 1) | Premiere |
 | Monday, Dec. 21 | Yamato Nadeshiko (Season 1) | Premiere |
+| Monday, Dec. 21 | Hirugao: Love Affairs in the Afternoon (Season 1) | Listed with no label |
 | Friday, Dec. 25 | Dunk the Halls | Streaming live at noon ET |
 | Saturday, Dec. 26 | Chibi Tiny Tales: Shorts (Season 8) | New episode |
 | Wednesday, Dec. 30 | Project Runway (Season 13-16) | Listed with no label |

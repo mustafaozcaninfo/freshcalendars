@@ -3,7 +3,7 @@ title: "Abu Dhabi Grand Prix Time 2026: 8 a.m. ET on Sunday, Dec. 6"
 description: "The Abu Dhabi Grand Prix 2026 starts Sunday, Dec. 6 at 8 a.m. ET (5 p.m. Gulf time). Race and qualifying times in eight time zones, plus a printable."
 type: news
 publishedAt: "2026-10-30T23:50:00-04:00"
-updatedAt: "2026-11-15T01:20:00-05:00"
+updatedAt: "2026-11-28T15:18:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["Abu Dhabi Grand Prix 2026 time", "F1 Abu Dhabi 2026 schedule", "F1 season finale 2026 start time", "Abu Dhabi GP race time ET"]
@@ -22,7 +22,7 @@ hero:
 summary:
   - "The Formula 1 (F1) Abu Dhabi Grand Prix race starts Sunday, Dec. 6, 2026, at 5 p.m. Gulf Standard Time (GST), which is 8 a.m. Eastern Time (ET), 5 a.m. Pacific Time (PT) and 1 p.m. in the UK, by our conversion of formula1.com times."
   - "Qualifying is Saturday, Dec. 5, at 6 p.m. GST, 9 a.m. ET. Practice 1 is Friday, Dec. 4, at 1:30 a.m. PT, 4:30 a.m. ET."
-  - "It is the final round, Round 23 of 23, of F1's 2026 calendar, one week after Qatar (Nov. 27 to 29). Kimi Antonelli already clinched the 2026 drivers' title, so Abu Dhabi will not decide it."
+  - "It is the final round, Round 23 of 23, of F1's 2026 calendar, one week after Qatar, which is this weekend (Nov. 27 to 29). Kimi Antonelli already clinched the 2026 drivers' title, so Abu Dhabi will not decide it."
   - "Formula 1 says Apple is its exclusive U.S. broadcast partner from 2026, with Apple TV hosting all Free Practice, Qualifying, Sprint sessions and Grands Prix."
 faq:
   - q: "What time is the Abu Dhabi Grand Prix race in 2026?"
@@ -77,6 +77,7 @@ assets:
     subtitle: "Race Sun., Dec. 6, 2026 at 5 p.m. GST, 8 a.m. ET"
     columns: ["Session", "GST / ET / PT / UK (GMT) / CET"]
     layout: list
+    noKit: "printable predates the kits; a silent update keeps its layout and changes the facts only"
     rows:
       - ["Fri., Dec. 4 · Practice 1", "1:30 p.m. GST / 4:30 a.m. ET / 1:30 a.m. PT / 9:30 a.m. GMT / 10:30 a.m. CET"]
       - ["Fri., Dec. 4 · Practice 2", "5 p.m. GST / 8 a.m. ET / 5 a.m. PT / 1 p.m. GMT / 2 p.m. CET"]
@@ -84,7 +85,6 @@ assets:
       - ["Sat., Dec. 5 · Qualifying", "6 p.m. GST / 9 a.m. ET / 6 a.m. PT / 2 p.m. GMT / 3 p.m. CET"]
       - ["Sun., Dec. 6 · Race", "5 p.m. GST / 8 a.m. ET / 5 a.m. PT / 1 p.m. GMT / 2 p.m. CET"]
     note: "Source: Formula 1 official timetable (formula1.com); times converted by Fresh Calendars."
-    inkSaver: true
     description: "A one-page Abu Dhabi Grand Prix 2026 weekend schedule with each session in Gulf, Eastern, Pacific, UK and Central European time."
     alt: "Abu Dhabi Grand Prix 2026 weekend times listing five sessions in Gulf, Eastern, Pacific, Greenwich Mean and Central European Time"
 downloads:
@@ -95,14 +95,6 @@ downloads:
     alt: "Abu Dhabi Grand Prix 2026 weekend times listing five sessions in Gulf, Eastern, Pacific, Greenwich Mean and Central European Time"
     pdf: "/news/downloads/abu-dhabi-gp-2026/abu-dhabi-grand-prix-2026-weekend-times.pdf"
     png: "/news/downloads/abu-dhabi-gp-2026/abu-dhabi-grand-prix-2026-weekend-times.png"
-    pages: 1
-  - group: "Abu Dhabi Grand Prix 2026 Weekend Times printables"
-    title: "Abu Dhabi Grand Prix 2026 Weekend Times (ink saver)"
-    description: "A one-page Abu Dhabi Grand Prix 2026 weekend schedule with each session in Gulf, Eastern, Pacific, UK and Central European time. Ink-saver version."
-    preview: ../../../../assets/news/abu-dhabi-gp-2026/abu-dhabi-grand-prix-2026-weekend-times-ink.png
-    alt: "Abu Dhabi Grand Prix 2026 weekend times listing five sessions in Gulf, Eastern, Pacific, Greenwich Mean and Central European Time, ink-saver version"
-    pdf: "/news/downloads/abu-dhabi-gp-2026/abu-dhabi-grand-prix-2026-weekend-times-ink.pdf"
-    png: "/news/downloads/abu-dhabi-gp-2026/abu-dhabi-grand-prix-2026-weekend-times-ink.png"
     pages: 1
 draft: false
 ---
@@ -145,7 +137,7 @@ Formula 1 announced on Oct. 17, 2025 a five-year partnership with Apple to becom
 
 ## Where does Abu Dhabi fall in the 2026 F1 season?
 
-F1's 2026 calendar lists Abu Dhabi last, as Round 23 of 23. Our [Qatar Grand Prix 2026 race time](/news/qatar-grand-prix-2026-schedule-race-time-by-time-zone/) story covers Round 22, which is Nov. 27 to 29, and the [Las Vegas Grand Prix 2026](/news/las-vegas-grand-prix-2026-schedule-race-time-by-time-zone/) story covers Round 21. The [São Paulo](/news/sao-paulo-grand-prix-2026-schedule-race-time-by-time-zone/) story covers an earlier round.
+F1's 2026 calendar lists Abu Dhabi last, as Round 23 of 23. Our [Qatar Grand Prix 2026 race time](/news/qatar-grand-prix-2026-schedule-race-time-by-time-zone/) story covers Round 22, this weekend (Nov. 27 to 29), and the [Las Vegas Grand Prix 2026](/news/las-vegas-grand-prix-2026-schedule-race-time-by-time-zone/) story covers Round 21, an earlier race. The [São Paulo](/news/sao-paulo-grand-prix-2026-schedule-race-time-by-time-zone/) story covers an earlier round.
 
 ## Free Abu Dhabi Grand Prix 2026 weekend times printable
 

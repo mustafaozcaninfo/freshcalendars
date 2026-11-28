@@ -3,7 +3,7 @@ title: "Nintendo Black Friday 2026: Switch 2 Mario Kart Bundle $499.99 Nov. 22"
 description: "Nintendo's Switch 2 + Mario Kart World Bundle is $499.99 Nov. 22-Dec. 5. Day-by-day timeline of all three deal windows and a printable deal calendar."
 type: news
 publishedAt: "2026-11-14T23:20:00-05:00"
-updatedAt: "2026-11-25T16:48:00-05:00"
+updatedAt: "2026-11-28T15:47:00-05:00"
 authors: [jessica-hartwell]
 category: gaming-tech
 keywords: ["nintendo black friday 2026", "switch 2 black friday 2026", "nintendo switch 2 mario kart bundle black friday", "nintendo eshop black friday sale 2026"]
@@ -18,17 +18,17 @@ assets:
     group: nintendo-black-friday-2026
     title: "Nintendo Black Friday 2026 Deal Calendar"
     subtitle: "Digital sale, Switch 2 bundle and $20 off games, Nov. 19-Dec. 5, 2026"
-    note: "Source: Nintendo, \"Nintendo announces Black Friday offers to help spread joy this holiday season,\" Nov. 12, 2026. Nintendo gives no start hour for the bundle or the physical-game offer; the digital sale ends at 11:59 p.m. Pacific Time, converted to Eastern Time by Fresh Calendars."
+    note: "Source: Nintendo, \"Nintendo announces Black Friday offers to help spread joy this holiday season,\" Nov. 12, 2026. Nintendo gives no start hour for the bundle or the $20-off games offer; the digital sale ends at 11:59 p.m. Pacific Time, converted to Eastern Time by Fresh Calendars."
     description: "One-page calendar of Nintendo's 2026 Black Friday windows: the Nov. 19 digital sale, the Nov. 22 Switch 2 bundle and the Dec. 2 digital end time in ET and PT."
-    alt: "Printable Nintendo Black Friday 2026 deal calendar with the digital sale, Switch 2 bundle and physical game offer dates and a line for each deal you want"
+    alt: "Printable Nintendo Black Friday 2026 deal calendar with the digital sale, Switch 2 bundle and $20-off game offer dates and a line for each deal you want"
     data:
       pick: false
       layout: table
       events:
         - { date: "2026-11-19", time: TBA, title: "Digital sale started", detail: "Nintendo eShop and Nintendo Store website", airing: live, src: 1, quote: "a sale on Nintendo eShop and the Nintendo Store website beginning Nov. 19 through Dec. 2" }
-        - { date: "2026-11-22", time: TBA, title: "Switch 2 + Mario Kart World Bundle, $499.99", detail: "Runs through Dec. 5, while supplies last", airing: live, src: 1, quote: "Starting Nov. 22 through Dec. 5, rev up for Black Friday with the Nintendo Switch 2 + Mario Kart World Bundle" }
-        - { date: "2026-11-22", time: TBA, title: "$20 off select physical games", detail: "Runs through Nov. 29, while supplies last", airing: live, src: 1, quote: "from Nov. 22 through Nov. 29" }
-        - { date: "2026-11-29", time: TBA, title: "$20 off physical games ends", detail: "Offer valid through this date", airing: live, src: 1, quote: "from Nov. 22 through Nov. 29" }
+        - { date: "2026-11-22", time: TBA, title: "Switch 2 + Mario Kart World Bundle, $499.99", detail: "Started; runs through Dec. 5, while supplies last", airing: live, src: 1, quote: "Starting Nov. 22 through Dec. 5, rev up for Black Friday with the Nintendo Switch 2 + Mario Kart World Bundle" }
+        - { date: "2026-11-22", time: TBA, title: "$20 off select games started", detail: "Runs through Nov. 29, while supplies last", airing: live, src: 1, quote: "from Nov. 22 through Nov. 29" }
+        - { date: "2026-11-29", time: TBA, title: "$20 off games ends", detail: "Offer valid through this date", airing: live, src: 1, quote: "from Nov. 22 through Nov. 29" }
         - { start: "2026-12-02T23:59-08:00", tz: "America/Los_Angeles", title: "Digital sale ends", detail: "11:59 p.m. PT", airing: live, src: 1, quote: "starts Nov. 19 through Dec. 2 at 11:59 p.m. PT" }
         - { date: "2026-12-05", time: TBA, title: "Switch 2 bundle offer ends", detail: "Available while supplies last", airing: live, src: 1, quote: "Starting Nov. 22 through Dec. 5, rev up for Black Friday with the Nintendo Switch 2 + Mario Kart World Bundle" }
       fill:
@@ -51,7 +51,7 @@ hero:
 summary:
   - "Nintendo says the Nintendo Switch 2 + Mario Kart World Bundle is $499.99 from Nov. 22 through Dec. 5, 2026, $50 off the suggested retail price, with a 3-month Nintendo Switch Online Individual Membership."
   - "A sale on Nintendo eShop and the Nintendo Store website started Thursday, Nov. 19 and runs through Dec. 2, ending at 11:59 p.m. PT (2:59 a.m. ET on Thursday, Dec. 3)."
-  - "Select physical games, including Donkey Kong Bananza, are $20 off from Nov. 22 through Nov. 29 at retailers and Nintendo's New York and San Francisco stores."
+  - "Select Nintendo Switch 2 and Nintendo Switch games, including Donkey Kong Bananza, are $20 off from Nov. 22 through Nov. 29 at retailers and Nintendo's New York and San Francisco stores."
   - "Nintendo's release names no digital sale games and no separate Cyber Monday offer; its store page lists sale prices on some games, such as Kirby and the Forgotten Land at $55.99."
 faq:
   - q: "Does the Black Friday bundle cost less than the Switch 2 alone?"
@@ -70,7 +70,7 @@ sources:
   - title: "Nintendo Black Friday & Cyber Monday Deals | Nintendo Store"
     url: "https://www.nintendo.com/us/store/showroom/black-friday-cyber-monday/"
     publisher: "Nintendo of America"
-    date: "2026-11-25"
+    date: "2026-11-28"
   - title: "Nintendo Switch 2 systems"
     url: "https://www.nintendo.com/us/gaming-systems/switch-2/"
     publisher: "Nintendo of America"
@@ -91,7 +91,7 @@ downloads:
     title: "Nintendo Black Friday 2026 Deal Calendar"
     description: "One-page calendar of Nintendo's 2026 Black Friday windows: the Nov. 19 digital sale, the Nov. 22 Switch 2 bundle and the Dec. 2 digital end time in ET and PT."
     preview: ../../../../assets/news/nintendo-black-friday-2026/nintendo-black-friday-2026-deal-calendar.png
-    alt: "Printable Nintendo Black Friday 2026 deal calendar with the digital sale, Switch 2 bundle and physical game offer dates and a line for each deal you want"
+    alt: "Printable Nintendo Black Friday 2026 deal calendar with the digital sale, Switch 2 bundle and $20-off game offer dates and a line for each deal you want"
     pdf: "/news/downloads/nintendo-black-friday-2026/nintendo-black-friday-2026-deal-calendar.pdf"
     png: "/news/downloads/nintendo-black-friday-2026/nintendo-black-friday-2026-deal-calendar.png"
     pages: 1
@@ -110,23 +110,23 @@ draft: false
 
 ## What are the Nintendo Black Friday 2026 dates?
 
-Nintendo's release names three windows. The digital sale started first, on Thursday, Nov. 19. The Switch 2 bundle and the physical-game discount started together on Sunday, Nov. 22, five days before Black Friday on Friday, Nov. 27.
+Nintendo's release names three windows. The digital sale started first, on Thursday, Nov. 19. The Switch 2 bundle and the $20-off games discount started together on Sunday, Nov. 22, five days before Black Friday on Friday, Nov. 27.
 
 | Date | Day | What happens | Source wording |
 |---|---|---|---|
 | Nov. 19 | Thu. | Digital sale started on Nintendo eShop and the Nintendo Store website | "beginning Nov. 19 through Dec. 2" |
 | Nov. 22 | Sun. | Switch 2 + Mario Kart World Bundle at $499.99 started | "Starting Nov. 22 through Dec. 5" |
-| Nov. 22 | Sun. | $20 off select physical games started | "from Nov. 22 through Nov. 29" |
+| Nov. 22 | Sun. | $20 off select games started | "from Nov. 22 through Nov. 29" |
 | Nov. 26 | Thu. | Thanksgiving, in the middle of both windows | Calendar date |
 | Nov. 27 | Fri. | Black Friday | Calendar date |
-| Nov. 29 | Sun. | $20 off physical games ends | "from Nov. 22 through Nov. 29" |
+| Nov. 29 | Sun. | $20 off games ends | "from Nov. 22 through Nov. 29" |
 | Nov. 30 | Mon. | Cyber Monday; Nintendo's release names no separate offer | Calendar date |
 | Dec. 2 | Wed. | Digital sale ends at 11:59 p.m. PT (2:59 a.m. ET, Thu., Dec. 3) | "Dec. 2 at 11:59 p.m. PT" |
 | Dec. 5 | Sat. | Switch 2 bundle ends | "Starting Nov. 22 through Dec. 5" |
 
-The bundle and game discount are running now. The digital sale ends on Wednesday, Dec. 2, and the bundle's last day is Saturday, Dec. 5. The digital sale and the bundle each span 14 days, counting both ends. The physical-game offer spans 8.
+From today, Saturday, Nov. 28, the $20-off games offer ends tomorrow, the digital sale ends in 4 days (Wednesday, Dec. 2) and the bundle's last day, Saturday, Dec. 5, is 7 days away. The digital sale and the bundle each span 14 days, counting both ends. The $20-off games offer spans 8.
 
-Nintendo gives no start hour for the bundle or the game discount, and the footnote reads "Offer valid 11/22/2026 - 12/5/2026, available while supplies last." Nintendo's footnotes also say "Actual savings may vary. See participating retailers for details." The release says Black Friday begins Nov. 22 at select retailers including Amazon, Best Buy, GameStop, Target and Walmart, plus Nintendo's New York and San Francisco stores. Our [when is Black Friday](/when-is/black-friday/) page has the retail date.
+Nintendo gives no start hour for the bundle or the game discount, and the footnote reads "Offer valid 11/22/2026 - 12/5/2026, available while supplies last." Nintendo's footnotes also say "Actual savings may vary. See participating retailers for details." The release says Black Friday began Nov. 22 at select retailers including Amazon, Best Buy, GameStop, Target and Walmart, plus Nintendo's New York and San Francisco stores. Our [when is Black Friday](/when-is/black-friday/) page has the retail date.
 
 ## Is the Switch 2 Mario Kart World bundle cheaper than the console?
 
@@ -141,7 +141,7 @@ In 2025, Nintendo announced its holiday offers on Nov. 10. The 2026 release came
 | Item | 2025 (Nintendo, Nov. 10, 2025) | 2026 (Nintendo, Nov. 12, 2026) |
 |---|---|---|
 | Digital sale | Cyber Deals, Nov. 20 through Dec. 3 at 11:59 p.m. PT | Nov. 19 through Dec. 2 at 11:59 p.m. PT |
-| Retail deals | "Beginning Nov. 23" | Black Friday begins Nov. 22 |
+| Retail deals | "Beginning Nov. 23" | Black Friday began Nov. 22 |
 | Switch 2 bundle price | Suggested retail price of $499.99 | $499.99, $50 off $549.99 |
 | Switch 2 system price | $449.99 | $499.99 (since Sept. 1, 2026) |
 
@@ -151,9 +151,9 @@ The digital sale started and ends one day earlier in 2026 (Nov. 19 and Dec. 2) t
 
 Nintendo says a sale on Nintendo eShop and the Nintendo Store website started Thursday, Nov. 19 and runs through Dec. 2 at 11:59 p.m. PT. The release names no games and no discounts. The Nintendo Store's Black Friday page, read Nov. 25, lists some sale prices: Kirby and the Forgotten Land – Nintendo Switch 2 Edition + Star-Crossed World at $55.99 (regular $79.99), Donkey Kong Country Returns HD at $41.99 (regular $59.99) and Metroid Dread at $41.99 (regular $59.99). That is a sample, not the full list, so check the eShop's own sale page for the rest. For 11:59 p.m. PT on Dec. 2, Pacific Standard Time (UTC-8) puts Eastern Time (ET) three hours ahead, which is 2:59 a.m. on Thursday, Dec. 3.
 
-## Which physical games are $20 off?
+## Which games are $20 off?
 
-From Nov. 22 through Nov. 29, Nintendo says select games are $20 off the suggested retail price at the retailers above, while supplies last. The release names Donkey Kong Bananza and Nintendo Switch games such as Super Mario Galaxy + Super Mario Galaxy 2. It states no retailer prices, and actual savings may vary by store. Nintendo also lists a gift with purchase for a limited time, which requires a minimum spend, while supplies last; the release does not say where it is offered.
+Nintendo's store page says: "Save $20 on select Nintendo Switch 2 and Nintendo Switch games this Black Friday from Nov. 22 through Nov. 29." Nintendo says the games are $20 off the suggested retail price at the retailers above, while supplies last. The release names Donkey Kong Bananza and Nintendo Switch games such as Super Mario Galaxy + Super Mario Galaxy 2. It states no retailer prices, and actual savings may vary by store. Nintendo also lists a gift with purchase for a limited time, which requires a minimum spend, while supplies last; the release does not say where it is offered.
 
 ## Print the Nintendo Black Friday 2026 deal calendar
 
@@ -163,4 +163,4 @@ For other platforms, see the [PlayStation Store Black Friday 2026 sale](/news/pl
 
 ## Sources and what we left out
 
-Dates, prices and offers come from Nintendo's Nov. 12, 2026 release, its showroom and Switch 2 pages (read Nov. 25) and its Nov. 10, 2025 release. The console price rise comes from Gematsu (May 8, 2026) and Video Games Chronicle. Start hours, game discounts and dates for the Switch Sports Resort bundle were not in the release.
+Dates, prices and offers come from Nintendo's Nov. 12, 2026 release, its showroom page (read Nov. 25 and Nov. 28), its Switch 2 page (read Nov. 25) and its Nov. 10, 2025 release. The console price rise comes from Gematsu (May 8, 2026) and Video Games Chronicle. Start hours, game discounts and dates for the Switch Sports Resort bundle were not in the release.

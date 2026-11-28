@@ -3,7 +3,7 @@ title: "Champions League Matchday 6 Kickoff Times: Dec. 8-9 in ET, PT, GMT"
 description: "Champions League matchday 6 kickoff times: Tue., Dec. 8 and Wed., Dec. 9, 2026, at 12:45 p.m. or 3 p.m. ET. All 18 games in Pacific and UK time."
 type: news
 publishedAt: "2026-11-04T10:50:00-05:00"
-updatedAt: "2026-11-19T17:30:00-05:00"
+updatedAt: "2026-11-28T15:18:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["champions league schedule december 2026", "champions league matchday 6", "arsenal vs real madrid champions league time", "barcelona vs manchester city time"]
@@ -19,7 +19,7 @@ assets:
     group: champions-league-2026-27
     title: "Champions League Matchday 6 Times in ET, Dec. 8-9, 2026"
     subtitle: "All 18 games in ET, PT and GMT, with a pick column"
-    note: "Source: UEFA.com, 2026/27 Champions League league phase fixtures (updated Nov. 4, 2026; times in Central European Time). ET, PT and GMT converted by Fresh Calendars."
+    note: "Source: UEFA.com, 2026/27 Champions League league phase fixtures (updated Nov. 25, 2026; times in Central European Time). ET, PT and GMT converted by Fresh Calendars."
     description: "One-page Champions League matchday 6 watch guide for Dec. 8-9, 2026: all 18 games with kickoff times in Eastern, Pacific and Greenwich Mean Time."
     alt: "Printable Champions League matchday 6 watch guide for Dec. 8-9, 2026 with kickoff times in ET, PT and GMT"
     data:
@@ -73,7 +73,7 @@ sources:
   - title: "2026/27 Champions League: All the league phase fixtures and results"
     url: "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures/"
     publisher: "UEFA.com"
-    date: "2026-11-04"
+    date: "2026-11-25"
   - title: "UEFA and CBS Sports/Paramount reach six-year deal to air Champions League, Europa and Conference League"
     url: "https://www.cbssports.com/soccer/news/uefa-and-cbs-sportsparamount-reach-six-year-deal-to-air-champions-league-europa-and-conference-league/"
     publisher: "CBS Sports"
@@ -102,7 +102,7 @@ draft: false
 
 **Champions League matchday 6 is Tuesday, Dec. 8, and Wednesday, Dec. 9, 2026, with 18 games at 12:45 p.m. or 3 p.m. Eastern Time (ET), according to the Union of European Football Associations (UEFA).** That is 9:45 a.m. or noon Pacific Time (PT). Arsenal host Real Madrid on Dec. 9, and Barcelona host Manchester City on Dec. 8, both at 3 p.m. ET.
 
-UEFA's fixtures page, last updated Nov. 4, 2026, says "Kick-offs are 21:00 unless stated; all times CET." Central European Time (CET) is the only zone it gives, so the table converts every game to ET, PT and Greenwich Mean Time (GMT). December has no daylight saving time in the U.S. or UK, so the gaps are fixed: ET is 6 hours behind CET and GMT is 1 hour behind.
+UEFA's fixtures page, last updated Wednesday, Nov. 25, 2026, says "Kick-offs are 21:00 unless stated; all times CET." Central European Time (CET) is the only zone it gives, so the table converts every game to ET, PT and Greenwich Mean Time (GMT). December has no daylight saving time in the U.S. or UK, so the gaps are fixed: ET is 6 hours behind CET and GMT is 1 hour behind.
 
 <p class="callout"><b>Two early slots.</b> Four games start at 18:45 CET, which is 12:45 p.m. ET and 9:45 a.m. PT: Viking v Feyenoord and Villarreal v Sabah on Dec. 8, and Real Betis v Como and Slovan Bratislava v Shakhtar Donetsk on Dec. 9. The other 14 are at 21:00 CET, 3 p.m. ET.</p>
 
@@ -148,7 +148,7 @@ UEFA's fixtures page gives the last two league phase dates. Times for these matc
 | Matchday 7 | Tue., Jan. 19, and Wed., Jan. 20, 2027 |
 | Matchday 8 | Wed., Jan. 27, 2027 |
 
-For the November games, see our [matchday 4 and 5 schedule in ET](/news/champions-league-november-2026-schedule-kickoff-times-et-matchday-4-5/).
+Matchday 5 was played on Nov. 24 and 25. For the November games, see our [matchday 4 and 5 schedule in ET](/news/champions-league-november-2026-schedule-kickoff-times-et-matchday-4-5/).
 
 ## Which channel shows the Champions League on Dec. 8 and 9?
 

@@ -3,7 +3,7 @@ title: "Samsung Black Friday 2026: Sale Runs Nov. 2-30 on Samsung.com"
 description: "Samsung's Black Friday 2026 sale runs Nov. 2-30 on Samsung.com. Days left by date, the seven savings lines by product, and a printable planner."
 type: news
 publishedAt: "2026-11-18T06:00:00-05:00"
-updatedAt: "2026-11-25T16:49:00-05:00"
+updatedAt: "2026-11-28T15:52:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["samsung black friday 2026", "samsung black friday 2026 dates", "when does samsung black friday end", "samsung cyber monday 2026"]
@@ -18,23 +18,23 @@ assets:
     group: samsung-black-friday-2026
     title: "Samsung Black Friday 2026 Sale Planner"
     subtitle: "Nov. 2-30 on Samsung.com, with the savings lines to compare"
-    note: "Source: Samsung Electronics America, Black Friday 2026 page on Samsung.com. Offers may change; check each product page."
+    note: "Source: Samsung Electronics America, Black Friday 2026 page on Samsung.com, read Nov. 28, 2026. Offers may change; check each product page."
     description: "One-page Samsung Black Friday 2026 planner: the Nov. 2-30 window, the seven savings lines to compare and what Samsung has not announced."
     alt: "Printable Samsung Black Friday 2026 planner with the Nov. 2 start and Nov. 30 end of the sale"
     data:
       holiday: { date: "2026-11-30", name: "Samsung Black Friday sale ends", src: 1, quote: "Samsung Black Friday 2026 runs from November 2 to November 30, 2026 on Samsung.com." }
       status:
-        - { name: "Samsung Black Friday sale, start", status: open, detail: "Starts Mon., Nov. 2", src: 1, quote: "Samsung Black Friday 2026 runs from November 2 to November 30, 2026 on Samsung.com." }
+        - { name: "Samsung Black Friday sale, start", status: open, detail: "Started Mon., Nov. 2", src: 1, quote: "Samsung Black Friday 2026 runs from November 2 to November 30, 2026 on Samsung.com." }
         - { name: "Samsung Black Friday sale, end", status: limited, detail: "Ends Mon., Nov. 30, Cyber Monday", src: 1, quote: "Samsung Black Friday 2026 runs from November 2 to November 30, 2026 on Samsung.com." }
-        - { name: "Galaxy Tab S12 Ultra", status: open, detail: "Get up to $995 in total savings.", src: 1, quote: "Get up to $995 in total savings." }
+        - { name: "Galaxy Tab S12 Ultra", status: open, detail: "Get up to $1,095 in total savings.", src: 1, quote: "Get up to $1,095 in total savings" }
         - { name: "Galaxy Watch Ultra2", status: open, detail: "Up to $250 trade-in credit or $100 without trade-in", src: 1, quote: "Save up to $250 instant trade-in credit or $100 credit without trade-in." }
-        - { name: "Neo QLED TV", status: open, detail: "Save up to $1,200", src: 1, quote: "Save up to $1,200" }
+        - { name: "Neo QLED TV", status: open, detail: "Save up to $1,400", src: 1, quote: "Save up to $1,400" }
         - { name: "Mini LED TV", status: open, detail: "Get up to $300 off", src: 1, quote: "Get up to $300 off" }
         - { name: "Galaxy S26 Ultra + Galaxy Buds4 Pro", status: open, detail: "Bundle and save $174.99", src: 1, quote: "Bundle and save $174.99" }
         - { name: "The Frame Pro + Q-Series Soundbar", status: open, detail: "Save up to $300 when you bundle", src: 1, quote: "Save up to $300 when you bundle The Frame Pro and Q-series Soundbar" }
         - { name: "Bespoke appliances", status: open, detail: "Save an additional $100 on 2 or more", src: 1, quote: "Save an additional $100 when you buy 2 or more Bespoke products" }
       tasks:
-        - { daysBefore: 3, task: "Black Friday, Nov. 27: compare the savings lines with other stores' sales" }
+        - { daysBefore: 2, task: "Today, Nov. 28: compare the savings lines with other stores' sales" }
         - { daysBefore: 0, task: "Last day of the window: check each product page before you order" }
       fill: ["Products to buy", "Other stores to compare", "Order by"]
       unconfirmed:
@@ -54,8 +54,8 @@ hero:
     authorUrl: "https://unsplash.com/@ultralinx"
 summary:
   - "Samsung Electronics America says Samsung Black Friday 2026 runs from Nov. 2 to Nov. 30, 2026 on Samsung.com, 29 days."
-  - "On Nov. 25 the sale is in its fourth week, with 6 days left counting Nov. 25 through Nov. 30."
-  - "Samsung's page lists seven savings lines, from up to $1,200 off a Neo QLED TV to $100 more off two or more Bespoke appliances, and gives no prices."
+  - "On Saturday, Nov. 28 the sale has 3 days left, counting Nov. 28 through Nov. 30."
+  - "Samsung's page lists seven savings lines, from up to $1,400 off a Neo QLED TV to $100 more off two or more Bespoke appliances, and gives no prices."
   - "The page does not say whether a separate Cyber Monday sale or any deal after Nov. 30 exists."
 faq:
   - q: "When does Samsung's Black Friday 2026 sale end?"
@@ -63,7 +63,7 @@ faq:
   - q: "Does Samsung have a separate Cyber Monday 2026 sale?"
     a: "Samsung has not announced one. Cyber Monday falls on the last day of the Nov. 2-30 window, and the page names no Cyber Monday deal."
   - q: "Are Samsung stores open on Thanksgiving or Black Friday 2026?"
-    a: "The page does not say. Thanksgiving is Thursday, Nov. 26 and Black Friday is Friday, Nov. 27; Samsung Experience Store hours are not listed."
+    a: "The page does not say. Thanksgiving was Thursday, Nov. 26 and Black Friday was Friday, Nov. 27; Samsung Experience Store hours are not listed."
   - q: "Do Samsung's Black Friday offers change during the sale?"
     a: "The page does not say. It gives the event window, so check the product page for the offer you want before you order."
   - q: "Does the page list sale prices?"
@@ -72,7 +72,7 @@ sources:
   - title: "Black Friday 2026 | Phone, TV & Appliance Deals | Samsung US"
     url: "https://www.samsung.com/us/offer/black-friday"
     publisher: "Samsung Electronics America"
-    date: "2026-11-25"
+    date: "2026-11-28"
 internalLinks:
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
@@ -93,7 +93,7 @@ downloads:
 draft: false
 ---
 
-**Samsung Black Friday 2026 runs from Nov. 2 to Nov. 30, 2026 on Samsung.com, according to Samsung Electronics America's Black Friday page, which we read on Nov. 25.** That is 29 days, from a Monday to Cyber Monday. The page lists seven savings lines and no prices, and it does not mention a separate Cyber Monday sale. The tables below count the days left and group the savings by product.
+**Samsung Black Friday 2026 runs from Nov. 2 to Nov. 30, 2026 on Samsung.com, according to Samsung Electronics America's Black Friday page, which we read on Nov. 28.** That is 29 days, from a Monday to Cyber Monday. The page lists seven savings lines and no prices, and it does not mention a separate Cyber Monday sale. The tables below count the days left and group the savings by product.
 
 ## How many days are left in Samsung's Black Friday sale?
 
@@ -101,10 +101,10 @@ Samsung's page says the sale "runs from November 2 to November 30, 2026 on Samsu
 
 | Date | Weekday | What it is | Days left, counting that day |
 |---|---|---|---|
-| Nov. 2 | Mon. | Sale starts, per Samsung | 29 |
-| Nov. 25 | Wed. | Day this page was read; fourth week of the sale | 6 |
-| Nov. 26 | Thu. | Thanksgiving | 5 |
-| Nov. 27 | Fri. | Black Friday | 4 |
+| Nov. 2 | Mon. | Sale started, per Samsung | 29 |
+| Nov. 26 | Thu. | Thanksgiving (past) | 5 |
+| Nov. 27 | Fri. | Black Friday (past) | 4 |
+| Nov. 28 | Sat. | Day this page was read | 3 |
 | Nov. 30 | Mon. | Cyber Monday; last day of the window | 1 |
 
 Put the dates on our [November 2026 printable calendar](/november-calendars.html), and see the dates of [Black Friday](/when-is/black-friday/) and [Cyber Monday](/when-is/cyber-monday/).
@@ -115,10 +115,10 @@ Samsung's page gives savings amounts, not prices. The wording below is Samsung's
 
 | Type | Product | What the page says |
 |---|---|---|
-| Phones, tablets, wearables | [Galaxy Tab S12 Ultra](https://www.samsung.com/us/offer/black-friday) | "Get up to $995 in total savings." |
+| Phones, tablets, wearables | [Galaxy Tab S12 Ultra](https://www.samsung.com/us/offer/black-friday) | "Get up to $1,095 in total savings" |
 | Phones, tablets, wearables | [Galaxy Watch Ultra2](https://www.samsung.com/us/offer/black-friday) | "Save up to $250 instant trade-in credit or $100 credit without trade-in." |
 | Phones, tablets, wearables | [Galaxy S26 Ultra + Galaxy Buds4 Pro bundle](https://www.samsung.com/us/offer/black-friday) | "Bundle and save $174.99" |
-| TVs and audio | [Neo QLED TV](https://www.samsung.com/us/offer/black-friday) | "Save up to $1,200" |
+| TVs and audio | [Neo QLED TV](https://www.samsung.com/us/offer/black-friday) | "Save up to $1,400" |
 | TVs and audio | [Mini LED TV](https://www.samsung.com/us/offer/black-friday) | "Get up to $300 off" |
 | TVs and audio | [The Frame Pro + Q-Series Soundbar](https://www.samsung.com/us/offer/black-friday) | "Save up to $300 when you bundle The Frame Pro and Q-series Soundbar" |
 | Appliances | [Bespoke appliances](https://www.samsung.com/us/offer/black-friday) | "Save an additional $100 when you buy 2 or more Bespoke products" |

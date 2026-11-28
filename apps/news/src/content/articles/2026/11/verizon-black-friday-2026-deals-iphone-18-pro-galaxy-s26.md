@@ -1,9 +1,9 @@
 ---
 title: "Verizon Black Friday 2026: iPhone 18 Pro With Free Watch and iPad"
-description: "Verizon's Black Friday is Nov. 27, 2026. The iPhone 18 Pro bundle adds a free Apple Watch Series 12 and iPad. Every offer and price, plus a printable."
+description: "Verizon's Black Friday was Nov. 27, 2026. The iPhone 18 Pro bundle adds a free Apple Watch Series 12 and iPad. Every offer and price, plus a printable."
 type: news
 publishedAt: "2026-11-18T14:39:00-05:00"
-updatedAt: "2026-11-25T16:51:00-05:00"
+updatedAt: "2026-11-28T15:48:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["verizon black friday 2026", "verizon black friday deals 2026", "verizon iphone 18 pro deal", "verizon black friday date"]
@@ -88,13 +88,13 @@ hero:
     author: "Ahmad Ali Karim"
     authorUrl: "https://commons.wikimedia.org/wiki/User:EmpAhmadK"
 summary:
-  - "Verizon says Black Friday is Friday, Nov. 27, 2026 and Cyber Monday is Monday, Nov. 30, 2026; its holiday savings run throughout the holiday season."
+  - "Verizon says Black Friday was Friday, Nov. 27, 2026 and Cyber Monday is Monday, Nov. 30, 2026; its holiday savings run throughout the holiday season."
   - "Four phone bundles include a free smartwatch with a Simplicity Plan, led by the iPhone 18 Pro with Apple Watch Series 12 and iPad (A16); two add Meta Glasses."
   - "Twelve phone offers run 36 months at 0% annual percentage rate (APR), from Save $1300 on the Pixel 11 Pro XL (ends Monday) to Save $184 on the Galaxy S26."
   - "Verizon gives no end date for the whole sale and has not posted holiday store hours."
 faq:
   - q: "When is Verizon's Black Friday 2026 sale?"
-    a: "Verizon's Black Friday page says Black Friday is Friday, Nov. 27, 2026 and Cyber Monday is Monday, Nov. 30, 2026. Its newsroom post of Nov. 5 says the savings run throughout the holiday season."
+    a: "Verizon's Black Friday page says Black Friday was Friday, Nov. 27, 2026 and Cyber Monday is Monday, Nov. 30, 2026. Its newsroom post of Nov. 5 says the savings run throughout the holiday season."
   - q: "When do Verizon's holiday deals end?"
     a: "Verizon gives no one end date. Its newsroom post says the Meta Glasses offer ends 11/30 (Monday, Nov. 30), and its page marks the Pixel 11 Pro XL's Save $1300 as Ends Monday. Black Friday phone deals are called limited time."
   - q: "Are Verizon stores open on Thanksgiving or Black Friday 2026?"
@@ -140,7 +140,7 @@ downloads:
 draft: false
 ---
 
-**Verizon says Black Friday is Friday, Nov. 27, 2026 and Cyber Monday is Monday, Nov. 30, 2026, on its holiday deals page, which we read on Nov. 25.** A Verizon newsroom post dated Nov. 5 says the savings run throughout the holiday season. The top bundle is the iPhone 18 Pro with an Apple Watch Series 12 and an iPad (A16) free. The tables below list every offer on the page with its condition and monthly price.
+**Verizon says Black Friday was Friday, Nov. 27, 2026 and Cyber Monday is Monday, Nov. 30, 2026, on its holiday deals page, which we read on Nov. 25.** A Verizon newsroom post dated Nov. 5 says the savings run throughout the holiday season. The top bundle is the iPhone 18 Pro with an Apple Watch Series 12 and an iPad (A16) free. The tables below list every offer on the page with its condition and monthly price.
 
 ## What are the Verizon Black Friday 2026 dates?
 
@@ -149,10 +149,10 @@ Verizon's page gives two dates, and its newsroom post gives several offer dates.
 | Date | Day | What it is |
 |---|---|---|
 | Nov. 5 | Thu. | Date of Verizon's holiday deals newsroom post |
-| Nov. 24 | Tue. | iPhone 18 Pro watch-and-iPad bundle available, per the newsroom post |
-| Nov. 25 | Wed. | Home internet choice of extra offers begins, through Nov. 30, per the newsroom post |
-| Nov. 26 | Thu. | Thanksgiving; Galaxy S26 Ultra bundle available and Meta Glasses offer window opens, per Verizon |
-| Nov. 27 | Fri. | Black Friday, per Verizon |
+| Nov. 24 | Tue. | iPhone 18 Pro watch-and-iPad bundle became available, per the newsroom post |
+| Nov. 25 | Wed. | Home internet choice of extra offers began, through Nov. 30, per the newsroom post |
+| Nov. 26 | Thu. | Thanksgiving (past); Galaxy S26 Ultra bundle became available and Meta Glasses offer window opened, per Verizon |
+| Nov. 27 | Fri. | Black Friday (past), per Verizon |
 | Nov. 30 | Mon. | Cyber Monday, per Verizon; Meta Glasses offer ends |
 
 The newsroom post says: "Throughout the holiday season, customers can unwrap amazing savings on the hottest tech." The Meta Glasses terms on the page give the window as 11.26.26 to 11.30.26. Put the dates on our [November 2026 printable calendar](/november-calendars.html) and [December 2026 printable calendar](/december-calendars.html), and see [when Black Friday falls](/when-is/black-friday/).

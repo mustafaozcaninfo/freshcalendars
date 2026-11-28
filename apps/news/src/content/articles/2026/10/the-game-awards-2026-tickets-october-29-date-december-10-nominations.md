@@ -3,7 +3,7 @@ title: "The Game Awards 2026 Tickets: AXS Sale Oct. 29, Show Dec. 10"
 description: "The Game Awards 2026 tickets went on sale Oct. 29 via AXS. The show is Thu., Dec. 10, 7:30 p.m. ET. Sale times by time zone and a countdown."
 type: news
 publishedAt: "2026-10-28T19:45:00-04:00"
-updatedAt: "2026-11-26T19:25:00-05:00"
+updatedAt: "2026-11-28T15:48:00-05:00"
 authors: [jessica-hartwell]
 category: gaming-tech
 keywords: ["the game awards 2026", "the game awards 2026 tickets", "the game awards 2026 date", "game awards nominations 2026 date", "when is the game awards 2026"]
@@ -23,18 +23,18 @@ summary:
   - "Public tickets for The Game Awards 2026 went on sale Thursday, Oct. 29, 2026 at 10 a.m. Pacific Time (PT), which is 1 p.m. Eastern Time (ET), through AXS."
   - "The show is Thursday, Dec. 10, 2026, streaming live from the Peacock Theater in Los Angeles, 42 days after the ticket sale."
   - "The Game Awards revealed the 2026 nominees on Tuesday, Nov. 17, 2026 at noon ET: Grand Theft Auto VI leads with eight nominations, and six games are up for Game of the Year, according to Gematsu and Dexerto."
-  - "The show starts at 7:30 p.m. ET (4:30 p.m. PT) and fan voting closes Wednesday, Dec. 9 at 6 p.m. PT (9 p.m. ET); ticket prices, the fan voting opening date and the streaming platforms are not yet announced."
+  - "The show starts at 7:30 p.m. ET (4:30 p.m. PT) and fan voting closes Wednesday, Dec. 9 at 6 p.m. PT (9 p.m. ET); Disney+ Press lists the show as streaming live at 7:30 p.m. ET, and ticket prices and the fan voting opening date are not yet announced."
 faq:
-  - q: "When do The Game Awards 2026 tickets go on sale?"
+  - q: "When did The Game Awards 2026 tickets go on sale?"
     a: "A limited number of public tickets went on sale at 10 a.m. PT / 1 p.m. ET on Thursday, Oct. 29, 2026, through AXS, according to The Game Awards."
   - q: "How much are The Game Awards 2026 tickets?"
     a: "Prices are not listed on The Game Awards announcement. The AXS event page shows what is on offer."
   - q: "What is the date of The Game Awards 2026?"
     a: "Thursday, Dec. 10, 2026, at the Peacock Theater in Los Angeles."
-  - q: "When are the 2026 Game Awards nominations announced?"
+  - q: "When were the 2026 Game Awards nominees announced?"
     a: "The nominees were revealed on Tuesday, Nov. 17, 2026 at noon ET / 9 a.m. PT / 5 p.m. GMT. Gematsu and Dexerto list six Game of the Year nominees across 30 categories, with Grand Theft Auto VI leading on eight nominations."
   - q: "What time does The Game Awards 2026 start?"
-    a: "The opening act starts at 7:30 p.m. ET / 4:30 p.m. PT on Thursday, Dec. 10, 2026, according to The Game Awards FAQ."
+    a: "The opening act starts at 7:30 p.m. ET / 4:30 p.m. PT on Thursday, Dec. 10, 2026, according to The Game Awards FAQ. Disney+ Press lists \"The Game Awards 2026 – Streaming Live @ 7:30pm ET\"."
   - q: "When does fan voting close for The Game Awards 2026?"
     a: "Fan voting closes on Wednesday, Dec. 9, 2026 at 6 p.m. PT (9 p.m. ET), per The Game Awards FAQ. The opening date is not yet announced."
 sources:
@@ -70,6 +70,10 @@ sources:
   - title: "The Game Awards 2026 tickets"
     url: "https://www.axs.com/events/1554271/the-game-awards-tickets"
     publisher: "AXS"
+  - title: "Next on Disney+ and Hulu: December 2026"
+    url: "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
+    publisher: "Disney+ Press"
+    date: "2026-11-19"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -90,11 +94,11 @@ assets:
     noKit: "The source prints the start as '7:30p ET / 4:30p PT', a time format the watch-guide quote check cannot read, so the dated rows use the timeline layout."
     layout: timeline
     rows:
-      - ["Thu., Oct. 29", "Public ticket sale on AXS, 10 a.m. PT / 1 p.m. ET"]
-      - ["Tue., Nov. 17", "Nominees revealed live, noon ET / 9 a.m. PT / 5 p.m. GMT"]
+      - ["Thu., Oct. 29", "Public tickets went on sale on AXS, 10 a.m. PT / 1 p.m. ET"]
+      - ["Tue., Nov. 17", "Nominees revealed, noon ET / 9 a.m. PT / 5 p.m. GMT"]
       - ["Wed., Dec. 9", "Fan voting closes, 6 p.m. PT / 9 p.m. ET"]
       - ["Thu., Dec. 10", "The Game Awards 2026, Peacock Theater, Los Angeles, opening act 7:30 p.m. ET / 4:30 p.m. PT"]
-    note: "Source: The Game Awards FAQ (thegameawards.com/faq), checked Nov. 17, 2026. Nominees page: thegameawards.com/nominees. Ticket prices are not yet announced."
+    note: "Source: The Game Awards FAQ (thegameawards.com/faq), checked Nov. 17, 2026. Nominees page: thegameawards.com/nominees; Gematsu and Dexerto, Nov. 17, 2026, for the nominee reveal. Ticket prices are not yet announced."
     description: "A one-page The Game Awards 2026 countdown with the Oct. 29 ticket sale, the Dec. 9 fan voting close and the Dec. 10 start time."
     alt: "The Game Awards 2026 countdown listing the ticket sale, fan voting close and show start time"
 downloads:
@@ -111,11 +115,11 @@ draft: false
 
 **Public tickets for The Game Awards 2026 went on sale Thursday, Oct. 29, 2026, at 10 a.m. Pacific Time (PT), which is 1 p.m. Eastern Time (ET), through AXS, and the show is Thursday, Dec. 10, 2026 at the Peacock Theater in Los Angeles, according to The Game Awards.** The show starts at 7:30 p.m. ET / 4:30 p.m. PT, per the official Frequently Asked Questions (FAQ) page, and the August announcement says "Limited public tickets to attend will go on sale on October 29 at AXS." Below: the sale time in each time zone, show-night and voting times, the Game of the Year nominees, what is still not announced, and a dated countdown.
 
-## What time do The Game Awards 2026 tickets go on sale?
+## What time did The Game Awards 2026 tickets go on sale?
 
-The Game Awards gave the time as 10 a.m. PT / 1 p.m. ET on Thursday, Oct. 29, and pointed buyers to AXS. The other columns are our conversion. U.S. and Canadian clocks are still on daylight time on Oct. 29, because U.S. daylight time ends Sunday, Nov. 1. The United Kingdom already moved to Greenwich Mean Time (GMT) on Oct. 25.
+The Game Awards gave the time as 10 a.m. PT / 1 p.m. ET on Thursday, Oct. 29, and pointed buyers to AXS. The other columns are our conversion. U.S. and Canadian clocks were still on daylight time on Oct. 29, because U.S. daylight time ends Sunday, Nov. 1. The United Kingdom already moved to Greenwich Mean Time (GMT) on Oct. 25.
 
-| Where | Time zone | Sale opens on Thu., Oct. 29 |
+| Where | Time zone | Sale opened on Thu., Oct. 29 |
 |---|---|---|
 | Hawaii | Hawaii Standard Time (HST) | 7 a.m. |
 | Alaska | Alaska Daylight Time (AKDT) | 9 a.m. |
@@ -129,7 +133,7 @@ Prices are not listed on The Game Awards announcement. The [AXS event page](http
 
 ## When is The Game Awards 2026?
 
-The Game Awards 2026 takes place on Thursday, Dec. 10, 2026, "streaming live from Peacock Theater in Los Angeles," according to its Aug. 10, 2026 announcement. From the ticket sale on Oct. 29 to show night is 42 days. The FAQ gives the opening act as 7:30 p.m. ET / 4:30 p.m. PT. Fan voting closes the night before, on Wednesday, Dec. 9 at 6 p.m. PT (9 p.m. ET), on TheGameAwards.com (in China via Bilibili). Winners are decided 90% by the voting jury and 10% by fan vote. Last year the show was on Thursday, Dec. 11, 2025, per The Game Awards nominees page.
+The Game Awards 2026 takes place on Thursday, Dec. 10, 2026, "streaming live from Peacock Theater in Los Angeles," according to its Aug. 10, 2026 announcement. From the ticket sale on Oct. 29 to show night is 42 days. The FAQ gives the opening act as 7:30 p.m. ET / 4:30 p.m. PT. Fan voting closes the night before, on Wednesday, Dec. 9 at 6 p.m. PT (9 p.m. ET), on TheGameAwards.com (in China via Bilibili). Disney+ Press lists "The Game Awards 2026 – Streaming Live @ 7:30pm ET" under Thursday, Dec. 10 in its December 2026 post of Nov. 19. Winners are decided 90% by the voting jury and 10% by fan vote. Last year the show was on Thursday, Dec. 11, 2025, per The Game Awards nominees page.
 
 ## Who are The Game Awards 2026 nominees?
 
@@ -153,7 +157,6 @@ For a comparison with another awards season, see our [Grammy nominations 2027 da
 | Item | Status on Nov. 17, 2026 |
 |---|---|
 | Fan voting opening date | Not yet announced (closes Dec. 9, 6 p.m. PT) |
-| Streaming platforms | Free "across all major streaming services"; no platform is named |
 | Pre-show | Not yet announced |
 | Ticket prices | Not confirmed |
 

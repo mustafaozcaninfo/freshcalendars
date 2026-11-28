@@ -3,6 +3,7 @@ title: "NFL Sunday Ticket Deal 2026: $48 for New Users Through Nov. 30"
 description: "NFL Sunday Ticket costs $48 for new users, $62 returning, until Nov. 30. Sundays and CBS/FOX games left that the price buys, plus a printable."
 type: news
 publishedAt: "2026-11-21T14:45:00-05:00"
+updatedAt: "2026-11-28T15:47:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["nfl sunday ticket deal", "sunday ticket price drop 2026", "nfl sunday ticket $48", "sunday ticket sale ends"]
@@ -23,7 +24,7 @@ assets:
     data:
       columns: ["What", "Games set"]
       rows:
-        - { date: "2026-11-22", cells: { What: "Week 11 Sunday", "Games set": "10" }, src: "https://www.nfl.com/schedules/2026/", quote: "2026-11-22 1:00 PM" }
+        - { date: "2026-11-22", cells: { What: "Week 11 Sunday (past)", "Games set": "10" }, src: "https://www.nfl.com/schedules/2026/", quote: "2026-11-22 1:00 PM" }
         - { date: "2026-11-29", cells: { What: "Week 12 Sunday", "Games set": "9" }, src: "https://www.nfl.com/schedules/2026/", quote: "2026-11-29 1:00 PM" }
         - { date: "2026-11-30", cells: { What: "Sunday Ticket sale ends (new user $48, returning $62)", "Games set": "-" }, src: "https://tv.youtube.com/sundayticket", quote: "Time's running out. Sale ends Nov 30." }
         - { date: "2026-12-06", cells: { What: "Week 13 Sunday", "Games set": "11" }, src: "https://www.nfl.com/schedules/2026/", quote: "2026-12-06 1:00 PM" }
@@ -43,8 +44,8 @@ hero:
 summary:
   - "YouTube says its NFL Sunday Ticket sale ends Nov. 30, 2026: $48 for new users (or four payments of $12) and $62 for returning users (or four payments of $15.50)."
   - "The new-user price applies only if you never bought or subscribed to Sunday Ticket through YouTube or YouTube TV, including a past YouTube TV bundle."
-  - "From Nov. 22 through Jan. 3, 2027, the NFL schedule has 68 Sunday afternoon CBS and FOX games set, plus 8 games on two Sundays and 16 in Week 18 still without a date or time."
-  - "A new user pays $6.00 per Sunday if buying now for the 8 Sundays left, or $6.86 for 7 Sundays on Nov. 30."
+  - "From Nov. 22 through Jan. 3, 2027, the NFL schedule, read Nov. 21, has 68 Sunday afternoon CBS and FOX games set, plus 8 games on two Sundays and 16 in Week 18 still without a date or time."
+  - "A new user pays $6.86 per Sunday if buying on Sat., Nov. 28 for the 7 Sundays left, or $8.00 for 6 Sundays on Nov. 30."
 faq:
   - q: "When does the NFL Sunday Ticket sale end?"
     a: "YouTube's page reads \"Sale ends 11/30/26.\" It shows no time of day, so treat the end of Nov. 30 as unconfirmed and buy earlier."
@@ -95,7 +96,7 @@ downloads:
 draft: false
 ---
 
-**YouTube says its NFL Sunday Ticket sale ends Nov. 30, 2026, with the package at $48 for new users and $62 for returning users, according to its Sunday Ticket page read on Nov. 21.** The National Football League (NFL) schedule has 68 Sunday afternoon CBS and FOX games set from Nov. 22 through Jan. 3, 2027, so a new user who buys now pays $6.00 for each of the 8 Sundays left. YouTube's page shows no time of day for the end.
+**YouTube says its NFL Sunday Ticket sale ends Nov. 30, 2026, with the package at $48 for new users and $62 for returning users, according to its Sunday Ticket page read on Nov. 21.** The National Football League (NFL) schedule has 68 Sunday afternoon CBS and FOX games set from Nov. 22 through Jan. 3, 2027, so a new user who buys on Sat., Nov. 28 pays $6.86 for each of the 7 Sundays left, counting Nov. 29 through the Week 18 weekend. YouTube's page shows no time of day for the end.
 
 ## NFL Sunday Ticket price for new and returning users
 
@@ -122,7 +123,7 @@ Counts are Sunday afternoon games on CBS and FOX (the window Sunday Ticket carri
 
 | Week | Sunday | Games set | 1 p.m. ET | Late afternoon (4:05 or 4:25 p.m. ET) |
 |---|---|---|---|---|
-| 11 | Nov. 22 | 10 | 7 | 3 |
+| 11 | Nov. 22 (past) | 10 | 7 | 3 |
 | 12 | Nov. 29 | 9 | 6 | 3 |
 | 13 | Dec. 6 | 11 | 7 | 4 |
 | 14 | Dec. 13 | 12 | 8 | 4 |
@@ -135,14 +136,15 @@ That is 68 games set across the seven Sundays from Nov. 22 to Jan. 3, with more 
 
 ## What does Sunday Ticket cost per Sunday left?
 
-Computed from YouTube's one-payment prices and the Sundays on the NFL schedule: 8 Sundays from Nov. 22 through the Week 18 weekend, or 7 from Dec. 6 on.
+Computed from YouTube's one-payment prices and the Sundays on the NFL schedule: 8 Sundays from Nov. 22 through the Week 18 weekend, 7 from Nov. 29 on, or 6 from Dec. 6 on.
 
 | Buy on | Sundays left | New user ($48) | Returning user ($62) |
 |---|---|---|---|
-| Sun., Nov. 22 | 8 | $6.00 | $7.75 |
-| Mon., Nov. 30 | 7 (Dec. 6 to Week 18) | $6.86 | $8.86 |
+| Sun., Nov. 22 (past) | 8 | $6.00 | $7.75 |
+| Sat., Nov. 28 | 7 (Nov. 29 to Week 18) | $6.86 | $8.86 |
+| Mon., Nov. 30 | 6 (Dec. 6 to Week 18) | $8.00 | $10.33 |
 
-Buying on Nov. 30 leaves out Nov. 22 and Nov. 29, which is 19 games set. Week 18 is set for Jan. 9-10, 2027, with every game time still TBD, so the Sunday count includes Jan. 10 as the NFL lists the weekend.
+Buying on Nov. 28 leaves out Nov. 22 (10 games set). Buying on Nov. 30 also leaves out Nov. 29, which is 19 games set across the two Sundays. Week 18 is set for Jan. 9-10, 2027, with every game time still TBD, so the Sunday count includes Jan. 10 as the NFL lists the weekend.
 
 ## What else ends on Dec. 2?
 
