@@ -25,10 +25,10 @@ assets:
       pick: false
       layout: table
       events:
-        - { date: "2026-11-12", time: "TBA", title: "Epic Savings: Nov started", detail: "Ran to Nov. 26, 14 days", airing: live, src: 1, quote: "November 12 - 26 | 14 Days" }
+        - { date: "2026-11-12", time: "TBA", title: "Epic Savings: Nov started", detail: "14 days, through Nov. 26", airing: live, src: 1, quote: "November 12 - 26 | 14 Days" }
         - { date: "2026-11-17", time: "TBA", title: "Black Friday: Premium Editions Sale started", detail: "Runs to Dec. 1, 14 days", airing: live, src: 1, quote: "November 17 - December 1 | 14 Days" }
         - { date: "2026-11-19", time: "TBA", title: "Free game started: Mark of the Deep", detail: "Free until Nov. 26 at 8 a.m. PT", airing: live, src: 8, quote: "began on November 19 and runs until November 26 at 8 AM Pacific Time" }
-        - { date: "2026-11-26", time: "TBA", title: "Epic Savings: Nov ended", detail: "Ran from Nov. 12, 14 days", airing: live, src: 1, quote: "November 12 - 26 | 14 Days" }
+        - { date: "2026-11-26", time: "TBA", title: "Epic Savings: Nov ended", detail: "14 days, from Nov. 12", airing: live, src: 1, quote: "November 12 - 26 | 14 Days" }
         - { date: "2026-11-26", time: "TBA", title: "New free games started", detail: "Bread & Fred, Firestone bundle, to Dec. 3", airing: live, src: 9, quote: "from Thursday 26 November 2026 at 4pm GMT / 8am PT until Thursday 3 December" }
         - { date: "2026-12-01", time: "TBA", title: "Black Friday sale last day", detail: "Premium Editions Sale ends", airing: live, src: 1, quote: "November 17 - December 1 | 14 Days" }
         - { date: "2026-12-10", time: "TBA", title: "Holiday Sale starts", detail: "Base games and add-ons, runs to Jan. 7", airing: live, src: 1, quote: "December 10 - January 7 | 28 Days" }

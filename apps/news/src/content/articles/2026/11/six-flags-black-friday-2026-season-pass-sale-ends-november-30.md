@@ -1,6 +1,6 @@
 ---
 title: "Six Flags Black Friday 2026: 2027 Passes From $59, Ends Nov. 27"
-description: "Six Flags park pages said the Black Friday deal ends Nov. 27; its release says Nov. 30. Silver Pass price at 12 parks, bring-a-friend dates and a printable."
+description: "Six Flags park pages said the Black Friday deal ends Nov. 27; its release says Nov. 30. Silver Pass price at 12 parks and bring-a-friend dates."
 type: news
 publishedAt: "2026-11-18T21:26:00-05:00"
 updatedAt: "2026-11-28T15:52:00-05:00"
