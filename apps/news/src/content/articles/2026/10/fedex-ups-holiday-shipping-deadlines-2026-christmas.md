@@ -3,7 +3,7 @@ title: "FedEx Holiday Shipping Deadlines 2026: Dec. 15 to Dec. 23"
 description: "FedEx holiday shipping deadlines 2026 run from Dec. 15 (Ground Economy) to Dec. 23 (overnight) for Dec. 24 delivery. UPS last-ship dates are not confirmed."
 type: news
 publishedAt: "2026-10-28T18:00:00-04:00"
-updatedAt: "2026-11-28T05:30:00-05:00"
+updatedAt: "2026-11-28T15:53:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["FedEx holiday shipping deadlines 2026", "UPS holiday shipping deadlines 2026", "last day to ship FedEx Christmas 2026", "UPS holiday surcharges 2026"]
@@ -16,9 +16,9 @@ assets:
   printable:
     slug: fedex-ups-usps-christmas-ship-dates-2026
     group: christmas-shipping-2026
+    noKit: "printable predates the kits; a silent update keeps its layout and changes the facts only"
     title: "FedEx, UPS and USPS Christmas Ship Dates, December 2026"
     subtitle: "Last recommended dates to ship for delivery by Christmas Eve (FedEx) or Dec. 25 (USPS)"
-    inkSaver: true
     rows:
       - ["Tue., Dec. 15", "FedEx Ground Economy"]
       - ["Thu., Dec. 17", "FedEx Ground 5-day transit; USPS Ground Advantage"]
@@ -95,14 +95,6 @@ downloads:
     pdf: "/news/downloads/christmas-shipping-2026/fedex-ups-usps-christmas-ship-dates-2026.pdf"
     png: "/news/downloads/christmas-shipping-2026/fedex-ups-usps-christmas-ship-dates-2026.png"
     pages: 1
-  - group: "FedEx printables"
-    title: "FedEx, UPS and USPS Christmas Ship Dates, December 2026 (ink saver)"
-    description: "One-page December 2026 calendar of FedEx recommended last ship dates for Christmas Eve delivery, with USPS send-by dates and the UPS Dec. 24 pickup rule. Ink-saver version."
-    preview: ../../../../assets/news/christmas-shipping-2026/fedex-ups-usps-christmas-ship-dates-2026-ink.png
-    alt: "Printable December 2026 calendar marking FedEx last ship dates from Dec. 15 to Dec. 24, USPS send-by dates and the UPS Christmas schedule, ink-saver version"
-    pdf: "/news/downloads/christmas-shipping-2026/fedex-ups-usps-christmas-ship-dates-2026-ink.pdf"
-    png: "/news/downloads/christmas-shipping-2026/fedex-ups-usps-christmas-ship-dates-2026-ink.png"
-    pages: 1
 ---
 
 **FedEx's 2026 last recommended ship dates for delivery by Thursday, Dec. 24 run from Tuesday, Dec. 15 for FedEx Ground Economy to Wednesday, Dec. 23 for its overnight services**, according to the FedEx 2026 Peak Last Day to Ship table as reported by Value Added Resource (Sept. 24, 2026) and Fox 4 in Dallas (Sept. 23, 2026). United Parcel Service (UPS) last-ship dates are not confirmed in the sources we can read.
@@ -144,9 +136,9 @@ Supply Chain Dive reported on Aug. 27, 2026 that UPS is raising its holiday surc
 
 | Date | What changes, per Supply Chain Dive |
 |---|---|
-| Sun., Sept. 27 | Higher fees begin on bulky, oversized or additional-handling packages |
-| Sun., Oct. 25 | Added surcharges begin on UPS Air, Ground Residential and Ground Saver |
-| Sun., Nov. 22 to Sat., Dec. 26 | Many charges peak |
+| Sun., Sept. 27 | Higher fees began on bulky, oversized or additional-handling packages |
+| Sun., Oct. 25 | Added surcharges began on UPS Air, Ground Residential and Ground Saver |
+| Sun., Nov. 22 to Sat., Dec. 26 | Many charges peak; this period began Nov. 22 and is under way |
 | Sat., Jan. 16, 2027 | Fees stay active through this date |
 
 ## How do FedEx, UPS and USPS dates fit on one calendar?

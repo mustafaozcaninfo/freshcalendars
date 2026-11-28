@@ -3,7 +3,7 @@ title: "Epic Games Store Black Friday Sale 2026: Nov. 17 to Dec. 1"
 description: "Epic's Black Friday sale for Premium Editions runs Nov. 17 to Dec. 1. Also the Holiday Sale dates, the free games and a printable sale calendar."
 type: news
 publishedAt: "2026-11-18T06:10:00-05:00"
-updatedAt: "2026-11-25T16:50:00-05:00"
+updatedAt: "2026-11-28T15:49:00-05:00"
 authors: [jessica-hartwell]
 category: gaming-tech
 keywords: ["epic games black friday sale 2026", "epic games store black friday 2026 end date", "epic games holiday sale 2026", "epic free games november 2026"]
@@ -25,11 +25,11 @@ assets:
       pick: false
       layout: table
       events:
-        - { date: "2026-11-12", time: "TBA", title: "Epic Savings: Nov starts", detail: "Runs to Nov. 26, 14 days", airing: live, src: 1, quote: "November 12 - 26 | 14 Days" }
-        - { date: "2026-11-17", time: "TBA", title: "Black Friday: Premium Editions Sale starts", detail: "Runs to Dec. 1, 14 days", airing: live, src: 1, quote: "November 17 - December 1 | 14 Days" }
-        - { date: "2026-11-19", time: "TBA", title: "Free game: Mark of the Deep", detail: "Free to Nov. 26 at 8 a.m. PT", airing: live, src: 8, quote: "began on November 19 and runs until November 26 at 8 AM Pacific Time" }
-        - { date: "2026-11-26", time: "TBA", title: "Epic Savings: Nov ends", detail: "Runs from Nov. 12, 14 days", airing: live, src: 1, quote: "November 12 - 26 | 14 Days" }
-        - { date: "2026-11-26", time: "TBA", title: "New free games start", detail: "Bread & Fred, Firestone bundle, to Dec. 3", airing: live, src: 9, quote: "from Thursday 26 November 2026 at 4pm GMT / 8am PT until Thursday 3 December" }
+        - { date: "2026-11-12", time: "TBA", title: "Epic Savings: Nov started", detail: "Ran to Nov. 26, 14 days", airing: live, src: 1, quote: "November 12 - 26 | 14 Days" }
+        - { date: "2026-11-17", time: "TBA", title: "Black Friday: Premium Editions Sale started", detail: "Runs to Dec. 1, 14 days", airing: live, src: 1, quote: "November 17 - December 1 | 14 Days" }
+        - { date: "2026-11-19", time: "TBA", title: "Free game started: Mark of the Deep", detail: "Free until Nov. 26 at 8 a.m. PT", airing: live, src: 8, quote: "began on November 19 and runs until November 26 at 8 AM Pacific Time" }
+        - { date: "2026-11-26", time: "TBA", title: "Epic Savings: Nov ended", detail: "Ran from Nov. 12, 14 days", airing: live, src: 1, quote: "November 12 - 26 | 14 Days" }
+        - { date: "2026-11-26", time: "TBA", title: "New free games started", detail: "Bread & Fred, Firestone bundle, to Dec. 3", airing: live, src: 9, quote: "from Thursday 26 November 2026 at 4pm GMT / 8am PT until Thursday 3 December" }
         - { date: "2026-12-01", time: "TBA", title: "Black Friday sale last day", detail: "Premium Editions Sale ends", airing: live, src: 1, quote: "November 17 - December 1 | 14 Days" }
         - { date: "2026-12-10", time: "TBA", title: "Holiday Sale starts", detail: "Base games and add-ons, runs to Jan. 7", airing: live, src: 1, quote: "December 10 - January 7 | 28 Days" }
         - { date: "2027-01-07", time: "TBA", title: "Holiday Sale ends", detail: "Last day of Epic's Q4 promotions", airing: live, src: 1, quote: "December 10 - January 7 | 28 Days" }
@@ -51,9 +51,9 @@ hero:
     author: "AzureSaturn"
     authorUrl: "https://commons.wikimedia.org/wiki/User:AzureSaturn"
 summary:
-  - "Epic Games' fourth-quarter promotion guide lists the Epic Games Store Black Friday sale from Nov. 17 to Dec. 1, 2026, a sale \"focused exclusively on Premium Editions\"."
+  - "Epic Games' fourth-quarter promotion guide lists the Epic Games Store Black Friday sale from Nov. 17 to Dec. 1, 2026, a sale \"focused exclusively on Premium Editions\"; it is running."
   - "Epic's guide lists the Holiday Sale from Dec. 10, 2026, to Jan. 7, 2027, so no sale is listed for Dec. 2 to Dec. 9."
-  - "Mark of the Deep is free from Nov. 19 to Nov. 26, 2026 at 8 a.m. PT; Alien: Isolation was listed but pulled. Bread & Fred and a Firestone bundle follow, free to Dec. 3."
+  - "Mark of the Deep was free from Nov. 19 to Nov. 26, 2026 at 8 a.m. PT; Alien: Isolation was listed but pulled. Bread & Fred and a Firestone bundle followed, free to Dec. 3."
   - "The guide gives no start or end hour, and Epic has not announced a 2026 coupon rate."
 faq:
   - q: "What time does the Epic Games Store Black Friday sale start on Nov. 17?"
@@ -61,7 +61,7 @@ faq:
   - q: "Is there an Epic Coupon in the 2026 Black Friday sale?"
     a: "Not announced. No 2026 coupon or Epic Rewards rate appears in the guide or in the reports we checked."
   - q: "Will Epic give away mystery games in December 2026?"
-    a: "Epic has not announced any. Player.One and GamerGuru report Mark of the Deep free until Nov. 26 at 8 a.m. PT, then Bread & Fred and a Firestone bundle from Nov. 26 to Dec. 3."
+    a: "Epic has not announced any. Player.One and GamerGuru reported Mark of the Deep free until Nov. 26 at 8 a.m. PT, then Bread & Fred and a Firestone bundle from Nov. 26 to Dec. 3."
   - q: "Does the Black Friday sale include every game?"
     a: "Epic's guide says the sale is focused exclusively on Premium Editions, such as Deluxe, Gold, Premium or similar versions. The Holiday Sale covers base games and downloadable content (DLC)."
 sources:
@@ -110,7 +110,7 @@ related: [steam-winter-sale-2026-dates-december-17-steam-sale-calendar-2027, pla
 draft: false
 ---
 
-**Epic's Black Friday sale on the Epic Games Store runs Nov. 17 to Dec. 1, 2026, according to Epic Games' "2026 Q4 Promotional Guide" for developers on its Unreal Engine forums.** The guide, posted Aug. 24, 2026, calls it a Premium Editions sale: "focused exclusively on Premium Editions - such as Deluxe, Gold, Premium, or similar versions." It also dates Epic's Holiday Sale (Dec. 10 to Jan. 7) and leaves a gap between the two sales. The dates, with weekdays and gaps computed, and a free printable calendar are below.
+**Epic's Black Friday sale on the Epic Games Store runs Nov. 17 to Dec. 1, 2026, according to Epic Games' "2026 Q4 Promotional Guide" for developers on its Unreal Engine forums.** The guide, posted Aug. 24, 2026, calls it a Premium Editions sale: "focused exclusively on Premium Editions - such as Deluxe, Gold, Premium, or similar versions." It also dates Epic's Holiday Sale (Dec. 10 to Jan. 7) and leaves a gap between the two sales. The dates, with weekdays and gaps computed, and a free printable calendar are below. From Saturday, Nov. 28, the Black Friday sale ends in 3 days.
 
 The guide gives no start or end hour: it says "You can find information about the dates and launch times in the Discount Management Tool," which is a developer tool. No 2026 hour is confirmed.
 
@@ -127,7 +127,7 @@ Every row below is from Epic's 2026 Q4 guide, with the weekdays computed from th
 | Epic promotion | Dates | Epic's length | Notes |
 |---|---|---|---|
 | Halloween Sale | Mon., Oct. 19 to Mon., Nov. 2 | 14 days | Over |
-| Epic Savings: Nov | Thu., Nov. 12 to Thu., Nov. 26 | 14 days | Overlaps the Black Friday sale |
+| Epic Savings: Nov | Thu., Nov. 12 to Thu., Nov. 26 | 14 days | Ended Nov. 26; overlapped the Black Friday sale |
 | **Black Friday: Premium Editions Sale** | **Tue., Nov. 17 to Tue., Dec. 1** | **14 days** | Premium Editions only |
 | **Holiday Sale** | **Thu., Dec. 10 to Thu., Jan. 7, 2027** | **28 days** | Base games and downloadable content (DLC) or add-ons |
 
@@ -135,13 +135,13 @@ The guide's lengths are the gaps between the dates. The Black Friday sale spans 
 
 ## Is there a gap between the Black Friday sale and the Holiday Sale?
 
-Yes, on Epic's schedule. The Black Friday sale ends Tue., Dec. 1 and the Holiday Sale starts Thu., Dec. 10, so the guide lists no sale from Wed., Dec. 2 to Wed., Dec. 9, which is 8 days. The Epic Savings: Nov promotion and the Black Friday sale overlap from Nov. 17 to Nov. 26, 10 days. The guide does not say how the two interact on a given game.
+Yes, on Epic's schedule. The Black Friday sale ends Tue., Dec. 1 and the Holiday Sale starts Thu., Dec. 10, so the guide lists no sale from Wed., Dec. 2 to Wed., Dec. 9, which is 8 days. The Epic Savings: Nov promotion and the Black Friday sale overlapped from Nov. 17 to Nov. 26, 10 days. The guide does not say how the two interact on a given game.
 
-## What are the Epic free games for Nov. 19 and Nov. 26, 2026?
+## What were the Epic free games for Nov. 19 and Nov. 26, 2026?
 
-Worthplaying and Clouddosage listed Alien: Isolation and Mark of the Deep as the free games for Nov. 19 to Nov. 26, 2026. Player.One and GamerGuru report that Alien: Isolation was pulled and shows a paid price, so Mark of the Deep is the only free PC game that week. Player.One wrote that the round "began on November 19 and runs until November 26 at 8 AM Pacific Time."
+Worthplaying and Clouddosage listed Alien: Isolation and Mark of the Deep as the free games for Nov. 19 to Nov. 26, 2026. Player.One and GamerGuru reported that Alien: Isolation was pulled and showed a paid price, so Mark of the Deep was the only free PC game that week. Player.One wrote that the round "began on November 19 and runs until November 26 at 8 AM Pacific Time."
 
-Next come Bread & Fred and a Firestone bundle, free from Thursday, Nov. 26 at 8 a.m. PT to Thursday, Dec. 3, according to Player.One and GamerGuru. Firestone is an in-game bundle for players who log in through Epic. Epic has not announced mystery free games for December, and no dates are given here.
+Next came Bread & Fred and a Firestone bundle, free from Thursday, Nov. 26 at 8 a.m. PT to Thursday, Dec. 3, according to Player.One and GamerGuru. Firestone is an in-game bundle for players who log in through Epic. Epic has not announced mystery free games for December, and no dates are given here.
 
 ## How does the Epic sale compare with Steam, Xbox and PlayStation?
 

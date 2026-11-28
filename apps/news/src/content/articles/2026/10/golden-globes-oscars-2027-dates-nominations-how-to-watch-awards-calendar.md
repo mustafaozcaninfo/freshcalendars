@@ -3,7 +3,7 @@ title: "Golden Globes 2027 Nominations: Dec. 7, Show on Jan. 10"
 description: "Golden Globes 2027 nominations come Monday, Dec. 7, 2026; the show airs Sunday, Jan. 10 on CBS. Oscars are March 14. A 19-event awards calendar to print."
 type: news
 publishedAt: "2026-10-31T01:00:00-04:00"
-updatedAt: "2026-11-24T13:20:00-05:00"
+updatedAt: "2026-11-28T15:56:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["golden globes 2027 date", "oscars 2027 date", "when are the oscars 2027", "awards season 2027 calendar", "oscar nominations 2027"]
@@ -142,7 +142,7 @@ downloads:
 draft: false
 ---
 
-**The 84th Golden Globes air Sunday, Jan. 10, 2027, on CBS, and the 99th Oscars follow on Sunday, March 14, 2027, live on ABC at 7 p.m. Eastern Time (ET) / 4 p.m. Pacific Time (PT), according to the Golden Globes and the Academy of Motion Picture Arts and Sciences.** Golden Globe nominations come first, on Monday, Dec. 7, 2026, and Oscar nominations on Thursday, Jan. 21, 2027. The table below puts every confirmed date of the season in one place, and a printable version is further down.
+**The 84th Golden Globes air Sunday, Jan. 10, 2027, on CBS, and the 99th Oscars follow on Sunday, March 14, 2027, live on ABC at 7 p.m. Eastern Time (ET) / 4 p.m. Pacific Time (PT), according to the Golden Globes and the Academy of Motion Picture Arts and Sciences.** Golden Globe nominations come first, on Monday, Dec. 7, 2026, and Oscar nominations on Thursday, Jan. 21, 2027. The Grammy nominations (Monday, Nov. 16) are already out. The table below puts every confirmed date of the season in one place, and a printable version is further down.
 
 ## Awards season 2027 calendar: dates, networks and times
 
@@ -150,7 +150,7 @@ Each row comes from the organizer's own announcement. "None listed" and "Not lis
 
 | Date | Event | Network | Time |
 |---|---|---|---|
-| Mon., Nov. 16, 2026 | Grammy nominations announced | None listed | Not listed |
+| Mon., Nov. 16, 2026 | Grammy nominations were announced | None listed | Not listed |
 | Fri., Dec. 4, 2026 | Critics Choice nominations announced | None listed | Not listed |
 | Mon., Dec. 7, 2026 | Golden Globe nominations announced | None listed | 8 a.m. ET / 5 a.m. PT |
 | Mon., Dec. 14, 2026 | Actor Awards nomination voting opens online | None listed | Not listed |
@@ -182,7 +182,7 @@ The Golden Globes announced its 84th ceremony timetable on May 7, 2026. The show
 
 The Academy announced the 99th Oscars on April 7, 2026, with ABC. The release says the show "will air live at 7 p.m. EST / 4 p.m. PST on ABC" from the Dolby Theatre at Ovation Hollywood. We write ET and PT because U.S. daylight saving time starts at 2 a.m. that same Sunday, so clocks spring forward that morning; see [our 2027 clock-change dates](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) for the full list.
 
-The Academy's key dates page lists the steps toward the show. It adds that "all dates are subject to change."
+The Academy's key dates page lists the steps toward the show; the final submission deadline (Thursday, Nov. 12, 2026) and the Governors Awards (Sunday, Nov. 15, 2026) have passed. It adds that "all dates are subject to change."
 
 | Step | Date |
 |---|---|
