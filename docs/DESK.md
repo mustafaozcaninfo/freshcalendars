@@ -158,6 +158,24 @@ What the desk does with it:
 3. **Every printable keeps a title and a file name that state the query**, since the PDF ranks alone.
 4. **The Bing opportunities list is update work:** a live query with 1,000 or more impressions at positions 5 to 8 goes to the update desk before a new story is planned for it ("winter solstice 2026", 4,130 impressions at 6).
 
+### The first screen (owner's decision, Nov. 29, 2026)
+
+The owner asked whether readers still read long pages. Measured on the beacon, two weeks to Nov. 28, 181 non-puzzle stories with 10 or more readers:
+
+- **A reader stays 68 seconds and sees the first quarter of the page**, at every length: the deepest scroll is 24% under 700 words, 24% at 700 to 1,000, 25% at 1,000 to 1,400, 24% at 1,400 to 2,000 and 25% above 2,000. Three stories in four are under 28%.
+- **Length earns no clicks and no readers in the middle range.** Stories of 700 to 1,000 words have a median of 24 readers, those of 1,400 to 2,000 have 21. Google says word count is not a ranking factor, and here the click rate of pages in its top 10 does not favor short pages either (0.25% under 700 words, 0.73% at 1,400 to 2,000).
+- **The search engine keeps the one-line answer.** "thanksgiving 2026" at position 2: 190,770 impressions, 32 clicks. A reader clicks for what a summary cannot hold: every stop, every state, every game with its hour.
+
+The rule for every new story and every update:
+
+1. **The answer is the first sentence of the body**, in the searcher's words, with the date, hour or count. No scene-setting before it.
+2. **The main table starts within the first 150 words** of the body, before any background. A long table opens with the rows most readers look for (today's, the largest chains, the nearest dates).
+3. **Model A stories stay at about 700 to 1,000 words plus the table.** This is a ceiling for the narrow page, never a number to reach: the floor is still 300 words (`01-THIN`) and nothing is added to arrive at 700.
+4. **Model B stories keep the whole list** at any length; the list is the reason for the click. Only the text around it is cut.
+5. **Cut what sits below the list and repeats it:** background a reader already knows, a second telling of the summary, a closing section. A section stays when it holds a fact the table does not.
+
+Measured again on Dec. 14, 2026 with the daily trial: seconds and deepest scroll of the stories published from Nov. 29 against those before. The page order (hero, key points, key dates, contents, body) is a shared component and is not changed by this rule; a test that moves the answer above the hero needs the owner's word.
+
 ## Growth plan (manager, from Nov. 14, 2026)
 
 The owner handed the steering of /news/ to the manager sessions of the research account on Nov. 14, 2026: the phase line, the queues' priorities and this plan. The goal is readers, counted by the first-party beacon (`docs/desk/traffic.md`), with Google and Bing clicks as the second and third numbers.
@@ -284,6 +302,7 @@ Everything in `CLAUDE.md` applies. On top of it:
 - **A list of places links each place.** In a table or list of stores, restaurants, cities or agencies, the name in the first column links to the official page the row's fact came from. On the Veterans Day free meals story (102 rows, one link) 22% of sessions tapped something that was not a link, mostly table cells (Clarity, Nov. 11, 2026): readers expect the name to take them to the offer.
 - **Lists readers act on are the stories that travel.** "What's open", "free on", "hours" and "deals by chain" pages hold readers about twice as long as the site average and earn the best click rate in Bing, Yahoo and DuckDuckGo, which send more readers than Google (`docs/desk/traffic.md`). A bare date ("Thanksgiving 2026") is answered on the results page and wins almost no clicks at any position: lead with what the reader does with the date.
 - **Daily lane first** ("Daily lane", trial to Dec. 12, 2026): take the open daily items of your queue before anything else, publish them at once, and when there is none find your own in your beat for today, tomorrow and the day after (`Demand: daily lane, <event date>`). Never start one whose event begins in under three hours.
+- **The first screen** ("What wins", "The first screen"): the answer is the first sentence of the body, the main table starts within the first 150 words, a Model A story stays at about 700 to 1,000 words plus its table and is never padded, a Model B story keeps its whole list and loses only the text that repeats it.
 - **Model A or Model B** ("What wins"): a new story is either the narrow page (one brand or one event, date and hour in the headline) or the complete list (every case, the count in the headline, the searcher's question as the headline when it is one). A roundup of a few cases of many is not written; make it complete or narrow it to one.
 - **No `Demand:` line, no story** ("Demand check"). Read the scoreboard line of the newest run in `docs/desk/research-log.md` before a self-found topic: a city's parade or lights, an award show's start time, a session or tax date and a district calendar are HOLD templates on Nov. 26, 2026, and a run that has nothing passing writes fewer stories or none.
 - **Stay in your beat.** A good topic in another beat goes in the report for the manager, not into your queue.
