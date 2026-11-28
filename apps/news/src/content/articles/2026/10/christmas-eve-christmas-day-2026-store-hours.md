@@ -3,7 +3,7 @@ title: "Christmas Day Store Hours 2026: Home Depot, Lowe's Closed Dec. 25"
 description: "Christmas Eve is Thursday, Dec. 24, 2026, and Christmas Day is Friday, Dec. 25. Home Depot closes at 5 p.m. Banks, mail and markets, plus a printable."
 type: update
 publishedAt: "2026-10-21T00:32:00-04:00"
-updatedAt: "2026-11-12T21:25:00-05:00"
+updatedAt: "2026-11-28T09:30:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["Christmas Eve store hours 2026", "what's open on Christmas Day 2026", "Walmart Christmas Eve hours", "stores open Christmas Day", "is the post office open Christmas Eve"]
@@ -15,12 +15,12 @@ hero:
   caption: "Christmas Eve falls on Thursday, Dec. 24, 2026, and Christmas Day on Friday, Dec. 25. Most stores close early Thursday and stay closed Friday."
 summary:
   - "Christmas Eve is Thursday, Dec. 24, 2026, and Christmas Day is Friday, Dec. 25, so stores close early on a weekday and reopen on Saturday, Dec. 26."
-  - "Home Depot has posted its 2026 hours: closing at 5 p.m. on Christmas Eve and closed on Christmas Day. Target says all stores close by 8 p.m. local time on Christmas Eve and are closed on Christmas Day. Lowe's says its stores will close on Christmas Day."
-  - "Last year Walmart closed at 6 p.m. on Christmas Eve, Costco at 5 p.m. and Trader Joe's at 5 p.m.; nearly every big chain closed on Christmas Day."
+  - "Home Depot has posted its 2026 hours: closing at 5 p.m. on Christmas Eve and closed on Christmas Day. Walmart says stores close at 6 p.m. on Christmas Eve and are closed on Christmas Day. Target says all stores close by 8 p.m. local time on Christmas Eve and are closed on Christmas Day. Lowe's says its stores will close on Christmas Day."
+  - "Last year Costco closed at 5 p.m. on Christmas Eve and Trader Joe's at 5 p.m.; nearly every big chain closed on Christmas Day."
   - "The stock market closes at 1 p.m. Eastern Time (ET) on Dec. 24; banks, post offices and markets are closed on Dec. 25."
 faq:
   - q: "What time does Walmart close on Christmas Eve 2026?"
-    a: "Walmart has not announced its 2026 Christmas Eve hours. It confirmed on Oct. 7 that stores will be closed on Christmas Day. On Christmas Eve 2025 its stores were open 6 a.m. to 6 p.m."
+    a: "Walmart stores close at 6 p.m. on Thursday, Dec. 24, 2026, and are closed on Friday, Dec. 25, according to Walmart's holiday 2026 store hours page. The page gives no opening time for Christmas Eve."
   - q: "What stores are open on Christmas Day 2026?"
     a: "Most big retailers and grocery chains close on Christmas Day. Many CVS and Walgreens stores, 7-Eleven and some McDonald's and Starbucks locations open, often with shorter hours and pharmacies closed or limited. Check your local store."
   - q: "Is the post office open on Christmas Eve?"
@@ -32,6 +32,9 @@ faq:
   - q: "Is Christmas Eve a federal holiday in 2026?"
     a: "No. Christmas Day is a federal holiday by law. In 2024 and 2025, presidents gave federal workers Christmas Eve off by executive order, but each order covered only that year, and none has been issued for 2026."
 sources:
+  - title: "What are Walmart's holiday 2026 store hours?"
+    url: "https://corporate.walmart.com/askwalmart/what-are-walmarts-holiday-2026-store-hours"
+    publisher: "Walmart"
   - title: "New Ways to Shop, Holiday Traditions to Keep: Walmart is Ready for the Season"
     url: "https://corporate.walmart.com/news/2026/10/walmart-is-ready-for-the-season"
     publisher: "Walmart"
@@ -39,7 +42,7 @@ sources:
   - title: "2026 Holiday Shopping at Target: Answers to Guests' Most Frequently Asked Questions"
     url: "https://corporate.target.com/press/fact-sheet/2026/11/holiday-shopping-information"
     publisher: "Target"
-    date: "2026-11-05"
+    date: "2026-11-27"
   - title: "Store Holiday Hours"
     url: "https://corporate.homedepot.com/news/company/store-holiday-hours-home-depot"
     publisher: "The Home Depot"
@@ -101,9 +104,9 @@ downloads:
 draft: false
 ---
 
-Walmart has confirmed its stores close on Christmas Day. Home Depot, Target and Lowe's have published their 2026 Christmas plans.
+Walmart's stores close at 6 p.m. on Christmas Eve and are closed on Christmas Day. Home Depot, Target and Lowe's have published their 2026 Christmas plans.
 
-**Christmas Eve falls on Thursday, Dec. 24, 2026, and Christmas Day on Friday, Dec. 25, so most stores will close early on a weekday and stay shut on Friday.** Home Depot has already posted its 2026 hours: open until 5 p.m. on Christmas Eve and closed on Christmas Day. Target's fact sheet of Nov. 5, 2026 says all stores close by 8 p.m. local time on Dec. 24 and are closed on Dec. 25. Lowe's says its stores will be closed on Christmas Day. For other chains, last year's hours are the best guide until each one confirms. Below: Christmas Eve closing times, what is open on Christmas Day, banks, mail and the stock market, and a free checklist in three styles.
+**Christmas Eve falls on Thursday, Dec. 24, 2026, and Christmas Day on Friday, Dec. 25, so most stores will close early on a weekday and stay shut on Friday.** Home Depot has already posted its 2026 hours: open until 5 p.m. on Christmas Eve and closed on Christmas Day. Target's fact sheet, updated Nov. 27, 2026, says all stores close by 8 p.m. local time on Dec. 24 and are closed on Dec. 25. Lowe's says its stores will be closed on Christmas Day. For other chains, last year's hours are the best guide until each one confirms. Below: Christmas Eve closing times, what is open on Christmas Day, banks, mail and the stock market, and a free checklist in three styles.
 
 ## Christmas Eve 2026 closing times
 
@@ -111,7 +114,7 @@ Walmart has confirmed its stores close on Christmas Day. Home Depot, Target and 
 |---|---|---|---|
 | Home Depot | Closes 5 p.m. | Closed | 2026 confirmed |
 | Lowe's | Not yet announced | Closed | Christmas Day closure confirmed for 2026 |
-| Walmart | 6 a.m. to 6 p.m. in 2025 | Closed | Christmas Day closure confirmed for 2026 |
+| Walmart | Closes 6 p.m. | Closed | 2026 confirmed |
 | Sam's Club | 8 a.m. (Plus) or 9 a.m. to 6 p.m. in 2025 | Closed in 2025 | 2026 not announced |
 | Costco | 10 a.m. to 5 p.m. in 2025 | Closed in 2025 | 2026 not announced |
 | H-E-B | 6 a.m. to 8 p.m. in 2025; pharmacy to 5 p.m. | Closed in 2025 | 2026 not announced |
@@ -119,7 +122,7 @@ Walmart has confirmed its stores close on Christmas Day. Home Depot, Target and 
 | Target | Closes by 8 p.m. local time | Closed | 2026 confirmed |
 | Whole Foods | Hours varied by store in 2025 | Closed in 2025 | 2026 not announced |
 
-The 2025 hours come from Spectrum News's holiday list of Dec. 23, 2025; Home Depot's and Target's 2026 hours come from their own newsrooms. Target also extends hours from Nov. 29 through Dec. 23, varying by location. Christmas Eve hours often differ by location and inside malls.
+The 2025 hours come from Spectrum News's holiday list of Dec. 23, 2025; Home Depot's, Walmart's and Target's 2026 hours come from the chains' own pages. Target also extends hours from Nov. 29 through Dec. 23, varying by location. Christmas Eve hours often differ by location and inside malls.
 
 ## What is closed on Christmas Day
 
@@ -133,13 +136,13 @@ CVS and Walgreens keep a share of their stores open on Christmas Day, though pha
 
 | Service | Thursday, Dec. 24 | Friday, Dec. 25 |
 |---|---|---|
-| Stock market (NYSE, Nasdaq) | Open, closes early at 1 p.m. ET | Closed |
+| Stock market (NYSE, Nasdaq) | Open, closes early at 1 p.m. ET (1:15 p.m. for eligible options) | Closed |
 | Banks | Open; branches may close early | Closed (federal holiday) |
 | U.S. Postal Service | Open, normal delivery | Closed, no regular delivery |
 | UPS and FedEx | Operating | No regular pickup or delivery |
 | Federal offices | Open unless a new executive order closes them | Closed |
 
-Christmas Day is a federal holiday by law. Christmas Eve is not; in 2024 and 2025, presidents gave federal workers the day off by executive order, but each order covered only that year. The New York Stock Exchange's 2026 calendar sets the 1 p.m. close on Dec. 24.
+Christmas Day is a federal holiday by law. Christmas Eve is not; in 2024 and 2025, presidents gave federal workers the day off by executive order, but each order covered only that year. The New York Stock Exchange's 2026 calendar sets the 1 p.m. close on Dec. 24, or 1:15 p.m. for eligible options.
 
 ## Plan the last week
 

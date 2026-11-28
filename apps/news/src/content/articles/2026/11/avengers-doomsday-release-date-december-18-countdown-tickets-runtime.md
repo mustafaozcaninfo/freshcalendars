@@ -3,7 +3,7 @@ title: "Avengers: Doomsday Release Date: Dec. 18, Runtime and Countdown"
 description: "Avengers: Doomsday opens in theaters Friday, Dec. 18, 2026, says Disney. The reported runtime is 2 hours and 45 minutes. Free printable countdown."
 type: explainer
 publishedAt: "2026-11-01T04:55:00-05:00"
-updatedAt: "2026-11-14T01:16:00-05:00"
+updatedAt: "2026-11-28T09:35:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["avengers doomsday release date", "avengers doomsday tickets", "avengers doomsday runtime", "how many days until avengers doomsday"]
@@ -11,7 +11,7 @@ assets:
   overlay: true
   kicker: "Avengers: Doomsday · Dec. 18, 2026"
   date: "2026-12-18"
-  card: { top: "Opens in theaters", big: "Fri., Dec. 18", bottom: "34 days from Nov. 14, 2026" }
+  card: { top: "Opens in theaters", big: "Fri., Dec. 18", bottom: "20 days from Nov. 28, 2026" }
   printable:
     slug: avengers-doomsday-countdown-2026
     group: avengers-doomsday-2026
@@ -23,18 +23,19 @@ assets:
       - ["Fri., Sept. 25", "Avengers Endgame: Encore, with a sneak peek (Disney)"]
       - ["Wed., Nov. 4", "Dunkin' lineup started (Dunkin')"]
       - ["Mon., Nov. 9", "Fandango premiere trip sweepstakes ended (Fandango)"]
+      - ["Wed., Dec. 16", "Avengers: Doomsday opens in UK cinemas (Disney UK)"]
       - ["Fri., Dec. 18", "Avengers: Doomsday opens in theaters (Disney)"]
       - ["Dec. 17, 2027", "Avengers: Secret Wars, as reported by Variety in 2025"]
-    note: "Source: The Walt Disney Company (Sept. 3, 2026); Motion Picture Association (MPA) blog, citing The Hollywood Reporter (July 14, 2026); Dunkin' (Oct. 6, 2026); Fandango (checked Nov. 14, 2026); Variety (May 23, 2025)."
+    note: "Source: The Walt Disney Company (Sept. 3, 2026); Motion Picture Association (MPA) blog, citing The Hollywood Reporter (July 14, 2026); Dunkin' (Oct. 6, 2026); Fandango (checked Nov. 28, 2026); Disney UK (checked Nov. 28, 2026); Variety (May 23, 2025)."
     noKit: "printable predates the kits; a silent update keeps its layout and changes the facts only"
-    description: "One-page countdown to Avengers: Doomsday on Dec. 18, 2026, with six dated rows from the July ticket report to the reported Dec. 17, 2027 Secret Wars date, each with a tick box."
-    alt: "Printable Avengers: Doomsday countdown with six dated rows from July 20 to Dec. 18, 2026 and the reported Dec. 17, 2027 Secret Wars date, each with a tick box"
+    description: "One-page countdown to Avengers: Doomsday on Dec. 18, 2026, with seven dated rows from the July ticket report to the reported Dec. 17, 2027 Secret Wars date, each with a tick box."
+    alt: "Printable Avengers: Doomsday countdown with seven dated rows from July 20 to Dec. 18, 2026 and the reported Dec. 17, 2027 Secret Wars date, each with a tick box"
 downloads:
   - group: "Avengers printables"
     title: "Avengers: Doomsday Countdown, Dec. 18, 2026"
-    description: "One-page countdown to Avengers: Doomsday on Dec. 18, 2026, with six dated rows from the July ticket report to the reported Dec. 17, 2027 Secret Wars date, each with a tick box."
+    description: "One-page countdown to Avengers: Doomsday on Dec. 18, 2026, with seven dated rows from the July ticket report to the reported Dec. 17, 2027 Secret Wars date, each with a tick box."
     preview: ../../../../assets/news/avengers-doomsday-2026/avengers-doomsday-countdown-2026.png
-    alt: "Printable Avengers: Doomsday countdown with six dated rows from July 20 to Dec. 18, 2026 and the reported Dec. 17, 2027 Secret Wars date, each with a tick box"
+    alt: "Printable Avengers: Doomsday countdown with seven dated rows from July 20 to Dec. 18, 2026 and the reported Dec. 17, 2027 Secret Wars date, each with a tick box"
     pdf: "/news/downloads/avengers-doomsday-2026/avengers-doomsday-countdown-2026.pdf"
     png: "/news/downloads/avengers-doomsday-2026/avengers-doomsday-countdown-2026.png"
     pages: 1
@@ -52,13 +53,13 @@ hero:
 summary:
   - "The Walt Disney Company says Marvel Studios' Avengers: Doomsday arrives in theaters Dec. 18, 2026, a Friday, and closes out Disney's 2026 films."
   - "A Motion Picture Association (MPA) blog post of July 14, 2026, citing The Hollywood Reporter, put the runtime at two hours and 45 minutes and said it could be tweaked before the final cut."
-  - "From Nov. 14, 2026 the film is 34 days away."
-  - "UK and international dates, the MPA rating, IMAX, Dolby and 3D formats and standard-showing on-sale dates are not announced on the pages we checked."
+  - "From Nov. 28, 2026 the film is 20 days away in the U.S. Disney UK says it opens in UK cinemas Wednesday, Dec. 16, 2026."
+  - "Other international dates, the MPA rating, IMAX, Dolby and 3D formats and standard-showing on-sale dates are not announced on the pages we checked."
 faq:
   - q: "When is the Avengers: Doomsday release date?"
     a: "Disney says Dec. 18, 2026, and Fandango lists Friday, Dec. 18, 2026."
   - q: "How many days until Avengers: Doomsday?"
-    a: "From Nov. 14, 2026 it is 34 days. From Dec. 1 it is 17 days."
+    a: "From Nov. 28, 2026 it is 20 days. From Dec. 1 it is 17 days."
   - q: "How long is Avengers: Doomsday?"
     a: "The Motion Picture Association blog, citing The Hollywood Reporter, reported two hours and 45 minutes in July 2026 and said it could change before the final cut."
   - q: "Are Avengers: Doomsday tickets on sale?"
@@ -66,7 +67,7 @@ faq:
   - q: "Is Avengers: Doomsday in IMAX?"
     a: "Disney said Endgame Encore in IMAX and Infinity Vision-certified theaters would carry a sneak peek. IMAX showings of Doomsday itself are not announced."
   - q: "What is the UK release date?"
-    a: "Not announced on the pages we checked."
+    a: "Disney UK says \"Only in cinemas 16 December 2026,\" a Wednesday and two days before the U.S. release on Friday, Dec. 18. Other international dates are not announced on the pages we checked."
 sources:
   - title: "Disney Movies Coming to Theaters Fall 2026"
     url: "https://thewaltdisneycompany.com/news/disney-movies-theaters-fall-2026/"
@@ -88,6 +89,10 @@ sources:
     url: "https://www.cinemark.com/movies/avengers-doomsday"
     publisher: "Cinemark"
     date: "2026-11-14"
+  - title: "Avengers: Doomsday"
+    url: "https://www.disney.co.uk/movies/avengers-doomsday"
+    publisher: "Disney UK, The Walt Disney Company"
+    date: "2026-11-28"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -97,11 +102,13 @@ related: [dunkin-holiday-menu-2026-november-4-avengers-doomsday-menu, new-movies
 draft: false
 ---
 
-**Marvel Studios' Avengers: Doomsday arrives in theaters Friday, Dec. 18, 2026, according to The Walt Disney Company's Sept. 3, 2026 release schedule.** The same post says the film "will close out Disney's 2026 films." Below are the release date, the runtime reported in July, what is known about tickets, a dated road to the film and a free countdown to print.
+**Marvel Studios' Avengers: Doomsday arrives in theaters Friday, Dec. 18, 2026, according to The Walt Disney Company's Sept. 3, 2026 release schedule.** The same post says the film "will close out Disney's 2026 films." Disney UK lists Wednesday, Dec. 16, 2026 for UK cinemas. Below are the release date, the runtime reported in July, what is known about tickets, a dated road to the film and a free countdown to print.
 
 ## When is the Avengers: Doomsday release date?
 
 Disney's "Disney Movies Coming to Theaters Fall 2026" says "Marvel Studios' Avengers: Doomsday, arriving in theaters December 18." Dunkin' repeats it in its Oct. 6, 2026 release ("releases in theaters December 18, 2026"), and the Fandango movie page lists "Friday, Dec 18, 2026."
+
+In the UK, the Disney UK page says "Only in cinemas 16 December 2026" and lists "Release Date: 16 December 2026." That is a Wednesday, two days before the U.S. opening.
 
 The Motion Picture Association (MPA) blog "The Credits" notes that another film premieres the same day, so check showtimes for both. Our guide to [new movies in theaters in December 2026](/news/new-movies-in-theaters-december-2026-release-dates-avengers-doomsday-dune/) has the month's full lineup.
 
@@ -111,7 +118,7 @@ We counted from the calendar. Dec. 18, 2026 is a Friday.
 
 | From | Days to Dec. 18, 2026 |
 |---|---|
-| Sat., Nov. 14 | 34 |
+| Sat., Nov. 28 | 20 |
 | Tue., Dec. 1 | 17 |
 | Fri., Dec. 11 | 7 |
 | Thu., Dec. 17 | 1 |
@@ -136,6 +143,7 @@ For other showings, the Fandango page says "We'll notify you when tickets go on 
 | Fri., Sept. 25, 2026 | Avengers Endgame: Encore, with an exclusive look (played) | The Walt Disney Company |
 | Wed., Nov. 4, 2026 | Dunkin' and Marvel Studios lineup started | Dunkin' |
 | Mon., Nov. 9, 2026 | Fandango sweepstakes for a trip to the premiere ended | Fandango |
+| Wed., Dec. 16, 2026 | Avengers: Doomsday opens in UK cinemas | Disney UK |
 | Fri., Dec. 18, 2026 | Avengers: Doomsday opens in theaters | The Walt Disney Company |
 | Dec. 17, 2027 | Avengers: Secret Wars, as reported in 2025 | Variety, May 23, 2025 |
 
@@ -145,7 +153,7 @@ Disney said Endgame Encore moviegoers in IMAX and Infinity Vision-certified thea
 
 | Detail | Status |
 |---|---|
-| UK and international release dates | Not announced on pages we checked |
+| International release dates other than the UK | Not announced on pages we checked |
 | General on-sale date for standard showings | Not announced |
 | IMAX, Dolby and 3D formats | Not announced |
 | MPA rating | Not announced |
@@ -154,8 +162,8 @@ Disney said Endgame Encore moviegoers in IMAX and Infinity Vision-certified thea
 
 ## Print the Avengers: Doomsday countdown
 
-The printable lists the six dates in the road table with a tick box for each. It uses no Marvel or Disney logos or art. For other films this month, see [new movies in theaters in November 2026](/news/new-movies-in-theaters-november-2026-release-dates-hunger-games-hexed/) and [Netflix movies for November 2026](/news/netflix-new-movies-november-2026-release-dates/).
+The printable lists the seven dates in the road table with a tick box for each. It uses no Marvel or Disney logos or art. For other films this month, see [new movies in theaters in November 2026](/news/new-movies-in-theaters-november-2026-release-dates-hunger-games-hexed/) and [Netflix movies for November 2026](/news/netflix-new-movies-november-2026-release-dates/).
 
 ## Where the Avengers: Doomsday dates come from
 
-The release date comes from Disney, Dunkin' and Fandango, and the runtime and early tickets from the MPA blog citing The Hollywood Reporter. Dates can change, so check your theater's listing near Dec. 18.
+The U.S. release date comes from Disney, Dunkin' and Fandango, the UK date from Disney UK, and the runtime and early tickets from the MPA blog citing The Hollywood Reporter. Dates can change, so check your theater's listing near Dec. 18.
