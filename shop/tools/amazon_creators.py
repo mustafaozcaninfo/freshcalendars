@@ -89,7 +89,8 @@ def flat(it):
             'color': dv(info.get('productInfo'), 'color'), 'size': dv(info.get('productInfo'), 'size'),
             'unit_count': dv(info.get('productInfo'), 'unitCount'),
             'dims': {k: f"{v.get('displayValue')} {v.get('unit')}" for k, v in dim.items() if v},
-            'features': (info.get('features') or {}).get('displayValues') or [], 'url': it.get('detailPageURL')}
+            'features': (info.get('features') or {}).get('displayValues') or [], 'url': it.get('detailPageURL'),
+            'image': (((it.get('images') or {}).get('primary') or {}).get('large') or {}).get('url')}
 
 
 def search(keywords, pages=1, **f):

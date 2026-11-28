@@ -6,7 +6,7 @@
 How it decides. Every enabled product's ASIN is looked up with the Creators API (10 a call, about
 12 minutes for 6,000 products). A product is "dead today" when Amazon returns no item, no featured
 offer, no price or OUT_OF_STOCK (LEADTIME, a later ship date, counts as sold), or when the shop holds no
-offer for it at all (such a page shows a placeholder image). A product sold only by another retailer is skipped. One bad day can be a seller between shipments, so a product is hidden
+offer for it at all (such a page shows a placeholder image), or when Amazon's only picture is its blank GIF. A product sold only by another retailer is skipped. One bad day can be a seller between shipments, so a product is hidden
 only on its second dead day in a row (strikes are kept in .cache/shop/audit/stock-strikes.json).
 
 What it never does. A product that a live article shows with a [product id="N"] shortcode is not
@@ -25,6 +25,7 @@ import amazon_creators as ac  # noqa: E402
 A = WORK / 'audit'
 MAP, STRIKES, HIDDEN = A / 'asin-map.json', A / 'stock-strikes.json', A / 'stock-hidden.json'
 load = lambda p, d: json.load(open(p)) if p.exists() else d
+NO_IMAGE = '/I/01RmK+J4pJL'   # Amazon's own 60 x 40 blank GIF, returned when a listing has no picture (found Nov. 28, 2026)
 
 
 def get(path):
@@ -101,6 +102,7 @@ def main(apply):
             if not d: dead[i] = 'not returned'
             elif d.get('stock') not in ('IN_STOCK', 'IN_STOCK_SCARCE', 'LEADTIME', 'PREORDER', 'BACKORDER', 'AVAILABLE_DATE'): dead[i] = str(d.get('stock') or 'no offer')
             elif not d.get('price'): dead[i] = 'no price'
+            elif NO_IMAGE in (d.get('image') or ''): dead[i] = 'no image on Amazon'
     if checked < 0.9 * len(ids): sys.exit(f'only {checked} of {len(ids)} products could be checked; nothing changed')
     if len(dead) > 0.08 * len(ids): sys.exit(f'{len(dead)} of {len(ids)} read as dead, more than 8%: that is an API fault, not stock; nothing changed')
     strikes = load(STRIKES, {})
