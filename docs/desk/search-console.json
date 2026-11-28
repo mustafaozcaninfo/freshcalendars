@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T09:13:51.127Z",
+ "generatedAt": "2026-11-28T17:32:15.449Z",
  "site": "sc-domain:freshcalendars.com",
  "windows": [
   {
@@ -135,7 +135,7 @@
  "gate": [
   {
    "rule": "At least 60% of /news/ URLs published 7 to 21 days ago are indexed",
-   "value": "97% (66 of 68 sampled)",
+   "value": "99% (68 of 69 sampled)",
    "pass": true
   },
   {
@@ -2431,26 +2431,20 @@
   ]
  },
  "indexed": {
-  "checked": 68,
+  "checked": 69,
   "sampled": 90,
-  "indexed": 66,
+  "indexed": 68,
   "notIndexed": [
    {
-    "url": "https://freshcalendars.com/news/nyt-connections-sports-edition-hints-answers-november-15-2026-783/",
+    "url": "https://freshcalendars.com/news/quordle-hints-answers-november-17-2026-1758/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
-    "age": 13
-   },
-   {
-    "url": "https://freshcalendars.com/news/nyt-strands-hints-answers-november-17-2026-989/",
-    "status": "not indexed",
-    "state": "Excluded by ‘noindex’ tag",
-    "age": 12
+    "age": 11
    }
   ],
   "states": {
-   "Submitted and indexed": 88,
-   "Excluded by ‘noindex’ tag": 2
+   "Submitted and indexed": 89,
+   "Excluded by ‘noindex’ tag": 1
   },
   "unknown": 0
  },

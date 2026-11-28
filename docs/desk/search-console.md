@@ -1,10 +1,10 @@
 # Search Console (generated, do not edit)
 
-Read 2026-11-28T09:13 UTC for sc-domain:freshcalendars.com. Windows end 3 days before the read (Search Console data is late). Source: `scripts/news-gsc.mjs`, daily. Web, image and Discover results are separate: each section says which.
+Read 2026-11-28T17:32 UTC for sc-domain:freshcalendars.com. Windows end 3 days before the read (Search Console data is late). Source: `scripts/news-gsc.mjs`, daily. Web, image and Discover results are separate: each section says which.
 
 ## Gate for the phase decision (docs/DESK.md)
 
-- PASS: At least 60% of /news/ URLs published 7 to 21 days ago are indexed — 97% (66 of 68 sampled)
+- PASS: At least 60% of /news/ URLs published 7 to 21 days ago are indexed — 99% (68 of 69 sampled)
 - PASS: /news/ clicks and impressions did not fall two weeks in a row — no
 - CHECK: No manual action and no security issue — not in the API: check Search Console > Security & Manual Actions
 
@@ -289,10 +289,9 @@ Ranking in web results but absent from image results (hero alt text, caption, fi
 
 ## Indexing
 
-Sample of 90 stories published 2 to 21 days ago (the gate counts the 68 that are 7 to 21 days old): 88 Submitted and indexed, 2 Excluded by ‘noindex’ tag.
+Sample of 90 stories published 2 to 21 days ago (the gate counts the 69 that are 7 to 21 days old): 89 Submitted and indexed, 1 Excluded by ‘noindex’ tag.
 
-- not indexed: /news/nyt-connections-sports-edition-hints-answers-november-15-2026-783/ (Excluded by ‘noindex’ tag), 13 days old
-- not indexed: /news/nyt-strands-hints-answers-november-17-2026-989/ (Excluded by ‘noindex’ tag), 12 days old
+- not indexed: /news/quordle-hints-answers-november-17-2026-1758/ (Excluded by ‘noindex’ tag), 11 days old
 
 ## Sitemaps
 
