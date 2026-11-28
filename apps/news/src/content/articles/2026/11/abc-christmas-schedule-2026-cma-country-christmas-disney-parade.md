@@ -3,7 +3,7 @@ title: "ABC Christmas Schedule 2026: Disney Parade Dec. 25 at 10 a.m. ET"
 description: "ABC lists 24 holiday airings Nov. 25-Dec. 31, with the Disney parade Dec. 25 at 10 a.m. ET. Night-by-night table and a printable watch list."
 type: news
 publishedAt: "2026-11-14T16:35:00-05:00"
-updatedAt: "2026-11-14T16:35:00-05:00"
+updatedAt: "2026-11-28T17:25:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["abc christmas schedule 2026", "disney christmas day parade 2026 time", "abc holiday specials 2026", "what time is the disney christmas parade on abc"]
@@ -63,12 +63,12 @@ summary:
   - "American Broadcasting Company (ABC) lists 24 holiday airings from Wed., Nov. 25 to Thu., Dec. 31, 2026, in its Oct. 27 release."
   - "The Disney Parks Magical Christmas Day Parade is on Fri., Dec. 25 at 10:00 a.m. EST, which ABC lists as 5:00 a.m. in Mountain and Pacific time."
   - "The Country Music Association (CMA) special CMA Country Christmas, hosted by Lady A, airs Tue., Dec. 1 from 9:00 to 10:01 p.m. ET."
-  - "ABC's release gives no 2026 parade hosts or performers."
+  - "Disney names Derek Hough as host of \"The Wonderful World of Disney: Holiday Spectacular\" on Mon., Nov. 30 at 8 p.m. ET; it streams from Tue., Dec. 1. No 2026 parade hosts are announced."
 faq:
   - q: "What time is the Disney Christmas Day parade on ABC in 2026?"
     a: "ABC's release lists Fri., Dec. 25 at 10:00 a.m. EST, 9:00 a.m. CST, 5:00 a.m. MST and 5:00 a.m. PST."
   - q: "Who hosts the 2026 Disney Parks Magical Christmas Day Parade?"
-    a: "ABC's release names no hosts or performers. Last year's lineup does not carry over, so check ABC's updates closer to the date."
+    a: "ABC and Disney have not announced 2026 parade hosts, and ABC's Oct. 27 release names none. Last year's lineup does not carry over. Disney did name hosts and performers for the Nov. 30 Holiday Spectacular on Nov. 19, 2026: Derek Hough hosts and Quinta Brunson narrates."
   - q: "Are Rudolph, Frosty or the Toy Story specials on ABC in 2026?"
     a: "They are not in ABC's release. The 24 airings in the table are the ones it lists."
   - q: "Which ABC specials stream the next day?"
@@ -76,6 +76,13 @@ faq:
   - q: "What are the Central and Mountain times for ABC's specials?"
     a: "ABC lists Eastern and Pacific times in the release. Local ABC stations set their own times in the Central and Mountain zones."
 sources:
+  - title: "Disney Holiday Special Returns with Star-Studded Music Lineup and More"
+    url: "https://disneyparksblog.com/?p=400546"
+    publisher: "Disney Parks Blog"
+    date: "2026-11-19"
+  - title: "The Wonderful World of Disney: Holiday Spectacular"
+    url: "https://www.detpress.com/abc/shows/the-wonderful-world-of-disney-magical-holiday-celebration/"
+    publisher: "ABC (Disney Entertainment press site)"
   - title: "ABC Decks the Halls with Festive Holiday Programming for 2026"
     url: "https://www.detpress.com/abc/pressrelease/abc-decks-the-halls-with-festive-holiday-programming-for-2026"
     publisher: "ABC (Disney Entertainment press site)"
@@ -130,8 +137,10 @@ Five airings fall between Nov. 25 and Nov. 30. All times are Eastern and Pacific
 | Wed., Nov. 25 | 8:00-8:30 p.m. | "Mickey's Christmas Carol" | The Wonderful World of Disney Presents |
 | Thu., Nov. 26 | 8:00-11:00 p.m. | "Mary Poppins" | The Wonderful World of Disney Presents |
 | Sun., Nov. 29 | 7:00-11:00 p.m. | "The Sound of Music" | The Wonderful World of Disney Presents |
-| Mon., Nov. 30 | 8:00-10:00 p.m. | "The Wonderful World of Disney: Holiday Spectacular" | The release names no hosts |
+| Mon., Nov. 30 | 8:00-10:00 p.m. | "The Wonderful World of Disney: Holiday Spectacular" | Host Derek Hough; narrator Quinta Brunson; streams from Dec. 1 |
 | Mon., Nov. 30 | 10:00-11:00 p.m. | "Santa Claus Is Comin' to Town" | |
+
+For the Nov. 30 special, the Disney Parks Blog said on Nov. 19, 2026 that Derek Hough is back as host and Quinta Brunson narrates, in her Holiday Spectacular debut. Performers named are Alanis Morissette, Madison Beer, Warren Zeiders, The War and Treaty, Anthony Ramos, aespa and Kelly Clarkson, plus "Dancing with the Stars" pros and troupe dancers. It streams from Tuesday, Dec. 1 at 3 a.m. ET (12 a.m. PT) on Disney+, Hulu and Disney's YouTube channel through Sunday, Jan. 3, 2027. ABC's Oct. 27 release named no host or performers.
 
 Thanksgiving is [Thursday, Nov. 26](/when-is/thanksgiving/), the night of "Mary Poppins."
 
