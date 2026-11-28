@@ -621,6 +621,16 @@ Checked live (robots, sitemap, nine page types, structured data), the settings e
 
 **Blank picture from Amazon itself.** Three listings had as their only image Amazon's 60 x 40 blank GIF (`/I/01RmK+J4pJL`), which the Creators API also returns as the primary image. No real picture exists to fetch, so the three were hidden with a 301 (one after its guide, `dog-advent-calendars`, was repaired). `amazon_creators.flat()` now carries `image` and `stock_pass.py` counts that GIF as dead.
 
+### Speed check (Nov. 29, 2026; no Lighthouse, measured with curl and the browser's own timings)
+
+- **Server:** HTTP/2 with HTTP/3 offered, Brotli on HTML (a 460 KB product page travels as 60 KB, the 1.1 MB homepage as 97 KB). A page in the platform's cache answers in about 70 ms; the first request after a cache clear or for a page nobody asked for takes 0.3 to 1.4 s. Cloudflare does not cache the HTML (`cf-cache-status: DYNAMIC`, `max-age=0`); the cache is the platform's. So every `store/clear-cache` makes the next visitor of each page wait once: clear once per batch, not per change.
+- **Static files:** CSS 38 KB and 5 KB, JS 53 KB and 56 KB, all Brotli, cached for a year, served from Cloudflare.
+- **Fonts:** Sora and Manrope, four woff2 files of about 14 KB, preloaded, `font-display: swap`, cached for a year. Two leftovers of the template: `sora-regular.woff2` is preloaded and never used (headings use the bold only), and `rsms.me/inter/inter.css` is requested on every page although Inter is used nowhere. Neither can be removed through the API (they sit in the template's head).
+- **Images:** lazy loading works (a category page has 73 images, 69 lazy; two are fetched at load). Listing cards come from the platform's CDN as WebP at 300 px (about 23 KB); the main product image comes from Amazon's CDN at 500 px (43 KB). Most `<img>` tags have no width and height, but the boxes hold their place: layout shift measured 0.017 on a product page and 0 on a category page.
+- **Third parties:** Google Analytics and Clarity are added on idle by our header script, not during load; the platform adds its own analytics and Cloudflare Insights.
+- **Real visitors (Clarity, Nov. 28):** performance score 90 of 100, largest contentful paint 1.3 s, from a small sample.
+- Verdict: nothing to fix on our side. Not done: an edge cache rule for HTML at Cloudflare (pages carry Livewire state, so it could break search and filters).
+
 ### Prompt panel in ChatGPT itself (Nov. 26, 2026)
 
 Six buying questions asked by hand in ChatGPT (five in temporary chat, US stated, "search the web and include links"), then the linked hosts counted. One answer per question, so this is a first read, not a rate.
