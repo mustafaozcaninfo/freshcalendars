@@ -547,6 +547,26 @@ Why this kind: in the ten-question scan a general day clock question went to Wal
 - **Live:** 35 visual timers, 31 digital wall calendars, 20 wall clocks, 18 talking clocks, 14 day clocks, 5 alarm clocks. New category Talking Clocks (237, under Clocks and Digital Calendars). All 123 product URLs and the six category URLs went to IndexNow. State: `.cache/shop/api1/state.json`.
 - **Read on Dec. 1 and Dec. 5:** ChatGPT-User and OAI-SearchBot fetches on these 123 against the 248 of the evergreen test and against the older products of the same categories; then ask ChatGPT three detailed questions per kind (US, no store named) and count the links to us.
 
+### Report scan and batch 3: what replaces advent (Nov. 28, 2026, evening)
+
+**What the reports said.** ChatGPT sessions on Nov. 28: 342, of them 253 on advent pages; planners 23, clocks and digital calendars 27 (12 the day before). Advent ends in days and no other kind is near it. Outside advent the two kinds with proof are digital wall calendars (five days old: 56 visits, 45 retailer clicks, 80%, the highest rate in the shop; 47 ChatGPT sessions on 17 products) and hourly planners (1.61 visits a product, 64% of products visited, 43% clicked; four appointment books among the top non-advent landings). Search engines went from about 40 to 97 visits a day in a week. 2027 wall calendars, the general gift kinds and journals and supplies stay weak.
+
+**Done the same evening** (work files `.cache/shop/b3/`: `pull.py`, `import.py`, `fetch.py`, `TASK.md`, `post.py`, `facts.py`, `relink.py`, `state.json`):
+- 48 Creators API searches, 900 listings; 373 were already in the shop. 174 imported by ASIN, 171 arrived with stock and a price, 169 written by eight Sonnet writers and live (two rejected: a 2025 listing and a near-copy): 51 digital wall calendars (10 to 32 inch), 52 appointment books and hourly planners, 13 weekly and 6 family planners, 27 sets in the new category `/categories/12-day-advent-calendars` (238, under Advent Calendars), 10 day-countdown clocks in countdown blocks, 10 Ramadan calendars. The 67 older products with "12 days" in the title got 238 as a second category (`POST products/{id}/categories` replaces the list, so send the old ids plus the new one).
+- Nine guides (articles 226 to 234): `21-inch-`, `27-inch-`, `32-inch-` and `10-inch-digital-calendars`, `digital-calendars-under-150`, `appointment-books-15-minute-slots`, `salon-appointment-books`, `retirement-countdown-clocks`, `ramadan-countdown-calendars`. Written from facts files with live prices; no web research step this time.
+- Sibling links rewritten on the 995 pages whose neighbours changed (139 hidden, 169 added), so no block links a hidden product now. `relink.py` computes the ring before and after and writes only the difference; it is resumable.
+- All new URLs sent to IndexNow and put after the listing pages in `data/bing-priority.txt`.
+
+**Learned.**
+- The import is slower than its answer suggests: 133 of 174 were visible after ten minutes and the rest about twenty minutes later. A second `import-links` call for the same ASINs answers "duplicate" with the `product_id`, which is the quick way to find late arrivals.
+- The advent gap list of the morning was already closed: 96 of its 116 ASINs were in the shop by evening and 13 had sold out.
+- Valentine's Day and Easter countdown searches return advent calendars in November (4 and 6 real products). Do not open those categories before the makers list them: look again in mid January (Valentine's) and February (Easter). Hanukkah was skipped as too close.
+- The article checker reads `.cache/shop/audit/products-now.json`; after a product batch, add the new products to it (or run `fetchall.py`) before the writers check their drafts.
+- Two guides by one writer over shared products failed the 8-word overlap check; give pages that share products to different writers.
+- A size guide needs its facts filtered by the size in the listing, not our title: one 24 inch screen reached the 27 inch facts file and was taken out.
+
+**Read on Dec. 2 and Dec. 5:** ChatGPT sessions and retailer clicks on the 169 products and nine guides, per kind, against the same kinds' older products; and whether clocks, digital calendars and planners together pass 100 ChatGPT sessions a day as advent falls.
+
 ### Prompt panel in ChatGPT itself (Nov. 26, 2026)
 
 Six buying questions asked by hand in ChatGPT (five in temporary chat, US stated, "search the web and include links"), then the linked hosts counted. One answer per question, so this is a first read, not a rate.
