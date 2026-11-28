@@ -3,7 +3,7 @@ title: "Xbox Black Friday Sale 2026: Runs Through Dec. 2"
 description: "The Xbox Black Friday sale started Nov. 19 at 9 p.m. PT and runs through Dec. 2. Start times in US zones and GMT, game deals and a printable wish list."
 type: news
 publishedAt: "2026-11-18T06:00:00-05:00"
-updatedAt: "2026-11-25T16:50:00-05:00"
+updatedAt: "2026-11-28T15:45:00-05:00"
 authors: [jessica-hartwell]
 category: gaming-tech
 keywords: ["xbox black friday 2026", "xbox black friday sale 2026 start time", "when does xbox black friday sale end", "xbox game pass black friday 2026"]
@@ -26,7 +26,7 @@ assets:
       layout: table
       events:
         - { start: "2026-11-19T21:00-08:00", tz: "America/Los_Angeles", title: "Sale launched", detail: "Xbox Black Friday Deals began", airing: live, src: 1, quote: "launching on November 19 at 9 PM PST" }
-        - { date: "2026-11-23", time: TBA, title: "Additional offers", detail: "Xbox said to check back for new deals", airing: live, src: 1, quote: "Come back and check for additional offers starting on November 23." }
+        - { date: "2026-11-23", time: TBA, title: "Additional offers started", detail: "Xbox said new deals were added", airing: live, src: 1, quote: "Come back and check for additional offers starting on November 23." }
         - { date: "2026-12-02", time: TBA, title: "Sale runs through", detail: "No end time in the post", airing: live, src: 1, quote: "Our Black Friday Deals kick off on November 19 and run through December 2." }
       fill:
         title: "My wish list: game or gear, regular price, sale price, ends Dec. 2?"
@@ -99,15 +99,15 @@ related: [playstation-black-friday-2026-ps-store-deals-november-4-30, xbox-game-
 draft: false
 ---
 
-**The Xbox Black Friday sale launched Thursday, Nov. 19, 2026, at 9 p.m. Pacific Time and runs through Wednesday, Dec. 2, according to Xbox Wire's Nov. 16 post by Joe Skrebels.** The post labels the start "9 PM PST," which is midnight Eastern Time (ET) on Friday, Nov. 20. The table below converts it for every US zone and Greenwich Mean Time (GMT), and a free printable wish list holds the three dates.
+**The Xbox Black Friday sale launched Thursday, Nov. 19, 2026, at 9 p.m. Pacific Time and runs through Wednesday, Dec. 2, according to Xbox Wire's Nov. 16 post by Joe Skrebels.** The post labeled the start "9 PM PST," which was midnight Eastern Time (ET) on Friday, Nov. 20. The table below converts it for every US zone and Greenwich Mean Time (GMT), and a free printable wish list holds the three dates.
 
 Xbox says "our Black Friday Deals kick off on November 19 and run through December 2" and to "come back and check for additional offers starting on November 23." A note added Nov. 19 says the Black Friday games deals are now available. The post gives no end time and no Cyber Monday offer. Discounts in it are US-only.
 
-## What time does the Xbox Black Friday sale start in each time zone?
+## What time did the Xbox Black Friday sale start in each time zone?
 
 Pacific Standard Time (UTC-8) is in effect, so ET is three hours ahead of Pacific Time (PT). Conversions to ET, Central Time (CT), Mountain Time (MT) and GMT are ours; the post gives only the Pacific time.
 
-| Zone | Sale starts |
+| Zone | Sale launched |
 |---|---|
 | PT | Thu., Nov. 19, 9 p.m. (the post's time) |
 | MT | Thu., Nov. 19, 10 p.m. |
@@ -115,7 +115,7 @@ Pacific Standard Time (UTC-8) is in effect, so ET is three hours ahead of Pacifi
 | ET | Fri., Nov. 20, 12 a.m. (midnight) |
 | GMT | Fri., Nov. 20, 5 a.m. |
 
-For East Coast shoppers the sale opens at midnight, so the first full day is Friday, Nov. 20. Black Friday is Nov. 27. Our [when is Black Friday](/when-is/black-friday/) page has the retail date.
+For East Coast shoppers the sale opened at midnight, so the first full day was Friday, Nov. 20. Black Friday was Nov. 27. Our [when is Black Friday](/when-is/black-friday/) page has the retail date.
 
 ## What are the Xbox Black Friday 2026 dates?
 
@@ -123,11 +123,11 @@ For East Coast shoppers the sale opens at midnight, so the first full day is Fri
 |---|---|---|---|
 | Nov. 19 | Thu. | Black Friday Deals launched at 9 p.m. PT | "launching on November 19 at 9 PM PST" |
 | Nov. 23 | Mon. | Additional offers were to start | "additional offers starting on November 23" |
-| Nov. 27 | Fri. | Black Friday | Calendar date |
+| Nov. 27 | Fri. | Black Friday (past) | Calendar date |
 | Nov. 30 | Mon. | Cyber Monday; the post names no separate offer | Calendar date |
 | Dec. 2 | Wed. | Deals run through this date; no end time given | "run through December 2" |
 
-The sale spans 14 days, counting both ends.
+The sale spans 14 days, counting both ends. From Saturday, Nov. 28, the Dec. 2 end is 4 days away.
 
 ## Which Xbox games are on sale for Black Friday 2026?
 
@@ -170,7 +170,7 @@ In 2025, Xbox Wire's Nov. 20 post said "these offers kick off today and run thro
 | Store | 2026 Black Friday sale | Source |
 |---|---|---|
 | Xbox | Nov. 19, 9 p.m. PT, through Dec. 2 | Xbox Wire, Nov. 16 |
-| PlayStation Store | Nov. 4 through Nov. 30; certain discounts end Nov. 20 | PlayStation.Blog, Nov. 3 |
+| PlayStation Store | Nov. 16 through Mon., Nov. 30; some items leave earlier | PlayStation.Blog Black Friday post, read Nov. 28 |
 | Nintendo eShop | Nov. 19 through Dec. 2 at 11:59 p.m. PT | Nintendo, Nov. 12 |
 | Steam | Nov. 26, 10 a.m. PT, to Nov. 30, 10 a.m. PT | Valve Steamworks |
 
