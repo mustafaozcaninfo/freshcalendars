@@ -569,6 +569,25 @@ Why this kind: in the ten-question scan a general day clock question went to Wal
 
 **Traffic read, Nov. 28 at about 19:45 UTC.** Clarity, shop only, Today: 568 sessions, 360 of them on ChatGPT landing URLs (Nov. 27 whole day: 551 and 363). Referrers today: google.com 82 plus 6 from the Google app, bing.com 2, DuckDuckGo 2, Gemini 1 (Nov. 27: Google 83 plus 1, Bing 1). Search traffic is Google; Bing sends almost no visitors of its own and matters as ChatGPT's source. Cloudflare, last 24 hours, paths with `/products/`: ChatGPT-User 564 requests (371 on the morning of Nov. 27, 485 that evening), OAI-SearchBot 456, GPTBot 305, PerplexityBot 1,970; paths with `/articles/`: OAI-SearchBot 260, ChatGPT-User 13. Whole zone: OAI-SearchBot 16.8k requests in the day. Paths with `appointment-book`: OAI-SearchBot 19, GPTBot 33, ChatGPT-User 4; with `digital-cal`: OAI-SearchBot 40, GPTBot 37, ChatGPT-User 27 (both include older pages; batch 3 was two to three hours old).
 
+### Honest audit: what is right and what is missing (Nov. 28, 2026, 20:30 UTC)
+
+Checked live (robots, sitemap, nine page types, structured data), the settings endpoints, Bing's report and the main site's links.
+
+**Right:** https and trailing-slash redirects, real 404s, canonicals that drop `utm_source`, search results noindex, sitemap index with lastmod, IndexNow on for every page type (limit 1,000), Search Console and Bing verified, `llms.txt` served, Product schema with price and stock (AggregateOffer), one H1 everywhere, dead products redirect to their category, generated stars kept out of Google's schema. Product pages: of 5,921 only 25 lack a spec table, none lacks a meta title or description.
+
+**Missing or weak, by weight:**
+1. **Index coverage is the ceiling.** Bing holds 539 pages of about 6,200 and adds some 15 a day (crawls 60 to 150 a day); Google holds about 2,100 with 1,700 waiting. The domain is three weeks old with almost no links in. The main site links the shop from the header and one category link on some pages; none of the 1,911 news stories links a shop guide or category.
+2. **Clicks outside the US earn nothing.** Only the US tag is ours. `offers_amazon_gb_tag_default` is the platform's own tag and Canada, Germany and the rest have none. Canada is 8% of AI visits (220 of 2,821). Needs the owner's Associates accounts (Canada tax form is still open).
+3. **The homepage is an advent page.** H1 "Advent Calendars for 2026 and Planners for 2027", description about 1,600 advent calendars, the first nine sections advent or Christmas, WebPage keywords from the launch week, 1.15 MB of HTML in 24 sections. The new 12 day category is not on it. The Dec. 1 switch is still parked.
+4. **Category pages past the first 60 products.** `?page=2` is canonical to page one, there is no next link, and the ItemList schema is empty. Sibling links and the sitemap carry the rest. `product_listing_per_page` is 0 (default); untested.
+5. **Stale labels:** `/articles` is titled "Planner Tips and Journaling Ideas for Beginners" and `/brands` "Planner and Journal Brands"; robots.txt carries the `User-agent: *` block twice.
+6. **No social profile at all** (Pinterest, the natural one for planners and advent calendars, was never made); Organization schema has no `sameAs`.
+7. **1,287 products (22%) have no brand**, so no brand in their schema and no brand page.
+8. **Stock drifts daily:** 29 enabled products had no price or stock in the morning file. The pass is manual.
+9. **We steer by clicks, not sales.** One tracking ID, so the Associates report cannot say which kind sells.
+10. **Article schema:** the author URL is the homepage, not `/jessica-hartwell`. Platform template; low weight.
+11. **Weight and caching:** product HTML 461 KB, category about 1 MB, `Cache-Control: max-age=0`, first byte 0.6 to 1.2 s. Clarity scores it 90 of 100, so low priority.
+
 ### Prompt panel in ChatGPT itself (Nov. 26, 2026)
 
 Six buying questions asked by hand in ChatGPT (five in temporary chat, US stated, "search the web and include links"), then the linked hosts counted. One answer per question, so this is a first read, not a rate.
