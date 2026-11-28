@@ -116,7 +116,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [nba-games-today-november-29-2026, nfl-week-12-schedule-2026-printable-pick-em-sheet-game-times, sunday-night-football-tonight-raiders-browns-snf-november-29-2026]
+related: [nba-games-today-november-29-2026, nfl-week-12-schedule-2026-printable-pick-em-sheet-game-times, sports-on-tv-today-november-30-2026]
 draft: false
 downloads:
   - group: "Sports on TV Sunday printables"
