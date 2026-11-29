@@ -3,6 +3,7 @@ title: "World Juniors 2027 Schedule: Canada, USA Times, Dec. 26-Jan. 5"
 description: "The World Juniors 2027 schedule starts Dec. 26, 2026, with Canada at 7 p.m. ET in Edmonton. Game times for Canada and the USA, plus a free printable."
 type: news
 publishedAt: "2026-10-31T19:44:00-04:00"
+updatedAt: "2026-11-28T19:25:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["world juniors 2027 schedule", "world junior hockey championship 2027 schedule", "canada world juniors schedule", "wjc 2027 edmonton red deer"]
@@ -32,7 +33,7 @@ faq:
   - q: "Where can I watch the 2027 World Juniors?"
     a: "NHL.com lists NHL Network in the United States, and TSN and Réseau des sports (RDS) in Canada."
   - q: "How much do World Juniors 2027 tickets cost?"
-    a: "Daily Hive reported on Sept. 22, 2026 that single-game tickets start at $40. Check Hockey Canada for what is on sale now."
+    a: "Hockey Canada says individual tickets are on sale for Edmonton and Red Deer. Edmonton packages are limited, Red Deer packages are sold out, and a 16-game Edmonton package costs $1,107.60 to $2,707.60 per seat including fees. Daily Hive reported single-game tickets from $40 on Sept. 22, 2026."
 downloads:
   - group: "World Juniors 2027 Full Schedule printables"
     title: "World Juniors 2027 Full Schedule, Dec. 26, 2026 to Jan. 5, 2027"
@@ -51,6 +52,18 @@ downloads:
     png: "/news/downloads/world-juniors-2027/world-juniors-2027-full-schedule-ink.png"
     pages: 1
 sources:
+  - title: "2027 IIHF World Junior Championship Tickets"
+    url: "https://video.hockeycanada.ca/en-ca/team-canada/men/junior/2026-27/tickets"
+    publisher: "Hockey Canada"
+    date: "2026-11-28"
+  - title: "Training Camp | National Junior Team"
+    url: "https://video.hockeycanada.ca/en-ca/team-canada/men/junior/2026-27/world-championship/training-camp-schedule"
+    publisher: "Hockey Canada"
+    date: "2026-11-28"
+  - title: "Schedule, IIHF World Junior Championship 2027, Pre-Tournament"
+    url: "https://video.hockeycanada.ca/en-ca/team-canada/men/junior/2026-27/world-championship/stats/schedule?pretournament=true"
+    publisher: "Hockey Canada"
+    date: "2026-11-28"
   - title: "2027 World Junior Championship schedule announced"
     url: "https://www.nhl.com/news/2027-world-junior-championship-schedule-announced"
     publisher: "NHL.com"
@@ -130,7 +143,7 @@ assets:
 draft: false
 ---
 
-**The 2027 International Ice Hockey Federation (IIHF) World Junior Championship (WJC) runs from Saturday, Dec. 26, 2026 to Tuesday, Jan. 5, 2027 in Edmonton and Red Deer, Alberta, and Canada opens against Switzerland at 7 p.m. Eastern Time (ET) on the first night, according to the National Hockey League (NHL) site NHL.com and Daily Faceoff.** Both published the schedule on Sept. 22, 2026 and agree on every game and time. The IIHF and Hockey Canada pages blocked automated access, so we cite those two outlets. Mountain Time (MT), the Alberta clock, is two hours behind ET.
+**The 2027 International Ice Hockey Federation (IIHF) World Junior Championship (WJC) runs from Saturday, Dec. 26, 2026 to Tuesday, Jan. 5, 2027 in Edmonton and Red Deer, Alberta, and Canada opens against Switzerland at 7 p.m. Eastern Time (ET) on the first night, according to the National Hockey League (NHL) site NHL.com and Daily Faceoff.** Both published the schedule on Sept. 22, 2026 and agree on every game and time. Hockey Canada's own pages list the pre-tournament games, Canada's training camp and ticket availability. Mountain Time (MT), the Alberta clock, is two hours behind ET.
 
 ## What is the full World Juniors 2027 schedule?
 
@@ -186,7 +199,7 @@ All four round-robin games for Canada are at Rogers Place, at 7 p.m. ET, and the
 | Tue., Dec. 29 | Norway vs Canada | Edmonton | 7:00 p.m. | 5:00 p.m. |
 | Thu., Dec. 31 | Czechia vs Canada | Edmonton | 7:00 p.m. | 5:00 p.m. |
 
-The Canadian Press and The Sports Network (TSN) reported the Switzerland opener on Sept. 22, 2026. Canada's selection camp dates and roster have not been confirmed in the sources we used, so we list neither.
+The Canadian Press and The Sports Network (TSN) reported the Switzerland opener on Sept. 22, 2026. Hockey Canada lists Canada's National Junior Team Training Camp for Dec. 13-22, 2026 in Calgary, Alberta. The first practice is Sunday, Dec. 13 from 8 p.m. to 9 p.m. MT at WinSport Event Centre, Rink B, with practices there through Dec. 19, and the page says ice times are subject to change. The roster is not yet announced.
 
 ## When does the United States play?
 
@@ -198,6 +211,25 @@ The United States is in Group A and plays all four round-robin games in Red Deer
 | Mon., Dec. 28 | Slovakia vs USA | Red Deer | 4:30 p.m. | 2:30 p.m. |
 | Tue., Dec. 29 | Finland vs USA | Red Deer | 4:30 p.m. | 2:30 p.m. |
 | Thu., Dec. 31 | USA vs Sweden | Red Deer | 9:30 p.m. | 7:30 p.m. |
+
+## World Juniors 2027 pre-tournament games
+
+Hockey Canada's pre-tournament schedule lists 12 games from Thursday, Dec. 17 to Wednesday, Dec. 23, 2026 in Alberta. It gives times in Alberta local time; the ET column is our conversion (ET is MT plus two hours). Canada plays Finland in Red Deer on Dec. 18, then Sweden in Red Deer on Dec. 20 and in Edmonton on Dec. 22. The United States plays Latvia on Dec. 21 and Czechia on Dec. 23. The USA Hockey camp and preliminary roster are not yet announced.
+
+| Date | Game | Place | ET | MT |
+|---|---|---|---|---|
+| Thu., Dec. 17 | Germany vs Switzerland | Imperial Oil Place, Cold Lake | 9:00 p.m. | 7:00 p.m. |
+| Fri., Dec. 18 | Canada vs Finland | Marchant Crane Centrium, Red Deer | 9:30 p.m. | 7:30 p.m. |
+| Sat., Dec. 19 | Switzerland vs Slovakia | Camrose Recreation Centre, Camrose | 3:00 p.m. | 1:00 p.m. |
+| Sat., Dec. 19 | Latvia vs Germany | Cenovus Energy Hub, Lloydminster | 9:00 p.m. | 7:00 p.m. |
+| Sun., Dec. 20 | Canada vs Sweden | Marchant Crane Centrium, Red Deer | 7:00 p.m. | 5:00 p.m. |
+| Sun., Dec. 20 | Slovakia vs Czechia | Gary W. Harris Canada Games Centre, Red Deer | 9:30 p.m. | 7:30 p.m. |
+| Mon., Dec. 21 | Norway vs Germany | Eagle Builders Centre, Blackfalds | 9:00 p.m. | 7:00 p.m. |
+| Mon., Dec. 21 | United States vs Latvia | Marchant Crane Centrium, Red Deer | 9:00 p.m. | 7:00 p.m. |
+| Tue., Dec. 22 | Canada vs Sweden | Rogers Place, Edmonton | 7:00 p.m. | 5:00 p.m. |
+| Tue., Dec. 22 | Switzerland vs Finland | Camrose Recreation Centre, Camrose | 9:00 p.m. | 7:00 p.m. |
+| Wed., Dec. 23 | Norway vs Slovakia | Eagle Builders Centre, Blackfalds | 3:00 p.m. | 1:00 p.m. |
+| Wed., Dec. 23 | Czechia vs United States | Eagle Builders Centre, Blackfalds | 9:00 p.m. | 7:00 p.m. |
 
 ## Which teams are in each group?
 
@@ -212,7 +244,14 @@ NHL.com lists NHL Network in the United States, and TSN and Réseau des sports (
 
 ## What do World Juniors 2027 tickets cost?
 
-Daily Hive reported on Sept. 22, 2026 that single-game tickets start at $40. It listed full-event packages at $1,107.60 to $2,707.60 for Edmonton (16 games) and $495 to $745 for Red Deer (14 games). We could not confirm what single-game tickets are on sale today or when more go on sale, so check Hockey Canada for current availability.
+Hockey Canada's ticket page says individual tickets for World Juniors 2027 in Edmonton and Red Deer are available now. It says a limited number of Edmonton ticket packages remain while inventory lasts and Red Deer ticket packages are sold out.
+
+| Package | Price per seat, fees included (Hockey Canada) |
+|---|---|
+| 16-game full-event package | $1,107.60 to $2,707.60 |
+| Eight-game half-event package | $553.80 to $1,353.80 |
+
+Hockey Canada's page gives no single-game price. Daily Hive reported on Sept. 22, 2026 that single-game tickets start at $40, and listed Red Deer packages (14 games) at $495 to $745; Hockey Canada now lists them as sold out.
 
 ## Who won the last World Juniors?
 
