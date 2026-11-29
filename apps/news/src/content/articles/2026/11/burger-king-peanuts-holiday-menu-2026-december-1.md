@@ -78,7 +78,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [holiday-menus-2026-every-chain-tracker, mcdonalds-holiday-drinks-2026-cookie-butter-cranberry, charlie-brown-christmas-2026-free-apple-tv-december-12-13]
+related: [holiday-menus-2026-every-chain-tracker, mcdonalds-holiday-drinks-2026-cookie-butter-cranberry, mcdonalds-home-alone-meal-2026-december-1]
 downloads:
   - group: "Burger King Peanuts Holiday Menu 2026 printables"
     title: "Burger King Peanuts Holiday Menu 2026: Meals, Beanies and Toys"

@@ -129,7 +129,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [holiday-menus-2026-every-chain-tracker, chick-fil-a-peppermint-milkshake-2026, tim-hortons-holiday-menu-2026-canada]
+related: [holiday-menus-2026-every-chain-tracker, starbucks-december-2026-snowcap-marshmallow-bearista-december-1, tim-hortons-holiday-menu-2026-canada]
 downloads:
   - group: "Starbucks Holiday Menu 2026 Checklist printables"
     title: "Starbucks Holiday Menu 2026 Checklist"
