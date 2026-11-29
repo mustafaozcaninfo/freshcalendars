@@ -100,7 +100,7 @@ internalLinks:
     label: "January printable calendars"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [minimum-wage-increases-january-1-2027-by-state, social-security-cola-2027-3-6-percent-payment-dates, new-laws-november-1-2026-oklahoma-virginia-federal]
+related: [minimum-wage-increases-january-1-2027-by-state, new-laws-december-1-2026-north-carolina-federal-rules, new-laws-november-1-2026-oklahoma-virginia-federal]
 downloads:
   - group: "New Laws January 1 printables"
     title: "New Laws January 1, 2027 by State"
