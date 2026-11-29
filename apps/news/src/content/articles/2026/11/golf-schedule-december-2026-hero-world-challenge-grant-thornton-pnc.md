@@ -3,7 +3,7 @@ title: "Golf Schedule December 2026: Hero World Challenge Dec. 3-6"
 description: "December 2026 golf schedule: Hero World Challenge Dec. 3-6, Grant Thornton Invitational Dec. 11-13, Orlando event week Dec. 17-20, with TV windows."
 type: explainer
 publishedAt: "2026-11-04T06:48:00-05:00"
-updatedAt: "2026-11-14T15:32:00-05:00"
+updatedAt: "2026-11-29T17:30:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["golf schedule december 2026", "hero world challenge 2026", "grant thornton invitational 2026 tv", "pnc championship 2026 dates", "dp world tour december 2026"]
@@ -33,10 +33,9 @@ assets:
         - { cells: { event: "Hero World Challenge (PGA Tour)", dates: "Dec. 3-6", course: "Albany Golf Club, Bahamas", purse: "$5,000,000" }, src: 1 }
         - { cells: { event: "Grant Thornton Invitational (PGA Tour and LPGA)", dates: "Dec. 11-13", course: "Tiburón Golf Club, Naples, Florida", purse: "$4.1 million" }, src: 3 }
         - { cells: { event: "PNC Championship (PGA Tour Champions)", dates: "Dec. 17-20", course: "Ritz-Carlton Golf Club, Orlando", purse: "$1,085,000" }, src: 7 }
-        - { cells: { event: "Crown Australian Open (DP World Tour)", dates: "Dec. 4-7", course: "Royal Melbourne Golf Club" }, src: 8 }
-        - { cells: { event: "Nedbank Golf Challenge (DP World Tour)", dates: "Dec. 4-7", course: "Gary Player Country Club, Sun City, South Africa" }, src: 8 }
-        - { cells: { event: "Alfred Dunhill Championship (DP World Tour)", dates: "Dec. 11-14", course: "Royal Johannesburg" }, src: 8 }
-        - { cells: { event: "AfrAsia Bank Mauritius Open (DP World Tour)", dates: "Dec. 18-21", course: "Heritage La Réserve Golf Links" }, src: 8 }
+        - { cells: { event: "Capital.com Australian Open (DP World Tour)", dates: "Dec. 3-6", course: "Kingston Heath Golf Club, Melbourne" }, src: 8 }
+        - { cells: { event: "Nedbank Golf Challenge (DP World Tour)", dates: "Dec. 3-6", course: "Gary Player Country Club, Sun City, South Africa" }, src: 8 }
+        - { cells: { event: "AfrAsia Bank Mauritius Open (DP World Tour)", dates: "Dec. 10-13", course: "Mont Choisy Le Golf, Grand Baie, Mauritius" }, src: 8 }
       note:
         - "Grant Thornton on Golf Channel in ET: Fri., Dec. 11, 1-4 p.m.; Sat., Dec. 12, 2-3 p.m.; Sun., Dec. 13, 1-2 p.m."
         - "Grant Thornton on NBC in ET: Sat., Dec. 12, 3-5 p.m.; Sun., Dec. 13, 2-4 p.m."
@@ -56,7 +55,7 @@ summary:
   - "The Hero World Challenge is Dec. 3-6, 2026 at Albany Golf Club in the Bahamas, with a $5,000,000 purse, according to the Professional Golfers' Association (PGA) Tour."
   - "The Grant Thornton Invitational is Dec. 11-13 at Tiburón Golf Club in Naples, Florida, with Golf Channel and NBC windows in Eastern Time (ET) from Grant Thornton's Oct. 22 release."
   - "PNC Championship week is Dec. 17-20 per the tournament; the PGA Tour lists Dec. 14-20 and the round days are not yet posted."
-  - "The DP World Tour lists four events in December, in Australia, South Africa and Mauritius."
+  - "The DP World Tour lists three events in December, in Australia, South Africa and Mauritius."
 faq:
   - q: "When is the Hero World Challenge 2026?"
     a: "Dec. 3-6, 2026 (Thursday to Sunday) at Albany Golf Club in Albany, Bahamas, according to the PGA Tour. The purse is $5,000,000."
@@ -97,11 +96,15 @@ sources:
   - title: "DP World Tour schedule"
     url: "https://www.europeantour.com/dpworld-tour/schedule/"
     publisher: "DP World Tour"
-    date: "2026-11-04"
+    date: "2026-11-29"
   - title: "2026 Hero World Challenge player field"
     url: "https://heroworldchallenge.com/field/"
     publisher: "Hero World Challenge"
-    date: "2026-11-14"
+    date: "2026-11-29"
+  - title: "Schaper, Jarvis, Rozner and Burmester headline 10th anniversary of AfrAsia Bank Mauritius Open"
+    url: "https://www.afrasiabank.com/en/about/newsroom/news/2026/schaper-jarvis-rozner-and-burmester-headline-10th-anniversary-of-afrasia-bank-mauritius-open"
+    publisher: "AfrAsia Bank"
+    date: "2026-08-04"
 downloads:
   - group: "Golf Schedule December 2026 printables"
     title: "Golf Schedule December 2026: Dates and TV Windows"
@@ -136,7 +139,7 @@ Sources: PGA Tour tournament pages, the Grant Thornton release of Oct. 22, 2026 
 
 ## What are the Hero World Challenge 2026 details?
 
-The Hero World Challenge is Dec. 3-6 at Albany Golf Club, a par 72 of 7,449 yards, per the PGA Tour's tournament page. Hideki Matsuyama won the 2025 event at 22 under par (266). The tournament's site says the field is 20 players and lists 17 so far, led by Scottie Scheffler (ranked No. 1 in the Official World Golf Ranking as of the Aug. 31 eligibility date), Cameron Young, Matt Fitzpatrick and defending champion Hideki Matsuyama. Three spots are still listed as tournament exemptions to be announced.
+The Hero World Challenge is Dec. 3-6 at Albany Golf Club, a par 72 of 7,449 yards, per the PGA Tour's tournament page. Hideki Matsuyama won the 2025 event at 22 under par (266). The tournament's field page says the 20-player field "features six of the top 10 players in the world." The 20 are Scottie Scheffler, Ryan Gerard, Cameron Young, Hideki Matsuyama (the defending champion), Matt Fitzpatrick, Jacob Bridgeman, Chris Gotterup, Tom Kim, Sam Burns, Sepp Straka, Xander Schauffele, Akshay Bhatia, Si Woo Kim, Michael Brennan, J.J. Spaun, Tiger Woods, Robert MacIntyre, Rickie Fowler, Justin Thomas and Keegan Bradley. The page says Fowler and five-time champion Woods join as exemptions, and it labels Bradley a tournament invite.
 
 The tournament says Golf Channel carries all four rounds and NBC carries the third and final rounds. Daily clock times for 2026 are not yet announced. For reference, the PGA Tour's 2025 coverage guide listed these windows, all in ET:
 
@@ -166,16 +169,15 @@ The PNC Championship's own site says "December 17 - 20, 2026" at the Ritz-Carlto
 
 ## Which DP World Tour events are in December 2026?
 
-The DP World Tour schedule lists four, which open its 2027 season:
+The DP World Tour schedule lists three, which open its 2027 Race to Dubai season:
 
 | Event | Dates | Course | Local time vs. ET |
 |---|---|---|---|
-| Crown Australian Open | Dec. 4-7 | Royal Melbourne Golf Club | Melbourne is UTC+11, 16 hours ahead of ET |
-| Nedbank Golf Challenge | Dec. 4-7 | Gary Player Country Club, Sun City, South Africa | South Africa is UTC+2, 7 hours ahead of ET |
-| Alfred Dunhill Championship | Dec. 11-14 | Royal Johannesburg | UTC+2, 7 hours ahead of ET |
-| AfrAsia Bank Mauritius Open | Dec. 18-21 | Heritage La Réserve Golf Links | Mauritius is UTC+4, 9 hours ahead of ET |
+| Capital.com Australian Open | Dec. 3-6 | Kingston Heath Golf Club, Melbourne | Melbourne is UTC+11, 16 hours ahead of ET |
+| Nedbank Golf Challenge in honour of Gary Player | Dec. 3-6 | Gary Player Country Club, Sun City, South Africa | South Africa is UTC+2, 7 hours ahead of ET |
+| AfrAsia Bank Mauritius Open | Dec. 10-13 | Mont Choisy Le Golf, Grand Baie, Mauritius | Mauritius is UTC+4, 9 hours ahead of ET |
 
-Coordinated Universal Time (UTC) offsets are applied in December, when Eastern Time is UTC-5. As an example, noon in Melbourne is 8 p.m. ET the evening before, and noon in Johannesburg is 5 a.m. ET the same day. Tee times are not part of this schedule, so apply the offsets to the local times once they are posted.
+Coordinated Universal Time (UTC) offsets are applied in December, when Eastern Time is UTC-5. As an example, noon in Melbourne is 8 p.m. ET the evening before, and noon in Sun City is 5 a.m. ET the same day. Tee times are not part of this schedule, so apply the offsets to the local times once they are posted. AfrAsia Bank's Aug. 4, 2026 release also names "the 10-13 December 2026 showpiece." The DP World Tour lists the Alfred Dunhill Championship for Feb. 25-28, 2027 at Durban Country Club, so it is not a December event.
 
 ## Golf dates to mark on a December 2026 calendar
 
