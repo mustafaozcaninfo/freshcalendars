@@ -100,15 +100,15 @@ assets:
     alt: "Printable Montana property tax deadline sheet with the Nov. 30, 2026 first-half date, county exceptions and 2027 dates"
     data:
       target: { date: "2027-06-01", label: "Yellowstone second half due" }
-      columns: ["What happens", "Who"]
+      columns: ["What happens", "Source"]
       rows:
-        - { date: "2026-11-30", cells: { "What happens": "First half due by 5 p.m.", "Who": "State law; Missoula and Flathead counties" }, src: 1, quote: ["payable on or before 5 p.m. on November 30 of each year", "[our count: Mon., Nov. 30, 2026]"] }
-        - { date: "2026-12-03", cells: { "What happens": "First half due (2026 only)", "Who": "Yellowstone County" }, src: 3, quote: "1st Half - November 30th (2026 ONLY: December 3rd)" }
-        - { date: "2026-12-07", cells: { "What happens": "First half due", "Who": "Gallatin County, real property" }, src: 4, quote: "2026 Real Property & Centrally Assessed: 1st half due December 7, 2026" }
-        - { date: "2027-01-01", cells: { "What happens": "Homestead refund window opens for a home bought after Mar. 20, 2026", "Who": "Department of Revenue" }, src: 8, quote: "between January 1, 2027, and May 31, 2027" }
-        - { date: "2027-03-01", cells: { "What happens": "2027 homestead enrollment window ends", "Who": "Department of Revenue" }, src: 9, quote: "May 4, 2026 to March 1, 2027" }
-        - { date: "2027-05-31", cells: { "What happens": "Second half due (Memorial Day; next business day counts); refund window ends", "Who": "State law; most counties" }, src: 1, quote: ["on or before 5 p.m. on May 31 of each year", "[our count: Mon., May 31, 2027]"] }
-        - { date: "2027-06-01", cells: { "What happens": "Second half due (2027 only)", "Who": "Yellowstone County" }, src: 3, quote: "2nd Half - May 31st (2027 ONLY: June 1st)" }
+        - { date: "2026-11-30", cells: { "What happens": "First half due by 5 p.m.", "Source": "MCA 15-16-102; Missoula and Flathead counties" }, src: 1, quote: ["payable on or before 5 p.m. on November 30 of each year", "[our count: Mon., Nov. 30, 2026]"] }
+        - { date: "2026-12-03", cells: { "What happens": "First half due (2026 only)", "Source": "Yellowstone County" }, src: 3, quote: "1st Half - November 30th (2026 ONLY: December 3rd)" }
+        - { date: "2026-12-07", cells: { "What happens": "First half due", "Source": "Gallatin County, real property" }, src: 4, quote: "2026 Real Property & Centrally Assessed: 1st half due December 7, 2026" }
+        - { date: "2027-01-01", cells: { "What happens": "Homestead refund window opens for a home bought after Mar. 20, 2026", "Source": "Department of Revenue" }, src: 8, quote: "between January 1, 2027, and May 31, 2027" }
+        - { date: "2027-03-01", cells: { "What happens": "2027 homestead enrollment window ends", "Source": "Department of Revenue" }, src: 9, quote: "May 4, 2026 to March 1, 2027" }
+        - { date: "2027-05-31", cells: { "What happens": "Second half due (Memorial Day; next business day counts); refund window ends", "Source": "MCA 15-16-102" }, src: 1, quote: ["on or before 5 p.m. on May 31 of each year", "[our count: Mon., May 31, 2027]"] }
+        - { date: "2027-06-01", cells: { "What happens": "Second half due (2027 only)", "Source": "Yellowstone County" }, src: 3, quote: "2nd Half - May 31st (2027 ONLY: June 1st)" }
       unconfirmed:
         - { label: "Other counties' 2026 dates", why: "Only four county pages were read; others follow the statute unless their treasurer posts a later date" }
 ---
