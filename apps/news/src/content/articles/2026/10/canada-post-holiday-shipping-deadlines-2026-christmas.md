@@ -3,7 +3,7 @@ title: "Canada Post Santa Letters 2026: Mail by Dec. 9, Other Deadlines"
 description: "Canada Post says letters to Santa must go by Wednesday, Dec. 9, 2026. A table lists every Christmas send-by date, Dec. 3 to Dec. 23, plus a printable."
 type: explainer
 publishedAt: "2026-10-26T02:20:00-04:00"
-updatedAt: "2026-11-10T23:30:00-05:00"
+updatedAt: "2026-11-29T17:30:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["Canada Post holiday shipping deadlines 2026", "Canada Post Christmas deadline 2026", "last day to mail Christmas cards Canada 2026", "Santa letter deadline Canada"]
@@ -21,6 +21,7 @@ assets:
     noKit: "Fact sheet gave no source wording for the parcel cells, so a quoted deadline-matrix cannot be built; kept as the existing list sheet."
     layout: list
     rows:
+      - ["Wed., Dec. 2", "Santa letters from a class (school groups)"]
       - ["Thu., Dec. 3", "Tracked Packet or Small Packet to Africa, Central/South America, Caribbean; cards to same"]
       - ["Wed., Dec. 9", "Santa letters; Small Packet/Tracked Packet to Asia, Australia, China, Europe, India, N.Z., Middle East; cards to same"]
       - ["Thu., Dec. 10", "Xpresspost International to Africa, Central/South America, Caribbean; domestic Regular Parcel, National Zone"]
@@ -37,11 +38,11 @@ assets:
       - ["Mon., Dec. 28", "Boxing Day observed: no collection or delivery"]
     note: "Source: Canada Post, Plan your holiday sending, Santa letter program and holiday schedule, read in November 2026. Dates are between major urban centres and depend on origin and destination; some restrictions apply."
     description: "One-page printable of Canada Post's 2026 Christmas send-by dates for parcels and cards, with the Santa letter date, earliest to latest."
-    alt: "Printable list of Canada Post 2026 Christmas send-by dates from Dec. 3 to Dec. 23, with Christmas Day and Boxing Day closures"
+    alt: "Printable list of Canada Post 2026 Christmas send-by dates from Dec. 2 to Dec. 23, with Christmas Day and Boxing Day closures"
 hero:
   src: ../../../../assets/news/canada-post-holiday-shipping-deadlines-2026-christmas/canada-post-holiday-shipping-deadlines-2026-christmas.webp
   alt: "Two red Canada Post mailboxes printed with postal codes stand side by side"
-  caption: "Canada Post mailboxes. The first 2026 Christmas send-by dates fall on Dec. 3."
+  caption: "Canada Post mailboxes. The first 2026 Christmas parcel send-by dates fall on Dec. 3."
   credit: "Photo: Reg Natarajan from Vancouver, Bogotá / Wikimedia Commons, cropped, edited"
   license:
     name: "CC BY 2.0"
@@ -50,15 +51,15 @@ hero:
     author: "Reg Natarajan from Vancouver, Bogotá"
     authorUrl: "https://www.flickr.com/people/61266278@N00"
 summary:
-  - "Canada Post's earliest 2026 Christmas send-by date is Thursday, Dec. 3, for Tracked Packet or Small Packet to Africa and to Central and South America and the Caribbean, and for cards to those regions."
-  - "Letters to Santa Claus at North Pole, H0H 0H0, Canada must be sent by Wednesday, Dec. 9, 2026."
+  - "Canada Post's earliest 2026 Christmas send-by date for mail is Thursday, Dec. 3, for Tracked Packet or Small Packet to Africa and to Central and South America and the Caribbean, and for cards to those regions."
+  - "Letters to Santa Claus at North Pole, H0H 0H0, Canada must be sent by Wednesday, Dec. 9, 2026. Letters from a class are due Wednesday, Dec. 2."
   - "Within Canada, Priority parcels have the latest date, Wednesday, Dec. 23; Regular Parcel between national-zone cities must go by Thursday, Dec. 10."
   - "Canada Post is closed with no collection or delivery on Christmas Day, Friday, Dec. 25, and on Monday, Dec. 28, when Boxing Day is observed."
 faq:
   - q: "What is the last day to mail Christmas cards in Canada in 2026?"
     a: "Canada Post lists Tuesday, Dec. 22 for cards within a local area, Monday, Dec. 21 within a region and Friday, Dec. 18 across the country. Cards to the U.S. and the UK should go by Friday, Dec. 11, and cards to Europe by Wednesday, Dec. 9."
   - q: "What is the Santa letter deadline in Canada in 2026?"
-    a: "Canada Post says to send your letter to Santa no later than Wednesday, Dec. 9, 2026. Address it to Santa Claus, North Pole, H0H 0H0, Canada."
+    a: "Canada Post says to send your letter to Santa no later than Wednesday, Dec. 9, 2026. For class letters, the deadline is Dec. 2 (a Wednesday). Address it to Santa Claus, North Pole, H0H 0H0, Canada. No stamps are required to mail a letter to Santa within Canada."
   - q: "What is the last day to send a package to the U.S. for Christmas?"
     a: "Canada Post lists Xpresspost USA by Thursday, Dec. 17, Expedited Parcel USA by Monday, Dec. 14, and Tracked Packet or Small Packet USA by Friday, Dec. 11."
   - q: "Are these Canada Post dates guaranteed?"
@@ -75,6 +76,10 @@ sources:
   - title: "Canada Post holiday schedule"
     url: "https://www.canadapost-postescanada.ca/cpc/en/support/kb/other-products-services/post-office/find-out-operating-hours-on-holidays.page"
     publisher: "Canada Post"
+  - title: "Canada's holiday delivery network is ready for Canadians"
+    url: "https://www.canadapost-postescanada.ca/cpc/en/our-company/news-and-media/corporate-news/news-release/2026-11-12-canadas-holiday-delivery-network-is-ready-for-canadians"
+    publisher: "Canada Post"
+    date: "2026-11-12"
 internalLinks:
   - href: "/when-is/christmas-day/"
     label: "When is Christmas Day"
@@ -88,16 +93,16 @@ downloads:
     title: "Canada Post Christmas Send-By Dates 2026"
     description: "One-page printable of Canada Post's 2026 Christmas send-by dates for parcels and cards, with the Santa letter date, earliest to latest."
     preview: ../../../../assets/news/canada-post-christmas-2026/canada-post-christmas-send-by-dates-2026.png
-    alt: "Printable list of Canada Post 2026 Christmas send-by dates from Dec. 3 to Dec. 23, with Christmas Day and Boxing Day closures"
+    alt: "Printable list of Canada Post 2026 Christmas send-by dates from Dec. 2 to Dec. 23, with Christmas Day and Boxing Day closures"
     pdf: "/news/downloads/canada-post-christmas-2026/canada-post-christmas-send-by-dates-2026.pdf"
     png: "/news/downloads/canada-post-christmas-2026/canada-post-christmas-send-by-dates-2026.png"
     pages: 1
 draft: false
 ---
 
-**Canada Post's first 2026 Christmas send-by date is Thursday, Dec. 3**, for Tracked Packet or Small Packet to Africa and to Central and South America and the Caribbean, and for cards to those regions. Letters to Santa have to go by **Wednesday, Dec. 9**, and Priority parcels within Canada by **Wednesday, Dec. 23**, according to Canada Post's "Plan your holiday sending" page.
+**Canada Post's first 2026 Christmas send-by date for parcels and cards is Thursday, Dec. 3**, for Tracked Packet or Small Packet to Africa and to Central and South America and the Caribbean, and for cards to those regions. Letters to Santa have to go by **Wednesday, Dec. 9** (**Wednesday, Dec. 2** for class letters), and Priority parcels within Canada by **Wednesday, Dec. 23**, according to Canada Post's "Plan your holiday sending" page.
 
-Every date below comes from the three Canada Post pages listed under sources. Canada Post says its dates are between major urban centres, depend on origin and destination, and that some restrictions apply.
+Every date below comes from the four Canada Post pages listed under sources. Canada Post says its dates are between major urban centres, depend on origin and destination, and that some restrictions apply.
 
 ## What are all the Canada Post Christmas deadlines, earliest to latest?
 
@@ -107,6 +112,7 @@ Canada Post lists its dates by destination. This table merges them into one coun
 
 | Send-by date | Day | What must be sent | Days from today |
 |---|---|---|---|
+| Dec. 2 | Wednesday | Santa letters from a class (school groups) | - |
 | Dec. 3 | Thursday | Tracked Packet or Small Packet to Africa and to Central/South America and the Caribbean; cards to Africa and to Central/South America and the Caribbean | - |
 | Dec. 9 | Wednesday | Santa letters; Tracked Packet or Small Packet to Asia, Australia, China, Europe, India, New Zealand and the Middle East; cards to Asia, Australia, China, Europe, India, New Zealand and the Middle East | - |
 | Dec. 10 | Thursday | Xpresspost International to Africa and to Central/South America and the Caribbean; domestic Regular Parcel, National Zone | - |
@@ -122,7 +128,7 @@ Canada Post lists its dates by destination. This table merges them into one coun
 
 ## When do Santa letters need to be mailed?
 
-Canada Post's Santa letter program says: "Send your letter to Santa no later than December 9, 2026!" Dec. 9 is a Wednesday. The address is Santa Claus, North Pole, H0H 0H0, Canada.
+Canada Post's Santa letter program says: "Send your letter to Santa no later than December 9, 2026!" Dec. 9 is a Wednesday. In its November 12, 2026 news release, Canada Post says: "For class letters, the deadline is December 2." That is a Wednesday. The release adds: "No stamps are required to mail a letter to Santa within Canada." and "We cannot guarantee delivery dates, but Santa does respond to all letters he receives." The address is Santa Claus, North Pole, H0H 0H0, Canada.
 
 ## What are the deadlines for parcels and cards within Canada?
 
