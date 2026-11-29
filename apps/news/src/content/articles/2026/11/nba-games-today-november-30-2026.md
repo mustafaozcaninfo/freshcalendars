@@ -86,7 +86,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [nba-games-today-november-29-2026, monday-night-football-tonight-panthers-buccaneers-mnf-november-30-2026, nba-cup-2026-schedule-dates-group-play-knockouts-final-indianapolis]
+related: [nba-games-today-december-1-2026, monday-night-football-tonight-panthers-buccaneers-mnf-november-30-2026, nba-cup-2026-schedule-dates-group-play-knockouts-final-indianapolis]
 draft: false
 ---
 
