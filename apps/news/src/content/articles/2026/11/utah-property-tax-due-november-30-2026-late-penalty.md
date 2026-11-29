@@ -82,7 +82,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [la-county-property-tax-due-dates-2026-27-december-10, florida-property-tax-discount-2026-4-percent-november-30, fairfax-county-real-estate-tax-due-december-7-2026-loudoun]
+related: [la-county-property-tax-due-dates-2026-27-december-10, florida-property-tax-discount-2026-4-percent-november-30, montana-property-tax-due-november-30-2026-yellowstone-december-3]
 draft: false
 downloads:
   - group: "Utah Property Tax 2026 printables"
