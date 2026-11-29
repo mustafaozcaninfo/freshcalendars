@@ -1,6 +1,6 @@
 ---
 title: "New Laws Dec. 1, 2026: 21 Confirmed, 15 in North Carolina"
-description: "21 laws and rules confirmed for Tue., Dec. 1, 2026: 15 North Carolina clauses, federal court rules and three agency rules, each with its section. Printable."
+description: "21 laws and rules take effect Tue., Dec. 1, 2026: 15 North Carolina clauses, federal court rules and three agency rules, with each section. Printable list."
 type: news
 publishedAt: "2026-11-29T06:37:00-05:00"
 updatedAt: "2026-11-29T06:37:00-05:00"
