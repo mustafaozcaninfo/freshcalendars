@@ -714,6 +714,11 @@ export const PUZZLE_HEROES: [string, string, string, string, string, string, str
   ["nyt-spelling-bee-hints-answers-december-10-2026", "bee", "#1c1917", "#fca5a5", "Spelling Bee · Thu., Dec. 10, 2026", "Spelling Bee hints", "Hint grid and two-letter list first, the word list at the end.", "nyt-bee-december-10-a"],
   ["nyt-letter-boxed-answer-hints-december-1-2026", "letterboxed", "#3d1f1a", "#86efac", "Letter Boxed · Tue., Dec. 1, 2026", "Letter Boxed hints", "Starting letters and word lengths first, the answer at the end.", "nyt-letter-boxed-december-1-a"],
   ["contexto-answer-hints-december-3-2026-1537", "contexto", "#0f172a", "#93c5fd", "Contexto #1537 · Thu., Dec. 3, 2026", "Contexto hints", "Close words and hints first, the secret word only at the end.", "contexto-december-3-a"],
+  ["nyt-mini-crossword-answers-november-29-2026", "mini", "#13261f", "#93c5fd", "NYT Mini · Sun., Nov. 29, 2026", "NYT Mini answers", "A hint for every clue first, the full grid at the end.", "nyt-mini-november-29-a"],
+  ["nyt-midi-crossword-answers-november-29-2026", "midi", "#2a1530", "#86efac", "NYT Midi · Sun., Nov. 29, 2026", "NYT Midi answers", "A hint for every clue and the theme first, the full grid at the end.", "nyt-midi-november-29-a"],
+  ["nyt-crossword-answers-november-29-2026", "crossword", "#14213a", "#fde68a", "NYT Crossword · Sun., Nov. 29, 2026", "NYT Crossword answers", "A hint for every clue first, the full solved grid at the end.", "nyt-crossword-november-29-a"],
+  ["nyt-letter-boxed-answer-hints-december-2-2026", "letterboxed", "#3d1f1a", "#f9a8d4", "Letter Boxed · Wed., Dec. 2, 2026", "Letter Boxed hints", "Starting letters and word lengths first, the answer at the end.", "nyt-letter-boxed-december-2-a"],
+  ["contexto-answer-hints-december-4-2026-1538", "contexto", "#0f172a", "#86efac", "Contexto #1538 · Fri., Dec. 4, 2026", "Contexto hints", "Close words and hints first, the secret word only at the end.", "contexto-december-4-a"],
 ];
 
 export async function buildHeroes5(only?: string): Promise<void> {

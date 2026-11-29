@@ -1,0 +1,634 @@
+{
+ "title": "Pack It In",
+ "editor": "Ian Livengood",
+ "publicationDate": "2026-11-29",
+ "constructors": [
+  "Sam Ezersky"
+ ],
+ "width": 11,
+ "height": 11,
+ "cells": [
+  "T",
+  "H",
+  "E",
+  "B",
+  "F",
+  "G",
+  null,
+  "G",
+  "O",
+  "O",
+  "D",
+  "H",
+  "E",
+  "T",
+  "E",
+  "R",
+  "O",
+  null,
+  "S",
+  "U",
+  "R",
+  "E",
+  "C",
+  "A",
+  "T",
+  "S",
+  "A",
+  "T",
+  null,
+  "N",
+  "I",
+  "C",
+  "E",
+  null,
+  "P",
+  "E",
+  "T",
+  "C",
+  "O",
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  "O",
+  "K",
+  "C",
+  "O",
+  "R",
+  "R",
+  "A",
+  "L",
+  "M",
+  "E",
+  "O",
+  "W",
+  null,
+  "O",
+  "N",
+  "E",
+  "E",
+  "Y",
+  "E",
+  "E",
+  "L",
+  "L",
+  null,
+  "P",
+  "L",
+  "A",
+  "Y",
+  "P",
+  "E",
+  "N",
+  "A",
+  "N",
+  "I",
+  "M",
+  "A",
+  "L",
+  null,
+  null,
+  null,
+  null,
+  null,
+  "D",
+  "I",
+  "V",
+  "I",
+  "N",
+  "E",
+  null,
+  "C",
+  "A",
+  "S",
+  "T",
+  "O",
+  "N",
+  "E",
+  "L",
+  "E",
+  "G",
+  null,
+  "P",
+  "R",
+  "O",
+  "P",
+  "W",
+  "O",
+  "R",
+  "D",
+  "L",
+  "E",
+  null,
+  "A",
+  "C",
+  "T",
+  "S"
+ ],
+ "clues": [
+  {
+   "direction": "Across",
+   "label": "1",
+   "text": "Roald Dahl book whose main character's initials stand for \"Big Friendly Giant\"",
+   "cells": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "7",
+   "text": "\"Very well then!\"",
+   "cells": [
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "11",
+   "text": "Like a straight relationship, informally",
+   "cells": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "12",
+   "text": "Verbal thumbs-up",
+   "cells": [
+    18,
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "13",
+   "text": "Watched some tabbies over the weekend, say",
+   "cells": [
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "14",
+   "text": "Pretty solid",
+   "cells": [
+    29,
+    30,
+    31,
+    32
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "15",
+   "text": "Retail chain that sells chew toys",
+   "cells": [
+    34,
+    35,
+    36,
+    37,
+    38
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "16",
+   "text": "Historic gunfight site in Tombstone, Ariz. ... or a hint to the Across answers in the top right of this grid?",
+   "cells": [
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "22",
+   "text": "Calico's call",
+   "cells": [
+    55,
+    56,
+    57,
+    58
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "25",
+   "text": "What a pirate wearing a patch sees with",
+   "cells": [
+    60,
+    61,
+    62,
+    63,
+    64,
+    65
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "26",
+   "text": "90-degree angle shape",
+   "cells": [
+    66,
+    67,
+    68
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "27",
+   "text": "Fenced-in structure for a toddler ... or a hint to the Across answers in the bottom right of this grid?",
+   "cells": [
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "28",
+   "text": "Word before \"Farm\" or \"magnetism\"",
+   "cells": [
+    77,
+    78,
+    79,
+    80,
+    81,
+    82
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "30",
+   "text": "Heavenly",
+   "cells": [
+    88,
+    89,
+    90,
+    91,
+    92,
+    93
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "31",
+   "text": "List of performers",
+   "cells": [
+    95,
+    96,
+    97,
+    98
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "35",
+   "text": "What a pirate walking with a \"peg\" has",
+   "cells": [
+    99,
+    100,
+    101,
+    102,
+    103,
+    104
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "36",
+   "text": "Object held on stage",
+   "cells": [
+    106,
+    107,
+    108,
+    109
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "37",
+   "text": "Puzzle game whose opening guess may be AUDIO or TRACE",
+   "cells": [
+    110,
+    111,
+    112,
+    113,
+    114,
+    115
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "38",
+   "text": "I, II and III, but not the intermission",
+   "cells": [
+    117,
+    118,
+    119,
+    120
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "1",
+   "text": "Active component in cannabis: Abbr.",
+   "cells": [
+    0,
+    11,
+    22
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "2",
+   "text": "Big pile",
+   "cells": [
+    1,
+    12,
+    23,
+    34
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "3",
+   "text": "Diminutive suffix with kitchen or towel",
+   "cells": [
+    2,
+    13,
+    24,
+    35
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "4",
+   "text": "Confer (upon), as an award",
+   "cells": [
+    3,
+    14,
+    25,
+    36,
+    47,
+    58
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "5",
+   "text": "Controversially extract, as natural gas",
+   "cells": [
+    4,
+    15,
+    26,
+    37,
+    48
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "6",
+   "text": "Make a major life decision after high school?",
+   "cells": [
+    5,
+    16,
+    27,
+    38,
+    49,
+    60,
+    71,
+    82,
+    93,
+    104,
+    115
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "7",
+   "text": "Longtime channel with reruns of \"Family Feud\" and \"Deal or No Deal\"",
+   "cells": [
+    7,
+    18,
+    29
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "8",
+   "text": "Yes, in French",
+   "cells": [
+    8,
+    19,
+    30
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "9",
+   "text": "Enemy creature in \"The Lord of the Rings\"",
+   "cells": [
+    9,
+    20,
+    31
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "10",
+   "text": "Near-failing grade",
+   "cells": [
+    10,
+    21,
+    32
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "17",
+   "text": "\"Based ___ true story\"",
+   "cells": [
+    50,
+    61,
+    72
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "18",
+   "text": "California's Playa del ___",
+   "cells": [
+    51,
+    62,
+    73
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "19",
+   "text": "Be an agent for, informally",
+   "cells": [
+    52,
+    63,
+    74
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "20",
+   "text": "\"Roger that,\" to a pirate",
+   "cells": [
+    53,
+    64,
+    75
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "21",
+   "text": "Name found in \"millennium\"",
+   "cells": [
+    54,
+    65,
+    76
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "22",
+   "text": "Pasture",
+   "cells": [
+    55,
+    66,
+    77,
+    88,
+    99,
+    110
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "23",
+   "text": "Pacific weather phenomenon occurring in 2026",
+   "cells": [
+    56,
+    67,
+    78,
+    89,
+    100,
+    111
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "24",
+   "text": "A well-known Twist in literature?",
+   "cells": [
+    57,
+    68,
+    79,
+    90,
+    101,
+    112
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "27",
+   "text": "Group of interviewees",
+   "cells": [
+    70,
+    81,
+    92,
+    103,
+    114
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "29",
+   "text": "Not-so-spicy salsa type",
+   "cells": [
+    80,
+    91,
+    102,
+    113
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "31",
+   "text": "Expert on 1040s, for short",
+   "cells": [
+    95,
+    106,
+    117
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "32",
+   "text": "Curved path",
+   "cells": [
+    96,
+    107,
+    118
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "33",
+   "text": "Drunkard, quaintly",
+   "cells": [
+    97,
+    108,
+    119
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "34",
+   "text": "Prankishly covers with Charmin, for short",
+   "cells": [
+    98,
+    109,
+    120
+   ]
+  }
+ ]
+}
