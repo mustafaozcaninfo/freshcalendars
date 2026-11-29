@@ -92,7 +92,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "printable weekly calendar"
-related: [premier-league-boxing-day-2026-fixtures-kickoff-times-tv, fpl-deadlines-2026-27-every-gameweek-deadline-time-uk-us-chip-dates, nations-league-november-2026-fixtures-kick-off-times-england-scotland-wales-ireland]
+related: [premier-league-boxing-day-2026-fixtures-kickoff-times-tv, fpl-deadlines-2026-27-every-gameweek-deadline-time-uk-us-chip-dates, premier-league-fixtures-december-1-3-2026-kickoff-times-tv]
 downloads:
   - group: "Premier League Matchweeks 11 and 12 Fixtures printables"
     title: "Premier League Matchweeks 11 and 12 Fixtures, Nov. 21-29, 2026"

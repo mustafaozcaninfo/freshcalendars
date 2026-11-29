@@ -16,5 +16,6 @@
   "original": "4000×3000",
   "output": "2400×1350",
   "cropped": true,
-  "credit": "Photo: Jim Linwood / Wikimedia Commons, cropped"
+  "credit": "Photo: Jim Linwood / Wikimedia Commons, cropped, edited",
+  "overlay": true
 }

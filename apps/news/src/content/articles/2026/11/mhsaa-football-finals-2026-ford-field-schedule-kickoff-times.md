@@ -65,7 +65,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/when-is/thanksgiving/"
     label: "When is Thanksgiving?"
-related: [high-school-football-state-championships-2026-dates-by-state, thanksgiving-football-schedule-2026-nfl-college-games]
+related: [high-school-football-state-championships-2026-dates-by-state, mpssaa-maryland-football-state-championships-2026-schedule, thanksgiving-football-schedule-2026-nfl-college-games]
 assets:
   overlay: true
   kicker: "MHSAA Finals · Nov. 27-28, 2026"
