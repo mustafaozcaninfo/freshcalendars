@@ -1,9 +1,9 @@
 ---
-title: "Fairfax County Real Estate Tax 2026: Second Half Due Mon., Dec. 7"
-description: "Fairfax County's second-half real estate tax is due Mon., Dec. 7, 2026, because Dec. 5 is a Saturday. Northern Virginia due dates, penalty math, printable."
+title: "Fairfax County Property Tax 2026: Second Half Due Mon., Dec. 7"
+description: "Fairfax County's second-half property tax is due Mon., Dec. 7, 2026, because Dec. 5 is a Saturday. Northern Virginia due dates, penalty math, printable."
 type: news
 publishedAt: "2026-11-13T21:30:00-05:00"
-updatedAt: "2026-11-13T21:30:00-05:00"
+updatedAt: "2026-11-29T07:24:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["fairfax county real estate tax due date december 2026", "fairfax county property tax due date", "loudoun county tax due december 5", "prince william county real estate tax due december 2026"]

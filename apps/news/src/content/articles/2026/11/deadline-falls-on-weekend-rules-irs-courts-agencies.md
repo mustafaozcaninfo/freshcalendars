@@ -127,6 +127,8 @@ The table compares the rules side by side. After it come the 2027 tax dates that
 
 The wording differs a little. The IRS and court rules say "Saturday, Sunday, or legal holiday." The SEC rule says "Saturday, Sunday or holiday," and the FCC rule says "holiday" and then "next business day." Read the rule that governs your filing instead of assuming the others apply.
 
+Local governments write their own version. Fairfax County, Virginia, moves a tax date that lands on a Saturday, Sunday or county holiday to the next business day, so its second-half real estate tax is due Monday, Dec. 7, 2026, instead of Saturday, Dec. 5: see [Fairfax County property tax due Dec. 7](/news/fairfax-county-real-estate-tax-due-december-7-2026-loudoun/).
+
 ## How does the IRS weekend rule work?
 
 Section 7503 says that when the last day "prescribed under authority of the internal revenue laws for performing any act" falls on Saturday, Sunday or a legal holiday, the act "shall be considered timely if it is performed on the next succeeding day which is not a Saturday, Sunday, or a legal holiday." For this section, "legal holiday" means a legal holiday in D.C. and, for IRS offices outside D.C., also a statewide legal holiday in the state where the office is.

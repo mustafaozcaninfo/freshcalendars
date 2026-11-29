@@ -1,9 +1,9 @@
 ---
-title: "Pret Christmas Menu 2026: New Hot Baguette, Calories for Six Items"
-description: "Pret's Christmas menu 2026 launched 3 November with a new Christmas Hot Baguette and runs to year end. Calories for six items; Pick your Pair is £4.99."
+title: "Pret Christmas Menu 2026: All 16 Items and the New Hot Baguette"
+description: "Pret's Christmas menu 2026 runs to the end of December: all 16 items, the new Christmas Hot Baguette, the Christmas Sandwich and calories from Pret's site."
 type: news
 publishedAt: "2026-11-05T06:10:00-05:00"
-updatedAt: "2026-11-14T17:00:00-05:00"
+updatedAt: "2026-11-29T07:24:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["pret christmas sandwich 2026", "pret christmas menu 2026", "pret christmas baguette", "pret gingerbread latte"]
@@ -174,7 +174,7 @@ downloads:
 draft: false
 ---
 
-**Pret A Manger's Christmas menu went on sale in shops across the United Kingdom (UK) on 3 November 2026, with a new Christmas Hot Baguette and the Christmas Sandwich back, according to Pret's press release.** Pret says the menu is available until the end of December, while stocks last. In 2025, Pret said festive favourites were available from 4 November.
+**Pret A Manger's Christmas menu has all 16 items listed below, with a new Christmas Hot Baguette and the Christmas Sandwich back; it went on sale in shops across the United Kingdom (UK) on 3 November 2026, according to Pret's press release.** Pret says the menu is available until the end of December, while stocks last. In 2025, Pret said festive favourites were available from 4 November.
 
 ## What is on the Pret Christmas menu in 2026?
 
