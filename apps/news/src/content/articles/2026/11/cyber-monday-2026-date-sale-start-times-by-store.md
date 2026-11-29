@@ -142,7 +142,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/cyber-monday/"
     label: "When is Cyber Monday?"
-related: [costco-cyber-monday-2026-november-30-online-only, target-cyber-monday-2026-deals-dates, cyber-monday-2026-food-deals-chipotle-red-robin-baskin-robbins]
+related: [costco-cyber-monday-2026-november-30-online-only, target-cyber-monday-2026-deals-dates, kohls-cyber-monday-2026-cyber-deals-november-29-30]
 downloads:
   - group: "Cyber Monday 2026 Sale Windows printables"
     title: "Cyber Monday 2026 Sale Windows, Nov. 26 to Dec. 6"
