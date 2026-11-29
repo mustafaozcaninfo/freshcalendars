@@ -30,7 +30,7 @@ assets:
         - { cells: { item: "Entree", detail: "Breakfast: Sausage Egg and Cheese McGriddles. Lunch and dinner: Big Mac" }, src: 1, quote: "Choose your entree for the Home Alone Meal – from an A.M. Sausage Egg and Cheese McGriddles® to a Big Mac®." }
         - { cells: { item: "Fries", detail: "Medium Little Nero's Pizza McShaker Fries, lunch and dinner orders" }, src: 3, quote: "Lunch and dinner orders will also include Little Nero's Pizza McShaker Fries," }
         - { cells: { item: "Sauce", detail: "Lovely Cheese Pizza Dipping Sauce, with McNuggets or McCrispy Strips or alone" }, src: 5, quote: "can be paired with Chicken McNuggets or McCrispy Strips, or purchased separately" }
-        - { cells: { item: "Dessert", detail: "Everything Sundae McFlurry, sold separately" }, src: 5, quote: "sold separately rather than included in the Home Alone Meal" }
+        - { cells: { item: "Sold separately", detail: "Everything Sundae McFlurry" }, src: 5, quote: "sold separately rather than included in the Home Alone Meal" }
         - { cells: { item: "Socks", detail: "One of four collectible pairs with each meal" }, src: 5, quote: "Each specialty meal also comes with one of four collectible pairs of socks" }
       note: "Not confirmed by McDonald's: price, end date, drink and nugget count."
 hero:

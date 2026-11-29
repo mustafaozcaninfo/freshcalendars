@@ -113,15 +113,15 @@ The holiday menu itself began Thursday, Nov. 5, according to MoneyTalksNews and 
 
 ## What are the Snowcap Marshmallow drinks?
 
-Merca2.0 reported that Starbucks will introduce its Snowcap Marshmallow beverage collection on Dec. 1, 2026, and that all three drinks will be available hot or iced. NewsNation named them: Snowcap Marshmallow Mocha, Snowcap Marshmallow Matcha and Snowcap Marshmallow Hot Chocolate.
+Merca2.0 reported that Starbucks will introduce its Snowcap Marshmallow beverage collection on Dec. 1, 2026, and that all three drinks will be available hot or iced. Three drinks. NewsNation named them: Snowcap Marshmallow Mocha, Snowcap Marshmallow Matcha and Snowcap Marshmallow Hot Chocolate.
 
-NewsNation said the mocha is made with espresso, mocha sauce and milk, and the matcha has the same topping over a matcha latte. Sporked reported that each drink is topped with a melted marshmallow-flavored cold foam and a crispy chocolate cookie topping. Sources differ on what the hot chocolate is made with, so its base is left out here.
+NewsNation said the mocha is made with espresso, mocha sauce and milk, and the matcha has the same topping over a matcha latte. Sporked reported that each drink is topped with a melted marshmallow-flavored cold foam and a crispy chocolate cookie topping. Sources differ on the hot chocolate's base. It is left out.
 
 ## When does the Bearista cup return, and what is the twist?
 
 FOX 2 reported on Oct. 26 that the original cup will return to select U.S. coffeehouses on Dec. 1, in limited quantities while supplies last. Merca2.0 gave the same date, Dec. 1, 2026, while supplies last. The twist, per FOX 2, is a mystery box: each box will feature a "mystery Glass Bearista."
 
-No 2026 price has been reported. Whether the 2026 cup is sold only in stores, and whether there is a per-customer limit, was not reported.
+No 2026 price has been reported. Not every store gets it. FOX 2 said the cup goes to select coffeehouses in limited quantities, so call your nearest store before you make a trip for it on Dec. 1. Whether the 2026 cup is sold only in stores, and whether there is a per-customer limit, was not reported.
 
 ## When does the Merry Berry Frappuccino come out?
 
