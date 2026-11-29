@@ -116,7 +116,7 @@ TSSAA's BlueCross Bowl page is headed "December 3-5, 2026 · All Times Eastern",
 | Sat., Dec. 5 | 3 p.m. | 2 p.m. | Class 2A | Gordonsville vs. East Nashville |
 | Sat., Dec. 5 | 7 p.m. | 6 p.m. | Class 6A | Riverdale vs. Whitehaven |
 
-Yahoo Sports reported on Nov. 21, 2026 that the Division II games are on Dec. 3 at Finley Stadium, which matches TSSAA's page. TSSAA's page lists all six Division I matchups, in the order shown above.
+Yahoo Sports reported on Nov. 21, 2026 that the Division II games are on Dec. 3 at Finley Stadium, which matches TSSAA's page. TSSAA's page, read Nov. 29, 2026, lists all six Division I matchups, in the order shown above.
 
 ## Are the Division II finals rematches of 2025?
 
