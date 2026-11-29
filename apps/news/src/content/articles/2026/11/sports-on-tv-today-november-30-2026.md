@@ -130,7 +130,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [sports-on-tv-today-november-29-2026, monday-night-football-tonight-panthers-buccaneers-mnf-november-30-2026, nba-games-today-november-30-2026]
+related: [sports-on-tv-today-december-1-2026, monday-night-football-tonight-panthers-buccaneers-mnf-november-30-2026, nba-games-today-november-30-2026]
 draft: false
 downloads:
   - group: "Sports on TV Monday printables"
