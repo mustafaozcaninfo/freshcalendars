@@ -116,7 +116,7 @@ assets:
         - { date: "2027-01-31", cells: { "What happens": "Last day for the 1% penalty (a Sunday)", "On a $3,000 bill": "$30 penalty" }, src: 1, quote: ["on or before the January 31 immediately following the delinquency date", "[our count: Sun., Jan. 31, 2027]"] }
         - { date: "2027-02-01", cells: { "What happens": "2.5% or $10, plus interest from Jan. 1 at 7% to 10% a year", "On a $3,000 bill": "$75 penalty" }, src: 1, quote: ["penalty of 2.5% of the amount of the delinquent taxes", "from the January 1 immediately following the delinquency date", "[our count: Mon., Feb. 1, 2027]"] }
       unconfirmed:
-        - { label: "Exact 2027 interest rate", why: "The statute sets 6% plus the federal funds rate target, between 7% and 10%; the target was not read for this story" }
+        - { label: "2027 interest rate", why: "The statute sets 6% plus the federal funds rate target, between 7% and 10%; the target was not read for this story" }
 ---
 
 **Utah property taxes for 2026 are due Monday, Nov. 30, 2026, under Utah Code 59-2-1331 on the Utah State Legislature's site; a payment paid or postmarked after that date is delinquent.** The penalty is 1% or $10, whichever is greater, if everything is paid by Jan. 31, 2027, and 2.5% or $10 after that, plus interest.
