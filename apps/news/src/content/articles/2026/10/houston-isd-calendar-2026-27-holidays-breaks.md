@@ -3,6 +3,7 @@ title: "Houston ISD Calendar 2026-27: Winter Recess Dec. 21-31, Ends May 28"
 description: "Houston Independent School District (ISD) 2026-27: winter recess Dec. 21-31, spring recess March 8-12, last day May 28. Adds the March 26 recess."
 type: news
 publishedAt: "2026-10-26T14:45:00-04:00"
+updatedAt: "2026-11-29T15:20:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["Houston ISD calendar 2026-27", "HISD calendar 2026-2027", "Houston ISD winter break 2026", "Houston ISD spring break 2027", "HISD Thanksgiving break 2026"]
@@ -19,7 +20,7 @@ hero:
     author: "WhisperToMe"
     authorUrl: "https://commons.wikimedia.org/wiki/User:WhisperToMe"
 summary:
-  - "Houston Independent School District (ISD) students have no classes on Friday, Nov. 6, a Staff professional development (PD) day, then all of Nov. 23-27 for Thanksgiving recess."
+  - "Houston Independent School District (ISD) students' next days off start Monday, Dec. 21, with winter recess; the Nov. 6 Staff professional development (PD) day and the Nov. 23-27 Thanksgiving recess have passed."
   - "Winter recess runs Monday, Dec. 21 through Thursday, Dec. 31, 2026; Friday, Jan. 1 is New Year's Day and Monday, Jan. 4 is a Staff PD day."
   - "The district calls its March break a recess: Monday, March 8 through Friday, March 12, 2027. Friday, March 26 is also a no-classes recess."
   - "The last day for students is Friday, May 28, 2027, and the last day for teachers is Tuesday, June 1."
@@ -101,7 +102,7 @@ downloads:
 draft: false
 ---
 
-**Houston Independent School District (ISD) students have no classes on Friday, Nov. 6, 2026**, the next day off on the district's Yearly Calendar 2026-2027 (footer "Updated 4/6/2026"). It is a Staff professional development (PD) day. Thanksgiving recess follows on Nov. 23-27, and **winter recess runs Monday, Dec. 21 through Thursday, Dec. 31**.
+**Houston Independent School District (ISD) students next have no classes during winter recess, Monday, Dec. 21 through Thursday, Dec. 31, 2026**, on the district's Yearly Calendar 2026-2027 (footer "Updated 4/6/2026"). New Year's Day (Friday, Jan. 1) and a Staff professional development (PD) day (Monday, Jan. 4) follow, also with no classes.
 
 ## Houston ISD 2026-27 breaks
 
