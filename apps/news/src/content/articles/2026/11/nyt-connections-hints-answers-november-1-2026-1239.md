@@ -35,7 +35,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [wordle-hint-answer-today-november-1-2026-1961, nyt-strands-hints-answers-november-1-2026-973, nyt-pips-hints-answers-november-1-2026]
+related: [wordle-hint-answer-today-november-1-2026-1961, nyt-pips-hints-answers-november-1-2026]
 draft: false
 ---
 **Today's Connections from The New York Times (NYT) is puzzle #1239, for Sunday, Nov. 1, 2026, edited by Wyna Liu.** One group is kinds of teeth, one is kinds of love, one is people devoted to something, and one is a wordplay group built on words that mean soaked. Four of the words suggest dogs, which makes the board harder than it looks. Below are two levels of hints for each color, then the full solution and an explanation of the overlaps in a marked spoiler section.
@@ -76,7 +76,7 @@ Start with yellow, because the teeth theme is clear. Be careful with Canine, whi
 
 Keep a streak log on our [printable weekly calendar](/printable-weekly-calendar.html) or the [November 2026 printable calendar](/november-calendars.html).
 
-More of today's puzzles: [Wordle hints](/news/wordle-hint-answer-today-november-1-2026-1961/), [Strands hints](/news/nyt-strands-hints-answers-november-1-2026-973/) and [Pips hints](/news/nyt-pips-hints-answers-november-1-2026/).
+More of today's puzzles: [Wordle hints](/news/wordle-hint-answer-today-november-1-2026-1961/), [Strands hints](/news/topic/nyt-strands/) and [Pips hints](/news/nyt-pips-hints-answers-november-1-2026/).
 
 ## Today's Connections answers (spoilers)
 

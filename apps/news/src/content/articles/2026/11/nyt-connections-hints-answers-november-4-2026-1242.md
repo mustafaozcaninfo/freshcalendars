@@ -35,7 +35,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [wordle-hint-answer-today-november-4-2026-1964, nyt-strands-hints-answers-november-4-2026-976, nyt-pips-hints-answers-november-4-2026]
+related: [nyt-pips-hints-answers-november-4-2026]
 draft: false
 ---
 **Today's Connections from The New York Times (NYT) is puzzle #1242, for Wednesday, Nov. 4, 2026, edited by Wyna Liu.** The board mixes thirteen single words with three longer entries, and the groups run from yellow, the easiest, to purple, the trickiest. Iron and Flatiron Building share a word, which makes the board harder than it looks. Below are two levels of hints for each color, then the full solution and an explanation of the overlaps in a marked spoiler section.
@@ -76,7 +76,7 @@ Start with purple, because the fill-in-the-blank is easy to test. Next, take the
 
 Keep a streak log on our [printable weekly calendar](/printable-weekly-calendar.html) or the [November 2026 printable calendar](/november-calendars.html).
 
-More of today's puzzles: [Wordle hints](/news/wordle-hint-answer-today-november-4-2026-1964/), [Strands hints](/news/nyt-strands-hints-answers-november-4-2026-976/) and [Pips hints](/news/nyt-pips-hints-answers-november-4-2026/).
+More of today's puzzles: [Wordle hints](/news/topic/wordle/), [Strands hints](/news/topic/nyt-strands/) and [Pips hints](/news/nyt-pips-hints-answers-november-4-2026/).
 
 ## Today's Connections answers (spoilers)
 

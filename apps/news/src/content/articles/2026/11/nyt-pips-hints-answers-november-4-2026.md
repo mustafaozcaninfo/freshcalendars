@@ -38,7 +38,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [wordle-hint-answer-today-november-4-2026-1964, nyt-connections-hints-answers-november-4-2026-1242, nyt-spelling-bee-hints-answers-november-4-2026]
+related: [nyt-connections-hints-answers-november-4-2026-1242, nyt-spelling-bee-hints-answers-november-4-2026]
 draft: false
 ---
 
@@ -69,7 +69,7 @@ You place every domino so that each colored region meets its condition. A number
 
 Look for single cells with a limit: a cell that must be more than 4, as R2C4 is on Wednesday's Medium board, can only hold a 5 or a 6 there. An "equal" region shrinks your options fast once one value is known; a double such as the 4-4 on the Easy board can supply two matching halves at once. On the Hard board, count the single cells with an exact sum: four need a 0, three need a 1, five need a 2, six need a 3, two need a 4, three need a 5 and one needs a 6, so 24 of the 32 cells are fixed from the start. The only 6 on that board is on the 3-6 domino, and R5C4 must add up to 6, so the 3-6 sits on R5C4. Its 3 lands on R4C4, which also adds up to 3.
 
-More of Wednesday's puzzles: [Wordle hints](/news/wordle-hint-answer-today-november-4-2026-1964/), [Connections hints](/news/nyt-connections-hints-answers-november-4-2026-1242/) and [Spelling Bee hints](/news/nyt-spelling-bee-hints-answers-november-4-2026/). Track your solve times on our [printable weekly calendar](/printable-weekly-calendar.html) or the [November 2026 calendar](/november-calendars.html).
+More of Wednesday's puzzles: [Wordle hints](/news/topic/wordle/), [Connections hints](/news/nyt-connections-hints-answers-november-4-2026-1242/) and [Spelling Bee hints](/news/nyt-spelling-bee-hints-answers-november-4-2026/). Track your solve times on our [printable weekly calendar](/printable-weekly-calendar.html) or the [November 2026 calendar](/november-calendars.html).
 
 ## Wednesday's Pips answers, Nov. 4, 2026 (spoilers)
 

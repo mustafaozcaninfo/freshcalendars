@@ -138,3 +138,16 @@
 "~^/news/downloads/april-2027/april-2027-important-dates-calendar\.pdf$" /news/downloads/april-2027-calendar/april-2027-calendar-holidays-moon-phases.pdf;
 "~^/news/downloads/april-2027/april-2027-important-dates-calendar\.png$" /news/downloads/april-2027-calendar/april-2027-calendar-holidays-moon-phases.png;
 "~^/news/april-2027-important-dates-holidays-days-until/$" /news/april-2027-calendar-printable/;
+"~^/news/contexto-answer-hints-november-1-2026-1505/$" /news/contexto-answers-november-2026-all-words/;
+"~^/news/contexto-answer-hints-november-2-2026-1506/$" /news/contexto-answers-november-2026-all-words/;
+"~^/news/contexto-answer-hints-november-3-2026-1507/$" /news/contexto-answers-november-2026-all-words/;
+"~^/news/contexto-answer-hints-november-4-2026-1508/$" /news/contexto-answers-november-2026-all-words/;
+"~^/news/nyt-letter-boxed-answer-hints-november-1-2026/$" /news/nyt-letter-boxed-answers-november-2026/;
+"~^/news/nyt-letter-boxed-answer-hints-november-2-2026/$" /news/nyt-letter-boxed-answers-november-2026/;
+"~^/news/nyt-letter-boxed-answer-hints-november-3-2026/$" /news/nyt-letter-boxed-answers-november-2026/;
+"~^/news/nyt-letter-boxed-answer-hints-november-4-2026/$" /news/nyt-letter-boxed-answers-november-2026/;
+"~^/news/nyt-spelling-bee-hints-answers-november-3-2026/$" /news/nyt-spelling-bee-answers-november-2026-all-pangrams/;
+"~^/news/nyt-strands-hints-answers-november-1-2026-973/$" /news/nyt-strands-answers-november-2026-all-spangrams/;
+"~^/news/nyt-strands-hints-answers-november-2-2026-974/$" /news/nyt-strands-answers-november-2026-all-spangrams/;
+"~^/news/nyt-strands-hints-answers-november-4-2026-976/$" /news/nyt-strands-answers-november-2026-all-spangrams/;
+"~^/news/wordle-hint-answer-today-november-4-2026-1964/$" /news/wordle-answers-november-2026-all-words/;

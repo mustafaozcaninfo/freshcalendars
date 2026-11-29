@@ -63,7 +63,7 @@ Start with 6-Across, a plain geography fact, and 1-Down, a Bible story most peop
 
 Keep a streak log on our [printable weekly calendar](/printable-weekly-calendar.html) or the [November 2026 printable calendar](/november-calendars.html).
 
-More of Monday's puzzles: [Wordle hints](/news/wordle-hint-answer-today-november-2-2026-1962/), [Connections hints](/news/nyt-connections-hints-answers-november-2-2026-1240/), [Strands hints](/news/nyt-strands-hints-answers-november-2-2026-974/), [Spelling Bee hints](/news/nyt-spelling-bee-hints-answers-november-2-2026/) and [Pips hints](/news/nyt-pips-hints-answers-november-2-2026/). Sunday's grid is in our [Mini answers for Nov. 1](/news/nyt-mini-crossword-answers-november-1-2026/), and Tuesday's in our [Mini answers for Nov. 3](/news/nyt-mini-crossword-answers-november-3-2026/).
+More of Monday's puzzles: [Wordle hints](/news/wordle-hint-answer-today-november-2-2026-1962/), [Connections hints](/news/nyt-connections-hints-answers-november-2-2026-1240/), [Strands hints](/news/topic/nyt-strands/), [Spelling Bee hints](/news/nyt-spelling-bee-hints-answers-november-2-2026/) and [Pips hints](/news/nyt-pips-hints-answers-november-2-2026/). Sunday's grid is in our [Mini answers for Nov. 1](/news/nyt-mini-crossword-answers-november-1-2026/), and Tuesday's in our [Mini answers for Nov. 3](/news/nyt-mini-crossword-answers-november-3-2026/).
 
 ## Today's NYT Mini answers (spoilers)
 

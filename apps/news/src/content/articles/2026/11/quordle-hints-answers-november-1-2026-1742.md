@@ -83,7 +83,7 @@ A first guess such as Raise, with R, A, I, S and E, puts at least one letter int
 
 Keep a streak log on our [printable weekly calendar](/printable-weekly-calendar.html) or the [November 2026 printable calendar](/november-calendars.html).
 
-More of today's puzzles: [Wordle hints](/news/wordle-hint-answer-today-november-1-2026-1961/), [Connections hints](/news/nyt-connections-hints-answers-november-1-2026-1239/) and [Strands hints](/news/nyt-strands-hints-answers-november-1-2026-973/). Saturday's boards are on our [Quordle #1741 page](/news/quordle-hints-answers-october-31-2026-1741/).
+More of today's puzzles: [Wordle hints](/news/wordle-hint-answer-today-november-1-2026-1961/), [Connections hints](/news/nyt-connections-hints-answers-november-1-2026-1239/) and [Strands hints](/news/topic/nyt-strands/). Saturday's boards are on our [Quordle #1741 page](/news/quordle-hints-answers-october-31-2026-1741/).
 
 ## Today's Quordle answers (spoilers)
 

@@ -34,7 +34,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [nyt-letter-boxed-answer-hints-november-4-2026, wordle-hint-answer-today-november-5-2026-1965, nyt-connections-hints-answers-november-5-2026-1243]
+related: [wordle-hint-answer-today-november-5-2026-1965, nyt-connections-hints-answers-november-5-2026-1243]
 draft: false
 ---
 **Letter Boxed from The New York Times (NYT) for Thursday, Nov. 5, 2026 has the sides T/E/J, W/C/L, I/H/A and S/B/D and a par of 5 words, according to the puzzle data on the Letter Boxed page.** The tight spot is the J, and the section on hard letters below explains why. Today's par is 5; the rules are on our [Letter Boxed page](/news/topic/nyt-letter-boxed/#how-it-works). Five hints come first and the Times' own solution sits at the bottom.
@@ -87,7 +87,7 @@ These fit the box and the side rule, and none belongs to the Times' own solution
 | Satchel | 7 |
 | Watched | 7 |
 
-Mark your streak on the [printable weekly calendar](/printable-weekly-calendar.html) or the [November 2026 calendar](/november-calendars.html). Yesterday's box is here: [Wednesday, Nov. 4 Letter Boxed](/news/nyt-letter-boxed-answer-hints-november-4-2026/). More Thursday puzzles: [Wordle](/news/wordle-hint-answer-today-november-5-2026-1965/), [Connections](/news/nyt-connections-hints-answers-november-5-2026-1243/) and [Strands](/news/nyt-strands-hints-answers-november-5-2026-977/).
+Mark your streak on the [printable weekly calendar](/printable-weekly-calendar.html) or the [November 2026 calendar](/november-calendars.html). Yesterday's box is here: [Wednesday, Nov. 4 Letter Boxed](/news/topic/nyt-letter-boxed/). More Thursday puzzles: [Wordle](/news/wordle-hint-answer-today-november-5-2026-1965/), [Connections](/news/nyt-connections-hints-answers-november-5-2026-1243/) and [Strands](/news/nyt-strands-hints-answers-november-5-2026-977/).
 
 ## Today's Letter Boxed answer (spoilers)
 

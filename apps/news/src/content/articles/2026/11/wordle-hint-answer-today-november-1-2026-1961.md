@@ -36,7 +36,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [nyt-connections-hints-answers-november-1-2026-1239, nyt-strands-hints-answers-november-1-2026-973, waffle-answer-hints-today-november-1-2026-1745]
+related: [nyt-connections-hints-answers-november-1-2026-1239, waffle-answer-hints-today-november-1-2026-1745]
 draft: false
 ---
 **Today's Wordle from The New York Times (NYT) is puzzle #1961, for Sunday, Nov. 1, 2026, edited by Tracy Bennett.** Two vowels and five different letters reward a vowel-loaded opener, and the rules live on the [Wordle hub](/news/topic/wordle/#how-it-works); the answer stays tucked away until the closing section.
@@ -54,7 +54,7 @@ draft: false
 
 With two vowels and no repeat, a vowel-heavy first word pays off: it can pin both vowels early and free your later rows for consonants. Because nothing doubles up, treat each guess as five fresh letters and avoid wasting a slot on a pair. Once a vowel turns green, hold its spot and build the consonants around it.
 
-Playing the rest of the day's lineup? Try [Connections](/news/nyt-connections-hints-answers-november-1-2026-1239/), [Strands](/news/nyt-strands-hints-answers-november-1-2026-973/) and [Waffle](/news/waffle-answer-hints-today-november-1-2026-1745/). Log your run on the [printable weekly calendar](/printable-weekly-calendar.html) or the [November 2026 printable calendar](/november-calendars.html).
+Playing the rest of the day's lineup? Try [Connections](/news/nyt-connections-hints-answers-november-1-2026-1239/), [Strands](/news/topic/nyt-strands/) and [Waffle](/news/waffle-answer-hints-today-november-1-2026-1745/). Log your run on the [printable weekly calendar](/printable-weekly-calendar.html) or the [November 2026 printable calendar](/november-calendars.html).
 
 ## Today's Wordle answer (spoilers)
 

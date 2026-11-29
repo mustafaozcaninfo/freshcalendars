@@ -36,7 +36,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [wordle-hint-answer-today-november-2-2026-1962, nyt-connections-hints-answers-november-2-2026-1240, nyt-strands-hints-answers-november-2-2026-974]
+related: [wordle-hint-answer-today-november-2-2026-1962, nyt-connections-hints-answers-november-2-2026-1240]
 draft: false
 ---
 **Today's Waffle (wafflegame.net) is puzzle #1746, for Monday, Nov. 2, 2026, and it hides six five-letter words in one waffle-shaped grid.** Three words read across and three read down, and every word is an ordinary English word. Use the clues below one word at a time; the answers and the starting grid are in a marked spoiler section at the end.
@@ -73,7 +73,7 @@ Start with the corners, because each one serves two words. In today's starting g
 
 Keep a streak log on our [printable weekly calendar](/printable-weekly-calendar.html) or the [November 2026 printable calendar](/november-calendars.html).
 
-More of today's puzzles: [Wordle hints](/news/wordle-hint-answer-today-november-2-2026-1962/), [Connections hints](/news/nyt-connections-hints-answers-november-2-2026-1240/) and [Strands hints](/news/nyt-strands-hints-answers-november-2-2026-974/). Yesterday's grid: [Waffle #1745](/news/waffle-answer-hints-today-november-1-2026-1745/).
+More of today's puzzles: [Wordle hints](/news/wordle-hint-answer-today-november-2-2026-1962/), [Connections hints](/news/nyt-connections-hints-answers-november-2-2026-1240/) and [Strands hints](/news/topic/nyt-strands/). Yesterday's grid: [Waffle #1745](/news/waffle-answer-hints-today-november-1-2026-1745/).
 
 ## Today's Waffle answers (spoilers)
 

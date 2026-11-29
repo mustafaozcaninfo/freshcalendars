@@ -33,7 +33,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [wordle-hint-answer-today-november-4-2026-1964, nyt-connections-hints-answers-november-4-2026-1242, nyt-spelling-bee-hints-answers-november-4-2026]
+related: [nyt-connections-hints-answers-november-4-2026-1242, nyt-spelling-bee-hints-answers-november-4-2026]
 draft: false
 ---
 **The New York Times (NYT) Midi Crossword for Wednesday, Nov. 4, 2026, is 11 squares wide and 10 tall, with 42 clues by Kareem Ayas.** It is titled Seize the Moment. Two clues refer to science, technology, engineering, arts and mathematics (STEAM), and one to cardiopulmonary resuscitation (CPR). Each clue below has a hint hidden until you open it, and the full answers wait in a marked spoiler section.
@@ -104,7 +104,7 @@ How a Midi works is on our [Midi Crossword page](/news/topic/nyt-midi-crossword/
 
 Keep a streak log on our [printable weekly calendar](/printable-weekly-calendar.html) or the [November 2026 printable calendar](/november-calendars.html).
 
-More of Wednesday's puzzles: [Wordle hints](/news/wordle-hint-answer-today-november-4-2026-1964/), [Connections hints](/news/nyt-connections-hints-answers-november-4-2026-1242/), [Strands hints](/news/nyt-strands-hints-answers-november-4-2026-976/), [Spelling Bee hints](/news/nyt-spelling-bee-hints-answers-november-4-2026/) and [Pips hints](/news/nyt-pips-hints-answers-november-4-2026/). The smaller sibling for the same date is our [Mini answers for Nov. 4](/news/nyt-mini-crossword-answers-november-4-2026/). Tuesday's grid is in our [Midi answers for Nov. 3](/news/nyt-midi-crossword-answers-november-3-2026/). Thursday's grid is in our [Midi answers for Nov. 5](/news/nyt-midi-crossword-answers-november-5-2026/).
+More of Wednesday's puzzles: [Wordle hints](/news/topic/wordle/), [Connections hints](/news/nyt-connections-hints-answers-november-4-2026-1242/), [Strands hints](/news/topic/nyt-strands/), [Spelling Bee hints](/news/nyt-spelling-bee-hints-answers-november-4-2026/) and [Pips hints](/news/nyt-pips-hints-answers-november-4-2026/). The smaller sibling for the same date is our [Mini answers for Nov. 4](/news/nyt-mini-crossword-answers-november-4-2026/). Tuesday's grid is in our [Midi answers for Nov. 3](/news/nyt-midi-crossword-answers-november-3-2026/). Thursday's grid is in our [Midi answers for Nov. 5](/news/nyt-midi-crossword-answers-november-5-2026/).
 
 ## Today's NYT Midi answers (spoilers)
 

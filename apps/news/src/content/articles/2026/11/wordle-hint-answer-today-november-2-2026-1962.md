@@ -35,7 +35,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [nyt-connections-hints-answers-november-2-2026-1240, nyt-strands-hints-answers-november-2-2026-974, nyt-pips-hints-answers-november-2-2026]
+related: [nyt-connections-hints-answers-november-2-2026-1240, nyt-pips-hints-answers-november-2-2026]
 draft: false
 ---
 **Today's Wordle from The New York Times (NYT) is puzzle #1962, for Monday, Nov. 2, 2026, edited by Tracy Bennett.** The answer has one repeated letter, and the only vowel in it shows up twice, which changes how you plan your first guesses. Take the clues one at a time, and only scroll to the last section if you want the answer itself.
@@ -59,7 +59,7 @@ With a single vowel, an opener that tests three or four vowels at once shows whi
 
 Keep your streak on our [printable weekly calendar](/printable-weekly-calendar.html) or the [November 2026 printable calendar](/november-calendars.html).
 
-More of today's puzzles: [Connections hints](/news/nyt-connections-hints-answers-november-2-2026-1240/), [Strands hints](/news/nyt-strands-hints-answers-november-2-2026-974/) and [Pips hints](/news/nyt-pips-hints-answers-november-2-2026/).
+More of today's puzzles: [Connections hints](/news/nyt-connections-hints-answers-november-2-2026-1240/), [Strands hints](/news/topic/nyt-strands/) and [Pips hints](/news/nyt-pips-hints-answers-november-2-2026/).
 
 ## Today's Wordle answer (spoilers)
 
