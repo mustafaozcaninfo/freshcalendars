@@ -3,6 +3,7 @@ title: "Boxing Day Canada 2026: It Falls on Saturday, Dec. 26"
 description: "Boxing Day Canada 2026 is Saturday, Dec. 26, a federal general holiday and an Ontario public holiday. Canada Post observes it Mon., Dec. 28. By province."
 type: explainer
 publishedAt: "2026-10-28T11:48:00-04:00"
+updatedAt: "2026-11-29T09:19:04-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["boxing day 2026 canada", "is boxing day a stat holiday in canada 2026", "boxing day 2026 saturday day off", "december 28 2026 holiday canada"]
@@ -22,12 +23,14 @@ summary:
   - "Boxing Day is Saturday, Dec. 26, 2026. The Canada Labour Code lists it as one of 10 general holidays for federally regulated workplaces."
   - "For a Monday-to-Friday federal employee, the Labour Code gives a paid holiday on the working day immediately before or after, so Thursday, Dec. 24, or Monday, Dec. 28."
   - "Ontario lists Boxing Day as a public holiday; B.C., Alberta, Saskatchewan, Manitoba, New Brunswick, Nova Scotia and the Northwest Territories do not."
-  - "Canada Post lists Boxing Day as observed on Monday, Dec. 28, 2026, and closed on Christmas Day, Dec. 25."
+  - "Canada Post, the Bank of Canada and Payments Canada all list their Boxing Day closure on Monday, Dec. 28, 2026; Canada Post is also closed on Christmas Day, Dec. 25."
 faq:
   - q: "Is Boxing Day a stat holiday in Canada in 2026?"
     a: "It depends on where you work. It is a general holiday under the Canada Labour Code and a public holiday in Ontario. British Columbia, Alberta, Manitoba, New Brunswick, Nova Scotia and the Northwest Territories do not list it as one, and Saskatchewan's 2026 list has no Boxing Day."
   - q: "Is Monday, Dec. 28, 2026, a holiday in Canada?"
     a: "Not as a set date for everyone. Canada Post lists Boxing Day as observed on Dec. 28, and Newfoundland and Labrador government employees have that day off. Under the Canada Labour Code a federal employee's day in lieu can fall on Dec. 24 or Dec. 28."
+  - q: "Are banks closed on Boxing Day 2026 in Canada?"
+    a: "The Bank of Canada's holiday schedule lists Boxing Day as a national holiday on Dec. 28, 2026, with no row for Dec. 26. Payments Canada lists its Boxing Day closure on Monday, Dec. 28, so payments may not settle that day. Check your own bank for branch hours."
   - q: "Does the federal holiday always move to Monday?"
     a: "No. The Canada Labour Code says the working day immediately preceding or following the general holiday. Either side qualifies."
   - q: "Is Black Friday a holiday in Canada?"
@@ -36,7 +39,7 @@ sources:
   - title: "Canada Labour Code, section 193"
     url: "https://laws-lois.justice.gc.ca/eng/acts/l-2/section-193.html"
     publisher: "Justice Laws Website, Government of Canada"
-  - title: "Holidays under the Canada Labour Code"
+  - title: "Annual vacations and general holidays for employees working for federally regulated employers - Canada.ca"
     url: "https://www.canada.ca/en/employment-social-development/services/labour-standards/reports/holidays.html"
     publisher: "Employment and Social Development Canada"
   - title: "Public holidays, Your guide to the Employment Standards Act"
@@ -72,6 +75,15 @@ sources:
   - title: "Canada Post holidays"
     url: "https://www.canadapost-postescanada.ca/holidays"
     publisher: "Canada Post"
+  - title: "Bank of Canada holiday schedule"
+    url: "https://www.bankofcanada.ca/press/upcoming-events/bank-of-canada-holiday-schedule/"
+    publisher: "Bank of Canada"
+  - title: "System closure schedule"
+    url: "https://www.payments.ca/system-closure-schedule"
+    publisher: "Payments Canada"
+  - title: "Statutory holiday pay - Canada.ca"
+    url: "https://www.canada.ca/en/public-services-procurement/services/pay-pension/pay-administration/access-update-pay-details/pay-changes-in-your-life/taking-leave/statutory-holiday-pay.html"
+    publisher: "Public Services and Procurement Canada"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -162,9 +174,13 @@ Quebec's store-hours page says that on Saturday, Dec. 26, 2026, stores may not o
 
 Yes. Canada Post's 2026 holiday list shows "Christmas Day (National)" on Dec. 25 and "Boxing Day (National)" observed on Monday, Dec. 28. Canada Post is closed both days. Our story on [Canada Post Christmas shipping deadlines](/news/canada-post-holiday-shipping-deadlines-2026-christmas/) has the mailing dates.
 
+## Are banks closed on Boxing Day 2026 in Canada?
+
+The Bank of Canada's holiday schedule lists "December 28, 2026 | Boxing Day | National holiday", between Christmas Day on Dec. 25 and New Year's Day on Jan. 1, 2027. It has no row for Dec. 26. Payments Canada lists its Boxing Day closure on Monday, Dec. 28, with Christmas Day and New Year's Day closures on Friday, Dec. 25 and Friday, Jan. 1. Payments Canada runs the Lynx and Automated Clearing Settlement System (ACSS) payment systems, so payments may not settle on Dec. 28. Neither page gives branch hours; check your own bank.
+
 ## What is not yet announced?
 
-The federal public service has not published, in the sources we saw, which day it designates for Boxing Day in 2026, and we have no bank closure dates. We will update this story when they are published. Our [Canada statutory holidays 2027 story](/news/canada-statutory-holidays-2027-federal-general-holidays/) covers the federal list for next year, and the UK treats this Saturday differently: see [UK Christmas bank holidays 2026](/news/uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28/).
+The federal public service has not published which day it observes for Boxing Day in 2026. The federal Pay Centre's statutory holiday pay page lists Boxing Day as a designated paid holiday and says "If a holiday falls on your day of rest, the holiday is moved to your first scheduled working day following the day of rest," but gives no 2026 date. We will update this story when the day is published. Our [Canada statutory holidays 2027 story](/news/canada-statutory-holidays-2027-federal-general-holidays/) covers the federal list for next year, and the UK treats this Saturday differently: see [UK Christmas bank holidays 2026](/news/uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28/).
 
 ## Where can I mark these dates?
 
