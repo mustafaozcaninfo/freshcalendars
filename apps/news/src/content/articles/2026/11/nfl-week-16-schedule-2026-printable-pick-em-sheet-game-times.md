@@ -3,6 +3,7 @@ title: "NFL Week 16 Schedule 2026: Christmas Day Games and Times"
 description: "NFL Week 16 schedule 2026: three games on Christmas Day, Dec. 25, with ET kickoffs. Four games have no date yet; the free pick'em sheet leaves lines blank."
 type: news
 publishedAt: "2026-11-02T11:50:00-05:00"
+updatedAt: "2026-11-29T11:25:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["NFL Week 16 schedule 2026", "NFL Christmas week schedule 2026", "NFL Saturday games December 26 2026", "NFL Week 16 pick em sheet printable"]
@@ -89,7 +90,7 @@ sources:
   - title: "NFL Week 16 Schedule 2026"
     url: "https://www.nfl.com/schedules/2026/by-week/week-16"
     publisher: "National Football League"
-    date: "2026-11-02"
+    date: "2026-11-29"
   - title: "2026 Flexible Scheduling Procedures"
     url: "https://www.nfl.com/legal/flexible-scheduling-procedures"
     publisher: "National Football League"
@@ -126,7 +127,7 @@ Week 16 follows the [Week 15 games](/news/nfl-week-15-schedule-2026-printable-pi
 | Sun., Dec. 27 | 4:25 p.m. | 49ers at Chiefs | CBS |
 | Sun., Dec. 27 | 8:20 p.m. | Jaguars at Cowboys | NBC |
 | Mon., Dec. 28 | 8:15 p.m. | Giants at Lions | ESPN |
-| To be determined | To be determined | Panthers at Steelers | ESPN (per NFL.com) |
+| To be determined | To be determined | Panthers at Steelers | Not listed |
 | To be determined | To be determined | Bengals at Colts | Not listed |
 | To be determined | To be determined | Buccaneers at Falcons | Not listed |
 | To be determined | To be determined | Commanders at Vikings | Not listed |
@@ -150,7 +151,7 @@ Two, but NFL.com has not said which. Its Week 16 page says two of the four desig
 
 ## Which four NFL Week 16 games still have no date?
 
-The four designated matchups are Panthers at Steelers, Bengals at Colts, Buccaneers at Falcons and Commanders at Vikings. NFL.com says their dates and times "will be determined and announced at a later date," no later than immediately after Week 14. NFL.com lists ESPN for Panthers at Steelers and no network for the other three. Until the league announces them, write the date and time in by hand on the sheet.
+The four designated matchups are Panthers at Steelers, Bengals at Colts, Buccaneers at Falcons and Commanders at Vikings. NFL.com says their dates and times "will be determined and announced at a later date," no later than immediately after Week 14. As of Nov. 29, NFL.com lists no network for any of the four. Until the league announces them, write the date and time in by hand on the sheet.
 
 ## Can Week 16 Sunday and Monday night games change?
 

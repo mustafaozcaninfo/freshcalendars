@@ -3,7 +3,7 @@ title: "Birds of Prey 2026 Race Times: Dec. 3 Downhill at 1 p.m. ET"
 description: "Birds of Prey 2026 at Beaver Creek has seven World Cup races Dec. 3-13, the first downhill at 1 p.m. ET. The schedule is preliminary; times in U.S. zones."
 type: news
 publishedAt: "2026-11-04T10:50:00-05:00"
-updatedAt: "2026-11-14T15:45:00-05:00"
+updatedAt: "2026-11-29T11:25:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["birds of prey 2026", "beaver creek world cup 2026", "birds of prey race schedule", "beaver creek downhill 2026 start time"]
@@ -34,7 +34,7 @@ assets:
         - { start: "2026-12-13T11:00-07:00", title: "Women's super-G", detail: "Red Tail Stadium, Beaver Creek", src: 1, quote: "Sunday Dec 13, 2026 11:00 am" }
       fill: { title: "Birds of Prey plan", labels: ["Where to watch", "with whom"] }
       unconfirmed:
-        - { label: "Training run times", why: "Not on the organizer's schedule as of Nov. 14, 2026" }
+        - { label: "Training run times", why: "Not on the organizer's schedule as of Nov. 29, 2026" }
 hero:
   src: ../../../../assets/news/beaver-creek-birds-of-prey-2026-world-cup-race-times/beaver-creek-birds-of-prey-2026-world-cup-race-times.webp
   alt: "A downhill racer in a tuck on the course in a file photo for Birds of Prey 2026 at Beaver Creek"
@@ -59,7 +59,7 @@ faq:
   - q: "How many races are at Birds of Prey 2026?"
     a: "Seven: two men's downhills, a super-G and a giant slalom on Dec. 3-6, and two women's downhills and a super-G on Dec. 11-13."
   - q: "What TV channel shows Birds of Prey 2026?"
-    a: "The organizer's domestic television schedule lists NBCSN for the Dec. 3 men's downhill, Peacock with NBCSN for most other races, and Peacock alone for the first giant slalom run and the Dec. 13 women's super-G. NBC shows tape-delayed replays. The schedule is subject to change."
+    a: "The organizer's domestic television schedule lists Peacock with NBCSN for most races, including the Dec. 3 men's downhill, and Peacock alone for the first giant slalom run and the Dec. 13 women's super-G. NBC shows tape-delayed replays. The schedule is subject to change."
 sources:
   - title: "Schedule of Events | Stifel Birds of Prey"
     url: "https://bcworldcup.com/events/"
@@ -68,7 +68,7 @@ sources:
   - title: "Men's and Women's World Cup Races | Stifel Birds of Prey"
     url: "https://bcworldcup.com/birds-of-prey-menswomens/"
     publisher: "Vail Valley Foundation, Stifel Birds of Prey"
-    date: "2026-11-14"
+    date: "2026-11-29"
   - title: "Second Women's Downhill Added for 2026"
     url: "https://vvf.org/news/second-womens-downhill-2026/"
     publisher: "Vail Valley Foundation"
@@ -146,7 +146,7 @@ The organizer's page lists this domestic schedule, in Eastern Time, and says it 
 
 | Date | Race | ET | Watch |
 |---|---|---|---|
-| Thu., Dec. 3 | Men's downhill | 1:00 p.m. | NBCSN |
+| Thu., Dec. 3 | Men's downhill | 1:00 p.m. | Peacock and NBCSN |
 | Fri., Dec. 4 | Men's downhill | 1:00 p.m. | Peacock and NBCSN |
 | Sat., Dec. 5 | Men's super-G | 12:30 p.m. | Peacock and NBCSN |
 | Sat., Dec. 5 | Men's super-G | 5:00 p.m. | NBC (tape delay) |
@@ -156,7 +156,7 @@ The organizer's page lists this domestic schedule, in Eastern Time, and says it 
 | Sat., Dec. 12 | Women's downhill | 1:00 p.m. | Peacock and NBCSN |
 | Sat., Dec. 12 | Women's downhill | 5:00 p.m. | NBC (tape delay) |
 | Sun., Dec. 13 | Women's super-G | 1:00 p.m. | Peacock |
-| Sun., Dec. 27 | Women's super-G | 1:00 p.m. | NBC (tape delay) |
+| Sun., Dec. 27 | Women's super-G | 12:00 p.m. | NBC (tape delay) |
 
 ## Birds of Prey dates to mark on a December 2026 calendar
 
