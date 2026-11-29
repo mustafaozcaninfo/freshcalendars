@@ -36,7 +36,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [wordle-hint-answer-today-november-4-2026-1964, nyt-connections-hints-answers-november-4-2026-1242, nyt-pips-hints-answers-november-4-2026]
+related: [nyt-connections-hints-answers-november-4-2026-1242, nyt-pips-hints-answers-november-4-2026]
 draft: false
 ---
 
@@ -83,7 +83,7 @@ The 26 four-letter words make the short column generous, but they are worth only
 
 Tuesday's Nov. 3 puzzle leaned on C with A, B, I, K, L and T, good for 49 words and 273 points, and a rare set of three pangrams: Backlit, Clickbait and Tailback.
 
-More of Wednesday's puzzles: [Wordle hints](/news/wordle-hint-answer-today-november-4-2026-1964/), [Connections hints](/news/nyt-connections-hints-answers-november-4-2026-1242/) and [Pips hints](/news/nyt-pips-hints-answers-november-4-2026/). Track a Genius run on the [November 2026 calendar](/november-calendars.html) or a [printable weekly calendar](/printable-weekly-calendar.html).
+More of Wednesday's puzzles: [Wordle hints](/news/topic/wordle/), [Connections hints](/news/nyt-connections-hints-answers-november-4-2026-1242/) and [Pips hints](/news/nyt-pips-hints-answers-november-4-2026/). Track a Genius run on the [November 2026 calendar](/november-calendars.html) or a [printable weekly calendar](/printable-weekly-calendar.html).
 
 ## Wednesday's Spelling Bee answers, Nov. 4, 2026 (spoilers)
 

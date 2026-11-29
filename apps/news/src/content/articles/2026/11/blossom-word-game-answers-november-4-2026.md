@@ -43,7 +43,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [wordle-hint-answer-today-november-4-2026-1964, nyt-spelling-bee-hints-answers-november-4-2026, blossom-word-game-answers-november-3-2026]
+related: [nyt-spelling-bee-hints-answers-november-4-2026, blossom-word-game-answers-november-3-2026]
 draft: false
 ---
 **Merriam-Webster's Blossom for Wednesday, Nov. 4, 2026, centers on M, with the petals A, B, C, D, E and R.** Two sources confirm one pangram of 8 letters. Below are the letters, words to try, a scoring example and a hint, with the answer held back for a marked spoiler section at the end.
@@ -71,7 +71,7 @@ Take Dream, which has one E. If E is the lit petal when you play it, that single
 
 Keep a streak log on our [printable weekly calendar](/printable-weekly-calendar.html) or the [November 2026 printable calendar](/november-calendars.html).
 
-More of today's puzzles: [Spelling Bee hints](/news/nyt-spelling-bee-hints-answers-november-4-2026/) and [Wordle hints](/news/wordle-hint-answer-today-november-4-2026-1964/). Yesterday's page: [Blossom for Nov. 3](/news/blossom-word-game-answers-november-3-2026/).
+More of today's puzzles: [Spelling Bee hints](/news/nyt-spelling-bee-hints-answers-november-4-2026/) and [Wordle hints](/news/topic/wordle/). Yesterday's page: [Blossom for Nov. 3](/news/blossom-word-game-answers-november-3-2026/).
 
 ## Today's Blossom pangram (spoilers)
 

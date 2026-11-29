@@ -44,7 +44,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [quordle-hints-answers-november-3-2026-1744, wordle-hint-answer-today-november-4-2026-1964, nyt-connections-hints-answers-november-4-2026-1242]
+related: [quordle-hints-answers-november-3-2026-1744, nyt-connections-hints-answers-november-4-2026-1242]
 draft: false
 ---
 **Quordle #1745 from Merriam-Webster is today's puzzle, for Wednesday, Nov. 4, 2026.** The four words start with J, C, D and I. Clues are grouped by first letter, since the published solutions we checked agree on the four words but only one of them says which board each sits on. Answers wait in a marked spoiler section at the end.
@@ -81,7 +81,7 @@ Two of today's words end in the same letter, so a late guess can fit more than o
 
 Keep a streak log on our [printable weekly calendar](/printable-weekly-calendar.html) or the [November 2026 printable calendar](/november-calendars.html).
 
-More of today's puzzles: [Wordle hints](/news/wordle-hint-answer-today-november-4-2026-1964/), [Connections hints](/news/nyt-connections-hints-answers-november-4-2026-1242/) and [Strands hints](/news/nyt-strands-hints-answers-november-4-2026-976/). Yesterday's boards are on our [Quordle #1744 page](/news/quordle-hints-answers-november-3-2026-1744/).
+More of today's puzzles: [Wordle hints](/news/topic/wordle/), [Connections hints](/news/nyt-connections-hints-answers-november-4-2026-1242/) and [Strands hints](/news/topic/nyt-strands/). Yesterday's boards are on our [Quordle #1744 page](/news/quordle-hints-answers-november-3-2026-1744/).
 
 ## Today's Quordle answers (spoilers)
 

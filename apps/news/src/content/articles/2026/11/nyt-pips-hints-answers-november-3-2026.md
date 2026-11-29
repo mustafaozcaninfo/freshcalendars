@@ -38,7 +38,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [wordle-hint-answer-today-november-3-2026-1963, nyt-connections-hints-answers-november-3-2026-1241, nyt-spelling-bee-hints-answers-november-3-2026]
+related: [wordle-hint-answer-today-november-3-2026-1963, nyt-connections-hints-answers-november-3-2026-1241]
 draft: false
 ---
 
@@ -69,7 +69,7 @@ You place every domino so that each colored region meets its condition. A number
 
 Look for single cells with a limit: a cell that must be more than 4, as R1C2 is on Tuesday's Medium board, can only hold a 5 or a 6 there. An "equal" region shrinks your options fast once one value is known; a double such as the 4-4 can supply two matching halves at once. On the Hard board, count the single cells with an exact sum: three need a 0, two need a 2, one needs a 3 and one needs a 6, so seven of the 28 cells are fixed from the start. R1C2 and R1C5 must each be less than 2, which makes them a 0 or a 1.
 
-More of Tuesday's puzzles: [Wordle hints](/news/wordle-hint-answer-today-november-3-2026-1963/), [Connections hints](/news/nyt-connections-hints-answers-november-3-2026-1241/) and [Spelling Bee hints](/news/nyt-spelling-bee-hints-answers-november-3-2026/). Track your solve times on our [printable weekly calendar](/printable-weekly-calendar.html) or the [November 2026 calendar](/november-calendars.html).
+More of Tuesday's puzzles: [Wordle hints](/news/wordle-hint-answer-today-november-3-2026-1963/), [Connections hints](/news/nyt-connections-hints-answers-november-3-2026-1241/) and [Spelling Bee hints](/news/topic/nyt-spelling-bee/). Track your solve times on our [printable weekly calendar](/printable-weekly-calendar.html) or the [November 2026 calendar](/november-calendars.html).
 
 ## Tuesday's Pips answers, Nov. 3, 2026 (spoilers)
 

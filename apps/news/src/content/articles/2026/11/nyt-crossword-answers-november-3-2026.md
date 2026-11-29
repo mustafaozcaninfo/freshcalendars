@@ -147,7 +147,7 @@ Our [NYT Crossword page](/news/topic/nyt-crossword/#how-it-works) holds the solv
 
 Mark your solving days on the [printable weekly calendar](/printable-weekly-calendar.html) or the [November 2026 printable calendar](/november-calendars.html).
 
-Other puzzles from the same Tuesday: [Wordle hints](/news/wordle-hint-answer-today-november-3-2026-1963/), [Connections hints](/news/nyt-connections-hints-answers-november-3-2026-1241/), [Strands hints](/news/nyt-strands-hints-answers-november-3-2026-975/), [Spelling Bee hints](/news/nyt-spelling-bee-hints-answers-november-3-2026/) and [Pips hints](/news/nyt-pips-hints-answers-november-3-2026/). For the smaller grids see the [Mini answers for Nov. 3](/news/nyt-mini-crossword-answers-november-3-2026/) and the [Midi answers for Nov. 3](/news/nyt-midi-crossword-answers-november-3-2026/). The next grid is the [Crossword for Nov. 4](/news/nyt-crossword-answers-november-4-2026/).
+Other puzzles from the same Tuesday: [Wordle hints](/news/wordle-hint-answer-today-november-3-2026-1963/), [Connections hints](/news/nyt-connections-hints-answers-november-3-2026-1241/), [Strands hints](/news/nyt-strands-hints-answers-november-3-2026-975/), [Spelling Bee hints](/news/topic/nyt-spelling-bee/) and [Pips hints](/news/nyt-pips-hints-answers-november-3-2026/). For the smaller grids see the [Mini answers for Nov. 3](/news/nyt-mini-crossword-answers-november-3-2026/) and the [Midi answers for Nov. 3](/news/nyt-midi-crossword-answers-november-3-2026/). The next grid is the [Crossword for Nov. 4](/news/nyt-crossword-answers-november-4-2026/).
 
 ## NYT Crossword answers for Nov. 3, 2026 (spoilers)
 

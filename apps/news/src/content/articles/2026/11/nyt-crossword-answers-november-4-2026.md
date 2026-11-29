@@ -142,7 +142,7 @@ Mark the solving days on our [printable weekly calendar](/printable-weekly-calen
 
 Neighboring days: [Tuesday's NYT Crossword](/news/nyt-crossword-answers-november-3-2026/) and [Thursday's NYT Crossword](/news/nyt-crossword-answers-november-5-2026/).
 
-More of Wednesday's puzzles: [Wordle hints](/news/wordle-hint-answer-today-november-4-2026-1964/), [Connections hints](/news/nyt-connections-hints-answers-november-4-2026-1242/), [Strands hints](/news/nyt-strands-hints-answers-november-4-2026-976/), [Spelling Bee hints](/news/nyt-spelling-bee-hints-answers-november-4-2026/) and [Pips hints](/news/nyt-pips-hints-answers-november-4-2026/). The smaller siblings for the same date are our [Mini answers for Nov. 4](/news/nyt-mini-crossword-answers-november-4-2026/) and our [Midi answers for Nov. 4](/news/nyt-midi-crossword-answers-november-4-2026/).
+More of Wednesday's puzzles: [Wordle hints](/news/topic/wordle/), [Connections hints](/news/nyt-connections-hints-answers-november-4-2026-1242/), [Strands hints](/news/topic/nyt-strands/), [Spelling Bee hints](/news/nyt-spelling-bee-hints-answers-november-4-2026/) and [Pips hints](/news/nyt-pips-hints-answers-november-4-2026/). The smaller siblings for the same date are our [Mini answers for Nov. 4](/news/nyt-mini-crossword-answers-november-4-2026/) and our [Midi answers for Nov. 4](/news/nyt-midi-crossword-answers-november-4-2026/).
 
 ## NYT Crossword answers for Nov. 4, 2026 (spoilers)
 

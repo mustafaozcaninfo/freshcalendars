@@ -33,7 +33,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [wordle-hint-answer-today-november-3-2026-1963, nyt-connections-hints-answers-november-3-2026-1241, nyt-spelling-bee-hints-answers-november-3-2026]
+related: [wordle-hint-answer-today-november-3-2026-1963, nyt-connections-hints-answers-november-3-2026-1241]
 draft: false
 ---
 **The New York Times (NYT) Mini Crossword for Tuesday, Nov. 3, 2026, is a five-by-five grid with 10 clues by Sam Ezersky.** One black square sits in the bottom-left corner, so every row and column is full width except the bottom row and the first column. Below is a hint for every clue, each one hidden until you open it, then the full answers in a marked spoiler section.
@@ -62,7 +62,7 @@ Start with 4-Down, a geography fact, and 1-Across, a word from paperwork. 1-Acro
 
 Keep a streak log on our [printable weekly calendar](/printable-weekly-calendar.html) or the [November 2026 printable calendar](/november-calendars.html).
 
-More of Tuesday's puzzles: [Wordle hints](/news/wordle-hint-answer-today-november-3-2026-1963/), [Connections hints](/news/nyt-connections-hints-answers-november-3-2026-1241/), [Strands hints](/news/nyt-strands-hints-answers-november-3-2026-975/), [Spelling Bee hints](/news/nyt-spelling-bee-hints-answers-november-3-2026/) and [Pips hints](/news/nyt-pips-hints-answers-november-3-2026/). Monday's grid is in our [Mini answers for Nov. 2](/news/nyt-mini-crossword-answers-november-2-2026/). Wednesday's grid is in our [Mini answers for Nov. 4](/news/nyt-mini-crossword-answers-november-4-2026/).
+More of Tuesday's puzzles: [Wordle hints](/news/wordle-hint-answer-today-november-3-2026-1963/), [Connections hints](/news/nyt-connections-hints-answers-november-3-2026-1241/), [Strands hints](/news/nyt-strands-hints-answers-november-3-2026-975/), [Spelling Bee hints](/news/topic/nyt-spelling-bee/) and [Pips hints](/news/nyt-pips-hints-answers-november-3-2026/). Monday's grid is in our [Mini answers for Nov. 2](/news/nyt-mini-crossword-answers-november-2-2026/). Wednesday's grid is in our [Mini answers for Nov. 4](/news/nyt-mini-crossword-answers-november-4-2026/).
 
 ## Today's NYT Mini answers (spoilers)
 

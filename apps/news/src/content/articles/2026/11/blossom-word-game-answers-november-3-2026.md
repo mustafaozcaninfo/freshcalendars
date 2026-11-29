@@ -43,7 +43,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [wordle-hint-answer-today-november-3-2026-1963, nyt-spelling-bee-hints-answers-november-3-2026, blossom-word-game-answers-november-2-2026]
+related: [wordle-hint-answer-today-november-3-2026-1963, blossom-word-game-answers-november-2-2026]
 draft: false
 ---
 **Today's Blossom from Merriam-Webster, for Tuesday, Nov. 3, 2026, puts A in the center with the petals G, I, K, N, P and R.** Solver sites list two pangrams that they agree on, one of 8 letters and one of 7. Below are the rules, words to try and hints for the pangrams, which are revealed in a marked spoiler section at the end.
@@ -68,7 +68,7 @@ With A in the middle and G, I, K, N, P and R around it, several short words fall
 
 Keep a streak log on our [printable weekly calendar](/printable-weekly-calendar.html) or the [November 2026 printable calendar](/november-calendars.html).
 
-More of today's puzzles: [Spelling Bee hints](/news/nyt-spelling-bee-hints-answers-november-3-2026/) and [Wordle hints](/news/wordle-hint-answer-today-november-3-2026-1963/). Yesterday's page: [Blossom for Nov. 2](/news/blossom-word-game-answers-november-2-2026/).
+More of today's puzzles: [Spelling Bee hints](/news/topic/nyt-spelling-bee/) and [Wordle hints](/news/wordle-hint-answer-today-november-3-2026-1963/). Yesterday's page: [Blossom for Nov. 2](/news/blossom-word-game-answers-november-2-2026/).
 
 ## Today's Blossom pangrams (spoilers)
 

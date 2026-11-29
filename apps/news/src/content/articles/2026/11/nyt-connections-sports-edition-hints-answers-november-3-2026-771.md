@@ -73,7 +73,7 @@ Tuesday's board moves from a player's nerve to the training table, the sideline 
 
 Watch for the overlap: one training supply could also sit in front of the purple word, and the four coaches' names all read like ordinary English words.
 
-More of Tuesday's puzzles: [Connections hints](/news/nyt-connections-hints-answers-november-3-2026-1241/), [Wordle hint](/news/wordle-hint-answer-today-november-3-2026-1963/), [Spelling Bee hints](/news/nyt-spelling-bee-hints-answers-november-3-2026/) and [Pips hints](/news/nyt-pips-hints-answers-november-3-2026/). Monday's page is still up: [Connections: Sports Edition #770](/news/nyt-connections-sports-edition-hints-answers-november-2-2026-770/). Keep a streak log on our [printable weekly calendar](/printable-weekly-calendar.html).
+More of Tuesday's puzzles: [Connections hints](/news/nyt-connections-hints-answers-november-3-2026-1241/), [Wordle hint](/news/wordle-hint-answer-today-november-3-2026-1963/), [Spelling Bee hints](/news/topic/nyt-spelling-bee/) and [Pips hints](/news/nyt-pips-hints-answers-november-3-2026/). Monday's page is still up: [Connections: Sports Edition #770](/news/nyt-connections-sports-edition-hints-answers-november-2-2026-770/). Keep a streak log on our [printable weekly calendar](/printable-weekly-calendar.html).
 
 ## Tuesday's answers, #771, Nov. 3, 2026 (spoilers)
 

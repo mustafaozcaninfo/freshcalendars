@@ -48,7 +48,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [nyt-connections-sports-edition-hints-answers-november-3-2026-771, nyt-connections-hints-answers-november-4-2026-1242, wordle-hint-answer-today-november-4-2026-1964]
+related: [nyt-connections-sports-edition-hints-answers-november-3-2026-771, nyt-connections-hints-answers-november-4-2026-1242]
 draft: false
 ---
 
@@ -73,7 +73,7 @@ Wednesday's board leans on baseball vocabulary, but it also visits the golf bag 
 
 Watch for the overlap: a few tiles read like baseball terms yet belong to other groups, so the yellow and purple groups will not take every baseball-sounding word.
 
-More of Wednesday's puzzles: [Connections hints](/news/nyt-connections-hints-answers-november-4-2026-1242/), [Wordle hint](/news/wordle-hint-answer-today-november-4-2026-1964/) and [Strands hints](/news/nyt-strands-hints-answers-november-4-2026-976/). Tuesday's page is still up: [Connections: Sports Edition #771](/news/nyt-connections-sports-edition-hints-answers-november-3-2026-771/). Keep a streak log on our [printable weekly calendar](/printable-weekly-calendar.html).
+More of Wednesday's puzzles: [Connections hints](/news/nyt-connections-hints-answers-november-4-2026-1242/), [Wordle hint](/news/topic/wordle/) and [Strands hints](/news/topic/nyt-strands/). Tuesday's page is still up: [Connections: Sports Edition #771](/news/nyt-connections-sports-edition-hints-answers-november-3-2026-771/). Keep a streak log on our [printable weekly calendar](/printable-weekly-calendar.html).
 
 ## Wednesday's answers, #772, Nov. 4, 2026 (spoilers)
 

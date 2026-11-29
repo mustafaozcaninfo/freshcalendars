@@ -95,7 +95,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [linkedin-games-answers-today-november-3-2026-queens-tango-zip, wordle-hint-answer-today-november-4-2026-1964, nyt-connections-hints-answers-november-4-2026-1242]
+related: [linkedin-games-answers-today-november-3-2026-queens-tango-zip, nyt-connections-hints-answers-november-4-2026-1242]
 draft: false
 ---
 
@@ -146,7 +146,7 @@ Descriptions follow LinkedIn's Help Center. Anyone can play, with or without a L
 
 **Zip.** Cells pressed against a wall with only two open neighbors must be passed straight through, which often settles long stretches of the path before you count numbers.
 
-More puzzles for Wednesday: [Wordle hint and answer](/news/wordle-hint-answer-today-november-4-2026-1964/) and [Connections hints and answers](/news/nyt-connections-hints-answers-november-4-2026-1242/). Yesterday's page is still up: [Tuesday's LinkedIn games answers](/news/linkedin-games-answers-today-november-3-2026-queens-tango-zip/). Track your streaks on our [printable weekly calendar](/printable-weekly-calendar.html) or the [November 2026 calendar](/november-calendars.html).
+More puzzles for Wednesday: [Wordle hint and answer](/news/topic/wordle/) and [Connections hints and answers](/news/nyt-connections-hints-answers-november-4-2026-1242/). Yesterday's page is still up: [Tuesday's LinkedIn games answers](/news/linkedin-games-answers-today-november-3-2026-queens-tango-zip/). Track your streaks on our [printable weekly calendar](/printable-weekly-calendar.html) or the [November 2026 calendar](/november-calendars.html).
 
 ## Wednesday's LinkedIn answers, Nov. 4, 2026 (spoilers)
 

@@ -90,7 +90,7 @@ Start with the eleven three-letter entries: 1-Across, 20-Across, 22-Across, 26-A
 
 Keep a streak log on our [printable weekly calendar](/printable-weekly-calendar.html) or the [November 2026 printable calendar](/november-calendars.html).
 
-More of Monday's puzzles: [Mini Crossword hints](/news/nyt-mini-crossword-answers-november-2-2026/), [Wordle hints](/news/wordle-hint-answer-today-november-2-2026-1962/), [Connections hints](/news/nyt-connections-hints-answers-november-2-2026-1240/), [Strands hints](/news/nyt-strands-hints-answers-november-2-2026-974/), [Spelling Bee hints](/news/nyt-spelling-bee-hints-answers-november-2-2026/) and [Pips hints](/news/nyt-pips-hints-answers-november-2-2026/). Sunday's grid is in our [Midi answers for Nov. 1](/news/nyt-midi-crossword-answers-november-1-2026/).
+More of Monday's puzzles: [Mini Crossword hints](/news/nyt-mini-crossword-answers-november-2-2026/), [Wordle hints](/news/wordle-hint-answer-today-november-2-2026-1962/), [Connections hints](/news/nyt-connections-hints-answers-november-2-2026-1240/), [Strands hints](/news/topic/nyt-strands/), [Spelling Bee hints](/news/nyt-spelling-bee-hints-answers-november-2-2026/) and [Pips hints](/news/nyt-pips-hints-answers-november-2-2026/). Sunday's grid is in our [Midi answers for Nov. 1](/news/nyt-midi-crossword-answers-november-1-2026/).
 
 ## Today's NYT Midi answers (spoilers)
 
