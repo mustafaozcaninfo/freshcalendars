@@ -1,13 +1,7 @@
 {
- "generatedAt": "2026-11-28T17:33:07.768Z",
+ "generatedAt": "2026-11-29T09:14:44.478Z",
  "site": "https://freshcalendars.com/",
  "daily": [
-  {
-   "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
-   "Clicks": 2,
-   "Date": "/Date(1753660800000)/",
-   "Impressions": 12054
-  },
   {
    "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
    "Clicks": 5,
@@ -2923,6 +2917,12 @@
    "Clicks": 1103,
    "Date": "/Date(1795651200000)/",
    "Impressions": 76673
+  },
+  {
+   "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+   "Clicks": 684,
+   "Date": "/Date(1795737600000)/",
+   "Impressions": 57022
   }
  ],
  "queries": [
@@ -4415,19 +4415,19 @@
    "ctr": 0.02857142857142857
   },
   {
-   "key": "snl 11/14/26",
-   "clicks": 1,
-   "impressions": 69,
-   "posW": 276,
-   "position": 4,
-   "ctr": 0.014492753623188406
-  },
-  {
    "key": "focker in law release",
    "clicks": 1,
    "impressions": 69,
    "posW": 345,
    "position": 5,
+   "ctr": 0.014492753623188406
+  },
+  {
+   "key": "snl 11/14/26",
+   "clicks": 1,
+   "impressions": 69,
+   "posW": 276,
+   "position": 4,
    "ctr": 0.014492753623188406
   },
   {
@@ -4495,14 +4495,6 @@
    "ctr": 0.046875
   },
   {
-   "key": "fall time change 2026 november",
-   "clicks": 2,
-   "impressions": 63,
-   "posW": 252,
-   "position": 4,
-   "ctr": 0.031746031746031744
-  },
-  {
    "key": "when is the day of the dead 2026",
    "clicks": 2,
    "impressions": 63,
@@ -4511,12 +4503,12 @@
    "ctr": 0.031746031746031744
   },
   {
-   "key": "2027 calendar with weeks",
-   "clicks": 5,
+   "key": "fall time change 2026 november",
+   "clicks": 2,
    "impressions": 63,
-   "posW": 223,
-   "position": 3.5396825396825395,
-   "ctr": 0.07936507936507936
+   "posW": 252,
+   "position": 4,
+   "ctr": 0.031746031746031744
   },
   {
    "key": "light up night pittsburgh 2026",
@@ -4535,14 +4527,6 @@
    "ctr": 0.015873015873015872
   },
   {
-   "key": "meijer thanksgiving hours 2026",
-   "clicks": 2,
-   "impressions": 63,
-   "posW": 189,
-   "position": 3,
-   "ctr": 0.031746031746031744
-  },
-  {
    "key": "connections november 26",
    "clicks": 2,
    "impressions": 63,
@@ -4551,12 +4535,12 @@
    "ctr": 0.031746031746031744
   },
   {
-   "key": "connections november 24",
+   "key": "meijer thanksgiving hours 2026",
    "clicks": 2,
-   "impressions": 62,
-   "posW": 434,
-   "position": 7,
-   "ctr": 0.03225806451612903
+   "impressions": 63,
+   "posW": 189,
+   "position": 3,
+   "ctr": 0.031746031746031744
   },
   {
    "key": "is tj maxx open on thanksgiving",
@@ -4564,6 +4548,14 @@
    "impressions": 62,
    "posW": 124,
    "position": 2,
+   "ctr": 0.03225806451612903
+  },
+  {
+   "key": "connections november 24",
+   "clicks": 2,
+   "impressions": 62,
+   "posW": 434,
+   "position": 7,
    "ctr": 0.03225806451612903
   },
   {
@@ -4663,19 +4655,19 @@
    "ctr": 0.03773584905660377
   },
   {
-   "key": "kohls black friday 2026 hours",
-   "clicks": 2,
-   "impressions": 53,
-   "posW": 159,
-   "position": 3,
-   "ctr": 0.03773584905660377
-  },
-  {
    "key": "connections november 26 2026",
    "clicks": 2,
    "impressions": 53,
    "posW": 318,
    "position": 6,
+   "ctr": 0.03773584905660377
+  },
+  {
+   "key": "kohls black friday 2026 hours",
+   "clicks": 2,
+   "impressions": 53,
+   "posW": 159,
+   "position": 3,
    "ctr": 0.03773584905660377
   },
   {
@@ -4855,19 +4847,19 @@
    "ctr": 0.07894736842105263
   },
   {
-   "key": "tesco christmas delivery slots 2026 early access",
-   "clicks": 2,
-   "impressions": 38,
-   "posW": 152,
-   "position": 4,
-   "ctr": 0.05263157894736842
-  },
-  {
    "key": "day of the dead 2026 dates",
    "clicks": 2,
    "impressions": 38,
    "posW": 114,
    "position": 3,
+   "ctr": 0.05263157894736842
+  },
+  {
+   "key": "tesco christmas delivery slots 2026 early access",
+   "clicks": 2,
+   "impressions": 38,
+   "posW": 152,
+   "position": 4,
    "ctr": 0.05263157894736842
   },
   {
@@ -4917,6 +4909,14 @@
    "posW": 140,
    "position": 4,
    "ctr": 0.05714285714285714
+  },
+  {
+   "key": "2027 calendar with weeks",
+   "clicks": 3,
+   "impressions": 34,
+   "posW": 136,
+   "position": 4,
+   "ctr": 0.08823529411764706
   },
   {
    "key": "black friday ads 2026 date",
@@ -5021,6 +5021,14 @@
    "posW": 29,
    "position": 1,
    "ctr": 0.20689655172413793
+  },
+  {
+   "key": "2028 calendar printable free",
+   "clicks": 2,
+   "impressions": 29,
+   "posW": 145,
+   "position": 5,
+   "ctr": 0.06896551724137931
   },
   {
    "key": "2027 calendar week numbers",
@@ -5175,14 +5183,6 @@
    "ctr": 0.16666666666666666
   },
   {
-   "key": "tesco christmas delivery slots 2026 booking dates",
-   "clicks": 2,
-   "impressions": 18,
-   "posW": 54,
-   "position": 3,
-   "ctr": 0.1111111111111111
-  },
-  {
    "key": "federal pay calendar 2027",
    "clicks": 2,
    "impressions": 18,
@@ -5191,11 +5191,11 @@
    "ctr": 0.1111111111111111
   },
   {
-   "key": "when do the new governors take office",
+   "key": "tesco christmas delivery slots 2026 booking dates",
    "clicks": 2,
    "impressions": 18,
-   "posW": 36,
-   "position": 2,
+   "posW": 54,
+   "position": 3,
    "ctr": 0.1111111111111111
   },
   {
@@ -5204,6 +5204,14 @@
    "impressions": 18,
    "posW": 108,
    "position": 6,
+   "ctr": 0.1111111111111111
+  },
+  {
+   "key": "when do the new governors take office",
+   "clicks": 2,
+   "impressions": 18,
+   "posW": 36,
+   "position": 2,
    "ctr": 0.1111111111111111
   },
   {
@@ -5316,14 +5324,6 @@
    "impressions": 13,
    "posW": 13,
    "position": 1,
-   "ctr": 0.23076923076923078
-  },
-  {
-   "key": "veterans day free meals restaurants",
-   "clicks": 3,
-   "impressions": 13,
-   "posW": 39,
-   "position": 3,
    "ctr": 0.23076923076923078
   }
  ],
@@ -7060,24 +7060,6 @@
  "crawl": [
   {
    "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
-   "AllOtherCodes": 78,
-   "BlockedByRobotsTxt": 0,
-   "Code2xx": 789,
-   "Code301": 125,
-   "Code302": 60,
-   "Code4xx": 36,
-   "Code5xx": 3,
-   "ConnectionTimeout": 0,
-   "ContainsMalware": 0,
-   "CrawledPages": 6310,
-   "CrawlErrors": 82,
-   "Date": "/Date(1793232000000)/",
-   "DnsFailures": 0,
-   "InIndex": 809,
-   "InLinks": 333
-  },
-  {
-   "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
    "AllOtherCodes": 83,
    "BlockedByRobotsTxt": 0,
    "Code2xx": 1119,
@@ -7597,6 +7579,24 @@
    "DnsFailures": 0,
    "InIndex": 5147,
    "InLinks": 443
+  },
+  {
+   "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+   "AllOtherCodes": 635,
+   "BlockedByRobotsTxt": 111,
+   "Code2xx": 5752,
+   "Code301": 244,
+   "Code302": 58,
+   "Code4xx": 78,
+   "Code5xx": 1,
+   "ConnectionTimeout": 0,
+   "ContainsMalware": 0,
+   "CrawledPages": 8912,
+   "CrawlErrors": 74,
+   "Date": "/Date(1795824000000)/",
+   "DnsFailures": 0,
+   "InIndex": 5174,
+   "InLinks": 451
   }
  ],
  "failed": []
