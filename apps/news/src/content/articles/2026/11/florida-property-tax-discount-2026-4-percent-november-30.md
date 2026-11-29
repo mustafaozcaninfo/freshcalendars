@@ -71,7 +71,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [la-county-property-tax-due-dates-2026-27-december-10, kentucky-property-tax-2026-face-amount-december-31-penalty-dates, south-carolina-property-tax-due-january-15-2027-penalty-dates]
+related: [la-county-property-tax-due-dates-2026-27-december-10, utah-property-tax-due-november-30-2026-late-penalty, south-carolina-property-tax-due-january-15-2027-penalty-dates]
 downloads:
   - group: "Florida Property Tax 2026 printables"
     title: "Florida Property Tax 2026: Discount Dates and Amounts"
