@@ -3,6 +3,7 @@ title: "SCHSL Football State Championships 2026: Dec. 4-5 Kickoff Times"
 description: "The South Carolina High School League (SCHSL) plays six football finals Dec. 4-5 at S.C. State's Dawson Stadium. Every class and kickoff, plus a printable."
 type: news
 publishedAt: "2026-11-23T06:00:00-05:00"
+updatedAt: "2026-11-30T07:24:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["schsl football state championship 2026", "sc high school football state championship schedule", "schsl state championship times", "south carolina state championship football 2026 orangeburg"]
@@ -22,7 +23,7 @@ summary:
   - "The South Carolina High School League (SCHSL) lists six football state finals for Friday and Saturday, Dec. 4-5, 2026, at Oliver C. Dawson Stadium at South Carolina State University in Orangeburg."
   - "The first kickoff is Class 1A Division II at noon ET on Dec. 4; the last is Class 5A at 8 p.m. ET on Dec. 5."
   - "Class 5A has one final in 2026; in 2025 it had two divisions. The Lower State team is the home team in every final."
-  - "Matchups are not set until the semifinals are played. Ticket prices and the purchase link are not yet confirmed."
+  - "The six matchups are set: Lamar vs. Cross, Southside Christian vs. Marlboro County, Clover vs. Hilton Head, Bamberg-Ehrhardt vs. Fairfield Central, Oceanside vs. Daniel and Dutch Fork vs. Ridge View. Ticket prices are not yet confirmed; SCHSL points to two GoFan pages."
 faq:
   - q: "What time do the SCHSL football state finals start?"
     a: "The first game is Class 1A Division II at noon ET on Friday, Dec. 4, 2026. The last is Class 5A at 8 p.m. ET on Saturday, Dec. 5."
@@ -30,15 +31,17 @@ faq:
     a: "At South Carolina State University, Oliver C. Dawson Stadium, 300 College Avenue, Orangeburg, SC 29115, according to SCHSL's championship hub."
   - q: "How can fans watch the SCHSL finals?"
     a: "SCHSL lists the National Federation of State High School Associations (NFHS) Network as the broadcaster and says streaming availability and any subscription requirements are set by the broadcaster."
+  - q: "Who is playing in the SCHSL football state championships 2026?"
+    a: "Friday: Lamar vs. Cross (1A Division II), Southside Christian vs. Marlboro County (2A), Clover vs. Hilton Head (4A). Saturday: Bamberg-Ehrhardt vs. Fairfield Central (1A Division I), Oceanside vs. Daniel (3A), Dutch Fork vs. Ridge View (5A)."
   - q: "How much are SCHSL state championship tickets?"
-    a: "SCHSL's 2026 hub says ticket prices and the purchase link have not yet been confirmed. In 2024, SCHSL listed tickets at $15 through GoFan."
+    a: "SCHSL's hub says prices are shown on its official GoFan event pages, and no price could be read for 2026. In 2024, SCHSL listed tickets at $15 through GoFan."
   - q: "Who is the home team in the SCHSL finals?"
     a: "SCHSL says the Lower State representative is the home team for each final."
 sources:
   - title: "2026 Football State Championships Hub"
-    url: "https://schsl.org/archives/20291"
+    url: "https://www.schsl.org/archives/20291"
     publisher: "South Carolina High School League"
-    date: "2026-11-09"
+    date: "2026-11-28"
   - title: "South Carolina High School Football Playoff Brackets 2026: First-Round Matchups and State Championship Schedule"
     url: "https://www.si.com/high-school/south-carolina/south-carolina-high-school-football-playoff-brackets-2026-first-round-matchups-and-state-championship-schedule-01m6hx0zchrf"
     publisher: "Sports Illustrated"
@@ -83,52 +86,51 @@ assets:
     group: schsl-football-state-championships-2026
     title: "SCHSL Football State Championships 2026 Game Schedule"
     subtitle: "Oliver C. Dawson Stadium, Orangeburg: Dec. 4-5"
-    note: "Source: South Carolina High School League, 2026 Football State Championships Hub (updated Nov. 9, 2026), with Sports Illustrated, Nov. 4, 2026. Times are Eastern; Central and Pacific are computed by Fresh Calendars."
-    description: "Printable schedule of the six SCHSL football state finals on Dec. 4-5, 2026, with ET, CT and PT times and blank lines for the matchups and scores."
-    alt: "Printable schedule of the six SCHSL football state finals at South Carolina State University with Eastern, Central and Pacific times and blank lines for the teams"
+    note: "Source: South Carolina High School League, 2026 Football State Championships Hub (updated Nov. 28, 2026). Times are Eastern; Central and Pacific are computed by Fresh Calendars."
+    description: "Printable schedule of the six SCHSL football state finals on Dec. 4-5, 2026, with ET, CT and PT times, the six matchups and lines for the winner and final score."
+    alt: "Printable schedule of the six SCHSL football state finals at South Carolina State University with Eastern, Central and Pacific times, the six matchups and lines for the winner and final score"
     data:
-      pick: "Teams and score"
+      pick: "Winner and score"
       layout: days
       events:
-        - { start: "2026-12-04T12:00-05:00", title: "Class 1A, Division II", detail: "Oliver C. Dawson Stadium", stream: "NFHS Network", airing: eastern, src: 1, quote: ["December 4–5, 2026", "12:00 PM Class 1A, Division II"] }
-        - { start: "2026-12-04T16:00-05:00", title: "Class 2A", detail: "Oliver C. Dawson Stadium", stream: "NFHS Network", airing: eastern, src: 1, quote: ["December 4–5, 2026", "4:00 PM Class 2A"] }
-        - { start: "2026-12-04T20:00-05:00", title: "Class 4A", detail: "Oliver C. Dawson Stadium", stream: "NFHS Network", airing: eastern, src: 1, quote: ["December 4–5, 2026", "8:00 PM Class 4A"] }
-        - { start: "2026-12-05T12:00-05:00", title: "Class 1A, Division I", detail: "Oliver C. Dawson Stadium", stream: "NFHS Network", airing: eastern, src: 1, quote: ["December 4–5, 2026", "12:00 PM Class 1A, Division I"] }
-        - { start: "2026-12-05T16:00-05:00", title: "Class 3A", detail: "Oliver C. Dawson Stadium", stream: "NFHS Network", airing: eastern, src: 1, quote: ["December 4–5, 2026", "4:00 PM Class 3A"] }
-        - { start: "2026-12-05T20:00-05:00", title: "Class 5A", detail: "Oliver C. Dawson Stadium", stream: "NFHS Network", airing: eastern, src: 1, quote: ["December 4–5, 2026", "8:00 PM Class 5A"] }
-      fill: { title: "Matchups once the semifinals are done", labels: ["Finalists", "Where I am watching"] }
+        - { start: "2026-12-04T12:00-05:00", title: "Class 1A, Division II: Lamar vs. Cross", detail: "Oliver C. Dawson Stadium", stream: "NFHS Network", airing: eastern, src: 1, quote: ["December 4–5, 2026", "12:00 PM Class 1A, Division II", "Lamar vs. Cross"] }
+        - { start: "2026-12-04T16:00-05:00", title: "Class 2A: Southside Christian vs. Marlboro County", detail: "Oliver C. Dawson Stadium", stream: "NFHS Network", airing: eastern, src: 1, quote: ["December 4–5, 2026", "4:00 PM Class 2A", "Southside Christian vs. Marlboro County"] }
+        - { start: "2026-12-04T20:00-05:00", title: "Class 4A: Clover vs. Hilton Head", detail: "Oliver C. Dawson Stadium", stream: "NFHS Network", airing: eastern, src: 1, quote: ["December 4–5, 2026", "8:00 PM Class 4A", "Clover vs. Hilton Head"] }
+        - { start: "2026-12-05T12:00-05:00", title: "Class 1A, Division I: Bamberg-Ehrhardt vs. Fairfield Central", detail: "Oliver C. Dawson Stadium", stream: "NFHS Network", airing: eastern, src: 1, quote: ["December 4–5, 2026", "12:00 PM Class 1A, Division I", "Bamberg-Ehrhardt vs. Fairfield Central"] }
+        - { start: "2026-12-05T16:00-05:00", title: "Class 3A: Oceanside vs. Daniel", detail: "Oliver C. Dawson Stadium", stream: "NFHS Network", airing: eastern, src: 1, quote: ["December 4–5, 2026", "4:00 PM Class 3A", "Oceanside vs. Daniel"] }
+        - { start: "2026-12-05T20:00-05:00", title: "Class 5A: Dutch Fork vs. Ridge View", detail: "Oliver C. Dawson Stadium", stream: "NFHS Network", airing: eastern, src: 1, quote: ["December 4–5, 2026", "8:00 PM Class 5A", "Dutch Fork vs. Ridge View"] }
+      fill: { title: "Game notes", labels: ["Winner", "Final score"] }
       unconfirmed:
-        - { label: "Matchups in all six finals", why: "not decided until the state semifinals are played" }
-        - { label: "Ticket prices and purchase link", why: "not yet confirmed on SCHSL's hub" }
-        - { label: "Parking and bag policy", why: "not yet announced" }
+        - { label: "Ticket prices", why: "not yet confirmed; SCHSL lists them on its GoFan event pages" }
+        - { label: "Parking and bag policy", why: "SCHSL will post them once confirmed" }
 downloads:
   - group: "SCHSL Football State Championships 2026 Game Schedule printables"
     title: "SCHSL Football State Championships 2026 Game Schedule"
-    description: "Printable schedule of the six SCHSL football state finals on Dec. 4-5, 2026, with ET, CT and PT times and blank lines for the matchups and scores."
+    description: "Printable schedule of the six SCHSL football state finals on Dec. 4-5, 2026, with ET, CT and PT times, the six matchups and lines for the winner and final score."
     preview: ../../../../assets/news/schsl-football-state-championships-2026/schsl-football-state-championships-2026-game-schedule.png
-    alt: "Printable schedule of the six SCHSL football state finals at South Carolina State University with Eastern, Central and Pacific times and blank lines f"
+    alt: "Printable schedule of the six SCHSL football state finals at South Carolina State University with Eastern, Central and Pacific times, the six matchups"
     pdf: "/news/downloads/schsl-football-state-championships-2026/schsl-football-state-championships-2026-game-schedule.pdf"
     png: "/news/downloads/schsl-football-state-championships-2026/schsl-football-state-championships-2026-game-schedule.png"
     pages: 1
 draft: false
 ---
 
-**The South Carolina High School League (SCHSL) plays its six football state championship games on Friday and Saturday, Dec. 4-5, 2026, at Oliver C. Dawson Stadium at South Carolina State University in Orangeburg, according to its 2026 Football State Championships Hub.** Class 1A Division II kicks off the series at noon ET on Dec. 4 and Class 5A closes it at 8 p.m. ET on Dec. 5. No matchup is set yet.
+**The South Carolina High School League (SCHSL) plays six football state finals on Friday and Saturday, Dec. 4-5, 2026, at Oliver C. Dawson Stadium at South Carolina State University in Orangeburg: Lamar vs. Cross, Southside Christian vs. Marlboro County and Clover vs. Hilton Head on Friday, then Bamberg-Ehrhardt vs. Fairfield Central, Oceanside vs. Daniel and Dutch Fork vs. Ridge View on Saturday, according to its 2026 Football State Championships Hub (updated Nov. 28).** Class 1A Division II kicks off the series at noon ET on Dec. 4 and Class 5A closes it at 8 p.m. ET on Dec. 5.
 
 ## SCHSL football state championship schedule 2026
 
 SCHSL's hub lists the times in Eastern Time, and Sports Illustrated printed the same times on Nov. 4, 2026. Central Time (CT) and Pacific Time (PT) are one and three hours earlier. The hub gives the venue as South Carolina State University, Oliver C. Dawson Stadium, 300 College Avenue, Orangeburg, SC 29115.
 
-| Day | Kickoff (ET) | CT | PT | Class |
-|---|---|---|---|---|
-| Fri., Dec. 4 | 12 p.m. | 11 a.m. | 9 a.m. | 1A, Division II |
-| Fri., Dec. 4 | 4 p.m. | 3 p.m. | 1 p.m. | 2A |
-| Fri., Dec. 4 | 8 p.m. | 7 p.m. | 5 p.m. | 4A |
-| Sat., Dec. 5 | 12 p.m. | 11 a.m. | 9 a.m. | 1A, Division I |
-| Sat., Dec. 5 | 4 p.m. | 3 p.m. | 1 p.m. | 3A |
-| Sat., Dec. 5 | 8 p.m. | 7 p.m. | 5 p.m. | 5A |
+| Day | Kickoff (ET) | CT | PT | Class | Matchup |
+|---|---|---|---|---|---|
+| Fri., Dec. 4 | 12 p.m. | 11 a.m. | 9 a.m. | 1A, Division II | Lamar vs. Cross |
+| Fri., Dec. 4 | 4 p.m. | 3 p.m. | 1 p.m. | 2A | Southside Christian vs. Marlboro County |
+| Fri., Dec. 4 | 8 p.m. | 7 p.m. | 5 p.m. | 4A | Clover vs. Hilton Head |
+| Sat., Dec. 5 | 12 p.m. | 11 a.m. | 9 a.m. | 1A, Division I | Bamberg-Ehrhardt vs. Fairfield Central |
+| Sat., Dec. 5 | 4 p.m. | 3 p.m. | 1 p.m. | 3A | Oceanside vs. Daniel |
+| Sat., Dec. 5 | 8 p.m. | 7 p.m. | 5 p.m. | 5A | Dutch Fork vs. Ridge View |
 
-Matchups are decided in the semifinals. SCHSL says the Lower State representative is the home team for each final. The semifinal date is not in the sources used here.
+The hub does not say which team is home in each game; it says the Lower State representative is the home team for each final.
 
 ## How many SCHSL finals are there in 2026?
 
@@ -149,10 +151,10 @@ SCHSL's football page lists two press conferences on Tuesday, Dec. 1, 2026. The 
 
 ## SCHSL championship tickets and how to watch
 
-SCHSL's 2026 hub says ticket prices and the event-specific purchase link have not yet been confirmed. In 2024, SCHSL listed tickets at $15 through GoFan; that is last cycle's price, not 2026's. Parking and the bag policy are not yet announced.
+SCHSL's 2026 hub says ticket prices, availability and any purchase conditions are displayed on its official GoFan event pages: [Friday's games](https://gofan.co/event/7098990?schoolId=SCHSL) and [Saturday's games](https://gofan.co/event/7098994?schoolId=SCHSL). A 2026 price is not yet confirmed here. In 2024, SCHSL listed tickets at $15 through GoFan; that is the 2024 price, not 2026's. Parking, the bag policy and entry details are not yet announced; the hub says they will be posted once confirmed.
 
-The hub lists the National Federation of State High School Associations (NFHS) Network as the broadcaster and says streaming availability and any subscription requirements are determined by the broadcaster. The NFHS Network lists the six games with teams to be announced.
+The hub lists the National Federation of State High School Associations (NFHS) Network as the broadcaster and says streaming availability and any subscription requirements are determined by the broadcaster.
 
 ## Free SCHSL state finals printable
 
-The printable lists all six finals with ET, CT and PT times and blank lines for the finalists. Mark the dates on the [December 2026 printable calendar](/december-calendars.html) and the playoff weeks on the [November 2026 printable calendar](/november-calendars.html). Other states' final dates are in our [state-by-state list of high school football championships](/news/high-school-football-state-championships-2026-dates-by-state/), Georgia's in the [Georgia High School Association (GHSA) finals story](/news/ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium/) and Tennessee's in the [Tennessee Secondary School Athletic Association (TSSAA) BlueCross Bowl story](/news/tssaa-bluecross-bowl-2026-schedule-chattanooga-kickoff-times/).
+The printable lists all six finals with ET, CT and PT times, the matchup in each game and lines for the winner and final score. Mark the dates on the [December 2026 printable calendar](/december-calendars.html) and the playoff weeks on the [November 2026 printable calendar](/november-calendars.html). Other states' final dates are in our [state-by-state list of high school football championships](/news/high-school-football-state-championships-2026-dates-by-state/), Georgia's in the [Georgia High School Association (GHSA) finals story](/news/ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium/) and Tennessee's in the [Tennessee Secondary School Athletic Association (TSSAA) BlueCross Bowl story](/news/tssaa-bluecross-bowl-2026-schedule-chattanooga-kickoff-times/).
