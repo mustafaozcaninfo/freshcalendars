@@ -154,7 +154,7 @@ The semifinals and the title game come after the window closes. Players on those
 
 In the 2026 cycle there was one. CBS Sports reported that "players participating in a postseason game on or after Jan. 12 will have an opportunity to initiate the notification process to enter the transfer portal during a consecutive five-day period beginning the day after the player's final postseason contest." That was the 2026 rule. The 2027 version is not yet announced, and the Oct. 7 NCAA release does not mention an exception.
 
-## What is not yet announced
+## What the NCAA has not announced for 2027
 
 - The opening and closing times of day.
 - The 2027 postseason exception for players whose teams are still playing.

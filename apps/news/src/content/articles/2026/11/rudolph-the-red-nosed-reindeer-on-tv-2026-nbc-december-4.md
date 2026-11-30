@@ -24,12 +24,12 @@ assets:
     data:
       pick: "Watching?"
       events:
-        - { start: "2026-12-03T20:00-05:00", title: "How the Grinch Stole Christmas (animated)", channel: "NBC", airing: eastern, src: 1, quote: "Thursday, Dec. 3, 8-8:30 p.m. (encore on Dec. 25 at 8 p.m.)" }
+        - { start: "2026-12-03T20:00-05:00", title: "The animated Grinch special", channel: "NBC", airing: eastern, src: 1, quote: "Thursday, Dec. 3, 8-8:30 p.m. (encore on Dec. 25 at 8 p.m.)" }
         - { start: "2026-12-03T20:30-05:00", title: "Frosty the Snowman", channel: "NBC", airing: eastern, src: 1, quote: "Thursday, Dec. 3, 8:30-9 p.m. (encore on Dec. 16 at 8 p.m.)" }
         - { start: "2026-12-04T20:00-05:00", title: "Rudolph the Red-Nosed Reindeer", detail: "First airing, 8-9:15 p.m.", channel: "NBC", airing: eastern, src: 1, quote: "Friday, Dec. 4, 8-9:15 p.m. (encore on Dec. 17 at 8 p.m.)" }
         - { start: "2026-12-16T20:00-05:00", title: "Encore: Frosty the Snowman", channel: "NBC", airing: eastern, src: 1, quote: "Thursday, Dec. 3, 8:30-9 p.m. (encore on Dec. 16 at 8 p.m.)" }
         - { start: "2026-12-17T20:00-05:00", title: "Encore: Rudolph the Red-Nosed Reindeer", channel: "NBC", airing: eastern, src: 1, quote: "Friday, Dec. 4, 8-9:15 p.m. (encore on Dec. 17 at 8 p.m.)" }
-        - { start: "2026-12-25T20:00-05:00", title: "Encore: How the Grinch Stole Christmas (animated)", channel: "NBC", airing: eastern, src: 1, quote: "Thursday, Dec. 3, 8-8:30 p.m. (encore on Dec. 25 at 8 p.m.)" }
+        - { start: "2026-12-25T20:00-05:00", title: "Encore: the animated Grinch special", channel: "NBC", airing: eastern, src: 1, quote: "Thursday, Dec. 3, 8-8:30 p.m. (encore on Dec. 25 at 8 p.m.)" }
       unconfirmed:
         - { label: "A streaming service or date for Rudolph in 2026", why: "NBC's pages name none" }
 hero:
