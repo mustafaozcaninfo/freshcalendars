@@ -66,7 +66,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [winter-fuel-payment-2026-dates-amounts-35000-threshold, cold-weather-payment-2026-27-dates-25-pounds-who-gets-it, uk-budget-2026-date-wednesday-28-october-what-time]
+related: [winter-fuel-payment-2026-dates-amounts-35000-threshold, fuel-duty-december-2026-no-rise-1-december-cut-to-july-2027, uk-budget-2026-date-wednesday-28-october-what-time]
 assets:
   overlay: true
   kicker: "Energy price cap · 25 Nov. 2026"

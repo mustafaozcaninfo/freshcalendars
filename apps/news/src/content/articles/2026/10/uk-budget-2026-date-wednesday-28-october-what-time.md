@@ -71,7 +71,7 @@ internalLinks:
     label: "2026 UK holiday list"
   - href: "/printable-yearly-calendar.html"
     label: "2026 printable yearly calendar"
-related: [scottish-budget-2027-28-december-3-2026-income-tax-bands, national-living-wage-april-2027-13-21-rates-by-age, uk-tax-year-2027-28-key-dates]
+related: [scottish-budget-2027-28-december-3-2026-income-tax-bands, national-living-wage-april-2027-13-21-rates-by-age, fuel-duty-december-2026-no-rise-1-december-cut-to-july-2027]
 assets:
   overlay: true
   kicker: "UK Budget · Wed. 28 Oct. 2026"
