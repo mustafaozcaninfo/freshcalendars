@@ -3,6 +3,7 @@ title: "Niagara Winter Festival of Lights 2026-27: 27 Fireworks Nights"
 description: "The Niagara Falls Winter Festival of Lights runs Nov. 14, 2026 to Jan. 10, 2027, with 5-minute fireworks at 8 p.m. on 27 nights. Table and printable."
 type: explainer
 publishedAt: "2026-11-05T13:09:00-05:00"
+updatedAt: "2026-11-29T23:26:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["winter festival of lights 2026", "niagara falls fireworks schedule 2026", "niagara falls fireworks tonight", "winter festival of lights niagara falls 2026 dates"]
@@ -54,6 +55,10 @@ sources:
     url: "https://www.niagaraparks.com/parking-and-transportation/wego-niagara-falls-bus/"
     publisher: "Niagara Parks"
     date: "2026-11-05"
+  - title: "2026 WEGO Schedule Fall-Winter Timetables and Map (as of Nov. 2026)"
+    url: "https://www.niagaraparks.com/wp-content/uploads/2026/11/2026_WEGO_Schedule_Fall-Winter-Timetables-and-Map-as-of-Nov-2026.pdf"
+    publisher: "Niagara Parks"
+    date: "2026-11-29"
 internalLinks:
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
@@ -122,7 +127,7 @@ The festival's schedule section lists three runs of fireworks, and says "all sho
 | Jan. 8 and 9, 2027 | Fri., Jan. 8 and Sat., Jan. 9 | 2 |
 | Total 8 p.m. shows | | 27 |
 
-The counts are our calculation from the organizer's dates. Nov. 14 is a Saturday, so there is no Friday show on the first weekend. The organizer also lists an additional show on Dec. 31 at midnight that lasts 9 minutes, which brings the season to 28 shows. Niagara Falls Tourism's separate fireworks page says the festival show lasts 5 minutes and gives no dates.
+The counts are our calculation from the organizer's dates. Nov. 14 is a Saturday, so there is no Friday show on the first weekend. The organizer also lists an additional show on Dec. 31 at midnight that lasts 9 minutes, which brings the season to 28 shows. Niagara Falls Tourism's separate fireworks page gives no winter dates and describes the general fireworks series, so the festival page's schedule is the one to follow.
 
 ## Niagara Falls fireworks schedule, night by night
 
@@ -192,7 +197,17 @@ The festival recommends parking at your hotel and walking the illumination route
 | WeGo adult pass | $16.00 for 24 hours, $20.00 for 48 hours |
 | WeGo child pass | $12.00 for 24 hours, $16.00 for 48 hours |
 
-Niagara Parks says Rapidsview (Lot C) closes for the winter and that no Niagara Parks lot allows overnight parking. WeGo prices include tax, and the service runs year-round. Festival-night parking rates at Lot A and a WeGo schedule for festival nights are not published on the pages we read.
+Niagara Parks says Rapidsview (Lot C) closes for the winter and that no Niagara Parks lot allows overnight parking. WeGo prices include tax, and the service runs year-round. Festival-night parking rates at Lot A are not published on the pages we read.
+
+Niagara Parks' fall-winter WeGo timetable ("as of Nov. 2026"), whose tables are headed "November 1, 2026 to April 3, 2027," lists buses every 30 minutes on the Blue Line and both directions of the Green Line. The last buses run around and just after the 8 p.m. fireworks:
+
+| Line | Last bus at Table Rock Centre | Last bus ends at |
+|---|---|---|
+| 602 Blue Line | 8:05 p.m. | Rapidsview, 8:45 p.m. |
+| 603 Green Line northbound | 8:07 p.m. | Whirlpool Aero Car, 8:30 p.m. |
+| 603 Green Line southbound | 8:50 p.m. | Rapidsview, 9:00 p.m. |
+
+A visitor who stays for the light displays after about 9 p.m., or for the midnight show on Dec. 31, needs another way back, because the timetable lists no later bus.
 
 ## Festival of Lights dates to save in your calendar
 
