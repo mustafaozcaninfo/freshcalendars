@@ -3,7 +3,7 @@ title: "ACA Open Enrollment 2027: Nov. 1 to Jan. 15, Dec. 15 Deadline"
 description: "Affordable Care Act (ACA) open enrollment for 2027 runs Nov. 1 to Jan. 15. Enroll by Dec. 15 for Jan. 1 coverage. Why a court blocked a shorter window."
 type: news
 publishedAt: "2026-10-19T10:20:00-04:00"
-updatedAt: "2026-11-04T19:20:00-05:00"
+updatedAt: "2026-11-29T23:26:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["ACA open enrollment 2027", "Obamacare open enrollment 2026", "HealthCare.gov open enrollment dates", "open enrollment deadline December 15", "marketplace open enrollment January 15"]
@@ -97,7 +97,7 @@ After Jan. 15 you can enroll only with a Special Enrollment Period, which requir
 
 In June 2025 CMS finalized the Marketplace Integrity and Affordability rule. Among other changes, it required every marketplace to end open enrollment by Dec. 31 and cap it at nine weeks starting with 2027 plans, which would have meant a Dec. 15 close on HealthCare.gov.
 
-Cities and advocacy groups sued. In June 2026 the U.S. District Court for the District of Maryland vacated that open-enrollment provision, along with several others, in City of Columbus v. Kennedy, according to the Georgetown Law Health Care Litigation Tracker. HealthCare.gov now lists the familiar Nov. 1 to Jan. 15 window. The administration has appealed to the Fourth Circuit (No. 26-1938), which set oral argument for Oct. 30, 2026, according to the tracker. That date has passed, and this story has no report on the argument. No stay of the lower court's order had been issued as of Oct. 26, and HealthCare.gov still lists Jan. 15 as the last day.
+Cities and advocacy groups sued. In June 2026 the U.S. District Court for the District of Maryland vacated that open-enrollment provision, along with several others, in City of Columbus v. Kennedy, according to the Georgetown Law Health Care Litigation Tracker. HealthCare.gov now lists the familiar Nov. 1 to Jan. 15 window. The administration has appealed to the Fourth Circuit (No. 26-1938), which is in briefing, according to the tracker as last updated Oct. 26, 2026. The tracker lists no argument date and no stay of the lower court's order, and HealthCare.gov still lists Jan. 15 as the last day.
 
 ## States with their own marketplaces
 
