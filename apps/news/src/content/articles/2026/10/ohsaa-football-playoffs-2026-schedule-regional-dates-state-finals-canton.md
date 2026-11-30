@@ -115,7 +115,7 @@ draft: false
 
 ## OHSAA state football championship matchups in Canton
 
-The OHSAA's Nov. 28 release set the matchups after the state semifinals on Nov. 27, with the home team listed first. Times are Ohio local time (ET), for Division I through Division Seven (VII).
+The OHSAA's Nov. 28 release (checked Nov. 29) set the matchups after the state semifinals on Nov. 27, with the home team listed first. Times are Ohio local time (ET), for Division I through Division Seven (VII).
 
 | Day | Kickoff (ET) | Division | Matchup (record) |
 |---|---|---|---|
