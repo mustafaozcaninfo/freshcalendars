@@ -3,7 +3,7 @@ title: "College Football Conference Championship Games 2026: All 10, Dec. 4-5"
 description: "College football conference championship games 2026: five on Fri., Dec. 4 and five on Sat., Dec. 5, noon to 9 p.m. ET. Table has TV, sites, a printable."
 type: news
 publishedAt: "2026-10-28T18:00:00-04:00"
-updatedAt: "2026-11-28T15:46:00-05:00"
+updatedAt: "2026-11-30T13:30:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["conference championship games 2026", "conference championship weekend 2026 schedule", "college football championship games TV 2026", "SEC championship game 2026 time"]
@@ -22,8 +22,8 @@ assets:
     columns: ["When (ET)", "Game and TV"]
     notesLabel: "My picks"
     rows:
+      - ["Dec. 4, 6 p.m.", "Conference USA title game, Liberty, CBS Sports Network"]
       - ["Dec. 4, 7 p.m.", "Sun Belt title game, ESPN"]
-      - ["Dec. 4, 7 p.m.", "Conference USA title game, CBS Sports Network (reported)"]
       - ["Dec. 4, 8 p.m.", "Big 12 title game, AT&T Stadium, ABC"]
       - ["Dec. 4, 8 p.m.", "Pac-12 title game, CBS and Paramount+"]
       - ["Dec. 4, 9 p.m.", "Mountain West title game, FOX (reported)"]
@@ -93,10 +93,10 @@ sources:
     url: "https://espnpressroom.com/us/press-releases/2026/06/2026-27-cfp-broadcast-schedule-revealed/"
     publisher: "ESPN Press Room"
     date: "2026-06-01"
-  - title: "2026 Conference USA football TV schedule announced"
-    url: "https://fbschedules.com/2026-conference-usa-football-tv-schedule-announced/"
-    publisher: "FBSchedules.com"
-    date: "2026-05-27"
+  - title: "FB: Liberty to Host Jax State in 2026 CUSA Football Championship Game"
+    url: "https://conferenceusa.com/news/2026/11/29/fb-liberty-to-host-jax-state-in-2026-cusa-football-championship-game.aspx"
+    publisher: "Conference USA"
+    date: "2026-11-28"
   - title: "Big 12 Announces Opening Slate of Football TV Selections"
     url: "https://big12sports.com/news/2026/5/27/big-12-announces-opening-slate-of-football-tv-selections.aspx"
     publisher: "Big 12 Conference"
@@ -163,8 +163,8 @@ Times are Eastern Time. Where a conference gave its time in another zone, that t
 
 | Day | Game | Kickoff (ET) | TV | Site | Status |
 |---|---|---|---|---|---|
+| Fri., Dec. 4 | [Conference USA](/news/conference-usa-championship-game-2026-liberty-jacksonville-state-time-tv/) | 6 p.m. (5 p.m. CT) | CBS Sports Network | Jacksonville State at Liberty, Williams Stadium, Lynchburg, Va. | Confirmed |
 | Fri., Dec. 4 | Sun Belt | 7 p.m. | ESPN | Division winner with the best overall conference record | Confirmed |
-| Fri., Dec. 4 | Conference USA | 7 p.m. | CBS Sports Network | Set by standings | Reported |
 | Fri., Dec. 4 | Big 12 | 8 p.m. (7 p.m. CT) | ABC | AT&T Stadium, Arlington, Texas | Confirmed |
 | Fri., Dec. 4 | Pac-12 | 8 p.m. (5 p.m. Pacific Time, PT) | CBS and Paramount+ | Home venue of the highest seed | Confirmed |
 | Fri., Dec. 4 | Mountain West | 9 p.m. (7 p.m. Mountain Time, MT) | FOX | Team with the best conference record | Reported |
@@ -174,11 +174,11 @@ Times are Eastern Time. Where a conference gave its time in another zone, that t
 | Sat., Dec. 5 | [American](/news/american-conference-championship-game-2026-date-kickoff-time-abc/) | 8 p.m. | ABC | Not named in the release | Confirmed |
 | Sat., Dec. 5 | Big Ten | 8 p.m. | FOX | Lucas Oil Stadium, Indianapolis | Confirmed |
 
-Notes on the sources: the Big 12, Pac-12, American and Sun Belt releases are all dated May 27, 2026. ESPN Press Room lists the SEC game at 4 p.m. on ABC (June 10, 2026), and NCAA.com reported the SEC details on June 1, 2026. WAFB and Saturday Down South reported on Nov. 9, 2026 that the SEC announced the 2026 game will be its last; no replacement event was named. The Big Ten announced on Sept. 24, 2026 that "Game time is set for 8:00 p.m. ET" and that the game "will be broadcast live on FOX at 8:00 p.m. ET," which makes the Big Ten row confirmed. FBSchedules reported the Mountain West game. The ACC announced in a release titled "2026 ACC Football Championship Game to kick off at noon ET on ABC" on Jan. 26, 2026, which makes the ACC row confirmed; the MAC time comes from school releases on May 27, 2026, per FBSchedules. FBSchedules (May 27, 2026) reports the Conference USA game on CBS Sports Network at 7 p.m. ET.
+Notes on the sources: the Big 12, Pac-12, American and Sun Belt releases are all dated May 27, 2026. ESPN Press Room lists the SEC game at 4 p.m. on ABC (June 10, 2026), and NCAA.com reported the SEC details on June 1, 2026. WAFB and Saturday Down South reported on Nov. 9, 2026 that the SEC announced the 2026 game will be its last; no replacement event was named. The Big Ten announced on Sept. 24, 2026 that "Game time is set for 8:00 p.m. ET" and that the game "will be broadcast live on FOX at 8:00 p.m. ET," which makes the Big Ten row confirmed. FBSchedules reported the Mountain West game. The ACC announced in a release titled "2026 ACC Football Championship Game to kick off at noon ET on ABC" on Jan. 26, 2026, which makes the ACC row confirmed; the MAC time comes from school releases on May 27, 2026, per FBSchedules. Conference USA announced on Nov. 28, 2026 that Liberty will host Jacksonville State at 6 p.m. ET on Friday, Dec. 4 at Williams Stadium in Lynchburg, Va., on CBS Sports Network, which makes that row confirmed.
 
 ## Which games are on Friday and which on Saturday?
 
-Friday, Dec. 4 has five games: Sun Belt and Conference USA at 7 p.m. ET, the Big 12 and Pac-12 at 8 p.m. ET, and the Mountain West at 9 p.m. ET. Saturday, Dec. 5 also has five: the ACC and MAC at noon ET, the SEC at 4 p.m. ET, and the American and Big Ten at 8 p.m. ET.
+Friday, Dec. 4 has five games: Conference USA at 6 p.m. ET, the Sun Belt at 7 p.m. ET, the Big 12 and Pac-12 at 8 p.m. ET, and the Mountain West at 9 p.m. ET. Saturday, Dec. 5 also has five: the ACC and MAC at noon ET, the SEC at 4 p.m. ET, and the American and Big Ten at 8 p.m. ET.
 
 The three Saturday games that send their champions straight to the playoff each have their own page with the kickoff in every U.S. time zone and a game-day printable: the [ACC Championship Game at noon ET in Charlotte](/news/acc-championship-game-2026-noon-et-abc-charlotte/), the [SEC Championship Game at 4 p.m. ET in Atlanta](/news/sec-championship-game-2026-date-kickoff-time-tv-atlanta/) and the [Big Ten Championship Game at 8 p.m. ET in Indianapolis](/news/big-ten-championship-game-2026-date-kickoff-time-fox-indianapolis/).
 
@@ -188,7 +188,7 @@ Two pairs of games share a start. On Saturday, the American on ABC and the Big T
 
 Five games have a fixed site in the reports: AT&T Stadium in Arlington (Big 12), Bank of America Stadium in Charlotte (ACC), Ford Field in Detroit (MAC), Mercedes-Benz Stadium in Atlanta (SEC) and Lucas Oil Stadium in Indianapolis (Big Ten). The other five have no fixed site.
 
-The Pac-12 plays at the home venue of the highest seed. The American's May 27, 2026 release gives the date, time and network (ABC) but names no site. The Sun Belt uses the site of the division winner with the best overall conference record, per its release. The Mountain West uses the team with the best conference record, as reported by FBSchedules. For Conference USA, the site is set by standings.
+The Pac-12 plays at the home venue of the highest seed. The American's May 27, 2026 release gives the date, time and network (ABC) but names no site. The Sun Belt uses the site of the division winner with the best overall conference record, per its release. The Mountain West uses the team with the best conference record, as reported by FBSchedules. Conference USA's game is at Liberty's Williams Stadium in Lynchburg, Va., after Liberty's 52-29 win on Nov. 28 secured hosting duties, per the conference.
 
 ## What are the 2026-27 College Football Playoff dates?
 
