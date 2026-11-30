@@ -109,7 +109,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/cyber-monday/"
     label: "When is Cyber Monday?"
-related: [costco-black-friday-2026-dates-november-27-30-pre-thanksgiving-savings-november-16, cyber-monday-2026-date-sale-start-times-by-store, costco-holiday-hours-closures-2026-2027]
+related: [costco-black-friday-2026-dates-november-27-30-pre-thanksgiving-savings-november-16, costco-december-2026-savings-book-november-16-december-20, costco-holiday-hours-closures-2026-2027]
 draft: false
 ---
 
