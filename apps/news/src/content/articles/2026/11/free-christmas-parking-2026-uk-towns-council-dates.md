@@ -55,7 +55,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, manchester-birmingham-christmas-markets-2026-dates-opening-times, black-friday-2026-uk-date-27-november-amazon-uk-sale-dates]
+related: [uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, manchester-birmingham-christmas-markets-2026-dates-opening-times, sainsburys-christmas-opening-hours-2026-boxing-day]
 draft: false
 downloads:
   - group: "Free Christmas Parking 2026 printables"

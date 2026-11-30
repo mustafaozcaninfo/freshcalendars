@@ -132,7 +132,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [uk-christmas-menus-2026-greggs-costa-starbucks-kfc, pret-christmas-menu-2026, tesco-christmas-delivery-slots-2026-booking-dates-uk-supermarkets]
+related: [uk-christmas-menus-2026-greggs-costa-starbucks-kfc, tesco-christmas-opening-hours-2026-boxing-day, tesco-christmas-delivery-slots-2026-booking-dates-uk-supermarkets]
 downloads:
   - group: "Christmas Sandwiches 2026 printables"
     title: "Christmas Sandwiches 2026: What's Confirmed"
