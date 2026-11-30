@@ -115,7 +115,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
-related: [cbs-holiday-specials-2026-schedule-kids-choice-awards-soul-train-new-years-eve, rudolph-the-red-nosed-reindeer-on-tv-2026-nbc-december-4, rockefeller-christmas-tree-2026-lighting-december-2-arrival-november-7]
+related: [how-the-grinch-stole-christmas-on-tv-2026-nbc-december-3, rudolph-the-red-nosed-reindeer-on-tv-2026-nbc-december-4, rockefeller-christmas-tree-2026-lighting-december-2-arrival-november-7]
 draft: false
 ---
 

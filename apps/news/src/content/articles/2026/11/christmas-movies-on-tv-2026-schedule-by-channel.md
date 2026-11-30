@@ -106,7 +106,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
-related: [hallmark-countdown-to-christmas-2026-schedule-printable, abc-christmas-schedule-2026-cma-country-christmas-disney-parade, charlie-brown-christmas-2026-free-apple-tv-december-12-13]
+related: [a-christmas-story-on-tv-2026-tbs-tnt-marathon-december-24, hallmark-countdown-to-christmas-2026-schedule-printable, home-alone-on-tv-2026-freeform-abc-schedule]
 draft: false
 ---
 

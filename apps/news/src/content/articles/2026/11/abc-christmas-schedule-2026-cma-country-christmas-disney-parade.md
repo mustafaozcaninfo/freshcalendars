@@ -100,7 +100,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
-related: [cma-country-christmas-2026-december-1-abc-time-host-performers, christmas-movies-on-tv-2026-schedule-by-channel, new-years-rockin-eve-2027-time-hosts-abc-disney-plus]
+related: [cma-country-christmas-2026-december-1-abc-time-host-performers, christmas-movies-on-tv-2026-schedule-by-channel, home-alone-on-tv-2026-freeform-abc-schedule]
 downloads:
   - group: "ABC Holiday TV Schedule 2026 printables"
     title: "ABC Holiday TV Schedule 2026, Nov. 25 to Dec. 31"
