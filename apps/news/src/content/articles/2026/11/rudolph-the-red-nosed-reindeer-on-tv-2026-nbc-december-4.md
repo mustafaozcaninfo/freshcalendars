@@ -1,5 +1,5 @@
 ---
-title: "Rudolph the Red-Nosed Reindeer on TV 2026: Fri., Dec. 4 at 8 p.m. on NBC"
+title: "Rudolph the Red-Nosed Reindeer on TV 2026: Dec. 4 at 8 p.m. on NBC"
 description: "Rudolph the Red-Nosed Reindeer airs Fri., Dec. 4 at 8 p.m. ET/PT on NBC, encore Dec. 17. Both airings, NBC's other classic nights and a printable card."
 type: news
 publishedAt: "2026-11-30T11:30:00-05:00"
@@ -79,6 +79,15 @@ internalLinks:
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
 related: [nbc-holiday-specials-2026-schedule-tree-lighting-december-2, christmas-movies-on-tv-2026-schedule-by-channel, charlie-brown-christmas-2026-free-apple-tv-december-12-13]
+downloads:
+  - group: "Rudolph on NBC 2026 Watch Card printables"
+    title: "Rudolph on NBC 2026 Watch Card, Dec. 4 and 17"
+    description: "Printable watch card for the six December 2026 NBC airings of Rudolph, Frosty the Snowman and the animated Grinch special, with a pick box for each."
+    preview: ../../../../assets/news/rudolph-on-tv-2026/rudolph-nbc-2026-watch-card-december-4-17.png
+    alt: "Printable 2026 watch card listing NBC's Rudolph the Red-Nosed Reindeer airings on Dec. 4 and 17 with the Frosty and Grinch specials"
+    pdf: "/news/downloads/rudolph-on-tv-2026/rudolph-nbc-2026-watch-card-december-4-17.pdf"
+    png: "/news/downloads/rudolph-on-tv-2026/rudolph-nbc-2026-watch-card-december-4-17.png"
+    pages: 1
 draft: false
 ---
 
@@ -101,7 +110,7 @@ The release gives an end time only for the first airings. It lists no end time f
 
 ## What is the Rudolph special NBC is showing?
 
-NBCUniversal describes it as "The classic animated special" that "offers the perspective of Rudolph, told he can't play in any Reindeer Games due to his glowing nose." NBC Insider calls it "the classic 1964 Rankin/Bass stop-motion holiday special narrated by Burl Ives." HISTORY, from A&E Television Networks, says it "premiered in 1964 on NBC as part of The General Electric Fantasy Hour."
+NBCUniversal describes it as "The classic animated special" that "offers the perspective of Rudolph, told he can't play in any Reindeer Games due to his glowing nose." NBC Insider calls it "the classic 1964 Rankin/Bass stop-motion holiday special narrated by Burl Ives." History, the A&E Television Networks site, says it "premiered in 1964 on NBC as part of The General Electric Fantasy Hour."
 
 ## What time is Rudolph in Central and Mountain time?
 

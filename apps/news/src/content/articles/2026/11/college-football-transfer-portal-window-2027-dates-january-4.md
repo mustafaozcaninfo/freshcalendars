@@ -13,7 +13,7 @@ assets:
   date: "2027-01-04"
   card: { top: "FBS and FCS transfer window", big: "Jan. 4-13", bottom: "10 days, per the NCAA rule" }
   printable:
-    kit: watch-guide
+    kit: fact-table
     slug: college-football-transfer-portal-window-2027-dates
     group: transfer-portal-2027
     title: "College Football Transfer Portal Window 2027 Dates"
@@ -22,9 +22,19 @@ assets:
     description: "Printable timeline of the 2027 college football transfer portal window: opens Mon., Jan. 4, closes Wed., Jan. 13, with the 2026 window for comparison."
     alt: "Printable timeline of the 2027 college football transfer portal window, Jan. 4 to Jan. 13, with the 2026 window for comparison"
     data:
-      pick: "Done"
-      events:
-        - { date: "2027-01-04", time: TBA, title: "Transfer window opens (computed)", detail: "First business day after Jan. 1; FBS and FCS", airing: live, src: 1, quote: "A 10-day window beginning the first business day following Jan. 1." }
+      columns:
+        - { key: "item", label: "Item" }
+        - { key: "value", label: "Window" }
+        - { key: "status", label: "Status" }
+      rows:
+        - { cells: { item: "Opens", value: "Mon., Jan. 4, 2027", status: "Computed from the NCAA rule" }, src: 1 }
+        - { cells: { item: "Closes", value: "Wed., Jan. 13, 2027", status: "Computed from the NCAA rule" }, src: 1 }
+        - { cells: { item: "Length", value: "10 days, FBS and FCS", status: "NCAA rule" }, src: 1, quote: "A 10-day window beginning the first business day following Jan. 1." }
+        - { cells: { item: "January 2026 window", value: "Jan. 2-16, 15 days", status: "Reported by CBS Sports" }, src: 3, quote: "allow undergraduate and postgraduate players to enter the transfer portal from Jan. 2-16." }
+        - { cells: { item: "CFP semifinals", value: "Jan. 14 and 15, 2027", status: "Reported by Fox Sports" }, src: 5 }
+        - { cells: { item: "CFP championship", value: "Jan. 25, 2027", status: "Reported by Fox Sports" }, src: 5 }
+        - { cells: { item: "Times of day", value: "Not announced", status: "Not announced" }, src: 1 }
+      note: "Dates marked computed are Fresh Calendars' count of 10 calendar days from the first business day after Jan. 1; the NCAA has not printed them."
       unconfirmed:
         - { label: "Opening and closing times of day", why: "The NCAA has not announced them" }
         - { label: "2027 exception for players still in the postseason", why: "Not yet announced" }
