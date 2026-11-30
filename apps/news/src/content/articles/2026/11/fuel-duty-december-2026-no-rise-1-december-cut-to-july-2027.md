@@ -2,8 +2,8 @@
 title: "Fuel Duty December 2026: No Rise on 1 December, 52.95p to July"
 description: "No fuel duty rise on 1 December 2026: petrol and diesel stay at 52.95p a litre to 30 June 2027. Every fuel's rate now and from July, plus tank costs."
 type: news
-publishedAt: "2026-11-29T18:40:00-05:00"
-updatedAt: "2026-11-29T18:40:00-05:00"
+publishedAt: "2026-11-29T19:27:00-05:00"
+updatedAt: "2026-11-29T19:27:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["fuel duty december 2026", "fuel duty rise 1 december 2026", "fuel duty increase 2027", "when does the 5p fuel duty cut end"]
