@@ -1,9 +1,9 @@
 ---
 title: "NCAA Women's Soccer Tournament 2026 Bracket: College Cup Dec. 10, 13"
-description: "National Collegiate Athletic Association (NCAA) women's soccer 2026: first round Nov. 20-21, College Cup Dec. 10 and 13. All 32 kickoffs by time zone"
+description: "National Collegiate Athletic Association (NCAA) women's soccer 2026: third round Nov. 30, quarterfinals Dec. 5, College Cup Dec. 10 and 13, by time zone"
 type: news
 publishedAt: "2026-11-17T16:52:00-05:00"
-updatedAt: "2026-11-17T16:52:00-05:00"
+updatedAt: "2026-11-30T09:40:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["ncaa women's soccer tournament 2026 bracket", "women's college cup 2026", "ncaa women's soccer tournament schedule 2026", "ncaa women's soccer first round 2026"]
@@ -17,9 +17,9 @@ assets:
     slug: ncaa-womens-soccer-tournament-2026-watch-guide
     group: ncaa-womens-soccer-2026
     title: "NCAA Women's Soccer Tournament 2026 Watch Guide: Dec. 10 and 13"
-    subtitle: "All 32 first-round kickoffs, then the College Cup in Cary, North Carolina"
-    note: "Source: NCAA 2026 Women's College Cup bracket (ncaa.com). All game times are Eastern standard time as printed; other zones are converted."
-    description: "A watch guide for the 2026 NCAA women's soccer tournament: 32 first-round kickoffs on Nov. 20 and 21, the Dec. 10 semifinals and the Dec. 13 final."
+    subtitle: "First-round kickoffs, the eight Nov. 30 third-round games, then the College Cup in Cary"
+    note: "Source: NCAA 2026 Women's College Cup bracket (ncaa.com). First-round and College Cup times are Eastern standard time as printed; third-round times are converted from the bracket's UTC."
+    description: "A watch guide for the 2026 NCAA women's soccer tournament: first-round kickoffs, the eight Nov. 30 third-round games, the Dec. 10 semifinals and the Dec. 13 final."
     alt: "Printable NCAA women's soccer tournament 2026 watch guide with first-round kickoffs, Dec. 10 semifinals and Dec. 13 final"
     data:
       events:
@@ -55,7 +55,15 @@ assets:
         - { start: "2026-11-21T18:30-05:00", title: "No. 8 Xavier vs. Oklahoma", detail: "First round, hosted by Xavier", airing: eastern, src: 1, quote: ["Nov. 21 - 6:30pm"] }
         - { start: "2026-11-21T19:00-05:00", title: "No. 7 Arkansas vs. Saint Louis", detail: "First round, hosted by Arkansas", airing: eastern, src: 1, quote: ["Nov. 21 - 7pm"] }
         - { start: "2026-11-21T22:00-05:00", title: "No. 5 UCLA vs. Quinnipiac", detail: "First round, hosted by UCLA", airing: eastern, src: 1, quote: ["Nov. 21 - 10pm"] }
-        - { date: "2026-11-27", time: TBA, title: "Second and third rounds, Nov. 27 and 30", detail: "No kickoff times in the bracket yet", airing: eastern, src: 1, quote: ["Nov. 27 & 30"] }
+        - { date: "2026-11-27", time: TBA, title: "Second round, Nov. 27", detail: "Results are in the bracket", airing: eastern, src: 1, quote: ["Nov. 27"] }
+        - { start: "2026-11-30T21:00Z", title: "No. 3 Duke vs. No. 2 Virginia", detail: "Third round", airing: eastern, src: 1, quote: ["Nov. 30", "21:00 UTC"] }
+        - { start: "2026-11-30T23:00Z", title: "No. 1 North Carolina vs. No. 5 Stanford", detail: "Third round, Chapel Hill", airing: eastern, src: 1, quote: ["Nov. 30", "23:00 UTC"] }
+        - { start: "2026-11-30T23:00Z", title: "No. 2 Wake Forest vs. No. 3 Texas Tech", detail: "Third round", airing: eastern, src: 1, quote: ["Nov. 30", "23:00 UTC"] }
+        - { start: "2026-11-30T23:00Z", title: "No. 4 Purdue vs. No. 1 Ohio State", detail: "Third round", airing: eastern, src: 1, quote: ["Nov. 30", "23:00 UTC"] }
+        - { start: "2026-11-30T23:00Z", title: "No. 2 Notre Dame vs. No. 6 Utah State", detail: "Third round", airing: eastern, src: 1, quote: ["Nov. 30", "23:00 UTC"] }
+        - { start: "2026-11-30T23:00Z", title: "No. 4 Kansas vs. No. 1 Michigan State", detail: "Third round", airing: eastern, src: 1, quote: ["Nov. 30", "23:00 UTC"] }
+        - { start: "2026-12-01T00:00Z", title: "No. 1 Vanderbilt vs. No. 5 Florida State", detail: "Third round", airing: eastern, src: 1, quote: ["Dec. 1", "00:00 UTC"] }
+        - { start: "2026-12-01T01:00Z", title: "No. 3 Colorado vs. No. 2 Baylor", detail: "Third round", airing: eastern, src: 1, quote: ["Dec. 1", "01:00 UTC"] }
         - { date: "2026-12-05", time: TBA, title: "Quarterfinals", detail: "No kickoff times in the bracket", airing: eastern, src: 1, quote: ["Dec. 5"] }
         - { start: "2026-12-10T18:00-05:00", title: "College Cup semifinal, 6 p.m. slot", detail: "Cary; order set after the quarterfinals", channel: "ESPNU", airing: live, src: 1, quote: ["Dec. 10", "6 p.m. or 8:30 p.m. EST", "ESPNU"] }
         - { start: "2026-12-10T20:30-05:00", title: "College Cup semifinal, 8:30 p.m. slot", detail: "Cary; order set after the quarterfinals", channel: "ESPNU", airing: live, src: 1, quote: ["Dec. 10", "6 p.m. or 8:30 p.m. EST", "ESPNU"] }
@@ -76,11 +84,13 @@ hero:
     author: "The original uploader was Wjarrettc at English Wikipedia."
     authorUrl: "https://en.wikipedia.org/wiki/User:Wjarrettc"
 summary:
-  - "The NCAA bracket for the 2026 Women's College Cup lists 64 teams in four quadrants, with 32 seeded teams that host the first round on Nov. 20 or 21."
-  - "The College Cup semifinals are Thursday, Dec. 10 at First Horizon Stadium at WakeMed Soccer Park in Cary, North Carolina, and the final is Sunday, Dec. 13 at 7 p.m. ET."
+  - "The third round is Monday, Nov. 30: eight games from 4 p.m. to 8 p.m. ET, then the quarterfinals Saturday, Dec. 5, the College Cup semifinals Thursday, Dec. 10 and the final Sunday, Dec. 13 at 7 p.m. ET."
+  - "The College Cup semifinals are Thursday, Dec. 10 and the final is Sunday, Dec. 13, at First Horizon Stadium at WakeMed Soccer Park in Cary, North Carolina."
   - "The bracket lists ESPNU for the semifinals and ESPN2 for the final; it names no channel for the earlier rounds."
-  - "Of the 32 first-round games, 24 are on Friday, Nov. 20 and 8 on Saturday, Nov. 21, with kickoffs from 2 p.m. to 10 p.m. ET."
+  - "All four No. 1 seeds won in the first round; six seeded teams lost, and 16 second-round games on Nov. 27 set the final 16."
 faq:
+  - q: "When is the third round of the 2026 NCAA women's soccer tournament?"
+    a: "Monday, Nov. 30. The bracket shows eight games, from 4 p.m. to 8 p.m. ET, and the quarterfinals follow on Saturday, Dec. 5."
   - q: "Who are the No. 1 seeds in the 2026 NCAA women's soccer tournament?"
     a: "The bracket seeds North Carolina, Vanderbilt, Ohio State and Michigan State as the four No. 1 seeds, one in each quadrant."
   - q: "Do the semifinal teams play on the same night?"
@@ -92,6 +102,18 @@ faq:
   - q: "How do I buy College Cup tickets?"
     a: "NCAATickets.com has a Women's College Cup page for Cary. It did not post face-value prices when we checked."
 sources:
+  - title: "2026 Division I Women's Soccer Official Bracket | NCAA.com"
+    url: "https://www.ncaa.com/brackets/soccer-women/d1/2026"
+    publisher: "NCAA.com"
+    date: "2026-11-30"
+  - title: "One-seed UNC women's soccer shuts out Washington to advance to NCAA tournament third round"
+    url: "https://dailytarheel.com/493752/sports/one-seed-unc-womens-soccer-shuts-out-washington-to-advance-to-ncaa-tournament-third-round/"
+    publisher: "The Daily Tar Heel"
+    date: "2026-11-27"
+  - title: "NCAA women's soccer tournament: Utah State beats BYU in overtime"
+    url: "https://www.deseret.com/sports/2026/11/27/ncaa-womens-soccer-tournament-utah-state-aggies-beat-byu-cougars/"
+    publisher: "Deseret News"
+    date: "2026-11-27"
   - title: "2026 Women's College Cup bracket (printable)"
     url: "https://www.ncaa.com/brackets/print/soccer-women/d1/2026"
     publisher: "National Collegiate Athletic Association (NCAA)"
@@ -116,12 +138,12 @@ sources:
 downloads:
   - group: "NCAA Women's Soccer Tournament 2026 Watch Guide printables"
     title: "NCAA Women's Soccer Tournament 2026 Watch Guide: Dec. 10 and 13"
-    description: "A watch guide for the 2026 NCAA women's soccer tournament: 32 first-round kickoffs on Nov. 20 and 21, the Dec. 10 semifinals and the Dec. 13 final."
+    description: "A watch guide for the 2026 NCAA women's soccer tournament: first-round kickoffs, the eight Nov. 30 third-round games, the Dec. 10 semifinals and the Dec. 13 final."
     preview: ../../../../assets/news/ncaa-womens-soccer-2026/ncaa-womens-soccer-tournament-2026-watch-guide.png
     alt: "Printable NCAA women's soccer tournament 2026 watch guide with first-round kickoffs, Dec. 10 semifinals and Dec. 13 final"
     pdf: "/news/downloads/ncaa-womens-soccer-2026/ncaa-womens-soccer-tournament-2026-watch-guide.pdf"
     png: "/news/downloads/ncaa-womens-soccer-2026/ncaa-womens-soccer-tournament-2026-watch-guide.png"
-    pages: 3
+    pages: 4
 internalLinks:
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
@@ -131,7 +153,7 @@ related: [ncaa-mens-college-cup-2026-bracket-schedule-cary, ncaa-volleyball-tour
 draft: false
 ---
 
-**The 2026 National Collegiate Athletic Association (NCAA) women's soccer bracket sends 64 teams into a first round on Nov. 20 or 21, and the Women's College Cup semifinals are Thursday, Dec. 10 with the final Sunday, Dec. 13, at First Horizon Stadium at WakeMed Soccer Park in Cary, North Carolina.** The final kicks off at 7 p.m. ET on ESPN2, according to the NCAA's printable bracket. Below: every first-round kickoff in four U.S. time zones, the dates of each round with weekdays, a count of games by start time and a printable watch guide.
+**The third round of the 2026 National Collegiate Athletic Association (NCAA) women's soccer tournament is today, Monday, Nov. 30, with eight games from 4 p.m. to 8 p.m. ET; the quarterfinals are Saturday, Dec. 5, and the Women's College Cup is Thursday, Dec. 10 (semifinals) and Sunday, Dec. 13 (final) at First Horizon Stadium at WakeMed Soccer Park in Cary, North Carolina.** The final kicks off at 7 p.m. ET on ESPN2, according to the NCAA's printable bracket. Below: the third-round games in four U.S. time zones, the second-round results, the first-round kickoffs, the dates of each round with weekdays and a printable watch guide.
 
 The NCAA held its selection show on Monday, Nov. 16, according to the NCAA.com preview of Nov. 9. Where that preview and the published bracket differ on first-round days, this story follows the bracket.
 
@@ -142,12 +164,59 @@ The bracket prints one date or date pair for each round. NCAA.org lists the Coll
 | Round | Dates (bracket) | Weekdays | Kickoff (ET) | Channel |
 |---|---|---|---|---|
 | First round | Nov. 20 or 21 | Fri. or Sat. | 2 p.m. to 10 p.m., set per game | Not named |
-| Second and third rounds | Nov. 27 and 30 | Fri. and Mon. | Not in the bracket | Not named |
-| Quarterfinals | Dec. 5 | Sat. | Not in the bracket | Not named |
+| Second round | Nov. 27 | Fri. | Not in the bracket | Not named |
+| Third round | Nov. 30 | Mon. | 4 p.m. to 8 p.m., set per game | Not named |
+| Quarterfinals | Dec. 5 | Sat. | Not posted yet | Not named |
 | College Cup semifinals | Dec. 10 | Thu. | 6 p.m. or 8:30 p.m. | ESPNU |
 | National championship | Dec. 13 | Sun. | 7 p.m. | ESPN2 |
 
 The bracket marks the semifinal slots as "6 or 8:30 p.m." and notes that the order of the two semifinal games is determined after the quarterfinals. It adds that the second semifinal begins 30 minutes after the first one ends. Nov. 27 is the day after Thanksgiving (Thursday, Nov. 26, 2026); see the [November 2026 printable calendar](/november-calendars.html) and the [December 2026 printable calendar](/december-calendars.html) to mark the dates.
+
+## Third-round games on Mon., Nov. 30, in four time zones
+
+The NCAA.com bracket, read Nov. 30, lists eight third-round games and shows kickoff times in Coordinated Universal Time (UTC). The Eastern column converts them (Eastern standard time is UTC minus five hours); Central (CT), Mountain (MT) and Pacific (PT) are one, two and three hours earlier. Seeds are in the bracket. No scores were posted when we checked. One site is confirmed: North Carolina is "hosting Stanford... on Monday at 6 p.m.," according to the Daily Tar Heel (Nov. 27). The sources we read do not confirm the other hosts.
+
+| ET | CT | MT | PT | Game |
+|---|---|---|---|---|
+| 4 p.m. | 3 p.m. | 2 p.m. | 1 p.m. | No. 3 Duke vs. No. 2 Virginia |
+| 6 p.m. | 5 p.m. | 4 p.m. | 3 p.m. | No. 1 North Carolina vs. No. 5 Stanford (Chapel Hill) |
+| 6 p.m. | 5 p.m. | 4 p.m. | 3 p.m. | No. 2 Wake Forest vs. No. 3 Texas Tech |
+| 6 p.m. | 5 p.m. | 4 p.m. | 3 p.m. | No. 4 Purdue vs. No. 1 Ohio State |
+| 6 p.m. | 5 p.m. | 4 p.m. | 3 p.m. | No. 2 Notre Dame vs. No. 6 Utah State |
+| 6 p.m. | 5 p.m. | 4 p.m. | 3 p.m. | No. 4 Kansas vs. No. 1 Michigan State |
+| 7 p.m. | 6 p.m. | 5 p.m. | 4 p.m. | No. 1 Vanderbilt vs. No. 5 Florida State |
+| 8 p.m. | 7 p.m. | 6 p.m. | 5 p.m. | No. 3 Colorado vs. No. 2 Baylor |
+
+The winners play in the quarterfinals on Saturday, Dec. 5; the matchups are set by today's games and the bracket posted no times yet. The bracket names no channel for these games, so check the host schools' athletics sites.
+
+## Second-round results from Nov. 27
+
+The bracket lists these results for the second round, dated Nov. 27. Games level after regulation (and any overtime) went to penalty kicks; the bracket shows the team that advanced. Brigham Young University (BYU) and University of California, Los Angeles (UCLA) are abbreviated in the bracket.
+
+| Game | Result |
+|---|---|
+| North Carolina vs. Washington | North Carolina 3, Washington 0 |
+| Stanford vs. Alabama | Stanford 1, Alabama 0 |
+| Duke vs. Michigan | Duke 1, Michigan 0 |
+| Virginia vs. West Virginia | Virginia 1, West Virginia 0 |
+| Wake Forest vs. Saint Louis | Wake Forest 3, Saint Louis 1 |
+| Texas Tech vs. Villanova | Texas Tech 2, Villanova 1 |
+| Purdue vs. Houston | Purdue 3, Houston 1 |
+| Ohio State vs. Tennessee | 2-2, Ohio State advanced on penalties |
+| Notre Dame vs. Mississippi State | Notre Dame 4, Mississippi State 0 |
+| Utah State vs. BYU | Utah State 1, BYU 0 (overtime) |
+| Kansas vs. UCLA | 2-2, Kansas advanced on penalties |
+| Michigan State vs. Xavier | Michigan State 6, Xavier 2 |
+| Vanderbilt vs. Wisconsin | Vanderbilt 2, Wisconsin 1 |
+| Florida State vs. South Carolina | 1-1, Florida State advanced on penalties |
+| Colorado vs. Clemson | Colorado 2, Clemson 1 |
+| Baylor vs. Virginia Tech | Baylor 2, Virginia Tech 1 |
+
+The Daily Tar Heel reported the North Carolina win on Nov. 27, and the Deseret News reported Utah State's overtime win over BYU the same day.
+
+## Which seeded teams lost in the first round?
+
+Six seeded teams went out. No. 8 Auburn drew 0-0 with Washington, which advanced on penalties; No. 8 Louisville lost 2-1 to Wisconsin; No. 7 Kentucky lost 3-1 to Virginia Tech; No. 7 Arkansas lost 3-0 to Saint Louis; No. 6 Penn State lost 1-0 to Villanova in overtime; and No. 5 Texas lost 4-3 to Houston in overtime, according to the bracket. All four No. 1 seeds won.
 
 ## First-round kickoffs, Nov. 20 and 21, in four time zones
 
@@ -235,4 +304,4 @@ In 2025, Florida State beat Stanford 1-0 on Monday, Dec. 8, 2025, in Kansas City
 
 ## Printable women's soccer bracket watch guide
 
-The one-sheet watch guide lists all 32 first-round kickoffs with Eastern, Central, Mountain and Pacific times, the second- and third-round and quarterfinal dates, the Dec. 10 semifinals on ESPNU and the Dec. 13 final on ESPN2, with a pick column. Channels for earlier rounds and quarterfinal times are printed as not yet announced. Times can change; check ncaa.com.
+The one-sheet watch guide lists all 32 first-round kickoffs and the eight Nov. 30 third-round games with Eastern, Central, Mountain and Pacific times, the second-round and quarterfinal dates, the Dec. 10 semifinals on ESPNU and the Dec. 13 final on ESPN2, with a pick column. Channels for earlier rounds and quarterfinal times are printed as not yet announced. Times can change; check ncaa.com.
