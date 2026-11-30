@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T09:13:41.124Z",
+ "generatedAt": "2026-11-30T22:29:06.754Z",
  "site": "sc-domain:freshcalendars.com",
  "windows": [
   {
@@ -135,7 +135,7 @@
  "gate": [
   {
    "rule": "At least 60% of /news/ URLs published 7 to 21 days ago are indexed",
-   "value": "93% (68 of 73 sampled)",
+   "value": "89% (65 of 73 sampled)",
    "pass": true
   },
   {
@@ -2439,46 +2439,71 @@
  "indexed": {
   "checked": 73,
   "sampled": 90,
-  "indexed": 68,
+  "indexed": 65,
   "notIndexed": [
    {
     "url": "https://freshcalendars.com/news/nyt-strands-hints-answers-november-12-2026-984/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
-    "age": 19
+    "age": 20
    },
    {
     "url": "https://freshcalendars.com/news/nyt-crossword-answers-november-12-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
-    "age": 18
+    "age": 19
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-connections-hints-answers-november-15-2026-1253/",
+    "url": "https://freshcalendars.com/news/nyt-midi-crossword-answers-november-15-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 16
    },
    {
-    "url": "https://freshcalendars.com/news/wordle-hint-answer-today-november-17-2026-1977/",
+    "url": "https://freshcalendars.com/news/nyt-connections-sports-edition-hints-answers-november-15-2026-783/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
-    "age": 14
+    "age": 15
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-connections-hints-answers-november-18-2026-1256/",
+    "url": "https://freshcalendars.com/news/nyt-midi-crossword-answers-november-16-2026/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 15
+   },
+   {
+    "url": "https://freshcalendars.com/news/nyt-pips-hints-answers-november-17-2026/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 15
+   },
+   {
+    "url": "https://freshcalendars.com/news/wordle-hint-answer-today-november-19-2026-1979/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 13
+   },
+   {
+    "url": "https://freshcalendars.com/news/nyt-connections-hints-answers-november-22-2026-1260/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 10
    }
   ],
   "states": {
-   "Submitted and indexed": 85,
-   "Excluded by ‘noindex’ tag": 5
+   "Submitted and indexed": 82,
+   "Excluded by ‘noindex’ tag": 8
   },
   "unknown": 0
  },
  "sitemaps": [
+  {
+   "path": "https://shop.freshcalendars.com/sitemap.xml",
+   "errors": 0,
+   "warnings": 0,
+   "lastDownloaded": "2026-11-30T13:35:29.491Z",
+   "submitted": 6352
+  },
   {
    "path": "https://freshcalendars.com/news/sitemap.xml",
    "errors": 0,
@@ -2499,13 +2524,6 @@
    "warnings": 0,
    "lastDownloaded": "2026-11-27T10:39:35.689Z",
    "submitted": 201
-  },
-  {
-   "path": "https://shop.freshcalendars.com/sitemap.xml",
-   "errors": 0,
-   "warnings": 0,
-   "lastDownloaded": "2026-11-29T13:38:47.073Z",
-   "submitted": 6352
   }
  ],
  "experiments": [
@@ -2960,6 +2978,32 @@
     "impressions": 20,
     "ctr": 0,
     "position": 7.9
+   },
+   "after": null,
+   "daysAfter": 0
+  },
+  {
+   "slug": "pret-christmas-menu-2026",
+   "changedAt": "2026-11-29",
+   "what": "title: \"Pret Christmas Menu 2026: New Hot Baguette, Calories for Six Items\" → \"Pret Christmas Menu 2026: All 16 Items and the New Hot Baguette\"; description, first sentence",
+   "before": {
+    "clicks": 0,
+    "impressions": 125,
+    "ctr": 0,
+    "position": 9
+   },
+   "after": null,
+   "daysAfter": 0
+  },
+  {
+   "slug": "fairfax-county-real-estate-tax-due-december-7-2026-loudoun",
+   "changedAt": "2026-11-29",
+   "what": "title: \"Fairfax County Real Estate Tax 2026: Second Half Due Mon., Dec. 7\" → \"Fairfax County Property Tax 2026: Second Half Due Mon., Dec. 7\"; description, two inbound links",
+   "before": {
+    "clicks": 0,
+    "impressions": 9,
+    "ctr": 0,
+    "position": 6.8
    },
    "after": null,
    "daysAfter": 0

@@ -1,10 +1,10 @@
 # Search Console (generated, do not edit)
 
-Read 2026-11-30T09:13 UTC for sc-domain:freshcalendars.com. Windows end 3 days before the read (Search Console data is late). Source: `scripts/news-gsc.mjs`, daily. Web, image and Discover results are separate: each section says which.
+Read 2026-11-30T22:29 UTC for sc-domain:freshcalendars.com. Windows end 3 days before the read (Search Console data is late). Source: `scripts/news-gsc.mjs`, daily. Web, image and Discover results are separate: each section says which.
 
 ## Gate for the phase decision (docs/DESK.md)
 
-- PASS: At least 60% of /news/ URLs published 7 to 21 days ago are indexed — 93% (68 of 73 sampled)
+- PASS: At least 60% of /news/ URLs published 7 to 21 days ago are indexed — 89% (65 of 73 sampled)
 - PASS: /news/ clicks and impressions did not fall two weeks in a row — no
 - CHECK: No manual action and no security issue — not in the API: check Search Console > Security & Manual Actions
 
@@ -289,20 +289,23 @@ Ranking in web results but absent from image results (hero alt text, caption, fi
 
 ## Indexing
 
-Sample of 90 stories published 2 to 21 days ago (the gate counts the 73 that are 7 to 21 days old): 85 Submitted and indexed, 5 Excluded by ‘noindex’ tag.
+Sample of 90 stories published 2 to 21 days ago (the gate counts the 73 that are 7 to 21 days old): 82 Submitted and indexed, 8 Excluded by ‘noindex’ tag.
 
-- not indexed: /news/nyt-strands-hints-answers-november-12-2026-984/ (Excluded by ‘noindex’ tag), 19 days old
-- not indexed: /news/nyt-crossword-answers-november-12-2026/ (Excluded by ‘noindex’ tag), 18 days old
-- not indexed: /news/nyt-connections-hints-answers-november-15-2026-1253/ (Excluded by ‘noindex’ tag), 16 days old
-- not indexed: /news/wordle-hint-answer-today-november-17-2026-1977/ (Excluded by ‘noindex’ tag), 14 days old
-- not indexed: /news/nyt-connections-hints-answers-november-18-2026-1256/ (Excluded by ‘noindex’ tag), 13 days old
+- not indexed: /news/nyt-strands-hints-answers-november-12-2026-984/ (Excluded by ‘noindex’ tag), 20 days old
+- not indexed: /news/nyt-crossword-answers-november-12-2026/ (Excluded by ‘noindex’ tag), 19 days old
+- not indexed: /news/nyt-midi-crossword-answers-november-15-2026/ (Excluded by ‘noindex’ tag), 16 days old
+- not indexed: /news/nyt-connections-sports-edition-hints-answers-november-15-2026-783/ (Excluded by ‘noindex’ tag), 15 days old
+- not indexed: /news/nyt-midi-crossword-answers-november-16-2026/ (Excluded by ‘noindex’ tag), 15 days old
+- not indexed: /news/nyt-pips-hints-answers-november-17-2026/ (Excluded by ‘noindex’ tag), 15 days old
+- not indexed: /news/wordle-hint-answer-today-november-19-2026-1979/ (Excluded by ‘noindex’ tag), 13 days old
+- not indexed: /news/nyt-connections-hints-answers-november-22-2026-1260/ (Excluded by ‘noindex’ tag), 10 days old
 
 ## Sitemaps
 
+- /sitemap.xml: 0 errors, 0 warnings, 6,352 URLs submitted, last read 2026-11-30
 - /news/sitemap.xml: 0 errors, 0 warnings, 1,503 URLs submitted, last read 2026-11-29
 - /news/news-sitemap.xml: 0 errors, 0 warnings, 40 URLs submitted, last read 2026-11-29
 - /sitemap.xml: 0 errors, 0 warnings, 201 URLs submitted, last read 2026-11-27
-- /sitemap.xml: 0 errors, 0 warnings, 6,352 URLs submitted, last read 2026-11-29
 
 ## Experiments (title and snippet changes of the search desk, 14 days before against 14 days after)
 
@@ -341,3 +344,5 @@ Sample of 90 stories published 2 to 21 days ago (the gate counts the 73 that are
 - orange-county-public-schools-calendar-2026-27-breaks-holidays (changed 2026-11-27): before 0 clicks, 338 impressions, CTR 0%, position 6.3; after: not yet (0 of 15 days)
 - lake-washington-school-district-calendar-2026-27 (changed 2026-11-27): before 1 clicks, 1,785 impressions, CTR 0.06%, position 4.1; after: not yet (0 of 15 days)
 - lewisville-isd-calendar-2026-27-breaks (changed 2026-11-27): before 0 clicks, 20 impressions, CTR 0%, position 7.9; after: not yet (0 of 15 days)
+- pret-christmas-menu-2026 (changed 2026-11-29): before 0 clicks, 125 impressions, CTR 0%, position 9; after: not yet (0 of 15 days)
+- fairfax-county-real-estate-tax-due-december-7-2026-loudoun (changed 2026-11-29): before 0 clicks, 9 impressions, CTR 0%, position 6.8; after: not yet (0 of 15 days)

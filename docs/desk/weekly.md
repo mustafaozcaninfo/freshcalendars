@@ -1,17 +1,17 @@
 # The week in numbers (generated, do not edit)
 
-Built 2026-11-30T09:14 UTC. Last 7 days against the 7 before. Sources: `traffic.md` (beacon), `clarity.md`, `search-console.md`. How to read them: `docs/ANALYTICS.md`.
+Built 2026-11-30T22:30 UTC. Last 7 days against the 7 before. Sources: `traffic.md` (beacon), `clarity.md`, `search-console.md`. How to read them: `docs/ANALYTICS.md`.
 
 ## Real readers (beacon)
 
 | | This week | Week before | Change |
 |---|---:|---:|---:|
-| Page views | 16,924 | 8,904 | +90% |
-| Avg. seconds on page | 53 | 67 | -20% |
-| Avg. deepest scroll | 20% | 25% | |
-| Views from inside the site | 3.5% | 5.0% | |
+| Page views | 18,476 | 8,904 | +108% |
+| Avg. seconds on page | 52 | 67 | -22% |
+| Avg. deepest scroll | 19% | 25% | |
+| Views from inside the site | 3.5% | 4.8% | |
 
-Devices: desktop 9,475 (54 s, 19% scroll) · mobile 8,532 (53 s, 21% scroll) · tablet 136 (120 s, 28% scroll)
+Devices: desktop 9,960 (51 s, 18% scroll) · mobile 8,508 (53 s, 21% scroll) · tablet 133 (109 s, 28% scroll)
 
 ## Clarity (daily average)
 
@@ -33,23 +33,23 @@ Devices: desktop 9,475 (54 s, 19% scroll) · mobile 8,532 (53 s, 21% scroll) · 
 
 ## Most read categories
 
-- sports: 4,828 views (+189%), 25 per story
-- retail-dates: 3,962 views (+213%), 29 per story
-- holidays: 3,208 views (+93%), 24 per story
-- puzzles: 1,659 views (+16%), 13 per story
-- entertainment: 685 views (+10%), 11 per story
-- uk-canada: 544 views (-11%), 8 per story
+- sports: 4,810 views (+161%), 26 per story
+- retail-dates: 3,926 views (+190%), 30 per story
+- holidays: 3,110 views (+72%), 25 per story
+- puzzles: 1,816 views (+48%), 11 per story
+- entertainment: 657 views (+6%), 11 per story
+- uk-canada: 523 views (-13%), 8 per story
 
 ## Most read stories
 
-- /news/thanksgiving-football-schedule-2026-nfl-college-games/: 2,154 views, 107 s
-- /news/liquor-stores-open-thanksgiving-2026-by-state/: 782 views, 46 s
-- /news/cpkc-holiday-train-2026-schedule-stops-times/: 687 views, 91 s
-- /news/tractor-supply-black-friday-2026-hours-thanksgiving-closed/: 352 views, 43 s
-- /news/is-the-day-after-thanksgiving-a-state-holiday-2026-states-closed-november-27/: 321 views, 92 s
-- /news/michaels-black-friday-2026-free-advent-calendar-november-27/: 295 views, 49 s
-- /news/ihsa-football-state-finals-2026-schedule-hancock-stadium-november-27-28/: 265 views, 71 s
+- /news/thanksgiving-football-schedule-2026-nfl-college-games/: 2,035 views, 107 s
+- /news/liquor-stores-open-thanksgiving-2026-by-state/: 783 views, 46 s
+- /news/cpkc-holiday-train-2026-schedule-stops-times/: 630 views, 84 s
+- /news/tractor-supply-black-friday-2026-hours-thanksgiving-closed/: 330 views, 49 s
+- /news/michaels-black-friday-2026-free-advent-calendar-november-27/: 290 views, 48 s
+- /news/is-the-day-after-thanksgiving-a-state-holiday-2026-states-closed-november-27/: 278 views, 103 s
 - /news/nyt-connections-hints-answers-november-26-2026-1264/: 264 views, 47 s
-- /news/black-friday-2026-giveaways-first-customers-by-store/: 257 views, 74 s
-- /news/dollar-general-black-friday-2026-3-day-sale-november-26-28/: 235 views, 45 s
+- /news/ihsa-football-state-finals-2026-schedule-hancock-stadium-november-27-28/: 254 views, 67 s
+- /news/black-friday-2026-giveaways-first-customers-by-store/: 244 views, 70 s
+- /news/dollar-general-black-friday-2026-3-day-sale-november-26-28/: 237 views, 45 s
 

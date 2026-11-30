@@ -184,6 +184,17 @@
       "slug": "fairfax-county-real-estate-tax-due-december-7-2026-loudoun",
       "changedAt": "2026-11-29",
       "what": "title: \"Fairfax County Real Estate Tax 2026: Second Half Due Mon., Dec. 7\" → \"Fairfax County Property Tax 2026: Second Half Due Mon., Dec. 7\"; description, two inbound links"
+    },
+    {
+      "slug": "december-2026-calendar-printable",
+      "changedAt": "2026-11-30",
+      "kind": "ux",
+      "what": "jump link to the 16 templates at the end of the first paragraph; template 1 (December 2026 Calendar With Holidays) moved directly under the first paragraph"
+    },
+    {
+      "slug": "peets-holiday-menu-2026-peppermint-bark-matcha-black-cherry-energy",
+      "changedAt": "2026-11-30",
+      "what": "image: hero alt names both new drinks and Peet's holiday menu 2026, caption opens on the two drinks; title unchanged"
     }
   ]
 }

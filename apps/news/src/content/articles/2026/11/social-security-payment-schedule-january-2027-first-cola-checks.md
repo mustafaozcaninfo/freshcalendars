@@ -3,6 +3,7 @@ title: "Social Security Payment Schedule January 2027: Jan. 13, 20, 27"
 description: "Social Security payments in January 2027 are Jan. 13, 20 and 27 by birthday, the first with the 3.6% raise. A printable marks the Dec. 31 and Feb. 1 dates."
 type: news
 publishedAt: "2026-11-02T08:55:00-05:00"
+updatedAt: "2026-11-30T15:30:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["Social Security payment schedule January 2027", "Social Security January 2027 payment dates", "when will I get my Social Security check January 2027", "first Social Security check with COLA 2027"]
@@ -31,7 +32,7 @@ faq:
   - q: "Why does my January bank statement show no SSI payment?"
     a: "January's SSI is paid Thursday, Dec. 31, 2026, because Jan. 1 is a federal holiday. It appears on the December statement."
   - q: "Will my January payment be exactly 3.6% higher?"
-    a: "Not necessarily. The Medicare Part B premium is deducted from the benefit for most enrollees, and the 2027 premium is not yet announced. Your COLA notice shows your exact amount."
+    a: "Not necessarily. The Medicare Part B premium is deducted from the benefit for most enrollees, and the 2027 standard Part B premium is $209.40 a month, up $6.50 from $202.90 in 2026, according to the Centers for Medicare & Medicaid Services (CMS) fact sheet of Nov. 17, 2026. Higher-income enrollees pay more. Your COLA notice shows your exact amount."
 sources:
   - title: "Social Security Announces 3.6 Percent Benefit Increase for 2027"
     url: "https://www.ssa.gov/news/en/press/releases/2026-10-14.html"
@@ -46,9 +47,10 @@ sources:
   - title: "Schedule of Social Security Benefit Payments 2026 (Publication No. 05-10031)"
     url: "https://www.ssa.gov/pubs/EN-05-10031-2026.pdf"
     publisher: "Social Security Administration"
-  - title: "2026 Medicare Parts A & B Premiums and Deductibles"
-    url: "https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles"
+  - title: "2027 Medicare Parts A & B Premiums and Deductibles"
+    url: "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles"
     publisher: "Centers for Medicare & Medicaid Services"
+    date: "2026-11-17"
 internalLinks:
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
@@ -142,7 +144,7 @@ These are SSA's published amounts, not our arithmetic. The details are in [Socia
 
 ## Will Medicare change the January deposit?
 
-It can. The Medicare Part B premium is deducted from the benefit for most enrollees, so the January net payment depends on it. The Centers for Medicare & Medicaid Services (CMS) had not announced the 2027 standard premium as of Nov. 2, 2026. For reference, the 2026 standard premium was $202.90 a month, according to CMS. Treat that as last year's figure, not a 2027 forecast.
+It can. The Medicare Part B premium is deducted from the benefit for most enrollees, so the January net payment depends on it. The Centers for Medicare & Medicaid Services (CMS) fact sheet of Nov. 17, 2026 sets the 2027 standard Part B premium at $209.40 a month, up $6.50 from $202.90 in 2026, and the annual Part B deductible at $292, up $9 from $283 in 2026. Higher-income enrollees pay more, and the COLA notice shows the exact amount deducted.
 
 ## How is your Social Security payment date set?
 
