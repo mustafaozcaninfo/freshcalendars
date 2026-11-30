@@ -631,6 +631,8 @@ Checked live (robots, sitemap, nine page types, structured data), the settings e
 - **Real visitors (Clarity, Nov. 28):** performance score 90 of 100, largest contentful paint 1.3 s, from a small sample.
 - Verdict: nothing to fix on our side. Not done: an edge cache rule for HTML at Cloudflare (pages carry Livewire state, so it could break search and filters).
 
+**Two-day read, Nov. 30 at 12:45 UTC.** AI assistant visits 420 on Nov. 28 and 441 on Nov. 29 (the highest day so far), 185 by midday on Nov. 30; retailer clicks from them 168 and 189 (43% on Nov. 29). Search 96 and 100, direct 125 and 143. Clarity ChatGPT landing sessions 342, 417, 405. Advent still carries it (253, 296, 264 sessions) but the rest grew: planners 23, 37, 30; clocks and digital calendars 27, 18, 27; journals 7, 18, 24; wall and desk calendars 5, 16, 15. Bing: 569 pages in the index on Nov. 29 (539 on Nov. 27), crawl 92 and 102 a day. Batch 3 after two days: the 21 inch guide 9 visitors, the 15-minute appointment guide 4, one new digital calendar 13; everything else too young to read (first visits come on days 2 to 6). PR 1004 (shop cards on four news categories) was merged on Nov. 28. The daily stock pass ran on Nov. 29 (5,850 checked, 92 hidden on their second dead day, 154 hidden in all) and had not run by 15:45 local on Nov. 30. Cloudflare and Clarity's referrer split were not read: Chrome was not connected.
+
 ### Prompt panel in ChatGPT itself (Nov. 26, 2026)
 
 Six buying questions asked by hand in ChatGPT (five in temporary chat, US stated, "search the web and include links"), then the linked hosts counted. One answer per question, so this is a first read, not a rate.
