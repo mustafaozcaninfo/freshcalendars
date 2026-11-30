@@ -2,7 +2,7 @@
 title: "Pride and Prejudice Netflix Release Date: Dec. 3, 35-Day Plan"
 description: "Pride and Prejudice on Netflix debuts Thu., Dec. 3, 2026, with Emma Corrin and Jack Lowden. See what is not announced and a free 35-day reading plan."
 type: news
-updatedAt: "2026-11-14T15:31:00-05:00"
+updatedAt: "2026-11-29T19:25:00-05:00"
 publishedAt: "2026-10-28T21:46:00-04:00"
 authors: [jessica-hartwell]
 category: entertainment
@@ -65,7 +65,7 @@ sources:
   - title: "Watch the Trailer for Pride and Prejudice"
     url: "https://www.netflix.com/tudum/articles/dolly-alderton-pride-and-prejudice-trailer-emma-corrin-jack-lowden"
     publisher: "Netflix Tudum"
-    date: "2026-10-28"
+    date: "2026-10-29"
   - title: "When Does Dolly Alderton's Pride and Prejudice Come Out? See Photos of the Series"
     url: "https://www.netflix.com/tudum/articles/pride-and-prejudice-photos-release-date-teaser-art"
     publisher: "Netflix Tudum"
@@ -110,7 +110,7 @@ downloads:
 draft: false
 ---
 
-**Netflix's six-part Pride and Prejudice series, written by Dolly Alderton and starring Emma Corrin and Jack Lowden, premieres Thursday, Dec. 3, 2026, Netflix Tudum said on Oct. 28, 2026, the day it released the trailer article.** Netflix's title page labels it a "Limited Series." Below are the cast, what Netflix has not yet announced, and a free 35-day plan to read the novel before the premiere.
+**Netflix's six-part Pride and Prejudice series, written by Dolly Alderton and starring Emma Corrin and Jack Lowden, premieres Thursday, Dec. 3, 2026, Netflix Tudum said on Oct. 28, 2026; the trailer followed on Oct. 29.** Netflix's title page labels it a "Limited Series." Below are the cast, what Netflix has not yet announced, and a free 35-day plan to read the novel before the premiere.
 
 ## When does Pride and Prejudice come out on Netflix?
 
@@ -178,4 +178,4 @@ For other Netflix dates this season, see the [Netflix movies for November 2026](
 
 ## How we keep this accurate
 
-The series facts come from three Netflix Tudum articles dated Oct. 28, 2026 and Netflix's title page. The chapter count comes from Project Gutenberg. Netflix can change a date, so check the title page near Dec. 3. When Netflix announces a time or an episode plan, this story will change.
+The series facts come from three Netflix Tudum articles dated Oct. 28 and 29, 2026 and Netflix's title page. The chapter count comes from Project Gutenberg. Netflix can change a date, so check the title page near Dec. 3. When Netflix announces a time or an episode plan, this story will change.
