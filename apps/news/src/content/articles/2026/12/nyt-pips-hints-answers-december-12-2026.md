@@ -2,8 +2,8 @@
 title: "NYT Pips Hints & Answers Today, December 12, 2026"
 description: "Pips for Saturday, Dec. 12, 2026: 43 regions on three boards, Medium is a 3-row strip and Hard has 19 sums. Rule counts, forced starts, hints, answers."
 type: explainer
-publishedAt: "2026-11-30T05:37:01-05:00"
-updatedAt: "2026-11-30T05:37:01-05:00"
+publishedAt: "2026-12-11T00:05:00-05:00"
+updatedAt: "2026-12-11T00:05:00-05:00"
 authors: [news-desk]
 category: puzzles
 keywords: ["Pips hints today", "NYT Pips answers today", "Pips December 12 2026", "Pips hard answer", "NYT Pips solution"]

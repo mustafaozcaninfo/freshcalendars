@@ -2,8 +2,8 @@
 title: "Connections #1280 Hints & Answers Today, December 12, 2026"
 description: "Connections #1280, Saturday, Dec. 12, 2026: letter counts for 16 tiles, two hints per color and a map of where each group started on the grid."
 type: explainer
-publishedAt: "2026-11-30T05:37:01-05:00"
-updatedAt: "2026-11-30T05:37:01-05:00"
+publishedAt: "2026-12-11T00:05:00-05:00"
+updatedAt: "2026-12-11T00:05:00-05:00"
 authors: [news-desk]
 category: puzzles
 keywords: ["Connections hints today", "NYT Connections December 12 2026", "Connections 1280", "Connections answers today", "NYT Connections hints"]

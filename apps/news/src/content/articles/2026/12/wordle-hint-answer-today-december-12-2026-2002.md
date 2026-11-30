@@ -2,8 +2,8 @@
 title: "Wordle #2002 Hints & Answer Today, December 12, 2026"
 description: "Wordle #2002 for Saturday, Dec. 12, 2026: five clues, the answer, and the five earlier Dec. 12 answers next to how its letters sit in 2,002 past ones."
 type: explainer
-publishedAt: "2026-11-30T05:37:01-05:00"
-updatedAt: "2026-11-30T05:37:01-05:00"
+publishedAt: "2026-12-11T00:05:00-05:00"
+updatedAt: "2026-12-11T00:05:00-05:00"
 authors: [news-desk]
 category: puzzles
 keywords: ["Wordle hint today", "Wordle 2002", "Wordle answer December 12 2026", "Wordle today", "Wordle clues"]

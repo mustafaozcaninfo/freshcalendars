@@ -2,8 +2,8 @@
 title: "Strands #1014 Hints & Answers Today, December 12, 2026"
 description: "Strands #1014, Sat., Dec. 12, 2026, clue \"Why not both?\": a hint per word, a column map of the 10-letter spangram and the answers after a spoiler."
 type: explainer
-publishedAt: "2026-11-30T05:37:01-05:00"
-updatedAt: "2026-11-30T05:37:01-05:00"
+publishedAt: "2026-12-11T00:05:00-05:00"
+updatedAt: "2026-12-11T00:05:00-05:00"
 authors: [news-desk]
 category: puzzles
 keywords: ["Strands hints today", "NYT Strands December 12 2026", "Strands 1014", "Strands spangram today", "Strands answers today"]

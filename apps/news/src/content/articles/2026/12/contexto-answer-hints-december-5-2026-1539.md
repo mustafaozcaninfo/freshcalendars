@@ -2,8 +2,8 @@
 title: "Contexto #1539 Hints & Answer Today, December 5, 2026"
 description: "Contexto #1539, Saturday, Dec. 5, 2026: three hints, the answer, the game's 30 closest words in four groups and where the 500 ranked words fall."
 type: explainer
-publishedAt: "2026-11-30T05:37:01-05:00"
-updatedAt: "2026-11-30T05:37:01-05:00"
+publishedAt: "2026-12-04T00:05:00-05:00"
+updatedAt: "2026-12-04T00:05:00-05:00"
 authors: [news-desk]
 category: puzzles
 keywords: ["Contexto answer today", "Contexto 1539", "Contexto hints", "Contexto December 5 2026", "Contexto today"]

@@ -2,8 +2,8 @@
 title: "Spelling Bee Hints & Answers Today, December 12, 2026"
 description: "Spelling Bee for Saturday, Dec. 12, 2026: center T, 70 words, 344 points, Genius at 241, two pangrams, and how this hive differs from the last four days."
 type: explainer
-publishedAt: "2026-11-30T05:37:01-05:00"
-updatedAt: "2026-11-30T05:37:01-05:00"
+publishedAt: "2026-12-11T00:05:00-05:00"
+updatedAt: "2026-12-11T00:05:00-05:00"
 authors: [news-desk]
 category: puzzles
 keywords: ["Spelling Bee hints today", "Spelling Bee answers today", "NYT Spelling Bee December 12 2026", "Spelling Bee center letter T", "Spelling Bee two pangrams"]

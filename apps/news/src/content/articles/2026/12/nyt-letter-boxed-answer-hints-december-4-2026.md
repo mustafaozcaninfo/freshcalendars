@@ -2,8 +2,8 @@
 title: "Letter Boxed Hints & Answer Today, December 4, 2026"
 description: "Letter Boxed, Friday, Dec. 4, 2026: par 5, sides D/E/R, O/A/S, G/Z/F, N/I/L, a 1,471-word list and 185 other two-word routes, plus why Z is the problem."
 type: explainer
-publishedAt: "2026-11-30T05:37:01-05:00"
-updatedAt: "2026-11-30T05:37:01-05:00"
+publishedAt: "2026-12-03T00:05:00-05:00"
+updatedAt: "2026-12-03T00:05:00-05:00"
 authors: [news-desk]
 category: puzzles
 keywords: ["Letter Boxed answer today", "Letter Boxed hints", "NYT Letter Boxed December 4 2026", "Letter Boxed solution", "Letter Boxed par 5"]
