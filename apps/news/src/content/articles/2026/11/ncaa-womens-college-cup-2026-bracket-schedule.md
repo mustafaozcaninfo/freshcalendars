@@ -3,7 +3,7 @@ title: "NCAA Women's Soccer Tournament 2026 Bracket: College Cup Dec. 10, 13"
 description: "National Collegiate Athletic Association (NCAA) women's soccer 2026: third round Nov. 30, quarterfinals Dec. 5, College Cup Dec. 10 and 13, by time zone"
 type: news
 publishedAt: "2026-11-17T16:52:00-05:00"
-updatedAt: "2026-11-30T10:45:00-05:00"
+updatedAt: "2026-11-30T09:40:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["ncaa women's soccer tournament 2026 bracket", "women's college cup 2026", "ncaa women's soccer tournament schedule 2026", "ncaa women's soccer first round 2026"]

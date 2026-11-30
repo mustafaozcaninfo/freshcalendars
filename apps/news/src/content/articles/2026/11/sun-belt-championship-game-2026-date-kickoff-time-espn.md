@@ -3,7 +3,7 @@ title: "Sun Belt Championship Game 2026: Fri., Dec. 4 at 7 p.m. ET on ESPN"
 description: "Sun Belt Championship Game 2026: Louisiana Tech at Georgia Southern, Fri., Dec. 4, 7 p.m. ET on ESPN, at Paulson Stadium in Statesboro. Printable card."
 type: news
 publishedAt: "2026-11-21T23:25:00-05:00"
-updatedAt: "2026-11-30T10:30:00-05:00"
+updatedAt: "2026-11-30T09:40:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["sun belt championship game 2026", "sun belt championship 2026 time", "sun belt championship tv", "sun belt title game 2026"]
@@ -31,7 +31,7 @@ assets:
         - { label: "Title game tickets", why: "No 2026 on-sale date or price found" }
 hero:
   src: ../../../../assets/news/sun-belt-championship-game-2026-date-kickoff-time-espn/sun-belt-championship-game-2026-date-kickoff-time-espn.webp
-  alt: "Aerial view of Joe Aillet Stadium in Ruston, Louisiana, home field of Louisiana Tech and the West champion that plays the Sun Belt Championship Game 2026 at Georgia Southern"
+  alt: "Aerial view of Joe Aillet Stadium in Ruston, Louisiana, home of Louisiana Tech, which plays the Sun Belt Championship Game 2026 at Georgia Southern"
   caption: "File photo of Joe Aillet Stadium in Ruston, Louisiana, home of West champion Louisiana Tech, which plays the title game at Georgia Southern on Dec. 4."
   credit: "Photo: Quintin Soloviev / Wikimedia Commons, cropped, edited"
   license:
