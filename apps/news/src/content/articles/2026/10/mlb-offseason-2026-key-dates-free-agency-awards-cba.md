@@ -3,7 +3,7 @@ title: "MLB Offseason Calendar 2026: Awards Nov. 1-17, Opening Day Mar. 25"
 description: "The MLB offseason calendar for 2026 began with free agency on Oct. 29. Awards run Nov. 1 to 17. Winter dates, Opening Day 2027 and a free printable."
 type: explainer
 publishedAt: "2026-10-27T10:08:00-04:00"
-updatedAt: "2026-11-14T17:15:00-05:00"
+updatedAt: "2026-11-30T11:34:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["MLB offseason key dates 2026", "when does MLB free agency start 2026", "MLB awards 2026 dates", "MLB CBA expiration December 1 2026"]
@@ -21,7 +21,7 @@ hero:
 summary:
   - "The World Series ended Wednesday, Oct. 28, when Milwaukee won Game 5. Per MLB.com's offseason rules guide, players become free agents the next day, Thursday, Oct. 29, and could sign with new clubs from 5 p.m. ET on Monday, Nov. 2 by our count. MLB.com's guide sets the qualifying offer accept deadline at 4 p.m. ET on Nov. 17 and the non-tender deadline on Nov. 20."
   - "MLB.com's awards guide started with the Gold Glove Awards on Sunday, Nov. 1 and ends with the Silver Slugger Awards on Tuesday, Nov. 17. Yordan Alvarez (Houston) and Pete Crow-Armstrong (Chicago Cubs) won the M.V.P. awards on Thursday, Nov. 12."
-  - "Just Baseball reports the Collective Bargaining Agreement (CBA) expires Dec. 1, 2026 at 11:59 p.m. Eastern Time (ET); MLB and the MLB Players Association have not published a 2026 calendar of other dates."
+  - "The collective bargaining agreement (CBA) expires at 11:59 p.m. ET on Tuesday, Dec. 1, 2026, per MLB's Nov. 25 court filing against the MLB Players Association (MLBPA), quoted by The Associated Press (AP). No lockout has been declared and no new CBA has been reached."
   - "Spring Training games begin Friday, Feb. 19, 2027, and Opening Day is Thursday, Mar. 25, 2027, according to MLB."
 faq:
   - q: "When does MLB free agency start in 2026?"
@@ -33,7 +33,7 @@ faq:
   - q: "When do the 2026 MLB awards come out?"
     a: "From Sunday, Nov. 1 (Gold Glove Awards) to Tuesday, Nov. 17 (Silver Slugger Awards). The BBWAA M.V.P. awards were announced Thursday, Nov. 12: Yordan Alvarez (AL) and Pete Crow-Armstrong (NL), per MLB.com."
   - q: "When does the MLB collective bargaining agreement expire?"
-    a: "Just Baseball reports Dec. 1, 2026 at 11:59 p.m. ET, and The Associated Press reported the same expiration when the deal was signed in 2022."
+    a: "11:59 p.m. ET on Tuesday, Dec. 1, 2026. MLB's Nov. 25 court filing, quoted by AP and NBC Sports, says MLB \"expects to exercise its right to implement a lockout upon expiration of the CBA\" then. CBS Sports reported Nov. 30 that the sides remain far apart."
   - q: "When is the 2026 Rule 5 Draft?"
     a: "Dec. 9, 2026, according to MLB.com's offseason guide."
 sources:
@@ -65,6 +65,22 @@ sources:
     url: "https://frontofficesports.com/?p=253427"
     publisher: "Front Office Sports"
     date: "2026-10-21"
+  - title: "Major League Baseball sues players union ahead of lockout, trying to block possible antitrust suit"
+    url: "https://www.nbcsports.com/mlb/news/major-league-baseball-sues-players-union-ahead-of-lockout-trying-to-block-possible-antitrust-suit"
+    publisher: "NBC Sports (AP)"
+    date: "2026-11-25"
+  - title: "MLB CBA negotiations timeline 2026"
+    url: "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/"
+    publisher: "CBS Sports"
+    date: "2026-11-30"
+  - title: "2026 Silver Slugger Award winners"
+    url: "https://sports.yahoo.com/articles/2026-silver-slugger-award-winners-204421007.html"
+    publisher: "FanSided on Yahoo Sports"
+    date: "2026-11-17"
+  - title: "BBWAA Hall of Fame election"
+    url: "https://baseballhall.org/bbwaa"
+    publisher: "National Baseball Hall of Fame"
+    date: "2026-11-30"
 internalLinks:
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
@@ -102,14 +118,15 @@ assets:
       - ["Tue., Nov. 10, 2026", "BBWAA Manager of the Year"]
       - ["Wed., Nov. 11, 2026", "BBWAA Cy Young and Relief Pitcher of the Year; All-MLB Teams"]
       - ["Thu., Nov. 12, 2026", "BBWAA M.V.P. Awards"]
-      - ["Tue., Nov. 17, 2026", "Silver Slugger Awards; qualifying offer accept deadline, 4 p.m. ET"]
+      - ["Tue., Nov. 17, 2026", "Silver Slugger Awards (announced); qualifying offer accept deadline, 4 p.m. ET"]
       - ["Fri., Nov. 20, 2026", "Non-tender deadline (MLB.com)"]
-      - ["Tue., Dec. 1, 2026", "CBA expires at 11:59 p.m. ET (reported)"]
+      - ["Tue., Dec. 1, 2026", "CBA expires at 11:59 p.m. ET (MLB court filing)"]
       - ["Mon., Dec. 7 to Wed., Dec. 9, 2026", "Winter Meetings, San Diego (reported as scheduled)"]
       - ["Wed., Dec. 9, 2026", "Rule 5 Draft, scheduled (MLB.com)"]
+      - ["Tue., Jan. 19, 2027", "Hall of Fame election results revealed live (Hall of Fame)"]
       - ["Feb. 19, 2027", "Spring Training games begin"]
       - ["Mar. 25, 2027", "Opening Day, 14 games (Opening Night is Wed., Mar. 24)"]
-    note: "Source: MLB.com (checked Nov. 14, 2026); Just Baseball (reported dates)."
+    note: "Source: MLB.com; MLB court filing via AP; Hall of Fame; Just Baseball (reported dates). Checked Nov. 30, 2026."
     noKit: "printable predates the kits; a silent update keeps its layout and changes the facts only"
     description: "A one-page list of the 2026-27 MLB offseason dates: free agency, awards, the GM and Winter Meetings, the CBA expiration and Opening Day."
     alt: "List of MLB offseason dates from free agency in late October 2026 to Opening Day on March 25, 2027"
@@ -147,7 +164,7 @@ Dates and winners below are from MLB.com's awards guide, read Nov. 14, 2026. The
 | Tue., Nov. 10 | BBWAA Manager of the Year | Will Venable (White Sox), Pat Murphy (Brewers) |
 | Wed., Nov. 11 | BBWAA Cy Young; BBWAA Relief Pitcher of the Year; All-MLB Teams; Hank Aaron Awards; Comeback Player of the Year; Rivera/Hoffman Reliever of the Year; Edgar Martinez Outstanding Designated Hitter | Cy Young: Cam Schlittler (Yankees), Jacob Misiorowski (Brewers). Relief Pitcher of the Year: Louis Varland (Blue Jays), Mason Miller (Padres). Executive of the Year: Erik Neander (Rays) |
 | Thu., Nov. 12 | BBWAA M.V.P. Awards | Yordan Alvarez (Astros), Pete Crow-Armstrong (Cubs) |
-| Tue., Nov. 17 | Silver Slugger Awards | Not yet announced; finalists named Nov. 5 |
+| Tue., Nov. 17 | Silver Slugger Awards | Winners announced Nov. 17 (list on MLB.com) |
 
 This was the first season the BBWAA gave a Relief Pitcher of the Year award. MLB.com lists the other Nov. 11 winners, including the Hank Aaron Awards, the Comeback Player of the Year Awards and the All-MLB Teams, in its awards guide.
 
@@ -168,21 +185,22 @@ Each row is labeled official (MLB or MLB.com), reported (a news outlet, not MLB)
 | Tue., Nov. 17 | Silver Slugger Awards | Official |
 | Tue., Nov. 17, 4 p.m. ET | Qualifying offer accept deadline | Official (MLB.com offseason guide) |
 | Fri., Nov. 20, 2026 | Non-tender deadline | Official (MLB.com offseason guide) |
-| Tue., Dec. 1, 2026, 11:59 p.m. ET | Collective Bargaining Agreement (CBA) expires | Reported (Just Baseball) |
+| Tue., Dec. 1, 2026, 11:59 p.m. ET | Collective bargaining agreement (CBA) expires | Per MLB's court filing (AP, NBC Sports) |
 | Mon., Dec. 7 to Wed., Dec. 9 | Winter Meetings, San Diego, reported as scheduled | Reported (Just Baseball); not confirmed by MLB |
 | Wed., Dec. 9 | Rule 5 Draft | Scheduled (MLB.com offseason guide) |
+| Tue., Jan. 19, 2027 | Results of the 83rd Baseball Writers' Association of America (BBWAA) Hall of Fame election revealed live | Official (National Baseball Hall of Fame) |
 | Fri., Feb. 19, 2027 | Spring Training games begin | Official (MLB, Sept. 4, 2026) |
 | Wed., Mar. 24, 2027 | Opening Night on Netflix | Official (MLB, Sept. 4, 2026) |
 | Thu., Mar. 25, 2027 | Opening Day, 14 games | Official (MLB, Sept. 4, 2026) |
 
 ## What happens when the CBA expires on Dec. 1?
 
-Just Baseball (Oct. 13, 2026) reports the Collective Bargaining Agreement "will expire on December 1, 2026 at 11:59 p.m. ET." The Associated Press reported the same expiration when the deal was signed in 2022. MLB and the MLB Players Association have not published a 2026 calendar of these dates, so the Winter Meetings dates above should be rechecked. We do not speculate beyond that: the current agreement expires on that date.
+Major League Baseball sued the MLB Players Association on Wednesday, Nov. 25, 2026 in U.S. District Court in Manhattan. The filing, quoted by The Associated Press on NBC Sports, says: "MLB expects to exercise its right to implement a lockout upon expiration of the CBA at 11:59 p.m. ET on Dec. 1, 2026." MLB called the filing "a defensive measure simply intended to keep the parties at the bargaining table"; the union called the suit "completely frivolous," per AP. CBS Sports reported on Nov. 30 that the sides "remain far apart" with no new agreement. No lockout has been declared. MLB.com has not confirmed the Winter Meetings dates above, so recheck them.
 
 ## What has MLB not announced yet?
 
-The Silver Slugger Award winners (due Nov. 17), the Winter Meetings confirmation from MLB and the 2027 salary arbitration exchange date are not yet announced in the sources we used.
+The Winter Meetings confirmation from MLB and the 2027 salary arbitration exchange date are not yet announced in the sources we used; MLB.com says only mid-January. The Silver Slugger winners were announced Nov. 17.
 
 ## Free MLB offseason dates printable
 
-Our one-page list puts free agency, the awards, the deadlines, the meetings, the CBA expiration and Opening Day in date order. Mark the dates on the [November 2026 printable calendar](/november-calendars.html) and the [December 2026 printable calendar](/december-calendars.html), then count down on the [March 2027 printable calendar](/march-calendars.html). For the end of the season, see [MLB Opening Day 2027](/news/mlb-opening-day-2027-date-march-25-spring-training-all-star/), and for another sport's dates, our [printable National Football League (NFL) schedule](/news/printable-nfl-schedule-2026-2027-pdf/).
+Our one-page list puts free agency, the awards, the deadlines, the meetings, the CBA expiration, the Hall of Fame results and Opening Day in date order. Mark the dates on the [November 2026 printable calendar](/november-calendars.html) and the [December 2026 printable calendar](/december-calendars.html), then count down on the [March 2027 printable calendar](/march-calendars.html). For the end of the season, see [MLB Opening Day 2027](/news/mlb-opening-day-2027-date-march-25-spring-training-all-star/), and for another sport's dates, our [printable National Football League (NFL) schedule](/news/printable-nfl-schedule-2026-2027-pdf/).

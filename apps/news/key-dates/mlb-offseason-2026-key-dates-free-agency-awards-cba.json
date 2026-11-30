@@ -16,7 +16,15 @@
     "label": "MLB non-tender deadline"
   },
   {
+    "date": "2026-12-01",
+    "label": "CBA expires, 11:59 p.m. ET (MLB court filing)"
+  },
+  {
     "date": "2026-12-09",
     "label": "MLB Rule 5 Draft"
+  },
+  {
+    "date": "2027-01-19",
+    "label": "Hall of Fame election results revealed"
   }
 ]
