@@ -83,7 +83,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [the-gilded-age-season-4-premiere-time-november-1-hbo-max, new-on-hulu-november-2026-release-dates, new-netflix-shows-november-2026-black-doves-empress-hunting-wives]
+related: [the-gilded-age-season-4-premiere-time-november-1-hbo-max, new-on-hulu-november-2026-release-dates, new-on-hbo-max-december-2026-harry-potter-december-25]
 downloads:
   - group: "New on HBO Max printables"
     title: "New on HBO Max, November 2026: Watch Calendar"

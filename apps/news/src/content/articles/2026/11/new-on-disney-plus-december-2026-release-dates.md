@@ -96,7 +96,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [new-on-hulu-december-2026-release-dates, new-on-disney-plus-november-2026-release-dates, new-on-paramount-plus-december-2026-release-dates]
+related: [new-on-hulu-december-2026-release-dates, new-on-disney-plus-november-2026-release-dates, new-on-hbo-max-december-2026-harry-potter-december-25]
 downloads:
   - group: "New on Disney+ printables"
     title: "New on Disney+, December 2026: Watch List"
