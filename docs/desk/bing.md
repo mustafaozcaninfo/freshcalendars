@@ -1,14 +1,13 @@
 # Bing Webmaster Tools (generated, do not edit)
 
-Read 2026-11-29T17:47 UTC for https://freshcalendars.com/. Bing's results also appear on Yahoo and DuckDuckGo. Bing's data lags a few days. Source: `scripts/news-bing.mjs`, daily.
+Read 2026-11-30T09:14 UTC for https://freshcalendars.com/. Bing's results also appear on Yahoo and DuckDuckGo. Bing's data lags a few days. Source: `scripts/news-bing.mjs`, daily.
 
 ## Clicks and impressions
 
-Last 7 days with data: 5,174 clicks, 451,679 impressions (the 7 before: 2,806 clicks, 445,413 impressions).
+Last 7 days with data: 5,233 clicks, 452,840 impressions (the 7 before: 3,072 clicks, 455,755 impressions).
 
 | Day | Clicks | Impressions |
 |---|---:|---:|
-| 2026-11-14 | 240 | 23,265 |
 | 2026-11-15 | 362 | 30,496 |
 | 2026-11-16 | 462 | 76,142 |
 | 2026-11-17 | 417 | 78,011 |
@@ -22,6 +21,7 @@ Last 7 days with data: 5,174 clicks, 451,679 impressions (the 7 before: 2,806 cl
 | 2026-11-25 | 1,036 | 91,196 |
 | 2026-11-26 | 1,103 | 76,673 |
 | 2026-11-27 | 684 | 57,022 |
+| 2026-11-28 | 565 | 34,768 |
 
 ## Top queries, last 28 days
 
@@ -90,30 +90,30 @@ Queries at position 2.5 to 20 with 50+ impressions and a click rate under 3%: th
 | /news/veterans-day-free-meals-discounts/ | 75,977 | 2,247 | 3.0% | 5.0 |
 | /news/daylight-saving-time-ends-november-1-2026/ | 26,168 | 278 | 1.1% | 6.0 |
 | /news/day-of-the-dead-2026-dia-de-los-muertos-dates/ | 25,941 | 496 | 1.9% | 2.1 |
-| /news/home-depot-black-friday-2026-sale-dates-november-5-25-store-hours/ | 15,202 | 113 | 0.7% | 5.8 |
+| /news/home-depot-black-friday-2026-sale-dates-november-5-25-store-hours/ | 20,185 | 150 | 0.7% | 6.1 |
+| /news/cracker-barrel-holiday-menu-2026-thanksgiving-heat-and-serve/ | 16,299 | 130 | 0.8% | 6.0 |
+| /news/winter-solstice-2026-december-21-shortest-day-sunset-times/ | 14,657 | 86 | 0.6% | 6.0 |
+| /news/is-the-day-after-thanksgiving-a-state-holiday-2026-states-closed-november-27/ | 13,422 | 241 | 1.8% | 4.8 |
+| /news/downloads/week-numbers-2027/week-number-calendar-2027.pdf | 12,467 | 321 | 2.6% | 5.5 |
 | /news/marine-corps-birthday-2026-november-10-251st/ | 11,390 | 25 | 0.2% | 6.0 |
+| /news/thanksgiving-football-schedule-2026-nfl-college-games/ | 10,727 | 1,029 | 9.6% | 4.4 |
+| /news/costco-holiday-hours-closures-2026-2027/ | 10,000 | 136 | 1.4% | 4.8 |
+| /news/army-navy-game-2026-date-kickoff-time-metlife-stadium-tv/ | 9,561 | 235 | 2.5% | 3.5 |
 | /news/when-do-2026-election-winners-take-office-congress-governors/ | 9,426 | 165 | 1.8% | 5.6 |
-| /news/winter-solstice-2026-december-21-shortest-day-sunset-times/ | 8,658 | 47 | 0.5% | 6.0 |
-| /news/downloads/week-numbers-2027/week-number-calendar-2027.pdf | 8,441 | 183 | 2.2% | 5.7 |
-| /news/army-navy-game-2026-date-kickoff-time-metlife-stadium-tv/ | 8,084 | 215 | 2.7% | 3.4 |
 | /news/grey-cup-2026-date-kickoff-time-calgary-cfl-playoffs/ | 7,946 | 171 | 2.2% | 5.4 |
+| /news/printable-nfl-schedule-2026-2027-pdf/ | 7,639 | 135 | 1.8% | 6.0 |
 | /news/nurse-practitioner-week-2026-november-8-14-aanp-events/ | 6,952 | 40 | 0.6% | 5.0 |
 | /news/international-mens-day-2026-november-19-theme/ | 6,855 | 20 | 0.3% | 6.7 |
 | /news/halloween-2026-what-day-trick-or-treating-start/ | 6,614 | 24 | 0.4% | 6.0 |
-| /news/costco-holiday-hours-closures-2026-2027/ | 6,301 | 119 | 1.9% | 4.1 |
-| /news/cracker-barrel-holiday-menu-2026-thanksgiving-heat-and-serve/ | 6,189 | 72 | 1.2% | 6.0 |
-| /news/printable-nfl-schedule-2026-2027-pdf/ | 5,870 | 103 | 1.8% | 6.0 |
+| /news/is-christmas-eve-a-federal-holiday-2026/ | 6,240 | 126 | 2.0% | 4.3 |
+| /news/cpkc-holiday-train-2026-schedule-stops-times/ | 5,809 | 280 | 4.8% | 5.3 |
+| /news/black-friday-2026-ad-tracker-walmart-target-best-buy/ | 5,464 | 143 | 2.6% | 6.0 |
 | /news/nyt-connections-hints-answers-november-16-2026-1254/ | 5,425 | 58 | 1.1% | 7.0 |
+| /news/liquor-stores-open-thanksgiving-2026-by-state/ | 5,297 | 313 | 5.9% | 3.0 |
 | /news/bonfire-night-2026-thursday-november-5-fireworks-rules/ | 5,296 | 44 | 0.8% | 5.9 |
 | /news/remembrance-sunday-2026-cenotaph-timings-8-november-festival-of-remembrance/ | 5,095 | 32 | 0.6% | 7.0 |
-| /news/brewers-world-series-parade-2026-friday-october-30-time-route-rally/ | 5,058 | 67 | 1.3% | 5.0 |
-| /news/downloads/federal-pay-2027/federal-pay-period-calendar-2027-nfc.pdf | 4,779 | 82 | 1.7% | 7.0 |
-| /news/is-christmas-eve-a-federal-holiday-2026/ | 4,605 | 117 | 2.5% | 4.0 |
-| /news/ramadan-2027-calendar-dates-timetable/ | 4,264 | 17 | 0.4% | 7.0 |
-| /news/nyt-connections-hints-answers-november-11-2026-1249/ | 4,248 | 104 | 2.4% | 4.0 |
-| /news/royal-agricultural-winter-fair-2026-dates-hours-horse-show-toronto/ | 4,159 | 52 | 1.3% | 6.8 |
 
 ## Crawl and index
 
-Latest day 2026-11-28: 8,912 pages crawled, 74 crawl errors, 5,174 pages in the index, 451 inbound links, 111 blocked by robots.txt.
+Latest day 2026-11-29: 9,358 pages crawled, 44 crawl errors, 5,229 pages in the index, 483 inbound links, 128 blocked by robots.txt.
 
