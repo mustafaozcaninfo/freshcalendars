@@ -2,8 +2,8 @@
 title: "Rudolph the Red-Nosed Reindeer on TV 2026: Dec. 4 at 8 p.m. on NBC"
 description: "Rudolph the Red-Nosed Reindeer airs Fri., Dec. 4 at 8 p.m. ET/PT on NBC, encore Dec. 17. Both airings, NBC's other classic nights and a printable card."
 type: news
-publishedAt: "2026-11-30T11:30:00-05:00"
-updatedAt: "2026-11-30T11:30:00-05:00"
+publishedAt: "2026-11-30T10:51:00-05:00"
+updatedAt: "2026-11-30T10:51:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["when is rudolph the red-nosed reindeer on tv 2026", "rudolph on tv 2026", "rudolph the red nosed reindeer 2026 nbc time", "rudolph encore 2026"]

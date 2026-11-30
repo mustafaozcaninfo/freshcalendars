@@ -2,7 +2,7 @@
 title: "Conference USA Championship Game 2026: Liberty Hosts Jax State, 6 p.m."
 description: "Conference USA Championship Game 2026: Fri., Dec. 4, 6 p.m. ET on CBS Sports Network at Liberty. Four time zones, both records, a printable game-day card."
 type: news
-publishedAt: "2026-11-30T11:30:00-05:00"
+publishedAt: "2026-11-30T10:50:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["conference usa championship game 2026", "cusa championship game 2026 time", "liberty vs jacksonville state conference usa championship", "conference usa championship tv channel"]

@@ -1,8 +1,8 @@
 ---
 title: "College Football Transfer Portal Window 2027: Opens Mon., Jan. 4"
-description: "The football transfer portal window opens Mon., Jan. 4, 2027 and runs 10 days to Jan. 13 by our count of the NCAA rule, laid against the CFP dates."
+description: "The football transfer window opens Jan. 4, 2027 and closes Jan. 13 by our count of the National Collegiate Athletic Association (NCAA) rule. Printable."
 type: news
-publishedAt: "2026-11-30T11:30:00-05:00"
+publishedAt: "2026-11-30T10:52:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["transfer portal window 2026 football dates", "college football transfer portal window 2027", "when does the transfer portal open 2027", "transfer portal dates january 2027"]
@@ -19,8 +19,8 @@ assets:
     title: "College Football Transfer Portal Window 2027 Dates"
     subtitle: "The 10-day FBS and FCS window, Jan. 4-13, 2027, counted from the NCAA rule"
     note: "Source: NCAA, Division I Cabinet approves new transfer windows in several sports (Oct. 7, 2026); CBS Sports (Sept. 29, 2025). The 2027 dates are Fresh Calendars' count from the rule; the NCAA has not printed them."
-    description: "Printable timeline of the 2027 college football transfer portal window: opens Mon., Jan. 4, closes Wed., Jan. 13, with the 2026 window for comparison."
-    alt: "Printable timeline of the 2027 college football transfer portal window, Jan. 4 to Jan. 13, with the 2026 window for comparison"
+    description: "Printable table of the 2027 college football transfer portal window: opens Mon., Jan. 4, closes Wed., Jan. 13, with the 2026 window for comparison."
+    alt: "Printable table of the 2027 college football transfer portal window, Jan. 4 to Jan. 13, with the 2026 window for comparison"
     data:
       columns:
         - { key: "item", label: "Item" }
@@ -96,6 +96,15 @@ internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
 related: [college-football-bowl-schedule-2026-27-dates-times-tv-cfp, college-football-playoff-rankings-2026-schedule-dates-times, fcs-playoffs-2026-bracket-schedule-dates-championship-nashville]
+downloads:
+  - group: "College Football Transfer Portal Window 2027 Dates printables"
+    title: "College Football Transfer Portal Window 2027 Dates"
+    description: "Printable table of the 2027 college football transfer portal window: opens Mon., Jan. 4, closes Wed., Jan. 13, with the 2026 window for comparison."
+    preview: ../../../../assets/news/transfer-portal-2027/college-football-transfer-portal-window-2027-dates.png
+    alt: "Printable table of the 2027 college football transfer portal window, Jan. 4 to Jan. 13, with the 2026 window for comparison"
+    pdf: "/news/downloads/transfer-portal-2027/college-football-transfer-portal-window-2027-dates.pdf"
+    png: "/news/downloads/transfer-portal-2027/college-football-transfer-portal-window-2027-dates.png"
+    pages: 1
 draft: false
 ---
 
