@@ -3,7 +3,7 @@ title: "December 6, 2026 in Canada: Flags at Half-Mast Sunrise to Sunset"
 description: "Flags on federal buildings in Canada, Peace Tower included, are half-masted sunrise to sunset on Sun., Dec. 6, 2026. All 2026-27 half-mast days, printable."
 type: explainer
 publishedAt: "2026-11-08T12:37:00-05:00"
-updatedAt: "2026-11-08T12:37:00-05:00"
+updatedAt: "2026-11-30T05:22:52-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["december 6 national day of remembrance 2026", "flags half mast december 6 canada", "why are flags at half mast december 6", "national day of remembrance and action on violence against women"]
@@ -35,7 +35,6 @@ assets:
         - { date: "2027-12-06", cells: { "Federal rule": "National Day of Remembrance and Action on Violence Against Women" }, src: 1, quote: "December 6, National Day of Remembrance and Action on Violence Against Women." }
       unconfirmed:
         - { label: "Second and last Sundays in September", why: "The rules give weekday rules, not fixed dates; they fall on Sept. 12 and Sept. 26, 2027" }
-        - { label: "Dec. 2026 half-masting notice", why: "Canadian Heritage had not listed a notice for Dec. 6, 2026 as of Nov. 8, 2026" }
 hero:
   src: ../../../../assets/news/december-6-national-day-of-remembrance-2026-canada-flags-half-mast/december-6-national-day-of-remembrance-2026-canada-flags-half-mast.webp
   alt: "The 14 light beams of the Montréal Polytechnique memorial on Mount Royal, lit for the National Day of Remembrance on December 6"
@@ -49,13 +48,13 @@ hero:
 summary:
   - "Dec. 6, 2026 is a Sunday, and Canadian Heritage lists it among the Special Days when the National Flag of Canada is half-masted from sunrise to sunset."
   - "The day is the National Day of Remembrance and Action on Violence Against Women, named in a 1991 federal Act; the Act does not make it a holiday."
-  - "Canadian Heritage had not listed a Dec. 6, 2026 half-masting notice as of Nov. 8, 2026."
+  - "Canadian Heritage posted its Dec. 6, 2026 notice: half-masting \"From sunrise to sunset on December 6, 2026\" on all Government of Canada buildings and establishments, including the Peace Tower."
   - "Ontario half-masts flags annually on Dec. 6; British Columbia directed it in 2022."
 faq:
   - q: "Is December 6 a statutory holiday in Canada?"
     a: "The National Day of Remembrance Act names the day and says nothing about a holiday. It sets the name only: \"Throughout Canada, in each and every year, the 6th day of December shall be known under the name of 'National Day of Remembrance and Action on Violence Against Women'\"."
   - q: "When do the 16 Days of Activism run in 2026?"
-    a: "Women and Gender Equality Canada gives \"November 25 to December 10\". The 2026 theme has not been announced."
+    a: "Women and Gender Equality Canada gives \"November 25 to December 10\". It has not named a 2026 theme."
   - q: "Are the Montréal light beams lit in 2026?"
     a: "The City of Montréal has not announced its 2026 commemoration. In 2024 the 14 beams on Mount Royal were lit at 5:10 p.m."
 sources:
@@ -78,7 +77,7 @@ sources:
   - title: "Half-masting notices"
     url: "https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html"
     publisher: "Canadian Heritage"
-    date: "2026-11-08"
+    date: "2026-11-30"
   - title: "Flag protocol"
     url: "https://www.ontario.ca/document/flag-protocol"
     publisher: "Government of Ontario"
@@ -117,7 +116,7 @@ downloads:
 draft: false
 ---
 
-**Flags on federal buildings in Canada, including the Peace Tower, are half-masted from sunrise to sunset on Sunday, Dec. 6, 2026, for the National Day of Remembrance and Action on Violence Against Women.** Canadian Heritage lists the day among its Special Days in "Rules for half-masting the National Flag of Canada". As of Nov. 8, 2026, its half-masting notices page lists notices up to Remembrance Day on Nov. 11 and none yet for Dec. 6.
+**Flags on federal buildings in Canada, including the Peace Tower, are half-masted from sunrise to sunset on Sunday, Dec. 6, 2026, for the National Day of Remembrance and Action on Violence Against Women.** Canadian Heritage lists the day among its Special Days in "Rules for half-masting the National Flag of Canada". Its half-masting notices page now carries the Dec. 6, 2026 notice, "Notice of half-masting: National Day of Remembrance and Action on Violence Against Women", for "All Government of Canada buildings and establishments across the country, including the Peace Tower in Ottawa", with the masting period "From sunrise to sunset on December 6, 2026" (read Nov. 30, 2026).
 
 ## What the federal rule says about Dec. 6
 
@@ -151,11 +150,11 @@ Dec. 6 falls on a Sunday in 2026 and a Monday in 2027. The printable lists these
 
 | Government | What it says about Dec. 6 | Year of the source |
 |---|---|---|
-| Canada (Canadian Heritage) | Flag half-masted on all federal buildings and establishments in Canada, including the Peace Tower, sunrise to sunset | Rules page, checked Nov. 8, 2026 |
+| Canada (Canadian Heritage) | Flag half-masted on all federal buildings and establishments in Canada, including the Peace Tower, sunrise to sunset | Rules page, checked Nov. 8, 2026; Dec. 6, 2026 notice read Nov. 30, 2026 |
 | Ontario | "Ontario annually half-masts flags from sunrise to sunset" on Dec. 6 | Page updated Sept. 25, 2026 |
 | British Columbia | "Canadian flags on all B.C. government buildings will be flown at half-mast on December 6, ... from sunrise until sunset" | Deputy Minister's Bulletin, Dec. 2, 2022 |
 
-The British Columbia line is the province's 2022 direction; a 2026 notice had not been posted. For the same remembrance season, the November story on the [International Day for the Elimination of Violence Against Women and the 16 Days](/news/international-day-elimination-violence-against-women-2026-november-25-16-days/) covers the campaign that runs "November 25 to December 10", per Women and Gender Equality Canada. The 2026 theme has not been announced.
+The British Columbia line is the province's 2022 direction; a 2026 notice had not been posted. For the same remembrance season, the November story on the [International Day for the Elimination of Violence Against Women and the 16 Days](/news/international-day-elimination-violence-against-women-2026-november-25-16-days/) covers the campaign that runs "November 25 to December 10", per Women and Gender Equality Canada, which has not named a 2026 theme.
 
 ## What happens in Montréal on Dec. 6?
 
