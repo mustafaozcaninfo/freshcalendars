@@ -58,7 +58,7 @@ internalLinks:
     label: "When is Cyber Monday?"
   - href: "/when-is/black-friday/"
     label: "When is Black Friday?"
-related: [amazon-black-friday-2026-sale-dates-when-does-it-start, cyber-monday-2026-date-sale-start-times-by-store, black-friday-2026-ad-tracker-walmart-target-best-buy]
+related: [amazon-black-friday-2026-sale-dates-when-does-it-start, cyber-monday-2026-date-sale-start-times-by-store, amazon-holiday-return-policy-2026-january-31]
 downloads:
   - group: "Amazon Cyber Monday 2026 Times printables"
     title: "Amazon Cyber Monday 2026 Times"

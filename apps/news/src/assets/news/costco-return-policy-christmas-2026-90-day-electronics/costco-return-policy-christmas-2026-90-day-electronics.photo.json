@@ -1,0 +1,22 @@
+{
+  "ref": "commons:File:Costco.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Costco",
+  "page": "https://commons.wikimedia.org/wiki/File:Costco.jpg",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Costco.jpg",
+  "width": 3000,
+  "height": 4000,
+  "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Costco.jpg?width=640",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "EvanCarroll",
+  "authorUrl": "https://commons.wikimedia.org/wiki/User:EvanCarroll",
+  "ok": true,
+  "slug": "costco-return-policy-christmas-2026-90-day-electronics",
+  "fetchedAt": "2026-11-30T19:43:04.699Z",
+  "original": "4000×3000",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: EvanCarroll / Wikimedia Commons, cropped, edited",
+  "overlay": true
+}
