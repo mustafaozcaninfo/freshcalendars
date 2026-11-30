@@ -108,7 +108,7 @@ internalLinks:
     label: "When is Black Friday?"
   - href: "/when-is/cyber-monday/"
     label: "When is Cyber Monday?"
-related: [bose-black-friday-2026-quietcomfort-deals-prices, samsung-black-friday-2026-dates-november-2-30, cyber-monday-2026-date-sale-start-times-by-store]
+related: [apple-holiday-return-policy-2026-january-8, samsung-black-friday-2026-dates-november-2-30, cyber-monday-2026-date-sale-start-times-by-store]
 downloads:
   - group: "Apple Black Friday 2026 Gift Card Amounts printables"
     title: "Apple Black Friday 2026 Gift Card Amounts"
