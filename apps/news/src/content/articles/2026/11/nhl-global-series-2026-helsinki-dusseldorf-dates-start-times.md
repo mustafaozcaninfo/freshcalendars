@@ -3,7 +3,7 @@ title: "NHL Global Series 2026: Helsinki Nov. 12, 14, Düsseldorf Dec. 18, 20"
 description: "The NHL Global Series 2026 continues in Helsinki on Nov. 14 at 1 p.m. ET after Carolina won Game 1, 4-1. A puck-drop table converts all four games."
 type: news
 publishedAt: "2026-11-07T17:17:00-05:00"
-updatedAt: "2026-11-13T16:07:00-05:00"
+updatedAt: "2026-11-30T11:20:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["nhl global series 2026", "nhl helsinki 2026", "hurricanes kraken helsinki time", "nhl dusseldorf 2026"]
@@ -23,16 +23,16 @@ summary:
   - "The Carolina Hurricanes beat the Seattle Kraken 4-1 in Helsinki on Thursday, Nov. 12. Game 2 is Saturday, Nov. 14, 2026, at 8 p.m. Eastern European Time (EET), per the National Hockey League (NHL)."
   - "The Carolina Hurricanes convert those puck drops to noon and 1 p.m. Eastern Time (ET); the Seattle Kraken give 9 a.m. and 10 a.m. Pacific Time (PT)."
   - "NHL.com's German page lists Senators vs. Blackhawks in Düsseldorf on Friday, Dec. 18, at 19:00 and Sunday, Dec. 20, 2026, at 14:00 Central European Time (CET), which is 1 p.m. and 8 a.m. ET by our conversion."
-  - "NHL.com lists Prime Video, NHL Network and Sportsnet One among the Game 2 broadcasters; Düsseldorf TV is not yet announced."
+  - "NHL.com lists Prime Video, NHL Network and Sportsnet One among the Game 2 broadcasters; in Germany both Düsseldorf games are on the free-to-air channel Nitro, its owner's streaming service and Sky Sport; U.S. and Canadian TV is not yet announced."
 faq:
   - q: "What time is Hurricanes vs. Kraken in Helsinki?"
     a: "Game 1 was Thursday, Nov. 12, 2026, at 7 p.m. EET (noon ET), and Carolina won 4-1. Game 2 is Saturday, Nov. 14, at 8 p.m. EET (1 p.m. ET), per NHL.com and the Hurricanes."
   - q: "Where are the NHL Global Series games in Finland played?"
     a: "At Veikkaus Arena in Helsinki, formerly known as Hartwall Arena. The arena says it holds up to 15,500 guests."
   - q: "What time are the Senators and Blackhawks games in Düsseldorf?"
-    a: "NHL.com lists Friday, Dec. 18, at 19:00 and Sunday, Dec. 20, 2026, at 14:00 local time at the Düsseldorf dome venue. By our conversion that is 1 p.m. ET and 8 a.m. ET."
+    a: "NHL.com lists Friday, Dec. 18, at 19:00 and Sunday, Dec. 20, 2026, at 14:00 local time at the dome arena in Düsseldorf. By our conversion that is 1 p.m. ET and 8 a.m. ET."
   - q: "What channel shows the NHL Global Series 2026?"
-    a: "For Game 2, NHL.com lists Prime Video, NHL Network and Sportsnet One, plus local stations in the Seattle market. In Finland, the NHL says fans can watch on Viaplay 1 Urheilu and one other channel. Düsseldorf broadcasts are not yet announced."
+    a: "For Game 2, NHL.com lists Prime Video, NHL Network and Sportsnet One, plus local stations in the Seattle market. In Finland, the NHL says fans can watch on Viaplay 1 Urheilu and one other channel. In Germany, NHL.com says both Düsseldorf games are live on the free-to-air channel Nitro, its owner's streaming service and Sky Sport; U.S. and Canadian broadcasters for them are not yet announced."
   - q: "Which team is the home team in Helsinki?"
     a: "The Kraken say each club gets a designated home matchup, but no official page we read says which game is whose."
 sources:
@@ -78,6 +78,25 @@ sources:
   - title: "NHL Global Series Germany"
     url: "https://www.nhl.com/de/events/international/2026-27/germany"
     publisher: "NHL.com (Deutschland)"
+  - title: "NHL expands media rights agreement with RTL Deutschland for free-to-air coverage"
+    url: "https://www.nhl.com/news/nhl-expands-media-rights-agreement-with-rtl-deutschland-for-free-to-air-coverage"
+    publisher: "NHL.com"
+    date: "2026-11-10"
+  - title: "Senators, Blackhawks to hold open practices ahead of Global Series Germany"
+    url: "https://www.nhl.com/news/nhl-announces-open-practices-for-global-series-germany"
+    publisher: "NHL.com"
+    date: "2026-11-11"
+  - title: "NHL set to bring Fan Fest to Global Series Germany for Blackhawks-Senators"
+    url: "https://www.nhl.com/news/nhl-to-bring-fan-fest-to-global-series-germany"
+    publisher: "NHL.com"
+    date: "2026-11-24"
+  - title: "2026 Global Series Germany"
+    url: "https://www.nhl.com/blackhawks/fans/global-series-2026"
+    publisher: "Chicago Blackhawks"
+    date: "2026-11-30"
+  - title: "NHL Global Series Germany"
+    url: "https://www.nhl.com/events/international/2026-27/germany"
+    publisher: "NHL.com"
   - title: "2026 Global Series Germany part of campaign to grow game in country"
     url: "https://www.nhl.com/news/2026-global-series-germany-part-of-campaign-to-grow-game-in-country-senators-blackhawks"
     publisher: "NHL.com"
@@ -107,10 +126,10 @@ assets:
       layout: table
       events:
         - { start: "2026-11-14T20:00+02:00", tz: "Europe/Helsinki", title: "Hurricanes vs. Kraken, Game 2", detail: "Veikkaus Arena, Helsinki", airing: live, src: 2, quote: "Game 2 – Saturday, Nov. 14, 2026, 8 p.m. EET" }
-        - { start: "2026-12-18T19:00+01:00", tz: "Europe/Berlin", title: "Senators vs. Blackhawks", detail: "Düsseldorf", airing: live, src: 8, quote: ["18. Dezember: 19:00 Uhr", "Dec. 18 and Dec. 20"] }
-        - { start: "2026-12-20T14:00+01:00", tz: "Europe/Berlin", title: "Senators vs. Blackhawks", detail: "Düsseldorf", airing: live, src: 8, quote: ["20. Dezember: 14:00 Uhr", "Dec. 18 and Dec. 20"] }
+        - { start: "2026-12-18T19:00+01:00", tz: "Europe/Berlin", title: "Senators vs. Blackhawks", detail: "Düsseldorf dome · Germany: Nitro, Sky Sport, streaming", airing: live, src: 8, quote: ["18. Dezember: 19:00 Uhr", "Dec. 18 and Dec. 20"] }
+        - { start: "2026-12-20T14:00+01:00", tz: "Europe/Berlin", title: "Senators vs. Blackhawks", detail: "Düsseldorf dome · Germany: Nitro, Sky Sport, streaming", airing: live, src: 8, quote: ["20. Dezember: 14:00 Uhr", "Dec. 18 and Dec. 20"] }
       unconfirmed:
-        - { label: "TV for the two Düsseldorf games", why: "not yet announced" }
+        - { label: "U.S. and Canadian TV for the two Düsseldorf games", why: "not yet announced" }
         - { label: "Home team for each Helsinki game", why: "not stated on any official page we read" }
 downloads:
   - group: "NHL Global Series 2026 Game Schedule printables"
@@ -151,7 +170,7 @@ The Kraken said these are their first regular-season games outside North America
 
 ## Where to watch Hurricanes vs. Kraken?
 
-NHL.com says the games are available through international media rightsholders and, in certain territories, on NHL.TV through a streaming partner. In Finland, the NHL's Fan Fest release says fans can watch on Viaplay 1 Urheilu and one other channel. NHL.com lists the Game 2 broadcasters as Prime Video, NHL Network, Sportsnet One and local stations. The Kraken list one local station and Prime Video for Game 1, and two local stations and Prime Video for Game 2. Broadcasts of the Düsseldorf games are not yet announced.
+NHL.com says the games are available through international media rightsholders and, in certain territories, on NHL.TV through a streaming partner. In Finland, the NHL's Fan Fest release says fans can watch on Viaplay 1 Urheilu and one other channel. NHL.com lists the Game 2 broadcasters as Prime Video, NHL Network, Sportsnet One and local stations. The Kraken list one local station and Prime Video for Game 1, and two local stations and Prime Video for Game 2. For Düsseldorf, NHL.com's Nov. 10, 2026 release on its expanded German media rights agreement says both games will be broadcast live on the free-to-air channel Nitro, its owner's streaming service and Sky Sport in Germany. U.S. and Canadian broadcasters for the Düsseldorf games are not yet announced.
 
 ## What is the Helsinki Fan Fest schedule?
 
@@ -167,7 +186,9 @@ The Kraken listed an open practice on Friday, Nov. 13, from 11 a.m. to 2:15 p.m.
 
 ## When are the Senators and Blackhawks games in Düsseldorf?
 
-NHL.com's German event page lists "Chicago Blackhawks gegen Ottawa Senators" at a dome venue in Düsseldorf on Dec. 18 at 19:00 and Dec. 20 at 14:00. NHL.com's March 13, 2026 story confirms both dates and says the league has held 22 games in Germany, one of them in the regular season: the Sabres beat the Kings 4-2 in Berlin on Oct. 8, 2011. A fan event, Kö on Ice, runs on the Königsallee from Nov. 6 to Jan. 10. Ticket prices and the Chicago and Ottawa broadcasts are not yet announced.
+NHL.com's German event page lists "Chicago Blackhawks gegen Ottawa Senators" at the dome arena in Düsseldorf on Dec. 18 at 19:00 and Dec. 20 at 14:00. NHL.com's March 13, 2026 story confirms both dates and says the league has held 22 games in Germany, one of them in the regular season: the Sabres beat the Kings 4-2 in Berlin on Oct. 8, 2011. A fan event, Kö on Ice, runs on the Königsallee from Nov. 6 to Jan. 10. 
+
+The week around the games has more events, per NHL.com. The Senators and Blackhawks hold open practices on Saturday, Dec. 19, beginning at 11 a.m. CET at the Düsseldorf dome arena, first-come, first-served while supplies last. The NHL's Fan Fest has a Schadowstraße site open to the public daily from Nov. 30 to Dec. 24 (no hours given) and a site at the dome arena on Dec. 18 from 4 to 7 p.m., Dec. 19 from 10 a.m. to 3 p.m. and Dec. 20 from 11 a.m. to 2 p.m., local time. The Blackhawks' Global Series page says "Tickets are sold out."
 
 ## Free NHL Global Series printable
 
