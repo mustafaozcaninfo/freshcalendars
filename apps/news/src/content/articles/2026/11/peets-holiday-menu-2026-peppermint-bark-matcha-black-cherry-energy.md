@@ -39,8 +39,8 @@ assets:
       note: "Menu began Nov. 4, 2026. No prices or end date were announced."
 hero:
   src: ../../../../assets/news/peets-holiday-menu-2026-peppermint-bark-matcha-black-cherry-energy/peets-holiday-menu-2026-peppermint-bark-matcha-black-cherry-energy.webp
-  alt: "A red holiday latte beside pine cones, a stock photo for the Peet's holiday menu 2026"
-  caption: "A holiday latte (stock photo, not a Peet's drink); Peet's 2026 holiday menu launched Nov. 4."
+  alt: "Holiday latte with pine cones under the card New at Peet's: Iced Peppermint Bark Matcha and Sparkling Black Cherry Energy, Peet's holiday menu 2026"
+  caption: "Peet's holiday menu 2026 adds two drinks, Iced Peppermint Bark Matcha and Sparkling Black Cherry Energy, from Nov. 4 (stock photo, not a Peet's drink)."
   credit: "Photo: Toa Heftiba heftiba / Wikimedia Commons, cropped, edited"
   license:
     name: "CC0"

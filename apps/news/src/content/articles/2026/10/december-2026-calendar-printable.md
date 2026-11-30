@@ -229,7 +229,13 @@ downloads:
 draft: false
 ---
 
-**December 2026 starts on Tuesday, Dec. 1 and has 31 days, one federal holiday and 22 working days.** The holiday is Christmas Day on Friday, Dec. 25, according to the U.S. Office of Personnel Management (OPM); Christmas Eve, Thursday, Dec. 24, is not a federal holiday. Hanukkah runs from sundown Friday, Dec. 4 to nightfall Saturday, Dec. 12, per Hebcal and Chabad.org. Below are 16 free December 2026 calendar templates, each drawn by Fresh Calendars and saved as a one-page PDF with real, selectable text. Click any picture to open its PDF.
+**December 2026 starts on Tuesday, Dec. 1 and has 31 days, one federal holiday and 22 working days.** The holiday is Christmas Day on Friday, Dec. 25, according to the U.S. Office of Personnel Management (OPM); Christmas Eve, Thursday, Dec. 24, is not a federal holiday. Hanukkah runs from sundown Friday, Dec. 4 to nightfall Saturday, Dec. 12, per Hebcal and Chabad.org. Below are 16 free December 2026 calendar templates, each drawn by Fresh Calendars and saved as a one-page PDF with real, selectable text. Click any picture to open its PDF. [Jump to the 16 printable templates](#16-free-printable-december-2026-calendar-templates).
+
+Our main layout, with Christmas and Hanukkah marked:
+
+<a class="tpl" href="/news/downloads/december-2026-calendar/december-2026-calendar-with-holidays.pdf"><img title="Download December 2026 Calendar With Holidays (PDF)" src="/news/downloads/december-2026-calendar/december-2026-calendar-with-holidays.webp" alt="December 2026 calendar printable with holidays, Sunday start, Christmas Day Dec. 25 in red and Hanukkah Dec. 4-12 marked" width="1100" height="1424" loading="lazy" decoding="async"></a>
+
+[Download the December 2026 Calendar With Holidays PDF](/news/downloads/december-2026-calendar/december-2026-calendar-with-holidays.pdf), [PNG image](/news/downloads/december-2026-calendar/december-2026-calendar-with-holidays.png). Portrait, Sunday start, US Letter, one page.
 
 ## December 2026 at a glance
 
