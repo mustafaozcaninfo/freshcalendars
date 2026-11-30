@@ -1,6 +1,8 @@
 # Bing Webmaster Tools, shop (generated, do not edit)
 
-Read 2026-11-30 09:14 UTC for https://shop.freshcalendars.com/. "In index" is the number of the shop's pages Bing holds; ChatGPT search takes its sources from Bing. Bing's data lags a few days. Source: `scripts/news-bing.mjs`, daily.
+Read 2026-11-30 22:30 UTC for https://shop.freshcalendars.com/. "In index" is the number of the shop's pages Bing holds; ChatGPT search takes its sources from Bing. Bing's data lags a few days. Source: `scripts/news-bing.mjs`, daily.
+
+Problems: pages: fetch failed
 
 ## Pages in Bing's index and crawl, last 14 days
 
@@ -31,34 +33,7 @@ Read 2026-11-30 09:14 UTC for https://shop.freshcalendars.com/. "In index" is th
 
 ## Top pages, last 28 days
 
-| Key | Clicks | Impressions | Position |
-|---|---:|---:|---:|
-| https://shop.freshcalendars.com/black-friday-advent-calendar-deals | 1 | 40 | 3 |
-| https://shop.freshcalendars.com/articles/fillable-advent-calendars | 0 | 19 | 6 |
-| https://shop.freshcalendars.com/articles/best-budget-planners | 1 | 18 | 6 |
-| https://shop.freshcalendars.com/products/chapstick-2026-countdown-advent-calendar-12-lip-balms | 0 | 5 | 7 |
-| https://shop.freshcalendars.com/articles/paper-advent-calendars | 0 | 5 | 6 |
-| https://shop.freshcalendars.com/articles/candle-advent-calendars | 0 | 5 | 5 |
-| https://shop.freshcalendars.com/products/zicoto-2027-student-planner | 3 | 4 | 5 |
-| https://shop.freshcalendars.com/2027-wall-calendars-with-holidays | 2 | 4 | 2 |
-| https://shop.freshcalendars.com/articles/nativity-advent-calendars | 0 | 4 | 6 |
-| https://shop.freshcalendars.com/products/daily-gen-x-trivia-2027-desk-calendar | 0 | 3 | 4 |
-| https://shop.freshcalendars.com/products/nat-geo-science-advent-calendar-2026-24-day-kit | 0 | 3 | 7 |
-| https://shop.freshcalendars.com/articles/art-supply-advent-calendars | 0 | 2 | 4 |
-| https://shop.freshcalendars.com/products/monthly-planner-2027-2031-5-year-calendar-planner | 0 | 2 | 2 |
-| https://shop.freshcalendars.com/products/frankford-mars-candy-advent-calendar-24-days-9-03-oz | 0 | 2 | 6 |
-| https://shop.freshcalendars.com/articles/best-teacher-planners | 0 | 2 | 1 |
-| https://shop.freshcalendars.com/products/oxford-weekly-planner-softcover-52-weeks | 1 | 1 | 7 |
-| https://shop.freshcalendars.com/products/calenbo-4-month-magnetic-dry-erase-wall-calendar-36-x-24-in | 0 | 1 | 6 |
-| https://shop.freshcalendars.com/products/2027-daily-life-hacks-easel-desk-calendar | 0 | 1 | 8 |
-| https://shop.freshcalendars.com/articles/planners-under-15 | 0 | 1 | 3 |
-| https://shop.freshcalendars.com/products/oxford-one-line-a-day-5-year-journal-366-pages-black-hardcover | 0 | 1 | 4 |
-| https://shop.freshcalendars.com/articles/best-daily-planners | 0 | 1 | 1 |
-| https://shop.freshcalendars.com/articles/january-calendar | 0 | 1 | 1 |
-| https://shop.freshcalendars.com/articles/best-sketchbooks | 0 | 1 | 2 |
-| https://shop.freshcalendars.com/products/forvencer-lined-spiral-journal-notebook-with-numbered-pages | 0 | 1 | 5 |
-| https://shop.freshcalendars.com/products/omg-facts-2027-daily-desk-calendar | 0 | 1 | 10 |
-| https://shop.freshcalendars.com/products/wanderings-standard-travelers-notebook-genuine-leather-journal | 0 | 1 | 8 |
+No data.
 
 ## Top queries, last 28 days
 
@@ -66,41 +41,41 @@ Read 2026-11-30 09:14 UTC for https://shop.freshcalendars.com/. "In index" is th
 |---|---:|---:|---:|
 | site:shop.freshcalendars.com | 0 | 10 | 6 |
 | zicoto planner 2027-2028 | 3 | 3 | 5 |
-| candle craft calander | 0 | 3 | 7 |
+| gen x 2027 desk calendar | 0 | 3 | 4 |
 | advent calendar black friday sale | 0 | 3 | 8 |
+| candle craft calander | 0 | 3 | 7 |
 | blackfridayadventcalendars | 0 | 3 | 5 |
 | advent calendar 2026 black friday | 0 | 3 | 1 |
-| gen x 2027 desk calendar | 0 | 3 | 4 |
-| best budget planner for each month with pockets to write in paper | 1 | 2 | 3 |
 | https://shop.freshcalendars.com/2027-wall-calendars-with-holidays | 1 | 2 | 2 |
-| chapstick advent calendar | 0 | 2 | 9 |
-| 5-year wirebound planner 2027–2031 | 0 | 2 | 2 |
+| best budget planner for each month with pockets to write in paper | 1 | 2 | 3 |
+| 2027 teacher planner: weekly & monthly lesson plan book for teachers, january – december 2027 / class roster, grade book, attendance & parent... what's inside | 0 | 2 | 4 |
 | vca candle advent calendar | 0 | 2 | 3 |
-| empty advent calender to fill | 0 | 2 | 10 |
+| 5-year wirebound planner 2027–2031 | 0 | 2 | 2 |
+| blue gottage nativity advent reviews | 0 | 2 | 5 |
 | empty advent calendars to fill | 0 | 2 | 10 |
 | adventskalender 2026 black friday | 0 | 2 | 6 |
+| empty advent calender to fill | 0 | 2 | 10 |
 | daily planner book for teacher | 0 | 2 | 8 |
-| blue gottage nativity advent reviews | 0 | 2 | 5 |
-| 2027 teacher planner: weekly & monthly lesson plan book for teachers, january – december 2027 / class roster, grade book, attendance & parent... what's inside | 0 | 2 | 4 |
-| advent calendars gifts black friday | 1 | 1 | 1 |
+| chapstick advent calendar | 0 | 2 | 9 |
 | oxford weekly planner | 1 | 1 | 7 |
 | 2027 wall calendars with holidays | 1 | 1 | 3 |
-| popular teacher planner brands and prices 2026 | 0 | 1 | 1 |
-| black friday bargaain advent calendar | 0 | 1 | 3 |
-| black friday advent calander deals | 0 | 1 | 6 |
+| advent calendars gifts black friday | 1 | 1 | 1 |
+| black friday christmas advent calendars | 0 | 1 | 2 |
+| cheap blackfriday advent calendar | 0 | 1 | 3 |
+| average cost of budget planner book -filetype:pdf -site:reddit.com -site:quora.com -site:facebook.com -site:youtube.com -site:instagram.com -site:wikipedia.org | 0 | 1 | 8 |
 | "ban this book" "fourteen books" page | 0 | 1 | 4 |
 | show me a candle calendar | 0 | 1 | 10 |
-| national geographic kids science advent calendar | 0 | 1 | 5 |
-| black friday christmas advent calendars | 0 | 1 | 2 |
-| best budget book organizers for home | 0 | 1 | 7 |
-| best budget journaling recommendations | 0 | 1 | 9 |
-| magnetic nativity advent calendar add piece each day buy canada etsy in stock | 0 | 1 | 10 |
-| black friday wine advent calendar | 0 | 1 | 8 |
-| wanderings standard travellers notebook | 0 | 1 | 8 |
-| black friday advent call | 0 | 1 | 4 |
-| how many months does budget planner cover -filetype:pdf -site:reddit.com -site:quora.com -site:facebook.com -site:youtube.com -site:instagram.com -site:wikipedia.org | 0 | 1 | 5 |
-| +avent calendar with art supplies paint pans, journals ,brushes to paint with | 0 | 1 | 2 |
+| ke calenbo | 0 | 1 | 6 |
 | zicoto monthly planner 2027-2028 | 0 | 1 | 6 |
 | advent calendar windows traditional | 0 | 1 | 8 |
 | black friday adventkalender 2026 | 0 | 1 | 2 |
 | forvencer lined spiral journal notebook spiral notebook | 0 | 1 | 5 |
+| hard back holiday chart 2027 | 0 | 1 | 3 |
+| christmas advent calendar us black friday | 0 | 1 | 1 |
+| omg facts 2027 boxed calendar | 0 | 1 | 10 |
+| early wall calendar with holiday 2027 | 0 | 1 | 1 |
+| black friday 2026 advent calanders | 0 | 1 | 1 |
+| bill planner record book top selling | 0 | 1 | 7 |
+| black friday 2026 advent calendar | 0 | 1 | 1 |
+| wanderings standard travellers notebook | 0 | 1 | 8 |
+| black friday advent call | 0 | 1 | 4 |
