@@ -81,7 +81,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/when-is/veterans-day/"
     label: "When is Veterans Day?"
-related: [veterans-day-free-meals-discounts, veterans-day-2026-wednesday-november-11]
+related: [veterans-day-free-meals-discounts, veterans-day-2026-wednesday-november-11, golden-corral-christmas-day-2026-open-hours]
 downloads:
   - group: "Golden Corral Military Appreciation Night 2026 printables"
     title: "Golden Corral Military Appreciation Night 2026: What to Know"
