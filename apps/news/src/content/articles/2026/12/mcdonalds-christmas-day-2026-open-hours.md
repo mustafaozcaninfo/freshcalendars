@@ -96,7 +96,7 @@ internalLinks:
     label: "When is Christmas Day 2026?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [christmas-eve-christmas-day-2026-store-hours, pf-changs-open-christmas-day-2026-2-to-9-pm-holiday-menu, is-chick-fil-a-open-thanksgiving-christmas-eve-2026]
+related: [christmas-eve-christmas-day-2026-store-hours, pf-changs-open-christmas-day-2026-2-to-9-pm-holiday-menu, applebees-christmas-day-2026-open-hours]
 downloads:
   - group: "McDonald's Christmas 2026 Hours Checklist printables"
     title: "McDonald's Christmas 2026 Hours Checklist"

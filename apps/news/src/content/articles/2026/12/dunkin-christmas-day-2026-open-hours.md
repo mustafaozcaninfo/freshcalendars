@@ -90,7 +90,7 @@ internalLinks:
     label: "When is Christmas Day 2026?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [dunkin-holiday-menu-2026-november-4-avengers-doomsday-menu, christmas-eve-christmas-day-2026-store-hours, pf-changs-open-christmas-day-2026-2-to-9-pm-holiday-menu]
+related: [dunkin-holiday-menu-2026-november-4-avengers-doomsday-menu, christmas-eve-christmas-day-2026-store-hours, olive-garden-christmas-day-2026-open-hours]
 downloads:
   - group: "Dunkin' Christmas 2026 Hours Checklist printables"
     title: "Dunkin' Christmas 2026 Hours Checklist"
