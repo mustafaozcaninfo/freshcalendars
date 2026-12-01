@@ -125,7 +125,7 @@ internalLinks:
     label: "When is Christmas Day?"
   - href: "/when-is/new-years-eve/"
     label: "When is New Year's Eve?"
-related: [sainsburys-christmas-opening-hours-2026-boxing-day, asda-christmas-opening-hours-2026-boxing-day, tesco-christmas-delivery-slots-2026-booking-dates-uk-supermarkets]
+related: [sainsburys-christmas-opening-hours-2026-boxing-day, asda-christmas-opening-hours-2026-boxing-day, waitrose-christmas-opening-hours-2026-boxing-day]
 downloads:
   - group: "Tesco Christmas Hours 2026-27 printables"
     title: "Tesco Christmas Hours 2026-27: Dec. 24 to Jan. 4"
