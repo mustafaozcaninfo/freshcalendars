@@ -82,7 +82,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/black-friday/"
     label: "When is Black Friday?"
-related: [five-below-black-friday-2026-doorbusters-november-27, ollies-black-friday-2026-hours-thanksgiving-closed-daily-deals, whats-open-thanksgiving-2026-grocery-stores-walmart-costco]
+related: [five-below-black-friday-2026-doorbusters-november-27, ollies-black-friday-2026-hours-thanksgiving-closed-daily-deals, is-dollar-general-open-christmas-day-2026-christmas-eve-hours]
 downloads:
   - group: "Dollar General Black Friday 2026 Deal Calendar printables"
     title: "Dollar General Black Friday 2026 Deal Calendar"

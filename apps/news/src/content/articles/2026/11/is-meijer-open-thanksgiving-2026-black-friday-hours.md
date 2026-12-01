@@ -112,7 +112,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [is-walmart-open-thanksgiving-2026-black-friday-6-am, is-target-open-thanksgiving-2026-black-friday-hours, whats-open-thanksgiving-2026-grocery-stores-walmart-costco]
+related: [is-walmart-open-thanksgiving-2026-black-friday-6-am, is-target-open-thanksgiving-2026-black-friday-hours, is-meijer-open-christmas-day-2026-christmas-eve-hours]
 downloads:
   - group: "Meijer Holiday Hours and Dates 2026 printables"
     title: "Meijer Holiday Hours and Dates 2026: Thanksgiving to Dec. 24"
