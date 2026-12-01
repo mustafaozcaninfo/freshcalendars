@@ -1,9 +1,9 @@
 ---
 title: "Big 12 Championship Game 2026: Friday, Dec. 4 at 8 p.m. ET on ABC"
-description: "The Big 12 title game is Fri., Dec. 4 at 8 p.m. ET on ABC. Kickoff in every U.S. time zone and the UK, the final edition, plus a printable watch guide."
+description: "Texas Tech plays Utah in the Big 12 title game Fri., Dec. 4 at 8 p.m. ET on ABC. Kickoff in every U.S. time zone and the UK, plus a printable watch guide."
 type: news
 publishedAt: "2026-11-19T10:59:00-05:00"
-updatedAt: "2026-11-19T10:59:00-05:00"
+updatedAt: "2026-12-01T10:30:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["big 12 championship game 2026", "big 12 championship 2026 time", "what time is the big 12 championship", "big 12 championship game tv channel"]
@@ -26,9 +26,7 @@ assets:
       tz: "America/New_York"
       pick: "My pick"
       events:
-        - { start: "2026-12-04T20:00-05:00", title: "Big 12 Championship Game", detail: "AT&T Stadium, Arlington, Texas", channel: "ABC", airing: live, src: 2, quote: ["The Big 12 gets the ABC action started on Friday, Dec. 4, at 8 p.m., live from AT&T Stadium in Arlington."] }
-      unconfirmed:
-        - { label: "The two teams", why: "Set after the last regular-season games" }
+        - { start: "2026-12-04T20:00-05:00", title: "Big 12 Championship Game: Texas Tech vs. Utah", detail: "AT&T Stadium, Arlington, Texas", channel: "ABC", airing: live, src: 2, quote: ["The Big 12 gets the ABC action started on Friday, Dec. 4, at 8 p.m., live from AT&T Stadium in Arlington."] }
 hero:
   src: ../../../../assets/news/big-12-championship-game-2026-friday-december-4-kickoff-time-abc/big-12-championship-game-2026-friday-december-4-kickoff-time-abc.webp
   alt: "Field at AT&T Stadium in Arlington, Texas, site of the Big 12 Championship Game 2026"
@@ -40,7 +38,7 @@ hero:
     source: "https://commons.wikimedia.org/wiki/File:Cowboys_Stadium_field.jpg"
     author: "Mahanga"
 summary:
-  - "The 2026 Big 12 Championship Game is Fri., Dec. 4, 2026, at AT&T Stadium in Arlington, Texas, kicking off at 7 p.m. CT (8 p.m. ET) on ABC."
+  - "Texas Tech plays Utah in the 2026 Big 12 Championship Game, Fri., Dec. 4, 2026, at AT&T Stadium in Arlington, Texas, kicking off at 7 p.m. CT (8 p.m. ET) on ABC."
   - "8 p.m. ET is 7 p.m. CT, 6 p.m. MT, 5 p.m. PT, 4 p.m. in Alaska, 3 p.m. in Hawaii and 1 a.m. Saturday in the UK."
   - "It is the 25th and final Big 12 Championship Game, and it moved from Saturday at noon ET in 2025 to Friday night."
   - "General tickets are sold on SeatGeek from $109, and $75 for students through their university's ticket office."
@@ -50,10 +48,18 @@ faq:
   - q: "What time is the Big 12 Championship Game in the UK?"
     a: "1 a.m. GMT on Saturday, Dec. 5, five hours after the 8 p.m. ET kickoff on Friday, Dec. 4 (7 p.m. CT)."
   - q: "Which teams play in the Big 12 Championship Game?"
-    a: "Not decided. The top two teams in the conference standings meet, and ties are broken by the Big 12's published tiebreaker policy."
+    a: "Texas Tech and Utah. Both schools' athletics sites announced the matchup on Nov. 30, 2026."
   - q: "Where are Big 12 Championship Game tickets sold?"
     a: "Exclusively on SeatGeek for general tickets, according to the Big 12 release of Aug. 13, 2026."
 sources:
+  - title: "No. 11 Texas Tech faces No. 2 Utah Friday for Big 12 title"
+    url: "https://texastech.com/news/2026/11/30/football-no-11-texas-tech-faces-no-2-utah-friday-for-big-12-title"
+    publisher: "Texas Tech Athletics"
+    date: "2026-11-30"
+  - title: "No. 2 Utah Set for Big 12 Championship vs. No. 8/11 Texas Tech"
+    url: "https://utahutes.com/news/2026/11/30/football-no-2-utah-set-for-big-12-championship-vs-no-8-11-texas-tech"
+    publisher: "University of Utah Athletics"
+    date: "2026-11-30"
   - title: "Pac-12's 2026 football broadcast schedule and kickoff times announced"
     url: "https://pac-12.com/news/2026/5/26/pac-12s-2026-football-broadcast-schedule-and-kickoff-times-announced.aspx"
     publisher: "Pac-12 Conference"
@@ -112,9 +118,9 @@ downloads:
 draft: false
 ---
 
-**The 2026 Big 12 Championship Game is Friday, Dec. 4, 2026, kicking off at 7 p.m. CT (8 p.m. ET) on ABC from AT&T Stadium in Arlington, Texas, the Big 12 Conference said on Nov. 9, 2026.** ESPN's college football broadcast release of May 27, 2026 lists the same night: "The Big 12 gets the ABC action started on Friday, Dec. 4, at 8 p.m., live from AT&T Stadium in Arlington."
+**Texas Tech plays Utah in the 2026 Big 12 Championship Game on Friday, Dec. 4, 2026, kicking off at 7 p.m. CT (8 p.m. ET) on ABC from AT&T Stadium in Arlington, Texas, the Big 12 Conference said on Nov. 9, 2026, and both schools announced the matchup on Nov. 30.** ESPN's college football broadcast release of May 27, 2026 lists the same night: "The Big 12 gets the ABC action started on Friday, Dec. 4, at 8 p.m., live from AT&T Stadium in Arlington."
 
-The Big 12 calls it the "final edition of one of the Conference's cornerstone events" and "its 25th and final Championship Game." Which two teams play is not set yet.
+The Big 12 calls it the "final edition of one of the Conference's cornerstone events" and "its 25th and final Championship Game." Texas Tech Athletics and University of Utah Athletics both announced the matchup on Nov. 30, 2026.
 
 ## What time does the Big 12 Championship Game start where you live?
 
@@ -139,7 +145,7 @@ Last year's game was on Saturday. The Big 12 said in its Nov. 29, 2025 release t
 
 ## Who plays in the Big 12 Championship Game?
 
-Not decided. On the Big 12's standings page on Nov. 19, 2026, Utah was 7-0 in conference play, Texas Tech 6-1 and Brigham Young University (BYU) 5-2. The top two teams in the conference standings meet, and ties are broken by the Big 12's published tiebreaker policy, posted on its [2026 Football Tiebreaker Central](https://admin.big12sports.com/sports/2026/11/16/2026-football-tiebreaker-central.aspx) page. The matchup is set after the last regular-season games.
+Texas Tech and Utah. Texas Tech Athletics headlined its Nov. 30, 2026 release "No. 11 Texas Tech faces No. 2 Utah Friday for Big 12 title," and University of Utah Athletics posted "No. 2 Utah Set for Big 12 Championship vs. No. 8/11 Texas Tech" the same day. The two schools' pages do not give the same ranking for Texas Tech, so none is used here. The Big 12's tiebreaker policy is posted on its [2026 Football Tiebreaker Central](https://admin.big12sports.com/sports/2026/11/16/2026-football-tiebreaker-central.aspx) page.
 
 ## What does "final edition" mean for the Big 12 game?
 
@@ -155,4 +161,4 @@ The [Pac-12 title game in Boise](/news/pac-12-championship-game-2026-boise-state
 
 ## What is on the Big 12 watch guide?
 
-The free one-page guide lists the 8 p.m. ET kickoff, ABC, AT&T Stadium and the times in Eastern, Central, Mountain and Pacific, with a My pick column. The two teams are listed on it as not yet set.
+The free one-page guide lists the 8 p.m. ET kickoff, ABC, AT&T Stadium and the times in Eastern, Central, Mountain and Pacific, with a My pick column. The matchup, Texas Tech vs. Utah, is on it too.
