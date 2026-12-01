@@ -17,6 +17,9 @@ from fs import ROOT, WORK, call  # noqa: E402
 CATALOG = WORK / 'audit' / 'products-now.json'
 REG = ROOT / 'shop' / 'data' / 'spec-pages.json'       # slug -> {page_id, sections, prose}
 OUT = WORK / 'spec'; OUT.mkdir(exist_ok=True)
+# Retired until next season (Dec. 1, 2026): the page is disabled with a 301 to /special-offers, so refresh, publish all
+# and the finder page skip it. To bring one back, take it off this set, delete its redirect and publish it.
+RETIRED = {'black-friday-advent-calendar-deals', 'black-friday-planner-deals', 'black-friday-journal-deals'}
 SIZE = {'a5': 'A5', 'a6': 'A6', 'a4': 'A4', 'b5': 'B5', 'b6': 'B6', 'letter': '8.5 x 11 in', 'pocket': 'Pocket'}
 
 
@@ -206,7 +209,7 @@ def build():
 
 def sections(d, prose, reg):
     """The four sections of a page: heading, intro + table + prose, product cards, related links."""
-    sib = [k for k in reg if k not in (d['slug'], '_hub') and k in D and set(D[k][4]) & set(d['parents'])][:6] if reg else []
+    sib = [k for k in reg if k not in (d['slug'], '_hub') and k not in RETIRED and k in D and set(D[k][4]) & set(d['parents'])][:6] if reg else []
     links = ''.join(f'<li><a href="/categories/{c}">{c.replace("-", " ").capitalize()}</a></li>' for c in d['parents'])
     links += ''.join(f'<li><a href="/{k}">{html.escape(D[k][0])}</a></li>' for k in sib)
     if d.get('deal') and reg:   # the deal pages link each other, whatever their parent categories
@@ -258,6 +261,7 @@ GROUPS = (('Holiday cards and advent calendars', lambda k: any(w in k for w in (
 def hub():
     """/planner-and-journal-finder: every published spec page, grouped, with its product count. Keeps them out of orphan status."""
     reg = json.loads(REG.read_text()); h = reg.pop('_hub', {}); seen = set(); parts = []
+    reg = {k: v for k, v in reg.items() if k not in RETIRED}
     for name, test in GROUPS:
         ks = [k for k in reg if k not in seen and test(k) and reg[k].get('page_id')]; seen |= set(ks)
         if ks: parts.append(f'<h2>{name}</h2>\n<ul>' + ''.join(f'<li><a href="/{k}">{html.escape(D[k][0])}</a> ({reg[k].get("live_count", reg[k]["count"])} products)</li>' for k in ks) + '</ul>')
@@ -309,6 +313,6 @@ if __name__ == '__main__':
     elif a[0] in ('publish', 'refresh'):
         if a[0] == 'refresh': build()
         reg = json.loads(REG.read_text()) if REG.exists() else {}
-        todo = [k for k in reg if k != '_hub' and (OUT / f'{k}.json').exists()] if (a[0] == 'refresh' or a[1] == 'all') else a[1:]
+        todo = [k for k in reg if k != '_hub' and k not in RETIRED and (OUT / f'{k}.json').exists()] if (a[0] == 'refresh' or a[1] == 'all') else a[1:]
         for k in todo: publish(k)
         hub(); call('POST', 'store/clear-cache')

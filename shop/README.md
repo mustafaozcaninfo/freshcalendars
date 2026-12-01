@@ -662,6 +662,21 @@ Read in Cloudflare AI Crawl Control, the owner's Chrome.
 - **Not done, on purpose:** no page that shows crawlers something visitors do not see, no hidden text, no asking ChatGPT about our own pages.
 - **Read on Dec. 3:** OAI-SearchBot and ChatGPT-User requests on batch 4 and 5 products against the Nov. 28 batch at the same age.
 
+### After Cyber Monday: the season switch (Dec. 1, 2026)
+
+**Where the shop stood on Nov. 30.** AI assistant visits 376 (438 on Nov. 29, the peak), 154 of them clicked a retailer; search 71; retailer clicks 271 (351). Clarity, shop only: 659 sessions, 405 on ChatGPT landing URLs, 1.93 pages a session, Google 81 referrals, Bing 5. ChatGPT landing sessions of Nov. 24 to 30 by family (`chatgpt_landings.py 7`): advent calendars 1,343 of 1,845 (73%, 0.76 a product), planners 172 (0.24), clocks and digital calendars 132 (0.23), wall and desk calendars 58 (0.16), Christmas gifts 38 (0.16), journals, supplies and cards 92 over 2,092 products (0.04), themed 2027 calendars 10 (0.05). Of the 30 most clicked products, advent held 94% of the clicks over seven days and 62% on the last day, when digital calendars took 26% and planners 11%. So the floor after advent is the Dec. 5 read, and the families to grow are digital calendars, 2027 planners and clocks.
+
+**Changed on Dec. 1** (the one-time scheduled task had not applied the homepage by 11:00 local, so it was run by hand):
+- `home_switch.py --apply`: H1 "2027 Planners, Digital Calendars and Clocks", new subtitle and description, desk-calendar hero, three new highlight boxes, planner, digital calendar, shop-by-type and guide rows above the advent rows. Backups `page-7-*` and `home-sections-*`.
+- Homepage sections 215 (the Cyber Monday row) and 218 (the Black Friday text block) are switched off, not deleted. **To hide a section:** `{"op": "update", "id": N, "settings": <its current settings>, "enabled": false}`; `settings` is required on every update. Row 25 "Below Their List Price Today" now links `/special-offers`.
+- Top bar back to "Planners and journals to go with your free printable calendars". **`PATCH store/texts` takes `{"texts": {KEY: value}}`**; a bare `{KEY: value}` answers 422.
+- Quick row under the header: "Advent calendars" became "Christmas gifts" (`/categories/christmas-gifts`). After Dec. 24 change it again (wall calendars or the next season's kind).
+- The three `black-friday-*-deals` pages (ids 62, 19, 21) are disabled with a 301 to `/special-offers`, which fills itself from today's offers; their tables were from Nov. 28. `spec_pages.py` holds them in `RETIRED`, so `refresh`, `publish all`, the finder page and the sibling links skip them. Next November: take a slug off `RETIRED`, delete its redirect (ids 6964 to 6966), publish.
+- Not changed: the advent rows lower on the homepage ("New This Week: Advent Calendars by Hobby", "Most Searched Advent Calendars This Week") keep their titles until the Dec. 5 read; the finder page still lists the three deal pages until the next `spec_pages.py refresh` (the links redirect).
+- The price and list refresh is weekly from now (`fetchall.py`, then `spec_pages.py refresh`).
+
+**Cloudflare AI Search is off (owner, Dec. 1, 2026).** Search for Agents had been on for the zone since Nov. 28 and an instance for the shop since Nov. 30; billing started Dec. 1 (one full index of the news site was 14.48 million ingestion tokens against 5 million included). The shop's own `/.well-known/search` answered from the news index only, the shop instance failed half its pages on the browser rate limit, and no outside agent had called the endpoint (7 queries in 30 days). Both hosts answer 404 there now and pages carry no `agent:` tags. Do not turn it back on without the owner.
+
 ### Prompt panel in ChatGPT itself (Nov. 26, 2026)
 
 Six buying questions asked by hand in ChatGPT (five in temporary chat, US stated, "search the web and include links"), then the linked hosts counted. One answer per question, so this is a first read, not a rate.
