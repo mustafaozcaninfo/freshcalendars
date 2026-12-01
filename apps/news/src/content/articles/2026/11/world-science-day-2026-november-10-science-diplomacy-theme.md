@@ -114,6 +114,7 @@ downloads:
     png: "/news/downloads/world-science-day-2026/world-science-day-2026-activity-sheet.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **World Science Day for Peace and Development fell on Tuesday, Nov. 10, 2026.** The United Nations Educational, Scientific and Cultural Organization (UNESCO) says the day is "Celebrated every 10 November" and gives the 2026 theme as "Common ground through science diplomacy." Below are the day's four aims, our own classroom and home activity ideas for each, and a free one-page sheet (UNESCO's page checked Nov. 6 and Nov. 14, 2026). The next World Science Day is Wednesday, Nov. 10, 2027.

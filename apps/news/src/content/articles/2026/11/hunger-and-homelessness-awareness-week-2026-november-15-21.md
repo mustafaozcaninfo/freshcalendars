@@ -101,6 +101,7 @@ downloads:
     png: "/news/downloads/hunger-and-homelessness-awareness-week-2026/hunger-and-homelessness-awareness-week-2026-plan.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Hunger and Homelessness Awareness Week 2026 runs November 15-21,** according to the National Coalition for the Homeless and the National Student Campaign Against Hunger and Homelessness, which sponsor it. The organizers' theme is "Volunteer. Donate. Educate." Below are the dates, a day-by-day plan with our suggestions and the latest federal figures on homelessness and food security.

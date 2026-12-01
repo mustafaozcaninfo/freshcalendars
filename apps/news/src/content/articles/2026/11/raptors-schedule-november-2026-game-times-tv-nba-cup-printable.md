@@ -89,6 +89,7 @@ downloads:
     png: "/news/downloads/raptors-schedule-2026/raptors-schedule-november-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The Toronto Raptors' next game is Sunday, Nov. 15, 2026, at home against the New York Knicks at 6 p.m. Eastern Time (ET), which is 3 p.m. Pacific Time (PT), according to the National Basketball Association (NBA) schedule.**

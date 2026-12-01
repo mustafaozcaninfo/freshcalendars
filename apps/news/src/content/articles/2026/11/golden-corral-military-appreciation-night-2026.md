@@ -92,6 +92,7 @@ downloads:
     png: "/news/downloads/golden-corral-2026/golden-corral-military-appreciation-night-2026-checklist.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Golden Corral held Military Appreciation Night on Wednesday, Nov. 11, 2026, from 4 p.m. to close, with a free "thank you" buffet and beverage for anyone who served in the U.S. military, according to the company's own page, read Nov. 14, 2026.** The page gives no time zone, so hours were local to each restaurant. Pages written for last year show Tuesday, because in 2025 the night fell on Tuesday, Nov. 11. In 2026 it was a Wednesday. The restaurant is one of the chains on our [Veterans Day free meals list](/news/veterans-day-free-meals-discounts/).

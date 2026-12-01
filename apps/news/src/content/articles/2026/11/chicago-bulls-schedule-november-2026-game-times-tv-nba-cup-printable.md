@@ -101,6 +101,7 @@ downloads:
     png: "/news/downloads/bulls-schedule-2026/bulls-schedule-november-2026-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The Chicago Bulls play at Minnesota on Saturday, Nov. 14, 2026, at 7 p.m. Central Time (CT), which is 8 p.m. Eastern Time (ET), according to the National Basketball Association (NBA) schedule.** The NBA lists 13 Bulls games in November, five of them before that date, and a one-page printable of all of them is further down.

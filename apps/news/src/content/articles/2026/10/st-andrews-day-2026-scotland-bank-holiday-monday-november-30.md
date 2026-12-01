@@ -85,6 +85,7 @@ assets:
     note: "Source: GOV.UK bank holidays; St Andrew's Day Bank Holiday (Scotland) Act 2007."
     description: "A one-page list of the St Andrew's Day bank holiday in Scotland from 2023 to 2028, with the substitute days in 2024 and 2025."
     alt: "Printable list of St Andrew's Day bank holiday dates in Scotland from 2023 to 2028, with substitute days in 2024 and 2025."
+noindex: true
 ---
 
 **St Andrew's Day is a bank holiday in Scotland on Monday, Nov. 30, 2026, and there is no substitute day this year**, according to the GOV.UK list of United Kingdom (UK) bank holidays. From Saturday, Nov. 14, 2026, that is 16 days away. St Andrew is Scotland's patron saint.

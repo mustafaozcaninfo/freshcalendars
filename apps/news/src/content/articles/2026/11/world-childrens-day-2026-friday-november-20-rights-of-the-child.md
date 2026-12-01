@@ -112,6 +112,7 @@ downloads:
     png: "/news/downloads/world-childrens-day-2026/world-childrens-day-2026-activity-sheet.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **World Children's Day is Friday, Nov. 20, 2026,** according to the United Nations (UN), whose observance page lists the date as "20 November" and says it marks "the adoption of the Convention on the Rights of the Child on November 20." Below are the treaty's key dates and counts from the UN Treaty Collection, the weekday of Nov. 20 through 2031 and a free activity sheet. The United Nations Children's Fund (UNICEF) gives the 2026 theme as "Children are speaking up: My day, my rights, my future"; the UN page shows no year-specific theme.

@@ -97,6 +97,7 @@ internalLinks:
     label: "When is Thanksgiving?"
 related: [rangers-schedule-november-2026-game-times-tv-printable, toronto-maple-leafs-schedule-november-2026-game-times-tv-printable, pittsburgh-penguins-schedule-december-2026-game-times-tv-printable]
 draft: false
+noindex: true
 ---
 
 **The Pittsburgh Penguins play 13 games in November 2026, and the next is Saturday, Nov. 14, at 7 p.m. Eastern Time (ET) against Ottawa at PPG Paints Arena, according to the National Hockey League (NHL) schedule.** The full month with start times and TV is below, and a one-page printable is further down.

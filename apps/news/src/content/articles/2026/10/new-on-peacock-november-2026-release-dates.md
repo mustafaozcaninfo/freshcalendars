@@ -115,6 +115,7 @@ downloads:
     png: "/news/downloads/peacock-2026/peacock-november-2026-watch-calendar.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Peacock's "What's New on Peacock in November 2026" post, updated Oct. 27, 2026, dated "The Good Daughter" for Thursday, Nov. 12 and "Nelly & Ashanti: We Belong Together" season 2 for Thursday, Nov. 19, both out now, and dates "Dig" for Monday, Nov. 23.** Every dated title from that post follows in weekday order, with a free printable watch calendar.

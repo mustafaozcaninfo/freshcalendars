@@ -155,6 +155,7 @@ downloads:
     png: "/news/downloads/national-days-nov-16-22-2026/national-days-this-week-nov-16-22-2026-planner.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Thirteen observances set by the United Nations (UN), one of its agencies or the organizing body fall between Monday, Nov. 16 and Sunday, Nov. 22, 2026, and six of them land on Thursday, Nov. 19.** The table lists each one with the group that sets the date, read from that group's own page on Nov. 7, 2026. A printable planner for the week is below the table.

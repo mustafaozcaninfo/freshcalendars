@@ -101,6 +101,7 @@ downloads:
     png: "/news/downloads/heat-schedule-2026/miami-heat-schedule-november-2026-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The Miami Heat's next game is Saturday, Nov. 14, 2026, against Detroit at 8 p.m. Eastern Time (ET) at Kaseya Center, according to the National Basketball Association (NBA) schedule.** It is the second game of a five-game home stand after the five-game Western road trip that opened the month. The NBA lists 13 Heat games in November, and a one-page printable of all of them is further down.

@@ -101,6 +101,7 @@ downloads:
     png: "/news/downloads/ufc-qatar-2026/ufc-qatar-fight-night-card-nov-21-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **UFC Fight Night: Procházka vs. Stirling, the Ultimate Fighting Championship (UFC) card in Qatar, is Saturday, Nov. 21, 2026, with the main card at 1 p.m. Eastern Time (ET) and the prelims at 10 a.m. ET, according to Paramount+.** The card is in Doha, Qatar, and streams live exclusively on Paramount+, which says there is no pay-per-view. We read the pages on Nov. 19; below are the times in nine zones and all 11 bouts ESPN lists.

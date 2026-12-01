@@ -98,6 +98,7 @@ downloads:
     png: "/news/downloads/lakers-schedule-2026/lakers-schedule-november-2026-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The Los Angeles Lakers' next game is Sunday, Nov. 15, 2026, at the Phoenix Suns at 1 p.m. Pacific Time (PT), which is 4 p.m. Eastern Time (ET), according to the National Basketball Association (NBA) schedule, which lists no national TV for the game. The Lakers' Oct. 30 game at the Golden State Warriors and their games from Nov. 1 through Nov. 11 are behind them on that schedule.**

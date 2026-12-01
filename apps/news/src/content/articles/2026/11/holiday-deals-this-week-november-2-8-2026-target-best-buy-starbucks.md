@@ -135,6 +135,7 @@ downloads:
     png: "/news/downloads/holiday-sales-2026/holiday-sale-start-dates-november-2-8-2026-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Eight holiday sales and menus started between Monday, Nov. 2, and Sunday, Nov. 8, 2026, and four of them started on Thursday, Nov. 5, each according to the retailer's own announcement.** Target's Early Black Friday deals ran Nov. 5-7, per its Oct. 21 press release, and Best Buy's Early Black Friday Deals began Friday, Nov. 6, per its Oct. 27 announcement. The day-by-day table below lines them up, and a [one-page printable](#downloads) keeps the week as a record.

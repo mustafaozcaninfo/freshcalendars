@@ -92,6 +92,7 @@ internalLinks:
     label: "When is Black Friday?"
 related: [xbox-black-friday-sale-2026-november-19-december-2, steam-winter-sale-2026-dates-december-17-steam-sale-calendar-2027, steam-black-friday-sale-2026-november-26-30-start-time]
 draft: false
+noindex: true
 ---
 
 **The PlayStation Store Black Friday sale runs through Monday, Nov. 30, 2026, and some items leave before then, according to PlayStation.Blog's Black Friday post by Sony Interactive Entertainment, revised Nov. 18.** The playstation.com deals page says the same end date: offers run until November 30, and products may have different sales periods. The revised post gives no clock time for the end, so the table below keeps the time from the Nov. 3 version and marks it as that.

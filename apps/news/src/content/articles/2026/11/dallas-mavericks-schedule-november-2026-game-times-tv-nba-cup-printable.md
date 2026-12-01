@@ -102,6 +102,7 @@ downloads:
     png: "/news/downloads/mavericks-schedule-2026/dallas-mavericks-schedule-november-2026-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The Dallas Mavericks play at Cleveland on Saturday, Nov. 14, 2026, at 6:30 p.m. Central Time (CT), which is 7:30 p.m. Eastern Time (ET), according to the National Basketball Association (NBA) schedule.** The NBA lists 14 Mavericks games in November, six of them already played by Nov. 14, and a one-page printable of all of them is further down.

@@ -98,6 +98,7 @@ downloads:
     png: "/news/downloads/copa-libertadores-final-2026/copa-libertadores-final-2026-watch-card.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The 2026 Copa Libertadores final kicked off today, Saturday, Nov. 28, 2026, with Palmeiras and Estudiantes de La Plata starting at 3 p.m. ET at the Estadio Centenario in Montevideo, Uruguay, according to beIN Sports, the U.S. rights holder.** beIN's Nov. 16 article described the match as live and exclusive on beIN Sports and does not give a channel number. The South American Football Confederation (CONMEBOL) lists the final at 17:00 local time.

@@ -107,6 +107,7 @@ downloads:
     png: "/news/downloads/nuggets-schedule-2026/denver-nuggets-schedule-november-2026-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The Denver Nuggets' next game is Monday, Nov. 2, 2026: the Portland Trail Blazers at Denver at 9 p.m. Eastern Time (ET), which is 7 p.m. Mountain Time (MT), according to the National Basketball Association (NBA) schedule. Denver plays 14 games in November, including the NBA Mexico City Game against Indiana on Saturday, Nov. 7.**

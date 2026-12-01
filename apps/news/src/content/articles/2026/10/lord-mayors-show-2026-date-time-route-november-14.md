@@ -163,6 +163,7 @@ assets:
             - "Most roads will reopen around 4pm."
       unconfirmed:
         - { label: "2026 fireworks", why: "Not announced as of Nov. 14, 2026" }
+noindex: true
 ---
 
 **The Lord Mayor's Show 2026 set off from Mansion House at 11 a.m. Greenwich Mean Time (GMT) on Saturday, Nov. 14**, according to the Lord Mayor's Show website, which says the Show "will fill most of the City of London." That is 6 a.m. Eastern Time (ET) and 3 a.m. Pacific Time (PT) in the United States, by our calculation.

@@ -90,6 +90,7 @@ internalLinks:
     label: "Printable weekly calendar"
 related: [world-diabetes-day-2026-saturday-november-14-early-action-theme, great-american-smokeout-2026-november-19-quit-day-planner, world-toilet-day-2026-november-19]
 draft: false
+noindex: true
 ---
 
 **World Pneumonia Day 2026 is Thursday, Nov. 12, according to the Every Breath Counts Coalition's campaign page, and the 2026 theme is "A New Era of Pneumonia Control."** The Bahrain Ministry of Health gives the same date and names the day's sponsors. Below are the organizer's preparation calls, last year's theme, a live countdown and a free planner sheet.

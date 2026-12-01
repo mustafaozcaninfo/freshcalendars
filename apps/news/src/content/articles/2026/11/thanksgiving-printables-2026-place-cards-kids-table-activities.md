@@ -139,6 +139,7 @@ downloads:
     png: "/news/downloads/thanksgiving-printables-2026/thanksgiving-kids-table-activity-sheet-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Thanksgiving Day 2026 is Thursday, Nov. 26, and four free printables for the table are ready to print:** place cards at 8 to a page, gratitude cards at 6 to a page, a 12-word word search with an answer key, and a kids' table activity sheet with a seven-question quiz. The date comes from the U.S. Office of Personnel Management (OPM) federal holidays list, which prints "Thursday, November 26 | Thanksgiving Day". The quiz facts come from the National Archives, the U.S. Department of Agriculture (USDA) and the Census Bureau.

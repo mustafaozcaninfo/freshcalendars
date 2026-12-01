@@ -10,6 +10,7 @@ import { spawnSync } from "node:child_process";
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { builtAt } from "./lib/scheduled-links.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dist = path.resolve(process.argv[2] ?? path.join(ROOT, "dist/news"));
@@ -74,9 +75,12 @@ for (const f of xmlFiles) {
   if (hasXmllint && spawnSync("xmllint", ["--noout", p]).status !== 0) bad(`${f} is not well-formed XML`);
 }
 const news = readFileSync(path.join(dist, "news-sitemap.xml"), "utf8");
-const now = Date.now();
+// Measured from when the build was written, not from the clock: the sitemap's window is fixed at
+// build time, and a build that encodes many new images reaches this check more than 15 minutes
+// later (Nov. 28, 2026: the scheduled-stories job reached it 48 hours 29 minutes after a story's time).
+const built = builtAt(dist);
 for (const m of news.matchAll(/<news:publication_date>([^<]+)</g)) {
-  if (now - Date.parse(m[1]) > 48 * 3600_000 + 15 * 60_000) bad(`news-sitemap has an item older than 48h: ${m[1]}`);
+  if (built - Date.parse(m[1]) > 48 * 3600_000 + 15 * 60_000) bad(`news-sitemap has an item older than 48h at build time: ${m[1]}`);
 }
 
 console.log(`${html.length} pages, ${xmlFiles.length} xml files${hasXmllint ? "" : " (xmllint not installed — XML well-formedness skipped)"} · ${errors ? `${errors} problem(s)` : "verify OK"}`);
