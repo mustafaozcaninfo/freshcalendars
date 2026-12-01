@@ -1,9 +1,9 @@
 ---
 title: "Pac-12 Championship Game 2026: Dec. 4 in Boise at 8 p.m. ET on CBS"
-description: "The Pac-12 title game is Fri., Dec. 4, 8 p.m. ET on CBS at Boise State. Kickoff in every time zone, how the opponent is set Nov. 21, and a printable guide."
+description: "San Diego State plays at Boise State in the Pac-12 title game, Fri., Dec. 4, 8 p.m. ET on CBS. Kickoff in every time zone and a printable guide."
 type: news
 publishedAt: "2026-11-19T10:59:00-05:00"
-updatedAt: "2026-11-19T10:59:00-05:00"
+updatedAt: "2026-12-01T10:30:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["pac-12 championship game 2026", "pac 12 championship 2026 time", "pac-12 championship game location", "pac-12 title game tv"]
@@ -18,17 +18,16 @@ assets:
     slug: pac-12-championship-game-2026-watch-guide
     group: pac-12-championship-game-2026
     title: "Pac-12 Championship Game 2026 Watch Guide, Dec. 4"
-    subtitle: "The Pac-12 title game on Fri., Dec. 4 at Albertsons Stadium, opponent set after Nov. 21"
-    note: "Source: Pac-12 Conference (May 2026 broadcast schedule release); The Associated Press via Oregon Public Broadcasting (Nov. 15, 2026); CBS2 Idaho News (Nov. 16, 2026). Other time zones are computed from the stated times."
-    description: "Printable watch guide for the 2026 Pac-12 Championship Game, Fri., Dec. 4, 8 p.m. ET on CBS in Boise, with the opponent left to fill in after Nov. 21."
+    subtitle: "The Pac-12 title game on Fri., Dec. 4 at Albertsons Stadium, San Diego State at Boise State"
+    note: "Source: Pac-12 Conference (May 2026 broadcast schedule release; Nov. 21, 2026 matchup release); The Associated Press via Oregon Public Broadcasting (Nov. 15, 2026); CBS2 Idaho News (Nov. 16, 2026). Other time zones are computed from the stated times."
+    description: "Printable watch guide for the 2026 Pac-12 Championship Game, Fri., Dec. 4, 8 p.m. ET on CBS in Boise, San Diego State visiting Boise State."
     alt: "Printable watch guide with the Dec. 4 Pac-12 Championship Game in four U.S. time zones with a My pick column"
     data:
       tz: "America/Denver"
       pick: "My pick"
       events:
-        - { start: "2026-12-04T17:00-08:00", title: "Pac-12 Championship Game", detail: "Albertsons Stadium, Boise, Idaho", channel: "CBS", stream: "Paramount+", airing: live, src: 1, quote: "will take place at 5 p.m. PT / 6 p.m. MT / 7 p.m. CT on Friday, Dec. 4." }
+        - { start: "2026-12-04T17:00-08:00", title: "Pac-12 Championship Game", detail: "San Diego State at Boise State, Albertsons Stadium", channel: "CBS", stream: "Paramount+", airing: live, src: 1, quote: "will take place at 5 p.m. PT / 6 p.m. MT / 7 p.m. CT on Friday, Dec. 4." }
       unconfirmed:
-        - { label: "Opponent for Boise State", why: "Set after Week 12 on Nov. 21" }
         - { label: "Ticket details", why: "Not in the sources used" }
 hero:
   src: ../../../../assets/news/pac-12-championship-game-2026-boise-state-hosts-december-4-cbs/pac-12-championship-game-2026-boise-state-hosts-december-4-cbs.webp
@@ -43,7 +42,7 @@ hero:
 summary:
   - "The 2026 Pac-12 Championship Game is Fri., Dec. 4, 2026, at 5 p.m. PT (8 p.m. ET) on CBS and Paramount+, hosted by Boise State at Albertsons Stadium in Boise, Idaho."
   - "Boise State beat Oregon State 46-41 on Nov. 14 to secure the host spot, per The Associated Press (AP) and CBS2 Idaho News."
-  - "The opponent is set after Week 12 on Nov. 21; CBS2 Idaho News reported a San Diego State win that day sends the Aztecs to the title game."
+  - "San Diego State is the opponent: the Pac-12 announced on Nov. 21 that Boise State will host the Aztecs, who beat Boise State 22-20 that day, per San Diego State Athletics."
   - "The Big 12 title game also kicks off at 8 p.m. ET on Dec. 4, on ABC."
 faq:
   - q: "Where is the 2026 Pac-12 Championship Game?"
@@ -51,7 +50,7 @@ faq:
   - q: "What channel is the Pac-12 title game on?"
     a: "CBS, with a live stream on Paramount+, according to the Pac-12."
   - q: "Who plays Boise State in the Pac-12 title game?"
-    a: "Not decided yet. The Pac-12 said the matchup is set after Week 12 on Nov. 21. CBS2 Idaho News reported that a San Diego State win that day sends the Aztecs to the game."
+    a: "San Diego State. The Pac-12 said Boise State will host the Aztecs in the Pac-12 Championship Game on Friday, Dec. 4, at 5 p.m. PT on CBS and Paramount+. The teams met on Nov. 21, when San Diego State won 22-20 at Boise State."
   - q: "What time is the Pac-12 title game in the UK?"
     a: "1 a.m. on Saturday, Dec. 5, computed from the 5 p.m. PT kickoff on Friday, Dec. 4."
 sources:
@@ -87,6 +86,18 @@ sources:
     url: "https://admin.big12sports.com/news/2026/11/9/2026-edward-jones-big-12-football-championship-to-mark-final-chapter-of-marquee-conference-event.aspx"
     publisher: "Big 12 Conference"
     date: "2026-11-09"
+  - title: "Matchups for Pac-12 Flex Week and Football Championship Game are Set"
+    url: "https://pac-12.com/news/2026/11/22/matchups-for-pac-12-flex-week-and-football-championship-game-are-set.aspx"
+    publisher: "Pac-12 Conference"
+    date: "2026-11-21"
+  - title: "This Week in Pac-12 Football - Week 13"
+    url: "https://pac-12.com/news/2026/11/25/this-week-in-pac-12-football-week-13.aspx"
+    publisher: "Pac-12 Conference"
+    date: "2026-11-25"
+  - title: "Aztecs upset No. 15/15 Boise State 22-20 to clinch a Pac-12 Championship appearance"
+    url: "https://goaztecs.com/news/2026/11/21/aztecs-upset-no-1515-boise-state-22-20-to-clinch-a-pac-12-championship-appearance"
+    publisher: "San Diego State University Athletics"
+    date: "2026-11-21"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -105,9 +116,9 @@ downloads:
 draft: false
 ---
 
-**The 2026 Pac-12 Championship Game is Friday, Dec. 4, 2026, at 5 p.m. PT (8 p.m. ET) on CBS, hosted by Boise State at Albertsons Stadium in Boise, Idaho, according to the Pac-12 Conference and reports from The Associated Press (AP) and CBS2 Idaho News.** The Pac-12's broadcast release says the game "will air on CBS and be streamed live on Paramount+ with a kick-off at 5 p.m. PT."
+**San Diego State plays at Boise State in the 2026 Pac-12 Championship Game on Friday, Dec. 4, 2026, at 5 p.m. PT (8 p.m. ET) on CBS and Paramount+ at Albertsons Stadium in Boise, Idaho, the Pac-12 Conference said.** The Pac-12's broadcast release says the game "will air on CBS and be streamed live on Paramount+ with a kick-off at 5 p.m. PT."
 
-Boise State beat Oregon State 46-41 on Saturday, Nov. 14, to "wrap up the host spot in the Pac-12 championship game Dec. 4," AP reported through Oregon Public Broadcasting on Nov. 15. CBS2 Idaho News wrote on Nov. 16 that the win "locked up Albertsons Stadium as the host site." Which team travels to Boise is not decided yet.
+Boise State beat Oregon State 46-41 on Saturday, Nov. 14, to "wrap up the host spot in the Pac-12 championship game Dec. 4," AP reported through Oregon Public Broadcasting on Nov. 15. CBS2 Idaho News wrote on Nov. 16 that the win "locked up Albertsons Stadium as the host site." The Pac-12 announced on Nov. 21 that Boise State will host San Diego State.
 
 ## What time does the Pac-12 title game start where you live?
 
@@ -124,11 +135,13 @@ Boise State beat Oregon State 46-41 on Saturday, Nov. 14, to "wrap up the host s
 
 The Pac-12 lists 5 p.m. PT / 6 p.m. MT / 7 p.m. CT; the Eastern, Arizona, Alaska, Hawaii and UK rows are computed from that start, using standard time in December. The sources used here do not give ticket prices or an on-sale date, so check pac-12.com closer to the game.
 
-## Who will Boise State play in the Pac-12 Championship Game?
+## Who does Boise State play in the Pac-12 Championship Game?
 
 The Pac-12 said in February that "the Pac-12's title matchup will be determined upon the conclusion of Week 12 (Nov. 21)." Each of the eight teams plays a seven-game conference round robin, per the same release.
 
-CBS2 Idaho News reported that Boise State was undefeated in Pac-12 play after the Oregon State win and that "a win for San Diego State would send the Aztecs to the title game." Boise State hosts San Diego State on Saturday, Nov. 21, at 7:30 p.m. MT (9:30 p.m. ET) at Albertsons Stadium on USA Sports, CBS2 Idaho News said. Other outcomes and tiebreakers are not covered here because no official tiebreaker page was found. The College Football Playoff (CFP) rules for the Pac-12 champion are also outside the sources used here.
+San Diego State beat Boise State 22-20 at Boise State on Saturday, Nov. 21, and "clinched a spot in the Pac-12 Championship game on Dec. 4," San Diego State Athletics reported; the Aztecs were 6-5 overall and 5-2 in the Pac-12 as of Nov. 21. The Pac-12's Nov. 21 release says Boise State "will host San Diego State in the Pac-12 Championship Game" on Friday, Dec. 4, at 5 p.m. PT live on CBS and Paramount+. The league's Nov. 25 weekly preview calls it "a re-match on The Blue."
+
+Tiebreakers are not covered here because no official tiebreaker page was found. The College Football Playoff (CFP) rules for the Pac-12 champion are also outside the sources used here.
 
 ## Why is the Pac-12 title game in Boise?
 
@@ -146,4 +159,4 @@ The Big 12 Championship Game also kicks off at 8 p.m. ET on Friday, Dec. 4, on A
 
 ## What is on the Pac-12 watch guide?
 
-The free one-page guide lists the Nov. 21 Boise State vs. San Diego State game and the Dec. 4 title game with the CBS and Paramount+ details and the Albertsons Stadium venue, with times in Eastern, Central, Mountain and Pacific and a My pick column. The opponent and ticket details are listed on it as not confirmed.
+The free one-page guide lists the Dec. 4 title game, San Diego State at Boise State, with the CBS and Paramount+ details and the Albertsons Stadium venue, with times in Eastern, Central, Mountain and Pacific and a My pick column. Ticket details are listed on it as not confirmed.
