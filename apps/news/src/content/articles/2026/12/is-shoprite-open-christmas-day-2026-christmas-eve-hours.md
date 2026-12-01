@@ -2,8 +2,8 @@
 title: "Is ShopRite Open on Christmas Day 2026? Most Closed in 2025"
 description: "ShopRite has not posted Dec. 24-26, 2026 hours. In 2025 most stores were closed Dec. 25. A day-by-day table, sources by date and a card for your store."
 type: news
-publishedAt: "2026-12-01T14:50:00-05:00"
-updatedAt: "2026-12-01T14:50:00-05:00"
+publishedAt: "2026-12-01T15:25:00-05:00"
+updatedAt: "2026-12-01T15:25:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["is shoprite open on christmas day 2026", "shoprite christmas eve hours 2026", "what time does shoprite close on christmas eve", "shoprite hours dec 26"]

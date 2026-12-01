@@ -2,8 +2,8 @@
 title: "Is Stop & Shop Open on Christmas Day 2026? Closed in 2025"
 description: "Stop & Shop has not posted 2026 hours; in 2025 it closed Dec. 25 and stores shut at 6 p.m. Dec. 24. Store counts for five states and a printable card."
 type: news
-publishedAt: "2026-12-01T14:40:00-05:00"
-updatedAt: "2026-12-01T14:40:00-05:00"
+publishedAt: "2026-12-01T15:25:00-05:00"
+updatedAt: "2026-12-01T15:25:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["is stop & shop open on christmas day 2026", "stop & shop christmas eve hours 2026", "what time does stop and shop close on christmas eve", "stop and shop hours dec 26"]

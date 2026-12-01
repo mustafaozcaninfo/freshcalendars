@@ -2,8 +2,8 @@
 title: "Is Hy-Vee Open on Christmas Day 2026? All Stores Closed in 2025"
 description: "Hy-Vee has not announced 2026 hours. In 2025 every store closed Dec. 25. A Dec. 24-26 table with pharmacy, Fast & Fresh pump and Wine and Spirits notes."
 type: news
-publishedAt: "2026-12-01T14:37:00-05:00"
-updatedAt: "2026-12-01T14:37:00-05:00"
+publishedAt: "2026-12-01T15:25:00-05:00"
+updatedAt: "2026-12-01T15:25:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["is hy-vee open on christmas day 2026", "hy-vee christmas eve hours 2026", "is hy-vee open on christmas", "hy-vee hours dec 26"]

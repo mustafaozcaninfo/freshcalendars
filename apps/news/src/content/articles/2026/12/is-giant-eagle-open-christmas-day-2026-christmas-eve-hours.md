@@ -2,8 +2,8 @@
 title: "Is Giant Eagle Open on Christmas Day 2026? Closed in 2025, 5 p.m. Eve"
 description: "Giant Eagle has not posted 2026 Christmas hours. In 2025 stores closed at 5 p.m. Dec. 24, pharmacies at 3 p.m., and stores were closed Dec. 25."
 type: news
-publishedAt: "2026-12-01T14:37:00-05:00"
-updatedAt: "2026-12-01T14:37:00-05:00"
+publishedAt: "2026-12-01T15:25:00-05:00"
+updatedAt: "2026-12-01T15:25:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["is giant eagle open on christmas day 2026", "giant eagle christmas eve hours 2026", "what time does giant eagle close on christmas eve", "giant eagle pharmacy christmas eve hours"]
@@ -32,7 +32,7 @@ assets:
         - cells: { item: "Pharmacies, Christmas Eve, Dec. 24, 2025", hours: "Close at 3 p.m." }
           src: 2
           quote: "Pharmacies close at 3 p.m."
-        - cells: { item: "Supermarkets, Christmas Day, Dec. 25, 2025 (USA Today)", hours: "Listed as closed" }
+        - cells: { item: "Stores, Christmas Day, Dec. 25, 2025 (USA Today)", hours: "Listed as closed" }
           src: 4
           quote: "The following grocery stores will be closed on Dec. 25."
         - cells: { item: "Standalone GetGo, Christmas Day 2021 (WPXI)", hours: "9 a.m. to 6 p.m." }
@@ -61,13 +61,13 @@ summary:
   - "Dec. 26, 2026 is a Saturday; no Dec. 26 hours are confirmed for any year."
 faq:
   - q: "Is Giant Eagle open on Christmas Day 2026?"
-    a: "Giant Eagle has not announced it. USA Today listed Giant Eagle as closed on Dec. 25, 2025, and CBS Pittsburgh, WPXI and the Butler Eagle reported closures in 2021 and 2024. That is a pattern, not a 2026 confirmation."
+    a: "Giant Eagle has not announced it. USA Today listed Giant Eagle as closed on Dec. 25, 2025, and CBS Pittsburgh, Pittsburgh's Channel 11 and the Butler Eagle reported closures in 2021 and 2024. That is a pattern, not a 2026 confirmation."
   - q: "What time does Giant Eagle close on Christmas Eve?"
     a: "Not yet announced for 2026. In 2025, NewsNation, Today.com and USA Today reported a 5 p.m. close."
   - q: "What are Giant Eagle pharmacy hours on Christmas Eve?"
-    a: "No 2026 hours are announced. NewsNation and Today.com reported a 3 p.m. pharmacy close for Christmas Eve 2025, and WPXI reported the same for 2021. No Christmas Day pharmacy hours are confirmed."
+    a: "No 2026 hours are announced. NewsNation and Today.com reported a 3 p.m. pharmacy close for Christmas Eve 2025, and Pittsburgh's Channel 11 reported the same for 2021. No Christmas Day pharmacy hours are confirmed."
   - q: "Is GetGo open on Christmas Day?"
-    a: "GetGo has no confirmed 2026 hours. In 2021 WPXI reported standalone locations open 9 a.m. to 6 p.m.; in 2024 the Butler Eagle said GetGo stations next to Giant Eagle stores were closed."
+    a: "GetGo has no confirmed 2026 hours. In 2021 Pittsburgh's Channel 11 reported standalone locations open 9 a.m. to 6 p.m.; in 2024 the Butler Eagle said GetGo stations next to Giant Eagle stores were closed."
 sources:
   - title: "List: Which stores are open for Christmas Eve, Christmas Day 2025?"
     url: "https://digital-release.newsnationnow.com/?p=3672759"
@@ -152,7 +152,7 @@ The same schedule appears in three separate years, each from its own newsroom.
 
 | Year | Christmas Eve close | Pharmacy close | Christmas Day | GetGo |
 |---|---|---|---|---|
-| 2021 | 5 p.m. stores and Market District ([CBS Pittsburgh](https://www.cbsnews.com/pittsburgh/news/giant-eagle-christmas-day-closure)) | 3 p.m. ([WPXI](https://www.wpxi.com/news/top-stories/all-corporate-giant-eagle-market-district-locations-closed-christmas-day/7YGJ2NGYCBEQBKPCXPH3DYIB5Q)) | Closed | Standalone locations 9 a.m. to 6 p.m. |
+| 2021 | 5 p.m. stores and Market District ([CBS Pittsburgh](https://www.cbsnews.com/pittsburgh/news/giant-eagle-christmas-day-closure)) | 3 p.m. ([Channel 11 in Pittsburgh (WPXI)](https://www.wpxi.com/news/top-stories/all-corporate-giant-eagle-market-district-locations-closed-christmas-day/7YGJ2NGYCBEQBKPCXPH3DYIB5Q)) | Closed | Standalone locations 9 a.m. to 6 p.m. |
 | 2024 | Not in the reports checked | Not in the reports checked | Stores closed ([Butler Eagle](https://www.butlereagle.com/?p=347384)) | Stations next to a Giant Eagle store closed |
 | 2025 | 5 p.m. | 3 p.m. | Listed as closed | Not confirmed |
 
