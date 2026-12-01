@@ -1,0 +1,6 @@
+[
+  { "date": "2026-12-24", "label": "Home Depot closes at 5 p.m. (Christmas Eve)" },
+  { "date": "2026-12-25", "label": "Home Depot closed (Christmas Day)" },
+  { "date": "2026-12-31", "label": "Home Depot closes at 6 p.m. (New Year's Eve)" },
+  { "date": "2027-01-01", "label": "Home Depot open 9 a.m. to 8 p.m. (New Year's Day)" }
+]

@@ -75,7 +75,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/cyber-monday/"
     label: "When is Cyber Monday?"
-related: [best-buy-black-friday-2026-doorbusters-october-30-holiday-calendar, black-friday-2026-store-hours-walmart-target-best-buy, cyber-monday-2026-date-sale-start-times-by-store]
+related: [best-buy-black-friday-2026-doorbusters-october-30-holiday-calendar, black-friday-2026-store-hours-walmart-target-best-buy, is-best-buy-open-christmas-day-2026-christmas-eve-hours]
 downloads:
   - group: "Best Buy Cyber Monday 2026 End Times by Zone printables"
     title: "Best Buy Cyber Monday 2026 End Times by Zone"
