@@ -1,9 +1,9 @@
 ---
-title: "Starbucks Holiday Menu 2026 Began Nov. 5; Red Cup Day Is Nov. 17"
-description: "Starbucks' 2026 holiday menu returned Thursday, Nov. 5; Red Cup Day is Tuesday, Nov. 17. Drinks list with the new Tiramisu Velvet Latte, and a checklist."
+title: "Starbucks Holiday Menu 2026: New Tiramisu Velvet Latte, Every Drink"
+description: "Starbucks' 2026 holiday menu is in stores: the new Tiramisu Velvet Latte and Cold Brew, Apple Pomegranate Refresher, 4 returning drinks and a printable."
 type: news
 publishedAt: "2026-10-24T00:50:00-04:00"
-updatedAt: "2026-11-16T15:27:00-05:00"
+updatedAt: "2026-12-01T09:50:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["Starbucks holiday menu 2026", "Starbucks red cup day 2026", "when does Starbucks holiday menu come out 2026", "Starbucks holiday cups 2026"]
@@ -44,7 +44,7 @@ assets:
       - { when: "Nov. 10", what: "Bearista Glass Cold Cup, Surprise Box Edition", section: "Merchandise" }
       - { when: "Nov. 17", what: "Winter Wonderland collection", section: "Merchandise" }
       - { when: "Dec. 1", what: "Original Bearista Glass Cold Cup returns", section: "Merchandise" }
-    note: "Source: Starbucks, Starbucks holiday menu is coming to town Nov. 5, about.starbucks.com, Oct. 5, 2026, and Bearista cold cup dates, Oct. 26, 2026. Red Cup Day is Tuesday, Nov. 17, 2026, per Scripps News, Today and Yahoo. New variations: Nation's Restaurant News, Nov. 4, 2026, Tasting Table and Food Republic, Nov. 5, 2026."
+    note: "Source: Starbucks, Starbucks holiday menu is coming to town Nov. 5, about.starbucks.com, Oct. 5, 2026, and Bearista cold cup dates, Oct. 26, 2026. Red Cup Day was Tuesday, Nov. 17, 2026, per Scripps News, Today and Yahoo. New variations: Nation's Restaurant News, Nov. 4, 2026, Tasting Table and Food Republic, Nov. 5, 2026."
     description: "One-page printable menu PDF of every Starbucks 2026 holiday drink and food item, plus merchandise dates, with a tick box for each. Free."
     alt: "Printable Starbucks holiday menu 2026 checklist with drinks, food and merchandise grouped into sections and a tick box for each"
 hero:
@@ -62,19 +62,19 @@ hero:
 summary:
   - "Starbucks' 2026 holiday menu returned Thursday, Nov. 5, as the company announced on Oct. 5, 2026; Yahoo and Elite Daily both reported the launch that day."
   - "Returning drinks include the Peppermint Mocha, Caramel Brulee Latte, Sugar Cookie Latte and Gingerbread Chai; new this year are a Tiramisu Velvet Latte and Cold Brew."
-  - "Holiday merchandise began Nov. 5, and the Winter Wonderland collection follows Tuesday, Nov. 17."
-  - "Red Cup Day, when Starbucks gives a free reusable red cup with a holiday drink purchase, is Tuesday, Nov. 17, 2026, according to Scripps News. In 2025 it was Thursday, Nov. 13."
+  - "Holiday merchandise began Nov. 5, and the Winter Wonderland collection followed Tuesday, Nov. 17."
+  - "Red Cup Day, when Starbucks gives a free reusable red cup with a holiday drink purchase, was Tuesday, Nov. 17, 2026, according to Scripps News and Today. In 2025 it was Thursday, Nov. 13."
 faq:
   - q: "When does the Starbucks holiday menu come out in 2026?"
     a: "Thursday, Nov. 5, 2026, as Starbucks announced on Oct. 5. Returning and new drinks, holiday food and the first merchandise collections all arrived that day."
   - q: "When is Starbucks Red Cup Day 2026?"
-    a: "Tuesday, Nov. 17, 2026, according to Scripps News, citing Starbucks. On that day, customers who buy a holiday drink get a free reusable red cup, at participating stores while supplies last. In 2025, Red Cup Day was Thursday, Nov. 13."
+    a: "Tuesday, Nov. 17, 2026, according to Scripps News, citing Starbucks, and Today. On that day, customers who bought a holiday drink got a free reusable red cup, at participating stores while supplies lasted. In 2025, Red Cup Day was Thursday, Nov. 13."
   - q: "What new drinks are on the Starbucks 2026 holiday menu?"
     a: "A Tiramisu Velvet Latte (hot or iced) and a Tiramisu Velvet Cold Brew, both topped with velvet mascarpone cold foam and a cocoa and coffee dusting, plus a new Apple Pomegranate Refresher with pomegranate-flavored pearls and a Snowy Apple version made with coconut milk."
   - q: "What holiday drinks are returning to Starbucks in 2026?"
     a: "The Peppermint Mocha, Caramel Brulee Latte, Sugar Cookie Latte and Gingerbread Chai all returned on Nov. 5, according to Starbucks."
   - q: "When does Starbucks holiday merchandise come out in 2026?"
-    a: "The Holiday Bearista, Holiday Village and Peppermint Mocha collections arrived Nov. 5. The Winter Wonderland collection launches Tuesday, Nov. 17. A Bearista Glass Cold Cup Surprise Box Edition was due Tuesday, Nov. 10, and the original Bearista Glass Cold Cup returns Tuesday, Dec. 1, in select stores, Starbucks said on Oct. 26."
+    a: "The Holiday Bearista, Holiday Village and Peppermint Mocha collections arrived Nov. 5. The Winter Wonderland collection launched Tuesday, Nov. 17. A Bearista Glass Cold Cup Surprise Box Edition was due Tuesday, Nov. 10, and the original Bearista Glass Cold Cup returns Tuesday, Dec. 1, in select stores, Starbucks said on Oct. 26."
 sources:
   - title: "Starbucks holiday menu returns complete with a jolly new pup cup"
     url: "https://www.nrn.com/quick-service/starbucks-holiday-menu-returns-complete-with-a-jolly-new-pup-cup"
@@ -142,7 +142,22 @@ downloads:
 draft: false
 ---
 
-**The Starbucks holiday menu returned Thursday, Nov. 5, 2026, as the company announced on Oct. 5.** Returning favorites and a new Tiramisu Velvet line went on sale that day, along with holiday food and the first merchandise collections, Yahoo and Elite Daily reported. Red Cup Day, the giveaway of a reusable holiday cup, is Tuesday, Nov. 17, according to Scripps News.
+**The Starbucks holiday menu 2026 has been in stores since Thursday, Nov. 5, led by the new Tiramisu Velvet Latte and Tiramisu Velvet Cold Brew.** The company announced the date on Oct. 5, and Yahoo and Elite Daily reported the launch that day. Red Cup Day, the giveaway of a reusable holiday cup, was Tuesday, Nov. 17, according to Scripps News and Today.
+
+## New Starbucks holiday drinks for 2026
+
+The headline addition is a Tiramisu Velvet line. The Tiramisu Velvet Latte comes hot or iced, and there is a Tiramisu Velvet Cold Brew; both are topped with velvet mascarpone cold foam and a cocoa and coffee dusting. Starbucks also added an Apple Pomegranate Refresher with pomegranate-flavored pearls, and a Snowy Apple version made with coconut milk.
+
+Four returning drinks, all back from Nov. 5:
+
+- Peppermint Mocha
+- Caramel Brulee Latte
+- Sugar Cookie Latte
+- Gingerbread Chai
+
+Two iced variations of existing drinks are also on the menu: the Iced Sugar Cookie Cream Matcha and the Iced Caramel Brulee Cream Chai, which Nation's Restaurant News listed as new variations on Nov. 4, 2026. Tasting Table and Food Republic listed both on Nov. 5.
+
+A new Peppermint Mocha Flavored Coffee is also coming to grocery stores.
 
 ## When did the Starbucks holiday menu come out in 2026?
 
@@ -154,23 +169,8 @@ Thursday, Nov. 5. Starbucks published the date on its newsroom, about.starbucks.
 |---|---|---|
 | Nov. 5 | Thursday | Holiday menu and first merchandise launched |
 | Nov. 10 | Tuesday | Bearista Glass Cold Cup Surprise Box Edition due in U.S. stores |
-| Nov. 17 | Tuesday | Red Cup Day (Scripps News) and Winter Wonderland collection launch |
+| Nov. 17 | Tuesday | Red Cup Day (Scripps News, Today) and Winter Wonderland collection launched |
 | Dec. 1 | Tuesday | Original Bearista Glass Cold Cup returns to select stores |
-
-## New Starbucks holiday drinks for 2026
-
-The headline addition is a Tiramisu Velvet line. The Tiramisu Velvet Latte comes hot or iced, and there is a Tiramisu Velvet Cold Brew; both are topped with velvet mascarpone cold foam and a cocoa and coffee dusting. Starbucks also added an Apple Pomegranate Refresher with pomegranate-flavored pearls, and a Snowy Apple version made with coconut milk.
-
-Returning drinks, all back from Nov. 5:
-
-- Peppermint Mocha
-- Caramel Brulee Latte
-- Sugar Cookie Latte
-- Gingerbread Chai
-
-Two iced variations of existing drinks are also on the menu: the Iced Sugar Cookie Cream Matcha and the Iced Caramel Brulee Cream Chai, which Nation's Restaurant News listed as new variations on Nov. 4, 2026. Tasting Table and Food Republic listed both on Nov. 5.
-
-A new Peppermint Mocha Flavored Coffee is also coming to grocery stores.
 
 ## Holiday food
 
@@ -178,18 +178,18 @@ New on the food menu from Nov. 5 were a Bearista Cake Pop and a Braised Short Ri
 
 ## Starbucks holiday cups and merchandise
 
-Three collections arrived Nov. 5: the Holiday Bearista collection, a Holiday Village collection featuring the original Pike Place store, and a Peppermint Mocha collection. The Winter Wonderland collection launches Tuesday, Nov. 17. On Oct. 26 Starbucks added two cup dates: the Bearista Glass Cold Cup Surprise Box Edition, mystery cups with new designs in limited quantities, was due in U.S. stores Tuesday, Nov. 10, and the original Bearista Glass Cold Cup with the green hat returns to select stores Tuesday, Dec. 1, while supplies last.
+Three collections arrived Nov. 5: the Holiday Bearista collection, a Holiday Village collection featuring the original Pike Place store, and a Peppermint Mocha collection. The Winter Wonderland collection launched Tuesday, Nov. 17. On Oct. 26 Starbucks added two cup dates: the Bearista Glass Cold Cup Surprise Box Edition, mystery cups with new designs in limited quantities, was due in U.S. stores Tuesday, Nov. 10, and the original Bearista Glass Cold Cup with the green hat returns to select stores Tuesday, Dec. 1, while supplies last.
 
 ## When is Starbucks Red Cup Day 2026?
 
-Tuesday, Nov. 17, 2026, according to Scripps News, which cited Starbucks. Today and Yahoo repeated the date and the offer on Nov. 16. On that day, customers who buy a holiday drink get a free reusable red cup, at participating stores while supplies last. In 2025, Red Cup Day was Thursday, Nov. 13, according to Starbucks. The Starbucks newsroom blocked our automated check, so we rely on Scripps News for the 2026 date.
+Tuesday, Nov. 17, 2026, according to Scripps News, which cited Starbucks. Today and Yahoo repeated the date and the offer on Nov. 16. On that day, customers who bought a holiday drink got a free reusable red cup, at participating stores while supplies lasted. In 2025, Red Cup Day was Thursday, Nov. 13, according to Starbucks. The Starbucks newsroom blocked our automated check, so we rely on Scripps News for the 2026 date.
 
 ## Print the 2026 holiday menu
 
 The free one-page printable menu PDF below lists every holiday drink and food item, returning and new, plus the merchandise collections, each with a tick box, on one US Letter page. It uses no Starbucks logos or brand art; the names are drawn as plain text.
 
-To plan the season, print a [November 2026 calendar](/november-calendars.html) or a [December 2026 calendar](/december-calendars.html) and circle Nov. 17. For the shopping weeks that follow, see our [Black Friday 2026 ad tracker](/news/black-friday-2026-ad-tracker-walmart-target-best-buy/), the [Advent calendar 2026 dates](/news/advent-calendar-2026-dates-free-printable/) and [November 2026 important dates](/news/november-2026-important-dates-days-until/).
+To plan the season, print a [November 2026 calendar](/november-calendars.html) or a [December 2026 calendar](/december-calendars.html) and mark the Dec. 1 cup return. For the shopping weeks that follow, see our [Black Friday 2026 ad tracker](/news/black-friday-2026-ad-tracker-walmart-target-best-buy/), the [Advent calendar 2026 dates](/news/advent-calendar-2026-dates-free-printable/) and [November 2026 important dates](/news/november-2026-important-dates-days-until/).
 
 ## How we keep this accurate
 
-The dates and items above come from Starbucks' Oct. 5, 2026 announcement, and the Nov. 5 launch from Yahoo and Elite Daily. If the company adds items or sets the Red Cup Day date, this story, the table and the printable will change together.
+The dates and items above come from Starbucks' Oct. 5, 2026 announcement, and the Nov. 5 launch from Yahoo and Elite Daily. Starbucks' newsroom blocked our automated check on Dec. 1, 2026, so no December additions are listed here.
