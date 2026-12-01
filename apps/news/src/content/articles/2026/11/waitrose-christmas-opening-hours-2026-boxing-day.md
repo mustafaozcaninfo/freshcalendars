@@ -117,7 +117,7 @@ internalLinks:
     label: "When is Christmas Day?"
   - href: "/when-is/new-years-eve/"
     label: "When is New Year's Eve?"
-related: [sainsburys-christmas-opening-hours-2026-boxing-day, tesco-christmas-opening-hours-2026-boxing-day, morrisons-christmas-opening-hours-2026-boxing-day]
+related: [sainsburys-christmas-opening-hours-2026-boxing-day, tesco-christmas-opening-hours-2026-boxing-day, mands-christmas-opening-hours-2026-boxing-day]
 downloads:
   - group: "Waitrose Christmas Hours 2026-27 printables"
     title: "Waitrose Christmas Hours 2026-27: Dec. 24 to Jan. 4"
