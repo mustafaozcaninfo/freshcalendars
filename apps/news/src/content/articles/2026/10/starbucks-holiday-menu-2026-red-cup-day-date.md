@@ -3,7 +3,7 @@ title: "Starbucks Holiday Menu 2026: New Tiramisu Velvet Latte, Every Drink"
 description: "Starbucks' 2026 holiday menu is in stores: the new Tiramisu Velvet Latte and Cold Brew, Apple Pomegranate Refresher, 4 returning drinks and a printable."
 type: news
 publishedAt: "2026-10-24T00:50:00-04:00"
-updatedAt: "2026-12-01T09:50:00-05:00"
+updatedAt: "2026-12-01T09:25:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["Starbucks holiday menu 2026", "Starbucks red cup day 2026", "when does Starbucks holiday menu come out 2026", "Starbucks holiday cups 2026"]
