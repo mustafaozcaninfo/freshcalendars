@@ -98,7 +98,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [holiday-menus-2026-every-chain-tracker, starbucks-holiday-menu-2026-red-cup-day-date, krispy-kreme-holiday-doughnuts-2026]
+related: [holiday-menus-2026-every-chain-tracker, krispy-kreme-holiday-doughnuts-2026, panera-christmas-day-2026-open-hours]
 downloads:
   - group: "Panera Holiday Menu 2026 printables"
     title: "Panera Holiday Menu 2026: Items and Free Snowman Cup Rules"
