@@ -83,7 +83,7 @@ internalLinks:
     label: "When is Christmas Day?"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly planner"
-related: [usps-holiday-shipping-deadlines-2026, is-publix-open-thanksgiving-2026-christmas-eve-hours, is-target-open-christmas-day-2026-christmas-eve-hours]
+related: [mcdonalds-christmas-day-2026-open-hours, is-publix-open-thanksgiving-2026-christmas-eve-hours, is-target-open-christmas-day-2026-christmas-eve-hours]
 downloads:
   - group: "Christmas printables"
     title: "Christmas Eve 2026 Last-Minute Checklist (Classic)"

@@ -649,6 +649,19 @@ Checked live (robots, sitemap, nine page types, structured data), the settings e
 
 **Learned.** `product_apply.py` crashes on a product with no category: give it one in `cats.json` first (21 of batch 5 had none). Two API-heavy jobs at once share the 60 a minute limit and both crawl; run them one after another. `apply-log.json` is a list of objects, not ids.
 
+### How OpenAI's crawler finds our pages, and the listing order (Dec. 1, 2026)
+
+Read in Cloudflare AI Crawl Control, the owner's Chrome.
+- **It does not use the sitemap or llms.txt.** In seven days the product sitemaps were fetched by BingBot 50 times, Googlebot 20, ClaudeBot 7 and by no OpenAI crawler; `/llms.txt` was fetched by no AI crawler at all.
+- **It reads category pages, a lot:** OAI-SearchBot made 3,950 requests on `/categories/` in seven days (about 560 a day over some 150 categories), against a few hundred a day on product pages. The category page is its map.
+- **It is not being turned away:** on `/products/` in 24 hours no OpenAI crawler got a 4xx or a 5xx; ChatGPT-User got 25 redirects (products hidden since ChatGPT last saw them). The 4xx there are Meta-ExternalAgent (1,420).
+- **The homepage is not the door:** 5 of about 3,400 ChatGPT landing sessions were on `/`.
+- **The gap this exposed.** A category page lists 60 products and its HTML carries no link to page two. With the default order ("Featured") most new products were not on page one: 0 of 57 new weekly planners, 7 of 98 new digital calendars, 2 of 32 monthly planners. The crawler could reach them only through the sibling blocks.
+- **Changed:** `PATCH settings/product {"listing_default_sort": "newest"}`. The default order of every listing is now newest first; after the change page one showed 57 of 57 new weekly planners. Shoppers can still pick Featured, price or rating. To undo, set it back to `default`.
+- **So for OpenAI:** links on pages it already reads are what count (category page one, sibling blocks, guides). IndexNow and the sitemap serve Bing and Google, not this crawler.
+- **Not done, on purpose:** no page that shows crawlers something visitors do not see, no hidden text, no asking ChatGPT about our own pages.
+- **Read on Dec. 3:** OAI-SearchBot and ChatGPT-User requests on batch 4 and 5 products against the Nov. 28 batch at the same age.
+
 ### Prompt panel in ChatGPT itself (Nov. 26, 2026)
 
 Six buying questions asked by hand in ChatGPT (five in temporary chat, US stated, "search the web and include links"), then the linked hosts counted. One answer per question, so this is a first read, not a rate.
