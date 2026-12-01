@@ -1,0 +1,1132 @@
+{
+ "editor": "Will Shortz",
+ "publicationDate": "2026-12-01",
+ "constructors": [
+  "Stephan Prock and Jeff Chen"
+ ],
+ "width": 15,
+ "height": 15,
+ "cells": [
+  "C",
+  "A",
+  "R",
+  "E",
+  null,
+  null,
+  "P",
+  "U",
+  "G",
+  null,
+  null,
+  "E",
+  "L",
+  "B",
+  "A",
+  "A",
+  "B",
+  "U",
+  "T",
+  null,
+  "S",
+  "A",
+  "H",
+  "I",
+  "B",
+  null,
+  "N",
+  "A",
+  "A",
+  "N",
+  "P",
+  "U",
+  "B",
+  "S",
+  null,
+  "T",
+  "R",
+  "O",
+  "V",
+  "E",
+  null,
+  "E",
+  "D",
+  "N",
+  "A",
+  null,
+  "J",
+  "O",
+  "Y",
+  "T",
+  "O",
+  "T",
+  "H",
+  "E",
+  "W",
+  "O",
+  "R",
+  "L",
+  "D",
+  null,
+  null,
+  "A",
+  "N",
+  "S",
+  "A",
+  "R",
+  "I",
+  null,
+  "S",
+  "A",
+  "R",
+  "G",
+  "E",
+  "S",
+  null,
+  null,
+  null,
+  null,
+  "T",
+  "M",
+  "I",
+  null,
+  null,
+  null,
+  "I",
+  "C",
+  "Y",
+  null,
+  null,
+  null,
+  "B",
+  "A",
+  "C",
+  "O",
+  null,
+  "E",
+  "G",
+  "I",
+  "R",
+  "L",
+  null,
+  "B",
+  "A",
+  "G",
+  "S",
+  "A",
+  "C",
+  "H",
+  "R",
+  "I",
+  "S",
+  "T",
+  "M",
+  "A",
+  "S",
+  "C",
+  "A",
+  "R",
+  "O",
+  "L",
+  "S",
+  "H",
+  "I",
+  "E",
+  "S",
+  null,
+  "O",
+  "O",
+  "F",
+  null,
+  "A",
+  "R",
+  "E",
+  "P",
+  "A",
+  "I",
+  "O",
+  "N",
+  null,
+  "A",
+  "W",
+  "S",
+  null,
+  "T",
+  "A",
+  "R",
+  null,
+  "A",
+  "R",
+  "I",
+  "L",
+  "O",
+  "O",
+  "F",
+  "A",
+  "H",
+  null,
+  null,
+  null,
+  "R",
+  "E",
+  "A",
+  "S",
+  "O",
+  "N",
+  null,
+  null,
+  null,
+  "S",
+  "C",
+  "A",
+  "L",
+  "E",
+  "D",
+  "O",
+  "W",
+  "N",
+  null,
+  null,
+  null,
+  "J",
+  "O",
+  "L",
+  "T",
+  null,
+  "T",
+  "O",
+  "T",
+  "E",
+  "M",
+  null,
+  "O",
+  "D",
+  "O",
+  "R",
+  "O",
+  "R",
+  "E",
+  "O",
+  null,
+  "U",
+  "L",
+  "T",
+  "R",
+  "A",
+  null,
+  "R",
+  "E",
+  "N",
+  "E",
+  "B",
+  "E",
+  "E",
+  "P",
+  null,
+  "P",
+  "L",
+  "A",
+  "N",
+  "S",
+  null,
+  "A",
+  "L",
+  "E",
+  "C"
+ ],
+ "clues": [
+  {
+   "direction": "Across",
+   "label": "1",
+   "text": "The \"c\" of c/o",
+   "cells": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "5",
+   "text": "Flat-faced dog",
+   "cells": [
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "8",
+   "text": "Idris of \"Hijack\"",
+   "cells": [
+    11,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "12",
+   "text": "Touch at the edges",
+   "cells": [
+    15,
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "13",
+   "text": "Term of address in the film \"Gunga Din\"",
+   "cells": [
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "15",
+   "text": "Curry scooper, maybe",
+   "cells": [
+    26,
+    27,
+    28,
+    29
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "16",
+   "text": "Places to order rounds",
+   "cells": [
+    30,
+    31,
+    32,
+    33
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "17",
+   "text": "Hoard worth digging into",
+   "cells": [
+    35,
+    36,
+    37,
+    38,
+    39
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "18",
+   "text": "Fashionable Mode of \"The Incredibles\"",
+   "cells": [
+    41,
+    42,
+    43,
+    44
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "19",
+   "text": "Holiday tune whose first line is represented in this puzzle's circled letters",
+   "cells": [
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "22",
+   "text": "Aziz of \"Master of None\"",
+   "cells": [
+    61,
+    62,
+    63,
+    64,
+    65,
+    66
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "23",
+   "text": "Some military noncoms",
+   "cells": [
+    68,
+    69,
+    70,
+    71,
+    72,
+    73
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "24",
+   "text": "\"That's more than I need to hear\"",
+   "cells": [
+    78,
+    79,
+    80
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "25",
+   "text": "Not friendly at all",
+   "cells": [
+    84,
+    85,
+    86
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "26",
+   "text": "___ noir (hybrid red wine grape of North America)",
+   "cells": [
+    90,
+    91,
+    92,
+    93
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "29",
+   "text": "Content creator with dramatic makeup, perhaps",
+   "cells": [
+    95,
+    96,
+    97,
+    98,
+    99
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "33",
+   "text": "Supply behind the checkout counter",
+   "cells": [
+    101,
+    102,
+    103,
+    104
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "37",
+   "text": "Ghostly Dickens tale, and a description of 19-Across",
+   "cells": [
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "40",
+   "text": "Recoils (from)",
+   "cells": [
+    120,
+    121,
+    122,
+    123,
+    124
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "41",
+   "text": "\"That really stinks!\"",
+   "cells": [
+    126,
+    127,
+    128
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "42",
+   "text": "South American street food staple",
+   "cells": [
+    130,
+    131,
+    132,
+    133,
+    134
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "43",
+   "text": "Charged topic in chemistry class?",
+   "cells": [
+    135,
+    136,
+    137
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "44",
+   "text": "Tech giant's cloud computing arm, in brief",
+   "cells": [
+    139,
+    140,
+    141
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "46",
+   "text": "Goo on a roof",
+   "cells": [
+    143,
+    144,
+    145
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "48",
+   "text": "Director Aster of 2018's \"Hereditary\"",
+   "cells": [
+    147,
+    148,
+    149
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "49",
+   "text": "Shower scrubber",
+   "cells": [
+    150,
+    151,
+    152,
+    153,
+    154,
+    155
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "51",
+   "text": "Subject of a Kantian critique",
+   "cells": [
+    159,
+    160,
+    161,
+    162,
+    163,
+    164
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "53",
+   "text": "Reduce in scope … or a punny description of the circled letters",
+   "cells": [
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "57",
+   "text": "Rude awakening",
+   "cells": [
+    180,
+    181,
+    182,
+    183
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "60",
+   "text": "___ pole (carved pillar)",
+   "cells": [
+    185,
+    186,
+    187,
+    188,
+    189
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "61",
+   "text": "Nose wrinkler",
+   "cells": [
+    191,
+    192,
+    193,
+    194
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "65",
+   "text": "Cookie that comes in a Mega Stuf variety",
+   "cells": [
+    195,
+    196,
+    197,
+    198
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "66",
+   "text": "Extreme",
+   "cells": [
+    200,
+    201,
+    202,
+    203,
+    204
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "67",
+   "text": "Magritte who painted \"Ceci n'est pas une pipe\"",
+   "cells": [
+    206,
+    207,
+    208,
+    209
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "68",
+   "text": "Sound from R2-D2",
+   "cells": [
+    210,
+    211,
+    212,
+    213
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "69",
+   "text": "Schemes",
+   "cells": [
+    215,
+    216,
+    217,
+    218,
+    219
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "70",
+   "text": "Guinness who played Obi-Wan Kenobi",
+   "cells": [
+    221,
+    222,
+    223,
+    224
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "1",
+   "text": "Topper",
+   "cells": [
+    0,
+    15,
+    30
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "2",
+   "text": "City that replaced Lagos as Nigeria's capital in 1991",
+   "cells": [
+    1,
+    16,
+    31,
+    46,
+    61
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "3",
+   "text": "Apply, as sunscreen",
+   "cells": [
+    2,
+    17,
+    32,
+    47,
+    62
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "4",
+   "text": "Outlet for craftspeople",
+   "cells": [
+    3,
+    18,
+    33,
+    48,
+    63,
+    78,
+    93,
+    108,
+    123
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "5",
+   "text": "Start of a series",
+   "cells": [
+    6,
+    21,
+    36,
+    51,
+    66
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "6",
+   "text": "\"This doesn't look good …\"",
+   "cells": [
+    7,
+    22,
+    37,
+    52
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "7",
+   "text": "Yields under pressure",
+   "cells": [
+    8,
+    23,
+    38,
+    53,
+    68
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "8",
+   "text": "Quick snack for a hiker",
+   "cells": [
+    11,
+    26,
+    41,
+    56,
+    71,
+    86,
+    101,
+    116,
+    131
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "9",
+   "text": "Tureen scoop",
+   "cells": [
+    12,
+    27,
+    42,
+    57,
+    72
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "10",
+   "text": "Things that music festivals and onyxes both have",
+   "cells": [
+    13,
+    28,
+    43,
+    58,
+    73
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "11",
+   "text": "\"The View\" co-host Navarro",
+   "cells": [
+    14,
+    29,
+    44
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "13",
+   "text": "Narratives",
+   "cells": [
+    20,
+    35,
+    50,
+    65,
+    80,
+    95,
+    110
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "14",
+   "text": "Mourns with theatrical flair, say",
+   "cells": [
+    24,
+    39,
+    54,
+    69,
+    84,
+    99,
+    114
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "20",
+   "text": "Highland headgear",
+   "cells": [
+    49,
+    64,
+    79
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "21",
+   "text": "Monster of Tolkiendom",
+   "cells": [
+    55,
+    70,
+    85
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "26",
+   "text": "Bit of green in a caprese salad",
+   "cells": [
+    90,
+    105,
+    120,
+    135,
+    150
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "27",
+   "text": "\"Bless you!\" preceder",
+   "cells": [
+    91,
+    106,
+    121,
+    136,
+    151
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "28",
+   "text": "Khaki-like fabric",
+   "cells": [
+    92,
+    107,
+    122,
+    137,
+    152
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "30",
+   "text": "Road rockets of the 1960s",
+   "cells": [
+    96,
+    111,
+    126,
+    141
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "31",
+   "text": "Quick disclaimer online",
+   "cells": [
+    97,
+    112,
+    127
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "32",
+   "text": "Whole lot (of)",
+   "cells": [
+    98,
+    113,
+    128,
+    143
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "34",
+   "text": "Regions",
+   "cells": [
+    102,
+    117,
+    132,
+    147,
+    162
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "35",
+   "text": "Helmet-mounted camera brand",
+   "cells": [
+    103,
+    118,
+    133,
+    148,
+    163
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "36",
+   "text": "Assassinated",
+   "cells": [
+    104,
+    119,
+    134,
+    149,
+    164
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "38",
+   "text": "Name meaning \"he laughs\" in Hebrew",
+   "cells": [
+    109,
+    124,
+    139,
+    154,
+    169
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "39",
+   "text": "Hall-of-Famer Rod with seven batting titles",
+   "cells": [
+    115,
+    130,
+    145,
+    160,
+    175
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "45",
+   "text": "Slangy greeting",
+   "cells": [
+    140,
+    155,
+    170,
+    185,
+    200,
+    215
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "47",
+   "text": "Inviting scents",
+   "cells": [
+    144,
+    159,
+    174,
+    189,
+    204,
+    219
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "50",
+   "text": "Camera aperture setting",
+   "cells": [
+    153,
+    168,
+    183,
+    198,
+    213
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "52",
+   "text": "Oscar-winning title role for Mikey Madison in 2024",
+   "cells": [
+    161,
+    176,
+    191,
+    206,
+    221
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "54",
+   "text": "Lazily lounge",
+   "cells": [
+    171,
+    186,
+    201,
+    216
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "55",
+   "text": "___ James who sang \"At Last\"",
+   "cells": [
+    172,
+    187,
+    202,
+    217
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "56",
+   "text": "Actress Laura of \"Palm Royale\"",
+   "cells": [
+    173,
+    188,
+    203,
+    218
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "57",
+   "text": "It's a living",
+   "cells": [
+    180,
+    195,
+    210
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "58",
+   "text": "Resource on a conveyor belt",
+   "cells": [
+    181,
+    196,
+    211
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "59",
+   "text": "Ang who directed \"Gemini Man\"",
+   "cells": [
+    182,
+    197,
+    212
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "62",
+   "text": "\"Eraser\" on a keyboard",
+   "cells": [
+    192,
+    207,
+    222
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "63",
+   "text": "Impersonal pronoun",
+   "cells": [
+    193,
+    208,
+    223
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "64",
+   "text": "___ room (basement hangout)",
+   "cells": [
+    194,
+    209,
+    224
+   ]
+  }
+ ]
+}
