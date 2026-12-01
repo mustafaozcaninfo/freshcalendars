@@ -112,6 +112,7 @@ downloads:
     png: "/news/downloads/netflix-november-2026/netflix-november-2026-series.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Netflix Tudum's What to Watch guide of Oct. 30, 2026 listed Black Doves Season 2 for Thursday, Nov. 5, 2026, and Netflix pages date four more series later in the month, ending with The Hunting Wives Season 2 on Nov. 26.** Netflix's "New on Netflix in November 2026" list gives the same dates for Black Doves, The Devil's Plan (Nov. 10), The Empress Season 3 (Nov. 12) and The Hunting Wives; its Nov. 13 guide had The Altruists on Nov. 19, and it is out now. The table below puts each date in order with its weekday, and a free printable watch list follows it.

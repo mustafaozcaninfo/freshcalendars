@@ -94,6 +94,7 @@ downloads:
     png: "/news/downloads/hbo-max-2026/hbo-max-november-2026-watch-calendar.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **HBO dates "City of God: The Fight Rages On" season 2 for Sunday, Nov. 8, 2026 and the A24 film "Tony" for Friday, Nov. 20, according to ScreenCrush and Showbizjunkies, while Warner Bros. Discovery (WBD) dates two HBO documentaries for Nov. 17 and Nov. 25.** The table below puts the dated November additions in order with their weekday, and a free printable watch calendar follows it. Titles can change, so confirm on HBO Max before you plan a watch night.

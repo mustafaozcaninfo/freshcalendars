@@ -131,6 +131,7 @@ downloads:
     png: "/news/downloads/tv-2026/dancing-with-the-stars-season-35-schedule-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Dancing with the Stars aired its Semi-Finals on Tuesday, Nov. 17, 2026, from 8 to 10 p.m. Eastern Time (ET) on ABC, according to the Disney Entertainment press release of Nov. 13.** Grammy Night aired Tuesday, Nov. 10, and ABC News reports Jenna Dewan and pro partner Val Chmerkovskiy were eliminated, leaving six couples for the Semi-Finals. TV Insider reports the Season 35 finale on Tuesday, Nov. 24. The table below lists every date through the finale and marks which are official and which are reported; the printable carries the Nov. 17 time and the finale date still open.

@@ -104,6 +104,7 @@ downloads:
     png: "/news/downloads/celtics-schedule-2026/celtics-schedule-november-2026-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The Boston Celtics' next game is Sunday, Nov. 15, 2026, at home against Dallas at TD Garden, at 6 p.m. Eastern Time (ET), according to the National Basketball Association (NBA) schedule.** The NBA lists 16 Celtics games in November, and a one-page printable of all of them is further down.

@@ -88,6 +88,7 @@ internalLinks:
     label: "Printable weekly calendar"
 related: [toronto-maple-leafs-schedule-december-2026-game-times-tv-printable, nhl-winter-classic-2027-date-time-avalanche-mammoth-salt-lake-city, nhl-games-today-november-1-2026]
 draft: false
+noindex: true
 ---
 
 **The Toronto Maple Leafs play 13 games in November 2026, starting Tuesday, Nov. 3, at 7 p.m. Eastern Time (ET) against the Utah Mammoth at Scotiabank Arena, according to the National Hockey League (NHL) schedule.** The full month with TV in Canada and the United States is below, and a one-page printable is further down.

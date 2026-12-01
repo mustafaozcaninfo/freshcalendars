@@ -90,6 +90,7 @@ downloads:
     png: "/news/downloads/nfl-trade-deadline-2026/nfl-trade-deadline-countdown-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The 2026 National Football League (NFL) trade deadline passed on Tuesday, Nov. 10, at 1 p.m. Pacific Time (PT), which is 4 p.m. Eastern Time (ET), according to the league's important dates as posted by Seahawks.com.** The post, "NFL Announces Important Dates For 2026-2027" (July 7, 2026), says "The trade deadline for the 2026 season is November 10 at 1 p.m."

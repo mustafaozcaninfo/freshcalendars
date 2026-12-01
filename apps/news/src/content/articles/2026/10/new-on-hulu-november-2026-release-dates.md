@@ -85,6 +85,7 @@ downloads:
     png: "/news/downloads/hulu-2026/hulu-november-2026-watch-calendar.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Percy Jackson and the Olympians season 3 premieres on Disney+ and Hulu on Friday, Nov. 20, with two episodes, and the Hulu Press November 2026 schedule has 39 more dated rows between Saturday, Nov. 14 and Monday, Nov. 30.** Every date is listed by weekday, with what was added Nov. 1 to 13 after it and a free printable watch calendar at the end.

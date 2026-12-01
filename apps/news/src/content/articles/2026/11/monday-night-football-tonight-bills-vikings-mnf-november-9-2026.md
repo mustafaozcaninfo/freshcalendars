@@ -107,6 +107,7 @@ downloads:
     png: "/news/downloads/mnf-bills-vikings-2026/bills-at-vikings-mnf-watch-guide-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The Buffalo Bills beat the Minnesota Vikings 23-6 on Monday Night Football (MNF), Mon., Nov. 9, 2026, at U.S. Bank Stadium, according to the Bills' game recap.** Kickoff was 8:15 p.m. Eastern Time (ET) on ESPN, per the Bills' schedule page and the National Football League (NFL) schedule on NFL.com. The Vikings' game page lists the same night as 7:15 p.m. Central and the final as 23-6, with Buffalo at 7-1 and Minnesota at 6-2. The league schedule file we use also lists American Broadcasting Company (ABC), ESPN2 and NFL Network for the game; the official pages we reached name ESPN only.

@@ -87,6 +87,7 @@ downloads:
     png: "/news/downloads/world-usability-day-2026/world-usability-day-2026-theme-checklist.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **World Usability Day 2026 is Thursday, Nov. 12, according to the organizer's site, worldusabilityday.org, and the 2026 theme is "Designing a Sustainable Future with Ethical AI."** The organizer's Themes page also lists last year's theme, so the two years sit side by side below, with the in-person events the site lists for Nov. 12, a live countdown and a free printable sheet.

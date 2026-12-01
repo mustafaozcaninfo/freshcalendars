@@ -100,6 +100,7 @@ downloads:
     png: "/news/downloads/cop31-2026/cop31-2026-antalya-dates-printable.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 The 31st United Nations (UN) Climate Change Conference, COP31, is under way in Antalya, Türkiye. It opened on Monday, Nov. 9 and ends on Friday, Nov. 20, 2026, according to the UN. The United Nations Framework Convention on Climate Change (UNFCCC) lists the Leaders' Summit on Nov. 11-12, which has now taken place, and a closure of the conference premises on Sunday, Nov. 15. Session times for the final week are on UNFCCC's programme pages, which did not load for this check.

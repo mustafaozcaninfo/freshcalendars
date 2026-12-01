@@ -60,6 +60,7 @@ downloads:
     png: "/news/downloads/oct24/medicine-cabinet-cleanout-checklist-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 <p class="callout"><b>Updated Sun., Oct. 25, 2026.</b> Take Back Day 2026, Saturday, Oct. 24, has passed. The Drug Enforcement Administration (DEA) had not posted collection totals or the date of the spring 2027 event when we checked. Pharmacies and other year-round drop-off sites below still take unused medicines.</p>

@@ -102,6 +102,7 @@ downloads:
     png: "/news/downloads/paramount-plus-november-2026/paramount-plus-november-2026-premiere-calendar.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Paramount Press Express, the official Paramount press site, says the fourth and final season of "Yellowjackets" returns to Paramount+ with the Premium Plan on Friday, Nov. 20, 2026.** Before it, "He Said, She Said: Till Death Do Us Part" premiered Tuesday, Nov. 17, and "The JLo Show" airs on CBS on Thanksgiving, Thursday, Nov. 26. A free printable calendar of the dated premieres is further down.

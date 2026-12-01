@@ -97,6 +97,7 @@ internalLinks:
     label: "When is Thanksgiving?"
 related: [rangers-schedule-december-2026-game-times-tv-printable, toronto-maple-leafs-schedule-november-2026-game-times-tv-printable, nhl-winter-classic-2027-date-time-avalanche-mammoth-salt-lake-city]
 draft: false
+noindex: true
 ---
 
 **The New York Rangers play 13 games in November 2026, and their next is Monday, Nov. 16, at 7:30 p.m. Eastern Time (ET) against the Montreal Canadiens at Madison Square Garden (MSG), according to the National Hockey League (NHL) schedule.** They have played seven so far and are 5-2. The full month with start times, TV and results is below, and a one-page printable is further down.

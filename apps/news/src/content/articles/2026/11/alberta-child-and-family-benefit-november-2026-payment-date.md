@@ -104,6 +104,7 @@ assets:
           quote: "4 or more children | $3,821 | $2,061"
       unconfirmed:
         - { label: "2027 payment dates", why: "The CRA had not posted them when we read its page" }
+noindex: true
 ---
 
 **The Canada Revenue Agency (CRA) lists Friday, Nov. 27, 2026 as the payment date for the Alberta Child and Family Benefit (ACFB)**, according to its payment dates page, updated Oct. 14, 2026. The CRA administers the benefit, which the Government of Alberta describes as paid in four instalments.

@@ -111,6 +111,7 @@ downloads:
     png: "/news/downloads/guru-nanak-jayanti-2026/guru-nanak-jayanti-2026-at-a-glance-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Guru Nanak Jayanti 2026, also called Gurpurab, is Tuesday, Nov. 24, according to the central government holiday list for 2026 issued by the Department of Personnel and Training (DoPT) in India.** The Office of the Accountant General (Punjab), part of the Comptroller and Auditor General of India (CAG), lists the same date. Counting from Guru Nanak's birth in 1469, 2026 marks the 557th birth anniversary. The Purnima (full moon) tithi that the festival follows starts on Monday, Nov. 23 and ends on Nov. 24, and the table below converts those times to U.S., UK and Canadian clocks.

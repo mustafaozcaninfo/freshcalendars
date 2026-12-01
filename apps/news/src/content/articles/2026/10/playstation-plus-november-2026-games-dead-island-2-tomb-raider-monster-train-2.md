@@ -90,6 +90,7 @@ internalLinks:
     label: "When is Black Friday?"
 related: [gta-6-countdown-release-time-by-time-zone, playstation-plus-december-2026-games-tony-hawk-dragon-ball-amnesia, playstation-black-friday-2026-ps-store-deals-november-4-30]
 draft: false
+noindex: true
 ---
 
 **Sony announced on the PlayStation Blog on Wednesday, Oct. 28, 2026, that Dead Island 2, Tomb Raider IV–VI Remastered and Monster Train 2 are the PlayStation Plus (PS Plus) Monthly Games for November, playable since Tuesday, Nov. 3 and through Monday, Nov. 30.** The blog post says all three are available to play across that window. The tables below add the dates around it, and a free printable calendar follows.

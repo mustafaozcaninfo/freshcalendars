@@ -148,6 +148,7 @@ assets:
         - { label: "Chicago, Dallas, San Antonio", why: "2026 schedule not yet posted on the city's page" }
         - { label: "San Jose, Indianapolis", why: "2026 schedule not yet posted on the city's page" }
         - { label: "New York City, Seattle, Columbus, Austin", why: "No 2026 Thanksgiving notice or dates yet" }
+noindex: true
 ---
 
 **Phoenix, Houston, San Diego, Philadelphia and Charlotte do not collect trash on Thursday, Nov. 26, 2026**, according to each city's own page, and their Thursday routes move to Friday or Saturday, as the table below shows city by city.

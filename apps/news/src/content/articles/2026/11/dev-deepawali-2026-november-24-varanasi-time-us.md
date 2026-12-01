@@ -122,6 +122,7 @@ downloads:
     png: "/news/downloads/dev-deepawali-2026/dev-deepawali-2026-timeline-ist-et.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Dev Deepawali 2026 is Tuesday, Nov. 24 in Varanasi, according to Drik Panchang, and the Government of India's Incredible India tourism site also lists 24 November 2026.** Drik gives the Pradoshakal muhurat, the evening window it lists for the festival, as 5:08 p.m. to 7:47 p.m. Indian Standard Time (IST). In the United States that is 6:38 a.m. to 9:17 a.m. ET and 3:38 a.m. to 6:17 a.m. PT on the same Tuesday, and the table below converts every time to Central, Mountain and London clocks.

@@ -93,6 +93,7 @@ downloads:
     png: "/news/downloads/xbox-game-pass-2026/xbox-game-pass-dates-oct-31-nov-10-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Nine games left Xbox Game Pass on Saturday, Oct. 31, 2026, according to Xbox Wire's Game Pass post of Oct. 20.** Each was listed for Cloud, Console and PC. Football Manager 26 followed on Tuesday, Nov. 10, and Xbox Wire's Oct. 30 post lists five arrivals for Nov. 2 to 5. Thirteen more games leave on Sunday, Nov. 15. A date-order table and a free printable follow.
