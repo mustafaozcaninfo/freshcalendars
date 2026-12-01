@@ -128,11 +128,11 @@ downloads:
 draft: false
 ---
 
-**Most Scout Elves return the night of Thanksgiving or on Dec. 1, according to The Elf on the Shelf's November prep checklist.** In 2026 that means Thursday, Nov. 26 (Thanksgiving Day, per the Office of Personnel Management (OPM)) or Tuesday, Dec. 1. By our count that leaves 29 nights to Christmas Eve for the first date and 24 for the second. Below is a table with one easy idea for each of the 29 nights, and a free printable idea calendar you can stick on the fridge.
+**Most Scout Elves return the night of Thanksgiving or on Dec. 1, according to The Elf on the Shelf's November prep checklist.** In 2026 that means Thursday, Nov. 26 (Thanksgiving Day, per the Office of Personnel Management (OPM)) or Tuesday, Dec. 1. By our count that leaves 29 nights to Christmas Eve for the first date and 24 for the second. Below is a table with one easy idea for each of the 29 nights, and a free printable idea calendar you can stick on the fridge. [Jump to tonight's idea](#elf-on-the-shelf-ideas-for-all-29-nights-of-2026) or [get the printable](#where-can-you-get-the-printable-elf-on-the-shelf-idea-calendar).
 
 ## When do Scout Elves return in 2026?
 
-The Elf on the Shelf blog says: "Most Scout Elves return the night of Thanksgiving or on December 1." The page also says "this is the month to finalize your elf's big arrival date" and allows for "somewhere in between." The page shows no date, so we do not call it a 2026 page. The brand says Scout Elves return each season, and we use its word.
+The Elf on the Shelf blog says: "Most Scout Elves return the night of Thanksgiving or on December 1."
 
 | Return night | 2026 date | Weekday | Nights to Christmas Eve (our count) |
 |---|---|---|---|
@@ -140,11 +140,7 @@ The Elf on the Shelf blog says: "Most Scout Elves return the night of Thanksgivi
 | Dec. 1 | Dec. 1 | Tuesday | 24 |
 | Christmas Eve | Dec. 24 | Thursday | last night counted |
 
-OPM lists Thanksgiving Day 2026 as "Thursday, November 26." Both counts include the first and the last night. The brand's pages we read give no departure date. Some families choose Christmas Eve as the last night; that is a family choice, so the table stops there only because it is the last night before Christmas Day. For the holiday itself, see [when Thanksgiving falls](/when-is/thanksgiving/) each year.
-
-## What should you prepare before the Scout Elf returns?
-
-The checklist advises preparing supplies for the first 3 to 5 days and suggests you "set some calendar alerts so you'll remember a few days before your elf's big arrival." That is the job of the idea table and the printable below. Mark the return night on the [November 2026 printable calendar](/november-calendars.html), then keep the [December 2026 printable calendar](/december-calendars.html) beside the idea sheet for the rest of the run.
+Both counts include the first and the last night. The brand's pages we read give no departure date, so the table stops at Christmas Eve, a family choice. For the holiday itself, see [when Thanksgiving falls](/when-is/thanksgiving/) each year.
 
 ## Elf on the Shelf ideas for all 29 nights of 2026
 
@@ -181,6 +177,10 @@ The ideas are our own: each takes under 5 minutes and uses things already in a h
 | Dec. 22 | Tue. | 27 | 22 | Quick | Draw a snowy scene on a dry-erase board |
 | Dec. 23 | Wed. | 28 | 23 | Quick | Pillow-fort 'sleigh' with a note |
 | Dec. 24 | Thu. | 29 | 24 | Quick | Goodbye note and a thank-you drawing |
+
+## What should you prepare before the Scout Elf returns?
+
+The checklist advises preparing supplies for the first 3 to 5 days and suggests you "set some calendar alerts so you'll remember a few days before your elf's big arrival." That is the job of the idea table and the printable below. Mark the return night on the [November 2026 printable calendar](/november-calendars.html), then keep the [December 2026 printable calendar](/december-calendars.html) beside the idea sheet for the rest of the run.
 
 ## Where can you get the printable Elf on the Shelf idea calendar?
 
