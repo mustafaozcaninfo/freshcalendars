@@ -1,7 +1,7 @@
 {
-  "v": 2,
+  "v": 3,
   "kit": "watch-guide",
-  "hash": "5595ec1dca06651a",
+  "hash": "abf473a8a1fa4c3f",
   "files": [
     "/news/downloads/boxing-day-test-2026/boxing-day-test-2026-watch-guide.pdf"
   ],
@@ -9,12 +9,16 @@
     "8:20 p.m.",
     "7:20 p.m.",
     "6:20 p.m.",
+    "10:20 a.m.",
     "6:30 p.m.",
     "5:30 p.m.",
     "4:30 p.m.",
+    "11 a.m.",
     "3:30 p.m.",
+    "10:30 a.m.",
     "9 p.m.",
     "8 p.m.",
-    "7 p.m."
+    "7 p.m.",
+    "2 p.m."
   ]
 }

@@ -3,6 +3,7 @@ title: "Contemporary Era Committee 2026: Results Dec. 6 at 8 p.m. ET"
 description: "Eight non-player candidates, results Sunday, Dec. 6 at 8 p.m. ET on MLB Network. A printable ballot lists each record and the Class of 2027 dates."
 type: news
 publishedAt: "2026-11-09T17:15:00-05:00"
+updatedAt: "2026-11-30T19:30:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["contemporary era committee 2026", "hall of fame era committee ballot 2027", "dusty baker hall of fame vote", "bruce bochy hall of fame"]
@@ -20,7 +21,7 @@ hero:
 summary:
   - "The Contemporary Baseball Era Committee votes on eight non-player candidates on Dec. 6, 2026, in San Diego; the Hall of Fame says results are announced live on MLB Network's \"MLB Tonight\" at 8 p.m. ET."
   - "The candidates are Sandy Alderson, Dusty Baker, Bruce Bochy, Joe Maddon, Lou Piniella, Brian Sabean, Ted Turner and Bill White."
-  - "A candidate needs votes on 75 percent of the ballots cast; with the 16-member committee, that is 12 votes by our math."
+  - "A candidate needs votes on 75 percent of the ballots cast; with the 16 voters the Hall named on Nov. 30, 2026, that is 12 votes by our math."
   - "A free printable ballot lists each candidate's record and the Class of 2027 dates."
 faq:
   - q: "What time are the Contemporary Era Committee results on Dec. 6?"
@@ -32,10 +33,14 @@ faq:
   - q: "How many names can a committee member vote for?"
     a: "From zero to three, according to the Hall of Fame's Era Committees rules page."
   - q: "Who is on the 2026 committee?"
-    a: "The Hall of Fame has not published the names. It said the members \"will be announced later this fall.\""
+    a: "The Hall of Fame named the 16-member electorate on Nov. 30, 2026: Hall of Fame members Adrian Beltré, Bert Blyleven, Fred McGriff, Jim Palmer, Cal Ripken Jr., Joe Torre and Alan Trammell; major league executives Paul Beeston, Paul Dolan, Dave Dombrowski, Bob Gebhard, Michael Hill and Mark Shapiro; and veteran media members and historians Derrick Goold, David O'Brien and Susan Slusser. Hall of Fame Chairman of the Board Jane Forbes Clark is the non-voting chairman."
   - q: "When is the next Contemporary Baseball Era election?"
     a: "The rules page lists the Classic Era vote for December 2027 (Class of 2028) and the Contemporary Players vote for December 2028 (Class of 2029)."
 sources:
+  - title: "Contemporary Baseball Era Committee Ballot to Be Considered This Sunday"
+    url: "https://baseballhall.org/news/2027-contemporary-baseball-era-committee-ballot-to-be-considered-this-sunday"
+    publisher: "National Baseball Hall of Fame"
+    date: "2026-11-30"
   - title: "Contemporary Baseball Era Committee Candidates Announced for Consideration for Class of 2027"
     url: "https://baseballhall.org/news/contemporary-baseball-era-committee-candidates-announced-for-consideration-for-class-of-2027"
     publisher: "National Baseball Hall of Fame and Museum"
@@ -137,7 +142,9 @@ Mark the evening on the [December 2026 printable calendar](/december-calendars.h
 
 The Hall says a candidate who receives votes on 75 percent of the ballots cast by the committee earns election. The electorate is a 16-member panel appointed by the Hall of Fame Board, and 75 percent of 16 is 12, so 12 votes is the threshold by our computation. The Hall's Era Committees rules page says electors may vote for as few as zero and as many as three eligible candidates.
 
-The Hall has not published the 16 names; it said they "will be announced later this fall."
+The Hall named the 16 voters on Nov. 30, 2026. The Board-appointed electorate has Hall of Fame members Adrian Beltré, Bert Blyleven, Fred McGriff, Jim Palmer, Cal Ripken Jr., Joe Torre and Alan Trammell; major league executives Paul Beeston, Paul Dolan, Dave Dombrowski, Bob Gebhard, Michael Hill and Mark Shapiro; and veteran media members and historians Derrick Goold, David O'Brien and Susan Slusser. Hall of Fame Chairman of the Board Jane Forbes Clark is the non-voting chairman.
+
+The Hall says any living electees are expected to be available to media shortly after the announcement through individual Zoom calls. All candidates except Turner are living.
 
 ## What happened in the 2025 vote?
 
