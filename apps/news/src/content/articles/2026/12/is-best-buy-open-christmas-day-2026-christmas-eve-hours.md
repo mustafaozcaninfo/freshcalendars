@@ -1,6 +1,6 @@
 ---
 title: "Is Best Buy Open on Christmas Day 2026? Closed Last Year"
-description: "Best Buy has not announced Christmas 2026 hours; it closed Dec. 25, 2025. One table of hours, the Dec. 18-24 event and Jan. 15, 2027 return date, plus a card."
+description: "Best Buy has not announced Christmas 2026 hours; it closed Dec. 25, 2025. Hours table, the Dec. 18-24 event, the Jan. 15, 2027 return date and a card."
 type: news
 publishedAt: "2026-12-01T06:30:00-05:00"
 updatedAt: "2026-12-01T06:30:00-05:00"
