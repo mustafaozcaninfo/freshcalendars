@@ -113,7 +113,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [is-publix-open-thanksgiving-2026-christmas-eve-hours, is-aldi-open-thanksgiving-2026-christmas-eve-hours, is-walgreens-open-thanksgiving-2026-pharmacies-cvs]
+related: [is-publix-open-thanksgiving-2026-christmas-eve-hours, is-aldi-open-thanksgiving-2026-christmas-eve-hours, is-kroger-open-christmas-day-2026-christmas-eve-hours]
 downloads:
   - group: "Kroger Thanksgiving Hours 2026 printables"
     title: "Kroger Thanksgiving Hours 2026: Stores and Pharmacies"

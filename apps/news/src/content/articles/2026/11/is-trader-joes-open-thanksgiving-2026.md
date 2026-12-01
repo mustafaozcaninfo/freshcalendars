@@ -122,7 +122,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [whats-open-thanksgiving-2026-grocery-stores-walmart-costco, is-publix-open-thanksgiving-2026-christmas-eve-hours, restaurants-open-thanksgiving-2026-hours-by-chain]
+related: [whats-open-thanksgiving-2026-grocery-stores-walmart-costco, is-publix-open-thanksgiving-2026-christmas-eve-hours, is-trader-joes-open-christmas-day-2026-christmas-eve-hours]
 downloads:
   - group: "Trader Joe's Holiday Hours 2026 printables"
     title: "Trader Joe's Holiday Hours 2026: Thanksgiving to New Year's Day"
