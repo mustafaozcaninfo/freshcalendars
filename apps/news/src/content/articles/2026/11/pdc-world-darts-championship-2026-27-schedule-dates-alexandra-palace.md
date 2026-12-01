@@ -131,7 +131,7 @@ assets:
         - { start: "2026-12-28T12:30+00:00", tz: "Europe/London", title: "Round Three", src: 1, quote: ["Mon 28 Dec", "12:30 p.m."] }
         - { start: "2026-12-28T19:00+00:00", tz: "Europe/London", title: "Round Three", src: 1, quote: ["Mon 28 Dec", "7 p.m."] }
         - { start: "2026-12-29T12:30+00:00", tz: "Europe/London", title: "Round Three", src: 1, quote: ["Tue 29 Dec", "12:30 p.m."] }
-        - { start: "2026-12-29T19:00+00:00", tz: "Europe/London", title: "Rounds Three and Four", detail: "1 Round Three, 2 Round Four", src: 1, quote: ["Tue 29 Dec", "7 p.m."] }
+        - { start: "2026-12-29T19:00+00:00", tz: "Europe/London", title: "Round Three and Round Four", detail: "one Round Three match and two Round Four matches", src: 1, quote: ["Tue 29 Dec", "7 p.m."] }
         - { start: "2026-12-30T12:30+00:00", tz: "Europe/London", title: "Round Four", src: 1, quote: ["Wed 30 Dec", "12:30 p.m."] }
         - { start: "2026-12-30T19:00+00:00", tz: "Europe/London", title: "Round Four", src: 1, quote: ["Wed 30 Dec", "7 p.m."] }
         - { start: "2027-01-01T12:30+00:00", tz: "Europe/London", title: "Quarter-finals", src: 1, quote: ["Fri 1 Jan", "12:30 p.m."] }
