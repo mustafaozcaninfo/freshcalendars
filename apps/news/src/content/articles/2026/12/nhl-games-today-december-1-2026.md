@@ -84,7 +84,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [nhl-games-today-november-30-2026, nba-games-today-december-1-2026, sports-on-tv-today-december-1-2026]
+related: [nhl-games-today-november-30-2026, nhl-games-today-december-2-2026, sports-on-tv-today-december-1-2026]
 downloads:
   - group: "NHL Tuesday Dec. 1 printables"
     title: "NHL Tuesday Dec. 1, 2026 Watch Sheet"
