@@ -1,9 +1,9 @@
 ---
-title: "Big Ten Championship Game 2026: Dec. 5 at 8 p.m. ET on FOX"
-description: "Big Ten Championship Game 2026 is Sat., Dec. 5, 8 p.m. ET on FOX at Lucas Oil Stadium. Kickoff in every U.S. time zone and the UK, plus a printable card."
+title: "Big Ten Championship Game 2026: Indiana vs. UCLA, Dec. 5, 8 p.m. ET"
+description: "Indiana plays University of California, Los Angeles (UCLA) in the Big Ten Championship Game 2026, Sat., Dec. 5, 8 p.m. ET on FOX, plus a printable card."
 type: news
 publishedAt: "2026-11-18T17:15:00-05:00"
-updatedAt: "2026-11-18T17:15:00-05:00"
+updatedAt: "2026-11-30T23:20:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["big ten championship game 2026", "big ten championship 2026 time", "big ten championship game 2026 tickets", "what channel is the big ten championship"]
@@ -19,16 +19,15 @@ assets:
     group: big-ten-championship-game-2026
     title: "Big Ten Championship Game 2026 Game-Day Card, Dec. 5"
     subtitle: "Kickoff at Lucas Oil Stadium in Indianapolis, with times in four U.S. time zones"
-    note: "Source: Big Ten, Championship 2026 game information (Aug. 19, 2026). Central, Mountain and Pacific times are computed from the 8 p.m. ET kickoff. The game is also streamed on FOX One, per FOX Sports. Ticket prices are not listed by the Big Ten."
+    note: "Source: Big Ten, Championship 2026 game information (Aug. 19, 2026); matchup from the Big Ten release on Indiana and UCLA (Nov. 2026). Central, Mountain and Pacific times are computed from the 8 p.m. ET kickoff. The game is also streamed on FOX One, per FOX Sports. Ticket prices are not listed by the Big Ten."
     description: "Printable game-day card for the 2026 Big Ten Championship Game, Sat., Dec. 5: 8 p.m. ET kickoff on FOX from Lucas Oil Stadium, in four U.S. time zones."
     alt: "Printable game-day card for the Big Ten Championship Game on Dec. 5, 2026, with kickoff in four U.S. time zones and a My pick column"
     data:
       landscape: false
       pick: "My pick"
       events:
-        - { start: "2026-12-05T20:00-05:00", title: "Big Ten Championship Game", detail: "Lucas Oil Stadium, Indianapolis", channel: "FOX", airing: live, src: 1, quote: ["Saturday, December 5, 2026", "Game time is set for 8:00 p.m. ET."] }
+        - { start: "2026-12-05T20:00-05:00", title: "Big Ten Championship Game", detail: "No. 1 Indiana vs. No. 2 UCLA, Lucas Oil Stadium", channel: "FOX", airing: live, src: 1, quote: ["Saturday, December 5, 2026", "Game time is set for 8:00 p.m. ET."] }
       unconfirmed:
-        - { label: "The two teams in the game", why: "Set by regular-season conference records and tiebreakers; decided after the last regular-season games" }
         - { label: "Ticket prices", why: "The Big Ten page says tickets are on sale on Ticketmaster and lists no prices" }
 hero:
   src: ../../../../assets/news/big-ten-championship-game-2026-date-kickoff-time-fox-indianapolis/big-ten-championship-game-2026-date-kickoff-time-fox-indianapolis.webp
@@ -41,17 +40,17 @@ hero:
     source: "https://commons.wikimedia.org/wiki/File:2021.12.04_Big_Ten_Champ_0077.jpg"
     author: "Maize & Blue Nation"
 summary:
-  - "The 2026 Big Ten Football Championship Game is Sat., Dec. 5 at Lucas Oil Stadium in Indianapolis, with an 8 p.m. ET kickoff on FOX."
+  - "No. 1 Indiana plays No. 2 UCLA in the 16th and final Big Ten Football Championship Game, Sat., Dec. 5 at Lucas Oil Stadium in Indianapolis, 8 p.m. ET on FOX."
   - "Kickoff is 7 p.m. CT, 6 p.m. MT, 5 p.m. PT, 4 p.m. in Alaska, 3 p.m. in Hawaii and 1 a.m. GMT on Sun., Dec. 6 in the UK."
-  - "The two teams with the best regular-season conference records qualify, with tiebreakers if needed; tickets are on sale on Ticketmaster."
+  - "Indiana and UCLA, the top two teams in the conference standings, clinched berths after week 13; tickets are on Ticketmaster, and Indiana's ticket block has sold out."
   - "In 2025, Indiana beat Ohio State 13-10 in the title game for its first Big Ten title since 1967."
 faq:
   - q: "What channel is the Big Ten Championship Game on?"
     a: "FOX is the official broadcast partner of the game, according to the Big Ten. FOX Sports also lists FOX One for streaming."
   - q: "Who plays in the 2026 Big Ten Championship Game?"
-    a: "Not decided yet. The Big Ten says the two teams with the best regular-season conference records qualify, and tiebreakers are applied if necessary."
+    a: "No. 1 Indiana and No. 2 UCLA, the top two teams in the conference standings, according to the Big Ten. Both clinched berths after week 13 of the regular season."
   - q: "Where can you buy Big Ten Championship Game tickets?"
-    a: "On Ticketmaster, according to the Big Ten. Its page lists no prices, so check the listing for the current ones."
+    a: "On Ticketmaster for the general public and verified resale, according to the Big Ten. UCLA has a ticket block through its ticket office; Indiana's block has sold out. No prices are posted, so check the listing."
   - q: "Is the Big Ten Championship Game in Indianapolis every year?"
     a: "Through 2028. Indiana Sports Corp said in July 2024 that Indianapolis will keep hosting the game at Lucas Oil Stadium through 2028."
   - q: "Does the winner get into the College Football Playoff (CFP)?"
@@ -100,6 +99,14 @@ sources:
     url: "https://espnpressroom.com/press-release/espn-announces-remaining-windows-for-2026-sec-football-season/"
     publisher: "ESPN Press Room"
     date: "2026-06-10"
+  - title: "Indiana and UCLA to Meet in 16th and Final Discover Big Ten Football Championship Game"
+    url: "https://bigten.org/news/2026/11/29/indiana-and-ucla-to-meet-in-16th-and-final-discover-big-ten-football-championship-game.aspx"
+    publisher: "Big Ten"
+    date: "2026-11-28"
+  - title: "UCLA to Meet Indiana in 2026 Big Ten Championship Game"
+    url: "https://uclabruins.com/news/2026/11/28/ucla-to-meet-indiana-in-2026-big-ten-championship-game"
+    publisher: "UCLA Athletics"
+    date: "2026-11-28"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -118,9 +125,13 @@ downloads:
 draft: false
 ---
 
-**The 2026 Discover Big Ten Football Championship Game is Saturday, Dec. 5, 2026, at Lucas Oil Stadium in Indianapolis, with an 8 p.m. ET kickoff on FOX, according to the Big Ten.** The conference's game page says tickets are "on sale now on Ticketmaster" and lists no prices. The Indiana Sports Corp calls it the 16th annual title game.
+**The 2026 Discover Big Ten Football Championship Game is Saturday, Dec. 5, 2026, at Lucas Oil Stadium in Indianapolis, with an 8 p.m. ET kickoff on FOX, according to the Big Ten.** No. 1 Indiana plays No. 2 University of California, Los Angeles (UCLA), the top two teams in the conference standings, in what the Big Ten calls the 16th and final championship game. The conference's game page says tickets are "on sale now on Ticketmaster" and lists no prices.
 
-The matchup is not set. The Big Ten says "the two teams with the best records in regular-season conference play will qualify for the championship game," with tiebreakers applied if necessary.
+## Who plays in the 2026 Big Ten Championship Game?
+
+"Following week 13 action, Indiana and UCLA have clinched berths," the Big Ten said in its release on the matchup (Nov. 28, 2026). Its Aug. 19 rule was that "the two teams with the best records in regular-season conference play will qualify for the championship game," with tiebreakers applied if necessary. UCLA Athletics said its team had "a 10-win regular season for just the third time in program history." UCLA's release lists the kickoff as 5 p.m. PT on FOX at Lucas Oil Stadium, matching the table below.
+
+The Big Ten release gives no reason for the "final" label. Tickets are on Ticketmaster for the general public and verified resale; UCLA has a ticket block through its ticket office, and Indiana's block "has been sold out," per the release.
 
 ## What time does the Big Ten title game start where you live?
 
@@ -142,7 +153,7 @@ FOX is the official broadcast partner of the game, per the Big Ten, and the Big 
 
 ## What did the 2025 Big Ten title game look like?
 
-In 2025, Indiana beat Ohio State 13-10 on Sat., Dec. 6 at Lucas Oil Stadium, in what NBC News (Dec. 7, 2025) called Indiana's first Big Ten title since 1967. Sports Illustrated listed that game's kickoff as 8 p.m. ET on FOX. That is last year's result; the 2026 teams are not yet decided.
+In 2025, Indiana beat Ohio State 13-10 on Sat., Dec. 6 at Lucas Oil Stadium, in what NBC News (Dec. 7, 2025) called Indiana's first Big Ten title since 1967. Sports Illustrated listed that game's kickoff as 8 p.m. ET on FOX. That is last year's result; this year's game is Indiana vs. UCLA.
 
 ## How does the Big Ten title game fit into the College Football Playoff?
 
@@ -156,4 +167,4 @@ Indiana Sports Corp said on July 23, 2024, that Indianapolis will host the game 
 
 ## How to use the Big Ten Championship Game card
 
-The printable card has the kickoff in Eastern, Central, Mountain and Pacific time, the FOX channel and a My pick column, with the two teams and ticket prices listed as not confirmed. Mark Dec. 5 on the [December 2026 printable calendar](/december-calendars.html); the CFP championship on Jan. 25, 2027 fits the [January 2027 printable calendar](/january-calendars.html).
+The printable card has the kickoff in Eastern, Central, Mountain and Pacific time, the FOX channel and a My pick column, with Indiana vs. UCLA noted and ticket prices listed as not confirmed. Mark Dec. 5 on the [December 2026 printable calendar](/december-calendars.html); the CFP championship on Jan. 25, 2027 fits the [January 2027 printable calendar](/january-calendars.html).

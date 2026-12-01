@@ -3,7 +3,7 @@ title: "College Football Conference Championship Games 2026: All 10, Dec. 4-5"
 description: "College football conference championship games 2026: five on Fri., Dec. 4 and five on Sat., Dec. 5, noon to 9 p.m. ET. Table has TV, sites, a printable."
 type: news
 publishedAt: "2026-10-28T18:00:00-04:00"
-updatedAt: "2026-11-30T13:30:00-05:00"
+updatedAt: "2026-11-30T23:20:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["conference championship games 2026", "conference championship weekend 2026 schedule", "college football championship games TV 2026", "SEC championship game 2026 time"]
@@ -14,7 +14,7 @@ assets:
   card: { top: "Title games kick off", big: "Fri., Dec. 4", bottom: "Five games Friday, five Saturday" }
   printable:
     slug: conference-championship-games-2026-schedule
-    noKit: "published Oct. 28 with the list layout; this silent update changes playoff times only, a watch-guide rebuild is a new printable"
+    noKit: "published Oct. 28 with the list layout; this silent update adds confirmed matchups, a watch-guide rebuild is a new printable"
     group: conference-championships-2026
     title: "Conference Championship Games 2026 and CFP Dates"
     subtitle: "Dec. 4-5 title games and the 2026-27 playoff, times in Eastern Time"
@@ -22,16 +22,16 @@ assets:
     columns: ["When (ET)", "Game and TV"]
     notesLabel: "My picks"
     rows:
-      - ["Dec. 4, 6 p.m.", "Conference USA title game, Liberty, CBS Sports Network"]
+      - ["Dec. 4, 6 p.m.", "Conference USA title game, Jacksonville State at Liberty, CBS Sports Network"]
       - ["Dec. 4, 7 p.m.", "Sun Belt title game, ESPN"]
       - ["Dec. 4, 8 p.m.", "Big 12 title game, AT&T Stadium, ABC"]
       - ["Dec. 4, 8 p.m.", "Pac-12 title game, CBS and Paramount+"]
       - ["Dec. 4, 9 p.m.", "Mountain West title game, FOX (reported)"]
       - ["Dec. 5, noon", "ACC title game, Charlotte, ABC"]
-      - ["Dec. 5, noon", "MAC title game, Ford Field, ESPN (reported)"]
-      - ["Dec. 5, 4 p.m.", "Last SEC title game, Mercedes-Benz Stadium, ABC"]
-      - ["Dec. 5, 8 p.m.", "American title game, ABC"]
-      - ["Dec. 5, 8 p.m.", "Big Ten title game, Lucas Oil Stadium, FOX"]
+      - ["Dec. 5, noon", "MAC title game, Toledo vs. Buffalo, Ford Field, ESPN"]
+      - ["Dec. 5, 4 p.m.", "Last SEC title game, Georgia vs. Texas, Mercedes-Benz Stadium, ABC"]
+      - ["Dec. 5, 8 p.m.", "American title game, North Texas at UTSA, Alamodome, ABC"]
+      - ["Dec. 5, 8 p.m.", "Big Ten title game, Indiana vs. UCLA, Lucas Oil Stadium, FOX"]
       - ["Dec. 6", "CFP Selection Day; first-round sites announced"]
       - ["Dec. 18, 8 p.m.", "CFP first round, campus site, ESPN"]
       - ["Dec. 19", "CFP first round: noon ABC/ESPN; 3:30, 7:30 p.m. TNT/truTV/HBO Max"]
@@ -40,7 +40,7 @@ assets:
       - ["Jan. 14, 7:30 p.m.", "Orange Bowl semifinal, TNT, truTV, HBO Max"]
       - ["Jan. 15, 7:30 p.m.", "Sugar Bowl semifinal, ABC and ESPN"]
       - ["Jan. 25, 7:30 p.m.", "CFP championship, Las Vegas, ABC and ESPN"]
-    note: "Source: Big 12, Pac-12, American and Sun Belt releases (May 27, 2026); ESPN Press Room (June 1 and June 10, 2026) for the playoff and the SEC; the ACC (Jan. 26, 2026); the Big Ten (Sept. 24, 2026); NCAA.com and FBSchedules for the rest. Times may change."
+    note: "Source: Big 12, Pac-12, American and Sun Belt releases (May 27, 2026); ESPN Press Room (June 1 and June 10, 2026) for the playoff and the SEC; the ACC (Jan. 26, 2026); the Big Ten (Sept. 24 and Nov. 28, 2026); the SEC, MAC, American and UTSA releases (Nov. 27-30, 2026); NCAA.com and FBSchedules for the rest. Times may change."
     description: "One-page list of all 10 college football conference championship games on Dec. 4-5, 2026 plus College Football Playoff dates, with Eastern Time kickoffs and TV. Free."
     alt: "Printable list of the 10 conference championship games on Dec. 4 and 5, 2026 and the College Football Playoff dates, with Eastern Time kickoffs and TV networks"
 hero:
@@ -56,16 +56,18 @@ hero:
     authorUrl: "https://en.wikipedia.org/wiki/en:Carol_M._Highsmith"
 summary:
   - "Five Football Bowl Subdivision (FBS) conference title games are on Friday, Dec. 4, 2026 and five on Saturday, Dec. 5, per conference releases and reports."
-  - "The 2026 SEC Championship Game on Saturday, Dec. 5 in Atlanta will be the last, Baton Rouge's Channel 9 (WAFB) and Saturday Down South reported on Nov. 9, 2026, because the CFP moves to 24 teams from 2027-28."
-  - "Selection Day for the College Football Playoff (CFP) is Sunday, Dec. 6, and the first round is Friday, Dec. 18 and Saturday, Dec. 19."
-  - "The CFP national championship is Monday, Jan. 25, 2027, at Allegiant Stadium in Las Vegas; kickoff is 7:30 p.m. ET on ABC and ESPN, per ESPN Press Room."
+  - "The 2026 Southeastern Conference (SEC) Championship Game on Saturday, Dec. 5 in Atlanta will be the last, Baton Rouge's Channel 9 (WAFB) and Saturday Down South reported on Nov. 9, 2026, because the CFP moves to 24 teams from 2027-28."
+  - "Matchups are set for the SEC (Georgia vs. Texas), Big Ten (Indiana vs. University of California, Los Angeles (UCLA)), Mid-American Conference (MAC) (Toledo vs. Buffalo), American (North Texas at University of Texas at San Antonio (UTSA)) and Conference USA (Jacksonville State at Liberty) games; the Sun Belt, Pac-12, Mountain West, Atlantic Coast Conference (ACC) and Big 12 matchups are not yet posted on the conferences' pages as of Dec. 1."
+  - "Selection Day for the College Football Playoff (CFP) is Sunday, Dec. 6, the first round is Dec. 18-19, and the national championship is Monday, Jan. 25, 2027, 7:30 p.m. ET on ABC and ESPN at Allegiant Stadium in Las Vegas, per ESPN Press Room."
 faq:
   - q: "When are the conference championship games in 2026?"
     a: "Friday, Dec. 4 and Saturday, Dec. 5, 2026. Five games are on each day, according to conference releases and NCAA.com."
   - q: "What time is the SEC Championship Game in 2026?"
-    a: "4 p.m. ET on Saturday, Dec. 5, on ABC at Mercedes-Benz Stadium in Atlanta, per the ESPN Press Room schedule. It will be the last SEC Championship Game, according to WAFB and Saturday Down South (Nov. 9, 2026)."
+    a: "4 p.m. ET on Saturday, Dec. 5, on ABC at Mercedes-Benz Stadium in Atlanta, per the ESPN Press Room schedule. Georgia and Texas meet in a rematch, per the SEC (Nov. 27, 2026). It will be the last SEC Championship Game, according to WAFB and Saturday Down South (Nov. 9, 2026)."
   - q: "What time is the Big Ten Championship Game in 2026?"
-    a: "8 p.m. ET on Saturday, Dec. 5, on FOX at Lucas Oil Stadium in Indianapolis, per the Big Ten. FOX broadcasts the game live."
+    a: "8 p.m. ET on Saturday, Dec. 5, on FOX at Lucas Oil Stadium in Indianapolis, per the Big Ten. No. 1 Indiana plays No. 2 UCLA, per the Big Ten (Nov. 28, 2026). FOX broadcasts the game live."
+  - q: "Who plays in the American and MAC championship games in 2026?"
+    a: "North Texas visits UTSA at the Alamodome in San Antonio on Saturday, Dec. 5 at 8 p.m. ET (7 p.m. CT) on ABC, per the American and UTSA. Toledo plays Buffalo at Ford Field at noon ET on ESPN, per the MAC (Nov. 27, 2026)."
   - q: "Where is the Big 12 Championship Game in 2026?"
     a: "AT&T Stadium in Arlington, Texas, on Friday, Dec. 4 at 7 p.m. Central Time (CT), which is 8 p.m. ET, on ABC, per the Big 12."
   - q: "When does the College Football Playoff field get set?"
@@ -135,6 +137,26 @@ sources:
     url: "https://nationalfootballpost.com/2026/06/01/college-football-playoff-to-stretch-from-dec-18-to-jan-25"
     publisher: "National Football Post"
     date: "2026-06-01"
+  - title: "Georgia, Texas set for rematch in 35th and final SEC Football Championship Game"
+    url: "https://www.secsports.com/news/2026/11/georgia-texas-set-for-rematch-in-35th-and-final-sec-football-championship-game"
+    publisher: "Southeastern Conference"
+    date: "2026-11-27"
+  - title: "Indiana and UCLA to Meet in 16th and Final Discover Big Ten Football Championship Game"
+    url: "https://bigten.org/news/2026/11/29/indiana-and-ucla-to-meet-in-16th-and-final-discover-big-ten-football-championship-game.aspx"
+    publisher: "Big Ten Conference"
+    date: "2026-11-28"
+  - title: "Football: Toledo clinches MAC Championship Game berth with walk-off 34-31 victory over Ohio"
+    url: "https://getsomemaction.com/news/2026/11/27/football-toledo-clinches-mac-championship-game-berth-with-walk-off-34-31-victory-over-ohio.aspx"
+    publisher: "Mid-American Conference"
+    date: "2026-11-27"
+  - title: "UNT clinches spot in LLH Healthcare American Football Championship Game"
+    url: "https://theamerican.org/news/2026/11/29/football-unt-clinches-spot-in-llh-healthcare-american-conference-championship-game.aspx"
+    publisher: "American Conference"
+    date: "2026-11-28"
+  - title: "Roadrunners to battle North Texas in American Football Championship"
+    url: "http://news.utsa.edu/2026/11/roadrunners-to-battle-north-texas-in-american-football-championship/"
+    publisher: "UTSA"
+    date: "2026-11-30"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -153,13 +175,13 @@ downloads:
     pages: 1
 ---
 
-**The 2026 college football conference championship games are played Friday, Dec. 4 and Saturday, Dec. 5, with kickoffs from noon to 9 p.m. Eastern Time (ET)**, according to conference announcements dated May 27, 2026 and to the National Collegiate Athletic Association (NCAA) site NCAA.com and FBSchedules for the conferences whose own pages could not be read. Five Football Bowl Subdivision (FBS) title games are on Friday and five on Saturday. The College Football Playoff (CFP) Selection Day follows on Sunday, Dec. 6. The Southeastern Conference (SEC) announced on Nov. 9, 2026 that its game in Atlanta will be the last, as Baton Rouge's Channel 9 (WAFB) and Saturday Down South reported, because the CFP expands to 24 teams from the 2027-28 season.
+**The 2026 college football conference championship games are played Friday, Dec. 4 and Saturday, Dec. 5, with kickoffs from noon to 9 p.m. Eastern Time (ET)**, according to conference announcements dated May 27, 2026 and to the National Collegiate Athletic Association (NCAA) site NCAA.com and FBSchedules for the conferences whose own pages could not be read. Five Football Bowl Subdivision (FBS) title games are on Friday and five on Saturday. As of Dec. 1, the conferences' own pages name the matchups for the Southeastern Conference (SEC) (Georgia vs. Texas), Big Ten (Indiana vs. University of California, Los Angeles (UCLA)), Mid-American Conference (MAC) (Toledo vs. Buffalo), American (North Texas at University of Texas at San Antonio (UTSA)) and Conference USA games; the Sun Belt, Pac-12, Mountain West, Atlantic Coast Conference (ACC) and Big 12 matchups are not yet posted there. The College Football Playoff (CFP) Selection Day follows on Sunday, Dec. 6. The Southeastern Conference (SEC) announced on Nov. 9, 2026 that its game in Atlanta will be the last, as Baton Rouge's Channel 9 (WAFB) and Saturday Down South reported, because the CFP expands to 24 teams from the 2027-28 season.
 
 All ten games are listed with ET times, TV and sites. The networks are ESPN, the American Broadcasting Company (ABC), FOX, CBS and CBS Sports Network, and the playoff adds Turner Network Television (TNT). Our free one-page printable adds the CFP dates that come after.
 
 ## What is the schedule for all 10 title games?
 
-Times are Eastern Time. Where a conference gave its time in another zone, that time is in the table, and the ET conversion is ours. A "Confirmed" row comes from a conference release or the ESPN Press Room schedule; a "Reported" row comes from the outlet named below the table, because the conference page was not readable for this story.
+Times are Eastern Time. Where a conference gave its time in another zone, that time is in the table, and the ET conversion is ours. A "Confirmed" row comes from a conference release or the ESPN Press Room schedule; a "Reported" row comes from the outlet named below the table, because the conference page was not readable for this story. The Sun Belt, Pac-12, Mountain West, ACC and Big 12 rows show the time and TV only: those matchups are not yet posted on the conferences' pages as of Dec. 1.
 
 | Day | Game | Kickoff (ET) | TV | Site | Status |
 |---|---|---|---|---|---|
@@ -169,12 +191,12 @@ Times are Eastern Time. Where a conference gave its time in another zone, that t
 | Fri., Dec. 4 | Pac-12 | 8 p.m. (5 p.m. Pacific Time, PT) | CBS and Paramount+ | Home venue of the highest seed | Confirmed |
 | Fri., Dec. 4 | Mountain West | 9 p.m. (7 p.m. Mountain Time, MT) | FOX | Team with the best conference record | Reported |
 | Sat., Dec. 5 | Atlantic Coast Conference (ACC) | Noon | ABC | Bank of America Stadium, Charlotte | Confirmed |
-| Sat., Dec. 5 | Mid-American Conference (MAC) | Noon | ESPN | Ford Field, Detroit | Reported |
-| Sat., Dec. 5 | Southeastern Conference (SEC) | 4 p.m. | ABC | Mercedes-Benz Stadium, Atlanta (last SEC title game) | Confirmed |
-| Sat., Dec. 5 | [American](/news/american-conference-championship-game-2026-date-kickoff-time-abc/) | 8 p.m. | ABC | Not named in the release | Confirmed |
-| Sat., Dec. 5 | Big Ten | 8 p.m. | FOX | Lucas Oil Stadium, Indianapolis | Confirmed |
+| Sat., Dec. 5 | [Mid-American Conference (MAC)](/news/mac-championship-game-2026-date-kickoff-time-ford-field/) | Noon | ESPN | Toledo vs. Buffalo, Ford Field, Detroit | Confirmed |
+| Sat., Dec. 5 | [Southeastern Conference (SEC)](/news/sec-championship-game-2026-date-kickoff-time-tv-atlanta/) | 4 p.m. | ABC | Georgia vs. Texas, Mercedes-Benz Stadium, Atlanta (last SEC title game) | Confirmed |
+| Sat., Dec. 5 | [American](/news/american-conference-championship-game-2026-date-kickoff-time-abc/) | 8 p.m. | ABC | North Texas at UTSA, Alamodome, San Antonio (7 p.m. CT) | Confirmed |
+| Sat., Dec. 5 | [Big Ten](/news/big-ten-championship-game-2026-date-kickoff-time-fox-indianapolis/) | 8 p.m. | FOX | No. 1 Indiana vs. No. 2 UCLA, Lucas Oil Stadium, Indianapolis | Confirmed |
 
-Notes on the sources: the Big 12, Pac-12, American and Sun Belt releases are all dated May 27, 2026. ESPN Press Room lists the SEC game at 4 p.m. on ABC (June 10, 2026), and NCAA.com reported the SEC details on June 1, 2026. WAFB and Saturday Down South reported on Nov. 9, 2026 that the SEC announced the 2026 game will be its last; no replacement event was named. The Big Ten announced on Sept. 24, 2026 that "Game time is set for 8:00 p.m. ET" and that the game "will be broadcast live on FOX at 8:00 p.m. ET," which makes the Big Ten row confirmed. FBSchedules reported the Mountain West game. The ACC announced in a release titled "2026 ACC Football Championship Game to kick off at noon ET on ABC" on Jan. 26, 2026, which makes the ACC row confirmed; the MAC time comes from school releases on May 27, 2026, per FBSchedules. Conference USA announced on Nov. 28, 2026 that Liberty will host Jacksonville State at 6 p.m. ET on Friday, Dec. 4 at Williams Stadium in Lynchburg, Va., on CBS Sports Network, which makes that row confirmed.
+Notes on the sources: the Big 12, Pac-12, American and Sun Belt releases are all dated May 27, 2026. ESPN Press Room lists the SEC game at 4 p.m. on ABC (June 10, 2026), and NCAA.com reported the SEC details on June 1, 2026. WAFB and Saturday Down South reported on Nov. 9, 2026 that the SEC announced the 2026 game will be its last; no replacement event was named. The Big Ten announced on Sept. 24, 2026 that "Game time is set for 8:00 p.m. ET" and that the game "will be broadcast live on FOX at 8:00 p.m. ET," which makes the Big Ten row confirmed. FBSchedules reported the Mountain West game. The ACC announced in a release titled "2026 ACC Football Championship Game to kick off at noon ET on ABC" on Jan. 26, 2026, which makes the ACC row confirmed; the MAC announced on Nov. 27, 2026 that "The Rockets will face Buffalo at Ford Field on Saturday, Dec. 5, at Noon ET, live on ESPN," which makes the MAC row confirmed. The SEC announced on Nov. 27, 2026 a Georgia-Texas rematch; the Big Ten announced on Nov. 28, 2026 that Indiana (No. 1) and UCLA (No. 2) will meet; the American announced on Nov. 28, 2026 that North Texas plays "on Saturday, Dec. 5 at 7 p.m. CT/8 p.m. ET on ABC at the Alamodome," and UTSA said on Nov. 30, 2026 that it "will host North Texas." Conference USA announced on Nov. 28, 2026 that Liberty will host Jacksonville State at 6 p.m. ET on Friday, Dec. 4 at Williams Stadium in Lynchburg, Va., on CBS Sports Network, which makes that row confirmed.
 
 ## Which games are on Friday and which on Saturday?
 
@@ -186,9 +208,9 @@ Two pairs of games share a start. On Saturday, the American on ABC and the Big T
 
 ## Where are the championship games played?
 
-Five games have a fixed site in the reports: AT&T Stadium in Arlington (Big 12), Bank of America Stadium in Charlotte (ACC), Ford Field in Detroit (MAC), Mercedes-Benz Stadium in Atlanta (SEC) and Lucas Oil Stadium in Indianapolis (Big Ten). The other five have no fixed site.
+Six games have a fixed site in the reports: AT&T Stadium in Arlington (Big 12), Bank of America Stadium in Charlotte (ACC), Ford Field in Detroit (MAC), Mercedes-Benz Stadium in Atlanta (SEC), Lucas Oil Stadium in Indianapolis (Big Ten) and the Alamodome in San Antonio (American). The other four have no fixed site in the sources.
 
-The Pac-12 plays at the home venue of the highest seed. The American's May 27, 2026 release gives the date, time and network (ABC) but names no site. The Sun Belt uses the site of the division winner with the best overall conference record, per its release. The Mountain West uses the team with the best conference record, as reported by FBSchedules. Conference USA's game is at Liberty's Williams Stadium in Lynchburg, Va., after Liberty's 52-29 win on Nov. 28 secured hosting duties, per the conference.
+The Pac-12 plays at the home venue of the highest seed. The American's game is at UTSA's Alamodome in San Antonio, per the American and UTSA (Nov. 28 and 30, 2026). The Sun Belt uses the site of the division winner with the best overall conference record, per its release. The Mountain West uses the team with the best conference record, as reported by FBSchedules. Conference USA's game is at Liberty's Williams Stadium in Lynchburg, Va., after Liberty's 52-29 win on Nov. 28 secured hosting duties, per the conference.
 
 ## What are the 2026-27 College Football Playoff dates?
 
