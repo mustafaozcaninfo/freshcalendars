@@ -99,7 +99,9 @@ draft: false
 
 **The Allstate-sponsored Chicago Transit Authority (CTA) Holiday Train runs Nov. 27 to Dec. 22, 2026, starting Friday, Nov. 27, on the Orange and Green lines, with its first departure from Midway toward the Loop at 3:00 p.m., according to [CTA's Holiday Train & Bus page](https://www.transitchicago.com/holidayfleet/).** The Holiday Bus began its run on Tuesday, Nov. 24, on the #56 Milwaukee route. The tables below give every departure time by line, the Santa photo stops and the bus route for each day, read from CTA's schedule on Nov. 24.
 
-CTA lists its train times as "All times pm" and does not name a time zone; Chicago is on Central Time (CT), and all times here are CT. The train, CTA says, "will travel all rail lines" in regular rail service and stops at all stations along each route, and normal CTA fares apply.
+Jump to: [schedule by date](#cta-holiday-train-2026-schedule-by-date-and-line), [Santa photo stops](#photos-with-santa-on-the-holiday-train), [Holiday Bus routes](#cta-holiday-bus-2026-routes-by-day)
+
+All times are Central Time (CT); normal CTA fares apply.
 
 ## CTA Holiday Train 2026 schedule by date and line
 
@@ -107,8 +109,6 @@ The train runs on 18 days between Nov. 27 and Dec. 22. CTA's schedule lists no H
 
 | Date | Line | Departures (CT, p.m.) |
 |---|---|---|
-| [Fri., Nov. 27](https://www.transitchicago.com/holidayfleet/) | Orange and Green | Midway toward Loop, then Harlem/Lake 3:00; Harlem/Lake to Cottage Grove 4:11; Cottage Grove toward Loop, then Midway 5:17 |
-| [Sat., Nov. 28](https://www.transitchicago.com/holidayfleet/) | Green (Photos with Santa) | Harlem/Lake to Ashland/63rd 2:32; Cottage Grove to Harlem/Lake 5:30 |
 | [Tue., Dec. 1](https://www.transitchicago.com/holidayfleet/) | Green and Orange | Midway toward Loop, then Harlem/Lake 3:50; Harlem/Lake to Ashland/63rd 5:30; Ashland/63rd to Halsted, then Midway 7:55 |
 | [Wed., Dec. 2](https://www.transitchicago.com/holidayfleet/) | Orange and Brown | Midway toward Loop, then Kimball 3:08; Kimball toward Loop, then Midway 4:41 |
 | [Thu., Dec. 3](https://www.transitchicago.com/holidayfleet/) | Orange and Brown | Midway toward Loop, then Kimball 3:53; Kimball toward Loop, then Midway 5:28 |
@@ -125,6 +125,8 @@ The train runs on 18 days between Nov. 27 and Dec. 22. CTA's schedule lists no H
 | [Fri., Dec. 18](https://www.transitchicago.com/holidayfleet/) | Purple | Howard to Linden 3:45; Linden to Loop, via express, 4:20; Loop (from Merchandise Mart) to Linden 5:23; Linden to Howard 6:20 |
 | [Sat., Dec. 19](https://www.transitchicago.com/holidayfleet/) | Red and Purple (Photos with Santa) | Howard to 95th/Dan Ryan 12:36; 95th/Dan Ryan to Linden 3:21; Linden to Howard 6:21 |
 | [Tue., Dec. 22](https://www.transitchicago.com/holidayfleet/) | Yellow | Howard 3:08 until 6:53; Dempster-Skokie 3:31 until 7:16 |
+
+Already run: Fri., Nov. 27 (Orange and Green lines) and Sat., Nov. 28 (Green Line, photos with Santa).
 
 On Tuesday, Dec. 22, CTA says "all trains on Yellow Line will be 2-car Holiday Trains" for service leaving Howard from 3:08 until 6:53 p.m. and Dempster-Skokie from 3:31 until 7:16 p.m.
 
