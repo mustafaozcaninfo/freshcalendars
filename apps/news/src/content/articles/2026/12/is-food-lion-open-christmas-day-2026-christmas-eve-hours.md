@@ -1,6 +1,6 @@
 ---
 title: "Is Food Lion Open on Christmas Day 2026? Not Announced; Closed in 2025"
-description: "Food Lion has not posted Dec. 24-26, 2026 hours. In 2025 stores were closed Christmas Day. A day-by-day table, the 7 p.m. vs 6 p.m. split and an hours card."
+description: "Food Lion has not posted Dec. 24-26, 2026 hours. In 2025 stores were closed Dec. 25. A day-by-day table, the 7 p.m. vs 6 p.m. split and an hours card."
 type: news
 publishedAt: "2026-12-01T08:39:00-05:00"
 updatedAt: "2026-12-01T08:39:00-05:00"
