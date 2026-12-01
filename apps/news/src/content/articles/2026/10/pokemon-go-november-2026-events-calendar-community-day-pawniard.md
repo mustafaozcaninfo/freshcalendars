@@ -158,6 +158,7 @@ internalLinks:
     label: "December 2026 printable calendar"
 related: [november-2026-meteor-showers-taurids-leonids, playstation-plus-november-2026-games-dead-island-2-tomb-raider-monster-train-2, pokemon-go-december-2026-events-calendar-community-day-dec-12-13]
 draft: false
+noindex: true
 ---
 
 **Pokémon GO's official news site lists the November 2026 Community Day as Pawniard on Saturday, Nov. 21, from 2 to 5 p.m. local time, and Halloween 2026 Part II as having run from Sunday, Nov. 1 to Thursday, Nov. 5.** Every officially announced event from Oct. 29 to Dec. 1 is in one dated table below, followed by the first December dates, the 2027 GO Tour dates and a free printable to tick off.

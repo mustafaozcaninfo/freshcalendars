@@ -116,6 +116,7 @@ downloads:
     png: "/news/downloads/world-diabetes-day-2026/world-diabetes-day-2026-early-action-checklist.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **World Diabetes Day is Saturday, Nov. 14, 2026, and the 2026-27 theme is "Early action on diabetes," according to the International Diabetes Federation (IDF).** The campaign focus is early diagnosis and risk reduction. The World Health Organization (WHO) campaign page also says "14 November is World Diabetes Day." Below are the November dates, why the day falls on Nov. 14, the official counts side by side, and a free one-page checklist.

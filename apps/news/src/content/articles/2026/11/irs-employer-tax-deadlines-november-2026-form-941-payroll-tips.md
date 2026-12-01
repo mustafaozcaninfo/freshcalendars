@@ -101,6 +101,7 @@ downloads:
     png: "/news/downloads/irs-employer-tax-deadlines-november-2026/irs-employer-tax-deadlines-november-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Monthly depositors owe October's social security, Medicare and withheld income tax on Tuesday, Nov. 17, 2026, according to the Internal Revenue Service (IRS) fourth-quarter tax calendar.** The Form 941 dates for the third quarter have passed: Monday, Nov. 2, and Tuesday, Nov. 10 for employers who timely deposited and paid in full all required payments. The calendar's remaining employer entries are deposit dates and a tip-reporting date, listed below with the IRS's own wording.

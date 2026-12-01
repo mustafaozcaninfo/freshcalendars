@@ -96,6 +96,7 @@ downloads:
     png: "/news/downloads/qatar-gp-2026/f1-qatar-grand-prix-2026-schedule.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The Formula 1 (F1) Qatar Grand Prix starts Sunday, Nov. 29, 2026, at 11 a.m. Eastern Time (ET), which is 7 p.m. local time at Lusail International Circuit, according to formula1.com.** F1 lists the race at 16:00 Coordinated Universal Time (UTC). Below: every session in U.S. time zones and Greenwich Mean Time (GMT), the last three race weekends of the season, and how to watch.

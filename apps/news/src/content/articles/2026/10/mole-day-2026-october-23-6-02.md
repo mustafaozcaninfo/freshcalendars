@@ -58,6 +58,7 @@ downloads:
     png: "/news/downloads/oct22/mole-day-2026-practice-sheet.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Mole Day 2026 was Friday, Oct. 23, from 6:02 a.m. to 6:02 p.m.** The date and time spell out 6.02 x 10^23, the first digits of the Avogadro constant, the number of particles in one mole. Chemistry classes mark it with problems, puns and treats. Below: what the number means, how the day started, and a free practice sheet with an answer key. The foundation says Mole Day is celebrated every year on Oct. 23, so the next one falls on Saturday, Oct. 23, 2027, by our calculation.

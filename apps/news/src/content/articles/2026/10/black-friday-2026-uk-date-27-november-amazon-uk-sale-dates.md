@@ -92,6 +92,7 @@ assets:
     note: "Source: Amazon UK (aboutamazon.co.uk, 19 Nov 2026)."
     description: "One-page Black Friday 2026 UK planner with the Amazon UK Black Friday Week dates, Black Friday and Cyber Monday."
     alt: "Printable Black Friday 2026 UK shopping planner with Amazon UK sale dates"
+noindex: true
 ---
 
 **Black Friday 2026 was Friday, 27 November 2026 in the United Kingdom (UK), the day after United States (US) Thanksgiving (Thursday, 26 November), and Cyber Monday is Monday, 30 November; Amazon UK says its Black Friday Week runs 19-30 November 2026, which started on Thursday, 19 November.** Its Black Friday guide, updated on 19 November 2026, says: "Amazon’s UK Black Friday Week 2026 returns from 19–30 November." For the plain date answer, see [when Black Friday falls](/when-is/black-friday/). A free [UK shopping planner](#downloads) is below.

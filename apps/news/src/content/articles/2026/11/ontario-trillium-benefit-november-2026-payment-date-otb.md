@@ -90,6 +90,7 @@ assets:
         - { date: "2026-12-10", cells: { "OTB payment": "December payment; wait 10 working days before contacting the CRA" }, src: 1, quote: "December 10, 2026" }
       unconfirmed:
         - { label: "January to June 2027 OTB payment dates", why: "The CRA payment dates page had not posted them when we read the page" }
+noindex: true
 ---
 
 The Canada Revenue Agency (CRA) listed **Tuesday, Nov. 10, 2026** as the Ontario Trillium Benefit (OTB) payment date, with the next one on **Thursday, Dec. 10**. Both dates come from the CRA's payment dates page, last updated Oct. 14, 2026. The benefit year runs from July 2026 to June 2027, and the CRA says payments "will be issued on the 10th of each month, starting in July 2026."

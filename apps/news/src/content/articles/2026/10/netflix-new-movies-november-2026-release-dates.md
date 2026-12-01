@@ -86,6 +86,7 @@ downloads:
     png: "/news/downloads/netflix-november-2026/netflix-november-2026-movies.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Netflix's fall movie guide, published Aug. 26, 2026 on Netflix Tudum, lists 10 movies for November 2026, and the first, "A Dog's Perfect Christmas," was dated Wednesday, Nov. 4.** Nine of the 10 have a day in that guide, and Netflix's "New on Netflix in November 2026" page, published Oct. 31 and read again Nov. 14, dates "Allen" for Nov. 12 and repeats the guide's date for the other nine. Five movies were dated Nov. 4 to 13; five remain, on Nov. 18, 20 and 25. The table below puts each date in a week with its weekday, and a free printable watch list follows it.

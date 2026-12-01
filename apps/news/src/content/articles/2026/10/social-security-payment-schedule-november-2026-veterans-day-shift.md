@@ -98,6 +98,7 @@ downloads:
     pdf: "/news/downloads/social-security-2026/social-security-payment-dates-nov-dec-2026-ink.pdf"
     png: "/news/downloads/social-security-2026/social-security-payment-dates-nov-dec-2026-ink.png"
     pages: 1
+noindex: true
 ---
 
 **Social Security paid people with birthdays on the 1st through the 10th on Tuesday, Nov. 10, 2026, one day early, because the usual second-Wednesday date, Nov. 11, was Veterans Day.** The Social Security Administration (SSA) publishes the 2026 schedule as Publication No. 05-10031, and its rule is that a payment due on a weekend or federal holiday is paid the business day before. The other November dates were Tuesday, Nov. 3, and still to come are Wednesday, Nov. 18 and Wednesday, Nov. 25. The Nov. 10 and December rows below apply that rule to the 2026 weekdays; check them against SSA's PDF.

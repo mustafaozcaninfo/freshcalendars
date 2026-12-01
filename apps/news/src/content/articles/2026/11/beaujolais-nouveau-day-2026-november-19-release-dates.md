@@ -89,6 +89,7 @@ downloads:
     png: "/news/downloads/beaujolais-nouveau-2026/beaujolais-nouveau-release-dates-2026-2030-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Beaujolais Nouveau 2026 is released on Thursday, Nov. 19, 2026, the third Thursday of November, per Inter Beaujolais (the Beaujolais wine trade body, through its Discover Beaujolais site).** The date is not fixed on the calendar, so it lands on a different day of the month most years. This story lists the release dates through 2030 and the festival dates in Beaujeu, France.

@@ -115,6 +115,7 @@ downloads:
     png: "/news/downloads/disney-plus-november-2026/disney-plus-november-2026-calendar.png"
     pages: 2
 draft: false
+noindex: true
 ---
 
 **Disney+ Press, in its Oct. 15, 2026 list "Next on Disney+ and Hulu: November 2026," puts the two-episode premiere of "Percy Jackson and the Olympians" season 3 on Friday, Nov. 20, and the month's first Disney+ titles on Wednesday, Nov. 4.** Every Disney+ date by week. A free printable follows.
