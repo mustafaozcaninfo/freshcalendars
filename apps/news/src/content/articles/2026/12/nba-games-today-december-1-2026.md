@@ -92,7 +92,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [nba-games-today-november-30-2026, nba-cup-2026-schedule-dates-group-play-knockouts-final-indianapolis, sports-on-tv-today-december-1-2026]
+related: [nba-games-today-december-2-2026, nba-cup-2026-schedule-dates-group-play-knockouts-final-indianapolis, sports-on-tv-today-december-1-2026]
 draft: false
 ---
 

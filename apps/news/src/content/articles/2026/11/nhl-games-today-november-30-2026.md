@@ -77,7 +77,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [sports-on-tv-today-november-30-2026, nba-games-today-november-30-2026, nhl-games-today-december-1-2026]
+related: [sports-on-tv-today-november-30-2026, nhl-games-today-december-1-2026, nhl-games-today-december-3-2026]
 downloads:
   - group: "NHL Monday Nov. 30 printables"
     title: "NHL Monday Nov. 30, 2026 Watch Sheet"
