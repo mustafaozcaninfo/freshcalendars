@@ -3,7 +3,7 @@ title: "GHSA State Championship 2026: Dec. 15-16 Game Times by Class"
 description: "The Georgia High School Association (GHSA) plays its football finals Dec. 15-16 at Mercedes-Benz Stadium. All eight game times, flag Dec. 8, printable."
 type: news
 publishedAt: "2026-11-09T11:10:00-05:00"
-updatedAt: "2026-11-14T15:33:00-05:00"
+updatedAt: "2026-12-01T17:20:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["ghsa state championship 2026", "ghsa football championship schedule 2026", "ghsa state finals 2026 times", "ghsa flag football championship 2026"]
@@ -26,7 +26,7 @@ summary:
   - "Tickets are only on GoFan, and one ticket covers all of that day's games; no matchup is set yet."
 faq:
   - q: "Where can fans watch the GHSA football state championships?"
-    a: "GHSA says all finals are televised live on Georgia Public Broadcasting (GPB), with streaming at GPB.org, and that all games are live on the National Federation of State High School Associations (NFHS) Network."
+    a: "GHSA says all finals are televised live on Georgia Public Broadcasting (GPB), with streaming at GPB.org, that all games are live on the National Federation of State High School Associations (NFHS) Network, and that select radio broadcasts air on the 680 The Fan family of stations."
   - q: "Can one ticket cover all four games on a day?"
     a: "Yes. GHSA's page says tickets are only on GoFan and that a ticket includes all games that day."
   - q: "When do the gates open and what does parking cost?"
@@ -39,7 +39,7 @@ sources:
   - title: "GHSA/Tommy Guillebeau Football State Championships Presented by Alfa Insurance"
     url: "https://www.ghsa.net/ghsa-football-state-championship"
     publisher: "Georgia High School Association"
-    date: "2026-11-14"
+    date: "2026-12-01"
   - title: "GHSA Championship Event Ticket Prices for 2026-2027"
     url: "https://www.ghsa.net/ghsa-championship-event-ticket-prices"
     publisher: "Georgia High School Association"
@@ -60,6 +60,10 @@ sources:
     url: "https://www.ajc.com/sports/2026/02/ghsa-modifies-football-championship-schedule-condenses-flag-football-games"
     publisher: "The Atlanta Journal-Constitution"
     date: "2026-02-05"
+  - title: "GHSA releases brackets for flag football playoffs, which begin Wednesday"
+    url: "https://www.ajc.com/sports/2026/11/ghsa-flag-football-brackets/"
+    publisher: "The Atlanta Journal-Constitution"
+    date: "2026-11-16"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -144,11 +148,11 @@ GHSA's flag football page lists the "Flag Football State Championship Presented 
 | Div 4 | 5 p.m. | 4 p.m. | 2 p.m. |
 | Div 5 | 7 p.m. | 6 p.m. | 4 p.m. |
 
-The flag football first and second rounds are on Wednesday, Nov. 18, per the same page.
+GHSA's flag football page lists the flag road to Dec. 8: first and second rounds on Wednesday, Nov. 18, quarterfinals on Tuesday, Dec. 1 and semifinals on Thursday, Dec. 3. The Atlanta Journal-Constitution (AJC) reported on Nov. 16, 2026 that "The quarterfinals are scheduled for Dec. 1" and "the semifinals for Dec. 3". Semifinal matchups are not confirmed.
 
 ## Why are the GHSA finals on two days in 2026?
 
-In 2025, GHSA's champions page says the finals were held Dec. 15-17 at Mercedes-Benz Stadium, three days. For 2026 the tackle finals take two days and flag football has its own day. GHSA executive director Tim Scott told the Atlanta Journal-Constitution (AJC) on Feb. 5, 2026: "The biggest reason is to make sure that the girls get their own time and the young men get their own time." He added: "It gives the girls an opportunity to have their own day in the Benz, and that's a great opportunity."
+In 2025, GHSA's champions page says the finals were held Dec. 15-17 at Mercedes-Benz Stadium, three days. For 2026 the tackle finals take two days and flag football has its own day. GHSA executive director Tim Scott told the AJC on Feb. 5, 2026: "The biggest reason is to make sure that the girls get their own time and the young men get their own time." He added: "It gives the girls an opportunity to have their own day in the Benz, and that's a great opportunity."
 
 ## GHSA state championship tickets 2026
 
@@ -162,11 +166,11 @@ GHSA says "Tickets are only on GoFan (Includes all games that day.)" so one tick
 | Semifinals | $18 |
 | Finals | $23 |
 
-Flag football finals are also $23 in that table. GHSA's page links to the stadium's parking site for parking. Gate times, parking prices and a bag policy are not posted on GHSA's page.
+In that table flag football finals are also $23, and flag football rounds 1 to 3 and the semifinals are $18 each. GHSA's page links to the stadium's parking site for parking. Gate times, parking prices and a bag policy are not posted on GHSA's page.
 
 ## How to watch the GHSA football finals
 
-GHSA says all finals will be televised live on Georgia Public Broadcasting (GPB), with streaming to any device at GPB.org. It also says all games are live on the National Federation of State High School Associations (NFHS) Network.
+GHSA says all finals will be televised live on Georgia Public Broadcasting (GPB), with streaming to any device at GPB.org. It also says all games are live on the National Federation of State High School Associations (NFHS) Network. The page says "Live on 680 The Fan" and lists "select radio broadcasts on 680 The Fan family of stations".
 
 ## GHSA football playoff dates before the finals
 

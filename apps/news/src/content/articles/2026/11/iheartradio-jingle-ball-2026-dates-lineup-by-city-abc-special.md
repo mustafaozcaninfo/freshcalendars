@@ -3,7 +3,7 @@ title: "Jingle Ball 2026 Dates: Nine Cities, Dec. 1-17, With Lineups"
 description: "Jingle Ball 2026 dates: nine cities Dec. 1-17, with times, arenas and lineups, plus the ABC special Dec. 17 and a printable December sheet."
 type: news
 publishedAt: "2026-11-01T11:30:00-05:00"
-updatedAt: "2026-11-16T01:40:00-05:00"
+updatedAt: "2026-12-01T17:20:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["jingle ball 2026 lineup", "jingle ball 2026 dates", "iHeartRadio Jingle Ball 2026", "jingle ball 2026 tv special"]
@@ -78,6 +78,18 @@ sources:
     url: "https://www.nbcdfw.com/news/local/fort-worths-dickies-arena-is-now-ariat-arena/4095775/"
     publisher: "NBC"
     date: "2026-10-26"
+  - title: "Events from December 1 – December 19 – Ariat Arena"
+    url: "https://www.ariatarena.com/events/"
+    publisher: "Ariat Arena"
+  - title: "Upcoming Events | Intuit Dome"
+    url: "https://www.intuitdome.com/events/event-schedule/4658"
+    publisher: "Intuit Dome"
+  - title: "Events | TD Garden"
+    url: "https://www.tdgarden.com/events/detail/kiss-108-jingle-ball"
+    publisher: "TD Garden"
+  - title: "iHeartRadio Hot 99.5's Jingle Ball"
+    url: "https://www.capitalonearena.com/events/detail/jingle-ball"
+    publisher: "Capital One Arena"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -123,6 +135,12 @@ iHeartRadio lists the stops in this order, each hosted by a local iHeartRadio st
 | Thu., Dec. 17 | 7:30 p.m. CT | Nashville | Bridgestone Arena | Alex Warren, Hilary Duff, Teddy Swims, OneRepublic, Nickelback, Stella Lefty, The Beaches |
 
 Source: iHeartRadio, "How to Get 2026 iHeartRadio Jingle Ball Tickets"; times from iHeartMedia, Sept. 25, 2026.
+
+## What time do the doors open for Jingle Ball 2026?
+
+Four arenas post doors times on their own event pages. Ariat Arena in Dallas/Fort Worth lists doors at 6:30 p.m. CT for the 7:30 p.m. show, the one that opened the tour on Tue., Dec. 1. Intuit Dome in Los Angeles lists doors at 6:30 p.m. PT for the Fri., Dec. 4, show at 7:30 p.m. TD Garden in Boston says all doors open at 5 p.m. ET for the Sun., Dec. 13, show that starts at 6 p.m., and notes that the lineup is subject to change. Capital One Arena in Washington, D.C., lists doors at 6:30 p.m. ET for the Mon., Dec. 14, show at 7:30 p.m.
+
+The arena pages we could read for Chicago, Detroit, New York, Philadelphia and Nashville do not post doors times, so check your venue's page and your ticket.
 
 ## Which cities does each repeat artist play?
 
