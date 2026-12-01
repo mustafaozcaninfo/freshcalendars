@@ -3,7 +3,7 @@ title: "Boxing Day Test 2026 Start Time: 6:30 p.m. ET on Dec. 25"
 description: "The Boxing Day Test 2026 starts Sat., Dec. 26 at 10:30 a.m. local time in Melbourne, 6:30 p.m. ET on Dec. 25. Times for all four Tests and a printable."
 type: explainer
 publishedAt: "2026-11-03T11:02:00-05:00"
-updatedAt: "2026-11-14T15:32:00-05:00"
+updatedAt: "2026-11-30T19:30:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["boxing day test 2026", "australia vs new zealand test 2026 time", "boxing day test start time us", "australia v new zealand test series 2026 schedule"]
@@ -21,8 +21,8 @@ hero:
 summary:
   - "Day 1 of the Boxing Day Test between Australia and New Zealand is Saturday, Dec. 26, 2026 at the Melbourne Cricket Ground (MCG), with a 10:30 a.m. local start, per Cricket Australia and the MCG."
   - "In the United States that is 6:30 p.m. Eastern Time (ET) and 3:30 p.m. Pacific Time (PT) on Friday, Dec. 25, and 11:30 p.m. Greenwich Mean Time (GMT) the same evening."
-  - "The four New Zealand Tests are in Perth (Dec. 9), Adelaide (Dec. 17), Melbourne (Dec. 26) and Sydney (Jan. 4), all in the Cricket Australia season schedule released March 22, 2026."
-  - "U.S. and U.K. broadcasters are not confirmed on a rights holder's page; in Australia the season is on Kayo Sports, Foxtel, Seven and 7plus."
+  - "The four New Zealand Tests are in Perth (Dec. 9), Adelaide (Dec. 17), Melbourne (Dec. 26) and Sydney (Jan. 4), all in the Cricket Australia season schedule released March 22, 2026; New Zealand named its 16-player squad, captained by Tom Latham, on Nov. 28."
+  - "Turner Network Television (TNT) Sports shows New Zealand's four Tests in the U.K. and Sky Sport NZ in New Zealand; a U.S. broadcaster is not confirmed on a rights holder's page as of Nov. 30, 2026. In Australia the season is on Kayo Sports, Foxtel, Seven and 7plus."
 faq:
   - q: "What time does the Boxing Day Test start in the US?"
     a: "Day 1 starts at 10:30 a.m. local time at the MCG on Sat., Dec. 26, 2026. We computed that as 6:30 p.m. ET and 3:30 p.m. PT on Fri., Dec. 25."
@@ -31,7 +31,9 @@ faq:
   - q: "When is the Australia v New Zealand Test series?"
     a: "Cricket Australia lists four Tests: Perth from Dec. 9, Adelaide from Dec. 17, the MCG from Dec. 26 and the Sydney Cricket Ground (SCG) from Jan. 4."
   - q: "Where can I watch the Boxing Day Test in the US or UK?"
-    a: "No U.S. or U.K. broadcaster is confirmed on a rights holder's page. Cricket Australia says the season is shown in Australia on Kayo Sports, Foxtel, Seven and 7plus."
+    a: "In the U.K., TNT Sports will broadcast New Zealand's four-Test series in Australia, per TNT Sports on Oct. 30, 2026. No U.S. broadcaster is confirmed on a rights holder's page as of Nov. 30, 2026."
+  - q: "Who is in New Zealand's squad for the Boxing Day Test?"
+    a: "New Zealand Cricket (NZC) named 16 players on Nov. 28, 2026, with Tom Latham as captain. Australia's Test squad is not yet announced."
 sources:
   - title: "Schedule released for an international cricket season like no other"
     url: "https://www.cricket.com.au/news/4474501/schedule-released-for-an-international-cricket-season-like-no-other"
@@ -53,6 +55,14 @@ sources:
   - title: "When do the clocks change?"
     url: "https://www.gov.uk/when-do-the-clocks-change"
     publisher: "GOV.UK"
+  - title: "O'Rourke, Fisher, Rae complete 7-man pace attack for Australia"
+    url: "https://www.nzc.nz/o-rourke-fisher-rae-complete-7-man-pace-attack-for-australia/"
+    publisher: "New Zealand Cricket"
+    date: "2026-11-28"
+  - title: "TNT Sports and 5 agree deal with Cricket Australia to broadcast 2026/2027 Down Under season"
+    url: "https://www.tntsports.co.uk/cricket/agree-deal-australia-season-down-under_sto23350569/story.shtml"
+    publisher: "TNT Sports"
+    date: "2026-10-30"
 downloads:
   - group: "Boxing Day Test 2026 Watch Guide printables"
     title: "Boxing Day Test 2026 Watch Guide: Australia vs New Zealand Times"
@@ -61,7 +71,7 @@ downloads:
     alt: "Boxing Day Test 2026 watch guide with Australia v New Zealand Test start times in ET, PT and GMT"
     pdf: "/news/downloads/boxing-day-test-2026/boxing-day-test-2026-watch-guide.pdf"
     png: "/news/downloads/boxing-day-test-2026/boxing-day-test-2026-watch-guide.png"
-    pages: 2
+    pages: 1
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -85,23 +95,24 @@ assets:
     data:
       pick: "Where I'm watching"
       events:
-        - { start: "2026-12-09T10:20+08:00", title: "First Test, Day 1: Perth Stadium", detail: "10:20 a.m. Perth · 2:20 a.m. GMT Wed., Dec. 9", src: 1 }
-        - { start: "2026-12-17T11:00+10:30", title: "Second Test, Day 1: Adelaide Oval", detail: "11 a.m. Adelaide · 12:30 a.m. GMT Thu., Dec. 17", src: 1 }
-        - { start: "2026-12-26T10:30+11:00", title: "Third Test, Day 1: MCG (Boxing Day)", detail: "10:30 a.m. Melbourne · 11:30 p.m. GMT Fri., Dec. 25", src: 3 }
-        - { start: "2026-12-27T10:30+11:00", title: "Third Test, Day 2: MCG", detail: "10:30 a.m. Melbourne · 11:30 p.m. GMT Sat., Dec. 26", src: 1 }
-        - { start: "2026-12-28T10:30+11:00", title: "Third Test, Day 3: MCG", detail: "10:30 a.m. Melbourne · 11:30 p.m. GMT Sun., Dec. 27", src: 1 }
-        - { start: "2026-12-29T10:30+11:00", title: "Third Test, Day 4: MCG", detail: "10:30 a.m. Melbourne · 11:30 p.m. GMT Mon., Dec. 28", src: 1 }
-        - { start: "2026-12-30T10:30+11:00", title: "Third Test, Day 5: MCG (scheduled start)", detail: "10:30 a.m. Melbourne · 11:30 p.m. GMT Tue., Dec. 29", src: 1 }
-        - { start: "2027-01-04T10:30+11:00", title: "Fourth Test, Day 1: SCG", detail: "10:30 a.m. Sydney · 11:30 p.m. GMT Sun., Jan. 3", src: 1 }
-        - { start: "2027-03-11T14:00+11:00", title: "150th Anniversary Test v England: MCG", detail: "2 p.m. Melbourne · 3 a.m. GMT Thu., March 11", src: 1 }
+        - { start: "2026-12-09T10:20+08:00", title: "First Test, Day 1: Perth Stadium", detail: "10:20 a.m. Perth · 2:20 a.m. GMT Wed., Dec. 9", tz: "Australia/Perth", src: 1 }
+        - { start: "2026-12-17T11:00+10:30", title: "Second Test, Day 1: Adelaide Oval", detail: "11 a.m. Adelaide · 12:30 a.m. GMT Thu., Dec. 17", tz: "Australia/Adelaide", src: 1 }
+        - { start: "2026-12-26T10:30+11:00", title: "Third Test, Day 1: MCG (Boxing Day)", detail: "10:30 a.m. Melbourne · 11:30 p.m. GMT Fri., Dec. 25", tz: "Australia/Melbourne", src: 3 }
+        - { start: "2026-12-27T10:30+11:00", title: "Third Test, Day 2: MCG", detail: "10:30 a.m. Melbourne · 11:30 p.m. GMT Sat., Dec. 26", tz: "Australia/Melbourne", src: 1 }
+        - { start: "2026-12-28T10:30+11:00", title: "Third Test, Day 3: MCG", detail: "10:30 a.m. Melbourne · 11:30 p.m. GMT Sun., Dec. 27", tz: "Australia/Melbourne", src: 1 }
+        - { start: "2026-12-29T10:30+11:00", title: "Third Test, Day 4: MCG", detail: "10:30 a.m. Melbourne · 11:30 p.m. GMT Mon., Dec. 28", tz: "Australia/Melbourne", src: 1 }
+        - { start: "2026-12-30T10:30+11:00", title: "Third Test, Day 5: MCG (scheduled start)", detail: "10:30 a.m. Melbourne · 11:30 p.m. GMT Tue., Dec. 29", tz: "Australia/Melbourne", src: 1 }
+        - { start: "2027-01-04T10:30+11:00", title: "Fourth Test, Day 1: SCG", detail: "10:30 a.m. Sydney · 11:30 p.m. GMT Sun., Jan. 3", tz: "Australia/Sydney", src: 1 }
+        - { start: "2027-03-11T14:00+11:00", title: "150th Anniversary Test v England: MCG", detail: "2 p.m. Melbourne · 3 a.m. GMT Thu., March 11", tz: "Australia/Melbourne", src: 1 }
       fill: { title: "My Boxing Day Test plan", labels: ["Where I'm watching", "Who I'm watching with"] }
       unconfirmed:
-        - { label: "U.S. and U.K. broadcasters", why: "Not confirmed on a rights holder's page as of Nov. 3, 2026" }
-        - { label: "Lunch and tea times", why: "Not announced as of Nov. 3, 2026" }
+        - { label: "U.S. broadcaster", why: "Not confirmed on a rights holder's page as of Nov. 30, 2026" }
+        - { label: "Australia's Test squad", why: "Not announced as of Nov. 30, 2026" }
+        - { label: "Lunch and tea times", why: "Not announced as of Nov. 30, 2026" }
 draft: false
 ---
 
-**The Boxing Day Test between Australia and New Zealand starts Saturday, Dec. 26, 2026 at 10:30 a.m. local time at the Melbourne Cricket Ground (MCG), according to Cricket Australia's season schedule and the MCG's event page, which is 6:30 p.m. Eastern Time (ET) on Friday, Dec. 25 in the United States.** For readers in the U.K., Greenwich Mean Time (GMT), it is 11:30 p.m. the same Friday. The table below converts every day of the Test, and the Perth, Adelaide and Sydney Tests too. This story has no squads, scores or results.
+**The Boxing Day Test between Australia and New Zealand starts Saturday, Dec. 26, 2026 at 10:30 a.m. local time at the Melbourne Cricket Ground (MCG), according to Cricket Australia's season schedule and the MCG's event page, which is 6:30 p.m. Eastern Time (ET) on Friday, Dec. 25 in the United States.** For readers in the U.K., Greenwich Mean Time (GMT), it is 11:30 p.m. the same Friday. The first table converts every day of the Test, and the Perth, Adelaide and Sydney Tests too. No scores or results are included.
 
 Cricket Australia released the international season schedule on March 22, 2026 and says all times in it are local. It lists four Tests against New Zealand, and the third is the one at the MCG. A free watch guide printable at the end of the story puts the same times on one sheet.
 
@@ -132,7 +143,7 @@ Cricket Australia's release lists these Tests, all against New Zealand. None of 
 | Third | MCG, Melbourne | Dec. 26-30 | 10:30 a.m. Sat., Dec. 26 | 6:30 p.m. Fri., Dec. 25 | 11:30 p.m. Fri., Dec. 25 |
 | Fourth | Sydney Cricket Ground (SCG), Sydney | Jan. 4-8, 2027 | 10:30 a.m. Mon., Jan. 4 | 6:30 p.m. Sun., Jan. 3 | 11:30 p.m. Sun., Jan. 3 |
 
-Cricket Australia's series page for Australia v New Zealand Tests 2026-27 shows slightly different dates for the third and fourth Tests; this story uses the March 22 release and the MCG's own page. Pacific Time readers subtract three hours from the ET column. Mark the Sydney Test on the [January 2027 printable calendar](/january-calendars.html).
+Cricket Australia's series page for Australia v New Zealand Tests 2026-27 shows slightly different dates for the third and fourth Tests; this story uses the March 22 release and the MCG's own page. Pacific Time readers subtract three hours from the ET column. The Sydney Test fits on the [January 2027 printable calendar](/january-calendars.html).
 
 ## When is the 150th Anniversary Test at the MCG in 2027?
 
@@ -140,10 +151,23 @@ The same release lists the 150th Anniversary Test against England at the MCG on 
 
 ## Where can you watch the Boxing Day Test in the US and UK?
 
-No U.S. or U.K. broadcaster is confirmed on a rights holder's page as of Nov. 3, 2026, so none is named here. Cricket Australia says the season is shown live in Australia on Kayo Sports, Foxtel, Seven and 7plus. Check your own TV or streaming provider's cricket listings closer to the date.
+In the U.K. the four Tests are on Turner Network Television (TNT) Sports. A U.S. channel is still not confirmed.
 
-Squads are not yet announced: on Nov. 9 Cricket Australia reported that selection chair George Bailey said the Test squad will be picked at the end of the next round of Sheffield Shield cricket. The sources do not give lunch and tea times, so the table shows only start times. For another New Zealand schedule converted to ET and GMT, see [India vs New Zealand 2026](/news/india-vs-new-zealand-2026-schedule-odi-test-start-times-et-gmt-ist/). Another Australian date converted for U.S. and U.K. readers is the [Melbourne Cup 2026](/news/melbourne-cup-2026-time-us-uk-derby-day-oaks-carnival-schedule/).
+| Country | Broadcaster | Source |
+|---|---|---|
+| United Kingdom | TNT Sports | TNT Sports, updated Oct. 30, 2026 |
+| New Zealand | Sky Sport NZ | New Zealand Cricket, Nov. 28, 2026 |
+| Australia | Kayo Sports, Foxtel, Seven and 7plus | Cricket Australia |
+| United States | Not confirmed on a rights holder's page as of Nov. 30, 2026 | n/a |
+
+TNT Sports says it "will also broadcast New Zealand's four-Test series in Australia this coming December and January." Its deal with 5 covers England's limited-overs tour, not these Tests. New Zealand Cricket says the matches "will be broadcast live in New Zealand on Sky Sport NZ". Check your own TV or streaming provider's cricket listings closer to the date for the U.S.
+
+## Who is in New Zealand's Test squad for Australia?
+
+New Zealand Cricket named its 16-player Test squad on Nov. 28, 2026, for a tour starting Dec. 9: Tom Latham (captain), Tom Blundell (wicketkeeper), Devon Conway, Jacob Duffy, Matt Fisher, Dean Foxcroft, Matt Henry, Kyle Jamieson, Daryl Mitchell, Henry Nicholls, Will O'Rourke, Glenn Phillips, Michael Rae, Rachin Ravindra, Nathan Smith and Will Young. Mitchell Santner (hand fracture) and Blair Tickner (hamstring) continue rehab "with a view to joining the squad in Australia once fit". Zak Foulkes (hip flexor) and Ben Sears (ankle) are unavailable.
+
+Australia's squad is not yet announced: on Nov. 9 Cricket Australia reported that selection chair George Bailey said the Test squad will be picked at the end of the next round of Sheffield Shield cricket. The sources do not give lunch and tea times, so the table shows only start times. For another New Zealand schedule converted to ET and GMT, see [India vs New Zealand 2026](/news/india-vs-new-zealand-2026-schedule-odi-test-start-times-et-gmt-ist/). Another Australian date converted for U.S. and U.K. readers is the [Melbourne Cup 2026](/news/melbourne-cup-2026-time-us-uk-derby-day-oaks-carnival-schedule/).
 
 ## Boxing Day Test 2026 watch guide printable
 
-The two-page watch guide lists each Test day above with its ET, PT and GMT time and a field for where you are watching. Its source note names Cricket Australia and the MCG, and the times were converted by Fresh Calendars.
+The watch guide lists each Test day above with its ET, PT and GMT time and a field for where you are watching. Its source note names Cricket Australia and the MCG, and the times were converted by Fresh Calendars.
