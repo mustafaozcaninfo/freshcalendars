@@ -645,6 +645,8 @@ Checked live (robots, sitemap, nine page types, structured data), the settings e
 
 **Deleted with the owner's approval (asked and answered Nov. 30):** 2,928 hidden products: 1,004 unwritten advent products, 674 other kinds, 374 journals and supplies, 481 writer rejects, 395 candidates that failed the day's check. Not deleted: the 312 hidden for stock (their pages are written and can be reopened if Amazon sells them again). Script `.cache/shop/hidden/delete.py` (deletes only ids that are hidden at run time; `DELETE products/{id}` answers 204 and the product then answers 404); log `deleted.json`; the list the owner saw is `shop-delete-list-2026-11-30.txt` in the main checkout.
 
+**Finished Dec. 1, 2026:** all 2,928 approved products are deleted (2,888 overnight, the last 40 in the morning); sibling links were rewritten on 1,753 pages (`.cache/shop/b5/relink.py`). The shop holds 6,142 live products and about 330 hidden: the 312 kept for stock, 10 writer rejects of batch 5 and 10 hidden since.
+
 **Learned.** `product_apply.py` crashes on a product with no category: give it one in `cats.json` first (21 of batch 5 had none). Two API-heavy jobs at once share the 60 a minute limit and both crawl; run them one after another. `apply-log.json` is a list of objects, not ids.
 
 ### Prompt panel in ChatGPT itself (Nov. 26, 2026)
