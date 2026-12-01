@@ -63,7 +63,7 @@ assets:
       note: "Write your store's Thanksgiving and Christmas Eve hours here once H-E-B posts them."
       unconfirmed:
         - { label: "Christmas Eve 2026 and Christmas Day 2026 hours", why: "Not announced as of Dec. 1, 2026" }
-        - { label: "Black Friday, Nov. 27, 2026 hours", why: "No source posted them as of Nov. 21, 2026" }
+        - { label: "Black Friday, Nov. 27, 2026 hours", why: "No source we found posted them" }
         - { label: "Houston opening time and San Antonio hours", why: "Not given in the sources we found" }
 hero:
   src: ../../../../assets/news/is-heb-open-thanksgiving-2026-christmas-eve-hours/is-heb-open-thanksgiving-2026-christmas-eve-hours.webp
