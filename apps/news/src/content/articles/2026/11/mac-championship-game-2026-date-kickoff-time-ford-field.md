@@ -1,8 +1,9 @@
 ---
-title: "MAC Championship Game 2026: Noon ET Dec. 5 on ESPN at Ford Field"
-description: "The Mid-American Conference (MAC) title game is Sat., Dec. 5, noon ET on ESPN at Ford Field. Kickoff in five time zones and a game-day card."
+title: "MAC Championship Game 2026: Toledo vs. Buffalo, Noon ET Dec. 5 on ESPN"
+description: "The Mid-American Conference (MAC) title game is Toledo vs. Buffalo, Sat., Dec. 5, noon ET on ESPN at Ford Field. Times in five zones and a game-day card."
 type: news
 publishedAt: "2026-11-21T10:54:00-05:00"
+updatedAt: "2026-12-01T01:30:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["mac championship game 2026", "mac championship 2026 time", "mac football championship ford field", "mac championship tv channel"]
@@ -17,17 +18,17 @@ assets:
     slug: mac-championship-game-2026-game-day-card
     group: mac-championship-game-2026
     title: "MAC Championship Game 2026 Game-Day Card, Dec. 5"
-    subtitle: "Noon ET kickoff on ESPN from Ford Field in Detroit, with times in four U.S. time zones"
-    note: "Source: Mid-American Conference, 2026 MAC Football Schedule Released (Mar. 24, 2026) and 2026 MAC Football Kickoff Attendees Announced. Central, Mountain and Pacific times are computed from the noon ET start."
-    description: "Printable game-day card for the 2026 MAC Championship Game, Sat., Dec. 5: noon ET kickoff on ESPN at Ford Field in Detroit, with four U.S. time zones."
+    subtitle: "Toledo vs. Buffalo, noon ET on ESPN from Ford Field in Detroit, with times in four U.S. time zones"
+    note: "Source: Mid-American Conference, 2026 MAC Football Schedule Released (Mar. 24, 2026) and its Nov. 27, 2026 releases on Toledo and Buffalo. Central, Mountain and Pacific times are computed from the noon ET start."
+    description: "Printable game-day card for the 2026 MAC Championship Game, Sat., Dec. 5: Toledo vs. Buffalo, noon ET on ESPN at Ford Field in Detroit, with four U.S. time zones."
     alt: "Printable game-day card for the 2026 MAC Championship Game on Dec. 5 with kickoff times in four U.S. time zones and a My pick column"
     data:
       tz: "America/New_York"
       pick: "My pick"
       events:
-        - { start: "2026-12-05T12:00-05:00", title: "MAC Championship Game", detail: "Ford Field, Detroit", channel: "ESPN", airing: live, src: 1, quote: ["The 2026 season will culminate with the 30th MAC Football Championship Game on Saturday, December 5 at Noon ET (ESPN)"] }
+        - { start: "2026-12-05T12:00-05:00", title: "MAC Championship Game", detail: "Toledo vs. Buffalo, Ford Field, Detroit", channel: "ESPN", airing: live, src: 5, quote: ["The Rockets will face Buffalo at Ford Field on Saturday, Dec. 5, at Noon ET, live on ESPN"] }
       unconfirmed:
-        - { label: "The two teams, tickets, gates and parking", why: "Not announced in the sources used" }
+        - { label: "Ticket prices, gates, parking and the designated home team", why: "Not announced in official sources" }
 hero:
   src: ../../../../assets/news/mac-championship-game-2026-date-kickoff-time-ford-field/mac-championship-game-2026-date-kickoff-time-ford-field.webp
   alt: "Players warming up on the field inside Ford Field in Detroit before a game, the venue of the MAC Championship Game 2026"
@@ -41,7 +42,7 @@ hero:
 downloads:
   - group: "MAC Championship Game 2026 Game-Day Card printables"
     title: "MAC Championship Game 2026 Game-Day Card, Dec. 5"
-    description: "Printable game-day card for the 2026 MAC Championship Game, Sat., Dec. 5: noon ET kickoff on ESPN at Ford Field in Detroit, with four U.S. time zones."
+    description: "Printable game-day card for the 2026 MAC Championship Game, Sat., Dec. 5: Toledo vs. Buffalo, noon ET on ESPN at Ford Field in Detroit, with four U.S. time zones."
     preview: ../../../../assets/news/mac-championship-game-2026/mac-championship-game-2026-game-day-card.png
     alt: "Printable game-day card for the 2026 MAC Championship Game on Dec. 5 with kickoff times in four U.S. time zones and a My pick column"
     pdf: "/news/downloads/mac-championship-game-2026/mac-championship-game-2026-game-day-card.pdf"
@@ -50,7 +51,7 @@ downloads:
 summary:
   - "The 2026 Mid-American Conference (MAC) Football Championship Game is Sat., Dec. 5, 2026, at noon ET on ESPN at Ford Field in Detroit."
   - "Noon ET is 11 a.m. CT, 10 a.m. MT, 9 a.m. PT and 5 p.m. GMT in the UK."
-  - "The two teams are not set until the final regular-season games are played."
+  - "Toledo (10-2, 7-1 MAC) plays Buffalo (9-3, 7-1 MAC), per the MAC standings of Dec. 1, 2026."
   - "In 2025, Western Michigan beat Miami (Ohio) 23-13 at Ford Field, per the MAC."
 faq:
   - q: "What channel is the 2026 MAC Championship Game on?"
@@ -58,7 +59,7 @@ faq:
   - q: "Where is the 2026 MAC Championship Game played?"
     a: "At Ford Field in Detroit on Sat., Dec. 5, 2026, per the MAC and the Ford Field website. Tickets are listed through Ticketmaster."
   - q: "Who plays in the 2026 MAC Championship Game?"
-    a: "The matchup is set after the final regular-season games. The two teams are not named on this page."
+    a: "Toledo and Buffalo, per the MAC. Toledo won 34-31 at Ohio on a walk-off and Buffalo won 17-9 at Akron, and both clinched on Nov. 27, 2026."
   - q: "What time is the MAC title game for fans in the UK?"
     a: "5 p.m. GMT, five hours ahead of the noon ET kickoff on Dec. 5."
 sources:
@@ -78,6 +79,18 @@ sources:
     url: "https://getsomemaction.com/news/2025/12/6/western-michigan-captures-2025-mac-football-title.aspx"
     publisher: "Mid-American Conference"
     date: "2025-12-06"
+  - title: "Toledo Secures MAC Championship Game Appearance With Walk-Off 34-31 Win at Ohio"
+    url: "https://getsomemaction.com/news/2026/11/27/football-toledo-clinches-mac-championship-game-berth-with-walk-off-34-31-victory-over-ohio.aspx"
+    publisher: "Mid-American Conference"
+    date: "2026-11-27"
+  - title: "Buffalo Clinches MAC Championship Game Berth With 17-9 Victory Over Akron"
+    url: "https://getsomemaction.com/news/2026/11/27/football-buffalo-clinches-mac-championship-game-berth-with-17-9-victory-over-akron.aspx"
+    publisher: "Mid-American Conference"
+    date: "2026-11-27"
+  - title: "2026 Football Standings - Mid-American Conference"
+    url: "https://getsomemaction.com/standings.aspx?path=football"
+    publisher: "Mid-American Conference"
+    date: "2026-12-01"
   - title: "Sun Belt, ESPN announce updates to 2026 football schedule"
     url: "https://sunbeltsports.org/news/2026/5/27/sun-belt-espn-announce-updates-to-2026-football-schedule.aspx"
     publisher: "Sun Belt Conference"
@@ -103,9 +116,16 @@ related: [sun-belt-championship-game-2026-date-kickoff-time-espn, college-footba
 draft: false
 ---
 
-**The 2026 Mid-American Conference (MAC) Football Championship Game is Saturday, Dec. 5, 2026, at noon ET on ESPN, according to the MAC.** The conference's schedule release of Mar. 24, 2026 says "the 2026 season will culminate with the 30th MAC Football Championship Game on Saturday, December 5 at Noon ET (ESPN)," and its kickoff-attendees release puts the game at Ford Field in Detroit.
+**Toledo plays Buffalo in the 2026 Mid-American Conference (MAC) Football Championship Game on Saturday, Dec. 5, 2026, at noon ET on ESPN at Ford Field in Detroit, according to the MAC.** The conference's schedule release of Mar. 24, 2026 says "the 2026 season will culminate with the 30th MAC Football Championship Game on Saturday, December 5 at Noon ET (ESPN)," and its kickoff-attendees release puts the game at Ford Field in Detroit.
 
-Which two teams play is not set yet. Under the MAC's format, the top two teams in the conference standings meet, so the matchup is set after the final regular-season games.
+Toledo beat Ohio 34-31 on a walk-off and Buffalo won 17-9 at Akron, and the MAC's Nov. 27, 2026 releases say both clinched a berth. "The Rockets will face Buffalo at Ford Field on Saturday, Dec. 5, at Noon ET, live on ESPN," the MAC said.
+
+| Team | Overall | MAC |
+|---|---|---|
+| Toledo | 10-2 | 7-1 |
+| Buffalo | 9-3 | 7-1 |
+
+Records are from the MAC football standings page, read Dec. 1, 2026. Which team is the designated home team is not announced in official sources.
 
 ## What time does the MAC Championship Game start where you live?
 
@@ -117,7 +137,7 @@ Which two teams play is not set yet. Under the MAC's format, the top two teams i
 | Pacific (PT) | 9 a.m. |
 | United Kingdom (GMT) | 5 p.m. |
 
-The MAC's kickoff-attendees release also gives "Noon ET/9 am PT (ESPN)." The other rows are computed from noon ET. The Ford Field website lists the event as starting at 12:00 PM, with tickets through Ticketmaster. It posts no gate times, parking details or prices, so check fordfield.com and the MAC closer to the game.
+The MAC's kickoff-attendees release also gives "Noon ET/9 am PT (ESPN)." The other rows are computed from noon ET. The Ford Field website lists the event as starting at 12:00 PM, with tickets through Ticketmaster. It posts no gate times, parking details or prices, and the MAC has not announced them either, so check fordfield.com and the MAC closer to the game.
 
 ## Where does the MAC game fall on Group of Five title weekend?
 
@@ -142,4 +162,4 @@ In 2025, Western Michigan beat Miami (Ohio) 23-13 on Sat., Dec. 6, 2025, at Ford
 
 ## What is on the MAC game-day card?
 
-The free one-page card lists the noon ET kickoff, the ESPN channel, Ford Field and the times in Eastern, Central, Mountain and Pacific, with a My pick column. The teams, tickets, gates and parking are listed on it as not announced. The [January 2027 printable calendar](/january-calendars.html) covers the weeks after the playoff opens.
+The free one-page card lists the noon ET kickoff, the ESPN channel, Ford Field and the times in Eastern, Central, Mountain and Pacific, with a My pick column. Toledo and Buffalo are named on it, and ticket prices, gates, parking and the designated home team are listed as not announced. The [January 2027 printable calendar](/january-calendars.html) covers the weeks after the playoff opens.
