@@ -82,7 +82,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/when-is/black-friday/"
     label: "When is Black Friday?"
-related: [lowes-black-friday-2026-deals-start-october-29-12-days-of-deals-november-16, ace-hardware-black-friday-2026-50-percent-off-november-27-bf26, tractor-supply-black-friday-2026-hours-thanksgiving-closed]
+related: [lowes-black-friday-2026-deals-start-october-29-12-days-of-deals-november-16, ace-hardware-black-friday-2026-50-percent-off-november-27-bf26, is-home-depot-open-christmas-day-2026-christmas-eve-hours]
 downloads:
   - group: "Home Depot Holiday 2026 Dates and Hours printables"
     title: "Home Depot Holiday 2026 Dates and Hours"

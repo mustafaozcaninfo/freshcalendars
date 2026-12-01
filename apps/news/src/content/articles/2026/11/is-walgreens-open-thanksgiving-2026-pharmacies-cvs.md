@@ -109,7 +109,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/when-is/thanksgiving/"
     label: "When is Thanksgiving"
-related: [whats-open-thanksgiving-2026-grocery-stores-walmart-costco, black-friday-2026-store-hours-walmart-target-best-buy, restaurants-open-thanksgiving-2026-hours-by-chain]
+related: [whats-open-thanksgiving-2026-grocery-stores-walmart-costco, black-friday-2026-store-hours-walmart-target-best-buy, is-cvs-open-christmas-day-2026-christmas-eve-hours]
 downloads:
   - group: "Pharmacies on Thanksgiving 2026 printables"
     title: "Pharmacies on Thanksgiving 2026, Thu., Nov. 26"
