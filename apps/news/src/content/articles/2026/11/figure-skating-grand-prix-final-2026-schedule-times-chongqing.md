@@ -3,6 +3,7 @@ title: "Grand Prix Final 2026 Schedule: Men's Short Dec. 10 at 5:05 a.m. ET"
 description: "The Grand Prix Final skates Dec. 10-12 in Chongqing, China. Every segment in ET, PT and UK time, plus a printable viewing sheet."
 type: news
 publishedAt: "2026-11-18T10:38:00-05:00"
+updatedAt: "2026-12-01T15:35:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["grand prix final 2026 figure skating schedule", "grand prix final 2026 times", "figure skating grand prix final 2026 chongqing", "grand prix final 2026 how to watch"]
@@ -21,7 +22,7 @@ summary:
   - "The ISU timetable dated Nov. 3, 2026 puts the Grand Prix Final competition on Thursday, Dec. 10 to Saturday, Dec. 12 in Chongqing, China, with off-ice meetings on Sunday, Dec. 13."
   - "The senior men's short program starts at 6:05 p.m. in Chongqing on Dec. 10, which is 5:05 a.m. ET and 2:05 a.m. PT."
   - "Every senior segment starts between 4:35 a.m. and 8:30 a.m. ET; the exhibition gala is Saturday, Dec. 12, not Sunday."
-  - "U.S. television for the 2026 Final is not yet announced."
+  - "U.S. coverage of the 2026 Final is on NBC, Peacock and NBC Sports Network (NBCSN), per NBC Sports' Sept. 17, 2026 release; session air times are not yet posted."
 faq:
   - q: "What time does the Grand Prix Final 2026 start in the U.S.?"
     a: "The first senior segment, the men's short program, starts Thursday, Dec. 10 at 5:05 a.m. ET (2:05 a.m. PT), according to the International Skating Union timetable. Junior pairs skate first, at 12:45 a.m. ET."
@@ -30,7 +31,7 @@ faq:
   - q: "Is there an exhibition gala at the 2026 Grand Prix Final?"
     a: "Yes. The timetable lists an exhibition on Saturday, Dec. 12 from 9 p.m. to 11 p.m. in Chongqing, which is 8 a.m. to 10 a.m. ET."
   - q: "Which channel shows the Grand Prix Final 2026?"
-    a: "Not yet announced. NBC Sports' season guide, updated Nov. 14, 2026, mentions the Final but does not list its broadcasts. In 2025, Peacock streamed the Final live and NBC aired the Sunday free skates."
+    a: "NBC, Peacock and NBCSN, according to NBC Sports' Sept. 17, 2026 release on its 2026-27 figure skating schedule, which lists the Final for Dec. 10-13. Session air times are not yet posted. In 2025, Peacock streamed the Final live and NBC aired the Sunday free skates."
 sources:
   - title: "ISU Figure Skating Grand Prix Final 2026, Chongqing / China: coloured time schedule"
     url: "https://results.isu.org/schedules/gpf2026_ColouredTimeSchedule.pdf"
@@ -47,11 +48,15 @@ sources:
   - title: "Figure skating TV, live stream schedule for 2026-27 season"
     url: "https://www.nbcsports.com/olympics/news/figure-skating-tv-schedule-streaming-how-to-watch"
     publisher: "NBC Sports"
-    date: "2026-11-14"
+    date: "2026-11-21"
   - title: "Ilia Malinin, Amber Glenn, Alysa Liu and Madison Chock, Evan Bates headline 2025 Grand Prix Figure Skating Final this weekend on NBC, E! and Peacock"
     url: "https://www.nbcsports.com/pressbox/press-releases/ilia-malinin-amber-glenn-alysa-liu-and-madison-chock-evan-bates-headline2025-grand-prix-figure-skating-final-this-weekend-on-nbc-e-and-peacock"
     publisher: "NBC Sports"
     date: "2025-12-02"
+  - title: "NBC Sports and U.S. Figure Skating Announce 2026-27 Schedule; Peacock Streams Every Event Live"
+    url: "https://www.nbcsports.com/pressbox/press-releases/nbc-sports-and-u-s-figure-skating-announce-2026-27-schedule-peacock-streams-every-event-live"
+    publisher: "NBC Sports"
+    date: "2026-09-17"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -69,7 +74,7 @@ assets:
     group: grand-prix-final-2026
     title: "Grand Prix Final 2026 Viewing Sheet, Dec. 10-12"
     subtitle: "Senior segments and the exhibition in ET, from Chongqing"
-    note: "Source: International Skating Union, Grand Prix Final 2026 time schedule dated Nov. 3, 2026 (subject to change). Broadcasters not yet announced."
+    note: "Source: International Skating Union, Grand Prix Final 2026 time schedule dated Nov. 3, 2026 (subject to change). U.S. coverage on NBC, Peacock and NBCSN per NBC Sports (Sept. 17, 2026); air times not yet posted."
     description: "A one-page Grand Prix Final 2026 viewing sheet with every senior segment and the exhibition in Eastern Time, from the ISU timetable."
     alt: "Viewing sheet listing Grand Prix Final 2026 senior segments and the exhibition in Eastern Time"
     data:
@@ -85,7 +90,7 @@ assets:
         - { start: "2026-12-12T19:25+08:00", tz: "Asia/Shanghai", title: "Senior women free skate", airing: live, src: 1, quote: ["Saturday December 12", "19:25"] }
         - { start: "2026-12-12T21:00+08:00", tz: "Asia/Shanghai", title: "Exhibition", airing: live, src: 1, quote: ["Saturday December 12", "21:00"] }
       unconfirmed:
-        - { label: "U.S. broadcaster", why: "Not yet announced; check NBC Sports" }
+        - { label: "U.S. session air times", why: "NBC, Peacock and NBCSN carry the Final (NBC Sports, Sept. 17, 2026); times not yet posted" }
 downloads:
   - group: "Grand Prix Final 2026 Viewing Sheet printables"
     title: "Grand Prix Final 2026 Viewing Sheet, Dec. 10-12"
@@ -104,7 +109,7 @@ draft: false
 
 The ISU's June 16, 2026 announcement lists the Final in "Chongqing, China (December 10–13)", and Skate Canada's June 26 guide gives "December 10-13, 2026". The ISU timetable fills those days this way: Wednesday, Dec. 9 is practice, Thursday to Saturday are competition, and Sunday, Dec. 13 has only off-ice round-table meetings.
 
-At the end of the series, per the ISU, "the top six Women, Men, Pair Skating teams and Ice Dance couples will qualify." The series has two stops left: the Finlandia Trophy in Helsinki, from Nov. 20, and the Nippon Hoso Kyokai (NHK) Trophy in Tokyo, Nov. 27-29. The six per discipline are set after the NHK Trophy, so no skater is confirmed for Chongqing yet. The earlier stops were Angers, France (Oct. 23-25), Kelowna, Canada (Oct. 30-Nov. 1, [our Skate Canada International schedule](/news/skate-canada-international-2026-schedule-kelowna-times-tv/)), Shenzhen, China (Nov. 6-8) and Everett, Washington (Nov. 13-15).
+At the end of the series, per the ISU, "the top six Women, Men, Pair Skating teams and Ice Dance couples will qualify." The series closed with the Finlandia Trophy in Helsinki, from Nov. 20, and the Nippon Hoso Kyokai (NHK) Trophy in Tokyo, Nov. 27-29. The six per discipline were set after that last stop. The earlier stops were Angers, France (Oct. 23-25), Kelowna, Canada (Oct. 30-Nov. 1, [our Skate Canada International schedule](/news/skate-canada-international-2026-schedule-kelowna-times-tv/)), Shenzhen, China (Nov. 6-8) and Everett, Washington (Nov. 13-15).
 
 ## Grand Prix Final 2026 schedule in Chongqing, ET, PT and UK time
 
@@ -141,7 +146,7 @@ For U.S. viewers the Eastern date matches the Chongqing date for every segment. 
 
 ## How to watch the Grand Prix Final 2026 in the U.S., Canada and the UK
 
-U.S. television for the 2026 Final is not yet announced. NBC Sports' figure skating guide, dated Nov. 14, 2026, mentions the Final on Dec. 10-13 in Chongqing, but its broadcast schedule does not list it yet.
+In the U.S., the 2026 Final airs on NBC, Peacock and NBC Sports Network (NBCSN), according to NBC Sports' Sept. 17, 2026 release on the 2026-27 figure skating schedule, which lists the Final for Dec. 10-13 and notes "All times Eastern, check local listings, subject to change." The release gives networks, not session air times, and NBC Sports' figure skating guide, dated Nov. 21, 2026, mentions the Final in Chongqing but lists no broadcast rows for it yet.
 
 For comparison, in 2025 NBC Sports said the Final in Nagoya, Japan (Dec. 4-7) would stream live on Peacock "starting Thursday, Dec. 4, at 5 a.m. ET". NBC aired the Sunday men's and women's free skates at 4:30 p.m. ET and E! aired earlier shows. That is last year's plan, not the 2026 one.
 
