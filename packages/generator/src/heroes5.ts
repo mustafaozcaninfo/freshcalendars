@@ -752,6 +752,9 @@ export const PUZZLE_HEROES: [string, string, string, string, string, string, str
   ["nyt-spelling-bee-hints-answers-december-12-2026", "bee", "#1c1917", "#93c5fd", "Spelling Bee · Sat., Dec. 12, 2026", "Spelling Bee hints", "Hint grid and two-letter list first, the word list at the end.", "nyt-bee-december-12-a"],
   ["nyt-letter-boxed-answer-hints-december-4-2026", "letterboxed", "#3d1f1a", "#fde68a", "Letter Boxed · Fri., Dec. 4, 2026", "Letter Boxed hints", "Starting letters and word lengths first, the answer at the end.", "nyt-letter-boxed-december-4-a"],
   ["contexto-answer-hints-december-5-2026-1539", "contexto", "#0f172a", "#fdba74", "Contexto #1539 · Sat., Dec. 5, 2026", "Contexto hints", "Close words and hints first, the secret word only at the end.", "contexto-december-5-a"],
+  ["nyt-mini-crossword-answers-december-1-2026", "mini", "#13261f", "#93c5fd", "NYT Mini · Tue., Dec. 1, 2026", "NYT Mini answers", "A hint for every clue first, the full grid at the end.", "nyt-mini-december-1-a"],
+  ["nyt-crossword-answers-december-1-2026", "crossword", "#14213a", "#f9a8d4", "NYT Crossword · Tue., Dec. 1, 2026", "NYT Crossword answers", "A hint for every clue first, the full solved grid at the end.", "nyt-crossword-december-1-a"],
+  ["nyt-letter-boxed-answer-hints-december-5-2026", "letterboxed", "#3d1f1a", "#86efac", "Letter Boxed · Sat., Dec. 5, 2026", "Letter Boxed hints", "Starting letters and word lengths first, the answer at the end.", "nyt-letter-boxed-december-5-a"],
 ];
 
 export async function buildHeroes5(only?: string): Promise<void> {
