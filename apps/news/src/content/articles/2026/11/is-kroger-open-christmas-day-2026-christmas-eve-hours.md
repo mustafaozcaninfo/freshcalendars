@@ -18,7 +18,7 @@ assets:
     group: kroger-hours-2026
     title: "Kroger Christmas Hours 2026: What Was Reported for 2025"
     subtitle: "Kroger had not posted 2026 hours as of Nov. 30, 2026; last year's reports and a line for your store"
-    note: "Source: Associated Press via Fortune, Dec. 22, 2025; Good Morning America, Dec. 22, 2025 (updated Dec. 31, 2025); TheStreet via Yahoo, Dec. 25, 2025; The Takeout, Dec. 16, 2025. All values are 2025 reports; Kroger 2026 hours were not announced as of Nov. 30, 2026."
+    note: "Source: Associated Press via Fortune, Dec. 22, 2025; Good Morning America, Dec. 22, 2025; TheStreet via Yahoo, Dec. 25, 2025; The Takeout, Dec. 16, 2025. All values are 2025 reports; Kroger 2026 hours were not announced as of Nov. 30, 2026."
     description: "One-page Kroger Christmas card: what newsrooms reported for Christmas Eve, Christmas Day and Dec. 26 in 2025, with 2026 hours not yet announced."
     alt: "Printable Kroger Christmas hours card listing 2025 reports for Christmas Eve, Christmas Day and Dec. 26, with 2026 hours not yet announced"
     data:

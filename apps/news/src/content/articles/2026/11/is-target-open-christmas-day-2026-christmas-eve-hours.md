@@ -47,7 +47,7 @@ assets:
       note: "Write your store's Christmas Eve opening time and pharmacy hours here. Hours may vary by location."
       unconfirmed:
         - { label: "Christmas Eve 2026 opening time", why: "Target's fact sheet gives only the closing time" }
-        - { label: "Sat., Dec. 26, 2026 hours", why: "Not yet announced as of Nov. 30, 2026" }
+        - { label: "Sat., Dec. 26, 2026 hours", why: "Not yet announced by Target" }
         - { label: "Pharmacy hours", why: "The fact sheet does not list them" }
 hero:
   src: ../../../../assets/news/is-target-open-christmas-day-2026-christmas-eve-hours/is-target-open-christmas-day-2026-christmas-eve-hours.webp
