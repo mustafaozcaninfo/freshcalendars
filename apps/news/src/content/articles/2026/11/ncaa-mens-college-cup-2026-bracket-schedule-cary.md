@@ -3,7 +3,7 @@ title: "NCAA Men's Soccer Tournament 2026 Bracket: Final Dec. 14 in Cary"
 description: "National Collegiate Athletic Association (NCAA) men's soccer 2026: Georgetown is No. 1, final Dec. 14. All 16 first-round kickoffs in four time zones."
 type: news
 publishedAt: "2026-11-17T16:51:00-05:00"
-updatedAt: "2026-11-17T16:51:00-05:00"
+updatedAt: "2026-12-01T09:28:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["ncaa men's soccer tournament 2026 bracket", "men's college cup 2026", "ncaa men's soccer tournament schedule", "college cup 2026 cary"]
@@ -17,10 +17,10 @@ assets:
     slug: ncaa-mens-soccer-tournament-2026-watch-guide
     group: ncaa-mens-soccer-2026
     title: "NCAA Men's Soccer Tournament 2026 Watch Guide: Kickoff Times"
-    subtitle: "First and second rounds, semifinals and final, in four U.S. time zones"
-    note: "Source: NCAA 2026 Division I men's soccer bracket (ncaa.com, printable PDF, Nov. 2026) and NCAA.com, Nov. 16, 2026. The NCAA prints Eastern times; CT, MT and PT are computed. Third round, quarterfinal and semifinal matchups are not set."
-    description: "A watch guide for the 2026 NCAA men's soccer tournament: every first-round and second-round kickoff, the Dec. 11 semifinals and the Dec. 14 final in four U.S. time zones."
-    alt: "Printable NCAA men's soccer tournament 2026 watch guide with first-round and second-round kickoff times and the Dec. 14 final"
+    subtitle: "First and second rounds, quarterfinals, semifinals and final, in four U.S. time zones"
+    note: "Source: NCAA 2026 Division I men's soccer bracket (ncaa.com, printable PDF, Nov. 2026) and NCAA.com, Nov. 16, 2026. The NCAA prints Eastern times; CT, MT and PT are computed. Quarterfinal matchups and times are from NCAA.com, Nov. 30, 2026. Semifinal matchups are not set."
+    description: "A watch guide for the 2026 NCAA men's soccer tournament: every first-round and second-round kickoff, the four quarterfinals, the Dec. 11 semifinals and the Dec. 14 final in four U.S. time zones."
+    alt: "Printable NCAA men's soccer tournament 2026 watch guide with first-round and second-round kickoff times, quarterfinals and the Dec. 14 final"
     data:
       events:
         - { start: "2026-11-19T18:00-05:00", title: "Syracuse vs. Sacred Heart", detail: "First round, host first", airing: live, src: 1, quote: ["November 19", "6 p.m."] }
@@ -55,14 +55,17 @@ assets:
         - { start: "2026-11-22T19:00-05:00", title: "UCLA hosts the winner of Creighton / Omaha", detail: "Second round", airing: live, src: 1, quote: ["November 22", "7 p.m."] }
         - { start: "2026-11-22T19:00-05:00", title: "South Carolina hosts the winner of Portland / California", detail: "Second round", airing: live, src: 1, quote: ["November 22", "7 p.m."] }
         - { start: "2026-11-22T19:00-05:00", title: "SMU hosts the winner of Bryant / Houston Christian", detail: "Second round", airing: live, src: 1, quote: ["November 22", "7 p.m."] }
+        - { start: "2026-12-04T19:00-05:00", title: "Indiana vs. Oregon State", detail: "Quarterfinal", airing: live, src: 7, quote: ["Dec. 4", "7 p.m."] }
+        - { start: "2026-12-04T19:00-05:00", title: "South Carolina vs. SMU", detail: "Quarterfinal", airing: live, src: 7, quote: ["Dec. 4", "7 p.m."] }
+        - { start: "2026-12-05T18:00-05:00", title: "Kansas City vs. Marshall", detail: "Quarterfinal", airing: live, src: 7, quote: ["Dec. 5", "6 p.m."] }
+        - { start: "2026-12-05T20:00-05:00", title: "UCLA vs. Cornell", detail: "Quarterfinal", airing: live, src: 7, quote: ["Dec. 5", "8 p.m."] }
         - { start: "2026-12-11T18:00-05:00", title: "National semifinal 1", detail: "Cary, N.C.; matchups set after the quarterfinals", channel: "ESPNU", airing: live, src: 1, quote: ["December 11", "6 p.m."] }
         - { start: "2026-12-11T20:30-05:00", title: "National semifinal 2", detail: "Cary, N.C.; matchups set after the quarterfinals", channel: "ESPNU", airing: live, src: 1, quote: ["December 11", "8:30 p.m."] }
         - { start: "2026-12-14T19:00-05:00", title: "National championship game", detail: "First Horizon Stadium at WakeMed Soccer Park, Cary, N.C.", channel: "ESPNU", airing: live, src: 1, quote: ["December 14", "7 p.m."] }
       unconfirmed:
-        - { label: "Third round, Nov. 28 and 29", why: "The NCAA gives the two days but no kickoff times or hosts yet" }
-        - { label: "Quarterfinals, Dec. 4 and 5", why: "The NCAA gives the two days but no kickoff times or hosts yet" }
+        - { label: "Quarterfinal sites and host teams", why: "Not listed on an NCAA page" }
         - { label: "Semifinal matchups", why: "The NCAA sets the order of the semifinal games after the quarterfinals" }
-        - { label: "TV and streaming for rounds one to four", why: "Not listed on an NCAA page; each host school posts its own stream" }
+        - { label: "TV and streaming for rounds one to five", why: "Not listed on an NCAA page; each host school posts its own stream" }
 hero:
   src: ../../../../assets/news/ncaa-mens-college-cup-2026-bracket-schedule-cary/ncaa-mens-college-cup-2026-bracket-schedule-cary.webp
   alt: "WakeMed Soccer Park stadium in Cary under lights, site of the 2026 Men's College Cup"
@@ -76,12 +79,12 @@ hero:
     authorUrl: "https://commons.wikimedia.org/wiki/User:Hameltion"
 summary:
   - "The NCAA's 48-team Division I men's soccer field has national seeds No. 1 Georgetown, No. 2 Southern Methodist University (SMU), No. 3 Indiana and No. 4 Akron."
-  - "All 16 first-round games are Thursday, Nov. 19, from 6 p.m. to 10 p.m. ET, and the 16 seeded teams, which have byes, host second-round games Sunday, Nov. 22."
+  - "Top seeds Georgetown and Akron are out. The quarterfinals are Friday, Dec. 4, at 7 p.m. ET (two games) and Saturday, Dec. 5, at 6 p.m. and 8 p.m. ET."
   - "The semifinals are Friday, Dec. 11, at 6 p.m. and 8:30 p.m. ET and the final is Monday, Dec. 14, at 7 p.m. ET, all at WakeMed Soccer Park in Cary, North Carolina."
-  - "ESPNU covers the semifinals and final; the NCAA has not listed TV or streaming for the first four rounds."
+  - "ESPNU covers the semifinals and final; the NCAA has not listed TV or streaming for the first four rounds or the quarterfinals."
 faq:
   - q: "Who plays in the 2026 NCAA men's soccer semifinals?"
-    a: "That is not known yet. The NCAA bracket says the order of the semifinal games is set after the quarterfinals, which are played Dec. 4 and 5."
+    a: "That is not known yet. The NCAA bracket says the order of the semifinal games is set after the quarterfinals: Indiana vs. Oregon State and South Carolina vs. SMU on Dec. 4, Kansas City vs. Marshall and UCLA vs. Cornell on Dec. 5."
   - q: "Are the men's College Cup tickets priced yet?"
     a: "NCAATickets.com lists the event as heading to Cary, N.C., on Dec. 11 and 14. It does not post face-value prices in the text on that page."
   - q: "How do I watch a first-round game on Nov. 19?"
@@ -111,15 +114,22 @@ sources:
     url: "https://admin.theacc.com/news/2025/12/16/nc-state-falls-to-washington-in-ot-in-2025-ncaa-mens-soccer-championship-game.aspx"
     publisher: "Atlantic Coast Conference (ACC)"
     date: "2025-12-16"
+  - title: "2026 DI men's soccer championship: Bracket, schedule, scores"
+    url: "https://www.ncaa.com/news/soccer-men/article/2026-11-19/2026-di-mens-soccer-championship-bracket-schedule-scores"
+    publisher: "NCAA.com"
+    date: "2026-11-30"
+  - title: "2026 DI men's soccer championship interactive bracket"
+    url: "https://www.ncaa.com/brackets/soccer-men/d1/2026"
+    publisher: "NCAA.com"
 downloads:
   - group: "NCAA Men's Soccer Tournament 2026 Watch Guide printables"
     title: "NCAA Men's Soccer Tournament 2026 Watch Guide: Kickoff Times"
-    description: "A watch guide for the 2026 NCAA men's soccer tournament: every first-round and second-round kickoff, the Dec. 11 semifinals and the Dec. 14 final in four U.S. time zones."
+    description: "A watch guide for the 2026 NCAA men's soccer tournament: every first-round and second-round kickoff, the four quarterfinals, the Dec. 11 semifinals and the Dec. 14 final in four U.S. time zones."
     preview: ../../../../assets/news/ncaa-mens-soccer-2026/ncaa-mens-soccer-tournament-2026-watch-guide.png
-    alt: "Printable NCAA men's soccer tournament 2026 watch guide with first-round and second-round kickoff times and the Dec. 14 final"
+    alt: "Printable NCAA men's soccer tournament 2026 watch guide with first-round and second-round kickoff times, quarterfinals and the Dec. 14 final"
     pdf: "/news/downloads/ncaa-mens-soccer-2026/ncaa-mens-soccer-tournament-2026-watch-guide.pdf"
     png: "/news/downloads/ncaa-mens-soccer-2026/ncaa-mens-soccer-tournament-2026-watch-guide.png"
-    pages: 3
+    pages: 4
 internalLinks:
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
@@ -139,8 +149,8 @@ NCAA.com says the field has 48 teams: automatic qualifiers from 23 conferences a
 |---|---|---|---|
 | First round | Thu., Nov. 19 | Campus sites | 6 p.m. to 10 p.m. (table below) |
 | Second round | Sun., Nov. 22 | Campus sites | Noon to 7 p.m. (table below) |
-| Third round | Sat., Nov. 28 and Sun., Nov. 29 | Campus sites | Not yet announced |
-| Quarterfinals | Fri., Dec. 4 and Sat., Dec. 5 | Campus sites | Not yet announced |
+| Third round | Sat., Nov. 28 and Sun., Nov. 29 | Campus sites | Played (results below) |
+| Quarterfinals | Fri., Dec. 4 and Sat., Dec. 5 | Not announced on an NCAA page | 7 p.m. and 6 p.m. to 8 p.m. (table below) |
 | Semifinals | Fri., Dec. 11 | First Horizon Stadium at WakeMed Soccer Park, Cary | 6 p.m. and 8:30 p.m. |
 | Final | Mon., Dec. 14 | First Horizon Stadium at WakeMed Soccer Park, Cary | 7 p.m. |
 
@@ -198,13 +208,45 @@ The NCAA article says "all second-round action will take place Sunday, Nov. 22."
 
 Source: NCAA bracket PDF, Nov. 2026. The time printed beside each seeded team in the bracket is read as that team's second-round kickoff.
 
+## Quarterfinal matchups and kickoff times, Dec. 4 and 5
+
+The third round is done. Top seeds Georgetown (No. 1) and Akron (No. 4) are out: Georgetown tied UCLA 2-2 and lost on penalties on Saturday, Nov. 28, and Akron lost 2-1 to Wake Forest in the second round on Nov. 22, according to NCAA.com. The NCAA.com article gives the clock times and the interactive bracket prints UTC kickoffs of Dec. 5 at 00:00, Dec. 5 at 23:00 and Dec. 6 at 01:00, which match the Eastern times below. CT, MT and PT are the Eastern time minus one, two and three hours. NCAA.com updated its article on Nov. 30, 2026.
+
+| Quarterfinal | Date | ET | CT | MT | PT |
+|---|---|---|---|---|---|
+| Indiana vs. Oregon State | Fri., Dec. 4 | 7 p.m. | 6 p.m. | 5 p.m. | 4 p.m. |
+| South Carolina vs. SMU | Fri., Dec. 4 | 7 p.m. | 6 p.m. | 5 p.m. | 4 p.m. |
+| Kansas City vs. Marshall | Sat., Dec. 5 | 6 p.m. | 5 p.m. | 4 p.m. | 3 p.m. |
+| UCLA vs. Cornell | Sat., Dec. 5 | 8 p.m. | 7 p.m. | 6 p.m. | 5 p.m. |
+
+Source: NCAA.com, Nov. 30, 2026. Sites, host teams and TV for the quarterfinals are not announced on an NCAA page.
+
+### Third-round results
+
+NCAA.com lists these third-round scores. Penalty shootouts decided two Saturday games and one Sunday game.
+
+| Date | Result |
+|---|---|
+| Sat., Nov. 28 | UCLA 2, Georgetown 2 (UCLA advanced on penalties) |
+| Sat., Nov. 28 | SMU 2, Wisconsin 1 |
+| Sat., Nov. 28 | Marshall 0, Wake Forest 0 (Marshall advanced on penalties) |
+| Sun., Nov. 29 | Cornell 5, Grand Canyon 0 |
+| Sun., Nov. 29 | South Carolina 1, North Carolina 0 |
+| Sun., Nov. 29 | Kansas City 1, Vermont 0 |
+| Sun., Nov. 29 | Oregon State 1, NC State 1 (Oregon State advanced on penalties) |
+| NCAA.com lists Mon., Nov. 30 | Indiana beat Washington 3-2 |
+
+### Second-round winners on Nov. 22
+
+Indiana beat Missouri State on penalties; Wake Forest beat Akron 2-1; NC State beat Maryland 2-1; Wisconsin beat Charlotte 2-0; Marshall beat Michigan State on penalties; Washington beat West Virginia 1-0 in double overtime; Georgetown beat Syracuse 3-1; North Carolina beat UNCW 3-1; Grand Canyon beat Pittsburgh 1-0 in double overtime; Cornell beat Rutgers 2-1; Oregon State beat Louisville 1-0; Kansas City beat Stanford on penalties after a 3-3 tie; SMU beat Bryant 2-0; UCLA beat Omaha 2-1; Vermont beat Clemson on penalties after a 0-0 tie; South Carolina beat Portland on penalties after a 0-0 tie.
+
 ## Where is the 2026 Men's College Cup and are tickets on sale?
 
 The semifinals and final are in Cary, North Carolina. NCAATickets.com says "The 2026 Men's College Cup is heading to Cary, NC on December 11 & 14." The page does not post face-value ticket prices, so none are listed here.
 
 ## How to watch the NCAA men's soccer tournament
 
-The NCAA article says ESPNU will provide live coverage of the semifinals and final on Dec. 11 and 14. ESPN Press Room said on Aug. 6, 2026, that "ESPN networks will once again exclusively present the NCAA Div. I Men's College Cup." The NCAA has not listed TV or streaming for the first four rounds on the bracket or in its article. Each host school posts its own stream link, so check the host's athletics site for the Nov. 19 and Nov. 22 games.
+The NCAA article says ESPNU will provide live coverage of the semifinals and final on Dec. 11 and 14. ESPN Press Room said on Aug. 6, 2026, that "ESPN networks will once again exclusively present the NCAA Div. I Men's College Cup." The NCAA has not listed TV or streaming for the first four rounds on the bracket or in its article. Each host school posts its own stream link, so check the host's athletics site for the Nov. 19 and Nov. 22 games. The quarterfinal sites, host teams and TV are not announced on an NCAA page.
 
 ## Last year's final: Washington and NC State
 
@@ -212,4 +254,4 @@ In 2025, Washington beat NC State 3-2 in overtime in the final on Monday, Dec. 1
 
 ## Printable NCAA men's soccer watch guide
 
-The free watch guide lists every first-round and second-round kickoff, the two Dec. 11 semifinals and the Dec. 14 final in four U.S. time zones, with a column for your pick. It prints the third round, quarterfinals and semifinal matchups as not yet announced. For the other fall championships, see the [NCAA women's College Cup bracket](/news/ncaa-womens-college-cup-2026-bracket-schedule/) and the [NCAA volleyball tournament dates](/news/ncaa-volleyball-tournament-2026-bracket-schedule-final-four-san-antonio/). Dates and times can change; check ncaa.com.
+The free watch guide lists every first-round and second-round kickoff, the four quarterfinals, the two Dec. 11 semifinals and the Dec. 14 final in four U.S. time zones, with a column for your pick. It prints the semifinal matchups and quarterfinal sites as not yet announced. For the other fall championships, see the [NCAA women's College Cup bracket](/news/ncaa-womens-college-cup-2026-bracket-schedule/) and the [NCAA volleyball tournament dates](/news/ncaa-volleyball-tournament-2026-bracket-schedule-final-four-san-antonio/). Dates and times can change; check ncaa.com.
