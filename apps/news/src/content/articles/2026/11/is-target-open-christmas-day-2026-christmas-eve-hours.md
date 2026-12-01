@@ -2,8 +2,8 @@
 title: "Is Target Open on Christmas Day 2026? Closed; Eve Closes by 8 p.m."
 description: "Target stores close by 8 p.m. local time on Christmas Eve, Dec. 24, 2026, and are closed Dec. 25. Hours by day, return dates and a printable hours card."
 type: news
-publishedAt: "2026-11-30T20:37:00-05:00"
-updatedAt: "2026-11-30T20:37:00-05:00"
+publishedAt: "2026-11-30T20:47:00-05:00"
+updatedAt: "2026-11-30T20:47:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["is target open on christmas day 2026", "target christmas eve hours 2026", "target hours dec 26 2026", "target holiday return policy 2026"]

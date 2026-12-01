@@ -2,8 +2,8 @@
 title: "Is Trader Joe's Open on Christmas Day 2026? 2025 Eve Closed at 5 p.m."
 description: "Trader Joe's has not announced Christmas 2026 hours. In 2025 stores closed at 5 p.m. on Dec. 24 and were closed Dec. 25. Day-by-day table and printable."
 type: news
-publishedAt: "2026-11-30T20:37:00-05:00"
-updatedAt: "2026-11-30T20:37:00-05:00"
+publishedAt: "2026-11-30T20:47:00-05:00"
+updatedAt: "2026-11-30T20:47:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["is trader joe's open on christmas day 2026", "trader joe's christmas eve hours 2026", "trader joe's hours dec 26", "trader joe's new year's day 2027"]
@@ -47,7 +47,7 @@ hero:
   src: ../../../../assets/news/is-trader-joes-open-christmas-day-2026-christmas-eve-hours/is-trader-joes-open-christmas-day-2026-christmas-eve-hours.webp
   alt: "Trader Joe's storefront in Rockridge, Oakland, California, a file photo for is Trader Joe's open on Christmas Day 2026"
   caption: "Trader Joe's store in the Rockridge neighborhood of Oakland, Calif.; file photo."
-  credit: "Photo: Mx. Granger / Wikimedia Commons, cropped"
+  credit: "Photo: Mx. Granger / Wikimedia Commons, cropped, edited"
   license:
     name: "CC0"
     url: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
@@ -97,6 +97,15 @@ internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
 related: [is-trader-joes-open-thanksgiving-2026, christmas-eve-christmas-day-2026-store-hours, is-walmart-open-christmas-day-2026-christmas-eve-hours]
+downloads:
+  - group: "Trader Joe's Christmas Hours 2026 and What 2025 Looked Like printables"
+    title: "Trader Joe's Christmas Hours 2026 and What 2025 Looked Like"
+    description: "One-page Trader Joe's Christmas 2026 card: 2026 hours not yet announced, the 2025 Christmas Eve and Christmas Day times and a line for your store's hours."
+    preview: ../../../../assets/news/trader-joes-hours-2026/trader-joes-christmas-hours-2026.png
+    alt: "Printable Trader Joe's Christmas 2026 hours card with 2025 Christmas Eve and Christmas Day times and 2026 hours not yet announced"
+    pdf: "/news/downloads/trader-joes-hours-2026/trader-joes-christmas-hours-2026.pdf"
+    png: "/news/downloads/trader-joes-hours-2026/trader-joes-christmas-hours-2026.png"
+    pages: 1
 draft: false
 ---
 
