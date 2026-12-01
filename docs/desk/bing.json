@@ -1,19 +1,7 @@
 {
- "generatedAt": "2026-11-30T22:30:01.888Z",
+ "generatedAt": "2026-12-01T09:14:29.068Z",
  "site": "https://freshcalendars.com/",
  "daily": [
-  {
-   "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
-   "Clicks": 3,
-   "Date": "/Date(1753833600000)/",
-   "Impressions": 11312
-  },
-  {
-   "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
-   "Clicks": 2,
-   "Date": "/Date(1753920000000)/",
-   "Impressions": 13006
-  },
   {
    "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
    "Clicks": 5,
@@ -4495,19 +4483,19 @@
    "ctr": 0.046875
   },
   {
-   "key": "fall time change 2026 november",
-   "clicks": 2,
-   "impressions": 63,
-   "posW": 252,
-   "position": 4,
-   "ctr": 0.031746031746031744
-  },
-  {
    "key": "when is the day of the dead 2026",
    "clicks": 2,
    "impressions": 63,
    "posW": 126,
    "position": 2,
+   "ctr": 0.031746031746031744
+  },
+  {
+   "key": "fall time change 2026 november",
+   "clicks": 2,
+   "impressions": 63,
+   "posW": 252,
+   "position": 4,
    "ctr": 0.031746031746031744
   },
   {
@@ -4551,19 +4539,19 @@
    "ctr": 0.031746031746031744
   },
   {
-   "key": "is tj maxx open on thanksgiving",
-   "clicks": 2,
-   "impressions": 62,
-   "posW": 124,
-   "position": 2,
-   "ctr": 0.03225806451612903
-  },
-  {
    "key": "connections november 24",
    "clicks": 2,
    "impressions": 62,
    "posW": 434,
    "position": 7,
+   "ctr": 0.03225806451612903
+  },
+  {
+   "key": "is tj maxx open on thanksgiving",
+   "clicks": 2,
+   "impressions": 62,
+   "posW": 124,
+   "position": 2,
    "ctr": 0.03225806451612903
   },
   {
@@ -5191,19 +5179,19 @@
    "ctr": 0.1111111111111111
   },
   {
-   "key": "federal pay calendar 2027",
-   "clicks": 2,
-   "impressions": 18,
-   "posW": 126,
-   "position": 7,
-   "ctr": 0.1111111111111111
-  },
-  {
    "key": "when do the new governors take office",
    "clicks": 2,
    "impressions": 18,
    "posW": 36,
    "position": 2,
+   "ctr": 0.1111111111111111
+  },
+  {
+   "key": "federal pay calendar 2027",
+   "clicks": 2,
+   "impressions": 18,
+   "posW": 126,
+   "position": 7,
    "ctr": 0.1111111111111111
   },
   {
@@ -5255,19 +5243,19 @@
    "ctr": 0.26666666666666666
   },
   {
-   "key": "royal winter fair 2026 hours",
-   "clicks": 2,
-   "impressions": 14,
-   "posW": 42,
-   "position": 3,
-   "ctr": 0.14285714285714285
-  },
-  {
    "key": "spelling bee 11/4/26",
    "clicks": 2,
    "impressions": 14,
    "posW": 56,
    "position": 4,
+   "ctr": 0.14285714285714285
+  },
+  {
+   "key": "royal winter fair 2026 hours",
+   "clicks": 2,
+   "impressions": 14,
+   "posW": 42,
+   "position": 3,
    "ctr": 0.14285714285714285
   },
   {
@@ -5279,7 +5267,7 @@
    "ctr": 0.21428571428571427
   },
   {
-   "key": "operation shoebox 2026",
+   "key": "tube strike november 26 2026",
    "clicks": 2,
    "impressions": 14,
    "posW": 28,
@@ -5287,7 +5275,7 @@
    "ctr": 0.14285714285714285
   },
   {
-   "key": "tube strike november 26 2026",
+   "key": "operation shoebox 2026",
    "clicks": 2,
    "impressions": 14,
    "posW": 28,
@@ -5311,19 +5299,19 @@
    "ctr": 0.46153846153846156
   },
   {
-   "key": "fresno unified calendar 26-27",
-   "clicks": 3,
-   "impressions": 13,
-   "posW": 13,
-   "position": 1,
-   "ctr": 0.23076923076923078
-  },
-  {
    "key": "veterans day free meals restaurants",
    "clicks": 3,
    "impressions": 13,
    "posW": 39,
    "position": 3,
+   "ctr": 0.23076923076923078
+  },
+  {
+   "key": "fresno unified calendar 26-27",
+   "clicks": 3,
+   "impressions": 13,
+   "posW": 13,
+   "position": 1,
    "ctr": 0.23076923076923078
   }
  ],
