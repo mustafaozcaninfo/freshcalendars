@@ -12,7 +12,15 @@
     "label": "SAT test day"
   },
   {
+    "date": "2026-12-07",
+    "label": "ACT standby deadline for Dec. 12"
+  },
+  {
     "date": "2026-12-12",
     "label": "ACT test day"
+  },
+  {
+    "date": "2026-12-18",
+    "label": "SAT scores for Dec. 5 test"
   }
 ]
