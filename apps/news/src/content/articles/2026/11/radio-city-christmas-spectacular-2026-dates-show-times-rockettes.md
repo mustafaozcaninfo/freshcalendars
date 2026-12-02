@@ -1,9 +1,9 @@
 ---
 title: "Radio City Christmas Spectacular 2026: Nov. 4 Opening, 230 Shows"
-description: "The Radio City Christmas Spectacular 2026 opened Nov. 4 and runs through Jan. 4, 2027, with 230 shows. Show times for the coming days in ET, run time, arrival rules."
+description: "The Radio City Christmas Spectacular 2026 opened Nov. 4 and runs through Jan. 4, 2027, with 230 shows. Dec. 2-3 show times in ET, run time, arrival rules."
 type: news
 publishedAt: "2026-11-01T16:43:00-05:00"
-updatedAt: "2026-12-02T09:45:00-05:00"
+updatedAt: "2026-12-02T09:25:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["Radio City Christmas Spectacular 2026", "Rockettes 2026 dates", "Christmas Spectacular show times", "how long is the Rockettes show"]
