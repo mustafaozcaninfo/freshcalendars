@@ -102,7 +102,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/thanksgiving/"
     label: "When is Thanksgiving?"
-related: [black-friday-2026-store-hours-walmart-target-best-buy, is-target-open-thanksgiving-2026-black-friday-hours, is-tj-maxx-open-thanksgiving-2026-marshalls-homegoods-hours]
+related: [black-friday-2026-store-hours-walmart-target-best-buy, is-target-open-thanksgiving-2026-black-friday-hours, is-hobby-lobby-open-christmas-day-2026-christmas-eve-hours]
 downloads:
   - group: "Hobby Lobby Holiday Hours 2026 printables"
     title: "Hobby Lobby Holiday Hours 2026, Nov. 26 to Jan. 1"

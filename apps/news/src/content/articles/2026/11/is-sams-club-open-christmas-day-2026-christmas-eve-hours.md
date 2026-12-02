@@ -95,7 +95,7 @@ internalLinks:
     label: "When is Christmas Day?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [is-sams-club-open-thanksgiving-2026-black-friday-hours, is-walmart-open-christmas-day-2026-christmas-eve-hours, christmas-eve-christmas-day-2026-store-hours]
+related: [is-sams-club-open-thanksgiving-2026-black-friday-hours, christmas-eve-christmas-day-2026-store-hours, is-bjs-open-christmas-day-2026-christmas-eve-hours]
 downloads:
   - group: "Sam's Club Christmas Hours 2026 for Plus and Club Members printables"
     title: "Sam's Club Christmas Hours 2026 for Plus and Club Members"

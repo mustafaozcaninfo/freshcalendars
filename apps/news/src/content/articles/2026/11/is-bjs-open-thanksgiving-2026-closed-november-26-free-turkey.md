@@ -86,7 +86,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/thanksgiving/"
     label: "When is Thanksgiving?"
-related: [is-sams-club-open-thanksgiving-2026-black-friday-hours, costco-holiday-hours-closures-2026-2027, whats-open-thanksgiving-2026-grocery-stores-walmart-costco]
+related: [is-sams-club-open-thanksgiving-2026-black-friday-hours, whats-open-thanksgiving-2026-grocery-stores-walmart-costco, is-bjs-open-christmas-day-2026-christmas-eve-hours]
 downloads:
   - group: "BJ's Thanksgiving 2026 Dates printables"
     title: "BJ's Thanksgiving 2026 Dates: Closed Nov. 26, Free Turkey"
