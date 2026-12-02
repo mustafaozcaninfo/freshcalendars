@@ -3,6 +3,7 @@ title: "Child Benefit Christmas 2026: Due 28 December Paid on 24 December"
 description: "Child Benefit due on 28 December 2026 is paid early on 24 December, says GOV.UK. Four-week amounts of £108.20 and £71.60, plus a printable sheet."
 type: news
 publishedAt: "2026-11-04T09:00:00-05:00"
+updatedAt: "2026-12-02T11:30:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["child benefit christmas 2026", "child benefit payment dates december 2026", "child benefit paid early christmas", "child benefit 24 december 2026"]
@@ -20,7 +21,7 @@ hero:
     authorUrl: "https://commons.wikimedia.org/wiki/User:Kgbo"
 summary:
   - "GOV.UK lists Child Benefit due on 28 December 2026 as paid on 24 December, and due on 29 December as paid on 30 December in Northern Ireland only."
-  - "The GOV.UK bank holidays table has no row for 25 December or 1 January, and none for January 2027."
+  - "The GOV.UK bank holidays table has no row for 25 December or 1 January. It lists Scotland-only rows: due 4 January 2027 paid on 5 January, and due 5 January paid on 6 January."
   - "The 2026 to 2027 weekly rates are £27.05 for an eldest or only child and £17.90 for each other child; our four-week amounts are £108.20 and £71.60."
   - "If the four-week pattern holds, the next payment after 28 December is due on Monday 25 January 2027. That date is our calculation, not an HMRC announcement."
 faq:
@@ -31,7 +32,7 @@ faq:
   - q: "Do I need to do anything to get the early payment?"
     a: "GOV.UK's table lists no action. The early date applies to the payment due on 28 December."
   - q: "When is the next Child Benefit payment after Christmas?"
-    a: "GOV.UK says Child Benefit is usually paid every 4 weeks on a Monday or Tuesday. Four weeks after 28 December is Monday 25 January 2027, which is our calculation; GOV.UK has not listed January 2027 rows."
+    a: "GOV.UK says Child Benefit is usually paid every 4 weeks on a Monday or Tuesday. Four weeks after 28 December is Monday 25 January 2027, which is our calculation; GOV.UK lists no 25 January row because it is not a bank holiday."
   - q: "Are the helpline's Christmas opening hours confirmed?"
     a: "No. GOV.UK's Child Benefit enquiries page gives Monday to Friday, 8am to 6pm, closed bank holidays. Christmas-period hours are not confirmed, so check the page."
 sources:
@@ -69,17 +70,17 @@ related:
 downloads:
   - group: "Child Benefit Christmas 2026 printables"
     title: "Child Benefit Christmas 2026: Payment and Bank Holiday Dates"
-    description: "One-page sheet of Child Benefit payment dates for Christmas 2026 and the UK bank holidays from 25 December to 4 January, with tick boxes."
+    description: "One-page sheet of Child Benefit payment dates for Christmas 2026 and the UK bank holidays from 24 December to 6 January, with tick boxes."
     preview: ../../../../assets/news/child-benefit-christmas-2026/child-benefit-christmas-2026-dates-planner.png
-    alt: "Printable table of Child Benefit payment dates at Christmas 2026 beside the UK bank holidays from 25 December 2026 to 4 January 2027"
+    alt: "Printable table of Child Benefit payment dates at Christmas 2026 beside the UK bank holidays from 24 December 2026 to 6 January 2027"
     pdf: "/news/downloads/child-benefit-christmas-2026/child-benefit-christmas-2026-dates-planner.pdf"
     png: "/news/downloads/child-benefit-christmas-2026/child-benefit-christmas-2026-dates-planner.png"
     pages: 1
   - group: "Child Benefit Christmas 2026 printables"
     title: "Child Benefit Christmas 2026: Payment and Bank Holiday Dates (A4)"
-    description: "One-page sheet of Child Benefit payment dates for Christmas 2026 and the UK bank holidays from 25 December to 4 January, with tick boxes. A4 paper."
+    description: "One-page sheet of Child Benefit payment dates for Christmas 2026 and the UK bank holidays from 24 December to 6 January, with tick boxes. A4 paper."
     preview: ../../../../assets/news/child-benefit-christmas-2026/child-benefit-christmas-2026-dates-planner-a4.png
-    alt: "Printable table of Child Benefit payment dates at Christmas 2026 beside the UK bank holidays from 25 December 2026 to 4 January 2027, A4"
+    alt: "Printable table of Child Benefit payment dates at Christmas 2026 beside the UK bank holidays from 24 December 2026 to 6 January 2027, A4"
     pdf: "/news/downloads/child-benefit-christmas-2026/child-benefit-christmas-2026-dates-planner-a4.pdf"
     png: "/news/downloads/child-benefit-christmas-2026/child-benefit-christmas-2026-dates-planner-a4.png"
     pages: 1
@@ -96,8 +97,8 @@ assets:
     title: "Child Benefit Christmas 2026: Payment and Bank Holiday Dates"
     subtitle: "Early payment dates and the UK bank holidays around them"
     note: "Source: GOV.UK Child Benefit payment dates: Bank holidays; GOV.UK UK bank holidays. HMRC Christmas helpline hours and DWP Christmas benefit dates are not confirmed."
-    description: "One-page sheet of Child Benefit payment dates for Christmas 2026 and the UK bank holidays from 25 December to 4 January, with tick boxes."
-    alt: "Printable table of Child Benefit payment dates at Christmas 2026 beside the UK bank holidays from 25 December 2026 to 4 January 2027"
+    description: "One-page sheet of Child Benefit payment dates for Christmas 2026 and the UK bank holidays from 24 December to 6 January, with tick boxes."
+    alt: "Printable table of Child Benefit payment dates at Christmas 2026 beside the UK bank holidays from 24 December 2026 to 6 January 2027"
     data:
       columns: ["Child Benefit", "Bank holiday"]
       rows:
@@ -125,23 +126,35 @@ assets:
           cells: { "Bank holiday": "2nd January (substitute day), Scotland only" }
           src: 5
           quote: "4 January Monday 2nd January (substitute day)"
+        - date: "2027-01-05"
+          cells: { "Child Benefit": "Paid (due 4 January), Scotland only" }
+          src: 1
+          quote: "5 January (Scotland only)"
+        - date: "2027-01-06"
+          cells: { "Child Benefit": "Paid (due 5 January), Scotland only" }
+          src: 1
+          quote: "6 January (Scotland only)"
       unconfirmed:
         - { label: "DWP Christmas and New Year 2026 benefit payment dates", why: "Not published as of 4 November 2026" }
         - { label: "HMRC Child Benefit helpline Christmas hours", why: "Not confirmed; check the GOV.UK enquiries page" }
 ---
 
-**Child Benefit due on Monday 28 December 2026 is paid early, on Thursday 24 December**, according to the GOV.UK table of Child Benefit payment dates around bank holidays. A payment due on Tuesday 29 December is paid on Wednesday 30 December in Northern Ireland (NI) only. GOV.UK is the official UK government site, and the payments come from HM Revenue and Customs (HMRC). This page sets the dates beside the bank holidays, works out the four-week amounts and carries a printable sheet.
+**Child Benefit due on Monday 28 December 2026 is paid early, on Thursday 24 December**, according to the GOV.UK table of Child Benefit payment dates around bank holidays. A payment due on Tuesday 29 December is paid on Wednesday 30 December in Northern Ireland (NI) only. GOV.UK is the official UK government site, and the payments come from HM Revenue and Customs (HMRC). It sets the dates beside the bank holidays, works out the four-week amounts and carries a printable sheet.
 
 ## Which Child Benefit payments move at Christmas 2026?
 
-GOV.UK's "Bank holidays" page for Child Benefit payment dates lists two rows for the Christmas period.
+GOV.UK's "Bank holidays" page for Child Benefit payment dates lists four rows from 28 December 2026 to 5 January 2027.
 
 | Due date (GOV.UK) | Weekday | Paid on (GOV.UK) | Weekday |
 |---|---|---|---|
 | 28 December 2026 | Monday | 24 December | Thursday |
 | 29 December 2026 | Tuesday | 30 December (Northern Ireland only) | Wednesday |
+| 4 January 2027 | Monday | 5 January (Scotland only) | Tuesday |
+| 5 January 2027 | Tuesday | 6 January (Scotland only) | Wednesday |
 
-The weekdays are our calculation. The page gives no reason for the Northern Ireland row, and this story does not offer one. It lists no row for 25 December or 1 January, and it has no January 2027 rows at all. Those dates are left blank here rather than guessed.
+The weekdays are our calculation. The page gives no reason for the Northern Ireland or Scotland rows. The 4 January 2027 due date matches Scotland's 2nd January substitute bank holiday. The 4 and 5 January rows are for families whose four-weekly payment falls due on those days. The page lists no row for 25 December or 1 January. Those dates are left blank here rather than guessed.
+
+The next row on the page is for 29 March 2027, paid on 25 March.
 
 Under GOV.UK's general rule, Child Benefit "is usually paid every 4 weeks on a Monday or Tuesday". The Christmas rows are the exceptions to that pattern.
 
@@ -172,7 +185,7 @@ Each child after the first adds £71.60 to a four-week payment. The table does n
 
 ## How long does the 24 December payment have to last?
 
-If the four-week pattern holds, the next payment after the one due on 28 December is due four weeks later, on Monday 25 January 2027. This is our calculation from "every 4 weeks", not an HMRC date, and GOV.UK's bank holiday page has no January 2027 rows to confirm it. Counting from the early payment on 24 December, that is 32 days to the next due date.
+If the four-week pattern holds, the next payment after the one due on 28 December is due four weeks later, on Monday 25 January 2027. This is our calculation from "every 4 weeks" for families whose payment is due on 28 December, not an HMRC date. GOV.UK's bank holiday page lists no 25 January row because it is not a bank holiday. Counting from the early payment on 24 December, that is 32 days to the next due date.
 
 ## What has not been announced?
 

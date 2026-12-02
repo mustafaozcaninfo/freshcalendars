@@ -3,7 +3,7 @@ title: "Tricare Open Season 2026: Nov. 9 to Dec. 8, Changes Start Jan. 1"
 description: "Tricare Open Season 2026 runs Monday, Nov. 9 to Tuesday, Dec. 8. Changes take effect Jan. 1, 2027. See who can change plans and who is outside it."
 type: news
 publishedAt: "2026-11-08T06:12:00-05:00"
-updatedAt: "2026-11-14T15:43:00-05:00"
+updatedAt: "2026-12-02T11:30:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["Tricare Open Season 2026", "Tricare open enrollment 2027", "Tricare open season dates", "Tricare Prime vs Select"]
@@ -20,7 +20,7 @@ hero:
 summary:
   - "Tricare Open Season 2026 runs from Monday, Nov. 9 through Tuesday, Dec. 8, 2026, according to Tricare."
   - "Changes made during open season take effect Jan. 1, 2027; enrollees who make no change keep their coverage automatically for 2027."
-  - "Active duty service members and Tricare For Life beneficiaries are outside this open season, as are people in Tricare Reserve Select, Tricare Retired Reserve and Tricare Young Adult."
+  - "Active duty service members and Tricare For Life beneficiaries are outside this open season, as are people in Tricare Reserve Select, Tricare Retired Reserve, Tricare Young Adult and the Continued Health Care Benefit Program."
   - "Federal Benefits Open Season is a separate window, Nov. 9 to Dec. 14, 2026."
 faq:
   - q: "Does Tricare state a closing time on Dec. 8?"
@@ -32,16 +32,16 @@ faq:
   - q: "Does Tricare For Life take part in open season?"
     a: "No. Tricare's FAQ lists Tricare For Life first among the groups that open season does not apply to."
   - q: "Will Tricare charge a fee to change plans?"
-    a: "The Tricare Open Season page does not mention plan-change fees or 2027 premium amounts. Check the Health Plan Costs page before you decide."
+    a: "The Tricare Open Season page lists no fee for changing plans, and none of the Tricare pages reviewed states one. It does carry a 2027 cost comparison, with a Tricare Select enrollment fee of $1,233.96 for a Group B retiree family, which is an example and not a fee schedule for everyone. Check the Health Plan Costs page for your own group."
 sources:
   - title: "Tricare Open Season"
     url: "https://tricare.mil/OpenSeason"
     publisher: "Tricare (Defense Health Agency)"
-    date: "2026-11-13"
+    date: "2026-12-02"
   - title: "What is the Tricare Open Season and when is it?"
     url: "https://tricare.mil/FAQs/General/GEN_OpenSeason_WhatWhen"
     publisher: "Tricare (Defense Health Agency)"
-    date: "2026-11-14"
+    date: "2026-12-02"
   - title: "OPM Announces 2026 Federal Benefits Open Season as Premium Growth Slows for Second Consecutive Year"
     url: "https://www.opm.gov/news/news-releases/opm-announces-2026-federal-benefits-open-season-as-premium-growth-slows-for-second-consecutive-year/"
     publisher: "U.S. Office of Personnel Management"
@@ -63,7 +63,7 @@ assets:
     group: tricare-open-season-2026
     title: "Tricare Open Season 2026 Deadline Matrix"
     subtitle: "Tricare and Federal Benefits open season dates, Nov. 9, 2026 to Jan. 1, 2027"
-    note: "Source: Tricare Open Season page (tricare.mil/OpenSeason, updated Nov. 13, 2026); U.S. Office of Personnel Management. Tricare states no time of day."
+    note: "Source: Tricare Open Season page (tricare.mil/OpenSeason, updated Nov. 19, 2026); U.S. Office of Personnel Management. Tricare states no time of day."
     description: "One-page matrix of the Tricare Open Season and Federal Benefits Open Season dates for 2026, with days left to Jan. 1, 2027 and boxes to tick."
     alt: "Printable deadline matrix of Tricare and Federal Benefits open season dates for 2026"
     data:
@@ -98,7 +98,7 @@ assets:
             Tricare Open Season: { text: "Changes take effect", src: "https://tricare.mil/OpenSeason" }
       unconfirmed:
         - { label: "Open and close times of day", why: "No source states a time or time zone." }
-        - { label: "Plan-change fees or costs", why: "Not mentioned on tricare.mil/OpenSeason." }
+        - { label: "Plan-change fees", why: "No Tricare page reviewed states a fee for changing plans." }
         - { label: "Medicare-eligible beneficiaries", why: "Not named on the Tricare pages; only Tricare For Life is excluded." }
         - { label: "Federal Benefits 2026 release date", why: "OPM page shows only 'Today'; dates confirmed by tricare.mil as well." }
 downloads:
@@ -145,7 +145,7 @@ Tricare says open season applies to people who have or are eligible for Tricare 
 
 ## Who is outside Tricare Open Season?
 
-Tricare says open season does not apply to active duty service members, Tricare For Life beneficiaries, or people enrolled in Tricare Reserve Select, Tricare Retired Reserve or Tricare Young Adult. The FAQ lists Tricare For Life first among those groups.
+Tricare says open season does not apply to active duty service members, Tricare For Life beneficiaries, or people enrolled in Tricare Reserve Select, Tricare Retired Reserve, Tricare Young Adult or the Continued Health Care Benefit Program. The FAQ lists Tricare For Life first among those groups.
 
 Tricare's pages do not say whether Medicare-eligible beneficiaries as a group are in or out; only Tricare For Life is named. Anyone unsure should ask the regional contractor before Dec. 8.
 
@@ -171,7 +171,22 @@ Tricare does not publish a side-by-side Prime and Select table on its Open Seaso
 - the Compare Plans Tool at tricare.mil/Plans/ComparePlans,
 - the Health Plan Costs page at tricare.mil/comparecosts.
 
-The Open Season page does not mention plan-change fees, and no 2027 premium amounts appear in the pages used for this story. It describes the Health Plan Costs page as the place to review enrollment fees, deductibles and other out-of-pocket costs.
+The Open Season page describes the Health Plan Costs page as the place to review enrollment fees, deductibles and other out-of-pocket costs. No Tricare page reviewed for this story states a fee for changing plans.
+
+## Tricare Select 2027 costs next to sample plans
+
+Tricare's Open Season page (last updated Nov. 19, 2026) carries a cost comparison. Unless noted, the costs are for 2027 and reflect family coverage for two adults and two children. Tricare says the examples are for information only, may not be available to all Tricare beneficiaries, and that actual costs vary by plan, coverage and eligibility. The Tricare column is a Group B retiree family on Tricare Select.
+
+| 2027 cost | Tricare Select (Group B retiree family) | Federal Employees Health Benefits (FEHB) sample plan | Marketplace Silver example | Marketplace Gold example |
+|---|---|---|---|---|
+| Annual enrollment fee or premium | $1,233.96 | $12,919.40 | $20,833.92 | $28,618 |
+| Annual deductible | $411 network, $823 non-network | $1,000 network, $1,000 non-network | $10,000 network | $0 network |
+| Annual out-of-pocket maximum | $4,802 | $14,000 network, $18,000 non-network | $22,900 | $21,000 |
+| Primary care visit copayment | $34 | $30 | $0 | $20 |
+| Specialty care visit copayment | $54 | $40 | $90 | $90 |
+| Cost-share or coinsurance | 20% to 25% | 15% network, 35% non-network | 40% network | 30% network |
+
+Tricare calls its annual out-of-pocket maximum the catastrophic cap. The Marketplace examples are for two nonsmoking adults and two children in ZIP code 80202 (Denver, Colorado), without premium tax credits or other subsidies, and Marketplace enrollees pay 100% of costs for nonemergency non-network care. The page also lists an employer-sponsored plan average for 2026, taken from the Kaiser Family Foundation 2026 Employer-Sponsored Health Benefits Survey, with a $7,471 employee premium contribution.
 
 ## Tricare Open Season versus Federal Benefits Open Season
 
