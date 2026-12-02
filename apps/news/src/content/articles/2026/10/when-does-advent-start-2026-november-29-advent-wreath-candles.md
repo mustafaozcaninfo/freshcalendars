@@ -67,7 +67,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [christ-the-king-sunday-2026-november-22, saint-nicholas-day-2026-december-6-eve-december-5, st-andrew-christmas-novena-2026-prayer-dates-printable]
+related: [gaudete-sunday-2026-december-13-rose-candle, saint-nicholas-day-2026-december-6-eve-december-5, st-andrew-christmas-novena-2026-prayer-dates-printable]
 downloads:
   - group: "Advent 2026 Wreath Candle Tracker printables"
     title: "Advent 2026 Wreath Candle Tracker"
