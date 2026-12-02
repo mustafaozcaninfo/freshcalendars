@@ -49,7 +49,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [canada-benefit-payment-dates-november-december-2026-cpp-oas-ccb, rrsp-deadline-2027-march-1-canada-tax-season-dates]
+related: [canada-benefit-payment-dates-november-december-2026-cpp-oas-ccb, rrsp-deadline-2027-march-1-canada-tax-season-dates, minimum-wage-canada-2027-by-province-next-raise-dates]
 draft: false
 downloads:
   - group: "Ontario Trillium Benefit Payment Dates printables"
