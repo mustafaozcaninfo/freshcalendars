@@ -1,16 +1,16 @@
 ---
-title: "Spotify Wrapped 2026 Release Date: Not Announced, Past Dates"
-description: "Spotify has not announced the Wrapped 2026 release date. Wrapped went live on a Wednesday from 2021 to 2025; see all six launch dates and a printable."
+title: "Spotify Wrapped 2026 Is Out: Released Wed., Dec. 2"
+description: "Spotify Wrapped 2026 came out Wed., Dec. 2, six days after Thanksgiving. See Wrapped Party, Listening Receipts, top artists and all seven launch dates."
 type: explainer
 publishedAt: "2026-10-25T23:20:00-04:00"
-updatedAt: "2026-11-14T15:42:00-05:00"
+updatedAt: "2026-12-02T11:30:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["when does Spotify Wrapped 2026 come out", "Spotify Wrapped 2026 release date", "Spotify Wrapped date", "Spotify Wrapped past launch dates"]
 hero:
   src: ../../../../assets/news/spotify-wrapped-2026-release-date-past-launch-dates/spotify-wrapped-2026-release-date-past-launch-dates.webp
   alt: "Headphones plugged into a smartphone on a white wooden table"
-  caption: "Headphones and a phone. Spotify has not announced the 2026 Wrapped date."
+  caption: "Headphones and a phone. Spotify Wrapped 2026 came out on Dec. 2, 2026."
   credit: "Photo: kaboompics / Wikimedia Commons, cropped, edited"
   license:
     name: "CC0"
@@ -18,30 +18,48 @@ hero:
     source: "https://commons.wikimedia.org/wiki/File:Auriculares_movil.jpg"
     author: "kaboompics"
 summary:
-  - "Spotify said on Nov. 5, 2026 that \"Wrapped season is almost here!\" but has not announced the 2026 Wrapped date; its post gives no launch day, listening window or eligibility rules."
-  - "Spotify's newsroom shows Wrapped launching on Wed., Dec. 3, 2025, Wed., Dec. 4, 2024, Wed., Nov. 29, 2023, Wed., Nov. 30, 2022, Wed., Dec. 1, 2021 and Tue., Dec. 1, 2020."
-  - "Each 2021 to 2025 launch fell on the Wednesday after U.S. Thanksgiving, six days later. Thanksgiving 2026 is Nov. 26, so the same pattern points to Wed., Dec. 2, an estimate and not a Spotify date."
-  - "Spotify's Nov. 5 post tells users to update the app and shows two taste-profile controls that affect Wrapped results. A free one-page Wrapped watch timeline is below."
+  - "Spotify Wrapped 2026 came out on Wednesday, Dec. 2, 2026, Spotify's newsroom said that day. It is built from listening between January 1 and November 15, 2026."
+  - "New in 2026: Listening Receipts, which show more detail behind your top lists, and the return of Wrapped Party, a group game for up to nine friends."
+  - "Spotify's global top artist of 2026 is Bad Bunny, and its top song is \"End of Beginning\" by Djo."
+  - "Dec. 2 fell six days after U.S. Thanksgiving (Nov. 26, 2026), the same gap as every Wednesday launch from 2021 to 2025. A free one-page Wrapped timeline is below."
 faq:
   - q: "When does Spotify Wrapped 2026 come out?"
-    a: "Spotify said on Nov. 5, 2026 that Wrapped season is \"almost here,\" but it has not announced the date. Our pattern-based estimate is Wednesday, Dec. 2, 2026, but Spotify could choose any day."
+    a: "Spotify Wrapped 2026 came out on Wednesday, Dec. 2, 2026, according to Spotify's newsroom posts that day."
   - q: "What day of the week does Spotify Wrapped come out?"
-    a: "Spotify's newsroom shows Wednesday launches in each year from 2021 to 2025 and a Tuesday launch in 2020. The 2026 day is not announced."
+    a: "Spotify's newsroom shows Wednesday launches in each year from 2021 to 2026 and a Tuesday launch in 2020."
   - q: "When did Spotify Wrapped 2025 come out?"
     a: "On Wednesday, Dec. 3, 2025, according to Spotify's newsroom post that day."
-  - q: "How many songs do I need to stream to get Wrapped?"
-    a: "In its 2025 post, Spotify said you need to have streamed at least 30 songs for more than 30 seconds each. The 2026 rules are not yet published."
-  - q: "What listening period does Wrapped cover?"
-    a: "In 2025, Spotify said Wrapped captures listening from January 1 until mid November. Spotify has not stated the 2026 window."
-  - q: "What did Spotify tell users to do before Wrapped 2026?"
-    a: "In its Nov. 5, 2026 post, Spotify told users to update the Spotify app, exclude tracks or playlists from their taste profile if they do not want them to count, and use a new toggle to decide whether kids and family music streams shape Wrapped."
-  - q: "Can artists still send a Wrapped 2026 message?"
-    a: "Spotify for Artists let all artists submit a short video message to thank fans until Nov. 6, 2026. That deadline has passed."
+  - q: "How do I find my Spotify Wrapped 2026?"
+    a: "Spotify says to make sure the mobile app is up to date on iOS or Android, then open the Wrapped feed at the top of the Home screen or search \"2026 Wrapped.\""
+  - q: "What listening period does Wrapped 2026 cover?"
+    a: "Spotify says Wrapped 2026 is based on listening from January 1 through November 15, 2026."
+  - q: "Who gets Spotify Wrapped 2026?"
+    a: "Spotify says Wrapped is available to Free and Premium users in nearly all markets where Spotify is available."
+  - q: "What are Listening Receipts in Wrapped 2026?"
+    a: "Spotify calls Listening Receipts a first-time feature that shows more detail behind your top lists. Look for the icon in the bottom-right corner of the top songs, artists, albums, playlists and podcasts stories. It needs at least three qualifying items and covers up to your top 20 per category."
+  - q: "How does Wrapped Party work in 2026?"
+    a: "Open the Wrapped hub on the Home screen and tap \"Start new party.\" Free and Premium users can play with up to nine friends, invitees have 24 hours to join, players must be 13 or older and chat is for users 16 and older."
 sources:
+  - title: "Here's Everything That Makes 2026 Wrapped Your Most Personal Soundtrack Yet"
+    url: "https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/"
+    publisher: "Spotify"
+    date: "2026-12-02"
+  - title: "2026 Wrapped Explained: How Your Listening Shapes Your Stories"
+    url: "https://newsroom.spotify.com/2026-12-02/wrapped-explained-listening-receipts/"
+    publisher: "Spotify"
+    date: "2026-12-02"
+  - title: "Game On: Wrapped Party Is Back for 2026"
+    url: "https://newsroom.spotify.com/2026-12-02/2026-wrapped-party-how-to/"
+    publisher: "Spotify"
+    date: "2026-12-02"
+  - title: "The Top Artists, Songwriters, Producers, Songs, Albums, Podcasts, and Audiobooks of 2026"
+    url: "https://newsroom.spotify.com/2026-12-02/2026-wrapped-top-artists-songs-albums-podcasts-audiobooks/"
+    publisher: "Spotify"
+    date: "2026-12-02"
   - title: "Spotify - For the Record (newsroom)"
     url: "https://newsroom.spotify.com/"
     publisher: "Spotify"
-    date: "2026-11-14"
+    date: "2026-12-02"
   - title: "Get Ready for Your Spotify Wrapped"
     url: "https://newsroom.spotify.com/2026-11-05/spotify-wrapped-ready/"
     publisher: "Spotify"
@@ -90,44 +108,71 @@ internalLinks:
     label: "When is New Year's Eve?"
 related: [december-2026-calendar-printable, netflix-new-movies-november-2026-release-dates, christmas-number-one-2026-race-dates-revealed-christmas-day]
 downloads:
-  - group: "Spotify Wrapped Watch Timeline 2026 printables"
-    title: "Spotify Wrapped Watch Timeline 2026"
-    description: "One-page Spotify Wrapped 2026 watch timeline with Thanksgiving, our Dec. 2 estimate, every past launch date and pre-launch steps."
+  - group: "Spotify Wrapped Timeline 2026 printables"
+    title: "Spotify Wrapped Timeline 2026"
+    description: "One-page Spotify Wrapped 2026 timeline with Thanksgiving, the Dec. 2 launch, every past launch date and how to find your Wrapped."
     preview: ../../../../assets/news/spotify-wrapped-2026/spotify-wrapped-2026-watch-timeline.png
-    alt: "Printable Spotify Wrapped 2026 watch timeline with Thanksgiving, an estimated launch date and past launch dates"
+    alt: "Printable Spotify Wrapped 2026 timeline with Thanksgiving, the Dec. 2 launch and past launch dates"
     pdf: "/news/downloads/spotify-wrapped-2026/spotify-wrapped-2026-watch-timeline.pdf"
     png: "/news/downloads/spotify-wrapped-2026/spotify-wrapped-2026-watch-timeline.png"
     pages: 1
 draft: false
 assets:
   overlay: true
-  kicker: "Spotify Wrapped 2026 · Date not announced"
+  kicker: "Spotify Wrapped 2026 · Out Dec. 2"
   date: "2026-12-02"
-  card: { top: "Pattern-based estimate, not announced", big: "Wed., Dec. 2", bottom: "Past launches: Nov. 29 to Dec. 4" }
+  card: { top: "Spotify Wrapped 2026 is out", big: "Wed., Dec. 2", bottom: "Past launches: Nov. 29 to Dec. 4" }
   printable:
     slug: spotify-wrapped-2026-watch-timeline
     group: spotify-wrapped-2026
-    title: "Spotify Wrapped Watch Timeline 2026"
-    subtitle: "Key dates while Spotify has not announced the 2026 launch"
+    title: "Spotify Wrapped Timeline 2026"
+    subtitle: "Spotify Wrapped 2026 launch date and past launches"
     layout: timeline
     rows:
-      - ["Thu., Nov. 26", "U.S. Thanksgiving; every 2021 to 2025 launch came the Wednesday after"]
-      - ["Wed., Dec. 2", "Our estimate only: the matching Wednesday. Spotify has not announced a date"]
+      - ["Thu., Nov. 26", "U.S. Thanksgiving 2026; every 2021 to 2026 Wednesday launch came six days later"]
+      - ["Wed., Dec. 2", "Wrapped 2026 launched (Spotify: \"2026 Spotify Wrapped has arrived\")"]
       - ["Past launches", "Dec. 3, 2025; Dec. 4, 2024; Nov. 29, 2023; Nov. 30, 2022; Dec. 1, 2021; Dec. 1, 2020"]
-      - ["Before launch", "Update the Spotify app; review taste-profile and kids toggles (Spotify, Nov. 5, 2026)"]
-    note: "Source: Spotify newsroom (For the Record) launch posts, 2020 to 2025; Spotify newsroom, Nov. 5, 2026 post. Dec. 2 is our estimate."
-    noKit: "Pre-launch date watch with no confirmed release date; neither the watch-guide nor the release-tracker kit fits."
-    description: "One-page Spotify Wrapped 2026 watch timeline with Thanksgiving, our Dec. 2 estimate, every past launch date and pre-launch steps."
-    alt: "Printable Spotify Wrapped 2026 watch timeline with Thanksgiving, an estimated launch date and past launch dates"
+      - ["Find yours", "Update the app on iOS or Android, then open the Wrapped feed on Home (Spotify, Dec. 2, 2026)"]
+    note: "Source: Spotify newsroom (For the Record) launch posts, 2020 to 2026, including the Dec. 2, 2026 posts."
+    noKit: "Launch-date timeline of one past-and-present event; neither the watch-guide nor the release-tracker kit fits."
+    description: "One-page Spotify Wrapped 2026 timeline with Thanksgiving, the Dec. 2 launch, every past launch date and how to find your Wrapped."
+    alt: "Printable Spotify Wrapped 2026 timeline with Thanksgiving, the Dec. 2 launch and past launch dates"
+
 ---
 
-**Spotify has not announced the 2026 Wrapped date.** Its newsroom post "Get Ready for Your Spotify Wrapped," dated Nov. 5, 2026, says "Wrapped season is almost here!" but gives no launch day, listening window or eligibility rules. The Spotify for Artists page "Submitting Your Artist Messages for 2026 Wrapped" gave artists until Nov. 6 to submit a short video message to thank their fans, a deadline that has passed. It gives no launch date either, and Spotify's newsroom still showed none when we looked on Nov. 14, 2026.
+**Spotify Wrapped 2026 came out on Wednesday, Dec. 2, 2026.** Spotify's newsroom post "Here's Everything That Makes 2026 Wrapped Your Most Personal Soundtrack Yet," dated Dec. 2, says "2026 Spotify Wrapped has arrived." Two things are new this year: Listening Receipts, which show more detail behind your top lists, and the return of Wrapped Party, a group game for up to nine friends.
 
-Spotify's earlier posts do show when past Wrapped launches landed. This story lists all six, adds how many days each came after U.S. Thanksgiving, and gives a [printable Wrapped watch timeline](#downloads).
+It is again a Wednesday, six days after U.S. Thanksgiving (Thursday, Nov. 26, 2026). This story lists all seven launch dates since 2020, adds how many days each came after Thanksgiving, and gives a [printable Wrapped timeline](#downloads).
 
-## When does Spotify Wrapped 2026 come out?
+## When did Spotify Wrapped 2026 come out?
 
-Not yet announced. If Spotify follows the pattern of 2021 to 2025, the matching day is **Wednesday, Dec. 2, 2026**. That is our estimate from past dates, not a Spotify date, and Spotify could pick any day. We will update the date when the company announces it.
+On **Wednesday, Dec. 2, 2026**, according to Spotify's newsroom posts dated that day. Spotify's posts do not state a launch clock time or how long Wrapped stays available.
+
+## How do you find your 2026 Wrapped?
+
+Spotify says to make sure your mobile app is up to date on iOS or Android. Then open the Wrapped feed at the top of your Home screen or search "2026 Wrapped." Spotify says Wrapped is available to Free and Premium users in nearly all markets where Spotify is available.
+
+Your Wrapped is based on your listening from January 1 through November 15, 2026, Spotify says in "2026 Wrapped Explained: How Your Listening Shapes Your Stories."
+
+## What is new in Spotify Wrapped 2026?
+
+- **Listening Receipts.** Spotify calls it a first-time feature that lets you explore more detail behind your top lists. Look for the icon in the bottom-right corner of the top songs, artists, albums, playlists and podcasts stories. It needs at least three qualifying items and covers up to your top 20 per category. Spotify's post does not say whether it is limited to Free or Premium.
+- **Wrapped Party.** Open the Wrapped hub on the Home screen and tap "Start new party." Free and Premium users can play with up to nine friends. Invitees have 24 hours to join. Players must be 13 or older, and chat is for users 16 and older.
+- **Sound Status and Listening Place.** Spotify announced both on Dec. 2 in a separate post; the Listening Place story is only for users 18 and older.
+
+## What were Spotify's global top artists and songs of 2026?
+
+Spotify's post "The Top Artists, Songwriters, Producers, Songs, Albums, Podcasts, and Audiobooks of 2026" lists the global leaders:
+
+| Rank | Top artists | Top songs | Top albums |
+|---|---|---|---|
+| 1 | Bad Bunny | "End of Beginning" by Djo | DeBÍ TiRAR MáS FOToS (Bad Bunny) |
+| 2 | Drake | "Babydoll" by Dominic Fike | Arirang (BTS) |
+| 3 | Taylor Swift | "back to friends" by sombr | you seem pretty sad for a girl so in love (Olivia Rodrigo) |
+| 4 | The Weeknd | "Beauty And A Beat" by Justin Bieber | The Art of Loving (Olivia Dean) |
+| 5 | BTS | "Swim" by BTS | Un Verano Sin Ti (Bad Bunny) |
+
+The top podcast globally is The Joe Rogan Experience.
 
 ## When did Spotify Wrapped launch in past years?
 
@@ -135,6 +180,7 @@ The dates below come from the date of each launch-day post on Spotify's newsroom
 
 | Year | Launch day | Newsroom post | Thanksgiving | Days after Thanksgiving |
 |---|---|---|---|---|
+| 2026 | Wed., Dec. 2, 2026 | "Here's Everything That Makes 2026 Wrapped Your Most Personal Soundtrack Yet" | Thu., Nov. 26 | 6 |
 | 2025 | Wed., Dec. 3, 2025 | "2025 Wrapped Is Here With More Layers, Stories, and Connection Than Ever Before" | Thu., Nov. 27 | 6 |
 | 2024 | Wed., Dec. 4, 2024 | "2024 Wrapped Is Here! Experience Your Year in Listening Like Never Before" | Thu., Nov. 28 | 6 |
 | 2023 | Wed., Nov. 29, 2023 | "Here's What's in Store for Your 2023 Wrapped" | Thu., Nov. 23 | 6 |
@@ -144,34 +190,24 @@ The dates below come from the date of each launch-day post on Spotify's newsroom
 
 ## Is there a pattern to the Wrapped launch day?
 
-Five launches in a row, 2021 to 2025, fell on a Wednesday between Nov. 29 and Dec. 4. Each was the Wednesday after Thanksgiving, which sits on the fourth Thursday of November. The 2020 launch was a Tuesday, five days after Thanksgiving.
+Six launches in a row, 2021 to 2026, fell on a Wednesday between Nov. 29 and Dec. 4. Each was the Wednesday after Thanksgiving, which sits on the fourth Thursday of November. The 2020 launch was a Tuesday, five days after Thanksgiving.
 
-Thanksgiving 2026 is Thursday, Nov. 26 (see [when Thanksgiving falls](/when-is/thanksgiving/)). Six days later is Wednesday, Dec. 2. A pattern is not a promise, so treat Dec. 2 as a planning guess and wait for Spotify's post.
+Thanksgiving 2026 was Thursday, Nov. 26 (see [when Thanksgiving falls](/when-is/thanksgiving/)). Six days later is Wednesday, Dec. 2, the day Wrapped came out.
 
-## What listening period will Wrapped 2026 cover?
+## What did Spotify tell users to do before Wrapped 2026?
 
-Spotify has not stated the 2026 window. In its Dec. 5, 2025 newsroom post, Spotify said "Wrapped captures your listening from January 1 until mid November." It added: "We do this to ensure we have enough time to check the data and get everything ready for launch day."
-
-## Who gets Wrapped, and how many songs do you need?
-
-The 2026 rules are not yet published. In 2025, Spotify said Wrapped was "available for both Free and Premium users in nearly all markets where Spotify is live" and that "you need to have streamed at least 30 songs for more than 30 seconds each." Spotify also said that listening in Private Mode, and songs or playlists you excluded, do not count.
-
-The Spotify Wrapped help page says Wrapped "may not be available to all users." In its 2024 post, Spotify advised keeping the iOS or Android app up to date.
-
-## What Spotify told users to do before Wrapped 2026
-
-Spotify's Nov. 5, 2026 post says: "Here are a few simple ways to get your Spotify ready before the big reveal." It lists three steps:
+Spotify's Nov. 5, 2026 post, "Get Ready for Your Spotify Wrapped," listed three steps before the reveal:
 
 - Update the Spotify app.
 - Tracks or playlists you exclude from your taste profile won't influence your Wrapped results. "Include in your taste profile" adds them back.
 - A new dedicated toggle lets you decide whether kids and family music streams shape your recommendations and influence Wrapped. With the toggle off, those streams do not count toward your Wrapped top songs or artists.
 
-## What can you do before Wrapped 2026 launches?
+## What can you do with Wrapped 2026?
 
-- Mark the dates on the [printable timeline](#downloads) and check Spotify's newsroom for the announcement.
-- Update the app, as Spotify advised in 2024 and again on Nov. 5, 2026.
-- Plan around the holidays that follow: [Christmas Day](/when-is/christmas-day/) and [New Year's Eve](/when-is/new-years-eve/) both fall after Thanksgiving and the early-December launch dates of past years.
+- Mark the dates on the [printable timeline](#downloads).
+- Start a Wrapped Party with up to nine friends; invitees have 24 hours to join.
+- Plan around the holidays that follow: [Christmas Day](/when-is/christmas-day/) and [New Year's Eve](/when-is/new-years-eve/) both come after the early-December launch dates of past years.
 
-For the wider month, see our [December 2026 important dates](/news/december-2026-calendar-printable/) and [November 2026 important dates](/news/november-2026-important-dates-days-until/). For something to watch while you wait, our list of [Netflix new movies in November 2026](/news/netflix-new-movies-november-2026-release-dates/) has the release dates.
+For the wider month, see our [December 2026 important dates](/news/december-2026-calendar-printable/) and [November 2026 important dates](/news/november-2026-important-dates-days-until/). For something to watch, our list of [Netflix new movies in November 2026](/news/netflix-new-movies-november-2026-release-dates/) has the release dates.
 
 Not covered here: other music services have their own year-end recaps, and this story gives no dates for them.
