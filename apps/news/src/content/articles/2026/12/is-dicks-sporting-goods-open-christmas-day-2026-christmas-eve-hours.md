@@ -85,7 +85,7 @@ internalLinks:
     label: "When is New Year's Day?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [christmas-eve-christmas-day-2026-store-hours, dicks-sporting-goods-black-friday-2026-deals-november-22-hours, is-kohls-open-christmas-day-2026-christmas-eve-hours]
+related: [christmas-eve-christmas-day-2026-store-hours, is-bass-pro-shops-open-christmas-day-2026-christmas-eve-hours, is-kohls-open-christmas-day-2026-christmas-eve-hours]
 downloads:
   - group: "Dick's Sporting Goods Christmas Hours 2026 Card printables"
     title: "Dick's Sporting Goods Christmas Hours 2026 Card"

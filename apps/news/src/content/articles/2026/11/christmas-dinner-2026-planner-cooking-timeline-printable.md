@@ -95,7 +95,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas-day/"
     label: "When is Christmas Day?"
-related: [when-to-thaw-thanksgiving-turkey-2026, christmas-gift-list-budget-planner-2026, weekends-until-christmas-2026-saturday-planner-shipping-deadlines]
+related: [when-to-thaw-thanksgiving-turkey-2026, whole-foods-christmas-dinner-2026-order-by-december-22, weekends-until-christmas-2026-saturday-planner-shipping-deadlines]
 draft: false
 ---
 
