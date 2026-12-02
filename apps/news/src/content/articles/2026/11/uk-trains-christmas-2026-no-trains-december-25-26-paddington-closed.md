@@ -55,7 +55,7 @@ internalLinks:
     label: "UK holidays"
   - href: "/when-is/uk-boxing-day/"
     label: "When is Boxing Day in the UK?"
-related: [uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, uk-rail-engineering-works-november-28-30-2026-kings-cross-paddington, asda-christmas-opening-hours-2026-boxing-day]
+related: [uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, uk-rail-engineering-works-november-28-30-2026-kings-cross-paddington, london-tube-bus-christmas-2026-no-service-december-25]
 downloads:
   - group: "UK Trains at Christmas 2026 printables"
     title: "UK Trains at Christmas 2026: Closures and Restart Dates"

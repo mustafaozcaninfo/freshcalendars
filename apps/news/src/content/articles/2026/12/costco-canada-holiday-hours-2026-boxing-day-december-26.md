@@ -87,7 +87,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "printable yearly calendar"
-related: [costco-holiday-hours-closures-2026-2027, whats-open-christmas-boxing-day-2026-canada-by-province, boxing-day-2026-canada-saturday-december-26-day-off-monday-december-28]
+related: [shoppers-drug-mart-holiday-hours-2026-christmas-boxing-day, whats-open-christmas-boxing-day-2026-canada-by-province, boxing-day-2026-canada-saturday-december-26-day-off-monday-december-28]
 downloads:
   - group: "Costco Canada Holiday Hours 2026-27 printables"
     title: "Costco Canada Holiday Hours 2026-27: Dec. 24 to Jan. 2"
