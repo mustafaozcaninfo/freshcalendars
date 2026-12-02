@@ -94,7 +94,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [black-friday-2026-store-hours-walmart-target-best-buy, home-depot-black-friday-2026-sale-dates-november-5-25-store-hours, tractor-supply-black-friday-2026-hours-thanksgiving-closed]
+related: [black-friday-2026-store-hours-walmart-target-best-buy, is-harbor-freight-open-christmas-day-2026-christmas-eve-hours, tractor-supply-black-friday-2026-hours-thanksgiving-closed]
 downloads:
   - group: "Harbor Freight Black Friday 2026 Sale Calendar printables"
     title: "Harbor Freight Black Friday 2026 Sale Calendar, Nov. 23-30"
