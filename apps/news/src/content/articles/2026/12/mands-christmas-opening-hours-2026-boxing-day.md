@@ -135,7 +135,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas-day/"
     label: "When is Christmas Day?"
-related: [tesco-christmas-opening-hours-2026-boxing-day, uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, waitrose-christmas-opening-hours-2026-boxing-day]
+related: [tesco-christmas-opening-hours-2026-boxing-day, uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, co-op-christmas-opening-hours-2026-boxing-day]
 downloads:
   - group: "M&S Christmas Hours 2026-27 printables"
     title: "M&S Christmas Hours 2026-27: Dec. 22 to Jan. 4"

@@ -81,7 +81,7 @@ internalLinks:
     label: "When is Christmas Day 2026?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [christmas-eve-christmas-day-2026-store-hours, mcdonalds-christmas-day-2026-open-hours, dunkin-christmas-day-2026-open-hours]
+related: [christmas-eve-christmas-day-2026-store-hours, red-lobster-christmas-day-2026-open-hours, dunkin-christmas-day-2026-open-hours]
 downloads:
   - group: "Texas Roadhouse Christmas 2026 Hours Checklist printables"
     title: "Texas Roadhouse Christmas 2026 Hours Checklist"
