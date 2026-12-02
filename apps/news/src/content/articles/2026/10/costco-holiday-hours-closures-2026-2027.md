@@ -48,7 +48,7 @@ internalLinks:
     label: "When is Black Friday"
   - href: "/when-is/easter/"
     label: "When is Easter"
-related: [usps-holiday-shipping-deadlines-2026, costco-december-2026-savings-book-november-16-december-20, costco-black-friday-2026-dates-november-27-30-pre-thanksgiving-savings-november-16]
+related: [usps-holiday-shipping-deadlines-2026, costco-december-2026-savings-book-november-16-december-20, costco-canada-holiday-hours-2026-boxing-day-december-26]
 draft: false
 ---
 
