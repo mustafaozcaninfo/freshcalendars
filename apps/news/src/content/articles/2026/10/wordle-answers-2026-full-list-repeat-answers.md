@@ -1,9 +1,9 @@
 ---
-title: "Wordle Answers 2026: Full List of 329 and 32 Repeat Words"
-description: "Wordle answers 2026, #1657 to #1985: all 329 words by month and the 32 old answers that came back, starting with Cigar, plus a printable list of repeats."
+title: "Wordle Answers 2026: Full List of 336 and 32 Repeat Words"
+description: "Wordle answers 2026, #1657 to #1992: all 336 words by month and the 32 old answers that came back, starting with Cigar, plus a printable list of repeats."
 type: analysis
 publishedAt: "2026-10-26T03:29:00-04:00"
-updatedAt: "2026-11-25T12:50:00-05:00"
+updatedAt: "2026-12-02T13:00:00-05:00"
 authors: [news-desk]
 category: puzzles
 keywords: ["Wordle answers 2026", "Wordle 2026 answer list", "Wordle repeat answers", "Wordle answer list", "has Wordle repeated words"]
@@ -11,19 +11,19 @@ hero:
   src: ../../../../assets/news/wordle-answers-2026-full-list-repeat-answers/wordle-answers-2026-full-list-repeat-answers.jpg
   alt: "Wordle answers 2026: a five-by-six word grid with green and yellow tiles and no letters shown"
   title: "Wordle answers, 2026"
-  caption: "Wordle puzzles #1657 to #1985 ran from Jan. 1 to Nov. 25, 2026, and 32 of the answers had been used before."
+  caption: "Wordle puzzles #1657 to #1992 ran from Jan. 1 to Dec. 2, 2026, and 32 of the answers had been used before."
 summary:
-  - "Wordle published 329 puzzles in 2026 through Wed., Nov. 25, from #1657 on Jan. 1 to #1985, according to The New York Times puzzle data."
+  - "Wordle published 336 puzzles in 2026 through Wed., Dec. 2, from #1657 on Jan. 1 to #1992, according to The New York Times puzzle data."
   - "Cigar on Feb. 2 (#1689) was the first 2026 answer to repeat an earlier one; the same word was the very first Wordle, #0, on June 19, 2021."
-  - "Through Nov. 25, 32 of the 2026 answers (9.7%) had been used before, and 28 of them first appeared in 2021; the newest, Spicy on Nov. 25, was #103 on Sept. 30, 2021."
+  - "Through Dec. 2, 32 of the 2026 answers (9.5%) had been used before, and 28 of them first appeared in 2021; the newest, Spicy on Nov. 25, was #103 on Sept. 30, 2021, and the seven answers since then were all new."
   - "The 32 repeats came back after 4.6 years on average, from 1.4 years (Sandy) to 5.3 years (Stink)."
 faq:
   - q: "Has Wordle repeated an answer?"
-    a: "Yes. In the New York Times puzzle data, every answer from #0 (June 19, 2021) to #1688 was different. The first repeat was Cigar on Feb. 2, 2026 (#1689), and 32 repeats had appeared by Nov. 25, 2026."
+    a: "Yes. In the New York Times puzzle data, every answer from #0 (June 19, 2021) to #1688 was different. The first repeat was Cigar on Feb. 2, 2026 (#1689), and 32 repeats had appeared by Dec. 2, 2026."
   - q: "What was the first repeated Wordle answer?"
     a: "Cigar, on Mon., Feb. 2, 2026 (#1689). It was also the answer to the first Wordle, #0, on June 19, 2021."
   - q: "How many Wordle answers repeated in 2026?"
-    a: "32 of the 329 answers from Jan. 1 to Nov. 25, 2026, or 9.7%."
+    a: "32 of the 336 answers from Jan. 1 to Dec. 2, 2026, or 9.5%."
   - q: "Can a past Wordle answer come back?"
     a: "The puzzle data shows 32 past answers returning in 2026, so a word that appears on a list of past answers cannot be ruled out."
   - q: "Which repeat came after the longest wait?"
@@ -32,13 +32,13 @@ sources:
   - title: "Wordle"
     url: "https://www.nytimes.com/games/wordle/index.html"
     publisher: "The New York Times"
-    date: "2026-11-11"
+    date: "2026-12-02"
 internalLinks:
   - href: "/printable-yearly-calendar.html"
     label: "2026 printable yearly calendar"
   - href: "/october-calendars.html"
     label: "October 2026 printable calendar"
-related: [wordle-hint-answer-today-november-25-2026-1985, wordle-answers-october-2026-all-words, past-wordle-answers-every-word-since-2021]
+related: [wordle-hint-answer-today-december-2-2026-1992, wordle-answers-november-2026-all-words, past-wordle-answers-every-word-since-2021]
 draft: false
 downloads:
   - group: "Wordle Repeat Answers printables"
@@ -52,13 +52,13 @@ downloads:
 assets:
   scene: none
   kicker: "Wordle answers · 2026"
-  card: { top: "329 puzzles in 2026", big: "32 repeats", bottom: "Jan. 1 to Wed., Nov. 25" }
+  card: { top: "336 puzzles in 2026", big: "32 repeats", bottom: "Jan. 1 to Wed., Dec. 2" }
   printable:
     slug: wordle-repeat-answers-2026
     noKit: "A checklist of the past answers that came back across the whole year; puzzle-month lays out one month of daily answers"
     group: wordle-2026
     title: "Wordle Repeat Answers, 2026"
-    subtitle: "Past answers that returned, through Nov. 25"
+    subtitle: "Past answers that returned, through Dec. 2"
     layout: checklist
     rows:
       - { when: "Mon., Feb. 2", what: "Cigar (first used #0, June 19, 2021)", section: "February to May" }
@@ -97,11 +97,11 @@ assets:
     description: "Printable checklist of the 32 past Wordle answers that returned in 2026, from Feb. 2 to Nov. 25, with the date each was first used."
     alt: "Printable checklist of the 32 Wordle answers that repeated an earlier answer in 2026"
 ---
-**Wordle published 329 puzzles in 2026 through Wed., Nov. 25, from #1657 on Jan. 1 to #1985, and 32 of those answers had already been used in earlier years, according to The New York Times (NYT) puzzle data.** The first repeat was Cigar on Feb. 2 (#1689), the same word as the very first Wordle, #0, on June 19, 2021. This page gives away every answer, so stop here if you still have a puzzle to solve. The list runs through Nov. 25, 2026, and we add new days in batches. No future answers are listed.
+**Wordle published 336 puzzles in 2026 through Wed., Dec. 2, from #1657 on Jan. 1 to #1992, and 32 of those answers had already been used in earlier years, according to The New York Times (NYT) puzzle data.** The first repeat was Cigar on Feb. 2 (#1689), the same word as the very first Wordle, #0, on June 19, 2021. This page gives away every answer, so stop here if you still have a puzzle to solve. The list runs through Dec. 2, 2026, and we add new days in batches. No future answers are listed.
 
 ## Which Wordle answers repeated in 2026?
 
-In the puzzle data, every answer from #0 on June 19, 2021 to #1688 on Feb. 1, 2026 was different: 1,689 puzzles with no repeat. From Feb. 2, 2026, an answer used in an earlier year started coming back. The table lists all 32 through Nov. 25, in the order they returned. Years apart is the number of days between the two dates divided by 365.25, rounded to one decimal.
+In the puzzle data, every answer from #0 on June 19, 2021 to #1688 on Feb. 1, 2026 was different: 1,689 puzzles with no repeat. From Feb. 2, 2026, an answer used in an earlier year started coming back. The table lists all 32 through Dec. 2, in the order they returned. Years apart is the number of days between the two dates divided by 365.25, rounded to one decimal.
 
 | Word | First used (date, #) | Returned (date, #) | Years apart |
 |---|---|---|---|
@@ -138,15 +138,15 @@ In the puzzle data, every answer from #0 on June 19, 2021 to #1688 on Feb. 1, 20
 | Blurt | Nov. 5, 2021 (#139) | Nov. 18, 2026 (#1978) | 5.0 |
 | Spicy | Sept. 30, 2021 (#103) | Nov. 25, 2026 (#1985) | 5.2 |
 
-Source: The New York Times, [Wordle](https://www.nytimes.com/games/wordle/index.html), puzzle data for June 19, 2021 to Nov. 25, 2026. We compared every answer with all earlier ones. No word has appeared three times.
+Source: The New York Times, [Wordle](https://www.nytimes.com/games/wordle/index.html), puzzle data for June 19, 2021 to Dec. 2, 2026. We compared every answer with all earlier ones. No word has appeared three times.
 
 ## How often did old answers come back?
 
-| Measure | Result, Jan. 1 to Nov. 25, 2026 |
+| Measure | Result, Jan. 1 to Dec. 2, 2026 |
 |---|---|
-| Puzzles in 2026 | 329 (#1657 to #1985) |
-| Repeats | 32, or 9.7% of the 2026 answers |
-| Puzzles from Feb. 2 on, the first repeat | 297, so 10.8% of them were repeats |
+| Puzzles in 2026 | 336 (#1657 to #1992) |
+| Repeats | 32, or 9.5% of the 2026 answers |
+| Puzzles from Feb. 2 on, the first repeat | 304, so 10.5% of them were repeats |
 | Average gap | 4.6 years (1,673 days) |
 | Longest gap | Stink: July 3, 2021 (#14) to Oct. 19, 2026 (#1948), 1,934 days, 5.3 years |
 | Second longest | Major: July 9, 2021 (#20) to Oct. 9, 2026 (#1938), 1,918 days, 5.3 years |
@@ -171,7 +171,8 @@ The 28 words from 2021 were all first used in the first 191 puzzles, #0 to #190.
 | August | 4 |
 | September | 2 |
 | October | 4 |
-| November (through Nov. 25) | 3 |
+| November | 3 |
+| December (through Dec. 2) | 0 |
 
 That adds up to 32. Each full month after January had two to four repeats, so the pace has not grown or shrunk in a clear direction.
 
@@ -179,15 +180,15 @@ That adds up to 32. Each full month after January had two to four repeats, so th
 
 These are counts from past puzzles, not a forecast of any answer. Three points follow from the data.
 
-- **A past answer is no longer ruled out.** Through Nov. 25, 32 of 329 answers in 2026 (9.7%) were words used before, so a word that appears on a list of past answers can still come back.
+- **A past answer is no longer ruled out.** Through Dec. 2, 32 of 336 answers in 2026 (9.5%) were words used before, so a word that appears on a list of past answers can still come back.
 - **A list of old answers is a partial filter.** About one in ten 2026 answers was a repeat, and about nine in ten were new to the puzzle.
 - **Most repeats come from the early years.** 28 of the 32 first appeared in 2021, and 29 of the 32 came back after more than four years.
 
-For the single puzzle in front of you, the [Wordle hint page for Nov. 25, 2026](/news/wordle-hint-answer-today-november-25-2026-1985/) covers that day's puzzle. Every Wordle story is on the [Wordle hub](/news/topic/wordle/). Every answer since 2021 is in our [past Wordle answers list](/news/past-wordle-answers-every-word-since-2021/). To keep your own streak, use the [2026 printable yearly calendar](/printable-yearly-calendar.html).
+For the single puzzle in front of you, the [Wordle hint page for Dec. 2, 2026](/news/wordle-hint-answer-today-december-2-2026-1992/) covers that day's puzzle, and the [November 2026 Wordle answers story](/news/wordle-answers-november-2026-all-words/) has the whole month with letter counts. Every Wordle story is on the [Wordle hub](/news/topic/wordle/). Every answer since 2021 is in our [past Wordle answers list](/news/past-wordle-answers-every-word-since-2021/). To keep your own streak, use the [2026 printable yearly calendar](/printable-yearly-calendar.html).
 
 ## What was every Wordle answer in 2026?
 
-The tables below list each puzzle from #1657 to #1985. A repeat is marked "(repeat)". November so far runs through Nov. 25. The full October list, with letter counts, is in our [October 2026 Wordle answers story](/news/wordle-answers-october-2026-all-words/). The June 10 answer (#1817) is given as a clue because our style list keeps that word out of our copy: a five-letter verb meaning to put in a straight line, starting with A.
+The tables below list each puzzle from #1657 to #1992. A repeat is marked "(repeat)". December so far runs through Dec. 2. The full October list, with letter counts, is in our [October 2026 Wordle answers story](/news/wordle-answers-october-2026-all-words/). The June 10 answer (#1817) is given as a clue because our style list keeps that word out of our copy: a five-letter verb meaning to put in a straight line, starting with A.
 
 ### January 2026
 
@@ -572,8 +573,20 @@ The tables below list each puzzle from #1657 to #1985. A repeat is marked "(repe
 | Mon., Nov. 23 | #1983 | Filth |
 | Tue., Nov. 24 | #1984 | Sneer |
 | Wed., Nov. 25 | #1985 | Spicy (repeat) |
+| Thu., Nov. 26 | #1986 | Tense |
+| Fri., Nov. 27 | #1987 | Sheaf |
+| Sat., Nov. 28 | #1988 | Woozy |
+| Sun., Nov. 29 | #1989 | Peony |
+| Mon., Nov. 30 | #1990 | Worth |
 
-Source: The New York Times, [Wordle](https://www.nytimes.com/games/wordle/index.html), puzzle data for Jan. 1 to Nov. 25, 2026. Tracy Bennett is the listed editor of all 329 puzzles. For the October calendar, see the [October 2026 printable calendar](/october-calendars.html).
+### December 2026
+
+| Date | # | Answer |
+|---|---|---|
+| Tue., Dec. 1 | #1991 | Sauce |
+| Wed., Dec. 2 | #1992 | Dorky |
+
+Source: The New York Times, [Wordle](https://www.nytimes.com/games/wordle/index.html), puzzle data for Jan. 1 to Dec. 2, 2026. Tracy Bennett is the listed editor of all 336 puzzles. For the October calendar, see the [October 2026 printable calendar](/october-calendars.html).
 
 ## Printable list of the 32 repeat answers
 
