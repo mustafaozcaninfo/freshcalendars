@@ -1,5 +1,5 @@
 ---
-title: "Union Square Menorah Lighting 2026: First Night Fri., Dec. 4, 2:30 p.m."
+title: "Union Square Menorah Lighting 2026: First Night Dec. 4 at 2:30 p.m."
 description: "Union Square's first menorah lighting is Fri., Dec. 4 at 2:30 p.m. Pacific. All eight nights in Pacific and Eastern time, plus a printable schedule."
 type: news
 publishedAt: "2026-12-02T12:50:00-05:00"
@@ -39,11 +39,11 @@ assets:
         - { start: "2026-12-04T14:30-08:00", title: "1st lighting ceremony", detail: "Early because Shabbat begins that evening", airing: live, src: 1, quote: "Friday, December 4th: 2:30 pm 1st Lighting Ceremony" }
         - { start: "2026-12-05T20:00-08:00", title: "2nd lighting ceremony", detail: "After Shabbat ends; music and dancing follow", airing: live, src: 1, quote: "Saturday, December 5th: 8:00pm 2nd lighting Ceremony" }
         - { start: "2026-12-06T17:00-08:00", title: "3rd night, Bill Graham Menorah Day", detail: "Honors Friends of Bill, dignitaries and special guests", airing: live, src: 1, quote: "Sunday, December 6th: 5:00 pm: Menorah Lighting Ceremony honoring Friends of Bill, dignitaries and special guests!" }
-        - { start: "2026-12-07T17:00-08:00", title: "4th night lighting", detail: "Music from 4:30 p.m.", airing: live, src: 1, quote: "5:00 pm 4th Lighting Ceremony" }
-        - { start: "2026-12-08T17:00-08:00", title: "5th night lighting", detail: "Music from 4:30 p.m.", airing: live, src: 1, quote: "5:00 pm 5th Lighting Ceremony" }
-        - { start: "2026-12-09T17:00-08:00", title: "6th night lighting", detail: "Honors a guest; music from 4:30 p.m.", airing: live, src: 1, quote: "5:00 PM, 6th Lighting Ceremony Honoring" }
-        - { start: "2026-12-10T17:00-08:00", title: "7th night lighting", detail: "Music from 4:30 p.m.", airing: live, src: 1, quote: "5:00 PM, 7th Lighting Ceremony" }
-        - { start: "2026-12-11T14:30-08:00", title: "8th lighting, Grand Finale", detail: "Before Shabbat; car parade follows, time not announced", airing: live, src: 1, quote: "2:30 pm 8th Lighting Ceremony - Grand Finale" }
+        - { start: "2026-12-07T17:00-08:00", title: "4th night lighting", detail: "Music from 4:30 p.m.", airing: live, src: 1, quote: "Monday, December 7th: 5:00 pm 4th Lighting Ceremony" }
+        - { start: "2026-12-08T17:00-08:00", title: "5th night lighting", detail: "Music from 4:30 p.m.", airing: live, src: 1, quote: "Tuesday, December 8th: 5:00 pm 5th Lighting Ceremony" }
+        - { start: "2026-12-09T17:00-08:00", title: "6th night lighting", detail: "Honors a guest; music from 4:30 p.m.", airing: live, src: 1, quote: "Wednesday, December 9th: 5:00 PM, 6th Lighting Ceremony Honoring" }
+        - { start: "2026-12-10T17:00-08:00", title: "7th night lighting", detail: "Music from 4:30 p.m.", airing: live, src: 1, quote: "Thursday, December 10th: 5:00 PM, 7th Lighting Ceremony" }
+        - { start: "2026-12-11T14:30-08:00", title: "8th lighting, Grand Finale", detail: "Before Shabbat; car parade follows, time not announced", airing: live, src: 1, quote: "Friday, December 11th: 2:30 pm 8th Lighting Ceremony - Grand Finale" }
       unconfirmed:
         - { label: "SF Menorah Car Parade time and route", why: "Chabad of San Francisco had not posted them as of Dec. 2, 2026" }
 downloads:
