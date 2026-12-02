@@ -96,7 +96,7 @@ internalLinks:
     label: "When is Easter?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [whats-open-thanksgiving-2026-grocery-stores-walmart-costco, is-food-lion-open-christmas-day-2026-christmas-eve-hours, is-winn-dixie-open-christmas-day-2026-christmas-eve-hours]
+related: [publix-christmas-dinner-2026-holiday-meals-48-hours, whats-open-thanksgiving-2026-grocery-stores-walmart-costco, is-food-lion-open-christmas-day-2026-christmas-eve-hours]
 downloads:
   - group: "Publix Holiday Hours 2026 printables"
     title: "Publix Holiday Hours 2026: Thanksgiving to Easter 2027"
@@ -152,7 +152,7 @@ Because stores are closed on Thanksgiving and Christmas, pickup on those days is
 | Wed., Nov. 25 | Mon., Nov. 23 | Sun., Nov. 22 |
 | Thu., Dec. 24 | Tue., Dec. 22 | Mon., Dec. 21 |
 
-Thanksgiving meal prices from other chains are in the [Thanksgiving meal deals story](/news/thanksgiving-meal-deals-2026-aldi-lidl-target-sams-club-prices-dates/); Publix has not posted prices on its ordering page.
+Thanksgiving meal prices from other chains are in the [Thanksgiving meal deals story](/news/thanksgiving-meal-deals-2026-aldi-lidl-target-sams-club-prices-dates/); Publix has not posted prices on its ordering page. The Christmas dinners and their serving sizes are in our [Publix Christmas dinner 2026 story](/news/publix-christmas-dinner-2026-holiday-meals-48-hours/).
 
 ## What Publix has not posted
 

@@ -1,0 +1,148 @@
+---
+title: "Taco Bell New Menu December 2026: Horchata Freeze Arrives Dec. 10"
+description: "Taco Bell's Vanilla Spiced Horchata Freeze and two Refrescas arrive Dec. 10, 2026. A dated table of December offers and a printable list."
+type: news
+publishedAt: "2026-12-02T14:42:00-05:00"
+authors: [jessica-hartwell]
+category: retail-dates
+keywords: ["taco bell new menu december 2026", "taco bell horchata freeze release date", "taco bell spicy sidekicks plush", "taco bell make it flamin hot end date"]
+assets:
+  overlay: true
+  kicker: "Taco Bell, December 2026"
+  date: "2026-12-10"
+  card: { top: "Horchata Freeze and Refrescas", big: "Thu., Dec. 10", bottom: "Spicy Sidekicks plush: Dec. 8" }
+  printable:
+    kit: fact-table
+    slug: taco-bell-december-2026-dates-list
+    group: taco-bell-december-2026
+    title: "Taco Bell December 2026 Menu Dates: Horchata, Plush, Flamin' Hot"
+    subtitle: "Dated Taco Bell offers from Dec. 1 to Dec. 10, 2026, and last year's late-December launches"
+    note: "Source: Taco Bell newsroom releases dated Oct. 15, Nov. 12, Nov. 18, Nov. 20 and Nov. 30, 2026, and Dec. 11 and Dec. 17, 2025. Participating U.S. locations; prices vary by location."
+    description: "One-page list of Taco Bell's December 2026 dates: Make It Flamin' Hot through Dec. 9, Spicy Sidekicks plush on Dec. 8 and the Horchata Freeze on Dec. 10."
+    alt: "Printable list of Taco Bell December 2026 menu dates with the Dec. 8 plush launch, Dec. 9 Flamin' Hot end and Dec. 10 horchata drinks"
+    data:
+      columns:
+        - { key: date, label: "Date" }
+        - { key: what, label: "Item or offer" }
+        - { key: note, label: "Where and price" }
+      rows:
+        - { cells: { date: "Through Fri., Dec. 4", what: "Live Más Open $1 Chalupa Supreme and $1 Cheesy Gordita Crunch", note: "Each with a $15 spend" }, src: 4 }
+        - { cells: { date: "Tue., Dec. 8", what: "Spicy Sidekicks plush mystery bags", note: "Participating U.S. restaurants, $14.99 per bag, limit 5 per order" }, src: 2, quote: "$14.99* per mystery bag" }
+        - { cells: { date: "Through Wed., Dec. 9", what: "Make It Flamin' Hot customization", note: "Additional charge, participating locations" }, src: 1, quote: "from November 24 through December 9" }
+        - { cells: { date: "Thu., Dec. 10", what: "Strawberry and Vanilla Spiced Horchata Refresca, Vanilla Spiced Horchata Freeze", note: "Nationwide, price not announced" }, src: 3, quote: "On December 10, the Strawberry Horchata Refresca, Vanilla Spiced Horchata Refresca, and a new Vanilla Spiced Horchata Freeze" }
+        - { cells: { date: "Thu., Dec. 18, 2025", what: "Last year: Cheesy Dipping Burritos and Steak Garlic Nacho Fries", note: "$5.49 and $4.99 in 2025" }, src: 6 }
+        - { cells: { date: "Thu., Dec. 18, 2025", what: "Last year: Quesarito returned", note: "$4.99 in 2025" }, src: 7 }
+      note: "Taco Bell has not announced any other late-December 2026 launch."
+hero:
+  src: ../../../../assets/news/taco-bell-december-2026-menu-horchata-flamin-hot/taco-bell-december-2026-menu-horchata-flamin-hot.webp
+  alt: "A modern Taco Bell restaurant in Hiawassee, Georgia, with mountains behind, for the Taco Bell new menu in December 2026"
+  caption: "File photo of a Taco Bell restaurant in Hiawassee, Georgia, shown for the December 2026 menu dates."
+  credit: "Photo: Harrison Keely / Wikimedia Commons, cropped, edited"
+  license:
+    name: "CC BY 4.0"
+    url: "https://creativecommons.org/licenses/by/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:A_modern_Taco_Bell_restaurant_in_Hiawassee,_Georgia.jpg"
+    author: "Harrison Keely"
+    authorUrl: "https://commons.wikimedia.org/wiki/User:Hkeely"
+summary:
+  - "Taco Bell's Strawberry Horchata Refresca, Vanilla Spiced Horchata Refresca and a new Vanilla Spiced Horchata Freeze arrive nationwide Thursday, Dec. 10, 2026, for a limited time."
+  - "Spicy Sidekicks plush mystery bags go on sale Tuesday, Dec. 8, at $14.99 per bag while supplies last, with a limit of 5 per order."
+  - "Make It Flamin' Hot runs Nov. 24 through Dec. 9 for an additional charge; the Live Más Open $1 offers end Dec. 4."
+  - "Taco Bell has not announced any other late-December 2026 launch; in 2025 its late-December launches began Dec. 18."
+faq:
+  - q: "How much do the Taco Bell horchata drinks cost?"
+    a: "Taco Bell has not announced nationwide prices. The prices in its release are for Live Más Café locations only."
+  - q: "Can you still get the Taco Bell Steakhouse Boss Burrito?"
+    a: "Taco Bell says the Steakhouse Boss Burrito returns nationwide for a limited time in 2027. It gave no month."
+  - q: "Is the Taco Bell carne asada test open everywhere?"
+    a: "No. Taco Bell began testing carne asada on its Cantina menu on Nov. 12, 2026, in Nashville and Minneapolis-St. Paul only, and gave no price."
+sources:
+  - title: "Make It Flamin' Hot"
+    url: "https://www.tacobell.com/newsroom/taco-bell-make-it-flamin-hot"
+    publisher: "Taco Bell"
+    date: "2026-11-18"
+  - title: "Taco Bell introduces Spicy Sidekick plush collectibles"
+    url: "https://www.tacobell.com/newsroom/taco-bell-introduces-spicy-sidekick-plush-collectibles"
+    publisher: "Taco Bell"
+    date: "2026-11-30"
+  - title: "Taco Bell new horchata and Live Más Café expansion"
+    url: "https://www.tacobell.com/newsroom/taco-bell-new-horchata-live-mas-cafe-expansion"
+    publisher: "Taco Bell"
+    date: "2026-10-15"
+  - title: "Inaugural Live Más Open golf tournament on Peacock"
+    url: "https://www.tacobell.com/newsroom/inaugural-live-mas-open-golf-tournament-on-peacock"
+    publisher: "Taco Bell"
+    date: "2026-11-20"
+  - title: "Taco Bell expands Cantina menu with carne asada test"
+    url: "https://www.tacobell.com/newsroom/taco-bell-expands-cantina-menu-with-carne-asada-test"
+    publisher: "Taco Bell"
+    date: "2026-11-12"
+  - title: "Taco Bell's beloved Cheesy Dipping Burritos are back"
+    url: "https://www.tacobell.com/newsroom/taco-bells-beloved-cheesy-dipping-burritos-are-back"
+    publisher: "Taco Bell"
+    date: "2025-12-11"
+  - title: "Taco Bell brings back the Quesarito"
+    url: "https://www.tacobell.com/newsroom/taco-bell-brings-back-the-quesarito"
+    publisher: "Taco Bell"
+    date: "2025-12-17"
+internalLinks:
+  - href: "/december-calendars.html"
+    label: "December 2026 printable calendar"
+  - href: "/when-is/christmas/"
+    label: "When is Christmas 2026?"
+related: [taco-bell-christmas-day-2026-open-hours, holiday-menus-2026-every-chain-tracker, burger-king-peanuts-holiday-menu-2026-december-1]
+downloads:
+  - group: "Taco Bell December 2026 Menu Dates printables"
+    title: "Taco Bell December 2026 Menu Dates: Horchata, Plush, Flamin' Hot"
+    description: "One-page list of Taco Bell's December 2026 dates: Make It Flamin' Hot through Dec. 9, Spicy Sidekicks plush on Dec. 8 and the Horchata Freeze on Dec. 10."
+    preview: ../../../../assets/news/taco-bell-december-2026/taco-bell-december-2026-dates-list.png
+    alt: "Printable list of Taco Bell December 2026 menu dates with the Dec. 8 plush launch, Dec. 9 Flamin' Hot end and Dec. 10 horchata drinks"
+    pdf: "/news/downloads/taco-bell-december-2026/taco-bell-december-2026-dates-list.pdf"
+    png: "/news/downloads/taco-bell-december-2026/taco-bell-december-2026-dates-list.png"
+    pages: 1
+draft: false
+---
+
+**Taco Bell's Strawberry Horchata Refresca, Vanilla Spiced Horchata Refresca and a new Vanilla Spiced Horchata Freeze arrive nationwide on Thursday, Dec. 10, 2026, for a limited time, according to the Taco Bell newsroom.** Two other December dates come first: Spicy Sidekicks plush bags on Dec. 8 and the end of Make It Flamin' Hot on Dec. 9.
+
+## Taco Bell December 2026 dates in one table
+
+| Date | Item or offer | Where | Price |
+|---|---|---|---|
+| Through Fri., Dec. 4 | Live Más Open $1 Chalupa Supreme and $1 Cheesy Gordita Crunch | Virtual Game and Course Companion offers | $1 each with a $15 spend |
+| Tue., Dec. 8 | Spicy Sidekicks plush mystery bags | Participating U.S. restaurants | $14.99 per bag |
+| Through Wed., Dec. 9 | Make It Flamin' Hot customization | App, website, kiosks, restaurants, third-party delivery | Additional charge |
+| Thu., Dec. 10 | Strawberry and Vanilla Spiced Horchata Refresca, Vanilla Spiced Horchata Freeze | Nationwide | Not announced |
+| Thu., Dec. 18, 2025 (last year) | Cheesy Dipping Burritos and Steak Garlic Nacho Fries | Taco Bell | $5.49 and $4.99 |
+| Thu., Dec. 18, 2025 (last year) | Quesarito returned | Taco Bell | $4.99 |
+
+Source: Taco Bell newsroom releases dated Oct. 15, Nov. 12, Nov. 18, Nov. 20 and Nov. 30, 2026, and Dec. 11 and Dec. 17, 2025. Prices vary by location, and delivery prices may be higher.
+
+## When does the Taco Bell Horchata Freeze come out?
+
+Dec. 10, 2026, per Taco Bell's Oct. 15 release: "On December 10, the Strawberry Horchata Refresca, Vanilla Spiced Horchata Refresca, and a new Vanilla Spiced Horchata Freeze" arrive, for a limited time. The Freeze is new. The release gives no nationwide prices; the prices in it are for Live Más Café locations only, so they are left out here.
+
+## What are the Taco Bell Spicy Sidekicks plush?
+
+The Spicy Sidekicks are plush collectibles sold in mystery bags, inspired by the Mild, Hot, Fire and Diablo sauce packets. Taco Bell's Nov. 30 release says they go on sale at participating U.S. restaurants starting Dec. 8, 2026, at "$14.99* per mystery bag," while supplies last, with a limit of 5 per order.
+
+Rewards members had a separate chance on Tuesday, Dec. 1. The Rewards Tuesday Drop ran from 2 to 3 p.m. Pacific Time (PT) for an exclusive Avocado Verde Salsa Sidekick, app only, and Taco Bell said winners would be notified on or about Dec. 4.
+
+## When does Taco Bell Make It Flamin' Hot end?
+
+Dec. 9, 2026. Taco Bell's Nov. 18 release says the customization runs "from November 24 through December 9" in the app, on the website, at kiosks, in restaurants and through third-party delivery. It costs an additional charge and is available at participating locations for a limited time.
+
+## What other Taco Bell offers are running in December 2026?
+
+- **Live Más Open offers:** Taco Bell's Nov. 20 release lists Virtual Game and Course Companion offers through Dec. 4, including a $1 Chalupa Supreme and a $1 Cheesy Gordita Crunch, each with a $15 spend. The same release says the Steakhouse Boss Burrito returns nationwide "for a limited time in 2027," with no month given.
+- **Cantina carne asada test:** since Nov. 12, 2026, in Nashville and Minneapolis-St. Paul only. Taco Bell gave no price.
+
+## What did Taco Bell launch in late December 2025?
+
+In 2025, Taco Bell brought back Cheesy Dipping Burritos at $5.49 and added Steak Garlic Nacho Fries at $4.99, both from Dec. 18, per its Dec. 11, 2025 release. It also brought back the Quesarito at $4.99 from Dec. 18, 2025, and ran a $1 Quesarito Tuesday Drop on Dec. 23, 2025 for the first 30,000 Rewards members. Taco Bell has not announced a late-December 2026 launch, items leaving the menu or gift card offers.
+
+For Dec. 24-26 hours, see [whether Taco Bell is open on Christmas Day 2026](/news/taco-bell-christmas-day-2026-open-hours/). Other chains' December launches are in the [holiday menus 2026 tracker](/news/holiday-menus-2026-every-chain-tracker/), and the [Burger King Peanuts menu](/news/burger-king-peanuts-holiday-menu-2026-december-1/) started Dec. 1. Mark the dates on a [December 2026 calendar](/december-calendars.html); the date of [Christmas 2026](/when-is/christmas/) is on its own page.
+
+## Print the Taco Bell December 2026 dates
+
+The free printable puts the Dec. 4, 8, 9 and 10 dates, prices and last year's Dec. 18 launches on one US Letter page.
