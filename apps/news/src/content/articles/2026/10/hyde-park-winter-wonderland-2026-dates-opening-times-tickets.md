@@ -3,7 +3,7 @@ title: "Hyde Park Winter Wonderland 2026: Nov. 19 to Jan. 3, Opening Times"
 description: "Hyde Park Winter Wonderland 2026 opens Thursday, Nov. 19 and runs to Sunday, Jan. 3, 2027, closed Dec. 25. Day-by-day opening times and ticket slots."
 type: news
 publishedAt: "2026-10-27T21:42:00-04:00"
-updatedAt: "2026-11-14T01:14:00-05:00"
+updatedAt: "2026-12-01T19:25:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["Winter Wonderland 2026 dates", "Hyde Park Winter Wonderland opening times", "when does Winter Wonderland open 2026", "Winter Wonderland tickets 2026"]
@@ -21,7 +21,7 @@ hero:
 summary:
   - "Hyde Park Winter Wonderland 2026 is open every day from Thursday, Nov. 19, 2026 to Sunday, Jan. 3, 2027, apart from Christmas Day, according to its official website."
   - "It opens at 10 a.m. unless a date is listed with a later start; every evening it is open until 10 p.m. London time."
-  - "Entry tickets are sold in one-hour slots and are on sale now. The Tickets Guide lists entry at £1.00 Off-Peak, £5.50 Standard and £8.25 Peak."
+  - "Entry tickets are sold in one-hour slots and are on sale now. The Tickets Guide lists entry at £5.50 Standard and £8.25 Peak. The £1 Off-Peak price was a November offer, and the guide names no Off-Peak price after November."
   - "The 2026 run starts 5 days later than the 2025 run (Nov. 14) and ends 2 days later (Jan. 1, 2026 close), by our calculation from The Royal Parks."
 faq:
   - q: "When does Winter Wonderland open in 2026?"
@@ -31,7 +31,7 @@ faq:
   - q: "What time does Hyde Park Winter Wonderland close?"
     a: "The official Getting Here page says it is open until 10 p.m. every evening. Entry tickets are sold for slots from 10 a.m. to 8 p.m., with last entry at 9:30 p.m."
   - q: "Is Winter Wonderland free to enter?"
-    a: "The Tickets Guide lists Off-Peak entry at £1.00 and says Off-Peak slots are \"always free to enter (you must still book an entry ticket).\" Standard is £5.50 and Peak is £8.25. Spending £25 in one transaction when pre-booking also unlocks free entry."
+    a: "Not by default. The Tickets Guide lists Standard entry at £5.50 and Peak at £8.25. The £1.00 Off-Peak price applied Monday to Thursday throughout November, which is over, and the guide names no Off-Peak price after November. The site says entry is free when you spend over £25 online in a single transaction."
   - q: "Can you still get Preview Night tickets?"
     a: "Preview Night is on Wednesday, Nov. 18, and The Royal Parks lists its tickets as sold out."
 sources:
@@ -42,7 +42,7 @@ sources:
   - title: "Tickets Guide – Winter Wonderland"
     url: "https://hydeparkwinterwonderland.com/tickets-guide/"
     publisher: "Hyde Park Winter Wonderland"
-    date: "2026-11-14"
+    date: "2026-12-01"
   - title: "Magical Ice Kingdom presents Neverland"
     url: "https://hydeparkwinterwonderland.com/attraction/magical-ice-kingdom/"
     publisher: "Hyde Park Winter Wonderland"
@@ -50,7 +50,15 @@ sources:
   - title: "Hyde Park Winter Wonderland"
     url: "https://hydeparkwinterwonderland.com/"
     publisher: "Hyde Park Winter Wonderland"
-    date: "2026-11-14"
+    date: "2026-12-01"
+  - title: "Coaster Pass – Winter Wonderland"
+    url: "https://hydeparkwinterwonderland.com/package/coaster-pass/"
+    publisher: "Hyde Park Winter Wonderland"
+    date: "2026-12-01"
+  - title: "Santa Land Package – Winter Wonderland"
+    url: "https://hydeparkwinterwonderland.com/package/santa-land-package/"
+    publisher: "Hyde Park Winter Wonderland"
+    date: "2026-12-01"
   - title: "Hyde Park Winter Wonderland | The Royal Parks"
     url: "https://www.royalparks.org.uk/whats-on/hyde-park-winter-wonderland-0"
     publisher: "The Royal Parks"
@@ -174,17 +182,17 @@ The weekdays are our calculation from the listed dates. The 10 a.m. rows are dat
 
 The Tickets Guide describes entry tickets in one-hour slots from 10 a.m. to 8 p.m., with last entry at 9:30 p.m. Slots come in three types: Off-Peak (green), Standard (gold) and Peak (orange). The guide says Peak slots are "mostly later in the day and over weekends." We did not find a list of 2026 Peak dates.
 
-- **Off-Peak (green slots):** listed at £1.00. The Tickets Guide also says these slots are "always free to enter (you must still book an entry ticket)." The home page says Off-Peak entry is £1 every Monday to Thursday throughout November.
+- **Off-Peak (green slots):** £1.00 on Monday to Thursday throughout November, according to the home page and Tickets Guide. That offer ended with November, and the guide names no Off-Peak price after November.
 - **Standard (gold slots):** £5.50.
 - **Peak (orange slots):** £8.25, mostly later in the day and at weekends.
-- **Free entry with spend:** spending £25 in one transaction when pre-booking gives free entry.
+- **Free entry with spend:** the site says entry is free when you spend over £25 in a single transaction online.
 - **Advance prices:** available until 23:59 the day before the visit.
 
 Tickets are on sale now, according to the Tickets Guide, and are sold through its authorised partner, SeeTickets. Booking fees are included in the prices shown. We have not found 2025 prices to compare.
 
 ## What do attractions cost?
 
-The home page shows "from" prices: Coaster Pass £43.10, Explorer Pass £27.45, Santa Land Unlimited Ride Pass £27.50 and Santa Land Package (child) from £36.50. It names Gandeys K-Pop Dragon Circus, The Giant Wheel, The Ice Rink (age 3 and over), Bar Ice (new for 2026) and Ice Sculpting Workshops (age 12 and over).
+The official pass pages (Coaster Pass, Explorer Pass, Santa Land Unlimited Ride Pass and Santa Land Package) list no base price, so check the price when you book through SeeTickets. The Coaster Pass fast track is described as "worth up to £9.50 per person," and the Santa Land Time Machine carries a supplementary cost of £3 per child aged 12 and under and £4 per adult aged 13 and over. The home page names Gandeys K-Pop Dragon Circus, The Giant Wheel, The Ice Rink (age 3 and over), Bar Ice (new for 2026) and Ice Sculpting Workshops (age 12 and over).
 
 Magical Ice Kingdom presents Neverland runs Nov. 19 to Jan. 3, 10:00 to 21:00, and is for under-12s with an adult aged 18 or over. Advance prices from its page:
 
