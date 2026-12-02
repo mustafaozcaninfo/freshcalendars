@@ -122,7 +122,7 @@ Counted from the saved data, the 11-by-11 grid has 30 black squares and 91 lette
 
 The split between directions is what stands out. Every Across entry has 5 letters or fewer, so all the long entries are Down, and four of the 19 Down entries reach 7 letters. Nothing runs the full 11 squares of a row or column. The most common length is 3 letters, with 13 entries.
 
-Sunday's page has the [Nov. 29 Midi grid](/news/nyt-midi-crossword-answers-november-29-2026/) and the page for the day before has the [Nov. 28 grid](/news/nyt-midi-crossword-answers-november-28-2026/). Today's 13 entries of 3 letters are the ones to start with, and the solving rules for the Midi are on our [Midi Crossword page](/news/topic/nyt-midi-crossword/#how-it-works). A [December 2026 calendar to print](/december-calendars.html) or a [weekly calendar to print](/printable-weekly-calendar.html) can hold the week ahead.
+Sunday's page has the [Nov. 29 Midi grid](/news/nyt-midi-crossword-answers-november-29-2026/) and the page for the day before has the [Nov. 28 grid](/news/nyt-midi-crossword-answers-november-28-2026/). Tuesday's puzzle follows in the [Dec. 1 Midi grid](/news/nyt-midi-crossword-answers-december-1-2026/). Today's 13 entries of 3 letters are the ones to start with, and the solving rules for the Midi are on our [Midi Crossword page](/news/topic/nyt-midi-crossword/#how-it-works). A [December 2026 calendar to print](/december-calendars.html) or a [weekly calendar to print](/printable-weekly-calendar.html) can hold the week ahead.
 
 ## Today's NYT Midi answers (spoilers)
 

@@ -175,7 +175,7 @@ With a full-width row 8 and 44 black squares, this grid is built around its them
 
 Plan the week of solving on our [December 2026 calendar to print](/december-calendars.html) or the [printable weekly calendar](/printable-weekly-calendar.html).
 
-More puzzles for Tuesday: [Wordle](/news/wordle-hint-answer-today-december-1-2026-1991/), [Connections](/news/nyt-connections-hints-answers-december-1-2026-1269/), [Strands](/news/nyt-strands-hints-answers-december-1-2026-1003/), [Spelling Bee](/news/nyt-spelling-bee-hints-answers-december-1-2026/), [Pips](/news/nyt-pips-hints-answers-december-1-2026/), [Letter Boxed](/news/nyt-letter-boxed-answer-hints-december-1-2026/), [Contexto](/news/contexto-answer-hints-december-1-2026-1535/) and the [Mini](/news/nyt-mini-crossword-answers-december-1-2026/). Monday's grid is in our [Crossword answers for Nov. 30](/news/nyt-crossword-answers-november-30-2026/).
+More puzzles for Tuesday: [Wordle](/news/wordle-hint-answer-today-december-1-2026-1991/), [Connections](/news/nyt-connections-hints-answers-december-1-2026-1269/), [Strands](/news/nyt-strands-hints-answers-december-1-2026-1003/), [Spelling Bee](/news/nyt-spelling-bee-hints-answers-december-1-2026/), [Pips](/news/nyt-pips-hints-answers-december-1-2026/), [Letter Boxed](/news/nyt-letter-boxed-answer-hints-december-1-2026/), [Contexto](/news/contexto-answer-hints-december-1-2026-1535/) and the [Mini](/news/nyt-mini-crossword-answers-december-1-2026/). Monday's grid is in our [Crossword answers for Nov. 30](/news/nyt-crossword-answers-november-30-2026/), and Wednesday's in the [Crossword answers for Dec. 2](/news/nyt-crossword-answers-december-2-2026/).
 
 ## Today's NYT Crossword answers (spoilers)
 
