@@ -3,7 +3,7 @@ title: "UIL State Championship Schedule 2026: 12 Finals Dec. 16-19"
 description: "The University Interscholastic League (UIL) plays 12 Texas football state finals Dec. 16-19 at AT&T Stadium. Every kickoff in CT and ET, plus a printable."
 type: news
 publishedAt: "2026-11-08T22:50:00-05:00"
-updatedAt: "2026-11-14T15:32:00-05:00"
+updatedAt: "2026-12-02T01:20:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["uil state championship schedule 2026", "uil football state championship 2026", "uil state championship tickets 2026", "texas high school football state championship 2026"]
@@ -22,11 +22,13 @@ hero:
 summary:
   - "The University Interscholastic League (UIL) lists its 12 football state championship games, classes 1A to 6A, Wednesday to Saturday, Dec. 16-19, 2026, at AT&T Stadium in Arlington."
   - "Each day has three games: Wednesday at 11 a.m., 2 p.m. and 7 p.m., and Thursday to Saturday at 11 a.m., 3 p.m. and 7 p.m., local time at the stadium."
-  - "Tickets are $20 for the public and $15 with a participating-school code, sold through SeatGeek; none are sold at the stadium."
+  - "UIL's state championship page lists tickets at $23 per day through SeatGeek, while its spectator page still shows $20 for the public and $15 with a school code; none are sold at the stadium."
   - "All 12 games are free on participating television stations and the streaming platforms of Nexstar Media and Mission Broadcasting, and no matchup is set yet."
 faq:
   - q: "Where can fans watch the UIL football state championships?"
     a: "UIL says all 12 games are free through participating television stations and digital platforms run by Nexstar Media and Mission Broadcasting, and availability varies by market. Its page lists CW33+ for Dallas, CW39+ for Houston and eL+ for Lubbock, among others."
+  - q: "How much are UIL state championship tickets in 2026?"
+    a: "UIL's state championship page lists \"Tickets $23\" under each day, Dec. 16, 17, 18 and 19, linked to SeatGeek. Its spectator information page still lists $20 for the general public and $15 with a participating-school code, so the two UIL pages differ. A ticket is good for all games on that day."
   - q: "Can fans buy tickets at AT&T Stadium on game day?"
     a: "No. UIL says tickets will not be sold onsite and no ticket offices will be open on the day of the games."
   - q: "What time zone are the kickoff times in?"
@@ -37,7 +39,7 @@ sources:
   - title: "Football State Championships"
     url: "https://www.uiltexas.org/football/state"
     publisher: "University Interscholastic League"
-    date: "2026-11-14"
+    date: "2026-12-02"
   - title: "Football"
     url: "https://www.uiltexas.org/football"
     publisher: "University Interscholastic League"
@@ -45,7 +47,7 @@ sources:
   - title: "Football State Championships Spectator Information"
     url: "https://www.uiltexas.org/football/state/football-state-championships-spectator-information"
     publisher: "University Interscholastic League"
-    date: "2026-11-14"
+    date: "2026-12-02"
   - title: "2026 UIL Football State Championships: Where to Watch"
     url: "https://www.uiltexas.org/football/state/football-state-championships-broadcast-information"
     publisher: "University Interscholastic League"
@@ -71,7 +73,7 @@ assets:
     group: uil-football-state-championships-2026
     title: "UIL Football State Championships 2026 Game Schedule"
     subtitle: "AT&T Stadium, Arlington, Dec. 16-19"
-    note: "Source: University Interscholastic League, Football State Championships page, read Nov. 14, 2026. The page prints no time zone; times are read as Central Time at the stadium and Eastern Time is computed by Fresh Calendars."
+    note: "Source: University Interscholastic League, Football State Championships page, read Dec. 2, 2026. The page prints no time zone; times are read as Central Time at the stadium and Eastern Time is computed by Fresh Calendars."
     description: "Printable schedule of the 12 UIL football state championship games, Dec. 16-19, 2026, with Eastern and Central times and blank team lines."
     alt: "Printable schedule of the 12 UIL football state championship games at AT&T Stadium with Eastern and Central times and blank lines for the teams"
     data:
@@ -93,7 +95,6 @@ assets:
       fill: { title: "Matchups once the playoffs are done", labels: ["Wednesday and Thursday matchups", "Friday and Saturday matchups", "Where I am watching"] }
       unconfirmed:
         - { label: "Matchups in all 12 games", why: "not yet decided; the playoffs began Nov. 12" }
-        - { label: "SeatGeek ticket sale start date", why: "not yet announced" }
 downloads:
   - group: "UIL Football State Championships 2026 Game Schedule printables"
     title: "UIL Football State Championships 2026 Game Schedule"
@@ -146,10 +147,12 @@ District certification is listed for Nov. 7. Week Three overlaps the Thanksgivin
 
 ## UIL state championship tickets 2026
 
-UIL says tickets are sold through SeatGeek "once available", and the sale start date is not yet announced. Its spectator page lists two prices:
+As of Dec. 2, 2026, UIL's state championship page shows "Tickets $23" under each day's heading (Wed., Dec. 16, Thu., Dec. 17, Fri., Dec. 18 and Sat., Dec. 19), each linked to SeatGeek. UIL's spectator information page lists different prices:
 
 - General public: $20.
 - Participating school: $15, which needs a code from a participating school once the team qualifies.
+
+The two UIL pages do not match, so check the price on the SeatGeek listing before you buy. UIL gives no fee or on-sale date.
 
 UIL also says tickets will not be sold onsite and no ticket offices will be open on game days. A ticket is good for all games on that day, with no re-entry, and every spectator age 1 and up needs one. All seating is general admission. Tickets are digital only: they must be shown on a mobile device, and paper or printed-at-home tickets are not accepted at the gates.
 
@@ -163,7 +166,7 @@ UIL's spectator page lists these game-day details:
 | Parking lots | Open 1.5 hours before the first game of the day |
 | Parking price | $25 per vehicle, $50 per bus, credit card only |
 | Parking purchase | On event day only, not in advance |
-| Payments | Food, drink, parking and retail are cashless |
+| Payments | Food, drink, parking and retail are cashless; major credit and debit cards and mobile pay are accepted |
 | Bags | Clear bag policy applies; fans are searched and pass metal detectors |
 
 ## How to watch the UIL football state championships
