@@ -3,7 +3,7 @@ title: "NBA Cup 2026 Schedule: Oct. 30 to Dec. 11 Final in Indianapolis"
 description: "The NBA Cup 2026 runs Oct. 30 to Dec. 11, with the final at Hinkle Fieldhouse in Indianapolis. Group Play dates, knockout rounds and a printable schedule."
 type: explainer
 publishedAt: "2026-10-25T20:18:00-04:00"
-updatedAt: "2026-10-26T14:00:00-04:00"
+updatedAt: "2026-12-01T23:35:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["NBA Cup 2026 schedule", "Emirates NBA Cup 2026", "NBA Cup final 2026 date", "NBA Cup Nights"]
@@ -16,24 +16,24 @@ assets:
   printable:
     slug: nba-cup-2026-schedule
     group: nba-cup-2026
-    title: "NBA Cup 2026 Schedule"
-    subtitle: "Group Play, Knockout Rounds and the Dec. 11 final"
-    layout: timeline
-    rows:
-      - ["Fri., Oct. 30", "Group Play begins: Knicks at 76ers 7:30 p.m. ET, Lakers at Warriors 10 p.m. ET (Prime Video)"]
-      - ["Fri., Nov. 6", "Group Play (Cup Night)"]
-      - ["Fri., Nov. 13", "Group Play (Cup Night)"]
-      - ["Fri., Nov. 20", "Group Play (Cup Night)"]
-      - ["Tue., Nov. 24", "Group Play, two games on NBC and Peacock"]
-      - ["Wed., Nov. 25", "Group Play, three games, day before Thanksgiving"]
-      - ["Fri., Nov. 27", "Group Play ends (Cup Night)"]
-      - ["Fri., Dec. 4 to Sat., Dec. 5", "Quarterfinals in NBA team markets"]
-      - ["Tue., Dec. 8 and/or Wed., Dec. 9", "Semifinals"]
-      - ["Fri., Dec. 11", "Championship, Hinkle Fieldhouse, Indianapolis"]
-    note: "Source: National Basketball Association (NBA), NBA.com and NBA Communications. National TV: Prime on Fridays, NBC on Nov. 24, ESPN on Nov. 25."
-    inkSaver: true
-    description: "Every date of the Emirates NBA Cup 2026, from Group Play on Oct. 30 to the Dec. 11 Championship in Indianapolis, with weekdays."
-    alt: "Printable NBA Cup 2026 schedule timeline from Group Play on Oct. 30 to the Championship on Dec. 11"
+    title: "NBA Cup 2026 Knockout Schedule"
+    subtitle: "Quarterfinal matchups, semifinals and the Dec. 11 Championship in ET, CT and PT"
+    kit: watch-guide
+    note: "Source: NBA.com, Emirates NBA Cup key dates and schedule (updated Dec. 1, 2026). Hosts: see the story; Dec. 5 hosts not confirmed."
+    description: "The Emirates NBA Cup 2026 quarterfinals, semifinals and Dec. 11 Championship in ET, CT and PT, with a pick box for each game."
+    alt: "Printable NBA Cup 2026 knockout schedule with quarterfinal matchups, semifinals and the Championship"
+    data:
+      pick: "Watching?"
+      events:
+        - { start: "2026-12-04T19:00-05:00", title: "Philadelphia 76ers vs. Atlanta Hawks (quarterfinal)", channel: "Prime Video", airing: live, src: 4, quote: "Dec. 4: \"Philadelphia 76ers vs. Atlanta Hawks\" 7 p.m. ET, Prime Video" }
+        - { start: "2026-12-04T21:30-05:00", title: "San Antonio Spurs vs. Dallas Mavericks (quarterfinal)", channel: "Prime Video", airing: live, src: 4, quote: "Dec. 4: San Antonio Spurs vs. Dallas Mavericks (9:30 p.m. ET, Prime Video)" }
+        - { start: "2026-12-05T19:30-05:00", title: "Boston Celtics vs. Detroit Pistons (quarterfinal)", channel: "Prime Video", airing: live, src: 4, quote: "Dec. 5: Boston Celtics vs. Detroit Pistons (7:30 p.m. ET, Prime Video)" }
+        - { start: "2026-12-05T22:00-05:00", title: "Memphis Grizzlies vs. Portland Trail Blazers (quarterfinal)", channel: "Prime Video", airing: live, src: 4, quote: "Dec. 5: Memphis Grizzlies vs. Portland Trail Blazers (10 p.m. ET, Prime Video)" }
+        - { date: "2026-12-08", time: TBA, title: "Semifinal 1", channel: "Prime Video", src: 4, quote: "Dec. 8: Semifinal 1 (Time TBD, Prime Video)" }
+        - { date: "2026-12-08", time: TBA, title: "Semifinal 2", channel: "Prime Video", src: 4, quote: "Dec. 8: Semifinal 2 (Time TBD, Prime Video)" }
+        - { start: "2026-12-11T20:00-05:00", title: "Emirates NBA Cup Championship, Hinkle Fieldhouse", channel: "Prime Video", airing: live, src: 4, quote: "Dec. 11: Emirates NBA Cup Championship (8 p.m. ET, Prime Video)" }
+      unconfirmed:
+        - { label: "Semifinal times", why: "NBA.com lists them as time to be determined; Cup 101 allows Dec. 8 and/or Dec. 9" }
 hero:
   src: ../../../../assets/news/nba-cup-2026-schedule-dates-group-play-knockouts-final-indianapolis/nba-cup-2026-schedule-dates-group-play-knockouts-final-indianapolis.webp
   alt: "NBA Cup 2026 final at Hinkle Fieldhouse: the arched roof and empty court of the historic Indianapolis arena"
@@ -47,7 +47,8 @@ hero:
 summary:
   - "The Emirates NBA Cup 2026 begins Fri., Oct. 30 and ends Fri., Dec. 11 with the Championship at Hinkle Fieldhouse in Indianapolis, according to NBA.com."
   - "Group Play has seven dates: Fridays Oct. 30, Nov. 6, 13, 20 and 27, plus Tue., Nov. 24 and Wed., Nov. 25."
-  - "Quarterfinals are Dec. 4 and 5 in NBA team markets, and the semifinals are Dec. 8 and/or Dec. 9. Prime Video presents all seven Knockout Round games."
+  - "The quarterfinals are set: 76ers vs. Hawks and Spurs vs. Mavericks on Fri., Dec. 4, Celtics vs. Pistons and Grizzlies vs. Trail Blazers on Sat., Dec. 5, all on Prime Video."
+  - "NBA.com lists the semifinals on Dec. 8 with times to be determined, and the Championship on Fri., Dec. 11 at 8 p.m. ET at Hinkle Fieldhouse."
 faq:
   - q: "When does the NBA Cup 2026 start?"
     a: "Group Play begins on Fri., Oct. 30, 2026, according to NBA.com."
@@ -57,8 +58,12 @@ faq:
     a: "NBA Communications describes Cup Nights as 60 games on every Friday from Oct. 30 through Nov. 27."
   - q: "Which network shows the NBA Cup knockout games?"
     a: "NBA Communications says Prime Video will present all seven games in the Knockout Rounds, including the two semifinals and the Championship."
-  - q: "What time are the NBA Cup games?"
-    a: "Opening night, Fri., Oct. 30, is a Prime Video doubleheader: New York at Philadelphia at 7:30 p.m. ET and the Los Angeles Lakers at Golden State at 10 p.m. ET, NBA.com says. Check NBA.com for other tip times."
+  - q: "What time are the NBA Cup quarterfinals?"
+    a: "NBA.com lists 76ers vs. Hawks at 7 p.m. ET and Spurs vs. Mavericks at 9:30 p.m. ET on Fri., Dec. 4, then Celtics vs. Pistons at 7:30 p.m. ET and Grizzlies vs. Trail Blazers at 10 p.m. ET on Sat., Dec. 5, all on Prime Video."
+  - q: "What time are the NBA Cup semifinals and final?"
+    a: "NBA.com lists both semifinals on Dec. 8 with times to be determined, on Prime Video. The Championship is Fri., Dec. 11 at 8 p.m. ET (7 p.m. CT, 5 p.m. PT) at Hinkle Fieldhouse."
+  - q: "Where are the NBA Cup quarterfinals played?"
+    a: "The team with the best Group Play record hosts the wild card team, per NBA Cup 101. The Spurs and 76ers team sites show Dallas hosting the Spurs and Atlanta hosting the 76ers on Dec. 4. The hosts of the Dec. 5 games are not confirmed in the sources we used."
 sources:
   - title: "Group Play schedule for Emirates NBA Cup 2026 revealed"
     url: "https://www.nba.com/news/2026-nba-cup-group-play-schedule-announced"
@@ -71,6 +76,20 @@ sources:
     url: "https://pr.nba.com/2026-27-nba-regular-season-schedule/"
     publisher: "NBA Communications"
     date: "2026-08-13"
+  - title: "Emirates NBA Cup: Key dates and schedule"
+    url: "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule"
+    publisher: "NBA.com"
+    date: "2026-12-01"
+  - title: "Emirates NBA Cup 101: Rules, format and how it works"
+    url: "https://www.nba.com/news/nba-cup-101"
+    publisher: "NBA.com"
+    date: "2026-11-28"
+  - title: "San Antonio Spurs schedule"
+    url: "https://www.nba.com/spurs"
+    publisher: "NBA.com"
+  - title: "Philadelphia 76ers schedule"
+    url: "https://www.nba.com/sixers"
+    publisher: "NBA.com"
   - title: "2026-27 schedule announced"
     url: "https://www.nba.com/news/2026-27-schedule-announced"
     publisher: "NBA.com"
@@ -83,32 +102,39 @@ internalLinks:
     label: "When is Thanksgiving?"
 related: [golden-state-warriors-schedule-november-2026-game-times-tv-nba-cup-printable, 76ers-schedule-november-2026-game-times-tv-nba-cup-printable, knicks-schedule-november-2026-game-times-tv-nba-cup-printable]
 downloads:
-  - group: "NBA Cup 2026 Schedule printables"
-    title: "NBA Cup 2026 Schedule"
-    description: "Every date of the Emirates NBA Cup 2026, from Group Play on Oct. 30 to the Dec. 11 Championship in Indianapolis, with weekdays."
+  - group: "NBA Cup 2026 Knockout Schedule printables"
+    title: "NBA Cup 2026 Knockout Schedule"
+    description: "The Emirates NBA Cup 2026 quarterfinals, semifinals and Dec. 11 Championship in ET, CT and PT, with a pick box for each game."
     preview: ../../../../assets/news/nba-cup-2026/nba-cup-2026-schedule.png
-    alt: "Printable NBA Cup 2026 schedule timeline from Group Play on Oct. 30 to the Championship on Dec. 11"
+    alt: "Printable NBA Cup 2026 knockout schedule with quarterfinal matchups, semifinals and the Championship"
     pdf: "/news/downloads/nba-cup-2026/nba-cup-2026-schedule.pdf"
     png: "/news/downloads/nba-cup-2026/nba-cup-2026-schedule.png"
-    pages: 1
-  - group: "NBA Cup 2026 Schedule printables"
-    title: "NBA Cup 2026 Schedule (ink saver)"
-    description: "Every date of the Emirates NBA Cup 2026, from Group Play on Oct. 30 to the Dec. 11 Championship in Indianapolis, with weekdays. Ink-saver version."
-    preview: ../../../../assets/news/nba-cup-2026/nba-cup-2026-schedule-ink.png
-    alt: "Printable NBA Cup 2026 schedule timeline from Group Play on Oct. 30 to the Championship on Dec. 11, ink-saver version"
-    pdf: "/news/downloads/nba-cup-2026/nba-cup-2026-schedule-ink.pdf"
-    png: "/news/downloads/nba-cup-2026/nba-cup-2026-schedule-ink.png"
     pages: 1
 draft: false
 ---
 
 **The Emirates NBA Cup 2026 begins on Fri., Oct. 30 and concludes on Fri., Dec. 11 with the Championship at Hinkle Fieldhouse in Indianapolis, according to the National Basketball Association (NBA).** NBA.com says the competition "begins on Oct. 30 and concludes Dec. 11 with the Emirates NBA Cup 2026 Championship." Opening night is a Prime Video doubleheader: the New York Knicks at the Philadelphia 76ers at 7:30 p.m. Eastern Time (ET) and the Los Angeles Lakers at the Golden State Warriors at 10 p.m. ET.
 
-This page puts every round on one dated table with its weekday and the network facts the league has confirmed. A one-page printable of the same dates is further down.
+## NBA Cup 2026 quarterfinal schedule and matchups
+
+NBA.com's key-dates page, updated Dec. 1, 2026, lists the four quarterfinals, all on Prime Video. Matchups are worded as NBA.com lists them, and the first-named team is not necessarily the host. Per the NBA's Cup 101 rules, the team with the best Group Play record in each pairing hosts the wild card team.
+
+| Date | Matchup | Host | ET | CT | PT |
+|---|---|---|---|---|---|
+| Fri., Dec. 4 | Philadelphia 76ers vs. Atlanta Hawks | Atlanta (76ers' team site: away) | 7 p.m. | 6 p.m. | 4 p.m. |
+| Fri., Dec. 4 | San Antonio Spurs vs. Dallas Mavericks | Dallas (Spurs' team site: away) | 9:30 p.m. | 8:30 p.m. | 6:30 p.m. |
+| Sat., Dec. 5 | Boston Celtics vs. Detroit Pistons | Not confirmed | 7:30 p.m. | 6:30 p.m. | 4:30 p.m. |
+| Sat., Dec. 5 | Memphis Grizzlies vs. Portland Trail Blazers | Not confirmed | 10 p.m. | 9 p.m. | 7 p.m. |
+
+The semifinals follow on Tuesday, Dec. 8: NBA.com lists Semifinal 1 and Semifinal 2 on Prime Video, time to be determined (TBD). Cup 101 says they are played "Tuesday, Dec. 8 and/or Wednesday, Dec. 9" at the home arena of the higher-seeded team in each conference. The Championship is Friday, Dec. 11 at 8 p.m. ET (7 p.m. CT, 5 p.m. PT) at Hinkle Fieldhouse, and it does not count in regular-season records.
+
+Quarterfinal losers in each conference play each other in a regular-season game on Dec. 7, 9 or 10, per Cup 101; the date is not yet set.
+
+Every round has a dated row below, with its weekday and the network facts the league has confirmed. A one-page printable of the same dates is further down.
 
 ## What are the NBA Cup 2026 dates?
 
-NBA.com lists Group Play on Oct. 30 and on Nov. 6, 13, 20, 24, 25 and 27. The Quarterfinals are Dec. 4 and 5, the semifinals are Dec. 8 and/or Dec. 9, and the Championship is on Friday, Dec. 11. The weekdays below are our own calculation from those dates.
+NBA.com lists Group Play on Oct. 30 and on Nov. 6, 13, 20, 24, 25 and 27. The Quarterfinals are Dec. 4 and 5, the semifinals are Dec. 8 (Cup 101 allows Dec. 8 and/or Dec. 9), and the Championship is on Friday, Dec. 11. The weekdays below are our own calculation from those dates.
 
 | Round | Date | Weekday | What the NBA says |
 |---|---|---|---|
@@ -119,11 +145,11 @@ NBA.com lists Group Play on Oct. 30 and on Nov. 6, 13, 20, 24, 25 and 27. The Qu
 | Group Play | Nov. 24 | Tuesday | NBC and Peacock air two Group Play games |
 | Group Play | Nov. 25 | Wednesday | Three Group Play games, the day before Thanksgiving |
 | Group Play | Nov. 27 | Friday | A Cup Night; last Group Play date |
-| Quarterfinals | Dec. 4 and 5 | Friday and Saturday | Played in NBA team markets |
-| Semifinals | Dec. 8 and/or Dec. 9 | Tuesday and/or Wednesday | On Prime Video |
-| Championship | Dec. 11 | Friday | Hinkle Fieldhouse, Indianapolis; on Prime Video |
+| Quarterfinals | Dec. 4 and 5 | Friday and Saturday | Four games on Prime Video; matchups listed near the top |
+| Semifinals | Dec. 8 (rules allow Dec. 8 and/or Dec. 9) | Tuesday | Times TBD; on Prime Video |
+| Championship | Dec. 11 | Friday | 8 p.m. ET; Hinkle Fieldhouse, Indianapolis; on Prime Video |
 
-NBA.com gives the semifinal date as "Dec. 8 and/or Dec. 9", so the split between the two nights is not in the sources we used.
+NBA.com's key-dates page lists both semifinals on Dec. 8; its Cup 101 rules page says "Dec. 8 and/or Dec. 9".
 
 ## What are Cup Nights?
 
@@ -133,7 +159,7 @@ The Nov. 25 date sits on the day before Thanksgiving, which falls on Thursday, N
 
 ## How are the groups set?
 
-NBA.com says all 30 teams "have been randomly drawn into groups of five within their conference," based on 2025-26 records. This page does not list the groups, since we did not copy them from the league's page. Group Play has 60 games in total, according to NBA.com's schedule article.
+NBA.com says all 30 teams "have been randomly drawn into groups of five within their conference," based on 2025-26 records. The groups are not listed here, since we did not copy them from the league's page. Group Play has 60 games in total, according to NBA.com's schedule article.
 
 ## Where can I watch the NBA Cup games?
 
@@ -156,6 +182,6 @@ Other Group Play games air on local and regional channels and NBA League Pass. C
 
 ## Is there a printable NBA Cup 2026 schedule?
 
-Yes. The one-page timeline lists all ten dates or date ranges from Oct. 30 to Dec. 11, with weekdays. Pin it beside the [November 2026 printable calendar](/november-calendars.html) and the [December 2026 printable calendar](/december-calendars.html) to see where the Cup falls among other plans.
+Yes. The one-page timeline lists the dates from Oct. 30 to Dec. 11, with weekdays and the knockout matchups. Pin it beside the [November 2026 printable calendar](/november-calendars.html) and the [December 2026 printable calendar](/december-calendars.html) to see where the Cup falls among other plans.
 
 If you follow other sports this fall, the [Monday Night Football schedule](/news/monday-night-football-tonight-cowboys-eagles-mnf-schedule-2026/) lists the Monday games through Jan. 4, 2027, and the [World Series 2026 schedule](/news/world-series-2026-schedule-game-times-tv-channel/) has the baseball dates. The [College Football Playoff rankings schedule](/news/college-football-playoff-rankings-2026-schedule-dates-times/) covers the college season.
