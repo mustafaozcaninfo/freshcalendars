@@ -1,0 +1,1144 @@
+{
+ "editor": "Will Shortz",
+ "publicationDate": "2026-12-02",
+ "constructors": [
+  "Vasu Seralathan"
+ ],
+ "width": 15,
+ "height": 15,
+ "cells": [
+  "S",
+  "C",
+  "O",
+  "W",
+  "L",
+  null,
+  "T",
+  "B",
+  "A",
+  "R",
+  null,
+  "U",
+  "C",
+  "S",
+  "D",
+  "A",
+  "R",
+  "N",
+  "I",
+  "E",
+  null,
+  "R",
+  "I",
+  "D",
+  "E",
+  null,
+  "N",
+  "O",
+  "O",
+  "R",
+  "L",
+  "A",
+  "U",
+  "N",
+  "D",
+  "R",
+  "Y",
+  "D",
+  "A",
+  "Y",
+  null,
+  "H",
+  "O",
+  "L",
+  "D",
+  "T",
+  "B",
+  "S",
+  null,
+  "O",
+  "B",
+  "I",
+  "E",
+  null,
+  null,
+  "O",
+  "A",
+  "T",
+  "E",
+  "R",
+  null,
+  null,
+  null,
+  "Q",
+  "U",
+  "I",
+  "T",
+  "T",
+  "I",
+  "N",
+  "G",
+  "T",
+  "I",
+  "M",
+  "E",
+  "C",
+  "O",
+  "S",
+  "E",
+  "T",
+  "S",
+  null,
+  null,
+  "M",
+  "A",
+  "D",
+  "S",
+  "E",
+  "N",
+  null,
+  "A",
+  "P",
+  "E",
+  "D",
+  null,
+  null,
+  null,
+  "M",
+  "A",
+  "D",
+  "E",
+  null,
+  "S",
+  "O",
+  "S",
+  "R",
+  "E",
+  "M",
+  null,
+  "M",
+  "A",
+  "I",
+  "L",
+  "M",
+  "A",
+  "N",
+  null,
+  "H",
+  "A",
+  "L",
+  "S",
+  "R",
+  "I",
+  null,
+  "A",
+  "D",
+  "D",
+  "S",
+  null,
+  null,
+  null,
+  "I",
+  "O",
+  "T",
+  "A",
+  null,
+  "A",
+  "N",
+  "D",
+  "R",
+  "E",
+  "I",
+  null,
+  null,
+  "E",
+  "A",
+  "R",
+  "T",
+  "H",
+  "Y",
+  "P",
+  "L",
+  "A",
+  "Y",
+  "I",
+  "N",
+  "G",
+  "C",
+  "A",
+  "R",
+  "D",
+  "S",
+  null,
+  null,
+  null,
+  "L",
+  "O",
+  "R",
+  "N",
+  "E",
+  null,
+  null,
+  "A",
+  "S",
+  "I",
+  "F",
+  null,
+  "F",
+  "E",
+  "E",
+  "A",
+  "V",
+  "I",
+  "A",
+  null,
+  "R",
+  "E",
+  "D",
+  "H",
+  "E",
+  "R",
+  "R",
+  "I",
+  "N",
+  "G",
+  "T",
+  "E",
+  "E",
+  "M",
+  null,
+  "F",
+  "L",
+  "E",
+  "E",
+  null,
+  "E",
+  "A",
+  "S",
+  "Y",
+  "A",
+  "O",
+  "R",
+  "S",
+  "O",
+  null,
+  "K",
+  "I",
+  "T",
+  "S",
+  null,
+  "E",
+  "T",
+  "H",
+  "A",
+  "N"
+ ],
+ "clues": [
+  {
+   "direction": "Across",
+   "label": "1",
+   "text": "Pull a face",
+   "cells": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "6",
+   "text": "Lift type",
+   "cells": [
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "10",
+   "text": "La Jolla campus, for short",
+   "cells": [
+    11,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "14",
+   "text": "Schwarzenegger, familiarly",
+   "cells": [
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "15",
+   "text": "Lift",
+   "cells": [
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "16",
+   "text": "Former queen of Jordan",
+   "cells": [
+    26,
+    27,
+    28,
+    29
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "17",
+   "text": "*Crimson Tide occasion",
+   "cells": [
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "19",
+   "text": "Wrestling move",
+   "cells": [
+    41,
+    42,
+    43,
+    44
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "20",
+   "text": "\"Stupid Pet Tricks\" network",
+   "cells": [
+    45,
+    46,
+    47
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "21",
+   "text": "Stage props?",
+   "cells": [
+    49,
+    50,
+    51,
+    52
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "22",
+   "text": "Cowboy movie, in old slang",
+   "cells": [
+    55,
+    56,
+    57,
+    58,
+    59
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "23",
+   "text": "*Maroon 5, for many",
+   "cells": [
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "26",
+   "text": "Some mathematical subdivisions",
+   "cells": [
+    75,
+    76,
+    77,
+    78,
+    79,
+    80
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "29",
+   "text": "Michael who played Mr. Blonde in \"Reservoir Dogs\"",
+   "cells": [
+    83,
+    84,
+    85,
+    86,
+    87,
+    88
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "30",
+   "text": "Mirrored",
+   "cells": [
+    90,
+    91,
+    92,
+    93
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "31",
+   "text": "\"What Was I ___ For?\" (2023 Billie Eilish hit )",
+   "cells": [
+    97,
+    98,
+    99,
+    100
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "32",
+   "text": "Signal spotted by a rescue plane, perhaps",
+   "cells": [
+    102,
+    103,
+    104
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "34",
+   "text": "Dream stage, for short",
+   "cells": [
+    105,
+    106,
+    107
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "35",
+   "text": "*One bearing a scarlet letter",
+   "cells": [
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "38",
+   "text": "Rogue A.I. of sci-fi",
+   "cells": [
+    117,
+    118,
+    119
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "39",
+   "text": "Title of respect",
+   "cells": [
+    120,
+    121,
+    122
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "40",
+   "text": "Performs a simple operation",
+   "cells": [
+    124,
+    125,
+    126,
+    127
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "41",
+   "text": "Smidgen",
+   "cells": [
+    131,
+    132,
+    133,
+    134
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "42",
+   "text": "Peace Nobelist Sakharov",
+   "cells": [
+    136,
+    137,
+    138,
+    139,
+    140,
+    141
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "44",
+   "text": "Coarse, as humor",
+   "cells": [
+    144,
+    145,
+    146,
+    147,
+    148,
+    149
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "46",
+   "text": "*Jack Ruby and others",
+   "cells": [
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "49",
+   "text": "TV producer Michaels",
+   "cells": [
+    165,
+    166,
+    167,
+    168,
+    169
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "50",
+   "text": "\"Dream on!\"",
+   "cells": [
+    172,
+    173,
+    174,
+    175
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "51",
+   "text": "Charge",
+   "cells": [
+    177,
+    178,
+    179
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "54",
+   "text": "Reebok competitor",
+   "cells": [
+    180,
+    181,
+    182,
+    183
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "55",
+   "text": "Misleading thing in a mystery novel ... or a hint to what's misleading in each of this puzzle's starred clues",
+   "cells": [
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "58",
+   "text": "Overflow (with)",
+   "cells": [
+    195,
+    196,
+    197,
+    198
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "59",
+   "text": "Take off",
+   "cells": [
+    200,
+    201,
+    202,
+    203
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "60",
+   "text": "Class below you, perhaps",
+   "cells": [
+    205,
+    206,
+    207,
+    208,
+    209
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "61",
+   "text": "\"___ I thought\"",
+   "cells": [
+    210,
+    211,
+    212,
+    213
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "62",
+   "text": "D.I.Y. sets",
+   "cells": [
+    215,
+    216,
+    217,
+    218
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "63",
+   "text": "One of the Coen brothers",
+   "cells": [
+    220,
+    221,
+    222,
+    223,
+    224
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "1",
+   "text": "Brine component",
+   "cells": [
+    0,
+    15,
+    30,
+    45
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "2",
+   "text": "Grouse",
+   "cells": [
+    1,
+    16,
+    31,
+    46
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "3",
+   "text": "Big burden",
+   "cells": [
+    2,
+    17,
+    32,
+    47
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "4",
+   "text": "Take the cup",
+   "cells": [
+    3,
+    18,
+    33
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "5",
+   "text": "Showed the door",
+   "cells": [
+    4,
+    19,
+    34,
+    49,
+    64,
+    79
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "6",
+   "text": "Words of encouragement",
+   "cells": [
+    6,
+    21,
+    36,
+    51,
+    66
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "7",
+   "text": "Bathroom fixture",
+   "cells": [
+    7,
+    22,
+    37,
+    52,
+    67
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "8",
+   "text": "Inits. in fair hiring",
+   "cells": [
+    8,
+    23,
+    38
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "9",
+   "text": "\"Star Wars: The Last Jedi\" character hidden as a child on the planet Jakku",
+   "cells": [
+    9,
+    24,
+    39
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "10",
+   "text": "Knocks the lid off?",
+   "cells": [
+    11,
+    26,
+    41,
+    56,
+    71,
+    86
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "11",
+   "text": "Certain childhood \"vaccine\"",
+   "cells": [
+    12,
+    27,
+    42,
+    57,
+    72,
+    87,
+    102,
+    117,
+    132,
+    147
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "12",
+   "text": "Swear words?",
+   "cells": [
+    13,
+    28,
+    43,
+    58,
+    73,
+    88,
+    103,
+    118,
+    133,
+    148
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "13",
+   "text": "Pioneering figure in G-funk",
+   "cells": [
+    14,
+    29,
+    44,
+    59,
+    74
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "18",
+   "text": "Leading stat for Aaron Judge in 2024",
+   "cells": [
+    35,
+    50,
+    65,
+    80
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "22",
+   "text": "Nash who wrote \"Children aren't happy with nothing to ignore, / And that's what parents were created for\"",
+   "cells": [
+    55,
+    70,
+    85,
+    100,
+    115
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "23",
+   "text": "Math proof mic drop, essentially",
+   "cells": [
+    63,
+    78,
+    93
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "24",
+   "text": "Jum'ah prayer leader",
+   "cells": [
+    68,
+    83,
+    98,
+    113
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "25",
+   "text": "Bupkis",
+   "cells": [
+    69,
+    84,
+    99,
+    114
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "26",
+   "text": "Lincoln and Ford",
+   "cells": [
+    75,
+    90,
+    105,
+    120
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "27",
+   "text": "Met someone?",
+   "cells": [
+    76,
+    91,
+    106,
+    121,
+    136,
+    151,
+    166,
+    181,
+    196,
+    211
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "28",
+   "text": "Institutions of higher learning, in two senses?",
+   "cells": [
+    77,
+    92,
+    107,
+    122,
+    137,
+    152,
+    167,
+    182,
+    197,
+    212
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "31",
+   "text": "Org. for the New York Red Bulls",
+   "cells": [
+    97,
+    112,
+    127
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "33",
+   "text": "Knock it out of the park",
+   "cells": [
+    104,
+    119,
+    134,
+    149
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "35",
+   "text": "Kondo or Curie",
+   "cells": [
+    109,
+    124,
+    139,
+    154,
+    169
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "36",
+   "text": "Mideast's Gulf of ___",
+   "cells": [
+    110,
+    125,
+    140,
+    155
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "37",
+   "text": "Groovy \"gotcha\"",
+   "cells": [
+    111,
+    126,
+    141,
+    156
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "41",
+   "text": "Dodger's point of no return, in brief?",
+   "cells": [
+    131,
+    146,
+    161
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "43",
+   "text": "Sluggard's opposite",
+   "cells": [
+    138,
+    153,
+    168,
+    183,
+    198,
+    213
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "44",
+   "text": "Indigenous tribe with a namesake lake",
+   "cells": [
+    144,
+    159,
+    174,
+    189
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "45",
+   "text": "Like many premium apps",
+   "cells": [
+    145,
+    160,
+    175,
+    190,
+    205,
+    220
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "46",
+   "text": "Philosopher who lent his name to an \"ideal\"",
+   "cells": [
+    150,
+    165,
+    180,
+    195,
+    210
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "47",
+   "text": "R.O.T.C. participant",
+   "cells": [
+    157,
+    172,
+    187,
+    202,
+    217
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "48",
+   "text": "Certain hardwood trees",
+   "cells": [
+    158,
+    173,
+    188,
+    203,
+    218
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "51",
+   "text": "\"Go ___!\"",
+   "cells": [
+    177,
+    192,
+    207,
+    222
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "52",
+   "text": "Noted Celtic singer",
+   "cells": [
+    178,
+    193,
+    208,
+    223
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "53",
+   "text": "Jennifer who wrote \"The Candy House\"",
+   "cells": [
+    179,
+    194,
+    209,
+    224
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "55",
+   "text": "Inits. in the MAHA movement",
+   "cells": [
+    185,
+    200,
+    215
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "56",
+   "text": "Old Testament judge at Shiloh",
+   "cells": [
+    186,
+    201,
+    216
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "57",
+   "text": "Double-crosser",
+   "cells": [
+    191,
+    206,
+    221
+   ]
+  }
+ ]
+}

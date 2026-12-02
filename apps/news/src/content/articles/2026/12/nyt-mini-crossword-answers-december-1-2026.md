@@ -75,7 +75,7 @@ The grid helps. The answer is only 4 letters, it sits in the first column, and i
 
 Only two squares are black, at the bottom left and bottom right, which leaves 23 open squares. Rows 1 to 4 run across all five columns. The shortest Across entry is the 3-letter one in row 5, and the shortest Down entries are the 4-letter ones in the first and last columns.
 
-The three middle columns each run the full five rows. The hub explains the rules at the [Mini Crossword page](/news/topic/nyt-mini-crossword/#how-it-works); today's quirk is a four-row Across block with nothing black in it. A weekly planner from our [printable weekly calendar](/printable-weekly-calendar.html) and the [December calendars](/december-calendars.html) are there for the month ahead. Monday's grid is covered in the [Mini answers for Nov. 30](/news/nyt-mini-crossword-answers-november-30-2026/).
+The three middle columns each run the full five rows. The hub explains the rules at the [Mini Crossword page](/news/topic/nyt-mini-crossword/#how-it-works); today's quirk is a four-row Across block with nothing black in it. A weekly planner from our [printable weekly calendar](/printable-weekly-calendar.html) and the [December calendars](/december-calendars.html) are there for the month ahead. Monday's grid is covered in the [Mini answers for Nov. 30](/news/nyt-mini-crossword-answers-november-30-2026/), and Wednesday's is in the [Mini answers for Dec. 2](/news/nyt-mini-crossword-answers-december-2-2026/).
 
 ## Today's NYT Mini answers (spoilers)
 
