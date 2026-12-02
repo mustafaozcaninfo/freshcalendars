@@ -1,9 +1,9 @@
 ---
 title: "Radio City Christmas Spectacular 2026: Nov. 4 Opening, 230 Shows"
-description: "The Radio City Christmas Spectacular 2026 opened Nov. 4 and runs through Jan. 4, 2027, with 230 shows. This weekend's times in ET, run time, arrival rules."
+description: "The Radio City Christmas Spectacular 2026 opened Nov. 4 and runs through Jan. 4, 2027, with 230 shows. Show times for the coming days in ET, run time, arrival rules."
 type: news
 publishedAt: "2026-11-01T16:43:00-05:00"
-updatedAt: "2026-11-14T15:41:00-05:00"
+updatedAt: "2026-12-02T09:45:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["Radio City Christmas Spectacular 2026", "Rockettes 2026 dates", "Christmas Spectacular show times", "how long is the Rockettes show"]
@@ -122,7 +122,7 @@ assets:
 
 **The Radio City Christmas Spectacular opens Wednesday, Nov. 4, 2026 at Radio City Music Hall and runs through Monday, Jan. 4, 2027, with 230 performances**, according to Madison Square Garden (MSG) Entertainment. Counting both the first and last day, that is 62 days, by our calculation. All times here are Eastern Time (ET).
 
-This story gives this weekend's show times, the run time, the arrival rules, and a one-page planner you can print.
+This story gives show times for the coming days, the run time, the arrival rules, and a one-page planner you can print.
 
 ## When does the Radio City Christmas Spectacular 2026 run?
 
@@ -140,14 +140,18 @@ MSG Entertainment says 230 is "the most ever at the Music Hall since the show's 
 
 In 2025, MSG Entertainment's July 24 release put the season at Nov. 6, 2025 through Jan. 4, 2026, and a Nov. 4, 2025 release extended it through Jan. 5, 2026 "due to overwhelming demand." The 2026 run opens two days earlier in the calendar than 2025's did.
 
-## What are the Christmas Spectacular show times this weekend?
+## What are the Christmas Spectacular show times in the coming days?
 
-The show opened Nov. 4 and is now playing. MSG's Radio City page lists these times for the coming days, and its listing runs only a few days ahead. We could not confirm times for the rest of the season.
+The show opened Nov. 4 and is now playing. MSG's Radio City page, checked Dec. 2, 2026, lists these times for the coming days, and its listing runs only a few days ahead.
 
 | Date | Show times (ET) |
 |---|---|
-| Sat., Nov. 14 | 5 p.m. and 8 p.m. (earlier shows that day not listed) |
-| Sun., Nov. 15 | 11 a.m., 2 p.m., 5 p.m. and 8 p.m. |
+| Wed., Dec. 2 | 11 a.m., 2 p.m., 5 p.m. and 8 p.m. |
+| Thu., Dec. 3 | 11 a.m., 2 p.m. and 5 p.m. (no 8 p.m. show) |
+
+Times for Dec. 4 to Jan. 4 were not readable on that page. The full calendar is on [rockettes.com](https://www.rockettes.com/christmas/calendar/) and [msg.com](https://www.msg.com/radio-city-music-hall).
+
+For the Rockefeller Center tree lighting, rockettes.com says 48th to 51st Streets between Fifth and Sixth Avenues close Wednesday, Dec. 2 from 2 p.m., and advises allowing extra arrival time that day.
 
 Opening week ran Wed., Nov. 4 to Fri., Nov. 6 with shows at 3 p.m. and 7 p.m., and Sat., Nov. 7 began with an 11 a.m. show.
 
