@@ -3,7 +3,7 @@ title: "Boat Parades 2026: Newport Beach Dec. 16-20, San Diego Dec. 13"
 description: "Boat parades 2026 run Dec. 11-20 in six harbors. One table gives each date, local and ET start time and where to watch, plus a printable checklist."
 type: news
 publishedAt: "2026-11-09T18:38:00-05:00"
-updatedAt: "2026-11-17T00:52:00-05:00"
+updatedAt: "2026-12-02T05:30:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["boat parade 2026", "christmas boat parade near me", "newport beach boat parade 2026", "san diego bay parade of lights 2026"]
@@ -22,7 +22,7 @@ hero:
 summary:
   - "Newport Beach's Christmas Boat Parade runs Wednesday, Dec. 16, through Sunday, Dec. 20, 2026, starting at about 6:30 p.m. Pacific Time (PT) each night, according to the organizer."
   - "Seattle's Parade of Boats is Friday, Dec. 11, Fort Lauderdale's Winterfest parade and the Marina del Rey parade are Saturday, Dec. 12, and San Diego's Parade of Lights is Sunday, Dec. 13 and Dec. 20."
-  - "Annapolis lists Saturday, Dec. 12 but has not announced a start time; Charleston, Naples Island and Tampa have not posted 2026 dates."
+  - "Annapolis lists Saturday, Dec. 12 and viewing spots (city front, Spa Creek Bridge, downtown street ends, Eastport and Murray Hill pocket parks) but has not announced a start time; Charleston, Naples Island and Tampa have not posted 2026 dates."
   - "A one-page printable checklist keeps the six parades, start times and viewing spots together."
 faq:
   - q: "Is the Newport Beach Christmas Boat Parade free to watch?"
@@ -32,7 +32,7 @@ faq:
   - q: "Where can you watch the Seattle Christmas Ship Festival from shore?"
     a: "Argosy Cruises lists public onshore stops, such as Alki Beach on Friday, Nov. 27 and Boxcar Park on Sunday, Nov. 29. For the Dec. 11 Parade of Boats, it lists onshore viewing at Evanston Plaza in Fremont."
   - q: "What time does the Annapolis lights parade start in 2026?"
-    a: "Not yet announced. Visit Annapolis lists the Eastport Yacht Club Lights Parade for Saturday, Dec. 12, 2026, and says details will be shared when they are available."
+    a: "Not yet announced. Visit Annapolis lists the Eastport Yacht Club Lights Parade for Saturday, Dec. 12, 2026, and says details will be shared when they are available. It does list viewing spots: the Annapolis city front, Spa Creek Bridge, the ends of downtown streets that meet the water, and pocket parks in Eastport and Murray Hill."
 sources:
   - title: "118th Newport Beach Christmas Boat Parade and Ring of Lights"
     url: "https://christmasboatparade.com/"
@@ -114,7 +114,7 @@ The table puts six harbor parades in date order with each local start time, our 
 | Fri., Dec. 11 | Seattle, Argosy Christmas Ship Festival Parade of Boats | 8:00 p.m. PT (departs Lake Union Park) | 11:00 p.m. ET | Evanston Plaza in Fremont, about 8:20 p.m. to 9:10 p.m. PT |
 | Sat., Dec. 12 | Fort Lauderdale, Seminole Hard Rock Winterfest Boat Parade | 6:00 p.m. ET | 6:00 p.m. ET | Ticketed Parade Viewing Area; parade ends 8:30 p.m. ET |
 | Sat., Dec. 12 | Marina del Rey Holiday Boat Parade | 6:00 p.m. to 8:00 p.m. PT | 9:00 p.m. to 11:00 p.m. ET | Burton Chace Park; carolers 4:00 p.m. to 6:00 p.m. PT |
-| Sat., Dec. 12 | Annapolis, Eastport Yacht Club Lights Parade | Not yet announced | Not yet announced | Not yet announced |
+| Sat., Dec. 12 | Annapolis, Eastport Yacht Club Lights Parade | Not yet announced | Not yet announced | Annapolis city front, Spa Creek Bridge, downtown street ends at the water, pocket parks in Eastport and Murray Hill |
 | Sun., Dec. 13 and Sun., Dec. 20 | San Diego Bay Parade of Lights | 5:30 p.m. PT | 8:30 p.m. ET | Along the bayfront, free to view; the organizer says to arrive early |
 | Wed., Dec. 16 to Sun., Dec. 20 | Newport Beach Christmas Boat Parade | About 6:30 p.m. PT each night | About 9:30 p.m. ET | Marina Park, free |
 
@@ -140,11 +140,11 @@ Three boat parades share Saturday, Dec. 12.
 
 - **Fort Lauderdale:** the Winterfest parade and fireworks are from 6:00 p.m. to 8:30 p.m., with a 5:30 p.m. pre-show of non-motorized vessels. The organizer says the parade starts at Stranahan House, runs a 12-mile route and ends at Lake Santa Barbara in Pompano Beach. Viewing areas are ticketed; the [Christmas parades story](/news/christmas-parades-2026-us-cities-dates-times-routes/) has the ticket price range.
 - **Marina del Rey:** the 64th annual parade, run by the Los Angeles County Department of Beaches and Harbors, is from 6:00 p.m. to 8:00 p.m. with viewing at Burton Chace Park. Voices of Christmas, a roaming carolers show, runs from 4:00 p.m. to 6:00 p.m.
-- **Annapolis:** Visit Annapolis lists the Eastport Yacht Club Lights Parade for Dec. 12 and says details will be shared when they are available.
+- **Annapolis:** Visit Annapolis lists the Eastport Yacht Club Lights Parade for Dec. 12 and says details will be shared when they are available. For viewing, it suggests booking a cruise, joining a friend's boat, or watching from the Annapolis city front or Spa Creek Bridge. It adds that streets in downtown Annapolis that end at the water, and pocket parks in Eastport and Murray Hill, are also good vantage points.
 
 ## Which boat parades have no 2026 dates yet?
 
-Charleston, South Carolina, Naples Island in Long Beach, California, and Tampa, Florida, had not posted 2026 dates on the pages we checked on Nov. 9. Annapolis has a date but no start time.
+Charleston, South Carolina, Naples Island in Long Beach, California, and Tampa, Florida, had not posted 2026 dates on the official pages we checked on Dec. 2. Annapolis has a date but no start time.
 
 ## Printable boat parades 2026 checklist
 
