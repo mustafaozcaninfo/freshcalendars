@@ -1,8 +1,9 @@
 ---
 title: "First Day Hikes 2027: Jan. 1 Hikes Posted by State"
-description: "First Day Hikes 2027 fall on Friday, Jan. 1. Texas, Minnesota, Virginia and Pennsylvania have posted hikes; New York, California and others have not yet."
+description: "First Day Hikes 2027 are Friday, Jan. 1. Texas, Minnesota, Virginia, Pennsylvania, North Carolina and California have posted; New York is adding hosts."
 type: news
 publishedAt: "2026-11-04T06:43:00-05:00"
+updatedAt: "2026-12-02T15:30:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["first day hikes 2027", "new year's day hike near me", "first day hike texas 2027", "first day hikes virginia 2027", "first day hikes state parks"]
@@ -11,7 +12,7 @@ assets:
   overlay: true
   kicker: "First Day Hikes · Jan. 1, 2027"
   date: "2027-01-01"
-  card: { top: "First Day Hikes", big: "Fri., Jan. 1", bottom: "Texas, Minnesota, Virginia, Pennsylvania posted" }
+  card: { top: "First Day Hikes", big: "Fri., Jan. 1", bottom: "Six state park systems posted" }
   printable:
     kit: activity-sheet
     slug: first-day-hike-2027-packing-activity-sheet
@@ -23,18 +24,18 @@ assets:
       day:
         date: "2027-01-01"
         name: "First Day Hikes"
-        src: 5
-        quote: "Fri, Jan 1, 2027 9am EST"
+        src: 4
+        quote: "Fri, Jan 1, 2027"
       facts:
         - text: "Minnesota says its First Day Hikes are free but you need a vehicle permit to enter the park."
-          src: 3
+          src: 2
           quote: "All First Day Hikes are free, but you will need a vehicle permit to enter the park."
         - text: "Virginia says nearly all its parks will be free, with two exceptions."
-          src: 4
+          src: 3
           quote: "While nearly all our parks will be free, there are two exceptions."
-        - text: "Texas invites you to spend the first day of 2027 in a Texas State Park."
+        - text: "Texas Parks and Wildlife Department's calendar says: Celebrate 15 Years of Texas State Parks First Day Hiking."
           src: 1
-          quote: "Spend the first day of 2027 in a Texas State Park. Find a First Day Hike near you!"
+          quote: "Celebrate 15 Years of Texas State Parks First Day Hiking"
       activities:
         - type: checklist
           title: "National Park Service Ten Essentials"
@@ -70,56 +71,52 @@ hero:
     author: "Tony Webster from Minneapolis, Minnesota, United States"
     authorUrl: "https://www.flickr.com/people/87296837@N00"
 summary:
-  - "First Day Hikes are guided walks on Friday, Jan. 1, 2027. As of Nov. 4, 2026, state pages in Texas, Minnesota, Virginia and Pennsylvania list Jan. 1, 2027 hikes."
-  - "New York State Parks says host locations are still being added; California, Indiana and North Carolina had no 2027 listings yet."
+  - "First Day Hikes are guided walks on Friday, Jan. 1, 2027. As of Dec. 2, 2026, state pages in Texas, Minnesota, Virginia, Pennsylvania and North Carolina list Jan. 1, 2027 hikes, and California has its 2027 page up with hikes on a map."
+  - "New York State Parks says host locations are still being added; Indiana had no 2027 listings when we last checked."
   - "On Jan. 1, 2025, 1,098 state parks hosted 1,448 guided hikes, with over 65,331 participants, according to a preliminary South Carolina parks agency report."
   - "Our free checklist is built on the National Park Service Ten Essentials."
 faq:
   - q: "What day are First Day Hikes in 2027?"
     a: "Friday, Jan. 1, 2027. Pennsylvania's Department of Conservation and Natural Resources lists its hikes as \"Fri, Jan 1, 2027\"."
   - q: "Are First Day Hikes free?"
-    a: "Minnesota says all its First Day Hikes are free but you need a vehicle permit to enter the park. Virginia says nearly all its parks will be free, with two exceptions that its page names. Check your state's page for fees."
+    a: "Minnesota says all its First Day Hikes are free but you need a vehicle permit to enter the park. Virginia says nearly all its parks will be free, with two exceptions: Natural Bridge State Park keeps its per person bridge admission fee, and the Southwest Virginia Museum is closed Jan. 1 although a hike is still planned. Check your state's page for fees."
   - q: "Will New York waive parking fees on Jan. 1, 2027?"
     a: "No 2027 waiver has been announced. For Jan. 1, 2026, the governor's office said the normal parking fee at state parks and sites would be waived."
   - q: "How do I find a First Day Hike near me?"
-    a: "Use your state park system's page, listed in the table above. Pages for states we have not checked yet may still show 2026 events."
+    a: "Use your state park system's page, listed in the table above. Pages for states we have not checked may still show 2026 events."
 sources:
-  - title: "First Day Hikes"
-    url: "https://tpwd.texas.gov/state-parks/first-day-hikes"
-    publisher: "Texas Parks and Wildlife Department"
-    date: "2026-11-04"
-  - title: "First Day Hikes event calendar"
+  - title: "First Day Hikes — Texas Parks & Wildlife Department"
     url: "https://tpwd.texas.gov/calendar/first-day-hikes"
     publisher: "Texas Parks and Wildlife Department"
-    date: "2026-11-04"
+    date: "2026-12-02"
   - title: "First Day Hike"
     url: "https://www.dnr.state.mn.us/state-parks/first-day-hike.html"
     publisher: "Minnesota Department of Natural Resources"
-    date: "2026-11-04"
+    date: "2026-12-02"
   - title: "First Day Hikes at Virginia State Parks"
     url: "https://www.dcr.virginia.gov/state-parks/firstdayhikes"
     publisher: "Virginia Department of Conservation and Recreation"
-    date: "2026-11-04"
+    date: "2026-12-02"
   - title: "First Day Hikes - DCNR Calendar of Events"
     url: "https://events.dcnr.pa.gov/first-day-hikes"
     publisher: "Pennsylvania Department of Conservation and Natural Resources"
-    date: "2026-11-04"
+    date: "2026-12-02"
   - title: "First Day Hikes"
     url: "https://parks.ny.gov/events/first-day-hikes"
     publisher: "New York State Office of Parks, Recreation and Historic Preservation"
-    date: "2026-11-04"
+    date: "2026-12-02"
   - title: "First Day Hikes"
     url: "https://www.parks.ca.gov/firstdayhikes"
     publisher: "California State Parks"
-    date: "2026-11-04"
+    date: "2026-12-02"
   - title: "Program schedules"
     url: "https://www.in.gov/dnr/state-parks/programs/program-schedules/"
     publisher: "Indiana Department of Natural Resources"
     date: "2026-11-04"
-  - title: "First Day Hikes"
+  - title: "First Day Hikes (redirects to North Carolina State Parks events)"
     url: "https://www.ncparks.gov/first-day-hikes"
     publisher: "North Carolina State Parks"
-    date: "2026-11-04"
+    date: "2026-12-02"
   - title: "Get offline, get outside: Governor Hochul invites New Yorkers to celebrate the start of 2026 with First Day Hikes"
     url: "https://www.governor.ny.gov/news/get-offline-get-outside-governor-hochul-invites-new-yorkers-celebrate-start-2026-first-day"
     publisher: "Office of the Governor of New York"
@@ -150,34 +147,38 @@ downloads:
 draft: false
 ---
 
-First Day Hikes in 2027 fall on Friday, Jan. 1, and as of Nov. 4, 2026, the state park pages in Texas, Minnesota, Virginia and Pennsylvania already list hikes for that day. Texas Parks and Wildlife Department (TPWD) says: "Spend the first day of 2027 in a Texas State Park. Find a First Day Hike near you!" Other states have not posted their 2027 hikes yet, and we list them below so you know where to check back. America's State Parks is the national group behind the program.
+First Day Hikes in 2027 fall on Friday, Jan. 1, and as of Dec. 2, 2026, the state park pages in Texas, Minnesota, Virginia, Pennsylvania and North Carolina list hikes for that day, and California's page has its 2027 hikes on a map. The Texas Parks and Wildlife Department (TPWD) calendar carries the line "Celebrate 15 Years of Texas State Parks First Day Hiking". New York and Indiana had no hikes to read yet, and we list them below so you know where to check back. America's State Parks is the national group behind the program.
 
 ## First Day Hikes 2027 by state park system
 
-Each row comes from the state's own page, read on Nov. 4, 2026. We will add the missing states as they post.
+Each row comes from the state's own page, read on Dec. 2, 2026. We will add the missing states as they post.
 
-| State | What its page says on Nov. 4, 2026 | Status for Jan. 1, 2027 |
+| State | What its page says on Dec. 2, 2026 | Status for Jan. 1, 2027 |
 |---|---|---|
-| Texas | TPWD's [event calendar](https://tpwd.texas.gov/calendar/first-day-hikes) lists Jan. 1 events under January 2027 | Posted |
-| Minnesota | The Department of Natural Resources (DNR) lists hikes dated 01/01/27, including Fort Snelling State Park, Lake Bemidji State Park and Minneopa State Park | Posted |
-| Virginia | The Department of Conservation and Recreation (DCR) heading reads "2027 Details Coming Soon", yet the page lists dozens of Jan. 1, 2027 hikes with times | Posted |
-| Pennsylvania | The Department of Conservation and Natural Resources (DCNR) calendar lists Lackawanna State Park, "Fri, Jan 1, 2027 9am EST", and Jacobsburg, "Fri, Jan 1, 2027 1pm to 2:30pm EST" | Posted |
-| New York | "Host locations are still being added"; "Please check back for more details." | Not yet |
-| California | The page shows the 2026 listing only | Not yet |
+| Texas | TPWD's [event calendar](https://tpwd.texas.gov/calendar/first-day-hikes) lists events under January 2027 marked "Jan 1"; no total is printed | Posted |
+| Minnesota | The Department of Natural Resources (DNR) lists hikes dated Friday, January 1, 2027, including Fort Snelling State Park, Lake Bemidji State Park and Minneopa State Park | Posted |
+| Virginia | The Department of Conservation and Recreation (DCR) lists Jan. 1, 2027 hikes with times, such as the "New Years Morning Owl Prowl" at Staunton River State Park, 6 to 7:30 a.m., and a "Sunrise Hike" at Widewater State Park, 7 to 9 a.m. | Posted |
+| Pennsylvania | The Department of Conservation and Natural Resources (DCNR) calendar lists entries dated "Fri, Jan 1, 2027", such as "First Day Hike at Moraine State Park", 12:30 to 3 p.m. | Posted |
+| North Carolina | The page redirects to the North Carolina State Parks events calendar, which lists Jan. 1, 2027 First Day Hikes, such as "First Day Hike" at Stone Mountain State Park (Lower Trailhead), 10 a.m. to 1 p.m. Our tally found more than a dozen listed for Jan. 1, not a page total | Posted |
+| California | "Step into 2027 on the right foot and on the right trail!", hashtag #HikeInto2027, "Friday, Jan. 1"; hikes are on an interactive map, and we read no dated list | 2027 page up, list on the park map |
+| New York | "Host locations are still being added"; "The 16th annual event"; heading "First Day Hikes 2027" | Not yet |
 | Indiana | The DNR program schedule shows no 2027 events yet | Not yet |
-| North Carolina | The page has no 2027 text yet | Not yet |
 
 We could not read the pages for other states, so a state missing from this table is not "no hikes", only unchecked. Search your state's park system for "First Day Hike" and look for the 2027 date.
 
-## Texas, Virginia, Minnesota and Pennsylvania hikes for Jan. 1, 2027
+## Texas, Virginia, Minnesota, Pennsylvania and North Carolina hikes for Jan. 1, 2027
 
-**Texas.** TPWD runs a [First Day Hikes page](https://tpwd.texas.gov/state-parks/first-day-hikes) and a separate event calendar for the hikes. We are not printing a count.
+**Texas.** TPWD lists the hikes on its [First Day Hikes calendar](https://tpwd.texas.gov/calendar/first-day-hikes) under "January 2027", marked "Jan 1". The page prints no total, so we are not printing a count.
 
-**Minnesota.** The DNR names "First Day Hike at Fort Snelling State Park", "First Day Hike - Snowshoe to the Bog at Lake Bemidji State Park" and "First Day Hike at Minneopa State Park". The DNR says: "All First Day Hikes are free, but you will need a vehicle permit to enter the park."
+**Minnesota.** The DNR names "First Day Hike at Fort Snelling State Park", "First Day Hike - Snowshoe to the Bog at Lake Bemidji State Park" and "First Day Hike at Minneopa State Park". The DNR says: "All First Day Hikes are free, but you will need a vehicle permit to enter the park." The permit costs "($7 per day or $35 for the year.)"
 
-**Virginia.** The DCR page lists dozens of Jan. 1, 2027 hikes with start times, even though its heading says details are coming soon. On cost, it says: "While nearly all our parks will be free, there are two exceptions." Open the page to see which two.
+**Virginia.** The DCR page (last modified Nov. 13, 2026) lists Jan. 1, 2027 hikes with start times. On cost, it says: "While nearly all our parks will be free, there are two exceptions." Natural Bridge State Park "has a per person admission fee for access to the bridge that still applies." Southwest Virginia Museum "is closed Jan. 1 although a hike is still planned." The $5 parking fee for trail access outside of the Natural Bridge is waived.
 
-**Pennsylvania.** The DCNR events calendar gives start times in Eastern Standard Time (EST). Lackawanna State Park starts at 9 a.m. and Jacobsburg runs 1 p.m. to 2:30 p.m.
+**Pennsylvania.** The DCNR events calendar gives start times in Eastern Standard Time (EST). The First Day Hike at Moraine State Park runs 12:30 p.m. to 3 p.m. The page prints no total, so we are not printing a count.
+
+**North Carolina.** The old First Day Hikes page now redirects to the North Carolina State Parks events calendar. It lists "First Day Hike" at Stone Mountain State Park (Lower Trailhead) from 10 a.m. to 1 p.m. Our own tally found more than a dozen Jan. 1 events there, which is not a page total.
+
+**California.** California State Parks says "Step into 2027 on the right foot and on the right trail!" and gives "Friday, Jan. 1". The hikes are on an interactive map.
 
 ## What did New York do for First Day Hikes in 2026?
 
