@@ -3,7 +3,7 @@ title: "NFR 2026 Schedule: Dec. 3-12, Nightly 5:45 p.m. PT Start"
 description: "The 2026 National Finals Rodeo (NFR) runs Dec. 3-12 in Las Vegas, starting 5:45 p.m. PT (8:45 p.m. ET), with a grid of all ten nights and how to watch."
 type: news
 publishedAt: "2026-11-07T06:00:00-05:00"
-updatedAt: "2026-11-14T15:32:00-05:00"
+updatedAt: "2026-12-01T19:20:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["nfr 2026 schedule", "national finals rodeo 2026 tv", "nfr 2026 start time", "nfr 2026 dates"]
@@ -22,7 +22,7 @@ hero:
 summary:
   - "The Wrangler National Finals Rodeo (NFR) runs Thu., Dec. 3, to Sat., Dec. 12, 2026, at the Thomas & Mack Center in Las Vegas, according to The Official NFR Experience."
   - "All ten performances start at 5:45 p.m. local time in Las Vegas, which is Pacific Time (PT). By our conversion that is 8:45 p.m. Eastern Time (ET)."
-  - "Cowboy+ is the exclusive streaming home of the NFR, and the rodeo is also broadcast live on Cowboy Channel, per the Cowboy+ page."
+  - "Cowboy+ streams all ten rounds live and on demand with its Annual plan, per its site. The page lists no price, and TV channel listings were not posted on the official pages."
   - "Some sites still show Dec. 4-13. Those are the 2025 dates; the 2026 NFR starts one day earlier on the calendar."
 faq:
   - q: "What time does the NFR start in 2026?"
@@ -30,11 +30,11 @@ faq:
   - q: "What are the NFR 2026 dates?"
     a: "Thu., Dec. 3, to Sat., Dec. 12, 2026, at the Thomas & Mack Center in Las Vegas. The 2025 NFR was Dec. 4-13, 2025."
   - q: "How can you watch the NFR in 2026?"
-    a: "Cowboy+ says it is the exclusive streaming home of the National Finals Rodeo and shows all 10 nights live. Cowboy+ also says the rodeo is broadcast live on Cowboy Channel and to check with your television provider for channel availability."
+    a: "Cowboy+ says fans can stream all ten rounds live and on demand with its Annual plan. The page shows no price, and TV channel listings were not posted on the official pages we checked."
   - q: "Is Cowboy Christmas free?"
-    a: "The NFR Experience lists free admission to Cowboy Christmas, Dec. 3-12, 2026, from 9 a.m. to 4 p.m. daily at the Las Vegas Convention Center, South Halls."
+    a: "The NFR Experience lists free admission to Cowboy Christmas, Dec. 3-12, 2026, from 9 a.m. to 4 p.m. daily at the Las Vegas Convention Center."
   - q: "Where do you buy NFR tickets?"
-    a: "AXS is the exclusive ticket partner for the Wrangler NFR, according to TicketNews in August 2026. Prices are not covered here."
+    a: "AXS is the exclusive primary and secondary ticketing partner for the Wrangler NFR, according to the NFR Experience on Aug. 5, 2026. Its ticket frequently asked questions (FAQ) page lists face value of $130.50 for a Balcony single performance, $522.00 for a 4-day pack and $783.00 for a 6-day pack, and $80.00 for NFR Access Only. Mini Packages are listed as sold out, and the page says dates are subject to change."
 sources:
   - title: "Performance Times"
     url: "https://www.nfrexperience.com/performance-times"
@@ -51,16 +51,23 @@ sources:
     url: "https://www.nfrexperience.com/news/rodeo-fans-can-meet-their-favorite-cowboys-and-barrel-racers-at-the-wrangler-nfr-contestant-autograph-sessions"
     publisher: "The Official NFR Experience"
     date: "2026-11-12"
-  - title: "Cowboy+ | The Official NFR Experience"
+  - title: "Cowboy+ | Stream Live ProRodeo & the Wrangler NFR"
     url: "https://www.cowboyplus.com/"
     publisher: "Cowboy+"
   - title: "Cowboy Christmas"
     url: "https://www.nfrexperience.com/cowboychristmas/"
     publisher: "The Official NFR Experience"
-  - title: "AXS Lands Exclusive Ticketing Deal for Wrangler NFR"
-    url: "https://www.ticketnews.com/2026/08/axs-lands-exclusive-ticketing-deal-wrangler-nfr/"
-    publisher: "TicketNews"
-    date: "2026-08-13"
+  - title: "AXS Named Exclusive Primary and Secondary Ticketing Partner for the Wrangler National Finals Rodeo"
+    url: "https://www.nfrexperience.com/news/axs-named-exclusive-primary-and-secondary-ticketing-partner-for-the-wrangler-national-finals-rodeo"
+    publisher: "The Official NFR Experience"
+    date: "2026-08-05"
+  - title: "Ticket Questions and Answers"
+    url: "https://www.nfrexperience.com/ticket-faqs"
+    publisher: "The Official NFR Experience"
+  - title: "Your Entire NFR Experience, All In One App"
+    url: "https://www.nfrexperience.com/news/your-entire-nfr-experience-all-in-one-app"
+    publisher: "The Official NFR Experience"
+    date: "2026-11-27"
   - title: "2025 NFR dates announcement"
     url: "https://www.nfrexperience.com/news/read/532"
     publisher: "The Official NFR Experience"
@@ -78,30 +85,30 @@ assets:
   overlay: true
   kicker: "NFR 2026 · Dec. 3-12, Las Vegas"
   date: "2026-12-03"
-  card: { top: "All ten rounds start", big: "5:45 p.m. PT", bottom: "8:45 p.m. ET on Cowboy+" }
+  card: { top: "All ten rounds start", big: "5:45 p.m. PT", bottom: "Streams live on Cowboy+" }
   printable:
     kit: watch-guide
     slug: nfr-2026-schedule
     group: nfr-2026
     title: "NFR 2026 Schedule: Ten Performances, Dec. 3-12"
     subtitle: "Start 5:45 p.m. local time in Las Vegas (Pacific Time) at the Thomas & Mack Center"
-    note: "Source: The Official NFR Experience, Performance Times; Cowboy+. Mountain, Central and Eastern times are our conversion."
+    note: "Source: The Official NFR Experience, Performance Times. Mountain, Central and Eastern times are our conversion."
     description: "A one-page NFR 2026 schedule with all ten performances, Dec. 3-12, in Pacific, Mountain, Central and Eastern time, with room for round notes."
     alt: "Printable NFR 2026 schedule listing ten Las Vegas performances in four U.S. time zones"
     data:
       events:
-        - { start: "2026-12-03T17:45-08:00", title: "First Performance", channel: "Cowboy Channel", stream: "Cowboy+", airing: live, src: 1, quote: ["Wrangler National Finals Rodeo - First Performance", "Thu Dec 3", "5:45 p.m."] }
-        - { start: "2026-12-04T17:45-08:00", title: "Second Performance", channel: "Cowboy Channel", stream: "Cowboy+", airing: live, src: 1, quote: ["Wrangler National Finals Rodeo - Second Performance", "Fri Dec 4", "5:45 p.m."] }
-        - { start: "2026-12-05T17:45-08:00", title: "Third Performance", detail: "Golden Night, Golden Circle of Champions", channel: "Cowboy Channel", stream: "Cowboy+", airing: live, src: 1, quote: ["Wrangler National Finals Rodeo - Third Performance", "Sat Dec 5", "5:45 p.m."] }
-        - { start: "2026-12-06T17:45-08:00", title: "Fourth Performance", detail: "Memorial Night", channel: "Cowboy Channel", stream: "Cowboy+", airing: live, src: 1, quote: ["Wrangler National Finals Rodeo - Fourth Performance", "Sun Dec 6", "5:45 p.m."] }
-        - { start: "2026-12-07T17:45-08:00", title: "Fifth Performance", detail: "Pink Night", channel: "Cowboy Channel", stream: "Cowboy+", airing: live, src: 1, quote: ["Wrangler National Finals Rodeo - Fifth Performance", "Mon Dec 7", "5:45 p.m."] }
-        - { start: "2026-12-08T17:45-08:00", title: "Sixth Performance", detail: "Resistol Rookie Night", channel: "Cowboy Channel", stream: "Cowboy+", airing: live, src: 1, quote: ["Wrangler National Finals Rodeo - Sixth Performance", "Tue Dec 8", "5:45 p.m."] }
-        - { start: "2026-12-09T17:45-08:00", title: "Seventh Performance", detail: "Military Night", channel: "Cowboy Channel", stream: "Cowboy+", airing: live, src: 1, quote: ["Wrangler National Finals Rodeo - Seventh Performance", "Wed Dec 9", "5:45 p.m."] }
-        - { start: "2026-12-10T17:45-08:00", title: "Eighth Performance", detail: "Canadian Night", channel: "Cowboy Channel", stream: "Cowboy+", airing: live, src: 1, quote: ["Wrangler National Finals Rodeo - Eighth Performance", "Thu Dec 10", "5:45 p.m."] }
-        - { start: "2026-12-11T17:45-08:00", title: "Ninth Performance", detail: "Legacy Night", channel: "Cowboy Channel", stream: "Cowboy+", airing: live, src: 1, quote: ["Wrangler National Finals Rodeo - Ninth Performance", "Fri Dec 11", "5:45 p.m."] }
-        - { start: "2026-12-12T17:45-08:00", title: "Tenth Performance", detail: "Wrangler National Patriot Night", channel: "Cowboy Channel", stream: "Cowboy+", airing: live, src: 1, quote: ["Wrangler National Finals Rodeo - Tenth Performance", "Sat Dec 12", "5:45 p.m."] }
+        - { start: "2026-12-03T17:45-08:00", title: "First Performance", stream: "Cowboy+", airing: live, src: 1, quote: ["Wrangler National Finals Rodeo - First Performance", "Thu Dec 3", "5:45 p.m."] }
+        - { start: "2026-12-04T17:45-08:00", title: "Second Performance", stream: "Cowboy+", airing: live, src: 1, quote: ["Wrangler National Finals Rodeo - Second Performance", "Fri Dec 4", "5:45 p.m."] }
+        - { start: "2026-12-05T17:45-08:00", title: "Third Performance", detail: "Golden Night, Golden Circle of Champions", stream: "Cowboy+", airing: live, src: 1, quote: ["Wrangler National Finals Rodeo - Third Performance", "Sat Dec 5", "5:45 p.m."] }
+        - { start: "2026-12-06T17:45-08:00", title: "Fourth Performance", detail: "Memorial Night", stream: "Cowboy+", airing: live, src: 1, quote: ["Wrangler National Finals Rodeo - Fourth Performance", "Sun Dec 6", "5:45 p.m."] }
+        - { start: "2026-12-07T17:45-08:00", title: "Fifth Performance", detail: "Pink Night", stream: "Cowboy+", airing: live, src: 1, quote: ["Wrangler National Finals Rodeo - Fifth Performance", "Mon Dec 7", "5:45 p.m."] }
+        - { start: "2026-12-08T17:45-08:00", title: "Sixth Performance", detail: "Resistol Rookie Night", stream: "Cowboy+", airing: live, src: 1, quote: ["Wrangler National Finals Rodeo - Sixth Performance", "Tue Dec 8", "5:45 p.m."] }
+        - { start: "2026-12-09T17:45-08:00", title: "Seventh Performance", detail: "Military Night", stream: "Cowboy+", airing: live, src: 1, quote: ["Wrangler National Finals Rodeo - Seventh Performance", "Wed Dec 9", "5:45 p.m."] }
+        - { start: "2026-12-10T17:45-08:00", title: "Eighth Performance", detail: "Canadian Night", stream: "Cowboy+", airing: live, src: 1, quote: ["Wrangler National Finals Rodeo - Eighth Performance", "Thu Dec 10", "5:45 p.m."] }
+        - { start: "2026-12-11T17:45-08:00", title: "Ninth Performance", detail: "Legacy Night", stream: "Cowboy+", airing: live, src: 1, quote: ["Wrangler National Finals Rodeo - Ninth Performance", "Fri Dec 11", "5:45 p.m."] }
+        - { start: "2026-12-12T17:45-08:00", title: "Tenth Performance", detail: "Wrangler National Patriot Night", stream: "Cowboy+", airing: live, src: 1, quote: ["Wrangler National Finals Rodeo - Tenth Performance", "Sat Dec 12", "5:45 p.m."] }
       unconfirmed:
-        - { label: "Cowboy+ and Cowboy Channel air times", why: "Cowboy+ posts no air-time schedule or price" }
+        - { label: "TV channel and Cowboy+ price", why: "The official pages post no TV channel listing, air-time schedule or Cowboy+ price" }
 downloads:
   - group: "NFR 2026 Schedule printables"
     title: "NFR 2026 Schedule: Ten Performances, Dec. 3-12"
@@ -145,7 +152,9 @@ Dec. 3-12 is 2026. The NFR Experience's news post of Nov. 4, 2026, says the rode
 
 ## How to watch the NFR on TV and streaming in 2026
 
-Cowboy+ says it is "the exclusive streaming home of the National Finals Rodeo" and that fans can watch all 10 nights live from Las Vegas. The same page says the rodeo "will also be broadcast live on Cowboy Channel" and tells viewers to check with their television provider for channel availability. Cowboy+ has not posted an air-time schedule or a price on that page, so neither is listed here.
+Cowboy+ says fans can "stream all ten rounds live and on demand with the Annual plan." The page shows no price. TV channel listings were not posted on the official pages we checked, so no channel, channel number or Cowboy+ price is listed here. The 8:45 p.m. ET start is our conversion of 5:45 p.m. PT.
+
+The NFR Experience said on Nov. 27, 2026, that its official app, available now, lets fans build a personal schedule.
 
 ## Who qualified for the 2026 NFR?
 
@@ -153,7 +162,7 @@ The NFR Experience said on Oct. 22, 2026, that the Top 15 contestants in each ev
 
 ## Is there anything else at the NFR besides the rodeo?
 
-The NFR Experience lists Cowboy Christmas for Dec. 3-12, 2026, from 9 a.m. to 4 p.m. daily at the Las Vegas Convention Center, South Halls, with free admission.
+The NFR Experience lists Cowboy Christmas for Dec. 3-12, 2026, from 9 a.m. to 4 p.m. daily at the Las Vegas Convention Center, with free admission.
 
 Free contestant autograph sessions start Friday, Dec. 4. The NFR Experience said on Nov. 12, 2026, that each session runs from 11 a.m. to 1 p.m., presumably local time, and features the contestants in one event.
 
@@ -169,7 +178,14 @@ Free contestant autograph sessions start Friday, Dec. 4. The NFR Experience said
 
 ## Where to buy NFR 2026 tickets
 
-TicketNews reported in August 2026 that AXS is the exclusive ticket partner for the Wrangler NFR, with general on-sale on Aug. 13 at noon PT. Prices are not covered here.
+The NFR Experience said on Aug. 5, 2026, that AXS is the "exclusive primary and secondary ticketing partner" for the Wrangler NFR, with the general public on-sale on Aug. 13, 2026, at noon PT. Its ticket page lists Mini Packages as sold out and NFR Access Only, on sale Aug. 20 at noon PT, and says dates are subject to change.
+
+| Ticket (face value, NFR ticket page, 2026) | Price |
+|---|---|
+| Balcony, single performance | $130.50 |
+| Balcony, 4-day pack | $522.00 |
+| Balcony, 6-day pack | $783.00 |
+| NFR Access Only | $80.00 |
 
 ## Free NFR 2026 schedule to print
 
