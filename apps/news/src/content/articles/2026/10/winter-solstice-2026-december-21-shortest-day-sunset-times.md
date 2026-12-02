@@ -1,6 +1,6 @@
 ---
-title: "Winter Solstice 2026: Dec. 21 at 3:50 p.m. ET, Sunset by City"
-description: "The winter solstice 2026 is Monday, Dec. 21 at 3:50 p.m. ET. Times for every U.S. time zone, sunset and daylight for 8 cities, and a printable sheet."
+title: "Winter Solstice 2026, Dec. 21: Time by Zone, Sunset in 8 Cities"
+description: "The winter solstice 2026, the shortest day of the year, is Monday, Dec. 21 at 3:50 p.m. ET. Times for 6 U.S. time zones, sunset and daylight in 8 cities."
 type: explainer
 publishedAt: "2026-10-30T00:30:00-04:00"
 authors: [jessica-hartwell]
