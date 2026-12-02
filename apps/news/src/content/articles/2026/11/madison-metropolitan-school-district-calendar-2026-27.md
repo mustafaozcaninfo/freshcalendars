@@ -1,6 +1,6 @@
 ---
-title: "MMSD Calendar 2026-27: Winter Break Dec. 21 to Jan. 1"
-description: "Madison Metropolitan School District (MMSD) 2026-27: winter break Dec. 21-Jan. 1, spring break March 22-26. No-school days by grade and a printable."
+title: "MMSD Calendar 2026-27: Winter Break Dec. 21, Spring Break March 22-26"
+description: "Madison Metropolitan School District (MMSD) 2026-27: winter break Dec. 21-Jan. 1, spring break March 22-26, last day June 10. No full district PDF yet."
 type: news
 publishedAt: "2026-11-08T20:40:00-05:00"
 authors: [aaron-kessler]
@@ -97,7 +97,7 @@ assets:
         - "Conferences"
 ---
 
-**The Madison Metropolitan School District (MMSD) 2026-27 calendar lists winter break from Monday, Dec. 21, 2026 through Thursday, Dec. 31 and Friday, Jan. 1, 2027, spring break from Monday through Friday, March 22-26, 2027, and a last day of school on Thursday, June 10, 2027**, according to the district's "2026-2027 School Year Calendar" page. School resumes Monday, Jan. 4. The page calls these the dates "confirmed thus far" and says "The full calendar of dates will be released at a later time." Tables below split the days off for all students from the ones that apply to one level, and compare the breaks with 2025-26.
+**The Madison Metropolitan School District (MMSD) 2026-27 calendar lists winter break from Monday, Dec. 21, 2026 through Thursday, Dec. 31 and Friday, Jan. 1, 2027, spring break from Monday through Friday, March 22-26, 2027, and a last day of school on Thursday, June 10, 2027**, according to the district's "2026-2027 School Year Calendar" page. The district has not posted a full 2026-27 PDF; the dates above are the ones it lists as confirmed. School resumes Monday, Jan. 4. The page calls these the dates "confirmed thus far" and says "The full calendar of dates will be released at a later time." Tables below split the days off for all students from the ones that apply to one level, and compare the breaks with 2025-26.
 
 The [printable school-year calendar](/printable-school-calendar.html) at the bottom of the page puts the district's dates on one sheet.
 
