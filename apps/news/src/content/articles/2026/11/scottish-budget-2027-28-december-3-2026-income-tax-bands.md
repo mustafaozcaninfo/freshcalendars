@@ -3,7 +3,7 @@ title: "Scottish Budget 2027-28: Thursday 3 December 2026 and Tax Bands"
 description: "The Scottish Budget 2027-28 is set for Thursday 3 December 2026. The 2026-27 income tax bands run from 19% to 48%, with tax worked out at four salaries."
 type: news
 publishedAt: "2026-11-04T09:15:00-05:00"
-updatedAt: "2026-11-17T00:55:00-05:00"
+updatedAt: "2026-12-02T05:30:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["scottish budget 2026 date", "scottish budget december 2026", "scottish income tax 2027-28", "scottish budget 2027-28"]
@@ -23,12 +23,12 @@ summary:
   - "Deputy First Minister Jenny Gilruth confirmed in a 1 September 2026 letter that she will present the draft Scottish Budget 2027-28 to the Scottish Parliament on Thursday 3 December 2026."
   - "The Scottish Fiscal Commission (SFC) will publish its next forecasts at the same time as the Budget, according to its September 2026 publications list."
   - "The 2027-28 Scottish income tax rates and bands are not yet announced; the 2026-27 rates run from 19% to 48%. The provisional Scottish Rate Resolution vote is Thursday 11 February 2027."
-  - "The time of the statement on 3 December has not been announced."
+  - "The Budget statement has no fixed clock time: the Scottish Parliament's business programme puts it straight after First Minister's Questions, which begin at 2.00 pm UK time (9 a.m. ET) on 3 December."
 faq:
   - q: "When is the Scottish Budget 2027-28?"
     a: "Thursday 3 December 2026. Jenny Gilruth, Deputy First Minister and Cabinet Secretary for Finance and Local Government, wrote on 1 September 2026 that she will present the draft Scottish Budget 2027-28 to Parliament on that day."
   - q: "What time is the Scottish Budget statement on 3 December?"
-    a: "Not announced. The Scottish Parliament had not published a business listing for the day when we checked, so no start time is confirmed."
+    a: "No fixed time. The Scottish Parliament's business programme for Thursday 3 December lists the Ministerial Statement: Scottish Budget 2027-28 straight after First Minister's Questions, which begin at 2.00 pm UK time (9 a.m. ET). Decision Time is 5.00 pm."
   - q: "Will Scottish income tax rates change in April 2027?"
     a: "Not yet announced. The 2027-28 rates and bands are expected in the 3 December Budget, and the provisional Scottish Rate Resolution vote is Thursday 11 February 2027. Until then, the 2026-27 rates in the table above are the ones in force."
   - q: "When did the last Scottish Budget happen?"
@@ -83,6 +83,14 @@ sources:
     url: "https://www.parliament.scot/-/media/files/committees/session-7/finance-committee/correspondence/2026/20261104-budget-bill-timetable-cab-sec-flg-to-fpac.pdf"
     publisher: "Scottish Parliament"
     date: "2026-11-04"
+  - title: "S7M-02080 | Scottish Parliament Website"
+    url: "https://www.parliament.scot/chamber-and-committees/votes-and-motions/S7M-02080"
+    publisher: "The Scottish Parliament"
+    date: "2026-11-17"
+  - title: "Scottish economic bulletin: November 2026"
+    url: "https://www.gov.scot/publications/scottish-economic-bulletin-november-2026/pages/8/"
+    publisher: "Scottish Government"
+    date: "2026-11-11"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -99,10 +107,10 @@ assets:
     slug: scottish-budget-2027-28-key-dates
     group: scottish-budget-2027-28
     title: "Scottish Budget 2027-28 Key Dates 2026"
-    subtitle: "Budget day, forecasts and the statement time not yet announced"
-    note: "Source: Scottish Government letter to the Finance and Public Administration Committee, 1 September 2026; Scottish Fiscal Commission, Forthcoming Publications, September 2026."
-    description: "One-page Scottish Budget 2027-28 sheet: the 3 December 2026 Budget date, same-day Scottish Fiscal Commission forecasts and the statement time not yet announced."
-    alt: "Printable Scottish Budget 2027-28 key dates sheet with the 3 December 2026 Budget date and the unannounced statement time"
+    subtitle: "Budget day, forecasts and the statement after First Minister's Questions"
+    note: "Source: Scottish Government letter to the Finance and Public Administration Committee, 1 September 2026; Scottish Fiscal Commission, Forthcoming Publications, September 2026; Scottish Parliament, motion S7M-02080."
+    description: "One-page Scottish Budget 2027-28 sheet: the 3 December 2026 Budget date, same-day Scottish Fiscal Commission forecasts and the statement after First Minister's Questions."
+    alt: "Printable Scottish Budget 2027-28 key dates sheet with the 3 December 2026 Budget date and the statement after First Minister's Questions"
     data:
       target: { date: "2026-12-03", label: "Budget day" }
       columns: ["Budget", "SFC forecasts"]
@@ -114,26 +122,24 @@ assets:
           quote: "1 September 2026"
         - date: "2026-12-03"
           cells:
-            Budget: "Draft Scottish Budget 2027-28 presented to Parliament"
+            Budget: { text: "Draft Scottish Budget 2027-28 presented after First Minister's Questions (2.00 pm UK time)", src: 15, quote: "followed by Ministerial Statement: Scottish Budget 2027-28" }
             SFC forecasts: { text: "Published at the same time as the Budget", src: 3, quote: "to present its 2027-28 Budget on Thursday 3 December 2026." }
           src: 1
           quote: "On the basis of these considerations, I can confirm that I will present the draft Scottish Budget 2027-28 to Parliament on Thursday 03 December 2026."
-      unconfirmed:
-        - { label: "Time of the Budget statement on 3 December", why: "Not announced; no Parliament business listing yet" }
 downloads:
   - group: "Scottish Budget 2027-28 Key Dates 2026 printables"
     title: "Scottish Budget 2027-28 Key Dates 2026"
-    description: "One-page Scottish Budget 2027-28 sheet: the 3 December 2026 Budget date, same-day Scottish Fiscal Commission forecasts and the statement time not yet announced."
+    description: "One-page Scottish Budget 2027-28 sheet: the 3 December 2026 Budget date, same-day Scottish Fiscal Commission forecasts and the statement after First Minister's Questions."
     preview: ../../../../assets/news/scottish-budget-2027-28/scottish-budget-2027-28-key-dates.png
-    alt: "Printable Scottish Budget 2027-28 key dates sheet with the 3 December 2026 Budget date and the unannounced statement time"
+    alt: "Printable Scottish Budget 2027-28 key dates sheet with the 3 December 2026 Budget date and the statement after First Minister's Questions"
     pdf: "/news/downloads/scottish-budget-2027-28/scottish-budget-2027-28-key-dates.pdf"
     png: "/news/downloads/scottish-budget-2027-28/scottish-budget-2027-28-key-dates.png"
     pages: 1
   - group: "Scottish Budget 2027-28 Key Dates 2026 printables"
     title: "Scottish Budget 2027-28 Key Dates 2026 (A4)"
-    description: "One-page Scottish Budget 2027-28 sheet: the 3 December 2026 Budget date, same-day Scottish Fiscal Commission forecasts and the statement time not yet announced. A4 paper."
+    description: "One-page Scottish Budget 2027-28 sheet: the 3 December 2026 Budget date, same-day Scottish Fiscal Commission forecasts and the statement after First Minister's Questions. A4 paper."
     preview: ../../../../assets/news/scottish-budget-2027-28/scottish-budget-2027-28-key-dates-a4.png
-    alt: "Printable Scottish Budget 2027-28 key dates sheet with the 3 December 2026 Budget date and the unannounced statement time, A4"
+    alt: "Printable Scottish Budget 2027-28 key dates sheet with the 3 December 2026 Budget date and the statement after First Minister's Questions, A4"
     pdf: "/news/downloads/scottish-budget-2027-28/scottish-budget-2027-28-key-dates-a4.pdf"
     png: "/news/downloads/scottish-budget-2027-28/scottish-budget-2027-28-key-dates-a4.png"
     pages: 1
@@ -148,7 +154,7 @@ Thursday 3 December 2026. Gilruth wrote to Clare Haughey, Member of the Scottish
 
 The SFC's "Forthcoming Publications - September 2026" page agrees. It says the Scottish Government is "to present its 2027-28 Budget on Thursday 3 December 2026" and adds: "We will publish our next forecasts – Scotland's Economic and Fiscal Forecasts – at the same time as the Budget."
 
-The time of the statement is not announced. The Scottish Parliament had no business listing for 3 December when we checked, so we give no start time.
+The statement has no fixed clock time. Business Programme motion S7M-02080, lodged by Jamie Hepburn on Tuesday 17 November 2026 and taken in the Chamber on Wednesday 18 November, sets the order for Thursday 3 December: "1.30 pm General Questions", "2.00 pm First Minister's Questions (Party Leaders)", "followed by Ministerial Statement: Scottish Budget 2027-28", "followed by Scottish Government Business" and "5.00 pm Decision Time". The Budget statement therefore comes after First Minister's Questions, which begin at 2.00 pm UK time (9 a.m. ET). The SFC forecasts are still due alongside the Budget, according to the Scottish Government's "Scottish economic bulletin: November 2026" of 11 November 2026; the exact time of their publication is not yet announced.
 
 The UK Budget Gilruth's letter waited for took place on 28 October 2026. The Scottish Government said that day that it delivers a real terms cut of around £650 million to Scotland's budget in 2027-28, made up of a 1.3% cut in the resource block grant (around £550 million) and a 1.5% cut in capital (around £100 million). How the Scottish Government responds is for the 3 December Budget.
 
@@ -205,4 +211,4 @@ The £25,000 line is £753.73 at 19% plus £1,692.60 on the next £8,463 at 20%.
 
 ## Printable and calendars
 
-The downloads below hold a one-page sheet with the Budget date, the same-day forecasts and the statement time not yet announced; an A4 copy is included. Mark 3 December on our [December 2026 printable calendar](/december-calendars.html) and 6 April on the [April 2027 printable calendar](/april-calendars.html). For the UK Parliament's Budget, see our story on the [UK Budget 2026 date and key dates](/news/uk-budget-2026-date-wednesday-28-october-what-time/), and for Scotland's days off, the [St Andrew's Day 2026 story](/news/st-andrews-day-2026-scotland-bank-holiday-monday-november-30/).
+The downloads below hold a one-page sheet with the Budget date, the same-day forecasts and the statement after First Minister's Questions; an A4 copy is included. Mark 3 December on our [December 2026 printable calendar](/december-calendars.html) and 6 April on the [April 2027 printable calendar](/april-calendars.html). For the UK Parliament's Budget, see our story on the [UK Budget 2026 date and key dates](/news/uk-budget-2026-date-wednesday-28-october-what-time/), and for Scotland's days off, the [St Andrew's Day 2026 story](/news/st-andrews-day-2026-scotland-bank-holiday-monday-november-30/).
