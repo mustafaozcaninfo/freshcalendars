@@ -30,7 +30,7 @@ assets:
       tasks:
         - { daysBefore: 1, task: "Dec. 24: pick up the Farmhouse Feast before the restaurant closes at 7 p.m." }
         - { daysBefore: 0, task: "Dec. 25: start heating about two hours before you plan to eat" }
-      fill: ["Pickup time reserved", "Guests", "Start heating at", "Hours Dec. 26"]
+      fill: ["Pickup time reserved", "People to serve", "Start heating at", "Hours Dec. 26"]
       unconfirmed:
         - { label: "Dec. 26 hours", why: "Not on the Bob Evans page read Dec. 2, 2026" }
         - { label: "2026 Farmhouse Feast prices", why: "Not on the Bob Evans page read Dec. 2, 2026" }
