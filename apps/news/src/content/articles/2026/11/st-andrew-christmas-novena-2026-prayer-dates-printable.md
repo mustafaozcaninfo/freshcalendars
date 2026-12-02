@@ -94,7 +94,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/when-is/christmas-eve/"
     label: "When is Christmas Eve?"
-related: [when-does-advent-start-2026-november-29-advent-wreath-candles, immaculate-conception-2026-holy-day-of-obligation-december-8, saint-nicholas-day-2026-december-6-eve-december-5]
+related: [when-does-advent-start-2026-november-29-advent-wreath-candles, immaculate-conception-2026-holy-day-of-obligation-december-8, gaudete-sunday-2026-december-13-rose-candle]
 downloads:
   - group: "St. Andrew Christmas Novena 2026 Tracker printables"
     title: "St. Andrew Christmas Novena 2026 Tracker, Nov. 30 to Dec. 24"
