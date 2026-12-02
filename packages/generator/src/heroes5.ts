@@ -771,6 +771,11 @@ export const PUZZLE_HEROES: [string, string, string, string, string, string, str
   ["nyt-mini-crossword-answers-december-2-2026", "mini", "#13261f", "#fca5a5", "NYT Mini · Wed., Dec. 2, 2026", "NYT Mini answers", "A hint for every clue first, the full grid at the end.", "nyt-mini-december-2-a"],
   ["nyt-midi-crossword-answers-december-2-2026", "midi", "#2a1530", "#86efac", "NYT Midi · Wed., Dec. 2, 2026", "NYT Midi answers", "A hint for every clue and the theme first, the full grid at the end.", "nyt-midi-december-2-a"],
   ["nyt-crossword-answers-december-2-2026", "crossword", "#14213a", "#fdba74", "NYT Crossword · Wed., Dec. 2, 2026", "NYT Crossword answers", "A hint for every clue first, the full solved grid at the end.", "nyt-crossword-december-2-a"],
+  ["wordle-hint-answer-today-december-14-2026-2004", "wordle", "#121213", "#86efac", "Wordle #2004 · Mon., Dec. 14, 2026", "Wordle hints today", "Clues from gentle to strong, the answer only at the end.", "wordle-december-14-a"],
+  ["nyt-connections-hints-answers-december-14-2026-1282", "connections", "#2a1f12", "#f9a8d4", "Connections #1282 · Mon., Dec. 14, 2026", "Connections hints", "Two hints for every group first, answers only at the end.", "nyt-connections-december-14-d"],
+  ["nyt-strands-hints-answers-december-14-2026-1016", "strands", "#0f2f3a", "#86efac", "Strands #1016 · Mon., Dec. 14, 2026", "Strands hints today", "Spangram and theme-word hints first, answers at the end.", "nyt-strands-december-14-a"],
+  ["nyt-pips-hints-answers-december-14-2026", "pips", "#1e293b", "#93c5fd", "Pips · Mon., Dec. 14, 2026", "Pips hints today", "Hints for Easy, Medium and Hard, placements at the end.", "nyt-pips-december-14-a"],
+  ["contexto-answer-hints-december-7-2026-1541", "contexto", "#0f172a", "#86efac", "Contexto #1541 · Mon., Dec. 7, 2026", "Contexto hints", "Close words and hints first, the secret word only at the end.", "contexto-december-7-a"],
 ];
 
 export async function buildHeroes5(only?: string): Promise<void> {
