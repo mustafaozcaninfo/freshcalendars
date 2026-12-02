@@ -35,7 +35,7 @@ assets:
           quote: "JCPenney stores will be closed on Thanksgiving Day and Christmas Day."
       note: "Write your store's phone number and its hours for Dec. 24, 25 and 26 here."
       unconfirmed:
-        - { label: "2026 Christmas Eve and Christmas Day hours", why: "JCPenney had not posted them as of Dec. 2, 2026" }
+        - { label: "2026 Christmas Eve and Christmas Day hours", why: "JCPenney has not posted them yet" }
         - { label: "Sat., Dec. 26 hours", why: "Not listed in JCPenney's 2025 release" }
         - { label: "Christmas Eve closing time", why: "Not listed in JCPenney's 2025 release" }
         - { label: "New Year's Eve and New Year's Day hours", why: "Not listed in JCPenney's 2025 release" }

@@ -18,7 +18,7 @@ assets:
     group: bjs-hours-2026
     title: "BJ's Christmas and New Year's Hours 2026"
     subtitle: "2026 hours not yet posted; BJ's 2025 holiday hours for comparison"
-    note: "Source: BJ's Wholesale Club newsroom release of Nov. 17, 2025 (2025 hours). BJ's had not posted 2026 holiday hours as of Dec. 2, 2026."
+    note: "Source: BJ's Wholesale Club newsroom release of Nov. 17, 2025 (2025 hours). BJ's has not posted 2026 holiday hours."
     description: "One-page BJ's holiday hours card: 2025 Christmas Eve, Christmas Day, New Year's Eve and Day hours beside 2026 dates, with a line to write your club's hours."
     alt: "Printable BJ's Wholesale Club holiday hours card with 2025 hours for Christmas Eve, Christmas Day, New Year's Eve and New Year's Day beside the 2026 dates"
     data:
@@ -41,7 +41,7 @@ assets:
           quote: "New Year's Day, Thursday, January 1: 9 a.m. – 7 p.m."
       note: "Write your club's phone number and its 2026 hours for Dec. 24, 25, 26, 31 and Jan. 1 here."
       unconfirmed:
-        - { label: "2026 Christmas Eve, Christmas Day, New Year's Eve and New Year's Day hours", why: "BJ's had not posted them where we could read them as of Dec. 2, 2026" }
+        - { label: "2026 Christmas Eve, Christmas Day, New Year's Eve and New Year's Day hours", why: "BJ's had not posted them yet" }
         - { label: "Sat., Dec. 26, 2026 hours", why: "Not among the 2025 hours" }
         - { label: "Gas, optical and tire center holiday hours", why: "Not in the 2025 hours we have" }
 hero:
