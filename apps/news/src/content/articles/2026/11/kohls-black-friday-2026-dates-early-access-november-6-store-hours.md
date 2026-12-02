@@ -85,7 +85,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/when-is/black-friday/"
     label: "When is Black Friday?"
-related: [black-friday-2026-store-hours-walmart-target-best-buy, black-friday-2026-giveaways-first-customers-by-store, kohls-cyber-monday-2026-cyber-deals-november-29-30]
+related: [black-friday-2026-store-hours-walmart-target-best-buy, is-kohls-open-christmas-day-2026-christmas-eve-hours, kohls-cyber-monday-2026-cyber-deals-november-29-30]
 draft: false
 ---
 

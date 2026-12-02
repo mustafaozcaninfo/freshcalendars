@@ -83,7 +83,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [kohls-black-friday-2026-dates-early-access-november-6-store-hours, black-friday-2026-store-hours-walmart-target-best-buy, christmas-eve-christmas-day-2026-store-hours]
+related: [kohls-black-friday-2026-dates-early-access-november-6-store-hours, is-jcpenney-open-christmas-day-2026-christmas-eve-hours, christmas-eve-christmas-day-2026-store-hours]
 downloads:
   - group: "JCPenney Black Friday 2026 Dates and Hours printables"
     title: "JCPenney Black Friday 2026 Dates and Hours"
