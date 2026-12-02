@@ -1,13 +1,7 @@
 {
- "generatedAt": "2026-12-01T09:14:29.068Z",
+ "generatedAt": "2026-12-02T06:53:27.502Z",
  "site": "https://freshcalendars.com/",
  "daily": [
-  {
-   "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
-   "Clicks": 5,
-   "Date": "/Date(1754006400000)/",
-   "Impressions": 9963
-  },
   {
    "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
    "Clicks": 2,
@@ -2911,6 +2905,18 @@
    "Clicks": 565,
    "Date": "/Date(1795824000000)/",
    "Impressions": 34768
+  },
+  {
+   "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+   "Clicks": 481,
+   "Date": "/Date(1795910400000)/",
+   "Impressions": 35359
+  },
+  {
+   "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+   "Clicks": 707,
+   "Date": "/Date(1795996800000)/",
+   "Impressions": 72549
   }
  ],
  "queries": [
@@ -4403,19 +4409,19 @@
    "ctr": 0.02857142857142857
   },
   {
-   "key": "snl 11/14/26",
-   "clicks": 1,
-   "impressions": 69,
-   "posW": 276,
-   "position": 4,
-   "ctr": 0.014492753623188406
-  },
-  {
    "key": "focker in law release",
    "clicks": 1,
    "impressions": 69,
    "posW": 345,
    "position": 5,
+   "ctr": 0.014492753623188406
+  },
+  {
+   "key": "snl 11/14/26",
+   "clicks": 1,
+   "impressions": 69,
+   "posW": 276,
+   "position": 4,
    "ctr": 0.014492753623188406
   },
   {
@@ -4499,14 +4505,6 @@
    "ctr": 0.031746031746031744
   },
   {
-   "key": "2027 calendar with weeks",
-   "clicks": 5,
-   "impressions": 63,
-   "posW": 223,
-   "position": 3.5396825396825395,
-   "ctr": 0.07936507936507936
-  },
-  {
    "key": "light up night pittsburgh 2026",
    "clicks": 2,
    "impressions": 63,
@@ -4523,14 +4521,6 @@
    "ctr": 0.015873015873015872
   },
   {
-   "key": "meijer thanksgiving hours 2026",
-   "clicks": 2,
-   "impressions": 63,
-   "posW": 189,
-   "position": 3,
-   "ctr": 0.031746031746031744
-  },
-  {
    "key": "connections november 26",
    "clicks": 2,
    "impressions": 63,
@@ -4539,12 +4529,12 @@
    "ctr": 0.031746031746031744
   },
   {
-   "key": "connections november 24",
+   "key": "meijer thanksgiving hours 2026",
    "clicks": 2,
-   "impressions": 62,
-   "posW": 434,
-   "position": 7,
-   "ctr": 0.03225806451612903
+   "impressions": 63,
+   "posW": 189,
+   "position": 3,
+   "ctr": 0.031746031746031744
   },
   {
    "key": "is tj maxx open on thanksgiving",
@@ -4552,6 +4542,14 @@
    "impressions": 62,
    "posW": 124,
    "position": 2,
+   "ctr": 0.03225806451612903
+  },
+  {
+   "key": "connections november 24",
+   "clicks": 2,
+   "impressions": 62,
+   "posW": 434,
+   "position": 7,
    "ctr": 0.03225806451612903
   },
   {
@@ -4907,6 +4905,14 @@
    "ctr": 0.05714285714285714
   },
   {
+   "key": "2027 calendar with weeks",
+   "clicks": 3,
+   "impressions": 34,
+   "posW": 136,
+   "position": 4,
+   "ctr": 0.08823529411764706
+  },
+  {
    "key": "black friday ads 2026 date",
    "clicks": 3,
    "impressions": 34,
@@ -5009,6 +5015,14 @@
    "posW": 29,
    "position": 1,
    "ctr": 0.20689655172413793
+  },
+  {
+   "key": "2028 calendar printable free",
+   "clicks": 2,
+   "impressions": 29,
+   "posW": 145,
+   "position": 5,
+   "ctr": 0.06896551724137931
   },
   {
    "key": "2027 calendar week numbers",
@@ -5163,6 +5177,14 @@
    "ctr": 0.16666666666666666
   },
   {
+   "key": "federal pay calendar 2027",
+   "clicks": 2,
+   "impressions": 18,
+   "posW": 126,
+   "position": 7,
+   "ctr": 0.1111111111111111
+  },
+  {
    "key": "nfl week 9 pick sheet 2026",
    "clicks": 2,
    "impressions": 18,
@@ -5184,14 +5206,6 @@
    "impressions": 18,
    "posW": 36,
    "position": 2,
-   "ctr": 0.1111111111111111
-  },
-  {
-   "key": "federal pay calendar 2027",
-   "clicks": 2,
-   "impressions": 18,
-   "posW": 126,
-   "position": 7,
    "ctr": 0.1111111111111111
   },
   {
@@ -5243,19 +5257,19 @@
    "ctr": 0.26666666666666666
   },
   {
-   "key": "spelling bee 11/4/26",
-   "clicks": 2,
-   "impressions": 14,
-   "posW": 56,
-   "position": 4,
-   "ctr": 0.14285714285714285
-  },
-  {
    "key": "royal winter fair 2026 hours",
    "clicks": 2,
    "impressions": 14,
    "posW": 42,
    "position": 3,
+   "ctr": 0.14285714285714285
+  },
+  {
+   "key": "spelling bee 11/4/26",
+   "clicks": 2,
+   "impressions": 14,
+   "posW": 56,
+   "position": 4,
    "ctr": 0.14285714285714285
   },
   {
@@ -5267,7 +5281,7 @@
    "ctr": 0.21428571428571427
   },
   {
-   "key": "tube strike november 26 2026",
+   "key": "operation shoebox 2026",
    "clicks": 2,
    "impressions": 14,
    "posW": 28,
@@ -5275,7 +5289,7 @@
    "ctr": 0.14285714285714285
   },
   {
-   "key": "operation shoebox 2026",
+   "key": "tube strike november 26 2026",
    "clicks": 2,
    "impressions": 14,
    "posW": 28,
@@ -5304,14 +5318,6 @@
    "impressions": 13,
    "posW": 39,
    "position": 3,
-   "ctr": 0.23076923076923078
-  },
-  {
-   "key": "fresno unified calendar 26-27",
-   "clicks": 3,
-   "impressions": 13,
-   "posW": 13,
-   "position": 1,
    "ctr": 0.23076923076923078
   }
  ],
@@ -6797,19 +6803,19 @@
    "ctr": 0.08433734939759036
   },
   {
-   "key": "https://freshcalendars.com/news/streaming-black-friday-2026-deals-paramount-plus-hbo-max-peacock/",
-   "clicks": 7,
-   "impressions": 329,
-   "posW": 1974,
-   "position": 6,
-   "ctr": 0.02127659574468085
-  },
-  {
    "key": "https://freshcalendars.com/news/downloads/petsmart-black-friday-2026/petsmart-black-friday-2026-offers-and-end-dates.pdf",
    "clicks": 7,
    "impressions": 329,
    "posW": 1645,
    "position": 5,
+   "ctr": 0.02127659574468085
+  },
+  {
+   "key": "https://freshcalendars.com/news/streaming-black-friday-2026-deals-paramount-plus-hbo-max-peacock/",
+   "clicks": 7,
+   "impressions": 329,
+   "posW": 1974,
+   "position": 6,
    "ctr": 0.02127659574468085
   },
   {
@@ -7424,42 +7430,6 @@
  "crawl": [
   {
    "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
-   "AllOtherCodes": 94,
-   "BlockedByRobotsTxt": 0,
-   "Code2xx": 1632,
-   "Code301": 120,
-   "Code302": 60,
-   "Code4xx": 28,
-   "Code5xx": 7,
-   "ConnectionTimeout": 3,
-   "ContainsMalware": 0,
-   "CrawledPages": 3242,
-   "CrawlErrors": 56,
-   "Date": "/Date(1793404800000)/",
-   "DnsFailures": 0,
-   "InIndex": 1624,
-   "InLinks": 373
-  },
-  {
-   "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
-   "AllOtherCodes": 108,
-   "BlockedByRobotsTxt": 0,
-   "Code2xx": 1859,
-   "Code301": 121,
-   "Code302": 60,
-   "Code4xx": 42,
-   "Code5xx": 2,
-   "ConnectionTimeout": 1,
-   "ContainsMalware": 0,
-   "CrawledPages": 3854,
-   "CrawlErrors": 44,
-   "Date": "/Date(1793491200000)/",
-   "DnsFailures": 0,
-   "InIndex": 1836,
-   "InLinks": 376
-  },
-  {
-   "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
    "AllOtherCodes": 108,
    "BlockedByRobotsTxt": 0,
    "Code2xx": 1859,
@@ -7961,6 +7931,42 @@
    "DnsFailures": 0,
    "InIndex": 5229,
    "InLinks": 483
+  },
+  {
+   "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+   "AllOtherCodes": 720,
+   "BlockedByRobotsTxt": 150,
+   "Code2xx": 5949,
+   "Code301": 259,
+   "Code302": 58,
+   "Code4xx": 46,
+   "Code5xx": 1,
+   "ConnectionTimeout": 0,
+   "ContainsMalware": 0,
+   "CrawledPages": 9018,
+   "CrawlErrors": 45,
+   "Date": "/Date(1795996800000)/",
+   "DnsFailures": 0,
+   "InIndex": 5323,
+   "InLinks": 516
+  },
+  {
+   "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+   "AllOtherCodes": 749,
+   "BlockedByRobotsTxt": 167,
+   "Code2xx": 6023,
+   "Code301": 264,
+   "Code302": 58,
+   "Code4xx": 52,
+   "Code5xx": 1,
+   "ConnectionTimeout": 0,
+   "ContainsMalware": 0,
+   "CrawledPages": 9177,
+   "CrawlErrors": 48,
+   "Date": "/Date(1796083200000)/",
+   "DnsFailures": 0,
+   "InIndex": 5404,
+   "InLinks": 575
   }
  ],
  "failed": []

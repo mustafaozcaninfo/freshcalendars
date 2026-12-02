@@ -1,6 +1,6 @@
 # Reader signals (generated, do not edit)
 
-Built 2026-12-01T09:14 UTC by `scripts/news-readers.mjs` from the first-party beacon (last 7 days, `traffic.md`) and Microsoft Clarity (last 24 hours, `clarity.md`). What each desk does with it: `docs/DESK.md`, "Reader data". Puzzle pages are left out of the desk lists (the puzzle desk owns them).
+Built 2026-12-02T06:53 UTC by `scripts/news-readers.mjs` from the first-party beacon (last 7 days, `traffic.md`) and Microsoft Clarity (last 24 hours, `clarity.md`). What each desk does with it: `docs/DESK.md`, "Reader data". Puzzle pages are left out of the desk lists (the puzzle desk owns them).
 
 ## Readers leave fast (search desk: UX briefs)
 
@@ -8,31 +8,31 @@ Story pages with 30+ beacon views whose readers stay under 60% of the site's ave
 
 | Story | Views | Avg. seconds (site) | Avg. scroll | Why |
 |---|---:|---:|---:|---|
-| liquor-stores-open-thanksgiving-2026-by-state | 779 | 46 (71) | 19% | low scroll |
-| black-friday-2026-ad-tracker-walmart-target-best-buy | 197 | 44 (71) | 16% | low scroll |
-| free-parking-holidays-2026-meters-thanksgiving-christmas-by-city | 126 | 30 (71) | 19% | leave fast, low scroll |
-| ace-hardware-black-friday-2026-50-percent-off-november-27-bf26 | 116 | 54 (71) | 20% | low scroll |
-| hollywood-christmas-parade-2026-date-route-tv | 103 | 79 (71) | 19% | low scroll |
-| boxing-schedule-december-2026-fight-dates-times | 81 | 46 (71) | 11% | low scroll |
-| cta-holiday-train-2026-schedule-lines-dates | 75 | 42 (71) | 27% | leave fast |
-| advent-calendar-2026-dates-free-printable | 68 | 63 (71) | 20% | low scroll |
-| is-ross-open-thanksgiving-2026-burlington-black-friday-hours | 66 | 25 (71) | 13% | leave fast, low scroll |
-| is-heb-open-thanksgiving-2026-christmas-eve-hours | 66 | 55 (71) | 11% | low scroll |
-| printable-nfl-schedule-2026-2027-pdf | 52 | 53 (71) | 15% | low scroll |
-| december-2026-calendar-printable | 52 | 24 (71) | 19% | leave fast, low scroll |
-| barnes-noble-black-friday-2026-50-percent-off-biggest-books | 48 | 22 (71) | 16% | leave fast, low scroll |
-| dicks-sporting-goods-black-friday-2026-deals-november-22-hours | 48 | 35 (71) | 24% | leave fast |
-| elf-on-the-shelf-2026-arrival-ideas-calendar-printable | 48 | 28 (71) | 22% | leave fast |
-| chuck-e-cheese-black-friday-2026-2000-bonus-e-tickets | 47 | 28 (71) | 13% | leave fast, low scroll |
-| is-tj-maxx-open-thanksgiving-2026-marshalls-homegoods-hours | 45 | 100 (71) | 12% | low scroll |
-| five-below-black-friday-2026-doorbusters-november-27 | 42 | 41 (71) | 24% | leave fast |
-| is-meijer-open-thanksgiving-2026-black-friday-hours | 42 | 32 (71) | 10% | leave fast, low scroll |
-| printables | 41 | 19 (71) | 19% | leave fast, low scroll |
-| kohls-cyber-monday-2026-cyber-deals-november-29-30 | 40 | 77 (71) | 20% | low scroll |
-| army-navy-game-2026-date-kickoff-time-metlife-stadium-tv | 39 | 106 (71) | 15% | low scroll |
-| cyber-monday-2026-date-sale-start-times-by-store | 38 | 25 (71) | 9% | leave fast, low scroll |
-| hanukkah-2026-dates-calendar | 38 | 28 (71) | 14% | leave fast, low scroll |
-| macys-black-friday-2026-store-hours-sale-dates | 35 | 64 (71) | 16% | low scroll |
+| liquor-stores-open-thanksgiving-2026-by-state | 744 | 47 (69) | 19% | low scroll |
+| black-friday-2026-ad-tracker-walmart-target-best-buy | 175 | 43 (69) | 15% | low scroll |
+| free-parking-holidays-2026-meters-thanksgiving-christmas-by-city | 119 | 29 (69) | 20% | leave fast, low scroll |
+| hollywood-christmas-parade-2026-date-route-tv | 100 | 80 (69) | 19% | low scroll |
+| boxing-schedule-december-2026-fight-dates-times | 89 | 45 (69) | 11% | low scroll |
+| dmv-holiday-closures-2026-thanksgiving-christmas-eve-by-state | 77 | 45 (69) | 20% | low scroll |
+| advent-calendar-2026-dates-free-printable | 76 | 60 (69) | 19% | low scroll |
+| december-2026-calendar-printable | 74 | 22 (69) | 17% | leave fast, low scroll |
+| cta-holiday-train-2026-schedule-lines-dates | 73 | 40 (69) | 26% | leave fast |
+| is-ross-open-thanksgiving-2026-burlington-black-friday-hours | 66 | 25 (69) | 13% | leave fast, low scroll |
+| is-heb-open-thanksgiving-2026-christmas-eve-hours | 61 | 56 (69) | 11% | low scroll |
+| elf-on-the-shelf-2026-arrival-ideas-calendar-printable | 53 | 28 (69) | 23% | leave fast |
+| printable-nfl-schedule-2026-2027-pdf | 47 | 55 (69) | 12% | low scroll |
+| chuck-e-cheese-black-friday-2026-2000-bonus-e-tickets | 47 | 33 (69) | 13% | leave fast, low scroll |
+| dicks-sporting-goods-black-friday-2026-deals-november-22-hours | 46 | 36 (69) | 23% | leave fast |
+| hanukkah-2026-dates-calendar | 45 | 28 (69) | 19% | leave fast, low scroll |
+| five-below-black-friday-2026-doorbusters-november-27 | 44 | 37 (69) | 22% | leave fast |
+| barnes-noble-black-friday-2026-50-percent-off-biggest-books | 44 | 23 (69) | 16% | leave fast, low scroll |
+| army-navy-game-2026-date-kickoff-time-metlife-stadium-tv | 43 | 95 (69) | 13% | low scroll |
+| is-tj-maxx-open-thanksgiving-2026-marshalls-homegoods-hours | 42 | 106 (69) | 11% | low scroll |
+| printables | 41 | 20 (69) | 19% | leave fast, low scroll |
+| kohls-cyber-monday-2026-cyber-deals-november-29-30 | 41 | 75 (69) | 19% | low scroll |
+| cyber-monday-2026-date-sale-start-times-by-store | 38 | 25 (69) | 9% | leave fast, low scroll |
+| drive-thru-christmas-lights-2026-by-state | 38 | 27 (69) | 26% | leave fast |
+| week-numbers-2027-calendar-printable | 37 | 27 (69) | 49% | leave fast |
 
 ## Clarity: what readers struggle with (search desk: UX briefs)
 
@@ -50,12 +50,12 @@ Script errors in 30%+ of sessions come from code or ad scripts, never from a sto
 
 Slow taps (Interaction to Next Paint over 200 ms, beacon, 7 days): fix the element or the script named, then compare the share the week after.
 
-- /news/kohls-black-friday-2026-dates-early-access-november-6-store-hours/: 11 of 36 views with a tap were slow (avg. 371 ms)
-- element body, script (none over 50 ms): 30 slow taps, avg. 2,119 ms, input delay 17 ms
-- element (not recorded), script (none over 50 ms): 29 slow taps, avg. 393 ms, input delay 27 ms
-- element div.grippy-host, script (none over 50 ms): 17 slow taps, avg. 658 ms, input delay 269 ms
-- element div.article-layout, script (none over 50 ms): 16 slow taps, avg. 886 ms, input delay 627 ms
-- element div.article-byline-row, script (none over 50 ms): 14 slow taps, avg. 893 ms, input delay 864 ms
+- /news/black-friday-2026-ad-tracker-walmart-target-best-buy/: 7 of 27 views with a tap were slow (avg. 512 ms)
+- element body, script (none over 50 ms): 27 slow taps, avg. 1,943 ms, input delay 19 ms
+- element (not recorded), script (none over 50 ms): 27 slow taps, avg. 397 ms, input delay 29 ms
+- element div.grippy-host, script (none over 50 ms): 17 slow taps, avg. 699 ms, input delay 268 ms
+- element div.article-layout, script (none over 50 ms): 15 slow taps, avg. 1,038 ms, input delay 644 ms
+- element a.pt-btn, script (none over 50 ms): 9 slow taps, avg. 3,063 ms, input delay 0 ms
 
 ## Reading by category (research desk: weigh topics)
 
@@ -63,21 +63,21 @@ Beacon views of the last 7 days against the 7 before, per category, and views pe
 
 | Category | Views | Week before | Change | Stories read | Views per story | Avg. seconds |
 |---|---:|---:|---:|---:|---:|---:|
-| sports | 4,764 | 1,969 | +142% | 181 | 26 | 81 |
-| retail-dates | 3,933 | 1,429 | +175% | 136 | 29 | 53 |
-| holidays | 3,101 | 1,857 | +67% | 130 | 24 | 59 |
-| puzzles | 1,807 | 1,155 | +56% | 160 | 11 | 36 |
-| entertainment | 668 | 621 | +8% | 62 | 11 | 48 |
-| uk-canada | 524 | 594 | -12% | 62 | 8 | 43 |
-| calendar-guides | 322 | 338 | -5% | 46 | 7 | 43 |
-| sky-events | 274 | 240 | +14% | 17 | 16 | 52 |
-| planning | 261 | 110 | +137% | 25 | 10 | 31 |
-| school-calendars | 252 | 177 | +42% | 58 | 4 | 19 |
-| money-benefits | 172 | 77 | +123% | 31 | 6 | 53 |
-| elections | 146 | 126 | +16% | 27 | 5 | 54 |
-| gaming-tech | 116 | 140 | -17% | 20 | 6 | 32 |
-| (other) | 45 | 58 | -22% | 2 | 23 | 17 |
-| time-change | 26 | 32 | -19% | 4 | 7 | 11 |
+| sports | 4,682 | 2,237 | +109% | 185 | 25 | 79 |
+| retail-dates | 3,731 | 1,671 | +123% | 138 | 27 | 52 |
+| holidays | 2,970 | 1,985 | +50% | 130 | 23 | 57 |
+| puzzles | 1,883 | 1,116 | +69% | 157 | 12 | 37 |
+| entertainment | 698 | 646 | +8% | 60 | 12 | 44 |
+| uk-canada | 550 | 600 | -8% | 61 | 9 | 40 |
+| calendar-guides | 347 | 303 | +15% | 41 | 8 | 36 |
+| planning | 279 | 106 | +163% | 27 | 10 | 40 |
+| school-calendars | 272 | 181 | +50% | 61 | 4 | 20 |
+| sky-events | 268 | 242 | +11% | 16 | 17 | 63 |
+| money-benefits | 195 | 76 | +157% | 31 | 6 | 53 |
+| elections | 178 | 116 | +53% | 27 | 7 | 49 |
+| gaming-tech | 116 | 143 | -19% | 17 | 7 | 32 |
+| (other) | 50 | 55 | -9% | 4 | 13 | 16 |
+| time-change | 23 | 28 | -18% | 5 | 5 | 10 |
 
 ## Reader experiments
 
