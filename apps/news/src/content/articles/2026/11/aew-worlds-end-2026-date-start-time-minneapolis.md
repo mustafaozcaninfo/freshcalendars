@@ -171,7 +171,7 @@ Times are the ones AEW's events page lists for each venue, so a taping may start
 | Fri., Dec. 4 | ROH Final Battle | [Boeing Center at Tech Port](https://www.allelitewrestling.com/events), San Antonio, TX | 6:00 p.m. CT | 7 p.m. ET / 4 p.m. PT |
 | Sat., Dec. 5 | Collision | [Boeing Center at Tech Port](https://www.allelitewrestling.com/events), San Antonio, TX | 6:00 p.m. CT | 7 p.m. ET / 4 p.m. PT |
 | Wed., Dec. 9 | Dynamite/Collision: Winter Is Coming | [Arena Monterrey](https://www.allelitewrestling.com/events), Monterrey, Mexico | 6:30 p.m. CST | 7:30 p.m. ET / 4:30 p.m. PT |
-| Sun., Dec. 13 | ROH HonorClub Taping (for ROH's streaming service, HonorClub) | [Jacksonville TV studio](https://www.allelitewrestling.com/events), Florida | 2:30 p.m. ET | 2:30 p.m. ET / 11:30 a.m. PT |
+| Sun., Dec. 13 | ROH HonorClub Taping (for ROH's streaming service, HonorClub) | [Jacksonville TV studio](https://www.allelitewrestling.com/events), Jacksonville, FL | 2:30 p.m. ET | 2:30 p.m. ET / 11:30 a.m. PT |
 | Wed., Dec. 16 | Dynamite/Collision | [OG&E Coliseum](https://www.allelitewrestling.com/events), Oklahoma City, OK | 6:30 p.m. CT | 7:30 p.m. ET / 4:30 p.m. PT |
 | Sat., Dec. 19 | **Worlds End** | [Target Center](https://www.allelitewrestling.com/events), Minneapolis, MN | 6:00 p.m. CT | 7 p.m. ET / 4 p.m. PT |
 | Wed., Dec. 23 | Dynamite/Collision: Holiday Bash | [Wintrust Arena](https://www.allelitewrestling.com/events), Chicago, IL | 7:30 p.m. CT | 8:30 p.m. ET / 5:30 p.m. PT |
