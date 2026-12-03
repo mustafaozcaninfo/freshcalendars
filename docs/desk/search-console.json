@@ -1,131 +1,131 @@
 {
- "generatedAt": "2026-12-02T09:14:06.742Z",
+ "generatedAt": "2026-12-03T09:13:59.220Z",
  "site": "sc-domain:freshcalendars.com",
  "windows": [
   {
-   "start": "2026-11-23",
-   "end": "2026-11-29"
+   "start": "2026-11-24",
+   "end": "2026-11-30"
   },
   {
-   "start": "2026-11-16",
-   "end": "2026-11-22"
+   "start": "2026-11-17",
+   "end": "2026-11-23"
   },
   {
-   "start": "2026-11-09",
-   "end": "2026-11-15"
+   "start": "2026-11-10",
+   "end": "2026-11-16"
   }
  ],
  "weeks": {
   "news": [
    {
-    "start": "2026-11-23",
-    "end": "2026-11-29",
-    "clicks": 1675,
-    "impressions": 188913,
+    "start": "2026-11-24",
+    "end": "2026-11-30",
+    "clicks": 1648,
+    "impressions": 196652,
     "days": 7
    },
    {
-    "start": "2026-11-16",
-    "end": "2026-11-22",
-    "clicks": 1348,
-    "impressions": 127755,
+    "start": "2026-11-17",
+    "end": "2026-11-23",
+    "clicks": 1218,
+    "impressions": 126159,
     "days": 7
    },
    {
-    "start": "2026-11-09",
-    "end": "2026-11-15",
-    "clicks": 1784,
-    "impressions": 340534,
+    "start": "2026-11-10",
+    "end": "2026-11-16",
+    "clicks": 1742,
+    "impressions": 241639,
     "days": 7
    }
   ],
   "calendar": [
    {
-    "start": "2026-11-23",
-    "end": "2026-11-29",
-    "clicks": 576,
-    "impressions": 69177,
+    "start": "2026-11-24",
+    "end": "2026-11-30",
+    "clicks": 608,
+    "impressions": 75202,
     "days": 7
    },
    {
-    "start": "2026-11-16",
-    "end": "2026-11-22",
-    "clicks": 274,
-    "impressions": 34988,
+    "start": "2026-11-17",
+    "end": "2026-11-23",
+    "clicks": 316,
+    "impressions": 38835,
     "days": 7
    },
    {
-    "start": "2026-11-09",
-    "end": "2026-11-15",
-    "clicks": 81,
-    "impressions": 9793,
+    "start": "2026-11-10",
+    "end": "2026-11-16",
+    "clicks": 83,
+    "impressions": 11903,
     "days": 7
    }
   ],
   "newsImage": [
    {
-    "start": "2026-11-23",
-    "end": "2026-11-29",
+    "start": "2026-11-24",
+    "end": "2026-11-30",
+    "clicks": 135,
+    "impressions": 80579,
+    "days": 7
+   },
+   {
+    "start": "2026-11-17",
+    "end": "2026-11-23",
     "clicks": 132,
-    "impressions": 78054,
+    "impressions": 74377,
     "days": 7
    },
    {
-    "start": "2026-11-16",
-    "end": "2026-11-22",
-    "clicks": 130,
-    "impressions": 68945,
-    "days": 7
-   },
-   {
-    "start": "2026-11-09",
-    "end": "2026-11-15",
-    "clicks": 290,
-    "impressions": 182398,
+    "start": "2026-11-10",
+    "end": "2026-11-16",
+    "clicks": 232,
+    "impressions": 142818,
     "days": 7
    }
   ],
   "calendarImage": [
    {
-    "start": "2026-11-23",
-    "end": "2026-11-29",
-    "clicks": 39,
-    "impressions": 14443,
+    "start": "2026-11-24",
+    "end": "2026-11-30",
+    "clicks": 38,
+    "impressions": 15466,
     "days": 7
    },
    {
-    "start": "2026-11-16",
-    "end": "2026-11-22",
-    "clicks": 36,
-    "impressions": 12558,
+    "start": "2026-11-17",
+    "end": "2026-11-23",
+    "clicks": 34,
+    "impressions": 12660,
     "days": 7
    },
    {
-    "start": "2026-11-09",
-    "end": "2026-11-15",
+    "start": "2026-11-10",
+    "end": "2026-11-16",
     "clicks": 43,
-    "impressions": 18730,
+    "impressions": 15905,
     "days": 7
    }
   ],
   "newsDiscover": [
    {
-    "start": "2026-11-23",
-    "end": "2026-11-29",
+    "start": "2026-11-24",
+    "end": "2026-11-30",
     "clicks": 0,
     "impressions": 0,
     "days": 7
    },
    {
-    "start": "2026-11-16",
-    "end": "2026-11-22",
+    "start": "2026-11-17",
+    "end": "2026-11-23",
     "clicks": 0,
     "impressions": 0,
     "days": 7
    },
    {
-    "start": "2026-11-09",
-    "end": "2026-11-15",
+    "start": "2026-11-10",
+    "end": "2026-11-16",
     "clicks": 0,
     "impressions": 0,
     "days": 7
@@ -135,7 +135,7 @@
  "gate": [
   {
    "rule": "At least 60% of /news/ URLs published 7 to 21 days ago are indexed",
-   "value": "91% (68 of 75 sampled)",
+   "value": "91% (67 of 74 sampled)",
    "pass": true
   },
   {
@@ -151,6 +151,14 @@
  ],
  "opportunities": [
   {
+   "query": "winter solstice 2026",
+   "page": "https://freshcalendars.com/news/winter-solstice-2026-december-21-shortest-day-sunset-times/",
+   "impressions": 5643,
+   "clicks": 1,
+   "position": 3,
+   "missing": 563
+  },
+  {
    "query": "black friday ads 2026",
    "page": "https://freshcalendars.com/news/black-friday-2026-ad-tracker-walmart-target-best-buy/",
    "impressions": 7405,
@@ -161,7 +169,7 @@
   {
    "query": "dcps calendar 26-27",
    "page": "https://freshcalendars.com/news/dcps-calendar-2026-27-dc-public-schools-breaks/",
-   "impressions": 2562,
+   "impressions": 2570,
    "clicks": 0,
    "position": 4.8,
    "missing": 154
@@ -169,18 +177,18 @@
   {
    "query": "ocps calendar 26-27",
    "page": "https://freshcalendars.com/news/orange-county-public-schools-calendar-2026-27-breaks-holidays/",
-   "impressions": 1358,
-   "clicks": 8,
-   "position": 2.7,
-   "missing": 128
+   "impressions": 1335,
+   "clicks": 7,
+   "position": 2.8,
+   "missing": 127
   },
   {
    "query": "diwali 2026 usa",
    "page": "https://freshcalendars.com/news/diwali-2026-date-lakshmi-puja-time-usa/",
-   "impressions": 5406,
+   "impressions": 5342,
    "clicks": 0,
    "position": 11.4,
-   "missing": 108
+   "missing": 107
   },
   {
    "query": "betraying to the feds maybe",
@@ -193,7 +201,7 @@
   {
    "query": "dcps calendar 2026-27",
    "page": "https://freshcalendars.com/news/dcps-calendar-2026-27-dc-public-schools-breaks/",
-   "impressions": 1127,
+   "impressions": 1128,
    "clicks": 0,
    "position": 4.5,
    "missing": 68
@@ -201,34 +209,18 @@
   {
    "query": "first day of hanukkah 2026",
    "page": "https://freshcalendars.com/news/hanukkah-2026-dates-calendar/",
-   "impressions": 1856,
+   "impressions": 1724,
    "clicks": 0,
-   "position": 7.3,
-   "missing": 65
+   "position": 7.4,
+   "missing": 60
   },
   {
    "query": "the great british bake off free-from week",
    "page": "https://freshcalendars.com/news/great-british-bake-off-2026-free-from-week-tuesday-3-november-episode-schedule/",
-   "impressions": 2938,
-   "clicks": 4,
-   "position": 9.8,
-   "missing": 55
-  },
-  {
-   "query": "ブリティッシュ ベイクオフ s17e7",
-   "page": "https://freshcalendars.com/news/great-british-bake-off-2026-free-from-week-tuesday-3-november-episode-schedule/",
-   "impressions": 1050,
-   "clicks": 10,
-   "position": 3.6,
-   "missing": 53
-  },
-  {
-   "query": "black friday 2026 canada",
-   "page": "https://freshcalendars.com/news/black-friday-canada-2026-november-27-sale-dates-canadian-tire-november-5/",
-   "impressions": 4584,
-   "clicks": 0,
-   "position": 12.5,
-   "missing": 46
+   "impressions": 2206,
+   "clicks": 1,
+   "position": 9.9,
+   "missing": 43
   },
   {
    "query": "black friday 2026 ad",
@@ -241,7 +233,7 @@
   {
    "query": "is ollie's open on thanksgiving",
    "page": "https://freshcalendars.com/news/downloads/ollies-holiday-hours-2026/ollies-holiday-hours-2026.pdf",
-   "impressions": 2057,
+   "impressions": 2058,
    "clicks": 0,
    "position": 9.9,
    "missing": 41
@@ -295,11 +287,11 @@
    "missing": 36
   },
   {
-   "query": "day of the dead 2026",
-   "page": "https://freshcalendars.com/news/day-of-the-dead-2026-dia-de-los-muertos-dates/",
-   "impressions": 1005,
-   "clicks": 0,
-   "position": 6.9,
+   "query": "hello kitty advent calendar",
+   "page": "https://shop.freshcalendars.com/products/hello-kitty-2026-beauty-advent-calendar-24-days",
+   "impressions": 1862,
+   "clicks": 2,
+   "position": 9.2,
    "missing": 35
   },
   {
@@ -319,14 +311,6 @@
    "missing": 34
   },
   {
-   "query": "january holidays 2027",
-   "page": "https://freshcalendars.com/news/january-2027-important-dates-holidays-days-until/",
-   "impressions": 574,
-   "clicks": 0,
-   "position": 4.6,
-   "missing": 34
-  },
-  {
    "query": "jollibee veterans day",
    "page": "https://freshcalendars.com/news/national-chicken-sandwich-day-2026-deals-november-9/",
    "impressions": 550,
@@ -337,49 +321,57 @@
   {
    "query": "lwsd calendar 26 27 pdf",
    "page": "https://freshcalendars.com/news/lake-washington-school-district-calendar-2026-27/",
-   "impressions": 310,
+   "impressions": 331,
    "clicks": 0,
-   "position": 3.2,
-   "missing": 31
+   "position": 3.1,
+   "missing": 33
   },
   {
    "query": "hcpss calendar 26-27",
    "page": "https://freshcalendars.com/news/howard-county-public-schools-calendar-2026-27-breaks/",
-   "impressions": 885,
+   "impressions": 951,
    "clicks": 1,
    "position": 7,
-   "missing": 30
+   "missing": 32
   },
   {
-   "query": "ocps school calendar 26-27",
-   "page": "https://freshcalendars.com/news/orange-county-public-schools-calendar-2026-27-breaks-holidays/",
-   "impressions": 310,
-   "clicks": 2,
-   "position": 2.6,
+   "query": "ブリティッシュ ベイクオフ s17e7",
+   "page": "https://freshcalendars.com/news/great-british-bake-off-2026-free-from-week-tuesday-3-november-episode-schedule/",
+   "impressions": 554,
+   "clicks": 4,
+   "position": 3.6,
    "missing": 29
   },
   {
-   "query": "hello kitty advent calendar",
-   "page": "https://shop.freshcalendars.com/products/hello-kitty-2026-beauty-advent-calendar-24-days",
-   "impressions": 1470,
-   "clicks": 1,
-   "position": 9.3,
-   "missing": 28
-  },
-  {
-   "query": "first night of hanukkah 2026",
-   "page": "https://freshcalendars.com/news/hanukkah-2026-dates-calendar/",
-   "impressions": 1395,
+   "query": "day of the dead 2026",
+   "page": "https://freshcalendars.com/news/day-of-the-dead-2026-dia-de-los-muertos-dates/",
+   "impressions": 807,
    "clicks": 0,
-   "position": 9.3,
+   "position": 7.6,
    "missing": 28
   },
   {
-   "query": "the great british bake off s17e7",
-   "page": "https://freshcalendars.com/news/great-british-bake-off-2026-free-from-week-tuesday-3-november-episode-schedule/",
-   "impressions": 515,
-   "clicks": 4,
-   "position": 5,
+   "query": "social security 2027 cola increase chart pdf",
+   "page": "https://freshcalendars.com/news/downloads/social-security-2027/social-security-increase-2027-chart.pdf",
+   "impressions": 1325,
+   "clicks": 19,
+   "position": 8.5,
+   "missing": 27
+  },
+  {
+   "query": "slps calendar 26-27",
+   "page": "https://freshcalendars.com/news/downloads/slps-2026-27/saint-louis-public-schools-calendar-2026-27.pdf",
+   "impressions": 819,
+   "clicks": 2,
+   "position": 6.2,
+   "missing": 27
+  },
+  {
+   "query": "mmsd calendar 2026",
+   "page": "https://freshcalendars.com/news/madison-metropolitan-school-district-calendar-2026-27/",
+   "impressions": 448,
+   "clicks": 0,
+   "position": 4.7,
    "missing": 27
   },
   {
@@ -391,14 +383,6 @@
    "missing": 25
   },
   {
-   "query": "ocps school calendar 26 27 printable pdf",
-   "page": "https://freshcalendars.com/news/orange-county-public-schools-calendar-2026-27-breaks-holidays/",
-   "impressions": 464,
-   "clicks": 4,
-   "position": 3.5,
-   "missing": 24
-  },
-  {
    "query": "pret christmas menu 2026",
    "page": "https://freshcalendars.com/news/pret-christmas-menu-2026/",
    "impressions": 444,
@@ -407,51 +391,51 @@
    "missing": 24
   },
   {
-   "query": "halloween 2027 day of the week",
-   "page": "https://freshcalendars.com/news/next-saturday-halloween-2037-halloween-day-of-week-every-year/",
-   "impressions": 725,
+   "query": "the great british bake off s17e7",
+   "page": "https://freshcalendars.com/news/great-british-bake-off-2026-free-from-week-tuesday-3-november-episode-schedule/",
+   "impressions": 451,
+   "clicks": 3,
+   "position": 5,
+   "missing": 24
+  },
+  {
+   "query": "ocps school calendar 26-27",
+   "page": "https://freshcalendars.com/news/orange-county-public-schools-calendar-2026-27-breaks-holidays/",
+   "impressions": 258,
+   "clicks": 2,
+   "position": 2.6,
+   "missing": 24
+  },
+  {
+   "query": "how many fridays in 2027",
+   "page": "https://freshcalendars.com/news/how-many-mondays-fridays-weekends-in-2027/",
+   "impressions": 716,
    "clicks": 1,
-   "position": 7.6,
+   "position": 7.8,
+   "missing": 24
+  },
+  {
+   "query": "dcps 26-27 calendar",
+   "page": "https://freshcalendars.com/news/dcps-calendar-2026-27-dc-public-schools-breaks/",
+   "impressions": 392,
+   "clicks": 0,
+   "position": 5,
    "missing": 24
   },
   {
    "query": "diwali in usa 2026",
    "page": "https://freshcalendars.com/news/diwali-2026-date-lakshmi-puja-time-usa/",
-   "impressions": 1185,
+   "impressions": 1183,
    "clicks": 0,
    "position": 11.5,
    "missing": 24
   },
   {
-   "query": "slps calendar 26-27",
-   "page": "https://freshcalendars.com/news/downloads/slps-2026-27/saint-louis-public-schools-calendar-2026-27.pdf",
-   "impressions": 724,
-   "clicks": 2,
-   "position": 6,
-   "missing": 23
-  },
-  {
-   "query": "dcps 26-27 calendar",
-   "page": "https://freshcalendars.com/news/dcps-calendar-2026-27-dc-public-schools-breaks/",
-   "impressions": 391,
-   "clicks": 0,
-   "position": 5,
-   "missing": 23
-  },
-  {
-   "query": "dia de los muertos 2026 schedule",
-   "page": "https://freshcalendars.com/news/day-of-the-dead-2026-dia-de-los-muertos-dates/",
-   "impressions": 390,
-   "clicks": 0,
-   "position": 5.5,
-   "missing": 23
-  },
-  {
-   "query": "mmsd calendar 2026",
-   "page": "https://freshcalendars.com/news/madison-metropolitan-school-district-calendar-2026-27/",
-   "impressions": 387,
-   "clicks": 0,
-   "position": 4.7,
+   "query": "when is spring break 2027 for colleges",
+   "page": "https://freshcalendars.com/news/college-spring-break-2027-dates-universities/",
+   "impressions": 395,
+   "clicks": 1,
+   "position": 5.4,
    "missing": 23
   },
   {
@@ -463,38 +447,54 @@
    "missing": 23
   },
   {
-   "query": "when is spring break 2027 for colleges",
-   "page": "https://freshcalendars.com/news/college-spring-break-2027-dates-universities/",
-   "impressions": 389,
+   "query": "lbusd calendar 2026 2027",
+   "page": "https://freshcalendars.com/news/long-beach-unified-calendar-2026-27/",
+   "impressions": 229,
    "clicks": 1,
-   "position": 5.4,
+   "position": 3.2,
    "missing": 22
+  },
+  {
+   "query": "january holidays 2027",
+   "page": "https://freshcalendars.com/news/january-2027-important-dates-holidays-days-until/",
+   "impressions": 372,
+   "clicks": 0,
+   "position": 4.6,
+   "missing": 22
+  },
+  {
+   "query": "six nations 2027 fixtures timetable pdf",
+   "page": "https://freshcalendars.com/news/downloads/six-nations-2027/six-nations-2027-fixtures-kick-off-times.pdf",
+   "impressions": 494,
+   "clicks": 9,
+   "position": 4.9,
+   "missing": 21
   }
  ],
  "weakPages": [
   {
    "page": "https://freshcalendars.com/news/why-thanksgiving-2026-is-november-26/",
-   "impressions": 96166,
-   "clicks": 24,
-   "position": 1.5,
+   "impressions": 95519,
+   "clicks": 22,
+   "position": 1.4,
    "queries": [
     {
      "query": "thanksgiving 2026",
-     "impressions": 80428,
+     "impressions": 80342,
      "clicks": 18,
      "position": 1.1
     },
     {
      "query": "date of thanksgiving 2026",
-     "impressions": 778,
+     "impressions": 776,
      "clicks": 1,
-     "position": 1.3
+     "position": 1.2
     },
     {
      "query": "2026 thanksgiving day",
-     "impressions": 394,
+     "impressions": 326,
      "clicks": 0,
-     "position": 7.3
+     "position": 6.6
     },
     {
      "query": "2026 thanksgiving",
@@ -504,15 +504,15 @@
     },
     {
      "query": "is thanksgiving on the 26th this year",
-     "impressions": 48,
+     "impressions": 47,
      "clicks": 0,
-     "position": 2
+     "position": 1.8
     },
     {
      "query": "is thanksgiving on the 26th",
-     "impressions": 44,
+     "impressions": 41,
      "clicks": 0,
-     "position": 3.7
+     "position": 3.2
     }
    ]
   },
@@ -561,78 +561,28 @@
    ]
   },
   {
-   "page": "https://freshcalendars.com/news/winter-solstice-2026-december-21-shortest-day-sunset-times/",
-   "impressions": 22608,
-   "clicks": 6,
-   "position": 2.6,
-   "queries": [
-    {
-     "query": "winter solstice 2026",
-     "impressions": 15079,
-     "clicks": 2,
-     "position": 2
-    },
-    {
-     "query": "first day of winter 2026",
-     "impressions": 1972,
-     "clicks": 0,
-     "position": 1
-    },
-    {
-     "query": "2026 winter solstice",
-     "impressions": 187,
-     "clicks": 0,
-     "position": 2.7
-    },
-    {
-     "query": "1st day of winter 2026",
-     "impressions": 99,
-     "clicks": 0,
-     "position": 1
-    },
-    {
-     "query": "date of winter solstice 2026",
-     "impressions": 58,
-     "clicks": 0,
-     "position": 8.1
-    },
-    {
-     "query": "december 21 2026",
-     "impressions": 49,
-     "clicks": 0,
-     "position": 1
-    }
-   ]
-  },
-  {
    "page": "https://freshcalendars.com/news/diwali-2026-date-lakshmi-puja-time-usa/",
-   "impressions": 21762,
-   "clicks": 32,
+   "impressions": 21428,
+   "clicks": 30,
    "position": 10.2,
    "queries": [
     {
      "query": "diwali 2026 usa",
-     "impressions": 5406,
+     "impressions": 5342,
      "clicks": 0,
      "position": 11.4
     },
     {
      "query": "diwali in usa 2026",
-     "impressions": 1185,
+     "impressions": 1183,
      "clicks": 0,
      "position": 11.5
     },
     {
      "query": "diwali 2026 in usa",
-     "impressions": 1081,
+     "impressions": 1065,
      "clicks": 0,
      "position": 9.1
-    },
-    {
-     "query": "laxmi puja 2026 usa",
-     "impressions": 664,
-     "clicks": 0,
-     "position": 10.8
     },
     {
      "query": "deepavali 2026 usa",
@@ -641,16 +591,22 @@
      "position": 11.3
     },
     {
-     "query": "diwali 2026 date usa",
-     "impressions": 583,
+     "query": "laxmi puja 2026 usa",
+     "impressions": 639,
      "clicks": 0,
-     "position": 11.1
+     "position": 10.9
+    },
+    {
+     "query": "diwali 2026 date usa",
+     "impressions": 581,
+     "clicks": 0,
+     "position": 11
     }
    ]
   },
   {
    "page": "https://freshcalendars.com/news/black-friday-2026-ad-tracker-walmart-target-best-buy/",
-   "impressions": 18742,
+   "impressions": 18745,
    "clicks": 16,
    "position": 5,
    "queries": [
@@ -693,146 +649,58 @@
    ]
   },
   {
-   "page": "https://freshcalendars.com/news/guru-nanak-jayanti-2026-date-november-24-gurpurab-purnima-time-us/",
-   "impressions": 15368,
-   "clicks": 2,
-   "position": 1.5,
-   "queries": [
-    {
-     "query": "guru nanak jayanti 2026",
-     "impressions": 13070,
-     "clicks": 2,
-     "position": 1.5
-    },
-    {
-     "query": "gurpurab in november 2026",
-     "impressions": 119,
-     "clicks": 0,
-     "position": 1.3
-    },
-    {
-     "query": "gurpurab 2026 november",
-     "impressions": 67,
-     "clicks": 0,
-     "position": 1
-    },
-    {
-     "query": "2026 guru nanak jayanti",
-     "impressions": 63,
-     "clicks": 0,
-     "position": 1
-    },
-    {
-     "query": "gurpurab november 2026",
-     "impressions": 56,
-     "clicks": 0,
-     "position": 1
-    },
-    {
-     "query": "gurpurab nov 2026",
-     "impressions": 55,
-     "clicks": 0,
-     "position": 2.5
-    }
-   ]
-  },
-  {
    "page": "https://freshcalendars.com/news/hanukkah-2026-dates-calendar/",
-   "impressions": 13186,
+   "impressions": 11339,
    "clicks": 8,
-   "position": 8.4,
+   "position": 8.3,
    "queries": [
     {
      "query": "first day of hanukkah 2026",
-     "impressions": 1856,
+     "impressions": 1724,
      "clicks": 0,
-     "position": 7.3
+     "position": 7.4
     },
     {
      "query": "first night of hanukkah 2026",
-     "impressions": 1395,
+     "impressions": 931,
      "clicks": 0,
-     "position": 9.3
-    },
-    {
-     "query": "1st night of hanukkah 2026",
-     "impressions": 393,
-     "clicks": 0,
-     "position": 9
+     "position": 8.8
     },
     {
      "query": "hanukkah 2026 dates calendar",
-     "impressions": 372,
+     "impressions": 366,
      "clicks": 0,
-     "position": 6.1
+     "position": 6
+    },
+    {
+     "query": "1st night of hanukkah 2026",
+     "impressions": 355,
+     "clicks": 0,
+     "position": 9.2
     },
     {
      "query": "first night hanukkah 2026",
-     "impressions": 358,
+     "impressions": 337,
      "clicks": 0,
      "position": 8
     },
     {
      "query": "last night of hanukkah 2026",
-     "impressions": 220,
+     "impressions": 198,
      "clicks": 0,
-     "position": 8.1
-    }
-   ]
-  },
-  {
-   "page": "https://freshcalendars.com/news/black-friday-canada-2026-november-27-sale-dates-canadian-tire-november-5/",
-   "impressions": 11662,
-   "clicks": 6,
-   "position": 11,
-   "queries": [
-    {
-     "query": "black friday 2026 canada",
-     "impressions": 4584,
-     "clicks": 0,
-     "position": 12.5
-    },
-    {
-     "query": "black friday 2026",
-     "impressions": 471,
-     "clicks": 0,
-     "position": 1.7
-    },
-    {
-     "query": "canadian tire black friday 2026",
-     "impressions": 397,
-     "clicks": 0,
-     "position": 6.7
-    },
-    {
-     "query": "black friday canada 2026",
-     "impressions": 348,
-     "clicks": 0,
-     "position": 12.8
-    },
-    {
-     "query": "canada black friday 2026",
-     "impressions": 220,
-     "clicks": 0,
-     "position": 12.7
-    },
-    {
-     "query": "black friday sale in canada 2026",
-     "impressions": 199,
-     "clicks": 0,
-     "position": 12.5
+     "position": 8
     }
    ]
   },
   {
    "page": "https://freshcalendars.com/news/uk-bank-holidays-2027-dates-england-scotland-northern-ireland/",
-   "impressions": 11097,
+   "impressions": 11062,
    "clicks": 2,
-   "position": 2.7,
+   "position": 2.8,
    "queries": [
     {
      "query": "bank holidays 2027",
-     "impressions": 7311,
+     "impressions": 7312,
      "clicks": 1,
      "position": 1.4
     },
@@ -844,9 +712,9 @@
     },
     {
      "query": "uk bank holidays 2027",
-     "impressions": 254,
+     "impressions": 251,
      "clicks": 1,
-     "position": 14.4
+     "position": 14.2
     },
     {
      "query": "2027 bank holidays",
@@ -869,54 +737,54 @@
    ]
   },
   {
-   "page": "https://freshcalendars.com/news/day-of-the-dead-2026-dia-de-los-muertos-dates/",
-   "impressions": 10626,
-   "clicks": 30,
-   "position": 7.7,
+   "page": "https://freshcalendars.com/news/guru-nanak-jayanti-2026-date-november-24-gurpurab-purnima-time-us/",
+   "impressions": 10252,
+   "clicks": 2,
+   "position": 1.5,
    "queries": [
     {
-     "query": "day of the dead 2026",
-     "impressions": 1005,
-     "clicks": 0,
-     "position": 6.9
+     "query": "guru nanak jayanti 2026",
+     "impressions": 8675,
+     "clicks": 2,
+     "position": 1.5
     },
     {
-     "query": "is day of the dead a federal holiday",
-     "impressions": 478,
+     "query": "gurpurab in november 2026",
+     "impressions": 77,
      "clicks": 0,
-     "position": 6.2
+     "position": 1.5
     },
     {
-     "query": "dia de los muertos 2026 schedule",
-     "impressions": 390,
+     "query": "gurpurab 2026 november",
+     "impressions": 67,
      "clicks": 0,
-     "position": 5.5
+     "position": 1
     },
     {
-     "query": "day of dead 2026",
-     "impressions": 378,
+     "query": "gurpurab november 2026",
+     "impressions": 51,
      "clicks": 0,
-     "position": 9.3
+     "position": 1
     },
     {
-     "query": "dia de los muertos 2026 calendar",
-     "impressions": 294,
-     "clicks": 3,
-     "position": 3.5
+     "query": "gurunanak jayanti 2026",
+     "impressions": 47,
+     "clicks": 0,
+     "position": 1
     },
     {
-     "query": "dia de los muertos schedule 2026",
-     "impressions": 242,
+     "query": "2026 guru nanak jayanti",
+     "impressions": 46,
      "clicks": 0,
-     "position": 7.1
+     "position": 1
     }
    ]
   },
   {
    "page": "https://freshcalendars.com/news/24-hour-military-time-conversion-chart-printable/",
-   "impressions": 9774,
+   "impressions": 9799,
    "clicks": 1,
-   "position": 39,
+   "position": 39.1,
    "queries": [
     {
      "query": "military time chart",
@@ -958,19 +826,19 @@
   },
   {
    "page": "https://freshcalendars.com/news/calendar-quarters-2027-q1-q4-dates-days/",
-   "impressions": 9038,
+   "impressions": 9342,
    "clicks": 7,
-   "position": 7.6,
+   "position": 7.7,
    "queries": [
     {
      "query": "end of q1 2027",
-     "impressions": 422,
+     "impressions": 438,
      "clicks": 0,
      "position": 6.7
     },
     {
      "query": "when is q1 2027",
-     "impressions": 273,
+     "impressions": 275,
      "clicks": 1,
      "position": 7.6
     },
@@ -988,65 +856,109 @@
     },
     {
      "query": "how long is the first quarter of 2027",
-     "impressions": 68,
+     "impressions": 69,
      "clicks": 0,
      "position": 6.3
     },
     {
      "query": "first quarter of 2027 means",
-     "impressions": 49,
+     "impressions": 50,
      "clicks": 0,
-     "position": 8
+     "position": 8.8
+    }
+   ]
+  },
+  {
+   "page": "https://freshcalendars.com/news/winter-solstice-2026-december-21-shortest-day-sunset-times/",
+   "impressions": 9323,
+   "clicks": 5,
+   "position": 4.1,
+   "queries": [
+    {
+     "query": "winter solstice 2026",
+     "impressions": 5643,
+     "clicks": 1,
+     "position": 3
+    },
+    {
+     "query": "first day of winter 2026",
+     "impressions": 321,
+     "clicks": 0,
+     "position": 1.2
+    },
+    {
+     "query": "2026 winter solstice",
+     "impressions": 74,
+     "clicks": 0,
+     "position": 3.8
+    },
+    {
+     "query": "date of winter solstice 2026",
+     "impressions": 46,
+     "clicks": 0,
+     "position": 8.9
+    },
+    {
+     "query": "longest night of the year 2026",
+     "impressions": 22,
+     "clicks": 0,
+     "position": 1
+    },
+    {
+     "query": "december 21 2026",
+     "impressions": 20,
+     "clicks": 0,
+     "position": 1
     }
    ]
   },
   {
    "page": "https://freshcalendars.com/news/thanksgiving-football-schedule-2026-nfl-college-games/",
-   "impressions": 8912,
-   "clicks": 86,
+   "impressions": 8689,
+   "clicks": 83,
    "position": 6.5,
    "queries": [
     {
      "query": "college football thanksgiving 2026",
-     "impressions": 564,
+     "impressions": 562,
      "clicks": 3,
      "position": 8.8
     },
     {
      "query": "college football games on thanksgiving 2026",
-     "impressions": 508,
+     "impressions": 504,
      "clicks": 0,
      "position": 5.7
     },
     {
      "query": "college football on thanksgiving 2026",
-     "impressions": 380,
+     "impressions": 375,
      "clicks": 1,
      "position": 7.6
     },
     {
      "query": "college football games thanksgiving weekend 2026",
-     "impressions": 283,
+     "impressions": 279,
      "clicks": 1,
      "position": 5.4
     },
     {
-     "query": "thanksgiving college football games 2026",
-     "impressions": 175,
-     "clicks": 5,
-     "position": 4.8
-    },
-    {
      "query": "college football games thanksgiving 2026",
-     "impressions": 170,
+     "impressions": 169,
      "clicks": 1,
      "position": 6.5
+    },
+    {
+     "query": "thanksgiving college football games 2026",
+     "impressions": 167,
+     "clicks": 5,
+     "position": 4.9
     }
    ]
   },
   {
    "page": "https://freshcalendars.com/news/nyt-connections-hints-answers-november-5-2026-1243/",
-   "impressions": 8474,
+   "impressions": 8475,
    "clicks": 56,
    "position": 7.6,
    "queries": [
@@ -1131,37 +1043,125 @@
      "position": 9.6
     }
    ]
+  },
+  {
+   "page": "https://freshcalendars.com/news/tractor-supply-black-friday-2026-hours-thanksgiving-closed/",
+   "impressions": 7802,
+   "clicks": 13,
+   "position": 9.5,
+   "queries": [
+    {
+     "query": "is tractor supply open on black friday",
+     "impressions": 376,
+     "clicks": 1,
+     "position": 9.1
+    },
+    {
+     "query": "identify tractor supply black friday deals, store hours, and online sale dates",
+     "impressions": 295,
+     "clicks": 1,
+     "position": 10.5
+    },
+    {
+     "query": "tractor supply hours black friday",
+     "impressions": 211,
+     "clicks": 1,
+     "position": 10.4
+    },
+    {
+     "query": "black friday tractor supply hours",
+     "impressions": 22,
+     "clicks": 0,
+     "position": 9.5
+    },
+    {
+     "query": "is tractor supply open on new years eve",
+     "impressions": 14,
+     "clicks": 0,
+     "position": 10.2
+    },
+    {
+     "query": "is tractor supply open on thanksgiving",
+     "impressions": 13,
+     "clicks": 0,
+     "position": 13.2
+    }
+   ]
+  },
+  {
+   "page": "https://freshcalendars.com/news/nyt-connections-hints-answers-november-9-2026-1247/",
+   "impressions": 6922,
+   "clicks": 63,
+   "position": 7.8,
+   "queries": [
+    {
+     "query": "connections 9 november 2026",
+     "impressions": 346,
+     "clicks": 3,
+     "position": 7.9
+    },
+    {
+     "query": "connections nov 9 2026",
+     "impressions": 223,
+     "clicks": 1,
+     "position": 9
+    },
+    {
+     "query": "connections 1247",
+     "impressions": 144,
+     "clicks": 3,
+     "position": 8.2
+    },
+    {
+     "query": "connections november 9 2026",
+     "impressions": 121,
+     "clicks": 1,
+     "position": 8.8
+    },
+    {
+     "query": "con job flimflam rip off",
+     "impressions": 101,
+     "clicks": 0,
+     "position": 9.2
+    },
+    {
+     "query": "flimflam con job ripoff",
+     "impressions": 100,
+     "clicks": 0,
+     "position": 9.9
+    }
+   ]
   }
  ],
  "movers": {
   "decliners": [
    {
-    "page": "https://freshcalendars.com/news/great-british-bake-off-2026-free-from-week-tuesday-3-november-episode-schedule/",
-    "clicks": 0,
-    "prevClicks": 139,
-    "impressions": 31,
-    "prevImpressions": 8777
-   },
-   {
     "page": "https://freshcalendars.com/news/downloads/college-basketball-2026-27/feast-week-2026-college-basketball-tournament-calendar.pdf",
-    "clicks": 37,
-    "prevClicks": 175,
-    "impressions": 862,
-    "prevImpressions": 1011
+    "clicks": 24,
+    "prevClicks": 179,
+    "impressions": 707,
+    "prevImpressions": 1127
    },
    {
     "page": "https://freshcalendars.com/news/nyt-connections-hints-answers-november-7-2026-1245/",
     "clicks": 0,
     "prevClicks": 135,
-    "impressions": 14,
-    "prevImpressions": 26975
+    "impressions": 13,
+    "prevImpressions": 26976
+   },
+   {
+    "page": "https://freshcalendars.com/news/nyt-connections-hints-answers-november-17-2026-1255/",
+    "clicks": 9,
+    "prevClicks": 117,
+    "impressions": 1084,
+    "prevImpressions": 7550
    },
    {
     "page": "https://freshcalendars.com/news/printable-nfl-schedule-2026-2027-pdf/",
     "clicks": 18,
     "prevClicks": 98,
-    "impressions": 326,
-    "prevImpressions": 3563
+    "impressions": 314,
+    "prevImpressions": 3590
    },
    {
     "page": "https://freshcalendars.com/news/nyt-connections-hints-answers-november-4-2026-1242/",
@@ -1171,49 +1171,42 @@
     "prevImpressions": 6994
    },
    {
+    "page": "https://freshcalendars.com/news/nyt-midi-crossword-answers-november-16-2026/",
+    "clicks": 11,
+    "prevClicks": 87,
+    "impressions": 441,
+    "prevImpressions": 1970
+   },
+   {
     "page": "https://freshcalendars.com/news/nyt-connections-hints-answers-november-15-2026-1253/",
     "clicks": 0,
     "prevClicks": 71,
-    "impressions": 9,
-    "prevImpressions": 3477
-   },
-   {
-    "page": "https://freshcalendars.com/news/downloads/november-2026-calendar/november-2026-gratitude-calendar.pdf",
-    "clicks": 1,
-    "prevClicks": 67,
-    "impressions": 29,
-    "prevImpressions": 268
+    "impressions": 5,
+    "prevImpressions": 3481
    },
    {
     "page": "https://freshcalendars.com/news/thanksgiving-football-schedule-2026-nfl-college-games/",
-    "clicks": 11,
-    "prevClicks": 75,
-    "impressions": 857,
-    "prevImpressions": 8055
+    "clicks": 9,
+    "prevClicks": 74,
+    "impressions": 809,
+    "prevImpressions": 7880
    },
    {
     "page": "https://freshcalendars.com/news/downloads/veterans-day/veterans-day-free-meals-cheat-sheet-2026.pdf",
     "clicks": 0,
-    "prevClicks": 64,
-    "impressions": 10,
-    "prevImpressions": 347
+    "prevClicks": 63,
+    "impressions": 11,
+    "prevImpressions": 342
    },
    {
-    "page": "https://freshcalendars.com/news/free-rides-to-the-polls-2026-lyft-uber-transit/",
+    "page": "https://freshcalendars.com/news/nyt-connections-hints-answers-november-9-2026-1247/",
     "clicks": 0,
-    "prevClicks": 64,
-    "impressions": 6,
-    "prevImpressions": 1456
+    "prevClicks": 63,
+    "impressions": 1,
+    "prevImpressions": 6921
    }
   ],
   "risers": [
-   {
-    "page": "https://freshcalendars.com/news/nyt-connections-hints-answers-november-17-2026-1255/",
-    "clicks": 126,
-    "prevClicks": 0,
-    "impressions": 8631,
-    "prevImpressions": 3
-   },
    {
     "page": "https://freshcalendars.com/news/nyt-connections-hints-answers-november-22-2026-1260/",
     "clicks": 116,
@@ -1222,18 +1215,11 @@
     "prevImpressions": 0
    },
    {
-    "page": "https://freshcalendars.com/news/nyt-midi-crossword-answers-november-16-2026/",
-    "clicks": 95,
-    "prevClicks": 3,
-    "impressions": 2384,
-    "prevImpressions": 27
-   },
-   {
     "page": "https://freshcalendars.com/news/downloads/black-friday-2026/black-friday-2026-deals-calendar-ink.pdf",
-    "clicks": 86,
+    "clicks": 85,
     "prevClicks": 11,
-    "impressions": 538,
-    "prevImpressions": 237
+    "impressions": 485,
+    "prevImpressions": 286
    },
    {
     "page": "https://freshcalendars.com/news/nyt-connections-hints-answers-november-26-2026-1264/",
@@ -1246,7 +1232,14 @@
     "page": "https://freshcalendars.com/news/nyt-connections-hints-answers-november-28-2026-1266/",
     "clicks": 51,
     "prevClicks": 0,
-    "impressions": 3872,
+    "impressions": 3875,
+    "prevImpressions": 0
+   },
+   {
+    "page": "https://freshcalendars.com/news/nyt-connections-hints-answers-november-30-2026-1268/",
+    "clicks": 50,
+    "prevClicks": 0,
+    "impressions": 3841,
     "prevImpressions": 0
    },
    {
@@ -1257,25 +1250,32 @@
     "prevImpressions": 0
    },
    {
-    "page": "https://freshcalendars.com/news/nyt-connections-hints-answers-november-30-2026-1268/",
-    "clicks": 42,
-    "prevClicks": 0,
-    "impressions": 3012,
-    "prevImpressions": 0
-   },
-   {
     "page": "https://freshcalendars.com/news/nyt-connections-hints-answers-november-24-2026-1262/",
     "clicks": 40,
     "prevClicks": 0,
-    "impressions": 3221,
+    "impressions": 3222,
+    "prevImpressions": 0
+   },
+   {
+    "page": "https://freshcalendars.com/news/ossaa-football-state-championships-2026-schedule/",
+    "clicks": 37,
+    "prevClicks": 0,
+    "impressions": 960,
+    "prevImpressions": 0
+   },
+   {
+    "page": "https://freshcalendars.com/news/mshsaa-football-state-championships-2026-show-me-bowl-schedule/",
+    "clicks": 35,
+    "prevClicks": 0,
+    "impressions": 1176,
     "prevImpressions": 0
    },
    {
     "page": "https://freshcalendars.com/news/downloads/black-friday-2026/black-friday-2026-deals-calendar.pdf",
-    "clicks": 57,
-    "prevClicks": 22,
-    "impressions": 352,
-    "prevImpressions": 338
+    "clicks": 56,
+    "prevClicks": 23,
+    "impressions": 331,
+    "prevImpressions": 348
    }
   ]
  },
@@ -1285,43 +1285,43 @@
    "pages": [
     {
      "page": "https://freshcalendars.com/news/why-thanksgiving-2026-is-november-26/",
-     "impressions": 80428,
+     "impressions": 80342,
      "clicks": 18,
      "position": 1.1
     },
     {
      "page": "https://freshcalendars.com/when-is/thanksgiving/",
-     "impressions": 247,
+     "impressions": 258,
      "clicks": 1,
-     "position": 29.1
+     "position": 27.7
     }
    ],
-   "total": 80675
+   "total": 80600
   },
   {
    "query": "bank holidays 2027",
    "pages": [
     {
      "page": "https://freshcalendars.com/news/uk-bank-holidays-2027-dates-england-scotland-northern-ireland/",
-     "impressions": 7311,
+     "impressions": 7312,
      "clicks": 1,
      "position": 1.4
     },
     {
      "page": "https://freshcalendars.com/news/downloads/uk-bank-holidays-2027/uk-bank-holidays-2027.pdf",
-     "impressions": 78,
+     "impressions": 72,
      "clicks": 0,
-     "position": 55.9
+     "position": 54.9
     }
    ],
-   "total": 7389
+   "total": 7384
   },
   {
    "query": "is ollie's open on thanksgiving",
    "pages": [
     {
      "page": "https://freshcalendars.com/news/downloads/ollies-holiday-hours-2026/ollies-holiday-hours-2026.pdf",
-     "impressions": 2057,
+     "impressions": 2058,
      "clicks": 0,
      "position": 9.9
     },
@@ -1332,88 +1332,94 @@
      "position": 10.3
     }
    ],
-   "total": 2473
-  },
-  {
-   "query": "black friday 2026",
-   "pages": [
-    {
-     "page": "https://freshcalendars.com/news/downloads/black-friday-2026-uk/black-friday-2026-uk-shopping-planner-ink.pdf",
-     "impressions": 736,
-     "clicks": 0,
-     "position": 12.1
-    },
-    {
-     "page": "https://freshcalendars.com/news/black-friday-canada-2026-november-27-sale-dates-canadian-tire-november-5/",
-     "impressions": 471,
-     "clicks": 0,
-     "position": 1.7
-    },
-    {
-     "page": "https://freshcalendars.com/news/downloads/black-friday-2026-uk/black-friday-2026-uk-shopping-planner.pdf",
-     "impressions": 402,
-     "clicks": 0,
-     "position": 35.5
-    },
-    {
-     "page": "https://freshcalendars.com/news/black-friday-2026-uk-date-27-november-amazon-uk-sale-dates/",
-     "impressions": 62,
-     "clicks": 0,
-     "position": 65.8
-    }
-   ],
-   "total": 1671
+   "total": 2474
   },
   {
    "query": "ocps calendar 26-27",
    "pages": [
     {
      "page": "https://freshcalendars.com/news/orange-county-public-schools-calendar-2026-27-breaks-holidays/",
-     "impressions": 1358,
-     "clicks": 8,
-     "position": 2.7
+     "impressions": 1335,
+     "clicks": 7,
+     "position": 2.8
     },
     {
      "page": "https://freshcalendars.com/news/downloads/ocps-2026-27/ocps-school-calendar-2026-27.pdf",
-     "impressions": 71,
+     "impressions": 58,
      "clicks": 1,
-     "position": 10
+     "position": 10.2
     }
    ],
-   "total": 1429
+   "total": 1393
   },
   {
    "query": "lwsd calendar 26-27",
    "pages": [
     {
      "page": "https://freshcalendars.com/news/lake-washington-school-district-calendar-2026-27/",
-     "impressions": 1281,
+     "impressions": 1325,
      "clicks": 2,
      "position": 1.5
     },
     {
      "page": "https://freshcalendars.com/news/downloads/lake-washington-2026-27/lake-washington-school-district-calendar-2026-27.pdf",
-     "impressions": 30,
+     "impressions": 33,
      "clicks": 0,
      "position": 8.7
     }
    ],
-   "total": 1311
+   "total": 1358
   },
   {
-   "query": "cbs holiday schedule 2026",
+   "query": "black friday 2026",
    "pages": [
     {
-     "page": "https://freshcalendars.com/news/cbs-holiday-specials-2026-schedule-kids-choice-awards-soul-train-new-years-eve/",
-     "impressions": 519,
-     "clicks": 27,
-     "position": 4.6
+     "page": "https://freshcalendars.com/news/downloads/black-friday-2026-uk/black-friday-2026-uk-shopping-planner-ink.pdf",
+     "impressions": 803,
+     "clicks": 0,
+     "position": 11.5
     },
     {
-     "page": "https://freshcalendars.com/news/downloads/cbs-holiday-specials-2026/cbs-holiday-specials-2026-tv-schedule.pdf",
-     "impressions": 255,
-     "clicks": 11,
-     "position": 6
+     "page": "https://freshcalendars.com/news/downloads/black-friday-2026-uk/black-friday-2026-uk-shopping-planner.pdf",
+     "impressions": 408,
+     "clicks": 0,
+     "position": 34
+    },
+    {
+     "page": "https://freshcalendars.com/news/black-friday-2026-uk-date-27-november-amazon-uk-sale-dates/",
+     "impressions": 55,
+     "clicks": 0,
+     "position": 66.3
+    },
+    {
+     "page": "https://freshcalendars.com/news/black-friday-canada-2026-november-27-sale-dates-canadian-tire-november-5/",
+     "impressions": 34,
+     "clicks": 0,
+     "position": 10.9
+    }
+   ],
+   "total": 1300
+  },
+  {
+   "query": "black friday date 2026",
+   "pages": [
+    {
+     "page": "https://freshcalendars.com/news/downloads/black-friday-2026-uk/black-friday-2026-uk-shopping-planner-ink.pdf",
+     "impressions": 341,
+     "clicks": 0,
+     "position": 7.6
+    },
+    {
+     "page": "https://freshcalendars.com/news/downloads/black-friday-2026-uk/black-friday-2026-uk-shopping-planner.pdf",
+     "impressions": 252,
+     "clicks": 0,
+     "position": 10.6
+    },
+    {
+     "page": "https://freshcalendars.com/news/black-friday-2026-uk-date-27-november-amazon-uk-sale-dates/",
+     "impressions": 181,
+     "clicks": 0,
+     "position": 13.1
     }
    ],
    "total": 774
@@ -1437,125 +1443,119 @@
    "total": 713
   },
   {
-   "query": "black friday date 2026",
+   "query": "black friday 26",
    "pages": [
     {
      "page": "https://freshcalendars.com/news/downloads/black-friday-2026-uk/black-friday-2026-uk-shopping-planner-ink.pdf",
-     "impressions": 274,
+     "impressions": 355,
      "clicks": 0,
-     "position": 7.9
+     "position": 3.8
     },
     {
      "page": "https://freshcalendars.com/news/downloads/black-friday-2026-uk/black-friday-2026-uk-shopping-planner.pdf",
-     "impressions": 216,
+     "impressions": 352,
      "clicks": 0,
-     "position": 10.6
-    },
-    {
-     "page": "https://freshcalendars.com/news/black-friday-2026-uk-date-27-november-amazon-uk-sale-dates/",
-     "impressions": 181,
-     "clicks": 0,
-     "position": 12.6
+     "position": 7.3
     }
    ],
-   "total": 671
+   "total": 707
   },
   {
    "query": "black friday uk 2026",
    "pages": [
     {
      "page": "https://freshcalendars.com/news/downloads/black-friday-2026-uk/black-friday-2026-uk-shopping-planner.pdf",
-     "impressions": 337,
+     "impressions": 397,
      "clicks": 0,
      "position": 8.7
     },
     {
      "page": "https://freshcalendars.com/news/downloads/black-friday-2026-uk/black-friday-2026-uk-shopping-planner-ink.pdf",
-     "impressions": 254,
+     "impressions": 307,
      "clicks": 0,
      "position": 5.8
     }
    ],
-   "total": 591
+   "total": 704
   },
   {
-   "query": "black friday 26",
+   "query": "cbs holiday schedule 2026",
    "pages": [
     {
-     "page": "https://freshcalendars.com/news/downloads/black-friday-2026-uk/black-friday-2026-uk-shopping-planner-ink.pdf",
-     "impressions": 288,
-     "clicks": 0,
-     "position": 3.9
+     "page": "https://freshcalendars.com/news/cbs-holiday-specials-2026-schedule-kids-choice-awards-soul-train-new-years-eve/",
+     "impressions": 429,
+     "clicks": 20,
+     "position": 4.9
     },
     {
-     "page": "https://freshcalendars.com/news/downloads/black-friday-2026-uk/black-friday-2026-uk-shopping-planner.pdf",
-     "impressions": 285,
-     "clicks": 0,
-     "position": 7.3
+     "page": "https://freshcalendars.com/news/downloads/cbs-holiday-specials-2026/cbs-holiday-specials-2026-tv-schedule.pdf",
+     "impressions": 224,
+     "clicks": 9,
+     "position": 6
     }
    ],
-   "total": 573
-  },
-  {
-   "query": "college football games on thanksgiving 2026",
-   "pages": [
-    {
-     "page": "https://freshcalendars.com/news/thanksgiving-football-schedule-2026-nfl-college-games/",
-     "impressions": 508,
-     "clicks": 0,
-     "position": 5.7
-    },
-    {
-     "page": "https://freshcalendars.com/news/downloads/thanksgiving-2026/thanksgiving-football-schedule-2026.pdf",
-     "impressions": 64,
-     "clicks": 1,
-     "position": 9.5
-    }
-   ],
-   "total": 572
+   "total": 653
   },
   {
    "query": "black friday 2026 date",
    "pages": [
     {
      "page": "https://freshcalendars.com/news/downloads/black-friday-2026-uk/black-friday-2026-uk-shopping-planner-ink.pdf",
-     "impressions": 292,
+     "impressions": 358,
      "clicks": 0,
-     "position": 5
+     "position": 5.2
     },
     {
      "page": "https://freshcalendars.com/news/downloads/black-friday-2026-uk/black-friday-2026-uk-shopping-planner.pdf",
-     "impressions": 172,
+     "impressions": 199,
      "clicks": 0,
-     "position": 11.3
+     "position": 10.9
     },
     {
      "page": "https://freshcalendars.com/news/black-friday-2026-uk-date-27-november-amazon-uk-sale-dates/",
-     "impressions": 73,
+     "impressions": 72,
      "clicks": 0,
      "position": 10.7
     }
    ],
-   "total": 537
+   "total": 629
+  },
+  {
+   "query": "college football games on thanksgiving 2026",
+   "pages": [
+    {
+     "page": "https://freshcalendars.com/news/thanksgiving-football-schedule-2026-nfl-college-games/",
+     "impressions": 504,
+     "clicks": 0,
+     "position": 5.7
+    },
+    {
+     "page": "https://freshcalendars.com/news/downloads/thanksgiving-2026/thanksgiving-football-schedule-2026.pdf",
+     "impressions": 62,
+     "clicks": 1,
+     "position": 9.7
+    }
+   ],
+   "total": 566
   },
   {
    "query": "site:freshcalendars.com",
    "pages": [
     {
      "page": "https://shop.freshcalendars.com/categories/stencils",
-     "impressions": 141,
+     "impressions": 143,
      "clicks": 1,
-     "position": 8
+     "position": 8.1
     },
     {
      "page": "https://shop.freshcalendars.com/brands/leuchtturm1917",
-     "impressions": 75,
+     "impressions": 79,
      "clicks": 1,
      "position": 7.8
     },
     {
      "page": "https://shop.freshcalendars.com/",
-     "impressions": 66,
+     "impressions": 71,
      "clicks": 4,
      "position": 1
     },
@@ -1567,261 +1567,231 @@
     },
     {
      "page": "https://freshcalendars.com/days-until/halloween/",
-     "impressions": 46,
+     "impressions": 49,
      "clicks": 1,
      "position": 6.8
     },
     {
      "page": "https://freshcalendars.com/days-until/",
-     "impressions": 45,
+     "impressions": 48,
      "clicks": 1,
      "position": 1.9
     },
     {
      "page": "https://freshcalendars.com/news/topic/blossom/",
-     "impressions": 36,
+     "impressions": 39,
      "clicks": 1,
-     "position": 2.7
+     "position": 2.9
     },
     {
      "page": "https://freshcalendars.com/news/chiquito-christmas-menu-2026/",
      "impressions": 31,
      "clicks": 1,
      "position": 4.3
-    }
-   ],
-   "total": 497
-  },
-  {
-   "query": "july 4th 2027 observed",
-   "pages": [
-    {
-     "page": "https://freshcalendars.com/news/federal-holidays-2027-observed-dates-list/",
-     "impressions": 379,
-     "clicks": 0,
-     "position": 6.3
     },
     {
-     "page": "https://freshcalendars.com/news/july-4-2027-observed-monday-july-5-weekend-holidays/",
-     "impressions": 106,
-     "clicks": 0,
-     "position": 3.9
+     "page": "https://freshcalendars.com/december-2026-calendar/",
+     "impressions": 30,
+     "clicks": 1,
+     "position": 7.8
     }
    ],
-   "total": 485
+   "total": 547
+  },
+  {
+   "query": "black friday 2026 uk",
+   "pages": [
+    {
+     "page": "https://freshcalendars.com/news/downloads/black-friday-2026-uk/black-friday-2026-uk-shopping-planner.pdf",
+     "impressions": 388,
+     "clicks": 0,
+     "position": 11.2
+    },
+    {
+     "page": "https://freshcalendars.com/news/downloads/black-friday-2026-uk/black-friday-2026-uk-shopping-planner-ink.pdf",
+     "impressions": 92,
+     "clicks": 0,
+     "position": 7.6
+    }
+   ],
+   "total": 480
   }
  ],
  "image": {
   "pages": [
    {
     "page": "https://freshcalendars.com/news/week-numbers-2027-calendar-printable/",
-    "clicks": 114,
-    "impressions": 6843,
-    "position": 33.6
+    "clicks": 112,
+    "impressions": 6787,
+    "position": 34.3
    },
    {
     "page": "https://freshcalendars.com/news/veterans-day-free-meals-discounts/",
-    "clicks": 84,
-    "impressions": 5428,
-    "position": 30
+    "clicks": 83,
+    "impressions": 5355,
+    "position": 29.9
    },
    {
     "page": "https://freshcalendars.com/news/ramadan-2027-calendar-dates-timetable/",
-    "clicks": 56,
+    "clicks": 51,
     "impressions": 8401,
-    "position": 34.9
+    "position": 35.2
    },
    {
     "page": "https://freshcalendars.com/news/hanukkah-2026-dates-calendar/",
-    "clicks": 53,
-    "impressions": 6735,
-    "position": 22.4
+    "clicks": 51,
+    "impressions": 6597,
+    "position": 24.3
    },
    {
     "page": "https://freshcalendars.com/news/julian-date-calendar-2027-2026-printable/",
-    "clicks": 31,
-    "impressions": 4828,
-    "position": 29.8
-   },
-   {
-    "page": "https://freshcalendars.com/december-calendars.html",
-    "clicks": 21,
-    "impressions": 7971,
-    "position": 73.4
-   },
-   {
-    "page": "https://freshcalendars.com/news/november-2026-important-dates-days-until/",
-    "clicks": 20,
-    "impressions": 16467,
-    "position": 36.5
-   },
-   {
-    "page": "https://freshcalendars.com/november-calendars.html",
-    "clicks": 18,
-    "impressions": 11805,
-    "position": 74.6
+    "clicks": 28,
+    "impressions": 4780,
+    "position": 30.4
    },
    {
     "page": "https://freshcalendars.com/printable-yearly-calendar.html",
     "clicks": 18,
-    "impressions": 11785,
-    "position": 60.5
+    "impressions": 10797,
+    "position": 61.1
+   },
+   {
+    "page": "https://freshcalendars.com/news/december-2026-calendar-printable/",
+    "clicks": 18,
+    "impressions": 5082,
+    "position": 53
+   },
+   {
+    "page": "https://freshcalendars.com/december-calendars.html",
+    "clicks": 17,
+    "impressions": 7111,
+    "position": 72.4
+   },
+   {
+    "page": "https://freshcalendars.com/news/november-2026-important-dates-days-until/",
+    "clicks": 16,
+    "impressions": 16357,
+    "position": 35.8
    },
    {
     "page": "https://freshcalendars.com/january-calendars.html",
-    "clicks": 15,
-    "impressions": 6885,
-    "position": 70.2
+    "clicks": 16,
+    "impressions": 6674,
+    "position": 70.9
+   },
+   {
+    "page": "https://freshcalendars.com/news/lunar-new-year-2027-year-of-the-goat/",
+    "clicks": 16,
+    "impressions": 1972,
+    "position": 58
    },
    {
     "page": "https://freshcalendars.com/blank-calendars.html",
     "clicks": 15,
-    "impressions": 2198,
-    "position": 63.9
-   },
-   {
-    "page": "https://freshcalendars.com/news/veterans-day-2026-wednesday-november-11/",
-    "clicks": 14,
-    "impressions": 7938,
-    "position": 37.7
+    "impressions": 2064,
+    "position": 64
    },
    {
     "page": "https://freshcalendars.com/news/moon-phases-2027-full-moon-calendar/",
-    "clicks": 14,
-    "impressions": 1850,
-    "position": 46.5
+    "clicks": 15,
+    "impressions": 1903,
+    "position": 47.3
    },
    {
-    "page": "https://freshcalendars.com/news/why-thanksgiving-2026-is-november-26/",
-    "clicks": 13,
-    "impressions": 29598,
-    "position": 38.5
-   },
-   {
-    "page": "https://freshcalendars.com/news/december-2026-calendar-printable/",
-    "clicks": 13,
-    "impressions": 3234,
-    "position": 52.7
-   },
-   {
-    "page": "https://freshcalendars.com/news/lunar-new-year-2027-year-of-the-goat/",
+    "page": "https://freshcalendars.com/news/veterans-day-2026-wednesday-november-11/",
     "clicks": 12,
-    "impressions": 1929,
-    "position": 57.9
+    "impressions": 7063,
+    "position": 37.1
+   },
+   {
+    "page": "https://freshcalendars.com/november-calendars.html",
+    "clicks": 12,
+    "impressions": 5360,
+    "position": 73.2
    },
    {
     "page": "https://freshcalendars.com/news/printable-nfl-schedule-2026-2027-pdf/",
     "clicks": 12,
-    "impressions": 1132,
-    "position": 32.6
+    "impressions": 1145,
+    "position": 32.5
    },
    {
-    "page": "https://freshcalendars.com/news/nhl-hometown-remix-jerseys-2026-27-unveil-date-game-schedule/",
+    "page": "https://freshcalendars.com/news/why-thanksgiving-2026-is-november-26/",
     "clicks": 11,
-    "impressions": 2270,
-    "position": 55
+    "impressions": 26813,
+    "position": 39
+   },
+   {
+    "page": "https://freshcalendars.com/news/january-2027-calendar-printable/",
+    "clicks": 10,
+    "impressions": 6137,
+    "position": 47.4
+   },
+   {
+    "page": "https://freshcalendars.com/news/canada-statutory-holidays-2027-federal-general-holidays/",
+    "clicks": 10,
+    "impressions": 1142,
+    "position": 40.6
    },
    {
     "page": "https://freshcalendars.com/news/black-friday-2026-ad-tracker-walmart-target-best-buy/",
     "clicks": 9,
-    "impressions": 7224,
+    "impressions": 7238,
     "position": 30.7
    },
    {
     "page": "https://freshcalendars.com/news/mcdonalds-pokemon-happy-meal-2026-release-date-toys-cards/",
     "clicks": 9,
-    "impressions": 1780,
-    "position": 47.9
-   },
-   {
-    "page": "https://freshcalendars.com/news/canada-statutory-holidays-2027-federal-general-holidays/",
-    "clicks": 9,
-    "impressions": 1147,
-    "position": 39.8
-   },
-   {
-    "page": "https://freshcalendars.com/news/january-2027-calendar-printable/",
-    "clicks": 8,
-    "impressions": 5666,
-    "position": 46.5
-   },
-   {
-    "page": "https://freshcalendars.com/news/sunset-times-after-daylight-saving-time-ends-2026/",
-    "clicks": 8,
-    "impressions": 1492,
-    "position": 27.8
+    "impressions": 1650,
+    "position": 47.3
    },
    {
     "page": "https://freshcalendars.com/news/diwali-2026-date-lakshmi-puja-time-usa/",
     "clicks": 7,
-    "impressions": 17977,
-    "position": 33.6
-   },
-   {
-    "page": "https://freshcalendars.com/news/day-of-the-dead-2026-dia-de-los-muertos-dates/",
-    "clicks": 7,
-    "impressions": 9493,
-    "position": 25.2
-   },
-   {
-    "page": "https://freshcalendars.com/news/nfl-week-9-schedule-2026-printable-pick-em-sheet-game-times/",
-    "clicks": 7,
-    "impressions": 2034,
-    "position": 16.9
-   },
-   {
-    "page": "https://freshcalendars.com/news/native-american-heritage-month-2026-theme-events-books-activities/",
-    "clicks": 7,
-    "impressions": 1329,
-    "position": 33.8
-   },
-   {
-    "page": "https://freshcalendars.com/news/downloads/lunar-new-year-2027/chinese-lunar-calendar-2027.pdf",
-    "clicks": 7,
-    "impressions": 455,
-    "position": 43.4
+    "impressions": 17675,
+    "position": 33.5
    },
    {
     "page": "https://freshcalendars.com/news/veterans-day-printables-2026-activity-sheet-quiz-thank-you-note/",
     "clicks": 6,
-    "impressions": 2835,
+    "impressions": 2837,
     "position": 38.5
    },
    {
-    "page": "https://freshcalendars.com/news/f1-calendar-2027-race-dates-sprint-weekends-printable/",
+    "page": "https://freshcalendars.com/news/sunset-times-after-daylight-saving-time-ends-2026/",
     "clicks": 6,
-    "impressions": 882,
-    "position": 51.9
+    "impressions": 1431,
+    "position": 27.7
    },
    {
-    "page": "https://freshcalendars.com/news/nations-championship-rugby-november-2026-fixtures-kick-off-times-uk-us/",
+    "page": "https://freshcalendars.com/news/native-american-heritage-month-2026-theme-events-books-activities/",
     "clicks": 6,
-    "impressions": 436,
-    "position": 32.2
+    "impressions": 770,
+    "position": 37.8
+   },
+   {
+    "page": "https://freshcalendars.com/january-2028-calendar/",
+    "clicks": 6,
+    "impressions": 305,
+    "position": 59.8
    },
    {
     "page": "https://freshcalendars.com/news/remembrance-sunday-2026-cenotaph-timings-8-november-festival-of-remembrance/",
     "clicks": 5,
-    "impressions": 5367,
-    "position": 33.7
-   },
-   {
-    "page": "https://freshcalendars.com/september-calendars.html",
-    "clicks": 5,
-    "impressions": 3189,
-    "position": 40.4
-   },
-   {
-    "page": "https://freshcalendars.com/news/november-2026-calendar-printable/",
-    "clicks": 5,
-    "impressions": 2979,
-    "position": 48.8
+    "impressions": 5190,
+    "position": 33.3
    },
    {
     "page": "https://freshcalendars.com/news/friday-the-13th-november-13-2026-next-friday-13th-dates/",
     "clicks": 5,
-    "impressions": 2897,
-    "position": 16.3
+    "impressions": 2164,
+    "position": 16
+   },
+   {
+    "page": "https://freshcalendars.com/news/nfl-week-9-schedule-2026-printable-pick-em-sheet-game-times/",
+    "clicks": 5,
+    "impressions": 1690,
+    "position": 17.3
    },
    {
     "page": "https://freshcalendars.com/news/world-adoption-day-2026-november-9/",
@@ -1830,37 +1800,67 @@
     "position": 17.5
    },
    {
-    "page": "https://freshcalendars.com/news/hunters-moon-october-2026-full-moon-time/",
-    "clicks": 5,
-    "impressions": 1171,
-    "position": 37.7
-   },
-   {
     "page": "https://freshcalendars.com/news/turkey-pardon-2026-date-time-white-house/",
     "clicks": 5,
-    "impressions": 1077,
+    "impressions": 1087,
+    "position": 43.4
+   },
+   {
+    "page": "https://freshcalendars.com/news/downloads/lunar-new-year-2027/chinese-lunar-calendar-2027.pdf",
+    "clicks": 5,
+    "impressions": 384,
     "position": 43.4
    },
    {
     "page": "https://freshcalendars.com/news/cbs-holiday-specials-2026-schedule-kids-choice-awards-soul-train-new-years-eve/",
     "clicks": 5,
-    "impressions": 390,
-    "position": 31.8
+    "impressions": 367,
+    "position": 31.7
    },
    {
-    "page": "https://freshcalendars.com/january-2028-calendar/",
-    "clicks": 5,
-    "impressions": 272,
-    "position": 59.7
+    "page": "https://freshcalendars.com/news/macys-thanksgiving-day-parade-2026-start-time-route-tv-balloons/",
+    "clicks": 4,
+    "impressions": 4364,
+    "position": 45.8
+   },
+   {
+    "page": "https://freshcalendars.com/news/world-kindness-day-2026-friday-november-13-kindness-dates-printable/",
+    "clicks": 4,
+    "impressions": 3709,
+    "position": 33.9
+   },
+   {
+    "page": "https://freshcalendars.com/april-calendars.html",
+    "clicks": 4,
+    "impressions": 3247,
+    "position": 54.3
+   },
+   {
+    "page": "https://freshcalendars.com/news/day-of-the-dead-2026-dia-de-los-muertos-dates/",
+    "clicks": 4,
+    "impressions": 3228,
+    "position": 28.6
+   },
+   {
+    "page": "https://freshcalendars.com/september-calendars.html",
+    "clicks": 4,
+    "impressions": 2938,
+    "position": 40.7
+   },
+   {
+    "page": "https://freshcalendars.com/october-calendars.html",
+    "clicks": 4,
+    "impressions": 2341,
+    "position": 46.6
+   },
+   {
+    "page": "https://freshcalendars.com/june-calendars.html",
+    "clicks": 4,
+    "impressions": 1175,
+    "position": 51.7
    }
   ],
   "gaps": [
-   {
-    "page": "https://freshcalendars.com/news/khsaa-state-football-finals-2026-kroger-field-schedule/",
-    "impressions": 571,
-    "clicks": 11,
-    "position": 6.1
-   },
    {
     "page": "https://freshcalendars.com/news/nfl-trade-deadline-2026-november-10-time-et/",
     "impressions": 427,
@@ -1876,15 +1876,9 @@
   "news": [
    {
     "page": "https://freshcalendars.com/news/downloads/college-basketball-2026-27/feast-week-2026-college-basketball-tournament-calendar.pdf",
-    "clicks": 212,
-    "impressions": 1873,
-    "position": 4.3
-   },
-   {
-    "page": "https://freshcalendars.com/news/great-british-bake-off-2026-free-from-week-tuesday-3-november-episode-schedule/",
-    "clicks": 139,
-    "impressions": 8808,
-    "position": 7
+    "clicks": 203,
+    "impressions": 1834,
+    "position": 4.4
    },
    {
     "page": "https://freshcalendars.com/news/nyt-connections-hints-answers-november-7-2026-1245/",
@@ -1907,8 +1901,8 @@
    {
     "page": "https://freshcalendars.com/news/printable-nfl-schedule-2026-2027-pdf/",
     "clicks": 116,
-    "impressions": 3889,
-    "position": 6.8
+    "impressions": 3904,
+    "position": 7
    },
    {
     "page": "https://freshcalendars.com/news/nyt-midi-crossword-answers-november-16-2026/",
@@ -1918,20 +1912,20 @@
    },
    {
     "page": "https://freshcalendars.com/news/downloads/black-friday-2026/black-friday-2026-deals-calendar-ink.pdf",
-    "clicks": 97,
-    "impressions": 775,
-    "position": 8.5
+    "clicks": 96,
+    "impressions": 771,
+    "position": 8.7
    },
    {
     "page": "https://freshcalendars.com/news/thanksgiving-football-schedule-2026-nfl-college-games/",
-    "clicks": 86,
-    "impressions": 8912,
+    "clicks": 83,
+    "impressions": 8689,
     "position": 6.5
    },
    {
     "page": "https://freshcalendars.com/news/downloads/black-friday-2026/black-friday-2026-deals-calendar.pdf",
     "clicks": 79,
-    "impressions": 690,
+    "impressions": 679,
     "position": 8.1
    },
    {
@@ -1942,9 +1936,9 @@
    },
    {
     "page": "https://freshcalendars.com/news/downloads/lunar-new-year-2027/chinese-lunar-calendar-2027.pdf",
-    "clicks": 73,
-    "impressions": 1118,
-    "position": 10.8
+    "clicks": 72,
+    "impressions": 1122,
+    "position": 10.6
    },
    {
     "page": "https://freshcalendars.com/news/nyt-connections-hints-answers-november-15-2026-1253/",
@@ -1953,34 +1947,16 @@
     "position": 5.9
    },
    {
-    "page": "https://freshcalendars.com/news/downloads/november-2026-calendar/november-2026-gratitude-calendar.pdf",
-    "clicks": 68,
-    "impressions": 297,
-    "position": 3
-   },
-   {
-    "page": "https://freshcalendars.com/news/cbs-holiday-specials-2026-schedule-kids-choice-awards-soul-train-new-years-eve/",
-    "clicks": 66,
-    "impressions": 1467,
-    "position": 5.6
-   },
-   {
-    "page": "https://freshcalendars.com/news/free-rides-to-the-polls-2026-lyft-uber-transit/",
-    "clicks": 64,
-    "impressions": 1462,
-    "position": 8.5
-   },
-   {
-    "page": "https://freshcalendars.com/news/downloads/veterans-day/veterans-day-free-meals-cheat-sheet-2026.pdf",
-    "clicks": 64,
-    "impressions": 357,
-    "position": 4.5
-   },
-   {
     "page": "https://freshcalendars.com/news/nyt-connections-hints-answers-november-9-2026-1247/",
     "clicks": 63,
     "impressions": 6922,
     "position": 7.8
+   },
+   {
+    "page": "https://freshcalendars.com/news/downloads/veterans-day/veterans-day-free-meals-cheat-sheet-2026.pdf",
+    "clicks": 63,
+    "impressions": 353,
+    "position": 4.6
    },
    {
     "page": "https://freshcalendars.com/news/nyt-connections-hints-answers-november-26-2026-1264/",
@@ -1991,14 +1967,26 @@
    {
     "page": "https://freshcalendars.com/news/nyt-connections-hints-answers-november-5-2026-1243/",
     "clicks": 56,
-    "impressions": 8474,
+    "impressions": 8475,
     "position": 7.6
    },
    {
     "page": "https://freshcalendars.com/news/nyt-connections-hints-answers-november-28-2026-1266/",
     "clicks": 51,
-    "impressions": 3872,
+    "impressions": 3875,
     "position": 7.6
+   },
+   {
+    "page": "https://freshcalendars.com/news/great-british-bake-off-2026-free-from-week-tuesday-3-november-episode-schedule/",
+    "clicks": 50,
+    "impressions": 6041,
+    "position": 7.6
+   },
+   {
+    "page": "https://freshcalendars.com/news/nyt-connections-hints-answers-november-30-2026-1268/",
+    "clicks": 50,
+    "impressions": 3841,
+    "position": 6.7
    },
    {
     "page": "https://freshcalendars.com/news/nyt-connections-hints-answers-november-10-2026-1248/",
@@ -2007,16 +1995,10 @@
     "position": 7.7
    },
    {
-    "page": "https://freshcalendars.com/news/nhl-hometown-remix-jerseys-2026-27-unveil-date-game-schedule/",
-    "clicks": 49,
-    "impressions": 1214,
-    "position": 8.4
-   },
-   {
-    "page": "https://freshcalendars.com/news/is-election-day-a-holiday-2026-whats-open/",
-    "clicks": 46,
-    "impressions": 2413,
-    "position": 8.7
+    "page": "https://freshcalendars.com/news/downloads/november-2026-calendar/november-2026-gratitude-calendar.pdf",
+    "clicks": 47,
+    "impressions": 203,
+    "position": 3.2
    },
    {
     "page": "https://freshcalendars.com/news/nyt-connections-hints-answers-november-20-2026-1258/",
@@ -2025,16 +2007,10 @@
     "position": 7.4
    },
    {
-    "page": "https://freshcalendars.com/news/nyt-connections-hints-answers-november-30-2026-1268/",
-    "clicks": 42,
-    "impressions": 3012,
-    "position": 6.5
-   },
-   {
-    "page": "https://freshcalendars.com/news/veterans-day-free-meals-discounts/",
-    "clicks": 42,
-    "impressions": 2701,
-    "position": 11.3
+    "page": "https://freshcalendars.com/news/cbs-holiday-specials-2026-schedule-kids-choice-awards-soul-train-new-years-eve/",
+    "clicks": 43,
+    "impressions": 1194,
+    "position": 5.9
    },
    {
     "page": "https://freshcalendars.com/news/nyt-spelling-bee-hints-answers-november-4-2026/",
@@ -2043,105 +2019,105 @@
     "position": 7.4
    },
    {
+    "page": "https://freshcalendars.com/news/downloads/christmas-movies-on-tv-2026/freeform-25-days-of-christmas-2026-viewing-calendar.pdf",
+    "clicks": 42,
+    "impressions": 124,
+    "position": 4.3
+   },
+   {
     "page": "https://freshcalendars.com/news/nyt-connections-hints-answers-november-24-2026-1262/",
     "clicks": 40,
-    "impressions": 3221,
+    "impressions": 3222,
     "position": 7.7
    },
    {
-    "page": "https://freshcalendars.com/news/downloads/christmas-movies-on-tv-2026/freeform-25-days-of-christmas-2026-viewing-calendar.pdf",
-    "clicks": 40,
-    "impressions": 119,
-    "position": 4.1
-   },
-   {
-    "page": "https://freshcalendars.com/news/nyt-connections-hints-answers-november-3-2026-1241/",
+    "page": "https://freshcalendars.com/news/veterans-day-free-meals-discounts/",
     "clicks": 38,
-    "impressions": 4002,
-    "position": 7
+    "impressions": 2560,
+    "position": 11.6
    },
    {
     "page": "https://freshcalendars.com/news/turkey-pardon-2026-date-time-white-house/",
     "clicks": 38,
-    "impressions": 747,
+    "impressions": 749,
     "position": 4.6
    },
    {
-    "page": "https://freshcalendars.com/news/feast-week-2026-college-basketball-tournaments-dates-maui-battle-4-atlantis-players-era/",
-    "clicks": 38,
-    "impressions": 669,
-    "position": 8.3
+    "page": "https://freshcalendars.com/news/ossaa-football-state-championships-2026-schedule/",
+    "clicks": 37,
+    "impressions": 960,
+    "position": 4.3
    },
    {
-    "page": "https://freshcalendars.com/news/ossaa-football-state-championships-2026-schedule/",
+    "page": "https://freshcalendars.com/news/downloads/f1-2027/f1-calendar-2027-printable.pdf",
+    "clicks": 37,
+    "impressions": 294,
+    "position": 26.5
+   },
+   {
+    "page": "https://freshcalendars.com/news/downloads/cpkc-holiday-train-2026/cpkc-holiday-train-2026-schedule.pdf",
     "clicks": 35,
-    "impressions": 898,
-    "position": 4.4
+    "impressions": 1422,
+    "position": 7.4
+   },
+   {
+    "page": "https://freshcalendars.com/news/mshsaa-football-state-championships-2026-show-me-bowl-schedule/",
+    "clicks": 35,
+    "impressions": 1176,
+    "position": 4
    },
    {
     "page": "https://freshcalendars.com/news/downloads/black-friday-2026/walmart-black-friday-2026-deal-calendar.pdf",
     "clicks": 35,
-    "impressions": 700,
-    "position": 6.9
+    "impressions": 687,
+    "position": 7
    },
    {
-    "page": "https://freshcalendars.com/news/downloads/f1-2027/f1-calendar-2027-printable.pdf",
-    "clicks": 34,
-    "impressions": 281,
-    "position": 26
-   },
-   {
-    "page": "https://freshcalendars.com/news/sample-ballot-by-zip-code-2026-texas-ballot/",
+    "page": "https://freshcalendars.com/news/feast-week-2026-college-basketball-tournaments-dates-maui-battle-4-atlantis-players-era/",
     "clicks": 33,
-    "impressions": 634,
-    "position": 8.3
-   },
-   {
-    "page": "https://freshcalendars.com/news/diwali-2026-date-lakshmi-puja-time-usa/",
-    "clicks": 32,
-    "impressions": 21762,
-    "position": 10.2
-   },
-   {
-    "page": "https://freshcalendars.com/news/downloads/cpkc-holiday-train-2026/cpkc-holiday-train-2026-schedule.pdf",
-    "clicks": 32,
-    "impressions": 1351,
-    "position": 7.2
+    "impressions": 521,
+    "position": 9
    },
    {
     "page": "https://freshcalendars.com/news/college-spring-break-2027-dates-universities/",
-    "clicks": 31,
-    "impressions": 4971,
-    "position": 6.6
+    "clicks": 32,
+    "impressions": 5112,
+    "position": 6.8
    },
    {
     "page": "https://freshcalendars.com/news/downloads/social-security-2027/social-security-increase-2027-chart.pdf",
     "clicks": 31,
-    "impressions": 1483,
+    "impressions": 1571,
     "position": 8.4
    },
    {
-    "page": "https://freshcalendars.com/news/mshsaa-football-state-championships-2026-show-me-bowl-schedule/",
-    "clicks": 31,
-    "impressions": 1026,
-    "position": 4.1
+    "page": "https://freshcalendars.com/news/diwali-2026-date-lakshmi-puja-time-usa/",
+    "clicks": 30,
+    "impressions": 21428,
+    "position": 10.2
    },
    {
-    "page": "https://freshcalendars.com/news/day-of-the-dead-2026-dia-de-los-muertos-dates/",
+    "page": "https://freshcalendars.com/news/nyt-strands-hints-answers-november-30-2026-1002/",
     "clicks": 30,
-    "impressions": 10626,
-    "position": 7.7
+    "impressions": 1339,
+    "position": 6.9
    },
    {
     "page": "https://freshcalendars.com/news/dmv-holiday-closures-2026-thanksgiving-christmas-eve-by-state/",
     "clicks": 29,
-    "impressions": 6597,
+    "impressions": 6643,
     "position": 8.5
+   },
+   {
+    "page": "https://freshcalendars.com/news/free-parking-holidays-2026-meters-thanksgiving-christmas-by-city/",
+    "clicks": 29,
+    "impressions": 4408,
+    "position": 8.1
    },
    {
     "page": "https://freshcalendars.com/news/fogo-de-chao-thanksgiving-2026-hours-to-go-family-meal/",
     "clicks": 29,
-    "impressions": 3050,
+    "impressions": 3057,
     "position": 7.3
    },
    {
@@ -2151,28 +2127,16 @@
     "position": 7
    },
    {
-    "page": "https://freshcalendars.com/news/nyt-strands-hints-answers-november-30-2026-1002/",
-    "clicks": 29,
-    "impressions": 1170,
-    "position": 6.9
-   },
-   {
-    "page": "https://freshcalendars.com/news/free-parking-holidays-2026-meters-thanksgiving-christmas-by-city/",
+    "page": "https://freshcalendars.com/news/downloads/wetherspoon-christmas-menu-2026/wetherspoon-christmas-menu-2026-card-a4.pdf",
     "clicks": 28,
-    "impressions": 4325,
-    "position": 8.1
+    "impressions": 1191,
+    "position": 8.3
    },
    {
     "page": "https://freshcalendars.com/news/downloads/black-friday-2026/walmart-black-friday-2026-fact-table.pdf",
     "clicks": 28,
-    "impressions": 277,
+    "impressions": 279,
     "position": 5.8
-   },
-   {
-    "page": "https://freshcalendars.com/news/week-numbers-2027-calendar-printable/",
-    "clicks": 27,
-    "impressions": 4005,
-    "position": 5.7
    },
    {
     "page": "https://freshcalendars.com/news/nyt-strands-hints-answers-november-5-2026-977/",
@@ -2183,20 +2147,8 @@
    {
     "page": "https://freshcalendars.com/news/liquor-stores-open-thanksgiving-2026-by-state/",
     "clicks": 26,
-    "impressions": 3015,
+    "impressions": 3023,
     "position": 8.8
-   },
-   {
-    "page": "https://freshcalendars.com/news/downloads/wetherspoon-christmas-menu-2026/wetherspoon-christmas-menu-2026-card-a4.pdf",
-    "clicks": 26,
-    "impressions": 1073,
-    "position": 8.4
-   },
-   {
-    "page": "https://freshcalendars.com/news/downloads/cbs-holiday-specials-2026/cbs-holiday-specials-2026-tv-schedule.pdf",
-    "clicks": 26,
-    "impressions": 489,
-    "position": 6.3
    },
    {
     "page": "https://freshcalendars.com/news/nyt-connections-hints-answers-november-13-2026-1251/",
@@ -2207,14 +2159,8 @@
    {
     "page": "https://freshcalendars.com/news/nyt-connections-hints-answers-november-29-2026-1267/",
     "clicks": 25,
-    "impressions": 2660,
+    "impressions": 2670,
     "position": 6.6
-   },
-   {
-    "page": "https://freshcalendars.com/news/when-are-2026-election-results-certified-deadlines-by-state/",
-    "clicks": 25,
-    "impressions": 1177,
-    "position": 9.7
    },
    {
     "page": "https://freshcalendars.com/news/nyt-pips-hints-answers-november-5-2026/",
@@ -2223,120 +2169,192 @@
     "position": 8.4
    },
    {
-    "page": "https://freshcalendars.com/news/why-thanksgiving-2026-is-november-26/",
+    "page": "https://freshcalendars.com/news/downloads/six-nations-2027/six-nations-2027-fixtures-kick-off-times.pdf",
+    "clicks": 25,
+    "impressions": 768,
+    "position": 5.7
+   },
+   {
+    "page": "https://freshcalendars.com/news/free-rides-to-the-polls-2026-lyft-uber-transit/",
     "clicks": 24,
-    "impressions": 96166,
-    "position": 1.5
+    "impressions": 894,
+    "position": 9.1
+   },
+   {
+    "page": "https://freshcalendars.com/news/downloads/cbs-holiday-specials-2026/cbs-holiday-specials-2026-tv-schedule.pdf",
+    "clicks": 24,
+    "impressions": 442,
+    "position": 6.2
    },
    {
     "page": "https://freshcalendars.com/news/nyt-connections-hints-answers-november-8-2026-1246/",
     "clicks": 23,
     "impressions": 3750,
     "position": 8.3
+   },
+   {
+    "page": "https://freshcalendars.com/news/nyt-connections-hints-answers-november-12-2026-1250/",
+    "clicks": 23,
+    "impressions": 2056,
+    "position": 7.2
+   },
+   {
+    "page": "https://freshcalendars.com/news/nyt-connections-hints-answers-november-19-2026-1257/",
+    "clicks": 23,
+    "impressions": 1731,
+    "position": 7.3
+   },
+   {
+    "page": "https://freshcalendars.com/news/downloads/black-friday-2026/lowes-black-friday-2026-deal-calendar.pdf",
+    "clicks": 23,
+    "impressions": 287,
+    "position": 6.9
+   },
+   {
+    "page": "https://freshcalendars.com/news/why-thanksgiving-2026-is-november-26/",
+    "clicks": 22,
+    "impressions": 95519,
+    "position": 1.4
+   },
+   {
+    "page": "https://freshcalendars.com/news/chuck-e-cheese-black-friday-2026-2000-bonus-e-tickets/",
+    "clicks": 22,
+    "impressions": 1303,
+    "position": 6.1
+   },
+   {
+    "page": "https://freshcalendars.com/news/when-are-2026-election-results-certified-deadlines-by-state/",
+    "clicks": 22,
+    "impressions": 1066,
+    "position": 10.1
+   },
+   {
+    "page": "https://freshcalendars.com/news/downloads/college-football-week-11-2026/college-football-week-11-pick-em-sheet-2026.pdf",
+    "clicks": 22,
+    "impressions": 182,
+    "position": 5.8
    }
   ],
   "calendar": [
    {
     "page": "https://freshcalendars.com/",
-    "clicks": 37,
-    "impressions": 912,
-    "position": 35.2
+    "clicks": 35,
+    "impressions": 917,
+    "position": 35.4
    },
    {
     "page": "https://shop.freshcalendars.com/products/bosch-advent-calendar-2026-44-piece-diy-tool-set",
-    "clicks": 22,
-    "impressions": 526,
+    "clicks": 23,
+    "impressions": 549,
     "position": 8.9
    },
    {
     "page": "https://shop.freshcalendars.com/products/wyspell-crystal-advent-calendar-2026-24-natural-crystals",
     "clicks": 19,
-    "impressions": 140,
-    "position": 3.2
+    "impressions": 145,
+    "position": 3.3
    },
    {
     "page": "https://shop.freshcalendars.com/products/air-dry-clay-advent-calendar-2026-24-animals",
     "clicks": 18,
-    "impressions": 321,
+    "impressions": 325,
     "position": 8.1
    },
    {
-    "page": "https://shop.freshcalendars.com/",
-    "clicks": 14,
-    "impressions": 239,
-    "position": 8.3
+    "page": "https://cdn.freshcalendars.com/assets/2027/yearly/monday-start/calendar.pdf",
+    "clicks": 15,
+    "impressions": 413,
+    "position": 7.9
    },
    {
-    "page": "https://cdn.freshcalendars.com/assets/2027/yearly/monday-start/calendar.pdf",
+    "page": "https://shop.freshcalendars.com/",
+    "clicks": 15,
+    "impressions": 264,
+    "position": 8
+   },
+   {
+    "page": "https://shop.freshcalendars.com/products/skypeace-15-6-inch-digital-calendar-two-way-sync-no-subscription",
+    "clicks": 14,
+    "impressions": 458,
+    "position": 6
+   },
+   {
+    "page": "https://shop.freshcalendars.com/articles/erin-condren-planner-alternatives",
     "clicks": 13,
-    "impressions": 371,
-    "position": 7.9
+    "impressions": 428,
+    "position": 7.5
    },
    {
     "page": "https://shop.freshcalendars.com/articles/crystal-advent-calendars",
     "clicks": 12,
-    "impressions": 970,
-    "position": 10.1
+    "impressions": 1142,
+    "position": 10.2
    },
    {
-    "page": "https://shop.freshcalendars.com/products/skypeace-15-6-inch-digital-calendar-two-way-sync-no-subscription",
+    "page": "https://shop.freshcalendars.com/products/hotel-chocolat-hot-chocolate-advent-calendar-2026-24-days",
     "clicks": 12,
-    "impressions": 309,
-    "position": 6
+    "impressions": 296,
+    "position": 10.6
    },
    {
     "page": "https://shop.freshcalendars.com/articles/happy-planner-alternatives",
     "clicks": 12,
-    "impressions": 205,
-    "position": 5.2
-   },
-   {
-    "page": "https://freshcalendars.com/blank-calendars.html",
-    "clicks": 10,
-    "impressions": 645,
-    "position": 34.8
-   },
-   {
-    "page": "https://shop.freshcalendars.com/articles/erin-condren-planner-alternatives",
-    "clicks": 10,
-    "impressions": 359,
-    "position": 7.4
+    "impressions": 241,
+    "position": 5.8
    },
    {
     "page": "https://shop.freshcalendars.com/articles/hobonichi-alternatives",
+    "clicks": 11,
+    "impressions": 712,
+    "position": 8.3
+   },
+   {
+    "page": "https://freshcalendars.com/blank-calendars.html",
+    "clicks": 11,
+    "impressions": 693,
+    "position": 36.4
+   },
+   {
+    "page": "https://shop.freshcalendars.com/categories/advent-calendars",
+    "clicks": 10,
+    "impressions": 1198,
+    "position": 31.6
+   },
+   {
+    "page": "https://shop.freshcalendars.com/articles/best-fishing-advent-calendars",
     "clicks": 9,
-    "impressions": 605,
-    "position": 8.2
+    "impressions": 453,
+    "position": 6.7
    },
    {
     "page": "https://shop.freshcalendars.com/products/absolute-new-york-shine-on-gorgeous-advent-calendar",
     "clicks": 9,
-    "impressions": 135,
-    "position": 6.6
-   },
-   {
-    "page": "https://freshcalendars.com/november-calendars.html",
-    "clicks": 8,
-    "impressions": 489,
-    "position": 17.2
-   },
-   {
-    "page": "https://shop.freshcalendars.com/categories/advent-calendars",
-    "clicks": 7,
-    "impressions": 1089,
-    "position": 31.7
+    "impressions": 150,
+    "position": 6.5
    },
    {
     "page": "https://shop.freshcalendars.com/articles/loud-alarm-clocks-for-heavy-sleepers",
     "clicks": 7,
-    "impressions": 865,
+    "impressions": 1090,
     "position": 10.5
+   },
+   {
+    "page": "https://shop.freshcalendars.com/articles/art-supply-advent-calendars",
+    "clicks": 7,
+    "impressions": 440,
+    "position": 14.2
+   },
+   {
+    "page": "https://shop.freshcalendars.com/products/w7-holiday-haul-2026-makeup-advent-calendar-24-boxes",
+    "clicks": 7,
+    "impressions": 404,
+    "position": 8.8
    },
    {
     "page": "https://freshcalendars.com/january-calendars.html",
     "clicks": 7,
-    "impressions": 372,
-    "position": 15.7
+    "impressions": 366,
+    "position": 15.6
    },
    {
     "page": "https://shop.freshcalendars.com/products/fannie-may-chocolate-advent-calendar-24-days-8-oz",
@@ -2347,62 +2365,62 @@
    {
     "page": "https://shop.freshcalendars.com/products/protein-advent-calendar-2026-24-day-treat-countdown",
     "clicks": 7,
-    "impressions": 225,
-    "position": 10.8
+    "impressions": 233,
+    "position": 10.9
+   },
+   {
+    "page": "https://shop.freshcalendars.com/articles/best-page-a-day-calendars",
+    "clicks": 7,
+    "impressions": 174,
+    "position": 10.9
    },
    {
     "page": "https://shop.freshcalendars.com/products/sour-patch-kids-advent-calendar-24-days-48-wrapped-pieces",
     "clicks": 6,
-    "impressions": 401,
-    "position": 9.3
+    "impressions": 440,
+    "position": 9.2
    },
    {
-    "page": "https://shop.freshcalendars.com/products/w7-holiday-haul-2026-makeup-advent-calendar-24-boxes",
+    "page": "https://freshcalendars.com/november-calendars.html",
     "clicks": 6,
-    "impressions": 363,
-    "position": 8.7
+    "impressions": 432,
+    "position": 19.9
    },
    {
-    "page": "https://freshcalendars.com/monthly-calendars/",
+    "page": "https://shop.freshcalendars.com/articles/passion-planner-alternatives",
     "clicks": 6,
-    "impressions": 338,
-    "position": 42
+    "impressions": 268,
+    "position": 5.5
    },
    {
-    "page": "https://shop.freshcalendars.com/articles/best-fishing-advent-calendars",
+    "page": "https://shop.freshcalendars.com/products/leather-crafting-advent-calendar-2026-24-boxes-3-projects",
     "clicks": 6,
-    "impressions": 300,
-    "position": 6.5
+    "impressions": 222,
+    "position": 7.9
    },
    {
-    "page": "https://shop.freshcalendars.com/products/hotel-chocolat-hot-chocolate-advent-calendar-2026-24-days",
+    "page": "https://shop.freshcalendars.com/articles/book-lover-advent-calendars",
     "clicks": 6,
-    "impressions": 250,
-    "position": 10.7
+    "impressions": 204,
+    "position": 8.5
    },
    {
     "page": "https://shop.freshcalendars.com/products/ucanbe-makeup-advent-calendar-2026-24-boxes",
     "clicks": 5,
-    "impressions": 546,
+    "impressions": 574,
     "position": 8.8
    },
    {
     "page": "https://shop.freshcalendars.com/products/stikbot-advent-calendar-2026-24-doors-13-characters",
     "clicks": 5,
-    "impressions": 402,
+    "impressions": 525,
     "position": 9.6
    },
    {
-    "page": "https://shop.freshcalendars.com/articles/art-supply-advent-calendars",
+    "page": "https://shop.freshcalendars.com/products/topline-matcha-advent-calendar-2026-24-days-6-flavours",
     "clicks": 5,
-    "impressions": 373,
-    "position": 13.7
-   },
-   {
-    "page": "https://shop.freshcalendars.com/products/leather-crafting-advent-calendar-2026-24-boxes-3-projects",
-    "clicks": 5,
-    "impressions": 200,
-    "position": 8
+    "impressions": 211,
+    "position": 8.2
    },
    {
     "page": "https://shop.freshcalendars.com/categories/funny-calendars",
@@ -2411,124 +2429,107 @@
     "position": 14.9
    },
    {
-    "page": "https://shop.freshcalendars.com/articles/book-lover-advent-calendars",
-    "clicks": 5,
-    "impressions": 185,
-    "position": 8.4
-   },
-   {
-    "page": "https://shop.freshcalendars.com/products/topline-matcha-advent-calendar-2026-24-days-6-flavours",
-    "clicks": 5,
-    "impressions": 172,
-    "position": 8.3
-   },
-   {
     "page": "https://shop.freshcalendars.com/articles/best-calendar-year-planners",
     "clicks": 5,
-    "impressions": 156,
-    "position": 13.9
+    "impressions": 170,
+    "position": 13.7
    },
    {
-    "page": "https://shop.freshcalendars.com/articles/best-page-a-day-calendars",
+    "page": "https://shop.freshcalendars.com/products/guitar-accessories-advent-calendar-2026-24-days-of-parts",
     "clicks": 5,
-    "impressions": 155,
-    "position": 11.2
+    "impressions": 164,
+    "position": 10.5
+   },
+   {
+    "page": "https://shop.freshcalendars.com/products/hotel-chocolat-truffles-for-two-advent-calendar-2026",
+    "clicks": 5,
+    "impressions": 149,
+    "position": 8.1
    },
    {
     "page": "https://shop.freshcalendars.com/products/kendo-tool-advent-calendar-2026-42-piece-set-24-doors",
     "clicks": 5,
-    "impressions": 125,
-    "position": 6.1
-   },
-   {
-    "page": "https://shop.freshcalendars.com/articles/journaling-for-beginners",
-    "clicks": 5,
-    "impressions": 112,
-    "position": 35
+    "impressions": 142,
+    "position": 6.4
    },
    {
     "page": "https://shop.freshcalendars.com/products/zettler-daily-tear-off-calendar-2027-size-s-1-day-per-page",
     "clicks": 5,
-    "impressions": 110,
-    "position": 9.8
+    "impressions": 136,
+    "position": 9.7
+   },
+   {
+    "page": "https://shop.freshcalendars.com/articles/journaling-for-beginners",
+    "clicks": 5,
+    "impressions": 128,
+    "position": 34.9
    },
    {
     "page": "https://shop.freshcalendars.com/articles/best-hourly-planners-for-time-blocking",
     "clicks": 5,
-    "impressions": 94,
-    "position": 14
+    "impressions": 102,
+    "position": 13.6
    },
    {
     "page": "https://shop.freshcalendars.com/brands/movinpe",
     "clicks": 5,
-    "impressions": 81,
+    "impressions": 84,
     "position": 6.2
-   },
-   {
-    "page": "https://shop.freshcalendars.com/categories/car-and-truck-calendars",
-    "clicks": 5,
-    "impressions": 78,
-    "position": 14.6
-   },
-   {
-    "page": "https://shop.freshcalendars.com/articles/february-calendar",
-    "clicks": 4,
-    "impressions": 1538,
-    "position": 8.9
    }
   ]
  },
  "indexed": {
-  "checked": 75,
+  "checked": 74,
   "sampled": 90,
-  "indexed": 68,
+  "indexed": 67,
   "notIndexed": [
    {
-    "url": "https://freshcalendars.com/news/nyt-crossword-answers-november-12-2026/",
-    "status": "not indexed",
-    "state": "Excluded by ‘noindex’ tag",
-    "age": 20
-   },
-   {
-    "url": "https://freshcalendars.com/news/nyt-connections-sports-edition-hints-answers-november-13-2026-781/",
-    "status": "not indexed",
-    "state": "Excluded by ‘noindex’ tag",
-    "age": 19
-   },
-   {
-    "url": "https://freshcalendars.com/news/wordle-hint-answer-today-november-15-2026-1975/",
-    "status": "not indexed",
-    "state": "Excluded by ‘noindex’ tag",
-    "age": 18
-   },
-   {
-    "url": "https://freshcalendars.com/news/contexto-answer-hints-november-17-2026-1521/",
+    "url": "https://freshcalendars.com/news/nyt-mini-crossword-answers-november-17-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 16
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-crossword-answers-november-17-2026/",
+    "url": "https://freshcalendars.com/news/nyt-spelling-bee-hints-answers-november-18-2026/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 16
+   },
+   {
+    "url": "https://freshcalendars.com/news/nyt-crossword-answers-november-18-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 15
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-connections-hints-answers-november-19-2026-1257/",
+    "url": "https://freshcalendars.com/news/nyt-pips-hints-answers-november-19-2026/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 15
+   },
+   {
+    "url": "https://freshcalendars.com/news/wordle-hint-answer-today-november-20-2026-1980/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 14
    },
    {
-    "url": "https://freshcalendars.com/news/waffle-answer-hints-today-november-18-2026-1762/",
+    "url": "https://freshcalendars.com/news/nyt-strands-hints-answers-november-22-2026-994/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
-    "age": 14
+    "age": 12
+   },
+   {
+    "url": "https://freshcalendars.com/news/nyt-midi-crossword-answers-november-25-2026/",
+    "status": "not indexed",
+    "state": "Crawled - currently not indexed",
+    "age": 8
    }
   ],
   "states": {
    "Submitted and indexed": 83,
-   "Excluded by ‘noindex’ tag": 7
+   "Excluded by ‘noindex’ tag": 6,
+   "Crawled - currently not indexed": 1
   },
   "unknown": 0
  },
@@ -2544,15 +2545,15 @@
    "path": "https://freshcalendars.com/news/sitemap.xml",
    "errors": 0,
    "warnings": 0,
-   "lastDownloaded": "2026-12-01T07:03:36.063Z",
-   "submitted": 1540
+   "lastDownloaded": "2026-12-03T06:57:32.166Z",
+   "submitted": 1564
   },
   {
    "path": "https://freshcalendars.com/news/news-sitemap.xml",
    "errors": 0,
    "warnings": 0,
-   "lastDownloaded": "2026-12-01T04:31:07.019Z",
-   "submitted": 73
+   "lastDownloaded": "2026-12-03T01:29:37.463Z",
+   "submitted": 97
   },
   {
    "path": "https://freshcalendars.com/sitemap.xml",
@@ -2574,7 +2575,7 @@
     "position": 8.1
    },
    "after": null,
-   "daysAfter": 7
+   "daysAfter": 8
   },
   {
    "slug": "metro-nashville-public-schools-calendar-2026-27-breaks",
@@ -2587,7 +2588,7 @@
     "position": 4.5
    },
    "after": null,
-   "daysAfter": 7
+   "daysAfter": 8
   },
   {
    "slug": "boston-public-schools-calendar-2026-27-breaks",
@@ -2600,7 +2601,7 @@
     "position": 6.6
    },
    "after": null,
-   "daysAfter": 7
+   "daysAfter": 8
   },
   {
    "slug": "julian-date-calendar-2027-2026-printable",
@@ -2613,7 +2614,7 @@
     "position": 2.6
    },
    "after": null,
-   "daysAfter": 7
+   "daysAfter": 8
   },
   {
    "slug": "college-spring-break-2027-dates-universities",
@@ -2626,7 +2627,7 @@
     "position": 6.6
    },
    "after": null,
-   "daysAfter": 6
+   "daysAfter": 7
   },
   {
    "slug": "christmas-2026-calendar-printable-countdown",
@@ -2639,7 +2640,7 @@
     "position": 9.2
    },
    "after": null,
-   "daysAfter": 6
+   "daysAfter": 7
   },
   {
    "slug": "uk-bank-holidays-2027-dates-england-scotland-northern-ireland",
@@ -2652,7 +2653,7 @@
     "position": 2
    },
    "after": null,
-   "daysAfter": 6
+   "daysAfter": 7
   },
   {
    "slug": "federal-holidays-2027-observed-dates-list",
@@ -2665,7 +2666,7 @@
     "position": 4.4
    },
    "after": null,
-   "daysAfter": 6
+   "daysAfter": 7
   },
   {
    "slug": "canada-statutory-holidays-2027-federal-general-holidays",
@@ -2678,7 +2679,7 @@
     "position": 8.4
    },
    "after": null,
-   "daysAfter": 6
+   "daysAfter": 7
   },
   {
    "slug": "ramadan-2027-calendar-dates-timetable",
@@ -2691,7 +2692,7 @@
     "position": 10.4
    },
    "after": null,
-   "daysAfter": 6
+   "daysAfter": 7
   },
   {
    "slug": "dcps-calendar-2026-27-dc-public-schools-breaks",
@@ -2704,7 +2705,7 @@
     "position": 5.3
    },
    "after": null,
-   "daysAfter": 6
+   "daysAfter": 7
   },
   {
    "slug": "wake-county-public-schools-calendar-2026-27-traditional",
@@ -2717,7 +2718,7 @@
     "position": 7.3
    },
    "after": null,
-   "daysAfter": 6
+   "daysAfter": 7
   },
   {
    "slug": "san-diego-unified-calendar-2026-27-breaks",
@@ -2730,7 +2731,7 @@
     "position": 7.5
    },
    "after": null,
-   "daysAfter": 6
+   "daysAfter": 7
   },
   {
    "slug": "denver-public-schools-calendar-2026-27-breaks",
@@ -2743,7 +2744,7 @@
     "position": 7.9
    },
    "after": null,
-   "daysAfter": 6
+   "daysAfter": 7
   },
   {
    "slug": "hawaii-public-schools-calendar-2026-27-breaks",
@@ -2756,7 +2757,7 @@
     "position": 6.7
    },
    "after": null,
-   "daysAfter": 6
+   "daysAfter": 7
   },
   {
    "slug": "miami-dade-school-calendar-2026-27-breaks",
@@ -2769,7 +2770,7 @@
     "position": 6.3
    },
    "after": null,
-   "daysAfter": 5
+   "daysAfter": 6
   },
   {
    "slug": "lsat-test-dates-2026-27-registration-deadlines",
@@ -2782,7 +2783,7 @@
     "position": 21.2
    },
    "after": null,
-   "daysAfter": 5
+   "daysAfter": 6
   },
   {
    "slug": "week-numbers-2027-calendar-printable",
@@ -2795,7 +2796,7 @@
     "position": 5.6
    },
    "after": null,
-   "daysAfter": 5
+   "daysAfter": 6
   },
   {
    "slug": "nocturne-apple-tv-release-date-episode-schedule-october-30",
@@ -2808,7 +2809,7 @@
     "position": 9.5
    },
    "after": null,
-   "daysAfter": 5
+   "daysAfter": 6
   },
   {
    "slug": "kfc-uk-christmas-menu-2026-gravymas",
@@ -2821,7 +2822,7 @@
     "position": 6.3
    },
    "after": null,
-   "daysAfter": 5
+   "daysAfter": 6
   },
   {
    "slug": "home-depot-black-friday-2026-sale-dates-november-5-25-store-hours",
@@ -2834,7 +2835,7 @@
     "position": 17.1
    },
    "after": null,
-   "daysAfter": 5
+   "daysAfter": 6
   },
   {
    "slug": "northside-isd-calendar-2026-27-breaks",
@@ -2847,7 +2848,7 @@
     "position": 9.1
    },
    "after": null,
-   "daysAfter": 5
+   "daysAfter": 6
   },
   {
    "slug": "philadelphia-school-district-calendar-2026-27-holidays",
@@ -2860,7 +2861,7 @@
     "position": 7.9
    },
    "after": null,
-   "daysAfter": 5
+   "daysAfter": 6
   },
   {
    "slug": "lausd-calendar-2026-27-winter-break-spring-break",
@@ -2873,7 +2874,7 @@
     "position": 4.4
    },
    "after": null,
-   "daysAfter": 5
+   "daysAfter": 6
   },
   {
    "slug": "army-navy-game-2026-date-kickoff-time-metlife-stadium-tv",
@@ -2886,7 +2887,7 @@
     "position": 15.7
    },
    "after": null,
-   "daysAfter": 5
+   "daysAfter": 6
   },
   {
    "slug": "calendar-quarters-2027-q1-q4-dates-days",
@@ -2899,7 +2900,7 @@
     "position": 7.6
    },
    "after": null,
-   "daysAfter": 5
+   "daysAfter": 6
   },
   {
    "slug": "peak-ps5-price-crossplay-guide-2026",
@@ -2912,7 +2913,7 @@
     "position": 8.1
    },
    "after": null,
-   "daysAfter": 5
+   "daysAfter": 6
   },
   {
    "slug": "baltimore-county-public-schools-calendar-2026-27-breaks",
@@ -2925,7 +2926,7 @@
     "position": 7.2
    },
    "after": null,
-   "daysAfter": 5
+   "daysAfter": 6
   },
   {
    "slug": "howard-county-public-schools-calendar-2026-27-breaks",
@@ -2938,7 +2939,7 @@
     "position": 12.6
    },
    "after": null,
-   "daysAfter": 3
+   "daysAfter": 4
   },
   {
    "slug": "netflix-christmas-movies-2026-release-dates-holiday-watch-list",
@@ -2951,7 +2952,7 @@
     "position": 6.2
    },
    "after": null,
-   "daysAfter": 3
+   "daysAfter": 4
   },
   {
    "slug": "clark-county-school-district-calendar-2026-27-breaks",
@@ -2964,7 +2965,7 @@
     "position": 7.4
    },
    "after": null,
-   "daysAfter": 2
+   "daysAfter": 3
   },
   {
    "slug": "costco-holiday-hours-closures-2026-2027",
@@ -2977,7 +2978,7 @@
     "position": 17.1
    },
    "after": null,
-   "daysAfter": 2
+   "daysAfter": 3
   },
   {
    "slug": "orange-county-public-schools-calendar-2026-27-breaks-holidays",
@@ -2990,7 +2991,7 @@
     "position": 6.3
    },
    "after": null,
-   "daysAfter": 2
+   "daysAfter": 3
   },
   {
    "slug": "lake-washington-school-district-calendar-2026-27",
@@ -3003,7 +3004,7 @@
     "position": 4.1
    },
    "after": null,
-   "daysAfter": 2
+   "daysAfter": 3
   },
   {
    "slug": "lewisville-isd-calendar-2026-27-breaks",
@@ -3016,7 +3017,7 @@
     "position": 7.9
    },
    "after": null,
-   "daysAfter": 2
+   "daysAfter": 3
   },
   {
    "slug": "pret-christmas-menu-2026",
@@ -3029,7 +3030,7 @@
     "position": 10.5
    },
    "after": null,
-   "daysAfter": 0
+   "daysAfter": 1
   },
   {
    "slug": "fairfax-county-real-estate-tax-due-december-7-2026-loudoun",
@@ -3042,7 +3043,7 @@
     "position": 9.5
    },
    "after": null,
-   "daysAfter": 0
+   "daysAfter": 1
   },
   {
    "slug": "december-2026-calendar-printable",
@@ -3067,6 +3068,19 @@
     "impressions": 406,
     "ctr": 0.74,
     "position": 8.3
+   },
+   "after": null,
+   "daysAfter": 0
+  },
+  {
+   "slug": "starbucks-holiday-menu-2026-red-cup-day-date",
+   "changedAt": "2026-12-01",
+   "what": "title: \"Starbucks Holiday Menu 2026 Began Nov. 5; Red Cup Day Is Nov. 17\" → \"Starbucks Holiday Menu 2026: New Tiramisu Velvet Latte, Every Drink\"; description, first sentence, first H2 (Bing and Search Console)",
+   "before": {
+    "clicks": 0,
+    "impressions": 14,
+    "ctr": 0,
+    "position": 7.3
    },
    "after": null,
    "daysAfter": 0

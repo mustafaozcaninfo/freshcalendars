@@ -89,7 +89,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [barnes-noble-black-friday-2026-50-percent-off-biggest-books, black-friday-2026-ad-tracker-walmart-target-best-buy, lego-advent-calendars-2026-prices-whats-inside]
+related: [barnes-noble-black-friday-2026-50-percent-off-biggest-books, black-friday-2026-ad-tracker-walmart-target-best-buy, is-michaels-open-christmas-day-2026-christmas-eve-hours]
 downloads:
   - group: "Michaels Black Friday 2026 Sale Dates printables"
     title: "Michaels Black Friday 2026 Sale Dates"

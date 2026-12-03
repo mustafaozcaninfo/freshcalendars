@@ -119,7 +119,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [black-friday-2026-store-hours-walmart-target-best-buy, cyber-monday-2026-date-sale-start-times-by-store, santa-at-the-mall-2026-arrival-dates-simon-malls]
+related: [black-friday-2026-store-hours-walmart-target-best-buy, cyber-monday-2026-date-sale-start-times-by-store, is-petsmart-open-christmas-day-2026-christmas-eve-hours]
 downloads:
   - group: "PetSmart Black Friday 2026 Offers and End Dates printables"
     title: "PetSmart Black Friday 2026 Offers and End Dates"
