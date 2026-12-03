@@ -83,7 +83,7 @@ internalLinks:
     label: "When is New Year's Day?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [christmas-eve-christmas-day-2026-store-hours, home-depot-black-friday-2026-sale-dates-november-5-25-store-hours, is-walmart-open-christmas-day-2026-christmas-eve-hours]
+related: [christmas-eve-christmas-day-2026-store-hours, home-depot-black-friday-2026-sale-dates-november-5-25-store-hours, is-lowes-open-christmas-day-2026-christmas-eve-hours]
 downloads:
   - group: "Home Depot Christmas and New Year's Hours 2026 printables"
     title: "Home Depot Christmas and New Year's Hours 2026"

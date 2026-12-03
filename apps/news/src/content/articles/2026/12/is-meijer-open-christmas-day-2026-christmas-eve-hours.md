@@ -99,7 +99,7 @@ internalLinks:
     label: "When is Christmas Day?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [christmas-eve-christmas-day-2026-store-hours, is-hy-vee-open-christmas-day-2026-christmas-eve-hours, is-sprouts-open-christmas-day-2026-christmas-eve-hours]
+related: [christmas-eve-christmas-day-2026-store-hours, is-hy-vee-open-christmas-day-2026-christmas-eve-hours, is-market-basket-open-christmas-day-2026-christmas-eve-hours]
 downloads:
   - group: "Meijer Christmas Hours 2026 printables"
     title: "Meijer Christmas Hours 2026: What Was Reported for 2025"
