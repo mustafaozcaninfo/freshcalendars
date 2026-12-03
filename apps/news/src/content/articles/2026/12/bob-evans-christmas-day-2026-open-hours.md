@@ -74,7 +74,7 @@ internalLinks:
     label: "When is Christmas Eve 2026?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [bob-evans-thanksgiving-2026-farmhouse-feast-order-by-november-25, golden-corral-christmas-day-2026-open-hours, christmas-eve-christmas-day-2026-store-hours]
+related: [ihop-christmas-day-2026-open-hours, golden-corral-christmas-day-2026-open-hours, christmas-eve-christmas-day-2026-store-hours]
 downloads:
   - group: "Bob Evans Christmas 2026 Hours and Farmhouse Feast Checklist printables"
     title: "Bob Evans Christmas 2026 Hours and Farmhouse Feast Checklist"
