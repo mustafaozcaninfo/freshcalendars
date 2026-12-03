@@ -90,7 +90,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/holidays/"
     label: "2026 holidays list"
-related: [hanukkah-2026-dates-calendar, union-square-menorah-lighting-2026-schedule-december-4-11, christmas-tree-lightings-2026-dates-times-nyc-dc-boston]
+related: [hanukkah-2026-dates-calendar, union-square-menorah-lighting-2026-schedule-december-4-11, chicago-menorah-lighting-2026-daley-plaza-december-8]
 draft: false
 ---
 
