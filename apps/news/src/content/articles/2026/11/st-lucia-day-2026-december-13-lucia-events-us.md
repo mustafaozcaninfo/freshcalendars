@@ -101,7 +101,7 @@ assets:
         - { start: "2026-12-13T16:45-06:00", tz: "America/Chicago", title: "Procession to Farragut Ave., Chicago", detail: "Leaves the museum, up Clark Street", airing: live, src: 2, quote: ["Sunday, Dec. 13", "4:45 p.m. Procession starts at the Museum"] }
         - { start: "2026-12-13T17:00-06:00", tz: "America/Chicago", title: "Performance at the Christmas Tree, Chicago", detail: "Swedish American Museum listing", airing: live, src: 2, quote: ["Sunday, Dec. 13", "5 p.m. Performance at the Christmas Tree"] }
         - { start: "2026-12-13T18:00-05:00", title: "Lucia celebration, New York", detail: "Church of St. Mary the Virgin, 145 W. 46th St.", airing: live, src: 4, quote: ["Sunday December 13th at 2:30pm and 6pm"] }
-        - { start: "2026-12-13T19:00-06:00", tz: "America/Chicago", title: "Lucia at Ebenezer Lutheran Church, Chicago", detail: "1650 W. Foster Ave.", airing: live, src: 2, quote: ["Sunday, Dec. 13", "7 p.m. Ebenezer Lutheran Church"] }
+        - { start: "2026-12-13T19:00-06:00", tz: "America/Chicago", title: "Lucia at Ebenezer Lutheran Church, Chicago", airing: live, src: 2, quote: ["Sunday, Dec. 13", "7 p.m. Ebenezer Lutheran Church"] }
         - { start: "2026-12-20T17:00-06:00", tz: "America/Chicago", title: "Julmiddag with Lucia procession, Chicago", detail: "Christmas dinner, reservation through the museum", airing: live, src: 2, quote: ["Dec. 20", "5 p.m."] }
       unconfirmed:
         - { label: "Admission prices", why: "not listed on the organizers' Lucia pages we checked" }

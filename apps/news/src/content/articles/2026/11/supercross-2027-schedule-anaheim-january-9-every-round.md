@@ -49,7 +49,7 @@ assets:
         - { cells: { rd: "16", date: "Sat., May 8", city: "Denver, CO", stadium: "Empower Field at Mile High", time: "7 p.m., Peacock", cls: "250SX West" }, src: 1, quote: "May 08" }
         - { cells: { rd: "17", date: "Sat., May 15", city: "Salt Lake City, UT", stadium: "Rice-Eccles Stadium", time: "7 p.m., Peacock", cls: "250 East/West Showdown" }, src: 1, quote: "May 15" }
         - { cells: { rd: "18-28", date: "Sat., May 29 to Sat., Aug. 28", city: "Pro Motocross, 11 rounds", stadium: "Pala, CA to Crawfordsville, IN", time: "Not listed", cls: "Pro Motocross" }, src: 1, quote: "May 29" }
-        - { cells: { rd: "SMX", date: "Sat., Sept. 11 and 18", city: "Playoffs 1 and 2", stadium: "Venue to be announced", time: "Not listed", cls: "SuperMotocross playoff" }, src: 2, quote: "Sep 11, 2027" }
+        - { cells: { rd: "SMX", date: "Sat., Sept. 11 and 18", city: "Playoff 1 and Playoff 2", stadium: "Venue to be announced", time: "Not listed", cls: "SuperMotocross playoff" }, src: 2, quote: "Sep 11, 2027" }
         - { cells: { rd: "SMX", date: "Sat., Sept. 25", city: "World Championship Final", stadium: "Venue to be announced", time: "Not listed", cls: "SuperMotocross Final" }, src: 2, quote: "Sep 25, 2027" }
       note:
         - "Every Supercross round lists the 450SX class. The playoff and Final venues are not yet posted."
@@ -216,4 +216,4 @@ The SMX World Championship ends with three Saturdays on the SuperMotocross site:
 
 ## What is not yet announced for Supercross 2027?
 
-The playoff and Final venues and the general ticket on-sale are not yet announced in the sources we read, and Sunday NBC encores are listed for only eight of the 17 rounds.
+The playoff and Final venues and the general ticket on-sale are not yet announced in the sources we read on Dec. 3, 2026, and Sunday NBC encores are listed for only eight of the 17 rounds.
