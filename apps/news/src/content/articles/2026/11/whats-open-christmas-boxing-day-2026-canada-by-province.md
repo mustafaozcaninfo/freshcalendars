@@ -78,7 +78,7 @@ internalLinks:
     label: "When is Christmas Day?"
   - href: "/holidays/"
     label: "Holidays calendar"
-related: [boxing-day-2026-canada-saturday-december-26-day-off-monday-december-28, costco-canada-holiday-hours-2026-boxing-day-december-26, the-beer-store-holiday-hours-2026]
+related: [boxing-day-2026-canada-saturday-december-26-day-off-monday-december-28, the-beer-store-holiday-hours-2026, lcbo-christmas-and-new-year-hours-2026]
 downloads:
   - group: "Canada Christmas and Boxing Day 2026 printables"
     title: "Canada Christmas and Boxing Day 2026: What Is Open"
