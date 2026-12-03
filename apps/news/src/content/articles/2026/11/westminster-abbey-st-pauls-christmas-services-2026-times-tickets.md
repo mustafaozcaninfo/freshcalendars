@@ -87,7 +87,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
-related: [nine-lessons-and-carols-2026-kings-college-time-ballot, kings-christmas-message-2026-time-uk-us-canada-australia, uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28]
+related: [pope-leo-christmas-2026-mass-schedule-vatican-times, nine-lessons-and-carols-2026-kings-college-time-ballot, uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28]
 draft: false
 assets:
   overlay: true
