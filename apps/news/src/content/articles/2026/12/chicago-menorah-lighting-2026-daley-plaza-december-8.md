@@ -24,25 +24,29 @@ assets:
   date: "2026-12-08"
   card: { top: "Daley Plaza, Chicago", big: "5:30 p.m. CT", bottom: "Free, RSVP requested" }
   printable:
-    kit: watch-guide
+    kit: fact-table
     slug: chicago-menorah-lighting-2026-schedule
     group: chicago-menorah-2026
     title: "Chicago Menorah Lighting 2026 Schedule, Dec. 6-10"
     subtitle: "Daley Plaza, Northbrook and Lincoln Park, Central Time"
     note: "Source: Chabad Center for Jewish Life; Jewish United Fund; Westfield Old Orchard; Lincoln Park Chamber of Commerce. Skokie Chabad lights nightly at 5 p.m. at Westfield Old Orchard. Times can change."
-    description: "Printable schedule of three Chicago-area public menorah lightings in 2026: Northbrook Dec. 6, Daley Plaza Dec. 8 and Newcity Dec. 10, with a tick column."
+    description: "Printable schedule of three Chicago-area public menorah lightings in 2026: Northbrook Dec. 6, Daley Plaza Dec. 8 and Newcity Dec. 10, with times in Central Time."
     alt: "Printable schedule of Chicago-area menorah lightings at Daley Plaza, Northbrook and Lincoln Park, Dec. 6 to Dec. 10, 2026, in Central Time"
     data:
-      pick: "Went"
-      layout: table
-      events:
-        - { start: "2026-12-06T16:30-06:00", title: "Northbrook Chanukah Festival", detail: "2095 Landwehr Rd., Northbrook; to 5:30 p.m.", airing: live, src: 3, quote: "December 6, 2026 • Sunday, 4:30 pm - 5:30 pm" }
-        - { start: "2026-12-08T17:30-06:00", title: "Grand Menorah Lighting at Daley Plaza", detail: "Downtown Chicago; free, reply requested; 5th night", airing: live, src: 1, quote: "Tue, December 8, 2026 - 5:30pm" }
-        - { start: "2026-12-10T17:00-06:00", title: "Newcity menorah lighting with Chabad Lincoln Park", detail: "Newcity Plaza, 1457 N. Halsted St.", airing: live, src: 5, quote: ["December 10, 2026", "5:00 PM"] }
+      columns:
+        - { key: date, label: "Date" }
+        - { key: lighting, label: "Lighting" }
+        - { key: time, label: "Time (CT)" }
+        - { key: place, label: "Place" }
+      rows:
+        - { cells: { date: "Sun., Dec. 6", lighting: "Northbrook Chanukah Festival", time: "4:30 to 5:30 p.m.", place: "2095 Landwehr Rd., Northbrook" }, src: 3, quote: "December 6, 2026 • Sunday, 4:30 pm - 5:30 pm" }
+        - { cells: { date: "Tue., Dec. 8", lighting: "Grand Menorah Lighting, Daley Plaza", time: "5:30 p.m.", place: "Daley Plaza, downtown Chicago" }, src: 1, quote: "Tue, December 8, 2026 - 5:30pm" }
+        - { cells: { date: "Thu., Dec. 10", lighting: "Newcity with Chabad Lincoln Park", time: "5 p.m.", place: "Newcity Plaza, 1457 N. Halsted St." }, src: 5, quote: "December 10, 2026" }
+      note: "Skokie Chabad at Westfield Old Orchard lists nightly lightings at 5 p.m. from Dec. 6 to Dec. 11. Times can change; check the organizer's page before you go."
 downloads:
   - group: "Chicago Menorah Lighting 2026 Schedule printables"
     title: "Chicago Menorah Lighting 2026 Schedule, Dec. 6-10"
-    description: "Printable schedule of three Chicago-area public menorah lightings in 2026: Northbrook Dec. 6, Daley Plaza Dec. 8 and Newcity Dec. 10, with a tick column."
+    description: "Printable schedule of three Chicago-area public menorah lightings in 2026: Northbrook Dec. 6, Daley Plaza Dec. 8 and Newcity Dec. 10, with times in Central Time."
     preview: ../../../../assets/news/chicago-menorah-2026/chicago-menorah-lighting-2026-schedule.png
     alt: "Printable schedule of Chicago-area menorah lightings at Daley Plaza, Northbrook and Lincoln Park, Dec. 6 to Dec. 10, 2026, in Central Time"
     pdf: "/news/downloads/chicago-menorah-2026/chicago-menorah-lighting-2026-schedule.pdf"
@@ -116,7 +120,7 @@ draft: false
 | Tue., Dec. 8 | [Grand Menorah Lighting, Daley Plaza](https://centerforjewishlife.com/) | 5:30 p.m. | Daley Plaza, downtown Chicago |
 | Thu., Dec. 10 | [Newcity with Chabad Lincoln Park](https://www.lincolnparkchamber.com/event/celebrate-hanukkah-with-newcity-and-chabad-lincoln-park/) | 5 p.m. | Newcity Plaza, 1457 N. Halsted St. |
 
-The Jewish United Fund (JUF) lists Northbrook with a giant menorah lighting, a gelt drop, latkes and donuts. Westfield describes the Skokie event as nightly menorah lightings at 5 p.m.; The Daily Northwestern gives Dec. 6 to 10 with activities from 1 to 5 p.m., so check before you go. The printable below carries the Northbrook, Daley Plaza and Newcity rows with a box to tick each one; Skokie is in its note.
+The Jewish United Fund (JUF) lists Northbrook with a giant menorah lighting, a gelt drop, latkes and donuts. Westfield describes the Skokie event as nightly menorah lightings at 5 p.m.; The Daily Northwestern gives Dec. 6 to 10 with activities from 1 to 5 p.m., so check before you go. The printable below lists the Northbrook, Daley Plaza and Newcity rows. Skokie is in its note.
 
 ## What does the Daley Plaza event include?
 
@@ -124,16 +128,16 @@ The Chabad Center for Jewish Life's "Illuminate Chicago!" page lists live music 
 
 ## Which night of Hanukkah is Dec. 8?
 
-The fifth. Chabad.org's 2026 guide begins the holiday with Friday night, Dec. 4, and Hebcal gives sundown on Friday, Dec. 4 to nightfall on Saturday, Dec. 12. Counting from Dec. 4 as the first night, Dec. 8 is the fifth, and the eighth candle is lit Friday, Dec. 11. Our [Hanukkah 2026 dates story](/news/hanukkah-2026-dates-calendar/) has more on the calendar. For another city's schedule, see the [National Menorah lighting on the Ellipse](/news/national-menorah-lighting-2026-ellipse-december-6/) and the [Union Square menorah lighting schedule](/news/union-square-menorah-lighting-2026-schedule-december-4-11/).
+The fifth. Chabad.org's 2026 guide begins the holiday with Friday night, Dec. 4, and Hebcal gives sundown on Friday, Dec. 4 to nightfall on Saturday, Dec. 12. Count Dec. 4 as the first night. Dec. 8 is then the fifth, and the eighth candle is lit Friday, Dec. 11, after which the holiday's last day runs to nightfall Saturday. Our [Hanukkah 2026 dates story](/news/hanukkah-2026-dates-calendar/) has more on the calendar. For another city's schedule, see the [National Menorah lighting on the Ellipse](/news/national-menorah-lighting-2026-ellipse-december-6/) and the [Union Square menorah lighting schedule](/news/union-square-menorah-lighting-2026-schedule-december-4-11/).
 
 ## How big is the Daley Plaza menorah?
 
-The Chicago Sun-Times reported in 2023 that the menorah in Daley Plaza in the Loop is 31 feet tall and 18 feet wide. The newspaper said the lighting started in 1987 with Rabbi Meir Chai Benhiyoun of the Center for Jewish Life. The center's 2026 pages do not give a size.
+The Chicago Sun-Times reported in 2023 that the menorah in Daley Plaza in the Loop is 31 feet tall and 18 feet wide. The newspaper said the lighting started in 1987 with Rabbi Meir Chai Benhiyoun of the Center for Jewish Life. The center's 2026 pages give no size.
 
 ## Which other Chicago-area lightings were reported?
 
 According to The Daily Northwestern, which published a Hanukkah events guide on Dec. 2, Chabad of Evanston holds a lighting at Fountain Square on Dec. 8 at 5:30 p.m., the same time as Daley Plaza. The paper also lists the Chabad of Lake Forest annual menorah lighting at Market Square on Dec. 6 from 4 p.m. Those two come from that one newsroom's guide, not from the organizers' own pages.
 
-## What is not confirmed?
+## Who speaks at Daley Plaza on Dec. 8?
 
-The sources checked do not name any officials or speakers at Daley Plaza, and no City of Chicago listing turned up. The [December 2026 printable calendar](/december-calendars.html) and the [2026 holidays list](/holidays/) show the rest of the month.
+No one is named yet. The sources checked list no officials or speakers, and no City of Chicago listing turned up. The [December 2026 printable calendar](/december-calendars.html) and the [2026 holidays list](/holidays/) show the rest of the month.

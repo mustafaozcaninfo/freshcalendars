@@ -1,17 +1,9 @@
 {
   "v": 3,
-  "kit": "watch-guide",
-  "hash": "824737d16e99c78e",
+  "kit": "fact-table",
+  "hash": "54decbc8571bf64d",
   "files": [
     "/news/downloads/chicago-menorah-2026/chicago-menorah-lighting-2026-schedule.pdf"
   ],
-  "computed": [
-    "4:30 p.m.",
-    "3:30 p.m.",
-    "2:30 p.m.",
-    "5:30 p.m.",
-    "5 p.m.",
-    "4 p.m.",
-    "3 p.m."
-  ]
+  "computed": []
 }

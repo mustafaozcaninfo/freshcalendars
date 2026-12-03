@@ -80,7 +80,7 @@ internalLinks:
     label: "When is Christmas Day 2026?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [christmas-eve-christmas-day-2026-store-hours, golden-corral-christmas-day-2026-open-hours, ihop-christmas-day-2026-open-hours]
+related: [whataburger-christmas-day-2026-open-hours, golden-corral-christmas-day-2026-open-hours, ihop-christmas-day-2026-open-hours]
 downloads:
   - group: "Waffle House Christmas 2026 Hours Table printables"
     title: "Waffle House Christmas 2026 Hours Table"
