@@ -3,7 +3,7 @@ title: "Pokémon GO December 2026 Events: Community Day Dec. 12-13"
 description: "Pokémon GO Community Day runs Sat. and Sun., Dec. 12-13, 2026, 2 to 5 p.m. local time. Both days' Pokémon, every December date and a printable."
 type: news
 publishedAt: "2026-11-23T17:13:00-05:00"
-updatedAt: "2026-11-23T17:13:00-05:00"
+updatedAt: "2026-12-03T07:30:00-05:00"
 authors: [jessica-hartwell]
 category: gaming-tech
 keywords: ["pokemon go december 2026 events", "pokemon go community day december 2026", "pokemon go december 2026 community day pokemon", "pokemon go raid day december 2026"]
@@ -18,7 +18,7 @@ assets:
     group: pokemon-go-2026
     title: "Pokémon GO Events Calendar, December 2026"
     subtitle: "Official dates from Dec. 1 to Dec. 26, with the Community Day times"
-    note: "Source: Pokémon GO official news (pokemongo.com), read Nov. 23, 2026. Times local. Max Battle Day, Raid Day and Hatch Day times, the next season and any holiday event are not yet announced."
+    note: "Source: Pokémon GO official news (pokemongo.com), read Dec. 3, 2026. Times local. Max Battle Day, Raid Day and Hatch Day times and the next season are not yet announced."
     description: "One-page Pokémon GO events calendar for December 2026: season end, Max Battle Day, both Community Days, Raid Day and Hatch Day. Free to print."
     alt: "Printable Pokémon GO events calendar for December 2026 listing Max Battle Day, Community Day, Raid Day and Hatch Day with tick boxes"
     data:
@@ -54,6 +54,12 @@ assets:
           note: "Time not yet announced"
           src: 1
           quote: "Saturday, December 19, 2026 (Raid Day)"
+        - date: "2026-12-22"
+          title: "Winter Holiday event begins"
+          platforms: ["Pokémon GO"]
+          note: "10 a.m. local time; runs to Dec. 28 at 8 p.m. local time"
+          src: 8
+          quote: "From Tuesday, December 22, at 10:00 a.m. to Monday, December 28, 2026, at 8:00 p.m. local time"
         - date: "2026-12-26"
           title: "Hatch Day"
           platforms: ["Pokémon GO"]
@@ -61,9 +67,8 @@ assets:
           src: 1
           quote: "Saturday, December 26, 2026 (Hatch Day)"
       unconfirmed:
-        - { label: "Max Battle Day, Raid Day and Hatch Day times and Pokémon", why: "not yet announced on pokemongo.com as of Nov. 23, 2026" }
-        - { label: "Next season name and start", why: "not yet announced on pokemongo.com as of Nov. 23, 2026" }
-        - { label: "December holiday event", why: "not yet announced on pokemongo.com as of Nov. 23, 2026" }
+        - { label: "Max Battle Day, Raid Day and Hatch Day times and Pokémon", why: "not yet announced on pokemongo.com as of Dec. 3, 2026" }
+        - { label: "Next season name and start", why: "not yet announced on pokemongo.com as of Dec. 3, 2026" }
 hero:
   src: ../../../../assets/news/pokemon-go-december-2026-events-calendar-community-day-dec-12-13/pokemon-go-december-2026-events-calendar-community-day-dec-12-13.webp
   alt: "Players at a Pokémon GO Community Day gathering in a shopping mall beside a Christmas tree, a file photo for Pokémon GO December 2026 events"
@@ -95,11 +100,11 @@ sources:
   - title: "Save the dates for next Season's Community Days!"
     url: "https://pokemongo.com/news/save-the-date-s25"
     publisher: "Pokémon GO (official site)"
-    date: "2026-11-23"
+    date: "2026-12-03"
   - title: "Celebrate the year with every Pokémon from Community Days in 2026!"
     url: "https://pokemongo.com/news/community-day-december-2026"
     publisher: "Pokémon GO (official site)"
-    date: "2026-11-23"
+    date: "2026-12-03"
   - title: "Pokémon GO seasons"
     url: "https://pokemongo.com/seasons"
     publisher: "Pokémon GO (official site)"
@@ -120,6 +125,14 @@ sources:
     url: "https://pokemongo.com/news/save-the-date-s21"
     publisher: "Pokémon GO (official site)"
     date: "2026-11-23"
+  - title: "Unwrap festive encounters during Pokémon GO's Winter Holiday event!"
+    url: "https://pokemongo.com/news/winter-holiday-2026"
+    publisher: "Pokémon GO (official site)"
+    date: "2026-12-03"
+  - title: "Egg-citing rewards await in GO Pass: December!"
+    url: "https://pokemongo.com/news/go-pass-december-2026"
+    publisher: "Pokémon GO (official site)"
+    date: "2026-12-03"
 downloads:
   - group: "Pokémon GO Events Calendar printables"
     title: "Pokémon GO Events Calendar, December 2026"
@@ -142,7 +155,7 @@ draft: false
 
 ## Pokémon GO events in December 2026, by date
 
-Weekdays are computed from the dates. Every row comes from pokemongo.com, read Nov. 23, 2026, and the site notes that "Upcoming events are subject to change."
+Weekdays are computed from the dates. Every row comes from pokemongo.com, read Dec. 3, 2026, and the site notes that "Upcoming events are subject to change."
 
 | Date | Event | Time |
 |---|---|---|
@@ -151,9 +164,14 @@ Weekdays are computed from the dates. Every row comes from pokemongo.com, read N
 | Sat., Dec. 12 | Community Day, day 1 | 2 to 5 p.m. local time |
 | Sun., Dec. 13 | Community Day, day 2 | 2 to 5 p.m. local time |
 | Sat., Dec. 19 | Raid Day | Time not yet announced |
+| Tue., Dec. 22 to Mon., Dec. 28 | Winter Holiday event | Tue., Dec. 22, 10 a.m. to Mon., Dec. 28, 8 p.m. local time |
 | Sat., Dec. 26 | Hatch Day | Time not yet announced |
 
-The lead-in event is Twilight Wishes, which runs Tuesday, Nov. 24, at 10 a.m. to Monday, Nov. 30, 2026, at 8 p.m. local time. The Twilight Trails season page gives its span as Sept. 8 at 10 a.m. to Dec. 1, 2026, at 10 a.m. local time. The next season's name and start are not yet announced, and so are any December holiday event, Wild Area or New Year's event.
+The lead-in event is Twilight Wishes, which runs Tuesday, Nov. 24, at 10 a.m. to Monday, Nov. 30, 2026, at 8 p.m. local time. The Twilight Trails season page gives its span as Sept. 8 at 10 a.m. to Dec. 1, 2026, at 10 a.m. local time. The next season's name and start are not yet announced.
+
+The Winter Holiday event runs from Tuesday, Dec. 22, at 10 a.m. to Monday, Dec. 28, 2026, at 8 p.m. local time. Pokémon GO says GO Pass: Winter Holiday is granted automatically on Tuesday, Dec. 22, at 10 a.m. local time, extra GO Pass tasks start Friday, Dec. 25, at 10 a.m. local time, and the rewards expire Wednesday, Dec. 30, at 8 p.m. local time.
+
+GO Pass: December runs from Tuesday, Dec. 1, 2026, at 10 a.m. to Tuesday, Jan. 5, 2027, at 10 a.m. local time, and its rewards expire Thursday, Jan. 7, at 10 a.m. local time.
 
 ## Which Pokémon are featured on Community Day, Dec. 12-13, 2026?
 
@@ -174,7 +192,7 @@ Pokémon GO says the bonuses are active from Saturday, Dec. 12, at 9 a.m. to Sun
 - Eggs hatch at half distance.
 - Up to two Special Trades per day at 50% less Stardust.
 
-A Kingambit evolution is available until 9 p.m. local time on Sunday, Dec. 13: use a Bisharp as your buddy and defeat a Dark- or Steel-type raid boss. A US$4.99 ticket (or the equivalent pricing tier in local currency) is offered.
+The Kingambit evolution has a changed requirement: use a Bisharp as your buddy and defeat a Dark- or Steel-type raid boss. Pokémon GO says it "will return to the usual requirement on December 13, 2026, at 9:00 p.m. local time." A US$4.99 ticket (or the equivalent pricing tier in local currency) is offered.
 
 ## How do December 2026 Community Days compare with 2025?
 
@@ -201,14 +219,16 @@ The same save-the-date page lists these January and February 2027 days. Times ar
 |---|---|
 | Sat., Jan. 2, 2027 | Community Day Classic |
 | Sat., Jan. 9, 2027 | Super Mega Raid Day |
+| Sat., Jan. 16, 2027 | Community Day (featured Pokémon not yet announced) |
 | Sat., Jan. 23, 2027 | Max Battle Day |
 | Sat., Jan. 30, 2027 | Super Mega Raid Day |
+| Sat., Feb. 6, 2027 | Community Day (featured Pokémon not yet announced) |
 | Sat., Feb. 13, 2027 | Raid Day |
 
 ## Print the Pokémon GO events calendar for December 2026
 
-The printable lists the six dated rows above with a tick box, the Community Day times and both days' Pokémon. Pair it with the [December 2026 printable calendar](/december-calendars.html) or a [printable weekly calendar](/printable-weekly-calendar.html) for your own plans. For what came before, see the [Pokémon GO November 2026 events and Pawniard Community Day](/news/pokemon-go-november-2026-events-calendar-community-day-pawniard/) story.
+The printable lists the dated rows above through Dec. 26 with a tick box, the Community Day times and both days' Pokémon. Pair it with the [December 2026 printable calendar](/december-calendars.html) or a [printable weekly calendar](/printable-weekly-calendar.html) for your own plans. For what came before, see the [Pokémon GO November 2026 events and Pawniard Community Day](/news/pokemon-go-november-2026-events-calendar-community-day-pawniard/) story.
 
 ## What is not yet announced?
 
-Times and featured Pokémon for Max Battle Day, Raid Day and Hatch Day, the next season's name and start, any December holiday event, December Spotlight Hours and the Raid Hour time are not on the official site as of Nov. 23, 2026.
+Times and featured Pokémon for Max Battle Day, Raid Day and Hatch Day, the next season's name and start, the January and February 2027 Community Day Pokémon, December Spotlight Hours and the Raid Hour time are not on the official site as of Dec. 3, 2026.

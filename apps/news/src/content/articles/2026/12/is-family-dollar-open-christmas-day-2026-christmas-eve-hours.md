@@ -2,8 +2,8 @@
 title: "Is Family Dollar Open on Christmas Day 2026? Closed Last Year"
 description: "Family Dollar has not posted 2026 Christmas hours. In 2025 stores were closed Dec. 25. A day-by-day table, store-check steps and a printable hours card."
 type: news
-publishedAt: "2026-12-03T09:40:00-05:00"
-updatedAt: "2026-12-03T09:40:00-05:00"
+publishedAt: "2026-12-03T09:43:00-05:00"
+updatedAt: "2026-12-03T09:43:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["is family dollar open on christmas day 2026", "family dollar christmas eve hours 2026", "family dollar hours christmas", "is family dollar open dec 26"]
