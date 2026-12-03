@@ -1,36 +1,36 @@
 ---
 title: "Word of the Year 2026: Maxxing, Mogging and Picks Still to Come"
-description: "Dictionary.com chose \"maxxing\" and Collins \"mogging\" for 2026. Cambridge, Oxford University Press (OUP) and Merriam-Webster have not announced yet."
+description: "Four dictionaries have named a 2026 Word of the Year: maxxing, mogging, human and slopaganda. Merriam-Webster and the American Dialect Society have not."
 type: news
 publishedAt: "2026-11-06T22:42:00-05:00"
-updatedAt: "2026-11-14T17:00:00-05:00"
+updatedAt: "2026-12-03T11:30:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["word of the year 2026", "collins word of the year 2026 mogging", "dictionary.com word of the year 2026 maxxing", "oxford word of the year 2026"]
 assets:
   overlay: true
   kicker: "Word of the Year · 2026 picks so far"
-  card: { top: "Dictionaries that have named a 2026 word", big: "2 of 5", bottom: "Maxxing (Dictionary.com) · Mogging (Collins)" }
+  card: { top: "Dictionaries that have named a 2026 word", big: "4 of 6", bottom: "Maxxing · Mogging · Human · Slopaganda" }
   printable:
     kit: release-tracker
     slug: word-of-the-year-2026-tracker
     group: word-of-the-year-2026
     title: "Word of the Year 2026 Tracker: Every Dictionary's Pick"
-    subtitle: "Two 2026 picks so far; fill in the rest as each dictionary announces"
-    note: "Source: Dictionary.com; ABC News and the Associated Press; University of Cambridge; Oxford University Press; Merriam-Webster; American Dialect Society. Checked Nov. 14, 2026."
-    description: "One-page Word of the Year 2026 tracker: the Dictionary.com and Collins picks, plus blank lines for Cambridge, Oxford, Merriam-Webster and the American Dialect Society."
-    alt: "Printable Word of the Year 2026 tracker listing maxxing from Dictionary.com and mogging from Collins, with blanks for the other dictionaries"
+    subtitle: "Four 2026 picks so far; fill in the rest as each dictionary announces"
+    note: "Source: Dictionary.com; ABC News and the Associated Press; Cambridge University Press & Assessment; Oxford University Press; Merriam-Webster; American Dialect Society. Checked Dec. 3, 2026."
+    description: "One-page Word of the Year 2026 tracker: the Dictionary.com, Collins, Cambridge and Oxford picks, plus blank lines for Merriam-Webster and the American Dialect Society."
+    alt: "Printable Word of the Year 2026 tracker listing maxxing, mogging, human and slopaganda, with blanks for Merriam-Webster and the American Dialect Society"
     data:
       platforms: ["Word named", "Not yet named"]
       releases:
         - { date: "2026-10-25", title: "Dictionary.com: maxxing", platforms: ["Word named"], src: 1, quote: "October 25, 2026" }
         - { date: "2026-11-03", title: "Collins: mogging", platforms: ["Word named"], src: 4, quote: "Nov. 3, 2026" }
-        - { date: null, title: "Cambridge Dictionary: 2026 word", platforms: ["Not yet named"], note: "Last year: parasocial, Nov. 18, 2025", src: 7 }
-        - { date: null, title: "Oxford (OUP): 2026 word", platforms: ["Not yet named"], note: "Last year: rage bait, Dec. 1, 2025", src: 8 }
+        - { date: "2026-11-18", title: "Cambridge: human", platforms: ["Word named"], src: 11, quote: "18 Nov. 2026" }
+        - { date: null, title: "Oxford (OUP): slopaganda", platforms: ["Word named"], note: "OUP page shows no date", src: 8 }
         - { date: null, title: "Merriam-Webster: 2026 word", platforms: ["Not yet named"], note: "Last year: slop, mid-December 2025", src: 9 }
-        - { date: null, title: "American Dialect Society: 2026 word", platforms: ["Not yet named"], note: "Last year: slop, vote on Jan. 9, 2026", src: 10 }
+        - { date: null, title: "American Dialect Society: 2026 word", platforms: ["Not yet named"], note: "Vote: January 2027, San Francisco, day not announced", src: 12 }
       unconfirmed:
-        - { label: "Cambridge, Oxford, Merriam-Webster and ADS 2026 dates", why: "none had announced a 2026 pick or date as of Nov. 14, 2026" }
+        - { label: "Merriam-Webster 2026 word and the ADS vote day", why: "neither had been announced as of Dec. 3, 2026" }
 hero:
   src: ../../../../assets/news/word-of-the-year-2026-dictionary-com-collins-oxford-cambridge-merriam-webster/word-of-the-year-2026-dictionary-com-collins-oxford-cambridge-merriam-webster.webp
   alt: "An open English dictionary, for Word of the Year 2026"
@@ -45,28 +45,30 @@ hero:
 downloads:
   - group: "Word of the Year 2026 Tracker printables"
     title: "Word of the Year 2026 Tracker: Every Dictionary's Pick"
-    description: "One-page Word of the Year 2026 tracker: the Dictionary.com and Collins picks, plus blank lines for Cambridge, Oxford, Merriam-Webster and the American Dialect Society."
+    description: "One-page Word of the Year 2026 tracker: the Dictionary.com, Collins, Cambridge and Oxford picks, plus blank lines for Merriam-Webster and the American Dialect Society."
     preview: ../../../../assets/news/word-of-the-year-2026/word-of-the-year-2026-tracker.png
-    alt: "Printable Word of the Year 2026 tracker listing maxxing from Dictionary.com and mogging from Collins, with blanks for the other dictionaries"
+    alt: "Printable Word of the Year 2026 tracker listing maxxing, mogging, human and slopaganda, with blanks for Merriam-Webster and the American Dialect Society"
     pdf: "/news/downloads/word-of-the-year-2026/word-of-the-year-2026-tracker.pdf"
     png: "/news/downloads/word-of-the-year-2026/word-of-the-year-2026-tracker.png"
     pages: 1
 summary:
   - "Dictionary.com's article, dated Oct. 25, 2026, names \"maxxing\" as its 2026 Word of the Year; ABC News and CBS News reported the pick on Monday, Oct. 26."
   - "Collins Dictionary named \"mogging\" on Tuesday, Nov. 3, 2026, according to the Associated Press (AP) on ABC News and to Euronews."
-  - "Cambridge Dictionary, Oxford University Press (OUP), Merriam-Webster and the American Dialect Society (ADS) had not announced a 2026 word as of Nov. 14, 2026."
-  - "In 2025, Cambridge chose \"parasocial\" on Nov. 18, Oxford \"rage bait\" on Dec. 1, and both Merriam-Webster and the ADS chose \"slop\"."
+  - "Cambridge University Press & Assessment dated its \"human\" announcement Nov. 18, 2026, and Oxford University Press (OUP) has named \"slopaganda.\""
+  - "Merriam-Webster still shows its 2025 pick, \"slop,\" and the American Dialect Society (ADS) votes at its January 2027 meeting in San Francisco, day not yet announced."
 faq:
   - q: "What is the Dictionary.com Word of the Year 2026?"
     a: "\"Maxxing.\" Dictionary.com's article, dated Oct. 25, 2026, says: \"that's why Dictionary.com's 2026 Word of the Year is maxxing.\""
   - q: "What is the Collins Word of the Year 2026?"
     a: "\"Mogging,\" a slang word meaning to outshine someone or something, according to the Associated Press on ABC News on Nov. 3, 2026."
   - q: "What is the Oxford Word of the Year 2026?"
-    a: "Not yet announced as of Nov. 14, 2026. In 2025, Oxford University Press chose \"rage bait\" on Dec. 1."
+    a: "\"Slopaganda.\" Oxford University Press defines it as \"low-quality propaganda produced using generative artificial intelligence and widely distributed online, especially via social media.\" The OUP page shows no announcement date."
   - q: "What is the Merriam-Webster Word of the Year 2026?"
-    a: "Not yet announced as of Nov. 14, 2026. Merriam-Webster chose \"slop\" for 2025."
-  - q: "When does Cambridge announce its Word of the Year?"
-    a: "No 2026 date is announced. Last year Cambridge named \"parasocial\" in a University of Cambridge news post published Nov. 18, 2025."
+    a: "Not yet announced as of Dec. 3, 2026. Merriam-Webster chose \"slop\" for 2025."
+  - q: "What is the Cambridge Dictionary Word of the Year 2026?"
+    a: "\"Human.\" Cambridge University Press & Assessment dated its announcement Nov. 18, 2026, saying Cambridge Dictionary \"has named 'human' as the Word of the Year 2026.\""
+  - q: "When does the American Dialect Society vote on its Word of the Year?"
+    a: "At its 2027 annual meeting in January in San Francisco, California, according to the society. The exact day is not yet announced."
 sources:
   - title: "Dictionary.com's 2026 Word of the Year"
     url: "https://www.dictionary.com/articles/word-of-the-year-2026"
@@ -96,10 +98,9 @@ sources:
     url: "https://www.cam.ac.uk/news/cambridge-dictionary-reveals-word-of-the-year-2025"
     publisher: "University of Cambridge"
     date: "2025-11-18"
-  - title: "Oxford Word of the Year"
+  - title: "Oxford Word of the Year 2026 - Oxford University Press"
     url: "https://corp.oup.com/word-of-the-year/"
     publisher: "Oxford University Press"
-    date: "2025-12-01"
   - title: "Word of the Year"
     url: "https://www.merriam-webster.com/wordplay/word-of-the-year"
     publisher: "Merriam-Webster"
@@ -107,6 +108,14 @@ sources:
     url: "https://americandialect.org/2025-word-of-the-year-is-slop"
     publisher: "American Dialect Society"
     date: "2026-01-09"
+  - title: "Human is the Cambridge Dictionary Word of the Year 2026"
+    url: "https://www.cambridgeenglish.org/news/view/human-is-the-cambridge-dictionary-word-of-the-year-2026/"
+    publisher: "Cambridge University Press & Assessment"
+    date: "2026-11-18"
+  - title: "Submit Your Nominations for 2026 Words-of-the-Year!"
+    url: "https://americandialect.org/"
+    publisher: "American Dialect Society"
+    date: "2026-09-29"
 internalLinks:
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
@@ -116,7 +125,7 @@ related: [december-2026-calendar-printable, christmas-number-one-2026-race-dates
 draft: false
 ---
 
-Two dictionaries have named a Word of the Year for 2026 so far: Dictionary.com picked "maxxing" in an article dated Oct. 25, 2026, and Collins Dictionary picked "mogging" on Tuesday, Nov. 3, 2026. Cambridge Dictionary, Oxford University Press (OUP) and Merriam-Webster had not announced a 2026 word as of Nov. 14, 2026, and their sites still showed 2025 winners. The tracker below lists each one, and the printable version has blank lines to fill in as the rest arrive.
+Four dictionaries have named a Word of the Year for 2026: Dictionary.com picked "maxxing" in an article dated Oct. 25, 2026, Collins Dictionary picked "mogging" on Tuesday, Nov. 3, 2026, Cambridge University Press & Assessment dated its "human" announcement Nov. 18, 2026, and Oxford University Press (OUP) has named "slopaganda." Merriam-Webster had not announced a 2026 word as of Dec. 3, 2026, and its site still shows 2025's "slop." The tracker below lists each one, and the printable version has blank lines for the rest.
 
 ## Word of the Year 2026 tracker: every dictionary
 
@@ -124,12 +133,12 @@ Two dictionaries have named a Word of the Year for 2026 so far: Dictionary.com p
 |---|---|---|---|
 | Dictionary.com | maxxing | Article dated Oct. 25, 2026; reported Oct. 26 | Not listed here |
 | Collins Dictionary | mogging | Tue., Nov. 3, 2026 | Not listed here |
-| Cambridge Dictionary | Not yet announced | Not yet announced | "parasocial," Nov. 18, 2025 |
-| Oxford University Press (OUP) | Not yet announced | Not yet announced | "rage bait," Dec. 1, 2025 |
+| Cambridge Dictionary | human | Nov. 18, 2026 (publisher's date) | "parasocial," Nov. 18, 2025 |
+| Oxford University Press (OUP) | slopaganda | OUP's page shows no date | "rage bait," Dec. 1, 2025 |
 | Merriam-Webster | Not yet announced | Not yet announced | "slop," mid-December 2025 |
-| American Dialect Society (ADS) | Not yet announced | Vote date not yet announced | "slop," vote on Jan. 9, 2026 |
+| American Dialect Society (ADS) | Not yet announced | January 2027 meeting, San Francisco; day not yet announced | "slop," vote on Jan. 9, 2026 |
 
-The last column is 2025's pattern, not a 2026 schedule. Check back as each dictionary posts its pick; the dates in the first two rows are the only 2026 dates confirmed so far. Mark each date on the [November 2026](/november-calendars.html) or [December 2026](/december-calendars.html) printable calendar as it appears.
+The last column is 2025's record, not a 2026 schedule. Mark any new date on the [November 2026](/november-calendars.html) or [December 2026](/december-calendars.html) printable calendar as it appears.
 
 ## What is the Dictionary.com Word of the Year 2026?
 
@@ -143,17 +152,18 @@ Collins Dictionary named "mogging" as its word of the year, the Associated Press
 
 Time zones matter here: Nov. 3 is the UK date. 1News in New Zealand dated its report Wednesday, Nov. 4, local time.
 
-## When do Oxford, Cambridge and Merriam-Webster announce?
+## What did Cambridge and Oxford choose for 2026?
 
-None has announced a 2026 date. Last year's dates are the only guide, and 2026 can differ.
+- **Cambridge Dictionary:** Cambridge University Press & Assessment, in a post dated Nov. 18, 2026, said Cambridge Dictionary "has named 'human' as the Word of the Year 2026."
+- **Oxford (OUP):** the OUP page is headed "The Oxford Word of the Year 2026 is… slopaganda." It defines the noun as "low-quality propaganda produced using generative artificial intelligence and widely distributed online, especially via social media." The page shows no announcement date, and newsrooms disagree on the day, so none is given here.
 
-- **Cambridge Dictionary:** a University of Cambridge news post, published Nov. 18, 2025, said: "Cambridge Dictionary has named 'parasocial' as the Word of the Year for 2025."
-- **Oxford (OUP):** the OUP page for 2025 is dated Dec. 1, 2025. The word was "rage bait," chosen "after three days of voting in which more than 30,000 people had their say." OUP has announced no 2026 shortlist or vote.
-- **Merriam-Webster:** its editors "have chosen slop as the 2025 Word of the Year," announced in mid-December 2025.
-- **American Dialect Society (ADS):** in its 36th annual vote, held Jan. 9, 2026 in New Orleans, the ADS selected "slop" as the Word of the Year for 2025. The 2026 vote date is not yet announced.
+## When do Merriam-Webster and the American Dialect Society announce?
 
-Two groups picked the same word for 2025: Merriam-Webster and the ADS both chose "slop." The 2026 picks so far differ, with "maxxing" at Dictionary.com and "mogging" at Collins.
+- **Merriam-Webster:** no 2026 pick or date is announced. Its editors chose "slop" as the 2025 Word of the Year, announced in mid-December 2025.
+- **American Dialect Society (ADS):** its post dated Sept. 29, 2026 says the vote "will be held during the society's 2027 annual meeting in January in San Francisco, California," and nominations are open "between now and New Year's Eve." The January day is not yet announced. For 2025, the ADS voted on Jan. 9, 2026 in New Orleans and selected "slop."
+
+Two groups picked the same word for 2025: Merriam-Webster and the ADS both chose "slop." The 2026 picks so far all differ: "maxxing" at Dictionary.com, "mogging" at Collins, "human" at Cambridge and "slopaganda" at Oxford.
 
 ## Why this matters for your calendar
 
-Each dictionary announces on its own day with no shared schedule, so the 2026 list will fill in one entry at a time. If last year's pattern repeats, Cambridge would come first in late November, then Oxford and Merriam-Webster in December, and the ADS in January; that is a reading of 2025's dates and not an announced plan. Other December dates are in our [December 2026 important dates](/news/december-2026-calendar-printable/) story, and the awards season is covered in the [Golden Globes and Oscars 2027 calendar](/news/golden-globes-oscars-2027-dates-nominations-how-to-watch-awards-calendar/).
+Each dictionary announces on its own day with no shared schedule, so the 2026 list has filled in one entry at a time. Merriam-Webster and the ADS are the two still to come. Other December dates are in our [December 2026 important dates](/news/december-2026-calendar-printable/) story, and the awards season is covered in the [Golden Globes and Oscars 2027 calendar](/news/golden-globes-oscars-2027-dates-nominations-how-to-watch-awards-calendar/).
