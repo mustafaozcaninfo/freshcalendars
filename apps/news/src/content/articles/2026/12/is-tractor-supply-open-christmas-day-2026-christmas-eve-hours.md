@@ -92,7 +92,7 @@ internalLinks:
     label: "When is New Year's Day?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [christmas-eve-christmas-day-2026-store-hours, tractor-supply-black-friday-2026-hours-thanksgiving-closed, is-home-depot-open-christmas-day-2026-christmas-eve-hours]
+related: [christmas-eve-christmas-day-2026-store-hours, tractor-supply-black-friday-2026-hours-thanksgiving-closed, is-petco-open-christmas-day-2026-christmas-eve-hours]
 downloads:
   - group: "Tractor Supply Christmas and New Year's Hours 2026 printables"
     title: "Tractor Supply Christmas and New Year's Hours 2026"
