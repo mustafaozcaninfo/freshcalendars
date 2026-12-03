@@ -3,7 +3,7 @@ title: "Battle of Trenton Reenactment 2026: Dec. 26, Princeton Dec. 27"
 description: "The Battle of Trenton reenactment is Sat., Dec. 26, 2026; Princeton's is Sun., Dec. 27 ($10 adults). A Dec. 25-31 plan and printable."
 type: news
 publishedAt: "2026-11-14T06:00:00-05:00"
-updatedAt: "2026-12-03T18:30:00-05:00"
+updatedAt: "2026-12-03T17:25:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["battle of trenton reenactment 2026", "patriots week trenton 2026", "battle of princeton reenactment 2026", "ten crucial days 250th"]

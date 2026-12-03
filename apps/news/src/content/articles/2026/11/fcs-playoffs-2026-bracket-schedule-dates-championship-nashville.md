@@ -1,9 +1,9 @@
 ---
 title: "FCS Playoffs 2026: Selection Sunday Nov. 22, Title Game Jan. 11"
-description: "Football Championship Subdivision (FCS) playoffs 2026: the 24-team bracket is set, with eight first-round games Nov. 28 and the title game Jan. 11 in Nashville."
+description: "Football Championship Subdivision (FCS) playoffs 2026: the 24-team bracket is set, with eight second-round games Dec. 5 and the title game Jan. 11 in Nashville."
 type: news
 publishedAt: "2026-11-06T10:36:00-05:00"
-updatedAt: "2026-11-28T15:51:00-05:00"
+updatedAt: "2026-12-03T17:35:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["fcs playoffs 2026 schedule", "fcs playoff bracket 2026", "fcs championship 2027 date", "fcs selection sunday 2026"]
@@ -16,24 +16,21 @@ assets:
     kit: watch-guide
     slug: fcs-playoffs-2026-watch-guide
     group: fcs-playoffs-2026
-    title: "FCS Playoffs 2026 Watch Guide: Nov. 22 to Jan. 11"
-    subtitle: "The bracket, first-round times, every round and the title game in Nashville"
-    note: "Source: NCAA.com, 2026 FCS Football Official Bracket (read Nov. 22, 2026) and 2026 FCS football championship schedule page. Selection show time: ESPN Press Room, Nov. 10, 2026. Times not posted by the NCAA are marked not yet announced."
-    description: "A watch guide for the 2026 FCS playoffs: the eight first-round games Nov. 28, the eight seeds with byes and each round through the Jan. 11 title game, in four U.S. zones."
-    alt: "Printable FCS playoffs 2026 watch guide from the Nov. 28 first round to the Jan. 11 title game in Nashville"
+    title: "FCS Playoffs 2026 Watch Guide: Dec. 5 to Jan. 11"
+    subtitle: "The second-round matchups and times, every round and the title game in Nashville"
+    note: "Source: NCAA.com, 2026 FCS Football Official Bracket (read Dec. 3, 2026) and 2026 FCS football championship schedule page. Selection show time: ESPN Press Room, Nov. 10, 2026. Times not posted by the NCAA are marked not yet announced. Second-round times are shown in ET."
+    description: "A watch guide for the 2026 FCS playoffs: the eight second-round games Dec. 5 and each round through the Jan. 11 title game, with times in ET."
+    alt: "Printable FCS playoffs 2026 watch guide from the Dec. 5 second round to the Jan. 11 title game in Nashville"
     data:
       events:
-        - { start: "2026-11-22T12:00-05:00", title: "Selection Sunday", detail: "Bracket announced on the FCS Football Selection Special", channel: "ESPNU", airing: live, src: 5, quote: ["FCS Football Selection Special", "ESPNU at noon, on Sunday, Nov. 22"] }
-        - { start: "2026-11-28T17:00+00:00", title: "First round: Harvard vs. No. 16 Monmouth", channel: "ESPN+", airing: live, src: 6, quote: ["Harvard", "No. 16 Monmouth", "Nov. 28, 5:00 PM UTC"] }
-        - { start: "2026-11-28T17:00+00:00", title: "First round: UAlbany vs. No. 12 Lehigh", channel: "ESPN+", airing: live, src: 6, quote: ["UAlbany", "No. 12 Lehigh", "Nov. 28, 5:00 PM UTC"] }
-        - { start: "2026-11-28T18:00+00:00", title: "First round: Idaho St. vs. No. 9 North Dakota", channel: "ESPN+", airing: live, src: 6, quote: ["Idaho St.", "No. 9 North Dakota", "Nov. 28, 6:00 PM UTC"] }
-        - { start: "2026-11-28T19:00+00:00", title: "First round: Dayton vs. No. 11 Tennessee Tech", channel: "ESPN+", airing: live, src: 6, quote: ["Dayton", "No. 11 Tennessee Tech", "Nov. 28, 7:00 PM UTC"] }
-        - { start: "2026-11-28T20:00+00:00", title: "First round: Western Illinois vs. No. 14 Weber St.", channel: "ESPN+", airing: live, src: 6, quote: ["Western Illinois", "No. 14 Weber St.", "Nov. 28, 8:00 PM UTC"] }
-        - { start: "2026-11-28T21:00+00:00", title: "First round: Long Island (LIU) vs. No. 10 Northern Arizona", channel: "ESPN+", airing: live, src: 6, quote: ["LIU", "No. 10 Northern Arizona", "Nov. 28, 9:00 PM UTC"] }
-        - { start: "2026-11-28T21:00+00:00", title: "First round: Austin Peay vs. No. 13 Illinois St.", channel: "ESPN+", airing: live, src: 6, quote: ["Austin Peay", "No. 13 Illinois St.", "Nov. 28, 9:00 PM UTC"] }
-        - { start: "2026-11-29T01:00+00:00", title: "First round: Incarnate Word (UIW) vs. No. 15 Montana", channel: "ESPN+", airing: live, src: 6, quote: ["UIW", "No. 15 Montana", "Nov. 29, 1:00 AM UTC"] }
-        - { date: "2026-12-05", time: TBA, title: "Second round, seeds 1-4 (byes)", detail: "Montana St., Tarleton St., South Dakota St., Lamar", channel: "ESPN+", airing: live, src: 6, quote: ["Dec. 5", "Montana St.", "Tarleton St.", "South Dakota St.", "Lamar"] }
-        - { date: "2026-12-05", time: TBA, title: "Second round, seeds 5-8 (byes)", detail: "Stephen F. Austin, Youngstown St., South Dakota, Mercer", channel: "ESPN+", airing: live, src: 6, quote: ["Dec. 5", "Stephen F. Austin", "Youngstown St.", "South Dakota", "Mercer"] }
+        - { start: "2026-12-05T17:00+00:00", title: "Second round: No. 8 Mercer vs. No. 9 North Dakota", channel: "ESPN+", airing: live, src: 6, quote: ["No. 8 Mercer", "No. 9 North Dakota", "Dec. 5, 5:00 PM UTC"] }
+        - { start: "2026-12-05T17:00+00:00", title: "Second round: No. 6 Youngstown St. vs. No. 11 Tennessee Tech", channel: "ESPN+", airing: live, src: 6, quote: ["No. 6 Youngstown St.", "No. 11 Tennessee Tech", "Dec. 5, 5:00 PM UTC"] }
+        - { start: "2026-12-05T19:00+00:00", title: "Second round: No. 5 Stephen F. Austin (SFA) vs. No. 12 Lehigh", channel: "ESPN+", airing: live, src: 6, quote: ["No. 5 SFA", "No. 12 Lehigh", "Dec. 5, 7:00 PM UTC"] }
+        - { start: "2026-12-05T19:00+00:00", title: "Second round: No. 4 Lamar vs. Austin Peay", channel: "ESPN+", airing: live, src: 6, quote: ["No. 4 Lamar", "Austin Peay", "Dec. 5, 7:00 PM UTC"] }
+        - { start: "2026-12-05T20:00+00:00", title: "Second round: No. 1 Montana St. vs. Harvard", channel: "ESPN+", airing: live, src: 6, quote: ["No. 1 Montana St.", "Harvard", "Dec. 5, 8:00 PM UTC"] }
+        - { start: "2026-12-05T20:00+00:00", title: "Second round: No. 3 South Dakota St. vs. No. 14 Weber St.", channel: "ESPN+", airing: live, src: 6, quote: ["No. 3 South Dakota St.", "No. 14 Weber St.", "Dec. 5, 8:00 PM UTC"] }
+        - { start: "2026-12-05T21:00+00:00", title: "Second round: No. 2 Tarleton St. vs. No. 15 Montana", channel: "ESPN+", airing: live, src: 6, quote: ["No. 2 Tarleton St.", "No. 15 Montana", "Dec. 5, 9:00 PM UTC"] }
+        - { start: "2026-12-06T03:00+00:00", title: "Second round: No. 7 South Dakota vs. No. 10 Northern Ariz.", channel: "ESPN+", airing: live, src: 6, quote: ["No. 7 South Dakota", "No. 10 Northern Ariz.", "Dec. 6, 3:00 AM UTC"] }
         - { start: "2026-12-11T21:00-05:00", title: "Quarterfinal, Game 1", channel: "ESPN", airing: live, src: 1, quote: ["Friday, Dec. 11", "9 p.m. ET on ESPN"] }
         - { start: "2026-12-12T12:00-05:00", title: "Quarterfinal, Game 2", channel: "ESPN", airing: live, src: 1, quote: ["Saturday, Dec. 12", "12 p.m. ET on ESPN"] }
         - { start: "2026-12-12T20:00-05:00", title: "Quarterfinal, Game 3", channel: "ESPN", airing: live, src: 1, quote: ["Saturday, Dec. 12", "8 p.m. ET on ESPN"] }
@@ -41,9 +38,9 @@ assets:
         - { start: "2026-12-19T16:00-05:00", title: "Semifinal, Game 1", channel: "ABC", airing: live, src: 1, quote: ["Saturday, Dec. 19", "4 p.m. ET on ABC"] }
         - { start: "2026-12-19T20:00-05:00", title: "Semifinal, Game 2", channel: "ESPN2", airing: live, src: 1, quote: ["Saturday, Dec. 19", "8 p.m. ET on ESPN2"] }
         - { start: "2027-01-11T19:30-05:00", title: "FCS national championship", detail: "FirstBank Stadium, Nashville, Tenn.", channel: "ESPN", airing: live, src: 1, quote: ["Monday, Jan. 11 at FirstBank Stadium in Nashville, Tenn.", "7:30 p.m. ET on ESPN"] }
-      fill: { title: "Matchups to track", labels: ["First round winner I follow", "Second round matchup", "Quarterfinal matchup", "Semifinal matchup", "Title game matchup"] }
+      fill: { title: "Matchups to track", labels: ["Second round winner I follow", "Quarterfinal matchup", "Semifinal matchup", "Title game matchup"] }
       unconfirmed:
-        - { label: "Second round kickoff times and pairings", why: "The NCAA bracket page lists the date and no times" }
+        - { label: "Semifinal times on the NCAA bracket page", why: "The bracket page lists the Dec. 19 semifinals as TBA" }
         - { label: "Quarterfinal Game 4 time", why: "The NCAA page says Time TBD" }
 hero:
   src: ../../../../assets/news/fcs-playoffs-2026-bracket-schedule-dates-championship-nashville/fcs-playoffs-2026-bracket-schedule-dates-championship-nashville.webp
@@ -57,9 +54,9 @@ hero:
     author: "PCN02WPS"
     authorUrl: "https://commons.wikimedia.org/wiki/User:PCN02WPS"
 summary:
-  - "The National Collegiate Athletic Association (NCAA) published the 24-team FCS bracket on Sunday, Nov. 22. Eight first-round games are today, Saturday, Nov. 28, from 12 p.m. to 8 p.m. ET, and the second round is Saturday, Dec. 5, both on ESPN+."
+  - "The National Collegiate Athletic Association (NCAA) published the 24-team FCS bracket on Sunday, Nov. 22. The eight first-round games were played Saturday, Nov. 28, and the eight second-round games are Saturday, Dec. 5, from 12 p.m. to 10 p.m. ET, on ESPN+."
   - "Quarterfinals are Fri., Dec. 11 and Sat., Dec. 12, semifinals Sat., Dec. 19, and the title game is Mon., Jan. 11, 2027, at 7:30 p.m. Eastern Time (ET) at FirstBank Stadium in Nashville on ESPN."
-  - "Seeds 1 to 8 are Montana St., Tarleton St., South Dakota St., Lamar, Stephen F. Austin (SFA), Youngstown St., South Dakota and Mercer; they have byes. Second-round times are listed as to be announced."
+  - "Seeds 1 to 8 are Montana St., Tarleton St., South Dakota St., Lamar, Stephen F. Austin (SFA), Youngstown St., South Dakota and Mercer; they had byes and open the second round at home against first-round winners."
   - "Last season Montana State beat Illinois State 35-34 in overtime in the Jan. 5, 2026, title game in Nashville."
 faq:
   - q: "When is Selection Sunday for the 2026 FCS playoffs?"
@@ -68,10 +65,12 @@ faq:
     a: "Monday, Jan. 11, 2027, at FirstBank Stadium in Nashville, Tennessee, at 7:30 p.m. ET on ESPN, per NCAA.com. That is 6:30 p.m. Central Time (CT)."
   - q: "How many teams make the 2026 FCS playoffs?"
     a: "24. The NCAA says the top 16 teams are seeded and the top eight seeds receive byes to the second round."
+  - q: "Who plays in the FCS playoffs second round on Dec. 5?"
+    a: "Per the NCAA bracket: No. 8 Mercer vs. No. 9 North Dakota and No. 6 Youngstown St. vs. No. 11 Tennessee Tech at 12 p.m. ET; No. 5 Stephen F. Austin (SFA) vs. No. 12 Lehigh and No. 4 Lamar vs. Austin Peay at 2 p.m.; No. 1 Montana St. vs. Harvard and No. 3 South Dakota St. vs. No. 14 Weber St. at 3 p.m.; No. 2 Tarleton St. vs. No. 15 Montana at 4 p.m.; and No. 7 South Dakota vs. No. 10 Northern Ariz. at 10 p.m. ET."
   - q: "What channel are the FCS playoffs on?"
     a: "Per the NCAA: first and second rounds on ESPN+, quarterfinals on ESPN (Game 4 on ESPN+), semifinals on ABC and ESPN2, and the title game on ESPN."
   - q: "Which teams are the top eight seeds in the 2026 FCS playoffs?"
-    a: "Per the NCAA bracket page: No. 1 Montana St., No. 2 Tarleton St., No. 3 South Dakota St., No. 4 Lamar, No. 5 Stephen F. Austin (SFA), No. 6 Youngstown St., No. 7 South Dakota and No. 8 Mercer. They have first-round byes and open Saturday, Dec. 5."
+    a: "Per the NCAA bracket page: No. 1 Montana St., No. 2 Tarleton St., No. 3 South Dakota St., No. 4 Lamar, No. 5 Stephen F. Austin (SFA), No. 6 Youngstown St., No. 7 South Dakota and No. 8 Mercer. They had first-round byes and open Saturday, Dec. 5, each at home against a first-round winner."
   - q: "How do I get tickets to the FCS title game?"
     a: "The NCAA page links to NCAATickets.com. It lists no prices, and this story states none."
 sources:
@@ -98,13 +97,13 @@ sources:
   - title: "2026 FCS Football Official Bracket | NCAA.com"
     url: "https://www.ncaa.com/brackets/football/fcs/2026"
     publisher: "National Collegiate Athletic Association (NCAA)"
-    date: "2026-11-22"
+    date: "2026-12-03"
 downloads:
   - group: "FCS Playoffs 2026 Watch Guide printables"
-    title: "FCS Playoffs 2026 Watch Guide: Nov. 22 to Jan. 11"
-    description: "A watch guide for the 2026 FCS playoffs: the eight first-round games Nov. 28, the eight seeds with byes and each round through the Jan. 11 title game, in four U.S. zones."
+    title: "FCS Playoffs 2026 Watch Guide: Dec. 5 to Jan. 11"
+    description: "A watch guide for the 2026 FCS playoffs: the eight second-round games Dec. 5 and each round through the Jan. 11 title game, with times in ET."
     preview: ../../../../assets/news/fcs-playoffs-2026/fcs-playoffs-2026-watch-guide.png
-    alt: "Printable FCS playoffs 2026 watch guide from the Nov. 28 first round to the Jan. 11 title game in Nashville"
+    alt: "Printable FCS playoffs 2026 watch guide from the Dec. 5 second round to the Jan. 11 title game in Nashville"
     pdf: "/news/downloads/fcs-playoffs-2026/fcs-playoffs-2026-watch-guide.pdf"
     png: "/news/downloads/fcs-playoffs-2026/fcs-playoffs-2026-watch-guide.png"
     pages: 2
@@ -119,7 +118,7 @@ draft: false
 
 **The 2026 Football Championship Subdivision (FCS) playoffs started with the bracket announcement on Sunday, Nov. 22 and end with the national championship game on Monday, Jan. 11, 2027, at FirstBank Stadium in Nashville, Tennessee, at 7:30 p.m. Eastern Time (ET) on ESPN, according to the National Collegiate Athletic Association (NCAA).** The 24-team bracket has 23 games in all, and the title game comes 50 days after Selection Sunday.
 
-The NCAA's official bracket, posted Nov. 22, names the field. Eight first-round games are today, Saturday, Nov. 28, and the eight top seeds have byes to the second round on Saturday, Dec. 5, when kickoff times are listed as to be announced. ESPN's press room said the FCS Football Selection Special aired at noon ET on ESPNU. This story lists what NCAA.com and ESPN have published, converts the posted times to four U.S. zones and adds a one-page printable.
+The NCAA's official bracket, posted Nov. 22, names the field. The eight first-round games were played Saturday, Nov. 28, and the second round is Saturday, Dec. 5, with the eight top seeds hosting first-round winners from 12 p.m. to 10 p.m. ET. ESPN's press room said the FCS Football Selection Special aired at noon ET on ESPNU. This story lists what NCAA.com and ESPN have published, lists the first-round results, converts the posted second-round times to four U.S. zones and adds a one-page printable.
 
 ## FCS playoffs 2026 schedule by round
 
@@ -128,32 +127,47 @@ Every date and network below comes from the NCAA's playoff page (the selection s
 | Round | Date | Games | Network (per NCAA) |
 |---|---|---|---|
 | Selection Sunday | Sun., Nov. 22, noon ET | Bracket announced | ESPNU (per ESPN) |
-| First round | Sat., Nov. 28 (today) | 8 | ESPN+ |
+| First round | Sat., Nov. 28 (played) | 8 | ESPN+ |
 | Second round | Sat., Dec. 5 | 8 | ESPN+ |
 | Quarterfinals | Fri., Dec. 11 and Sat., Dec. 12 | 4 | ESPN; Game 4 on ESPN+ |
 | Semifinals | Sat., Dec. 19 | 2 | ABC and ESPN2 |
 | Championship | Mon., Jan. 11, 2027 | 1 | ESPN |
 
-## Which teams play in the FCS playoffs first round?
+## FCS playoffs second round matchups and times, Dec. 5
 
-The NCAA's official bracket lists the first-round games for Saturday, Nov. 28, with the unseeded team first. The NCAA page prints times in UTC; we converted them to ET (UTC minus five hours in November), then to Central Time (CT), Mountain Time (MT) and Pacific Time (PT). The NCAA page does not list stadiums here, and the round-level network is ESPN+; check the NCAA page for per-game listings.
+The NCAA's official bracket lists the second-round games for Saturday, Dec. 5, with the seeded host first. The NCAA page prints times in UTC; we converted them to ET (UTC minus five hours in December), then to Central Time (CT), Mountain Time (MT) and Pacific Time (PT) by subtracting one, two and three hours. The round-level network is ESPN+, where ESPN said early action streams; the bracket page names no network for single games.
 
-| Game | ET | CT | MT | PT |
+| Game (host first) | ET | CT | MT | PT |
 |---|---|---|---|---|
-| Harvard vs. No. 16 Monmouth | 12 p.m. | 11 a.m. | 10 a.m. | 9 a.m. |
-| UAlbany vs. No. 12 Lehigh | 12 p.m. | 11 a.m. | 10 a.m. | 9 a.m. |
-| Idaho St. vs. No. 9 North Dakota | 1 p.m. | 12 p.m. | 11 a.m. | 10 a.m. |
-| Dayton vs. No. 11 Tennessee Tech | 2 p.m. | 1 p.m. | 12 p.m. | 11 a.m. |
-| Western Illinois vs. No. 14 Weber St. | 3 p.m. | 2 p.m. | 1 p.m. | 12 p.m. |
-| Long Island University (LIU) vs. No. 10 Northern Arizona | 4 p.m. | 3 p.m. | 2 p.m. | 1 p.m. |
-| Austin Peay vs. No. 13 Illinois St. | 4 p.m. | 3 p.m. | 2 p.m. | 1 p.m. |
-| Incarnate Word (UIW) vs. No. 15 Montana | 8 p.m. | 7 p.m. | 6 p.m. | 5 p.m. |
+| No. 8 Mercer vs. No. 9 North Dakota | 12 p.m. | 11 a.m. | 10 a.m. | 9 a.m. |
+| No. 6 Youngstown St. vs. No. 11 Tennessee Tech | 12 p.m. | 11 a.m. | 10 a.m. | 9 a.m. |
+| No. 5 Stephen F. Austin (SFA) vs. No. 12 Lehigh | 2 p.m. | 1 p.m. | 12 p.m. | 11 a.m. |
+| No. 4 Lamar vs. Austin Peay | 2 p.m. | 1 p.m. | 12 p.m. | 11 a.m. |
+| No. 1 Montana St. vs. Harvard | 3 p.m. | 2 p.m. | 1 p.m. | 12 p.m. |
+| No. 3 South Dakota St. vs. No. 14 Weber St. | 3 p.m. | 2 p.m. | 1 p.m. | 12 p.m. |
+| No. 2 Tarleton St. vs. No. 15 Montana | 4 p.m. | 3 p.m. | 2 p.m. | 1 p.m. |
+| No. 7 South Dakota vs. No. 10 Northern Ariz. | 10 p.m. | 9 p.m. | 8 p.m. | 7 p.m. |
 
 Montana (No. 15) and Montana St. (No. 1 seed) are different schools.
 
+## What were the FCS playoffs first-round results?
+
+All eight first-round games on Saturday, Nov. 28 are final, per the NCAA bracket.
+
+| Game | Final score |
+|---|---|
+| Harvard vs. No. 16 Monmouth | Harvard 41, Monmouth 34 |
+| No. 9 North Dakota vs. Idaho St. | North Dakota 41, Idaho St. 38 |
+| No. 15 Montana vs. Incarnate Word (UIW) | Montana 48, UIW 32 |
+| No. 10 Northern Ariz. vs. Long Island University (LIU) | Northern Ariz. 49, LIU 16 |
+| No. 12 Lehigh vs. UAlbany | Lehigh 17, UAlbany 14 |
+| Austin Peay vs. No. 13 Illinois St. | Austin Peay 37, Illinois St. 30 |
+| No. 11 Tennessee Tech vs. Dayton | Tennessee Tech 31, Dayton 13 |
+| No. 14 Weber St. vs. Western Ill. | Weber St. 48, Western Ill. 10 |
+
 ## Who are the top eight seeds with first-round byes?
 
-Per the NCAA bracket: No. 1 Montana St., No. 2 Tarleton St., No. 3 South Dakota St., No. 4 Lamar, No. 5 Stephen F. Austin (SFA), No. 6 Youngstown St., No. 7 South Dakota and No. 8 Mercer. They play in the second round on Saturday, Dec. 5, with times listed as to be announced. The page does not say which first-round winner each seed meets, so no second-round pairings are given here.
+Per the NCAA bracket: No. 1 Montana St., No. 2 Tarleton St., No. 3 South Dakota St., No. 4 Lamar, No. 5 Stephen F. Austin (SFA), No. 6 Youngstown St., No. 7 South Dakota and No. 8 Mercer. Each hosts a first-round winner on Saturday, Dec. 5; the matchups and times are in the table above.
 
 ## How does the 24-team FCS bracket work?
 
@@ -183,4 +197,4 @@ Last season, Montana State beat Illinois State 35-34 in overtime on Monday, Jan.
 
 ## Printable FCS playoffs 2026 watch guide
 
-The one-page guide lists the eight first-round games with times in four U.S. zones, the eight seeds with byes, and every round through Jan. 11. It prints the times the NCAA has not posted as not yet announced and leaves lines to write in matchups as results come in. Keep it next to the [December 2026 printable calendar](/december-calendars.html) or a [printable weekly calendar](/printable-weekly-calendar.html). For the rest of the college football postseason, see the [college football bowl schedule](/news/college-football-bowl-schedule-2026-27-dates-times-tv-cfp/), the [conference championship games](/news/college-football-conference-championship-games-2026-schedule-times-tv/) and the [College Football Playoff rankings schedule](/news/college-football-playoff-rankings-2026-schedule-dates-times/). Dates and times can change; check NCAA.com.
+The guide lists the eight second-round games with ET times and every round through Jan. 11. It prints the times the NCAA has not posted as not yet announced and leaves lines to write in matchups as results come in. Keep it next to the [December 2026 printable calendar](/december-calendars.html) or a [printable weekly calendar](/printable-weekly-calendar.html). For the rest of the college football postseason, see the [college football bowl schedule](/news/college-football-bowl-schedule-2026-27-dates-times-tv-cfp/), the [conference championship games](/news/college-football-conference-championship-games-2026-schedule-times-tv/) and the [College Football Playoff rankings schedule](/news/college-football-playoff-rankings-2026-schedule-dates-times/). Dates and times can change; check NCAA.com.
