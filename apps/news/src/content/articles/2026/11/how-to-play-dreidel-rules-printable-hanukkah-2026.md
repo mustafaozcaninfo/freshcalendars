@@ -94,7 +94,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas-day/"
     label: "When is Christmas Day?"
-related: [hanukkah-2026-dates-calendar, jewish-holidays-2027-dates-passover-rosh-hashanah-yom-kippur-hanukkah, union-square-menorah-lighting-2026-schedule-december-4-11]
+related: [hanukkah-2026-dates-calendar, boston-menorah-lighting-2026-boston-common-faneuil-hall, union-square-menorah-lighting-2026-schedule-december-4-11]
 downloads:
   - group: "Dreidel Rules and Hanukkah 2026 Candle Chart printables"
     title: "Dreidel Rules and Hanukkah 2026 Candle Chart"
