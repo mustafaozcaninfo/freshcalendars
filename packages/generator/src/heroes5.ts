@@ -450,6 +450,7 @@ export const PUZZLE_HEROES: [string, string, string, string, string, string, str
   ["quordle-hints-answers-december-2-2026-1773", "quordle", "#1a2026", "#f9a8d4", "Quordle #1773 · Wed., Dec. 2, 2026", "Quordle hints today", "Four clues, a vowel count per word, then the answers."],
   ["blossom-word-game-answers-december-2-2026", "blossom", "#24201a", "#86efac", "Blossom · Wed., Dec. 2, 2026", "Blossom answers", "Center I, six petals and five pangrams in the lists."],
   ["linkedin-games-answers-today-december-2-2026-queens-tango-zip", "linkedin", "#1a2422", "#c4b5fd", "LinkedIn games · Wed., Dec. 2, 2026", "LinkedIn games hints", "Pinpoint nudges, a Crossclimb rung map and numbers."],
+  ["linkedin-games-answers-today-december-3-2026-queens-tango-zip", "linkedin", "#1f1a26", "#86efac", "LinkedIn games · Thu., Dec. 3, 2026", "LinkedIn games hints", "Pinpoint nudges, a Crossclimb slot map and two grids."],
   ["nyt-connections-sports-edition-hints-answers-december-3-2026-801", "sports", "#1f1a26", "#5eead4", "Sports Edition #801 · Thu., Dec. 3, 2026", "Sports Connections", "Puzzle #801: two hints per color, a wordplay note, then groups."],
   ["waffle-answer-hints-today-december-3-2026-1777", "waffle", "#1a2226", "#fdba74", "Waffle #1777 · Thu., Dec. 3, 2026", "Waffle hints today", "Six clues, the squares already in place, then the route."],
   ["quordle-hints-answers-december-3-2026-1774", "quordle", "#22261a", "#a5b4fc", "Quordle #1774 · Thu., Dec. 3, 2026", "Quordle hints today", "Clues for four words, letter counts, then the answers."],
