@@ -1,10 +1,10 @@
 ---
-title: "Tesco Christmas Delivery Slots 2026: Opened to All on 5 November"
-description: "Tesco Christmas delivery slots 2026 opened to all customers at 6am on Thursday 5 November, per two reports. Every supermarket in one table, plus a planner."
+title: "Tesco Christmas Delivery Slots 2026: 20 to 24 Dec, Edit Deadlines"
+description: "Tesco Christmas delivery runs Sunday 20 to Thursday 24 December 2026, per MoneySavingExpert. Edit deadlines and 8 other supermarkets in one table."
 type: news
 dateline: "London"
 publishedAt: "2026-11-01T08:50:00-05:00"
-updatedAt: "2026-11-14T17:18:00-05:00"
+updatedAt: "2026-12-03T07:30:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["Tesco Christmas delivery slots 2026", "when do Tesco Christmas slots open", "Christmas delivery slots 2026 supermarkets", "Sainsbury's Asda Christmas delivery slots 2026"]
@@ -20,8 +20,8 @@ hero:
     author: "28704869"
     authorUrl: "https://www.flickr.com/people/78170556@N08"
 summary:
-  - "Tesco customers had to sign up to a Delivery Saver plan by 11:59pm on Monday 2 November 2026 to book Christmas slots early from 6am on Tuesday 3 November, Grocery Gazette reported on 1 November."
-  - "Everyone else could book Tesco Christmas slots from 6am on Thursday 5 November, according to Grocery Gazette and MoneySavingExpert (MSE)."
+  - "Tesco Christmas delivery runs Sunday 20 to Thursday 24 December 2026, according to MoneySavingExpert (MSE). Festive Food to Order can be edited until 11.45pm on Monday 14 December."
+  - "Delivery Saver members (signed up by 11:59pm on Monday 2 November) could book from 6am on Tuesday 3 November and everyone else from 6am on Thursday 5 November, per Grocery Gazette and MSE."
   - "Sainsbury's Delivery Pass holders have had Christmas slots since Friday 16 October, and its help page confirms it. Asda and Sainsbury's opened to everyone on 20 and 23 October."
   - "Tesco's own Christmas page could not be checked by us, so every Tesco date here comes from two reports that quote Tesco."
 faq:
@@ -94,27 +94,11 @@ assets:
     alt: "Printable Christmas food shop booking planner 2026 for UK supermarkets with booking and delivery dates"
 ---
 
-**Tesco customers had to sign up to a Delivery Saver plan by 11:59pm UK time on Monday 2 November 2026 to book Christmas delivery slots early from 6am on Tuesday 3 November, and everyone else could book from 6am on Thursday 5 November, Grocery Gazette reported on 1 November.** UK time is Greenwich Mean Time (GMT) at this time of year. A side-by-side table of every supermarket is below, with a free [booking planner](#downloads) to print for the dates still ahead.
+**Tesco Christmas delivery runs Sunday 20 to Thursday 24 December 2026; Festive Food to Order can be edited until 11.45pm on Monday 14 December and everything else until 11.45pm the day before delivery, according to MoneySavingExpert (MSE).** A side-by-side table of every supermarket is below, with a free [booking planner](#downloads) to print for the dates still ahead.
+
+Tesco customers had to sign up to a Delivery Saver plan by 11:59pm UK time on Monday 2 November 2026 to book Christmas delivery slots early from 6am on Tuesday 3 November, and everyone else could book from 6am on Thursday 5 November, Grocery Gazette reported on 1 November. UK time is Greenwich Mean Time (GMT) at this time of year.
 
 We could not check Tesco's own Christmas page, because tesco.com and tescoplc.com block automated access. Every Tesco date here comes from two newsrooms that agree: Grocery Gazette (1 and 14 October 2026) and MoneySavingExpert (MSE), edited 23 October 2026, which quote Tesco. Sainsbury's has an official help page, and that one we checked.
-
-## When did Tesco Christmas delivery slots open in 2026?
-
-Grocery Gazette reported that "general Christmas delivery slots will open on Thursday 5 November". Delivery Saver customers got in first. MSE gives the same two times, 6am on Tuesday 3 November and 6am on Thursday 5 November.
-
-Tesco was quoted by Grocery Gazette as saying it had "60,000 more delivery slots available than last year". The same report says delivery windows run from 6am to 11pm, and same-day delivery is offered when an order is booked before 3pm. For the calendar days around the booking, see our [November 2026 printable calendar](/november-calendars.html).
-
-## Which Tesco plan got early access before 2 November?
-
-Grocery Gazette said to sign up to "a Delivery Saver plan" by 11:59pm on Monday 2 November, and that an Anytime Delivery Saver plan offered priority access to Christmas slots. MSE was more specific: it listed early access for the Anytime Delivery Saver and for the Click+Collect plan, and it did not list the Off-Peak Delivery Saver.
-
-| Tesco plan (MSE) | Price | Early Christmas access in MSE's list |
-|---|---|---|
-| Anytime Delivery Saver | £7.99 a month for 6 months, or £6.99 a month for 12 months | Yes |
-| Off-Peak Delivery Saver (free delivery after 3pm) | £4.99 a month for 6 months, or £3.99 a month for 12 months | Not listed |
-| Click+Collect plan | £2.49 a month for 6 months | Yes |
-
-MSE adds that a plan needs a £50 minimum shop for free delivery and £25 for free collection, and that otherwise there is a £5 fee.
 
 ## What are the Tesco Christmas delivery dates and edit deadlines?
 
@@ -137,6 +121,24 @@ The table combines MSE and Grocery Gazette. The Sainsbury's pass date is also on
 | Co-op | No dedicated Christmas booking | Book up to five days ahead | Not given | Not given |
 
 MSE reports that Aldi and Lidl have no online grocery delivery of their own. If you already hold a slot, delivery timing for parcels is a separate matter: see the [Royal Mail last posting dates for Christmas 2026](/news/royal-mail-last-posting-dates-christmas-2026-second-class-18-december/).
+
+## When did Tesco Christmas delivery slots open in 2026?
+
+Grocery Gazette reported that "general Christmas delivery slots will open on Thursday 5 November". Delivery Saver customers got in first. MSE gives the same two times, 6am on Tuesday 3 November and 6am on Thursday 5 November.
+
+Tesco was quoted by Grocery Gazette as saying it had "60,000 more delivery slots available than last year". The same report says delivery windows run from 6am to 11pm, and same-day delivery is offered when an order is booked before 3pm. For the calendar days around the booking, see our [November 2026 printable calendar](/november-calendars.html).
+
+## Which Tesco plan got early access before 2 November?
+
+Grocery Gazette said to sign up to "a Delivery Saver plan" by 11:59pm on Monday 2 November, and that an Anytime Delivery Saver plan offered priority access to Christmas slots. MSE was more specific: it listed early access for the Anytime Delivery Saver and for the Click+Collect plan, and it did not list the Off-Peak Delivery Saver.
+
+| Tesco plan (MSE) | Price | Early Christmas access in MSE's list |
+|---|---|---|
+| Anytime Delivery Saver | £7.99 a month for 6 months, or £6.99 a month for 12 months | Yes |
+| Off-Peak Delivery Saver (free delivery after 3pm) | £4.99 a month for 6 months, or £3.99 a month for 12 months | Not listed |
+| Click+Collect plan | £2.49 a month for 6 months | Yes |
+
+MSE adds that a plan needs a £50 minimum shop for free delivery and £25 for free collection, and that otherwise there is a £5 fee.
 
 ## Which dates are still ahead for a Christmas food shop?
 
