@@ -72,7 +72,7 @@ Many daily grids are 5 by 5. Today's grid has 30 squares, 6 of them black and 24
 
 The same split shows in the columns. Columns 2, 3 and 4 run all five rows, so those three Down entries have 5 letters. Columns 1, 5 and 6 are open only in rows 2 to 4, so each is a 3-letter entry. The 24 open squares add up the same way in both directions: 3 + 6 + 6 + 6 + 3 across, and 5 + 5 + 5 + 3 + 3 + 3 down.
 
-That layout means the three long Across rows each cross six Down entries, while the 3-letter Down entries touch only rows 2 to 4. The hub covers the rules on the [Mini Crossword page](/news/topic/nyt-mini-crossword/#how-it-works); today's quirk is that the answer lengths split cleanly into 6, 5 and 3. Tuesday's 5-by-5 grid is in the [Mini answers for Dec. 1](/news/nyt-mini-crossword-answers-december-1-2026/). A [printable yearly calendar](/printable-yearly-calendar.html) and the [December calendars](/december-calendars.html) cover the weeks ahead.
+That layout means the three long Across rows each cross six Down entries, while the 3-letter Down entries touch only rows 2 to 4. The hub covers the rules on the [Mini Crossword page](/news/topic/nyt-mini-crossword/#how-it-works); today's quirk is that the answer lengths split cleanly into 6, 5 and 3. Tuesday's 5-by-5 grid is in the [Mini answers for Dec. 1](/news/nyt-mini-crossword-answers-december-1-2026/), and Thursday's is in the [Mini answers for Dec. 3](/news/nyt-mini-crossword-answers-december-3-2026/). A [printable yearly calendar](/printable-yearly-calendar.html) and the [December calendars](/december-calendars.html) cover the weeks ahead.
 
 ## Today's NYT Mini answers (spoilers)
 

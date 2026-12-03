@@ -108,7 +108,7 @@ The table works from the four saved files and divides clue count by letter squar
 
 By that measure Dec. 2 sits at 4.6, the same as Nov. 30, although Nov. 30 had 42 clues and Dec. 2 has 30, because the grid also lost 26 letter squares. 14 of today's 30 entries have 3 letters.
 
-For the previous grid, the [Dec. 1 Midi answers](/news/nyt-midi-crossword-answers-december-1-2026/) cover Visual Effects, and Monday's [Nov. 30 Midi page](/news/nyt-midi-crossword-answers-november-30-2026/) has the grid before that. Play rules are on the [Midi hub](/news/topic/nyt-midi-crossword/#how-it-works), and a [December calendar](/december-calendars.html) or a [yearly calendar](/printable-yearly-calendar.html) can hold the dates of the week.
+For the previous grid, the [Dec. 1 Midi answers](/news/nyt-midi-crossword-answers-december-1-2026/) cover Visual Effects, and Monday's [Nov. 30 Midi page](/news/nyt-midi-crossword-answers-november-30-2026/) has the grid before that. Thursday's grid, titled Continental Divide, is on the [Dec. 3 Midi page](/news/nyt-midi-crossword-answers-december-3-2026/). Play rules are on the [Midi hub](/news/topic/nyt-midi-crossword/#how-it-works), and a [December calendar](/december-calendars.html) or a [yearly calendar](/printable-yearly-calendar.html) can hold the dates of the week.
 
 ## Today's NYT Midi answers (spoilers)
 
