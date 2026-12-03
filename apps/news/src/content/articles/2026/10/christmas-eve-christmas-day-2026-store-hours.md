@@ -83,7 +83,7 @@ internalLinks:
     label: "When is Christmas Day?"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly planner"
-related: [mcdonalds-christmas-day-2026-open-hours, whole-foods-christmas-dinner-2026-order-by-december-22, is-hobby-lobby-open-christmas-day-2026-christmas-eve-hours]
+related: [mcdonalds-christmas-day-2026-open-hours, grocery-stores-open-christmas-day-2026-by-chain, is-hobby-lobby-open-christmas-day-2026-christmas-eve-hours]
 downloads:
   - group: "Christmas printables"
     title: "Christmas Eve 2026 Last-Minute Checklist (Classic)"
