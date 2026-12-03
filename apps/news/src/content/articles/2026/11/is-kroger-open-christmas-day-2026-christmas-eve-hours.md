@@ -102,7 +102,7 @@ internalLinks:
     label: "When is Christmas Day?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [christmas-eve-christmas-day-2026-store-hours, is-giant-eagle-open-christmas-day-2026-christmas-eve-hours, is-harris-teeter-open-christmas-day-2026-christmas-eve-hours]
+related: [christmas-eve-christmas-day-2026-store-hours, is-giant-eagle-open-christmas-day-2026-christmas-eve-hours, grocery-stores-open-christmas-day-2026-by-chain]
 downloads:
   - group: "Kroger Christmas Hours 2026 printables"
     title: "Kroger Christmas Hours 2026: What Was Reported for 2025"
