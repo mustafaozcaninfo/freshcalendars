@@ -1,13 +1,7 @@
 {
- "generatedAt": "2026-12-02T09:15:04.997Z",
+ "generatedAt": "2026-12-03T09:15:01.960Z",
  "site": "https://freshcalendars.com/",
  "daily": [
-  {
-   "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
-   "Clicks": 2,
-   "Date": "/Date(1754092800000)/",
-   "Impressions": 4578
-  },
   {
    "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
    "Clicks": 3,
@@ -2917,6 +2911,12 @@
    "Clicks": 707,
    "Date": "/Date(1795996800000)/",
    "Impressions": 72549
+  },
+  {
+   "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+   "Clicks": 736,
+   "Date": "/Date(1796083200000)/",
+   "Impressions": 84318
   }
  ],
  "queries": [
@@ -4105,14 +4105,6 @@
    "ctr": 0.018518518518518517
   },
   {
-   "key": "nascar 2027 schedule printable",
-   "clicks": 6,
-   "impressions": 108,
-   "posW": 490,
-   "position": 4.537037037037037,
-   "ctr": 0.05555555555555555
-  },
-  {
    "key": "ny giants 2026 schedule printable",
    "clicks": 1,
    "impressions": 108,
@@ -4345,6 +4337,14 @@
    "ctr": 0.1
   },
   {
+   "key": "nascar 2027 schedule printable",
+   "clicks": 4,
+   "impressions": 79,
+   "posW": 316,
+   "position": 4,
+   "ctr": 0.05063291139240506
+  },
+  {
    "key": "what time does the grey cup start on sunday",
    "clicks": 3,
    "impressions": 77,
@@ -4409,19 +4409,19 @@
    "ctr": 0.02857142857142857
   },
   {
-   "key": "focker in law release",
-   "clicks": 1,
-   "impressions": 69,
-   "posW": 345,
-   "position": 5,
-   "ctr": 0.014492753623188406
-  },
-  {
    "key": "snl 11/14/26",
    "clicks": 1,
    "impressions": 69,
    "posW": 276,
    "position": 4,
+   "ctr": 0.014492753623188406
+  },
+  {
+   "key": "focker in law release",
+   "clicks": 1,
+   "impressions": 69,
+   "posW": 345,
+   "position": 5,
    "ctr": 0.014492753623188406
   },
   {
@@ -4489,6 +4489,14 @@
    "ctr": 0.046875
   },
   {
+   "key": "when is the day of the dead 2026",
+   "clicks": 2,
+   "impressions": 63,
+   "posW": 126,
+   "position": 2,
+   "ctr": 0.031746031746031744
+  },
+  {
    "key": "fall time change 2026 november",
    "clicks": 2,
    "impressions": 63,
@@ -4497,12 +4505,12 @@
    "ctr": 0.031746031746031744
   },
   {
-   "key": "when is the day of the dead 2026",
-   "clicks": 2,
+   "key": "2027 calendar with weeks",
+   "clicks": 5,
    "impressions": 63,
-   "posW": 126,
-   "position": 2,
-   "ctr": 0.031746031746031744
+   "posW": 223,
+   "position": 3.5396825396825395,
+   "ctr": 0.07936507936507936
   },
   {
    "key": "light up night pittsburgh 2026",
@@ -4521,19 +4529,19 @@
    "ctr": 0.015873015873015872
   },
   {
-   "key": "connections november 26",
-   "clicks": 2,
-   "impressions": 63,
-   "posW": 504,
-   "position": 8,
-   "ctr": 0.031746031746031744
-  },
-  {
    "key": "meijer thanksgiving hours 2026",
    "clicks": 2,
    "impressions": 63,
    "posW": 189,
    "position": 3,
+   "ctr": 0.031746031746031744
+  },
+  {
+   "key": "connections november 26",
+   "clicks": 2,
+   "impressions": 63,
+   "posW": 504,
+   "position": 8,
    "ctr": 0.031746031746031744
   },
   {
@@ -4649,19 +4657,19 @@
    "ctr": 0.03773584905660377
   },
   {
-   "key": "kohls black friday 2026 hours",
-   "clicks": 2,
-   "impressions": 53,
-   "posW": 159,
-   "position": 3,
-   "ctr": 0.03773584905660377
-  },
-  {
    "key": "connections november 26 2026",
    "clicks": 2,
    "impressions": 53,
    "posW": 318,
    "position": 6,
+   "ctr": 0.03773584905660377
+  },
+  {
+   "key": "kohls black friday 2026 hours",
+   "clicks": 2,
+   "impressions": 53,
+   "posW": 159,
+   "position": 3,
    "ctr": 0.03773584905660377
   },
   {
@@ -4841,19 +4849,19 @@
    "ctr": 0.07894736842105263
   },
   {
-   "key": "tesco christmas delivery slots 2026 early access",
-   "clicks": 2,
-   "impressions": 38,
-   "posW": 152,
-   "position": 4,
-   "ctr": 0.05263157894736842
-  },
-  {
    "key": "day of the dead 2026 dates",
    "clicks": 2,
    "impressions": 38,
    "posW": 114,
    "position": 3,
+   "ctr": 0.05263157894736842
+  },
+  {
+   "key": "tesco christmas delivery slots 2026 early access",
+   "clicks": 2,
+   "impressions": 38,
+   "posW": 152,
+   "position": 4,
    "ctr": 0.05263157894736842
   },
   {
@@ -4903,14 +4911,6 @@
    "posW": 140,
    "position": 4,
    "ctr": 0.05714285714285714
-  },
-  {
-   "key": "2027 calendar with weeks",
-   "clicks": 3,
-   "impressions": 34,
-   "posW": 136,
-   "position": 4,
-   "ctr": 0.08823529411764706
   },
   {
    "key": "black friday ads 2026 date",
@@ -5017,19 +5017,19 @@
    "ctr": 0.20689655172413793
   },
   {
-   "key": "2028 calendar printable free",
-   "clicks": 2,
-   "impressions": 29,
-   "posW": 145,
-   "position": 5,
-   "ctr": 0.06896551724137931
-  },
-  {
    "key": "2027 calendar week numbers",
    "clicks": 2,
    "impressions": 29,
    "posW": 116,
    "position": 4,
+   "ctr": 0.06896551724137931
+  },
+  {
+   "key": "2028 calendar printable free",
+   "clicks": 2,
+   "impressions": 29,
+   "posW": 145,
+   "position": 5,
    "ctr": 0.06896551724137931
   },
   {
@@ -5177,14 +5177,6 @@
    "ctr": 0.16666666666666666
   },
   {
-   "key": "nfl week 9 pick sheet 2026",
-   "clicks": 2,
-   "impressions": 18,
-   "posW": 108,
-   "position": 6,
-   "ctr": 0.1111111111111111
-  },
-  {
    "key": "tesco christmas delivery slots 2026 booking dates",
    "clicks": 2,
    "impressions": 18,
@@ -5193,11 +5185,11 @@
    "ctr": 0.1111111111111111
   },
   {
-   "key": "federal pay calendar 2027",
+   "key": "nfl week 9 pick sheet 2026",
    "clicks": 2,
    "impressions": 18,
-   "posW": 126,
-   "position": 7,
+   "posW": 108,
+   "position": 6,
    "ctr": 0.1111111111111111
   },
   {
@@ -5206,6 +5198,14 @@
    "impressions": 18,
    "posW": 36,
    "position": 2,
+   "ctr": 0.1111111111111111
+  },
+  {
+   "key": "federal pay calendar 2027",
+   "clicks": 2,
+   "impressions": 18,
+   "posW": 126,
+   "position": 7,
    "ctr": 0.1111111111111111
   },
   {
@@ -5257,19 +5257,19 @@
    "ctr": 0.26666666666666666
   },
   {
-   "key": "royal winter fair 2026 hours",
-   "clicks": 2,
-   "impressions": 14,
-   "posW": 42,
-   "position": 3,
-   "ctr": 0.14285714285714285
-  },
-  {
    "key": "spelling bee 11/4/26",
    "clicks": 2,
    "impressions": 14,
    "posW": 56,
    "position": 4,
+   "ctr": 0.14285714285714285
+  },
+  {
+   "key": "royal winter fair 2026 hours",
+   "clicks": 2,
+   "impressions": 14,
+   "posW": 42,
+   "position": 3,
    "ctr": 0.14285714285714285
   },
   {
@@ -5313,11 +5313,11 @@
    "ctr": 0.46153846153846156
   },
   {
-   "key": "veterans day free meals restaurants",
+   "key": "fresno unified calendar 26-27",
    "clicks": 3,
    "impressions": 13,
-   "posW": 39,
-   "position": 3,
+   "posW": 13,
+   "position": 1,
    "ctr": 0.23076923076923078
   }
  ],
@@ -7430,24 +7430,6 @@
  "crawl": [
   {
    "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
-   "AllOtherCodes": 108,
-   "BlockedByRobotsTxt": 0,
-   "Code2xx": 1859,
-   "Code301": 121,
-   "Code302": 60,
-   "Code4xx": 24,
-   "Code5xx": 2,
-   "ConnectionTimeout": 0,
-   "ContainsMalware": 0,
-   "CrawledPages": 4407,
-   "CrawlErrors": 26,
-   "Date": "/Date(1793577600000)/",
-   "DnsFailures": 0,
-   "InIndex": 1836,
-   "InLinks": 376
-  },
-  {
-   "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
    "AllOtherCodes": 157,
    "BlockedByRobotsTxt": 0,
    "Code2xx": 2158,
@@ -7964,6 +7946,24 @@
    "CrawledPages": 9177,
    "CrawlErrors": 48,
    "Date": "/Date(1796083200000)/",
+   "DnsFailures": 0,
+   "InIndex": 5404,
+   "InLinks": 575
+  },
+  {
+   "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+   "AllOtherCodes": 749,
+   "BlockedByRobotsTxt": 167,
+   "Code2xx": 6024,
+   "Code301": 266,
+   "Code302": 58,
+   "Code4xx": 54,
+   "Code5xx": 1,
+   "ConnectionTimeout": 0,
+   "ContainsMalware": 0,
+   "CrawledPages": 9509,
+   "CrawlErrors": 46,
+   "Date": "/Date(1796169600000)/",
    "DnsFailures": 0,
    "InIndex": 5404,
    "InLinks": 575
