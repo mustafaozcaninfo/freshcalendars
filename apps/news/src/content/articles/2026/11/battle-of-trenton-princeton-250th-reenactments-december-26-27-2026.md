@@ -3,7 +3,7 @@ title: "Battle of Trenton Reenactment 2026: Dec. 26, Princeton Dec. 27"
 description: "The Battle of Trenton reenactment is Sat., Dec. 26, 2026; Princeton's is Sun., Dec. 27 ($10 adults). A Dec. 25-31 plan and printable."
 type: news
 publishedAt: "2026-11-14T06:00:00-05:00"
-updatedAt: "2026-11-14T06:00:00-05:00"
+updatedAt: "2026-12-03T17:25:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["battle of trenton reenactment 2026", "patriots week trenton 2026", "battle of princeton reenactment 2026", "ten crucial days 250th"]
@@ -18,19 +18,19 @@ hero:
     source: "https://commons.wikimedia.org/wiki/File:Battle_of_Trenton_Reenactment_-_49289497873.jpg"
     author: "R'lyeh Imaging"
 summary:
-  - "The Old Barracks Museum lists the Battle of Trenton reenactment for Saturday, Dec. 26, 2026, the 250th anniversary; it had not posted 2026 times or ticket information as of Nov. 14."
+  - "The Old Barracks Museum lists the Battle of Trenton reenactment for Saturday, Dec. 26, 2026, the 250th anniversary; its home page, read Dec. 3, gives 11 a.m. to 3 p.m. and a 7 p.m. Colonial Ball."
   - "The Princeton Battlefield Society's reenactment is Sunday, Dec. 27, 2026, with required registration and tickets of $10 for adults 15 and older; children 14 and under and active military are free."
-  - "Mercer County's Patriots Week runs Saturday, Dec. 26 to Thursday, Dec. 31, 2026, and its 2026 events were not listed as of Nov. 14."
+  - "Mercer County's Patriots Week runs Saturday, Dec. 26 to Thursday, Dec. 31, 2026, and the Patriots Week site lists Saturday events at 10 a.m., 11 a.m., 3 p.m. and 7 p.m."
   - "Washington Crossing Historic Park's Christmas Crossing on Friday, Dec. 25 starts the five-day run."
 faq:
   - q: "When is the Battle of Trenton reenactment in 2026?"
-    a: "The Old Barracks Museum lists it for Saturday, Dec. 26, 2026, the 250th anniversary of the battle. The museum had not posted 2026 times as of Nov. 14."
+    a: "The Old Barracks Museum lists it for Saturday, Dec. 26, 2026, the 250th anniversary of the battle. The museum's home page, read Dec. 3, lists the reenactments from 11 a.m. to 3 p.m."
   - q: "When is the Battle of Princeton reenactment in 2026?"
     a: "The Princeton Battlefield Society lists it for Sunday, Dec. 27, 2026, at Princeton Battlefield State Park. The American Battlefield Trust's listing gives 11 a.m. to 3 p.m."
   - q: "Do you need tickets for the Princeton reenactment?"
     a: "Yes. The society says registration is required: $10 per adult aged 15 and older, free for children 14 and under and for active military."
   - q: "What is Patriots Week in Trenton?"
-    a: "Mercer County 250 says Patriots Week is held annually from Dec. 26 to 31 and lists the 2026 dates as Saturday, Dec. 26 to Thursday, Dec. 31. No event list was posted as of Nov. 14."
+    a: "Mercer County 250 says Patriots Week is held annually from Dec. 26 to 31 and lists the 2026 dates as Saturday, Dec. 26 to Thursday, Dec. 31. The Patriots Week site lists the daily events."
   - q: "Can you join the Trenton reenactment as a reenactor?"
     a: "Only units the museum invites. The Old Barracks Museum says no walk-ons will be permitted, and units register by September."
 sources:
@@ -41,7 +41,7 @@ sources:
   - title: "Patriots Week 2026"
     url: "https://250.mercercountynj.gov/events/patriots-week/"
     publisher: "Mercer County 250"
-    date: "2026-11-14"
+    date: "2026-12-03"
   - title: "Experience The Battle of Princeton"
     url: "https://pbs1777.org/experiencethebattle"
     publisher: "Princeton Battlefield Society"
@@ -66,6 +66,14 @@ sources:
     url: "https://www.battlefields.org/learn/revolutionary-war/battles/trenton"
     publisher: "American Battlefield Trust"
     date: "2026-11-14"
+  - title: "Old Barracks Museum | Revolutionary War History in Trenton, NJ"
+    url: "https://barracks.org/"
+    publisher: "Old Barracks Museum"
+    date: "2026-12-03"
+  - title: "Patriots Week 2026 in Trenton, New Jersey"
+    url: "https://www.patriotsweek.com/"
+    publisher: "Patriots Week"
+    date: "2026-12-03"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -75,7 +83,7 @@ related: [washington-crossing-reenactment-2026-december-25-registration-250th, c
 downloads:
   - group: "Trenton and Princeton 250th Planner printables"
     title: "Trenton and Princeton 250th Planner, Dec. 25-31, 2026"
-    description: "A one-page planner for Dec. 25-31, 2026: the Christmas Crossing, the Battle of Trenton and Battle of Princeton reenactments and Patriots Week, with what is not yet posted."
+    description: "A one-page planner for Dec. 25-31, 2026: the Christmas Crossing, the Battle of Trenton and Battle of Princeton reenactments and Patriots Week, with the Trenton times, tickets and Patriots Week events."
     preview: ../../../../assets/news/trenton-princeton-250th-2026/battle-of-trenton-princeton-reenactments-planner-december-2026.png
     alt: "Printable planner of Dec. 25-31, 2026 Revolutionary War events in Washington Crossing, Trenton and Princeton"
     pdf: "/news/downloads/trenton-princeton-250th-2026/battle-of-trenton-princeton-reenactments-planner-december-2026.pdf"
@@ -92,9 +100,9 @@ assets:
     slug: battle-of-trenton-princeton-reenactments-planner-december-2026
     group: trenton-princeton-250th-2026
     title: "Trenton and Princeton 250th Planner, Dec. 25-31, 2026"
-    subtitle: "Washington Crossing, Trenton, Princeton and Patriots Week: place, time status, cost and sign-up"
-    note: "Source: Old Barracks Museum, Mercer County 250, Princeton Battlefield Society, American Battlefield Trust and Washington Crossing Historic Park, seen Nov. 14, 2026."
-    description: "A one-page planner for Dec. 25-31, 2026: the Christmas Crossing, the Battle of Trenton and Battle of Princeton reenactments and Patriots Week, with what is not yet posted."
+    subtitle: "Washington Crossing, Trenton, Princeton and Patriots Week: place, time, cost and sign-up"
+    note: "Source: Old Barracks Museum, Patriots Week, Mercer County 250, Princeton Battlefield Society, American Battlefield Trust and Washington Crossing Historic Park, seen Dec. 3, 2026."
+    description: "A one-page planner for Dec. 25-31, 2026: the Christmas Crossing, the Battle of Trenton and Battle of Princeton reenactments and Patriots Week, with the Trenton times, tickets and Patriots Week events."
     alt: "Printable planner of Dec. 25-31, 2026 Revolutionary War events in Washington Crossing, Trenton and Princeton"
     data:
       target: { date: "2026-12-27", label: "Battle of Princeton reenactment" }
@@ -105,19 +113,18 @@ assets:
           src: 5
           quote: "December 25 @ 12:00 pm - 3:00 pm"
         - date: "2026-12-26"
-          cells: { Event: "Battle of Trenton reenactment; Patriots Week starts (to Dec. 31)", Place: "Old Barracks, 101 Barrack Street, Trenton; Mercer County", Time: "2026 times and Patriots Week events not posted", "Cost and sign-up": "No ticket information posted" }
-          src: 1
-          quote: ["2026 – December 26 (the 250th anniversary on the 250th anniversary!)", "Saturday, December 26 – Thursday, December 31"]
+          cells: { Event: "Trenton battles, Colonial Ball 7 p.m.; Patriots Week to Dec. 31", Place: "Trenton Battle Monument and Mill Hill Park; ball at Masonic Temple", Time: "11 a.m.-3 p.m.", "Cost and sign-up": "Check before going; ball $40-$45, advance registration" }
+          src: 9
+          quote: ["Battles of Trenton Reenactments, December 26th, 2026 • 11am - 3pm", "Colonial Ball, December 26th, 2026 • 7pm - 10pm"]
         - date: "2026-12-27"
           cells: { Event: "Battle of Princeton reenactment", Place: "Princeton Battlefield State Park", Time: "11 a.m.-3 p.m. (Trust listing)", "Cost and sign-up": "$10 adults 15+; kids free; registration required" }
           src: 4
           quote: "December 27, 2026 @ 11:00 AM - 3:00 PM EST"
       unconfirmed:
-        - { label: "Battle of Trenton 2026 start times and any ticket", why: "The Old Barracks Museum had not posted them as of Nov. 14, 2026" }
-        - { label: "Patriots Week 2026 events", why: "Mercer County 250 listed the dates but no events as of Nov. 14, 2026" }
+        - { label: "Battle tickets, Trenton", why: "The Patriots Week listings say Free, but its general note says battles need tickets; check patriotsweek.com or the Old Barracks box office" }
 ---
 
-**The Old Barracks Museum lists the Battle of Trenton reenactment for Saturday, Dec. 26, 2026, the 250th anniversary of the battle, and the Princeton Battlefield Society's Battle of Princeton reenactment follows on Sunday, Dec. 27.** Neither Trenton start times nor ticket information were posted as of Nov. 14, while Princeton requires registration at $10 for adults. This story lines up Dec. 25 to 31 across Washington Crossing, Trenton and Princeton, with a printable planner.
+**The Old Barracks Museum lists the Battles of Trenton Reenactments for Saturday, Dec. 26, 2026, from 11 a.m. to 3 p.m., and the Princeton Battlefield Society's Battle of Princeton reenactment follows on Sunday, Dec. 27.** The museum's home page, read Dec. 3, also lists a Colonial Ball at 7 p.m. Whether the Trenton battles need tickets is unclear: the Patriots Week listings say "Free," while the site's general note says they need tickets. Princeton requires registration at $10 for adults. This story lines up Dec. 25 to 31 across Washington Crossing, Trenton and Princeton, with a printable planner.
 
 For the holiday itself, see [When is Christmas?](/when-is/christmas/).
 
@@ -126,21 +133,38 @@ For the holiday itself, see [When is Christmas?](/when-is/christmas/).
 | Date | Event | Place | Time | Cost and sign-up |
 |---|---|---|---|---|
 | Fri., Dec. 25 | [Christmas Crossing](https://www.washingtoncrossingpark.org/events/month/2026-12/) | Washington Crossing Historic Park, Pa. | Noon to 3 p.m. (park calendar) | Free; registration required (see the [Washington Crossing story](/news/washington-crossing-reenactment-2026-december-25-registration-250th/)) |
-| Sat., Dec. 26 | [Battle of Trenton reenactment](https://www.barracks.org/?p=1943) | Old Barracks Museum, 101 Barrack Street, Trenton | Usual pattern only; 2026 times not posted | No ticket information posted |
-| Sat., Dec. 26 to Thu., Dec. 31 | [Patriots Week](https://250.mercercountynj.gov/events/patriots-week/) | Mercer County, N.J. | Event list not announced | Not posted |
+| Sat., Dec. 26 | [Battles of Trenton Reenactments](https://barracks.org/) | First battle starts at the Trenton Battle Monument, 350 N. Warren Street; second at Mill Hill Park, Front and Broad streets | 11 a.m. to 3 p.m. (museum); first battle 11 a.m., second 3 p.m. ([Patriots Week](https://www.patriotsweek.com/)) | Listed "Free" by Patriots Week, whose general note says battles need tickets; check before going |
+| Sat., Dec. 26 | Colonial Ball | Historic Trenton Masonic Temple, 100 Barrack Street | 7 p.m. to 10 p.m. (museum) | $40-$45; advance registration required; no tickets at the door |
+| Sat., Dec. 26 to Thu., Dec. 31 | [Patriots Week](https://www.patriotsweek.com/) | Trenton and Mercer County, N.J. | See the list below | Parades, ceremonies and tours free per the site |
 | Sun., Dec. 27 | [Battle of Princeton reenactment](https://pbs1777.org/experiencethebattle) | Princeton Battlefield State Park, Mercer Road, Princeton | 11 a.m. to 3 p.m. per the American Battlefield Trust; the society's page gives no time | $10 adults 15+; registration required |
 
 ## What time is the Battle of Trenton reenactment?
 
-The 2026 time is not posted. The Old Barracks Museum says the event "follows a similar format each year," and the museum says the day usually runs with a first battle at 11 a.m., a second at 3 p.m. and dismissal at 4 p.m. Treat that as a pattern to confirm, not as a 2026 schedule.
+The Old Barracks Museum home page, read Dec. 3, lists "Battles of Trenton Reenactments, December 26th, 2026 • 11am - 3pm." The Patriots Week site lists the First Battle of Trenton at 11 a.m., starting at the Trenton Battle Monument, 350 N. Warren Street, and the Second Battle of Trenton at 3 p.m., starting at Mill Hill Park, Front and Broad streets. Mercer County's page lists the 11 a.m. reenactment as "Presented by Old Barracks Museum."
 
-Units assemble on the Parade Ground at the Old Barracks, 101 Barrack Street, Trenton, and the morning battle is "fought in the streets of modern-day Trenton," per the museum. The museum's page lists the 2026 date as "December 26 (the 250th anniversary on the 250th anniversary!)." It posts no ticket or cost information.
+Do you need a ticket? The sources disagree. The Patriots Week listings for both battles say "Free," but the same site's general note says "Parades, ceremonies, and the tours are free. Reenactment battles and the Colonial Ball need tickets, available online or at the Old Barracks box office." Check [patriotsweek.com](https://www.patriotsweek.com/) or the Old Barracks box office before going. The Old Barracks pages show no cost.
+
+The Colonial Ball is Dec. 26 from 7 p.m. to 10 p.m. at the Historic Trenton Masonic Temple, 100 Barrack Street. Patriots Week lists "Tickets $40-$45. Advance registration required; no tickets sold at the door," and Mercer County's page gives the same price.
 
 Reenactor participation is by invitation: the museum says "No walk-ons will be permitted," and units register by September.
 
-## What is Patriots Week in Trenton in 2026?
+## What is on the Patriots Week 2026 schedule in Trenton?
 
-Mercer County 250 lists Patriots Week 2026 as "Saturday, December 26 – Thursday, December 31" and says it "is held annually from December 26 – 31." The county's page gave no event list or times as of Nov. 14, so the 2026 schedule is not yet announced. Check the [Patriots Week page](https://250.mercercountynj.gov/events/patriots-week/) before you plan a day around it.
+Mercer County 250 lists Patriots Week 2026 as "Saturday, December 26 – Thursday, December 31" and says it "is held annually from December 26 – 31." The Patriots Week site lists these events; its county partner notes "Event information is subject to change."
+
+| Date | Time | Event |
+|---|---|---|
+| Sat., Dec. 26 | 10 a.m. | Colonial Crafts: Tri Corner Hats (Visitors Center, free) |
+| Sat., Dec. 26 | 11 a.m. | First Battle of Trenton |
+| Sat., Dec. 26 | 3 p.m. | Second Battle of Trenton |
+| Sat., Dec. 26 | 7 p.m. | Colonial Ball |
+| Sun., Dec. 27 | 10 a.m. | Beeswax Candles |
+| Sun., Dec. 27 | 1 p.m. | Cornhusk Dolls |
+| Sun., Dec. 27 | 2 p.m. | Musick for Colonists |
+| Sun., Dec. 27 | 2 p.m. | Alexander Hamilton & the 24 Cannon at the Battle of Trenton (Mercer County page) |
+| Mon., Dec. 28 | 9:30 a.m. | Trenton Battlefield Walking Tour |
+| Tue., Dec. 29 | 5 p.m. to 9 p.m. | Ye Olde Pub Crawl |
+| Thu., Dec. 31 | 8 p.m. | Capital Philharmonic of New Jersey New Year's Eve Concert |
 
 ## Battle of Princeton reenactment tickets, time and place
 
@@ -174,4 +198,4 @@ The park's December calendar lists the "74th Annual Christmas Crossing Reenactme
 
 Mark Dec. 25, 26 and 27 on the [December 2026 printable calendar](/december-calendars.html). For other December events, see [Christmas parades in U.S. cities](/news/christmas-parades-2026-us-cities-dates-times-routes/) and the [Christmas 2026 countdown calendar](/news/christmas-2026-calendar-printable-countdown/).
 
-Not confirmed as of Nov. 14: 2026 Trenton start times, any Trenton ticket, Patriots Week events and parking.
+Not confirmed as of Dec. 3: whether the Trenton battles need tickets (the Patriots Week site says both free and ticketed) and parking.
