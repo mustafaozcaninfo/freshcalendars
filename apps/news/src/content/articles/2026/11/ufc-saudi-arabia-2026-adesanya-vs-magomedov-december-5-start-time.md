@@ -3,7 +3,7 @@ title: "Adesanya vs. Magomedov Start Time: Main Card 1 p.m. ET Dec. 5"
 description: "Ultimate Fighting Championship (UFC) Saudi Arabia main card is Sat., Dec. 5, 2026 at 1 p.m. ET, prelims 10 a.m. Times in nine zones, full card."
 type: news
 publishedAt: "2026-11-18T22:36:00-05:00"
-updatedAt: "2026-11-18T22:36:00-05:00"
+updatedAt: "2026-12-03T03:27:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["adesanya vs magomedov time", "ufc saudi arabia december 5 2026", "ufc fight night december 5 2026 start time", "adesanya magomedov card"]
@@ -21,7 +21,7 @@ hero:
 summary:
   - "The UFC event page lists the main card of UFC Fight Night: Adesanya vs Magomedov for Saturday, Dec. 5, 2026, at 1 p.m. Eastern Time (ET), with prelims at 10 a.m. ET."
   - "The card is at The Venue in Riyadh, Saudi Arabia, and streams on Paramount+ in the United States, per UFC."
-  - "Israel Adesanya (ranked No. 9 at middleweight) meets Shara Magomedov (No. 15); there is no title fight on the card."
+  - "Israel Adesanya (ranked No. 9 at middleweight) meets Shara Magomedov (No. 14); there is no title fight on the card."
   - "In Riyadh the main card starts at 9 p.m. and in the United Kingdom at 6 p.m. Greenwich Mean Time (GMT), by our conversion."
 faq:
   - q: "What time is Adesanya vs. Magomedov?"
@@ -38,11 +38,11 @@ sources:
   - title: "UFC Fight Night: Adesanya vs Magomedov | UFC Saudi Arabia"
     url: "https://www.ufc.com/event/ufc-fight-night-december-05-2026"
     publisher: "UFC"
-    date: "2026-11-19"
+    date: "2026-12-03"
   - title: "UFC Fight Cards, Watch Times, Live Stats | UFC.com"
     url: "https://www.ufc.com/events"
     publisher: "UFC"
-    date: "2026-11-19"
+    date: "2026-12-03"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -61,7 +61,7 @@ assets:
     group: ufc-saudi-arabia-2026
     title: "UFC Saudi Arabia Fight Night Card, Dec. 5, 2026"
     subtitle: "Prelims and main card times in four US time zones"
-    note: "Source: UFC, UFC Fight Night: Adesanya vs Magomedov | UFC Saudi Arabia (read Nov. 19, 2026). Fight cards are subject to change."
+    note: "Source: UFC, UFC Fight Night: Adesanya vs Magomedov | UFC Saudi Arabia (read Dec. 3, 2026). Fight cards are subject to change."
     description: "A one-page UFC Saudi Arabia fight night card for Dec. 5, 2026 with prelims and main card times in ET, CT, MT and PT, plus a pick column."
     alt: "Printable UFC Saudi Arabia fight night card for Dec. 5, 2026 with segment start times in four US time zones"
     data:
@@ -84,7 +84,7 @@ downloads:
 draft: false
 ---
 
-**UFC Fight Night: Adesanya vs Magomedov, also billed as UFC Saudi Arabia, is Saturday, Dec. 5, 2026, with the main card at 1 p.m. Eastern Time (ET) and the prelims at 10 a.m. ET, according to the UFC event page.** The card is at The Venue in Riyadh, Saudi Arabia, and UFC lists Paramount+ as the US stream. We read the page on Nov. 19; below are the times in nine zones and every bout listed.
+**UFC Fight Night: Adesanya vs Magomedov, also billed as UFC Saudi Arabia, is Saturday, Dec. 5, 2026, with the main card at 1 p.m. Eastern Time (ET) and the prelims at 10 a.m. ET, according to the UFC event page.** The card is at The Venue in Riyadh, Saudi Arabia, and UFC lists Paramount+ as the US stream. We read the page on Dec. 3; below are the times in nine zones and all 14 bouts listed.
 
 ## Adesanya vs. Magomedov times in nine time zones
 
@@ -106,22 +106,24 @@ UFC lists the prelims as "10:00 AM" and the main card as "1:00 PM EST". For the 
 
 ## Which fights are on the Dec. 5 UFC Saudi Arabia card?
 
-UFC lists six bouts on the main card, with Israel Adesanya vs. Shara Magomedov first. The page does not label a co-main event; the second bout listed is Ian Machado Garry vs. Yaroslav Amosov. There is no title fight. The order below is UFC's listed order, not a confirmed walkout order.
+UFC lists 14 bouts: six on the main card and eight on the prelims, with Israel Adesanya vs. Shara Magomedov first. The page does not label a co-main event; the second bout listed is Ian Machado Garry vs. Yaroslav Amosov. There is no title fight, and the page shows no early prelims. Rankings appear only for the first two bouts. The order below is UFC's listed order, not a confirmed walkout order.
 
 | Segment | Bout | Weight class | Rankings |
 |---|---|---|---|
-| Main card | Israel Adesanya vs. Shara Magomedov | Middleweight | No. 9 vs. No. 15 |
-| Main card | Ian Machado Garry vs. Yaroslav Amosov | Welterweight | No. 1 vs. No. 11 |
-| Main card | Serghei Spivac vs. Mario Pinto | Heavyweight | No. 10 vs. No. 15 |
+| Main card | Israel Adesanya vs. Shara Magomedov | Middleweight | No. 9 vs. No. 14 |
+| Main card | Ian Machado Garry vs. Yaroslav Amosov | Welterweight | No. 1 vs. No. 12 |
+| Main card | Luke Riley vs. Gabriel Santos | Featherweight | Not listed |
 | Main card | Levan Chokheli vs. Islam Dulatov | Welterweight | Not listed |
 | Main card | Mairon Santos vs. Akbar Abdullaev | Lightweight | Not listed |
 | Main card | Magomed Tuchalov vs. Ion Cutelaba | Light heavyweight | Not listed |
-| Prelims | Bruno Silva vs. Jafel Filho | Flyweight | Not listed |
 | Prelims | Uran Satybaldiev vs. Ivan Gnizditskiy | Light heavyweight | Not listed |
-| Prelims | Marco Tulio vs. JunYong Park | Middleweight | Not listed |
-| Prelims | Pavel Andrusca vs. Mahammadali Osmanli | Bantamweight | Not listed |
-| Prelims | Modestino Rodrigues vs. Matthieu Duclos | Middleweight | Not listed |
 | Prelims | Abdul Hussein vs. Hecher Sosa | Bantamweight | Not listed |
+| Prelims | Mateusz Rębecki vs. Elves Brener | Lightweight | Not listed |
+| Prelims | Modestino Rodrigues vs. Matthieu Duclos | Middleweight | Not listed |
+| Prelims | Bruno Silva vs. Jafel Filho | Flyweight | Not listed |
+| Prelims | Pavel Andrusca vs. Mahammadali Osmanli | Bantamweight | Not listed |
+| Prelims | Marco Tulio vs. JunYong Park | Middleweight | Not listed |
+| Prelims | Anvarbek Daniyalbekov vs. Robert Bryczek | Middleweight | Not listed |
 
 Fight cards change, so check UFC's event page on fight day. This story gives no odds or predictions.
 

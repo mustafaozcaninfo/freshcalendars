@@ -3,7 +3,7 @@ title: "Rose Parade 2027: Starts Jan. 1 at 8 a.m., Times by Zone"
 description: "The 138th Rose Parade starts 8 a.m. Pacific Time on Friday, Jan. 1, 2027, 11 a.m. ET. Start by time zone, the route, Bandfest and Floatfest dates."
 type: news
 publishedAt: "2026-10-26T08:50:00-04:00"
-updatedAt: "2026-11-14T01:15:00-05:00"
+updatedAt: "2026-12-03T03:28:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["rose parade 2027", "what time is the rose parade 2027", "rose parade route", "rose parade float viewing 2027", "bandfest 2027"]
@@ -22,7 +22,7 @@ summary:
   - "The 138th Rose Parade presented by Honda begins at 8 a.m. on Friday, Jan. 1, 2027 in Pasadena, California, the Tournament of Roses says. That is 11 a.m. Eastern Time (ET), by our conversion."
   - "The Tournament of Roses lists the parade as 8:00 a.m. to 10:00 a.m., and the route as 5 1/2 miles from Green Street and Orange Grove Boulevard to Villa Street."
   - "Bandfest runs Dec. 29-30, 2026 and Floatfest runs Jan. 1-3, 2027. Both are ticketed."
-  - "The 2027 theme is \"Welcome,\" announced by Tournament of Roses President Terry Madigan in January 2026, per NBC Los Angeles. The Grand Marshal and the broadcasters are not yet announced."
+  - "The 2027 theme is \"Welcome,\" the Tournament of Roses says. Irene Maddox is the 108th Rose Queen, and Estelle headlines the Grand Finale. The Grand Marshal and the broadcasters are not yet announced."
 faq:
   - q: "What time is the Rose Parade in 2027?"
     a: "The Tournament of Roses lists the 138th Rose Parade presented by Honda at 8:00 a.m. to 10:00 a.m. Pacific Time (PT) on Friday, Jan. 1, 2027. That is 11 a.m. to 1 p.m. Eastern Time (ET), by our conversion."
@@ -33,7 +33,9 @@ faq:
   - q: "When can you see the Rose Parade floats up close?"
     a: "Floatfest is listed for Friday, Jan. 1 from 1:30 to 5:00 p.m., Saturday, Jan. 2 from 7:00 a.m. to 5:00 p.m. and Sunday, Jan. 3 from 9:00 a.m. to 4:00 p.m. It is ticketed. Sunday ticket sales end at 2:30 p.m. and the last entry is 3:00 p.m.; see the table for the other days."
   - q: "What channel is the Rose Parade on in 2027?"
-    a: "The pages we used do not name a television or streaming broadcaster for 2027. Check the Tournament of Roses site for the announcement."
+    a: "The official pages we used do not name a television or streaming broadcaster for 2027. Check the Tournament of Roses site for the announcement."
+  - q: "Who is in the 2027 Rose Parade?"
+    a: "Irene Maddox, a senior at Eagle Rock High School, is the 108th Rose Queen, and Grammy Award-winning singer-songwriter Estelle will headline the Grand Finale, the Tournament of Roses says. The Grand Marshal is not yet announced."
   - q: "What time is the Rose Bowl Game in 2027?"
     a: "Not yet set. The Rose Bowl Game presented by Prudential is a College Football Playoff (CFP) quarterfinal on Friday, Jan. 1, 2027, and will kick off at either 1 p.m. or 5 p.m. PT, according to the Tournament of Roses. The CFP bracket and game time will be announced on ESPN on Sunday, Dec. 6. The teams are not yet announced."
 sources:
@@ -57,6 +59,22 @@ sources:
     url: "https://rosebowlgame.com/news/2026/9/1/general-the-pasadena-tournament-of-roses-announces-public-ticket-sale-for-the-2027-cfp-quarterfinal-at-the-rose-bowl-game-presented-by-prudential.aspx"
     publisher: "Rose Bowl Game"
     date: "2026-09-01"
+  - title: "Pasadena Tournament of Roses offers sneak peek of five floats"
+    url: "https://tournamentofroses.com/pasadena-tournament-of-roses-offers-sneak-peek-of-five-floats/"
+    publisher: "Tournament of Roses"
+    date: "2026-11-19"
+  - title: "Pasadena Tournament of Roses announces 2027 Rose Queen Irene Maddox"
+    url: "https://tournamentofroses.com/pasadena-tournament-of-roses-announces-2027-rose-queen-irene-maddox/"
+    publisher: "Tournament of Roses"
+    date: "2026-10-27"
+  - title: "Pasadena Tournament of Roses announces 2027 Rose Court"
+    url: "https://tournamentofroses.com/pasadena-tournament-of-roses-announces-2027-rose-court/"
+    publisher: "Tournament of Roses"
+    date: "2026-09-28"
+  - title: "Grammy award-winning artist Estelle to headline 2027 Rose Parade Grand Finale"
+    url: "https://tournamentofroses.com/grammy-award-winning-artist-estelle-to-headline-2027-rose-parade-grand-finale/"
+    publisher: "Tournament of Roses"
+    date: "2026-12-02"
   - title: "Theme for the 2027 Rose Parade is announced"
     url: "https://www.nbclosangeles.com/news/local/theme-for-the-2027-rose-parade-is-announced/3832567/"
     publisher: "NBC Los Angeles"
@@ -158,7 +176,7 @@ The Rose Bowl Game presented by Prudential is a College Football Playoff (CFP) q
 
 ## Is the 2027 theme or TV channel announced?
 
-The theme is "Welcome," announced by Tournament of Roses President and Chairman Terry Madigan in January 2026, as reported by NBC Los Angeles on Jan. 16, 2026. The official tournamentofroses.com pages did not expose the theme text to our automated check. The Grand Marshal and the television and streaming broadcasters are not yet announced, and we do not name a channel. Check the Tournament of Roses site for updates. For other holiday parades, see our [Macy's Thanksgiving Day Parade TV schedule](/news/thanksgiving-2026-tv-schedule-macys-parade-nfl-games/) and [NYC holiday calendar](/news/nyc-holiday-calendar-2026-rockefeller-tree-macys-parade/). The [St. Patrick's Day parade dates](/news/st-patricks-day-2027-wednesday-march-17-parades-by-city/) are in our guide too.
+The parade is themed "Welcome," the Tournament of Roses said in a Nov. 19, 2026 release. Tournament of Roses President and Chairman Terry Madigan announced the theme in January 2026, as reported by NBC Los Angeles on Jan. 16, 2026. The Tournament of Roses named Irene Maddox, a senior at Eagle Rock High School, as the 108th Rose Queen on Oct. 27, 2026. Her 2027 Rose Court is Lucy Wendling, Tessa Choi, Elizabeth Rweyemamu, Daniela Guzmán, Maria McDonald and Evita Bridge. On Dec. 2, 2026, it said Grammy Award-winning singer-songwriter Estelle will headline the Grand Finale of the 138th Rose Parade. The Grand Marshal and the television and streaming broadcasters are not yet announced, and we do not name a channel. Check the Tournament of Roses site for updates. For other holiday parades, see our [Macy's Thanksgiving Day Parade TV schedule](/news/thanksgiving-2026-tv-schedule-macys-parade-nfl-games/) and [NYC holiday calendar](/news/nyc-holiday-calendar-2026-rockefeller-tree-macys-parade/). The [St. Patrick's Day parade dates](/news/st-patricks-day-2027-wednesday-march-17-parades-by-city/) are in our guide too.
 
 ## Free Rose Parade week 2027 printable
 
