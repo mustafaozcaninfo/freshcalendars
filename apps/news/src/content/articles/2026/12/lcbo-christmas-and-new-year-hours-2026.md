@@ -107,7 +107,7 @@ downloads:
 draft: false
 ---
 
-The Liquor Control Board of Ontario (LCBO) has not announced its 2026 Christmas, Boxing Day or New Year's hours. Last year, Now Toronto and Narcity reported that LCBO stores were closed on Christmas Day and that most closed at 6 p.m. on Christmas Eve.
+As of Dec. 3, 2026, the Liquor Control Board of Ontario (LCBO) has not announced its 2026 Christmas, Boxing Day or New Year's hours. Last year, Now Toronto and Narcity reported that LCBO stores were closed on Christmas Day and that most closed at 6 p.m. on Christmas Eve.
 
 ## LCBO holiday hours by day: 2026 dates and last year's reports
 
