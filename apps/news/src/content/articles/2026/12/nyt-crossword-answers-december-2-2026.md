@@ -188,7 +188,7 @@ Today's grid is a theme grid first, and the rules for the puzzle are on our [NYT
 
 Set aside a solving slot on the [December 2026 calendar to print](/december-calendars.html) or the [weekly calendar](/printable-weekly-calendar.html).
 
-Pair it with the [Mini for Dec. 2](/news/nyt-mini-crossword-answers-december-2-2026/). Tuesday's grid is in our [Crossword answers for Dec. 1](/news/nyt-crossword-answers-december-1-2026/).
+Pair it with the [Mini for Dec. 2](/news/nyt-mini-crossword-answers-december-2-2026/). Tuesday's grid is in our [Crossword answers for Dec. 1](/news/nyt-crossword-answers-december-1-2026/), and Thursday's in the [Crossword answers for Dec. 3](/news/nyt-crossword-answers-december-3-2026/).
 
 ## Today's NYT Crossword answers (spoilers)
 
