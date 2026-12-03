@@ -1,9 +1,16 @@
 {
   "v": 3,
   "kit": "watch-guide",
-  "hash": "65689eeabfa31be1",
+  "hash": "3601afb892a29a00",
   "files": [
     "/news/downloads/fifa-intercontinental-cup-2026/fifa-intercontinental-cup-2026-bracket-sheet.pdf"
   ],
-  "computed": []
+  "computed": [
+    "11 a.m.",
+    "10 a.m.",
+    "9 a.m.",
+    "8 p.m.",
+    "8 a.m.",
+    "7 p.m."
+  ]
 }
