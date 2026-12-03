@@ -3,6 +3,7 @@ title: "AEW Worlds End 2026: Sat., Dec. 19 in Minneapolis, Start Time"
 description: "All Elite Wrestling (AEW) lists Worlds End for Sat., Dec. 19 at 6 p.m. CT (7 p.m. ET) in Minneapolis. Every AEW show to Jan. 6 in ET, plus a printable."
 type: news
 publishedAt: "2026-11-20T11:19:00-05:00"
+updatedAt: "2026-12-03T11:30:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["aew worlds end 2026", "aew worlds end 2026 start time", "aew worlds end date", "aew events december 2026"]
@@ -21,7 +22,7 @@ summary:
   - "All Elite Wrestling (AEW) lists Worlds End for Saturday, Dec. 19, 2026, at Target Center in Minneapolis, at 6:00 p.m. Central Time (CT), which is 7 p.m. ET and 4 p.m. Pacific Time (PT)."
   - "AEW's events page calls it the fourth annual pay-per-view (PPV) and the company's first show in the Twin Cities."
   - "The card, price, platforms and pre-show time are not yet announced."
-  - "Twelve AEW and Ring of Honor (ROH) shows are listed from Nov. 21 to Jan. 6, 2027, with ET and PT conversions in the table and the printable."
+  - "Thirteen AEW and Ring of Honor (ROH) shows and tapings are listed from Nov. 21 to Jan. 6, 2027, with ET and PT conversions in the table and the printable."
 faq:
   - q: "How did AEW sell Full Gear 2026?"
     a: "AEW's Nov. 14 preview said Full Gear's main card started at 8 p.m. ET and was available to order on HBO Max in the United States, and on Amazon Prime, MyAEW, YouTube and other platforms. AEW has not said whether Worlds End uses the same platforms."
@@ -33,7 +34,7 @@ sources:
   - title: "AEW Events"
     url: "https://www.allelitewrestling.com/events"
     publisher: "All Elite Wrestling"
-    date: "2026-11-20"
+    date: "2026-12-03"
   - title: "AEW Worlds End 2026 date and location announced"
     url: "https://www.wrestlinginc.com/2270067/aew-worlds-end-2026-date-location-announced/"
     publisher: "Wrestling Inc."
@@ -63,7 +64,7 @@ assets:
     group: aew-worlds-end-2026
     title: "AEW Watch Guide 2026: Worlds End and Every Show to Jan. 6"
     subtitle: "AEW and ROH dates, venues and listed times, Nov. 21, 2026 to Jan. 6, 2027"
-    note: "Source: All Elite Wrestling events page (allelitewrestling.com/events), checked Nov. 20, 2026. Times are as AEW lists them for the venue; Eastern and Pacific columns are converted by Fresh Calendars."
+    note: "Source: All Elite Wrestling events page (allelitewrestling.com/events), checked Dec. 3, 2026. Times are as AEW lists them for the venue; Eastern and Pacific columns are converted by Fresh Calendars."
     description: "An AEW watch guide with Worlds End on Dec. 19 and every listed AEW and ROH show to Jan. 6, 2027, with Eastern, Central, Mountain and Pacific times."
     alt: "AEW watch guide listing Worlds End on Dec. 19, 2026 in Minneapolis and other AEW and ROH shows with time zones"
     landscape: true
@@ -95,11 +96,15 @@ assets:
           title: "Collision, Boeing Center at Tech Port, San Antonio, TX"
           src: 1
           quote: "December 5, 2026 6:00pm CT AEW Collision: San Antonio Boeing Center at Tech Port San Antonio, TX"
-        - start: "2026-12-06T18:30-06:00"
+        - start: "2026-12-09T18:30-06:00"
           tz: "America/Monterrey"
           title: "Dynamite/Collision: Winter Is Coming, Arena Monterrey, Monterrey, Mexico"
           src: 1
-          quote: "December 6, 2026 6:30pm CST AEW Dynamite/Collision: Winter Is Coming Arena Monterrey Monterrey, MX"
+          quote: "December 9, 2026 6:30pm CST AEW Dynamite/Collision: Winter Is Coming Arena Monterrey Monterrey, MX"
+        - start: "2026-12-13T14:30-05:00"
+          title: "ROH HonorClub Taping, Jacksonville, FL"
+          src: 1
+          quote: "December 13, 2026 2:30pm ET ROH HonorClub Taping WJCT Studios Jacksonville, FL"
         - start: "2026-12-16T18:30-06:00"
           tz: "America/Chicago"
           title: "Dynamite/Collision, OG&E Coliseum, Oklahoma City, OK"
@@ -129,7 +134,7 @@ assets:
           src: 1
           quote: "January 6, 2027 6:30pm CT AEW Dynamite: Cedar Park H-E-B Center Cedar Park, TX"
       unconfirmed:
-        - { label: "Worlds End card, price, platforms and pre-show time", why: "AEW had not announced them as of Nov. 20, 2026" }
+        - { label: "Worlds End card, price, platforms and pre-show time", why: "AEW had not announced them as of Dec. 3, 2026" }
 downloads:
   - group: "AEW Watch Guide 2026 printables"
     title: "AEW Watch Guide 2026: Worlds End and Every Show to Jan. 6"
@@ -165,7 +170,8 @@ Times are the ones AEW's events page lists for each venue, so a taping may start
 | Wed., Dec. 2 | Dynamite | [Sames Auto Arena](https://www.allelitewrestling.com/events), Laredo, TX | 6:30 p.m. CT | 7:30 p.m. ET / 4:30 p.m. PT |
 | Fri., Dec. 4 | ROH Final Battle | [Boeing Center at Tech Port](https://www.allelitewrestling.com/events), San Antonio, TX | 6:00 p.m. CT | 7 p.m. ET / 4 p.m. PT |
 | Sat., Dec. 5 | Collision | [Boeing Center at Tech Port](https://www.allelitewrestling.com/events), San Antonio, TX | 6:00 p.m. CT | 7 p.m. ET / 4 p.m. PT |
-| Sun., Dec. 6 | Dynamite/Collision: Winter Is Coming | [Arena Monterrey](https://www.allelitewrestling.com/events), Monterrey, Mexico | 6:30 p.m. CST | 7:30 p.m. ET / 4:30 p.m. PT |
+| Wed., Dec. 9 | Dynamite/Collision: Winter Is Coming | [Arena Monterrey](https://www.allelitewrestling.com/events), Monterrey, Mexico | 6:30 p.m. CST | 7:30 p.m. ET / 4:30 p.m. PT |
+| Sun., Dec. 13 | ROH HonorClub Taping (for ROH's streaming service, HonorClub) | [Jacksonville TV studio](https://www.allelitewrestling.com/events), Florida | 2:30 p.m. ET | 2:30 p.m. ET / 11:30 a.m. PT |
 | Wed., Dec. 16 | Dynamite/Collision | [OG&E Coliseum](https://www.allelitewrestling.com/events), Oklahoma City, OK | 6:30 p.m. CT | 7:30 p.m. ET / 4:30 p.m. PT |
 | Sat., Dec. 19 | **Worlds End** | [Target Center](https://www.allelitewrestling.com/events), Minneapolis, MN | 6:00 p.m. CT | 7 p.m. ET / 4 p.m. PT |
 | Wed., Dec. 23 | Dynamite/Collision: Holiday Bash | [Wintrust Arena](https://www.allelitewrestling.com/events), Chicago, IL | 7:30 p.m. CT | 8:30 p.m. ET / 5:30 p.m. PT |
@@ -175,8 +181,8 @@ Times are the ones AEW's events page lists for each venue, so a taping may start
 
 ## What is not announced for Worlds End?
 
-As of Nov. 20, 2026, AEW's pages list no match card, no pay-per-view price, no platforms, no pre-show time and no UK or Canadian broadcaster for Worlds End. This story will carry them once AEW posts them.
+As of Dec. 3, 2026, AEW's pages list no match card, no pay-per-view price, no platforms, no pre-show time and no UK or Canadian broadcaster for Worlds End. This story will carry them once AEW posts them.
 
 ## Free AEW watch guide for December 2026
 
-The one-page printable lists the 12 shows above with their listed local time and Eastern, Central, Mountain and Pacific columns. Mark Worlds End on the [December 2026 printable calendar](/december-calendars.html) and the Nov. 21 and Nov. 25 shows on the [November 2026 printable calendar](/november-calendars.html). For the other major wrestling company, see the [World Wrestling Entertainment (WWE) December 2026 schedule](/news/wwe-events-december-2026-dates-start-times/).
+The one-page printable lists the 13 events above with their listed local time and Eastern, Central, Mountain and Pacific columns. Mark Worlds End on the [December 2026 printable calendar](/december-calendars.html) and the Nov. 21 and Nov. 25 shows on the [November 2026 printable calendar](/november-calendars.html). For the other major wrestling company, see the [World Wrestling Entertainment (WWE) December 2026 schedule](/news/wwe-events-december-2026-dates-start-times/).
