@@ -3,7 +3,7 @@ title: "St. Lucia Day 2026: Sunday, Dec. 13, Lucia Events in 4 US Cities"
 description: "St. Lucia Day 2026 is Sunday, Dec. 13. Dates and times for Lucia events in Philadelphia, Chicago, Lindsborg and New York, with a printable."
 type: explainer
 publishedAt: "2026-11-17T07:40:00-05:00"
-updatedAt: "2026-11-17T07:40:00-05:00"
+updatedAt: "2026-12-03T13:32:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["st lucia day 2026", "lucia celebration 2026 near me", "santa lucia day december 13", "lucia fest 2026"]
@@ -20,8 +20,8 @@ hero:
     authorUrl: "https://www.flickr.com/people/97469566@N00"
 summary:
   - "St. Lucia Day 2026 is Sunday, Dec. 13; Visit Sweden says the feast day commemorates the martyr Lucia of Syracuse."
-  - "Four U.S. organizers have posted 2026 Lucia events: Philadelphia (Dec. 5 and 6), Lindsborg, Kansas (Dec. 12, time not yet posted), Chicago and New York (both Dec. 13)."
-  - "Chicago's Swedish American Museum lists the crowning of Lucia at 4 p.m. on Dec. 13, and Svenska kyrkan i New York lists celebrations at 2:30 p.m. and 6 p.m."
+  - "Four U.S. organizers have posted 2026 Lucia events: Philadelphia (Dec. 5 and 6), Lindsborg, Kansas (Dec. 12, time not yet posted), Chicago (Dec. 6, 13 and 20) and New York (Dec. 13)."
+  - "Chicago's Swedish American Museum lists the crowning of Lucia at 4 p.m. on Dec. 13 and a Julmiddag with a children's Lucia procession on Dec. 20, and Svenska kyrkan i New York lists celebrations at 2:30 p.m. and 6 p.m."
   - "None of the four pages lists a price in the sources we checked; New York says ticket information is to come."
 faq:
   - q: "When is St. Lucia Day in 2026?"
@@ -64,10 +64,10 @@ internalLinks:
 related: [saint-nicholas-day-2026-december-6-eve-december-5, twelve-days-of-christmas-2026-dates-epiphany-printable, european-christmas-markets-2026-dates-nuremberg-vienna-strasbourg-cologne]
 downloads:
   - group: "St. Lucia Day 2026 US Events printables"
-    title: "St. Lucia Day 2026 US Events, Dec. 5-13"
-    description: "Printable list of 2026 Lucia events in Philadelphia, Chicago, Lindsborg and New York, Dec. 5-13, with local times and a column for your pick."
+    title: "St. Lucia Day 2026 US Events, Dec. 5-20"
+    description: "Printable list of 2026 Lucia events in Philadelphia, Chicago, Lindsborg and New York, Dec. 5-20, with local times and a column for your pick."
     preview: ../../../../assets/news/st-lucia-day-2026/st-lucia-day-2026-us-events-schedule.png
-    alt: "Printable list of St. Lucia Day 2026 events in four U.S. cities from Dec. 5 to Dec. 13 with times"
+    alt: "Printable list of St. Lucia Day 2026 events in four U.S. cities from Dec. 5 to Dec. 20 with times"
     pdf: "/news/downloads/st-lucia-day-2026/st-lucia-day-2026-us-events-schedule.pdf"
     png: "/news/downloads/st-lucia-day-2026/st-lucia-day-2026-us-events-schedule.png"
     pages: 2
@@ -81,11 +81,11 @@ assets:
     kit: watch-guide
     slug: st-lucia-day-2026-us-events-schedule
     group: st-lucia-day-2026
-    title: "St. Lucia Day 2026 US Events, Dec. 5-13"
+    title: "St. Lucia Day 2026 US Events, Dec. 5-20"
     subtitle: "Lucia events in Philadelphia, Chicago, Lindsborg and New York with local times"
     note: "Source: American Swedish Historical Museum; Swedish American Museum; Visit Lindsborg; Svenska kyrkan i New York. Times are local to each city. Prices are not listed on the pages we checked."
-    description: "Printable list of 2026 Lucia events in Philadelphia, Chicago, Lindsborg and New York, Dec. 5-13, with local times and a column for your pick."
-    alt: "Printable list of St. Lucia Day 2026 events in four U.S. cities from Dec. 5 to Dec. 13 with times"
+    description: "Printable list of 2026 Lucia events in Philadelphia, Chicago, Lindsborg and New York, Dec. 5-20, with local times and a column for your pick."
+    alt: "Printable list of St. Lucia Day 2026 events in four U.S. cities from Dec. 5 to Dec. 20 with times"
     data:
       pick: "Going"
       layout: days
@@ -93,21 +93,22 @@ assets:
         - { start: "2026-12-05T10:30-05:00", title: "Lucia Fest, Philadelphia", detail: "American Swedish Historical Museum", airing: live, src: 1, quote: ["Sat. Dec. 5", "10:30 am"] }
         - { start: "2026-12-05T14:00-05:00", title: "Lucia Fest, Philadelphia", detail: "American Swedish Historical Museum", airing: live, src: 1, quote: ["Sat. Dec. 5", "2:00 pm"] }
         - { start: "2026-12-06T10:30-05:00", title: "Lucia Fest, Philadelphia", detail: "American Swedish Historical Museum", airing: live, src: 1, quote: ["Sun. Dec. 6", "10:30 am"] }
-        - { start: "2026-12-06T12:00-06:00", tz: "America/Chicago", title: "Svenska Skolan (St. Lucia), Chicago", detail: "Julmarknad, Swedish American Museum", airing: live, src: 2, quote: ["Sunday, Dec. 6", "12 p.m. Svenska Skolan (St. Lucia)"] }
+        - { start: "2026-12-06T12:00-06:00", tz: "America/Chicago", title: "Svenska Skolan (St. Lucia), Chicago", detail: "Swedish American Museum listing, place not given", airing: live, src: 2, quote: ["Sunday, Dec. 6", "12 p.m. Svenska Skolan (St. Lucia)"] }
         - { start: "2026-12-06T14:00-05:00", title: "Lucia Fest, Philadelphia", detail: "American Swedish Historical Museum", airing: live, src: 1, quote: ["Sun. Dec. 6", "2:00 pm"] }
         - { date: "2026-12-12", time: "TBA", title: "Saint Lucia, Lindsborg, Kansas", detail: "Bethany Lutheran Church", airing: live, src: 3, quote: ["December 12"] }
-        - { start: "2026-12-13T14:30-05:00", title: "Lucia celebration, New York", detail: "Swedish Church, 145 W 46th St.", airing: live, src: 4, quote: ["Sunday December 13th at 2:30pm and 6pm"] }
+        - { start: "2026-12-13T14:30-05:00", title: "Lucia celebration, New York", detail: "Church of St. Mary the Virgin, 145 W. 46th St.", airing: live, src: 4, quote: ["Sunday December 13th at 2:30pm and 6pm"] }
         - { start: "2026-12-13T16:00-06:00", tz: "America/Chicago", title: "Crowning of Lucia, Chicago", detail: "Swedish American Museum", airing: live, src: 2, quote: ["Sunday, Dec. 13", "4 p.m. Crowning of Lucia"] }
-        - { start: "2026-12-13T16:45-06:00", tz: "America/Chicago", title: "Procession to Catalpa Ave., Chicago", detail: "Starts at the museum", airing: live, src: 2, quote: ["Sunday, Dec. 13", "4:45 p.m. Procession starts at the Museum"] }
-        - { start: "2026-12-13T17:00-06:00", tz: "America/Chicago", title: "Performance at the Christmas Tree, Chicago", detail: "Swedish American Museum", airing: live, src: 2, quote: ["Sunday, Dec. 13", "5 p.m. Performance at the Christmas Tree"] }
-        - { start: "2026-12-13T18:00-05:00", title: "Lucia celebration, New York", detail: "Swedish Church, 145 W 46th St.", airing: live, src: 4, quote: ["Sunday December 13th at 2:30pm and 6pm"] }
-        - { start: "2026-12-13T19:00-06:00", tz: "America/Chicago", title: "Lucia at Ebenezer Lutheran Church, Chicago", airing: live, src: 2, quote: ["Sunday, Dec. 13", "7 p.m. Ebenezer Lutheran Church"] }
+        - { start: "2026-12-13T16:45-06:00", tz: "America/Chicago", title: "Procession to Farragut Ave., Chicago", detail: "Leaves the museum, up Clark Street", airing: live, src: 2, quote: ["Sunday, Dec. 13", "4:45 p.m. Procession starts at the Museum"] }
+        - { start: "2026-12-13T17:00-06:00", tz: "America/Chicago", title: "Performance at the Christmas Tree, Chicago", detail: "Swedish American Museum listing", airing: live, src: 2, quote: ["Sunday, Dec. 13", "5 p.m. Performance at the Christmas Tree"] }
+        - { start: "2026-12-13T18:00-05:00", title: "Lucia celebration, New York", detail: "Church of St. Mary the Virgin, 145 W. 46th St.", airing: live, src: 4, quote: ["Sunday December 13th at 2:30pm and 6pm"] }
+        - { start: "2026-12-13T19:00-06:00", tz: "America/Chicago", title: "Lucia at Ebenezer Lutheran Church, Chicago", detail: "1650 W. Foster Ave.", airing: live, src: 2, quote: ["Sunday, Dec. 13", "7 p.m. Ebenezer Lutheran Church"] }
+        - { start: "2026-12-20T17:00-06:00", tz: "America/Chicago", title: "Julmiddag with Lucia procession, Chicago", detail: "Christmas dinner, reservation through the museum", airing: live, src: 2, quote: ["Dec. 20", "5 p.m."] }
       unconfirmed:
         - { label: "Admission prices", why: "not listed on the organizers' Lucia pages we checked" }
         - { label: "Lindsborg start time", why: "Visit Lindsborg had not posted a time" }
 ---
 
-**St. Lucia Day 2026 is Sunday, Dec. 13, and four U.S. organizers have posted Lucia events between Dec. 5 and Dec. 13.** Visit Sweden, the Swedish tourism site, says the feast day "commemorates the martyr Lucia of Syracuse." The American Swedish Historical Museum in Philadelphia, the Swedish American Museum in Chicago, Visit Lindsborg in Kansas and Svenska kyrkan i New York list the dates below, which no single organizer page puts together.
+**St. Lucia Day 2026 is Sunday, Dec. 13, and four U.S. organizers have posted Lucia events between Dec. 5 and Dec. 20.** Visit Sweden, the Swedish tourism site, says the feast day "commemorates the martyr Lucia of Syracuse." The American Swedish Historical Museum in Philadelphia, the Swedish American Museum in Chicago, Visit Lindsborg in Kansas and Svenska kyrkan i New York list the dates below, which no single organizer page puts together.
 
 ## What is St. Lucia Day?
 
@@ -115,7 +116,7 @@ Dec. 13, 2026 is a Sunday; we computed the weekday. The Nordic Museum in Stockho
 
 Saffron buns (lussekatter) are the treat. Visit Sweden says they are "traditionally reserved for the weeks leading up to Christmas," and the Nordic Museum notes that the S-shape is now the most common, while saffron began to be used at the end of the 19th century.
 
-## Lucia events in the US, Dec. 5 to 13
+## Lucia events in the US, Dec. 5 to 20
 
 Times are local to each city. Prices are not listed on the pages we checked.
 
@@ -123,25 +124,27 @@ Times are local to each city. Prices are not listed on the pages we checked.
 |---|---|---|---|---|---|
 | Dec. 5, 2026 | Saturday | 10:30 a.m. and 2 p.m. | Lucia Fest performances | Philadelphia | [American Swedish Historical Museum](https://www.americanswedish.org/node/152) |
 | Dec. 6, 2026 | Sunday | 10:30 a.m. and 2 p.m. | Lucia Fest performances | Philadelphia | [American Swedish Historical Museum](https://www.americanswedish.org/node/152) |
-| Dec. 6, 2026 | Sunday | 12 p.m. | Svenska Skolan (St. Lucia) at the Julmarknad | Chicago | [Swedish American Museum](https://swedishamericanmuseum.org/node/1551496) |
+| Dec. 6, 2026 | Sunday | 12 p.m. | Svenska Skolan (St. Lucia), listed on the Julmarknad market day (place not given) | Chicago | [Swedish American Museum](https://swedishamericanmuseum.org/node/1551496) |
 | Dec. 12, 2026 | Saturday | Not yet posted | Saint Lucia with the Lindsborg Swedish Folk Dancers, Bethany Lutheran Church | Lindsborg, Kansas | [Visit Lindsborg](https://www.visitlindsborg.com/christmas-in-lindsborg) |
-| Dec. 13, 2026 | Sunday | 2:30 p.m. and 6 p.m. | Lucia celebrations, St. Mary the Virgin, 145 W 46th Street | New York | [Svenska kyrkan i New York](https://www.svenskakyrkan.se/newyork/lucia) |
+| Dec. 13, 2026 | Sunday | 2:30 p.m. and 6 p.m. | Lucia celebrations, Church of St. Mary the Virgin, 145 W. 46th St. (Church of Sweden in New York) | New York | [Svenska kyrkan i New York](https://www.svenskakyrkan.se/newyork/lucia) |
 | Dec. 13, 2026 | Sunday | 4 p.m. | Crowning of Lucia at the museum | Chicago | [Swedish American Museum](https://swedishamericanmuseum.org/node/1551496) |
-| Dec. 13, 2026 | Sunday | 4:45 p.m. | Procession from the museum to Catalpa Ave. | Chicago | [Swedish American Museum](https://swedishamericanmuseum.org/node/1551496) |
-| Dec. 13, 2026 | Sunday | 5 p.m. | Performance at the Christmas Tree | Chicago | [Swedish American Museum](https://swedishamericanmuseum.org/node/1551496) |
-| Dec. 13, 2026 | Sunday | 7 p.m. | Ebenezer Lutheran Church | Chicago | [Swedish American Museum](https://swedishamericanmuseum.org/node/1551496) |
+| Dec. 13, 2026 | Sunday | 4:45 p.m. | Procession from the museum up Clark Street to Farragut Ave. | Chicago | [Swedish American Museum](https://swedishamericanmuseum.org/node/1551496) |
+| Dec. 13, 2026 | Sunday | 5 p.m. | Performance at the Christmas Tree (the museum places the tree on Catalpa Ave.) | Chicago | [Swedish American Museum](https://swedishamericanmuseum.org/node/1551496) |
+| Dec. 13, 2026 | Sunday | 7 p.m. | Ebenezer Lutheran Church (address on the museum page) | Chicago | [Swedish American Museum](https://swedishamericanmuseum.org/node/1551496) |
+| Dec. 20, 2026 | Sunday | 5 p.m. | Julmiddag (Christmas dinner) with a children's St. Lucia procession and a visit from Tomten; reservation through the museum | Chicago | [Swedish American Museum](https://swedishamericanmuseum.org/node/1551496) |
 
 ## Which weekend has a Lucia event near you?
 
-- **Dec. 5-6 (Saturday and Sunday):** Philadelphia. The American Swedish Historical Museum says that at 10:30 am and 2:00 pm "the lights will dim and the doors will close for the duration of a performance." Chicago's Svenska Skolan (St. Lucia) is at noon on Sunday, Dec. 6.
+- **Dec. 5-6 (Saturday and Sunday):** Philadelphia. The American Swedish Historical Museum says that at 10:30 am and 2:00 pm "the lights will dim and the doors will close for the duration of a performance." Chicago's Svenska Skolan (St. Lucia) is listed at 12 p.m. on Sunday, Dec. 6, the day of the museum's Julmarknad holiday market (10 a.m. to 4 p.m.); the page does not give a place.
 - **Dec. 12 (Saturday):** Lindsborg, Kansas. Visit Lindsborg calls it "a favorite and beautiful Swedish holiday tradition," held "in the historic Bethany Lutheran Church," and says Saint Lucia is celebrated there on the second Saturday of December. The time is not yet posted.
 - **Dec. 13 (Sunday):** New York and Chicago. New York has two celebrations; Chicago has the crowning, a procession and a performance in the afternoon, then the 7 p.m. listing at Ebenezer Lutheran Church.
+- **Dec. 20 (Sunday):** Chicago. The museum's Julmiddag (Christmas dinner) is at 5 p.m. The listing says "Children are invited to participate in a St. Lucia procession, and there will be a special visit from Tomten." Reservation is through the museum; the page gives no price or place.
 
-In Chicago, the 4:45 p.m. Central procession (5:45 p.m. ET) starts at the museum and goes to Catalpa Ave., according to the museum's schedule.
+In Chicago, the 4:45 p.m. Central procession (5:45 p.m. ET) leaves the museum and goes up Clark Street to Farragut Ave., according to the museum's schedule. The 5 p.m. performance is at the Christmas tree, which the museum places on Catalpa Ave. The museum's Lucia procession sign-up is for people under 24 years old.
 
 ## Tickets and prices
 
-The Philadelphia and Chicago pages list no admission price. Svenska kyrkan i New York says tickets will come with "More information to come." (page changed Nov. 9, 2026), and Visit Lindsborg has not posted a time or price. Check each organizer before you plan a trip. We have not confirmed 2026 dates for other U.S. venues, including the American Swedish Institute in Minneapolis, so none are listed.
+The Philadelphia and Chicago pages list no admission price; Chicago's Dec. 20 Julmiddag requires a reservation. Svenska kyrkan i New York says tickets will come with "More information to come." (page changed Nov. 9, 2026), and Visit Lindsborg has not posted a time or price. Check each organizer before you plan a trip. We have not confirmed 2026 dates for other U.S. venues, including the American Swedish Institute in Minneapolis, so none are listed.
 
 ## Is there a Lucia celebration outside the US?
 
