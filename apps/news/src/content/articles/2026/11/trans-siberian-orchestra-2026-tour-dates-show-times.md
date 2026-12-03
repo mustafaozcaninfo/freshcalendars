@@ -1,6 +1,6 @@
 ---
-title: "Trans-Siberian Orchestra 2026 Tour: 56 Cities, Show Times by City"
-description: "Trans-Siberian Orchestra opened its 2026 tour Thu., Nov. 19 in Green Bay and runs to Dec. 30. All 56 cities with local and ET times, plus a printable."
+title: "Trans-Siberian Orchestra 2026 Schedule: Every Show to Dec. 30"
+description: "Trans-Siberian Orchestra 2026 schedule: 56 cities from Nov. 19 to Dec. 30, with local and ET show times for every date still ahead and a free printable."
 type: news
 publishedAt: "2026-11-15T17:27:00-05:00"
 updatedAt: "2026-11-21T15:46:00-05:00"
@@ -165,32 +165,14 @@ downloads:
 draft: false
 ---
 
-Trans-Siberian Orchestra (TSO) opened its 2026 Winter Tour on Thursday, Nov. 19, at the Resch Center in Green Bay, Wisconsin, and plays 56 cities through Wednesday, Dec. 30, according to [TicketNews](https://www.ticketnews.com/2026/09/trans-siberian-orchestra-unveils-30th-anniversary-the-ghosts-of-christmas-eve-winter-tour/). The tour page on [trans-siberian.com](https://www.trans-siberian.com/tour) lists the show as "The Ghosts of Christmas Eve: The Best Of TSO And More!" with "tickets starting as low as $59," plus tax where applicable. The table gives every city's local show times and the same times in Eastern Time (ET), and a printable is at the end.
+Trans-Siberian Orchestra (TSO) plays next on Thursday, Dec. 3, in Charleston, West Virginia, and Fresno, California, and its 2026 Winter Tour ends Wednesday, Dec. 30, in St. Louis, according to [TicketNews](https://www.ticketnews.com/2026/09/trans-siberian-orchestra-unveils-30th-anniversary-the-ghosts-of-christmas-eve-winter-tour/). The tour opened Thursday, Nov. 19, at the Resch Center in Green Bay, Wisconsin, and covers 56 cities. The tour page on [trans-siberian.com](https://www.trans-siberian.com/tour) lists the show as "The Ghosts of Christmas Eve: The Best Of TSO And More!" with "tickets starting as low as $59," plus tax where applicable. The first table gives the 40 city dates still ahead with local show times and the same times in Eastern Time (ET), and a printable is at the end.
 
 ## Where does Trans-Siberian Orchestra play in 2026, and when are the shows?
 
-TSO's tour page loads its dates by script, so the dates and times below come from the full lists that [Ultimate Classic Rock](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) and [Blabbermouth.net](https://blabbermouth.net/news/trans-siberian-orchestra-announces-30th-anniversary-tour-for-november-december-2026) both published on Sept. 9, 2026. The two lists agree on all 56 cities, venues and times. Venue releases dated Sept. 9 from the Covelli Centre, Target Center and Rocket Arena announced the tour, which venues billed as the 30th anniversary winter tour. Each venue name links to the Ultimate Classic Rock list, except six that link to a page from the venue or the Hershey Harrisburg Regional Visitors Bureau that confirms its own row.
-
-Local times are as listed. The ET column adds one hour for Central Time (CT), two for Mountain Time (MT) and three for Pacific Time (PT). Phoenix is on Mountain Standard Time (MST) in December, two hours behind ET. Toronto is on ET. City names follow the way the sources print them. Several arenas carry a sponsor's initials. Southern New Hampshire University (SNHU) names the Manchester arena and Digital Federal Credit Union (DCU) the Worcester one; Allentown's takes the initials of the utility once called Pennsylvania Power and Light (PPL), and Albany's those of a health insurer that began as Mohawk Valley Physicians' Health Plan (MVP). Birmingham's Legacy Arena is part of the Birmingham-Jefferson Convention Complex (BJCC).
+Forty of the 56 city dates fall on or after Dec. 3, 2026.
 
 | Date | City | Venue | Local times | ET |
 |---|---|---|---|---|
-| Thu., Nov. 19 | Green Bay, WI | [Resch Center](https://www.reschcomplex.com/events/detail/trans-siberian-orchestra-4) | 2:30 p.m., 7:30 p.m. (CT) | 3:30 p.m., 8:30 p.m. |
-| Thu., Nov. 19 | Council Bluffs, IA | [Mid-America Center](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 7 p.m. (CT) | 8 p.m. |
-| Sat., Nov. 21 | Cincinnati, OH | [Heritage Bank Center](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 3 p.m., 7:30 p.m. | 3 p.m., 7:30 p.m. |
-| Sat., Nov. 21 | Denver, CO | [Ball Arena](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 3 p.m., 7:30 p.m. (MT) | 5 p.m., 9:30 p.m. |
-| Sun., Nov. 22 | Youngstown, OH | [Covelli Centre](https://covellicentre.com/2026/09/trans-siberian-orchestra-announces-30th-anniversary-winter-tour/) | 2:30 p.m., 7:30 p.m. | 2:30 p.m., 7:30 p.m. |
-| Sun., Nov. 22 | Colorado Springs, CO | [Broadmoor World Arena](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 2:30 p.m., 7:30 p.m. (MT) | 4:30 p.m., 9:30 p.m. |
-| Tue., Nov. 24 | Wilkes-Barre, PA | [Mohegan Arena at Casey Plaza](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 7:30 p.m. | 7:30 p.m. |
-| Tue., Nov. 24 | Salt Lake City, UT | [Delta Center](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 3 p.m., 7:30 p.m. (MT) | 5 p.m., 9:30 p.m. |
-| Fri., Nov. 27 | Manchester, NH | [SNHU Arena](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 2:30 p.m., 7:30 p.m. | 2:30 p.m., 7:30 p.m. |
-| Fri., Nov. 27 | Boise, ID | [ExtraMile Arena](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 2 p.m., 7 p.m. (MT) | 4 p.m., 9 p.m. |
-| Sat., Nov. 28 | Worcester, MA | [DCU Center](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 3 p.m., 7:30 p.m. | 3 p.m., 7:30 p.m. |
-| Sat., Nov. 28 | Portland, OR | [Moda Center](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 3:30 p.m., 8 p.m. (PT) | 6:30 p.m., 11 p.m. |
-| Sun., Nov. 29 | Uncasville, CT | [Mohegan Sun Arena](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 3 p.m., 8 p.m. | 3 p.m., 8 p.m. |
-| Sun., Nov. 29 | Seattle, WA | [Climate Pledge Arena](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 3 p.m., 7:30 p.m. (PT) | 6 p.m., 10:30 p.m. |
-| Wed., Dec. 2 | Nashville, TN | [Bridgestone Arena](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 7:30 p.m. (CT) | 8:30 p.m. |
-| Wed., Dec. 2 | Sacramento, CA | [Golden 1 Center](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 3 p.m., 7:30 p.m. (PT) | 6 p.m., 10:30 p.m. |
 | Thu., Dec. 3 | Charleston, WV | [Charleston Coliseum](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 7:30 p.m. | 7:30 p.m. |
 | Thu., Dec. 3 | Fresno, CA | [Save Mart Center](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 7 p.m. (PT) | 10 p.m. |
 | Fri., Dec. 4 | Toledo, OH | [Huntington Center](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 3 p.m., 7:30 p.m. | 3 p.m., 7:30 p.m. |
@@ -199,7 +181,7 @@ Local times are as listed. The ET column adds one hour for Central Time (CT), tw
 | Sat., Dec. 5 | Ontario, CA | [Toyota Arena](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 3 p.m., 7:30 p.m. (PT) | 6 p.m., 10:30 p.m. |
 | Sun., Dec. 6 | Grand Rapids, MI | [Van Andel Arena](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 3 p.m., 7:30 p.m. | 3 p.m., 7:30 p.m. |
 | Sun., Dec. 6 | Phoenix, AZ | [Mortgage Matchup Center](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 3 p.m., 7:30 p.m. (MST) | 5 p.m., 9:30 p.m. |
-| Wed., Dec. 9 | Allentown, PA | [PPL Center](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 7:30 p.m. | 7:30 p.m. |
+| Wed., Dec. 9 | Allentown, PA | [Pennsylvania Power and Light (PPL) Center](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 7:30 p.m. | 7:30 p.m. |
 | Wed., Dec. 9 | Austin, TX | [Moody Center](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 7 p.m. (CT) | 8 p.m. |
 | Thu., Dec. 10 | Raleigh, NC | [Lenovo Center](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 7:30 p.m. | 7:30 p.m. |
 | Thu., Dec. 10 | Bossier City, LA | [Brookshire Grocery Arena](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 7 p.m. (CT) | 8 p.m. |
@@ -210,8 +192,8 @@ Local times are as listed. The ET column adds one hour for Central Time (CT), tw
 | Sun., Dec. 13 | Atlanta, GA | [Gas South Arena](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 3 p.m., 7:30 p.m. | 3 p.m., 7:30 p.m. |
 | Sun., Dec. 13 | Dallas, TX | [American Airlines Center](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 3 p.m., 7:30 p.m. (CT) | 4 p.m., 8:30 p.m. |
 | Wed., Dec. 16 | Charlottesville, VA | [John Paul Jones Arena](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 7:30 p.m. | 7:30 p.m. |
-| Wed., Dec. 16 | Birmingham, AL | [Legacy Arena at the BJCC](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 7 p.m. (CT) | 8 p.m. |
-| Thu., Dec. 17 | Albany, NY | [MVP Arena](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 7:30 p.m. | 7:30 p.m. |
+| Wed., Dec. 16 | Birmingham, AL | [Legacy Arena at the Birmingham-Jefferson Convention Complex (BJCC)](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 7 p.m. (CT) | 8 p.m. |
+| Thu., Dec. 17 | Albany, NY | [Mohawk Valley Physicians' Health Plan (MVP) Arena](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 7:30 p.m. | 7:30 p.m. |
 | Thu., Dec. 17 | Jacksonville, FL | [VyStar Veterans Memorial Arena](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 7 p.m. | 7 p.m. |
 | Fri., Dec. 18 | Hershey, PA | [Giant Center](https://stories.hersheypa.com/trans-siberian-orchestra-30th-anniversary-tour-to-play-giant-center-in-dec-2026/) | 3 p.m., 7:30 p.m. | 3 p.m., 7:30 p.m. |
 | Fri., Dec. 18 | Sunrise, FL | [Amerant Bank Arena](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 7 p.m. | 7 p.m. |
@@ -231,6 +213,33 @@ Local times are as listed. The ET column adds one hour for Central Time (CT), tw
 | Tue., Dec. 29 | Kansas City, MO | [T-Mobile Center](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 3 p.m., 7:30 p.m. (CT) | 4 p.m., 8:30 p.m. |
 | Wed., Dec. 30 | Buffalo, NY | [KeyBank Center](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 3 p.m., 7:30 p.m. | 3 p.m., 7:30 p.m. |
 | Wed., Dec. 30 | St. Louis, MO | [Enterprise Center](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 3 p.m., 7:30 p.m. (CT) | 4 p.m., 8:30 p.m. |
+
+## Which Trans-Siberian Orchestra 2026 shows have already played?
+
+Sixteen cities played from Nov. 19 to Dec. 2, 2026.
+
+| Date | City | Venue | Local times | ET |
+|---|---|---|---|---|
+| Thu., Nov. 19 | Green Bay, WI | [Resch Center](https://www.reschcomplex.com/events/detail/trans-siberian-orchestra-4) | 2:30 p.m., 7:30 p.m. (CT) | 3:30 p.m., 8:30 p.m. |
+| Thu., Nov. 19 | Council Bluffs, IA | [Mid-America Center](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 7 p.m. (CT) | 8 p.m. |
+| Sat., Nov. 21 | Cincinnati, OH | [Heritage Bank Center](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 3 p.m., 7:30 p.m. | 3 p.m., 7:30 p.m. |
+| Sat., Nov. 21 | Denver, CO | [Ball Arena](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 3 p.m., 7:30 p.m. (MT) | 5 p.m., 9:30 p.m. |
+| Sun., Nov. 22 | Youngstown, OH | [Covelli Centre](https://covellicentre.com/2026/09/trans-siberian-orchestra-announces-30th-anniversary-winter-tour/) | 2:30 p.m., 7:30 p.m. | 2:30 p.m., 7:30 p.m. |
+| Sun., Nov. 22 | Colorado Springs, CO | [Broadmoor World Arena](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 2:30 p.m., 7:30 p.m. (MT) | 4:30 p.m., 9:30 p.m. |
+| Tue., Nov. 24 | Wilkes-Barre, PA | [Mohegan Arena at Casey Plaza](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 7:30 p.m. | 7:30 p.m. |
+| Tue., Nov. 24 | Salt Lake City, UT | [Delta Center](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 3 p.m., 7:30 p.m. (MT) | 5 p.m., 9:30 p.m. |
+| Fri., Nov. 27 | Manchester, NH | [Southern New Hampshire University (SNHU) Arena](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 2:30 p.m., 7:30 p.m. | 2:30 p.m., 7:30 p.m. |
+| Fri., Nov. 27 | Boise, ID | [ExtraMile Arena](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 2 p.m., 7 p.m. (MT) | 4 p.m., 9 p.m. |
+| Sat., Nov. 28 | Worcester, MA | [Digital Federal Credit Union (DCU) Center](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 3 p.m., 7:30 p.m. | 3 p.m., 7:30 p.m. |
+| Sat., Nov. 28 | Portland, OR | [Moda Center](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 3:30 p.m., 8 p.m. (PT) | 6:30 p.m., 11 p.m. |
+| Sun., Nov. 29 | Uncasville, CT | [Mohegan Sun Arena](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 3 p.m., 8 p.m. | 3 p.m., 8 p.m. |
+| Sun., Nov. 29 | Seattle, WA | [Climate Pledge Arena](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 3 p.m., 7:30 p.m. (PT) | 6 p.m., 10:30 p.m. |
+| Wed., Dec. 2 | Nashville, TN | [Bridgestone Arena](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 7:30 p.m. (CT) | 8:30 p.m. |
+| Wed., Dec. 2 | Sacramento, CA | [Golden 1 Center](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) | 3 p.m., 7:30 p.m. (PT) | 6 p.m., 10:30 p.m. |
+
+TSO's tour page loads its dates by script, so the dates and times below come from the full lists that [Ultimate Classic Rock](https://www.ultimateclassicrock.com/trans-siberian-orchestra-winter-tour-2026/) and [Blabbermouth.net](https://blabbermouth.net/news/trans-siberian-orchestra-announces-30th-anniversary-tour-for-november-december-2026) both published on Sept. 9, 2026. The two lists agree on all 56 cities, venues and times. Venue releases dated Sept. 9 from the Covelli Centre, Target Center and Rocket Arena announced the tour, which venues billed as the 30th anniversary winter tour. Each venue name links to the Ultimate Classic Rock list, except six that link to a page from the venue or the Hershey Harrisburg Regional Visitors Bureau that confirms its own row.
+
+Local times are as listed. The ET column adds one hour for Central Time (CT), two for Mountain Time (MT) and three for Pacific Time (PT). Phoenix is on Mountain Standard Time (MST) in December, two hours behind ET. Toronto is on ET. City names follow the way the sources print them. Several arenas carry a sponsor's initials. Southern New Hampshire University (SNHU) names the Manchester arena and Digital Federal Credit Union (DCU) the Worcester one; Allentown's takes the initials of the utility once called Pennsylvania Power and Light (PPL), and Albany's those of a health insurer that began as Mohawk Valley Physicians' Health Plan (MVP). Birmingham's Legacy Arena is part of the Birmingham-Jefferson Convention Complex (BJCC).
 
 Source: Ultimate Classic Rock and Blabbermouth.net, Sept. 9, 2026; venue pages where linked. Times can change, so check the venue's event page before you go.
 
