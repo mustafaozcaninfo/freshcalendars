@@ -2,7 +2,7 @@
 title: "GST Payment Dates 2027: CGEB Pays Jan. 5, April 5, July 5, Oct. 5"
 description: "The Canada Groceries and Essentials Benefit pays Tue., Jan. 5, 2027. All four 2027 dates with weekdays, the maximums to June 2027 and a printable."
 type: news
-publishedAt: "2026-12-03T06:52:00-05:00"
+publishedAt: "2026-12-03T07:48:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["GST payment dates 2027", "CGEB payment dates 2027", "GST credit January 2027", "Canada Groceries and Essentials Benefit payment dates"]
@@ -22,7 +22,7 @@ assets:
     description: "One-page printable of the four 2027 Canada Groceries and Essentials Benefit payment dates, with the benefit period and tax return each payment belongs to."
     alt: "Printable list of the four 2027 Canada Groceries and Essentials Benefit payment dates with weekdays and benefit periods"
     data:
-      target: { date: "2027-10-05", label: "Last 2027 CGEB payment" }
+      target: { date: "2027-10-05", label: "Oct. 5, 2027 CGEB payment" }
       columns: ["Benefit period", "Tax return used"]
       rows:
         - { date: "2027-01-05", cells: { "Benefit period": "July 2026 to June 2027", "Tax return used": "2025" }, src: 1, quote: "January 5, 2027" }
