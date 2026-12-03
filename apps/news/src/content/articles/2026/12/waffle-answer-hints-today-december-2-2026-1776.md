@@ -32,7 +32,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [waffle-answer-hints-today-december-1-2026-1775, wordle-hint-answer-today-december-2-2026-1992, nyt-connections-hints-answers-december-2-2026-1270]
+related: [waffle-answer-hints-today-december-1-2026-1775, wordle-hint-answer-today-december-2-2026-1992, waffle-answer-hints-today-december-3-2026-1777]
 draft: false
 ---
 **Waffle (wafflegame.net) puzzle #1776, the Wednesday, Dec. 2, 2026 board, opens with 7 of its 21 tiles already on the right square.** Six clues come first, then a count of what each word lacks. The words and the swap route sit in the marked last section.
