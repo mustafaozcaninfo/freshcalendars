@@ -3,6 +3,7 @@ title: "Green Monday 2026: Dec. 14, Plus Super Saturday on Dec. 19"
 description: "Green Monday 2026 is Monday, Dec. 14, and Super Saturday is Dec. 19. A day-count table to Christmas and a printable December 2026 shopping calendar."
 type: explainer
 publishedAt: "2026-10-30T15:50:00-04:00"
+updatedAt: "2026-12-02T19:30:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["green monday 2026", "super saturday 2026", "when is green monday", "december shopping dates 2026"]
@@ -40,6 +41,10 @@ sources:
     url: "https://nrf.com/media-center/press-releases/a-record-159-million-consumers-expected-to-shop-on-super-saturday"
     publisher: "National Retail Federation"
     date: "2025-12-15"
+  - title: "Record 219.7 Million Consumers Shop Over Thanksgiving Holiday Weekend"
+    url: "https://nrf.com/media-center/press-releases/record-219-7-million-consumers-shop-over-thanksgiving-holiday-weekend"
+    publisher: "National Retail Federation"
+    date: "2026-12-01"
   - title: "NRF forecasts 2026 holiday sales growth as consumers remain resilient"
     url: "https://nrf.com/media-center/press-releases/nrf-forecasts-2026-holiday-sales-growth-as-consumers-remain-resilient"
     publisher: "National Retail Federation"
@@ -48,6 +53,10 @@ sources:
     url: "https://corporate.walmart.com/news/2025/12/09/walmart-gives-last-minute-shoppers-more-time-to-order-gifts"
     publisher: "Walmart"
     date: "2025-12-09"
+  - title: "When should I order from Walmart for delivery before Christmas 2026?"
+    url: "https://corporate.walmart.com/askwalmart/when-should-i-order-from-walmart-for-delivery-before-christmas-2026"
+    publisher: "Walmart"
+    date: "2026-12-02"
   - title: "UK bank holidays"
     url: "https://www.gov.uk/bank-holidays"
     publisher: "GOV.UK"
@@ -123,13 +132,15 @@ Super Saturday is the last Saturday before Christmas. In 2026 that is Dec. 19. N
 
 For last year, the NRF said on Dec. 15, 2025 that an estimated 158.9 million consumers planned to shop on the last Saturday before Christmas, up from 157.2 million in 2024. Of those, 71.6 million (45%) planned to shop both in store and online. Those figures describe Super Saturday 2025, on Dec. 20, 2025.
 
+For the 2026 season so far, the NRF said on Dec. 1, 2026 that a record 219.7 million consumers shopped during the five-day Thanksgiving holiday weekend, passing the previous record of 202.9 million set last year. That is a five-day Thanksgiving-to-Cyber-Monday total, not a Super Saturday number. The NRF also said Cyber Monday was the second-most popular day for online shopping, with 69.1 million consumers shopping online.
+
 ## What is the NRF forecast for the 2026 holiday season?
 
 On Oct. 15, 2026, the NRF forecast that November and December retail sales will grow 4.2% over 2025 to a total of $1.013 trillion. The NRF defines the season as Nov. 1 through Dec. 31.
 
 ## What are the last-minute order deadlines?
 
-Carrier cutoffs for Christmas are in our [USPS holiday shipping deadlines](/news/usps-holiday-shipping-deadlines-2026/) and [FedEx and UPS deadlines](/news/fedex-ups-holiday-shipping-deadlines-2026-christmas/) stories. Walmart has not announced its 2026 cutoffs. In 2025, Walmart said standard orders placed by 12:30 p.m. local time on Dec. 23 would arrive by Christmas, and Express orders were open until 5 p.m. local time on Dec. 24. Check Walmart's site for the 2026 times.
+Carrier cutoffs for Christmas are in our [USPS holiday shipping deadlines](/news/usps-holiday-shipping-deadlines-2026/) and [FedEx and UPS deadlines](/news/fedex-ups-holiday-shipping-deadlines-2026-christmas/) stories. Walmart has not announced its 2026 cutoffs. In 2025, Walmart said standard orders placed by 12:30 p.m. local time on Dec. 23 would arrive by Christmas. Express Delivery orders were open until 5 p.m. local time on Dec. 24, and same-day pickup and delivery orders until 12 p.m. local time on Dec. 24. Walmart's 2026 page says it does not guarantee delivery by Friday, Dec. 25, 2026. Check Walmart's site for the 2026 times.
 
 Store hours on Dec. 24 and 25 are in our [Christmas Eve and Christmas Day store hours](/news/christmas-eve-christmas-day-2026-store-hours/) story.
 
