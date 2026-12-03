@@ -74,7 +74,7 @@ internalLinks:
     label: "When is Black Friday?"
   - href: "/when-is/thanksgiving/"
     label: "When is Thanksgiving?"
-related: [black-friday-2026-store-hours-walmart-target-best-buy, when-does-black-friday-end-2026-sale-end-dates-by-store, macys-thanksgiving-day-parade-2026-start-time-route-tv-balloons]
+related: [black-friday-2026-store-hours-walmart-target-best-buy, is-macys-open-christmas-day-2026-christmas-eve-hours, macys-thanksgiving-day-parade-2026-start-time-route-tv-balloons]
 downloads:
   - group: "Macy's Thanksgiving and Black Friday 2026 Hours printables"
     title: "Macy's Thanksgiving and Black Friday 2026 Hours"
