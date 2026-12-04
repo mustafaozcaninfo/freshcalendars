@@ -130,6 +130,8 @@ draft: false
 
 Start times are the ones printed above. Listed end times: Decatur 4:30 to 5:30 p.m., Krog Street 6 to 7 p.m., the MJCCA 5 to 6 p.m., Ner Tamid 5 to 6:30 p.m., Etz Chaim and Kol Emeth 5:45 to 6:15 p.m., Acworth 6 to 7 p.m., Kennesaw 6 to 7 p.m. Vinings Jubilee's 5:30 p.m. start is on Atlanta on the Cheap, and the Atlanta Jewish Times calendar lists it as 5:30 to 6:30 p.m. Counting Dec. 4 as the first night, the lightings fall on the 3rd night (Dec. 6) through the 6th night (Dec. 9). That night count is ours.
 
+Counting Friday, Dec. 4 as the first night, Monday, Dec. 7 is the 4th night of Hanukkah and Tuesday, Dec. 8 the 5th.
+
 The printable below carries all nine rows with a box to tick each one.
 
 ## Marietta Square menorah lighting 2026: which date is right?
@@ -170,6 +172,6 @@ These lightings appear only in the newspaper's "2026 Chanukah Events Calendar" (
 
 Chabad Intown's own page for Ponce City Market gives the date only, not a time.
 
-## What is not confirmed?
+## Which Atlanta menorah lightings are not confirmed?
 
 No 2026 menorah lighting turned up for Centennial Olympic Park, Atlantic Station, Avalon, Lenox, The Battery, City Springs or the Georgia State Capitol, and none is confirmed here. Discover Atlanta's page could not be read. For the holiday's dates and candle-lighting times, see the [Hanukkah 2026 dates story](/news/hanukkah-2026-dates-calendar/); the [dreidel rules card](/news/how-to-play-dreidel-rules-printable-hanukkah-2026/) helps at home, and the [Union Square menorah lighting schedule](/news/union-square-menorah-lighting-2026-schedule-december-4-11/) covers New York. The [December 2026 printable calendar](/december-calendars.html) and the [2026 holidays list](/holidays/) show the rest of the month.
