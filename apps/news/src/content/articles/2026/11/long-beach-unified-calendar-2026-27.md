@@ -1,6 +1,6 @@
 ---
-title: "LBUSD Calendar 2026-27: Winter Break Dec. 21-Jan. 1, Last Day June 10"
-description: "Long Beach Unified School District 2026-27: winter break Dec. 21-Jan. 1, spring break April 5-9, last day June 10. Every no-school day by weekday."
+title: "LBUSD Calendar 2026-27 (Long Beach): Winter Break Dec. 21-Jan. 1, PDF"
+description: "Long Beach Unified (LBUSD) calendar 2026-27: winter break Dec. 21-Jan. 1, spring break April 5-9, last day June 10. Every day off plus a printable PDF."
 type: news
 publishedAt: "2026-11-09T21:19:00-05:00"
 updatedAt: "2026-11-09T21:19:00-05:00"
@@ -98,7 +98,7 @@ downloads:
 draft: false
 ---
 
-**Long Beach Unified School District (LBUSD) in Long Beach, California has no school for students from Monday, Dec. 21, 2026 through Friday, Jan. 1, 2027, and the last day of school is Thursday, June 10, 2027**, according to its "2026-2027 School Calendar." Spring break is April 5-9, 2027. The story lists every no-school weekday with the district's own label, compares the dates with three other California districts, and offers a printable school-year calendar.
+**Long Beach Unified School District (LBUSD) in Long Beach, California has no school for students from Monday, Dec. 21, 2026 through Friday, Jan. 1, 2027, and the last day of school is Thursday, June 10, 2027**, according to its "2026-2027 School Calendar." Spring break is April 5-9, 2027. [Download the printable Long Beach Unified 2026-27 calendar (PDF)](/news/downloads/long-beach-unified-2026-27/long-beach-unified-calendar-2026-27.pdf).
 
 ## Long Beach Unified no-school days in 2026-27
 
