@@ -103,7 +103,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/holidays/"
     label: "2026 holidays list"
-related: [hanukkah-2026-dates-calendar, brooklyn-grand-army-plaza-menorah-2026-lighting-times, union-square-menorah-lighting-2026-schedule-december-4-11]
+related: [hanukkah-2026-dates-calendar, brooklyn-grand-army-plaza-menorah-2026-lighting-times, menorah-lightings-canada-2026-toronto-ottawa-vancouver]
 draft: false
 ---
 

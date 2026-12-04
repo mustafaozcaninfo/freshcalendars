@@ -1,0 +1,22 @@
+{
+  "ref": "commons:File:Skating Rink.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Skating Rink",
+  "page": "https://commons.wikimedia.org/wiki/File:Skating_Rink.jpg",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Skating_Rink.jpg",
+  "width": 1800,
+  "height": 1200,
+  "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Skating%20Rink.jpg?width=640",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "author": "John Vetterli",
+  "authorUrl": "https://www.flickr.com/photos/51824383@N00",
+  "ok": true,
+  "slug": "menorah-lightings-canada-2026-toronto-ottawa-vancouver",
+  "fetchedAt": "2026-12-04T05:42:12.075Z",
+  "original": "1800×1200",
+  "output": "1800×1013",
+  "cropped": true,
+  "credit": "Photo: John Vetterli / Wikimedia Commons, cropped, edited",
+  "overlay": true
+}
