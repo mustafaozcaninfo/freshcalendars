@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T09:13:46.708Z",
+ "generatedAt": "2026-12-04T17:56:46.810Z",
  "site": "sc-domain:freshcalendars.com",
  "windows": [
   {
@@ -135,7 +135,7 @@
  "gate": [
   {
    "rule": "At least 60% of /news/ URLs published 7 to 21 days ago are indexed",
-   "value": "85% (60 of 71 sampled)",
+   "value": "87% (60 of 69 sampled)",
    "pass": true
   },
   {
@@ -2485,10 +2485,16 @@
   ]
  },
  "indexed": {
-  "checked": 71,
+  "checked": 69,
   "sampled": 90,
   "indexed": 60,
   "notIndexed": [
+   {
+    "url": "https://freshcalendars.com/news/nyt-midi-crossword-answers-november-15-2026/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 20
+   },
    {
     "url": "https://freshcalendars.com/news/nyt-connections-sports-edition-hints-answers-november-15-2026-783/",
     "status": "not indexed",
@@ -2496,69 +2502,51 @@
     "age": 19
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-midi-crossword-answers-november-16-2026/",
+    "url": "https://freshcalendars.com/news/nyt-spelling-bee-hints-answers-november-17-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
-    "age": 18
+    "age": 19
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-pips-hints-answers-november-17-2026/",
-    "status": "not indexed",
-    "state": "Excluded by ‘noindex’ tag",
-    "age": 18
-   },
-   {
-    "url": "https://freshcalendars.com/news/nyt-strands-hints-answers-november-18-2026-990/",
+    "url": "https://freshcalendars.com/news/nyt-connections-sports-edition-hints-answers-november-17-2026-785/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 17
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-mini-crossword-answers-november-18-2026/",
+    "url": "https://freshcalendars.com/news/wordle-hint-answer-today-november-19-2026-1979/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 17
+   },
+   {
+    "url": "https://freshcalendars.com/news/nyt-connections-sports-edition-hints-answers-november-18-2026-786/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 16
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-strands-hints-answers-november-19-2026-991/",
+    "url": "https://freshcalendars.com/news/nyt-crossword-answers-november-19-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 16
    },
    {
-    "url": "https://freshcalendars.com/news/blossom-word-game-answers-november-18-2026/",
+    "url": "https://freshcalendars.com/news/nyt-crossword-answers-november-21-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
-    "age": 16
+    "age": 14
    },
    {
-    "url": "https://freshcalendars.com/news/contexto-answer-hints-november-20-2026-1524/",
-    "status": "not indexed",
-    "state": "Excluded by ‘noindex’ tag",
-    "age": 15
-   },
-   {
-    "url": "https://freshcalendars.com/news/blossom-word-game-answers-november-19-2026/",
-    "status": "not indexed",
-    "state": "Excluded by ‘noindex’ tag",
-    "age": 15
-   },
-   {
-    "url": "https://freshcalendars.com/news/contexto-answer-hints-november-22-2026-1526/",
+    "url": "https://freshcalendars.com/news/blossom-word-game-answers-november-21-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 13
-   },
-   {
-    "url": "https://freshcalendars.com/news/nyt-crossword-answers-november-22-2026/",
-    "status": "not indexed",
-    "state": "Excluded by ‘noindex’ tag",
-    "age": 12
    }
   ],
   "states": {
-   "Submitted and indexed": 79,
-   "Excluded by ‘noindex’ tag": 11
+   "Submitted and indexed": 81,
+   "Excluded by ‘noindex’ tag": 9
   },
   "unknown": 0
  },
