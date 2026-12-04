@@ -1,6 +1,6 @@
 ---
 title: "Chanukah on the Square 2026: Trafalgar Square Menorah Dec. 4-12"
-description: "The Trafalgar Square menorah is on display Dec. 4-12, 2026, per London City Hall. Night-by-night table, printable, 2025 ChanukahLIVE! time as last year."
+description: "The Trafalgar Square menorah is on display Dec. 4-12, 2026, per London City Hall. Night-by-night table, printable, 2025 ChanukahLIVE time as last year."
 type: news
 publishedAt: "2026-12-03T18:40:00-05:00"
 updatedAt: "2026-12-03T18:40:00-05:00"
@@ -30,7 +30,7 @@ assets:
     group: chanukah-on-the-square-2026
     title: "Chanukah on the Square 2026, Trafalgar Square, Dec. 4-12"
     subtitle: "Eight nights of Hanukkah with the menorah on display in London; lighting times not yet announced"
-    note: "Source: London City Hall (Greater London Authority), Chanukah on the Square 2026, read Dec. 3, 2026; Chabad.org for the Hanukkah dates. The ChanukahLIVE! time and nightly lighting times are not yet announced."
+    note: "Source: London City Hall (Greater London Authority), Chanukah on the Square 2026, read Dec. 3, 2026; Chabad.org for the Hanukkah dates. The ChanukahLIVE time and nightly lighting times are not yet announced."
     description: "Printable Chanukah on the Square 2026 sheet: the eight nights of Hanukkah from Dec. 4 to Dec. 12 with the Trafalgar Square menorah on display in London."
     alt: "Printable sheet of the eight nights of Hanukkah, Dec. 4 to Dec. 12, 2026, with the Trafalgar Square menorah on display in London"
     data:
@@ -49,9 +49,9 @@ assets:
         - { cells: { night: "7th", date: "Thu., Dec. 10", candles: "7", display: "On display" }, src: 1, quote: "menorah will be on display from 4 to 12 December 2026" }
         - { cells: { night: "8th", date: "Fri., Dec. 11", candles: "8, before Shabbat begins", display: "On display" }, src: 1, quote: "menorah will be on display from 4 to 12 December 2026" }
         - { cells: { night: "Last day", date: "Sat., Dec. 12", candles: "None", display: "On display" }, src: 1, quote: "menorah will be on display from 4 to 12 December 2026" }
-      note: "ChanukahLIVE! 2026 date and time: not yet announced. Nightly lighting times: not yet announced."
+      note: "ChanukahLIVE 2026 date and time: not yet announced. Nightly lighting times: not yet announced."
       unconfirmed:
-        - { label: "ChanukahLIVE! 2026 date and time", why: "London City Hall had not posted them as of Dec. 3, 2026" }
+        - { label: "ChanukahLIVE 2026 date and time", why: "London City Hall had not posted them as of Dec. 3, 2026" }
         - { label: "Nightly lighting times in Trafalgar Square", why: "London City Hall had not posted them as of Dec. 3, 2026" }
 downloads:
   - group: "Chanukah on the Square 2026 printables"
@@ -72,7 +72,7 @@ downloads:
     pages: 1
 summary:
   - "London City Hall says the Trafalgar Square menorah is on display from Fri., Dec. 4 to Sat., Dec. 12, 2026, as Chanukah celebrations return to the square."
-  - "The 2026 ChanukahLIVE! date and time and the nightly lighting times are not yet announced; in 2025 ChanukahLIVE! was on Dec. 16, 5 p.m. to 6:30 p.m."
+  - "The 2026 ChanukahLIVE date and time and the nightly lighting times are not yet announced; in 2025 ChanukahLIVE was on Dec. 16, 5 p.m. to 6:30 p.m."
   - "Hanukkah 2026 begins on the evening of Fri., Dec. 4 and runs through Sat., Dec. 12, according to Chabad.org."
   - "Islington Green hosts a separate public lighting on Sun., Dec. 6, 4 to 6 p.m., according to Islington Now and Chabad Islington."
 faq:
@@ -82,8 +82,8 @@ faq:
     a: "Not yet announced. London City Hall's page gives display dates only, not a lighting time."
   - q: "Where is the menorah?"
     a: "In Trafalgar Square, Westminster, London, WC2N 5DN, according to London City Hall."
-  - q: "What was the 2025 ChanukahLIVE! time?"
-    a: "In 2025, ChanukahLIVE! was on Dec. 16, from 5 p.m. to 6:30 p.m., according to London City Hall's 2025 page. The 2026 time is not yet announced."
+  - q: "What was the 2025 ChanukahLIVE time?"
+    a: "In 2025, ChanukahLIVE was on Dec. 16, from 5 p.m. to 6:30 p.m., according to London City Hall's 2025 page. The 2026 time is not yet announced."
 sources:
   - title: "Chanukah on the Square 2026 | London City Hall"
     url: "https://www.london.gov.uk/events/chanukah-square-2026"
@@ -103,11 +103,11 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/holidays/"
     label: "2026 holidays list"
-related: [hanukkah-2026-dates-calendar, how-to-play-dreidel-rules-printable-hanukkah-2026, union-square-menorah-lighting-2026-schedule-december-4-11]
+related: [hanukkah-2026-dates-calendar, brooklyn-grand-army-plaza-menorah-2026-lighting-times, union-square-menorah-lighting-2026-schedule-december-4-11]
 draft: false
 ---
 
-**London City Hall says the Trafalgar Square menorah is on display from Friday, Dec. 4 to Saturday, Dec. 12, 2026, as Chanukah celebrations return to the square.** The 2026 ChanukahLIVE! date and time and the nightly lighting times are not yet announced.
+**London City Hall says the Trafalgar Square menorah is on display from Friday, Dec. 4 to Saturday, Dec. 12, 2026, as Chanukah celebrations return to the square.** The 2026 ChanukahLIVE date and time and the nightly lighting times are not yet announced.
 
 ## Chanukah on the Square 2026, night by night
 
@@ -123,13 +123,13 @@ draft: false
 | 8th | Fri., Dec. 11 | 8, before Shabbat begins | On display |
 | Last day | Sat., Dec. 12 | None | On display, last day |
 
-Hanukkah begins on Friday evening, Dec. 4 and continues through Saturday, Dec. 12, according to Chabad.org. The candle counts are our night-by-night list; the display dates come from London City Hall. The printable below carries the same nine rows and a note that the ChanukahLIVE! time is not yet announced.
+Hanukkah begins on Friday evening, Dec. 4 and continues through Saturday, Dec. 12, according to Chabad.org. The candle counts are our night-by-night list; the display dates come from London City Hall. The printable below carries the same nine rows and a note that the ChanukahLIVE time is not yet announced.
 
-## When is ChanukahLIVE! in 2026?
+## When is ChanukahLIVE in 2026?
 
-Not yet announced. London City Hall's 2026 page gives the display dates and the venue but no lighting time, and does not mention ChanukahLIVE!. The Jewish Leadership Council, a co-organiser with City Hall in past years, has not posted 2026 details.
+Not yet announced. London City Hall's 2026 page gives the display dates and the venue but no lighting time, and does not mention ChanukahLIVE. The Jewish Leadership Council, a co-organiser with City Hall in past years, has not posted 2026 details.
 
-In 2025, the menorah was on display from Dec. 14 to Dec. 22, and ChanukahLIVE! was on Dec. 16, 2025, from 5 p.m. to 6:30 p.m., according to City Hall's 2025 page. Those are last year's details, not 2026's.
+In 2025, the menorah was on display from Dec. 14 to Dec. 22, and ChanukahLIVE was on Dec. 16, 2025, from 5 p.m. to 6:30 p.m., according to City Hall's 2025 page. Those are last year's details, not 2026's.
 
 ## Where is the Trafalgar Square menorah?
 

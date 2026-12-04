@@ -111,7 +111,7 @@ internalLinks:
     label: "When is Christmas Eve?"
   - href: "/when-is/new-years-eve/"
     label: "When is New Year's Eve?"
-related: [sainsburys-christmas-opening-hours-2026-boxing-day, tesco-christmas-opening-hours-2026-boxing-day, royal-mail-last-posting-dates-christmas-2026-second-class-18-december]
+related: [sainsburys-christmas-opening-hours-2026-boxing-day, tesco-christmas-opening-hours-2026-boxing-day, co-op-christmas-opening-hours-2026-boxing-day]
 downloads:
   - group: "Boots Christmas Hours 2026-27 printables"
     title: "Boots Christmas Hours 2026-27: Dec. 24 to Jan. 4"
