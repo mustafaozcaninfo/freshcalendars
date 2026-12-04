@@ -3,7 +3,7 @@ title: "Free Christmas Parking 2026: Rugby 21 November, Royston 23 November"
 description: "Rugby has 14 free parking days from 21 November 2026; Royston is free 23 November to 24 December. Cheltenham, Lyme Regis and Folkestone dates in a table."
 type: news
 publishedAt: "2026-11-06T12:36:00-05:00"
-updatedAt: "2026-12-03T19:45:00-05:00"
+updatedAt: "2026-12-03T19:25:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["free parking christmas 2026", "free christmas parking 2026 uk", "free parking rugby christmas 2026", "royston free parking christmas 2026", "free parking folkestone christmas 2026"]
