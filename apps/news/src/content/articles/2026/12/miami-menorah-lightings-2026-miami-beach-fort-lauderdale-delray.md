@@ -98,7 +98,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/holidays/"
     label: "2026 holidays list"
-related: [hanukkah-2026-dates-calendar, national-menorah-lighting-2026-ellipse-december-6, houston-menorah-lighting-2026-city-hall-december-6]
+related: [hanukkah-2026-dates-calendar, phoenix-menorah-lightings-2026-scottsdale-mesa-biltmore, houston-menorah-lighting-2026-city-hall-december-6]
 draft: false
 ---
 
