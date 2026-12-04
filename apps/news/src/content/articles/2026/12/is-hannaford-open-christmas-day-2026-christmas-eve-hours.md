@@ -119,7 +119,7 @@ internalLinks:
     label: "When is Christmas Day?"
   - href: "/when-is/new-years-eve/"
     label: "When is New Year's Eve?"
-related: [grocery-stores-open-christmas-day-2026-by-chain, is-stop-and-shop-open-christmas-day-2026-christmas-eve-hours, christmas-eve-christmas-day-2026-store-hours]
+related: [grocery-stores-open-christmas-day-2026-by-chain, is-stop-and-shop-open-christmas-day-2026-christmas-eve-hours, is-price-chopper-open-christmas-day-2026-christmas-eve-hours]
 downloads:
   - group: "Hannaford Christmas and New Year's Hours 2026 printables"
     title: "Hannaford Christmas and New Year's Hours 2026"
