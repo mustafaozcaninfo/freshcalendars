@@ -9,7 +9,7 @@ keywords: ["menorah lighting toronto 2026", "menorah lighting canada 2026", "van
 dateline: "Toronto"
 hero:
   src: ../../../../assets/news/menorah-lightings-canada-2026-toronto-ottawa-vancouver/menorah-lightings-canada-2026-toronto-ottawa-vancouver.webp
-  alt: "Nathan Phillips Square in Toronto at night, with the arches over the skating rink lit for the holidays and Old City Hall behind, where the Toronto menorah lighting 2026 takes place"
+  alt: "Nathan Phillips Square in Toronto at night, its rink arches lit for the holidays, where the Toronto menorah lighting 2026 takes place"
   caption: "File photo: Nathan Phillips Square, Toronto, where the City's official menorah is lit every evening of Hanukkah."
   credit: "Photo: John Vetterli / Wikimedia Commons, cropped, edited"
   license:

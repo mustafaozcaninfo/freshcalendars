@@ -31,7 +31,7 @@ assets:
     subtitle: "Delray Beach, Doral, Fort Lauderdale, North Bay Village and Miami Beach, Eastern Time"
     note: "Source: City of Miami Beach; Simon (Miami International Mall); City of Fort Lauderdale; North Bay Village; Downtown Delray Beach. Times can change, so check the organizer before you go."
     description: "Printable schedule of five South Florida menorah lightings in 2026, Dec. 6 and Dec. 8, with place, address and a column to tick each one."
-    alt: "Printable schedule of menorah lightings in Delray Beach, Doral, Fort Lauderdale, North Bay Village and Miami Beach on Dec. 6 and Dec. 8, 2026, in Eastern Time"
+    alt: "Printable schedule of five South Florida menorah lightings on Dec. 6 and Dec. 8, 2026, in Eastern Time"
     data:
       pick: "Went"
       layout: table
@@ -41,7 +41,15 @@ assets:
         - { start: "2026-12-06T18:00-05:00", title: "Fort Lauderdale menorah lighting", detail: "Las Olas Oceanside Park, 3000 E. Las Olas Blvd; 3rd night", airing: live, src: 5, quote: "Next date: Sunday, December 06, 2026 | 06:00 PM." }
         - { start: "2026-12-06T18:00-05:00", title: "North Bay Village menorah lighting", detail: "1580 Kennedy Causeway; Chabad; 3rd night", airing: live, src: 6, quote: ["Sunday, December 6, 2026", "6:00 PM"] }
         - { start: "2026-12-08T16:30-05:00", title: "Miami Beach City Hall menorah lighting", detail: "1700 Convention Center Drive; 5th night", airing: live, src: 1, quote: "Join the City of Miami Beach on Tuesday, Dec. 8 at 4:30 p.m." }
-downloads: []
+downloads:
+  - group: "South Florida Menorah Lightings 2026 Schedule printables"
+    title: "South Florida Menorah Lightings 2026 Schedule, Dec. 6-8"
+    description: "Printable schedule of five South Florida menorah lightings in 2026, Dec. 6 and Dec. 8, with place, address and a column to tick each one."
+    preview: ../../../../assets/news/miami-menorah-2026/miami-menorah-lightings-2026-schedule.png
+    alt: "Printable schedule of five South Florida menorah lightings on Dec. 6 and Dec. 8, 2026, in Eastern Time"
+    pdf: "/news/downloads/miami-menorah-2026/miami-menorah-lightings-2026-schedule.pdf"
+    png: "/news/downloads/miami-menorah-2026/miami-menorah-lightings-2026-schedule.png"
+    pages: 1
 summary:
   - "The City of Miami Beach lights its menorah outside City Hall, 1700 Convention Center Drive, on Tuesday, Dec. 8, 2026 at 4:30 p.m."
   - "Fort Lauderdale (6 p.m.), North Bay Village (6 p.m.), Doral (6-8 p.m.) and Delray Beach (5-7 p.m.) all list lightings on Sunday, Dec. 6."
