@@ -102,7 +102,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [is-tj-maxx-open-thanksgiving-2026-marshalls-homegoods-hours, are-malls-open-thanksgiving-2026-simon-mall-black-friday-hours, black-friday-2026-store-hours-walmart-target-best-buy]
+related: [is-tj-maxx-open-thanksgiving-2026-marshalls-homegoods-hours, is-burlington-open-christmas-day-2026-christmas-eve-hours]
 downloads:
   - group: "Ross printables"
     title: "Ross, dd's and Burlington Holiday Hours 2026"
