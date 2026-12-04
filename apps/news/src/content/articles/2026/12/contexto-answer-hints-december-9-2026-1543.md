@@ -1,6 +1,6 @@
 ---
 title: "Contexto #1543 Hints & Answer Today, December 9, 2026"
-description: "Contexto #1543, Wednesday, Dec. 9, 2026: three hints, the answer, the game's 30 closest words in four groups, a rank ladder and why guitar and vinyl rank far off."
+description: "Contexto #1543, Wednesday, Dec. 9, 2026: three hints, the answer, the game's 30 closest words in four groups, a rank ladder and two far-off wrong paths."
 type: explainer
 publishedAt: "2026-12-08T00:05:00-05:00"
 updatedAt: "2026-12-08T00:05:00-05:00"

@@ -1,6 +1,6 @@
 ---
 title: "NYT Pips Hints & Answers Today, December 16, 2026"
-description: "Pips for Wednesday, Dec. 16, 2026: Hard needs five zero cells, Medium has 60 valid layouts and Easy has one. Level counts, forced first moves, hints, answers."
+description: "Pips for Wednesday, Dec. 16, 2026: Hard needs five zero cells, Medium has 60 valid layouts and Easy has one. Forced first moves, hints and answers."
 type: explainer
 publishedAt: "2026-12-15T00:05:00-05:00"
 updatedAt: "2026-12-15T00:05:00-05:00"
