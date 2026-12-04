@@ -87,7 +87,7 @@ internalLinks:
     label: "When is Christmas?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [christmas-eve-christmas-day-2026-store-hours, is-tj-maxx-open-thanksgiving-2026-marshalls-homegoods-hours, is-kohls-open-christmas-day-2026-christmas-eve-hours]
+related: [christmas-eve-christmas-day-2026-store-hours, is-tj-maxx-open-thanksgiving-2026-marshalls-homegoods-hours, is-burlington-open-christmas-day-2026-christmas-eve-hours]
 downloads:
   - group: "T.J. Maxx printables"
     title: "T.J. Maxx, Marshalls, HomeGoods Christmas Hours 2026"
