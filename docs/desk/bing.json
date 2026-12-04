@@ -1,13 +1,7 @@
 {
- "generatedAt": "2026-12-03T11:29:54.453Z",
+ "generatedAt": "2026-12-04T09:14:43.296Z",
  "site": "https://freshcalendars.com/",
  "daily": [
-  {
-   "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
-   "Clicks": 3,
-   "Date": "/Date(1754179200000)/",
-   "Impressions": 5582
-  },
   {
    "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
    "Clicks": 4,
@@ -2917,6 +2911,12 @@
    "Clicks": 736,
    "Date": "/Date(1796083200000)/",
    "Impressions": 84318
+  },
+  {
+   "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+   "Clicks": 700,
+   "Date": "/Date(1796169600000)/",
+   "Impressions": 67913
   }
  ],
  "queries": [
@@ -4105,14 +4105,6 @@
    "ctr": 0.018518518518518517
   },
   {
-   "key": "nascar 2027 schedule printable",
-   "clicks": 6,
-   "impressions": 108,
-   "posW": 490,
-   "position": 4.537037037037037,
-   "ctr": 0.05555555555555555
-  },
-  {
    "key": "ny giants 2026 schedule printable",
    "clicks": 1,
    "impressions": 108,
@@ -4345,6 +4337,14 @@
    "ctr": 0.1
   },
   {
+   "key": "nascar 2027 schedule printable",
+   "clicks": 4,
+   "impressions": 79,
+   "posW": 316,
+   "position": 4,
+   "ctr": 0.05063291139240506
+  },
+  {
    "key": "what time does the grey cup start on sunday",
    "clicks": 3,
    "impressions": 77,
@@ -4409,19 +4409,19 @@
    "ctr": 0.02857142857142857
   },
   {
-   "key": "focker in law release",
-   "clicks": 1,
-   "impressions": 69,
-   "posW": 345,
-   "position": 5,
-   "ctr": 0.014492753623188406
-  },
-  {
    "key": "snl 11/14/26",
    "clicks": 1,
    "impressions": 69,
    "posW": 276,
    "position": 4,
+   "ctr": 0.014492753623188406
+  },
+  {
+   "key": "focker in law release",
+   "clicks": 1,
+   "impressions": 69,
+   "posW": 345,
+   "position": 5,
    "ctr": 0.014492753623188406
   },
   {
@@ -4489,19 +4489,19 @@
    "ctr": 0.046875
   },
   {
-   "key": "when is the day of the dead 2026",
-   "clicks": 2,
-   "impressions": 63,
-   "posW": 126,
-   "position": 2,
-   "ctr": 0.031746031746031744
-  },
-  {
    "key": "fall time change 2026 november",
    "clicks": 2,
    "impressions": 63,
    "posW": 252,
    "position": 4,
+   "ctr": 0.031746031746031744
+  },
+  {
+   "key": "when is the day of the dead 2026",
+   "clicks": 2,
+   "impressions": 63,
+   "posW": 126,
+   "position": 2,
    "ctr": 0.031746031746031744
   },
   {
@@ -4529,19 +4529,19 @@
    "ctr": 0.015873015873015872
   },
   {
-   "key": "connections november 26",
-   "clicks": 2,
-   "impressions": 63,
-   "posW": 504,
-   "position": 8,
-   "ctr": 0.031746031746031744
-  },
-  {
    "key": "meijer thanksgiving hours 2026",
    "clicks": 2,
    "impressions": 63,
    "posW": 189,
    "position": 3,
+   "ctr": 0.031746031746031744
+  },
+  {
+   "key": "connections november 26",
+   "clicks": 2,
+   "impressions": 63,
+   "posW": 504,
+   "position": 8,
    "ctr": 0.031746031746031744
   },
   {
@@ -5017,6 +5017,14 @@
    "ctr": 0.20689655172413793
   },
   {
+   "key": "2028 calendar printable free",
+   "clicks": 2,
+   "impressions": 29,
+   "posW": 145,
+   "position": 5,
+   "ctr": 0.06896551724137931
+  },
+  {
    "key": "2027 calendar week numbers",
    "clicks": 2,
    "impressions": 29,
@@ -5169,19 +5177,19 @@
    "ctr": 0.16666666666666666
   },
   {
+   "key": "federal pay calendar 2027",
+   "clicks": 2,
+   "impressions": 18,
+   "posW": 126,
+   "position": 7,
+   "ctr": 0.1111111111111111
+  },
+  {
    "key": "nfl week 9 pick sheet 2026",
    "clicks": 2,
    "impressions": 18,
    "posW": 108,
    "position": 6,
-   "ctr": 0.1111111111111111
-  },
-  {
-   "key": "tesco christmas delivery slots 2026 booking dates",
-   "clicks": 2,
-   "impressions": 18,
-   "posW": 54,
-   "position": 3,
    "ctr": 0.1111111111111111
   },
   {
@@ -5193,11 +5201,11 @@
    "ctr": 0.1111111111111111
   },
   {
-   "key": "federal pay calendar 2027",
+   "key": "tesco christmas delivery slots 2026 booking dates",
    "clicks": 2,
    "impressions": 18,
-   "posW": 126,
-   "position": 7,
+   "posW": 54,
+   "position": 3,
    "ctr": 0.1111111111111111
   },
   {
@@ -5303,14 +5311,6 @@
    "posW": 26,
    "position": 2,
    "ctr": 0.46153846153846156
-  },
-  {
-   "key": "fresno unified calendar 26-27",
-   "clicks": 3,
-   "impressions": 13,
-   "posW": 13,
-   "position": 1,
-   "ctr": 0.23076923076923078
   },
   {
    "key": "veterans day free meals restaurants",
@@ -6107,7 +6107,7 @@
    "ctr": 0.11252268602540835
   },
   {
-   "key": "https://freshcalendars.com/news/godzilla-minus-zero-release-date-imax-november-3-nationwide-november-6/",
+   "key": "https://freshcalendars.com/news/once-upon-a-farm-tractor-wheels-recall-fda-warning-2026/",
    "clicks": 7,
    "impressions": 1072,
    "posW": 7504,
@@ -6115,7 +6115,7 @@
    "ctr": 0.0065298507462686565
   },
   {
-   "key": "https://freshcalendars.com/news/once-upon-a-farm-tractor-wheels-recall-fda-warning-2026/",
+   "key": "https://freshcalendars.com/news/godzilla-minus-zero-release-date-imax-november-3-nationwide-november-6/",
    "clicks": 7,
    "impressions": 1072,
    "posW": 7504,
@@ -6803,19 +6803,19 @@
    "ctr": 0.08433734939759036
   },
   {
-   "key": "https://freshcalendars.com/news/downloads/petsmart-black-friday-2026/petsmart-black-friday-2026-offers-and-end-dates.pdf",
-   "clicks": 7,
-   "impressions": 329,
-   "posW": 1645,
-   "position": 5,
-   "ctr": 0.02127659574468085
-  },
-  {
    "key": "https://freshcalendars.com/news/streaming-black-friday-2026-deals-paramount-plus-hbo-max-peacock/",
    "clicks": 7,
    "impressions": 329,
    "posW": 1974,
    "position": 6,
+   "ctr": 0.02127659574468085
+  },
+  {
+   "key": "https://freshcalendars.com/news/downloads/petsmart-black-friday-2026/petsmart-black-friday-2026-offers-and-end-dates.pdf",
+   "clicks": 7,
+   "impressions": 329,
+   "posW": 1645,
+   "position": 5,
    "ctr": 0.02127659574468085
   },
   {
@@ -7430,24 +7430,6 @@
  "crawl": [
   {
    "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
-   "AllOtherCodes": 157,
-   "BlockedByRobotsTxt": 0,
-   "Code2xx": 2158,
-   "Code301": 127,
-   "Code302": 60,
-   "Code4xx": 25,
-   "Code5xx": 2,
-   "ConnectionTimeout": 0,
-   "ContainsMalware": 0,
-   "CrawledPages": 4485,
-   "CrawlErrors": 28,
-   "Date": "/Date(1793664000000)/",
-   "DnsFailures": 0,
-   "InIndex": 2146,
-   "InLinks": 376
-  },
-  {
-   "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
    "AllOtherCodes": 353,
    "BlockedByRobotsTxt": 0,
    "Code2xx": 2893,
@@ -7967,6 +7949,24 @@
    "DnsFailures": 0,
    "InIndex": 5404,
    "InLinks": 575
+  },
+  {
+   "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+   "AllOtherCodes": 807,
+   "BlockedByRobotsTxt": 184,
+   "Code2xx": 6120,
+   "Code301": 267,
+   "Code302": 58,
+   "Code4xx": 78,
+   "Code5xx": 1,
+   "ConnectionTimeout": 0,
+   "ContainsMalware": 0,
+   "CrawledPages": 9977,
+   "CrawlErrors": 72,
+   "Date": "/Date(1796256000000)/",
+   "DnsFailures": 0,
+   "InIndex": 5493,
+   "InLinks": 600
   }
  ],
  "failed": []
