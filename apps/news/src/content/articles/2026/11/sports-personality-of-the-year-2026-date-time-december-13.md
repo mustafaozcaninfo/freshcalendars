@@ -3,6 +3,7 @@ title: "Sports Personality of the Year 2026: Sun., Dec. 13 at 5:45 p.m."
 description: "BBC Sports Personality of the Year 2026 is Sun., Dec. 13 from 5:45 p.m. GMT on BBC One: 12:45 p.m. ET, every U.S. zone, and a printable watch guide."
 type: news
 publishedAt: "2026-11-19T17:04:00-05:00"
+updatedAt: "2026-12-03T21:25:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["sports personality of the year 2026", "spoty 2026 date", "what time is sports personality of the year", "sports personality 2026 how to watch"]
@@ -59,7 +60,7 @@ summary:
   - "The BBC says the 2026 Sports Personality of the Year show is on Sunday, 13 December, live on BBC One and BBC iPlayer from 17:45 GMT, which is 12:45 p.m. Eastern Time (ET)."
   - "Stylist lists a 5.45pm to 7.15pm slot, so the show ends at 7:15 p.m. GMT, 2:15 p.m. ET; the programme takes place at MediaCity in Salford."
   - "Five of the nine awards on the night are decided by public vote, and voting for global audiences opened on Tuesday, 10 November."
-  - "The shortlist, UK voting details and the other awards' dates are not yet announced. In 2025 the show was on Thursday, Dec. 18."
+  - "The Young Sports Personality shortlist (Nov. 30) is Erin Boothman, Mia Brookes and Filip Nowacki; as of Dec. 3 the main shortlist and UK voting details are not yet announced."
 faq:
   - q: "Can viewers in the U.S. watch Sports Personality of the Year?"
     a: "The BBC has not announced a U.S. broadcast. BBC iPlayer is the BBC's own streaming service, and the BBC says the show is live on it, but no 2026 source says whether U.S. viewers can use it."
@@ -84,6 +85,14 @@ sources:
     url: "https://sports.yahoo.com/articles/bbc-sports-personality-2026-award-122717791.html"
     publisher: "BBC Sport (via Yahoo Sports)"
     date: "2026-11-18"
+  - title: "Trio shortlisted for Young Sports Personality of the Year"
+    url: "https://sports.yahoo.com/college-sports/articles/trio-shortlisted-young-sports-personality-081534723.html"
+    publisher: "BBC Sport (via Yahoo Sports)"
+    date: "2026-11-30"
+  - title: "Jersey swimmer Filip Nowacki nominated for Young Sports Personality of the Year"
+    url: "https://www.itv.com/news/channel/2026-11-30/swimmer-filip-nowacki-nominated-for-young-sports-personality-of-the-year"
+    publisher: "ITV News"
+    date: "2026-11-30"
   - title: "Rory McIlroy wins BBC Sports Personality of the Year for the first time"
     url: "https://www.irishtimes.com/sport/golf/2025/12/18/rory-mcilroy-wins-bbc-sports-personality-of-the-year-for-the-first-time"
     publisher: "The Irish Times"
@@ -154,11 +163,13 @@ The BBC's Nov. 18 award-information story says the programme "will take place at
 
 The BBC says Clare Balding, Gabby Logan and Alex Scott will again host. Nine awards are presented on the night, and "five of the nine awards to be presented on the night will be decided by public vote." The Telegraph reports that the BBC has introduced a new footballer category.
 
-Stylist's list of awards includes Helen Rollason, Young Sports Personality, Coach, Team, Lifetime Achievement, Men's Footballer, Women's Footballer (BBC World Service) and World Sport Star. The dates for the other awards are not yet announced.
+Stylist's list of awards includes Helen Rollason, Young Sports Personality, Coach, Team, Lifetime Achievement, Men's Footballer, Women's Footballer (BBC World Service) and World Sport Star. According to the BBC's award information, the Men's Footballer, World Sport Star and Team of the Year winners are announced during the live programme on Dec. 13. Coach of the Year, the Helen Rollason Award and Lifetime Achievement are announced "either in advance of, or during the live programme." The main award winner is chosen by public vote during the programme.
+
+On Nov. 30, 2026, BBC Sport, as syndicated by Yahoo Sports, announced the Young Sports Personality of the Year shortlist: Erin Boothman (cyclist), Mia Brookes (snowboarder) and Filip Nowacki (swimmer). Independent Television (ITV) News reported the same three names. The winner is named during the live show on Dec. 13.
 
 ## How does voting work and when is the shortlist out?
 
-The BBC says "voting - for global audiences - opens on Tuesday, 10 November," and that "full voting details, dates and T&Cs will be announced in due course." The 2026 shortlist, its date, and the UK phone and online voting rules and times are not yet announced.
+The BBC says "voting - for global audiences - opens on Tuesday, 10 November," and that "full voting details, dates and T&Cs will be announced in due course." As of Dec. 3, 2026, the main 2026 shortlist, its date, and the UK phone and online voting rules and times are not yet announced.
 
 For scale, last year's six-person shortlist was out by Dec. 11, 2025, Salford Now reported, a week before the Dec. 18 show. The printable lists the open items so you can fill them in.
 
