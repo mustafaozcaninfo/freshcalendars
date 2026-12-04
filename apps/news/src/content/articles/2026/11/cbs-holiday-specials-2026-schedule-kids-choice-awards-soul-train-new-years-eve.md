@@ -69,7 +69,7 @@ sources:
   - title: "STAR-STUDDED SPECIALS TAKE CENTER STAGE THIS NOVEMBER AND DECEMBER ON CBS!"
     url: "https://www.paramountpressexpress.com/paramount-plus/releases/?view=113498-star-studded-specials-take-center-stage-this-november-and-december-on-cbs"
     publisher: "CBS Entertainment (Paramount Press Express)"
-    date: "2026-11-13"
+    date: "2026-10-29"
   - title: "CBS and Paramount+ unveil trailer and first look for The JLo Show premiering Nov. 26"
     url: "https://www.paramountpressexpress.com/cbs-entertainment/shows/the-jlo-show/releases/"
     publisher: "CBS Entertainment (Paramount Press Express)"
