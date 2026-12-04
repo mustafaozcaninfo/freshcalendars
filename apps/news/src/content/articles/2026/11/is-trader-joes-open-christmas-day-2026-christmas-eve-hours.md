@@ -96,7 +96,7 @@ internalLinks:
     label: "When is Christmas Day?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [is-safeway-open-christmas-day-2026-christmas-eve-hours, christmas-eve-christmas-day-2026-store-hours, is-sprouts-open-christmas-day-2026-christmas-eve-hours]
+related: [is-safeway-open-christmas-day-2026-christmas-eve-hours, is-lidl-open-christmas-day-2026-christmas-eve-hours, is-sprouts-open-christmas-day-2026-christmas-eve-hours]
 downloads:
   - group: "Trader Joe's Christmas Hours 2026 and What 2025 Looked Like printables"
     title: "Trader Joe's Christmas Hours 2026 and What 2025 Looked Like"
