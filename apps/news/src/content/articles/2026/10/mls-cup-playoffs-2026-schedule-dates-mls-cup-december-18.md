@@ -3,7 +3,7 @@ title: "MLS Cup Playoffs 2026 Schedule: Wild Card Nov. 19, Cup Dec. 18"
 description: "The Major League Soccer (MLS) Cup playoffs 2026 start with Wild Card matches Thu., Nov. 19; MLS Cup is Fri., Dec. 18. Each round by date, TV, printable."
 type: explainer
 publishedAt: "2026-10-25T20:18:00-04:00"
-updatedAt: "2026-11-17T00:55:00-05:00"
+updatedAt: "2026-12-04T11:25:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["MLS Cup playoffs 2026 schedule", "MLS Cup 2026 date", "MLS playoffs 2026 format", "MLS Decision Day 2026"]
@@ -44,12 +44,16 @@ hero:
     authorUrl: "https://www.flickr.com/photos/65699349@N00"
 summary:
   - "Major League Soccer (MLS) lists MLS Cup presented by Audi for Fri., Dec. 18, 2026. Decision Day was Sat., Nov. 7, and all 18 playoff spots are confirmed."
-  - "The Wild Card is Thu., Nov. 19: Orlando City host FC Cincinnati at 7:30 p.m. ET (Inter&Co Stadium) and Seattle Sounders FC host Real Salt Lake at 10 p.m. ET (Lumen Field). Round One is a best-of-3 series whose Game 1s run from Sat., Nov. 21 to Tue., Nov. 24, with a Game 3 on Wed., Dec. 2 if needed; then the conference semifinals and finals follow."
-  - "MLS says every playoff match is on Apple TV; MLS Cup also airs on FOX and FOX Deportes in the U.S. and TSN and RDS in Canada, and select matches on FS1."
+  - "The Wild Card is Thu., Nov. 19: Orlando City host FC Cincinnati at 7:30 p.m. ET (Inter&Co Stadium) and Seattle Sounders FC host Real Salt Lake at 10 p.m. ET (Lumen Field). The conference semifinals are Sat., Dec. 5 (New England Revolution vs. Columbus Crew, 7:30 p.m. ET) and Sun., Dec. 6 (three matches, 12 p.m., 3:30 p.m. and 6:30 p.m. ET); the conference finals are Fri., Dec. 11 to Sat., Dec. 12, with times and venues not yet announced."
+  - "MLS says every playoff match is on Apple TV; MLS Cup also airs on FOX and FOX Deportes in the U.S. and TSN and RDS in Canada, and select matches on FS1. MLS Cup kickoff is not set: MLS lists 8 p.m. ET or 9 p.m. ET."
   - "MLS says all dates are subject to change."
 faq:
   - q: "When is MLS Cup 2026?"
     a: "MLS Cup presented by Audi is Fri., Dec. 18, 2026, according to MLS."
+  - q: "What time is MLS Cup 2026?"
+    a: "MLS lists the Dec. 18 kickoff as 8 p.m. ET or 9 p.m. ET; the time is not set yet, and the venue is not named."
+  - q: "When are the MLS conference semifinals in 2026?"
+    a: "Sat., Dec. 5 and Sun., Dec. 6, 2026: Revolution vs. Crew at 7:30 p.m. ET on Saturday, then Charlotte FC vs. FC Cincinnati (12 p.m. ET), FC Dallas vs. St. Louis City SC (3:30 p.m. ET) and Vancouver Whitecaps FC vs. San Jose Earthquakes (6:30 p.m. ET) on Sunday, per MLS."
   - q: "When is MLS Decision Day 2026?"
     a: "Decision Day was Sat., Nov. 7, 2026, per MLS. After it, MLS will observe the November FIFA international window."
   - q: "How many teams make the MLS playoffs in 2026?"
@@ -59,6 +63,18 @@ faq:
   - q: "Can the playoff dates change?"
     a: "Yes. MLS states that the dates are subject to change, so check mlssoccer.com before you plan around one."
 sources:
+  - title: "Audi 2026 MLS Cup Playoffs: Conference Semifinals matchups, schedule"
+    date: "2026-12-03"
+    url: "https://www.mlssoccer.com/playoffs/2026/news/audi-2026-mls-cup-playoffs-conference-semifinals-matchups-schedule-info-watch"
+    publisher: "Major League Soccer"
+  - title: "MLS Announces Schedule for Audi 2026 MLS Cup Playoffs Conference Semifinals"
+    date: "2026-11-30"
+    url: "https://www.mlssoccer.com/news/mls-announces-schedule-for-audi-2026-mls-cup-playoffs-conference-semifinals"
+    publisher: "Major League Soccer"
+  - title: "MLS Cup 2026 hosting scenarios: Where could the final be held?"
+    date: "2026-12-03"
+    url: "https://www.mlssoccer.com/playoffs/2026/news/mls-cup-2026-hosting-scenarios-where-could-the-final-be-held"
+    publisher: "Major League Soccer"
   - title: "Audi 2026 MLS Cup Playoffs: Round One & Wild Card matchups, schedule"
     date: "2026-11-14"
     url: "https://www.mlssoccer.com/playoffs/2026/news/audi-2026-mls-cup-playoffs-round-one-wild-card-matchups"
@@ -110,6 +126,19 @@ draft: false
 
 This page lays out each round by date with its weekday, lists the final field and the matchups, and says where the games air. A one-page printable of the timeline is below.
 
+## What is the MLS conference semifinals 2026 schedule?
+
+The four single-game conference semifinals are set for Sat., Dec. 5 and Sun., Dec. 6. Times are ET as posted by MLS on Dec. 3, 2026.
+
+| Date | Kickoff ET | Match | Stadium | TV |
+|---|---|---|---|---|
+| Sat., Dec. 5 | 7:30 p.m. | East: (3) New England Revolution vs. (7) Columbus Crew | Gillette Stadium | Apple TV |
+| Sun., Dec. 6 | 12 p.m. | East: (5) Charlotte FC vs. (9) FC Cincinnati | Bank of America Stadium | Apple TV |
+| Sun., Dec. 6 | 3:30 p.m. | West: (2) FC Dallas vs. (3) St. Louis City SC | Toyota Stadium | Apple TV, FS1, FOX Deportes |
+| Sun., Dec. 6 | 6:30 p.m. | West: (1) Vancouver Whitecaps FC vs. (4) San Jose Earthquakes | BC Place | Apple TV |
+
+Source: Major League Soccer, "Audi 2026 MLS Cup Playoffs: Conference Semifinals matchups, schedule," Dec. 3, 2026. The conference finals are Fri., Dec. 11 to Sat., Dec. 12; MLS has not yet announced their times, venues or TV. MLS Cup is Fri., Dec. 18 at 8 p.m. ET or 9 p.m. ET, with the kickoff not set and the venue not named.
+
 ## What is the MLS Cup playoffs 2026 schedule?
 
 MLS publishes one date or range for each stage. Round One is a best-of-3 series. MLS's matchup page says it begins Saturday, Nov. 21, while its key-dates page gives a window that opens Friday, Nov. 20; the posted games run from Sat., Nov. 21 to Wed., Dec. 2.
@@ -121,9 +150,9 @@ MLS publishes one date or range for each stage. Round One is a best-of-3 series.
 | Round One, Game One | Sat., Nov. 21 to Tue., Nov. 24 |
 | Round One, Game Two | Fri., Nov. 27 to Sat., Nov. 28 |
 | Round One, Game Three (if necessary) | Wed., Dec. 2 |
-| Conference Semifinals | Sat., Dec. 5 to Sun., Dec. 6 |
-| Conference Finals | Fri., Dec. 11 to Sat., Dec. 12 |
-| MLS Cup presented by Audi | Fri., Dec. 18 |
+| Conference Semifinals | Sat., Dec. 5 to Sun., Dec. 6 (times in the semifinal table above) |
+| Conference Finals | Fri., Dec. 11 to Sat., Dec. 12 (times and venues not yet announced) |
+| MLS Cup presented by Audi | Fri., Dec. 18, 8 p.m. ET or 9 p.m. ET (kickoff not set) |
 
 Source: Major League Soccer, 2026. MLS has posted the Wild Card kickoff times and the Round One game days, times, venues and TV (below); game ranges in this table come from that schedule. Mark them on the [November 2026 printable calendar](/november-calendars.html) and the [December 2026 printable calendar](/december-calendars.html).
 
@@ -193,7 +222,7 @@ MLS's matchup page says the Round One best-of-3 series begins on Saturday, Nov. 
 
 Source: Major League Soccer, "Audi 2026 MLS Cup Playoffs: Round One & Wild Card matchups, schedule," accessed Nov. 17, 2026.
 
-Round One is a best-of-3 series. Game Three is played only if it is needed, which is why MLS lists it separately, on Wed., Dec. 2. The conference semifinals and conference finals follow, and MLS Cup closes the season.
+Round One is a best-of-3 series. Game Three is played only if it is needed, which is why MLS lists it separately, on Wed., Dec. 2. The conference semifinals (table above) and conference finals follow, and MLS Cup closes the season.
 
 ## Who hosts each MLS playoff round?
 
@@ -207,7 +236,7 @@ MLS names the host rule for every round. MLS says the Round One dates were added
 | Round One, Game Three (if necessary) | Wed., Dec. 2 | The higher seed |
 | Conference Semifinals (single game) | Sat., Dec. 5 to Sun., Dec. 6 | The higher seed (single-elimination match) |
 | Conference Finals | Fri., Dec. 11 to Sat., Dec. 12 | The higher seed (single-elimination match) |
-| MLS Cup presented by Audi (primetime) | Fri., Dec. 18 | The finalist with the best regular-season record |
+| MLS Cup presented by Audi (primetime) | Fri., Dec. 18 | The finalist with the highest regular-season point total, per MLS's hosting-scenarios page |
 
 Source: Major League Soccer, 2026. MLS says all 16 Round One teams play at least one home game.
 
