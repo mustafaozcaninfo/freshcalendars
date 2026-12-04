@@ -102,7 +102,7 @@ internalLinks:
     label: "When is Christmas Day?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [christmas-eve-christmas-day-2026-store-hours, is-stop-and-shop-open-christmas-day-2026-christmas-eve-hours, is-hannaford-open-christmas-day-2026-christmas-eve-hours]
+related: [is-food-city-open-christmas-day-2026-christmas-eve-hours, is-stop-and-shop-open-christmas-day-2026-christmas-eve-hours, is-hannaford-open-christmas-day-2026-christmas-eve-hours]
 downloads:
   - group: "Food Lion Christmas Hours 2026 printables"
     title: "Food Lion Christmas Hours 2026: What Was Reported for 2025"
