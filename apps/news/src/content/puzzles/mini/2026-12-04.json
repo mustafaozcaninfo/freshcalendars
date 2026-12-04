@@ -1,0 +1,153 @@
+{
+ "publicationDate": "2026-12-04",
+ "constructors": [
+  "Joel Fagliano"
+ ],
+ "width": 5,
+ "height": 5,
+ "cells": [
+  "M",
+  "A",
+  "R",
+  "S",
+  null,
+  "W",
+  "H",
+  "E",
+  "A",
+  "T",
+  "A",
+  "E",
+  "T",
+  "N",
+  "A",
+  "H",
+  "A",
+  "I",
+  "T",
+  "I",
+  null,
+  "D",
+  "E",
+  "A",
+  "L"
+ ],
+ "clues": [
+  {
+   "direction": "Across",
+   "label": "1",
+   "text": "Planet that's home to a 25-mile-high volcano (Olympus Mons)",
+   "cells": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "5",
+   "text": "Word after whole or cracked",
+   "cells": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "7",
+   "text": "Health insurance giant",
+   "cells": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "8",
+   "text": "French-speaking Caribbean nation",
+   "cells": [
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "9",
+   "text": "\"You have an agreement!\"",
+   "cells": [
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "1",
+   "text": "Kissing sound",
+   "cells": [
+    0,
+    5,
+    10,
+    15
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "2",
+   "text": "In the future",
+   "cells": [
+    1,
+    6,
+    11,
+    16,
+    21
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "3",
+   "text": "Knot again",
+   "cells": [
+    2,
+    7,
+    12,
+    17,
+    22
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "4",
+   "text": "Nick at night?",
+   "cells": [
+    3,
+    8,
+    13,
+    18,
+    23
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "6",
+   "text": "Part of a shrimp that's often removed before eating",
+   "cells": [
+    9,
+    14,
+    19,
+    24
+   ]
+  }
+ ]
+}
