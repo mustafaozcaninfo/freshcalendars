@@ -41,7 +41,22 @@ assets:
         - { start: "2026-12-07T18:00-05:00", title: "Mel Lastman Square public menorah lighting", detail: "North York; organized by the Jewish Russian Community Centre", airing: live, src: 4, quote: ["DEC 7", "6 PM"] }
         - { start: "2026-12-07T18:30-05:00", title: "Aurora menorah lighting ceremony", detail: "Aurora Town Square, 50 Victoria St.; doors open 5 p.m.", airing: live, src: 5, quote: ["Monday, December 7, 2026", "Doors Open at 5 p.m.", "6:30 p.m."] }
 downloads:
-  - DOWNLOADS
+  - group: "Canada Menorah Lighting Schedule 2026 printables"
+    title: "Canada Menorah Lighting Schedule 2026, Dec. 4-12"
+    description: "Printable schedule of the confirmed 2026 public menorah lightings in Canada: Toronto nightly, Ottawa and Vancouver Dec. 6, North York and Aurora Dec. 7, with a tick column."
+    preview: ../../../../assets/news/menorah-lightings-canada-2026/menorah-lightings-canada-2026-schedule.png
+    alt: "Printable schedule of public menorah lightings in Toronto, Ottawa, Vancouver, North York and Aurora, Dec. 4 to Dec. 12, 2026, with local times"
+    pdf: "/news/downloads/menorah-lightings-canada-2026/menorah-lightings-canada-2026-schedule.pdf"
+    png: "/news/downloads/menorah-lightings-canada-2026/menorah-lightings-canada-2026-schedule.png"
+    pages: 1
+  - group: "Canada Menorah Lighting Schedule 2026 printables"
+    title: "Canada Menorah Lighting Schedule 2026, Dec. 4-12 (A4)"
+    description: "Printable schedule of the confirmed 2026 public menorah lightings in Canada: Toronto nightly, Ottawa and Vancouver Dec. 6, North York and Aurora Dec. 7, with a tick column. A4 paper."
+    preview: ../../../../assets/news/menorah-lightings-canada-2026/menorah-lightings-canada-2026-schedule-a4.png
+    alt: "Printable schedule of public menorah lightings in Toronto, Ottawa, Vancouver, North York and Aurora, Dec. 4 to Dec. 12, 2026, with local times, A4"
+    pdf: "/news/downloads/menorah-lightings-canada-2026/menorah-lightings-canada-2026-schedule-a4.pdf"
+    png: "/news/downloads/menorah-lightings-canada-2026/menorah-lightings-canada-2026-schedule-a4.png"
+    pages: 1
 summary:
   - "Toronto's official City Hall menorah at Nathan Phillips Square is lit every evening of Hanukkah, Dec. 4 to 12, 2026, at approximately 4 p.m., the City of Toronto says."
   - "Ottawa's public menorah lighting is Sunday, Dec. 6 at 4 p.m. ET at Parkdale Park; Vancouver's is the same day at 5 p.m. PT at Vancouver Art Gallery Plaza."
@@ -50,7 +65,7 @@ faq:
   - q: "What time is the Toronto City Hall menorah lit?"
     a: "The City of Toronto says the official menorah is illuminated at approximately 4 p.m. every evening during Hanukkah, Dec. 4 to 12, at Nathan Phillips Square. It gives no exact minute."
   - q: "Is there a menorah lighting on Parliament Hill in 2026?"
-    a: "Not yet announced. The Jewish Federation of Ottawa calendar listed a Chabad of Centrepointe lighting for parliamentary staff on Dec. 16, 2025, from 4:30 to 6 p.m., with RSVP required. No 2026 date is posted."
+    a: "Not yet announced. The Jewish Federation of Ottawa calendar listed a Chabad of Centrepointe lighting for parliamentary staff on Dec. 16, 2025, from 4:30 to 6 p.m., with advance registration required. No 2026 date is posted."
   - q: "Where is the Vancouver menorah lighting?"
     a: "At Vancouver Art Gallery Plaza on Sunday, Dec. 6, 2026. Chabad Lubavitch BC says the event begins at 4:30 p.m. and the lighting is at 5 p.m."
   - q: "Is there a Montreal menorah lighting in 2026?"
@@ -91,7 +106,7 @@ related: [hanukkah-2026-dates-calendar, chanukah-on-the-square-2026-trafalgar-sq
 draft: false
 ---
 
-**The City of Toronto lights its official menorah at Nathan Phillips Square every evening of Hanukkah, Dec. 4 to 12, 2026, at approximately 4 p.m.** Four more public lightings in Ontario and British Columbia have a confirmed 2026 date and time: Ottawa and Vancouver on Sunday, Dec. 6, and North York and Aurora on Monday, Dec. 7. UJA Federation of Greater Toronto gives Hanukkah 2026 as Dec. 4 to 12.
+**The City of Toronto lights its official menorah at Nathan Phillips Square every evening of Hanukkah, Dec. 4 to 12, 2026, at approximately 4 p.m.** Four more public lightings in Ontario and British Columbia have a confirmed 2026 date and time: Ottawa and Vancouver on Sunday, Dec. 6, and North York and Aurora on Monday, Dec. 7. Toronto's Jewish federation (UJA) gives Hanukkah 2026 as Dec. 4 to 12.
 
 ## Menorah lighting times in Canada, Dec. 4 to Dec. 7
 
@@ -119,13 +134,13 @@ Sunday, Dec. 6, 2026, at 5 p.m. PT at Vancouver Art Gallery Plaza, with the even
 
 ## Where are the North York and Aurora menorah lightings?
 
-The Jewish Russian Community Centre (JRCC) lists its annual public menorah lighting on Dec. 7, 2026. UJA's Hanukkah page puts it at 6 p.m. at Mel Lastman Square in North York and names JRCC as the organizer; no end time is posted. The Town of Aurora lists its ceremony for Monday, Dec. 7, 2026 at Aurora Town Square, 50 Victoria St., with doors open at 5 p.m. and the lighting at 6:30 p.m., in partnership with Chabad Aurora.
+The Jewish Russian Community Centre (JRCC) lists its annual public menorah lighting on Dec. 7, 2026. The UJA Federation of Greater Toronto's Hanukkah page puts it at 6 p.m. at Mel Lastman Square in North York and names JRCC as the organizer; no end time is posted. The Town of Aurora lists its ceremony for Monday, Dec. 7, 2026 at Aurora Town Square, 50 Victoria St., with doors open at 5 p.m. and the lighting at 6:30 p.m., in partnership with Chabad Aurora.
 
 ## Which Canadian menorah lightings are not yet announced?
 
 | Place | 2026 status | Last year |
 |---|---|---|
-| Parliament Hill, Ottawa | Not yet announced | 2025: Chabad of Centrepointe lighting for parliamentary staff, Dec. 16, 4:30 to 6 p.m., RSVP required |
+| Parliament Hill, Ottawa | Not yet announced | 2025: Chabad of Centrepointe lighting for parliamentary staff, Dec. 16, 4:30 to 6 p.m., advance registration required |
 | Ottawa City Hall | Not yet announced | Not in the sources checked |
 | Montreal | Not yet announced | 2025: Town of Hampstead lighting, Sun., Dec. 14, 4:15 p.m., Hampstead Park |
 | Calgary, Winnipeg, Halifax | Not posted | Not in the sources checked |

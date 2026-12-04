@@ -30,20 +30,29 @@ assets:
     subtitle: "Decatur, Krog Street, Dunwoody, Marietta, Vinings, Acworth and Kennesaw, Eastern Time"
     note: "Source: Chabad Intown; Marcus Jewish Community Center of Atlanta; City of Marietta; Atlanta Jewish Times; Atlanta on the Cheap; Cobb County Courier. Check the organizer before you go; times can change."
     description: "Printable schedule of nine public menorah lightings in the Atlanta area from Dec. 6 to Dec. 9, 2026, with place, address and a column to tick each one."
-    alt: "Printable schedule of Atlanta-area menorah lightings in Decatur, Krog Street, Dunwoody, Marietta, Vinings, Acworth and Kennesaw, Dec. 6 to Dec. 9, 2026"
+    alt: "Printable schedule of nine Atlanta-area menorah lightings from Dec. 6 to Dec. 9, 2026, in Eastern Time"
     data:
       pick: "Went"
       layout: table
       events:
         - { start: "2026-12-06T16:30-05:00", title: "Decatur Square menorah lighting", detail: "Decatur Square; Chabad Intown; 3rd night", airing: live, src: 2, quote: "Sun. Dec. 6, 4:30-5:30 p.m." }
         - { start: "2026-12-06T17:30-05:00", title: "Vinings Jubilee clock tower menorah lighting", detail: "Vinings Jubilee; Chabad of Smyrna-Vinings; 3rd night", airing: live, src: 7, quote: "Sun. Dec. 6, 5:30 p.m." }
-        - { start: "2026-12-07T17:00-05:00", title: "Marietta Square: Congregation Ner Tamid", detail: "Glover Park Stage, Marietta; 4th night; AJT lists Dec. 5", airing: live, src: 5, quote: "Mon. Dec. 7, 5-6:30 p.m." }
+        - { start: "2026-12-07T17:00-05:00", title: "Marietta Square: Congregation Ner Tamid", detail: "Glover Park Stage, Marietta; 4th night; Jewish Times: Dec. 5", airing: live, src: 5, quote: "Mon. Dec. 7, 5-6:30 p.m." }
         - { start: "2026-12-07T18:00-05:00", title: "Krog Street menorah lighting", detail: "Krog Street; Chabad Intown; 4th night", airing: live, src: 3, quote: "Mon. Dec. 7, 6-7 p.m." }
         - { start: "2026-12-08T17:00-05:00", title: "MJCCA Hanukkah menorah lighting", detail: "Halpern Plaza, Tilly Mill Rd., Dunwoody; free; 5th night", airing: live, src: 4, quote: "Tue. Dec. 8, 5-6 p.m." }
         - { start: "2026-12-08T18:00-05:00", title: "Acworth menorah lighting", detail: "Doyal Hill Park, 4410 Cherokee St.; 5th night", airing: live, src: 8, quote: "Tue. Dec. 8, 6-7 p.m." }
         - { start: "2026-12-09T17:45-05:00", title: "Marietta Square: Congregation Etz Chaim", detail: "Glover Park Stage, 50 E. Park Square; 6th night", airing: live, src: 5, quote: "Wed. Dec. 9, 5:45-6:15 p.m." }
         - { start: "2026-12-09T17:45-05:00", title: "Marietta Square: Temple Kol Emeth", detail: "Glover Park Stage, 50 E. Park Square; free; 6th night", airing: live, src: 5, quote: "Wed. Dec. 9, 5:45-6:15 p.m." }
         - { start: "2026-12-09T18:00-05:00", title: "Kennesaw menorah lighting", detail: "Main Street Plaza, 2820 N. Main St.; 6th night", airing: live, src: 8, quote: "Wed. Dec. 9, 6-7 p.m." }
+downloads:
+  - group: "Atlanta Menorah Lightings 2026 Schedule printables"
+    title: "Atlanta Menorah Lightings 2026 Schedule, Dec. 6-9"
+    description: "Printable schedule of nine public menorah lightings in the Atlanta area from Dec. 6 to Dec. 9, 2026, with place, address and a column to tick each one."
+    preview: ../../../../assets/news/atlanta-menorah-2026/atlanta-menorah-lightings-2026-schedule.png
+    alt: "Printable schedule of nine Atlanta-area menorah lightings from Dec. 6 to Dec. 9, 2026, in Eastern Time"
+    pdf: "/news/downloads/atlanta-menorah-2026/atlanta-menorah-lightings-2026-schedule.pdf"
+    png: "/news/downloads/atlanta-menorah-2026/atlanta-menorah-lightings-2026-schedule.png"
+    pages: 1
 summary:
   - "Chabad Intown lights the Decatur Square menorah on Sunday, Dec. 6, 2026 at 4:30 p.m. and the Krog Street menorah on Monday, Dec. 7 at 6 p.m."
   - "Three Marietta Square lightings are on the City of Marietta's page: Congregation Ner Tamid Dec. 7 at 5 p.m., and Congregation Etz Chaim and Temple Kol Emeth Dec. 9 at 5:45 p.m."

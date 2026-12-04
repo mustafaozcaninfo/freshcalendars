@@ -11,7 +11,7 @@ hero:
   src: ../../../../assets/news/miami-menorah-lightings-2026-miami-beach-fort-lauderdale-delray/miami-menorah-lightings-2026-miami-beach-fort-lauderdale-delray.webp
   alt: "Miami Beach's Old City Hall tower lit at night with palm trees, near the Miami menorah lighting 2026 events"
   caption: "File photo, 2015: Miami Beach's Old City Hall on Washington Avenue. The Dec. 8 lighting is outside the current City Hall, 1700 Convention Center Drive."
-  credit: "CREDIT"
+  credit: "Photo: Dawid Glawdzin / Wikimedia Commons, edited"
   license:
     name: "CC BY 3.0"
     url: "https://creativecommons.org/licenses/by/3.0"
@@ -36,10 +36,10 @@ assets:
       pick: "Went"
       layout: table
       events:
-        - { start: "2026-12-06T17:00-05:00", title: "Delray Beach Chanukah Festival and menorah lighting", detail: "Old School Square amphitheater, 51 N. Swinton Ave.; 5-7 p.m.; 3rd night", airing: live, src: 7, quote: "Date: Sunday, December 6, 2026 / Time: 5:00 PM to 7:00 PM" }
+        - { start: "2026-12-06T17:00-05:00", title: "Delray Beach Chanukah Festival and menorah lighting", detail: "Old School Square, 51 N. Swinton Ave.; 5-7 p.m.; 3rd night", airing: live, src: 7, quote: "Date: Sunday, December 6, 2026 / Time: 5:00 PM to 7:00 PM" }
         - { start: "2026-12-06T18:00-05:00", title: "Doral menorah lighting", detail: "Miami International Mall, near Crocs; 6-8 p.m.; 3rd night", airing: live, src: 4, quote: "Sunday, December 6 • 6:00 - 8:00 PM" }
         - { start: "2026-12-06T18:00-05:00", title: "Fort Lauderdale menorah lighting", detail: "Las Olas Oceanside Park, 3000 E. Las Olas Blvd; 3rd night", airing: live, src: 5, quote: "Next date: Sunday, December 06, 2026 | 06:00 PM." }
-        - { start: "2026-12-06T18:00-05:00", title: "North Bay Village menorah lighting", detail: "Chabad of North Bay Village, 1580 Kennedy Causeway; 3rd night", airing: live, src: 6, quote: ["Sunday, December 6, 2026", "6:00 PM"] }
+        - { start: "2026-12-06T18:00-05:00", title: "North Bay Village menorah lighting", detail: "1580 Kennedy Causeway; Chabad; 3rd night", airing: live, src: 6, quote: ["Sunday, December 6, 2026", "6:00 PM"] }
         - { start: "2026-12-08T16:30-05:00", title: "Miami Beach City Hall menorah lighting", detail: "1700 Convention Center Drive; 5th night", airing: live, src: 1, quote: "Join the City of Miami Beach on Tuesday, Dec. 8 at 4:30 p.m." }
 downloads: []
 summary:
