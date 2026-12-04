@@ -61,7 +61,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/uk-holidays/"
     label: "UK holidays"
-related: [london-tube-strike-dates-november-december-2026-january-2027, uk-trains-christmas-2026-no-trains-december-25-26-paddington-closed, st-andrews-day-2026-scotland-bank-holiday-monday-november-30]
+related: [london-tube-strike-dates-november-december-2026-january-2027, uk-trains-christmas-2026-no-trains-december-25-26-paddington-closed, uk-rail-engineering-works-december-5-6-2026-bedford-liverpool-street]
 downloads:
   - group: "UK Rail Engineering Works printables"
     title: "UK Rail Engineering Works, Nov. 28 to 30, 2026"
