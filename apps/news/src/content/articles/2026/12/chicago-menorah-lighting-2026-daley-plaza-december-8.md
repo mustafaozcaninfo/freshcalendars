@@ -105,7 +105,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/holidays/"
     label: "2026 holidays list"
-related: [hanukkah-2026-dates-calendar, national-menorah-lighting-2026-ellipse-december-6, union-square-menorah-lighting-2026-schedule-december-4-11]
+related: [hanukkah-2026-dates-calendar, national-menorah-lighting-2026-ellipse-december-6, pittsburgh-menorah-lighting-2026-city-county-building-december-8]
 draft: false
 ---
 
