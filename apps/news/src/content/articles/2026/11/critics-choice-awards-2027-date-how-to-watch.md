@@ -3,6 +3,7 @@ title: "Critics Choice Awards 2027: Jan. 3 at 7 p.m. ET, Nominations Dec. 4"
 description: "The Critics Choice Awards 2027 air live Sunday, Jan. 3 from 7 p.m. ET on USA Network. Nominations come Dec. 4; Janelle James hosts. Printable guide."
 type: news
 publishedAt: "2026-11-04T15:05:00-05:00"
+updatedAt: "2026-12-04T05:25:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["critics choice awards 2027", "critics choice nominations 2027", "critics choice awards 2027 date", "how to watch critics choice awards"]
@@ -20,7 +21,7 @@ hero:
 summary:
   - "The 32nd Critics Choice Awards are on Sunday, Jan. 3, 2027, at The Barker Hangar, per the Critics Choice Association (CCA) announcement reported by Awards Radar and Gold Derby."
   - "The telecast airs live on E! and USA Network from 7 p.m. to 10 p.m. Eastern Time (ET), which is 4 p.m. to 7 p.m. Pacific Time (PT)."
-  - "Nominations are announced Friday, Dec. 4, 2026, 30 days before the ceremony; Janelle James hosts."
+  - "Nominations are announced Friday, Dec. 4, 2026, at 12 p.m. ET (9 a.m. PT), 30 days before the ceremony; Janelle James hosts."
   - "The table sets the season side by side: Golden Globes on Sunday, Jan. 10, 2027, and the Oscars on Sunday, March 14, 2027."
 faq:
   - q: "When are the Critics Choice Awards 2027?"
@@ -30,7 +31,7 @@ faq:
   - q: "What channel are the Critics Choice Awards on?"
     a: "E! and USA Network. The CCA announcement says the show returns to E! for a third year and also airs live across USA Network."
   - q: "When are the Critics Choice nominations announced?"
-    a: "Friday, Dec. 4, 2026. A time of day has not been announced."
+    a: "Friday, Dec. 4, 2026, starting at 12 p.m. ET / 9 a.m. PT, according to E! News and Showbiz Junkies. E! says the announcement streams on E! Online and E! News' YouTube, X and Facebook pages, and airs on the E! and USA cable networks."
   - q: "Who hosts the Critics Choice Awards 2027?"
     a: "Janelle James, according to the Critics Choice Association's website."
   - q: "Can I stream the Critics Choice Awards?"
@@ -75,6 +76,14 @@ sources:
   - title: "Critics Choice Awards press releases"
     url: "https://pressroom.versantmedia.com/e/shows/critics-choice-awards-0/press-releases"
     publisher: "Versant"
+  - title: "How to Watch the 2027 Critics Choice Awards Nominations Live"
+    url: "https://www.eonline.com/news/1438553/critics-choice-awards-nominations-2027-watch-live"
+    publisher: "E! News"
+    date: "2026-12-03"
+  - title: "Critics Choice Awards Announces 2027 Below-the-Line Shortlists"
+    url: "https://www.showbizjunkies.com/movies/2027-critics-choice-awards-below-the-line-shortlists/"
+    publisher: "Showbiz Junkies"
+    date: "2026-11-23"
   - title: "Critics Choice Awards 2026 winners: full list"
     url: "https://www.bostonglobe.com/2026/01/04/arts/critics-choice-awards-2026-winners-full-list"
     publisher: "The Boston Globe"
@@ -103,11 +112,11 @@ assets:
       pick: "My pick"
       layout: table
       events:
-        - date: "2026-12-04"
-          time: tba
+        - start: "2026-12-04T12:00-05:00"
           title: "Critics Choice nominations announced"
-          src: 1
-          quote: "Nominations for the annual event will be announced on Friday, December 4, 2026."
+          channel: "E! and USA Network"
+          src: 12
+          quote: "will reveal this year's nominees Friday, Dec. 4 starting at 9 a.m. PT /12 p.m. ET."
         - start: "2027-01-03T19:00-05:00"
           title: "32nd Critics Choice Awards"
           detail: "The Barker Hangar"
@@ -131,8 +140,6 @@ assets:
           quote:
             - "The 99th Oscars will take place on Sunday, March 14, 2027."
             - "The shows will air live at 7 p.m. ET / 4 p.m. PT on ABC."
-      unconfirmed:
-        - { label: "Nominations time of day", why: "no time had been announced as of Nov. 4, 2026" }
 downloads:
   - group: "Critics Choice Awards 2027 Watch Guide printables"
     title: "Critics Choice Awards 2027 Watch Guide"
@@ -145,13 +152,13 @@ downloads:
 draft: false
 ---
 
-**The 32nd Critics Choice Awards take place Sunday, Jan. 3, 2027, at The Barker Hangar, airing live on E! and USA Network from 7 p.m. to 10 p.m. Eastern Time (ET), according to the Critics Choice Association (CCA) announcement as reported by Awards Radar and Gold Derby.** Nominations come Friday, Dec. 4, 2026, and the CCA's website names Janelle James as host. The table below sets the show beside the Golden Globes and the Oscars, and a printable watch guide is further down.
+**The 32nd Critics Choice Awards take place Sunday, Jan. 3, 2027, at The Barker Hangar, airing live on E! and USA Network from 7 p.m. to 10 p.m. Eastern Time (ET), according to the Critics Choice Association (CCA) announcement as reported by Awards Radar and Gold Derby.** Nominations come Friday, Dec. 4, 2026, at 12 p.m. ET, and the CCA's website names Janelle James as host. The table below sets the show beside the Golden Globes and the Oscars, and a printable watch guide is further down.
 
 ## Critics Choice Awards 2027 date, nominations and host
 
-Awards Radar published the CCA's release on April 20, 2026. It says the show "will take place on Sunday, January 3, 2027 at The Barker Hangar" and that nominations "will be announced on Friday, December 4, 2026." Gold Derby reported the same Dec. 4 date for both film and television nominations, and Deadline reported the date and the show's renewal on E!. A time of day for the nominations announcement has not been announced.
+Awards Radar published the CCA's release on April 20, 2026. It says the show "will take place on Sunday, January 3, 2027 at The Barker Hangar" and that nominations "will be announced on Friday, December 4, 2026." Gold Derby reported the same Dec. 4 date for both film and television nominations, and Deadline reported the date and the show's renewal on E!. E! News said on Dec. 3, 2026 that the Critics Choice Association "will reveal this year's nominees Friday, Dec. 4 starting at 9 a.m. PT /12 p.m. ET," and Showbiz Junkies reported on Nov. 23, 2026 that they "will be announced on Friday, December 4, 2026 at 9am PT/12pm ET." E! says the announcement streams on E! Online and E! News' YouTube, X and Facebook pages, and airs on the E! and USA cable networks. The CCA's homepage links a YouTube livestream of the 32nd Annual Critics Choice Awards nominations
 
-The CCA's homepage headline reads "Janelle James to host the 32nd Annual Critics Choice Awards," and Deadline reported the hosting news in October 2026. The CCA's own announcement page returned an error when we tried it, so we cite the two newsrooms that carry its text. The Barker Hangar is in Santa Monica, California.
+The CCA's homepage headline reads "Janelle James to host the 32nd Annual Critics Choice Awards," and Deadline reported the hosting news in October 2026. The CCA's own site shows no nominations time, so we cite the two newsrooms that carry its text and the nominations time. The Barker Hangar is in Santa Monica, California.
 
 ## What time are the Critics Choice Awards in every U.S. time zone?
 
@@ -187,4 +194,4 @@ Last year, the 31st Critics Choice Awards aired live on E! and USA Network on Su
 
 ## Print the Critics Choice Awards watch guide
 
-The printable lists the nominations day, the Jan. 3 ceremony with its ET, CT, MT and PT times, the Golden Globes and the Oscars, with a column for your picks. Pin it beside the [December 2026](/december-calendars.html) and [January 2027](/january-calendars.html) calendars.
+The printable lists the nominations day with its 12 p.m. ET start, the Jan. 3 ceremony with its ET, CT, MT and PT times, the Golden Globes and the Oscars, with a column for your picks. Pin it beside the [December 2026](/december-calendars.html) and [January 2027](/january-calendars.html) calendars.
