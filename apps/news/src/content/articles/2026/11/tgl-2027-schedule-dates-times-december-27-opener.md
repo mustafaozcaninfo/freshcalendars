@@ -3,7 +3,7 @@ title: "TGL Schedule 2027: Dec. 27 Opener, All 14 Matches With TV Times"
 description: "Tiger Woods and Rory McIlroy's indoor golf league (TGL) opens 2027 on Sun., Dec. 27. All 14 matches in ET, Central and Pacific time, plus a printable."
 type: news
 publishedAt: "2026-11-13T16:33:00-05:00"
-updatedAt: "2026-11-13T16:33:00-05:00"
+updatedAt: "2026-12-04T15:26:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["tgl schedule 2027", "tgl golf 2027 dates", "tgl schedule tv channel", "tgl opening day december 27"]
@@ -19,7 +19,7 @@ assets:
     group: tgl-2027
     title: "TGL 2027 Season Schedule: All 14 Matches and Networks"
     subtitle: "Dec. 27, 2026 to Feb. 23, 2027, in Eastern, Central, Mountain and Pacific time"
-    note: "Source: TGL, Schedule page (tglgolf.com/schedule), read Nov. 13, 2026; PGA Tour, Oct. 27, 2026. Times are as the league lists them (EST). Matches 8 and 9 have no time yet. Time zone conversions by Fresh Calendars."
+    note: "Source: TGL, Schedule page (tglgolf.com/schedule), read Dec. 4, 2026; PGA Tour, Oct. 27, 2026. Times are as the league lists them (EST). Matches 8 and 9 have no time yet. Time zone conversions by Fresh Calendars."
     description: "One-page TGL 2027 season schedule: the 14 regular-season matches with start times in four U.S. time zones, the network and a pick box for each."
     alt: "Printable TGL 2027 season schedule listing 14 matches from Dec. 27, 2026 to Feb. 23, 2027 with times in four U.S. time zones and the network"
     data:
@@ -41,7 +41,7 @@ assets:
         - { start: "2027-02-23T17:00-05:00", title: "Boston Common vs. The Bay", channel: "ESPN", airing: live, src: 1, quote: ["Feb. 23", "5:00 p.m."] }
         - { start: "2027-02-23T19:00-05:00", title: "Los Angeles vs. Atlanta Drive", channel: "ESPN", airing: live, src: 1, quote: ["Feb. 23", "7:00 p.m."] }
       unconfirmed:
-        - { label: "Start times for the two Jan. 17 matches", why: "the league's schedule page lists them as TBD on Nov. 13, 2026" }
+        - { label: "Start times for the two Jan. 17 matches", why: "the league's schedule page lists them as TBD on Dec. 4, 2026" }
         - { label: "Play-in, semifinal and Finals dates and times", why: "not yet announced; the league's release says playoffs run March 1-23" }
 hero:
   src: ../../../../assets/news/tgl-2027-schedule-dates-times-december-27-opener/tgl-2027-schedule-dates-times-december-27-opener.webp
@@ -69,7 +69,11 @@ sources:
   - title: "Schedule"
     url: "https://tglgolf.com/schedule"
     publisher: "TGL"
-    date: "2026-11-13"
+    date: "2026-12-04"
+  - title: "TGL Tickets: Prices, Dates & SoFi Center Seating"
+    url: "https://tglgolf.com/tickets"
+    publisher: "TGL"
+    date: "2026-12-04"
   - title: "TGL presented by SoFi announces 2027 season schedule"
     url: "https://www.pgatour.com/article/news/tgl/2026/10/27/tgl-2027-schedule-released-dec-27-opening-day-double-header"
     publisher: "Professional Golfers' Association (PGA) Tour"
@@ -135,7 +139,7 @@ The league's schedule page lists times as EST, which in winter is the same as Ea
 | 13 | Tue., Feb. 23 | 5:00 p.m. | 4:00 p.m. | 2:00 p.m. | ESPN | Boston Common vs. The Bay |
 | 14 | Tue., Feb. 23 | 7:00 p.m. | 6:00 p.m. | 4:00 p.m. | ESPN | Los Angeles vs. Atlanta Drive |
 
-Source: TGL Schedule page, read Nov. 13, 2026.
+Source: TGL Schedule page, read Dec. 4, 2026.
 
 ## What is on the Dec. 27 opening doubleheader?
 
@@ -179,7 +183,7 @@ The PGA Tour's report describes the format. The new play-in match decides the fo
 
 ## TGL tickets for the 2027 season
 
-FirstCall Golf and TheGolfWire both reported on Oct. 27, 2026 that a presale ran that day at TGLGolf.com/tickets and that general sales opened Wednesday, Nov. 4, 2026 at 10 a.m. ET. Prices are not part of the sources used here.
+Season tickets are on sale now. TGL's tickets page, read Dec. 4, 2026, says: "Tickets for the season can be purchased now directly via Ticketmaster." The page shows no prices. FirstCall Golf and TheGolfWire reported on Oct. 27, 2026 that a presale ran that day and that general sales opened Wednesday, Nov. 4, 2026 at 10 a.m. ET.
 
 ## TGL dates to mark on a calendar
 
