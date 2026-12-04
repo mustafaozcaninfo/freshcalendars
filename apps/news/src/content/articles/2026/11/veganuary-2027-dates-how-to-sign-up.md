@@ -1,9 +1,9 @@
 ---
 title: "Veganuary 2027: Jan. 1 to Jan. 31 and How to Sign Up"
-description: "Veganuary 2027 runs Fri., Jan. 1 to Sun., Jan. 31. Sign-up is free and can start now; no 2027 theme was posted on Nov. 4. Includes a free meal tracker."
+description: "Veganuary 2027 runs Fri., Jan. 1 to Sun., Jan. 31. Sign-up is free and can start now; no 2027 theme was posted on Dec. 3. Includes a free meal tracker."
 type: explainer
 publishedAt: "2026-11-04T11:54:00-05:00"
-updatedAt: "2026-11-04T11:54:00-05:00"
+updatedAt: "2026-12-03T19:28:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["veganuary 2027", "veganuary sign up", "veganuary 2027 dates", "what is veganuary"]
@@ -18,7 +18,7 @@ assets:
     group: veganuary-2027
     title: "Veganuary 2027: 31-Day Meal Tracker"
     subtitle: "One line for each day, Fri., Jan. 1 to Sun., Jan. 31, 2027"
-    note: "Source: Veganuary, Try Vegan sign-up page (veganuary.com/try-vegan), checked Nov. 4, 2026. Weekdays computed by Fresh Calendars."
+    note: "Source: Veganuary, Try Vegan sign-up page (veganuary.com/try-vegan), checked Dec. 3, 2026. Weekdays computed by Fresh Calendars."
     description: "One-page Veganuary 2027 meal tracker with a line for each of the 31 days, Jan. 1 to 31, favorites lines and a why-I'm-trying-it line."
     alt: "Veganuary 2027 meal tracker printable with a tick box and write-in line for each day from Jan. 1 to Jan. 31"
     data:
@@ -87,11 +87,11 @@ hero:
 summary:
   - "Veganuary 2027 is the month of January 2027: Friday, Jan. 1 to Sunday, Jan. 31, which is 31 days."
   - "Veganuary's US page says its resources are free, and its sign-up form lets you start now, in 7 days, on Jan. 1 or on a date you choose."
-  - "Veganuary had not posted a 2027 theme or page when we checked on Nov. 4, 2026; its site still shows 2026."
-  - "Veganuary estimates that roughly 30 million people worldwide tried vegan in January 2026."
+  - "Veganuary had posted no 2027 campaign theme, slogan or press release when we checked on Dec. 3, 2026."
+  - "Veganuary estimates, from surveys in its core countries plus population data, that roughly 30 million people worldwide tried vegan in January 2026. It is not a sign-up count."
 faq:
   - q: "When is Veganuary 2027?"
-    a: "Veganuary is the month of January. In 2027 that is Friday, Jan. 1 to Sunday, Jan. 31, 31 days. Veganuary had not posted 2027 campaign details when we checked on Nov. 4, 2026."
+    a: "Veganuary is the month of January. In 2027 that is Friday, Jan. 1 to Sunday, Jan. 31, 31 days. Veganuary had not posted 2027 campaign details when we checked on Dec. 3, 2026."
   - q: "What is Veganuary?"
     a: "A charity campaign that invites people to try vegan for January. Veganuary says it launched in 2014 and is registered in England and Wales."
   - q: "Is Veganuary free?"
@@ -104,15 +104,19 @@ sources:
   - title: "Veganuary 2026 | Home | The 31 Day Vegan Challenge USA"
     url: "https://veganuary.com/en-us"
     publisher: "Veganuary"
-    date: "2026-11-04"
+    date: "2026-12-03"
   - title: "Try Vegan With Us | Vegan Challenge | Veganuary"
     url: "https://veganuary.com/try-vegan/"
     publisher: "Veganuary"
-    date: "2026-11-04"
-  - title: "Veganuary frequently asked questions"
+    date: "2026-12-03"
+  - title: "Veganuary FAQs | Your Questions Answered"
     url: "https://veganuary.com/faqs/"
     publisher: "Veganuary"
-    date: "2026-11-04"
+    date: "2026-12-03"
+  - title: "Veganuary 2026: 30 million tried vegan & over 1,000 new products launched globally"
+    url: "https://veganuary.com/veganuary-2026-campaign-review/"
+    publisher: "Veganuary"
+    date: "2026-03-10"
   - title: "Meet the Veganuary Team!"
     url: "https://veganuary.com/about/meet-the-team/"
     publisher: "Veganuary"
@@ -135,7 +139,7 @@ downloads:
 draft: false
 ---
 
-**Veganuary 2027 is the month of January 2027, Friday, Jan. 1 to Sunday, Jan. 31**, and Veganuary's own sign-up page is free to use. Veganuary is a charity that, by its own statement, is "registered in England and Wales (1168566)". As of Nov. 4, 2026, its site had not posted a 2027 theme or a 2027 page; the United States (US) home page still reads "Veganuary 2026".
+**Veganuary 2027 is the month of January 2027, Friday, Jan. 1 to Sunday, Jan. 31**, and Veganuary's own sign-up page is free to use. Veganuary is a charity that, by its own statement, is "registered in England and Wales (1168566)". As of Dec. 3, 2026, Veganuary had posted no 2027 campaign theme, slogan or press release; the United States (US) home page reads "Try vegan this January!"
 
 ## What is Veganuary?
 
@@ -145,7 +149,7 @@ This story reports what Veganuary says about itself. It gives no medical or nutr
 
 ## What are the dates of Veganuary 2027?
 
-Veganuary's page describes a 31-day challenge for January, and January 2027 has 31 days. By our count, Jan. 1, 2027 is a Friday and Jan. 31 is a Sunday. The 2027 campaign details are not yet posted, so check [Veganuary's US page](https://veganuary.com/en-us) for changes.
+Veganuary's page describes a 31-day challenge for January, and January 2027 has 31 days. By our count, Jan. 1, 2027 is a Friday and Jan. 31 is a Sunday. No 2027 campaign details were posted on Dec. 3, 2026, so check [Veganuary's US page](https://veganuary.com/en-us) for changes.
 
 | Mon. | Tue. | Wed. | Thu. | Fri. | Sat. | Sun. |
 |---|---|---|---|---|---|---|
@@ -171,7 +175,7 @@ The page lists a "Celebrity Cookbook", "Nutrition Guides" and "31 Coaching Email
 
 ## How many people try Veganuary?
 
-Veganuary's frequently asked questions (FAQ) page says "roughly 30 million people worldwide chose to try vegan this January as part of Veganuary," which refers to January 2026. This is Veganuary's own estimate, based on national surveys in twelve core countries plus population estimates. We found no US-only figure.
+Veganuary's frequently asked questions (FAQ) page says "roughly 30 million people worldwide chose to try vegan this January as part of Veganuary," which refers to January 2026. Its [campaign review](https://veganuary.com/veganuary-2026-campaign-review/), published March 10, 2026, calls it a record and adds that it is "based on participation surveys we commissioned in our core countries and population data for those countries." The FAQ page gives the survey fieldwork as Jan. 20-29, 2026. It is a survey-based estimate, not a count of sign-ups, which earlier campaigns used. The US home page also says at least 1,187 new vegan products and menu items were launched for Veganuary 2026. We found no US-only figure.
 
 ## How do Veganuary and Dry January overlap?
 

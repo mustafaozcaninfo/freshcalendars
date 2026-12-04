@@ -3,14 +3,14 @@ title: "Free Christmas Parking 2026: Rugby 21 November, Royston 23 November"
 description: "Rugby has 14 free parking days from 21 November 2026; Royston is free 23 November to 24 December. Cheltenham, Lyme Regis and Folkestone dates in a table."
 type: news
 publishedAt: "2026-11-06T12:36:00-05:00"
-updatedAt: "2026-11-14T15:32:00-05:00"
+updatedAt: "2026-12-03T19:25:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["free parking christmas 2026", "free christmas parking 2026 uk", "free parking rugby christmas 2026", "royston free parking christmas 2026", "free parking folkestone christmas 2026"]
 hero:
   src: ../../../../assets/news/free-christmas-parking-2026-uk-towns-council-dates/free-christmas-parking-2026-uk-towns-council-dates.webp
   alt: "Christmas lights over parked cars on Hampstead High Street, London, at night, a file photo for free Christmas parking 2026 in UK towns"
-  caption: "File photo (year not stated): Christmas lights on Hampstead High Street, London. Hampstead is not one of the five towns in this story."
+  caption: "File photo (year not stated): Christmas lights on Hampstead High Street, London. Hampstead is not one of the towns in this story."
   credit: "Photo: David Howard / Wikimedia Commons, cropped, edited"
   license:
     name: "CC BY-SA 2.0"
@@ -22,10 +22,10 @@ summary:
   - "Rugby Borough Council lists 14 free days in ten council car parks: five weekends from Saturday 21 November to Sunday 20 December, plus 21 to 24 December."
   - "North Hertfordshire District Council makes Royston's council car parks free from 8am on 23 November 2026 to 6pm on 24 December 2026."
   - "Cheltenham is free from 3pm on Thursday 3 and Thursday 10 December in most town-centre car parks; Folkestone & Hythe is free on Saturdays 5, 12 and 19 December."
-  - "The printable lists every free date for the five towns, with a column per town."
+  - "Five more councils have posted December dates: Dudley, Fylde, Wyre, Westmorland and Furness, and Mole Valley."
 faq:
   - q: "Is parking free on Christmas Day 2026?"
-    a: "None of the five council pages lists Friday 25 December. The latest dates are Thursday 24 December in Rugby, Royston (until 6pm) and Lyme Regis."
+    a: "None of the ten council pages lists Friday 25 December. The latest dates are Thursday 24 December in Rugby, Royston (until 6pm), Lyme Regis and Westmorland and Furness (after 3pm)."
   - q: "Is parking free in every car park in these towns?"
     a: "No. Each council names the car parks it covers. Rugby excludes private car parks and Warwickshire County Council on-street parking, and Cheltenham excludes the Regent Arcade car park."
   - q: "What about other towns?"
@@ -50,6 +50,26 @@ sources:
     url: "https://www.folkestone-hythe.gov.uk/news/article/463/driving-home-for-christmas-and-parking-for-free"
     publisher: "Folkestone & Hythe District Council"
     date: "2026-10-29"
+  - title: "Free weekend parking in the run-up to Christmas | Dudley Council News"
+    url: "https://councilnews.dudley.gov.uk/news/free-weekend-parking-in-the-run-up-to-christmas"
+    publisher: "Dudley Council"
+    date: "2026-12-02"
+  - title: "Free Festive Parking Returns to Fylde for Three December Weekends"
+    url: "https://new.fylde.gov.uk/free-festive-parking-returns-to-fylde-for-three-december-weekends/"
+    publisher: "Fylde Council"
+    date: "2026-11-16"
+  - title: "Free Parking in Wyre This Christmas – Wyre Council"
+    url: "https://www.wyre.gov.uk/news/article/692/free-parking-in-wyre-this-christmas"
+    publisher: "Wyre Council"
+    date: "2026-11-24"
+  - title: "Free festive parking on offer in the run-up to Christmas | Westmorland and Furness Council"
+    url: "https://www.westmorlandandfurness.gov.uk/westmorland-and-furness-council-news/2026/free-festive-parking-offer-run-christmas"
+    publisher: "Westmorland and Furness Council"
+    date: "2026-11-25"
+  - title: "Enjoy a Merry Christmas in Mole Valley with Free Parking Weekends this Festive Season!"
+    url: "https://news.molevalley.gov.uk/2026/11/12/enjoy-a-merry-christmas-in-mole-valley-with-free-parking-weekends-this-festive-season/"
+    publisher: "Mole Valley District Council"
+    date: "2026-11-12"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -156,7 +176,7 @@ assets:
         - { label: "Cheltenham late-night shopping closing time", why: "The council page gives the late-night dates but no closing time" }
 ---
 
-**Rugby Borough Council lists 14 free parking days in its town-centre car parks, starting on Saturday 21 November 2026, and four other councils have posted dates of their own.** North Hertfordshire District Council makes Royston's council car parks free from 8am on 23 November to 6pm on 24 December. Cheltenham, Lyme Regis and Folkestone & Hythe have shorter lists. A printable keeps every free date for the five towns in one grid, and the table below gives the rules and exclusions from each council's own page, read again on 14 November 2026.
+**Rugby Borough Council lists 14 free parking days in its town-centre car parks, starting on Saturday 21 November 2026, and nine other councils have posted dates of their own.** North Hertfordshire District Council makes Royston's council car parks free from 8am on 23 November to 6pm on 24 December. Cheltenham, Lyme Regis and Folkestone & Hythe have shorter lists. Dudley, Fylde, Wyre, Westmorland and Furness and Mole Valley were added on 3 December 2026. A printable keeps every free date for the first five towns in one grid, and the table below gives the rules and exclusions from each council's own page, read on 14 November 2026 and, for the five added councils, on 3 December 2026.
 
 ## Free Christmas parking dates by town
 
@@ -167,10 +187,15 @@ assets:
 | Cheltenham | Cheltenham Borough Council | Thu 3 Dec and Thu 10 Dec | From 3pm | Chelt Walk, St James Street, Rodney Road, High Street, Town Centre East, Royal Well, Sherborne Place, Bath Parade | Not the Regent Arcade car park; Town Centre East closes at 8pm |
 | Lyme Regis | Lyme Regis Town Council | Sat 21 Nov, Sat 12 Dec, Sun 13 Dec, Thu 24 Dec | No times given | Dorset Council car parks and the Woodmead car park | Sun 13 Dec is Woodmead only; Monmouth/Cabanya car park is excluded |
 | Folkestone, Hythe and Romney Marsh | Folkestone & Hythe District Council | Sat 5, 12 and 19 Dec | No times given; check the signs | Council car parks, and on-street pay-and-display bays are waived | Controlled parking and limited waiting (free) restrictions still apply; terms apply |
+| Dudley | [Dudley Council](https://councilnews.dudley.gov.uk/news/free-weekend-parking-in-the-run-up-to-christmas) | Sat-Sun 5-6, 12-13 and 19-20 Dec | Not given | All council-owned car parks | No pay and display ticket is needed |
+| Fylde | [Fylde Council](https://new.fylde.gov.uk/free-festive-parking-returns-to-fylde-for-three-december-weekends/) | Sat-Sun 5-6, 12-13 and 19-20 Dec | Not given | All council-owned pay-and-display car parks | Standard tariffs return on Mon 21 Dec |
+| Wyre | [Wyre Council](https://www.wyre.gov.uk/news/article/692/free-parking-in-wyre-this-christmas) | Every Fri and Sat from Fri 27 Nov to Sat 19 Dec; light switch-ons Sat 28 Nov (Fleetwood) and Fri 4 Dec (Poulton) | Up to 3 hours (2 hours at Rough Lea Road and North Promenade, Cleveleys); 4 hours from 2pm at switch-ons | Council car parks; switch-ons at Custom House Lane and Albert Street (Fleetwood) and Wheatsheaf Way (Poulton) | Time limits apply on each day |
+| Westmorland and Furness | [Westmorland and Furness Council](https://www.westmorlandandfurness.gov.uk/westmorland-and-furness-council-news/2026/free-festive-parking-offer-run-christmas) | Thu 3, 10, 17 and 24 Dec | After 3pm | Council-operated pay-and-display car parks in Ambleside, Barrow, Bowness, Grange, Grasmere, Kendal, Kirkby Lonsdale, Milnthorpe, Penrith, Sedbergh, Ulverston and Windermere | Council-operated car parks only |
+| Mole Valley | [Mole Valley District Council](https://news.molevalley.gov.uk/2026/11/12/enjoy-a-merry-christmas-in-mole-valley-with-free-parking-weekends-this-festive-season/) | Sat 5, 12 and 19 Dec in Dorking, Ashtead and Bookham; Leatherhead Sat 28 Nov and Sat 5 Dec | All day | Council-owned car parks in Dorking, Ashtead, Bookham and Leatherhead | No ticket needed; the page also says parking is free every Sunday, on bank holidays and after 6pm every evening |
 
 ## Which towns are free on each date?
 
-Computed from the table above, with weekdays checked against the 2026 calendar. Royston is free throughout 23 November to 24 December, so it is on every row from 23 November; on any day not listed below it is the only one of the five.
+Computed from the table above, with weekdays checked against the 2026 calendar; rows before 3 December cover the first five councils only. Mole Valley's page also makes every Sunday free, which is not repeated in the Sunday rows. Royston is free throughout 23 November to 24 December, so it is on every row from 23 November; on any day not listed below it is the only one of the first five.
 
 | Date | Free in |
 |---|---|
@@ -179,18 +204,22 @@ Computed from the table above, with weekdays checked against the 2026 calendar. 
 | Mon 23 Nov | Royston, from 8am |
 | Sat 28 Nov | Rugby, Royston |
 | Sun 29 Nov | Rugby, Royston |
-| Thu 3 Dec | Cheltenham (from 3pm), Royston |
-| Sat 5 Dec | Rugby, Folkestone & Hythe, Royston |
-| Sun 6 Dec | Rugby, Royston |
-| Thu 10 Dec | Cheltenham (from 3pm), Royston |
-| Sat 12 Dec | Rugby, Lyme Regis, Folkestone & Hythe, Royston |
-| Sun 13 Dec | Rugby, Lyme Regis (Woodmead only), Royston |
-| Sat 19 Dec | Rugby, Folkestone & Hythe, Royston |
-| Sun 20 Dec | Rugby, Royston |
+| Thu 3 Dec | Cheltenham (from 3pm), Westmorland and Furness (after 3pm), Royston |
+| Fri 4 Dec | Wyre (up to 3 hours), Royston |
+| Sat 5 Dec | Rugby, Dudley, Fylde, Wyre (up to 3 hours), Mole Valley, Folkestone & Hythe, Royston |
+| Sun 6 Dec | Rugby, Dudley, Fylde, Royston |
+| Thu 10 Dec | Cheltenham (from 3pm), Westmorland and Furness (after 3pm), Royston |
+| Fri 11 Dec | Wyre (up to 3 hours), Royston |
+| Sat 12 Dec | Rugby, Dudley, Fylde, Wyre (up to 3 hours), Mole Valley, Lyme Regis, Folkestone & Hythe, Royston |
+| Sun 13 Dec | Rugby, Dudley, Fylde, Lyme Regis (Woodmead only), Royston |
+| Thu 17 Dec | Westmorland and Furness (after 3pm), Royston |
+| Fri 18 Dec | Wyre (up to 3 hours), Royston |
+| Sat 19 Dec | Rugby, Dudley, Fylde, Wyre (up to 3 hours), Mole Valley, Folkestone & Hythe, Royston |
+| Sun 20 Dec | Rugby, Dudley, Fylde, Royston |
 | Mon 21 to Wed 23 Dec | Rugby, Royston |
-| Thu 24 Dec | Rugby, Lyme Regis, Royston (until 6pm) |
+| Thu 24 Dec | Rugby, Lyme Regis, Westmorland and Furness (after 3pm), Royston (until 6pm) |
 
-Friday 25 December, Christmas Day, is outside every offer listed here, and so is Boxing Day. For the bank holiday dates, see our story on [UK Christmas bank holidays 2026](/news/uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28/). The [December 2026 printable calendar](/december-calendars.html) and the [November 2026 printable calendar](/november-calendars.html) have room to mark your own dates.
+Friday 25 December, Christmas Day, is outside every offer listed here (Fylde's page says standard tariffs return on Monday 21 December), and so is Boxing Day. For the bank holiday dates, see our story on [UK Christmas bank holidays 2026](/news/uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28/). The [December 2026 printable calendar](/december-calendars.html) and the [November 2026 printable calendar](/november-calendars.html) have room to mark your own dates.
 
 ## What does Rugby's free parking cover?
 
@@ -211,6 +240,10 @@ Lyme Regis Town Council's page "Free parking dates 2026", dated 30 April 2026, m
 ## What is free in Folkestone, Hythe and Romney Marsh?
 
 Folkestone & Hythe District Council said on 29 October 2026 that council car parks are free on "the three Saturdays leading up to Christmas": 5, 12 and 19 December, across Folkestone, Hythe and Romney Marsh. It adds that "on-street pay-and-display bays will once again be waived." The council also says: "Controlled parking and limited waiting (free) restrictions are still in place on the days listed above." The page gives no times or car park names, so check the signs, and the council notes that terms apply.
+
+## What did the five added councils say?
+
+Dudley Council said on 2 December 2026 that "parking will be free on all council-owned carparks for the next three weekends", and "no pay and display ticket will be needed"; the weekends are 5-6, 12-13 and 19-20 December. Fylde Council's 16 November page lists the same three weekends in all council-owned pay-and-display car parks and says "standard tariffs return on Monday 21 December". Wyre Council's 24 November page gives up to three hours free every Friday and Saturday from 27 November to 19 December, and four hours free from 2pm on the Fleetwood (28 November) and Poulton (4 December) light switch-on days. Westmorland and Furness Council's 25 November page makes council-operated pay-and-display car parks free after 3pm on Thursdays 3, 10, 17 and 24 December. Mole Valley District Council's 12 November page makes its Dorking, Ashtead and Bookham car parks free all day on Saturdays 5, 12 and 19 December, and Leatherhead's remaining free days are 28 November and 5 December.
 
 ## Are other towns offering free parking?
 
