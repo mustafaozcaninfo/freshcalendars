@@ -23,7 +23,6 @@ summary:
   - "North Hertfordshire District Council makes Royston's council car parks free from 8am on 23 November 2026 to 6pm on 24 December 2026."
   - "Cheltenham is free from 3pm on Thursday 3 and Thursday 10 December in most town-centre car parks; Folkestone & Hythe is free on Saturdays 5, 12 and 19 December."
   - "Five more councils have posted December dates: Dudley, Fylde, Wyre, Westmorland and Furness, and Mole Valley."
-  - "The printable lists every free date for the first five towns, with a column per town."
 faq:
   - q: "Is parking free on Christmas Day 2026?"
     a: "None of the ten council pages lists Friday 25 December. The latest dates are Thursday 24 December in Rugby, Royston (until 6pm), Lyme Regis and Westmorland and Furness (after 3pm)."
