@@ -796,6 +796,9 @@ export const PUZZLE_HEROES: [string, string, string, string, string, string, str
   ["nyt-pips-hints-answers-december-15-2026", "pips", "#1e293b", "#f9a8d4", "Pips · Tue., Dec. 15, 2026", "Pips hints today", "Hints for Easy, Medium and Hard, placements at the end.", "nyt-pips-december-15-a"],
   ["nyt-spelling-bee-hints-answers-december-15-2026", "bee", "#1c1917", "#93c5fd", "Spelling Bee · Tue., Dec. 15, 2026", "Spelling Bee hints", "Hint grid and two-letter list first, the word list at the end.", "nyt-bee-december-15-a"],
   ["contexto-answer-hints-december-8-2026-1542", "contexto", "#0f172a", "#fca5a5", "Contexto #1542 · Tue., Dec. 8, 2026", "Contexto hints", "Close words and hints first, the secret word only at the end.", "contexto-december-8-a"],
+  ["nyt-mini-crossword-answers-december-4-2026", "mini", "#13261f", "#93c5fd", "NYT Mini · Fri., Dec. 4, 2026", "NYT Mini answers", "A hint for every clue first, the full grid at the end.", "nyt-mini-december-4-a"],
+  ["nyt-midi-crossword-answers-december-4-2026", "midi", "#2a1530", "#fdba74", "NYT Midi · Fri., Dec. 4, 2026", "NYT Midi answers", "A hint for every clue and the theme first, the full grid at the end.", "nyt-midi-december-4-a"],
+  ["nyt-crossword-answers-december-4-2026", "crossword", "#14213a", "#f9a8d4", "NYT Crossword · Fri., Dec. 4, 2026", "NYT Crossword answers", "A hint for every clue first, the full solved grid at the end.", "nyt-crossword-december-4-a"],
 ];
 
 export async function buildHeroes5(only?: string): Promise<void> {

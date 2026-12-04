@@ -1,0 +1,627 @@
+{
+ "title": "Broadly Speaking",
+ "editor": "Ian Livengood",
+ "publicationDate": "2026-12-04",
+ "constructors": [
+  "Rebecca Goldstein"
+ ],
+ "width": 11,
+ "height": 11,
+ "cells": [
+  "W",
+  "A",
+  "R",
+  "Y",
+  null,
+  "G",
+  "L",
+  "A",
+  "S",
+  "S",
+  null,
+  "E",
+  "R",
+  "I",
+  "E",
+  null,
+  "R",
+  "O",
+  "U",
+  "T",
+  "E",
+  "R",
+  "B",
+  "I",
+  "G",
+  "S",
+  "U",
+  "R",
+  "P",
+  "R",
+  "I",
+  "S",
+  "E",
+  null,
+  "A",
+  "S",
+  "A",
+  "P",
+  null,
+  null,
+  "A",
+  "T",
+  "T",
+  "N",
+  null,
+  null,
+  null,
+  "N",
+  "S",
+  "F",
+  "W",
+  null,
+  "C",
+  "E",
+  "O",
+  null,
+  "W",
+  "I",
+  "D",
+  "E",
+  "R",
+  "I",
+  "G",
+  "H",
+  "T",
+  null,
+  "W",
+  "O",
+  "N",
+  null,
+  "T",
+  "O",
+  "T",
+  "O",
+  null,
+  null,
+  null,
+  "A",
+  "N",
+  "T",
+  "E",
+  null,
+  null,
+  "C",
+  "O",
+  "Z",
+  "Y",
+  null,
+  "S",
+  "T",
+  "R",
+  "E",
+  "T",
+  "C",
+  "H",
+  "G",
+  "O",
+  "A",
+  "L",
+  "P",
+  "O",
+  "O",
+  "L",
+  "E",
+  "D",
+  null,
+  "O",
+  "N",
+  "M",
+  "E",
+  null,
+  "N",
+  "S",
+  "Y",
+  "N",
+  "C",
+  null,
+  "L",
+  "E",
+  "S",
+  "T"
+ ],
+ "clues": [
+  {
+   "direction": "Across",
+   "label": "1",
+   "text": "On guard",
+   "cells": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "5",
+   "text": "Material used in Marc Chagall's masterpiece \"America Windows\"",
+   "cells": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "10",
+   "text": "Lake south of the Niagara River",
+   "cells": [
+    11,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "11",
+   "text": "Device connected to a modem",
+   "cells": [
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "13",
+   "text": "\"Ooooooooooh!\"?",
+   "cells": [
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "15",
+   "text": "\"And make it snappy!\"",
+   "cells": [
+    34,
+    35,
+    36,
+    37
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "16",
+   "text": "Abbr. before a person's name on an envelope",
+   "cells": [
+    40,
+    41,
+    42,
+    43
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "17",
+   "text": "Like X-rated content, in brief",
+   "cells": [
+    47,
+    48,
+    49,
+    50
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "20",
+   "text": "Figure at the top of an org chart",
+   "cells": [
+    52,
+    53,
+    54
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "21",
+   "text": "\"Yessssssssss!\"?",
+   "cells": [
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "24",
+   "text": "Came in first",
+   "cells": [
+    66,
+    67,
+    68
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "25",
+   "text": "The dog in the classic film line \"... and your little dog, too\" ",
+   "cells": [
+    70,
+    71,
+    72,
+    73
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "26",
+   "text": "Poker stake",
+   "cells": [
+    77,
+    78,
+    79,
+    80
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "28",
+   "text": "Comfortable and snug",
+   "cells": [
+    83,
+    84,
+    85,
+    86
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "31",
+   "text": "\"Gooooooooool!\"?",
+   "cells": [
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "35",
+   "text": "Combined, as resources",
+   "cells": [
+    99,
+    100,
+    101,
+    102,
+    103,
+    104
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "36",
+   "text": "\"My treat\"",
+   "cells": [
+    106,
+    107,
+    108,
+    109
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "37",
+   "text": "\"It's Gonna Be Me\" boy band",
+   "cells": [
+    111,
+    112,
+    113,
+    114,
+    115
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "38",
+   "text": "\"___ we forget ...\"",
+   "cells": [
+    117,
+    118,
+    119,
+    120
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "1",
+   "text": "Spider's creation",
+   "cells": [
+    0,
+    11,
+    22
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "2",
+   "text": "Diva's moment in the spotlight",
+   "cells": [
+    1,
+    12,
+    23,
+    34
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "3",
+   "text": "18-wheelers",
+   "cells": [
+    2,
+    13,
+    24,
+    35
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "4",
+   "text": "Two-word pillar of collaborative improv comedy",
+   "cells": [
+    3,
+    14,
+    25,
+    36,
+    47,
+    58
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "5",
+   "text": "Junkyard dog's warning",
+   "cells": [
+    5,
+    16,
+    27
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "6",
+   "text": "Apt rhyme for \"chop\"",
+   "cells": [
+    6,
+    17,
+    28
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "7",
+   "text": "Atmosphere",
+   "cells": [
+    7,
+    18,
+    29,
+    40
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "8",
+   "text": "Bit of sewing",
+   "cells": [
+    8,
+    19,
+    30,
+    41,
+    52,
+    63
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "9",
+   "text": "Stanza with six lines",
+   "cells": [
+    9,
+    20,
+    31,
+    42,
+    53,
+    64
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "12",
+   "text": "Nevada city near Lake Tahoe",
+   "cells": [
+    21,
+    32,
+    43,
+    54
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "14",
+   "text": "Unanticipated loss",
+   "cells": [
+    26,
+    37,
+    48,
+    59,
+    70
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "18",
+   "text": "To and ___",
+   "cells": [
+    49,
+    60,
+    71
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "19",
+   "text": "Halloween costume with a pointy hat and broom",
+   "cells": [
+    50,
+    61,
+    72,
+    83,
+    94
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "21",
+   "text": "Chinese dumpling",
+   "cells": [
+    56,
+    67,
+    78,
+    89,
+    100,
+    111
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "22",
+   "text": "Opening lines",
+   "cells": [
+    57,
+    68,
+    79,
+    90,
+    101,
+    112
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "23",
+   "text": "Number represented by 1 followed by 100 zeros",
+   "cells": [
+    62,
+    73,
+    84,
+    95,
+    106,
+    117
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "24",
+   "text": "Insect whose females bear stingers, and whose males don't",
+   "cells": [
+    66,
+    77,
+    88,
+    99
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "27",
+   "text": "Hard to grasp, in a way",
+   "cells": [
+    80,
+    91,
+    102,
+    113
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "29",
+   "text": "___ blitz (defensive football tactic)",
+   "cells": [
+    85,
+    96,
+    107,
+    118
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "30",
+   "text": "Orange Thanksgiving side dish",
+   "cells": [
+    86,
+    97,
+    108,
+    119
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "32",
+   "text": "Lowest card in a royal flush",
+   "cells": [
+    92,
+    103,
+    114
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "33",
+   "text": "Public health org.",
+   "cells": [
+    93,
+    104,
+    115
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "34",
+   "text": "Permit",
+   "cells": [
+    98,
+    109,
+    120
+   ]
+  }
+ ]
+}
