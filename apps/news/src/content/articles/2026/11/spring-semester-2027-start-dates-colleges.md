@@ -1,9 +1,9 @@
 ---
-title: "Spring Semester 2027 Start Dates: Jan. 11 at 12 of 24 Universities"
-description: "Spring semester 2027 start dates: 12 of 24 big universities begin Mon., Jan. 11, seven on Tue., Jan. 19. The table adds the last day to add classes."
+title: "Spring Semester 2027 Start Dates: 24 Universities, Jan. 6 to Jan. 27"
+description: "Spring semester 2027 starts Jan. 6 (Florida State) to Jan. 27 (Maryland) at 24 universities; 12 start Mon., Jan. 11. The table adds the add deadline."
 type: news
 publishedAt: "2026-11-04T13:10:00-05:00"
-updatedAt: "2026-11-04T13:10:00-05:00"
+updatedAt: "2026-12-04T07:25:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["spring semester 2027 start date", "when does spring semester start 2027", "spring 2027 classes begin", "spring 2027 first day of classes"]
@@ -37,7 +37,7 @@ sources:
   - title: "Spring 2027 Academic Calendar"
     url: "https://registrar.fsu.edu/spring-2027-academic-calendar"
     publisher: "Florida State University registrar"
-    date: "2026-11-04"
+    date: "2026-12-04"
   - title: "Academic Calendar"
     url: "https://catalog.unc.edu/academic-calendar/"
     publisher: "UNC-Chapel Hill catalog"
@@ -45,15 +45,15 @@ sources:
   - title: "Academic Calendar"
     url: "https://www.colorado.edu/academics/academic-calendar"
     publisher: "University of Colorado Boulder"
-    date: "2026-11-04"
+    date: "2026-12-04"
   - title: "Academic Calendar: 5-year view (2023-2028)"
     url: "https://registrar.osu.edu/academic-calendar/academic-calendar-5-year-view-2023-2028/"
     publisher: "The Ohio State University registrar"
-    date: "2026-11-04"
+    date: "2026-12-04"
   - title: "2026 - 2027 Academic Calendar"
     url: "https://registrar.utexas.edu/calendars/26-27"
     publisher: "University of Texas at Austin registrar"
-    date: "2026-11-04"
+    date: "2026-12-04"
   - title: "2026 - 2027 Dates and Deadlines"
     url: "https://catalog.ufl.edu/UGRD/dates-deadlines/2026-2027/"
     publisher: "University of Florida catalog"
@@ -61,19 +61,19 @@ sources:
   - title: "2026-27 Academic Calendar"
     url: "https://registrar.psu.edu/academic-calendars/2026-27.cfm"
     publisher: "Penn State registrar"
-    date: "2026-11-04"
+    date: "2026-12-04"
   - title: "Academic Calendar"
     url: "https://registrar.asu.edu/academic-calendar"
     publisher: "Arizona State University registrar"
-    date: "2026-11-04"
+    date: "2026-12-04"
   - title: "Academic Calendar"
     url: "https://registrar.uky.edu/calendars/academic-calendar"
     publisher: "University of Kentucky registrar"
-    date: "2026-11-04"
+    date: "2026-12-04"
   - title: "Academic Calendar"
     url: "https://www.usc.edu/academic-calendar/"
     publisher: "University of Southern California"
-    date: "2026-11-04"
+    date: "2026-12-04"
   - title: "Academic Calendar (University Catalog 2026-2027)"
     url: "https://catalog.ncsu.edu/about/academic-calendar/"
     publisher: "North Carolina State University catalog"
@@ -81,39 +81,39 @@ sources:
   - title: "Spring 2027"
     url: "https://registrar.utah.edu/academic-calendars/spring2027.php"
     publisher: "University of Utah registrar"
-    date: "2026-11-04"
+    date: "2026-12-04"
   - title: "Parts of Term"
     url: "https://reg.uga.edu/calendars/parts-of-term/"
     publisher: "University of Georgia registrar"
-    date: "2026-11-04"
+    date: "2026-12-04"
   - title: "2026 - 2027 Academic Calendar"
     url: "https://www.lsu.edu/registrar/academics/academic-calendars/2026-2027/2026-2027-academic-calendar.php"
     publisher: "Louisiana State University registrar"
-    date: "2026-11-04"
+    date: "2026-12-04"
   - title: "Registration bulletin"
     url: "https://bulletin.indiana.edu/registration/index.html"
     publisher: "Indiana University Bulletin"
-    date: "2026-11-04"
+    date: "2026-12-04"
   - title: "Session Dates"
     url: "https://registrar.arizona.edu/faculty-staff-resources/room-class-scheduling/schedule-classes/session-codes-dates"
     publisher: "University of Arizona registrar"
-    date: "2026-11-04"
+    date: "2026-12-04"
   - title: "Academic Calendar"
     url: "https://scheduling.rutgers.edu/academic-calendar/"
     publisher: "Rutgers scheduling"
-    date: "2026-11-04"
+    date: "2026-12-04"
   - title: "Spring 2027 Academic Calendar"
     url: "https://registrar.illinois.edu/faculty-staff/calendars/academic-calendars/academic-calendars-archive/spring-academic-calendar-27/"
     publisher: "University of Illinois Urbana-Champaign registrar"
-    date: "2026-11-04"
+    date: "2026-12-04"
   - title: "2026-27 Twin Cities and Rochester calendar"
     url: "https://asr.umn.edu/2026-27-twin-cities-and-rochester-calendar"
     publisher: "University of Minnesota"
-    date: "2026-11-04"
+    date: "2026-12-04"
   - title: "Academic Calendar"
     url: "https://secfac.wisc.edu/academic-calendar/"
     publisher: "University of Wisconsin-Madison"
-    date: "2026-11-04"
+    date: "2026-12-04"
   - title: "University Calendar"
     url: "https://catalog.registrar.uiowa.edu/calendar/"
     publisher: "University of Iowa registrar"
@@ -121,11 +121,11 @@ sources:
   - title: "Academic Calendars"
     url: "https://registrar.utk.edu/academic-calendar/"
     publisher: "University of Tennessee, Knoxville registrar"
-    date: "2026-11-04"
+    date: "2026-12-04"
   - title: "Academic Calendar: 2026-2027"
     url: "https://registrar.vt.edu/dates-deadlines/academic-calendar/2026-2027.html"
     publisher: "Virginia Tech registrar"
-    date: "2026-11-04"
+    date: "2026-12-04"
   - title: "Semester Calendar 2026-2027"
     url: "https://academiccatalog.umd.edu/about-university/academic-calendar/semester-calendar/"
     publisher: "University of Maryland"
@@ -147,7 +147,7 @@ assets:
     group: spring-semester-2027
     title: "Spring Semester 2027: First Days at 24 Universities"
     subtitle: "First day, add deadline, spring break and last class, from each registrar"
-    note: "Source: each university's registrar or catalog calendar, read Nov. 4, 2026. Dates are subject to change; check your registrar."
+    note: "Source: each university's registrar or catalog calendar, read Dec. 4, 2026 (UNC, Florida, NC State, Iowa and Maryland as of Nov. 4). Dates are subject to change; check your registrar."
     description: "Two-page table of the spring 2027 first day, last day to add, spring break and last class at 24 universities, from each registrar calendar."
     alt: "Table of spring semester 2027 first days at 24 universities from Jan. 6 to Jan. 27"
     landscape: true
@@ -171,7 +171,7 @@ assets:
       - { cells: { school: "University of Kentucky", first: "Mon., Jan. 11", add: "Jan. 15", brk: "Mar. 15-20", last: "Apr. 28" }, src: 9 }
       - { cells: { school: "University of Southern California (USC)", first: "Mon., Jan. 11", add: "Not listed", brk: "Mar. 14-21", last: "Apr. 30" }, src: 10 }
       - { cells: { school: "NC State", first: "Mon., Jan. 11", add: "Not listed", brk: "Mar. 15-19", last: "Apr. 27" }, src: 11 }
-      - { cells: { school: "University of Utah", first: "Mon., Jan. 11", add: "Jan. 15", brk: "Mar. 6-14", last: "Apr. 27" }, src: 12 }
+      - { cells: { school: "University of Utah", first: "Mon., Jan. 11", add: "Jan. 22", brk: "Mar. 6-14", last: "Apr. 27" }, src: 12 }
       - { cells: { school: "University of Georgia (UGA)", first: "Mon., Jan. 11", add: "Jan. 15", brk: "Not listed", last: "Apr. 26" }, src: 13 }
       - { cells: { school: "Louisiana State University (LSU)", first: "Mon., Jan. 11", add: "Jan. 21", brk: "Mar. 8-12", last: "May 1" }, src: 14 }
       - { cells: { school: "Indiana University Bloomington", first: "Mon., Jan. 11", add: "Not listed", brk: "Not listed", last: "Not listed" }, src: 15 }
@@ -198,7 +198,7 @@ downloads:
 draft: false
 ---
 
-Spring 2027 classes begin on Monday, Jan. 11 at 12 of the 24 big universities whose registrar calendars we read on Nov. 4, 2026: Ohio State, the University of Texas (UT) at Austin, Florida, Penn State, Arizona State University (ASU), Kentucky, the University of Southern California (USC), NC State, Utah, the University of Georgia (UGA), Louisiana State University (LSU) and Indiana Bloomington. Seven more start Tuesday, Jan. 19, the day after Martin Luther King Jr. (MLK) Day on Monday, Jan. 18.
+The first day of spring semester 2027 ranges from Wednesday, Jan. 6 to Wednesday, Jan. 27 at the 24 big universities whose registrar calendars we read. Classes begin on Monday, Jan. 11 at 12 of the 24: Ohio State, the University of Texas (UT) at Austin, Florida, Penn State, Arizona State University (ASU), Kentucky, the University of Southern California (USC), NC State, Utah, the University of Georgia (UGA), Louisiana State University (LSU) and Indiana Bloomington. We rechecked the registrar pages on Dec. 4, 2026; the North Carolina (Chapel Hill), Florida, NC State, Iowa and Maryland pages did not load that day, so their dates are from Nov. 4. Seven more start Tuesday, Jan. 19, the day after Martin Luther King Jr. (MLK) Day on Monday, Jan. 18.
 
 Florida State University (FSU) and the University of North Carolina (UNC) at Chapel Hill start earliest, on Wednesday, Jan. 6. The University of Maryland, College Park starts latest, on Wednesday, Jan. 27. Every date below is 2027, and every registrar warns that calendars can change.
 
@@ -219,7 +219,7 @@ The table is sorted by first day. The add column is the one most lists leave out
 | University of Kentucky | Mon., Jan. 11 | Jan. 15 | Mar. 15-20 | Apr. 28 | May 6 |
 | University of Southern California (USC) | Mon., Jan. 11 | Not listed | Mar. 14-21 | Apr. 30 | May 12 |
 | NC State | Mon., Jan. 11 | Not listed | Mar. 15-19 | Apr. 27 | May 5 |
-| University of Utah | Mon., Jan. 11 | Jan. 15 | Mar. 6-14 | Apr. 27 | May 5 |
+| University of Utah | Mon., Jan. 11 | Jan. 22 | Mar. 6-14 | Apr. 27 | May 5 |
 | University of Georgia (UGA) | Mon., Jan. 11 | Jan. 15 | Not listed | Apr. 26 | May 4 |
 | Louisiana State University (LSU) | Mon., Jan. 11 | Jan. 21 | Mar. 8-12 | May 1 | May 8 |
 | Indiana University Bloomington | Mon., Jan. 11 | Not listed | Not listed | Not listed | Not listed |
@@ -233,7 +233,7 @@ The table is sorted by first day. The add column is the one most lists leave out
 | Virginia Tech | Tue., Jan. 19 | Not listed | Mar. 6-14 | May 5 | May 12 |
 | University of Maryland, College Park | Wed., Jan. 27 | Not listed | Mar. 14-21 | May 11 | May 20 |
 
-Notes on the table: Arizona State lists Jan. 11 for Session C, and its add date is Jan. 17 (drop Jan. 24). Penn State's regular add date is Jan. 17 at 11:59 p.m. Eastern Time (ET). The University of Texas lists Jan. 19 for undergraduate adds. The University of Georgia and Florida list drop/add windows ending Jan. 15 (Florida's runs Jan. 11 to 15). UNC lists late registration ending Jan. 12, and its break runs from Friday, Mar. 5 at 5 p.m. until classes resume Mar. 15. The University of Arizona's page shows a regular session from Wed., Jan. 13 to May 5, and no other dates. Indiana's registration bulletin gives only the first day, Jan. 11.
+Notes on the table: Arizona State lists Jan. 11 for Session C, and its add date is Jan. 17 (drop Jan. 24). Penn State's regular add date is Jan. 17 at 11:59 p.m. Eastern Time (ET). The University of Texas lists Jan. 19 for undergraduate adds. The University of Georgia and Florida list drop/add windows ending Jan. 15 (Florida's runs Jan. 11 to 15). UNC lists late registration ending Jan. 12, and its break runs from Friday, Mar. 5 at 5 p.m. until classes resume Mar. 15. The University of Arizona's page shows a regular session from Wed., Jan. 13 to May 5, and no other dates. Indiana's registration bulletin gives only the first day, Jan. 11.  Utah's Jan. 22 is the last day to add, drop and audit semester-length classes; Jan. 15 applies only to first-half classes.
 
 ## How many universities start each week of January 2027?
 
