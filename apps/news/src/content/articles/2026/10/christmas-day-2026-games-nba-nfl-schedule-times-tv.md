@@ -3,6 +3,7 @@ title: "Christmas Day 2026 Games: 5 NBA and 3 NFL From 12 p.m. ET"
 description: "Christmas Day 2026 has eight games on Fri., Dec. 25, from 12 p.m. to 10:30 p.m. ET. The table adds Pacific times and TV for each, plus a printable."
 type: explainer
 publishedAt: "2026-10-26T05:20:00-04:00"
+updatedAt: "2026-12-04T15:25:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["NBA Christmas Day 2026 games", "Christmas Day games 2026 schedule", "NFL Christmas Day 2026 Netflix", "what games are on Christmas 2026"]
@@ -20,7 +21,7 @@ assets:
     layout: list
     columns: ["Start time", "Game and where to watch"]
     rows:
-      - ["12 p.m. ET / 9 a.m. PT", "Spurs at Knicks, NBA · ESPN and ABC"]
+      - ["12 p.m. ET / 9 a.m. PT", "Spurs at Knicks, NBA · ESPN and ABC; alt-cast ESPN2, Disney+"]
       - ["1 p.m. ET / 10 a.m. PT", "Packers at Bears, NFL · Netflix"]
       - ["2:30 p.m. ET / 11:30 a.m. PT", "Heat at Celtics, NBA · ESPN and ABC"]
       - ["4:30 p.m. ET / 1:30 p.m. PT", "Bills at Broncos, NFL · Netflix"]
@@ -55,6 +56,8 @@ faq:
     a: "Five games on Friday, Dec. 25, 2026, per NBA.com: Spurs at Knicks at 12 p.m. ET, Heat at Celtics at 2:30 p.m. ET, 76ers at Lakers at 5 p.m. ET, Thunder at Timberwolves at 8 p.m. ET and Nuggets at Warriors at 10:30 p.m. ET."
   - q: "What channel are the NBA Christmas Day games on in 2026?"
     a: "All games will once again air on both ESPN and the American Broadcasting Company (ABC), according to the ESPN Press Room release of Aug. 11, 2026. ESPN games also stream on the ESPN App."
+  - q: "Where can you watch the Spurs-Knicks game in a Disney version?"
+    a: "ESPN Press Room said on Nov. 11, 2026 that the animated Dunk the Halls alternate presentation of Spurs at Knicks, at noon ET on Christmas Day, will be on ESPN2, Disney+, Disney Channel and the ESPN App. The regular ESPN and ABC telecast continues."
   - q: "Is the NFL on Netflix on Christmas Day 2026?"
     a: "Yes, for two of the three games. Packers at Bears (1 p.m. ET) and Bills at Broncos (4:30 p.m. ET) are on Netflix, per NFL.com and Netflix Tudum. Rams at Seahawks (8:15 p.m. ET) is on FOX."
   - q: "What time is the last Christmas Day game in 2026?"
@@ -62,6 +65,10 @@ faq:
   - q: "Which Christmas Day 2026 games are rematches?"
     a: "NBA.com's headline calls Spurs at Knicks an NBA Finals rematch, and NFL.com calls Rams at Seahawks a rematch of last season's National Football Conference (NFC) Championship Game."
 sources:
+  - title: "Disney, ESPN and the NBA team up for third 'Dunk the Halls' animated NBA Christmas Day presentation"
+    url: "https://espnpressroom.com/press-release/disney-espn-and-the-nba-team-up-for-third-dunk-the-halls-animated-nba-christmas-day-presentation/"
+    publisher: "ESPN Press Room"
+    date: "2026-11-11"
   - title: "NBA Finals rematch at MSG tips off 2026 NBA on Christmas Day action"
     url: "https://www.nba.com/news/nba-on-christmas-day-schedule-2026-27"
     publisher: "NBA.com"
@@ -131,9 +138,11 @@ The first tip is at noon ET. Two pairs of starts sit close together on the clock
 
 ## Which NBA games are on Christmas Day 2026?
 
-NBA.com announced the five-game slate on Aug. 11, 2026. The home team is listed second in the table above: the Knicks, Celtics, Lakers, Timberwolves and Warriors all host. NBA.com says the defending champion Knicks host the Spurs, and its headline calls that opener an NBA Finals rematch.
+NBA.com announced the five-game slate on Aug. 11, 2026. NBA.com says the defending champion Knicks host the Spurs, and its headline calls that opener an NBA Finals rematch.
 
 The ESPN Press Room release of the same date says all games will once again air on both ESPN and ABC. ESPN games also stream on the ESPN App.
+
+Spurs at Knicks also has an alternate version. In a Nov. 11, 2026 release, ESPN Press Room said the third animated "Dunk the Halls" presentation of the noon ET game will be available on ESPN2, Disney+, Disney Channel and the ESPN App. It is set on Main Street, U.S.A., at Magic Kingdom Park and includes "Angel's Halftime Video Dance Party" at halftime. The regular ESPN and ABC telecast continues.
 
 For context, the 2025 Christmas Day results, from NBA recaps, were the Knicks over the Cavaliers 126-124, the Spurs over the Thunder 117-102 and the Nuggets over the Timberwolves 142-138 in overtime. Those are last year's scores and say nothing about 2026.
 
