@@ -118,7 +118,7 @@ Each hint gives the kind of word and the first and last letters. The theme hints
 - **24-Down** (3 letters), *Secret agent*: an undercover operative; Letters: first S, last Y.
 - **27-Down** (3 letters), *Trivial complaint*: a petty gripe, also a word for a tiny egg of a louse; Letters: first N, last T.
 
-Play rules for a 10-by-10 grid like today's are on the [Midi hub](/news/topic/nyt-midi-crossword/#how-it-works). The [Dec. 2 Midi answers](/news/nyt-midi-crossword-answers-december-2-2026/) cover Letter Openers, today's [Mini Crossword](/news/nyt-mini-crossword-answers-december-3-2026/) and the [daily Crossword](/news/nyt-crossword-answers-december-3-2026/) have their own pages, and a [December calendar](/december-calendars.html) or a [yearly calendar](/printable-yearly-calendar.html) can hold the dates of the week.
+Play rules for a 10-by-10 grid like today's are on the [Midi hub](/news/topic/nyt-midi-crossword/#how-it-works). The [Dec. 2 Midi answers](/news/nyt-midi-crossword-answers-december-2-2026/) cover Letter Openers, Friday's grid, Broadly Speaking, is on the [Dec. 4 Midi page](/news/nyt-midi-crossword-answers-december-4-2026/), today's [Mini Crossword](/news/nyt-mini-crossword-answers-december-3-2026/) and the [daily Crossword](/news/nyt-crossword-answers-december-3-2026/) have their own pages, and a [December calendar](/december-calendars.html) or a [yearly calendar](/printable-yearly-calendar.html) can hold the dates of the week.
 
 ## Today's NYT Midi answers (spoilers)
 

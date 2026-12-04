@@ -187,7 +187,7 @@ Today's grid has a revealer in row 10, and the rules for the puzzle are on our [
 
 Set aside a solving slot on the [December 2026 calendar to print](/december-calendars.html) or the [weekly calendar](/printable-weekly-calendar.html).
 
-Pair it with the [Mini for Dec. 3](/news/nyt-mini-crossword-answers-december-3-2026/) and the [Midi for Dec. 3](/news/nyt-midi-crossword-answers-december-3-2026/). Wednesday's grid is in our [Crossword answers for Dec. 2](/news/nyt-crossword-answers-december-2-2026/).
+Pair it with the [Mini for Dec. 3](/news/nyt-mini-crossword-answers-december-3-2026/) and the [Midi for Dec. 3](/news/nyt-midi-crossword-answers-december-3-2026/). Wednesday's grid is in our [Crossword answers for Dec. 2](/news/nyt-crossword-answers-december-2-2026/), and Friday's in the [Crossword answers for Dec. 4](/news/nyt-crossword-answers-december-4-2026/).
 
 More puzzles for Thursday: [Wordle](/news/wordle-hint-answer-today-december-3-2026-1993/), [Connections](/news/nyt-connections-hints-answers-december-3-2026-1271/), [Strands](/news/nyt-strands-hints-answers-december-3-2026-1005/), [Spelling Bee](/news/nyt-spelling-bee-hints-answers-december-3-2026/), [Pips](/news/nyt-pips-hints-answers-december-3-2026/), [Letter Boxed](/news/nyt-letter-boxed-answer-hints-december-3-2026/) and [Contexto](/news/contexto-answer-hints-december-3-2026-1537/).
 
