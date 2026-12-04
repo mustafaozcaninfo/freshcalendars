@@ -1,0 +1,28 @@
+{
+ "center_letter": "w",
+ "outer_letters": "dhilot",
+ "pangrams": [
+  "withhold"
+ ],
+ "answers": [
+  "hollow",
+  "howl",
+  "twilit",
+  "twill",
+  "twit",
+  "whit",
+  "widow",
+  "widowhood",
+  "width",
+  "wild",
+  "wildwood",
+  "will",
+  "willow",
+  "wilt",
+  "with",
+  "wood",
+  "woohoo",
+  "wool",
+  "woot"
+ ]
+}
