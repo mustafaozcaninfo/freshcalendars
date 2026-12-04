@@ -73,7 +73,7 @@ internalLinks:
     label: "2026 holidays list"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [brooklyn-grand-army-plaza-menorah-2026-lighting-times, how-to-play-dreidel-rules-printable-hanukkah-2026, union-square-menorah-lighting-2026-schedule-december-4-11]
+related: [chanukah-on-the-square-2026-trafalgar-square-menorah-december-4-12, how-to-play-dreidel-rules-printable-hanukkah-2026, union-square-menorah-lighting-2026-schedule-december-4-11]
 downloads:
   - group: "Hanukkah 2026 printables"
     title: "Hanukkah 2026 Calendar"

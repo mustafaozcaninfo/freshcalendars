@@ -126,7 +126,7 @@ internalLinks:
     label: "When is Christmas Day?"
   - href: "/when-is/new-years-eve/"
     label: "When is New Year's Eve?"
-related: [tesco-christmas-opening-hours-2026-boxing-day, lidl-christmas-opening-hours-2026-boxing-day, morrisons-christmas-opening-hours-2026-boxing-day]
+related: [tesco-christmas-opening-hours-2026-boxing-day, lidl-christmas-opening-hours-2026-boxing-day, iceland-christmas-opening-hours-2026-boxing-day]
 downloads:
   - group: "Aldi UK Christmas Hours 2026-27 printables"
     title: "Aldi UK Christmas Hours 2026-27: Dec. 24 to Jan. 4"
