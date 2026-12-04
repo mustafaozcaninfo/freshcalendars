@@ -160,12 +160,16 @@ The calendar's December column, with the Nov. 29 and Nov. 30 cells that run into
 | Mon., Dec. 14 to Thu., Dec. 17 | 8 a.m.-10 p.m. daily |
 | Fri., Dec. 18 and Sat., Dec. 19 | 8 a.m.-11 p.m. |
 | Sun., Dec. 20 | 9 a.m.-9 p.m. |
-| Mon., Dec. 21 to Wed., Dec. 23 | 8 a.m.-11 p.m. daily |
+| Mon., Dec. 21 | 8 a.m.-11 p.m. |
+| Tue., Dec. 22 | 8 a.m.-11 p.m. |
+| Wed., Dec. 23 | 8 a.m.-11 p.m. |
 | Thu., Dec. 24 | 8 a.m.-6 p.m. |
 | Fri., Dec. 25 | Closed |
 | Sat., Dec. 26 | 8 a.m.-9 p.m. |
 | Sun., Dec. 27 | 10 a.m.-7 p.m. |
-| Mon., Dec. 28 to Wed., Dec. 30 | 9 a.m.-9 p.m. daily |
+| Mon., Dec. 28 | 9 a.m.-9 p.m. |
+| Tue., Dec. 29 | 9 a.m.-9 p.m. |
+| Wed., Dec. 30 | 9 a.m.-9 p.m. |
 | Thu., Dec. 31 | 9 a.m.-6 p.m. |
 | Fri., Jan. 1, 2027 | Regular hours (9 a.m.-9 p.m. Monday to Saturday) |
 
