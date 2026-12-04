@@ -3,7 +3,7 @@ title: "Australian Open 2027 Dates: Jan. 10-31, Finals Jan. 30-31"
 description: "The Australian Open 2027 runs Jan. 10-31 at Melbourne Park, with finals Jan. 30-31. ET and PT times use 2026 sessions; the 2027 order of play is not out."
 type: news
 publishedAt: "2026-10-28T18:00:00-04:00"
-updatedAt: "2026-11-29T21:25:00-05:00"
+updatedAt: "2026-12-03T23:23:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["australian open 2027 dates", "australian open 2027 schedule", "australian open time zones us uk", "australian open 2027 tv"]
@@ -29,16 +29,16 @@ faq:
   - q: "What are the Australian Open 2027 dates?"
     a: "Jan. 10-31, 2027, at Melbourne Park, according to the ausopen.com What's On page. Kids Tennis Day is Sunday, Jan. 10, qualifying begins Jan. 11, main-draw action begins Jan. 17 and the finals are on Jan. 30 and 31. The provisional schedule (August 2026 version, subject to change) lists the women's singles final on Jan. 30 and the men's singles final on Jan. 31. The Jan. 11 qualifying start comes from an Aug. 3, 2026 ausopen.com article."
   - q: "What channel shows the Australian Open 2027 in the U.S.?"
-    a: "The Australian Open's Broadcast Partners page lists ESPN and Tennis Channel for the USA and The Sports Network (TSN) and Réseau des sports (RDS) for Canada (checked Nov. 29, 2026). The 2027 U.S. channel list by round is not yet published. ESPN holds the U.S. rights through 2031, according to a May 19, 2022 report by Ministry of Sport citing Tennis Australia."
+    a: "The Australian Open's Broadcast Partners page lists ESPN and Tennis Channel for the USA and The Sports Network (TSN) and Réseau des sports (RDS) for Canada (checked Dec. 3, 2026). The 2027 U.S. channel list by round is not yet published. ESPN holds the U.S. rights through 2031, according to a May 19, 2022 report by Ministry of Sport citing Tennis Australia."
   - q: "What channel shows the Australian Open 2027 in the UK?"
-    a: "The Australian Open's Broadcast Partners page lists HBO Max for the UK and Ireland (checked Nov. 29, 2026). The Lawn Tennis Association (LTA) says instead that you can watch and stream all of the 2027 Australian Open live on TNT Sports and discovery+. The two pages differ, so check closer to January."
+    a: "The Australian Open's Broadcast Partners page lists HBO Max for the UK and Ireland (checked Dec. 3, 2026). The Lawn Tennis Association (LTA) says instead that you can watch and stream all of the 2027 Australian Open live on TNT Sports and discovery+. The two pages differ, so check closer to January."
   - q: "What time do Australian Open matches start in ET?"
     a: "The 2027 times are not yet published. In 2026, night sessions on Rod Laver Arena began at 7 p.m. Melbourne time, which is 3 a.m. ET on the same calendar day."
 sources:
   - title: "What's On 2027"
     url: "https://ausopen.com/whats-on"
     publisher: "Tennis Australia (ausopen.com)"
-    date: "2026-11-12"
+    date: "2026-12-03"
   - title: "Belle Thompson earns wildcard into AO 2027 qualifying"
     url: "https://ausopen.com/articles/news/belle-thompson-earns-wildcard-ao-2027-qualifying"
     publisher: "Australian Open (ausopen.com)"
@@ -50,7 +50,7 @@ sources:
   - title: "Broadcast Partners"
     url: "https://ausopen.com/broadcasters"
     publisher: "Australian Open"
-    date: "2026-11-28"
+    date: "2026-12-03"
   - title: "Australian Open 2027 dates announced"
     url: "https://ausopen.com/node/261931"
     publisher: "Australian Open (ausopen.com)"
@@ -89,6 +89,14 @@ sources:
     url: "https://ausopen.com/articles/news/sinner-alcaraz-gauff-and-osaka-headline-biggest-ever-1-point-slam-ao-2027"
     publisher: "Australian Open"
     date: "2026-10-08"
+  - title: "The first six wildcards for the 2027 Australian Open have just been confirmed including 'next Ash Barty'"
+    url: "https://www.tennis365.com/australian-open/six-wildcards-2027-australian-open-ash-barty"
+    publisher: "Tennis365 (Liam McMillen)"
+    date: "2026-11-30"
+  - title: "Australia's next Ash Barty? Teenage tennis talent Emerson Jones headlines first six Australian Open 2027 wildcards"
+    url: "https://tennisuptodate.com/wta/australias-next-ash-barty-teenage-tennis-talent-emerson-jones-headlines-first-six-australian-open-2027-wildcards"
+    publisher: "Tennis Uptodate (Cristhián Avila)"
+    date: "2026-11-30"
 internalLinks:
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
@@ -123,8 +131,8 @@ assets:
         - { date: "2027-01-30", time: TBA, title: "Women's singles final (provisional)", detail: "Provisional schedule, subject to change", src: 4, quote: "which in 2027 will be held on 30 and 31 January" }
         - { date: "2027-01-31", time: TBA, title: "Men's singles final (provisional)", detail: "Provisional schedule, subject to change", src: 4, quote: "which in 2027 will be held on 30 and 31 January" }
       unconfirmed:
-        - { label: "Order of play and session times", why: "Not yet published as of Nov. 29, 2026" }
-        - { label: "Draw ceremony date and time", why: "Not yet published as of Nov. 29, 2026" }
+        - { label: "Order of play and session times", why: "Not yet published as of Dec. 3, 2026" }
+        - { label: "Draw ceremony date and time", why: "Not yet published as of Dec. 3, 2026" }
 draft: false
 downloads:
   - group: "Australian Open 2027 Planner printables"
@@ -156,7 +164,7 @@ The rows below come from ausopen.com: the What's On page, the Mar. 23, 2026 anno
 | Main Draw Week Two begins | Jan. 25 | Monday |
 | Finals | Jan. 30 and Jan. 31 | Saturday and Sunday |
 
-The ausopen.com provisional schedule, a one-page PDF with the footer "Match dates and schedule are subject to change. Version current as of August 2026," lists the women's singles final for Saturday, Jan. 30 and the men's singles final for Sunday, Jan. 31, and qualifying for Jan. 11 to Jan. 16. It has no session times or court order. Kids Tennis Day presented by Emirates is Sunday, Jan. 10, the first day of the event, according to an Australian Open article published Nov. 6, 2026, and it is played on five official match courts including a 3,000-seat arena; no start or end time is given. The draw ceremony date and time are not yet published as of Nov. 29, 2026. Early-bird ticket prices have ended: a July 21, 2026 ausopen.com ticketing article offered them until 12:59 p.m. on Monday, Nov. 30, 2026, which, read as Melbourne time, was 8:59 p.m. ET on Sunday, Nov. 29. The article names no time zone, and we found no newer price list on ausopen.com. Tickets are sold through Ticketmaster. Melbourne Park, the venue operator, says in its guide updated Nov. 17, 2026 that daily Ground Pass numbers will be capped for the first time in 2027; the size of the cap is not published. Opening Week includes qualifying, player practice, Kids Tennis Day and live entertainment across the precinct. The AO 1 Point Slam takes over Rod Laver Arena on Wednesday, Jan. 13, during Opening Week, with Jannik Sinner, Carlos Alcaraz, Coco Gauff and Naomi Osaka headlining, according to an Oct. 8, 2026 ausopen.com article; tickets start from A$59 (Australian dollars) and no session time is given. The Lawn Tennis Association (LTA), the UK tennis body, lists qualifying for Monday, Jan. 11 to Saturday, Jan. 16. Mark the three weeks on our [January 2027 printable calendar](/january-calendars.html) or use the planner in the downloads box.
+The ausopen.com provisional schedule, a one-page PDF with the footer "Match dates and schedule are subject to change. Version current as of August 2026," lists the women's singles final for Saturday, Jan. 30 and the men's singles final for Sunday, Jan. 31, and qualifying for Jan. 11 to Jan. 16. It has no session times or court order. Kids Tennis Day presented by Emirates is Sunday, Jan. 10, the first day of the event, according to an Australian Open article published Nov. 6, 2026, and it is played on five official match courts including a 3,000-seat arena; no start or end time is given. The draw ceremony date and time are not yet published as of Dec. 3, 2026. Early-bird ticket prices have ended: a July 21, 2026 ausopen.com ticketing article offered them until 12:59 p.m. on Monday, Nov. 30, 2026, which, read as Melbourne time, was 8:59 p.m. ET on Sunday, Nov. 29. The article names no time zone, and we found no newer price list on ausopen.com. Tickets are sold through Ticketmaster. Melbourne Park, the venue operator, says in its guide updated Nov. 17, 2026 that daily Ground Pass numbers will be capped for the first time in 2027; the size of the cap is not published. Opening Week includes qualifying, player practice, Kids Tennis Day and live entertainment across the precinct. The AO 1 Point Slam takes over Rod Laver Arena on Wednesday, Jan. 13, during Opening Week, with Jannik Sinner, Carlos Alcaraz, Coco Gauff and Naomi Osaka headlining, according to an Oct. 8, 2026 ausopen.com article; tickets start from A$59 (Australian dollars) and no session time is given. The Lawn Tennis Association (LTA), the UK tennis body, lists qualifying for Monday, Jan. 11 to Saturday, Jan. 16. Mark the three weeks on our [January 2027 printable calendar](/january-calendars.html) or use the planner in the downloads box.
 
 ## What time do Australian Open matches start in the U.S. and UK?
 
@@ -174,11 +182,26 @@ A morning start in Melbourne falls on the previous evening in the United States,
 
 ## Where can you watch the Australian Open 2027 in the U.S. and UK?
 
-The tournament's own Broadcast Partners page on ausopen.com, checked Nov. 29, 2026, lists HBO Max for the UK and Ireland and ESPN and Tennis Channel for the United States. The page gives no year for these deals, so it does not confirm 2027 rights by itself.
+The tournament's own Broadcast Partners page on ausopen.com, checked Dec. 3, 2026, lists HBO Max for the UK and Ireland and ESPN and Tennis Channel for the United States. The page gives no year for these deals, so it does not confirm 2027 rights by itself.
 
 The LTA says something different for the UK: "Watch and stream all of the 2027 Australian Open live on Turner Network Television (TNT) Sports and discovery+." The two pages differ, so check the broadcaster closer to January.
 
 For the United States, ausopen.com lists ESPN and Tennis Channel; for Canada it lists The Sports Network (TSN) and Réseau des sports (RDS). ESPN holds U.S. Australian Open rights through 2031, according to a May 19, 2022 Ministry of Sport report that cited Tennis Australia. The 2027 U.S. channel list by round is not yet published.
+
+## Who has an Australian Open 2027 wildcard?
+
+The first six main-draw singles wildcards are confirmed, according to Tennis365 and Tennis Uptodate, both dated Nov. 30, 2026. ausopen.com had no article on them as of Dec. 3, 2026, and the two outlets agree on the names and routes.
+
+| Player | Country | Wildcard route |
+|---|---|---|
+| Emerson Jones | Australia | Australian Pro Tour wildcard race |
+| Dane Sweeny | Australia | Australian Pro Tour wildcard race |
+| Sho Shimabukuro | Japan | Asia-Pacific Wildcard Playoff, Chengdu, China |
+| Shi Han | China | Asia-Pacific Wildcard Playoff, Chengdu, China |
+| Nishesh Basavareddy | United States | United States Tennis Association (USTA) wildcard challenge |
+| Reese Brantmeier | United States | United States Tennis Association (USTA) wildcard challenge |
+
+The Australian race ended at the City of Playford Tennis International, where Sweeny beat Tristan Schoolkate in the final, both outlets report. Tennis Uptodate says all six are main-draw invitations and that Jake Delaney and Belle Thompson received qualifying wildcards.
 
 ## Who won the Australian Open in 2026?
 
