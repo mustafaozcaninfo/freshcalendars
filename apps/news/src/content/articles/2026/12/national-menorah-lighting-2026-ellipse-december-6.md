@@ -90,7 +90,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/holidays/"
     label: "2026 holidays list"
-related: [hanukkah-2026-dates-calendar, miami-menorah-lightings-2026-miami-beach-fort-lauderdale-delray, chicago-menorah-lighting-2026-daley-plaza-december-8]
+related: [hanukkah-2026-dates-calendar, miami-menorah-lightings-2026-miami-beach-fort-lauderdale-delray, cleveland-menorah-lighting-2026-public-square-december-7]
 draft: false
 ---
 
