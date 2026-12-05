@@ -105,7 +105,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [black-friday-2026-store-hours-walmart-target-best-buy, michaels-black-friday-2026-free-advent-calendar-november-27, cyber-monday-2026-date-sale-start-times-by-store]
+related: [black-friday-2026-store-hours-walmart-target-best-buy, michaels-black-friday-2026-free-advent-calendar-november-27, is-barnes-and-noble-open-christmas-day-2026-christmas-eve-hours]
 downloads:
   - group: "Barnes & Noble Black Friday 2026 Offers printables"
     title: "Barnes & Noble Black Friday 2026 Offers"
