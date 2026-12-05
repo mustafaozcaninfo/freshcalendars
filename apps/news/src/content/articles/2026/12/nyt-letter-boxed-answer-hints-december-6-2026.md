@@ -119,7 +119,7 @@ Four legal words from the list, none of them in the Times' route. Try one to see
 | Brain | 5 |
 | Ovary | 5 |
 
-Print the [December 2026 calendar](/december-calendars.html) or the [weekly page](/printable-weekly-calendar.html). Saturday's box is on the [Dec. 5 Letter Boxed page](/news/nyt-letter-boxed-answer-hints-december-5-2026/), and [Monday's Letter Boxed](/news/nyt-letter-boxed-answer-hints-december-7-2026/) is up next.
+Print the [December 2026 calendar](/december-calendars.html) or the [weekly page](/printable-weekly-calendar.html). Saturday's box is on the [Dec. 5 Letter Boxed page](/news/nyt-letter-boxed-answer-hints-december-5-2026/).
 
 ## Today's Letter Boxed answer (spoilers)
 
