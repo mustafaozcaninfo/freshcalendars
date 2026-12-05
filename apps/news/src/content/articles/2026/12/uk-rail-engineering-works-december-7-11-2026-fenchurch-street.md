@@ -149,7 +149,7 @@ assets:
         - { date: "2026-12-10", cells: { Where: "c2c, London Fenchurch Street", What: "Last night of no trains after 20:45; diverted to Liverpool Street" }, src: 1, quote: "c2c Monday 7 to Thursday 10 December" }
         - { date: "2026-12-11", cells: { Where: "London Northwestern Railway, Watford Junction to St Albans Abbey", What: "Buses replace the 05:51 and 06:09 trains on Mon., Wed. and Fri." }, src: 17, quote: "Mon 7 to Fri 11 December" }
       unconfirmed:
-        - { label: "TfL Underground and Elizabeth line", why: "TfL status was not checked for this story" }
+        - { label: "TfL Tube and Elizabeth line", why: "TfL status was not checked for this story" }
         - { label: "CrossCountry, Chiltern and Thameslink midweek works", why: "Not confirmed; no page opened" }
 ---
 
