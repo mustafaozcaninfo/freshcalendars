@@ -46,7 +46,7 @@ hero:
     authorUrl: "https://commons.wikimedia.org/wiki/User:TenthAvenueFreezeOut"
 summary:
   - "The Counter-Strike 2 (CS2) Major in Singapore has 32 teams and runs Nov. 24 to Dec. 13, 2026: three Swiss stages, then an eight-team playoff."
-  - "Stage 1 is Nov. 24-27, Stage 2 is Nov. 28 to Dec. 1 and Stage 3 is Dec. 2-6. The playoffs are Dec. 10-13 at the Singapore Indoor Stadium."
+  - "Stages 1 and 2 are done and Stage 3 runs Dec. 2-6. As of Dec. 4, Fut Esports and Furia have reached the Dec. 10-13 playoffs at the Singapore Indoor Stadium; six places are still open."
   - "Playoff sessions start at 5 p.m. Singapore Time on Dec. 10-12, which is 4 a.m. ET. The grand final session is Sunday, Dec. 13, at 2 p.m. there, or 1 a.m. ET the same day."
   - "The prize pool is US$1.25 million, and playoff tickets run from S$144 to S$369 (Singapore dollars) by day."
 faq:
@@ -65,6 +65,30 @@ sources:
     url: "https://www.thekallang.com.sg/events/pgl-major-singapore-2026"
     publisher: "The Kallang"
     date: "2026-11-17"
+  - title: "PGL Major Singapore 2026 Stage 1 results: FlyQuest and NiP lead eight teams into Stage 2"
+    url: "https://www.keengamer.com/articles/features/reportages/pgl-major-singapore-2026-stage-1-results-flyquest-and-nip-lead-eight-teams-into-stage-2/"
+    publisher: "KeenGamer"
+    date: "2026-11-28"
+  - title: "Singapore Major 2026 day 4: Imperial and 100 Thieves advance as Heroic fall"
+    url: "https://www.strafe.com/news/read/singapore-major-2026-day-4-imperial-and-100-thieves-advance-as-heroic-fall/"
+    publisher: "Strafe"
+    date: "2026-11-27"
+  - title: "PGL Singapore Major 2026 Stage 2 day 4: final three teams advance to Stage 3"
+    url: "https://www.strafe.com/news/read/pgl-singapore-major-2026-stage-2-day-4-final-three-teams-advance-to-stage-3/"
+    publisher: "Strafe"
+    date: "2026-12-01"
+  - title: "PGL Major Singapore 2026 Stage 3 Day 3 results"
+    url: "https://www.hotspawn.com/counter-strike/news/pgl-major-singapore-2026-stage-3-day-3-results"
+    publisher: "Hotspawn"
+    date: "2026-12-04"
+  - title: "FURIA cruise past 1win into Singapore playoffs"
+    url: "https://www.hltv.org/news/46178/furia-cruise-past-1win-into-singapore-playoffs"
+    publisher: "HLTV"
+    date: "2026-12-04"
+  - title: "FUT Esports, FURIA become first teams qualified for CS2 Singapore Major playoffs"
+    url: "https://www.gosugamers.net/counterstrike/news/79568-fut-esports-furia-become-first-teams-qualified-for-cs2-singapore-major-playoffs"
+    publisher: "GosuGamers"
+    date: "2026-12-04"
 internalLinks:
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
@@ -80,6 +104,7 @@ downloads:
     pdf: "/news/downloads/cs2-major-singapore-2026/cs2-major-singapore-2026-stage-calendar.pdf"
     png: "/news/downloads/cs2-major-singapore-2026/cs2-major-singapore-2026-stage-calendar.png"
     pages: 2
+updatedAt: "2026-12-04T19:36:00-05:00"
 draft: false
 ---
 
@@ -97,6 +122,23 @@ draft: false
 The format column uses the organizer's wording: Bo1 is a best-of-one map match and Bo3 a best-of-three. The organizer's page gives the Stage 2 and playoff formats only as "Swiss" and a best-of-5 grand final. The Kallang, the venue's operator, lists the event as starting Nov. 25. This story uses the organizer's Nov. 24 date.
 
 The organizer has not published the venue for Stages 1 to 3, match times for those stages, or the playoff split into quarterfinal and semifinal days. Valve has not announced dates for Viewer Pass or Pick'Em.
+
+## CS2 Major Singapore 2026 results so far
+
+Stages 1 and 2 are finished. As of Dec. 4, Stage 3 has played three rounds, according to Hotspawn and GosuGamers. In Stage 3, the eight teams that reach three wins go to the playoffs.
+
+| Stage | Teams that advanced | Record |
+|---|---|---|
+| Stage 1 (Nov. 24-27) | FlyQuest, Ninjas in Pyjamas (NiP) | 3-0 |
+| | Eternal Fire, Team Liquid, PVision | 3-1 |
+| | 100 Thieves, Imperial, Lynn Vision | 3-2 |
+| Stage 2 (Nov. 28 to Dec. 1) | G2 Esports, Fut Esports | 3-0 |
+| | NiP, Astralis, The One | 3-1 |
+| | Nemiga Gaming, 100 Thieves, Natus Vincere (NAVI) | 3-2 |
+
+KeenGamer and Strafe report the Stage 1 field, and Strafe reports the Stage 2 field. Strafe also reports that Team Liquid went out in Stage 2.
+
+After Round 3 on Dec. 4, Fut Esports and Furia are the first two teams in the playoffs, both at 3-0. Astralis and 100 Thieves are out at 0-3. Six teams stand at 2-1 (Team Spirit, The One, G2 Esports, Mouz, Team Vitality and NiP) and six at 1-2 (Nemiga Gaming, NAVI, Falcons, Legacy, BetBoom and Aurora), according to the Stage 3 reports. The other six playoff places are not yet decided; Rounds 4 and 5 are on Dec. 5-6.
 
 ## What time does the CS2 Major final start?
 
