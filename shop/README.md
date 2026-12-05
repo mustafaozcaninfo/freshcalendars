@@ -677,6 +677,15 @@ Read in Cloudflare AI Crawl Control, the owner's Chrome.
 
 **Cloudflare AI Search is off (owner, Dec. 1, 2026).** Search for Agents had been on for the zone since Nov. 28 and an instance for the shop since Nov. 30; billing started Dec. 1 (one full index of the news site was 14.48 million ingestion tokens against 5 million included). The shop's own `/.well-known/search` answered from the news index only, the shop instance failed half its pages on the browser rate limit, and no outside agent had called the endpoint (7 queries in 30 days). Both hosts answer 404 there now and pages carry no `agent:` tags. Do not turn it back on without the owner.
 
+### Dec. 5 checkpoint: after advent (read Dec. 5, 2026, 08:10 UTC)
+
+- **Visits held.** AI assistant visits: 385 (Dec. 1), 395, 355, 351 (Dec. 4), against 420 to 441 at the advent peak; retailer clicks from them 148, 160, 129, 124. Search 111, 121, 110, 94.
+- **The mix moved.** ChatGPT landing sessions on advent pages fell from 296 (Nov. 29) to 144 (Dec. 4); everything else rose from 62 (Nov. 28) to about 169 (Dec. 4): guides, categories and pages 42, clocks and digital calendars 41, planners 36, journals 17, other products 16, calendars 10. The target for Dec. 5 was 100.
+- **The new batches earn:** products of batches 3, 4 and 5 took 40 ChatGPT sessions on Dec. 4 (batch 4 alone 26, four days old), 42 on Dec. 3.
+- **What correlates with a ChatGPT visit** (4,692 products aged six days or more): Amazon's review count and star rating make no difference (visited share 11 to 13% in every band outside advent). A published Fresh Calendars Score does: among launch-week products of the same age, 31 to 34% of scored products were visited against 8 to 14% of unscored ones, in a guide or not. Being in a guide doubles it, five or more listing bullets triples it, and price helps (products of $60 or more: 21% visited, 0.63 sessions each, against 11% and 0.17 under $15). Correlations, not proof: the scored products are the planners and calendars picked first.
+- **Direct visits are not people on some days:** 1,003 on Dec. 1, 448 and 433 on Dec. 3 and 4, nearly all US desktop, one page, 6% clicking. An unnamed crawler; leave it out of any trend.
+- **Housekeeping:** the homepage switched on Dec. 1 (H1 "2027 Planners, Digital Calendars and Clocks"). The daily stock pass ran on Dec. 1 (6,117 checked, 48 hidden, 43 guide picks sold out) and not on Dec. 2 to 5: the task only runs while the Claude app is open. Bing holds 639 pages (569 on Nov. 29). The shop has 6,379 live products.
+
 ### Prompt panel in ChatGPT itself (Nov. 26, 2026)
 
 Six buying questions asked by hand in ChatGPT (five in temporary chat, US stated, "search the web and include links"), then the linked hosts counted. One answer per question, so this is a first read, not a rate.
