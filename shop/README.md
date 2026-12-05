@@ -696,6 +696,17 @@ Read in Cloudflare AI Crawl Control, the owner's Chrome.
 
 **Read on Dec. 12 and Dec. 19:** ChatGPT sessions and all sessions per guide, treated against control, from the Clarity export; and Google clicks on both groups. If treated guides gain and controls do not, upgrade the controls and the remaining 69 guides without a picker.
 
+### Alternatives and price-band guides (live Dec. 5, 2026, articles 235 to 252)
+
+Why these two types: on Google the shop's most clicked guides are brand "alternatives" pages, and price-band guides had the highest share with a ChatGPT session (3 of 4). Every page of this batch opens with the answer paragraph and a picker table and carries five question headings (the pattern of the guide upgrade test above).
+
+- **Ten alternatives:** `day-designer-`, `clever-fox-planner-`, `blue-sky-planner-`, `at-a-glance-planner-`, `panda-planner-`, `full-focus-planner-`, `leuchtturm1917-`, `hatch-restore-`, `cozyla-calendar-` and `hearth-display-alternatives`. The original's products are the reference rows; what the page says about the brand comes only from those listings.
+- **Eight price bands:** `digital-calendars-under-100`, `day-clocks-under-30`, `visual-timers-under-15`, `wall-clocks-under-25`, `appointment-books-under-15`, `daily-planners-under-20`, `sunrise-alarm-clocks-under-30`, `family-planners-under-20`.
+- Work files: `.cache/shop/g2/` (`facts.py`, `TASK.md`, `publish.sh`). Picks come from a catalog snapshot, spread over the price range, one per brand first, with a counter so that two guides do not share products (no pair shares over 40%). Six Sonnet writers, all 18 passed `article_check.py`, published with live stock checks, linked from their categories, sent to IndexNow.
+- **A brand is not a substring.** Three facts files marked the wrong product as "the original" because the brand name appeared in the listing: a notepad that says "full focus", a leather cover that "fits Leuchtturm1917", and Blue Sky planners in a "Day Designer" pattern. Two were caught by the writers, one by reading the list. Mark an original only when the listing title starts with the brand, and read the list before the writers start.
+- **Stock on Dec. 5:** the pass that had not run since Dec. 1 checked 6,323 products, hid 38, and found 67 sold-out picks in live guides, most of them in advent guides whose season has ended; the non-advent ones (pocket notebooks, tear-off desk calendars, planners under $15, day clocks and others, about 17 picks) come first in the next replacement round.
+- **Read with the upgrade test on Dec. 12 and 19:** sessions and Google clicks per guide of this batch.
+
 ### Prompt panel in ChatGPT itself (Nov. 26, 2026)
 
 Six buying questions asked by hand in ChatGPT (five in temporary chat, US stated, "search the web and include links"), then the linked hosts counted. One answer per question, so this is a first read, not a rate.
