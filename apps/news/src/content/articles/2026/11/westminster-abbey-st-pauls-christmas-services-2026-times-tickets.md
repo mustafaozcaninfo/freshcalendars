@@ -1,8 +1,9 @@
 ---
 title: "Westminster Abbey Christmas Services 2026: Midnight Mass at 11 p.m."
-description: "Westminster Abbey's Midnight Mass is 11 p.m. GMT on Dec. 24, or 6 p.m. ET. Every Christmas service at three London cathedrals, ticket rules, ballot date."
+description: "Westminster Abbey's Midnight Mass is 11 p.m. GMT on Dec. 24, or 6 p.m. ET. Every Christmas service at three London cathedrals and ticket rules."
 type: explainer
 publishedAt: "2026-11-20T18:48:00-05:00"
+updatedAt: "2026-12-04T23:30:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["westminster abbey christmas services 2026", "st paul's cathedral christmas services 2026", "midnight mass westminster abbey 2026", "carol services london 2026 tickets"]
@@ -20,7 +21,7 @@ hero:
     authorUrl: "https://www.flickr.com/people/23108377@N07"
 summary:
   - "Westminster Abbey's First Eucharist of Christmas (Midnight Mass) is on Thursday 24 December 2026 from 11.00pm to 12.30am, free, with booking required, per the Abbey."
-  - "The ballot for St Paul's Cathedral's carol services on 19, 23 and 24 December closes on 26 November 2026; the cathedral then contacts successful and unsuccessful entrants."
+  - "The ballot for St Paul's Cathedral's carol services on 19, 23 and 24 December closed on 26 November 2026; entrants were to be told by Wednesday 2 December, and unclaimed tickets go on general sale in December, two per customer."
   - "Southwark Cathedral's First Mass at Christmas starts at 10 p.m. on 24 December and needs no ticket; its 20 and 21 December carol services are sold out."
   - "London is on GMT in December, five hours ahead of ET: 11 p.m. in London is 6 p.m. ET and 3 p.m. PT."
 faq:
@@ -30,8 +31,8 @@ faq:
     a: "Not on the pages we could read on Nov. 20, 2026. Westminster Cathedral is the Catholic cathedral, separate from the Abbey; its Mass times are on its spiritual life page."
   - q: "Does the Abbey close to sightseers at Christmas?"
     a: "We did not find Christmas sightseeing closures for the Abbey on an official page, so none are listed here. Check the Abbey's visit pages before you plan a trip."
-  - q: "Why is the St Paul's ballot deadline on Thanksgiving?"
-    a: "The deadline is Thursday, Nov. 26, 2026, which is also U.S. Thanksgiving. The cathedral gives a date, not a time, so enter before the day starts in London."
+  - q: "Can you still get St Paul's carol service tickets?"
+    a: "The ballot closed on Nov. 26, 2026, and St Paul's said it would contact entrants by Wednesday, Dec. 2. Its Christmas services help page says unclaimed tickets \"will be released for general sale in December\", with a maximum of two per customer; it gives no release date. For Family Carols, reserved seats \"may be released 15 minutes before the event starts\"."
 sources:
   - title: "Advent and Christmas | Westminster Abbey"
     url: "https://www.westminster-abbey.org/worship-music/services-times/advent-and-christmas/"
@@ -65,6 +66,14 @@ sources:
     url: "https://www.westminster-abbey.org/worship-music/watch-services?id=19041"
     publisher: "Westminster Abbey"
     date: "2026-11-20"
+  - title: "Midnight Eucharist | St Paul's Cathedral"
+    url: "https://www.stpauls.co.uk/whats-on/midnight-eucharist-0"
+    publisher: "St Paul's Cathedral"
+    date: "2026-12-04"
+  - title: "FAQs: Christmas services and events | St Paul's Cathedral"
+    url: "https://www.stpauls.co.uk/faqs-christmas-services-and-events"
+    publisher: "St Paul's Cathedral"
+    date: "2026-12-04"
 downloads:
   - group: "London Cathedral Christmas Services 2026 printables"
     title: "London Cathedral Christmas Services 2026"
@@ -101,19 +110,12 @@ assets:
     title: "London Cathedral Christmas Services 2026"
     subtitle: "Westminster Abbey, St Paul's and Southwark Cathedral: times in GMT, ET and PT"
     landscape: true
-    note: "Source: Westminster Abbey, St Paul's Cathedral and Southwark Cathedral Advent and Christmas pages, read Nov. 20, 2026. London is on GMT in December; ET and PT are converted. Ticket rule is in each row's detail. Westminster Abbey Midnight Mass is 11 p.m. GMT on Thu., Dec. 24 (6 p.m. ET, 3 p.m. PT), free, booking required; its other services are in the story."
+    note: "Source: Westminster Abbey, St Paul's Cathedral and Southwark Cathedral Advent and Christmas pages, read Nov. 20 and Dec. 4, 2026. London is on GMT in December; ET and PT are converted. Ticket rule is in each row's detail. Westminster Abbey Midnight Mass is 11 p.m. GMT on Thu., Dec. 24 (6 p.m. ET, 3 p.m. PT), free, booking required; its other services are in the story."
     description: "A two-page list of Christmas 2026 services at St Paul's and Southwark Cathedral plus the Abbey Midnight Mass, with GMT, ET and PT times and each ticket rule."
     alt: "Printable list of Christmas 2026 services at three London cathedrals with times in GMT, ET and PT and ticket rules"
     data:
       pick: "Going"
       events:
-        - date: "2026-11-26"
-          time: TBA
-          title: "St Paul's carol ballot closes"
-          detail: "Enter for 19, 23 and 24 Dec"
-          airing: live
-          src: 3
-          quote: "The ballot is open now and will close on 26th November."
         - start: "2026-12-17T12:45+00:00"
           tz: "Europe/London"
           title: "Southwark: Community Carols and Sing In"
@@ -124,21 +126,21 @@ assets:
         - start: "2026-12-19T11:00+00:00"
           tz: "Europe/London"
           title: "St Paul's: Family Carols"
-          detail: "Ballot, free but ticketed"
+          detail: "Ballot closed, free but ticketed"
           airing: live
           src: 2
           quote: ["Sat, Dec 19, 2026", "11:00am - 12:00pm"]
         - start: "2026-12-23T16:00+00:00"
           tz: "Europe/London"
           title: "St Paul's: Christmas Carol Service"
-          detail: "Ballot, free but ticketed"
+          detail: "Ballot closed, free but ticketed"
           airing: live
           src: 3
           quote: ["Wed, Dec 23, 2026", "4:00pm to 5:00pm"]
         - start: "2026-12-24T16:00+00:00"
           tz: "Europe/London"
           title: "St Paul's: Christmas Carol Service"
-          detail: "Ballot, free but ticketed"
+          detail: "Ballot closed, free but ticketed"
           airing: live
           src: 4
           quote: ["Thu, Dec 24, 2026", "4:00pm to 5:00pm"]
@@ -156,6 +158,13 @@ assets:
           airing: live
           src: 7
           quote: ["24 December: The First Mass at Christmas", "22:00-23:30"]
+        - start: "2026-12-24T23:00+00:00"
+          tz: "Europe/London"
+          title: "St Paul's: Midnight Eucharist"
+          detail: "Free and unticketed"
+          airing: live
+          src: 9
+          quote: ["Thu, Dec 24, 2026", "11:00pm - 12:30am", "Free and unticketed"]
         - start: "2026-12-25T09:00+00:00"
           tz: "Europe/London"
           title: "Southwark: Christmas Eucharist with Carols"
@@ -178,7 +187,7 @@ assets:
           src: 5
           quote: ["Friday, 25 December 2026", "3:00pm to 4:00pm"]
       unconfirmed:
-        - { label: "St Paul's Christmas Eve midnight service and Christmas Day morning Eucharist", why: "Times not on the pages read on Nov. 20, 2026" }
+        - { label: "St Paul's Christmas Day morning Eucharist", why: "Time not confirmed on an official page we could read by Dec. 4, 2026" }
         - { label: "Westminster Cathedral Christmas Mass times", why: "2026 timetable not posted on Nov. 20, 2026" }
 ---
 
@@ -193,13 +202,14 @@ Times are the cathedrals' own London times; the ET and PT columns are converted 
 | Sun., Nov. 29 | Westminster Abbey: An Advent Liturgy | 4.00pm | 11 a.m. | 8 a.m. | Free, booking required |
 | Sun., Dec. 13 | Westminster Abbey: An Advent Liturgy, St Margaret's Church | 6.00pm | 1 p.m. | 10 a.m. | Free, no booking |
 | Thu., Dec. 17 | Southwark: Community Carols and Sing In | 12:45pm | 7:45 a.m. | 4:45 a.m. | Free tickets, "available now" |
-| Sat., Dec. 19 | St Paul's: Family Carols | 11:00am | 6 a.m. | 3 a.m. | Free but ticketed, ballot |
+| Sat., Dec. 19 | St Paul's: Family Carols | 11:00am | 6 a.m. | 3 a.m. | Free but ticketed, ballot closed |
 | Sun., Dec. 20 and Mon., Dec. 21 | Southwark: Carol Service | 6:00pm | 1 p.m. | 10 a.m. | "Sold out, join the waitlist" |
 | Dec. 23 and 24 | Westminster Abbey: Service of Lessons and Carols | 6.00pm | 1 p.m. | 10 a.m. | Free, booking required |
-| Wed., Dec. 23 | St Paul's: Christmas Carol Service | 4:00pm | 11 a.m. | 8 a.m. | Free but ticketed, ballot |
-| Thu., Dec. 24 | St Paul's: Christmas Carol Service | 4:00pm | 11 a.m. | 8 a.m. | Free but ticketed, ballot |
+| Wed., Dec. 23 | St Paul's: Christmas Carol Service | 4:00pm | 11 a.m. | 8 a.m. | Free but ticketed, ballot closed |
+| Thu., Dec. 24 | St Paul's: Christmas Carol Service | 4:00pm | 11 a.m. | 8 a.m. | Free but ticketed, ballot closed |
 | Thu., Dec. 24 | Southwark: Crib Service | 4:00pm | 11 a.m. | 8 a.m. | Free, unticketed |
 | Thu., Dec. 24 | Southwark: The First Mass at Christmas | 10:00pm | 5 p.m. | 2 p.m. | Free, unticketed |
+| Thu., Dec. 24 | St Paul's: Midnight Eucharist | 11:00pm | 6 p.m. | 3 p.m. | Free and unticketed |
 | Thu., Dec. 24 | Westminster Abbey: Midnight Mass | 11.00pm | 6 p.m. | 3 p.m. | Free, booking required |
 | Fri., Dec. 25 | Westminster Abbey: Holy Communion | 8.00am | 3 a.m. | midnight | Free, no booking |
 | Fri., Dec. 25 | Southwark: Christmas Eucharist with Carols | 9:00am | 4 a.m. | 1 a.m. | Free, unticketed |
@@ -214,18 +224,20 @@ The Midnight Mass runs until 12.30am on Christmas Day. Christmas Eve is Thursday
 
 The Abbey says "some of our most popular services require free tickets to be booked in advance." Its page says tickets for the Advent and Christmas services "will be released on Monday 16th November and Wednesday 18th November" at 9:30am and 2:30pm. Both dates have passed. We could not see current availability, so check the [Abbey's Advent and Christmas page](https://www.westminster-abbey.org/worship-music/services-times/advent-and-christmas/) before you travel. The Abbey's watch page says services can be watched "live or on demand"; it has announced no Christmas broadcast schedule.
 
-## When does the St Paul's Cathedral carol ballot close?
+## Can you still get St Paul's Cathedral carol tickets?
 
-St Paul's says its Family Carols on 19 December and its Christmas Carol Services on 23 and 24 December are "free but ticketed", and the ballot "will close on 26th November". That is Thursday, Nov. 26, 2026, which is also U.S. Thanksgiving. The cathedral says it will then "contact both successful and unsuccessful ballot entrants." The pages give no closing time. Its Christmas Day Festal Evensong on Friday, Dec. 25 at 3:00pm is "free and unticketed".
+St Paul's says its Family Carols on 19 December and its Christmas Carol Services on 23 and 24 December are "free but ticketed". The pages say "The ticket ballot is now closed", with successful and unsuccessful entrants contacted by Wednesday 2nd December. The ballot closed on Thursday, Nov. 26, 2026, which was also U.S. Thanksgiving.
 
-The St Paul's Christmas Eve midnight service and Christmas Day morning Eucharist times are not on the pages we could read. Check the cathedral's What's On page for them. For a similar ballot, see [King's College's Nine Lessons and Carols](/news/nine-lessons-and-carols-2026-kings-college-time-ballot/), whose ballot closed Nov. 16.
+The cathedral's Christmas services help page says "Any unclaimed tickets will be released for general sale in December with a maximum of two per customer." It gives no release date. The Family Carols page adds that "reserved seats may be released 15 minutes before the event starts."
+
+St Paul's Midnight Eucharist on Thursday, Dec. 24 runs from 11:00pm to 12:30am, which is 6 p.m. ET and 3 p.m. PT, and is "Free and unticketed". Its Christmas Day Festal Evensong on Friday, Dec. 25 at 3:00pm is also "free and unticketed". The Christmas Day morning Eucharist time is not confirmed on an official page we could read, so check the cathedral's What's On page. For a similar ballot, see [King's College's Nine Lessons and Carols](/news/nine-lessons-and-carols-2026-kings-college-time-ballot/), whose ballot closed Nov. 16.
 
 ## Which Christmas services in London need no ticket?
 
 From the sources above, these need no booking or ticket:
 
 - Westminster Abbey Holy Communion, Friday, Dec. 25 at 8.00am, and Evensong at 3.00pm.
-- St Paul's Festal Evensong, Friday, Dec. 25 at 3:00pm.
+- St Paul's Midnight Eucharist, Thursday, Dec. 24 at 11:00pm, and Festal Evensong, Friday, Dec. 25 at 3:00pm.
 - Southwark Cathedral's Crib Service at 4:00pm and The First Mass at Christmas at 10:00pm on Thursday, Dec. 24.
 - Southwark's Christmas Eucharist with Carols at 9:00am and Choral Eucharist at 11:00am on Friday, Dec. 25.
 
@@ -251,4 +263,4 @@ Westminster Cathedral, the Catholic cathedral, had not published its 2026 Christ
 
 ## Printable: London Christmas services 2026
 
-The printable sorts the St Paul's and Southwark carol and Christmas services by date, with GMT, ET and PT times, each ticket rule and a column to mark the ones you plan to attend. It carries the Abbey's Midnight Mass in its note; the Abbey's other times stay in the table above.
+The printable sorts the St Paul's and Southwark carol and Christmas services by date, with GMT, ET and PT times, each ticket rule and a column to mark the ones you plan to attend. It carries St Paul's Midnight Eucharist and, in its note, the Abbey's Midnight Mass; the Abbey's other times stay in the table above.
