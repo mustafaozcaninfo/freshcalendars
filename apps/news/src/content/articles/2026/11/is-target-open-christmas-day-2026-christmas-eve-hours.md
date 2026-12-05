@@ -96,7 +96,7 @@ internalLinks:
     label: "When is Christmas Day?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [christmas-eve-christmas-day-2026-store-hours, is-target-open-thanksgiving-2026-black-friday-hours, is-walmart-open-christmas-day-2026-christmas-eve-hours]
+related: [christmas-eve-christmas-day-2026-store-hours, is-ulta-open-christmas-day-2026-christmas-eve-hours, is-walmart-open-christmas-day-2026-christmas-eve-hours]
 downloads:
   - group: "Target Christmas Hours 2026 and Return Dates printables"
     title: "Target Christmas Hours 2026 and Return Dates"
