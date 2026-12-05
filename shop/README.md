@@ -686,6 +686,16 @@ Read in Cloudflare AI Crawl Control, the owner's Chrome.
 - **Direct visits are not people on some days:** 1,003 on Dec. 1, 448 and 433 on Dec. 3 and 4, nearly all US desktop, one page, 6% clicking. An unnamed crawler; leave it out of any trend.
 - **Housekeeping:** the homepage switched on Dec. 1 (H1 "2027 Planners, Digital Calendars and Clocks"). The daily stock pass ran on Dec. 1 (6,117 checked, 48 hidden, 43 guide picks sold out) and not on Dec. 2 to 5: the task only runs while the Claude app is open. Bing holds 639 pages (569 on Nov. 29). The shop has 6,379 live products.
 
+### Guide upgrade test: answer first, picker table, five questions (started Dec. 5, 2026)
+
+**Why.** Across the 193 live guides outside advent, the share with at least one ChatGPT landing session: with a picker table ("If you want / Pick / Why, from the listing") 55% against 18% without; four or more question headings 56% against 15% with none or one; 1,600 words or more 44% against 3% under 1,100; price-band guides 3 of 4; the 102 "legacy" guides of the first week 21%. 112 of the 193 had no session from any source. Google's most clicked guides are the "alternatives" pages (Erin Condren 19 clicks, Happy Planner 17, Hobonichi 14 in 30 days; the shop has few of that type). Visitors scroll about 17% of a page, so what is not at the top is not read.
+
+**What was done.** 77 planner, calendar and clock guides had no picker table. They were split by a hash of the slug: 31 treated (four past-month pages left out), 42 control, listed with their baseline sessions in `shop/data/guide-upgrade-test.json`. Each treated guide got, and nothing else changed: an answer paragraph of 60 to 100 words after the disclosure, a picker table of four to seven rows right after it, and reader questions up to five `<h2>` headings ending in "?". Brief, checker and apply script: `.cache/shop/up1/` (`TASK.md`, `check.py`, `apply.py`). Eight Sonnet writers; all 31 passed and are live.
+
+**Rules kept.** Facts only from the listings and the article; no picks of products that were sold out that day (26 of the 231 products in these guides were; they stay in the body until the replacement pass); no "tested" or "measured by us" wording. The outside advice to add experience signals such as "tested models" was not followed: we do not test, so the provenance line stays "read from maker listings, prices checked on a date".
+
+**Read on Dec. 12 and Dec. 19:** ChatGPT sessions and all sessions per guide, treated against control, from the Clarity export; and Google clicks on both groups. If treated guides gain and controls do not, upgrade the controls and the remaining 69 guides without a picker.
+
 ### Prompt panel in ChatGPT itself (Nov. 26, 2026)
 
 Six buying questions asked by hand in ChatGPT (five in temporary chat, US stated, "search the web and include links"), then the linked hosts counted. One answer per question, so this is a first read, not a rate.

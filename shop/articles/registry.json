@@ -151,14 +151,18 @@
    "Washi tape for borders and tabs",
    "Stencils for neat headings and shapes",
    "A small starter kit",
+   "What pen tip size fits a planner's small boxes?",
+   "How wide is washi tape for planner borders?",
+   "How many stickers come in a planner sticker set?",
+   "What size letters do planner stencils make?",
+   "Do planner pens bleed through thin paper?",
    "Practice on a printed calendar"
   ],
   "prices": {
-   "71": 12.64,
+   "71": 12.59,
    "75": 5.55,
    "88": 5.58,
-   "90": 6.99,
-   "185": 29.99
+   "90": 6.99
   },
   "price_checked": "2026-11-13"
  },
@@ -281,17 +285,20 @@
    "Best for storing paper: Journaltastic 12 x 12 in with pockets",
    "Best small wall calendar: Lemome 6 x 9 in",
    "Best for the school year: Relinpoe 24 x 36 in academic calendar",
+   "How much writing room does each wall calendar give per day?",
+   "Which 2027 wall calendars have the highest Fresh Calendars Score?",
+   "Which 2027 wall calendars are laminated and reusable?",
    "Which 2027 wall calendars print federal holidays?",
    "What size wall calendar fits a home?"
   ],
   "prices": {
-   "273": 7.99,
-   "274": 12.99,
-   "290": 28.99,
-   "291": 9.99,
+   "273": 6.99,
+   "274": 13.99,
+   "290": 25.99,
+   "291": 11.99,
    "292": 7.99,
-   "294": 15.99,
-   "300": 11.99
+   "294": 7.99,
+   "300": 12.29
   },
   "price_checked": "2026-11-13"
  },
@@ -1188,8 +1195,25 @@
    "A desk pad for the most writing room",
    "Tear-off calendars that show one day at a time",
    "A perpetual calendar for birthdays and anniversaries",
+   "Which 2027 desk calendar has the largest daily blocks?",
+   "How much does a tear-off desk calendar cost per page?",
+   "Which 2027 desk calendars stand without a hook or wall?",
+   "Do these 2027 desk calendars mark US holidays?",
+   "Which 2027 desk calendar fits the smallest desk?",
    "Free printables and categories to browse next"
-  ]
+  ],
+  "prices": {
+   "296": 11.19,
+   "298": 11.79,
+   "609": 14.99,
+   "610": 7.99,
+   "616": 9.99,
+   "637": 9.99,
+   "649": 7.99,
+   "1456": 13.99,
+   "1457": 6.99,
+   "1460": 9.99
+  }
  },
  {
   "slug": "best-weekly-planners",
@@ -1223,8 +1247,22 @@
    "Simple undated A5 for a fresh start: Forvencer",
    "School-year weekly planner: Blue Sky, July 2026 to June 2027",
    "Dated or undated, and how many weeks does 2027 need?",
-   "Is 120 gsm better than 100 gsm?"
-  ]
+   "Is 120 gsm better than 100 gsm?",
+   "Which 2027 weekly planners have a January start?",
+   "Which weekly planner has 15-minute time slots?",
+   "Which weekly planners come undated?"
+  ],
+  "prices": {
+   "112": 17.5,
+   "114": 9.99,
+   "193": 14.99,
+   "196": 9.99,
+   "249": 13.99,
+   "279": 19.99,
+   "281": 40.99,
+   "326": 8.99,
+   "340": 23.99
+  }
  },
  {
   "slug": "best-monthly-planners",
@@ -1255,9 +1293,23 @@
    "For a start before January: Leuchtturm1917 B5 and the green A5",
    "Two years on one cover: Urneeds and Indeme",
    "Three to five years: Maaibok, Goiunlt and the dark green planner",
+   "How many months does each 2027 monthly planner cover?",
+   "Which 2027 monthly planner has the largest daily boxes?",
+   "Does any 2027 monthly planner list its paper weight?",
    "What does a Friday start mean for the first month page?",
    "Is a monthly planner enough on its own?"
-  ]
+  ],
+  "prices": {
+   "22": 16.99,
+   "118": 33.5,
+   "131": 13.59,
+   "203": 13.99,
+   "212": 4.99,
+   "234": 11.99,
+   "282": 6.99,
+   "806": 17.99,
+   "1297": 9.99
+  }
  },
  {
   "slug": "best-daily-planners",
@@ -1333,9 +1385,23 @@
    "Bill pockets for paper statements: three 12-pocket books",
    "Lowest cost per month: the 6.1 x 8.25 in book and And Per Se",
    "For the envelope challenge: ENOMY A6 binder and Taja",
+   "How many months does each budget book cover?",
+   "Which budget planner lists the most debt-tracker pages?",
+   "What paper weight do these budget planners list?",
    "How many pay dates does 2027 have?",
    "Which budget planner suits a paper-and-pen method?"
-  ]
+  ],
+  "prices": {
+   "207": 7.98,
+   "210": 13.99,
+   "211": 9.99,
+   "231": 29.99,
+   "711": 5.99,
+   "712": 11.99,
+   "1600": 8.99,
+   "1602": 9.99,
+   "1641": 35.99
+  }
  },
  {
   "slug": "best-undated-planners",
@@ -1480,8 +1546,20 @@
    "Lowest price for one year: wildflower A6 monthly",
    "A calendar that began in 2026: purple floral 24-month book",
    "One year or two years in a pocket?",
-   "What do the listings say about pen loops, pockets and tabs?"
-  ]
+   "What do the listings say about pen loops, pockets and tabs?",
+   "Which 2027 pocket calendars include weekly pages?",
+   "Which in-stock pocket calendar has the smallest footprint?",
+   "How many months does the purple floral pocket calendar have left?"
+  ],
+  "prices": {
+   "391": 9.49,
+   "392": 9.99,
+   "394": 6.98,
+   "396": 7.99,
+   "1254": 5.99,
+   "1327": 5.99,
+   "1328": 8.99
+  }
  },
  {
   "slug": "best-family-planners",
@@ -1507,12 +1585,15 @@
    "The same idea in a book: the 8.5 x 11 in family organizer",
    "Chores, not appointments: the home cleaning planner",
    "Planner or wall calendar for a family?",
-   "Which family planner starts when you do?"
+   "Which family planner starts when you do?",
+   "How many people can a family planner fit on one page?",
+   "Which family planners include meal planning and a grocery list?",
+   "Do any of these family planners come undated?"
   ],
   "prices": {
    "1133": 24.95,
    "1134": 12.99,
-   "1552": 20.79,
+   "1552": 25.99,
    "1553": 5.99,
    "1599": 15.0
   }
@@ -1545,8 +1626,20 @@
    "Cheapest recipe slot: the 5.8 x 8.3 in spiral recipe book",
    "For printed or clipped recipes: the 8.5 x 11 in binder kit",
    "Pad, notebook or binder: which format fits a household?",
-   "Does paper weight matter for a kitchen pad?"
-  ]
+   "Does paper weight matter for a kitchen pad?",
+   "How many sheets do the meal planner pads hold?",
+   "Which meal planner sticks to a refrigerator?",
+   "What is the difference between a meal planner and a recipe keeper?"
+  ],
+  "prices": {
+   "965": 5.99,
+   "968": 11.99,
+   "971": 7.58,
+   "990": 22.79,
+   "1199": 11.99,
+   "1212": 16.99,
+   "1214": 24.97
+  }
  },
  {
   "slug": "best-desk-calendars",
@@ -1582,8 +1675,22 @@
    "Standing flip with goals and moon phases: the 10 x 8 in A-frame",
    "Lowest cost of the standing flips: the 9.8 x 8.3 in mint-board calendar",
    "Desk pad or standing flip: which one for which desk?",
-   "Should the calendar start in January 2027?"
-  ]
+   "Should the calendar start in January 2027?",
+   "Which desk calendars run past December 2027?",
+   "Which desk calendars show the daily block size?",
+   "Which desk calendars can hang on a wall?"
+  ],
+  "prices": {
+   "296": 11.19,
+   "298": 11.79,
+   "299": 24.99,
+   "608": 6.98,
+   "609": 14.99,
+   "610": 7.99,
+   "611": 25.99,
+   "616": 9.99,
+   "1279": 20.69
+  }
  },
  {
   "slug": "best-dry-erase-calendars",
@@ -1612,9 +1719,23 @@
    "Framed monthly boards: 24 x 18 in Comix and 36 x 24 in aluminum frame",
    "Glass boards: 17 x 23 in Yeoux and the two black glass yearly planners",
    "Full-year and quarter sheets: 58 x 37, 48 x 36 and 28 x 40 in",
+   "Which dry erase calendars list six week rows for 2027?",
+   "How many markers come with each dry erase calendar?",
+   "Which dry erase calendars have a magnetic surface?",
    "Which dry erase calendar fits a refrigerator door?",
    "Can a dry erase calendar replace a printed one?"
-  ]
+  ],
+  "prices": {
+   "358": 17.99,
+   "361": 24.69,
+   "411": 49.99,
+   "412": 39.99,
+   "416": 13.99,
+   "417": 6.99,
+   "1448": 12.99,
+   "1482": 189.99,
+   "1484": 132.99
+  }
  },
  {
   "slug": "best-a5-planner-inserts-and-refills",
@@ -1672,8 +1793,23 @@
    "For back-to-back appointments: four 2027 planners with printed time slots",
    "For meeting notes and action items: Taja and Lamare notebooks",
    "For a fresh daily plan with no dates: the Time Blocks notepad",
+   "How many hours a day do the four 2027 time-slot planners cover?",
+   "Which work planner lets you start in any month?",
+   "Which planner has the smallest appointment slots?",
+   "Do any of these work planners state the paper weight?",
    "Does a Friday start change how a 2027 work planner works?"
-  ]
+  ],
+  "prices": {
+   "589": 26.95,
+   "1052": 9.99,
+   "1063": 9.99,
+   "1064": 17.09,
+   "1476": 49.95,
+   "1521": 15.95,
+   "1522": 8.98,
+   "1652": 9.99,
+   "1659": 7.49
+  }
  },
  {
   "slug": "best-five-year-journals",
@@ -1790,8 +1926,22 @@
    "A full-size daily page: the A4 undated planner",
    "Guided reflection instead of a calendar: Vision Board Kit",
    "Cost per planning page, worked out",
-   "Which one fits which goal habit"
-  ]
+   "Which one fits which goal habit",
+   "What is the closest alternative to the Passion Planner roadmap?",
+   "Which Passion Planner alternatives are undated?",
+   "Which alternative has the lowest cost per page?",
+   "Which alternatives include a habit tracker?",
+   "Which Passion Planner alternative has budget pages?"
+  ],
+  "prices": {
+   "196": 9.99,
+   "279": 19.99,
+   "484": 29.95,
+   "503": 34.99,
+   "574": 18.99,
+   "1252": 24.99,
+   "1472": 7.99
+  }
  },
  {
   "slug": "happy-planner-alternatives",
@@ -1891,8 +2041,17 @@
    "How much writing room does each give a day?",
    "Which suits a home, an office or a shared desk?",
    "Choose wall if, choose desk if",
+   "Is a wall calendar or a desk calendar bigger?",
+   "Which of these calendars marks holidays?",
+   "Can one person use both a wall and a desk calendar?",
    "Print a month first"
-  ]
+  ],
+  "prices": {
+   "274": 13.99,
+   "290": 25.99,
+   "296": 11.19,
+   "299": 24.99
+  }
  },
  {
   "slug": "planner-vs-bullet-journal",
@@ -2112,8 +2271,20 @@
    "Pick a layout: monthly book, envelopes or a pocketed binder",
    "Monthly books with built-in trackers",
    "Envelope saving as a separate habit",
+   "What goes in a budget planner in the first month?",
+   "Which 2027 months bring a third biweekly paycheck?",
+   "How many pages per month do these budget books give?",
+   "Which budget planner holds cash envelopes?",
+   "What size are these budget planners?",
    "Next steps"
-  ]
+  ],
+  "prices": {
+   "211": 9.99,
+   "231": 29.99,
+   "711": 5.99,
+   "712": 11.99,
+   "1602": 9.99
+  }
  },
  {
   "slug": "how-to-organize-a-family-calendar",
@@ -2138,8 +2309,19 @@
    "Wall calendars for the full year",
    "Dry erase boards for changing weeks",
    "A family planner with a column per person",
-   "Choosing and where to find more"
-  ]
+   "Choosing and where to find more",
+   "How many colors do you need for a family calendar?",
+   "Which family calendar format fits a narrow fridge door?",
+   "How much writing room does each person get in a shared day block?",
+   "What should go on a family calendar first?",
+   "How do you keep one family calendar across two households?"
+  ],
+  "prices": {
+   "274": 13.99,
+   "290": 25.99,
+   "361": 24.69,
+   "1552": 25.99
+  }
  },
  {
   "slug": "how-to-choose-a-wall-calendar",
@@ -2544,16 +2726,21 @@
    "August start with science, English and math pages: the blue 9 x 11",
    "Waterproof PVC cover, A5 spiral: the 6.4 x 8.3 planner",
    "For classroom planning: green teacher planner with nine class periods",
-   "How big a planner can a backpack carry?"
+   "How big a planner can a backpack carry?",
+   "Which academic planners start in July 2026?",
+   "Do any of these academic planners have a waterproof cover?",
+   "Which academic planner is built for lesson planning by class period?",
+   "How many months does the August-start academic planner cover?"
   ],
   "prices": {
    "124": 8.99,
    "126": 9.99,
    "128": 7.99,
+   "306": 9.99,
    "706": 18.99,
    "742": 4.24,
    "893": 10.99,
-   "2283": 5.99
+   "2283": 4.99
   }
  },
  {
@@ -2587,16 +2774,21 @@
    "Undated with stickers and seven sections a day",
    "Days down the side, 8 periods: Elan lesson plan book",
    "August to July with a record book: Majosta lesson planner",
-   "Undated with grade logs: Elan Deluxe teacher planner"
+   "Undated with grade logs: Elan Deluxe teacher planner",
+   "How many class periods a day do these teacher planners fit?",
+   "Which teacher planners are undated?",
+   "Which teacher planner covers the 2027 calendar year?",
+   "Which teacher planners include a gradebook or grade log?",
+   "How many weekly pages do these teacher planners have?"
   ],
   "prices": {
    "201": 29.95,
    "205": 9.99,
-   "206": 9.99,
-   "1086": 8.99,
+   "206": 11.89,
+   "1086": 9.99,
    "1087": 5.99,
    "1089": 5.99,
-   "1710": 8.49,
+   "1710": 11.99,
    "2802": 32.95
   }
  },
@@ -2986,8 +3178,21 @@
    "Largest lined notes: HQCME 4 x 6 in pads",
    "Will sticky notes tear thin planner pages?",
    "Which pens work on transparent notes?",
+   "How many sticky notes come in each set?",
+   "What size are these planner sticky notes?",
+   "Which tabs mark the months in a planner?",
    "Tabs and notes for the planner year that starts Friday, January 1, 2027"
-  ]
+  ],
+  "prices": {
+   "578": 6.99,
+   "579": 7.99,
+   "582": 8.99,
+   "654": 7.97,
+   "657": 10.89,
+   "1381": 5.99,
+   "1401": 8.49,
+   "1429": 10.55
+  }
  },
  {
   "slug": "best-stamps-for-planners",
@@ -3146,8 +3351,19 @@
    "What buying an academic planner on Nov. 10, 2026 leaves you",
    "Choose an academic planner if your year starts in July",
    "Choose a calendar year planner if your goals start on January 1",
+   "Which months does an academic planner cover for 2026-2027?",
+   "How many federal holidays fall inside the 2027 calendar year planner?",
+   "Does the Day Designer academic planner have daily pages?",
+   "Which 2027 planner highlights holidays on its pages?",
+   "Is any of these four planners an 18-month planner?",
    "More planner reading"
-  ]
+  ],
+  "prices": {
+   "124": 8.99,
+   "194": 47.6,
+   "282": 6.99,
+   "306": 9.99
+  }
  },
  {
   "slug": "sakura-pigma-micron-review",
@@ -3340,11 +3556,16 @@
    "Which size fits where you plan",
    "Ring planners: covers, holes and refills",
    "Price and sheet count for the sized options",
-   "Printables to test a size before you buy"
+   "Printables to test a size before you buy",
+   "What size is an A5 planner in inches?",
+   "How much bigger is a 7 x 10 inch planner than a Personal size?",
+   "Do A5 refill pages fit a 6-ring A5 binder cover?",
+   "How many sheets does an A5 ring planner hold?",
+   "Which planner size is smallest for carrying in a pocket?"
   ],
   "prices": {
-   "196": 8.99,
-   "227": 19.99,
+   "196": 9.99,
+   "227": 24.99,
    "229": 9.99,
    "279": 19.99,
    "281": 40.99,
@@ -3438,8 +3659,21 @@
    "Twin-wire, stitched and lay-flat: three bindings with no page-swap claim",
    "Refillable without a stated binding: the Compass journal",
    "Page size, computed: how much room each binding gives you",
-   "Choosing a binding by what you do with the planner"
-  ]
+   "Choosing a binding by what you do with the planner",
+   "Which planner binding lets you add and remove pages?",
+   "Does a twin-wire planner lie flat?",
+   "How big is a Happy Planner Classic page?",
+   "What does a refillable journal binding mean here?",
+   "How many of these planners cover more than 12 months?"
+  ],
+  "prices": {
+   "196": 9.99,
+   "227": 24.99,
+   "279": 19.99,
+   "282": 6.99,
+   "385": 23.99,
+   "386": 23.99
+  }
  },
  {
   "slug": "bleed-through-vs-ghosting-in-journals",
@@ -3741,8 +3975,18 @@
    "What the listing promises and what it leaves out",
    "Is the Smart Planner Pro worth it?",
    "Alternatives for buyers it does not suit",
+   "What paper does the Smart Planner Pro use?",
+   "Does the Smart Planner Pro have 2027 dates?",
+   "How many monthly layouts does the Smart Planner Pro have?",
+   "What comes with the Smart Planner Pro besides the pages?",
    "Printables that fill gaps in an undated planner"
-  ]
+  ],
+  "prices": {
+   "112": 17.5,
+   "208": 8.99,
+   "1064": 17.09,
+   "1252": 24.99
+  }
  },
  {
   "slug": "leather-journals-for-men",
@@ -4141,6 +4385,8 @@
    "What does hourly time blocking need in a planner?",
    "Undated or dated: which planner suits an irregular week?",
    "A5, A4 or 7 by 9: which size fits hourly planning?",
+   "How many hours a day do these hourly planners show?",
+   "Which hourly planner covers the longest span before a refill?",
    "Which hourly planners we left out"
   ],
   "related": [
@@ -4152,7 +4398,15 @@
   "published_at": "2026-11-30T17:00:00.000000Z",
   "enabled": false,
   "price_checked": "2026-11-11",
-  "refresh_by": null
+  "refresh_by": null,
+  "prices": {
+   "135": 24.95,
+   "432": 14.95,
+   "537": 36.7,
+   "538": 36.85,
+   "540": 31.99,
+   "567": 23.99
+  }
  },
  {
   "slug": "large-grid-wall-calendars",
@@ -4290,6 +4544,8 @@
    "What size wall calendar reads clearly from across a room?",
    "Do large-print wall calendars still leave room to write?",
    "When do 2027 wall calendars drop to their lowest prices?",
+   "Which large-print wall calendars cover more than 12 months?",
+   "Which large-print wall calendars list holidays beyond the US?",
    "What we left off, and why"
   ],
   "related": [
@@ -4304,11 +4560,11 @@
   "refresh_by": null,
   "prices": {
    "274": 13.99,
-   "290": 28.99,
+   "290": 25.99,
    "292": 7.99,
-   "294": 6.99,
+   "294": 7.99,
    "298": 11.79,
-   "938": 7.58,
+   "938": 9.98,
    "1427": 17.99
   }
  },
@@ -4410,6 +4666,8 @@
    "How many months of bills does a budget planner cover?",
    "What separates a bill pocket from a bill tracker?",
    "Should you buy a dated or undated budget planner for 2027?",
+   "Which budget planners have pockets for paper bills?",
+   "How many bill and debt pages does each budget planner list?",
    "What we left out of this budget list"
   ],
   "related": [
@@ -4421,7 +4679,19 @@
   "published_at": "2026-12-04T12:00:00.000000Z",
   "enabled": false,
   "price_checked": "2026-11-11",
-  "refresh_by": null
+  "refresh_by": null,
+  "prices": {
+   "207": 7.98,
+   "210": 13.99,
+   "211": 9.99,
+   "231": 29.99,
+   "711": 5.99,
+   "712": 11.99,
+   "749": 4.99,
+   "1600": 8.99,
+   "2789": 8.99,
+   "2790": 9.99
+  }
  },
  {
   "slug": "recipe-books-to-write-in",
@@ -4682,6 +4952,8 @@
    "What is the difference between a tear-off and a flip desk calendar?",
    "Which 2027 desk calendars give the most writing room?",
    "Do any of these desk calendars cover more than 2027?",
+   "Which 2027 desk calendars have a daily tear-off page?",
+   "Which desk calendars stand upright on the desk?",
    "Which tear-off desk calendars we left out, and why"
   ],
   "related": [
@@ -4693,7 +4965,17 @@
   "published_at": "2026-12-01T12:00:00.000000Z",
   "enabled": false,
   "price_checked": "2026-11-11",
-  "refresh_by": null
+  "refresh_by": null,
+  "prices": {
+   "296": 11.19,
+   "298": 11.79,
+   "299": 24.99,
+   "609": 14.99,
+   "679": 7.18,
+   "1280": 14.97,
+   "1456": 13.99,
+   "1486": 18.99
+  }
  },
  {
   "slug": "wedding-planner-books-on-a-budget",
@@ -4729,6 +5011,8 @@
    "What should a wedding planner book include?",
    "Is a cheaper wedding planner worth it?",
    "When is the cheapest time to buy a wedding planner?",
+   "Which budget wedding planners have tabbed sections?",
+   "How many pages does a wedding planner book have?",
    "Which wedding planning books we left out, and why"
   ],
   "related": [
@@ -4740,7 +5024,19 @@
   "published_at": "2026-12-02T17:00:00.000000Z",
   "enabled": false,
   "price_checked": "2026-11-10",
-  "refresh_by": null
+  "refresh_by": null,
+  "prices": {
+   "457": 12.96,
+   "491": 33.33,
+   "495": 9.1,
+   "556": 23.96,
+   "559": 11.99,
+   "560": 9.77,
+   "562": 7.99,
+   "564": 9.99,
+   "565": 24.99,
+   "1228": 16.99
+  }
  },
  {
   "slug": "homeschool-lesson-planners",
@@ -5510,6 +5806,9 @@
    "Does January 2027 need five or six rows on a calendar?",
    "Calendars and planners that start in January 2027",
    "January 2027 calendars from office and publisher brands",
+   "What federal holidays are in January 2027?",
+   "When does ISO week 1 start in January 2027?",
+   "How many paydays land in January 2027?",
    "Where to get a free printable January 2027 calendar"
   ],
   "related": [
@@ -5524,14 +5823,14 @@
   "price_checked": "2026-11-16",
   "refresh_by": "2026-12-01",
   "prices": {
-   "196": 7.58,
+   "196": 9.99,
    "234": 11.99,
-   "273": 7.99,
-   "274": 12.99,
-   "294": 15.99,
-   "300": 11.99,
-   "3609": 9.99,
-   "3621": 26.11
+   "273": 6.99,
+   "274": 13.99,
+   "294": 7.99,
+   "300": 12.29,
+   "3609": 12.99,
+   "3621": 20.85
   }
  },
  {
@@ -5557,6 +5856,9 @@
    "How many working days are in February 2027?",
    "Is 2027 a leap year?",
    "2027 calendars by months left on February 1",
+   "What day of the week is February 1, 2027?",
+   "When is Presidents' Day in February 2027?",
+   "Which February 2027 calendar covers two years?",
    "Where to get a free printable February 2027 calendar"
   ],
   "related": [
@@ -5571,13 +5873,13 @@
   "price_checked": "2026-11-16",
   "refresh_by": "2026-12-01",
   "prices": {
-   "212": 8.99,
-   "290": 28.99,
-   "291": 9.99,
-   "3612": 18.34,
-   "3620": 18.95,
-   "3626": 28.7,
-   "3627": 19.48
+   "212": 4.99,
+   "290": 25.99,
+   "291": 11.99,
+   "3612": 14.99,
+   "3620": 17.66,
+   "3626": 26.76,
+   "3627": 20.79
   }
  },
  {
@@ -7720,6 +8022,8 @@
    "2027 wall calendars ranked by cost per month left in March",
    "When does daylight saving time start in March 2027?",
    "Is Easter in March or April in 2027?",
+   "What day of the week does March 2027 start on?",
+   "When is St. Patrick's Day in 2027?",
    "Where to get a free printable March 2027 calendar"
   ],
   "related": [
@@ -7735,12 +8039,12 @@
   "refresh_by": "2026-12-21",
   "prices": {
    "935": 5.99,
-   "941": 8.09,
-   "1403": 9.99,
+   "941": 12.99,
+   "1403": 12.78,
    "1404": 9.99,
-   "2215": 13.59,
+   "2215": 16.99,
    "3620": 17.66,
-   "4936": 13.99
+   "4936": 14.99
   }
  },
  {

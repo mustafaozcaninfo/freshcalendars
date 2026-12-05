@@ -1,0 +1,390 @@
+{
+ "started": "2026-12-05",
+ "treated": [
+  "academic-planner-vs-calendar-year-planner",
+  "best-academic-planners",
+  "best-budget-planners",
+  "best-desk-calendars",
+  "best-dry-erase-calendars",
+  "best-family-planners",
+  "best-meal-planners",
+  "best-monthly-planners",
+  "best-planners-for-work-and-small-business",
+  "best-pocket-calendars",
+  "best-sticky-notes-and-tabs-for-planners",
+  "best-teacher-planners",
+  "best-wall-calendars",
+  "best-weekly-planners",
+  "budget-planners-for-bills",
+  "desk-calendars-under-15",
+  "february-calendar",
+  "how-to-organize-a-family-calendar",
+  "how-to-use-a-budget-planner",
+  "january-calendar",
+  "large-print-wall-calendars",
+  "march-calendar",
+  "passion-planner-alternatives",
+  "planner-accessories-guide",
+  "planner-binding-types-explained",
+  "planner-sizes-guide",
+  "smart-planner-pro-review",
+  "tear-off-desk-calendars",
+  "wall-calendar-vs-desk-calendar",
+  "wedding-planner-books-on-a-budget",
+  "weekly-planners-with-hourly-time-slots"
+ ],
+ "control": [
+  "academic-planners-for-high-school",
+  "april-calendar",
+  "august-calendar",
+  "best-a5-planner-inserts-and-refills",
+  "best-a5-planners",
+  "best-calendar-year-planners",
+  "best-daily-planners",
+  "best-highlighters-for-planners",
+  "best-hourly-planners-for-time-blocking",
+  "best-page-a-day-calendars",
+  "best-planner-stickers",
+  "best-stamps-for-planners",
+  "best-undated-planners",
+  "daily-vs-weekly-planner",
+  "dated-vs-undated-planner",
+  "day-designer-academic-planner-review",
+  "december-calendar",
+  "digital-calendars-under-150",
+  "erin-condren-planner-alternatives",
+  "happy-planner-alternatives",
+  "homeschool-lesson-planners",
+  "how-to-choose-a-planner",
+  "how-to-choose-a-wall-calendar",
+  "how-to-set-up-a-planner",
+  "how-to-time-block-in-a-planner",
+  "how-to-use-a-daily-planner",
+  "how-to-use-washi-tape-in-a-planner",
+  "large-grid-wall-calendars",
+  "may-calendar",
+  "planner-dates-and-holidays",
+  "planner-stickers-and-washi-tape-under-10",
+  "planner-vs-bullet-journal",
+  "planners-for-adhd",
+  "planners-under-15",
+  "september-calendar",
+  "small-business-budget-planners",
+  "spiral-vs-bound-planner",
+  "sunee-budget-planner-review",
+  "time-timer-alternatives",
+  "vertical-vs-horizontal-weekly-planner-layout",
+  "wall-calendars-under-15",
+  "weekly-planners-with-to-do-list"
+ ],
+ "baseline": {
+  "digital-calendars-under-150": {
+   "chatgpt": 4.0,
+   "all": 5.0
+  },
+  "time-timer-alternatives": {
+   "chatgpt": 0,
+   "all": 0.0
+  },
+  "december-calendar": {
+   "chatgpt": 0,
+   "all": 0
+  },
+  "november-calendar": {
+   "chatgpt": 0,
+   "all": 0.0
+  },
+  "october-calendar": {
+   "chatgpt": 0,
+   "all": 0
+  },
+  "september-calendar": {
+   "chatgpt": 0,
+   "all": 0
+  },
+  "august-calendar": {
+   "chatgpt": 0,
+   "all": 0.0
+  },
+  "july-calendar": {
+   "chatgpt": 0,
+   "all": 0.0
+  },
+  "june-calendar": {
+   "chatgpt": 0,
+   "all": 0
+  },
+  "may-calendar": {
+   "chatgpt": 0,
+   "all": 0
+  },
+  "april-calendar": {
+   "chatgpt": 0,
+   "all": 0
+  },
+  "march-calendar": {
+   "chatgpt": 0,
+   "all": 0
+  },
+  "february-calendar": {
+   "chatgpt": 0,
+   "all": 5.0
+  },
+  "january-calendar": {
+   "chatgpt": 1.0,
+   "all": 4.0
+  },
+  "small-business-budget-planners": {
+   "chatgpt": 0,
+   "all": 0
+  },
+  "homeschool-lesson-planners": {
+   "chatgpt": 0,
+   "all": 0.0
+  },
+  "wedding-planner-books-on-a-budget": {
+   "chatgpt": 0,
+   "all": 0
+  },
+  "tear-off-desk-calendars": {
+   "chatgpt": 1.0,
+   "all": 2.0
+  },
+  "weekly-planners-with-to-do-list": {
+   "chatgpt": 3.0,
+   "all": 3.0
+  },
+  "academic-planners-for-high-school": {
+   "chatgpt": 0,
+   "all": 0
+  },
+  "budget-planners-for-bills": {
+   "chatgpt": 0,
+   "all": 0
+  },
+  "large-print-wall-calendars": {
+   "chatgpt": 0,
+   "all": 0
+  },
+  "large-grid-wall-calendars": {
+   "chatgpt": 0,
+   "all": 1.0
+  },
+  "weekly-planners-with-hourly-time-slots": {
+   "chatgpt": 0,
+   "all": 0.0
+  },
+  "planners-for-adhd": {
+   "chatgpt": 0,
+   "all": 0
+  },
+  "smart-planner-pro-review": {
+   "chatgpt": 0,
+   "all": 0
+  },
+  "planner-binding-types-explained": {
+   "chatgpt": 0,
+   "all": 0
+  },
+  "planner-sizes-guide": {
+   "chatgpt": 0,
+   "all": 0
+  },
+  "how-to-use-washi-tape-in-a-planner": {
+   "chatgpt": 0,
+   "all": 0
+  },
+  "sunee-budget-planner-review": {
+   "chatgpt": 0,
+   "all": 0.0
+  },
+  "day-designer-academic-planner-review": {
+   "chatgpt": 0,
+   "all": 0
+  },
+  "academic-planner-vs-calendar-year-planner": {
+   "chatgpt": 0,
+   "all": 0
+  },
+  "spiral-vs-bound-planner": {
+   "chatgpt": 0,
+   "all": 1.0
+  },
+  "best-stamps-for-planners": {
+   "chatgpt": 0,
+   "all": 0
+  },
+  "best-sticky-notes-and-tabs-for-planners": {
+   "chatgpt": 0,
+   "all": 0.0
+  },
+  "best-highlighters-for-planners": {
+   "chatgpt": 0,
+   "all": 0
+  },
+  "best-teacher-planners": {
+   "chatgpt": 0,
+   "all": 0.0
+  },
+  "best-academic-planners": {
+   "chatgpt": 0,
+   "all": 1.0
+  },
+  "how-to-time-block-in-a-planner": {
+   "chatgpt": 0,
+   "all": 0
+  },
+  "erin-condren-planner-alternatives": {
+   "chatgpt": 0,
+   "all": 8.0
+  },
+  "planner-stickers-and-washi-tape-under-10": {
+   "chatgpt": 0,
+   "all": 0
+  },
+  "vertical-vs-horizontal-weekly-planner-layout": {
+   "chatgpt": 0,
+   "all": 1.0
+  },
+  "how-to-choose-a-wall-calendar": {
+   "chatgpt": 0,
+   "all": 0.0
+  },
+  "how-to-organize-a-family-calendar": {
+   "chatgpt": 0,
+   "all": 1.0
+  },
+  "how-to-use-a-budget-planner": {
+   "chatgpt": 0,
+   "all": 0.0
+  },
+  "how-to-set-up-a-planner": {
+   "chatgpt": 0,
+   "all": 0.0
+  },
+  "planner-vs-bullet-journal": {
+   "chatgpt": 0,
+   "all": 0.0
+  },
+  "wall-calendar-vs-desk-calendar": {
+   "chatgpt": 0,
+   "all": 0
+  },
+  "dated-vs-undated-planner": {
+   "chatgpt": 0,
+   "all": 0
+  },
+  "daily-vs-weekly-planner": {
+   "chatgpt": 0,
+   "all": 0
+  },
+  "happy-planner-alternatives": {
+   "chatgpt": 0,
+   "all": 18.0
+  },
+  "passion-planner-alternatives": {
+   "chatgpt": 0,
+   "all": 9.0
+  },
+  "best-planners-for-work-and-small-business": {
+   "chatgpt": 4.0,
+   "all": 5.0
+  },
+  "best-a5-planner-inserts-and-refills": {
+   "chatgpt": 2.0,
+   "all": 3.0
+  },
+  "best-dry-erase-calendars": {
+   "chatgpt": 4.0,
+   "all": 6.0
+  },
+  "best-desk-calendars": {
+   "chatgpt": 0,
+   "all": 1.0
+  },
+  "best-meal-planners": {
+   "chatgpt": 0,
+   "all": 0.0
+  },
+  "best-family-planners": {
+   "chatgpt": 4.0,
+   "all": 5.0
+  },
+  "best-pocket-calendars": {
+   "chatgpt": 0,
+   "all": 1.0
+  },
+  "best-a5-planners": {
+   "chatgpt": 0,
+   "all": 4.0
+  },
+  "best-hourly-planners-for-time-blocking": {
+   "chatgpt": 2.0,
+   "all": 6.0
+  },
+  "best-undated-planners": {
+   "chatgpt": 1.0,
+   "all": 7.0
+  },
+  "best-budget-planners": {
+   "chatgpt": 2.0,
+   "all": 3.0
+  },
+  "best-daily-planners": {
+   "chatgpt": 0,
+   "all": 1.0
+  },
+  "best-monthly-planners": {
+   "chatgpt": 0,
+   "all": 6.0
+  },
+  "best-weekly-planners": {
+   "chatgpt": 3.0,
+   "all": 7.0
+  },
+  "desk-calendars-under-15": {
+   "chatgpt": 1.0,
+   "all": 2.0
+  },
+  "wall-calendars-under-15": {
+   "chatgpt": 0,
+   "all": 0.0
+  },
+  "planners-under-15": {
+   "chatgpt": 3.0,
+   "all": 3.0
+  },
+  "best-planner-stickers": {
+   "chatgpt": 0,
+   "all": 1.0
+  },
+  "best-page-a-day-calendars": {
+   "chatgpt": 0,
+   "all": 9.0
+  },
+  "planner-dates-and-holidays": {
+   "chatgpt": 0,
+   "all": 0.0
+  },
+  "best-calendar-year-planners": {
+   "chatgpt": 1.0,
+   "all": 6.0
+  },
+  "best-wall-calendars": {
+   "chatgpt": 0,
+   "all": 3.0
+  },
+  "planner-accessories-guide": {
+   "chatgpt": 0,
+   "all": 0
+  },
+  "how-to-choose-a-planner": {
+   "chatgpt": 0,
+   "all": 1.0
+  },
+  "how-to-use-a-daily-planner": {
+   "chatgpt": 0,
+   "all": 0
+  }
+ }
+}
