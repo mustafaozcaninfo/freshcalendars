@@ -93,7 +93,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/holidays/"
     label: "2026 holidays list"
-related: [hanukkah-2026-dates-calendar, miami-menorah-lightings-2026-miami-beach-fort-lauderdale-delray, san-diego-menorah-lightings-2026-liberty-station-coronado]
+related: [hanukkah-2026-dates-calendar, seattle-menorah-lightings-2026-volunteer-park-december-6, san-diego-menorah-lightings-2026-liberty-station-coronado]
 draft: false
 ---
 
