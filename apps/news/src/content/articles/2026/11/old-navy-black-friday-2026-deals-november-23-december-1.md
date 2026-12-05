@@ -79,7 +79,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [black-friday-2026-store-hours-walmart-target-best-buy, cyber-monday-2026-date-sale-start-times-by-store, kohls-black-friday-2026-dates-early-access-november-6-store-hours]
+related: [black-friday-2026-store-hours-walmart-target-best-buy, is-old-navy-open-christmas-day-2026-christmas-eve-hours, kohls-black-friday-2026-dates-early-access-november-6-store-hours]
 downloads:
   - group: "Old Navy Black Friday 2026 Sale Dates printables"
     title: "Old Navy Black Friday 2026 Sale Dates"
