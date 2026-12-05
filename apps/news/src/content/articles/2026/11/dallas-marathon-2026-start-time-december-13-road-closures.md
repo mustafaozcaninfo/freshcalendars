@@ -3,6 +3,7 @@ title: "Dallas Marathon 2026: Sunday, Dec. 13 at 8 a.m. From City Hall Plaza"
 description: "The Dallas Marathon starts at 8 a.m. Central (9 a.m. ET) on Dec. 13, 2026. Every Fri-Sun start time, expo hours, cutoffs and a printable weekend sheet."
 type: news
 publishedAt: "2026-11-21T06:00:00-05:00"
+updatedAt: "2026-12-05T17:30:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["Dallas Marathon 2026", "Dallas Marathon 2026 start time", "Dallas Marathon road closures", "Dallas Marathon expo 2026"]
@@ -18,7 +19,7 @@ assets:
     group: dallas-marathon-2026
     title: "Dallas Marathon 2026 Weekend Guide, Dec. 11-13"
     subtitle: "Expo, Friday Night Lights Mile, Saturday races and Sunday marathon start in Central, Eastern, Mountain and Pacific time"
-    note: "Source: Dallas Marathon (dallasmarathon.com), checked Nov. 21, 2026. Other US times are computed from Central time. Road closures are not yet announced."
+    note: "Source: Dallas Marathon (dallasmarathon.com), checked Dec. 5, 2026. Other US times are computed from Central time. Road closures are not yet announced."
     description: "Printable guide to Dallas Marathon weekend, Dec. 11-13, 2026: expo hours, Friday and Saturday starts, Sunday 8 a.m. start and cutoffs in four US time zones."
     alt: "Printable guide to Dallas Marathon weekend, Dec. 11-13, 2026, with expo hours, race starts and cutoffs in Central, Eastern, Mountain and Pacific time"
     data:
@@ -37,7 +38,7 @@ assets:
         - { start: "2026-12-13T10:45-06:00", title: "Cutoff: course split at mile 7.8", detail: "Richmond Ave. and Greenville Ave., all events", airing: live, src: 1, quote: ["Sunday, December 13, 2026", "Course Split at Mile 7.8 located at Richmond Ave. & Greenville Ave. – 10:45am"] }
         - { start: "2026-12-13T12:00-06:00", title: "Cutoff: 50K at mile 18.5", detail: "Winsted Dr. and White Rock Lake Trail", airing: live, src: 1, quote: ["Sunday, December 13, 2026", "Mile 18.5 at Winsted Dr. & the White Rock Lake Trail – 12:00pm"] }
       unconfirmed:
-        - { label: "City road closure advisory", why: "The City of Dallas had not posted a 2026 advisory as of Nov. 21, 2026" }
+        - { label: "City road closure advisory", why: "The City of Dallas had not posted a 2026 advisory as of Dec. 5, 2026" }
 hero:
   src: ../../../../assets/news/dallas-marathon-2026-start-time-december-13-road-closures/dallas-marathon-2026-start-time-december-13-road-closures.webp
   alt: "Dallas Marathon 2026 starts Dec. 13 at 8 a.m.: a runner in downtown Dallas near the John F. Kennedy Memorial"
@@ -53,7 +54,7 @@ summary:
   - "The Dallas Marathon, Half Marathon, Half Marathon Walk and 50K Ultra Marathon start at 8:00 a.m. Central on Sunday, Dec. 13, 2026, which is 9 a.m. ET. The start is at Dallas City Hall Plaza."
   - "Runners must pass mile 7.8 (Richmond Ave. and Greenville Ave.) by 10:45 a.m.; the 50K has a second cutoff at mile 18.5 at 12:00 p.m."
   - "The expo at the Kay Bailey Hutchison Convention Center is free and runs Friday, Dec. 11 from 11 a.m. to 6 p.m. and Saturday, Dec. 12 from 9 a.m. to 6 p.m. There is no packet pick-up on race morning."
-  - "The City of Dallas had not posted a 2026 road closure advisory as of Nov. 21, 2026."
+  - "The City of Dallas had not posted a 2026 road closure advisory as of Dec. 5, 2026."
 faq:
   - q: "What time does the 2026 Dallas Marathon start?"
     a: "8:00 a.m. Central on Sunday, Dec. 13, 2026, at Dallas City Hall Plaza. That is 9 a.m. Eastern, 7 a.m. Mountain and 6 a.m. Pacific."
@@ -66,44 +67,44 @@ faq:
   - q: "Can I still enter the 2026 Dallas Marathon?"
     a: "The organizer's homepage says all Saturday and Sunday events are sold out. It says limited spots remain in the Friday Night Lights Mile."
   - q: "Which roads close for the Dallas Marathon?"
-    a: "Not yet announced for 2026. The City of Dallas Office of Special Events had no 2026 advisory on Nov. 21, 2026. In 2024 the city posted its traffic advisory on Dec. 9."
+    a: "Not yet announced for 2026. The City of Dallas Office of Special Events had no 2026 advisory on Dec. 5, 2026. In 2024 the city posted its traffic advisory on Dec. 9."
 sources:
   - title: "Sunday Events | BMW Dallas Marathon"
     url: "https://dallasmarathon.com/dallas-marathon-festival/events/sunday-events"
     publisher: "Dallas Marathon"
-    date: "2026-11-21"
+    date: "2026-12-05"
   - title: "Sunday Relays"
     url: "https://dallasmarathon.com/dallas-marathon-festival/events/sunday-relays"
     publisher: "Dallas Marathon"
-    date: "2026-11-21"
+    date: "2026-12-05"
   - title: "Saturday Events"
     url: "https://dallasmarathon.com/dallas-marathon-festival/events/saturday-events"
     publisher: "Dallas Marathon"
-    date: "2026-11-21"
+    date: "2026-12-05"
   - title: "Friday Night Lights Mile"
     url: "https://dallasmarathon.com/dallas-marathon-festival/events/friday-night-lights-mile"
     publisher: "Dallas Marathon"
-    date: "2026-11-21"
+    date: "2026-12-05"
   - title: "Health and Fitness Expo"
     url: "https://dallasmarathon.com/dallas-marathon-festival/events/health-and-fitness"
     publisher: "Dallas Marathon"
-    date: "2026-11-21"
+    date: "2026-12-05"
   - title: "Race Weekend Information"
     url: "https://dallasmarathon.com/dallas-marathon-festival/participants"
     publisher: "Dallas Marathon"
-    date: "2026-11-21"
+    date: "2026-12-05"
   - title: "Dallas Marathon"
     url: "https://dallasmarathon.com/"
     publisher: "Dallas Marathon"
-    date: "2026-11-21"
+    date: "2026-12-05"
   - title: "2026 Graphical Map, Sunday"
     url: "https://res.cloudinary.com/enlightenment/image/upload/v1792549407/dallas-marathon/maps/2026/2026_DM_-_Graphical_Map_-_SUNDAY.pdf"
     publisher: "Dallas Marathon"
-    date: "2026-11-21"
+    date: "2026-12-05"
   - title: "Office of Special Events"
     url: "https://dallascityhall.com/departments/office-special-events/Pages/default.aspx"
     publisher: "City of Dallas"
-    date: "2026-11-21"
+    date: "2026-12-05"
   - title: "Dallas Marathon Festival Traffic Advisory (2024)"
     url: "https://content.govdelivery.com/accounts/TXDALLAS/bulletins/3c58570"
     publisher: "City of Dallas"
@@ -128,7 +129,7 @@ draft: false
 
 The Dallas Marathon starts at 8:00 a.m. Central on Sunday, Dec. 13, 2026, which is 9 a.m. ET, according to the race's own site, dallasmarathon.com. The Full (26.2 miles), Half Marathon (13.1), Half Marathon Walk and 50K Ultra Marathon (31 miles) all start at Dallas City Hall Plaza, and the relay start is also 8:00 a.m.
 
-One fact is still open: the City of Dallas had not posted a 2026 road closure advisory as of Nov. 21, 2026. The race says all Saturday and Sunday events are sold out.
+One fact is still open: the City of Dallas had not posted a 2026 road closure advisory as of Dec. 5, 2026. The race says all Saturday and Sunday events are sold out.
 
 ## What are the Dallas Marathon start times for the whole weekend?
 
@@ -156,6 +157,10 @@ The expo is in Hall A of the Kay Bailey Hutchison Convention Center, 650 S. Grif
 
 The Sunday events page says there is "NO packet pick-up available on race morning." Plan to collect your packet on Friday or Saturday.
 
+## What is open on Dallas Marathon morning?
+
+Gear check opens at 6:30 a.m. Central on Sunday, Dec. 13 (7:30 a.m. ET, 5:30 a.m. MT, 4:30 a.m. PT, computed from Central time). The participants page says gear check takes only "the provided, clear plastic participant bags," starting at 6:30 a.m. on race morning. The Sunday events page lists the Pegasus Runners Lounge on Sunday, Dec. 13 from 6:30 a.m. to 3:00 p.m. The participants page lists the transit agency site, dart.org, for race weekend stations and rail lines and gives no service changes. The homepage names CBS Texas as "Official Broadcast Partner" and gives no schedule.
+
 ## What are the Dallas Marathon cutoffs?
 
 Every Sunday event has a course split at mile 7.8, at Richmond Ave. and Greenville Ave., at 10:45 a.m. The 50K has a second cutoff at mile 18.5, at Winsted Dr. and the White Rock Lake Trail, at 12:00 p.m. Those are the only cutoff points the organizer lists on its events page. The organizer says it offers support vehicles for anyone needing assistance back to Dallas City Hall Plaza.
@@ -164,7 +169,7 @@ The race publishes a [2026 course map for Sunday (PDF)](https://res.cloudinary.c
 
 ## Which roads close for the Dallas Marathon?
 
-Not yet announced. The City of Dallas Office of Special Events page had no 2026 advisory on Nov. 21, 2026. The last city traffic advisory for the race we found was posted on Dec. 9, 2024 and covered Friday to Sunday, Dec. 13 to 15, 2024. That is last year's pattern only; this year's closures and times may differ; the 2024 notice went out four days before race weekend.
+Not yet announced. The City of Dallas Office of Special Events page had no 2026 advisory on Dec. 5, 2026. The last city traffic advisory for the race we found was posted on Dec. 9, 2024 and covered Friday to Sunday, Dec. 13 to 15, 2024. That is last year's pattern only; this year's closures and times may differ; the 2024 notice went out four days before race weekend.
 
 | | 2026 | 2024 (last advisory found) |
 |---|---|---|
@@ -173,6 +178,6 @@ Not yet announced. The City of Dallas Office of Special Events page had no 2026 
 
 ## How far away is race day?
 
-Dec. 13 is 22 days after Saturday, Nov. 21, 2026 (our arithmetic). Mark the weekend on the [December 2026 printable calendar](/december-calendars.html) or the [printable weekly calendar](/printable-weekly-calendar.html), and print the weekend guide from this page.
+Dec. 13 is 8 days after Saturday, Dec. 5, 2026 (our arithmetic). Mark the weekend on the [December 2026 printable calendar](/december-calendars.html) or the [printable weekly calendar](/printable-weekly-calendar.html), and print the weekend guide from this page.
 
 For other races on the calendar, see [Honolulu Marathon 2026 start time and road closures](/news/honolulu-marathon-2026-start-time-road-closures/), which starts the same morning, and [California International Marathon 2026](/news/california-international-marathon-2026-start-time-road-closures/). For Thanksgiving races, see [Turkey Trot 2026 start times by city](/news/turkey-trot-2026-start-times-thanksgiving-races-by-city/).
