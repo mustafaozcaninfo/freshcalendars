@@ -110,16 +110,18 @@ Each row below is listed on the Jewish Federation of Greater Portland's communit
 
 | Date | Event | Time (PT) | Place |
 |---|---|---|---|
-| Sun., Dec. 6 | Gresham Chanukah klezmer performance | 4 to 6 p.m. | Gresham Arts Plaza; 15-ft menorah |
-| Sun., Dec. 6 | Chanukah celebration at Vancouver Waterfront | 4:30 to 5:30 p.m. | 560 Waterfront Way, Vancouver, Wash. |
-| Sun., Dec. 6 | Portland's menorah lighting (The Square) | Lit at 5 p.m.; 4 to 6 p.m. | Pioneer Courthouse Square, Portland |
-| Sun., Dec. 6 | Tigard Chanukah Festival (free) | 5 to 7 p.m. | Universal Plaza, Tigard; giant balloon menorah |
-| Tue., Dec. 8 | Beaverton Community Hanukkah Lighting | 5 to 6 p.m. | Beaverton City Park, 12500 SW 4th St. |
-| Tue., Dec. 8 | Lake Oswego Mega Chanukah Concert and Celebration | 5:30 to 7 p.m. | Millennium Plaza Park, 200 1st St. |
-| Tue., Dec. 8 | Downtown Troutdale menorah lighting | 6 to 8 p.m. | Mayors Square, Troutdale |
-| Wed., Dec. 9 | Wilsonville menorah lighting (reply requested) | 5:30 to 7 p.m. | Murase Plaza at Memorial Park, 8300 Memorial Dr. |
+| Sun., Dec. 6 | [Gresham Chanukah klezmer performance](https://www.jewishportland.org/community-calendar/chanukah-happenings/month/list/2026/12/01) | 4 to 6 p.m. | Gresham Arts Plaza; 15-ft menorah |
+| Sun., Dec. 6 | [Chanukah celebration at Vancouver Waterfront](https://www.jewishportland.org/community-calendar/chanukah-happenings/month/list/2026/12/01) | 4:30 to 5:30 p.m. | 560 Waterfront Way, Vancouver, Wash. |
+| Sun., Dec. 6 | [Portland's menorah lighting (The Square)](https://www.thesquarepdx.org/events/?date=2026-12) | Lit at 5 p.m.; 4 to 6 p.m. | Pioneer Courthouse Square, Portland |
+| Sun., Dec. 6 | [Tigard Chanukah Festival](https://www.jewishportland.org/community-calendar/chanukah-happenings/month/list/2026/12/01) (free) | 5 to 7 p.m. | Universal Plaza, Tigard; giant balloon menorah |
+| Tue., Dec. 8 | [Beaverton Community Hanukkah Lighting](https://www.jewishportland.org/community-calendar/chanukah-happenings/month/list/2026/12/01) | 5 to 6 p.m. | Beaverton City Park, 12500 SW 4th St. |
+| Tue., Dec. 8 | [Lake Oswego Mega Chanukah Concert and Celebration](https://www.jewishportland.org/community-calendar/chanukah-happenings/month/list/2026/12/01) | 5:30 to 7 p.m. | Millennium Plaza Park, 200 1st St. |
+| Tue., Dec. 8 | [Downtown Troutdale menorah lighting](https://www.jewishportland.org/community-calendar/chanukah-happenings/month/list/2026/12/01) | 6 to 8 p.m. | Mayors Square, Troutdale |
+| Wed., Dec. 9 | [Wilsonville menorah lighting](https://www.jewishportland.org/community-calendar/chanukah-happenings/month/list/2026/12/01) (reply requested) | 5:30 to 7 p.m. | Murase Plaza at Memorial Park, 8300 Memorial Dr. |
 
 Dec. 8 is the fifth night and Dec. 9 the sixth. The printable below carries these eight rows with a box to tick each one.
+
+All times are Pacific. Add three hours for Eastern Time: a 5:30 p.m. start is 8:30 p.m. ET and a 6 p.m. start is 9 p.m. ET, as the printable's ET column shows.
 
 ## Beaverton menorah lighting, Dec. 8
 

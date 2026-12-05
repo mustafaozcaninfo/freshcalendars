@@ -1,6 +1,6 @@
 ---
 title: "Seattle Menorah Lightings 2026: Volunteer Park Sun., Dec. 6 at 4:30"
-description: "Chabad of Capitol Hill lights the Volunteer Park menorah Sun., Dec. 6 at 4:30 p.m. Nine lightings from Kirkland to West Seattle with times, plus a printable."
+description: "Chabad of Capitol Hill lights the Volunteer Park menorah Sun., Dec. 6 at 4:30 p.m. Nine lightings from Kirkland to Ballard, with times and a printable."
 type: news
 publishedAt: "2026-12-05T00:40:00-05:00"
 authors: [christina-gerland]
@@ -110,13 +110,15 @@ draft: false
 
 Sunday, Dec. 6 is the third night of Hanukkah, the same night as the [National Menorah lighting at the Ellipse](/news/national-menorah-lighting-2026-ellipse-december-6/) in Washington. The printable below carries all nine rows in Pacific Time with a box to tick each one.
 
+All times are Pacific. Calling family back east? Add three hours: 4 p.m. is 7 p.m. ET, 4:15 p.m. is 7:15 p.m. ET, 4:30 p.m. is 7:30 p.m. ET, 5 p.m. is 8 p.m. ET and 5:30 p.m. is 8:30 p.m. ET, which is also the Eastern time the printable shows beside each Pacific start.
+
 ## Volunteer Park menorah lighting on Capitol Hill
 
-Both guides list Chabad of Capitol Hill as host of the Volunteer Park lighting on Sunday, Dec. 6, from 4:30 to 5:30 p.m. It is free. The Volunteer Park Conservatory, shown in the photo above, is in the same park.
+Both guides list Chabad of Capitol Hill as host of the Volunteer Park lighting on Sunday, Dec. 6, from 4:30 to 5:30 p.m. It is free. It runs one hour. The Volunteer Park Conservatory, shown in the photo above, is in the same park.
 
 ## Other Seattle lightings on Dec. 6
 
-Five more events start between 4 and 5 p.m. on the same Sunday. The Maple Leaf Reservoir Park Chanukah Fest, listed for 4 to 6 p.m., is run by Chabad Young Professionals (CYP) Seattle and Chabad of Downtown, with RSVP. North Seattle Chabad's Jewish Community Center (JCC) is at 2722 NE 115th St., also 4 to 6 p.m., in ParentMap's listing. Kol HaNeshamah is listed at Junction Plaza Park in West Seattle from 5 to 6 p.m.
+Five more events start between 4 and 5 p.m. on the same Sunday. Two run a full two hours. The Maple Leaf Reservoir Park Chanukah Fest, listed for 4 to 6 p.m., is run by Chabad Young Professionals (CYP) Seattle and Chabad of Downtown, with RSVP. North Seattle Chabad's Jewish Community Center (JCC) is at 2722 NE 115th St., also 4 to 6 p.m., in ParentMap's listing. Kol HaNeshamah is listed at Junction Plaza Park in West Seattle from 5 to 6 p.m.
 
 ## Eastside menorah lightings: Kirkland, Bellevue and Mercer Island
 
