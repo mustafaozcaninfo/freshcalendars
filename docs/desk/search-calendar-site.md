@@ -2,6 +2,12 @@
 
 Written by the search desk (`s`) for pages outside `/news/` (printable calendars, `/when-is/`, holiday pages). They come from the generator (shared code), so the desk files no update item: each entry names the page, the query, the position and click rate, and the title, description or H1 template change it suggests. Newest first. The manager makes the change in `packages/generator` and strikes the entry.
 
+## 2026-12-05 (search desk, morning)
+
+- **Three retail pages still lead with a past Thanksgiving while their live query is Christmas Eve.** `is-aldi-open-thanksgiving-2026-christmas-eve-hours` ("Is Aldi Open on Thanksgiving 2026? Closed Thu., Nov. 26"), `is-publix-open-thanksgiving-2026-christmas-eve-hours` ("Is Publix Open on Thanksgiving 2026? Closed Thu., Nov. 26") and `is-chick-fil-a-open-thanksgiving-christmas-eve-2026` (same pattern) already hold each brand's Christmas Eve policy in the table and FAQ, and no separate Christmas page exists for these three brands. Neither Search Console nor Bing lists them, so the desk files no SEO brief (no data line to measure); the H-E-B page got the same change on Dec. 1 after Bing showed it 2,917 times at 5. A freshness call for the manager or the update desk: retitle to the Christmas Eve question while Dec. 24 is ahead.
+- **"what day is it" sends 2,795 impressions to /calendar-tools/day-of-year/ at 10.9 with 4 clicks** (28 days to Dec. 2). Google answers the date itself, so a title change is unlikely to win it; no template change proposed. Bing shows /2028-calendar/ 3,212 times at 6 with a 2.7% click rate: healthy.
+- **Experiment file still full (40)**: the ticked briefs of Dec. 1-4 (H-E-B, CTA Holiday Train, Elf on the Shelf, DMV, MMSD, winter solstice, free parking, OSSAA, TSO, Tesco, spring semester, LBUSD) wait for a slot; the Nov. 22 experiments reach their after window from about Dec. 7.
+
 ## 2026-12-03 (search desk, morning)
 
 - **printable-nfl-schedule-2026-2027-pdf lost 90% of its Google impressions** (14 days to Nov. 30: 18 clicks and 314 impressions against 98 and 3,590 the 14 before), while Bing still shows it 7,639 times at 6. No query pair in the cannibalization list names it, the title already carries the query and the page was last changed Nov. 21, so no brief can fix what the data shows. A lead for the manager: check in Search Console whether the 32 team schedule stories and the weekly pick'em pages published since Nov. 17 now take "nfl schedule 2026" queries, and whether the season page should be the one they link to first.
