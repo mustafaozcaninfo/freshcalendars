@@ -316,6 +316,8 @@ Use the `shop-article` skill (`.claude/skills/shop-article/SKILL.md`): which que
 
 ## Files
 
+**The rules of the production line are in `PLAYBOOK.md`** (what we add, the product and category page models, the two-week gate), with the writer briefs in `briefs/`. This README is the log behind them.
+
 | Path | What |
 |---|---|
 | `tools/fs.py` | API client (`call`, `backup`, `WORK`) |
@@ -710,7 +712,11 @@ Why these two types: on Google the shop's most clicked guides are brand "alterna
 ### Dec. 5 evening: category tops live, two jobs left half done (usage limit)
 
 - **Live:** 20 category pages (planners, calendars, clocks) got an answer paragraph and a picker table at the start of `content_top` and three questions at the start of `content_bottom`, between `fc-cattop` and `fc-catq` markers (`.cache/shop/cat1/apply.py`, rerunnable). Superlatives were reworded: a pick is from 14 listings, not the whole category.
-- **Not applied yet, files only:** (1) guide repairs for 65 sold-out picks in 58 guides, `.cache/shop/prune/art4/` (run `check.py` on every slug, re-verify the replacements' stock, then `apply.py`, then hide the dead products with redirects); (2) two more questions on 253 product pages, `.cache/shop/q1/q*.json` (merge each into its old draft as `questions`, write `out*.json`, run `product_apply.py .cache/shop/q1 --apply`; the PATCH replaces `content`, so rerun the sibling links for those ids afterwards). `product_apply.py` accepts up to two extra `questions` since this commit. The other half of batches 3 to 5 (odd ids) is the control group.
+- **Both jobs finished later on Dec. 5** (new writers, the first set stopped at the usage limit):
+  - **Guide repairs:** 58 guides rewritten around 65 sold-out picks (`.cache/shop/prune/art4/`, all pass `check.py`; the 69 replacements were re-read on Amazon before writing). Eight picks had no fitting in-stock product and were removed, with every count corrected: coffee advent 6 to 4, Funko Pop 8 to 6, Disney 11 to 10, Harry Potter 12 to 11, one each in 32-inch digital calendars and boxed Christmas cards. The coffee guide is now under the five-product floor of a best-of list: restock it or merge it into the food advent guide before next season.
+  - **Dead products:** 63 hidden with a 301 to their category and recorded in `stock-hidden.json`; two were back in stock at hide time and stay live (3385, 5793). Sibling blocks still link the 63 through the 301 until the next `relink.py` run.
+  - **Product questions:** two more reader questions (`<h3>` ending in "?", 35 to 95 words, numbers only from the listing) on 252 product pages of batches 3 to 5 (`.cache/shop/q1/apply.py`: body rebuilt from the old draft plus `questions`, the live sibling block and the original "read" date kept, `content` only, one write a page). One product (10294) was hidden by the stock pass and skipped. Treated ids are in `.cache/shop/q1/applied.json`; the other half of those batches (odd ids) is the control group. Read both on Dec. 12 and 19 with the guide upgrade test.
+  - `product_apply.py` accepts up to two extra `questions` since the commit before this one.
 
 ### Prompt panel in ChatGPT itself (Nov. 26, 2026)
 

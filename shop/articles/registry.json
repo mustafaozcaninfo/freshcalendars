@@ -573,13 +573,13 @@
   "published_at": "2026-11-10T08:10:00.000000Z",
   "products": [
    256,
-   828,
    840,
    871,
    874,
    875,
    879,
-   881
+   881,
+   3110
   ],
   "h2": [
    "What this list compares",
@@ -590,14 +590,13 @@
    "Related buying guides"
   ],
   "prices": {
-   "256": 22.0,
-   "828": 11.99,
+   "256": 19.1,
    "840": 6.99,
    "871": 32.98,
-   "874": 25.99,
+   "874": 16.39,
    "875": 28.04,
    "879": 15.95,
-   "881": 8.95
+   "881": 9.95
   },
   "price_checked": "2026-11-13"
  },
@@ -1115,8 +1114,8 @@
    234,
    249,
    282,
-   306,
-   431
+   431,
+   2918
   ],
   "h2": [
    "How the nine planners were picked and priced per month",
@@ -1125,7 +1124,18 @@
    "Academic planners: what a July start leaves for 2027",
    "Undated planners you can start any week",
    "What you give up under $15"
-  ]
+  ],
+  "prices": {
+   "124": 8.99,
+   "196": 9.99,
+   "208": 8.99,
+   "212": 4.99,
+   "234": 11.99,
+   "249": 13.99,
+   "282": 6.99,
+   "431": 5.79,
+   "2918": 12.16
+  }
  },
  {
   "slug": "wall-calendars-under-15",
@@ -1415,27 +1425,39 @@
   "products": [
    566,
    567,
-   570,
    574,
    642,
    644,
    1247,
    1252,
    1288,
-   1472
+   1472,
+   3129
   ],
   "h2": [
    "How the ten undated planners were compared",
    "What each undated planner holds",
    "Price and cost per week, day or page",
    "Longest printed day: the A4 hourly daily planner",
-   "Daily books at A5 size: Panda Planner, spiral daily and Legend hourly",
+   "Daily books at A5 size: Panda Planner, Goal Crazy and Legend hourly",
    "Weekly spreads for a full year: green hardcover, RETTACY and Nextnoid",
    "Monthly, weekly and daily in one: CHOOXIAO and the pink spiral",
    "Pocket size: the Legend 3.5 x 6.2 in planner",
    "Will a 52-week planner last through 2027?",
    "Do undated planners need a calendar next to them?"
-  ]
+  ],
+  "prices": {
+   "566": 19.99,
+   "567": 23.99,
+   "574": 18.99,
+   "642": 15.99,
+   "644": 11.99,
+   "1247": 9.99,
+   "1252": 24.99,
+   "1288": 9.98,
+   "1472": 7.99,
+   "3129": 34.95
+  }
  },
  {
   "slug": "best-hourly-planners-for-time-blocking",
@@ -1485,12 +1507,12 @@
    203,
    208,
    281,
-   306,
    326,
    1252,
    1297,
    1442,
-   1472
+   1472,
+   2918
   ],
   "h2": [
    "How the ten A5 planners were compared",
@@ -1505,15 +1527,16 @@
    "Dated, academic or undated: which A5 starts when you do?"
   ],
   "prices": {
-   "196": 8.99,
+   "196": 9.99,
    "203": 13.99,
    "208": 8.99,
    "281": 40.99,
-   "326": 7.64,
+   "326": 8.99,
    "1252": 24.99,
-   "1297": 8.49,
+   "1297": 9.99,
    "1442": 15.99,
-   "1472": 6.79
+   "1472": 7.99,
+   "2918": 12.16
   }
  },
  {
@@ -1529,11 +1552,11 @@
    391,
    392,
    394,
-   395,
    396,
    1254,
    1327,
-   1328
+   1328,
+   5960
   ],
   "h2": [
    "How the eight pocket calendars were compared",
@@ -1543,7 +1566,7 @@
    "Weekly pages in a pocket size: the A6 leather-cover planner",
    "Weekly and monthly with a stated weight: oil painting cover, 164 g",
    "Golden twin-wire binding and the largest page: butterfly cover",
-   "Lowest price for one year: wildflower A6 monthly",
+   "Four pages a month in a two-year book: ONAVIA 6.7 x 3.7 in",
    "A calendar that began in 2026: purple floral 24-month book",
    "One year or two years in a pocket?",
    "What do the listings say about pen loops, pockets and tabs?",
@@ -1558,7 +1581,8 @@
    "396": 7.99,
    "1254": 5.99,
    "1327": 5.99,
-   "1328": 8.99
+   "1328": 8.99,
+   "5960": 5.69
   }
  },
  {
@@ -1651,7 +1675,6 @@
   "enabled": true,
   "published_at": "2026-11-18T12:00:00.000000Z",
   "products": [
-   275,
    296,
    298,
    299,
@@ -1660,12 +1683,13 @@
    610,
    611,
    616,
-   1279
+   1279,
+   3625
   ],
   "h2": [
    "How the ten desk calendars were compared",
    "Highest score: the 22 x 17 in desk pad with 12 monthly themes",
-   "For a framed look: TF Publishing Susan Branch desk pad",
+   "For a stylish navy pad: the Mead Cambridge 21-3/4 x 17 in desk pad",
    "For a desk that doubles as a wall: the 22 x 17 in pad with a woven backboard",
    "Largest daily block: the AT-A-GLANCE academic pad, July 2026 to June 2027",
    "Longest stretch on a mat: the 21-month desktop calendar",
@@ -1689,7 +1713,8 @@
    "610": 7.99,
    "611": 25.99,
    "616": 9.99,
-   "1279": 20.69
+   "1279": 20.69,
+   "3625": 19.15
   }
  },
  {
@@ -1704,7 +1729,7 @@
   "products": [
    358,
    361,
-   366,
+   368,
    411,
    412,
    416,
@@ -1717,7 +1742,7 @@
    "How the ten dry erase calendars were chosen",
    "Fridge calendars: the 13 x 16.9 in vertical sheet and the 16 x 12 in sheet",
    "Framed monthly boards: 24 x 18 in Comix and 36 x 24 in aluminum frame",
-   "Glass boards: 17 x 23 in Yeoux and the two black glass yearly planners",
+   "Glass boards: 24 x 36 in Marribol and the two black glass yearly planners",
    "Full-year and quarter sheets: 58 x 37, 48 x 36 and 28 x 40 in",
    "Which dry erase calendars list six week rows for 2027?",
    "How many markers come with each dry erase calendar?",
@@ -1728,6 +1753,7 @@
   "prices": {
    "358": 17.99,
    "361": 24.69,
+   "368": 69.99,
    "411": 49.99,
    "412": 39.99,
    "416": 13.99,
@@ -2008,18 +2034,24 @@
   "enabled": true,
   "published_at": "2026-11-20T14:30:00.000000Z",
   "products": [
+   126,
    196,
-   306,
    1252,
    1472
   ],
   "h2": [
    "What goes to waste: the date math",
-   "Dated planner: Traceform A5 and Notbokpa academic",
+   "Dated planner: Traceform A5 and Blue Sky academic",
    "Undated planner: Green weekly and Panda daily",
    "Which planner suits which planning habit?",
    "Free pages to try undated planning first"
-  ]
+  ],
+  "prices": {
+   "126": 9.99,
+   "196": 9.99,
+   "1252": 24.99,
+   "1472": 7.99
+  }
  },
  {
   "slug": "wall-calendar-vs-desk-calendar",
@@ -2148,9 +2180,9 @@
   "products": [
    196,
    279,
-   306,
    657,
-   1195
+   1195,
+   2918
   ],
   "h2": [
    "Step 1: Check what your planner covers",
@@ -2160,7 +2192,14 @@
    "Step 5: Set one weekly check-in",
    "Step 6: Print a back-up page for the year view",
    "Starting midyear with an academic planner"
-  ]
+  ],
+  "prices": {
+   "196": 9.99,
+   "279": 19.99,
+   "657": 10.89,
+   "1195": 13.22,
+   "2918": 12.16
+  }
  },
  {
   "slug": "how-to-start-a-bullet-journal",
@@ -2299,13 +2338,13 @@
    274,
    290,
    361,
-   366,
+   1451,
    1552
   ],
   "h2": [
    "Five steps to set up the household calendar",
    "Two households or shared custody",
-   "Wall, fridge, glass or family planner: sizes compared",
+   "Wall, fridge, acrylic or family planner: sizes compared",
    "Wall calendars for the full year",
    "Dry erase boards for changing weeks",
    "A family planner with a column per person",
@@ -2320,6 +2359,7 @@
    "274": 13.99,
    "290": 25.99,
    "361": 24.69,
+   "1451": 52.99,
    "1552": 25.99
   }
  },
@@ -2621,7 +2661,7 @@
    279,
    281,
    282,
-   306
+   2918
   ],
   "h2": [
    "How the seven alternatives were picked",
@@ -2630,11 +2670,20 @@
    "Rings and refills: the Fan&Ran leather binder",
    "Dated A5-class weeklies: Traceform and Amoroud",
    "Undated pages, 120 gsm: Ricco Bello",
-   "A school-year planner with tabs: Notbokpa",
+   "A school-year planner with tabs: BEZEND",
    "What each alternative costs per month",
    "Does 80 lb paper equal 100 gsm?",
    "When an Erin Condren planner is still worth buying"
-  ]
+  ],
+  "prices": {
+   "112": 17.5,
+   "194": 47.6,
+   "196": 9.99,
+   "279": 19.99,
+   "281": 40.99,
+   "282": 6.99,
+   "2918": 12.16
+  }
  },
  {
   "slug": "how-to-time-block-in-a-planner",
@@ -2708,17 +2757,17 @@
    124,
    126,
    128,
-   306,
    706,
    742,
    893,
-   2283
+   2283,
+   2918
   ],
   "h2": [
    "How these eight planners were picked",
    "July start or August start: what the dates cover",
    "What each planner costs per month",
-   "A5 and hardcover: the Notbokpa watercolor planner",
+   "A5 and hardcover: the BEZEND dot-grid planner",
    "For middle and high school: Worpice 9 x 11 with 368 stickers",
    "Checkered cover, 8.5 x 5.8 spiral: ZICOTO",
    "5 x 8 and wirebound: Blue Sky Enterprise",
@@ -2736,11 +2785,11 @@
    "124": 8.99,
    "126": 9.99,
    "128": 7.99,
-   "306": 9.99,
    "706": 18.99,
    "742": 4.24,
    "893": 10.99,
-   "2283": 4.99
+   "2283": 4.99,
+   "2918": 12.16
   }
  },
  {
@@ -2855,8 +2904,8 @@
    159,
    222,
    224,
-   226,
-   1120
+   1120,
+   3034
   ],
   "h2": [
    "How the nine graph notebooks were compared",
@@ -2867,10 +2916,21 @@
    "Spiral for flat pages: RETTACY A5 3-pack",
    "Class sets: Manaloom spiral 12-pack, quad ruled",
    "Three more A5-size hardcovers",
-   "Is 80 gsm graph paper enough?",
+   "Is 100 gsm graph paper enough?",
    "What does 5 squares per inch mean?",
    "Free printables for the same jobs"
-  ]
+  ],
+  "prices": {
+   "51": 5.99,
+   "156": 9.99,
+   "157": 7.99,
+   "158": 9.99,
+   "159": 5.45,
+   "222": 33.99,
+   "224": 19.97,
+   "1120": 13.42,
+   "3034": 25.95
+  }
  },
  {
   "slug": "best-lined-journals",
@@ -2966,11 +3026,11 @@
    1078,
    1151,
    1152,
-   1153,
    1374,
    1376,
    1417,
-   1424
+   1424,
+   4899
   ],
   "h2": [
    "How the nine notebooks were sorted",
@@ -2979,12 +3039,23 @@
    "Most pages in one cover: the 300-page 5-Subject A5",
    "Five sections with pockets: the purple 5 Subject A5",
    "A 160-page A5 with a back pocket: the floral hardcover",
-   "Two near-twins at 120 pages: cat in grass and cherries",
+   "Two cute-cover A5 hardcovers: coffee cat and cherries",
    "Two floral notebooks in one pack",
    "Marble composition books for classroom sets",
    "A 30-pack of kraft notebooks for class sets and team handouts",
    "Which ruling and page count do you need?"
-  ]
+  ],
+  "prices": {
+   "1072": 6.99,
+   "1078": 19.99,
+   "1151": 9.99,
+   "1152": 12.99,
+   "1374": 16.99,
+   "1376": 11.89,
+   "1417": 13.99,
+   "1424": 9.99,
+   "4899": 9.99
+  }
  },
  {
   "slug": "best-prayer-journals",
@@ -3092,7 +3163,7 @@
    1187,
    1195,
    1196,
-   1198
+   2871
   ],
   "h2": [
    "What the listings say about nine highlighter sets",
@@ -3102,12 +3173,23 @@
    "Pastel chisel for thin pages: Decorably 12-pack",
    "Pastel with a fine tip at the other end: BLIEVE 8-pack",
    "Pastel set with a clear cap: BOLOBLMEE 12-pack",
-   "Lowest cost per marker: Dacono 12-pack",
+   "Pastel no-bleed chisel: Mr. Pen 6-pack",
    "A different tool: PATIKIL twist-up gel highlighters",
    "Bundle with gel pens: IGreis highlighters and pens",
    "Will a highlighter bleed through my planner pages?",
    "Color-coding a printed weekly or monthly spread"
-  ]
+  ],
+  "prices": {
+   "1135": 6.97,
+   "1137": 29.99,
+   "1162": 7.99,
+   "1164": 8.99,
+   "1183": 9.99,
+   "1187": 4.98,
+   "1195": 13.22,
+   "1196": 9.15,
+   "2871": 4.98
+  }
  },
  {
   "slug": "best-bullet-journal-stencils",
@@ -3124,7 +3206,7 @@
    1145,
    1147,
    1149,
-   1175
+   1410
   ],
   "h2": [
    "Six journal stencil sets, sorted by what the listing states",
@@ -3133,18 +3215,18 @@
    "A compact 12-piece journal set: Mr. Pen",
    "Layouts plus stickers: ALODNY 24-piece set",
    "A theme for every month: 36-piece seasonal set",
-   "For headings and labels only: 40-piece letter and number set",
+   "For headings and labels only: 6-piece letter and number set",
    "Will a stencil line up with my notebook's dots?",
    "Which stencil suits which pen?",
    "Planning the twelve monthly spreads of 2027"
   ],
   "prices": {
-   "270": 13.59,
-   "301": 11.99,
-   "1145": 7.99,
+   "270": 15.99,
+   "301": 13.99,
+   "1145": 9.99,
    "1147": 4.99,
    "1149": 13.99,
-   "1175": 11.99
+   "1410": 7.59
   }
  },
  {
@@ -3342,7 +3424,7 @@
    124,
    194,
    282,
-   306
+   2918
   ],
   "h2": [
    "Which federal holidays fall inside each planner",
@@ -3362,7 +3444,7 @@
    "124": 8.99,
    "194": 47.6,
    "282": 6.99,
-   "306": 9.99
+   "2918": 12.16
   }
  },
  {
@@ -3491,9 +3573,9 @@
   "products": [
    124,
    201,
-   306,
    1086,
-   2802
+   2802,
+   2918
   ],
   "h2": [
    "How the week counts are computed",
@@ -3505,9 +3587,9 @@
   "prices": {
    "124": 8.99,
    "201": 29.95,
-   "306": 9.99,
-   "1086": 8.99,
-   "2802": 32.95
+   "1086": 9.99,
+   "2802": 32.95,
+   "2918": 12.16
   }
  },
  {
@@ -3721,7 +3803,6 @@
    262,
    265,
    267,
-   395,
    470,
    478,
    657,
@@ -3740,7 +3821,8 @@
    1859,
    1890,
    1891,
-   1892
+   1892,
+   5964
   ],
   "h2": [
    "Which stocking stuffer fits which planner lover",
@@ -3775,31 +3857,31 @@
   "refresh_by": null,
   "prices": {
    "69": 11.59,
-   "71": 12.64,
+   "71": 12.59,
    "164": 9.99,
    "262": 11.99,
-   "265": 12.95,
+   "265": 13.95,
    "267": 9.99,
-   "395": 4.99,
-   "470": 4.37,
+   "470": 3.99,
    "478": 5.99,
    "657": 10.89,
    "769": 9.99,
    "774": 8.99,
    "902": 7.99,
-   "1187": 3.98,
-   "1195": 11.0,
-   "1259": 8.99,
-   "1260": 6.99,
-   "1327": 4.99,
+   "1187": 4.98,
+   "1195": 13.22,
+   "1259": 8.72,
+   "1260": 6.29,
+   "1327": 5.99,
    "1396": 3.99,
    "1402": 9.99,
    "1624": 5.98,
    "1671": 8.99,
    "1859": 3.59,
    "1890": 3.98,
-   "1891": 5.85,
-   "1892": 4.99
+   "1891": 5.95,
+   "1892": 5.99,
+   "5964": 9.99
   }
  },
  {
@@ -3843,7 +3925,6 @@
   "enabled": true,
   "published_at": "2026-11-24T07:45:00.000000Z",
   "products": [
-   828,
    829,
    831,
    832,
@@ -3852,13 +3933,14 @@
    909,
    1692,
    1697,
-   3092
+   2721,
+   3111
   ],
   "h2": [
    "Why \"A6\" is not enough to pick a pocket notebook",
-   "Thin and dot-graph: the two Field Notes packs",
+   "Thin and gridded: two 48-page packs",
    "A hardcover that fits a pocket: ZZTX, 192 pages",
-   "Three hardcovers sized 3.7 x 5.7 inches",
+   "Three A6-family hardcovers",
    "Most pages in one book: 366 lined pages in 3.7 x 6.8 inches",
    "Two packs at exactly 3.5 x 5.5 inches",
    "For bulk: ZCZN, 60 notebooks of 60 pages",
@@ -3866,16 +3948,16 @@
    "Printables and reading to carry with a pocket notebook"
   ],
   "prices": {
-   "828": 11.99,
    "829": 6.99,
-   "831": 8.48,
-   "832": 4.94,
-   "836": 9.59,
-   "840": 6.63,
+   "831": 9.98,
+   "832": 6.99,
+   "836": 11.99,
+   "840": 6.99,
    "909": 14.95,
-   "1692": 15.87,
+   "1692": 12.7,
    "1697": 24.99,
-   "3092": 14.95
+   "2721": 15.66,
+   "3111": 20.7
   }
  },
  {
@@ -4802,14 +4884,14 @@
    129,
    137,
    200,
-   306,
    742,
    1869,
-   2279
+   2279,
+   2918
   ],
   "h2": [
    "How we picked these academic planners",
-   "Top-scoring hardcover: the A5 watercolor academic planner",
+   "Compact A5 hardcover: the BEZEND dot-grid planner",
    "Biggest page for assignments: the 9 by 11 student planner",
    "Start any time of year: the undated Smart Academic planner",
    "Compact with study tips: the ZICOTO checkered planner",
@@ -4834,12 +4916,14 @@
   "price_checked": "2026-11-11",
   "refresh_by": null,
   "prices": {
+   "124": 8.99,
    "128": 7.99,
    "129": 9.99,
    "200": 9.99,
    "742": 4.24,
-   "1869": 6.79,
-   "2279": 20.95
+   "1869": 7.99,
+   "2279": 20.95,
+   "2918": 12.16
   }
  },
  {
@@ -4852,7 +4936,7 @@
   "products": [
    51,
    145,
-   213,
+   146,
    214,
    250,
    1069,
@@ -4871,7 +4955,7 @@
    "A classic bullet notebook: PAPERAGE dotted",
    "Two notebooks in one pack: the dotted A5 2-pack",
    "A larger B5 page: TIEFOSSI gold-edge lined",
-   "The most numbered pages: Leuchtturm1917 A5",
+   "The most pages: CAGIE A5",
    "Heavy fabric dotted: TIEFOSSI A5 160 gsm",
    "What kind of pocket do these hardcover notebooks have?",
    "Which paper weight suits fountain pens and markers?",
@@ -4887,7 +4971,19 @@
   "published_at": "2026-11-29T12:00:00.000000Z",
   "enabled": false,
   "price_checked": "2026-11-11",
-  "refresh_by": null
+  "refresh_by": null,
+  "prices": {
+   "51": 5.99,
+   "145": 9.99,
+   "146": 9.99,
+   "214": 29.99,
+   "250": 14.95,
+   "1069": 7.49,
+   "1081": 29.8,
+   "1114": 10.99,
+   "2533": 5.82,
+   "2609": 26.8
+  }
  },
  {
   "slug": "weekly-planners-with-to-do-list",
@@ -4935,16 +5031,16 @@
   "primary_query": "tear off desk calendar 2027",
   "cluster": "desk-tear-off",
   "products": [
-   275,
    296,
    298,
    299,
    609,
    679,
-   685,
+   1279,
    1280,
    1456,
-   1486
+   1486,
+   3623
   ],
   "h2": [
    "How we sorted these 2027 desk calendars",
@@ -4972,9 +5068,11 @@
    "299": 24.99,
    "609": 14.99,
    "679": 7.18,
+   "1279": 20.69,
    "1280": 14.97,
    "1456": 13.99,
-   "1486": 18.99
+   "1486": 18.99,
+   "3623": 11.81
   }
  },
  {
@@ -5136,7 +5234,7 @@
   "primary_query": "when to mail christmas cards",
   "cluster": "mail-christmas-cards-dates",
   "products": [
-   1873,
+   1874,
    3349,
    3356,
    3366,
@@ -5168,11 +5266,11 @@
   "price_checked": "2026-11-13",
   "refresh_by": "2026-12-01",
   "prices": {
-   "1873": 12.99,
-   "3349": 6.29,
-   "3356": 12.83,
-   "3366": 12.47,
-   "3368": 5.49,
+   "1874": 12.99,
+   "3349": 6.95,
+   "3356": 13.33,
+   "3366": 12.27,
+   "3368": 3.73,
    "3446": 15.99,
    "3589": 9.99
   }
@@ -5180,7 +5278,7 @@
  {
   "slug": "best-boxed-christmas-cards",
   "id": 137,
-  "title": "Best Boxed Christmas Cards: 26 Boxes From 14 to 40 Cards",
+  "title": "Best Boxed Christmas Cards: 25 Boxes From 14 to 40 Cards",
   "type": "best",
   "primary_query": "best boxed christmas cards",
   "cluster": "boxed-christmas-cards",
@@ -5208,7 +5306,6 @@
    3382,
    3383,
    3384,
-   3385,
    3387,
    3388
   ],
@@ -5237,31 +5334,30 @@
   "price_checked": "2026-11-13",
   "refresh_by": "2026-12-01",
   "prices": {
-   "3346": 7.99,
-   "3347": 9.49,
-   "3348": 6.79,
-   "3349": 5.03,
+   "3346": 11.99,
+   "3347": 14.99,
+   "3348": 9.99,
+   "3349": 6.95,
    "3351": 8.99,
-   "3352": 8.49,
+   "3352": 11.99,
    "3353": 8.99,
-   "3354": 3.99,
-   "3356": 11.13,
+   "3354": 6.49,
+   "3356": 13.33,
    "3361": 16.99,
-   "3362": 15.49,
-   "3363": 8.49,
-   "3366": 12.48,
-   "3368": 5.49,
+   "3362": 12.55,
+   "3363": 9.34,
+   "3366": 12.27,
+   "3368": 3.73,
    "3369": 11.95,
    "3370": 9.99,
-   "3373": 5.59,
+   "3373": 4.99,
    "3378": 12.48,
-   "3380": 16.85,
+   "3380": 16.87,
    "3381": 8.79,
-   "3382": 7.19,
-   "3383": 12.35,
-   "3384": 12.39,
-   "3385": 12.15,
-   "3387": 3.99,
+   "3382": 8.99,
+   "3383": 12.34,
+   "3384": 15.49,
+   "3387": 5.99,
    "3388": 8.99
   }
  },
@@ -5320,20 +5416,20 @@
    3318,
    3326,
    3328,
-   3330,
    3332,
    3334,
    3337,
    3375,
-   5793
+   5813,
+   5823
   ],
   "h2": [
    "How we picked these stationery advent calendars",
    "Pens and desk supplies for an adult",
-   "Sticker sheets for a planner or scrapbook",
+   "A scrapbook and stationery kit for a child",
    "A first journal kit for a child, by listed age",
    "DIY journal kits without a listed age range",
-   "Licensed stationery for a Minecraft fan",
+   "Licensed stationery for a Hello Kitty fan",
    "How much does a stationery advent calendar cost per day?",
    "What is inside a stationery advent calendar?",
    "Are these stationery advent calendars dated for 2026 and reusable?",
@@ -5351,18 +5447,18 @@
   "price_checked": "2026-11-13",
   "refresh_by": "2026-12-01",
   "prices": {
-   "3308": 14.43,
+   "3308": 13.99,
    "3312": 39.99,
-   "3314": 18.8,
-   "3318": 29.99,
-   "3326": 18.74,
+   "3314": 19.99,
+   "3318": 19.99,
+   "3326": 24.99,
    "3328": 26.99,
-   "3330": 18.99,
-   "3332": 23.36,
-   "3334": 19.99,
-   "3337": 19.99,
+   "3332": 29.99,
+   "3334": 22.99,
+   "3337": 15.99,
    "3375": 15.99,
-   "5793": 35.85
+   "5813": 34.71,
+   "5823": 17.99
   }
  },
  {
@@ -5940,7 +6036,6 @@
   "primary_query": "best beauty advent calendar",
   "cluster": "beauty-advent",
   "products": [
-   3683,
    3684,
    3687,
    3692,
@@ -5951,12 +6046,13 @@
    3735,
    3741,
    3750,
-   3758
+   3758,
+   4663
   ],
   "h2": [
    "How we chose these beauty advent calendars",
    "Color makeup advent calendars",
-   "Budget W7 makeup boxes",
+   "24-day makeup haul boxes",
    "Skincare-led calendars",
    "Bath, lip and pamper picks",
    "Do beauty advent calendars have full-size products?",
@@ -5977,18 +6073,17 @@
   "price_checked": "2026-11-19",
   "refresh_by": "2026-11-27",
   "prices": {
-   "3683": 50.99,
-   "3684": 25.83,
-   "3687": 24.54,
-   "3692": 99.0,
-   "3706": 13.98,
-   "3707": 45.5,
-   "3719": 93.49,
-   "3732": 68.0,
-   "3735": 21.0,
-   "3741": 43.34,
+   "3684": 22.99,
+   "3687": 29.99,
+   "3692": 106.91,
+   "3706": 15.99,
+   "3707": 65.0,
+   "3719": 98.41,
+   "3735": 30.0,
+   "3741": 31.99,
    "3750": 14.99,
-   "3758": 8.45
+   "3758": 14.99,
+   "4663": 54.99
   }
  },
  {
@@ -6007,11 +6102,11 @@
    4075,
    4094,
    4105,
-   4109,
-   4554,
+   4162,
    4699,
-   5013,
-   5019
+   5017,
+   5019,
+   7188
   ],
   "h2": [
    "How we chose these kids advent calendars",
@@ -6034,17 +6129,18 @@
   "refresh_by": "2026-11-27",
   "prices": {
    "3629": 24.99,
-   "3632": 85.99,
+   "3632": 129.99,
    "3634": 23.99,
-   "4039": 19.99,
-   "4073": 32.61,
-   "4094": 46.59,
-   "4105": 51.99,
-   "4109": 32.19,
-   "4554": 59.5,
+   "4039": 14.99,
+   "4073": 29.3,
+   "4075": 17.49,
+   "4094": 43.99,
+   "4105": 64.99,
+   "4162": 17.09,
    "4699": 54.99,
-   "5013": 19.97,
-   "5019": 119.99
+   "5017": 75.0,
+   "5019": 119.99,
+   "7188": 21.99
   }
  },
  {
@@ -6061,10 +6157,10 @@
    5046,
    5047,
    5048,
-   5055,
-   5059,
    5062,
-   5064,
+   8245,
+   8246,
+   8274,
    8276,
    8280
   ],
@@ -6088,17 +6184,15 @@
   "price_checked": "2026-11-19",
   "refresh_by": "2026-11-27",
   "prices": {
-   "5029": 36.99,
-   "5034": 23.5,
+   "5029": 22.99,
+   "5034": 23.9,
    "5042": 64.99,
    "5046": 59.99,
-   "5047": 49.99,
-   "5048": 42.99,
-   "5055": 49.99,
-   "5059": 32.79,
    "5062": 25.99,
-   "5064": 24.99,
-   "8276": 27.99,
+   "8245": 38.99,
+   "8246": 49.99,
+   "8274": 29.99,
+   "8276": 21.99,
    "8280": 34.99
   }
  },
@@ -6113,20 +6207,20 @@
    3755,
    3760,
    3761,
+   3764,
    3766,
    3779,
+   3784,
    3788,
    3796,
-   3798,
-   8132,
-   8142
+   3798
   ],
   "h2": [
    "How we chose these chocolate advent calendars",
    "Budget chocolate advent calendars with the lowest cost per day",
    "Classic milk chocolate countdowns from Lindt and Cadbury",
    "Handmade Belgian chocolate behind the doors",
-   "Grown-up chocolate calendars from Hotel Chocolat",
+   "Two more chocolate advent calendars",
    "A shorter 12-day chocolate countdown",
    "How much does a chocolate advent calendar cost per day?",
    "Which chocolate advent calendar suits kids?",
@@ -6147,15 +6241,15 @@
   "refresh_by": "2026-11-27",
   "prices": {
    "3755": 35.45,
-   "3760": 7.51,
+   "3760": 9.99,
    "3761": 18.95,
-   "3766": 26.99,
-   "3779": 6.7,
-   "3788": 20.44,
+   "3764": 22.45,
+   "3766": 25.64,
+   "3779": 6.5,
+   "3784": 8.98,
+   "3788": 19.25,
    "3796": 9.88,
-   "3798": 16.95,
-   "8132": 15.0,
-   "8142": 15.0
+   "3798": 16.95
   }
  },
  {
@@ -6225,24 +6319,24 @@
   "cluster": "men-advent",
   "products": [
    3737,
-   3841,
-   3850,
    3851,
    3853,
    3854,
-   3882,
    3892,
    3896,
    4679,
+   4696,
    4818,
    4845,
-   4850
+   4850,
+   5904,
+   5924
   ],
   "h2": [
    "How we chose these advent calendars for men",
    "Tool and hobby advent calendars for the DIY guy",
    "Meat, jerky and snack advent calendars for men",
-   "Spice, protein and other food calendars for him",
+   "Spice, sweet and other food calendars for him",
    "A grooming advent calendar for beard care",
    "Which advent calendar suits a man who does not drink?",
    "How much does an advent calendar for men cost per day?",
@@ -6260,19 +6354,18 @@
   "price_checked": "2026-11-19",
   "refresh_by": "2026-11-27",
   "prices": {
-   "3737": 36.99,
-   "3841": 49.99,
-   "3850": 32.99,
-   "3851": 50.99,
+   "3737": 39.99,
+   "3851": 51.99,
    "3853": 120.0,
-   "3854": 49.99,
-   "3882": 29.99,
-   "3892": 33.38,
+   "3854": 34.99,
    "3896": 55.99,
-   "4679": 44.95,
+   "4679": 49.95,
+   "4696": 36.99,
    "4818": 82.99,
    "4845": 189.0,
-   "4850": 47.89
+   "4850": 29.99,
+   "5904": 20.99,
+   "5924": 34.95
   }
  },
  {
@@ -6338,7 +6431,7 @@
  {
   "slug": "funko-pop-advent-calendars",
   "id": 157,
-  "title": "Funko Pop Advent Calendars: 8 Sets by Days and Cost per Day",
+  "title": "Funko Pop Advent Calendars: 6 Sets by Days and Cost per Day",
   "type": "best",
   "primary_query": "funko pop advent calendar",
   "cluster": "funko-advent",
@@ -6348,16 +6441,14 @@
    4082,
    4085,
    4097,
-   4102,
-   4115,
-   4739
+   4102
   ],
   "h2": [
    "How we picked these Funko Pop advent calendars",
    "What is the difference between Bitty Pop and Pocket Pop Funko advent calendars?",
    "Do Funko Pop advent calendars run 24 days or fewer?",
    "24-door Funko Pop advent calendars, cheapest per day first",
-   "Shorter 13-day Funko countdown calendars",
+   "A shorter 13-day Funko countdown calendar",
    "How many figures are in a Funko Pop advent calendar?",
    "Which Funko advent calendar is the best value for a collector?",
    "What age does each Funko Pop advent calendar list?"
@@ -6373,12 +6464,12 @@
   "price_checked": "2026-11-19",
   "refresh_by": "2026-11-27",
   "prices": {
+   "4075": 17.49,
    "4080": 34.99,
-   "4082": 44.88,
-   "4085": 22.46,
-   "4097": 52.98,
-   "4115": 17.49,
-   "4739": 103.0
+   "4082": 44.49,
+   "4085": 24.7,
+   "4097": 54.99,
+   "4102": 207.68
   }
  },
  {
@@ -6391,14 +6482,14 @@
   "products": [
    4039,
    4466,
-   4467,
    4468,
    4471,
-   4472,
-   4473,
    4474,
-   4519,
-   5009
+   4482,
+   4484,
+   4485,
+   4498,
+   4519
   ],
   "h2": [
    "How we chose these crystal advent calendars",
@@ -6419,16 +6510,16 @@
   "price_checked": "2026-11-19",
   "refresh_by": "2026-11-27",
   "prices": {
-   "4039": 19.99,
-   "4466": 9.99,
-   "4467": 18.76,
-   "4468": 12.99,
-   "4471": 20.47,
-   "4472": 29.99,
-   "4473": 14.99,
-   "4474": 9.59,
-   "4519": 78.97,
-   "5009": 58.39
+   "4039": 14.99,
+   "4466": 13.99,
+   "4468": 9.99,
+   "4471": 25.59,
+   "4474": 12.79,
+   "4482": 23.99,
+   "4484": 29.99,
+   "4485": 13.59,
+   "4498": 19.49,
+   "4519": 78.97
   }
  },
  {
@@ -6439,14 +6530,14 @@
   "primary_query": "sock advent calendar",
   "cluster": "sock-advent",
   "products": [
-   4415,
    4416,
-   4417,
-   4419,
-   4421,
    4424,
-   4434,
+   4430,
+   4433,
+   4444,
    4451,
+   4452,
+   4470,
    4708,
    4710
   ],
@@ -6470,14 +6561,14 @@
   "price_checked": "2026-11-19",
   "refresh_by": "2026-11-27",
   "prices": {
-   "4415": 30.99,
-   "4416": 57.14,
-   "4417": 15.43,
-   "4419": 34.19,
-   "4421": 31.99,
-   "4424": 47.17,
-   "4434": 24.95,
-   "4451": 16.99,
+   "4416": 34.99,
+   "4424": 39.99,
+   "4430": 37.74,
+   "4433": 29.25,
+   "4444": 27.99,
+   "4451": 17.99,
+   "4452": 27.54,
+   "4470": 24.29,
    "4708": 29.99,
    "4710": 29.99
   }
@@ -6493,8 +6584,8 @@
    4121,
    4123,
    4128,
-   4149,
    4156,
+   4163,
    4183,
    4740,
    4745,
@@ -6521,16 +6612,15 @@
   "price_checked": "2026-11-19",
   "refresh_by": "2026-11-27",
   "prices": {
-   "4121": 52.74,
-   "4123": 24.01,
-   "4128": 26.98,
-   "4149": 49.99,
+   "4121": 45.09,
+   "4123": 22.33,
    "4156": 29.95,
+   "4163": 24.9,
    "4183": 29.95,
-   "4740": 42.96,
+   "4740": 42.99,
    "4745": 49.99,
    "4975": 29.99,
-   "4988": 59.71
+   "4988": 44.0
   }
  },
  {
@@ -6543,12 +6633,12 @@
   "products": [
    3663,
    3993,
-   4005,
    4042,
    4044,
    4046,
    4420,
    4589,
+   4606,
    4623,
    4993
   ],
@@ -6576,16 +6666,14 @@
   "price_checked": "2026-11-19",
   "refresh_by": "2026-11-27",
   "prices": {
-   "3663": 28.56,
+   "3663": 29.99,
    "3993": 14.99,
-   "4005": 16.99,
    "4042": 19.99,
-   "4044": 14.59,
-   "4046": 48.95,
    "4420": 19.5,
-   "4589": 27.99,
+   "4589": 21.99,
+   "4606": 16.99,
    "4623": 7.99,
-   "4993": 103.52
+   "4993": 94.64
   }
  },
  {
@@ -6604,8 +6692,8 @@
    4142,
    4145,
    4146,
-   4476,
-   5013
+   4162,
+   4476
   ],
   "h2": [
    "How we picked these craft advent calendars",
@@ -6630,15 +6718,15 @@
   "refresh_by": "2026-11-27",
   "prices": {
    "3310": 14.99,
-   "4055": 36.79,
+   "4055": 36.42,
    "4137": 35.99,
-   "4139": 23.99,
-   "4141": 22.99,
-   "4142": 35.99,
-   "4145": 31.99,
+   "4139": 32.99,
+   "4141": 19.99,
+   "4142": 32.99,
+   "4145": 20.49,
    "4146": 39.99,
-   "4476": 39.99,
-   "5013": 19.97
+   "4162": 17.09,
+   "4476": 27.99
   }
  },
  {
@@ -6650,12 +6738,12 @@
   "cluster": "candle-scent-advent",
   "products": [
    3838,
-   4203,
    4216,
    4217,
    4219,
    4221,
    4238,
+   4258,
    5773
   ],
   "h2": [
@@ -6680,20 +6768,20 @@
   "price_checked": "2026-11-19",
   "refresh_by": "2026-11-27",
   "prices": {
-   "3838": 15.17,
-   "4203": 29.99,
+   "3838": 21.99,
    "4216": 17.99,
-   "4217": 69.99,
-   "4219": 25.99,
+   "4217": 59.99,
+   "4219": 26.99,
    "4221": 10.95,
-   "4238": 23.74,
-   "5773": 27.99
+   "4238": 39.99,
+   "4258": 22.99,
+   "5773": 24.99
   }
  },
  {
   "slug": "harry-potter-advent-calendars",
   "id": 164,
-  "title": "Harry Potter Advent Calendars: 12 Sets by Cost per Day",
+  "title": "Harry Potter Advent Calendars: 11 Sets by Cost per Day",
   "type": "best",
   "primary_query": "harry potter advent calendar",
   "cluster": "harry-potter-advent",
@@ -6708,7 +6796,6 @@
    4707,
    4708,
    4710,
-   4713,
    4714
   ],
   "h2": [
@@ -6735,24 +6822,23 @@
   "price_checked": "2026-11-19",
   "refresh_by": "2026-11-27",
   "prices": {
-   "3697": 43.89,
+   "3697": 34.99,
    "3881": 39.99,
-   "4416": 57.14,
+   "4416": 34.99,
    "4699": 54.99,
-   "4700": 24.95,
+   "4700": 19.91,
    "4702": 39.99,
-   "4705": 58.99,
-   "4707": 25.99,
+   "4705": 51.99,
+   "4707": 22.99,
    "4708": 29.99,
    "4710": 29.99,
-   "4713": 34.9,
    "4714": 28.99
   }
  },
  {
   "slug": "disney-advent-calendars",
   "id": 165,
-  "title": "Disney Advent Calendars: 11 Compared by Cost per Day",
+  "title": "Disney Advent Calendars: 10 Compared by Cost per Day",
   "type": "best",
   "primary_query": "disney advent calendar",
   "cluster": "disney-advent",
@@ -6760,18 +6846,17 @@
    3317,
    4073,
    4075,
-   4109,
    4123,
    4452,
    4470,
-   4552,
    4557,
    4559,
+   7509,
    7677
   ],
   "h2": [
    "How we picked these Disney advent calendars",
-   "Disney figure advent calendars for collectors and kids",
+   "Disney figure and accessory advent calendars for kids",
    "A Disney Pixar advent calendar with activities",
    "Disney sock and charm advent calendars",
    "Disney story, trivia and gift advent calendars",
@@ -6795,15 +6880,15 @@
   "refresh_by": "2026-11-27",
   "prices": {
    "3317": 22.99,
-   "4073": 32.61,
-   "4109": 32.19,
-   "4123": 24.01,
-   "4452": 37.99,
-   "4470": 29.99,
-   "4552": 31.99,
+   "4073": 29.3,
+   "4075": 17.49,
+   "4123": 22.33,
+   "4452": 27.54,
+   "4470": 24.29,
    "4557": 24.99,
    "4559": 19.99,
-   "7677": 14.99
+   "7509": 36.99,
+   "7677": 13.49
   }
  },
  {
@@ -6814,22 +6899,22 @@
   "primary_query": "food advent calendar",
   "cluster": "food-advent",
   "products": [
-   3841,
-   3850,
    3851,
    3853,
    3854,
    3868,
-   3882,
    3896,
-   4681,
-   4692
+   4679,
+   4691,
+   4692,
+   4696,
+   5907
   ],
   "h2": [
    "How we chose these food advent calendars",
    "Hot sauce and spice food advent calendars",
-   "Nut and snack food advent calendars",
-   "Meat stick and jerky food advent calendars",
+   "Nut, snack and sauce food advent calendars",
+   "Meat stick and popcorn food advent calendars",
    "Jam and spread food advent calendars from Bonne Maman",
    "Which food advent calendar suits an adult?",
    "Are there savory food advent calendars instead of chocolate?",
@@ -6849,16 +6934,16 @@
   "price_checked": "2026-11-19",
   "refresh_by": "2026-11-27",
   "prices": {
-   "3841": 49.99,
-   "3850": 32.99,
-   "3851": 59.99,
+   "3851": 51.99,
    "3853": 120.0,
-   "3854": 44.49,
+   "3854": 34.99,
    "3868": 59.99,
-   "3882": 34.99,
    "3896": 55.99,
-   "4681": 39.99,
-   "4692": 91.44
+   "4679": 49.95,
+   "4691": 39.99,
+   "4692": 84.05,
+   "4696": 36.99,
+   "5907": 29.99
   }
  },
  {
@@ -6872,9 +6957,9 @@
    3967,
    3968,
    3969,
-   3976,
    3994,
    3995,
+   4024,
    4035,
    4037,
    4068,
@@ -6886,7 +6971,7 @@
    "When a 24-pocket fabric calendar starts and ends in 2026",
    "Where can you buy a reusable fabric advent calendar with pockets?",
    "What fits inside a fabric advent calendar pocket?",
-   "Felt, velvet or burlap: which fabric advent calendar holds up?"
+   "Felt, burlap or canvas: which fabric advent calendar holds up?"
   ],
   "related": [
    "stationery-advent-calendars",
@@ -6902,14 +6987,14 @@
   "prices": {
    "3967": 44.99,
    "3968": 21.99,
-   "3969": 13.99,
-   "3976": 25.99,
+   "3969": 15.99,
    "3994": 49.95,
    "3995": 44.99,
+   "4024": 18.99,
    "4035": 37.99,
-   "4037": 25.99,
-   "4068": 14.98,
-   "4101": 15.11
+   "4037": 26.99,
+   "4068": 19.99,
+   "4101": 17.88
   }
  },
  {
@@ -6927,7 +7012,7 @@
    4329,
    4338,
    4345,
-   4348
+   5868
   ],
   "h2": [
    "How we chose these fill-your-own advent calendars",
@@ -6950,14 +7035,14 @@
   "price_checked": "2026-11-19",
   "refresh_by": "2026-11-27",
   "prices": {
-   "4317": 9.99,
-   "4318": 9.99,
-   "4321": 25.99,
+   "4317": 16.99,
+   "4318": 13.99,
+   "4321": 24.99,
    "4322": 14.99,
-   "4329": 6.99,
-   "4338": 27.99,
-   "4345": 13.89,
-   "4348": 27.99
+   "4329": 7.25,
+   "4338": 19.99,
+   "4345": 9.99,
+   "5868": 27.99
   }
  },
  {
@@ -6971,9 +7056,9 @@
    3706,
    3719,
    3798,
-   3850,
+   3868,
    4217,
-   4417,
+   4444,
    4451,
    4678,
    4710,
@@ -7003,15 +7088,13 @@
   "prices": {
    "3706": 15.99,
    "3719": 98.41,
-   "3798": 16.99,
-   "3850": 32.99,
-   "4217": 69.99,
-   "4417": 15.43,
-   "4451": 16.99,
+   "3798": 16.95,
+   "3868": 59.99,
+   "4217": 59.99,
+   "4444": 27.99,
+   "4451": 17.99,
    "4678": 98.0,
    "4710": 29.99,
-   "4964": 49.99,
-   "5012": 40.0,
    "5042": 64.99
   }
  },
@@ -7170,25 +7253,22 @@
  {
   "slug": "coffee-advent-calendars",
   "id": 173,
-  "title": "Coffee Advent Calendars: 6 Ranked by Cost per Day",
+  "title": "Coffee Advent Calendars: 4 Ranked by Cost per Day",
   "type": "best",
   "primary_query": "coffee advent calendar",
   "cluster": "coffee-advent",
   "products": [
    3840,
-   3842,
    3843,
-   3848,
    3862,
-   3890
+   3888
   ],
   "h2": [
    "How we chose these coffee advent calendars",
-   "A no-machine instant coffee advent calendar",
    "Pod coffee advent calendars for single-serve machines",
    "A specialty single-origin coffee advent calendar",
-   "Full-pot coffee advent calendars for a drip maker",
-   "Whole bean, ground, pod or instant: which coffee advent calendar?",
+   "A full-pot coffee advent calendar for a drip maker",
+   "Ground, pod or brewer: which coffee advent calendar?",
    "Is there a Keurig or Nespresso coffee advent calendar here?",
    "How much coffee do you get per day in a coffee advent calendar?",
    "What is the cheapest coffee advent calendar per cup?",
@@ -7206,12 +7286,10 @@
   "price_checked": "2026-11-19",
   "refresh_by": "2026-11-27",
   "prices": {
-   "3840": 66.49,
-   "3842": 39.99,
+   "3840": 59.99,
    "3843": 69.95,
-   "3848": 27.99,
-   "3862": 22.99,
-   "3890": 39.99
+   "3862": 9.99,
+   "3888": 39.95
   }
  },
  {
@@ -7227,7 +7305,7 @@
    3704,
    3722,
    3732,
-   3738,
+   3753,
    3860,
    4217,
    4708,
@@ -7255,14 +7333,11 @@
   "price_checked": "2026-11-19",
   "refresh_by": "2026-11-27",
   "prices": {
-   "3687": 24.54,
-   "3698": 23.99,
-   "3704": 27.99,
-   "3722": 19.54,
-   "3732": 59.5,
-   "3738": 35.99,
-   "3860": 39.99,
-   "4217": 69.99,
+   "3687": 29.99,
+   "3722": 28.99,
+   "3753": 49.99,
+   "3860": 28.49,
+   "4217": 59.99,
    "4708": 29.99,
    "4710": 29.99,
    "4978": 155.0
@@ -7277,11 +7352,11 @@
   "cluster": "jewelry-advent",
   "products": [
    3698,
-   3701,
    3990,
    3991,
    3992,
-   4087,
+   4043,
+   4056,
    4714,
    4719,
    4730,
@@ -7308,16 +7383,15 @@
   "price_checked": "2026-11-19",
   "refresh_by": "2026-11-27",
   "prices": {
-   "3698": 22.99,
-   "3701": 31.99,
-   "3990": 13.99,
+   "3990": 14.99,
    "3991": 15.99,
-   "3992": 14.39,
-   "4087": 23.99,
+   "3992": 17.99,
+   "4043": 39.99,
+   "4056": 18.61,
    "4714": 28.99,
-   "4719": 18.99,
+   "4719": 16.99,
    "4730": 79.95,
-   "4969": 18.99
+   "4969": 15.19
   }
  },
  {
@@ -7443,14 +7517,14 @@
   "products": [
    4818,
    4820,
-   4823,
    4845,
    4847,
-   4850
+   4850,
+   8041
   ],
   "h2": [
    "How we chose these tool advent calendars",
-   "Car and hand tool advent calendars for everyday repairs",
+   "Car tool and model advent calendars",
    "Premium branded tool advent calendars for enthusiasts",
    "A gadget advent calendar for men",
    "Are these tool advent calendars worth the money?",
@@ -7472,10 +7546,10 @@
   "prices": {
    "4818": 82.99,
    "4820": 39.99,
-   "4823": 71.99,
    "4845": 189.0,
    "4847": 189.0,
-   "4850": 47.89
+   "4850": 29.99,
+   "8041": 74.95
   }
  },
  {
@@ -7640,11 +7714,11 @@
    5127,
    5131,
    5136,
+   5137,
    5138,
    5147,
    5153,
    5414,
-   5437,
    5442,
    5453,
    5455,
@@ -7669,14 +7743,14 @@
   "price_checked": "2026-11-21",
   "refresh_by": "2026-12-21",
   "prices": {
-   "5127": 42.2,
-   "5131": 47.49,
-   "5136": 90.39,
-   "5138": 159.99,
-   "5147": 45.59,
-   "5153": 53.54,
+   "5127": 49.98,
+   "5131": 49.99,
+   "5136": 109.99,
+   "5137": 59.95,
+   "5138": 199.99,
+   "5147": 54.99,
+   "5153": 56.69,
    "5414": 45.99,
-   "5437": 254.96,
    "5442": 59.99,
    "5453": 199.95,
    "5455": 79.99,
@@ -7752,8 +7826,8 @@
    5475,
    5512,
    5531,
-   5537,
-   5538
+   5538,
+   10167
   ],
   "h2": [
    "How we picked these nine Pomodoro cube timers",
@@ -7774,15 +7848,15 @@
   "price_checked": "2026-11-21",
   "refresh_by": "2026-12-21",
   "prices": {
-   "5190": 16.14,
-   "5465": 30.39,
+   "5190": 19.99,
+   "5465": 34.19,
    "5469": 19.12,
-   "5473": 30.39,
-   "5475": 43.99,
-   "5512": 30.39,
+   "5473": 33.99,
+   "5475": 51.29,
+   "5512": 34.19,
    "5531": 37.8,
-   "5537": 45.39,
-   "5538": 14.99
+   "5538": 14.99,
+   "10167": 13.59
   }
  },
  {
@@ -8242,10 +8316,10 @@
    391,
    392,
    394,
-   395,
    1358,
    1359,
-   3699
+   3699,
+   5948
   ],
   "h2": [
    "August 2027 calendar grid with ISO week numbers",
@@ -8269,13 +8343,13 @@
   "price_checked": "2026-11-21",
   "refresh_by": "2026-12-21",
   "prices": {
-   "391": 6.64,
+   "391": 9.49,
    "392": 9.99,
-   "394": 8.99,
-   "395": 4.99,
-   "1358": 6.45,
-   "1359": 9.49,
-   "3699": 8.38
+   "394": 6.98,
+   "1358": 7.59,
+   "1359": 9.98,
+   "3699": 8.38,
+   "5948": 6.99
   }
  },
  {
@@ -8769,7 +8843,7 @@
   "products": [
    5121,
    5123,
-   5128,
+   5127,
    5135,
    5143,
    5146,
@@ -8796,15 +8870,15 @@
   "price_checked": "2026-11-21",
   "refresh_by": "2026-12-21",
   "prices": {
-   "5121": 25.49,
-   "5123": 25.49,
-   "5128": 35.99,
+   "5121": 26.99,
+   "5123": 27.99,
+   "5127": 49.98,
    "5135": 32.99,
    "5143": 39.99,
    "5146": 49.99,
-   "5149": 33.49,
-   "5292": 29.99,
-   "5415": 35.99,
+   "5149": 35.99,
+   "5292": 26.99,
+   "5415": 39.99,
    "5452": 59.95
   }
  },
@@ -8864,7 +8938,7 @@
   "primary_query": "advent calendar for girls",
   "cluster": "advent-girls",
   "products": [
-   3390,
+   3746,
    3758,
    4002,
    4036,
@@ -8886,7 +8960,7 @@
    "Rocks and gems: Gem Dig Kit",
    "A keepsake she wears: Harry Potter Jewelry",
    "Pretend play for ages 3 to 8: Ludmila Princess Dolls",
-   "Bath-time surprises: Oumuamua Bath Bombs",
+   "Bath and body spa: Body and Earth",
    "What age is an advent calendar for girls meant for?",
    "Jewelry or makeup: which advent calendar suits a girl better?",
    "Are these advent calendars for girls reusable?"
@@ -8903,15 +8977,14 @@
   "price_checked": "2026-11-21",
   "refresh_by": "2026-12-21",
   "prices": {
-   "3390": 23.99,
-   "3758": 8.45,
-   "4002": 17.99,
+   "3746": 29.99,
+   "3758": 14.99,
+   "4002": 19.99,
    "4036": 21.99,
-   "4060": 7.59,
-   "4179": 10.19,
+   "4179": 9.99,
    "4491": 19.99,
-   "4719": 18.99,
-   "4762": 18.99,
+   "4719": 16.99,
+   "4762": 19.99,
    "4867": 18.99
   }
  },
@@ -8925,8 +8998,8 @@
   "products": [
    3655,
    3784,
-   4417,
    4425,
+   4428,
    4463,
    4551,
    4558,
@@ -8937,7 +9010,7 @@
   "h2": [
    "How we chose these advent calendars for boys",
    "Cheapest per day: Sweetzo Construction Truck",
-   "Twelve days of character socks: Nintendo Super Mario",
+   "Twenty-four days of character socks: Get Trend Minecraft",
    "Build one vehicle over December: Seivhat Take-Apart Cars",
    "A new car every morning: Sumsoltic Play Vehicles",
    "Pull-back cars and trucks: Imiibel 24-Day Set",
@@ -8962,16 +9035,16 @@
   "price_checked": "2026-11-21",
   "refresh_by": "2026-12-21",
   "prices": {
-   "3655": 23.99,
+   "3655": 29.99,
    "3784": 8.98,
-   "4417": 14.39,
-   "4425": 28.99,
+   "4425": 21.99,
+   "4428": 26.55,
    "4463": 19.99,
-   "4551": 19.99,
-   "4558": 21.99,
-   "4820": 38.99,
-   "4839": 15.99,
-   "4917": 19.99
+   "4551": 25.99,
+   "4558": 25.99,
+   "4820": 39.99,
+   "4839": 13.99,
+   "4917": 17.99
   }
  },
  {
@@ -9262,12 +9335,12 @@
   "primary_query": "loud alarm clock for heavy sleepers",
   "cluster": "loud-alarm",
   "products": [
-   5218,
    5237,
    5249,
    5258,
    5259,
-   5493
+   5493,
+   10150
   ],
   "h2": [
    "How we chose these loud alarm clocks",
@@ -9288,12 +9361,12 @@
   "price_checked": "2026-11-21",
   "refresh_by": "2026-12-21",
   "prices": {
-   "5218": 42.74,
-   "5237": 16.99,
-   "5249": 11.72,
-   "5258": 21.48,
-   "5259": 13.53,
-   "5493": 44.99
+   "5237": 15.99,
+   "5249": 12.99,
+   "5258": 23.99,
+   "5259": 14.99,
+   "5493": 44.99,
+   "10150": 63.99
   }
  },
  {
@@ -9632,11 +9705,11 @@
    5210,
    5215,
    5217,
-   5218,
    5229,
    5241,
    5243,
-   5486
+   5486,
+   10220
   ],
   "h2": [
    "How we picked these sunrise clocks under $50",
@@ -9658,14 +9731,14 @@
   "refresh_by": "2026-12-21",
   "prices": {
    "5204": 15.99,
-   "5210": 31.99,
-   "5215": 39.99,
-   "5217": 49.99,
-   "5218": 42.74,
-   "5229": 17.5,
-   "5241": 22.79,
+   "5210": 32.99,
+   "5215": 35.99,
+   "5217": 63.99,
+   "5229": 18.53,
+   "5241": 26.99,
    "5243": 29.99,
-   "5486": 36.99
+   "5486": 33.99,
+   "10220": 39.98
   }
  },
  {
@@ -9726,33 +9799,33 @@
   "products": [
    7611,
    7937,
-   7944,
+   7949,
    7950,
    7953,
    7954,
    7957,
-   7964,
+   7963,
+   7965,
    7967,
-   7975,
-   7988,
-   7989
+   7968,
+   7975
   ],
   "h2": [
    "How we picked these fishing advent calendars",
    "Lowest cost per day: a 24-door set built on 10 spoons",
    "More underwater lures for fishing below the surface",
    "The most soft lures of any set here",
-   "A 12-door countdown for a shorter wait",
+   "Lures with Christmas-themed designs",
    "A broad 24-lure spread from poppers to swimbaits",
    "Lures in their own numbered doors to limit tangling",
-   "A 24-lure calendar that comes with a tackle box",
-   "A hard-case set weighted toward hard baits",
-   "Tools and accessories instead of lures",
+   "A broad PLUSINNO spread with cicada and mudskipper lures",
+   "Twenty-four imitation lures for fresh or salt water",
+   "Lures plus tackle for several rigs",
    "Twenty-four lures plus a divided tackle box to keep them",
    "A branded bass set with thirty-five-plus baits",
    "Eleven bass lures and collectible decals",
    "Should you pick a 12-day or a 24-day fishing advent calendar?",
-   "Lures or tools: which suits an angler who has everything?",
+   "Which set suits an angler who already has everything?",
    "Will a 24-day calendar line up with December 1?",
    "Do these lures work in both freshwater and saltwater?"
   ],
@@ -9767,18 +9840,16 @@
   "price_checked": "2026-11-26",
   "refresh_by": "2026-12-10",
   "prices": {
-   "7611": 22.82,
-   "7937": 13.99,
-   "7944": 15.83,
-   "7950": 11.99,
-   "7953": 19.99,
-   "7954": 9.99,
+   "7611": 23.83,
+   "7937": 21.99,
+   "7949": 29.99,
+   "7950": 19.79,
+   "7953": 32.99,
    "7957": 59.99,
-   "7964": 29.99,
+   "7965": 20.99,
    "7967": 49.99,
-   "7975": 49.99,
-   "7988": 43.99,
-   "7989": 39.99
+   "7968": 39.99,
+   "7975": 50.99
   }
  },
  {
@@ -9879,7 +9950,7 @@
  {
   "slug": "32-inch-digital-calendars",
   "id": 228,
-  "title": "32 Inch Digital Calendars: 9 Screens, Full HD to 4K",
+  "title": "32 Inch Digital Calendars: 8 Screens, Full HD to 4K",
   "type": "best",
   "primary_query": "32 inch digital calendar",
   "cluster": "digital-calendar-32-inch",
@@ -9890,7 +9961,6 @@
    9982,
    9983,
    9985,
-   9988,
    9991,
    9998
   ],
@@ -9914,12 +9984,11 @@
   "refresh_by": "2026-12-28",
   "prices": {
    "5435": 719.99,
-   "9960": 479.99,
+   "9960": 599.99,
    "9973": 764.99,
    "9982": 719.99,
-   "9983": 449.99,
+   "9983": 549.99,
    "9985": 499.99,
-   "9988": 429.99,
    "9991": 879.99,
    "9998": 389.99
   }

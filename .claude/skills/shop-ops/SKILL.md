@@ -7,6 +7,8 @@ description: Run Fresh Calendars Shop (shop.freshcalendars.com, the FreshStore a
 
 Read `shop/README.md` before anything else. It covers setup (the API key lives in `.cache/shop/token`, never in git), the rules, platform behavior, the current state and step-by-step routines.
 
+**Before adding products, categories or guides, read `shop/PLAYBOOK.md`**: what is added, how a product page and a category page are built, and the two-week gate. It is the decision; the README is the log.
+
 Key points:
 
 - **Rate limit.** 60 API requests a minute, shared by every caller. Only the main session calls the API; agents research and draft into files.
