@@ -316,6 +316,8 @@ Use the `shop-article` skill (`.claude/skills/shop-article/SKILL.md`): which que
 
 ## Files
 
+**The rules of the production line are in `PLAYBOOK.md`** (what we add, the product and category page models, the two-week gate), with the writer briefs in `briefs/`. This README is the log behind them.
+
 | Path | What |
 |---|---|
 | `tools/fs.py` | API client (`call`, `backup`, `WORK`) |
