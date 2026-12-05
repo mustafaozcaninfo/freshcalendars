@@ -105,6 +105,10 @@ A pillar is the page a cluster's other articles link up to. It has no upper word
 
 Publishing an existing article again keeps its hero when its registry entry has an `image` value; set `"image": "existing"` before updating an article someone else published.
 
+### What the Dec. 2026 data added (every new guide)
+
+Read on Dec. 5, 2026 across 193 guides (`shop/PLAYBOOK.md`, section 5): guides with a picker table were visited from ChatGPT three times as often as those without, and the same held for four or more question headings; guides under 1,100 words were almost never visited. So every new guide, whatever its type: the answer, then a **picker table** ("If you want / Pick / Why, from the listing") before anything else; **four or more question H2s**; **1,100 words at least**. Favor "alternatives" and price-band types when five or more products qualify.
+
 ## 5. Writing rules
 
 - **Facts only from the listing, the maker's site, or our computation.** Write the source into the sentence: "the maker lists", "the listing states". Never guess a size, weight, page count, date range or price.
