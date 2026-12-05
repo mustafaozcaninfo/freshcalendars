@@ -3,6 +3,7 @@ title: "CIM 2026: California International Marathon Starts 7 a.m. Dec. 6"
 description: "The California International Marathon (CIM) starts 7 a.m. PT Dec. 6, 2026. A race-morning clock to the 1:30 p.m. finish close, rail closures, printable."
 type: news
 publishedAt: "2026-11-20T22:40:00-05:00"
+updatedAt: "2026-12-05T17:30:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["cim 2026", "california international marathon 2026", "cim start time", "cim road closures 2026", "cim expo 2026"]
@@ -18,7 +19,7 @@ assets:
     group: california-international-marathon-2026
     title: "California International Marathon 2026 Race-Weekend Guide"
     subtitle: "Expo hours, starts and finish close for CIM, Dec. 4 to 6, 2026, in four U.S. time zones"
-    note: "Source: Sacramento Running Association, runcim.org General Information & FAQ's and Expo & Packet Pick-up pages. Time zone conversions by Fresh Calendars."
+    note: "Source: Sacramento Running Association, runcim.org General Information & FAQ's, Expo & Packet Pick-up and Spectator Information pages. Time zone conversions by Fresh Calendars."
     description: "One-page California International Marathon 2026 guide: expo hours, the 6:53 a.m. and 7:00 a.m. starts and the 1:30 p.m. finish close in four time zones."
     alt: "California International Marathon 2026 race-weekend guide listing expo hours, start times and the finish-line close in four time zones"
     data:
@@ -33,7 +34,6 @@ assets:
       unconfirmed:
         - { label: "Dated road-closure notice", why: "the race's road-closure page is not dated 2026 and says times are subject to change" }
         - { label: "Shuttle times", why: "the race's shuttle page is not dated 2026" }
-        - { label: "TV or stream", why: "not announced on runcim.org as of Nov. 21, 2026" }
 hero:
   src: ../../../../assets/news/california-international-marathon-2026-start-time-road-closures/california-international-marathon-2026-start-time-road-closures.webp
   alt: "CIM 2026 finish area: the USATF Marathon Championships men's podium in front of the California State Capitol and its Christmas tree"
@@ -61,28 +61,28 @@ faq:
   - q: "Can I still get a CIM 2026 entry?"
     a: "The race's standard tiers (Blue, Orange and Gold) sold out, and its transfer option ran until Nov. 16. Check runcim.org for anything it adds."
   - q: "Where can spectators watch and track runners?"
-    a: "Runners and results are on the race's official tracking app. Spectators are not permitted in the start area."
+    a: "Runners and results are on the race's official tracking app. The race streams the mass finish and the 35K point on YouTube, and the USATF Marathon Championships stream on USATF.tv. Spectators are not permitted in the start area."
 sources:
   - title: "General Information & FAQ's"
     url: "https://runcim.org/general-information-faqs/"
     publisher: "California International Marathon"
-    date: "2026-11-21"
+    date: "2026-12-05"
   - title: "Expo & Packet Pick-up"
     url: "https://runcim.org/expo-packet-pick-up/"
     publisher: "California International Marathon"
-    date: "2026-11-21"
+    date: "2026-12-05"
   - title: "Registration"
     url: "https://runcim.org/registration/"
     publisher: "California International Marathon"
-    date: "2026-11-21"
+    date: "2026-12-05"
   - title: "Spectator Information"
     url: "https://runcim.org/spectator-information/"
     publisher: "California International Marathon"
-    date: "2026-11-21"
+    date: "2026-12-05"
   - title: "California International Marathon"
     url: "https://www.sacrt.com/CIM"
     publisher: "Sacramento Regional Transit"
-    date: "2026-11-21"
+    date: "2026-12-05"
   - title: "Sacramento Running Association"
     url: "https://runsra.org"
     publisher: "Sacramento Running Association"
@@ -90,11 +90,23 @@ sources:
   - title: "Road Closures"
     url: "https://runcim.org/road-closures/"
     publisher: "California International Marathon"
-    date: "2026-11-21"
+    date: "2026-12-05"
   - title: "Race-morning shuttles"
     url: "https://runcim.org/?p=146"
     publisher: "California International Marathon"
     date: "2026-11-21"
+  - title: "Spectator Information | California International Marathon"
+    url: "https://www.runcim.org/?p=260"
+    publisher: "California International Marathon"
+    date: "2026-12-05"
+  - title: "2026 USATF Broadcast Schedule | USA Track & Field"
+    url: "https://www.usatf.org/events/event-resource-pages/television-and-webcast"
+    publisher: "USA Track & Field"
+    date: "2026-12-05"
+  - title: "2026 USATF MARATHON CHAMPIONSHIPS"
+    url: "https://www.usatf.org/events/2026/2026-cim-usatf-marathon-championships"
+    publisher: "USA Track & Field"
+    date: "2026-12-05"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -115,7 +127,9 @@ draft: false
 
 The California International Marathon (CIM) starts at 7:00 a.m. Pacific Time (PT) on Sunday, Dec. 6, 2026, near Folsom Dam in Folsom, and finishes at the State Capitol in Sacramento, according to the race's General Information page. Wheeled athletes and ambulatory athletes with disabilities go first, at 6:53 a.m. The finish line closes at 1:30 p.m. sharp.
 
-The Sacramento Running Association (SRA) organizes the race. It says CIM is certified and sanctioned by USA Track & Field (USATF) and is a Boston Marathon qualifying course, and that it will host the 2026 USATF Road Marathon Championships on Dec. 6. Elite start times, a TV or stream plan, a 5K and a kids run were not announced on the race site when we checked on Nov. 21, 2026.
+The Sacramento Running Association (SRA) organizes the race. It says CIM is certified and sanctioned by USA Track & Field (USATF) and is a Boston Marathon qualifying course, and that it will host the 2026 USATF Marathon Championships on Dec. 6. Elite start times, a 5K and a kids run were not announced on the race site when we checked on Nov. 21, 2026.
+
+The USATF Marathon Championships stream on USATF.tv, and the race streams the mass finish and the 35K point on YouTube. USATF lists 7:00 a.m. on its broadcast schedule; the race says USATF coverage starts at 6:55 a.m. PT. No TV broadcast is listed on either site as of Dec. 5, 2026.
 
 ## What is the CIM race-morning timeline?
 
@@ -136,11 +150,11 @@ The race says a California Highway Patrol officer in a vehicle traveling at abou
 
 ## What time is the CIM start in other time zones?
 
-The 7:00 a.m. PT mass start is 8:00 a.m. Mountain Time (MT), 9:00 a.m. Central Time (CT) and 10:00 a.m. Eastern Time (ET). The 6:53 a.m. wheeled start is 9:53 a.m. ET, and the 1:30 p.m. finish close is 4:30 p.m. ET. The race gives its times in Pacific Time, and the start-line close of 7:30 a.m. is 10:30 a.m. ET.
+The 7:00 a.m. PT mass start is 8:00 a.m. Mountain Time (MT), 9:00 a.m. Central Time (CT) and 10:00 a.m. Eastern Time (ET). The 6:53 a.m. wheeled start is 9:53 a.m. ET, and the 1:30 p.m. finish close is 4:30 p.m. ET. The race gives its times in Pacific Time, and the start-line close of 7:30 a.m. is 10:30 a.m. ET. The 6:55 a.m. PT start of USATF coverage is 7:55 a.m. MT, 8:55 a.m. CT and 9:55 a.m. ET.
 
 ## Which light rail stations close on CIM day?
 
-Sacramento Regional Transit (SacRT) says these stations are closed from 7 a.m. to 3 p.m. on Sunday, Dec. 6, 2026:
+Sacramento Regional Transit (SacRT) says, as of Dec. 5, 2026, these stations are closed from 7 a.m. to 3 p.m. on Sunday, Dec. 6, 2026:
 
 - Archives Plaza
 - 9th & K
@@ -155,7 +169,7 @@ SacRT adds that several bus routes and light rail lines will be temporarily affe
 
 ## What are the CIM road closures and shuttle times?
 
-The race lists closures on its road-closure page, which says times are subject to change. It shows, for example, the Folsom Lake Crossing closed from 2 a.m., Capitol Mall from 4 a.m. to 7 p.m. and L Street from 4 a.m. to 3 p.m. The race has not dated that page 2026, and a dated 2026 notice has not been posted, so confirm each street in race week.
+The race lists closures on its road-closure page, which says times are subject to change. It shows, for example, the Folsom Lake Crossing closed from 2 a.m. until 10 a.m., Capitol Mall from 4 a.m. to 7 p.m. and L Street from 4 a.m. to 3 p.m. The race has not dated that page 2026, and a dated 2026 notice has not been posted, so confirm each street before you drive. The page's Waze link names the event "2026-cim-US-2026-12-06", but the page text is still not dated 2026.
 
 The race site also lists shuttles for race morning, and has not dated that page 2026 either. Location A, the Convention Center at K Street and 13th Street, has buses leaving by 4:30 a.m.; Location B, 1780 Tribute Road, by 5 a.m.; Locations C and D, 261 and 2475 Iron Point Road, between 5 a.m. and 5:30 a.m.; and Location E, 6845 Douglas Boulevard, between 5:15 a.m. and 6 a.m.
 
@@ -176,6 +190,6 @@ The race says its three standard registration tiers, Blue ($180), Orange ($200) 
 
 ## Where can spectators follow CIM?
 
-The race says to follow runners and view results through its official tracking app, and it partners with Waze for real-time traffic around closures. Spectators are not permitted in the start area.
+The race says to follow runners and view results through its official tracking app. Its Spectator Information page says the mass finish and the 35K point stream on YouTube, and USATF lists the USATF Marathon Championships on USATF.tv. The race also partners with Waze for real-time traffic around closures. Spectators are not permitted in the start area.
 
 Mark Dec. 6 on our [December 2026 printable calendar](/december-calendars.html), and keep the one-page guide below near the door. For other fall and winter marathons see the [Honolulu Marathon 2026 start time and road closures](/news/honolulu-marathon-2026-start-time-road-closures/), [Marine Corps Marathon 2026 start times and cutoffs](/news/marine-corps-marathon-2026-start-times-road-closures-cutoffs/) and [NYC Marathon 2026 start times](/news/nyc-marathon-2026-start-times-road-closures-where-to-watch/).
