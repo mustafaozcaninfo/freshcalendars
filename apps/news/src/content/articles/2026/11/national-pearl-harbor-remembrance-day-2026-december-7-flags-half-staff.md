@@ -1,9 +1,9 @@
 ---
 title: "Pearl Harbor Remembrance Day 2026: Dec. 7, Ceremony Time by Zone"
-description: "National Pearl Harbor Remembrance Day 2026 is Monday, Dec. 7. Federal law asks for half-staff flags; ceremony starts 7:30 a.m. Hawaii time, 12:30 p.m. ET."
+description: "Pearl Harbor Remembrance Day is Monday, Dec. 7. The Dec. 4 proclamation urges half-staff flags; the park ceremony is 7:50 a.m. Hawaii time, 12:50 p.m. ET."
 type: explainer
 publishedAt: "2026-11-02T12:58:00-05:00"
-updatedAt: "2026-11-07T05:30:00-05:00"
+updatedAt: "2026-12-05T07:20:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["pearl harbor remembrance day 2026", "flags half staff december 7 2026", "pearl harbor day 2026", "is pearl harbor day a federal holiday", "85th anniversary pearl harbor"]
@@ -27,10 +27,10 @@ assets:
       - { when: "", what: "Hoist the flag to the peak for an instant", section: "How to half-staff" }
       - { when: "", what: "Then lower it to the half-staff position", section: "How to half-staff" }
       - { when: "", what: "Raise it to the peak again before lowering it for the day", section: "How to half-staff" }
-      - { when: "", what: "Check for the 2026 proclamation (not issued as of Nov. 7)", section: "Check" }
-      - { when: "", what: "Ceremony: 7:30 a.m. Hawaii time (12:30 p.m. ET, 9:30 a.m. PT)", section: "Check" }
-      - { when: "", what: "Check nps.gov/perl for its own schedule and the livestream", section: "Check" }
-    note: "Source: 36 U.S. Code 129; 4 U.S. Code 7; National Park Service; Pacific Historic Parks; Honolulu Star-Advertiser; Proclamation 10996 (2025)."
+      - { when: "", what: "2026 proclamation signed Dec. 4: fly the flag at half-staff", section: "Check" }
+      - { when: "", what: "Ceremony: 7:50 a.m. Hawaii time (12:50 p.m. ET, 9:50 a.m. PT); gates open 6 a.m.", section: "Check" }
+      - { when: "", what: "Livestream links: nps.gov/perl; Ford Island events need base access", section: "Check" }
+    note: "Source: 36 U.S. Code 129; 4 U.S. Code 7; White House proclamation (Dec. 4, 2026); National Park Service (Nov. 4, 2026); Pacific Historic Parks."
     description: "One-page Pearl Harbor Remembrance Day 2026 checklist: Monday, Dec. 7, what the law asks, flag half-staff steps and what to check."
     alt: "Printable Pearl Harbor Remembrance Day 2026 flag checklist with tick boxes for half-staff steps and items to check"
 hero:
@@ -45,21 +45,29 @@ hero:
     author: "NPS photo"
 summary:
   - "National Pearl Harbor Remembrance Day 2026 is Monday, Dec. 7, the 85th anniversary of the 1941 attack."
-  - "Federal law asks for the U.S. flag at half-staff each Dec. 7 and for a yearly presidential proclamation; the 2026 proclamation has not been issued as of Nov. 7."
+  - "Federal law asks for the U.S. flag at half-staff each Dec. 7; the 2026 proclamation, dated Dec. 4, urges agencies, groups and individuals to fly it at half-staff."
   - "Dec. 7 is not on the federal holiday list, so it is a regular workday for federal offices."
-  - "The National Pearl Harbor Remembrance Ceremony starts at 7:30 a.m. Hawaii time on Dec. 7 (12:30 p.m. Eastern, 9:30 a.m. Pacific) and runs to 9 a.m., per Pacific Historic Parks; the National Park Service has not posted its own schedule as of Nov. 7."
+  - "The National Park Service lists the Dec. 7 commemorative program at 7:50 to 9 a.m. Hawaii time (12:50 to 2 p.m. Eastern, 9:50 a.m. Pacific); gates open at 6 a.m. and Pacific Historic Parks lists 7:30 a.m."
 faq:
   - q: "Is Pearl Harbor Day a federal holiday?"
     a: "No. The Office of Personnel Management (OPM) 2026 federal holiday list does not include Dec. 7, so federal offices keep a normal Monday schedule."
   - q: "Should flags be at half-staff on Dec. 7, 2026?"
-    a: "Federal law asks the President to call on federal agencies and the public to fly the U.S. flag at half-staff each December 7. The 2026 proclamation had not been issued as of Nov. 7, so check it closer to the date."
+    a: "Federal law asks the President to call on federal agencies and the public to fly the U.S. flag at half-staff each December 7. The 2026 proclamation, dated Dec. 4, urges all federal agencies and interested organizations, groups and individuals to fly the flag at half-staff in honor of those who died at Pearl Harbor."
   - q: "Does the law say what time the flag goes down and comes back up?"
     a: "No. The law says each December 7 and leaves the details to the yearly proclamation."
   - q: "What time is the Pearl Harbor ceremony in 2026?"
-    a: "The National Pearl Harbor Remembrance Ceremony starts at 7:30 a.m. Hawaii Standard Time (HST) on Monday, Dec. 7, which is 12:30 p.m. Eastern Time (ET) and 9:30 a.m. Pacific Time (PT). Pacific Historic Parks lists it as 7:30 to 9 a.m., open to the public, with a livestream or recording. The National Park Service (NPS) had not posted its own 2026 schedule as of Nov. 7."
+    a: "The National Park Service (NPS) lists the 85th Anniversary Commemorative Program at 7:50 to 9 a.m. Hawaii Standard Time (HST) on Monday, Dec. 7, which is 12:50 to 2 p.m. Eastern Time (ET) and 9:50 to 11 a.m. Pacific Time (PT). Gates open at 6 a.m. Pacific Historic Parks lists 7:30 a.m., so arriving early is wise. The NPS says live streams will be available through its website and social media links."
   - q: "How many people died at Pearl Harbor?"
     a: "It depends on the source. The NPS says 2,390 Americans, 2,341 service members and 49 civilians, lost their lives. The 2025 presidential proclamation says 2,403 American service members and civilians."
 sources:
+  - title: "National Pearl Harbor Remembrance Day, 2026"
+    url: "https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/"
+    publisher: "The White House"
+    date: "2026-12-04"
+  - title: "Media Invited to Attend and Cover 85th Anniversary Commemoration Events at Pearl Harbor National Memorial"
+    url: "https://www.nps.gov/perl/learn/news/media-invited-to-attend-and-cover-85th-anniversary-commemoration-events-at-pearl-harbor-national-memorial.htm"
+    publisher: "National Park Service"
+    date: "2026-11-04"
   - title: "36 U.S. Code § 129 - National Pearl Harbor Remembrance Day"
     url: "https://www.law.cornell.edu/uscode/text/36/129"
     publisher: "Cornell Legal Information Institute"
@@ -113,7 +121,7 @@ draft: false
 related: [veterans-day-2026-wednesday-november-11, national-days-this-week-december-7-13-2026, december-2026-calendar-printable]
 ---
 
-**National Pearl Harbor Remembrance Day 2026 is Monday, Dec. 7, the 85th anniversary of the 1941 attack, and federal law asks that the U.S. flag fly at half-staff that day.** The law, 36 U.S. Code § 129 (Cornell Legal Information Institute), says "December 7 is National Pearl Harbor Remembrance Day." It is not a federal holiday. The 2026 presidential proclamation had not been issued as of Nov. 7, 2026.
+**National Pearl Harbor Remembrance Day 2026 is Monday, Dec. 7, the 85th anniversary of the 1941 attack, and federal law asks that the U.S. flag fly at half-staff that day.** The law, 36 U.S. Code § 129 (Cornell Legal Information Institute), says "December 7 is National Pearl Harbor Remembrance Day." It is not a federal holiday. The 2026 presidential proclamation is dated Dec. 4, 2026.
 
 ## What federal law says about Dec. 7
 
@@ -130,9 +138,9 @@ No. The Office of Personnel Management (OPM) 2026 federal holiday list does not 
 
 ## Has the 2026 proclamation been issued?
 
-Not as of Nov. 7, 2026. Last year, Proclamation 10996, "National Pearl Harbor Remembrance Day, 2025," was signed Dec. 5, 2025 and published in the Federal Register on Dec. 10, 2025. It said "I do hereby proclaim December 7, 2025, as National Pearl Harbor Remembrance Day" and asked all to "fly the flag of the United States at half-staff in honor of those American patriots who died." It added that "the surprise offensive claimed the lives of 2,403 American service members and civilians."
+Yes. The White House posted "National Pearl Harbor Remembrance Day, 2026" under Proclamations, dated Dec. 4, 2026 and signed "this fourth day of December." It says "I do hereby proclaim December 7, 2026, as National Pearl Harbor Remembrance Day." It adds: "I urge all Federal agencies and interested organizations, groups, and individuals to fly the flag of the United States at half-staff in honor of those American patriots who died as a result of their service at Pearl Harbor." A Federal Register copy had not been published as of Dec. 5.
 
-In 2025, then, the proclamation was signed two days before the date and appeared in the Federal Register three days after it. Check the Federal Register for the 2026 text.
+Last year, Proclamation 10996, "National Pearl Harbor Remembrance Day, 2025," was signed Dec. 5, 2025 and published in the Federal Register on Dec. 10, 2025. It said "the surprise offensive claimed the lives of 2,403 American service members and civilians."
 
 ## How to fly a flag at half-staff
 
@@ -140,20 +148,34 @@ In 2025, then, the proclamation was signed two days before the date and appeared
 
 ## When is the Pearl Harbor ceremony, and what time is it in your zone?
 
-The National Pearl Harbor Remembrance Ceremony starts at 7:30 a.m. Hawaii Standard Time (HST) on Monday, Dec. 7, 2026. Pacific Historic Parks, the memorial's nonprofit partner, lists the event as "Dec 07, 2026," "7:30 AM – 9:00 AM," open to the public, with a livestream or recording available. The Honolulu Star-Advertiser reported on Oct. 11, 2026 that the ceremony begins at 7:30 a.m. and that events run "from Dec. 6 to 8 at the Pearl Harbor National Memorial and other sites."
+The National Park Service (NPS) release "Media Invited to Attend and Cover 85th Anniversary Commemoration Events at Pearl Harbor National Memorial," dated Nov. 4, 2026, lists the "85th Anniversary Commemorative Program; Theme: 'Courage of Commitment'" on Dec. 7 from 7:50 to 9 a.m. Hawaii Standard Time (HST) at Pearl Harbor National Memorial. "Gates will open at 6 am." Pacific Historic Parks, the memorial's nonprofit partner, still lists the National Pearl Harbor Remembrance Ceremony at 7:30 to 9 a.m., and the Honolulu Star-Advertiser reported on Oct. 11, 2026 a 7:30 a.m. start, so arriving early is wise.
 
-The National Park Service (NPS) runs the memorial. Its page, updated July 30, 2026, had not posted its own 2026 schedule or livestream as of Nov. 7. HST is 10 hours behind Coordinated Universal Time (UTC-10), and Hawaii does not use daylight saving time. In December, Eastern Time (ET) is UTC-5, so HST runs 5 hours behind ET. The table converts the 7:30 to 9 a.m. window.
+The NPS says "Live streams of these events and the main Dec. 7 ceremony will be made available through website and social media links." It also says "Pearl Harbor National Memorial is a fee-free site and no reservations are required to enter the Visitor Center, museums, or walk the park grounds." No moment-of-silence time is confirmed in the sources.
 
-| Zone | 2026 ceremony start | 2026 ceremony end |
+HST is 10 hours behind Coordinated Universal Time (UTC-10), and Hawaii does not use daylight saving time. In December, Eastern Time (ET) is UTC-5, so HST runs 5 hours behind ET. The table converts the NPS 7:50 to 9 a.m. window.
+
+| Zone | Program start | Program end |
 |---|---|---|
-| Hawaii | 7:30 a.m. | 9:00 a.m. |
-| Alaska | 8:30 a.m. | 10:00 a.m. |
-| Pacific | 9:30 a.m. | 11:00 a.m. |
-| Mountain | 10:30 a.m. | 12:00 p.m. |
-| Central | 11:30 a.m. | 1:00 p.m. |
-| Eastern | 12:30 p.m. | 2:00 p.m. |
+| Hawaii | 7:50 a.m. | 9:00 a.m. |
+| Alaska | 8:50 a.m. | 10:00 a.m. |
+| Pacific | 9:50 a.m. | 11:00 a.m. |
+| Mountain | 10:50 a.m. | 12:00 p.m. |
+| Central | 11:50 a.m. | 1:00 p.m. |
+| Eastern | 12:50 p.m. | 2:00 p.m. |
 
-For comparison, in 2025 the NPS listed a "7:50- 9 a.m. HST 84th Anniversary Commemorative Program," with gates opening at 6 a.m.
+### Which NPS events run Dec. 5 to 8?
+
+The NPS lists five events. Times in HST are from the release; ET is HST plus 5 hours.
+
+| Event | Date | HST | ET |
+|---|---|---|---|
+| Ira Schab Memorial Ceremony, Pearl Harbor National Memorial | Dec. 5 | 5:00-5:30 p.m. | 10:00-10:30 p.m. |
+| United States Ship (USS) Utah Memorial Ceremony, Ford Island | Dec. 6 | 4:30-6 p.m. | 9:30-11 p.m. |
+| 85th Anniversary Commemorative Program, Pearl Harbor National Memorial | Dec. 7 | 7:50-9 a.m. | 12:50-2 p.m. |
+| USS Oklahoma Ceremony, USS Oklahoma Memorial, Ford Island | Dec. 7 | 1-2 p.m. | 6-7 p.m. |
+| Blackened Canteen Ceremony, Arizona Memorial | Dec. 8 | 4-5 p.m. | 9-10 p.m. |
+
+"Ford Island events will be restricted to those with base access." For the Dec. 8 Blackened Canteen Ceremony, the public can view a screening shoreside.
 
 ## How many people died at Pearl Harbor?
 

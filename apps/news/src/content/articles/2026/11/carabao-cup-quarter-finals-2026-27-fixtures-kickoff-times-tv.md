@@ -3,7 +3,7 @@ title: "Carabao Cup Quarter-Finals 2026: Dec. 15-17 Fixtures, Times"
 description: "Carabao Cup quarter-finals: Liverpool host Bournemouth Dec. 16 at 3 p.m. ET. All four ties in UK, Eastern and Pacific time, Fleetwood v Everton Dec. 17."
 type: news
 publishedAt: "2026-11-07T06:10:00-05:00"
-updatedAt: "2026-11-09T19:20:00-05:00"
+updatedAt: "2026-12-05T07:30:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["carabao cup quarter final 2026", "carabao cup quarter final fixtures", "carabao cup quarter final dates", "liverpool vs bournemouth carabao cup"]
@@ -43,9 +43,9 @@ hero:
     authorUrl: "https://www.geograph.org.uk/profile/35305"
 summary:
   - "The Carabao Cup quarter-finals run over three nights: Manchester City v Bradford City on Tue., Dec. 15, Crystal Palace v Sunderland and Liverpool v Bournemouth on Wed., Dec. 16, and Fleetwood Town v Everton on Thu., Dec. 17."
-  - "Kick-offs are 8pm, 7:30pm, 8pm and 8pm Greenwich Mean Time (GMT), which is 3 p.m., 2:30 p.m., 3 p.m. and 3 p.m. Eastern Time (ET) by our conversion."
+  - "Kick-offs are 8pm, 7:30pm, 8pm and 8pm Greenwich Mean Time (GMT), which is 3 p.m., 2:30 p.m., 3 p.m. and 3 p.m. Eastern Time (ET); Paramount+ says all four stream on Paramount+ in the U.S."
   - "Everton confirmed Fleetwood Town v Everton for Thu., Dec. 17 at Highbury Stadium, live on Sky Sports and Independent Television (ITV) in the UK."
-  - "The semi-finals are scheduled for the weeks of Jan. 11 and Feb. 1, 2027, and the final for Sun., March 21, 2027."
+  - "The semi-finals are scheduled for the weeks of Jan. 11 and Feb. 1, 2027, and the final for Sun., March 21, 2027, which Paramount+ lists at Wembley Stadium."
 faq:
   - q: "When are the Carabao Cup quarter-finals?"
     a: "All four are played in the week commencing Dec. 14, 2026, according to Goal. The ties are Dec. 15 for Manchester City v Bradford City, Dec. 16 for Crystal Palace v Sunderland and Liverpool v Bournemouth, and Dec. 17 for Fleetwood Town v Everton."
@@ -54,8 +54,12 @@ faq:
   - q: "When is Fleetwood Town v Everton?"
     a: "Everton say the tie is on Thursday, Dec. 17 with an 8pm GMT kick-off at Highbury Stadium, which is 3 p.m. ET and 12 p.m. PT by our conversion. It is shown live on Sky Sports and Independent Television (ITV) in the UK."
   - q: "How can you watch the Carabao Cup quarter-finals in the US?"
-    a: "CBS Sports holds the U.S. rights to English Football League (EFL) matches, including the Carabao Cup, through 2027-28. Which platform shows each quarter-final has not been announced."
+    a: "CBS Sports holds the U.S. rights to English Football League (EFL) matches, including the Carabao Cup, through 2027-28. Paramount+, which is CBS's streaming service, says it is the home of the Carabao Cup in the U.S. and lists all four quarter-finals, the semi-finals and the final as streaming on Paramount+, on a page updated Dec. 4, 2026."
 sources:
+  - title: "How To Watch The Carabao Cup On Paramount+"
+    url: "https://www.paramountplus.com/sneak-peak/how-to-watch-carabao-cup/"
+    publisher: "Paramount+"
+    date: "2026-12-04"
   - title: "Carabao Cup quarter-final draw: Liverpool host Bournemouth as Bradford and Fleetwood learn Premier League opposition"
     url: "https://www.skysports.com/football/news/13604920/carabao-cup-quarter-final-draw-liverpool-host-bournemouth-as-bradford-and-fleetwood-learn-premier-league-opposition"
     publisher: "Sky Sports"
@@ -132,7 +136,7 @@ Yes. Everton FC said on Nov. 4, 2026 that the quarter-final "away to Fleetwood T
 
 ## How can you watch the quarter-finals in the US?
 
-CBS Sports holds the U.S. rights to English Football League (EFL) competitions through 2027-28, TV Tech reported on July 18, 2024, and its deal covers "at least 250 EFL matches each season across the Championship, League One, League Two, Carabao Cup". Which platform shows each quarter-final has not been announced. For round four, the EFL's U.S. listings put every tie on Paramount+; we have not seen the same for the quarter-finals.
+CBS Sports holds the U.S. rights to English Football League (EFL) competitions through 2027-28, TV Tech reported on July 18, 2024, and its deal covers "at least 250 EFL matches each season across the Championship, League One, League Two, Carabao Cup". Paramount+, CBS's streaming service, says on its Carabao Cup page, updated Dec. 4, 2026, that it is "the home of the Carabao Cup in the U.S." and that all quarterfinals, semifinals and the final stream on Paramount+. Its schedule lists the same Eastern Time kick-offs as the table above: 3 p.m. for Manchester City v Bradford City on Dec. 15, 2:30 p.m. for Crystal Palace v Sunderland and 3 p.m. for Liverpool v Bournemouth on Dec. 16, and 3 p.m. for Fleetwood Town v Everton on Dec. 17.
 
 ## How did the last eight get here?
 
@@ -140,7 +144,7 @@ Fleetwood Town drew 1-1 with Arsenal and won 5-3 on penalties, Liverpool drew 1-
 
 ## What comes after the quarter-finals?
 
-The EFL's round dates, reported by The League Paper via Yahoo Sports on June 23, 2026, put the semi-final first legs in the week commencing Monday, Jan. 11, 2027 and the second legs in the week commencing Monday, Feb. 1, 2027. The final is scheduled for Sunday, March 21, 2027. The semi-final draw date has not been announced, and we have not confirmed a venue for the final.
+The EFL's round dates, reported by The League Paper via Yahoo Sports on June 23, 2026, put the semi-final first legs in the week commencing Monday, Jan. 11, 2027 and the second legs in the week commencing Monday, Feb. 1, 2027. The final is scheduled for Sunday, March 21, 2027, and Paramount+ lists it at Wembley Stadium. The semi-final draw date has not been announced.
 
 | Stage | Scheduled date |
 |---|---|
