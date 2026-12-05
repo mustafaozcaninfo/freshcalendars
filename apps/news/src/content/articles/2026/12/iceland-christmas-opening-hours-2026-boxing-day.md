@@ -122,7 +122,7 @@ internalLinks:
     label: "When is Christmas Eve?"
   - href: "/when-is/new-years-eve/"
     label: "When is New Year's Eve?"
-related: [sainsburys-christmas-opening-hours-2026-boxing-day, asda-christmas-opening-hours-2026-boxing-day, aldi-uk-christmas-opening-hours-2026-boxing-day]
+related: [sainsburys-christmas-opening-hours-2026-boxing-day, asda-christmas-opening-hours-2026-boxing-day, primark-christmas-opening-hours-2026-boxing-day]
 downloads:
   - group: "Iceland Christmas Hours 2026-27 printables"
     title: "Iceland Christmas Hours 2026-27: Dec. 24 to Jan. 4"

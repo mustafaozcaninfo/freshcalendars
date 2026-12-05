@@ -83,7 +83,7 @@ internalLinks:
     label: "When is Christmas Day?"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly planner"
-related: [is-macys-open-christmas-day-2026-christmas-eve-hours, grocery-stores-open-christmas-day-2026-by-chain, is-petco-open-christmas-day-2026-christmas-eve-hours]
+related: [is-macys-open-christmas-day-2026-christmas-eve-hours, grocery-stores-open-christmas-day-2026-by-chain, starbucks-christmas-day-2026-open-hours]
 downloads:
   - group: "Christmas printables"
     title: "Christmas Eve 2026 Last-Minute Checklist (Classic)"
