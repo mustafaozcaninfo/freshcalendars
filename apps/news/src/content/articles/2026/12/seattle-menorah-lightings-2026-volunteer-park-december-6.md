@@ -88,7 +88,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/holidays/"
     label: "2026 holidays list"
-related: [hanukkah-2026-dates-calendar, national-menorah-lighting-2026-ellipse-december-6, how-to-play-dreidel-rules-printable-hanukkah-2026]
+related: [hanukkah-2026-dates-calendar, national-menorah-lighting-2026-ellipse-december-6, oakland-menorah-lighting-2026-lake-merritt-december-6]
 draft: false
 ---
 
