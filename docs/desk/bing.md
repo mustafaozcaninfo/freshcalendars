@@ -1,6 +1,6 @@
 # Bing Webmaster Tools (generated, do not edit)
 
-Read 2026-12-04T17:57 UTC for https://freshcalendars.com/. Bing's results also appear on Yahoo and DuckDuckGo. Bing's data lags a few days. Source: `scripts/news-bing.mjs`, daily.
+Read 2026-12-05T09:14 UTC for https://freshcalendars.com/. Bing's results also appear on Yahoo and DuckDuckGo. Bing's data lags a few days. Source: `scripts/news-bing.mjs`, daily.
 
 ## Clicks and impressions
 
@@ -27,91 +27,91 @@ Last 7 days with data: 4,976 clicks, 428,602 impressions (the 7 before: 4,287 cl
 
 | Query | Impressions | Clicks | Click rate | Avg. position |
 |---|---:|---:|---:|---:|
-| veterans day 2026 free meals | 25,697 | 567 | 2.2% | 4.9 |
-| home depot black friday 2026 | 13,758 | 46 | 0.3% | 6.2 |
-| dia de los muertos 2026 | 12,872 | 250 | 1.9% | 2.0 |
+| veterans day 2026 free meals | 23,615 | 469 | 2.0% | 5.0 |
+| home depot black friday 2026 | 12,788 | 24 | 0.2% | 6.4 |
 | marine corps birthday 2026 | 6,804 | 9 | 0.1% | 7.0 |
 | cracker barrel thanksgiving 2026 | 6,447 | 32 | 0.5% | 6.3 |
 | winter solstice 2026 | 4,130 | 7 | 0.2% | 6.0 |
-| day of the dead 2026 | 3,681 | 45 | 1.2% | 2.0 |
 | tractor supply black friday 2026 | 3,332 | 7 | 0.2% | 6.0 |
-| free veterans day meals 2026 | 3,175 | 37 | 1.2% | 6.0 |
-| army navy game 2026 | 3,153 | 41 | 1.3% | 3.8 |
+| free veterans day meals 2026 | 3,021 | 31 | 1.0% | 6.0 |
 | international men's day 2026 | 2,727 | 4 | 0.1% | 5.7 |
+| army navy game 2026 | 2,716 | 36 | 1.3% | 3.6 |
 | operation christmas child 2026 | 2,663 | 18 | 0.7% | 4.0 |
 | cracker barrel thanksgiving | 2,300 | 8 | 0.3% | 5.0 |
-| veterans day free meals 2026 | 2,194 | 52 | 2.4% | 7.0 |
-| world kindness day 2026 | 2,112 | 5 | 0.2% | 8.0 |
-| when is remembrance sunday 2026 | 1,988 | 5 | 0.3% | 8.0 |
+| veterans day free meals 2026 | 1,897 | 40 | 2.1% | 7.0 |
 | walmart black friday 2026 | 1,806 | 3 | 0.2% | 7.0 |
-| free meals for veterans 2026 | 1,803 | 25 | 1.4% | 5.0 |
-| is costco open on veterans day | 1,752 | 38 | 2.2% | 3.0 |
+| free meals for veterans 2026 | 1,748 | 21 | 1.2% | 5.0 |
+| is costco open on veterans day | 1,735 | 36 | 2.1% | 3.0 |
 | starbucks holiday menu 2026 | 1,710 | 7 | 0.4% | 6.4 |
-| 2027 calendar with week numbers | 1,639 | 31 | 1.9% | 3.6 |
-| veterans day free meals | 1,631 | 38 | 2.3% | 7.0 |
-| movember 2026 | 1,548 | 7 | 0.5% | 6.0 |
+| world kindness day 2026 | 1,620 | 4 | 0.2% | 8.0 |
+| veterans day free meals | 1,592 | 34 | 2.1% | 7.0 |
 | first sunday of advent 2026 | 1,394 | 10 | 0.7% | 6.3 |
-| bonfire night 2026 | 1,310 | 6 | 0.5% | 7.0 |
 | royal winter fair 2026 | 1,308 | 3 | 0.2% | 7.7 |
-| native american heritage month 2026 | 1,201 | 15 | 1.2% | 5.0 |
+| 2027 calendar with week numbers | 1,283 | 30 | 2.3% | 2.9 |
 | usmc birthday 2026 | 1,201 | 3 | 0.2% | 6.0 |
 | singles day 2026 | 1,184 | 4 | 0.3% | 6.0 |
 | day after thanksgiving | 1,103 | 5 | 0.5% | 3.3 |
+| nurse practitioner week 2026 | 1,082 | 10 | 0.9% | 3.1 |
+| free meals veterans day 2026 | 990 | 18 | 1.8% | 5.0 |
+| nfl schedule 2026 2027 season | 984 | 18 | 1.8% | 6.4 |
+| trans-siberian orchestra 2026 schedule | 956 | 5 | 0.5% | 4.0 |
+| np week 2026 | 937 | 8 | 0.9% | 3.1 |
+| veterans day 2026 free meals list | 850 | 27 | 3.2% | 4.0 |
 
 ## Opportunities (search desk)
 
 Queries at position 2.5 to 20 with 50+ impressions and a click rate under 3%: the title or first sentence may not match what Bing searchers want.
 
-- "veterans day 2026 free meals": 25,697 impressions at 4.9, 2.2% click rate
-- "home depot black friday 2026": 13,758 impressions at 6.2, 0.3% click rate
+- "veterans day 2026 free meals": 23,615 impressions at 5.0, 2.0% click rate
+- "home depot black friday 2026": 12,788 impressions at 6.4, 0.2% click rate
 - "marine corps birthday 2026": 6,804 impressions at 7.0, 0.1% click rate
 - "cracker barrel thanksgiving 2026": 6,447 impressions at 6.3, 0.5% click rate
 - "winter solstice 2026": 4,130 impressions at 6.0, 0.2% click rate
 - "tractor supply black friday 2026": 3,332 impressions at 6.0, 0.2% click rate
-- "free veterans day meals 2026": 3,175 impressions at 6.0, 1.2% click rate
-- "army navy game 2026": 3,153 impressions at 3.8, 1.3% click rate
+- "free veterans day meals 2026": 3,021 impressions at 6.0, 1.0% click rate
 - "international men's day 2026": 2,727 impressions at 5.7, 0.1% click rate
+- "army navy game 2026": 2,716 impressions at 3.6, 1.3% click rate
 - "operation christmas child 2026": 2,663 impressions at 4.0, 0.7% click rate
 - "cracker barrel thanksgiving": 2,300 impressions at 5.0, 0.3% click rate
-- "veterans day free meals 2026": 2,194 impressions at 7.0, 2.4% click rate
-- "world kindness day 2026": 2,112 impressions at 8.0, 0.2% click rate
-- "when is remembrance sunday 2026": 1,988 impressions at 8.0, 0.3% click rate
+- "veterans day free meals 2026": 1,897 impressions at 7.0, 2.1% click rate
 - "walmart black friday 2026": 1,806 impressions at 7.0, 0.2% click rate
-- "free meals for veterans 2026": 1,803 impressions at 5.0, 1.4% click rate
-- "is costco open on veterans day": 1,752 impressions at 3.0, 2.2% click rate
+- "free meals for veterans 2026": 1,748 impressions at 5.0, 1.2% click rate
+- "is costco open on veterans day": 1,735 impressions at 3.0, 2.1% click rate
 - "starbucks holiday menu 2026": 1,710 impressions at 6.4, 0.4% click rate
-- "2027 calendar with week numbers": 1,639 impressions at 3.6, 1.9% click rate
-- "veterans day free meals": 1,631 impressions at 7.0, 2.3% click rate
+- "world kindness day 2026": 1,620 impressions at 8.0, 0.2% click rate
+- "veterans day free meals": 1,592 impressions at 7.0, 2.1% click rate
+- "first sunday of advent 2026": 1,394 impressions at 6.3, 0.7% click rate
+- "royal winter fair 2026": 1,308 impressions at 7.7, 0.2% click rate
 
 ## Top pages, last 28 days
 
 | Page | Impressions | Clicks | Click rate | Avg. position |
 |---|---:|---:|---:|---:|
-| /news/veterans-day-free-meals-discounts/ | 75,977 | 2,247 | 3.0% | 5.0 |
-| /news/daylight-saving-time-ends-november-1-2026/ | 26,168 | 278 | 1.1% | 6.0 |
-| /news/day-of-the-dead-2026-dia-de-los-muertos-dates/ | 25,941 | 496 | 1.9% | 2.1 |
-| /news/home-depot-black-friday-2026-sale-dates-november-5-25-store-hours/ | 20,185 | 150 | 0.7% | 6.1 |
+| /news/veterans-day-free-meals-discounts/ | 68,699 | 1,795 | 2.6% | 5.0 |
+| /news/home-depot-black-friday-2026-sale-dates-november-5-25-store-hours/ | 19,013 | 117 | 0.6% | 6.3 |
 | /news/cracker-barrel-holiday-menu-2026-thanksgiving-heat-and-serve/ | 16,299 | 130 | 0.8% | 6.0 |
-| /news/winter-solstice-2026-december-21-shortest-day-sunset-times/ | 14,657 | 86 | 0.6% | 6.0 |
-| /news/is-the-day-after-thanksgiving-a-state-holiday-2026-states-closed-november-27/ | 13,422 | 241 | 1.8% | 4.8 |
-| /news/downloads/week-numbers-2027/week-number-calendar-2027.pdf | 12,467 | 321 | 2.6% | 5.5 |
+| /news/is-the-day-after-thanksgiving-a-state-holiday-2026-states-closed-november-27/ | 13,167 | 236 | 1.8% | 4.8 |
+| /news/winter-solstice-2026-december-21-shortest-day-sunset-times/ | 12,631 | 73 | 0.6% | 5.9 |
 | /news/marine-corps-birthday-2026-november-10-251st/ | 11,390 | 25 | 0.2% | 6.0 |
-| /news/thanksgiving-football-schedule-2026-nfl-college-games/ | 10,727 | 1,029 | 9.6% | 4.4 |
-| /news/costco-holiday-hours-closures-2026-2027/ | 10,000 | 136 | 1.4% | 4.8 |
-| /news/army-navy-game-2026-date-kickoff-time-metlife-stadium-tv/ | 9,561 | 235 | 2.5% | 3.5 |
-| /news/when-do-2026-election-winners-take-office-congress-governors/ | 9,426 | 165 | 1.8% | 5.6 |
-| /news/grey-cup-2026-date-kickoff-time-calgary-cfl-playoffs/ | 7,946 | 171 | 2.2% | 5.4 |
-| /news/printable-nfl-schedule-2026-2027-pdf/ | 7,639 | 135 | 1.8% | 6.0 |
+| /news/downloads/week-numbers-2027/week-number-calendar-2027.pdf | 10,917 | 297 | 2.7% | 5.3 |
+| /news/thanksgiving-football-schedule-2026-nfl-college-games/ | 10,003 | 1,010 | 10.1% | 4.3 |
+| /news/costco-holiday-hours-closures-2026-2027/ | 9,567 | 128 | 1.3% | 4.8 |
+| /news/army-navy-game-2026-date-kickoff-time-metlife-stadium-tv/ | 8,310 | 193 | 2.3% | 3.4 |
+| /news/grey-cup-2026-date-kickoff-time-calgary-cfl-playoffs/ | 7,291 | 164 | 2.2% | 5.3 |
 | /news/nurse-practitioner-week-2026-november-8-14-aanp-events/ | 6,952 | 40 | 0.6% | 5.0 |
 | /news/international-mens-day-2026-november-19-theme/ | 6,855 | 20 | 0.3% | 6.7 |
-| /news/halloween-2026-what-day-trick-or-treating-start/ | 6,614 | 24 | 0.4% | 6.0 |
-| /news/is-christmas-eve-a-federal-holiday-2026/ | 6,240 | 126 | 2.0% | 4.3 |
+| /news/printable-nfl-schedule-2026-2027-pdf/ | 6,104 | 104 | 1.7% | 6.0 |
 | /news/cpkc-holiday-train-2026-schedule-stops-times/ | 5,809 | 280 | 4.8% | 5.3 |
+| /news/is-christmas-eve-a-federal-holiday-2026/ | 5,727 | 97 | 1.7% | 4.3 |
 | /news/black-friday-2026-ad-tracker-walmart-target-best-buy/ | 5,464 | 143 | 2.6% | 6.0 |
 | /news/nyt-connections-hints-answers-november-16-2026-1254/ | 5,425 | 58 | 1.1% | 7.0 |
 | /news/liquor-stores-open-thanksgiving-2026-by-state/ | 5,297 | 313 | 5.9% | 3.0 |
-| /news/bonfire-night-2026-thursday-november-5-fireworks-rules/ | 5,296 | 44 | 0.8% | 5.9 |
-| /news/remembrance-sunday-2026-cenotaph-timings-8-november-festival-of-remembrance/ | 5,095 | 32 | 0.6% | 7.0 |
+| /news/when-does-advent-start-2026-november-29-advent-wreath-candles/ | 4,975 | 38 | 0.8% | 7.2 |
+| /news/focker-in-law-release-date-november-25-cast-watch-order/ | 4,892 | 32 | 0.7% | 5.7 |
+| /news/operation-christmas-child-2026-national-collection-week-drop-off/ | 4,548 | 66 | 1.5% | 4.2 |
+| /news/nyt-connections-hints-answers-november-11-2026-1249/ | 4,248 | 104 | 2.4% | 4.0 |
+| /news/tractor-supply-black-friday-2026-hours-thanksgiving-closed/ | 4,113 | 17 | 0.4% | 6.0 |
+| /news/nyt-connections-hints-answers-november-12-2026-1250/ | 4,101 | 54 | 1.3% | 6.0 |
 
 ## Crawl and index
 

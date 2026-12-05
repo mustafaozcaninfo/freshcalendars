@@ -617,5 +617,30 @@
    "Other": 421,
    "AiPlatform": 359
   }
+ },
+ {
+  "day": "2026-12-05",
+  "sessions": 1751,
+  "bots": 216,
+  "pagesPerSession": 1.38,
+  "scroll": {
+   "Mobile": 19.36,
+   "Tablet": 28.54,
+   "PC": 26.71,
+   "Other": 5
+  },
+  "activeTime": {
+   "Mobile": 37,
+   "Tablet": 63,
+   "PC": 67,
+   "Other": 4
+  },
+  "channels": {
+   "OrganicSearch": 826,
+   "Direct": 120,
+   "Referral": 145,
+   "Other": 448,
+   "AiPlatform": 297
+  }
  }
 ]
