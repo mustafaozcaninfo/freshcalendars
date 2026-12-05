@@ -127,7 +127,7 @@ Each hint gives the kind of answer and, for shorter ones, the first and last let
 - **33-Down** (3 letters), *Public health org.*: the initials of a federal public health agency; the first and last letters match.
 - **34-Down** (3 letters), *Permit*: a word for allow; in tennis it is also a serve that is replayed; first L, last T.
 
-Today's grid has 11 squares per side, and how the Midi works is on the [Midi hub](/news/topic/nyt-midi-crossword/#how-it-works). Thursday's puzzle is covered in the [Dec. 3 Midi answers](/news/nyt-midi-crossword-answers-december-3-2026/), and the same date has its own [Mini Crossword](/news/nyt-mini-crossword-answers-december-4-2026/) and [daily Crossword](/news/nyt-crossword-answers-december-4-2026/) pages. A [December calendar](/december-calendars.html) or a [yearly calendar](/printable-yearly-calendar.html) can hold the weekend's dates.
+Today's grid has 11 squares per side, and how the Midi works is on the [Midi hub](/news/topic/nyt-midi-crossword/#how-it-works). Thursday's puzzle is covered in the [Dec. 3 Midi answers](/news/nyt-midi-crossword-answers-december-3-2026/); up next is [Saturday's Midi](/news/nyt-midi-crossword-answers-december-5-2026/). The same date has its own [Mini Crossword](/news/nyt-mini-crossword-answers-december-4-2026/) and [daily Crossword](/news/nyt-crossword-answers-december-4-2026/) pages. A [December calendar](/december-calendars.html) or a [yearly calendar](/printable-yearly-calendar.html) can hold the weekend's dates.
 
 ## Today's NYT Midi answers (spoilers)
 
