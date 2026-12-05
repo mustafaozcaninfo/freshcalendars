@@ -108,7 +108,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/holidays/"
     label: "2026 holidays list"
-related: [hanukkah-2026-dates-calendar, how-to-play-dreidel-rules-printable-hanukkah-2026, houston-menorah-lighting-2026-city-hall-december-6]
+related: [hanukkah-2026-dates-calendar, houston-menorah-lighting-2026-city-hall-december-6, charlotte-menorah-lighting-2026-truist-center-plaza-december-6]
 draft: false
 ---
 

@@ -95,7 +95,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/holidays/"
     label: "2026 holidays list"
-related: [hanukkah-2026-dates-calendar, national-menorah-lighting-2026-ellipse-december-6, dallas-menorah-lighting-2026-klyde-warren-park-december-6]
+related: [hanukkah-2026-dates-calendar, national-menorah-lighting-2026-ellipse-december-6, nashville-menorah-lighting-2026-public-square-december-7]
 draft: false
 ---
 
