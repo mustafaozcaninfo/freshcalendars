@@ -1,0 +1,251 @@
+{
+ "publicationDate": "2026-12-05",
+ "constructors": [
+  "Joel Fagliano"
+ ],
+ "width": 7,
+ "height": 7,
+ "cells": [
+  null,
+  "O",
+  "B",
+  "A",
+  "M",
+  "A",
+  "S",
+  null,
+  "H",
+  "E",
+  "L",
+  "E",
+  "N",
+  "A",
+  null,
+  "H",
+  "Y",
+  "B",
+  "R",
+  "I",
+  "D",
+  null,
+  null,
+  "O",
+  "A",
+  "R",
+  null,
+  null,
+  "D",
+  "E",
+  "N",
+  "N",
+  "I",
+  "S",
+  null,
+  "R",
+  "A",
+  "C",
+  "I",
+  "A",
+  "L",
+  null,
+  "S",
+  "T",
+  "E",
+  "A",
+  "M",
+  "Y",
+  null
+ ],
+ "clues": [
+  {
+   "direction": "Across",
+   "label": "1",
+   "text": "White House couple of the early 2010s",
+   "cells": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "7",
+   "text": "Capital of Montana",
+   "cells": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "8",
+   "text": "Working arrangement that splits remote and in-person",
+   "cells": [
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "9",
+   "text": "Rowboat paddle",
+   "cells": [
+    23,
+    24,
+    25
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "10",
+   "text": "Narcissistic bar owner on \"It's Always Sunny in Philadelphia\"",
+   "cells": [
+    28,
+    29,
+    30,
+    31,
+    32,
+    33
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "13",
+   "text": "Kind of injustice written about in James Baldwin's \"The Fire Next Time\"",
+   "cells": [
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "14",
+   "text": "Like sauna rooms",
+   "cells": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "1",
+   "text": "\"Now I get it!\"",
+   "cells": [
+    1,
+    8,
+    15
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "2",
+   "text": "\"Cowboy Carter\" singer",
+   "cells": [
+    2,
+    9,
+    16,
+    23,
+    30,
+    37,
+    44
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "3",
+   "text": "Country that's west of North Macedonia",
+   "cells": [
+    3,
+    10,
+    17,
+    24,
+    31,
+    38,
+    45
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "4",
+   "text": "___-Webster",
+   "cells": [
+    4,
+    11,
+    18,
+    25,
+    32,
+    39,
+    46
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "5",
+   "text": "If you take it away, a Midi becomes mid",
+   "cells": [
+    5,
+    12,
+    19
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "6",
+   "text": "Feeling blue",
+   "cells": [
+    6,
+    13,
+    20
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "10",
+   "text": "Medical professionals: Abbr.",
+   "cells": [
+    28,
+    35,
+    42
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "11",
+   "text": "What's perfectly safe to do before swimming, despite the common misconception",
+   "cells": [
+    29,
+    36,
+    43
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "12",
+   "text": "Mischievous",
+   "cells": [
+    33,
+    40,
+    47
+   ]
+  }
+ ]
+}
