@@ -164,7 +164,7 @@ Today's grid has 28 black squares, and the rules for the puzzle are on our [NYT 
 
 Set aside a solving slot on the [December 2026 calendar to print](/december-calendars.html) or the [weekly calendar](/printable-weekly-calendar.html).
 
-Pair it with the [Mini for Dec. 4](/news/nyt-mini-crossword-answers-december-4-2026/) and the [Midi for Dec. 4](/news/nyt-midi-crossword-answers-december-4-2026/). Thursday's grid is in our [Crossword answers for Dec. 3](/news/nyt-crossword-answers-december-3-2026/).
+Pair it with the [Mini for Dec. 4](/news/nyt-mini-crossword-answers-december-4-2026/) and the [Midi for Dec. 4](/news/nyt-midi-crossword-answers-december-4-2026/). Thursday's grid is in our [Crossword answers for Dec. 3](/news/nyt-crossword-answers-december-3-2026/). Up next: [Saturday's Crossword](/news/nyt-crossword-answers-december-5-2026/).
 
 ## Today's NYT Crossword answers (spoilers)
 
