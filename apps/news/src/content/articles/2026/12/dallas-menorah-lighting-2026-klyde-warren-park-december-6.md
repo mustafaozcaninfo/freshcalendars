@@ -108,7 +108,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/holidays/"
     label: "2026 holidays list"
-related: [hanukkah-2026-dates-calendar, houston-menorah-lighting-2026-city-hall-december-6, atlanta-menorah-lightings-2026-decatur-marietta-kennesaw-acworth]
+related: [hanukkah-2026-dates-calendar, houston-menorah-lighting-2026-city-hall-december-6, new-orleans-menorah-lighting-2026-riverwalk-spanish-plaza-december-6]
 draft: false
 ---
 
