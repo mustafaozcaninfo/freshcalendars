@@ -80,7 +80,14 @@ def check(d, p):
     elif specs[-1][0].lower() != 'not stated': e.append('last spec row must be "Not stated"')
     if len(secs) != 3: e.append(f'{len(secs)} sections')
     elif not text(secs[2].get('h')).endswith('?'): e.append('third heading must be a question')
-    allt = ' '.join([text(d.get(k)) for k in LIMITS] + [text(x) for x in hl] + [text(a) + ' ' + text(b) for a, b in specs if len([a, b]) == 2] + [text(s.get('h')) + ' ' + text(s.get('p')) for s in secs])
+    # Optional: up to two more reader questions, shown after the three sections (question test, Dec. 5, 2026).
+    qs = d.get('questions') or []
+    if len(qs) > 2: e.append(f'{len(qs)} extra questions (2 at most)')
+    for q in qs:
+        if not text(q.get('h')).endswith('?'): e.append('an extra question heading does not end with ?')
+        if not 35 <= len(text(q.get('p')).split()) <= 95: e.append('an extra answer is outside 40 to 90 words')
+    if len({text(x.get('h')).lower() for x in list(secs) + list(qs)}) != len(secs) + len(qs): e.append('a heading is repeated')
+    allt = ' '.join([text(d.get(k)) for k in LIMITS] + [text(x) for x in hl] + [text(a) + ' ' + text(b) for a, b in specs if len([a, b]) == 2] + [text(s.get('h')) + ' ' + text(s.get('p')) for s in list(secs) + list(qs)])
     if re.search(r'<[a-z/]', allt): e.append('html in a field')
     if '$' in allt or '—' in allt or '!' in allt: e.append('dollar sign, em dash or exclamation mark')
     m = BAN.search(allt)
@@ -108,6 +115,8 @@ def body(d, p, cat_slug, cat_title, read_on):
     out += f'<h3>{html.escape(text(s[0]["h"]))}</h3>\n<p>{html.escape(text(s[0]["p"]))} More options sit in the <a href="https://shop.freshcalendars.com/categories/{cat_slug}">{html.escape(cat_title.lower())} category</a>.</p>\n'
     out += f'<h3>{html.escape(text(s[1]["h"]))}</h3>\n<p>{html.escape(text(s[1]["p"]))}</p>\n'
     out += f'<h3>{html.escape(text(s[2]["h"]))}</h3>\n<p>{html.escape(text(s[2]["p"]))} {sent.format(a=f"<a href={chr(34)}{url}{chr(34)}>")}</p>\n'
+    for q in d.get('questions') or []:
+        out += f'<h3>{html.escape(text(q["h"]))}</h3>\n<p>{html.escape(text(q["p"]))}</p>\n'
     out += '<p>How this page was made: the facts come from the maker listing, collected by the Fresh Calendars team with AI help and checked before publishing. We do not test products by hand.</p>'
     return out
 

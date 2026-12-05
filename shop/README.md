@@ -707,6 +707,11 @@ Why these two types: on Google the shop's most clicked guides are brand "alterna
 - **Stock on Dec. 5:** the pass that had not run since Dec. 1 checked 6,323 products, hid 38, and found 67 sold-out picks in live guides, most of them in advent guides whose season has ended; the non-advent ones (pocket notebooks, tear-off desk calendars, planners under $15, day clocks and others, about 17 picks) come first in the next replacement round.
 - **Read with the upgrade test on Dec. 12 and 19:** sessions and Google clicks per guide of this batch.
 
+### Dec. 5 evening: category tops live, two jobs left half done (usage limit)
+
+- **Live:** 20 category pages (planners, calendars, clocks) got an answer paragraph and a picker table at the start of `content_top` and three questions at the start of `content_bottom`, between `fc-cattop` and `fc-catq` markers (`.cache/shop/cat1/apply.py`, rerunnable). Superlatives were reworded: a pick is from 14 listings, not the whole category.
+- **Not applied yet, files only:** (1) guide repairs for 65 sold-out picks in 58 guides, `.cache/shop/prune/art4/` (run `check.py` on every slug, re-verify the replacements' stock, then `apply.py`, then hide the dead products with redirects); (2) two more questions on 253 product pages, `.cache/shop/q1/q*.json` (merge each into its old draft as `questions`, write `out*.json`, run `product_apply.py .cache/shop/q1 --apply`; the PATCH replaces `content`, so rerun the sibling links for those ids afterwards). `product_apply.py` accepts up to two extra `questions` since this commit. The other half of batches 3 to 5 (odd ids) is the control group.
+
 ### Prompt panel in ChatGPT itself (Nov. 26, 2026)
 
 Six buying questions asked by hand in ChatGPT (five in temporary chat, US stated, "search the web and include links"), then the linked hosts counted. One answer per question, so this is a first read, not a rate.
