@@ -3,7 +3,7 @@ title: "London New Year's Eve Fireworks 2026: Tickets £20 to £55, Entry 8:00pm
 description: "London's New Year's Eve fireworks 2026 tickets cost £20 to £55 on Thursday 31 December. A gate table by viewing area, entry times and midnight in ET."
 type: news
 publishedAt: "2026-10-30T15:50:00-04:00"
-updatedAt: "2026-11-14T16:59:00-05:00"
+updatedAt: "2026-12-05T03:25:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["london fireworks new years eve 2026", "london nye fireworks tickets 2026", "london new year's eve fireworks gates", "london new year's eve fireworks prices"]
@@ -22,7 +22,7 @@ hero:
 summary:
   - "Tickets for London's New Year's Eve fireworks on Thursday 31 December 2026 cost between £20 and £55, depending on the viewing area, per London City Hall."
   - "You can enter from 8:00pm to 10:30pm; the event ends at 12:30am on Friday 1 January 2027."
-  - "The first batch of tickets went on sale at midday on Friday 23 October; the second batch goes on sale at 12 noon on Friday 20 November."
+  - "The first batch of tickets went on sale at midday on Friday 23 October; the second and final batch went on sale at 12 noon on Friday 20 November and was still on sale on 5 December 2026, per London City Hall."
   - "Midnight in London is 7 p.m. Eastern Time (ET) on Dec. 31 in New York and Toronto."
 faq:
   - q: "How much are London New Year's Eve fireworks tickets in 2026?"
@@ -33,8 +33,8 @@ faq:
     a: "At 12:30am on Friday 1 January 2027, per London City Hall."
   - q: "Are ticket prices higher than last year?"
     a: "No. London City Hall says ticket prices have stayed the same as last year."
-  - q: "When is the second batch of tickets released?"
-    a: "At 12 noon on Friday 20 November, per London City Hall's event page."
+  - q: "Are London New Year's Eve fireworks tickets still on sale?"
+    a: "Yes, as of 5 December 2026. The second and final batch went on sale at 12 noon on Friday 20 November, and London City Hall says it is now on sale. No viewing area is marked sold out."
 sources:
   - title: "Mayor announces tickets for London's world-famous New Year's Eve fireworks go on sale next week"
     url: "https://www.london.gov.uk/media-centre/mayors-press-release/Mayor-announces-tickets-for-London%E2%80%99s-world-famous-New-Year%E2%80%99s-Eve-fireworks-go-on-sale-next-week"
@@ -43,10 +43,11 @@ sources:
   - title: "London New Year's Eve 2026"
     url: "https://www.london.gov.uk/events/london-new-years-eve-2026"
     publisher: "London City Hall"
-    date: "2026-11-14"
+    date: "2026-12-05"
   - title: "London New Year's Eve fireworks: entry gates"
     url: "https://www.london.gov.uk/nye"
     publisher: "London City Hall"
+    date: "2026-12-05"
   - title: "Majority of TfL services running over Christmas and New Year to help customers make the most of London this festive season"
     url: "https://tfl-newsroom.prgloo.com/news/majority-of-tfl-services-running-over-christmas-and-new-year-to-help-customers-make-the-most-of-london-this-festive-season"
     publisher: "Transport for London"
@@ -84,18 +85,18 @@ assets:
     layout: timeline
     rows:
       - ["Fri., Oct. 23, midday", "First batch of tickets goes on sale"]
-      - ["Fri., Nov. 20, 12 noon", "Second batch of tickets goes on sale"]
+      - ["Fri., Nov. 20, 12 noon", "Second and final batch went on sale"]
       - ["Thu., Dec. 31, 8:00pm", "Entry to the viewing areas opens"]
       - ["Thu., Dec. 31, 10:30pm", "Last entry to the viewing areas"]
       - ["Midnight", "The display opens with Big Ben's bongs"]
       - ["Jan. 1, 2027, 12:30am", "The event ends"]
-    note: "Source: Mayor of London press release, Oct. 16, 2026; London City Hall event page, checked Nov. 14, 2026."
+    note: "Source: Mayor of London press release, Oct. 16, 2026; London City Hall event page, checked Dec. 5, 2026."
     noKit: "printable predates the kits; a silent update keeps its layout and changes the facts only"
     description: "One-page timeline for London's New Year's Eve fireworks 2026: ticket sale dates, gate times, midnight and the 12:30am finish."
     alt: "Printable timeline for the London New Year's Eve fireworks 2026 with ticket dates and gate times"
 ---
 
-London's New Year's Eve fireworks on Thursday 31 December 2026 have tickets priced from £20 to £55, with entry from 8:00pm to 10:30pm, according to the Mayor of London's press release of 16 October 2026 and the London City Hall event page. The event ends at 12:30am on Friday 1 January 2027. Below: the price and gate table for each viewing area, the second ticket batch, and midnight in London converted for U.S. readers.
+London's New Year's Eve fireworks on Thursday 31 December 2026 have tickets priced from £20 to £55, with entry from 8:00pm to 10:30pm, according to the Mayor of London's press release of 16 October 2026 and the London City Hall event page. The event ends at 12:30am on Friday 1 January 2027. Below: the price and gate table for each viewing area, the final ticket batch, and midnight in London converted for U.S. readers.
 
 ## What do London New Year's Eve fireworks tickets cost in 2026?
 
@@ -118,12 +119,12 @@ Sources: London City Hall event page and entry page, 2026.
 
 ## When do tickets go on sale and when do the gates open?
 
-The first tickets went on sale at midday on Friday 23 October, the Mayor's press release said. The event page says a second batch of tickets will be released at 12 noon on Friday 20 November.
+The first tickets went on sale at midday on Friday 23 October, the Mayor's press release said. The second and final batch went on sale at 12 noon on Friday 20 November, the event page said. As of 5 December 2026, London City Hall says the second and final batch is now on sale, and no viewing area is marked sold out.
 
 | Date | What happens |
 |---|---|
 | Friday 23 October, midday | First batch goes on sale |
-| Friday 20 November, 12 noon | Second batch goes on sale |
+| Friday 20 November, 12 noon | Second and final batch went on sale; still on sale on 5 December |
 
 The same page says vehicle access to the event area is restricted from 2:00pm on 31 December until around 6:00am on 1 January, with closures possible from 12:00pm in the yellow and red areas.
 
