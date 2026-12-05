@@ -1,6 +1,6 @@
 ---
 title: "Strands #1019 Hints & Answers Today, December 17, 2026"
-description: "Strands #1019, Thu., Dec. 17, 2026, clue \"What a breeze!\": a hint per word tied to rows and columns, the spangram's staircase route, answers last."
+description: "Strands #1019, Thu., Dec. 17, 2026: a hint per word tied to rows and columns, the spangram's staircase route across the board, then the answers."
 type: explainer
 publishedAt: "2026-12-16T00:05:00-05:00"
 updatedAt: "2026-12-16T00:05:00-05:00"
@@ -37,7 +37,7 @@ internalLinks:
 related: [nyt-strands-hints-answers-december-16-2026-1018, wordle-hint-answer-today-december-17-2026-2007, nyt-connections-hints-answers-december-17-2026-1285]
 draft: false
 ---
-**Strands #1019 from The New York Times (NYT) is dated Thursday, Dec. 17, 2026, and its clue is "What a breeze!".** Christina Iverson is credited as constructor and Tracy Bennett as editor. The board has 8 rows and 6 columns, and each hint below places its word by row and column. The rules sit on our [Strands page](/news/topic/nyt-strands/#how-it-works); today's wrinkle is that three entries share a length of 10 tiles. Nothing is revealed before the spoiler line.
+**Strands #1019 from The New York Times (NYT) is dated Thursday, Dec. 17, 2026, and its clue is about how little effort a task can take.** Christina Iverson is credited as constructor and Tracy Bennett as editor. The board has 8 rows and 6 columns, and each hint below places its word by row and column. The rules sit on our [Strands page](/news/topic/nyt-strands/#how-it-works); today's wrinkle is that three entries share a length of 10 tiles. Nothing is revealed before the spoiler line.
 
 ## Spangram hints
 
