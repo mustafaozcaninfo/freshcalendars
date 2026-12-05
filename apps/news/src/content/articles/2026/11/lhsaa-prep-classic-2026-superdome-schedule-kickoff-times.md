@@ -3,7 +3,7 @@ title: "LHSAA Prep Classic 2026: Superdome Kickoff Times Dec. 10-12"
 description: "The Louisiana High School Athletic Association (LHSAA) plays 8 football finals Dec. 10-12 at the Superdome. All kickoffs in CT and ET, plus a printable."
 type: news
 publishedAt: "2026-11-13T11:08:00-05:00"
-updatedAt: "2026-11-28T21:28:00-05:00"
+updatedAt: "2026-12-05T13:30:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["lhsaa prep classic 2026", "louisiana high school football state championship 2026 schedule", "prep classic 2026 schedule", "lhsaa state championship 2026 times"]
@@ -22,22 +22,26 @@ hero:
 summary:
   - "The Louisiana High School Athletic Association (LHSAA) lists eight football state finals, Thursday to Saturday, Dec. 10-12, 2026, at the Caesars Superdome in New Orleans."
   - "Thursday and Friday have three games each, at 12 p.m., 3:30 p.m. and 7 p.m. Central Time; Saturday has two, at 12 p.m. and 3:30 p.m."
-  - "Four Select and four Non-Select brackets in Divisions I to IV each end with one title game."
-  - "Semifinals are set for Friday, Dec. 4, 2026, and decide the finalists; ticket prices, parking and the 2026 TV and streaming plan are not yet announced."
+  - "The semifinals were played Friday, Dec. 4, 2026, and LHSAA's football page now lists all eight finals, from No. 3 Kentwood vs. No. 4 Ouachita Christian in Division IV Select to No. 4 Ruston vs. No. 6 Destrehan in Division I Non-Select."
+  - "Ticket prices, sellers, parking and a 2026 football TV plan are not announced on LHSAA or Sugar Bowl pages as of Dec. 5; LHSAA's Championship Central page points viewers to the National Federation of State High School Associations (NFHS) Network for its state championships."
 faq:
   - q: "What time zone are the Prep Classic kickoff times in?"
     a: "LHSAA's page prints no time zone. New Orleans is on Central Time and December is Central Standard Time, so the times are read as local time at the Superdome. Eastern Time is one hour later, Mountain Time one hour earlier and Pacific Time two hours earlier."
   - q: "Why is it called the Prep Classic?"
     a: "The Allstate Sugar Bowl says on its LHSAA page that the football state championship is now titled the \"LHSAA Allstate Sugar Bowl Prep Classic\". LHSAA's football page uses the name 2026 Allstate Sugar Bowl LHSAA Prep Classic."
   - q: "Who plays in the 2026 Prep Classic?"
-    a: "The finalists are decided in the semifinals, played Friday, Dec. 4, 2026, per LHSAA's brackets; the pairings and sites are in the semifinal table above. Catholic-Baton Rouge at Edna Karr (Division I Select) and both Division II Select semifinals had no day, time or site posted on Nov. 28, and the second Division III and IV Non-Select semifinals were not yet posted."
+    a: "LHSAA's football page, read Dec. 5, 2026, lists the finals after the Dec. 4 semifinals: Division IV Select, No. 3 Kentwood vs. No. 4 Ouachita Christian; Division IV Non-Select, No. 1 East Feliciana vs. No. 15 Homer; Division III Non-Select, No. 2 St. James vs. No. 4 Kaplan; Division II Select, No. 1 Archbishop Shaw vs. No. 3 Madison Prep; Division III Select, No. 5 Calvary Baptist vs. No. 6 University Lab; Division II Non-Select, No. 1 Neville vs. No. 2 Westgate; Division I Select, No. 4 Alexandria vs. No. 7 Catholic-Baton Rouge; Division I Non-Select, No. 4 Ruston vs. No. 6 Destrehan. The page shows seeds only and no home team."
   - q: "Where can fans watch or buy tickets for the 2026 Prep Classic?"
-    a: "LHSAA's football page does not list a broadcast plan, ticket price or ticket seller for 2026, so none is given here."
+    a: "LHSAA's football page and the Sugar Bowl's pages do not list a ticket price or seller for 2026 as of Dec. 5, so none is given here. LHSAA's Championship Central page links \"Watch All LHSAA State Championships Here!\" to the National Federation of State High School Associations (NFHS) Network; it names no football-specific TV plan for 2026."
 sources:
   - title: "Football"
     url: "https://www.lhsaa.org/football"
     publisher: "Louisiana High School Athletic Association"
-    date: "2026-11-13"
+    date: "2026-12-05"
+  - title: "Championship Central"
+    url: "https://www.lhsaa.org/champ-central"
+    publisher: "Louisiana High School Athletic Association"
+    date: "2026-12-05"
   - title: "LHSAA - Sugar Bowl"
     url: "https://allstatesugarbowl.org/sports/2026/5/21/lhsaa.aspx"
     publisher: "Allstate Sugar Bowl"
@@ -63,39 +67,38 @@ assets:
     group: lhsaa-prep-classic-2026
     title: "LHSAA Prep Classic 2026 Game Schedule"
     subtitle: "Caesars Superdome, New Orleans, Dec. 10-12"
-    note: "Source: Louisiana High School Athletic Association, Football page, read Nov. 13, 2026. The page prints no time zone; times are read as Central Time at the Superdome and the other zones are computed by Fresh Calendars."
-    description: "Printable schedule of the eight LHSAA Prep Classic football finals, Dec. 10-12, 2026, with ET, CT, MT and PT times and blank team lines."
-    alt: "Printable schedule of the eight LHSAA Prep Classic football state finals at the Caesars Superdome with four time zones and blank lines for the teams"
+    note: "Source: Louisiana High School Athletic Association, Football page, read Dec. 5, 2026. The page prints no time zone; times are read as Central Time at the Superdome and the other zones are computed by Fresh Calendars."
+    description: "Printable schedule of the eight LHSAA Prep Classic football finals, Dec. 10-12, 2026, with the matchups, ET, CT, MT and PT times and blank score lines."
+    alt: "Printable schedule of the eight LHSAA Prep Classic finals at the Caesars Superdome with matchups, four time zones and score lines"
     data:
-      pick: "Teams and score"
+      pick: "Score"
       layout: days
       events:
-        - { start: "2026-12-10T12:00-06:00", title: "Division IV (Select)", detail: "Caesars Superdome, New Orleans", airing: live, src: 1, quote: ["Thursday, December 10, 2026", "12:00 PM", "Division IV (Select)"] }
-        - { start: "2026-12-10T15:30-06:00", title: "Division IV (Non-Select)", detail: "Caesars Superdome, New Orleans", airing: live, src: 1, quote: ["Thursday, December 10, 2026", "3:30 PM", "Division IV (Non-Select)"] }
-        - { start: "2026-12-10T19:00-06:00", title: "Division III (Non-Select)", detail: "Caesars Superdome, New Orleans", airing: live, src: 1, quote: ["Thursday, December 10, 2026", "7:00 PM", "Division III (Non-Select)"] }
-        - { start: "2026-12-11T12:00-06:00", title: "Division II (Select)", detail: "Caesars Superdome, New Orleans", airing: live, src: 1, quote: ["Friday, December 11, 2026", "12:00 PM", "Division II (Select)"] }
-        - { start: "2026-12-11T15:30-06:00", title: "Division III (Select)", detail: "Caesars Superdome, New Orleans", airing: live, src: 1, quote: ["Friday, December 11, 2026", "3:30 PM", "Division III (Select)"] }
-        - { start: "2026-12-11T19:00-06:00", title: "Division II (Non-Select)", detail: "Caesars Superdome, New Orleans", airing: live, src: 1, quote: ["Friday, December 11, 2026", "7:00 PM", "Division II (Non-Select)"] }
-        - { start: "2026-12-12T12:00-06:00", title: "Division I (Select)", detail: "Caesars Superdome, New Orleans", airing: live, src: 1, quote: ["Saturday, December 12, 2026", "12:00 PM", "Division I (Select)"] }
-        - { start: "2026-12-12T15:30-06:00", title: "Division I (Non-Select)", detail: "Caesars Superdome, New Orleans", airing: live, src: 1, quote: ["Saturday, December 12, 2026", "3:30 PM", "Division I (Non-Select)"] }
-      fill: { title: "Matchups once the semifinals are done", labels: ["Thursday matchups", "Friday and Saturday matchups", "Where I am watching"] }
+        - { start: "2026-12-10T12:00-06:00", title: "Division IV Select: No. 3 Kentwood vs. No. 4 Ouachita Christian", detail: "Caesars Superdome, New Orleans", airing: live, src: 1, quote: ["Thursday, December 10, 2026", "12:00 PM", "Division IV (Select)"] }
+        - { start: "2026-12-10T15:30-06:00", title: "Division IV Non-Select: No. 1 East Feliciana vs. No. 15 Homer", detail: "Caesars Superdome, New Orleans", airing: live, src: 1, quote: ["Thursday, December 10, 2026", "3:30 PM", "Division IV (Non-Select)"] }
+        - { start: "2026-12-10T19:00-06:00", title: "Division III Non-Select: No. 2 St. James vs. No. 4 Kaplan", detail: "Caesars Superdome, New Orleans", airing: live, src: 1, quote: ["Thursday, December 10, 2026", "7:00 PM", "Division III (Non-Select)"] }
+        - { start: "2026-12-11T12:00-06:00", title: "Division II Select: No. 1 Archbishop Shaw vs. No. 3 Madison Prep", detail: "Caesars Superdome, New Orleans", airing: live, src: 1, quote: ["Friday, December 11, 2026", "12:00 PM", "Division II (Select)"] }
+        - { start: "2026-12-11T15:30-06:00", title: "Division III Select: No. 5 Calvary Baptist vs. No. 6 University Lab", detail: "Caesars Superdome, New Orleans", airing: live, src: 1, quote: ["Friday, December 11, 2026", "3:30 PM", "Division III (Select)"] }
+        - { start: "2026-12-11T19:00-06:00", title: "Division II Non-Select: No. 1 Neville vs. No. 2 Westgate", detail: "Caesars Superdome, New Orleans", airing: live, src: 1, quote: ["Friday, December 11, 2026", "7:00 PM", "Division II (Non-Select)"] }
+        - { start: "2026-12-12T12:00-06:00", title: "Division I Select: No. 4 Alexandria vs. No. 7 Catholic-Baton Rouge", detail: "Caesars Superdome, New Orleans", airing: live, src: 1, quote: ["Saturday, December 12, 2026", "12:00 PM", "Division I (Select)"] }
+        - { start: "2026-12-12T15:30-06:00", title: "Division I Non-Select: No. 4 Ruston vs. No. 6 Destrehan", detail: "Caesars Superdome, New Orleans", airing: live, src: 1, quote: ["Saturday, December 12, 2026", "3:30 PM", "Division I (Non-Select)"] }
+      fill: { title: "Scores and notes", labels: ["Thursday scores", "Friday and Saturday scores", "Where I am watching"] }
       unconfirmed:
-        - { label: "Matchups in all eight games", why: "not yet decided; the semifinals are Fri., Dec. 4" }
-        - { label: "TV and streaming plan", why: "not yet announced for 2026" }
-        - { label: "Ticket prices and sellers", why: "not yet announced" }
+        - { label: "TV plan for football", why: "not yet announced for 2026; LHSAA points viewers to the National Federation of State High School Associations (NFHS) Network" }
+        - { label: "Ticket prices, sellers and parking", why: "not yet announced" }
 downloads:
   - group: "LHSAA Prep Classic 2026 Game Schedule printables"
     title: "LHSAA Prep Classic 2026 Game Schedule"
-    description: "Printable schedule of the eight LHSAA Prep Classic football finals, Dec. 10-12, 2026, with ET, CT, MT and PT times and blank team lines."
+    description: "Printable schedule of the eight LHSAA Prep Classic football finals, Dec. 10-12, 2026, with the matchups, ET, CT, MT and PT times and blank score lines."
     preview: ../../../../assets/news/lhsaa-prep-classic-2026/lhsaa-prep-classic-2026-game-schedule.png
-    alt: "Printable schedule of the eight LHSAA Prep Classic football state finals at the Caesars Superdome with four time zones and blank lines for the teams"
+    alt: "Printable schedule of the eight LHSAA Prep Classic finals at the Caesars Superdome with matchups, four time zones and score lines"
     pdf: "/news/downloads/lhsaa-prep-classic-2026/lhsaa-prep-classic-2026-game-schedule.pdf"
     png: "/news/downloads/lhsaa-prep-classic-2026/lhsaa-prep-classic-2026-game-schedule.png"
     pages: 1
 draft: false
 ---
 
-**The Louisiana High School Athletic Association (LHSAA) schedules eight football state championship games for Thursday to Saturday, Dec. 10-12, 2026, at the Caesars Superdome in New Orleans, and its brackets list the semifinals for Friday, Dec. 4.** The event is the 2026 Allstate Sugar Bowl LHSAA Prep Classic. The table gives each kickoff in Central Time (CT), Eastern Time (ET), Mountain Time (MT) and Pacific Time (PT). The finalists come out of the semifinals on Friday, Dec. 4.
+**The Louisiana High School Athletic Association (LHSAA) schedules eight football state championship games for Thursday to Saturday, Dec. 10-12, 2026, at the Caesars Superdome in New Orleans, and its football page, read Dec. 5, lists all eight matchups after the Friday, Dec. 4 semifinals.** The event is the 2026 Allstate Sugar Bowl LHSAA Prep Classic. The table gives each kickoff in Central Time (CT), Eastern Time (ET), Mountain Time (MT) and Pacific Time (PT), with the teams by seed. LHSAA shows no home team, and the kickoff times are unchanged.
 
 ## LHSAA Prep Classic 2026 schedule and kickoff times
 
@@ -103,14 +106,14 @@ LHSAA's page prints the times without a time zone. New Orleans is on Central Tim
 
 | Day | Division and bracket | Kickoff (CT) | Kickoff (ET) | Kickoff (MT) | Kickoff (PT) | Teams |
 |---|---|---|---|---|---|---|
-| Thu., Dec. 10 | Division IV (Select) | 12 p.m. | 1 p.m. | 11 a.m. | 10 a.m. | Not yet decided |
-| Thu., Dec. 10 | Division IV (Non-Select) | 3:30 p.m. | 4:30 p.m. | 2:30 p.m. | 1:30 p.m. | Not yet decided |
-| Thu., Dec. 10 | Division III (Non-Select) | 7 p.m. | 8 p.m. | 6 p.m. | 5 p.m. | Not yet decided |
-| Fri., Dec. 11 | Division II (Select) | 12 p.m. | 1 p.m. | 11 a.m. | 10 a.m. | Not yet decided |
-| Fri., Dec. 11 | Division III (Select) | 3:30 p.m. | 4:30 p.m. | 2:30 p.m. | 1:30 p.m. | Not yet decided |
-| Fri., Dec. 11 | Division II (Non-Select) | 7 p.m. | 8 p.m. | 6 p.m. | 5 p.m. | Not yet decided |
-| Sat., Dec. 12 | Division I (Select) | 12 p.m. | 1 p.m. | 11 a.m. | 10 a.m. | Not yet decided |
-| Sat., Dec. 12 | Division I (Non-Select) | 3:30 p.m. | 4:30 p.m. | 2:30 p.m. | 1:30 p.m. | Not yet decided |
+| Thu., Dec. 10 | Division IV (Select) | 12 p.m. | 1 p.m. | 11 a.m. | 10 a.m. | No. 3 Kentwood vs. No. 4 Ouachita Christian |
+| Thu., Dec. 10 | Division IV (Non-Select) | 3:30 p.m. | 4:30 p.m. | 2:30 p.m. | 1:30 p.m. | No. 1 East Feliciana vs. No. 15 Homer |
+| Thu., Dec. 10 | Division III (Non-Select) | 7 p.m. | 8 p.m. | 6 p.m. | 5 p.m. | No. 2 St. James vs. No. 4 Kaplan |
+| Fri., Dec. 11 | Division II (Select) | 12 p.m. | 1 p.m. | 11 a.m. | 10 a.m. | No. 1 Archbishop Shaw vs. No. 3 Madison Prep |
+| Fri., Dec. 11 | Division III (Select) | 3:30 p.m. | 4:30 p.m. | 2:30 p.m. | 1:30 p.m. | No. 5 Calvary Baptist vs. No. 6 University Lab |
+| Fri., Dec. 11 | Division II (Non-Select) | 7 p.m. | 8 p.m. | 6 p.m. | 5 p.m. | No. 1 Neville vs. No. 2 Westgate |
+| Sat., Dec. 12 | Division I (Select) | 12 p.m. | 1 p.m. | 11 a.m. | 10 a.m. | No. 4 Alexandria vs. No. 7 Catholic-Baton Rouge |
+| Sat., Dec. 12 | Division I (Non-Select) | 3:30 p.m. | 4:30 p.m. | 2:30 p.m. | 1:30 p.m. | No. 4 Ruston vs. No. 6 Destrehan |
 
 Each of the four divisions has a Select and a Non-Select bracket, which makes eight title games. Saturday has two games, not three, and the Division I Non-Select game is the last one on the schedule.
 
@@ -125,32 +128,32 @@ LHSAA's football calendar lists each round under one date; the brackets on the a
 | Semifinals | Dec. 3, 2026 |
 | Allstate Sugar Bowl LHSAA Prep Classic | Dec. 10, 2026 |
 
-The quarterfinals were played Friday, Nov. 27, 2026, at 7 p.m. on the brackets. LHSAA's calendar still lists the quarterfinals under Nov. 26 and the semifinals under Dec. 3; the brackets show the semifinal games on Friday, Dec. 4, 2026. The Division I Select bracket had No. 8 Brother Martin beating No. 1 St. Augustine 28-27 in the quarterfinals, and No. 3 Edna Karr beating No. 6 St. Thomas More 21-7.
+The quarterfinals were played Friday, Nov. 27, 2026, at 7 p.m. on the brackets. LHSAA's calendar lists the quarterfinals under Nov. 26 and the semifinals under Dec. 3; the brackets showed the semifinal games on Friday, Dec. 4, 2026. The Division I Select bracket had No. 8 Brother Martin beating No. 1 St. Augustine 28-27 in the quarterfinals, and No. 3 Edna Karr beating No. 6 St. Thomas More 21-7.
 
-## LHSAA football semifinals on Dec. 4, 2026
+## Who advanced in the LHSAA football semifinals on Dec. 4, 2026?
 
-Times are 7 p.m. Central Time on LHSAA's brackets (read Nov. 28, 2026); the ET column is our addition.
+The semifinals were played Friday, Dec. 4, 2026, at 7 p.m. CT (8 p.m. ET) on LHSAA's brackets (read Nov. 28, 2026). The winners below come from the final pairings on LHSAA's football page (read Dec. 5); no scores are given. Where the table names an opponent, it is the other semifinal team from the brackets.
 
-| Division and bracket | Semifinal (visitor at home team) | Day and time | Site |
-|---|---|---|---|
-| Division I Select | [No. 8 Brother Martin](https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=I&select=1) at [No. 4 Alexandria](https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=I&select=1) | Fri., Dec. 4, 7 p.m. CT (8 p.m. ET) | Alexandria |
-| Division I Non-Select | [No. 4 Ruston](https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=I&select=0) at [No. 1 Mandeville](https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=I&select=0) | Fri., Dec. 4, 7 p.m. CT (8 p.m. ET) | Mandeville |
-| Division I Non-Select | [No. 18 Central-Baton Rouge](https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=I&select=0) at [No. 6 Destrehan](https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=I&select=0) | Fri., Dec. 4, 7 p.m. CT (8 p.m. ET) | Destrehan |
-| Division II Non-Select | [No. 4 North DeSoto](https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=II&select=0) at [No. 1 Neville](https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=II&select=0) | Fri., Dec. 4, 7 p.m. CT (8 p.m. ET) | Bill Ruple Stadium |
-| Division II Non-Select | [No. 11 Sterlington](https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=II&select=0) at [No. 2 Westgate](https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=II&select=0) | Fri., Dec. 4, 7 p.m. CT (8 p.m. ET) | Westgate |
-| Division III Select | [No. 9 Dunham](https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=III&select=1) at [No. 5 Calvary Baptist](https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=III&select=1) | Fri., Dec. 4, 7 p.m. CT (8 p.m. ET) | Calvary Baptist |
-| Division III Select | [No. 6 University Lab](https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=III&select=1) at [No. 2 Lafayette Christian](https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=III&select=1) | Fri., Dec. 4, 7 p.m. CT (8 p.m. ET) | Lafayette Christian |
-| Division III Non-Select | [No. 4 Kaplan](https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=III&select=0) at [No. 1 Jena](https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=III&select=0) | Fri., Dec. 4, 7 p.m. CT (8 p.m. ET) | Jena |
-| Division IV Select | [No. 8 Southern Lab](https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=IV&select=1) at [No. 4 Ouachita Christian](https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=IV&select=1) | Fri., Dec. 4, 7 p.m. CT (8 p.m. ET) | Ouachita Christian, Steven Fitzhugh Field |
-| Division IV Select | [No. 3 Kentwood](https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=IV&select=1) at [No. 2 Ascension Catholic](https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=IV&select=1) | Fri., Dec. 4, 7 p.m. CT (8 p.m. ET) | Floyd Boutte Memorial Stadium |
-| Division IV Non-Select | [No. 15 Homer](https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=IV&select=0) at [No. 3 Logansport](https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=IV&select=0) | Fri., Dec. 4, 7 p.m. CT (8 p.m. ET) | Logansport |
-| Division I Select | [No. 7 Catholic-Baton Rouge](https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=I&select=1) at [No. 3 Edna Karr](https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=I&select=1) | Not yet posted | Not yet posted |
-| Division II Select | [No. 4 John F. Kennedy](https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=II&select=1) vs. [No. 1 Archbishop Shaw](https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=II&select=1) | Not yet posted | Not yet posted |
-| Division II Select | [No. 3 Madison Prep](https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=II&select=1) vs. [No. 2 Lake Charles College Prep](https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=II&select=1) | Not yet posted | Not yet posted |
-| Division III Non-Select | Second semifinal | Not yet posted | Not yet posted |
-| Division IV Non-Select | Second semifinal | Not yet posted | Not yet posted |
+| Division and bracket | Advanced to the final | Semifinal opponent |
+|---|---|---|
+| Division I Select | No. 4 Alexandria | No. 8 Brother Martin |
+| Division I Select | No. 7 Catholic-Baton Rouge | No. 3 Edna Karr |
+| Division I Non-Select | No. 4 Ruston | No. 1 Mandeville |
+| Division I Non-Select | No. 6 Destrehan | No. 18 Central-Baton Rouge |
+| Division II Select | No. 1 Archbishop Shaw | No. 4 John F. Kennedy |
+| Division II Select | No. 3 Madison Prep | No. 2 Lake Charles College Prep |
+| Division II Non-Select | No. 1 Neville | No. 4 North DeSoto |
+| Division II Non-Select | No. 2 Westgate | No. 11 Sterlington |
+| Division III Select | No. 5 Calvary Baptist | No. 9 Dunham |
+| Division III Select | No. 6 University Lab | No. 2 Lafayette Christian |
+| Division III Non-Select | No. 4 Kaplan | No. 1 Jena |
+| Division III Non-Select | No. 2 St. James | Not named here |
+| Division IV Select | No. 4 Ouachita Christian | No. 8 Southern Lab |
+| Division IV Select | No. 3 Kentwood | No. 2 Ascension Catholic |
+| Division IV Non-Select | No. 15 Homer | No. 3 Logansport |
+| Division IV Non-Select | No. 1 East Feliciana | Not named here |
 
-The winners of each Select or Non-Select bracket's two semifinals meet in that division's final on Dec. 10-12. Where the bracket has not posted a day, time and site, they are not yet posted here.
+In Division I Select, No. 7 Catholic-Baton Rouge beat No. 3 Edna Karr.
 
 ## Why is it called the Prep Classic?
 
@@ -158,8 +161,8 @@ The Allstate Sugar Bowl says on its LHSAA page that the football state champions
 
 ## LHSAA Prep Classic tickets, TV and streaming for 2026
 
-LHSAA's football page does not list a ticket price, a ticket seller, parking or a TV and streaming plan for 2026. All four are not yet announced here, and this page will carry them once LHSAA or the Sugar Bowl posts them.
+As of Dec. 5, 2026, neither LHSAA's football page nor the Sugar Bowl's pages list a ticket price, a ticket seller or parking. LHSAA's Championship Central page links "Watch All LHSAA State Championships Here!" to the National Federation of State High School Associations (NFHS) Network, and no 2026 football-specific TV plan is listed. Ticket prices, sellers and parking are not yet announced here, and this page will carry them once LHSAA or the Sugar Bowl posts them.
 
 ## Free LHSAA Prep Classic printable
 
-The printable schedule lists all eight games with ET, CT, MT and PT kickoffs and blank lines for the matchups and the final scores. Mark the finals on the [December 2026 printable calendar](/december-calendars.html) and the playoff rounds on the [November 2026 printable calendar](/november-calendars.html). Other states' final dates are in our [state-by-state list of high school football championships](/news/high-school-football-state-championships-2026-dates-by-state/); the Texas finals are in the [University Interscholastic League schedule](/news/uil-football-state-championships-2026-schedule-att-stadium/) and Georgia's are in the [Georgia High School Association schedule](/news/ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium/).
+The printable schedule lists all eight games with ET, CT, MT and PT kickoffs and the matchups and blank lines for the final scores. Mark the finals on the [December 2026 printable calendar](/december-calendars.html) and the playoff rounds on the [November 2026 printable calendar](/november-calendars.html). Other states' final dates are in our [state-by-state list of high school football championships](/news/high-school-football-state-championships-2026-dates-by-state/); the Texas finals are in the [University Interscholastic League schedule](/news/uil-football-state-championships-2026-schedule-att-stadium/) and Georgia's are in the [Georgia High School Association schedule](/news/ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium/).
