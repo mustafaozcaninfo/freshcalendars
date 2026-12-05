@@ -90,7 +90,7 @@ internalLinks:
     label: "When is Christmas?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [christmas-dinner-2026-planner-cooking-timeline-printable, christmas-eve-christmas-day-2026-store-hours, is-trader-joes-open-christmas-day-2026-christmas-eve-hours]
+related: [is-whole-foods-open-christmas-day-2026-christmas-eve-hours, christmas-eve-christmas-day-2026-store-hours, is-trader-joes-open-christmas-day-2026-christmas-eve-hours]
 downloads:
   - group: "Whole Foods Christmas Meals 2026 printables"
     title: "Whole Foods Christmas Meals 2026: Prices and Order-By Date"
