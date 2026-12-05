@@ -16,7 +16,7 @@ Change a rule here first, then the briefs and tools that carry it (last section)
 3. A category page shows 60 products and its HTML has no link to page two (measured). Product 61 and later are reachable only through sibling blocks and guides.
 4. ChatGPT sends people to product pages, almost never to the homepage (5 of about 3,400 sessions, measured).
 5. Amazon's review count and star rating make no difference to whether a product page is visited (correlation, 4,692 products).
-6. What does go with a visit (correlation): a published Fresh Calendars Score (31 to 34% visited against 8 to 14%), a place in a guide (about double), five or more listing bullets (about triple), a price of $60 or more (21% against 11% under $15).
+6. What does go with a visit (correlation): a published Fresh Calendars Score (31 to 34% visited against 8 to 14%), a place in a guide (about double), five or more listing bullets (about triple), a price of $60 or more (21% against 11% under $15). The Score is the largest of these and is detailed in rule 4.7.
 7. Guides (correlation, 193 guides): with a picker table 55% visited against 18%; four or more question headings 56% against 15%; 1,600 words or more 44% against 3% under 1,100. On Google the most clicked guides are the "alternatives" pages.
 8. Visitors scroll about 17% of a page (measured). What is not at the top is not read by people; the crawler reads all of it.
 
@@ -59,7 +59,12 @@ Built by `tools/product_apply.py` from a writer's draft; brief `briefs/product-p
 4. **Every number on the page appears in the listing.** No price, no computed or converted figure, no "tested", no outcome claim, no condition names.
 5. **Sibling block:** eight links to the next products of the same category and one to the category (`tools/relink.py`). Run it after every batch and every wave of hides; it writes only pages whose block changed.
 6. **In a guide within the week** (1.6): each category a batch touches gets a new guide or an update of its guide that shows the strongest new products.
-7. **Score queue:** a product with a complete listing in a rated family goes to the Fresh Calendars Score queue (`ratings/METHODS.md`). A score is published only with Jessica Hartwell's approval and is never raised by hand.
+7. **Our review (the Fresh Calendars Score) is the strongest lever on a product page, so the queue is part of every batch** (correlation, read Dec. 6, 2026 over 14 days of ChatGPT landings):
+   - 279 scored products: 32% visited, 0.73 sessions each. The 1,474 unscored products of the same launch days: 12% and 0.23. About three times, and it holds inside each band: five or more bullets 0.75 against 0.24; $30 or more 1.21 against 0.25; under $30 0.70 against 0.22.
+   - **It is not "always".** 190 of the 279 scored pages had no ChatGPT session in those 14 days. By category the scored group was ahead in 13 of 21 and behind in 7: it wins in weekly, hourly, monthly and daily planners, wall and desk calendars and journals; it does nothing in supplies nobody asks an assistant about (pens, washi tape, stickers, decorative paper), and it was behind in dated and undated planners.
+   - **The height of the score does not matter:** 4.4 (1.46 sessions) did better than 5.0 (0.54) and 4.7 (0.51). What counts is that the page carries a review with a method behind it. So a score is never raised, and a product is not held back for scoring 4.0.
+   - **Not proof yet:** the scored products were the first ones picked, not a random half. The next products scored are a random half of the eligible ones in a batch, the other half the control, read after 14 days.
+   - **Rule:** after each batch, every product in a planner, calendar, journal or clock category with a complete listing goes through the rating method (`ratings/METHODS.md`). Supplies are not queued. A score is published only with Jessica Hartwell's approval and only at 4.0 or more; it is never raised by hand.
 8. **Not a rule yet:** a "this product and its three closest" comparison table. Pilot it on half of one batch, only where three or more cells are filled, and read it for two weeks before adding it here.
 
 ## 5. Guides
