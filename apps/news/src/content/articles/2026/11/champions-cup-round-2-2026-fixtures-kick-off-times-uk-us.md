@@ -3,7 +3,7 @@ title: "Champions Cup Round 2 2026: 12 Games Dec. 11-13, UK and US Times"
 description: "Round 2 of the Investec Champions Cup runs Dec. 11-13 with 12 games. Every kick-off in UK, ET and PT time, broadcasters and a printable watch guide."
 type: news
 publishedAt: "2026-11-19T23:20:00-05:00"
-updatedAt: "2026-11-19T23:20:00-05:00"
+updatedAt: "2026-12-05T15:20:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["champions cup round 2 2026", "champions cup fixtures december 2026", "champions cup kick off times", "champions cup round 2 fixtures"]
@@ -33,7 +33,7 @@ faq:
   - q: "Who won the last Champions Cup?"
     a: "Bordeaux-Bègles beat Leinster 41-19 in the final on Sat., May 23, 2026 at San Mamés in Bilbao, RTÉ Sport reported."
   - q: "Where is Leinster v Sale Sharks?"
-    a: "The venue is not yet announced in the sources we found. The game is listed for Sat., Dec. 12 at 5:30 p.m. GMT."
+    a: "Laya Arena in Dublin, which Irish Rugby reported as the venue's new name on Nov. 25, 2025. Leinster Rugby lists the game for Sat., Dec. 12 with a 5:30 p.m. kick-off (12:30 p.m. ET)."
   - q: "Is there a Challenge Cup round the same weekend?"
     a: "Yes. Planet Rugby lists Challenge Cup Round 2 on Dec. 11-13 as well, with 18 clubs in three pools of six. We do not list its games here."
 sources:
@@ -57,6 +57,14 @@ sources:
     url: "https://www.planetrugby.com/news/investec-champions-cup-and-epcr-challenge-cup-pools-confirmed-ahead-of-2026-27-season"
     publisher: "Planet Rugby"
     date: "2026-07-01"
+  - title: "Leinster Rugby | Homepage"
+    url: "https://www.leinsterrugby.ie/"
+    publisher: "Leinster Rugby"
+    date: "2026-12-05"
+  - title: "New Era For Leinster Rugby As RDS Is Renamed Laya Arena"
+    url: "https://www.irishrugby.ie/2025/11/25/new-era-for-leinster-rugby-as-rds-is-renamed-laya-arena/"
+    publisher: "Irish Rugby"
+    date: "2025-11-25"
   - title: "First-half Bordeaux blitz smashes Leinster in Bilbao"
     url: "https://www.rte.ie/sport/rugby/2026/0523/1574881-first-half-bordeaux-blitz-smashes-leinster-in-bilbao/"
     publisher: "RTÉ Sport"
@@ -93,7 +101,7 @@ assets:
         - { start: "2026-12-12T13:00+00:00", title: "Lions v Toulouse", detail: "Ellis Park, Johannesburg", channel: "Premier Sports (UK)", stream: "FloRugby (US)", airing: live, src: 2, quote: ["Saturday, December 12, 2026", "Lions v Toulouse", "Kick-off: 15:00 local (13:00 GMT)"] }
         - { start: "2026-12-12T15:15+00:00", title: "Leicester Tigers v Clermont Auvergne", detail: "Welford Road", channel: "Premier Sports (UK)", stream: "FloRugby (US)", airing: live, src: 2, quote: ["Saturday, December 12, 2026", "Leicester Tigers v Clermont", "Kick-off: 15:15 GMT"] }
         - { start: "2026-12-12T15:15+00:00", title: "Montpellier v Bulls", detail: "Septeo Stadium", channel: "Premier Sports (UK)", stream: "FloRugby (US)", airing: live, src: 2, quote: ["Saturday, December 12, 2026", "Montpellier v Bulls", "Kick-off: 16:15 local (15:15 GMT)"] }
-        - { start: "2026-12-12T17:30+00:00", title: "Leinster v Sale Sharks", detail: "Not yet announced", channel: "Premier Sports (UK)", stream: "FloRugby (US)", airing: live, src: 2, quote: ["Saturday, December 12, 2026", "Leinster v Sale Sharks", "Kick-off: 17:30 GMT"] }
+        - { start: "2026-12-12T17:30+00:00", title: "Leinster v Sale Sharks", detail: "Laya Arena, Dublin", channel: "Premier Sports (UK)", stream: "FloRugby (US)", airing: live, src: 2, quote: ["Saturday, December 12, 2026", "Leinster v Sale Sharks", "Kick-off: 17:30 GMT"] }
         - { start: "2026-12-12T17:30+00:00", title: "Saracens v La Rochelle", detail: "StoneX Stadium", channel: "Premier Sports (UK)", stream: "FloRugby (US)", airing: live, src: 2, quote: ["Saturday, December 12, 2026", "Saracens v La Rochelle", "Kick-off: 17:30 GMT"] }
         - { start: "2026-12-12T20:00+00:00", title: "Bristol Bears v Munster", detail: "Ashton Gate", channel: "Premier Sports (UK)", stream: "FloRugby (US)", airing: live, src: 2, quote: ["Saturday, December 12, 2026", "Bristol Bears v Munster", "Kick-off: 20:00 GMT"] }
         - { start: "2026-12-12T20:00+00:00", title: "Cardiff v Bath", detail: "Cardiff Arms Park", channel: "Premier Sports (UK)", stream: "FloRugby (US)", airing: live, src: 2, quote: ["Saturday, December 12, 2026", "Cardiff v Bath", "Kick-off: 20:00 GMT"] }
@@ -101,7 +109,6 @@ assets:
         - { start: "2026-12-13T15:15+00:00", title: "Bordeaux-Bègles v Stormers", detail: "Stade Chaban-Delmas", channel: "Premier Sports (UK)", stream: "FloRugby (US)", airing: live, src: 2, quote: ["Sunday, December 13, 2026", "Bordeaux-Bègles v Stormers", "Kick-off: 16:15 local (15:15 GMT)"] }
         - { start: "2026-12-13T17:30+00:00", title: "Racing 92 v Gloucester", detail: "Paris La Défense Arena", channel: "Premier Sports (UK)", stream: "FloRugby (US)", airing: live, src: 2, quote: ["Sunday, December 13, 2026", "Racing 92 v Gloucester", "Kick-off 18:30 local (17:30 GMT)"] }
       unconfirmed:
-        - { label: "Leinster v Sale Sharks venue", why: "Not announced in the sources we found" }
         - { label: "Round 3 and Round 4 kick-off times", why: "Not announced in the sources we found" }
         - { label: "U.S. broadcaster per match", why: "What Hi-Fi names FloRugby for the competition, with no per-match list" }
 ---
@@ -118,7 +125,7 @@ Planet Rugby and What Hi-Fi agree on the 12 fixtures and their UK kick-offs, and
 | Sat., Dec. 12 | [Lions v Toulouse](https://www.planetrugby.com/news/investec-champions-cup-2026-27-pool-fixtures) | Ellis Park, Johannesburg | 1 p.m. | 8 a.m. | 5 a.m. | Premier Sports (UK), FloRugby (US) |
 | Sat., Dec. 12 | [Leicester Tigers v Clermont Auvergne](https://www.planetrugby.com/news/investec-champions-cup-2026-27-pool-fixtures) | Welford Road | 3:15 p.m. | 10:15 a.m. | 7:15 a.m. | Premier Sports (UK), FloRugby (US) |
 | Sat., Dec. 12 | [Montpellier v Bulls](https://www.planetrugby.com/news/investec-champions-cup-2026-27-pool-fixtures) | Septeo Stadium | 3:15 p.m. | 10:15 a.m. | 7:15 a.m. | Premier Sports (UK), FloRugby (US); Free on France.TV in France |
-| Sat., Dec. 12 | [Leinster v Sale Sharks](https://www.planetrugby.com/news/investec-champions-cup-2026-27-pool-fixtures) | Not yet announced | 5:30 p.m. | 12:30 p.m. | 9:30 a.m. | Premier Sports (UK), FloRugby (US) |
+| Sat., Dec. 12 | [Leinster v Sale Sharks](https://www.planetrugby.com/news/investec-champions-cup-2026-27-pool-fixtures) | [Laya Arena, Dublin](https://www.leinsterrugby.ie/) | 5:30 p.m. | 12:30 p.m. | 9:30 a.m. | Premier Sports (UK), FloRugby (US) |
 | Sat., Dec. 12 | [Saracens v La Rochelle](https://www.planetrugby.com/news/investec-champions-cup-2026-27-pool-fixtures) | StoneX Stadium | 5:30 p.m. | 12:30 p.m. | 9:30 a.m. | Premier Sports (UK), FloRugby (US) |
 | Sat., Dec. 12 | [Bristol Bears v Munster](https://www.planetrugby.com/news/investec-champions-cup-2026-27-pool-fixtures) | Ashton Gate | 8 p.m. | 3 p.m. | noon | Premier Sports (UK), FloRugby (US) |
 | Sat., Dec. 12 | [Cardiff v Bath](https://www.planetrugby.com/news/investec-champions-cup-2026-27-pool-fixtures) | Cardiff Arms Park | 8 p.m. | 3 p.m. | noon | Premier Sports (UK), FloRugby (US); Free on S4C and BBC iPlayer (Planet Rugby) |
@@ -126,7 +133,7 @@ Planet Rugby and What Hi-Fi agree on the 12 fixtures and their UK kick-offs, and
 | Sun., Dec. 13 | [Bordeaux-Bègles v Stormers](https://www.planetrugby.com/news/investec-champions-cup-2026-27-pool-fixtures) | Stade Chaban-Delmas | 3:15 p.m. | 10:15 a.m. | 7:15 a.m. | Premier Sports (UK), FloRugby (US); Free on France.TV in France |
 | Sun., Dec. 13 | [Racing 92 v Gloucester](https://www.planetrugby.com/news/investec-champions-cup-2026-27-pool-fixtures) | Paris La Défense Arena | 5:30 p.m. | 12:30 p.m. | 9:30 a.m. | Premier Sports (UK), FloRugby (US) |
 
-By our count the round has 2 games on Friday, 7 on Saturday and 3 on Sunday. Saturday has four UK kick-off slots, 1 p.m., 3:15 p.m., 5:30 p.m. and 8 p.m., and Leinster v Sale Sharks has no venue in the sources we found. Our [December 2026 printable calendar](/december-calendars.html) has room to mark the weekend.
+By our count the round has 2 games on Friday, 7 on Saturday and 3 on Sunday. Saturday has four UK kick-off slots, 1 p.m., 3:15 p.m., 5:30 p.m. and 8 p.m., and Leinster v Sale Sharks is at Laya Arena in Dublin, according to Leinster Rugby; Irish Rugby reported the venue's new name on Nov. 25, 2025. Our [December 2026 printable calendar](/december-calendars.html) has room to mark the weekend.
 
 ## Where can you watch Champions Cup Round 2 in the UK and U.S.?
 
@@ -159,4 +166,4 @@ Kick-off times for Rounds 3 and 4 are not yet announced in our sources. Our [Jan
 
 ## Free Champions Cup Round 2 watch guide to print
 
-The printable lists all 12 games by day with UK, Eastern, Central, Mountain and Pacific start times, the Premier Sports and FloRugby channels and a column for your picks. It also prints what is not yet announced: the Leinster v Sale Sharks venue, Rounds 3 and 4 times and a per-match U.S. broadcaster.
+The printable lists all 12 games by day with UK, Eastern, Central, Mountain and Pacific start times, the Premier Sports and FloRugby channels and a column for your picks. It also prints what is not yet announced: Rounds 3 and 4 times and a per-match U.S. broadcaster. The Leinster v Sale Sharks venue is printed as Laya Arena, Dublin.
