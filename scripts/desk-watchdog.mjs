@@ -210,7 +210,9 @@ for (const b of branches) {
 const recent = JSON.parse(gh("pr", "list", "--state", "all", "--limit", "150", "--json", "title,createdAt"));
 for (const w of writers) {
   const times = recent.filter((p) => p.title.startsWith(`[${w.toUpperCase()}]`)).map((p) => Date.parse(p.createdAt))
-    .concat(branches.filter((b) => b.name.startsWith("claude/desk-") && items.get(b.name.slice(12))?.writer === w).map((b) => b.time));
+    // Not the `upd-` claims: the update desk makes those in every writer's file, and from Dec. 1 to
+    // 5, 2026 they hid that w3 had not run for 100 hours.
+    .concat(branches.filter((b) => b.name.startsWith("claude/desk-") && !b.name.startsWith("claude/desk-upd-") && items.get(b.name.slice(12))?.writer === w).map((b) => b.time));
   const last = Math.max(0, ...times);
   if (NOW - last > SILENT) attention.push(`${w.toUpperCase()}: no pull request or claim for ${last ? ago(last).replace(" ago", "") : "a long time"}; check its routine`);
 }
