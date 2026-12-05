@@ -32,3 +32,34 @@ export function scheduledSoon(articlesDir, builtAt) {
 
 /** When the build in `dist` was written: the checks compare against this, not against the clock. */
 export const builtAt = (dist) => (existsSync(path.join(dist, "index.html")) ? statSync(path.join(dist, "index.html")).mtimeMs : Date.now());
+
+/**
+ * Body links from a story to a story that goes live later than the linking page does. A pull
+ * request build renders every future story, so such a link passes there and then breaks `main`
+ * when the first page is due: on Dec. 5, 2026 the Dec. 6 puzzle page linked the Dec. 7 page, a day
+ * ahead, and every push stayed off the site for three hours. `stories` is `[{ slug, markdown }]`;
+ * the linking page counts as live at its own publishedAt or `now`, whichever is later.
+ */
+export function linksAhead(stories, now = Date.now(), grace = LINK_GRACE_MS) {
+  const at = new Map();
+  for (const { slug, markdown } of stories) {
+    const fm = /^---\n([\s\S]*?)\n---/.exec(markdown)?.[1] ?? "";
+    if (/^draft:\s*true/m.test(fm)) continue;
+    const t = Date.parse(/^publishedAt:\s*"?([^"\n]+)/m.exec(fm)?.[1] ?? "");
+    if (Number.isFinite(t)) at.set(slug, t);
+  }
+  const out = [];
+  for (const { slug, markdown } of stories) {
+    if (!at.has(slug)) continue;
+    const live = Math.max(at.get(slug), now);
+    const body = markdown.replace(/^---\n[\s\S]*?\n---/, "");
+    const seen = new Set();
+    for (const m of body.matchAll(/\]\((?:https:\/\/freshcalendars\.com)?\/news\/([a-z0-9-]+)\/?(?:#[^)]*)?\)/g)) {
+      const to = m[1];
+      if (seen.has(to) || !at.has(to)) continue;
+      seen.add(to);
+      if (at.get(to) - live > grace) out.push({ from: slug, to, hours: Math.round((at.get(to) - live) / 3_600_000) });
+    }
+  }
+  return out;
+}

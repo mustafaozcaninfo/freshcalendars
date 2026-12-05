@@ -2,15 +2,15 @@
 /**
  * Pre-publish gate for dist/news (NEWS-ROADMAP §7.8): link/H1/orphan crawl, every page has
  * canonical + JSON-LD that parses, sitemaps/feed are well-formed (xmllint when present),
- * the Google News sitemap holds nothing older than 48h, no build leftovers ship, and no two
- * article files share a slug.
+ * the Google News sitemap holds nothing older than 48h, no build leftovers ship, no two
+ * article files share a slug, and no story links a story that goes live after it.
  * Usage: node scripts/news-verify.mjs [distDir]
  */
 import { spawnSync } from "node:child_process";
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { builtAt } from "./lib/scheduled-links.mjs";
+import { builtAt, linksAhead } from "./lib/scheduled-links.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dist = path.resolve(process.argv[2] ?? path.join(ROOT, "dist/news"));
@@ -21,6 +21,7 @@ if (!existsSync(path.join(dist, "index.html"))) { bad(`no build at ${dist}`); pr
 
 // Two article files with the same name share one URL; Astro only warns and drops one, so fail here.
 const slugs = new Map();
+const stories = [];
 (function walk(dir) {
   for (const f of readdirSync(dir)) {
     const p = path.join(dir, f);
@@ -29,10 +30,16 @@ const slugs = new Map();
       const slug = f.replace(/\.mdx?$/, "");
       const prev = slugs.get(slug);
       if (prev) bad(`duplicate article slug ${slug}: ${prev} and ${path.relative(ROOT, p)}`);
-      else slugs.set(slug, path.relative(ROOT, p));
+      else { slugs.set(slug, path.relative(ROOT, p)); stories.push({ slug, markdown: readFileSync(p, "utf8") }); }
     }
   }
 })(path.join(ROOT, "apps/news/src/content/articles"));
+
+// A link to a story scheduled later than the page that holds it passes a pull request build (which
+// renders future stories) and breaks main once the first page is due; catch it from the source.
+for (const l of linksAhead(stories, builtAt(dist))) {
+  bad(`${l.from} links /news/${l.to}/, which goes live ${l.hours} h after it; link it from the later page or once it is live`);
+}
 
 const links = spawnSync("node", [path.join(ROOT, "apps/news/test/links.mjs"), dist], { encoding: "utf8" });
 process.stdout.write(links.stdout);
