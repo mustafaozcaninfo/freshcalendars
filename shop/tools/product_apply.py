@@ -88,6 +88,12 @@ def check(d, p):
     if any(w.lower() not in listing for w in re.findall(r'\b[A-Z]{5,}\b', text(d.get('title')))): e.append('caps word in title that is not a brand in the listing')
     bad = sorted({n for n in re.findall(r'\d+(?:\.\d+)?', allt.replace(',', '')) if n not in listing and n.lstrip('0') not in listing})
     if bad: e.append('numbers not in the listing: ' + ', '.join(bad[:8]))
+    # The page answers a detailed question (README, "Page format rule"): the title carries a measured fact when the listing
+    # has one, and the first sentence of the summary repeats a fact of the title, so the answer is in the first lines.
+    tn = set(re.findall(r'\d+(?:\.\d+)?', text(d.get('title')).replace(',', '')))
+    if not tn and re.search(r'\d', o['title']): e.append('title has no number though the listing title has one (size, count, year)')
+    first = re.split(r'(?<=[.?])\s', text(d.get('summary')).replace(',', ''))[0]
+    if tn and not tn & set(re.findall(r'\d+(?:\.\d+)?', first)): e.append('first sentence of summary repeats no number of the title')
     return e
 
 
