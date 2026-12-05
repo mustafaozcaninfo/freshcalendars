@@ -119,7 +119,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/uk-holidays/"
     label: "UK holidays"
-related: [uk-rail-engineering-works-november-28-30-2026-kings-cross-paddington, uk-trains-christmas-2026-no-trains-december-25-26-paddington-closed, royal-mail-last-posting-dates-christmas-2026-second-class-18-december]
+related: [uk-rail-engineering-works-november-28-30-2026-kings-cross-paddington, uk-rail-engineering-works-december-7-11-2026-fenchurch-street, uk-trains-christmas-2026-no-trains-december-25-26-paddington-closed]
 downloads:
   - group: "UK Rail Engineering Works printables"
     title: "UK Rail Engineering Works, Dec. 5 to 7, 2026"
