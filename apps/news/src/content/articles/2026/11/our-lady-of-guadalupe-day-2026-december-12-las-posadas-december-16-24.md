@@ -3,7 +3,7 @@ title: "Our Lady of Guadalupe Day 2026: Dec. 12, Las Posadas Dec. 16-24"
 description: "Our Lady of Guadalupe Day 2026 is Saturday, Dec. 12. Las Posadas runs nine nights, Dec. 16-24, with Los Angeles procession details and a printable."
 type: explainer
 publishedAt: "2026-11-02T18:40:00-05:00"
-updatedAt: "2026-11-14T15:40:00-05:00"
+updatedAt: "2026-12-05T15:20:00-05:00"
 authors: [christina-gerland]
 category: holidays
 dateline: "Los Angeles"
@@ -22,7 +22,7 @@ summary:
   - "The United States Conference of Catholic Bishops (USCCB) lists the Feast of Our Lady of Guadalupe on Dec. 12, 2026, a Saturday."
   - "Las Posadas runs nine nights, Dec. 16 through Christmas Eve, Dec. 24, Olvera Street in Los Angeles says; Dec. 16 is a Wednesday and Dec. 24 a Thursday."
   - "The Archdiocese of Los Angeles sets its 95th Guadalupe procession and Mass for Sunday, Dec. 6, with the procession at 10:30 a.m. Pacific Time (PT); its Las Mañanitas night is Friday, Dec. 11, from 6 p.m. PT."
-  - "Mexico City's Basilica has not published its 2026 program; in 2025 the feast began with Las Mañanitas at midnight, Infobae and Uno TV reported."
+  - "N+ and El Imparcial both report that Mexico City's Basilica starts the feast with Las Mañanitas and Mass at midnight and holds a noon Mass of the Roses on Dec. 12; the Basilica's own site has not posted the program text."
 faq:
   - q: "When is Our Lady of Guadalupe Day in 2026?"
     a: "Saturday, Dec. 12, 2026. The United States Conference of Catholic Bishops (USCCB) lists it as the Feast of Our Lady of Guadalupe."
@@ -56,14 +56,14 @@ sources:
     url: "https://lacatholics.org/2026/08/03/2026-la-schedule-for-the-pilgrim-images-of-our-lady-of-guadalupe-st-juan-diego/"
     publisher: "Archdiocese of Los Angeles"
     date: "2026-08-03"
-  - title: "La Basilica de Guadalupe anuncia el programa de misas y homenajes para el 11 y 12 de diciembre"
-    url: "https://www.infobae.com/mexico/2025/12/11/la-basilica-de-guadalupe-anuncia-el-programa-de-misas-y-homenajes-para-el-11-y-12-de-diciembre/"
-    publisher: "Infobae"
-    date: "2025-12-11"
-  - title: "Conoce los horarios del programa oficial para celebrar a la Virgen de Guadalupe este 11 y 12 de diciembre"
-    url: "https://www.unotv.com/estados/ciudad-de-mexico/conoce-los-horarios-del-programa-oficial-para-celebrar-a-la-virgen-de-guadalupe-este-11-y-12-de-diciembre/"
-    publisher: "Uno TV"
-    date: "2025-12-11"
+  - title: "¿Qué día se cantan las Mañanitas a la Virgen de Guadalupe 2026?"
+    url: "https://www.nmas.com.mx/sociedad/que-dia-se-cantan-mananitas-virgen-de-guadalupe-2026-basilica-cdmx-fecha/"
+    publisher: "N+ (Televisa)"
+    date: "2026-12-02"
+  - title: "¿Cuándo es el Día de la Virgen de Guadalupe y por qué se celebra?"
+    url: "https://www.elimparcial.com/mexico/2026/11/24/cuando-es-el-dia-de-la-virgen-de-guadalupe-y-por-que-se-celebra/"
+    publisher: "El Imparcial"
+    date: "2026-11-24"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -166,15 +166,14 @@ The archdiocese lists Las Mañanitas a la Virgen de Guadalupe at the Cathedral o
 
 ## What is the program at the Basilica in Mexico City?
 
-The Basilica of Our Lady of Guadalupe in Mexico City has not published its 2026 program; its site shows only daily times. Last year's program is the guide. In 2025, Infobae and Uno TV both reported the Basilica's official schedule for Dec. 12:
+The Basilica of Our Lady of Guadalupe in Mexico City has not posted its 2026 program text on its own site; the page for daily times still shows 2025. Two independent newsrooms, N+ (Televisa) and El Imparcial, report the same two services for Dec. 12, 2026. Treat them as reported, not confirmed by the Basilica.
 
-| 2025 time (Mexico City) | Service |
+| Dec. 12, 2026 time (Mexico City) | Service as reported by N+ and El Imparcial |
 |---|---|
-| 12:00 a.m. (00:00) | Mañanitas a la Virgen de Guadalupe |
-| 5:00 a.m. | Misa Muy de Mañana |
-| 12:00 p.m. | Misa de las Rosas |
+| 12:00 a.m. (00:00), as Saturday begins | Las Mañanitas to the Virgin of Guadalupe and Mass |
+| 12:00 p.m. (12:00) | Mass of the Roses and blessing of the roses |
 
-Those are 2025 times, not 2026 times. Mexico City time in December is Central Standard Time (CST), the same as Chicago.
+Mexico City time in December is Central Standard Time (CST), the same as Chicago. Midnight CST on Saturday, Dec. 12 is 1 a.m. Eastern Time (ET) and 10 p.m. PT on Friday, Dec. 11; the noon Mass is 1 p.m. ET and 10 a.m. PT.
 
 ## What about San Antonio, New York and Chicago?
 
