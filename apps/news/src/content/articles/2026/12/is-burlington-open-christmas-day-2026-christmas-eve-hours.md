@@ -93,7 +93,7 @@ internalLinks:
     label: "When is Christmas?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [christmas-eve-christmas-day-2026-store-hours, is-tj-maxx-open-christmas-day-2026-christmas-eve-hours, is-ross-open-thanksgiving-2026-burlington-black-friday-hours]
+related: [christmas-eve-christmas-day-2026-store-hours, is-tj-maxx-open-christmas-day-2026-christmas-eve-hours, is-ross-open-christmas-day-2026-christmas-eve-hours]
 downloads:
   - group: "Burlington Christmas Hours and Returns Card 2026 printables"
     title: "Burlington Christmas Hours and Returns Card 2026"
