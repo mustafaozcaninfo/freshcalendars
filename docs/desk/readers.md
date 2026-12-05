@@ -1,6 +1,6 @@
 # Reader signals (generated, do not edit)
 
-Built 2026-12-05T09:14 UTC by `scripts/news-readers.mjs` from the first-party beacon (last 7 days, `traffic.md`) and Microsoft Clarity (last 24 hours, `clarity.md`). What each desk does with it: `docs/DESK.md`, "Reader data". Puzzle pages are left out of the desk lists (the puzzle desk owns them).
+Built 2026-12-05T17:58 UTC by `scripts/news-readers.mjs` from the first-party beacon (last 7 days, `traffic.md`) and Microsoft Clarity (last 24 hours, `clarity.md`). What each desk does with it: `docs/DESK.md`, "Reader data". Puzzle pages are left out of the desk lists (the puzzle desk owns them).
 
 ## Readers leave fast (search desk: UX briefs)
 
@@ -8,31 +8,31 @@ Story pages with 30+ beacon views whose readers stay under 60% of the site's ave
 
 | Story | Views | Avg. seconds (site) | Avg. scroll | Why |
 |---|---:|---:|---:|---|
-| mands-christmas-opening-hours-2026-boxing-day | 103 | 33 (66) | 13% | leave fast, low scroll |
-| boxing-schedule-december-2026-fight-dates-times | 101 | 39 (66) | 12% | leave fast, low scroll |
-| december-2026-calendar-printable | 96 | 19 (66) | 16% | leave fast, low scroll |
-| high-school-football-state-championships-2026-dates-by-state | 89 | 43 (66) | 20% | low scroll |
-| army-navy-game-2026-date-kickoff-time-metlife-stadium-tv | 87 | 34 (66) | 11% | leave fast, low scroll |
-| week-numbers-2027-calendar-printable | 87 | 19 (66) | 38% | leave fast |
-| ihsa-football-state-finals-2026-schedule-hancock-stadium-november-27-28 | 82 | 39 (66) | 32% | leave fast |
-| taco-bell-december-2026-menu-horchata-flamin-hot | 71 | 25 (66) | 26% | leave fast |
-| advent-calendar-2026-dates-free-printable | 68 | 29 (66) | 17% | leave fast, low scroll |
-| drive-thru-christmas-lights-2026-by-state | 64 | 26 (66) | 20% | leave fast, low scroll |
-| coachella-stagecoach-2027-dates-lineup-indio | 54 | 12 (66) | 58% | leave fast |
-| cta-holiday-train-2026-schedule-lines-dates | 53 | 36 (66) | 28% | leave fast |
-| printable-nfl-schedule-2026-2027-pdf | 52 | 35 (66) | 11% | leave fast, low scroll |
-| printables | 50 | 15 (66) | 17% | leave fast, low scroll |
-| elf-on-the-shelf-2026-arrival-ideas-calendar-printable | 50 | 26 (66) | 22% | leave fast |
+| mands-christmas-opening-hours-2026-boxing-day | 115 | 34 (66) | 14% | leave fast, low scroll |
+| boxing-schedule-december-2026-fight-dates-times | 102 | 39 (66) | 12% | leave fast, low scroll |
+| december-2026-calendar-printable | 93 | 16 (66) | 14% | leave fast, low scroll |
+| high-school-football-state-championships-2026-dates-by-state | 90 | 42 (66) | 20% | low scroll |
+| army-navy-game-2026-date-kickoff-time-metlife-stadium-tv | 89 | 31 (66) | 11% | leave fast, low scroll |
+| week-numbers-2027-calendar-printable | 87 | 19 (66) | 37% | leave fast |
+| taco-bell-december-2026-menu-horchata-flamin-hot | 76 | 25 (66) | 27% | leave fast |
+| advent-calendar-2026-dates-free-printable | 66 | 29 (66) | 18% | leave fast, low scroll |
+| drive-thru-christmas-lights-2026-by-state | 64 | 26 (66) | 19% | leave fast, low scroll |
+| ihsa-football-state-finals-2026-schedule-hancock-stadium-november-27-28 | 64 | 31 (66) | 29% | leave fast |
+| coachella-stagecoach-2027-dates-lineup-indio | 53 | 10 (66) | 59% | leave fast |
+| printables | 52 | 14 (66) | 16% | leave fast, low scroll |
+| printable-nfl-schedule-2026-2027-pdf | 50 | 36 (66) | 11% | leave fast, low scroll |
+| elf-on-the-shelf-2026-arrival-ideas-calendar-printable | 50 | 25 (66) | 22% | leave fast |
 | kohls-cyber-monday-2026-cyber-deals-november-29-30 | 47 | 66 (66) | 17% | low scroll |
-| fomc-meeting-dates-2027-fed-schedule-december-2026 | 41 | 40 (66) | 11% | low scroll |
-| cyber-monday-2026-date-sale-start-times-by-store | 38 | 27 (66) | 10% | leave fast, low scroll |
-| first-day-hikes-2027-state-parks | 37 | 25 (66) | 23% | leave fast |
+| fomc-meeting-dates-2027-fed-schedule-december-2026 | 43 | 32 (66) | 10% | leave fast, low scroll |
+| first-day-hikes-2027-state-parks | 38 | 25 (66) | 23% | leave fast |
+| krampusnacht-2026-saturday-december-5-krampus-events-us | 38 | 35 (66) | 22% | leave fast |
+| cyber-monday-2026-date-sale-start-times-by-store | 37 | 27 (66) | 10% | leave fast, low scroll |
 | golden-state-warriors-schedule-november-2026-game-times-tv-nba-cup-printable | 36 | 3 (66) | 0% | leave fast, low scroll |
-| what-calendar-year-is-the-same-as-2027 | 35 | 59 (66) | 10% | low scroll |
-| krampusnacht-2026-saturday-december-5-krampus-events-us | 35 | 31 (66) | 21% | leave fast |
-| michaels-black-friday-2026-free-advent-calendar-november-27 | 32 | 18 (66) | 16% | leave fast, low scroll |
-| cpi-report-november-10-2026-time-october-inflation-ppi-pce-dates | 31 | 3 (66) | 1% | leave fast, low scroll |
-| san-antonio-spurs-schedule-december-2026-game-times-tv-christmas-printable | 31 | 34 (66) | 12% | leave fast, low scroll |
+| san-antonio-spurs-schedule-december-2026-game-times-tv-christmas-printable | 33 | 32 (66) | 12% | leave fast, low scroll |
+| cpi-report-november-10-2026-time-october-inflation-ppi-pce-dates | 33 | 3 (66) | 1% | leave fast, low scroll |
+| spotify-audible-holiday-deals-2026-premium-free-trial-end-dates | 31 | 61 (66) | 13% | low scroll |
+| what-calendar-year-is-the-same-as-2027 | 30 | 59 (66) | 10% | low scroll |
+| premier-league-fixtures-december-1-3-2026-kickoff-times-tv | 30 | 18 (66) | 2% | leave fast, low scroll |
 
 ## Clarity: what readers struggle with (search desk: UX briefs)
 
@@ -57,11 +57,11 @@ Script errors in 30%+ of sessions come from code or ad scripts, never from a sto
 
 Slow taps (Interaction to Next Paint over 200 ms, beacon, 7 days): fix the element or the script named, then compare the share the week after.
 
-- element (not recorded), script (none over 50 ms): 34 slow taps, avg. 384 ms, input delay 35 ms
-- element body, script (none over 50 ms): 20 slow taps, avg. 994 ms, input delay 25 ms
-- element div.grippy-host, script (none over 50 ms): 15 slow taps, avg. 440 ms, input delay 167 ms
-- element div.article-layout, script (none over 50 ms): 14 slow taps, avg. 702 ms, input delay 326 ms
-- element a, script (none over 50 ms): 8 slow taps, avg. 605 ms, input delay 212 ms
+- element (not recorded), script (none over 50 ms): 31 slow taps, avg. 387 ms, input delay 32 ms
+- element body, script (none over 50 ms): 18 slow taps, avg. 850 ms, input delay 27 ms
+- element div.article-layout, script (none over 50 ms): 12 slow taps, avg. 730 ms, input delay 294 ms
+- element div.grippy-host, script (none over 50 ms): 12 slow taps, avg. 417 ms, input delay 193 ms
+- element a, script (none over 50 ms): 9 slow taps, avg. 563 ms, input delay 189 ms
 
 ## Reading by category (research desk: weigh topics)
 
@@ -69,21 +69,21 @@ Beacon views of the last 7 days against the 7 before, per category, and views pe
 
 | Category | Views | Week before | Change | Stories read | Views per story | Avg. seconds |
 |---|---:|---:|---:|---:|---:|---:|
-| sports | 3,963 | 4,076 | -3% | 199 | 20 | 59 |
-| holidays | 2,101 | 3,089 | -32% | 136 | 15 | 56 |
-| puzzles | 1,916 | 1,540 | +24% | 127 | 15 | 39 |
-| retail-dates | 1,745 | 3,800 | -54% | 138 | 13 | 40 |
-| entertainment | 804 | 615 | +31% | 58 | 14 | 44 |
-| uk-canada | 738 | 506 | +46% | 74 | 10 | 30 |
-| calendar-guides | 471 | 211 | +123% | 38 | 12 | 33 |
-| school-calendars | 413 | 136 | +204% | 77 | 5 | 28 |
-| money-benefits | 290 | 101 | +187% | 31 | 9 | 34 |
-| sky-events | 266 | 252 | +6% | 14 | 19 | 87 |
-| elections | 218 | 97 | +125% | 28 | 8 | 42 |
-| planning | 197 | 202 | -2% | 21 | 9 | 39 |
-| gaming-tech | 128 | 77 | +66% | 20 | 6 | 22 |
-| (other) | 58 | 55 | +5% | 3 | 19 | 13 |
-| time-change | 44 | 15 | +193% | 8 | 6 | 7 |
+| sports | 3,892 | 4,279 | -9% | 198 | 20 | 58 |
+| holidays | 2,103 | 3,049 | -31% | 137 | 15 | 56 |
+| puzzles | 2,003 | 1,449 | +38% | 122 | 16 | 40 |
+| retail-dates | 1,691 | 3,831 | -56% | 142 | 12 | 39 |
+| entertainment | 791 | 613 | +29% | 56 | 14 | 43 |
+| uk-canada | 693 | 439 | +58% | 74 | 9 | 29 |
+| calendar-guides | 469 | 223 | +110% | 39 | 12 | 32 |
+| school-calendars | 414 | 132 | +214% | 77 | 5 | 28 |
+| money-benefits | 290 | 104 | +179% | 30 | 10 | 33 |
+| sky-events | 264 | 256 | +3% | 14 | 19 | 87 |
+| elections | 225 | 94 | +139% | 30 | 8 | 41 |
+| planning | 200 | 202 | -1% | 21 | 10 | 40 |
+| gaming-tech | 130 | 76 | +71% | 21 | 6 | 22 |
+| (other) | 60 | 54 | +11% | 3 | 20 | 13 |
+| time-change | 43 | 16 | +169% | 8 | 5 | 7 |
 
 ## Reader experiments
 

@@ -1,10 +1,10 @@
 # Search Console (generated, do not edit)
 
-Read 2026-12-05T09:13 UTC for sc-domain:freshcalendars.com. Windows end 3 days before the read (Search Console data is late). Source: `scripts/news-gsc.mjs`, daily. Web, image and Discover results are separate: each section says which.
+Read 2026-12-05T17:57 UTC for sc-domain:freshcalendars.com. Windows end 3 days before the read (Search Console data is late). Source: `scripts/news-gsc.mjs`, daily. Web, image and Discover results are separate: each section says which.
 
 ## Gate for the phase decision (docs/DESK.md)
 
-- PASS: At least 60% of /news/ URLs published 7 to 21 days ago are indexed — 78% (54 of 69 sampled)
+- PASS: At least 60% of /news/ URLs published 7 to 21 days ago are indexed — 79% (54 of 68 sampled)
 - PASS: /news/ clicks and impressions did not fall two weeks in a row — no
 - CHECK: No manual action and no security issue — not in the API: check Search Console > Security & Manual Actions
 
@@ -290,28 +290,27 @@ Ranking in web results but absent from image results (hero alt text, caption, fi
 
 ## Indexing
 
-Sample of 90 stories published 2 to 21 days ago (the gate counts the 69 that are 7 to 21 days old): 75 Submitted and indexed, 15 Excluded by ‘noindex’ tag.
+Sample of 90 stories published 2 to 21 days ago (the gate counts the 68 that are 7 to 21 days old): 76 Submitted and indexed, 14 Excluded by ‘noindex’ tag.
 
-- not indexed: /news/nyt-letter-boxed-answer-hints-november-16-2026/ (Excluded by ‘noindex’ tag), 20 days old
-- not indexed: /news/nyt-midi-crossword-answers-november-16-2026/ (Excluded by ‘noindex’ tag), 19 days old
-- not indexed: /news/nyt-pips-hints-answers-november-17-2026/ (Excluded by ‘noindex’ tag), 19 days old
-- not indexed: /news/nyt-strands-hints-answers-november-18-2026-990/ (Excluded by ‘noindex’ tag), 18 days old
-- not indexed: /news/nyt-mini-crossword-answers-november-18-2026/ (Excluded by ‘noindex’ tag), 17 days old
-- not indexed: /news/nyt-strands-hints-answers-november-19-2026-991/ (Excluded by ‘noindex’ tag), 17 days old
-- not indexed: /news/blossom-word-game-answers-november-18-2026/ (Excluded by ‘noindex’ tag), 17 days old
-- not indexed: /news/contexto-answer-hints-november-20-2026-1524/ (Excluded by ‘noindex’ tag), 16 days old
-- not indexed: /news/quordle-hints-answers-november-19-2026-1760/ (Excluded by ‘noindex’ tag), 16 days old
-- not indexed: /news/nyt-mini-crossword-answers-november-20-2026/ (Excluded by ‘noindex’ tag), 15 days old
-- not indexed: /news/nyt-strands-hints-answers-november-21-2026-993/ (Excluded by ‘noindex’ tag), 15 days old
-- not indexed: /news/contexto-answer-hints-november-22-2026-1526/ (Excluded by ‘noindex’ tag), 14 days old
-- not indexed: /news/nyt-connections-sports-edition-hints-answers-november-21-2026-789/ (Excluded by ‘noindex’ tag), 14 days old
-- not indexed: /news/nyt-midi-crossword-answers-november-22-2026/ (Excluded by ‘noindex’ tag), 13 days old
-- not indexed: /news/nyt-spelling-bee-hints-answers-november-23-2026/ (Excluded by ‘noindex’ tag), 13 days old
+- not indexed: /news/waffle-answer-hints-today-november-15-2026-1759/ (Excluded by ‘noindex’ tag), 20 days old
+- not indexed: /news/blossom-word-game-answers-november-16-2026/ (Excluded by ‘noindex’ tag), 19 days old
+- not indexed: /news/nyt-connections-hints-answers-november-18-2026-1256/ (Excluded by ‘noindex’ tag), 19 days old
+- not indexed: /news/waffle-answer-hints-today-november-17-2026-1761/ (Excluded by ‘noindex’ tag), 18 days old
+- not indexed: /news/contexto-answer-hints-november-19-2026-1523/ (Excluded by ‘noindex’ tag), 18 days old
+- not indexed: /news/quordle-hints-answers-november-18-2026-1759/ (Excluded by ‘noindex’ tag), 17 days old
+- not indexed: /news/nyt-midi-crossword-answers-november-19-2026/ (Excluded by ‘noindex’ tag), 17 days old
+- not indexed: /news/nyt-spelling-bee-hints-answers-november-20-2026/ (Excluded by ‘noindex’ tag), 17 days old
+- not indexed: /news/waffle-answer-hints-today-november-19-2026-1763/ (Excluded by ‘noindex’ tag), 16 days old
+- not indexed: /news/contexto-answer-hints-november-21-2026-1525/ (Excluded by ‘noindex’ tag), 16 days old
+- not indexed: /news/nyt-crossword-answers-november-21-2026/ (Excluded by ‘noindex’ tag), 15 days old
+- not indexed: /news/nyt-pips-hints-answers-november-22-2026/ (Excluded by ‘noindex’ tag), 15 days old
+- not indexed: /news/blossom-word-game-answers-november-21-2026/ (Excluded by ‘noindex’ tag), 14 days old
+- not indexed: /news/wordle-hint-answer-today-november-23-2026-1983/ (Excluded by ‘noindex’ tag), 14 days old
 
 ## Sitemaps
 
-- /sitemap.xml: 0 errors, 0 warnings, 6,976 URLs submitted, last read 2026-12-03
-- /news/sitemap.xml: 0 errors, 0 warnings, 1,600 URLs submitted, last read 2026-12-03
+- /sitemap.xml: 0 errors, 0 warnings, 6,871 URLs submitted, last read 2026-12-05
+- /news/sitemap.xml: 0 errors, 0 warnings, 1,600 URLs submitted, last read 2026-12-05
 - /news/news-sitemap.xml: 0 errors, 0 warnings, 73 URLs submitted, last read 2026-12-05
 - /sitemap.xml: 0 errors, 0 warnings, 201 URLs submitted, last read 2026-11-27
 
