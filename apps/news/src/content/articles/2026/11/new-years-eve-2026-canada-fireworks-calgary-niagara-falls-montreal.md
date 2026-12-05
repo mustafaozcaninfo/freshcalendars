@@ -1,9 +1,9 @@
 ---
-title: "Canada New Year's Eve Fireworks 2026: Niagara at 8 p.m. and Midnight"
-description: "Niagara Falls fireworks are at 8 p.m. and midnight on Dec. 31, 2026; Calgary and Montreal at midnight. Our side-by-side city table and printable guide."
+title: "Canada New Year's Eve Fireworks 2026: Niagara at 9 p.m. and Midnight"
+description: "Niagara Falls fireworks are at 9 p.m. and midnight on Dec. 31, 2026; Calgary and Montreal at midnight. Side-by-side city table and printable guide."
 type: news
 publishedAt: "2026-11-24T12:42:00-05:00"
-updatedAt: "2026-11-24T12:42:00-05:00"
+updatedAt: "2026-12-05T11:20:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["new years eve 2026 canada fireworks", "niagara falls new years eve 2026 fireworks", "calgary new years eve 2026", "grand minuit 2027 montreal", "toronto new years eve 2026"]
@@ -20,17 +20,17 @@ hero:
     author: "Emmanuel Huybrechts from Laval, Canada"
     authorUrl: "https://www.flickr.com/people/10506176@N07"
 summary:
-  - "Niagara Falls Tourism lists two fireworks shows on Dec. 31, 2026, at 8pm and midnight, with a concert at Queen Victoria Park headlined by Riley Green."
+  - "Niagara Falls Tourism lists two fireworks shows on Dec. 31, 2026, at 9 p.m. and midnight, with a free concert at Queen Victoria Park from about 8 p.m. headlined by Riley Green."
   - "The City of Calgary says its free event starts at 7 p.m., with an 8 p.m. countdown for kids and midnight fireworks from Prince's Island Park."
   - "Montreal's Old Port lists fireworks at midnight on the Jacques-Cartier Pier, with music from 7:30 p.m. and the event ending at 2am."
   - "Toronto has not announced 2026 details; its 2025 show started at 10 p.m. with fireworks at midnight."
 faq:
   - q: "Can you watch two fireworks shows in one night in Canada?"
-    a: "Calgary's kids' countdown is at 8 p.m. Calgary time, which is 9 p.m. Eastern Time, but the fireworks the city lists are at midnight. Niagara Falls is the one city on the list with a fireworks show at 8 p.m. Eastern Time and another at midnight."
+    a: "Niagara Falls lists fireworks at 9 p.m. and midnight Eastern Time. Calgary's kids' countdown is at 8 p.m. Calgary time, which is also 9 p.m. Eastern Time, but the fireworks the city lists are at midnight. Niagara Falls is the one city on the list with two fireworks shows."
   - q: "Is the Niagara Falls concert free?"
-    a: "The Niagara Falls Tourism page does not list a price for the concert at Queen Victoria Park, so check the organizer before you travel."
-  - q: "How long are the Niagara Falls New Year's Eve fireworks?"
-    a: "Niagara Falls Tourism's fireworks page says the show is extended to nine minutes on New Year's Eve (Dec. 31), as on Canada Day and Independence Day."
+    a: "Yes. The Niagara Parks event page for Thursday, Dec. 31 lists the event as \"Free.\" Niagara Falls Tourism lists no price. The concert starts at about 8 p.m.: Niagara Falls Tourism says 8pm and Niagara Parks says 7:55 pm."
+  - q: "Who plays the Niagara Falls New Year's Eve concert?"
+    a: "Niagara Falls Tourism lists Sacha at 8pm, Tenille Townes at 9:05pm, The Reklaws at 10pm and Riley Green at 11pm, running to 12:05am."
   - q: "Will Toronto's subway be free on New Year's Eve 2026?"
     a: "Not announced. The Toronto Transit Commission (TTC) offered free service from 7 p.m. on Dec. 31, 2025 until 8 a.m. on Jan. 1, 2026. Its 2026 holiday page has no Dec. 31 entry yet."
 sources:
@@ -42,10 +42,10 @@ sources:
     url: "https://niagarafallstourism.com/holidays/new-years-eve"
     publisher: "Niagara Falls Tourism"
     date: "2026-11-24"
-  - title: "Fireworks"
-    url: "https://niagarafallstourism.com/fireworks/"
-    publisher: "Niagara Falls Tourism"
-    date: "2026-11-24"
+  - title: "Events | Niagara Parks"
+    url: "https://www.niagaraparks.com/events/event/niagara-falls-new-years-eve/"
+    publisher: "Niagara Parks Commission"
+    date: "2026-12-05"
   - title: "GRAND MINUIT 2027"
     url: "https://www.oldportcorporation.com/node/2554"
     publisher: "Old Port of Montréal"
@@ -95,14 +95,14 @@ assets:
   overlay: true
   kicker: "New Year's Eve, Thu., Dec. 31, 2026"
   date: "2026-12-31"
-  card: { top: "Niagara Falls fireworks", big: "8 p.m. and midnight", bottom: "Calgary and Montreal at midnight" }
+  card: { top: "Niagara Falls fireworks", big: "9 p.m. and midnight", bottom: "Calgary and Montreal at midnight" }
   printable:
     kit: fact-table
     slug: new-years-eve-2026-canada-fireworks-watch-guide
     group: new-years-eve-2026-canada
     title: "Canada New Year's Eve 2026 Fireworks Guide"
     subtitle: "Calgary, Niagara Falls and Montreal on Thursday, Dec. 31, 2026, in local time"
-    note: "Source: City of Calgary, Niagara Falls Tourism and Old Port of Montréal event pages, read Nov. 24, 2026."
+    note: "Source: City of Calgary, Niagara Falls Tourism, Niagara Parks and Old Port of Montréal event pages, read Nov. 24 and Dec. 5, 2026."
     description: "One-page Canada New Year's Eve 2026 fireworks guide: venue, early show, midnight fireworks and price status for Calgary, Niagara Falls and Montreal."
     alt: "Printable Canada New Year's Eve 2026 fireworks guide for Calgary, Niagara Falls and Montreal"
     data:
@@ -118,20 +118,19 @@ assets:
         - cells: { city: "Calgary (Alberta time)", venue: "Eau Claire Plaza and Prince's Island Park", early: "Activities from 7 p.m., kids' countdown 8 p.m.", midnight: "Fireworks from Prince's Island Park, music on 90.9 FM", cost: "Free" }
           src: 1
           quote: "Ring in 2027 with free festivities at Eau Claire Plaza and Prince's Island Park. Starting at 7 p.m., enjoy family-friendly activities, an 8 p.m. countdown for kids"
-        - cells: { city: "Niagara Falls (ET)", venue: "Concert at Queen Victoria Park", early: "Fireworks at 8 p.m.", midnight: "Fireworks, nine-minute show", cost: "Not listed" }
+        - cells: { city: "Niagara Falls (ET)", venue: "Concert at Queen Victoria Park", early: "Concert from about 8 p.m., fireworks at 9 p.m.", midnight: "Fireworks at Skylon Tower and over the Falls", cost: "Free (Niagara Parks)" }
           src: 2
-          quote: "Ring in the New Year on December 31 at Canada's most iconic destination! Celebrate with an unforgettable concert, two spectacular fireworks shows at 8pm and midnight"
-        - cells: { city: "Montreal (ET)", venue: "Jacques-Cartier Pier, Old Port", early: "Music from 7:30 p.m.", midnight: "Fireworks, event ends 2 a.m.", cost: "Not stated" }
+          quote: "Ring in the New Year on December 31 at Canada's most iconic destination! Celebrate with an unforgettable concert, two spectacular fireworks shows at 9pm and midnight"
+        - cells: { city: "Montreal (ET)", venue: "Jacques-Cartier Pier, Old Port", early: "Doors 7:30 p.m., music from 7:30 p.m.", midnight: "Fireworks, event ends 2 a.m.", cost: "Not stated" }
           src: 4
           quote: "Midnight: Fireworks"
       note: ["Calgary is one hour behind Eastern Time this winter: Alberta did not turn its clocks back on Nov. 1, 2026.", "Toronto, Ottawa, Vancouver, Edmonton, Halifax and Quebec City had posted no 2026 program on Nov. 24, 2026."]
       unconfirmed:
         - { label: "Toronto 2026 program and free transit", why: "The City of Toronto and the TTC had not announced them as of Nov. 24, 2026" }
-        - { label: "Niagara Falls concert price and start time", why: "Not listed on the Niagara Falls Tourism page" }
         - { label: "Montreal ticket price", why: "Not stated on the Old Port page" }
 ---
 
-Niagara Falls Tourism lists two fireworks shows at 8pm and midnight on Thursday, Dec. 31, 2026, while the City of Calgary and the Old Port of Montréal list midnight fireworks, according to each organizer's event page. Calgary's event is free and starts at 7 p.m. Below: the three cities side by side, what Toronto has and has not said, and what midnight in each place is on another coast.
+Niagara Falls Tourism lists two fireworks shows at 9pm and midnight on Thursday, Dec. 31, 2026, while the City of Calgary and the Old Port of Montréal list midnight fireworks, according to each organizer's event page. Calgary's event is free and starts at 7 p.m. Below: the three cities side by side, what Toronto has and has not said, and what midnight in each place is on another coast.
 
 ## Where are the Canada New Year's Eve fireworks on Dec. 31, 2026?
 
@@ -140,7 +139,7 @@ All times are local: Calgary time in Calgary, Eastern Time (ET) in Niagara Falls
 | City | Where | Earlier show | Midnight fireworks | Free? | Source |
 |---|---|---|---|---|---|
 | [Calgary](https://www.calgary.ca/csps/recreation/events/new-years-eve.html) | Eau Claire Plaza and Prince's Island Park | 8 p.m. countdown for kids; activities from 7 p.m. | Yes, from Prince's Island Park | Yes, per the City of Calgary | City of Calgary |
-| [Niagara Falls](https://niagarafallstourism.com/holidays/new-years-eve) | Queen Victoria Park (concert) | Fireworks at 8pm | Yes | Page lists no price for the concert | Niagara Falls Tourism |
+| [Niagara Falls](https://niagarafallstourism.com/holidays/new-years-eve) | Queen Victoria Park (concert) | Concert from about 8 p.m.; fireworks at 9 p.m. | Yes | Free, per Niagara Parks; Tourism page lists no price | Niagara Falls Tourism, Niagara Parks |
 | [Montreal](https://www.oldportcorporation.com/node/2554) | Jacques-Cartier Pier, Old Port | Music from 7:30 p.m. | Yes, at midnight | Page lists no price | Old Port of Montréal |
 
 ## What is on in Calgary on New Year's Eve 2026?
@@ -149,9 +148,18 @@ The City of Calgary says to "ring in 2027 with free festivities at Eau Claire Pl
 
 ## What does Niagara Falls have on Dec. 31, 2026?
 
-Niagara Falls Tourism lists "two spectacular fireworks shows at 8pm and midnight," plus light displays and events through the evening. A concert at Queen Victoria Park is headlined by country singer Riley Green, with The Reklaws, Tenille Townes and Sacha. The page does not list a price or a start time for the concert.
+Niagara Falls Tourism lists "two spectacular fireworks shows at 9pm and midnight," with the midnight show at Skylon Tower and over the Falls. The concert at Queen Victoria Park "kicks off at 8pm" on the Tourism page; the [Niagara Parks event page](https://www.niagaraparks.com/events/event/niagara-falls-new-years-eve/) for Thu., Dec. 31 lists 7:55 pm and calls the event "Free." Niagara Falls Tourism lists no price.
 
-The tourism office's fireworks page says the show is "extended to nine minutes" on New Year's Eve. The Winter Festival of Lights runs through the season; its nightly fireworks are in our [Niagara Winter Festival of Lights schedule](/news/niagara-falls-winter-festival-of-lights-2026-27-fireworks-schedule/).
+| Time | Concert act |
+|---|---|
+| 8pm-8:45pm | Sacha |
+| 9pm | Fireworks |
+| 9:05pm-9:50pm | Tenille Townes |
+| 10pm-10:45pm | The Reklaws |
+| 11pm-12:05am | Riley Green |
+| Midnight | Fireworks |
+
+Neither page now states how long the midnight show lasts. The Winter Festival of Lights runs through the season; its nightly fireworks are in our [Niagara Winter Festival of Lights schedule](/news/niagara-falls-winter-festival-of-lights-2026-27-fireworks-schedule/).
 
 ## What is the Grand Minuit 2027 program in Montreal?
 
@@ -159,7 +167,7 @@ The Old Port of Montréal says it will again gather at the Jacques-Cartier Pier 
 
 | Time | What |
 |---|---|
-| 7:30 p.m. | DJ Tupi Collective |
+| 7:30 p.m. | Doors open; DJ Tupi Collective |
 | 9 p.m. | Qualité Motel |
 | 10:30 p.m. | A medley with performers including Patrick Watson, Anachnid and Boogàt |
 | Midnight | Fireworks |
@@ -183,7 +191,7 @@ Calgary's midnight is 1 a.m. in Montreal and Niagara Falls, because Alberta stay
 
 | Moment | Eastern Time | Calgary | U.S. Pacific |
 |---|---|---|---|
-| Niagara Falls first fireworks, 8 p.m. ET | 8 p.m. | 7 p.m. | 5 p.m. |
+| Niagara Falls first fireworks, 9 p.m. ET | 9 p.m. | 8 p.m. | 6 p.m. |
 | Calgary kids' countdown, 8 p.m. Calgary time | 9 p.m. | 8 p.m. | 6 p.m. |
 | Midnight in Niagara Falls and Montreal | 12 a.m. | 11 p.m. | 9 p.m. |
 | Midnight in Calgary | 1 a.m. | 12 a.m. | 10 p.m. |
