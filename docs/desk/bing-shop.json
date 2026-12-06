@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T17:58:46.300Z",
+ "generatedAt": "2026-12-06T09:14:44.773Z",
  "site": "https://shop.freshcalendars.com/",
  "crawl": [
   {
@@ -217,6 +217,24 @@
    "DnsFailures": 0,
    "InIndex": 639,
    "InLinks": 0
+  },
+  {
+   "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+   "AllOtherCodes": 54,
+   "BlockedByRobotsTxt": 0,
+   "Code2xx": 806,
+   "Code301": 17,
+   "Code302": 0,
+   "Code4xx": 0,
+   "Code5xx": 0,
+   "ConnectionTimeout": 0,
+   "ContainsMalware": 0,
+   "CrawledPages": 307,
+   "CrawlErrors": 4,
+   "Date": "/Date(1796428800000)/",
+   "DnsFailures": 0,
+   "InIndex": 788,
+   "InLinks": 1
   }
  ],
  "daily": [
@@ -297,6 +315,12 @@
    "Clicks": 3,
    "Date": "/Date(1796169600000)/",
    "Impressions": 135
+  },
+  {
+   "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+   "Clicks": 0,
+   "Date": "/Date(1796256000000)/",
+   "Impressions": 129
   }
  ],
  "pages": [
@@ -389,11 +413,11 @@
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/products/frankford-mars-candy-advent-calendar-24-days-9-03-oz",
+   "key": "https://shop.freshcalendars.com/articles/best-teacher-planners",
    "clicks": 0,
    "impressions": 2,
-   "posW": 12,
-   "position": 6,
+   "posW": 2,
+   "position": 1,
    "ctr": 0
   },
   {
@@ -405,19 +429,19 @@
    "ctr": 0
   },
   {
+   "key": "https://shop.freshcalendars.com/products/frankford-mars-candy-advent-calendar-24-days-9-03-oz",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 12,
+   "position": 6,
+   "ctr": 0
+  },
+  {
    "key": "https://shop.freshcalendars.com/products/monthly-planner-2027-2031-5-year-calendar-planner",
    "clicks": 0,
    "impressions": 2,
    "posW": 4,
    "position": 2,
-   "ctr": 0
-  },
-  {
-   "key": "https://shop.freshcalendars.com/articles/best-teacher-planners",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 2,
-   "position": 1,
    "ctr": 0
   },
   {
@@ -429,11 +453,19 @@
    "ctr": 1
   },
   {
-   "key": "https://shop.freshcalendars.com/articles/best-daily-planners",
+   "key": "https://shop.freshcalendars.com/articles/january-calendar",
    "clicks": 0,
    "impressions": 1,
    "posW": 1,
    "position": 1,
+   "ctr": 0
+  },
+  {
+   "key": "https://shop.freshcalendars.com/products/omg-facts-2027-daily-desk-calendar",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 10,
+   "position": 10,
    "ctr": 0
   },
   {
@@ -453,11 +485,11 @@
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/products/omg-facts-2027-daily-desk-calendar",
+   "key": "https://shop.freshcalendars.com/articles/best-daily-planners",
    "clicks": 0,
    "impressions": 1,
-   "posW": 10,
-   "position": 10,
+   "posW": 1,
+   "position": 1,
    "ctr": 0
   },
   {
@@ -469,11 +501,11 @@
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/products/2027-daily-life-hacks-easel-desk-calendar",
+   "key": "https://shop.freshcalendars.com/products/oxford-one-line-a-day-5-year-journal-366-pages-black-hardcover",
    "clicks": 0,
    "impressions": 1,
-   "posW": 8,
-   "position": 8,
+   "posW": 4,
+   "position": 4,
    "ctr": 0
   },
   {
@@ -493,29 +525,109 @@
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/articles/january-calendar",
+   "key": "https://shop.freshcalendars.com/products/2027-daily-life-hacks-easel-desk-calendar",
    "clicks": 0,
    "impressions": 1,
-   "posW": 1,
-   "position": 1,
-   "ctr": 0
-  },
-  {
-   "key": "https://shop.freshcalendars.com/products/oxford-one-line-a-day-5-year-journal-366-pages-black-hardcover",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 4,
-   "position": 4,
+   "posW": 8,
+   "position": 8,
    "ctr": 0
   }
  ],
  "queries": [
   {
+   "key": "funko pop advent calendar",
+   "clicks": 0,
+   "impressions": 22,
+   "posW": 176,
+   "position": 8,
+   "ctr": 0
+  },
+  {
    "key": "site:shop.freshcalendars.com",
+   "clicks": 0,
+   "impressions": 20,
+   "posW": 120,
+   "position": 6,
+   "ctr": 0
+  },
+  {
+   "key": "site:shop.freshcalendars.com 2027 calendar",
+   "clicks": 1,
+   "impressions": 10,
+   "posW": 60,
+   "position": 6,
+   "ctr": 0.1
+  },
+  {
+   "key": "nativity advent calendar",
    "clicks": 0,
    "impressions": 10,
    "posW": 60,
    "position": 6,
+   "ctr": 0
+  },
+  {
+   "key": "slime advent calendar",
+   "clicks": 0,
+   "impressions": 8,
+   "posW": 72,
+   "position": 9,
+   "ctr": 0
+  },
+  {
+   "key": "fishing advent calendar",
+   "clicks": 0,
+   "impressions": 8,
+   "posW": 64,
+   "position": 8,
+   "ctr": 0
+  },
+  {
+   "key": "harry potter advent calendar",
+   "clicks": 0,
+   "impressions": 8,
+   "posW": 64,
+   "position": 8,
+   "ctr": 0
+  },
+  {
+   "key": "empty advent calendars to fill",
+   "clicks": 0,
+   "impressions": 5,
+   "posW": 44,
+   "position": 8.8,
+   "ctr": 0
+  },
+  {
+   "key": "blackfridayadventcalendars",
+   "clicks": 0,
+   "impressions": 4,
+   "posW": 16,
+   "position": 4,
+   "ctr": 0
+  },
+  {
+   "key": "freshcalendars weekly",
+   "clicks": 0,
+   "impressions": 4,
+   "posW": 16,
+   "position": 4,
+   "ctr": 0
+  },
+  {
+   "key": "2027 wall calendar with holidays",
+   "clicks": 0,
+   "impressions": 4,
+   "posW": 24,
+   "position": 6,
+   "ctr": 0
+  },
+  {
+   "key": "freshcalenders.com",
+   "clicks": 0,
+   "impressions": 4,
+   "posW": 12,
+   "position": 3,
    "ctr": 0
   },
   {
@@ -527,27 +639,11 @@
    "ctr": 1
   },
   {
-   "key": "blackfridayadventcalendars",
-   "clicks": 0,
-   "impressions": 3,
-   "posW": 15,
-   "position": 5,
-   "ctr": 0
-  },
-  {
    "key": "advent calendar 2026 black friday",
    "clicks": 0,
    "impressions": 3,
    "posW": 3,
    "position": 1,
-   "ctr": 0
-  },
-  {
-   "key": "candle craft calander",
-   "clicks": 0,
-   "impressions": 3,
-   "posW": 21,
-   "position": 7,
    "ctr": 0
   },
   {
@@ -559,11 +655,51 @@
    "ctr": 0
   },
   {
+   "key": "candle craft calander",
+   "clicks": 0,
+   "impressions": 3,
+   "posW": 21,
+   "position": 7,
+   "ctr": 0
+  },
+  {
    "key": "gen x 2027 desk calendar",
    "clicks": 0,
    "impressions": 3,
    "posW": 12,
    "position": 4,
+   "ctr": 0
+  },
+  {
+   "key": "wall touch digital calendar",
+   "clicks": 0,
+   "impressions": 3,
+   "posW": 27,
+   "position": 9,
+   "ctr": 0
+  },
+  {
+   "key": "national geographic dig out calendar",
+   "clicks": 0,
+   "impressions": 3,
+   "posW": 12,
+   "position": 4,
+   "ctr": 0
+  },
+  {
+   "key": "freshcalendars.com",
+   "clicks": 0,
+   "impressions": 3,
+   "posW": 12,
+   "position": 4,
+   "ctr": 0
+  },
+  {
+   "key": "journaling advent calendar",
+   "clicks": 0,
+   "impressions": 3,
+   "posW": 24,
+   "position": 8,
    "ctr": 0
   },
   {
@@ -583,27 +719,11 @@
    "ctr": 0.5
   },
   {
-   "key": "adventskalender 2026 black friday",
+   "key": "vca candle advent calendar",
    "clicks": 0,
    "impressions": 2,
-   "posW": 12,
-   "position": 6,
-   "ctr": 0
-  },
-  {
-   "key": "5-year wirebound planner 2027–2031",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 4,
-   "position": 2,
-   "ctr": 0
-  },
-  {
-   "key": "empty advent calendars to fill",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 20,
-   "position": 10,
+   "posW": 6,
+   "position": 3,
    "ctr": 0
   },
   {
@@ -639,14 +759,6 @@
    "ctr": 0
   },
   {
-   "key": "vca candle advent calendar",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 6,
-   "position": 3,
-   "ctr": 0
-  },
-  {
    "key": "daily planner book for teacher",
    "clicks": 0,
    "impressions": 2,
@@ -655,11 +767,163 @@
    "ctr": 0
   },
   {
-   "key": "advent calendars gifts black friday",
+   "key": "adventskalender 2026 black friday",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 12,
+   "position": 6,
+   "ctr": 0
+  },
+  {
+   "key": "5-year wirebound planner 2027–2031",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 4,
+   "position": 2,
+   "ctr": 0
+  },
+  {
+   "key": "shop fresh calendars",
+   "clicks": 1,
+   "impressions": 2,
+   "posW": 4,
+   "position": 2,
+   "ctr": 0.5
+  },
+  {
+   "key": "best daily only planners",
+   "clicks": 1,
+   "impressions": 2,
+   "posW": 6,
+   "position": 3,
+   "ctr": 0.5
+  },
+  {
+   "key": "black friday deals advent calenders",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 4,
+   "position": 2,
+   "ctr": 0
+  },
+  {
+   "key": "slime advebt calendar",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 20,
+   "position": 10,
+   "ctr": 0
+  },
+  {
+   "key": "different size of advent calendar",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 8,
+   "position": 4,
+   "ctr": 0
+  },
+  {
+   "key": "shakespeare advent calendar",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 20,
+   "position": 10,
+   "ctr": 0
+  },
+  {
+   "key": "hotel chocolat hot chocolate advent calendar",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 18,
+   "position": 9,
+   "ctr": 0
+  },
+  {
+   "key": "3d nativity advent calendar 2026 | 24-day buildable christmas nativity set 24 days of diy christian building block decor | religious nativity scene sets",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 12,
+   "position": 6,
+   "ctr": 0
+  },
+  {
+   "key": "traditional advent calendar – no chocolate what pictures are behind the doors",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 10,
+   "position": 5,
+   "ctr": 0
+  },
+  {
+   "key": "fresh calandars",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 8,
+   "position": 4,
+   "ctr": 0
+  },
+  {
+   "key": "a5 diary 2027 one page per day",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 6,
+   "position": 3,
+   "ctr": 0
+  },
+  {
+   "key": "fresh calendars",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 6,
+   "position": 3,
+   "ctr": 0
+  },
+  {
+   "key": "pomodoro timer cube\" or \"gravity flip timer",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 10,
+   "position": 5,
+   "ctr": 0
+  },
+  {
+   "key": "funko pop bitty pop advent calendar",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 12,
+   "position": 6,
+   "ctr": 0
+  },
+  {
+   "key": "harry potter charm braclet advent calendar",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 16,
+   "position": 8,
+   "ctr": 0
+  },
+  {
+   "key": "disney jr advent calendar day 1",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 18,
+   "position": 9,
+   "ctr": 0
+  },
+  {
+   "key": "chapstick advent 2026",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 14,
+   "position": 7,
+   "ctr": 0
+  },
+  {
+   "key": "oxford weekly planner",
    "clicks": 1,
    "impressions": 1,
-   "posW": 1,
-   "position": 1,
+   "posW": 7,
+   "position": 7,
    "ctr": 1
   },
   {
@@ -671,100 +935,12 @@
    "ctr": 1
   },
   {
-   "key": "oxford weekly planner",
+   "key": "advent calendars gifts black friday",
    "clicks": 1,
-   "impressions": 1,
-   "posW": 7,
-   "position": 7,
-   "ctr": 1
-  },
-  {
-   "key": "national geographic kids science advent calendar",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 5,
-   "position": 5,
-   "ctr": 0
-  },
-  {
-   "key": "+avent calendar with art supplies paint pans, journals ,brushes to paint with",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 2,
-   "position": 2,
-   "ctr": 0
-  },
-  {
-   "key": "demensions of a standard advent calendar",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 8,
-   "position": 8,
-   "ctr": 0
-  },
-  {
-   "key": "average cost of budget planner book -filetype:pdf -site:reddit.com -site:quora.com -site:facebook.com -site:youtube.com -site:instagram.com -site:wikipedia.org",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 8,
-   "position": 8,
-   "ctr": 0
-  },
-  {
-   "key": "how do advent calendars keep the chocolate fresh",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 4,
-   "position": 4,
-   "ctr": 0
-  },
-  {
-   "key": "black friday wine advent calendar",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 8,
-   "position": 8,
-   "ctr": 0
-  },
-  {
-   "key": "wanderings standard travellers notebook",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 8,
-   "position": 8,
-   "ctr": 0
-  },
-  {
-   "key": "black friday advent call",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 4,
-   "position": 4,
-   "ctr": 0
-  },
-  {
-   "key": "popular teacher planner brands and prices 2026",
-   "clicks": 0,
    "impressions": 1,
    "posW": 1,
    "position": 1,
-   "ctr": 0
-  },
-  {
-   "key": "how many months does budget planner cover -filetype:pdf -site:reddit.com -site:quora.com -site:facebook.com -site:youtube.com -site:instagram.com -site:wikipedia.org",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 5,
-   "position": 5,
-   "ctr": 0
-  },
-  {
-   "key": "best budget planners 2025",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 5,
-   "position": 5,
-   "ctr": 0
+   "ctr": 1
   },
   {
    "key": "black friday bargaain advent calendar",
@@ -772,94 +948,6 @@
    "impressions": 1,
    "posW": 3,
    "position": 3,
-   "ctr": 0
-  },
-  {
-   "key": "zicoto monthly planner 2027-2028",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 6,
-   "position": 6,
-   "ctr": 0
-  },
-  {
-   "key": "black friday adventkalender 2026",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 2,
-   "position": 2,
-   "ctr": 0
-  },
-  {
-   "key": "forvencer lined spiral journal notebook spiral notebook",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 5,
-   "position": 5,
-   "ctr": 0
-  },
-  {
-   "key": "christmas advent calendar us black friday",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 1,
-   "position": 1,
-   "ctr": 0
-  },
-  {
-   "key": "best paper weight sketchbook for glue photos -filetype:pdf -site:reddit.com -site:quora.com -site:facebook.com -site:youtube.com -site:instagram.com -site:wikipedia.org",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 2,
-   "position": 2,
-   "ctr": 0
-  },
-  {
-   "key": "best budget planner for each month with pockets to write in paper pockets focus and no apps",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 7,
-   "position": 7,
-   "ctr": 0
-  },
-  {
-   "key": "2027 calendar year starts friday january 1",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 1,
-   "position": 1,
-   "ctr": 0
-  },
-  {
-   "key": "advent calendar windows traditional",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 8,
-   "position": 8,
-   "ctr": 0
-  },
-  {
-   "key": "hard back holiday chart 2027",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 3,
-   "position": 3,
-   "ctr": 0
-  },
-  {
-   "key": "daily advent box or bag",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 2,
-   "position": 2,
-   "ctr": 0
-  },
-  {
-   "key": "black friday christmas advent calendars",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 2,
-   "position": 2,
    "ctr": 0
   },
   {
@@ -879,7 +967,15 @@
    "ctr": 0
   },
   {
-   "key": "black friday 2026 advent calanders",
+   "key": "magnetic nativity advent calendar add piece each day buy canada etsy in stock",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 10,
+   "position": 10,
+   "ctr": 0
+  },
+  {
+   "key": "2027 calendar year starts friday january 1",
    "clicks": 0,
    "impressions": 1,
    "posW": 1,
@@ -887,67 +983,11 @@
    "ctr": 0
   },
   {
-   "key": "pouch advent calendar fill your own",
+   "key": "popular teacher planner brands and prices 2026",
    "clicks": 0,
    "impressions": 1,
-   "posW": 7,
-   "position": 7,
-   "ctr": 0
-  },
-  {
-   "key": "cheap blackfriday advent calendar",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 3,
-   "position": 3,
-   "ctr": 0
-  },
-  {
-   "key": "best budget book organizers for home",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 7,
-   "position": 7,
-   "ctr": 0
-  },
-  {
-   "key": "oxfam advent calendar card paper windows what behind",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 3,
-   "position": 3,
-   "ctr": 0
-  },
-  {
-   "key": "\"ban this book\" \"fourteen books\" page",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 4,
-   "position": 4,
-   "ctr": 0
-  },
-  {
-   "key": "show me a candle calendar",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 10,
-   "position": 10,
-   "ctr": 0
-  },
-  {
-   "key": "student planner green",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 10,
-   "position": 10,
-   "ctr": 0
-  },
-  {
-   "key": "oxford one line a day 5 year journal review size pages",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 4,
-   "position": 4,
+   "posW": 1,
+   "position": 1,
    "ctr": 0
   },
   {
@@ -959,11 +999,83 @@
    "ctr": 0
   },
   {
+   "key": "demensions of a standard advent calendar",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 8,
+   "position": 8,
+   "ctr": 0
+  },
+  {
+   "key": "best budget planner for each month with pockets to write in paper pockets focus and no apps",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 7,
+   "position": 7,
+   "ctr": 0
+  },
+  {
+   "key": "student planner green",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 10,
+   "position": 10,
+   "ctr": 0
+  },
+  {
+   "key": "daily advent box or bag",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 2,
+   "position": 2,
+   "ctr": 0
+  },
+  {
    "key": "black friday advent calander deals",
    "clicks": 0,
    "impressions": 1,
    "posW": 6,
    "position": 6,
+   "ctr": 0
+  },
+  {
+   "key": "pouch advent calendar fill your own",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 7,
+   "position": 7,
+   "ctr": 0
+  },
+  {
+   "key": "wanderings standard travellers notebook",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 8,
+   "position": 8,
+   "ctr": 0
+  },
+  {
+   "key": "black friday advent call",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 4,
+   "position": 4,
+   "ctr": 0
+  },
+  {
+   "key": "how do advent calendars keep the chocolate fresh",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 4,
+   "position": 4,
+   "ctr": 0
+  },
+  {
+   "key": "black friday 2026 advent calanders",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 1,
+   "position": 1,
    "ctr": 0
   },
   {
@@ -983,11 +1095,75 @@
    "ctr": 0
   },
   {
+   "key": "oxfam advent calendar card paper windows what behind",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 3,
+   "position": 3,
+   "ctr": 0
+  },
+  {
+   "key": "oxford one line a day 5 year journal review size pages",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 4,
+   "position": 4,
+   "ctr": 0
+  },
+  {
+   "key": "how many months does budget planner cover -filetype:pdf -site:reddit.com -site:quora.com -site:facebook.com -site:youtube.com -site:instagram.com -site:wikipedia.org",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 5,
+   "position": 5,
+   "ctr": 0
+  },
+  {
+   "key": "black friday is when advent calendar",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 1,
+   "position": 1,
+   "ctr": 0
+  },
+  {
+   "key": "national geographic kids science advent calendar",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 5,
+   "position": 5,
+   "ctr": 0
+  },
+  {
+   "key": "+avent calendar with art supplies paint pans, journals ,brushes to paint with",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 2,
+   "position": 2,
+   "ctr": 0
+  },
+  {
    "key": "ke calenbo",
    "clicks": 0,
    "impressions": 1,
    "posW": 6,
    "position": 6,
+   "ctr": 0
+  },
+  {
+   "key": "best budget book organizers for home",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 7,
+   "position": 7,
+   "ctr": 0
+  },
+  {
+   "key": "average cost of budget planner book -filetype:pdf -site:reddit.com -site:quora.com -site:facebook.com -site:youtube.com -site:instagram.com -site:wikipedia.org",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 8,
+   "position": 8,
    "ctr": 0
   },
   {
@@ -999,7 +1175,15 @@
    "ctr": 0
   },
   {
-   "key": "magnetic nativity advent calendar add piece each day buy canada etsy in stock",
+   "key": "\"ban this book\" \"fourteen books\" page",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 4,
+   "position": 4,
+   "ctr": 0
+  },
+  {
+   "key": "show me a candle calendar",
    "clicks": 0,
    "impressions": 1,
    "posW": 10,
@@ -1007,11 +1191,379 @@
    "ctr": 0
   },
   {
-   "key": "black friday is when advent calendar",
+   "key": "best budget planners 2025",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 5,
+   "position": 5,
+   "ctr": 0
+  },
+  {
+   "key": "advent calendar windows traditional",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 8,
+   "position": 8,
+   "ctr": 0
+  },
+  {
+   "key": "black friday christmas advent calendars",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 2,
+   "position": 2,
+   "ctr": 0
+  },
+  {
+   "key": "black friday wine advent calendar",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 8,
+   "position": 8,
+   "ctr": 0
+  },
+  {
+   "key": "zicoto monthly planner 2027-2028",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 6,
+   "position": 6,
+   "ctr": 0
+  },
+  {
+   "key": "best paper weight sketchbook for glue photos -filetype:pdf -site:reddit.com -site:quora.com -site:facebook.com -site:youtube.com -site:instagram.com -site:wikipedia.org",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 2,
+   "position": 2,
+   "ctr": 0
+  },
+  {
+   "key": "black friday adventkalender 2026",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 2,
+   "position": 2,
+   "ctr": 0
+  },
+  {
+   "key": "forvencer lined spiral journal notebook spiral notebook",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 5,
+   "position": 5,
+   "ctr": 0
+  },
+  {
+   "key": "hard back holiday chart 2027",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 3,
+   "position": 3,
+   "ctr": 0
+  },
+  {
+   "key": "christmas advent calendar us black friday",
    "clicks": 0,
    "impressions": 1,
    "posW": 1,
    "position": 1,
+   "ctr": 0
+  },
+  {
+   "key": "cheap blackfriday advent calendar",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 3,
+   "position": 3,
+   "ctr": 0
+  },
+  {
+   "key": "national geographic mega science series advent calendar",
+   "clicks": 1,
+   "impressions": 1,
+   "posW": 8,
+   "position": 8,
+   "ctr": 1
+  },
+  {
+   "key": "desk calendars 2027 $10 or less",
+   "clicks": 1,
+   "impressions": 1,
+   "posW": 1,
+   "position": 1,
+   "ctr": 1
+  },
+  {
+   "key": "best date and day planners",
+   "clicks": 1,
+   "impressions": 1,
+   "posW": 1,
+   "position": 1,
+   "ctr": 1
+  },
+  {
+   "key": "best weekly unlined planner 2027",
+   "clicks": 1,
+   "impressions": 1,
+   "posW": 2,
+   "position": 2,
+   "ctr": 1
+  },
+  {
+   "key": "best weekly planner 2027 calendar",
+   "clicks": 1,
+   "impressions": 1,
+   "posW": 1,
+   "position": 1,
+   "ctr": 1
+  },
+  {
+   "key": "page a day calendar 2027a scarsdale ny",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 8,
+   "position": 8,
+   "ctr": 0
+  },
+  {
+   "key": "bluey funko pop advent calendar",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 8,
+   "position": 8,
+   "ctr": 0
+  },
+  {
+   "key": "nat geo.advent calendar",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 10,
+   "position": 10,
+   "ctr": 0
+  },
+  {
+   "key": "advent calender fill.yourself",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 10,
+   "position": 10,
+   "ctr": 0
+  },
+  {
+   "key": "difference between bitty pop and pocket pop",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 9,
+   "position": 9,
+   "ctr": 0
+  },
+  {
+   "key": "national geographic amazing science advent calendar",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 9,
+   "position": 9,
+   "ctr": 0
+  },
+  {
+   "key": "usa postal regulations for mailing christmas cards",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 5,
+   "position": 5,
+   "ctr": 0
+  },
+  {
+   "key": "cardboard refill advent calendar kit",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 7,
+   "position": 7,
+   "ctr": 0
+  },
+  {
+   "key": "black friday advent calendar",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 7,
+   "position": 7,
+   "ctr": 0
+  },
+  {
+   "key": "page a day calendar jan 2027",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 4,
+   "position": 4,
+   "ctr": 0
+  },
+  {
+   "key": "national geographic advent sciene calendar",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 6,
+   "position": 6,
+   "ctr": 0
+  },
+  {
+   "key": "advent calendar no buy prompts for teens",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 6,
+   "position": 6,
+   "ctr": 0
+  },
+  {
+   "key": "advent calendar black friady",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 2,
+   "position": 2,
+   "ctr": 0
+  },
+  {
+   "key": "bucksaw refillable leather journal",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 8,
+   "position": 8,
+   "ctr": 0
+  },
+  {
+   "key": "wjat type.if.paper is best for advent windows",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 2,
+   "position": 2,
+   "ctr": 0
+  },
+  {
+   "key": "cloud slime advent calendar",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 5,
+   "position": 5,
+   "ctr": 0
+  },
+  {
+   "key": "fill own advent calender",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 6,
+   "position": 6,
+   "ctr": 0
+  },
+  {
+   "key": "oh so lovely blog calendars 2027",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 3,
+   "position": 3,
+   "ctr": 0
+  },
+  {
+   "key": "appointment books 2027",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 8,
+   "position": 8,
+   "ctr": 0
+  },
+  {
+   "key": "funk pop advent calendars",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 6,
+   "position": 6,
+   "ctr": 0
+  },
+  {
+   "key": "dogma calendar 2027",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 6,
+   "position": 6,
+   "ctr": 0
+  },
+  {
+   "key": "national geographic amazing science advent calender",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 9,
+   "position": 9,
+   "ctr": 0
+  },
+  {
+   "key": "sonic funko pop advent calendars",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 7,
+   "position": 7,
+   "ctr": 0
+  },
+  {
+   "key": "american golf advent calendar 2026 contents",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 4,
+   "position": 4,
+   "ctr": 0
+  },
+  {
+   "key": "what is the box in the funko pop advent calendaf",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 8,
+   "position": 8,
+   "ctr": 0
+  },
+  {
+   "key": "hotel chocolat advent calendar 2026 hot chocolate",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 3,
+   "position": 3,
+   "ctr": 0
+  },
+  {
+   "key": "slime advent calendars",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 9,
+   "position": 9,
+   "ctr": 0
+  },
+  {
+   "key": "national geographic mega science advent calendar",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 10,
+   "position": 10,
+   "ctr": 0
+  },
+  {
+   "key": "advent calendar black friday",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 2,
+   "position": 2,
+   "ctr": 0
+  },
+  {
+   "key": "funko pop full size advent calendar",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 4,
+   "position": 4,
+   "ctr": 0
+  },
+  {
+   "key": "advent calendar wooden nativity figures",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 10,
+   "position": 10,
    "ctr": 0
   }
  ],

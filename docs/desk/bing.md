@@ -1,14 +1,13 @@
 # Bing Webmaster Tools (generated, do not edit)
 
-Read 2026-12-05T17:58 UTC for https://freshcalendars.com/. Bing's results also appear on Yahoo and DuckDuckGo. Bing's data lags a few days. Source: `scripts/news-bing.mjs`, daily.
+Read 2026-12-06T09:14 UTC for https://freshcalendars.com/. Bing's results also appear on Yahoo and DuckDuckGo. Bing's data lags a few days. Source: `scripts/news-bing.mjs`, daily.
 
 ## Clicks and impressions
 
-Last 7 days with data: 4,976 clicks, 428,602 impressions (the 7 before: 4,287 clicks, 471,164 impressions).
+Last 7 days with data: 4,549 clicks, 415,876 impressions (the 7 before: 4,971 clicks, 459,389 impressions).
 
 | Day | Clicks | Impressions |
 |---|---:|---:|
-| 2026-11-19 | 419 | 88,448 |
 | 2026-11-20 | 481 | 64,732 |
 | 2026-11-21 | 506 | 33,607 |
 | 2026-11-22 | 480 | 39,019 |
@@ -22,6 +21,7 @@ Last 7 days with data: 4,976 clicks, 428,602 impressions (the 7 before: 4,287 cl
 | 2026-11-30 | 707 | 72,549 |
 | 2026-12-01 | 736 | 84,318 |
 | 2026-12-02 | 700 | 67,913 |
+| 2026-12-03 | 676 | 63,947 |
 
 ## Top queries, last 28 days
 
@@ -29,34 +29,34 @@ Last 7 days with data: 4,976 clicks, 428,602 impressions (the 7 before: 4,287 cl
 |---|---:|---:|---:|---:|
 | veterans day 2026 free meals | 23,615 | 469 | 2.0% | 5.0 |
 | home depot black friday 2026 | 12,788 | 24 | 0.2% | 6.4 |
+| winter solstice 2026 | 7,772 | 11 | 0.1% | 6.0 |
 | marine corps birthday 2026 | 6,804 | 9 | 0.1% | 7.0 |
 | cracker barrel thanksgiving 2026 | 6,447 | 32 | 0.5% | 6.3 |
-| winter solstice 2026 | 4,130 | 7 | 0.2% | 6.0 |
-| tractor supply black friday 2026 | 3,332 | 7 | 0.2% | 6.0 |
+| tractor supply black friday 2026 | 6,262 | 8 | 0.1% | 6.5 |
+| walmart black friday 2026 | 4,624 | 4 | 0.1% | 7.0 |
 | free veterans day meals 2026 | 3,021 | 31 | 1.0% | 6.0 |
 | international men's day 2026 | 2,727 | 4 | 0.1% | 5.7 |
 | army navy game 2026 | 2,716 | 36 | 1.3% | 3.6 |
 | operation christmas child 2026 | 2,663 | 18 | 0.7% | 4.0 |
 | cracker barrel thanksgiving | 2,300 | 8 | 0.3% | 5.0 |
+| first sunday of advent 2026 | 2,291 | 20 | 0.9% | 7.0 |
 | veterans day free meals 2026 | 1,897 | 40 | 2.1% | 7.0 |
-| walmart black friday 2026 | 1,806 | 3 | 0.2% | 7.0 |
+| day after thanksgiving | 1,890 | 8 | 0.4% | 4.0 |
+| 2028 calendar | 1,866 | 11 | 0.6% | 7.7 |
+| 2027 calendar with week numbers | 1,770 | 46 | 2.6% | 2.7 |
+| trans-siberian orchestra 2026 schedule | 1,757 | 9 | 0.5% | 3.6 |
 | free meals for veterans 2026 | 1,748 | 21 | 1.2% | 5.0 |
 | is costco open on veterans day | 1,735 | 36 | 2.1% | 3.0 |
 | starbucks holiday menu 2026 | 1,710 | 7 | 0.4% | 6.4 |
+| petsmart black friday 2026 | 1,709 | 8 | 0.5% | 3.0 |
+| dollar general black friday 2026 | 1,708 | 34 | 2.0% | 3.6 |
 | world kindness day 2026 | 1,620 | 4 | 0.2% | 8.0 |
 | veterans day free meals | 1,592 | 34 | 2.1% | 7.0 |
-| first sunday of advent 2026 | 1,394 | 10 | 0.7% | 6.3 |
+| six flags black friday sale 2026 | 1,564 | 9 | 0.6% | 4.0 |
 | royal winter fair 2026 | 1,308 | 3 | 0.2% | 7.7 |
-| 2027 calendar with week numbers | 1,283 | 30 | 2.3% | 2.9 |
+| army-navy game 2026 date | 1,207 | 50 | 4.1% | 2.4 |
 | usmc birthday 2026 | 1,201 | 3 | 0.2% | 6.0 |
 | singles day 2026 | 1,184 | 4 | 0.3% | 6.0 |
-| day after thanksgiving | 1,103 | 5 | 0.5% | 3.3 |
-| nurse practitioner week 2026 | 1,082 | 10 | 0.9% | 3.1 |
-| free meals veterans day 2026 | 990 | 18 | 1.8% | 5.0 |
-| nfl schedule 2026 2027 season | 984 | 18 | 1.8% | 6.4 |
-| trans-siberian orchestra 2026 schedule | 956 | 5 | 0.5% | 4.0 |
-| np week 2026 | 937 | 8 | 0.9% | 3.1 |
-| veterans day 2026 free meals list | 850 | 27 | 3.2% | 4.0 |
 
 ## Opportunities (search desk)
 
@@ -64,24 +64,24 @@ Queries at position 2.5 to 20 with 50+ impressions and a click rate under 3%: th
 
 - "veterans day 2026 free meals": 23,615 impressions at 5.0, 2.0% click rate
 - "home depot black friday 2026": 12,788 impressions at 6.4, 0.2% click rate
+- "winter solstice 2026": 7,772 impressions at 6.0, 0.1% click rate
 - "marine corps birthday 2026": 6,804 impressions at 7.0, 0.1% click rate
 - "cracker barrel thanksgiving 2026": 6,447 impressions at 6.3, 0.5% click rate
-- "winter solstice 2026": 4,130 impressions at 6.0, 0.2% click rate
-- "tractor supply black friday 2026": 3,332 impressions at 6.0, 0.2% click rate
+- "tractor supply black friday 2026": 6,262 impressions at 6.5, 0.1% click rate
+- "walmart black friday 2026": 4,624 impressions at 7.0, 0.1% click rate
 - "free veterans day meals 2026": 3,021 impressions at 6.0, 1.0% click rate
 - "international men's day 2026": 2,727 impressions at 5.7, 0.1% click rate
 - "army navy game 2026": 2,716 impressions at 3.6, 1.3% click rate
 - "operation christmas child 2026": 2,663 impressions at 4.0, 0.7% click rate
 - "cracker barrel thanksgiving": 2,300 impressions at 5.0, 0.3% click rate
+- "first sunday of advent 2026": 2,291 impressions at 7.0, 0.9% click rate
 - "veterans day free meals 2026": 1,897 impressions at 7.0, 2.1% click rate
-- "walmart black friday 2026": 1,806 impressions at 7.0, 0.2% click rate
+- "day after thanksgiving": 1,890 impressions at 4.0, 0.4% click rate
+- "2028 calendar": 1,866 impressions at 7.7, 0.6% click rate
+- "2027 calendar with week numbers": 1,770 impressions at 2.7, 2.6% click rate
+- "trans-siberian orchestra 2026 schedule": 1,757 impressions at 3.6, 0.5% click rate
 - "free meals for veterans 2026": 1,748 impressions at 5.0, 1.2% click rate
 - "is costco open on veterans day": 1,735 impressions at 3.0, 2.1% click rate
-- "starbucks holiday menu 2026": 1,710 impressions at 6.4, 0.4% click rate
-- "world kindness day 2026": 1,620 impressions at 8.0, 0.2% click rate
-- "veterans day free meals": 1,592 impressions at 7.0, 2.1% click rate
-- "first sunday of advent 2026": 1,394 impressions at 6.3, 0.7% click rate
-- "royal winter fair 2026": 1,308 impressions at 7.7, 0.2% click rate
 
 ## Top pages, last 28 days
 
@@ -115,5 +115,5 @@ Queries at position 2.5 to 20 with 50+ impressions and a click rate under 3%: th
 
 ## Crawl and index
 
-Latest day 2026-12-03: 9,977 pages crawled, 72 crawl errors, 5,493 pages in the index, 600 inbound links, 184 blocked by robots.txt.
+Latest day 2026-12-05: 9,749 pages crawled, 53 crawl errors, 5,797 pages in the index, 642 inbound links, 223 blocked by robots.txt.
 
