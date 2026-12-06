@@ -827,6 +827,8 @@ export const PUZZLE_HEROES: [string, string, string, string, string, string, str
   ["contexto-answer-hints-december-10-2026-1544", "contexto", "#0f172a", "#fde68a", "Contexto #1544 · Thu., Dec. 10, 2026", "Contexto hints", "Close words and hints first, the secret word only at the end.", "contexto-december-10-a"],
   ["nyt-letter-boxed-answer-hints-december-8-2026", "letterboxed", "#3d1f1a", "#fde68a", "Letter Boxed · Tue., Dec. 8, 2026", "Letter Boxed hints", "Starting letters and word lengths first, the answer at the end.", "nyt-letter-boxed-december-8-a"],
   ["nyt-letter-boxed-answer-hints-december-9-2026", "letterboxed", "#3d1f1a", "#86efac", "Letter Boxed · Wed., Dec. 9, 2026", "Letter Boxed hints", "Starting letters and word lengths first, the answer at the end.", "nyt-letter-boxed-december-9-a"],
+  ["nyt-mini-crossword-answers-december-6-2026", "mini", "#13261f", "#f9a8d4", "NYT Mini · Sun., Dec. 6, 2026", "NYT Mini answers", "A hint for every clue first, the full grid at the end.", "nyt-mini-december-6-a"],
+  ["nyt-midi-crossword-answers-december-6-2026", "midi", "#2a1530", "#93c5fd", "NYT Midi · Sun., Dec. 6, 2026", "NYT Midi answers", "A hint for every clue and the theme first, the full grid at the end.", "nyt-midi-december-6-a"],
 ];
 
 export async function buildHeroes5(only?: string): Promise<void> {
