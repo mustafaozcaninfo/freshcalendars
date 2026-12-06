@@ -111,7 +111,7 @@ internalLinks:
     label: "When is Boxing Day in the UK?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [tesco-christmas-opening-hours-2026-boxing-day, uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, mands-christmas-opening-hours-2026-boxing-day]
+related: [trafford-centre-christmas-opening-hours-2026-boxing-day, uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, meadowhall-christmas-opening-hours-2026-boxing-day]
 downloads:
   - group: "Co-op Christmas Hours 2026-27 printables"
     title: "Co-op Christmas Hours 2026-27: Dec. 24 to Jan. 4"
