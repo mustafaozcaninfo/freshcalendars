@@ -829,6 +829,13 @@ export const PUZZLE_HEROES: [string, string, string, string, string, string, str
   ["nyt-letter-boxed-answer-hints-december-9-2026", "letterboxed", "#3d1f1a", "#86efac", "Letter Boxed · Wed., Dec. 9, 2026", "Letter Boxed hints", "Starting letters and word lengths first, the answer at the end.", "nyt-letter-boxed-december-9-a"],
   ["nyt-mini-crossword-answers-december-6-2026", "mini", "#13261f", "#f9a8d4", "NYT Mini · Sun., Dec. 6, 2026", "NYT Mini answers", "A hint for every clue first, the full grid at the end.", "nyt-mini-december-6-a"],
   ["nyt-midi-crossword-answers-december-6-2026", "midi", "#2a1530", "#93c5fd", "NYT Midi · Sun., Dec. 6, 2026", "NYT Midi answers", "A hint for every clue and the theme first, the full grid at the end.", "nyt-midi-december-6-a"],
+  ["wordle-hint-answer-today-december-18-2026-2008", "wordle", "#121213", "#fca5a5", "Wordle #2008 · Fri., Dec. 18, 2026", "Wordle hints today", "Clues from gentle to strong, the answer only at the end.", "wordle-december-18-c"],
+  ["nyt-connections-hints-answers-december-18-2026-1286", "connections", "#1e1a3a", "#86efac", "Connections #1286 · Fri., Dec. 18, 2026", "Connections hints", "Two hints for every group first, answers only at the end.", "nyt-connections-december-18-a"],
+  ["nyt-strands-hints-answers-december-18-2026-1020", "strands", "#0f2f3a", "#fdba74", "Strands #1020 · Fri., Dec. 18, 2026", "Strands hints today", "Spangram and theme-word hints first, answers at the end.", "nyt-strands-december-18-a"],
+  ["nyt-pips-hints-answers-december-18-2026", "pips", "#1e293b", "#f9a8d4", "Pips · Fri., Dec. 18, 2026", "Pips hints today", "Hints for Easy, Medium and Hard, placements at the end.", "nyt-pips-december-18-a"],
+  ["nyt-spelling-bee-hints-answers-december-18-2026", "bee", "#1c1917", "#fde68a", "Spelling Bee · Fri., Dec. 18, 2026", "Spelling Bee hints", "Hint grid and two-letter list first, the word list at the end.", "nyt-bee-december-18-a"],
+  ["nyt-letter-boxed-answer-hints-december-10-2026", "letterboxed", "#3d1f1a", "#93c5fd", "Letter Boxed · Thu., Dec. 10, 2026", "Letter Boxed hints", "Starting letters and word lengths first, the answer at the end.", "nyt-letter-boxed-december-10-a"],
+  ["contexto-answer-hints-december-11-2026-1545", "contexto", "#0f172a", "#f9a8d4", "Contexto #1545 · Fri., Dec. 11, 2026", "Contexto hints", "Close words and hints first, the secret word only at the end.", "contexto-december-11-a"],
 ];
 
 export async function buildHeroes5(only?: string): Promise<void> {
