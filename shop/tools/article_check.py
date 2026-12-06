@@ -13,6 +13,7 @@ image_query, published_at (optional, ISO with offset). See the shop-article skil
 Reads the catalog from .cache/shop/audit/products-now.json (run fetchall.py first) and the
 registry from shop/articles/registry.json. Stdlib only.
 """
+import time
 import datetime as dt, html, json, os, re, statistics, sys
 from pathlib import Path
 
@@ -68,7 +69,9 @@ def sync():
     while True:
         s, d = call('GET', f'articles?per_page=50&page={page}')
         for a in d.get('data', []):
-            s2, f = call('GET', f"articles/{a['id']}"); f = f['data']
+            s2, f = call('GET', f"articles/{a['id']}")
+            if s2 == 429: time.sleep(25); s2, f = call('GET', f"articles/{a['id']}")   # 60 requests a minute, shared
+            f = f['data']
             c = f.get('content') or ''
             (CORPUS / f"{f['slug']}.html").write_text(c)
             r = reg.get(f['slug'], {'slug': f['slug'], 'type': 'legacy', 'primary_query': f['title'].lower(), 'cluster': f['slug']})
