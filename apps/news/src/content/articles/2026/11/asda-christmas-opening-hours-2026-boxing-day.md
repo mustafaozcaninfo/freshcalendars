@@ -120,7 +120,7 @@ internalLinks:
     label: "When is Christmas Day?"
   - href: "/when-is/new-years-day/"
     label: "When is New Year's Day?"
-related: [tesco-christmas-opening-hours-2026-boxing-day, sainsburys-christmas-opening-hours-2026-boxing-day, lidl-christmas-opening-hours-2026-boxing-day]
+related: [tesco-christmas-opening-hours-2026-boxing-day, sainsburys-christmas-opening-hours-2026-boxing-day, trafford-centre-christmas-opening-hours-2026-boxing-day]
 downloads:
   - group: "Asda Christmas Hours 2026-27 printables"
     title: "Asda Christmas Hours 2026-27: Dec. 24 to Jan. 4"
