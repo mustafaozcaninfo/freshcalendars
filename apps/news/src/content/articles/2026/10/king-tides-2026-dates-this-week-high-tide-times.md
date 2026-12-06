@@ -1,17 +1,17 @@
 ---
 title: "King Tides Schedule 2026: California Nov. 24-26, Dec. 23-25"
-description: "The 2026 California king tides schedule: Nov. 24-26, Dec. 23-25 and Jan. 21-22, 2027. San Francisco's high tide is predicted at 7.03 feet on Nov. 25."
+description: "California's next king tides are Dec. 23-25, 2026, then Jan. 21-22, 2027. San Francisco's high on Dec. 24 is predicted at 7.23 feet at 10:37 a.m."
 type: news
 publishedAt: "2026-10-27T07:45:00-04:00"
-updatedAt: "2026-11-14T15:12:00-05:00"
+updatedAt: "2026-12-06T11:31:00-05:00"
 authors: [jessica-hartwell]
 category: sky-events
 keywords: ["king tides 2026", "king tide dates 2026", "king tides this week", "California king tides November 2026", "when are king tides"]
 hero:
   src: ../../../../assets/news/king-tides-2026-dates-this-week-high-tide-times/king-tides-2026-dates-this-week-high-tide-times.webp
-  alt: "King tides 2026: street flooding in Miami at high tide during king tides, with a card showing the Nov. 24-26 California king tide dates"
+  alt: "King tides 2026: street flooding in Miami at high tide during king tides, with a card showing the Dec. 23-25 California king tide dates"
   title: "King Tides 2026"
-  caption: "File photo: tidal flooding at high tide during king tides in Miami. California's 2026 king tide dates are Nov. 24-26, Dec. 23-25 and Jan. 21-22, 2027."
+  caption: "File photo: tidal flooding at high tide during king tides in Miami. California's 2026-27 king tide dates are Nov. 24-26 (past), Dec. 23-25 and Jan. 21-22, 2027."
   credit: "Photo: B137 / Wikimedia Commons, cropped, edited"
   license:
     name: "CC0 1.0"
@@ -20,21 +20,23 @@ hero:
     author: "B137"
     authorUrl: "https://commons.wikimedia.org/wiki/User:B137"
 summary:
-  - "The California Coastal Commission lists the 2026-27 king tide dates as Nov. 24-26, Dec. 23-25 and Jan. 21-22, 2027."
-  - "National Oceanic and Atmospheric Administration (NOAA) predicts San Francisco's Nov. 24-26 highs at 6.94 to 7.03 feet, and its Dec. 24 high at 7.23 feet, all above the 6.67 feet of Oct. 28."
+  - "The next California king tides are Dec. 23-25, 2026, and Jan. 21-22, 2027, per the California Coastal Commission; the Nov. 24-26 window has passed."
+  - "National Oceanic and Atmospheric Administration (NOAA) predicts San Francisco's Dec. 24 high at 7.23 feet at 10:37 a.m., above the 6.67 feet of Oct. 28. On Nov. 24 the observed peak was 8.23 feet."
   - "San Francisco's highest predicted tide from Oct. 27 to 29, 2026 was 6.67 feet at 12:56 p.m. Pacific Daylight Time (PDT) on Wednesday, Oct. 28, per NOAA predictions."
   - "On Wednesday, Oct. 28, 2026, the National Weather Service (NWS) had coastal flood warnings from Miami-Dade County to coastal Georgia and advisories in the Carolinas, Texas and California."
 faq:
   - q: "When are king tides in 2026?"
-    a: "The California Coastal Commission's King Tides Project lists Nov. 24-26 and Dec. 23-25, 2026, and Jan. 21-22, 2027 for the whole state. Northern California locations may also include Dec. 22, Jan. 20 and Jan. 23."
+    a: "The next statewide king tides are Dec. 23-25, 2026, and Jan. 21-22, 2027, per the California Coastal Commission's King Tides Project. The Nov. 24-26 window has passed. Northern California locations may also include Dec. 22, Jan. 20 and Jan. 23."
   - q: "Were the Oct. 26-29 tides king tides?"
     a: "The Coastal Commission's list does not include Oct. 26-29. Those tides followed the Oct. 26 full moon and were the highest predicted at San Francisco in the Oct. 27-29 NOAA data, but the official king tide dates come later."
   - q: "What is a king tide?"
     a: "NOAA's Ocean Service calls a king tide a non-scientific term people often use to describe exceptionally high tides."
   - q: "Do tide predictions include storms?"
     a: "No. The Coastal Commission says its king tide dates come from predicted astronomical tides, which do not include storm surges or El Nino impacts. The page also says that this winter El Nino and Kelvin waves may cause actual water heights to exceed tide predictions. NOAA's predictions do not include weather."
-  - q: "Is the third king tide day Thanksgiving?"
-    a: "Yes. Thanksgiving is Thursday, Nov. 26, 2026, the last of the three California king tide days in November."
+  - q: "Was the third November king tide day Thanksgiving?"
+    a: "Yes. Thanksgiving was Thursday, Nov. 26, 2026, the last of the three California king tide days in November. The next window, Dec. 23-25, includes Christmas Day."
+  - q: "How do you submit king tide photos?"
+    a: "The Coastal Commission says you can upload photos with a web browser or the Survey123 app, taken as near to high tide as you can, ideally within a half hour of it."
 sources:
   - title: "Active alerts: coastal flood warnings and advisories (api.weather.gov)"
     url: "https://www.weather.gov/alerts"
@@ -47,7 +49,15 @@ sources:
   - title: "California King Tides Project"
     url: "https://www.coastal.ca.gov/KingTides/"
     publisher: "California Coastal Commission"
-    date: "2026-11-14"
+    date: "2026-12-06"
+  - title: "How to participate in the California King Tides Project"
+    url: "https://www.coastal.ca.gov/KingTides/participate.html"
+    publisher: "California Coastal Commission"
+    date: "2026-12-06"
+  - title: "San Francisco (station 9414290): observed water level, Nov. 24, 2026"
+    url: "https://tidesandcurrents.noaa.gov/waterlevels.html?id=9414290"
+    publisher: "NOAA Tides & Currents"
+    date: "2026-12-06"
   - title: "What is a King Tide?"
     url: "https://oceanservice.noaa.gov/facts/kingtide.html"
     publisher: "NOAA National Ocean Service"
@@ -64,29 +74,25 @@ sources:
     url: "https://aa.usno.navy.mil/data/MoonPhases"
     publisher: "U.S. Naval Observatory, Astronomical Applications Department"
 internalLinks:
-  - href: "/november-calendars.html"
-    label: "November 2026 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
+  - href: "/january-calendars.html"
+    label: "January 2027 printable calendar"
 related: [supermoon-2026-beaver-moon-cold-moon-geminids-solstice, november-2026-meteor-showers-taurids-leonids, el-nino-update-november-12-noaa-winter-outlook-november-19-2026]
 assets:
   overlay: true
-  kicker: "King Tides 2026 · Nov. 24-26"
-  date: "2026-11-24"
-  card: { top: "California king tides", big: "Nov. 24-26", bottom: "Then Dec. 23-25 and Jan. 21-22" }
+  kicker: "King Tides 2026 · Dec. 23-25"
+  date: "2026-12-23"
+  card: { top: "California king tides", big: "Dec. 23-25", bottom: "Then Jan. 21-22, 2027" }
   printable:
     noKit: "printable predates the kits; a silent update keeps its layout and changes the facts only"
     slug: king-tides-2026-27-california-dates-high-tide-times
     group: king-tides-2026
     title: "King Tides 2026-27: California Dates and High Tide Times"
-    subtitle: "Official California king tide days with NOAA predicted highs at San Francisco and Seattle, feet above MLLW"
+    subtitle: "Next official California king tide days with NOAA predicted highs at San Francisco and Seattle, feet above MLLW"
     columns: ["Date", "High tide (feet above MLLW)"]
     layout: list
     rows:
-      - ["Sun., Nov. 22, 2026", "King Tides Walk and litter clean-up, Alviso, 9:30 a.m.-noon"]
-      - ["Tue., Nov. 24, 2026", "SF 6.94 ft at 10:05 a.m. PST; Seattle 11.93 ft at 5:08 a.m."]
-      - ["Wed., Nov. 25, 2026", "SF 7.03 ft at 10:49 a.m. PST; Seattle 12.44 ft at 5:57 a.m."]
-      - ["Thu., Nov. 26, 2026", "SF 6.95 ft at 11:38 a.m. PST; Seattle 12.67 ft at 6:48 a.m."]
       - ["Wed., Dec. 23, 2026", "SF 7.19 ft at 9:46 a.m. PST; Seattle 12.26 ft at 5:13 a.m."]
       - ["Thu., Dec. 24, 2026", "SF 7.23 ft at 10:37 a.m. PST; Seattle 12.70 ft at 5:58 a.m."]
       - ["Fri., Dec. 25, 2026", "SF 7.08 ft at 11:30 a.m. PST; Seattle 12.93 ft at 6:40 a.m."]
@@ -107,30 +113,30 @@ downloads:
 draft: false
 ---
 
-**The next California king tides are Tuesday, Nov. 24 to Thursday, Nov. 26, 2026, according to the California Coastal Commission's King Tides Project, and National Oceanic and Atmospheric Administration (NOAA) predictions put San Francisco's highest at 7.03 feet at 10:49 a.m. Pacific Standard Time (PST) on Wednesday, Nov. 25.** Two more windows follow: Dec. 23-25, 2026, and Jan. 21-22, 2027.
+**The next California king tides are Wednesday, Dec. 23 to Friday, Dec. 25, 2026, according to the California Coastal Commission's King Tides Project, and National Oceanic and Atmospheric Administration (NOAA) predictions put San Francisco's highest at 7.23 feet at 10:37 a.m. Pacific Standard Time (PST) on Thursday, Dec. 24.** One more window follows: Thursday, Jan. 21 to Friday, Jan. 22, 2027. The Nov. 24-26 window has passed; NOAA's observed water level at San Francisco peaked at 8.23 feet above Mean Lower Low Water (MLLW) at 10:06 a.m. PST on Tuesday, Nov. 24, about 1.3 feet above the 6.94 feet predicted for 10:05 a.m.
 
 ## When are the official California king tides?
 
-The California Coastal Commission lists these statewide dates: Nov. 24-26, 2026, Dec. 23-25, 2026, and Jan. 21-22, 2027. Northern California locations may also include Dec. 22, Jan. 20 and Jan. 23. The third November day, Thursday, Nov. 26, is Thanksgiving Day.
+The California Coastal Commission lists these statewide dates: Nov. 24-26, 2026, Dec. 23-25, 2026, and Jan. 21-22, 2027. Northern California locations may also include Dec. 22, Jan. 20 and Jan. 23; NOAA predicts San Francisco highs of 7.01 feet at 8:56 a.m. on Dec. 22, 6.96 feet at 8:44 a.m. on Jan. 20 and 6.84 feet at 11:26 a.m. on Jan. 23. The third November day, Thursday, Nov. 26, was Thanksgiving Day, and Dec. 25 is Christmas Day.
 
 The Commission says it picks the dates from the highest predicted astronomical tides for California. NOAA says higher than normal tides typically occur during a new or full moon and when the moon is at its closest point to Earth, called perigee. Our comparison of the Commission's dates with the U.S. Naval Observatory (USNO) phases data, which is in Coordinated Universal Time (UTC): the full moons fall on Nov. 24 (14:53 UTC, 9:53 a.m. Eastern Standard Time, EST), Dec. 24 (01:28 UTC, which is 8:28 p.m. EST on Wednesday, Dec. 23) and Jan. 22, 2027 (12:17 UTC, 7:17 a.m. EST). Each of the three king tide windows includes one of those full-moon dates.
 
 ## How high are the king tides compared with Oct. 28?
 
-NOAA predictions for San Francisco and Seattle on the official days, in feet above Mean Lower Low Water (MLLW). Times from Nov. 1 are PST, because clocks fell back on Nov. 1. Each cell shows the day's higher high tide.
+NOAA predictions for San Francisco and Seattle on the official days, with the November days last, in feet above MLLW. Times from Nov. 1 are PST, because clocks fell back on Nov. 1. Each cell shows the day's higher high tide.
 
 | Day | San Francisco | Seattle |
 |---|---|---|
-| Tue., Nov. 24, 2026 | 6.94 ft, 10:05 a.m. | 11.93 ft, 5:08 a.m. |
-| Wed., Nov. 25, 2026 | 7.03 ft, 10:49 a.m. | 12.44 ft, 5:57 a.m. |
-| Thu., Nov. 26, 2026 | 6.95 ft, 11:38 a.m. | 12.67 ft, 6:48 a.m. |
 | Wed., Dec. 23, 2026 | 7.19 ft, 9:46 a.m. | 12.26 ft, 5:13 a.m. |
 | Thu., Dec. 24, 2026 | 7.23 ft, 10:37 a.m. | 12.70 ft, 5:58 a.m. |
 | Fri., Dec. 25, 2026 | 7.08 ft, 11:30 a.m. | 12.93 ft, 6:40 a.m. |
 | Thu., Jan. 21, 2027 | 7.11 ft, 9:39 a.m. | 12.26 ft, 5:03 a.m. |
 | Fri., Jan. 22, 2027 | 7.09 ft, 10:33 a.m. | 12.64 ft, 5:37 a.m. |
+| Tue., Nov. 24, 2026 (past) | 6.94 ft, 10:05 a.m. | 11.93 ft, 5:08 a.m. |
+| Wed., Nov. 25, 2026 (past) | 7.03 ft, 10:49 a.m. | 12.44 ft, 5:57 a.m. |
+| Thu., Nov. 26, 2026 (past) | 6.95 ft, 11:38 a.m. | 12.67 ft, 6:48 a.m. |
 
-At San Francisco, the highest of these days is Dec. 24 at 7.23 feet, 0.56 foot above the 6.67 feet predicted for Oct. 28. Every official San Francisco day is above the Oct. 28 peak. Seattle is different: its Nov. 24 high of 11.93 feet is below the 12.00 feet predicted for Oct. 28. These Seattle numbers are NOAA predictions on California's dates; we could not confirm an official Washington or Oregon king tide list for 2026-27.
+At San Francisco, the highest of these days is Dec. 24 at 7.23 feet, 0.56 foot above the 6.67 feet predicted for Oct. 28. Every official San Francisco day is above the Oct. 28 peak. Seattle is different: its Nov. 24 predicted high of 11.93 feet is below the 12.00 feet predicted for Oct. 28. These Seattle numbers are NOAA predictions on California's dates; we could not confirm an official Washington or Oregon king tide list for 2026-27.
 
 ## The Oct. 27-29 high tides, for comparison
 
@@ -189,17 +195,20 @@ No. The Coastal Commission says its dates are based on predicted astronomical ti
 
 ## Where can you watch king tides in California?
 
-The Commission asks the public to photograph king tides, because the photos help show how high water affects the coast and how sea level rise is changing the shoreline. Its page lists nine community events from Nov. 14, 2026 to Jan. 23, 2027. The Nov. 14 "Rising Tides" event in San Francisco has taken place; events still ahead include:
+The Commission asks the public to photograph king tides, because the photos help show how high water affects the coast and how sea level rise is changing the shoreline. You can upload photos with a web browser or the Survey123 app, taken as near to high tide as you can, ideally within a half hour of it. Its [photo map](https://arcg.is/1y4Tj90) shows submissions.
+
+The page listed 16 community events from Nov. 14, 2026 to Jan. 23, 2027 as of Dec. 6, and says events will be posted throughout the season. The ten November events have taken place. Events still ahead:
 
 | Date | Event | Place | Time |
 |---|---|---|---|
-| Sun., Nov. 22, 2026 | King Tides Walk and litter clean-up | Don Edwards San Francisco Bay National Wildlife Refuge Environmental Education Center, Alviso | 9:30 a.m.-noon |
-| Tue., Nov. 24, 2026 | King Tides Walk | Don Edwards San Francisco Bay National Wildlife Refuge, Ravenswood Unit, Menlo Park | 10:30-11:30 a.m. |
-| Tue., Nov. 24, 2026 | King Tides at Famosa Slough | Famosa Slough, San Diego | 8:30-10:30 a.m. |
-| Wed., Nov. 25, 2026 | King Tide Hike | Tijuana River National Estuarine Research Reserve, Imperial Beach | 9-11 a.m. |
-| Sat., Jan. 23, 2027 | King Tides at the Baylands | Palo Alto Baylands | 11:30 a.m.-1:30 p.m. |
+| Wed., Dec. 23, 2026 | King Tide Observation (Stewards of the Coast and Redwoods, California State Parks) | Shell Beach, Sonoma County | 8:30-9:30 a.m. |
+| Thu., Dec. 24, 2026 | King tide event (Golden Gate Bird Alliance) | Heron's Head Park, San Francisco | 10:15 a.m.-12:30 p.m. |
+| Thu., Dec. 24, 2026 | King tide event (Friends of the Arcata Marsh) | Arcata Marsh | 11:15 a.m. |
+| Sat., Jan. 23, 2027 | King Tides Tour (Wholly H2O) | Aquatic Park, Berkeley | 11:30 a.m.-12:30 p.m. |
+| Sat., Jan. 23, 2027 | King Tides at the Baylands (Environmental Volunteers) | EcoCenter, Palo Alto Baylands | 11:30 a.m.-1:30 p.m. |
+| Sat., Jan. 23, 2027 | King tide event (Pacific Grove Museum of Natural History) | Lovers Point, Pacific Grove | 10-11 a.m. |
 
-Mark the days on our [November 2026 printable calendar](/november-calendars.html) and [December 2026 printable calendar](/december-calendars.html), and print the one-page list below.
+Mark the days on our [December 2026 printable calendar](/december-calendars.html) and [January 2027 printable calendar](/january-calendars.html), and print the one-page list below.
 
 ## Which full moons line up with the king tides?
 
