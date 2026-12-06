@@ -776,6 +776,8 @@ What it shows: we are linked where the question names a narrow kind that we have
 
 ### Dec. 6: open jobs when the usage limit hit (resume from here)
 
+**Superseded the same day by `HANDOFF.md`**: the working files of both jobs now live in `batches/rev2/` and `batches/b8/` (scripts, ids and our own text; listing text is rebuilt, never committed), and the six unfinished gift categories (253 to 258) are disabled until their products are published.
+
 - **Done and live:** Brownline pad in the tear-off guide; sibling blocks rewritten on 1,676 pages (`tools/relink.py`, five live pages checked, no link to a hidden product); `PLAYBOOK.md` and `briefs/`.
 - **Reviews (Fresh Calendars Score) for 1,444 unscored planners, calendars and journals:** `.cache/shop/rev2/` (`TASK.md`, `check.py`, `in00` to `in37`). Run `ls out*.json` to see which are written; start a Sonnet writer for each missing `outNN.json`, then `python3 .cache/shop/rev2/check.py` (writes `final.json` with scores), then the approval file. **Nothing is published until Jessica Hartwell approves**; 251 products come from categories new to the method (flag `new_cat`). Clocks and digital calendars need a new type in `ratings/METHODS.md` first.
 - **Batch 8, Christmas gifts:** 169 products picked by sales rank (`.cache/shop/b8/pull.py`, `filter.py`), six categories created (ids 253 to 258 under 206), import started. Next: `fetch.py` (writes `products.json` and `inNN.json`), Sonnet writers with `b8/TASK.md` and `precheck.py`, `product_apply.py .cache/shop/b8 --apply`, `b8/post.py .cache/shop/b8`, category tops (`briefs/category-page.md`), `tools/relink.py --apply`, three gift guides. The new categories are enabled and still empty or unwritten: finish or disable them.

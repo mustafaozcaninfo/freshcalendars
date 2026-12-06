@@ -29,6 +29,10 @@ _last = [0.0]
 
 
 def _creds():
+    # A remote session has no key file: it gets the two values as secrets in its environment.
+    e = os.environ
+    if e.get('AMAZON_CREATORS_ID') and e.get('AMAZON_CREATORS_SECRET'):
+        return e['AMAZON_CREATORS_ID'].strip(), e['AMAZON_CREATORS_SECRET'].strip(), e.get('AMAZON_CREATORS_VERSION', 'v3.1').strip().lstrip('v')
     c = dict(l.strip().split('=', 1) for l in open(KEYFILE) if '=' in l)
     return c['id'], c['secret'], c.get('version', 'v3.1').lstrip('v')
 
