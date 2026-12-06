@@ -90,7 +90,7 @@ downloads:
     pdf: "/news/downloads/new-years-eve-2026-canada/new-years-eve-2026-canada-fireworks-watch-guide-a4.pdf"
     png: "/news/downloads/new-years-eve-2026-canada/new-years-eve-2026-canada-fireworks-watch-guide-a4.png"
     pages: 1
-related: [london-new-years-eve-fireworks-2026-tickets-times-closures, saq-holiday-hours-2026, niagara-falls-winter-festival-of-lights-2026-27-fireworks-schedule]
+related: [london-new-years-eve-fireworks-2026-tickets-times-closures, is-go-transit-free-new-years-eve-2026-last-trains-union-station, niagara-falls-winter-festival-of-lights-2026-27-fireworks-schedule]
 assets:
   overlay: true
   kicker: "New Year's Eve, Thu., Dec. 31, 2026"
