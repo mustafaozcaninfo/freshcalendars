@@ -3,7 +3,7 @@ title: "Planets in December 2026: Geminids Dec. 13-14, Solstice Dec. 21"
 description: "Planets visible in December 2026: Venus rises about 3:24 a.m. EST in New York on Dec. 15; Jupiter and Mars rise before midnight. Day-by-day sky table."
 type: explainer
 publishedAt: "2026-10-31T10:30:00-04:00"
-updatedAt: "2026-11-16T09:25:00-05:00"
+updatedAt: "2026-12-05T19:20:00-05:00"
 authors: [jessica-hartwell]
 category: sky-events
 keywords: ["planets visible December 2026", "night sky December 2026", "December 2026 sky calendar", "Geminids 2026", "Moon and Jupiter December 2026"]
@@ -51,7 +51,7 @@ summary:
   - "Venus rises about 3:24 a.m. Eastern Standard Time (EST) in New York on Dec. 15, 2026, and Jupiter and Mars rise before midnight."
   - "The waning gibbous Moon passes about 1.4° from Jupiter on Sunday, Dec. 27, and about 4.7° from Mars on Monday, Dec. 28."
   - "The Geminids peak the night of Dec. 13-14, and the December solstice is Monday, Dec. 21, at 3:50 p.m. EST."
-  - "NASA has not yet published its December 2026 skywatching guide, so we computed the planet events from NASA Jet Propulsion Laboratory (JPL) Horizons data."
+  - "NASA's Dec. 1 \"What's Up\" guide gives the Geminid peak night, Jupiter and Mars low in the east, the solstice and a Dec. 23 supermoon; our planet times are computed from NASA Jet Propulsion Laboratory (JPL) Horizons data."
 faq:
   - q: "Which planets can I see in December 2026?"
     a: "Venus before sunrise, Jupiter and Mars late at night and in the morning, and Saturn in the evening. Mercury is lost in the Sun's glare, and Uranus and Neptune need binoculars or a telescope."
@@ -81,10 +81,10 @@ sources:
     url: "https://www.amsmeteors.org/calendar/"
     publisher: "American Meteor Society"
     date: "2026-11-16"
-  - title: "What's Up: skywatching tips from NASA"
-    url: "https://science.nasa.gov/skywatching/whats-up/"
+  - title: "What's Up: December 2026 Skywatching Tips from NASA"
+    url: "https://science.nasa.gov/skywatching/whats-up-december-2026-skywatching-tips-from-nasa/"
     publisher: "NASA"
-    date: "2026-11-16"
+    date: "2026-12-01"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -111,7 +111,7 @@ downloads:
 draft: false
 ---
 
-**The Moon passes about 1.4° from Jupiter on Sunday, Dec. 27, 2026, the Geminid meteor shower peaks the night of Dec. 13-14 and the December solstice arrives on Monday, Dec. 21 at 3:50 p.m. Eastern Standard Time (EST)**, according to the U.S. Naval Observatory (USNO) and our night sky calendar computed from NASA Jet Propulsion Laboratory (JPL) Horizons data. NASA's "What's Up" guide for December 2026 was not online as of Nov. 16, so we calculated the planet events ourselves and took the Moon phases and the solstice from the USNO.
+**The Moon passes about 1.4° from Jupiter on Sunday, Dec. 27, 2026, the Geminid meteor shower peaks the night of Dec. 13-14 and the December solstice arrives on Monday, Dec. 21 at 3:50 p.m. Eastern Standard Time (EST)**, according to the U.S. Naval Observatory (USNO) and our night sky calendar computed from NASA Jet Propulsion Laboratory (JPL) Horizons data. NASA's Dec. 1 "What's Up" guide gives the Geminid peak night as Dec. 13-14, Jupiter and Mars stacked low in the east, the solstice on Dec. 21 and a supermoon on Dec. 23. It gives no times, so we calculated the planet events ourselves and took the Moon phases and the solstice from the USNO.
 
 All times are Eastern Standard Time. Print the same dates on one page with the [December 2026 night sky calendar printable](#downloads).
 
@@ -127,7 +127,7 @@ All times are Eastern Standard Time. Print the same dates on one page with the [
 | Thu., Dec. 17 | Moon and Neptune | About noon; binoculars or a telescope only (magnitude 7.9) | About 4.6° |
 | Mon., Dec. 21 | December solstice | 3:50 p.m. EST (20:50 UT) | Shortest day in the Northern Hemisphere |
 | Mon., Dec. 21 to Tue., Dec. 22 | Ursids peak | Before dawn | About 5 to 10 per hour; 89% Moon |
-| Wed., Dec. 23 | Full Moon (Cold Moon) | 8:28 p.m. EST (01:28 UT on Dec. 24) | Moon phase |
+| Wed., Dec. 23 | Full Moon (Cold Moon), a supermoon per NASA | 8:28 p.m. EST (01:28 UT on Dec. 24); NASA says look east around sunset | Moon phase |
 | Sun., Dec. 27 | Moon and Jupiter | About 11:30 a.m.; look before sunrise, when the gap is about 4.1° at 5 a.m. | About 1.4° |
 | Mon., Dec. 28 | Moon and Mars | About 8:30 a.m.; look before sunrise, when the gap is about 5.1° at 5 a.m. | About 4.7° |
 | Wed., Dec. 30 | Last quarter Moon | 1:59 p.m. EST (18:59 UT) | Moon phase |
@@ -161,14 +161,14 @@ Uranus (magnitude 5.6) and Neptune (magnitude 7.9) are evening planets. Uranus i
 
 The Geminid meteor shower is active from Dec. 4 to Dec. 17 and peaks the night of Sunday, Dec. 13 into Monday, Dec. 14, 2026, according to the American Meteor Society (AMS). The AMS says the Geminids are usually the strongest meteor shower of the year and the one major shower with good activity before midnight. The Moon is a thin waxing crescent, 15% illuminated, that night, five days after the Dec. 8 new moon in the U.S. Naval Observatory table.
 
-The AMS says the constellation Gemini is well placed from about 10 p.m. local time, so that is when to start watching. Our [Cold Moon, Geminids and solstice guide](/news/supermoon-2026-beaver-moon-cold-moon-geminids-solstice/) has the viewing tips and the full list of December sky events.
+The AMS says the constellation Gemini is well placed from about 10 p.m. local time, so that is when to start watching. NASA suggests looking east around 11:30 p.m. on Dec. 13 to see Geminids radiating from Gemini, and says the crescent Moon sets early in the evening, leaving dark skies. Our [Cold Moon, Geminids and solstice guide](/news/supermoon-2026-beaver-moon-cold-moon-geminids-solstice/) has the viewing tips and the full list of December sky events.
 
 The Ursid meteor shower is active from Dec. 17 to Dec. 26 and peaks the night of Dec. 21-22, the AMS says. Observers normally see 5 to 10 Ursids per hour in the hours before dawn, with occasional outbursts above 25 per hour. The Moon is 89% illuminated that night, so the AMS expects significant interference while it is above the horizon.
 
 ## What time is the December 2026 solstice?
 
-The December solstice falls on Monday, Dec. 21, 2026, at 3:50 p.m. EST (20:50 UT), the USNO says. For sunset times and the length of the day, see our [winter solstice guide](/news/winter-solstice-2026-december-21-shortest-day-sunset-times/). The Cold Moon is full two days later, at 8:28 p.m. EST on Wednesday, Dec. 23, by the same USNO table.
+The December solstice falls on Monday, Dec. 21, 2026, at 3:50 p.m. EST (20:50 UT), the USNO says. For sunset times and the length of the day, see our [winter solstice guide](/news/winter-solstice-2026-december-21-shortest-day-sunset-times/). The Cold Moon is full two days later, at 8:28 p.m. EST on Wednesday, Dec. 23, by the same USNO table. NASA calls that full Moon a supermoon, meaning a full Moon near the closest part of its orbit, and says to look east around sunset.
 
 ## Where do these times come from?
 
-NASA's skywatching series, "What's Up," had not posted a December 2026 edition as of Nov. 16, 2026. We did not copy another site. We computed positions with Astronomy Engine, checked them against the [NASA JPL Horizons](https://ssd.jpl.nasa.gov/horizons/) ephemeris, and converted from UT to Eastern time. Moon phases and the solstice are from the [USNO moon phases table](https://aa.usno.navy.mil/calculated/moon/phases?year=2026) and the [USNO seasons table](https://aa.usno.navy.mil/calculated/seasons?year=2026), and the Geminid and Ursid dates and Moon conditions are from the [AMS meteor shower calendar](https://www.amsmeteors.org/calendar/). Planet events are rounded to the half hour, so an event can fall within an hour of the time shown. For last month's events, see the [November 2026 night sky calendar](/news/planets-visible-november-2026-night-sky-calendar-moon-venus-uranus-opposition/), and mark December's dates on a [December 2026 printable calendar](/december-calendars.html) or a [2027 yearly calendar](/printable-yearly-calendar.html).
+NASA's ["What's Up" guide for December 2026](https://science.nasa.gov/skywatching/whats-up-december-2026-skywatching-tips-from-nasa/), dated Dec. 1, gives the Geminid peak night, Jupiter and Mars low in the east, the solstice and the supermoon, but no times. The planet times in our table are still computed from JPL Horizons data. We computed positions with Astronomy Engine, checked them against the [NASA JPL Horizons](https://ssd.jpl.nasa.gov/horizons/) ephemeris, and converted from UT to Eastern time. Moon phases and the solstice are from the [USNO moon phases table](https://aa.usno.navy.mil/calculated/moon/phases?year=2026) and the [USNO seasons table](https://aa.usno.navy.mil/calculated/seasons?year=2026), and the Geminid and Ursid dates and Moon conditions are from the [AMS meteor shower calendar](https://www.amsmeteors.org/calendar/). Planet events are rounded to the half hour, so an event can fall within an hour of the time shown. For last month's events, see the [November 2026 night sky calendar](/news/planets-visible-november-2026-night-sky-calendar-moon-venus-uranus-opposition/), and mark December's dates on a [December 2026 printable calendar](/december-calendars.html) or a [2027 yearly calendar](/printable-yearly-calendar.html).
