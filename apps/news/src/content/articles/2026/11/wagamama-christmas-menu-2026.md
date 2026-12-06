@@ -4,7 +4,7 @@ description: "Wagamama's festive set menu is £23 for two courses or £28 for th
 type: news
 dateline: "London"
 publishedAt: "2026-11-21T18:38:00-05:00"
-updatedAt: "2026-11-21T18:38:00-05:00"
+updatedAt: "2026-12-06T07:25:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["wagamama christmas menu 2026", "wagamama festive menu 2026", "wagamama roast dinner ramen", "wagamama festive set menu price"]
@@ -20,7 +20,7 @@ assets:
     title: "Wagamama Christmas Menu 2026: Dishes and Prices"
     subtitle: "Festive set menu, festive dishes and the 18 November to 5 January window"
     year: 2026
-    note: "Source: wagamama.com set menu and food menu pages; dish prices as reported by Retail Times (12 November 2026) and Verge Magazine (17 November 2026). Prices may vary by restaurant."
+    note: "Source: wagamama.com set menu and food menu pages (read 6 December 2026); dish prices as reported by Retail Times (12 November 2026) and Verge Magazine (17 November 2026). Prices may vary by restaurant."
     description: "One-page card of the Wagamama 2026 festive menu: set-menu prices, each festive dish with its reported price and dietary label, and the dates."
     alt: "Printable Wagamama Christmas menu 2026 card listing the set menu prices, festive dishes with prices and the dates"
     data:
@@ -44,17 +44,17 @@ assets:
           src: 4
         - cells: { item: "Cranberry yasai katsu curry", price: "£14.50 (reported)", label: "vg" }
           src: 4
-        - cells: { item: "Sweet heat sprouts", price: "£7.10 (reported)", label: "vg" }
+        - cells: { item: "Sweet heat sprouts", price: "£7.10 (reported)", label: "vg, v" }
           src: 4
         - cells: { item: "Chocolate orange bao nut", price: "£6.70 (reported)", label: "No label on the page" }
           src: 4
-        - cells: { item: "Katsu chicken wrap", price: "£8.90 (reported)", label: "No label on the page" }
+        - cells: { item: "Cranberry katsu chicken wrap", price: "£8.90 (reported)", label: "No label on the page" }
           src: 4
-        - cells: { item: "Yasai katsu wrap", price: "£8.90 (reported)", label: "v" }
+        - cells: { item: "Cranberry yasai katsu wrap", price: "£8.90 (reported)", label: "v" }
           src: 4
         - cells: { item: "Spiced berry gin spritz", price: "£9.20 (reported)", label: "vg" }
           src: 4
-        - cells: { item: "Non-alcoholic spiced berry spritz", price: "£7.40 (reported)", label: "Reported only" }
+        - cells: { item: "Spiced berry spritz", price: "£7.40 (reported)", label: "vg, v" }
           src: 4
 hero:
   src: ../../../../assets/news/wagamama-christmas-menu-2026/wagamama-christmas-menu-2026.webp
@@ -87,11 +87,11 @@ sources:
   - title: "wagamama group set menu | pan-asian cuisine"
     url: "https://www.wagamama.com/set-menu"
     publisher: "wagamama"
-    date: "2026-11-21"
+    date: "2026-12-06"
   - title: "wagamama food menu | pan-asian cuisine"
     url: "https://www.wagamama.com/menu"
     publisher: "wagamama"
-    date: "2026-11-21"
+    date: "2026-12-06"
   - title: "join soul club"
     url: "https://www.wagamama.com/soul-club"
     publisher: "wagamama"
@@ -140,7 +140,7 @@ downloads:
 draft: false
 ---
 
-**Wagamama's festive set menu costs £23 for two courses or £28 for three and is available until 5 January, according to its set menu page on wagamama.com, read on 21 November 2026.** The festive dishes, led by a roast dinner ramen, launched on Wednesday 18 November, wagamama said in its announcement, as reported by Retail Times and Verge Magazine. The official site shows no dish prices; the prices below come from those two reports.
+**Wagamama's festive set menu costs £23 for two courses or £28 for three and is available until 5 January, according to its set menu page on wagamama.com, read on 6 December 2026.** The festive dishes, led by a roast dinner ramen, launched on Wednesday 18 November, wagamama said in its announcement, as reported by Retail Times and Verge Magazine. The official site shows no dish prices; the prices below come from those two reports.
 
 ## What is on the Wagamama Christmas menu 2026?
 
@@ -151,12 +151,12 @@ The food menu page marks a "festive limited time only" range and says the dishes
 | Roast dinner ramen | £19.90 | "our festive take on a ramen" |
 | Cranberry chicken katsu curry | £14.90 | Named on the menu |
 | Cranberry yasai katsu curry | £14.50 | Labelled vg |
-| Sweet heat sprouts | £7.10 | Labelled vg; "sweet + spicy cranberry gochujang sauce. onion. ginger" |
-| Katsu chicken wrap | £8.90 | Named on the menu |
-| Yasai katsu wrap | £8.90 | Labelled v (vegetarian) |
+| Sweet heat sprouts | £7.10 | Labelled vg, v; "sweet + spicy cranberry gochujang sauce. onion. ginger" |
+| Cranberry katsu chicken wrap | £8.90 | Named on the menu |
+| Cranberry yasai katsu wrap | £8.90 | Labelled v (vegetarian) |
 | Chocolate orange bao nut | £6.70 | "crispy panko bao dusted with cinnamon sugar" |
 | Spiced berry gin spritz | £9.20 | Labelled vg; "roku gin. spiced red berry syrup. ginger beer. cranberries + orange" |
-| Non-alcoholic spiced berry spritz | £7.40 | Reported only; not seen on the menu page |
+| Spiced berry spritz | £7.40 | Labelled vg, v; a separate item from the gin spritz |
 
 The reports say the wraps can be made spicy or festive for 80p extra ("Make it spicy or make it festive (+80p)"). Prices may vary by restaurant; wagamama.com shows none, so check yours.
 

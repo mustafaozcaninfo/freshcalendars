@@ -1,6 +1,6 @@
 ---
-title: "SLPS Calendar 2026-27: Winter Break Dec. 21-Jan. 1, Last Day May 27"
-description: "Saint Louis Public Schools (SLPS) students are out Dec. 21-Jan. 1 and back Jan. 4; spring break is March 29-April 2. Every no-school day, plus a printable."
+title: "SLPS Calendar 2026-27: Printable PDF, Winter Break Dec. 21-Jan. 1"
+description: "Saint Louis Public Schools (SLPS) calendar 2026-27 as a free printable PDF: winter break Dec. 21-Jan. 1, spring break March 29-April 2, last day May 27."
 type: news
 publishedAt: "2026-11-13T14:37:00-05:00"
 authors: [aaron-kessler]
@@ -103,7 +103,7 @@ downloads:
 draft: false
 ---
 
-**Saint Louis Public Schools (SLPS) students are out Monday, Dec. 21, 2026 through Friday, Jan. 1, 2027, and School Resumes Monday, Jan. 4, as posted by the district in its 2026-2027 Calendar.** Spring break is March 29-April 2, 2027, and the last day for students is Thursday, May 27, 2027.
+**Saint Louis Public Schools (SLPS) students are out Monday, Dec. 21, 2026 through Friday, Jan. 1, 2027, and School Resumes Monday, Jan. 4, as posted by the district in its 2026-2027 Calendar.** Spring break is March 29-April 2, 2027, and the last day for students is Thursday, May 27, 2027. Our free [printable SLPS calendar PDF](/news/downloads/slps-2026-27/saint-louis-public-schools-calendar-2026-27.pdf) puts the whole 2026-27 school year on one page.
 
 The dates come from the district's [2026-2027 Calendar PDF](https://resources.finalsite.net/images/v1770992831/slpsorg/slclfmv88eayf5bxba86/SLPS2026-27CalendarStaff.pdf), linked from its [calendar page](https://www.slps.org/calendar), both read Nov. 13, 2026. The PDF prints no approval or issue date. Weekdays, stretches of days off and return days are our calendar check. The first day of school is Monday, Aug. 24, 2026.
 
