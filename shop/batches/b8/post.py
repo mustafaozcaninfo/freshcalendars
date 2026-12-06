@@ -30,7 +30,7 @@ for i, x in o.items():
     state[str(i)] = {'slug': got or sl, 'cat': c}
 json.dump({'published_at': time.strftime('%Y-%m-%dT%H:%MZ', time.gmtime()), 'products': state}, open(D + 'state.json', 'w'), indent=1)
 print('cache', call('POST', 'store/clear-cache')[0], 'products', len(state))
-H = 'https://shop.freshcalendars.com'; key = open('.cache/shop/indexnow-key').read().strip()
+H = 'https://shop.freshcalendars.com'; key = open('shop/indexnow-key.txt').read().strip()   # public by design: the shop serves it at /<key>.txt
 urls = [f"{H}/products/{v['slug']}" for v in state.values()] + sorted({f"{H}/categories/{v['cat']}" for v in state.values()})
 body = json.dumps({'host': 'shop.freshcalendars.com', 'key': key, 'keyLocation': f'{H}/{key}.txt', 'urlList': urls}).encode()
 print('indexnow', urllib.request.urlopen(urllib.request.Request('https://api.indexnow.org/indexnow', data=body, headers={'Content-Type': 'application/json; charset=utf-8'}), timeout=60).status, len(urls))
