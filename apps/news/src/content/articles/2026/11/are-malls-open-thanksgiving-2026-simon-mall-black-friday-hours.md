@@ -121,7 +121,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [black-friday-2026-store-hours-walmart-target-best-buy, is-tj-maxx-open-thanksgiving-2026-marshalls-homegoods-hours, is-ross-open-thanksgiving-2026-burlington-black-friday-hours]
+related: [black-friday-2026-store-hours-walmart-target-best-buy, is-tj-maxx-open-thanksgiving-2026-marshalls-homegoods-hours, are-malls-open-christmas-eve-2026-simon-mall-hours]
 downloads:
   - group: "Simon Mall Hours 2026 printables"
     title: "Simon Mall Hours 2026: Thanksgiving, Black Friday, Christmas Eve"
