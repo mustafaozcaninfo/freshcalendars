@@ -1,6 +1,6 @@
 ---
 title: "Alaska Governor Inauguration 2026: Sitka Oath Dec. 7 at 11:30 a.m."
-description: "Alaska's governor is sworn in Mon., Dec. 7 at 11:30 a.m. AKST (3:30 p.m. ET) in Sitka. Full schedule in both zones, livestream, Juneau party and a printable."
+description: "Alaska's governor is sworn in Mon., Dec. 7 at 11:30 a.m. AKST (3:30 p.m. ET) in Sitka. Full schedule in both zones, livestream, Juneau party, printable."
 type: news
 publishedAt: "2026-12-06T06:51:00-05:00"
 updatedAt: "2026-12-06T06:51:00-05:00"
@@ -42,10 +42,10 @@ assets:
         - { key: place, label: "Place" }
       highlight: akst
       rows:
-        - { cells: { day: "Sun., Dec. 6", event: "Community Welcome Dinner (RSVP)", akst: "6-9 p.m.", et: "10 p.m.-1 a.m.", place: "Harrigan Centennial Hall, Sitka" }, src: 1, quote: "Community Welcome Dinner 6 - 9 PM" }
+        - { cells: { day: "Sun., Dec. 6", event: "Community Welcome Dinner (registration)", akst: "6-9 p.m.", et: "10 p.m.-1 a.m.", place: "Harrigan Centennial Hall, Sitka" }, src: 1, quote: "Community Welcome Dinner 6 - 9 PM" }
         - { cells: { day: "Mon., Dec. 7", event: "Doors open", akst: "11 a.m.", et: "3 p.m.", place: "Harrigan Centennial Hall, Sitka" }, src: 6, quote: "11:00 AM Doors" }
-        - { cells: { day: "Mon., Dec. 7", event: "Swearing-in ceremony (RSVP)", akst: "11:30 a.m.-12:15 p.m.", et: "3:30-4:15 p.m.", place: "330 Harbor Dr, Sitka" }, src: 1, quote: "Swearing In Ceremony 11:30 AM - 12:15 PM" }
-        - { cells: { day: "Mon., Dec. 7", event: "Term begins (Alaska Constitution)", akst: "Noon", et: "4 p.m.", place: "Statewide" }, src: 2, quote: "at noon on the first Monday in December following his election" }
+        - { cells: { day: "Mon., Dec. 7", event: "Swearing-in ceremony (registration)", akst: "11:30 a.m.-12:15 p.m.", et: "3:30-4:15 p.m.", place: "330 Harbor Dr, Sitka" }, src: 1, quote: "Swearing In Ceremony 11:30 AM - 12:15 PM" }
+        - { cells: { day: "Mon., Dec. 7", event: "Term begins (Alaska Constitution)", akst: "Noon", et: "4 p.m.", place: "Alaska Constitution" }, src: 2, quote: "at noon on the first Monday in December following his election" }
         - { cells: { day: "Mon., Dec. 7", event: "Juneau doors open", akst: "6:30 p.m.", et: "10:30 p.m.", place: "Centennial Hall, Juneau" }, src: 5, quote: "Doors open at 6:30 p.m., and the event starts at 7 p.m." }
         - { cells: { day: "Mon., Dec. 7", event: "Inaugural Celebration", akst: "7-10 p.m.", et: "11 p.m.-2 a.m.", place: "Centennial Hall, Juneau" }, src: 1, quote: "Inaugural Celebration 7 - 10 PM" }
         - { cells: { day: "Mon., Dec. 7", event: "Inaugural Afterparty (21+)", akst: "10 p.m.-midnight", et: "2-4 a.m. Tue.", place: "Red Dog Saloon, The Alaskan Bar, The Triangle" }, src: 1, quote: "Inaugural Afterparty 10 PM - Midnight" }
