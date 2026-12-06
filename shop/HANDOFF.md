@@ -16,7 +16,7 @@ The repository is public. **No key, no Amazon listing text and no Associates fig
 |---|---|---|
 | FreshStore Site API key | env `FRESHSTORE_TOKEN`, else file `.cache/shop/token` | GitHub Actions secret `FRESHSTORE_TOKEN` (already set); for a cloud or local session the owner adds it to that environment's secrets |
 | Amazon Creators API | env `AMAZON_CREATORS_ID`, `AMAZON_CREATORS_SECRET`, optional `AMAZON_CREATORS_VERSION` (default `v3.1`), else file `.cache/shop/amazon-creators.txt` (`id=`, `secret=`, `version=`) | from the owner; not yet a GitHub secret |
-| IndexNow key (only `post.py`) | file `.cache/shop/indexnow-key` | the key is the public file name at the shop root; ask the owner |
+| IndexNow key (only `post.py`) | file `shop/indexnow-key.txt` | in the repo: it is public by design (the shop serves it at `/<key>.txt`) and only lets a caller report our own URLs |
 
 A GitHub Actions secret can be read only inside a workflow run. A Claude session (cloud or desktop) needs the same values in its own environment settings; nobody pastes them into chat, a file in git or a commit message.
 
