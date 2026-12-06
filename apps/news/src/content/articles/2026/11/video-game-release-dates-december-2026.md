@@ -35,7 +35,7 @@ assets:
         - { date: "2026-12-03", title: "Edge of Memories", platforms: ["PS5", "Xbox", "PC"], src: 10, quote: "December 3, 2026" }
         - { date: "2026-12-04", title: "Monster Hunter Wilds (Switch 2 version)", platforms: ["Switch 2"], src: 11, quote: "on December 4, 2026" }
         - { date: "2026-12-04", title: "A Game About Digging A Hole Together", platforms: ["Xbox", "PC"], src: 12, quote: "on December 4, 2026" }
-        - { date: "2026-12-08", title: "Elements Destiny (PC, PS4, PS5, Xbox)", platforms: ["PC", "PS5", "Xbox"], src: 19, quote: "on December 8th, 2026" }
+        - { date: "2026-12-08", title: "Elements Destiny (PC, PlayStation, Xbox)", platforms: ["PC", "PS5", "Xbox"], src: 19, quote: "on December 8th, 2026" }
         - { date: "2026-12-09", title: "Professor Layton and the New World of Steam (PC on Steam)", platforms: ["PC"], src: 15, quote: "Release Date: Dec 9, 2026" }
         - { date: "2026-12-10", title: "Attack on Titan 3", platforms: ["PS5", "Xbox", "Switch 2", "PC"], src: 13, quote: "Koei Tecmo locks in Dec. 10, 2026 release date for Attack on Titan 3" }
         - { date: "2026-12-10", title: "Professor Layton and the New World of Steam (Switch 2, Switch, PS5)", platforms: ["Switch 2", "Switch", "PS5"], src: 14, quote: "Scheduled for release on December 10, 2026" }
