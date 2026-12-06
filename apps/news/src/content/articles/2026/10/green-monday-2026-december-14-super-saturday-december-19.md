@@ -3,7 +3,7 @@ title: "Green Monday 2026: Dec. 14, Plus Super Saturday on Dec. 19"
 description: "Green Monday 2026 is Monday, Dec. 14, and Super Saturday is Dec. 19. A day-count table to Christmas and a printable December 2026 shopping calendar."
 type: explainer
 publishedAt: "2026-10-30T15:50:00-04:00"
-updatedAt: "2026-12-02T19:30:00-05:00"
+updatedAt: "2026-12-06T09:20:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["green monday 2026", "super saturday 2026", "when is green monday", "december shopping dates 2026"]
@@ -57,6 +57,14 @@ sources:
     url: "https://corporate.walmart.com/askwalmart/when-should-i-order-from-walmart-for-delivery-before-christmas-2026"
     publisher: "Walmart"
     date: "2026-12-02"
+  - title: "Best Buy reveals holiday calendar with Doorbusters and deals throughout the season"
+    url: "https://corporate.bestbuy.com/2026/holiday-calendar/"
+    publisher: "Best Buy"
+    date: "2026-10-27"
+  - title: "2026 Holiday Shopping at Target: Answers to Guests' Most Frequently Asked Questions"
+    url: "https://corporate.target.com/press/fact-sheet/2026/11/holiday-shopping-information"
+    publisher: "Target"
+    date: "2026-11-27"
   - title: "UK bank holidays"
     url: "https://www.gov.uk/bank-holidays"
     publisher: "GOV.UK"
@@ -141,6 +149,8 @@ On Oct. 15, 2026, the NRF forecast that November and December retail sales will 
 ## What are the last-minute order deadlines?
 
 Carrier cutoffs for Christmas are in our [USPS holiday shipping deadlines](/news/usps-holiday-shipping-deadlines-2026/) and [FedEx and UPS deadlines](/news/fedex-ups-holiday-shipping-deadlines-2026-christmas/) stories. Walmart has not announced its 2026 cutoffs. In 2025, Walmart said standard orders placed by 12:30 p.m. local time on Dec. 23 would arrive by Christmas. Express Delivery orders were open until 5 p.m. local time on Dec. 24, and same-day pickup and delivery orders until 12 p.m. local time on Dec. 24. Walmart's 2026 page says it does not guarantee delivery by Friday, Dec. 25, 2026. Check Walmart's site for the 2026 times.
+
+Two other chains have posted their final week. Best Buy says its Last-Minute Savings Event runs Dec. 18 to 24, so it covers Super Saturday. Target says a new daily deal runs every day through Dec. 24, and all its stores close by 8 p.m. local time on Christmas Eve.
 
 Store hours on Dec. 24 and 25 are in our [Christmas Eve and Christmas Day store hours](/news/christmas-eve-christmas-day-2026-store-hours/) story.
 
