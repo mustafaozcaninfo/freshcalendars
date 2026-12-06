@@ -3,7 +3,7 @@ title: "King Tides Schedule 2026: California Nov. 24-26, Dec. 23-25"
 description: "California's next king tides are Dec. 23-25, 2026, then Jan. 21-22, 2027. San Francisco's high on Dec. 24 is predicted at 7.23 feet at 10:37 a.m."
 type: news
 publishedAt: "2026-10-27T07:45:00-04:00"
-updatedAt: "2026-12-06T12:30:00-05:00"
+updatedAt: "2026-12-06T11:31:00-05:00"
 authors: [jessica-hartwell]
 category: sky-events
 keywords: ["king tides 2026", "king tide dates 2026", "king tides this week", "California king tides November 2026", "when are king tides"]
