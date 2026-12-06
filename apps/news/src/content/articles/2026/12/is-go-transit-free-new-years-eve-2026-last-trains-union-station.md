@@ -2,7 +2,7 @@
 title: "Is GO Transit Free on New Year's Eve 2026? Yes, 7 p.m. to 8 a.m."
 description: "GO Transit is free from 7 p.m. Dec. 31 to 8 a.m. Jan. 1, 2027. The last train from Union Station on all 7 lines, plus a printable sheet."
 type: news
-publishedAt: "2026-12-06T06:00:00-05:00"
+publishedAt: "2026-12-05T19:40:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 dateline: "Toronto"
