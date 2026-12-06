@@ -94,7 +94,7 @@ internalLinks:
     label: "When is Christmas Day?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [ulta-black-friday-2026-store-hours-thanksgiving-cyber-monday, christmas-eve-christmas-day-2026-store-hours, is-target-open-christmas-day-2026-christmas-eve-hours]
+related: [ulta-black-friday-2026-store-hours-thanksgiving-cyber-monday, christmas-eve-christmas-day-2026-store-hours, ulta-big-holiday-beauty-sale-2026-december-6-12-deals]
 downloads:
   - group: "Ulta Christmas 2026 Hours and Returns Card printables"
     title: "Ulta Christmas 2026 Hours and Returns Card"

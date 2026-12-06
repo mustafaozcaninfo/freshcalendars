@@ -76,7 +76,7 @@ internalLinks:
     label: "When is Thanksgiving?"
   - href: "/when-is/cyber-monday/"
     label: "When is Cyber Monday?"
-related: [sephora-savings-event-november-2026-dates-ulta-black-friday-beauty-sales, is-ulta-open-christmas-day-2026-christmas-eve-hours, black-friday-2026-store-hours-walmart-target-best-buy]
+related: [sephora-savings-event-november-2026-dates-ulta-black-friday-beauty-sales, is-ulta-open-christmas-day-2026-christmas-eve-hours, ulta-big-holiday-beauty-sale-2026-december-6-12-deals]
 downloads:
   - group: "Ulta Black Friday 2026 Hours and Dates printables"
     title: "Ulta Black Friday 2026 Hours and Dates"
