@@ -3,6 +3,7 @@ title: "Spotify Premium Deal 2026: 3 Months Free Through Dec. 31"
 description: "Spotify Premium is $0 for 3 months through Dec. 31, 2026; Audible is $0.99 a month through Dec. 28. First-year cost of six offers and a printable."
 type: news
 publishedAt: "2026-11-21T14:44:00-05:00"
+updatedAt: "2026-12-05T23:25:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["spotify premium deal", "spotify 3 months free 2026", "audible deal 99 cents", "audible holiday deal 2026", "music streaming deals"]
@@ -16,8 +17,8 @@ assets:
     slug: spotify-audible-streaming-deals-2026-end-dates
     group: spotify-audible-holiday-deals-2026
     title: "Spotify, Audible and Music Streaming Deals 2026: End Dates"
-    subtitle: "Offer end dates and the price after the deal, read Nov. 21, 2026"
-    note: "Source: Spotify Premium page, Audible home page, Apple Music, Deezer and SiriusXM plan pages, read Nov. 21, 2026. Before tax; billing dates are set by each service."
+    subtitle: "Offer end dates and the price after the deal, read Dec. 5, 2026"
+    note: "Source: Spotify Premium page, Audible home page, Apple Music and Deezer pages, read Dec. 5, 2026; SiriusXM plans page, read Nov. 21, 2026. Before tax; billing dates are set by each service."
     description: "One-page sheet of the Spotify and Audible 2026 offer end dates and the price after the deal, with Apple Music, Deezer and SiriusXM."
     alt: "Printable table of Spotify, Audible, Apple Music, Deezer and SiriusXM 2026 offers with end dates and prices after the deal"
     data:
@@ -26,7 +27,7 @@ assets:
         - { key: ends, label: "Offer ends" }
         - { key: after, label: "Price after", align: right }
       rows:
-        - { cells: { service: "Audible, $0.99 a month for 3 months", ends: "Dec. 28, 2026", after: "$8.99/mo" }, src: "https://www.audible.com/", quote: "$0.99/mo for 3 months + $20 Audible bonus. $8.99/mo thereafter—terms apply. Offer ends December 28, 2026." }
+        - { cells: { service: "Audible, $0.99 a month for 4 months", ends: "Dec. 28, 2026", after: "$8.99/mo" }, src: "https://www.audible.com/", quote: "$0.99/mo for 4 months + $20 Audible bonus. $8.99/mo thereafter—terms apply. Offer ends December 28, 2026." }
         - { cells: { service: "Spotify Premium Individual, 3 months $0", ends: "Dec. 31, 2026", after: "$12.99/mo" }, src: "https://www.spotify.com/us/premium/", quote: "$0 for 3 months, then $12.99 per month after. Offer ends December 31, 2026." }
         - { cells: { service: "Spotify Premium Student, 1 month $0", ends: "No end date posted", after: "$6.99/mo" }, src: "https://www.spotify.com/us/premium/", quote: "$0 for 1 month, then $6.99 per month after." }
         - { cells: { service: "Apple Music Individual, 1 month free", ends: "No end date posted", after: "$11.99/mo" }, src: "https://www.apple.com/apple-music/", quote: "$11.99/month" }
@@ -48,12 +49,12 @@ hero:
     authorUrl: "https://unsplash.com/@takeshi2"
 summary:
   - "Spotify's Premium page offers Individual at $0 for 3 months, then $12.99 a month, only if you have not tried Premium before; the offer ends Dec. 31, 2026."
-  - "Audible's home page offers $0.99 a month for 3 months plus a $20 Audible bonus, then $8.99 a month; that offer ends Dec. 28, 2026."
-  - "At list prices, the first 12 months cost $116.91 on Spotify Individual with the offer and $83.88 on Audible's $0.99 offer, before tax and without subtracting the $20 bonus."
+  - "Audible's home page offers $0.99 a month for 4 months plus a $20 Audible bonus, then $8.99 a month; that offer ends Dec. 28, 2026."
+  - "At list prices, the first 12 months cost $116.91 on Spotify Individual with the offer and $75.88 on Audible's $0.99 offer, before tax and without subtracting the $20 bonus."
   - "Apple Music, Deezer and SiriusXM show trials or intro prices on their pages but no end date."
 faq:
   - q: "Is the Spotify deal a Black Friday deal?"
-    a: "Spotify's Premium page does not use the term. It labels the offer \"Try 3 months for $0\" and says it ends Dec. 31, 2026. Audible calls its offer \"This Season's Biggest Deal.\""
+    a: "Spotify's Premium page does not use the term. It labels the offer \"Try 3 months for $0\" and says it ends Dec. 31, 2026."
   - q: "Can I get the Spotify offer if I tried Premium before?"
     a: "Spotify says the offer is \"only available if you haven't tried Premium before.\" Its page shows the Premium Student plan at $0 for 1 month for students at an eligible accredited higher education institution."
   - q: "What is the $20 Audible bonus?"
@@ -64,23 +65,23 @@ sources:
   - title: "Spotify Premium (USA) - Try 3 months for $0"
     url: "https://www.spotify.com/us/premium/"
     publisher: "Spotify"
-    date: "2026-11-21"
+    date: "2026-12-05"
   - title: "Audible | Listen to Audiobooks, Podcasts, & Originals"
     url: "https://www.audible.com/"
     publisher: "Audible"
-    date: "2026-11-21"
+    date: "2026-12-05"
   - title: "Membership Plans & Pricing | Audible"
     url: "https://www.audible.com/membership"
     publisher: "Audible"
-    date: "2026-11-21"
+    date: "2026-12-05"
   - title: "Apple Music - Apple"
     url: "https://www.apple.com/apple-music/"
     publisher: "Apple"
-    date: "2026-11-21"
+    date: "2026-12-05"
   - title: "Deezer offers"
     url: "https://www.deezer.com/us/offers"
     publisher: "Deezer"
-    date: "2026-11-21"
+    date: "2026-12-05"
   - title: "Packages, Plans & Price | SiriusXM"
     url: "https://www.siriusxm.com/plans"
     publisher: "SiriusXM"
@@ -103,22 +104,22 @@ downloads:
 draft: false
 ---
 
-**Spotify's Premium page offers Individual at "$0 for 3 months, then $12.99 per month after," with the offer ending Dec. 31, 2026, and Audible's home page offers "$0.99/mo for 3 months + $20 Audible bonus" through Dec. 28.** Both pages were read on Nov. 21, 2026, and neither shows a time of day for the end. Spotify's offer is only for people who have not tried Premium before.
+**Spotify's Premium page offers Individual at "$0 for 3 months, then $12.99 per month after," with the offer ending Dec. 31, 2026, and Audible's home page offers "$0.99/mo for 4 months + $20 Audible bonus" through Dec. 28.** Both pages were read on Dec. 5, 2026, and neither shows a time of day for the end. SiriusXM's plans page returned an error on Dec. 5, so its row rests on the Nov. 21, 2026 reading. Spotify's offer is only for people who have not tried Premium before.
 
 ## Spotify and Audible offers and end dates
 
-Neither page uses the words "Black Friday." Audible's banner reads "This Season's Biggest Deal."
+Spotify's page does not use the words "Black Friday."
 
 | Service | Offer on its page | After the offer | Ends |
 |---|---|---|---|
-| [Audible](https://www.audible.com/) | $0.99 a month for 3 months + $20 Audible bonus | $8.99 a month, "terms apply" | Dec. 28, 2026 |
+| [Audible](https://www.audible.com/) | $0.99 a month for 4 months + $20 Audible bonus | $8.99 a month, "terms apply" | Dec. 28, 2026 |
 | [Spotify Premium Individual](https://www.spotify.com/us/premium/) | $0 for 3 months | $12.99 a month | Dec. 31, 2026 |
 | [Spotify Premium Student](https://www.spotify.com/us/premium/) | $0 for 1 month | $6.99 a month | No end date shown |
 | [Audible Premium, a year](https://www.audible.com/) | $99 for a year, "like $8.25/mo" | Renewal not shown | No end date shown |
 
 Spotify's Student plan is "available only to students at an eligible accredited higher education institution." Spotify's page lists Duo at $18.99 a month and Family at $21.99 a month with no trial shown.
 
-Audible's home page does not name the plan behind the $0.99 offer or explain the bonus. The $8.99 renewal price matches the Standard plan on [Audible's membership page](https://www.audible.com/membership), which says it "auto-renews at $8.99/mo after 30 days." That page lists Premium at $14.95 a month and Premium annual at $149.50 a year, and says a membership "is free for 30 days."
+Audible's home page does not name the plan behind the $0.99 offer or explain the bonus. The home page says the offer "auto-renews at $8.99/mo after 4 months." That price matches the Standard plan on [Audible's membership page](https://www.audible.com/membership), which says it "auto-renews at $8.99/mo after 30 days." That page lists Premium at $14.95 a month and Premium annual at $149.50 a year, and says a membership "is free for 30 days."
 
 ## What do Spotify, Audible and other music deals cost in the first 12 months?
 
@@ -126,7 +127,7 @@ The sums use each page's list price, before tax, and do not subtract Audible's $
 
 | Service and plan | Months at the intro price | Cost, first 12 months | Compared with |
 |---|---|---|---|
-| [Audible, $0.99 offer](https://www.audible.com/) | 3 x $0.99, then 9 x $8.99 | $83.88 | $98.89 on Standard after the free month (11 x $8.99) |
+| [Audible, $0.99 offer](https://www.audible.com/) | 4 x $0.99, then 8 x $8.99 | $75.88 | $98.89 on Standard after the free month (11 x $8.99) |
 | [Audible, $99 year of Premium](https://www.audible.com/) | $99 for the year | $99.00 | $164.45 on Premium monthly after the free month (11 x $14.95); $149.50 on the Premium annual list price |
 | [SiriusXM All Access (App Only)](https://www.siriusxm.com/plans) | 3 x $1, then 9 x $11.99 | $110.91 | No regular-price comparison on the page |
 | [Spotify Premium Student](https://www.spotify.com/us/premium/) | 1 x $0, then 11 x $6.99 | $76.89 | $83.88 at $6.99 for 12 months |
@@ -140,7 +141,7 @@ The Audible $99 year saves $50.50 against the $149.50 annual list price and $65.
 
 | Service | End date on its page |
 |---|---|
-| Audible, $0.99 for 3 months | Dec. 28, 2026 |
+| Audible, $0.99 for 4 months | Dec. 28, 2026 |
 | Spotify Premium Individual | Dec. 31, 2026 |
 | Spotify Premium Student | No end date shown |
 | Apple Music, 1 month free | No end date shown |
@@ -152,12 +153,12 @@ The Audible $99 year saves $50.50 against the $149.50 annual list price and $65.
 
 ## When would the first full-price charge land?
 
-Billing dates are set by each service, so these are about dates, counted three months from the start.
+Billing dates are set by each service, so these are about dates, counted three months from the start for Spotify and four for Audible.
 
 | Start date | Spotify, first $12.99 charge | Audible, first $8.99 charge |
 |---|---|---|
-| Sat., Nov. 21, 2026 | About Feb. 21, 2027 | About Feb. 21, 2027 |
-| Mon., Dec. 28, 2026 (last Audible day) | About Mar. 28, 2027 | About Mar. 28, 2027 |
+| Sat., Dec. 5, 2026 | About Mar. 5, 2027 | About Apr. 5, 2027 |
+| Mon., Dec. 28, 2026 (last Audible day) | About Mar. 28, 2027 | About Apr. 28, 2027 |
 | Thu., Dec. 31, 2026 (last Spotify day) | About Mar. 31, 2027 | Offer over |
 
 A start on Dec. 31 pays the first $12.99 around March 31, 2027. Set a reminder a few days before so you can cancel in time; the [December 2026 calendar](/december-calendars.html) and the [January 2027 calendar](/january-calendars.html) have room to mark the dates.
