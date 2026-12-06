@@ -3,7 +3,7 @@ title: "30 Hours Free Childcare in England: Apply by 31 December 2026"
 description: "To get 30 hours free childcare in England from 1 January 2027, apply by 31 December 2026 if your child turns 9 months by then. Next two deadlines, planner."
 type: explainer
 publishedAt: "2026-11-01T04:46:00-05:00"
-updatedAt: "2026-11-14T17:00:00-05:00"
+updatedAt: "2026-12-06T03:25:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["30 hours free childcare deadline", "free childcare january 2027 apply by", "when to apply for 30 hours free childcare", "childcare code reconfirm 3 months"]
@@ -22,7 +22,7 @@ hero:
 summary:
   - "GOV.UK says a child who turns 9 months old between 1 September and 31 December 2026 gets 30 hours of free childcare from Friday 1 January 2027, if the parent applies by Thursday 31 December 2026."
   - "The next two deadlines are Wednesday 31 March 2027 (hours from Thursday 1 April) and Tuesday 31 August 2027 (hours from Wednesday 1 September)."
-  - "You must sign in to your childcare account every 3 months to confirm your details, and applying more than 3 months before the start means you must reconfirm to keep your code valid."
+  - "You must sign in to your childcare account every 3 months to confirm you're still eligible, and applying more than 3 months before the start means you must reconfirm to keep your code valid."
   - "The scheme on these GOV.UK pages is for England. The other UK nations run their own schemes."
 faq:
   - q: "What is the 30 hours free childcare deadline for a January 2027 start?"
@@ -30,7 +30,7 @@ faq:
   - q: "When can I apply for 30 hours free childcare?"
     a: "GOV.UK says you can apply from when your child is 23 weeks old. When your hours start depends on the date your child turns 9 months old."
   - q: "How often must I reconfirm my childcare code?"
-    a: "GOV.UK says you must sign in to your childcare account every 3 months to confirm your details are up to date."
+    a: "GOV.UK says you must sign in to your childcare account every 3 months to confirm you're still eligible."
   - q: "How many weeks a year do the 30 hours cover?"
     a: "GOV.UK says you can get 30 hours of free childcare per week for 38 weeks of the year."
   - q: "Is there a grace period if I miss the deadline?"
@@ -40,10 +40,10 @@ sources:
     url: "https://www.gov.uk/free-childcare-if-working/when-to-apply"
     publisher: "GOV.UK"
     date: "2026-11-14"
-  - title: "Free Childcare for Working Parents: Check eligibility"
-    url: "https://www.gov.uk/free-childcare-if-working/check-eligibility"
+  - title: "Free Childcare for Working Parents: Check if you're eligible"
+    url: "https://www.gov.uk/30-hours-free-childcare"
     publisher: "GOV.UK"
-    date: "2026-09-30"
+    date: "2026-12-06"
   - title: "Free Childcare for Working Parents: After applying"
     url: "https://www.gov.uk/free-childcare-if-working/after-applying"
     publisher: "GOV.UK"
@@ -83,7 +83,7 @@ assets:
       - ["Thu., Apr. 1", "Hours can start for that group"]
       - ["Tue., Aug. 31", "Apply by if your child turns 9 months old Apr. 1 to Aug. 31"]
       - ["Wed., Sep. 1", "Hours can start for that group"]
-      - ["Every 3 months", "Sign in to your childcare account and reconfirm your details"]
+      - ["Every 3 months", "Sign in to your childcare account to confirm you are still eligible"]
     note: "Source: GOV.UK Free Childcare for Working Parents (when to apply, after applying). Check your start date with your childcare provider."
     inkSaver: true
     description: "One-page free childcare deadlines 2027 planner for England: three apply-by dates, three hours-start dates and the 3-month reconfirmation reminder."
@@ -140,13 +140,13 @@ GOV.UK gives a second table for parents returning to work after maternity, pater
 
 ## Who is eligible for 30 hours of free childcare?
 
-GOV.UK's eligibility page, updated 30 September 2026, says your child must be aged 9 months to 4 years old and you must live in England. You can get 30 hours of free childcare per week for 38 weeks of the year.
+GOV.UK's eligibility page, "Free Childcare for Working Parents: Check if you're eligible", says your child must be aged 9 months to 4 years old and you must live in England. You can get 30 hours of free childcare per week for 38 weeks of the year.
 
 Each parent must expect to earn at least the National Minimum Wage or Living Wage for 16 hours a week on average. Over 3 months, that is £2,643.68 for those aged 21 and over, £2,256.80 for ages 18 to 20, and £1,664 for under 18s or apprentices. You are not eligible if you or your partner's expected adjusted net income is over £100,000 for the current tax year.
 
 ## Will the earnings test change in April 2027?
 
-GOV.UK's wage rates page, updated 28 October 2026, lists these hourly rates:
+GOV.UK's wage rates page lists these hourly rates:
 
 | Group | April 2026 | April 2027 |
 |---|---|---|
@@ -158,7 +158,7 @@ GOV.UK has not published the 3-month earnings figure for April 2027, so the figu
 
 ## How does the 3-month reconfirmation work?
 
-GOV.UK says: "You must sign in to your childcare account every 3 months to confirm your details are up to date." It also says: "If you apply more than 3 months before your childcare starts, you'll have to reconfirm your eligibility to keep your code valid."
+GOV.UK says: "You must sign in to your childcare account every 3 months to confirm you're still eligible." It also says: "If you apply more than 3 months before your childcare starts, you'll have to reconfirm your eligibility to keep your code valid."
 
 By our reading, applying before 1 October 2026 for hours that start on 1 January 2027 is more than 3 months ahead, so the extra reconfirmation applies. GOV.UK pages we used do not state a grace period for late reconfirmation, so none is given here.
 
