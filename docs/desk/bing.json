@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T09:14:44.773Z",
+ "generatedAt": "2026-12-06T17:53:34.628Z",
  "site": "https://freshcalendars.com/",
  "daily": [
   {
@@ -2911,6 +2911,12 @@
    "Clicks": 676,
    "Date": "/Date(1796256000000)/",
    "Impressions": 63947
+  },
+  {
+   "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+   "Clicks": 678,
+   "Date": "/Date(1796342400000)/",
+   "Impressions": 43487
   }
  ],
  "queries": [
@@ -2932,11 +2938,11 @@
   },
   {
    "key": "winter solstice 2026",
-   "clicks": 11,
-   "impressions": 7772,
-   "posW": 46632,
+   "clicks": 12,
+   "impressions": 8510,
+   "posW": 51060,
    "position": 6,
-   "ctr": 0.0014153371075656203
+   "ctr": 0.001410105757931845
   },
   {
    "key": "marine corps birthday 2026",
@@ -2947,6 +2953,14 @@
    "ctr": 0.0013227513227513227
   },
   {
+   "key": "tractor supply black friday 2026",
+   "clicks": 8,
+   "impressions": 6470,
+   "posW": 41958,
+   "position": 6.485007727975271,
+   "ctr": 0.0012364760432766616
+  },
+  {
    "key": "cracker barrel thanksgiving 2026",
    "clicks": 32,
    "impressions": 6447,
@@ -2955,20 +2969,12 @@
    "ctr": 0.004963548937490306
   },
   {
-   "key": "tractor supply black friday 2026",
-   "clicks": 8,
-   "impressions": 6262,
-   "posW": 40502,
-   "position": 6.467901628872565,
-   "ctr": 0.0012775471095496647
-  },
-  {
    "key": "walmart black friday 2026",
-   "clicks": 4,
-   "impressions": 4624,
-   "posW": 32368,
+   "clicks": 5,
+   "impressions": 4738,
+   "posW": 33166,
    "position": 7,
-   "ctr": 0.0008650519031141869
+   "ctr": 0.001055297593921486
   },
   {
    "key": "free veterans day meals 2026",
@@ -3019,6 +3025,30 @@
    "ctr": 0.008729812309035356
   },
   {
+   "key": "2028 calendar",
+   "clicks": 16,
+   "impressions": 2251,
+   "posW": 15757,
+   "position": 7,
+   "ctr": 0.007107952021323856
+  },
+  {
+   "key": "2027 calendar with week numbers",
+   "clicks": 47,
+   "impressions": 1946,
+   "posW": 5752,
+   "position": 2.955806783144913,
+   "ctr": 0.024152106885919837
+  },
+  {
+   "key": "trans-siberian orchestra 2026 schedule",
+   "clicks": 9,
+   "impressions": 1913,
+   "posW": 6721,
+   "position": 3.5133298484056454,
+   "ctr": 0.004704652378463147
+  },
+  {
    "key": "veterans day free meals 2026",
    "clicks": 40,
    "impressions": 1897,
@@ -3027,36 +3057,20 @@
    "ctr": 0.021085925144965736
   },
   {
+   "key": "dollar general black friday 2026",
+   "clicks": 34,
+   "impressions": 1891,
+   "posW": 6937,
+   "position": 3.6684294024325754,
+   "ctr": 0.017979904812268643
+  },
+  {
    "key": "day after thanksgiving",
    "clicks": 8,
    "impressions": 1890,
    "posW": 7561,
    "position": 4.000529100529101,
    "ctr": 0.004232804232804233
-  },
-  {
-   "key": "2028 calendar",
-   "clicks": 11,
-   "impressions": 1866,
-   "posW": 14401,
-   "position": 7.717577706323687,
-   "ctr": 0.005894962486602358
-  },
-  {
-   "key": "2027 calendar with week numbers",
-   "clicks": 46,
-   "impressions": 1770,
-   "posW": 4737,
-   "position": 2.676271186440678,
-   "ctr": 0.02598870056497175
-  },
-  {
-   "key": "trans-siberian orchestra 2026 schedule",
-   "clicks": 9,
-   "impressions": 1757,
-   "posW": 6253,
-   "position": 3.558907228229937,
-   "ctr": 0.005122367672168469
   },
   {
    "key": "free meals for veterans 2026",
@@ -3091,12 +3105,12 @@
    "ctr": 0.004681100058513751
   },
   {
-   "key": "dollar general black friday 2026",
-   "clicks": 34,
-   "impressions": 1708,
-   "posW": 6205,
-   "position": 3.632903981264637,
-   "ctr": 0.01990632318501171
+   "key": "six flags black friday sale 2026",
+   "clicks": 11,
+   "impressions": 1661,
+   "posW": 6644,
+   "position": 4,
+   "ctr": 0.006622516556291391
   },
   {
    "key": "world kindness day 2026",
@@ -3115,14 +3129,6 @@
    "ctr": 0.02135678391959799
   },
   {
-   "key": "six flags black friday sale 2026",
-   "clicks": 9,
-   "impressions": 1564,
-   "posW": 6256,
-   "position": 4,
-   "ctr": 0.005754475703324808
-  },
-  {
    "key": "royal winter fair 2026",
    "clicks": 3,
    "impressions": 1308,
@@ -3132,11 +3138,11 @@
   },
   {
    "key": "army-navy game 2026 date",
-   "clicks": 50,
-   "impressions": 1207,
-   "posW": 2903,
-   "position": 2.405136702568351,
-   "ctr": 0.041425020712510356
+   "clicks": 58,
+   "impressions": 1290,
+   "posW": 3152,
+   "position": 2.4434108527131784,
+   "ctr": 0.04496124031007752
   },
   {
    "key": "usmc birthday 2026",
@@ -3203,6 +3209,14 @@
    "ctr": 0.012021857923497269
   },
   {
+   "key": "hanukkah 2026 dates and times",
+   "clicks": 1,
+   "impressions": 879,
+   "posW": 7032,
+   "position": 8,
+   "ctr": 0.0011376564277588168
+  },
+  {
    "key": "veterans day 2026 free meals list",
    "clicks": 27,
    "impressions": 850,
@@ -3227,28 +3241,20 @@
    "ctr": 0.04219948849104859
   },
   {
-   "key": "mcdonald's home alone meal",
-   "clicks": 1,
-   "impressions": 673,
-   "posW": 6057,
-   "position": 9,
-   "ctr": 0.0014858841010401188
-  },
-  {
    "key": "christmas card list 2026",
    "clicks": 1,
-   "impressions": 657,
-   "posW": 3285,
+   "impressions": 775,
+   "posW": 3875,
    "position": 5,
-   "ctr": 0.0015220700152207
+   "ctr": 0.0012903225806451613
   },
   {
-   "key": "hanukkah 2026 dates and times",
-   "clicks": 1,
-   "impressions": 656,
-   "posW": 4592,
-   "position": 7,
-   "ctr": 0.001524390243902439
+   "key": "printable calendar 2026",
+   "clicks": 6,
+   "impressions": 728,
+   "posW": 6552,
+   "position": 9,
+   "ctr": 0.008241758241758242
   },
   {
    "key": "when is veterans day 2026",
@@ -3265,6 +3271,14 @@
    "posW": 2472,
    "position": 4,
    "ctr": 0.008090614886731391
+  },
+  {
+   "key": "cpkc holiday train schedule 2026",
+   "clicks": 56,
+   "impressions": 610,
+   "posW": 2440,
+   "position": 4,
+   "ctr": 0.09180327868852459
   },
   {
    "key": "when is remembrance sunday 2026",
@@ -3291,14 +3305,6 @@
    "ctr": 0.018739352640545145
   },
   {
-   "key": "printable calendar 2026",
-   "clicks": 5,
-   "impressions": 584,
-   "posW": 5256,
-   "position": 9,
-   "ctr": 0.008561643835616438
-  },
-  {
    "key": "home depot black friday 2026 dates",
    "clicks": 52,
    "impressions": 581,
@@ -3307,12 +3313,12 @@
    "ctr": 0.08950086058519793
   },
   {
-   "key": "cpkc holiday train schedule 2026",
-   "clicks": 51,
-   "impressions": 562,
-   "posW": 2248,
-   "position": 4,
-   "ctr": 0.09074733096085409
+   "key": "printable calendar",
+   "clicks": 6,
+   "impressions": 561,
+   "posW": 4488,
+   "position": 8,
+   "ctr": 0.0106951871657754
   },
   {
    "key": "is costco open on veterans day 2026",
@@ -3323,36 +3329,28 @@
    "ctr": 0.01615798922800718
   },
   {
+   "key": "cpkc holiday train 2026",
+   "clicks": 27,
+   "impressions": 541,
+   "posW": 2483,
+   "position": 4.589648798521257,
+   "ctr": 0.04990757855822551
+  },
+  {
+   "key": "cpkc holiday train schedule",
+   "clicks": 71,
+   "impressions": 540,
+   "posW": 2384,
+   "position": 4.4148148148148145,
+   "ctr": 0.13148148148148148
+  },
+  {
    "key": "is target open on thanksgiving",
    "clicks": 2,
    "impressions": 534,
    "posW": 3738,
    "position": 7,
    "ctr": 0.003745318352059925
-  },
-  {
-   "key": "december 2026 calendar pdf",
-   "clicks": 1,
-   "impressions": 508,
-   "posW": 3048,
-   "position": 6,
-   "ctr": 0.001968503937007874
-  },
-  {
-   "key": "cpkc holiday train 2026",
-   "clicks": 26,
-   "impressions": 503,
-   "posW": 2293,
-   "position": 4.558648111332008,
-   "ctr": 0.05168986083499006
-  },
-  {
-   "key": "cpkc holiday train schedule",
-   "clicks": 68,
-   "impressions": 503,
-   "posW": 2236,
-   "position": 4.4453280318091455,
-   "ctr": 0.13518886679920478
   },
   {
    "key": "is the day after thanksgiving a holiday",
@@ -3395,14 +3393,6 @@
    "ctr": 0.004246284501061571
   },
   {
-   "key": "nfl sunday ticket black friday 2026",
-   "clicks": 9,
-   "impressions": 453,
-   "posW": 1359,
-   "position": 3,
-   "ctr": 0.019867549668874173
-  },
-  {
    "key": "veterans day free meals list 2026",
    "clicks": 42,
    "impressions": 448,
@@ -3443,20 +3433,20 @@
    "ctr": 0.013440860215053764
   },
   {
-   "key": "shortest day of the year 2026",
-   "clicks": 1,
-   "impressions": 369,
-   "posW": 3690,
-   "position": 10,
-   "ctr": 0.0027100271002710027
+   "key": "new years eve holidays 2026",
+   "clicks": 2,
+   "impressions": 366,
+   "posW": 2928,
+   "position": 8,
+   "ctr": 0.00546448087431694
   },
   {
-   "key": "jcpenney black friday 2026 hours",
-   "clicks": 1,
-   "impressions": 350,
-   "posW": 1050,
-   "position": 3,
-   "ctr": 0.002857142857142857
+   "key": "maxton hall season 3 release date",
+   "clicks": 3,
+   "impressions": 362,
+   "posW": 2322,
+   "position": 6.414364640883978,
+   "ctr": 0.008287292817679558
   },
   {
    "key": "veterans day free meals list",
@@ -3467,20 +3457,20 @@
    "ctr": 0.05847953216374269
   },
   {
+   "key": "nfl sunday ticket black friday 2026",
+   "clicks": 8,
+   "impressions": 337,
+   "posW": 1011,
+   "position": 3,
+   "ctr": 0.02373887240356083
+  },
+  {
    "key": "grey cup 2026 start time",
    "clicks": 2,
    "impressions": 322,
    "posW": 1610,
    "position": 5,
    "ctr": 0.006211180124223602
-  },
-  {
-   "key": "elf day 2026",
-   "clicks": 5,
-   "impressions": 321,
-   "posW": 1748,
-   "position": 5.445482866043614,
-   "ctr": 0.01557632398753894
   },
   {
    "key": "coupe vanier 2026",
@@ -3507,14 +3497,6 @@
    "ctr": 0.029508196721311476
   },
   {
-   "key": "maxton hall season 3 release date",
-   "clicks": 3,
-   "impressions": 303,
-   "posW": 1909,
-   "position": 6.3003300330033,
-   "ctr": 0.009900990099009901
-  },
-  {
    "key": "christ the king sunday 2026",
    "clicks": 5,
    "impressions": 302,
@@ -3537,14 +3519,6 @@
    "posW": 885,
    "position": 3,
    "ctr": 0.04067796610169491
-  },
-  {
-   "key": "new years eve holidays 2026",
-   "clicks": 2,
-   "impressions": 294,
-   "posW": 2352,
-   "position": 8,
-   "ctr": 0.006802721088435374
   },
   {
    "key": "are liquor stores open on thanksgiving",
@@ -3587,6 +3561,14 @@
    "ctr": 0.007168458781362007
   },
   {
+   "key": "when is winter solstice 2026",
+   "clicks": 4,
+   "impressions": 278,
+   "posW": 1390,
+   "position": 5,
+   "ctr": 0.014388489208633094
+  },
+  {
    "key": "2026 veterans day free meals",
    "clicks": 6,
    "impressions": 274,
@@ -3595,12 +3577,12 @@
    "ctr": 0.021897810218978103
   },
   {
-   "key": "printable calendar",
-   "clicks": 1,
-   "impressions": 274,
-   "posW": 2466,
-   "position": 9,
-   "ctr": 0.0036496350364963502
+   "key": "when is the winter solstice 2026",
+   "clicks": 2,
+   "impressions": 266,
+   "posW": 1330,
+   "position": 5,
+   "ctr": 0.007518796992481203
   },
   {
    "key": "first night of hanukkah 2026",
@@ -3611,12 +3593,28 @@
    "ctr": 0.007547169811320755
   },
   {
+   "key": "cpkc holiday train 2026 schedule",
+   "clicks": 27,
+   "impressions": 262,
+   "posW": 919,
+   "position": 3.5076335877862594,
+   "ctr": 0.10305343511450382
+  },
+  {
    "key": "connections nov 12",
    "clicks": 2,
    "impressions": 255,
    "posW": 1275,
    "position": 5,
    "ctr": 0.00784313725490196
+  },
+  {
+   "key": "federal reserve holidays 2027",
+   "clicks": 3,
+   "impressions": 254,
+   "posW": 1524,
+   "position": 6,
+   "ctr": 0.011811023622047244
   },
   {
    "key": "christ the king sunday",
@@ -3633,14 +3631,6 @@
    "posW": 1984,
    "position": 8,
    "ctr": 0.020161290322580645
-  },
-  {
-   "key": "cpkc holiday train 2026 schedule",
-   "clicks": 26,
-   "impressions": 248,
-   "posW": 863,
-   "position": 3.4798387096774195,
-   "ctr": 0.10483870967741936
   },
   {
    "key": "hollywood christmas parade 2026",
@@ -3691,12 +3681,12 @@
    "ctr": 0.04054054054054054
   },
   {
-   "key": "nyse holidays 2027",
-   "clicks": 1,
-   "impressions": 220,
-   "posW": 1760,
+   "key": "free printable calendar",
+   "clicks": 4,
+   "impressions": 222,
+   "posW": 1776,
    "position": 8,
-   "ctr": 0.004545454545454545
+   "ctr": 0.018018018018018018
   },
   {
    "key": "wendy's holiday box 2026",
@@ -3707,20 +3697,12 @@
    "ctr": 0.01834862385321101
   },
   {
-   "key": "burger king peanuts 2026",
-   "clicks": 1,
-   "impressions": 215,
-   "posW": 1720,
-   "position": 8,
-   "ctr": 0.004651162790697674
-  },
-  {
-   "key": "when is winter solstice 2026",
-   "clicks": 4,
-   "impressions": 212,
-   "posW": 1060,
-   "position": 5,
-   "ctr": 0.018867924528301886
+   "key": "holiday train 2026",
+   "clicks": 6,
+   "impressions": 216,
+   "posW": 1296,
+   "position": 6,
+   "ctr": 0.027777777777777776
   },
   {
    "key": "vanier cup",
@@ -3731,12 +3713,12 @@
    "ctr": 0.014150943396226415
   },
   {
-   "key": "when is the winter solstice 2026",
-   "clicks": 2,
+   "key": "free printable december 2026 calendar pdf",
+   "clicks": 6,
    "impressions": 209,
-   "posW": 1045,
-   "position": 5,
-   "ctr": 0.009569377990430622
+   "posW": 1463,
+   "position": 7,
+   "ctr": 0.028708133971291867
   },
   {
    "key": "veterans day 2026 free meals near me",
@@ -3745,6 +3727,14 @@
    "posW": 1435,
    "position": 7,
    "ctr": 0.03414634146341464
+  },
+  {
+   "key": "calendar 2027 with week numbers",
+   "clicks": 22,
+   "impressions": 203,
+   "posW": 510,
+   "position": 2.5123152709359604,
+   "ctr": 0.10837438423645321
   },
   {
    "key": "international mens day 2026",
@@ -3777,14 +3767,6 @@
    "posW": 1592,
    "position": 8,
    "ctr": 0.005025125628140704
-  },
-  {
-   "key": "federal reserve holidays 2027",
-   "clicks": 3,
-   "impressions": 199,
-   "posW": 1194,
-   "position": 6,
-   "ctr": 0.01507537688442211
   },
   {
    "key": "steam black friday sale 2026",
@@ -3851,14 +3833,6 @@
    "ctr": 0.01098901098901099
   },
   {
-   "key": "calendar 2027 with week numbers",
-   "clicks": 17,
-   "impressions": 176,
-   "posW": 456,
-   "position": 2.590909090909091,
-   "ctr": 0.09659090909090909
-  },
-  {
    "key": "what time does the grey cup start",
    "clicks": 2,
    "impressions": 175,
@@ -3867,28 +3841,12 @@
    "ctr": 0.011428571428571429
   },
   {
-   "key": "free printable december 2026 calendar pdf",
-   "clicks": 5,
-   "impressions": 173,
-   "posW": 1038,
-   "position": 6,
-   "ctr": 0.028901734104046242
-  },
-  {
    "key": "bonfire night 2026",
    "clicks": 2,
    "impressions": 169,
    "posW": 1183,
    "position": 7,
    "ctr": 0.011834319526627219
-  },
-  {
-   "key": "holiday train 2026",
-   "clicks": 6,
-   "impressions": 168,
-   "posW": 1008,
-   "position": 6,
-   "ctr": 0.03571428571428571
   },
   {
    "key": "connections nov 26",
@@ -3915,6 +3873,14 @@
    "ctr": 0.012345679012345678
   },
   {
+   "key": "canadian pacific holiday train 2026",
+   "clicks": 5,
+   "impressions": 159,
+   "posW": 541,
+   "position": 3.40251572327044,
+   "ctr": 0.031446540880503145
+  },
+  {
    "key": "kwanzaa 2026",
    "clicks": 2,
    "impressions": 158,
@@ -3939,14 +3905,6 @@
    "ctr": 0.006711409395973154
   },
   {
-   "key": "ncaa football conference championship games",
-   "clicks": 1,
-   "impressions": 146,
-   "posW": 730,
-   "position": 5,
-   "ctr": 0.00684931506849315
-  },
-  {
    "key": "pittsburgh light up night",
    "clicks": 2,
    "impressions": 145,
@@ -3955,20 +3913,20 @@
    "ctr": 0.013793103448275862
   },
   {
+   "key": "freeform 25 days of christmas 2026",
+   "clicks": 3,
+   "impressions": 139,
+   "posW": 1112,
+   "position": 8,
+   "ctr": 0.02158273381294964
+  },
+  {
    "key": "lego advent calendar 2026",
    "clicks": 3,
    "impressions": 136,
    "posW": 816,
    "position": 6,
    "ctr": 0.022058823529411766
-  },
-  {
-   "key": "academy black friday",
-   "clicks": 1,
-   "impressions": 136,
-   "posW": 1088,
-   "position": 8,
-   "ctr": 0.007352941176470588
   },
   {
    "key": "liquor stores open on thanksgiving",
@@ -3995,20 +3953,20 @@
    "ctr": 0.016129032258064516
   },
   {
+   "key": "holiday train schedule 2026",
+   "clicks": 9,
+   "impressions": 122,
+   "posW": 732,
+   "position": 6,
+   "ctr": 0.07377049180327869
+  },
+  {
    "key": "indigenous veterans day 2026",
    "clicks": 7,
    "impressions": 121,
    "posW": 363,
    "position": 3,
    "ctr": 0.05785123966942149
-  },
-  {
-   "key": "free printable calendar",
-   "clicks": 2,
-   "impressions": 119,
-   "posW": 952,
-   "position": 8,
-   "ctr": 0.01680672268907563
   },
   {
    "key": "cps calendar 26-27 chicago",
@@ -4035,6 +3993,14 @@
    "ctr": 0.02586206896551724
   },
   {
+   "key": "elf day 2026",
+   "clicks": 4,
+   "impressions": 114,
+   "posW": 506,
+   "position": 4.43859649122807,
+   "ctr": 0.03508771929824561
+  },
+  {
    "key": "petsmart black friday sale 2026",
    "clicks": 4,
    "impressions": 114,
@@ -4049,14 +4015,6 @@
    "posW": 791,
    "position": 7,
    "ctr": 0.017699115044247787
-  },
-  {
-   "key": "freeform 25 days of christmas 2026",
-   "clicks": 2,
-   "impressions": 109,
-   "posW": 872,
-   "position": 8,
-   "ctr": 0.01834862385321101
   },
   {
    "key": "2027 dependent care fsa limit",
@@ -4089,14 +4047,6 @@
    "posW": 856,
    "position": 8,
    "ctr": 0.009345794392523364
-  },
-  {
-   "key": "2026 calendar with week numbers",
-   "clicks": 1,
-   "impressions": 106,
-   "posW": 424,
-   "position": 4,
-   "ctr": 0.009433962264150943
   },
   {
    "key": "walmart black friday 2026 dates",
@@ -4145,14 +4095,6 @@
    "posW": 792,
    "position": 8,
    "ctr": 0.020202020202020204
-  },
-  {
-   "key": "canadian pacific holiday train 2026",
-   "clicks": 3,
-   "impressions": 95,
-   "posW": 285,
-   "position": 3,
-   "ctr": 0.031578947368421054
   },
   {
    "key": "costco open on veterans day",
@@ -4219,14 +4161,6 @@
    "ctr": 0.022988505747126436
   },
   {
-   "key": "holiday train schedule 2026",
-   "clicks": 7,
-   "impressions": 86,
-   "posW": 516,
-   "position": 6,
-   "ctr": 0.08139534883720931
-  },
-  {
    "key": "when is army navy game 2026",
    "clicks": 4,
    "impressions": 85,
@@ -4259,6 +4193,14 @@
    "ctr": 0.047619047619047616
   },
   {
+   "key": "calendar printable",
+   "clicks": 3,
+   "impressions": 84,
+   "posW": 672,
+   "position": 8,
+   "ctr": 0.03571428571428571
+  },
+  {
    "key": "snl 11/7/26",
    "clicks": 7,
    "impressions": 80,
@@ -4281,6 +4223,14 @@
    "posW": 231,
    "position": 3,
    "ctr": 0.03896103896103896
+  },
+  {
+   "key": "cbs christmas specials 2026",
+   "clicks": 15,
+   "impressions": 76,
+   "posW": 228,
+   "position": 3,
+   "ctr": 0.19736842105263158
   },
   {
    "key": "2026 army navy game",
@@ -4315,19 +4265,19 @@
    "ctr": 0.013888888888888888
   },
   {
-   "key": "snl 11/14/26",
-   "clicks": 1,
-   "impressions": 69,
-   "posW": 276,
-   "position": 4,
-   "ctr": 0.014492753623188406
-  },
-  {
    "key": "focker in law release",
    "clicks": 1,
    "impressions": 69,
    "posW": 345,
    "position": 5,
+   "ctr": 0.014492753623188406
+  },
+  {
+   "key": "snl 11/14/26",
+   "clicks": 1,
+   "impressions": 69,
+   "posW": 276,
+   "position": 4,
    "ctr": 0.014492753623188406
   },
   {
@@ -4361,6 +4311,14 @@
    "posW": 585,
    "position": 9,
    "ctr": 0.03076923076923077
+  },
+  {
+   "key": "2028 calendar printable free",
+   "clicks": 4,
+   "impressions": 65,
+   "posW": 469,
+   "position": 7.2153846153846155,
+   "ctr": 0.06153846153846154
   },
   {
    "key": "free printable calendar 2026 pdf",
@@ -4411,14 +4369,6 @@
    "ctr": 0.015873015873015872
   },
   {
-   "key": "meijer thanksgiving hours 2026",
-   "clicks": 2,
-   "impressions": 63,
-   "posW": 189,
-   "position": 3,
-   "ctr": 0.031746031746031744
-  },
-  {
    "key": "connections november 26",
    "clicks": 2,
    "impressions": 63,
@@ -4427,12 +4377,12 @@
    "ctr": 0.031746031746031744
   },
   {
-   "key": "cbs christmas specials 2026",
-   "clicks": 13,
+   "key": "meijer thanksgiving hours 2026",
+   "clicks": 2,
    "impressions": 63,
    "posW": 189,
    "position": 3,
-   "ctr": 0.20634920634920634
+   "ctr": 0.031746031746031744
   },
   {
    "key": "free printable 2028 calendar",
@@ -4443,19 +4393,19 @@
    "ctr": 0.08064516129032258
   },
   {
-   "key": "connections november 24",
-   "clicks": 2,
-   "impressions": 62,
-   "posW": 434,
-   "position": 7,
-   "ctr": 0.03225806451612903
-  },
-  {
    "key": "is tj maxx open on thanksgiving",
    "clicks": 2,
    "impressions": 62,
    "posW": 124,
    "position": 2,
+   "ctr": 0.03225806451612903
+  },
+  {
+   "key": "connections november 24",
+   "clicks": 2,
+   "impressions": 62,
+   "posW": 434,
+   "position": 7,
    "ctr": 0.03225806451612903
   },
   {
@@ -4473,6 +4423,14 @@
    "posW": 120,
    "position": 2,
    "ctr": 0.03333333333333333
+  },
+  {
+   "key": "2027 calendar with weeks numbered",
+   "clicks": 6,
+   "impressions": 60,
+   "posW": 120,
+   "position": 2,
+   "ctr": 0.1
   },
   {
    "key": "mhsaa football finals schedule",
@@ -4579,19 +4537,19 @@
    "ctr": 0.03773584905660377
   },
   {
-   "key": "kohls black friday 2026 hours",
-   "clicks": 2,
-   "impressions": 53,
-   "posW": 159,
-   "position": 3,
-   "ctr": 0.03773584905660377
-  },
-  {
    "key": "connections november 26 2026",
    "clicks": 2,
    "impressions": 53,
    "posW": 318,
    "position": 6,
+   "ctr": 0.03773584905660377
+  },
+  {
+   "key": "kohls black friday 2026 hours",
+   "clicks": 2,
+   "impressions": 53,
+   "posW": 159,
+   "position": 3,
    "ctr": 0.03773584905660377
   },
   {
@@ -4691,14 +4649,6 @@
    "ctr": 0.047619047619047616
   },
   {
-   "key": "2027 calendar with weeks numbered",
-   "clicks": 4,
-   "impressions": 42,
-   "posW": 84,
-   "position": 2,
-   "ctr": 0.09523809523809523
-  },
-  {
    "key": "liquor store open on thanksgiving",
    "clicks": 4,
    "impressions": 41,
@@ -4731,6 +4681,14 @@
    "ctr": 0.07692307692307693
   },
   {
+   "key": "2027 calendar week numbers",
+   "clicks": 4,
+   "impressions": 38,
+   "posW": 134,
+   "position": 3.526315789473684,
+   "ctr": 0.10526315789473684
+  },
+  {
    "key": "army vs navy game 2026",
    "clicks": 3,
    "impressions": 37,
@@ -4761,6 +4719,14 @@
    "posW": 108,
    "position": 3,
    "ctr": 0.05555555555555555
+  },
+  {
+   "key": "free printable calendar 2028 pdf",
+   "clicks": 6,
+   "impressions": 35,
+   "posW": 127,
+   "position": 3.6285714285714286,
+   "ctr": 0.17142857142857143
   },
   {
    "key": "walmart black friday 2026 flyer printable",
@@ -4881,22 +4847,6 @@
    "posW": 29,
    "position": 1,
    "ctr": 0.20689655172413793
-  },
-  {
-   "key": "2027 calendar week numbers",
-   "clicks": 2,
-   "impressions": 29,
-   "posW": 116,
-   "position": 4,
-   "ctr": 0.06896551724137931
-  },
-  {
-   "key": "2028 calendar printable free",
-   "clicks": 2,
-   "impressions": 29,
-   "posW": 145,
-   "position": 5,
-   "ctr": 0.06896551724137931
   },
   {
    "key": "global entrepreneurship week 2026",
@@ -5243,12 +5193,12 @@
    "ctr": 0.15384615384615385
   },
   {
-   "key": "free printable calendar 2028 pdf",
-   "clicks": 3,
+   "key": "connection hints for dec 3",
+   "clicks": 2,
    "impressions": 12,
-   "posW": 12,
-   "position": 1,
-   "ctr": 0.25
+   "posW": 24,
+   "position": 2,
+   "ctr": 0.16666666666666666
   },
   {
    "key": "2027 money challenge printable free printable",
@@ -5291,6 +5241,14 @@
    "ctr": 0.18181818181818182
   },
   {
+   "key": "nyt connections dec 3",
+   "clicks": 2,
+   "impressions": 11,
+   "posW": 88,
+   "position": 8,
+   "ctr": 0.18181818181818182
+  },
+  {
    "key": "native american heritage month 2026 theme",
    "clicks": 4,
    "impressions": 10,
@@ -5313,6 +5271,54 @@
    "posW": 20,
    "position": 2,
    "ctr": 0.5
+  },
+  {
+   "key": "2026 2027 calendar with week numbers",
+   "clicks": 4,
+   "impressions": 10,
+   "posW": 50,
+   "position": 5,
+   "ctr": 0.4
+  },
+  {
+   "key": "calendar 2027 with weeks",
+   "clicks": 2,
+   "impressions": 9,
+   "posW": 27,
+   "position": 3,
+   "ctr": 0.2222222222222222
+  },
+  {
+   "key": "connections hints 16 nov 2026",
+   "clicks": 3,
+   "impressions": 8,
+   "posW": 16,
+   "position": 2,
+   "ctr": 0.375
+  },
+  {
+   "key": "free calendars",
+   "clicks": 2,
+   "impressions": 8,
+   "posW": 48,
+   "position": 6,
+   "ctr": 0.25
+  },
+  {
+   "key": "what time is the grey cup on",
+   "clicks": 2,
+   "impressions": 7,
+   "posW": 14,
+   "position": 2,
+   "ctr": 0.2857142857142857
+  },
+  {
+   "key": "tube strike 26/11/2026",
+   "clicks": 4,
+   "impressions": 7,
+   "posW": 14,
+   "position": 2,
+   "ctr": 0.5714285714285714
   }
  ],
  "pages": [

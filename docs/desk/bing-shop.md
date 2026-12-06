@@ -1,6 +1,6 @@
 # Bing Webmaster Tools, shop (generated, do not edit)
 
-Read 2026-12-06 09:14 UTC for https://shop.freshcalendars.com/. "In index" is the number of the shop's pages Bing holds; ChatGPT search takes its sources from Bing. Bing's data lags a few days. Source: `scripts/news-bing.mjs`, daily.
+Read 2026-12-06 17:53 UTC for https://shop.freshcalendars.com/. "In index" is the number of the shop's pages Bing holds; ChatGPT search takes its sources from Bing. Bing's data lags a few days. Source: `scripts/news-bing.mjs`, daily.
 
 ## Pages in Bing's index and crawl, last 14 days
 
@@ -24,7 +24,6 @@ Read 2026-12-06 09:14 UTC for https://shop.freshcalendars.com/. "In index" is th
 
 | Day | Clicks | Impressions |
 |---|---:|---:|
-| 2026-11-20 | 0 | 0 |
 | 2026-11-21 | 0 | 63 |
 | 2026-11-22 | 1 | 43 |
 | 2026-11-23 | 2 | 157 |
@@ -38,6 +37,7 @@ Read 2026-12-06 09:14 UTC for https://shop.freshcalendars.com/. "In index" is th
 | 2026-12-01 | 1 | 170 |
 | 2026-12-02 | 3 | 135 |
 | 2026-12-03 | 0 | 129 |
+| 2026-12-04 | 1 | 90 |
 
 ## Top pages, last 28 days
 
@@ -46,29 +46,29 @@ Read 2026-12-06 09:14 UTC for https://shop.freshcalendars.com/. "In index" is th
 | https://shop.freshcalendars.com/black-friday-advent-calendar-deals | 1 | 40 | 3 |
 | https://shop.freshcalendars.com/articles/fillable-advent-calendars | 0 | 19 | 6 |
 | https://shop.freshcalendars.com/articles/best-budget-planners | 1 | 18 | 6 |
-| https://shop.freshcalendars.com/articles/candle-advent-calendars | 0 | 5 | 5 |
-| https://shop.freshcalendars.com/articles/paper-advent-calendars | 0 | 5 | 6 |
 | https://shop.freshcalendars.com/products/chapstick-2026-countdown-advent-calendar-12-lip-balms | 0 | 5 | 7 |
+| https://shop.freshcalendars.com/articles/paper-advent-calendars | 0 | 5 | 6 |
+| https://shop.freshcalendars.com/articles/candle-advent-calendars | 0 | 5 | 5 |
 | https://shop.freshcalendars.com/products/zicoto-2027-student-planner | 3 | 4 | 5 |
 | https://shop.freshcalendars.com/2027-wall-calendars-with-holidays | 2 | 4 | 2 |
 | https://shop.freshcalendars.com/articles/nativity-advent-calendars | 0 | 4 | 6 |
-| https://shop.freshcalendars.com/products/nat-geo-science-advent-calendar-2026-24-day-kit | 0 | 3 | 7 |
 | https://shop.freshcalendars.com/products/daily-gen-x-trivia-2027-desk-calendar | 0 | 3 | 4 |
+| https://shop.freshcalendars.com/products/nat-geo-science-advent-calendar-2026-24-day-kit | 0 | 3 | 7 |
 | https://shop.freshcalendars.com/articles/best-teacher-planners | 0 | 2 | 1 |
-| https://shop.freshcalendars.com/articles/art-supply-advent-calendars | 0 | 2 | 4 |
-| https://shop.freshcalendars.com/products/frankford-mars-candy-advent-calendar-24-days-9-03-oz | 0 | 2 | 6 |
 | https://shop.freshcalendars.com/products/monthly-planner-2027-2031-5-year-calendar-planner | 0 | 2 | 2 |
+| https://shop.freshcalendars.com/products/frankford-mars-candy-advent-calendar-24-days-9-03-oz | 0 | 2 | 6 |
+| https://shop.freshcalendars.com/articles/art-supply-advent-calendars | 0 | 2 | 4 |
 | https://shop.freshcalendars.com/products/oxford-weekly-planner-softcover-52-weeks | 1 | 1 | 7 |
 | https://shop.freshcalendars.com/articles/january-calendar | 0 | 1 | 1 |
-| https://shop.freshcalendars.com/products/omg-facts-2027-daily-desk-calendar | 0 | 1 | 10 |
-| https://shop.freshcalendars.com/articles/planners-under-15 | 0 | 1 | 3 |
-| https://shop.freshcalendars.com/products/wanderings-standard-travelers-notebook-genuine-leather-journal | 0 | 1 | 8 |
-| https://shop.freshcalendars.com/articles/best-daily-planners | 0 | 1 | 1 |
-| https://shop.freshcalendars.com/articles/best-sketchbooks | 0 | 1 | 2 |
 | https://shop.freshcalendars.com/products/oxford-one-line-a-day-5-year-journal-366-pages-black-hardcover | 0 | 1 | 4 |
+| https://shop.freshcalendars.com/articles/planners-under-15 | 0 | 1 | 3 |
+| https://shop.freshcalendars.com/articles/best-daily-planners | 0 | 1 | 1 |
+| https://shop.freshcalendars.com/products/omg-facts-2027-daily-desk-calendar | 0 | 1 | 10 |
+| https://shop.freshcalendars.com/articles/best-sketchbooks | 0 | 1 | 2 |
 | https://shop.freshcalendars.com/products/forvencer-lined-spiral-journal-notebook-with-numbered-pages | 0 | 1 | 5 |
 | https://shop.freshcalendars.com/products/calenbo-4-month-magnetic-dry-erase-wall-calendar-36-x-24-in | 0 | 1 | 6 |
 | https://shop.freshcalendars.com/products/2027-daily-life-hacks-easel-desk-calendar | 0 | 1 | 8 |
+| https://shop.freshcalendars.com/products/wanderings-standard-travelers-notebook-genuine-leather-journal | 0 | 1 | 8 |
 
 ## Top queries, last 28 days
 
@@ -76,10 +76,10 @@ Read 2026-12-06 09:14 UTC for https://shop.freshcalendars.com/. "In index" is th
 |---|---:|---:|---:|
 | funko pop advent calendar | 0 | 22 | 8 |
 | site:shop.freshcalendars.com | 0 | 20 | 6 |
+| fishing advent calendar | 0 | 18 | 8 |
+| slime advent calendar | 0 | 11 | 8 |
 | site:shop.freshcalendars.com 2027 calendar | 1 | 10 | 6 |
 | nativity advent calendar | 0 | 10 | 6 |
-| slime advent calendar | 0 | 8 | 9 |
-| fishing advent calendar | 0 | 8 | 8 |
 | harry potter advent calendar | 0 | 8 | 8 |
 | empty advent calendars to fill | 0 | 5 | 8.8 |
 | blackfridayadventcalendars | 0 | 4 | 4 |
@@ -87,30 +87,30 @@ Read 2026-12-06 09:14 UTC for https://shop.freshcalendars.com/. "In index" is th
 | 2027 wall calendar with holidays | 0 | 4 | 6 |
 | freshcalenders.com | 0 | 4 | 3 |
 | zicoto planner 2027-2028 | 3 | 3 | 5 |
-| advent calendar 2026 black friday | 0 | 3 | 1 |
 | advent calendar black friday sale | 0 | 3 | 8 |
 | candle craft calander | 0 | 3 | 7 |
+| advent calendar 2026 black friday | 0 | 3 | 1 |
 | gen x 2027 desk calendar | 0 | 3 | 4 |
 | wall touch digital calendar | 0 | 3 | 9 |
-| national geographic dig out calendar | 0 | 3 | 4 |
-| freshcalendars.com | 0 | 3 | 4 |
 | journaling advent calendar | 0 | 3 | 8 |
-| best budget planner for each month with pockets to write in paper | 1 | 2 | 3 |
+| freshcalendars.com | 0 | 3 | 4 |
+| national geographic dig out calendar | 0 | 3 | 4 |
+| squishy advent calendar 2026 | 0 | 3 | 7 |
 | https://shop.freshcalendars.com/2027-wall-calendars-with-holidays | 1 | 2 | 2 |
-| vca candle advent calendar | 0 | 2 | 3 |
+| best budget planner for each month with pockets to write in paper | 1 | 2 | 3 |
+| 5-year wirebound planner 2027–2031 | 0 | 2 | 2 |
 | empty advent calender to fill | 0 | 2 | 10 |
-| chapstick advent calendar | 0 | 2 | 9 |
-| 2027 teacher planner: weekly & monthly lesson plan book for teachers, january – december 2027 / class roster, grade book, attendance & parent... what's inside | 0 | 2 | 4 |
 | blue gottage nativity advent reviews | 0 | 2 | 5 |
+| 2027 teacher planner: weekly & monthly lesson plan book for teachers, january – december 2027 / class roster, grade book, attendance & parent... what's inside | 0 | 2 | 4 |
+| vca candle advent calendar | 0 | 2 | 3 |
 | daily planner book for teacher | 0 | 2 | 8 |
 | adventskalender 2026 black friday | 0 | 2 | 6 |
-| 5-year wirebound planner 2027–2031 | 0 | 2 | 2 |
+| chapstick advent calendar | 0 | 2 | 9 |
 | shop fresh calendars | 1 | 2 | 2 |
 | best daily only planners | 1 | 2 | 3 |
-| black friday deals advent calenders | 0 | 2 | 2 |
-| slime advebt calendar | 0 | 2 | 10 |
-| different size of advent calendar | 0 | 2 | 4 |
-| shakespeare advent calendar | 0 | 2 | 10 |
 | hotel chocolat hot chocolate advent calendar | 0 | 2 | 9 |
+| shakespeare advent calendar | 0 | 2 | 10 |
+| harry potter charm braclet advent calendar | 0 | 2 | 8 |
+| chapstick advent 2026 | 0 | 2 | 7 |
 | 3d nativity advent calendar 2026 / 24-day buildable christmas nativity set 24 days of diy christian building block decor / religious nativity scene sets | 0 | 2 | 6 |
-| traditional advent calendar – no chocolate what pictures are behind the doors | 0 | 2 | 5 |
+| barkbox advent calendar 2026 | 0 | 2 | 6 |
