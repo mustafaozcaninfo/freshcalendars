@@ -1,9 +1,9 @@
 ---
 title: "College Football Bowl Schedule 2026-27: 37 Bowls, Dec. 12-Jan. 25"
-description: "College football bowl season 2026-27 runs Dec. 12 to Jan. 25: 37 bowls, 11 playoff games, kickoff and TV for each. Jan. 1 order is set Dec. 6."
+description: "College football bowl season 2026-27 runs Dec. 12 to Jan. 25: 37 bowls, 11 playoff games, 12 bowl matchups set, plus kickoff and TV for each."
 type: news
 publishedAt: "2026-11-01T01:20:00-05:00"
-updatedAt: "2026-12-06T12:48:00-05:00"
+updatedAt: "2026-12-06T15:24:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["bowl schedule 2026-27", "college football bowl games dates times TV", "CFP schedule 2026 first round quarterfinal dates", "college football playoff schedule 2026"]
@@ -22,27 +22,27 @@ assets:
     rows:
       - ["Fri., Dec. 4", "Sun Belt 7 p.m. ESPN; Big 12 8 p.m. ABC; Pac-12 8 p.m. CBS; Mountain West 9 p.m. FOX"]
       - ["Sat., Dec. 5", "Atlantic Coast noon ABC; Mid-American noon ESPN; Southeastern 4 p.m. ABC; Big Ten 8 p.m. FOX; American 8 p.m. ABC"]
-      - ["Sun., Dec. 6", "Playoff Selection Day: bowl matchups announced today"]
-      - ["Sat., Dec. 12", "Celebration Bowl noon ABC; Army-Navy Game 3 p.m. CBS"]
+      - ["Sun., Dec. 6", "Playoff Selection Day: 12-team bracket and first bowl matchups announced"]
+      - ["Sat., Dec. 12", "Celebration Bowl (South Carolina State-Prairie View A&M) noon ABC; Army-Navy Game 3 p.m. CBS"]
       - ["Tue., Dec. 15", "Salute to Veterans Bowl 5:30 p.m. ESPN; Frisco Football Classic 9 p.m. ESPN"]
       - ["Wed., Dec. 16", "San Juan Bowl 7:30 p.m. CBS Sports Network"]
-      - ["Fri., Dec. 18", "Boca Raton Bowl 11 a.m. ESPN; Gasparilla Bowl 2:30 p.m. ESPN; playoff first round 8 p.m. ESPN"]
-      - ["Sat., Dec. 19", "Playoff first round: noon ABC and ESPN; 3:30 and 7:30 p.m. TNT, truTV and HBO Max"]
-      - ["Mon., Dec. 21", "Myrtle Beach Bowl 11 a.m. ESPN; Idaho Potato Bowl 2:30 p.m. ESPN"]
-      - ["Tue., Dec. 22", "Puerto Rico Bowl 1:30 p.m.; Cure Bowl 5 p.m.; Independence Bowl 8:30 p.m. (all ESPN)"]
-      - ["Wed., Dec. 23", "New Orleans 2 p.m. ESPN; Armed Forces 5:30 p.m. ESPN; Poinsettia 7:30 p.m. The CW; Frisco 9 p.m. ESPN"]
+      - ["Fri., Dec. 18", "Boca Raton Bowl 11 a.m. ESPN; Gasparilla Bowl 2:30 p.m. ESPN; CFP Indiana at Brigham Young University (BYU) 8 p.m. ESPN"]
+      - ["Sat., Dec. 19", "CFP: Iowa at Tennessee noon ABC, ESPN; Boise State at Texas 3:30 p.m. and Texas Tech at Miami 7:30 p.m., TNT, truTV, HBO Max"]
+      - ["Mon., Dec. 21", "Myrtle Beach Bowl 11 a.m. ESPN; Idaho Potato Bowl (Western Michigan-Texas State) 2:30 p.m. ESPN"]
+      - ["Tue., Dec. 22", "Puerto Rico Bowl (Miami OH-Delaware) 1:30 p.m.; Cure Bowl 5 p.m.; Independence Bowl 8:30 p.m. (all ESPN)"]
+      - ["Wed., Dec. 23", "New Orleans (Jacksonville State-Louisiana) 2 p.m. ESPN; Armed Forces 5:30 p.m. ESPN; Poinsettia 7:30 p.m. The CW; Frisco 9 p.m. ESPN"]
       - ["Thu., Dec. 24", "New Mexico Bowl 2:30 p.m. ESPN; Hawai'i Bowl 7 p.m. ESPN"]
-      - ["Sat., Dec. 26", "Pinstripe noon ABC; Fenway 2 p.m. ESPN; Duke's Mayo 3:30 p.m. ABC; 68 Ventures 5:30 p.m. ESPN; Cactus 7:30 p.m. ABC"]
-      - ["Mon., Dec. 28", "Military Bowl 2 p.m. ESPN; Holiday Bowl 5 p.m. The CW"]
-      - ["Tue., Dec. 29", "Birmingham Bowl 2 p.m.; Pop-Tarts Bowl 5:30 p.m.; Alamo Bowl 9 p.m. (all ESPN)"]
-      - ["Wed., Dec. 30", "Gator Bowl 11:30 a.m. ESPN; Music City Bowl 3 p.m. ESPN; Fiesta Bowl quarterfinal 7:30 p.m. TNT, truTV, HBO Max"]
-      - ["Thu., Dec. 31", "ReliaQuest noon ESPN; Sun Bowl 2 p.m. CBS; Las Vegas 3:45 p.m. ESPN; Texas Bowl 7:30 p.m. ESPN"]
-      - ["Fri., Jan. 1, 2027", "Quarterfinals: Cotton, Rose and Peach Bowls at noon TNT, truTV, HBO Max; 4 p.m. ABC, ESPN; 8 p.m. ESPN; order set Dec. 6"]
-      - ["Sat., Jan. 2, 2027", "Citrus noon ABC; First Responder 3:30 p.m. ABC; Arizona 4:30 p.m. The CW; Liberty 7:30 p.m. ABC"]
+      - ["Sat., Dec. 26", "Pinstripe (Virginia-Northwestern) noon ABC; Fenway 2 p.m. ESPN; Duke's Mayo 3:30 p.m. ABC; 68 Ventures 5:30 p.m. ESPN; Cactus 7:30 p.m. ABC"]
+      - ["Mon., Dec. 28", "Military (Virginia Tech-Army) 2 p.m. ESPN; Holiday Bowl 5 p.m. The CW"]
+      - ["Tue., Dec. 29", "Birmingham Bowl 2 p.m.; Pop-Tarts (Clemson-Oklahoma State) 5:30 p.m.; Alamo (Houston-Oregon) 9 p.m. (all ESPN)"]
+      - ["Wed., Dec. 30", "Gator (Louisville-Auburn) 11:30 a.m.; Music City (Penn State-Kentucky) 3 p.m. (both ESPN); Fiesta quarterfinal 7:30 p.m. TNT, truTV, HBO Max"]
+      - ["Thu., Dec. 31", "ReliaQuest (Florida-Nebraska) noon ESPN; Sun Bowl 2 p.m. CBS; Las Vegas 3:45 p.m. ESPN; Texas Bowl 7:30 p.m. ESPN"]
+      - ["Fri., Jan. 1, 2027", "Quarterfinals: Cotton noon TNT, truTV, HBO Max; Peach 4 p.m. ABC, ESPN; Rose 8 p.m. ESPN"]
+      - ["Sat., Jan. 2, 2027", "Citrus (Oklahoma-Wisconsin) noon ABC; First Responder 3:30 p.m. ABC; Arizona 4:30 p.m. The CW; Liberty 7:30 p.m. ABC"]
       - ["Thu., Jan. 14, 2027", "Orange Bowl semifinal 7:30 p.m. TNT, truTV, HBO Max, Miami Gardens"]
       - ["Fri., Jan. 15, 2027", "Sugar Bowl semifinal 7:30 p.m. ABC, ESPN, New Orleans"]
       - ["Mon., Jan. 25, 2027", "National Championship 7:30 p.m. ABC, ESPN, Las Vegas"]
-    note: "Source: ESPN college football bowl and playoff schedule (Nov. 14, 2026); National Collegiate Athletic Association (NCAA) bowl schedule and College Football Playoff schedule (Dec. 6, 2026); FOX Sports (Nov. 14, 2026). Times can change; check ESPN."
+    note: "Source: ESPN college football bowl and playoff schedule (Nov. 14, 2026); National Collegiate Athletic Association (NCAA) bowl schedule and College Football Playoff schedule and bowl matchups (Dec. 6, 2026); CFP bracket (Dec. 6, 2026); FOX Sports (Nov. 14, 2026). Times can change; check ESPN."
     noKit: "printable predates the kits; a silent update keeps its layout and changes the facts only"
     description: "A one-page 2026-27 college football bowl season watch sheet with one row per day from the conference title games to the Jan. 25 national championship, Eastern Time kickoffs and networks."
     alt: "Printable college football bowl schedule 2026-27 watch sheet listing every game day from Dec. 4 to Jan. 25 with Eastern Time kickoffs and networks"
@@ -58,23 +58,47 @@ hero:
     author: "A.J. Lipp"
 summary:
   - "ESPN's schedule lists 37 bowl games, the Army-Navy Game and 11 College Football Playoff (CFP) games from Saturday, Dec. 12, 2026, to Monday, Jan. 25, 2027."
-  - "CFP Selection Day is Sunday, Dec. 6, when the matchups are announced; the three New Year's Day quarterfinals (Cotton, Rose and Peach Bowls) use noon, 4 p.m. and 8 p.m. ET windows that are assigned that day."
+  - "Matchups were announced Sunday, Dec. 6: 12 of the 37 bowls have both teams set, and the 12-team CFP bracket puts No. 1 Georgia, No. 2 Utah, No. 3 Notre Dame and No. 4 Wake Forest on first-round byes, with the first round on Dec. 18-19."
+  - "The Jan. 1 quarterfinals are the Cotton Bowl at noon ET, the Peach Bowl at 4 p.m. and the Rose Bowl at 8 p.m., according to the National Collegiate Athletic Association (NCAA) site NCAA.com and CBS Sports."
   - "By our count of the tables, ESPN carries 31 of the 49 games, ABC 11, Turner Network Television (TNT), truTV and HBO Max 5 each, The CW 3, CBS 2 and CBS Sports Network (CBSSN) 1; simulcasts count for each network."
-  - "Saturday, Dec. 26 has the most games on one day (five). There are no games on Friday, Dec. 25 or Sunday, Dec. 27."
 faq:
   - q: "When does the 2026-27 college bowl season start?"
     a: "The Cricket Celebration Bowl at Mercedes-Benz Stadium in Atlanta kicks off the bowl slate on Saturday, Dec. 12, 2026, at noon ET on ABC, according to ESPN. The Army-Navy Game follows at 3 p.m. ET on CBS. The San Juan Bowl on Wednesday, Dec. 16 kicks off at 7:30 p.m. ET on CBS Sports Network (CBSSN), according to NCAA.com."
   - q: "When are the bowl matchups announced?"
-    a: "Today, Sunday, Dec. 6, 2026, on CFP Selection Day, according to FOX Sports and ESPN's schedule; the CFP show runs noon to 3 p.m. ET on ESPN. As of 12:46 p.m. ET, no bowl matchups were posted on official pages, so this story lists games, not matchups."
+    a: "They were announced Sunday, Dec. 6, 2026, on CFP Selection Day. NCAA.com and CBS Sports agree on 12 of the 37 bowl matchups (the ones filled in the tables below), and the CFP bracket is set. The other bowls show not yet announced until their teams are confirmed."
   - q: "What are the College Football Playoff dates in 2026-27?"
-    a: "First round Friday, Dec. 18 (8 p.m. ET, ESPN) and Saturday, Dec. 19 (noon on ABC and ESPN; 3:30 and 7:30 p.m. on TNT, truTV and HBO Max) at campus sites; quarterfinals Wednesday, Dec. 30 (Fiesta Bowl) and Friday, Jan. 1 (Cotton, Rose and Peach Bowls); semifinals Thursday, Jan. 14 (Orange Bowl) and Friday, Jan. 15 (Sugar Bowl); national championship Monday, Jan. 25, 2027, in Las Vegas. All per ESPN's schedule."
+    a: "First round Friday, Dec. 18 (8 p.m. ET, ESPN) and Saturday, Dec. 19 (noon on ABC and ESPN; 3:30 and 7:30 p.m. on TNT, truTV and HBO Max) at the higher seed's stadium; quarterfinals Wednesday, Dec. 30 (Fiesta Bowl) and Friday, Jan. 1 (Cotton, Rose and Peach Bowls); semifinals Thursday, Jan. 14 (Orange Bowl) and Friday, Jan. 15 (Sugar Bowl); national championship Monday, Jan. 25, 2027, in Las Vegas. All per ESPN's schedule."
   - q: "What time is the Rose Bowl on Jan. 1, 2027?"
-    a: "Not yet announced for the Rose Bowl alone. The College Football Playoff schedule puts the Rose, Cotton and Peach Bowl quarterfinals at noon ET (TNT, truTV and HBO Max), 4 p.m. ET (ABC and ESPN) and 8 p.m. ET (ESPN) on Friday, Jan. 1, and assigns the games to those windows on Selection Day, today, Sunday, Dec. 6, according to FOX Sports and the CFP."
+    a: "8 p.m. ET on ESPN, according to NCAA.com and CBS Sports, with No. 4 Wake Forest playing the winner of the Boise State-Texas first-round game. The Cotton Bowl is at noon ET (TNT, truTV, HBO Max) and the Peach Bowl at 4 p.m. ET (ABC, ESPN). The CFP's own site still lists the Jan. 1 times as to be determined."
   - q: "Are there bowl games on Christmas Day?"
     a: "No. ESPN's schedule has no college bowl games on Friday, Dec. 25 or Sunday, Dec. 27, 2026. The games resume on Saturday, Dec. 26 with the Pinstripe Bowl at noon ET on ABC."
   - q: "Which channel shows the most bowl games?"
     a: "ESPN. Of the 49 games in our tables, ESPN has 31 (six of them CFP games, four of those simulcast with ABC), ABC 11, Turner Network Television (TNT), truTV and HBO Max 5 each, The CW 3, CBS 2 and CBS Sports Network (CBSSN) 1, the San Juan Bowl."
 sources:
+  - title: "2026-27 college football bowl game schedule, scores, TV channels, times"
+    url: "https://www.ncaa.com/news/football/article/2026-12-06/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+    publisher: "NCAA.com"
+    date: "2026-12-06"
+  - title: "College Football Playoff bracket, schedule, rankings, seeds"
+    url: "https://www.ncaa.com/news/football/article/2026-12-06/college-football-playoff-bracket-schedule-rankings-seeds"
+    publisher: "NCAA.com"
+    date: "2026-12-06"
+  - title: "2026-27 college football bowl schedule, games, dates, locations, kickoff times, TV channels"
+    url: "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/"
+    publisher: "CBS Sports"
+    date: "2026-12-06"
+  - title: "CFP Selection Committee Announces Final Top 25 Rankings of 2026"
+    url: "https://www.collegefootballplayoff.com/news/2026/12/6/rankings"
+    publisher: "College Football Playoff"
+    date: "2026-12-06"
+  - title: "TaxSlayer Gator Bowl"
+    url: "https://www.taxslayergatorbowl.com/"
+    publisher: "TaxSlayer Gator Bowl"
+    date: "2026-12-06"
+  - title: "Pinstripe Bowl"
+    url: "https://www.mlb.com/yankees/pinstripe-bowl"
+    publisher: "New York Yankees"
+    date: "2026-12-06"
   - title: "College football bowl and playoff schedule 2026"
     url: "https://www.espn.com/college-football/schedule/_/week/1/year/2026/seasontype/3"
     publisher: "ESPN"
@@ -135,7 +159,7 @@ draft: false
 
 **College football's 2026-27 postseason runs from Saturday, Dec. 12, 2026, to Monday, Jan. 25, 2027, with 37 bowl games, the Army-Navy Game and 11 College Football Playoff (CFP) games, according to ESPN's schedule checked Nov. 14.** Below: every date, kickoff in Eastern Time (ET) and channel, a count by network, what the times mean on the West Coast, and a one-page watch sheet.
 
-The matchups are announced today, Sunday, Dec. 6, 2026, on CFP Selection Day (the CFP show runs noon to 3 p.m. ET on ESPN). As of 12:46 p.m. ET the CFP site had not posted the bracket and no bowl matchups were on official pages, so this story lists games and kickoffs and does not name teams. The same day sets which of the three Jan. 1 quarterfinals goes in the noon, 4 p.m. and 8 p.m. ET windows.
+Bowl matchups and the CFP bracket came out Sunday, Dec. 6, 2026. Of the 37 bowls, 12 have both teams confirmed by the National Collegiate Athletic Association (NCAA) site NCAA.com and CBS Sports (or the bowl's own page); the rest show "not yet announced" in the Matchup column and stay "not yet announced" here until confirmed. The CFP's final rankings put No. 1 Georgia, No. 2 Utah, No. 3 Notre Dame and No. 4 Wake Forest on first-round byes, and the first round is Dec. 18-19 at the higher seed's stadium, opening with No. 9 Indiana at No. 8 Brigham Young University (BYU) on Friday, Dec. 18.
 
 ## How many bowl and playoff games are there, and when?
 
@@ -144,7 +168,7 @@ The counts below come from our tally of ESPN's schedule, not from a separate rel
 | Phase | Dates | Games |
 |---|---|---|
 | Bowl games before Christmas | Dec. 12-24 | 17 bowls, plus the Army-Navy Game |
-| CFP first round | Dec. 18-19 | 4 games at campus sites |
+| CFP first round | Dec. 18-19 | 4 games at the higher seed's stadium |
 | Bowl games after Christmas | Dec. 26-Jan. 2 | 20 bowls |
 | CFP quarterfinals | Dec. 30 and Jan. 1 | 4 games |
 | CFP semifinals | Jan. 14-15, 2027 | 2 games |
@@ -154,7 +178,7 @@ The 20 bowls after Christmas are 16 on Dec. 26-31 and four on Jan. 2. Saturday, 
 
 ## Conference championship weekend and Selection Day, Dec. 4-6
 
-The regular season ends with title games on Friday, Dec. 4 and Saturday, Dec. 5, then Selection Day on Sunday, Dec. 6, when the bowl matchups are announced today, per ESPN's schedule. Our [conference championship games story](/news/college-football-conference-championship-games-2026-schedule-times-tv/) has the matchups and kickoffs; the listing here is ESPN's. It includes the Atlantic Coast Conference (ACC), Mid-American Conference (MAC) and Southeastern Conference (SEC) games.
+The regular season ends with title games on Friday, Dec. 4 and Saturday, Dec. 5, then Selection Day on Sunday, Dec. 6, when the bowl matchups and the CFP bracket were announced. Our [conference championship games story](/news/college-football-conference-championship-games-2026-schedule-times-tv/) has the matchups and kickoffs; the listing here is ESPN's. It includes the Atlantic Coast Conference (ACC), Mid-American Conference (MAC) and Southeastern Conference (SEC) games.
 
 | Date | Game | Time (ET) | TV |
 |---|---|---|---|
@@ -171,82 +195,82 @@ The regular season ends with title games on Friday, Dec. 4 and Saturday, Dec. 5,
 
 ## Which bowl games are played Dec. 12-24?
 
-The first bowl is on Saturday, Dec. 12, and the [Army-Navy Game](/news/army-navy-game-2026-date-kickoff-time-metlife-stadium-tv/) shares that day. The CFP first round falls inside this stretch, on Friday, Dec. 18 and Saturday, Dec. 19, at campus sites, two of them on Turner Network Television (TNT), truTV and HBO Max. The San Juan Bowl on Wednesday, Dec. 16 kicks off at 7:30 p.m. ET on CBS Sports Network (CBSSN), according to National Collegiate Athletic Association (NCAA) site NCAA.com; the bowl and the Sun Belt Conference confirm the time.
+The first bowl is on Saturday, Dec. 12, and the [Army-Navy Game](/news/army-navy-game-2026-date-kickoff-time-metlife-stadium-tv/) shares that day. The CFP first round falls inside this stretch, on Friday, Dec. 18 and Saturday, Dec. 19, at the higher seed's stadium, two of them on Turner Network Television (TNT), truTV and HBO Max. The San Juan Bowl on Wednesday, Dec. 16 kicks off at 7:30 p.m. ET on CBS Sports Network (CBSSN), according to National Collegiate Athletic Association (NCAA) site NCAA.com; the bowl and the Sun Belt Conference confirm the time.
 
-| Date | Game | Stadium, city | Time (ET) | TV |
-|---|---|---|---|---|
-| Sat., Dec. 12 | Cricket Celebration Bowl | Mercedes-Benz Stadium, Atlanta | 12 p.m. | ABC |
-| Sat., Dec. 12 | Army-Navy Game | MetLife Stadium, East Rutherford, N.J. | 3 p.m. | CBS |
-| Tue., Dec. 15 | IS4S Salute to Veterans Bowl | Cramton Bowl, Montgomery, Ala. | 5:30 p.m. | ESPN |
-| Tue., Dec. 15 | Frisco Football Classic | Ford Center at The Star, Frisco, Texas | 9 p.m. | ESPN |
-| Wed., Dec. 16 | TransPerfect San Juan Bowl | Hiram Bithorn Stadium, San Juan, Puerto Rico | 7:30 p.m. | CBSSN |
-| Fri., Dec. 18 | Boca Raton Bowl | Flagler Credit Union Stadium, Boca Raton, Fla. | 11 a.m. | ESPN |
-| Fri., Dec. 18 | Gasparilla Bowl | Raymond James Stadium, Tampa | 2:30 p.m. | ESPN |
-| Fri., Dec. 18 | CFP first round | Higher seed's stadium | 8 p.m. | ESPN |
-| Sat., Dec. 19 | CFP first round | Campus site | 12 p.m. | ABC, ESPN |
-| Sat., Dec. 19 | CFP first round | Campus site | 3:30 p.m. | TNT, truTV, HBO Max |
-| Sat., Dec. 19 | CFP first round | Campus site | 7:30 p.m. | TNT, truTV, HBO Max |
-| Mon., Dec. 21 | Myrtle Beach Bowl | Brooks Stadium, Conway, S.C. | 11 a.m. | ESPN |
-| Mon., Dec. 21 | Famous Idaho Potato Bowl | Albertsons Stadium, Boise | 2:30 p.m. | ESPN |
-| Tue., Dec. 22 | Puerto Rico Bowl | Juan Ramón Loubriel Stadium, Bayamón, Puerto Rico | 1:30 p.m. | ESPN |
-| Tue., Dec. 22 | StaffDNA Cure Bowl | Acrisure Bounce House, Orlando | 5 p.m. | ESPN |
-| Tue., Dec. 22 | Independence Bowl | Independence Stadium, Shreveport, La. | 8:30 p.m. | ESPN |
-| Wed., Dec. 23 | New Orleans Bowl | Caesars Superdome, New Orleans | 2 p.m. | ESPN |
-| Wed., Dec. 23 | Armed Forces Bowl | Amon G. Carter Stadium, Fort Worth | 5:30 p.m. | ESPN |
-| Wed., Dec. 23 | Poinsettia Bowl | Snapdragon Stadium, San Diego | 7:30 p.m. | The CW |
-| Wed., Dec. 23 | Frisco Bowl | Ford Center at The Star, Frisco | 9 p.m. | ESPN |
-| Thu., Dec. 24 | New Mexico Bowl | University Stadium, Albuquerque | 2:30 p.m. | ESPN |
-| Thu., Dec. 24 | Hawai'i Bowl | Clarence T.C. Ching Athletics Complex, Honolulu | 7 p.m. | ESPN |
+| Date | Game | Stadium, city | Time (ET) | TV  Matchup |
+|---|---|---|---|---|---|
+| Sat., Dec. 12 | Cricket Celebration Bowl | Mercedes-Benz Stadium, Atlanta | 12 p.m. | ABC | South Carolina State vs. Prairie View A&M |
+| Sat., Dec. 12 | Army-Navy Game | MetLife Stadium, East Rutherford, N.J. | 3 p.m. | CBS | Army vs. Navy |
+| Tue., Dec. 15 | IS4S Salute to Veterans Bowl | Cramton Bowl, Montgomery, Ala. | 5:30 p.m. | ESPN | not yet announced |
+| Tue., Dec. 15 | Frisco Football Classic | Ford Center at The Star, Frisco, Texas | 9 p.m. | ESPN | not yet announced |
+| Wed., Dec. 16 | TransPerfect San Juan Bowl | Hiram Bithorn Stadium, San Juan, Puerto Rico | 7:30 p.m. | CBSSN | not yet announced |
+| Fri., Dec. 18 | Boca Raton Bowl | Flagler Credit Union Stadium, Boca Raton, Fla. | 11 a.m. | ESPN | not yet announced |
+| Fri., Dec. 18 | Gasparilla Bowl | Raymond James Stadium, Tampa | 2:30 p.m. | ESPN | not yet announced |
+| Fri., Dec. 18 | CFP first round | Higher seed's stadium | 8 p.m. | ESPN | No. 9 Indiana at No. 8 BYU |
+| Sat., Dec. 19 | CFP first round | Higher seed's stadium | 12 p.m. | ABC, ESPN | No. 11 Iowa at No. 6 Tennessee |
+| Sat., Dec. 19 | CFP first round | Higher seed's stadium | 3:30 p.m. | TNT, truTV, HBO Max | No. 12 Boise State at No. 5 Texas |
+| Sat., Dec. 19 | CFP first round | Higher seed's stadium | 7:30 p.m. | TNT, truTV, HBO Max | No. 10 Texas Tech at No. 7 Miami |
+| Mon., Dec. 21 | Myrtle Beach Bowl | Brooks Stadium, Conway, S.C. | 11 a.m. | ESPN | not yet announced |
+| Mon., Dec. 21 | Famous Idaho Potato Bowl | Albertsons Stadium, Boise | 2:30 p.m. | ESPN | Western Michigan vs. Texas State |
+| Tue., Dec. 22 | Puerto Rico Bowl | Juan Ramón Loubriel Stadium, Bayamón, Puerto Rico | 1:30 p.m. | ESPN | Miami (Ohio) vs. Delaware |
+| Tue., Dec. 22 | StaffDNA Cure Bowl | Acrisure Bounce House, Orlando | 5 p.m. | ESPN | not yet announced |
+| Tue., Dec. 22 | Independence Bowl | Independence Stadium, Shreveport, La. | 8:30 p.m. | ESPN | not yet announced |
+| Wed., Dec. 23 | New Orleans Bowl | Caesars Superdome, New Orleans | 2 p.m. | ESPN | Jacksonville State vs. Louisiana |
+| Wed., Dec. 23 | Armed Forces Bowl | Amon G. Carter Stadium, Fort Worth | 5:30 p.m. | ESPN | not yet announced |
+| Wed., Dec. 23 | Poinsettia Bowl | Snapdragon Stadium, San Diego | 7:30 p.m. | The CW | not yet announced |
+| Wed., Dec. 23 | Frisco Bowl | Ford Center at The Star, Frisco | 9 p.m. | ESPN | not yet announced |
+| Thu., Dec. 24 | New Mexico Bowl | University Stadium, Albuquerque | 2:30 p.m. | ESPN | not yet announced |
+| Thu., Dec. 24 | Hawai'i Bowl | Clarence T.C. Ching Athletics Complex, Honolulu | 7 p.m. | ESPN | not yet announced |
 
 ## What is on Dec. 26-31, including the first quarterfinal?
 
-Bowls resume on Saturday, Dec. 26. The Fiesta Bowl on Wednesday, Dec. 30 is the first CFP quarterfinal, at 7:30 p.m. ET on TNT, truTV and HBO Max.
+Bowls resume on Saturday, Dec. 26. The Fiesta Bowl on Wednesday, Dec. 30 is the first CFP quarterfinal, at 7:30 p.m. ET on TNT, truTV and HBO Max, with No. 2 Utah against the winner of Texas Tech at Miami. Fenway Bowl (Pitt), Holiday Bowl (Duke) and Duke's Mayo Bowl (North Carolina) have one team confirmed and the opponent not yet announced.
 
-| Date | Game | Stadium, city | Time (ET) | TV |
-|---|---|---|---|---|
-| Sat., Dec. 26 | Pinstripe Bowl | Yankee Stadium, Bronx, N.Y. | 12 p.m. | ABC |
-| Sat., Dec. 26 | Fenway Bowl | Fenway Park, Boston | 2 p.m. | ESPN |
-| Sat., Dec. 26 | Duke's Mayo Bowl | Bank of America Stadium, Charlotte | 3:30 p.m. | ABC |
-| Sat., Dec. 26 | 68 Ventures Bowl | Hancock Whitney Stadium, Mobile, Ala. | 5:30 p.m. | ESPN |
-| Sat., Dec. 26 | Cactus Bowl | Mountain America Stadium, Tempe, Ariz. | 7:30 p.m. | ABC |
-| Mon., Dec. 28 | Military Bowl | Navy-Marine Corps Memorial Stadium, Annapolis, Md. | 2 p.m. | ESPN |
-| Mon., Dec. 28 | Holiday Bowl | Snapdragon Stadium, San Diego | 5 p.m. | The CW |
-| Tue., Dec. 29 | Birmingham Bowl | Protective Stadium, Birmingham, Ala. | 2 p.m. | ESPN |
-| Tue., Dec. 29 | Pop-Tarts Bowl | Camping World Stadium, Orlando | 5:30 p.m. | ESPN |
-| Tue., Dec. 29 | Alamo Bowl | Alamodome, San Antonio | 9 p.m. | ESPN |
-| Wed., Dec. 30 | Gator Bowl | EverBank Stadium, Jacksonville | 11:30 a.m. | ESPN |
-| Wed., Dec. 30 | Music City Bowl | Nissan Stadium, Nashville | 3 p.m. | ESPN |
-| Wed., Dec. 30 | CFP quarterfinal, Fiesta Bowl | State Farm Stadium, Glendale, Ariz. | 7:30 p.m. | TNT, truTV, HBO Max |
-| Thu., Dec. 31 | ReliaQuest Bowl | Raymond James Stadium, Tampa | 12 p.m. | ESPN |
-| Thu., Dec. 31 | Sun Bowl | Sun Bowl Stadium, El Paso | 2 p.m. | CBS |
-| Thu., Dec. 31 | Las Vegas Bowl | Allegiant Stadium, Las Vegas | 3:45 p.m. | ESPN |
-| Thu., Dec. 31 | Texas Bowl | Houston | 7:30 p.m. | ESPN |
+| Date | Game | Stadium, city | Time (ET) | TV  Matchup |
+|---|---|---|---|---|---|
+| Sat., Dec. 26 | Pinstripe Bowl | Yankee Stadium, Bronx, N.Y. | 12 p.m. | ABC | Virginia vs. Northwestern |
+| Sat., Dec. 26 | Fenway Bowl | Fenway Park, Boston | 2 p.m. | ESPN | Pitt vs. opponent not yet announced |
+| Sat., Dec. 26 | Duke's Mayo Bowl | Bank of America Stadium, Charlotte | 3:30 p.m. | ABC | North Carolina vs. opponent not yet announced |
+| Sat., Dec. 26 | 68 Ventures Bowl | Hancock Whitney Stadium, Mobile, Ala. | 5:30 p.m. | ESPN | not yet announced |
+| Sat., Dec. 26 | Cactus Bowl | Mountain America Stadium, Tempe, Ariz. | 7:30 p.m. | ABC | not yet announced |
+| Mon., Dec. 28 | Military Bowl | Navy-Marine Corps Memorial Stadium, Annapolis, Md. | 2 p.m. | ESPN | Virginia Tech vs. Army |
+| Mon., Dec. 28 | Holiday Bowl | Snapdragon Stadium, San Diego | 5 p.m. | The CW | Duke vs. opponent not yet announced |
+| Tue., Dec. 29 | Birmingham Bowl | Protective Stadium, Birmingham, Ala. | 2 p.m. | ESPN | not yet announced |
+| Tue., Dec. 29 | Pop-Tarts Bowl | Camping World Stadium, Orlando | 5:30 p.m. | ESPN | Clemson vs. Oklahoma State |
+| Tue., Dec. 29 | Alamo Bowl | Alamodome, San Antonio | 9 p.m. | ESPN | Houston vs. Oregon |
+| Wed., Dec. 30 | Gator Bowl | EverBank Stadium, Jacksonville | 11:30 a.m. | ESPN | Louisville vs. Auburn |
+| Wed., Dec. 30 | Music City Bowl | Nissan Stadium, Nashville | 3 p.m. | ESPN | Penn State vs. Kentucky |
+| Wed., Dec. 30 | CFP quarterfinal, Fiesta Bowl | State Farm Stadium, Glendale, Ariz. | 7:30 p.m. | TNT, truTV, HBO Max | No. 2 Utah vs. Texas Tech-Miami winner |
+| Thu., Dec. 31 | ReliaQuest Bowl | Raymond James Stadium, Tampa | 12 p.m. | ESPN | Florida vs. Nebraska |
+| Thu., Dec. 31 | Sun Bowl | Sun Bowl Stadium, El Paso | 2 p.m. | CBS | not yet announced |
+| Thu., Dec. 31 | Las Vegas Bowl | Allegiant Stadium, Las Vegas | 3:45 p.m. | ESPN | not yet announced |
+| Thu., Dec. 31 | Texas Bowl | Houston | 7:30 p.m. | ESPN | not yet announced |
 
 ## What are the New Year's Day quarterfinals and Jan. 2 bowls?
 
-Three CFP quarterfinals are on Friday, Jan. 1, 2027: the Cotton Bowl at AT&T Stadium in Arlington, Texas, the Rose Bowl in Pasadena, Calif., and the Peach Bowl at Mercedes-Benz Stadium in Atlanta. The playoff's schedule sets three windows for them, noon, 4 p.m. and 8 p.m. ET, with the noon game on TNT, truTV and HBO Max, the 4 p.m. game on ABC and ESPN and the 8 p.m. game on ESPN. Which bowl gets which window is not set before Selection Day, so check ESPN after the announcement today, Sunday, Dec. 6.
+Three CFP quarterfinals are on Friday, Jan. 1, 2027: the Cotton Bowl at AT&T Stadium in Arlington, Texas, at noon ET on TNT, truTV and HBO Max; the Peach Bowl at Mercedes-Benz Stadium in Atlanta at 4 p.m. on ABC and ESPN; and the Rose Bowl in Pasadena, Calif., at 8 p.m. on ESPN, according to NCAA.com and CBS Sports. The CFP's own site still lists those times as to be determined. The opponents come from the first round: No. 3 Notre Dame meets the Iowa-Tennessee winner in the Cotton Bowl, No. 1 Georgia the Indiana-BYU winner in the Peach Bowl and No. 4 Wake Forest the Boise State-Texas winner in the Rose Bowl.
 
 Four bowls follow on Saturday, Jan. 2.
 
-| Date | Game | Stadium, city | Time (ET) | TV |
-|---|---|---|---|---|
-| Fri., Jan. 1 | CFP quarterfinal, Cotton Bowl | AT&T Stadium, Arlington, Texas | noon, 4 p.m. or 8 p.m. | TNT, truTV and HBO Max (noon); ABC and ESPN (4 p.m.); ESPN (8 p.m.) |
-| Fri., Jan. 1 | CFP quarterfinal, Rose Bowl | Rose Bowl, Pasadena, Calif. | noon, 4 p.m. or 8 p.m. | TNT, truTV and HBO Max (noon); ABC and ESPN (4 p.m.); ESPN (8 p.m.) |
-| Fri., Jan. 1 | CFP quarterfinal, Peach Bowl | Mercedes-Benz Stadium, Atlanta | noon, 4 p.m. or 8 p.m. | TNT, truTV and HBO Max (noon); ABC and ESPN (4 p.m.); ESPN (8 p.m.) |
-| Sat., Jan. 2 | Citrus Bowl | Camping World Stadium, Orlando | 12 p.m. | ABC |
-| Sat., Jan. 2 | First Responder Bowl | Gerald J. Ford Stadium, Dallas | 3:30 p.m. | ABC |
-| Sat., Jan. 2 | Arizona Bowl | Casino Del Sol Stadium, Tucson | 4:30 p.m. | The CW |
-| Sat., Jan. 2 | Liberty Bowl | Simmons Bank Liberty Stadium, Memphis | 7:30 p.m. | ABC |
+| Date | Game | Stadium, city | Time (ET) | TV  Matchup |
+|---|---|---|---|---|---|
+| Fri., Jan. 1 | CFP quarterfinal, Cotton Bowl | AT&T Stadium, Arlington, Texas | noon | TNT, truTV, HBO Max | No. 3 Notre Dame vs. Iowa-Tennessee winner |
+| Fri., Jan. 1 | CFP quarterfinal, Peach Bowl | Mercedes-Benz Stadium, Atlanta | 4 p.m. | ABC, ESPN | No. 1 Georgia vs. Indiana-BYU winner |
+| Fri., Jan. 1 | CFP quarterfinal, Rose Bowl | Rose Bowl, Pasadena, Calif. | 8 p.m. | ESPN | No. 4 Wake Forest vs. Boise State-Texas winner |
+| Sat., Jan. 2 | Citrus Bowl | Camping World Stadium, Orlando | 12 p.m. | ABC | Oklahoma vs. Wisconsin |
+| Sat., Jan. 2 | First Responder Bowl | Gerald J. Ford Stadium, Dallas | 3:30 p.m. | ABC | not yet announced |
+| Sat., Jan. 2 | Arizona Bowl | Casino Del Sol Stadium, Tucson | 4:30 p.m. | The CW | not yet announced |
+| Sat., Jan. 2 | Liberty Bowl | Simmons Bank Liberty Stadium, Memphis | 7:30 p.m. | ABC | not yet announced |
 
 ## When are the CFP semifinals and national championship?
 
 After the Jan. 2 bowls, ESPN lists no games for 11 days, Jan. 3-13. Then come the semifinals and, after another nine days without games, the title game.
 
-| Date | Game | Stadium, city | Time (ET) | TV |
-|---|---|---|---|---|
-| Thu., Jan. 14, 2027 | CFP semifinal, Orange Bowl | Hard Rock Stadium, Miami Gardens, Fla. | 7:30 p.m. | TNT, truTV, HBO Max |
-| Fri., Jan. 15, 2027 | CFP semifinal, Sugar Bowl | Caesars Superdome, New Orleans | 7:30 p.m. | ABC, ESPN |
-| Mon., Jan. 25, 2027 | CFP National Championship | Allegiant Stadium, Las Vegas | 7:30 p.m. | ABC, ESPN |
+| Date | Game | Stadium, city | Time (ET) | TV  Matchup |
+|---|---|---|---|---|---|
+| Thu., Jan. 14, 2027 | CFP semifinal, Orange Bowl | Hard Rock Stadium, Miami Gardens, Fla. | 7:30 p.m. | TNT, truTV, HBO Max | Quarterfinal winners |
+| Fri., Jan. 15, 2027 | CFP semifinal, Sugar Bowl | Caesars Superdome, New Orleans | 7:30 p.m. | ABC, ESPN | Quarterfinal winners |
+| Mon., Jan. 25, 2027 | CFP National Championship | Allegiant Stadium, Las Vegas | 7:30 p.m. | ABC, ESPN | Quarterfinal winners |
 
 ## Which networks carry the bowl games?
 
@@ -274,8 +298,8 @@ Every time above is ET. These Central Time (CT), Mountain Time (MT) and Pacific 
 | 2:30 p.m. | 1:30 p.m. | 12:30 p.m. | 11:30 a.m. | Gasparilla, Idaho Potato, New Mexico |
 | 3:30 p.m. | 2:30 p.m. | 1:30 p.m. | 12:30 p.m. | Duke's Mayo, First Responder; CFP first round Dec. 19 |
 | 7:30 p.m. | 6:30 p.m. | 5:30 p.m. | 4:30 p.m. | San Juan, Poinsettia, Cactus, Texas, Liberty; semifinals and title game |
-| 4 p.m. | 3 p.m. | 2 p.m. | 1 p.m. | Jan. 1 quarterfinal window |
-| 8 p.m. | 7 p.m. | 6 p.m. | 5 p.m. | Jan. 1 quarterfinal window |
+| 4 p.m. | 3 p.m. | 2 p.m. | 1 p.m. | Peach Bowl quarterfinal, Jan. 1 |
+| 8 p.m. | 7 p.m. | 6 p.m. | 5 p.m. | Rose Bowl quarterfinal, Jan. 1; CFP first round Dec. 18 |
 | 9 p.m. | 8 p.m. | 7 p.m. | 6 p.m. | Frisco Football Classic, Frisco Bowl, Alamo Bowl |
 
 On the West Coast the earliest listed kickoffs, the two 11 a.m. ET games and the 11:30 a.m. ET Gator Bowl, start at 8 a.m. and 8:30 a.m. PT. The latest listed start is 9 p.m. ET, 6 p.m. PT. The semifinals and national championship at 7:30 p.m. ET start at 4:30 p.m. PT.
