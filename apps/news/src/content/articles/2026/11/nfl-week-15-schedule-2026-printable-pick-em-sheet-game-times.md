@@ -3,7 +3,7 @@ title: "NFL Week 15 Schedule 2026: Two Saturday Games on Dec. 19"
 description: "NFL Week 15 schedule 2026: 16 games Dec. 17 to 21, no byes, and two Saturday games on Dec. 19. ET kickoffs, rest days and a free printable pick'em sheet."
 type: news
 publishedAt: "2026-11-02T06:10:00-05:00"
-updatedAt: "2026-11-05T09:22:00-05:00"
+updatedAt: "2026-12-06T17:20:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["NFL Week 15 schedule 2026", "NFL Week 15 games 2026", "NFL Saturday games December 19 2026", "NFL Week 15 pick em sheet printable"]
@@ -93,6 +93,9 @@ sources:
   - title: "NFL flexible scheduling procedures"
     url: "https://www.nfl.com/legal/flexible-scheduling-procedures"
     publisher: "National Football League"
+  - title: "NFL Week 16 Schedule 2026: Games, Times, Matchups & Tickets"
+    url: "https://www.nfl.com/schedules/2026/by-week/week-16"
+    publisher: "NFL"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -129,7 +132,7 @@ The 16 games below are from NFL.com, with every kickoff in ET. Week 15 follows t
 
 ## What are the NFL Saturday games on Dec. 19, 2026?
 
-Two games are listed: Seahawks at Eagles at 5:00 p.m. ET on FOX (also FOX Deportes) and Bears at Bills at 8:20 p.m. ET on CBS. In the NFL.com schedule data we checked, Weeks 1 to 14 have no Saturday games, so Dec. 19 is the first Saturday slate of the 2026 season. Four games each in Weeks 16 and 17, and every Week 18 game, still show a to-be-decided date, so later Saturdays may follow.
+Two games are listed: Seahawks at Eagles at 5:00 p.m. ET on FOX (also FOX Deportes) and Bears at Bills at 8:20 p.m. ET on CBS. In the NFL.com schedule data we checked, Weeks 1 to 14 have no Saturday games, so Dec. 19 is the first Saturday slate of the 2026 season. For Week 16, the [NFL.com Week 16 page](https://www.nfl.com/schedules/2026/by-week/week-16) says two of the four designated matchups (Buccaneers at Falcons, Bengals at Colts, Commanders at Vikings and Panthers at Steelers) will be played on a Saturday, at 4:30 p.m. ET and 8:00 p.m. ET on NFL Network. The date and which two games are not yet announced. Week 17 still reads "Specific dates and start times for the designated Week 17 matchups will be determined and announced at a later date."
 
 ## What are the NFL Week 15 kickoffs in each U.S. time zone?
 
@@ -160,7 +163,7 @@ Games land on four days: Thursday, Saturday, Sunday and Monday. Friday, Dec. 18 
 
 ## Can the NFL Week 15 times change?
 
-Possibly. The league's [flexible scheduling procedures](https://www.nfl.com/legal/flexible-scheduling-procedures) allow Sunday games to move, so look at NFL.com during game week before you set plans around a kickoff.
+Possibly. The league's [flexible scheduling procedures](https://www.nfl.com/legal/flexible-scheduling-procedures) allow Sunday games to move, so look at NFL.com during game week before you set plans around a kickoff. Sunday afternoon games can also move between 1:00 p.m. and 4:05 or 4:25 p.m. ET. A Monday Night Football change in Weeks 12 to 17 is made "no later than 12 days in advance of the game," and Sunday Night Football changes in Weeks 14 to 17 are generally made no later than 6 days before the game. For Week 15, that means the Monday, Dec. 21 game can change until Wednesday, Dec. 9 and the Sunday night game until Monday, Dec. 14 (our count from the procedures). NFL.com has announced no Week 15 flex or Saturday change.
 
 ## Week 15 turnarounds: Seahawks, Eagles, Bears and Bills play Saturday on six days
 
