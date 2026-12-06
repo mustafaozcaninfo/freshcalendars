@@ -89,7 +89,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [supreme-court-december-2026-arguments-dates-cases, florida-legislative-session-2027-march-2-organization-session-november-17, 2027-elections-calendar-governor-races-kentucky-louisiana-mississippi]
+related: [alaska-governor-inauguration-2026-sitka-december-7, supreme-court-december-2026-arguments-dates-cases, 2027-elections-calendar-governor-races-kentucky-louisiana-mississippi]
 assets:
   overlay: true
   kicker: "120th Congress · Sun., Jan. 3, 2027"
