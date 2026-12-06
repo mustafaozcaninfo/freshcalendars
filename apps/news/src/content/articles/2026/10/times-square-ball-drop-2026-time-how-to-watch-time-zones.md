@@ -3,7 +3,7 @@ title: "Times Square Ball Drop 2026: 11:59 p.m. ET, Time in Every Zone"
 description: "The Times Square ball drop 2026 begins at 11:59 p.m. ET on Thursday, Dec. 31. It is 11 p.m. Central, 10 p.m. Mountain, 9 p.m. Pacific, plus ABC times."
 type: news
 publishedAt: "2026-10-30T15:48:00-04:00"
-updatedAt: "2026-11-19T21:20:00-05:00"
+updatedAt: "2026-12-06T13:20:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["ball drop 2026 time", "what time does the ball drop", "new year's rockin eve 2027 time", "times square new year's eve 2026", "how to watch ball drop"]
@@ -23,7 +23,7 @@ summary:
   - "Per the Times Square Alliance, the ball is raised to the top of the pole at about 6 p.m. ET and starts its 60-second descent at exactly 11:59 p.m. ET on Thursday, Dec. 31, 2026."
   - "\"Dick Clark's New Year's Rockin' Eve with Ryan Seacrest 2027\" runs from 8 p.m. to 4 a.m. ET on ABC and, for the first time, streams on Disney+, according to ABC's holiday schedule."
   - "The ball hits midnight at 11 p.m. in Central Time, 10 p.m. in Mountain, 9 p.m. in Pacific, 8 p.m. in Alaska and 7 p.m. in Hawaii."
-  - "The Alliance has not posted 2026-27 entry rules yet; the rules below are from its page for the last event."
+  - "Country star Lainey Wilson headlines the Times Square celebration just before midnight, with 24 acts announced Dec. 1, 2026, according to Good Morning America and Laughing Place."
 assets:
   overlay: true
   kicker: "New Year's Eve 2026"
@@ -83,7 +83,18 @@ sources:
   - title: "Unwrap ABC's 2026 Festive Holiday Programming Lineup: See the Schedule"
     url: "https://abc.com/news/991c57c5-6bf2-40ee-bcca-62ee975adbaa/category/1138628"
     publisher: "ABC"
-    date: "2026-11-06"
+    date: "2026-11-30"
+  - title: "NYE Live Webcast"
+    url: "https://www.timessquarenyc.org/nye/nye-live-webcast"
+    publisher: "Times Square Alliance"
+  - title: "Here are the artists performing at 'Dick Clark's New Year's Rockin' Eve'"
+    url: "https://goodmorningamerica.com/culture/story/artists-performing-dick-clarks-new-years-rockin-eve-138559146"
+    publisher: "Good Morning America (ABC News)"
+    date: "2026-12-01"
+  - title: "New Year's Rockin' Eve 2027 Full Performer Lineup"
+    url: "https://www.laughingplace.com/disney-entertainment/dick-clark-new-years-rockin-eve-ryan-seacrest-2027-lainey-wilson/"
+    publisher: "Laughing Place"
+    date: "2026-12-01"
   - title: "New Year's Rockin' Eve with Ryan Seacrest to simulcast on ABC and Disney+ for the first time"
     url: "https://www.thewrap.com/media-platforms/tv/new-years-rockin-eve-ryan-seacrest-simulcast-abc-disney-plus-first-time/"
     publisher: "TheWrap"
@@ -113,26 +124,26 @@ faq:
   - q: "What time does the ball drop in Pacific Time?"
     a: "The descent starts at 8:59 p.m. PT and midnight in New York is 9 p.m. PT. Whether ABC replays the drop in the West has not been announced."
   - q: "What time does New Year's Rockin' Eve 2027 start?"
-    a: "ABC's holiday schedule lists the show from 8 p.m. to 4 a.m. ET on Thursday, Dec. 31, 2026, and it simulcasts on Disney+ alongside ABC for the first time. TheWrap and TV Insider reported 7 p.m. CT. The performer lineup has not been announced."
+    a: "ABC's holiday schedule lists the show from 8 p.m. to 4 a.m. ET on Thursday, Dec. 31, 2026, and it simulcasts on Disney+ alongside ABC for the first time. TheWrap and TV Insider reported 7 p.m. CT. Country star Lainey Wilson headlines the Times Square celebration, per Good Morning America and Laughing Place."
   - q: "Can you bring a backpack to Times Square on New Year's Eve?"
-    a: "Backpacks were not permitted at the last event, per the Alliance's guidance for that event. The Alliance has not posted 2026-27 rules yet."
+    a: "No. The Alliance's FAQ says backpacks and large bags are not permitted, all bags are searched, and entry is from 6th or 8th Avenue only."
   - q: "Is the ball new in 2026?"
     a: "The Constellation Ball, with 5,280 Waterford crystals, debuted for the 2025-26 countdown, per Fox 5 New York."
 ---
 
-The Times Square New Year's Eve ball starts its 60-second descent at exactly 11:59 p.m. Eastern Time (ET) on Thursday, Dec. 31, 2026, according to the Times Square Alliance. The ball is raised to the top of the pole at about 6 p.m. ET. This story gives the clock time in every U.S. zone, the ABC and Disney+ start time and the entry rules the Alliance published for the last event. For the date itself, see [when is New Year's Eve](/when-is/new-years-eve/).
+The Times Square New Year's Eve ball starts its 60-second descent at exactly 11:59 p.m. Eastern Time (ET) on Thursday, Dec. 31, 2026, according to the Times Square Alliance. The ball is raised to the top of the pole at about 6 p.m. ET. This story gives the clock time in every U.S. zone, the ABC and Disney+ start time, who performs, and the entry rules on the Alliance's Frequently Asked Questions (FAQ) page. For the date itself, see [when is New Year's Eve](/when-is/new-years-eve/).
 
 ## Ball drop schedule for Thursday, Dec. 31, 2026
 
 | Time (ET) | What happens | Source |
 |---|---|---|
 | About 6 p.m. | Ball raised to the top of the pole | Times Square Alliance |
-| 6 p.m. | Alliance live webcast starts | Times Square Alliance |
+| 6 p.m. | Alliance live webcast starts (runs to 12:15 a.m.) | Times Square Alliance |
 | 8 p.m. | "Dick Clark's New Year's Rockin' Eve with Ryan Seacrest 2027" starts on ABC and Disney+ (runs until 4 a.m.) | ABC |
 | 11:59 p.m. | Ball starts its 60-second descent | Times Square Alliance |
 | Midnight, Fri., Jan. 1 | New Year in Times Square | Times Square Alliance |
 
-The Alliance invites viewers to join its webcast online at 6 p.m. on Dec. 31. Its pages differ on how long the webcast runs, so treat it as a live webcast from 6 p.m. ET.
+The Alliance invites viewers to join its webcast online at 6 p.m. on Dec. 31. The Alliance's webcast page says the webcast runs from 6 p.m. on Dec. 31 to 12:15 a.m. ET on Jan. 1 and that the link will be posted in December 2026.
 
 ## What time is the ball drop in every U.S. time zone?
 
@@ -158,16 +169,16 @@ Two Canadian provinces moved to permanent offsets this year, per the tz database
 
 ABC said in October 2026 that "Dick Clark's New Year's Rockin' Eve with Ryan Seacrest 2027" "will simulcast on Disney+, alongside the live broadcast on ABC, for the first time in the history of the iconic franchise." The show is hosted by Ryan Seacrest. ABC said Rita Ora "returns to co-host from New York's Times Square," Druski is "the Chicago co-host," and Julianne Hough and Rob Gronkowski "will return to Las Vegas."
 
-ABC's holiday schedule, published Nov. 6, 2026, lists the show on Thursday, Dec. 31 from 8 p.m. to 4 a.m., with all times listed as Eastern/Pacific. ABC had said in October that "additional details for this year's broadcast will be announced in the coming months," and no performers are named yet. TheWrap on Oct. 7, 2026, and TV Insider on Oct. 27, 2026, reported the same 8 p.m. ET start, which is 7 p.m. CT. Plans from CNN, NBC and Fox have not been announced. Last year, ABC's special also began at 8 p.m. ET, 7 p.m. CT, according to ABC11 on Dec. 26, 2025.
+ABC's holiday schedule page, updated Nov. 30, 2026, lists the show on Thursday, Dec. 31 from 8 p.m. to 4 a.m., with all times listed as Eastern/Pacific. ABC had said in October that "additional details for this year's broadcast will be announced in the coming months," and on Dec. 1, 2026, ABC's Good Morning America site said country star Lainey Wilson "will headline the Times Square celebration." Laughing Place reported that she takes the stage just before midnight from Times Square and that ABC and Dick Clark Productions announced 24 acts in all, including Bebe Rexha, Boyz II Men, Brooks & Dunn, Charlie Puth, Journey, Shaboozey and Train. TheWrap on Oct. 7, 2026, and TV Insider on Oct. 27, 2026, reported the same 8 p.m. ET start, which is 7 p.m. CT. Plans from CNN, NBC and Fox have not been announced. Last year, ABC's special also began at 8 p.m. ET, 7 p.m. CT, according to ABC11 on Dec. 26, 2025.
 
 ABC said last year's broadcast drew "46 million total viewers" across "an expanded eight-hour celebration" with "42 performers, four live countdown celebrations, and nearly 100 songs." It added that "more than 30 million viewers watched the iconic Times Square Ball Drop at midnight."
 
 ## What to know before going to Times Square
 
-The Alliance has not posted 2026-27 updates. These rules come from its Frequently Asked Questions (FAQ) page for the last event, so check the page again in December.
+These rules come from the Alliance's FAQ page. It says the celebration begins shortly before 6 p.m. ET.
 
 - Access on Dec. 31 is from 6th Avenue or 8th Avenue only, with access points at 45th, 49th, 52nd and 56th Streets.
-- All bags are searched. Backpacks, large bags, umbrellas, folding chairs, large coolers and drones were not permitted.
+- All bags are searched. Backpacks and large bags are not permitted, according to the FAQ.
 - Public drinking is illegal in New York City, and police confiscate alcohol.
 - Revelers begin to gather in the afternoon. The Alliance calls public transportation the best way to come.
 
@@ -175,6 +186,6 @@ The Alliance also lets visitors to its New Year's Eve page add a wish for the ne
 
 ## Is the ball new this year?
 
-The Constellation Ball debuted for the 2025-26 countdown. Fox 5 New York reported on Nov. 25, 2025, citing a media release from One Times Square, that it carries 5,280 Waterford crystals measuring 1.5, 3 and 4 inches in diameter. The Alliance has not announced a change for this year.
+The Constellation Ball debuted for the 2025-26 countdown. Fox 5 New York reported on Nov. 25, 2025, citing a media release from One Times Square, that it carries 5,280 Waterford crystals measuring 1.5, 3 and 4 inches in diameter. 
 
 Plan the rest of the holiday week with the [December 2026 printable calendar](/december-calendars.html) and the [January 2027 printable calendar](/january-calendars.html), and see the [NYC holiday calendar](/news/nyc-holiday-calendar-2026-rockefeller-tree-macys-parade/) for the weeks before. For the same moment around the world, read [New Year's countdown 2027 by time zone](/news/new-years-countdown-2027-midnight-every-time-zone/).

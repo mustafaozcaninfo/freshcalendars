@@ -3,7 +3,7 @@ title: "New on Netflix December 2026: Emily in Paris Ends Dec. 24"
 description: "Emily in Paris season 6 ends on Netflix Thu., Dec. 24. Cross-checked titles by day, NFL Christmas kickoffs in ET and PT, and a printable checklist."
 type: news
 publishedAt: "2026-11-21T10:54:00-05:00"
-updatedAt: "2026-11-21T10:54:00-05:00"
+updatedAt: "2026-12-06T13:28:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["new on Netflix December 2026", "Netflix December 2026", "what's coming to Netflix in December 2026", "Netflix Christmas Day NFL 2026"]
@@ -27,8 +27,6 @@ assets:
         - { date: "2026-12-25", title: "Green Bay Packers at Chicago Bears", platforms: ["Live event"], note: "1 p.m. ET / 10 a.m. PT", src: 3, quote: "Green Bay Packers at Chicago Bears | Friday, Dec. 25 | 1 p.m. ET / 10 a.m. PT | Soldier Field in Chicago, Illinois" }
         - { date: "2026-12-25", title: "Buffalo Bills at Denver Broncos", platforms: ["Live event"], note: "4:30 p.m. ET / 1:30 p.m. PT", src: 3, quote: "Buffalo Bills at Denver Broncos | Friday, Dec. 25 | 4:30 p.m. ET / 1:30 p.m. PT | Empower Field at Mile High in Denver, Colorado" }
         - { date: "2026-12-27", title: "Six Kings Slam", platforms: ["Live event"], note: "Dec. 27-30; times not announced", src: 5, quote: "streams live on Netflix on Dec. 27-30" }
-      unconfirmed:
-        - { label: "Fury vs. Joshua start time (Fri., Dec. 11)", why: "Netflix says to check Tudum for the start time" }
     description: "One-page Netflix December 2026 watch checklist: Pride and Prejudice, Emily in Paris season 6, two NFL Christmas Day games and Six Kings Slam. Free to print."
     alt: "Printable Netflix December 2026 watch checklist with five dated titles and boxes to tick"
 hero:
@@ -53,19 +51,19 @@ downloads:
 summary:
   - "Emily in Paris season 6, the final season, premieres Thursday, Dec. 24, 2026, according to TVLine's report of Aug. 26 and both December lists checked."
   - "Netflix's Tudum schedule puts two NFL games on Christmas Day: Packers at Bears at 1 p.m. ET and Bills at Broncos at 4:30 p.m. ET."
-  - "Netflix had not posted its own December 2026 list on Nov. 21; the day-by-day table keeps only titles that TVLine and /Film date the same way."
-  - "Fury vs. Joshua streams live Friday, Dec. 11 and Six Kings Slam on Dec. 27-30; Netflix has not announced start times for either."
+  - "Netflix posted its own December 2026 list on Nov. 30; the day-by-day table keeps only titles that TVLine and /Film date the same way."
+  - "Fury vs. Joshua streams live Friday, Dec. 11 with the main card at 6 p.m. ET (3 p.m. PT); Six Kings Slam runs Dec. 27-30 and Netflix has not announced session times."
 faq:
   - q: "When does Emily in Paris season 6 come out on Netflix?"
     a: "Thursday, Dec. 24, 2026. TVLine reported the date on Aug. 26, 2026, and both December lists repeat it. It is the final season."
   - q: "What time are the NFL Christmas Day games on Netflix in 2026?"
     a: "Packers at Bears kicks off at 1 p.m. ET (10 a.m. PT) and Bills at Broncos at 4:30 p.m. ET (1:30 p.m. PT) on Friday, Dec. 25, per Netflix Tudum."
   - q: "What time is Fury vs. Joshua on Netflix?"
-    a: "Not yet announced. Netflix lists the fight for Friday, Dec. 11 at Principality Stadium in Cardiff and points readers to Tudum for the start time."
+    a: "The main card begins at 6 p.m. ET / 3 p.m. PT / 11 p.m. GMT on Friday, Dec. 11, only on Netflix, per Netflix Tudum (updated Dec. 1). Prelims start at 3 p.m. ET on Netflix's TikTok. The fight is at Principality Stadium in Cardiff."
   - q: "When does Pride and Prejudice come out on Netflix?"
     a: "Dec. 3, 2026, according to Netflix Tudum. Both December lists give six episodes."
   - q: "Can the December 2026 Netflix dates change?"
-    a: "Yes. Netflix had not posted its own December list on Nov. 21, so check Netflix before you plan a watch night."
+    a: "Yes. Netflix posted its own December list on Nov. 30, but dates can still move, so check Netflix before you plan a watch night."
 sources:
   - title: "Everything Coming To Netflix In December 2026: Full List Of Movies & TV Shows"
     url: "https://tvline.com/2321598/netflix-december-2026-movies-tv-shows-list/"
@@ -78,10 +76,10 @@ sources:
   - title: "NFL on Netflix 2026: Full Schedule, Thanksgiving Eve, Christmas Day Games & More"
     url: "https://www.netflix.com/tudum/features/nfl-on-netflix-schedule"
     publisher: "Netflix Tudum"
-  - title: "Tyson Fury vs. Anthony Joshua live on Netflix"
+  - title: "Tyson Fury vs. Anthony Joshua: Date, Start Time, Full Fight Card, How to Watch"
     url: "https://www.netflix.com/tudum/features/tyson-fury-anthony-joshua-live-on-netflix"
     publisher: "Netflix Tudum"
-    date: "2026-11-11"
+    date: "2026-12-01"
   - title: "Six Kings Slam 2026: date, players, how to watch"
     url: "https://www.netflix.com/tudum/articles/six-kings-slam-2026-date-players-how-to-watch"
     publisher: "Netflix Tudum"
@@ -98,6 +96,10 @@ sources:
     url: "https://www.tvline.com/2244328/emily-in-paris-season-6-release-date-netflix/"
     publisher: "TVLine"
     date: "2026-08-26"
+  - title: "New on Netflix in December 2026"
+    url: "https://www.netflix.com/tudum/articles/new-on-netflix"
+    publisher: "Netflix Tudum"
+    date: "2026-11-30"
   - title: "NFL Christmas Day 2025 global kickoff timing"
     url: "https://www.netflix.com/tudum/articles/nfl-christmas-day-2025-global-kickoff-timing"
     publisher: "Netflix Tudum"
@@ -111,18 +113,18 @@ related: [new-on-hulu-december-2026-release-dates, spotify-audible-holiday-deals
 draft: false
 ---
 
-**Emily in Paris season 6, the final season, premieres on Netflix on Thursday, Dec. 24, 2026, according to TVLine's report of Aug. 26 and both December 2026 lists from TVLine and /Film.** Netflix had not posted its own December list on Nov. 21, so the table below keeps only titles that both newsrooms date the same way. A free printable checklist and the NFL Christmas Day kickoff times in ET and PT follow.
+**Emily in Paris season 6, the final season, premieres on Netflix on Thursday, Dec. 24, 2026, according to TVLine's report of Aug. 26 and both December 2026 lists from TVLine and /Film.** Netflix posted its own December list on Nov. 30 and it confirms Pride and Prejudice on Dec. 3, Cliff Booth on Dec. 23 and Emily in Paris on Dec. 24; the table below keeps only titles that TVLine and /Film date the same way. A free printable checklist and the NFL Christmas Day kickoff times in ET and PT follow.
 
 Dates can change before December. Netflix's own Tudum pages are the source for the NFL games, Fury vs. Joshua, Six Kings Slam, Pride and Prejudice and The Further Mis-Adventures of Cliff Booth.
 
 ## Which Netflix premieres and live events are dated in December 2026?
 
 - Thu., Dec. 3: Pride and Prejudice, a series. Netflix Tudum, Oct. 28, 2026: "release date: Dec. 3." Both lists give six episodes.
-- Fri., Dec. 11: Tyson Fury vs. Anthony Joshua, live from Principality Stadium in Cardiff. Start time not yet announced. See the [Fury vs. Joshua fight time story](/news/fury-vs-joshua-december-11-2026-fight-time-ring-walk-netflix/).
+- Fri., Dec. 11: Tyson Fury vs. Anthony Joshua, live from Principality Stadium in Cardiff. Main card at 6 p.m. ET / 3 p.m. PT (Netflix Tudum, updated Dec. 1). See the [Fury vs. Joshua fight time story](/news/fury-vs-joshua-december-11-2026-fight-time-ring-walk-netflix/).
 - Wed., Dec. 23: The Further Mis-Adventures of Cliff Booth, the David Fincher film with Brad Pitt, arrives on Netflix after a two-week theatrical run that starts Nov. 25 (Tudum, Sept. 21, 2026).
 - Thu., Dec. 24: Emily in Paris season 6, the final season.
 - Fri., Dec. 25: two NFL games, covered below.
-- Sun., Dec. 27 to Wed., Dec. 30: Six Kings Slam. Netflix lists Dec. 27-30; times not yet announced.
+- Sun., Dec. 27 to Wed., Dec. 30: Six Kings Slam. Netflix lists Dec. 27-30; times not yet announced. Netflix's own list also has The Åre Murders on Dec. 27.
 
 For the November titles, see [New on Netflix November 2026](/news/netflix-new-movies-november-2026-release-dates/). The [Pride and Prejudice reading plan](/news/pride-and-prejudice-netflix-release-date-december-3-reading-plan/) covers the Dec. 3 series.
 
@@ -174,12 +176,14 @@ In 2025, Netflix's Tudum post of Dec. 23, 2025 listed the Cowboys vs. Commanders
 
 ## When are Fury vs. Joshua and Six Kings Slam on Netflix?
 
-Netflix says Fury vs. Joshua streams live on Friday, Dec. 11 from Principality Stadium in Cardiff, and tells readers to check back with Tudum for the start time (Nov. 11, 2026). Six Kings Slam "streams live on Netflix on Dec. 27-30" (Tudum, Oct. 20, 2026). Session times are not yet announced, and a later report says a session may have moved, so confirm on Tudum.
+Netflix says Fury vs. Joshua streams live on Friday, Dec. 11 from Principality Stadium in Cardiff: "The main card begins at 3 p.m. PT / 6 p.m. ET / 11 p.m. GMT only on Netflix" (Tudum, updated Dec. 1, 2026). Prelims begin at 3 p.m. ET (12 p.m. PT) on Netflix's TikTok. Netflix has not announced a ring-walk time.
+
+Six Kings Slam "streams live on Netflix on Dec. 27-30" (Tudum, Oct. 20, 2026). The field is Carlos Alcaraz, Novak Djokovic, Alexander Zverev, Taylor Fritz, Learner Tien and Alex de Minaur. Session times are not yet announced, so confirm on Tudum.
 
 ## Print the Netflix December 2026 watch checklist
 
-The one-page printable lists the five dated titles and events that have a Netflix or TVLine line behind them: Pride and Prejudice, Emily in Paris season 6, the two NFL games with ET and PT kickoffs, and Six Kings Slam, each with a box to tick. Fury vs. Joshua is printed as "start time not yet announced." Pair it with a [December 2026 calendar](/december-calendars.html), and see [When is Christmas?](/when-is/christmas/) for the day itself. For more holiday titles, see [Netflix Christmas movies 2026](/news/netflix-christmas-movies-2026-release-dates-holiday-watch-list/) and the [Hulu December 2026 list](/news/new-on-hulu-december-2026-release-dates/).
+The one-page printable lists the five dated titles and events that have a Netflix or TVLine line behind them: Pride and Prejudice, Emily in Paris season 6, the two NFL games with ET and PT kickoffs, and Six Kings Slam, each with a box to tick. Fury vs. Joshua (main card 6 p.m. ET / 3 p.m. PT) is in the story but not on the checklist. Pair it with a [December 2026 calendar](/december-calendars.html), and see [When is Christmas?](/when-is/christmas/) for the day itself. For more holiday titles, see [Netflix Christmas movies 2026](/news/netflix-christmas-movies-2026-release-dates-holiday-watch-list/) and the [Hulu December 2026 list](/news/new-on-hulu-december-2026-release-dates/).
 
 ## Where the Netflix December 2026 dates come from
 
-Titles in the table come from TVLine (updated Nov. 19, 2026) and /Film (Nov. 18, 2026), kept only where both agree. The NFL times, Fury vs. Joshua, Six Kings Slam, Pride and Prejudice and Cliff Booth dates come from Netflix Tudum, and the Emily in Paris date from TVLine's report of Aug. 26, 2026. If Netflix posts its own list or changes a date, this story, the table and the printable change together.
+Titles in the table come from TVLine (updated Nov. 19, 2026) and /Film (Nov. 18, 2026), kept only where both agree. The NFL times, Fury vs. Joshua, Six Kings Slam, Pride and Prejudice and Cliff Booth dates come from Netflix Tudum, and the Emily in Paris season label from TVLine's report of Aug. 26, 2026. Netflix's own December list (Nov. 30, 2026) confirms the dates for Pride and Prejudice, Cliff Booth and Emily in Paris. If Netflix changes a date, this story, the table and the printable change together.
