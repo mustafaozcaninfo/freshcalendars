@@ -1,9 +1,9 @@
 ---
 title: "College Football Bowl Schedule 2026-27: 37 Bowls, Dec. 12-Jan. 25"
-description: "College football bowl season 2026-27 runs Dec. 12 to Jan. 25: 37 bowls, 11 playoff games, 36 of 37 bowl matchups set, plus kickoff and TV."
+description: "College football bowl season 2026-27 runs Dec. 12 to Jan. 25: 37 bowls, 11 playoff games, all 37 bowl matchups set, plus kickoff and TV."
 type: news
 publishedAt: "2026-11-01T01:20:00-05:00"
-updatedAt: "2026-12-06T19:25:00-05:00"
+updatedAt: "2026-12-06T23:25:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["bowl schedule 2026-27", "college football bowl games dates times TV", "CFP schedule 2026 first round quarterfinal dates", "college football playoff schedule 2026"]
@@ -25,7 +25,7 @@ assets:
       - ["Sun., Dec. 6", "Playoff Selection Day: 12-team bracket and first bowl matchups announced"]
       - ["Sat., Dec. 12", "Celebration Bowl (South Carolina State-Prairie View A&M) noon ABC; Army-Navy Game 3 p.m. CBS"]
       - ["Tue., Dec. 15", "Salute to Veterans (Kennesaw State-Tulsa) 5:30 p.m. ESPN; Frisco Football Classic (North Texas-Buffalo) 9 p.m. ESPN"]
-      - ["Wed., Dec. 16", "San Juan Bowl 7:30 p.m. CBS Sports Network (South Alabama; opponent not confirmed)"]
+      - ["Wed., Dec. 16", "San Juan Bowl (South Alabama-Fresno State) 7:30 p.m. CBS Sports Network"]
       - ["Fri., Dec. 18", "Boca Raton (UConn-Florida Atlantic) 11 a.m. ESPN; Gasparilla (Alabama-Cincinnati) 2:30 p.m. ESPN; CFP Indiana at Brigham Young University (BYU) 8 p.m. ESPN"]
       - ["Sat., Dec. 19", "CFP: Iowa at Tennessee noon ABC, ESPN; Boise State at Texas 3:30 p.m. and Texas Tech at Miami 7:30 p.m., TNT, truTV, HBO Max"]
       - ["Mon., Dec. 21", "Myrtle Beach (Appalachian State-Middle Tennessee) 11 a.m. ESPN; Idaho Potato Bowl (Western Michigan-Texas State) 2:30 p.m. ESPN"]
@@ -42,7 +42,7 @@ assets:
       - ["Thu., Jan. 14, 2027", "Orange Bowl semifinal 7:30 p.m. TNT, truTV, HBO Max, Miami Gardens"]
       - ["Fri., Jan. 15, 2027", "Sugar Bowl semifinal 7:30 p.m. ABC, ESPN, New Orleans"]
       - ["Mon., Jan. 25, 2027", "National Championship 7:30 p.m. ABC, ESPN, Las Vegas"]
-    note: "Source: ESPN college football bowl and playoff schedule (Nov. 14, 2026); National Collegiate Athletic Association (NCAA) bowl schedule and College Football Playoff schedule and bowl matchups (Dec. 6, 2026); CFP bracket (Dec. 6, 2026); FOX Sports (Nov. 14, 2026). Times can change; check ESPN."
+    note: "Source: ESPN college football bowl and playoff schedule (Nov. 14, 2026); TransPerfect San Juan Bowl (Dec. 6, 2026); National Collegiate Athletic Association (NCAA) bowl schedule and College Football Playoff schedule and bowl matchups (Dec. 6, 2026); CFP bracket (Dec. 6, 2026); FOX Sports (Nov. 14, 2026). Times can change; check ESPN."
     noKit: "printable predates the kits; a silent update keeps its layout and changes the facts only"
     description: "A one-page 2026-27 college football bowl season watch sheet with one row per day from the conference title games to the Jan. 25 national championship, Eastern Time kickoffs and networks."
     alt: "Printable college football bowl schedule 2026-27 watch sheet listing every game day from Dec. 4 to Jan. 25 with Eastern Time kickoffs and networks"
@@ -58,14 +58,14 @@ hero:
     author: "A.J. Lipp"
 summary:
   - "ESPN's schedule lists 37 bowl games, the Army-Navy Game and 11 College Football Playoff (CFP) games from Saturday, Dec. 12, 2026, to Monday, Jan. 25, 2027."
-  - "Matchups were announced Sunday, Dec. 6: 36 of the 37 bowls have both teams set, and the 12-team CFP bracket puts No. 1 Georgia, No. 2 Utah, No. 3 Notre Dame and No. 4 Wake Forest on first-round byes, with the first round on Dec. 18-19."
+  - "Matchups were announced Sunday, Dec. 6: all 37 bowls have both teams set, and the 12-team CFP bracket puts No. 1 Georgia, No. 2 Utah, No. 3 Notre Dame and No. 4 Wake Forest on first-round byes, with the first round on Dec. 18-19."
   - "The Jan. 1 quarterfinals are the Cotton Bowl at noon ET, the Peach Bowl at 4 p.m. and the Rose Bowl at 8 p.m., according to the National Collegiate Athletic Association (NCAA) site NCAA.com and CBS Sports."
   - "By our count of the tables, ESPN carries 31 of the 49 games, ABC 11, Turner Network Television (TNT), truTV and HBO Max 5 each, The CW 3, CBS 2 and CBS Sports Network (CBSSN) 1; simulcasts count for each network."
 faq:
   - q: "When does the 2026-27 college bowl season start?"
     a: "The Cricket Celebration Bowl at Mercedes-Benz Stadium in Atlanta kicks off the bowl slate on Saturday, Dec. 12, 2026, at noon ET on ABC, according to ESPN. The Army-Navy Game follows at 3 p.m. ET on CBS. The San Juan Bowl on Wednesday, Dec. 16 kicks off at 7:30 p.m. ET on CBS Sports Network (CBSSN), according to NCAA.com."
   - q: "When are the bowl matchups announced?"
-    a: "They were announced Sunday, Dec. 6, 2026, on CFP Selection Day. NCAA.com and CBS Sports agree on 36 of the 37 bowl matchups (filled in the tables below), and the CFP bracket is set. The San Juan Bowl is the exception: the two sites list different opponents for South Alabama, so its matchup stays not confirmed."
+    a: "They were announced Sunday, Dec. 6, 2026, on CFP Selection Day. All 37 bowl matchups are set (filled in the tables below), and the CFP bracket is set. For the San Juan Bowl, the bowl's own site lists South Alabama vs. Fresno State and NCAA.com agrees; CBS Sports' table still lists University of South Florida (USF) vs. South Alabama."
   - q: "What are the College Football Playoff dates in 2026-27?"
     a: "First round Friday, Dec. 18 (8 p.m. ET, ESPN) and Saturday, Dec. 19 (noon on ABC and ESPN; 3:30 and 7:30 p.m. on TNT, truTV and HBO Max) at the higher seed's stadium; quarterfinals Wednesday, Dec. 30 (Fiesta Bowl) and Friday, Jan. 1 (Cotton, Rose and Peach Bowls); semifinals Thursday, Jan. 14 (Orange Bowl) and Friday, Jan. 15 (Sugar Bowl); national championship Monday, Jan. 25, 2027, in Las Vegas. All per ESPN's schedule."
   - q: "What time is the Rose Bowl on Jan. 1, 2027?"
@@ -115,10 +115,10 @@ sources:
     url: "https://www.foxsports.com/stories/college-football/2026-27-college-football-playoff-schedule-dates-times-networks-revealed"
     publisher: "FOX Sports"
     date: "2026-11-14"
-  - title: "TransPerfect San Juan Bowl"
+  - title: "TransPerfect San Juan Bowl | South Alabama vs. Fresno State"
     url: "https://www.sanjuanbowl.com/"
     publisher: "TransPerfect San Juan Bowl"
-    date: "2026-11-14"
+    date: "2026-12-06"
   - title: "Sun Belt Conference Announces Historic Primary Agreement with TransPerfect San Juan Bowl"
     url: "https://sunbeltsports.org/news/2026/10/22/football-sun-belt-conference-announces-historic-primary-agreement-with-transperfect-san-juan-bowl.aspx"
     publisher: "Sun Belt Conference"
@@ -159,7 +159,7 @@ draft: false
 
 **College football's 2026-27 postseason runs from Saturday, Dec. 12, 2026, to Monday, Jan. 25, 2027, with 37 bowl games, the Army-Navy Game and 11 College Football Playoff (CFP) games, according to ESPN's schedule checked Nov. 14.** Below: every date, kickoff in Eastern Time (ET) and channel, a count by network, what the times mean on the West Coast, and a one-page watch sheet.
 
-Bowl matchups and the CFP bracket came out Sunday, Dec. 6, 2026. Of the 37 bowls, 36 have both teams confirmed by the National Collegiate Athletic Association (NCAA) site NCAA.com and CBS Sports. The exception is the TransPerfect San Juan Bowl on Dec. 16: NCAA.com and CBS Sports list different opponents for South Alabama, and the Sun Belt Conference said in an Oct. 22 release that an Atlantic Coast Conference team plays a Sun Belt team, so the Matchup column says the opponent is not confirmed. CBS Sports also notes that Ohio State is opting out of its bowl and Michigan will not play in a bowl. The CFP's final rankings put No. 1 Georgia, No. 2 Utah, No. 3 Notre Dame and No. 4 Wake Forest on first-round byes, and the first round is Dec. 18-19 at the higher seed's stadium, opening with No. 9 Indiana at No. 8 Brigham Young University (BYU) on Friday, Dec. 18.
+Bowl matchups and the CFP bracket came out Sunday, Dec. 6, 2026. All 37 bowls now have both teams set. For the TransPerfect San Juan Bowl on Dec. 16, the bowl's own site names South Alabama vs. Fresno State, and the National Collegiate Athletic Association (NCAA) site NCAA.com agrees; CBS Sports' table still lists University of South Florida (USF) vs. South Alabama. CBS Sports also notes that Ohio State is opting out of its bowl and Michigan will not play in a bowl. The CFP's final rankings put No. 1 Georgia, No. 2 Utah, No. 3 Notre Dame and No. 4 Wake Forest on first-round byes, and the first round is Dec. 18-19 at the higher seed's stadium, opening with No. 9 Indiana at No. 8 Brigham Young University (BYU) on Friday, Dec. 18.
 
 ## How many bowl and playoff games are there, and when?
 
@@ -195,7 +195,7 @@ The regular season ends with title games on Friday, Dec. 4 and Saturday, Dec. 5,
 
 ## Which bowl games are played Dec. 12-24?
 
-The first bowl is on Saturday, Dec. 12, and the [Army-Navy Game](/news/army-navy-game-2026-date-kickoff-time-metlife-stadium-tv/) shares that day. The CFP first round falls inside this stretch, on Friday, Dec. 18 and Saturday, Dec. 19, at the higher seed's stadium, two of them on Turner Network Television (TNT), truTV and HBO Max. The San Juan Bowl on Wednesday, Dec. 16 kicks off at 7:30 p.m. ET on CBS Sports Network (CBSSN), according to National Collegiate Athletic Association (NCAA) site NCAA.com; the bowl and the Sun Belt Conference confirm the time.
+The first bowl is on Saturday, Dec. 12, and the [Army-Navy Game](/news/army-navy-game-2026-date-kickoff-time-metlife-stadium-tv/) shares that day. The CFP first round falls inside this stretch, on Friday, Dec. 18 and Saturday, Dec. 19, at the higher seed's stadium, two of them on Turner Network Television (TNT), truTV and HBO Max. The San Juan Bowl on Wednesday, Dec. 16 kicks off at 7:30 p.m. ET on CBS Sports Network (CBSSN), according to the bowl's own site and National Collegiate Athletic Association (NCAA) site NCAA.com.
 
 | Date | Game | Stadium, city | Time (ET) | TV | Matchup |
 |---|---|---|---|---|---|
@@ -203,7 +203,7 @@ The first bowl is on Saturday, Dec. 12, and the [Army-Navy Game](/news/army-navy
 | Sat., Dec. 12 | Army-Navy Game | MetLife Stadium, East Rutherford, N.J. | 3 p.m. | CBS | Army vs. Navy |
 | Tue., Dec. 15 | IS4S Salute to Veterans Bowl | Cramton Bowl, Montgomery, Ala. | 5:30 p.m. | ESPN | Kennesaw State vs. Tulsa |
 | Tue., Dec. 15 | Frisco Football Classic | Ford Center at The Star, Frisco, Texas | 9 p.m. | ESPN | North Texas vs. Buffalo |
-| Wed., Dec. 16 | TransPerfect San Juan Bowl | Hiram Bithorn Stadium, San Juan, Puerto Rico | 7:30 p.m. | CBSSN | South Alabama vs. opponent not confirmed (sources differ) |
+| Wed., Dec. 16 | TransPerfect San Juan Bowl | Hiram Bithorn Stadium, San Juan, Puerto Rico | 7:30 p.m. | CBSSN | South Alabama vs. Fresno State |
 | Fri., Dec. 18 | Boca Raton Bowl | Flagler Credit Union Stadium, Boca Raton, Fla. | 11 a.m. | ESPN | UConn vs. Florida Atlantic |
 | Fri., Dec. 18 | Gasparilla Bowl | Raymond James Stadium, Tampa | 2:30 p.m. | ESPN | Alabama vs. Cincinnati |
 | Fri., Dec. 18 | CFP first round | Higher seed's stadium | 8 p.m. | ESPN | No. 9 Indiana at No. 8 BYU |
@@ -274,7 +274,7 @@ After the Jan. 2 bowls, ESPN lists no games for 11 days, Jan. 3-13. Then come th
 
 ## Which networks carry the bowl games?
 
-Counting the 49 games in the three tables above (the conference title games are not included, and the Jan. 1 games are counted by window), our tally gives a game to every network that carries it, so a simulcast counts once for each network. The San Juan Bowl is on CBSSN, per NCAA.com. The CFP networks follow the College Football Playoff schedule and FBSchedules' June 1 listing.
+Counting the 49 games in the three tables above (the conference title games are not included, and the Jan. 1 games are counted by window), our tally gives a game to every network that carries it, so a simulcast counts once for each network. The San Juan Bowl is on CBSSN, per the bowl's site and NCAA.com. The CFP networks follow the College Football Playoff schedule and FBSchedules' June 1 listing.
 
 | Network | Games | Examples |
 |---|---|---|
