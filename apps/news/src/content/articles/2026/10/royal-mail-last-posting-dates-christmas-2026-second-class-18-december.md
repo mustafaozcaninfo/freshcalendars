@@ -53,7 +53,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas-day/"
     label: "When is Christmas Day?"
-related: [uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, christmas-card-list-printable-2026-mailing-deadlines, tesco-christmas-delivery-slots-2026-booking-dates-uk-supermarkets]
+related: [uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, christmas-card-list-printable-2026-mailing-deadlines, post-office-uk-christmas-opening-hours-2026]
 downloads:
   - group: "Royal Mail Christmas Posting Dates 2026 printables"
     title: "Royal Mail Christmas Posting Dates 2026"
