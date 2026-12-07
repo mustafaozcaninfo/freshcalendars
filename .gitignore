@@ -27,3 +27,6 @@ scripts/.mobile-*.png
 apps/news/.trending.json
 apps/news/.trending.json.tmp
 gsc-export/
+
+# Python bytecode from the shop tools
+__pycache__/
