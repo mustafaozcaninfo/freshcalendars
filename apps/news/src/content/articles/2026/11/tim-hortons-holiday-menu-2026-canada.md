@@ -3,7 +3,7 @@ title: "Tim Hortons Holiday Menu 2026: Elf Lineup Out Nov. 12"
 description: "Tim Hortons holiday menu 2026 is the Elf lineup, out Nov. 12 in Canada. Every item, a 2025 comparison and a printable with Holiday Cheer Day, Dec. 12."
 type: news
 publishedAt: "2026-11-12T18:37:00-05:00"
-updatedAt: "2026-11-12T18:37:00-05:00"
+updatedAt: "2026-12-07T13:20:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["tim hortons holiday menu 2026", "tim hortons elf menu", "tim hortons christmas menu 2026", "tim hortons holiday cheer day"]
@@ -88,6 +88,14 @@ sources:
     url: "https://news.timhortons.ca/en/articles/tim-hortons-brings-holiday-magic-with-new-menu-inspired-by-the-beloved-classic-holiday-movie-elf"
     publisher: "Tim Hortons Newsroom"
     date: "2026-11-12"
+  - title: "Tim Hortons® unwraps this year's holiday merch collection with gingerbread-themed mugs, collectables, and more"
+    url: "https://news.timhortons.ca/en/articles/tim-hortons-unwraps-this-years-holiday-merch-collection-with-gingerbread-themed-mugs-collectables-and-more"
+    publisher: "Tim Hortons Newsroom"
+    date: "2026-11-16"
+  - title: "Tim Hortons® Holiday Smile Cookie® campaign starts TODAY and 100% of sales* from each cookie sold support local charities, community groups and the Tim Hortons Youth Foundation"
+    url: "https://news.timhortons.ca/en/articles/tim-hortons-holiday-smile-cookie-campaign-starts-today-and-100-of-sales-from-each-cookie-sold-support-local-charities-community-groups-and-the-tim-hortons-youth-foundation"
+    publisher: "Tim Hortons Newsroom"
+    date: "2026-11-30"
   - title: "Tim Hortons unwraps its NEW holiday menu including a delicious lineup of Biscoff baked goods and beverages"
     url: "https://www.newswire.ca/news-releases/tim-hortons-r-unwraps-its-new-holiday-menu-including-a-delicious-lineup-of-biscoff-r-baked-goods-and-beverages-826869597.html"
     publisher: "Tim Hortons via Canada Newswire"
@@ -140,11 +148,17 @@ Maple Bacon is available "starting today and throughout the holiday season," mad
 
 ## When is Tim Hortons Holiday Cheer Day 2026?
 
-On Saturday, Dec. 12, 2026, participating restaurants host Holiday Cheer Day from 2 to 5 p.m. Guests can decorate one free donut per guest, decorate an ornament and more. Tim Hortons says more details, including participating locations, "will be available in the coming weeks," so the list of restaurants is not yet announced.
+On Saturday, Dec. 12, 2026, participating restaurants host Holiday Cheer Day from 2 to 5 p.m. Guests can decorate one free donut per guest, decorate an ornament and more. Tim Hortons says more details, including participating locations, "will be available in the coming weeks," so the list of restaurants was still not announced as of Dec. 7. Tim Hortons had also made no statement yet on Christmas Eve, Christmas Day or Boxing Day 2026 hours as of Dec. 7.
 
 ## What are the ELF cups and gift card?
 
 The release says limited-edition ELF x Tim Hortons cups, donut boxes, gift cards and other packaging feature nods to moments from the film. The ELF gift card has a pearl finish and is available at participating restaurants starting Nov. 12 until supplies last.
+
+## Tim Hortons holiday merch, Timbit gift cards and Smile Cookie week
+
+A Nov. 16, 2026 release from Tim Hortons describes a gingerbread-themed holiday merch collection with mugs and collectables, "available now and for a limited time at participating restaurants and on TimShop.ca while supplies last." Holiday Timbit gift cards are sold from Nov. 2 to Dec. 29 at participating Tims restaurants.
+
+Holiday Smile Cookie week ran from Monday, Nov. 30 to Sunday, Dec. 6, 2026, so it is over. Tim Hortons said 100 per cent of pre-tax sales from each cookie went to local charities, community groups and the Tim Hortons Youth Foundation. The cookie was a white chocolate chip sugar cookie with red and green sprinkles.
 
 ## How does the 2026 menu compare with 2025?
 
