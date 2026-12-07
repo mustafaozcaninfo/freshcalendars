@@ -86,6 +86,7 @@ downloads:
     png: "/news/downloads/disney-plus-hulu-black-friday-2026/disney-plus-hulu-black-friday-2026-deadline-card.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Disney+ says the Disney+, Hulu Bundle with ads is $4.99 a month for 12 months in its 2026 Black Friday deal, and sign-up ends at 11:59 p.m. PT on Monday, Nov. 30.** Disney+ lists the same moment as 2:59 a.m. ET on Tuesday, Dec. 1. After the 12 months the plan renews at $12.99 a month, or the then-current regular monthly price, unless you cancel.

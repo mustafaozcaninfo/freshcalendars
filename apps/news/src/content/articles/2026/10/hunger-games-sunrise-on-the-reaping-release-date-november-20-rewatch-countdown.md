@@ -103,6 +103,7 @@ internalLinks:
     label: "Printable weekly calendar"
 related: [netflix-new-movies-november-2026-release-dates, new-movies-in-theaters-november-2026-release-dates-hunger-games-hexed, focker-in-law-release-date-november-25-cast-watch-order]
 draft: false
+noindex: true
 ---
 
 **The Hunger Games: Sunrise on the Reaping opens in theaters Friday, Nov. 20, 2026, and runs about 158 minutes, according to Fathom Entertainment and the British Board of Film Classification (BBFC).** Fathom's July 9, 2026 post says the film "will be released in theatres everywhere November 20, 2026." Below are the films in release order and a free plan to rewatch five of them, one a night, ending the evening before.

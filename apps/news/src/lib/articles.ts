@@ -20,7 +20,22 @@ const RESERVED = new Set<string>(["page", "category", "author", "topic", "printa
  */
 export const INCLUDE_FUTURE = process.env.NEWS_INCLUDE_FUTURE === "1";
 
-export async function getPublishedArticles(now: Date = new Date()): Promise<Article[]> {
+/**
+ * One instant for the whole build. A build takes several minutes and each page used to ask the
+ * clock itself, so a story whose publishedAt fell inside the build was live for the pages drawn
+ * late (the home page, the printables hub) and missing for the ones drawn early (its own page):
+ * broken links, a red CI run and nothing published (Dec. 7, 2026, a 6:00 story in a 5:58-6:08 build).
+ * Such a story now waits for the next build, which the scheduled-stories run starts within minutes.
+ */
+const BUILD_NOW = new Date();
+
+/** `now` for a page: the build's instant in a production build, the clock in the dev server. */
+export function buildNow(now: Date = new Date()): Date {
+  return import.meta.env.DEV || now < BUILD_NOW ? now : BUILD_NOW;
+}
+
+export async function getPublishedArticles(at: Date = new Date()): Promise<Article[]> {
+  const now = buildNow(at);
   const all = await checkedArticles();
   const showDrafts = import.meta.env.DEV || process.env.NEWS_INCLUDE_DRAFTS === "1";
   return all

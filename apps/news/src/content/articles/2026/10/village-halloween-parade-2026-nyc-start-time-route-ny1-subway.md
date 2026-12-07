@@ -104,6 +104,7 @@ assets:
     inkSaver: true
     description: "A one-page night plan for the Village Halloween Parade on Saturday, Oct. 31, 2026, with line-up, step-off, NY1 and subway times from the parade site."
     alt: "Printable Village Halloween Parade 2026 night plan with times for Oct. 31"
+noindex: true
 ---
 
 **The 53rd Village Halloween Parade stepped off at 7 p.m. Eastern Time (ET) on Saturday, Oct. 31, 2026, on Sixth Avenue in Manhattan**, according to the parade's organizers, who said it would end around 11 p.m. The parade site said Spectrum News NY1 presented it live at 8 p.m. The line-up, step-off, television and subway times are in one table below, with a one-page night plan to print as a record.

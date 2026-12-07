@@ -133,6 +133,7 @@ internalLinks:
     label: "When does daylight saving time end?"
 related: [sunday-night-football-tonight-eagles-commanders-snf-november-1-2026, nfl-week-8-schedule-2026-game-times-tv-clock-change, sports-on-tv-today-november-2-2026]
 draft: false
+noindex: true
 ---
 
 **There were 28 sports events on our list for Sunday, Nov. 1, 2026, from the NYC Marathon's first start at 8 a.m. Eastern Time (ET) to Raptors at Lakers at 9 p.m. ET, according to the National Football League (NFL), New York Road Runners (NYRR), Formula 1 (F1), the National Basketball Association (NBA) and the National Hockey League (NHL).** That was 13 NFL games, the marathon, the Mexico City Grand Prix, the first game of the college basketball season, 4 NBA games, 5 NHL games and three of Europe's biggest soccer games. The table below keeps them in time order with the channel as a record.

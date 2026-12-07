@@ -92,6 +92,7 @@ downloads:
     png: "/news/downloads/nfl-international-2026/nfl-international-games-2026-november-kickoff-times.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Patriots at Lions in Munich was Sunday, Nov. 15, 2026, at 9:30 a.m. Eastern Time (ET), which was 3:30 p.m. in Munich, on FOX, FOX One and NFL+, according to NFL.com.** Vikings at 49ers in Mexico City is tomorrow, Nov. 22, at 8:20 p.m. ET on NBC. The National Football League (NFL) played its Madrid game on Nov. 8, and the Bengals beat the Falcons 34-17, according to the Bengals. Below: every kickoff in U.S. zones plus the United Kingdom, central Europe and Mexico City, and the clock gap that changed between Europe and the United States on Nov. 1.

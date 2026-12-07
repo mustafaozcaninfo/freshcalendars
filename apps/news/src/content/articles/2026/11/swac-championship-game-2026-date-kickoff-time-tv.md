@@ -98,6 +98,7 @@ internalLinks:
     label: "November 2026 printable calendar"
 related: [celebration-bowl-2026-december-12-time-tv-meac-swac, fcs-playoffs-2026-bracket-schedule-dates-championship-nashville, sun-belt-championship-game-2026-date-kickoff-time-espn]
 draft: false
+noindex: true
 ---
 
 **The 2026 Pepsi SWAC Football Championship Game is Saturday, Dec. 5, at 2 p.m. ET (1 p.m. CT) on ESPN2, with Alabama A&M at Prairie View A&M, according to the Southwestern Athletic Conference (SWAC).** The conference announced the matchup on Nov. 21, 2026, and the game is at Panther Stadium in Prairie View, Texas.

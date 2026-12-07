@@ -112,6 +112,7 @@ downloads:
     pages: 2
 related: [college-football-week-11-schedule-2026-miami-notre-dame-game-times-tv, college-football-rivalry-week-2026-iron-bowl-the-game-egg-bowl-times-tv, college-football-playoff-rankings-2026-schedule-dates-times]
 draft: false
+noindex: true
 ---
 
 **No. 1 Georgia plays at No. 17 South Carolina on Saturday, Nov. 21, 2026, at 7:30 p.m. Eastern Time (ET) on the American Broadcasting Company (ABC), according to ESPN's Week 12 schedule.** ESPN lists 22 games with a team in the College Football Playoff (CFP) selection committee's Nov. 10 rankings, every one with a set time and network as of Nov. 16. Below: all 22 with channel and stadium, the kickoff windows, the weeknight games and a printable pick'em sheet. Week numbers follow ESPN, which numbers Nov. 21 as Week 12.
