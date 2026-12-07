@@ -105,7 +105,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/new-years-day/"
     label: "When is New Year's Day?"
-related: [meadowhall-christmas-opening-hours-2026-boxing-day, uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, uk-trains-christmas-2026-no-trains-december-25-26-paddington-closed]
+related: [meadowhall-christmas-opening-hours-2026-boxing-day, uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, cabot-circus-christmas-opening-hours-2026]
 downloads:
   - group: "Metrocentre Christmas Hours 2026-27 printables"
     title: "Metrocentre Christmas Hours 2026-27: Dec. 24 to Jan. 2"
