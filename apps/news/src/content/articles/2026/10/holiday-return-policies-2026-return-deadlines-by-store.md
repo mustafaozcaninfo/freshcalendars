@@ -110,7 +110,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas-day/"
     label: "When is Christmas"
-related: [best-buy-black-friday-2026-doorbusters-october-30-holiday-calendar, black-friday-2026-ad-tracker-walmart-target-best-buy, amazon-black-friday-2026-sale-dates-when-does-it-start]
+related: [best-buy-black-friday-2026-doorbusters-october-30-holiday-calendar, target-holiday-return-policy-2026-january-24, barnes-and-noble-holiday-return-policy-2026-january-31]
 downloads:
   - group: "Holiday Return Tracker 2026 printables"
     title: "Holiday Return Tracker 2026"

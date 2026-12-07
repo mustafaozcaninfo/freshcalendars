@@ -109,7 +109,7 @@ internalLinks:
     label: "When is Christmas Day?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [christmas-eve-christmas-day-2026-store-hours, best-buy-cyber-monday-2026-dates-return-window-price-match, holiday-return-policies-2026-return-deadlines-by-store]
+related: [best-buy-holiday-return-policy-2026-january-15, best-buy-cyber-monday-2026-dates-return-window-price-match, holiday-return-policies-2026-return-deadlines-by-store]
 downloads:
   - group: "Best Buy Christmas 2026 Hours and Return Dates printables"
     title: "Best Buy Christmas 2026 Hours and Return Dates"
