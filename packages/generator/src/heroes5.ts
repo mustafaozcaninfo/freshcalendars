@@ -841,6 +841,11 @@ export const PUZZLE_HEROES: [string, string, string, string, string, string, str
   ["nyt-spelling-bee-hints-answers-december-18-2026", "bee", "#1c1917", "#fde68a", "Spelling Bee · Fri., Dec. 18, 2026", "Spelling Bee hints", "Hint grid and two-letter list first, the word list at the end.", "nyt-bee-december-18-a"],
   ["nyt-letter-boxed-answer-hints-december-10-2026", "letterboxed", "#3d1f1a", "#93c5fd", "Letter Boxed · Thu., Dec. 10, 2026", "Letter Boxed hints", "Starting letters and word lengths first, the answer at the end.", "nyt-letter-boxed-december-10-a"],
   ["contexto-answer-hints-december-11-2026-1545", "contexto", "#0f172a", "#f9a8d4", "Contexto #1545 · Fri., Dec. 11, 2026", "Contexto hints", "Close words and hints first, the secret word only at the end.", "contexto-december-11-a"],
+  ["nyt-mini-crossword-answers-december-7-2026", "mini", "#1a2236", "#fdba74", "NYT Mini · Mon., Dec. 7, 2026", "NYT Mini answers", "A hint for every clue first, the full grid at the end.", "nyt-mini-december-7-a"],
+  ["nyt-midi-crossword-answers-december-7-2026", "midi", "#1f2a15", "#f9a8d4", "NYT Midi · Mon., Dec. 7, 2026", "NYT Midi answers", "A hint for every clue and the theme first, the full grid at the end.", "nyt-midi-december-7-a"],
+  ["nyt-crossword-answers-december-7-2026", "crossword", "#2a1a14", "#a5f3fc", "NYT Crossword · Mon., Dec. 7, 2026", "NYT Crossword answers", "A hint for every clue first, the full solved grid at the end.", "nyt-crossword-december-7-a"],
+  ["nyt-letter-boxed-answer-hints-december-11-2026", "letterboxed", "#1a2a3d", "#fca5a5", "Letter Boxed · Fri., Dec. 11, 2026", "Letter Boxed hints", "Starting letters and word lengths first, the answer at the end.", "nyt-letter-boxed-december-11-a"],
+  ["contexto-answer-hints-december-12-2026-1546", "contexto", "#1f0f2a", "#86efac", "Contexto #1546 · Sat., Dec. 12, 2026", "Contexto hints", "Close words and hints first, the secret word only at the end.", "contexto-december-12-a"],
 ];
 
 export async function buildHeroes5(only?: string): Promise<void> {

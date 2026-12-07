@@ -1,0 +1,472 @@
+{
+ "title": "Fruit Extracts",
+ "editor": "Ian Livengood",
+ "publicationDate": "2026-12-07",
+ "constructors": [
+  "Nate Cardin"
+ ],
+ "width": 10,
+ "height": 9,
+ "cells": [
+  "S",
+  "O",
+  "U",
+  "P",
+  null,
+  null,
+  "G",
+  "O",
+  "D",
+  null,
+  "O",
+  "N",
+  "T",
+  "O",
+  null,
+  "S",
+  "O",
+  "D",
+  "A",
+  null,
+  "S",
+  "E",
+  "E",
+  "D",
+  "M",
+  "O",
+  "N",
+  "E",
+  "Y",
+  null,
+  "O",
+  "U",
+  "R",
+  null,
+  "I",
+  "O",
+  "N",
+  null,
+  null,
+  null,
+  null,
+  "P",
+  "I",
+  "T",
+  "S",
+  "T",
+  "A",
+  "I",
+  "N",
+  "S",
+  null,
+  null,
+  null,
+  "I",
+  "S",
+  "H",
+  null,
+  "M",
+  "O",
+  "P",
+  "C",
+  "O",
+  "R",
+  "E",
+  "M",
+  "E",
+  "M",
+  "O",
+  "R",
+  "Y",
+  "A",
+  "W",
+  "A",
+  "R",
+  "E",
+  null,
+  "A",
+  "L",
+  "S",
+  "O",
+  "P",
+  "E",
+  "G",
+  "S",
+  null,
+  null,
+  "E",
+  "D",
+  "E",
+  "N"
+ ],
+ "clues": [
+  {
+   "direction": "Across",
+   "label": "1",
+   "text": "\"Campbell's ___ Cans\" (series of Andy Warhol paintings)",
+   "cells": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "5",
+   "text": "The \"G\" of T.G.I.F.",
+   "cells": [
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "8",
+   "text": "Not fooled by",
+   "cells": [
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "9",
+   "text": "Mr. Pibb or Dr Pepper",
+   "cells": [
+    15,
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "10",
+   "text": "Start-up funds from an angel investor",
+   "cells": [
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "12",
+   "text": "Not just my",
+   "cells": [
+    30,
+    31,
+    32
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "13",
+   "text": "Particle with a positive or negative charge",
+   "cells": [
+    34,
+    35,
+    36
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "14",
+   "text": "Embarrassments under the arms",
+   "cells": [
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "19",
+   "text": "Suffix meaning \"kinda\"",
+   "cells": [
+    53,
+    54,
+    55
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "20",
+   "text": "Prop for Mr. Johnson, the custodian on \"Abbott Elementary\"",
+   "cells": [
+    57,
+    58,
+    59
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "21",
+   "text": "Foundational, personality-shaping recollection",
+   "cells": [
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "25",
+   "text": "In the know",
+   "cells": [
+    70,
+    71,
+    72,
+    73,
+    74
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "26",
+   "text": "Too",
+   "cells": [
+    76,
+    77,
+    78,
+    79
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "27",
+   "text": "Cribbage board markers",
+   "cells": [
+    80,
+    81,
+    82,
+    83
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "28",
+   "text": "Biblical garden with forbidden fruit",
+   "cells": [
+    86,
+    87,
+    88,
+    89
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "1",
+   "text": "Mediocre",
+   "cells": [
+    0,
+    10,
+    20,
+    30
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "2",
+   "text": "Extra life, in video games",
+   "cells": [
+    1,
+    11,
+    21,
+    31,
+    41
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "3",
+   "text": "Embryo development sites",
+   "cells": [
+    2,
+    12,
+    22,
+    32,
+    42
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "4",
+   "text": "Downloadable audio program, casually",
+   "cells": [
+    3,
+    13,
+    23
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "5",
+   "text": "\"Never ___ Give You Up\" (song used for rickrolling)",
+   "cells": [
+    6,
+    16,
+    26,
+    36,
+    46
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "6",
+   "text": "Poetic tribute",
+   "cells": [
+    7,
+    17,
+    27
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "7",
+   "text": "Opposite of night",
+   "cells": [
+    8,
+    18,
+    28
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "9",
+   "text": "Bring comfort to, as a crying baby",
+   "cells": [
+    15,
+    25,
+    35,
+    45,
+    55,
+    65
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "11",
+   "text": "\"Glad I'm back?\"",
+   "cells": [
+    24,
+    34,
+    44,
+    54,
+    64,
+    74
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "15",
+   "text": "Layers of some elaborate cakes",
+   "cells": [
+    43,
+    53,
+    63,
+    73,
+    83
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "16",
+   "text": "Self-deprecating remark after hearing too much modern slang, perhaps",
+   "cells": [
+    47,
+    57,
+    67,
+    77,
+    87
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "17",
+   "text": "Like the Vikings",
+   "cells": [
+    48,
+    58,
+    68,
+    78,
+    88
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "18",
+   "text": "Watch secretly",
+   "cells": [
+    49,
+    59,
+    69,
+    79,
+    89
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "21",
+   "text": "Baseball hat",
+   "cells": [
+    60,
+    70,
+    80
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "22",
+   "text": "\"You ___ me big time!\" ",
+   "cells": [
+    61,
+    71,
+    81
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "23",
+   "text": "Cleaning cloth",
+   "cells": [
+    62,
+    72,
+    82
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "24",
+   "text": "West who spoke the line \"When I'm good, I'm very good. But when I'm bad, I'm better\"",
+   "cells": [
+    66,
+    76,
+    86
+   ]
+  }
+ ]
+}
