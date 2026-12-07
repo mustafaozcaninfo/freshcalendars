@@ -1,6 +1,6 @@
 ---
 title: "Square One Holiday Hours 2026: Open New Year's Day 11 a.m. to 6 p.m."
-description: "Square One in Mississauga opens 8 a.m. to 9 p.m. on Boxing Day, Dec. 26, 2026, and is closed Dec. 25. Day-by-day hours against regular hours, plus a printable."
+description: "Square One in Mississauga opens 8 a.m. to 9 p.m. on Boxing Day, Dec. 26, 2026, and closes Dec. 25. Day-by-day hours against regular hours and a printable."
 type: news
 publishedAt: "2026-12-06T19:30:00-05:00"
 authors: [christina-gerland]
@@ -45,8 +45,8 @@ assets:
       note: "Write your store's hours here: individual stores and restaurants may vary."
 hero:
   src: ../../../../assets/news/square-one-holiday-hours-2026/square-one-holiday-hours-2026.webp
-  alt: "Gingerbread-house Christmas showcase inside Square One Shopping Centre in Mississauga, seen from above, for Square One holiday hours 2026"
-  caption: "The Christmas showcase inside Square One Shopping Centre in Mississauga, Ontario, in 2026."
+  alt: "Gingerbread-house Christmas display inside Square One Shopping Centre in Mississauga, seen from above, for Square One holiday hours 2026"
+  caption: "The gingerbread-house Christmas display inside Square One Shopping Centre in Mississauga, Ontario, in 2026."
   credit: "Photo: Chicken4War / Wikimedia Commons, cropped, edited"
   license:
     name: "CC BY-SA 4.0"
