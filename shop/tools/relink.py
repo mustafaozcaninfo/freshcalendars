@@ -24,6 +24,8 @@ for p in P:
     m=re.search(r'<!--fc-more-->.*?<h3>More (.*?)</h3>.*?/categories/([a-z0-9-]+)">See all',p['content'] or '',re.S)
     if m: p['cat']=m.group(2); label[p['cat']]=html.unescape(m.group(1))
     else: p['cat']=(amap.get(str(p['id'])) or {}).get('cat')
+if os.path.exists(D+'labels.json'):   # a category opened by this batch has no block yet to read its heading from: {slug: title}
+    for k,v in json.load(open(D+'labels.json')).items(): label.setdefault(k,v)
 by=collections.defaultdict(list); nocat=[p['id'] for p in P if not p['cat']]
 for p in P:
     if p['cat']: by[p['cat']].append(p)

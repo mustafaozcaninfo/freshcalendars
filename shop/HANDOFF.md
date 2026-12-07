@@ -37,41 +37,21 @@ Working rules that bite on day one (full list in `README.md` > Rules):
 
 ## 2. What is live (Dec. 6, 2026)
 
-- 6,276 live products, about 190 categories, 193 guides. ChatGPT sends 350 to 400 visits a day; 38 to 43% click through to Amazon.
+- About 6,430 live products, about 196 categories, 196 guides. ChatGPT sends 350 to 400 visits a day; 38 to 43% click through to Amazon.
 - 275 products carry a published Fresh Calendars Score (`ratings/published.json`).
 - Sibling blocks are current on every product page (rewritten Dec. 6).
 - 58 guides repaired on Dec. 5 (sold-out picks replaced). The coffee advent guide has four products, under the floor of five: restock or merge.
-- Six gift categories exist but are **disabled** until their products are published: ids 253 to 258 (`batches/b8/catids.json`). `teacher-gifts` (230) is live.
+- Seven gift categories are live with 155 products added on Dec. 6 (batch 8): ids 253 to 258 and `teacher-gifts` (230), `batches/b8/catids.json`.
 
-## 3. Open job A: Christmas gifts (batch 8). Do this first, the window closes about Dec. 20
+## 3. Job A: Christmas gifts (batch 8). Done Dec. 6
 
-158 products are imported and hidden, with no page text yet. Picks are in `batches/b8/picks.json` (ASIN and category only).
+Live: 155 gift products in seven categories (253 to 258 and `teacher-gifts`, all enabled, each 20 or more), category tops on all seven, sibling blocks rewritten, guides 253 to 255 (`christmas-gifts-under-25`, `-under-50`, `-by-recipient`). The record is `README.md` > "Dec. 6: batch 8 live"; ids and slugs are in `batches/b8/published.json`. 18 products the writers rejected stay hidden.
 
-```bash
-python3 shop/batches/b8/resume.py
-```
+What is left for this job:
 
-Copies the scripts to `.cache/shop/b8/`, reads the picks again from the Creators API and drops what is sold out.
-
-```bash
-python3 .cache/shop/b8/fetch.py
-```
-
-Finds the imported products and writes `products.json` and the writer inputs `in00.json` and so on (25 products each).
-
-Then:
-
-1. One Sonnet writer per input file. Its prompt: "Read `shop/batches/b8/TASK.md` and follow it. Input `.cache/shop/b8/inNN.json`, output `.cache/shop/b8/outNN.json`." The task file sends it to `briefs/product-page.md` and to `precheck.py`, which it runs until clean.
-2. Main session reads a sample of each output against its input: every number is in the listing, no outcome claims, no delivery promises.
-3. `python3 shop/tools/product_apply.py .cache/shop/b8` (dry run), then with `--apply`. It publishes and enables the pages.
-4. `python3 .cache/shop/b8/post.py .cache/shop/b8` sets slugs, moves products the writer marked `move`, clears the cache, pings IndexNow.
-5. Enable categories 253 to 258 (`PATCH categories/{id}` with `{"enabled": true}`) only if each holds 15 or more live products; merge a thinner one into its nearest neighbor (PLAYBOOK 3.2).
-6. Category tops for the seven gift categories: `briefs/category-page.md` (answer paragraph, picker table, three questions).
-7. `python3 shop/tools/relink.py --apply`, one cache clear.
-8. Three guides with the `shop-article` skill: gifts under $25, under $50, and by recipient. Most gifts that sell here cost under $30.
-9. Live check of two products and one category per group, phone and desktop width (`tools/ui_shot.mjs`).
-
-To pick more gifts, `pull.py` (queries) and `filter.py` (sales rank order, $15 to $160, five bullets, a number in the title, one per brand per category, exclusions for bulk packs, sized clothing, health and faith items, risky hardware) are the model; keep the filters.
+- **Dec. 13:** the three guides' price tables (`python3 shop/tools/article_prices.py`), and any sold-out pick the daily stock pass lists.
+- **Until about Dec. 20:** more gifts where a category sells. `pull.py` and `filter.py` are the model for a full round, `topup.py` for one category (sales rank order, $15 to $160, five bullets, a number in the title, one per brand per category, exclusions for bulk packs, sized clothing, health and faith items, risky hardware); keep the filters. Then `fetch.py`, one Sonnet writer per input file with `TASK.md`, `product_apply.py`, `post.py`, `cat_facts.py` and `cat_apply.py` if the picker rows should change, `relink.py --apply`.
+- **Dec. 20:** read sessions per gift product with the gate (PLAYBOOK 7).
 
 ## 4. Open job B: reviews for the unscored planners, calendars and journals
 
