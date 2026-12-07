@@ -3,7 +3,7 @@ title: "New Laws January 1, 2027: State-by-State List of 21 Laws"
 description: "New laws taking effect Jan. 1, 2027 in Illinois, Florida, Washington, Colorado, New York and Louisiana. A table of 21 laws with official links."
 type: news
 publishedAt: "2026-10-30T15:50:00-04:00"
-updatedAt: "2026-10-31T15:50:00-04:00"
+updatedAt: "2026-12-07T05:33:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["new laws 2027", "laws taking effect january 1 2027", "new illinois laws 2027", "new florida laws 2027", "new laws by state"]
@@ -22,7 +22,7 @@ summary:
   - "Laws in Illinois, Florida, Washington, Colorado, New York and Louisiana are set to take effect Friday, Jan. 1, 2027, according to each state's official bill pages."
   - "Illinois lists 12 bills effective Jan. 1, 2027 in the governor's July 10, 2026 bill-action announcement."
   - "The table below gives the bill, a plain description and the official link for 21 laws; this list covers only laws confirmed on official pages and is not every law taking effect."
-  - "The federal Social Security cost-of-living adjustment (COLA) of 3.6% for 2027 raises benefits beginning in January, Fox Business and ABC News reported on Oct. 14, 2026."
+  - "The federal Social Security cost-of-living adjustment (COLA) of 3.6% for 2027 raises benefits beginning in January, the Social Security Administration announced on Oct. 14, 2026."
 faq:
   - q: "Which laws take effect on Jan. 1, 2027?"
     a: "This story lists those confirmed on official state pages: 12 in Illinois, five in Florida, two in Washington, and one each in Colorado, New York and Louisiana. Other states also have laws with that date that this story does not cover."
@@ -87,13 +87,9 @@ sources:
   - title: "Minimum wage"
     url: "https://dlr.sd.gov/employment_laws/minimum_wage.aspx"
     publisher: "South Dakota Department of Labor and Regulation"
-  - title: "Social Security announces cost-of-living adjustment for 2027"
-    url: "https://foxbusiness.com/economy/social-security-announces-cost-of-living-adjustment-2027"
-    publisher: "Fox Business"
-    date: "2026-10-14"
-  - title: "Social Security Administration says cost-of-living adjustment will rise 3.6% in 2027"
-    url: "https://www.wdbo.com/news/business/social-security-administration-says-cost-of-living-adjustment-will-rise-36-2027/DLETBM7YPYZ37D4AICFFI4IYEM/"
-    publisher: "ABC News"
+  - title: "Social Security Announces 3.6 Percent Benefit Increase for 2027"
+    url: "https://content.govdelivery.com/accounts/USSSA/bulletins/42e75c3"
+    publisher: "Social Security Administration"
     date: "2026-10-14"
 internalLinks:
   - href: "/january-calendars.html"
@@ -129,6 +125,7 @@ assets:
     title: "New Laws January 1, 2027 by State"
     subtitle: "Laws confirmed on official state pages"
     layout: list
+    noKit: "A reference list of state laws by bill number, not a deadline, holiday or planning grid."
     rows:
       - ["Fri., Jan. 1", "Illinois HB 3811: private professional guardian as temporary guardian for a person with a disability"]
       - ["Fri., Jan. 1", "Illinois HB 4535: e-learning day for a school district chosen as a polling place"]
@@ -150,13 +147,12 @@ assets:
       - ["Fri., Jan. 1", "Washington HB 2225 (Ch. 168): AI companion chatbots"]
       - ["Fri., Jan. 1", "Washington SB 6228 (Ch. 265): drug warehousing tax exemption, critical access pharmacies"]
       - ["Fri., Jan. 1", "Colorado HB26-1139 (Ch. 325): AI in health-care coverage decisions"]
-      - ["Fri., Jan. 1", "New York S8828 (Ch. 96): chapter amendment to the state's AI safety act"]
+      - ["Fri., Jan. 1", "New York S8828 (Ch. 96): chapter amendment to the state's AI safety act (Section 3 only)"]
       - ["Fri., Jan. 1", "Louisiana SB 275 (Act 257): payment rates for nurse anesthetists"]
-      - ["Fri., Jan. 1", "Minimum wage: California $17.40, Washington $17.73, New Jersey $16.48"]
+      - ["Fri., Jan. 1", "Minimum wage: California $17.40, Washington $17.73, New Jersey $16.48 (most employees)"]
       - ["Fri., Jan. 1", "Minimum wage: Michigan $15.00, Virginia $13.75, South Dakota $12.30, Minnesota $11.87"]
       - ["Jan. 2027", "Social Security COLA of 3.6% starts raising benefits"]
-    note: "Source: Illinois Governor's office (July 10, 2026); Florida Senate, Washington Legislature, Colorado General Assembly, New York Senate and Louisiana Legislature bill pages; state labor departments; Fox Business and ABC News (Oct. 14, 2026)."
-    inkSaver: true
+    note: "Source: Illinois Governor's office (July 10, 2026); Florida Senate, Washington Legislature, Colorado General Assembly, New York Senate and Louisiana Legislature bill pages; state labor departments; Social Security Administration (Oct. 14, 2026)."
     description: "One-page list of state laws confirmed for Jan. 1, 2027, by state, with bill numbers."
     alt: "Printable list of new state laws taking effect January 1, 2027"
 ---
@@ -165,7 +161,7 @@ assets:
 
 ## Which state laws take effect January 1, 2027?
 
-Each row gives the bill, what it does in plain terms and the official page. All rows carry the effective date of Jan. 1, 2027 on that page. Florida's HB 991 and HB 505 also contain sections with other dates, as their pages state.
+Each row gives the bill, what it does in plain terms and the official page. Each row carries the effective date of Jan. 1, 2027 on that page; for New York, that date applies to Section 3 only. Florida's HB 991 and HB 505 also contain sections with other dates, as their pages state.
 
 | State | Bill | What it does | Official page |
 |---|---|---|---|
@@ -189,7 +185,7 @@ Each row gives the bill, what it does in plain terms and the official page. All 
 | Washington | HB 2225 (Ch. 168, 2026 Laws) | Covers AI companion chatbots | [Bill summary](https://app.leg.wa.gov/billsummary?BillNumber=2225&Year=2025) |
 | Washington | SB 6228 (Ch. 265, 2026 Laws) | Gives a tax exemption for prescription drug warehousing and relief for critical access pharmacies | [Bill summary](https://app.leg.wa.gov/billsummary?BillNumber=6228&Year=2025) |
 | Colorado | HB26-1139 (Ch. 325) | Covers use of AI in health-care coverage decisions | [Bill page](https://leg.colorado.gov/bills/hb26-1139) |
-| New York | S8828 (Ch. 96 of 2026) | Chapter amendment to the state's AI safety act | [Bill page](https://www.nysenate.gov/legislation/bills/2025/S8828) |
+| New York | S8828 (Ch. 96 of 2026) | Chapter amendment to the state's AI safety act; Section 3 takes effect Jan. 1, 2027, while Section 5 says the act takes effect immediately | [Bill page](https://www.nysenate.gov/legislation/bills/2025/S8828) |
 | Louisiana | SB 275 (Act 257) | Sets payment rates for nurse anesthetists | [Bill information](https://legis.la.gov/Legis/BillInfo.aspx?i=250645) |
 
 ## What do the Illinois laws cover?
@@ -202,7 +198,7 @@ The Florida Senate's bill pages list five 2026 laws with a Jan. 1, 2027 date. HB
 
 ## Which laws in Washington, Colorado, New York and Louisiana start in 2027?
 
-Washington's legislature shows an effective date of 1/1/2027 for HB 2225 and SB 6228. Colorado's HB26-1139, signed June 2, 2026, says that on and after Jan. 1, 2027, the rule applies "when determining coverage for health-care services." New York's S8828, signed March 27, 2026, states that the act takes effect on Jan. 1, 2027. Louisiana's SB 275, signed May 15, 2026, has an effective date of 1/1/2027.
+Washington's legislature shows an effective date of 1/1/2027 for HB 2225 and SB 6228. Colorado's HB26-1139, signed June 2, 2026, says that on and after Jan. 1, 2027, the rule applies "when determining coverage for health-care services." New York's S8828, signed March 27, 2026, says in Section 5 that the act takes effect immediately; Section 3, the chapter amendment, takes effect on Jan. 1, 2027. Louisiana's SB 275, signed May 15, 2026, has an effective date of 1/1/2027.
 
 ## Which state minimum wages change on January 1, 2027?
 
@@ -212,7 +208,7 @@ State labor agencies list these hourly rates for Jan. 1, 2027. The full state li
 |---|---|---|
 | California | $17.40 | [Department of Industrial Relations](https://dir.ca.gov/DIRNews/2026/2026-66.html) |
 | Washington | $17.73 | [Labor and Industries](https://www.lni.wa.gov/news-events/article/26-17) |
-| New Jersey | $16.48 | [Labor and Workforce Development](https://www.nj.gov/labor/lwdhome/press/2026/20260929_min_wage.shtml) |
+| New Jersey | $16.48 for most employees | [Labor and Workforce Development](https://www.nj.gov/labor/lwdhome/press/2026/20260929_min_wage.shtml) |
 | Michigan | $15.00 | [Labor and Economic Opportunity](https://www.michigan.gov/leo/bureaus-agencies/ber/wage-and-hour/min-wage) |
 | Virginia | $13.75 | Va. Code 40.1-28.10 |
 | South Dakota | $12.30 | [Labor and Regulation](https://dlr.sd.gov/employment_laws/minimum_wage.aspx) |
@@ -220,7 +216,7 @@ State labor agencies list these hourly rates for Jan. 1, 2027. The full state li
 
 ## What changes at the federal level in January 2027?
 
-The Social Security cost-of-living adjustment (COLA) for 2027 is 3.6%, and benefits rise beginning in January. The Social Security Administration site blocks automated access, so this figure rests on two newsrooms that agree: Fox Business and ABC News, both reporting on Oct. 14, 2026. Payment dates are in our [Social Security COLA 2027 story](/news/social-security-cola-2027-3-6-percent-payment-dates/). For the federal calendar, see [federal holidays in 2027](/news/federal-holidays-2027-observed-dates-list/).
+The Social Security cost-of-living adjustment (COLA) for 2027 is 3.6%, and benefits rise beginning in January. The Social Security Administration (SSA) announced it on Oct. 14, 2026: "The Social Security Administration (SSA) today announced a 3.6 percent benefit increase for 2027." Payment dates are in our [Social Security COLA 2027 story](/news/social-security-cola-2027-3-6-percent-payment-dates/). For the federal calendar, see [federal holidays in 2027](/news/federal-holidays-2027-observed-dates-list/).
 
 ## What is not in this list?
 
