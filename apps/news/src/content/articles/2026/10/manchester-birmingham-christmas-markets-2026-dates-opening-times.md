@@ -131,6 +131,8 @@ Visit Birmingham lists the 2026 market as running from 5 November to 24 December
 
 On Remembrance Sunday, 8 November, the market opens later, at 1pm. The page does not state Christmas Eve hours, so check Visit Birmingham before travelling on Thursday 24 December.
 
+Shopping at the Bullring after the market? The centre has late nights to 10pm from 14 December and closes at 5pm on Christmas Eve; every day is in our [Bullring Christmas opening hours 2026](/news/bullring-christmas-opening-hours-2026/) table.
+
 ## Which dates should you mark?
 
 The printable lists the six dates that matter: both openings, the Remembrance Sunday late start, the Manchester main-site closing on Tuesday 22 December, Birmingham's last day and the end of the Albert Square and Cathedral Gardens run on Sunday 3 January 2027. Print it, then add the dates to the [November 2026 printable calendar](/november-calendars.html) and the [December 2026 printable calendar](/december-calendars.html).
