@@ -27,25 +27,25 @@ assets:
         - { key: status, label: "2026" }
         - { key: last, label: "Last year (2025)" }
       rows:
-        - cells: { date: "Sun., Dec. 20", status: "Standard home delivery: order by 10 p.m. for arrival by 6 p.m. on Dec. 24", last: "-" }
+        - cells: { date: "Sun., Dec. 20", status: "Standard home delivery: order by 10pm for arrival by 6pm on Dec. 24", last: "-" }
           src: 2
           quote: "20th December 10pm"
-        - cells: { date: "Wed., Dec. 23", status: "Click & Collect: order by 6 p.m.", last: "-" }
+        - cells: { date: "Wed., Dec. 23", status: "Click & Collect: order by 6pm", last: "-" }
           src: 2
           quote: "23rd December 6pm"
-        - cells: { date: "Thu., Dec. 24, Christmas Eve", status: "Oxford Street 10 a.m. to 6 p.m.; Stratford City 10 a.m. to 5 p.m. (Westfield)", last: "Cheadle 9 a.m. to 5 p.m." }
+        - cells: { date: "Thu., Dec. 24, Christmas Eve", status: "Oxford Street 10am to 6pm; Stratford City 10am to 5pm (Westfield)", last: "Cheadle 9am to 5pm" }
           src: 4
           quote: "Christmas Eve: 10am – 6pm"
         - cells: { date: "Fri., Dec. 25, Christmas Day", status: "Not yet announced; bank holiday", last: "Cheadle closed" }
           src: 1
           quote: "25 December | Friday | Christmas Day"
-        - cells: { date: "Sat., Dec. 26, Boxing Day", status: "Oxford Street closed; Stratford City 10 a.m. to 7 p.m. (Westfield)", last: "Cheadle closed" }
+        - cells: { date: "Sat., Dec. 26, Boxing Day", status: "Oxford Street closed; Stratford City 10am to 7pm (Westfield)", last: "Cheadle closed" }
           src: 4
           quote: "Boxing Day: CLOSED"
         - cells: { date: "Mon., Dec. 28, Boxing Day substitute day", status: "Stratford City: normal hours resume; bank holiday", last: "Not reported" }
           src: 1
           quote: "28 December | Monday | Boxing Day (substitute day)"
-        - cells: { date: "Thu., Dec. 31, New Year's Eve", status: "Oxford Street 10 a.m. to 6 p.m.", last: "Not reported" }
+        - cells: { date: "Thu., Dec. 31, New Year's Eve", status: "Oxford Street 10am to 6pm", last: "Not reported" }
           src: 4
           quote: "New Year's Eve: 10am – 6pm"
         - cells: { date: "Fri., Jan. 1, 2027, New Year's Day", status: "Oxford Street closed; bank holiday", last: "Cheadle closed" }
