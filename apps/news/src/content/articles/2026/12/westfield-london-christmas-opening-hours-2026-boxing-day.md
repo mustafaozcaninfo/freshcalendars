@@ -194,4 +194,4 @@ Westfield's hours are for the centre. A shop or restaurant inside can open later
 
 ## Print the Westfield London Christmas hours card
 
-The one-page printable lists all 12 days from Dec. 21 to Jan. 1 with centre hours and the bank holidays. Print it with the [December 2026 calendar](/december-calendars.html) and compare other UK retailers in the [Marks and Spencer hours story](/news/mands-christmas-opening-hours-2026-boxing-day/).
+The one-page printable lists all 12 days from Dec. 21 to Jan. 1 with centre hours and the bank holidays. Print it with the [December 2026 calendar](/december-calendars.html) and compare other UK retailers in the [Marks and Spencer hours story](/news/mands-christmas-opening-hours-2026-boxing-day/). In the north east, see the [Metrocentre Christmas opening hours](/news/metrocentre-christmas-opening-hours-2026/) in Gateshead.
