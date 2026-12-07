@@ -1,7 +1,7 @@
 /**
  * Christmas gift list and budget planner 2026 for /news/ (christmas-gift-list-budget-planner-2026).
  * One US Letter page: a strip of 2026 ship-by dates (USPS lower 48, FedEx as reported by Value Added
- * Resource, UPS not yet published), a fill-in table (Person, Gift idea, Budget, Spent, Order by,
+ * Resource, UPS as reported by four newsrooms), a fill-in table (Person, Gift idea, Budget, Spent, Order by,
  * Bought / Wrapped / Shipped boxes) and a Total budget / Total spent / Left box. The text columns
  * are blank lines on purpose. No kit draws a fill-in gift table, so this story owns its generator.
  * Usage: pnpm fc news-gift-list
@@ -18,8 +18,10 @@ const STRIP: [string, string][] = [
   ["USPS Ground Advantage, First-Class Mail", "Thu., Dec. 17"],
   ["USPS Priority Mail", "Fri., Dec. 18"],
   ["USPS Priority Mail Express", "Sat., Dec. 19"],
+  ["UPS 3 Day Select", "Mon., Dec. 21"],
+  ["UPS 2nd Day Air", "Tue., Dec. 22"],
   ["FedEx overnight", "Wed., Dec. 23"],
-  ["UPS", "Not yet published"],
+  ["UPS Next Day Air", "Wed., Dec. 23"],
 ];
 
 function sheet(fonts: string): string {
@@ -28,9 +30,9 @@ function sheet(fonts: string): string {
   .gl header{border-bottom:4px solid #b91c1c;padding-bottom:6px}
   .gl h1{font-family:Sora;font-weight:800;font-size:25px;margin:0;color:#14532d;line-height:1.1}
   .gl .sub{margin:4px 0 0;font-size:11px;color:#37474f}
-  .gl .strip{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin:9px 0 10px}
-  .gl .strip div{border:1.5px solid #14532d;border-radius:7px;padding:5px 6px;text-align:center;line-height:1.2}
-  .gl .strip span{display:block;font-size:8.6px;color:#37474f;min-height:21px}
+  .gl .strip{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin:7px 0 8px}
+  .gl .strip div{border:1.5px solid #14532d;border-radius:7px;padding:3px 6px;text-align:center;line-height:1.2}
+  .gl .strip span{display:block;font-size:8.6px;color:#37474f;min-height:11px}
   .gl .strip b{font-family:Sora;font-size:11.5px;color:#b91c1c}
   .gl .strip .no b{color:#475569;font-size:9.6px;line-height:1.45;display:block}
   .gl table.t{width:100%;border-collapse:collapse;table-layout:fixed}
@@ -55,7 +57,7 @@ function sheet(fonts: string): string {
     <thead><tr><th class="c">#</th><th>Person</th><th>Gift idea</th><th>Budget</th><th>Spent</th><th>Order by</th><th class="c">Bought</th><th class="c">Wrapped</th><th class="c">Shipped</th></tr></thead><tbody>${body}</tbody></table>
     <div class="bot"><div class="box"><h2>Totals</h2><div class="line">Total budget <s></s></div><div class="line">Total spent <s></s></div><div class="line">Left <s></s></div></div>
     <div class="box"><h2>How to use it</h2><ol class="how"><li>Set one total budget, then split it across the people on your list.</li><li>Write the date to order by, ahead of the ship dates above.</li><li>Enter what you spend, tick the boxes and update Left.</li></ol></div></div>
-    <p class="note">Source: U.S. Postal Service, 2026 Holiday Shipping Deadlines (lower 48 states, recommended dates, not guaranteed); FedEx 2026 Peak Last Day to Ship table as reported by Value Added Resource (Sept. 24, 2026); National Retail Federation (NRF) 2025 holiday survey (2025 average $627.93 per person on gifts; no 2026 figure given in the Oct. 20, 2026 release). UPS had not published 2026 last days to ship.</p>
+    <p class="note">Source: U.S. Postal Service, 2026 Holiday Shipping Deadlines (lower 48 states, recommended dates, not guaranteed); FedEx 2026 Peak Last Day to Ship table as reported by Value Added Resource (Sept. 24, 2026); National Retail Federation (NRF) 2025 holiday survey (2025 average $627.93 per person on gifts; no 2026 figure given in the Oct. 20, 2026 release). UPS dates (for Dec. 24 delivery) as reported by Click2Houston, LiveNOW from FOX, ABC10 and NBC Washington; ups.com blocked automated access, so confirm there.</p>
     <div class="foot">Free printable from Fresh Calendars · freshcalendars.com/news/${SLUG}/</div></section>`;
   return doc(fonts, LETTER, css, [page]);
 }

@@ -3,6 +3,7 @@ title: "Christmas Gift List Printable 2026: 18 Gifts, Ship-By From Dec. 15"
 description: "Free printable Christmas gift list and budget planner for 2026 with 18 rows and ship-by dates from Dec. 15 (FedEx Ground Economy) to Dec. 23 (overnight)."
 type: explainer
 publishedAt: "2026-11-03T16:47:00-05:00"
+updatedAt: "2026-12-06T19:25:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["christmas gift list printable", "holiday budget planner 2026", "christmas budget planner printable", "christmas gift list template"]
@@ -27,7 +28,7 @@ hero:
 summary:
   - "Our one-page planner lists 18 gifts with budget, spent, order-by date and bought, wrapped and shipped boxes, plus a totals box for budget, spent and left."
   - "The U.S. Postal Service (USPS) recommends sending Ground Advantage and First-Class Mail by Thursday, Dec. 17, 2026, Priority Mail by Friday, Dec. 18 and Priority Mail Express by Saturday, Dec. 19 (lower 48 states)."
-  - "FedEx's reported last ship dates for Dec. 24 delivery run from Tuesday, Dec. 15 (Ground Economy) to Wednesday, Dec. 23 (overnight); United Parcel Service (UPS) has not published its 2026 dates."
+  - "FedEx's reported last ship dates for Dec. 24 delivery run from Tuesday, Dec. 15 (Ground Economy) to Wednesday, Dec. 23 (overnight); United Parcel Service (UPS) dates, as reported by four newsrooms, run from Monday, Dec. 21 (3 Day Select) to Wednesday, Dec. 23 (Next Day Air)."
   - "The National Retail Federation (NRF) forecasts $1.013 trillion in November-December 2026 retail sales, up 4.2% on 2025; its 2026 survey release gives no per-person figure."
 faq:
   - q: "How do I use the Christmas gift list and budget planner?"
@@ -37,7 +38,7 @@ faq:
   - q: "How much did people plan to spend on Christmas gifts?"
     a: "In 2025 the National Retail Federation's survey found a planned average of $627.93 per person on gifts. The NRF's 2026 survey release did not give a per-person figure in the text we could read."
   - q: "When does UPS stop accepting Christmas packages in 2026?"
-    a: "UPS has not published 2026 last days to ship in any source we can read, so the printable says not yet published. Check ups.com."
+    a: "For Dec. 24 delivery, Click2Houston, LiveNOW from FOX, ABC10 and NBC Washington report UPS 3 Day Select by Mon., Dec. 21, 2nd Day Air by Tue., Dec. 22 and Next Day Air by Wed., Dec. 23 (contiguous U.S.). UPS Ground has no single date and varies by location. ups.com blocked automated access, so confirm on ups.com."
 sources:
   - title: "2026 Holiday Shipping Deadlines"
     url: "https://www.usps.com/holiday/holiday-shipping-dates.htm"
@@ -46,6 +47,22 @@ sources:
     url: "https://www.valueaddedresource.net/2026-holiday-shipping-deadlines/"
     publisher: "Value Added Resource"
     date: "2026-09-24"
+  - title: "Sending Christmas gifts? Here are the 2026 holiday shipping deadlines for USPS, UPS and FedEx"
+    url: "https://www.click2houston.com/news/local/2026/12/01/sending-christmas-gifts-here-are-the-2026-holiday-shipping-deadlines-for-usps-ups-and-fedex/"
+    publisher: "Click2Houston"
+    date: "2026-12-01"
+  - title: "Holiday shipping deadlines for 2026: USPS, FedEx, UPS dates for on-time Christmas Eve delivery"
+    url: "https://www.livenowfox.com/news/holiday-shipping-deadlines-2026"
+    publisher: "LiveNOW from FOX"
+    date: "2026-12-01"
+  - title: "Holiday shipping deadlines for 2026: USPS, FedEx and UPS dates"
+    url: "https://www.abc10.com/article/news/nation-world/holiday-shipping-deadlines/507-ce50a909-5144-4bbe-a0d0-d7876f8b5652"
+    publisher: "ABC10"
+    date: "2026-11-27"
+  - title: "2026 holiday shipping deadlines USPS FedEx UPS"
+    url: "https://www.nbcwashington.com/news/national-international/2026-holiday-shipping-deadlines-usps-fedex-ups/4190282/"
+    publisher: "NBC Washington"
+    date: "2026-12-02"
   - title: "NRF Forecasts 2026 Holiday Sales Growth as Consumers Remain Resilient"
     url: "https://nrf.com/media-center/press-releases/nrf-forecasts-2026-holiday-sales-growth-as-consumers-remain-resilient"
     publisher: "National Retail Federation"
@@ -78,7 +95,7 @@ related: [toy-recalls-2026-cpsc-list-check-before-christmas, weekends-until-chri
 downloads:
   - group: "Christmas gift list printables"
     title: "Christmas Gift List and Budget Planner 2026"
-    description: "One-page fill-in Christmas 2026 gift list with budget, spent, order-by and bought, wrapped, shipped boxes, totals and USPS and FedEx ship-by dates."
+    description: "One-page fill-in Christmas 2026 gift list with budget, spent, order-by and bought, wrapped, shipped boxes, totals and USPS, FedEx and UPS ship-by dates."
     preview: ../../../../assets/news/christmas-gift-list-2026/christmas-gift-list-budget-planner-2026.png
     alt: "Printable Christmas gift list and budget planner 2026 with 18 blank rows for person, gift, budget, spent and order-by date, tick boxes and a totals box"
     pdf: "/news/downloads/christmas-gift-list-2026/christmas-gift-list-budget-planner-2026.pdf"
@@ -116,10 +133,13 @@ The order-by column is our own planning suggestion, not a carrier rule. It count
 | USPS Ground Advantage and First-Class Mail | Thu., Dec. 17 | Tue., Dec. 15 |
 | USPS Priority Mail | Fri., Dec. 18 | Wed., Dec. 16 |
 | USPS Priority Mail Express | Sat., Dec. 19 | Thu., Dec. 17 |
+| United Parcel Service (UPS) 3 Day Select | Mon., Dec. 21 | Thu., Dec. 17 |
+| United Parcel Service (UPS) 2nd Day Air | Tue., Dec. 22 | Fri., Dec. 18 |
 | FedEx overnight services | Wed., Dec. 23 | Mon., Dec. 21 |
-| United Parcel Service (UPS) | Not yet published | Not yet published |
+| United Parcel Service (UPS) Next Day Air | Wed., Dec. 23 | Mon., Dec. 21 |
+| United Parcel Service (UPS) Ground | No single date; varies by location | Check ups.com |
 
-UPS has not published 2026 last days to ship in any source we can read, so we list none. Military and international USPS dates are in our [USPS holiday shipping deadlines story](/news/usps-holiday-shipping-deadlines-2026/), and the full FedEx table is in the [FedEx and UPS story](/news/fedex-ups-holiday-shipping-deadlines-2026-christmas/).
+The UPS dates are for Dec. 24 delivery in the contiguous U.S. The UPS website, ups.com, returned "Access Denied" to automated access on Dec. 6-7, 2026, so we could not read the UPS table. The dates are as reported by four newsrooms that agree on them: Click2Houston (Dec. 1, 2026), LiveNOW from FOX (Dec. 1), ABC10 (Nov. 27) and NBC Washington (Dec. 2). Confirm on ups.com before you ship. Military and international USPS dates are in our [USPS holiday shipping deadlines story](/news/usps-holiday-shipping-deadlines-2026/), and the full FedEx table is in the [FedEx and UPS story](/news/fedex-ups-holiday-shipping-deadlines-2026-christmas/).
 
 ## Which shopping dates fall before the ship-by dates?
 
@@ -143,4 +163,4 @@ The Federal Trade Commission (FTC) says in its business guide to the Mail, Inter
 
 ## What did we leave out?
 
-UPS last-ship dates for 2026 and an NRF per-person spending figure for 2026 are not in the sources we could read, so neither appears on the sheet or in this story.
+An NRF per-person spending figure for 2026 is not in the sources we could read, so it appears neither on the sheet nor in this story.

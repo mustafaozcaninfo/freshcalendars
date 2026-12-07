@@ -1,9 +1,9 @@
 ---
 title: "FedEx Holiday Shipping Deadlines 2026: Dec. 15 to Dec. 23"
-description: "FedEx holiday shipping deadlines 2026 run from Dec. 15 (Ground Economy) to Dec. 23 (overnight) for Dec. 24 delivery. UPS last-ship dates are not confirmed."
+description: "FedEx holiday shipping deadlines 2026 run Dec. 15 (Ground Economy) to Dec. 23 (overnight) for Dec. 24 delivery. UPS: Dec. 21 to Dec. 23, per newsrooms."
 type: news
 publishedAt: "2026-10-28T18:00:00-04:00"
-updatedAt: "2026-11-28T15:53:00-05:00"
+updatedAt: "2026-12-06T19:25:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["FedEx holiday shipping deadlines 2026", "UPS holiday shipping deadlines 2026", "last day to ship FedEx Christmas 2026", "UPS holiday surcharges 2026"]
@@ -24,12 +24,12 @@ assets:
       - ["Thu., Dec. 17", "FedEx Ground 5-day transit; USPS Ground Advantage"]
       - ["Fri., Dec. 18", "FedEx Ground 4-day; USPS Priority Mail; UPS: last day to prearrange Dec. 24 Air pickup"]
       - ["Sat., Dec. 19", "USPS Priority Mail Express"]
-      - ["Mon., Dec. 21", "FedEx Ground 3-day; FedEx Express Saver"]
-      - ["Tue., Dec. 22", "FedEx Ground 2-day; FedEx 2Day"]
-      - ["Wed., Dec. 23", "FedEx overnight services; FedEx Ground 1-day"]
+      - ["Mon., Dec. 21", "FedEx Ground 3-day; FedEx Express Saver; UPS 3 Day Select"]
+      - ["Tue., Dec. 22", "FedEx Ground 2-day; FedEx 2Day; UPS 2nd Day Air"]
+      - ["Wed., Dec. 23", "FedEx overnight services; FedEx Ground 1-day; UPS Next Day Air"]
       - ["Thu., Dec. 24", "FedEx SameDay; UPS Air pickups only, prearranged"]
       - ["Fri., Dec. 25", "Christmas Day: UPS and USPS closed"]
-    note: "Source: FedEx 2026 Peak Last Day to Ship table and UPS 2026 holiday schedule as reported by Value Added Resource (Sept. 24, 2026); U.S. Postal Service. UPS had not posted last-ship days. Dates are recommendations, not guarantees."
+    note: "Source: FedEx 2026 Peak Last Day to Ship table and UPS 2026 dates as reported by Click2Houston, LiveNOW from FOX, ABC10 and NBC Washington (ups.com could not be read); UPS Dec. 24 pickup rule per Value Added Resource (Sept. 24, 2026); U.S. Postal Service. Dates are recommendations, not guarantees."
     description: "One-page December 2026 calendar of FedEx recommended last ship dates for Christmas Eve delivery, with USPS send-by dates and the UPS Dec. 24 pickup rule."
     alt: "Printable December 2026 calendar marking FedEx last ship dates from Dec. 15 to Dec. 24, USPS send-by dates and the UPS Christmas schedule"
 hero:
@@ -46,7 +46,7 @@ hero:
 summary:
   - "FedEx's recommended last ship dates for delivery by Thursday, Dec. 24, 2026 run from Dec. 15 (Ground Economy) to Dec. 23 (overnight services), with FedEx SameDay on Dec. 24, according to Value Added Resource and Fox 4."
   - "FedEx Ground and Home Delivery depends on transit time: Dec. 17 for 5-day, Dec. 18 for 4-day, Dec. 21 for 3-day, Dec. 22 for 2-day and Dec. 23 for 1-day."
-  - "United Parcel Service (UPS) last days to ship are not confirmed in the sources we can read (ups.com could not be read on Nov. 28, 2026); Value Added Resource reports its schedule shows delivery on Dec. 24 and no regular pickup or delivery on Christmas Day."
+  - "United Parcel Service (UPS) last days to ship for delivery by Dec. 24 are Dec. 21 (3 Day Select), Dec. 22 (2nd Day Air) and Dec. 23 (Next Day Air), as reported by Click2Houston, LiveNOW from FOX, ABC10 and NBC Washington; UPS Ground varies by location, so confirm with your ZIP Codes on ups.com."
   - "UPS higher holiday surcharges started Sept. 27 and Oct. 25 and stay active through Jan. 16, 2027, according to Supply Chain Dive."
 faq:
   - q: "What is the last day to ship with FedEx for Christmas 2026?"
@@ -54,12 +54,28 @@ faq:
   - q: "When does FedEx Ground need to ship for Christmas 2026?"
     a: "It depends on the transit time to your address: Dec. 17 for 5-day, Dec. 18 for 4-day, Dec. 21 for 3-day, Dec. 22 for 2-day and Dec. 23 for 1-day. FedEx Ground Economy is Dec. 15, according to Value Added Resource and Fox 4."
   - q: "What are the UPS holiday shipping deadlines for 2026?"
-    a: "UPS's recommended 2026 last days to ship are not confirmed in the sources we can read. ups.com could not be read on Nov. 28, 2026, and Value Added Resource reported on Sept. 24 that UPS had not yet published them. Check ups.com for the dates."
+    a: "For delivery by Thursday, Dec. 24, 2026, Click2Houston, LiveNOW from FOX, ABC10 and NBC Washington report UPS 3 Day Select by Monday, Dec. 21, UPS 2nd Day Air by Tuesday, Dec. 22 and UPS Next Day Air by Wednesday, Dec. 23. UPS Ground varies by origin and destination, so check ups.com transit times. ups.com could not be read on Dec. 6-7, 2026; confirm with your ZIP Codes there."
   - q: "Is UPS open on Christmas Eve and Christmas Day 2026?"
     a: "According to Value Added Resource, UPS's 2026 schedule shows delivery for all services on Christmas Eve, with Dec. 24 pickup limited to Air and international Air shipments prearranged by Dec. 18. UPS is closed for regular pickup and delivery on Christmas Day, Dec. 25."
   - q: "Are these FedEx dates guaranteed?"
     a: "They are recommended last ship dates from FedEx's table as reported by Value Added Resource and Fox 4. Check the service and ZIP Codes on fedex.com before you rely on a date."
 sources:
+  - title: "Sending Christmas gifts? Here are the 2026 holiday shipping deadlines for USPS, UPS and FedEx"
+    url: "https://www.click2houston.com/news/local/2026/12/01/sending-christmas-gifts-here-are-the-2026-holiday-shipping-deadlines-for-usps-ups-and-fedex/"
+    publisher: "Click2Houston (Houston)"
+    date: "2026-12-01"
+  - title: "Holiday shipping deadlines for 2026: USPS, FedEx, UPS dates for on-time Christmas Eve delivery"
+    url: "https://www.livenowfox.com/news/holiday-shipping-deadlines-2026"
+    publisher: "LiveNOW from FOX"
+    date: "2026-12-01"
+  - title: "Holiday shipping deadlines for 2026: USPS, FedEx and UPS dates"
+    url: "https://www.abc10.com/article/news/nation-world/holiday-shipping-deadlines/507-ce50a909-5144-4bbe-a0d0-d7876f8b5652"
+    publisher: "ABC10"
+    date: "2026-11-27"
+  - title: "2026 holiday shipping deadlines USPS FedEx UPS"
+    url: "https://www.nbcwashington.com/news/national-international/2026-holiday-shipping-deadlines-usps-fedex-ups/4190282/"
+    publisher: "NBC Washington"
+    date: "2026-12-02"
   - title: "UPS, FedEx Publish 2026 Holiday Shipping Deadlines"
     url: "https://www.valueaddedresource.net/2026-holiday-shipping-deadlines/"
     publisher: "Value Added Resource"
@@ -97,9 +113,9 @@ downloads:
     pages: 1
 ---
 
-**FedEx's 2026 last recommended ship dates for delivery by Thursday, Dec. 24 run from Tuesday, Dec. 15 for FedEx Ground Economy to Wednesday, Dec. 23 for its overnight services**, according to the FedEx 2026 Peak Last Day to Ship table as reported by Value Added Resource (Sept. 24, 2026) and Fox 4 in Dallas (Sept. 23, 2026). United Parcel Service (UPS) last-ship dates are not confirmed in the sources we can read.
+**FedEx's 2026 last recommended ship dates for delivery by Thursday, Dec. 24 run from Tuesday, Dec. 15 for FedEx Ground Economy to Wednesday, Dec. 23 for its overnight services**, according to the FedEx 2026 Peak Last Day to Ship table as reported by Value Added Resource (Sept. 24, 2026) and Fox 4 in Dallas (Sept. 23, 2026). United Parcel Service (UPS) last-ship dates are Dec. 21 for 3 Day Select, Dec. 22 for 2nd Day Air and Dec. 23 for Next Day Air, as reported by four newsrooms.
 
-fedex.com and ups.com block automated access, so the FedEx dates below come from Value Added Resource and Fox 4, which agree on every row. Confirm your service and ZIP Codes on fedex.com before you rely on a date. The printable below puts the FedEx dates on one December 2026 calendar next to the U.S. Postal Service (USPS) dates from our [USPS holiday shipping deadlines story](/news/usps-holiday-shipping-deadlines-2026/).
+fedex.com and ups.com block automated access, so the FedEx dates below come from Value Added Resource and Fox 4, which agree on every row, and the UPS dates come from newsroom reports. Confirm your service and ZIP Codes on fedex.com before you rely on a date. The printable below puts the FedEx dates on one December 2026 calendar next to the U.S. Postal Service (USPS) dates from our [USPS holiday shipping deadlines story](/news/usps-holiday-shipping-deadlines-2026/).
 
 ## What are the FedEx last ship dates for Christmas 2026?
 
@@ -120,11 +136,20 @@ All dates are for delivery by Thursday, Dec. 24, 2026.
 
 Ground and Home Delivery dates depend on how many days a package takes to reach its address, so look up your transit time before choosing a row.
 
-## What has UPS published for 2026?
+## What are the UPS last ship dates for Christmas 2026?
 
-UPS's recommended last days to ship for 2026 are not confirmed. ups.com could not be read on Nov. 28, 2026, and Value Added Resource reported on Sept. 24 that UPS had not yet published them. That report says UPS's 2026 holiday schedule shows delivery for all services on Christmas Eve, Dec. 24. Pickup that day is limited to Air and international Air shipments prearranged by Dec. 18. UPS is closed for regular pickup and delivery on Christmas Day, Friday, Dec. 25.
+ups.com could not be read on Dec. 6-7, 2026, so these dates are as reported by Click2Houston (Dec. 1, 2026), LiveNOW from FOX (Dec. 1), ABC10 (Nov. 27) and NBC Washington (Dec. 2), which agree on all three dated rows. They are for delivery by Thursday, Dec. 24, 2026 in the contiguous U.S. Confirm them with your ZIP Codes on ups.com.
 
-Those dates are not confirmed in the sources we can read, so we list none for UPS. Check ups.com for them.
+| UPS service | Last recommended ship date | Day |
+|---|---|---|
+| UPS 3 Day Select | Dec. 21 | Monday |
+| UPS 2nd Day Air | Dec. 22 | Tuesday |
+| UPS Next Day Air | Dec. 23 | Wednesday |
+| UPS Ground | Varies by origin and destination | Check ups.com transit times |
+
+NBC Washington says UPS Ground "varies by location, check the UPS website," and LiveNOW says to check ups.com/ctc for details.
+
+Value Added Resource reported that UPS's 2026 holiday schedule shows delivery for all services on Christmas Eve, Dec. 24. Pickup that day is limited to Air and international Air shipments prearranged by Dec. 18. UPS is closed for regular pickup and delivery on Christmas Day, Friday, Dec. 25.
 
 ## How did last year's deadlines compare?
 
@@ -149,4 +174,4 @@ Shipping to Canada instead? See our [Canada Post holiday shipping deadlines](/ne
 
 ## What did we leave out?
 
-FedEx's Christmas Day and New Year's Day status for 2026 is not confirmed in the sources we used, so we do not state it.
+FedEx's Christmas Day and New Year's Day status for 2026, and UPS operations on Dec. 31 and Jan. 1, are not confirmed in the sources we used, so we do not state them.
