@@ -1,9 +1,9 @@
 ---
-title: "Golden Globes 2027 Nominations: Dec. 7, Show on Jan. 10"
-description: "Golden Globes 2027 nominations come Monday, Dec. 7, 2026; the show airs Sunday, Jan. 10 on CBS. Oscars are March 14. A 19-event awards calendar to print."
+title: "Golden Globes 2027 Nominations: Full List, Show on Jan. 10"
+description: "The Golden Globes 2027 nominees are out; the show airs Sunday, Jan. 10 on CBS. Oscars are March 14. Plus a 19-event awards calendar to print."
 type: news
 publishedAt: "2026-10-31T01:00:00-04:00"
-updatedAt: "2026-11-28T15:56:00-05:00"
+updatedAt: "2026-12-07T09:00:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["golden globes 2027 date", "oscars 2027 date", "when are the oscars 2027", "awards season 2027 calendar", "oscar nominations 2027"]
@@ -20,7 +20,7 @@ hero:
     author: "Greg in Hollywood (Greg Hernandez)"
     authorUrl: "https://www.flickr.com/photos/greginhollywood/"
 summary:
-  - "The 84th Golden Globes are on Sunday, Jan. 10, 2027, on CBS and Paramount+ in the U.S. from 7:30 p.m. to 10:30 p.m. ET, with Nikki Glaser returning as host; nominations come Monday, Dec. 7, 2026, the Golden Globes say."
+  - "The 84th Golden Globes are on Sunday, Jan. 10, 2027, on CBS and Paramount+ in the U.S. from 7:30 p.m. to 10:30 p.m. ET, with Nikki Glaser returning as host; the nominations were announced Monday, Dec. 7, 2026, the Golden Globes say."
   - "The 99th Oscars are on Sunday, March 14, 2027, live on ABC at 7 p.m. Eastern Time (ET) / 4 p.m. Pacific Time (PT), per the Academy."
   - "Oscar nominations are announced Thursday, Jan. 21, 2027, after nominations voting from Jan. 11 to Jan. 15."
   - "The table lists 19 awards-season events from Nov. 16, 2026, to April 20, 2027, including the Directors Guild of America (DGA) Awards on Saturday, Jan. 30, the Producers Guild of America (PGA) Awards on Saturday, Feb. 27 and the Actor Awards on Sunday, Feb. 28, live on Netflix (nominations are announced Wednesday, Jan. 6); the British Academy of Film and Television Arts (BAFTA) date is not confirmed."
@@ -31,8 +31,8 @@ faq:
     a: "Sunday, March 14, 2027, at 7 p.m. ET / 4 p.m. PT on ABC, from the Dolby Theatre at Ovation Hollywood, according to the Academy."
   - q: "When are the Oscar nominations announced?"
     a: "Thursday, Jan. 21, 2027. Nominations voting runs Monday, Jan. 11, to Friday, Jan. 15, 2027, and the Academy says all dates are subject to change."
-  - q: "When are the Golden Globe nominations announced?"
-    a: "Monday, Dec. 7, 2026, at 8 a.m. ET / 5 a.m. PT, according to the Golden Globes timetable published May 7, 2026."
+  - q: "When were the Golden Globe nominations announced?"
+    a: "Monday, Dec. 7, 2026. Cara Delevingne and Mike Colter presented the nominees in all 28 categories at 7:55 a.m. ET / 4:55 a.m. PT on CBSNews.com, according to the Golden Globes."
   - q: "When are the Actor Awards and the BAFTA Film Awards?"
     a: "The Actor Awards nominations are announced Wednesday, Jan. 6, 2027 (time not yet announced), after nomination voting from Monday, Dec. 14, 2026, to Sunday, Jan. 3, 2027, according to the Actor Awards calendar. The ceremony is Sunday, Feb. 28, 2027, live on Netflix at 8 p.m. ET / 5 p.m. PT. The BAFTA date was not confirmed on the organizer's site when we checked, so it is not in the table."
 sources:
@@ -84,6 +84,21 @@ sources:
   - title: "Awards Calendar | Actor Awards"
     url: "https://www.actorawards.org/awards/calendar"
     publisher: "The Actor Awards"
+  - title: "Cara Delevingne and Mike Colter to Present Nominees in All Categories for the 84th Annual Golden Globes"
+    url: "https://goldenglobes.com/news/"
+    publisher: "Golden Globes"
+    date: "2026-12-01"
+  - title: "Nominations"
+    url: "https://goldenglobes.com/nominations/"
+    publisher: "Golden Globes"
+  - title: "Critics Choice Awards nominations: See the list of 2027 nominees"
+    url: "https://www.bostonglobe.com/2026/12/04/arts/critics-choice-awards-nominations/"
+    publisher: "The Boston Globe"
+    date: "2026-12-04"
+  - title: "'The Odyssey' Sets New Record With 19 Critics Choice Awards Nominations"
+    url: "https://www.thewrap.com/industry-news/awards/critics-choice-awards-nominations-complete-list-2027/"
+    publisher: "TheWrap"
+    date: "2026-12-04"
 internalLinks:
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
@@ -110,8 +125,8 @@ assets:
       layout: table
       events:
         - { date: "2026-11-16", time: tba, title: "Grammy nominations announced", src: 5 }
-        - { date: "2026-12-04", time: tba, title: "Critics Choice nominations announced", src: 6 }
-        - { start: "2026-12-07T08:00-05:00", title: "Golden Globe nominations announced", src: 1 }
+        - { date: "2026-12-04", time: tba, title: "Critics Choice nominations announced", src: 16 }
+        - { start: "2026-12-07T07:55-05:00", title: "Golden Globe nominations announced", src: 14 }
         - { date: "2026-12-15", time: tba, title: "Oscar shortlists announced", src: 4 }
         - { start: "2027-01-03T19:00-05:00", title: "32nd Critics Choice Awards", detail: "The Barker Hangar", channel: "E!, USA Network", src: 6 }
         - { date: "2027-01-06", time: tba, title: "Actor Awards nominations announced", src: 13 }
@@ -129,7 +144,7 @@ assets:
         - { date: "2027-04-20", time: tba, title: "Scientific and Technical Awards (Academy)", src: 4 }
       unconfirmed:
         - { label: "BAFTA Film Awards date", why: "not confirmed on the organizer's site when we checked, so it is left out" }
-    note: "Source: Golden Globes (May 7, 2026), CBS, Academy of Motion Picture Arts and Sciences (April 7, 2026), Recording Academy (May 12, 2026), Critics Choice Association (April 20, 2026), The Actor Awards (calendar), Directors Guild of America (July 21, 2026), Producers Guild of America (April 7, 2026), Film Independent (April 10, 2026), Writers Guild of America (July 16, 2026). Dates are subject to change."
+    note: "Source: Golden Globes (May 7 and Dec. 1, 2026), CBS, Academy of Motion Picture Arts and Sciences (April 7, 2026), Recording Academy (May 12, 2026), Critics Choice Association (April 20, 2026), The Actor Awards (calendar), Directors Guild of America (July 21, 2026), Producers Guild of America (April 7, 2026), Film Independent (April 10, 2026), Writers Guild of America (July 16, 2026). Dates are subject to change."
 downloads:
   - group: "Awards Season 2026-27 Calendar printables"
     title: "Awards Season 2026-27 Calendar"
@@ -142,7 +157,7 @@ downloads:
 draft: false
 ---
 
-**The 84th Golden Globes air Sunday, Jan. 10, 2027, on CBS, and the 99th Oscars follow on Sunday, March 14, 2027, live on ABC at 7 p.m. Eastern Time (ET) / 4 p.m. Pacific Time (PT), according to the Golden Globes and the Academy of Motion Picture Arts and Sciences.** Golden Globe nominations come first, on Monday, Dec. 7, 2026, and Oscar nominations on Thursday, Jan. 21, 2027. The Grammy nominations (Monday, Nov. 16) are already out. The table below puts every confirmed date of the season in one place, and a printable version is further down.
+**The 84th Golden Globes air Sunday, Jan. 10, 2027, on CBS, and the 99th Oscars follow on Sunday, March 14, 2027, live on ABC at 7 p.m. Eastern Time (ET) / 4 p.m. Pacific Time (PT), according to the Golden Globes and the Academy of Motion Picture Arts and Sciences.** The Golden Globes announced their nominations on Monday, Dec. 7, 2026, and Oscar nominations follow on Thursday, Jan. 21, 2027. The Grammy nominations (Monday, Nov. 16) and the Critics Choice nominations (Friday, Dec. 4) are already out. The table below puts every confirmed date of the season in one place, and a printable version is further down.
 
 ## Awards season 2027 calendar: dates, networks and times
 
@@ -151,8 +166,8 @@ Each row comes from the organizer's own announcement. "None listed" and "Not lis
 | Date | Event | Network | Time |
 |---|---|---|---|
 | Mon., Nov. 16, 2026 | Grammy nominations were announced | None listed | Not listed |
-| Fri., Dec. 4, 2026 | Critics Choice nominations announced | None listed | Not listed |
-| Mon., Dec. 7, 2026 | Golden Globe nominations announced | None listed | 8 a.m. ET / 5 a.m. PT |
+| Fri., Dec. 4, 2026 | Critics Choice nominations were announced | None listed | Not listed |
+| Mon., Dec. 7, 2026 | Golden Globe nominations were announced | CBSNews.com | 7:55 a.m. ET / 4:55 a.m. PT |
 | Mon., Dec. 14, 2026 | Actor Awards nomination voting opens online | None listed | Not listed |
 | Tue., Dec. 15, 2026 | Oscar shortlists announced | None listed | Not listed |
 | Sun., Jan. 3, 2027 | 32nd Critics Choice Awards, The Barker Hangar, Santa Monica | E!, USA Network | 7 to 10 p.m. ET / 4 to 7 p.m. PT |
@@ -174,9 +189,25 @@ The date and weekday for each row come from the organizers' pages cited under So
 
 The guild shows come between the Golden Globes and the Oscars. The DGA says the 79th DGA Awards "will take place on Saturday, January 30, 2027 at the Beverly Hilton Hotel," with feature film nominees announced Thursday, Jan. 7. The PGA lists theatrical motion picture nominations for Friday, Jan. 8, 2027, and the 2027 Producers Guild Awards for Saturday, Feb. 27, 2027. The WGA says the 2027 Writers Guild Awards "will be held on Saturday, February 13, 2027." None of the three guilds lists a network or time in the pages we used. Film Independent says the 42nd annual Spirit Awards will take place on Saturday, March 6, 2027, at the Hollywood Palladium, and its release gives no network or time.
 
+## Who is nominated for Best Motion Picture at the 2027 Golden Globes?
+
+The Golden Globes list these nominees on its "2027 Nominations" page. It states no nomination totals, so none are given here.
+
+| Category | Nominees |
+|---|---|
+| Best Motion Picture, Drama | All of a Sudden; Club Kid; Fjord; La Bola Negra; Possible Love; The Odyssey |
+| Best Motion Picture, Musical or Comedy | I Play Rocky; Obsession; Project Hail Mary; The Debut; The Invite; Wild Horse Nine |
+
+## Who is nominated for Best Television Series at the 2027 Golden Globes?
+
+| Category | Nominees |
+|---|---|
+| Best Television Series, Drama | A Knight of the Seven Kingdoms; Carrie; The Diplomat; Furious; Slow Horses; The Pitt |
+| Best Television Series, Musical or Comedy | Hacks; Margo's Got Money Troubles; Only Murders in the Building; Spider-Noir; The Bear; Widow's Bay |
+
 ## Golden Globes 2027: ceremony, nominations and ballot deadline
 
-The Golden Globes announced its 84th ceremony timetable on May 7, 2026. The show is Sunday, Jan. 10, 2027, on CBS, with streaming on Paramount+ in the U.S. CBS lists it live from 7:30 p.m. to 10:30 p.m. ET (4:30 p.m. to 7:30 p.m. PT). The Golden Globes say Nikki Glaser will return to host. The ceremony is live from the Beverly Hilton. Nominations are announced Monday, Dec. 7, 2026, at 8 a.m. ET / 5 a.m. PT. Final ballots are due Saturday, Jan. 2, 2027, at 5 p.m. PT.
+The Golden Globes announced its 84th ceremony timetable on May 7, 2026. The show is Sunday, Jan. 10, 2027, on CBS, with streaming on Paramount+ in the U.S. CBS lists it live from 7:30 p.m. to 10:30 p.m. ET (4:30 p.m. to 7:30 p.m. PT). The Golden Globes say Nikki Glaser will return to host. The ceremony is live from the Beverly Hilton. Cara Delevingne and Mike Colter presented the nominees on Monday, Dec. 7, 2026; the Golden Globes said all 28 categories would be unveiled at 7:55 a.m. ET / 4:55 a.m. PT on CBSNews.com. Final ballots are due Saturday, Jan. 2, 2027, at 5 p.m. PT.
 
 ## Oscars 2027: show time, nominations and voting dates
 
@@ -199,7 +230,7 @@ The Academy's key dates page lists the steps toward the show; the final submissi
 
 ## How to watch the 2027 awards shows
 
-For the Golden Globes, the Golden Globes name CBS and Paramount+ in the U.S. The Oscars are on ABC. The Recording Academy says the Grammys on Sunday, Feb. 7, 2027, are simulcast on ABC, Disney+ and Hulu; our [Grammy nominations story](/news/grammy-nominations-2027-date-69th-grammys-february-7/) covers that season in detail. The Critics Choice Association says Janelle James will host the 32nd annual Critics Choice Awards on Sunday, Jan. 3, 2027, at The Barker Hangar in Santa Monica, and that the show returns to E! and also airs live on both coasts on USA Network. Its nominations are announced Friday, Dec. 4, 2026. CBS lists the Golden Globes live from 7:30 p.m. to 10:30 p.m. ET (4:30 p.m. to 7:30 p.m. PT). A start time for the Grammys was not in the releases we used.
+For the Golden Globes, the Golden Globes name CBS and Paramount+ in the U.S. The Oscars are on ABC. The Recording Academy says the Grammys on Sunday, Feb. 7, 2027, are simulcast on ABC, Disney+ and Hulu; our [Grammy nominations story](/news/grammy-nominations-2027-date-69th-grammys-february-7/) covers that season in detail. The Critics Choice Association says Janelle James will host the 32nd annual Critics Choice Awards on Sunday, Jan. 3, 2027, at The Barker Hangar in Santa Monica, and that the show returns to E! and also airs live on both coasts on USA Network. Nominations for the 32nd Critics Choice Awards were announced Friday, Dec. 4, 2026, according to The Boston Globe and TheWrap; TheWrap reports that "The Odyssey" set a record with 19 nominations. CBS lists the Golden Globes live from 7:30 p.m. to 10:30 p.m. ET (4:30 p.m. to 7:30 p.m. PT). A start time for the Grammys was not in the releases we used.
 
 For game fans, [The Game Awards 2026 story](/news/the-game-awards-2026-tickets-october-29-date-december-10-nominations/) has its own date. Another big date in the same stretch is [Super Bowl 61 (LXI)](/news/super-bowl-lxi-2027-date-sofi-stadium-channel-halftime/).
 
