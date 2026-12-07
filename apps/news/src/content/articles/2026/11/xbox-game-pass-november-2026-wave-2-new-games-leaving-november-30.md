@@ -89,6 +89,7 @@ downloads:
     png: "/news/downloads/xbox-game-pass-2026/xbox-game-pass-wave-2-dates-nov-18-dec-1-2026.png"
     pages: 2
 draft: false
+noindex: true
 ---
 
 **Xbox Wire's Nov. 17, 2026 Game Pass post lists 10 games arriving from Nov. 17 to Dec. 1 and eight games leaving the library on Monday, Nov. 30.** Eight of the 10 arrivals are out, from Paw Patrol: Dino World on Nov. 17 to Arkheron on Nov. 27; The Outlast Trials and Hela: of Mice & Magic close the list on Dec. 1. Xbox Wire gives dates only, with no time of day. A day-by-day table, a tier matrix and a free printable follow.

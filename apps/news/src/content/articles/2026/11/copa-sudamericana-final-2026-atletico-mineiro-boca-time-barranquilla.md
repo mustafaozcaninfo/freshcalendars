@@ -82,6 +82,7 @@ downloads:
     png: "/news/downloads/copa-sudamericana-final-2026/copa-sudamericana-final-2026-watch-card.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The Copa Sudamericana final is Saturday, Nov. 21, 2026, with kickoff at 5:30 p.m. ET (5:30 p.m. Colombia time) at the Estadio Metropolitano Roberto Meléndez in Barranquilla, according to the South American Football Confederation (CONMEBOL).** Brazil's Atlético Mineiro and Argentina's Boca Juniors are the finalists, as CONMEBOL's news pages describe them. CONMEBOL's Barranquilla page gives the time as "17:30 hrs. (UTC -5)".

@@ -104,6 +104,7 @@ internalLinks:
     label: "When is Black Friday?"
 related: [playstation-black-friday-2026-ps-store-deals-november-4-30, steam-winter-sale-2026-dates-december-17-steam-sale-calendar-2027, xbox-black-friday-sale-2026-november-19-december-2]
 draft: false
+noindex: true
 ---
 
 **Nintendo's Nintendo Switch 2 + Mario Kart World Bundle is $499.99 from Sunday, Nov. 22, through Saturday, Dec. 5, 2026, according to Nintendo's Nov. 12 Black Friday release.** Nintendo calls that $50 off the suggested retail price and includes a 3-month (90-day) Nintendo Switch Online Individual Membership. Two other offers run on different dates, so the timeline below puts all three windows in one place, and a free printable holds them for the fridge.

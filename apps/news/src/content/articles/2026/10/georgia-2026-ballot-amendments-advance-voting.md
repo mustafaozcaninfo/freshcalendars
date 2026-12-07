@@ -69,6 +69,7 @@ downloads:
     png: "/news/downloads/election-2026/georgia-ballot-checklist-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Georgia voters chose a U.S. senator, a governor and six other statewide officials on Tuesday, Nov. 3, 2026, and decided three constitutional amendments.** Advance in-person voting ran Oct. 13 through Friday, Oct. 30, and Election Day voting ran 7 a.m. to 7 p.m. on Nov. 3. Because Georgia requires candidates to win a majority, any race where no candidate won more than half the vote goes to a runoff on Tuesday, Dec. 1, with early voting Nov. 23-25. We list no results here; the Georgia Secretary of State publishes the official ones.

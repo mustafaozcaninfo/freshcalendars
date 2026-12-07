@@ -89,6 +89,7 @@ downloads:
     png: "/news/downloads/national-adoption-day-2026/national-adoption-day-2026-ways-to-take-part.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **National Adoption Day 2026 is Saturday, Nov. 21,** according to the coalition site nationaladoptionday.org, which says the day is held "on or around the Saturday before Thanksgiving" to finalize and celebrate adoptions of children in the child welfare system. Thanksgiving 2026 is Thursday, Nov. 26. Below are the dates through 2031, the events the site listed on Nov. 14 and a free one-page sheet.

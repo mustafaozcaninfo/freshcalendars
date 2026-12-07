@@ -114,6 +114,7 @@ internalLinks:
     label: "December 2026 printable calendar"
 related: [new-movies-in-theaters-november-2026-release-dates-hunger-games-hexed, hunger-games-sunrise-on-the-reaping-release-date-november-20-rewatch-countdown, netflix-new-movies-november-2026-release-dates]
 draft: false
+noindex: true
 ---
 
 **GKIDS, the North American distributor, said "Godzilla Minus Zero" would debut in IMAX theatres on Tuesday, Nov. 3, 2026, known as "Godzilla Day," and open nationwide in North America on Friday, Nov. 6.** Its Oct. 6, 2026 ticket announcement is the source for both dates. Variety reported a $30.5 million opening weekend from 3,254 theaters, first at the North American box office. Below are the dates by country, a comparison with the last film's release gap and a free one-page sheet for the week.

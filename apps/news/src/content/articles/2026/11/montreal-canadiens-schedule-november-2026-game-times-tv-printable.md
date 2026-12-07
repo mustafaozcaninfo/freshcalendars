@@ -98,6 +98,7 @@ internalLinks:
     label: "December 2026 printable calendar"
 related: [toronto-maple-leafs-schedule-november-2026-game-times-tv-printable, montreal-canadiens-schedule-december-2026-game-times-tv-printable, nhl-winter-classic-2027-date-time-avalanche-mammoth-salt-lake-city]
 draft: false
+noindex: true
 ---
 
 **The Montreal Canadiens play 14 games in November 2026 and are 3-0-2 through the first five, with the next one on Saturday, Nov. 14, at 7 p.m. Eastern Time (ET) against the Colorado Avalanche at the Bell Centre, according to the National Hockey League (NHL).** The full month with TV in Canada and the United States is below, and a one-page printable is further down.

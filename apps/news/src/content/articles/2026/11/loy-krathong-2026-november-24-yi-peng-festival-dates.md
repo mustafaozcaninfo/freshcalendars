@@ -114,6 +114,7 @@ downloads:
     png: "/news/downloads/loy-krathong-2026/loy-krathong-2026-festival-dates.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Loy Krathong 2026 centers on the full moon of Tuesday, Nov. 24, according to the Tourism Authority of Thailand (TAT), which wrote on Nov. 5 that "celebrations" take place "on different dates across the country."** The U.S. Naval Observatory (USNO) lists that full moon at 9:53 a.m. ET, which is 9:53 p.m. in Thailand. The table below gives nine festivals with their official dates, and a second table converts Thai clock times to ET, CT and PT.
