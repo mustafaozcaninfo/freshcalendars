@@ -2,6 +2,12 @@
 
 Written by the search desk (`s`) for pages outside `/news/` (printable calendars, `/when-is/`, holiday pages). They come from the generator (shared code), so the desk files no update item: each entry names the page, the query, the position and click rate, and the title, description or H1 template change it suggests. Newest first. The manager makes the change in `packages/generator` and strikes the entry.
 
+## 2026-12-07 (search desk, morning)
+
+- **Monday phase read: the gate passes; keep phase 3, no step up.** Read of Dec. 7, 09:13 UTC (windows to Dec. 4): /news/ web week Nov. 28 to Dec. 4 had 1,614 clicks (-3% on 1,659) and 217,054 impressions (+21% on 179,631); image 218 clicks (+77% on 123); Discover 0 for the eighth week. Indexed 79% (52 of 66 sampled 7 to 21 days old; all 14 misses are noindex puzzle pages); sitemaps 0 errors. Readers fell as the shopping weekend ended: beacon views 10,893 against 18,589 (-41%), Bing 4,563 clicks against 5,233 (-13%). Google clicks stayed flat at 48 stories a day, so the reader check (gate 4) would not support a step up; the Dec. 14 batch scoring decides. Manual actions and security issues need the owner's check.
+- **Calendar site web 690 clicks and 93,511 impressions (Nov. 28 to Dec. 4) against 502 and 57,383**, still mixed with shop.freshcalendars.com pages (Bosch advent calendar 24 clicks at 9.1, Erin Condren alternatives 21 at 7.1); the split of shop URLs out of these totals (entry of Nov. 22) is still open. No template change proposed.
+- **Experiment file still full (40).** The Nov. 22 experiments are at 12 of 15 days, so their after windows arrive about Dec. 10; the ticked briefs (H-E-B, CTA Holiday Train, Elf on the Shelf, DMV, MMSD, winter solstice, free parking, OSSAA, TSO, Tesco, spring semester, LBUSD, SLPS) wait for those slots.
+
 ## 2026-12-06 (search desk, morning)
 
 - **Nothing new only code can fix; gate PASS.** Read of Dec. 6, 09:14 UTC (windows to Dec. 3): /news/ web week Nov. 27 to Dec. 3 had 1,642 clicks (+7% on 1,539) and 212,834 impressions (+28% on 166,450); image 208 clicks (+73% on 120); Discover 0. Indexed 78% (52 of 67 sampled 7 to 21 days old; all 15 misses are noindex puzzle pages); sitemaps 0 errors. Calendar site web 695 clicks and 94,361 impressions against 449 and 50,509, still mixed with shop.freshcalendars.com pages (Bosch advent calendar 24 clicks at 9.1). Manual actions and security issues need the owner's check.
