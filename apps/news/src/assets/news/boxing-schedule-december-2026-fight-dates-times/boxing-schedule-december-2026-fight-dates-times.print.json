@@ -1,9 +1,17 @@
 {
   "v": 3,
   "kit": "watch-guide",
-  "hash": "6020a768a1a493cb",
+  "hash": "0eb0e32bf52e7777",
   "files": [
     "/news/downloads/boxing-december-2026/boxing-schedule-december-2026-watch-guide.pdf"
   ],
-  "computed": []
+  "computed": [
+    "5 p.m.",
+    "4 p.m.",
+    "3 p.m.",
+    "noon",
+    "11 a.m.",
+    "10 a.m.",
+    "7 p.m."
+  ]
 }
