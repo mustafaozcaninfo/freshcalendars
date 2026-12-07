@@ -97,7 +97,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [restaurants-open-thanksgiving-2026-hours-by-chain, 7-eleven-black-friday-2026-free-pizza-code-blkfri, chipotle-christmas-day-2026-open-hours]
+related: [moes-welcome-to-moes-day-december-9-2026, 7-eleven-black-friday-2026-free-pizza-code-blkfri, chipotle-christmas-day-2026-open-hours]
 draft: false
 ---
 

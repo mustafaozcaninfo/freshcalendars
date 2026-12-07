@@ -118,7 +118,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [restaurant-gift-card-deals-2026-bonus-cards-cheesecake-factory-panera-red-robin, cyber-monday-2026-date-sale-start-times-by-store, target-cyber-monday-2026-deals-dates]
+related: [restaurant-gift-card-deals-2026-bonus-cards-cheesecake-factory-panera-red-robin, moes-welcome-to-moes-day-december-9-2026, target-cyber-monday-2026-deals-dates]
 downloads:
   - group: "Cyber Monday 2026 Food Deals Checklist printables"
     title: "Cyber Monday 2026 Food Deals Checklist"
