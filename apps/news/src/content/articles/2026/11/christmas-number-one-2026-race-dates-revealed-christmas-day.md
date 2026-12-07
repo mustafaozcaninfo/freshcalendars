@@ -1,9 +1,9 @@
 ---
 title: "Christmas Number 1 2026: Race Opens Dec. 18, Revealed on Christmas Day"
-description: "Christmas Number 1 2026 will be announced Friday, Dec. 25, the Official Charts Company says. The race closes Dec. 24 at 6.59pm ET, 3.59pm PT."
+description: "Christmas Number 1 2026 will be announced Friday, Dec. 25 at 1pm GMT (8am ET), the Official Charts Company says. The race closes Dec. 24, 6.59pm ET."
 type: news
 publishedAt: "2026-11-06T13:51:00-05:00"
-updatedAt: "2026-11-21T13:20:00-05:00"
+updatedAt: "2026-12-06T21:30:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["christmas number one 2026", "when is christmas number one announced 2026", "christmas no 1 2026", "christmas number one winners"]
@@ -21,17 +21,17 @@ hero:
 summary:
   - "The Official Charts Company says the Official Christmas Number 1 of 2026 will be announced on Friday, Dec. 25, Christmas Day."
   - "The race runs from Friday, Dec. 18 and closes at 11.59pm Greenwich Mean Time (GMT) on Thursday, Dec. 24, Christmas Eve."
-  - "The reveal airs on BBC Radio 1's The Official Chart with Jack Saunders; the broadcast time is not yet confirmed."
+  - "The reveal airs on BBC Radio 1's The Official Chart with Jack Saunders; the Official Charts Company gives 1pm to 3pm GMT on Dec. 25 (8am to 10am ET, 5am to 7am PT)."
   - "The last time Christmas Day fell on a Friday was 2020, when LadBaby's Don't Stop Me Eatin' was crowned Christmas Number 1."
 faq:
   - q: "When is the Christmas Number 1 2026 announced?"
-    a: "The Official Charts Company says the Official Christmas Number 1 of 2026 will be announced on Friday, Dec. 25, Christmas Day. The exact broadcast time for 2026 is not yet confirmed."
+    a: "The Official Charts Company says the Official Christmas Number 1 of 2026 will be announced on Friday, Dec. 25, Christmas Day. The show airs from 1pm to 3pm GMT, which is 8am to 10am ET and 5am to 7am PT."
   - q: "How is the Christmas Number 1 chart counted?"
     a: "The Official Charts Company says the chart combines eligible UK physical sales, digital downloads, audio streams and video streams. The qualifying week runs from Friday, Dec. 18 and closes at 11.59pm Greenwich Mean Time (GMT) on Thursday, Dec. 24."
   - q: "Who is in the Christmas Number 1 2026 race so far?"
-    a: "The Official Charts Company has tied new singles from Olivia Rodrigo, Bonnie Tyler, Mr Motivator, Queen and Jamie Miller to the 2026 festive chart race. It has not named a winner, and the race does not open until Dec. 18."
+    a: "The Official Charts Company's Dec. 6 contenders page lists festive singles from Olivia Rodrigo, Lana Del Rey, James Blunt, Sam Fender, Bonnie Tyler, Mr Motivator, Queen and others for the 2026 race. It has not named a winner, and the race does not open until Dec. 18."
   - q: "Where is the Christmas Number 1 revealed?"
-    a: "The Official Charts Company says the Official Christmas Number 1 will be revealed on BBC Radio 1's The Official Chart with Jack Saunders."
+    a: "The Official Charts Company says the Official Christmas Number 1 will be revealed on BBC Radio 1's The Official Chart with Jack Saunders, from 1pm to 3pm GMT on Dec. 25 (8am to 10am ET, 5am to 7am PT)."
 sources:
   - title: "When will the Christmas Number 1 2026 be announced?"
     url: "https://www.officialcharts.com/chart-news/when-will-the-christmas-number-1-2026-be-announced/"
@@ -61,6 +61,10 @@ sources:
     url: "https://www.officialcharts.com/chart-news/bonnie-tyler-love-light-and-peace-christmas-single-2026/"
     publisher: "Official Charts Company"
     date: "2026-11-02"
+  - title: "Official Christmas Number 1 2026: The Contenders Revealed"
+    url: "https://www.officialcharts.com/chart-news/christmas-number-1-2026-contenders/"
+    publisher: "Official Charts Company"
+    date: "2026-12-06"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -112,16 +116,14 @@ assets:
           src: 1
           quote: "The race will close at 11.59pm GMT on Thursday December 24 - Christmas Eve."
         - date: "2026-12-25"
-          cells: { "What happens": "The Official Christmas Number 1 is revealed, Christmas Day" }
-          src: 1
-          quote: "The Official Christmas Number 1 single of 2026 will to be announced on Friday December 25 - Christmas Day itself!"
-      unconfirmed:
-        - { label: "Reveal broadcast time", why: "the Official Charts Company says the exact broadcast time for 2026 is not yet confirmed" }
+          cells: { "What happens": "Revealed on BBC Radio 1, 1pm to 3pm GMT (8am to 10am ET), Christmas Day" }
+          src: 8
+          quote: "The winner will be revealed Friday December 25 - Christmas Day itself - on BBC Radio 1's The Official Chart with Jack Saunders, 1pm-3pm."
 ---
 
 The Official Christmas Number 1 single of 2026 will be announced on Friday, Dec. 25, Christmas Day, the Official Charts Company says. The date is set. With Christmas falling on a Friday this year, the festive chart reveal lands on the big day itself, rather than on the Friday before it. The race that decides the winner opens on Friday, Dec. 18 and closes at 11.59pm Greenwich Mean Time (GMT) on Thursday, Dec. 24, Christmas Eve.
 
-The result will be revealed on British Broadcasting Corporation (BBC) Radio 1's The Official Chart with Jack Saunders. The Official Charts Company says the exact broadcast time for 2026 is not yet confirmed. No time is set yet.
+The result will be revealed on British Broadcasting Corporation (BBC) Radio 1's The Official Chart with Jack Saunders. The Official Charts Company says the show airs from 1pm to 3pm GMT on Dec. 25. That is 8am to 10am ET, 7am to 9am CT, 6am to 8am MT and 5am to 7am PT (computed from GMT).
 
 ## Christmas Number 1 2026 key dates
 
@@ -132,12 +134,13 @@ The qualifying chart week is seven days long. It opens on Friday, Dec. 18 and cl
 | Friday, Dec. 18 | The Christmas Number 1 race opens |
 | Thursday, Dec. 24 | The race closes at 11.59pm GMT (6.59pm ET), Christmas Eve |
 | Friday, Dec. 25 | The Official Christmas Number 1 is revealed, Christmas Day |
+| Friday, Dec. 25, 1pm to 3pm GMT | Reveal on BBC Radio 1 (8am to 10am ET, 5am to 7am PT) |
 
 The Official Charts Company says the chart combines eligible UK physical sales, digital downloads, audio streams and video streams.
 
 ## Christmas Number 1 2026 contenders so far
 
-The Official Charts Company has tied these new releases to the 2026 race. The list follows its coverage and is not a ranking or a forecast.
+The Official Charts Company's Dec. 6 contenders page lists 28 entries, including the festive singles below. The list is not a ranking or a forecast.
 
 | Artist | Single | Release |
 |---|---|---|
@@ -146,12 +149,21 @@ The Official Charts Company has tied these new releases to the 2026 race. The li
 | Mr Motivator | "All That You've Given Me" (charity single) | Sunday, Nov. 15 |
 | Jamie Miller | "It's Beginning To Look A Lot Like Christmas" | Friday, Nov. 20 |
 | Queen | "Thank God It's Christmas... Again!" | Limited-edition 7-inch vinyl arriving Dec. 18 |
+| Lana Del Rey | "Calico Christmas" | Friday, Dec. 4 |
+| James Blunt | "Another Year" | Friday, Nov. 27 |
+| Sam Fender | "You Can't Always Get What You Want" | Out now (as of Dec. 6) |
+| The Hawkstone Farmers Choir | "Let's Raise A Glass" | Friday, Dec. 4 |
+| Jalen Ngonda | "Christmas (Baby Please Come Home)" (Amazon Music Original) | Out now (as of Dec. 6) |
+| Arthur Hill | "Santa, Can I Borrow Your Sleigh?" | Out now (as of Dec. 6) |
+| Hozier & Jessie Buckley | "Fairytale Of New York" | Out now (as of Dec. 6) |
+
+The page also lists Wham!'s "Last Christmas", Mariah Carey's "All I Want For Christmas Is You" and Brenda Lee's "Rockin' Around The Christmas Tree", and current hits by Dua Lipa ("Go Easy") and Justice.
 
 Bonnie Tyler's announcement repeats the race window: Friday, Dec. 18 to Thursday, Dec. 24. A LadBaby or Band Aid 2026 release is not confirmed in the Official Charts Company's coverage.
 
 ## Why the reveal is on Christmas Day this year
 
-Christmas Day 2026 falls on a Friday, the day the UK's weekly singles chart is published. Friday is chart day. The Official Charts Company says that with Christmas on a Friday, the reveal takes place on Christmas Day itself. The last time Christmas Day fell on a Friday was 2020, when LadBaby's "Don't Stop Me Eatin'" was crowned the UK's Official Christmas Number 1.
+Christmas Day 2026 falls on a Friday, the day the UK's weekly singles chart is published. Friday is chart day. The Official Charts Company says that with Christmas on a Friday, the reveal takes place on Christmas Day itself. The Official Charts Company says the result is revealed on Christmas Day itself for the first time since 2020, when LadBaby's "Don't Stop Me Eatin'" was crowned the UK's Official Christmas Number 1.
 
 Christmas Day falls on a Friday only twice between 2026 and 2040 (computed): 2026 and 2037. For more on the UK date, see our guide to [when Christmas Day falls in the UK](/when-is/uk-christmas-day/), and plan the month with our [December 2026 printable calendar](/december-calendars.html).
 
@@ -170,6 +182,6 @@ The weekday that Christmas Day fell on in each recent year is computed from the 
 
 ## Where to hear the Christmas Number 1 2026
 
-The Official Charts Company says the Official Christmas Number 1 will be revealed on BBC Radio 1's The Official Chart with Jack Saunders. The broadcast time for the 2026 reveal is not yet confirmed, and the midweek First Look dates have not yet been published. Tune in on Dec. 25.
+The Official Charts Company says the Official Christmas Number 1 will be revealed on BBC Radio 1's The Official Chart with Jack Saunders. The show runs from 1pm to 3pm GMT on Friday, Dec. 25, which is 8am to 10am ET and 5am to 7am PT. The midweek First Look dates have not yet been published.
 
 If you are marking the UK festive period, our guide to the [Christmas bank holidays in the UK](/news/uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28/) sets out the dates around the same week.
