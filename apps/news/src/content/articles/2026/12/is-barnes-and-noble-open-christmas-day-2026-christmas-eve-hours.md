@@ -92,7 +92,7 @@ internalLinks:
     label: "When is Christmas Day?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [barnes-noble-black-friday-2026-50-percent-off-biggest-books, is-michaels-open-christmas-day-2026-christmas-eve-hours, christmas-eve-christmas-day-2026-store-hours]
+related: [barnes-noble-black-friday-2026-50-percent-off-biggest-books, barnes-and-noble-holiday-return-policy-2026-january-31, christmas-eve-christmas-day-2026-store-hours]
 downloads:
   - group: "Barnes & Noble Christmas Hours and Returns 2026 printables"
     title: "Barnes & Noble Christmas Hours and Returns 2026"
