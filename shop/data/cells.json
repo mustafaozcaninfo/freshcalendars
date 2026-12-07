@@ -1,5 +1,6 @@
 {
  "note": "The queue of attribute cells (shop/ROUTINES.md, routine 2). status: open, live (date), dropped (why). Add cells at the end; the routine takes open cells from the top.",
+ "pace": "full",
  "cells": [
   {
    "cat": "15-inch-digital-calendars",
