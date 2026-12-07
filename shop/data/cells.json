@@ -3,8 +3,24 @@
  "pace": "full",
  "cells": [
   {
-   "cat": "15-inch-digital-calendars",
+   "cat": "32-inch-digital-calendars",
    "status": "open",
+   "cid": 243,
+   "want": 30,
+   "min_price": 60,
+   "belongs": "digital calendars and family planners with a 32 inch screen",
+   "must": "\\b3[12](\\.\\d)?\\s?-?(in|inch|\")",
+   "queries": [
+    "32 inch digital calendar",
+    "32 inch smart calendar touchscreen",
+    "32 inch digital wall calendar family planner",
+    "32 inch digital chore chart calendar"
+   ],
+   "note": "Category exists since Dec. 1 (id 243, 18 live on Dec. 7). Top-up only: no mkcat, no move; stop at 60 live."
+  },
+  {
+   "cat": "15-inch-digital-calendars",
+   "status": "dropped: category exists (id 240) and already holds 100 products, over the 60 a crawler sees; it needs a split by a second fact (subscription terms, touchscreen), designed by the weekly review, not more products",
    "from": "digital-wall-calendars",
    "want": 30,
    "min_price": 15,
@@ -26,8 +42,7 @@
   {
    "cat": "21-inch-digital-calendars",
    "status": "open",
-   "from": "digital-wall-calendars",
-   "want": 30,
+   "want": 10,
    "min_price": 15,
    "belongs": "digital calendars with a 21, 21.5 or 22 inch screen",
    "must": "\\b2[12](\\.\\d)?\\s?-?(in|inch|\")",
@@ -36,18 +51,13 @@
     "21 inch digital wall calendar",
     "22 inch digital family calendar touchscreen"
    ],
-   "new": {
-    "title": "21 Inch Digital Calendars",
-    "parent_id": 128,
-    "subtitle": "Digital wall calendars with a 21 to 22 inch screen, compared by resolution, mount, sync and subscription terms from each listing.",
-    "meta_title": "21 Inch Digital Calendars"
-   }
+   "cid": 241,
+   "note": "Category exists since Dec. 1 (id 241, 49 live on Dec. 7). Top-up only: no mkcat, no move; stop at 60 live."
   },
   {
    "cat": "10-inch-digital-calendars",
    "status": "open",
-   "from": "digital-wall-calendars",
-   "want": 30,
+   "want": 20,
    "min_price": 15,
    "belongs": "digital calendars with a 10, 10.1 or 11 inch screen",
    "must": "\\b1[01](\\.\\d)?\\s?-?(in|inch|\")",
@@ -56,16 +66,12 @@
     "10 inch digital calendar touchscreen",
     "small digital family calendar desk"
    ],
-   "new": {
-    "title": "10 Inch Digital Calendars",
-    "parent_id": 128,
-    "subtitle": "Small digital calendars with a 10 to 11 inch screen for a desk or counter, compared by stand, sync and subscription terms from each listing.",
-    "meta_title": "10 Inch Digital Calendars"
-   }
+   "cid": 239,
+   "note": "Category exists since Dec. 1 (id 239, 35 live on Dec. 7). Top-up only: no mkcat, no move; stop at 60 live."
   },
   {
    "cat": "large-digital-calendars-24-to-32-inch",
-   "status": "open",
+   "status": "dropped: duplicates 27-inch-digital-calendars (id 242, 32 live) and 32-inch-digital-calendars (id 243, 18 live)",
    "from": "digital-wall-calendars",
    "want": 30,
    "min_price": 15,

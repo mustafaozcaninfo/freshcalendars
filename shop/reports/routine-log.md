@@ -19,3 +19,10 @@ Newest at the bottom. Each scheduled routine adds a few lines here (shop/ROUTINE
 - Skipped on purpose: `growth_report.py` (it joins clicks to categories through the map; with a quarter of it, most clicks would read as "unknown" and `history.csv` would be wrong) and the Monday steps (`article_prices.py`, `category_guides.py`): no time left in the 100-minute slot.
 - **Next run first:** `python3 shop/tools/seed_map.py 75`, then `state.py push` and commit. 4,795 products are left, about two runs. Run `stock_pass.py --apply` only once `seed_map.py` prints `left 0`; before that it would spend the whole slot reading products and save nothing.
 - For the owner: if the previous machine still has `.cache/shop/audit/asin-map.json`, `stock-strikes.json` and `stock-hidden.json`, running `python3 shop/tools/state.py push` there and committing `shop/data/state/` ends the seeding at once and keeps the strike and hidden-product history (without `stock-hidden.json` the BACK list stays empty). The Monday price check of the guide tables is owed this week.
+
+## 2026-12-07 setup session (22:55 UTC), read this before the next run
+
+- `shop/data/state/asin-map.json` is now complete: 6,431 of 6,431 live products (22 without an Amazon offer). `seed_map.py` has nothing left to do; the morning check can run `stock_pass.py --apply` and `growth_report.py` from its first scheduled run.
+- `stock-strikes.json` and `stock-hidden.json` from before Dec. 7 are lost (the earlier machine is gone); strikes start from zero and the BACK list starts empty.
+- `cells.json` corrected after the weekly review's finding: the digital size categories already exist (ids 239 to 243). The 15 inch cell and the 24 to 32 inch cell are dropped; 32, 21 and 10 inch are top-up cells with a `cid`, no `new` and no `from` (so `mkcat` and `move` skip them; `move` would replace a product's categories).
+- Owed: the Monday price check of the guide tables (`article_prices.py`), skipped on Dec. 7.
