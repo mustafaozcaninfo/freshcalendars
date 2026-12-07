@@ -1,0 +1,80 @@
+# Shop routines: what runs every day without anyone asking
+
+Set up Dec. 7, 2026 by the owner's order: the shop grows by products, in the families that get clicked, and the work runs on a schedule. Five scheduled tasks start a fresh cloud session each; every session reads this file first and does exactly its routine. `PLAYBOOK.md` holds the rules, `README.md` the log, this file the daily procedure.
+
+## Why these routines (the evidence, read Dec. 7, 2026)
+
+- The fall from 356 clicks a day (Nov. 29) to 169 (Dec. 6) was the advent season ending: advent 236 to 64, everything else 115 to 101. The base is flat, so the base is what the routines must raise.
+- Clicks per 100 live products in a week: digital calendars 69, advent 41, planners 36, calendars 15, clocks 13, journals and supplies 4. Pilates sets, blankets, toy trains, washi tape, pens and sticky notes: zero.
+- ChatGPT sent 864 sessions to 537 different pages in three days: it matches a detailed question to the one page whose title carries its words ("no subscription" in a digital calendar title: 21% visited against 11%). Questions and word count made no difference inside a family. So the lever is **coverage**: one page per answerable question, reachable from a category page of 60 products or fewer, in Bing's index.
+- The best categories are far over 60 (digital wall calendars 232, hourly planners 153, weekly 143, monthly 109), so most of their products are invisible to the crawler (PLAYBOOK 1.3). Splitting them by the fact shoppers filter on is the first job.
+
+## Rules for every routine
+
+1. **Start:** `git pull origin main`, then `python3 shop/tools/state.py pull`. The shop API key is injected by the session's proxy: `export FRESHSTORE_TOKEN=dummy`. Check access with the one-liner in `HANDOFF.md` section 1. If the shop API or the Creators API does not answer, write that into `shop/reports/routine-log.md`, commit and stop; never work around it.
+2. **Only the main session calls the shop API** (60 requests a minute, shared with the other routines; they are scheduled apart, so never run long past your slot: stop cleanly at 100 minutes and log what is left). Writers are Sonnet agents that read and write files.
+3. **Nothing is deleted.** A product leaves the shelf by `enabled: false` with a 301 to its category. Merchants, tracking ids, platform settings, the platform's review stars and "Curated products only" are never touched. Amazon US only.
+4. **Scores are never published by a routine** (Jessica Hartwell's approval, through the owner). A routine may draft them (`batches/rev2/`).
+5. **Content rules** are the briefs' and PLAYBOOK section 9: every number from the listing, no prices outside dated tables, no health, sleep, stress, focus, faith or money outcomes, no condition names, no "tested", no delivery promises, no hidden text.
+6. **End:** `python3 shop/tools/state.py push`; append three to eight lines to `shop/reports/routine-log.md` under a `## <date> <routine>` heading (what was done, counts, what failed, what the next run should do first); commit only `shop/` files (state, batch log, registry, reports, cells) with a message that starts `shop(routine):`; `git pull --rebase origin main` and push to `main`. Never force-push, never `wrangler`, never touch `apps/`, `packages/`, `docs/` or `.github/`. Listing text (titles, bullets, prices) stays in `.cache/`.
+7. **When something looks wrong, do less.** A tool that exits with a fault ("more than 8% read as dead") is right: log it and stop that step.
+
+## Routine 1: morning check (daily)
+
+1. `python3 shop/tools/stock_pass.py --apply`. Then `rm -f .cache/shop/relink/live.json .cache/shop/relink/done.json && python3 shop/tools/relink.py --apply` only if it hid anything.
+2. Guide picks it lists under ARTICLES: replace each sold-out pick in its guide with an in-stock product of the same category (the `shop-article` skill, section 8; the product's listing is read from the API by the main session and handed to one writer per three guides; `article_check.py`, then `article_publish.py` with `"image": "existing"`). A guide left with fewer than five products is merged into the nearest guide with a 301. At most six guides a day; the rest are listed in the log for tomorrow.
+3. Products under BACK (hidden earlier, in stock again): reopen (`enabled: true`, delete the redirect) only if their category earned a click in the report's last 7 days.
+4. `python3 shop/tools/growth_report.py` writes `shop/reports/daily.md` and `history.csv`. Read it: if base clicks fell more than 25% against the 7 days before, or assistant visits halved, say so in the first line of the log entry.
+5. Mondays also: `python3 shop/tools/article_prices.py`, refresh the tables it lists as CHANGED or DUE (at most eight guides), and `python3 shop/tools/category_guides.py`.
+
+## Routine 2: products (daily, the main one)
+
+The unit of work is a **cell**: one category named for the fact a shopper filters on (a screen size, a slot length, a page size, a date range), holding 15 to 60 products. The queue is `shop/data/cells.json`. Each day take the first two cells with `status: open` (one, if yesterday's run did not finish).
+
+1. Write `.cache/shop/batches/<date>/plan.json` from the two cells (copy the cell objects; the format is in `tools/batch.py`).
+2. `python3 shop/tools/batch.py mkcat <folder>` creates the new categories hidden.
+3. `python3 shop/tools/batch.py move <folder>` (dry run), read the list, then `--apply`: live products of the oversized parent whose title names the cell's fact move in.
+4. `python3 shop/tools/batch.py pick <folder>`. Read the printed picks; delete from `groups.json` what is not this kind of product. A cell that ends with fewer than 15 products (moved plus picked) is not opened: move its products back by hand, mark it `dropped` with the reason, take the next cell.
+5. `python3 shop/tools/batch.py fetch <folder>`, then one Sonnet writer per `inNN.json`: "Read `<folder>/TASK.md` and follow it. Input `<folder>/inNN.json`, output `<folder>/outNN.json`."
+6. Read a sample of every output against its input, and scan all outputs for outcome claims and delivery promises. Then `batch.py cats <folder>`, `python3 shop/tools/product_apply.py <folder>` and `--apply`, `batch.py post <folder>`.
+7. Enable each new category that holds 15 or more live products (`PATCH categories/{id}` `{"enabled": true}`).
+8. Category tops for the new cells and for the parent they were split from: `python3 shop/tools/cat_top.py facts <slugs>`, one writer (`briefs/category-page.md`, check with `cat_top.py check`), `cat_top.py apply <slugs> --apply`.
+9. `rm -f .cache/shop/relink/live.json .cache/shop/relink/done.json && python3 shop/tools/relink.py --apply`.
+10. Mark the cells `live` with the date and the product count in `cells.json`. Live check of one category and two products per cell at 390 and 1440 px (`tools/ui_shot.mjs`): status 200, one H1, no overflow.
+11. **Keep the queue full.** When fewer than six cells are open, add six more at the end, in this order of preference: (a) a category over 60 in `reports/daily.md`, split by a fact that appears in many of its product titles; (b) a fact shoppers ask for in the family that has the most clicks per product; (c) a fact from `shop/data/google-suggest-filtered.json` or `longtail-targets.json` that no category covers. Families with under 5 clicks per 100 products get no cells. Dated products: the coming year or later.
+
+Pace: 40 to 70 new products a day (PLAYBOOK 2: 300 to 400 a week) while the weekly review says green; half when it says red.
+
+## Routine 3: guides (daily)
+
+1. Two new guides a day with the `shop-article` skill, for the cells that went live in the last three days and have no guide: first an "alternatives to <named brand>" or a price band when five or more products qualify, otherwise a best-of for the cell's fact ("15 inch digital calendars with no subscription"). Facts files come from the batch folder when it still exists, otherwise the main session reads the products' offers from the API. Picker table first, four or more question headings, 1,100 words or more, price table dated today.
+2. Link each new guide from its category (`category_guides.py`) and from one older guide of the same family; `article_check.py --sync`, then `--orphans` must not list it.
+3. If no cell is waiting: upgrade the two oldest guides of the best family that lack a picker table (answer first, picker table, four question headings), but only after the Dec. 12 and 19 readouts allow it (PLAYBOOK 5.6).
+4. Commit `shop/articles/registry.json`.
+
+## Routine 4: pruning and structure (weekly, Sunday)
+
+1. `python3 shop/tools/prune.py` (report); from Dec. 20, 2026 `--apply`, then relink as in routine 1. It takes pages nobody reaches out of search after 30 days and off the shelf 60 days later, with a 301; it never touches a product a guide shows or one with a published score.
+2. Categories that fell under 10 live products: merge into the nearest category of the same parent (move the products with `batch.py move`, disable the category, add a 301).
+3. Categories with no click in 28 days and no assistant visit: no new products, no guide; list them in the log. Nothing else happens to them before the pruning rule reaches their products.
+4. Rewrite `shop/data/bing-priority.txt`: category pages of the cells first, then products of the families with the most clicks per product, newest first (`scripts/shop-bing-submit.mjs` sends from it daily; the quota is about 100 a day).
+
+## Routine 5: weekly review (Monday)
+
+1. Read `shop/reports/history.csv`, `docs/desk/bing-shop.md` (pages in Bing's index, crawl) and the shop rows of `docs/desk/search-console.json`.
+2. The gate (PLAYBOOK 8), four readings against the week before: base clicks; share of products added 7 to 14 days ago with at least one click; assistant visits and their click-through; pages in Bing's index. Two of four falling is red.
+3. Per cell that is 7 days old or more: clicks per product against its parent category. A kind of cell that beats its parent gets six more cells like it at the top of the queue; a kind at under a third of its parent gets its open cells dropped.
+4. Write `shop/reports/weekly.md`: the four readings, green or red, the three best and three worst cells, what the routines will do differently this week, and anything only the owner can decide (score approvals waiting, an Associates order report, a platform setting). Set `"pace"` in `cells.json` to `full` or `half`.
+5. Seasons: four weeks before a dated season (New Year planners in December, academic planners from May, advent from September), put that season's cells at the top of the queue. A season's cells are judged on their own season.
+
+## Schedule (UTC; the tasks are in the owner's Claude account, "Scheduled")
+
+| Routine | When | Name |
+|---|---|---|
+| 1 morning check | daily 03:17 | shop: morning check |
+| 2 products | daily 05:07 | shop: products |
+| 3 guides | daily 09:11 | shop: guides |
+| 4 pruning and structure | Sunday 11:23 | shop: weekly pruning |
+| 5 weekly review | Monday 11:37 | shop: weekly review |
+
+To pause everything, disable the five tasks. To change what they do, edit this file: the tasks only say "read `shop/ROUTINES.md` and run routine N".

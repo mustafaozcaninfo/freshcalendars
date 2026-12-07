@@ -40,6 +40,7 @@ Change a rule here first, then the briefs and tools that carry it (last section)
 ## 3. Categories
 
 1. **No category passes 60 live products** (1.3). Before a batch would push one past 60, split it by a fact shoppers filter on (size, format, year, price band, recipient) and move products so each part holds 15 to 60. On Dec. 5, 21 categories were over 60, with 904 products past page one: split these first.
+   **How to split (measured Dec. 7, 2026):** by the fact a shopper puts in the question, because an assistant matches the question's words to the page title: screen size, slot length, page size, layout, date range, "no subscription". Each part is a *cell* in `data/cells.json`; routine 2 of `ROUTINES.md` opens two a day, moving the matching products out of the parent and adding new ones.
 2. **A new category opens with 15 or more products**, a title in the searcher's words, and the full top block of rule 3.3 on day one.
 3. **The top of every category page** (in test on 20 pages since Dec. 5; readouts Dec. 12 and 19; new categories get it from the start because it costs one writer pass):
    - an answer paragraph of 60 to 100 words: what to check when choosing here and which kind suits whom, naming two or three products with the listed fact that decides each;
@@ -116,3 +117,4 @@ No hidden text or pages that show crawlers something visitors do not see. No ask
 | Sibling block (4.5) | `tools/relink.py` |
 | Guides (5) | `.claude/skills/shop-article/SKILL.md`, `tools/article_check.py` |
 | Stock (6) | `tools/stock_pass.py` |
+| Daily production (2, 3, 4.5, 5, 6, 8) | `ROUTINES.md` (five scheduled routines), `tools/batch.py`, `tools/cat_top.py`, `tools/growth_report.py`, `tools/prune.py`, `tools/state.py`, the cell queue `data/cells.json` |

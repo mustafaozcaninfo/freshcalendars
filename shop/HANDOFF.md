@@ -8,6 +8,8 @@ Written Dec. 6, 2026 for the team that takes over https://shop.freshcalendars.co
 4. `briefs/product-page.md`, `briefs/category-page.md`, the skills `.claude/skills/shop-ops` and `shop-article`;
 5. `ratings/METHODS.md` (the Fresh Calendars Score) and `AMAZON-CREATORS-API.md` (limits and license).
 
+**From Dec. 7, 2026 the daily work runs on a schedule: `ROUTINES.md` (five scheduled routines, the evidence behind them and how to pause them). Read it right after this file.**
+
 ## 1. Setup
 
 The repository is public. **No key, no Amazon listing text and no Associates figures ever go into git.** `.cache/` is gitignored and is the working folder of every tool.

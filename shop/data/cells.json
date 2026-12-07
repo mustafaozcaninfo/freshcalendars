@@ -1,0 +1,267 @@
+{
+ "note": "The queue of attribute cells (shop/ROUTINES.md, routine 2). status: open, live (date), dropped (why). Add cells at the end; the routine takes open cells from the top.",
+ "cells": [
+  {
+   "cat": "15-inch-digital-calendars",
+   "status": "open",
+   "from": "digital-wall-calendars",
+   "want": 30,
+   "min_price": 15,
+   "belongs": "digital calendars and family planners with a 15, 15.6 or 16 inch screen",
+   "must": "\\b1[56](\\.\\d)?\\s?-?(in|inch|\")",
+   "queries": [
+    "15.6 inch digital calendar",
+    "15 inch digital wall calendar family",
+    "16 inch digital calendar touchscreen",
+    "15.6 inch smart calendar chore chart"
+   ],
+   "new": {
+    "title": "15 Inch Digital Calendars",
+    "parent_id": 128,
+    "subtitle": "Digital wall calendars with a 15 to 16 inch screen, compared by sync, storage and subscription terms read from each listing.",
+    "meta_title": "15 Inch Digital Calendars"
+   }
+  },
+  {
+   "cat": "21-inch-digital-calendars",
+   "status": "open",
+   "from": "digital-wall-calendars",
+   "want": 30,
+   "min_price": 15,
+   "belongs": "digital calendars with a 21, 21.5 or 22 inch screen",
+   "must": "\\b2[12](\\.\\d)?\\s?-?(in|inch|\")",
+   "queries": [
+    "21.5 inch digital calendar",
+    "21 inch digital wall calendar",
+    "22 inch digital family calendar touchscreen"
+   ],
+   "new": {
+    "title": "21 Inch Digital Calendars",
+    "parent_id": 128,
+    "subtitle": "Digital wall calendars with a 21 to 22 inch screen, compared by resolution, mount, sync and subscription terms from each listing.",
+    "meta_title": "21 Inch Digital Calendars"
+   }
+  },
+  {
+   "cat": "10-inch-digital-calendars",
+   "status": "open",
+   "from": "digital-wall-calendars",
+   "want": 30,
+   "min_price": 15,
+   "belongs": "digital calendars with a 10, 10.1 or 11 inch screen",
+   "must": "\\b1[01](\\.\\d)?\\s?-?(in|inch|\")",
+   "queries": [
+    "10.1 inch digital calendar",
+    "10 inch digital calendar touchscreen",
+    "small digital family calendar desk"
+   ],
+   "new": {
+    "title": "10 Inch Digital Calendars",
+    "parent_id": 128,
+    "subtitle": "Small digital calendars with a 10 to 11 inch screen for a desk or counter, compared by stand, sync and subscription terms from each listing.",
+    "meta_title": "10 Inch Digital Calendars"
+   }
+  },
+  {
+   "cat": "large-digital-calendars-24-to-32-inch",
+   "status": "open",
+   "from": "digital-wall-calendars",
+   "want": 30,
+   "min_price": 15,
+   "belongs": "digital calendars with a screen of 24 inches or more",
+   "must": "\\b(2[4-9]|3[0-9]|4[0-9])(\\.\\d)?\\s?-?(in|inch|\")",
+   "queries": [
+    "27 inch digital calendar",
+    "32 inch digital wall calendar",
+    "24 inch digital calendar touchscreen",
+    "large digital family calendar wall mount"
+   ],
+   "new": {
+    "title": "Large Digital Calendars, 24 to 32 Inch",
+    "parent_id": 128,
+    "subtitle": "Digital wall calendars with a 24, 27 or 32 inch screen, compared by resolution, mount and subscription terms from each listing.",
+    "meta_title": "Large Digital Calendars, 24 to 32 Inch"
+   }
+  },
+  {
+   "cat": "appointment-books-15-minute-slots",
+   "status": "open",
+   "from": "hourly-planners",
+   "want": 30,
+   "min_price": 15,
+   "belongs": "appointment books and planners whose listing states 15-minute slots or increments",
+   "must": "15[- ]?min",
+   "queries": [
+    "2027 appointment book 15 minute",
+    "appointment book 15 minute increments",
+    "2027 daily planner 15 minute time slots",
+    "salon appointment book 2027"
+   ],
+   "new": {
+    "title": "Appointment Books With 15-Minute Slots",
+    "parent_id": 1,
+    "subtitle": "2027 appointment books and planners with 15-minute time slots, compared by columns, hours covered and page size from each listing.",
+    "meta_title": "Appointment Books With 15-Minute Slots"
+   }
+  },
+  {
+   "cat": "half-hour-hourly-planners",
+   "status": "open",
+   "from": "hourly-planners",
+   "want": 30,
+   "min_price": 15,
+   "belongs": "hourly planners whose listing states 30-minute or half-hour slots",
+   "must": "30[- ]?min|half[- ]hour",
+   "queries": [
+    "2027 hourly planner 30 minute",
+    "daily planner half hour increments 2027",
+    "time block planner 30 minute slots"
+   ],
+   "new": {
+    "title": "Hourly Planners With 30-Minute Slots",
+    "parent_id": 1,
+    "subtitle": "Hourly planners with 30-minute time slots, compared by hours covered, layout and page size from each listing.",
+    "meta_title": "Hourly Planners With 30-Minute Slots"
+   }
+  },
+  {
+   "cat": "one-page-per-day-planners",
+   "status": "open",
+   "from": "daily-planners",
+   "want": 30,
+   "min_price": 15,
+   "belongs": "dated daily planners with one page per day",
+   "must": "(one|1)[- ]page[- ](per|a)[- ]day|page[- ](per|a)[- ]day|365",
+   "queries": [
+    "2027 daily planner one page per day",
+    "2027 page a day planner hourly",
+    "daily diary 2027 one page per day"
+   ],
+   "new": {
+    "title": "One Page per Day Planners for 2027",
+    "parent_id": 1,
+    "subtitle": "2027 daily planners that give each day its own page, compared by hours printed, page count and size from each listing.",
+    "meta_title": "One Page per Day Planners for 2027"
+   }
+  },
+  {
+   "cat": "letter-size-weekly-planners",
+   "status": "open",
+   "from": "weekly-planners",
+   "want": 30,
+   "min_price": 15,
+   "belongs": "weekly planners with an 8.5 x 11 inch page",
+   "must": "8\\.5\\s?\"?\\s?x\\s?11",
+   "queries": [
+    "2027 weekly planner 8.5 x 11",
+    "large weekly monthly planner 2027 8.5x11",
+    "2027 planner letter size spiral"
+   ],
+   "new": {
+    "title": "Weekly Planners, 8.5 x 11 Inch",
+    "parent_id": 1,
+    "subtitle": "2027 weekly planners in letter size, compared by layout, tabs and date range from each listing.",
+    "meta_title": "Weekly Planners, 8.5 x 11 Inch"
+   }
+  },
+  {
+   "cat": "a5-weekly-planners",
+   "status": "open",
+   "from": "weekly-planners",
+   "want": 30,
+   "min_price": 15,
+   "belongs": "weekly planners sold as A5 or about 5.8 x 8.3 inches",
+   "must": "\\bA5\\b|5\\.[5-9]\\s?\"?\\s?x\\s?8\\.[2-5]",
+   "queries": [
+    "2027 weekly planner A5",
+    "A5 planner 2027 weekly monthly hardcover",
+    "2027 diary A5 week to view"
+   ],
+   "new": {
+    "title": "A5 Weekly Planners",
+    "parent_id": 1,
+    "subtitle": "2027 weekly planners in A5 size, compared by cover, layout and paper from each listing.",
+    "meta_title": "A5 Weekly Planners"
+   }
+  },
+  {
+   "cat": "vertical-weekly-planners",
+   "status": "open",
+   "from": "weekly-planners",
+   "want": 30,
+   "min_price": 15,
+   "belongs": "weekly planners whose listing states a vertical layout or columns",
+   "must": "vertical",
+   "queries": [
+    "2027 vertical weekly planner",
+    "vertical layout planner 2027 hourly columns"
+   ],
+   "new": {
+    "title": "Vertical Weekly Planners",
+    "parent_id": 1,
+    "subtitle": "Weekly planners with a vertical layout, compared by columns, hours and page size from each listing.",
+    "meta_title": "Vertical Weekly Planners"
+   }
+  },
+  {
+   "cat": "two-year-monthly-planners",
+   "status": "open",
+   "from": "monthly-planners",
+   "want": 30,
+   "min_price": 15,
+   "belongs": "monthly planners that cover 24 months or two years",
+   "must": "2027\\s?-\\s?2028|24[- ]month|2[- ]year|two[- ]year",
+   "queries": [
+    "2027-2028 monthly planner",
+    "2 year monthly planner 2027 2028",
+    "24 month pocket planner 2027-2028"
+   ],
+   "new": {
+    "title": "Two-Year Monthly Planners, 2027 to 2028",
+    "parent_id": 1,
+    "subtitle": "Monthly planners that cover two years, compared by months covered, size and tabs from each listing.",
+    "meta_title": "Two-Year Monthly Planners, 2027 to 2028"
+   }
+  },
+  {
+   "cat": "five-year-monthly-planners",
+   "status": "open",
+   "from": "monthly-planners",
+   "want": 30,
+   "min_price": 15,
+   "belongs": "monthly planners that cover three years or more",
+   "must": "(3|5|three|five)[- ]year|2027\\s?-\\s?20(29|3\\d)|60[- ]month|36[- ]month",
+   "queries": [
+    "5 year monthly planner 2027-2031",
+    "3 year monthly planner 2027-2029",
+    "five year calendar planner 2027"
+   ],
+   "new": {
+    "title": "Five-Year Monthly Planners",
+    "parent_id": 1,
+    "subtitle": "Monthly planners that cover three to five years, compared by years covered, size and binding from each listing.",
+    "meta_title": "Five-Year Monthly Planners"
+   }
+  },
+  {
+   "cat": "pocket-planners",
+   "status": "open",
+   "from": "monthly-planners",
+   "want": 30,
+   "min_price": 15,
+   "belongs": "planners sold as pocket or purse size",
+   "must": "pocket|purse",
+   "queries": [
+    "2027 pocket planner",
+    "2027 pocket calendar weekly monthly purse",
+    "small planner 2027 3.5 x 6"
+   ],
+   "new": {
+    "title": "Pocket Planners for 2027",
+    "parent_id": 1,
+    "subtitle": "Pocket planners for 2027, compared by size in inches, layout and months covered from each listing.",
+    "meta_title": "Pocket Planners for 2027"
+   }
+  }
+ ]
+}
