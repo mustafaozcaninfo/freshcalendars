@@ -46,7 +46,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [blossom-word-game-answers-december-6-2026, nyt-spelling-bee-hints-answers-december-7-2026, wordle-hint-answer-today-december-7-2026-1997]
+related: [blossom-word-game-answers-december-6-2026, nyt-spelling-bee-hints-answers-december-7-2026, blossom-word-game-answers-december-8-2026]
 draft: false
 ---
 **Merriam-Webster's Blossom for Monday, Dec. 7, 2026, puts R in the center with A, C, D, E, H and T on the petals, and three solver pages agree on 14 pangrams.** The hints below only count and compare. The words wait under the spoiler line, sorted into families.

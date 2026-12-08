@@ -57,7 +57,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [linkedin-games-answers-today-december-6-2026-queens-tango-zip, wordle-hint-answer-today-december-7-2026-1997, nyt-connections-hints-answers-december-7-2026-1275]
+related: [linkedin-games-answers-today-december-8-2026-queens-tango-zip, wordle-hint-answer-today-december-7-2026-1997, nyt-connections-hints-answers-december-7-2026-1275]
 draft: false
 ---
 
