@@ -1,0 +1,1128 @@
+{
+ "editor": "Will Shortz",
+ "publicationDate": "2026-12-08",
+ "constructors": [
+  "Ella Dershowitz"
+ ],
+ "width": 15,
+ "height": 15,
+ "cells": [
+  "N",
+  "O",
+  "S",
+  null,
+  null,
+  "A",
+  "L",
+  "F",
+  null,
+  "C",
+  "E",
+  "N",
+  "S",
+  "U",
+  "S",
+  "I",
+  "P",
+  "O",
+  "D",
+  null,
+  "M",
+  "I",
+  "R",
+  "R",
+  "O",
+  "R",
+  "B",
+  "A",
+  "L",
+  "L",
+  "N",
+  "E",
+  "U",
+  "R",
+  "O",
+  "P",
+  "L",
+  "A",
+  "S",
+  "T",
+  "I",
+  "C",
+  "I",
+  "T",
+  "Y",
+  "A",
+  "D",
+  "L",
+  "A",
+  "I",
+  null,
+  null,
+  "Y",
+  "V",
+  "E",
+  "S",
+  null,
+  "D",
+  "R",
+  "E",
+  null,
+  null,
+  null,
+  "M",
+  "L",
+  "A",
+  null,
+  "E",
+  "P",
+  "S",
+  null,
+  "W",
+  "H",
+  "O",
+  "S",
+  "A",
+  "P",
+  "P",
+  "A",
+  "L",
+  "L",
+  "E",
+  "D",
+  null,
+  null,
+  null,
+  "H",
+  "I",
+  "N",
+  "T",
+  "G",
+  "E",
+  "S",
+  "T",
+  "A",
+  "T",
+  "E",
+  null,
+  "C",
+  "A",
+  "S",
+  "E",
+  null,
+  null,
+  null,
+  "O",
+  "P",
+  "T",
+  "I",
+  "M",
+  "A",
+  "L",
+  null,
+  "A",
+  "M",
+  "O",
+  "E",
+  "B",
+  "A",
+  "S",
+  null,
+  null,
+  null,
+  "S",
+  "P",
+  "R",
+  "Y",
+  null,
+  "F",
+  "A",
+  "L",
+  "L",
+  "I",
+  "L",
+  "L",
+  "S",
+  "N",
+  "I",
+  "T",
+  null,
+  null,
+  null,
+  "P",
+  "E",
+  "T",
+  "O",
+  "W",
+  "N",
+  "E",
+  "R",
+  "T",
+  "O",
+  "M",
+  "S",
+  null,
+  "P",
+  "H",
+  "O",
+  null,
+  "I",
+  "C",
+  "E",
+  null,
+  null,
+  null,
+  "R",
+  "E",
+  "G",
+  null,
+  "S",
+  "E",
+  "E",
+  "R",
+  null,
+  null,
+  "U",
+  "L",
+  "O",
+  "C",
+  "K",
+  "A",
+  "L",
+  "L",
+  "O",
+  "V",
+  "E",
+  "R",
+  "T",
+  "H",
+  "E",
+  "P",
+  "L",
+  "A",
+  "C",
+  "E",
+  "P",
+  "L",
+  "A",
+  "N",
+  "E",
+  "T",
+  "R",
+  "I",
+  "P",
+  "S",
+  null,
+  "S",
+  "K",
+  "E",
+  "D",
+  "S",
+  "E",
+  "D",
+  "O",
+  "N",
+  "A",
+  null,
+  "A",
+  "S",
+  "S",
+  null,
+  null,
+  "Y",
+  "D",
+  "S"
+ ],
+ "clues": [
+  {
+   "direction": "Across",
+   "label": "1",
+   "text": "Disappointing responses",
+   "cells": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "4",
+   "text": "Classic sitcom alien",
+   "cells": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "7",
+   "text": "It counts!",
+   "cells": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "13",
+   "text": "Nano or Shuffle",
+   "cells": [
+    15,
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "15",
+   "text": "Disco staple used as a metaphor for a people-pleaser in a Taylor Swift song",
+   "cells": [
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "17",
+   "text": "Brain's lifelong ability to rewire itself",
+   "cells": [
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "19",
+   "text": "\"Madly for ___\" (1950s campaign slogan)",
+   "cells": [
+    45,
+    46,
+    47,
+    48,
+    49
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "20",
+   "text": "Designer Saint Laurent",
+   "cells": [
+    52,
+    53,
+    54,
+    55
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "21",
+   "text": "Beats by ___ (audio brand)",
+   "cells": [
+    57,
+    58,
+    59
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "22",
+   "text": "Org. for English teachers",
+   "cells": [
+    63,
+    64,
+    65
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "24",
+   "text": "TV installments … or those who supervise making them, in brief",
+   "cells": [
+    67,
+    68,
+    69
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "25",
+   "text": "\"___ with me?\" (call for volunteers)",
+   "cells": [
+    71,
+    72,
+    73,
+    74
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "26",
+   "text": "Horrified",
+   "cells": [
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "30",
+   "text": "Something a puzzled solver may need",
+   "cells": [
+    86,
+    87,
+    88,
+    89
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "31",
+   "text": "Carry during pregnancy",
+   "cells": [
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "32",
+   "text": "Phone holder",
+   "cells": [
+    98,
+    99,
+    100,
+    101
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "35",
+   "text": "Ideal",
+   "cells": [
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "36",
+   "text": "Blobs on a slide",
+   "cells": [
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "40",
+   "text": "Adjective used mainly for the elderly, rarely for kids",
+   "cells": [
+    123,
+    124,
+    125,
+    126
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "41",
+   "text": "Get sick",
+   "cells": [
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "42",
+   "text": "Moody mood",
+   "cells": [
+    135,
+    136,
+    137,
+    138
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "45",
+   "text": "One who might have to leave dinner early to go provide dinner",
+   "cells": [
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "46",
+   "text": "Brand of slip-on footwear",
+   "cells": [
+    150,
+    151,
+    152,
+    153
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "47",
+   "text": "Soup often infused with star anise and cinnamon",
+   "cells": [
+    155,
+    156,
+    157
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "49",
+   "text": "\"Rocks\"",
+   "cells": [
+    159,
+    160,
+    161
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "50",
+   "text": "On the ___ (often)",
+   "cells": [
+    165,
+    166,
+    167
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "51",
+   "text": "One predicting the future",
+   "cells": [
+    169,
+    170,
+    171,
+    172
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "52",
+   "text": "Device to keep a bike from getting stolen",
+   "cells": [
+    175,
+    176,
+    177,
+    178,
+    179
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "56",
+   "text": "Chaotic … or where this puzzle's circled letters appear?",
+   "cells": [
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "60",
+   "text": "Flights",
+   "cells": [
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "61",
+   "text": "Agenda, colloquially",
+   "cells": [
+    206,
+    207,
+    208,
+    209
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "62",
+   "text": "Arizona city in \"red rock country\"",
+   "cells": [
+    210,
+    211,
+    212,
+    213,
+    214,
+    215
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "63",
+   "text": "Jerk",
+   "cells": [
+    217,
+    218,
+    219
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "64",
+   "text": "Super Bowl stat: Abbr.",
+   "cells": [
+    222,
+    223,
+    224
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "1",
+   "text": "Tony winner Arianda",
+   "cells": [
+    0,
+    15,
+    30,
+    45
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "2",
+   "text": "Newspaper piece with a position",
+   "cells": [
+    1,
+    16,
+    31,
+    46
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "3",
+   "text": "\"Music washes away from the ___ the dust of everyday life\": Berthold Auerbach",
+   "cells": [
+    2,
+    17,
+    32,
+    47
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "4",
+   "text": "Electric guitar accessory",
+   "cells": [
+    5,
+    20,
+    35
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "5",
+   "text": "Wee, colloquially",
+   "cells": [
+    6,
+    21,
+    36
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "6",
+   "text": "Like some well-loved clothes",
+   "cells": [
+    7,
+    22,
+    37,
+    52,
+    67,
+    82
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "7",
+   "text": "Where pigeons perch",
+   "cells": [
+    9,
+    24,
+    39,
+    54,
+    69
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "8",
+   "text": "Most massive known dwarf planet",
+   "cells": [
+    10,
+    25,
+    40,
+    55
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "9",
+   "text": "\"S.N.L.\" airer",
+   "cells": [
+    11,
+    26,
+    41
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "10",
+   "text": "Greeted someone, in a way",
+   "cells": [
+    12,
+    27,
+    42,
+    57,
+    72,
+    87
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "11",
+   "text": "\"The Avengers\" supervillain",
+   "cells": [
+    13,
+    28,
+    43,
+    58,
+    73,
+    88
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "12",
+   "text": "Best at throwing a surprise party, perhaps",
+   "cells": [
+    14,
+    29,
+    44,
+    59,
+    74,
+    89
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "14",
+   "text": "Playwrights",
+   "cells": [
+    18,
+    33,
+    48,
+    63,
+    78,
+    93,
+    108,
+    123,
+    138,
+    153
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "16",
+   "text": "Indicate you'll attend or not",
+   "cells": [
+    23,
+    38,
+    53,
+    68
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "18",
+   "text": "Old-fashioned light source",
+   "cells": [
+    34,
+    49,
+    64,
+    79,
+    94,
+    109,
+    124
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "23",
+   "text": "Where rings are exchanged",
+   "cells": [
+    65,
+    80,
+    95,
+    110,
+    125
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "25",
+   "text": "Where tires fit in cars",
+   "cells": [
+    71,
+    86,
+    101,
+    116,
+    131,
+    146,
+    161,
+    176,
+    191,
+    206
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "26",
+   "text": "Many moons ___",
+   "cells": [
+    75,
+    90,
+    105
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "27",
+   "text": "Pizazz",
+   "cells": [
+    76,
+    91,
+    106
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "28",
+   "text": "S.F. winter setting",
+   "cells": [
+    77,
+    92,
+    107
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "29",
+   "text": "Hard to hold on to, in a way",
+   "cells": [
+    81,
+    96,
+    111,
+    126
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "32",
+   "text": "Spot for a spot of tea",
+   "cells": [
+    98,
+    113,
+    128,
+    143
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "33",
+   "text": "Famed violinmaker",
+   "cells": [
+    99,
+    114,
+    129,
+    144,
+    159
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "34",
+   "text": "Handout at a kegger",
+   "cells": [
+    100,
+    115,
+    130,
+    145,
+    160,
+    175,
+    190
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "37",
+   "text": "Trash holder",
+   "cells": [
+    117,
+    132,
+    147
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "38",
+   "text": "Ginger ___",
+   "cells": [
+    118,
+    133,
+    148
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "39",
+   "text": "Camera type, informally",
+   "cells": [
+    119,
+    134,
+    149
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "42",
+   "text": "Parts of sandals",
+   "cells": [
+    135,
+    150,
+    165,
+    180,
+    195,
+    210
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "43",
+   "text": "Christmassy woman's name",
+   "cells": [
+    136,
+    151,
+    166,
+    181,
+    196,
+    211
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "44",
+   "text": "\"That's such good news\"",
+   "cells": [
+    137,
+    152,
+    167,
+    182,
+    197,
+    212
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "45",
+   "text": "Rich heiress in \"The Merchant of Venice\"",
+   "cells": [
+    142,
+    157,
+    172,
+    187,
+    202,
+    217
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "47",
+   "text": "Katniss's fellow tribute in \"The Hunger Games\"",
+   "cells": [
+    155,
+    170,
+    185,
+    200,
+    215
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "48",
+   "text": "___ Schultz (\"Cabaret\" role)",
+   "cells": [
+    156,
+    171,
+    186,
+    201
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "51",
+   "text": "\"Frozen\" reindeer",
+   "cells": [
+    169,
+    184,
+    199,
+    214
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "53",
+   "text": "Chardonnay descriptor",
+   "cells": [
+    177,
+    192,
+    207,
+    222
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "54",
+   "text": "Included in an email",
+   "cells": [
+    178,
+    193,
+    208,
+    223
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "55",
+   "text": "Classic sneakers brand",
+   "cells": [
+    179,
+    194,
+    209,
+    224
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "57",
+   "text": "Musician Yoko",
+   "cells": [
+    183,
+    198,
+    213
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "58",
+   "text": "Some PCs or printers",
+   "cells": [
+    188,
+    203,
+    218
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "59",
+   "text": "Suffix with shepherd",
+   "cells": [
+    189,
+    204,
+    219
+   ]
+  }
+ ]
+}
