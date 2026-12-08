@@ -21,7 +21,7 @@ assets:
     subtitle: "Posted mall hours for Christmas, Boxing Day and New Year's"
     note: "Source: Guildford Town Centre, Visit page (read Dec. 8, 2026). Individual store hours may vary. Weekdays are computed."
     description: "One-page Guildford Town Centre holiday hours card for 2026: Dec. 20, 24, 25, 26, 27, 31 and Jan. 1 times, regular hours and space for your store."
-    alt: "Printable Guildford Town Centre holiday hours 2026 table: extended Sundays, Christmas Eve, Christmas Day closed, Boxing Day, New Year's Eve and New Year's Day"
+    alt: "Printable Guildford Town Centre holiday hours 2026 table: extended Sundays, Christmas Eve, Boxing Day, New Year's Eve and New Year's Day"
     data:
       columns:
         - { key: date, label: "Date" }
@@ -54,7 +54,7 @@ hero:
   src: ../../../../assets/news/guildford-town-centre-holiday-hours-2026/guildford-town-centre-holiday-hours-2026.webp
   alt: "The exterior and entrance sign of Guildford Town Centre in Surrey, B.C., a file photo for Guildford Town Centre holiday hours 2026"
   caption: "Undated file photo of the Guildford Town Centre exterior in Surrey, British Columbia; it is not from Christmas 2026."
-  credit: "Photo: Clee7903 / Wikimedia Commons, cropped"
+  credit: "Photo: Clee7903 / Wikimedia Commons, cropped, edited"
   license:
     name: "CC BY-SA 4.0"
     url: "https://creativecommons.org/licenses/by-sa/4.0"
@@ -88,6 +88,23 @@ internalLinks:
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
 related: [metropolis-at-metrotown-holiday-hours-2026, whats-open-christmas-boxing-day-2026-canada-by-province, ikea-canada-holiday-hours-2026]
+downloads:
+  - group: "Guildford Town Centre Holiday Hours 2026 printables"
+    title: "Guildford Town Centre Holiday Hours 2026: Dec. 20 to Jan. 1"
+    description: "One-page Guildford Town Centre holiday hours card for 2026: Dec. 20, 24, 25, 26, 27, 31 and Jan. 1 times, regular hours and space for your store."
+    preview: ../../../../assets/news/guildford-town-centre-holiday-hours-2026/guildford-town-centre-holiday-hours-2026.png
+    alt: "Printable Guildford Town Centre holiday hours 2026 table: extended Sundays, Christmas Eve, Boxing Day, New Year's Eve and New Year's Day"
+    pdf: "/news/downloads/guildford-town-centre-holiday-hours-2026/guildford-town-centre-holiday-hours-2026.pdf"
+    png: "/news/downloads/guildford-town-centre-holiday-hours-2026/guildford-town-centre-holiday-hours-2026.png"
+    pages: 1
+  - group: "Guildford Town Centre Holiday Hours 2026 printables"
+    title: "Guildford Town Centre Holiday Hours 2026: Dec. 20 to Jan. 1 (A4)"
+    description: "One-page Guildford Town Centre holiday hours card for 2026: Dec. 20, 24, 25, 26, 27, 31 and Jan. 1 times, regular hours and space for your store. A4 paper."
+    preview: ../../../../assets/news/guildford-town-centre-holiday-hours-2026/guildford-town-centre-holiday-hours-2026-a4.png
+    alt: "Printable Guildford Town Centre holiday hours 2026 table: extended Sundays, Christmas Eve, Boxing Day, New Year's Eve and New Year's Day, A4"
+    pdf: "/news/downloads/guildford-town-centre-holiday-hours-2026/guildford-town-centre-holiday-hours-2026-a4.pdf"
+    png: "/news/downloads/guildford-town-centre-holiday-hours-2026/guildford-town-centre-holiday-hours-2026-a4.png"
+    pages: 1
 draft: false
 ---
 

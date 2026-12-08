@@ -54,7 +54,7 @@ hero:
   src: ../../../../assets/news/trinity-leeds-christmas-opening-hours-2026/trinity-leeds-christmas-opening-hours-2026.webp
   alt: "Interior of Trinity Leeds with its Christmas tree and decorations under the glass roof, a 2023 file photo for Trinity Leeds Christmas opening hours 2026"
   caption: "File photo from Dec. 16, 2023 of the Trinity Leeds interior with its Christmas tree; it is not from Christmas 2026."
-  credit: "Photo: Mtaylor848 / Wikimedia Commons, cropped"
+  credit: "Photo: Mtaylor848 / Wikimedia Commons, cropped, edited"
   license:
     name: "CC BY-SA 4.0"
     url: "https://creativecommons.org/licenses/by-sa/4.0"
@@ -97,6 +97,23 @@ internalLinks:
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
 related: [white-rose-leeds-christmas-opening-hours-2026, meadowhall-christmas-opening-hours-2026-boxing-day, metrocentre-christmas-opening-hours-2026]
+downloads:
+  - group: "Trinity Leeds Christmas Hours 2026-27 printables"
+    title: "Trinity Leeds Christmas Hours 2026-27"
+    description: "One-page Trinity Leeds Christmas hours card for 2026-27: Christmas Eve, Boxing Day, bank holiday Monday and New Year's Day, bank holidays marked."
+    preview: ../../../../assets/news/trinity-leeds-christmas-hours-2026/trinity-leeds-christmas-hours-2026-2027.png
+    alt: "Printable Trinity Leeds Christmas hours 2026-27 table from Dec. 24 to Jan. 1"
+    pdf: "/news/downloads/trinity-leeds-christmas-hours-2026/trinity-leeds-christmas-hours-2026-2027.pdf"
+    png: "/news/downloads/trinity-leeds-christmas-hours-2026/trinity-leeds-christmas-hours-2026-2027.png"
+    pages: 1
+  - group: "Trinity Leeds Christmas Hours 2026-27 printables"
+    title: "Trinity Leeds Christmas Hours 2026-27 (A4)"
+    description: "One-page Trinity Leeds Christmas hours card for 2026-27: Christmas Eve, Boxing Day, bank holiday Monday and New Year's Day, bank holidays marked. A4 paper."
+    preview: ../../../../assets/news/trinity-leeds-christmas-hours-2026/trinity-leeds-christmas-hours-2026-2027-a4.png
+    alt: "Printable Trinity Leeds Christmas hours 2026-27 table from Dec. 24 to Jan. 1, A4"
+    pdf: "/news/downloads/trinity-leeds-christmas-hours-2026/trinity-leeds-christmas-hours-2026-2027-a4.pdf"
+    png: "/news/downloads/trinity-leeds-christmas-hours-2026/trinity-leeds-christmas-hours-2026-2027-a4.png"
+    pages: 1
 draft: false
 ---
 
