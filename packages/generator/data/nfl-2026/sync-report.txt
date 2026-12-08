@@ -1,28 +1,53 @@
-NFL schedule sync, 2026-11-21T07:11:00.045Z (written)
+NFL schedule sync, 2026-12-08T12:23:41.308Z (written)
 Sources: ESPN scoreboard feed (18 weeks, 272 games); club schedule pages (248 games confirmed by at least one club).
 
-Kickoff changes confirmed by a club site (3):
-  Week 12: Las Vegas Raiders at Cleveland Browns: Sun., Nov. 29 1:00 p.m. ET (FOX) -> Sun., Nov. 29 8:20 p.m. ET (NBC) [clevelandbrowns.com, ESPN]
-  Week 12: Tennessee Titans at Jacksonville Jaguars: Sun., Nov. 29 4:05 p.m. ET (CBS) -> Sun., Nov. 29 1:00 p.m. ET (FOX) [jaguars.com, ESPN]
-  Week 12: New England Patriots at Los Angeles Chargers: Sun., Nov. 29 8:20 p.m. ET (NBC / UNIVERSO) -> Sun., Nov. 29 4:05 p.m. ET (CBS) [chargers.com, ESPN]
+Kickoff changes confirmed by a club site (1):
+  Week 14: Kansas City Chiefs at Cincinnati Bengals: Sun., Dec. 13 4:25 p.m. ET (FOX) -> Sun., Dec. 13 1:00 p.m. ET (FOX) [bengals.com, ESPN]
 
-Final scores added (14):
-  Week 10: New England Patriots at Detroit Lions: 10-35
-  Week 10: Buffalo Bills at New York Jets: 31-12
-  Week 10: Carolina Panthers at New Orleans Saints: 20-17
-  Week 10: Houston Texans at Cleveland Browns: 24-27
-  Week 10: Jacksonville Jaguars at Tennessee Titans: 40-23
-  Week 10: Kansas City Chiefs at Atlanta Falcons: 35-13
-  Week 10: Miami Dolphins at Indianapolis Colts: 22-24
-  Week 10: Minnesota Vikings at Green Bay Packers: 30-10
-  Week 10: Los Angeles Rams at Arizona Cardinals: 34-6
-  Week 10: Seattle Seahawks at Las Vegas Raiders: 21-13
-  Week 10: San Francisco 49ers at Dallas Cowboys: 46-40
-  Week 10: Pittsburgh Steelers at Cincinnati Bengals: 18-38
-  Week 10: Los Angeles Chargers at Baltimore Ravens: 23-20
-  Week 11: Indianapolis Colts at Houston Texans: 3-26
+Final scores added (42):
+  Week 11: Arizona Cardinals at Kansas City Chiefs: 7-34
+  Week 11: Baltimore Ravens at Carolina Panthers: 33-35
+  Week 11: Jacksonville Jaguars at New York Giants: 18-23
+  Week 11: Miami Dolphins at Buffalo Bills: 9-26
+  Week 11: New Orleans Saints at Chicago Bears: 13-21
+  Week 11: Tampa Bay Buccaneers at Detroit Lions: 21-31
+  Week 11: Tennessee Titans at Dallas Cowboys: 30-51
+  Week 11: New York Jets at Los Angeles Chargers: 27-24
+  Week 11: Las Vegas Raiders at Denver Broncos: 24-38
+  Week 11: Pittsburgh Steelers at Philadelphia Eagles: 16-19
+  Week 11: Minnesota Vikings at San Francisco 49ers: 10-35
+  Week 11: Cincinnati Bengals at Washington Commanders: 20-22
+  Week 12: Green Bay Packers at Los Angeles Rams: 13-26
+  Week 12: Chicago Bears at Detroit Lions: 39-35
+  Week 12: Philadelphia Eagles at Dallas Cowboys: 39-38
+  Week 12: Kansas City Chiefs at Buffalo Bills: 10-13
+  Week 12: Denver Broncos at Pittsburgh Steelers: 5-27
+  Week 12: Atlanta Falcons at Minnesota Vikings: 14-28
+  Week 12: Baltimore Ravens at Houston Texans: 23-26
+  Week 12: Las Vegas Raiders at Cleveland Browns: 16-13
+  Week 12: New Orleans Saints at Cincinnati Bengals: 9-19
+  Week 12: New York Giants at Indianapolis Colts: 34-30
+  Week 12: New York Jets at Miami Dolphins: 23-12
+  Week 12: Tennessee Titans at Jacksonville Jaguars: 20-37
+  Week 12: Seattle Seahawks at San Francisco 49ers: 17-20
+  Week 12: Washington Commanders at Arizona Cardinals: 27-17
+  Week 12: New England Patriots at Los Angeles Chargers: 35-10
+  Week 12: Carolina Panthers at Tampa Bay Buccaneers: 38-20
+  Week 13: Kansas City Chiefs at Los Angeles Rams: 17-10
+  Week 13: Cincinnati Bengals at Cleveland Browns: 10-27
+  Week 13: Detroit Lions at Atlanta Falcons: 20-12
+  Week 13: Green Bay Packers at New Orleans Saints: 33-20
+  Week 13: Jacksonville Jaguars at Chicago Bears: 9-27
+  Week 13: Los Angeles Chargers at Tampa Bay Buccaneers: 12-20
+  Week 13: San Francisco 49ers at New York Giants: 33-23
+  Week 13: Washington Commanders at Tennessee Titans: 20-27
+  Week 13: Miami Dolphins at Denver Broncos: 10-41
+  Week 13: Philadelphia Eagles at Arizona Cardinals: 38-39
+  Week 13: Buffalo Bills at New England Patriots: 24-26
+  Week 13: Carolina Panthers at Minnesota Vikings: 17-30
+  Week 13: Houston Texans at Pittsburgh Steelers: 10-13
+  Week 13: Dallas Cowboys at Seattle Seahawks: 10-36
 
-Differences not applied (3):
+Differences not applied (2):
   Week 9: Detroit Lions at Miami Dolphins: network CSV FOX, ESPN CBS; not applied
-  Week 11: Miami Dolphins at Buffalo Bills: network CSV FOX, ESPN CBS; not applied
-  Week 11: Tampa Bay Buccaneers at Detroit Lions: network CSV CBS, ESPN FOX; not applied
+  Week 16: New York Giants at Detroit Lions: network CSV ESPN, ESPN ESPN/ABC; not applied
