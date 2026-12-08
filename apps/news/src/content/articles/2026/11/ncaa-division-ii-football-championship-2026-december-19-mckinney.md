@@ -1,6 +1,6 @@
 ---
 title: "Division II Football Championship 2026: Dec. 19, 4 p.m. ET, McKinney"
-description: "The Division II football title game is Dec. 19 at 4 p.m. ET in McKinney, Texas. Dec. 12 semifinal times, results so far, the Stagg Bowl date and a printable."
+description: "The Division II football title game is Dec. 19 at 4 p.m. ET in McKinney, Texas. Dec. 12 semifinal times, results, the Stagg Bowl date and a printable."
 type: news
 publishedAt: "2026-11-26T11:40:00-05:00"
 updatedAt: "2026-12-08T13:19:00-05:00"
