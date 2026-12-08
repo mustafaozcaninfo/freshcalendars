@@ -31,7 +31,7 @@ const TV: Record<string, string> = { FOX: "FOX", CBS: "CBS", NBC: "NBC", ESPN: "
 const MON = ["Jan.", "Feb.", "March", "April", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec."];
 const WD = ["Sun.", "Mon.", "Tue.", "Wed.", "Thu.", "Fri.", "Sat."];
 
-type Game = { week: number; utc: string; away: string; awayName: string; home: string; homeName: string; tv: string; neutral: boolean };
+type Game = { week: number; utc: string; away: string; awayName: string; home: string; homeName: string; tv: string; neutral: boolean; score?: [number, number] };
 
 function parseCsv(text: string): Record<string, string>[] {
   const rows: string[][] = [];
@@ -62,7 +62,14 @@ const nick = (name: string) => name.split(" ").pop()!;
 const games: Game[] = parseCsv(readFileSync(DATA, "utf8")).map((r) => ({
   week: +r.week!, utc: r.kickoff_utc!, away: r.away_team_abbr!, awayName: r.away_team_name!, home: r.home_team_abbr!, homeName: r.home_team_name!,
   tv: r.broadcast!.split(" / ").map((b) => TV[b]).filter(Boolean).join(", "), neutral: r.neutral_site === "True",
+  score: r.status === "completed" && r.away_score !== "" && r.home_score !== "" ? [+r.away_score!, +r.home_score!] as [number, number] : undefined,
 }));
+/** Final score of a played game, winner first ("Seahawks 13-10"); blank until it is played. */
+const final = (g: Game) => {
+  if (!g.score) return "";
+  const [a, h] = g.score;
+  return a === h ? `Tie, ${a}-${h}` : a > h ? `${nick(g.awayName)} ${a}-${h}` : `${nick(g.homeName)} ${h}-${a}`;
+};
 if (games.length !== 272) throw new Error(`expected 272 games, found ${games.length}`);
 const teams = [...new Map(games.flatMap((g) => [[g.away, g.awayName], [g.home, g.homeName]] as [string, string][])).entries()].sort((a, b) => a[1].localeCompare(b[1]));
 if (teams.length !== 32) throw new Error(`expected 32 teams, found ${teams.length}`);
@@ -75,12 +82,12 @@ for (let w = 1; w <= 18; w++) {
   const span = dated.length ? `${dayOf(dated[0]!.utc)} to ${dayOf(dated.at(-1)!.utc)}` : "Sat., Jan. 9 and Sun., Jan. 10, 2027";
   const playing = new Set(list.flatMap((g) => [g.away, g.home]));
   const bye = teams.filter(([a]) => !playing.has(a)).map(([, n]) => nick(n));
-  out.push(`### Week ${w}: ${span}`, "", "| Day | Kickoff (ET) | Game | TV |", "|---|---|---|---|");
+  out.push(`### Week ${w}: ${span}`, "", "| Day | Kickoff (ET) | Game | TV | Final |", "|---|---|---|---|---|");
   for (const g of list) {
     const city = CITY[`${g.away}@${g.home}`];
     if (g.neutral !== Boolean(city)) throw new Error(`neutral-site city missing or unexpected: ${g.away}@${g.home}`);
     const game = city ? `${nick(g.awayName)} vs. ${nick(g.homeName)} (${city})` : `${nick(g.awayName)} at ${nick(g.homeName)}`;
-    out.push(`| ${g.utc ? dayOf(g.utc) : "Not set"} | ${g.utc ? timeOf(g.utc) : "Not set"} | ${game} | ${g.tv || "Not set"} |`);
+    out.push(`| ${g.utc ? dayOf(g.utc) : "Not set"} | ${g.utc ? timeOf(g.utc) : "Not set"} | ${game} | ${g.tv || "Not set"} | ${final(g)} |`);
   }
   out.push("", bye.length ? `**On bye:** ${bye.join(", ")}.` : "**On bye:** no teams.", "");
 }

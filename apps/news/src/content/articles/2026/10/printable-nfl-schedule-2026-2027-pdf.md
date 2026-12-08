@@ -1,9 +1,9 @@
 ---
 title: "Printable NFL Schedule 2026-2027: All 272 Games, Free PDFs"
-description: "Printable NFL schedule 2026-2027 with all 272 games by week, ET kickoffs, TV and byes. A team finder and free PDFs for the season grid and every team."
+description: "Printable NFL schedule 2026-2027: all 272 games by week with ET kickoffs, TV, byes and scores so far, plus free PDFs for the season and all 32 teams."
 type: explainer
 publishedAt: "2026-10-23T02:50:00-04:00"
-updatedAt: "2026-11-21T02:09:00-05:00"
+updatedAt: "2026-12-08T07:25:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["printable NFL schedule 2026-2027 PDF", "NFL schedule 2026", "NFL 2026 week by week schedule", "NFL bye weeks 2026", "NFL team schedules 2026 printable"]
@@ -22,7 +22,7 @@ summary:
   - "All 272 games of the 2026 National Football League (NFL) regular season are below, week by week, with kickoff times in Eastern Time (ET), TV and the teams on bye."
   - "Pick your team for its 17 games and bye week in your own time zone, a one-page PDF and a calendar file for your phone."
   - "Free printables: a one-page season grid (Letter, A4 or 11 × 17 inch), an 18-page weekly planner, all 32 team schedules and two fan sheets."
-  - "24 games have no date or time yet: four in Week 16, four in Week 17 and all 16 in Week 18. The NFL sets them later in the season."
+  - "As of Dec. 8, 24 games still have no date or time: four in Week 16, four in Week 17 and all 16 in Week 18. NFL.com says Week 18 days and times are set after Week 17."
 faq:
   - q: "Where do I download the printable NFL schedule 2026-2027 PDF?"
     a: "Use the printable picker near the top of this page, or the download section below the schedule. Every file is a plain PDF (Portable Document Format) with no account, email or sign-up."
@@ -76,6 +76,10 @@ sources:
   - title: "2026-27 National Football League important dates"
     url: "https://www.nfl.com/news/2026-27-national-football-league-important-dates"
     publisher: "NFL"
+  - title: "Week 14 Schedule Change: Chiefs-Bengals to 1 p.m. ET"
+    url: "https://media.nfl.com/news-and-releases/week-14-schedule-change--chiefs-bengals-to-1-p-m--et"
+    publisher: "NFL"
+    date: "2026-12-01"
   - title: "Week 12 schedule change"
     url: "https://www.nfl.com/news/week-12-schedule-change"
     publisher: "NFL"
@@ -542,11 +546,11 @@ draft: false
 
 **All 272 games of the 2026 National Football League (NFL) regular season are below, week by week, with kickoff times in Eastern Time (ET), TV channels and the teams on bye.** Pick your team to see its 17 games in your own time zone, or choose a printable: a one-page season grid, an 18-page weekly planner or a single team's schedule. No account or email is needed.
 
-We checked every game against both teams' schedule pages on NFL.com and the league's weekly pages on Oct. 23, 2026, compared all 272 again with the 32 clubs' own schedule pages on Nov. 13, and checked every game against the 18 weekly NFL.com pages again on Nov. 21. Times can still change, especially late in the season, so check NFL.com on game day.
+We checked every game against both teams' schedule pages on NFL.com and the league's weekly pages on Oct. 23, 2026, compared all 272 again with the 32 clubs' own schedule pages on Nov. 13, checked every game against the 18 weekly NFL.com pages again on Nov. 21, and checked scores and times once more against ESPN's scoreboard feed and the clubs' schedule pages on Dec. 8. Times can still change, especially late in the season, so check NFL.com on game day.
 
 ## Kickoff changes since the schedule was printed
 
-Eight games have a new kickoff time or channel since the season PDFs were drawn. The NFL flexed three Week 12 games on Tuesday, Nov. 17, moving Raiders at Browns to Sunday Night Football. NFL.com's Week 11 page now lists two Sunday, Nov. 22 games on different networks, and two more Week 11 games traded time slots, according to the schedule pages of the Jaguars, Giants, Steelers and Eagles. The Week 9 change has already been played. The tables and the team finder on this page have the new times. The PDFs were drawn with the old ones, so write the change on a copy you already printed.
+Nine games have a new kickoff time or channel since the season PDFs were drawn. The NFL flexed three Week 12 games on Tuesday, Nov. 17, moving Raiders at Browns to Sunday Night Football. NFL.com's Week 11 page now lists two Sunday, Nov. 22 games on different networks, and two more Week 11 games traded time slots, according to the schedule pages of the Jaguars, Giants, Steelers and Eagles. The NFL also moved Chiefs at Bengals in Week 14 to 1 p.m. ET on FOX. The changes in Weeks 9 to 12 have been played. The tables and the team finder on this page have the new times. The PDFs were drawn with the old ones, so write the change on a copy you already printed.
 
 | Game | Was | Now |
 |---|---|---|
@@ -558,10 +562,13 @@ Eight games have a new kickoff time or channel since the season PDFs were drawn.
 | Raiders at Browns (Week 12) | Sun., Nov. 29, 1 p.m. ET, FOX | Sun., Nov. 29, 8:20 p.m. ET, NBC |
 | Titans at Jaguars (Week 12) | Sun., Nov. 29, 4:05 p.m. ET, CBS | Sun., Nov. 29, 1 p.m. ET, FOX |
 | Patriots at Chargers (Week 12) | Sun., Nov. 29, 8:20 p.m. ET, NBC | Sun., Nov. 29, 4:05 p.m. ET, CBS |
+| Chiefs at Bengals (Week 14, FOX) | Sun., Dec. 13, 4:25 p.m. ET | Sun., Dec. 13, 1 p.m. ET |
 
 The NFL's Week 12 notice reads: "Flex scheduling is in effect for Week 12. The matchup between the Raiders and Browns in Cleveland will move to Sunday Night Football at 8:20 p.m. ET on NBC, while the Patriots' game against the Chargers in Los Angeles will move to 4:05 p.m. ET on CBS, and the Titans clash with the Jaguars in Jacksonville will move to 1 p.m. ET on FOX."
 
-No other dated game has moved as of Saturday, Nov. 21. The 24 games without a date (four in Week 16, four in Week 17 and all 16 in Week 18) are still listed as to be determined (TBD) on NFL.com.
+The NFL's Dec. 1 release reads: "The Week 14 Kansas City Chiefs at Cincinnati Bengals game on FOX will move to 1 p.m. ET, the NFL announced today."
+
+No other dated game has moved as of Tuesday, Dec. 8. The 24 games without a date (four in Week 16, four in Week 17 and all 16 in Week 18) are still listed as to be determined (TBD) on NFL.com.
 
 ## Find your team's schedule
 
@@ -645,405 +652,405 @@ Four games in Week 16 and four in Week 17 have no day or time yet, and neither d
 
 ## Full schedule week by week
 
-Times are Eastern Time. Games after Sunday, Nov. 1, are in Eastern Standard Time, after the clocks fell back; see [when daylight saving time ends](/news/daylight-saving-time-ends-november-1-2026/). TV lists the English-language national broadcast; ESPN games are often also on ABC and ESPN2, and Spanish-language channels are left out. "Vs." marks a neutral-site game.
+Times are Eastern Time. Played games show the final score in the Final column, winner first, through Week 13. Games after Sunday, Nov. 1, are in Eastern Standard Time, after the clocks fell back; see [when daylight saving time ends](/news/daylight-saving-time-ends-november-1-2026/). TV lists the English-language national broadcast; ESPN games are often also on ABC and ESPN2, and Spanish-language channels are left out. "Vs." marks a neutral-site game.
 
 <!-- nfl-weeks:start -->
 
 ### Week 1: Wed., Sept. 9 to Mon., Sept. 14
 
-| Day | Kickoff (ET) | Game | TV |
-|---|---|---|---|
-| Wed., Sept. 9 | 8:20 p.m. | Patriots at Seahawks | NBC |
-| Thu., Sept. 10 | 8:35 p.m. | 49ers vs. Rams (Melbourne) | Netflix |
-| Sun., Sept. 13 | 1 p.m. | Falcons at Steelers | FOX |
-| Sun., Sept. 13 | 1 p.m. | Ravens at Colts | CBS |
-| Sun., Sept. 13 | 1 p.m. | Bills at Texans | CBS |
-| Sun., Sept. 13 | 1 p.m. | Bears at Panthers | FOX |
-| Sun., Sept. 13 | 1 p.m. | Browns at Jaguars | CBS |
-| Sun., Sept. 13 | 1 p.m. | Saints at Lions | FOX |
-| Sun., Sept. 13 | 1 p.m. | Jets at Titans | CBS |
-| Sun., Sept. 13 | 1 p.m. | Buccaneers at Bengals | FOX |
-| Sun., Sept. 13 | 4:25 p.m. | Cardinals at Chargers | CBS |
-| Sun., Sept. 13 | 4:25 p.m. | Packers at Vikings | CBS |
-| Sun., Sept. 13 | 4:25 p.m. | Dolphins at Raiders | FOX |
-| Sun., Sept. 13 | 4:25 p.m. | Commanders at Eagles | FOX |
-| Sun., Sept. 13 | 8:20 p.m. | Cowboys at Giants | NBC |
-| Mon., Sept. 14 | 8:15 p.m. | Broncos at Chiefs | ESPN, ABC, ESPN2 |
+| Day | Kickoff (ET) | Game | TV | Final |
+|---|---|---|---|---|
+| Wed., Sept. 9 | 8:20 p.m. | Patriots at Seahawks | NBC | Seahawks 13-10 |
+| Thu., Sept. 10 | 8:35 p.m. | 49ers vs. Rams (Melbourne) | Netflix | 49ers 27-7 |
+| Sun., Sept. 13 | 1 p.m. | Falcons at Steelers | FOX | Steelers 20-13 |
+| Sun., Sept. 13 | 1 p.m. | Ravens at Colts | CBS | Ravens 41-23 |
+| Sun., Sept. 13 | 1 p.m. | Bills at Texans | CBS | Bills 36-31 |
+| Sun., Sept. 13 | 1 p.m. | Bears at Panthers | FOX | Bears 59-37 |
+| Sun., Sept. 13 | 1 p.m. | Browns at Jaguars | CBS | Jaguars 34-10 |
+| Sun., Sept. 13 | 1 p.m. | Saints at Lions | FOX | Lions 31-30 |
+| Sun., Sept. 13 | 1 p.m. | Jets at Titans | CBS | Jets 23-10 |
+| Sun., Sept. 13 | 1 p.m. | Buccaneers at Bengals | FOX | Bengals 33-27 |
+| Sun., Sept. 13 | 4:25 p.m. | Cardinals at Chargers | CBS | Cardinals 26-14 |
+| Sun., Sept. 13 | 4:25 p.m. | Packers at Vikings | CBS | Vikings 39-22 |
+| Sun., Sept. 13 | 4:25 p.m. | Dolphins at Raiders | FOX | Raiders 27-13 |
+| Sun., Sept. 13 | 4:25 p.m. | Commanders at Eagles | FOX | Eagles 24-22 |
+| Sun., Sept. 13 | 8:20 p.m. | Cowboys at Giants | NBC | Giants 28-20 |
+| Mon., Sept. 14 | 8:15 p.m. | Broncos at Chiefs | ESPN, ABC, ESPN2 | Chiefs 31-10 |
 
 **On bye:** no teams.
 
 ### Week 2: Thu., Sept. 17 to Mon., Sept. 21
 
-| Day | Kickoff (ET) | Game | TV |
-|---|---|---|---|
-| Thu., Sept. 17 | 8:15 p.m. | Lions at Bills | Prime Video |
-| Sun., Sept. 20 | 1 p.m. | Panthers at Falcons | FOX |
-| Sun., Sept. 20 | 1 p.m. | Bengals at Texans | CBS |
-| Sun., Sept. 20 | 1 p.m. | Browns at Buccaneers | CBS |
-| Sun., Sept. 20 | 1 p.m. | Packers at Jets | FOX |
-| Sun., Sept. 20 | 1 p.m. | Vikings at Bears | FOX |
-| Sun., Sept. 20 | 1 p.m. | Saints at Ravens | CBS |
-| Sun., Sept. 20 | 1 p.m. | Eagles at Titans | FOX |
-| Sun., Sept. 20 | 1 p.m. | Steelers at Patriots | CBS |
-| Sun., Sept. 20 | 4:05 p.m. | Jaguars at Broncos | CBS |
-| Sun., Sept. 20 | 4:05 p.m. | Raiders at Chargers | CBS |
-| Sun., Sept. 20 | 4:25 p.m. | Dolphins at 49ers | FOX |
-| Sun., Sept. 20 | 4:25 p.m. | Seahawks at Cardinals | FOX |
-| Sun., Sept. 20 | 4:25 p.m. | Commanders at Cowboys | FOX |
-| Sun., Sept. 20 | 8:20 p.m. | Colts at Chiefs | NBC |
-| Mon., Sept. 21 | 8:15 p.m. | Giants at Rams | ESPN, ABC, ESPN2 |
+| Day | Kickoff (ET) | Game | TV | Final |
+|---|---|---|---|---|
+| Thu., Sept. 17 | 8:15 p.m. | Lions at Bills | Prime Video | Bills 41-31 |
+| Sun., Sept. 20 | 1 p.m. | Panthers at Falcons | FOX | Panthers 34-3 |
+| Sun., Sept. 20 | 1 p.m. | Bengals at Texans | CBS | Bengals 20-6 |
+| Sun., Sept. 20 | 1 p.m. | Browns at Buccaneers | CBS | Browns 23-19 |
+| Sun., Sept. 20 | 1 p.m. | Packers at Jets | FOX | Packers 20-17 |
+| Sun., Sept. 20 | 1 p.m. | Vikings at Bears | FOX | Vikings 9-3 |
+| Sun., Sept. 20 | 1 p.m. | Saints at Ravens | CBS | Saints 24-17 |
+| Sun., Sept. 20 | 1 p.m. | Eagles at Titans | FOX | Eagles 24-20 |
+| Sun., Sept. 20 | 1 p.m. | Steelers at Patriots | CBS | Patriots 20-3 |
+| Sun., Sept. 20 | 4:05 p.m. | Jaguars at Broncos | CBS | Broncos 20-13 |
+| Sun., Sept. 20 | 4:05 p.m. | Raiders at Chargers | CBS | Raiders 26-14 |
+| Sun., Sept. 20 | 4:25 p.m. | Dolphins at 49ers | FOX | 49ers 35-13 |
+| Sun., Sept. 20 | 4:25 p.m. | Seahawks at Cardinals | FOX | Seahawks 31-7 |
+| Sun., Sept. 20 | 4:25 p.m. | Commanders at Cowboys | FOX | Cowboys 37-20 |
+| Sun., Sept. 20 | 8:20 p.m. | Colts at Chiefs | NBC | Chiefs 33-30 |
+| Mon., Sept. 21 | 8:15 p.m. | Giants at Rams | ESPN, ABC, ESPN2 | Rams 28-6 |
 
 **On bye:** no teams.
 
 ### Week 3: Thu., Sept. 24 to Mon., Sept. 28
 
-| Day | Kickoff (ET) | Game | TV |
-|---|---|---|---|
-| Thu., Sept. 24 | 8:15 p.m. | Falcons at Packers | Prime Video |
-| Sun., Sept. 27 | 1 p.m. | Panthers at Browns | FOX |
-| Sun., Sept. 27 | 1 p.m. | Bengals at Steelers | CBS |
-| Sun., Sept. 27 | 1 p.m. | Texans at Colts | CBS |
-| Sun., Sept. 27 | 1 p.m. | Chiefs at Dolphins | CBS |
-| Sun., Sept. 27 | 1 p.m. | Chargers at Bills | FOX |
-| Sun., Sept. 27 | 1 p.m. | Patriots at Jaguars | CBS |
-| Sun., Sept. 27 | 1 p.m. | Jets at Lions | FOX |
-| Sun., Sept. 27 | 1 p.m. | Seahawks at Commanders | FOX |
-| Sun., Sept. 27 | 1 p.m. | Titans at Giants | CBS |
-| Sun., Sept. 27 | 4:05 p.m. | Cardinals at 49ers | FOX |
-| Sun., Sept. 27 | 4:05 p.m. | Vikings at Buccaneers | FOX |
-| Sun., Sept. 27 | 4:25 p.m. | Ravens vs. Cowboys (Rio de Janeiro) | CBS |
-| Sun., Sept. 27 | 4:25 p.m. | Raiders at Saints | CBS |
-| Sun., Sept. 27 | 8:20 p.m. | Rams at Broncos | NBC |
-| Mon., Sept. 28 | 8:15 p.m. | Eagles at Bears | ESPN, ABC |
+| Day | Kickoff (ET) | Game | TV | Final |
+|---|---|---|---|---|
+| Thu., Sept. 24 | 8:15 p.m. | Falcons at Packers | Prime Video | Falcons 35-14 |
+| Sun., Sept. 27 | 1 p.m. | Panthers at Browns | FOX | Browns 21-18 |
+| Sun., Sept. 27 | 1 p.m. | Bengals at Steelers | CBS | Steelers 30-27 |
+| Sun., Sept. 27 | 1 p.m. | Texans at Colts | CBS | Colts 19-17 |
+| Sun., Sept. 27 | 1 p.m. | Chiefs at Dolphins | CBS | Chiefs 24-10 |
+| Sun., Sept. 27 | 1 p.m. | Chargers at Bills | FOX | Bills 24-16 |
+| Sun., Sept. 27 | 1 p.m. | Patriots at Jaguars | CBS | Jaguars 35-6 |
+| Sun., Sept. 27 | 1 p.m. | Jets at Lions | FOX | Lions 31-24 |
+| Sun., Sept. 27 | 1 p.m. | Seahawks at Commanders | FOX | Commanders 33-31 |
+| Sun., Sept. 27 | 1 p.m. | Titans at Giants | CBS | Giants 12-7 |
+| Sun., Sept. 27 | 4:05 p.m. | Cardinals at 49ers | FOX | 49ers 36-30 |
+| Sun., Sept. 27 | 4:05 p.m. | Vikings at Buccaneers | FOX | Vikings 23-16 |
+| Sun., Sept. 27 | 4:25 p.m. | Ravens vs. Cowboys (Rio de Janeiro) | CBS | Ravens 34-31 |
+| Sun., Sept. 27 | 4:25 p.m. | Raiders at Saints | CBS | Raiders 35-27 |
+| Sun., Sept. 27 | 8:20 p.m. | Rams at Broncos | NBC | Broncos 30-26 |
+| Mon., Sept. 28 | 8:15 p.m. | Eagles at Bears | ESPN, ABC | Bears 27-7 |
 
 **On bye:** no teams.
 
 ### Week 4: Thu., Oct. 1 to Mon., Oct. 5
 
-| Day | Kickoff (ET) | Game | TV |
-|---|---|---|---|
-| Thu., Oct. 1 | 8:15 p.m. | Steelers at Browns | Prime Video |
-| Sun., Oct. 4 | 9:30 a.m. | Colts vs. Commanders (London) | NFL Network |
-| Sun., Oct. 4 | 1 p.m. | Cardinals at Giants | CBS |
-| Sun., Oct. 4 | 1 p.m. | Cowboys at Texans | FOX |
-| Sun., Oct. 4 | 1 p.m. | Packers at Buccaneers | FOX |
-| Sun., Oct. 4 | 1 p.m. | Jaguars at Bengals | CBS |
-| Sun., Oct. 4 | 1 p.m. | Rams at Eagles | FOX |
-| Sun., Oct. 4 | 1 p.m. | Patriots at Bills | CBS |
-| Sun., Oct. 4 | 1 p.m. | Jets at Bears | FOX |
-| Sun., Oct. 4 | 1 p.m. | Titans at Ravens | CBS |
-| Sun., Oct. 4 | 4:05 p.m. | Dolphins at Vikings | FOX |
-| Sun., Oct. 4 | 4:25 p.m. | Broncos at 49ers | CBS |
-| Sun., Oct. 4 | 4:25 p.m. | Chiefs at Raiders | CBS |
-| Sun., Oct. 4 | 4:25 p.m. | Chargers at Seahawks | CBS |
-| Sun., Oct. 4 | 8:20 p.m. | Lions at Panthers | NBC |
-| Mon., Oct. 5 | 8:15 p.m. | Falcons at Saints | ESPN, ESPN2 |
+| Day | Kickoff (ET) | Game | TV | Final |
+|---|---|---|---|---|
+| Thu., Oct. 1 | 8:15 p.m. | Steelers at Browns | Prime Video | Browns 27-24 |
+| Sun., Oct. 4 | 9:30 a.m. | Colts vs. Commanders (London) | NFL Network | Colts 30-13 |
+| Sun., Oct. 4 | 1 p.m. | Cardinals at Giants | CBS | Giants 36-24 |
+| Sun., Oct. 4 | 1 p.m. | Cowboys at Texans | FOX | Cowboys 34-30 |
+| Sun., Oct. 4 | 1 p.m. | Packers at Buccaneers | FOX | Packers 17-14 |
+| Sun., Oct. 4 | 1 p.m. | Jaguars at Bengals | CBS | Jaguars 22-17 |
+| Sun., Oct. 4 | 1 p.m. | Rams at Eagles | FOX | Rams 24-20 |
+| Sun., Oct. 4 | 1 p.m. | Patriots at Bills | CBS | Patriots 29-26 |
+| Sun., Oct. 4 | 1 p.m. | Jets at Bears | FOX | Bears 23-12 |
+| Sun., Oct. 4 | 1 p.m. | Titans at Ravens | CBS | Ravens 24-18 |
+| Sun., Oct. 4 | 4:05 p.m. | Dolphins at Vikings | FOX | Vikings 15-10 |
+| Sun., Oct. 4 | 4:25 p.m. | Broncos at 49ers | CBS | 49ers 24-14 |
+| Sun., Oct. 4 | 4:25 p.m. | Chiefs at Raiders | CBS | Chiefs 30-27 |
+| Sun., Oct. 4 | 4:25 p.m. | Chargers at Seahawks | CBS | Seahawks 30-23 |
+| Sun., Oct. 4 | 8:20 p.m. | Lions at Panthers | NBC | Panthers 32-26 |
+| Mon., Oct. 5 | 8:15 p.m. | Falcons at Saints | ESPN, ESPN2 | Falcons 45-24 |
 
 **On bye:** no teams.
 
 ### Week 5: Thu., Oct. 8 to Mon., Oct. 12
 
-| Day | Kickoff (ET) | Game | TV |
-|---|---|---|---|
-| Thu., Oct. 8 | 8:15 p.m. | Buccaneers at Cowboys | Prime Video |
-| Sun., Oct. 11 | 9:30 a.m. | Eagles vs. Jaguars (London) | NFL Network |
-| Sun., Oct. 11 | 1 p.m. | Bears at Packers | FOX |
-| Sun., Oct. 11 | 1 p.m. | Bengals at Dolphins | FOX |
-| Sun., Oct. 11 | 1 p.m. | Browns at Jets | CBS |
-| Sun., Oct. 11 | 1 p.m. | Texans at Titans | CBS |
-| Sun., Oct. 11 | 1 p.m. | Colts at Steelers | CBS |
-| Sun., Oct. 11 | 1 p.m. | Raiders at Patriots | CBS |
-| Sun., Oct. 11 | 1 p.m. | Vikings at Saints | FOX |
-| Sun., Oct. 11 | 1 p.m. | Giants at Commanders | FOX |
-| Sun., Oct. 11 | 4:05 p.m. | Broncos at Chargers | CBS |
-| Sun., Oct. 11 | 4:25 p.m. | Lions at Cardinals | FOX |
-| Sun., Oct. 11 | 4:25 p.m. | 49ers at Seahawks | FOX |
-| Sun., Oct. 11 | 8:20 p.m. | Ravens at Falcons | NBC |
-| Mon., Oct. 12 | 8:15 p.m. | Bills at Rams | ESPN, ABC, ESPN2 |
+| Day | Kickoff (ET) | Game | TV | Final |
+|---|---|---|---|---|
+| Thu., Oct. 8 | 8:15 p.m. | Buccaneers at Cowboys | Prime Video | Buccaneers 24-16 |
+| Sun., Oct. 11 | 9:30 a.m. | Eagles vs. Jaguars (London) | NFL Network | Jaguars 19-17 |
+| Sun., Oct. 11 | 1 p.m. | Bears at Packers | FOX | Packers 31-7 |
+| Sun., Oct. 11 | 1 p.m. | Bengals at Dolphins | FOX | Bengals 31-24 |
+| Sun., Oct. 11 | 1 p.m. | Browns at Jets | CBS | Jets 17-12 |
+| Sun., Oct. 11 | 1 p.m. | Texans at Titans | CBS | Texans 26-3 |
+| Sun., Oct. 11 | 1 p.m. | Colts at Steelers | CBS | Steelers 34-22 |
+| Sun., Oct. 11 | 1 p.m. | Raiders at Patriots | CBS | Patriots 45-17 |
+| Sun., Oct. 11 | 1 p.m. | Vikings at Saints | FOX | Vikings 23-13 |
+| Sun., Oct. 11 | 1 p.m. | Giants at Commanders | FOX | Tie, 27-27 |
+| Sun., Oct. 11 | 4:05 p.m. | Broncos at Chargers | CBS | Broncos 23-17 |
+| Sun., Oct. 11 | 4:25 p.m. | Lions at Cardinals | FOX | Lions 45-21 |
+| Sun., Oct. 11 | 4:25 p.m. | 49ers at Seahawks | FOX | 49ers 32-29 |
+| Sun., Oct. 11 | 8:20 p.m. | Ravens at Falcons | NBC | Ravens 30-23 |
+| Mon., Oct. 12 | 8:15 p.m. | Bills at Rams | ESPN, ABC, ESPN2 | Bills 37-34 |
 
 **On bye:** Panthers, Chiefs.
 
 ### Week 6: Thu., Oct. 15 to Mon., Oct. 19
 
-| Day | Kickoff (ET) | Game | TV |
-|---|---|---|---|
-| Thu., Oct. 15 | 8:15 p.m. | Seahawks at Broncos | Prime Video |
-| Sun., Oct. 18 | 9:30 a.m. | Texans vs. Jaguars (London) | NFL Network |
-| Sun., Oct. 18 | 1 p.m. | Ravens at Browns | FOX |
-| Sun., Oct. 18 | 1 p.m. | Panthers at Eagles | CBS |
-| Sun., Oct. 18 | 1 p.m. | Bears at Falcons | FOX |
-| Sun., Oct. 18 | 1 p.m. | Saints at Giants | FOX |
-| Sun., Oct. 18 | 1 p.m. | Jets at Patriots | CBS |
-| Sun., Oct. 18 | 1 p.m. | Steelers at Buccaneers | CBS |
-| Sun., Oct. 18 | 1 p.m. | Titans at Colts | FOX |
-| Sun., Oct. 18 | 4:05 p.m. | Cardinals at Rams | FOX |
-| Sun., Oct. 18 | 4:25 p.m. | Bills at Raiders | CBS |
-| Sun., Oct. 18 | 4:25 p.m. | Chargers at Chiefs | CBS |
-| Sun., Oct. 18 | 8:20 p.m. | Cowboys at Packers | NBC |
-| Mon., Oct. 19 | 8:15 p.m. | Commanders at 49ers | ESPN, ABC, ESPN2, NFL Network |
+| Day | Kickoff (ET) | Game | TV | Final |
+|---|---|---|---|---|
+| Thu., Oct. 15 | 8:15 p.m. | Seahawks at Broncos | Prime Video | Broncos 17-14 |
+| Sun., Oct. 18 | 9:30 a.m. | Texans vs. Jaguars (London) | NFL Network | Texans 34-31 |
+| Sun., Oct. 18 | 1 p.m. | Ravens at Browns | FOX | Browns 13-10 |
+| Sun., Oct. 18 | 1 p.m. | Panthers at Eagles | CBS | Panthers 25-14 |
+| Sun., Oct. 18 | 1 p.m. | Bears at Falcons | FOX | Bears 31-23 |
+| Sun., Oct. 18 | 1 p.m. | Saints at Giants | FOX | Saints 34-27 |
+| Sun., Oct. 18 | 1 p.m. | Jets at Patriots | CBS | Patriots 26-19 |
+| Sun., Oct. 18 | 1 p.m. | Steelers at Buccaneers | CBS | Steelers 26-19 |
+| Sun., Oct. 18 | 1 p.m. | Titans at Colts | FOX | Titans 26-20 |
+| Sun., Oct. 18 | 4:05 p.m. | Cardinals at Rams | FOX | Cardinals 18-16 |
+| Sun., Oct. 18 | 4:25 p.m. | Bills at Raiders | CBS | Bills 33-30 |
+| Sun., Oct. 18 | 4:25 p.m. | Chargers at Chiefs | CBS | Chiefs 22-6 |
+| Sun., Oct. 18 | 8:20 p.m. | Cowboys at Packers | NBC | Packers 23-13 |
+| Mon., Oct. 19 | 8:15 p.m. | Commanders at 49ers | ESPN, ABC, ESPN2, NFL Network | 49ers 23-17 |
 
 **On bye:** Bengals, Lions, Dolphins, Vikings.
 
 ### Week 7: Thu., Oct. 22 to Mon., Oct. 26
 
-| Day | Kickoff (ET) | Game | TV |
-|---|---|---|---|
-| Thu., Oct. 22 | 8:15 p.m. | Patriots at Bears | Prime Video |
-| Sun., Oct. 25 | 9:30 a.m. | Steelers vs. Saints (Paris) | NFL Network |
-| Sun., Oct. 25 | 1 p.m. | Bengals at Ravens | CBS |
-| Sun., Oct. 25 | 1 p.m. | Browns at Titans | CBS |
-| Sun., Oct. 25 | 1 p.m. | Colts at Vikings | CBS |
-| Sun., Oct. 25 | 1 p.m. | Dolphins at Jets | CBS |
-| Sun., Oct. 25 | 1 p.m. | Giants at Texans | FOX |
-| Sun., Oct. 25 | 1 p.m. | 49ers at Falcons | FOX |
-| Sun., Oct. 25 | 1 p.m. | Buccaneers at Panthers | FOX |
-| Sun., Oct. 25 | 4:05 p.m. | Broncos at Cardinals | CBS |
-| Sun., Oct. 25 | 4:25 p.m. | Packers at Lions | FOX |
-| Sun., Oct. 25 | 4:25 p.m. | Rams at Raiders | FOX |
-| Sun., Oct. 25 | 8:20 p.m. | Chiefs at Seahawks | NBC |
-| Mon., Oct. 26 | 8:15 p.m. | Cowboys at Eagles | ESPN, ABC, ESPN2, NFL Network |
+| Day | Kickoff (ET) | Game | TV | Final |
+|---|---|---|---|---|
+| Thu., Oct. 22 | 8:15 p.m. | Patriots at Bears | Prime Video | Bears 30-24 |
+| Sun., Oct. 25 | 9:30 a.m. | Steelers vs. Saints (Paris) | NFL Network | Steelers 16-10 |
+| Sun., Oct. 25 | 1 p.m. | Bengals at Ravens | CBS | Bengals 35-13 |
+| Sun., Oct. 25 | 1 p.m. | Browns at Titans | CBS | Browns 27-24 |
+| Sun., Oct. 25 | 1 p.m. | Colts at Vikings | CBS | Vikings 16-10 |
+| Sun., Oct. 25 | 1 p.m. | Dolphins at Jets | CBS | Dolphins 28-25 |
+| Sun., Oct. 25 | 1 p.m. | Giants at Texans | FOX | Giants 27-21 |
+| Sun., Oct. 25 | 1 p.m. | 49ers at Falcons | FOX | Falcons 29-20 |
+| Sun., Oct. 25 | 1 p.m. | Buccaneers at Panthers | FOX | Buccaneers 43-13 |
+| Sun., Oct. 25 | 4:05 p.m. | Broncos at Cardinals | CBS | Broncos 30-16 |
+| Sun., Oct. 25 | 4:25 p.m. | Packers at Lions | FOX | Lions 20-17 |
+| Sun., Oct. 25 | 4:25 p.m. | Rams at Raiders | FOX | Rams 35-21 |
+| Sun., Oct. 25 | 8:20 p.m. | Chiefs at Seahawks | NBC | Seahawks 20-3 |
+| Mon., Oct. 26 | 8:15 p.m. | Cowboys at Eagles | ESPN, ABC, ESPN2, NFL Network | Cowboys 38-21 |
 
 **On bye:** Bills, Jaguars, Chargers, Commanders.
 
 ### Week 8: Thu., Oct. 29 to Mon., Nov. 2
 
-| Day | Kickoff (ET) | Game | TV |
-|---|---|---|---|
-| Thu., Oct. 29 | 8:15 p.m. | Panthers at Packers | Prime Video |
-| Sun., Nov. 1 | 1 p.m. | Cardinals at Cowboys | FOX |
-| Sun., Nov. 1 | 1 p.m. | Falcons at Buccaneers | FOX |
-| Sun., Nov. 1 | 1 p.m. | Ravens at Bills | CBS |
-| Sun., Nov. 1 | 1 p.m. | Browns at Steelers | CBS |
-| Sun., Nov. 1 | 1 p.m. | Colts at Jaguars | CBS |
-| Sun., Nov. 1 | 1 p.m. | Raiders at Jets | FOX |
-| Sun., Nov. 1 | 1 p.m. | Vikings at Lions | FOX |
-| Sun., Nov. 1 | 1 p.m. | Titans at Bengals | CBS |
-| Sun., Nov. 1 | 4:05 p.m. | Chargers at Rams | FOX |
-| Sun., Nov. 1 | 4:25 p.m. | Chiefs at Broncos | CBS |
-| Sun., Nov. 1 | 4:25 p.m. | Patriots at Dolphins | CBS |
-| Sun., Nov. 1 | 8:20 p.m. | Eagles at Commanders | NBC |
-| Mon., Nov. 2 | 8:15 p.m. | Bears at Seahawks | ESPN, ABC, ESPN2 |
+| Day | Kickoff (ET) | Game | TV | Final |
+|---|---|---|---|---|
+| Thu., Oct. 29 | 8:15 p.m. | Panthers at Packers | Prime Video | Packers 27-19 |
+| Sun., Nov. 1 | 1 p.m. | Cardinals at Cowboys | FOX | Cardinals 33-30 |
+| Sun., Nov. 1 | 1 p.m. | Falcons at Buccaneers | FOX | Buccaneers 16-0 |
+| Sun., Nov. 1 | 1 p.m. | Ravens at Bills | CBS | Bills 36-10 |
+| Sun., Nov. 1 | 1 p.m. | Browns at Steelers | CBS | Steelers 27-6 |
+| Sun., Nov. 1 | 1 p.m. | Colts at Jaguars | CBS | Jaguars 42-7 |
+| Sun., Nov. 1 | 1 p.m. | Raiders at Jets | FOX | Raiders 38-33 |
+| Sun., Nov. 1 | 1 p.m. | Vikings at Lions | FOX | Lions 19-15 |
+| Sun., Nov. 1 | 1 p.m. | Titans at Bengals | CBS | Bengals 43-36 |
+| Sun., Nov. 1 | 4:05 p.m. | Chargers at Rams | FOX | Rams 24-9 |
+| Sun., Nov. 1 | 4:25 p.m. | Chiefs at Broncos | CBS | Broncos 28-24 |
+| Sun., Nov. 1 | 4:25 p.m. | Patriots at Dolphins | CBS | Patriots 24-19 |
+| Sun., Nov. 1 | 8:20 p.m. | Eagles at Commanders | NBC | Commanders 27-10 |
+| Mon., Nov. 2 | 8:15 p.m. | Bears at Seahawks | ESPN, ABC, ESPN2 | Bears 34-17 |
 
 **On bye:** Texans, Saints, Giants, 49ers.
 
 ### Week 9: Thu., Nov. 5 to Mon., Nov. 9
 
-| Day | Kickoff (ET) | Game | TV |
-|---|---|---|---|
-| Thu., Nov. 5 | 8:15 p.m. | Jaguars at Ravens | Prime Video |
-| Sun., Nov. 8 | 9:30 a.m. | Bengals vs. Falcons (Madrid) | NFL Network |
-| Sun., Nov. 8 | 1 p.m. | Browns at Saints | CBS |
-| Sun., Nov. 8 | 1 p.m. | Cowboys at Colts | FOX |
-| Sun., Nov. 8 | 1 p.m. | Broncos at Panthers | CBS |
-| Sun., Nov. 8 | 1 p.m. | Lions at Dolphins | FOX |
-| Sun., Nov. 8 | 1 p.m. | Rams at Commanders | FOX |
-| Sun., Nov. 8 | 1 p.m. | Giants at Eagles | FOX |
-| Sun., Nov. 8 | 1 p.m. | Jets at Chiefs | CBS |
-| Sun., Nov. 8 | 4:05 p.m. | Texans at Chargers | CBS |
-| Sun., Nov. 8 | 4:25 p.m. | Cardinals at Seahawks | FOX |
-| Sun., Nov. 8 | 4:25 p.m. | Packers at Patriots | FOX |
-| Sun., Nov. 8 | 4:25 p.m. | Raiders at 49ers | FOX |
-| Sun., Nov. 8 | 8:20 p.m. | Buccaneers at Bears | NBC |
-| Mon., Nov. 9 | 8:15 p.m. | Bills at Vikings | ESPN, ABC, ESPN2, NFL Network |
+| Day | Kickoff (ET) | Game | TV | Final |
+|---|---|---|---|---|
+| Thu., Nov. 5 | 8:15 p.m. | Jaguars at Ravens | Prime Video | Jaguars 33-10 |
+| Sun., Nov. 8 | 9:30 a.m. | Bengals vs. Falcons (Madrid) | NFL Network | Bengals 34-17 |
+| Sun., Nov. 8 | 1 p.m. | Browns at Saints | CBS | Saints 23-22 |
+| Sun., Nov. 8 | 1 p.m. | Cowboys at Colts | FOX | Cowboys 27-23 |
+| Sun., Nov. 8 | 1 p.m. | Broncos at Panthers | CBS | Broncos 26-21 |
+| Sun., Nov. 8 | 1 p.m. | Lions at Dolphins | FOX | Lions 19-9 |
+| Sun., Nov. 8 | 1 p.m. | Rams at Commanders | FOX | Rams 20-13 |
+| Sun., Nov. 8 | 1 p.m. | Giants at Eagles | FOX | Giants 19-11 |
+| Sun., Nov. 8 | 1 p.m. | Jets at Chiefs | CBS | Chiefs 35-12 |
+| Sun., Nov. 8 | 4:05 p.m. | Texans at Chargers | CBS | Texans 44-22 |
+| Sun., Nov. 8 | 4:25 p.m. | Cardinals at Seahawks | FOX | Seahawks 17-3 |
+| Sun., Nov. 8 | 4:25 p.m. | Packers at Patriots | FOX | Packers 45-27 |
+| Sun., Nov. 8 | 4:25 p.m. | Raiders at 49ers | FOX | 49ers 38-17 |
+| Sun., Nov. 8 | 8:20 p.m. | Buccaneers at Bears | NBC | Bears 27-24 |
+| Mon., Nov. 9 | 8:15 p.m. | Bills at Vikings | ESPN, ABC, ESPN2, NFL Network | Bills 23-6 |
 
 **On bye:** Steelers, Titans.
 
 ### Week 10: Thu., Nov. 12 to Mon., Nov. 16
 
-| Day | Kickoff (ET) | Game | TV |
-|---|---|---|---|
-| Thu., Nov. 12 | 8:15 p.m. | Commanders at Giants | Prime Video |
-| Sun., Nov. 15 | 9:30 a.m. | Patriots vs. Lions (Munich) | FOX |
-| Sun., Nov. 15 | 1 p.m. | Bills at Jets | CBS |
-| Sun., Nov. 15 | 1 p.m. | Panthers at Saints | FOX |
-| Sun., Nov. 15 | 1 p.m. | Texans at Browns | FOX |
-| Sun., Nov. 15 | 1 p.m. | Jaguars at Titans | FOX |
-| Sun., Nov. 15 | 1 p.m. | Chiefs at Falcons | CBS |
-| Sun., Nov. 15 | 1 p.m. | Dolphins at Colts | CBS |
-| Sun., Nov. 15 | 1 p.m. | Vikings at Packers | FOX |
-| Sun., Nov. 15 | 4:05 p.m. | Rams at Cardinals | CBS |
-| Sun., Nov. 15 | 4:05 p.m. | Seahawks at Raiders | CBS |
-| Sun., Nov. 15 | 4:25 p.m. | 49ers at Cowboys | FOX |
-| Sun., Nov. 15 | 8:20 p.m. | Steelers at Bengals | NBC |
-| Mon., Nov. 16 | 8:15 p.m. | Chargers at Ravens | ESPN, ABC, ESPN2 |
+| Day | Kickoff (ET) | Game | TV | Final |
+|---|---|---|---|---|
+| Thu., Nov. 12 | 8:15 p.m. | Commanders at Giants | Prime Video | Commanders 24-21 |
+| Sun., Nov. 15 | 9:30 a.m. | Patriots vs. Lions (Munich) | FOX | Lions 35-10 |
+| Sun., Nov. 15 | 1 p.m. | Bills at Jets | CBS | Bills 31-12 |
+| Sun., Nov. 15 | 1 p.m. | Panthers at Saints | FOX | Panthers 20-17 |
+| Sun., Nov. 15 | 1 p.m. | Texans at Browns | FOX | Browns 27-24 |
+| Sun., Nov. 15 | 1 p.m. | Jaguars at Titans | FOX | Jaguars 40-23 |
+| Sun., Nov. 15 | 1 p.m. | Chiefs at Falcons | CBS | Chiefs 35-13 |
+| Sun., Nov. 15 | 1 p.m. | Dolphins at Colts | CBS | Colts 24-22 |
+| Sun., Nov. 15 | 1 p.m. | Vikings at Packers | FOX | Vikings 30-10 |
+| Sun., Nov. 15 | 4:05 p.m. | Rams at Cardinals | CBS | Rams 34-6 |
+| Sun., Nov. 15 | 4:05 p.m. | Seahawks at Raiders | CBS | Seahawks 21-13 |
+| Sun., Nov. 15 | 4:25 p.m. | 49ers at Cowboys | FOX | 49ers 46-40 |
+| Sun., Nov. 15 | 8:20 p.m. | Steelers at Bengals | NBC | Bengals 38-18 |
+| Mon., Nov. 16 | 8:15 p.m. | Chargers at Ravens | ESPN, ABC, ESPN2 | Chargers 23-20 |
 
 **On bye:** Bears, Broncos, Eagles, Buccaneers.
 
 ### Week 11: Thu., Nov. 19 to Mon., Nov. 23
 
-| Day | Kickoff (ET) | Game | TV |
-|---|---|---|---|
-| Thu., Nov. 19 | 8:15 p.m. | Colts at Texans | Prime Video |
-| Sun., Nov. 22 | 1 p.m. | Cardinals at Chiefs | CBS |
-| Sun., Nov. 22 | 1 p.m. | Ravens at Panthers | FOX |
-| Sun., Nov. 22 | 1 p.m. | Dolphins at Bills | CBS |
-| Sun., Nov. 22 | 1 p.m. | Saints at Bears | FOX |
-| Sun., Nov. 22 | 1 p.m. | Steelers at Eagles | CBS |
-| Sun., Nov. 22 | 1 p.m. | Buccaneers at Lions | FOX |
-| Sun., Nov. 22 | 1 p.m. | Titans at Cowboys | FOX |
-| Sun., Nov. 22 | 4:05 p.m. | Jets at Chargers | FOX |
-| Sun., Nov. 22 | 4:25 p.m. | Jaguars at Giants | CBS |
-| Sun., Nov. 22 | 4:25 p.m. | Raiders at Broncos | CBS |
-| Sun., Nov. 22 | 8:20 p.m. | Vikings vs. 49ers (Mexico City) | NBC |
-| Mon., Nov. 23 | 8:15 p.m. | Bengals at Commanders | ESPN, ABC, ESPN2 |
+| Day | Kickoff (ET) | Game | TV | Final |
+|---|---|---|---|---|
+| Thu., Nov. 19 | 8:15 p.m. | Colts at Texans | Prime Video | Texans 26-3 |
+| Sun., Nov. 22 | 1 p.m. | Cardinals at Chiefs | CBS | Chiefs 34-7 |
+| Sun., Nov. 22 | 1 p.m. | Ravens at Panthers | FOX | Panthers 35-33 |
+| Sun., Nov. 22 | 1 p.m. | Dolphins at Bills | CBS | Bills 26-9 |
+| Sun., Nov. 22 | 1 p.m. | Saints at Bears | FOX | Bears 21-13 |
+| Sun., Nov. 22 | 1 p.m. | Steelers at Eagles | CBS | Eagles 19-16 |
+| Sun., Nov. 22 | 1 p.m. | Buccaneers at Lions | FOX | Lions 31-21 |
+| Sun., Nov. 22 | 1 p.m. | Titans at Cowboys | FOX | Cowboys 51-30 |
+| Sun., Nov. 22 | 4:05 p.m. | Jets at Chargers | FOX | Jets 27-24 |
+| Sun., Nov. 22 | 4:25 p.m. | Jaguars at Giants | CBS | Giants 23-18 |
+| Sun., Nov. 22 | 4:25 p.m. | Raiders at Broncos | CBS | Broncos 38-24 |
+| Sun., Nov. 22 | 8:20 p.m. | Vikings vs. 49ers (Mexico City) | NBC | 49ers 35-10 |
+| Mon., Nov. 23 | 8:15 p.m. | Bengals at Commanders | ESPN, ABC, ESPN2 | Commanders 22-20 |
 
 **On bye:** Falcons, Browns, Packers, Rams, Patriots, Seahawks.
 
 ### Week 12: Wed., Nov. 25 to Mon., Nov. 30
 
-| Day | Kickoff (ET) | Game | TV |
-|---|---|---|---|
-| Wed., Nov. 25 | 8 p.m. | Packers at Rams | Netflix |
-| Thu., Nov. 26 | 1 p.m. | Bears at Lions | CBS |
-| Thu., Nov. 26 | 4:30 p.m. | Eagles at Cowboys | FOX |
-| Thu., Nov. 26 | 8:20 p.m. | Chiefs at Bills | NBC |
-| Fri., Nov. 27 | 3 p.m. | Broncos at Steelers | Prime Video |
-| Sun., Nov. 29 | 1 p.m. | Falcons at Vikings | FOX |
-| Sun., Nov. 29 | 1 p.m. | Ravens at Texans | CBS |
-| Sun., Nov. 29 | 1 p.m. | Saints at Bengals | CBS |
-| Sun., Nov. 29 | 1 p.m. | Giants at Colts | FOX |
-| Sun., Nov. 29 | 1 p.m. | Jets at Dolphins | CBS |
-| Sun., Nov. 29 | 1 p.m. | Titans at Jaguars | FOX |
-| Sun., Nov. 29 | 4:05 p.m. | Patriots at Chargers | CBS |
-| Sun., Nov. 29 | 4:25 p.m. | Seahawks at 49ers | FOX |
-| Sun., Nov. 29 | 4:25 p.m. | Commanders at Cardinals | FOX |
-| Sun., Nov. 29 | 8:20 p.m. | Raiders at Browns | NBC |
-| Mon., Nov. 30 | 8:15 p.m. | Panthers at Buccaneers | ESPN, ESPN2 |
+| Day | Kickoff (ET) | Game | TV | Final |
+|---|---|---|---|---|
+| Wed., Nov. 25 | 8 p.m. | Packers at Rams | Netflix | Rams 26-13 |
+| Thu., Nov. 26 | 1 p.m. | Bears at Lions | CBS | Bears 39-35 |
+| Thu., Nov. 26 | 4:30 p.m. | Eagles at Cowboys | FOX | Eagles 39-38 |
+| Thu., Nov. 26 | 8:20 p.m. | Chiefs at Bills | NBC | Bills 13-10 |
+| Fri., Nov. 27 | 3 p.m. | Broncos at Steelers | Prime Video | Steelers 27-5 |
+| Sun., Nov. 29 | 1 p.m. | Falcons at Vikings | FOX | Vikings 28-14 |
+| Sun., Nov. 29 | 1 p.m. | Ravens at Texans | CBS | Texans 26-23 |
+| Sun., Nov. 29 | 1 p.m. | Saints at Bengals | CBS | Bengals 19-9 |
+| Sun., Nov. 29 | 1 p.m. | Giants at Colts | FOX | Giants 34-30 |
+| Sun., Nov. 29 | 1 p.m. | Jets at Dolphins | CBS | Jets 23-12 |
+| Sun., Nov. 29 | 1 p.m. | Titans at Jaguars | FOX | Jaguars 37-20 |
+| Sun., Nov. 29 | 4:05 p.m. | Patriots at Chargers | CBS | Patriots 35-10 |
+| Sun., Nov. 29 | 4:25 p.m. | Seahawks at 49ers | FOX | 49ers 20-17 |
+| Sun., Nov. 29 | 4:25 p.m. | Commanders at Cardinals | FOX | Commanders 27-17 |
+| Sun., Nov. 29 | 8:20 p.m. | Raiders at Browns | NBC | Raiders 16-13 |
+| Mon., Nov. 30 | 8:15 p.m. | Panthers at Buccaneers | ESPN, ESPN2 | Panthers 38-20 |
 
 **On bye:** no teams.
 
 ### Week 13: Thu., Dec. 3 to Mon., Dec. 7
 
-| Day | Kickoff (ET) | Game | TV |
-|---|---|---|---|
-| Thu., Dec. 3 | 8:15 p.m. | Chiefs at Rams | Prime Video |
-| Sun., Dec. 6 | 1 p.m. | Bengals at Browns | CBS |
-| Sun., Dec. 6 | 1 p.m. | Lions at Falcons | CBS |
-| Sun., Dec. 6 | 1 p.m. | Packers at Saints | FOX |
-| Sun., Dec. 6 | 1 p.m. | Jaguars at Bears | FOX |
-| Sun., Dec. 6 | 1 p.m. | Chargers at Buccaneers | CBS |
-| Sun., Dec. 6 | 1 p.m. | 49ers at Giants | FOX |
-| Sun., Dec. 6 | 1 p.m. | Commanders at Titans | CBS |
-| Sun., Dec. 6 | 4:05 p.m. | Dolphins at Broncos | FOX |
-| Sun., Dec. 6 | 4:05 p.m. | Eagles at Cardinals | FOX |
-| Sun., Dec. 6 | 4:25 p.m. | Bills at Patriots | CBS |
-| Sun., Dec. 6 | 4:25 p.m. | Panthers at Vikings | CBS |
-| Sun., Dec. 6 | 8:20 p.m. | Texans at Steelers | NBC |
-| Mon., Dec. 7 | 8:15 p.m. | Cowboys at Seahawks | ESPN, ABC, ESPN2 |
+| Day | Kickoff (ET) | Game | TV | Final |
+|---|---|---|---|---|
+| Thu., Dec. 3 | 8:15 p.m. | Chiefs at Rams | Prime Video | Chiefs 17-10 |
+| Sun., Dec. 6 | 1 p.m. | Bengals at Browns | CBS | Browns 27-10 |
+| Sun., Dec. 6 | 1 p.m. | Lions at Falcons | CBS | Lions 20-12 |
+| Sun., Dec. 6 | 1 p.m. | Packers at Saints | FOX | Packers 33-20 |
+| Sun., Dec. 6 | 1 p.m. | Jaguars at Bears | FOX | Bears 27-9 |
+| Sun., Dec. 6 | 1 p.m. | Chargers at Buccaneers | CBS | Buccaneers 20-12 |
+| Sun., Dec. 6 | 1 p.m. | 49ers at Giants | FOX | 49ers 33-23 |
+| Sun., Dec. 6 | 1 p.m. | Commanders at Titans | CBS | Titans 27-20 |
+| Sun., Dec. 6 | 4:05 p.m. | Dolphins at Broncos | FOX | Broncos 41-10 |
+| Sun., Dec. 6 | 4:05 p.m. | Eagles at Cardinals | FOX | Cardinals 39-38 |
+| Sun., Dec. 6 | 4:25 p.m. | Bills at Patriots | CBS | Patriots 26-24 |
+| Sun., Dec. 6 | 4:25 p.m. | Panthers at Vikings | CBS | Vikings 30-17 |
+| Sun., Dec. 6 | 8:20 p.m. | Texans at Steelers | NBC | Steelers 13-10 |
+| Mon., Dec. 7 | 8:15 p.m. | Cowboys at Seahawks | ESPN, ABC, ESPN2 | Seahawks 36-10 |
 
 **On bye:** Ravens, Colts, Raiders, Jets.
 
 ### Week 14: Thu., Dec. 10 to Mon., Dec. 14
 
-| Day | Kickoff (ET) | Game | TV |
-|---|---|---|---|
-| Thu., Dec. 10 | 8:15 p.m. | Vikings at Patriots | Prime Video |
-| Sun., Dec. 13 | 1 p.m. | Falcons at Browns | CBS |
-| Sun., Dec. 13 | 1 p.m. | Bears at Dolphins | CBS |
-| Sun., Dec. 13 | 1 p.m. | Broncos at Jets | CBS |
-| Sun., Dec. 13 | 1 p.m. | Texans at Commanders | CBS |
-| Sun., Dec. 13 | 1 p.m. | Colts at Eagles | FOX |
-| Sun., Dec. 13 | 1 p.m. | Saints at Panthers | CBS |
-| Sun., Dec. 13 | 1 p.m. | Buccaneers at Ravens | FOX |
-| Sun., Dec. 13 | 1 p.m. | Titans at Lions | FOX |
-| Sun., Dec. 13 | 4:05 p.m. | Chargers at Raiders | CBS |
-| Sun., Dec. 13 | 4:25 p.m. | Chiefs at Bengals | FOX |
-| Sun., Dec. 13 | 4:25 p.m. | Rams at 49ers | FOX |
-| Sun., Dec. 13 | 4:25 p.m. | Giants at Seahawks | FOX |
-| Sun., Dec. 13 | 8:20 p.m. | Bills at Packers | NBC |
-| Mon., Dec. 14 | 8:15 p.m. | Steelers at Jaguars | ESPN, ESPN2 |
+| Day | Kickoff (ET) | Game | TV | Final |
+|---|---|---|---|---|
+| Thu., Dec. 10 | 8:15 p.m. | Vikings at Patriots | Prime Video |  |
+| Sun., Dec. 13 | 1 p.m. | Falcons at Browns | CBS |  |
+| Sun., Dec. 13 | 1 p.m. | Bears at Dolphins | CBS |  |
+| Sun., Dec. 13 | 1 p.m. | Broncos at Jets | CBS |  |
+| Sun., Dec. 13 | 1 p.m. | Texans at Commanders | CBS |  |
+| Sun., Dec. 13 | 1 p.m. | Colts at Eagles | FOX |  |
+| Sun., Dec. 13 | 1 p.m. | Chiefs at Bengals | FOX |  |
+| Sun., Dec. 13 | 1 p.m. | Saints at Panthers | CBS |  |
+| Sun., Dec. 13 | 1 p.m. | Buccaneers at Ravens | FOX |  |
+| Sun., Dec. 13 | 1 p.m. | Titans at Lions | FOX |  |
+| Sun., Dec. 13 | 4:05 p.m. | Chargers at Raiders | CBS |  |
+| Sun., Dec. 13 | 4:25 p.m. | Rams at 49ers | FOX |  |
+| Sun., Dec. 13 | 4:25 p.m. | Giants at Seahawks | FOX |  |
+| Sun., Dec. 13 | 8:20 p.m. | Bills at Packers | NBC |  |
+| Mon., Dec. 14 | 8:15 p.m. | Steelers at Jaguars | ESPN, ESPN2 |  |
 
 **On bye:** Cardinals, Cowboys.
 
 ### Week 15: Thu., Dec. 17 to Mon., Dec. 21
 
-| Day | Kickoff (ET) | Game | TV |
-|---|---|---|---|
-| Thu., Dec. 17 | 8:15 p.m. | 49ers at Chargers | Prime Video |
-| Sat., Dec. 19 | 5 p.m. | Seahawks at Eagles | FOX |
-| Sat., Dec. 19 | 8:20 p.m. | Bears at Bills | CBS |
-| Sun., Dec. 20 | 1 p.m. | Falcons at Commanders | FOX |
-| Sun., Dec. 20 | 1 p.m. | Ravens at Steelers | CBS |
-| Sun., Dec. 20 | 1 p.m. | Bengals at Panthers | FOX |
-| Sun., Dec. 20 | 1 p.m. | Browns at Giants | CBS |
-| Sun., Dec. 20 | 1 p.m. | Colts at Titans | CBS |
-| Sun., Dec. 20 | 1 p.m. | Jaguars at Texans | CBS |
-| Sun., Dec. 20 | 1 p.m. | Dolphins at Packers | FOX |
-| Sun., Dec. 20 | 1 p.m. | Saints at Buccaneers | FOX |
-| Sun., Dec. 20 | 4:05 p.m. | Jets at Cardinals | FOX |
-| Sun., Dec. 20 | 4:25 p.m. | Cowboys at Rams | CBS |
-| Sun., Dec. 20 | 4:25 p.m. | Broncos at Raiders | CBS |
-| Sun., Dec. 20 | 8:20 p.m. | Lions at Vikings | NBC |
-| Mon., Dec. 21 | 8:15 p.m. | Patriots at Chiefs | ESPN, ABC, ESPN2 |
+| Day | Kickoff (ET) | Game | TV | Final |
+|---|---|---|---|---|
+| Thu., Dec. 17 | 8:15 p.m. | 49ers at Chargers | Prime Video |  |
+| Sat., Dec. 19 | 5 p.m. | Seahawks at Eagles | FOX |  |
+| Sat., Dec. 19 | 8:20 p.m. | Bears at Bills | CBS |  |
+| Sun., Dec. 20 | 1 p.m. | Falcons at Commanders | FOX |  |
+| Sun., Dec. 20 | 1 p.m. | Ravens at Steelers | CBS |  |
+| Sun., Dec. 20 | 1 p.m. | Bengals at Panthers | FOX |  |
+| Sun., Dec. 20 | 1 p.m. | Browns at Giants | CBS |  |
+| Sun., Dec. 20 | 1 p.m. | Colts at Titans | CBS |  |
+| Sun., Dec. 20 | 1 p.m. | Jaguars at Texans | CBS |  |
+| Sun., Dec. 20 | 1 p.m. | Dolphins at Packers | FOX |  |
+| Sun., Dec. 20 | 1 p.m. | Saints at Buccaneers | FOX |  |
+| Sun., Dec. 20 | 4:05 p.m. | Jets at Cardinals | FOX |  |
+| Sun., Dec. 20 | 4:25 p.m. | Cowboys at Rams | CBS |  |
+| Sun., Dec. 20 | 4:25 p.m. | Broncos at Raiders | CBS |  |
+| Sun., Dec. 20 | 8:20 p.m. | Lions at Vikings | NBC |  |
+| Mon., Dec. 21 | 8:15 p.m. | Patriots at Chiefs | ESPN, ABC, ESPN2 |  |
 
 **On bye:** no teams.
 
 ### Week 16: Thu., Dec. 24 to Mon., Dec. 28
 
-| Day | Kickoff (ET) | Game | TV |
-|---|---|---|---|
-| Thu., Dec. 24 | 8:15 p.m. | Texans at Eagles | Prime Video |
-| Fri., Dec. 25 | 1 p.m. | Packers at Bears | Netflix |
-| Fri., Dec. 25 | 4:30 p.m. | Bills at Broncos | Netflix |
-| Fri., Dec. 25 | 8:15 p.m. | Rams at Seahawks | FOX |
-| Sun., Dec. 27 | 1 p.m. | Cardinals at Saints | FOX |
-| Sun., Dec. 27 | 1 p.m. | Browns at Ravens | CBS |
-| Sun., Dec. 27 | 1 p.m. | Chargers at Dolphins | FOX |
-| Sun., Dec. 27 | 1 p.m. | Patriots at Jets | CBS |
-| Sun., Dec. 27 | 4:05 p.m. | Titans at Raiders | FOX |
-| Sun., Dec. 27 | 4:25 p.m. | 49ers at Chiefs | CBS |
-| Sun., Dec. 27 | 8:20 p.m. | Jaguars at Cowboys | NBC |
-| Mon., Dec. 28 | 8:15 p.m. | Giants at Lions | ESPN |
-| Not set | Not set | Panthers at Steelers | ESPN, ESPN2 |
-| Not set | Not set | Bengals at Colts | Not set |
-| Not set | Not set | Buccaneers at Falcons | Not set |
-| Not set | Not set | Commanders at Vikings | Not set |
+| Day | Kickoff (ET) | Game | TV | Final |
+|---|---|---|---|---|
+| Thu., Dec. 24 | 8:15 p.m. | Texans at Eagles | Prime Video |  |
+| Fri., Dec. 25 | 1 p.m. | Packers at Bears | Netflix |  |
+| Fri., Dec. 25 | 4:30 p.m. | Bills at Broncos | Netflix |  |
+| Fri., Dec. 25 | 8:15 p.m. | Rams at Seahawks | FOX |  |
+| Sun., Dec. 27 | 1 p.m. | Cardinals at Saints | FOX |  |
+| Sun., Dec. 27 | 1 p.m. | Browns at Ravens | CBS |  |
+| Sun., Dec. 27 | 1 p.m. | Chargers at Dolphins | FOX |  |
+| Sun., Dec. 27 | 1 p.m. | Patriots at Jets | CBS |  |
+| Sun., Dec. 27 | 4:05 p.m. | Titans at Raiders | FOX |  |
+| Sun., Dec. 27 | 4:25 p.m. | 49ers at Chiefs | CBS |  |
+| Sun., Dec. 27 | 8:20 p.m. | Jaguars at Cowboys | NBC |  |
+| Mon., Dec. 28 | 8:15 p.m. | Giants at Lions | ESPN |  |
+| Not set | Not set | Panthers at Steelers | ESPN, ESPN2 |  |
+| Not set | Not set | Bengals at Colts | Not set |  |
+| Not set | Not set | Buccaneers at Falcons | Not set |  |
+| Not set | Not set | Commanders at Vikings | Not set |  |
 
 **On bye:** no teams.
 
 ### Week 17: Thu., Dec. 31 to Mon., Jan. 4
 
-| Day | Kickoff (ET) | Game | TV |
-|---|---|---|---|
-| Thu., Dec. 31 | 8:15 p.m. | Ravens at Bengals | Prime Video |
-| Sun., Jan. 3 | 1 p.m. | Bills at Dolphins | CBS |
-| Sun., Jan. 3 | 1 p.m. | Colts at Browns | FOX |
-| Sun., Jan. 3 | 1 p.m. | Vikings at Jets | CBS |
-| Sun., Jan. 3 | 1 p.m. | Saints at Falcons | FOX |
-| Sun., Jan. 3 | 1 p.m. | Giants at Cowboys | FOX |
-| Sun., Jan. 3 | 1 p.m. | Steelers at Titans | CBS |
-| Sun., Jan. 3 | 1 p.m. | Seahawks at Panthers | FOX |
-| Sun., Jan. 3 | 4:05 p.m. | Raiders at Cardinals | CBS |
-| Sun., Jan. 3 | 4:25 p.m. | Lions at Bears | FOX |
-| Sun., Jan. 3 | 8:20 p.m. | Eagles at 49ers | NBC |
-| Mon., Jan. 4 | 8:15 p.m. | Texans at Packers | ESPN, ABC, ESPN2 |
-| Not set | Not set | Broncos at Patriots | Not set |
-| Not set | Not set | Chiefs at Chargers | Not set |
-| Not set | Not set | Rams at Buccaneers | Not set |
-| Not set | Not set | Commanders at Jaguars | Not set |
+| Day | Kickoff (ET) | Game | TV | Final |
+|---|---|---|---|---|
+| Thu., Dec. 31 | 8:15 p.m. | Ravens at Bengals | Prime Video |  |
+| Sun., Jan. 3 | 1 p.m. | Bills at Dolphins | CBS |  |
+| Sun., Jan. 3 | 1 p.m. | Colts at Browns | FOX |  |
+| Sun., Jan. 3 | 1 p.m. | Vikings at Jets | CBS |  |
+| Sun., Jan. 3 | 1 p.m. | Saints at Falcons | FOX |  |
+| Sun., Jan. 3 | 1 p.m. | Giants at Cowboys | FOX |  |
+| Sun., Jan. 3 | 1 p.m. | Steelers at Titans | CBS |  |
+| Sun., Jan. 3 | 1 p.m. | Seahawks at Panthers | FOX |  |
+| Sun., Jan. 3 | 4:05 p.m. | Raiders at Cardinals | CBS |  |
+| Sun., Jan. 3 | 4:25 p.m. | Lions at Bears | FOX |  |
+| Sun., Jan. 3 | 8:20 p.m. | Eagles at 49ers | NBC |  |
+| Mon., Jan. 4 | 8:15 p.m. | Texans at Packers | ESPN, ABC, ESPN2 |  |
+| Not set | Not set | Broncos at Patriots | Not set |  |
+| Not set | Not set | Chiefs at Chargers | Not set |  |
+| Not set | Not set | Rams at Buccaneers | Not set |  |
+| Not set | Not set | Commanders at Jaguars | Not set |  |
 
 **On bye:** no teams.
 
 ### Week 18: Sat., Jan. 9 and Sun., Jan. 10, 2027
 
-| Day | Kickoff (ET) | Game | TV |
-|---|---|---|---|
-| Not set | Not set | Falcons at Panthers | Not set |
-| Not set | Not set | Bears at Vikings | Not set |
-| Not set | Not set | Browns at Bengals | Not set |
-| Not set | Not set | Cowboys at Commanders | Not set |
-| Not set | Not set | Lions at Packers | Not set |
-| Not set | Not set | Jaguars at Colts | Not set |
-| Not set | Not set | Raiders at Chiefs | Not set |
-| Not set | Not set | Chargers at Broncos | Not set |
-| Not set | Not set | Dolphins at Patriots | Not set |
-| Not set | Not set | Jets at Bills | Not set |
-| Not set | Not set | Eagles at Giants | Not set |
-| Not set | Not set | Steelers at Ravens | Not set |
-| Not set | Not set | 49ers at Cardinals | Not set |
-| Not set | Not set | Seahawks at Rams | Not set |
-| Not set | Not set | Buccaneers at Saints | Not set |
-| Not set | Not set | Titans at Texans | Not set |
+| Day | Kickoff (ET) | Game | TV | Final |
+|---|---|---|---|---|
+| Not set | Not set | Falcons at Panthers | Not set |  |
+| Not set | Not set | Bears at Vikings | Not set |  |
+| Not set | Not set | Browns at Bengals | Not set |  |
+| Not set | Not set | Cowboys at Commanders | Not set |  |
+| Not set | Not set | Lions at Packers | Not set |  |
+| Not set | Not set | Jaguars at Colts | Not set |  |
+| Not set | Not set | Raiders at Chiefs | Not set |  |
+| Not set | Not set | Chargers at Broncos | Not set |  |
+| Not set | Not set | Dolphins at Patriots | Not set |  |
+| Not set | Not set | Jets at Bills | Not set |  |
+| Not set | Not set | Eagles at Giants | Not set |  |
+| Not set | Not set | Steelers at Ravens | Not set |  |
+| Not set | Not set | 49ers at Cardinals | Not set |  |
+| Not set | Not set | Seahawks at Rams | Not set |  |
+| Not set | Not set | Buccaneers at Saints | Not set |  |
+| Not set | Not set | Titans at Texans | Not set |  |
 
 **On bye:** no teams.
 
