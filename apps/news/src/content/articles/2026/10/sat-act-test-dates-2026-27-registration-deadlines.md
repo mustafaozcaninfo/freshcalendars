@@ -57,7 +57,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [sat-december-5-2026-test-day-checklist-score-release-december-18, lsat-test-dates-2026-27-registration-deadlines, college-spring-break-2027-dates-universities]
+related: [sat-december-5-2026-test-day-checklist-score-release-december-18, lsat-test-dates-2026-27-registration-deadlines, act-december-12-2026-test-day-checklist-score-release]
 downloads:
   - group: "Test dates printable"
     title: "SAT and ACT Test Dates 2026-27"
