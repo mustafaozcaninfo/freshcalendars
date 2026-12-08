@@ -45,7 +45,7 @@ hero:
   src: ../../../../assets/news/southcentre-mall-holiday-hours-2026/southcentre-mall-holiday-hours-2026.webp
   alt: "Exterior of Southcentre Mall in Calgary with its sign and glass pyramids, a file photo for Southcentre Mall holiday hours 2026"
   caption: "File photo of the Southcentre Mall exterior in Calgary, Alberta; it is not from 2026."
-  credit: "Photo: User:Thivierr / Wikimedia Commons, cropped"
+  credit: "Photo: User:Thivierr / Wikimedia Commons, cropped, edited"
   license:
     name: "CC BY-SA 3.0"
     url: "http://creativecommons.org/licenses/by-sa/3.0/"
@@ -81,6 +81,23 @@ internalLinks:
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
 related: [kingsway-mall-holiday-hours-2026, west-edmonton-mall-holiday-hours-2026, whats-open-christmas-boxing-day-2026-canada-by-province]
+downloads:
+  - group: "Southcentre Mall Holiday Hours 2026 printables"
+    title: "Southcentre Mall Holiday Hours 2026: Dec. 24 to Jan. 1"
+    description: "One-page Southcentre Mall holiday hours card for 2026: Dec. 24, 25 and 26 times, regular hours and space for your store's hours."
+    preview: ../../../../assets/news/southcentre-mall-holiday-hours-2026/southcentre-mall-holiday-hours-2026.png
+    alt: "Printable Southcentre Mall holiday hours 2026 table: Christmas Eve, Christmas Day closed and Boxing Day, with New Year's not yet announced"
+    pdf: "/news/downloads/southcentre-mall-holiday-hours-2026/southcentre-mall-holiday-hours-2026.pdf"
+    png: "/news/downloads/southcentre-mall-holiday-hours-2026/southcentre-mall-holiday-hours-2026.png"
+    pages: 1
+  - group: "Southcentre Mall Holiday Hours 2026 printables"
+    title: "Southcentre Mall Holiday Hours 2026: Dec. 24 to Jan. 1 (A4)"
+    description: "One-page Southcentre Mall holiday hours card for 2026: Dec. 24, 25 and 26 times, regular hours and space for your store's hours. A4 paper."
+    preview: ../../../../assets/news/southcentre-mall-holiday-hours-2026/southcentre-mall-holiday-hours-2026-a4.png
+    alt: "Printable Southcentre Mall holiday hours 2026 table: Christmas Eve, Christmas Day closed and Boxing Day, with New Year's not yet announced, A4"
+    pdf: "/news/downloads/southcentre-mall-holiday-hours-2026/southcentre-mall-holiday-hours-2026-a4.pdf"
+    png: "/news/downloads/southcentre-mall-holiday-hours-2026/southcentre-mall-holiday-hours-2026-a4.png"
+    pages: 1
 draft: false
 ---
 
