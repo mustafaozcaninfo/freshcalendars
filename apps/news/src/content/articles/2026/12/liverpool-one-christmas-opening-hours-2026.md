@@ -118,7 +118,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas-eve/"
     label: "When is Christmas Eve?"
-related: [john-lewis-christmas-opening-hours-2026, trafford-centre-christmas-opening-hours-2026-boxing-day, uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28]
+related: [victoria-square-belfast-christmas-opening-hours-2026, trafford-centre-christmas-opening-hours-2026-boxing-day, uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28]
 downloads:
   - group: "Liverpool One Christmas Hours 2026-27 printables"
     title: "Liverpool One Christmas Hours 2026-27: Dec. 14 to Jan. 1"
