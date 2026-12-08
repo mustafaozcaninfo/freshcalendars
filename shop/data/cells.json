@@ -171,7 +171,7 @@
   },
   {
    "cat": "one-page-per-day-planners",
-   "status": "open",
+   "status": "live",
    "from": "daily-planners",
    "want": 30,
    "min_price": 15,
@@ -187,11 +187,14 @@
     "parent_id": 1,
     "subtitle": "2027 daily planners that give each day its own page, compared by hours printed, page count and size from each listing.",
     "meta_title": "One Page per Day Planners for 2027"
-   }
+   },
+   "cid": 262,
+   "products": 34,
+   "live": "2026-12-08"
   },
   {
    "cat": "letter-size-weekly-planners",
-   "status": "open",
+   "status": "live",
    "from": "weekly-planners",
    "want": 30,
    "min_price": 15,
@@ -207,7 +210,10 @@
     "parent_id": 1,
     "subtitle": "2027 weekly planners in letter size, compared by layout, tabs and date range from each listing.",
     "meta_title": "Weekly Planners, 8.5 x 11 Inch"
-   }
+   },
+   "cid": 263,
+   "products": 56,
+   "live": "2026-12-08"
   },
   {
    "cat": "large-print-planners",
