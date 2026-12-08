@@ -1,13 +1,7 @@
 {
- "generatedAt": "2026-12-07T22:51:25.903Z",
+ "generatedAt": "2026-12-08T09:15:09.596Z",
  "site": "https://freshcalendars.com/",
  "daily": [
-  {
-   "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
-   "Clicks": 3,
-   "Date": "/Date(1754524800000)/",
-   "Impressions": 10154
-  },
   {
    "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
    "Clicks": 1,
@@ -2917,6 +2911,12 @@
    "Clicks": 585,
    "Date": "/Date(1796428800000)/",
    "Impressions": 29473
+  },
+  {
+   "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+   "Clicks": 505,
+   "Date": "/Date(1796515200000)/",
+   "Impressions": 30274
   }
  ],
  "queries": [
@@ -4033,14 +4033,6 @@
    "ctr": 0.018518518518518517
   },
   {
-   "key": "nascar 2027 schedule printable",
-   "clicks": 6,
-   "impressions": 108,
-   "posW": 490,
-   "position": 4.537037037037037,
-   "ctr": 0.05555555555555555
-  },
-  {
    "key": "ny giants 2026 schedule printable",
    "clicks": 1,
    "impressions": 108,
@@ -4217,6 +4209,14 @@
    "ctr": 0.1
   },
   {
+   "key": "nascar 2027 schedule printable",
+   "clicks": 4,
+   "impressions": 79,
+   "posW": 316,
+   "position": 4,
+   "ctr": 0.05063291139240506
+  },
+  {
    "key": "what time does the grey cup start on sunday",
    "clicks": 3,
    "impressions": 77,
@@ -4265,19 +4265,19 @@
    "ctr": 0.013888888888888888
   },
   {
-   "key": "snl 11/14/26",
-   "clicks": 1,
-   "impressions": 69,
-   "posW": 276,
-   "position": 4,
-   "ctr": 0.014492753623188406
-  },
-  {
    "key": "focker in law release",
    "clicks": 1,
    "impressions": 69,
    "posW": 345,
    "position": 5,
+   "ctr": 0.014492753623188406
+  },
+  {
+   "key": "snl 11/14/26",
+   "clicks": 1,
+   "impressions": 69,
+   "posW": 276,
+   "position": 4,
    "ctr": 0.014492753623188406
   },
   {
@@ -4311,6 +4311,14 @@
    "posW": 585,
    "position": 9,
    "ctr": 0.03076923076923077
+  },
+  {
+   "key": "2028 calendar printable free",
+   "clicks": 4,
+   "impressions": 65,
+   "posW": 469,
+   "position": 7.2153846153846155,
+   "ctr": 0.06153846153846154
   },
   {
    "key": "free printable calendar 2026 pdf",
@@ -4361,19 +4369,19 @@
    "ctr": 0.015873015873015872
   },
   {
-   "key": "connections november 26",
-   "clicks": 2,
-   "impressions": 63,
-   "posW": 504,
-   "position": 8,
-   "ctr": 0.031746031746031744
-  },
-  {
    "key": "meijer thanksgiving hours 2026",
    "clicks": 2,
    "impressions": 63,
    "posW": 189,
    "position": 3,
+   "ctr": 0.031746031746031744
+  },
+  {
+   "key": "connections november 26",
+   "clicks": 2,
+   "impressions": 63,
+   "posW": 504,
+   "position": 8,
    "ctr": 0.031746031746031744
   },
   {
@@ -4710,14 +4718,6 @@
    "impressions": 36,
    "posW": 108,
    "position": 3,
-   "ctr": 0.05555555555555555
-  },
-  {
-   "key": "2028 calendar printable free",
-   "clicks": 2,
-   "impressions": 36,
-   "posW": 324,
-   "position": 9,
    "ctr": 0.05555555555555555
   },
   {
@@ -5105,7 +5105,7 @@
    "ctr": 0.21428571428571427
   },
   {
-   "key": "operation shoebox 2026",
+   "key": "tube strike november 26 2026",
    "clicks": 2,
    "impressions": 14,
    "posW": 28,
@@ -5113,7 +5113,7 @@
    "ctr": 0.14285714285714285
   },
   {
-   "key": "tube strike november 26 2026",
+   "key": "operation shoebox 2026",
    "clicks": 2,
    "impressions": 14,
    "posW": 28,
@@ -5137,19 +5137,19 @@
    "ctr": 0.46153846153846156
   },
   {
-   "key": "fresno unified calendar 26-27",
-   "clicks": 3,
-   "impressions": 13,
-   "posW": 13,
-   "position": 1,
-   "ctr": 0.23076923076923078
-  },
-  {
    "key": "veterans day free meals restaurants",
    "clicks": 3,
    "impressions": 13,
    "posW": 39,
    "position": 3,
+   "ctr": 0.23076923076923078
+  },
+  {
+   "key": "fresno unified calendar 26-27",
+   "clicks": 3,
+   "impressions": 13,
+   "posW": 13,
+   "position": 1,
    "ctr": 0.23076923076923078
   },
   {
@@ -5209,19 +5209,19 @@
    "ctr": 0.16666666666666666
   },
   {
-   "key": "santa tracker norad live 2026 schedule",
-   "clicks": 3,
-   "impressions": 11,
-   "posW": 11,
-   "position": 1,
-   "ctr": 0.2727272727272727
-  },
-  {
    "key": "veterans day 2026 worksheets",
    "clicks": 3,
    "impressions": 11,
    "posW": 55,
    "position": 5,
+   "ctr": 0.2727272727272727
+  },
+  {
+   "key": "santa tracker norad live 2026 schedule",
+   "clicks": 3,
+   "impressions": 11,
+   "posW": 11,
+   "position": 1,
    "ctr": 0.2727272727272727
   },
   {
@@ -7390,24 +7390,6 @@
  "crawl": [
   {
    "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
-   "AllOtherCodes": 363,
-   "BlockedByRobotsTxt": 0,
-   "Code2xx": 2976,
-   "Code301": 166,
-   "Code302": 60,
-   "Code4xx": 32,
-   "Code5xx": 3,
-   "ConnectionTimeout": 6,
-   "ContainsMalware": 0,
-   "CrawledPages": 5699,
-   "CrawlErrors": 39,
-   "Date": "/Date(1793923200000)/",
-   "DnsFailures": 0,
-   "InIndex": 3038,
-   "InLinks": 392
-  },
-  {
-   "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
    "AllOtherCodes": 362,
    "BlockedByRobotsTxt": 0,
    "Code2xx": 2976,
@@ -7927,6 +7909,24 @@
    "DnsFailures": 0,
    "InIndex": 6012,
    "InLinks": 669
+  },
+  {
+   "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+   "AllOtherCodes": 1090,
+   "BlockedByRobotsTxt": 263,
+   "Code2xx": 6926,
+   "Code301": 306,
+   "Code302": 58,
+   "Code4xx": 54,
+   "Code5xx": 1,
+   "ConnectionTimeout": 0,
+   "ContainsMalware": 0,
+   "CrawledPages": 10155,
+   "CrawlErrors": 41,
+   "Date": "/Date(1796601600000)/",
+   "DnsFailures": 0,
+   "InIndex": 6214,
+   "InLinks": 712
   }
  ],
  "failed": []
