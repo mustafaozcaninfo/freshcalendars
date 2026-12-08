@@ -78,6 +78,20 @@ The shop earns visits x click rate x earnings per click. The last two barely mov
 5. **Guides are measured like products.** Routine 5 adds to `weekly.md` the clicks per guide by guide type (from the clicks data, by referring page) next to clicks per product by family. A guide type under the journals family's reading for two reviews running is no longer written; the best type gets the two free guide slots a day.
 6. **A product moved into a cell stays in the parent listing too.** Open point for Routine 5 of Dec. 14: `batch.py move` sets one category; change it to post the parent id with the cell id, and put today's 40 moved products back in `digital-wall-calendars`.
 
+## Tests (wave 1 opened Dec. 8, 2026)
+
+What the data of Nov. 24 to Dec. 7 says ChatGPT reads and sells from this shop: 73% of its landings are product pages, 12% categories, 12% guides, so the product page is the unit. Per 100 products it lands most on a dated or countdown product named by a theme or a measured fact (beauty advent 53 sessions in four sampled days, digital calendars 51, themed advent 30 to 40, daily and hourly planners 31 to 33) and never on goods without one (pens, stickers, washi tape, cards, gifts by recipient: 0). The shape that sells is **a theme or a spec plus a dated, countdown or calendar product**.
+
+A cell with `"test": "wave-N"` in `cells.json` tries that shape in a new place with one small category (25 to 30 products). Routine 2 treats it like any cell. Routine 3 writes no guide for a test cell until it passes.
+
+Routine 5 judges a test cell on the first Monday it is seven days live, by clicks per 100 products in those seven days:
+
+- **15 or more: pass.** Add six cells of the same shape at the top of the queue (by theme, size, year or recipient named in listings), write its guide, and mark the cell `"test": "passed"`.
+- **5 to 14: one more week**, no new cells.
+- **Under 5: fail.** Mark it `"test": "failed"`; `prune_now.py` hides its products with no visit at 14 days and Routine 4 merges the category into its parent.
+
+Each review writes the test table in `weekly.md` (cell, products, clicks, per 100, verdict) and opens the next wave: six to twelve new test cells in shapes not tried, chosen from what passed. The target is 10,000 live products reached only through cells that passed or families at 15 or more; do not add volume to reach the number.
+
 ## Christmas push (Dec. 8 to Dec. 25, 2026; the owner's order of Dec. 8)
 
 Until Dec. 25 the daily routines run at double volume. After Dec. 25 this section no longer applies; the weekly review of Dec. 28 deletes it.

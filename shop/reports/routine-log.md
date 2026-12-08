@@ -69,3 +69,9 @@ Newest at the bottom. Each scheduled routine adds a few lines here (shop/ROUTINE
 - Open point, the original in the alternatives page is described from its retailer listing only; Skylight's plan price and start date were not confirmed from the maker's page and are left out. Dragon Touch 5428 says 15 inch in its title and 15.6 in a bullet; the page states the conflict.
 - Catalog read for this run: 672 products (digital calendars and 2027 planners), not the whole shop; `.cache/shop/audit/products-now.json` is that subset.
 - Next run first: guides for the cells Routine 2 opens on Dec. 9 (`appointment-books-15-minute-slots`, `half-hour-hourly-planners`, `one-page-per-day-planners`, `letter-size-weekly-planners`), then two Christmas guides not yet written: digital calendars as a gift for a family with children, 2027 planner gifts by layout.
+
+## 2026-12-08 setup session (19:30 UTC): test wave 1, on the owner's order
+
+- Twelve test cells added to `cells.json` after the four planner cells (`"test": "wave-1"`): large print planners, large print wall calendars, family organizer calendars, character wall calendars, trivia and word-a-day calendars, yearly wall planners, Easter countdown, Valentine's countdown, Ramadan countdown (top-up, id 234), digital photo frames, kids' OK-to-wake clocks, event countdown clocks. Rules: `ROUTINES.md`, Tests.
+- The products routine is started by hand several times tonight (four cells a run, one run at a time) so the wave is live before the morning check of Dec. 9.
+- Character wall calendars and trivia calendars carry `must: 2027` only: read the pick list and drop what is not licensed or not a page-a-day. Photo frames: drop anything that is a digital calendar. OK-to-wake clocks: no sleep outcomes in the text.

@@ -102,21 +102,6 @@
    "products": 57
   },
   {
-   "cat": "10-inch-digital-calendars",
-   "status": "open",
-   "want": 20,
-   "min_price": 15,
-   "belongs": "digital calendars with a 10, 10.1 or 11 inch screen",
-   "must": "\\b1[01](\\.\\d)?\\s?-?(in|inch|\")",
-   "queries": [
-    "10.1 inch digital calendar",
-    "10 inch digital calendar touchscreen",
-    "small digital family calendar desk"
-   ],
-   "cid": 239,
-   "note": "Category exists since Dec. 1 (id 239, 35 live on Dec. 7). Top-up only: no mkcat, no move; stop at 60 live."
-  },
-  {
    "cat": "large-digital-calendars-24-to-32-inch",
    "status": "dropped: duplicates 27-inch-digital-calendars (id 242, 32 live) and 32-inch-digital-calendars (id 243, 18 live)",
    "from": "digital-wall-calendars",
@@ -219,6 +204,266 @@
    }
   },
   {
+   "cat": "large-print-planners",
+   "status": "open",
+   "test": "wave-1",
+   "want": 25,
+   "min_price": 10,
+   "belongs": "2027 planners whose listing says large print, big print or low vision",
+   "must": "large[- ]print|big[- ]print|low[- ]vision|jumbo print",
+   "queries": [
+    "2027 large print planner",
+    "large print weekly planner 2027 seniors",
+    "big print monthly planner 2027 low vision"
+   ],
+   "new": {
+    "title": "Large Print Planners",
+    "parent_id": 1,
+    "subtitle": "2027 planners with large print, compared by type size, page size and layout from each listing.",
+    "meta_title": "Large Print Planners"
+   }
+  },
+  {
+   "cat": "large-print-wall-calendars",
+   "status": "open",
+   "test": "wave-1",
+   "want": 25,
+   "min_price": 8,
+   "belongs": "2027 wall calendars whose listing says large print, big grid or low vision",
+   "must": "large[- ]print|big[- ]print|low[- ]vision|jumbo|big grid|large (grid|block|number)",
+   "queries": [
+    "2027 large print wall calendar",
+    "big grid wall calendar 2027 seniors",
+    "low vision calendar 2027 jumbo numbers"
+   ],
+   "new": {
+    "title": "Large Print Wall Calendars",
+    "parent_id": 18,
+    "subtitle": "2027 wall calendars with large print, compared by grid size, sheet size and paper from each listing.",
+    "meta_title": "Large Print Wall Calendars"
+   }
+  },
+  {
+   "cat": "family-organizer-calendars",
+   "status": "open",
+   "test": "wave-1",
+   "want": 25,
+   "min_price": 8,
+   "belongs": "2027 wall calendars with a column or row per family member (family organizer, mom's calendar)",
+   "must": "family (organi[sz]er|planner|calendar)|mom'?s (family|plan)|(\\b[4-7]\\b|five|six) (column|person|member)",
+   "queries": [
+    "2027 family organizer wall calendar columns",
+    "mom's family calendar 2027",
+    "family planner wall calendar 2027 5 columns"
+   ],
+   "new": {
+    "title": "Family Organizer Calendars",
+    "parent_id": 18,
+    "subtitle": "2027 family wall calendars with a column for each person, compared by columns, sheet size and extras.",
+    "meta_title": "Family Organizer Calendars"
+   }
+  },
+  {
+   "cat": "character-wall-calendars",
+   "status": "open",
+   "test": "wave-1",
+   "want": 30,
+   "min_price": 8,
+   "belongs": "official licensed 2027 wall calendars of a film, show, game or music act (Disney, Pokemon, Star Wars, Bluey, Minecraft and the like)",
+   "must": "2027",
+   "queries": [
+    "2027 wall calendar Disney official",
+    "Pokemon 2027 wall calendar",
+    "Star Wars 2027 calendar official",
+    "Bluey 2027 wall calendar",
+    "Taylor Swift 2027 calendar official",
+    "Minecraft 2027 wall calendar"
+   ],
+   "new": {
+    "title": "Character Wall Calendars",
+    "parent_id": 18,
+    "subtitle": "Official 2027 wall calendars by character and franchise, compared by size, months and what each listing includes.",
+    "meta_title": "Character Wall Calendars"
+   }
+  },
+  {
+   "cat": "trivia-and-word-daily-calendars",
+   "status": "open",
+   "test": "wave-1",
+   "want": 25,
+   "min_price": 8,
+   "belongs": "2027 page-a-day desk calendars of trivia, words, puzzles, jokes or facts",
+   "must": "2027",
+   "queries": [
+    "2027 page a day calendar trivia",
+    "word of the day calendar 2027",
+    "2027 daily desk calendar crossword sudoku puzzle",
+    "2027 day to day calendar jokes facts"
+   ],
+   "new": {
+    "title": "Trivia and Word-a-Day Calendars",
+    "parent_id": 18,
+    "subtitle": "2027 page-a-day calendars of trivia, words and puzzles, compared by subject, size and number of pages.",
+    "meta_title": "Trivia and Word-a-Day Calendars"
+   }
+  },
+  {
+   "cat": "yearly-wall-planners",
+   "status": "open",
+   "test": "wave-1",
+   "want": 25,
+   "min_price": 8,
+   "belongs": "2027 full-year wall planners that show 12 months on one sheet",
+   "must": "(year|annual|yearly|12[- ]month).{0,40}(wall|planner|at a glance)|year at a glance",
+   "queries": [
+    "2027 yearly wall planner large",
+    "2027 year at a glance wall calendar laminated",
+    "2027 annual wall planner dry erase 12 month"
+   ],
+   "new": {
+    "title": "Yearly Wall Planners",
+    "parent_id": 18,
+    "subtitle": "2027 full-year wall planners, compared by sheet size, finish and layout from each listing.",
+    "meta_title": "Yearly Wall Planners"
+   }
+  },
+  {
+   "cat": "easter-countdown-calendars",
+   "status": "open",
+   "test": "wave-1",
+   "want": 25,
+   "min_price": 8,
+   "belongs": "Easter countdown or Easter advent calendars with a door, bag or egg per day",
+   "must": "easter",
+   "queries": [
+    "Easter countdown calendar 2027",
+    "Easter advent calendar for kids",
+    "Easter countdown calendar eggs fillable",
+    "12 days of Easter calendar toys"
+   ],
+   "new": {
+    "title": "Easter Countdown Calendars",
+    "parent_id": 65,
+    "subtitle": "Easter countdown calendars, compared by number of days, what is inside and age range.",
+    "meta_title": "Easter Countdown Calendars"
+   }
+  },
+  {
+   "cat": "valentines-countdown-calendars",
+   "status": "open",
+   "test": "wave-1",
+   "want": 25,
+   "min_price": 8,
+   "belongs": "Valentine's Day countdown or advent calendars",
+   "must": "valentine",
+   "queries": [
+    "Valentine's Day advent calendar 2027",
+    "Valentines countdown calendar for kids",
+    "14 days of Valentine countdown calendar",
+    "Valentine advent calendar for him her"
+   ],
+   "new": {
+    "title": "Valentine's Day Countdown Calendars",
+    "parent_id": 65,
+    "subtitle": "Valentine's Day countdown calendars, compared by number of days, what is inside and who it is for.",
+    "meta_title": "Valentine's Day Countdown Calendars"
+   }
+  },
+  {
+   "cat": "ramadan-countdown-calendars",
+   "status": "open",
+   "test": "wave-1",
+   "want": 25,
+   "min_price": 8,
+   "belongs": "Ramadan and Eid countdown calendars",
+   "must": "ramadan|eid",
+   "queries": [
+    "Ramadan countdown calendar 2027",
+    "Ramadan advent calendar for kids",
+    "Ramadan calendar wooden 30 days",
+    "Eid countdown calendar"
+   ],
+   "cid": 234,
+   "note": "Category exists: top-up only, no mkcat, no move."
+  },
+  {
+   "cat": "digital-photo-frames",
+   "status": "open",
+   "test": "wave-1",
+   "want": 30,
+   "min_price": 35,
+   "belongs": "Wi-Fi digital photo frames (a screen that shows photos sent from a phone); not digital calendars",
+   "must": "(digital|wi-?fi|smart).{0,30}(photo|picture) frame|frameo",
+   "queries": [
+    "digital photo frame wifi 10 inch",
+    "digital picture frame 15 inch wifi no subscription",
+    "frameo digital photo frame touchscreen",
+    "digital photo frame for grandparents"
+   ],
+   "new": {
+    "title": "Digital Photo Frames",
+    "parent_id": 128,
+    "subtitle": "Wi-Fi digital photo frames, compared by screen size, resolution, storage and app from each listing.",
+    "meta_title": "Digital Photo Frames"
+   }
+  },
+  {
+   "cat": "kids-ok-to-wake-clocks",
+   "status": "open",
+   "test": "wave-1",
+   "want": 25,
+   "min_price": 15,
+   "belongs": "children's clocks that change color or show a light at a set time (ok to wake, toddler clock); describe what the listing says the clock does, no sleep outcomes",
+   "must": "ok[- ]to[- ]wake|toddler (clock|alarm)|(sleep|wake) train|time[- ]to[- ]wake|stay[- ]in[- ]bed",
+   "queries": [
+    "ok to wake clock for kids",
+    "toddler alarm clock night light",
+    "kids sleep training clock"
+   ],
+   "new": {
+    "title": "Kids' OK-to-Wake Clocks",
+    "parent_id": 128,
+    "subtitle": "Children's OK-to-wake clocks, compared by light colors, sounds, power and controls from each listing.",
+    "meta_title": "Kids' OK-to-Wake Clocks"
+   }
+  },
+  {
+   "cat": "event-countdown-clocks",
+   "status": "open",
+   "test": "wave-1",
+   "want": 25,
+   "min_price": 10,
+   "belongs": "digital countdown clocks and timers that count days to a set date (retirement, wedding, vacation, baby)",
+   "must": "(count ?down|days until|day counter).{0,60}(clock|timer|days)|retirement (clock|countdown)",
+   "queries": [
+    "digital countdown clock days until",
+    "retirement countdown clock",
+    "wedding countdown timer days",
+    "countdown timer 999 days LED"
+   ],
+   "new": {
+    "title": "Event Countdown Clocks",
+    "parent_id": 128,
+    "subtitle": "Countdown clocks that count the days to a date, compared by display, days counted and power.",
+    "meta_title": "Event Countdown Clocks"
+   }
+  },
+  {
+   "cat": "10-inch-digital-calendars",
+   "status": "open",
+   "want": 20,
+   "min_price": 15,
+   "belongs": "digital calendars with a 10, 10.1 or 11 inch screen",
+   "must": "\\b1[01](\\.\\d)?\\s?-?(in|inch|\")",
+   "queries": [
+    "10.1 inch digital calendar",
+    "10 inch digital calendar touchscreen",
+    "small digital family calendar desk"
+   ],
+   "cid": 239,
+   "note": "Category exists since Dec. 1 (id 239, 35 live on Dec. 7). Top-up only: no mkcat, no move; stop at 60 live."
+  },
+  {
    "cat": "a5-weekly-planners",
    "status": "open",
    "from": "weekly-planners",
@@ -318,5 +563,6 @@
    }
   }
  ],
- "push": "Christmas push Dec. 8 to 25, 2026: four cells a day (shop/ROUTINES.md)"
+ "push": "Christmas push Dec. 8 to 25, 2026: four cells a day (shop/ROUTINES.md)",
+ "tests": "Test wave 1 (Dec. 8, 2026): cells with \"test\": \"wave-1\" open one small category each in a product shape not yet tried. Judged by Routine 5 seven days after going live (shop/ROUTINES.md, Tests)."
 }
