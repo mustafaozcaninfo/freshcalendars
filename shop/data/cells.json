@@ -3,6 +3,44 @@
  "pace": "full",
  "cells": [
   {
+   "cat": "15-inch-digital-calendars-no-subscription",
+   "status": "open",
+   "from": "digital-wall-calendars",
+   "want": 15,
+   "min_price": 40,
+   "belongs": "digital calendars with a 15, 15.6 or 16 inch screen whose listing says no subscription or no monthly fee",
+   "must": "(?=.*\\b1[56](\\.\\d)?\\s?-?(in|inch|\"))(?=.*(no subscription|subscription[- ]free|no monthly fee|without subscription))",
+   "queries": [
+    "15.6 inch digital calendar no subscription",
+    "15 inch digital wall calendar no monthly fee",
+    "16 inch digital family calendar no subscription touchscreen",
+    "15.6 inch smart calendar subscription free chore chart"
+   ],
+   "note": "Splits the 15 inch category (id 240, 100 live, over the 60 a crawler sees). About 39 live products match on Dec. 8; with the moved ones the cell must stay at 60 or under.",
+   "new": {
+    "title": "15 Inch Digital Calendars With No Subscription",
+    "parent_id": 129,
+    "subtitle": "Digital wall calendars with a 15 to 16 inch screen whose listings state no subscription, compared by sync, storage and mount.",
+    "meta_title": "15 Inch Digital Calendars With No Subscription"
+   }
+  },
+  {
+   "cat": "27-inch-digital-calendars",
+   "status": "open",
+   "cid": 242,
+   "want": 25,
+   "min_price": 60,
+   "belongs": "digital calendars and family planners with a 24 to 27 inch screen",
+   "must": "\\b2[4-7](\\.\\d)?\\s?-?(in|inch|\")",
+   "queries": [
+    "27 inch digital calendar",
+    "24 inch digital wall calendar family",
+    "27 inch smart calendar touchscreen chore chart",
+    "25 inch digital calendar planner"
+   ],
+   "note": "Category exists since Dec. 1 (id 242, 32 live on Dec. 7). Top-up only: no mkcat, no move; stop at 60 live."
+  },
+  {
    "cat": "32-inch-digital-calendars",
    "status": "open",
    "cid": 243,
@@ -270,5 +308,6 @@
     "meta_title": "Pocket Planners for 2027"
    }
   }
- ]
+ ],
+ "push": "Christmas push Dec. 8 to 25, 2026: four cells a day (shop/ROUTINES.md)"
 }

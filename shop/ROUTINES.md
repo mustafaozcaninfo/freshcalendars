@@ -67,6 +67,18 @@ Pace: 40 to 70 new products a day (PLAYBOOK 2: 300 to 400 a week) while the week
 4. Write `shop/reports/weekly.md`: the four readings, green or red, the three best and three worst cells, what the routines will do differently this week, and anything only the owner can decide (score approvals waiting, an Associates order report, a platform setting). Set `"pace"` in `cells.json` to `full` or `half`.
 5. Seasons: four weeks before a dated season (New Year planners in December, academic planners from May, advent from September), put that season's cells at the top of the queue. A season's cells are judged on their own season.
 
+## Christmas push (Dec. 8 to Dec. 25, 2026; the owner's order of Dec. 8)
+
+Until Dec. 25 the daily routines run at double volume. After Dec. 25 this section no longer applies; the weekly review of Dec. 28 deletes it.
+
+Why these families: the Amazon order report the owner sent on Dec. 8 showed that orders follow clicks across the whole catalog (most ordered items are not the product that was clicked), so the measure that pays is clicks per product. That is highest for digital calendars, then planners (hourly, daily, weekly); gifts, clocks and journals sit far below. The report's figures stay out of git.
+
+- **Routine 2: four cells a day instead of two** (80 to 140 new products). Take the cells in queue order. Finish and publish two cells completely (steps 1 to 10) before starting the next two, so a run that is cut short leaves nothing half-live. Stop starting new cells six hours into the run.
+- **Queue refill (step 11) during the push**, in this order: digital calendars by a second fact (subscription terms, touchscreen, chore chart, mount) while a size category is over 60; 2027-dated planners by layout, page size and slot length; 2027 wall and desk calendars by size and grid only if `reports/daily.md` shows the calendars family at 15 or more clicks per 100 products. No new gift cells: the gift pages of Dec. 6 are at 11 clicks per 100 products, and they are judged on Dec. 20.
+- **Routine 3: four guides a day instead of two.** Two for the cells that went live (as written above). Two Christmas guides from the families that earn clicks, until Dec. 20 only: digital calendars as a gift (by recipient: parents, grandparents, a family with children; by screen size; with no subscription), 2027 planners as a gift (by price band, by layout), built from live products that are in stock. After Dec. 20 those two slots go to New Year guides (2027 planner by layout, by page size, by start month). No delivery promise and no "arrives before Christmas" anywhere; prices only in the dated table.
+- **Routine 1:** repair up to ten guides a day instead of six, non-advent first.
+- The weekly gate still rules: if the Dec. 14 or Dec. 21 review reads red, the push drops to the normal pace.
+
 ## Schedule (UTC; the tasks are in the owner's Claude account, "Scheduled")
 
 | Routine | When | Name |
