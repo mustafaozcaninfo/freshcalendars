@@ -1,0 +1,95 @@
+{
+"products": {
+"10834": {
+"asin": "B0HP12D3XD",
+"cat": "15-inch-digital-calendars-no-subscription",
+"slug": "emokili-15-6-inch-digital-calendar-no-subscription-fee-32gb"
+},
+"11357": {
+"asin": "B0HKWCJ4XG",
+"cat": "15-inch-digital-calendars-no-subscription",
+"slug": "airsmil-15-6-inch-digital-calendar-chore-chart-no-subscription"
+},
+"11358": {
+"asin": "B0GTV4F5PZ",
+"cat": "15-inch-digital-calendars-no-subscription",
+"slug": "mscmpova-15-6-inch-digital-calendar-1920x1080-ips-no-subscription"
+},
+"11359": {
+"asin": "B0GTYT3V8D",
+"cat": "15-inch-digital-calendars-no-subscription",
+"slug": "fwujwa-15-6-inch-digital-calendar-subscription-free-voice-input"
+},
+"11360": {
+"asin": "B0HLL198CH",
+"cat": "15-inch-digital-calendars-no-subscription",
+"slug": "hoocen-15-6-inch-magnetic-digital-calendar-no-subscription"
+},
+"11361": {
+"asin": "B0HKFDDFFB",
+"cat": "27-inch-digital-calendars",
+"slug": "vejld-27-inch-digital-calendar-full-hd-touchscreen-chore-chart"
+},
+"11362": {
+"asin": "B0FRF2V95C",
+"cat": "27-inch-digital-calendars",
+"slug": "dragon-touch-27-inch-digital-calendar-no-subscription-32gb"
+},
+"11363": {
+"asin": "B0HKV6JBWR",
+"cat": "27-inch-digital-calendars",
+"slug": "cypid-27-inch-digital-calendar-1920x1080-ips-32gb-wall-mount"
+},
+"11364": {
+"asin": "B0FSNRV3GK",
+"cat": "27-inch-digital-calendars",
+"slug": "skylight-calendar-max-27-inch-digital-calendar-chore-chart"
+},
+"11365": {
+"asin": "B0FGTYZ948",
+"cat": "27-inch-digital-calendars",
+"slug": "apolosign-27-inch-digital-calendar-no-subscription-android-mode"
+},
+"11366": {
+"asin": "B0H6MPTHB6",
+"cat": "27-inch-digital-calendars",
+"slug": "fullja-27-inch-digital-calendar-whiteboard-32gb-no-subscription"
+},
+"11367": {
+"asin": "B0HGLFHPL1",
+"cat": "27-inch-digital-calendars",
+"slug": "nethgrow-27-inch-digital-calendar-whiteboard-no-subscription"
+},
+"11370": {
+"asin": "B0H2DYW7TV",
+"cat": "27-inch-digital-calendars",
+"slug": "jav-25-inch-portable-digital-calendar-with-camera-no-subscription"
+},
+"11372": {
+"asin": "B0HJZ37WLG",
+"cat": "15-inch-digital-calendars-no-subscription",
+"slug": "mjlqn-15-6-inch-digital-calendar-wood-grain-no-subscription"
+},
+"11373": {
+"asin": "B0HHH4BBVY",
+"cat": "15-inch-digital-calendars-no-subscription",
+"slug": "cryonavis-15-6-inch-digital-calendar-no-subscription-fee-ai-import"
+},
+"11374": {
+"asin": "B0FRXJWKP3",
+"cat": "15-inch-digital-calendars-no-subscription",
+"slug": "westsee-15-6-inch-digital-calendar-no-subscription-touch-screen"
+},
+"11375": {
+"asin": "B0FBVZG972",
+"cat": "27-inch-digital-calendars",
+"slug": "bsimb-27-inch-digital-family-calendar-no-subscription-fees"
+}
+},
+"published_at": "2026-12-08T05:36Z",
+"rejected": {
+"11368": "near copy of 11366: same maker FULLJA, same 27 inch whiteboard calendar, differing only in color (white instead of black)",
+"11369": "near copy of 11367: same maker Nethgrow, same 27 inch whiteboard calendar, differing only in color; its size field says 32GB and its bullet says 64GB",
+"11371": "near copy of 11362: same maker Dragon Touch, same 27 inch model TM27 calendar, differing only in color (black instead of white)"
+}
+}
