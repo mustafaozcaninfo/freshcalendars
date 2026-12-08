@@ -1,0 +1,7 @@
+[
+  { "date": "2026-12-24", "label": "The Oracle Reading closes at 5pm on Christmas Eve" },
+  { "date": "2026-12-25", "label": "The Oracle Reading closed on Christmas Day" },
+  { "date": "2026-12-26", "label": "The Oracle Reading open 9am to 7pm on Boxing Day" },
+  { "date": "2026-12-31", "label": "The Oracle Reading closes at 5pm on New Year's Eve" },
+  { "date": "2027-01-01", "label": "The Oracle Reading opens 11am to 5pm on New Year's Day" }
+]
