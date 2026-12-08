@@ -3,7 +3,7 @@ title: "New on Hulu December 2026: Only Murders Season 6 on Dec. 8"
 description: "Only Murders in the Building season 6 opens on Hulu Tue., Dec. 8, Disney says. Every Hulu title by day for December 2026, with a free printable."
 type: news
 publishedAt: "2026-11-20T06:20:00-05:00"
-updatedAt: "2026-11-20T06:20:00-05:00"
+updatedAt: "2026-12-07T19:30:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["new on Hulu December 2026", "Hulu December 2026", "Only Murders in the Building season 6 release date", "what's coming to Hulu in December"]
@@ -44,7 +44,7 @@ assets:
         - { date: "2026-12-28", title: "Teen Titans Go! (Season 9)", platforms: ["Series or special"], src: 1, quote: ["Monday, December 28", "Teen Titans Go! (Season 9)"] }
         - { date: "2026-12-31", title: "Duck Dynasty: FlashQuack (Season 1)", platforms: ["Series or special"], src: 1, quote: ["Thursday, December 31", "Duck Dynasty: FlashQuack (Season 1)"] }
       unconfirmed:
-        - { label: "Raising Chelsea (Season 2)", why: "Disney lists it under Coming in December with no date" }
+        - { label: "Raising Chelsea (Season 2)", why: "Disney's US post has no date; Disney UK press dates it Thu., Dec. 10, with no US date posted" }
     description: "Two-page Hulu December 2026 watch list with 21 dated titles from Disney's list, from Phony on Dec. 1 to Duck Dynasty: FlashQuack on Dec. 31. Free to print."
     alt: "Printable Hulu December 2026 watch list with 21 Hulu titles on their release dates and boxes to tick"
 hero:
@@ -62,7 +62,7 @@ summary:
   - "Disney's post of Nov. 19, 2026 puts a two-episode premiere of Only Murders in the Building season 6, a Hulu Original, on Tuesday, Dec. 8."
   - "Counting the post, 77 Hulu rows have a date, not counting podcast episodes, and 18 of them are films added on Tuesday, Dec. 1."
   - "Finales are listed for Phony (Dec. 1), All's Fair and Rivals (Dec. 2), The Kardashians (Dec. 10) and Tokyo Revengers (Dec. 25); Dance Moms: A New Era season 3 premieres Dec. 3."
-  - "Raising Chelsea season 2 is listed as coming in December with no date."
+  - "Raising Chelsea season 2 is listed as coming in December with no date in Disney's US post; Disney's UK press site dates its premiere Thu., Dec. 10, 2026, and Hulu's US page has no US date."
 faq:
   - q: "When does Only Murders in the Building season 6 come out on Hulu?"
     a: "Disney lists a two-episode premiere on Tuesday, Dec. 8, 2026, and the post gives no release time. The three Tuesdays after it, Dec. 15, 22 and 29, are listed under the title Only Murders in London (Season 6), which the post does not explain."
@@ -71,7 +71,7 @@ faq:
   - q: "Does Hulu have Home Alone movies in December 2026?"
     a: "Yes. Disney lists Home Alone 2: Lost in New York, Home Alone 3, Home Alone 4, Home Alone: The Holiday Heist and Home Sweet Home Alone on Hulu from Tuesday, Dec. 1."
   - q: "When does Raising Chelsea season 2 come to Hulu?"
-    a: "The date is not yet announced. Disney lists it under Coming in December."
+    a: "Disney's UK press site dates the season 2 premiere Thursday, Dec. 10, 2026, and calls it a Hulu Original series from the UK. Disney's US post of Nov. 19 still lists it under Coming in December with no date, so a US date is not yet announced."
   - q: "Can the December 2026 Hulu dates change?"
     a: "Yes. Hulu and Disney can update the list, so confirm a date on Hulu before you plan around it."
 sources:
@@ -79,6 +79,10 @@ sources:
     url: "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
     publisher: "Disney+ Press"
     date: "2026-11-19"
+  - title: "Jamie Laing and Sophie Habboo are back for another chapter. Disney+ unveils official trailer for season two of Hulu Original 'Raising Chelsea', premiering 10 December"
+    url: "https://press.disney.co.uk/news/jamie-laing-and-sophie-habboo-are-back-for-another-chapter-disney-unveils-official-trailer-for-season-two-of-hulu-original-raising-chelsea-premiering-10-december"
+    publisher: "Disney UK Press"
+    date: "2026-12-07"
   - title: "Disney+ welcome page (plans and prices)"
     url: "https://www.disneyplus.com/welcome"
     publisher: "Disney+"
@@ -103,7 +107,7 @@ draft: false
 
 **Only Murders in the Building season 6, a Hulu Original, opens with two episodes on Tuesday, Dec. 8, 2026, according to Disney's "Next on Disney+ and Hulu: December 2026" post of Nov. 19.** The day-by-day table below lists every dated Hulu title in that post, and a free printable watch list follows at the end.
 
-Hulu and Disney can update the list, so confirm a date on Hulu before you plan a watch night. Raising Chelsea season 2 is the one Hulu title listed for December without a date.
+Hulu and Disney can update the list, so confirm a date on Hulu before you plan a watch night. Raising Chelsea season 2 is the one Hulu title in that post without a date. Disney's UK press site, on Dec. 7, dated the season 2 premiere Thursday, Dec. 10; Hulu's US page has not posted a US date.
 
 ## Which Hulu seasons and finales are dated in December 2026?
 
@@ -122,7 +126,7 @@ These are the premieres and endings the post marks with "Premiere" or "Finale" f
 
 ## What is new on Hulu each day in December 2026?
 
-The table follows the Disney post for each date and keeps its titles, years and labels. It covers rows tagged "Hulu" or "Disney+ and Hulu," and leaves out Disney+-only rows and podcast episodes. Five dates have no row beyond podcasts: Dec. 13, 16, 19, 20 and 24. American Broadcasting Company (ABC) shows are marked as the post marks them. Titles keep the post's spelling, including the Country Music Association (CMA) in CMA Country Christmas and deoxyribonucleic acid (DNA) in The Jesus Strand: A Search for DNA.
+The table follows the Disney US post for each date, with one labeled exception (Raising Chelsea on Dec. 10, from Disney UK press), and keeps its titles, years and labels. It covers rows tagged "Hulu" or "Disney+ and Hulu," and leaves out Disney+-only rows and podcast episodes. Five dates have no row beyond podcasts: Dec. 13, 16, 19, 20 and 24. American Broadcasting Company (ABC) shows are marked as the post marks them. Titles keep the post's spelling, including the Country Music Association (CMA) in CMA Country Christmas and deoxyribonucleic acid (DNA) in The Jesus Strand: A Search for DNA.
 
 | Day and date | Hulu series, premieres and finales | Films and specials |
 |---|---|---|
@@ -135,7 +139,7 @@ The table follows the Disney post for each date and keeps its titles, years and 
 | Monday, Dec. 7 | America's Funniest Home Videos (Season 37) (ABC), new episode | Becoming Led Zeppelin (2025); Bob's Burgers: On the Fort Day of Christmas, holiday short premiere |
 | Tuesday, Dec. 8 | Only Murders in the Building (Season 6) (Hulu Original), two-episode premiere | None |
 | Wednesday, Dec. 9 | Merry Berry Love (Season 1) (Hulu Original), new episode; Style Wars (Season 1) (Hulu Original), finale episodes | 2026 Rock & Roll Hall of Fame Induction Ceremony |
-| Thursday, Dec. 10 | Abbott Elementary (Season 6) (ABC), new episode; The Kardashians (Season 8), finale episode; Scrubs (Season 2) (ABC), finale episode | None |
+| Thursday, Dec. 10 | Abbott Elementary (Season 6) (ABC), new episode; The Kardashians (Season 8), finale episode; Scrubs (Season 2) (ABC), finale episode; Raising Chelsea (Season 2), premiere per Disney UK press site, not in the US post | None |
 | Friday, Dec. 11 | Tokyo Revengers: War of the Three Titans Arc (Hulu Original), new episode; Percy Jackson and the Olympians (Season 3), finale episodes; 'Can You Hide...Shaq?' (ESPN Original), new episodes; Press Your Luck (Season 7) (ABC), holiday special episode | Just Play Dead (2026) |
 | Saturday, Dec. 12 | Celebrity Wheel of Fortune (Season 7) (ABC), new episode | None |
 | Monday, Dec. 14 | America's Funniest Home Videos (Season 37) (ABC), new episode | None |
@@ -152,7 +156,7 @@ The table follows the Disney post for each date and keeps its titles, years and 
 | Tuesday, Dec. 29 | Only Murders in London (Season 6) (Hulu Original), new episode | None |
 | Wednesday, Dec. 30 | Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw (Season 1) (Disney+ Original), new episode; Lilas Dreams & Memories (Season 1) (Disney+ Original), premiere | None |
 | Thursday, Dec. 31 | Duck Dynasty: FlashQuack (Season 1) | The Year: 2026 (ABC), annual special premiere |
-| Coming in December | Raising Chelsea (Season 2), no date | None |
+| Coming in December | Raising Chelsea (Season 2), no date in the US post (Disney UK press dates it Dec. 10, see above) | None |
 
 ## How many Hulu titles does Disney date for December 2026?
 
@@ -183,8 +187,8 @@ The Disney+ welcome page, checked Nov. 20, 2026, lists the Disney+ and Hulu bund
 
 ## Print the Hulu December 2026 watch list
 
-The two-page printable lists 21 dated Hulu titles from the post on their dates, from Phony on Dec. 1 to Duck Dynasty: FlashQuack on Dec. 31, with a box to tick for each, and marks each one as a Hulu Original, a series or special, or a film (labeled "Film"). Raising Chelsea season 2 is printed as "date not yet announced." Pair it with a [December 2026 calendar](/december-calendars.html), or use the [printable weekly calendar](/printable-weekly-calendar.html) to plan each watch night. For November titles, see the [Hulu November 2026 list](/news/new-on-hulu-november-2026-release-dates/).
+The two-page printable lists 21 dated Hulu titles from the post on their dates, from Phony on Dec. 1 to Duck Dynasty: FlashQuack on Dec. 31, with a box to tick for each, and marks each one as a Hulu Original, a series or special, or a film (labeled "Film"). Raising Chelsea season 2 is printed as undated, with a note that Disney UK press dates it Dec. 10. Pair it with a [December 2026 calendar](/december-calendars.html), or use the [printable weekly calendar](/printable-weekly-calendar.html) to plan each watch night. For November titles, see the [Hulu November 2026 list](/news/new-on-hulu-november-2026-release-dates/).
 
 ## Where the Hulu December 2026 dates come from
 
-Every date comes from Disney's post of Nov. 19, 2026, and the prices from the Disney+ welcome page of Nov. 20. If Disney changes a date, this story, the tables and the printable change together.
+Every date comes from Disney's post of Nov. 19, 2026, except the Raising Chelsea season 2 premiere, which comes from Disney UK press of Dec. 7, 2026. The prices come from the Disney+ welcome page of Nov. 20. If Disney changes a date, this story, the tables and the printable change together.
