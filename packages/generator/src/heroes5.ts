@@ -861,6 +861,12 @@ export const PUZZLE_HEROES: [string, string, string, string, string, string, str
   ["nyt-spelling-bee-hints-answers-december-19-2026", "bee", "#1c1917", "#93c5fd", "Spelling Bee · Sat., Dec. 19, 2026", "Spelling Bee hints", "Hint grid and two-letter list first, the word list at the end.", "nyt-bee-december-19-a"],
   ["nyt-letter-boxed-answer-hints-december-12-2026", "letterboxed", "#1a2a3d", "#86efac", "Letter Boxed · Sat., Dec. 12, 2026", "Letter Boxed hints", "Starting letters and word lengths first, the answer at the end.", "nyt-letter-boxed-december-12-a"],
   ["nyt-letter-boxed-answer-hints-december-13-2026", "letterboxed", "#3d1f1a", "#f9a8d4", "Letter Boxed · Sun., Dec. 13, 2026", "Letter Boxed hints", "Starting letters and word lengths first, the answer at the end.", "nyt-letter-boxed-december-13-a"],
+  ["contexto-answer-hints-december-13-2026-1547", "contexto", "#1f0f2a", "#fdba74", "Contexto #1547 · Sun., Dec. 13, 2026", "Contexto hints", "Close words and hints first, the secret word only at the end.", "contexto-december-13-a"],
+  ["wordle-hint-answer-today-december-20-2026-2010", "wordle", "#121213", "#a5f3fc", "Wordle #2010 · Sun., Dec. 20, 2026", "Wordle hints today", "Clues from gentle to strong, the answer only at the end.", "wordle-december-20-a"],
+  ["nyt-connections-hints-answers-december-20-2026-1288", "connections", "#1e1a3a", "#86efac", "Connections #1288 · Sun., Dec. 20, 2026", "Connections hints", "Two hints for every group first, answers only at the end.", "nyt-connections-december-20-a"],
+  ["nyt-strands-hints-answers-december-20-2026-1022", "strands", "#0f2f3a", "#fdba74", "Strands #1022 · Sun., Dec. 20, 2026", "Strands hints today", "Spangram and theme-word hints first, answers at the end.", "nyt-strands-december-20-a"],
+  ["nyt-pips-hints-answers-december-20-2026", "pips", "#1e293b", "#fde68a", "Pips · Sun., Dec. 20, 2026", "Pips hints today", "Hints for Easy, Medium and Hard, placements at the end.", "nyt-pips-december-20-a"],
+  ["nyt-spelling-bee-hints-answers-december-20-2026", "bee", "#1c1917", "#f9a8d4", "Spelling Bee · Sun., Dec. 20, 2026", "Spelling Bee hints", "Hint grid and two-letter list first, the word list at the end.", "nyt-bee-december-20-a"],
 ];
 
 export async function buildHeroes5(only?: string): Promise<void> {
