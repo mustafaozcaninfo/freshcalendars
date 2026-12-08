@@ -69,7 +69,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [cpi-report-november-10-2026-time-october-inflation-ppi-pce-dates, gdp-report-october-29-2026-time-bea-release-calendar, fomc-meeting-dates-2027-fed-schedule-december-2026]
+related: [cpi-report-november-10-2026-time-october-inflation-ppi-pce-dates, cpi-report-december-10-2026-time-november-inflation, fomc-meeting-dates-2027-fed-schedule-december-2026]
 downloads:
   - group: "BLS Jobs Report and CPI Release Dates 2027 printables"
     title: "BLS Jobs Report and CPI Release Dates 2027"
