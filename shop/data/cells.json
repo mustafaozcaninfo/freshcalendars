@@ -124,7 +124,7 @@
   },
   {
    "cat": "appointment-books-15-minute-slots",
-   "status": "open",
+   "status": "live",
    "from": "hourly-planners",
    "want": 30,
    "min_price": 15,
@@ -141,11 +141,14 @@
     "parent_id": 1,
     "subtitle": "2027 appointment books and planners with 15-minute time slots, compared by columns, hours covered and page size from each listing.",
     "meta_title": "Appointment Books With 15-Minute Slots"
-   }
+   },
+   "cid": 260,
+   "products": 54,
+   "live": "2026-12-08"
   },
   {
    "cat": "half-hour-hourly-planners",
-   "status": "open",
+   "status": "live",
    "from": "hourly-planners",
    "want": 30,
    "min_price": 15,
@@ -161,7 +164,10 @@
     "parent_id": 1,
     "subtitle": "Hourly planners with 30-minute time slots, compared by hours covered, layout and page size from each listing.",
     "meta_title": "Hourly Planners With 30-Minute Slots"
-   }
+   },
+   "cid": 261,
+   "products": 41,
+   "live": "2026-12-08"
   },
   {
    "cat": "one-page-per-day-planners",
