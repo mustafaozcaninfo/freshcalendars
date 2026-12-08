@@ -306,7 +306,7 @@
   },
   {
    "cat": "trivia-and-word-daily-calendars",
-   "status": "open",
+   "status": "live",
    "test": "wave-1",
    "want": 25,
    "min_price": 8,
@@ -323,7 +323,10 @@
     "parent_id": 18,
     "subtitle": "2027 page-a-day calendars of trivia, words and puzzles, compared by subject, size and number of pages.",
     "meta_title": "Trivia and Word-a-Day Calendars"
-   }
+   },
+   "live": "2026-12-08",
+   "products": 15,
+   "cid": 269
   },
   {
    "cat": "yearly-wall-planners",
@@ -392,7 +395,7 @@
   },
   {
    "cat": "ramadan-countdown-calendars",
-   "status": "open",
+   "status": "live",
    "test": "wave-1",
    "want": 25,
    "min_price": 8,
@@ -405,7 +408,9 @@
     "Eid countdown calendar"
    ],
    "cid": 234,
-   "note": "Category exists: top-up only, no mkcat, no move."
+   "note": "Category exists: top-up only, no mkcat, no move.",
+   "live": "2026-12-08",
+   "products": 53
   },
   {
    "cat": "digital-photo-frames",
