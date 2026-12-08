@@ -1,0 +1,105 @@
+{
+"products": {
+"10967": {
+"asin": "B009G1Z7IY",
+"cat": "appointment-books-15-minute-slots",
+"slug": "portage-appointment-book-15-minute-slots-5-columns-10-x-13-5-in"
+},
+"11393": {
+"asin": "B0H9LJSTMG",
+"cat": "appointment-books-15-minute-slots",
+"slug": "ensight-2027-appointment-book-15-minute-slots-8-5-x-11-in-floral"
+},
+"11394": {
+"asin": "B0F98N9RSP",
+"cat": "appointment-books-15-minute-slots",
+"slug": "relithick-mini-appointment-book-15-minute-3-column-4-72-x-7-87-in"
+},
+"11395": {
+"asin": "B0GWLFDSX8",
+"cat": "appointment-books-15-minute-slots",
+"slug": "sunee-2027-appointment-book-15-minute-slots-8-5-x-11-in-spiral-11395"
+},
+"11396": {
+"asin": "B0BDBYJ3YY",
+"cat": "appointment-books-15-minute-slots",
+"slug": "strivezen-hourly-planner-jan-2027-to-jul-2028-15-minute-slots"
+},
+"11397": {
+"asin": "B0FR7QF51X",
+"cat": "appointment-books-15-minute-slots",
+"slug": "maitys-6-column-appointment-book-15-minute-slots-11-5-x-12-76-in"
+},
+"11398": {
+"asin": "B0HDS4CWC1",
+"cat": "appointment-books-15-minute-slots",
+"slug": "forvencer-2027-appointment-book-15-minute-slots-8-5-x-11-in"
+},
+"11399": {
+"asin": "B09CQ9DL93",
+"cat": "appointment-books-15-minute-slots",
+"slug": "clever-fox-appointment-book-undated-15-minute-slots-8-3-x-11-in"
+},
+"11400": {
+"asin": "B0F31SMTCG",
+"cat": "appointment-books-15-minute-slots",
+"slug": "emshoi-2027-appointment-book-15-minute-slots-8-5-x-11-2-in"
+},
+"11401": {
+"asin": "B00W65EQAW",
+"cat": "appointment-books-15-minute-slots",
+"slug": "marianna-salon-appointment-book-4-columns-15-minute-increments"
+},
+"11402": {
+"asin": "B0H51KXDFP",
+"cat": "appointment-books-15-minute-slots",
+"slug": "brownline-2027-executive-weekly-appointment-book-10-75-x-7-75-in"
+},
+"11404": {
+"asin": "B0C6LHTVHL",
+"cat": "half-hour-hourly-planners",
+"slug": "2027-appointment-book-30-minute-interval-8-5-x-11-in-lafefo-petunia"
+},
+"11405": {
+"asin": "B0GXYXVHY2",
+"cat": "half-hour-hourly-planners",
+"slug": "2027-appointment-book-30-minute-slots-8-6-x-10-5-in-changseel"
+},
+"11406": {
+"asin": "B0GL95SNCS",
+"cat": "half-hour-hourly-planners",
+"slug": "cloth-and-paper-30-minute-time-block-planner-a5-slim-4-3-x-8-3-in"
+},
+"11407": {
+"asin": "B0GVDWDSZJ",
+"cat": "half-hour-hourly-planners",
+"slug": "poprun-2027-appointment-book-6-5-x-8-5-in-30-minute-slots"
+},
+"11408": {
+"asin": "B0CCTF6498",
+"cat": "half-hour-hourly-planners",
+"slug": "hourly-planner-and-appointment-book-8-5-x-11-in-30-minute-slots"
+},
+"11409": {
+"asin": "B0GVMM1H26",
+"cat": "appointment-books-15-minute-slots",
+"slug": "poprun-2027-appointment-book-8-25-x-11-75-in-15-minute-slots"
+},
+"11411": {
+"asin": "B09B3W7RVQ",
+"cat": "appointment-books-15-minute-slots",
+"slug": "2027-weekly-appointment-book-15-minute-interval-8-5-x-11-in-poluma"
+},
+"11412": {
+"asin": "B0H5H8B1FL",
+"cat": "appointment-books-15-minute-slots",
+"slug": "skydue-2027-appointment-book-8-5-x-11-in-15-minute-increments"
+}
+},
+"published_at": "2026-12-08T20:12Z",
+"rejected": {
+"10962": "near-copy of 11395 (same SUNEE 2027 appointment book design, differing in color and minor Saturday and Sunday hours)",
+"11403": "near-copy of 11393 (same Ensight 2027 appointment book, listing differs only by black PVC cover)",
+"11410": "near-copy of 11404 (same Lafefo 2027 appointment book, same layout, no color name)"
+}
+}
