@@ -733,7 +733,7 @@
 },
 "10119": {
 "asin": "B0DR7XPTG7",
-"cat": "weekly-planners",
+"cat": "letter-size-weekly-planners",
 "other": false,
 "slug": "valome-undated-weekly-planner-52-sheets-8-5-x-11-in-spiral"
 },
@@ -811,7 +811,7 @@
 },
 "10132": {
 "asin": "B0FM7XC9S3",
-"cat": "daily-planners",
+"cat": "one-page-per-day-planners",
 "other": false,
 "slug": "picoway-2027-daily-planner-one-page-per-day-400-pages-a5"
 },
@@ -841,7 +841,7 @@
 },
 "10137": {
 "asin": "B0GYVWYG7S",
-"cat": "daily-planners",
+"cat": "one-page-per-day-planners",
 "other": false,
 "slug": "in-luxpro-2027-daily-planner-one-page-per-day-a5"
 },
@@ -1213,7 +1213,7 @@
 },
 "10194": {
 "asin": "B0FN7F3QD2",
-"cat": "weekly-planners",
+"cat": "letter-size-weekly-planners",
 "other": false,
 "slug": "cagie-2027-weekly-planner-8-5-x-11-in-13-month-spiral"
 },
@@ -1225,7 +1225,7 @@
 },
 "10196": {
 "asin": "B0GX23C69T",
-"cat": "weekly-planners",
+"cat": "letter-size-weekly-planners",
 "other": false,
 "slug": "sunee-2027-weekly-planner-8-5-x-11-in-spiral-black"
 },
@@ -1273,7 +1273,7 @@
 },
 "10202": {
 "asin": "B0HB9SLCKZ",
-"cat": "weekly-planners",
+"cat": "letter-size-weekly-planners",
 "other": false,
 "slug": "zxhq-2027-weekly-planner-8-5-x-11-in-tree-of-life-blue"
 },
@@ -1285,7 +1285,7 @@
 },
 "10204": {
 "asin": "B0HD6RQLMN",
-"cat": "weekly-planners",
+"cat": "letter-size-weekly-planners",
 "other": false,
 "slug": "yoment-2027-planner-13-months-8-5-x-11-in-dec-2026-to-dec-2027"
 },
@@ -1303,13 +1303,13 @@
 },
 "10207": {
 "asin": "B0H4GZGZBR",
-"cat": "weekly-planners",
+"cat": "letter-size-weekly-planners",
 "other": false,
 "slug": "lemome-2027-weekly-planner-8-5-x-11-in-faux-leather-green"
 },
 "10208": {
 "asin": "B08F5FZRQL",
-"cat": "weekly-planners",
+"cat": "letter-size-weekly-planners",
 "other": false,
 "slug": "artfan-2027-weekly-planner-8-5-x-11-in-leather-brown"
 },
@@ -1369,7 +1369,7 @@
 },
 "10217": {
 "asin": "B0H8SMBVKB",
-"cat": "weekly-planners",
+"cat": "letter-size-weekly-planners",
 "other": false,
 "slug": "comix-2027-weekly-and-monthly-planner-8-5-x-11-in-brown"
 },
@@ -1621,7 +1621,7 @@
 },
 "10259": {
 "asin": "B0GSR2JDSP",
-"cat": "weekly-planners",
+"cat": "letter-size-weekly-planners",
 "other": false,
 "slug": "2027-weekly-and-monthly-planner-8-5-x-11-in-monthly-tabs"
 },
@@ -1639,7 +1639,7 @@
 },
 "10261": {
 "asin": "B0H5V9YDVH",
-"cat": "weekly-planners",
+"cat": "letter-size-weekly-planners",
 "other": false,
 "slug": "forvencer-2027-weekly-and-monthly-planner-8-5-x-11-in-spiral"
 },
@@ -1675,7 +1675,7 @@
 },
 "10267": {
 "asin": "B0GT9ZRMZ2",
-"cat": "daily-planners",
+"cat": "one-page-per-day-planners",
 "other": false,
 "slug": "bezend-2027-daily-planner-page-per-day-2-column-a5"
 },
@@ -1807,7 +1807,7 @@
 },
 "10289": {
 "asin": "B0HL9C3CTM",
-"cat": "weekly-planners",
+"cat": "letter-size-weekly-planners",
 "other": false,
 "slug": "taja-2027-weekly-and-monthly-planner-8-5-x-11-in-green"
 },
@@ -2323,7 +2323,7 @@
 },
 "10374": {
 "asin": "B0GVP4BY4W",
-"cat": "weekly-planners",
+"cat": "letter-size-weekly-planners",
 "other": false,
 "slug": "mead-2027-weekly-monthly-planner-8-5-x-11-in-15-months"
 },
@@ -2539,7 +2539,7 @@
 },
 "10408": {
 "asin": "B0HJ6HHMHT",
-"cat": "weekly-planners",
+"cat": "letter-size-weekly-planners",
 "other": false,
 "slug": "excello-2027-large-print-weekly-monthly-planner-8-5-x-11-in"
 },
@@ -2587,7 +2587,7 @@
 },
 "10415": {
 "asin": "B0HJ6WN3DC",
-"cat": "weekly-planners",
+"cat": "letter-size-weekly-planners",
 "other": false,
 "slug": "excello-2027-deluxe-weekly-monthly-planner-8-5-x-11-in-14-month"
 },
@@ -3139,7 +3139,7 @@
 },
 "10503": {
 "asin": "B0FN7C4JXJ",
-"cat": "weekly-planners",
+"cat": "letter-size-weekly-planners",
 "other": false,
 "slug": "cagie-2027-weekly-and-monthly-planner-13-months-8-5-x-11-in"
 },
@@ -3181,19 +3181,19 @@
 },
 "10510": {
 "asin": "B0GVH33JQP",
-"cat": "daily-planners",
+"cat": "one-page-per-day-planners",
 "other": false,
 "slug": "at-a-glance-2027-daily-planner-one-page-per-day-5-x-8-in-10510"
 },
 "10511": {
 "asin": "B0GQWVY6J2",
-"cat": "weekly-planners",
+"cat": "letter-size-weekly-planners",
 "other": false,
 "slug": "bloom-2027-weekly-and-monthly-planner-8-5-x-11-in-hardcover"
 },
 "10512": {
 "asin": "B0GQWS1T4Q",
-"cat": "weekly-planners",
+"cat": "letter-size-weekly-planners",
 "other": false,
 "slug": "bloom-2027-weekly-and-monthly-planner-8-5-x-11-in-spotted"
 },
@@ -3217,7 +3217,7 @@
 },
 "10516": {
 "asin": "B0H7S6VXG2",
-"cat": "daily-planners",
+"cat": "one-page-per-day-planners",
 "other": false,
 "slug": "2027-daily-and-monthly-planner-one-page-per-day-6-4-x-8-5-in"
 },
@@ -3247,7 +3247,7 @@
 },
 "10520": {
 "asin": "B0H5VBVV49",
-"cat": "weekly-planners",
+"cat": "letter-size-weekly-planners",
 "other": false,
 "slug": "forvencer-2027-weekly-and-monthly-planner-8-5-x-11-in-spiral-10520"
 },
@@ -3289,7 +3289,7 @@
 },
 "10527": {
 "asin": "B0H6PG3DCZ",
-"cat": "weekly-planners",
+"cat": "letter-size-weekly-planners",
 "other": false,
 "slug": "2027-weekly-and-monthly-planner-8-5-x-11-in-hardcover-tabs"
 },
@@ -3325,7 +3325,7 @@
 },
 "10533": {
 "asin": "B0H97LGQFP",
-"cat": "weekly-planners",
+"cat": "letter-size-weekly-planners",
 "other": false,
 "slug": "2027-weekly-and-monthly-planner-8-5-x-11-in-spiral-12-tabs"
 },
@@ -3361,7 +3361,7 @@
 },
 "10539": {
 "asin": "B0H7GSTCVQ",
-"cat": "weekly-planners",
+"cat": "letter-size-weekly-planners",
 "other": false,
 "slug": "2027-weekly-and-monthly-planner-8-5-x-11-in-hardcover"
 },
@@ -6295,7 +6295,7 @@
 },
 "138": {
 "asin": "B0H8Y5MNGT",
-"cat": "daily-planners",
+"cat": "one-page-per-day-planners",
 "other": false,
 "slug": "kesote-daily-hourly-planner-2027-a5-hardcover"
 },
@@ -6583,31 +6583,31 @@
 },
 "1440": {
 "asin": "B0GVB6BB22",
-"cat": "daily-planners",
+"cat": "one-page-per-day-planners",
 "other": false,
 "slug": "2027-daily-planner-12-month-appointment"
 },
 "1442": {
 "asin": "B0GY8NPNKG",
-"cat": "daily-planners",
+"cat": "one-page-per-day-planners",
 "other": false,
 "slug": "2027-planner-daily-one-page-per-day-hourly-a5"
 },
 "1443": {
 "asin": "B0GVHN9G8T",
-"cat": "daily-planners",
+"cat": "one-page-per-day-planners",
 "other": false,
 "slug": "daily-planner-2027-one-page-per-day-hourly-5-7x8-3-blue"
 },
 "1444": {
 "asin": "B0GVB49DJ3",
-"cat": "daily-planners",
+"cat": "one-page-per-day-planners",
 "other": false,
 "slug": "2027-daily-planner-one-page-per-day-leather-cover-brown"
 },
 "1445": {
 "asin": "B0GV9Z43Q2",
-"cat": "daily-planners",
+"cat": "one-page-per-day-planners",
 "other": false,
 "slug": "2027-daily-planner-appointment-book-hourly-monthly-tabs"
 },
@@ -6877,7 +6877,7 @@
 },
 "1506": {
 "asin": "B0B5QD9HLK",
-"cat": "daily-planners",
+"cat": "one-page-per-day-planners",
 "other": false,
 "slug": "daily-planner-2027-one-page-per-day-full-page-per-day"
 },
@@ -6907,7 +6907,7 @@
 },
 "1519": {
 "asin": "B0DH88FNTN",
-"cat": "daily-planners",
+"cat": "one-page-per-day-planners",
 "other": false,
 "slug": "undated-daily-monthly-planner-2026-2027"
 },
@@ -10219,7 +10219,7 @@
 },
 "2452": {
 "asin": "B0H6MCS7FT",
-"cat": "daily-planners",
+"cat": "one-page-per-day-planners",
 "other": false,
 "slug": "franklincovey-original-one-page-per-day-planner-classic-2027"
 },
@@ -10555,7 +10555,7 @@
 },
 "2570": {
 "asin": "B0GQJTT6X4",
-"cat": "weekly-planners",
+"cat": "letter-size-weekly-planners",
 "other": false,
 "slug": "bloom-daily-planners-2027-planner-stencil-for-women-8-5-x-11-confetti"
 },
@@ -10615,7 +10615,7 @@
 },
 "2595": {
 "asin": "B08PZDMCGL",
-"cat": "weekly-planners",
+"cat": "letter-size-weekly-planners",
 "other": false,
 "slug": "clever-fox-planner-pro-undated-weekly-budget-8-5-x-11-gift"
 },
@@ -10633,7 +10633,7 @@
 },
 "2598": {
 "asin": "B0GVJCX84D",
-"cat": "weekly-planners",
+"cat": "letter-size-weekly-planners",
 "other": false,
 "slug": "blue-sky-2027-weekly-monthly-planner-8-5-x11-tulip-garden-mint"
 },
@@ -10657,19 +10657,19 @@
 },
 "2601": {
 "asin": "B07HKDSTCN",
-"cat": "weekly-planners",
+"cat": "letter-size-weekly-planners",
 "other": false,
 "slug": "clever-fox-planner-pro-undated-weekly-planner-8-5x11-blue"
 },
 "2602": {
 "asin": "B0CN77HR7R",
-"cat": "weekly-planners",
+"cat": "letter-size-weekly-planners",
 "other": false,
 "slug": "clever-fox-planner-pro-light-undated-weekly-planner-8-5x11-black"
 },
 "2603": {
 "asin": "B0GVJLTSK3",
-"cat": "weekly-planners",
+"cat": "letter-size-weekly-planners",
 "other": false,
 "slug": "blue-sky-2027-weekly-and-monthly-planner-8-5-x-11-in"
 },
@@ -11479,7 +11479,7 @@
 },
 "2859": {
 "asin": "B0GVHRWPZX",
-"cat": "daily-planners",
+"cat": "one-page-per-day-planners",
 "other": false,
 "slug": "2027-daily-planner-one-page-per-day-5-7-x-8-3-in-blue"
 },
@@ -11887,19 +11887,19 @@
 },
 "2962": {
 "asin": "B07HK7RNMQ",
-"cat": "weekly-planners",
+"cat": "letter-size-weekly-planners",
 "other": false,
 "slug": "clever-fox-planner-pro"
 },
 "2963": {
 "asin": "B0853BKQVV",
-"cat": "weekly-planners",
+"cat": "letter-size-weekly-planners",
 "other": false,
 "slug": "clever-fox-planner-pro-schedule"
 },
 "2964": {
 "asin": "B0C58X9QP2",
-"cat": "weekly-planners",
+"cat": "letter-size-weekly-planners",
 "other": false,
 "slug": "clever-fox-planner-pro-schedule-2"
 },
@@ -12001,7 +12001,7 @@
 },
 "2996": {
 "asin": "B0GQWRJPSQ",
-"cat": "weekly-planners",
+"cat": "letter-size-weekly-planners",
 "other": false,
 "slug": "bloom-daily-planners-2027-hardcover-planner-stencil-8-5x11-navy-linen"
 },
@@ -17629,7 +17629,7 @@
 },
 "434": {
 "asin": "B0D3TVDFWQ",
-"cat": "daily-planners",
+"cat": "one-page-per-day-planners",
 "other": false,
 "slug": "2027-daily-planner-full-page-per-day-5-8-x-8-4"
 },
@@ -17659,7 +17659,7 @@
 },
 "435": {
 "asin": "B0C1Z3Y5MB",
-"cat": "daily-planners",
+"cat": "one-page-per-day-planners",
 "other": false,
 "slug": "2027-daily-planner-full-page-per-day"
 },
@@ -17707,7 +17707,7 @@
 },
 "437": {
 "asin": "B0FC1WRJJJ",
-"cat": "daily-planners",
+"cat": "one-page-per-day-planners",
 "other": false,
 "slug": "2027-diary-page-a-day-daily-planner-2027-one-page-per-day"
 },
@@ -17791,7 +17791,7 @@
 },
 "439": {
 "asin": "B0HMPJHK15",
-"cat": "daily-planners",
+"cat": "one-page-per-day-planners",
 "other": false,
 "slug": "2027-a4-page-a-day-daily-diary-planner-organizer"
 },
@@ -17899,7 +17899,7 @@
 },
 "441": {
 "asin": "B0C1B4QWHH",
-"cat": "daily-planners",
+"cat": "one-page-per-day-planners",
 "other": false,
 "slug": "daily-planner-2027-one-page-per-day-5-8-x-8-4"
 },
@@ -20209,7 +20209,7 @@
 },
 "511": {
 "asin": "B09RKFYMPV",
-"cat": "daily-planners",
+"cat": "one-page-per-day-planners",
 "other": false,
 "slug": "daily-planner-1-page-per-day-undated-daily-planner-orange-6x9"
 },
@@ -20383,7 +20383,7 @@
 },
 "514": {
 "asin": "B09SHMYJ3K",
-"cat": "daily-planners",
+"cat": "one-page-per-day-planners",
 "other": false,
 "slug": "daily-planner-undated-one-page-per-day-365-day-planner-7-5-x-9-25"
 },
@@ -21091,7 +21091,7 @@
 },
 "526": {
 "asin": "B0GG63ZT94",
-"cat": "daily-planners",
+"cat": "one-page-per-day-planners",
 "other": false,
 "slug": "2026-2027-academic-daily-planner-one-page-a-day-green-lake"
 },
@@ -38095,25 +38095,25 @@
 },
 "9875": {
 "asin": "B0GVGX6HF2",
-"cat": "weekly-planners",
+"cat": "letter-size-weekly-planners",
 "other": false,
 "slug": "mead-2027-weekly-and-monthly-planner-15-months-8-5-x-11-in"
 },
 "9876": {
 "asin": "B0H15595L7",
-"cat": "weekly-planners",
+"cat": "letter-size-weekly-planners",
 "other": false,
 "slug": "sunee-2027-weekly-and-monthly-planner-8-5-x-11-in-spiral"
 },
 "9877": {
 "asin": "B0GQJKF844",
-"cat": "weekly-planners",
+"cat": "letter-size-weekly-planners",
 "other": false,
 "slug": "bloom-2027-weekly-and-monthly-planner-8-5-x-11-in-110gsm"
 },
 "9878": {
 "asin": "B0GLRHK4C7",
-"cat": "weekly-planners",
+"cat": "letter-size-weekly-planners",
 "other": false,
 "slug": "blue-sky-2027-weekly-and-monthly-planner-8-5-x-11-in-pink"
 },
@@ -38137,7 +38137,7 @@
 },
 "9881": {
 "asin": "B0H8Q1ZKSJ",
-"cat": "weekly-planners",
+"cat": "letter-size-weekly-planners",
 "other": false,
 "slug": "happy-planner-2027-disc-bound-planner-big-8-5-x-11-in"
 },
@@ -38149,7 +38149,7 @@
 },
 "9883": {
 "asin": "B0HKWH2QZW",
-"cat": "weekly-planners",
+"cat": "letter-size-weekly-planners",
 "other": false,
 "slug": "2027-taja-weekly-planner-8-5-x-11-in-spiral-tabs"
 },
@@ -38161,7 +38161,7 @@
 },
 "9885": {
 "asin": "B0GQJQ5Q9V",
-"cat": "weekly-planners",
+"cat": "letter-size-weekly-planners",
 "other": false,
 "slug": "bloom-2027-weekly-planner-8-5-x-11-in-stencil-and-stickers"
 },
@@ -38179,7 +38179,7 @@
 },
 "9888": {
 "asin": "B0H4GTSG1Y",
-"cat": "weekly-planners",
+"cat": "letter-size-weekly-planners",
 "other": false,
 "slug": "2027-lemome-weekly-planner-8-5-x-11-in-faux-leather"
 },
@@ -38203,7 +38203,7 @@
 },
 "9891": {
 "asin": "B0HCV28KPM",
-"cat": "weekly-planners",
+"cat": "letter-size-weekly-planners",
 "other": false,
 "slug": "notbokpa-2027-2028-weekly-planner-18-months-8-5-x-11-in"
 },
