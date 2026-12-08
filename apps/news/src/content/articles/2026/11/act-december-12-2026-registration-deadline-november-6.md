@@ -58,7 +58,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [sat-act-test-dates-2026-27-registration-deadlines, ap-exam-schedule-2027-dates-times-registration-deadline, lsat-test-dates-2026-27-registration-deadlines]
+related: [sat-act-test-dates-2026-27-registration-deadlines, ap-exam-schedule-2027-dates-times-registration-deadline, act-december-12-2026-test-day-checklist-score-release]
 draft: false
 downloads:
   - group: "ACT December 12 printables"

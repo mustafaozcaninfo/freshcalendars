@@ -137,7 +137,7 @@ internalLinks:
     label: "When is Christmas?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [whats-open-thanksgiving-2026-grocery-stores-walmart-costco, is-publix-open-thanksgiving-2026-christmas-eve-hours, is-aldi-open-thanksgiving-2026-christmas-eve-hours]
+related: [whats-open-thanksgiving-2026-grocery-stores-walmart-costco, is-publix-open-thanksgiving-2026-christmas-eve-hours, heb-christmas-meals-2026-true-texas-bbq-prices-december-24-pickup]
 downloads:
   - group: "H-E-B Thanksgiving Hours 2026 and Christmas Eve 2025 printables"
     title: "H-E-B Thanksgiving Hours 2026 and Christmas Eve 2025"

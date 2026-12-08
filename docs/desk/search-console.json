@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T09:14:13.665Z",
+ "generatedAt": "2026-12-08T21:21:11.534Z",
  "site": "sc-domain:freshcalendars.com",
  "windows": [
   {
@@ -135,7 +135,7 @@
  "gate": [
   {
    "rule": "At least 60% of /news/ URLs published 7 to 21 days ago are indexed",
-   "value": "84% (58 of 69 sampled)",
+   "value": "83% (58 of 70 sampled)",
    "pass": true
   },
   {
@@ -2473,60 +2473,66 @@
   ]
  },
  "indexed": {
-  "checked": 69,
+  "checked": 70,
   "sampled": 90,
   "indexed": 58,
   "notIndexed": [
    {
-    "url": "https://freshcalendars.com/news/nyt-connections-sports-edition-hints-answers-november-17-2026-785/",
+    "url": "https://freshcalendars.com/news/nyt-connections-hints-answers-november-19-2026-1257/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 21
    },
    {
-    "url": "https://freshcalendars.com/news/wordle-hint-answer-today-november-19-2026-1979/",
+    "url": "https://freshcalendars.com/news/waffle-answer-hints-today-november-18-2026-1762/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 20
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-connections-hints-answers-november-20-2026-1258/",
+    "url": "https://freshcalendars.com/news/nyt-midi-crossword-answers-november-19-2026/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 20
+   },
+   {
+    "url": "https://freshcalendars.com/news/nyt-pips-hints-answers-november-20-2026/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 20
+   },
+   {
+    "url": "https://freshcalendars.com/news/wordle-hint-answer-today-november-21-2026-1981/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 19
    },
    {
-    "url": "https://freshcalendars.com/news/blossom-word-game-answers-november-19-2026/",
-    "status": "not indexed",
-    "state": "Excluded by ‘noindex’ tag",
-    "age": 19
-   },
-   {
-    "url": "https://freshcalendars.com/news/nyt-midi-crossword-answers-november-20-2026/",
+    "url": "https://freshcalendars.com/news/contexto-answer-hints-november-22-2026-1526/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 18
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-spelling-bee-hints-answers-november-21-2026/",
-    "status": "not indexed",
-    "state": "Excluded by ‘noindex’ tag",
-    "age": 18
-   },
-   {
-    "url": "https://freshcalendars.com/news/waffle-answer-hints-today-november-21-2026-1765/",
+    "url": "https://freshcalendars.com/news/quordle-hints-answers-november-21-2026-1762/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 17
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-connections-hints-answers-november-23-2026-1261/",
+    "url": "https://freshcalendars.com/news/nyt-crossword-answers-november-22-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
-    "age": 16
+    "age": 17
    },
    {
-    "url": "https://freshcalendars.com/news/blossom-word-game-answers-november-22-2026/",
+    "url": "https://freshcalendars.com/news/nyt-letter-boxed-answer-hints-november-23-2026/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 17
+   },
+   {
+    "url": "https://freshcalendars.com/news/quordle-hints-answers-november-22-2026-1763/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 16
@@ -2535,18 +2541,18 @@
     "url": "https://freshcalendars.com/news/nyt-midi-crossword-answers-november-24-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
-    "age": 14
+    "age": 15
    },
    {
     "url": "https://freshcalendars.com/news/nyt-pips-hints-answers-november-25-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
-    "age": 14
+    "age": 15
    }
   ],
   "states": {
-   "Submitted and indexed": 79,
-   "Excluded by ‘noindex’ tag": 11
+   "Submitted and indexed": 78,
+   "Excluded by ‘noindex’ tag": 12
   },
   "unknown": 0
  },
@@ -2556,21 +2562,21 @@
    "errors": 0,
    "warnings": 0,
    "lastDownloaded": "2026-12-07T12:30:49.184Z",
-   "submitted": 7057
+   "submitted": 7061
   },
   {
    "path": "https://freshcalendars.com/news/sitemap.xml",
    "errors": 0,
    "warnings": 0,
    "lastDownloaded": "2026-12-07T12:51:13.233Z",
-   "submitted": 1641
+   "submitted": 1647
   },
   {
    "path": "https://freshcalendars.com/news/news-sitemap.xml",
    "errors": 0,
    "warnings": 0,
-   "lastDownloaded": "2026-12-06T23:21:41.151Z",
-   "submitted": 58
+   "lastDownloaded": "2026-12-08T18:09:23.211Z",
+   "submitted": 64
   },
   {
    "path": "https://freshcalendars.com/sitemap.xml",

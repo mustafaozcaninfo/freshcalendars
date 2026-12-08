@@ -90,7 +90,7 @@ internalLinks:
     label: "When is Christmas?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [is-whole-foods-open-christmas-day-2026-christmas-eve-hours, christmas-eve-christmas-day-2026-store-hours, is-trader-joes-open-christmas-day-2026-christmas-eve-hours]
+related: [is-whole-foods-open-christmas-day-2026-christmas-eve-hours, christmas-eve-christmas-day-2026-store-hours, heb-christmas-meals-2026-true-texas-bbq-prices-december-24-pickup]
 downloads:
   - group: "Whole Foods Christmas Meals 2026 printables"
     title: "Whole Foods Christmas Meals 2026: Prices and Order-By Date"
