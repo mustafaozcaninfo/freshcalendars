@@ -547,7 +547,7 @@
 },
 "10090": {
 "asin": "B0GVF76L3B",
-"cat": "hourly-planners",
+"cat": "half-hour-hourly-planners",
 "other": false,
 "slug": "poprun-2027-appointment-book-30-min-slots-6-5-x-8-5-in-brown"
 },
@@ -715,7 +715,7 @@
 },
 "10116": {
 "asin": "B0GV18NYHT",
-"cat": "hourly-planners",
+"cat": "half-hour-hourly-planners",
 "other": false,
 "slug": "2027-appointment-book-30-minute-slots-8-5-x-11-in-twin-wire"
 },
@@ -805,7 +805,7 @@
 },
 "10131": {
 "asin": "B0GKFVBJKB",
-"cat": "hourly-planners",
+"cat": "half-hour-hourly-planners",
 "other": false,
 "slug": "ovesmusl-undated-planner-126-days-half-hourly-a5-spiral"
 },
@@ -1171,7 +1171,7 @@
 },
 "10188": {
 "asin": "B0GSR92MZY",
-"cat": "hourly-planners",
+"cat": "half-hour-hourly-planners",
 "other": false,
 "slug": "undated-hourly-planner-half-hour-blocks-80-days-spiral"
 },
@@ -1189,7 +1189,7 @@
 },
 "10190": {
 "asin": "B08RY43S59",
-"cat": "hourly-planners",
+"cat": "appointment-books-15-minute-slots",
 "other": false,
 "slug": "undated-appointment-book-15-minute-slots-4-columns-8-x-11-in"
 },
@@ -1681,7 +1681,7 @@
 },
 "10268": {
 "asin": "B0GWNCMPFX",
-"cat": "hourly-planners",
+"cat": "half-hour-hourly-planners",
 "other": false,
 "slug": "bezend-2027-daily-planner-30-min-slots-page-per-day-a5"
 },
@@ -1693,7 +1693,7 @@
 },
 "10270": {
 "asin": "B0C99Q37GF",
-"cat": "hourly-planners",
+"cat": "half-hour-hourly-planners",
 "other": false,
 "slug": "2027-appointment-book-30-min-slots-6-4-x-8-5-in-blue"
 },
@@ -1705,7 +1705,7 @@
 },
 "10272": {
 "asin": "B0HDSFBXPQ",
-"cat": "hourly-planners",
+"cat": "appointment-books-15-minute-slots",
 "other": false,
 "slug": "forvencer-2027-appointment-book-15-min-slots-8-5-x-11"
 },
@@ -1765,7 +1765,7 @@
 },
 "10282": {
 "asin": "B0GWL8KKLD",
-"cat": "hourly-planners",
+"cat": "appointment-books-15-minute-slots",
 "other": false,
 "slug": "sunee-2027-appointment-book-15-min-slots-8-5-x-11-in"
 },
@@ -1879,7 +1879,7 @@
 },
 "10301": {
 "asin": "B0G99W6G43",
-"cat": "hourly-planners",
+"cat": "appointment-books-15-minute-slots",
 "other": false,
 "slug": "poluma-undated-appointment-book-4-columns-15-min-200-pages"
 },
@@ -1897,13 +1897,13 @@
 },
 "10304": {
 "asin": "B0C5HXFCTR",
-"cat": "hourly-planners",
+"cat": "appointment-books-15-minute-slots",
 "other": false,
 "slug": "dunwell-2027-appointment-book-15-min-slots-8-5-x-11-in-spiral"
 },
 "10305": {
 "asin": "B0GTB2G5TP",
-"cat": "hourly-planners",
+"cat": "appointment-books-15-minute-slots",
 "other": false,
 "slug": "bezend-2027-appointment-book-15-min-4-columns-8-25-x-11-75-in"
 },
@@ -2329,7 +2329,7 @@
 },
 "10375": {
 "asin": "B0GXVLYFVK",
-"cat": "hourly-planners",
+"cat": "appointment-books-15-minute-slots",
 "other": false,
 "slug": "2027-appointment-book-15-minute-slots-8-5-x-10-5-in-soft-cover"
 },
@@ -2581,7 +2581,7 @@
 },
 "10414": {
 "asin": "B0D6QL7V1R",
-"cat": "hourly-planners",
+"cat": "half-hour-hourly-planners",
 "other": false,
 "slug": "2027-appointment-book-9-x-11-in-30-minute-slots-8-am-5-30-pm"
 },
@@ -2671,13 +2671,13 @@
 },
 "10428": {
 "asin": "B0GWLB6VYC",
-"cat": "hourly-planners",
+"cat": "appointment-books-15-minute-slots",
 "other": false,
 "slug": "sunee-2027-appointment-book-15-minute-slots-8-5-x-11-in-spiral"
 },
 "10429": {
 "asin": "B0GXW39QTN",
-"cat": "hourly-planners",
+"cat": "appointment-books-15-minute-slots",
 "other": false,
 "slug": "2027-appointment-book-15-minute-slots-8-5-x-10-5-in-flexible-cover"
 },
@@ -2689,7 +2689,7 @@
 },
 "10430": {
 "asin": "B09CQ997Z2",
-"cat": "hourly-planners",
+"cat": "appointment-books-15-minute-slots",
 "other": false,
 "slug": "clever-fox-undated-appointment-book-15-minute-8-3-x-11-in"
 },
@@ -2701,7 +2701,7 @@
 },
 "10432": {
 "asin": "B0C27W67JZ",
-"cat": "hourly-planners",
+"cat": "appointment-books-15-minute-slots",
 "other": false,
 "slug": "poluma-2027-appointment-book-15-minute-slots-8-5-x-11-in"
 },
@@ -2989,7 +2989,7 @@
 },
 "10481": {
 "asin": "B0HGQCB32S",
-"cat": "hourly-planners",
+"cat": "half-hour-hourly-planners",
 "other": false,
 "slug": "2027-appointment-book-6-5-x-9-in-30-minute-slots-7-am-8-pm"
 },
@@ -3025,7 +3025,7 @@
 },
 "10487": {
 "asin": "B0GXVWR6SQ",
-"cat": "hourly-planners",
+"cat": "appointment-books-15-minute-slots",
 "other": false,
 "slug": "2027-appointment-book-15-minute-8-5-x-10-5-in-flexible-black-cover"
 },
@@ -3079,7 +3079,7 @@
 },
 "10495": {
 "asin": "B0H1FTJ9NN",
-"cat": "hourly-planners",
+"cat": "half-hour-hourly-planners",
 "other": false,
 "slug": "2027-appointment-book-30-minute-slots-a5-6-3-x-8-5-in-navy"
 },
@@ -3205,7 +3205,7 @@
 },
 "10514": {
 "asin": "B0H5HTH9FP",
-"cat": "hourly-planners",
+"cat": "half-hour-hourly-planners",
 "other": false,
 "slug": "skydue-2027-appointment-book-15-and-30-minute-slots-8-5-x-11-in"
 },
@@ -3391,7 +3391,7 @@
 },
 "10543": {
 "asin": "B07PP3X7ZM",
-"cat": "hourly-planners",
+"cat": "appointment-books-15-minute-slots",
 "other": false,
 "slug": "undated-appointment-book-5-columns-200-pages-15-min-slots"
 },
@@ -3559,7 +3559,7 @@
 },
 "1057": {
 "asin": "B09WPXHPWH",
-"cat": "hourly-planners",
+"cat": "appointment-books-15-minute-slots",
 "other": false,
 "slug": "salon-appointment-book-15-minute-lines-200-pages-undated"
 },
@@ -3751,25 +3751,25 @@
 },
 "1060": {
 "asin": "B0H8DQKCBT",
-"cat": "hourly-planners",
+"cat": "appointment-books-15-minute-slots",
 "other": false,
 "slug": "2027-weekly-appointment-book-daily-hourly-planner-2027-jan-dec-2027"
 },
 "1061": {
 "asin": "B0H93YGKM1",
-"cat": "hourly-planners",
+"cat": "half-hour-hourly-planners",
 "other": false,
 "slug": "appointment-book-2027-30-minute-interval-hourly-planner-8-5-x11"
 },
 "1062": {
 "asin": "B0HHCTW5C6",
-"cat": "hourly-planners",
+"cat": "half-hour-hourly-planners",
 "other": false,
 "slug": "2027-appointment-book-2027-daily-planner-with-tabs"
 },
 "1063": {
 "asin": "B0GWCZKB3B",
-"cat": "hourly-planners",
+"cat": "half-hour-hourly-planners",
 "other": false,
 "slug": "2027-appointment-book-8-5-x-11-in-30-minute-slots-holidays"
 },
@@ -6445,7 +6445,7 @@
 },
 "1437": {
 "asin": "B0B8HRWJXT",
-"cat": "hourly-planners",
+"cat": "appointment-books-15-minute-slots",
 "other": false,
 "slug": "appointment-book-undated-salon-6-am-9-pm"
 },
@@ -6655,7 +6655,7 @@
 },
 "1477": {
 "asin": "B0GLRB5LJQ",
-"cat": "hourly-planners",
+"cat": "appointment-books-15-minute-slots",
 "other": false,
 "slug": "blue-sky-2027-weekly-monthly-appointment-planner-8-5x11-enterprise"
 },
@@ -7099,13 +7099,13 @@
 },
 "1651": {
 "asin": "B0H46BMCPB",
-"cat": "hourly-planners",
+"cat": "appointment-books-15-minute-slots",
 "other": false,
 "slug": "appointment-book-2027-8-5-x-11-2027-appointment-book-2027-planner"
 },
 "1652": {
 "asin": "B0B5QDMWZN",
-"cat": "hourly-planners",
+"cat": "appointment-books-15-minute-slots",
 "other": false,
 "slug": "2027-appointment-book-appointment-planner-jan-2027-dec-2027"
 },
@@ -7117,19 +7117,19 @@
 },
 "1657": {
 "asin": "B0H1FXB6LP",
-"cat": "hourly-planners",
+"cat": "half-hour-hourly-planners",
 "other": false,
 "slug": "2027-appointment-book-30-minute-weekly-planner-spiral-8-5-x"
 },
 "1658": {
 "asin": "B0GTZWH6X1",
-"cat": "hourly-planners",
+"cat": "half-hour-hourly-planners",
 "other": false,
 "slug": "inamio-2027-appointment-book"
 },
 "1659": {
 "asin": "B0GXYZ82VN",
-"cat": "hourly-planners",
+"cat": "half-hour-hourly-planners",
 "other": false,
 "slug": "2027-appointment-book-6-2-x-8-4-30-minute-planner-with"
 },
@@ -8911,13 +8911,13 @@
 },
 "2116": {
 "asin": "B0H28FYWTQ",
-"cat": "hourly-planners",
+"cat": "half-hour-hourly-planners",
 "other": false,
 "slug": "2027-appointment-book-9-x-11-half-hour-interval-monthly-tabs-twin-wire"
 },
 "2117": {
 "asin": "B0CB2NLRD5",
-"cat": "hourly-planners",
+"cat": "appointment-books-15-minute-slots",
 "other": false,
 "slug": "2027-weekly-appointment-book-8-5-x-11-15-minute-soft-cover"
 },
@@ -10219,19 +10219,19 @@
 },
 "2502": {
 "asin": "B0GWL8TMTM",
-"cat": "hourly-planners",
+"cat": "appointment-books-15-minute-slots",
 "other": false,
 "slug": "sunee-2027-appointment-book-quarter-hourly-weekly-planner-8-5x11-black"
 },
 "2503": {
 "asin": "B0CJJ2Z1TC",
-"cat": "hourly-planners",
+"cat": "appointment-books-15-minute-slots",
 "other": false,
 "slug": "appointment-book-2027-53-weeks-hourly-9-x-11"
 },
 "2504": {
 "asin": "B09727B4DN",
-"cat": "hourly-planners",
+"cat": "appointment-books-15-minute-slots",
 "other": false,
 "slug": "undated-salon-appointment-book-4-5-x-11-5-in-15-minute"
 },
@@ -20497,7 +20497,7 @@
 },
 "518": {
 "asin": "B0H2TKBRV1",
-"cat": "hourly-planners",
+"cat": "half-hour-hourly-planners",
 "other": false,
 "slug": "2027-appointment-book-2027-daily-hourly-planner-8-5x11"
 },
@@ -20677,7 +20677,7 @@
 },
 "521": {
 "asin": "B0GVDZQT3K",
-"cat": "hourly-planners",
+"cat": "half-hour-hourly-planners",
 "other": false,
 "slug": "2027-daily-planner-2027-appointment-book-hourly-planner-2027-9x11"
 },
@@ -38053,7 +38053,7 @@
 },
 "9886": {
 "asin": "B0GVF73954",
-"cat": "hourly-planners",
+"cat": "half-hour-hourly-planners",
 "other": false,
 "slug": "2027-poprun-appointment-book-30-minute-slots-8-5-x-10-5-in"
 },
@@ -38071,7 +38071,7 @@
 },
 "9889": {
 "asin": "B0C2PYJTL8",
-"cat": "hourly-planners",
+"cat": "half-hour-hourly-planners",
 "other": false,
 "slug": "undated-daily-planner-half-hour-blocks-9-3-x-6-3-in-spiral"
 },
@@ -38083,7 +38083,7 @@
 },
 "9890": {
 "asin": "B0HDSFJ466",
-"cat": "hourly-planners",
+"cat": "appointment-books-15-minute-slots",
 "other": false,
 "slug": "forvencer-2027-appointment-book-15-min-slots-8-5-x-11-in"
 },
@@ -38107,7 +38107,7 @@
 },
 "9894": {
 "asin": "B0H5HWYXTG",
-"cat": "hourly-planners",
+"cat": "half-hour-hourly-planners",
 "other": false,
 "slug": "skydue-2027-appointment-book-15-and-30-min-slots-8-5-x-11"
 },
@@ -38131,7 +38131,7 @@
 },
 "9898": {
 "asin": "B0GVJR4PG1",
-"cat": "hourly-planners",
+"cat": "appointment-books-15-minute-slots",
 "other": false,
 "slug": "2027-appointment-book-15-min-slots-8-5-x-11-in-nov-2026-start"
 },
@@ -38161,7 +38161,7 @@
 },
 "9902": {
 "asin": "B0C27VPKDX",
-"cat": "hourly-planners",
+"cat": "appointment-books-15-minute-slots",
 "other": false,
 "slug": "2027-appointment-book-15-minute-slots-9-x-11-in-leather"
 },
@@ -38173,13 +38173,13 @@
 },
 "9904": {
 "asin": "B0B41LCPCR",
-"cat": "hourly-planners",
+"cat": "appointment-books-15-minute-slots",
 "other": false,
 "slug": "2027-appointment-book-15-minute-slots-8-26-x-11-4-in"
 },
 "9905": {
 "asin": "B09CTLX5R1",
-"cat": "hourly-planners",
+"cat": "appointment-books-15-minute-slots",
 "other": false,
 "slug": "maaibok-2027-appointment-book-15-minute-8-5-x-11-in"
 },
@@ -38197,7 +38197,7 @@
 },
 "9908": {
 "asin": "B0GXYLV3KN",
-"cat": "hourly-planners",
+"cat": "half-hour-hourly-planners",
 "other": false,
 "slug": "2027-appointment-book-30-minute-slots-6-2-x-8-4-in"
 },
@@ -38215,25 +38215,25 @@
 },
 "9910": {
 "asin": "B0BTWV9DCC",
-"cat": "hourly-planners",
+"cat": "half-hour-hourly-planners",
 "other": false,
 "slug": "2027-appointment-book-30-minute-slots-6-4-x-8-5-in"
 },
 "9911": {
 "asin": "B0GXYVZD6R",
-"cat": "hourly-planners",
+"cat": "half-hour-hourly-planners",
 "other": false,
 "slug": "2027-appointment-book-30-minute-8-6-x-10-5-in-green"
 },
 "9912": {
 "asin": "B0GXVS52JC",
-"cat": "hourly-planners",
+"cat": "appointment-books-15-minute-slots",
 "other": false,
 "slug": "2027-appointment-book-15-minute-slots-8-5-x-10-5-in-blue"
 },
 "9913": {
 "asin": "B0GVMK4YGB",
-"cat": "hourly-planners",
+"cat": "half-hour-hourly-planners",
 "other": false,
 "slug": "poprun-2027-planner-30-minute-slots-7-x-8-5-in"
 },
@@ -38245,7 +38245,7 @@
 },
 "9915": {
 "asin": "B0GXYR33FH",
-"cat": "hourly-planners",
+"cat": "half-hour-hourly-planners",
 "other": false,
 "slug": "2027-appointment-book-30-minute-8-6-x-10-5-in-flower-field"
 },
@@ -38257,19 +38257,19 @@
 },
 "9917": {
 "asin": "B0C1B61QRT",
-"cat": "hourly-planners",
+"cat": "appointment-books-15-minute-slots",
 "other": false,
 "slug": "2027-appointment-book-15-minute-slots-11-x-9-in-53-weeks"
 },
 "9918": {
 "asin": "B0HDCHTGN6",
-"cat": "hourly-planners",
+"cat": "appointment-books-15-minute-slots",
 "other": false,
 "slug": "2027-appointment-book-15-minute-8-5-x-11-in-mon-sat"
 },
 "9919": {
 "asin": "B0H43ZLCJ3",
-"cat": "hourly-planners",
+"cat": "half-hour-hourly-planners",
 "other": false,
 "slug": "2027-appointment-book-30-minute-slots-9-x-11-in"
 },
@@ -38281,43 +38281,43 @@
 },
 "9920": {
 "asin": "B0H2B3RLM9",
-"cat": "hourly-planners",
+"cat": "appointment-books-15-minute-slots",
 "other": false,
 "slug": "sunee-2027-appointment-book-15-minute-8-5-x-11-in"
 },
 "9921": {
 "asin": "B0H93RDFZY",
-"cat": "hourly-planners",
+"cat": "half-hour-hourly-planners",
 "other": false,
 "slug": "2027-appointment-book-30-minute-slots-8-5-x-11-in"
 },
 "9922": {
 "asin": "B0GXVXRDK1",
-"cat": "hourly-planners",
+"cat": "appointment-books-15-minute-slots",
 "other": false,
 "slug": "2027-appointment-book-15-minute-8-5-x-10-5-in-twig-and-petal"
 },
 "9923": {
 "asin": "B0GXVVDM42",
-"cat": "hourly-planners",
+"cat": "appointment-books-15-minute-slots",
 "other": false,
 "slug": "2027-appointment-book-15-minute-8-5-x-10-5-in-soft-cover"
 },
 "9924": {
 "asin": "B0F31SDMSM",
-"cat": "hourly-planners",
+"cat": "appointment-books-15-minute-slots",
 "other": false,
 "slug": "emshoi-2027-appointment-book-15-minute-8-5-x-11-2-in"
 },
 "9925": {
 "asin": "B09W9G2GB9",
-"cat": "hourly-planners",
+"cat": "appointment-books-15-minute-slots",
 "other": false,
 "slug": "dunwell-2027-appointment-book-15-minute-8-5-x-11-in"
 },
 "9926": {
 "asin": "B0FR8MNJX5",
-"cat": "hourly-planners",
+"cat": "appointment-books-15-minute-slots",
 "other": false,
 "slug": "maitys-undated-salon-appointment-book-6-columns-15-min-slots"
 },
@@ -38329,13 +38329,13 @@
 },
 "9928": {
 "asin": "B0B2JRPKHM",
-"cat": "hourly-planners",
+"cat": "appointment-books-15-minute-slots",
 "other": false,
 "slug": "2027-appointment-book-15-min-slots-8-26-x-11-4-in-7-columns"
 },
 "9929": {
 "asin": "B0GWTGY7BH",
-"cat": "hourly-planners",
+"cat": "half-hour-hourly-planners",
 "other": false,
 "slug": "mr-pen-2027-appointment-book-15-and-30-min-slots-8-5-x-11-in"
 },
@@ -38347,25 +38347,25 @@
 },
 "9930": {
 "asin": "B0CH2SK3R9",
-"cat": "hourly-planners",
+"cat": "appointment-books-15-minute-slots",
 "other": false,
 "slug": "2027-appointment-book-15-minute-slots-8-5-x-11-in-soft-cover"
 },
 "9931": {
 "asin": "B09CQ9RWSM",
-"cat": "hourly-planners",
+"cat": "appointment-books-15-minute-slots",
 "other": false,
 "slug": "clever-fox-undated-appointment-book-15-min-slots-8-3-x-11-in"
 },
 "9932": {
 "asin": "B0GZJPZC7W",
-"cat": "hourly-planners",
+"cat": "half-hour-hourly-planners",
 "other": false,
 "slug": "2027-appointment-book-30-minute-slots-9-x-11-in-teal-green"
 },
 "9933": {
 "asin": "B0FWQR2HYN",
-"cat": "hourly-planners",
+"cat": "half-hour-hourly-planners",
 "other": false,
 "slug": "2027-appointment-book-30-minute-slots-9-x-11-in-colorful-tabs"
 },
@@ -38473,7 +38473,7 @@
 },
 "9950": {
 "asin": "B0GXZ5WBN9",
-"cat": "hourly-planners",
+"cat": "half-hour-hourly-planners",
 "other": false,
 "slug": "2027-appointment-book-30-minute-slots-6-2-x-8-4-in-tabs"
 },
@@ -38497,13 +38497,13 @@
 },
 "9954": {
 "asin": "B0FD9Y7PLX",
-"cat": "hourly-planners",
+"cat": "half-hour-hourly-planners",
 "other": false,
 "slug": "2027-appointment-book-30-min-slots-8-5-x-11-in-green-leaves"
 },
 "9955": {
 "asin": "B0H287HTF3",
-"cat": "hourly-planners",
+"cat": "half-hour-hourly-planners",
 "other": false,
 "slug": "2027-appointment-book-30-minute-slots-6-3-x-8-5-in-tabs"
 },
@@ -38515,7 +38515,7 @@
 },
 "9957": {
 "asin": "B0HCBCQNBF",
-"cat": "hourly-planners",
+"cat": "half-hour-hourly-planners",
 "other": false,
 "slug": "2027-appointment-book-30-min-slots-9-x-11-in-butterfly"
 },
