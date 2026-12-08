@@ -1,6 +1,34 @@
 [
-  { "date": "2026-12-02", "label": "The Man with the Bag on Prime Video" },
-  { "date": "2026-12-16", "label": "Beast Games season 3 premieres on Prime Video" },
-  { "date": "2026-12-24", "label": "Texans at Eagles, Thursday Night Football, 8:15 p.m. ET" },
-  { "date": "2026-12-28", "label": "One Night in Idaho: Catching a Killer on Prime Video" }
+  {
+    "date": "2026-12-02",
+    "label": "The Man with the Bag on Prime Video"
+  },
+  {
+    "date": "2026-12-09",
+    "label": "Maxton Hall season 3 on Prime Video"
+  },
+  {
+    "date": "2026-12-11",
+    "label": "NBA Cup championship on Prime Video, 8 p.m. ET (NBA.com)"
+  },
+  {
+    "date": "2026-12-14",
+    "label": "The Strangers - Chapter 3 on Prime Video"
+  },
+  {
+    "date": "2026-12-16",
+    "label": "Beast Games season 3 premieres on Prime Video"
+  },
+  {
+    "date": "2026-12-21",
+    "label": "Passenger and I Can Only Imagine 2 on Prime Video"
+  },
+  {
+    "date": "2026-12-24",
+    "label": "Texans at Eagles, Thursday Night Football, 8:15 p.m. ET"
+  },
+  {
+    "date": "2026-12-28",
+    "label": "One Night in Idaho: Catching a Killer on Prime Video"
+  }
 ]
