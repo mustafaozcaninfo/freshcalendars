@@ -1,9 +1,9 @@
 ---
-title: "World Chess Championship 2026: Game 1 Nov. 24, 9 a.m. ET"
-description: "World Chess Championship 2026 is tied 1½–1½ after three games. Game 4 is Sat., Nov. 28 at 9 a.m. ET in Geneva; see all 14 games and the Dec. 12 tie-break."
+title: "World Chess Championship 2026: Games 13-14 Dec. 10-11, 9 a.m. ET"
+description: "Sindarov leads Gukesh 6–5 after 11 games of the World Chess Championship 2026. Games 13-14 are Dec. 10-11 at 9 a.m. ET; all results and the Dec. 12 tie-break."
 type: news
 publishedAt: "2026-11-07T10:50:00-05:00"
-updatedAt: "2026-11-28T01:30:00-05:00"
+updatedAt: "2026-12-08T15:25:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["world chess championship 2026", "gukesh vs sindarov", "world chess championship 2026 schedule", "gukesh sindarov game time"]
@@ -20,9 +20,9 @@ hero:
     author: "Dietmar Rabich"
     authorUrl: "https://www.wikidata.org/wiki/Q34788025"
 summary:
-  - "Gukesh Dommaraju and Javokhir Sindarov are tied 1½–1½ after three draws; Game 4 is Sat., Nov. 28 at 9 a.m. Eastern Time (ET), with Gukesh as White."
+  - "Javokhir Sindarov leads Gukesh Dommaraju 6–5 after 11 games; Game 12 was set for Tue., Dec. 8 at 9 a.m. Eastern Time (ET), and Games 13 and 14 are Thu., Dec. 10 and Fri., Dec. 11 at 9 a.m. ET."
   - "The International Chess Federation (FIDE) schedules 14 classical games in Geneva from Tue., Nov. 24 to Fri., Dec. 11, 2026, each at 3 p.m.; World Chess, Khel Now and 365chess give that as Central European Time (CET), or 6 a.m. Pacific Time (PT)."
-  - "The first player to score 7.5 points wins the title. A tie-break, if needed, is set for Sat., Dec. 12."
+  - "The first player to score 7.5 points wins the title: Sindarov needs 1½ more and Gukesh 2½ from the last three games. A tie-break, if needed, is set for Sat., Dec. 12."
   - "The match is at the Fondation Martin Bodmer in Cologny, Geneva. FIDE streams the games on its YouTube channel with commentary by Peter Leko and Peter Svidler."
 faq:
   - q: "What time does Gukesh vs. Sindarov start?"
@@ -72,6 +72,46 @@ sources:
     url: "https://www.fide.com/world-%d1%81lass-commentary-meets-cutting-edge-technology-at-the-salesforce-fide-world-championship-match-2026/"
     publisher: "International Chess Federation (FIDE)"
     date: "2026-11-26"
+  - title: "Salesforce FIDE World Championship Match: A draw in the opening game"
+    url: "https://www.fide.com/?p=51948"
+    publisher: "International Chess Federation (FIDE)"
+    date: "2026-11-24"
+  - title: "Salesforce FIDE World Championship Match: Gukesh and Sindarov size each other up"
+    url: "https://www.fide.com/?p=52002"
+    publisher: "International Chess Federation (FIDE)"
+    date: "2026-11-25"
+  - title: "Game 4: A battle of nerves without a breakthrough"
+    url: "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-4"
+    publisher: "International Chess Federation (FIDE)"
+    date: "2026-11-28"
+  - title: "Game 5: Sindarov strikes first as Gukesh blunders"
+    url: "https://www.fide.com/?p=52153"
+    publisher: "International Chess Federation (FIDE)"
+    date: "2026-11-29"
+  - title: "Game 6: Sindarov strikes again with a spectacular victory"
+    url: "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-6-sindarov-strikes-again-with-a-spectacular-victory"
+    publisher: "International Chess Federation (FIDE)"
+    date: "2026-11-30"
+  - title: "Game 7: Gukesh recovers with a confident draw"
+    url: "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-7-gukesh-recovers-with-a-confident-draw/"
+    publisher: "International Chess Federation (FIDE)"
+    date: "2026-12-02"
+  - title: "Salesforce FIDE World Championship Match 2026, Game 8"
+    url: "https://www.fide.com/?p=52254"
+    publisher: "International Chess Federation (FIDE)"
+    date: "2026-12-03"
+  - title: "Salesforce FIDE World Championship Match 2026, Game 9"
+    url: "https://www.fide.com/?p=52312"
+    publisher: "International Chess Federation (FIDE)"
+    date: "2026-12-04"
+  - title: "Game 10: Gukesh misses a chance to strike back"
+    url: "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-10-gukesh-misses-a-chance-to-strike-back/"
+    publisher: "International Chess Federation (FIDE)"
+    date: "2026-12-06"
+  - title: "Game 11: Gukesh grinds out his first win in the match"
+    url: "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-11-gukesh-grinds-out-his-first-win-in-the-match/"
+    publisher: "International Chess Federation (FIDE)"
+    date: "2026-12-07"
 downloads:
   - group: "World Chess Championship 2026 Game Tracker printables"
     title: "World Chess Championship 2026 Game Tracker, Nov. 24 to Dec. 11"
@@ -125,17 +165,29 @@ assets:
 draft: false
 ---
 
-**The 2026 World Chess Championship between Gukesh Dommaraju and Javokhir Sindarov is tied at 1½–1½ after three draws, the International Chess Federation (FIDE) said on Nov. 26, 2026; Game 4 is Sat., Nov. 28 at 3 p.m. in Geneva, which is 9 a.m. Eastern Time (ET).** World Chess, the organizer, lists the start as "3pm CET," meaning Central European Time. The 14 classical games run through Fri., Dec. 11, with a tie-break, if needed, set for Sat., Dec. 12. The match is played at the Fondation Martin Bodmer in Cologny, Geneva, and FIDE streams the games on its YouTube channel.
+**Javokhir Sindarov leads Gukesh Dommaraju 6–5 after 11 games of the 2026 World Chess Championship, according to the International Chess Federation (FIDE) report of Dec. 7, 2026; Games 13 and 14 are Thu., Dec. 10 and Fri., Dec. 11 at 3 p.m. in Geneva, which is 9 a.m. Eastern Time (ET).** Game 12, Gukesh with White, was scheduled for Tue., Dec. 8 at 3 p.m. Geneva time (9 a.m. ET); FIDE had not posted its result when this was checked. World Chess, the organizer, lists the start as "3pm CET," meaning Central European Time. The 14 classical games run through Fri., Dec. 11, with a tie-break, if needed, set for Sat., Dec. 12. The match is played at the Fondation Martin Bodmer in Cologny, Geneva, and FIDE streams the games on its YouTube channel.
 
-## World Chess Championship 2026 results after three games
+## World Chess Championship 2026 results after 11 games
 
-| Game | Date | White | Result | Score after |
-|---|---|---|---|---|
-| 1 | Tue., Nov. 24 | Javokhir Sindarov | Draw | ½–½ |
-| 2 | Wed., Nov. 25 | Gukesh Dommaraju | Draw (20 moves) | 1–1 |
-| 3 | Thu., Nov. 26 | Javokhir Sindarov | Draw (60 moves) | 1½–1½ |
+| Game | Date | Result | Score after |
+|---|---|---|---|
+| 1 | Tue., Nov. 24 | Draw (38 moves) | ½–½ |
+| 2 | Wed., Nov. 25 | Draw (20 moves) | 1–1 |
+| 3 | Thu., Nov. 26 | Draw (60 moves) | 1½–1½ |
+| 4 | Sat., Nov. 28 | Draw (34 moves) | 2–2 |
+| 5 | Sun., Nov. 29 | Sindarov wins with White | Sindarov 3–2 |
+| 6 | Mon., Nov. 30 | Sindarov wins with Black (25 moves) | Sindarov 4–2 |
+| 7 | Wed., Dec. 2 | Draw | Sindarov 4½–2½ |
+| 8 | Thu., Dec. 3 | Draw | Sindarov 5–3 |
+| 9 | Fri., Dec. 4 | Draw (41 moves) | Sindarov 5½–3½ |
+| 10 | Sun., Dec. 6 | Draw (43 moves) | Sindarov 6–4 |
+| 11 | Mon., Dec. 7 | Gukesh wins with Black (68 moves) | Sindarov 6–5 |
 
-Game 3 was a Ruy Lopez, Berlin Defence, according to FIDE. Gukesh has White in Game 4, according to World Chess. Fri., Nov. 27 was the first rest day.
+Each result is from FIDE's report of that game: [Game 1](https://www.fide.com/?p=51948), [Game 2](https://www.fide.com/?p=52002), [Game 3](https://www.fide.com/salesforce-fide-world-championship-game-3-a-tense-fight-ends-in-a-draw/), [Game 4](https://www.fide.com/salesforce-fide-world-championship-match-2026-game-4), [Game 5](https://www.fide.com/?p=52153), [Game 6](https://www.fide.com/salesforce-fide-world-championship-match-2026-game-6-sindarov-strikes-again-with-a-spectacular-victory), [Game 7](https://www.fide.com/salesforce-fide-world-championship-match-2026-game-7-gukesh-recovers-with-a-confident-draw/), [Game 8](https://www.fide.com/?p=52254), [Game 9](https://www.fide.com/?p=52312), [Game 10](https://www.fide.com/salesforce-fide-world-championship-match-2026-game-10-gukesh-misses-a-chance-to-strike-back/) and [Game 11](https://www.fide.com/salesforce-fide-world-championship-match-2026-game-11-gukesh-grinds-out-his-first-win-in-the-match/). Game 6 was a Sicilian Hyper-Accelerated Dragon, according to FIDE. Game 3 was a Ruy Lopez, Berlin Defence.
+
+## How many points are left in the match?
+
+After 11 games the score is Sindarov 6, Gukesh 5. A win needs 7.5 points, and three points remain in Games 12 to 14, so Sindarov needs 1½ more and Gukesh 2½. If the match is level at 7–7 after Game 14, the tie-break is set for Sat., Dec. 12. Wed., Dec. 9 is a free day, and Games 13 and 14 keep the 3 p.m. start in Geneva.
 
 ## World Chess Championship 2026 dates in Geneva
 
@@ -151,8 +203,6 @@ FIDE's announcement names "reigning World Champion Gukesh D and Challenger Javok
 
 Article 4.6.1 of the regulations puts every game at "3:00 pm." Geneva stays on CET (Coordinated Universal Time (UTC) plus 1 hour) for the whole match, and U.S. clocks went back on Nov. 1, so ET is UTC minus 5 hours. That makes each game a morning start in the United States. Article 4.6.2 says "No postponement of any game is allowed."
 
-
-Game 3 was played on Thu., Nov. 26, Thanksgiving in the United States.
 
 | Day | Date | ET | PT | UK (GMT) | India (IST) |
 |---|---|---|---|---|---|
@@ -176,7 +226,7 @@ Game 3 was played on Thu., Nov. 26, Thanksgiving in the United States.
 | Game 14 | Fri., Dec. 11 | 9 a.m. | 6 a.m. | 2 p.m. | 7:30 p.m. |
 | Tie-break (if needed) and closing ceremony | Sat., Dec. 12 | Not yet announced | Not yet announced | Not yet announced | Not yet announced |
 
-The start times are the same every day, so only the date changes. Sun., Dec. 13 is departures in the schedule.
+The start times are the same every day, so only the date changes. Games 1 to 11 have been played; Game 12 is today, Dec. 8. Sun., Dec. 13 is departures in the schedule.
 
 ## What time is a Gukesh vs. Sindarov game in your time zone?
 
@@ -204,7 +254,7 @@ If the match is level, article 4.4.2 sets the tie-break:
 3. Then two games at 3 minutes plus 2 seconds.
 4. Then single 3+2 games until the match is decided.
 
-There is a 10-minute pause between tie-break games. The tie-break time on Sat., Dec. 12 is not yet announced.
+There is a 10-minute pause between tie-break games. The tie-break start time on Sat., Dec. 12 is not yet announced.
 
 ## How much is the prize fund?
 

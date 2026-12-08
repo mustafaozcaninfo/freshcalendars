@@ -3,7 +3,7 @@ title: "Champions League Matchday 6 Kickoff Times: Dec. 8-9 in ET, PT, GMT"
 description: "Champions League matchday 6 kickoff times: Tue., Dec. 8 and Wed., Dec. 9, 2026, at 12:45 p.m. or 3 p.m. ET. All 18 games in Pacific and UK time."
 type: news
 publishedAt: "2026-11-04T10:50:00-05:00"
-updatedAt: "2026-11-28T15:18:00-05:00"
+updatedAt: "2026-12-08T15:25:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["champions league schedule december 2026", "champions league matchday 6", "arsenal vs real madrid champions league time", "barcelona vs manchester city time"]
@@ -19,14 +19,14 @@ assets:
     group: champions-league-2026-27
     title: "Champions League Matchday 6 Times in ET, Dec. 8-9, 2026"
     subtitle: "All 18 games in ET, PT and GMT, with a pick column"
-    note: "Source: UEFA.com, 2026/27 Champions League league phase fixtures (updated Nov. 25, 2026; times in Central European Time). ET, PT and GMT converted by Fresh Calendars."
+    note: "Source: UEFA.com, 2026/27 Champions League league phase fixtures (updated Dec. 8, 2026; times in Central European Time) and Paramount+ matchday 6 page (Dec. 7, 2026; times in ET). ET, PT and GMT converted by Fresh Calendars."
     description: "One-page Champions League matchday 6 watch guide for Dec. 8-9, 2026: all 18 games with kickoff times in Eastern, Pacific and Greenwich Mean Time."
     alt: "Printable Champions League matchday 6 watch guide for Dec. 8-9, 2026 with kickoff times in ET, PT and GMT"
     data:
       pick: "Pick"
       events:
-        - { start: "2026-12-08T18:45+01:00", title: "Viking v Feyenoord", src: 1, quote: ["Tue. Dec. 8, 2026", "Viking vs Feyenoord (18:45)"] }
-        - { start: "2026-12-08T18:45+01:00", title: "Villarreal v Sabah", src: 1, quote: ["Tue. Dec. 8, 2026", "Villarreal vs Sabah (18:45)"] }
+        - { start: "2026-12-08T12:45-05:00", title: "Viking v Feyenoord", src: 4, quote: ["Tue. Dec. 8", "Viking v Feyenoord", "12:45 p.m. ET"] }
+        - { start: "2026-12-08T12:45-05:00", title: "Villarreal v Sabah", src: 4, quote: ["Tue. Dec. 8", "Villarreal v Sabah", "12:45 p.m. ET"] }
         - { start: "2026-12-08T21:00+01:00", title: "Aston Villa v Paris Saint-Germain", src: 1, quote: ["Tue. Dec. 8, 2026", "Kick-offs are 21:00 unless stated; all times CET."] }
         - { start: "2026-12-08T21:00+01:00", title: "AEK Athens v Galatasaray", src: 1, quote: ["Tue. Dec. 8, 2026", "Kick-offs are 21:00 unless stated; all times CET."] }
         - { start: "2026-12-08T21:00+01:00", title: "Roma v Sporting CP", src: 1, quote: ["Tue. Dec. 8, 2026", "Kick-offs are 21:00 unless stated; all times CET."] }
@@ -66,14 +66,14 @@ faq:
   - q: "What time is Barcelona vs Manchester City?"
     a: "Tue., Dec. 8, 2026, at 21:00 CET: 3 p.m. ET, noon PT and 8pm GMT."
   - q: "Which matchday 6 games kick off at 12:45 p.m. ET?"
-    a: "Viking v Feyenoord and Villarreal v Sabah on Dec. 8, and Real Betis v Como and Slovan Bratislava v Shakhtar Donetsk on Dec. 9. UEFA lists those four at 18:45 CET."
+    a: "Viking v Feyenoord and Villarreal v Sabah on Dec. 8, and Real Betis v Como and Slovan Bratislava v Shakhtar Donetsk on Dec. 9. UEFA lists the Dec. 9 pair at 18:45 CET, and Paramount+ lists the Dec. 8 pair at 12:45 p.m. ET."
   - q: "Is the Champions League on CBS?"
-    a: "CBS Sports reported in 2022 that CBS and Paramount+ carry UEFA club competitions through 2029-30. Paramount+ says it streams all 2026-27 Champions League matches live and on demand (its Nov. 13, 2026 schedule page). Which matchday 6 games also air on a CBS TV channel is not yet announced."
+    a: "CBS Sports reported in 2022 that CBS and Paramount+ carry UEFA club competitions through 2029-30. Paramount+ says \"You can watch and stream all UEFA Champions League matches, all season long, live with Paramount+.\" (its Dec. 8, 2026 schedule page). Which matchday 6 games also air on a CBS TV channel is not yet announced."
 sources:
   - title: "2026/27 Champions League: All the league phase fixtures and results"
     url: "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures/"
     publisher: "UEFA.com"
-    date: "2026-11-25"
+    date: "2026-12-08"
   - title: "UEFA and CBS Sports/Paramount reach six-year deal to air Champions League, Europa and Conference League"
     url: "https://www.cbssports.com/soccer/news/uefa-and-cbs-sportsparamount-reach-six-year-deal-to-air-champions-league-europa-and-conference-league/"
     publisher: "CBS Sports"
@@ -81,7 +81,11 @@ sources:
   - title: "UEFA Champions League Schedule 2026-2027 - Sneak Peak"
     url: "https://www.paramountplus.com/sneak-peak/uefa-champions-league-schedule/"
     publisher: "Paramount+"
-    date: "2026-11-13"
+    date: "2026-12-08"
+  - title: "UEFA Champions League Matchday 6: Schedule, Start Times And How To Watch"
+    url: "https://www.paramountplus.com/sneak-peak/uefa-champions-league-matchday-6-2026-schedule/"
+    publisher: "Paramount+"
+    date: "2026-12-07"
 downloads:
   - group: "Champions League Matchday 6 Times in ET printables"
     title: "Champions League Matchday 6 Times in ET, Dec. 8-9, 2026"
@@ -102,9 +106,9 @@ draft: false
 
 **Champions League matchday 6 is Tuesday, Dec. 8, and Wednesday, Dec. 9, 2026, with 18 games at 12:45 p.m. or 3 p.m. Eastern Time (ET), according to the Union of European Football Associations (UEFA).** That is 9:45 a.m. or noon Pacific Time (PT). Arsenal host Real Madrid on Dec. 9, and Barcelona host Manchester City on Dec. 8, both at 3 p.m. ET.
 
-UEFA's fixtures page, last updated Wednesday, Nov. 25, 2026, says "Kick-offs are 21:00 unless stated; all times CET." Central European Time (CET) is the only zone it gives, so the table converts every game to ET, PT and Greenwich Mean Time (GMT). December has no daylight saving time in the U.S. or UK, so the gaps are fixed: ET is 6 hours behind CET and GMT is 1 hour behind.
+UEFA's fixtures page, last updated Tuesday, Dec. 8, 2026, says "Kick-offs are 21:00 unless stated; all times CET." Central European Time (CET) is the only zone it gives, and Paramount+'s Dec. 7 matchday page lists the same ET times for all 18 games. The table converts every game to ET, PT and Greenwich Mean Time (GMT). December has no daylight saving time in the U.S. or UK, so the gaps are fixed: ET is 6 hours behind CET and GMT is 1 hour behind.
 
-<p class="callout"><b>Two early slots.</b> Four games start at 18:45 CET, which is 12:45 p.m. ET and 9:45 a.m. PT: Viking v Feyenoord and Villarreal v Sabah on Dec. 8, and Real Betis v Como and Slovan Bratislava v Shakhtar Donetsk on Dec. 9. The other 14 are at 21:00 CET, 3 p.m. ET.</p>
+<p class="callout"><b>Two early slots.</b> Four games start at 12:45 p.m. ET (18:45 CET) and 9:45 a.m. PT: Viking v Feyenoord and Villarreal v Sabah on Dec. 8, and Real Betis v Como and Slovan Bratislava v Shakhtar Donetsk on Dec. 9. The other 14 are at 21:00 CET, 3 p.m. ET.</p>
 
 ## Champions League matchday 6 kickoff times in ET, PT and GMT
 
@@ -137,7 +141,7 @@ Arsenal v Real Madrid is Wednesday, Dec. 9, at 21:00 CET: 3 p.m. ET, noon PT and
 
 ## When do the 12:45 p.m. ET games start on Dec. 8 and 9?
 
-The early slot has two games on each day. Viking v Feyenoord and Villarreal v Sabah are on Tuesday, Dec. 8; Real Betis v Como and Slovan Bratislava v Shakhtar Donetsk are on Wednesday, Dec. 9. All four are listed by UEFA at 18:45 CET, and every other game is at 21:00 CET.
+The early slot has two games on each day. Viking v Feyenoord and Villarreal v Sabah are on Tuesday, Dec. 8; Real Betis v Como and Slovan Bratislava v Shakhtar Donetsk are on Wednesday, Dec. 9. UEFA lists Real Betis v Como and Slovan Bratislava v Shakhtar Donetsk at 18:45 CET, and Paramount+ lists Viking v Feyenoord and Villarreal v Sabah at 12:45 p.m. ET. Every other game is at 21:00 CET.
 
 ## What comes after matchday 6?
 
@@ -152,7 +156,7 @@ Matchday 5 was played on Nov. 24 and 25. For the November games, see our [matchd
 
 ## Which channel shows the Champions League on Dec. 8 and 9?
 
-In the U.S., CBS Sports reported on Aug. 19, 2022, a six-year deal under which CBS and Paramount are the UEFA club competitions' U.S. home through 2029-30. Paramount+ says on its schedule page, published Nov. 13, 2026, that it streams all 2026-27 Champions League matches, "live and on demand". Which matchday 6 games also air on a CBS TV channel is not yet announced. In the UK, check your provider's listings.
+In the U.S., CBS Sports reported on Aug. 19, 2022, a six-year deal under which CBS and Paramount are the UEFA club competitions' U.S. home through 2029-30. Paramount+ says on its schedule page, dated Dec. 8, 2026, "You can watch and stream all UEFA Champions League matches, all season long, live with Paramount+." Its matchday 6 page, published Dec. 7, 2026, says all 18 matches stream on Paramount+. Which matchday 6 games also air on a CBS TV channel is not yet announced. In the UK, check your provider's listings.
 
 ## Is there a printable Champions League matchday 6 sheet?
 
