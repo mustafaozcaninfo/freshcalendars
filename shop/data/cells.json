@@ -47,7 +47,7 @@
   },
   {
    "cat": "32-inch-digital-calendars",
-   "status": "open",
+   "status": "live",
    "cid": 243,
    "want": 30,
    "min_price": 60,
@@ -59,7 +59,9 @@
     "32 inch digital wall calendar family planner",
     "32 inch digital chore chart calendar"
    ],
-   "note": "Category exists since Dec. 1 (id 243, 18 live on Dec. 7). Top-up only: no mkcat, no move; stop at 60 live."
+   "note": "Category exists since Dec. 1 (id 243, 18 live on Dec. 7). Top-up only: no mkcat, no move; stop at 60 live.",
+   "live": "2026-12-08",
+   "products": 23
   },
   {
    "cat": "15-inch-digital-calendars",
@@ -84,7 +86,7 @@
   },
   {
    "cat": "21-inch-digital-calendars",
-   "status": "open",
+   "status": "live",
    "want": 10,
    "min_price": 15,
    "belongs": "digital calendars with a 21, 21.5 or 22 inch screen",
@@ -95,7 +97,9 @@
     "22 inch digital family calendar touchscreen"
    ],
    "cid": 241,
-   "note": "Category exists since Dec. 1 (id 241, 49 live on Dec. 7). Top-up only: no mkcat, no move; stop at 60 live."
+   "note": "Category exists since Dec. 1 (id 241, 49 live on Dec. 7). Top-up only: no mkcat, no move; stop at 60 live.",
+   "live": "2026-12-08",
+   "products": 57
   },
   {
    "cat": "10-inch-digital-calendars",
