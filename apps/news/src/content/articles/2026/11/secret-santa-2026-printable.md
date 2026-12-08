@@ -3,6 +3,7 @@ title: "Secret Santa 2026 Printable: Draw Sheet and Dec. 17 Mail Date"
 description: "Free Secret Santa 2026 printable with a name-draw sheet, wish lines and exchange dates. The U.S. Postal Service recommends mailing by Thu., Dec. 17."
 type: explainer
 publishedAt: "2026-11-03T23:05:00-05:00"
+updatedAt: "2026-12-07T21:25:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["secret santa printable", "secret santa 2026", "secret santa wish list template", "secret santa draw sheet"]
@@ -31,9 +32,10 @@ assets:
         - { daysBefore: 8, task: "USPS send-by: Ground Advantage and First-Class Mail, Thu., Dec. 17 (lower 48)" }
         - { daysBefore: 7, task: "USPS send-by: Priority Mail, Fri., Dec. 18; our last-Friday exchange" }
         - { daysBefore: 6, task: "USPS send-by: Priority Mail Express, Sat., Dec. 19" }
+        - { daysBefore: 2, task: "UPS Next Day Air send-by for Dec. 24 delivery (per NBC Chicago, FOX 2)" }
       fill: ["Name drawn", "Budget per gift", "Exchange date", "Wish 1", "Wish 2", "Wish 3", "Sizes, colors, allergies"]
       unconfirmed:
-        - { label: "United Parcel Service (UPS) 2026 ground dates", why: "Not yet announced" }
+        - { label: "UPS Ground 2026 send-by date", why: "Varies by location; no single date" }
         - { label: "Federal closure on Christmas Eve, Dec. 24", why: "Not announced" }
 hero:
   src: ../../../../assets/news/secret-santa-2026-printable/secret-santa-2026-printable.webp
@@ -54,7 +56,7 @@ faq:
   - q: "When should a Secret Santa draw happen in 2026?"
     a: "Our planning suggestion is Thu., Dec. 3 if gifts travel by mail, which leaves 14 days before the USPS Ground Advantage send-by date of Thu., Dec. 17. This is a plan, not a rule."
   - q: "What is the last day to mail a Secret Santa gift in 2026?"
-    a: "For delivery before Dec. 25 in the lower 48 states, USPS recommends Thu., Dec. 17 for Ground Advantage and First-Class Mail, Fri., Dec. 18 for Priority Mail and Sat., Dec. 19 for Priority Mail Express. A gift for an earlier party needs an earlier mailing."
+    a: "For delivery before Dec. 25 in the lower 48 states, USPS recommends Thu., Dec. 17 for Ground Advantage and First-Class Mail, Fri., Dec. 18 for Priority Mail and Sat., Dec. 19 for Priority Mail Express. A gift for an earlier party needs an earlier mailing. As a late option, United Parcel Service (UPS) air services for delivery by Thu., Dec. 24 ship by Mon., Dec. 21 (3 Day Select), Tue., Dec. 22 (2nd Day Air) or Wed., Dec. 23 (Next Day Air), according to NBC Chicago and FOX 2 (KTVU)."
   - q: "Is Christmas Eve 2026 a federal holiday?"
     a: "No. The Office of Personnel Management (OPM) lists Fri., Dec. 25, 2026 as Christmas Day. No order giving federal employees Dec. 24 off has been announced as of publication."
 sources:
@@ -64,6 +66,12 @@ sources:
   - title: "Federal Holidays"
     url: "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/"
     publisher: "U.S. Office of Personnel Management"
+  - title: "2026 holiday shipping deadlines: USPS, FedEx, UPS"
+    url: "https://www.nbcchicago.com/news/national-international/2026-holiday-shipping-deadlines-usps-fedex-ups/4023575/"
+    publisher: "NBC Chicago"
+  - title: "Holiday shipping deadlines for 2026: USPS, FedEx, UPS dates for on-time Christmas Eve delivery"
+    url: "https://www.ktvu.com/news/holiday-shipping-deadlines-2026"
+    publisher: "KTVU FOX 2"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -131,4 +139,4 @@ For a bigger gift list beyond the exchange, see our [Christmas gift list and bud
 
 ## What did we leave out?
 
-United Parcel Service (UPS) has not yet announced 2026 ground dates, so none appear here. We print no spending averages or survey figures, because none are in the sources we used.
+UPS Ground has no single send-by date, because it varies by location, and UPS points shippers to its time-in-transit tool. For delivery by Thursday, Dec. 24, UPS 3 Day Select ships by Monday, Dec. 21, 2nd Day Air by Tuesday, Dec. 22 and Next Day Air by Wednesday, Dec. 23, according to NBC Chicago (Dec. 2, 2026) and FOX 2 (Dec. 1, 2026). We print no spending averages or survey figures, because none are in the sources we used.
