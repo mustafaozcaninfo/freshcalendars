@@ -34,6 +34,7 @@ def cat(slug):
 
 def facts(slugs):
     m = json.load(open('.cache/shop/audit/asin-map.json'))
+    if os.path.exists('shop/data/state/asin-map.json'): m.update(json.load(open('shop/data/state/asin-map.json')))   # batch.py post writes the git copy
     for s in slugs:
         ids = sorted((int(i) for i, v in m.items() if v.get('cat') == s), reverse=True); rows = []
         k = max(1, len(ids) // 20)

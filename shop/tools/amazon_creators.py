@@ -107,7 +107,7 @@ def search(keywords, pages=1, **f):
         if s != 200: print(s, json.dumps(r)[:400], file=sys.stderr); break
         sr = r.get('searchResult') or {}; total = sr.get('totalResultCount', total)
         got = sr.get('items') or []; out += [flat(i) for i in got]
-        if len(got) < 10: break
+        if len(got) < 5: break   # a page of 9 is common with a low minPrice; only a near-empty page ends the search
     return out, total
 
 
