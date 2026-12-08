@@ -55,3 +55,8 @@ Newest at the bottom. Each scheduled routine adds a few lines here (shop/ROUTINE
 - Open point, the map: products of the size categories opened Dec. 1 carry `cat: digital-wall-calendars` in `asin-map.json`, so `cat_top.py facts` saw only today's products for 27, 32 and 21 inch (9, 6 and 8 listings) and their sibling blocks still name the parent. Open point, listings: 11386 (DAKboard) says 22 inch in the title and 24 in. in its details; 11375 (BSIMB) says no subscription fees and names paid features; both pages state the conflict.
 - Relink: the run after cells 1 and 2 had 1,211 pages to rewrite (mostly the links to the 612 pages hidden by the early clean), then a second short run for cells 3 and 4; the result is in the line below if both finished.
 - Next run first: `appointment-books-15-minute-slots` and `half-hour-hourly-planners` (both split `hourly-planners`, 153 live), then `one-page-per-day-planners` and `letter-size-weekly-planners`. 10 cells are open, so no refill was due.
+
+## 2026-12-08 setup session (06:15 UTC): early clean finished
+
+- 612 products hidden, 612 redirects, record in `shop/data/state/pruned.json`. One cache clear.
+- `state.py push` fixed: for a product both copies hold, the git copy of `asin-map.json` now wins on push (`batch.py move` and `post` write it directly), so the pull-before-push workaround from the products run is no longer needed.

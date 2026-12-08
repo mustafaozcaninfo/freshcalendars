@@ -16,5 +16,7 @@ for f in FILES:
     if not os.path.exists(src): continue
     d = json.load(open(src))
     if f == 'asin-map.json' and os.path.exists(dst):      # never lose an entry either side added
-        old = json.load(open(dst)); old.update(d); d = old
+        old = json.load(open(dst))
+        # batch.py move and post write the git copy directly, so on push the git copy wins for a product both sides hold
+        d = {**d, **old} if cmd == 'push' else {**old, **d}
     json.dump(d, open(dst, 'w'), indent=0, sort_keys=True); print(cmd, f, len(d))
