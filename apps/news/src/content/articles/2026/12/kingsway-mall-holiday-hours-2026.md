@@ -81,7 +81,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [west-edmonton-mall-holiday-hours-2026, whats-open-christmas-boxing-day-2026-canada-by-province, square-one-holiday-hours-2026]
+related: [west-edmonton-mall-holiday-hours-2026, whats-open-christmas-boxing-day-2026-canada-by-province, southcentre-mall-holiday-hours-2026]
 downloads:
   - group: "Kingsway Mall Holiday Hours 2026 printables"
     title: "Kingsway Mall Holiday Hours 2026: Dec. 24 to Jan. 1"
