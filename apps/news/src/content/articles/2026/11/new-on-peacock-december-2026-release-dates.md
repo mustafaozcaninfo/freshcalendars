@@ -3,7 +3,7 @@ title: "New on Peacock December 2026: Rockefeller Tree Lighting Dec. 2"
 description: "Peacock streams Christmas in Rockefeller Center Wed., Dec. 2, 2026. Every NBA game with ET tip, four Sunday Night Football games and a printable list."
 type: news
 publishedAt: "2026-11-24T06:10:00-05:00"
-updatedAt: "2026-11-24T06:10:00-05:00"
+updatedAt: "2026-12-08T03:31:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["new on Peacock December 2026", "Peacock December 2026", "what's coming to Peacock in December 2026", "NBA on Peacock December 2026 schedule"]
@@ -18,24 +18,24 @@ assets:
     group: peacock-2026
     title: "New on Peacock, December 2026: Watch Checklist"
     subtitle: "NBC specials, Sunday Night Football and every NBA game on Peacock in December 2026; tick each one as you watch"
-    note: "Source: NBC (holiday programming lineup, Nov. 18, 2026), NBC Sports (Sunday Night Football schedule) and Peacock (NBA on Peacock 2026-27 schedule). Dates can change."
+    note: "Source: NBC (holiday programming lineup, Nov. 18, 2026), NBC Sports (Sunday Night Football and NBA schedules) and Peacock (NBA on Peacock 2026-27 schedule). Dates can change."
     data:
       platforms: ["Special", "NFL", "NBA"]
       releases:
         - { date: "2026-12-01", title: "New York Knicks at Chicago Bulls", platforms: ["NBA"], note: "8 p.m. ET / 5 p.m. PT, NBC and Peacock", src: 4, quote: "Tuesday, December 1 | New York Knicks at Chicago Bulls | 8 p.m. ET | NBC, Peacock" }
-        - { date: "2026-12-01", title: "Utah Jazz at Golden State Warriors", platforms: ["NBA"], note: "11 p.m. ET / 8 p.m. PT, NBC and Peacock", src: 4, quote: "Tuesday, December 1 | Utah Jazz at Golden State Warriors | 11 p.m. ET | NBC, Peacock" }
+        - { date: "2026-12-01", title: "Late NBA game (matchup listed two ways)", platforms: ["NBA"], note: "11 p.m. ET, NBC and Peacock; Peacock and NBC Sports list different games", src: 4, quote: "Tuesday, December 1 | Utah Jazz at Golden State Warriors | 11 p.m. ET | NBC, Peacock" }
         - { date: "2026-12-02", title: "Christmas in Rockefeller Center", platforms: ["Special"], note: "8 p.m. ET / 5 p.m. PT, live on NBC, simulcast on Peacock", src: 2, quote: "will air live on Wednesday, Dec. 2 at 8 p.m. ET on NBC" }
-        - { date: "2026-12-02", title: "Christmas with Snoop", platforms: ["Special"], note: "NBC 10 p.m. ET; on Peacock the next day", src: 1, quote: "Wednesday, Dec. 2, 10-11 p.m. and next day on Peacock" }
-        - { date: "2026-12-06", title: "Houston Texans at Pittsburgh Steelers", platforms: ["NFL"], note: "Sunday Night Football; time per NBC's listing", src: 5, quote: "Sun Dec. 6, Houston Texans at Pittsburgh Steelers" }
-        - { date: "2026-12-07", title: "NBA on Peacock (matchup TBD)", platforms: ["NBA"], note: "Peacock; matchup and time not yet announced", src: 4, quote: "Monday, December 7 | TBD | TBD | Peacock" }
+        - { date: "2026-12-02", title: "Christmas with Snoop", platforms: ["Special"], note: "NBC 10 p.m. ET; on Peacock the next day; NBC encore Dec. 17, 10 p.m. ET", src: 1, quote: "Wednesday, Dec. 2, 10-11 p.m. and next day on Peacock (encore Dec. 17 at 10 p.m.)" }
+        - { date: "2026-12-06", title: "Houston Texans at Pittsburgh Steelers", platforms: ["NFL"], note: "Sunday Night Football; 8:20 p.m. ET / 5:20 p.m. PT per NBC Sports Bay Area", src: 5, quote: "Sun Dec. 6, Houston Texans at Pittsburgh Steelers" }
+        - { date: "2026-12-07", title: "Miami Heat at Indiana Pacers", platforms: ["NBA"], note: "7 p.m. ET / 4 p.m. PT, Peacock", src: 11, quote: "The Miami Heat face the Indiana Pacers on December 7 at 7 p.m. ET, streaming exclusively on Peacock." }
         - { date: "2026-12-08", title: "Alan Jackson: The Last Show", platforms: ["Special"], note: "NBC 8-10 p.m.; on Peacock the next day", src: 1, quote: "Tuesday, Dec. 8, 8-10 p.m. and next day on Peacock" }
         - { date: "2026-12-10", title: "NBC100: The Live Celebration", platforms: ["Special"], note: "8-11 p.m. ET/PT, simulcast on Peacock", src: 1, quote: "Thursday, Dec. 10, 8 p.m.-11 p.m. ET/PT and simulcast on Peacock" }
         - { date: "2026-12-13", title: "Buffalo Bills at Green Bay Packers", platforms: ["NFL"], note: "Sunday Night Football; time per NBC's listing", src: 5, quote: "Sun Dec. 13, Buffalo Bills at Green Bay Packers" }
-        - { date: "2026-12-14", title: "Philadelphia 76ers at Orlando Magic", platforms: ["NBA"], note: "7 p.m. ET / 4 p.m. PT, Peacock only", src: 4, quote: "Monday, December 14 | Philadelphia 76ers at Orlando Magic | 7 p.m. ET | Peacock" }
+        - { date: "2026-12-14", title: "Philadelphia 76ers at Orlando Magic", platforms: ["NBA"], note: "7 p.m. ET / 4 p.m. PT, Peacock (also on NBC Sports Network)", src: 4, quote: "Monday, December 14 | Philadelphia 76ers at Orlando Magic | 7 p.m. ET | Peacock" }
         - { date: "2026-12-15", title: "San Antonio Spurs at Cleveland Cavaliers", platforms: ["NBA"], note: "8 p.m. ET / 5 p.m. PT, NBC and Peacock", src: 4, quote: "Tuesday, December 15 | San Antonio Spurs at Cleveland Cavaliers | 8 p.m. ET | NBC, Peacock" }
         - { date: "2026-12-15", title: "Denver Nuggets at Portland Trail Blazers", platforms: ["NBA"], note: "11 p.m. ET / 8 p.m. PT, NBC and Peacock", src: 4, quote: "Tuesday, December 15 | Denver Nuggets at Portland Trail Blazers | 11 p.m. ET | NBC, Peacock" }
         - { date: "2026-12-20", title: "Detroit Lions at Minnesota Vikings", platforms: ["NFL"], note: "Sunday Night Football; time per NBC's listing", src: 5, quote: "Sun Dec. 20, Detroit Lions at Minnesota Vikings" }
-        - { date: "2026-12-21", title: "New York Knicks at Cleveland Cavaliers", platforms: ["NBA"], note: "7 p.m. ET / 4 p.m. PT, Peacock only", src: 4, quote: "Monday, December 21 | New York Knicks at Cleveland Cavaliers | 7 p.m. ET | Peacock" }
+        - { date: "2026-12-21", title: "New York Knicks at Cleveland Cavaliers", platforms: ["NBA"], note: "7 p.m. ET / 4 p.m. PT, Peacock (also on NBC Sports Network)", src: 4, quote: "Monday, December 21 | New York Knicks at Cleveland Cavaliers | 7 p.m. ET | Peacock" }
         - { date: "2026-12-22", title: "Detroit Pistons at Oklahoma City Thunder", platforms: ["NBA"], note: "8 p.m. ET / 5 p.m. PT, NBC and Peacock", src: 4, quote: "Tuesday, December 22 | Detroit Pistons at Oklahoma City Thunder | 8 p.m. ET | NBC, Peacock" }
         - { date: "2026-12-22", title: "Dallas Mavericks at Golden State Warriors", platforms: ["NBA"], note: "10:30 p.m. ET / 7:30 p.m. PT, NBC and Peacock", src: 4, quote: "Tuesday, December 22 | Dallas Mavericks at Golden State Warriors | 10:30 p.m. ET | NBC, Peacock" }
         - { date: "2026-12-27", title: "Jacksonville Jaguars at Dallas Cowboys", platforms: ["NFL"], note: "Sunday Night Football; time per NBC's listing", src: 5, quote: "Sun Dec. 27, Jacksonville Jaguars at Dallas Cowboys" }
@@ -44,8 +44,8 @@ assets:
         - { date: "2026-12-29", title: "Miami Heat at Dallas Mavericks", platforms: ["NBA"], note: "8 p.m. ET / 5 p.m. PT, NBC and Peacock", src: 4, quote: "Tuesday, December 29 | Miami Heat at Dallas Mavericks | 8 p.m. ET | NBC, Peacock" }
         - { date: "2026-12-29", title: "Houston Rockets at Los Angeles Lakers", platforms: ["NBA"], note: "10:30 p.m. ET / 7:30 p.m. PT, NBC and Peacock", src: 4, quote: "Tuesday, December 29 | Houston Rockets at Los Angeles Lakers | 10:30 p.m. ET | NBC, Peacock" }
       unconfirmed:
-        - { label: "Sunday Night Football kickoff times", why: "NBC's schedule release and Peacock's guide list the games without times, and weeks 11-17 are tentative" }
-    description: "Two-page Peacock December 2026 watch checklist: four NBC specials, four Sunday Night Football games and 14 NBA on Peacock slots. Free to print."
+        - { label: "Sunday Night Football kickoff times for Dec. 13, 20 and 27", why: "NBC's schedule release and Peacock's guide list the games without times, and weeks 11-17 are tentative" }
+    description: "Two-page Peacock December 2026 watch checklist: four NBC specials, four Sunday Night Football games and 13 NBA on Peacock slots. Free to print."
     alt: "Printable Peacock December 2026 watch checklist with dated NBC specials, football games and NBA games and boxes to tick"
 hero:
   src: ../../../../assets/news/new-on-peacock-december-2026-release-dates/new-on-peacock-december-2026-release-dates.webp
@@ -61,7 +61,7 @@ hero:
 downloads:
   - group: "New on Peacock printables"
     title: "New on Peacock, December 2026: Watch Checklist"
-    description: "Two-page Peacock December 2026 watch checklist: four NBC specials, four Sunday Night Football games and 14 NBA on Peacock slots. Free to print."
+    description: "Two-page Peacock December 2026 watch checklist: four NBC specials, four Sunday Night Football games and 13 NBA on Peacock slots. Free to print."
     preview: ../../../../assets/news/peacock-2026/peacock-december-2026-watch-list.png
     alt: "Printable Peacock December 2026 watch checklist with dated NBC specials, football games and NBA games and boxes to tick"
     pdf: "/news/downloads/peacock-2026/peacock-december-2026-watch-list.pdf"
@@ -69,7 +69,7 @@ downloads:
     pages: 2
 summary:
   - "NBC's Christmas in Rockefeller Center airs live Wednesday, Dec. 2, 2026 at 8 p.m. ET on NBC and is simulcast on Peacock, with Christmas with Snoop on Peacock the next day."
-  - "Peacock lists 14 NBA slots on eight December 2026 dates, three of them Peacock only: Dec. 7 (matchup to be announced), Dec. 14 and Dec. 21."
+  - "Peacock lists 13 NBA slots on eight December 2026 dates; Dec. 7 (Heat at Pacers), Dec. 14 and Dec. 21 are Peacock games, all at 7 p.m. ET."
   - "Four Sunday Night Football games stream in December, Dec. 6, 13, 20 and 27; NBC calls weeks 11-17 tentative and subject to change."
   - "Peacock had not posted its own December list on Nov. 24; library and original titles come from ScreenRant and CBR, kept only where both agree."
 faq:
@@ -78,7 +78,7 @@ faq:
   - q: "When does Christmas with Snoop come to Peacock?"
     a: "NBC lists it for Wednesday, Dec. 2 at 10 p.m. ET and \"next day on Peacock,\" which is Thursday, Dec. 3."
   - q: "Which NBA games are Peacock only in December 2026?"
-    a: "Peacock's schedule lists Dec. 14 (76ers at Magic, 7 p.m. ET) and Dec. 21 (Knicks at Cavaliers, 7 p.m. ET) as Peacock only, and Dec. 7 as Peacock with the matchup still to be announced."
+    a: "Dec. 7 (Heat at Pacers), Dec. 14 (76ers at Magic) and Dec. 21 (Knicks at Cavaliers), all at 7 p.m. ET. Peacock lists them without NBC; NBC Sports' Aug. 13 release adds that Dec. 14 and Dec. 21 are also presented on NBC Sports Network (NBCSN)."
   - q: "Which Sunday Night Football games are in December 2026?"
     a: "Texans at Steelers on Dec. 6, Bills at Packers on Dec. 13, Lions at Vikings on Dec. 20 and Jaguars at Cowboys on Dec. 27, per NBC Sports. They are tentative and can move."
   - q: "What does Peacock cost in December 2026?"
@@ -120,6 +120,18 @@ sources:
     url: "https://techcrunch.com/2026/08/18/peacock-is-raising-prices-across-all-of-its-streaming-plans"
     publisher: "TechCrunch"
     date: "2026-08-18"
+  - title: "NBC Sports announces its complete 2026-27 NBA regular-season schedule, featuring 100 games across NBC, Peacock, and NBCSN"
+    url: "https://www.nbcsports.com/pressbox/press-releases/nbc-sports-announces-its-complete-2026-27-nba-regular-season-schedule-featuring-100-games-across-nbc-peacock-and-nbcsn"
+    publisher: "NBC Sports"
+    date: "2026-08-13"
+  - title: "How to Watch Miami Heat vs. Indiana Pacers - Peacock NBA Monday (Dec. 7)"
+    url: "https://www.peacocktv.com/blog/how-where-to-watch-heat-vs-pacers-peacock-nba-monday-dec-7"
+    publisher: "Peacock"
+    date: "2026-12-07"
+  - title: "How to watch the Texans-Steelers Sunday Night Football game on NBC and Peacock"
+    url: "https://www.nbcsportsbayarea.com/nfl/texans-steelers-sunday-night-football-week-13-how-to-watch-nbc-peacock/1984315/"
+    publisher: "NBC Sports Bay Area"
+    date: "2026-11-30"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -140,7 +152,7 @@ NBC's lineup of Nov. 18, 2026 names four specials that are on Peacock, live or t
 | Date | Special | Peacock |
 |---|---|---|
 | Wed., Dec. 2 | Christmas in Rockefeller Center, 8-10 p.m. ET on NBC, hosted by Cynthia Erivo | Simulcast on Peacock, and in Spanish on Telemundo |
-| Wed., Dec. 2 | Christmas with Snoop, 10-11 p.m. ET on NBC | The next day, Thu., Dec. 3 |
+| Wed., Dec. 2 | Christmas with Snoop, 10-11 p.m. ET on NBC (NBC encore Thu., Dec. 17, 10 p.m. ET) | The next day, Thu., Dec. 3 |
 | Tue., Dec. 8 | Alan Jackson: The Last Show, 8-10 p.m. ET on NBC | The next day, Wed., Dec. 9 |
 | Thu., Dec. 10 | NBC100: The Live Celebration, 8-11 p.m. ET/PT on NBC | Simulcast on Peacock |
 
@@ -148,17 +160,17 @@ NBC also lists A Saturday Night Live Christmas for Friday, Dec. 11 at 8 p.m. on 
 
 ## What NBA games are on Peacock in December 2026?
 
-Peacock's "NBA on Peacock streaming schedule 2026-27 season" (Oct. 20, 2026) lists 14 December slots on eight dates: 13 named games and one Dec. 7 slot still to be announced. Times are ET as Peacock prints them; PT is three hours earlier.
+Peacock's "NBA on Peacock streaming schedule 2026-27 season" (Oct. 20, 2026) lists 13 December slots on eight dates. Times are ET as Peacock prints them; PT is three hours earlier. Peacock's Dec. 7 page (Dec. 7, 2026) and NBC Sports' schedule release (Aug. 13, 2026) fill the Dec. 7 slot: Heat at Pacers.
 
 | Date | Game | ET | PT | Where |
 |---|---|---|---|---|
 | Tue., Dec. 1 | New York Knicks at Chicago Bulls | 8 p.m. | 5 p.m. | NBC and Peacock |
-| Tue., Dec. 1 | Utah Jazz at Golden State Warriors | 11 p.m. | 8 p.m. | NBC and Peacock |
-| Mon., Dec. 7 | Matchup to be announced (TBD) | To be announced | To be announced | Peacock |
-| Mon., Dec. 14 | Philadelphia 76ers at Orlando Magic | 7 p.m. | 4 p.m. | Peacock only |
+| Tue., Dec. 1 | Late game: Utah Jazz at Golden State Warriors per Peacock, Minnesota Timberwolves at Portland Trail Blazers per NBC Sports | 11 p.m. | 8 p.m. | NBC and Peacock |
+| Mon., Dec. 7 | Miami Heat at Indiana Pacers | 7 p.m. | 4 p.m. | Peacock |
+| Mon., Dec. 14 | Philadelphia 76ers at Orlando Magic | 7 p.m. | 4 p.m. | Peacock (also presented on NBC Sports Network (NBCSN)) |
 | Tue., Dec. 15 | San Antonio Spurs at Cleveland Cavaliers | 8 p.m. | 5 p.m. | NBC and Peacock |
 | Tue., Dec. 15 | Denver Nuggets at Portland Trail Blazers | 11 p.m. | 8 p.m. | NBC and Peacock |
-| Mon., Dec. 21 | New York Knicks at Cleveland Cavaliers | 7 p.m. | 4 p.m. | Peacock only |
+| Mon., Dec. 21 | New York Knicks at Cleveland Cavaliers | 7 p.m. | 4 p.m. | Peacock (also presented on NBCSN) |
 | Tue., Dec. 22 | Detroit Pistons at Oklahoma City Thunder | 8 p.m. | 5 p.m. | NBC and Peacock |
 | Tue., Dec. 22 | Dallas Mavericks at Golden State Warriors | 10:30 p.m. | 7:30 p.m. | NBC and Peacock |
 | Mon., Dec. 28 | Cleveland Cavaliers at Boston Celtics | 8 p.m. | 5 p.m. | NBC and Peacock |
@@ -166,11 +178,11 @@ Peacock's "NBA on Peacock streaming schedule 2026-27 season" (Oct. 20, 2026) lis
 | Tue., Dec. 29 | Miami Heat at Dallas Mavericks | 8 p.m. | 5 p.m. | NBC and Peacock |
 | Tue., Dec. 29 | Houston Rockets at Los Angeles Lakers | 10:30 p.m. | 7:30 p.m. | NBC and Peacock |
 
-Eleven of the 14 slots are on NBC and Peacock. Peacock lists the Dec. 14 and Dec. 21 games, and the Dec. 7 slot, as Peacock only.
+Ten of the 13 slots are on NBC and Peacock. The Dec. 7, Dec. 14 and Dec. 21 games are Peacock games at 7 p.m. ET; NBC Sports' release also lists Dec. 14 and Dec. 21 on NBCSN. For the Dec. 1 late game, Peacock's Oct. 20 page and NBC Sports' Aug. 13 release list different matchups; both agree on an 11 p.m. ET game on NBC and Peacock.
 
 ## Which Sunday Night Football games stream on Peacock in December 2026?
 
-NBC Sports' 2026 Sunday Night Football schedule (May 14, 2026) and Peacock's NFL guide (updated Nov. 17, 2026) list four December games on NBC and Peacock. The release says weeks 11 to 17 "are tentatively scheduled and subject to change" under the National Football League's flexible scheduling. Neither page gives a kickoff time for these four games, so check NBC's listing for the time.
+NBC Sports' 2026 Sunday Night Football schedule (May 14, 2026) and Peacock's NFL guide (updated Nov. 17, 2026) list four December games on NBC and Peacock. The release says weeks 11 to 17 "are tentatively scheduled and subject to change" under the National Football League's flexible scheduling. Neither page gives a kickoff time for these four games. NBC Sports Bay Area (Nov. 30, 2026) said kickoff for Texans-Steelers on Dec. 6 was set for 5:20 p.m. PT (8:20 p.m. ET). No official time is listed for Dec. 13, 20 and 27, so check NBC's listing.
 
 | Date | Game | Week |
 |---|---|---|
@@ -204,8 +216,8 @@ TVLine and TechCrunch both reported on Aug. 18, 2026 that Peacock raised its pla
 
 ## Print the Peacock December 2026 watch checklist
 
-The two-page printable, "New on Peacock, December 2026: Watch Checklist," lists the four NBC specials, the four Sunday Night Football games and all 14 NBA slots in date order, with ET and PT times and a box to tick for each. Football kickoff times are printed as "time per NBC's listing" because none is published. Pair it with a [December 2026 calendar](/december-calendars.html), and see [When is Christmas?](/when-is/christmas/) for the holiday itself. For other services, see [New on Netflix December 2026](/news/new-on-netflix-december-2026-release-dates/) and [New on Hulu December 2026](/news/new-on-hulu-december-2026-release-dates/).
+The two-page printable, "New on Peacock, December 2026: Watch Checklist," lists the four NBC specials, the four Sunday Night Football games and all 13 NBA slots in date order, with ET and PT times and a box to tick for each. Football kickoff times for Dec. 13, 20 and 27 are printed as "time per NBC's listing" because none is published. Pair it with a [December 2026 calendar](/december-calendars.html), and see [When is Christmas?](/when-is/christmas/) for the holiday itself. For other services, see [New on Netflix December 2026](/news/new-on-netflix-december-2026-release-dates/) and [New on Hulu December 2026](/news/new-on-hulu-december-2026-release-dates/).
 
 ## Where the Peacock December 2026 dates come from
 
-Special dates come from NBC's releases of Nov. 17 and Nov. 18, 2026, football from NBC Sports (May 14, 2026) and Peacock's NFL guide, basketball from Peacock's NBA schedule (Oct. 20, 2026), library titles from ScreenRant and CBR (Nov. 23, 2026) and prices from TVLine and TechCrunch (Aug. 18, 2026). If Peacock posts its own list or a game moves, this story, its tables and the printable change together.
+Special dates come from NBC's releases of Nov. 17 and Nov. 18, 2026, football from NBC Sports (May 14, 2026), NBC Sports Bay Area (Nov. 30, 2026) and Peacock's NFL guide, basketball from Peacock's NBA schedule (Oct. 20, 2026), NBC Sports' NBA release (Aug. 13, 2026) and Peacock's Dec. 7 game page, library titles from ScreenRant and CBR (Nov. 23, 2026) and prices from TVLine and TechCrunch (Aug. 18, 2026). If Peacock posts its own list or a game moves, this story, its tables and the printable change together.

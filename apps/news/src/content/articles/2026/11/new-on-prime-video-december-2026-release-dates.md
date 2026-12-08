@@ -1,9 +1,9 @@
 ---
 title: "New on Prime Video December 2026: Beast Games Season 3 Dec. 16"
-description: "Beast Games season 3 starts on Prime Video Wed., Dec. 16. Thursday Night Football kickoffs in ET and PT for all five December games, plus a printable."
+description: "Beast Games season 3 starts on Prime Video Wed., Dec. 16. Amazon's December list, NBA Cup games and Thursday Night Football kickoffs, plus a printable."
 type: news
 publishedAt: "2026-11-24T06:00:00-05:00"
-updatedAt: "2026-11-24T06:00:00-05:00"
+updatedAt: "2026-12-08T03:30:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["new on Prime Video December 2026", "Prime Video December 2026", "what's coming to Prime Video in December 2026", "Thursday Night Football December 2026 Prime Video", "Beast Games season 3 release date"]
@@ -32,8 +32,7 @@ assets:
         - { date: "2026-12-31", title: "Ravens at Bengals", platforms: ["Thursday Night Football"], note: "Week 17, 8:15 p.m. ET / 5:15 p.m. PT", src: 4, quote: ["Week 17—Thursday, December 31: Baltimore Ravens at Cincinnati Bengals", "Games kick off at 8:15 p.m. ET."] }
         - { date: "2027-01-13", title: "Beast Games season 3 finale", platforms: ["Prime Video"], note: "One-episode finale", src: 2, quote: "Two new episodes follow each week until the one-episode season finale on Wednesday, January 13." }
       unconfirmed:
-        - { label: "Amazon's full December 2026 Prime Video list", why: "Amazon had not posted one on Nov. 24" }
-        - { label: "NBA Cup knockout games on Prime Video", why: "Amazon had not said which knockout games stream there" }
+        - { label: "NBA Cup championship matchup on Dec. 11", why: "Set by the Dec. 8 semifinals; not yet known" }
     description: "One-page Prime Video December 2026 watch checklist: The Man with the Bag, Beast Games season 3, One Night in Idaho and five Thursday Night Football games."
     alt: "Printable Prime Video December 2026 watch checklist with nine dated items and boxes to tick"
 hero:
@@ -57,9 +56,9 @@ downloads:
     pages: 1
 summary:
   - "Amazon says Beast Games season 3 premieres Wednesday, Dec. 16, 2026 with three episodes, then two new episodes a week until a one-episode finale on Wednesday, Jan. 13."
-  - "The Man with the Bag, the Arnold Schwarzenegger Christmas movie, premieres globally on Prime Video on Wednesday, Dec. 2, per Amazon."
   - "Thursday Night Football has five December games on Prime Video, Dec. 3, 10, 17, 24 and 31, each kicking off at 8:15 p.m. ET (5:15 p.m. PT)."
-  - "Amazon had not posted a full December 2026 list on Nov. 24, so only dates Amazon or the NFL schedule page confirm are listed."
+  - "Amazon posted its December 2026 list on Dec. 1: Maxton Hall season 3 on Dec. 9, The Strangers - Chapter 3 on Dec. 14, Mortal Kombat II on Dec. 28 and more."
+  - "Prime Video streams the NBA Cup semifinals on Tue., Dec. 8 (7 p.m. and 9:30 p.m. ET); NBA.com puts the Dec. 11 championship at 8 p.m. ET."
 faq:
   - q: "When does Beast Games season 3 come out on Prime Video?"
     a: "Wednesday, Dec. 16, 2026, with three episodes. Amazon says two new episodes follow each week until the one-episode finale on Wednesday, Jan. 13."
@@ -70,9 +69,11 @@ faq:
   - q: "When is The Man with the Bag on Prime Video?"
     a: "Wednesday, Dec. 2, 2026. Amazon says it premieres globally that day and gives no time."
   - q: "Is the NBA Cup on Prime Video in December 2026?"
-    a: "Not confirmed here. NBA.com lists the quarterfinals for Dec. 4-5, the semifinals for Dec. 8 and/or Dec. 9 and the final for Dec. 11, but Amazon had not said which knockout games stream on Prime Video."
+    a: "Yes. Amazon's December list has the quarterfinals on Dec. 4-5, the semifinals on Tue., Dec. 8 (Celtics at Hawks, 7 p.m. ET; Spurs at Grizzlies, 9:30 p.m. ET) and the championship on Fri., Dec. 11, matchup to be decided Dec. 8. NBA.com gives 8 p.m. ET for the final."
+  - q: "What else is new on Prime Video in December 2026?"
+    a: "Amazon's Dec. 1 list adds Maxton Hall season 3 (Dec. 9), The Strangers - Chapter 3 (Dec. 14), Passenger and I Can Only Imagine 2 (Dec. 21) and Mortal Kombat II (Dec. 28), plus earlier December premieres in the table."
   - q: "Can the Prime Video December 2026 dates change?"
-    a: "Yes. Amazon had not posted a full December list on Nov. 24, so check Amazon before you plan a watch night."
+    a: "Yes. Amazon gives dates but no times for its streaming titles, so check Amazon before you plan a watch night."
 sources:
   - title: "'The Man with the Bag' starring Arnold Schwarzenegger: Prime Video release date, cast, trailer, and more"
     url: "https://www.aboutamazon.com/news/entertainment/the-man-with-the-bag-arnold-schwarzenegger-christmas-movie-prime-video"
@@ -81,7 +82,7 @@ sources:
   - title: "How to watch Beast Games Season 3 on Prime Video"
     url: "https://www.aboutamazon.com/news/entertainment/mr-beast-prime-video-beast-games-season-three"
     publisher: "Amazon"
-    date: "2026-11-16"
+    date: "2026-12-04"
   - title: "Amazon entertainment news: Watch the trailer for 'One Night in Idaho: Catching a Killer'"
     url: "https://www.aboutamazon.com/news/entertainment"
     publisher: "Amazon"
@@ -93,7 +94,11 @@ sources:
   - title: "Emirates NBA Cup key dates"
     url: "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule"
     publisher: "NBA.com"
-    date: "2026-11-21"
+    date: "2026-12-07"
+  - title: "New on Prime Video in December 2026: Maxton Hall Season 3, The Man with the Bag, NFL and NBA games"
+    url: "https://www.aboutamazon.com/news/entertainment/prime-video-december-films-shows-sports-2026"
+    publisher: "Amazon"
+    date: "2026-12-01"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -105,9 +110,7 @@ related: [thursday-night-football-schedule-2026-remaining-games, new-on-netflix-
 draft: false
 ---
 
-**Beast Games season 3 premieres on Prime Video on Wednesday, Dec. 16, 2026, with three episodes, according to Amazon's Nov. 16 guide.** Amazon had not posted a full December list on Nov. 24, so this page keeps the dates Amazon confirms: The Man with the Bag, Beast Games, One Night in Idaho and five Thursday Night Football games with kickoffs in ET and PT. A free printable checklist follows.
-
-Several movie dates differ between published December lists, so they are left out until Amazon confirms them.
+**Beast Games season 3 premieres on Prime Video on Wednesday, Dec. 16, 2026, with three episodes, according to Amazon's Beast Games page (updated Dec. 4).** Amazon posted its December list on Dec. 1, with dates but no times. This page adds its new titles to The Man with the Bag, One Night in Idaho, five Thursday Night Football games with kickoffs in ET and PT, and the NBA Cup knockout games. A free printable checklist follows.
 
 ## Which Prime Video premieres and games are dated in December 2026?
 
@@ -115,14 +118,22 @@ Several movie dates differ between published December lists, so they are left ou
 |---|---|---|---|
 | Dec. 2 | Wednesday | The Man with the Bag (movie) | Premieres globally; no time given |
 | Dec. 3 | Thursday | Chiefs at Rams (Week 13) | 8:15 p.m. ET / 5:15 p.m. PT |
+| Dec. 3 | Thursday | Eli Manning Presents: The Undercovers | Date only |
+| Dec. 4 | Friday | The Devil's Hour (season 3) and Quiz from God | Date only |
+| Dec. 5 | Saturday | Sacred Jewel | Date only |
+| Dec. 7 | Monday | Billie Eilish - Hit Me Hard And Soft: The Tour (2026), Lee Cronin's The Mummy (2026), Shelter (2026) | Date only |
+| Dec. 9 | Wednesday | Maxton Hall (season 3) | Date only |
 | Dec. 10 | Thursday | Vikings at Patriots (Week 14) | 8:15 p.m. ET / 5:15 p.m. PT |
+| Dec. 14 | Monday | The Strangers - Chapter 3 (2026) | Date only |
 | Dec. 16 | Wednesday | Beast Games season 3 | Three episodes |
 | Dec. 17 | Thursday | 49ers at Chargers (Week 15) | 8:15 p.m. ET / 5:15 p.m. PT |
 | Dec. 24 | Thursday | Texans at Eagles (Week 16) | 8:15 p.m. ET / 5:15 p.m. PT |
+| Dec. 21 | Monday | Passenger (2026) and I Can Only Imagine 2 (2026) | Date only |
+| Dec. 28 | Monday | Mortal Kombat II (2026) | Date only |
 | Dec. 28 | Monday | One Night in Idaho: Catching a Killer (docuseries) | Episode count not announced |
 | Dec. 31 | Thursday | Ravens at Bengals (Week 17) | 8:15 p.m. ET / 5:15 p.m. PT |
 
-Amazon's page for The Man with the Bag (updated Nov. 2) says: "The Man with the Bag premieres globally on Prime Video on December 2, 2026." For One Night in Idaho, Amazon's Nov. 18 headline reads: "Watch the trailer for 'One Night in Idaho: Catching a Killer,' coming to Prime Video December 28." For November titles, see [New on Prime Video November 2026](/news/new-on-prime-video-november-2026-rings-of-power-season-3/). [Maxton Hall season 3](/news/maxton-hall-season-3-release-date-december-9-prime-video/) has its own story.
+Amazon's Dec. 1 list, "New on Prime Video in December 2026: Maxton Hall Season 3, The Man with the Bag, NFL and NBA games," gives dates and no times; Dec. 1 library titles are not listed here. Amazon's page for The Man with the Bag (updated Nov. 2) says: "The Man with the Bag premieres globally on Prime Video on December 2, 2026." For One Night in Idaho, Amazon's Nov. 18 headline reads: "Watch the trailer for 'One Night in Idaho: Catching a Killer,' coming to Prime Video December 28." For November titles, see [New on Prime Video November 2026](/news/new-on-prime-video-november-2026-rings-of-power-season-3/). [Maxton Hall season 3](/news/maxton-hall-season-3-release-date-december-9-prime-video/), out Dec. 9, has its own story.
 
 ## When do new Beast Games season 3 episodes come out?
 
@@ -152,7 +163,19 @@ Dec. 24 and Dec. 31 are Thursdays. For all remaining games, see the [Thursday Ni
 
 ## Is the NBA Cup on Prime Video in December 2026?
 
-NBA.com's "Emirates NBA Cup key dates" (updated Nov. 21) lists the quarterfinals for Dec. 4-5, the semifinals for Dec. 8 and/or Dec. 9 and the championship for Dec. 11 at Hinkle Fieldhouse in Indianapolis. Amazon had not said which knockout games stream on Prime Video, so none are listed here. See the [NBA Cup 2026 schedule](/news/nba-cup-2026-schedule-dates-group-play-knockouts-final-indianapolis/) for the full dates.
+Yes. Amazon's December list has the quarterfinals, the semifinals and the championship on Prime Video. NBA.com's "Emirates NBA Cup key dates" (updated Dec. 7) lists the same semifinals and "Emirates NBA Cup Championship (8 p.m. ET, Prime Video)" at Hinkle Fieldhouse in Indianapolis. The 8 p.m. ET championship time comes from NBA.com only; Amazon gives no time for it.
+
+| Date | Round | Game | Time (ET) |
+|---|---|---|---|
+| Fri., Dec. 4 | Quarterfinal | 76ers at Hawks | 7 p.m. |
+| Fri., Dec. 4 | Quarterfinal | Spurs at Mavericks | 9:30 p.m. |
+| Sat., Dec. 5 | Quarterfinal | Celtics at Pistons | 7:30 p.m. |
+| Sat., Dec. 5 | Quarterfinal | Grizzlies at Trail Blazers | 10 p.m. |
+| Tue., Dec. 8 | Semifinal | Boston Celtics at Atlanta Hawks | 7 p.m. |
+| Tue., Dec. 8 | Semifinal | San Antonio Spurs at Memphis Grizzlies | 9:30 p.m. |
+| Fri., Dec. 11 | Championship | To be decided Dec. 8 | 8 p.m. (NBA.com) |
+
+NBA.com lists the quarterfinal results as Hawks 107, Sixers 98; Spurs 129, Mavericks 122; Celtics 117, Pistons 103; and Grizzlies 102, Trail Blazers 88. The semifinals are on Dec. 8 only. See the [NBA Cup 2026 schedule](/news/nba-cup-2026-schedule-dates-group-play-knockouts-final-indianapolis/) for the full dates.
 
 ## Print the Prime Video December 2026 watch checklist
 
@@ -160,4 +183,4 @@ The one-page printable, "New on Prime Video, December 2026: Watch Checklist," li
 
 ## Where the Prime Video December 2026 dates come from
 
-Every date comes from Amazon (aboutamazon.com) pages dated Nov. 2, Nov. 16, Nov. 18 and May 14, 2026, and the NBA Cup dates from NBA.com (Nov. 21, 2026). Not yet announced: Amazon's full December list and the NBA Cup games on Prime Video. If Amazon posts a list or changes a date, this story, the tables and the printable change together.
+Every date comes from Amazon (aboutamazon.com) pages dated Nov. 2, Nov. 18, Dec. 1 and Dec. 4, 2026 and May 14, 2026, and the NBA Cup results and championship time from NBA.com (Dec. 7, 2026). Not yet announced: the NBA Cup championship matchup, set on Dec. 8. If Amazon changes a date, this story, the tables and the printable change together.
