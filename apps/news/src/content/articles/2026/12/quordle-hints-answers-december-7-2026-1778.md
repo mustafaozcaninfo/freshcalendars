@@ -44,7 +44,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [quordle-hints-answers-december-6-2026-1777, wordle-hint-answer-today-december-7-2026-1997, nyt-connections-hints-answers-december-7-2026-1275]
+related: [quordle-hints-answers-december-8-2026-1779, wordle-hint-answer-today-december-7-2026-1997, nyt-connections-hints-answers-december-7-2026-1275]
 draft: false
 ---
 **Quordle #1778 from Merriam-Webster is live for Monday, Dec. 7, 2026, with tap-to-reveal clues for all four words, letter counts and the solutions below a spoiler line.** No clue uses an answer or a word built from one.

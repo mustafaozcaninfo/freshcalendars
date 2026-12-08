@@ -34,7 +34,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [waffle-answer-hints-today-december-6-2026-1780, wordle-hint-answer-today-december-7-2026-1997, nyt-connections-hints-answers-december-7-2026-1275]
+related: [waffle-answer-hints-today-december-8-2026-1782, waffle-answer-hints-today-december-6-2026-1780, wordle-hint-answer-today-december-7-2026-1997]
 draft: false
 ---
 **Waffle (wafflegame.net) puzzle #1781, the Monday, Dec. 7, 2026 board, opens with 6 of its 21 tiles on the right squares.** Six clues come first, then a count of which word already has the most letters in place. The words and the route sit behind a spoiler marker.

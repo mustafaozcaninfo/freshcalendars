@@ -56,7 +56,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [nyt-connections-sports-edition-hints-answers-december-6-2026-804, nyt-connections-hints-answers-december-7-2026-1275, wordle-hint-answer-today-december-7-2026-1997]
+related: [nyt-connections-sports-edition-hints-answers-december-6-2026-804, nyt-connections-hints-answers-december-7-2026-1275, nyt-connections-sports-edition-hints-answers-december-8-2026-806]
 draft: false
 ---
 
