@@ -1,9 +1,9 @@
 ---
-title: "Liga MX Liguilla 2026 Dates: Quarterfinals Nov. 25, Final Dec. 10-13"
-description: "Liga MX Liguilla quarterfinal second legs are Nov. 28-29, from 8 p.m. ET. Pairings, first-leg scores, ET, CT and PT times, Final dates and a printable."
+title: "Liga MX Liguilla 2026: Cruz Azul vs Chivas Final Dec. 10 and 13"
+description: "Cruz Azul and Chivas play the Liga MX Apertura 2026 Final on Dec. 10 (9 p.m. ET) and Dec. 13 (9:07 p.m. ET). Semifinal results, PT times and a printable."
 type: news
 publishedAt: "2026-11-01T20:55:00-05:00"
-updatedAt: "2026-11-27T21:30:00-05:00"
+updatedAt: "2026-12-08T15:25:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["Liguilla Apertura 2026 dates", "Liga MX playoffs 2026 schedule", "Liga MX Liguilla 2026 start", "Liga MX final 2026 date", "Cruz Azul Liguilla 2026"]
@@ -22,17 +22,18 @@ assets:
       - ["Fri., Nov. 20 to Sun., Nov. 22", "Jornada 17, last regular-season round"]
       - ["Wed., Nov. 25 to Thu., Nov. 26", "Quarterfinal first legs"]
       - ["Sat., Nov. 28 to Sun., Nov. 29", "Quarterfinal second legs (4 ties)"]
-      - ["Wed., Dec. 2 to Thu., Dec. 3", "Semifinal first legs"]
-      - ["Sat., Dec. 5 to Sun., Dec. 6", "Semifinal second legs"]
-      - ["Thu., Dec. 10 to Sun., Dec. 13", "Final (Dec. 24-27 if Toluca is a finalist)"]
-    note: "Source: Liga MX (ligamx.net), TUDN and Claro Sports (Nov. 2026). Semifinal and Final kickoff times not yet set."
+      - ["Wed., Dec. 2 to Thu., Dec. 3", "Semifinal first legs (played)"]
+      - ["Sat., Dec. 5 to Sun., Dec. 6", "Semifinal second legs (played)"]
+      - ["Thu., Dec. 10, 9 p.m. ET", "Final first leg: Cruz Azul v Chivas, Estadio Banorte"]
+      - ["Sun., Dec. 13, 9:07 p.m. ET", "Final second leg: Chivas v Cruz Azul, Estadio Akron"]
+    note: "Source: Liga MX (ligamx.net), Claro Sports, Publimetro, TUDN and Infobae (Dec. 2026). U.S. channels for the Final not yet announced."
     noKit: "printable predates the kits; a silent update keeps its layout and changes the facts only"
-    description: "Dated Liga MX Apertura 2026 Liguilla calendar from Jornada 17 on Nov. 22 to the Final on Dec. 10-13, one page."
+    description: "Dated Liga MX Apertura 2026 Liguilla calendar from Jornada 17 on Nov. 22 to the Final on Dec. 10 and 13, one page."
     alt: "Printable Liga MX Liguilla Apertura 2026 calendar from Jornada 17 to the Final in December"
 hero:
   src: ../../../../assets/news/liga-mx-liguilla-apertura-2026-dates-quarterfinals-semifinals-final-schedule/liga-mx-liguilla-apertura-2026-dates-quarterfinals-semifinals-final-schedule.webp
   alt: "Liguilla Apertura 2026: the exterior of Estadio Azteca in Mexico City seen from the street"
-  caption: "File photo of the outside of Estadio Azteca (now Estadio Banorte) in Mexico City. The Apertura 2026 quarterfinal first legs were played Nov. 25-26; second legs are Nov. 28-29, per Liga MX and TUDN."
+  caption: "File photo of the outside of Estadio Azteca (now Estadio Banorte) in Mexico City. The Apertura 2026 Final opens Dec. 10 at Estadio Banorte, per Claro Sports, Publimetro, TUDN and Infobae."
   credit: "Photo: Aztec1989 / Wikimedia Commons, edited"
   license:
     name: "CC BY-SA 3.0"
@@ -40,19 +41,19 @@ hero:
     source: "https://commons.wikimedia.org/wiki/File:Estadio_Azteca_2.JPG"
     author: "Aztec1989"
 summary:
-  - "Liga MX quarterfinal second legs are Sat., Nov. 28 (Atlas v Toluca 8 p.m. ET, América v Monterrey 10:10 p.m. ET) and Sun., Nov. 29 (Guadalajara v Pachuca 8:07 p.m. ET, Cruz Azul v León 10 p.m. ET)."
-  - "First legs: Toluca 2-0 Atlas, Monterrey 0-0 América, Pachuca 2-1 Guadalajara, León 0-4 Cruz Azul, per Claro Sports, Infobae and Excélsior."
-  - "The regular season ended with the top eight set and no Play-In; semifinals are Dec. 2-3 and Dec. 5-6 with kickoff times not yet set."
-  - "The Final is Dec. 10-13, or Dec. 24-27 if Toluca reaches it, because Toluca starts the FIFA Intercontinental Cup on Dec. 9, per TUDN and Excélsior."
+  - "The Liga MX Apertura 2026 Final is Cruz Azul v Chivas (Guadalajara): first leg Thu., Dec. 10 at 9 p.m. ET, second leg Sun., Dec. 13 at 9:07 p.m. ET, per Claro Sports, Publimetro, TUDN and Infobae."
+  - "Cruz Azul beat Toluca 2-0 on Dec. 5 to win the semifinal 3-2 on aggregate; Chivas drew Monterrey 1-1 on Dec. 6 and advanced on league position."
+  - "Quarterfinals: Cruz Azul beat León 6-2 on aggregate, and Chivas came back to beat Pachuca after losing the first leg 2-1."
+  - "U.S. channels for the Final are not yet announced."
 faq:
-  - q: "When are the Liguilla quarterfinal second legs?"
-    a: "Sat., Nov. 28 and Sun., Nov. 29, 2026. Liga MX lists Atlas v Toluca at 7 p.m. in Mexico City (8 p.m. ET) and América v Monterrey at 9:10 p.m. (10:10 p.m. ET) on Saturday; Guadalajara v Pachuca at 7:07 p.m. (8:07 p.m. ET) and Cruz Azul v León at 9 p.m. (10 p.m. ET) on Sunday."
-  - q: "Is there a Play-In in the Apertura 2026?"
-    a: "No. TUDN and Claro Sports both report that the Play-In was eliminated, and the quarterfinals are made up of the top eight in the general table."
   - q: "When is the Liga MX Final 2026?"
-    a: "Dec. 10-13, per TUDN and Excélsior. TUDN says it moves to Dec. 24-27 if Toluca reaches it."
-  - q: "What time are the semifinals?"
-    a: "Kickoff times are not yet set. Excélsior and Infobae give first legs on Wed., Dec. 2 and Thu., Dec. 3 and second legs on Sat., Dec. 5 and Sun., Dec. 6."
+    a: "Cruz Azul v Chivas: first leg Thu., Dec. 10 at Estadio Banorte and second leg Sun., Dec. 13 at Estadio Akron, per Claro Sports, Publimetro, TUDN and Infobae. Liga MX's site shows only Final news, not the times."
+  - q: "What time is the Liga MX Final in ET and PT?"
+    a: "The first leg is 8 p.m. in Mexico City (9 p.m. ET, 6 p.m. PT). The second leg is 8:07 p.m. in Mexico City (9:07 p.m. ET, 6:07 p.m. PT) per Claro Sports, Publimetro and TUDN; Infobae lists 8:06 p.m."
+  - q: "How did Cruz Azul and Chivas reach the Final?"
+    a: "Cruz Azul beat Toluca 2-1 away on Dec. 2 and 2-0 at home on Dec. 5 (3-2 aggregate). Chivas drew Monterrey 0-0 on Dec. 3 and 1-1 on Dec. 6; they advanced as the higher seed."
+  - q: "Is there a Play-In in the Apertura 2026?"
+    a: "No. TUDN and Claro Sports both report that the Play-In was eliminated, and the quarterfinals were made up of the top eight in the general table."
   - q: "What is Mexico City time compared with Eastern Time?"
     a: "Mexico City does not use daylight saving time. Since U.S. clocks fell back on Nov. 1, it is 1 hour behind Eastern Time (ET), the same as Central Time (CT) and 2 hours ahead of Pacific Time (PT)."
 sources:
@@ -69,7 +70,7 @@ sources:
   - title: "Liga MX general table and calendar"
     url: "https://ligamx.net"
     publisher: "Liga MX"
-    date: "2026-11-27"
+    date: "2026-12-08"
   - title: "Liga MX quarterfinal schedule"
     url: "https://www.tudn.com/futbol/liga-mx"
     publisher: "TUDN"
@@ -82,6 +83,50 @@ sources:
     url: "https://www.clarosports.com/futbol/liga-mx/toluca-vs-atlas-liguilla-del-apertura-2026-horario-alineaciones-y-donde-ver-los-cuartos-de-final-de-la-liga-mx/"
     publisher: "Claro Sports"
     date: "2026-11-25"
+  - title: "Cruz Azul sufre ante León pero completa el trámite y avanza a semifinal"
+    url: "https://www.telemundo.com/deportes/futbol-estelar-liga-mx/cruz-azul-sufre-ante-leon-pero-completa-el-tramite-y-avanza-a-semifina-rcna611920"
+    publisher: "Telemundo"
+    date: "2026-11-29"
+  - title: "Cruz Azul avanza a semifinales y Chivas firma una remontada espectacular en la Liguilla"
+    url: "https://www.cronica.com.mx/deportes/2026/11/29/cruz-azul-avanza-a-semifinales-y-chivas-firma-una-remontada-espectacular-en-la-liguilla/"
+    publisher: "Crónica"
+    date: "2026-11-29"
+  - title: "Toluca golpea al campeón y toma ventaja rumbo a la final"
+    url: "https://www.cronica.com.mx/deportes/2026/12/02/toluca-golpea-al-campeon-y-toma-ventaja-rumbo-a-la-final/"
+    publisher: "Crónica"
+    date: "2026-12-02"
+  - title: "Toluca vence 2-1 a Cruz Azul y deja abierta la semifinal del Apertura 2026"
+    url: "https://www.diariodemexico.com/arena-deportiva/toluca-vence-2-1-cruz-azul-deja-abierta-semifinal-apertura-2026"
+    publisher: "Diario de México"
+    date: "2026-12-03"
+  - title: "Cruz Azul vs Toluca en vivo: resultados de la semifinal de vuelta, Apertura 2026"
+    url: "https://www.elfinanciero.com.mx/deportes/2026/12/05/cruz-azul-vs-toluca-en-vivo-resultados-de-la-semifinal-de-vuelta-apertura-2026/"
+    publisher: "El Financiero"
+    date: "2026-12-05"
+  - title: "Chivas está en la Final: el Guadalajara elimina a Monterrey y se enfrentará a Cruz Azul"
+    url: "https://www.clarosports.com/futbol/liga-mx/chivas-esta-en-la-final-el-guadalajara-elimina-a-monterrey-y-se-enfrentara-a-cruz-azul-por-el-titulo-del-apertura-2026/"
+    publisher: "Claro Sports"
+    date: "2026-12-06"
+  - title: "Chivas vs Monterrey en vivo: semifinal de vuelta del Apertura 2026"
+    url: "https://www.elimparcial.com/deporte/2026/12/06/chivas-vs-monterrey-en-vivo-sigue-el-minuto-a-minuto-de-la-semifinal-de-vuelta-del-apertura-2026-de-la-liga-mx/"
+    publisher: "El Imparcial"
+    date: "2026-12-06"
+  - title: "La Liga MX confirma horarios y fechas para la Final del Apertura 2026"
+    url: "https://www.clarosports.com/futbol/liga-mx/la-liga-mx-confirma-horarios-y-fechas-para-la-final-del-apertura-2026/"
+    publisher: "Claro Sports"
+    date: "2026-12-07"
+  - title: "Liga MX revela fechas y horarios para la gran final entre Chivas y Cruz Azul"
+    url: "https://www.publimetro.com.mx/deportes/2026/12/07/liga-mx-revela-fechas-y-horarios-para-la-gran-final-entre-chivas-y-cruz-azul/"
+    publisher: "Publimetro"
+    date: "2026-12-07"
+  - title: "Final Liga MX: fechas y horarios de la Final del Apertura 2026, Chivas y Cruz Azul"
+    url: "https://www.tudn.com/futbol/liga-mx/final-liga-mx-fechas-horarios-final-apertura-2026-chivas-y-cruz-azul"
+    publisher: "TUDN"
+    date: "2026-12-07"
+  - title: "Chivas vs Cruz Azul: horario confirmado para la gran final del Apertura 2026"
+    url: "https://www.infobae.com/mexico/2026/12/07/chivas-vs-cruz-azul-horario-confirmado-para-la-gran-final-del-apertura-2026/"
+    publisher: "Infobae"
+    date: "2026-12-07"
 internalLinks:
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
@@ -91,7 +136,7 @@ related: [copa-sudamericana-final-2026-atletico-mineiro-boca-time-barranquilla, 
 downloads:
   - group: "Liga MX Liguilla Apertura 2026 Calendar printables"
     title: "Liga MX Liguilla Apertura 2026 Calendar"
-    description: "Dated Liga MX Apertura 2026 Liguilla calendar from Jornada 17 on Nov. 22 to the Final on Dec. 10-13, one page."
+    description: "Dated Liga MX Apertura 2026 Liguilla calendar from Jornada 17 on Nov. 22 to the Final on Dec. 10 and 13, one page."
     preview: ../../../../assets/news/liga-mx-2026/liga-mx-liguilla-apertura-2026.png
     alt: "Printable Liga MX Liguilla Apertura 2026 calendar from Jornada 17 to the Final in December"
     pdf: "/news/downloads/liga-mx-2026/liga-mx-liguilla-apertura-2026.pdf"
@@ -99,7 +144,7 @@ downloads:
     pages: 1
   - group: "Liga MX Liguilla Apertura 2026 Calendar printables"
     title: "Liga MX Liguilla Apertura 2026 Calendar (ink saver)"
-    description: "Dated Liga MX Apertura 2026 Liguilla calendar from Jornada 17 on Nov. 22 to the Final on Dec. 10-13, one page. Ink-saver version."
+    description: "Dated Liga MX Apertura 2026 Liguilla calendar from Jornada 17 on Nov. 22 to the Final on Dec. 10 and 13, one page. Ink-saver version."
     preview: ../../../../assets/news/liga-mx-2026/liga-mx-liguilla-apertura-2026-ink.png
     alt: "Printable Liga MX Liguilla Apertura 2026 calendar from Jornada 17 to the Final in December, ink-saver version"
     pdf: "/news/downloads/liga-mx-2026/liga-mx-liguilla-apertura-2026-ink.pdf"
@@ -108,9 +153,20 @@ downloads:
 draft: false
 ---
 
-**The Liga MX (Mexico's top soccer league) Apertura 2026 Liguilla (playoffs) quarterfinal second legs (vuelta) are Sat., Nov. 28 and Sun., Nov. 29, 2026, starting at 8 p.m. ET with Atlas v Toluca, according to ligamx.net and Televisa Univision Deportes Network (TUDN).** The first legs were played Nov. 25-26 and Cruz Azul leads León 4-0 on aggregate. The regular season has ended, and there was no Play-In.
+**Cruz Azul and Chivas (Guadalajara) meet in the Liga MX (Mexico's top soccer league) Apertura 2026 Final: the first leg is Thu., Dec. 10 at 9 p.m. ET at Estadio Banorte and the second leg is Sun., Dec. 13 at 9:07 p.m. ET at Estadio Akron, according to Claro Sports, Publimetro, Televisa Univision Deportes Network (TUDN) and Infobae.** Liga MX's site (ligamx.net, read Dec. 8) shows only "Gran Final" news, not the times, so the schedule rests on those four newsrooms, which agree.
 
-Below: the quarterfinal pairings, first-leg scores, second-leg kickoffs in ET, CT and PT, the later rounds and the one exception that can move the Final. A one-page printable calendar is included.
+Below: the Final times in ET, CT and PT, the semifinal and quarterfinal results, the format and the final regular-season table. A one-page printable calendar is included.
+
+## When is the Liga MX Final 2026, and what time is it in ET and PT?
+
+Mexico City does not observe daylight saving time. Since U.S. clocks fell back on Nov. 1, Mexico City is 1 hour behind ET and equal to CT, and 2 hours ahead of PT.
+
+| Leg | Date | Match and venue | Mexico City / CT | ET | PT |
+|---|---|---|---|---|---|
+| First leg | Thu., Dec. 10 | Cruz Azul v Chivas, Estadio Banorte (Mexico City) | 8:00 p.m. | 9:00 p.m. | 6:00 p.m. |
+| Second leg | Sun., Dec. 13 | Chivas v Cruz Azul, Estadio Akron (Zapopan, Jalisco) | 8:07 p.m. | 9:07 p.m. | 6:07 p.m. |
+
+Source: Claro Sports, Publimetro, TUDN and Infobae, Dec. 7, 2026; ET and PT converted from Mexico City time. Claro Sports, Publimetro and TUDN give 8:07 p.m. for the second leg; Infobae lists 8:06 p.m. Add the days to the [December 2026 printable calendar](/december-calendars.html).
 
 ## Liguilla Apertura 2026 dates, round by round
 
@@ -120,25 +176,35 @@ Each round has a first leg (ida) and a second leg (vuelta).
 |---|---|---|
 | Jornada 17 (last regular-season round) | Single match | Fri., Nov. 20 to Sun., Nov. 22 (played) |
 | Quarterfinals (Cuartos de Final) | First legs | Wed., Nov. 25 and Thu., Nov. 26 (played) |
-| Quarterfinals | Second legs | Sat., Nov. 28 and Sun., Nov. 29 |
-| Semifinals | First legs | Wed., Dec. 2 and Thu., Dec. 3 |
-| Semifinals | Second legs | Sat., Dec. 5 and Sun., Dec. 6 |
-| Final | Two legs | Thu., Dec. 10 to Sun., Dec. 13 |
+| Quarterfinals | Second legs | Sat., Nov. 28 and Sun., Nov. 29 (played) |
+| Semifinals | First legs | Wed., Dec. 2 and Thu., Dec. 3 (played) |
+| Semifinals | Second legs | Sat., Dec. 5 and Sun., Dec. 6 (played) |
+| Final | First leg | Thu., Dec. 10 |
+| Final | Second leg | Sun., Dec. 13 |
 
-Source: Liga MX, TUDN, Excélsior and Infobae, Nov. 2026. Excélsior and Infobae, both on Nov. 27, give the semifinal dates; kickoff times are not yet set. Mark the days on the [November 2026 printable calendar](/november-calendars.html) and the [December 2026 printable calendar](/december-calendars.html).
+Source: Liga MX, TUDN, Claro Sports, Publimetro and Infobae, Nov. to Dec. 2026. Mark the days on the [November 2026 printable calendar](/november-calendars.html) and the [December 2026 printable calendar](/december-calendars.html).
 
-## Who plays whom in the quarterfinals, and what were the first-leg scores?
+## How did Cruz Azul and Chivas win their semifinals?
 
-Liga MX and TUDN list the quarterfinals as 1 v 8, 2 v 7, 3 v 6 and 4 v 5, each over two legs. Claro Sports (Nov. 26), Infobae (Nov. 27) and Excélsior (Nov. 27) agree on the first-leg results.
-
-| Tie | First leg (date, venue) | Score | Aggregate after first leg |
+| Tie | First leg | Second leg | Result |
 |---|---|---|---|
-| 1 Guadalajara v 8 Pachuca | Thu., Nov. 26, Estadio Hidalgo | Pachuca 2-1 Guadalajara | Pachuca 2-1 |
-| 2 Cruz Azul v 7 León | Thu., Nov. 26, Estadio León | León 0-4 Cruz Azul | Cruz Azul 4-0 |
-| 3 América v 6 Monterrey | Wed., Nov. 25, Monterrey home stadium | Monterrey 0-0 América | Level 0-0 |
-| 4 Atlas v 5 Toluca | Wed., Nov. 25, Estadio Nemesio Diez | Toluca 2-0 Atlas | Toluca 2-0 |
+| Toluca v Cruz Azul | Wed., Dec. 2, Estadio Nemesio Díez: Toluca 2-1 Cruz Azul | Sat., Dec. 5, 9 p.m. Mexico City (10 p.m. ET), Estadio Banorte: Cruz Azul 2-0 Toluca | Cruz Azul advance 3-2 on aggregate |
+| Monterrey v Guadalajara | Thu., Dec. 3, Monterrey home stadium: Monterrey 0-0 Guadalajara | Sun., Dec. 6, 8:07 p.m. Mexico City (9:07 p.m. ET), Estadio Akron: Guadalajara 1-1 Monterrey | Level 1-1; Chivas advance on league position (higher seed) |
 
-Source: Liga MX and TUDN (pairings); Claro Sports, Infobae and Excélsior (scores), Nov. 26-27, 2026. Scorers named in the reports: Helinho 2 for Toluca, Oussama Idrissi 2 for Pachuca and José Paradela 2 for Cruz Azul. First-leg kickoffs were 7 p.m. Mexico City (8 p.m. ET) for Toluca v Atlas and Pachuca v Guadalajara, and 9:10 p.m. (10:10 p.m. ET) for Monterrey v América and León v Cruz Azul, per TUDN and Mediotiempo.
+Source: Liga MX (ligamx.net, read Dec. 8: "Semifinal Vuelta" scores 2-0 and 1-1); Crónica and Diario de México (Toluca v Cruz Azul first leg); El Financiero (Cruz Azul v Toluca second leg); Claro Sports and El Imparcial (Guadalajara v Monterrey), Dec. 2-6, 2026. As in the quarterfinals, a tie on aggregate goes to the team that finished higher in the table, per Claro Sports.
+
+## Who won the Liguilla quarterfinals?
+
+Liga MX and TUDN listed the quarterfinals as 1 v 8, 2 v 7, 3 v 6 and 4 v 5, each over two legs. Cruz Azul, Chivas, Toluca and Monterrey advanced, as the semifinal pairings show.
+
+| Tie | First leg | Second leg | Result |
+|---|---|---|---|
+| 1 Guadalajara v 8 Pachuca | Thu., Nov. 26: Pachuca 2-1 Guadalajara | Sun., Nov. 29, Estadio Akron: Chivas won at home | Chivas advanced after coming back |
+| 2 Cruz Azul v 7 León | Thu., Nov. 26: León 0-4 Cruz Azul | Sun., Nov. 29, Estadio Azteca (Banorte): Cruz Azul 2-2 León | Cruz Azul advanced 6-2 on aggregate |
+| 3 América v 6 Monterrey | Wed., Nov. 25: Monterrey 0-0 América | Sat., Nov. 28 | Monterrey advanced |
+| 4 Atlas v 5 Toluca | Wed., Nov. 25: Toluca 2-0 Atlas | Sat., Nov. 28 | Toluca advanced |
+
+Source: Liga MX and TUDN (pairings); Claro Sports, Infobae and Excélsior (first legs, Nov. 26-27); Telemundo and Crónica (Cruz Azul v León and Chivas, Nov. 29, 2026). Sources conflict on the Guadalajara v Pachuca second-leg score and none is confirmed for Toluca and Monterrey, so no score is given for those legs. Scorers named in the first-leg reports: Helinho 2 for Toluca, Oussama Idrissi 2 for Pachuca and José Paradela 2 for Cruz Azul.
 
 ## How does the Liguilla format work?
 
@@ -168,30 +234,9 @@ Liga MX closed the regular season ("Termina la actividad de la Fase Regular del 
 
 Source: Liga MX (ligamx.net), final regular-season table, read Nov. 27, 2026. Tijuana and Santos Laguna also finished on 25 points, ninth and tenth on tiebreakers, and missed the cut.
 
-## What time are the second legs in ET, CT and PT?
+## Where can U.S. viewers watch the Final?
 
-Liga MX, TUDN and Excélsior (Nov. 27) agree on these kickoffs. Mexico City does not observe daylight saving time. Since U.S. clocks fell back on Nov. 1, Mexico City is 1 hour behind ET and equal to CT, and 2 hours ahead of PT.
-
-| Date | Game | Venue | Mexico City / CT | ET | PT |
-|---|---|---|---|---|---|
-| Sat., Nov. 28 | Atlas v Toluca | Estadio Jalisco | 7:00 p.m. | 8:00 p.m. | 5:00 p.m. |
-| Sat., Nov. 28 | América v Monterrey | Estadio Banorte | 9:10 p.m. | 10:10 p.m. | 7:10 p.m. |
-| Sun., Nov. 29 | Guadalajara v Pachuca | Estadio Akron | 7:07 p.m. | 8:07 p.m. | 5:07 p.m. |
-| Sun., Nov. 29 | Cruz Azul v León | Estadio Banorte | 9:00 p.m. | 10:00 p.m. | 7:00 p.m. |
-
-Source: Liga MX (ligamx.net), TUDN and Excélsior, Nov. 27, 2026; ET and PT converted from Mexico City time.
-
-## Where can U.S. viewers watch the quarterfinal second legs?
-
-Liga MX's page lists no U.S. channel for the second legs, and no 2026 broadcaster schedule for these matches was on a page we could read, so U.S. channels are not yet announced here. English-language U.S. rights are not announced.
-
-## What is next after the quarterfinals?
-
-The semifinals are Wed., Dec. 2 and Thu., Dec. 3 (first legs) and Sat., Dec. 5 and Sun., Dec. 6 (second legs), per Excélsior and Infobae. Semifinal kickoff times are not yet set. The Final is Dec. 10-13, per TUDN and Excélsior.
-
-## Can Toluca move the Final to December 24-27?
-
-Yes. TUDN says the Final would be played Dec. 24-27 instead of Dec. 10-13 if Toluca reaches it, because "Toluca comienza su participación en la Copa Intercontinental el 9 de diciembre," the Fédération Internationale de Football Association (FIFA) Intercontinental Cup, per Excélsior. If Toluca is out, the Final stays on Dec. 10-13. Toluca leads Atlas 2-0 after the first leg.
+U.S. channels for the Final are not yet announced here. English-language U.S. rights are not announced either.
 
 ## Where else can I follow the soccer calendar?
 
