@@ -1,6 +1,6 @@
 ---
 title: "Division II Football Championship 2026: Dec. 19, 4 p.m. ET, McKinney"
-description: "The Division II football title game is Dec. 19 at 4 p.m. ET in McKinney, Texas. Semifinal times on Dec. 12, results so far, the Stagg Bowl date and a printable."
+description: "The Division II football title game is Dec. 19 at 4 p.m. ET in McKinney, Texas. Dec. 12 semifinal times, results so far, the Stagg Bowl date and a printable."
 type: news
 publishedAt: "2026-11-26T11:40:00-05:00"
 updatedAt: "2026-12-08T13:19:00-05:00"
@@ -161,7 +161,7 @@ The winners meet in the final on Dec. 19.
 
 ## Division II second-round and quarterfinal results
 
-Per the NCAA.com bracket, winner first. Colorado State University (CSU) Pueblo is the name the bracket uses.
+Per the NCAA.com bracket, winner first, with the team names the bracket prints. Colorado State University (CSU) Pueblo is the name the bracket uses.
 
 | Round | Result |
 |---|---|
@@ -171,8 +171,8 @@ Per the NCAA.com bracket, winner first. Colorado State University (CSU) Pueblo i
 | Second round, Nov. 28 | Carson-Newman 24, Valdosta St. 21 |
 | Second round, Nov. 28 | Ferris St. 49, Findlay 14 |
 | Second round, Nov. 28 | Michigan Tech 31, Grand Valley St. 28 |
-| Second round, Nov. 28 | CSU Pueblo 22, Central Washington 17 |
-| Second round, Nov. 28 | Harding 42, Northwest Missouri St. 35 |
+| Second round, Nov. 28 | CSU Pueblo 22, Central Wash. 17 |
+| Second round, Nov. 28 | Harding 42, Northwest Mo. St. 35 |
 | Quarterfinals, Dec. 5 | Slippery Rock 35, Kutztown 23 |
 | Quarterfinals, Dec. 5 | UNC Pembroke 62, Carson-Newman 59 |
 | Quarterfinals, Dec. 5 | Ferris St. 35, Michigan Tech 13 |
