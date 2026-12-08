@@ -36,3 +36,10 @@ Newest at the bottom. Each scheduled routine adds a few lines here (shop/ROUTINE
 - Open point: eight guides with a sold-out pick are type `legacy` in the registry (`best-daily-planners` with 194 and 441, `erin-condren-planner-alternatives`, `hobonichi-alternatives`, `daily-vs-weekly-planner`, `academic-planner-vs-calendar-year-planner`, `day-designer-academic-planner-review`, `how-to-time-block-in-a-planner`, all 194; `best-lined-journals`, 1080). The checker has no rules for `legacy`, so a swap there means giving the guide a type and most likely a rewrite; not done by this routine without a decision. Product 194 (a Day Designer daily planner) is in eight guides: if it is back in stock tomorrow most of this list clears itself.
 - Not checked: picker rows on category pages (PLAYBOOK 3.5); `stock_pass.py` lists guide picks only. Still owed from Monday: `article_prices.py` and `category_guides.py`.
 - Next run first: the stock pass will hide up to 251 second-strike products, so the relink step will run; then the guides above.
+
+## 2026-12-08 setup session (05:10 UTC): Christmas push and early clean, on the owner's order
+
+- Christmas push to Dec. 25 is in `ROUTINES.md`: four cells and four guides a day, ten guide repairs. Two digital calendar cells added at the top of the queue (15 inch with no subscription, as the split of the 100-product 15 inch category; 24 to 27 inch top-up).
+- Early clean started with `shop/tools/prune_now.py --apply`: 612 live products hidden with a 301 to their category. Rule: 14 days old or more, no visit, no click ever, not in a guide, in journaling supplies, bullet journals, guided journals, holiday cards, patriotic or advent. The record is `shop/data/state/pruned.json` (kept apart from `stock-hidden.json` so the BACK list does not fill with them).
+- **Next morning check first:** run the relink step even if the stock pass hides nothing; the sibling blocks still link the 612 hidden pages.
+- Routine 4 on Dec. 13: several journaling categories are now small; merge those under 10 live products as the routine says.

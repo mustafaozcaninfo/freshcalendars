@@ -7,7 +7,7 @@ Files: asin-map.json (id -> asin, slug, category), stock-strikes.json (dead days
 products and their redirects), prune.json (pages taken out of search and when)."""
 import json, os, shutil, sys
 S, A = 'shop/data/state/', '.cache/shop/audit/'
-FILES = ('asin-map.json', 'stock-strikes.json', 'stock-hidden.json', 'prune.json')
+FILES = ('asin-map.json', 'stock-strikes.json', 'stock-hidden.json', 'prune.json', 'pruned.json')
 os.makedirs(S, exist_ok=True); os.makedirs(A, exist_ok=True)
 cmd = sys.argv[1] if len(sys.argv) > 1 else ''
 for f in FILES:
