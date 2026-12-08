@@ -67,6 +67,17 @@ Pace: 40 to 70 new products a day (PLAYBOOK 2: 300 to 400 a week) while the week
 4. Write `shop/reports/weekly.md`: the four readings, green or red, the three best and three worst cells, what the routines will do differently this week, and anything only the owner can decide (score approvals waiting, an Associates order report, a platform setting). Set `"pace"` in `cells.json` to `full` or `half`.
 5. Seasons: four weeks before a dated season (New Year planners in December, academic planners from May, advent from September), put that season's cells at the top of the queue. A season's cells are judged on their own season.
 
+## Standing decisions (Dec. 8, 2026; they outlive the Christmas push)
+
+The shop earns visits x click rate x earnings per click. The last two barely move (commission is fixed, the click rate is already high), so every routine works on visits, and counts a page's worth as its family's clicks per 100 products in `reports/daily.md`.
+
+1. **New product cells only in a family at 15 or more clicks per 100 products a week.** A family under 15 gets no new cells until a weekly review reads it at 15 or more.
+2. **Digital calendars grow through guides, not products.** When a cell there yields under 10 new products, Routine 2 skips the family's remaining top-up cells; Routine 3 keeps writing its comparisons, alternatives and by-need guides.
+3. **Planners are the volume family** until the end of January (the 2027 season), then academic planners from May.
+4. **A page nobody reached goes.** Routine 4 runs `prune_now.py` (report, then `--apply`) every Sunday for the families under 15; from Dec. 20 the 30-day rule covers every family.
+5. **Guides are measured like products.** Routine 5 adds to `weekly.md` the clicks per guide by guide type (from the clicks data, by referring page) next to clicks per product by family. A guide type under the journals family's reading for two reviews running is no longer written; the best type gets the two free guide slots a day.
+6. **A product moved into a cell stays in the parent listing too.** Open point for Routine 5 of Dec. 14: `batch.py move` sets one category; change it to post the parent id with the cell id, and put today's 40 moved products back in `digital-wall-calendars`.
+
 ## Christmas push (Dec. 8 to Dec. 25, 2026; the owner's order of Dec. 8)
 
 Until Dec. 25 the daily routines run at double volume. After Dec. 25 this section no longer applies; the weekly review of Dec. 28 deletes it.
