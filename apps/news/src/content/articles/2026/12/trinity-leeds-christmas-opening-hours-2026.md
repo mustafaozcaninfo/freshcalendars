@@ -2,8 +2,8 @@
 title: "Trinity Leeds Christmas Opening Hours 2026: Closed Dec. 25"
 description: "Trinity Leeds is closed Dec. 25, 2026 and open 9am to 8pm on Boxing Day. Day-by-day hours for Dec. 21 to Jan. 4 and a free printable."
 type: news
-publishedAt: "2026-12-08T12:40:00-05:00"
-updatedAt: "2026-12-08T12:40:00-05:00"
+publishedAt: "2026-12-08T12:46:00-05:00"
+updatedAt: "2026-12-08T12:46:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["trinity leeds christmas opening hours 2026", "trinity leeds boxing day opening hours", "is trinity leeds open new year's day", "trinity leeds christmas eve opening times"]

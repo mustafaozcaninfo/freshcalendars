@@ -2,8 +2,8 @@
 title: "Guildford Town Centre Holiday Hours 2026: Boxing Day 8 a.m. to 9 p.m."
 description: "Guildford Town Centre in Surrey, B.C., opens 8 a.m. to 9 p.m. on Boxing Day 2026 and closes Dec. 25. Day-by-day table to Jan. 3 and a free printable."
 type: news
-publishedAt: "2026-12-08T13:45:00-05:00"
-updatedAt: "2026-12-08T13:45:00-05:00"
+publishedAt: "2026-12-08T12:46:00-05:00"
+updatedAt: "2026-12-08T12:46:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["guildford town centre holiday hours 2026", "guildford mall boxing day hours", "is guildford mall open new year's day", "guildford town centre christmas eve hours"]

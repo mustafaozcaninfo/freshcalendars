@@ -2,8 +2,8 @@
 title: "Hillcrest Mall Holiday Hours 2026: Boxing Day 9 a.m. to 8 p.m."
 description: "Hillcrest Mall in Richmond Hill is open 9 a.m. to 8 p.m. on Boxing Day 2026 and closed Dec. 25. Day-by-day table to Jan. 3 and a free printable."
 type: news
-publishedAt: "2026-12-08T13:45:00-05:00"
-updatedAt: "2026-12-08T13:45:00-05:00"
+publishedAt: "2026-12-08T12:46:00-05:00"
+updatedAt: "2026-12-08T12:46:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["hillcrest mall holiday hours 2026", "hillcrest mall boxing day hours", "hillcrest mall christmas eve hours", "is hillcrest mall open new year's day"]

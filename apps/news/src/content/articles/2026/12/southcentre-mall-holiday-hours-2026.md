@@ -2,8 +2,8 @@
 title: "Southcentre Mall Holiday Hours 2026: Boxing Day Opens at 8 a.m."
 description: "Southcentre Mall in Calgary is open 8 a.m. to 8 p.m. on Boxing Day 2026 and closed Dec. 25. Day-by-day table to Jan. 3 and a free printable."
 type: news
-publishedAt: "2026-12-08T13:45:00-05:00"
-updatedAt: "2026-12-08T13:45:00-05:00"
+publishedAt: "2026-12-08T12:46:00-05:00"
+updatedAt: "2026-12-08T12:46:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["southcentre mall holiday hours 2026", "southcentre mall boxing day hours", "southcentre mall christmas eve hours", "is southcentre mall open christmas day"]
