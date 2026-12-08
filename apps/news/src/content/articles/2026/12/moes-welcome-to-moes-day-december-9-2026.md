@@ -94,7 +94,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [chipotle-bogo-november-25-2026-back-home-thanksgiving-eve, cyber-monday-2026-food-deals-chipotle-red-robin-baskin-robbins]
+related: [chipotle-bogo-november-25-2026-back-home-thanksgiving-eve, cyber-monday-2026-food-deals-chipotle-red-robin-baskin-robbins, einstein-bros-12-days-of-everything-2026-december-9-half-dozen]
 draft: false
 ---
 
