@@ -63,7 +63,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [uk-christmas-lights-switch-ons-2026-belfast-cardiff-manchester, st-davids-cardiff-christmas-opening-hours-2026, edinburghs-christmas-2026-dates-big-wheel-hogmanay-torchlight]
+related: [uk-christmas-lights-switch-ons-2026-belfast-cardiff-manchester, small-business-saturday-uk-2026-5-december, edinburghs-christmas-2026-dates-big-wheel-hogmanay-torchlight]
 downloads:
   - group: "UK Christmas Markets 2026 printables"
     title: "UK Christmas Markets 2026: York, Bath, Cardiff, Lincoln, Belfast"
