@@ -3,7 +3,7 @@ title: "New on Paramount+ December 2026: Frisco King Premieres Dec. 18"
 description: "Frisco King premieres Fri., Dec. 18 on Paramount+. Every title by day, a live sports table in ET and a free printable watch list for December 2026."
 type: news
 publishedAt: "2026-11-21T17:25:00-05:00"
-updatedAt: "2026-11-21T17:25:00-05:00"
+updatedAt: "2026-12-07T19:30:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["new on Paramount+ December 2026", "Paramount+ December 2026", "Frisco King release date", "what's coming to Paramount+ in December"]
@@ -18,7 +18,7 @@ assets:
     group: paramount-plus-2026
     title: "New on Paramount+, December 2026: Watch List"
     subtitle: "Dated Paramount+ series and films from the December 2026 list; tick each one as you watch"
-    note: "Source: Paramount+ Sneak Peak, What's New On Paramount+ In December and New Movies On Paramount+ In December, both published Nov. 19, 2026. Library dates can change."
+    note: "Source: Paramount+ Sneak Peak, What's New On Paramount+ In December and New Movies On Paramount+ In December (published Dec. 1, 2026) and the Paramount+ Dexter: Resurrection season 2 guide (published Dec. 4, 2026). Library dates can change."
     data:
       platforms: ["Paramount+ original", "Series or special", "Film", "CBS title"]
       releases:
@@ -29,6 +29,8 @@ assets:
         - { date: "2026-12-01", title: "Dolly Parton’s Christmas of Many Colors: Circle of Love", platforms: ["Film"], note: "One of 32 films listed Dec. 1", src: 1, quote: ["Dec. 1", "Dolly Parton’s Christmas of Many Colors: Circle of Love"] }
         - { date: "2026-12-02", title: "All The Queen’s Men (Season 5, Part 2)", platforms: ["Series or special"], note: "Series finale", src: 1, quote: ["Dec. 2", "All The Queen’s Men Season 5 Part 2 Series Finale"] }
         - { date: "2026-12-03", title: "By Any Means", platforms: ["Film"], note: "Streaming premiere", src: 1, quote: ["Dec. 3", "By Any Means | Streaming Premiere"] }
+        - { date: "2026-12-04", title: "Dexter: Resurrection (Season 2)", platforms: ["Series or special"], note: "Friday weekly episode", src: 3, quote: ["Dec 4, 2026", "New episodes launch weekly on Fridays through the season finale."] }
+        - { date: "2026-12-11", title: "Dexter: Resurrection (Season 2, Episode 207)", platforms: ["Series or special"], note: "Weekly Friday episode", src: 3, quote: ["Episode 207, (Dec. 11, 2026)"] }
         - { date: "2026-12-05", title: "Margaux", platforms: ["Film"], src: 1, quote: ["Dec. 5", "Margaux"] }
         - { date: "2026-12-07", title: "Freediver", platforms: ["Film"], note: "Also listed Dec. 1", src: 1, quote: ["Dec. 7", "Freediver"] }
         - { date: "2026-12-08", title: "The Elite: Army Rangers", platforms: ["Paramount+ original"], note: "New docuseries", src: 1, quote: ["Dec. 8", "The Elite: Army Rangers | NEW Paramount+ Docuseries"] }
@@ -56,9 +58,9 @@ assets:
         - { date: "2026-12-29", title: "New Year’s Eve Live: Nashville’s Big Bash 2026", platforms: ["CBS title"], src: 1, quote: ["Dec. 29", "New Year’s Eve Live: Nashville’s Big Bash 2026 (CBS)**"] }
         - { date: "2026-12-31", title: "The Day", platforms: ["Paramount+ original"], note: "New series", src: 1, quote: ["Dec. 31", "The Day | NEW Paramount+ Series"] }
       unconfirmed:
-        - { label: "Dexter: Resurrection (Season 2) episode dates", why: "The page says new episodes arrive through December but gives no dates" }
+        - { label: "Dexter: Resurrection (Season 2) episodes on Dec. 18 and 25", why: "The Paramount+ guide says episodes launch weekly on Fridays but prints no date for them" }
         - { label: "Yellowjackets (Season 4) episode dates", why: "The page says new episodes arrive through December but gives no dates" }
-    description: "Three-page Paramount+ December 2026 watch list with dated series and films from Paramount+'s list, from FBI True on Dec. 1 to The Day on Dec. 31. Free to print."
+    description: "Paramount+ December 2026 watch list with dated series and films from Paramount+'s list, from FBI True on Dec. 1 to The Day on Dec. 31. Free to print."
     alt: "Printable Paramount+ December 2026 watch list with dated series and films and boxes to tick"
 hero:
   src: ../../../../assets/news/new-on-paramount-plus-december-2026-release-dates/new-on-paramount-plus-december-2026-release-dates.webp
@@ -73,16 +75,16 @@ hero:
     authorUrl: "https://commons.wikimedia.org/wiki/User:Michael_Barera"
 summary:
   - "Paramount+'s Sneak Peak page of Nov. 19, 2026 lists the premiere of Frisco King, a new series from Taylor Sheridan starring Samuel L. Jackson, for Friday, Dec. 18."
-  - "Counting the two Nov. 19 pages, 62 rows carry a December date: 34 on Tuesday, Dec. 1 and 8 on Tuesday, Dec. 15."
+  - "Counting the two pages, 62 rows carry a December date: 34 on Tuesday, Dec. 1 and 8 on Tuesday, Dec. 15."
   - "By Any Means, the 2026 film with Mark Wahlberg and Yahya Abdul-Mateen II, reaches Paramount+ on Thursday, Dec. 3, and The Day, a new series, on Thursday, Dec. 31."
-  - "Dexter: Resurrection season 2 and Yellowjackets season 4 get new episodes through December, with no dates on the page."
+  - "Dexter: Resurrection season 2 streams new episodes on Fridays, Dec. 4, 11, 18 and 25, per Paramount+; Yellowjackets season 4 has no episode dates on the page."
 faq:
   - q: "What time do new Paramount+ titles go live in December 2026?"
     a: "The two pages give a date for each title and no release time, so a time is not yet announced."
   - q: "What does the asterisk next to a title mean?"
     a: "One asterisk marks a title available to Paramount+ Premium subscribers. Two asterisks mark CBS titles: Premium subscribers can stream them live through the Paramount+ live feed, and they reach all subscribers on demand the day after they air live."
   - q: "When do new Dexter: Resurrection season 2 and Yellowjackets season 4 episodes arrive?"
-    a: "The page says new episodes of both come throughout December and lists no dates."
+    a: "Paramount+ says new Dexter: Resurrection episodes launch weekly on Fridays and lists Episode 207 for Dec. 11, so the December Fridays are Dec. 4, 11, 18 and 25. The Yellowjackets season 4 episode dates are not yet announced."
   - q: "Can the December 2026 dates change?"
     a: "Yes, for library titles. The page says dates for library titles are subject to change, so check Paramount+ before planning around one."
 sources:
@@ -93,7 +95,11 @@ sources:
   - title: "New Movies On Paramount+ In December"
     url: "https://www.paramountplus.com/sneak-peak/new-movies-on-paramount-this-month/"
     publisher: "Paramount+"
-    date: "2026-11-19"
+    date: "2026-12-01"
+  - title: "Everything You Need To Know About Dexter: Resurrection Season 2"
+    url: "https://www.paramountplus.com/shows/dexter-resurrection/news/1010984/everything-you-need-to-know-about-dexter-resurrection-season-2/"
+    publisher: "Paramount+"
+    date: "2026-12-04"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -103,7 +109,7 @@ related: [new-on-paramount-plus-november-2026-yellowjackets-final-season, new-on
 downloads:
   - group: "New on Paramount+ printables"
     title: "New on Paramount+, December 2026: Watch List"
-    description: "Three-page Paramount+ December 2026 watch list with dated series and films from Paramount+'s list, from FBI True on Dec. 1 to The Day on Dec. 31. Free to print."
+    description: "Paramount+ December 2026 watch list with dated series and films from Paramount+'s list, from FBI True on Dec. 1 to The Day on Dec. 31. Free to print."
     preview: ../../../../assets/news/paramount-plus-2026/paramount-plus-december-2026-watch-list.png
     alt: "Printable Paramount+ December 2026 watch list with dated series and films and boxes to tick"
     pdf: "/news/downloads/paramount-plus-2026/paramount-plus-december-2026-watch-list.pdf"
@@ -128,11 +134,11 @@ The page names these in its opening and its day listings.
 - Fri., Dec. 18: Frisco King, new Paramount+ series, and the Tulsa King season 4 finale
 - Thu., Dec. 31: The Day, new Paramount+ series
 
-Dexter: Resurrection season 2 and Yellowjackets season 4 bring new episodes "throughout the holiday month," and the page lists no episode dates. For the Dexter schedule, see the [Dexter: Resurrection season 2 episode schedule](/news/dexter-resurrection-season-2-release-schedule-episode-time-paramount-plus/).
+Yellowjackets season 4 brings new episodes "throughout the holiday month," and the page lists no episode dates, so they are not yet announced. Paramount+ says new Dexter: Resurrection season 2 episodes "launch weekly on Fridays through the season finale" and lists Episode 207 for Dec. 11, 2026, so the December Fridays are Dec. 4, 11, 18 and 25 (Dec. 18 and 25 follow from the weekly statement). The page gives no finale date. For the Dexter schedule, see the [Dexter: Resurrection season 2 episode schedule](/news/dexter-resurrection-season-2-release-schedule-episode-time-paramount-plus/).
 
 ## What is new on Paramount+ each day in December 2026?
 
-The table follows the two Nov. 19 pages and keeps their titles and labels, including the Federal Bureau of Investigation (FBI) in FBI True. One asterisk marks a title available to Paramount+ Premium subscribers. Two asterisks mark CBS titles: all Premium subscribers can stream them live through the Paramount+ live feed, and they reach all subscribers on demand the day after they air live. Seventeen dates carry a row.
+The table follows the two Paramount+ pages and keeps their titles and labels, including the Federal Bureau of Investigation (FBI) in FBI True. One asterisk marks a title available to Paramount+ Premium subscribers. Two asterisks mark CBS titles: all Premium subscribers can stream them live through the Paramount+ live feed, and they reach all subscribers on demand the day after they air live. Seventeen dates carry a row.
 
 | Day and date | Series and specials | Films |
 |---|---|---|
@@ -202,8 +208,8 @@ The page lists The Army-Navy Game on Saturday, Dec. 12 at 3 PM ET under college 
 
 ## Print the Paramount+ December 2026 watch list
 
-The printable lists 33 dated rows from the two pages on their dates, from FBI True on Dec. 1 to The Day on Dec. 31, with a box to tick for each. It marks every row as a Paramount+ original, a series or special, a film or a CBS title, and prints the Dexter: Resurrection and Yellowjackets episode dates as not yet announced. From the 32 films on Dec. 1 it keeps three: Beverly Hills Cop, The Secret Life of Pets and Dolly Parton's Christmas of Many Colors: Circle of Love. Pair it with a [December 2026 calendar](/december-calendars.html) or the [printable weekly calendar](/printable-weekly-calendar.html). For the previous month, see the [Paramount+ November 2026 list](/news/new-on-paramount-plus-november-2026-yellowjackets-final-season/); for another service, see [Hulu for December 2026](/news/new-on-hulu-december-2026-release-dates/).
+The printable lists 35 dated rows from the two pages on their dates, from FBI True on Dec. 1 to The Day on Dec. 31, with a box to tick for each. It marks every row as a Paramount+ original, a series or special, a film or a CBS title, and adds the Dexter: Resurrection episodes of Dec. 4 and Dec. 11, marks Dec. 18 and 25 as following the weekly Friday statement, and prints the Yellowjackets episode dates as not yet announced. From the 32 films on Dec. 1 it keeps three: Beverly Hills Cop, The Secret Life of Pets and Dolly Parton's Christmas of Many Colors: Circle of Love. Pair it with a [December 2026 calendar](/december-calendars.html) or the [printable weekly calendar](/printable-weekly-calendar.html). For the previous month, see the [Paramount+ November 2026 list](/news/new-on-paramount-plus-november-2026-yellowjackets-final-season/); for another service, see [Hulu for December 2026](/news/new-on-hulu-december-2026-release-dates/).
 
 ## Where the Paramount+ December 2026 dates come from
 
-Every date and time comes from the two Paramount+ Sneak Peak pages published Nov. 19, 2026. If Paramount+ changes a date, this story, the tables and the printable change together.
+Every date and time comes from the Paramount+ Sneak Peak page published Nov. 19, 2026, its movie page (published Dec. 1, 2026) and the Paramount+ Dexter: Resurrection season 2 guide (published Dec. 4, 2026). If Paramount+ changes a date, this story, the tables and the printable change together.
