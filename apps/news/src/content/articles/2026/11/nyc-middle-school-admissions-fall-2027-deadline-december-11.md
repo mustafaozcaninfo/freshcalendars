@@ -3,7 +3,7 @@ title: "NYC Middle School Application Deadline: Dec. 11, Offers April 7"
 description: "NYC middle school applications for fall 2027 close Dec. 11, 2026 at 11:59 PM. See the family timeline to April 7 offers and a printable dates sheet."
 type: news
 publishedAt: "2026-11-14T09:41:00-05:00"
-updatedAt: "2026-11-14T09:41:00-05:00"
+updatedAt: "2026-12-08T11:25:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["nyc middle school application deadline 2026", "nyc middle school admissions 2027", "myschools middle school application", "when are middle school offers nyc 2027"]
@@ -23,7 +23,7 @@ summary:
   - "The fall 2027 NYC middle school application closes Friday, Dec. 11, 2026, 27 days after Nov. 14; Morning Bell gives the time as 11:59 PM."
   - "Middle school offers are scheduled for Wednesday, April 7, 2027, 117 days after the Dec. 11 deadline."
   - "Families can list any number of choices, and only the last submitted application counts."
-  - "The talent test day, the offer-acceptance deadline and the waitlist opening date are not yet announced."
+  - "Mark Twain-District 21 talent testing begins in January 2027 with dates on each child's ticket; the offer-acceptance deadline and waitlist opening date are not yet announced."
 faq:
   - q: "Can I change my NYC middle school application after I submit it?"
     a: "Yes, until the deadline. NYC Public Schools says you can update and submit again until 11:59 PM on Friday, Dec. 11, 2026, and that only your last and final application will be used."
@@ -50,6 +50,14 @@ sources:
     url: "https://www.schools.nyc.gov/enrollment/enroll-grade-by-grade/high-school"
     publisher: "NYC Public Schools"
     date: "2026-11-07"
+  - title: "Messages for Families"
+    url: "https://www.schools.nyc.gov/about-us/messages-for-families"
+    publisher: "NYC Public Schools"
+    date: "2026-12-08"
+  - title: "Middle School Auditions"
+    url: "https://www.schools.nyc.gov/enrollment/enroll-grade-by-grade/middle-school/MSAuditions"
+    publisher: "NYC Public Schools"
+    date: "2026-12-08"
 internalLinks:
   - href: "/printable-school-calendar.html"
     label: "Printable school-year calendar 2026-27"
@@ -76,7 +84,7 @@ assets:
     group: nyc-middle-school-admissions-2027
     title: "NYC Middle School Admissions Dates 2026-27"
     subtitle: "Application dates and the Dec. 11 deadline; offers April 7, 2027"
-    note: "Source: NYC Public Schools, Middle School page, read Nov. 14, 2026, and Morning Bell, Oct. 14, 2026. The application closes at 11:59 PM on Dec. 11, 2026; offers are scheduled for Wednesday, April 7, 2027. Dates are subject to change."
+    note: "Source: NYC Public Schools, Middle School page, Messages for Families and Middle School Auditions page (read Dec. 8, 2026), and Morning Bell, Oct. 14, 2026. The application closes at 11:59 PM on Dec. 11, 2026; offers are scheduled for Wednesday, April 7, 2027. Dates are subject to change."
     description: "One page of the NYC fall 2027 middle school admissions dates: application opening, the Dec. 11, 2026 deadline and the April 7, 2027 offer release."
     alt: "Printable grid of NYC middle school admissions dates, in date order, counting down to the Dec. 11, 2026 application deadline"
     data:
@@ -85,12 +93,12 @@ assets:
       rows:
         - { date: "2026-10-14", cells: { "What happens": "Middle School application opens", "Where": "MySchools or school counselor" }, src: 1, quote: "Wednesday, October 14, 2026: Middle School Application Opens" }
         - { date: "2026-11-02", cells: { "What happens": "Deadline to register for Mark Twain I.S. 239 and District 21 talent tests (passed)", "Where": "As listed by NYC" }, src: 1, quote: "Monday, November 2, 2026: Deadline to register to test for Mark Twain I.S. 239 (21K239) and District 21 Talent Tests" }
-        - { date: "2026-12-11", cells: { "What happens": "Middle School application closes, 11:59 PM", "Where": "MySchools or school counselor" }, src: 1, quote: "Friday, December 11, 2026: Middle School Application Closes" }
+        - { date: "2026-12-11", cells: { "What happens": "Application closes, 11:59 PM; virtual arts auditions due", "Where": "MySchools or school counselor" }, src: 1, quote: "Friday, December 11, 2026: Middle School Application Closes" }
       unconfirmed:
-        - { label: "Mark Twain talent test day in December", why: "Morning Bell says the test is in person in December but gives no date" }
-        - { label: "Deadline to accept an offer", why: "Not listed on the pages read Nov. 14, 2026" }
-        - { label: "Appeal dates", why: "Not listed on the pages read Nov. 14, 2026" }
-        - { label: "Waitlist opening date", why: "Not listed on the pages read Nov. 14, 2026" }
+        - { label: "Mark Twain-District 21 talent test day", why: "NYC says tickets with each test date arrive in December and testing begins in January; no day is published" }
+        - { label: "Deadline to accept an offer", why: "Not listed on the pages read Dec. 8, 2026" }
+        - { label: "Appeal dates", why: "Not listed on the pages read Dec. 8, 2026" }
+        - { label: "Waitlist opening date", why: "Not listed on the pages read Dec. 8, 2026" }
 draft: false
 ---
 
@@ -104,12 +112,13 @@ Morning Bell, the NYC Public Schools news page, says families have "until 11:59 
 |---|---|---|---|
 | Oct. 14, 2026 | Wednesday | Application opens | Middle School page |
 | Nov. 2, 2026 | Monday | Deadline to register to test for Mark Twain I.S. 239 (21K239) and District 21 Talent Tests (passed) | Middle School page |
-| December 2026 | Not announced | Mark Twain talent test, in person; no day given | Morning Bell |
-| Dec. 11, 2026 | Friday | Application closes, 11:59 PM | Middle School page, Morning Bell |
+| Dec. 11, 2026 | Friday | Application closes, 11:59 PM; virtual audition deadline for arts programs | Middle School page, Morning Bell, Middle School Auditions |
+| December 2026 | Not announced | Mark Twain-District 21 test tickets with each child's test date arrive (registered by Nov. 2) | Messages for Families |
+| January 2027 | Not announced | Mark Twain-District 21 talent testing begins | Messages for Families |
 | April 7, 2027 | Wednesday | Offer release | Middle School page |
 | After offers | Not announced | Waitlists; the opening date is not listed | Middle School page |
 
-Weekdays and day counts are computed from the calendar. The Middle School page shows no date of its own, so the table reflects what it listed on Nov. 14.
+Weekdays and day counts are computed from the calendar. The Middle School page shows no date of its own, so the table reflects what it listed on Nov. 14, checked against the Messages for Families and Middle School Auditions pages on Dec. 8.
 
 ## Who can apply to NYC middle school?
 
