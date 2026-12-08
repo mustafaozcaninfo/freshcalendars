@@ -217,7 +217,7 @@
   },
   {
    "cat": "large-print-planners",
-   "status": "open",
+   "status": "dropped: the pick of Dec. 8 found 9 new planners (seven queries, 111 listings, 46 already in the shop). Category 264 was created and stays hidden and empty. Viable only as a split: move the live large print planners in from weekly-planners and monthly-planners",
    "test": "wave-1",
    "want": 25,
    "min_price": 10,
@@ -233,11 +233,12 @@
     "parent_id": 1,
     "subtitle": "2027 planners with large print, compared by type size, page size and layout from each listing.",
     "meta_title": "Large Print Planners"
-   }
+   },
+   "cid": 264
   },
   {
    "cat": "large-print-wall-calendars",
-   "status": "open",
+   "status": "live",
    "test": "wave-1",
    "want": 25,
    "min_price": 8,
@@ -253,11 +254,14 @@
     "parent_id": 18,
     "subtitle": "2027 wall calendars with large print, compared by grid size, sheet size and paper from each listing.",
     "meta_title": "Large Print Wall Calendars"
-   }
+   },
+   "live": "2026-12-08",
+   "products": 24,
+   "cid": 265
   },
   {
    "cat": "family-organizer-calendars",
-   "status": "open",
+   "status": "dropped: the pick of Dec. 8 found 6 listings and none a family organizer wall calendar that is new (seven queries, 96 listings, 42 already in the shop). Category 266 stays hidden and empty",
    "test": "wave-1",
    "want": 25,
    "min_price": 8,
@@ -273,11 +277,12 @@
     "parent_id": 18,
     "subtitle": "2027 family wall calendars with a column for each person, compared by columns, sheet size and extras.",
     "meta_title": "Family Organizer Calendars"
-   }
+   },
+   "cid": 266
   },
   {
    "cat": "character-wall-calendars",
-   "status": "open",
+   "status": "dropped: 8 licensed calendars passed the filter on Dec. 8; 58 of 136 listings have under five bullets, which is how licensed calendars are listed. Category 267 stays hidden and empty. Needs the three-bullet rule for named brands (PLAYBOOK 2.2) in batch.py pick",
    "test": "wave-1",
    "want": 30,
    "min_price": 8,
@@ -296,7 +301,8 @@
     "parent_id": 18,
     "subtitle": "Official 2027 wall calendars by character and franchise, compared by size, months and what each listing includes.",
     "meta_title": "Character Wall Calendars"
-   }
+   },
+   "cid": 267
   },
   {
    "cat": "trivia-and-word-daily-calendars",
@@ -321,7 +327,7 @@
   },
   {
    "cat": "yearly-wall-planners",
-   "status": "open",
+   "status": "live",
    "test": "wave-1",
    "want": 25,
    "min_price": 8,
@@ -337,11 +343,14 @@
     "parent_id": 18,
     "subtitle": "2027 full-year wall planners, compared by sheet size, finish and layout from each listing.",
     "meta_title": "Yearly Wall Planners"
-   }
+   },
+   "live": "2026-12-08",
+   "products": 20,
+   "cid": 268
   },
   {
    "cat": "easter-countdown-calendars",
-   "status": "open",
+   "status": "dropped: on Dec. 8 Amazon returns fillable eggs and Christmas advent calendars for these queries, no new Easter countdown (91 listings, 23 already in the shop). No category created. Try again in February",
    "test": "wave-1",
    "want": 25,
    "min_price": 8,
@@ -362,7 +371,7 @@
   },
   {
    "cat": "valentines-countdown-calendars",
-   "status": "open",
+   "status": "dropped: 5 picks on Dec. 8, two of them Christmas items (108 listings, 54 already in the shop). No category created. Try again in January",
    "test": "wave-1",
    "want": 25,
    "min_price": 8,
