@@ -4,7 +4,7 @@
  "cells": [
   {
    "cat": "15-inch-digital-calendars-no-subscription",
-   "status": "open",
+   "status": "live",
    "from": "digital-wall-calendars",
    "want": 15,
    "min_price": 40,
@@ -22,11 +22,14 @@
     "parent_id": 129,
     "subtitle": "Digital wall calendars with a 15 to 16 inch screen whose listings state no subscription, compared by sync, storage and mount.",
     "meta_title": "15 Inch Digital Calendars With No Subscription"
-   }
+   },
+   "live": "2026-12-08",
+   "products": 48,
+   "cid": 259
   },
   {
    "cat": "27-inch-digital-calendars",
-   "status": "open",
+   "status": "live",
    "cid": 242,
    "want": 25,
    "min_price": 60,
@@ -38,7 +41,9 @@
     "27 inch smart calendar touchscreen chore chart",
     "25 inch digital calendar planner"
    ],
-   "note": "Category exists since Dec. 1 (id 242, 32 live on Dec. 7). Top-up only: no mkcat, no move; stop at 60 live."
+   "note": "Category exists since Dec. 1 (id 242, 32 live on Dec. 7). Top-up only: no mkcat, no move; stop at 60 live.",
+   "live": "2026-12-08",
+   "products": 40
   },
   {
    "cat": "32-inch-digital-calendars",
