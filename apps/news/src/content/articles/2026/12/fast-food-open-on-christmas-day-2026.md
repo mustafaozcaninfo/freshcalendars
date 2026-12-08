@@ -218,7 +218,7 @@ Kentucky Fried Chicken (KFC), Popeyes, Subway, Pizza Hut, Papa John's, Arby's, S
 
 ## How to check a fast food restaurant before Dec. 24
 
-Open the chain's store locator or app for the Thursday, Dec. 24 and Friday, Dec. 25 hours of your location, and call if the listing is blank. Christmas Day is [Friday, Dec. 25](/when-is/christmas-day/); mark both days on the [December 2026 printable calendar](/december-calendars.html). For supermarkets see [grocery stores open on Christmas Day](/news/grocery-stores-open-christmas-day-2026-by-chain/), and [Christmas Eve and Christmas Day store hours](/news/christmas-eve-christmas-day-2026-store-hours/) covers other retailers.
+Open the chain's store locator or app for the Thursday, Dec. 24, Friday, Dec. 25 and Saturday, Dec. 26 hours of your location, and call if the listing is blank. Christmas Day is [Friday, Dec. 25](/when-is/christmas-day/); mark both days on the [December 2026 printable calendar](/december-calendars.html). For supermarkets see [grocery stores open on Christmas Day](/news/grocery-stores-open-christmas-day-2026-by-chain/), and [Christmas Eve and Christmas Day store hours](/news/christmas-eve-christmas-day-2026-store-hours/) covers other retailers.
 
 ## Free printable: fast food Christmas Day 2026 checklist
 
