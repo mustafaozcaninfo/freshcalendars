@@ -181,7 +181,8 @@ def post(D):
         seen.add(sl)
         s, r = w('PATCH', f'products/{i}', {'slug': sl}); got = (r.get('data') or {}).get('slug') if s == 200 else None
         c = P[i]['_cat']
-        if not P[i].get('categories') and not x.get('move'): w('POST', f'products/{i}/categories', {'category_ids': [T[c]['id']]})
+        have = {(k.get('id') if isinstance(k, dict) else k) for k in (P[i].get('categories') or [])}   # a pick the platform held under an old id keeps its old category
+        if T[c]['id'] not in have and not x.get('move'): w('POST', f'products/{i}/categories', {'category_ids': [T[c]['id']]})
         if x.get('move') in T and x['move'] != c: w('POST', f'products/{i}/categories', {'category_ids': [T[x['move']]['id']]}); c = x['move']
         state[str(i)] = {'asin': P[i].get('_asin') or (P[i].get('offers') or [{}])[0].get('merchant_product_id'), 'slug': got or sl, 'cat': c}
     json.dump({'published_at': time.strftime('%Y-%m-%dT%H:%MZ', time.gmtime()), 'products': state}, open(D + 'state.json', 'w'), indent=1)

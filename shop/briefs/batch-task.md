@@ -18,3 +18,5 @@ Rules on top of the brief:
 - Never promise delivery by any date.
 
 Write your output to the path you are given, then check it: `python3 shop/tools/batch.py precheck {FOLDER} <your output file>` and fix every FAIL. Do not call the shop API or any other network service. Reply with only: the output path, how many written, how many rejected (with reasons) and any moves.
+
+Never reach a word floor by restating a sentence already on the page. If the listing gives no more facts, write the shorter answer and say what the listing does not state.
