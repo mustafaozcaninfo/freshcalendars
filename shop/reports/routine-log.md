@@ -60,3 +60,12 @@ Newest at the bottom. Each scheduled routine adds a few lines here (shop/ROUTINE
 
 - 612 products hidden, 612 redirects, record in `shop/data/state/pruned.json`. One cache clear.
 - `state.py push` fixed: for a product both copies hold, the git copy of `asin-map.json` now wins on push (`batch.py move` and `post` write it directly), so the pull-before-push workaround from the products run is no longer needed.
+
+## 2026-12-08 routine 3 (guides, Christmas push: four guides)
+
+- Four guides published, all pass `article_check.py` with live stock, each with a picker table first, four or more question headings and a price table dated Dec. 8: `15-inch-digital-calendars-no-subscription` (best, 10 products, id 256, for the new cell), `skylight-calendar-max-alternatives` (alternatives, 9 products of 24 to 27 inches, id 257), `digital-calendar-gifts-for-grandparents` (gift, 11 products whose listings name grandparents or seniors, id 258), `planner-gifts-under-25` (price, 11 dated 2027 planners, id 259). 1,630 to 1,910 words each.
+- Linked in: `category_guides.py` rewrote six category bottoms; one sentence with a link added to `15-inch-digital-calendars`, `skylight-calendar-alternatives`, `digital-calendars-without-subscription` and `christmas-gifts-for-planner-lovers` (backups in `.cache/shop/backup/`). `--sync` done, `--orphans` lists none of the four. Live check of all four at 360 and 1440 px: 200, one H1, no overflow. One cache clear.
+- Open point, the second cell slot: only one of the four cells of Dec. 8 had no guide (27, 32 and 21 inch have theirs since Nov. 28). The slot went to the Skylight Calendar Max alternatives page for the 27 inch cell (standing decision 2: digital calendars grow through guides). Say so if the slot should stay empty instead.
+- Open point, the original in the alternatives page is described from its retailer listing only; Skylight's plan price and start date were not confirmed from the maker's page and are left out. Dragon Touch 5428 says 15 inch in its title and 15.6 in a bullet; the page states the conflict.
+- Catalog read for this run: 672 products (digital calendars and 2027 planners), not the whole shop; `.cache/shop/audit/products-now.json` is that subset.
+- Next run first: guides for the cells Routine 2 opens on Dec. 9 (`appointment-books-15-minute-slots`, `half-hour-hourly-planners`, `one-page-per-day-planners`, `letter-size-weekly-planners`), then two Christmas guides not yet written: digital calendars as a gift for a family with children, 2027 planner gifts by layout.
