@@ -111,7 +111,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas-eve/"
     label: "When is Christmas Eve?"
-related: [uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, mands-christmas-opening-hours-2026-boxing-day, westquay-christmas-opening-hours-2026]
+related: [uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, mands-christmas-opening-hours-2026-boxing-day, brent-cross-christmas-opening-hours-2026]
 downloads:
   - group: "Westfield London Christmas Hours 2026-27 printables"
     title: "Westfield London Christmas Hours 2026-27: Dec. 21 to Jan. 1"

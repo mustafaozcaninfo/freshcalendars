@@ -110,7 +110,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/new-years-eve/"
     label: "When is New Year's Eve?"
-related: [uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, westfield-london-christmas-opening-hours-2026-boxing-day, bullring-christmas-opening-hours-2026]
+related: [uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, festival-place-christmas-opening-hours-2026, bullring-christmas-opening-hours-2026]
 downloads:
   - group: "Westquay Christmas Hours 2026-27 printables"
     title: "Westquay Christmas Hours 2026-27"
