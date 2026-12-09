@@ -103,7 +103,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/when-is/uk-boxing-day/"
     label: "When is Boxing Day in the UK?"
-related: [westquay-christmas-opening-hours-2026, the-oracle-reading-christmas-opening-hours-2026, uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28]
+related: [westquay-christmas-opening-hours-2026, castlepoint-bournemouth-christmas-opening-hours-2026, uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28]
 downloads:
   - group: "Festival Place Christmas Hours 2026-27 printables"
     title: "Festival Place Christmas Hours 2026-27"

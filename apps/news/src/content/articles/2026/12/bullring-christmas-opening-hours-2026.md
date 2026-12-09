@@ -112,7 +112,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/new-years-eve/"
     label: "When is New Year's Eve?"
-related: [victoria-centre-nottingham-christmas-opening-hours-2026, uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, st-davids-cardiff-christmas-opening-hours-2026]
+related: [victoria-centre-nottingham-christmas-opening-hours-2026, uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, kingfisher-redditch-christmas-opening-hours-2026]
 downloads:
   - group: "Bullring and Grand Central Christmas Hours 2026-27 printables"
     title: "Bullring and Grand Central Christmas Hours 2026-27"

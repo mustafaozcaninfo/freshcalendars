@@ -95,7 +95,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [victoria-centre-nottingham-christmas-opening-hours-2026, meadowhall-christmas-opening-hours-2026-boxing-day, bullring-christmas-opening-hours-2026]
+related: [victoria-centre-nottingham-christmas-opening-hours-2026, kingfisher-redditch-christmas-opening-hours-2026, bullring-christmas-opening-hours-2026]
 downloads:
   - group: "Derbion Christmas Hours 2026 printables"
     title: "Derbion Christmas Hours 2026"
