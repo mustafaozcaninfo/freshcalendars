@@ -196,7 +196,8 @@ def post(D):
     json.dump({'published_at': time.strftime('%Y-%m-%dT%H:%MZ', time.gmtime()), 'products': state,
                'rejected': {str(i): x['reject'] for i, x in o.items() if x.get('reject')}}, open(f'shop/batches/log/{name}.json', 'w'), indent=0, sort_keys=True)
     os.makedirs('.cache/shop/relink', exist_ok=True)   # relink.py reads the heading of a category that has no block yet from here
-    json.dump({s: T[s]['title'] for s in {v['cat'] for v in state.values()}}, open('.cache/shop/relink/labels.json', 'w'))
+    lp = '.cache/shop/relink/labels.json'; lab = json.load(open(lp)) if os.path.exists(lp) else {}   # keep the labels of an earlier folder of the same run
+    lab.update({s: T[s]['title'] for s in {v['cat'] for v in state.values()}}); json.dump(lab, open(lp, 'w'))
     print('cache', call('POST', 'store/clear-cache')[0], 'products', len(state), dict(collections.Counter(v['cat'] for v in state.values())))
     H = 'https://shop.freshcalendars.com'; key = open('shop/indexnow-key.txt').read().strip()   # public by design
     urls = [f"{H}/products/{v['slug']}" for v in state.values()] + sorted({f"{H}/categories/{v['cat']}" for v in state.values()})

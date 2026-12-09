@@ -585,7 +585,7 @@
   },
   {
    "cat": "pocket-planners",
-   "status": "open",
+   "status": "live",
    "from": "monthly-planners",
    "want": 30,
    "min_price": 15,
@@ -601,11 +601,15 @@
     "parent_id": 1,
     "subtitle": "Pocket planners for 2027, compared by size in inches, layout and months covered from each listing.",
     "meta_title": "Pocket Planners for 2027"
-   }
+   },
+   "cid": 277,
+   "live": "2026-12-09",
+   "products": 18,
+   "note": "9 moved in, 9 new (second run of Dec. 9)"
   },
   {
    "cat": "undated-hourly-planners",
-   "status": "open",
+   "status": "live",
    "from": "hourly-planners",
    "want": 30,
    "min_price": 15,
@@ -623,11 +627,15 @@
     "meta_title": "Undated Hourly Planners"
    },
    "added": "2026-12-09",
-   "must_title": "undated"
+   "must_title": "undated",
+   "cid": 278,
+   "live": "2026-12-09",
+   "products": 37,
+   "note": "25 moved in, 12 new (second run of Dec. 9)"
   },
   {
    "cat": "letter-size-hourly-planners",
-   "status": "open",
+   "status": "live",
    "from": "hourly-planners",
    "want": 30,
    "min_price": 15,
@@ -644,11 +652,15 @@
     "subtitle": "Hourly planners of 8.5 x 11 inches, compared by hours covered, slot length and binding from each listing.",
     "meta_title": "Letter-Size Hourly Planners, 8.5 x 11"
    },
-   "added": "2026-12-09"
+   "added": "2026-12-09",
+   "cid": 279,
+   "live": "2026-12-09",
+   "products": 23,
+   "note": "15 moved in, 8 new (second run of Dec. 9)"
   },
   {
    "cat": "undated-daily-planners",
-   "status": "open",
+   "status": "live",
    "from": "daily-planners",
    "want": 30,
    "min_price": 15,
@@ -666,7 +678,11 @@
     "meta_title": "Undated Daily Planners"
    },
    "added": "2026-12-09",
-   "must_title": "undated"
+   "must_title": "undated",
+   "cid": 280,
+   "live": "2026-12-09",
+   "products": 49,
+   "note": "40 moved in, 9 new (second run of Dec. 9)"
   },
   {
    "cat": "a5-daily-planners",
@@ -728,6 +744,137 @@
     "parent_id": 1,
     "subtitle": "Weekly planners of about 7 x 10 inches, compared by layout, binding and months covered from each listing.",
     "meta_title": "B5 Weekly Planners, 7 x 10"
+   },
+   "added": "2026-12-09"
+  },
+  {
+   "cat": "21-inch-digital-calendars-no-subscription",
+   "status": "open",
+   "from": "digital-wall-calendars",
+   "want": 15,
+   "min_price": 40,
+   "belongs": "digital calendars with a 21, 21.5 or 22 inch screen whose listing says no subscription or no monthly fee",
+   "must": "(?=.*\\b2[12](\\.\\d)?\\s?-?(in|inch|\"))(?=.*(no subscription|subscription[- ]free|no monthly fee|without subscription))",
+   "queries": [
+    "21.5 inch digital calendar no subscription",
+    "22 inch digital wall calendar no monthly fee",
+    "21 inch smart family calendar subscription free"
+   ],
+   "note": "Split of digital-wall-calendars (187 live on Dec. 9): 26 live titles name a 21 to 22 inch screen and no subscription. Standing decision 2: expect few new products; the move is the point.",
+   "new": {
+    "title": "21 Inch Digital Calendars With No Subscription",
+    "parent_id": 129,
+    "subtitle": "Digital calendars with a 21 to 22 inch screen and no subscription, compared by resolution, storage and mount from each listing.",
+    "meta_title": "21 Inch Digital Calendars With No Subscription"
+   },
+   "added": "2026-12-09"
+  },
+  {
+   "cat": "15-inch-digital-calendars-with-chore-charts",
+   "status": "open",
+   "from": "digital-wall-calendars",
+   "want": 15,
+   "min_price": 40,
+   "belongs": "digital calendars with a 15, 15.6 or 16 inch screen whose listing names a chore chart",
+   "must": "(?=.*\\b1[56](\\.\\d)?\\s?-?(in|inch|\"))(?=.*chore)",
+   "queries": [
+    "15.6 inch digital calendar chore chart",
+    "15 inch digital family calendar chore chart touchscreen",
+    "16 inch smart calendar chore chart kids"
+   ],
+   "note": "Split of digital-wall-calendars: about 20 live titles name a 15 to 16 inch screen and a chore chart. Run after the 21 inch cell.",
+   "new": {
+    "title": "15 Inch Digital Calendars With Chore Charts",
+    "parent_id": 129,
+    "subtitle": "Digital calendars with a 15 to 16 inch screen and a chore chart, compared by subscription terms, storage and mount from each listing.",
+    "meta_title": "15 Inch Digital Calendars With Chore Charts"
+   },
+   "added": "2026-12-09"
+  },
+  {
+   "cat": "5-x-8-weekly-planners",
+   "status": "open",
+   "from": "weekly-planners",
+   "want": 30,
+   "min_price": 15,
+   "belongs": "weekly planners of about 5 x 8 inches (5 x 8 or 5.5 x 8.5)",
+   "must": "\\b5(\\.5)?\\s?(\"|\\'\\'|in(ch)?)?\\s?x\\s?8(\\.5)?\\b(?!\\.)",
+   "queries": [
+    "2027 weekly planner 5 x 8",
+    "2027 planner weekly monthly 5.5 x 8.5",
+    "small weekly planner 2027 5x8 spiral"
+   ],
+   "note": "Split of weekly-planners (69 live on Dec. 9): 11 live titles name 5 x 8.",
+   "new": {
+    "title": "5 x 8 Weekly Planners for 2027",
+    "parent_id": 1,
+    "subtitle": "Weekly planners of about 5 x 8 inches for 2027, compared by layout, binding and months covered from each listing.",
+    "meta_title": "5 x 8 Weekly Planners for 2027"
+   },
+   "added": "2026-12-09"
+  },
+  {
+   "cat": "9-x-11-monthly-planners",
+   "status": "open",
+   "from": "monthly-planners",
+   "want": 30,
+   "min_price": 15,
+   "belongs": "monthly planners of 9 x 11 or 8.5 x 11 inches",
+   "must": "\\b(9|8\\.5)\\s?(\"|\\'\\'|in(ch)?)?\\s?x\\s?11\\b",
+   "queries": [
+    "2027 monthly planner 9 x 11",
+    "2027 monthly planner 8.5 x 11 tabs",
+    "large monthly planner 2027 9x11"
+   ],
+   "note": "Split of monthly-planners (49 live on Dec. 9): only 6 live titles name the size, so it needs 9 or more new; drop it if the pick is short and do not leave the parent under 15.",
+   "new": {
+    "title": "9 x 11 Monthly Planners for 2027",
+    "parent_id": 1,
+    "subtitle": "Monthly planners of 9 x 11 and 8.5 x 11 inches for 2027, compared by months covered, daily block size and tabs from each listing.",
+    "meta_title": "9 x 11 Monthly Planners for 2027"
+   },
+   "added": "2026-12-09"
+  },
+  {
+   "cat": "15-month-planners",
+   "status": "open",
+   "from": "monthly-planners",
+   "want": 30,
+   "min_price": 15,
+   "belongs": "planners whose listing states 13, 14 or 15 months of coverage",
+   "must": "\\b1[345][- ]?months?\\b",
+   "queries": [
+    "15 month planner 2027",
+    "14 month planner 2027 weekly monthly",
+    "2027 planner October 2026 to December 2027"
+   ],
+   "note": "Split of monthly-planners: 7 live titles name 13 to 15 months. Run after 18-month-planners; skip if that cell is dropped for supply.",
+   "new": {
+    "title": "13 to 15 Month Planners for 2027",
+    "parent_id": 1,
+    "subtitle": "Planners that cover 13 to 15 months around 2027, compared by start month, layout and page size from each listing.",
+    "meta_title": "13 to 15 Month Planners for 2027"
+   },
+   "added": "2026-12-09"
+  },
+  {
+   "cat": "90-day-planners",
+   "status": "open",
+   "want": 30,
+   "min_price": 15,
+   "belongs": "undated planners whose listing states a span of 90 days, 12 or 13 weeks, or one quarter",
+   "must": "\\b(90|100)[- ]?days?\\b|\\b1[23][- ]?weeks?\\b|quarterly",
+   "queries": [
+    "90 day planner undated",
+    "12 week planner undated daily",
+    "quarterly planner 13 weeks undated"
+   ],
+   "note": "No parent to split: a date-range fact no category covers. No health, focus or condition claims in the text; listings sold on those are rejected.",
+   "new": {
+    "title": "90-Day Planners",
+    "parent_id": 1,
+    "subtitle": "Undated planners that cover 90 days or 12 to 13 weeks, compared by page size, daily layout and pages from each listing.",
+    "meta_title": "90-Day Planners"
    },
    "added": "2026-12-09"
   }

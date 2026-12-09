@@ -625,7 +625,7 @@
 },
 "10102": {
 "asin": "B0GVGWXZV6",
-"cat": "monthly-planners",
+"cat": "pocket-planners",
 "other": false,
 "slug": "at-a-glance-14-month-monthly-planner-3-5-x-6-in-pocket"
 },
@@ -709,7 +709,7 @@
 },
 "10115": {
 "asin": "B08999GF4R",
-"cat": "daily-planners",
+"cat": "undated-daily-planners",
 "other": false,
 "slug": "anecdote-2027-daily-planner-undated-a5-hardcover-26-weeks"
 },
@@ -721,13 +721,13 @@
 },
 "10117": {
 "asin": "B0FJGHV5R9",
-"cat": "hourly-planners",
+"cat": "undated-hourly-planners",
 "other": false,
 "slug": "yaridar-undated-a5-planner-refill-6-hole-200-pages-hourly"
 },
 "10118": {
 "asin": "B0D2XQTWPZ",
-"cat": "daily-planners",
+"cat": "undated-daily-planners",
 "other": false,
 "slug": "thboxes-undated-to-do-list-notepad-a5-208-pages-2-pack"
 },
@@ -739,19 +739,19 @@
 },
 "10120": {
 "asin": "B0BXDJ2669",
-"cat": "daily-planners",
+"cat": "undated-daily-planners",
 "other": false,
 "slug": "joy-and-inspiration-undated-a5-refill-paper-300-pages-6-hole"
 },
 "10121": {
 "asin": "B0HCNMFXQ7",
-"cat": "hourly-planners",
+"cat": "undated-hourly-planners",
 "other": false,
 "slug": "undated-hourly-daily-planner-90-sheets-6-5-x-9-25-in-spiral"
 },
 "10122": {
 "asin": "B0HHLZJHHQ",
-"cat": "hourly-planners",
+"cat": "undated-hourly-planners",
 "other": false,
 "slug": "asten-undated-a5-hourly-refill-200-pages-6-ring"
 },
@@ -763,7 +763,7 @@
 },
 "10124": {
 "asin": "B0F6JWKTJR",
-"cat": "daily-planners",
+"cat": "undated-daily-planners",
 "other": false,
 "slug": "yaridar-undated-a5-to-do-notepad-5-pack-500-pages-spiral"
 },
@@ -781,19 +781,19 @@
 },
 "10127": {
 "asin": "B0HCC2DRYH",
-"cat": "hourly-planners",
+"cat": "letter-size-hourly-planners",
 "other": false,
 "slug": "cagie-2027-hourly-planner-8-5-x-11-in-hardcover-spiral-10127"
 },
 "10128": {
 "asin": "B08999KVP8",
-"cat": "daily-planners",
+"cat": "undated-daily-planners",
 "other": false,
 "slug": "nokingo-undated-daily-planner-notepad-50-sheets-a5"
 },
 "10129": {
 "asin": "0991846222",
-"cat": "daily-planners",
+"cat": "undated-daily-planners",
 "other": false,
 "slug": "intelligent-change-3-month-productivity-planner-a5-undated"
 },
@@ -1165,7 +1165,7 @@
 },
 "10187": {
 "asin": "B0BWSSWNZB",
-"cat": "hourly-planners",
+"cat": "undated-hourly-planners",
 "other": false,
 "slug": "undated-daily-hourly-planner-200-pages-9-x-10-75-in-spiral"
 },
@@ -1177,7 +1177,7 @@
 },
 "10189": {
 "asin": "B09LLNPD9P",
-"cat": "hourly-planners",
+"cat": "undated-hourly-planners",
 "other": false,
 "slug": "undated-24-hour-daily-planner-12-am-to-11-pm-7-x-10-in"
 },
@@ -1597,7 +1597,7 @@
 },
 "10255": {
 "asin": "B0CM2C4W88",
-"cat": "daily-planners",
+"cat": "undated-daily-planners",
 "other": false,
 "slug": "undated-to-do-list-notepad-6-5-x-9-8-in-52-sheets-pp-cover"
 },
@@ -1615,7 +1615,7 @@
 },
 "10258": {
 "asin": "B0DQTXBYBQ",
-"cat": "daily-planners",
+"cat": "undated-daily-planners",
 "other": false,
 "slug": "undated-daily-to-do-planner-8-5-x-6-4-in-spiral-120-days"
 },
@@ -1645,7 +1645,7 @@
 },
 "10262": {
 "asin": "B0FDFGC8BQ",
-"cat": "hourly-planners",
+"cat": "undated-hourly-planners",
 "other": false,
 "slug": "undated-daily-planner-two-page-layout-hourly-6-5-x-9-5-in"
 },
@@ -1657,7 +1657,7 @@
 },
 "10264": {
 "asin": "B0D9NFFP9D",
-"cat": "hourly-planners",
+"cat": "undated-hourly-planners",
 "other": false,
 "slug": "undated-daily-planner-hourly-7am-to-9pm-b5-7-x-10-in-spiral"
 },
@@ -1687,7 +1687,7 @@
 },
 "10269": {
 "asin": "B0DK34JV79",
-"cat": "daily-planners",
+"cat": "undated-daily-planners",
 "other": false,
 "slug": "forvencer-undated-to-do-list-notepad-42-sheets-6-5-x-9-8-in"
 },
@@ -1783,19 +1783,19 @@
 },
 "10285": {
 "asin": "B084RHP7RY",
-"cat": "hourly-planners",
+"cat": "undated-hourly-planners",
 "other": false,
 "slug": "gogirl-pro-undated-hourly-planner-7-x-10-in-6-am-9-pm"
 },
 "10286": {
 "asin": "B09W9FG3VF",
-"cat": "hourly-planners",
+"cat": "letter-size-hourly-planners",
 "other": false,
 "slug": "dunwell-2027-appointment-planner-8-5-x-11-in-wire-bound"
 },
 "10287": {
 "asin": "B08W9XK6JN",
-"cat": "hourly-planners",
+"cat": "undated-hourly-planners",
 "other": false,
 "slug": "clever-fox-undated-hourly-planner-6-am-9-pm-slots-a5"
 },
@@ -1831,7 +1831,7 @@
 },
 "10293": {
 "asin": "B0BR61LSDR",
-"cat": "hourly-planners",
+"cat": "undated-hourly-planners",
 "other": false,
 "slug": "undated-time-blocking-planner-180-pages-a5-5-8-x-8-3-in"
 },
@@ -1849,19 +1849,19 @@
 },
 "10297": {
 "asin": "B0CM9MH153",
-"cat": "hourly-planners",
+"cat": "undated-hourly-planners",
 "other": false,
 "slug": "skyline-undated-hourly-planner-a5-5-8-x-8-3-in-lavender"
 },
 "10298": {
 "asin": "B0CR1N986S",
-"cat": "hourly-planners",
+"cat": "undated-hourly-planners",
 "other": false,
 "slug": "undated-weekly-hourly-planner-pad-50-sheets-a4-rainbow"
 },
 "10299": {
 "asin": "B0DL5S8X4T",
-"cat": "hourly-planners",
+"cat": "undated-hourly-planners",
 "other": false,
 "slug": "undated-hourly-weekly-planner-pad-52-sheets-8-5-x-11-in"
 },
@@ -2335,7 +2335,7 @@
 },
 "10376": {
 "asin": "B009G20TEU",
-"cat": "hourly-planners",
+"cat": "undated-hourly-planners",
 "other": false,
 "slug": "portage-undated-appointment-book-6-columns-12-75-x-13-5-in"
 },
@@ -2659,7 +2659,7 @@
 },
 "10426": {
 "asin": "B0FSHBQ462",
-"cat": "hourly-planners",
+"cat": "undated-hourly-planners",
 "other": false,
 "slug": "8-ring-salon-appointment-book-6-columns-12-3-x-9-6-in-undated"
 },
@@ -3049,7 +3049,7 @@
 },
 "10490": {
 "asin": "B0FFN5SKPZ",
-"cat": "hourly-planners",
+"cat": "undated-hourly-planners",
 "other": false,
 "slug": "undated-salon-appointment-book-2-columns-11-5-x-4-7-in-200-pages"
 },
@@ -3115,7 +3115,7 @@
 },
 "1050": {
 "asin": "B0GXXJPMJS",
-"cat": "hourly-planners",
+"cat": "letter-size-hourly-planners",
 "other": false,
 "slug": "2027-appointment-book-8-5-x-11-in-15-minute-grid-turquoise"
 },
@@ -3175,7 +3175,7 @@
 },
 "10509": {
 "asin": "B0F9WKG28T",
-"cat": "hourly-planners",
+"cat": "undated-hourly-planners",
 "other": false,
 "slug": "maitys-undated-salon-appointment-book-6-columns-11-5-x-12-76-in"
 },
@@ -3235,13 +3235,13 @@
 },
 "10519": {
 "asin": "B0H336CT7T",
-"cat": "hourly-planners",
+"cat": "letter-size-hourly-planners",
 "other": false,
 "slug": "gnl-2027-appointment-book-quarter-hourly-8-5-x-11-in-black"
 },
 "1052": {
 "asin": "B0B5BZ7T1B",
-"cat": "hourly-planners",
+"cat": "undated-hourly-planners",
 "other": false,
 "slug": "time-blocks-daily-planner-notepad-undated-50-sheets-11-7-x"
 },
@@ -3259,7 +3259,7 @@
 },
 "10522": {
 "asin": "B0H7VTW6BR",
-"cat": "hourly-planners",
+"cat": "letter-size-hourly-planners",
 "other": false,
 "slug": "taja-2027-appointment-book-quarter-hourly-8-5-x-11-in-black"
 },
@@ -3433,31 +3433,31 @@
 },
 "1055": {
 "asin": "B0D8VV6W22",
-"cat": "hourly-planners",
+"cat": "undated-hourly-planners",
 "other": false,
 "slug": "undated-salon-appointment-book-spiral-200-pages-6-am-9-pm"
 },
 "10550": {
 "asin": "B0H7WVWHKP",
-"cat": "monthly-planners",
+"cat": "pocket-planners",
 "other": false,
 "slug": "2027-pocket-planner-6-8-x-4-1-in-weekly-and-monthly-twin-wire"
 },
 "10551": {
 "asin": "B0DPFWZF5V",
-"cat": "monthly-planners",
+"cat": "pocket-planners",
 "other": false,
 "slug": "2027-pocket-planner-6-3-x-3-8-in-weekly-and-monthly-pen-loop"
 },
 "10552": {
 "asin": "B0G414CCH4",
-"cat": "monthly-planners",
+"cat": "pocket-planners",
 "other": false,
 "slug": "moleskine-2027-monthly-planner-pocket-3-5-x-5-5-in-softcover"
 },
 "10553": {
 "asin": "B0GVF1GLBV",
-"cat": "monthly-planners",
+"cat": "pocket-planners",
 "other": false,
 "slug": "poprun-2027-pocket-planner-3-5-x-6-5-in-weekly-and-monthly"
 },
@@ -3475,7 +3475,7 @@
 },
 "10556": {
 "asin": "B0GVF1BZQK",
-"cat": "monthly-planners",
+"cat": "pocket-planners",
 "other": false,
 "slug": "poprun-2027-pocket-planner-3-x-6-75-in-monthly-slim"
 },
@@ -3529,7 +3529,7 @@
 },
 "10565": {
 "asin": "B0HG34L4HP",
-"cat": "monthly-planners",
+"cat": "pocket-planners",
 "other": false,
 "slug": "excello-2027-pocket-planner-3-5-x-6-in-14-months-pen"
 },
@@ -3685,7 +3685,7 @@
 },
 "1059": {
 "asin": "B09BR5T24M",
-"cat": "hourly-planners",
+"cat": "letter-size-hourly-planners",
 "other": false,
 "slug": "2027-appointment-book-daily-hourly-planner-2027-jan-2027-dec-2027"
 },
@@ -3781,7 +3781,7 @@
 },
 "1065": {
 "asin": "B0GQJBCQDC",
-"cat": "hourly-planners",
+"cat": "letter-size-hourly-planners",
 "other": false,
 "slug": "bloom-daily-planners-2027-hourly-planner-8-5-x-11-in"
 },
@@ -6473,11 +6473,83 @@
 "other": false,
 "slug": "3-year-pocket-monthly-planner-2027-2029-3-7-x-6-3-in-elastic-closure"
 },
+"11597": {
+"asin": "B0GVGPD3L2",
+"cat": "pocket-planners",
+"other": false,
+"slug": "at-a-glance-2027-pocket-planner-3-x-5-in-weekly-monthly-black"
+},
+"11598": {
+"asin": "B0G41PXXKZ",
+"cat": "pocket-planners",
+"other": false,
+"slug": "moleskine-2027-daily-pocket-planner-3-5-x-5-5-in-400-pages-red"
+},
+"11599": {
+"asin": "B0HS4B516W",
+"cat": "pocket-planners",
+"other": false,
+"slug": "attitill-pocket-calendar-2027-2030-3-8-x-6-3-in-36-months-blue"
+},
 "116": {
 "asin": "1704293782",
 "cat": "planners",
 "other": false,
 "slug": "christmas-planner-organizer-holiday-productivity-journal"
+},
+"11600": {
+"asin": "B0GVF6XJNT",
+"cat": "pocket-planners",
+"other": false,
+"slug": "poprun-2027-weekly-pocket-calendar-4-x-6-25-in-hardcover-green"
+},
+"11601": {
+"asin": "B0GVDWCXLG",
+"cat": "pocket-planners",
+"other": false,
+"slug": "poprun-2027-daily-planner-4-25-x-6-25-in-one-page-a-day-pink"
+},
+"11602": {
+"asin": "B0HJJG75H8",
+"cat": "pocket-planners",
+"other": false,
+"slug": "excello-2027-14-month-pocket-planner-5-x-8-in-brown-black"
+},
+"11603": {
+"asin": "B0GXC87L85",
+"cat": "pocket-planners",
+"other": false,
+"slug": "passionate-penny-pincher-2027-pocket-calendar-4-x-6-5-in-cream-dots"
+},
+"11604": {
+"asin": "B0GQJCPFK6",
+"cat": "pocket-planners",
+"other": false,
+"slug": "bloom-daily-planners-2027-pocket-planner-4-x-6-in-weekly-monthly"
+},
+"11606": {
+"asin": "B09CQ9T94L",
+"cat": "undated-hourly-planners",
+"other": false,
+"slug": "clever-fox-undated-appointment-book-15-minute-slots-8-3-x-11-in"
+},
+"11607": {
+"asin": "B0HJGSPBC4",
+"cat": "pocket-planners",
+"other": false,
+"slug": "maaibok-pocket-calendar-2027-2030-6-x-3-5-in-36-months-iris"
+},
+"11608": {
+"asin": "B0FR7QJJHQ",
+"cat": "undated-hourly-planners",
+"other": false,
+"slug": "maitys-5-column-appointment-book-11-5-x-8-5-in-15-minute-slots"
+},
+"11609": {
+"asin": "B09HTSCRR3",
+"cat": "undated-hourly-planners",
+"other": false,
+"slug": "gogirl-planner-pro-undated-hourly-planner-7-x-10-in-6-am-9-pm-slots"
 },
 "1161": {
 "asin": "B0H9RSZR2Q",
@@ -6485,17 +6557,173 @@
 "other": false,
 "slug": "reading-journal-a-simple-book-log-for-book-lovers"
 },
+"11610": {
+"asin": "B0999MDBWJ",
+"cat": "undated-hourly-planners",
+"other": false,
+"slug": "gogirl-undated-hourly-planner-a5-5-8-x-8-3-in-6-am-9-pm-rose-gold"
+},
+"11611": {
+"asin": "B0876DLC1Y",
+"cat": "undated-hourly-planners",
+"other": false,
+"slug": "at-a-glance-undated-desk-starter-set-5-1-2-x-8-1-2-in-hourly"
+},
+"11612": {
+"asin": "B0C2S8VVPK",
+"cat": "undated-hourly-planners",
+"other": false,
+"slug": "thinkable-undated-daily-planner-7-75-x-10-in-160-pages-hourly"
+},
+"11614": {
+"asin": "B0853BRKPS",
+"cat": "undated-hourly-planners",
+"other": false,
+"slug": "clever-fox-planner-pro-undated-hourly-8-5-x-11-in-6-am-9-pm-slots"
+},
+"11615": {
+"asin": "B08B8X4L8H",
+"cat": "undated-hourly-planners",
+"other": false,
+"slug": "planberry-undated-hourly-planner-6-9-x-8-5-in-6-am-9-30-pm-weekly"
+},
+"11616": {
+"asin": "B0FJ1F5Y3F",
+"cat": "undated-hourly-planners",
+"other": false,
+"slug": "heveboik-undated-daily-planner-8-5-x-11-in-hourly-7am-11pm"
+},
+"11618": {
+"asin": "B0HCP3CNBY",
+"cat": "undated-hourly-planners",
+"other": false,
+"slug": "of-a-happy-kind-undated-daily-planner-8-5-x-11-in-90-sheets"
+},
+"11619": {
+"asin": "B0CM9KKMK5",
+"cat": "undated-hourly-planners",
+"other": false,
+"slug": "skyline-undated-hourly-planner-a5-5-8-x-8-3-in-6-am-8-pm-weekly"
+},
 "1162": {
 "asin": "B0DQF3KPCJ",
 "cat": "highlighters",
 "other": false,
 "slug": "blieve-pastel-bible-highlighters-dual-tip-8-pack"
 },
+"11620": {
+"asin": "B0853B2PWG",
+"cat": "undated-hourly-planners",
+"other": false,
+"slug": "legend-planner-pro-undated-hourly-planner-8-5-x-11-in-6-am-9-pm"
+},
+"11621": {
+"asin": "B0HCBS4KXL",
+"cat": "letter-size-hourly-planners",
+"other": false,
+"slug": "cagie-2027-hourly-planner-8-5-x-11-in-hardcover-spiral-12-months"
+},
+"11622": {
+"asin": "B0GVGYQCLS",
+"cat": "letter-size-hourly-planners",
+"other": false,
+"slug": "at-a-glance-2027-hourly-appointment-book-13-months-8-5-x-11-in"
+},
+"11623": {
+"asin": "B08DWQSQN3",
+"cat": "letter-size-hourly-planners",
+"other": false,
+"slug": "betternote-2027-hourly-calendar-refill-11-disc-8-5-x-11-in"
+},
+"11624": {
+"asin": "B0GWLKMDJT",
+"cat": "letter-size-hourly-planners",
+"other": false,
+"slug": "sunee-2027-appointment-book-8-5-x-11-in-15-minute-slots-spiral"
+},
+"11626": {
+"asin": "B0899SRY2X",
+"cat": "undated-daily-planners",
+"other": false,
+"slug": "anecdote-undated-daily-planner-26-weeks-1-page-per-day-hardcover"
+},
+"11627": {
+"asin": "B0DW3RLV1L",
+"cat": "undated-daily-planners",
+"other": false,
+"slug": "auroplanner-undated-daily-planner-8-5-x-11-in-180-pages-hardcover"
+},
+"11628": {
+"asin": "B0H5HGJWLL",
+"cat": "letter-size-hourly-planners",
+"other": false,
+"slug": "skydue-2027-hourly-appointment-book-8-5-x-11-in-15-and-30-minute-slots"
+},
+"11629": {
+"asin": "B0D8V8PDQH",
+"cat": "undated-daily-planners",
+"other": false,
+"slug": "merely-home-undated-daily-planner-60-days-8-25-x-11-75-in-spiral"
+},
 "1163": {
 "asin": "B0DMZG9WWM",
 "cat": "highlighters",
 "other": false,
 "slug": "amazon-basics-pastel-bible-highlighters-chisel-tip-10-count"
+},
+"11630": {
+"asin": "B0H9LVRMQC",
+"cat": "letter-size-hourly-planners",
+"other": false,
+"slug": "ensight-2027-appointment-book-8-5-x-11-in-15-minute-slots-tabbed"
+},
+"11631": {
+"asin": "B0C4KP8NN8",
+"cat": "undated-daily-planners",
+"other": false,
+"slug": "emshoi-undated-hourly-planner-240-pages-9-2-x-12-in-4-ring-binder"
+},
+"11632": {
+"asin": "B0FMSCWJ61",
+"cat": "undated-daily-planners",
+"other": false,
+"slug": "rocketbook-flex-undated-planner-letter-8-5-x-11-in-48-reusable-pages"
+},
+"11633": {
+"asin": "B0002COVO2",
+"cat": "undated-daily-planners",
+"other": false,
+"slug": "franklincovey-31-day-undated-planner-classic-5-5-x-8-5-in-ring-bound"
+},
+"11634": {
+"asin": "B07DDL3KTL",
+"cat": "undated-daily-planners",
+"other": false,
+"slug": "clever-fox-undated-daily-planner-a5-5-8-x-8-3-in-6-months-hardcover"
+},
+"11635": {
+"asin": "B0GTB4FYD7",
+"cat": "letter-size-hourly-planners",
+"other": false,
+"slug": "bezend-2027-weekly-planner-8-5-x-11-in-hourly-timeslots-hardcover"
+},
+"11636": {
+"asin": "B0C4G7ZKQ5",
+"cat": "undated-daily-planners",
+"other": false,
+"slug": "notsu-undated-daily-planner-notebook-8-5-x-11-in-160-pages-120-gsm"
+},
+"11637": {
+"asin": "B0DKDMV9QB",
+"cat": "undated-daily-planners",
+"other": false,
+"slug": "kunitsa-co-undated-daily-planner-120-days-5-8-x-8-4-in-hardcover"
+},
+"11638": {
+"asin": "B0HJJVGKP2",
+"cat": "letter-size-hourly-planners",
+"other": false,
+"slug": "excello-2027-14-month-weekly-planner-8-5-x-11-in-hourly-wire-o"
 },
 "1164": {
 "asin": "B0H1J39LVF",
@@ -7153,7 +7381,7 @@
 },
 "135": {
 "asin": "B08YDCKBCR",
-"cat": "daily-planners",
+"cat": "undated-daily-planners",
 "other": false,
 "slug": "bloom-daily-planners-undated-dot-journaling-planner"
 },
@@ -7321,7 +7549,7 @@
 },
 "139": {
 "asin": "B0FZJRXRJR",
-"cat": "daily-planners",
+"cat": "undated-daily-planners",
 "other": false,
 "slug": "12-week-daily-planner-for-time-blocking-and-goals"
 },
@@ -7531,7 +7759,7 @@
 },
 "1436": {
 "asin": "B0B4PDJD1C",
-"cat": "daily-planners",
+"cat": "undated-daily-planners",
 "other": false,
 "slug": "appointment-book-daily-hourly-twin-wire"
 },
@@ -7543,13 +7771,13 @@
 },
 "1438": {
 "asin": "B009G236KY",
-"cat": "daily-planners",
+"cat": "undated-daily-planners",
 "other": false,
 "slug": "portage-business-appointment-book-and-daily-planner"
 },
 "1439": {
 "asin": "B0B6VT6FQZ",
-"cat": "daily-planners",
+"cat": "undated-daily-planners",
 "other": false,
 "slug": "appointment-book-undated-salon-7-8-x-11-5"
 },
@@ -7759,7 +7987,7 @@
 },
 "1479": {
 "asin": "B0CMJF4YHC",
-"cat": "daily-planners",
+"cat": "undated-daily-planners",
 "other": false,
 "slug": "paperage-undated-daily-planner-to-do-list-notepad-navy-8-5x11"
 },
@@ -7771,13 +7999,13 @@
 },
 "1480": {
 "asin": "B0CMJGKXFT",
-"cat": "daily-planners",
+"cat": "undated-daily-planners",
 "other": false,
 "slug": "paperage-undated-daily-planner-notepad-dark-green"
 },
 "1481": {
 "asin": "B0BWW76D76",
-"cat": "daily-planners",
+"cat": "undated-daily-planners",
 "other": false,
 "slug": "coral-undated-daily-to-do-notepad-60-pages-6-x-9-inch-spiral"
 },
@@ -7885,7 +8113,7 @@
 },
 "1517": {
 "asin": "B0C86GJ716",
-"cat": "daily-planners",
+"cat": "undated-daily-planners",
 "other": false,
 "slug": "teal-flowers-undated-daily-planner-8-5-x-11-inch-300-pages"
 },
@@ -8005,7 +8233,7 @@
 },
 "16": {
 "asin": "B09F37TM4R",
-"cat": "daily-planners",
+"cat": "undated-daily-planners",
 "other": false,
 "slug": "asten-hourly-daily-planner-notebook-in-black"
 },
@@ -8209,7 +8437,7 @@
 },
 "1655": {
 "asin": "B07XPM95F5",
-"cat": "hourly-planners",
+"cat": "undated-hourly-planners",
 "other": false,
 "slug": "karlash-6-column-130-pages-undated-appointment-book"
 },
@@ -9295,7 +9523,7 @@
 },
 "192": {
 "asin": "B09VXH5ZFP",
-"cat": "daily-planners",
+"cat": "undated-daily-planners",
 "other": false,
 "slug": "undated-a4-daily-planner-with-hourly-schedules-and-follow-up"
 },
@@ -9403,7 +9631,7 @@
 },
 "195": {
 "asin": "B0BBCQJQH4",
-"cat": "daily-planners",
+"cat": "undated-daily-planners",
 "other": false,
 "slug": "hourly-planner-with-daily-priorities-and-to-do-lists"
 },
@@ -9865,7 +10093,7 @@
 },
 "208": {
 "asin": "B075SP72JQ",
-"cat": "daily-planners",
+"cat": "undated-daily-planners",
 "other": false,
 "slug": "smart-planner-pro-undated-daily-planner-a5"
 },
@@ -10039,7 +10267,7 @@
 },
 "2118": {
 "asin": "B07ND33XFH",
-"cat": "hourly-planners",
+"cat": "undated-hourly-planners",
 "other": false,
 "slug": "bloom-daily-planners-undated-daily-timed-to-do-list-pad-6-x-9"
 },
@@ -10057,7 +10285,7 @@
 },
 "2120": {
 "asin": "B092DQZTG5",
-"cat": "hourly-planners",
+"cat": "undated-hourly-planners",
 "other": false,
 "slug": "321done-daily-schedule-notepad-5-5x8-5-50-sheets-undated"
 },
@@ -11293,7 +11521,7 @@
 },
 "2488": {
 "asin": "B0GND487NV",
-"cat": "monthly-planners",
+"cat": "pocket-planners",
 "other": false,
 "slug": "tf-publishing-2027-funk-floral-small-weekly-monthly-planner-3-5-x-6-5"
 },
@@ -11329,7 +11557,7 @@
 },
 "2501": {
 "asin": "B0GVGWR5RJ",
-"cat": "hourly-planners",
+"cat": "letter-size-hourly-planners",
 "other": false,
 "slug": "mead-cambridge-2027-appointment-book-floradoodle-8-5-x-11"
 },
@@ -12451,7 +12679,7 @@
 },
 "2850": {
 "asin": "B0GJ2HXTW9",
-"cat": "daily-planners",
+"cat": "undated-daily-planners",
 "other": false,
 "slug": "blue-sky-perpetual-planner-undated-daily-layout-5-x-8-tana"
 },
@@ -13909,7 +14137,7 @@
 },
 "3228": {
 "asin": "B0759WNF3Z",
-"cat": "daily-planners",
+"cat": "undated-daily-planners",
 "other": false,
 "slug": "panda-planner-classic-a5-undated-daily-planner-8-25x5-75-orange"
 },
@@ -14011,7 +14239,7 @@
 },
 "3262": {
 "asin": "B0GVGP87R6",
-"cat": "hourly-planners",
+"cat": "letter-size-hourly-planners",
 "other": false,
 "slug": "at-a-glance-2027-weekly-monthly-planner-8-5-x-11-gray"
 },
@@ -14023,7 +14251,7 @@
 },
 "3266": {
 "asin": "B0G41LBJJB",
-"cat": "monthly-planners",
+"cat": "pocket-planners",
 "other": false,
 "slug": "moleskine-2027-12-month-weekly-planner-pocket-black-hardcover"
 },
@@ -18835,7 +19063,7 @@
 },
 "431": {
 "asin": "B0H8X1HXT3",
-"cat": "daily-planners",
+"cat": "undated-daily-planners",
 "other": false,
 "slug": "undated-hourly-daily-planner-with-to-do-list-6-7x9-5"
 },
@@ -18871,7 +19099,7 @@
 },
 "432": {
 "asin": "B01FREHV8C",
-"cat": "daily-planners",
+"cat": "undated-daily-planners",
 "other": false,
 "slug": "undated-daily-planner-with-hourly-tracking-for-minimalists-8-5-x-11"
 },
@@ -18907,7 +19135,7 @@
 },
 "433": {
 "asin": "B0D5H179RF",
-"cat": "daily-planners",
+"cat": "undated-daily-planners",
 "other": false,
 "slug": "simple-daily-planner-undated-to-do-list-notebook-blush-pink"
 },
@@ -21817,7 +22045,7 @@
 },
 "512": {
 "asin": "B0CH9JKY4X",
-"cat": "daily-planners",
+"cat": "undated-daily-planners",
 "other": false,
 "slug": "daily-planner-undated-to-do-list-notebook-7x10-80-pages"
 },
@@ -21991,7 +22219,7 @@
 },
 "515": {
 "asin": "B0H1JHJLRG",
-"cat": "daily-planners",
+"cat": "undated-daily-planners",
 "other": false,
 "slug": "daily-to-do-list-planner-undated-daily-task-organizer-100-pages"
 },
@@ -22105,7 +22333,7 @@
 },
 "517": {
 "asin": "B0FCMHXQYY",
-"cat": "daily-planners",
+"cat": "undated-daily-planners",
 "other": false,
 "slug": "undated-daily-organizer-with-gratitude-journal-7-5-x-9-25-in"
 },
@@ -22273,7 +22501,7 @@
 },
 "520": {
 "asin": "B0DHSPRG62",
-"cat": "daily-planners",
+"cat": "undated-daily-planners",
 "other": false,
 "slug": "undated-daily-monthly-planner-2026-2027-hardcover-aesthetic"
 },
@@ -22453,7 +22681,7 @@
 },
 "523": {
 "asin": "B0DH8K9QYR",
-"cat": "daily-planners",
+"cat": "undated-daily-planners",
 "other": false,
 "slug": "undated-a5-daily-planner-6am-8pm-hourly-pages-green"
 },
@@ -22519,7 +22747,7 @@
 },
 "524": {
 "asin": "B0DLKPDVPN",
-"cat": "daily-planners",
+"cat": "undated-daily-planners",
 "other": false,
 "slug": "nextnoid-a5-undated-daily-planner-hourly-black-hardcover"
 },
@@ -22585,7 +22813,7 @@
 },
 "525": {
 "asin": "B0CWRV6Z7P",
-"cat": "daily-planners",
+"cat": "undated-daily-planners",
 "other": false,
 "slug": "hardback-daily-planner-undated-a5-daily-planner-for-productivity"
 },
@@ -23233,7 +23461,7 @@
 },
 "536": {
 "asin": "B07MQ191SH",
-"cat": "daily-planners",
+"cat": "undated-daily-planners",
 "other": false,
 "slug": "clever-fox-daily-planner-undated-professional-college-day-lavender"
 },
@@ -23269,7 +23497,7 @@
 },
 "537": {
 "asin": "B0855W46LW",
-"cat": "daily-planners",
+"cat": "undated-daily-planners",
 "other": false,
 "slug": "clever-fox-planner-daily-pro-8-5-x-11-a4-size-undated-aquamarine"
 },
@@ -23293,7 +23521,7 @@
 },
 "538": {
 "asin": "B08NB7Y9BH",
-"cat": "daily-planners",
+"cat": "undated-daily-planners",
 "other": false,
 "slug": "clever-fox-planner-pro-hourly-undated-weekly-monthly-red"
 },
@@ -23317,7 +23545,7 @@
 },
 "539": {
 "asin": "B07WWHGNLQ",
-"cat": "daily-planners",
+"cat": "undated-daily-planners",
 "other": false,
 "slug": "clever-fox-daily-planner-pro-for-men-women-large-undated-royal-blue"
 },
@@ -23341,7 +23569,7 @@
 },
 "540": {
 "asin": "B0863H9CRM",
-"cat": "daily-planners",
+"cat": "undated-daily-planners",
 "other": false,
 "slug": "clever-fox-planner-daily-premium"
 },
@@ -25345,7 +25573,7 @@
 },
 "6": {
 "asin": "B0006HVGTG",
-"cat": "daily-planners",
+"cat": "undated-daily-planners",
 "other": false,
 "slug": "black-notepro-daily-planner-200-pages"
 },
@@ -40135,7 +40363,7 @@
 },
 "9882": {
 "asin": "B0GTZWRPXJ",
-"cat": "hourly-planners",
+"cat": "letter-size-hourly-planners",
 "other": false,
 "slug": "2027-inamio-appointment-book-24-hour-grid-8-5-x-11-in"
 },
@@ -40201,7 +40429,7 @@
 },
 "9892": {
 "asin": "B0CCYY1L3L",
-"cat": "hourly-planners",
+"cat": "letter-size-hourly-planners",
 "other": false,
 "slug": "2027-daily-planner-one-page-per-day-8-5-x-11-in-12-tabs"
 },
@@ -40231,7 +40459,7 @@
 },
 "9897": {
 "asin": "B0B6SSX2L3",
-"cat": "hourly-planners",
+"cat": "undated-hourly-planners",
 "other": false,
 "slug": "undated-daily-planner-hourly-6am-to-8pm-a5-hardcover"
 },
@@ -40273,7 +40501,7 @@
 },
 "9903": {
 "asin": "B0HCBYPBYX",
-"cat": "hourly-planners",
+"cat": "letter-size-hourly-planners",
 "other": false,
 "slug": "cagie-2027-hourly-planner-8-5-x-11-in-hardcover-spiral"
 },
@@ -40297,7 +40525,7 @@
 },
 "9907": {
 "asin": "B0978NFZML",
-"cat": "hourly-planners",
+"cat": "undated-hourly-planners",
 "other": false,
 "slug": "poluma-undated-salon-appointment-book-2-columns-200-pages"
 },
@@ -40309,7 +40537,7 @@
 },
 "9909": {
 "asin": "B009G1QIXW",
-"cat": "hourly-planners",
+"cat": "undated-hourly-planners",
 "other": false,
 "slug": "portage-undated-appointment-book-4-columns-8-5-x-13-5-in"
 },
@@ -40345,7 +40573,7 @@
 },
 "9914": {
 "asin": "B0HCCBG6VH",
-"cat": "hourly-planners",
+"cat": "letter-size-hourly-planners",
 "other": false,
 "slug": "cagie-2027-hourly-planner-8-5-x-11-in-vegan-leather"
 },
@@ -40429,7 +40657,7 @@
 },
 "9927": {
 "asin": "B0GVGV9KK6",
-"cat": "hourly-planners",
+"cat": "letter-size-hourly-planners",
 "other": false,
 "slug": "at-a-glance-2027-group-planner-8-person-8-5-x-11-in"
 },
@@ -40477,7 +40705,7 @@
 },
 "9934": {
 "asin": "B0H8XMDP4G",
-"cat": "hourly-planners",
+"cat": "letter-size-hourly-planners",
 "other": false,
 "slug": "kesote-2027-daily-hourly-planner-one-page-a-day-8-5-x-11-in"
 },
