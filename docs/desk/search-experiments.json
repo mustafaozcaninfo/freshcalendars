@@ -1,26 +1,6 @@
 {
   "experiments": [
     {
-      "slug": "hanukkah-2026-dates-calendar",
-      "changedAt": "2026-11-22",
-      "what": "title: \"First Night of Hanukkah 2026: Friday, Dec. 4, Candle Times\" → \"Hanukkah 2026 Dates: Dec. 4 to 12, Candle Times for 20 Cities\"; description"
-    },
-    {
-      "slug": "metro-nashville-public-schools-calendar-2026-27-breaks",
-      "changedAt": "2026-11-22",
-      "what": "title: \"MNPS Calendar 2026-27: Spring Break Mar. 22-26, Last Day May 25\" → \"MNPS Calendar 2026-27: Winter Break Dec. 21 to Jan. 4, Last Day May 25\"; description, lede, caption"
-    },
-    {
-      "slug": "boston-public-schools-calendar-2026-27-breaks",
-      "changedAt": "2026-11-22",
-      "what": "title: \"BPS Calendar 2026-27: Veterans Day Nov. 11, Last Day June 22\" → \"BPS Calendar 2026-27: Winter Recess Dec. 24-Jan. 1, Last Day June 22\"; description, lede, summary, caption"
-    },
-    {
-      "slug": "julian-date-calendar-2027-2026-printable",
-      "changedAt": "2026-11-22",
-      "what": "title: \"Julian Calendar 2027: Printable Day-of-Year Chart, Jan. 1 Is 001\" → \"Julian Date Calendar 2027 and 2026: Printable Day-of-Year Charts\"; description"
-    },
-    {
       "slug": "college-spring-break-2027-dates-universities",
       "changedAt": "2026-11-23",
       "what": "title: \"College Spring Break 2027: Dates for 37 Universities, Feb. 27-Apr. 4\" → \"College Spring Break 2027: Most Schools Off Mar. 8-12 or Mar. 15-19\"; description and first sentence"
@@ -186,12 +166,6 @@
       "what": "title: \"Fairfax County Real Estate Tax 2026: Second Half Due Mon., Dec. 7\" → \"Fairfax County Property Tax 2026: Second Half Due Mon., Dec. 7\"; description, two inbound links"
     },
     {
-      "slug": "december-2026-calendar-printable",
-      "changedAt": "2026-11-30",
-      "kind": "ux",
-      "what": "jump link to the 16 templates at the end of the first paragraph; template 1 (December 2026 Calendar With Holidays) moved directly under the first paragraph"
-    },
-    {
       "slug": "peets-holiday-menu-2026-peppermint-bark-matcha-black-cherry-energy",
       "changedAt": "2026-11-30",
       "what": "image: hero alt names both new drinks and Peet's holiday menu 2026, caption opens on the two drinks; title unchanged"
@@ -200,6 +174,33 @@
       "slug": "starbucks-holiday-menu-2026-red-cup-day-date",
       "changedAt": "2026-12-01",
       "what": "title: \"Starbucks Holiday Menu 2026 Began Nov. 5; Red Cup Day Is Nov. 17\" → \"Starbucks Holiday Menu 2026: New Tiramisu Velvet Latte, Every Drink\"; description, first sentence, first H2 (Bing and Search Console)"
+    },
+    {
+      "slug": "cta-holiday-train-2026-schedule-lines-dates",
+      "changedAt": "2026-12-01",
+      "kind": "ux",
+      "what": "second paragraph cut to one sentence, jump line to the schedule, Santa stops and Holiday Bus added, Nov. 27-28 rows moved to an \"Already run\" line"
+    },
+    {
+      "slug": "elf-on-the-shelf-2026-arrival-ideas-calendar-printable",
+      "changedAt": "2026-12-01",
+      "kind": "ux",
+      "what": "jump links to tonight's idea and the printable, 29-night ideas table moved up to the second H2, return-date section cut to its table and the brand quote"
+    },
+    {
+      "slug": "is-heb-open-thanksgiving-2026-christmas-eve-hours",
+      "changedAt": "2026-12-01",
+      "what": "title: \"Is H-E-B Open on Thanksgiving 2026? 6 a.m. to Noon, Pharmacy Closed\" → \"Is H-E-B Open on Christmas Eve 2026? Hours and Last Year's Times\"; Christmas section first, Thanksgiving in past tense"
+    },
+    {
+      "slug": "dmv-holiday-closures-2026-thanksgiving-christmas-eve-by-state",
+      "changedAt": "2026-12-02",
+      "what": "title: \"Is the DMV Open the Day After Thanksgiving 2026? 8 States Checked\" → \"Is the DMV Open on Christmas Eve 2026? 8 States Checked\"; description and first sentence lead with Dec. 24, Christmas Eve H2 first"
+    },
+    {
+      "slug": "madison-metropolitan-school-district-calendar-2026-27",
+      "changedAt": "2026-12-02",
+      "what": "title: \"MMSD Calendar 2026-27: Winter Break Dec. 21 to Jan. 1\" → \"MMSD Calendar 2026-27: Winter Break Dec. 21, Spring Break March 22-26\"; description names the last day and that no full district PDF is out yet"
     }
   ]
 }
