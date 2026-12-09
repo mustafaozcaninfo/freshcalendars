@@ -110,7 +110,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/new-years-eve/"
     label: "When is New Year's Eve?"
-related: [uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, festival-place-christmas-opening-hours-2026, cribbs-causeway-christmas-opening-hours-2026]
+related: [uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, festival-place-christmas-opening-hours-2026, castlepoint-bournemouth-christmas-opening-hours-2026]
 downloads:
   - group: "Westquay Christmas Hours 2026-27 printables"
     title: "Westquay Christmas Hours 2026-27"
