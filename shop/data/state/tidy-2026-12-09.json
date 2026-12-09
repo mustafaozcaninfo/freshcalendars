@@ -1,12 +1,1505 @@
 {
-"categories_deleted": [],
-"deleted": {},
+"categories_deleted": [
+"test-elf-kit",
+"test-stocking-stuffers",
+"test-christmas-eve-box",
+"test-elf-props",
+"test-kids-stuffers",
+"test-xmas-box",
+"large-print-planners",
+"family-organizer-calendars",
+"character-wall-calendars",
+"event-countdown-clocks",
+"vertical-weekly-planners"
+],
+"deleted": {
+"10312": "B09S6NRH72",
+"10472": "B0FN8BTKDV",
+"10599": "B07K6D7FKB",
+"10600": "B0GKP6DBJ5",
+"10601": "B07LCBTP6F",
+"10602": "B0GL7ZQ4V1",
+"10603": "B087WQHWQG",
+"10604": "B0DHZSJHK7",
+"10605": "B07FTHL5PF",
+"10606": "B0DPY97FKN",
+"10607": "B0CCTSM9QC",
+"10608": "B0CHYKBB77",
+"10609": "B0BFC7WQ6R",
+"10610": "B0CGCMR5T2",
+"10611": "B08JYG86PT",
+"10612": "B0BK95CGNG",
+"10613": "B01MTTU06O",
+"10614": "B0H1GV6M7J",
+"10615": "B07RKTVQDR",
+"10616": "B0FJFM92G2",
+"10617": "B0CG8HD7LJ",
+"10618": "B0CMM6CRWW",
+"10619": "B0FHJ1P3M1",
+"10620": "B0CLNVY3KW",
+"10621": "B0FSNRW3SC",
+"10622": "B0CL977PGG",
+"10623": "B0CWGXRV4K",
+"10624": "B0B2ZTZZ3F",
+"10625": "B09SYYB536",
+"10626": "B09KTL398H",
+"10627": "B0CJRJFFS4",
+"10628": "B0FCM2SX6N",
+"10629": "B0DJR9BF92",
+"10630": "B0FGPXXNLT",
+"10631": "B0DFWJ7J35",
+"10632": "B08LLCHQCS",
+"10633": "B0DQJNH2DB",
+"10634": "B0CXWRBQQM",
+"10635": "B0BBGYLLYL",
+"10636": "B0BXS48K1B",
+"10637": "B0GKNV4D71",
+"10638": "B0FS1NHRPG",
+"10639": "B0DJYBMHZF",
+"10640": "B0B54FKYXX",
+"10641": "B0DSKW68JV",
+"10642": "B08DQW6S3Y",
+"10643": "B0GXYZTVYP",
+"10644": "B08BHNWTQB",
+"10645": "B0HDXST4T9",
+"10646": "B0H9KVNYYM",
+"10647": "B0BSYTK448",
+"10648": "B073VF186Z",
+"10649": "B0G7HCQFGT",
+"10650": "B0DHJYVWC2",
+"10651": "B08BCKJFY4",
+"10652": "B0B1XLYT44",
+"10653": "B0CCYBFQ9W",
+"10654": "B0H4FB4DM7",
+"10655": "B0GHMMPHJ4",
+"10656": "B0D4TNH9ZJ",
+"10657": "B0D7Q1W68M",
+"10658": "B09MDQNJ36",
+"10659": "B0H82XBY6J",
+"10660": "B0DCDWSNMT",
+"10661": "B07YNX5D1V",
+"10662": "B0DQ1HG2RK",
+"10663": "B0GX1RY53R",
+"10664": "B0GLR6TYR9",
+"10665": "B0H3K4SW4Z",
+"10666": "B0DLLTJFJL",
+"10667": "B0CP9KM9BC",
+"10668": "B0DGXLQKVK",
+"10669": "B0HDTGK91F",
+"10670": "B0HK3B3H3P",
+"10671": "B0GVGWNDMX",
+"10672": "B0H1BNP7H2",
+"10673": "B0D4944THT",
+"10674": "B0D7ZJBZV2",
+"10675": "B0GDFRKDGB",
+"10676": "B0DSJ81HS2",
+"10677": "B0DSW59XVM",
+"10678": "B0DM3CY7L6",
+"10679": "B0FHVXSJD3",
+"10680": "B0DRC2T94N",
+"10681": "B0CM3F9GVD",
+"10682": "B0D1KMKQ23",
+"10683": "B0CKVH87G3",
+"10684": "B0F6TBFWS9",
+"10685": "B0711F3L28",
+"10686": "B08FBK8RBR",
+"10687": "B0GVDPN7Y3",
+"10688": "B0DRSLFXJJ",
+"10689": "B0DZH4GBMP",
+"10690": "B0B5TCNF73",
+"10691": "B09Q5HZNJZ",
+"10692": "B0BC1NFPMW",
+"10693": "B09WR29SBM",
+"10694": "B07MNM5V65",
+"10695": "B0HCTYFNYX",
+"10696": "B0C53B6DT6",
+"10697": "B086DFQQ3C",
+"10698": "B0G2KGDV5M",
+"10699": "B0GF9X18NY",
+"10700": "B01D3QEK4E",
+"10701": "B0DBRK99ZM",
+"10702": "B0BM4QXS62",
+"10703": "B0FTP2JSRK",
+"10704": "B0GX99B9M1",
+"10705": "B00JNQ96KC",
+"10706": "B0DGY1K3C3",
+"10707": "B006LZXRBM",
+"10708": "B0G4RM15V8",
+"10709": "B0H3PFWPMJ",
+"10710": "B0DKN4BRNG",
+"10711": "B0C5RKNBFN",
+"10712": "B0DB4HBWCF",
+"10713": "B01LT7ZDG8",
+"10714": "B0BHRSQF8T",
+"10715": "B081GFKHTT",
+"10716": "B0CR3HM54K",
+"10717": "B0FGCPDLYY",
+"10718": "B0D48X2S63",
+"10719": "B0H3PDRXNW",
+"10720": "B0G3KX9Q4Z",
+"10721": "B0F6YC68QC",
+"10722": "B0H4VYF9N7",
+"10723": "B0GY9B64P6",
+"10724": "B0HC1TCWFQ",
+"10725": "B0HPFKVQSH",
+"10726": "B0H88172X2",
+"10727": "B0G611D2JN",
+"10728": "B0GJSCH61F",
+"10729": "B0FZL431CJ",
+"10730": "B0H3MD7HF5",
+"10731": "B0G3HK2D32",
+"10732": "B0HKWJ37KV",
+"10733": "B0H6P53K86",
+"10734": "B0GVGWYDSW",
+"10735": "B076BCDJZY",
+"10736": "B0HP1XPWH6",
+"10737": "B0HMHM1BCX",
+"10738": "B0H23R57MQ",
+"10739": "B0H3QLZ3V7",
+"10740": "B0H6N9BJYB",
+"10741": "B0H3QR6CGR",
+"10742": "B0H38YNK43",
+"10743": "B0HGKX1WGZ",
+"10744": "B0HL9BZLSY",
+"10745": "B0H4PXX273",
+"10746": "B0HKWG32HH",
+"10747": "B0D9245RY3",
+"10748": "B01LYZ38KW",
+"10749": "B0FHQLPXSV",
+"10750": "B0GZJV26MD",
+"10751": "B0H5W94NQ1",
+"10752": "B0GXVXM9JG",
+"10753": "B0GY8SSDYR",
+"10754": "B0B4RMJDBF",
+"10755": "B0HHD3BQS7",
+"10756": "B0HJJK7RGS",
+"10757": "B0H2TV4VVG",
+"10758": "B0HJJNMBS8",
+"10759": "B0CDBPQJHG",
+"10760": "B0H3Q849S7",
+"10761": "B0FBLQSQ76",
+"10762": "B0FSCT2852",
+"10763": "B0G3L5TB4S",
+"10764": "B0HBWJK9ZV",
+"10765": "B0GTKHKBWM",
+"10766": "B0GVJRBC77",
+"10767": "B0GVJKVH42",
+"10768": "B0HD78LWQG",
+"10769": "B0GWCZL75K",
+"10770": "B0GZJF3Y7J",
+"10771": "B0H2LJN1VN",
+"10772": "B0H2W9PD4V",
+"10773": "B088ZQ1VJT",
+"10774": "B078R4KXV2",
+"10775": "B09W98F7M1",
+"10776": "B0D2HVTFWY",
+"10777": "B0D2W3NYK6",
+"10778": "B0DD3D97LF",
+"10779": "B0C37DNV9P",
+"10780": "B0DLNPYBFK",
+"10781": "B0B3RB34H3",
+"10782": "B0BVQ6D3CW",
+"10783": "B0FN3NS4V7",
+"10784": "B0F87V1YFV",
+"10785": "B0BCV7DVVW",
+"10786": "B0FND5V6ZL",
+"10787": "B0GZ848HW4",
+"10788": "B0CRH3C7GL",
+"10789": "B0GP3TQVRR",
+"10790": "B0C7GQXL5K",
+"10791": "B0C6TMQTJH",
+"10792": "B0H1691733",
+"10793": "B09SHVPPX1",
+"10794": "B0CFR2QD1M",
+"10795": "B0CD7CKSQJ",
+"10796": "B0DFWHYSX8",
+"10797": "B0GSQLJ4CZ",
+"10798": "B0CLL4Z2XY",
+"10799": "B0D1FRLFR7",
+"10800": "B0G4LSJMBY",
+"10801": "B0GWDYQBHX",
+"10802": "B0DBR5VX9T",
+"10803": "B0GY85CRF2",
+"10804": "B0H69BVL2W",
+"10805": "B0H2TLD9JS",
+"10806": "B0H6P35FNQ",
+"10807": "B0H6G3KQ26",
+"10808": "B0H6PSC7V4",
+"10809": "B0HJ6PM6WH",
+"10810": "B0CFVGQ5VL",
+"10811": "B0DCVL6RPN",
+"10812": "B0HJ7NZFY4",
+"10813": "B0DHTMMZCQ",
+"10814": "B0DZCJBYG5",
+"10815": "B0DZTBW378",
+"10816": "B0FH9Y2S91",
+"10817": "B0GWD17NDF",
+"10818": "B0FPF4J493",
+"10819": "B0G83RMRHB",
+"10820": "B0H11WSSRF",
+"10821": "B0H3L2Q6JB",
+"10822": "B0H1FFSJKD",
+"10823": "B0GVF49YSC",
+"10824": "B0GX55Z12Q",
+"10825": "B0H6W42S4D",
+"10826": "B0HDB98G96",
+"10827": "B0H68V4ZBN",
+"10828": "B0H7NFT67Z",
+"10829": "B0GRLQY2VK",
+"10830": "B0H996ZQ1P",
+"10831": "B0HJCZZVPR",
+"10832": "B0HJGVC9X5",
+"10833": "B0F6Y56T7V",
+"10835": "B0GVGLRYKF",
+"10836": "B0HGLKD6MP",
+"10837": "B0GLR1H7HD",
+"10838": "B0H14YJ1JF",
+"10839": "B0HB9TZYMB",
+"10840": "B0HD6V3QZH",
+"10841": "B0HG9NDLML",
+"10842": "B0HG8MK777",
+"10843": "B0993HBPN8",
+"10844": "B0GFQ631NV",
+"10845": "B0G6YVMVVH",
+"10846": "B0FHQLTF9Y",
+"10847": "B0GWJ9ZL1N",
+"10848": "B0GXK8F1BY",
+"10849": "B0GYQCRYKX",
+"10850": "B0H25N73DL",
+"10851": "B0GX2TQHXN",
+"10852": "B0GXYRFBPT",
+"10853": "B0H6ZMV3SP",
+"10854": "B0H7X3NHRQ",
+"10855": "B0HBRDTKWR",
+"10856": "B0H3K78HTS",
+"10857": "B0GXYXM6ND",
+"10858": "B0GWXP3HYT",
+"10859": "B0DDPY3D15",
+"10860": "B0DPHMF9MK",
+"10861": "B0FHH5X4KQ",
+"10862": "B0H25LMJD4",
+"10863": "B0H253HX8F",
+"10864": "B0H4ZB4G3S",
+"10865": "B0HD6SMJSW",
+"10866": "B0H5Q3VF8D",
+"10867": "B0GMVL7PYV",
+"10868": "B0CXJ56MNJ",
+"10869": "B0DDTS5JT4",
+"10870": "B09FX662YD",
+"10871": "B0HCW2ZN3Y",
+"10872": "B0HCTY5VSY",
+"10873": "B0H7JLFYLY",
+"10874": "B0B3HV7NNS",
+"10876": "B0B49CBCF7",
+"10877": "B0HDSRCSTB",
+"10879": "B0H454VY86",
+"10882": "B0H7XB2966",
+"10883": "B08TZVY2HV",
+"10884": "B085MJGYH4",
+"10885": "B0HB4M6DTG",
+"10886": "B0F94BFRLN",
+"10887": "B0HCMWJC9T",
+"10888": "B008BUXZF8",
+"10890": "B0D54XRCXP",
+"10891": "B0HHX3HSN6",
+"10892": "B0FDBFHWS9",
+"10893": "B0HFJ2PLZF",
+"10896": "B0G41V5Z6F",
+"10898": "B0GWLH4DH3",
+"10901": "B0CQ56R9VN",
+"10902": "B0HG389RN9",
+"10903": "B0F3X6RFSN",
+"10904": "B0B252375H",
+"10905": "B0FGXW3QFH",
+"10906": "B0FPWX91FR",
+"10907": "B0GG63R6WR",
+"10908": "B0GQJH2JL6",
+"10909": "B0GQJP11DW",
+"10910": "B0GZK9W5HS",
+"10911": "B0GVF2VXVN",
+"10912": "B0GVGWXDX8",
+"10913": "B0GQX1C2KS",
+"10915": "B0GVYNV115",
+"10916": "B0GX1J6NSV",
+"10917": "B0GYT39GHM",
+"10918": "B0H82WC95B",
+"10919": "B0H9CSMK7X",
+"10920": "B0H1MBQJQL",
+"10921": "B0HJJL8M5B",
+"10922": "B0H9K7H355",
+"10923": "B0H4GR42CR",
+"10924": "B0GZJF6XXJ",
+"10925": "B0CSDMXZDG",
+"10926": "B08K9FQ92S",
+"10927": "B0DLBKK79Y",
+"10928": "B0H7JNDN3G",
+"10929": "B0G4CLX8PZ",
+"10930": "B0CQMBSNPQ",
+"10931": "B0H11DQ434",
+"10932": "B0GJTCFPF4",
+"10933": "B0HB3H5RK3",
+"10934": "B0HBWMG7RQ",
+"10935": "B0HCGT3SH1",
+"10936": "B0HJJQQSGN",
+"10937": "B013F7HXO0",
+"10938": "B0HJX4FFLF",
+"10939": "B07P33499R",
+"10940": "B0HJJXSFMK",
+"10941": "B06XKZTCS2",
+"10942": "B0HFWG7ZTC",
+"10943": "B0B2VBF92N",
+"10944": "B08R6GKXRZ",
+"10945": "B092ZKXM9M",
+"10946": "B09LYN1P8S",
+"10947": "B0C1C2VFP4",
+"10948": "B0DGLL376J",
+"10949": "B0GVGNLG5Z",
+"10950": "B0F3QBT1BY",
+"10951": "B0CDW69K82",
+"10952": "B0F8S47VGF",
+"10953": "B0FY2ZMKMY",
+"10954": "B0H9L5SKF4",
+"10955": "B0H7RV35FJ",
+"10956": "B0GZSYVF5K",
+"10957": "B0CCYXRNGG",
+"10958": "B0DFWBPMQ6",
+"10959": "B0GVF7VZF7",
+"10960": "B0H2H6W5FW",
+"10961": "B0GVF7337V",
+"10962": "B0H29H9DRK",
+"10963": "B0GSX1Y7XK",
+"10964": "B0GVMBDGHG",
+"10965": "B0FF9KPBML",
+"10966": "1531962904",
+"10968": "B0GVGTJFW4",
+"10969": "B0F3WRKB1X",
+"10970": "B0GG68NZQ5",
+"10971": "B0GXW2TJ4K",
+"10972": "B0GXVXW49F",
+"10973": "B0GXYWH59G",
+"10974": "B0GXZ1JLPL",
+"10975": "B0H4SL4MH3",
+"10976": "1531962785",
+"10977": "B0HBWJTB5Q",
+"10978": "B0FBFDSSS1",
+"10979": "B0G414D8QG",
+"10980": "B0GVGW41YY",
+"10981": "B0FQ4RZS6G",
+"10982": "B0HDS68PTH",
+"10984": "B0GQJQY43Q",
+"10985": "B0GT9STH6J",
+"10986": "B0GQJKRMG1",
+"10987": "B0GCKFW3XZ",
+"10988": "B0G9JW1L51",
+"10989": "B0GWCLG1N8",
+"10990": "B0GVM439SJ",
+"10991": "B0H11MP89X",
+"10992": "B0GVGQG4JT",
+"10993": "B0GX57SD5X",
+"10994": "B089QR3F27",
+"10995": "B09YLZ9Q9J",
+"10996": "B0C77SBY1J",
+"10997": "B08V4DP5XZ",
+"10998": "B09R5T34PQ",
+"10999": "B0DCMBCNHK",
+"11000": "B09875R552",
+"11001": "B0F62V5GKZ",
+"11002": "B0DP2HGM5Y",
+"11003": "B07T598JHH",
+"11004": "B0FWC4T47J",
+"11005": "B0FJXPBWH4",
+"11006": "B0FJX6NCV3",
+"11007": "B0B5S9FL3F",
+"11008": "B0765NJCF8",
+"11009": "B0CQ7S1JBL",
+"11010": "B0DDKVGLMK",
+"11011": "B0CH6QP5SH",
+"11012": "B0CS6XGLLR",
+"11013": "B0FWZTGR3P",
+"11014": "B0H6MKH5Q9",
+"11015": "B0FRYB5KN1",
+"11016": "B0HJVMGDMB",
+"11017": "B0FHKXLCQK",
+"11018": "B0HGKVZZPG",
+"11019": "B0DB4Z67FG",
+"11020": "B097Y1MD54",
+"11021": "B0DCS8QLJ4",
+"11022": "B0DYT2TJM5",
+"11023": "B0FFMJMT4D",
+"11024": "B0F2B3NDPH",
+"11025": "B0FLJFZY3V",
+"11026": "B0GV1T3S9N",
+"11027": "B0GL2VLVPC",
+"11028": "B0GKFL6HM8",
+"11029": "B0FPQ5ZVMN",
+"11030": "B0G7KPW3KN",
+"11031": "B0H7BNBGJP",
+"11032": "B0GF31GXBT",
+"11033": "B0H5HTLHPF",
+"11034": "B0HHD5J2FW",
+"11035": "B0CHRWLTZ8",
+"11036": "B0HN4GSK1C",
+"11037": "B0HGBZN1G4",
+"11038": "B0019FBLC6",
+"11039": "B0G915GDWP",
+"11040": "B0GVP7RKB3",
+"11041": "B0GHZMRRN8",
+"11042": "B0GT48FSTR",
+"11043": "B0F7LRLHDF",
+"11044": "B0H198CLC8",
+"11045": "B0HF7LPQMV",
+"11046": "B0HGRQD52V",
+"11047": "B0DS29ZFMW",
+"11048": "B0DL5QK5NH",
+"11049": "B0BGLMGKWW",
+"11050": "B0GT3ZM5Y3",
+"11051": "B083NGG84G",
+"11052": "B0932YZJV3",
+"11053": "B0DT7S6RLN",
+"11054": "B0F32FQDGJ",
+"11055": "B0GVGMZL4Z",
+"11056": "B0H7HZ4GWZ",
+"11057": "B0GWLC2GZ6",
+"11058": "B0FLDCZ47F",
+"11059": "B0D923WVR9",
+"11060": "B0FR8MHHNJ",
+"11061": "B0HCBS4KXL",
+"11062": "B0HDCH47BW",
+"11063": "B0GCKSMR7F",
+"11064": "B0GVD8RD1N",
+"11065": "B0GVM7NQH3",
+"11066": "B0GVM2N5NP",
+"11067": "B0GVM9Z15R",
+"11068": "B0GXYTBH3X",
+"11069": "B0GXY6FGLK",
+"11070": "B0H4H22NP6",
+"11071": "B0GYMSW7HL",
+"11072": "B0H832L65T",
+"11073": "B0GVM6NTD3",
+"11074": "B076TJH97K",
+"11075": "B0798S775M",
+"11076": "B0GXYT72JR",
+"11077": "B085PHGTB8",
+"11078": "B0DB4X2S5Z",
+"11079": "B0H456HQ1P",
+"11080": "B0GHXZFL3W",
+"11081": "B0CM3GRP45",
+"11082": "B0H1BQWLH8",
+"11083": "B09LCGGS7P",
+"11084": "B0GRXB4JRG",
+"11085": "B0HHMQVRNV",
+"11086": "B0H7HWCJB5",
+"11087": "B0H4WC9PSH",
+"11088": "B0H68Z11BX",
+"11089": "B0H9T4FVYN",
+"11090": "B09VPP8B7J",
+"11091": "B0HDNPYQNY",
+"11092": "B0HDSZGND2",
+"11093": "B0D8BGD7Z1",
+"11094": "B0BK2K8LBM",
+"11095": "B0CR15PNTJ",
+"11096": "B01AY9OYS0",
+"11097": "B08PC8G2DB",
+"11098": "B07TCWHL73",
+"11099": "B0BLYQ89KD",
+"11100": "B0BD8NMHJF",
+"11101": "B0B5D12J53",
+"11102": "B0C58Y44TG",
+"11103": "B0GSF98YTB",
+"11104": "B0G39562W9",
+"11105": "1523533919",
+"11106": "B0GVPSGBLT",
+"11107": "B01FM1OZBG",
+"11108": "B073JXFH1F",
+"11109": "B00CIAVRLQ",
+"11110": "B0CTDD93WG",
+"11111": "B0D474F325",
+"11112": "B0D47BHRW8",
+"11113": "B07NVTJXCF",
+"11114": "B0CHW2ZZT9",
+"11115": "B0DLMSN17X",
+"11116": "B0B6P261DX",
+"11117": "B0F4XCDCGP",
+"11118": "B0D66S312X",
+"11119": "B0G62T5PXB",
+"11120": "B0H1D6Y2LX",
+"11121": "B0FGCCGD17",
+"11122": "B0DN8V4ZDP",
+"11123": "B0GDDNN855",
+"11124": "B0GSPJRZMV",
+"11125": "B0GN6YT6PD",
+"11126": "B0HGF8XS1P",
+"11127": "B0H9BH62VX",
+"11128": "B0HH9GXPPL",
+"11129": "B0FT321MHN",
+"11130": "B0GD4MHT35",
+"11131": "B0GCJ3SQNK",
+"11132": "B0GBWG6P7N",
+"11133": "B00008T95Z",
+"11134": "B0CFJXK59Y",
+"11135": "B0CQ1SZC3K",
+"11136": "B08YDWQ17R",
+"11137": "B0D932DNPM",
+"11138": "B0DRP7HQN9",
+"11139": "B0D7PXQX9G",
+"11140": "B0D9229N9B",
+"11141": "B0FGHT7FPN",
+"11142": "B0FPVRSBR3",
+"11143": "B0GFW5MWSV",
+"11144": "B09LKBDZP3",
+"11145": "B0HH8T1N21",
+"11146": "B0CP1Z8QJN",
+"11147": "B0DQBR9TNN",
+"11148": "B0CSK5RLWK",
+"11149": "1531962173",
+"11150": "B0D5YKR9TL",
+"11151": "B0DDKGQZV7",
+"11152": "B0DW2WP66H",
+"11153": "B0GHMFBRVH",
+"11154": "B0DPQ8JF4X",
+"11155": "B0DKXH5LLJ",
+"11156": "1531962165",
+"11157": "B0F62ZNGDT",
+"11158": "B0GK91DV29",
+"11159": "B0DHT1HB1M",
+"11160": "B0D9LVMY38",
+"11161": "B0DW7HR7V9",
+"11162": "B0DWWYLKTT",
+"11163": "B0GVMQV3R9",
+"11164": "1549263609",
+"11165": "B0HCB7GL2L",
+"11166": "B0GZM7PF26",
+"11167": "B0H3KY3C74",
+"11168": "B0FP5BB599",
+"11169": "1549263668",
+"11171": "B01MRLINN5",
+"11172": "B0GG9Q2HD1",
+"11173": "B0G5N5QZ4W",
+"11174": "B07HFF8HK4",
+"11175": "B0F2H8ZKG3",
+"11176": "B00PIWMH6A",
+"11177": "B0FSJVHCF9",
+"11178": "B0CDH5V3GX",
+"11179": "B0CMX5HD16",
+"11180": "B0DKBGDGJP",
+"11192": "B0FZCBBLL5",
+"11196": "B0D1PBTN1V",
+"11203": "B0B4518KC2",
+"11210": "B07T6FNLQV",
+"11213": "B0CH9K8NST",
+"11218": "B087WPPGT4",
+"11220": "B0FKN1LQ53",
+"11225": "B08K4JH2KM",
+"11239": "B09LV6WGCS",
+"11250": "B0C7KQTXV1",
+"11252": "B0D4Z2CJ5B",
+"11261": "B0FQ5M335R",
+"11270": "B0D2Y1H8YQ",
+"11273": "B0DHGV81VD",
+"11281": "B09WL3SK1Y",
+"11285": "B0D2JNMDMP",
+"11301": "B0DPW37148",
+"11305": "B0HKLY4C6B",
+"11311": "B0DD5886GM",
+"11322": "B0FQMNM31M",
+"11335": "B0DWFXVT9Z",
+"6598": "B0H3T1HFQN",
+"6809": "B0DR88CBBZ",
+"7234": "B0H1J7ZNZY",
+"7421": "B0BVWLPRQL",
+"8614": "B0GV4LC6CP",
+"8615": "1690296429",
+"8813": "B0H87QZ19T",
+"9617": "B0GJS3YHPK"
+},
 "reopened": {
 "10889": {
 "asin": "B0C5RJYGR2",
 "cat": "daily-planners",
 "redirect_deleted": true,
 "slug": "clever-fox-planner-2-0-dated-2027-weekly-monthly-a5-dark-teal-colorful-weekly-monthly-goal-planner-with-daily-habit-tracker-time-management-organizer-productivity-planner"
+},
+"139": {
+"asin": "B0FZJRXRJR",
+"cat": "daily-planners",
+"redirect_deleted": true,
+"slug": "12-week-daily-planner-for-time-blocking-and-goals"
+},
+"1441": {
+"asin": "B0GY8SDW6X",
+"cat": "daily-planners",
+"redirect_deleted": true,
+"slug": "2027-daily-planner-one-page-per-day-hourly-12-monthly-tabs-5-7x8-4"
+},
+"1749": {
+"asin": "1549258826",
+"cat": "wall-calendars",
+"redirect_deleted": true,
+"slug": "willow-creek-press-arizona-2027-wall-calendar"
+},
+"1750": {
+"asin": "154925975X",
+"cat": "wall-calendars",
+"redirect_deleted": true,
+"slug": "willow-creek-press-classic-pickups-2027-wall-calendar"
+},
+"1751": {
+"asin": "1549260723",
+"cat": "wall-calendars",
+"redirect_deleted": true,
+"slug": "willow-creek-press-hummingbirds-2027-wall-calendar"
+},
+"2891": {
+"asin": "B0744QSC1C",
+"cat": "planner-inserts-and-refills",
+"redirect_deleted": true,
+"slug": "a6-planner-inserts-binder-refill-paper-harphia-finance"
+},
+"2983": {
+"asin": "1549262254",
+"cat": "wall-calendars",
+"redirect_deleted": true,
+"slug": "willow-creek-press-seasons-2027-wall-calendar"
+},
+"2984": {
+"asin": "1549259113",
+"cat": "wall-calendars",
+"redirect_deleted": true,
+"slug": "willow-creek-press-new-england-beautiful-2027-wall-calendar"
+},
+"3240": {
+"asin": "B07KGJYJB9",
+"cat": "wedding-and-event-planners",
+"redirect_deleted": true,
+"slug": "wedding-planning-binder-organizer-white"
+},
+"3315": {
+"asin": "B0H6HWQXP9",
+"cat": "stationery-advent-calendars",
+"redirect_deleted": true,
+"slug": "advent-calendar-2026-for-girls-24-day-christmas-diy-journal-kit-plush-lockable-journal-set-for-creative-expression-arts-crafts-fun-teen-girl-christmas-countdown-advent-calendar"
+},
+"3640": {
+"asin": "B0DLVTP638",
+"cat": "building-block-advent-calendars",
+"redirect_deleted": true,
+"slug": "advent-calendar-2026-24-days-8-characters-and-16-builds"
+},
+"366": {
+"asin": "B0B3R9GRNN",
+"cat": "dry-erase-calendars",
+"redirect_deleted": true,
+"slug": "yeoux-glass-monthly-dry-erase-calendar-17-x-23-in-non"
+},
+"3681": {
+"asin": "B0CX7FDWCC",
+"cat": "chocolate-and-candy-advent-calendars",
+"redirect_deleted": true,
+"slug": "lindt-teddy-chocolate-advent-calendar-24-days-4-5-oz"
+},
+"3708": {
+"asin": "B0HMVLRBLM",
+"cat": "beauty-advent-calendars",
+"redirect_deleted": true,
+"slug": "colourpop-colour-me-merry-25-day-advent-calendar-2026"
+},
+"3734": {
+"asin": "B0CCBY3WC7",
+"cat": "beauty-advent-calendars",
+"redirect_deleted": true,
+"slug": "mad-beauty-disney-princess-24-day-advent-calendar"
+},
+"3738": {
+"asin": "B0FP4FT1MT",
+"cat": "beauty-advent-calendars",
+"redirect_deleted": true,
+"slug": "24-day-beauty-advent-calendar-2026-skincare-and-jewelry"
+},
+"3740": {
+"asin": "B0HDYBQZYB",
+"cat": "beauty-advent-calendars",
+"redirect_deleted": true,
+"slug": "meaicezli-2026-beauty-advent-calendar-24-days-of-self-care"
+},
+"3744": {
+"asin": "B0H4S1M9F2",
+"cat": "beauty-advent-calendars",
+"redirect_deleted": true,
+"slug": "charlotte-tilbury-beauty-wonderland-advent-calendar-15-pieces"
+},
+"3756": {
+"asin": "B0DL3MXXQQ",
+"cat": "beauty-advent-calendars",
+"redirect_deleted": true,
+"slug": "ulta-beauty-joybright-12-days-of-beauty-advent-calendar"
+},
+"3765": {
+"asin": "B09NXNGQRK",
+"cat": "chocolate-and-candy-advent-calendars",
+"redirect_deleted": true,
+"slug": "christmas-cheer-chocolate-advent-calendar-2-6-oz"
+},
+"3767": {
+"asin": "B0HGCZYB64",
+"cat": "beauty-advent-calendars",
+"redirect_deleted": true,
+"slug": "spa-and-beauty-advent-calendar-2026-24-days"
+},
+"3785": {
+"asin": "B0813R3WYH",
+"cat": "chocolate-and-candy-advent-calendars",
+"redirect_deleted": true,
+"slug": "reeses-chocolate-advent-calendar-1-count"
+},
+"3827": {
+"asin": "B0GQC5333C",
+"cat": "tea-and-coffee-advent-calendars",
+"redirect_deleted": true,
+"slug": "tea-forte-warming-joy-advent-calendar-24-infusers"
+},
+"3850": {
+"asin": "B0DJ1W22X1",
+"cat": "food-advent-calendars",
+"redirect_deleted": true,
+"slug": "man-crates-meat-stick-advent-calendar-12-days-2026"
+},
+"3865": {
+"asin": "B0H5R6H5L7",
+"cat": "tea-and-coffee-advent-calendars",
+"redirect_deleted": true,
+"slug": "topline-hot-chocolate-advent-calendar-2026-24-doors"
+},
+"3882": {
+"asin": "B0FG27CDB9",
+"cat": "food-advent-calendars",
+"redirect_deleted": true,
+"slug": "spices-advent-calendar-2026-24-days-of-seasonings-and-rubs"
+},
+"3951": {
+"asin": "B0H4GQRGGP",
+"cat": "wooden-advent-calendars",
+"redirect_deleted": true,
+"slug": "ccinee-wooden-advent-calendar-2026-25-cartoon-drawers"
+},
+"3960": {
+"asin": "B08CVS54Q3",
+"cat": "wooden-advent-calendars",
+"redirect_deleted": true,
+"slug": "ccinee-wooden-led-advent-calendar-24-drawers"
+},
+"3971": {
+"asin": "B0HJC37TDT",
+"cat": "fabric-advent-calendars",
+"redirect_deleted": true,
+"slug": "felt-christmas-tree-advent-calendar-24-pockets-37-4-in"
+},
+"3973": {
+"asin": "B0H7158SBY",
+"cat": "fabric-advent-calendars",
+"redirect_deleted": true,
+"slug": "christmas-village-fabric-advent-calendar-24-pockets"
+},
+"3974": {
+"asin": "B0H9XWXP4L",
+"cat": "wooden-advent-calendars",
+"redirect_deleted": true,
+"slug": "foimas-wooden-advent-calendar-2026-25-drawers-animals"
+},
+"3975": {
+"asin": "B0HFVRZWWZ",
+"cat": "wooden-advent-calendars",
+"redirect_deleted": true,
+"slug": "wooden-village-advent-calendar-2026-24-drawers-32-7-in"
+},
+"3976": {
+"asin": "B0HD6QLQVN",
+"cat": "fabric-advent-calendars",
+"redirect_deleted": true,
+"slug": "remerry-velvet-tree-advent-calendar-24-pockets"
+},
+"3979": {
+"asin": "B0FKYY7Y38",
+"cat": "fabric-advent-calendars",
+"redirect_deleted": true,
+"slug": "howaf-black-and-gold-advent-calendar-2026-24-days"
+},
+"4000": {
+"asin": "B0HDCT8TRD",
+"cat": "fabric-advent-calendars",
+"redirect_deleted": true,
+"slug": "gueevin-christmas-tree-fabric-advent-calendar-24-pockets"
+},
+"4005": {
+"asin": "B0FHH4WKZS",
+"cat": "nativity-advent-calendars",
+"redirect_deleted": true,
+"slug": "watersay-felt-nativity-advent-calendar-24-pockets"
+},
+"4013": {
+"asin": "B0D3Z235PB",
+"cat": "wooden-advent-calendars",
+"redirect_deleted": true,
+"slug": "gkesgm-wooden-advent-calendar-set-of-2-24-drawers"
+},
+"4018": {
+"asin": "B08CXPPTLW",
+"cat": "fabric-advent-calendars",
+"redirect_deleted": true,
+"slug": "kesote-fabric-stocking-advent-calendar-24-socks"
+},
+"4049": {
+"asin": "B0DGTDG4DV",
+"cat": "jewelry-advent-calendars",
+"redirect_deleted": true,
+"slug": "girls-unicorn-jewelry-advent-calendar-2026-24-boxes"
+},
+"4054": {
+"asin": "B0G48PBX8K",
+"cat": "crystal-and-gemstone-advent-calendars",
+"redirect_deleted": true,
+"slug": "zodiac-crystal-advent-calendar-2026-12-day-box"
+},
+"4057": {
+"asin": "B0FDJMCLN3",
+"cat": "fabric-advent-calendars",
+"redirect_deleted": true,
+"slug": "naler-fabric-advent-calendar-2026-24-pockets-20-by-47-in"
+},
+"4059": {
+"asin": "B0HBPWQ5MJ",
+"cat": "fabric-advent-calendars",
+"redirect_deleted": true,
+"slug": "christmas-fabric-advent-calendar-24-numbered-pockets"
+},
+"4063": {
+"asin": "B0H4Y9TND7",
+"cat": "jewelry-advent-calendars",
+"redirect_deleted": true,
+"slug": "naler-purple-bracelet-advent-calendar-24-days"
+},
+"4070": {
+"asin": "B0HBQ64KT3",
+"cat": "beauty-advent-calendars",
+"redirect_deleted": true,
+"slug": "toloye-2026-advent-calendar-24-days-of-jewelry-and-care"
+},
+"4078": {
+"asin": "B0HH8CYPW6",
+"cat": "fabric-advent-calendars",
+"redirect_deleted": true,
+"slug": "gerrii-fabric-advent-calendar-24-pockets-40-2-in"
+},
+"4088": {
+"asin": "B0G369H5FS",
+"cat": "character-advent-calendars",
+"redirect_deleted": true,
+"slug": "funko-pocket-pop-harry-potter-advent-calendar-24-figures"
+},
+"4108": {
+"asin": "B0H6PGB66M",
+"cat": "character-advent-calendars",
+"redirect_deleted": true,
+"slug": "2026-animal-advent-calendar-24-surprise-capsule-eggs"
+},
+"4115": {
+"asin": "B0BNLYZ5JB",
+"cat": "character-advent-calendars",
+"redirect_deleted": true,
+"slug": "annabelle-funko-pocket-pop-advent-calendar-13-days"
+},
+"4203": {
+"asin": "B0FH54F1XB",
+"cat": "beauty-advent-calendars",
+"redirect_deleted": true,
+"slug": "scented-candle-advent-calendar-2026-24-soy-wax-jars"
+},
+"4211": {
+"asin": "B0FFGSHL5F",
+"cat": "beauty-advent-calendars",
+"redirect_deleted": true,
+"slug": "verdenu-beauty-advent-calendar-2026-24-numbered-boxes"
+},
+"4220": {
+"asin": "B0H3NDMXTY",
+"cat": "beauty-advent-calendars",
+"redirect_deleted": true,
+"slug": "healing-candle-advent-calendar-2026-24-soy-candles"
+},
+"4234": {
+"asin": "B0H8Q3CVWL",
+"cat": "candle-advent-calendars",
+"redirect_deleted": true,
+"slug": "yankee-candle-12-days-advent-calendar-2026-1-3-oz-minis"
+},
+"4259": {
+"asin": "B0FY7YJL2J",
+"cat": "beauty-advent-calendars",
+"redirect_deleted": true,
+"slug": "lovery-beauty-advent-calendar-24-day-gold-box"
+},
+"4270": {
+"asin": "B0H6W157HS",
+"cat": "fidget-toy-advent-calendars",
+"redirect_deleted": true,
+"slug": "3d-printed-fidget-advent-calendar-2026-24-spiral-toys"
+},
+"4288": {
+"asin": "B0HLKHHD6L",
+"cat": "fidget-toy-advent-calendars",
+"redirect_deleted": true,
+"slug": "squishy-advent-calendar-2026-24-days-of-squishy-toys"
+},
+"4313": {
+"asin": "B0HHDCR5Y1",
+"cat": "fidget-toy-advent-calendars",
+"redirect_deleted": true,
+"slug": "squishy-advent-calendar-2026-24-daily-surprises"
+},
+"4348": {
+"asin": "B0H2DTPQNQ",
+"cat": "fillable-advent-calendars",
+"redirect_deleted": true,
+"slug": "empty-advent-calendar-box-24-fillable-kraft-drawers"
+},
+"4409": {
+"asin": "B0H6MM8KZZ",
+"cat": "puzzle-and-game-advent-calendars",
+"redirect_deleted": true,
+"slug": "freshcut-paper-nativity-advent-puzzle-1000-pieces-24-boxes"
+},
+"4410": {
+"asin": "B07WGQZP3P",
+"cat": "paper-advent-calendars",
+"redirect_deleted": true,
+"slug": "santas-sleigh-paper-advent-calendar-11-x-14-in"
+},
+"4415": {
+"asin": "B0FSKSG46T",
+"cat": "sock-advent-calendars",
+"redirect_deleted": true,
+"slug": "cotwinter-sock-advent-calendar-2026-24-pairs-size-5-9"
+},
+"4419": {
+"asin": "B0CCRXSC21",
+"cat": "sock-advent-calendars",
+"redirect_deleted": true,
+"slug": "mjartoria-kids-christmas-sock-advent-calendar-24-pairs"
+},
+"4421": {
+"asin": "B0HDNYZYDF",
+"cat": "sock-advent-calendars",
+"redirect_deleted": true,
+"slug": "roacap-mens-sock-advent-calendar-2026-12-days"
+},
+"4446": {
+"asin": "B0FRFWL1XX",
+"cat": "sock-advent-calendars",
+"redirect_deleted": true,
+"slug": "pickle-sock-advent-calendar-2026-24-days-24-pairs"
+},
+"4467": {
+"asin": "B0C8RY7QLL",
+"cat": "crystal-and-gemstone-advent-calendars",
+"redirect_deleted": true,
+"slug": "healing-crystal-advent-calendar-2026-24-day-chakra-set"
+},
+"4472": {
+"asin": "B0D8PGR1XD",
+"cat": "crystal-and-gemstone-advent-calendars",
+"redirect_deleted": true,
+"slug": "pozemu-crystal-advent-calendar-2026-24-natural-stones"
+},
+"4523": {
+"asin": "B0BVBQK9GB",
+"cat": "toy-car-advent-calendars",
+"redirect_deleted": true,
+"slug": "monster-jam-mini-advent-calendar-16-trucks-1-87-scale"
+},
+"4554": {
+"asin": "B0DPLJPCZQ",
+"cat": "character-advent-calendars",
+"redirect_deleted": true,
+"slug": "jurassic-world-rebirth-advent-calendar-24-dino-days"
+},
+"4590": {
+"asin": "B0GXV6KRTF",
+"cat": "nativity-advent-calendars",
+"redirect_deleted": true,
+"slug": "wooden-nativity-advent-calendar-25-days-led-light"
+},
+"4591": {
+"asin": "B0HDBFM23Z",
+"cat": "nativity-advent-calendars",
+"redirect_deleted": true,
+"slug": "nativity-advent-calendar-2026-24-mdf-pieces-story-cards"
+},
+"4599": {
+"asin": "B0H6J8Z3J8",
+"cat": "nativity-advent-calendars",
+"redirect_deleted": true,
+"slug": "nativity-advent-calendar-2026-24-days-knit-style-resin"
+},
+"4613": {
+"asin": "B0HPK936WQ",
+"cat": "building-block-advent-calendars",
+"redirect_deleted": true,
+"slug": "nativity-story-building-block-advent-calendar-24-days-star"
+},
+"4684": {
+"asin": "B0H343F5RD",
+"cat": "beauty-advent-calendars",
+"redirect_deleted": true,
+"slug": "catrice-house-of-gold-advent-calendar-24-days"
+},
+"4687": {
+"asin": "B0FMK97J8R",
+"cat": "beauty-advent-calendars",
+"redirect_deleted": true,
+"slug": "makeup-advent-calendar-2026-12-days-of-cosmetics"
+},
+"4737": {
+"asin": "B0D1Y996M9",
+"cat": "jewelry-advent-calendars",
+"redirect_deleted": true,
+"slug": "harry-potter-hogwarts-trunk-advent-calendar-24-gifts"
+},
+"4738": {
+"asin": "B07NRSY3RW",
+"cat": "building-block-advent-calendars",
+"redirect_deleted": true,
+"slug": "lego-harry-potter-advent-calendar-75964-building-kit-305-pieces"
+},
+"4755": {
+"asin": "B0DLBVQJ9J",
+"cat": "character-advent-calendars",
+"redirect_deleted": true,
+"slug": "barbie-doll-advent-calendar-24-fashion-surprises"
+},
+"4758": {
+"asin": "B09NMRDRVX",
+"cat": "character-advent-calendars",
+"redirect_deleted": true,
+"slug": "barbie-color-reveal-advent-calendar-25-surprises"
+},
+"4769": {
+"asin": "B0CRTNNVYP",
+"cat": "character-advent-calendars",
+"redirect_deleted": true,
+"slug": "mini-brands-advent-calendar-by-zuru-24-minis"
+},
+"4770": {
+"asin": "B0HC6VYF7B",
+"cat": "toy-advent-calendars",
+"redirect_deleted": true,
+"slug": "poatrozon-princess-advent-calendar-2026-12-dolls-12-outfits"
+},
+"4814": {
+"asin": "B0H6PHBZV4",
+"cat": "tool-and-hobby-advent-calendars",
+"redirect_deleted": true,
+"slug": "bosch-advent-calendar-2026-44-piece-diy-tool-set"
+},
+"4828": {
+"asin": "B0HGDZ43RY",
+"cat": "tool-and-hobby-advent-calendars",
+"redirect_deleted": true,
+"slug": "movinpe-auto-repair-tools-advent-calendar-2026-24-days"
+},
+"4831": {
+"asin": "B0F8J3GJDQ",
+"cat": "tool-and-hobby-advent-calendars",
+"redirect_deleted": true,
+"slug": "survival-kit-advent-calendar-2026-24-piece-outdoor-set"
+},
+"4848": {
+"asin": "B0FJ8D7C95",
+"cat": "tool-and-hobby-advent-calendars",
+"redirect_deleted": true,
+"slug": "diweez-survival-kit-advent-calendar-2026-24-pieces"
+},
+"4854": {
+"asin": "B0HC7K7YBG",
+"cat": "tool-and-hobby-advent-calendars",
+"redirect_deleted": true,
+"slug": "littleton-coin-advent-calendar-2026-24-coins"
+},
+"4855": {
+"asin": "B0HD6XHMHL",
+"cat": "tool-and-hobby-advent-calendars",
+"redirect_deleted": true,
+"slug": "survival-advent-calendar-2026-24-day-outdoor-kit"
+},
+"4934": {
+"asin": "B0FD9G61QF",
+"cat": "toy-advent-calendars",
+"redirect_deleted": true,
+"slug": "rubber-duck-advent-calendar-2026-24-bath-ducks"
+},
+"4976": {
+"asin": "B0FX3G8V6H",
+"cat": "character-advent-calendars",
+"redirect_deleted": true,
+"slug": "minecraft-vanilla-action-figure-advent-calendar-2026"
+},
+"5013": {
+"asin": "B0FZW5XF6X",
+"cat": "craft-and-science-advent-calendars",
+"redirect_deleted": true,
+"slug": "play-doh-holiday-advent-calendar-with-surprise-accessories-and-playmat"
+},
+"5027": {
+"asin": "B0HD7H4LTK",
+"cat": "pet-advent-calendars",
+"redirect_deleted": true,
+"slug": "winnerwhy-wooden-cat-advent-calendar-with-24-drawers-2026"
+},
+"5033": {
+"asin": "B0DH3T9ZKD",
+"cat": "pet-advent-calendars",
+"redirect_deleted": true,
+"slug": "dog-advent-calendar-with-treats-and-toys-winterwonderland"
+},
+"5040": {
+"asin": "B0H9D9RGPH",
+"cat": "pet-advent-calendars",
+"redirect_deleted": true,
+"slug": "advent-calendar-for-dogs-with-freeze-dried-chicken-treats"
+},
+"5057": {
+"asin": "B0FY4XG565",
+"cat": "pet-advent-calendars",
+"redirect_deleted": true,
+"slug": "advent-calendar-for-dogs-freeze-dried-chicken-treats"
+},
+"5059": {
+"asin": "B0H4FPVXXG",
+"cat": "pet-advent-calendars",
+"redirect_deleted": true,
+"slug": "joygnaw-dog-treats-christmas-advent-calendar-2026-24-days"
+},
+"5064": {
+"asin": "B0FHY48LFF",
+"cat": "pet-advent-calendars",
+"redirect_deleted": true,
+"slug": "table-scraps-disney-christmas-dog-advent-calendar"
+},
+"5069": {
+"asin": "B0B85DXZFZ",
+"cat": "pet-advent-calendars",
+"redirect_deleted": true,
+"slug": "cat-advent-calendar-2026-with-24-assorted-interactive-cat-toys"
+},
+"5128": {
+"asin": "B0FT28BC38",
+"cat": "day-clocks",
+"redirect_deleted": true,
+"slug": "digital-day-clock-7-in-6-alarms-10-reminders-auto-dst"
+},
+"5236": {
+"asin": "B07FNC6N1L",
+"cat": "alarm-clocks",
+"redirect_deleted": true,
+"slug": "dreamsky-small-digital-alarm-clock-2-in-numbers-usb-c-power"
+},
+"5413": {
+"asin": "B0H73PK9J2",
+"cat": "day-clocks",
+"redirect_deleted": true,
+"slug": "7-in-calendar-day-clock-non-abbreviated-day-and-month-black"
+},
+"5441": {
+"asin": "B0GRWGQRB5",
+"cat": "day-clocks",
+"redirect_deleted": true,
+"slug": "american-lifetime-12-large-digital-wall-clock-for-seniors-mahogany"
+},
+"5496": {
+"asin": "B0CLBN88HN",
+"cat": "alarm-clocks",
+"redirect_deleted": true,
+"slug": "google-nest-hub-7-smart-display-with-google-assistant-chalk"
+},
+"5762": {
+"asin": "B0H3NJS98C",
+"cat": "candle-advent-calendars",
+"redirect_deleted": true,
+"slug": "candle-advent-calendar-2026-24-days-wreath-shaped-box"
+},
+"5775": {
+"asin": "B0HC7Y1MBP",
+"cat": "candle-advent-calendars",
+"redirect_deleted": true,
+"slug": "candle-advent-calendar-2026-24-days-christmas-scents"
+},
+"5778": {
+"asin": "B0DCZJVYXC",
+"cat": "candle-advent-calendars",
+"redirect_deleted": true,
+"slug": "advent-countdown-taper-candles-numbered-1-to-24-4-pack"
+},
+"5866": {
+"asin": "B0DDHZPPN5",
+"cat": "fillable-advent-calendars",
+"redirect_deleted": true,
+"slug": "mijoma-fillable-advent-calendar-24-boxes-5-x-5-x-5-cm"
+},
+"6060": {
+"asin": "B0FCKZQG93",
+"cat": "craft-and-science-advent-calendars",
+"redirect_deleted": true,
+"slug": "unglinga-volcano-science-advent-calendar-2026-24-experiments"
+},
+"6414": {
+"asin": "1549264117",
+"cat": "nature-and-national-park-calendars",
+"redirect_deleted": true,
+"slug": "willow-creek-press-national-parks-2027-mini-wall-calendar-7-x-7-in"
+},
+"6630": {
+"asin": "B0FHH8FX2F",
+"cat": "elf-kits",
+"redirect_deleted": true,
+"slug": "hollowfly-28-day-elf-kit-2026-snowy-night-scenes"
+},
+"6633": {
+"asin": "B0DDTFN7C7",
+"cat": "elf-kits",
+"redirect_deleted": true,
+"slug": "hollowfly-28-day-christmas-elf-kit-2026-stripe-elf-not-included"
+},
+"6707": {
+"asin": "B0HGLZRG33",
+"cat": "elf-kits",
+"redirect_deleted": true,
+"slug": "jocunditas-elf-magic-gloves-for-moving-a-christmas-elf"
+},
+"6756": {
+"asin": "B0D5DR7X4Q",
+"cat": "elf-kits",
+"redirect_deleted": true,
+"slug": "fun-express-elf-24-day-christmas-kit-with-props"
+},
+"6786": {
+"asin": "B0DGGXGKC9",
+"cat": "stocking-stuffers",
+"redirect_deleted": true,
+"slug": "naisen-225-pcs-christmas-stationery-party-favor-set"
+},
+"6875": {
+"asin": "B0HCSRZ7TK",
+"cat": "christmas-craft-kits",
+"redirect_deleted": true,
+"slug": "zubebe-ceramic-ornament-paint-kit-30-pieces"
+},
+"6884": {
+"asin": "B07C1XVVB2",
+"cat": "elf-kits",
+"redirect_deleted": true,
+"slug": "elf-on-the-shelf-elves-at-play-idea-book-with-15-tools"
+},
+"6903": {
+"asin": "B09QQR9TZS",
+"cat": "elf-kits",
+"redirect_deleted": true,
+"slug": "elf-on-the-shelf-magifreez-rainbow-snow-pixie-dress-set"
+},
+"6915": {
+"asin": "B08MWZXT5W",
+"cat": "elf-kits",
+"redirect_deleted": true,
+"slug": "elf-on-the-shelf-claus-couture-clausmonaut-astronaut-set"
+},
+"6950": {
+"asin": "B09QNZ8QRH",
+"cat": "elf-kits",
+"redirect_deleted": true,
+"slug": "elf-on-the-shelf-stand-n-scoot-scooter-prop-set"
+},
+"7006": {
+"asin": "B0HGDNB1PT",
+"cat": "golf-advent-calendars",
+"redirect_deleted": true,
+"slug": "golf-advent-calendar-2026-with-grip-trainer-24-days"
+},
+"7022": {
+"asin": "B0H2YPK3S5",
+"cat": "squishy-advent-calendars",
+"redirect_deleted": true,
+"slug": "onlymiss-christmas-mochi-squishy-advent-calendar-2026-24"
+},
+"7162": {
+"asin": "B0FNCDHP1B",
+"cat": "building-block-advent-calendars",
+"redirect_deleted": true,
+"slug": "lihome-magnetic-blocks-advent-calendar-24-day-cottage-build"
+},
+"7181": {
+"asin": "B0GZV31C52",
+"cat": "building-block-advent-calendars",
+"redirect_deleted": true,
+"slug": "hogokids-friends-house-block-advent-2026-1572-pieces"
+},
+"7213": {
+"asin": "B0HK43NKNY",
+"cat": "dice-advent-calendars",
+"redirect_deleted": true,
+"slug": "ziotl-mtg-dice-advent-calendar-24-days-of-rpg-dice"
+},
+"7384": {
+"asin": "B0FD9PLSSG",
+"cat": "character-advent-calendars",
+"redirect_deleted": true,
+"slug": "princess-advent-calendar-2026-12-dolls-and-12-dress-up-outfits"
+},
+"7399": {
+"asin": "B0F2GJQH71",
+"cat": "character-advent-calendars",
+"redirect_deleted": true,
+"slug": "peppa-pig-stationery-advent-calendar-2026-24-days"
+},
+"7404": {
+"asin": "B0FKSBR1RS",
+"cat": "toy-advent-calendars",
+"redirect_deleted": true,
+"slug": "leapio-cat-advent-calendar-2026-12-kitty-figures"
+},
+"7472": {
+"asin": "B0G43S3DKZ",
+"cat": "character-advent-calendars",
+"redirect_deleted": true,
+"slug": "mattel-minecraft-advent-calendar-23-surprises-3-figures"
+},
+"7473": {
+"asin": "B0H2GXHFPZ",
+"cat": "character-advent-calendars",
+"redirect_deleted": true,
+"slug": "italian-brainrot-advent-calendar-2026-24-3d-figures"
+},
+"7481": {
+"asin": "B0HHMDRBD4",
+"cat": "character-advent-calendars",
+"redirect_deleted": true,
+"slug": "video-game-keychain-advent-calendar-2026-24-days"
+},
+"7652": {
+"asin": "B0CGZPWM6W",
+"cat": "unicorn-advent-calendars",
+"redirect_deleted": true,
+"slug": "unicorn-advent-calendar-2026-for-girls-24-surprise-boxes"
+},
+"7657": {
+"asin": "B0HB3LJ541",
+"cat": "toy-advent-calendars",
+"redirect_deleted": true,
+"slug": "desk-goose-advent-calendar-2026-7-inch-goose-24-days"
+},
+"7668": {
+"asin": "B0HDDDW9C1",
+"cat": "toy-advent-calendars",
+"redirect_deleted": true,
+"slug": "cat-figurine-advent-calendar-2026-24-days-12-cats"
+},
+"7707": {
+"asin": "B0HJJM8ZMZ",
+"cat": "toy-advent-calendars",
+"redirect_deleted": true,
+"slug": "micromallows-dachshund-advent-calendar-2026-24-figures"
+},
+"7753": {
+"asin": "B0CRHXFQ8P",
+"cat": "toy-advent-calendars",
+"redirect_deleted": true,
+"slug": "playmobil-advent-calendar-trip-to-the-christmas-market"
+},
+"7790": {
+"asin": "B0HKR745RC",
+"cat": "highland-cow-advent-calendars",
+"redirect_deleted": true,
+"slug": "highland-cow-advent-calendar-2026-24-printed-cow-figures"
+},
+"7821": {
+"asin": "B0HF4N8TJ7",
+"cat": "nail-polish-advent-calendars",
+"redirect_deleted": true,
+"slug": "tsdatowr-nail-art-advent-calendar-2026-24-days"
+},
+"7830": {
+"asin": "B0F5H6T34R",
+"cat": "nail-polish-advent-calendars",
+"redirect_deleted": true,
+"slug": "diydec-gel-nail-polish-advent-calendar-2026-17-colors"
+},
+"7944": {
+"asin": "B0H3VQ2J4Q",
+"cat": "fishing-advent-calendars",
+"redirect_deleted": true,
+"slug": "plusinno-fishing-advent-calendar-2026-12-days-of-lures-for-men"
+},
+"7956": {
+"asin": "B0FGXG2MQG",
+"cat": "fishing-advent-calendars",
+"redirect_deleted": true,
+"slug": "24-day-fishing-advent-calendar-with-tackle-and-gear"
+},
+"7970": {
+"asin": "B0H9T3SR94",
+"cat": "fishing-advent-calendars",
+"redirect_deleted": true,
+"slug": "fishing-advent-calendar-2026-24-days-of-lures-and-tackle-tools"
+},
+"7973": {
+"asin": "B0FMDZSKHB",
+"cat": "fishing-advent-calendars",
+"redirect_deleted": true,
+"slug": "fishing-lure-advent-calendar-2026-24-lures-for-adults-and-teens"
+},
+"7974": {
+"asin": "B0H797WXD9",
+"cat": "fishing-advent-calendars",
+"redirect_deleted": true,
+"slug": "fishing-advent-calendar-2026-24-day-lure-and-tackle-set"
+},
+"8009": {
+"asin": "B0H6SL5TDY",
+"cat": "fitness-advent-calendars",
+"redirect_deleted": true,
+"slug": "fitness-advent-calendar-2026-for-men-24-days-of-workout-gear"
+},
+"8048": {
+"asin": "B0GF49FZQF",
+"cat": "puzzle-and-game-advent-calendars",
+"redirect_deleted": true,
+"slug": "exit-the-game-advent-calendar-the-magic-of-christmas"
+},
+"8065": {
+"asin": "B0FHJXYLL5",
+"cat": "dice-advent-calendars",
+"redirect_deleted": true,
+"slug": "haxtec-dnd-dice-advent-calendar-2026-24-days"
+},
+"8126": {
+"asin": "B0FMNZFGTY",
+"cat": "tool-and-hobby-advent-calendars",
+"redirect_deleted": true,
+"slug": "bbq-grill-tools-advent-calendar-2026-24-day-countdown"
+},
+"8131": {
+"asin": "B0FH5FFYN5",
+"cat": "food-advent-calendars",
+"redirect_deleted": true,
+"slug": "popcorn-shed-popcorn-advent-calendar-2026-24-bags-8131"
+},
+"8203": {
+"asin": "B0G1N9VNGD",
+"cat": "halloween-countdown-calendars",
+"redirect_deleted": true,
+"slug": "squish-a-longs-fall-2026-halloween-countdown-13-mini-squish"
+},
+"8241": {
+"asin": "B0FJ8GV1KT",
+"cat": "pet-advent-calendars",
+"redirect_deleted": true,
+"slug": "movinpe-dog-toys-advent-calendar-2026-24-days"
 },
 "8288": {
 "asin": "B07KBQJV5H",
@@ -56,6 +1549,18 @@
 "redirect_deleted": true,
 "slug": "victoria-s-secret-platinum-3-piece-fragrance-gift-set"
 },
+"892": {
+"asin": "B083J786CC",
+"cat": "academic-planners",
+"redirect_deleted": true,
+"slug": "planner-2026-2027-weekly-monthly-academic-planner-floral-cover-8-5x11"
+},
+"894": {
+"asin": "B0H36J3Y91",
+"cat": "academic-planners",
+"redirect_deleted": true,
+"slug": "planner-2026-2027-monthly-planner-spiral-bound-hardcover-black-flower"
+},
 "8990": {
 "asin": "B0HFLYF2H3",
 "cat": "portable-sound-machines",
@@ -73,6 +1578,12 @@
 "cat": "family-wall-calendars",
 "redirect_deleted": true,
 "slug": "tf-publishing-2027-family-wall-calendar-12-x-12-in-7-people"
+},
+"952": {
+"asin": "B0HHCW2LQ4",
+"cat": "wall-calendars",
+"redirect_deleted": true,
+"slug": "2027-calendar-2026-2027-wall-calendar-15-x-11-5-jul-2026-dec-2027"
 },
 "9552": {
 "asin": "B0HHQCX2QG",
