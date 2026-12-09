@@ -562,7 +562,7 @@
   },
   {
    "cat": "five-year-monthly-planners",
-   "status": "open",
+   "status": "live",
    "from": "monthly-planners",
    "want": 30,
    "min_price": 15,
@@ -578,7 +578,10 @@
     "parent_id": 1,
     "subtitle": "Monthly planners that cover three to five years, compared by years covered, size and binding from each listing.",
     "meta_title": "Five-Year Monthly Planners"
-   }
+   },
+   "live": "2026-12-09",
+   "products": 36,
+   "cid": 276
   },
   {
    "cat": "pocket-planners",
