@@ -734,7 +734,7 @@
   },
   {
    "cat": "gardening-calendars",
-   "status": "open",
+   "status": "live",
    "test": "wave-2",
    "want": 20,
    "min_price": 8,
@@ -750,7 +750,11 @@
     "parent_id": 18,
     "subtitle": "2027 gardening calendars, compared by what the listing prints for each month, size and format.",
     "meta_title": "Gardening Calendars"
-   }
+   },
+   "cid": 283,
+   "live": "2026-12-09",
+   "products": 22,
+   "note": "22 new (third run of Dec. 9), eight queries; three are plantable seed paper calendars, kept to three of fourteen near-identical listings"
   },
   {
    "cat": "kids-magnetic-calendars",
@@ -774,7 +778,7 @@
   },
   {
    "cat": "birthday-calendars",
-   "status": "open",
+   "status": "dropped: 13 pages passed on Dec. 9, under the floor of 15 (eleven queries, about 120 listings; 27 have no number in the title, 19 are off limits, the rest spare tag packs and color copies; the writers rejected 2 of 15 picks). Category 285 stays hidden; its 15 imported products stay hidden and unpublished. Two more boards that pass the filter would open it",
    "test": "wave-2",
    "want": 25,
    "min_price": 10,
