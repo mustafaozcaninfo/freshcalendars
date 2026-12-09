@@ -1,9 +1,9 @@
 ---
-title: "Is Michaels Open on Christmas Day 2026? Closed Every Year 2022-2025"
-description: "Michaels has not posted 2026 holiday hours. It closed Christmas Day in 2022, 2023 and 2024; Christmas Eve to New Year's Day hours by year and a printable."
+title: "Is Michaels Open on Christmas Eve 2026? 7 a.m.-6 p.m. in 2024"
+description: "Michaels has not posted 2026 hours. Its own releases show Christmas Eve 7 a.m. to 6 p.m. in 2024 and Christmas Day closed 2022-2024, plus a printable."
 type: news
 publishedAt: "2026-12-03T06:20:00-05:00"
-updatedAt: "2026-12-03T06:20:00-05:00"
+updatedAt: "2026-12-09T07:55:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["is michaels open on christmas day 2026", "michaels christmas eve hours 2026", "michaels holiday hours 2026", "michaels new year's day hours"]
@@ -45,7 +45,7 @@ assets:
         - { label: "Michaels 2026 holiday hours", why: "Not posted on the Michaels press room as of Dec. 3, 2026" }
 hero:
   src: ../../../../assets/news/is-michaels-open-christmas-day-2026-christmas-eve-hours/is-michaels-open-christmas-day-2026-christmas-eve-hours.webp
-  alt: "Michaels craft store in Chico, California, a 2026 photo for is Michaels open on Christmas Day 2026"
+  alt: "Michaels craft store in Chico, California, a 2026 photo for is Michaels open on Christmas Eve 2026"
   caption: "Michaels store in Chico, Calif., 2026."
   credit: "Photo: Frank Schulenburg / Wikimedia Commons, cropped, edited"
   license:
@@ -54,7 +54,7 @@ hero:
     source: "https://commons.wikimedia.org/wiki/File:Michaels,_Chico_(2026)-L1000896.jpg"
     author: "Frank Schulenburg"
 summary:
-  - "Michaels had not posted 2026 holiday hours on its press room as of Dec. 3, 2026."
+  - "Michaels had not posted 2026 holiday hours on its press room as of Dec. 9, 2026."
   - "Michaels closed on Christmas Day in 2022, 2023 and 2024, according to its own store-hours releases."
   - "On Christmas Eve 2024 stores were open 7 a.m. to 6 p.m.; in 2023 they were open 8 a.m. to 6 p.m."
   - "In 2025, CBS News and ABC7 Los Angeles listed Michaels as closed on Christmas Day."
@@ -120,7 +120,7 @@ downloads:
 draft: false
 ---
 
-**Michaels has not posted 2026 holiday hours; it closed on Christmas Day in each of the last years it published hours (2022, 2023 and 2024) and opened at 7 a.m. on Christmas Eve 2024.** The newest release on the Michaels press room, dated Dec. 1, 2026, covers gift wrap and mentions no hours.
+**Michaels has not posted 2026 holiday hours; on Christmas Eve 2024 its stores opened 7 a.m. to 6 p.m., and it closed on Christmas Day in every year it published hours (2022, 2023 and 2024).** As of Dec. 9, 2026, the newest release on the Michaels press room, dated Dec. 1, 2026, covers gift wrap and mentions no hours.
 
 ## Michaels holiday hours by year, Christmas Eve to New Year's Day
 
@@ -133,7 +133,13 @@ The 2024 column comes from Michaels' [Sept. 16, 2024 release](https://michaelspr
 | New Year's Eve (Thu., Dec. 31, 2026) | Not yet announced | 9 a.m. to 6 p.m. | 10 a.m. to 6 p.m. |
 | New Year's Day (Fri., Jan. 1, 2027) | Not yet announced | 9 a.m. to 7 p.m. | 10 a.m. to 7 p.m. |
 
-The michaels.com store pages refused automated access on Dec. 3, 2026, so they could not be checked. Michaels had 1,376 stores in 49 states and Canada as of Jan. 31, 2026, according to its [Feb. 17, 2026 release](https://www.michaelspressroom.com/news/detail/5020).
+The michaels.com store pages refused automated access on Dec. 9, 2026, so they could not be checked. Michaels had 1,376 stores in 49 states and Canada as of Jan. 31, 2026, according to its [Feb. 17, 2026 release](https://www.michaelspressroom.com/news/detail/5020).
+
+## What time does Michaels open and close on Christmas Eve?
+
+The 2026 hours are not posted. Last time Michaels published them, in 2024, stores were open 7 a.m. to 6 p.m. on Christmas Eve, an hour earlier at the open than the 8 a.m. to 6 p.m. in 2023. The close was 6 p.m. both years.
+
+For 2025 the newsrooms disagree on the close. CBS News wrote that "Michaels is open 7 a.m. to 6 p.m. on Christmas Eve," while Patch, on Dec. 19, 2025, wrote that stores were "expected to be open from 7 a.m. to 5 p.m." Both give a 7 a.m. opening. Neither is a Michaels release, so the 5 p.m. against 6 p.m. question stays open.
 
 ## Is Michaels open on Christmas Day 2026?
 
@@ -144,12 +150,6 @@ Michaels has not said. Its press releases show a closure three years in a row:
 - 2022: the Nov. 21, 2022 release was headed "Stores Will Be Closed on Thanksgiving and Reopen at 7 a.m. Black Friday, Closed on Christmas and Open New Year's Day at 10 a.m."
 
 In 2025 Michaels' Sept. 16 and Nov. 12 releases gave no store hours. CBS News, in its Dec. 25, 2025 list, and ABC7 Los Angeles, on Dec. 23, 2025, both put Michaels under stores closed on Christmas Day. That is a newsroom report, not a Michaels statement, and it says nothing about 2026.
-
-## What time does Michaels open and close on Christmas Eve?
-
-The 2026 hours are not posted. Last time Michaels published them, in 2024, stores were open 7 a.m. to 6 p.m. on Christmas Eve, an hour earlier at the open than the 8 a.m. to 6 p.m. in 2023. The close was 6 p.m. both years.
-
-For 2025 the newsrooms disagree on the close. CBS News wrote that "Michaels is open 7 a.m. to 6 p.m. on Christmas Eve," while Patch, on Dec. 19, 2025, wrote that stores were "expected to be open from 7 a.m. to 5 p.m." Both give a 7 a.m. opening. Neither is a Michaels release, so the 5 p.m. against 6 p.m. question stays open.
 
 ## Michaels New Year's Eve and New Year's Day hours
 
