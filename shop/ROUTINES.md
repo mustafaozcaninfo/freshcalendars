@@ -57,7 +57,7 @@ Set up Dec. 7, 2026 by the owner's order: the shop grows by products, in the fam
 2. Guide picks it lists under ARTICLES: replace each sold-out pick in its guide with an in-stock product of the same category (the `shop-article` skill, section 8; the product's listing is read from the API by the main session and handed to one writer per three guides; `article_check.py`, then `article_publish.py` with `"image": "existing"`). A guide left with fewer than five products is merged into the nearest guide with a 301. At most six guides a day; the rest are listed in the log for tomorrow.
 3. Products under BACK (hidden earlier, in stock again): reopen (`enabled: true`, delete the redirect) only if their category earned a click in the report's last 7 days.
 4. `python3 shop/tools/growth_report.py` writes `shop/reports/daily.md` and `history.csv`. Read it: if base clicks fell more than 25% against the 7 days before, or assistant visits halved, say so in the first line of the log entry.
-5. Mondays also: `python3 shop/tools/article_prices.py`, refresh the tables it lists as CHANGED or DUE (at most eight guides), and `python3 shop/tools/category_guides.py`.
+5. Mondays, and on any day while the log still says the price check is owed: `python3 shop/tools/article_prices.py`, refresh the tables it lists as CHANGED or DUE (at most eight guides), and `python3 shop/tools/category_guides.py`.
 
 ## Routine 2: products (daily, the main one)
 
