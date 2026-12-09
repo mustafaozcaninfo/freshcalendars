@@ -1,33 +1,30 @@
 ---
-title: "Chicago Bears Schedule 2026: Thanksgiving at Detroit, 8 Games Left"
-description: "The Bears host the Saints Sun., Nov. 22, 2026, 1 p.m. ET on FOX. All 8 remaining games in ET, CT, MT and PT, flex notice dates and a printable."
+title: "Chicago Bears Schedule 2026: 5 Games Left, Christmas vs. Packers"
+description: "The Bears are 10-2 with 5 games left: Dolphins Dec. 13, Bills Dec. 19, Packers Dec. 25. Kickoffs in ET, CT, MT and PT, flex notice dates, printable."
 type: news
 publishedAt: "2026-11-16T22:50:00-05:00"
-updatedAt: "2026-11-16T22:50:00-05:00"
+updatedAt: "2026-12-09T02:00:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["chicago bears schedule 2026", "bears schedule 2026-2027 season", "bears schedule printable", "bears thanksgiving game 2026", "bears christmas game"]
 dateline: "Chicago"
 assets:
   overlay: true
-  kicker: "Bears 2026, Next: Sun., Nov. 22"
-  date: "2026-11-22"
-  card: { top: "Saints at Bears, Soldier Field", big: "1 p.m. ET", bottom: "On FOX, then Thanksgiving at Detroit" }
+  kicker: "Bears 2026, Next: Sun., Dec. 13"
+  date: "2026-12-13"
+  card: { top: "Bears at Dolphins, Hard Rock Stadium", big: "1 p.m. ET", bottom: "On CBS, then Saturday at Buffalo" }
   printable:
     kit: watch-guide
     slug: chicago-bears-schedule-2026-printable
     group: nfl-2026
     title: "Chicago Bears 2026 Schedule: Remaining Games"
-    subtitle: "Weeks 11 to 17 with Eastern, Central, Mountain and Pacific times, TV and a score box"
-    note: "Source: NFL.com 2026 Chicago Bears schedule and Chicago Bears schedule, checked Nov. 16, 2026. Central, Mountain and Pacific times are computed from the Eastern Time kickoff. Week 18 at Minnesota is not yet set. Times can change under flexible scheduling."
-    description: "Printable of the Chicago Bears' remaining 2026 games, Weeks 11 to 17, with ET, CT, MT and PT kickoff times, TV channels and a My pick column."
+    subtitle: "Weeks 14 to 17 with Eastern, Central, Mountain and Pacific times, TV and a score box"
+    note: "Source: NFL.com 2026 Chicago Bears schedule and Chicago Bears schedule, checked Dec. 9, 2026. Central, Mountain and Pacific times are computed from the Eastern Time kickoff. Week 18 at Minnesota is not yet set. Times can change under flexible scheduling."
+    description: "Printable of the Chicago Bears' remaining 2026 games, Weeks 14 to 17, with ET, CT, MT and PT kickoff times, TV channels and a My pick column."
     alt: "Printable Chicago Bears 2026 schedule listing the remaining games with kickoff times in four U.S. time zones, TV and a My pick column"
     data:
       pick: "My pick"
       events:
-        - { start: "2026-11-22T13:00-05:00", title: "Saints at Bears", detail: "Soldier Field, Week 11", channel: "FOX", airing: live, src: 1, quote: "Saints at Bears, Sunday, November 22nd, 1:00 PM, FOX" }
-        - { start: "2026-11-26T13:00-05:00", title: "Bears at Lions", detail: "Ford Field, Thanksgiving, Week 12", channel: "CBS", airing: live, src: 1, quote: "Bears at Lions, Thursday, November 26th, 1:00 PM, CBS" }
-        - { start: "2026-12-06T13:00-05:00", title: "Jaguars at Bears", detail: "Soldier Field, Week 13", channel: "FOX", airing: live, src: 1, quote: "Jaguars at Bears, Sunday, December 6th, 1:00 PM, FOX" }
         - { start: "2026-12-13T13:00-05:00", title: "Bears at Dolphins", detail: "Hard Rock Stadium, Week 14", channel: "CBS", airing: live, src: 1, quote: "Bears at Dolphins, Sunday, December 13th, 1:00 PM, CBS" }
         - { start: "2026-12-19T20:20-05:00", title: "Bears at Bills", detail: "Highmark Stadium, Week 15", channel: "CBS", airing: live, src: 1, quote: "Bears at Bills, Saturday, December 19th, 8:20 PM, CBS" }
         - { start: "2026-12-25T13:00-05:00", title: "Packers at Bears", detail: "Soldier Field, Christmas, Week 16", channel: "Netflix", airing: live, src: 1, quote: "Packers at Bears, Friday, December 25th, 1:00 PM, NETFLIX" }
@@ -37,7 +34,7 @@ assets:
 downloads:
   - group: "Chicago Bears 2026 Schedule printables"
     title: "Chicago Bears 2026 Schedule: Remaining Games"
-    description: "Printable of the Chicago Bears' remaining 2026 games, Weeks 11 to 17, with ET, CT, MT and PT kickoff times, TV channels and a My pick column."
+    description: "Printable of the Chicago Bears' remaining 2026 games, Weeks 14 to 17, with ET, CT, MT and PT kickoff times, TV channels and a My pick column."
     preview: ../../../../assets/news/nfl-2026/chicago-bears-schedule-2026-printable.png
     alt: "Printable Chicago Bears 2026 schedule listing the remaining games with kickoff times in four U.S. time zones, TV and a My pick column"
     pdf: "/news/downloads/nfl-2026/chicago-bears-schedule-2026-printable.pdf"
@@ -46,7 +43,7 @@ downloads:
 hero:
   src: ../../../../assets/news/chicago-bears-schedule-2026-printable-remaining-games/chicago-bears-schedule-2026-printable-remaining-games.webp
   alt: "Chicago Bears schedule 2026: Bears flag runners in orange and the team mascot run onto the snowy field at Soldier Field"
-  caption: "Bears flag runners and the team mascot run onto the field in snow at Soldier Field during a game honoring military service members (file photo). Chicago hosts four of its last eight games."
+  caption: "Bears flag runners and the team mascot run onto the field in snow at Soldier Field during a game honoring military service members (file photo). Chicago hosts two of its last five games."
   credit: "Photo: 416th Theater Engineer Command Army Reserve / Wikimedia Commons, cropped, edited"
   license:
     name: "Public domain"
@@ -55,34 +52,34 @@ hero:
     author: "416th Theater Engineer Command Army Reserve"
     authorUrl: "https://www.flickr.com/people/49714657@N03"
 summary:
-  - "The Chicago Bears host the New Orleans Saints on Sun., Nov. 22, 2026, at 1 p.m. ET on FOX at Soldier Field, per NFL.com."
-  - "Eight games remain, Weeks 11 to 18: four at Soldier Field and four on the road. The Thanksgiving game is at the Detroit Lions, Thu., Nov. 26, at 1 p.m. ET on CBS."
-  - "The Bears are 7-2 and have won four straight, the latest 27-24 over the Tampa Bay Buccaneers on Sun., Nov. 8, per NFL.com."
+  - "The Chicago Bears visit the Miami Dolphins on Sun., Dec. 13, 2026, at 1 p.m. ET on CBS, then the Buffalo Bills on Sat., Dec. 19, at 8:20 p.m. ET on CBS, per NFL.com."
+  - "Five games remain, Weeks 14 to 18: two at Soldier Field and three on the road."
+  - "The Bears are 10-2 and have won seven straight, the latest 27-9 over the Jacksonville Jaguars on Sun., Dec. 6, per NFL.com."
   - "The Christmas Day game, Packers at Bears, is Fri., Dec. 25, at 1 p.m. ET on Netflix. The Week 18 game at Minnesota has no date, time or network until after Week 17."
 faq:
   - q: "Who do the Bears play on Thanksgiving 2026?"
-    a: "The Detroit Lions, on Thu., Nov. 26, 2026, at Ford Field. Kickoff is 1 p.m. ET (noon CT, 11 a.m. MT, 10 a.m. PT) on CBS, per NFL.com."
+    a: "The Detroit Lions, on Thu., Nov. 26, 2026, at Ford Field. The Bears won 39-35, per NFL.com. The teams meet again at Soldier Field on Sun., Jan. 3, 2027, at 4:25 p.m. ET on FOX."
   - q: "When is the Bears Christmas game in 2026?"
     a: "Fri., Dec. 25, 2026, against the Green Bay Packers at Soldier Field. Kickoff is 1 p.m. ET (noon CT, 11 a.m. MT, 10 a.m. PT) on Netflix, per NFL.com."
   - q: "What is the Bears record in 2026?"
-    a: "7-2-0, tied atop the National Football Conference (NFC) North with Detroit and Minnesota, per NFL.com's standings checked Nov. 16, 2026."
+    a: "10-2-0 and seven straight wins (Weeks 6 to 9 and 11 to 13, with the Week 10 bye), per NFL.com's standings checked Dec. 9, 2026."
   - q: "How many Bears games are left?"
-    a: "Eight, Weeks 11 to 18, counting the rows on the team's schedule: four at home and four on the road."
+    a: "Five, Weeks 14 to 18, counting the rows on the team's schedule: two at home (Packers, Lions) and three on the road (Dolphins, Bills, Vikings)."
   - q: "When is the Bears Week 18 game?"
     a: "At the Minnesota Vikings at U.S. Bank Stadium. The NFL says Week 18 falls on Sat., Jan. 9 and Sun., Jan. 10, 2027, with dates, start times and networks announced after Week 17."
 sources:
   - title: "NFL 2026 Chicago Bears Schedule | NFL.com"
     url: "https://www.nfl.com/schedules/2026/by-team/chicago-bears"
     publisher: "NFL"
-    date: "2026-11-16"
+    date: "2026-12-09"
   - title: "Chicago Bears 2026 Schedule | ChicagoBears.com"
     url: "https://www.chicagobears.com/schedule/"
     publisher: "Chicago Bears"
-    date: "2026-11-16"
+    date: "2026-12-09"
   - title: "2026 NFL Division Standings"
     url: "https://www.nfl.com/standings/"
     publisher: "NFL"
-    date: "2026-11-16"
+    date: "2026-12-09"
   - title: "2026 NFL schedule announced"
     url: "https://media.nfl.com/football-information/2026/news/2026-nfl-schedule-announced"
     publisher: "NFL"
@@ -93,7 +90,7 @@ sources:
   - title: "NFL Week 18 Schedule 2026: Games, Times, Matchups & Tickets"
     url: "https://www.nfl.com/schedules/2026/by-week/week-18"
     publisher: "NFL"
-    date: "2026-11-16"
+    date: "2026-12-09"
 internalLinks:
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
@@ -105,24 +102,21 @@ related: [printable-nfl-schedule-2026-2027-pdf, nfl-week-12-schedule-2026-printa
 draft: false
 ---
 
-**The Chicago Bears host the New Orleans Saints on Sun., Nov. 22, 2026, at 1 p.m. Eastern Time (ET) on FOX at Soldier Field, and visit the Detroit Lions on Thanksgiving, Thu., Nov. 26, at 1 p.m. ET on CBS, according to NFL.com.** Eight games remain, and a one-page printable with a pick column is further down.
+**The Chicago Bears are 10-2 and visit the Miami Dolphins on Sun., Dec. 13, 2026, at 1 p.m. Eastern Time (ET) on CBS, then the Buffalo Bills on Sat., Dec. 19, at 8:20 p.m. ET on CBS, according to NFL.com.** Five games remain, and a one-page printable with a pick column is further down.
 
-The Bears are 7-2-0 in the National Football Conference (NFC) North, tied with Detroit and Minnesota, per the [NFL standings](https://www.nfl.com/standings/) checked Nov. 16. Their bye was Week 10, and they have won four straight, the latest 27-24 over the Tampa Bay Buccaneers at Soldier Field on Sun., Nov. 8, per NFL.com. The tables use the National Football League (NFL) schedule and the [Bears' own schedule page](https://www.chicagobears.com/schedule/), which lists the Saints game as "12:00 PM CST". Times are in ET; Central (CT), Mountain (MT) and Pacific (PT) are computed by us.
+The Bears are 10-2-0 per the [NFL standings](https://www.nfl.com/standings/) checked Dec. 9. Their bye was Week 10, and they have won seven straight (Weeks 6 to 9 and 11 to 13), the latest 27-9 over the Jacksonville Jaguars at Soldier Field on Sun., Dec. 6, per NFL.com. The tables use the National Football League (NFL) schedule and the [Bears' own schedule page](https://www.chicagobears.com/schedule/). Times are in ET; Central (CT), Mountain (MT) and Pacific (PT) are computed by us.
 
 ## Bears remaining schedule for 2026
 
 | Game | Week | Date | Time (ET / CT / MT / PT) | TV | Stadium |
 |---|---|---|---|---|---|
-| [Saints at Bears](https://www.nfl.com/schedules/2026/by-team/chicago-bears) | 11 | Sun., Nov. 22 | 1 p.m. / noon / 11 a.m. / 10 a.m. | FOX | Soldier Field |
-| [Bears at Lions](https://www.nfl.com/schedules/2026/by-team/chicago-bears) (Thanksgiving) | 12 | Thu., Nov. 26 | 1 p.m. / noon / 11 a.m. / 10 a.m. | CBS | Ford Field |
-| [Jaguars at Bears](https://www.nfl.com/schedules/2026/by-team/chicago-bears) | 13 | Sun., Dec. 6 | 1 p.m. / noon / 11 a.m. / 10 a.m. | FOX | Soldier Field |
 | [Bears at Dolphins](https://www.nfl.com/schedules/2026/by-team/chicago-bears) | 14 | Sun., Dec. 13 | 1 p.m. / noon / 11 a.m. / 10 a.m. | CBS | Hard Rock Stadium |
 | [Bears at Bills](https://www.nfl.com/schedules/2026/by-team/chicago-bears) | 15 | Sat., Dec. 19 | 8:20 p.m. / 7:20 p.m. / 6:20 p.m. / 5:20 p.m. | CBS | Highmark Stadium |
 | [Packers at Bears](https://www.nfl.com/schedules/2026/by-team/chicago-bears) (Christmas) | 16 | Fri., Dec. 25 | 1 p.m. / noon / 11 a.m. / 10 a.m. | Netflix | Soldier Field |
 | [Lions at Bears](https://www.nfl.com/schedules/2026/by-team/chicago-bears) | 17 | Sun., Jan. 3, 2027 | 4:25 p.m. / 3:25 p.m. / 2:25 p.m. / 1:25 p.m. | FOX | Soldier Field |
 | [Bears at Vikings](https://www.chicagobears.com/schedule/) | 18 | Sat., Jan. 9 or Sun., Jan. 10, 2027 | To be announced | To be announced | U.S. Bank Stadium |
 
-The NFL's May 14, 2026 release says: "The regular season will conclude with Week 18 on Saturday, January 9, and Sunday, January 10." It adds that "Specific dates, start times and networks for Week 18 matchups will be determined and announced following the conclusion of Week 17." The NFL's [Week 18 page](https://www.nfl.com/schedules/2026/by-week/week-18) says three Week 18 games are on Saturday (1 p.m. ET on Netflix, 4:30 p.m. and 8 p.m. ET on ESPN and ABC) and the rest on Sunday at 1 p.m., 4:25 p.m. or 8:20 p.m. ET. Which slot the Bears get is not posted; the Bears' site lists only local radio for the game.
+The NFL's May 14, 2026 release says: "The regular season will conclude with Week 18 on Saturday, January 9, and Sunday, January 10." It adds that "Specific dates, start times and networks for Week 18 matchups will be determined and announced following the conclusion of Week 17." The NFL's [Week 18 page](https://www.nfl.com/schedules/2026/by-week/week-18) says three Week 18 games are on Saturday (1 p.m. ET on Netflix, 4:30 p.m. and 8 p.m. ET on ESPN and ABC) and the rest on Sunday at 1 p.m., 4:25 p.m. or 8:20 p.m. ET. Which slot the Bears get is not posted.
 
 ## Bears results so far in 2026
 
@@ -138,35 +132,36 @@ The NFL's May 14, 2026 release says: "The regular season will conclude with Week
 | [Bears at Seahawks](https://www.nfl.com/schedules/2026/by-team/chicago-bears) | 8 | Mon., Nov. 2 | W 34-17 |
 | [Buccaneers at Bears](https://www.nfl.com/schedules/2026/by-team/chicago-bears) | 9 | Sun., Nov. 8 | W 27-24 |
 | Bye week | 10 | | |
+| [Saints at Bears](https://www.nfl.com/schedules/2026/by-team/chicago-bears) | 11 | Sun., Nov. 22 | W 21-13 |
+| [Bears at Lions](https://www.nfl.com/schedules/2026/by-team/chicago-bears) (Thanksgiving) | 12 | Thu., Nov. 26 | W 39-35 |
+| [Jaguars at Bears](https://www.nfl.com/schedules/2026/by-team/chicago-bears) | 13 | Sun., Dec. 6 | W 27-9 |
 
-Seven wins and two losses match the 7-2-0 record on the NFL's standings page. The wins from Week 6 on are the four-game streak.
+Ten wins and two losses match the 10-2-0 record on the NFL's standings page. The wins in Weeks 6 to 9 and 11 to 13 are the seven-game streak, with the Week 10 bye between them.
 
 ## How many Bears games are home and away?
 
-Counting the eight rows from Week 11 to Week 18 gives four home games and four on the road. These are our own counts from the schedule:
+Counting the five rows from Week 14 to Week 18 gives two home games and three on the road. These are our own counts from the schedule:
 
-- **Home (4):** New Orleans on Nov. 22, Jacksonville on Dec. 6, Green Bay on Dec. 25 and Detroit on Jan. 3, all at Soldier Field.
-- **Away (4):** Detroit, Miami, Buffalo and Minnesota.
-- **TV:** FOX has three of the seven dated games (Weeks 11, 13 and 17), CBS has three (Weeks 12, 14 and 15) and Netflix has one (Week 16). Week 18 has no network yet.
-- **Detroit twice:** the Bears play the Lions on Thanksgiving and again in Week 17. Our [Lions remaining-games schedule](/news/detroit-lions-schedule-2026-printable-remaining-games/) covers both from the other side.
+- **Home (2):** Green Bay on Dec. 25 and Detroit on Jan. 3, 2027, both at Soldier Field.
+- **Away (3):** Miami, Buffalo and Minnesota.
+- **TV:** CBS has two of the four dated games (Weeks 14 and 15), Netflix has one (Week 16) and FOX has one (Week 17). Week 18 has no network yet.
+- **Detroit twice:** the Bears won at Ford Field on Thanksgiving, 39-35, and host the Lions again in Week 17. Our [Lions remaining-games schedule](/news/detroit-lions-schedule-2026-printable-remaining-games/) covers both from the other side.
 
-Our [Thanksgiving date page](/when-is/thanksgiving/) has the holiday itself. For the rest of the NFL's holiday week, see our [Week 12 schedule and pick-em sheet](/news/nfl-week-12-schedule-2026-printable-pick-em-sheet-game-times/).
+Our [Thanksgiving date page](/when-is/thanksgiving/) has the holiday itself. For the NFL's Thanksgiving week, see our [Week 12 schedule and pick-em sheet](/news/nfl-week-12-schedule-2026-printable-pick-em-sheet-game-times/).
 
 ## When could a Bears game time still change?
 
-The NFL's flexible scheduling procedures let it move games into Sunday Night Football and Monday Night Football slots late in the season. Notice for Sunday games in Weeks 5-13 and Monday games in Weeks 12-17 comes "no later than 12 days in advance of the game." For Sunday games in Weeks 14-17 the NFL says "generally ... no later than 6 days prior to the game." Thursday Night Football "may be used up to twice between Weeks 13-17," with notice "generally ... no later than 21 days prior to the game." We subtracted those windows from each Bears Sunday date. These are the latest notice dates, not dates a change will happen:
+The NFL's flexible scheduling procedures let it move games into Sunday Night Football and Monday Night Football slots late in the season. For Sunday games in Weeks 14-17 the NFL says "generally ... no later than 6 days prior to the game." We subtracted that window from each Bears Sunday date. These are the latest notice dates, not dates a change will happen:
 
 | Week | Game date | Latest flex notice | Rule |
 |---|---|---|---|
-| 11 | Sun., Nov. 22 | Tue., Nov. 10 (passed) | 12 days |
-| 13 | Sun., Dec. 6 | Tue., Nov. 24 | 12 days |
-| 14 | Sun., Dec. 13 | Mon., Dec. 7 | 6 days, generally |
+| 14 | Sun., Dec. 13 | Mon., Dec. 7 (passed) | 6 days, generally |
 | 17 | Sun., Jan. 3, 2027 | Mon., Dec. 28 | 6 days, generally |
 
-Week 11's deadline has passed, so the Saints game stays at 1 p.m. ET on FOX as posted. The procedures page does not say how the Saturday game in Week 15 or the Christmas Day game in Week 16 are treated, so no notice date is computed for them. The schedule above is as posted on Nov. 16, 2026.
+No change to the Week 14 game at Miami is posted as of Dec. 9, 2026. The procedures page does not say how the Saturday game in Week 15 or the Christmas Day game in Week 16 are treated, so no notice date is computed for them. The schedule above is as posted on Dec. 9, 2026.
 
 ## Is there a printable Bears schedule for 2026?
 
-Yes. The one-page sheet lists Weeks 11 to 17 with the date, kickoff in ET, CT, MT and PT, opponent, stadium, TV and a My pick column. Tape it next to the [November 2026 printable calendar](/november-calendars.html) and the [December 2026 printable calendar](/december-calendars.html), and write in the Week 18 date once the NFL sets it. For every team and week, use our [printable NFL schedule for 2026-27](/news/printable-nfl-schedule-2026-2027-pdf/).
+Yes. The one-page sheet lists Weeks 14 to 17 with the date, kickoff in ET, CT, MT and PT, opponent, stadium, TV and a My pick column. Tape it next to the [November 2026 printable calendar](/november-calendars.html) and the [December 2026 printable calendar](/december-calendars.html), and write in the Week 18 date once the NFL sets it. For every team and week, use our [printable NFL schedule for 2026-27](/news/printable-nfl-schedule-2026-2027-pdf/).
 
 Because times can move under flexible scheduling, recheck them on the team's site or NFL.com before game day.
