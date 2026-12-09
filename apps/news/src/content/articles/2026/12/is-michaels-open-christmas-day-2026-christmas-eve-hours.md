@@ -18,7 +18,7 @@ assets:
     group: michaels-hours-2026
     title: "Michaels Christmas and New Year's Hours 2026"
     subtitle: "2026 not yet announced; Michaels' published hours for 2024 and 2023"
-    note: "Source: Michaels press releases of Sept. 16, 2024 and Oct. 12, 2023. Michaels had not posted 2026 holiday hours as of Dec. 3, 2026."
+    note: "Source: Michaels press releases of Sept. 16, 2024 and Oct. 12, 2023. Michaels had not posted 2026 holiday hours as of Dec. 9, 2026."
     description: "One-page Michaels holiday hours card: Christmas Eve, Christmas Day, New Year's Eve and New Year's Day in 2024 and 2023, with 2026 left to fill in."
     alt: "Printable Michaels holiday hours card comparing Christmas Eve, Christmas Day, New Year's Eve and New Year's Day hours for 2026, 2024 and 2023"
     data:
@@ -42,7 +42,7 @@ assets:
           quote: "New Year's Day: 9 a.m. – 7 p.m. | New Year's Day: 10 a.m. – 7 p.m."
       note: "Write your store's 2026 hours here once Michaels posts them. Hours can vary by location."
       unconfirmed:
-        - { label: "Michaels 2026 holiday hours", why: "Not posted on the Michaels press room as of Dec. 3, 2026" }
+        - { label: "Michaels 2026 holiday hours", why: "Not posted on the Michaels press room as of Dec. 9, 2026" }
 hero:
   src: ../../../../assets/news/is-michaels-open-christmas-day-2026-christmas-eve-hours/is-michaels-open-christmas-day-2026-christmas-eve-hours.webp
   alt: "Michaels craft store in Chico, California, a 2026 photo for is Michaels open on Christmas Eve 2026"
