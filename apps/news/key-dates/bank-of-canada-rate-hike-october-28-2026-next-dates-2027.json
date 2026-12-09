@@ -1,6 +1,14 @@
 [
   {
     "date": "2026-12-09",
-    "label": "Bank of Canada rate announcement, 9:45 a.m. ET"
+    "label": "Bank of Canada raised rate to 2.75%"
+  },
+  {
+    "date": "2026-12-23",
+    "label": "Bank of Canada Summary of Deliberations, 1:30 p.m. ET"
+  },
+  {
+    "date": "2027-01-27",
+    "label": "Bank of Canada rate announcement and MPR, 9:45 a.m. ET"
   }
 ]

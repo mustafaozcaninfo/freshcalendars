@@ -1,5 +1,7 @@
 [
   { "date": "2026-12-03", "label": "NCAA volleyball first round begins (Dec. 3-4)" },
+  { "date": "2026-12-10", "label": "NCAA volleyball regional semifinals begin (Dec. 10-11)" },
+  { "date": "2026-12-12", "label": "NCAA volleyball regional finals (Dec. 12-13)" },
   { "date": "2026-12-17", "label": "NCAA volleyball national semifinals, Alamodome, San Antonio" },
   { "date": "2026-12-20", "label": "NCAA volleyball national championship game, Alamodome, San Antonio" }
 ]
