@@ -54,7 +54,7 @@ hero:
   src: ../../../../assets/news/castlepoint-bournemouth-christmas-opening-hours-2026/castlepoint-bournemouth-christmas-opening-hours-2026.webp
   alt: "Steps and car park at Castlepoint shopping centre in Bournemouth, a file photo for Castlepoint Christmas opening hours 2026"
   caption: "File photo of the steps and car park at Castlepoint in Bournemouth; it is not from Christmas 2026."
-  credit: "Photo: Jonathan Hutchins / Wikimedia Commons, cropped"
+  credit: "Photo: Jonathan Hutchins / Wikimedia Commons, cropped, edited"
   license:
     name: "CC BY-SA 2.0"
     url: "https://creativecommons.org/licenses/by-sa/2.0"
@@ -93,6 +93,23 @@ internalLinks:
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
 related: [westquay-christmas-opening-hours-2026, festival-place-christmas-opening-hours-2026, cribbs-causeway-christmas-opening-hours-2026]
+downloads:
+  - group: "Castlepoint Christmas Hours 2026-27 printables"
+    title: "Castlepoint Christmas Hours 2026-27"
+    description: "One-page Castlepoint Christmas hours card for 2026-27: Christmas Eve to 8pm, Boxing Day, the bank holiday Monday, Dec. 28, and free parking to Jan. 3."
+    preview: ../../../../assets/news/castlepoint-christmas-hours-2026/castlepoint-christmas-hours-2026-2027.png
+    alt: "Printable Castlepoint Christmas hours 2026-27 table from Dec. 24 to Jan. 3"
+    pdf: "/news/downloads/castlepoint-christmas-hours-2026/castlepoint-christmas-hours-2026-2027.pdf"
+    png: "/news/downloads/castlepoint-christmas-hours-2026/castlepoint-christmas-hours-2026-2027.png"
+    pages: 1
+  - group: "Castlepoint Christmas Hours 2026-27 printables"
+    title: "Castlepoint Christmas Hours 2026-27 (A4)"
+    description: "One-page Castlepoint Christmas hours card for 2026-27: Christmas Eve to 8pm, Boxing Day, the bank holiday Monday, Dec. 28, and free parking to Jan. 3. A4 paper."
+    preview: ../../../../assets/news/castlepoint-christmas-hours-2026/castlepoint-christmas-hours-2026-2027-a4.png
+    alt: "Printable Castlepoint Christmas hours 2026-27 table from Dec. 24 to Jan. 3, A4"
+    pdf: "/news/downloads/castlepoint-christmas-hours-2026/castlepoint-christmas-hours-2026-2027-a4.pdf"
+    png: "/news/downloads/castlepoint-christmas-hours-2026/castlepoint-christmas-hours-2026-2027-a4.png"
+    pages: 1
 draft: false
 ---
 
@@ -143,4 +160,4 @@ Castlepoint's new Santa experience, the Gingerbread Grotto, runs on 28 and 29 No
 
 ## Individual stores and the printable
 
-The centre's pages do not give hours for individual stores, so a store's own hours may differ from the centre's. The printable lists the centre's posted hours for Dec. 24 to Jan. 1 and the free parking window, with a line to write your own store's hours. Print the [December 2026 calendar](/december-calendars.html) or the [January 2027 calendar](/january-calendars.html) beside it. For other UK centres, see the [Westquay hours story](/news/westquay-christmas-opening-hours-2026/) , the [Festival Place hours story](/news/festival-place-christmas-opening-hours-2026/) and the [Cribbs Causeway hours story](/news/cribbs-causeway-christmas-opening-hours-2026/).
+The centre's pages do not give hours for individual stores, so a store's own hours may differ from the centre's. The printable lists the centre's posted hours for Dec. 24 to Jan. 1 and the free parking window, with a line to write your own store's hours. Print the [December 2026 calendar](/december-calendars.html) or the [January 2027 calendar](/january-calendars.html) beside it. For other UK centres, see the [Westquay hours story](/news/westquay-christmas-opening-hours-2026/), the [Festival Place hours story](/news/festival-place-christmas-opening-hours-2026/) and the [Cribbs Causeway hours story](/news/cribbs-causeway-christmas-opening-hours-2026/).
