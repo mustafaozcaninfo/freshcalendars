@@ -84,7 +84,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [starbucks-holiday-menu-2026-red-cup-day-date, holiday-menus-2026-every-chain-tracker, starbucks-christmas-day-2026-open-hours]
+related: [starbucks-holiday-menu-2026-red-cup-day-date, starbucks-christmas-day-2026-open-hours, dunkin-free-donut-friday-december-11-2026]
 downloads:
   - group: "Starbucks December 2026 Drinks and Bearista Cup Dates printables"
     title: "Starbucks December 2026 Drinks and Bearista Cup Dates"
