@@ -685,6 +685,26 @@
    "note": "40 moved in, 9 new (second run of Dec. 9)"
   },
   {
+   "cat": "new-year-2027-party-supplies",
+   "status": "open",
+   "test": "wave-2",
+   "want": 25,
+   "min_price": 8,
+   "belongs": "party decorations and kits printed with 2027 for New Year's Eve; no delivery promises",
+   "must": "2027",
+   "queries": [
+    "2027 new years eve party decorations",
+    "happy new year 2027 balloons banner kit",
+    "2027 new years eve photo booth props glasses"
+   ],
+   "new": {
+    "title": "New Year's Eve 2027 Party Supplies",
+    "parent_id": 206,
+    "subtitle": "New Year's Eve party supplies marked 2027, compared by pieces in the kit, colors and sizes from each listing.",
+    "meta_title": "New Year's Eve 2027 Party Supplies"
+   }
+  },
+  {
    "cat": "moon-phase-calendars",
    "status": "open",
    "test": "wave-2",
@@ -783,26 +803,6 @@
     "parent_id": 18,
     "subtitle": "Baby first-year calendars and monthly milestone markers, compared by pieces, months covered and material.",
     "meta_title": "Baby Milestone Cards and Calendars"
-   }
-  },
-  {
-   "cat": "new-year-2027-party-supplies",
-   "status": "open",
-   "test": "wave-2",
-   "want": 25,
-   "min_price": 8,
-   "belongs": "party decorations and kits printed with 2027 for New Year's Eve; no delivery promises",
-   "must": "2027",
-   "queries": [
-    "2027 new years eve party decorations",
-    "happy new year 2027 balloons banner kit",
-    "2027 new years eve photo booth props glasses"
-   ],
-   "new": {
-    "title": "New Year's Eve 2027 Party Supplies",
-    "parent_id": 206,
-    "subtitle": "New Year's Eve party supplies marked 2027, compared by pieces in the kit, colors and sizes from each listing.",
-    "meta_title": "New Year's Eve 2027 Party Supplies"
    }
   },
   {
