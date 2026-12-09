@@ -599,6 +599,134 @@
     "subtitle": "Pocket planners for 2027, compared by size in inches, layout and months covered from each listing.",
     "meta_title": "Pocket Planners for 2027"
    }
+  },
+  {
+   "cat": "undated-hourly-planners",
+   "status": "open",
+   "from": "hourly-planners",
+   "want": 30,
+   "min_price": 15,
+   "belongs": "undated planners with hourly or half-hour time slots (the buyer fills in the dates)",
+   "must": "(?=.*undated)(?=.*(hourly|hour|time slot|appointment|schedule))",
+   "queries": [
+    "undated hourly planner",
+    "undated daily planner hourly schedule",
+    "undated appointment book hourly"
+   ],
+   "new": {
+    "title": "Undated Hourly Planners",
+    "parent_id": 1,
+    "subtitle": "Undated planners with hourly time slots, compared by hours covered, slot length and page size from each listing.",
+    "meta_title": "Undated Hourly Planners"
+   },
+   "added": "2026-12-09",
+   "must_title": "undated"
+  },
+  {
+   "cat": "letter-size-hourly-planners",
+   "status": "open",
+   "from": "hourly-planners",
+   "want": 30,
+   "min_price": 15,
+   "belongs": "hourly planners and appointment books of 8.5 x 11 inches",
+   "must": "8\\.5\\s?(\\\"|''|in(ch)?)?\\s?x\\s?11",
+   "queries": [
+    "2027 hourly planner 8.5 x 11",
+    "2027 appointment book 8.5 x 11 hourly",
+    "large hourly planner 2027 letter size"
+   ],
+   "new": {
+    "title": "Letter-Size Hourly Planners, 8.5 x 11",
+    "parent_id": 1,
+    "subtitle": "Hourly planners of 8.5 x 11 inches, compared by hours covered, slot length and binding from each listing.",
+    "meta_title": "Letter-Size Hourly Planners, 8.5 x 11"
+   },
+   "added": "2026-12-09"
+  },
+  {
+   "cat": "undated-daily-planners",
+   "status": "open",
+   "from": "daily-planners",
+   "want": 30,
+   "min_price": 15,
+   "belongs": "undated daily planners: one day per page or spread, the buyer fills in the dates",
+   "must": "(?=.*undated)(?=.*(daily|day))",
+   "queries": [
+    "undated daily planner",
+    "undated daily planner to do list notebook",
+    "undated day planner one page per day"
+   ],
+   "new": {
+    "title": "Undated Daily Planners",
+    "parent_id": 1,
+    "subtitle": "Undated daily planners, compared by days covered, page size and page layout from each listing.",
+    "meta_title": "Undated Daily Planners"
+   },
+   "added": "2026-12-09",
+   "must_title": "undated"
+  },
+  {
+   "cat": "a5-daily-planners",
+   "status": "open",
+   "from": "daily-planners",
+   "want": 30,
+   "min_price": 15,
+   "belongs": "daily planners sold as A5 or about 5.8 x 8.3 inches",
+   "must": "\\bA5\\b|5\\.[5-9]\\s?\\\"?\\s?x\\s?8\\.[2-5]",
+   "queries": [
+    "2027 daily planner A5",
+    "A5 daily planner 2027 one page per day",
+    "undated daily planner A5 hardcover"
+   ],
+   "new": {
+    "title": "A5 Daily Planners",
+    "parent_id": 1,
+    "subtitle": "Daily planners in A5 size, compared by days covered, layout and paper from each listing.",
+    "meta_title": "A5 Daily Planners"
+   },
+   "added": "2026-12-09"
+  },
+  {
+   "cat": "18-month-planners",
+   "status": "open",
+   "from": "weekly-planners",
+   "want": 30,
+   "min_price": 15,
+   "belongs": "planners whose listing states 18 months, for example January 2027 to June 2028",
+   "must": "18[- ]?months?",
+   "queries": [
+    "18 month planner 2027-2028",
+    "2027-2028 planner January 2027 June 2028 weekly monthly",
+    "18 month weekly planner 2027"
+   ],
+   "new": {
+    "title": "18-Month Planners, 2027 to 2028",
+    "parent_id": 1,
+    "subtitle": "Planners that cover 18 months, compared by start month, layout and page size from each listing.",
+    "meta_title": "18-Month Planners, 2027 to 2028"
+   },
+   "added": "2026-12-09"
+  },
+  {
+   "cat": "b5-weekly-planners",
+   "status": "open",
+   "from": "weekly-planners",
+   "want": 30,
+   "min_price": 15,
+   "belongs": "weekly planners sold as B5 or about 7 x 10 inches",
+   "must": "\\bB5\\b|\\b7(\\.\\d)?\\s?(\\\"|''|in(ch)?)?\\s?x\\s?10\\b",
+   "queries": [
+    "2027 weekly planner 7 x 10",
+    "2027 planner B5 weekly monthly",
+    "2027 weekly planner medium 7x10 spiral"
+   ],
+   "new": {
+    "title": "B5 Weekly Planners, 7 x 10",
+    "parent_id": 1,
+    "subtitle": "Weekly planners of about 7 x 10 inches, compared by layout, binding and months covered from each listing.",
+    "meta_title": "B5 Weekly Planners, 7 x 10"
+   },
+   "added": "2026-12-09"
   }
  ],
  "push": "Christmas push Dec. 8 to 25, 2026: four cells a day (shop/ROUTINES.md)",
