@@ -1,9 +1,9 @@
 ---
-title: "Heisman Trophy 2026 Ceremony: Saturday, Dec. 12, Ballots Due Dec. 7"
-description: "The 2026 Heisman ceremony is Saturday, Dec. 12. Ballots are due Monday, Dec. 7 at 5 p.m. ET, with the deadline in four U.S. time zones and a printable."
+title: "Heisman Trophy 2026 Ceremony: Saturday, Dec. 12, 7 p.m. ET on ABC"
+description: "The Heisman Trophy ceremony is Saturday, Dec. 12 at 7 p.m. ET on ABC. Four finalists were named Dec. 7: Smith, Dampier, Lopez and Mensah. Printable inside."
 type: news
 publishedAt: "2026-10-28T18:00:00-04:00"
-updatedAt: "2026-11-30T05:20:00-05:00"
+updatedAt: "2026-12-09T05:22:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["Heisman Trophy 2026 date", "Heisman ceremony 2026", "Heisman finalists 2026", "Heisman voting deadline"]
@@ -19,22 +19,34 @@ hero:
     author: "Wisconsin Athletics"
     authorUrl: "https://www.flickr.com/people/201335339@N02"
 summary:
-  - "The Heisman Trophy Trust lists ballots going out Thursday, Dec. 3, 2026, and the voting deadline and finalist announcement on Monday, Dec. 7."
-  - "Ballots are due by 5 p.m. Eastern Time (ET) on Dec. 7, which is 4 p.m. Central, 3 p.m. Mountain and 2 p.m. Pacific by our conversion."
-  - "The winner is announced at the televised Heisman ceremony on Saturday, Dec. 12, 2026, on the American Broadcasting Company (ABC), according to heisman.com. It starts at 7 p.m. ET (4 p.m. PT) from The Appel Room at Jazz at Lincoln Center in New York."
+  - "Four finalists were announced Monday, Dec. 7, 2026: Jeremiah Smith (Ohio State), Devon Dampier (Utah), Gio Lopez (Wake Forest) and Darian Mensah (Miami), according to Sports Illustrated (SI) and Yahoo Sports."
+  - "Ballots were due by 5 p.m. Eastern Time (ET) on Dec. 7, according to the Heisman Trophy Trust's balloting page."
+  - "The winner is announced at the televised Heisman ceremony on Saturday, Dec. 12, 2026, on the American Broadcasting Company (ABC) at 7 p.m. ET (4 p.m. PT), according to Yahoo Sports, SI and Atlanta's Channel 2 Action News. Heisman.com places it at The Appel Room at Jazz at Lincoln Center in New York."
   - "A free printable on this page lists the dates to mark."
 faq:
   - q: "When is the 2026 Heisman Trophy ceremony?"
-    a: "Saturday, Dec. 12, 2026, on ABC at 7 p.m. ET (4 p.m. PT) from The Appel Room at Jazz at Lincoln Center in New York, according to heisman.com. It is part of Heisman Weekend, Dec. 11-13. The 2025 ceremony was Saturday, Dec. 13, at 7 p.m. ET."
+    a: "Saturday, Dec. 12, 2026, on ABC at 7 p.m. ET (4 p.m. PT), according to Yahoo Sports, SI and Channel 2 Action News. Heisman.com lists The Appel Room at Jazz at Lincoln Center in New York as the venue. It is part of Heisman Weekend, Dec. 11-13. The 2025 ceremony was Saturday, Dec. 13, at 7 p.m. ET."
   - q: "When are the 2026 Heisman finalists announced?"
-    a: "Live during ESPN's Monday Night Countdown on Monday, Dec. 7, 2026, according to heisman.com. The exact time is not yet announced. ESPN announces the finalists each year under its rights agreement with the Heisman Trophy Trust."
+    a: "They were announced on ESPN on Monday, Dec. 7, 2026, according to Yahoo Sports: Jeremiah Smith (Ohio State), Devon Dampier (Utah), Gio Lopez (Wake Forest) and Darian Mensah (Miami). The clock time of the segment is not yet announced."
   - q: "When is the Heisman voting deadline in 2026?"
-    a: "Ballots are due by 5 p.m. Eastern Time (ET) on Monday, Dec. 7, 2026, according to the Heisman balloting page."
+    a: "Ballots were due by 5 p.m. Eastern Time (ET) on Monday, Dec. 7, 2026, according to the Heisman balloting page. The deadline has passed."
   - q: "Who votes for the Heisman Trophy?"
     a: "The Heisman balloting page lists 145 media votes per section, 870 in all. Every living Heisman winner votes (60 at present), and the public Heisman Fan Vote counts as one more vote."
   - q: "Who won the Heisman Trophy in 2025?"
     a: "Indiana quarterback Fernando Mendoza won with 2,362 points, according to heisman.com. The 2025 finalists were Jeremiyah Love of Notre Dame, Mendoza, Diego Pavia of Vanderbilt and Julian Sayin of Ohio State."
 sources:
+  - title: "College Football's 2026 Heisman Trophy Finalists Revealed: When Is the 2026 Ceremony?"
+    url: "https://www.si.com/fannation/college/cfb-hq/news/college-football-s-2026-heisman-trophy-finalists-revealed-when-is-the-2026-ceremony"
+    publisher: "Sports Illustrated"
+    date: "2026-12-07"
+  - title: "Heisman Trophy finalists: Jeremiah Smith was a given. Here's who is joining him in NYC"
+    url: "https://sports.yahoo.com/college-football/articles/heisman-trophy-finalists-jeremiah-smith-235437342.html"
+    publisher: "Yahoo Sports"
+    date: "2026-12-07"
+  - title: "Heisman Trophy finalists announced"
+    url: "https://www.wsbtv.com/news/trending/heisman-trophy-finalists-announced/QVTUYP7TZVDVFJKPRAEXT6ODAY/"
+    publisher: "Channel 2 Action News, Atlanta"
+    date: "2026-12-08"
   - title: "The Heisman Trophy: key dates"
     url: "https://www.heisman.com/"
     publisher: "Heisman Trophy Trust"
@@ -80,18 +92,18 @@ assets:
     group: heisman-2026
     title: "Heisman Trophy 2026 Timeline, Dec. 3 to Dec. 12"
     subtitle: "Ballots, voting deadline, finalists and ceremony"
-    note: "Source: Heisman Trophy Trust (heisman.com key dates and balloting page). Time zone conversions by Fresh Calendars."
+    note: "Source: Heisman Trophy Trust (heisman.com), Yahoo Sports and SI for finalists. Time zone conversions by Fresh Calendars."
     description: "One-page printable timeline of the 2026 Heisman Trophy dates: ballots out Dec. 3, voting deadline and finalists Dec. 7, ceremony Dec. 12."
     alt: "Printable Heisman Trophy 2026 timeline listing ballots, voting deadline, finalists and ceremony dates"
     data:
       pick: false
       layout: table
       events:
-        - { date: "2026-12-03", time: tba, title: "Heisman ballots distributed", src: 1 }
-        - { start: "2026-12-05T17:00-05:00", title: "Online voting website opens", src: 2 }
-        - { start: "2026-12-07T17:00-05:00", title: "Voting deadline: ballots due", src: 2 }
-        - { date: "2026-12-07", time: tba, title: "Finalists announced", detail: "live on ESPN's Monday Night Countdown", src: 3 }
-        - { start: "2026-12-12T19:00-05:00", title: "Winner announced at the Heisman ceremony", channel: "ABC", detail: "The Appel Room, Jazz at Lincoln Center", src: 3 }
+        - { date: "2026-12-03", time: tba, title: "Heisman ballots distributed", src: 4 }
+        - { start: "2026-12-05T17:00-05:00", title: "Online voting website opens", src: 5 }
+        - { start: "2026-12-07T17:00-05:00", title: "Voting deadline: ballots due", src: 5 }
+        - { date: "2026-12-07", time: tba, title: "Finalists announced on ESPN", detail: "Smith, Dampier, Lopez, Mensah", src: 2 }
+        - { start: "2026-12-12T19:00-05:00", title: "Winner announced at the Heisman ceremony", channel: "ABC", detail: "The Appel Room, Jazz at Lincoln Center", src: 6 }
 draft: false
 downloads:
   - group: "Heisman Trophy 2026 Timeline printables"
@@ -104,7 +116,7 @@ downloads:
     pages: 1
 ---
 
-The 2026 Heisman Trophy winner is announced at the Heisman ceremony on Saturday, Dec. 12, 2026, according to the key dates on heisman.com, the website of the Heisman Trophy Trust. Ballots are due Monday, Dec. 7, by 5 p.m. Eastern Time (ET), and the finalists are announced live during ESPN's Monday Night Countdown. The ceremony starts at 7 p.m. ET on ABC. A free printable timeline with all the dates is below.
+The 2026 Heisman Trophy winner is announced Saturday, Dec. 12, 2026, at 7 p.m. Eastern Time (ET) on ABC, according to Yahoo Sports, Sports Illustrated (SI) and Atlanta's Channel 2 Action News. The four finalists were announced Monday, Dec. 7, after ballots closed at 5 p.m. ET. The Heisman Trophy Trust lists the dates on heisman.com. A free printable timeline with all the dates is below.
 
 ## What are the 2026 Heisman Trophy dates?
 
@@ -115,8 +127,8 @@ The Heisman Trophy Trust lists five dates for the 2026 award. We checked the wee
 | Thursday, Dec. 3, 2026 | Heisman ballots distributed | heisman.com key dates |
 | Saturday, Dec. 5, 2026 | Online voting website opens at 5 p.m. ET | heisman.com balloting page |
 | Monday, Dec. 7, 2026 | Voting deadline: ballots due by 5 p.m. ET | heisman.com key dates and balloting page |
-| Monday, Dec. 7, 2026 | Finalists announced live during ESPN's Monday Night Countdown; exact time not yet announced | heisman.com media credentials page |
-| Saturday, Dec. 12, 2026 | Winner announced at the Heisman ceremony, 7 p.m. ET on ABC | heisman.com media credentials page |
+| Monday, Dec. 7, 2026 | Finalists announced on ESPN: Smith, Dampier, Lopez, Mensah; clock time not yet announced | Yahoo Sports, SI |
+| Saturday, Dec. 12, 2026 | Winner announced at the Heisman ceremony, 7 p.m. ET on ABC | Yahoo Sports, SI, Channel 2 Action News |
 
 Voters have four days between the day ballots go out and the deadline, a count from the dates above. Put the dates on your own sheet with the [December 2026 printable calendar](/december-calendars.html), or use the Heisman printable on this page.
 
@@ -124,9 +136,9 @@ Voters have four days between the day ballots go out and the deadline, a count f
 
 ## What time is the Heisman voting deadline in each time zone?
 
-The Heisman balloting page says ballots are due by 5 p.m. on Monday, Dec. 7. The page writes the zone as "EST"; we treat it as Eastern Time. By our conversion:
+The Heisman balloting page said ballots were due by 5 p.m. on Monday, Dec. 7. The page writes the zone as "EST"; we treat it as Eastern Time. By our conversion:
 
-| Zone | Deadline on Mon., Dec. 7 |
+| Zone | Deadline on Mon., Dec. 7 (now passed) |
 |---|---|
 | Eastern | 5 p.m. |
 | Central | 4 p.m. |
@@ -135,13 +147,22 @@ The Heisman balloting page says ballots are due by 5 p.m. on Monday, Dec. 7. The
 | Alaska | 1 p.m. |
 | Hawaii | noon |
 
-## When will the Heisman finalists be announced?
+## Who are the 2026 Heisman Trophy finalists?
 
-The Heisman media credentials page says the 2026 finalists are announced live during ESPN's Monday Night Countdown on Monday, Dec. 7. The exact time is not yet announced. In a December 2025 press release, ESPN said it continues to exclusively announce the finalists each year under a multi-year agreement with the Heisman Trophy Trust.
+Yahoo Sports reported that the announcement was made Monday, Dec. 7, on ESPN, and SI listed the four finalists. The clock time of the segment is not yet announced.
+
+| Finalist | Position | School |
+|---|---|---|
+| Jeremiah Smith | Wide receiver | Ohio State |
+| Devon Dampier | Quarterback | Utah |
+| Gio Lopez | Quarterback | Wake Forest |
+| Darian Mensah | Quarterback | Miami |
+
+The heisman.com pages we read earlier listed the segment on ESPN's Monday Night Countdown. In a December 2025 press release, ESPN said it continues to exclusively announce the finalists each year under a multi-year agreement with the Heisman Trophy Trust.
 
 ## What time and channel is the 2026 ceremony?
 
-The ceremony starts at 7 p.m. ET (4 p.m. PT) on ABC. Heisman.com says the winner is announced live "from The Appel Room at Jazz at Lincoln Center." The Heisman Trophy Trust's balloting page lists "the announcement of the 2026 Heisman Trophy Winner via the televised Heisman Ceremony on ABC" for Saturday, Dec. 12, and marks it a private event. An October 20, 2026, release about hospitality packages also refers to "the televised Heisman Trophy Ceremony presented by Nissan."
+The ceremony starts at 7 p.m. ET (4 p.m. PT) on ABC, according to Yahoo Sports, SI and Channel 2 Action News, which agree on the date, time and network. Heisman.com says the winner is announced live "from The Appel Room at Jazz at Lincoln Center." The Heisman Trophy Trust's balloting page lists "the announcement of the 2026 Heisman Trophy Winner via the televised Heisman Ceremony on ABC" for Saturday, Dec. 12, and marks it a private event. An October 20, 2026, release about hospitality packages also refers to "the televised Heisman Trophy Ceremony presented by Nissan."
 
 Heisman Weekend runs Dec. 11-13, 2026, in New York City, with events at Jazz at Lincoln Center. Times for Heisman Live and the Heisman Club Celebration are not yet announced. Heisman Live is Friday evening, Dec. 11. The Heisman Red Carpet and the televised ceremony are Saturday, Dec. 12, with seating for the live ceremony in the Appel Room. The Heisman Club Celebration is Sunday, Dec. 13.
 
@@ -168,4 +189,4 @@ The Heisman balloting page lists 145 media votes per section, 870 media votes in
 
 ## What should you check before Dec. 12?
 
-The finalists list and the exact time of the finalists segment on Dec. 7 are the open items. The Heisman Fan Vote leaderboard is updated every Friday at 12:00 p.m. ET, according to the balloting page. The Heisman Trophy Trust and ESPN are the sources to watch, and we will update this story when they publish. For other college football dates in December, see our stories on the [College Football Playoff schedule](/news/college-football-playoff-rankings-2026-schedule-dates-times/) and the [Army-Navy Game](/news/army-navy-game-2026-date-kickoff-time-metlife-stadium-tv/). A [printable weekly calendar](/printable-weekly-calendar.html) helps if you plan a watch party around the broadcast.
+The open items are the clock time of the Dec. 7 finalists segment, the Heisman Live and Heisman Club Celebration times and an official ESPN release for 2026. The Heisman Fan Vote leaderboard is updated every Friday at 12:00 p.m. ET, according to the balloting page. The Heisman Trophy Trust and ESPN are the sources to watch, and we will update this story when they publish. For other college football dates in December, see our stories on the [College Football Playoff schedule](/news/college-football-playoff-rankings-2026-schedule-dates-times/) and the [Army-Navy Game](/news/army-navy-game-2026-date-kickoff-time-metlife-stadium-tv/). A [printable weekly calendar](/printable-weekly-calendar.html) helps if you plan a watch party around the broadcast.
