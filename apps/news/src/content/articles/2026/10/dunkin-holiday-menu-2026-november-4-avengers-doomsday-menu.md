@@ -3,7 +3,7 @@ title: "Dunkin' Holiday Menu 2026 Starts Nov. 4, Two Days After Caribou"
 description: "Dunkin' holiday menu 2026 started Wednesday, Nov. 4, with the Avengers: Doomsday menu. Four Marvel restaurant takeovers open Nov. 17-18. Start dates by chain."
 type: news
 publishedAt: "2026-10-29T15:52:00-04:00"
-updatedAt: "2026-11-14T17:09:00-05:00"
+updatedAt: "2026-12-09T03:20:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["Dunkin holiday menu 2026", "Dunkin Avengers Doomsday menu", "Dunkin November 4 2026", "when does Dunkin holiday menu come out"]
@@ -55,9 +55,9 @@ hero:
     author: "Liz DeCoster"
 summary:
   - "Dunkin' started its 2026 holiday season and its Avengers: Doomsday menu on Wednesday, Nov. 4, 2026, at participating U.S. restaurants, per Dunkin' releases dated Oct. 6, Oct. 28 and Nov. 4."
-  - "The Marvel Studios menu has six drinks, two donuts, two MUNCHKINS treats and a Doctor Doom 25-Count MUNCHKINS Tin for $14.99, while supplies last."
+  - "The Marvel Studios menu has six drinks, two donuts, two MUNCHKINS treats and a Doctor Doom 25-Count MUNCHKINS Tin for $14.99, while supplies last. Four Doomsday-themed Dunkin' restaurants opened Nov. 17 in Los Angeles and Chicago and Nov. 18 in New York City and Boston, staying through early December."
   - "Caribou Coffee said its holiday lineup started Monday, Nov. 2, two days before Dunkin'; Starbucks set Thursday, Nov. 5 for its holiday menu."
-  - "Four Doomsday-themed Dunkin' restaurants open Nov. 17 in Los Angeles and Chicago and Nov. 18 in New York City and Boston, staying through early December. Dunkin' has not listed its full holiday drink menu in the release we read."
+  - "On Dec. 2, 2026, Dunkin' added Sugar Cookie lattes, a returning Peppermint Mocha Signature Latte and a $6 Meal Deal through Dec. 31, plus Play-Doh items from Dec. 7 and Dunkin' Rewards offers through Dec. 24."
 faq:
   - q: "When did the Dunkin' holiday menu come out in 2026?"
     a: "Wednesday, Nov. 4, 2026. Dunkin' said its holiday cups and its donut and MUNCHKINS boxes with the new Donutcracker design appear nationwide beginning Nov. 4 (Dunkin' release, Oct. 28, 2026)."
@@ -68,10 +68,16 @@ faq:
   - q: "How much is the Doctor Doom MUNCHKINS Tin?"
     a: "$14.99 with any 25-count MUNCHKINS purchase, at participating restaurants while supplies last, per Dunkin'. Availability and quantities may vary by restaurant."
   - q: "Which holiday drinks is Dunkin' bringing back in 2026?"
-    a: "The headline of Dunkin's Oct. 28 release says Cookie Butter and Toasted White Chocolate return. The page we read did not include the full holiday drink list, so we are not naming individual drinks."
+    a: "Dunkin' named its holiday drinks in a Dec. 2, 2026 release: Sugar Cookie Cloud Latte, Sugar Cookie Milk Latte, Raspberry Sugar Cookie Cloud Latte, Sugar Cookie Matcha and the Peppermint Mocha Signature Latte, hot or iced, plus the new Peppermint Mocha Cloud Latte and Peppermint Mocha Coffee Chiller. The headline of the Oct. 28 release says Cookie Butter and Toasted White Chocolate return, but the drink list in that release is not confirmed here."
+  - q: "What are Dunkin's Rewards offers in December 2026?"
+    a: "Dunkin' listed dated offers for Rewards members from Dec. 3 to Dec. 24, 2026, one per member, such as a free classic donut with any beverage on Dec. 11 and a free donut with any beverage on Dec. 21 (Dunkin' release, Dec. 2, 2026)."
   - q: "When does the Avengers: Doomsday movie come out?"
     a: "Marvel Studios' Avengers: Doomsday releases in theaters Friday, Dec. 18, 2026, according to the Dunkin' release."
 sources:
+  - title: "Dunkin'® Sweetens Holiday Traditions with New Seasonal Menu and a Play-Doh® Collaboration"
+    url: "https://news.dunkindonuts.com/news/dunkin-new-holiday-menu-and-play-doh-collection-december-2026"
+    publisher: "Dunkin'"
+    date: "2026-12-02"
   - title: "Dunkin' Unwraps the Holidays with the Debut of the Donutcracker and the Return of Cookie Butter and Toasted White Chocolate"
     url: "https://news.dunkindonuts.com/news/dunkin-unwraps-the-holidays-with-the-debut-of-the-donutcracker-and-the-return-of-cookie-butter-and-toasted-white-chocolate"
     publisher: "Dunkin'"
@@ -132,7 +138,34 @@ draft: false
 
 Wednesday, Nov. 4. In its Oct. 28, 2026 release, Dunkin' says it is "unveiling its 2026 holiday season this November with the debut of its very own Donutcracker, a playful new design appearing across holiday cups, donut and Munchkins boxes nationwide beginning Nov. 4."
 
-The release headline says Cookie Butter and Toasted White Chocolate return. The page we read showed only the headline and first paragraph, so the full holiday drink list is not confirmed here, and we are not naming individual drinks. We will add them if Dunkin' publishes the list.
+The release headline says Cookie Butter and Toasted White Chocolate return. The page we read showed only the headline and first paragraph, so the drink list from that release is not confirmed here. Dunkin' named its holiday drinks in a later release on Dec. 2, 2026, covered below.
+
+## What did Dunkin' add on Dec. 2, 2026?
+
+Dunkin' released a seasonal menu nationwide on Wednesday, Dec. 2, 2026, in a newsroom release that day. It gave no end dates for the items. The release does not mention the Avengers: Doomsday items.
+
+- **Drinks:** Sugar Cookie Cloud Latte, Sugar Cookie Milk Latte, Raspberry Sugar Cookie Cloud Latte and Sugar Cookie Matcha (the Sugar Cookie Milk is made with real cookies). The Peppermint Mocha Signature Latte returned, hot or iced, with a new Peppermint Mocha Cloud Latte and Peppermint Mocha Coffee Chiller.
+- **Donuts and Munchkins:** Sugar Cookie Munchkins (Buttermilk Munchkins in sugar cookie crumbles), a Cookies N' Creme Donut, holiday sprinkles on Vanilla, Chocolate and Strawberry Frosted donuts, and Chocolate Cake Munchkins.
+- **$6 Meal Deal:** a Bacon, Egg and Cheese Sandwich, hash browns and a medium hot or iced coffee for $6, for a limited time through the end of the year (Thursday, Dec. 31, 2026). Participation may vary.
+- **Play-Doh collection, with Hasbro:** from Monday, Dec. 7, while supplies last. The Munchkins Bucket is $10.99 in store with a 10-count assorted Munchkins purchase. The Tumbler ($29.99) and Storage Tin ($22.99) are at participating locations. The Donut Play Set is $24.99, online only at DunkinRunsonMerch.com, from Dec. 7 at 10 a.m. ET.
+
+### Dunkin' Rewards offers, Dec. 3 to Dec. 24, 2026
+
+Dunkin' listed these for Dunkin' Rewards members, in the app unless noted, one per member. The Dec. 3, Dec. 4 and Dec. 7 start dates have passed.
+
+| Date | Day | Offer |
+|---|---|---|
+| Dec. 3 | Thursday | 4X points on espresso drinks |
+| Dec. 4 | Friday | Free classic donut with any beverage purchase |
+| Dec. 11 | Friday | Free classic donut with any beverage purchase |
+| Dec. 18 | Friday | Free Dunkin' tote with a half dozen donuts or more, while supplies last |
+| Dec. 20 | Sunday | 4X points on all beverages ordered ahead (activate in the app) |
+| Dec. 21 | Monday | One free donut with any beverage |
+| Dec. 22 | Tuesday | 3X points on a half dozen or more donuts or 25 or more Munchkins |
+| Dec. 23 | Wednesday | 100 bonus points on espresso drinks |
+| Dec. 24 | Thursday | 4X points on donuts and Munchkins |
+
+The free classic donut offers exclude fancies and specialty donuts, need to be in the same order as the drink, and do not apply with a Meal Deal drink. The Dec. 21 offer also excludes fancies and specialty donuts.
 
 ## Holiday menu start dates 2026, by chain
 
@@ -194,4 +227,4 @@ For the rest of the season, see our [Thanksgiving meal deals 2026](/news/thanksg
 
 ## How we keep this accurate
 
-Dates and items come from Dunkin's newsroom releases of Oct. 6, Oct. 28 and Nov. 4, 2026, rechecked on Nov. 14, 2026, and from Caribou Coffee's Oct. 13, 2026 release. Dutch Bros and Krispy Kreme rows were checked on their official pages on Nov. 5, 2026. If Dunkin' publishes its holiday drink list, this story will change with it.
+Dates and items come from Dunkin's newsroom releases of Oct. 6, Oct. 28 and Nov. 4, 2026, rechecked on Nov. 14, 2026, and from Caribou Coffee's Oct. 13, 2026 release. Dutch Bros and Krispy Kreme rows were checked on their official pages on Nov. 5, 2026. The Dec. 2 section comes from Dunkin's Dec. 2, 2026 release, rechecked on Dec. 9, 2026. The drink list from the Oct. 28 release is still unconfirmed.
