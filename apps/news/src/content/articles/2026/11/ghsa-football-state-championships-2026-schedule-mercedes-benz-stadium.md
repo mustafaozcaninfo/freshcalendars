@@ -3,7 +3,7 @@ title: "GHSA State Championship 2026: Dec. 15-16 Game Times by Class"
 description: "The Georgia High School Association (GHSA) plays its football finals Dec. 15-16 at Mercedes-Benz Stadium. All eight game times, flag Dec. 8, printable."
 type: news
 publishedAt: "2026-11-09T11:10:00-05:00"
-updatedAt: "2026-12-01T17:20:00-05:00"
+updatedAt: "2026-12-08T19:30:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["ghsa state championship 2026", "ghsa football championship schedule 2026", "ghsa state finals 2026 times", "ghsa flag football championship 2026"]
@@ -22,8 +22,8 @@ hero:
 summary:
   - "The Georgia High School Association (GHSA) lists its eight football state finals for Tuesday and Wednesday, Dec. 15-16, 2026, at Mercedes-Benz Stadium in Atlanta, four games a day."
   - "The first final is Class A at 10:30 a.m. ET on Dec. 15; the last is at 8 p.m. ET on Dec. 16."
-  - "The five flag football finals are a separate day, Tuesday, Dec. 8, from 11 a.m. to 7 p.m. ET at the same stadium."
-  - "Tickets are only on GoFan, and one ticket covers all of that day's games; no matchup is set yet."
+  - "The five flag football finals were a separate day, Tuesday, Dec. 8, from 11 a.m. to 7 p.m. ET at the same stadium."
+  - "Tickets are only on GoFan, and one ticket covers all of that day's games; GHSA now lists all eight matchups."
 faq:
   - q: "Where can fans watch the GHSA football state championships?"
     a: "GHSA says all finals are televised live on Georgia Public Broadcasting (GPB), with streaming at GPB.org, that all games are live on the National Federation of State High School Associations (NFHS) Network, and that select radio broadcasts air on the 680 The Fan family of stations."
@@ -39,7 +39,11 @@ sources:
   - title: "GHSA/Tommy Guillebeau Football State Championships Presented by Alfa Insurance"
     url: "https://www.ghsa.net/ghsa-football-state-championship"
     publisher: "Georgia High School Association"
-    date: "2026-12-01"
+    date: "2026-12-08"
+  - title: "2026-2027 Championship Brackets | GHSA.net"
+    url: "https://www.ghsa.net/2026-2027-championship-brackets"
+    publisher: "Georgia High School Association"
+    date: "2026-12-08"
   - title: "GHSA Championship Event Ticket Prices for 2026-2027"
     url: "https://www.ghsa.net/ghsa-championship-event-ticket-prices"
     publisher: "Georgia High School Association"
@@ -81,7 +85,7 @@ assets:
     group: ghsa-football-state-championships-2026
     title: "GHSA Football State Championships 2026 Game Schedule"
     subtitle: "Mercedes-Benz Stadium, Atlanta: flag Dec. 8, tackle Dec. 15-16"
-    note: "Source: Georgia High School Association, football state championship and flag football pages, read Nov. 14, 2026. Times are Eastern; Central and Pacific are computed by Fresh Calendars."
+    note: "Source: Georgia High School Association, football state championship and flag football pages, read Dec. 8, 2026. Times are Eastern; Central and Pacific are computed by Fresh Calendars."
     description: "Printable schedule of the eight GHSA football state finals on Dec. 15-16, 2026, and the five flag football finals on Dec. 8, with ET, CT and PT times."
     alt: "Printable schedule of the GHSA football and flag football state finals at Mercedes-Benz Stadium with Eastern, Central and Pacific times and blank lines for the teams"
     data:
@@ -93,17 +97,17 @@ assets:
         - { start: "2026-12-08T15:00-05:00", title: "Flag football Div 3", detail: "Mercedes-Benz Stadium", airing: eastern, src: 3, quote: ["December 8, 2026", "Div 3 3:00pm"] }
         - { start: "2026-12-08T17:00-05:00", title: "Flag football Div 4", detail: "Mercedes-Benz Stadium", airing: eastern, src: 3, quote: ["December 8, 2026", "Div 4 5:00pm"] }
         - { start: "2026-12-08T19:00-05:00", title: "Flag football Div 5", detail: "Mercedes-Benz Stadium", airing: eastern, src: 3, quote: ["December 8, 2026", "Div 5 7:00pm"] }
-        - { start: "2026-12-15T10:30-05:00", title: "Class A", detail: "Mercedes-Benz Stadium", channel: "GPB", airing: live, src: 1, quote: ["Tue. Dec 15", "10:30am A"] }
-        - { start: "2026-12-15T13:30-05:00", title: "Private", detail: "Mercedes-Benz Stadium", channel: "GPB", airing: live, src: 1, quote: ["Tue. Dec 15", "1:30pm Private"] }
-        - { start: "2026-12-15T17:00-05:00", title: "Class AAAA", detail: "Mercedes-Benz Stadium", channel: "GPB", airing: live, src: 1, quote: ["Tue. Dec 15", "5:00pm AAAA"] }
-        - { start: "2026-12-15T20:00-05:00", title: "Class AAAAAA", detail: "Mercedes-Benz Stadium", channel: "GPB", airing: live, src: 1, quote: ["Tue. Dec 15", "8:00pm AAAAAA"] }
-        - { start: "2026-12-16T10:30-05:00", title: "Class AA", detail: "Mercedes-Benz Stadium", channel: "GPB", airing: live, src: 1, quote: ["Wed. Dec 16", "10:30am AA"] }
-        - { start: "2026-12-16T13:30-05:00", title: "Class AAA", detail: "Mercedes-Benz Stadium", channel: "GPB", airing: live, src: 1, quote: ["Wed. Dec 16", "1:30pm AAA"] }
-        - { start: "2026-12-16T17:00-05:00", title: "Class AAAAA", detail: "Mercedes-Benz Stadium", channel: "GPB", airing: live, src: 1, quote: ["Wed. Dec 16", "5:00pm AAAAA"] }
-        - { start: "2026-12-16T20:00-05:00", title: "Class AAAAAAA", detail: "Mercedes-Benz Stadium", channel: "GPB", airing: live, src: 1, quote: ["Wed. Dec 16", "8:00pm AAAAAAA"] }
-      fill: { title: "Matchups once the playoffs are done", labels: ["Flag football matchups", "Tackle matchups", "Where I am watching"] }
+        - { start: "2026-12-15T10:30-05:00", title: "Class A: Bowdon vs Johnson County", detail: "Mercedes-Benz Stadium", channel: "GPB", airing: live, src: 1, quote: ["Tue. Dec 15", "10:30am A", "Bowdon vs Johnson County"] }
+        - { start: "2026-12-15T13:30-05:00", title: "Private: Prince Avenue Christian vs Holy Innocents'", detail: "Mercedes-Benz Stadium", channel: "GPB", airing: live, src: 1, quote: ["Tue. Dec 15", "1:30pm Private", "Prince Avenue Christian vs Holy Innocents'"] }
+        - { start: "2026-12-15T17:00-05:00", title: "Class AAAA: Sandy Creek vs Troup County", detail: "Mercedes-Benz Stadium", channel: "GPB", airing: live, src: 1, quote: ["Tue. Dec 15", "5:00pm AAAA", "Sandy Creek vs Troup County"] }
+        - { start: "2026-12-15T20:00-05:00", title: "Class AAAAAA: Thomas County Central vs Milton", detail: "Mercedes-Benz Stadium", channel: "GPB", airing: live, src: 1, quote: ["Tue. Dec 15", "8:00pm AAAAAA", "Thomas County Central vs Milton"] }
+        - { start: "2026-12-16T10:30-05:00", title: "Class AA: Heard County vs Bleckley County", detail: "Mercedes-Benz Stadium", channel: "GPB", airing: live, src: 1, quote: ["Wed. Dec 16", "10:30am AA", "Heard County vs Bleckley County"] }
+        - { start: "2026-12-16T13:30-05:00", title: "Class AAA: Appling County vs KIPP Atlanta Collegiate", detail: "Mercedes-Benz Stadium", channel: "GPB", airing: live, src: 1, quote: ["Wed. Dec 16", "1:30pm AAA", "Appling County vs KIPP Atlanta Collegiate"] }
+        - { start: "2026-12-16T17:00-05:00", title: "Class AAAAA: Marist vs Cartersville", detail: "Mercedes-Benz Stadium", channel: "GPB", airing: live, src: 1, quote: ["Wed. Dec 16", "5:00pm AAAAA", "Marist vs Cartersville"] }
+        - { start: "2026-12-16T20:00-05:00", title: "Class AAAAAAA: Buford vs Carrollton", detail: "Mercedes-Benz Stadium", channel: "GPB", airing: live, src: 1, quote: ["Wed. Dec 16", "8:00pm AAAAAAA", "Buford vs Carrollton"] }
+      fill: { title: "Flag football matchups and scores", labels: ["Flag football matchups", "Tackle scores", "Where I am watching"] }
       unconfirmed:
-        - { label: "Matchups in all 13 games", why: "not yet decided; the tackle playoffs began Nov. 13" }
+        - { label: "Flag football results", why: "GHSA's flag football page numbers are dated Dec. 4, before the Dec. 8 games" }
         - { label: "Gate times and parking prices", why: "not posted on GHSA's page" }
 downloads:
   - group: "GHSA Football State Championships 2026 Game Schedule printables"
@@ -117,22 +121,24 @@ downloads:
 draft: false
 ---
 
-**The Georgia High School Association (GHSA) plays its eight football state championship games on Tuesday and Wednesday, Dec. 15-16, 2026, at Mercedes-Benz Stadium in Atlanta, four games a day, according to its state championship page.** The first final is Class A at 10:30 a.m. ET on Dec. 15 and the last is at 8 p.m. ET on Dec. 16. The flag football finals are a separate day, Tuesday, Dec. 8, at the same stadium. No matchup is set yet.
+**The Georgia High School Association (GHSA) plays its eight football state championship games on Tuesday and Wednesday, Dec. 15-16, 2026, at Mercedes-Benz Stadium in Atlanta, four games a day, according to its state championship page.** The first final is Class A at 10:30 a.m. ET on Dec. 15 and the last is at 8 p.m. ET on Dec. 16. The flag football finals were a separate day, Tuesday, Dec. 8, at the same stadium. GHSA's state championship page lists all eight matchups.
+
+[Jump to the schedule](#ghsa-football-state-championship-schedule-2026) · [How to watch](#how-to-watch-the-ghsa-football-finals) · [Printable](#free-ghsa-state-finals-printable)
 
 ## GHSA football state championship schedule 2026
 
-GHSA prints the game times in Eastern Time without the word "kickoff". The Central Time (CT) and Pacific Time (PT) columns are our addition: one and three hours earlier. Class names are printed as GHSA prints them: A, AA, AAA, Private, Class 4A (AAAA), Class 5A (AAAAA), Class 6A (AAAAAA) and Class 7A (AAAAAAA), the number counting the letters. Both days are on a weekday, and Dec. 15 is a Tuesday.
+GHSA prints the matchups with no seeds or records, and the game times in Eastern Time without the word "kickoff". The Central Time (CT) and Pacific Time (PT) columns are our addition: one and three hours earlier. Class names are printed as GHSA prints them: A, AA, AAA, Private, Class 4A (AAAA), Class 5A (AAAAA), Class 6A (AAAAAA) and Class 7A (AAAAAAA), the number counting the letters. Both days are on a weekday, and Dec. 15 is a Tuesday. One Class AAA finalist is a Knowledge Is Power Program (KIPP) school, which GHSA prints as KIPP Atlanta Collegiate.
 
-| Day | Game time (ET) | CT | PT | Class |
-|---|---|---|---|---|
-| Tue., Dec. 15 | 10:30 a.m. | 9:30 a.m. | 7:30 a.m. | A |
-| Tue., Dec. 15 | 1:30 p.m. | 12:30 p.m. | 10:30 a.m. | Private |
-| Tue., Dec. 15 | 5 p.m. | 4 p.m. | 2 p.m. | AAAA |
-| Tue., Dec. 15 | 8 p.m. | 7 p.m. | 5 p.m. | AAAAAA |
-| Wed., Dec. 16 | 10:30 a.m. | 9:30 a.m. | 7:30 a.m. | AA |
-| Wed., Dec. 16 | 1:30 p.m. | 12:30 p.m. | 10:30 a.m. | AAA |
-| Wed., Dec. 16 | 5 p.m. | 4 p.m. | 2 p.m. | AAAAA |
-| Wed., Dec. 16 | 8 p.m. | 7 p.m. | 5 p.m. | AAAAAAA |
+| Day | Game time (ET) | CT | PT | Class | Matchup |
+|---|---|---|---|---|---|
+| Tue., Dec. 15 | 10:30 a.m. | 9:30 a.m. | 7:30 a.m. | [A](https://www.ghsa.net/2026-2027-ghsa-class-a-state-football-championship-bracket) | Bowdon vs Johnson County |
+| Tue., Dec. 15 | 1:30 p.m. | 12:30 p.m. | 10:30 a.m. | [Private](https://www.ghsa.net/2026-2027-ghsa-private-state-football-championship-bracket) | Prince Avenue Christian vs Holy Innocents' |
+| Tue., Dec. 15 | 5 p.m. | 4 p.m. | 2 p.m. | [AAAA](https://www.ghsa.net/2026-2027-ghsa-class-aaaa-state-football-championship-bracket) | Sandy Creek vs Troup County |
+| Tue., Dec. 15 | 8 p.m. | 7 p.m. | 5 p.m. | [AAAAAA](https://www.ghsa.net/2026-2027-ghsa-class-aaaaaa-state-football-championship-bracket) | Thomas County Central vs Milton |
+| Wed., Dec. 16 | 10:30 a.m. | 9:30 a.m. | 7:30 a.m. | [AA](https://www.ghsa.net/2026-2027-ghsa-class-aa-state-football-championship-bracket) | Heard County vs Bleckley County |
+| Wed., Dec. 16 | 1:30 p.m. | 12:30 p.m. | 10:30 a.m. | [AAA](https://www.ghsa.net/2026-2027-ghsa-class-aaa-state-football-championship-bracket) | Appling County vs KIPP Atlanta Collegiate |
+| Wed., Dec. 16 | 5 p.m. | 4 p.m. | 2 p.m. | [AAAAA](https://www.ghsa.net/2026-2027-ghsa-class-aaaaa-state-football-championship-bracket) | Marist vs Cartersville |
+| Wed., Dec. 16 | 8 p.m. | 7 p.m. | 5 p.m. | [AAAAAAA](https://www.ghsa.net/2026-2027-ghsa-class-aaaaaaa-state-football-championship-bracket) | Buford vs Carrollton |
 
 The event is titled the GHSA/Tommy Guillebeau Football State Championships Presented by Alfa Insurance.
 
@@ -148,7 +154,7 @@ GHSA's flag football page lists the "Flag Football State Championship Presented 
 | Div 4 | 5 p.m. | 4 p.m. | 2 p.m. |
 | Div 5 | 7 p.m. | 6 p.m. | 4 p.m. |
 
-GHSA's flag football page lists the flag road to Dec. 8: first and second rounds on Wednesday, Nov. 18, quarterfinals on Tuesday, Dec. 1 and semifinals on Thursday, Dec. 3. The Atlanta Journal-Constitution (AJC) reported on Nov. 16, 2026 that "The quarterfinals are scheduled for Dec. 1" and "the semifinals for Dec. 3". Semifinal matchups are not confirmed.
+GHSA's flag football page lists the flag road to Dec. 8: first and second rounds on Wednesday, Nov. 18, quarterfinals on Tuesday, Dec. 1 and semifinals on Thursday, Dec. 3. The Atlanta Journal-Constitution (AJC) reported on Nov. 16, 2026 that "The quarterfinals are scheduled for Dec. 1" and "the semifinals for Dec. 3". Flag football results are not confirmed.
 
 ## Why are the GHSA finals on two days in 2026?
 
@@ -174,7 +180,7 @@ GHSA says all finals will be televised live on Georgia Public Broadcasting (GPB)
 
 ## GHSA football playoff dates before the finals
 
-Per GHSA's football page, the tackle playoff rounds before Atlanta are below. The first round was played Friday, Nov. 13. Finals matchups are not yet decided.
+Per GHSA's football page, the tackle playoff rounds before Atlanta are below. The first round was played Friday, Nov. 13. The semifinals were played Friday, Dec. 4, and GHSA's championship page now lists the eight finals.
 
 | Round | Date |
 |---|---|
@@ -185,4 +191,4 @@ Per GHSA's football page, the tackle playoff rounds before Atlanta are below. Th
 
 ## Free GHSA state finals printable
 
-The printable lists all 13 games with ET, CT and PT times and blank lines for the matchups and scores. Mark the dates on the [December 2026 printable calendar](/december-calendars.html) and the playoff rounds on the [November 2026 printable calendar](/november-calendars.html). Other states' final dates are in our [state-by-state list of high school football championships](/news/high-school-football-state-championships-2026-dates-by-state/), Texas is in the [University Interscholastic League finals story](/news/uil-football-state-championships-2026-schedule-att-stadium/) and Michigan in the [Michigan High School Athletic Association finals story](/news/mhsaa-football-finals-2026-ford-field-schedule-kickoff-times/).
+The printable lists all 13 games with ET, CT and PT times, the eight tackle matchups and blank lines for the flag football matchups and scores. Mark the dates on the [December 2026 printable calendar](/december-calendars.html) and the playoff rounds on the [November 2026 printable calendar](/november-calendars.html). Other states' final dates are in our [state-by-state list of high school football championships](/news/high-school-football-state-championships-2026-dates-by-state/), Texas is in the [University Interscholastic League finals story](/news/uil-football-state-championships-2026-schedule-att-stadium/) and Michigan in the [Michigan High School Athletic Association finals story](/news/mhsaa-football-finals-2026-ford-field-schedule-kickoff-times/).

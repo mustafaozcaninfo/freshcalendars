@@ -3,7 +3,7 @@ title: "Nine Lessons and Carols 2026: 3 p.m. Dec. 24, Ballot Closed Nov. 16"
 description: "King's College, Cambridge holds Nine Lessons and Carols at 3 p.m. London time on Dec. 24, 2026, or 10 a.m. ET. The ballot closed Nov. 16; times for 12 places."
 type: news
 publishedAt: "2026-11-08T06:00:00-05:00"
-updatedAt: "2026-12-08T19:55:00-05:00"
+updatedAt: "2026-12-08T19:30:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["nine lessons and carols 2026", "kings college carols 2026 time", "nine lessons and carols ballot 2026", "kings college christmas eve service time"]
