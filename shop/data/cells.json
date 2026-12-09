@@ -798,7 +798,7 @@
   },
   {
    "cat": "baby-milestone-cards-and-calendars",
-   "status": "open",
+   "status": "live",
    "test": "wave-2",
    "want": 25,
    "min_price": 8,
@@ -815,7 +815,11 @@
     "parent_id": 18,
     "subtitle": "Baby first-year calendars and monthly milestone markers, compared by pieces, months covered and material.",
     "meta_title": "Baby Milestone Cards and Calendars"
-   }
+   },
+   "cid": 286,
+   "live": "2026-12-09",
+   "products": 26,
+   "note": "26 new (third run of Dec. 9): 12 blankets, 9 block, disc and sign sets, 5 first-year calendars"
   },
   {
    "cat": "chinese-calendars-2027",
