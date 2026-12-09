@@ -21,7 +21,7 @@ Set up Dec. 7, 2026 by the owner's order: the shop grows by products, in the fam
 
 1. Put back what is already written: hidden products that have their text and are in stock again, in a Grow family (no writing cost).
 2. Split what is live: categories over 60 in a Grow family, by a fact in the listings (moves, no writing).
-3. Write what is imported: hidden products without text, in stock, not a copy, in a Grow family.
+3. Clear what is imported and unwritten: a hidden product with no text and no visit, imported more than a day ago, is deleted (no URL of it was ever live). The next pick imports it again if it passes the filters, so nothing is lost and the pick stops counting it as "already in the shop".
 4. Guides of the three types that earn, in Grow families.
 5. New products, only in Grow families and in shapes that passed a test.
 6. Tests: one small category per new shape, at most twelve open at a time (Tests, below).
@@ -31,6 +31,8 @@ Set up Dec. 7, 2026 by the owner's order: the shop grows by products, in the fam
 **5. Learning is written down.** Each Monday Routine 5 adds dated lines to `shop/reports/learned.md`: what the week proved, what it disproved, and the rule that changed. A rule in this file changes only with a line there that gives the numbers. A session that finds this file and `learned.md` disagreeing fixes this file.
 
 **6. Channels.** ChatGPT and other assistants are the first channel and product pages are what they read; search engines are the second and are read weekly (Bing index, Search Console rows). When one channel falls 30% week on week, Routine 5 says so in the first line of `weekly.md` and no volume is added until the cause is named.
+
+**7. The hidden shelf holds three kinds only**, each with a record in `shop/data/state/`: pages cleaned for no visits (`pruned.json`, 301 to the category), written pages that are sold out (`stock-hidden.json`, 301, reopened when back in stock in a family that is not Clean), and the writers' rejects of the last seven days. Anything else hidden is cleared every Sunday by Routine 4: `python3 shop/tools/hidden_read.py`, then `python3 shop/tools/tidy_hidden.py` (report) and `--apply`. Deleting is allowed for one case only: a product that was never written and never visited (the owner's order of Dec. 9, 2026). A page that was ever live is hidden with a 301, never deleted. Hidden categories with no products that no open cell names are deleted in the same pass (edit `EMPTY_CATS` in the tool).
 
 ## Why these routines (the evidence, read Dec. 7, 2026)
 
