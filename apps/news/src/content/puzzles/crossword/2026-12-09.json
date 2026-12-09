@@ -1,0 +1,1152 @@
+{
+ "editor": "Will Shortz",
+ "publicationDate": "2026-12-09",
+ "constructors": [
+  "Steve Robinson"
+ ],
+ "width": 15,
+ "height": 15,
+ "cells": [
+  "A",
+  "C",
+  "H",
+  "E",
+  "S",
+  null,
+  "I",
+  "M",
+  "S",
+  null,
+  "P",
+  "A",
+  "B",
+  "S",
+  "T",
+  "C",
+  "R",
+  "E",
+  "T",
+  "E",
+  null,
+  "R",
+  "U",
+  "T",
+  null,
+  "T",
+  "R",
+  "I",
+  "T",
+  "E",
+  "C",
+  "U",
+  "D",
+  "D",
+  "L",
+  "Y",
+  "A",
+  "S",
+  "A",
+  "C",
+  "A",
+  "C",
+  "T",
+  "U",
+  "S",
+  "R",
+  "E",
+  "G",
+  null,
+  "L",
+  "A",
+  "T",
+  "I",
+  "N",
+  "A",
+  "S",
+  null,
+  "E",
+  "N",
+  "T",
+  "A",
+  "L",
+  "E",
+  "X",
+  null,
+  "N",
+  "E",
+  "C",
+  "K",
+  "S",
+  null,
+  "M",
+  "T",
+  "G",
+  "S",
+  null,
+  null,
+  null,
+  "M",
+  "A",
+  "N",
+  null,
+  null,
+  null,
+  "E",
+  "C",
+  "C",
+  "O",
+  null,
+  null,
+  "C",
+  "H",
+  "A",
+  "R",
+  "M",
+  "I",
+  "N",
+  "G",
+  "A",
+  "S",
+  "A",
+  "N",
+  "E",
+  "E",
+  "L",
+  "P",
+  "U",
+  "P",
+  "A",
+  "E",
+  null,
+  "A",
+  "M",
+  "Y",
+  null,
+  "N",
+  "E",
+  "A",
+  "T",
+  "O",
+  "A",
+  "B",
+  "A",
+  "D",
+  "B",
+  "A",
+  "N",
+  "A",
+  "N",
+  "A",
+  "W",
+  "I",
+  "T",
+  "H",
+  "A",
+  null,
+  null,
+  "R",
+  "I",
+  "A",
+  "N",
+  null,
+  null,
+  null,
+  "T",
+  "E",
+  "L",
+  null,
+  null,
+  null,
+  "A",
+  "L",
+  "T",
+  "O",
+  null,
+  "G",
+  "R",
+  "A",
+  "F",
+  "T",
+  null,
+  "L",
+  "O",
+  "G",
+  "S",
+  "G",
+  "Y",
+  "M",
+  null,
+  "P",
+  "R",
+  "A",
+  "I",
+  "R",
+  "I",
+  "E",
+  null,
+  "B",
+  "R",
+  "A",
+  "G",
+  "R",
+  "E",
+  "A",
+  "S",
+  "Y",
+  "B",
+  "L",
+  "A",
+  "C",
+  "K",
+  "P",
+  "E",
+  "E",
+  "L",
+  "R",
+  "I",
+  "N",
+  "G",
+  "S",
+  null,
+  "B",
+  "E",
+  "N",
+  null,
+  "E",
+  "S",
+  "S",
+  "E",
+  "S",
+  "O",
+  "C",
+  "T",
+  "E",
+  "T",
+  null,
+  "I",
+  "D",
+  "K",
+  null,
+  "S",
+  "I",
+  "E",
+  "N",
+  "A"
+ ],
+ "clues": [
+  {
+   "direction": "Across",
+   "label": "1",
+   "text": "Partner of pains",
+   "cells": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "6",
+   "text": "Some campus sports competitions, in brief",
+   "cells": [
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "9",
+   "text": "Colt 45 producer",
+   "cells": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "14",
+   "text": "Largest Greek island",
+   "cells": [
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "15",
+   "text": "Groove",
+   "cells": [
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "16",
+   "text": "Tired",
+   "cells": [
+    25,
+    26,
+    27,
+    28,
+    29
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "17",
+   "text": "Like the Grinch before Christmas, per Dr. Seuss",
+   "cells": [
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "20",
+   "text": "Bylaw, in brief",
+   "cells": [
+    45,
+    46,
+    47
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "21",
+   "text": "Many quinceañera guests",
+   "cells": [
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "22",
+   "text": "Otolaryngologist, for short",
+   "cells": [
+    57,
+    58,
+    59
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "23",
+   "text": "___ Ovechkin, longtime left wing for the Washington Capitals",
+   "cells": [
+    60,
+    61,
+    62,
+    63
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "25",
+   "text": "Guitar parts",
+   "cells": [
+    65,
+    66,
+    67,
+    68,
+    69
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "26",
+   "text": "One-on-ones, e.g.: Abbr.",
+   "cells": [
+    71,
+    72,
+    73,
+    74
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "27",
+   "text": "\"Oof!\"",
+   "cells": [
+    78,
+    79,
+    80
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "29",
+   "text": "Scandinavian shoe brand",
+   "cells": [
+    84,
+    85,
+    86,
+    87
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "31",
+   "text": "Like the Grinch before Christmas, per Dr. Seuss",
+   "cells": [
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "39",
+   "text": "Cocoon dwellers",
+   "cells": [
+    105,
+    106,
+    107,
+    108,
+    109
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "40",
+   "text": "Comedian Schumer",
+   "cells": [
+    111,
+    112,
+    113
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "41",
+   "text": "\"Cool!\"",
+   "cells": [
+    115,
+    116,
+    117,
+    118,
+    119
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "42",
+   "text": "With 61-Across, the Grinch before Christmas, per Dr. Seuss",
+   "cells": [
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "45",
+   "text": "Director Johnson",
+   "cells": [
+    137,
+    138,
+    139,
+    140
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "46",
+   "text": "___ Aviv",
+   "cells": [
+    144,
+    145,
+    146
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "47",
+   "text": "Chorus part",
+   "cells": [
+    150,
+    151,
+    152,
+    153
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "49",
+   "text": "Payola, e.g.",
+   "cells": [
+    155,
+    156,
+    157,
+    158,
+    159
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "53",
+   "text": "Fireplace fuel",
+   "cells": [
+    161,
+    162,
+    163,
+    164
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "57",
+   "text": "Sock hop locale",
+   "cells": [
+    165,
+    166,
+    167
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "58",
+   "text": "Pioneers' place",
+   "cells": [
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "60",
+   "text": "Article of attire that may have underwires",
+   "cells": [
+    177,
+    178,
+    179
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "61",
+   "text": "See 42-Across",
+   "cells": [
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "64",
+   "text": "Circus areas",
+   "cells": [
+    195,
+    196,
+    197,
+    198,
+    199
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "65",
+   "text": "___ Bernanke, former chair of the Federal Reserve",
+   "cells": [
+    201,
+    202,
+    203
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "66",
+   "text": "Some hook shapes",
+   "cells": [
+    205,
+    206,
+    207,
+    208,
+    209
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "67",
+   "text": "Santa's reindeer, e.g.",
+   "cells": [
+    210,
+    211,
+    212,
+    213,
+    214
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "68",
+   "text": "Texter's shrug",
+   "cells": [
+    216,
+    217,
+    218
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "69",
+   "text": "City south of Florence",
+   "cells": [
+    220,
+    221,
+    222,
+    223,
+    224
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "1",
+   "text": "Capital of Ghana",
+   "cells": [
+    0,
+    15,
+    30,
+    45,
+    60
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "2",
+   "text": "Grinchlike",
+   "cells": [
+    1,
+    16,
+    31,
+    46,
+    61
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "3",
+   "text": "Beat around the bush",
+   "cells": [
+    2,
+    17,
+    32,
+    47,
+    62
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "4",
+   "text": "Itinerary abbr.",
+   "cells": [
+    3,
+    18,
+    33
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "5",
+   "text": "Auction off",
+   "cells": [
+    4,
+    19,
+    34,
+    49
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "6",
+   "text": "Boiling mad",
+   "cells": [
+    6,
+    21,
+    36,
+    51,
+    66
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "7",
+   "text": "Carols, e.g.",
+   "cells": [
+    7,
+    22,
+    37,
+    52,
+    67
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "8",
+   "text": "Along with \"stink\" and \"stunk,\" word that famously describes this puzzle's subject",
+   "cells": [
+    8,
+    23,
+    38,
+    53,
+    68
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "9",
+   "text": "Orgs. whose bake sales raise dough",
+   "cells": [
+    10,
+    25,
+    40,
+    55
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "10",
+   "text": "Curve",
+   "cells": [
+    11,
+    26,
+    41
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "11",
+   "text": "Quick meal",
+   "cells": [
+    12,
+    27,
+    42,
+    57,
+    72,
+    87,
+    102,
+    117,
+    132
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "12",
+   "text": "Attacked by a jellyfish, say",
+   "cells": [
+    13,
+    28,
+    43,
+    58,
+    73
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "13",
+   "text": "Some lab work",
+   "cells": [
+    14,
+    29,
+    44,
+    59,
+    74
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "18",
+   "text": "One-named Greek-born pianist",
+   "cells": [
+    35,
+    50,
+    65,
+    80,
+    95
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "19",
+   "text": "Dative and accusative, in grammar",
+   "cells": [
+    39,
+    54,
+    69,
+    84,
+    99
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "24",
+   "text": "Broadcaster that merged with Sirius",
+   "cells": [
+    63,
+    78,
+    93,
+    108,
+    123,
+    138,
+    153
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "26",
+   "text": "Artist James ___ Whistler",
+   "cells": [
+    71,
+    86,
+    101,
+    116,
+    131,
+    146,
+    161
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "28",
+   "text": "Low life?",
+   "cells": [
+    79,
+    94,
+    109,
+    124,
+    139
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "30",
+   "text": "Eager kids' question",
+   "cells": [
+    85,
+    100,
+    115,
+    130,
+    145
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "31",
+   "text": "Number cruncher, for short",
+   "cells": [
+    90,
+    105,
+    120
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "32",
+   "text": "Airline's home base",
+   "cells": [
+    91,
+    106,
+    121
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "33",
+   "text": "1A, e.g.",
+   "cells": [
+    92,
+    107,
+    122,
+    137,
+    152,
+    167,
+    182,
+    197,
+    212
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "34",
+   "text": "Gram, by another name",
+   "cells": [
+    96,
+    111,
+    126
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "35",
+   "text": "\"Today\" rival, in brief",
+   "cells": [
+    97,
+    112,
+    127
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "36",
+   "text": "Writer Rand",
+   "cells": [
+    98,
+    113,
+    128
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "37",
+   "text": "Addis Ababa's land: Abbr.",
+   "cells": [
+    103,
+    118,
+    133
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "38",
+   "text": "Mauna ___",
+   "cells": [
+    104,
+    119,
+    134
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "43",
+   "text": "Furious",
+   "cells": [
+    125,
+    140,
+    155,
+    170,
+    185
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "44",
+   "text": "Web site, often",
+   "cells": [
+    129,
+    144,
+    159,
+    174,
+    189
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "47",
+   "text": "Confrontational, in slang",
+   "cells": [
+    150,
+    165,
+    180,
+    195,
+    210
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "48",
+   "text": "17-, 31- or 42-/61-Across, in \"You're a Mean One, Mr. Grinch\"",
+   "cells": [
+    151,
+    166,
+    181,
+    196,
+    211
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "50",
+   "text": "Synagogue V.I.P.",
+   "cells": [
+    156,
+    171,
+    186,
+    201,
+    216
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "51",
+   "text": "Had a bug",
+   "cells": [
+    157,
+    172,
+    187,
+    202,
+    217
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "52",
+   "text": "Open and direct",
+   "cells": [
+    158,
+    173,
+    188,
+    203,
+    218
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "54",
+   "text": "Corpulent",
+   "cells": [
+    162,
+    177,
+    192,
+    207,
+    222
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "55",
+   "text": "Grinchlike",
+   "cells": [
+    163,
+    178,
+    193,
+    208,
+    223
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "56",
+   "text": "Chip dip",
+   "cells": [
+    164,
+    179,
+    194,
+    209,
+    224
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "58",
+   "text": "\"Check this out!\"",
+   "cells": [
+    169,
+    184,
+    199,
+    214
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "59",
+   "text": "Barely gets, with \"out\"",
+   "cells": [
+    175,
+    190,
+    205,
+    220
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "62",
+   "text": "Gray, in a way",
+   "cells": [
+    183,
+    198,
+    213
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "63",
+   "text": "Chi's follower in the Greek alphabet",
+   "cells": [
+    191,
+    206,
+    221
+   ]
+  }
+ ]
+}
