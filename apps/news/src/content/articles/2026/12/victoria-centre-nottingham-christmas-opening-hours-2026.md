@@ -109,7 +109,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [bullring-christmas-opening-hours-2026, meadowhall-christmas-opening-hours-2026-boxing-day, trinity-leeds-christmas-opening-hours-2026]
+related: [bullring-christmas-opening-hours-2026, meadowhall-christmas-opening-hours-2026-boxing-day, derbion-christmas-opening-hours-2026]
 downloads:
   - group: "Victoria Centre Christmas Hours 2026-27 printables"
     title: "Victoria Centre Christmas Hours 2026-27"

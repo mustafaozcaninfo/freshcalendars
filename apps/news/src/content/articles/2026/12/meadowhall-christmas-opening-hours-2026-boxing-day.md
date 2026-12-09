@@ -105,7 +105,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/new-years-day/"
     label: "When is New Year's Day?"
-related: [uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, victoria-centre-nottingham-christmas-opening-hours-2026, trinity-leeds-christmas-opening-hours-2026]
+related: [uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, victoria-centre-nottingham-christmas-opening-hours-2026, derbion-christmas-opening-hours-2026]
 downloads:
   - group: "Meadowhall Christmas Hours 2026-27 printables"
     title: "Meadowhall Christmas Hours 2026-27: Dec. 24 to Jan. 2"
