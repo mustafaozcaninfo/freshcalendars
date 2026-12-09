@@ -20,6 +20,7 @@ else:
         page+=1
     json.dump(P,open(D+'live.json','w'))
 amap=json.load(open('.cache/shop/audit/asin-map.json')); label={}
+if os.path.exists('shop/data/state/asin-map.json'): amap.update(json.load(open('shop/data/state/asin-map.json')))   # batch.py move and post write the git copy
 for p in P:
     m=re.search(r'<!--fc-more-->.*?<h3>More (.*?)</h3>.*?/categories/([a-z0-9-]+)">See all',p['content'] or '',re.S)
     if m: p['cat']=m.group(2); label[p['cat']]=html.unescape(m.group(1))
