@@ -68,11 +68,11 @@ Before any swap, each word already has some tiles on the right squares. The coun
 | Column 3 | 1 | 4 |
 | Column 5 | 3 | 2 |
 
-Three words have three tiles home, two have two and Column 3 has one. That makes Column 3 the word to leave for later: it needs the most arrivals,. Waffle allows 15 swaps and the shortest route is 10, so 5 stay spare. All four corners are home, and so are the three tiles of Row 3, which is why Column 1 and Column 5 sit at three each. Companion pages for the day: the [Connections hints](/news/nyt-connections-hints-answers-december-9-2026-1277/) and the [Letter Boxed hints](/news/nyt-letter-boxed-answer-hints-december-9-2026/). Keep the month in view with the [December 2026 printable calendar](/december-calendars.html), and look back with the [November 2026 printable calendar](/november-calendars.html).
+Three words have three tiles home, two have two and Column 3 has one. That makes Column 3 the word to leave for later. It needs four new tiles. Waffle allows 15 swaps and the shortest route is 10, so 5 stay spare. All four corners are home, and so are the three tiles of Row 3, which is why Column 1 and Column 5 sit at three each. Companion pages for the day: the [Connections hints](/news/nyt-connections-hints-answers-december-9-2026-1277/) and the [Letter Boxed hints](/news/nyt-letter-boxed-answer-hints-december-9-2026/). Keep the month in view with the [December 2026 printable calendar](/december-calendars.html), and look back with the [November 2026 printable calendar](/november-calendars.html).
 
 ## Waffle #1783 answers and the shortest swap route (spoilers)
 
-Stop here if you are still solving.
+Stop here if you are still solving, because everything below this line names the six words, draws the finished board and lists every swap in the order that works.
 
 | Direction | Position | Answer |
 |---|---|---|
@@ -118,7 +118,7 @@ Fourteen tiles are loose. Trace each one to its square and the tile it displaces
 
 ### The 10 swaps in order
 
-Each swap assumes the earlier ones are done.
+Order matters.
 
 | Swap | Squares | Letters |
 |---|---|---|
