@@ -5,10 +5,10 @@ import json,sys,collections,os
 sys.path.insert(0,'shop/tools')
 import amazon_creators as ac
 D='.cache/shop/rev2/'; os.makedirs(D,exist_ok=True)
-T={'planner':'academic-planners budget-planners business-planners daily-planners dated-planners family-planners hourly-planners monthly-planners planners teacher-planners undated-planners weekly-planners',
+T={'planner':'academic-planners budget-planners business-planners daily-planners dated-planners family-planners hourly-planners monthly-planners planners teacher-planners undated-planners weekly-planners appointment-books-15-minute-slots half-hour-hourly-planners one-page-per-day-planners letter-size-weekly-planners a5-weekly-planners two-year-monthly-planners five-year-monthly-planners pocket-planners undated-hourly-planners letter-size-hourly-planners undated-daily-planners a5-daily-planners 18-month-planners b5-weekly-planners',
    'journal':'dotted-paper-journals graph-paper-journals hardcover-bullet-journals softcover-bullet-journals numbered-pages-journals refillable-journals leather-journals lined-journals',
    'guided':'gratitude-journals five-year-journals prayer-journals travel-and-reading-journals fitness-and-wellness-journals',
-   'calendar':'wall-calendars desk-calendars art-calendars car-and-truck-calendars cat-calendars dog-calendars funny-calendars nature-and-national-park-calendars family-wall-calendars page-a-day-calendars pocket-calendars'}
+   'calendar':'wall-calendars desk-calendars art-calendars car-and-truck-calendars cat-calendars dog-calendars funny-calendars nature-and-national-park-calendars family-wall-calendars page-a-day-calendars pocket-calendars large-print-wall-calendars yearly-wall-planners trivia-and-word-daily-calendars dry-erase-calendars'}
 NEW={'planner':'disc-bound-planners meal-planners wedding-and-event-planners','journal':'pocket-notebooks travelers-notebooks sketchbooks-and-blank-journals spiral-and-composition-notebooks','guided':'guided-journals self-care-journals kids-and-teen-journals dream-and-creative-journals'}
 typ={c:t for t,v in T.items() for c in v.split()}; newc={c:t for t,v in NEW.items() for c in v.split()}
 live={p['id']:p for p in json.load(open('.cache/shop/relink/live.json'))}   # written by `python3 shop/tools/relink.py` (dry run)
