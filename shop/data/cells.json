@@ -685,6 +685,229 @@
    "note": "40 moved in, 9 new (second run of Dec. 9)"
   },
   {
+   "cat": "moon-phase-calendars",
+   "status": "open",
+   "test": "wave-2",
+   "want": 25,
+   "min_price": 8,
+   "belongs": "2027 calendars and posters that show the moon's phase for each day",
+   "must": "(moon|lunar).{0,40}(calendar|phase|poster)|(calendar|phases).{0,30}moon",
+   "queries": [
+    "2027 moon phase calendar",
+    "moon calendar 2027 lunar phases wall poster",
+    "2027 lunar calendar moon phases desk"
+   ],
+   "new": {
+    "title": "Moon Phase Calendars",
+    "parent_id": 18,
+    "subtitle": "2027 moon phase calendars, compared by format, size and what each listing shows for a day.",
+    "meta_title": "Moon Phase Calendars"
+   }
+  },
+  {
+   "cat": "gardening-calendars",
+   "status": "open",
+   "test": "wave-2",
+   "want": 20,
+   "min_price": 8,
+   "belongs": "2027 wall calendars and almanac calendars for gardeners (planting dates, garden photos)",
+   "must": "garden|almanac|planting",
+   "queries": [
+    "2027 gardening wall calendar",
+    "2027 farmers almanac calendar planting",
+    "2027 garden calendar vegetable flowers"
+   ],
+   "new": {
+    "title": "Gardening Calendars",
+    "parent_id": 18,
+    "subtitle": "2027 gardening calendars, compared by what the listing prints for each month, size and format.",
+    "meta_title": "Gardening Calendars"
+   }
+  },
+  {
+   "cat": "kids-magnetic-calendars",
+   "status": "open",
+   "test": "wave-2",
+   "want": 25,
+   "min_price": 10,
+   "belongs": "magnetic or wooden daily calendars for children to set the day, date, weather and season; toys and learning boards, not classroom pocket charts",
+   "must": "(kid|child|toddler|preschool|my first|montessori).{0,60}calendar|calendar.{0,60}(kid|child|toddler|preschool)",
+   "queries": [
+    "kids magnetic calendar my first daily calendar",
+    "toddler wooden calendar weather season board",
+    "preschool magnetic calendar for home"
+   ],
+   "new": {
+    "title": "Kids' Magnetic Calendars",
+    "parent_id": 18,
+    "subtitle": "Children's magnetic calendars, compared by pieces, board size, material and age range from each listing.",
+    "meta_title": "Kids' Magnetic Calendars"
+   }
+  },
+  {
+   "cat": "birthday-calendars",
+   "status": "open",
+   "test": "wave-2",
+   "want": 25,
+   "min_price": 10,
+   "belongs": "perpetual birthday calendars and family birthday boards with tags (no year printed)",
+   "must": "birthday.{0,40}(calendar|board|reminder|plaque)|(calendar|board).{0,40}birthday",
+   "queries": [
+    "perpetual birthday calendar wall",
+    "family birthday board with tags wooden",
+    "birthday reminder calendar plaque"
+   ],
+   "new": {
+    "title": "Birthday Calendars and Boards",
+    "parent_id": 18,
+    "subtitle": "Perpetual birthday calendars and boards, compared by tags included, size and material.",
+    "meta_title": "Birthday Calendars and Boards"
+   }
+  },
+  {
+   "cat": "baby-milestone-cards-and-calendars",
+   "status": "open",
+   "test": "wave-2",
+   "want": 25,
+   "min_price": 8,
+   "belongs": "first-year baby calendars and monthly milestone cards, blocks or blankets that mark each month; no health or development claims",
+   "must": "(milestone|first year|monthly).{0,50}(card|calendar|block|blanket|sticker|sign)",
+   "queries": [
+    "baby first year calendar",
+    "baby monthly milestone cards",
+    "baby milestone blocks wooden monthly",
+    "baby monthly milestone blanket"
+   ],
+   "new": {
+    "title": "Baby Milestone Cards and Calendars",
+    "parent_id": 18,
+    "subtitle": "Baby first-year calendars and monthly milestone markers, compared by pieces, months covered and material.",
+    "meta_title": "Baby Milestone Cards and Calendars"
+   }
+  },
+  {
+   "cat": "new-year-2027-party-supplies",
+   "status": "open",
+   "test": "wave-2",
+   "want": 25,
+   "min_price": 8,
+   "belongs": "party decorations and kits printed with 2027 for New Year's Eve; no delivery promises",
+   "must": "2027",
+   "queries": [
+    "2027 new years eve party decorations",
+    "happy new year 2027 balloons banner kit",
+    "2027 new years eve photo booth props glasses"
+   ],
+   "new": {
+    "title": "New Year's Eve 2027 Party Supplies",
+    "parent_id": 206,
+    "subtitle": "New Year's Eve party supplies marked 2027, compared by pieces in the kit, colors and sizes from each listing.",
+    "meta_title": "New Year's Eve 2027 Party Supplies"
+   }
+  },
+  {
+   "cat": "chinese-calendars-2027",
+   "status": "open",
+   "test": "wave-2",
+   "want": 20,
+   "min_price": 6,
+   "belongs": "2027 Chinese and lunar wall or desk calendars for the Year of the Goat (calendars only, not decorations)",
+   "must": "(chinese|lunar new year|year of the (goat|sheep|ram)).{0,60}calendar|calendar.{0,60}(chinese|year of the (goat|sheep|ram))",
+   "queries": [
+    "chinese calendar 2027 year of the goat",
+    "2027 chinese wall calendar lunar dates",
+    "2027 chinese desk calendar"
+   ],
+   "new": {
+    "title": "2027 Chinese Calendars",
+    "parent_id": 18,
+    "subtitle": "2027 Chinese calendars for the Year of the Goat, compared by format, size and the dates each listing prints.",
+    "meta_title": "2027 Chinese Calendars"
+   }
+  },
+  {
+   "cat": "e-ink-calendars",
+   "status": "open",
+   "test": "wave-2",
+   "want": 20,
+   "min_price": 40,
+   "belongs": "e-ink or e-paper desk and wall displays that show a calendar, date or schedule",
+   "must": "e-?ink|e-?paper|epaper",
+   "queries": [
+    "e ink calendar display",
+    "e-paper desktop calendar wifi",
+    "e ink smart display calendar weather"
+   ],
+   "new": {
+    "title": "E-Ink Calendars and Displays",
+    "parent_id": 128,
+    "subtitle": "E-ink calendar displays, compared by screen size, what they sync with, power and mounting from each listing.",
+    "meta_title": "E-Ink Calendars and Displays"
+   }
+  },
+  {
+   "cat": "sand-timers",
+   "status": "open",
+   "test": "wave-2",
+   "want": 25,
+   "min_price": 8,
+   "belongs": "sand timers and hourglasses sold with stated minutes",
+   "must": "(sand|hourglass|sandglass).{0,40}(timer|clock|glass)|hourglass",
+   "queries": [
+    "sand timer set minutes",
+    "hourglass 60 minute",
+    "sand timer 30 minute large",
+    "sand timers for kids 1 3 5 10 minute"
+   ],
+   "new": {
+    "title": "Sand Timers and Hourglasses",
+    "parent_id": 128,
+    "subtitle": "Sand timers and hourglasses, compared by minutes, pieces in the set, size and material.",
+    "meta_title": "Sand Timers and Hourglasses"
+   }
+  },
+  {
+   "cat": "bible-verse-daily-calendars",
+   "status": "open",
+   "test": "wave-2",
+   "want": 25,
+   "min_price": 8,
+   "belongs": "2027 page-a-day and perpetual desk calendars with a Bible verse per day; describe the product only, no faith outcomes",
+   "must": "(bible|scripture|verse|psalm|devotion).{0,60}calendar|calendar.{0,60}(bible|scripture|verse)",
+   "queries": [
+    "2027 daily bible verse calendar",
+    "scripture page a day calendar 2027",
+    "perpetual bible verse desk calendar flip"
+   ],
+   "new": {
+    "title": "Bible Verse Daily Calendars",
+    "parent_id": 18,
+    "subtitle": "Bible verse daily calendars, compared by format (dated or perpetual), translation named, size and pages.",
+    "meta_title": "Bible Verse Daily Calendars"
+   }
+  },
+  {
+   "cat": "astrology-planners-and-datebooks",
+   "status": "open",
+   "test": "wave-2",
+   "want": 25,
+   "min_price": 8,
+   "belongs": "2027 planners, datebooks and almanacs organized by moon signs, astrology or the witches' year; describe the product only, no predictions",
+   "must": "astrolog|zodiac|witch|moon sign|lunar|llewellyn|almanac",
+   "queries": [
+    "2027 astrology planner",
+    "2027 witches datebook",
+    "2027 moon planner lunar astrology daily",
+    "2027 zodiac planner"
+   ],
+   "new": {
+    "title": "Astrology Planners and Datebooks",
+    "parent_id": 1,
+    "subtitle": "2027 astrology planners and datebooks, compared by layout, what each listing tracks and size.",
+    "meta_title": "Astrology Planners and Datebooks"
+   }
+  },
+  {
    "cat": "a5-daily-planners",
    "status": "open",
    "from": "daily-planners",
@@ -880,5 +1103,5 @@
   }
  ],
  "push": "Christmas push Dec. 8 to 25, 2026: four cells a day (shop/ROUTINES.md)",
- "tests": "Test wave 1 (Dec. 8, 2026): cells with \"test\": \"wave-1\" open one small category each in a product shape not yet tried. Judged by Routine 5 seven days after going live (shop/ROUTINES.md, Tests)."
+ "tests": "Test wave 1 (Dec. 8, 2026): cells with \"test\": \"wave-1\" open one small category each in a product shape not yet tried. Judged by Routine 5 seven days after going live (shop/ROUTINES.md, Tests). Test wave 2 (Dec. 9, 2026): eleven cells with \"test\": \"wave-2\", all in shapes the shop does not hold (a supply scan on Dec. 9 found 0 to 4 of the first 20 listings in the shop for each)."
 }
