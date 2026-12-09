@@ -3,7 +3,7 @@ title: "Nine Lessons and Carols 2026: 3 p.m. Dec. 24, Ballot Closed Nov. 16"
 description: "King's College, Cambridge holds Nine Lessons and Carols at 3 p.m. London time on Dec. 24, 2026, or 10 a.m. ET. The ballot closed Nov. 16; times for 12 places."
 type: news
 publishedAt: "2026-11-08T06:00:00-05:00"
-updatedAt: "2026-11-19T01:42:00-05:00"
+updatedAt: "2026-12-08T19:30:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["nine lessons and carols 2026", "kings college carols 2026 time", "nine lessons and carols ballot 2026", "kings college christmas eve service time"]
@@ -21,25 +21,32 @@ hero:
     authorUrl: "https://commons.wikimedia.org/wiki/User:Antoinetav"
 summary:
   - "King's College, Cambridge says the 2026 service is at 3.00pm on Thursday 24th December 2026 in King's College Chapel, which is 10 a.m. Eastern Time (ET) in the U.S."
-  - "The ticket ballot closed at 9.00 am on Monday 16th November 2026 (4 a.m. ET), and successful applicants are told by email on Friday 20 November 2026."
+  - "The ticket ballot closed at 9.00 am on Monday 16th November 2026 (4 a.m. ET), and successful applicants were notified by email on Friday 20 November 2026."
   - "The service is broadcast live on British Broadcasting Corporation (BBC) Radio 4 and the BBC World Service; BBC Radio 3 repeats it at 1pm on Christmas Day."
   - "Carols from King's, the separate BBC television programme, airs on BBC Two on Christmas Eve; its 2026 time is not yet announced."
 faq:
   - q: "What time is Nine Lessons and Carols from King's on Christmas Eve 2026?"
     a: "The service is at 3.00pm on Thursday 24th December 2026, King's College says. That is 3 p.m. GMT, 10 a.m. Eastern Time and 7 a.m. Pacific Time (PT)."
   - q: "When did the 2026 ticket ballot close?"
-    a: "At 9.00 am on Monday 16th November 2026, per King's College. For U.S. readers that was 4 a.m. ET or 1 a.m. PT on Monday. Successful applicants are notified by email on Friday 20 November 2026."
+    a: "At 9.00 am on Monday 16th November 2026, per King's College. For U.S. readers that was 4 a.m. ET or 1 a.m. PT on Monday. Successful applicants were notified by email on Friday 20 November 2026."
   - q: "How do I get tickets?"
-    a: "Tickets are allocated in advance through an annual online ballot, and there is no longer a public queue. The 2026 ballot has closed. Successful applicants get an email on Friday 20 November 2026 with instructions to obtain complimentary tickets."
+    a: "Tickets were allocated in advance through an annual online ballot, and there is no longer a public queue. The 2026 ballot has closed. Successful applicants were notified by email on Friday 20 November 2026 with instructions to obtain complimentary tickets."
   - q: "Is Nine Lessons and Carols the same as Carols from King's?"
     a: "No. King's College says Carols from King's is a carol service pre-recorded for BBC television and also broadcast on Christmas Eve. The 2026 time is not yet announced."
   - q: "Which U.S. radio stations carry the service?"
-    a: "American Public Media distributes it to over 400 stations, including Minnesota Public Radio and a New York station. King's College has no list, so check local stations or their online listings."
+    a: "American Public Media distributes it to over 400 stations, including Minnesota Public Radio and a New York station. Two 2026 schedules: Wisconsin Public Radio at 9 a.m. CT on Dec. 24, and Hawai'i Public Radio at 12 p.m. on Dec. 24. King's College has no list, so check local stations or their online listings."
 sources:
   - title: "A Festival of Nine Lessons and Carols"
     url: "https://www.kings.cam.ac.uk/chapel/festival-nine-lessons-and-carols"
     publisher: "King's College, Cambridge"
     date: "2026-11-08"
+  - title: "Celebrate the holidays with WPR and PBS Wisconsin"
+    url: "https://www.wpr.org/holidays"
+    publisher: "Wisconsin Public Radio"
+    date: "2026-12-02"
+  - title: "Holiday Programming 2026"
+    url: "https://www.hawaiipublicradio.org/holiday-programming-2026"
+    publisher: "Hawai'i Public Radio"
   - title: "History of the Festival of Nine Lessons and Carols"
     url: "https://www.kings.cam.ac.uk/history-festival-nine-lessons-and-carols"
     publisher: "King's College, Cambridge"
@@ -132,21 +139,29 @@ The college gives the broadcast as "3pm GMT (10:00 EST or 07:00 PST)" on 24 Dece
 
 The repeat on BBC Radio 3 is at 1pm on Christmas Day, the college says. That is 1 p.m. GMT on Friday, Dec. 25, or 8 a.m. ET and 5 a.m. PT. The BBC World Service also re-broadcasts it "at various times"; the college does not list them. Christmas Eve falls on Thursday in 2026; see [When is Christmas Eve?](/when-is/christmas-eve/) and the [December 2026 printable calendar](/december-calendars.html).
 
-## When did the ticket ballot close and who is told when?
+## When did the ticket ballot close and when were winners told?
 
 Tickets are allocated in advance through an annual online ballot, King's College says, and "there is no longer a public queue for tickets." On Nov. 8, 2026, the college's page said the 2026 ballot "is now open." It closed at 9.00 am on Monday 16th November 2026.
 
 | Step | College's date | U.S. equivalent |
 |---|---|---|
 | Ballot closed | 9.00 am GMT, Monday 16th November 2026 | 4 a.m. ET, 1 a.m. PT, Monday, Nov. 16 |
-| Successful applicants emailed | Friday 20 November 2026 | Friday, Nov. 20 (time not announced) |
+| Successful applicants notified by email | Friday 20 November 2026 | Friday, Nov. 20 (time not announced) |
 | Service | 3.00pm, Thursday 24th December 2026 | 10 a.m. ET, 7 a.m. PT |
 
-The deadline was 9 a.m. in the UK, which was 4 a.m. in New York. Some listings gave an earlier closing date; the college's page says Monday 16 November at 9.00 am. The college says it makes "approximately half the tickets for this service available to members of the public," and that successful applicants receive instructions on how to obtain their complimentary tickets. The ballot's opening date, the number of tickets per application and arrival rules are not on the page we read, so check [the college's page](https://www.kings.cam.ac.uk/chapel/festival-nine-lessons-and-carols) for what successful applicants need to do. Mark Nov. 20, the day of the results email, on the [November 2026 printable calendar](/november-calendars.html).
+The deadline was 9 a.m. in the UK, which was 4 a.m. in New York. Some listings gave an earlier closing date; the college's page says Monday 16 November at 9.00 am. The college says it makes "approximately half the tickets for this service available to members of the public," and that successful applicants receive instructions on how to obtain their complimentary tickets. The ballot's opening date, the number of tickets per application and arrival rules are not on the page we read, so check [the college's page](https://www.kings.cam.ac.uk/chapel/festival-nine-lessons-and-carols) for what successful applicants need to do. Successful applicants were notified on Nov. 20; see the [November 2026 printable calendar](/november-calendars.html) for the month.
 
 ## Which U.S. radio stations carry the service?
 
-In the United States the service is distributed by American Public Media and broadcast by over 400 radio stations, including Minnesota Public Radio and a New York station, the college says. It adds that there is no list of stations carrying the service, so it is best to contact local stations or check their online listings.
+In the United States the service is distributed by American Public Media and broadcast by over 400 radio stations, including Minnesota Public Radio and a New York station, the college says. It adds that there is no list of stations carrying the service, so it is best to contact local stations or check their online listings. American Public Media's 2026 page is not posted. Two stations have posted their own 2026 schedules (times are each station's local time):
+
+| Station | Airing | Live or repeat |
+|---|---|---|
+| Wisconsin Public Radio (Central Time) | 9 a.m. Thursday, Dec. 24 (2 hours) | Live, the 3 p.m. GMT broadcast |
+| Wisconsin Public Radio (Central Time) | 4 p.m. Friday, Dec. 25 (2 hours) | Rebroadcast |
+| Hawai'i Public Radio (HPR), channel HPR-2 | 12 p.m. to 2 p.m. Thursday, Dec. 24 | Delayed; the live time is 5 a.m. Hawaii-Aleutian Standard Time (HST) |
+
+Wisconsin Public Radio lists the service on its holiday schedule page dated Dec. 2, 2026, and Hawai'i Public Radio on its Holiday Programming 2026 page.
 
 ## Is Carols from King's the same programme?
 
