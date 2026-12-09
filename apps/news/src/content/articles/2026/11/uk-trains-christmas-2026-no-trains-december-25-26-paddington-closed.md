@@ -3,7 +3,7 @@ title: "UK Trains at Christmas 2026: None Dec. 25, Paddington Shut"
 description: "UK trains at Christmas 2026: no National Rail services Fri., Dec. 25, and Great Western Railway (GWR) cannot reach Paddington until Jan. 4. Closure table."
 type: news
 publishedAt: "2026-11-03T12:50:00-05:00"
-updatedAt: "2026-11-14T15:32:00-05:00"
+updatedAt: "2026-12-08T21:20:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["trains christmas 2026", "are there trains on boxing day 2026", "paddington closed christmas 2026", "birmingham new street closed christmas 2026"]
@@ -48,6 +48,10 @@ sources:
     url: "https://www.nationalrail.co.uk/travel-information/christmas-eve-last-trains/"
     publisher: "National Rail"
     date: "2026-11-14"
+  - title: "New Year's Eve Overnight trains from London"
+    url: "https://www.nationalrail.co.uk/travel-information/new-years-eve-overnight-trains-from-london/"
+    publisher: "National Rail"
+    date: "2026-12-08"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -102,7 +106,6 @@ assets:
         - { date: "2027-01-04", cells: { Where: "Paddington", What: "Great Western Railway trains can reach it again" }, src: 1, quote: "Great Western Railway services will be unable to access Paddington until Monday 4 January 2027." }
         - { date: "2027-02-01", cells: { Where: "Huddersfield", What: "Network Rail: disrupted until the morning" }, src: 1, quote: "with the railway disrupted in the area from Christmas Day until the morning of 1 February 2027" }
       unconfirmed:
-        - { label: "New Year last trains guide", why: "National Rail says it will be published in early December" }
         - { label: "Wales and the Tube on Dec. 25 and 26", why: "Not confirmed here; check your Welsh operator and Transport for London" }
 ---
 
@@ -114,7 +117,7 @@ The two official pages do not always agree on end dates, so the closure table be
 
 Network Rail says: "As usual, train services will not operate on most routes in England on Christmas Day and Boxing Day." National Rail is more specific. On Friday, Dec. 25 "there will be no National Rail services on Christmas Day as usual". On Saturday, Dec. 26 "most train operators will have no service", but it expects "a limited train service will be operated by the following train operators on some routes only": Chiltern Railways, Merseyrail, London Overground, ScotRail, Southern and Stansted Express. Trains run on Monday, Dec. 28, when the Boxing Day bank holiday falls on a substitute day.
 
-National Rail has now published its guide to the last direct trains from London on Christmas Eve, Thursday, Dec. 24 (see the table below). Its guide to the New Year extra services is due "in early December". Network Rail says journey planners, including National Rail, are up to date with travel information through to Jan. 4, 2027. For the bank holiday dates themselves, see our story on [UK Christmas bank holidays in 2026](/news/uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28/) and [when is Boxing Day in the UK](/when-is/uk-boxing-day/).
+National Rail has now published its guide to the last direct trains from London on Christmas Eve, Thursday, Dec. 24 (see the table below). National Rail has also published its guide to New Year's Eve overnight trains from London (see the table below). Network Rail says journey planners, including National Rail, are up to date with travel information through to Jan. 4, 2027. For the bank holiday dates themselves, see our story on [UK Christmas bank holidays in 2026](/news/uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28/) and [when is Boxing Day in the UK](/when-is/uk-boxing-day/).
 
 ## What are the last trains from London on Christmas Eve 2026?
 
@@ -147,12 +150,27 @@ National Rail's guide covers Thursday, Dec. 24, 2026 to Monday, Jan. 4, 2027 inc
 | Tue., Dec. 29 | NW: Birmingham New Street service starts again | NR: Dolphin Junction work; Greater Anglia Liverpool Street to Shenfield; Northampton disruptive engineering |
 | Wed., Dec. 30 | NW: Elizabeth line runs through the central core to Paddington's low level platforms | NW: Paddington closed to GWR; NR: Dolphin Junction work; Greater Anglia Liverpool Street to Shenfield; Northampton disruptive engineering |
 | Thu., Dec. 31 | NR: services on some routes finish earlier than normal on New Year's Eve; NW: Paddington services begin returning; Heathrow Express and Elizabeth line link Paddington and Heathrow again | NR: Dolphin Junction work (Elizabeth line goes no further west than Paddington until Jan. 4); Greater Anglia Liverpool Street to Shenfield; Northampton disruptive engineering (Dec. 27 to 31) |
-| Fri., Jan. 1, 2027 | NR: a number of London area routes have special train services into the wee small hours on New Year's Day | NR: Charing Cross affected (Jan. 1 to 3); Dolphin Junction work; Greater Anglia Liverpool Street to Shenfield |
+| Fri., Jan. 1, 2027 | NR: a number of London area routes have special train services into the wee small hours on New Year's Day (see the overnight table below) | NR: Charing Cross affected (Jan. 1 to 3); Dolphin Junction work; Greater Anglia Liverpool Street to Shenfield |
 | Sat., Jan. 2 | NW: Elizabeth line runs through the central core to Paddington's low level platforms | NR: Charing Cross affected; Dolphin Junction work; Greater Anglia Liverpool Street to Shenfield |
 | Sun., Jan. 3 | NW: Elizabeth line runs through the central core to Paddington's low level platforms | NR: Charing Cross affected; Dolphin Junction work and Greater Anglia Liverpool Street to Shenfield last day; Redhill work (Dec. 20 to Jan. 3) |
 | Mon., Jan. 4 | NW: GWR services can reach Paddington again; Elizabeth line runs west of Paddington again | NW: Forest Gate route closure ends in the early hours; Redhill work ends in the early hours |
 
 Network Rail says the Elizabeth line runs through the central core to Paddington's low level platforms "through the whole period (aside from Christmas Day and Boxing Day)", and that Paddington stays open for customers to use toilets and other facilities while it is closed to trains. It also says the Liverpool Street to Cambridge route via Stansted "is not affected" by the Forest Gate closure. Charing Cross is affected by engineering work, not closed.
+
+## What overnight trains run from London on New Year's Eve 2026?
+
+National Rail's guide covers Thursday, Dec. 31, 2026 and Friday, Jan. 1, 2027. Times are National Rail's, and the guide warns that "late notice and last minute updates to the information on this page may be made", so "please continue to check that your journey remains possible".
+
+| Operator | Overnight service from London |
+|---|---|
+| Chiltern Railways (Marylebone) | Aylesbury via High Wycombe 02:00, Oxford 01:45, Banbury 01:50 |
+| London Northwestern Railway (Euston) | Milton Keynes Central 01:39 |
+| South Western Railway (Waterloo) | Extra services from 01:00 to 04:45 on New Year's Day |
+| Southeastern (Charing Cross, Cannon Street, Victoria) | Until about 02:30 |
+| London Overground | All night: Clapham Junction to Stratford, Richmond to Stratford, Highbury & Islington to West Croydon and to Crystal Palace, Liverpool Street to Enfield Town, Chingford and Cheshunt |
+| Elizabeth line | Overnight Hayes & Harlington to Stratford and West Drayton to Abbey Wood; none West Drayton to Reading, Stratford to Shenfield, or to and from Heathrow |
+
+National Rail lists no additional overnight trains from Avanti West Coast, Great Western Railway, London North Eastern Railway (LNER), whose trains stop earlier than normal, c2c, East Midlands Railway, Gatwick Express, Great Northern, Greater Anglia, Heathrow Express, Southern, Stansted Express and Thameslink.
 
 ## Which stations and lines are closed over Christmas 2026?
 
