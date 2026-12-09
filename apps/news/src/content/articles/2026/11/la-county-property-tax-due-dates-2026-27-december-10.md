@@ -52,7 +52,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/april-calendars.html"
     label: "April 2027 printable calendar"
-related: [fairfax-county-real-estate-tax-due-december-7-2026-loudoun, south-carolina-property-tax-due-january-15-2027-penalty-dates, utah-property-tax-due-november-30-2026-late-penalty]
+related: [fairfax-county-real-estate-tax-due-december-7-2026-loudoun, south-carolina-property-tax-due-january-15-2027-penalty-dates, alameda-county-property-tax-december-10-2026]
 downloads:
   - group: "LA County Property Tax 2026-27 Payment Checklist printables"
     title: "LA County Property Tax 2026-27 Payment Checklist"
