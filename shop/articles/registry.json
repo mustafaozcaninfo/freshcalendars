@@ -4500,13 +4500,13 @@
   "products": [
    274,
    290,
-   292,
    935,
    938,
    950,
    957,
    1425,
-   9247
+   9247,
+   10398
   ],
   "h2": [
    "How we lined up these large grid wall calendars",
@@ -4525,18 +4525,18 @@
   "published_at": "2026-11-26T14:19:14.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-08",
+  "price_checked": "2026-12-09",
   "refresh_by": "2027-01-07",
   "prices": {
    "274": 13.99,
    "290": 28.99,
-   "292": 7.99,
    "935": 5.99,
    "938": 9.98,
    "950": 9.99,
    "957": 7.99,
    "1425": 9.99,
-   "9247": 7.99
+   "9247": 7.99,
+   "10398": 14.99
   }
  },
  {
@@ -7873,12 +7873,12 @@
    5245,
    5246,
    5248,
-   5260,
    5265,
    5479,
    5481,
    5547,
-   5589
+   5589,
+   10233
   ],
   "h2": [
    "How these twelve sunrise alarm clocks were chosen",
@@ -7897,21 +7897,21 @@
   "published_at": "2026-11-21T10:52:44.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-21",
+  "price_checked": "2026-12-09",
   "refresh_by": "2026-12-21",
   "prices": {
-   "5232": 56.79,
-   "5240": 56.99,
-   "5242": 59.99,
+   "5232": 69.99,
+   "5240": 66.49,
+   "5242": 44.99,
    "5245": 79.99,
-   "5246": 63.99,
-   "5248": 56.99,
-   "5260": 135.99,
-   "5265": 87.2,
-   "5479": 121.67,
-   "5481": 179.99,
-   "5547": 111.2,
-   "5589": 56.98
+   "5246": 59.98,
+   "5248": 50.99,
+   "5265": 109.0,
+   "5479": 123.65,
+   "5481": 199.99,
+   "5547": 139.0,
+   "5589": 62.99,
+   "10233": 39.98
   }
  },
  {
@@ -9472,9 +9472,9 @@
    5214,
    5225,
    5259,
-   5260,
    5566,
-   5572
+   5572,
+   10223
   ],
   "h2": [
    "How we chose these kids alarm clocks",
@@ -9492,17 +9492,17 @@
   "published_at": "2026-11-21T21:14:50.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-21",
+  "price_checked": "2026-12-09",
   "refresh_by": "2026-12-21",
   "prices": {
    "5202": 19.99,
    "5204": 15.99,
-   "5214": 31.99,
-   "5225": 11.39,
-   "5259": 13.53,
-   "5260": 135.99,
-   "5566": 30.68,
-   "5572": 14.99
+   "5214": 39.99,
+   "5225": 12.34,
+   "5259": 14.99,
+   "5566": 36.09,
+   "5572": 14.99,
+   "10223": 31.33
   }
  },
  {
@@ -11435,11 +11435,11 @@
    5082,
    5087,
    5089,
-   5093,
    5100,
    5119,
    10073,
    10077,
+   10350,
    10363,
    11367
   ],
@@ -11447,7 +11447,7 @@
    "Which gift fits which grandparents?",
    "How we chose these digital calendars",
    "10 inch digital calendars for grandparents",
-   "14 to 15.6 inch digital calendars for grandparents",
+   "15.6 inch digital calendars for grandparents",
    "21.5 inch and larger digital calendars for grandparents",
    "Can family add events to a grandparent's digital calendar from another city?",
    "Does a digital calendar for grandparents need Wi-Fi?",
@@ -11464,18 +11464,18 @@
   "published_at": "2026-12-08T09:35:44.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-08",
+  "price_checked": "2026-12-09",
   "refresh_by": "2027-01-08",
   "prices": {
    "5076": 55.49,
    "5082": 149.99,
    "5087": 55.98,
    "5089": 55.38,
-   "5093": 99.99,
    "5100": 49.99,
    "5119": 349.99,
    "10073": 159.99,
    "10077": 249.99,
+   "10350": 99.99,
    "10363": 224.99,
    "11367": 429.99
   }
