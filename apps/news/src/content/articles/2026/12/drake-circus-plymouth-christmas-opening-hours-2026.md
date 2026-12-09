@@ -1,6 +1,6 @@
 ---
 title: "Drake Circus Christmas Opening Hours 2026: Boxing Day 9am to 6pm"
-description: "Drake Circus in Plymouth is closed Dec. 25, open 9am to 6pm Boxing Day and 10.30am to 4.30pm Jan. 1, 2027. Day-by-day table, page conflicts and a printable."
+description: "Drake Circus in Plymouth is closed Dec. 25, open 9am to 6pm Boxing Day and 10.30am to 4.30pm Jan. 1. Day-by-day table, page conflicts and a printable."
 type: news
 publishedAt: "2026-12-09T12:38:00-05:00"
 updatedAt: "2026-12-09T12:38:00-05:00"
@@ -28,7 +28,7 @@ assets:
         - { key: hours, label: "Drake Circus" }
         - { key: note, label: "Note" }
       rows:
-        - cells: { date: "Thu., Dec. 24, Christmas Eve", hours: "Opens 8am; closes 5pm", note: "Opening-times page says 7:00 pm" }
+        - cells: { date: "Thu., Dec. 24, Christmas Eve", hours: "8am - 5pm", note: "Opening-times page says 7:00 pm" }
           src: 1
           quote: "Christmas Eve – 8am – 5pm"
         - cells: { date: "Fri., Dec. 25, Christmas Day", hours: "Closed", note: "Closed all day" }
