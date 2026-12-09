@@ -414,7 +414,7 @@
   },
   {
    "cat": "digital-photo-frames",
-   "status": "open",
+   "status": "live",
    "test": "wave-1",
    "want": 30,
    "min_price": 35,
@@ -431,11 +431,14 @@
     "parent_id": 128,
     "subtitle": "Wi-Fi digital photo frames, compared by screen size, resolution, storage and app from each listing.",
     "meta_title": "Digital Photo Frames"
-   }
+   },
+   "live": "2026-12-09",
+   "products": 29,
+   "cid": 270
   },
   {
    "cat": "kids-ok-to-wake-clocks",
-   "status": "open",
+   "status": "dropped: 12 pages passed on Dec. 9, under the floor of 15 (twelve queries, 146 listings; 65 have no number in the title, 19 are already in the shop, and the writers rejected 6 of 19 picks as sold on a sleep promise). Category 271 stays hidden; its 19 imported products stay hidden. Viable only as a split that moves the live OK-to-wake clocks in from alarm-clocks",
    "test": "wave-1",
    "want": 25,
    "min_price": 15,
@@ -451,11 +454,12 @@
     "parent_id": 128,
     "subtitle": "Children's OK-to-wake clocks, compared by light colors, sounds, power and controls from each listing.",
     "meta_title": "Kids' OK-to-Wake Clocks"
-   }
+   },
+   "cid": 271
   },
   {
    "cat": "event-countdown-clocks",
-   "status": "open",
+   "status": "dropped: 15 day-countdown clocks passed the hand read on Dec. 9 before any writer rejection (nine queries, 142 listings, 89 already in the shop, the rest gym and race timers). Category 272 stays hidden and empty. Viable only as a split from countdown-blocks (113 live)",
    "test": "wave-1",
    "want": 25,
    "min_price": 10,
@@ -472,11 +476,12 @@
     "parent_id": 128,
     "subtitle": "Countdown clocks that count the days to a date, compared by display, days counted and power.",
     "meta_title": "Event Countdown Clocks"
-   }
+   },
+   "cid": 272
   },
   {
    "cat": "10-inch-digital-calendars",
-   "status": "open",
+   "status": "dropped: standing decision 2 (ROUTINES.md): the four digital size cells of Dec. 8 each gave under 10 new products (8, 9, 6, 8), so the remaining digital top-up cells are skipped. Not picked on Dec. 9",
    "want": 20,
    "min_price": 15,
    "belongs": "digital calendars with a 10, 10.1 or 11 inch screen",
@@ -491,7 +496,7 @@
   },
   {
    "cat": "a5-weekly-planners",
-   "status": "open",
+   "status": "live",
    "from": "weekly-planners",
    "want": 30,
    "min_price": 15,
@@ -507,11 +512,14 @@
     "parent_id": 1,
     "subtitle": "2027 weekly planners in A5 size, compared by cover, layout and paper from each listing.",
     "meta_title": "A5 Weekly Planners"
-   }
+   },
+   "live": "2026-12-09",
+   "products": 52,
+   "cid": 273
   },
   {
    "cat": "vertical-weekly-planners",
-   "status": "open",
+   "status": "dropped: on Dec. 9 one live product names \"vertical\" in its title (nothing was moved) and the pick gave 15, four of them color pairs (50 listings, 17 already in the shop), so it cannot hold 15. Category 274 stays hidden and empty. Viable once the weekly planner titles carry the layout",
    "from": "weekly-planners",
    "want": 30,
    "min_price": 15,
@@ -526,11 +534,12 @@
     "parent_id": 1,
     "subtitle": "Weekly planners with a vertical layout, compared by columns, hours and page size from each listing.",
     "meta_title": "Vertical Weekly Planners"
-   }
+   },
+   "cid": 274
   },
   {
    "cat": "two-year-monthly-planners",
-   "status": "open",
+   "status": "live",
    "from": "monthly-planners",
    "want": 30,
    "min_price": 15,
@@ -546,7 +555,10 @@
     "parent_id": 1,
     "subtitle": "Monthly planners that cover two years, compared by months covered, size and tabs from each listing.",
     "meta_title": "Two-Year Monthly Planners, 2027 to 2028"
-   }
+   },
+   "live": "2026-12-09",
+   "products": 34,
+   "cid": 275
   },
   {
    "cat": "five-year-monthly-planners",
