@@ -85,7 +85,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [brent-cross-christmas-opening-hours-2026, festival-place-christmas-opening-hours-2026, bicester-village-christmas-opening-hours-2026]
+related: [lexicon-bracknell-christmas-opening-hours-2026, festival-place-christmas-opening-hours-2026, bicester-village-christmas-opening-hours-2026]
 downloads:
   - group: "The Oracle Reading Christmas Hours 2026-27 printables"
     title: "The Oracle Reading Christmas Hours 2026-27"

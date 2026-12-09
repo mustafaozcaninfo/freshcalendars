@@ -88,7 +88,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [brent-cross-christmas-opening-hours-2026, uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, john-lewis-christmas-opening-hours-2026]
+related: [chantry-place-norwich-christmas-opening-hours-2026, uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, john-lewis-christmas-opening-hours-2026]
 downloads:
   - group: "Grand Arcade Cambridge Christmas Hours 2026-27 printables"
     title: "Grand Arcade Cambridge Christmas Hours 2026-27"
