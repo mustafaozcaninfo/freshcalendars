@@ -2,6 +2,36 @@
 
 Set up Dec. 7, 2026 by the owner's order: the shop grows by products, in the families that get clicked, and the work runs on a schedule. Five scheduled tasks start a fresh cloud session each; every session reads this file first and does exactly its routine. `PLAYBOOK.md` holds the rules, `README.md` the log, this file the daily procedure.
 
+## The main rule (the owner's order of Dec. 9, 2026; every routine and every session follows it, and where another section disagrees this one wins)
+
+**Measure, sort, act, write down what was learned. Use what the shop already has before adding anything.**
+
+**1. One number.** Every family, category, cell and guide type is read by clicks per 100 pages in the last 7 full days (`reports/daily.md`); for guides and for ChatGPT, landings per page (Routine 5). Earnings follow clicks, so nothing else decides.
+
+**2. Four states, one action each.** Routine 5 sets the state of every family and cell each Monday and writes the table in `weekly.md`.
+
+| State | Reading | Action |
+|---|---|---|
+| Grow | 15 or more, steady or rising against the week before | split its categories over 60, top up, write `best`, `price` and `alternatives` guides, open sibling cells |
+| Hold | 5 to 14 | no new products or guides; keep stock and prices right; one retest by a split if the shape fits |
+| Harvest | 15 or more but falling two weeks running, or out of season (advent after Dec. 1) | add nothing, keep the pages live and in stock, hide sold-out ones, reopen four weeks before its season |
+| Clean | under 5 | add nothing; hide pages with no visit at 14 days (`prune_now.py`), merge categories under 10 live |
+
+**3. The order of work, cheapest first.** A routine takes the first step that has work and moves to the next only when it is empty:
+
+1. Put back what is already written: hidden products that have their text and are in stock again, in a Grow family (no writing cost).
+2. Split what is live: categories over 60 in a Grow family, by a fact in the listings (moves, no writing).
+3. Write what is imported: hidden products without text, in stock, not a copy, in a Grow family.
+4. Guides of the three types that earn, in Grow families.
+5. New products, only in Grow families and in shapes that passed a test.
+6. Tests: one small category per new shape, at most twelve open at a time (Tests, below).
+
+**4. Scores and reviews.** A Fresh Calendars Score is published only on products in Grow families that have clicks, with Jessica Hartwell's approval at 4.0 or more. No invented reviews, no platform stars touched.
+
+**5. Learning is written down.** Each Monday Routine 5 adds dated lines to `shop/reports/learned.md`: what the week proved, what it disproved, and the rule that changed. A rule in this file changes only with a line there that gives the numbers. A session that finds this file and `learned.md` disagreeing fixes this file.
+
+**6. Channels.** ChatGPT and other assistants are the first channel and product pages are what they read; search engines are the second and are read weekly (Bing index, Search Console rows). When one channel falls 30% week on week, Routine 5 says so in the first line of `weekly.md` and no volume is added until the cause is named.
+
 ## Why these routines (the evidence, read Dec. 7, 2026)
 
 - The fall from 356 clicks a day (Nov. 29) to 169 (Dec. 6) was the advent season ending: advent 236 to 64, everything else 115 to 101. The base is flat, so the base is what the routines must raise.
