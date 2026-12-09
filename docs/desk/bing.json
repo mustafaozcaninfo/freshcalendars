@@ -1,13 +1,7 @@
 {
- "generatedAt": "2026-12-08T21:22:23.155Z",
+ "generatedAt": "2026-12-09T09:14:24.539Z",
  "site": "https://freshcalendars.com/",
  "daily": [
-  {
-   "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
-   "Clicks": 1,
-   "Date": "/Date(1754611200000)/",
-   "Impressions": 8074
-  },
   {
    "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
    "Clicks": 1,
@@ -2917,6 +2911,12 @@
    "Clicks": 505,
    "Date": "/Date(1796515200000)/",
    "Impressions": 30274
+  },
+  {
+   "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+   "Clicks": 690,
+   "Date": "/Date(1796601600000)/",
+   "Impressions": 46832
   }
  ],
  "queries": [
@@ -4001,14 +4001,6 @@
    "ctr": 0.03508771929824561
   },
   {
-   "key": "2027 calendar with weeks",
-   "clicks": 7,
-   "impressions": 114,
-   "posW": 376,
-   "position": 3.2982456140350878,
-   "ctr": 0.06140350877192982
-  },
-  {
    "key": "petsmart black friday sale 2026",
    "clicks": 4,
    "impressions": 114,
@@ -4175,6 +4167,14 @@
    "posW": 170,
    "position": 2,
    "ctr": 0.047058823529411764
+  },
+  {
+   "key": "2027 calendar with weeks",
+   "clicks": 5,
+   "impressions": 85,
+   "posW": 289,
+   "position": 3.4,
+   "ctr": 0.058823529411764705
   },
   {
    "key": "veterans day free meals 2026 printable list",
@@ -4681,6 +4681,14 @@
    "ctr": 0.07692307692307693
   },
   {
+   "key": "2027 calendar week numbers",
+   "clicks": 4,
+   "impressions": 38,
+   "posW": 134,
+   "position": 3.526315789473684,
+   "ctr": 0.10526315789473684
+  },
+  {
    "key": "army vs navy game 2026",
    "clicks": 3,
    "impressions": 37,
@@ -5129,19 +5137,19 @@
    "ctr": 0.46153846153846156
   },
   {
-   "key": "fresno unified calendar 26-27",
-   "clicks": 3,
-   "impressions": 13,
-   "posW": 13,
-   "position": 1,
-   "ctr": 0.23076923076923078
-  },
-  {
    "key": "veterans day free meals restaurants",
    "clicks": 3,
    "impressions": 13,
    "posW": 39,
    "position": 3,
+   "ctr": 0.23076923076923078
+  },
+  {
+   "key": "fresno unified calendar 26-27",
+   "clicks": 3,
+   "impressions": 13,
+   "posW": 13,
+   "position": 1,
    "ctr": 0.23076923076923078
   },
   {
@@ -5225,19 +5233,19 @@
    "ctr": 0.36363636363636365
   },
   {
-   "key": "nyt connections dec 3",
-   "clicks": 2,
-   "impressions": 11,
-   "posW": 88,
-   "position": 8,
-   "ctr": 0.18181818181818182
-  },
-  {
    "key": "when are the snap payments for december 2026 coming",
    "clicks": 2,
    "impressions": 11,
    "posW": 33,
    "position": 3,
+   "ctr": 0.18181818181818182
+  },
+  {
+   "key": "nyt connections dec 3",
+   "clicks": 2,
+   "impressions": 11,
+   "posW": 88,
+   "position": 8,
    "ctr": 0.18181818181818182
   },
   {
@@ -5278,14 +5286,6 @@
    "impressions": 9,
    "posW": 27,
    "position": 3,
-   "ctr": 0.2222222222222222
-  },
-  {
-   "key": "2027 calendar week numbers",
-   "clicks": 2,
-   "impressions": 9,
-   "posW": 18,
-   "position": 2,
    "ctr": 0.2222222222222222
   },
   {
@@ -7390,24 +7390,6 @@
  "crawl": [
   {
    "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
-   "AllOtherCodes": 362,
-   "BlockedByRobotsTxt": 0,
-   "Code2xx": 2976,
-   "Code301": 166,
-   "Code302": 60,
-   "Code4xx": 29,
-   "Code5xx": 2,
-   "ConnectionTimeout": 3,
-   "ContainsMalware": 0,
-   "CrawledPages": 5056,
-   "CrawlErrors": 529,
-   "Date": "/Date(1794009600000)/",
-   "DnsFailures": 0,
-   "InIndex": 3036,
-   "InLinks": 392
-  },
-  {
-   "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
    "AllOtherCodes": 361,
    "BlockedByRobotsTxt": 0,
    "Code2xx": 2976,
@@ -7927,6 +7909,24 @@
    "DnsFailures": 0,
    "InIndex": 6214,
    "InLinks": 712
+  },
+  {
+   "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+   "AllOtherCodes": 1150,
+   "BlockedByRobotsTxt": 337,
+   "Code2xx": 7383,
+   "Code301": 322,
+   "Code302": 58,
+   "Code4xx": 55,
+   "Code5xx": 1,
+   "ConnectionTimeout": 0,
+   "ContainsMalware": 0,
+   "CrawledPages": 9432,
+   "CrawlErrors": 45,
+   "Date": "/Date(1796688000000)/",
+   "DnsFailures": 0,
+   "InIndex": 6672,
+   "InLinks": 801
   }
  ],
  "failed": []
