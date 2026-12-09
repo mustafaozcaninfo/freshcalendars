@@ -108,7 +108,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/new-years-eve/"
     label: "When is New Year's Eve?"
-related: [uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, grand-arcade-cambridge-christmas-opening-hours-2026, cribbs-causeway-christmas-opening-hours-2026]
+related: [uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, drake-circus-plymouth-christmas-opening-hours-2026, cribbs-causeway-christmas-opening-hours-2026]
 downloads:
   - group: "Cabot Circus Christmas Hours 2026-27 printables"
     title: "Cabot Circus Christmas Hours 2026-27"
