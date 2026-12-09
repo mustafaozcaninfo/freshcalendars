@@ -3,7 +3,7 @@ title: "LHSAA Prep Classic 2026: Superdome Kickoff Times Dec. 10-12"
 description: "The Louisiana High School Athletic Association (LHSAA) plays 8 football finals Dec. 10-12 at the Superdome. All kickoffs in CT and ET, plus a printable."
 type: news
 publishedAt: "2026-11-13T11:08:00-05:00"
-updatedAt: "2026-12-05T13:30:00-05:00"
+updatedAt: "2026-12-09T07:20:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["lhsaa prep classic 2026", "louisiana high school football state championship 2026 schedule", "prep classic 2026 schedule", "lhsaa state championship 2026 times"]
@@ -98,7 +98,9 @@ downloads:
 draft: false
 ---
 
-**The Louisiana High School Athletic Association (LHSAA) schedules eight football state championship games for Thursday to Saturday, Dec. 10-12, 2026, at the Caesars Superdome in New Orleans, and its football page, read Dec. 5, lists all eight matchups after the Friday, Dec. 4 semifinals.** The event is the 2026 Allstate Sugar Bowl LHSAA Prep Classic. The table gives each kickoff in Central Time (CT), Eastern Time (ET), Mountain Time (MT) and Pacific Time (PT), with the teams by seed. LHSAA shows no home team, and the kickoff times are unchanged.
+**The Louisiana High School Athletic Association (LHSAA) schedules eight football state championship games for Thursday to Saturday, Dec. 10-12, 2026, at the Caesars Superdome in New Orleans, and its football page, read Dec. 9, lists all eight matchups after the Friday, Dec. 4 semifinals.** The event is the 2026 Allstate Sugar Bowl LHSAA Prep Classic. The table gives each kickoff in Central Time (CT), Eastern Time (ET), Mountain Time (MT) and Pacific Time (PT), with the teams by seed.
+
+[Kickoff times](#lhsaa-prep-classic-2026-schedule-and-kickoff-times) · [Tickets, TV and streaming](#lhsaa-prep-classic-tickets-tv-and-streaming-for-2026) · [Printable](#free-lhsaa-prep-classic-printable)
 
 ## LHSAA Prep Classic 2026 schedule and kickoff times
 
@@ -106,14 +108,14 @@ LHSAA's page prints the times without a time zone. New Orleans is on Central Tim
 
 | Day | Division and bracket | Kickoff (CT) | Kickoff (ET) | Kickoff (MT) | Kickoff (PT) | Teams |
 |---|---|---|---|---|---|---|
-| Thu., Dec. 10 | Division IV (Select) | 12 p.m. | 1 p.m. | 11 a.m. | 10 a.m. | No. 3 Kentwood vs. No. 4 Ouachita Christian |
-| Thu., Dec. 10 | Division IV (Non-Select) | 3:30 p.m. | 4:30 p.m. | 2:30 p.m. | 1:30 p.m. | No. 1 East Feliciana vs. No. 15 Homer |
-| Thu., Dec. 10 | Division III (Non-Select) | 7 p.m. | 8 p.m. | 6 p.m. | 5 p.m. | No. 2 St. James vs. No. 4 Kaplan |
-| Fri., Dec. 11 | Division II (Select) | 12 p.m. | 1 p.m. | 11 a.m. | 10 a.m. | No. 1 Archbishop Shaw vs. No. 3 Madison Prep |
-| Fri., Dec. 11 | Division III (Select) | 3:30 p.m. | 4:30 p.m. | 2:30 p.m. | 1:30 p.m. | No. 5 Calvary Baptist vs. No. 6 University Lab |
-| Fri., Dec. 11 | Division II (Non-Select) | 7 p.m. | 8 p.m. | 6 p.m. | 5 p.m. | No. 1 Neville vs. No. 2 Westgate |
-| Sat., Dec. 12 | Division I (Select) | 12 p.m. | 1 p.m. | 11 a.m. | 10 a.m. | No. 4 Alexandria vs. No. 7 Catholic-Baton Rouge |
-| Sat., Dec. 12 | Division I (Non-Select) | 3:30 p.m. | 4:30 p.m. | 2:30 p.m. | 1:30 p.m. | No. 4 Ruston vs. No. 6 Destrehan |
+| Thu., Dec. 10 | [Division IV (Select)](https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=IV&select=1) | 12 p.m. | 1 p.m. | 11 a.m. | 10 a.m. | No. 3 Kentwood vs. No. 4 Ouachita Christian |
+| Thu., Dec. 10 | [Division IV (Non-Select)](https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=IV&select=0) | 3:30 p.m. | 4:30 p.m. | 2:30 p.m. | 1:30 p.m. | No. 1 East Feliciana vs. No. 15 Homer |
+| Thu., Dec. 10 | [Division III (Non-Select)](https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=III&select=0) | 7 p.m. | 8 p.m. | 6 p.m. | 5 p.m. | No. 2 St. James vs. No. 4 Kaplan |
+| Fri., Dec. 11 | [Division II (Select)](https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=II&select=1) | 12 p.m. | 1 p.m. | 11 a.m. | 10 a.m. | No. 1 Archbishop Shaw vs. No. 3 Madison Prep |
+| Fri., Dec. 11 | [Division III (Select)](https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=III&select=1) | 3:30 p.m. | 4:30 p.m. | 2:30 p.m. | 1:30 p.m. | No. 5 Calvary Baptist vs. No. 6 University Lab |
+| Fri., Dec. 11 | [Division II (Non-Select)](https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=II&select=0) | 7 p.m. | 8 p.m. | 6 p.m. | 5 p.m. | No. 1 Neville vs. No. 2 Westgate |
+| Sat., Dec. 12 | [Division I (Select)](https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=I&select=1) | 12 p.m. | 1 p.m. | 11 a.m. | 10 a.m. | No. 4 Alexandria vs. No. 7 Catholic-Baton Rouge |
+| Sat., Dec. 12 | [Division I (Non-Select)](https://www.lhsaaonline.org/MainBracket32.aspx?s=1&y=2026&d=I&select=0) | 3:30 p.m. | 4:30 p.m. | 2:30 p.m. | 1:30 p.m. | No. 4 Ruston vs. No. 6 Destrehan |
 
 Each of the four divisions has a Select and a Non-Select bracket, which makes eight title games. Saturday has two games, not three, and the Division I Non-Select game is the last one on the schedule.
 
