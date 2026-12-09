@@ -1,0 +1,7 @@
+[
+  { "date": "2026-12-24", "label": "Overgate open from 9am on Christmas Eve, closing times vary by store" },
+  { "date": "2026-12-25", "label": "Overgate closed on Christmas Day" },
+  { "date": "2026-12-26", "label": "Overgate open 10am to 6pm on Boxing Day" },
+  { "date": "2026-12-31", "label": "Overgate open from 9am on New Year's Eve, closing times vary by store" },
+  { "date": "2027-01-01", "label": "Overgate closed on New Year's Day" }
+]

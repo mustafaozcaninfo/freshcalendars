@@ -1,0 +1,8 @@
+[
+  { "date": "2026-12-24", "label": "Kingfisher Centre open 9am to 5pm on Christmas Eve" },
+  { "date": "2026-12-25", "label": "Kingfisher Centre closed on Christmas Day" },
+  { "date": "2026-12-26", "label": "Kingfisher Centre open 10am to 5pm on Boxing Day" },
+  { "date": "2026-12-28", "label": "Kingfisher Centre open 10am to 5pm, substitute Boxing Day" },
+  { "date": "2026-12-31", "label": "Kingfisher Centre open 9am to 5pm on New Year's Eve" },
+  { "date": "2027-01-01", "label": "Kingfisher Centre open 10am to 5pm on New Year's Day" }
+]

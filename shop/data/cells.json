@@ -686,7 +686,7 @@
   },
   {
    "cat": "new-year-2027-party-supplies",
-   "status": "open",
+   "status": "live",
    "test": "wave-2",
    "want": 25,
    "min_price": 8,
@@ -702,11 +702,15 @@
     "parent_id": 206,
     "subtitle": "New Year's Eve party supplies marked 2027, compared by pieces in the kit, colors and sizes from each listing.",
     "meta_title": "New Year's Eve 2027 Party Supplies"
-   }
+   },
+   "cid": 281,
+   "live": "2026-12-09",
+   "products": 26,
+   "note": "26 new (third run of Dec. 9); 2 rejected by the writers as dated 2025 or 2026"
   },
   {
    "cat": "moon-phase-calendars",
-   "status": "open",
+   "status": "live",
    "test": "wave-2",
    "want": 25,
    "min_price": 8,
@@ -722,11 +726,15 @@
     "parent_id": 18,
     "subtitle": "2027 moon phase calendars, compared by format, size and what each listing shows for a day.",
     "meta_title": "Moon Phase Calendars"
-   }
+   },
+   "cid": 282,
+   "live": "2026-12-09",
+   "products": 19,
+   "note": "19 new (third run of Dec. 9), eight queries"
   },
   {
    "cat": "gardening-calendars",
-   "status": "open",
+   "status": "live",
    "test": "wave-2",
    "want": 20,
    "min_price": 8,
@@ -742,11 +750,15 @@
     "parent_id": 18,
     "subtitle": "2027 gardening calendars, compared by what the listing prints for each month, size and format.",
     "meta_title": "Gardening Calendars"
-   }
+   },
+   "cid": 283,
+   "live": "2026-12-09",
+   "products": 22,
+   "note": "22 new (third run of Dec. 9), eight queries; three are plantable seed paper calendars, kept to three of fourteen near-identical listings"
   },
   {
    "cat": "kids-magnetic-calendars",
-   "status": "open",
+   "status": "dropped: on Dec. 9 the pick gave 6 magnetic or wooden children's calendars that are new (eight queries, 149 listings; 39 already in the shop, 39 with no number in the title, the rest classroom pocket charts and bulletin board sets). Category 284 stays hidden and empty; nothing was imported. The shop holds this shape already inside a parent, so it can be tested only as a split",
    "test": "wave-2",
    "want": 25,
    "min_price": 10,
@@ -766,7 +778,7 @@
   },
   {
    "cat": "birthday-calendars",
-   "status": "open",
+   "status": "dropped: 13 pages passed on Dec. 9, under the floor of 15 (eleven queries, about 120 listings; 27 have no number in the title, 19 are off limits, the rest spare tag packs and color copies; the writers rejected 2 of 15 picks). Category 285 stays hidden; its 15 imported products stay hidden and unpublished. Two more boards that pass the filter would open it",
    "test": "wave-2",
    "want": 25,
    "min_price": 10,
@@ -786,7 +798,7 @@
   },
   {
    "cat": "baby-milestone-cards-and-calendars",
-   "status": "open",
+   "status": "live",
    "test": "wave-2",
    "want": 25,
    "min_price": 8,
@@ -803,7 +815,11 @@
     "parent_id": 18,
     "subtitle": "Baby first-year calendars and monthly milestone markers, compared by pieces, months covered and material.",
     "meta_title": "Baby Milestone Cards and Calendars"
-   }
+   },
+   "cid": 286,
+   "live": "2026-12-09",
+   "products": 26,
+   "note": "26 new (third run of Dec. 9): 12 blankets, 9 block, disc and sign sets, 5 first-year calendars"
   },
   {
    "cat": "chinese-calendars-2027",

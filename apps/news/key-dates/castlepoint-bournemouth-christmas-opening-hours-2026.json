@@ -1,0 +1,8 @@
+[
+  { "date": "2026-12-24", "label": "Castlepoint open 9am to 8pm on Christmas Eve" },
+  { "date": "2026-12-25", "label": "Castlepoint closed on Christmas Day" },
+  { "date": "2026-12-26", "label": "Castlepoint open 9am to 7pm on Boxing Day" },
+  { "date": "2026-12-28", "label": "Castlepoint bank holiday Monday, 10:30am to 4:30pm" },
+  { "date": "2026-12-31", "label": "Castlepoint open 9am to 8pm on New Year's Eve" },
+  { "date": "2027-01-01", "label": "Castlepoint open 10:30am to 4:30pm on New Year's Day" }
+]

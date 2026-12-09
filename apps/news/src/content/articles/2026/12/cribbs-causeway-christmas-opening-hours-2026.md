@@ -105,7 +105,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [cabot-circus-christmas-opening-hours-2026, westquay-christmas-opening-hours-2026, bicester-village-christmas-opening-hours-2026]
+related: [cabot-circus-christmas-opening-hours-2026, westquay-christmas-opening-hours-2026, drake-circus-plymouth-christmas-opening-hours-2026]
 downloads:
   - group: "Cribbs Causeway Christmas Hours 2026-27 printables"
     title: "Cribbs Causeway Christmas Hours 2026-27"
