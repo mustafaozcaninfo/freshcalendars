@@ -1,9 +1,9 @@
 ---
 title: "NCAA Volleyball Tournament 2026: Dates and Dec. 17-20 Finals"
-description: "National Collegiate Athletic Association (NCAA) volleyball bracket 2026 is out: first round Dec. 3-4, final Dec. 20. All 32 match times in ET and PT."
+description: "National Collegiate Athletic Association (NCAA) volleyball regionals are Dec. 10-13 with times and channels in ET and PT; semifinals Dec. 17, final Dec. 20."
 type: explainer
 publishedAt: "2026-11-06T06:00:00-05:00"
-updatedAt: "2026-11-30T03:35:00-05:00"
+updatedAt: "2026-12-09T11:20:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["ncaa volleyball tournament 2026 schedule", "volleyball final four 2026", "ncaa volleyball championship 2026 san antonio", "ncaa volleyball tournament 2026 dates"]
@@ -18,7 +18,7 @@ assets:
     group: ncaa-volleyball-2026
     title: "NCAA Volleyball Tournament 2026 Watch Guide: Dec. 17 and 20"
     subtitle: "National semifinals and championship at the Alamodome, San Antonio"
-    note: "Source: ESPN Press Room (Aug. 5 and Nov. 10, 2026), San Antonio Sports, Alamodome and NCAA bid specifications. Times shown are the Alamodome's listed event times; the NCAA bracket lists the semifinal time as to be announced."
+    note: "Source: ESPN Press Room (Aug. 5, Nov. 10 and Dec. 7, 2026), San Antonio Sports, Alamodome and NCAA bid specifications. Times shown are the Alamodome's listed event times; the NCAA bracket lists the semifinal time as to be announced."
     description: "A watch guide for the 2026 NCAA volleyball national semifinals on Dec. 17 and final on Dec. 20 in San Antonio, with Alamodome listed times in four U.S. zones."
     alt: "Printable NCAA volleyball tournament 2026 watch guide with the Dec. 17 semifinals and Dec. 20 final in San Antonio"
     data:
@@ -26,7 +26,7 @@ assets:
         - { start: "2026-12-17T17:30-06:00", title: "National semifinals", detail: "Alamodome listed event time", channel: "ESPN networks", airing: live, src: 3, quote: ["Dec 17 Time: 5:30PM", "Thursday, Dec. 17"] }
         - { start: "2026-12-20T14:30-06:00", title: "National championship game", detail: "Alamodome listed event time", channel: "ESPN networks", airing: live, src: 3, quote: ["Dec 20 Time: 2:30PM", "the National Championship Game on Sunday, Dec. 20."] }
       unconfirmed:
-        - { label: "Regionals, 4 sites", why: "The NCAA formula gives Fri.-Sat., Dec. 11-12; hosts not announced" }
+        - { label: "Regional finals matchups", why: "ESPN says matchups and additional scheduling details follow the regional semifinals" }
         - { label: "Semifinal start time", why: "The NCAA bracket lists it as to be announced; the Alamodome lists an event time only" }
 hero:
   src: ../../../../assets/news/ncaa-volleyball-tournament-2026-bracket-schedule-final-four-san-antonio/ncaa-volleyball-tournament-2026-bracket-schedule-final-four-san-antonio.webp
@@ -43,16 +43,16 @@ summary:
   - "ESPN Press Room says the 2026 NCAA women's volleyball semifinals are on Thursday, Dec. 17 and the national championship game on Sunday, Dec. 20, both at the Alamodome in San Antonio."
   - "The official NCAA.com bracket has 32 first-round matches: 16 on Thursday, Dec. 3 and 16 on Friday, Dec. 4. The second round is Dec. 4-5."
   - "No. 1 seeds are Nebraska, Kentucky, Louisville and Pittsburgh. The NCAA bracket lists the championship for Sunday, Dec. 20 at 3:30 p.m. ET (2:30 p.m. CT) and the semifinal time as to be announced."
-  - "The NCAA bid specifications put the regionals on Dec. 11-12; that day is our computation from the formula. The Alamodome lists a 5:30 p.m. Central Time (CT) event time on Dec. 17."
+  - "ESPN Press Room says the regional semifinals are Thursday-Friday, Dec. 10-11, and the regional finals Saturday-Sunday, Dec. 12-13; the finals matchups are not yet announced. The Alamodome lists a 5:30 p.m. Central Time (CT) event time on Dec. 17."
 faq:
   - q: "When is the 2026 NCAA volleyball championship?"
     a: "The national semifinals are Thursday, Dec. 17, 2026, and the national championship game is Sunday, Dec. 20, at the Alamodome in San Antonio, per ESPN Press Room."
   - q: "What time does the 2026 NCAA volleyball final start?"
     a: "The NCAA bracket lists the championship for Dec. 20 at 3:30 p.m. ET, which is 2:30 p.m. CT, matching the Alamodome's listed 2:30 p.m. event time. The bracket lists the semifinal time as to be announced."
   - q: "When are the NCAA volleyball tournament first round and regionals in 2026?"
-    a: "The official NCAA.com bracket sets the first round for Thursday-Friday, Dec. 3-4 and the second round for Friday-Saturday, Dec. 4-5. The regionals are Fri.-Sat., Dec. 11-12 by the NCAA's date formula (our computation)."
+    a: "The official NCAA.com bracket sets the first round for Thursday-Friday, Dec. 3-4 and the second round for Friday-Saturday, Dec. 4-5. The regional semifinals are Thu.-Fri., Dec. 10-11 and the regional finals Sat.-Sun., Dec. 12-13, per ESPN Press Room."
   - q: "Where can I watch the 2026 NCAA volleyball tournament?"
-    a: "ESPN Press Room says the tournament is shown entirely on ESPN. The channel for each match is not named."
+    a: "ESPN Press Room lists ESPN or ESPN2 for each regional semifinal and ESPN2 or ABC for the regional finals; see the regional table for each match."
   - q: "Where are the first-round volleyball matches played?"
     a: "The NCAA bracket does not list host sites or venues, so check the bracket on NCAA.com for site details."
   - q: "How do I get tickets for the volleyball finals in San Antonio?"
@@ -88,6 +88,10 @@ sources:
     url: "https://espnpressroom.com/press-release/espn-presents-2026-27-ncaa-fall-championship-action-with-700-hours-of-live-coverage/"
     publisher: "ESPN Press Room"
     date: "2026-11-10"
+  - title: "ESPN presents NCAA Division I Women's Volleyball Regional rounds, Dec. 10-13"
+    url: "https://espnpressroom.com/press-release/espn-presents-ncaa-division-i-womens-volleyball-regional-rounds-dec-10-13/"
+    publisher: "ESPN Press Room"
+    date: "2026-12-07"
 downloads:
   - group: "NCAA Volleyball Tournament 2026 Watch Guide printables"
     title: "NCAA Volleyball Tournament 2026 Watch Guide: Dec. 17 and 20"
@@ -106,9 +110,28 @@ related: [ncaa-mens-college-cup-2026-bracket-schedule-cary, ncaa-womens-college-
 draft: false
 ---
 
-**The official 2026 National Collegiate Athletic Association (NCAA) women's volleyball bracket is out: Nebraska, Kentucky, Louisville and Pittsburgh are the No. 1 seeds, the first round is Thursday-Friday, Dec. 3-4, and the final is Sunday, Dec. 20 at the Alamodome in San Antonio, according to NCAA.com.** Below: all 32 first-round matches with Eastern Time (ET) and Pacific Time (PT) times, the round dates and a one-page printable.
+**The official 2026 National Collegiate Athletic Association (NCAA) women's volleyball bracket is out: Nebraska, Kentucky, Louisville and Pittsburgh are the No. 1 seeds, the regionals are Dec. 10-13, the national semifinals are Thursday, Dec. 17 and the final is Sunday, Dec. 20 at the Alamodome in San Antonio, according to NCAA.com and ESPN Press Room.** Below: the 12 regional matches with Eastern Time (ET) and Pacific Time (PT) times and channels, all 32 first-round matches, the round dates and a one-page printable.
 
 The bracket was unveiled on the Nov. 29 selection show on ESPN, according to ESPN Press Room. NCAA.com lists the semifinals for Thursday, Dec. 17 with the time as to be announced, and the championship for Sunday, Dec. 20 at 3:30 p.m. ET (2:30 p.m. CT). Its bracket shows seeds 1 to 8 in four quadrants and names no host sites; the times on the page are shown in UTC, and we converted them to ET (UTC minus 5 hours) and PT (ET minus 3 hours).
+
+## NCAA volleyball regional schedule 2026: Dec. 10-13
+
+ESPN Press Room's Dec. 7, 2026 release lists the regional rounds for Dec. 10-13, and the times match the NCAA.com bracket. The top seeds hosted regionals, according to NCAA.com. Seeds are the quadrant seeds from the tables below. PT is ET minus 3 hours. The release says "Regional Finals matchups and additional scheduling details will be announced following the Regional Semifinals," so the finals matchups and which site plays in which slot are not yet announced. Arena names are not confirmed.
+
+| Date | Time (ET) | Time (PT) | Site | Matchup | Channel |
+|---|---|---|---|---|---|
+| Thu., Dec. 10 | 1 p.m. | 10 a.m. | Louisville, Ky. | (3) Arizona St. vs. (2) Southern Methodist (SMU) | ESPN2 |
+| Thu., Dec. 10 | 3:30 p.m. | 12:30 p.m. | Louisville, Ky. | (4) Tennessee vs. (1) Louisville | ESPN2 |
+| Thu., Dec. 10 | 7 p.m. | 4 p.m. | Pittsburgh, Pa. | (4) Kansas vs. (1) Pittsburgh | ESPN2 |
+| Thu., Dec. 10 | 9:30 p.m. | 6:30 p.m. | Pittsburgh, Pa. | (3) Brigham Young University (BYU) vs. (2) Florida | ESPN2 |
+| Fri., Dec. 11 | noon | 9 a.m. | Lexington, Ky. | (6) Indiana vs. (2) Wisconsin | ESPN |
+| Fri., Dec. 11 | 2:30 p.m. | 11:30 a.m. | Lexington, Ky. | (4) Purdue vs. (1) Kentucky | ESPN |
+| Fri., Dec. 11 | 6:30 p.m. | 3:30 p.m. | Lincoln, Neb. | (3) Oregon vs. (2) Penn St. | ESPN2 |
+| Fri., Dec. 11 | 9 p.m. | 6 p.m. | Lincoln, Neb. | (5) Texas vs. (1) Nebraska | ESPN2 |
+| Sat., Dec. 12 | 6:30 p.m. | 3:30 p.m. | Not yet announced | To be announced | ESPN2 |
+| Sat., Dec. 12 | 9 p.m. | 6 p.m. | Not yet announced | To be announced | ESPN2 |
+| Sun., Dec. 13 | 1 p.m. | 10 a.m. | Not yet announced | To be announced | ABC |
+| Sun., Dec. 13 | 3:30 p.m. | 12:30 p.m. | Not yet announced | To be announced | ABC |
 
 ## NCAA volleyball tournament 2026 first-round schedule by quadrant
 
@@ -144,7 +167,7 @@ The first round has 16 matches on Thu., Dec. 3 and 16 on Fri., Dec. 4. Two first
 
 | Match | First round (ET) | First round (PT) | Second round (ET) |
 |---|---|---|---|
-| (2) Southern Methodist (SMU) vs. Incarnate Word (UIW) | Fri., Dec. 4, 8 p.m. | Fri., Dec. 4, 5 p.m. | Sat., Dec. 5, 8 p.m. |
+| (2) SMU vs. Incarnate Word (UIW) | Fri., Dec. 4, 8 p.m. | Fri., Dec. 4, 5 p.m. | Sat., Dec. 5, 8 p.m. |
 | Colorado vs. (7) Illinois | Fri., Dec. 4, 5 p.m. | Fri., Dec. 4, 2 p.m. | Sat., Dec. 5, 8 p.m. |
 | (6) University of California, Los Angeles (UCLA) vs. Colorado St. | Thu., Dec. 3, 6 p.m. | Thu., Dec. 3, 3 p.m. | Fri., Dec. 4, 8 p.m. |
 | San Diego vs. (3) Arizona St. | Thu., Dec. 3, 8 p.m. | Thu., Dec. 3, 5 p.m. | Fri., Dec. 4, 8 p.m. |
@@ -168,13 +191,14 @@ The first round has 16 matches on Thu., Dec. 3 and 16 on Fri., Dec. 4. Two first
 
 ## NCAA volleyball tournament 2026 round dates
 
-The NCAA's bid specifications set the regionals for the "Weekend following First/Second Rounds (Friday-Saturday)." Thanksgiving is Thursday, Nov. 26, 2026 (see [when is Thanksgiving](/when-is/thanksgiving/)). The first and second round days come from the official bracket; the regional days are our computation from that formula, not an NCAA announcement.
+Thanksgiving is Thursday, Nov. 26, 2026 (see [when is Thanksgiving](/when-is/thanksgiving/)). The first and second round days come from the official bracket; the regional days come from ESPN Press Room.
 
 | Round | Sites | Days | Source |
 |---|---|---|---|
 | First round | See the NCAA bracket (no venues listed) | Thu.-Fri., Dec. 3-4 | NCAA.com bracket |
 | Second round | See the NCAA bracket (no venues listed) | Fri.-Sat., Dec. 4-5 | NCAA.com bracket |
-| Regionals | 4 sites | Fri.-Sat., Dec. 11-12 (computed) | NCAA bid specifications |
+| Regional semifinals | Louisville, Pittsburgh, Lexington, Lincoln | Thu.-Fri., Dec. 10-11 | ESPN Press Room |
+| Regional finals | Not yet announced | Sat.-Sun., Dec. 12-13 | ESPN Press Room |
 | National semifinals (the final four) | Alamodome, San Antonio | Thu., Dec. 17 (time to be announced on the bracket) | ESPN Press Room, NCAA.com bracket |
 | National championship game | Alamodome, San Antonio | Sun., Dec. 20, 3:30 p.m. ET | ESPN Press Room, NCAA.com bracket |
 
@@ -203,4 +227,4 @@ In 2025, Texas A&M beat Kentucky 3-0 in the final on Sunday, Dec. 21, 2025, at T
 
 ## Is there a printable NCAA volleyball schedule for 2026?
 
-Yes. The one-page watch guide lists the Dec. 17 national semifinals and the Dec. 20 championship game with the Alamodome's listed times in four U.S. zones, and marks the regionals and the semifinal start time as not yet confirmed. The first-round times are in the table above. Keep it beside the [December 2026 printable calendar](/december-calendars.html) or a [printable weekly calendar](/printable-weekly-calendar.html). For the other college postseason, see the [college football bowl schedule](/news/college-football-bowl-schedule-2026-27-dates-times-tv-cfp/); for the earlier college basketball tournaments, see [Feast Week 2026](/news/feast-week-2026-college-basketball-tournaments-dates-maui-battle-4-atlantis-players-era/). Dates and times can change; check ncaa.com and ESPN listings.
+Yes. The one-page watch guide lists the Dec. 17 national semifinals and the Dec. 20 championship game with the Alamodome's listed times in four U.S. zones, and marks the regional finals matchups and the semifinal start time as not yet confirmed. The first-round times are in the table above. Keep it beside the [December 2026 printable calendar](/december-calendars.html) or a [printable weekly calendar](/printable-weekly-calendar.html). For the other college postseason, see the [college football bowl schedule](/news/college-football-bowl-schedule-2026-27-dates-times-tv-cfp/); for the earlier college basketball tournaments, see [Feast Week 2026](/news/feast-week-2026-college-basketball-tournaments-dates-maui-battle-4-atlantis-players-era/). Dates and times can change; check ncaa.com and ESPN listings.

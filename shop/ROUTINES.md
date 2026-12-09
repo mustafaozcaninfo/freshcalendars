@@ -124,6 +124,12 @@ Routine 5 judges a test cell on the first Monday it is seven days live, by click
 
 Each review writes the test table in `weekly.md` (cell, products, clicks, per 100, verdict) and opens the next wave: six to twelve new test cells in shapes not tried, chosen from what passed. The target is 10,000 live products reached only through cells that passed or families at 15 or more; do not add volume to reach the number.
 
+### Test wave 2 (opened Dec. 9, 2026) and the first content test
+
+What wave 1 taught: five of twelve cells were dropped at the pick because the shop already held that shape inside a parent category. So a test cell is now chosen only after a supply scan (one Creators API search of two pages: 20 or more listings, under a quarter already in the shop, most with five bullets). Wave 2 passed that scan: moon phase calendars, gardening calendars, kids' magnetic calendars, birthday calendars, baby milestone cards and calendars, New Year's Eve 2027 party supplies (judged on Jan. 4, then hidden as out of season whatever it reads), 2027 Chinese calendars, e-ink calendars, sand timers, Bible verse daily calendars, astrology planners and datebooks. Routine 2 takes test cells before the planner and digital splits.
+
+Content test C1 (Routine 3, from Dec. 10): the two free guide slots a day go for five days to two guide types the shop has too few of to read: `comparison` (one brand or model against another, both live and in stock: digital calendars first, then planner brands with clicks) and `review` (one product with clicks in `reports/daily.md`'s top categories, built from its listing and its Fresh Calendars Score; never a claim of testing). Ten guides in all. Routine 5 reads them on Dec. 21 by ChatGPT landings per guide against `best` (0.88 in four sampled days): 0.5 or more keeps the type, under 0.25 ends it.
+
 ## Christmas push (Dec. 8 to Dec. 25, 2026; the owner's order of Dec. 8)
 
 Until Dec. 25 the daily routines run at double volume. After Dec. 25 this section no longer applies; the weekly review of Dec. 28 deletes it.
