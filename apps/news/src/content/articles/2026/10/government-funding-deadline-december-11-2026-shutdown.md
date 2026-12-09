@@ -1,9 +1,9 @@
 ---
 title: "Government Shutdown Deadline Dec. 11, 2026: Lame-Duck Calendar"
-description: "Federal funding runs out after Friday, Dec. 11, 2026 under a stopgap law signed Sept. 2. What a lapse would affect and the lame-duck calendar after Nov. 3."
+description: "As of Dec. 9, 2026, Congress has not passed new funding; money runs out Dec. 11. A House committee bill would run to March 19, 2027. What a lapse affects."
 type: news
 publishedAt: "2026-10-18T08:50:00-04:00"
-updatedAt: "2026-11-28T15:45:00-05:00"
+updatedAt: "2026-12-09T07:20:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["government shutdown deadline 2026", "December 11 2026 shutdown", "continuing resolution 2027", "H.R. 6500", "lame duck session 2026"]
@@ -14,13 +14,12 @@ hero:
   title: "Federal government funding deadline, Friday, Dec. 11, 2026"
   caption: "Federal agencies are funded through Friday, Dec. 11, 2026 under a stopgap law signed Sept. 2; the deadline falls five weeks after Election Day."
 summary:
-  - "Federal agencies are funded through Friday, Dec. 11, 2026, under a stopgap law signed Sept. 2."
-  - "The House cleared the bill 370-48 on Sept. 1; it also extends surface transportation and veterans programs."
+  - "As of Wed., Dec. 9, 2026, Congress has not passed new funding; on Dec. 8 House Appropriations released a stopgap bill that would run to March 19, 2027."
+  - "Federal agencies are funded through Friday, Dec. 11, 2026, under H.R. 6500, signed Sept. 2 after a 370-48 House vote."
   - "Without new funding, money lapses at the end of Dec. 11, five weeks after the Nov. 3 election."
-  - "Congress returned on Monday, Nov. 9, for a five-week lame-duck session; the Senate's schedule had Nov. 23 to 27 off for Thanksgiving."
 faq:
   - q: "When is the next government shutdown deadline?"
-    a: "Friday, Dec. 11, 2026. A continuing resolution signed on Sept. 2, 2026 funds federal agencies through that date."
+    a: "Friday, Dec. 11, 2026. A continuing resolution signed on Sept. 2, 2026 funds federal agencies through that date. As of Dec. 9, no new funding law has passed."
   - q: "What law is funding the government now?"
     a: "H.R. 6500, the Continuing Appropriations and Extensions Act, 2027. President Trump signed it on Sept. 2, 2026, after the House agreed to the Senate's changes 370-48 on Sept. 1."
   - q: "Is the government open right now?"
@@ -28,6 +27,18 @@ faq:
   - q: "What happens if Congress misses Dec. 11?"
     a: "Agencies without funding would begin a shutdown under their contingency plans. In past shutdowns, Social Security payments continued and the Postal Service, which runs on its own revenue, kept delivering mail."
 sources:
+  - title: "Committee Releases Bipartisan Measure to Keep Government Open, Enact Two Full-Year Funding Bills"
+    url: "https://appropriations.house.gov/news/press-releases/committee-releases-bipartisan-measure-keep-government-open-enact-two-full-year"
+    publisher: "House Committee on Appropriations"
+    date: "2026-12-08"
+  - title: "Senate Appropriations Committee Releases Continuing Resolution, Two Full-Year Funding Bills"
+    url: "https://www.appropriations.senate.gov/news/majority/senate-appropriations-committee-releases-continuing-resolution-two-full-year-funding-bills"
+    publisher: "Senate Committee on Appropriations"
+    date: "2026-12-08"
+  - title: "Senate Floor Activity"
+    url: "https://www.senate.gov/legislative/floor_activity_pail.htm"
+    publisher: "U.S. Senate"
+    date: "2026-12-09"
   - title: "Congressional Bill H.R. 6500 Signed into Law"
     url: "https://www.whitehouse.gov/briefings-statements/2026/09/congressional-bill-h-r-6500-signed-into-law/"
     publisher: "The White House"
@@ -71,7 +82,14 @@ related: [supreme-court-december-2026-arguments-dates-cases, medicare-open-enrol
 draft: false
 ---
 
-The federal government is funded through **Friday, Dec. 11, 2026**, under a stopgap spending law President Donald Trump signed on Sept. 2. That makes Dec. 11 the next shutdown deadline. It falls five weeks after the Nov. 3 midterm election, in the lame-duck session, when a Congress whose members may already have lost their seats has to finish the year's spending bills.
+**As of Wednesday, Dec. 9, 2026, Congress has not passed new funding, so money for federal agencies runs out at the end of Friday, Dec. 11, under the stopgap law President Donald Trump signed Sept. 2; on Dec. 8 the House Appropriations Committee released a new stopgap bill that would run to March 19, 2027, and the Senate Appropriations Committee released its own.** The deadline falls five weeks after the Nov. 3 midterm election, in the lame-duck session, when a Congress whose members may already have lost their seats has to finish the year's spending bills.
+
+## Where the Dec. 11 funding deadline stands
+
+- **Dec. 8, 2026, House:** The House Appropriations Committee released the "Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027." Its release says "A clean, straightforward continuing resolution extends funding through March 19 2027," and the bill enacts two full-year bills, Legislative Branch and Military Construction and Veterans Affairs.
+- **Dec. 8, 2026, Senate:** The Senate Appropriations Committee released a "Further Continuing Appropriations Act, 2027" plus the full-year Military Construction and Veterans Affairs and Legislative Branch bills. Its page gives no end date or floor timing.
+- **Votes:** No bill number, floor vote or date for either chamber had been posted as of Dec. 9. The House Rules Committee's Dec. 9 meeting lists other bills, and the Senate floor log for Dec. 8 shows no appropriations vote. The vote date is not yet announced.
+- **Deadline:** Dec. 11 remains the operative deadline under H.R. 6500.
 
 ## What Congress passed
 
@@ -99,7 +117,7 @@ If neither full-year spending bills nor another stopgap become law by the end of
 
 ## A short lame-duck calendar
 
-Congress came back on Monday, Nov. 9, for what ABC News and the Rapid City, S.D., station site kotatv.com both described as a five-week session. ABC News reported that day that lawmakers were "far from striking a deal to avert a government shutdown." The Senate's tentative 2026 schedule marked Nov. 23 to 27 as a state work period for Thanksgiving and marks Dec. 21 to 31 as another, so the Senate has about four weeks of session before the deadline. House Appropriations Committee Chairman Tom Cole of Oklahoma has said the time before the deadline is not enough to finish full-year bills, Fox News reported, which raises the odds of another stopgap. On Nov. 18, after the Senate made all twelve of its fiscal 2027 spending bills public, Cole said in a committee statement that he is "ready and determined to move as many full-year FY27 bills as possible before the end of the year" and is working with his counterparts to "avoid an unnecessary shutdown." As of Nov. 27, no new stopgap or full-year bill has been announced for a floor vote.
+Congress came back on Monday, Nov. 9, for what ABC News and the Rapid City, S.D., station site kotatv.com both described as a five-week session. ABC News reported that day that lawmakers were "far from striking a deal to avert a government shutdown." The Senate's tentative 2026 schedule marked Nov. 23 to 27 as a state work period for Thanksgiving and marks Dec. 21 to 31 as another, so the Senate has about four weeks of session before the deadline. House Appropriations Committee Chairman Tom Cole of Oklahoma has said the time before the deadline is not enough to finish full-year bills, Fox News reported, which raises the odds of another stopgap. On Nov. 18, after the Senate made all twelve of its fiscal 2027 spending bills public, Cole said in a committee statement that he is "ready and determined to move as many full-year FY27 bills as possible before the end of the year" and is working with his counterparts to "avoid an unnecessary shutdown."
 
 Spending is not the only item waiting. The Senate has also not voted on the House-passed bill to make daylight saving time permanent; our [daylight saving time report](/news/daylight-saving-time-ends-november-1-2026/) covers that bill. Any bill not passed by Jan. 3, 2027 dies with the 119th Congress.
 
@@ -119,6 +137,7 @@ The most recent full shutdown, from Oct. 1 to Nov. 12, 2025, lasted 43 days, the
 - **Monday, Nov. 9:** Congress returned for the lame-duck session.
 - **Wednesday, Nov. 18:** The Senate made all twelve fiscal 2027 spending bills public; Cole pushed for full-year bills.
 - **Monday, Nov. 23, to Friday, Nov. 27:** Senate state work period for Thanksgiving (Nov. 26), per its tentative schedule; it has ended.
+- **Tuesday, Dec. 8:** House and Senate Appropriations Committees released stopgap bills; the House committee's would run to March 19, 2027.
 - **Friday, Dec. 11:** Funding deadline.
 - **Sunday, Jan. 3, 2027:** The 119th Congress ends and the 120th begins.
 
