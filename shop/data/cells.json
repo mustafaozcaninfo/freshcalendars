@@ -686,7 +686,7 @@
   },
   {
    "cat": "new-year-2027-party-supplies",
-   "status": "open",
+   "status": "live",
    "test": "wave-2",
    "want": 25,
    "min_price": 8,
@@ -702,11 +702,15 @@
     "parent_id": 206,
     "subtitle": "New Year's Eve party supplies marked 2027, compared by pieces in the kit, colors and sizes from each listing.",
     "meta_title": "New Year's Eve 2027 Party Supplies"
-   }
+   },
+   "cid": 281,
+   "live": "2026-12-09",
+   "products": 26,
+   "note": "26 new (third run of Dec. 9); 2 rejected by the writers as dated 2025 or 2026"
   },
   {
    "cat": "moon-phase-calendars",
-   "status": "open",
+   "status": "live",
    "test": "wave-2",
    "want": 25,
    "min_price": 8,
@@ -722,7 +726,11 @@
     "parent_id": 18,
     "subtitle": "2027 moon phase calendars, compared by format, size and what each listing shows for a day.",
     "meta_title": "Moon Phase Calendars"
-   }
+   },
+   "cid": 282,
+   "live": "2026-12-09",
+   "products": 19,
+   "note": "19 new (third run of Dec. 9), eight queries"
   },
   {
    "cat": "gardening-calendars",
@@ -746,7 +754,7 @@
   },
   {
    "cat": "kids-magnetic-calendars",
-   "status": "open",
+   "status": "dropped: on Dec. 9 the pick gave 6 magnetic or wooden children's calendars that are new (eight queries, 149 listings; 39 already in the shop, 39 with no number in the title, the rest classroom pocket charts and bulletin board sets). Category 284 stays hidden and empty; nothing was imported. The shop holds this shape already inside a parent, so it can be tested only as a split",
    "test": "wave-2",
    "want": 25,
    "min_price": 10,
