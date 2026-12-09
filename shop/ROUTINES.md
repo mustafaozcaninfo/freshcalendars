@@ -26,7 +26,7 @@ Set up Dec. 7, 2026 by the owner's order: the shop grows by products, in the fam
 5. New products, only in Grow families and in shapes that passed a test.
 6. Tests: one small category per new shape, at most twelve open at a time (Tests, below).
 
-**4. Scores and reviews.** A Fresh Calendars Score is published only on products in Grow families that have clicks, with Jessica Hartwell's approval at 4.0 or more. No invented reviews, no platform stars touched.
+**4. Scores and reviews.** A Fresh Calendars Score is published only on products in Grow families that have clicks, at 4.0 or more. The owner relayed a standing approval on Dec. 9, 2026: a score that passes the method and its checker (`ratings/METHODS.md`, `batches/rev2/check.py`) at 4.0 or more is published without asking again and listed in `ratings/approved-<date>.md`. A score is never raised by hand and a score under 4.0 is not shown. No invented reviews, no platform stars touched.
 
 **5. Learning is written down.** Each Monday Routine 5 adds dated lines to `shop/reports/learned.md`: what the week proved, what it disproved, and the rule that changed. A rule in this file changes only with a line there that gives the numbers. A session that finds this file and `learned.md` disagreeing fixes this file.
 
