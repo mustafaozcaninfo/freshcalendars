@@ -466,6 +466,11 @@ What the reads showed that day:
 - `store/images` also returns a `footer_box` slot. `settings/tags` has `tag_rules_enabled`, `ai_tag_new_products`, `tag_page_min_products`; `settings/person` has `author_line`.
 - A boolean in a query string must be `1` or `0`: `internal-links?orphans=false` answers 422.
 
+**Fresh Connect, Dec. 11, 2026.** The owner added the connector "Fresh Connect by FreshStore" (`https://my.freshstore.com/mcp`, OAuth, no key) to their Claude account; a session started after that has its tools. It sees one site, id 8433245. It gives what our key cannot: `site_audit`, `recent_activity`, `search_performance` (Google and Bing), `undo_change`, `restore_content`, `bulk_update_text`, `chip_balance`. It cannot touch header or footer scripts, HTML hooks, webhooks or API keys, so the design push still runs with the key. The guardrails of section 3 apply to its tools the same way; deletes, affiliate tags, custom CSS, styles and Article Factory ask the owner first. First reads:
+- **Audit:** 924 out-of-stock offers, 150 of them switched on and on live products, and 115 live products with no offer in stock; one menu category with no products (335, "Home and Office Devices Compared"); no missing meta, no warnings. The Image Checker has never run (it starts only from the admin page). "Thin pages" lists our 43 own pages at 0 words: they are built from Sections, which the count does not read, so it is not a fault. Four design images have no alt text (default social image, default listing image, the two site icons). The twins check is skipped above 3,000 live products: use `store/product-twins`.
+- **Activity:** shows who changed what (`you` through the API, `FreshStore` for background work) and the owner's notifications, which carry the platform's estimated commission per batch of clicks.
+- **Google, Nov. 10 to Dec. 8:** 1,371 clicks, 153,537 impressions, click rate 0.89%, average position 15.6. Top pages by clicks: the Erin Condren, Happy Planner, Passion Planner and Hobonichi alternatives guides, the Bosch advent calendar product and the fishing advent calendars guide.
+
 ## 10. What the API cannot do (admin only)
 
 - Create API keys, or one key for several sites.
