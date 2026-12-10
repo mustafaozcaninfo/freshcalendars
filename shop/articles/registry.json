@@ -2313,13 +2313,11 @@
  },
  {
   "slug": "how-to-use-a-budget-planner",
+  "id": 62,
+  "title": "How to Use a Budget Planner: Month 1 Steps and 3-Paycheck Months",
   "type": "legacy",
   "primary_query": "how to use a budget planner: month 1 steps and 3-paycheck months",
   "cluster": "how-to-use-a-budget-planner",
-  "id": 62,
-  "title": "How to Use a Budget Planner: Month 1 Steps and 3-Paycheck Months",
-  "enabled": true,
-  "published_at": "2026-11-22T14:30:00.000000Z",
   "products": [
    211,
    231,
@@ -2340,11 +2338,18 @@
    "What size are these budget planners?",
    "Next steps"
   ],
+  "related": [],
+  "image": "https://images.unsplash.com/photo-1591078357185-baad397d3127?ixid=M3w5NTExMTl8MHwxfHNlYXJjaHwzfHxleGlzdGluZ3xlbnwxfDB8fHwxNzk2OTI5NzYxfDA&ixlib=rb-4.1.0&w=2400&fit=max&q=85&fm=jpg",
+  "published_at": "2026-11-22T14:30:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
-   "211": 9.99,
+   "211": 8.98,
    "231": 29.99,
    "711": 5.99,
-   "712": 11.99,
+   "712": 9.99,
    "1602": 9.99
   }
  },
@@ -2866,13 +2871,11 @@
  },
  {
   "slug": "best-dotted-journals",
+  "id": 77,
+  "title": "Best Dotted Journals: Paper Weight and Cost per 100 Pages",
   "type": "legacy",
   "primary_query": "best dotted journals: paper weight and cost per 100 pages",
   "cluster": "best-dotted-journals",
-  "id": 77,
-  "title": "Best Dotted Journals: Paper Weight and Cost per 100 Pages",
-  "enabled": true,
-  "published_at": "2026-11-23T14:00:00.000000Z",
   "products": [
    44,
    214,
@@ -2898,15 +2901,22 @@
    "Starter kits with pens and stencils: Y&I and feela",
    "How many pages a day does a journal give in 2027?"
   ],
+  "related": [],
+  "image": "https://images.pexels.com/photos/40636408/pexels-photo-40636408.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "published_at": "2026-11-23T14:00:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
-   "44": 18.66,
-   "214": 27.99,
+   "44": 21.95,
+   "214": 29.99,
    "223": 23.99,
    "250": 14.95,
    "252": 24.95,
-   "886": 15.26,
+   "886": 17.95,
    "1113": 25.99,
-   "1194": 11.99,
+   "1194": 14.99,
    "1238": 24.95
   }
  },
@@ -7679,19 +7689,19 @@
   "published_at": "2026-11-21T10:50:02.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-21",
+  "price_checked": "2026-12-10",
   "refresh_by": "2026-12-21",
   "prices": {
-   "5083": 218.39,
+   "5083": 159.39,
    "5085": 229.99,
-   "5103": 159.99,
-   "5106": 229.99,
-   "5112": 186.99,
-   "5114": 229.49,
-   "5115": 162.99,
-   "5417": 249.0,
+   "5103": 199.99,
+   "5106": 239.99,
+   "5112": 197.49,
+   "5114": 269.99,
+   "5115": 156.99,
+   "5417": 209.99,
    "5427": 764.99,
-   "5464": 249.99
+   "5464": 279.99
   }
  },
  {
@@ -7989,21 +7999,20 @@
   "published_at": "2026-11-21T10:53:20.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-21",
+  "price_checked": "2026-12-10",
   "refresh_by": "2026-12-21",
   "prices": {
-   "5276": 40.02,
+   "5276": 41.97,
    "5281": 59.99,
-   "5285": 34.99,
-   "5288": 32.99,
-   "5294": 38.99,
-   "5295": 37.39,
-   "5297": 34.99,
-   "5298": 50.99,
+   "5285": 39.99,
+   "5288": 39.95,
+   "5294": 34.99,
+   "5295": 43.99,
+   "5297": 39.99,
+   "5298": 59.99,
    "5306": 44.22,
    "5307": 41.59,
-   "5309": 34.99,
-   "5311": 54.99
+   "5309": 28.99
   }
  },
  {
