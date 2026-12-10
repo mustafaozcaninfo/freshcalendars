@@ -1,61 +1,6 @@
 {
   "experiments": [
     {
-      "slug": "college-spring-break-2027-dates-universities",
-      "changedAt": "2026-11-23",
-      "what": "title: \"College Spring Break 2027: Dates for 37 Universities, Feb. 27-Apr. 4\" → \"College Spring Break 2027: Most Schools Off Mar. 8-12 or Mar. 15-19\"; description and first sentence"
-    },
-    {
-      "slug": "christmas-2026-calendar-printable-countdown",
-      "changedAt": "2026-11-23",
-      "what": "title: \"Christmas 2026 Countdown: Days Until Friday, Dec. 25, Printable\" → \"What Day Is Christmas 2026? Friday, Dec. 25, Printable Countdown\"; lede opens \"Christmas 2026 is on Friday, Dec. 25\", weekday H2 moved above the clock, day counts from Nov. 23"
-    },
-    {
-      "slug": "uk-bank-holidays-2027-dates-england-scotland-northern-ireland",
-      "changedAt": "2026-11-23",
-      "what": "title unchanged \"Bank Holidays 2027: UK Dates and Free Printable List\"; lede opens with eight England and Wales bank holidays and New Year's Day Fri. Jan. 1, table H2 now \"UK public holidays 2027 by nation\""
-    },
-    {
-      "slug": "federal-holidays-2027-observed-dates-list",
-      "changedAt": "2026-11-23",
-      "what": "title unchanged \"Federal Holidays 2027: 11 Observed Dates and a Dec. 31 Day Off\"; table H2 now \"OPM federal holidays 2027: the 11 dates\", July 5 row links the July 4 2027 story, Fed wording fixed (Reserve Banks open, Board of Governors closed on June 18, Dec. 24, Dec. 31)"
-    },
-    {
-      "slug": "canada-statutory-holidays-2027-federal-general-holidays",
-      "changedAt": "2026-11-23",
-      "what": "title unchanged: \"2027 Stat Holidays Canada: 10 Federal Holidays, Thanksgiving Oct. 11\"; H2 \"Long weekends in 2027\" → \"Civic Holiday 2027 and the other long weekends\" with a Canada Day Jul. 1 / Civic Holiday Aug. 2 / Labour Day Sept. 6 table, Civic Holiday not on the Canada Labour Code s.166 list, CRA 2026 \"excluding Quebec\" quote; \"Canadian public holidays 2027\" in the first paragraph; dead canad"
-    },
-    {
-      "slug": "ramadan-2027-calendar-dates-timetable",
-      "changedAt": "2026-11-23",
-      "what": "title: \"Ramadan 2027 Date: Expected Feb. 8, Suhoor and Iftar Times\" → \"Ramadan 2027 Calendar: Expected Feb. 8 Start, Suhoor and Iftar Times\"; H2 \"Ramadan 2027 calendar for U.S. cities\"; first sentence \"expected to start on Monday, Feb. 8\"; Fiqh Council of North America still gives Feb. 8 and Eid March 9; Umm al-Qura page unreadable by script"
-    },
-    {
-      "slug": "dcps-calendar-2026-27-dc-public-schools-breaks",
-      "changedAt": "2026-11-23",
-      "what": "title: \"DCPS Spring Break 2027: March 22-26, Last Day June 17\" → \"DCPS Calendar 2026-27: Winter Break Dec. 21-Jan. 1, Last Day June 17\"; description opens \"District of Columbia Public Schools (DCPS) calendar 2026-27:\"; stale \"next day off Nov. 11\" lede and Election Day bullet now Nov. 25-27"
-    },
-    {
-      "slug": "wake-county-public-schools-calendar-2026-27-traditional",
-      "changedAt": "2026-11-23",
-      "what": "title: \"WCPSS Calendar 2026-27: Winter Break Dec. 21-Jan. 1, Last Day June 8\" → \"WCPSS Traditional Calendar 2026-27: Winter Break Dec. 21-Jan. 1\"; last day June 8 in the first sentence"
-    },
-    {
-      "slug": "san-diego-unified-calendar-2026-27-breaks",
-      "changedAt": "2026-11-23",
-      "what": "title: \"San Diego Unified Calendar 2026-27: Thanksgiving Break Nov. 23-27\" → \"SDUSD Calendar 2026-27: Winter Break Dec. 21-Jan. 4, Last Day May 26\"; caption names winter break"
-    },
-    {
-      "slug": "denver-public-schools-calendar-2026-27-breaks",
-      "changedAt": "2026-11-23",
-      "what": "title: \"Denver Public Schools Calendar 2026-27: Last Day Is June 4\" → \"DPS Calendar 2026-27: Denver Winter Break Dec. 21-Jan. 1, Ends June 4\"; H2 \"DPS spring break 2027: March 29 to April 2\" added; source moved to the revised district PDF of June 16, 2026: its holiday list drops Cesar Chavez Day (7 dates, Dec. 25 not listed), planning-day list now published, Sept. 28 planning day confirmed; printa"
-    },
-    {
-      "slug": "hawaii-public-schools-calendar-2026-27-breaks",
-      "changedAt": "2026-11-23",
-      "what": "title: \"Hawaii Public Schools Calendar 2026-27: Spring Break Mar. 15-19\" → \"Hawaii DOE Calendar 2026-27: Winter Break Dec. 21-Jan. 1, Ends May 27\"; first sentence names the Hawaii Department of Education (DOE) calendar; stale \"Veterans' Day is next\" lede and caption now Thanksgiving Nov. 26-27 then winter break"
-    },
-    {
       "slug": "miami-dade-school-calendar-2026-27-breaks",
       "changedAt": "2026-11-24",
       "what": "title: \"Miami-Dade School Calendar 2026-27: Last Day Is June 3\" → \"Miami-Dade School Calendar 2026-27: Winter Recess Dec. 21-Jan. 1\"; H2 \"Miami-Dade spring break 2027: March 22-26\" added; description leads with winter recess"
@@ -176,18 +121,6 @@
       "what": "title: \"Starbucks Holiday Menu 2026 Began Nov. 5; Red Cup Day Is Nov. 17\" → \"Starbucks Holiday Menu 2026: New Tiramisu Velvet Latte, Every Drink\"; description, first sentence, first H2 (Bing and Search Console)"
     },
     {
-      "slug": "cta-holiday-train-2026-schedule-lines-dates",
-      "changedAt": "2026-12-01",
-      "kind": "ux",
-      "what": "second paragraph cut to one sentence, jump line to the schedule, Santa stops and Holiday Bus added, Nov. 27-28 rows moved to an \"Already run\" line"
-    },
-    {
-      "slug": "elf-on-the-shelf-2026-arrival-ideas-calendar-printable",
-      "changedAt": "2026-12-01",
-      "kind": "ux",
-      "what": "jump links to tonight's idea and the printable, 29-night ideas table moved up to the second H2, return-date section cut to its table and the brand quote"
-    },
-    {
       "slug": "is-heb-open-thanksgiving-2026-christmas-eve-hours",
       "changedAt": "2026-12-01",
       "what": "title: \"Is H-E-B Open on Thanksgiving 2026? 6 a.m. to Noon, Pharmacy Closed\" → \"Is H-E-B Open on Christmas Eve 2026? Hours and Last Year's Times\"; Christmas section first, Thanksgiving in past tense"
@@ -201,6 +134,75 @@
       "slug": "madison-metropolitan-school-district-calendar-2026-27",
       "changedAt": "2026-12-02",
       "what": "title: \"MMSD Calendar 2026-27: Winter Break Dec. 21 to Jan. 1\" → \"MMSD Calendar 2026-27: Winter Break Dec. 21, Spring Break March 22-26\"; description names the last day and that no full district PDF is out yet"
+    },
+    {
+      "slug": "free-parking-holidays-2026-meters-thanksgiving-christmas-by-city",
+      "changedAt": "2026-12-02",
+      "kind": "ux",
+      "what": "first sentence and description lead with Christmas Day and New Year's Day; table columns Christmas, New Year's, Thanksgiving, Veterans Day; Thanksgiving and Veterans Day sections moved below and in past tense; all 12 pages rechecked Dec. 2, unchanged"
+    },
+    {
+      "slug": "winter-solstice-2026-december-21-shortest-day-sunset-times",
+      "changedAt": "2026-12-02",
+      "what": "title: \"Winter Solstice 2026: Dec. 21 at 3:50 p.m. ET, Sunset by City\" → \"Winter Solstice 2026, Dec. 21: Time by Zone, Sunset in 8 Cities\"; description as briefed, first sentence unchanged"
+    },
+    {
+      "slug": "ossaa-football-state-championships-2026-schedule",
+      "changedAt": "2026-12-02",
+      "kind": "ux",
+      "what": "Matchup column in the schedule table (Medford vs. Tipton, Pond Creek-Hunter vs. Davenport, Dewar vs. Hollis, Broken Arrow vs. Jenks, Broken Bow vs. Sallisaw, Choctaw vs. Piedmont; \"Not set\" for Dec. 10-12) and each class linked to its current OSSAA bracket; Nov. 27 semifinal results, Dec. 4 ..."
+    },
+    {
+      "slug": "tesco-christmas-delivery-slots-2026-booking-dates-uk-supermarkets",
+      "changedAt": "2026-12-03",
+      "what": "title: \"Tesco Christmas Delivery Slots 2026: Opened to All on 5 November\" → \"Tesco Christmas Delivery Slots 2026: 20 to 24 Dec, Edit Deadlines\"; description and first sentence lead with the 20 to 24 Dec window and edit deadlines, booking dates in past tense, edit-deadlines H2 and supermarket ..."
+    },
+    {
+      "slug": "trans-siberian-orchestra-2026-tour-dates-show-times",
+      "changedAt": "2026-12-03",
+      "what": "title: \"Trans-Siberian Orchestra 2026 Tour: 56 Cities, Show Times by City\" → \"Trans-Siberian Orchestra 2026 Schedule: Every Show to Dec. 30\"; description per brief; first sentence names next shows Dec. 3 Charleston and Fresno and the Dec. 30 St. Louis finale; 40 upcoming dates table first, 16 ..."
+    },
+    {
+      "slug": "spring-semester-2027-start-dates-colleges",
+      "changedAt": "2026-12-04",
+      "what": "title: \"Spring Semester 2027 Start Dates: Jan. 11 at 12 of 24 Universities\" → \"Spring Semester 2027 Start Dates: 24 Universities, Jan. 6 to Jan. 27\"; description and first sentence give the Jan. 6 to Jan. 27 range (FSU and UNC spelled out failed the 155 limit, so the description names Florida ..."
+    },
+    {
+      "slug": "long-beach-unified-calendar-2026-27",
+      "changedAt": "2026-12-04",
+      "what": "title: \"LBUSD Calendar 2026-27: Winter Break Dec. 21-Jan. 1, Last Day June 10\" → \"LBUSD Calendar 2026-27 (Long Beach): Winter Break Dec. 21-Jan. 1, PDF\"; description as briefed; first paragraph ends with the printable PDF link; district PDF rechecked, dates unchanged, updatedAt kept"
+    },
+    {
+      "slug": "saint-louis-public-schools-calendar-2026-27",
+      "changedAt": "2026-12-06",
+      "what": "title: \"SLPS Calendar 2026-27: Winter Break Dec. 21-Jan. 1, Last Day May 27\" → \"SLPS Calendar 2026-27: Printable PDF, Winter Break Dec. 21-Jan. 1\"; description as briefed; lede ends with a link to the printable PDF; all dates rechecked against the district PDF, unchanged; slps.org/calendar 403"
+    },
+    {
+      "slug": "boxing-schedule-december-2026-fight-dates-times",
+      "changedAt": "2026-12-07",
+      "kind": "ux",
+      "what": "jump line added, Fury vs Joshua and Bivol vs Smith rows link to their sections, Dec. 4 and 5 cards moved to an \"Already fought\" line, \"Eight cards still to come\", first paragraph cut; facts: Fury vs Joshua prelims 3 p.m. ET on Netflix's TikTok and main card 6 p.m. ET / 3 p.m. PT on Netflix, ..."
+    },
+    {
+      "slug": "ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium",
+      "changedAt": "2026-12-08",
+      "kind": "ux",
+      "what": "Matchup column with all eight finals from GHSA's championship page (Bowdon vs Johnson County ... Buford vs Carrollton) and each class linked to its GHSA bracket page; lede and summary now say GHSA lists all eight matchups; playoff section says semifinals were played Dec. 4 (no scores: GHSA ..."
+    },
+    {
+      "slug": "printable-nfl-schedule-2026-2027-pdf",
+      "changedAt": "2026-12-08",
+      "what": "title: \"Printable NFL Schedule 2026-2027: All 272 Games, Free PDFs\" → unchanged; description to the brief text; NFL sync applied: final scores of 42 more games and a new Final column in every week table (generator nfl2026.ts), Week 14 Chiefs at Bengals moved to 1 p.m. ET per the Dec. 1 NFL ..."
+    },
+    {
+      "slug": "is-michaels-open-christmas-day-2026-christmas-eve-hours",
+      "changedAt": "2026-12-09",
+      "what": "title: \"Is Michaels Open on Christmas Day 2026? Closed Every Year 2022-2025\" → \"Is Michaels Open on Christmas Eve 2026? 7 a.m.-6 p.m. in 2024\"; description and first sentence per brief, Christmas Eve H2 moved under the table, hero alt ends Christmas Eve 2026; no 2026 hours on the Michaels press ..."
+    },
+    {
+      "slug": "taco-bell-december-2026-menu-horchata-flamin-hot",
+      "changedAt": "2026-12-09",
+      "what": "title: \"Taco Bell New Menu December 2026: Horchata Freeze Arrives Dec. 10\" → unchanged; H2 \"Is Taco Bell doing a holiday meal in 2026?\" with FAQ, description per brief; Butter Chicken Chalupa and Quesadilla Dec. 10 (Dec. 3 post) and permanent Nacho Fries Dec. 10 with $1 offer Dec. 22 (Dec. 8 ..."
     }
   ]
 }
