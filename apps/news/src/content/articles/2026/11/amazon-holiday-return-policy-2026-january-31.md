@@ -93,7 +93,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [apple-holiday-return-policy-2026-january-8, amazon-cyber-monday-2026-dates-start-time-end-time, costco-return-policy-christmas-2026-90-day-electronics]
+related: [apple-holiday-return-policy-2026-january-8, childrens-place-gift-cards-last-day-december-12-2026, costco-return-policy-christmas-2026-90-day-electronics]
 downloads:
   - group: "Amazon Holiday Return Dates 2026 and 2025 printables"
     title: "Amazon Holiday Return Dates 2026 and 2025"

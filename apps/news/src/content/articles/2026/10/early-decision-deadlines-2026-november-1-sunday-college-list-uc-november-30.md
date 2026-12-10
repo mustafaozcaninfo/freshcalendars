@@ -98,7 +98,7 @@ downloads:
     pdf: "/news/downloads/early-decision-2026/early-application-deadline-tracker-2026.pdf"
     png: "/news/downloads/early-decision-2026/early-application-deadline-tracker-2026.png"
     pages: 1
-related: [sat-act-test-dates-2026-27-registration-deadlines, college-spring-break-2027-dates-universities, regular-decision-deadlines-2027-january-1-january-5-colleges]
+related: [sat-act-test-dates-2026-27-registration-deadlines, early-decision-release-dates-2026-stanford-mit-notre-dame, regular-decision-deadlines-2027-january-1-january-5-colleges]
 assets:
   overlay: true
   kicker: "UC application deadline · Nov. 30, 2026"
