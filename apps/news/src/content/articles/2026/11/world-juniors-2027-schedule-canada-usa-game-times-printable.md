@@ -3,7 +3,7 @@ title: "World Juniors 2027 Schedule: Canada, USA Times, Dec. 26-Jan. 5"
 description: "The World Juniors 2027 schedule starts Dec. 26, 2026, with Canada at 7 p.m. ET in Edmonton. Game times for Canada and the USA, plus a free printable."
 type: news
 publishedAt: "2026-10-31T19:44:00-04:00"
-updatedAt: "2026-11-28T19:25:00-05:00"
+updatedAt: "2026-12-10T16:49:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["world juniors 2027 schedule", "world junior hockey championship 2027 schedule", "canada world juniors schedule", "wjc 2027 edmonton red deer"]
@@ -42,14 +42,6 @@ downloads:
     alt: "List of World Juniors 2027 games from Dec. 26, 2026 to the gold medal game on Jan. 5, 2027"
     pdf: "/news/downloads/world-juniors-2027/world-juniors-2027-full-schedule.pdf"
     png: "/news/downloads/world-juniors-2027/world-juniors-2027-full-schedule.png"
-    pages: 1
-  - group: "World Juniors 2027 Full Schedule printables"
-    title: "World Juniors 2027 Full Schedule, Dec. 26, 2026 to Jan. 5, 2027 (ink saver)"
-    description: "A one-page list of all 29 scheduled games at the 2027 World Junior Championship in Edmonton and Red Deer, with Eastern and Mountain times and a Done column. Ink-saver version."
-    preview: ../../../../assets/news/world-juniors-2027/world-juniors-2027-full-schedule-ink.png
-    alt: "List of World Juniors 2027 games from Dec. 26, 2026 to the gold medal game on Jan. 5, 2027, ink-saver version"
-    pdf: "/news/downloads/world-juniors-2027/world-juniors-2027-full-schedule-ink.pdf"
-    png: "/news/downloads/world-juniors-2027/world-juniors-2027-full-schedule-ink.png"
     pages: 1
 sources:
   - title: "2027 IIHF World Junior Championship Tickets"
@@ -106,6 +98,7 @@ assets:
     subtitle: "Every game in Eastern Time (ET) with Mountain Time (MT), Edmonton and Red Deer"
     columns: ["Date", "Time and game"]
     layout: list
+    noKit: "A 29-game dated list with a Done column; no kit row layout fits a full tournament schedule."
     rows:
       - ["Sat., Dec. 26, 2026", "2:00 p.m. ET (noon MT) Czechia vs Norway, Edmonton"]
       - ["Sat., Dec. 26, 2026", "4:30 p.m. ET (2:30 p.m. MT) Sweden vs Finland, Red Deer"]
@@ -137,7 +130,6 @@ assets:
       - ["Tue., Jan. 5, 2027", "5:30 p.m. ET (3:30 p.m. MT) Bronze medal game, Edmonton"]
       - ["Tue., Jan. 5, 2027", "9:30 p.m. ET (7:30 p.m. MT) Gold medal game, Edmonton"]
     note: "Source: NHL.com and Daily Faceoff, Sept. 22, 2026. Mountain Time conversions are ours. Quarterfinal matchups are set after the round robin."
-    inkSaver: true
     description: "A one-page list of all 29 scheduled games at the 2027 World Junior Championship in Edmonton and Red Deer, with Eastern and Mountain times and a Done column."
     alt: "List of World Juniors 2027 games from Dec. 26, 2026 to the gold medal game on Jan. 5, 2027"
 draft: false

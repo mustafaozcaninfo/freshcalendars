@@ -3,7 +3,7 @@ title: "NFR 2026 Schedule: Dec. 3-12, Nightly 5:45 p.m. PT Start"
 description: "The 2026 National Finals Rodeo (NFR) runs Dec. 3-12 in Las Vegas, starting 5:45 p.m. PT (8:45 p.m. ET), with a grid of all ten nights and how to watch."
 type: news
 publishedAt: "2026-11-07T06:00:00-05:00"
-updatedAt: "2026-12-01T19:20:00-05:00"
+updatedAt: "2026-12-10T16:49:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["nfr 2026 schedule", "national finals rodeo 2026 tv", "nfr 2026 start time", "nfr 2026 dates"]
@@ -20,8 +20,8 @@ hero:
     author: "a4gpa from Provo, UT, USA"
     authorUrl: "https://www.flickr.com/people/94833286@N00"
 summary:
-  - "The Wrangler National Finals Rodeo (NFR) runs Thu., Dec. 3, to Sat., Dec. 12, 2026, at the Thomas & Mack Center in Las Vegas, according to The Official NFR Experience."
-  - "All ten performances start at 5:45 p.m. local time in Las Vegas, which is Pacific Time (PT). By our conversion that is 8:45 p.m. Eastern Time (ET)."
+  - "The Wrangler National Finals Rodeo (NFR) is in progress: it runs Thu., Dec. 3, to Sat., Dec. 12, 2026, at the Thomas & Mack Center in Las Vegas, according to The Official NFR Experience."
+  - "Performances 1-7 (Dec. 3-9) are done. The eighth is tonight, Dec. 10, at 5:45 p.m. local time in Las Vegas, Pacific Time (PT), which is 8:45 p.m. Eastern Time (ET) by our conversion; the finals night is Sat., Dec. 12."
   - "Cowboy+ streams all ten rounds live and on demand with its Annual plan, per its site. The page lists no price, and TV channel listings were not posted on the official pages."
   - "Some sites still show Dec. 4-13. Those are the 2025 dates; the 2026 NFR starts one day earlier on the calendar."
 faq:
@@ -121,24 +121,24 @@ downloads:
 draft: false
 ---
 
-**The 2026 Wrangler National Finals Rodeo (NFR) runs Thursday, Dec. 3, to Saturday, Dec. 12, at the Thomas & Mack Center in Las Vegas, and every one of the ten performances starts at 5:45 p.m. local time, according to The Official NFR Experience.** Las Vegas is on Pacific Time (PT) in December, so by our conversion the start is 6:45 p.m. Mountain Time (MT), 7:45 p.m. Central Time (CT) and 8:45 p.m. Eastern Time (ET). The grid below adds each night's theme and opening act.
+**The 2026 Wrangler National Finals Rodeo (NFR) runs Thursday, Dec. 3, to Saturday, Dec. 12, at the Thomas & Mack Center in Las Vegas, and every one of the ten performances starts at 5:45 p.m. local time, according to The Official NFR Experience.** Performances 1-7 (Dec. 3-9) have been held; the eighth is tonight, Thu., Dec. 10, and the finals night is Saturday, Dec. 12. Las Vegas is on Pacific Time (PT) in December, so by our conversion the start is 6:45 p.m. Mountain Time (MT), 7:45 p.m. Central Time (CT) and 8:45 p.m. Eastern Time (ET). The grid below adds each night's theme and opening act.
 
 ## NFR 2026 schedule: all ten performances by time zone
 
 The performance times page lists ten performances with a 5:45 p.m. start and no time zone. We read that as local time at the Las Vegas venue, which is PT (UTC-8 in December). The other columns are our conversion. The opening acts come from the NFR Experience announcement of Nov. 4, 2026.
 
-| Date | Round and night | Opening performance | Las Vegas (PT) | MT | CT | ET |
-|---|---|---|---|---|---|---|
-| Thu., Dec. 3 | First Performance | Vegas Night / Celebrating America 250 | 5:45 p.m. | 6:45 p.m. | 7:45 p.m. | 8:45 p.m. |
-| Fri., Dec. 4 | Second Performance | Ned LeDoux | 5:45 p.m. | 6:45 p.m. | 7:45 p.m. | 8:45 p.m. |
-| Sat., Dec. 5 | Third Performance, Golden Night, featuring the Golden Circle of Champions | Chancey Williams | 5:45 p.m. | 6:45 p.m. | 7:45 p.m. | 8:45 p.m. |
-| Sun., Dec. 6 | Fourth Performance, Memorial Night | Anne Martinez | 5:45 p.m. | 6:45 p.m. | 7:45 p.m. | 8:45 p.m. |
-| Mon., Dec. 7 | Fifth Performance, Pink Night | Shea Fisher-Durfey | 5:45 p.m. | 6:45 p.m. | 7:45 p.m. | 8:45 p.m. |
-| Tue., Dec. 8 | Sixth Performance, Resistol Rookie Night | Blue Man Group | 5:45 p.m. | 6:45 p.m. | 7:45 p.m. | 8:45 p.m. |
-| Wed., Dec. 9 | Seventh Performance, Military Night | Military Night | 5:45 p.m. | 6:45 p.m. | 7:45 p.m. | 8:45 p.m. |
-| Thu., Dec. 10 | Eighth Performance, Canadian Night | Supaman | 5:45 p.m. | 6:45 p.m. | 7:45 p.m. | 8:45 p.m. |
-| Fri., Dec. 11 | Ninth Performance, Legacy Night | Presley Barker | 5:45 p.m. | 6:45 p.m. | 7:45 p.m. | 8:45 p.m. |
-| Sat., Dec. 12 | Tenth Performance, Wrangler National Patriot Night | Gold Night | 5:45 p.m. | 6:45 p.m. | 7:45 p.m. | 8:45 p.m. |
+| Date | Round and night | Opening performance | Las Vegas (PT) | MT | CT | ET | Status |
+|---|---|---|---|---|---|---|---|
+| Thu., Dec. 3 | First Performance | Vegas Night / Celebrating America 250 | 5:45 p.m. | 6:45 p.m. | 7:45 p.m. | 8:45 p.m. | Held |
+| Fri., Dec. 4 | Second Performance | Ned LeDoux | 5:45 p.m. | 6:45 p.m. | 7:45 p.m. | 8:45 p.m. | Held |
+| Sat., Dec. 5 | Third Performance, Golden Night, featuring the Golden Circle of Champions | Chancey Williams | 5:45 p.m. | 6:45 p.m. | 7:45 p.m. | 8:45 p.m. | Held |
+| Sun., Dec. 6 | Fourth Performance, Memorial Night | Anne Martinez | 5:45 p.m. | 6:45 p.m. | 7:45 p.m. | 8:45 p.m. | Held |
+| Mon., Dec. 7 | Fifth Performance, Pink Night | Shea Fisher-Durfey | 5:45 p.m. | 6:45 p.m. | 7:45 p.m. | 8:45 p.m. | Held |
+| Tue., Dec. 8 | Sixth Performance, Resistol Rookie Night | Blue Man Group | 5:45 p.m. | 6:45 p.m. | 7:45 p.m. | 8:45 p.m. | Held |
+| Wed., Dec. 9 | Seventh Performance, Military Night | Military Night | 5:45 p.m. | 6:45 p.m. | 7:45 p.m. | 8:45 p.m. | Held |
+| Thu., Dec. 10 | Eighth Performance, Canadian Night | Supaman | 5:45 p.m. | 6:45 p.m. | 7:45 p.m. | 8:45 p.m. | Tonight |
+| Fri., Dec. 11 | Ninth Performance, Legacy Night | Presley Barker | 5:45 p.m. | 6:45 p.m. | 7:45 p.m. | 8:45 p.m. | Tomorrow |
+| Sat., Dec. 12 | Tenth Performance, Wrangler National Patriot Night | Gold Night | 5:45 p.m. | 6:45 p.m. | 7:45 p.m. | 8:45 p.m. | Upcoming |
 
 In the United Kingdom, the 5:45 p.m. PT start is 1:45 a.m. Greenwich Mean Time (GMT) the next day, by our conversion. The nightly themes are from the performance times page; the Nov. 4 announcement lists "Military Night" for Dec. 9 and "Gold Night" for Dec. 12 as the opening performances.
 
@@ -164,17 +164,17 @@ The NFR Experience said on Oct. 22, 2026, that the Top 15 contestants in each ev
 
 The NFR Experience lists Cowboy Christmas for Dec. 3-12, 2026, from 9 a.m. to 4 p.m. daily at the Las Vegas Convention Center, with free admission.
 
-Free contestant autograph sessions start Friday, Dec. 4. The NFR Experience said on Nov. 12, 2026, that each session runs from 11 a.m. to 1 p.m., presumably local time, and features the contestants in one event.
+Free contestant autograph sessions began Friday, Dec. 4, and the sessions on Dec. 4-9 are past. The NFR Experience said on Nov. 12, 2026, that each session runs from 11 a.m. to 1 p.m., presumably local time, and features the contestants in one event.
 
-| Date | Event | Location |
-|---|---|---|
-| Fri., Dec. 4 | Barrel racing | Golden Nugget (The Grand Event Center) |
-| Sat., Dec. 5 | Tie-down roping | Metro-Goldwyn-Mayer (MGM) Grand (The District, near the Grand Garden Arena entrance) |
-| Mon., Dec. 7 | Team roping | The Linq (Guy Fieri's Vegas Kitchen & Bar) |
-| Tue., Dec. 8 | Steer wrestling | Circa Las Vegas (Underhang Bar, ages 21 and up) |
-| Wed., Dec. 9 | Bull riding | Treasure Island (Gilley's Saloon) |
-| Thu., Dec. 10 | Bareback riding | Park MGM (The Reserve Bar, ages 21 and up) |
-| Fri., Dec. 11 | Saddle bronc riding | Resorts World (Wrangler Dawg House Saloon) |
+| Date | Event | Location | Status |
+|---|---|---|---|
+| Fri., Dec. 4 | Barrel racing | Golden Nugget (The Grand Event Center) | Held |
+| Sat., Dec. 5 | Tie-down roping | Metro-Goldwyn-Mayer (MGM) Grand (The District, near the Grand Garden Arena entrance) | Held |
+| Mon., Dec. 7 | Team roping | The Linq (Guy Fieri's Vegas Kitchen & Bar) | Held |
+| Tue., Dec. 8 | Steer wrestling | Circa Las Vegas (Underhang Bar, ages 21 and up) | Held |
+| Wed., Dec. 9 | Bull riding | Treasure Island (Gilley's Saloon) | Held |
+| Thu., Dec. 10 | Bareback riding | Park MGM (The Reserve Bar, ages 21 and up) | Today |
+| Fri., Dec. 11 | Saddle bronc riding | Resorts World (Wrangler Dawg House Saloon) | Tomorrow |
 
 ## Where to buy NFR 2026 tickets
 
