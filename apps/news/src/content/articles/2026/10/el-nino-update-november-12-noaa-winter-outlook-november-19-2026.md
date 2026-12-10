@@ -3,7 +3,7 @@ title: "El Niño Update Nov. 12, 2026: NOAA Winter Outlook Update Nov. 19"
 description: "The Climate Prediction Center's Nov. 19, 2026 winter outlook favors a warm north and wet South under a strong El Niño, with a region table and next dates."
 type: news
 publishedAt: "2026-10-30T10:30:00-04:00"
-updatedAt: "2026-11-19T09:20:00-05:00"
+updatedAt: "2026-12-10T16:48:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["super el niño winter forecast", "noaa winter outlook update november 19", "el niño update november 2026", "cpc outlook release schedule", "winter forecast canada el niño"]
@@ -18,17 +18,17 @@ hero:
     source: "https://commons.wikimedia.org/wiki/File:Severe_Storms_Approaching_the_West_Coast_of_the_United_States_(MODIS_2024-01-01).jpg"
     author: "MODIS Land Rapid Response Team, NASA GSFC"
 summary:
-  - "The Climate Prediction Center (CPC) issued its winter outlook update on Thursday, Nov. 19, 2026, after its El Niño-Southern Oscillation (ENSO) discussion on Nov. 12; the next ENSO discussion is scheduled for Dec. 10 and the next outlooks for Dec. 17."
-  - "The CPC's Nov. 12 discussion kept the El Niño Advisory and said a strong-to-very strong El Niño is likely through January-March 2027, with a chance greater than 79%, down from greater than 83% on Oct. 8."
+  - "The Climate Prediction Center (CPC) issued its El Niño-Southern Oscillation (ENSO) discussion on Thursday, Dec. 10, 2026; the next ENSO discussion is scheduled for Jan. 14, 2027 and the next outlooks for Dec. 17, 2026."
+  - "The CPC's Dec. 10 discussion keeps the El Niño Advisory and says a strong-to-very strong El Niño is likely through January-March 2027, with a chance greater than 81%. Its Nov. 12 update said greater than 79%, and Oct. 8 said greater than 83%."
   - "The Nov. 19 outlook for December 2026 to February 2027 favors above-normal temperatures across much of the northern two-thirds of the Contiguous U.S. and above-normal precipitation in the South and along the East Coast."
   - "\"Super El Niño\" is a media term; NOAA's pages say \"strong-to-very strong\" and \"very strong.\""
 faq:
   - q: "When is the next El Niño update?"
-    a: "The CPC's Nov. 12, 2026 ENSO Diagnostic Discussion says the next one is scheduled for Thursday, Dec. 10, 2026. It gives no time."
+    a: "The CPC issued its latest ENSO Diagnostic Discussion on Dec. 10, 2026. It says the next one is scheduled for Jan. 14, 2027."
   - q: "When is the next NOAA winter outlook update?"
     a: "The CPC issued it on Thursday, Nov. 19, 2026. The next set of outlooks is scheduled for Thursday, Dec. 17, 2026, and the CPC schedule lists it for January-March 2027 and January 2027."
   - q: "What time does the CPC release its outlooks?"
-    a: "The CPC says outlooks are generally released and available on the web around 8:30 a.m. Eastern Time (ET) on a scheduled release date. The Nov. 12 discussion gives a date for the next ENSO update but no time."
+    a: "The CPC says outlooks are generally released and available on the web around 8:30 a.m. Eastern Time (ET) on a scheduled release date. The Dec. 10 discussion gives a date for the next ENSO update but no time."
   - q: "Is a \"super El Niño\" an official term?"
     a: "No. It is a media term. NOAA's pages use \"strong-to-very strong\" and \"very strong,\" and the CPC defines very strong as a Relative Oceanic Niño Index (RONI) of 2.0°C or more."
   - q: "What was the El Niño status a year ago?"
@@ -117,26 +117,27 @@ assets:
       - ["Thu., Nov. 12", "El Niño (ENSO) Diagnostic Discussion (issued)"]
       - ["Thu., Nov. 19, 8:30 a.m. EST", "Winter outlook update (issued); December and Dec.-Feb. outlooks"]
       - ["Wed., Dec. 2", "2027 release schedule, on or about this date"]
-      - ["Thu., Dec. 10", "Next El Niño (ENSO) Diagnostic Discussion, no time given"]
+      - ["Thu., Dec. 10", "El Niño (ENSO) Diagnostic Discussion (issued)"]
       - ["Thu., Dec. 17, about 8:30 a.m. ET", "Next outlooks: Jan.-Mar. 2027 and January 2027"]
-    note: "Source: NOAA Climate Prediction Center, ENSO Diagnostic Discussion (Nov. 12, 2026) and Long-Lead Forecast Release Schedule for 2026."
+      - ["Thu., Jan. 14, 2027", "Next El Niño (ENSO) Diagnostic Discussion, no time given"]
+    note: "Source: NOAA Climate Prediction Center, ENSO Diagnostic Discussion (Dec. 10, 2026) and Long-Lead Forecast Release Schedule for 2026."
     description: "NOAA Climate Prediction Center El Niño and outlook release dates from Nov. 5 to Dec. 17, 2026, with weekdays."
     alt: "Printable list of NOAA forecast release dates from Nov. 5 to Dec. 17, 2026"
 ---
 
-**The National Oceanic and Atmospheric Administration (NOAA) Climate Prediction Center (CPC) issued its El Niño update on Thursday, Nov. 12, 2026, and its winter outlook update on Thursday, Nov. 19.** The Nov. 19 CPC discussion says "A strong El Nino continues and is forecast to persist through January-February-March 2027." The CPC's Nov. 12 El Niño-Southern Oscillation (ENSO) Diagnostic Discussion says "El Niño continues to strengthen, with a strong-to-very strong El Niño likely through January-March 2027 (remaining greater than a 79% chance)."
+**The National Oceanic and Atmospheric Administration (NOAA) Climate Prediction Center (CPC) issued its latest El Niño update on Thursday, Dec. 10, 2026, after its Nov. 12 update and its winter outlook update on Thursday, Nov. 19.** The Nov. 19 CPC discussion says "A strong El Nino continues and is forecast to persist through January-February-March 2027." The CPC's Dec. 10 El Niño-Southern Oscillation (ENSO) Diagnostic Discussion lists the ENSO Alert System Status as "El Niño Advisory" and says "A strong-to-very strong El Niño is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring." The Nov. 12 discussion had said "remaining greater than a 79% chance."
 
 ## What does NOAA's current El Niño forecast say?
 
-The CPC's Nov. 12, 2026 discussion lists the ENSO Alert System Status as "El Niño Advisory." It says El Niño strengthened compared with last month "as sea surface temperature anomalies exceeded 4.0°C, extending farther westward across the eastern equatorial Pacific Ocean." The Niño indices reached +2.5°C in Niño-3.4, +3.6°C in Niño-3 and +4.4°C in Niño-1+2. The CPC's official outlook "indicates El Niño will continue to strengthen before beginning to weaken in early 2027."
+The CPC's Dec. 10, 2026 discussion lists the ENSO Alert System Status as "El Niño Advisory." Its Nov. 12 discussion said El Niño strengthened compared with last month "as sea surface temperature anomalies exceeded 4.0°C, extending farther westward across the eastern equatorial Pacific Ocean." The Niño indices reached +2.5°C in Niño-3.4, +3.6°C in Niño-3 and +4.4°C in Niño-1+2. The CPC's official outlook "indicates El Niño will continue to strengthen before beginning to weaken in early 2027."
 
-The discussion also gives chances of a historic event, defined as a 3-month Relative Oceanic Niño Index (RONI) of +2.5°C or more, exceeding previous El Niños dating back to 1950. Those chances are "now ~60% for the October-December and November-January periods, remaining at better than even odds." The CPC adds that "Even with a very strong El Niño, the chances of experiencing impacts consistent with El Niño are higher, though not guaranteed."
+The Nov. 12 discussion also gave chances of a historic event, defined as a 3-month Relative Oceanic Niño Index (RONI) of +2.5°C or more, exceeding previous El Niños dating back to 1950. Those chances were "now ~60% for the October-December and November-January periods, remaining at better than even odds." The CPC adds that "Even with a very strong El Niño, the chances of experiencing impacts consistent with El Niño are higher, though not guaranteed."
 
-| CPC measure | Oct. 8, 2026 | Nov. 12, 2026 |
-|---|---|---|
-| Strong-to-very strong El Niño through January-March 2027 | Greater than 83% | Greater than 79% |
-| Historic event, October-December | 83% | About 60% |
-| Historic event, November-January | 70% | About 60% |
+| CPC measure | Oct. 8, 2026 | Nov. 12, 2026 | Dec. 10, 2026 |
+|---|---|---|---|
+| Strong-to-very strong El Niño through January-March 2027 | Greater than 83% | Greater than 79% | Greater than 81% |
+| Historic event, October-December | 83% | About 60% | Not covered here |
+| Historic event, November-January | 70% | About 60% | Not covered here |
 
 The CPC's hurricane outlook page, issued Aug. 6, 2026, defines strong or very strong events as a RONI value of 1.5°C or more, and very strong as 2.0°C or more. The CPC's RONI page says warm conditions mean a RONI greater than 0.5.
 
@@ -153,11 +154,12 @@ The CPC schedule says forecasts are released on the third Thursday of the month,
 | Nov. 5 | Thursday | Due by this date | RONI update | The RONI page says it is "updated by the 5th of each month" |
 | Nov. 12 | Thursday | Not given | ENSO Diagnostic Discussion (issued) | El Niño status and outlook |
 | Nov. 19 | Thursday | 8:30 a.m. EST (issued) | Winter outlook update, long-lead outlooks | December 2026 and December-February (DJF) 2026 to 2027 |
-| Dec. 2 | Wednesday | On or about this date | 2027 release schedule | The CPC's dates for 2027 |
-| Dec. 10 | Thursday | Not given | Next ENSO Diagnostic Discussion | Next El Niño status and outlook |
+| Dec. 2 | Wednesday | On or about this date (past) | 2027 release schedule | The CPC's dates for 2027 |
+| Dec. 10 | Thursday | Not given | ENSO Diagnostic Discussion (issued) | El Niño status and outlook |
 | Dec. 17 | Thursday | About 8:30 a.m. | Next long-lead outlooks | January-March (JFM) 2027 and January 2027 |
+| Jan. 14, 2027 | Thursday | Not given | Next ENSO Diagnostic Discussion | Next El Niño status and outlook |
 
-The CPC schedule listed Oct. 15 for the November and November-January outlooks. The Nov. 19 discussion says the new set of outlooks "will be superseded by the issuance of the new set next month on Dec 17 2026." The CPC also posts an updated monthly outlook near the end of each month; its 30-day discussion on Sept. 30, 2026 updated the October outlook, and month-end updates appear on that page. The printable at the end of the story lists the six dates above; mark them on a [November 2026 printable calendar](/november-calendars.html) and a [December 2026 printable calendar](/december-calendars.html).
+The CPC schedule listed Oct. 15 for the November and November-January outlooks. The Nov. 19 discussion says the new set of outlooks "will be superseded by the issuance of the new set next month on Dec 17 2026." The CPC also posts an updated monthly outlook near the end of each month; its 30-day discussion on Sept. 30, 2026 updated the October outlook, and month-end updates appear on that page. The printable at the end of the story lists the dates above; mark them on a [November 2026 printable calendar](/november-calendars.html) and a [December 2026 printable calendar](/december-calendars.html).
 
 ## What does the Nov. 19 winter outlook say by region?
 
@@ -185,11 +187,11 @@ NOAA's Oct. 15, 2026 release, headlined "El Nino looms large over U.S. Winter Ou
 
 Environment and Climate Change Canada (ECCC) says on its El Niño page that "Canada is mostly affected by El Niño during winter and spring" and that El Niño "often brings milder weather to western, northwestern and central Canada, while eastern Canada usually experiences lesser effects." That is a general pattern, not a forecast for this winter.
 
-ECCC's global seasonal forecast page says new seasonal maps are "made available" on the first day of every month, so the next set is due Tuesday, Dec. 1, 2026. ECCC has not announced a date for a 2026-27 winter outlook briefing. Last year it presented its winter seasonal outlook on Dec. 11, 2025, in Ottawa. Ontario readers who want the probabilities for their area can open the maps on the ECCC seasonal forecasts page at weather.gc.ca.
+ECCC's global seasonal forecast page says new seasonal maps are "made available" on the first day of every month, so the latest set was due Tuesday, Dec. 1, 2026. ECCC has not announced a date for a 2026-27 winter outlook briefing. Last year it presented its winter seasonal outlook on Dec. 11, 2025, in Ottawa. Ontario readers who want the probabilities for their area can open the maps on the ECCC seasonal forecasts page at weather.gc.ca.
 
 ## How does this compare with last year?
 
-In 2025, the CPC's Oct. 9 discussion had a La Niña Advisory, and its next discussion was set for Nov. 13, 2025. This year's status is El Niño Advisory, and the CPC's Nov. 12 discussion schedules the next one for Dec. 10.
+In 2025, the CPC's Oct. 9 discussion had a La Niña Advisory, and its next discussion was set for Nov. 13, 2025. This year's status is El Niño Advisory, and the CPC's Dec. 10 discussion schedules the next one for Jan. 14, 2027.
 
 ## Where can you get the updates?
 

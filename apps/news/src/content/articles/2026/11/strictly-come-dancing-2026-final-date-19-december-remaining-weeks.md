@@ -1,9 +1,9 @@
 ---
 title: "Strictly Come Dancing 2026 Final Date: Saturday 19 December"
-description: "Strictly Come Dancing's final is Saturday 19 December. Six couples are left for the 5 December quarter-final, and three Saturday shows remain."
+description: "Strictly Come Dancing's final is Saturday 19 December. The 5 December quarter-final has aired, and two live Saturday shows remain: 12 and 19 December."
 type: news
 publishedAt: "2026-11-06T13:50:00-05:00"
-updatedAt: "2026-12-04T19:36:00-05:00"
+updatedAt: "2026-12-10T17:02:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["strictly come dancing 2026 final date", "strictly quarter final 2026", "who is left in strictly 2026", "strictly 2026 remaining weeks", "strictly live tour 2027 dates"]
@@ -20,16 +20,16 @@ hero:
     author: "Beep boop beep"
 summary:
   - "Strictly Come Dancing's 2026 live final is on Saturday 19 December 2026, per the entertainment site TV Zone UK and the audience-ticket agency Donaheys."
-  - "As of Friday 4 December, three live Saturday shows remain: 5 (Musicals Week), 12 and 19 December 2026, per Donaheys and the BBC."
-  - "Six couples are left for the Saturday 5 December quarter-final, which starts at 7.05pm on BBC One, the Irish News reports. Graeme Hall and Lauren Oakley left on 29 November."
+  - "As of Thursday 10 December, two live Saturday shows remain: 12 and 19 December 2026, per Donaheys. The 5 December quarter-final (Musicals Week) and the 6 December results show have aired."
+  - "As of 4 December, six couples were left for the Saturday 5 December quarter-final, which started at 7.05pm on BBC One, the Irish News reported. Graeme Hall and Lauren Oakley left on 29 November."
   - "The Strictly Come Dancing Live Tour 2027 opens on Friday 22 January 2027 at Utilita Arena Birmingham, per WhatsOnStage and the Yorkshire Evening Post."
 faq:
   - q: "When is the Strictly Come Dancing 2026 final?"
     a: "The 2026 live final is on Saturday 19 December 2026. TV Zone UK says the series will conclude with its live final that day, citing the series, and the ticket agency Donaheys lists the same date."
   - q: "How many Strictly shows are left in 2026?"
-    a: "As of 4 December 2026, three live Saturday shows remain: 5 (Musicals Week), 12 and 19 December. Donaheys lists every live Saturday and the BBC confirms Musicals Week."
-  - q: "Who is left in Strictly Come Dancing 2026?"
-    a: "Six couples: Cach Mercer and Maddie Ingoldsby, Dani Dyer and Nikita Kuzmin, Tabby Stoecker and Mark Karmalita, Delta Goodrem and Kai Widdrington, Lacey Turner and Vito Coppola, and John Nellis and Katya Jones, per ATV Today on 4 December 2026."
+    a: "As of 10 December 2026, two live Saturday shows remain: 12 and 19 December. The 5 December Musicals Week show has aired. Donaheys lists every live Saturday."
+  - q: "Who was in the Strictly Come Dancing 2026 quarter-final?"
+    a: "Six couples were left going into the 5 December quarter-final: Cach Mercer and Maddie Ingoldsby, Dani Dyer and Nikita Kuzmin, Tabby Stoecker and Mark Karmalita, Delta Goodrem and Kai Widdrington, Lacey Turner and Vito Coppola, and John Nellis and Katya Jones, per ATV Today on 4 December 2026."
   - q: "When is Strictly Blackpool 2026?"
     a: "Blackpool Week was on Saturday 21 November 2026, per TV Zone UK, Donaheys and Live Blackpool, which says the Blackpool Tower Ballroom special was on that Saturday."
   - q: "When does the Strictly Live Tour 2027 start?"
@@ -95,9 +95,9 @@ related: [sports-personality-of-the-year-2026-date-time-december-13, royal-varie
 downloads:
   - group: "Strictly Come Dancing 2026 printables"
     title: "Strictly Come Dancing 2026: Remaining Live Shows"
-    description: "A one-page list of the Strictly Come Dancing 2026 live shows still to air as of 4 December, from Musicals Week on 5 December to the Grand Final on 19 December."
+    description: "A one-page list of the Strictly Come Dancing 2026 live shows still to air as of 10 December: the 12 December show and the Grand Final on 19 December."
     preview: ../../../../assets/news/strictly-final-2026/strictly-come-dancing-2026-remaining-shows.png
-    alt: "Printable list of the Strictly Come Dancing 2026 remaining live Saturdays, from 5 December to the 19 December final."
+    alt: "Printable list of the Strictly Come Dancing 2026 remaining live Saturdays, 12 December and the 19 December final."
     pdf: "/news/downloads/strictly-final-2026/strictly-come-dancing-2026-remaining-shows.pdf"
     png: "/news/downloads/strictly-final-2026/strictly-come-dancing-2026-remaining-shows.png"
     pages: 1
@@ -112,14 +112,13 @@ assets:
     slug: strictly-come-dancing-2026-remaining-shows
     group: strictly-final-2026
     title: "Strictly Come Dancing 2026: Remaining Live Shows"
-    subtitle: "Every live Saturday left as of 4 December, to the 19 December final"
-    note: "Source: Donaheys audience tickets; TV Zone UK; BBC Media Centre (Musicals Week); Irish News (5 December start). Start times for 12 and 19 December are not announced."
-    description: "A one-page list of the Strictly Come Dancing 2026 live shows still to air as of 4 December, from Musicals Week on 5 December to the Grand Final on 19 December."
-    alt: "Printable list of the Strictly Come Dancing 2026 remaining live Saturdays, from 5 December to the 19 December final."
+    subtitle: "Every live Saturday left as of 10 December, to the 19 December final"
+    note: "Source: Donaheys audience tickets; TV Zone UK. Start times for 12 and 19 December are not announced."
+    description: "A one-page list of the Strictly Come Dancing 2026 live shows still to air as of 10 December: the 12 December show and the Grand Final on 19 December."
+    alt: "Printable list of the Strictly Come Dancing 2026 remaining live Saturdays, 12 December and the 19 December final."
     data:
       pick: "My pick to win"
       events:
-        - { date: "2026-12-05", time: TBA, title: "Musicals Week (Week 11)", detail: "Quarter-final; 7.05pm UK (2.05 p.m. ET), BBC One", airing: live, src: 14, quote: "Strictly Come Dancing will air at 7.05pm on BBC One on December 5." }
         - { date: "2026-12-12", time: TBA, title: "Week 12 live show", src: 2, quote: "7th, 14th & 28th November, 5th, 12th & 19th December 2026 [Dec. 12]" }
         - { date: "2026-12-19", time: TBA, title: "Grand Final (Week 13)", src: 1, quote: "conclude with its live final on Saturday 19th December" }
       unconfirmed:
@@ -127,23 +126,23 @@ assets:
         - { label: "Other theme weeks", why: "the BBC lists Musicals Week (5 December) and no other theme week for the remaining shows as of 13 November 2026" }
 ---
 
-**Strictly Come Dancing's 2026 live final is set for Saturday 19 December 2026, according to the entertainment site TV Zone UK and the audience-ticket agency Donaheys, with three live Saturday shows left as of Friday 4 December before the series ends.** TV Zone UK, citing the series, says the run will "conclude with its live final on Saturday 19th December", and Donaheys lists the same date. Six couples remain for the quarter-final on Saturday 5 December, which the Irish News says airs at 7.05pm on BBC One. The British Broadcasting Corporation (BBC) Media Centre's series page, published 13 November 2026, confirms the Blackpool and Musicals Week dates; for the other dates, two independent sources agree.
+**Strictly Come Dancing's 2026 live final is set for Saturday 19 December 2026, according to the entertainment site TV Zone UK and the audience-ticket agency Donaheys, with two live Saturday shows left as of Thursday 10 December before the series ends.** TV Zone UK, citing the series, says the run will "conclude with its live final on Saturday 19th December", and Donaheys lists the same date. The quarter-final on Saturday 5 December, which the Irish News said started at 7.05pm on BBC One, has aired; the news site Associated Television (ATV) Today listed six couples for it on 4 December. The British Broadcasting Corporation (BBC) Media Centre's series page, published 13 November 2026, confirms the Blackpool and Musicals Week dates; for the other dates, two independent sources agree.
 
-The remaining live shows, the eliminations so far and the six couples left are set out below and in a one-page printable you can keep by the sofa.
+The remaining live shows, the eliminations to 4 December and the six couples listed for the quarter-final are set out below and in a one-page printable you can keep by the sofa.
 
 ## Strictly Come Dancing 2026 final date and remaining live shows
 
-Donaheys, which sells tickets to the studio audience, lists every live Saturday of the 2026 series: "26th September, 3rd, 10th, 17th, 24th & 31st October, 7th, 14th & 28th November, 5th, 12th & 19th December 2026", plus Blackpool Week on 21 November. Blackpool Week on 21 November and the 28 November show have aired, so three of those Saturdays remain as of 4 December. The week numbers below count from the first live show on Saturday 26 September, which TV Zone UK and the streaming guide Freely give as the launch weekend's live night; the day counts are our calculation from Friday 4 December 2026.
+Donaheys, which sells tickets to the studio audience, lists every live Saturday of the 2026 series: "26th September, 3rd, 10th, 17th, 24th & 31st October, 7th, 14th & 28th November, 5th, 12th & 19th December 2026", plus Blackpool Week on 21 November. Blackpool Week on 21 November, the 28 November show and the 5 December quarter-final have aired, so two of those Saturdays remain as of 10 December. The week numbers below count from the first live show on Saturday 26 September, which TV Zone UK and the streaming guide Freely give as the launch weekend's live night; the day counts are our calculation from Thursday 10 December 2026.
 
-| Live show | Date | Week | Days from 4 Dec |
+| Live show | Date | Week | Days from 10 Dec |
 |---|---|---|---|
 | Blackpool Week | Saturday 21 November | 9 | Aired |
 | Week 10 | Saturday 28 November | 10 | Aired |
-| Musicals Week (quarter-final) | Saturday 5 December | 11 | 1 |
-| The 12 December show | Saturday 12 December | 12 | 8 |
-| Grand Final | Saturday 19 December | 13 | 15 |
+| Musicals Week (quarter-final) | Saturday 5 December | 11 | Aired |
+| The 12 December show | Saturday 12 December | 12 | 2 |
+| Grand Final | Saturday 19 December | 13 | 9 |
 
-The Saturday 5 December quarter-final starts at 7.05pm on BBC One, the Irish News says, and the news site named for the old Associated Television (ATV) regional programme, ATV Today, lists it on BBC One and BBC iPlayer; 7.05pm in the UK is 2.05 p.m. ET. ATV Today lists the results show for Sunday 6 December at 7.15pm. Start times for 12 and 19 December have not been announced in these sources, so we give none; our [December 2026 printable calendar](/december-calendars.html) and [November 2026 printable calendar](/november-calendars.html) are a place to mark the Saturdays.
+The Saturday 5 December quarter-final started at 7.05pm on BBC One, the Irish News said, and ATV Today listed it on BBC One and BBC iPlayer; 7.05pm in the UK is 2.05 p.m. ET. ATV Today listed the results show for Sunday 6 December at 7.15pm, and it has aired. Start times for 12 and 19 December have not been announced in these sources, so we give none; our [December 2026 printable calendar](/december-calendars.html) and [November 2026 printable calendar](/november-calendars.html) are a place to mark the Saturdays.
 
 ## Strictly Blackpool 2026 date
 
@@ -151,13 +150,13 @@ Blackpool Week was on Saturday 21 November 2026, the series' only show away from
 
 ## Strictly Musicals Week 2026 date
 
-The BBC's list of theme weeks, given as "some dates for your diary", puts Musicals Week on Saturday 5 December 2026, Week 11 of the run, and the Irish News and ATV Today call it the quarter-final. It is the only theme week the BBC page lists after Halloween Week on 31 October; Movies Week (3 October) and Icons Week (17 October) came earlier. The BBC names no theme for the other remaining weeks.
+The BBC's list of theme weeks, given as "some dates for your diary", put Musicals Week on Saturday 5 December 2026, Week 11 of the run, and the Irish News and ATV Today called it the quarter-final. It has aired. It is the only theme week the BBC page lists after Halloween Week on 31 October; Movies Week (3 October) and Icons Week (17 October) came earlier. The BBC names no theme for the other remaining weeks.
 
 Children in Need aired on Friday 13 November; our guide to [Children in Need 2026](/news/children-in-need-2026-date-friday-13-november-appeal-night/) covers that appeal night for readers following the autumn schedule.
 
-## Strictly Come Dancing 2026 eliminations and the six couples left
+## Strictly Come Dancing 2026 eliminations and the six quarter-final couples
 
-The BBC said the Halloween Week results show would feature "Strictly's first ever triple dance-off", and Lawrence Robb and Jowita Przystał left after it, the BBC's results record says. Bethany Antonia and Nancy Xu left in Week 7 after a dance-off against Cach Mercer and Maddie Ingoldsby, the same record says. Nine couples were left after Week 7, as the BBC listed them. Since then three more couples have left, according to the Irish News, the East Anglian Daily Times and ATV Today:
+The BBC said the Halloween Week results show would feature "Strictly's first ever triple dance-off", and Lawrence Robb and Jowita Przystał left after it, the BBC's results record says. Bethany Antonia and Nancy Xu left in Week 7 after a dance-off against Cach Mercer and Maddie Ingoldsby, the same record says. Nine couples were left after Week 7, as the BBC listed them. By 4 December three more couples had left, according to the Irish News, the East Anglian Daily Times and ATV Today:
 
 | Results | Couple who left | Detail |
 |---|---|---|
@@ -166,7 +165,7 @@ The BBC said the Halloween Week results show would feature "Strictly's first eve
 | Blackpool Week (21-22 November) | Jaime Winstone and Carlos Gu | Not among the six couples left, ATV Today's list shows |
 | Week 10 (Sunday 29 November) | Graeme Hall and Lauren Oakley | Dance-off with Dani Dyer and Nikita Kuzmin, who were saved by the judges, the Irish News says |
 
-The Irish News says "only six couples remain", and ATV Today's 4 December report names them for Musicals Week:
+The Irish News said "only six couples remain", and ATV Today's 4 December report named them for Musicals Week:
 
 - Cach Mercer and Maddie Ingoldsby
 - Dani Dyer and Nikita Kuzmin
@@ -175,7 +174,7 @@ The Irish News says "only six couples remain", and ATV Today's 4 December report
 - Lacey Turner and Vito Coppola
 - John Nellis and Katya Jones
 
-Our count agrees: nine couples after Week 7, minus three exits, leaves six. Earlier exits were Chris Appleton and Amy Dowden, Melanie Walters and Aljaž Škorjanec, Dame Sarah Storey and Julian Caillon, Shaun Wright-Phillips and Alexis Warr, and Lawrence Robb and Jowita Przystał, per the BBC's results record. For Week 8 the BBC said Kai was unable to dance because of illness, so Aljaž Škorjanec stepped in to dance the Argentine Tango with Delta.
+Our count agreed as of 4 December: nine couples after Week 7, minus three exits, left six. Earlier exits were Chris Appleton and Amy Dowden, Melanie Walters and Aljaž Škorjanec, Dame Sarah Storey and Julian Caillon, Shaun Wright-Phillips and Alexis Warr, and Lawrence Robb and Jowita Przystał, per the BBC's results record. For Week 8 the BBC said Kai was unable to dance because of illness, so Aljaž Škorjanec stepped in to dance the Argentine Tango with Delta.
 
 ## Strictly Come Dancing 2026 final compared with 2025
 
@@ -186,7 +185,7 @@ The 2026 final lands one day earlier in the month than last year's. In 2025 the 
 | 2025 | Saturday 20 December 2025 | Karen Carney and Carlos Gu |
 | 2026 | Saturday 19 December 2026 | Not yet danced |
 
-<p class="callout"><b>Free printable:</b> the <a href="/news/downloads/strictly-final-2026/strictly-come-dancing-2026-remaining-shows.pdf">Strictly Come Dancing 2026 remaining live shows</a> sheet lists every live Saturday left as of 4 December, from Musicals Week to the final, with a column to pick your winner.</p>
+<p class="callout"><b>Free printable:</b> the <a href="/news/downloads/strictly-final-2026/strictly-come-dancing-2026-remaining-shows.pdf">Strictly Come Dancing 2026 remaining live shows</a> sheet lists every live Saturday left as of 10 December, the 12 December show and the final, with a column to pick your winner.</p>
 
 ## Strictly Come Dancing Live Tour 2027 dates
 
@@ -198,4 +197,4 @@ The 2026 hosts are the presenter Emma Willis, the professional dancer Johannes R
 
 ## What Strictly Come Dancing has not announced for the 2026 run
 
-Start times for 12 and 19 December have not been published in these sources, and nor have any theme weeks beyond Musicals Week or the running order of couples. The only results-show time we have is the 7.15pm on Sunday 6 December that ATV Today lists. We will not guess any of them. The dates above come from TV Zone UK, Donaheys, Live Blackpool and the BBC Media Centre; check them again for changes, and compare the final's date with [Christmas Day in the UK](/when-is/uk-christmas-day/), which falls the following Friday.
+Start times for 12 and 19 December have not been published in these sources, and nor have any theme weeks beyond Musicals Week or the running order of couples. The only results-show time we have is the 7.15pm on Sunday 6 December that ATV Today listed. We will not guess any of them. The dates above come from TV Zone UK, Donaheys, Live Blackpool and the BBC Media Centre; check them again for changes, and compare the final's date with [Christmas Day in the UK](/when-is/uk-christmas-day/), which falls the following Friday.

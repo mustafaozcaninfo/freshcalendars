@@ -1,9 +1,9 @@
 ---
 title: "New on Disney+ December 2026: Percy Jackson Finale on Dec. 11"
-description: "Percy Jackson season 3 finale episodes land Fri., Dec. 11, per Disney. Disney+ titles by date, live-event times in ET and a free printable watch list."
+description: "Percy Jackson season 3 finale episodes land tomorrow, Fri., Dec. 11, per Disney. Titles by date, live-event times in ET and a free printable."
 type: news
 publishedAt: "2026-11-20T16:40:00-05:00"
-updatedAt: "2026-11-28T15:47:00-05:00"
+updatedAt: "2026-12-10T16:50:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["new on Disney+ December 2026", "Disney Plus December 2026", "what's coming to Disney+ in December 2026", "Percy Jackson season 3 finale date"]
@@ -28,7 +28,7 @@ assets:
         - { date: "2026-12-04", title: "Diary of a Wimpy Kid Christmas: The Getaway", platforms: ["Disney+ only"], note: "Premiere", src: 1, quote: ["Friday, December 4", "Diary of a Wimpy Kid Christmas: The Getaway – Premiere"] }
         - { date: "2026-12-04", title: "Percy Jackson and the Olympians (Season 3)", platforms: ["Disney+ and Hulu"], note: "New episodes; finale Dec. 11", src: 1, quote: ["Friday, December 4", "Percy Jackson and the Olympians (Season 3) – New Episodes"] }
         - { date: "2026-12-05", title: "Ozzy Fox", platforms: ["Disney+ only"], note: "Premiere", src: 1, quote: ["Saturday, December 5", "Ozzy Fox – Premiere"] }
-        - { date: "2026-12-05", title: "Asia Artist Awards 2026", platforms: ["Live event"], note: "Live 4 a.m. ET; also Dec. 6", src: 1, quote: ["Saturday, December 5", "Asia Artist Awards 2026 – Streaming Live @ 4am ET"] }
+        - { date: "2026-12-05", title: "Asia Artist Awards 2026", platforms: ["Live event"], note: "Streamed live 4 a.m. ET; also Dec. 6", src: 1, quote: ["Saturday, December 5", "Asia Artist Awards 2026 – Streaming Live @ 4am ET"] }
         - { date: "2026-12-09", title: "Disney Jr. Ariel - The Little Mermaid (Season 2)", platforms: ["Disney+ only"], note: "New episodes", src: 1, quote: ["Wednesday, December 9", "Disney Jr. Ariel - The Little Mermaid (Season 2) – New Episodes"] }
         - { date: "2026-12-09", title: "2026 Rock & Roll Hall of Fame Induction Ceremony", platforms: ["Disney+ and Hulu"], src: 1, quote: ["Wednesday, December 9", "2026 Rock & Roll Hall of Fame Induction Ceremony"] }
         - { date: "2026-12-10", title: "The Game Awards 2026", platforms: ["Live event"], note: "Live 7:30 p.m. ET", src: 1, quote: ["Thursday, December 10", "The Game Awards 2026 – Streaming Live @ 7:30pm ET"] }
@@ -63,15 +63,15 @@ hero:
     author: "Coolcaesar"
     authorUrl: "https://commons.wikimedia.org/wiki/User:Coolcaesar"
 summary:
-  - "Disney's post of Nov. 19, 2026 lists finale episodes of Percy Jackson and the Olympians season 3 on Disney+ and Hulu for Friday, Dec. 11, after new episodes on Friday, Dec. 4."
+  - "Disney's post of Nov. 19, 2026 lists finale episodes of Percy Jackson and the Olympians season 3 on Disney+ and Hulu for tomorrow, Friday, Dec. 11, after new episodes that arrived Friday, Dec. 4."
   - "Counting the post, 29 rows are tagged Disney+ only once podcast episodes are set aside; six of them are on Monday, Dec. 21."
-  - "Four live events are listed with a time in ET: Asia Artist Awards 2026 (Dec. 5 and 6), The Game Awards 2026 (Dec. 10), Dunk the Halls (Dec. 25) and Dick Clark's New Year's Rockin' Eve with Ryan Seacrest 2027 (Dec. 31)."
+  - "Four live events are listed with a time in ET: Asia Artist Awards 2026 (streamed Dec. 5 and 6), The Game Awards 2026 (tonight, Dec. 10), Dunk the Halls (Dec. 25) and Dick Clark's New Year's Rockin' Eve with Ryan Seacrest 2027 (Dec. 31)."
   - "Disney's sign-up page of Nov. 20 lists Disney+ With Ads at $12.49 a month and Premium, No Ads at $21.49 a month."
 faq:
   - q: "What time does The Game Awards 2026 stream on Disney+?"
-    a: "7:30 p.m. ET (4:30 p.m. PT) on Thursday, Dec. 10, 2026, according to a Disney+ Press release of Nov. 12. Disney's December list repeats the 7:30 p.m. ET time."
+    a: "Tonight, Thursday, Dec. 10, 2026, at 7:30 p.m. ET (4:30 p.m. PT), according to a Disney+ Press release of Nov. 12. Disney's December list repeats the 7:30 p.m. ET time."
   - q: "What is Ozzy Fox on Disney+?"
-    a: "A Disney+ Press article of Nov. 19, 2026 calls it a music-driven preschool short-form series that comes to Disney+ on Dec. 5. Disney's list marks it Disney+ only, with a premiere on Saturday, Dec. 5."
+    a: "A Disney+ Press article of Nov. 19, 2026 calls it a music-driven preschool short-form series that was set for Disney+ on Dec. 5. Disney's list marks it Disney+ only, with a premiere on Saturday, Dec. 5, which has passed."
   - q: "Which Disney+ live events fall on holidays in December 2026?"
     a: "Dunk the Halls streams live at noon ET on Friday, Dec. 25, and Dick Clark's New Year's Rockin' Eve with Ryan Seacrest 2027 streams live at 8 p.m. ET on Thursday, Dec. 31."
   - q: "Does Disney list a release time for Percy Jackson season 3 episodes?"
@@ -109,7 +109,7 @@ downloads:
 draft: false
 ---
 
-**Disney's "Next on Disney+ and Hulu: December 2026" post of Nov. 19 lists finale episodes of Percy Jackson and the Olympians season 3 on Disney+ and Hulu for Friday, Dec. 11, 2026, a week after new episodes on Friday, Dec. 4.** The first table keeps the titles Disney tags Disney+ only, day by day. Titles shared with Hulu, live-event times in ET and a free printable watch list follow.
+**Disney's "Next on Disney+ and Hulu: December 2026" post of Nov. 19 lists finale episodes of Percy Jackson and the Olympians season 3 on Disney+ and Hulu for tomorrow, Friday, Dec. 11, 2026, a week after new episodes arrived on Friday, Dec. 4.** The first table keeps the titles Disney tags Disney+ only, day by day. Titles shared with Hulu, live-event times in ET and a free printable watch list follow.
 
 Disney can update the list, so confirm a date on Disney+ before you plan a watch night. For titles that are Hulu only, see the [Hulu December 2026 list](/news/new-on-hulu-december-2026-release-dates/).
 
@@ -125,15 +125,15 @@ The table keeps every row the post labels "Disney+" and sets podcast episodes as
 | Wednesday, Dec. 2 | Phineas and Ferb | Holiday special episode |
 | Thursday, Dec. 3 | Marvel's Spidey and his Amazing Friends (Season 5) | Holiday special episode |
 | Friday, Dec. 4 | Diary of a Wimpy Kid Christmas: The Getaway | Premiere |
-| Saturday, Dec. 5 | Asia Artist Awards 2026 | Streaming live at 4 a.m. ET |
+| Saturday, Dec. 5 | Asia Artist Awards 2026 | Streamed live at 4 a.m. ET |
 | Saturday, Dec. 5 | Chibi Tiny Tales: Shorts (Season 8) | New episodes |
 | Saturday, Dec. 5 | Ozzy Fox | Premiere |
-| Sunday, Dec. 6 | Asia Artist Awards 2026 | Streaming live at 4 a.m. ET |
+| Sunday, Dec. 6 | Asia Artist Awards 2026 | Streamed live at 4 a.m. ET |
 | Wednesday, Dec. 9 | Disney Jr. Ariel - The Little Mermaid (Season 2) | New episodes |
 | Wednesday, Dec. 9 | Miraculous: Tales of Ladybug and Cat Noir Chibi: Shorts | New episodes |
 | Wednesday, Dec. 9 | Pokemon the Series: The Beginning (Season 2) | New episodes |
-| Thursday, Dec. 10 | The Game Awards 2026 | Streaming live at 7:30 p.m. ET |
-| Friday, Dec. 11 | My Friends Tigger & Pooh: Super Sleuth Christmas Movie (2007) | Listed with a year, no label |
+| Thursday, Dec. 10 (today) | The Game Awards 2026 | Streaming live tonight at 7:30 p.m. ET |
+| Friday, Dec. 11 (tomorrow) | My Friends Tigger & Pooh: Super Sleuth Christmas Movie (2007) | Listed with a year, no label |
 | Saturday, Dec. 12 | How Not to Draw: Shorts (Season 5) | New episode |
 | Wednesday, Dec. 16 | Bluey Cookalongs (Season 1) | Premiere, all episodes streaming |
 | Saturday, Dec. 19 | Chibi Tiny Tales (Season 8) | New episodes |
@@ -151,7 +151,7 @@ The table keeps every row the post labels "Disney+" and sets podcast episodes as
 
 ## When do the Percy Jackson season 3 finale episodes arrive?
 
-Disney's post prints "Percy Jackson and the Olympians (Season 3) - New Episodes" under Friday, Dec. 4 and "Percy Jackson and the Olympians (Season 3) - Finale Episodes" under Friday, Dec. 11, both tagged Disney+ and Hulu. The "Percy Jackson and the Olympians Official Podcast (Season 3)" has a new episode on Dec. 4 and a finale episode on Dec. 11. The post gives no release time for either Friday. For the season's start, see the [Disney+ November 2026 list](/news/new-on-disney-plus-november-2026-release-dates/).
+Disney's post prints "Percy Jackson and the Olympians (Season 3) - New Episodes" under Friday, Dec. 4 and "Percy Jackson and the Olympians (Season 3) - Finale Episodes" under Friday, Dec. 11, both tagged Disney+ and Hulu. The Dec. 4 batch has arrived and the finale is tomorrow. The "Percy Jackson and the Olympians Official Podcast (Season 3)" has a new episode on Dec. 4 and a finale episode on Dec. 11. The post gives no release time for either Friday. For the season's start, see the [Disney+ November 2026 list](/news/new-on-disney-plus-november-2026-release-dates/).
 
 ## Which Disney+ titles are also on Hulu in December 2026?
 
@@ -170,7 +170,7 @@ These rows carry the "Disney+ and Hulu" tag. Podcast episodes are left out. Amer
 | Wednesday, Dec. 9 | 2026 Rock & Roll Hall of Fame Induction Ceremony | Listed with no label |
 | Wednesday, Dec. 9 | Merry Berry Love (Season 1) (Hulu Original) | New episode |
 | Wednesday, Dec. 9 | Style Wars (Season 1) (Hulu Original) | Finale episodes |
-| Friday, Dec. 11 | Percy Jackson and the Olympians (Season 3) | Finale episodes |
+| Friday, Dec. 11 (tomorrow) | Percy Jackson and the Olympians (Season 3) | Finale episodes |
 | Monday, Dec. 21 | Emergency Room 24 Hours (Seasons 1-5) | Premiere, all episodes streaming |
 | Wednesday, Dec. 23 | Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw (Season 1) (Disney+ Original) | Premiere |
 | Friday, Dec. 25 | Disney Parks Magical Christmas Day Parade (ABC) | Holiday special |
@@ -185,19 +185,19 @@ The post marks five rows with a clock time in ET. The Pacific Time (PT) column i
 
 | Event | Date | ET | PT |
 |---|---|---|---|
-| Asia Artist Awards 2026 | Saturday, Dec. 5 and Sunday, Dec. 6 | 4 a.m. | 1 a.m. |
-| The Game Awards 2026 | Thursday, Dec. 10 | 7:30 p.m. | 4:30 p.m. |
+| Asia Artist Awards 2026 (streamed) | Saturday, Dec. 5 and Sunday, Dec. 6 | 4 a.m. | 1 a.m. |
+| The Game Awards 2026 | Thursday, Dec. 10 (tonight) | 7:30 p.m. | 4:30 p.m. |
 | Dunk the Halls | Friday, Dec. 25 | 12 p.m. | 9 a.m. |
 | Animal Oddballs (Season 1), premiere | Saturday, Dec. 26 | 9 p.m. | 6 p.m. |
 | Dick Clark's New Year's Rockin' Eve with Ryan Seacrest 2027 | Thursday, Dec. 31 | 8 p.m. | 5 p.m. |
 
-A Disney+ Press release of Nov. 12, 2026 says The Game Awards 2026 "will stream live on the platform on Thursday, December 10, starting at 7:30 p.m. ET/4:30 p.m. PT." Nominees and the ticket details are in our [Game Awards 2026 guide](/news/the-game-awards-2026-tickets-october-29-date-december-10-nominations/).
+A Disney+ Press release of Nov. 12, 2026 says The Game Awards 2026 "will stream live on the platform on Thursday, December 10, starting at 7:30 p.m. ET/4:30 p.m. PT." That is tonight. Nominees and the ticket details are in our [Game Awards 2026 guide](/news/the-game-awards-2026-tickets-october-29-date-december-10-nominations/).
 
 ## Which Disney+ podcasts and kids' shows have December 2026 dates?
 
 The post lists 14 Disney+-only podcast rows: Stick to Football (Dec. 1, 10, 15, 17 and 22), Stick to United with Wayne Rooney (Dec. 1, 8, 15 and 22), Countdown to Avengers: Doomsday Official Podcast (Dec. 3 and 10) and Pod Meets World (Dec. 7, 14 and 21). For the film itself, see the [Avengers: Doomsday release date and countdown](/news/avengers-doomsday-release-date-december-18-countdown-tickets-runtime/).
 
-Several kids' series appear in the first table. A Disney+ Press article of Nov. 19, 2026 describes Ozzy Fox as a music-driven preschool short-form series that comes to Disney+ on Dec. 5. Bluey Cookalongs (Season 1) premieres on Wednesday, Dec. 16 with all episodes streaming, and Chibiverse (Season 5) premieres on Saturday, Dec. 19.
+Several kids' series appear in the first table. A Disney+ Press article of Nov. 19, 2026 describes Ozzy Fox as a music-driven preschool short-form series that was set to come to Disney+ on Dec. 5. Bluey Cookalongs (Season 1) premieres on Wednesday, Dec. 16 with all episodes streaming, and Chibiverse (Season 5) premieres on Saturday, Dec. 19.
 
 ## What does Disney+ cost in December 2026?
 
