@@ -6926,8 +6926,8 @@
    5034,
    5042,
    5046,
-   5047,
    5048,
+   5059,
    5062,
    8245,
    8246,
@@ -6952,19 +6952,20 @@
   "published_at": "2026-11-19T08:35:23.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-19",
-  "refresh_by": "2026-11-27",
+  "price_checked": "2026-12-10",
+  "refresh_by": "2026-12-24",
   "prices": {
-   "5029": 22.99,
+   "5029": 17.99,
    "5034": 23.9,
-   "5042": 64.99,
    "5046": 59.99,
+   "5048": 44.99,
+   "5059": 34.79,
    "5062": 25.99,
    "8245": 38.99,
    "8246": 49.99,
-   "8274": 29.99,
-   "8276": 21.99,
-   "8280": 34.99
+   "8274": 28.79,
+   "8276": 17.99,
+   "8280": 35.99
   }
  },
  {
@@ -7302,15 +7303,15 @@
   "cluster": "sock-advent",
   "products": [
    4416,
-   4424,
+   4425,
    4430,
    4433,
    4444,
    4451,
    4452,
    4470,
-   4708,
-   4710
+   6029,
+   7069
   ],
   "h2": [
    "How we chose these sock advent calendars",
@@ -7329,19 +7330,19 @@
   "published_at": "2026-11-19T04:02:35.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-19",
-  "refresh_by": "2026-11-27",
+  "price_checked": "2026-12-10",
+  "refresh_by": "2026-12-24",
   "prices": {
-   "4416": 34.99,
-   "4424": 39.99,
-   "4430": 37.74,
+   "4416": 53.53,
+   "4425": 21.99,
+   "4430": 38.99,
    "4433": 29.25,
-   "4444": 27.99,
+   "4444": 29.99,
    "4451": 17.99,
    "4452": 27.54,
-   "4470": 24.29,
-   "4708": 29.99,
-   "4710": 29.99
+   "4470": 19.99,
+   "6029": 34.99,
+   "7069": 29.39
   }
  },
  {
@@ -7354,14 +7355,14 @@
   "products": [
    4121,
    4123,
-   4128,
    4156,
    4163,
    4183,
+   4187,
    4740,
    4745,
    4975,
-   4988
+   8108
   ],
   "h2": [
    "How we chose these puzzle advent calendars",
@@ -7380,18 +7381,19 @@
   "published_at": "2026-11-19T04:02:35.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-19",
-  "refresh_by": "2026-11-27",
+  "price_checked": "2026-12-10",
+  "refresh_by": "2026-12-24",
   "prices": {
-   "4121": 45.09,
-   "4123": 22.33,
+   "4121": 35.99,
+   "4123": 18.99,
    "4156": 29.95,
-   "4163": 24.9,
+   "4163": 29.9,
    "4183": 29.95,
+   "4187": 39.99,
    "4740": 42.99,
-   "4745": 49.99,
+   "4745": 47.49,
    "4975": 29.99,
-   "4988": 44.0
+   "8108": 17.99
   }
  },
  {
@@ -7552,7 +7554,7 @@
  {
   "slug": "harry-potter-advent-calendars",
   "id": 164,
-  "title": "Harry Potter Advent Calendars: 11 Sets by Cost per Day",
+  "title": "Harry Potter Advent Calendars: 9 Sets by Cost per Day",
   "type": "best",
   "primary_query": "harry potter advent calendar",
   "cluster": "harry-potter-advent",
@@ -7564,17 +7566,15 @@
    4700,
    4702,
    4705,
-   4707,
-   4708,
-   4710,
-   4714
+   4714,
+   5004
   ],
   "h2": [
    "How we picked these Harry Potter advent calendars",
    "Harry Potter figure and toy advent calendars",
    "Harry Potter advent calendars with daily gifts and keepsakes",
    "Harry Potter beauty and jewelry advent calendars",
-   "Harry Potter sock advent calendars",
+   "A Harry Potter sock advent calendar",
    "A Harry Potter hot chocolate advent calendar",
    "What is inside a Harry Potter advent calendar?",
    "Is there a LEGO Harry Potter advent calendar in this list?",
@@ -7590,33 +7590,29 @@
   "published_at": "2026-11-19T04:02:35.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-19",
-  "refresh_by": "2026-11-27",
+  "price_checked": "2026-12-10",
+  "refresh_by": "2026-12-24",
   "prices": {
    "3697": 34.99,
    "3881": 39.99,
-   "4416": 34.99,
+   "4416": 53.53,
    "4699": 54.99,
-   "4700": 19.91,
-   "4702": 39.99,
-   "4705": 51.99,
-   "4707": 22.99,
-   "4708": 29.99,
-   "4710": 29.99,
-   "4714": 28.99
+   "4700": 17.99,
+   "4705": 49.99,
+   "4714": 30.99,
+   "5004": 130.39
   }
  },
  {
   "slug": "disney-advent-calendars",
   "id": 165,
-  "title": "Disney Advent Calendars: 10 Compared by Cost per Day",
+  "title": "Disney Advent Calendars: 9 Compared by Cost per Day",
   "type": "best",
   "primary_query": "disney advent calendar",
   "cluster": "disney-advent",
   "products": [
    3317,
    4073,
-   4075,
    4123,
    4452,
    4470,
@@ -7627,7 +7623,7 @@
   ],
   "h2": [
    "How we picked these Disney advent calendars",
-   "Disney figure and accessory advent calendars for kids",
+   "Disney accessory advent calendars for kids",
    "A Disney Pixar advent calendar with activities",
    "Disney sock and charm advent calendars",
    "Disney story, trivia and gift advent calendars",
@@ -7647,19 +7643,17 @@
   "published_at": "2026-11-19T04:02:35.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-19",
-  "refresh_by": "2026-11-27",
+  "price_checked": "2026-12-10",
+  "refresh_by": "2026-12-24",
   "prices": {
    "3317": 22.99,
    "4073": 29.3,
-   "4075": 17.49,
-   "4123": 22.33,
+   "4123": 18.99,
    "4452": 27.54,
-   "4470": 24.29,
+   "4470": 19.99,
    "4557": 24.99,
    "4559": 19.99,
-   "7509": 36.99,
-   "7677": 13.49
+   "7509": 37.99
   }
  },
  {
@@ -7827,15 +7821,15 @@
    3706,
    3719,
    3798,
+   3826,
    3868,
    4217,
    4444,
    4451,
    4678,
-   4710,
-   4964,
-   5012,
-   5042
+   4687,
+   5042,
+   7069
   ],
   "h2": [
    "How we chose these 12-day advent calendars",
@@ -7854,19 +7848,20 @@
   "published_at": "2026-11-19T04:02:35.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-19",
-  "refresh_by": "2026-11-27",
+  "price_checked": "2026-12-10",
+  "refresh_by": "2026-12-24",
   "prices": {
-   "3706": 15.99,
+   "3706": 15.98,
    "3719": 98.41,
-   "3798": 16.95,
-   "3868": 59.99,
+   "3798": 12.99,
+   "3826": 24.99,
    "4217": 59.99,
-   "4444": 27.99,
+   "4444": 29.99,
    "4451": 17.99,
    "4678": 98.0,
-   "4710": 29.99,
-   "5042": 64.99
+   "4687": 16.99,
+   "5042": 64.99,
+   "7069": 29.39
   }
  },
  {
@@ -10789,37 +10784,25 @@
  {
   "slug": "best-fishing-advent-calendars",
   "id": 225,
-  "title": "Best Fishing Advent Calendars 2026: 12 Compared by Cost per Day",
+  "title": "Best Fishing Advent Calendars 2026: 6 Compared by Cost per Day",
   "type": "best",
   "primary_query": "best fishing advent calendar 2026",
   "cluster": "fishing-advent",
   "products": [
+   4856,
    7611,
-   7937,
    7949,
    7950,
-   7953,
-   7954,
    7957,
-   7963,
-   7965,
-   7967,
-   7968,
-   7975
+   7965
   ],
   "h2": [
    "How we picked these fishing advent calendars",
-   "Lowest cost per day: a 24-door set built on 10 spoons",
    "More underwater lures for fishing below the surface",
-   "The most soft lures of any set here",
+   "Six topwater, six soft and ten spoons in 24 doors",
    "Lures with Christmas-themed designs",
-   "A broad 24-lure spread from poppers to swimbaits",
    "Lures in their own numbered doors to limit tangling",
-   "A broad PLUSINNO spread with cicada and mudskipper lures",
-   "Twenty-four imitation lures for fresh or salt water",
    "Lures plus tackle for several rigs",
-   "Twenty-four lures plus a divided tackle box to keep them",
-   "A branded bass set with thirty-five-plus baits",
    "Eleven bass lures and collectible decals",
    "Should you pick a 12-day or a 24-day fishing advent calendar?",
    "Which set suits an angler who already has everything?",
@@ -10834,19 +10817,15 @@
   "published_at": "2026-11-26T14:19:14.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-26",
-  "refresh_by": "2026-12-10",
+  "price_checked": "2026-12-10",
+  "refresh_by": "2026-12-24",
   "prices": {
+   "4856": 24.99,
    "7611": 23.83,
-   "7937": 21.99,
    "7949": 29.99,
    "7950": 19.79,
-   "7953": 32.99,
    "7957": 59.99,
-   "7965": 20.99,
-   "7967": 49.99,
-   "7968": 39.99,
-   "7975": 50.99
+   "7965": 28.99
   }
  },
  {
