@@ -79,7 +79,7 @@
   },
   {
    "cat": "magnetic-fridge-calendars",
-   "status": "9 pages live, category hidden; 24 more imported, 21 drafted and with the reviewer",
+   "status": "live",
    "want": 45,
    "min_price": 10,
    "per_brand": 4,
@@ -99,7 +99,8 @@
     "meta_title": "Magnetic Fridge Calendars for 2027"
    },
    "cid": 306,
-   "products": 9
+   "products": 30,
+   "live": "2026-12-10"
   },
   {
    "cat": "three-month-wall-calendars",
