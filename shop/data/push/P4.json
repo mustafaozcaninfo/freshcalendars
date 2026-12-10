@@ -91,7 +91,7 @@
   {
    "cat": "car-and-truck-calendars",
    "cid": 149,
-   "status": "open",
+   "status": "dropped: 14 picks after two extra queries (90 of 191 listings have under 5 bullets, 24 already in the shop)",
    "want": 25,
    "min_price": 10,
    "per_brand": 4,
@@ -126,7 +126,8 @@
     "subtitle": "AT-A-GLANCE planners for 2027, compared by layout, page size and months covered from each listing.",
     "meta_title": "AT-A-GLANCE Planners for 2027"
    },
-   "test": "wave-3"
+   "test": "wave-3",
+   "cid": 322
   },
   {
    "cat": "blue-sky-planners",
@@ -149,7 +150,8 @@
     "subtitle": "Blue Sky planners for 2027, compared by layout, page size and cover from each listing.",
     "meta_title": "Blue Sky Planners for 2027"
    },
-   "test": "wave-3"
+   "test": "wave-3",
+   "cid": 323
   },
   {
    "cat": "floral-planners",
