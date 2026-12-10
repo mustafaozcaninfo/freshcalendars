@@ -4645,7 +4645,7 @@
  {
   "slug": "stocking-stuffers-for-planner-lovers",
   "id": 105,
-  "title": "Stocking Stuffers for Planner Lovers: 26 Picks Under $13",
+  "title": "Stocking Stuffers for Planner Lovers: 24 Picks Under $13",
   "type": "gift",
   "primary_query": "stocking stuffers for planner lovers",
   "cluster": "gifts-stocking",
@@ -4654,7 +4654,6 @@
    71,
    164,
    262,
-   265,
    267,
    470,
    478,
@@ -4663,7 +4662,6 @@
    774,
    902,
    1187,
-   1195,
    1259,
    1260,
    1327,
@@ -4679,10 +4677,10 @@
   ],
   "h2": [
    "Which stocking stuffer fits which planner lover",
-   "How 26 small gifts earned a place",
+   "How 24 small gifts earned a place",
    "Every stocking stuffer in one priced table",
    "Price bands, drawn as bars",
-   "Twenty-six small gifts by budget band",
+   "Twenty-four small gifts by budget band",
    "Which stuffers sit below their list price?",
    "Three stockings, each with a total",
    "Five small pairs for one stocking, with totals",
@@ -4706,24 +4704,22 @@
   "published_at": "2026-11-10T06:05:00.000000Z",
   "enabled": true,
   "pillar": true,
-  "price_checked": "2026-11-13",
+  "price_checked": "2026-12-10",
   "refresh_by": null,
   "prices": {
    "69": 11.59,
-   "71": 12.59,
+   "71": 10.44,
    "164": 9.99,
    "262": 11.99,
-   "265": 13.95,
    "267": 9.99,
    "470": 3.99,
    "478": 5.99,
    "657": 10.89,
    "769": 9.99,
-   "774": 8.99,
+   "774": 7.99,
    "902": 7.99,
-   "1187": 4.98,
-   "1195": 13.22,
-   "1259": 8.72,
+   "1187": 3.98,
+   "1259": 8.99,
    "1260": 6.29,
    "1327": 5.99,
    "1396": 3.99,
@@ -7248,17 +7244,17 @@
   "published_at": "2026-11-16T19:00:29.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-16",
-  "refresh_by": "2026-12-01",
+  "price_checked": "2026-12-10",
+  "refresh_by": "2027-01-07",
   "prices": {
-   "196": 9.99,
-   "234": 11.99,
-   "273": 6.99,
+   "196": 12.99,
+   "234": 12.99,
+   "273": 5.99,
    "274": 13.99,
-   "294": 7.99,
-   "300": 12.29,
+   "294": 5.99,
+   "300": 12.69,
    "3609": 12.99,
-   "3621": 20.85
+   "3621": 23.67
   }
  },
  {
@@ -7733,21 +7729,22 @@
   "published_at": "2026-11-19T04:02:35.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-19",
-  "refresh_by": "2026-11-27",
+  "price_checked": "2026-12-10",
+  "refresh_by": "2027-01-07",
   "prices": {
    "3737": 39.99,
-   "3851": 51.99,
+   "3851": 33.99,
    "3853": 120.0,
-   "3854": 34.99,
+   "3854": 29.94,
+   "3892": 33.38,
    "3896": 55.99,
    "4679": 49.95,
    "4696": 36.99,
    "4818": 82.99,
    "4845": 189.0,
-   "4850": 29.99,
-   "5904": 20.99,
-   "5924": 34.95
+   "4850": 34.99,
+   "5904": 20.0,
+   "5924": 39.95
   }
  },
  {
@@ -7935,18 +7932,18 @@
   "published_at": "2026-11-19T04:02:35.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-19",
-  "refresh_by": "2026-11-27",
+  "price_checked": "2026-12-10",
+  "refresh_by": "2027-01-07",
   "prices": {
    "4039": 14.99,
    "4466": 13.99,
    "4468": 9.99,
    "4471": 25.59,
-   "4474": 12.79,
+   "4474": 9.99,
    "4482": 23.99,
    "4484": 29.99,
    "4485": 13.59,
-   "4498": 19.49,
+   "4498": 16.99,
    "4519": 78.97
   }
  },
@@ -8196,17 +8193,17 @@
   "published_at": "2026-11-19T04:02:35.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-19",
-  "refresh_by": "2026-11-27",
+  "price_checked": "2026-12-10",
+  "refresh_by": "2027-01-07",
   "prices": {
-   "3838": 21.99,
+   "3838": 19.99,
    "4216": 17.99,
    "4217": 59.99,
-   "4219": 26.99,
+   "4219": 28.99,
    "4221": 10.95,
    "4238": 39.99,
-   "4258": 22.99,
-   "5773": 24.99
+   "4258": 21.99,
+   "5773": 19.99
   }
  },
  {
@@ -9065,14 +9062,14 @@
   "published_at": "2026-11-19T04:02:35.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-19",
-  "refresh_by": "2026-11-27",
+  "price_checked": "2026-12-10",
+  "refresh_by": "2027-01-07",
   "prices": {
    "4818": 82.99,
    "4820": 39.99,
    "4845": 189.0,
    "4847": 189.0,
-   "4850": 29.99,
+   "4850": 34.99,
    "8041": 74.95
   }
  },
@@ -9699,60 +9696,11 @@
   "products": [
    935,
    941,
-   1403,
-   1404,
-   2215,
-   3620,
-   4936
-  ],
-  "h2": [
-   "March 2027 calendar grid with ISO week numbers",
-   "Why March 2027 fills five rows on both calendar layouts",
-   "Holidays and observances in March 2027",
-   "How many working days are in March 2027?",
-   "2027 wall calendars ranked by cost per month left in March",
-   "When does daylight saving time start in March 2027?",
-   "Is Easter in March or April in 2027?",
-   "What day of the week does March 2027 start on?",
-   "When is St. Patrick's Day in 2027?",
-   "Where to get a free printable March 2027 calendar"
-  ],
-  "related": [
-   "february-calendar",
-   "april-calendar",
-   "best-wall-calendars"
-  ],
-  "image": "https://images.pexels.com/photos/29509486/pexels-photo-29509486.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-  "published_at": "2026-11-21T20:18:36.000000Z",
-  "enabled": true,
-  "pillar": false,
-  "price_checked": "2026-11-21",
-  "refresh_by": "2026-12-21",
-  "prices": {
-   "935": 5.99,
-   "941": 12.99,
-   "1403": 12.78,
-   "1404": 9.99,
-   "2215": 16.99,
-   "3620": 17.66,
-   "4936": 14.99
-  }
- },
- {
-  "slug": "march-calendar",
-  "id": 189,
-  "title": "March 2027 Calendar: Starts Monday, Easter on March 28",
-  "type": "dates",
-  "primary_query": "march 2027 calendar",
-  "cluster": "march-calendar",
-  "products": [
-   935,
-   941,
    1404,
    2215,
    3620,
    4936,
-   10399
+   10529
   ],
   "h2": [
    "March 2027 calendar grid with ISO week numbers",
@@ -9776,7 +9724,7 @@
   "enabled": true,
   "pillar": false,
   "price_checked": "2026-12-10",
-  "refresh_by": "2026-12-24",
+  "refresh_by": "2026-12-21",
   "prices": {
    "935": 5.99,
    "941": 12.99,
@@ -9784,7 +9732,7 @@
    "2215": 16.99,
    "3620": 17.66,
    "4936": 14.99,
-   "10399": 8.99
+   "10529": 9.99
   }
  },
  {
@@ -11618,15 +11566,15 @@
   "published_at": "2026-11-21T21:16:53.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-21",
+  "price_checked": "2026-12-10",
   "refresh_by": "2026-12-21",
   "prices": {
-   "4158": 15.99,
-   "4161": 24.79,
-   "4162": 14.39,
-   "4177": 15.99,
-   "4179": 10.19,
-   "4181": 17.15,
+   "4158": 19.99,
+   "4161": 29.98,
+   "4162": 17.09,
+   "4177": 19.99,
+   "4179": 9.99,
+   "4181": 21.99,
    "4807": 15.37
   }
  },
@@ -13228,14 +13176,13 @@
  {
   "slug": "christmas-gifts-under-25",
   "id": 253,
-  "title": "Christmas Gifts Under $25: 10 Picks for 7 Kinds of Recipients",
+  "title": "Christmas Gifts Under $25: 9 Picks for 7 Kinds of Recipients",
   "type": "price",
   "primary_query": "christmas gifts under 25 dollars",
   "cluster": "gifts-under-25",
   "products": [
    11184,
    11211,
-   11230,
    11248,
    11262,
    11312,
@@ -13245,8 +13192,8 @@
    11348
   ],
   "h2": [
-   "How we picked these ten gifts",
-   "What do ten gifts under $25 cost side by side?",
+   "How we picked these nine gifts",
+   "What do nine gifts under $25 cost side by side?",
    "Which gift under $25 fits mom or grandma?",
    "Which gift under $25 suits dad?",
    "What can a coworker or a white elephant exchange get under $25?",
@@ -13263,12 +13210,11 @@
   "published_at": "2026-12-06T11:52:27.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-06",
+  "price_checked": "2026-12-10",
   "refresh_by": "2026-12-13",
   "prices": {
    "11184": 19.99,
    "11211": 15.26,
-   "11230": 23.99,
    "11248": 16.99,
    "11262": 17.99,
    "11312": 23.99,
@@ -13292,59 +13238,7 @@
    11245,
    11246,
    11260,
-   11298,
-   11331,
-   11341,
-   11346
-  ],
-  "h2": [
-   "How we picked gifts under $50",
-   "What do ten gifts under $50 cost side by side?",
-   "Which Christmas gift under $50 suits mom or grandma?",
-   "Which gift under $50 suits dad?",
-   "What can a coworker, teacher or white elephant exchange get under $50?",
-   "What should a teen get for Christmas under $50?",
-   "Do these gifts need an outlet or sunlight?",
-   "What do the extra dollars buy within this list?"
-  ],
-  "related": [
-   "christmas-gifts-for-planner-lovers",
-   "stocking-stuffers-for-planner-lovers"
-  ],
-  "image": "https://images.pexels.com/photos/298826/pexels-photo-298826.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-  "published_at": "2026-12-06T11:52:57.000000Z",
-  "enabled": true,
-  "pillar": false,
-  "price_checked": "2026-12-06",
-  "refresh_by": "2026-12-13",
-  "prices": {
-   "11183": 28.45,
-   "11209": 27.99,
-   "11244": 29.99,
-   "11245": 28.99,
-   "11246": 29.49,
-   "11260": 39.99,
-   "11298": 25.99,
-   "11331": 29.95,
-   "11341": 48.43,
-   "11346": 31.99
-  }
- },
- {
-  "slug": "christmas-gifts-under-50",
-  "id": 254,
-  "title": "Christmas Gifts Under $50: 10 Picks in the $25 to $50 Range",
-  "type": "price",
-  "primary_query": "christmas gifts under 50 dollars",
-  "cluster": "gifts-under-50",
-  "products": [
-   11183,
-   11209,
-   11224,
-   11244,
-   11245,
-   11246,
-   11260,
+   11272,
    11298,
    11331,
    11341
@@ -13368,15 +13262,16 @@
   "enabled": true,
   "pillar": false,
   "price_checked": "2026-12-10",
-  "refresh_by": "2026-12-24",
+  "refresh_by": "2026-12-13",
   "prices": {
    "11183": 28.95,
    "11209": 27.99,
-   "11224": 29.98,
    "11244": 33.07,
    "11245": 39.99,
    "11246": 29.49,
    "11260": 39.99,
+   "11272": 32.99,
+   "11298": 25.99,
    "11331": 29.95,
    "11341": 48.43
   }
