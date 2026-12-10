@@ -4,7 +4,7 @@
  "cells": [
   {
    "cat": "weekly-desk-planner-pads",
-   "status": "batch 1: picked",
+   "status": "batch 1: writers",
    "want": 35,
    "min_price": 10,
    "per_brand": 3,
@@ -27,7 +27,7 @@
   },
   {
    "cat": "planners-with-stickers",
-   "status": "batch 1: picked",
+   "status": "batch 1: writers",
    "want": 35,
    "min_price": 12,
    "per_brand": 3,
@@ -72,7 +72,7 @@
   },
   {
    "cat": "leather-cover-planners",
-   "status": "batch 1: picked",
+   "status": "batch 1: writers",
    "want": 35,
    "min_price": 12,
    "per_brand": 3,
@@ -95,7 +95,7 @@
   },
   {
    "cat": "nurse-planners",
-   "status": "open",
+   "status": "dropped: 5 picks, one of them a nurse planner (47 of 129 results already in the shop, the rest do not name nurses)",
    "want": 25,
    "min_price": 12,
    "per_brand": 3,
@@ -117,7 +117,7 @@
   },
   {
    "cat": "homeschool-planners",
-   "status": "open",
+   "status": "dropped: 9 picks after the hand read and two extra queries; 101 homeschool listings have under 5 bullets (books), the rest are teacher planners the shop holds in other colors",
    "want": 25,
    "min_price": 12,
    "per_brand": 3,
@@ -139,7 +139,7 @@
   },
   {
    "cat": "student-planners-2027",
-   "status": "open",
+   "status": "batch 2: picked",
    "want": 35,
    "min_price": 12,
    "per_brand": 3,
@@ -157,12 +157,13 @@
     "parent_id": 1,
     "subtitle": "Student planners for 2027, compared by dates covered, layout and page size from each listing.",
     "meta_title": "Student Planners for 2027"
-   }
+   },
+   "cid": 321
   },
   {
    "cat": "pocket-planners",
    "cid": 277,
-   "status": "open",
+   "status": "batch 2: picked",
    "want": 35,
    "min_price": 12,
    "per_brand": 3,
