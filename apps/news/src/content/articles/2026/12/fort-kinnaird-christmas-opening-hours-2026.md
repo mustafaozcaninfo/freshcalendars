@@ -93,7 +93,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [silverburn-christmas-opening-hours-2026, overgate-dundee-christmas-opening-hours-2026, the-gyle-edinburgh-christmas-opening-hours-2026]
+related: [silverburn-christmas-opening-hours-2026, glasgow-fort-christmas-opening-hours-2026, overgate-dundee-christmas-opening-hours-2026]
 downloads:
   - group: "Fort Kinnaird Christmas Hours 2026-27 printables"
     title: "Fort Kinnaird Christmas Hours 2026-27"

@@ -113,7 +113,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, brent-cross-christmas-opening-hours-2026, oxford-street-christmas-opening-hours-2026]
+related: [castlecourt-belfast-christmas-opening-hours-2026, uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, brent-cross-christmas-opening-hours-2026]
 downloads:
   - group: "Victoria Square Belfast Christmas Hours 2026-27 printables"
     title: "Victoria Square Belfast Christmas Hours 2026-27"
