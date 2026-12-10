@@ -1,0 +1,159 @@
+{
+ "lane": "P1",
+ "note": "Cells of the push night of Dec. 10, 2026 (shop/briefs/push-lane.md). Only the session of this lane edits this file.",
+ "cells": [
+  {
+   "cat": "horse-calendars",
+   "status": "open",
+   "want": 45,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 wall, desk or daily calendars whose subject is horses",
+   "must": "horse|equine|pony",
+   "queries": [
+    "2027 horse wall calendar",
+    "2027 horses calendar desk",
+    "2027 horse lovers calendar monthly"
+   ],
+   "fallback": "wall-calendars",
+   "new": {
+    "title": "Horse Calendars for 2027",
+    "parent_id": 18,
+    "subtitle": "2027 calendars with horses, compared by size, months covered, grid and paper from each listing.",
+    "meta_title": "Horse Calendars for 2027"
+   }
+  },
+  {
+   "cat": "bird-calendars",
+   "status": "open",
+   "want": 45,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 wall, desk or daily calendars whose subject is birds",
+   "must": "\\bbirds?\\b|songbird|owl|hummingbird|audubon",
+   "queries": [
+    "2027 bird wall calendar",
+    "2027 audubon songbirds calendar",
+    "2027 owl hummingbird calendar"
+   ],
+   "fallback": "wall-calendars",
+   "new": {
+    "title": "Bird Calendars for 2027",
+    "parent_id": 18,
+    "subtitle": "2027 calendars with birds, compared by size, months covered, grid and paper from each listing.",
+    "meta_title": "Bird Calendars for 2027"
+   }
+  },
+  {
+   "cat": "lighthouse-calendars",
+   "status": "open",
+   "want": 30,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 wall, desk or daily calendars whose subject is lighthouses",
+   "must": "lighthouse",
+   "queries": [
+    "2027 lighthouse wall calendar",
+    "2027 lighthouses calendar monthly"
+   ],
+   "fallback": "wall-calendars",
+   "new": {
+    "title": "Lighthouse Calendars for 2027",
+    "parent_id": 18,
+    "subtitle": "2027 calendars with lighthouses, compared by size, months covered, grid and paper from each listing.",
+    "meta_title": "Lighthouse Calendars for 2027"
+   }
+  },
+  {
+   "cat": "beach-and-ocean-calendars",
+   "status": "open",
+   "want": 45,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 wall, desk or daily calendars whose subject is beaches, coasts and the ocean",
+   "must": "beach|ocean|coast|tropical|island|\\bsea\\b|surf",
+   "queries": [
+    "2027 beach wall calendar",
+    "2027 ocean calendar tropical islands",
+    "2027 coastal calendar"
+   ],
+   "fallback": "wall-calendars",
+   "new": {
+    "title": "Beach and Ocean Calendars for 2027",
+    "parent_id": 18,
+    "subtitle": "2027 calendars with beaches, coasts and the ocean, compared by size, months covered, grid and paper from each listing.",
+    "meta_title": "Beach and Ocean Calendars for 2027"
+   }
+  },
+  {
+   "cat": "flower-and-botanical-calendars",
+   "status": "open",
+   "want": 45,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 wall, desk or daily calendars whose subject is flowers and botanical art",
+   "must": "flower|floral|botanical|bloom|wildflower|rose",
+   "queries": [
+    "2027 flower wall calendar",
+    "2027 botanical calendar",
+    "2027 wildflowers calendar"
+   ],
+   "fallback": "wall-calendars",
+   "new": {
+    "title": "Flower and Botanical Calendars for 2027",
+    "parent_id": 18,
+    "subtitle": "2027 calendars with flowers and botanical art, compared by size, months covered, grid and paper from each listing.",
+    "meta_title": "Flower and Botanical Calendars for 2027"
+   }
+  },
+  {
+   "cat": "travel-and-city-calendars",
+   "status": "open",
+   "want": 45,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 wall, desk or daily calendars whose subject is cities, countries and travel photography",
+   "must": "travel|cities|city|paris|italy|ireland|new york|europe|world|scotland|japan|hawaii",
+   "queries": [
+    "2027 travel wall calendar",
+    "2027 cities of the world calendar",
+    "2027 italy paris ireland calendar"
+   ],
+   "fallback": "wall-calendars",
+   "new": {
+    "title": "Travel and City Calendars for 2027",
+    "parent_id": 18,
+    "subtitle": "2027 calendars with cities, countries and travel photography, compared by size, months covered, grid and paper from each listing.",
+    "meta_title": "Travel and City Calendars for 2027"
+   }
+  },
+  {
+   "cat": "space-and-astronomy-calendars",
+   "status": "open",
+   "want": 45,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 wall, desk or daily calendars whose subject is space, astronomy and the night sky",
+   "must": "space|astronomy|nasa|galax|planet|telescope|night sky|stargaz|cosmos",
+   "queries": [
+    "2027 space astronomy wall calendar",
+    "2027 nasa calendar",
+    "2027 night sky stargazing calendar"
+   ],
+   "fallback": "wall-calendars",
+   "new": {
+    "title": "Space and Astronomy Calendars for 2027",
+    "parent_id": 18,
+    "subtitle": "2027 calendars with space, astronomy and the night sky, compared by size, months covered, grid and paper from each listing.",
+    "meta_title": "Space and Astronomy Calendars for 2027"
+   }
+  }
+ ]
+}

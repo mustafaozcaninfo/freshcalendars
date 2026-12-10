@@ -1,0 +1,199 @@
+{
+ "lane": "P4",
+ "note": "Cells of the push night of Dec. 10, 2026 (shop/briefs/push-lane.md). Only the session of this lane edits this file.",
+ "cells": [
+  {
+   "cat": "cat-calendars",
+   "cid": 145,
+   "status": "open",
+   "want": 25,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 calendars whose subject is cats or kittens",
+   "must": "\\bcats?\\b|kitten",
+   "queries": [
+    "2027 cat wall calendar",
+    "2027 kittens calendar",
+    "2027 cat daily desk calendar"
+   ],
+   "note": "Top-up of an existing category: no mkcat, no move. Stop at 60 live in the category."
+  },
+  {
+   "cat": "dog-calendars",
+   "cid": 144,
+   "status": "open",
+   "want": 25,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 calendars whose subject is dogs, puppies or one dog breed",
+   "must": "\\bdogs?\\b|pupp|retriever|labrador|bulldog|dachshund|corgi|shepherd|poodle|terrier",
+   "queries": [
+    "2027 dog wall calendar",
+    "2027 puppies calendar",
+    "2027 golden retriever labrador calendar",
+    "2027 dog breed calendar dachshund corgi"
+   ],
+   "note": "Top-up of an existing category: no mkcat, no move. Stop at 60 live in the category."
+  },
+  {
+   "cat": "nature-and-national-park-calendars",
+   "cid": 146,
+   "status": "open",
+   "want": 25,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 calendars of landscapes, national parks and nature photography",
+   "must": "national park|nature|landscape|scenic|mountain|forest|waterfall|yosemite|yellowstone",
+   "queries": [
+    "2027 national parks wall calendar",
+    "2027 nature landscape calendar",
+    "2027 mountains waterfalls calendar"
+   ],
+   "note": "Top-up of an existing category: no mkcat, no move. Stop at 60 live in the category."
+  },
+  {
+   "cat": "funny-calendars",
+   "cid": 148,
+   "status": "open",
+   "want": 25,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 calendars sold as humor (jokes, cartoons, funny animals); no crude titles",
+   "must": "funny|humor|joke|cartoon|comic|hilarious|sarcas",
+   "queries": [
+    "2027 funny wall calendar",
+    "2027 humor cartoon calendar",
+    "2027 funny daily desk calendar"
+   ],
+   "note": "Top-up of an existing category: no mkcat, no move. Stop at 60 live in the category."
+  },
+  {
+   "cat": "art-calendars",
+   "cid": 147,
+   "status": "open",
+   "want": 25,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 calendars of paintings, illustration and museum art",
+   "must": "\\bart\\b|artist|painting|museum|monet|van gogh|watercolor|illustrat",
+   "queries": [
+    "2027 art wall calendar",
+    "2027 monet van gogh calendar",
+    "2027 watercolor illustrated calendar"
+   ],
+   "note": "Top-up of an existing category: no mkcat, no move. Stop at 60 live in the category."
+  },
+  {
+   "cat": "car-and-truck-calendars",
+   "cid": 149,
+   "status": "open",
+   "want": 25,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 calendars of cars and trucks",
+   "must": "\\bcars?\\b|truck|muscle|mustang|corvette|porsche|jeep|hot rod",
+   "queries": [
+    "2027 classic cars wall calendar",
+    "2027 muscle cars trucks calendar",
+    "2027 corvette mustang porsche calendar"
+   ],
+   "note": "Top-up of an existing category: no mkcat, no move. Stop at 60 live in the category."
+  },
+  {
+   "cat": "at-a-glance-planners",
+   "status": "open",
+   "want": 35,
+   "min_price": 12,
+   "per_brand": 40,
+   "pages": 6,
+   "belongs": "2027 planners and appointment books made by AT-A-GLANCE",
+   "must": "at-a-glance",
+   "queries": [
+    "AT-A-GLANCE 2027 planner",
+    "AT-A-GLANCE 2027 weekly monthly appointment book",
+    "AT-A-GLANCE 2027 daily planner"
+   ],
+   "fallback": "dated-planners",
+   "new": {
+    "title": "AT-A-GLANCE Planners for 2027",
+    "parent_id": 1,
+    "subtitle": "AT-A-GLANCE planners for 2027, compared by layout, page size and months covered from each listing.",
+    "meta_title": "AT-A-GLANCE Planners for 2027"
+   },
+   "test": "wave-3"
+  },
+  {
+   "cat": "blue-sky-planners",
+   "status": "open",
+   "want": 35,
+   "min_price": 12,
+   "per_brand": 40,
+   "pages": 6,
+   "belongs": "2027 planners made by Blue Sky",
+   "must": "blue sky",
+   "queries": [
+    "Blue Sky 2027 planner",
+    "Blue Sky 2027 weekly monthly planner",
+    "Blue Sky 2027 monthly planner"
+   ],
+   "fallback": "dated-planners",
+   "new": {
+    "title": "Blue Sky Planners for 2027",
+    "parent_id": 1,
+    "subtitle": "Blue Sky planners for 2027, compared by layout, page size and cover from each listing.",
+    "meta_title": "Blue Sky Planners for 2027"
+   },
+   "test": "wave-3"
+  },
+  {
+   "cat": "floral-planners",
+   "status": "open",
+   "want": 35,
+   "min_price": 12,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "2027 planners whose cover design is floral",
+   "must": "floral|flower|botanical",
+   "queries": [
+    "2027 planner floral cover weekly monthly",
+    "2027 floral planner spiral",
+    "2027 flower planner hardcover"
+   ],
+   "fallback": "dated-planners",
+   "new": {
+    "title": "Floral Planners for 2027",
+    "parent_id": 1,
+    "subtitle": "2027 planners with a floral cover, compared by layout, page size and binding from each listing.",
+    "meta_title": "Floral Planners for 2027"
+   }
+  },
+  {
+   "cat": "hardcover-planners",
+   "status": "open",
+   "want": 35,
+   "min_price": 12,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "2027 planners whose listing states a hard cover",
+   "must": "hard ?cover",
+   "queries": [
+    "2027 hardcover planner weekly monthly",
+    "2027 hardcover planner spiral",
+    "2027 hard cover daily planner"
+   ],
+   "fallback": "dated-planners",
+   "new": {
+    "title": "Hardcover Planners for 2027",
+    "parent_id": 1,
+    "subtitle": "2027 planners with a hard cover, compared by layout, page size and binding from each listing.",
+    "meta_title": "Hardcover Planners for 2027"
+   }
+  }
+ ]
+}

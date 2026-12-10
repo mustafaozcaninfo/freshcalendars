@@ -1,0 +1,204 @@
+{
+ "lane": "P3",
+ "note": "Cells of the push night of Dec. 10, 2026 (shop/briefs/push-lane.md). Only the session of this lane edits this file.",
+ "cells": [
+  {
+   "cat": "mini-wall-calendars",
+   "status": "open",
+   "want": 45,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 wall, desk or daily calendars whose subject is any theme, in a mini format of about 7 x 7 inches",
+   "must": "\\bmini\\b|7\\s?\"?\\s?x\\s?7|small wall",
+   "queries": [
+    "2027 mini wall calendar 7 x 7",
+    "2027 mini calendar small wall",
+    "mini wall calendar 2027 12 month"
+   ],
+   "fallback": "wall-calendars",
+   "new": {
+    "title": "Mini Wall Calendars for 2027",
+    "parent_id": 18,
+    "subtitle": "2027 calendars with any theme, in a mini format of about 7 x 7 inches, compared by size, months covered, grid and paper from each listing.",
+    "meta_title": "Mini Wall Calendars for 2027"
+   }
+  },
+  {
+   "cat": "desk-pad-calendars",
+   "status": "open",
+   "want": 45,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 wall, desk or daily calendars whose subject is a tear-off or bound pad that lies flat on a desk (about 17 x 11 to 22 x 17 inches)",
+   "must": "desk pad|desk blotter|blotter|22\\s?\"?\\s?x\\s?17|17\\s?\"?\\s?x\\s?22|17\\s?\"?\\s?x\\s?11|large desk calendar",
+   "queries": [
+    "2027 desk pad calendar 22 x 17",
+    "2027 desk blotter calendar",
+    "2027 large desk calendar pad 17 x 11"
+   ],
+   "fallback": "wall-calendars",
+   "new": {
+    "title": "Desk Pad Calendars for 2027",
+    "parent_id": 18,
+    "subtitle": "2027 calendars with a tear-off or bound pad that lies flat on a desk (about 17 x 11 to 22 x 17 inches), compared by size, months covered, grid and paper from each listing.",
+    "meta_title": "Desk Pad Calendars for 2027"
+   }
+  },
+  {
+   "cat": "desk-easel-calendars",
+   "status": "open",
+   "want": 45,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 wall, desk or daily calendars whose subject is a standing flip or easel calendar for a desk",
+   "must": "easel|standing|stand[- ]up|flip|tent",
+   "queries": [
+    "2027 desk easel calendar",
+    "2027 standing flip desk calendar",
+    "2027 small desk calendar with stand"
+   ],
+   "fallback": "wall-calendars",
+   "new": {
+    "title": "Desk Easel Calendars for 2027",
+    "parent_id": 18,
+    "subtitle": "2027 calendars with a standing flip or easel calendar for a desk, compared by size, months covered, grid and paper from each listing.",
+    "meta_title": "Desk Easel Calendars for 2027"
+   }
+  },
+  {
+   "cat": "magnetic-fridge-calendars",
+   "status": "open",
+   "want": 45,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 wall, desk or daily calendars whose subject is a dated 2027 calendar with a magnetic back for a refrigerator",
+   "must": "magnet|fridge|refrigerator",
+   "queries": [
+    "2027 magnetic refrigerator calendar",
+    "2027 fridge calendar magnetic monthly",
+    "magnetic calendar for fridge 2027 tear off"
+   ],
+   "fallback": "wall-calendars",
+   "new": {
+    "title": "Magnetic Fridge Calendars for 2027",
+    "parent_id": 18,
+    "subtitle": "2027 calendars with a dated 2027 calendar with a magnetic back for a refrigerator, compared by size, months covered, grid and paper from each listing.",
+    "meta_title": "Magnetic Fridge Calendars for 2027"
+   }
+  },
+  {
+   "cat": "three-month-wall-calendars",
+   "status": "open",
+   "want": 30,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 wall, desk or daily calendars whose subject is wall calendars that show three or four months at once",
+   "must": "(three|3|four|4)[- ]month|quarterly",
+   "queries": [
+    "2027 three month view wall calendar",
+    "2027 3 month display wall calendar vertical",
+    "2027 four month wall calendar"
+   ],
+   "fallback": "wall-calendars",
+   "new": {
+    "title": "Three-Month View Wall Calendars for 2027",
+    "parent_id": 18,
+    "subtitle": "2027 calendars with wall calendars that show three or four months at once, compared by size, months covered, grid and paper from each listing.",
+    "meta_title": "Three-Month View Wall Calendars for 2027"
+   }
+  },
+  {
+   "cat": "coloring-calendars",
+   "status": "open",
+   "want": 30,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 wall, desk or daily calendars whose subject is calendars whose pages are meant to be colored in",
+   "must": "color(ing)?\\b",
+   "queries": [
+    "2027 coloring calendar",
+    "2027 adult coloring wall calendar",
+    "2027 kids coloring calendar"
+   ],
+   "fallback": "wall-calendars",
+   "new": {
+    "title": "Coloring Calendars for 2027",
+    "parent_id": 18,
+    "subtitle": "2027 calendars with calendars whose pages are meant to be colored in, compared by size, months covered, grid and paper from each listing.",
+    "meta_title": "Coloring Calendars for 2027"
+   }
+  },
+  {
+   "cat": "recipe-and-food-calendars",
+   "status": "open",
+   "want": 30,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 wall, desk or daily calendars whose subject is recipes, food, baking or coffee",
+   "must": "recipe|food|cook|kitchen|baking|coffee|\\btea\\b|herb",
+   "queries": [
+    "2027 recipe wall calendar",
+    "2027 food cooking kitchen calendar",
+    "2027 coffee calendar"
+   ],
+   "fallback": "wall-calendars",
+   "new": {
+    "title": "Recipe and Food Calendars for 2027",
+    "parent_id": 18,
+    "subtitle": "2027 calendars with recipes, food, baking or coffee, compared by size, months covered, grid and paper from each listing.",
+    "meta_title": "Recipe and Food Calendars for 2027"
+   }
+  },
+  {
+   "cat": "nfl-team-calendars",
+   "status": "open",
+   "want": 45,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 wall, desk or daily calendars whose subject is one NFL team, officially licensed",
+   "must": "\\bNFL\\b|football",
+   "queries": [
+    "2027 NFL team wall calendar",
+    "2027 NFL desk calendar team",
+    "2027 football team calendar licensed"
+   ],
+   "fallback": "wall-calendars",
+   "new": {
+    "title": "NFL Team Calendars for 2027",
+    "parent_id": 18,
+    "subtitle": "2027 calendars with one NFL team, officially licensed, compared by size, months covered, grid and paper from each listing.",
+    "meta_title": "NFL Team Calendars for 2027"
+   }
+  },
+  {
+   "cat": "quilt-and-craft-calendars",
+   "status": "open",
+   "want": 30,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 wall, desk or daily calendars whose subject is quilts, knitting and crafts",
+   "must": "quilt|knit|crochet|craft|sewing|needle",
+   "queries": [
+    "2027 quilt wall calendar",
+    "2027 knitting crochet calendar",
+    "2027 quilting daily calendar"
+   ],
+   "fallback": "wall-calendars",
+   "new": {
+    "title": "Quilt and Craft Calendars for 2027",
+    "parent_id": 18,
+    "subtitle": "2027 calendars with quilts, knitting and crafts, compared by size, months covered, grid and paper from each listing.",
+    "meta_title": "Quilt and Craft Calendars for 2027"
+   }
+  }
+ ]
+}

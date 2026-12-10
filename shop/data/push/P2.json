@@ -1,0 +1,179 @@
+{
+ "lane": "P2",
+ "note": "Cells of the push night of Dec. 10, 2026 (shop/briefs/push-lane.md). Only the session of this lane edits this file.",
+ "cells": [
+  {
+   "cat": "farm-and-tractor-calendars",
+   "status": "open",
+   "want": 45,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 wall, desk or daily calendars whose subject is farms, barns, cows and tractors",
+   "must": "farm|barn|\\bcows?\\b|tractor|country|rooster|chicken",
+   "queries": [
+    "2027 farm wall calendar",
+    "2027 tractor calendar",
+    "2027 cows chickens barn calendar"
+   ],
+   "fallback": "wall-calendars",
+   "new": {
+    "title": "Farm and Tractor Calendars for 2027",
+    "parent_id": 18,
+    "subtitle": "2027 calendars with farms, barns, cows and tractors, compared by size, months covered, grid and paper from each listing.",
+    "meta_title": "Farm and Tractor Calendars for 2027"
+   }
+  },
+  {
+   "cat": "wildlife-calendars",
+   "status": "open",
+   "want": 45,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 wall, desk or daily calendars whose subject is wild animals (wolves, bears, big cats, deer)",
+   "must": "wildlife|wol(f|ves)|bears?\\b|eagle|deer|elk|tiger|lion|safari|animals",
+   "queries": [
+    "2027 wildlife wall calendar",
+    "2027 wolves bears calendar",
+    "2027 wild animals calendar"
+   ],
+   "fallback": "wall-calendars",
+   "new": {
+    "title": "Wildlife Calendars for 2027",
+    "parent_id": 18,
+    "subtitle": "2027 calendars with wild animals (wolves, bears, big cats, deer), compared by size, months covered, grid and paper from each listing.",
+    "meta_title": "Wildlife Calendars for 2027"
+   }
+  },
+  {
+   "cat": "train-calendars",
+   "status": "open",
+   "want": 30,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 wall, desk or daily calendars whose subject is trains and railroads",
+   "must": "train|railroad|railway|locomotive|steam",
+   "queries": [
+    "2027 train wall calendar",
+    "2027 railroad steam locomotive calendar"
+   ],
+   "fallback": "wall-calendars",
+   "new": {
+    "title": "Train Calendars for 2027",
+    "parent_id": 18,
+    "subtitle": "2027 calendars with trains and railroads, compared by size, months covered, grid and paper from each listing.",
+    "meta_title": "Train Calendars for 2027"
+   }
+  },
+  {
+   "cat": "aircraft-calendars",
+   "status": "open",
+   "want": 30,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 wall, desk or daily calendars whose subject is aircraft and aviation",
+   "must": "aircraft|airplane|aviation|warbird|\\bjets?\\b|plane|helicopter",
+   "queries": [
+    "2027 aircraft wall calendar",
+    "2027 aviation warbirds calendar"
+   ],
+   "fallback": "wall-calendars",
+   "new": {
+    "title": "Aircraft Calendars for 2027",
+    "parent_id": 18,
+    "subtitle": "2027 calendars with aircraft and aviation, compared by size, months covered, grid and paper from each listing.",
+    "meta_title": "Aircraft Calendars for 2027"
+   }
+  },
+  {
+   "cat": "motorcycle-calendars",
+   "status": "open",
+   "want": 30,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 wall, desk or daily calendars whose subject is motorcycles",
+   "must": "motorcycle|harley|\\bbikes?\\b|chopper",
+   "queries": [
+    "2027 motorcycle wall calendar",
+    "2027 harley davidson calendar"
+   ],
+   "fallback": "wall-calendars",
+   "new": {
+    "title": "Motorcycle Calendars for 2027",
+    "parent_id": 18,
+    "subtitle": "2027 calendars with motorcycles, compared by size, months covered, grid and paper from each listing.",
+    "meta_title": "Motorcycle Calendars for 2027"
+   }
+  },
+  {
+   "cat": "vintage-and-retro-calendars",
+   "status": "open",
+   "want": 45,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 wall, desk or daily calendars whose subject is vintage posters, retro art and nostalgia",
+   "must": "vintage|retro|nostalg|antique|classic",
+   "queries": [
+    "2027 vintage wall calendar",
+    "2027 retro posters calendar",
+    "2027 nostalgic americana calendar"
+   ],
+   "fallback": "wall-calendars",
+   "new": {
+    "title": "Vintage and Retro Calendars for 2027",
+    "parent_id": 18,
+    "subtitle": "2027 calendars with vintage posters, retro art and nostalgia, compared by size, months covered, grid and paper from each listing.",
+    "meta_title": "Vintage and Retro Calendars for 2027"
+   }
+  },
+  {
+   "cat": "golf-calendars",
+   "status": "open",
+   "want": 30,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 wall, desk or daily calendars whose subject is golf and golf courses",
+   "must": "golf",
+   "queries": [
+    "2027 golf wall calendar",
+    "2027 golf courses calendar",
+    "2027 golf daily desk calendar"
+   ],
+   "fallback": "wall-calendars",
+   "new": {
+    "title": "Golf Calendars for 2027",
+    "parent_id": 18,
+    "subtitle": "2027 calendars with golf and golf courses, compared by size, months covered, grid and paper from each listing.",
+    "meta_title": "Golf Calendars for 2027"
+   }
+  },
+  {
+   "cat": "fishing-and-hunting-calendars",
+   "status": "open",
+   "want": 30,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 wall, desk or daily calendars whose subject is fishing, hunting and the outdoors",
+   "must": "fish|hunt|angl|\\bbass\\b|whitetail|outdoors",
+   "queries": [
+    "2027 fishing wall calendar",
+    "2027 hunting whitetail deer calendar",
+    "2027 fly fishing calendar"
+   ],
+   "fallback": "wall-calendars",
+   "new": {
+    "title": "Fishing and Hunting Calendars for 2027",
+    "parent_id": 18,
+    "subtitle": "2027 calendars with fishing, hunting and the outdoors, compared by size, months covered, grid and paper from each listing.",
+    "meta_title": "Fishing and Hunting Calendars for 2027"
+   }
+  }
+ ]
+}
