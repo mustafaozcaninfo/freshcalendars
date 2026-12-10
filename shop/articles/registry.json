@@ -525,13 +525,11 @@
  },
  {
   "slug": "gifts-for-artists-who-sketch",
+  "id": 13,
+  "title": "Gifts for Artists Who Sketch: 11 Picks Matched to Paper Weight",
   "type": "legacy",
   "primary_query": "gifts for artists who sketch: 11 picks matched to paper weight",
   "cluster": "gifts-for-artists-who-sketch",
-  "id": 13,
-  "title": "Gifts for Artists Who Sketch: 11 Picks Matched to Paper Weight",
-  "enabled": true,
-  "published_at": "2026-11-10T07:20:00.000000Z",
   "products": [
    480,
    481,
@@ -555,20 +553,25 @@
    "A sketch a day in 2027: how many pages is that?",
    "Free printables and where to browse"
   ],
+  "related": [],
+  "image": null,
+  "published_at": "2026-11-10T07:20:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
    "480": 9.99,
    "481": 9.99,
-   "733": 24.99,
-   "981": 21.99,
-   "983": 19.99,
+   "733": 22.49,
+   "981": 25.99,
+   "983": 17.99,
    "988": 15.66,
-   "1314": 27.99,
+   "1314": 29.99,
    "1319": 15.97,
    "1549": 5.88,
-   "1713": 14.99,
    "1718": 7.99
-  },
-  "price_checked": "2026-11-13"
+  }
  },
  {
   "slug": "travel-journal-gifts-for-travelers",
@@ -610,13 +613,11 @@
  },
  {
   "slug": "baby-memory-book-gifts-for-new-parents",
+  "id": 15,
+  "title": "Baby Memory Book Gifts for New Parents: 7 Picks by Age Range",
   "type": "legacy",
   "primary_query": "baby memory book gifts for new parents: 7 picks by age range",
   "cluster": "baby-memory-book-gifts-for-new-parents",
-  "id": 15,
-  "title": "Baby Memory Book Gifts for New Parents: 7 Picks by Age Range",
-  "enabled": true,
-  "published_at": "2026-11-10T08:35:00.000000Z",
   "products": [
    369,
    370,
@@ -633,6 +634,13 @@
    "Timing a baby book gift",
    "More baby and memory books"
   ],
+  "related": [],
+  "image": null,
+  "published_at": "2026-11-10T08:35:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
    "369": 29.95,
    "370": 18.96,
@@ -640,9 +648,8 @@
    "378": 19.96,
    "379": 15.97,
    "420": 39.99,
-   "421": 34.95
-  },
-  "price_checked": "2026-11-13"
+   "421": 24.95
+  }
  },
  {
   "slug": "planner-gifts-for-college-students",
@@ -3243,13 +3250,11 @@
  },
  {
   "slug": "best-bullet-journal-stencils",
+  "id": 86,
+  "title": "Best Bullet Journal Stencils: 6 Sets by Size and Price per Stencil",
   "type": "legacy",
   "primary_query": "best bullet journal stencils: 6 sets by size and price per stencil",
   "cluster": "best-bullet-journal-stencils",
-  "id": 86,
-  "title": "Best Bullet Journal Stencils: 6 Sets by Size and Price per Stencil",
-  "enabled": true,
-  "published_at": "2026-11-24T15:15:00.000000Z",
   "products": [
    270,
    301,
@@ -3270,9 +3275,16 @@
    "Which stencil suits which pen?",
    "Planning the twelve monthly spreads of 2027"
   ],
+  "related": [],
+  "image": null,
+  "published_at": "2026-11-24T15:15:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
    "270": 15.99,
-   "301": 13.99,
+   "301": 14.99,
    "1145": 9.99,
    "1147": 4.99,
    "1149": 13.99,
@@ -3328,13 +3340,11 @@
  },
  {
   "slug": "best-stamps-for-planners",
+  "id": 88,
+  "title": "Best Stamps for Planners: 7 Picks, From Clear Sets to Date Stamps",
   "type": "legacy",
   "primary_query": "best stamps for planners: 7 picks, from clear sets to date stamps",
   "cluster": "best-stamps-for-planners",
-  "id": 88,
-  "title": "Best Stamps for Planners: 7 Picks, From Clear Sets to Date Stamps",
-  "enabled": true,
-  "published_at": "2026-11-24T17:45:00.000000Z",
   "products": [
    464,
    465,
@@ -3356,25 +3366,30 @@
    "Which ink pad goes with clear planner stamps?",
    "Is a date stamp useful in a planner?"
   ],
+  "related": [],
+  "image": null,
+  "published_at": "2026-11-24T17:45:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
    "464": 7.99,
    "465": 9.0,
    "496": 25.99,
-   "497": 8.47,
+   "497": 9.99,
    "498": 7.95,
    "501": 8.99,
-   "3455": 6.59
+   "3455": 6.49
   }
  },
  {
   "slug": "moleskine-alternatives",
+  "id": 89,
+  "title": "Moleskine Alternatives: 7 Notebooks by Paper Weight and Cost per Page",
   "type": "legacy",
   "primary_query": "moleskine alternatives: 7 notebooks by paper weight and cost per page",
   "cluster": "moleskine-alternatives",
-  "id": 89,
-  "title": "Moleskine Alternatives: 7 Notebooks by Paper Weight and Cost per Page",
-  "enabled": true,
-  "published_at": "2026-11-25T06:30:00.000000Z",
   "products": [
    214,
    252,
@@ -3394,14 +3409,20 @@
    "Cost per 100 pages, worked out",
    "If you already own the original"
   ],
+  "related": [],
+  "image": null,
+  "published_at": "2026-11-25T06:30:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
-   "214": 27.99,
+   "214": 29.99,
    "252": 24.95,
    "829": 6.99,
-   "840": 6.63,
-   "1067": 5.72,
-   "1070": 8.49,
-   "1194": 11.99
+   "1067": 7.39,
+   "1070": 9.99,
+   "1194": 14.99
   }
  },
  {
@@ -8219,16 +8240,15 @@
   "published_at": "2026-11-21T20:19:03.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-21",
+  "price_checked": "2026-12-10",
   "refresh_by": "2026-12-21",
   "prices": {
-   "610": 7.19,
-   "613": 5.77,
-   "614": 8.32,
-   "680": 8.49,
-   "683": 8.09,
-   "3623": 12.56,
-   "4777": 14.99
+   "613": 12.49,
+   "614": 12.99,
+   "680": 11.99,
+   "683": 13.99,
+   "3623": 11.81,
+   "4777": 9.99
   }
  },
  {
@@ -8356,16 +8376,15 @@
   "published_at": "2026-11-21T20:20:22.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-21",
+  "price_checked": "2026-12-10",
   "refresh_by": "2026-12-21",
   "prices": {
-   "327": 16.99,
-   "329": 7.59,
-   "400": 11.88,
-   "705": 5.59,
-   "1724": 14.99,
-   "1725": 9.48,
-   "2570": 22.91
+   "327": 14.99,
+   "400": 12.99,
+   "705": 9.99,
+   "1724": 13.18,
+   "1725": 12.99,
+   "2570": 26.95
   }
  },
  {
@@ -10089,19 +10108,18 @@
   "published_at": "2026-11-28T19:13:40.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-28",
+  "price_checked": "2026-12-10",
   "refresh_by": "2026-12-28",
   "prices": {
-   "5076": 55.99,
-   "5077": 49.98,
-   "5086": 47.59,
-   "5097": 59.99,
+   "5076": 55.49,
+   "5077": 75.98,
+   "5086": 53.18,
    "5099": 49.99,
-   "6081": 47.49,
-   "9666": 69.99,
-   "9941": 54.99,
-   "9959": 63.99,
-   "9989": 56.99
+   "6081": 45.99,
+   "9666": 99.99,
+   "9941": 64.99,
+   "9959": 69.99,
+   "9989": 59.99
   }
  },
  {
