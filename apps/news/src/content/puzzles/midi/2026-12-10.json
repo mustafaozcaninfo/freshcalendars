@@ -1,0 +1,532 @@
+{
+ "title": "Eyes Front!",
+ "editor": "Ian Livengood",
+ "publicationDate": "2026-12-10",
+ "constructors": [
+  "Evan Kalish"
+ ],
+ "width": 10,
+ "height": 10,
+ "cells": [
+  null,
+  "F",
+  "A",
+  "D",
+  "S",
+  null,
+  "R",
+  "A",
+  "F",
+  "T",
+  null,
+  "O",
+  "K",
+  "R",
+  "A",
+  null,
+  "B",
+  "O",
+  "R",
+  "E",
+  null,
+  "R",
+  "A",
+  "I",
+  "N",
+  null,
+  "I",
+  "R",
+  "A",
+  "N",
+  null,
+  null,
+  null,
+  "E",
+  "E",
+  "L",
+  null,
+  "T",
+  "U",
+  "T",
+  "P",
+  "A",
+  "I",
+  "D",
+  null,
+  "I",
+  "P",
+  "A",
+  "D",
+  null,
+  "A",
+  "B",
+  "S",
+  null,
+  "F",
+  "E",
+  "E",
+  null,
+  null,
+  null,
+  "N",
+  "A",
+  "P",
+  null,
+  "A",
+  "U",
+  "R",
+  "O",
+  "R",
+  "A",
+  null,
+  "C",
+  "O",
+  "I",
+  "N",
+  null,
+  "I",
+  "C",
+  "O",
+  "N",
+  null,
+  "U",
+  "S",
+  "P",
+  "S",
+  null,
+  "S",
+  "H",
+  "O",
+  "T",
+  null,
+  "S",
+  "E",
+  "A",
+  null,
+  null,
+  "H",
+  "O",
+  "M",
+  "E"
+ ],
+ "clues": [
+  {
+   "direction": "Across",
+   "label": "1",
+   "text": "Cultural crazes",
+   "cells": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "5",
+   "text": "Watercraft that can require inflation",
+   "cells": [
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "9",
+   "text": "Gumbo ingredient",
+   "cells": [
+    11,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "10",
+   "text": "Yawn-inducing speaker",
+   "cells": [
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "11",
+   "text": "Thunderstorm precipitation",
+   "cells": [
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "12",
+   "text": "\"Eyes front, 11-Across!\"",
+   "cells": [
+    26,
+    27,
+    28,
+    29
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "13",
+   "text": "Moray, for one",
+   "cells": [
+    33,
+    34,
+    35
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "15",
+   "text": "King ___ (famed Egyptian pharaoh, informally)",
+   "cells": [
+    37,
+    38,
+    39
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "16",
+   "text": "Settled, as a tab",
+   "cells": [
+    40,
+    41,
+    42,
+    43
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "19",
+   "text": "\"Eyes front, 16-Across!\"",
+   "cells": [
+    45,
+    46,
+    47,
+    48
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "21",
+   "text": "Situp muscles",
+   "cells": [
+    50,
+    51,
+    52
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "22",
+   "text": "Convenience charge",
+   "cells": [
+    54,
+    55,
+    56
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "23",
+   "text": "40 winks",
+   "cells": [
+    60,
+    61,
+    62
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "24",
+   "text": "Polar phenomenon sometimes visible in the night sky",
+   "cells": [
+    64,
+    65,
+    66,
+    67,
+    68,
+    69
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "28",
+   "text": "Loonie or toonie, in Canada",
+   "cells": [
+    71,
+    72,
+    73,
+    74
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "30",
+   "text": "\"Eyes front, 28-Across!\"",
+   "cells": [
+    76,
+    77,
+    78,
+    79
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "31",
+   "text": "Org. delivering billions of letters annually",
+   "cells": [
+    81,
+    82,
+    83,
+    84
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "32",
+   "text": "A ___ in the arm",
+   "cells": [
+    86,
+    87,
+    88,
+    89
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "33",
+   "text": "Where to find buoys and blue-footed boobies",
+   "cells": [
+    91,
+    92,
+    93
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "34",
+   "text": "Spot for a five-sided base",
+   "cells": [
+    96,
+    97,
+    98,
+    99
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "1",
+   "text": "Pro, in a debate",
+   "cells": [
+    1,
+    11,
+    21
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "2",
+   "text": "Letters before a fake name",
+   "cells": [
+    2,
+    12,
+    22
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "3",
+   "text": "Sun-___ tomatoes",
+   "cells": [
+    3,
+    13,
+    23,
+    33,
+    43
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "4",
+   "text": "Reasonable",
+   "cells": [
+    4,
+    14,
+    24,
+    34
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "5",
+   "text": "Cleanup hitter's stat",
+   "cells": [
+    6,
+    16,
+    26
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "6",
+   "text": "Major blood vessel with an arch",
+   "cells": [
+    7,
+    17,
+    27,
+    37,
+    47
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "7",
+   "text": "Tax or insurance crime",
+   "cells": [
+    8,
+    18,
+    28,
+    38,
+    48
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "8",
+   "text": "Camping shelter",
+   "cells": [
+    9,
+    19,
+    29,
+    39
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "14",
+   "text": "\"In ___ of gifts ...\"",
+   "cells": [
+    35,
+    45,
+    55,
+    65
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "16",
+   "text": "Zero-star review",
+   "cells": [
+    40,
+    50,
+    60
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "17",
+   "text": "Counting device with beads",
+   "cells": [
+    41,
+    51,
+    61,
+    71,
+    81,
+    91
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "18",
+   "text": "\"Hmm, guess that's right,\" informally",
+   "cells": [
+    42,
+    52,
+    62,
+    72,
+    82,
+    92
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "20",
+   "text": "Disappear from the face of the earth",
+   "cells": [
+    46,
+    56,
+    66,
+    76,
+    86,
+    96
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "22",
+   "text": "Team's supporters",
+   "cells": [
+    54,
+    64,
+    74,
+    84
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "25",
+   "text": "Eight, in Spanish",
+   "cells": [
+    67,
+    77,
+    87,
+    97
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "26",
+   "text": "Kitchen or den",
+   "cells": [
+    68,
+    78,
+    88,
+    98
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "27",
+   "text": "Pre-deal poker payment",
+   "cells": [
+    69,
+    79,
+    89,
+    99
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "29",
+   "text": "Hoppy beer, for short",
+   "cells": [
+    73,
+    83,
+    93
+   ]
+  }
+ ]
+}
