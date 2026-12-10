@@ -1,9 +1,9 @@
 ---
 title: "NCAA Women's Soccer Tournament 2026 Bracket: College Cup Dec. 10, 13"
-description: "National Collegiate Athletic Association (NCAA) women's soccer 2026: third round Nov. 30, quarterfinals Dec. 5, College Cup Dec. 10 and 13, by time zone"
+description: "National Collegiate Athletic Association (NCAA) women's soccer 2026: College Cup semifinals today, Dec. 10, final Sun., Dec. 13, by time zone and channel."
 type: news
 publishedAt: "2026-11-17T16:52:00-05:00"
-updatedAt: "2026-11-30T09:40:00-05:00"
+updatedAt: "2026-12-10T16:51:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["ncaa women's soccer tournament 2026 bracket", "women's college cup 2026", "ncaa women's soccer tournament schedule 2026", "ncaa women's soccer first round 2026"]
@@ -84,17 +84,17 @@ hero:
     author: "The original uploader was Wjarrettc at English Wikipedia."
     authorUrl: "https://en.wikipedia.org/wiki/User:Wjarrettc"
 summary:
-  - "The third round is Monday, Nov. 30: eight games from 4 p.m. to 8 p.m. ET, then the quarterfinals Saturday, Dec. 5, the College Cup semifinals Thursday, Dec. 10 and the final Sunday, Dec. 13 at 7 p.m. ET."
-  - "The College Cup semifinals are Thursday, Dec. 10 and the final is Sunday, Dec. 13, at First Horizon Stadium at WakeMed Soccer Park in Cary, North Carolina."
+  - "The third round was Monday, Nov. 30: eight games from 4 p.m. to 8 p.m. ET, then the quarterfinals Saturday, Dec. 5, the College Cup semifinals today, Thursday, Dec. 10, and the final Sunday, Dec. 13 at 7 p.m. ET."
+  - "The College Cup semifinals are today, Thursday, Dec. 10, and the final is Sunday, Dec. 13, at First Horizon Stadium at WakeMed Soccer Park in Cary, North Carolina."
   - "The bracket lists ESPNU for the semifinals and ESPN2 for the final; it names no channel for the earlier rounds."
   - "All four No. 1 seeds won in the first round; six seeded teams lost, and 16 second-round games on Nov. 27 set the final 16."
 faq:
-  - q: "When is the third round of the 2026 NCAA women's soccer tournament?"
-    a: "Monday, Nov. 30. The bracket shows eight games, from 4 p.m. to 8 p.m. ET, and the quarterfinals follow on Saturday, Dec. 5."
+  - q: "When was the third round of the 2026 NCAA women's soccer tournament?"
+    a: "Monday, Nov. 30. The bracket shows eight games, from 4 p.m. to 8 p.m. ET, and the quarterfinals followed on Saturday, Dec. 5."
   - q: "Who are the No. 1 seeds in the 2026 NCAA women's soccer tournament?"
     a: "The bracket seeds North Carolina, Vanderbilt, Ohio State and Michigan State as the four No. 1 seeds, one in each quadrant."
   - q: "Do the semifinal teams play on the same night?"
-    a: "Yes. Both College Cup semifinals are on Thursday, Dec. 10. The bracket says the order is set after the quarterfinals and that the second game begins 30 minutes after the first ends."
+    a: "Yes. Both College Cup semifinals are today, Thursday, Dec. 10. The bracket says the order is set after the quarterfinals and that the second game begins 30 minutes after the first ends."
   - q: "Are the NCAA bracket times Eastern?"
     a: "The bracket says all game times are Eastern standard time. The table here adds Central, Mountain and Pacific columns, each one to three hours earlier."
   - q: "Where is the 2026 Women's College Cup played?"
@@ -153,7 +153,7 @@ related: [ncaa-mens-college-cup-2026-bracket-schedule-cary, ncaa-volleyball-tour
 draft: false
 ---
 
-**The third round of the 2026 National Collegiate Athletic Association (NCAA) women's soccer tournament is today, Monday, Nov. 30, with eight games from 4 p.m. to 8 p.m. ET; the quarterfinals are Saturday, Dec. 5, and the Women's College Cup is Thursday, Dec. 10 (semifinals) and Sunday, Dec. 13 (final) at First Horizon Stadium at WakeMed Soccer Park in Cary, North Carolina.** The final kicks off at 7 p.m. ET on ESPN2, according to the NCAA's printable bracket. Below: the third-round games in four U.S. time zones, the second-round results, the first-round kickoffs, the dates of each round with weekdays and a printable watch guide.
+**The third round of the 2026 National Collegiate Athletic Association (NCAA) women's soccer tournament was Monday, Nov. 30, with eight games from 4 p.m. to 8 p.m. ET; the quarterfinals were Saturday, Dec. 5, and the Women's College Cup is today, Thursday, Dec. 10 (semifinals) and Sunday, Dec. 13 (final) at First Horizon Stadium at WakeMed Soccer Park in Cary, North Carolina.** The final kicks off at 7 p.m. ET on ESPN2, according to the NCAA's printable bracket. Below: the third-round games in four U.S. time zones, the second-round results, the first-round kickoffs, the dates of each round with weekdays and a printable watch guide.
 
 The NCAA held its selection show on Monday, Nov. 16, according to the NCAA.com preview of Nov. 9. Where that preview and the published bracket differ on first-round days, this story follows the bracket.
 
@@ -166,8 +166,8 @@ The bracket prints one date or date pair for each round. NCAA.org lists the Coll
 | First round | Nov. 20 or 21 | Fri. or Sat. | 2 p.m. to 10 p.m., set per game | Not named |
 | Second round | Nov. 27 | Fri. | Not in the bracket | Not named |
 | Third round | Nov. 30 | Mon. | 4 p.m. to 8 p.m., set per game | Not named |
-| Quarterfinals | Dec. 5 | Sat. | Not posted yet | Not named |
-| College Cup semifinals | Dec. 10 | Thu. | 6 p.m. or 8:30 p.m. | ESPNU |
+| Quarterfinals | Dec. 5 (played) | Sat. | No times posted | Not named |
+| College Cup semifinals | Dec. 10 (today) | Thu. | 6 p.m. or 8:30 p.m. | ESPNU |
 | National championship | Dec. 13 | Sun. | 7 p.m. | ESPN2 |
 
 The bracket marks the semifinal slots as "6 or 8:30 p.m." and notes that the order of the two semifinal games is determined after the quarterfinals. It adds that the second semifinal begins 30 minutes after the first one ends. Nov. 27 is the day after Thanksgiving (Thursday, Nov. 26, 2026); see the [November 2026 printable calendar](/november-calendars.html) and the [December 2026 printable calendar](/december-calendars.html) to mark the dates.
@@ -187,7 +187,7 @@ The NCAA.com bracket, read Nov. 30, lists eight third-round games and shows kick
 | 7 p.m. | 6 p.m. | 5 p.m. | 4 p.m. | No. 1 Vanderbilt vs. No. 5 Florida State |
 | 8 p.m. | 7 p.m. | 6 p.m. | 5 p.m. | No. 3 Colorado vs. No. 2 Baylor |
 
-The winners play in the quarterfinals on Saturday, Dec. 5; the matchups are set by today's games and the bracket posted no times yet. The bracket names no channel for these games, so check the host schools' athletics sites.
+The winners played in the quarterfinals on Saturday, Dec. 5; the matchups were set by the third-round games and the bracket posted no times. The bracket names no channel for these games, so check the host schools' athletics sites.
 
 ## Second-round results from Nov. 27
 
@@ -220,7 +220,7 @@ Six seeded teams went out. No. 8 Auburn drew 0-0 with Washington, which advanced
 
 ## First-round kickoffs, Nov. 20 and 21, in four time zones
 
-All 32 seeded teams carry the bracket's asterisk for "Host institution for preliminary round games," so every first-round game is on the seed's home field. The bracket prints times as Eastern standard time; the Central (CT), Mountain (MT) and Pacific (PT) columns are our conversion, one, two and three hours earlier. Several schools are abbreviated in the bracket: University of North Carolina (UNC) Asheville, University of Central Florida (UCF), University of Alabama at Birmingham (UAB), University of California, Los Angeles (UCLA), Brigham Young University (BYU), University of North Carolina Wilmington (UNCW) and University of Tennessee at Martin (UT Martin).
+All 32 seeded teams carry the bracket's asterisk for "Host institution for preliminary round games," so every first-round game was on the seed's home field. The bracket prints times as Eastern standard time; the Central (CT), Mountain (MT) and Pacific (PT) columns are our conversion, one, two and three hours earlier. Several schools are abbreviated in the bracket: University of North Carolina (UNC) Asheville, University of Central Florida (UCF), University of Alabama at Birmingham (UAB), University of California, Los Angeles (UCLA), Brigham Young University (BYU), University of North Carolina Wilmington (UNCW) and University of Tennessee at Martin (UT Martin).
 
 | Date | ET | CT | MT | PT | Game (host seed first) |
 |---|---|---|---|---|---|
@@ -261,11 +261,11 @@ Games with the same start time keep the order of the printed bracket, left side 
 
 ## No. 1 seeds and how the 64-team bracket is split
 
-The bracket has four quadrants of 16 teams. Each quadrant holds seeds 1 through 8, and all eight seeded teams host. The No. 1 seeds are North Carolina (17-2-0, hosting UNC Asheville on Nov. 21 at 6 p.m. ET), Vanderbilt (16-1-1, hosting UT Martin on Nov. 20 at 7 p.m.), Ohio State (15-2-1, hosting Lipscomb on Nov. 20 at 6 p.m.) and Michigan State (15-4-2, hosting Central Connecticut State on Nov. 21 at 3:30 p.m.). The records are as printed on the bracket.
+The bracket has four quadrants of 16 teams. Each quadrant holds seeds 1 through 8, and all eight seeded teams hosted. The No. 1 seeds are North Carolina (17-2-0, hosted UNC Asheville on Nov. 21 at 6 p.m. ET), Vanderbilt (16-1-1, hosted UT Martin on Nov. 20 at 7 p.m.), Ohio State (15-2-1, hosted Lipscomb on Nov. 20 at 6 p.m.) and Michigan State (15-4-2, hosted Central Connecticut State on Nov. 21 at 3:30 p.m.). The records are as printed on the bracket.
 
-## How many first-round games start at each time?
+## How many first-round games started at each time?
 
-Counted from the bracket: 24 of the 32 games are on Friday, Nov. 20 and 8 on Saturday, Nov. 21. Nine games, the most for any single start time, kick off at 6 p.m. ET.
+Counted from the bracket: 24 of the 32 games are on Friday, Nov. 20 and 8 on Saturday, Nov. 21. Nine games, the most for any single start time, kicked off at 6 p.m. ET.
 
 | Start (ET) | Fri., Nov. 20 | Sat., Nov. 21 | Total |
 |---|---|---|---|
@@ -282,7 +282,7 @@ Counted from the bracket: 24 of the 32 games are on Friday, Nov. 20 and 8 on Sat
 | 10 p.m. | 0 | 1 | 1 |
 | All games | 24 | 8 | 32 |
 
-The earliest kickoff is 2 p.m. ET (11 a.m. PT) and the latest is 10 p.m. ET (7 p.m. PT), the Saturday game between No. 5 UCLA and Quinnipiac.
+The earliest kickoff was 2 p.m. ET (11 a.m. PT) and the latest was 10 p.m. ET (7 p.m. PT), the Saturday game between No. 5 UCLA and Quinnipiac.
 
 ## Semifinal and final times in Cary
 
@@ -290,8 +290,8 @@ The Cary games are all at First Horizon Stadium at WakeMed Soccer Park. The brac
 
 | Game | Day | ET | CT | MT | PT | Network |
 |---|---|---|---|---|---|---|
-| Semifinal slot | Thu., Dec. 10 | 6 p.m. | 5 p.m. | 4 p.m. | 3 p.m. | ESPNU |
-| Semifinal slot | Thu., Dec. 10 | 8:30 p.m. | 7:30 p.m. | 6:30 p.m. | 5:30 p.m. | ESPNU |
+| Semifinal slot | Thu., Dec. 10 (today) | 6 p.m. | 5 p.m. | 4 p.m. | 3 p.m. | ESPNU |
+| Semifinal slot | Thu., Dec. 10 (today) | 8:30 p.m. | 7:30 p.m. | 6:30 p.m. | 5:30 p.m. | ESPNU |
 | National championship | Sun., Dec. 13 | 7 p.m. | 6 p.m. | 5 p.m. | 4 p.m. | ESPN2 |
 
 ## Where to watch and buy tickets for the Women's College Cup
