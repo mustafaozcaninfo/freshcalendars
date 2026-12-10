@@ -1,30 +1,29 @@
 ---
-title: "Thursday Night Football Schedule 2026: 5 Prime Video Games Left"
-description: "Thursday Night Football next airs Thu., Dec. 3: Chiefs at Rams, 8:15 p.m. ET on Prime Video. Every game left in four time zones, plus flex dates."
+title: "Thursday Night Football Schedule 2026: 4 Prime Video Games Left"
+description: "Thursday Night Football tonight, Dec. 10: Vikings at Patriots, 8:15 p.m. ET on Prime Video. Three more follow; times in four zones and flex dates."
 type: news
 publishedAt: "2026-11-17T06:20:00-05:00"
-updatedAt: "2026-11-28T15:48:00-05:00"
+updatedAt: "2026-12-10T16:49:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["thursday night football schedule 2026", "who plays thursday night football", "tnf schedule 2026", "thursday night football tonight"]
 assets:
   overlay: true
-  kicker: "TNF 2026, Next: Thu., Dec. 3"
-  date: "2026-12-03"
-  card: { top: "Chiefs at Rams", big: "8:15 p.m. ET", bottom: "On Prime Video, last TNF Dec. 31" }
+  kicker: "TNF 2026, Tonight: Thu., Dec. 10"
+  date: "2026-12-10"
+  card: { top: "Vikings at Patriots", big: "8:15 p.m. ET", bottom: "On Prime Video, last TNF Dec. 31" }
   printable:
     kit: watch-guide
     slug: thursday-night-football-schedule-2026-printable
     group: nfl-2026
     title: "Thursday Night Football Schedule 2026: Remaining Games"
-    subtitle: "The five remaining Prime Video Thursdays with ET, CT, MT and PT times and a score box"
-    note: "Source: NFL.com weekly schedules for Weeks 13 to 17, checked Nov. 28, 2026; Amazon's Thursday Night Football schedule. Central, Mountain and Pacific times are computed from the Eastern Time kickoff. Week 18 is not yet set. Times can change under flexible scheduling."
-    description: "Printable of the five remaining 2026 Thursday Night Football games, Dec. 3 to Dec. 31, with ET, CT, MT and PT times and a My pick column."
+    subtitle: "The four remaining Prime Video Thursdays, tonight included, with ET, CT, MT and PT times and a score box"
+    note: "Source: NFL.com weekly schedules for Weeks 14 to 17, checked Nov. 28, 2026; Amazon's Thursday Night Football schedule. Central, Mountain and Pacific times are computed from the Eastern Time kickoff. Week 18 is not yet set. Times can change under flexible scheduling."
+    description: "Printable of the four remaining 2026 Thursday Night Football games, Dec. 10 to Dec. 31, with ET, CT, MT and PT times and a My pick column."
     alt: "Printable Thursday Night Football schedule 2026 listing the remaining Thursday games with kickoff times in four U.S. time zones, channels and a My pick column"
     data:
       pick: "My pick"
       events:
-        - { start: "2026-12-03T20:15-05:00", title: "Chiefs at Rams", detail: "Week 13, Thursday Night Football", channel: "Prime Video", airing: live, src: 3, quote: "Chiefs at Rams, Thursday, December 3rd, 8:15 PM, PRIME" }
         - { start: "2026-12-10T20:15-05:00", title: "Vikings at Patriots", detail: "Week 14, Thursday Night Football", channel: "Prime Video", airing: live, src: 4, quote: "Vikings at Patriots, Thursday, December 10th, 8:15 PM, PRIME" }
         - { start: "2026-12-17T20:15-05:00", title: "49ers at Chargers", detail: "Week 15, Thursday Night Football", channel: "Prime Video", airing: live, src: 5, quote: "49ers at Chargers, Thursday, December 17th, 8:15 PM, PRIME" }
         - { start: "2026-12-24T20:15-05:00", title: "Texans at Eagles", detail: "Week 16, Christmas Eve", channel: "Prime Video", airing: live, src: 6, quote: "Texans at Eagles, Thursday, December 24th, 8:15 PM, PRIME" }
@@ -35,7 +34,7 @@ assets:
 downloads:
   - group: "Thursday Night Football Schedule 2026 printables"
     title: "Thursday Night Football Schedule 2026: Remaining Games"
-    description: "Printable of the five remaining 2026 Thursday Night Football games, Dec. 3 to Dec. 31, with ET, CT, MT and PT times and a My pick column."
+    description: "Printable of the four remaining 2026 Thursday Night Football games, Dec. 10 to Dec. 31, with ET, CT, MT and PT times and a My pick column."
     preview: ../../../../assets/news/nfl-2026/thursday-night-football-schedule-2026-printable.png
     alt: "Printable Thursday Night Football schedule 2026 listing the remaining Thursday games with kickoff times in four U.S. time zones, channels and a My pick column"
     pdf: "/news/downloads/nfl-2026/thursday-night-football-schedule-2026-printable.pdf"
@@ -53,13 +52,13 @@ hero:
     author: "Conman33"
     authorUrl: "https://commons.wikimedia.org/wiki/User:Conman33"
 summary:
-  - "Thursday Night Football (TNF) continues with Chiefs at Rams on Thu., Dec. 3, 2026, at 8:15 p.m. ET on Prime Video, per NFL.com and Amazon."
-  - "Five Prime Video Thursdays remain, Dec. 3, 10, 17, 24 and 31, all at 8:15 p.m. ET; Dec. 31, Ravens at Bengals, is the last TNF of the regular season."
+  - "Thursday Night Football (TNF) has Vikings at Patriots tonight, Thu., Dec. 10, 2026, at 8:15 p.m. ET on Prime Video, per NFL.com and Amazon."
+  - "Four Prime Video Thursdays remain, tonight and Dec. 17, 24 and 31, all at 8:15 p.m. ET; Dec. 31, Ravens at Bengals, is the last TNF of the regular season."
   - "Thanksgiving's three Thursday games, Nov. 26, were on CBS, FOX and NBC, and the Black Friday game, Broncos at Steelers, was on Prime Video on Nov. 27."
-  - "The NFL may flex a Thursday game up to twice in Weeks 13 to 17, with the decision due 21 days before; by our count the next deadline is Dec. 3 for the Dec. 24 game."
+  - "The NFL may flex a Thursday game up to twice in Weeks 13 to 17, with the decision due 21 days before; by our count the last deadline is today, Dec. 10, for the Dec. 31 game."
 faq:
   - q: "Who plays Thursday Night Football next?"
-    a: "Chiefs at Rams on Thu., Dec. 3, 2026, at 8:15 p.m. ET on Prime Video, per NFL.com's Week 13 schedule. That is 7:15 p.m. CT, 6:15 p.m. MT and 5:15 p.m. PT."
+    a: "Vikings at Patriots tonight, Thu., Dec. 10, 2026, at 8:15 p.m. ET on Prime Video, per NFL.com's Week 14 schedule. That is 7:15 p.m. CT, 6:15 p.m. MT and 5:15 p.m. PT."
   - q: "What time does Thursday Night Football start?"
     a: "Amazon says games kick off at 8:15 p.m. ET and its pregame show, TNF Tonight, begins each Thursday at 7 p.m. ET."
   - q: "What channel is Thursday Night Football on?"
@@ -71,7 +70,7 @@ faq:
   - q: "When is the last Thursday Night Football game of 2026?"
     a: "Ravens at Bengals on Thu., Dec. 31, 2026, at 8:15 p.m. ET on Prime Video. NFL.com lists no Thursday game in Week 18."
   - q: "Can a Thursday Night Football game be moved?"
-    a: "The NFL's flexible scheduling procedures say Thursday night flex may be used up to twice in Weeks 13 to 17, with the decision no later than 21 days before the game. The deadlines for the Dec. 3, Dec. 10 and Dec. 17 games have passed."
+    a: "The NFL's flexible scheduling procedures say Thursday night flex may be used up to twice in Weeks 13 to 17, with the decision no later than 21 days before the game. The deadlines for the Dec. 3, Dec. 10, Dec. 17 and Dec. 24 games have passed, and the Dec. 31 deadline is today."
 sources:
   - title: "NFL Week 11 Schedule 2026"
     url: "https://www.nfl.com/schedules/2026/by-week/week-11"
@@ -123,25 +122,24 @@ related: [thursday-night-football-tonight-chiefs-rams-tnf-december-3-2026, thank
 draft: false
 ---
 
-**Thursday Night Football (TNF) continues with Chiefs at Rams on Thu., Dec. 3, 2026, at 8:15 p.m. Eastern Time (ET) on Prime Video, according to the National Football League (NFL) and Amazon.** Five Prime Video Thursdays remain, through Ravens at Bengals on Dec. 31, and a one-page printable with score boxes is further down.
+**Thursday Night Football (TNF) has Vikings at Patriots tonight, Thu., Dec. 10, 2026, at 8:15 p.m. Eastern Time (ET) on Prime Video, according to the National Football League (NFL) and Amazon.** Chiefs at Rams was played on Dec. 3. Four Prime Video Thursdays remain, tonight through Ravens at Bengals on Dec. 31, and a one-page printable with score boxes is further down.
 
 Amazon says games kick off at 8:15 p.m. ET and that its pregame show, TNF Tonight, begins each Thursday at 7 p.m. ET. The tables use NFL.com's weekly schedule pages; Central (CT), Mountain (MT) and Pacific (PT) times are computed by us from the Eastern Time kickoff.
 
-## Remaining Thursday Night Football games in 2026, Dec. 3 to Dec. 31
+## Remaining Thursday Night Football games in 2026, Dec. 10 to Dec. 31
 
 | Week | Date | Game | ET / CT / MT / PT | TV |
 |---|---|---|---|---|
-| 13 | Thu., Dec. 3 | [Chiefs at Rams](https://www.nfl.com/schedules/2026/by-week/week-13) | 8:15 p.m. / 7:15 p.m. / 6:15 p.m. / 5:15 p.m. | Prime Video |
-| 14 | Thu., Dec. 10 | [Vikings at Patriots](https://www.nfl.com/schedules/2026/by-week/week-14) | 8:15 p.m. / 7:15 p.m. / 6:15 p.m. / 5:15 p.m. | Prime Video |
+| 14 | Thu., Dec. 10 (tonight) | [Vikings at Patriots](https://www.nfl.com/schedules/2026/by-week/week-14) | 8:15 p.m. / 7:15 p.m. / 6:15 p.m. / 5:15 p.m. | Prime Video |
 | 15 | Thu., Dec. 17 | [49ers at Chargers](https://www.nfl.com/schedules/2026/by-week/week-15) | 8:15 p.m. / 7:15 p.m. / 6:15 p.m. / 5:15 p.m. | Prime Video |
 | 16 | Thu., Dec. 24 (Christmas Eve) | [Texans at Eagles](https://www.nfl.com/schedules/2026/by-week/week-16) | 8:15 p.m. / 7:15 p.m. / 6:15 p.m. / 5:15 p.m. | Prime Video |
 | 17 | Thu., Dec. 31 (New Year's Eve) | [Ravens at Bengals](https://www.nfl.com/schedules/2026/by-week/week-17) | 8:15 p.m. / 7:15 p.m. / 6:15 p.m. / 5:15 p.m. | Prime Video |
 
-The NFL.com weekly pages read on Nov. 28 list the five games above. Week 18 has no Thursday game on the NFL's [Week 18 page](https://www.nfl.com/schedules/2026/by-week/week-18). The NFL says "Specific dates, start times, and networks for Week 18 matchups will be determined and announced following the conclusion of Week 17."
+The NFL.com weekly pages list the four games above. Week 18 has no Thursday game on the NFL's [Week 18 page](https://www.nfl.com/schedules/2026/by-week/week-18). The NFL says "Specific dates, start times, and networks for Week 18 matchups will be determined and announced following the conclusion of Week 17."
 
 ## Which Thursday games are on Prime Video and which are not?
 
-All five remaining Thursday games are on Prime Video. Earlier, Colts at Texans on Thu., Nov. 19 was on Prime Video, and the three Thanksgiving games on Nov. 26 were on CBS, FOX and NBC. Prime Video also had [Black Friday Football](/news/black-friday-nfl-game-2026-broncos-steelers-time-prime-video/) on Fri., Nov. 27, Broncos at Steelers at 3 p.m. ET per NFL.com, and has a Wild Card playoff game on Saturday, Jan. 16 or Sunday, Jan. 17, 2027, which Amazon lists as to be determined. Amazon counts 17 Prime Video games in all: 15 on TNF, the Black Friday game and the Wild Card game.
+All four remaining Thursday games are on Prime Video. Earlier, Colts at Texans on Thu., Nov. 19 was on Prime Video, and the three Thanksgiving games on Nov. 26 were on CBS, FOX and NBC. Prime Video also had [Black Friday Football](/news/black-friday-nfl-game-2026-broncos-steelers-time-prime-video/) on Fri., Nov. 27, Broncos at Steelers at 3 p.m. ET per NFL.com, and has a Wild Card playoff game on Saturday, Jan. 16 or Sunday, Jan. 17, 2027, which Amazon lists as to be determined. Amazon counts 17 Prime Video games in all: 15 on TNF, the Black Friday game and the Wild Card game.
 
 Two other holiday-week games are not on Thursday. NFL.com listed Packers at Rams on Wed., Nov. 25 at 8 p.m. ET on Netflix. For the full holiday slate, see our [Thanksgiving football schedule](/news/thanksgiving-football-schedule-2026-nfl-college-games/). Our [Christmas Day games story](/news/christmas-day-2026-games-nba-nfl-schedule-times-tv/) has Fri., Dec. 25: Packers at Bears at 1 p.m. ET and Bills at Broncos at 4:30 p.m. ET, both on Netflix, and Rams at Seahawks at 8:15 p.m. ET on FOX, per NFL.com.
 
@@ -175,13 +173,13 @@ The NFL's flexible scheduling procedures say Thursday night "Flex may be used up
 | 13 | Thu., Dec. 3 | Thu., Nov. 12 (passed) |
 | 14 | Thu., Dec. 10 | Thu., Nov. 19 (passed) |
 | 15 | Thu., Dec. 17 | Thu., Nov. 26 (passed) |
-| 16 | Thu., Dec. 24 | Thu., Dec. 3 |
-| 17 | Thu., Dec. 31 | Thu., Dec. 10 |
+| 16 | Thu., Dec. 24 | Thu., Dec. 3 (passed) |
+| 17 | Thu., Dec. 31 | Thu., Dec. 10 (today) |
 
-The Week 13, 14 and 15 deadlines have passed, and NFL.com still lists Chiefs at Rams on Dec. 3, Vikings at Patriots on Dec. 10 and 49ers at Chargers on Dec. 17 as of Nov. 28. The Week 16 deadline is Dec. 3 and the Week 17 deadline is Dec. 10. The flex rule covers Weeks 13 to 17, so the Week 11 and Week 12 games were outside it.
+The Week 13, 14, 15 and 16 deadlines have passed. Chiefs at Rams was played on Dec. 3, Vikings at Patriots is tonight, and 49ers at Chargers on Dec. 17 and Texans at Eagles on Dec. 24 follow. The Week 17 deadline is today, Dec. 10. The flex rule covers Weeks 13 to 17, so the Week 11 and Week 12 games were outside it.
 
 ## Is there a printable Thursday Night Football schedule for 2026?
 
-Yes. The one-page watch guide lists the five remaining Prime Video Thursdays with the date, kickoff in ET, CT, MT and PT, channel and a My pick column, and it prints the Week 18 and Wild Card games as not yet set. Tape it beside the [November 2026 printable calendar](/november-calendars.html) and the [December 2026 printable calendar](/december-calendars.html). The Thanksgiving date itself is on our [Thanksgiving date page](/when-is/thanksgiving/).
+Yes. The one-page watch guide lists the four remaining Prime Video Thursdays, tonight included, with the date, kickoff in ET, CT, MT and PT, channel and a My pick column, and it prints the Week 18 and Wild Card games as not yet set. Tape it beside the [November 2026 printable calendar](/november-calendars.html) and the [December 2026 printable calendar](/december-calendars.html). The Thanksgiving date itself is on our [Thanksgiving date page](/when-is/thanksgiving/).
 
 Because times can move under flexible scheduling, recheck them on NFL.com before kickoff.

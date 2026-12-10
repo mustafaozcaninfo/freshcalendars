@@ -3,7 +3,7 @@ title: "USPS Holiday Shipping Deadlines 2026: Dec. 17 Ground, Dec. 19 Express"
 description: "USPS holiday shipping deadlines 2026: Ground Advantage Dec. 17, Priority Mail Dec. 18, Express Dec. 19. International dates and a free printable sheet."
 type: news
 publishedAt: "2026-10-19T10:55:00-04:00"
-updatedAt: "2026-11-28T15:45:00-05:00"
+updatedAt: "2026-12-10T16:48:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 shop: advent-calendars
@@ -26,7 +26,7 @@ assets:
       - ["Thu., Dec. 17", "Ground Advantage and First-Class Mail, lower 48 states"]
       - ["Fri., Dec. 18", "Priority Mail, lower 48 states"]
       - ["Sat., Dec. 19", "Priority Mail Express, lower 48 states"]
-    note: "Source: U.S. Postal Service, 2026 Holiday Shipping Deadlines, and its Sept. 22, 2026 announcement. Ground Advantage to Alaska, Hawaii and the territories has a service expectation of 10 days or more; the military Ground Advantage date (Nov. 4) has passed. Read Nov. 14, 2026. Check your ZIP Codes at usps.com."
+    note: "Source: U.S. Postal Service, 2026 Holiday Shipping Deadlines, and its Sept. 22, 2026 announcement. Ground Advantage to Alaska, Hawaii and the territories has a service expectation of 10 days or more; the military Ground Advantage date (Nov. 4) and the Dec. 9 international and military dates have passed. Read Nov. 14, 2026. Check your ZIP Codes at usps.com."
     description: "One-page printable of USPS recommended 2026 Christmas send-by dates for domestic, international and military mail, with a note that delivery dates are not guaranteed."
     alt: "Printable calendar of USPS recommended Christmas 2026 send-by dates from Dec. 9 to Dec. 19 with a note that delivery dates are not guaranteed"
 hero:
@@ -37,7 +37,7 @@ hero:
 summary:
   - "To arrive by Christmas in the lower 48 states, the Postal Service recommends sending USPS Ground Advantage and First-Class Mail by Thursday, Dec. 17, 2026."
   - "Priority Mail should go by Friday, Dec. 18, and Priority Mail Express by Saturday, Dec. 19."
-  - "International First-Class Package and Priority Mail should go by Wednesday, Dec. 9, and Priority Mail Express International by Wednesday, Dec. 16."
+  - "International First-Class Package and Priority Mail were to go by Wednesday, Dec. 9, which has passed; Priority Mail Express International should go by Wednesday, Dec. 16."
   - "Ground Advantage to Alaska, Hawaii, Puerto Rico and the territories has a service expectation of 10 days or more; the military Ground Advantage date, Nov. 4, has passed. All dates are recommendations, not guarantees."
 faq:
   - q: "What are the USPS holiday shipping deadlines for 2026?"
@@ -51,7 +51,7 @@ faq:
   - q: "Is the post office open on Christmas Eve 2026?"
     a: "Post office hours on Christmas Eve, Thursday, Dec. 24, are set locally, so check your branch. Post offices are closed on Christmas Day, Friday, Dec. 25, and New Year's Day, Friday, Jan. 1, 2027, both federal holidays."
   - q: "When should I mail packages for Hanukkah 2026?"
-    a: "Earlier than for Christmas. Hanukkah begins at sundown on Friday, Dec. 4, 2026, so packages meant for the first night should be mailed by late November."
+    a: "Earlier than for Christmas. Hanukkah began at sundown on Friday, Dec. 4, 2026, so packages meant for the first night were to be mailed by late November."
   - q: "Does USPS charge extra for holiday packages in 2026?"
     a: "USPS said on Aug. 25, 2026 that temporary rates for Priority Mail Express, Priority Mail, USPS Ground Advantage and Parcel Select would run from 12 a.m. CT on Oct. 4 to 12 a.m. CT on Jan. 17, 2027, pending review by the Postal Regulatory Commission (PRC). It said no other products or services would be affected, so First-Class Mail letters and cards are not included."
 sources:
@@ -122,11 +122,11 @@ USPS lists the same dates for every region it names: Africa, Asia and the Pacifi
 
 | Service | Recommended send-by date |
 |---|---|
-| First-Class Package International | Wednesday, Dec. 9 |
-| Priority Mail International | Wednesday, Dec. 9 |
+| First-Class Package International | Wednesday, Dec. 9 (passed) |
+| Priority Mail International | Wednesday, Dec. 9 (passed) |
 | Priority Mail Express International | Wednesday, Dec. 16 |
 
-Customs checks and destination rules can slow international parcels, so treat these as the latest dates, not the target.
+Customs checks and destination rules can slow international parcels, so treat these as the latest dates, not the target. The Dec. 9 dates have passed.
 
 ## Military and diplomatic addresses
 
@@ -135,8 +135,8 @@ Mail to an Army Post Office (APO), Fleet Post Office (FPO) or Diplomatic Post Of
 | Service | Recommended send-by date |
 |---|---|
 | USPS Ground Advantage | Wednesday, Nov. 4 (passed) |
-| First-Class Mail | Wednesday, Dec. 9 |
-| Priority Mail | Wednesday, Dec. 9 |
+| First-Class Mail | Wednesday, Dec. 9 (passed) |
+| Priority Mail | Wednesday, Dec. 9 (passed) |
 | Priority Mail Express Military Service | Wednesday, Dec. 16 |
 
 Priority Mail Express Military Service is not offered for ZIP Codes 093 and is available only at selected military and diplomatic Post Offices, so confirm with your local Post Office. The full table, including other ZIP groups, is on the USPS holiday page.
@@ -180,11 +180,11 @@ Print the one-page sheet of these dates and pin it where the wrapping happens. I
 
 | If you are sending | Aim to ship by |
 |---|---|
-| Hanukkah gifts (first night Dec. 4) | Late November |
+| Hanukkah gifts (first night Dec. 4) | Late November (passed) |
 | Advent calendars for Dec. 1 | The week before Thanksgiving (passed) |
 | Christmas gifts by Ground Advantage | Dec. 14-17 |
 | Last-minute gifts | Dec. 19 by Priority Mail Express |
 
-Advent calendars are a common early send because the first door opens on Tuesday, Dec. 1; our [advent calendar 2026 guide](/news/advent-calendar-2026-dates-free-printable/) has the dates and free printables. Black Friday was Nov. 27 and Cyber Monday is Monday, Nov. 30 (see [when Black Friday falls](/when-is/black-friday/) and [Black Friday 2026 store hours](/news/black-friday-2026-store-hours-walmart-target-best-buy/)).
+Advent calendars are a common early send because the first door opened on Tuesday, Dec. 1; our [advent calendar 2026 guide](/news/advent-calendar-2026-dates-free-printable/) has the dates and free printables. Black Friday was Nov. 27 and Cyber Monday was Monday, Nov. 30 (see [when Black Friday falls](/when-is/black-friday/) and [Black Friday 2026 store hours](/news/black-friday-2026-store-hours-walmart-target-best-buy/)).
 
 Shopping in person instead? Our list of [Costco's 2026 holiday closures](/news/costco-holiday-hours-closures-2026-2027/) shows the days its warehouses are shut. To keep track of every deadline, print a [December 2026 calendar](/december-calendars.html) or a [weekly calendar](/printable-weekly-calendar.html); [Christmas Day](/when-is/christmas-day/) falls on a Friday this year, and our [Christmas Eve and Christmas Day store hours](/news/christmas-eve-christmas-day-2026-store-hours/) show what closes early.

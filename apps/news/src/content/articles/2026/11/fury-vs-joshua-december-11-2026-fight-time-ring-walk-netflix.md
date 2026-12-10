@@ -3,7 +3,7 @@ title: "Fury vs Joshua Time: Dec. 11, Planned Ring Walk 8 p.m. ET"
 description: "Fury vs Joshua is Fri., Dec. 11, 2026 in Cardiff: Netflix says prelims 3 p.m. ET, main card 6 p.m. ET. Time zone table and the reported ring walk."
 type: explainer
 publishedAt: "2026-11-04T06:40:00-05:00"
-updatedAt: "2026-12-03T07:30:00-05:00"
+updatedAt: "2026-12-10T16:49:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["fury vs joshua date", "fury joshua fight time", "fury vs joshua ring walk", "fury vs joshua netflix", "fury vs joshua time zones"]
@@ -39,7 +39,7 @@ sources:
   - title: "Tyson Fury vs. Anthony Joshua Fight Is Official for Dec. 11 on Netflix"
     url: "https://www.netflix.com/tudum/features/tyson-fury-anthony-joshua-live-on-netflix"
     publisher: "Netflix Tudum"
-    date: "2026-12-01"
+    date: "2026-12-10"
   - title: "Fury vs. Joshua Full Fight Card on Dec. 11: Wilder vs. Bakole and More"
     url: "https://www.netflix.com/tudum/features/fury-joshua-full-fight-card-news-updates"
     publisher: "Netflix Tudum"
@@ -71,7 +71,7 @@ assets:
     group: fury-vs-joshua-2026
     title: "Fury vs Joshua Watch Guide, Dec. 11, 2026"
     subtitle: "Prelims and main card by time zone, with the reported ring walk"
-    note: "Source: Netflix Tudum (updated Dec. 1, 2026); Press Association via ESPN (Oct. 7, 2026) for the ring walk, a reported plan. Times converted by Fresh Calendars."
+    note: "Source: Netflix Tudum (updated Dec. 10, 2026); Press Association via ESPN (Oct. 7, 2026) for the ring walk, a reported plan. Times converted by Fresh Calendars."
     description: "A Fury vs Joshua watch guide for Dec. 11, 2026: Netflix's prelims and main card times in Eastern, Central, Mountain and Pacific Time, plus the reported ring walk."
     alt: "Fury vs Joshua watch guide with the Dec. 11, 2026 prelims, main card and reported ring walk by time zone"
     landscape: false
@@ -87,8 +87,7 @@ assets:
           src: 1
           quote:
             - "Fri. Dec. 11, 2026"
-            - "start at 12 p.m. PT / 3 p.m. ET"
-            - "8 p.m. GT"
+            - "The prelims begin at 12 p.m. PT / 3 p.m. ET / 8 p.m. GMT on Netflix's TikTok."
         - start: "2026-12-11T23:00+00:00"
           tz: "Europe/London"
           title: "Fury vs Joshua, main card"
@@ -123,7 +122,7 @@ downloads:
 draft: false
 ---
 
-**Netflix says the Fury vs Joshua prelims start at 3 p.m. Eastern Time (ET) and the main card begins at 6 p.m. ET on Friday, Dec. 11, 2026, at Principality Stadium in Cardiff, Wales, with the main card only on Netflix.** Netflix Tudum, updated Dec. 1, 2026, gives the same times as 12 p.m. and 3 p.m. Pacific Time (PT), and 8 p.m. and 11 p.m. in the UK. Netflix has not announced a ring-walk time. The Press Association (PA), in a report carried by ESPN on Oct. 7, said the ring walk is planned for around 1 a.m. in Cardiff, about 8 p.m. ET on Friday by our conversion. That is a reported plan, not a Netflix time.
+**Netflix says the Fury vs Joshua prelims start at 3 p.m. Eastern Time (ET) and the main card begins at 6 p.m. ET on Friday, Dec. 11, 2026, at Principality Stadium in Cardiff, Wales, with the main card only on Netflix.** Netflix Tudum, updated Dec. 10, 2026, gives the same times as 12 p.m. and 3 p.m. Pacific Time (PT), and 8 p.m. and 11 p.m. in the UK. Netflix has not announced a ring-walk time. The Press Association (PA), in a report carried by ESPN on Oct. 7, said the ring walk is planned for around 1 a.m. in Cardiff, about 8 p.m. ET on Friday by our conversion. That is a reported plan, not a Netflix time.
 
 ## Fury vs Joshua date, venue and who has confirmed it
 
@@ -153,8 +152,8 @@ Only the ET, PT and UK/GMT cells for the prelims and main card are Netflix's own
 
 | Event | Date and time | Where |
 |---|---|---|
-| Final press conference | Wed., Dec. 9: 7 a.m. PT, 10 a.m. ET, 3 p.m. GMT | Netflix Sports on X (Twitter), TikTok and YouTube |
-| Weigh-ins | Thu., Dec. 10: 9 a.m. PT, 12 p.m. ET, 5 p.m. UK | Not given in the sources used here |
+| Final press conference (held) | Wed., Dec. 9: 7 a.m. PT, 10 a.m. ET, 3 p.m. GMT | Netflix Sports on X (Twitter), TikTok and YouTube |
+| Weigh-ins | Today, Thu., Dec. 10: 9 a.m. PT, 12 p.m. ET, 5 p.m. UK | Not given in the sources used here |
 
 ## How to watch Fury vs Joshua on Netflix
 

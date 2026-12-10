@@ -3,7 +3,7 @@ title: "When Is A Christmas Story on TV 2026? Marathon Dec. 24 at 8 p.m."
 description: "The A Christmas Story 24-hour marathon starts Dec. 24, 2026 at 8 p.m. on Turner Broadcasting System (TBS) and 9 p.m. on Turner Network Television (TNT)."
 type: news
 publishedAt: "2026-11-30T16:42:00-05:00"
-updatedAt: "2026-11-30T16:42:00-05:00"
+updatedAt: "2026-12-10T16:48:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["when is a christmas story on tv 2026", "a christmas story marathon 2026", "24 hours of a christmas story 2026 time", "a christmas story tbs tnt 2026"]
@@ -18,7 +18,7 @@ assets:
     group: a-christmas-story-on-tv-2026
     title: "A Christmas Story Marathon 2026 Watch Sheet, Dec. 24"
     subtitle: "TBS and TNT start times for the 24-hour marathon and the Dec. 25 sequel"
-    note: "Source: Journal Gazette, Nov. 25, 2026, and Rotten Tomatoes, Holiday TV and Streaming Guide 2026, updated Nov. 27, 2026. Neither prints a time zone; check your local listings."
+    note: "Source: Journal Gazette, Nov. 25, 2026, and Rotten Tomatoes, Holiday TV and Streaming Guide 2026, updated Dec. 7, 2026. Neither prints a time zone; check your local listings."
     description: "Printable watch sheet for the 2026 A Christmas Story marathon on TBS and TNT starting Dec. 24, plus the Dec. 25 sequel airing, with a pick box for each."
     alt: "Printable 2026 watch sheet for the A Christmas Story marathon on TBS and TNT, Dec. 24, and the sequel on Dec. 25"
     data:
@@ -42,7 +42,7 @@ hero:
     author: "HeatherMarieKosur"
     authorUrl: "https://commons.wikimedia.org/wiki/User:HeatherMarieKosur"
 summary:
-  - "The Journal Gazette (Nov. 25, 2026) and Rotten Tomatoes (updated Nov. 27, 2026) both list the A Christmas Story marathon on Thursday, Dec. 24, at 8 p.m. on TBS and 9 p.m. on TNT."
+  - "The Journal Gazette (Nov. 25, 2026) and Rotten Tomatoes (updated Dec. 7, 2026) both list the A Christmas Story marathon on Thursday, Dec. 24, at 8 p.m. on TBS and 9 p.m. on TNT."
   - "A Christmas Story Christmas, the 2022 sequel, airs Friday, Dec. 25 at 9 p.m. on TNT, per both."
   - "The marathon is 24 hours long, so it runs into Christmas Day; TV Buzz Daily gives 8 p.m. to 8 p.m. on TBS and 9 p.m. to 9 p.m. on TNT."
   - "Neither the Journal Gazette nor Rotten Tomatoes prints a time zone; the Warner Bros. Discovery release was not reachable."
@@ -61,7 +61,7 @@ sources:
   - title: "Holiday TV and Streaming Guide 2026"
     url: "https://editorial.rottentomatoes.com/article/holiday-tv-and-streaming-guide-2026/"
     publisher: "Rotten Tomatoes"
-    date: "2026-11-27"
+    date: "2026-12-07"
   - title: "TBS and TNT launch holiday movie marathons starting November 13"
     url: "https://www.theviewersguide.com/tvbuzzdaily/tbs-and-tnt-launch-holiday-movie-marathons-starting-november-13-20261111"
     publisher: "TV Buzz Daily"
@@ -94,7 +94,7 @@ downloads:
 draft: false
 ---
 
-The 24-hour A Christmas Story marathon starts Thursday, Dec. 24, 2026, at 8 p.m. on TBS and 9 p.m. on TNT, according to the Journal Gazette (Nov. 25) and Rotten Tomatoes (updated Nov. 27). The Warner Bros. Discovery release and the TBS schedule page could not be opened, so these two newsrooms, which agree, are the basis for the times.
+The 24-hour A Christmas Story marathon starts Thursday, Dec. 24, 2026, at 8 p.m. on TBS and 9 p.m. on TNT, according to the Journal Gazette (Nov. 25) and Rotten Tomatoes (updated Dec. 7). The Warner Bros. Discovery release and the TBS schedule page could not be opened, so these two newsrooms, which agree, are the basis for the times.
 
 ## A Christmas Story marathon 2026 times on TBS and TNT
 
@@ -118,7 +118,7 @@ Both newsrooms list the 2022 sequel, A Christmas Story Christmas, on TNT on Frid
 
 ## Which other December dates has TNT listed?
 
-Rotten Tomatoes alone lists three more TNT showings: Sunday, Dec. 6 at 3:30 p.m., and Sunday, Dec. 13 at 1 p.m. ET and 6:30 p.m. Treat them as unconfirmed; networks change schedules, so check the TNT schedule closer to the day.
+Rotten Tomatoes alone listed a TNT showing on Sunday, Dec. 6 at 3:30 p.m., which has passed, and lists Sunday, Dec. 13 at 1 p.m. ET and 6:30 p.m. Treat the Dec. 13 showings as unconfirmed; networks change schedules, so check the TNT schedule closer to the day.
 
 ## Can you stream A Christmas Story in 2026?
 
