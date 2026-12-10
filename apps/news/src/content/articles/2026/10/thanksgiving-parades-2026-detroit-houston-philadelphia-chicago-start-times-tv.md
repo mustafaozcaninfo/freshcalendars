@@ -116,6 +116,7 @@ assets:
     note: "Source: The Parade Company, City of Houston, Visit Philadelphia, Choose Chicago, America's Hometown Thanksgiving Celebration, Novant Health Thanksgiving Eve Parade. Times local."
     description: "A one-page list of Thanksgiving parades in Plymouth, Charlotte (cancelled), Philadelphia, Detroit, Houston and Chicago, Nov. 21 to 26, 2026, with local times."
     alt: "Printable Thanksgiving parades 2026 schedule for six U.S. cities."
+noindex: true
 ---
 
 **Detroit's 100th America's Thanksgiving Parade is on Thursday, Nov. 26, 2026, and steps off at Kirby and Woodward at 8:45 a.m. Eastern Time (ET)**, according to The Parade Company. Houston's parade rolls at 9:00 a.m. Central Time (CT) and Philadelphia's kicks off at 8:30 a.m. ET the same morning, according to the City of Houston and Visit Philadelphia. Chicago's steps off at 7:45 a.m. CT.

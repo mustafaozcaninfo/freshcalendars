@@ -135,6 +135,7 @@ downloads:
     png: "/news/downloads/nyc-marathon-2026/nyc-marathon-2026-race-day-timeline-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Andreas Almgren of Sweden won the men's race and Sheila Chepkirui of Kenya won the women's race at the 2026 New York City Marathon on Sunday, Nov. 1, CBS New York and ABC7 New York reported.** ABC7, FloTrack and Bleacher Report gave Almgren's time as 2 hours, 6 minutes and 1 second and Chepkirui's as 2:24:36. The 26.2-mile race through all five boroughs started with the professional wheelchair fields at 8:00 a.m. Eastern Time (ET), on the morning daylight saving time ended.

@@ -120,6 +120,7 @@ downloads:
     png: "/news/downloads/thanksgiving-2026/pharmacies-open-thanksgiving-2026-by-chain.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Walgreens will be open on Thanksgiving Day, Thursday, Nov. 26, 2026: all of its nearly 8,000 stores, and more than 4,000 of its pharmacies, according to a Walgreens press release dated Nov. 5, 2026.** That reverses three years, 2023 to 2025, when most Walgreens stores were closed on the holiday. The release gives no hours, and "more than 4,000" pharmacies out of nearly 8,000 stores means some open stores will have a closed pharmacy counter.

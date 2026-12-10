@@ -108,6 +108,7 @@ downloads:
     pdf: "/news/downloads/champions-league-2026-27/champions-league-november-2026-schedule-et.pdf"
     png: "/news/downloads/champions-league-2026-27/champions-league-november-2026-schedule-et.png"
     pages: 1
+noindex: true
 ---
 
 **Champions League matchday 5 is Tuesday, Nov. 24, and Wednesday, Nov. 25, 2026, with kickoffs at 12:45 p.m. and 3 p.m. Eastern Time (ET), according to the Union of European Football Associations (UEFA).** That is 9:45 a.m. and noon Pacific Time (PT), and 5:45pm and 8pm in the UK. Matchday 4 was played on Nov. 3 and 4 in the same two slots.
