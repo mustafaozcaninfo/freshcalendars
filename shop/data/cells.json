@@ -924,6 +924,192 @@
    "note": "Salvage (Dec. 10): 13 birthday calendar pages passed the writers on Dec. 9 and were lost with that run's cache. Top-up of an existing category: no mkcat, no move. The picks are the products already imported hidden for the dropped cell birthday-calendars (the platform returns them under their old ids; `batch.py post` puts them in this category). Write and publish what passes, however few; then delete the dropped cell's empty hidden category."
   },
   {
+   "cat": "employee-time-clocks",
+   "status": "open",
+   "test": "wave-4",
+   "want": 28,
+   "min_price": 40,
+   "per_brand": 2,
+   "pages": 5,
+   "belongs": "time clocks for staff (punch card, fingerprint, face or app) whose listing states the fee terms",
+   "must": "time clock|punch|attendance",
+   "queries": [
+    "employee time clock no monthly fee small business",
+    "punch card time clock machine",
+    "fingerprint time clock attendance no subscription"
+   ],
+   "added": "2026-12-10",
+   "new": {
+    "title": "Employee Time Clocks With No Monthly Fee",
+    "parent_id": 128,
+    "subtitle": "Employee time clocks, compared by punch method, staff limit, fee terms and what each listing states it exports.",
+    "meta_title": "Employee Time Clocks With No Monthly Fee"
+   },
+   "fallback": "day-clocks"
+  },
+  {
+   "cat": "digital-day-counters",
+   "status": "open",
+   "test": "wave-4",
+   "want": 28,
+   "min_price": 15,
+   "per_brand": 2,
+   "pages": 5,
+   "belongs": "digital displays that count days up or down to an event",
+   "must": "count(down| up|er)|days (until|since)",
+   "queries": [
+    "digital countdown timer days until event",
+    "day counter digital days since",
+    "countdown clock retirement wedding vacation digital"
+   ],
+   "added": "2026-12-10",
+   "new": {
+    "title": "Digital Day Counters and Countdown Timers",
+    "parent_id": 128,
+    "subtitle": "Digital day counters, compared by the longest count, display size, power source and mount from each listing.",
+    "meta_title": "Digital Day Counters and Countdown Timers"
+   },
+   "fallback": "countdown-blocks"
+  },
+  {
+   "cat": "security-cameras-no-subscription",
+   "status": "open",
+   "test": "wave-4",
+   "want": 28,
+   "min_price": 25,
+   "per_brand": 2,
+   "pages": 5,
+   "belongs": "security cameras whose listing states no subscription, no monthly fee or local storage",
+   "must": "no (monthly|subscription)|subscription[- ]free|without (a )?subscription|no monthly fee|local storage",
+   "queries": [
+    "security camera no subscription local storage",
+    "outdoor security camera no monthly fee solar",
+    "indoor camera no subscription sd card"
+   ],
+   "added": "2026-12-10",
+   "new": {
+    "title": "Security Cameras With No Subscription",
+    "parent_id": 335,
+    "subtitle": "Security cameras whose listing states no subscription, compared by storage, resolution, power and field of view.",
+    "meta_title": "Security Cameras With No Subscription"
+   }
+  },
+  {
+   "cat": "video-doorbells-no-subscription",
+   "status": "open",
+   "test": "wave-4",
+   "want": 28,
+   "min_price": 25,
+   "per_brand": 2,
+   "pages": 5,
+   "belongs": "video doorbells whose listing states no subscription, no monthly fee or local storage",
+   "must": "no (monthly|subscription)|subscription[- ]free|without (a )?subscription|no monthly fee|local storage",
+   "queries": [
+    "video doorbell no subscription local storage",
+    "wireless doorbell camera no monthly fee",
+    "battery video doorbell no subscription chime"
+   ],
+   "added": "2026-12-10",
+   "new": {
+    "title": "Video Doorbells With No Subscription",
+    "parent_id": 335,
+    "subtitle": "Video doorbells whose listing states no subscription, compared by storage, resolution, power and chime.",
+    "meta_title": "Video Doorbells With No Subscription"
+   }
+  },
+  {
+   "cat": "baby-monitors-no-wifi",
+   "status": "open",
+   "test": "wave-4",
+   "want": 28,
+   "min_price": 30,
+   "per_brand": 2,
+   "pages": 5,
+   "belongs": "video baby monitors whose listing states they work without WiFi or an app; no sleep, health or safety outcome in the text",
+   "must": "no wi-?fi|non[- ]?wifi|without wi-?fi|no app",
+   "queries": [
+    "baby monitor no wifi 5 inch screen",
+    "video baby monitor no wifi no app long range",
+    "non wifi baby monitor two cameras"
+   ],
+   "added": "2026-12-10",
+   "new": {
+    "title": "Baby Monitors With No WiFi",
+    "parent_id": 335,
+    "subtitle": "Baby monitors that work without WiFi, compared by screen size, stated range, battery hours and cameras included.",
+    "meta_title": "Baby Monitors With No WiFi"
+   }
+  },
+  {
+   "cat": "gps-pet-trackers-no-subscription",
+   "status": "open",
+   "test": "wave-4",
+   "want": 28,
+   "min_price": 18,
+   "per_brand": 2,
+   "pages": 5,
+   "belongs": "trackers for dogs and cats whose listing states no subscription or no monthly fee; say which network the listing names",
+   "must": "no (monthly|subscription)|subscription[- ]free|without (a )?subscription|no monthly fee|local storage",
+   "queries": [
+    "gps dog tracker no subscription",
+    "cat tracker no monthly fee",
+    "pet tracker collar no subscription waterproof"
+   ],
+   "added": "2026-12-10",
+   "new": {
+    "title": "GPS Pet Trackers With No Subscription",
+    "parent_id": 335,
+    "subtitle": "Pet trackers whose listing states no subscription, compared by the network it uses, stated range, battery life and weight.",
+    "meta_title": "GPS Pet Trackers With No Subscription"
+   }
+  },
+  {
+   "cat": "e-ink-writing-tablets",
+   "status": "open",
+   "test": "wave-4",
+   "want": 28,
+   "min_price": 80,
+   "per_brand": 2,
+   "pages": 5,
+   "belongs": "tablets with an E Ink screen sold for handwriting and reading, with the stylus and subscription terms the listing states",
+   "must": "e[- ]?ink|paper tablet|digital notebook|epaper",
+   "queries": [
+    "e ink writing tablet digital notebook stylus",
+    "e ink tablet 10.3 inch note taking",
+    "paper tablet no subscription stylus"
+   ],
+   "added": "2026-12-10",
+   "new": {
+    "title": "E Ink Writing Tablets",
+    "parent_id": 335,
+    "subtitle": "E Ink writing tablets, compared by screen size, storage, stylus, battery and subscription terms from each listing.",
+    "meta_title": "E Ink Writing Tablets"
+   }
+  },
+  {
+   "cat": "label-makers",
+   "status": "open",
+   "test": "wave-4",
+   "want": 28,
+   "min_price": 20,
+   "per_brand": 2,
+   "pages": 5,
+   "belongs": "label makers whose listing states the tape widths they take and how they connect",
+   "must": "label (maker|printer)",
+   "queries": [
+    "label maker bluetooth tape width",
+    "label maker machine with tape 12mm",
+    "thermal label printer small business bluetooth"
+   ],
+   "added": "2026-12-10",
+   "new": {
+    "title": "Label Makers by Tape Width",
+    "parent_id": 335,
+    "subtitle": "Label makers, compared by tape widths, connection, power and what is in the box.",
+    "meta_title": "Label Makers by Tape Width"
+   }
+  },
+  {
    "cat": "bible-verse-daily-calendars",
    "status": "open",
    "test": "wave-2",
@@ -1171,5 +1357,5 @@
   }
  ],
  "push": "Christmas push Dec. 8 to 25, 2026: four cells a day (shop/ROUTINES.md)",
- "tests": "Test wave 1 (Dec. 8, 2026): cells with \"test\": \"wave-1\" open one small category each in a product shape not yet tried. Judged by Routine 5 seven days after going live (shop/ROUTINES.md, Tests). Test wave 2 (Dec. 9, 2026): eleven cells with \"test\": \"wave-2\", all in shapes the shop does not hold (a supply scan on Dec. 9 found 0 to 4 of the first 20 listings in the shop for each)."
+ "tests": "Test wave 1 (Dec. 8, 2026): cells with \"test\": \"wave-1\" open one small category each in a product shape not yet tried. Judged by Routine 5 seven days after going live (shop/ROUTINES.md, Tests). Test wave 2 (Dec. 9, 2026): eleven cells with \"test\": \"wave-2\", all in shapes the shop does not hold (a supply scan on Dec. 9 found 0 to 4 of the first 20 listings in the shop for each). Test wave 4 (Dec. 10, 2026, the owner's order): eight cells with \"test\": \"wave-4\" outside the calendar subject, in the shape that sells digital calendars (a measured fact plus the subscription or connection term shoppers ask assistants about). Supply scan of Dec. 10: 22 to 43 listings pass the filters in five pages for each."
 }
