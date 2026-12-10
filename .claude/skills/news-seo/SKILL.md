@@ -29,6 +29,8 @@ Run every candidate query through this tree (§04 l.1056-1084):
 - a countdown or computed weekday answer.
 A page that only restates one official page has no information gain and is the first thing a core update replaces (§02 l.464, l.589).
 
+**Where Google's clicks are (Search Console, Nov. 11 to Dec. 8, 2026).** A printable file as the landing page earns 2.28% against 0.92% for a story, and queries with "pdf" or "schedule" earn 3.7% to 6.2%. So when the subject is a schedule, a fixture list, a priced menu, a deal calendar or a rate chart, the printable is the angle: name its file and title in the searcher's words ("<topic> <year> pdf") and name the free PDF in the description. The numbers, the page types that win and the ones that do not are in `docs/DESK.md`, "Where Google's clicks are".
+
 **Not announced yet is not a story (owner, Nov. 8, 2026).** When the facts the query asks for (the date, the time, the channel, the price) are mostly "not yet announced", do not publish a page of last year's values and empty rows: put the item in the queue with a recheck date, or answer it as one section of a story that has facts. An editor review found two such stories (a turkey pardon page whose week table was all "not announced", a fight page without a start time); they rank for nothing and teach Google the section is thin.
 
 ## 2. Timing
