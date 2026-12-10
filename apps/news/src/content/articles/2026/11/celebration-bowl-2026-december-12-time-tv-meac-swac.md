@@ -1,9 +1,9 @@
 ---
 title: "Celebration Bowl 2026: Sat., Dec. 12 at Noon ET on ABC in Atlanta"
-description: "The 2026 Celebration Bowl is Sat., Dec. 12 at noon ET on ABC, with South Carolina State in. Kickoff in every U.S. time zone, results since 2015, printable."
+description: "Prairie View A&M plays South Carolina State in the 2026 Celebration Bowl, Sat., Dec. 12 at noon ET on ABC. Kickoff in every U.S. time zone, printable."
 type: news
 publishedAt: "2026-11-12T23:20:00-05:00"
-updatedAt: "2026-11-27T13:20:00-05:00"
+updatedAt: "2026-12-09T19:31:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["celebration bowl 2026", "celebration bowl 2026 time", "hbcu bowl game 2026", "celebration bowl tv channel"]
@@ -19,8 +19,8 @@ assets:
     slug: celebration-bowl-2026-game-day-sheet
     group: college-football-2026-27
     title: "Celebration Bowl 2026 Game-Day Sheet, Dec. 12"
-    subtitle: "South Carolina State is in; the SWAC title game Dec. 5 sets its opponent for Dec. 12"
-    note: "Source: ESPN Press Room, June 3, 2026; Cricket Celebration Bowl; Southwestern Athletic Conference, May 27, 2026; Live 5 News, Nov. 14, 2026; Atlanta Journal-Constitution, Nov. 16, 2026."
+    subtitle: "Prairie View A&M meets South Carolina State on Dec. 12; a rematch of the 2025 game"
+    note: "Source: ESPN Press Room, June 3, 2026; Cricket Celebration Bowl; Southwestern Athletic Conference, May 27, 2026; Live 5 News, Nov. 14, 2026; Atlanta Journal-Constitution, Nov. 16, 2026; South Carolina State Athletics, Dec. 6, 2026; Alabama A&M Athletics, Dec. 5, 2026."
     description: "One-page Celebration Bowl 2026 sheet: the Dec. 12 noon ET kickoff on ABC in every U.S. time zone, the Dec. 5 SWAC title game, and a box for each team."
     alt: "Printable Celebration Bowl 2026 game-day sheet with the Dec. 12 noon ET kickoff on ABC and the Dec. 5 Southwestern Athletic Conference title game"
     data:
@@ -28,6 +28,7 @@ assets:
       events:
         - start: "2026-12-05T14:00-05:00"
           title: "SWAC Championship Game"
+          detail: "Prairie View A&M 59, Alabama A&M 57 (3OT)"
           channel: "ESPN2"
           airing: live
           src: 11
@@ -41,7 +42,6 @@ assets:
           quote: ["Sat, Dec. 12", "(noon ET, ABC)"]
       unconfirmed:
         - { label: "MEAC champion", why: "South Carolina State, per Live 5 News and the Atlanta Journal-Constitution" }
-        - { label: "SWAC champion", why: "Decided at the Dec. 5, 2026 title game" }
 hero:
   src: ../../../../assets/news/celebration-bowl-2026-december-12-time-tv-meac-swac/celebration-bowl-2026-december-12-time-tv-meac-swac.webp
   alt: "Celebration Bowl 2026: an HBCU marching band performs on the field at the 2022 HBCU Legacy Bowl"
@@ -53,9 +53,9 @@ hero:
     source: "https://commons.wikimedia.org/wiki/File:HBCULegacyBowl21922-36.jpg"
     author: "2C2K Photography"
 summary:
-  - "The Cricket Celebration Bowl is Saturday, Dec. 12, 2026, at noon ET on ABC at Mercedes-Benz Stadium in Atlanta, per ESPN Events and the bowl's website. It is the 11th edition and opens the ESPN Events bowl slate."
+  - "Prairie View A&M plays South Carolina State in the Cricket Celebration Bowl on Saturday, Dec. 12, 2026, at noon ET on ABC at Mercedes-Benz Stadium in Atlanta, per South Carolina State Athletics and the bowl's website. It is the 11th edition and opens the ESPN Events bowl slate."
   - "Noon ET is 11 a.m. CT, 10 a.m. MT and 9 a.m. PT."
-  - "South Carolina State is in as Mid-Eastern Athletic Conference (MEAC) champion, per Live 5 News and the Atlanta Journal-Constitution. Its opponent is the Southwestern Athletic Conference (SWAC) champion, decided Saturday, Dec. 5 at 2 p.m. ET on ESPN2, the SWAC says."
+  - "South Carolina State, the Mid-Eastern Athletic Conference (MEAC) champion, faces Prairie View A&M, which beat Alabama A&M 59-57 in triple overtime in the Southwestern Athletic Conference (SWAC) title game on Dec. 5, per Alabama A&M Athletics."
   - "In the 10 games played since 2015, North Carolina A&T won four titles and South Carolina State two; the bowl's history page lists no game for 2020."
 faq:
   - q: "What channel is the Celebration Bowl on?"
@@ -67,7 +67,7 @@ faq:
   - q: "Has the Celebration Bowl ever been decided by one point?"
     a: "Once. Grambling State beat North Carolina Central 10-9 in 2016. The 2025 game was decided by two points, 40-38."
   - q: "Who plays in the 2026 Celebration Bowl?"
-    a: "South Carolina State, the MEAC champion, plays the winner of the SWAC Championship Game on Saturday, Dec. 5. South Carolina State beat North Carolina Central 38-24 on Nov. 14, according to Live 5 News."
+    a: "South Carolina State, the MEAC champion, plays Prairie View A&M, the SWAC champion, according to South Carolina State Athletics on Dec. 6. It repeats the 2025 game, which South Carolina State won 40-38 in four overtimes."
   - q: "Are Celebration Bowl tickets on sale?"
     a: "The bowl's ticket page links to tickets, suites, groups and parking and says ticket promotions apply to online orders only. It lists no prices and no on-sale date."
 sources:
@@ -123,6 +123,14 @@ sources:
     url: "https://www.ajc.com/sports/2026/11/south-carolina-state-celebration-bowl/"
     publisher: "The Atlanta Journal-Constitution"
     date: "2026-11-16"
+  - title: "2026 Cricket Celebration Bowl Matchup Set"
+    url: "https://www.scsuathletics.com/news/2026/12/6/football-2026-cricket-celebration-bowl-matchup-set.aspx"
+    publisher: "South Carolina State Athletics"
+    date: "2026-12-06"
+  - title: "Bulldogs Drop Triple-Overtime Heartbreaker in SWAC Championship Game"
+    url: "https://aamusports.com/news/2026/12/5/football-bulldogs-drop-triple-overtime-heartbreaker-in-swac-championship-game.aspx"
+    publisher: "Alabama A&M Athletics"
+    date: "2026-12-05"
   - title: "2026 Football Standings"
     url: "https://www.meacsports.com/sports/football/standings"
     publisher: "MEAC"
@@ -145,9 +153,9 @@ related: [swac-championship-game-2026-date-kickoff-time-tv, college-football-bow
 draft: false
 ---
 
-**The 2026 Cricket Celebration Bowl is Saturday, Dec. 12, at noon ET on ABC at Mercedes-Benz Stadium in Atlanta, according to the ESPN Events bowl schedule announced June 3, 2026.** It is the 11th edition of the game between historically Black colleges and universities (HBCU). Below: kickoff in every U.S. time zone, the dates that lead to it, all 10 results since 2015 and a one-page game-day sheet.
+**Prairie View A&M plays South Carolina State in the 2026 Cricket Celebration Bowl on Saturday, Dec. 12, at noon ET on ABC at Mercedes-Benz Stadium in Atlanta, South Carolina State Athletics said Dec. 6, 2026.** It is the 11th edition of the game between historically Black colleges and universities (HBCU). Below: kickoff in every U.S. time zone, the dates that lead to it, all 10 results since 2015 and a one-page game-day sheet.
 
-South Carolina State is in. The matchup is the Mid-Eastern Athletic Conference (MEAC) champion against the Southwestern Athletic Conference (SWAC) champion, and South Carolina State won the MEAC title with a 38-24 win over North Carolina Central on Nov. 14, according to Live 5 News (WCSC) and The Atlanta Journal-Constitution. The SWAC champion is decided Dec. 5. The full bowl slate is in our [college football bowl schedule for 2026-27](/news/college-football-bowl-schedule-2026-27-dates-times-tv-cfp/).
+The matchup is the Mid-Eastern Athletic Conference (MEAC) champion against the Southwestern Athletic Conference (SWAC) champion. South Carolina State won the MEAC title with a 38-24 win over North Carolina Central on Nov. 14, according to Live 5 News (WCSC) and The Atlanta Journal-Constitution. Prairie View A&M won the SWAC title on Dec. 5, beating Alabama A&M 59-57 in triple overtime, according to Alabama A&M Athletics. It is a rematch of the 2025 game, which South Carolina State won 40-38 in four overtimes. The full bowl slate is in our [college football bowl schedule for 2026-27](/news/college-football-bowl-schedule-2026-27-dates-times-tv-cfp/).
 
 ## Celebration Bowl 2026 kickoff, channel and stadium
 
@@ -178,12 +186,12 @@ The bowl's website gives 12:00 p.m. ET. The other zones are our conversion for t
 |---|---|---|
 | Sat., Nov. 14 | South Carolina State wins the MEAC title, 38-24 over North Carolina Central | Live 5 News, Atlanta Journal-Constitution |
 | Sat., Nov. 21 | Last MEAC regular-season Saturday | FBSchedules |
-| Sat., Dec. 5 | SWAC Championship Game, 2 p.m. ET, ESPN2 | SWAC |
+| Sat., Dec. 5 | SWAC Championship Game, 2 p.m. ET, ESPN2: Prairie View A&M 59, Alabama A&M 57 (3OT) | SWAC, Alabama A&M Athletics |
 | Sat., Dec. 12 | Celebration Bowl, noon ET, ABC | Bowl website, ESPN Press Room |
 
 Delaware State athletics, which carried the MEAC's announcement on Aug. 5, wrote that the 2026 MEAC television slate "concludes with the Cricket Celebration Bowl on Saturday, December 12." FBSchedules lists Nov. 21 as the last regular-season Saturday on that slate.
 
-The SWAC's own release of May 27 says the 2026 Pepsi SWAC Football Championship Game "will air live on ESPN2 on Saturday, December 5 at 2:00 p.m. EST." The title game's venue is not confirmed, and this story names no division winner. Our [conference championship games story](/news/college-football-conference-championship-games-2026-schedule-times-tv/) covers the other title games that weekend.
+The SWAC's own release of May 27 says the 2026 Pepsi SWAC Football Championship Game "will air live on ESPN2 on Saturday, December 5 at 2:00 p.m. EST." The title game's venue is not confirmed. Our [conference championship games story](/news/college-football-conference-championship-games-2026-schedule-times-tv/) covers the other title games that weekend.
 
 ## Celebration Bowl results since 2015
 
@@ -223,7 +231,7 @@ North Carolina A&T won each of its four games and Alcorn State lost each of its 
 
 South Carolina State is the MEAC champion. It beat North Carolina Central 38-24 on Saturday, Nov. 14, 2026, for its third straight MEAC title, according to Live 5 News (WCSC) and The Atlanta Journal-Constitution, which wrote that its opponent "will be determined by the Dec. 5 SWAC championship game." The MEAC's standings page lists South Carolina State first at 5-0 in conference and 10-2 overall, with North Carolina Central at 4-1, but names no champion, and no MEAC release was found.
 
-The other team is the winner of the SWAC Championship Game on Dec. 5. This story lists no SWAC team as clinched.
+The other team is Prairie View A&M. Alabama A&M Athletics wrote that Alabama A&M "fell to Prairie View A&M, 59-57, in triple overtime" in the SWAC Championship Game on Dec. 5, and South Carolina State Athletics said Prairie View A&M "clinched its second consecutive Southwestern Athletic Conference (SWAC) Championship." South Carolina State Athletics announced the matchup on Dec. 6.
 
 ## Celebration Bowl tickets and the fan experience
 
@@ -233,4 +241,4 @@ Its Know Before You Go page puts the Coca-Cola Fan Experience at the Georgia Wor
 
 ## Is there a printable Celebration Bowl game-day sheet?
 
-Yes. The one-page sheet shows the Dec. 5 SWAC title game and the Dec. 12 kickoff on ABC in all four U.S. time zones, with a pick column and a box for each team. Times can change; check ESPN on game day.
+Yes. The one-page sheet shows the Dec. 5 SWAC title game result and the Dec. 12 kickoff on ABC in all four U.S. time zones, with a pick column and a box for each team. Times can change; check ESPN on game day.
