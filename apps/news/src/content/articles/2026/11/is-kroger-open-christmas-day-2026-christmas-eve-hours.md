@@ -3,7 +3,7 @@ title: "Is Kroger Open on Christmas Day 2026? Not Announced; Closed in 2025"
 description: "Kroger has not posted Dec. 24-26, 2026 hours. In 2025 stores were closed on Christmas Day. A table by day, the 6 p.m. vs 8 p.m. split and an hours card."
 type: news
 publishedAt: "2026-11-30T20:47:00-05:00"
-updatedAt: "2026-11-30T20:47:00-05:00"
+updatedAt: "2026-12-10T16:48:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["is kroger open on christmas day 2026", "kroger christmas eve hours 2026", "kroger hours dec 26 2026", "kroger pharmacy christmas hours"]
@@ -17,8 +17,8 @@ assets:
     slug: kroger-christmas-hours-2026
     group: kroger-hours-2026
     title: "Kroger Christmas Hours 2026: What Was Reported for 2025"
-    subtitle: "Kroger had not posted 2026 hours as of Nov. 30, 2026; last year's reports and a line for your store"
-    note: "Source: Associated Press via Fortune, Dec. 22, 2025; Good Morning America, Dec. 22, 2025; TheStreet via Yahoo, Dec. 25, 2025; The Takeout, Dec. 16, 2025. All values are 2025 reports; Kroger 2026 hours were not announced as of Nov. 30, 2026."
+    subtitle: "Kroger had not posted 2026 hours as of Dec. 10, 2026; last year's reports and a line for your store"
+    note: "Source: Associated Press via Fortune, Dec. 22, 2025; Good Morning America, Dec. 22, 2025; TheStreet via Yahoo, Dec. 25, 2025; The Takeout, Dec. 16, 2025. All values are 2025 reports; Kroger 2026 hours were not announced as of Dec. 10, 2026."
     description: "One-page Kroger Christmas card: what newsrooms reported for Christmas Eve, Christmas Day and Dec. 26 in 2025, with 2026 hours not yet announced."
     alt: "Printable Kroger Christmas hours card listing 2025 reports for Christmas Eve, Christmas Day and Dec. 26, with 2026 hours not yet announced"
     data:
@@ -115,7 +115,7 @@ downloads:
 draft: false
 ---
 
-**Kroger has not announced its Christmas 2026 hours: its holiday hours page returned an error on Nov. 30, 2026, so Dec. 24, 25 and 26 are not yet announced.** In 2025, the Associated Press and Good Morning America both reported that Kroger stores were closed on Christmas Day. Treat that as last year's schedule, not a 2026 promise.
+**Kroger has not announced its Christmas 2026 hours: its holiday hours page returned an error on Nov. 30, 2026, so Dec. 24, 25 and 26 are not yet announced.** In 2025, the Associated Press and Good Morning America both reported that Kroger stores were closed on Christmas Day. Treat that as last year's schedule, not a 2026 promise. As of Dec. 10, 2026, Kroger's 2026 hours were still not announced.
 
 ## Kroger Christmas hours by day, 2026 and 2025
 

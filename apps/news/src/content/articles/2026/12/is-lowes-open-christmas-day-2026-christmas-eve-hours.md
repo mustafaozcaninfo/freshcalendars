@@ -3,7 +3,7 @@ title: "Is Lowe's Open on Christmas Day 2026? Closed Dec. 25, Lowe's Says"
 description: "Lowe's stores are closed Fri., Dec. 25, 2026, per its Oct. 8 release. Deal Drops run Dec. 3 to 24; Christmas Eve hours not posted. Table and printable."
 type: news
 publishedAt: "2026-12-03T14:40:00-05:00"
-updatedAt: "2026-12-03T14:40:00-05:00"
+updatedAt: "2026-12-10T16:48:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["is lowe's open on christmas day 2026", "lowe's christmas eve hours 2026", "lowes holiday hours", "lowe's december deal drops 2026"]
@@ -52,9 +52,9 @@ hero:
     authorUrl: "https://commons.wikimedia.org/wiki/User:Lorax"
 summary:
   - "Lowe's stores will be closed on Christmas Day, Fri., Dec. 25, 2026, according to Lowe's Oct. 8, 2026 release."
-  - "December Deal Drops run Dec. 3 to 24, 2026, through Christmas Eve, per the same release."
+  - "December Deal Drops are under way, running Dec. 3 to 24, 2026, through Christmas Eve, per the same release."
   - "Lowe's had not announced Christmas Eve, Dec. 26, New Year's Eve or New Year's Day hours as of Dec. 3, 2026."
-  - "Lowe's also said stores stay closed on Thanksgiving Day, and closed on Easter Sunday, Apr. 5, 2026."
+  - "Lowe's also said stores would stay closed on Thanksgiving Day, Nov. 26, and on Easter Sunday, Apr. 5, 2026."
 faq:
   - q: "Is Lowe's open on Christmas Day 2026?"
     a: "No. Lowe's said its stores will remain closed on Christmas Day, Fri., Dec. 25, 2026."
@@ -63,7 +63,7 @@ faq:
   - q: "Is Lowe's open on Dec. 26, 2026?"
     a: "Not announced. Dec. 26, 2026 is a Saturday; check your store in the Lowe's store locator."
   - q: "Are Lowe's online deals available when stores are closed?"
-    a: "Lowe's did not say for Christmas Day. For Thanksgiving Day it said customers can keep shopping online-only deals."
+    a: "Lowe's did not say for Christmas Day. For Thanksgiving Day it said customers could keep shopping online-only deals."
 sources:
   - title: "Lowe's Unveils Holiday 2026 Lineup with New Gifts and Décor, MyLowe's Rewards Perks and Weeks of Black Friday Savings"
     url: "https://www.prnewswire.com/news-releases/lowes-unveils-holiday-2026-lineup-with-new-gifts-and-decor-mylowes-rewards-perks-and-weeks-of-black-friday-savings-302901573.html"
@@ -102,7 +102,7 @@ draft: false
 
 | Date | Lowe's 2026 | Source |
 |---|---|---|
-| Thu., Dec. 3 to Thu., Dec. 24 | December Deal Drops | Lowe's release, Oct. 8 |
+| Thu., Dec. 3 to Thu., Dec. 24 | December Deal Drops, under way | Lowe's release, Oct. 8 |
 | Thu., Dec. 24, Christmas Eve | Hours not yet announced | none posted |
 | Fri., Dec. 25, Christmas Day | Stores closed | Lowe's release, Oct. 8 |
 | Sat., Dec. 26 | Hours not yet announced | none posted |
@@ -121,17 +121,17 @@ Not yet announced. The release says that beginning Dec. 3, December Deal Drops "
 
 ## What are the December Deal Drops?
 
-Lowe's lists "Dec. 3–24: December Deal Drops" as the last phase of its holiday savings, after Black Friday deals that began Oct. 29, 12 Days of Deals and extended Cyber Deals. The release gives no list of products or weekly schedule for the drops. The earlier phases are in the [Lowe's Black Friday 2026 story](/news/lowes-black-friday-2026-deals-start-october-29-12-days-of-deals-november-16/).
+Lowe's lists "Dec. 3–24: December Deal Drops" as the last phase of its holiday savings, after Black Friday deals that began Oct. 29, 12 Days of Deals and extended Cyber Deals. The drops began Dec. 3 and are under way now. The release gives no list of products or weekly schedule for the drops. The earlier phases are in the [Lowe's Black Friday 2026 story](/news/lowes-black-friday-2026-deals-start-october-29-12-days-of-deals-november-16/).
 
 ## Which days does Lowe's close in 2026?
 
 | Day | Lowe's 2026 | Source |
 |---|---|---|
-| Easter Sunday, Apr. 5 | Closed | Lowe's, Mar. 25, 2026 |
-| Thanksgiving Day, Thu., Nov. 26 | Closed | Lowe's release, Oct. 8 |
+| Easter Sunday, Apr. 5 | Closure announced | Lowe's, Mar. 25, 2026 |
+| Thanksgiving Day, Thu., Nov. 26 | Closure announced | Lowe's release, Oct. 8 |
 | Christmas Day, Fri., Dec. 25 | Closed | Lowe's release, Oct. 8 |
 
-Lowe's wrote on Mar. 25: "Lowe's will close all stores on Easter Sunday, April 5, so associates can take the day off." The Oct. 8 release says: "Lowe's stores will remain closed on Thanksgiving Day so associates can spend time with their loved ones." For Thanksgiving it added that customers can keep shopping online-only deals; it said nothing about online deals on Christmas Day.
+Lowe's wrote on Mar. 25: "Lowe's will close all stores on Easter Sunday, April 5, so associates can take the day off." The Oct. 8 release says: "Lowe's stores will remain closed on Thanksgiving Day so associates can spend time with their loved ones." For Thanksgiving it added that customers could keep shopping online-only deals; it said nothing about online deals on Christmas Day.
 
 ## Lowe's hours not yet announced for the holidays
 

@@ -3,7 +3,7 @@ title: "Is CVS Open on Christmas Day 2026? Open in 2025, Hours Vary"
 description: "CVS has not posted 2026 Christmas hours; last year stores opened with changed hours. Day-by-day table for Dec. 24-26 and a printable hours card."
 type: news
 publishedAt: "2026-12-01T06:00:00-05:00"
-updatedAt: "2026-12-01T06:00:00-05:00"
+updatedAt: "2026-12-10T16:48:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["is cvs open on christmas day 2026", "cvs christmas eve hours 2026", "cvs pharmacy hours christmas 2026", "is cvs open dec 26 2026"]
@@ -18,7 +18,7 @@ assets:
     group: cvs-hours-2026
     title: "CVS Christmas Hours 2026 Card"
     subtitle: "What was reported for Christmas 2025, with room for your store's 2026 hours"
-    note: "Source: The Associated Press via Fortune, Dec. 22, 2025; Parade via AOL, Dec. 23, 2025; USA Today via Yahoo, Dec. 22, 2025. CVS had not announced 2026 Christmas hours as of Dec. 1, 2026."
+    note: "Source: The Associated Press via Fortune, Dec. 22, 2025; Parade via AOL, Dec. 23, 2025; USA Today via Yahoo, Dec. 22, 2025. CVS had not announced 2026 Christmas hours as of Dec. 10, 2026."
     description: "One-page CVS Christmas 2026 card: what was reported for Christmas Eve and Christmas Day 2025, what is not announced for 2026, and lines for your store."
     alt: "Printable CVS Christmas 2026 hours card listing what was reported for Christmas Eve and Christmas Day 2025 and blank lines for your store's hours"
     data:
@@ -40,7 +40,7 @@ assets:
           quote: "Some have limited pharmacy hours on Christmas Day, while others are closed completely."
       note: "Write your store's Dec. 24, Dec. 25 and Dec. 26, 2026 store and pharmacy hours here. Hours vary by location."
       unconfirmed:
-        - { label: "Christmas Eve, Christmas Day and Dec. 26, 2026 hours", why: "CVS had not posted them as of Dec. 1, 2026" }
+        - { label: "Christmas Eve, Christmas Day and Dec. 26, 2026 hours", why: "CVS had not posted them as of Dec. 10, 2026" }
         - { label: "Any 2025 or 2026 hour range", why: "Only one source gave one" }
         - { label: "24-hour stores staying open", why: "Not stated by the sources" }
         - { label: "MinuteClinic hours", why: "Not stated by the sources" }
@@ -56,7 +56,7 @@ hero:
     author: "Computermusic1999"
     authorUrl: "https://commons.wikimedia.org/wiki/User:Computermusic1999"
 summary:
-  - "CVS had not posted Christmas Eve (Thursday, Dec. 24), Christmas Day (Friday, Dec. 25) or Saturday, Dec. 26, 2026 hours as of Dec. 1, 2026."
+  - "CVS had not posted Christmas Eve (Thursday, Dec. 24), Christmas Day (Friday, Dec. 25) or Saturday, Dec. 26, 2026 hours as of Dec. 10, 2026."
   - "In 2025, Parade reported CVS was open on Christmas, and The Associated Press said many locations had modified hours."
   - "USA Today reported that CVS pharmacies were open on Christmas Eve 2025, with reduced hours at some stores."
   - "CVS's store locator shows each store's hours; the printable card has lines for yours."
@@ -109,7 +109,7 @@ downloads:
 draft: false
 ---
 
-**CVS has not announced its 2026 hours for Christmas Eve (Thursday, Dec. 24), Christmas Day (Friday, Dec. 25) or Saturday, Dec. 26, and last year's reports say stores were open on both Christmas days with hours that varied.** CVS's help page for store hours returned an error on Dec. 1, 2026, and the CVS Health newsroom has no holiday-hours release.
+**CVS has not announced its 2026 hours for Christmas Eve (Thursday, Dec. 24), Christmas Day (Friday, Dec. 25) or Saturday, Dec. 26, and last year's reports say stores were open on both Christmas days with hours that varied.** CVS's help page for store hours returned an error on Dec. 1, 2026, and the CVS Health newsroom has no holiday-hours release. As of Dec. 10, 2026, CVS had still not announced its 2026 hours.
 
 ## CVS hours for Dec. 24, 25 and 26
 

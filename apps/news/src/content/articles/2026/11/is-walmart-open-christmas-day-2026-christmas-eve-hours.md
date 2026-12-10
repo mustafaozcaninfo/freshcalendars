@@ -3,7 +3,7 @@ title: "Is Walmart Open on Christmas Day 2026? Closed; Eve Closes 6 p.m."
 description: "Walmart stores close at 6 p.m. on Christmas Eve, Dec. 24, 2026, and are closed Dec. 25. A 2025 delivery cut-off table and a printable hours card."
 type: news
 publishedAt: "2026-11-30T14:42:00-05:00"
-updatedAt: "2026-11-30T14:42:00-05:00"
+updatedAt: "2026-12-10T16:48:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["is walmart open on christmas day 2026", "walmart christmas eve hours 2026", "walmart hours dec 26 2026", "walmart express delivery christmas eve"]
@@ -18,7 +18,7 @@ assets:
     group: walmart-hours-2026
     title: "Walmart Christmas Hours 2026 and 2025 Delivery Cut-Offs"
     subtitle: "Store hours from Walmart's 2026 page, with last year's delivery and shipping deadlines"
-    note: "Source: Walmart, What are Walmart's holiday 2026 store hours? (page modified Nov. 16, 2026); Walmart newsroom, Dec. 9, 2025. The delivery and shipping cut-offs are 2025 values; 2026 cut-offs were not announced as of Nov. 30, 2026."
+    note: "Source: Walmart, What are Walmart's holiday 2026 store hours? (page read Dec. 10, 2026); Walmart newsroom, Dec. 9, 2025. The delivery and shipping cut-offs are 2025 values; 2026 cut-offs were not announced as of Nov. 30, 2026."
     description: "One-page Walmart Christmas 2026 card: Christmas Eve closing, Christmas Day closure and the 2025 Express Delivery, pickup and shipping cut-offs."
     alt: "Printable Walmart Christmas 2026 hours card listing Christmas Eve and Christmas Day store hours and 2025 delivery cut-offs"
     data:
@@ -75,7 +75,7 @@ sources:
   - title: "What are Walmart's holiday 2026 store hours?"
     url: "https://corporate.walmart.com/askwalmart/what-are-walmarts-holiday-2026-store-hours"
     publisher: "Walmart"
-    date: "2026-11-16"
+    date: "2026-12-10"
   - title: "Walmart Gives Last Minute Shoppers More Time to Order Gifts"
     url: "https://corporate.walmart.com/news/2025/12/09/walmart-gives-last-minute-shoppers-more-time-to-order-gifts"
     publisher: "Walmart"
@@ -118,7 +118,7 @@ downloads:
 draft: false
 ---
 
-**Walmart stores close at 6 p.m. on Christmas Eve, Thursday, Dec. 24, 2026, and are closed on Christmas Day, Friday, Dec. 25, according to Walmart's holiday 2026 store hours page, last modified Nov. 16, 2026.** The page gives no Christmas Eve opening time and no entry for Saturday, Dec. 26. Walmart has not announced its 2026 delivery and shipping cut-offs; the 2025 ones are in the second table.
+**Walmart stores close at 6 p.m. on Christmas Eve, Thursday, Dec. 24, 2026, and are closed on Christmas Day, Friday, Dec. 25, according to Walmart's holiday 2026 store hours page, read Dec. 10, 2026.** The page gives no Christmas Eve opening time and no entry for Saturday, Dec. 26. Walmart has not announced its 2026 delivery and shipping cut-offs; the 2025 ones are in the second table.
 
 ## Walmart Christmas hours in 2026 and 2025
 
