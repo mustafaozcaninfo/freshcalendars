@@ -88,11 +88,11 @@ assets:
     description: "One-page California property tax 2026-27 checklist: first installment delinquent at 5 p.m. Dec. 10, the second installment late after April 12."
     alt: "Printable California property tax 2026-27 checklist with the Dec. 10 and April 12 dates and tick boxes"
     data:
-      target: { date: "2027-04-12", label: "2nd installment paid by 5 p.m. PT" }
+      target: { date: "2027-04-12", label: "Second installment paid by 5 p.m. PT" }
       columns: ["State rule", "Fresno County"]
       rows:
         - { date: "2026-12-10", cells: { "State rule": "Delinquent at 5 p.m. or close of business, whichever is later; 10% penalty", "Fresno County": { text: "5:00 PM; received or USPS postmarked", src: 7 } }, src: 1, quote: ["All taxes due November 1, if unpaid, are delinquent at 5 p.m., or the close of business, whichever is later, on December 10", "thereafter a delinquent penalty of 10 percent attaches to them."] }
-        - { date: "2027-04-12", cells: { "State rule": "2nd installment by 5 p.m. or close of business, whichever is later; April 10 is a Saturday", "Fresno County": { text: "Delinquent 5:00 PM", src: 7 } }, src: 2, quote: "April 12: Second installment ... must be paid by 5 p.m. or close of business, whichever is later, to avoid a late penalty." }
+        - { date: "2027-04-12", cells: { "State rule": "Second installment by 5 p.m. or close of business; April 10 is a Saturday", "Fresno County": { text: "Delinquent 5:00 PM", src: 7 } }, src: 2, quote: "April 12: Second installment ... must be paid by 5 p.m. or close of business, whichever is later, to avoid a late penalty." }
       unconfirmed:
         - { label: "2026 notices from Riverside, San Bernardino, Santa Clara, Sacramento and other counties", why: "Not read for this checklist; check your county tax collector" }
 ---
