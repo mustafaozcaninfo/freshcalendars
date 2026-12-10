@@ -52,7 +52,7 @@ assets:
           quote: "4 January | Monday | 2nd January (substitute day)"
       note: "Write your Asda's Dec. 24, Dec. 26 and Jan. 1 hours here once the store posts them."
       unconfirmed:
-        - { label: "Asda 2026 Christmas Eve to New Year's Day hours", why: "Not announced as of Nov. 30, 2026" }
+        - { label: "Asda 2026 Christmas Eve to New Year's Day hours", why: "Not announced as of Dec. 10, 2026" }
         - { label: "Asda Express, pharmacy, petrol and cafe hours", why: "Not confirmed; hours vary by store" }
 hero:
   src: ../../../../assets/news/asda-christmas-opening-hours-2026-boxing-day/asda-christmas-opening-hours-2026-boxing-day.webp
