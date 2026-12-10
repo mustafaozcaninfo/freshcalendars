@@ -102,6 +102,7 @@ assets:
     inkSaver: true
     description: "One-page Samhain 2026 calendar from Oct. 29 to Nov. 6 with weekdays, the Dublin sunset on Oíche Shamhna and the astronomical midpoint."
     alt: "Printable Samhain 2026 calendar from Oct. 29 to Nov. 6 with weekdays"
+noindex: true
 ---
 
 Samhain eve, Oíche Shamhna, was **Saturday, Oct. 31, 2026**, and Samhain itself was **Sunday, Nov. 1**; sunset in Dublin on Oct. 31 was 4:55 p.m., per the U.S. Naval Observatory (USNO). The National Museum of Ireland (NMI) says "the festival of Samhain, the first day of winter, was marked on the 1 November," and that the eve, Oíche Shamhna, "is still celebrated all over Ireland with feasting and games."

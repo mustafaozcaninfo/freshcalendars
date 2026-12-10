@@ -103,6 +103,7 @@ assets:
         - { date: "2026-11-30", cells: { Where: "King's Cross to Peterborough", What: "Trains resume at 06:40 UK time" }, src: 1, quote: "to 06:40 on Monday 30 November" }
       unconfirmed:
         - { label: "Paddington restart time", why: "National Rail's page covers Nov. 28 and 29 only" }
+noindex: true
 ---
 
 **No trains run between London King's Cross and Peterborough from Saturday, Nov. 28, 2026 to 06:40 on Monday, Nov. 30, and none run to or from London Paddington on Saturday and Sunday**, according to National Rail's engineering works pages read on Nov. 28. The King's Cross restart is 06:40 UK time (GMT), which is 1:40 a.m. ET. National Rail lists these as planned engineering works. Tube strike dates are in our [London Tube strike](/news/london-tube-strike-dates-november-december-2026-january-2027/) story.

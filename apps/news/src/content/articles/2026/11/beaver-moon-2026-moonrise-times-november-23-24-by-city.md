@@ -118,6 +118,7 @@ downloads:
     png: "/news/downloads/sky-2026/beaver-moon-2026-sunset-moonrise-by-city.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 The Beaver Moon is full on Tuesday, Nov. 24, 2026, at 9:53 a.m. EST, according to the U.S. Naval Observatory (USNO), and by that hour it has already set across the eastern United States. That is why the nights to look are the two evenings around the full moment: sunset on Monday, Nov. 23 and on Tuesday, Nov. 24. NASA calls Nov. 24 a "Full supermoon; first in a series of three consecutive supermoons" and advises, "Look east around sunset to watch it rise." The full moon falls two days before Thanksgiving on Thursday, Nov. 26.

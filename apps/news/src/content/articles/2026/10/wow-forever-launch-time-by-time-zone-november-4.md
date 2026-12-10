@@ -100,6 +100,7 @@ downloads:
     png: "/news/downloads/wow-forever-2026/wow-forever-launch-dates-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **World of Warcraft (WoW): Forever went live globally on Wednesday, Nov. 4, 2026, at 3:00 p.m. Pacific Standard Time (PST), according to Blizzard News.** That was 6 p.m. Eastern Standard Time (EST) in New York and 11 p.m. Greenwich Mean Time (GMT) in the UK. Players in Central Europe and Asia-Pacific started on Thursday, Nov. 5. Below are the times for every US and Canadian zone, the name reservation dates and what is still ahead, led by the Dec. 9 raids.

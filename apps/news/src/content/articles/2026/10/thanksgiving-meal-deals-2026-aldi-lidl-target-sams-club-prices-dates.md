@@ -122,6 +122,7 @@ downloads:
     png: "/news/downloads/thanksgiving-2026/thanksgiving-meal-deals-2026-fact-table.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Sam's Club's 2026 Member's Mark Thanksgiving meal went on sale Wednesday, Oct. 28, 2026: 11 items for about $160, serving up to 16 people, for less than $10 per person, in clubs and online, according to Sam's Club.** Five more deals are in play. Walmart's $35 Holiday Meal Basket for 10, Amazon Grocery's $25 meal and Aldi's meal for 10 at under $39 are all available, Target's $30 meal for six started Sunday, Nov. 8, and Lidl's $35.86 basket started Wednesday, Nov. 11. Below: all six side by side, the dates each deal is live, and a printable calendar. For the holiday date itself, see [when is Thanksgiving](/when-is/thanksgiving/); it falls on Thursday, Nov. 26, 2026.

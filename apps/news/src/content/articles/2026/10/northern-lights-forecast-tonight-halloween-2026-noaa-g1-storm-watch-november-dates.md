@@ -94,6 +94,7 @@ assets:
     description: "A one-page November 2026 northern lights watch calendar with the Oct. 31 G1 forecast, the next Kp 5 outlook dates and moon phases."
     alt: "Northern lights watch dates for November 2026 listing the G1 forecast on Oct. 31, Kp 5 outlook dates and moon phases"
 draft: false
+noindex: true
 ---
 
 **The National Oceanic and Atmospheric Administration's (NOAA) Space Weather Prediction Center (SWPC) forecast a G1 (Minor) geomagnetic storm on Halloween night, Saturday, Oct. 31, 2026, with the strongest period from 11 p.m. Eastern Daylight Time (EDT) Saturday to 1 a.m. Eastern Standard Time (EST) Sunday, Nov. 1.** That Halloween window has now passed. The strongest period was the 03:00 to 06:00 Coordinated Universal Time (UTC) block of SWPC's 3-day forecast, issued at 00:30 UTC on Oct. 31, which put the planetary K-index (Kp) at 4.67. Below is the forecast as it stood for Halloween night, converted to Eastern Time (ET) and Pacific Time (PT) across the clock change, followed by the next dates to watch in November.
