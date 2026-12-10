@@ -3,7 +3,7 @@ title: "Krispy Kreme Holiday Doughnuts 2026: Menu Runs Through Jan. 4"
 description: "Krispy Kreme's 2026 holiday doughnuts and Sugar Cookie Latte are on sale Nov. 3 to Jan. 4, 2027. Dated table of each item and a printable checklist."
 type: news
 publishedAt: "2026-11-15T14:45:00-05:00"
-updatedAt: "2026-11-15T14:45:00-05:00"
+updatedAt: "2026-12-09T21:20:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["krispy kreme holiday doughnuts 2026", "krispy kreme christmas donuts 2026", "krispy kreme holiday menu 2026", "krispy kreme sugar cookie latte"]
@@ -42,7 +42,7 @@ assets:
       note: "The window is 63 days counting both ends. Write your shop's price and your pick here."
       unconfirmed:
         - { label: "Prices", why: "Not listed on the Krispy Kreme holiday page" }
-        - { label: "Day of the Dozens 2026", why: "Not yet announced" }
+        - { label: "Day of the Dozens hours", why: "The Dec. 9 release gives none" }
 hero:
   src: ../../../../assets/news/krispy-kreme-holiday-doughnuts-2026/krispy-kreme-holiday-doughnuts-2026.webp
   alt: "Krispy Kreme holiday doughnuts 2026: a box of a dozen Original Glazed doughnuts, file photo"
@@ -58,7 +58,7 @@ summary:
   - "Krispy Kreme's holiday page says the 2026 holiday doughnuts are available Nov. 3, 2026 through Jan. 4, 2027 at participating shops."
   - "Four items are listed: the Caramel Toffee Cheesecake Doughnut, Sugar Cookie Doughnut, Hot Cocoa Doughnut with Ghirardelli and the Sugar Cookie Latte."
   - "The window is 63 days, 11 days past the Dec. 24 end of last year's Peanuts collection."
-  - "The page lists no prices, and Day of the Dozens 2026 has not been announced."
+  - "The page lists no prices. Krispy Kreme announced Day of the Dozens for Saturday, Dec. 12, 2026: a $1 dozen Original Glazed with a dozen at regular price."
 faq:
   - q: "Are Krispy Kreme holiday doughnuts at every shop?"
     a: "No. The page says: \"If your preferred shop doesn't appear in the list below, it is not participating in this promotion.\" Search for your closest participating shop on the Krispy Kreme site."
@@ -67,8 +67,12 @@ faq:
   - q: "How much do the holiday doughnuts cost?"
     a: "Krispy Kreme's holiday page lists no prices, so the cost is not confirmed here. Check your shop before you go."
   - q: "Is there a Day of the Dozens in 2026?"
-    a: "Krispy Kreme has not announced a 2026 date in the sources checked. In 2025 it fell on Dec. 12, with a second Original Glazed dozen for $1 with any dozen at regular price, Fox 5 Atlanta reported."
+    a: "Yes. Krispy Kreme's Dec. 9 release says: \"On Saturday, 12/12 only, fans can enjoy a dozen Original Glazed® doughnuts for just $1\" when bought with a dozen at regular price, at participating U.S. shops."
 sources:
+  - title: "The More, the Merrier! KRISPY KREME Brings Back Annual Day of the Dozens Offer on 12/12 (FinancialContent copy of the Business Wire release)"
+    url: "https://www.financialcontent.com/article/bizwire-2026-12-9-the-more-the-merrier-krispy-kreme-brings-back-annual-day-of-the-dozens-offer-on-1212"
+    publisher: "Krispy Kreme via FinancialContent"
+    date: "2026-12-09"
   - title: "Krispy Kreme Holiday Donuts 2026 | New & Limited Time"
     url: "https://www.krispykreme.com/promos/holiday"
     publisher: "Krispy Kreme"
@@ -130,7 +134,7 @@ Only participating ones. The page says: "Search for your closest participating s
 
 ## Is there a Day of the Dozens in 2026?
 
-Krispy Kreme has not announced one in the sources checked. In 2025, Fox 5 Atlanta reported, it fell on Dec. 12, with a second Original Glazed dozen for $1 with any dozen at regular price. Treat that as last year's offer until the company posts a 2026 date. For other chains' lineups, see the [Dunkin' holiday menu start dates](/news/dunkin-holiday-menu-2026-november-4-avengers-doomsday-menu/), the [Starbucks holiday menu](/news/starbucks-holiday-menu-2026-red-cup-day-date/) and the [Tim Hortons holiday menu in Canada](/news/tim-hortons-holiday-menu-2026-canada/).
+Yes. Krispy Kreme's Dec. 9 release says: "On Saturday, 12/12 only, fans can enjoy a dozen Original Glazed® doughnuts for just $1." The release adds: "The $1 deal applies to a dozen Original Glazed doughnuts when bought with a dozen at regular price." The limit is "two $1 dozens per guest in-shop and via drive-thru; one $1 dozen per guest for pickup or delivery with promo code 12." The one-day offer is available "in-shop, via drive-thru and online for pickup or delivery at participating U.S. shops." The release gives no hours. Details are in the [Day of the Dozens 2026 story](/news/krispy-kreme-day-of-the-dozens-2026-december-12/). For other chains' lineups, see the [Dunkin' holiday menu start dates](/news/dunkin-holiday-menu-2026-november-4-avengers-doomsday-menu/), the [Starbucks holiday menu](/news/starbucks-holiday-menu-2026-red-cup-day-date/) and the [Tim Hortons holiday menu in Canada](/news/tim-hortons-holiday-menu-2026-canada/).
 
 ## Print the Krispy Kreme holiday checklist
 
