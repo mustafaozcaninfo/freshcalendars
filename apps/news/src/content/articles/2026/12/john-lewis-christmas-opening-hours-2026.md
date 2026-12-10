@@ -110,7 +110,7 @@ internalLinks:
     label: "When is Boxing Day in the UK?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [mands-christmas-opening-hours-2026-boxing-day, westfield-london-christmas-opening-hours-2026-boxing-day, liverpool-one-christmas-opening-hours-2026]
+related: [mands-christmas-opening-hours-2026-boxing-day, westfield-london-christmas-opening-hours-2026-boxing-day, liberty-london-christmas-opening-hours-2026]
 downloads:
   - group: "John Lewis Christmas Hours 2026-27 printables"
     title: "John Lewis Christmas Hours 2026-27: Dec. 24 to Jan. 1"
