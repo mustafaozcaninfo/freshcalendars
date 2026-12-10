@@ -90,7 +90,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/new-years-eve/"
     label: "When is New Year's Eve?"
-related: [whats-open-christmas-boxing-day-2026-canada-by-province, boxing-day-2026-canada-saturday-december-26-day-off-monday-december-28, lcbo-christmas-and-new-year-hours-2026]
+related: [whats-open-christmas-boxing-day-2026-canada-by-province, lcbo-christmas-and-new-year-hours-2026, liquor-mart-holiday-hours-2026]
 downloads:
   - group: "The Beer Store Holiday Hours 2026 printables"
     title: "The Beer Store Holiday Hours 2026: Dec. 24 to Jan. 1"

@@ -121,7 +121,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/new-years-eve/"
     label: "When is New Year's Eve?"
-related: [uk-christmas-markets-2026-york-bath-cardiff-lincoln-belfast, uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, bullring-christmas-opening-hours-2026]
+related: [uk-christmas-markets-2026-york-bath-cardiff-lincoln-belfast, bridgend-designer-outlet-christmas-opening-hours-2026, bullring-christmas-opening-hours-2026]
 downloads:
   - group: "St David's Cardiff Christmas Hours 2026-27 printables"
     title: "St David's Cardiff Christmas Hours 2026-27"

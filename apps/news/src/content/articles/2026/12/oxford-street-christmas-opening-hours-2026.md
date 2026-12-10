@@ -153,7 +153,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas-eve/"
     label: "When is Christmas Eve?"
-related: [westfield-london-christmas-opening-hours-2026-boxing-day, brent-cross-christmas-opening-hours-2026, uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28]
+related: [westfield-london-christmas-opening-hours-2026-boxing-day, fortnum-and-mason-christmas-opening-hours-2026, uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28]
 downloads:
   - group: "Oxford Street Christmas Hours 2026-27 printables"
     title: "Oxford Street Christmas Hours 2026-27: 27 Shops, Dec. 24 to Jan. 1"
