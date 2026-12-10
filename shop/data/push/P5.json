@@ -4,7 +4,7 @@
  "cells": [
   {
    "cat": "music-and-band-calendars",
-   "status": "in work",
+   "status": "live",
    "want": 45,
    "min_price": 10,
    "per_brand": 4,
@@ -23,11 +23,13 @@
     "subtitle": "2027 calendars with one band, singer or music style, officially licensed, compared by size, months covered, grid and paper from each listing.",
     "meta_title": "Music and Band Calendars for 2027"
    },
-   "cid": 310
+   "cid": 310,
+   "live": "2026-12-10",
+   "products": 15
   },
   {
    "cat": "movie-and-tv-calendars",
-   "status": "in work",
+   "status": "live",
    "want": 45,
    "min_price": 10,
    "per_brand": 4,
@@ -46,7 +48,9 @@
     "subtitle": "2027 calendars with one film or television series, officially licensed, compared by size, months covered, grid and paper from each listing.",
     "meta_title": "Movie and TV Calendars for 2027"
    },
-   "cid": 312
+   "cid": 312,
+   "live": "2026-12-10",
+   "products": 19
   },
   {
    "cat": "anime-calendars",
@@ -72,7 +76,7 @@
   },
   {
    "cat": "quote-calendars",
-   "status": "in work",
+   "status": "live",
    "want": 45,
    "min_price": 10,
    "per_brand": 4,
@@ -91,7 +95,9 @@
     "subtitle": "2027 calendars with a quotation for each month or day (no religious or wellness promise), compared by size, months covered, grid and paper from each listing.",
     "meta_title": "Quote Calendars for 2027"
    },
-   "cid": 314
+   "cid": 314,
+   "live": "2026-12-10",
+   "products": 16
   },
   {
    "cat": "sports-team-calendars",

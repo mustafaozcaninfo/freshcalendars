@@ -8021,6 +8021,12 @@
 "other": false,
 "slug": "leuchtturm1917-monthly-planner-2027-softcover"
 },
+"11927": {
+"asin": "B0GZM7PF26",
+"cat": "quote-calendars",
+"other": false,
+"slug": "2027-daily-tear-off-desk-calendar-with-quotes-365-sheets-easel-stand"
+},
 "11932": {
 "asin": "1529862086",
 "cat": "wildlife-calendars",
@@ -9347,6 +9353,12 @@
 "other": false,
 "slug": "leuchtturm1917-120g-hardcover-notebook-medium-a5-black-dotted"
 },
+"12225": {
+"asin": "1797240072",
+"cat": "movie-and-tv-calendars",
+"other": false,
+"slug": "my-neighbor-totoro-2027-wall-calendar-12-x-12-in-standard"
+},
 "12226": {
 "asin": "B0GV97PX1L",
 "cat": "vintage-and-retro-calendars",
@@ -9695,17 +9707,269 @@
 "other": false,
 "slug": "gioxtra-2027-planner-notebook-spiral-140-pages-8-sticker-sheets"
 },
+"12286": {
+"asin": "B09BWPGMG1",
+"cat": "music-and-band-calendars",
+"other": false,
+"slug": "kiss-2027-wall-calendar-12-months-12x18-paper-made-in-usa"
+},
+"12287": {
+"asin": "B0DJMTS5YM",
+"cat": "music-and-band-calendars",
+"other": false,
+"slug": "aerosmith-2027-wall-calendar-12-months-12x18-paper-usa-made"
+},
+"12288": {
+"asin": "B0GFDDZJV3",
+"cat": "music-and-band-calendars",
+"other": false,
+"slug": "dolly-parton-2027-wall-calendar-12-months-12-x-12-in-closed"
+},
+"12289": {
+"asin": "B0CK57N2PG",
+"cat": "music-and-band-calendars",
+"other": false,
+"slug": "def-leppard-2027-wall-calendar-12-months-12x18-inches-usa"
+},
 "1229": {
 "asin": "B005DEW394",
 "cat": "highlighters",
 "other": false,
 "slug": "sharpie-gel-highlighters-5-count-bullet-tip-assorted"
 },
+"12290": {
+"asin": "B0GV4YH5WR",
+"cat": "music-and-band-calendars",
+"other": false,
+"slug": "elvis-presley-2027-wall-calendar-12-x-12-in-opens-to-12-x-24-in"
+},
+"12291": {
+"asin": "B0GVG6J999",
+"cat": "music-and-band-calendars",
+"other": false,
+"slug": "david-bowie-2027-changes-wall-calendar-16-months-30x30-cm-square"
+},
+"12292": {
+"asin": "B0HF44S9RG",
+"cat": "music-and-band-calendars",
+"other": false,
+"slug": "the-beatles-2027-wall-calendar-16-months-29-5-x-29-5-cm"
+},
+"12293": {
+"asin": "B0H1SM1BT3",
+"cat": "music-and-band-calendars",
+"other": false,
+"slug": "rush-2027-wall-calendar-hold-your-fire-40th-anniversary-12-months"
+},
+"12294": {
+"asin": "B0HF45HP8K",
+"cat": "music-and-band-calendars",
+"other": false,
+"slug": "michael-jackson-2027-wall-calendar-month-to-view-29-5-x-29-5-cm"
+},
+"12295": {
+"asin": "B0HF458T3N",
+"cat": "music-and-band-calendars",
+"other": false,
+"slug": "queen-2027-wall-calendar-16-months-29-5-x-29-5-cm-square"
+},
+"12297": {
+"asin": "1531961223",
+"cat": "movie-and-tv-calendars",
+"other": false,
+"slug": "dune-2027-wall-calendar-16-months-12-x-12-closed"
+},
+"12298": {
+"asin": "B0HLBSCZ8W",
+"cat": "music-and-band-calendars",
+"other": false,
+"slug": "the-cramps-2027-wall-calendar-12-months-12x18-paper-usa-made"
+},
+"12299": {
+"asin": "B0GV4TPNW2",
+"cat": "movie-and-tv-calendars",
+"other": false,
+"slug": "star-wars-2027-wall-calendar-12-x-12-in-moon-phases"
+},
 "123": {
 "asin": "B0GRWCRNWB",
 "cat": "monthly-planners",
 "other": false,
 "slug": "matisse-monthly-planner-2026-2028-by-zicoto"
+},
+"12301": {
+"asin": "B0GV53GDD9",
+"cat": "movie-and-tv-calendars",
+"other": false,
+"slug": "harry-potter-2027-wall-calendar-12-x-12-in-moon-phases"
+},
+"12302": {
+"asin": "B0CK57N3T8",
+"cat": "music-and-band-calendars",
+"other": false,
+"slug": "billy-joel-2027-wall-calendar-12-months-12x18-paper-usa-made"
+},
+"12303": {
+"asin": "B0H4JG3NBZ",
+"cat": "movie-and-tv-calendars",
+"other": false,
+"slug": "three-s-company-2027-wall-calendar-12-months-made-in-usa-12x18"
+},
+"12304": {
+"asin": "B0H4SL5D38",
+"cat": "movie-and-tv-calendars",
+"other": false,
+"slug": "rambo-2027-wall-calendar-12-months-made-in-usa-12x18"
+},
+"12305": {
+"asin": "B0HBZ85FGV",
+"cat": "movie-and-tv-calendars",
+"other": false,
+"slug": "futurama-2027-wall-calendar-16-months-12-x-12-in-closed"
+},
+"12306": {
+"asin": "B0D9R45M7T",
+"cat": "movie-and-tv-calendars",
+"other": false,
+"slug": "lost-in-space-2027-wall-calendar-12-months-made-in-usa-12x18"
+},
+"12309": {
+"asin": "B0HF47B574",
+"cat": "movie-and-tv-calendars",
+"other": false,
+"slug": "bleach-2027-wall-calendar-month-to-view-29-5-x-29-5-cm"
+},
+"12310": {
+"asin": "B0HF48111P",
+"cat": "movie-and-tv-calendars",
+"other": false,
+"slug": "jurassic-park-2027-wall-calendar-month-to-view-29-5-x-29-5-cm"
+},
+"12311": {
+"asin": "B0HF4CBY1Z",
+"cat": "music-and-band-calendars",
+"other": false,
+"slug": "ac-dc-2027-wall-calendar-16-months-month-to-view-29-5-x-29-5-cm"
+},
+"12312": {
+"asin": "B0HF48GFJK",
+"cat": "music-and-band-calendars",
+"other": false,
+"slug": "rolling-stones-2027-wall-calendar-16-months-30-x-30-cm-12-x-12-in"
+},
+"12313": {
+"asin": "B0HF47NK1Q",
+"cat": "movie-and-tv-calendars",
+"other": false,
+"slug": "naruto-shippuden-2027-wall-calendar-month-to-view-29-5-x-29-5-cm"
+},
+"12315": {
+"asin": "1531961606",
+"cat": "movie-and-tv-calendars",
+"other": false,
+"slug": "daryl-dixon-2027-wall-calendar-16-months-12-x-12-closed"
+},
+"12316": {
+"asin": "B015HWPIZW",
+"cat": "quote-calendars",
+"other": false,
+"slug": "gone-for-a-run-2027-desk-calendar-316-pages-5-25-x-4-25-in-quotes"
+},
+"12317": {
+"asin": "B0B94TWFXC",
+"cat": "movie-and-tv-calendars",
+"other": false,
+"slug": "schitt-s-creek-2027-wall-calendar-12-months-made-in-usa-12x18"
+},
+"12319": {
+"asin": "B0GNCLFG23",
+"cat": "quote-calendars",
+"other": false,
+"slug": "tf-publishing-2027-inspire-daily-desk-calendar-5-25-x-5-25-in-quotes"
+},
+"12320": {
+"asin": "B0GV4XTSYL",
+"cat": "movie-and-tv-calendars",
+"other": false,
+"slug": "mandalorian-and-grogu-2027-wall-calendar-12-x-12-in-stapled"
+},
+"12322": {
+"asin": "B0GVGQ8YPJ",
+"cat": "quote-calendars",
+"other": false,
+"slug": "yes-girl-yes-2027-wall-calendar-plastic-free-12-x-24-in-quotes"
+},
+"12324": {
+"asin": "B0H4XBGT2Z",
+"cat": "movie-and-tv-calendars",
+"other": false,
+"slug": "terminator-2027-wall-calendar-12-months-made-in-usa-12x18"
+},
+"12325": {
+"asin": "B0GMT5MSTS",
+"cat": "quote-calendars",
+"other": false,
+"slug": "red-ember-inspiration-quotes-2027-wall-calendar-14-months-12-x-12-in"
+},
+"12326": {
+"asin": "B0HCDHVT37",
+"cat": "movie-and-tv-calendars",
+"other": false,
+"slug": "the-simpsons-2027-wall-calendar-16-months-12-x-12-in-closed"
+},
+"12328": {
+"asin": "B0HF431T7L",
+"cat": "movie-and-tv-calendars",
+"other": false,
+"slug": "dragon-ball-2027-wall-calendar-month-to-view-29-5-x-29-5-cm"
+},
+"12329": {
+"asin": "B0HHNCTY58",
+"cat": "movie-and-tv-calendars",
+"other": false,
+"slug": "lord-of-the-rings-2027-wall-calendar-12x12-in-sunday-start"
+},
+"12332": {
+"asin": "1531961630",
+"cat": "quote-calendars",
+"other": false,
+"slug": "year-of-hope-and-inspiration-2027-wall-calendar-16-month-12-x-12-in"
+},
+"12333": {
+"asin": "1806940272",
+"cat": "quote-calendars",
+"other": false,
+"slug": "a-year-of-lovely-quotes-2027-wall-calendar-12-x-24-in-open"
+},
+"12334": {
+"asin": "1531961428",
+"cat": "quote-calendars",
+"other": false,
+"slug": "moments-that-matter-2027-wall-calendar-16-months-12-x-12-in-quotes"
+},
+"12335": {
+"asin": "1531962343",
+"cat": "quote-calendars",
+"other": false,
+"slug": "seize-the-day-2027-daily-quote-desk-calendar-320-pages-5-9-x-5-in"
+},
+"12337": {
+"asin": "B0H2T4X7H2",
+"cat": "quote-calendars",
+"other": false,
+"slug": "2027-success-motivational-wall-calendar-12-x-12-in-128g-paper"
+},
+"12338": {
+"asin": "B0GMTGCD2F",
+"cat": "quote-calendars",
+"other": false,
+"slug": "micasa-press-pathways-quotes-2027-wall-calendar-12-x-24-in-open"
+},
+"12340": {
+"asin": "B0GPFRC7BP",
+"cat": "quote-calendars",
+"other": false,
+"slug": "daily-motivational-quotes-desk-calendar-2027-366-pages-4-6-x-3-6-in"
 },
 "12342": {
 "asin": "B0GV4P8LY7",
@@ -9976,6 +10240,24 @@
 "cat": "highlighters",
 "other": false,
 "slug": "zebra-pen-mildliner-refresh-colors-dual-tip-5-pack"
+},
+"12422": {
+"asin": "B0HC2RMVFG",
+"cat": "quote-calendars",
+"other": false,
+"slug": "malona-2027-inspirational-quotes-wall-calendar-12-x-18-in-open"
+},
+"12423": {
+"asin": "B0HJ34LC6Y",
+"cat": "quote-calendars",
+"other": false,
+"slug": "motivational-quotes-2027-wall-calendar-16-month-12-x-12-in"
+},
+"12424": {
+"asin": "B0HJ9V8JFW",
+"cat": "quote-calendars",
+"other": false,
+"slug": "presidential-quotes-2027-wall-calendar-12-x-18-in-licensed-images"
 },
 "1243": {
 "asin": "B07C2CWRZB",
