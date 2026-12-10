@@ -3,7 +3,7 @@ title: "Is Trader Joe's Open on Christmas Day 2026? 2025 Eve Closed at 5 p.m."
 description: "Trader Joe's has not announced Christmas 2026 hours. In 2025 stores closed at 5 p.m. on Dec. 24 and were closed Dec. 25. Day-by-day table and printable."
 type: news
 publishedAt: "2026-11-30T20:47:00-05:00"
-updatedAt: "2026-11-30T20:47:00-05:00"
+updatedAt: "2026-12-10T16:48:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["is trader joe's open on christmas day 2026", "trader joe's christmas eve hours 2026", "trader joe's hours dec 26", "trader joe's new year's day 2027"]
@@ -19,7 +19,7 @@ assets:
     group: trader-joes-hours-2026
     title: "Trader Joe's Christmas Hours 2026 and What 2025 Looked Like"
     subtitle: "2026 hours not yet announced; last year's Christmas Eve and Christmas Day times"
-    note: "Source: Associated Press via Fortune (Dec. 22, 2025); FOX 5 Atlanta (Dec. 21, 2025); Parade via America Online (AOL, Dec. 23, 2025); CBS News (Dec. 24, 2025). Trader Joe's 2026 hours were not announced as of Nov. 30, 2026."
+    note: "Source: Associated Press via Fortune (Dec. 22, 2025); FOX 5 Atlanta (Dec. 21, 2025); Parade via America Online (AOL, Dec. 23, 2025); CBS News (Dec. 24, 2025). Trader Joe's 2026 hours were not announced as of Dec. 10, 2026."
     description: "One-page Trader Joe's Christmas 2026 card: 2026 hours not yet announced, the 2025 Christmas Eve and Christmas Day times and a line for your store's hours."
     alt: "Printable Trader Joe's Christmas 2026 hours card with 2025 Christmas Eve and Christmas Day times and 2026 hours not yet announced"
     data:
@@ -109,7 +109,7 @@ downloads:
 draft: false
 ---
 
-**Trader Joe's has not announced its Christmas 2026 hours, and its website returned an access error to our checker on Nov. 30, 2026.** Last year the grocer closed at 5 p.m. on Christmas Eve and stayed closed on Christmas Day, according to CBS News, Parade and the Associated Press (AP). This year, Christmas Eve is Thursday, Dec. 24, and Christmas Day is Friday, Dec. 25.
+**Trader Joe's has not announced its Christmas 2026 hours, and its website returned an access error to our checker on Nov. 30, 2026.** Last year the grocer closed at 5 p.m. on Christmas Eve and stayed closed on Christmas Day, according to CBS News, Parade and the Associated Press (AP). This year, Christmas Eve is Thursday, Dec. 24, and Christmas Day is Friday, Dec. 25. As of Dec. 10, 2026, the 2026 hours were still not announced.
 
 ## Trader Joe's Christmas hours: 2026 and last year
 

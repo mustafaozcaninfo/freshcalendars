@@ -3,7 +3,7 @@ title: "Federal Benefits Open Season 2026: Nov. 9 to Dec. 14"
 description: "Federal open season 2026 runs Nov. 9 to Dec. 14, per the Office of Personnel Management (OPM). The average health plan enrollee share rises 10.9% in 2027."
 type: news
 publishedAt: "2026-10-24T16:48:00-04:00"
-updatedAt: "2026-11-14T15:42:00-05:00"
+updatedAt: "2026-12-10T16:48:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["open season 2026 federal employees", "FEHB open season 2026 dates", "2027 FEHB premiums", "federal benefits open season 2026", "FSAFEDS 2027 reenroll"]
@@ -28,7 +28,7 @@ faq:
   - q: "When is federal open season 2026?"
     a: "OPM says open season for the 2027 plan year runs from Monday, Nov. 9 through Monday, Dec. 14, 2026."
   - q: "What time does open season end on Dec. 14?"
-    a: "OPM says FEDVIP and FSAFEDS enrollment ends at 11:59 p.m. Eastern Time (ET) on Monday, Dec. 14, 2026. For FEHB and PSHB it ends at 11:59 p.m. per the location of your electronic enrollment system."
+    a: "OPM says FEDVIP and FSAFEDS enrollment ends at 11:59 p.m. Eastern Time (ET) on Monday, Dec. 14, 2026. For FEHB and PSHB it ends at 11:59 p.m. in the location of your electronic enrollment system."
   - q: "How much do 2027 FEHB premiums go up?"
     a: "OPM says the average FEHB enrollee share rises 10.9% for 2027, the overall premium rises 9.3% and the government contribution rises 8.6%."
   - q: "Do I have to re-enroll in FSAFEDS?"
@@ -97,14 +97,14 @@ assets:
         - date: "2026-12-14"
           cells:
             "FEDVIP and FSAFEDS": { text: "Ends 11:59 p.m. ET", src: "https://www.opm.gov/healthcare-insurance/open-season/", quote: "ends at 11:59 pm Eastern Time on Monday December 14, 2026" }
-            "FEHB and PSHB": { text: "Ends 11:59 p.m. per your enrollment system", src: "https://www.opm.gov/healthcare-insurance/open-season/", quote: "ends at 11:59 pm, per the location of your electronic enrollment system, on Monday December 14, 2026." }
+            "FEHB and PSHB": { text: "Ends 11:59 p.m. in your enrollment system's location", src: "https://www.opm.gov/healthcare-insurance/open-season/", quote: "ends at 11:59 pm, in the location of your electronic enrollment system, on Monday December 14, 2026." }
           src: "https://www.opm.gov/healthcare-insurance/open-season/agency-benefits-officers/housing-for-os-materials/2026-federal-benefits-open-season-highlights-for-plan-year-2027.pdf"
           quote: "December 14, 2026: Open Season ends."
       unconfirmed:
         - { label: "FSAFEDS 2027 election limit", why: "not on OPM FSA page as of Nov. 14, 2026" }
 ---
 
-**The Office of Personnel Management (OPM) says the Federal Benefits Open Season for plan year 2027 runs from Monday, Nov. 9 through Monday, Dec. 14, 2026.** The average Federal Employees Health Benefits (FEHB) enrollee share goes up 10.9% for 2027, after a 12.3% rise for 2026, according to OPM's Federal Benefits Open Season Highlights. Our free printable deadline grid puts the start and closing times on one page.
+**The Office of Personnel Management (OPM) says the Federal Benefits Open Season for plan year 2027 runs from Monday, Nov. 9 through Monday, Dec. 14, 2026, four days from today.** The average Federal Employees Health Benefits (FEHB) enrollee share goes up 10.9% for 2027, after a 12.3% rise for 2026, according to OPM's Federal Benefits Open Season Highlights. Our free printable deadline grid puts the start and closing times on one page.
 
 ## What are the open season dates and deadlines?
 
@@ -114,7 +114,7 @@ OPM's open season page lists the season as Nov. 9 to Dec. 14, 2026. The closing 
 |---|---|
 | Federal Employees Dental and Vision Insurance Program (FEDVIP) | 11:59 p.m. Eastern Time (ET) |
 | Federal Flexible Spending Account Program (FSAFEDS) | 11:59 p.m. ET |
-| FEHB and Postal Service Health Benefits (PSHB) | 11:59 p.m., per the location of your electronic enrollment system |
+| FEHB and Postal Service Health Benefits (PSHB) | 11:59 p.m., in the location of your electronic enrollment system |
 
 Both Nov. 9 and Dec. 14 are Mondays. The [November 2026 printable calendar](/november-calendars.html) and the [December 2026 printable calendar](/december-calendars.html) show the full window.
 
@@ -155,7 +155,7 @@ OPM's PSHB premiums page lists 2027 monthly program-wide weighted average premiu
 | Self Plus One | $2,074.41 | $1,493.57 |
 | Self and Family | $2,252.58 | $1,621.86 |
 
-The page gives no percentage changes. See OPM's [PSHB premiums](https://www.opm.gov/healthcare-insurance/pshb/premiums/) page for the figures. Tricare is a separate program: its open season ends Dec. 8 (see [Tricare open season dates](/news/tricare-open-season-2026-november-9-december-8-dates/)).
+The page gives no percentage changes. See OPM's [PSHB premiums](https://www.opm.gov/healthcare-insurance/pshb/premiums/) page for the figures. Tricare is a separate program: its open season ended Dec. 8 (see [Tricare open season dates](/news/tricare-open-season-2026-november-9-december-8-dates/)).
 
 ## Where can you compare plans?
 
@@ -183,4 +183,4 @@ There is also a new documentation rule. OPM says "anyone that is adding a new fa
 
 ## Related enrollment deadlines
 
-Other enrollment windows overlap this one. Tricare's open season is a different window: it runs Nov. 9 to Dec. 8, 2026, six days before this one ends (see our [Tricare open season dates](/news/tricare-open-season-2026-november-9-december-8-dates/)). Medicare's [open enrollment](/news/medicare-open-enrollment-2026-december-7-90-dollar-rebate/) ends Dec. 7, and the Affordable Care Act marketplace [open enrollment](/news/aca-open-enrollment-2027-dates-november-1-january-15/) opened Nov. 1. The month's other deadlines are in our [December 2026 important dates](/news/december-2026-calendar-printable/) list.
+Other enrollment windows overlap this one. Tricare's open season is a different window: it ran Nov. 9 to Dec. 8, 2026, six days before this one ends (see our [Tricare open season dates](/news/tricare-open-season-2026-november-9-december-8-dates/)). Medicare's [open enrollment](/news/medicare-open-enrollment-2026-december-7-90-dollar-rebate/) ended Dec. 7, and the Affordable Care Act marketplace [open enrollment](/news/aca-open-enrollment-2027-dates-november-1-january-15/) opened Nov. 1. The month's other deadlines are in our [December 2026 important dates](/news/december-2026-calendar-printable/) list.

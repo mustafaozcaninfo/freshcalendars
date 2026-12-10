@@ -1,9 +1,9 @@
 ---
 title: "When Is Home Alone on TV 2026? All 35 Airings on Freeform and ABC"
-description: "Home Alone airs on Freeform from Dec. 1 and on ABC Dec. 24 at 8 p.m. ET. All 35 airings by date and hour, the Dec. 18 triple feature and a printable."
+description: "Home Alone began on Freeform Dec. 1 and airs on ABC Dec. 24 at 8 p.m. ET. All 35 airings by date and hour, the Dec. 18 triple feature, a printable."
 type: news
 publishedAt: "2026-11-30T16:52:00-05:00"
-updatedAt: "2026-11-30T16:52:00-05:00"
+updatedAt: "2026-12-10T16:48:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["when is home alone on tv 2026", "home alone freeform schedule 2026", "home alone on abc 2026", "home alone 2 on tv 2026"]
@@ -133,11 +133,11 @@ downloads:
 draft: false
 ---
 
-Freeform airs Home Alone and Home Alone 2: Lost in New York back to back starting Tue., Dec. 1, 2026 at 5:50 p.m. ET, and ABC airs Home Alone on Christmas Eve, Thu., Dec. 24, at 8 p.m. ET, making 35 TV airings of the two films this month.
+Freeform began airing Home Alone and Home Alone 2: Lost in New York back to back on Tue., Dec. 1, 2026 at 5:50 p.m. ET, and ABC airs Home Alone on Christmas Eve, Thu., Dec. 24, at 8 p.m. ET, making 35 TV airings of the two films this month.
 
 ## Home Alone on TV 2026: all 35 airings by date and hour
 
-Freeform's "25 Days of Christmas" schedule (Nov. 2, 2026) prints the times as EST/PST, so they are listed here in Eastern. ABC's own page could not be reached; Laughing Place, MickeyVisit and americantv agree on the Dec. 24 slot. Freeform says "All programming is subject to change." Every Freeform airing is a double feature, Home Alone first, then Home Alone 2.
+Freeform's "25 Days of Christmas" schedule (Nov. 2, 2026) prints the times as EST/PST, so they are listed here in Eastern. ABC's own page could not be reached; Laughing Place, MickeyVisit and americantv agree on the Dec. 24 slot. Freeform says "All programming is subject to change." Every Freeform airing is a double feature, Home Alone first, then Home Alone 2. The Dec. 1 to Dec. 9 airings have aired; the two on Thu., Dec. 10 are today.
 
 | Date | Time (ET) | Channel | Film |
 |---|---|---|---|
@@ -183,7 +183,7 @@ Freeform airs three double features on Fri., Dec. 18: Home Alone at 9 a.m., 2 p.
 
 ## How does 2026 compare with 2025?
 
-Freeform has 34 airings in 2026, 17 of each film. In 2025 it aired the two films 37 times, 18 of Home Alone and 19 of Home Alone 2, according to Laughing Place and Cord Cutters News, so 2026 has three fewer. The 2026 run starts Tue., Dec. 1, when Freeform's Nov. 2 release says the "25 Days of Christmas" programming returns for a full month of festive films.
+Freeform has 34 airings in 2026, 17 of each film. In 2025 it aired the two films 37 times, 18 of Home Alone and 19 of Home Alone 2, according to Laughing Place and Cord Cutters News, so 2026 has three fewer. The 2026 run started Tue., Dec. 1, when Freeform's Nov. 2 release says the "25 Days of Christmas" programming returns for a full month of festive films.
 
 ## Can you stream Home Alone in 2026?
 

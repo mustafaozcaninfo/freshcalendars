@@ -3,7 +3,7 @@ title: "Is Walgreens Open on Christmas Day 2026? Stores Open in 2025"
 description: "Walgreens has not posted 2026 Christmas hours; in 2025 stores were open Dec. 24 and 25. Day-by-day table, 24-hour stores and a printable card."
 type: news
 publishedAt: "2026-12-01T06:10:00-05:00"
-updatedAt: "2026-12-01T06:10:00-05:00"
+updatedAt: "2026-12-10T16:48:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["is walgreens open on christmas day 2026", "walgreens christmas eve hours 2026", "walgreens pharmacy hours christmas 2026", "24 hour walgreens christmas"]
@@ -60,7 +60,7 @@ hero:
     author: "G. Edward Johnson"
     authorUrl: "https://commons.wikimedia.org/wiki/User:Lorax"
 summary:
-  - "As of Dec. 1, 2026, Walgreens has not announced hours for Christmas Eve (Thursday, Dec. 24), Christmas Day (Friday, Dec. 25) or Saturday, Dec. 26."
+  - "As of Dec. 10, 2026, Walgreens has not announced hours for Christmas Eve (Thursday, Dec. 24), Christmas Day (Friday, Dec. 25) or Saturday, Dec. 26."
   - "In 2025, The Associated Press and ABC7 Chicago reported that Walgreens stores were open on Christmas Day, with store and pharmacy hours varying by location."
   - "The Associated Press added in 2025 that all 24-hour locations stayed open; no 2026 list of 24-hour stores has been posted."
   - "USA Today reported in 2025 that Walgreens locations were open on Dec. 24, with pharmacy hours varying."
@@ -113,7 +113,7 @@ draft: false
 
 ## Walgreens hours for Dec. 24, 25 and 26
 
-The 2026 column is what Walgreens has published as of Dec. 1, 2026. The 2025 column is what newsrooms reported last year and is not a promise for 2026.
+The 2026 column is what Walgreens has published as of Dec. 10, 2026. The 2025 column is what newsrooms reported last year and is not a promise for 2026.
 
 | Date | Walgreens 2026 | Walgreens 2025 (last year) |
 |---|---|---|

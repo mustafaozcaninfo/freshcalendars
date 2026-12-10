@@ -1,9 +1,9 @@
 ---
 title: "Alaska PFD 2026 Payment Dates: Nov. 19, Dec. 17 and Jan. 21"
-description: "The Permanent Fund Dividend (PFD) payment goes out today, Thu., Nov. 19: $1,200 for applications Eligible-Not Paid on Nov. 11. Cutoff table and printable."
+description: "The $1,200 Permanent Fund Dividend (PFD) is next paid Thu., Dec. 17 for applications Eligible-Not Paid on Dec. 9, then Jan. 21. Cutoff table and printable."
 type: news
 publishedAt: "2026-11-13T16:16:00-05:00"
-updatedAt: "2026-11-19T01:43:00-05:00"
+updatedAt: "2026-12-10T16:48:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["pfd payment dates 2026", "alaska pfd eligible not paid", "when is the next pfd payment", "pfd 2026 amount"]
@@ -19,7 +19,7 @@ hero:
     source: "https://commons.wikimedia.org/wiki/File:210103_Snowy_capitol.jpg"
     author: "James Brooks"
 summary:
-  - "The Alaska Permanent Fund Dividend Division says applications in \"Eligible-Not Paid\" status on Wed., Nov. 11, 2026 are paid today, Thu., Nov. 19. The next cutoffs are Dec. 9 (payment Dec. 17) and Jan. 13, 2027 (payment Jan. 21)."
+  - "The Alaska Permanent Fund Dividend Division paid applications in \"Eligible-Not Paid\" status on Wed., Nov. 11, 2026 on Thu., Nov. 19. The Dec. 9 cutoff has passed; the next payment is Thu., Dec. 17. The next cutoff is Jan. 13, 2027 (payment Jan. 21)."
   - "The 2026 dividend is $1,200: $1,000 plus a $200 energy relief payment, set by the Legislature in House Bill 263."
   - "Paper checks were mailed from Juneau starting Oct. 22, 2026. The division has not posted later mailing dates."
   - "Payment dates after Jan. 21, 2027 are not announced. The division is closed Thu., Nov. 26 and closed to the public Fri., Nov. 27, and reopens Mon., Nov. 30 at 10 a.m."
@@ -84,9 +84,9 @@ internalLinks:
 related: [social-security-payment-schedule-december-2026-ssi-december-31, snap-payment-schedule-december-2026-deposit-dates-by-state, anchorage-school-district-calendar-2026-27]
 assets:
   overlay: true
-  kicker: "Alaska PFD 2026 · Next payment Nov. 19"
-  date: "2026-11-19"
-  card: { top: "Eligible-Not Paid on Nov. 11", big: "Thu., Nov. 19", bottom: "Then Dec. 17 and Jan. 21, 2027" }
+  kicker: "Alaska PFD 2026 · Next payment Dec. 17"
+  date: "2026-12-17"
+  card: { top: "Eligible-Not Paid on Dec. 9", big: "Thu., Dec. 17", bottom: "Then Jan. 21, 2027" }
   printable:
     kit: deadline-matrix
     slug: alaska-pfd-2026-payment-dates
@@ -137,7 +137,7 @@ downloads:
     pages: 1
 ---
 
-**The Alaska Permanent Fund Dividend Division says the 2026 dividend payment goes out today, Thursday, Nov. 19, for applications in "Eligible-Not Paid" status on Wednesday, Nov. 11.** The 2026 amount is $1,200, which the division's home page says includes a $200 energy relief payment. After Nov. 19 the posted dates are Thu., Dec. 17 for status on Dec. 9, and Thu., Jan. 21, 2027 for status on Jan. 13, 2027. The division has not posted dates after that.
+**The Alaska Permanent Fund Dividend Division says the next 2026 dividend payment goes out Thursday, Dec. 17, for applications in "Eligible-Not Paid" status on Wednesday, Dec. 9.** The Nov. 19 payment, for status on Nov. 11, has been made. The 2026 amount is $1,200, which the division's home page says includes a $200 energy relief payment. After Dec. 17 the posted date is Thu., Jan. 21, 2027 for status on Jan. 13, 2027. The division has not posted dates after that.
 
 The cutoff table below adds the weekday and the days between cutoff and payment (our calculation from the division's dates). A one-page sheet is at the end.
 
@@ -149,7 +149,7 @@ The Department of Revenue's release, datelined Friday, Sept. 18, 2026, set the f
 |---|---|---|---|
 | Fri., Sept. 18, 2026 | Thu., Oct. 1, 2026 (paid) | 13 | Online applications that chose direct deposit |
 | Mon., Oct. 12, 2026 | Thu., Oct. 22, 2026 (paid) | 10 | 2026 paper and electronic applications, direct deposit and check payments |
-| Wed., Nov. 11, 2026 | Thu., Nov. 19, 2026 (today) | 8 | 2026 (and prior year) applications |
+| Wed., Nov. 11, 2026 | Thu., Nov. 19, 2026 (paid) | 8 | 2026 (and prior year) applications |
 | Wed., Dec. 9, 2026 | Thu., Dec. 17, 2026 | 8 | Applications in that status on Dec. 9 |
 | Wed., Jan. 13, 2027 | Thu., Jan. 21, 2027 | 8 | Applications in that status on Jan. 13 |
 
@@ -157,7 +157,7 @@ Every payment on the list is a Thursday. The three from Nov. 19 on each fall 8 d
 
 The division wrote the Nov. 11 line as: 2026 (and prior year) dividend applications "in 'Eligible-Not Paid' status on November 11, 2026" will be distributed on Nov. 19, 2026. The Dec. 9 and Jan. 13 rows use the same wording on its home page.
 
-Check your status before the next Wednesday cutoff, Dec. 9, not after. An application that reaches Eligible-Not Paid on Dec. 10 is outside the Dec. 9 cutoff on the division's wording, so the next posted payment for it is Jan. 21, 2027. The division gives no definition of each status on the pages used here, so read its own labels in myPFD.
+The Dec. 9 cutoff has passed. An application that reaches Eligible-Not Paid on Dec. 10 is outside the Dec. 9 cutoff on the division's wording, so the next posted payment for it is Jan. 21, 2027. Check your status before the next Wednesday cutoff, Jan. 13, 2027. The division gives no definition of each status on the pages used here, so read its own labels in myPFD.
 
 ## How much is the PFD in 2026?
 
@@ -187,7 +187,7 @@ The direct deposit page says updates are accepted through Aug. 31 for the mass p
 | Thu., Dec. 17, 2026 | Thu., Dec. 10, 2026 |
 | Thu., Jan. 21, 2027 | Thu., Jan. 14, 2027 |
 
-The Nov. 12 date has passed.
+The Nov. 12 date has passed, and Dec. 10 is today.
 
 ## Is the Alaska PFD taxable?
 

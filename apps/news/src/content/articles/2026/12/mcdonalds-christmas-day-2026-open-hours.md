@@ -3,6 +3,7 @@ title: "Is McDonald's Open Christmas Day 2026? Hours Not Yet Announced"
 description: "McDonald's has not posted 2026 Christmas hours. In 2025 many restaurants opened, hours varied. Dec. 24-26 table, how to check, Home Alone Meal dates."
 type: news
 publishedAt: "2026-12-01T06:10:00-05:00"
+updatedAt: "2026-12-10T16:48:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["is mcdonald's open on christmas day 2026", "mcdonald's christmas eve hours 2026", "mcdonald's hours christmas", "mcdonald's home alone meal"]
@@ -17,7 +18,7 @@ assets:
     group: mcdonalds-christmas-2026
     title: "McDonald's Christmas 2026 Hours Checklist"
     subtitle: "What is known for Dec. 24-26 and how to check your restaurant"
-    note: "Source: NBC Chicago, Dec. 25, 2025; FOX 9 Minneapolis, Dec. 24, 2025; U.S. Office of Personnel Management. 2026 hours were not announced as of Dec. 1, 2026."
+    note: "Source: NBC Chicago, Dec. 25, 2025; FOX 9 Minneapolis, Dec. 24, 2025; U.S. Office of Personnel Management. 2026 hours were not announced as of Dec. 10, 2026."
     description: "One-page McDonald's Christmas 2026 checklist: 2025 newsroom reports on Dec. 24 and 25 hours, how to check your restaurant and what is still unconfirmed."
     alt: "Printable McDonald's Christmas 2026 hours checklist with Christmas Day, 2025 reports and steps to check your restaurant"
     data:
@@ -32,7 +33,7 @@ assets:
         - { daysBefore: 0, task: "Confirm the dining room, drive-thru and delivery before you go" }
       fill: ["Restaurant address", "Hours Dec. 24", "Hours Dec. 25", "Hours Dec. 26"]
       unconfirmed:
-        - { label: "2026 Christmas Eve and Day hours", why: "McDonald's had not published them as of Dec. 1, 2026" }
+        - { label: "2026 Christmas Eve and Day hours", why: "McDonald's had not published them as of Dec. 10, 2026" }
         - { label: "Home Alone Meal end date", why: "Newsrooms report a limited time, no end date" }
 hero:
   src: ../../../../assets/news/mcdonalds-christmas-day-2026-open-hours/mcdonalds-christmas-day-2026-open-hours.webp
@@ -46,13 +47,13 @@ hero:
     author: "dankeck"
     authorUrl: "https://www.flickr.com/people/140641142@N05"
 summary:
-  - "McDonald's had not announced Christmas Eve or Christmas Day 2026 hours as of Dec. 1; those days are Thursday, Dec. 24 and Friday, Dec. 25."
+  - "McDonald's had not announced Christmas Eve or Christmas Day 2026 hours as of Dec. 10; those days are Thursday, Dec. 24 and Friday, Dec. 25."
   - "In 2025, NBC Chicago and FOX 9 Minneapolis reported that many McDonald's restaurants opened on Christmas and that hours varied by location."
   - "McDonald's 2025 annual report says about 95% of its 45,356 restaurants worldwide were franchised, which is why owners set their own hours."
-  - "The Home Alone Meal starts Tuesday, Dec. 1, 2026, at participating US restaurants for a limited time."
+  - "The Home Alone Meal started Tuesday, Dec. 1, 2026, at participating US restaurants for a limited time."
 faq:
   - q: "Is McDonald's open on Christmas Day 2026?"
-    a: "McDonald's had not announced 2026 hours as of Dec. 1. In 2025, NBC Chicago reported that many US locations were open on Christmas with hours that vary. Check your restaurant on the store locator."
+    a: "McDonald's had not announced 2026 hours as of Dec. 10. In 2025, NBC Chicago reported that many US locations were open on Christmas with hours that vary. Check your restaurant on the store locator."
   - q: "What are McDonald's Christmas Eve hours 2026?"
     a: "Not announced. FOX 9 Minneapolis reported in 2025 that McDonald's was open on Christmas Eve and Christmas Day, with hours varying by location. Thursday, Dec. 24, 2026, hours are set by each restaurant."
   - q: "Why do McDonald's hours differ on Christmas?"
@@ -109,7 +110,7 @@ downloads:
 draft: false
 ---
 
-**McDonald's had not announced Christmas Eve or Christmas Day 2026 hours as of Dec. 1, 2026, and its own US pages could not be read for this story.** Last year's reports are the best guide: in 2025, NBC Chicago and FOX 9 Minneapolis both said McDonald's restaurants were open on the holiday, with hours that vary by location.
+**McDonald's had not announced Christmas Eve or Christmas Day 2026 hours as of Dec. 10, 2026, and its own US pages could not be read for this story.** Last year's reports are the best guide: in 2025, NBC Chicago and FOX 9 Minneapolis both said McDonald's restaurants were open on the holiday, with hours that vary by location.
 
 ## McDonald's hours for Dec. 24, 25 and 26, 2026
 
@@ -140,7 +141,7 @@ Most restaurants have independent owners. McDonald's 10-K annual report for fisc
 
 Steps 2 to 4 are our advice, not a McDonald's rule. The printable below has space for the three days' hours.
 
-## When does the McDonald's Home Alone Meal start?
+## When did the McDonald's Home Alone Meal start?
 
 Tuesday, Dec. 1, 2026, at participating restaurants. Dexerto reported on Nov. 17, 2026: "The Home Alone Meal will launch at participating McDonald's restaurants nationwide on December 1." MoneyTalksNews the same day said it is "coming to the menu at participating restaurants nationwide on Dec. 1."
 

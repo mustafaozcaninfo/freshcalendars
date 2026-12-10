@@ -3,7 +3,7 @@ title: "WWE Events December 2026: Perth Dec. 12, John Cena Classic Dec. 14"
 description: "World Wrestling Entertainment (WWE) lists Wrestlepalooza: Perth Sat., Dec. 12 at 7:30 p.m. local, and the John Cena Classic Dec. 14 at 8 p.m. ET on Netflix."
 type: news
 publishedAt: "2026-11-06T16:42:00-05:00"
-updatedAt: "2026-12-01T21:40:00-05:00"
+updatedAt: "2026-12-10T16:48:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["wwe december 2026 schedule", "wwe events december 2026", "wwe john cena classic date", "wrestlepalooza perth 2026 time"]
@@ -195,7 +195,7 @@ draft: false
 
 ## WWE December 2026 schedule: dates, venues and times
 
-WWE's event pages list local times without a time zone. The last column gives WWE's own U.S. stream times for the two shows where WWE's show pages state one, and our Eastern, Pacific Time (PT) and Greenwich Mean Time (GMT) conversion of the listed time for the rest; the Orlando, Washington and Tampa times are Eastern, and U.S. clocks are on standard time in December. The Rockford stop is at the Bank of Montreal (BMO) Center.
+WWE's event pages list local times without a time zone. The last column gives WWE's own U.S. stream times for the two shows where WWE's show pages state one, and our Eastern, Pacific Time (PT) and Greenwich Mean Time (GMT) conversion of the listed time for the rest; the Orlando, Washington and Tampa times are Eastern, and U.S. clocks are on standard time in December. The Rockford stop was at the Bank of Montreal (BMO) Center. The Dec. 3, 4, 7 and 9 shows have taken place.
 
 | Date | Event | Venue and city | Listed local time | ET / PT / GMT |
 |---|---|---|---|---|
@@ -232,11 +232,11 @@ WWE lists Worlds Collide: Doomsday for "Tuesday, December 15 | 7:30 PM" at ESPN 
 
 ## Which WWE shows are later in December?
 
-Guerra de Titanes, from Lucha Libre AAA Worldwide (AAA), is listed for "Saturday, December 19 | 7:00 PM" at Arena Guadalajara. The two Raw and SmackDown double-header nights are Monday, Dec. 21, in Washington and Monday, Dec. 28, in Tampa, both at 6:30 PM. The Holiday Live Tour stops at Madison Square Garden on Saturday, Dec. 26, and at the BMO Center in Rockford on Thursday, Dec. 3, per WWE's Sept. 23 announcement, with no start times confirmed.
+Guerra de Titanes, from Lucha Libre AAA Worldwide (AAA), is listed for "Saturday, December 19 | 7:00 PM" at Arena Guadalajara. The two Raw and SmackDown double-header nights are Monday, Dec. 21, in Washington and Monday, Dec. 28, in Tampa, both at 6:30 PM. The Holiday Live Tour stops at Madison Square Garden on Saturday, Dec. 26; its Rockford stop at the BMO Center was on Thursday, Dec. 3, per WWE's Sept. 23 announcement, with no start times confirmed.
 
 ## Not announced
 
-WWE's pages list no Saturday Night's Main Event or Tribute to the Troops in December, and no match cards, doors times or UK broadcaster for Wrestlepalooza; the Perth event page says featured Superstar information is not yet available. The previous premium live event, Survivor Series: WarGames, is Nov. 28; see our [Survivor Series 2026 start time story](/news/survivor-series-wargames-2026-date-start-time-houston-espn/).
+WWE's pages list no Saturday Night's Main Event or Tribute to the Troops in December, and no match cards, doors times or UK broadcaster for Wrestlepalooza; the Perth event page says featured Superstar information is not yet available. The previous premium live event, Survivor Series: WarGames, was Nov. 28; see our [Survivor Series 2026 start time story](/news/survivor-series-wargames-2026-date-start-time-houston-espn/).
 
 ## Free WWE December 2026 watch guide
 

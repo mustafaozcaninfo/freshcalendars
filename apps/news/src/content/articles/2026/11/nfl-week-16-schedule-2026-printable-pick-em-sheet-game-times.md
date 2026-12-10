@@ -3,7 +3,7 @@ title: "NFL Week 16 Schedule 2026: Christmas Day Games and Times"
 description: "NFL Week 16 schedule 2026: three games on Christmas Day, Dec. 25, with ET kickoffs. Four games have no date yet; the free pick'em sheet leaves lines blank."
 type: news
 publishedAt: "2026-11-02T11:50:00-05:00"
-updatedAt: "2026-11-29T11:25:00-05:00"
+updatedAt: "2026-12-10T16:49:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["NFL Week 16 schedule 2026", "NFL Christmas week schedule 2026", "NFL Saturday games December 26 2026", "NFL Week 16 pick em sheet printable"]
@@ -19,6 +19,7 @@ assets:
     subtitle: "16 games, Dec. 24 to 28. All times Eastern (EST). Four games have a date and time still to be determined (TBD)."
     columns: ["Kickoff (ET)", "Game and network · Pick · Score"]
     layout: list
+    noKit: "pick-em sheet rows are kept as written; this silent update only removes the ink-saver copy"
     rows:
       - ["Thu., Dec. 24 · 8:15 p.m.", "Texans at Eagles (Prime Video)  Pick: ______  Score: ______"]
       - ["Fri., Dec. 25 · 1:00 p.m.", "Packers at Bears (Netflix)  Pick: ______  Score: ______"]
@@ -38,7 +39,6 @@ assets:
       - ["Date/time TBD: ______", "Commanders at Vikings  Pick: ______  Score: ______"]
       - ["Tiebreaker · Mon., Dec. 28", "Total points, Giants at Lions: ______"]
     note: "Source: NFL.com Week 16 schedule; times ET. Two of the four TBD games play Sat., Dec. 26 (4:30 and 8:00 p.m. ET, NFL Network). No byes: all 32 teams play."
-    inkSaver: true
     description: "A one-page NFL Week 16 2026 pick'em sheet with all 16 games, Eastern Time kickoffs, blanks for the four undated games, picks, scores and a tiebreaker line."
     alt: "Printable NFL Week 16 2026 pick'em sheet with 16 games, blanks for picks and scores, and four undated games"
 hero:
@@ -77,14 +77,6 @@ downloads:
     alt: "Printable NFL Week 16 2026 pick'em sheet with 16 games, blanks for picks and scores, and four undated games"
     pdf: "/news/downloads/nfl-week-16-2026/nfl-week-16-pick-em-sheet-2026.pdf"
     png: "/news/downloads/nfl-week-16-2026/nfl-week-16-pick-em-sheet-2026.png"
-    pages: 1
-  - group: "NFL Week 16 Pick'em Sheet 2026 printables"
-    title: "NFL Week 16 Pick'em Sheet 2026 (ink saver)"
-    description: "A one-page NFL Week 16 2026 pick'em sheet with all 16 games, Eastern Time kickoffs, blanks for the four undated games, picks, scores and a tiebreaker line. Ink-saver version."
-    preview: ../../../../assets/news/nfl-week-16-2026/nfl-week-16-pick-em-sheet-2026-ink.png
-    alt: "Printable NFL Week 16 2026 pick'em sheet with 16 games, blanks for picks and scores, and four undated games, ink-saver version"
-    pdf: "/news/downloads/nfl-week-16-2026/nfl-week-16-pick-em-sheet-2026-ink.pdf"
-    png: "/news/downloads/nfl-week-16-2026/nfl-week-16-pick-em-sheet-2026-ink.png"
     pages: 1
 sources:
   - title: "NFL Week 16 Schedule 2026"
@@ -151,7 +143,7 @@ Two, but NFL.com has not said which. Its Week 16 page says two of the four desig
 
 ## Which four NFL Week 16 games still have no date?
 
-The four designated matchups are Panthers at Steelers, Bengals at Colts, Buccaneers at Falcons and Commanders at Vikings. NFL.com says their dates and times "will be determined and announced at a later date," no later than immediately after Week 14. As of Nov. 29, NFL.com lists no network for any of the four. Until the league announces them, write the date and time in by hand on the sheet.
+The four designated matchups are Panthers at Steelers, Bengals at Colts, Buccaneers at Falcons and Commanders at Vikings. NFL.com says their dates and times "will be determined and announced at a later date," no later than immediately after Week 14. As of Dec. 10, the NFL.com Week 16 page still lists the four designated matchups as to be determined, and as of Nov. 29 it listed no network for any of them. Until the league announces them, write the date and time in by hand on the sheet.
 
 ## Can Week 16 Sunday and Monday night games change?
 

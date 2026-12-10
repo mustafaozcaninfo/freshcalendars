@@ -1,9 +1,9 @@
 ---
-title: "FIFA Intercontinental Cup 2026: Dec. 9, Dec. 12 and Final Dec. 16"
+title: "FIFA Intercontinental Cup 2026: Challenger Cup Dec. 12, Final Dec. 16"
 description: "The Intercontinental Cup 2026 final is Wed., Dec. 16 in Qatar, per Fédération Internationale de Football Association (FIFA). Kickoff in ET, PT and UK time."
 type: news
 publishedAt: "2026-11-04T10:50:00-05:00"
-updatedAt: "2026-12-02T23:30:00-05:00"
+updatedAt: "2026-12-10T16:49:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["intercontinental cup 2026", "fifa intercontinental cup final 2026", "psg intercontinental cup 2026", "derby of the americas 2026"]
@@ -17,18 +17,17 @@ assets:
     kit: watch-guide
     slug: fifa-intercontinental-cup-2026-bracket-sheet
     group: fifa-intercontinental-cup-2026
-    title: "FIFA Intercontinental Cup 2026 Bracket Sheet: Dec. 9, 12 and 16"
-    subtitle: "The three matches in Qatar with kickoff in ET and a pick column"
+    title: "FIFA Intercontinental Cup 2026 Bracket Sheet: Dec. 12 and 16"
+    subtitle: "The two matches left in Qatar with kickoff in ET and a pick column"
     note: "Source: Fédération Internationale de Football Association (FIFA), Nov. 21, 2026 match schedule and Oct. 22, 2026 announcement. Times are ET, from FIFA's Nov. 21 schedule."
-    description: "A one-page FIFA Intercontinental Cup 2026 bracket sheet with the Dec. 9, 12 and 16 matches in Qatar, a pick column and space for scores."
-    alt: "Printable FIFA Intercontinental Cup 2026 bracket sheet listing the Dec. 9, 12 and 16 matches in Qatar with a pick column"
+    description: "A one-page FIFA Intercontinental Cup 2026 bracket sheet with the Dec. 12 and 16 matches in Qatar, a pick column and space for scores."
+    alt: "Printable FIFA Intercontinental Cup 2026 bracket sheet listing the Dec. 12 and 16 matches in Qatar with a pick column"
     data:
       pick: "Pick"
       events:
-        - { start: "2026-12-09T20:00+03:00", tz: "Asia/Qatar", title: "FIFA Derby of the Americas: Palmeiras v Toluca", detail: "Jassim bin Hamad Stadium, Doha", src: 1, quote: ["Wednesday 9 December", "Kick-off is at 20:00 local time."] }
         - { start: "2026-12-12T20:00+03:00", tz: "Asia/Qatar", title: "FIFA Challenger Cup: Derby winner v Mamelodi Sundowns", detail: "Jassim bin Hamad Stadium, Doha", src: 1, quote: ["Saturday 12 December", "Kick-off is at 20:00 local time."] }
         - { start: "2026-12-16T19:00+03:00", tz: "Asia/Qatar", title: "Final: Paris Saint-Germain v Challenger Cup winner", detail: "Ahmad bin Ali Stadium, Al Rayyan", src: 1, quote: ["Wednesday 16 December", "Kick-off is at 19:00 local time."] }
-      fill: { title: "Bracket", labels: ["Palmeiras or Toluca", "Challenger Cup winner", "Intercontinental Cup champion"] }
+      fill: { title: "Bracket", labels: ["Challenger Cup winner", "Intercontinental Cup champion"] }
       unconfirmed:
         - { label: "UK broadcaster", why: "not announced as of Dec. 3, 2026" }
         - { label: "Prize money", why: "not announced as of Dec. 3, 2026" }
@@ -44,14 +43,14 @@ hero:
     author: "حسین ظهروند"
 summary:
   - "The FIFA Intercontinental Cup 2026 final is Wednesday, Dec. 16, at Ahmad bin Ali Stadium in Al Rayyan, Qatar: Paris Saint-Germain (PSG) against the FIFA Challenger Cup winners, per FIFA."
-  - "The Derby of the Americas, Palmeiras v Toluca, is Wed., Dec. 9, and the Challenger Cup match is Sat., Dec. 12, both at Jassim bin Hamad Stadium in Doha."
+  - "The Derby of the Americas, Palmeiras v Toluca, was played Wed., Dec. 9. The Challenger Cup match is next, Sat., Dec. 12, at 20:00 local time at Jassim bin Hamad Stadium in Doha."
   - "Kickoff, per FIFA: 8 p.m. in Doha (noon ET) on Dec. 9 and Dec. 12, and 7 p.m. in Doha (11 a.m. ET) for the Dec. 16 final."
   - "The UK broadcaster and prize money are not yet announced. Last year's final, on Wed., Dec. 17, 2025, ended 1-1, and PSG beat Flamengo on penalties."
 faq:
   - q: "When is the Intercontinental Cup final in 2026?"
     a: "Wednesday, Dec. 16, 2026, at Ahmad bin Ali Stadium in Al Rayyan, Qatar, according to FIFA. PSG plays the winners of the FIFA Challenger Cup."
   - q: "Who plays in the Derby of the Americas in 2026?"
-    a: "Palmeiras plays Toluca on Wed., Dec. 9, at Jassim bin Hamad Stadium in Doha, kicking off at 8 p.m. Qatar time (noon ET), per FIFA. Palmeiras won the Copa Libertadores final 1-0 over Estudiantes de La Plata on Sat., Nov. 28 in Montevideo, TV Azteca reported, and beIN Sports lists Palmeiras v Toluca for Dec. 9."
+    a: "Palmeiras played Toluca on Wed., Dec. 9, at Jassim bin Hamad Stadium in Doha, kicking off at 8 p.m. Qatar time (noon ET), per FIFA. Palmeiras won the Copa Libertadores final 1-0 over Estudiantes de La Plata on Sat., Nov. 28 in Montevideo, TV Azteca reported, and beIN Sports listed Palmeiras v Toluca for Dec. 9."
   - q: "What time is the Intercontinental Cup final?"
     a: "7 p.m. Qatar time on Wed., Dec. 16, which is 11 a.m. ET and 8 a.m. PT, per FIFA's Nov. 21, 2026 schedule. The UK equivalent is 4 p.m."
   - q: "Where can I watch the Intercontinental Cup in the U.S.?"
@@ -107,10 +106,10 @@ internalLinks:
 related: [copa-libertadores-final-2026-palmeiras-estudiantes-time-montevideo, copa-sudamericana-final-2026-atletico-mineiro-boca-time-barranquilla, champions-league-december-2026-matchday-6-kickoff-times]
 downloads:
   - group: "FIFA Intercontinental Cup 2026 Bracket Sheet printables"
-    title: "FIFA Intercontinental Cup 2026 Bracket Sheet: Dec. 9, 12 and 16"
-    description: "A one-page FIFA Intercontinental Cup 2026 bracket sheet with the Dec. 9, 12 and 16 matches in Qatar, a pick column and space for scores."
+    title: "FIFA Intercontinental Cup 2026 Bracket Sheet: Dec. 12 and 16"
+    description: "A one-page FIFA Intercontinental Cup 2026 bracket sheet with the Dec. 12 and 16 matches in Qatar, a pick column and space for scores."
     preview: ../../../../assets/news/fifa-intercontinental-cup-2026/fifa-intercontinental-cup-2026-bracket-sheet.png
-    alt: "Printable FIFA Intercontinental Cup 2026 bracket sheet listing the Dec. 9, 12 and 16 matches in Qatar with a pick column"
+    alt: "Printable FIFA Intercontinental Cup 2026 bracket sheet listing the Dec. 12 and 16 matches in Qatar with a pick column"
     pdf: "/news/downloads/fifa-intercontinental-cup-2026/fifa-intercontinental-cup-2026-bracket-sheet.pdf"
     png: "/news/downloads/fifa-intercontinental-cup-2026/fifa-intercontinental-cup-2026-bracket-sheet.png"
     pages: 1
@@ -133,14 +132,14 @@ FIFA's schedule says "Kick-off is at 20:00 local time" for the Dec. 9 and Dec. 1
 
 ## How the 2026 path to the final runs
 
-Two matches are already played. The table below puts the whole path in order, including the Copa Libertadores final that decided Toluca's opponent.
+Three Intercontinental Cup matches have been played: the two earlier play-offs and the Derby of the Americas on Dec. 9. The table below puts the whole path in order, including the Copa Libertadores final that decided Toluca's opponent.
 
 | Date | Stage | What happened or is set |
 |---|---|---|
 | Wed., Aug. 26, 2026 | African-Asian-Pacific Play-off, Jeddah | Al Ahli beat Oceania Football Confederation (OFC) Champions League winners Auckland FC 1-0 |
 | Sat., Sept. 19, 2026 | Pretoria, South Africa | Mamelodi Sundowns overcame Al Ahli 2-1 |
 | Sat., Nov. 28, 2026 | Copa Libertadores final, Estadio Centenario, Montevideo | Palmeiras beat Estudiantes de La Plata 1-0 |
-| Wed., Dec. 9, 2026 | Derby of the Americas, Doha | Palmeiras v Toluca, 8 p.m. Doha (noon ET) |
+| Wed., Dec. 9, 2026 | Derby of the Americas, Doha | Palmeiras v Toluca, played, 8 p.m. Doha (noon ET) |
 | Sat., Dec. 12, 2026 | Challenger Cup, Doha | Derby winners v Mamelodi Sundowns, 8 p.m. Doha (noon ET) |
 | Wed., Dec. 16, 2026 | Final, Al Rayyan | PSG v Challenger Cup winners, 7 p.m. Doha (11 a.m. ET) |
 
@@ -148,16 +147,16 @@ The Aug. 26 date comes from FIFA's preview of the Jeddah match, and the 1-0 and 
 
 ## Who is Toluca in the Derby of the Americas?
 
-Toluca is the Concacaf club in the Derby of the Americas. It reached the Confederation of North, Central America and Caribbean Association Football (Concacaf) Champions Cup final in May 2026 by beating Los Angeles FC 5-2 on aggregate, per Concacaf. That was its sixth final. Palmeiras, the Libertadores winner, is the CONMEBOL club it faces on Dec. 9.
+Toluca is the Concacaf club in the Derby of the Americas. It reached the Confederation of North, Central America and Caribbean Association Football (Concacaf) Champions Cup final in May 2026 by beating Los Angeles FC 5-2 on aggregate, per Concacaf. That was its sixth final. Palmeiras, the Libertadores winner, is the CONMEBOL club it faced on Dec. 9.
 
 ## What time is the Intercontinental Cup final?
 
-The final kicks off at 7 p.m. in Qatar on Wed., Dec. 16, according to FIFA's Nov. 21 schedule. That is 11 a.m. ET, 8 a.m. PT and 4 p.m. in the UK. The Dec. 9 and Dec. 12 matches start at 8 p.m. in Qatar, which is noon ET, 9 a.m. PT and 5 p.m. in the UK.
+The final kicks off at 7 p.m. in Qatar on Wed., Dec. 16, according to FIFA's Nov. 21 schedule. That is 11 a.m. ET, 8 a.m. PT and 4 p.m. in the UK. The Dec. 9 match started at 8 p.m. in Qatar, and the Dec. 12 match starts at 8 p.m. in Qatar too, which is noon ET, 9 a.m. PT and 5 p.m. in the UK.
 
 For comparison, the 2025 final was on Wed., Dec. 17 at Ahmad bin Ali Stadium and started at 8 p.m. local time, per Al Jazeera. PSG beat Flamengo on penalties after a 1-1 draw.
 
 ## Intercontinental Cup bracket printable
 
-The one-page sheet lists the three Qatar matches with a pick column and blanks for the winner of each. Its time columns show each kickoff in ET and the other U.S. zones. Mark the Dec. 9, 12 and 16 dates on a [December 2026 printable calendar](/december-calendars.html) too.
+The one-page sheet lists the two Qatar matches still to play, Dec. 12 and Dec. 16, with a pick column and blanks for the winner of each. Its time columns show each kickoff in ET and the other U.S. zones. Mark the Dec. 12 and 16 dates on a [December 2026 printable calendar](/december-calendars.html) too.
 
 For other soccer dates in the same weeks, see the [Champions League matchday 6 kickoff times](/news/champions-league-december-2026-matchday-6-kickoff-times/) and the [Champions League November schedule](/news/champions-league-november-2026-schedule-kickoff-times-et-matchday-4-5/).

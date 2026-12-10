@@ -3,7 +3,7 @@ title: "PDC World Darts Championship 2026-27: Ally Pally Dec. 11-Jan. 3"
 description: "The Professional Darts Corporation (PDC) World Darts Championship is Dec. 11 to Jan. 3 at Ally Pally. Day-by-day schedule with session times in ET."
 type: news
 publishedAt: "2026-11-02T11:55:00-05:00"
-updatedAt: "2026-12-01T05:20:00-05:00"
+updatedAt: "2026-12-10T16:51:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["world darts championship 2026 schedule", "pdc world darts championship 2026-27 dates", "world darts championship 2027 final date", "world darts championship time in us"]
@@ -20,13 +20,13 @@ hero:
     author: "Acabashi"
     authorUrl: "https://commons.wikimedia.org/wiki/User:Acabashi"
 summary:
-  - "Alexandra Palace and Sky Sports both give Dec. 11, 2026 to Jan. 3, 2027 for the World Darts Championship in London: a Friday start and a Sunday final."
+  - "Alexandra Palace and Sky Sports both give Dec. 11, 2026 to Jan. 3, 2027 for the World Darts Championship in London: a Friday start (tomorrow) and a Sunday final."
   - "Alexandra Palace's Nov. 18 schedule has sessions at 12:30 p.m. and 7 p.m. London time (7:30 a.m. and 2 p.m. ET). The semi-finals are at 7:30 p.m. on Jan. 2 and the final at 8 p.m. (3 p.m. ET) on Jan. 3."
   - "There are no sessions on Dec. 24, 25, 26 or 31. Play resumes on Sunday, Dec. 27."
-  - "Defending champion Luke Littler plays 2012 British Darts Organisation (BDO) world champion Christian Kist in the first round, Sky Sports and SportBible report. Tickets are sold out; a U.S. or Canada broadcaster is not yet announced."
+  - "Defending champion Luke Littler plays 2012 British Darts Organisation (BDO) world champion Christian Kist in the first round, Sky Sports and SportBible report. Tickets have sold out, with a small number possibly released or returned before the start; a U.S. or Canada broadcaster is not yet announced."
 faq:
   - q: "When is the World Darts Championship 2026-27 final?"
-    a: "The final is Sunday, Jan. 3, 2027, at 8 p.m. London time (3 p.m. ET), according to Alexandra Palace's schedule. The tournament runs from Friday, Dec. 11 at Alexandra Palace in London."
+    a: "The final is Sunday, Jan. 3, 2027, at 8 p.m. London time (3 p.m. ET), according to Alexandra Palace's schedule. The tournament starts tomorrow, Friday, Dec. 11, at Alexandra Palace in London, with a 7 p.m. London time session."
   - q: "What time is the World Darts Championship in the US?"
     a: "Sessions start at 12:30 p.m. and 7 p.m. London time on most days, which is 7:30 a.m. and 2 p.m. ET (4:30 a.m. and 11 a.m. PT). London is on Greenwich Mean Time (GMT), 5 hours ahead of ET. The semi-finals (Jan. 2) are at 2:30 p.m. ET and the final at 3 p.m. ET."
   - q: "Is there a break for Christmas?"
@@ -36,7 +36,7 @@ faq:
   - q: "Who is the defending World Darts Championship winner?"
     a: "Luke Littler, who beat Gian van Veen 7-1 in the final on Saturday, Jan. 3, 2026, according to Sky Sports."
   - q: "Can I still get tickets for the World Darts Championship 2026-27?"
-    a: "Alexandra Palace says tickets for the 2026/27 event have sold out and that \"a small number may become available in the lead-up to the tournament\"."
+    a: "Alexandra Palace's guide, read Dec. 10, says tickets for the 2026/27 event have sold out. It adds that \"a small number may become available in the lead-up to the tournament as additional inventory is released or returned.\""
 sources:
   - title: "Schedule and draw: Paddy Power World Darts Championship 2026/2027"
     url: "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/"
@@ -141,7 +141,7 @@ assets:
 draft: false
 ---
 
-**The PDC World Darts Championship 2026-27 runs from Friday, Dec. 11, 2026 to Sunday, Jan. 3, 2027 at Alexandra Palace in London, according to Alexandra Palace's Nov. 18 schedule.** The Professional Darts Corporation (PDC) runs the event. The venue lists every session: most days have play at 12:30 p.m. and 7 p.m. London time, which is 7:30 a.m. and 2 p.m. ET, and the final is at 8 p.m. London time (3 p.m. ET).
+**The PDC World Darts Championship 2026-27 starts tomorrow, Friday, Dec. 11, 2026, and runs to Sunday, Jan. 3, 2027 at Alexandra Palace in London, according to Alexandra Palace's Nov. 18 schedule.** The Professional Darts Corporation (PDC) runs the event. The venue lists every session: most days have play at 12:30 p.m. and 7 p.m. London time, which is 7:30 a.m. and 2 p.m. ET, and the final is at 8 p.m. London time (3 p.m. ET).
 
 ## World Darts Championship 2026-27 dates and the Jan. 3 final
 
@@ -207,7 +207,7 @@ Luke Littler beat Gian van Veen 7-1 in the final on Saturday, Jan. 3, 2026, acco
 
 ## What do we know about tickets, the field and prize money?
 
-Alexandra Palace says: "Tickets for the 2026/27 Paddy Power World Darts Championship have now sold out." It adds that "a small number may become available in the lead-up to the tournament". Sky Sports' Aug. 6 report says "The first round will be starting four days earlier than in 2025 with 128 players involved." The qualifiers are not yet announced.
+Alexandra Palace's guide, read Dec. 10, says: "Tickets for the 2026/27 Paddy Power World Darts Championship have now sold out. However, a small number may become available in the lead-up to the tournament as additional inventory is released or returned." Sky Sports' Aug. 6 report says "The first round will be starting four days earlier than in 2025 with 128 players involved." The qualifiers are not yet announced.
 
 The venue's Nov. 18 page describes "a life-changing £1 million top prize" for the winner. The total 2026-27 prize fund is not confirmed. For comparison, the 2025-26 event had a £5 million prize fund, according to Sky Sports' results page. That is last year's figure, not this year's.
 

@@ -3,7 +3,7 @@ title: "Fantasy Football Playoffs 2026: Weeks 15-18, Dec. 17 to Jan. 10"
 description: "Fantasy football playoffs 2026 run Week 15 to 18, Dec. 17 to Jan. 10, by ESPN's default. Christmas game lock times and a one-page printable."
 type: explainer
 publishedAt: "2026-11-03T11:02:00-05:00"
-updatedAt: "2026-11-13T16:15:00-05:00"
+updatedAt: "2026-12-10T16:49:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["fantasy football playoffs 2026 weeks", "when do fantasy football playoffs start 2026", "fantasy football championship week 2026", "fantasy trade deadline 2026"]
@@ -54,7 +54,7 @@ hero:
 summary:
   - "ESPN sets 14 regular-season weeks for fantasy football and says its playoffs begin in Week 15 and finish in Week 18; in the 2026 National Football League (NFL) schedule that is Dec. 17 to Jan. 10."
   - "NFL Week 16 has games on Thursday, Dec. 24 and Friday, Dec. 25, so players in those games lock before the weekend on a platform that locks each player at his own kickoff."
-  - "Yahoo's default trade deadline is Saturday, Nov. 28, 2026, and its default playoffs run Dec. 22 to Jan. 4; ESPN has a universal trade deadline in public leagues but no 2026 date on its help page; Sleeper commissioners set the deadline week."
+  - "Yahoo's default trade deadline was Saturday, Nov. 28, 2026, and its default playoffs run Dec. 22 to Jan. 4; ESPN has a universal trade deadline in public leagues but no 2026 date on its help page; Sleeper commissioners set the deadline week."
   - "A free one-page printable lists Weeks 14 to 18, the Christmas games in Eastern Time (ET) and a matchup line for each playoff week."
 faq:
   - q: "When do fantasy football playoffs start in 2026?"
@@ -62,9 +62,9 @@ faq:
   - q: "What week is the fantasy football championship in 2026?"
     a: "ESPN says its playoffs finish in Week 18, which NFL.com lists for Jan. 9-10, 2027. Yahoo's default playoffs end Mon., Jan. 4, 2027. A league that ends earlier has its own settings."
   - q: "When is the fantasy trade deadline in 2026?"
-    a: "Yahoo's default is Saturday, Nov. 28, 2026, for public leagues. ESPN has not posted the date on its help page. Sleeper says commissioners can manage the trade deadline in the league's General Settings. For private leagues on any platform, check your league settings."
+    a: "Yahoo's default was Saturday, Nov. 28, 2026, for public leagues, and it has passed. ESPN has not posted the date on its help page. Sleeper says commissioners can manage the trade deadline in the league's General Settings. For private leagues on any platform, check your league settings."
   - q: "When does the real NFL trade deadline fall in 2026?"
-    a: "Nov. 10, 2026, per NFL.com's important dates page. It has no effect on a fantasy trade deadline."
+    a: "Nov. 10, 2026 (it has passed), per NFL.com's important dates page. It has no effect on a fantasy trade deadline."
   - q: "Do any teams have a bye in fantasy playoff weeks?"
     a: "No. NFL.com's bye-week list runs from Week 5 to Week 14, so Weeks 15 to 18 have none. Week 14 byes are the Arizona Cardinals and Dallas Cowboys."
 downloads:
@@ -129,18 +129,18 @@ related: [nfl-week-16-schedule-2026-printable-pick-em-sheet-game-times, nfl-week
 draft: false
 ---
 
-**ESPN says its fantasy football playoffs begin in Week 15 and finish in Week 18, after a 14-week regular season, which on the 2026 National Football League (NFL) schedule means Thursday, Dec. 17, 2026 to Jan. 9-10, 2027.** The 14 weeks and the playoff weeks come from ESPN Fan Support's "Length of Fantasy Football Season" page, updated Oct. 5, 2026; the dates come from NFL.com. Yahoo's game-dates page sets its default trade deadline at Saturday, Nov. 28, 2026, still ahead, and its default playoffs at Dec. 22 to Jan. 4. Sleeper posts no default, so its leagues follow the commissioner's settings. Game times are Eastern Time (ET), and the one-page printable below holds the weeks, dates and Christmas games.
+**ESPN says its fantasy football playoffs begin in Week 15 and finish in Week 18, after a 14-week regular season, which on the 2026 National Football League (NFL) schedule means Thursday, Dec. 17, 2026 to Jan. 9-10, 2027.** The 14 weeks and the playoff weeks come from ESPN Fan Support's "Length of Fantasy Football Season" page, updated Oct. 5, 2026; the dates come from NFL.com. Yahoo's game-dates page sets its default trade deadline at Saturday, Nov. 28, 2026, now past, and its default playoffs at Dec. 22 to Jan. 4. Sleeper posts no default, so its leagues follow the commissioner's settings. Game times are Eastern Time (ET), and the one-page printable below holds the weeks, dates and Christmas games.
 
 ## Which NFL dates are the fantasy football playoff weeks in 2026?
 
-ESPN's page says "ESPN has set fourteen (14) weeks in the regular season" and "Playoffs will begin in Week 15 and finish in Week 18." The page does not say how many teams qualify or how the rounds split, so this story does not either. The table pairs ESPN's default weeks with NFL.com's game days.
+ESPN's page says "ESPN has set fourteen (14) weeks in the regular season" and "Playoffs will begin in Week 15 and finish in Week 18." The page does not say how many teams qualify or how the rounds split, so we give neither. The table pairs ESPN's default weeks with NFL.com's game days.
 
 | NFL week | First to last game day | Under ESPN's default | Lineup-lock note |
 |---|---|---|---|
-| Week 14 | Thu., Dec. 10 (Vikings at Patriots, 8:15 p.m. ET) to Mon., Dec. 14 (Steelers at Jaguars, 8:15 p.m. ET) | Last regular-season week | Thursday and Monday night games |
+| Week 14 | Thu., Dec. 10, tonight (Vikings at Patriots, 8:15 p.m. ET) to Mon., Dec. 14 (Steelers at Jaguars, 8:15 p.m. ET) | Last regular-season week | Thursday and Monday night games |
 | Week 15 | Thu., Dec. 17 (49ers at Chargers, 8:15 p.m. ET) to Mon., Dec. 21 (Patriots at Chiefs, 8:15 p.m. ET); Sat., Dec. 19 has games at 5:00 p.m. and 8:20 p.m. ET | Playoffs begin | Thursday game starts the week |
 | Week 16 | Thu., Dec. 24 (Texans at Eagles, 8:15 p.m. ET) to Mon., Dec. 28; NFL.com says two Week 16 games will be played Saturday at 4:30 p.m. and 8:00 p.m. ET on NFL Network (matchups not named) | Playoff week | Games on Christmas Eve and Christmas Day |
-| Week 17 | Thu., Dec. 31 (Ravens at Bengals, 8:15 p.m. ET) to Mon., Jan. 4, 2027 (Texans at Packers, 8:15 p.m. ET) | Playoff week | Starts on New Year's Eve, a Thursday |
+| Week 17 | Thu., Dec. 31 (Ravens at Bengals, 8:15 p.m. ET) to Mon., Jan. 4, 2027 (Texans at Packers, 8:15 p.m. ET); NFL.com says two of the four designated Week 17 matchups will be played Sat., Jan. 2, 2027, at 4:30 p.m. ET on NBC and 8:00 p.m. ET on Peacock | Playoff week | Starts on New Year's Eve, a Thursday |
 | Week 18 | Jan. 9-10, 2027 (Saturday: 1:00 p.m. ET on Netflix, 4:30 p.m. and 8:00 p.m. ET on ESPN/ABC) | Playoffs finish | NFL.com says game times will be determined and announced |
 
 NFL.com lists Week 18 as "January 9-10" on its important dates page. Its Week 18 schedule page says three games will be played Saturday (1:00 p.m. ET on Netflix, 4:30 p.m. and 8:00 p.m. ET on ESPN/ABC) and that game times will be determined and announced. Mark the weeks on the [December 2026 printable calendar](/december-calendars.html) and the [January 2027 printable calendar](/january-calendars.html).
@@ -149,7 +149,7 @@ NFL.com lists Week 18 as "January 9-10" on its important dates page. Its Week 18
 
 NFL.com's Week 16 page lists Texans at Eagles on Thursday, Dec. 24, at 8:15 p.m. ET on Prime Video. Friday, Dec. 25 has three games: Packers at Bears at 1:00 p.m. ET and Bills at Broncos at 4:30 p.m. ET, both on Netflix, then Rams at Seahawks at 8:15 p.m. ET on FOX. The full Week 16 board is in our [NFL Week 16 schedule](/news/nfl-week-16-schedule-2026-printable-pick-em-sheet-game-times/), and the [Week 15 schedule](/news/nfl-week-15-schedule-2026-printable-pick-em-sheet-game-times/) covers the opening playoff week.
 
-Yahoo's lineup help page says players lock at "The start of the player's real-life game." On a platform that works that way, a Packers, Bears, Bills, Broncos, Rams or Seahawks player locks on Friday, before the Sunday games. Check your own platform's lock rule before Dec. 24; this story has no lock rule for the others.
+Yahoo's lineup help page says players lock at "The start of the player's real-life game." On a platform that works that way, a Packers, Bears, Bills, Broncos, Rams or Seahawks player locks on Friday, before the Sunday games. Check your own platform's lock rule before Dec. 24; we have no lock rule for the others.
 
 ## What have ESPN, Yahoo and Sleeper posted for 2026?
 
@@ -161,9 +161,9 @@ Yahoo's lineup help page says players lock at "The start of the player's real-li
 
 ## When is the fantasy football trade deadline in 2026?
 
-Yahoo's Important Game Dates page lists a default trade deadline of Saturday, Nov. 28, 2026 for its public leagues, which falls in Yahoo's Week 12 (Nov. 24 to 30). Its default playoffs start Tuesday, Dec. 22 and end Monday, Jan. 4, 2027, so Yahoo's default final is NFL Week 17, a week before ESPN's. ESPN's help page, updated Aug. 11, 2026, says "In all ESPN Public fantasy leagues, there is a universal Trade Deadline set by ESPN." It gives no 2026 date, so check your league settings for the day. Sleeper's page, dated Apr. 22, 2026, says "Commissioners can manage the trade deadline at any time in the league's General Settings." Yahoo's separate help pages list no default; the dates above come from its game-dates page.
+Yahoo's Important Game Dates page listed a default trade deadline of Saturday, Nov. 28, 2026 for its public leagues, which fell in Yahoo's Week 12 (Nov. 24 to 30). Its default playoffs start Tuesday, Dec. 22 and end Monday, Jan. 4, 2027, so Yahoo's default final is NFL Week 17, a week before ESPN's. ESPN's help page, updated Aug. 11, 2026, says "In all ESPN Public fantasy leagues, there is a universal Trade Deadline set by ESPN." It gives no 2026 date, so check your league settings for the day. Sleeper's page, dated Apr. 22, 2026, says "Commissioners can manage the trade deadline at any time in the league's General Settings." Yahoo's separate help pages list no default; the dates above come from its game-dates page.
 
-The NFL's own trade deadline is a different date: Nov. 10, 2026, per NFL.com's important dates page. See our [NFL trade deadline 2026 story](/news/nfl-trade-deadline-2026-november-10-time-et/) for the time.
+The NFL's own trade deadline was a different date: Nov. 10, 2026, per NFL.com's important dates page. See our [NFL trade deadline 2026 story](/news/nfl-trade-deadline-2026-november-10-time-et/) for the time.
 
 ## Do any NFL teams have a bye during the fantasy playoffs?
 
@@ -171,4 +171,4 @@ No. NFL.com's bye-week list runs from Week 5 to Week 14, with no byes in Week 12
 
 ## How do you use the fantasy football playoff weeks sheet?
 
-The landscape sheet lists the Week 14 opener and closer, the Christmas Eve and Christmas Day games in Eastern, Central, Mountain and Pacific time, and a line per playoff week for your opponent and your league's trade deadline. The sheet does not print Week 15, 17 or 18 kickoff times; they are in the table above. Write your own league's weeks in if your commissioner changed them.
+The landscape sheet lists the Week 14 opener and closer, the Christmas Eve and Christmas Day games in Eastern, Central, Mountain and Pacific time, and a line per playoff week for your opponent and your league's trade deadline. The sheet does not print Week 15, 17 or 18 kickoff times; they are in the week table. Write your own league's weeks in if your commissioner changed them.

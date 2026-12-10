@@ -1,9 +1,9 @@
 ---
 title: "NAIA Football Championship 2026: Dec. 19 in Fort Worth, Final 8 Set"
-description: "The National Association of Intercollegiate Athletics (NAIA) title game is Sat., Dec. 19 in Fort Worth. Eight teams left, sites, 2025 kickoff time."
+description: "The National Association of Intercollegiate Athletics (NAIA) title game is Sat., Dec. 19 in Fort Worth. Semifinals Dec. 12, sites, 2025 kickoff time."
 type: news
 publishedAt: "2026-11-30T16:42:00-05:00"
-updatedAt: "2026-11-30T16:42:00-05:00"
+updatedAt: "2026-12-10T16:51:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["naia football championship 2026", "naia football playoffs 2026 bracket", "naia national championship game 2026 time", "naia quarterfinals 2026"]
@@ -42,7 +42,7 @@ hero:
     authorUrl: "https://commons.wikimedia.org/wiki/User:Paulmcdonald"
 summary:
   - "The 2026 NAIA Football National Championship Game is Saturday, Dec. 19, at Crowley Independent School District (ISD) Multipurpose Stadium in Fort Worth, Texas. The kickoff time has not been announced."
-  - "Eight teams remain. The quarterfinals are Saturday, Dec. 5, at the home sites of the top four seeds, and the semifinals are Saturday, Dec. 12."
+  - "Eight teams played in the quarterfinals on Saturday, Dec. 5, at the home sites of the top four seeds. The semifinals are Saturday, Dec. 12, at campus sites."
   - "Defending champion Grand View (Iowa) is out, beaten by Lindsey Wilson (Ky.) in the second round."
   - "Games stream live on the NAIA Network. Last year's final kicked off at 12:05 p.m. Central Time (CT), which was 1:05 p.m. ET."
 faq:
@@ -104,13 +104,13 @@ related: [fcs-playoffs-2026-bracket-schedule-dates-championship-nashville, colle
 draft: false
 ---
 
-**The 2026 NAIA Football National Championship Game is Saturday, Dec. 19, at Crowley Independent School District (ISD) Multipurpose Stadium in Fort Worth, Texas, according to the National Association of Intercollegiate Athletics (NAIA); the kickoff time has not been announced.** Eight teams are left, and the quarterfinals are Saturday, Dec. 5.
+**The 2026 NAIA Football National Championship Game is Saturday, Dec. 19, at Crowley Independent School District (ISD) Multipurpose Stadium in Fort Worth, Texas, according to the National Association of Intercollegiate Athletics (NAIA); the kickoff time has not been announced.** The quarterfinals were played Saturday, Dec. 5, and the semifinals are Saturday, Dec. 12, at campus sites.
 
 ## NAIA football playoffs 2026 schedule: what is left
 
 | Round | Date | Where | Time |
 |---|---|---|---|
-| Quarterfinals (4 games) | Sat., Dec. 5 | Home sites of the top four seeds | Not announced |
+| Quarterfinals (4 games) | Sat., Dec. 5 (played) | Home sites of the top four seeds | Not announced |
 | Semifinals (2 games) | Sat., Dec. 12 | Campus sites; pairings and sites not announced | Not announced |
 | National Championship Game | Sat., Dec. 19 | Crowley ISD Multipurpose Stadium, Fort Worth, Texas | Not announced |
 
@@ -118,7 +118,7 @@ The NAIA's championship page lists the campus-site rounds as Nov. 21, Nov. 28, D
 
 ## NAIA quarterfinals 2026: matchups and sites
 
-The NAIA released the pairings on Nov. 28 after the second round. The higher seed hosts each game.
+The NAIA released the pairings on Nov. 28 after the second round. The higher seed hosted each game.
 
 | Game | Site | Time |
 |---|---|---|
@@ -166,4 +166,4 @@ The NAIA's championship page links to GoFan and lists no 2026 prices. In 2025, a
 
 ## Printable NAIA football championship watch guide
 
-The one-page guide lists the three remaining rounds with the Dec. 19 site, marks every kickoff time as not announced, and leaves lines for your bracket. Keep it next to the [December 2026 printable calendar](/december-calendars.html) or a [printable weekly calendar](/printable-weekly-calendar.html). For the rest of the postseason, see the [Football Championship Subdivision (FCS) playoffs bracket and dates](/news/fcs-playoffs-2026-bracket-schedule-dates-championship-nashville/) and the [college football bowl schedule](/news/college-football-bowl-schedule-2026-27-dates-times-tv-cfp/). Times can change; check naia.org.
+The one-page guide lists the quarterfinals, semifinals and final with the Dec. 19 site, marks every kickoff time as not announced, and leaves lines for your bracket. Keep it next to the [December 2026 printable calendar](/december-calendars.html) or a [printable weekly calendar](/printable-weekly-calendar.html). For the rest of the postseason, see the [Football Championship Subdivision (FCS) playoffs bracket and dates](/news/fcs-playoffs-2026-bracket-schedule-dates-championship-nashville/) and the [college football bowl schedule](/news/college-football-bowl-schedule-2026-27-dates-times-tv-cfp/). Times can change; check naia.org.

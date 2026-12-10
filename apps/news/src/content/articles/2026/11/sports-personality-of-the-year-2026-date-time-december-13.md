@@ -3,7 +3,7 @@ title: "Sports Personality of the Year 2026: Sun., Dec. 13 at 5:45 p.m."
 description: "BBC Sports Personality of the Year 2026 is Sun., Dec. 13 from 5:45 p.m. GMT on BBC One: 12:45 p.m. ET, every U.S. zone, and a printable watch guide."
 type: news
 publishedAt: "2026-11-19T17:04:00-05:00"
-updatedAt: "2026-12-03T21:25:00-05:00"
+updatedAt: "2026-12-10T16:49:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["sports personality of the year 2026", "spoty 2026 date", "what time is sports personality of the year", "sports personality 2026 how to watch"]
@@ -31,7 +31,7 @@ assets:
     title: "Sports Personality of the Year 2026 Watch Guide"
     subtitle: "Sunday, Dec. 13: start and end times in GMT and U.S. time zones"
     landscape: true
-    note: "Source: BBC Sport (via Yahoo Sports), Nov. 9 and Nov. 18, 2026; The Telegraph; Stylist. Times are UK (GMT) converted. The 2026 shortlist and UK voting rules are not yet announced."
+    note: "Source: BBC Sport (via Yahoo Sports), Nov. 9 and Nov. 18, 2026; The Telegraph; Stylist. Times are UK (GMT) converted. UK voting rules were not announced as of Dec. 3."
     description: "One-page watch guide to the BBC Sports Personality of the Year on Sunday, Dec. 13, 2026: start and end times in GMT, Eastern, Central, Mountain and Pacific."
     alt: "Printable watch guide for the BBC Sports Personality of the Year on Sunday, Dec. 13, 2026"
     data:
@@ -54,13 +54,12 @@ assets:
           quote: ["will be held on Sunday, 13 December", "broadcast live on BBC One, BBC iPlayer and the BBC Sport website and app from 17:45 GMT"]
       fill: { title: "My notes", labels: ["Shortlist", "My winner pick"] }
       unconfirmed:
-        - { label: "2026 shortlist", why: "not yet announced" }
         - { label: "UK voting numbers, online rules and times", why: "BBC says full voting details will be announced in due course" }
 summary:
   - "The BBC says the 2026 Sports Personality of the Year show is on Sunday, 13 December, live on BBC One and BBC iPlayer from 17:45 GMT, which is 12:45 p.m. Eastern Time (ET)."
   - "Stylist lists a 5.45pm to 7.15pm slot, so the show ends at 7:15 p.m. GMT, 2:15 p.m. ET; the programme takes place at MediaCity in Salford."
   - "Five of the nine awards on the night are decided by public vote, and voting for global audiences opened on Tuesday, 10 November."
-  - "The Young Sports Personality shortlist (Nov. 30) is Erin Boothman, Mia Brookes and Filip Nowacki; as of Dec. 3 the main shortlist and UK voting details are not yet announced."
+  - "The Young Sports Personality shortlist (Nov. 30) is Erin Boothman, Mia Brookes and Filip Nowacki; the BBC revealed the main shortlist on Mon., Dec. 7, as Sporting Life and Sports Mole reported, and UK voting details were not announced as of Dec. 3."
 faq:
   - q: "Can viewers in the U.S. watch Sports Personality of the Year?"
     a: "The BBC has not announced a U.S. broadcast. BBC iPlayer is the BBC's own streaming service, and the BBC says the show is live on it, but no 2026 source says whether U.S. viewers can use it."
@@ -93,6 +92,14 @@ sources:
     url: "https://www.itv.com/news/channel/2026-11-30/swimmer-filip-nowacki-nominated-for-young-sports-personality-of-the-year"
     publisher: "ITV News"
     date: "2026-11-30"
+  - title: "SPOTY: TV times, format, nominees and odds"
+    url: "https://www.sportinglife.com/other-sports/news/spoty-tv-times-format-nominees-and-odds-for-bbc-sports-personality-of-the-year/235646"
+    publisher: "Sporting Life"
+    date: "2026-12-07"
+  - title: "When is Sports Personality of the Year 2026?"
+    url: "https://www.sportsmole.co.uk/football/feature/when-is-sports-personality-of-the-year-2026_610708.html"
+    publisher: "Sports Mole"
+    date: "2026-12-07"
   - title: "Rory McIlroy wins BBC Sports Personality of the Year for the first time"
     url: "https://www.irishtimes.com/sport/golf/2025/12/18/rory-mcilroy-wins-bbc-sports-personality-of-the-year-for-the-first-time"
     publisher: "The Irish Times"
@@ -167,11 +174,11 @@ Stylist's list of awards includes Helen Rollason, Young Sports Personality, Coac
 
 On Nov. 30, 2026, BBC Sport, as syndicated by Yahoo Sports, announced the Young Sports Personality of the Year shortlist: Erin Boothman (cyclist), Mia Brookes (snowboarder) and Filip Nowacki (swimmer). Independent Television (ITV) News reported the same three names. The winner is named during the live show on Dec. 13.
 
-## How does voting work and when is the shortlist out?
+## How does voting work and who is on the shortlist?
 
-The BBC says "voting - for global audiences - opens on Tuesday, 10 November," and that "full voting details, dates and T&Cs will be announced in due course." As of Dec. 3, 2026, the main 2026 shortlist, its date, and the UK phone and online voting rules and times are not yet announced.
+The BBC says "voting - for global audiences - opens on Tuesday, 10 November," and that "full voting details, dates and T&Cs will be announced in due course." The BBC revealed the main 2026 shortlist on Mon., Dec. 7, as Sporting Life and Sports Mole reported on Dec. 7, 2026. As of Dec. 3, 2026, the UK phone and online voting rules and times were not announced.
 
-For scale, last year's six-person shortlist was out by Dec. 11, 2025, Salford Now reported, a week before the Dec. 18 show. The printable lists the open items so you can fill them in.
+For scale, last year's six-person shortlist was out by Dec. 11, 2025, Salford Now reported, a week before the Dec. 18 show. The printable has a space to write in the shortlist and your pick.
 
 ## Can you watch from the U.S., Canada or Australia?
 

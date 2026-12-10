@@ -3,7 +3,7 @@ title: "Boat Parades 2026: Newport Beach Dec. 16-20, San Diego Dec. 13"
 description: "Boat parades 2026 run Dec. 11-20 in six harbors. One table gives each date, local and ET start time and where to watch, plus a printable checklist."
 type: news
 publishedAt: "2026-11-09T18:38:00-05:00"
-updatedAt: "2026-12-02T05:30:00-05:00"
+updatedAt: "2026-12-10T16:48:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["boat parade 2026", "christmas boat parade near me", "newport beach boat parade 2026", "san diego bay parade of lights 2026"]
@@ -21,7 +21,7 @@ hero:
     authorUrl: "https://commons.wikimedia.org/wiki/Category:Photographs_by_Don_Ramey_Logan"
 summary:
   - "Newport Beach's Christmas Boat Parade runs Wednesday, Dec. 16, through Sunday, Dec. 20, 2026, starting at about 6:30 p.m. Pacific Time (PT) each night, according to the organizer."
-  - "Seattle's Parade of Boats is Friday, Dec. 11, Fort Lauderdale's Winterfest parade and the Marina del Rey parade are Saturday, Dec. 12, and San Diego's Parade of Lights is Sunday, Dec. 13 and Dec. 20."
+  - "Seattle's Parade of Boats is tomorrow, Friday, Dec. 11, Fort Lauderdale's Winterfest parade and the Marina del Rey parade are Saturday, Dec. 12, and San Diego's Parade of Lights is Sunday, Dec. 13 and Dec. 20."
   - "Annapolis lists Saturday, Dec. 12 and viewing spots (city front, Spa Creek Bridge, downtown street ends, Eastport and Murray Hill pocket parks) but has not announced a start time; Charleston, Naples Island and Tampa have not posted 2026 dates."
   - "A one-page printable checklist keeps the six parades, start times and viewing spots together."
 faq:
@@ -30,7 +30,7 @@ faq:
   - q: "How many nights is the San Diego Bay Parade of Lights in 2026?"
     a: "Two: Sunday, Dec. 13 and Sunday, Dec. 20. The organizer lists a 5:30 p.m. start and the theme Liberty Lights the Bay, Cheers to 250 Years."
   - q: "Where can you watch the Seattle Christmas Ship Festival from shore?"
-    a: "Argosy Cruises lists public onshore stops, such as Alki Beach on Friday, Nov. 27 and Boxcar Park on Sunday, Nov. 29. For the Dec. 11 Parade of Boats, it lists onshore viewing at Evanston Plaza in Fremont."
+    a: "Argosy Cruises listed public onshore stops, such as Alki Beach on Friday, Nov. 27 and Boxcar Park on Sunday, Nov. 29, both now past. For the Parade of Boats tomorrow, Dec. 11, it lists onshore viewing at Evanston Plaza in Fremont."
   - q: "What time does the Annapolis lights parade start in 2026?"
     a: "Not yet announced. Visit Annapolis lists the Eastport Yacht Club Lights Parade for Saturday, Dec. 12, 2026, and says details will be shared when they are available. It does list viewing spots: the Annapolis city front, Spa Creek Bridge, the ends of downtown streets that meet the water, and pocket parks in Eastport and Murray Hill."
 sources:
@@ -103,7 +103,7 @@ assets:
     note: "Source: Newport Beach Christmas Boat Parade, Winterfest Boat Parade, San Diego Bay Parade of Lights, Argosy Cruises, Los Angeles County Department of Beaches and Harbors, Visit Annapolis, read Nov. 9, 2026."
 ---
 
-**Boat parades in 2026 begin with Seattle's Parade of Boats on Friday, Dec. 11, and finish with Newport Beach, California, which runs Wednesday, Dec. 16, through Sunday, Dec. 20**, according to the organizers' own pages. Newport Beach's Christmas Boat Parade starts at about 6:30 p.m. Pacific Time (PT) each night, or 9:30 p.m. ET.
+**Boat parades in 2026 begin with Seattle's Parade of Boats tomorrow, Friday, Dec. 11, and finish with Newport Beach, California, which runs Wednesday, Dec. 16, through Sunday, Dec. 20**, according to the organizers' own pages. Newport Beach's Christmas Boat Parade starts at about 6:30 p.m. Pacific Time (PT) each night, or 9:30 p.m. ET.
 
 The table puts six harbor parades in date order with each local start time, our Eastern Time (ET) conversion and where to watch from shore. Where an organizer has not posted a detail, the table says so. A [printable boat parade checklist](#printable) is at the end. Parades on land are in our [Christmas parades 2026 story](/news/christmas-parades-2026-us-cities-dates-times-routes/).
 
@@ -111,7 +111,7 @@ The table puts six harbor parades in date order with each local start time, our 
 
 | Date | City and event | Local start | ET start | Where to watch from shore |
 |---|---|---|---|---|
-| Fri., Dec. 11 | Seattle, Argosy Christmas Ship Festival Parade of Boats | 8:00 p.m. PT (departs Lake Union Park) | 11:00 p.m. ET | Evanston Plaza in Fremont, about 8:20 p.m. to 9:10 p.m. PT |
+| Fri., Dec. 11 (tomorrow) | Seattle, Argosy Christmas Ship Festival Parade of Boats | 8:00 p.m. PT (departs Lake Union Park) | 11:00 p.m. ET | Evanston Plaza in Fremont, about 8:20 p.m. to 9:10 p.m. PT |
 | Sat., Dec. 12 | Fort Lauderdale, Seminole Hard Rock Winterfest Boat Parade | 6:00 p.m. ET | 6:00 p.m. ET | Ticketed Parade Viewing Area; parade ends 8:30 p.m. ET |
 | Sat., Dec. 12 | Marina del Rey Holiday Boat Parade | 6:00 p.m. to 8:00 p.m. PT | 9:00 p.m. to 11:00 p.m. ET | Burton Chace Park; carolers 4:00 p.m. to 6:00 p.m. PT |
 | Sat., Dec. 12 | Annapolis, Eastport Yacht Club Lights Parade | Not yet announced | Not yet announced | Annapolis city front, Spa Creek Bridge, downtown street ends at the water, pocket parks in Eastport and Murray Hill |
@@ -132,7 +132,7 @@ The 56th Annual San Diego Bay Parade of Lights is on Dec. 13 and Dec. 20, 2026, 
 
 ## Seattle Christmas Ship Festival: shore stops and Dec. 11
 
-Argosy Cruises lists the 2026 season from Nov. 27 to Dec. 23. The Parade of Boats on Friday, Dec. 11 departs Lake Union Park at 8:00 p.m., with onshore viewing at Evanston Plaza in Fremont at about 8:20 p.m. to 9:10 p.m. The schedule also lists public onshore stops, such as Alki Beach on Friday, Nov. 27 at about 8:35 p.m. to 8:55 p.m. and Boxcar Park on Sunday, Nov. 29 at about 4:10 p.m. to 4:30 p.m. The page does not say whether shore viewing is free.
+Argosy Cruises lists the 2026 season from Nov. 27 to Dec. 23. The Parade of Boats tomorrow, Friday, Dec. 11, departs Lake Union Park at 8:00 p.m., with onshore viewing at Evanston Plaza in Fremont at about 8:20 p.m. to 9:10 p.m. The schedule also listed public onshore stops, such as Alki Beach on Friday, Nov. 27 at about 8:35 p.m. to 8:55 p.m. and Boxcar Park on Sunday, Nov. 29 at about 4:10 p.m. to 4:30 p.m.; both have passed. The page does not say whether shore viewing is free.
 
 ## Fort Lauderdale, Marina del Rey and Annapolis on Dec. 12
 
