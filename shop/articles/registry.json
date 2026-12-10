@@ -176,7 +176,6 @@
   "products": [
    71,
    118,
-   194,
    214,
    231,
    235,
@@ -197,7 +196,8 @@
    938,
    953,
    1247,
-   1815
+   1815,
+   3204
   ],
   "h2": [
    "Which planner gift suits which planner lover",
@@ -229,33 +229,33 @@
   "published_at": "2026-11-09T08:40:00.000000Z",
   "enabled": true,
   "pillar": true,
-  "price_checked": "2026-11-13",
+  "price_checked": "2026-12-10",
   "refresh_by": null,
   "prices": {
-   "71": 12.64,
+   "71": 10.44,
    "118": 33.5,
-   "194": 47.6,
-   "214": 27.99,
+   "214": 29.99,
    "231": 29.99,
    "235": 10.29,
-   "237": 22.98,
-   "246": 9.49,
+   "237": 29.99,
+   "246": 12.89,
    "250": 14.95,
    "258": 12.54,
    "281": 40.99,
-   "282": 7.99,
-   "296": 8.49,
-   "301": 11.99,
+   "282": 5.99,
+   "296": 11.19,
+   "301": 14.99,
    "307": 11.95,
-   "463": 12.85,
-   "567": 16.79,
-   "616": 6.64,
+   "463": 13.01,
+   "567": 23.99,
+   "616": 11.99,
    "642": 15.99,
    "902": 7.99,
-   "938": 7.58,
-   "953": 14.99,
-   "1247": 6.39,
-   "1815": 7.19
+   "938": 9.98,
+   "953": 16.99,
+   "1247": 9.99,
+   "1815": 8.99,
+   "3204": 35.12
   }
  },
  {
@@ -4129,8 +4129,8 @@
    718,
    750,
    781,
+   1068,
    1070,
-   1080,
    1083,
    1685,
    2420
@@ -4140,7 +4140,7 @@
    "Best value: CAGIE Floral Lined Journal, 320 pages of 100 gsm paper",
    "Plain and roomy: Lined A5 Black Journal, 320 pages with 6 index pages",
    "Loose-leaf option: VANRA A5 6-Ring Binder, refillable college-ruled pages",
-   "Largest page: B5 Blue Journal, 304 pages at 7.6 by 10 inches",
+   "Largest page: Lined Hardcover Journal, 192 pages at 8.5 by 11 inches",
    "Ready to give: Luxury Notebook and Pen Gift Set, A5 with spare refill",
    "Heaviest paper: ThoughtSpace Leather Journal, 115 gsm lined pages",
    "Personalized pick: Birth Flower Leather Journal, engraved with her name",
@@ -4159,8 +4159,19 @@
   "image": "https://images.pexels.com/photos/20729443/pexels-photo-20729443.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   "published_at": "2026-11-27T12:00:00.000000Z",
   "enabled": true,
-  "price_checked": "2026-11-10",
-  "refresh_by": null
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
+  "prices": {
+   "718": 24.0,
+   "750": 29.95,
+   "781": 26.95,
+   "1068": 18.99,
+   "1070": 9.99,
+   "1083": 8.54,
+   "1685": 12.98,
+   "2420": 22.99
+  }
  },
  {
   "slug": "gratitude-journals-for-men",
@@ -4606,20 +4617,20 @@
   "products": [
    274,
    290,
-   292,
    294,
    298,
    938,
-   956,
-   1427
+   1427,
+   10521,
+   10532
   ],
   "h2": [
    "How we picked these large-print wall calendars",
    "Jumbo Print Wall Calendar 2027: the biggest type, 14.7 by 23.2 inches open",
-   "Boho 24 by 36 Academic Calendar: the largest sheet to read at a distance",
+   "Wall Calendar 140gsm: ruled blocks and a notes column, 11.5 by 14.5 inches",
    "AT-A-GLANCE Academic Desk Pad: large monthly blocks at 21.75 by 17 inches",
    "Dry Erase Wall Calendar 2027: a reusable 48 by 24 inch surface",
-   "Black 18-Month Wall Calendar: the longest run, July 2026 to December 2027",
+   "SUNEE 18-Month Wall Calendar: October 2026 to March 2028",
    "14-Month Grid Calendar: 120 gsm paper, November 2026 to December 2027",
    "GuassLee 20 by 30 inch Calendar: January 2027 to June 2028",
    "Great Big Grid 17-Month Planner: multi-country holidays and moon phases",
@@ -4638,16 +4649,18 @@
   "image": "https://images.unsplash.com/photo-1606327054476-256fc9690fe2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5NTExMTl8MHwxfHNlYXJjaHwxfHxsYXJnZSUyMHdhbGwlMjBjYWxlbmRhcnxlbnwxfDB8fHwxNzk0NDY5MjA0fDA&ixlib=rb-4.1.0&q=85",
   "published_at": "2026-12-02T12:00:00.000000Z",
   "enabled": true,
-  "price_checked": "2026-11-10",
+  "pillar": false,
+  "price_checked": "2026-12-10",
   "refresh_by": null,
   "prices": {
    "274": 13.99,
-   "290": 25.99,
-   "292": 7.99,
-   "294": 7.99,
+   "290": 28.99,
+   "294": 5.99,
    "298": 11.79,
    "938": 9.98,
-   "1427": 17.99
+   "1427": 17.99,
+   "10521": 7.11,
+   "10532": 6.99
   }
  },
  {
@@ -4879,23 +4892,23 @@
   "primary_query": "academic planner for high school students",
   "cluster": "academic-high-school",
   "products": [
-   124,
    128,
    129,
-   137,
    200,
    742,
    1869,
    2279,
-   2918
+   2676,
+   2918,
+   3101
   ],
   "h2": [
    "How we picked these academic planners",
    "Compact A5 hardcover: the BEZEND dot-grid planner",
-   "Biggest page for assignments: the 9 by 11 student planner",
+   "Full-page spreads for assignments: the Blue Sky 8.5 by 11 planner",
    "Start any time of year: the undated Smart Academic planner",
    "Compact with study tips: the ZICOTO checkered planner",
-   "Weekday-only spreads: the green 11 by 9 student planner",
+   "Month at a glance: the Sugar Paper hardcover planner",
    "Built for class periods: the green teacher planner",
    "A later start month: the Sweetzer and Orange planner",
    "A cover a reluctant planner will carry: the gaming student planner",
@@ -4913,17 +4926,19 @@
   "image": "https://images.pexels.com/photos/5905434/pexels-photo-5905434.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   "published_at": "2026-11-29T07:00:00.000000Z",
   "enabled": true,
-  "price_checked": "2026-11-11",
+  "pillar": false,
+  "price_checked": "2026-12-10",
   "refresh_by": null,
   "prices": {
-   "124": 8.99,
    "128": 7.99,
    "129": 9.99,
    "200": 9.99,
-   "742": 4.24,
+   "742": 5.99,
    "1869": 7.99,
    "2279": 20.95,
-   "2918": 12.16
+   "2676": 14.0,
+   "2918": 12.16,
+   "3101": 9.99
   }
  },
  {
@@ -5236,9 +5251,9 @@
   "products": [
    1874,
    3349,
-   3356,
    3366,
    3368,
+   3387,
    3446,
    3589
   ],
@@ -5251,7 +5266,7 @@
    "Do square cards need extra postage?",
    "When should cards go to military addresses?",
    "Cards and supplies for a 2026 Christmas card mailing",
-   "Below list price on three of these items",
+   "Below list price on one of these items",
    "How we built this 2026 mailing timeline, and the sources"
   ],
   "related": [
@@ -5263,14 +5278,14 @@
   "published_at": "2026-11-13T06:18:08.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-13",
+  "price_checked": "2026-12-10",
   "refresh_by": "2026-12-01",
   "prices": {
-   "1874": 12.99,
-   "3349": 6.95,
-   "3356": 13.33,
+   "1874": 13.99,
+   "3349": 6.75,
    "3366": 12.27,
-   "3368": 3.73,
+   "3368": 6.99,
+   "3387": 5.99,
    "3446": 15.99,
    "3589": 9.99
   }
@@ -5371,10 +5386,10 @@
   "products": [
    3346,
    3352,
-   3356,
    3361,
    3362,
-   3363
+   3363,
+   3383
   ],
   "h2": [
    "How many Christmas cards come in a box?",
@@ -5391,15 +5406,15 @@
   "published_at": "2026-11-13T06:18:47.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-13",
+  "price_checked": "2026-12-10",
   "refresh_by": "2026-12-01",
   "prices": {
-   "3346": 6.99,
-   "3352": 9.99,
-   "3356": 12.83,
+   "3346": 11.99,
+   "3352": 12.99,
    "3361": 16.99,
-   "3362": 12.46,
-   "3363": 9.99
+   "3362": 12.27,
+   "3363": 9.34,
+   "3383": 12.08
   }
  },
  {
@@ -10056,19 +10071,19 @@
    9905,
    9912,
    9917,
-   9920,
    9922,
    9924,
-   9925
+   9925,
+   11412
   ],
   "h2": [
    "How we picked these 2027 quarter-hour appointment books",
-   "The lowest-priced books: Forvencer and the Artfan column layout",
+   "Two different page shapes: Forvencer and the Artfan column layout",
    "Spiral flexible-cover books: Twig and Petal and the blue 8.5 by 10.5 in",
    "A4 room to write: the EMSHOI 8.5 by 11.2 in",
    "One column per day: the offwhite 8.5 by 11 in book",
    "Faux leather and rose gold: the MaaIbok spiral book",
-   "Seven printed days a week: the two SUNEE books",
+   "Seven printed days a week: SUNEE and SKYDUE",
    "A short 8 a.m. to 8 p.m. day: the Dunwell book",
    "Do these 2027 books open on a Friday?",
    "How many 15-minute rows does a booking day need?"
@@ -10081,19 +10096,19 @@
   "published_at": "2026-11-28T19:14:22.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-28",
+  "price_checked": "2026-12-10",
   "refresh_by": "2026-12-28",
   "prices": {
-   "1651": 9.49,
-   "2502": 12.79,
-   "9890": 7.59,
-   "9905": 9.99,
+   "1651": 13.99,
+   "2502": 15.99,
+   "9890": 12.99,
+   "9905": 13.99,
    "9912": 9.99,
-   "9917": 7.69,
-   "9920": 15.99,
-   "9922": 7.99,
-   "9924": 9.48,
-   "9925": 15.95
+   "9917": 12.79,
+   "9922": 9.99,
+   "9924": 12.99,
+   "9925": 15.95,
+   "11412": 15.98
   }
  },
  {
@@ -11248,7 +11263,7 @@
   "cluster": "gifts-by-recipient",
   "products": [
    11190,
-   11195,
+   11219,
    11235,
    11237,
    11247,
@@ -11284,16 +11299,16 @@
   "published_at": "2026-12-06T11:53:22.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-06",
+  "price_checked": "2026-12-10",
   "refresh_by": "2026-12-13",
   "prices": {
    "11190": 65.99,
-   "11195": 34.99,
+   "11219": 67.19,
    "11235": 22.49,
    "11237": 99.99,
-   "11247": 24.98,
+   "11247": 19.99,
    "11267": 69.99,
-   "11280": 15.19,
+   "11280": 13.99,
    "11291": 68.99,
    "11303": 18.99,
    "11316": 15.95,
