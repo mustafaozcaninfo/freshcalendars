@@ -50,7 +50,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/april-calendars.html"
     label: "April 2027 printable calendar"
-related: [la-county-property-tax-due-dates-2026-27-december-10, kentucky-property-tax-2026-face-amount-december-31-penalty-dates, tax-calendar-2027-irs-deadlines]
+related: [la-county-property-tax-due-dates-2026-27-december-10, california-property-tax-december-10-2026-by-county, tax-calendar-2027-irs-deadlines]
 draft: false
 downloads:
   - group: "Alameda County Property Tax 2026-27 Payment Checklist printables"
