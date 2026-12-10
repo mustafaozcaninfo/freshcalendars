@@ -446,44 +446,48 @@
  },
  {
   "slug": "christmas-gifts-for-teachers-stationery",
-  "type": "legacy",
+  "id": 11,
+  "title": "Christmas Gifts for Teachers: Stationery by Cost per Week",
+  "type": "gift",
   "primary_query": "christmas gifts for teachers: stationery picks by cost per week",
   "cluster": "christmas-gifts-for-teachers-stationery",
-  "id": 11,
-  "title": "Christmas Gifts for Teachers: Stationery Picks by Cost per Week",
-  "enabled": true,
-  "published_at": "2026-11-10T06:30:00.000000Z",
   "products": [
    69,
    71,
    201,
    244,
    657,
-   1086,
+   1089,
    1195,
    1402,
    2802
   ],
   "h2": [
-   "How the nine picks were chosen",
-   "Why a December planner gift should be undated",
-   "Planners for a teacher's desk",
-   "Pens and highlighters teachers use for marking",
-   "Small add-ons: sticky notes and planner tabs",
-   "Where to find the matching printables and guides"
+   "How we chose these nine gifts",
+   "Should a teacher planner gift be dated or undated?",
+   "Which planner suits a teacher's desk?",
+   "Which pens and highlighters suit a teacher who marks papers?",
+   "Is a small add-on a good teacher gift?",
+   "What should you check before buying a teacher gift?"
   ],
+  "related": [],
+  "image": "existing",
+  "published_at": "2026-11-10T06:30:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": "2026-12-24",
   "prices": {
    "69": 11.59,
-   "71": 11.49,
+   "71": 10.44,
    "201": 29.95,
-   "244": 18.99,
+   "244": 24.29,
    "657": 10.89,
-   "1086": 8.99,
-   "1195": 11.0,
+   "1089": 5.99,
+   "1195": 13.22,
    "1402": 9.99,
    "2802": 32.95
-  },
-  "price_checked": "2026-11-13"
+  }
  },
  {
   "slug": "gifts-for-writers-journals-and-pens",
@@ -858,7 +862,8 @@
    "For the desk that needs a talking point: the 3D Earth calendar",
    "Can a page-a-day calendar also be a planner?",
    "Which one suits a gift under the tree on Friday, December 25, 2026?"
-  ]
+  ],
+  "image": "existing"
  },
  {
   "slug": "best-leather-journals",
@@ -1245,43 +1250,49 @@
  },
  {
   "slug": "wall-calendars-under-15",
-  "type": "legacy",
-  "primary_query": "2027 wall calendars under $15: 10 compared by price per month",
-  "cluster": "wall-calendars-under-15",
   "id": 31,
   "title": "2027 Wall Calendars Under $15: 10 Compared by Price per Month",
-  "enabled": true,
-  "published_at": "2026-11-16T07:00:00.000000Z",
+  "type": "price",
+  "primary_query": "2027 wall calendars under $15: 10 compared by price per month",
+  "cluster": "wall-calendars-under-15",
   "products": [
    274,
    291,
-   292,
    300,
    938,
    945,
    946,
    950,
    955,
+   957,
    1425
   ],
   "h2": [
-   "How the ten wall calendars were priced and sorted",
-   "Calendars that run past December 2027",
-   "Pocket calendars for bills, tickets and cards",
-   "Family, big-print and academic wall calendars",
-   "When to buy, and what to do with a gap"
+   "How we chose these wall calendars under $15",
+   "Which wall calendar under $15 gives the most months for the money?",
+   "Which of these wall calendars have pockets?",
+   "Which wall calendars under $15 are large?",
+   "Is there a magnetic family wall calendar under $15?",
+   "What do you give up under $15?",
+   "Is there a free calendar to fill a gap before 2027?"
   ],
+  "related": [],
+  "image": "existing",
+  "published_at": "2026-11-16T07:00:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": "2026-12-24",
   "prices": {
-   "274": 13.99,
-   "291": 7.99,
-   "292": 7.99,
-   "300": 7.99,
-   "938": 7.58,
-   "945": 7.29,
-   "946": 11.99,
-   "950": 7.99,
-   "955": 7.64,
-   "1425": 9.79
+   "291": 11.99,
+   "300": 12.69,
+   "938": 9.98,
+   "945": 6.69,
+   "946": 14.99,
+   "950": 9.99,
+   "955": 7.99,
+   "957": 7.99,
+   "1425": 9.99
   }
  },
  {
@@ -2080,30 +2091,45 @@
  },
  {
   "slug": "hobonichi-alternatives",
-  "type": "legacy",
+  "id": 49,
+  "title": "Hobonichi Alternatives: 7 Planners and Notebooks by Size and Cost",
+  "type": "alternatives",
   "primary_query": "hobonichi alternatives: 7 a6 to a5 options compared by size and cost",
   "cluster": "hobonichi-alternatives",
-  "id": 49,
-  "title": "Hobonichi Alternatives: 7 A6 to A5 Options Compared by Size and Cost",
-  "enabled": true,
-  "published_at": "2026-11-19T14:30:00.000000Z",
   "products": [
    135,
-   194,
    208,
    460,
    463,
    829,
-   840
+   840,
+   1832
   ],
   "h2": [
-   "What the Hobonichi Techo Original is known for",
-   "For the A6 pocket size: two small notebooks",
-   "For a planned page every day: Smart Planner Pro and Day Designer",
-   "For an undated week with dot-grid pages: bloom daily planners",
-   "For one line a day across five years: two journals compared",
-   "When the original is still the right buy"
-  ]
+   "What does the Hobonichi Techo Original offer?",
+   "How we chose these Hobonichi alternatives",
+   "Which Hobonichi alternative is closest to A6 size?",
+   "Is there a Hobonichi alternative with a page for every day?",
+   "Which Hobonichi alternative has dot-grid pages?",
+   "What if I want one line a day for five years?",
+   "Can a notebook and a printed calendar replace a dated Hobonichi page?",
+   "When is the original still the right buy?"
+  ],
+  "related": [],
+  "image": "existing",
+  "published_at": "2026-11-19T14:30:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": "2026-12-24",
+  "prices": {
+   "135": 24.95,
+   "208": 8.99,
+   "460": 18.99,
+   "463": 13.01,
+   "840": 6.99,
+   "1832": 47.6
+  }
  },
  {
   "slug": "passion-planner-alternatives",
@@ -2642,7 +2668,8 @@
    "Pockets and dry erase: when a calendar does more than a grid",
    "Picks by answer",
    "Test the plan on paper before buying"
-  ]
+  ],
+  "image": "existing"
  },
  {
   "slug": "vertical-vs-horizontal-weekly-planner-layout",
@@ -2900,73 +2927,91 @@
  },
  {
   "slug": "erin-condren-planner-alternatives",
-  "type": "legacy",
-  "primary_query": "erin condren planner alternatives: 7 picks by size and layout",
-  "cluster": "erin-condren-planner-alternatives",
   "id": 71,
   "title": "Erin Condren Planner Alternatives: 7 Picks by Size and Layout",
-  "enabled": true,
-  "published_at": "2026-11-19T17:00:00.000000Z",
+  "type": "alternatives",
+  "primary_query": "erin condren planner alternatives: 7 picks by size and layout",
+  "cluster": "erin-condren-planner-alternatives",
   "products": [
    112,
-   194,
    196,
    279,
    281,
    282,
+   1832,
    2918
   ],
   "h2": [
-   "How the seven alternatives were picked",
-   "Horizontal weekly pages: GoGirl Planner PRO",
-   "An hourly day page: Day Designer",
-   "Rings and refills: the Fan&Ran leather binder",
-   "Dated A5-class weeklies: Traceform and Amoroud",
-   "Undated pages, 120 gsm: Ricco Bello",
-   "A school-year planner with tabs: BEZEND",
-   "What each alternative costs per month",
-   "Does 80 lb paper equal 100 gsm?",
-   "When an Erin Condren planner is still worth buying"
+   "How we chose these Erin Condren alternatives",
+   "Which Erin Condren alternative has horizontal weekly pages?",
+   "Which planner has an hourly day page?",
+   "Is there a ring-binder planner with refills?",
+   "Which dated weekly planners start in January?",
+   "Can an undated planner replace a dated one?",
+   "Which alternative fits a July to June school year?",
+   "Which Erin Condren alternative costs least per month?",
+   "Which of these planners state a paper weight?",
+   "When is an Erin Condren planner still worth a look?"
   ],
+  "related": [],
+  "image": "existing",
+  "published_at": "2026-11-19T17:00:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": "2026-12-24",
   "prices": {
    "112": 17.5,
-   "194": 47.6,
-   "196": 9.99,
+   "196": 12.99,
    "279": 19.99,
    "281": 40.99,
-   "282": 6.99,
+   "282": 5.49,
+   "1832": 47.6,
    "2918": 12.16
   }
  },
  {
   "slug": "how-to-time-block-in-a-planner",
-  "type": "legacy",
-  "primary_query": "how to time block in a planner: a worked 13-hour day, 5 layouts",
-  "cluster": "how-to-time-block-in-a-planner",
   "id": 72,
   "title": "How to Time Block in a Planner: A Worked 13-Hour Day, 5 Layouts",
-  "enabled": true,
-  "published_at": "2026-11-22T07:00:00.000000Z",
+  "type": "howto",
+  "primary_query": "how to time block in a planner: a worked 13-hour day, 5 layouts",
+  "cluster": "how-to-time-block-in-a-planner",
   "products": [
-   194,
    208,
    1052,
    1064,
-   1659
+   1659,
+   1832
   ],
   "h2": [
-   "Step 1: Write the fixed commitments first",
-   "Step 2: Give each task a length, then round up",
-   "Step 3: Place the hard work in your clearest hours",
-   "Step 4: Leave a buffer after each long block",
-   "Step 5: Move, do not delete, what you did not finish",
-   "Which planner pages already have the time slots",
-   "A weekday grid with printed hours: MINPPEN",
-   "Half-hour rows for short tasks: the 30-minute appointment book",
-   "One day per sheet: the Time Blocks notepad",
-   "Undated daily pages: Smart Planner Pro and Day Designer",
-   "Can I time block with a weekly planner I already own?"
-  ]
+   "How do you time block a day in a planner?",
+   "How long should a time block be?",
+   "Which planner prints time slots for time blocking?",
+   "A weekday grid with printed hours: MINPPEN 2027 Hourly Planner",
+   "Half-hour rows for short tasks: the 2027 Appointment Book",
+   "One day per sheet: the Time Blocks Daily Planner Notepad",
+   "Undated daily pages: Smart Planner Pro",
+   "A dated academic year: Day Designer 2026-2027",
+   "Should a time blocking planner be dated or undated?",
+   "What if a task runs over its block?",
+   "Can I time block with a weekly planner I already own?",
+   "How we chose"
+  ],
+  "related": [],
+  "image": "existing",
+  "published_at": "2026-11-22T07:00:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": "2026-12-24",
+  "prices": {
+   "208": 8.99,
+   "1052": 9.99,
+   "1064": 17.09,
+   "1659": 7.79,
+   "1832": 47.6
+  }
  },
  {
   "slug": "journaling-pens-under-10",
@@ -3244,7 +3289,8 @@
    "1074": 17.59,
    "1080": 15.99,
    "1647": 9.49
-  }
+  },
+  "image": "existing"
  },
  {
   "slug": "best-refillable-journals",
@@ -3882,26 +3928,40 @@
  },
  {
   "slug": "day-designer-academic-planner-review",
-  "type": "legacy",
+  "id": 94,
+  "title": "Day Designer Academic Planner Review: Capri, 2026-2027",
+  "type": "review",
   "primary_query": "day designer academic planner review: july 2026 to june 2027",
   "cluster": "day-designer-academic-planner-review",
-  "id": 94,
-  "title": "Day Designer Academic Planner Review: July 2026 to June 2027",
-  "enabled": true,
-  "published_at": "2026-11-25T16:30:00.000000Z",
   "products": [
    6,
    135,
-   194,
-   208
+   208,
+   1832
   ],
   "h2": [
-   "What the Day Designer listing promises",
-   "Price per month across the listed year",
-   "Where the listing goes quiet",
+   "Which planner fits what you want?",
+   "How do the four planners compare?",
+   "What is in the Day Designer academic planner?",
+   "Is the Day Designer academic planner worth it next to undated ones?",
    "Can you start a July planner late?",
-   "Three undated planners for other needs"
-  ]
+   "Which undated planner fits a start on any date?",
+   "What does the Day Designer listing leave out?",
+   "How we chose these planners"
+  ],
+  "related": [],
+  "image": "existing",
+  "published_at": "2026-11-25T16:30:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": "2026-12-24",
+  "prices": {
+   "6": 20.29,
+   "135": 24.95,
+   "208": 8.99,
+   "1832": 47.6
+  }
  },
  {
   "slug": "vivid-scribbles-dotted-journal-review",
