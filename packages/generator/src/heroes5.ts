@@ -890,6 +890,11 @@ export const PUZZLE_HEROES: [string, string, string, string, string, string, str
   ["nyt-strands-hints-answers-december-21-2026-1023", "strands", "#0f2f3a", "#86efac", "Strands #1023 · Mon., Dec. 21, 2026", "Strands hints today", "Spangram and theme-word hints first, answers at the end.", "nyt-strands-december-21-a"],
   ["nyt-pips-hints-answers-december-21-2026", "pips", "#1e293b", "#a5f3fc", "Pips · Mon., Dec. 21, 2026", "Pips hints today", "Hints for Easy, Medium and Hard, placements at the end.", "nyt-pips-december-21-a"],
   ["nyt-spelling-bee-hints-answers-december-21-2026", "bee", "#1c1917", "#fdba74", "Spelling Bee · Mon., Dec. 21, 2026", "Spelling Bee hints", "Hint grid and two-letter list first, the word list at the end.", "nyt-bee-december-21-a"],
+  ["wordle-hint-answer-today-december-22-2026-2012", "wordle", "#121213", "#86efac", "Wordle #2012 · Tue., Dec. 22, 2026", "Wordle hints today", "Clues from gentle to strong, the answer only at the end.", "wordle-december-22-a"],
+  ["nyt-connections-hints-answers-december-22-2026-1290", "connections", "#1e1a3a", "#fdba74", "Connections #1290 · Tue., Dec. 22, 2026", "Connections hints", "Two hints for every group first, answers only at the end.", "nyt-connections-december-22-a"],
+  ["nyt-strands-hints-answers-december-22-2026-1024", "strands", "#0f2f3a", "#a5f3fc", "Strands #1024 · Tue., Dec. 22, 2026", "Strands hints today", "Spangram and theme-word hints first, answers at the end.", "nyt-strands-december-22-a"],
+  ["nyt-pips-hints-answers-december-22-2026", "pips", "#1e293b", "#f9a8d4", "Pips · Tue., Dec. 22, 2026", "Pips hints today", "Hints for Easy, Medium and Hard, placements at the end.", "nyt-pips-december-22-a"],
+  ["nyt-spelling-bee-hints-answers-december-22-2026", "bee", "#1c1917", "#86efac", "Spelling Bee · Tue., Dec. 22, 2026", "Spelling Bee hints", "Hint grid and two-letter list first, the word list at the end.", "nyt-bee-december-22-a"],
 ];
 
 export async function buildHeroes5(only?: string): Promise<void> {
