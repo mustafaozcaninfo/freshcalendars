@@ -274,3 +274,5 @@ Newest at the bottom. Each scheduled routine adds a few lines here (shop/ROUTINE
 
 ## 2026-12-10 managing session (21:55 UTC): alternatives track added to Routine 3 (the owner's order)
 - ROUTINES.md, Routine 3 step 5: one refresh a day of an existing alternatives guide (Hobonichi first), new alternatives guides for brands checked in Google autocomplete, read weekly by Routine 5. Inside the four guides a day, no extra session. Next run first: the Hobonichi refresh; the LEGO advent guide has no LEGO product left (lane G2's open point) and is the morning check's first repair.
+
+- Dec. 10, 22:20 UTC, manager: read Search Console, Bing and ChatGPT landings together (ROUTINES.md, "The three channels read together"). Changed: `bing-priority.txt` rewritten (1,548 unsent paths, no advent; dry run shows categories first), 1,387 unsent advent products added to `bing-skip.txt` until Sept. 1, 2027. Not done: the heavy-sleepers guide fix (Routine 3, tomorrow).
