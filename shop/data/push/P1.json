@@ -4,7 +4,7 @@
  "cells": [
   {
    "cat": "horse-calendars",
-   "status": "in work",
+   "status": "live",
    "want": 45,
    "min_price": 10,
    "per_brand": 4,
@@ -23,11 +23,13 @@
     "subtitle": "2027 calendars with horses, compared by size, months covered, grid and paper from each listing.",
     "meta_title": "Horse Calendars for 2027"
    },
-   "cid": 295
+   "cid": 295,
+   "live": "2026-12-10",
+   "products": 23
   },
   {
    "cat": "bird-calendars",
-   "status": "in work",
+   "status": "live",
    "want": 45,
    "min_price": 10,
    "per_brand": 4,
@@ -46,7 +48,9 @@
     "subtitle": "2027 calendars with birds, compared by size, months covered, grid and paper from each listing.",
     "meta_title": "Bird Calendars for 2027"
    },
-   "cid": 296
+   "cid": 296,
+   "live": "2026-12-10",
+   "products": 32
   },
   {
    "cat": "lighthouse-calendars",
@@ -71,7 +75,7 @@
   },
   {
    "cat": "beach-and-ocean-calendars",
-   "status": "in work",
+   "status": "live",
    "want": 45,
    "min_price": 10,
    "per_brand": 4,
@@ -90,7 +94,9 @@
     "subtitle": "2027 calendars with beaches, coasts and the ocean, compared by size, months covered, grid and paper from each listing.",
     "meta_title": "Beach and Ocean Calendars for 2027"
    },
-   "cid": 299
+   "cid": 299,
+   "live": "2026-12-10",
+   "products": 44
   },
   {
    "cat": "flower-and-botanical-calendars",
