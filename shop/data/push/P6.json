@@ -4,7 +4,7 @@
  "cells": [
   {
    "cat": "weekly-desk-planner-pads",
-   "status": "batch 1: writers",
+   "status": "dropped: folded into weekly-planners, 9 pages",
    "want": 35,
    "min_price": 10,
    "per_brand": 3,
@@ -23,11 +23,13 @@
     "subtitle": "Weekly planner pads for a desk, compared by sheet count, size and layout from each listing.",
     "meta_title": "Weekly Desk Planner Pads"
    },
-   "cid": 307
+   "cid": 307,
+   "live": "2026-12-10",
+   "products": 9
   },
   {
    "cat": "planners-with-stickers",
-   "status": "batch 1: writers",
+   "status": "live",
    "want": 35,
    "min_price": 12,
    "per_brand": 3,
@@ -46,7 +48,9 @@
     "subtitle": "2027 planners that come with stickers, compared by sticker count, layout and page size from each listing.",
     "meta_title": "Planners With Stickers for 2027"
    },
-   "cid": 308
+   "cid": 308,
+   "live": "2026-12-10",
+   "products": 22
   },
   {
    "cat": "planners-for-men",
@@ -72,7 +76,7 @@
   },
   {
    "cat": "leather-cover-planners",
-   "status": "batch 1: writers",
+   "status": "live",
    "want": 35,
    "min_price": 12,
    "per_brand": 3,
@@ -91,7 +95,9 @@
     "subtitle": "2027 planners with a leather or faux leather cover, compared by material stated, layout and page size from each listing.",
     "meta_title": "Leather Cover Planners for 2027"
    },
-   "cid": 311
+   "cid": 311,
+   "live": "2026-12-10",
+   "products": 21
   },
   {
    "cat": "nurse-planners",
@@ -139,7 +145,7 @@
   },
   {
    "cat": "student-planners-2027",
-   "status": "batch 2: picked",
+   "status": "live",
    "want": 35,
    "min_price": 12,
    "per_brand": 3,
@@ -158,12 +164,14 @@
     "subtitle": "Student planners for 2027, compared by dates covered, layout and page size from each listing.",
     "meta_title": "Student Planners for 2027"
    },
-   "cid": 321
+   "cid": 321,
+   "live": "2026-12-10",
+   "products": 23
   },
   {
    "cat": "pocket-planners",
    "cid": 277,
-   "status": "batch 2: picked",
+   "status": "live",
    "want": 35,
    "min_price": 12,
    "per_brand": 3,
@@ -175,7 +183,9 @@
     "2027 pocket weekly planner 3.5 x 6",
     "2027 small purse planner"
    ],
-   "note": "Top-up of an existing category: no mkcat, no move. Stop at 60 live in the category."
+   "note": "Top-up of an existing category: no mkcat, no move. Stop at 60 live in the category.",
+   "live": "2026-12-10",
+   "products": 24
   },
   {
    "cat": "budget-planners",

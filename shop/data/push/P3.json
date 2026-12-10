@@ -4,7 +4,7 @@
  "cells": [
   {
    "cat": "mini-wall-calendars",
-   "status": "writing",
+   "status": "applied, 8 pages of the batch to retry (429), category not yet enabled",
    "want": 45,
    "min_price": 10,
    "per_brand": 4,
@@ -27,7 +27,7 @@
   },
   {
    "cat": "desk-pad-calendars",
-   "status": "writing",
+   "status": "applied, 8 pages of the batch to retry (429), category not yet enabled",
    "want": 45,
    "min_price": 10,
    "per_brand": 4,
@@ -50,7 +50,7 @@
   },
   {
    "cat": "desk-easel-calendars",
-   "status": "writing",
+   "status": "applied, 8 pages of the batch to retry (429), category not yet enabled",
    "want": 45,
    "min_price": 10,
    "per_brand": 4,
@@ -73,7 +73,7 @@
   },
   {
    "cat": "magnetic-fridge-calendars",
-   "status": "writing",
+   "status": "applied, 8 pages of the batch to retry (429), category not yet enabled",
    "want": 45,
    "min_price": 10,
    "per_brand": 4,
@@ -96,7 +96,7 @@
   },
   {
    "cat": "three-month-wall-calendars",
-   "status": "writing",
+   "status": "applying",
    "want": 30,
    "min_price": 10,
    "per_brand": 4,
@@ -119,7 +119,7 @@
   },
   {
    "cat": "coloring-calendars",
-   "status": "writing",
+   "status": "applying",
    "want": 30,
    "min_price": 10,
    "per_brand": 4,
@@ -142,7 +142,7 @@
   },
   {
    "cat": "recipe-and-food-calendars",
-   "status": "writing",
+   "status": "applying",
    "want": 30,
    "min_price": 10,
    "per_brand": 4,

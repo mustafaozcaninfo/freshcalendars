@@ -4,7 +4,7 @@
  "cells": [
   {
    "cat": "music-and-band-calendars",
-   "status": "in work",
+   "status": "live",
    "want": 45,
    "min_price": 10,
    "per_brand": 4,
@@ -23,11 +23,13 @@
     "subtitle": "2027 calendars with one band, singer or music style, officially licensed, compared by size, months covered, grid and paper from each listing.",
     "meta_title": "Music and Band Calendars for 2027"
    },
-   "cid": 310
+   "cid": 310,
+   "live": "2026-12-10",
+   "products": 15
   },
   {
    "cat": "movie-and-tv-calendars",
-   "status": "in work",
+   "status": "live",
    "want": 45,
    "min_price": 10,
    "per_brand": 4,
@@ -46,7 +48,9 @@
     "subtitle": "2027 calendars with one film or television series, officially licensed, compared by size, months covered, grid and paper from each listing.",
     "meta_title": "Movie and TV Calendars for 2027"
    },
-   "cid": 312
+   "cid": 312,
+   "live": "2026-12-10",
+   "products": 19
   },
   {
    "cat": "anime-calendars",
@@ -72,7 +76,7 @@
   },
   {
    "cat": "quote-calendars",
-   "status": "in work",
+   "status": "live",
    "want": 45,
    "min_price": 10,
    "per_brand": 4,
@@ -91,11 +95,13 @@
     "subtitle": "2027 calendars with a quotation for each month or day (no religious or wellness promise), compared by size, months covered, grid and paper from each listing.",
     "meta_title": "Quote Calendars for 2027"
    },
-   "cid": 314
+   "cid": 314,
+   "live": "2026-12-10",
+   "products": 16
   },
   {
    "cat": "sports-team-calendars",
-   "status": "open",
+   "status": "in work",
    "want": 45,
    "min_price": 10,
    "per_brand": 4,
@@ -114,11 +120,12 @@
     "parent_id": 18,
     "subtitle": "2027 calendars with one MLB, NBA, NHL or college team, officially licensed, compared by size, months covered, grid and paper from each listing.",
     "meta_title": "MLB, NBA and NHL Team Calendars for 2027"
-   }
+   },
+   "cid": 324
   },
   {
    "cat": "new-year-countdown-clocks",
-   "status": "open",
+   "status": "dropped: 10 countdown clocks or countdown calendars not already in the shop (42 of the results were); the other results were party supplies and yearly wall calendars",
    "want": 30,
    "min_price": 10,
    "per_brand": 4,
@@ -141,7 +148,7 @@
   },
   {
    "cat": "willow-creek-press-calendars",
-   "status": "open",
+   "status": "in work",
    "want": 40,
    "min_price": 10,
    "per_brand": 60,
@@ -160,11 +167,12 @@
     "subtitle": "2027 calendars with any subject, made by Willow Creek Press, compared by size, months covered, grid and paper from each listing.",
     "meta_title": "Willow Creek Press Calendars for 2027"
    },
-   "test": "wave-3"
+   "test": "wave-3",
+   "cid": 325
   },
   {
    "cat": "lang-calendars",
-   "status": "open",
+   "status": "in work",
    "want": 40,
    "min_price": 10,
    "per_brand": 60,
@@ -183,11 +191,12 @@
     "subtitle": "2027 calendars with any subject, made by Lang, compared by size, months covered, grid and paper from each listing.",
     "meta_title": "Lang Calendars for 2027"
    },
-   "test": "wave-3"
+   "test": "wave-3",
+   "cid": 326
   },
   {
    "cat": "16-month-wall-calendars",
-   "status": "open",
+   "status": "in work",
    "want": 45,
    "min_price": 10,
    "per_brand": 4,
@@ -204,7 +213,8 @@
     "parent_id": 18,
     "subtitle": "2027 calendars with any subject, covering 16 months (September 2026 to December 2027), compared by size, months covered, grid and paper from each listing.",
     "meta_title": "16-Month Wall Calendars for 2027"
-   }
+   },
+   "cid": 327
   }
  ]
 }

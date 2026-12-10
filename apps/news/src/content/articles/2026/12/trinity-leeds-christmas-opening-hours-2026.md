@@ -96,7 +96,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [white-rose-leeds-christmas-opening-hours-2026, meadowhall-christmas-opening-hours-2026-boxing-day, metrocentre-christmas-opening-hours-2026]
+related: [white-rose-leeds-christmas-opening-hours-2026, victoria-leeds-christmas-opening-hours-2026, meadowhall-christmas-opening-hours-2026-boxing-day]
 downloads:
   - group: "Trinity Leeds Christmas Hours 2026-27 printables"
     title: "Trinity Leeds Christmas Hours 2026-27"

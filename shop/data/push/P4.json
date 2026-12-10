@@ -5,7 +5,7 @@
   {
    "cat": "cat-calendars",
    "cid": 145,
-   "status": "open",
+   "status": "live",
    "want": 25,
    "min_price": 10,
    "per_brand": 4,
@@ -17,12 +17,14 @@
     "2027 kittens calendar",
     "2027 cat daily desk calendar"
    ],
-   "note": "Top-up of an existing category: no mkcat, no move. Stop at 60 live in the category."
+   "note": "Top-up of an existing category: no mkcat, no move. Stop at 60 live in the category.",
+   "live": "2026-12-10",
+   "products": 19
   },
   {
    "cat": "dog-calendars",
    "cid": 144,
-   "status": "open",
+   "status": "live",
    "want": 25,
    "min_price": 10,
    "per_brand": 4,
@@ -35,12 +37,14 @@
     "2027 golden retriever labrador calendar",
     "2027 dog breed calendar dachshund corgi"
    ],
-   "note": "Top-up of an existing category: no mkcat, no move. Stop at 60 live in the category."
+   "note": "Top-up of an existing category: no mkcat, no move. Stop at 60 live in the category.",
+   "live": "2026-12-10",
+   "products": 22
   },
   {
    "cat": "nature-and-national-park-calendars",
    "cid": 146,
-   "status": "open",
+   "status": "live",
    "want": 25,
    "min_price": 10,
    "per_brand": 4,
@@ -52,12 +56,14 @@
     "2027 nature landscape calendar",
     "2027 mountains waterfalls calendar"
    ],
-   "note": "Top-up of an existing category: no mkcat, no move. Stop at 60 live in the category."
+   "note": "Top-up of an existing category: no mkcat, no move. Stop at 60 live in the category.",
+   "live": "2026-12-10",
+   "products": 15
   },
   {
    "cat": "funny-calendars",
    "cid": 148,
-   "status": "open",
+   "status": "live",
    "want": 25,
    "min_price": 10,
    "per_brand": 4,
@@ -69,12 +75,14 @@
     "2027 humor cartoon calendar",
     "2027 funny daily desk calendar"
    ],
-   "note": "Top-up of an existing category: no mkcat, no move. Stop at 60 live in the category."
+   "note": "Top-up of an existing category: no mkcat, no move. Stop at 60 live in the category.",
+   "live": "2026-12-10",
+   "products": 14
   },
   {
    "cat": "art-calendars",
    "cid": 147,
-   "status": "open",
+   "status": "live",
    "want": 25,
    "min_price": 10,
    "per_brand": 4,
@@ -86,7 +94,9 @@
     "2027 monet van gogh calendar",
     "2027 watercolor illustrated calendar"
    ],
-   "note": "Top-up of an existing category: no mkcat, no move. Stop at 60 live in the category."
+   "note": "Top-up of an existing category: no mkcat, no move. Stop at 60 live in the category.",
+   "live": "2026-12-10",
+   "products": 16
   },
   {
    "cat": "car-and-truck-calendars",
@@ -107,7 +117,7 @@
   },
   {
    "cat": "at-a-glance-planners",
-   "status": "open",
+   "status": "live",
    "want": 35,
    "min_price": 12,
    "per_brand": 40,
@@ -127,11 +137,13 @@
     "meta_title": "AT-A-GLANCE Planners for 2027"
    },
    "test": "wave-3",
-   "cid": 322
+   "cid": 322,
+   "live": "2026-12-10",
+   "products": 31
   },
   {
    "cat": "blue-sky-planners",
-   "status": "open",
+   "status": "live",
    "want": 35,
    "min_price": 12,
    "per_brand": 40,
@@ -151,7 +163,9 @@
     "meta_title": "Blue Sky Planners for 2027"
    },
    "test": "wave-3",
-   "cid": 323
+   "cid": 323,
+   "live": "2026-12-10",
+   "products": 27
   },
   {
    "cat": "floral-planners",
