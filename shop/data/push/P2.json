@@ -4,7 +4,7 @@
  "cells": [
   {
    "cat": "farm-and-tractor-calendars",
-   "status": "writing",
+   "status": "live",
    "want": 45,
    "min_price": 10,
    "per_brand": 4,
@@ -23,11 +23,12 @@
     "subtitle": "2027 calendars with farms, barns, cows and tractors, compared by size, months covered, grid and paper from each listing.",
     "meta_title": "Farm and Tractor Calendars for 2027"
    },
-   "cid": 298
+   "cid": 298,
+   "live": "2026-12-10"
   },
   {
    "cat": "wildlife-calendars",
-   "status": "writing",
+   "status": "live",
    "want": 45,
    "min_price": 10,
    "per_brand": 4,
@@ -46,11 +47,12 @@
     "subtitle": "2027 calendars with wild animals (wolves, bears, big cats, deer), compared by size, months covered, grid and paper from each listing.",
     "meta_title": "Wildlife Calendars for 2027"
    },
-   "cid": 300
+   "cid": 300,
+   "live": "2026-12-10"
   },
   {
    "cat": "train-calendars",
-   "status": "writing",
+   "status": "live",
    "want": 30,
    "min_price": 10,
    "per_brand": 4,
@@ -68,11 +70,12 @@
     "subtitle": "2027 calendars with trains and railroads, compared by size, months covered, grid and paper from each listing.",
     "meta_title": "Train Calendars for 2027"
    },
-   "cid": 301
+   "cid": 301,
+   "live": "2026-12-10"
   },
   {
    "cat": "aircraft-calendars",
-   "status": "writing",
+   "status": "live",
    "want": 30,
    "min_price": 10,
    "per_brand": 4,
@@ -90,7 +93,8 @@
     "subtitle": "2027 calendars with aircraft and aviation, compared by size, months covered, grid and paper from each listing.",
     "meta_title": "Aircraft Calendars for 2027"
    },
-   "cid": 302
+   "cid": 302,
+   "live": "2026-12-10"
   },
   {
    "cat": "motorcycle-calendars",
