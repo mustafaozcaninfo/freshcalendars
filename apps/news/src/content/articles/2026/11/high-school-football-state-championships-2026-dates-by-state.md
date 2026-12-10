@@ -151,26 +151,28 @@ draft: false
 
 **The University Interscholastic League (UIL) plays the Texas high school football state championships Wednesday to Saturday, Dec. 16-19, 2026, at AT&T Stadium in Arlington, and the Georgia High School Association (GHSA) plays Tuesday and Wednesday, Dec. 15-16, at Mercedes-Benz Stadium.** Michigan's 8-player final on Saturday, Nov. 21 opened the title weekends among the states below, each read on its own association's page on Nov. 6 and rechecked Nov. 14 and Nov. 30. Below: a state-by-state table, the weekends in order and the states that had not posted a date.
 
+Still to play: [Pennsylvania, North Carolina, Louisiana and Virginia, Dec. 10-12](#high-school-football-state-championships-2026-dates-and-stadiums-by-state), [Georgia, Dec. 15-16](/news/ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium/), [Texas, Dec. 16-19](#texas-uil-finals-kickoff-times-at-att-stadium).
+
 ## High school football state championships 2026: dates and stadiums by state
 
 Every row comes from the association's own page. Weekdays are computed from the 2026 calendar. Where a page names no stadium, the table says so.
 
 | State | Association | Final dates | Stadium and city |
 |---|---|---|---|
-| Michigan | Michigan High School Athletic Association (MHSAA) | 11-player: Fri.-Sat., Nov. 27-28 (played); 8-player: Sat., Nov. 21 (played) | Ford Field, Detroit (11-player); Superior Dome, Marquette (8-player) |
-| Indiana | Indiana High School Athletic Association (IHSAA) | Fri.-Sat., Nov. 27-28 (played) | Lucas Oil Stadium, Indianapolis; see our [IHSAA football tournament story](/news/ihsaa-football-tournament-2026-schedule-sectionals-regionals-state-finals/) |
-| Minnesota | Minnesota State High School League (MSHSL) | Fri.-Sat., Nov. 27-28 (Prep Bowl) | U.S. Bank Stadium |
-| New Jersey | New Jersey State Interscholastic Athletic Association (NJSIAA) | Sat. or Sun., Nov. 28 or 29, set by tournament round | MetLife ([kickoff times](/news/njsiaa-football-state-finals-2026-metlife-schedule/)) |
-| Alabama | Alabama High School Athletic Association (AHSAA) | Wed.-Sat., Dec. 2-5 (Super 7 Finals) | Mobile; the page names no stadium |
-| Ohio | Ohio High School Athletic Association (OHSAA) | Thu.-Sat., Dec. 3-5 | Tom Benson Hall of Fame Stadium, Canton; see our [OHSAA football playoffs story](/news/ohsaa-football-playoffs-2026-schedule-regional-dates-state-finals-canton/) |
-| Tennessee | Tennessee Secondary School Athletic Association (TSSAA) | Thu.-Sat., Dec. 3-5 (BlueCross Bowl) | Finley Stadium, Chattanooga |
-| South Carolina | South Carolina High School League (SCHSL) | Fri.-Sat., Dec. 4-5 | South Carolina State University, Orangeburg; see our [SCHSL finals kickoff times](/news/schsl-football-state-championships-2026-sc-state-orangeburg/) |
 | Pennsylvania | Pennsylvania Interscholastic Athletic Association (PIAA) | Thu.-Sat., Dec. 10-12 | Chapman Field, Cumberland Valley High School |
 | North Carolina | North Carolina High School Athletic Association (NCHSAA) | Thu.-Sat., Dec. 10-12 | Kenan Stadium, Chapel Hill; Helen & Leonard Moretz Stadium, Hickory; Barker-Lane Stadium, Buies Creek |
 | Louisiana | [Louisiana High School Athletic Association (LHSAA)](/news/lhsaa-prep-classic-2026-superdome-schedule-kickoff-times/) | Thu.-Sat., Dec. 10-12 (2026 Allstate Sugar Bowl LHSAA Prep Classic) | Caesars Superdome, New Orleans |
 | Virginia | Virginia High School League (VHSL) | Fri.-Sat., Dec. 11-12 | Salem City Stadium (Class 1/2 and 3/4); James Madison University (Class 5/6) |
-| Georgia | Georgia High School Association (GHSA) | Tue.-Wed., Dec. 15-16 | Mercedes-Benz Stadium, Atlanta |
+| [Georgia](/news/ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium/) | Georgia High School Association (GHSA) | Tue.-Wed., Dec. 15-16 | Mercedes-Benz Stadium, Atlanta |
 | Texas | [University Interscholastic League (UIL)](/news/uil-football-state-championships-2026-schedule-att-stadium/) | Wed.-Sat., Dec. 16-19 (classes 1A to 6A) | AT&T Stadium, Arlington |
+| [Michigan](/news/mhsaa-football-finals-2026-ford-field-schedule-kickoff-times/) | Michigan High School Athletic Association (MHSAA) | 11-player: Fri.-Sat., Nov. 27-28 (played); 8-player: Sat., Nov. 21 (played) | Ford Field, Detroit (11-player); Superior Dome, Marquette (8-player) |
+| Indiana | Indiana High School Athletic Association (IHSAA) | Fri.-Sat., Nov. 27-28 (played) | Lucas Oil Stadium, Indianapolis; see our [IHSAA football tournament story](/news/ihsaa-football-tournament-2026-schedule-sectionals-regionals-state-finals/) |
+| [Minnesota](/news/mshsl-prep-bowl-2026-schedule-us-bank-stadium-kickoff-times/) | Minnesota State High School League (MSHSL) | Fri.-Sat., Nov. 27-28 (Prep Bowl, played) | U.S. Bank Stadium |
+| New Jersey | New Jersey State Interscholastic Athletic Association (NJSIAA) | Sat. or Sun., Nov. 28 or 29, set by tournament round (played) | MetLife ([kickoff times](/news/njsiaa-football-state-finals-2026-metlife-schedule/)) |
+| Alabama | Alabama High School Athletic Association (AHSAA) | Wed.-Sat., Dec. 2-5 (Super 7 Finals, played) | Mobile; the page names no stadium |
+| Ohio | Ohio High School Athletic Association (OHSAA) | Thu.-Sat., Dec. 3-5 (played) | Tom Benson Hall of Fame Stadium, Canton; see our [OHSAA football playoffs story](/news/ohsaa-football-playoffs-2026-schedule-regional-dates-state-finals-canton/) |
+| [Tennessee](/news/tssaa-bluecross-bowl-2026-schedule-chattanooga-kickoff-times/) | Tennessee Secondary School Athletic Association (TSSAA) | Thu.-Sat., Dec. 3-5 (BlueCross Bowl, played) | Finley Stadium, Chattanooga |
+| South Carolina | South Carolina High School League (SCHSL) | Fri.-Sat., Dec. 4-5 (played) | South Carolina State University, Orangeburg; see our [SCHSL finals kickoff times](/news/schsl-football-state-championships-2026-sc-state-orangeburg/) |
 
 The MHSAA and IHSAA pages post results for their finals, played Nov. 21 and Nov. 27-28 (MHSAA) and Nov. 27-28 (IHSAA) as read Nov. 30. The MHSAA page lists "Friday and Saturday, November 27 and 28" with no year; those weekdays match 2026. The Indiana dates and venue are from the IHSAA's 2026-27 State Tournament Series page. The Ohio venue is from the OHSAA's 2026 tournament coverage page. The Pennsylvania page, dated Aug. 27, 2026, gives no city for Chapman Field. The LHSAA page lists Central Time (CT) kickoffs: Thursday, Dec. 10 at noon (Division IV Select), 3:30 p.m. (Division IV Non-Select) and 7 p.m. (Division III Non-Select); Friday, Dec. 11 at noon (Division II Select), 3:30 p.m. (Division III Select) and 7 p.m. (Division II Non-Select); Saturday, Dec. 12 at noon (Division I Select) and 3:30 p.m. (Division I Non-Select). The MSHSL schedule lists four championships on Friday, Nov. 27 (10 a.m., 1 p.m., 4 p.m. and 7 p.m.) and three on Saturday, Nov. 28 (10 a.m., 1 p.m. and 4 p.m.). The NJSIAA calendar lists its public-school state finals on "11/28/2026 or 11/29/2026" at MetLife, and the VHSL lists Class 3/4 on Dec. 11 and Class 1/2 on Dec. 12 at Salem City Stadium and Class 5/6 on Dec. 12 at James Madison University, with game times not yet posted. The NCHSAA says it will finalize which class plays at which of its three sites "after the final regional contests."
 
