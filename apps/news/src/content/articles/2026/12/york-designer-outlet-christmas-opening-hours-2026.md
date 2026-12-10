@@ -2,8 +2,8 @@
 title: "York Designer Outlet Christmas Opening Hours 2026: Boxing Day 9am-9pm"
 description: "York Designer Outlet is closed Dec. 25, open 9am-9pm Boxing Day and 9:30am-5pm Jan. 1. Day-by-day table, the eight stores on Sunday hours and a printable."
 type: news
-publishedAt: "2026-12-09T18:44:00-05:00"
-updatedAt: "2026-12-09T18:44:00-05:00"
+publishedAt: "2026-12-09T19:40:00-05:00"
+updatedAt: "2026-12-09T19:40:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["york designer outlet christmas opening hours 2026", "york designer outlet boxing day opening hours", "york designer outlet new years day opening times", "mcarthurglen york christmas eve hours"]

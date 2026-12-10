@@ -2,8 +2,8 @@
 title: "Gyle Christmas Opening Hours 2026: Boxing Day 10am to 6pm"
 description: "The Gyle in Edinburgh is closed Dec. 25 and Jan. 1, open 10am to 6pm Boxing Day. Hours for the centre, four stores and a printable card."
 type: news
-publishedAt: "2026-12-09T18:40:00-05:00"
-updatedAt: "2026-12-09T18:40:00-05:00"
+publishedAt: "2026-12-09T19:40:00-05:00"
+updatedAt: "2026-12-09T19:40:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["gyle christmas opening hours 2026", "gyle shopping centre boxing day opening hours", "gyle new years day opening hours", "is morrisons gyle open on new year's day"]
