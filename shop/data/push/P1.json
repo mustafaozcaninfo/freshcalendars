@@ -160,6 +160,75 @@
     "meta_title": "Space and Astronomy Calendars for 2027"
    },
    "cid": 331
+  },
+  {
+   "cat": "us-state-calendars",
+   "status": "open",
+   "want": 45,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 wall, desk or daily calendars whose subject is one US state or region",
+   "must": "texas|alaska|colorado|california|florida|michigan|maine|montana|arizona|carolina|oregon|vermont|wyoming|new england|minnesota|wisconsin|ohio|virginia|tennessee|utah|washington state|idaho|new mexico|hawaii|new hampshire|kentucky|georgia|pennsylvania|adirondack|cape cod|great lakes|smoky mountains|nebraska|kansas|iowa|dakota|oklahoma|louisiana|missouri|indiana|nevada",
+   "queries": [
+    "2027 state wall calendar texas alaska colorado",
+    "2027 wall calendar california florida michigan maine",
+    "2027 wall calendar montana arizona oregon new england"
+   ],
+   "fallback": "wall-calendars",
+   "added": "lane P1, supply look Dec. 10",
+   "new": {
+    "title": "US State Calendars for 2027",
+    "parent_id": 18,
+    "subtitle": "2027 calendars with one US state or region, compared by size, months covered, grid and paper from each listing.",
+    "meta_title": "US State Calendars for 2027"
+   }
+  },
+  {
+   "cat": "fantasy-and-dragon-calendars",
+   "status": "open",
+   "want": 45,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 wall, desk or daily calendars whose subject is fantasy art: dragons, fairies, unicorns and mythical creatures",
+   "must": "dragon|fantasy|fairy|fairies|unicorn|wizard|gnome|mermaid|myth",
+   "queries": [
+    "2027 fantasy dragon wall calendar",
+    "2027 fairy unicorn mermaid calendar",
+    "2027 gnome wizard fantasy art calendar"
+   ],
+   "fallback": "wall-calendars",
+   "added": "lane P1, supply look Dec. 10",
+   "new": {
+    "title": "Fantasy and Dragon Calendars for 2027",
+    "parent_id": 18,
+    "subtitle": "2027 calendars with fantasy art: dragons, fairies, unicorns and mythical creatures, compared by size, months covered, grid and paper from each listing.",
+    "meta_title": "Fantasy and Dragon Calendars for 2027"
+   }
+  },
+  {
+   "cat": "butterfly-and-insect-calendars",
+   "status": "open",
+   "want": 30,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 wall, desk or daily calendars whose subject is butterflies, bees and other insects",
+   "must": "butterfl|\\bbees?\\b|dragonfl|insect|ladybug|honeybee",
+   "queries": [
+    "2027 butterfly wall calendar",
+    "2027 butterflies calendar monthly",
+    "2027 bee dragonfly calendar"
+   ],
+   "fallback": "wall-calendars",
+   "added": "lane P1, supply look Dec. 10",
+   "new": {
+    "title": "Butterfly Calendars for 2027",
+    "parent_id": 18,
+    "subtitle": "2027 calendars with butterflies, bees and other insects, compared by size, months covered, grid and paper from each listing.",
+    "meta_title": "Butterfly Calendars for 2027"
+   }
   }
  ]
 }
