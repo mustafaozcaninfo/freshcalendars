@@ -3,7 +3,7 @@ title: "United Cup 2027 Groups, Teams and Schedule: Jan. 1-10"
 description: "The United Cup 2027 runs Jan. 1-10: USA, Poland and Italy play in Perth, Australia and Great Britain in Sydney. All six groups and start times in ET."
 type: explainer
 publishedAt: "2026-11-04T06:50:00-05:00"
-updatedAt: "2026-11-16T21:25:00-05:00"
+updatedAt: "2026-12-10T01:19:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["united cup 2027", "united cup schedule 2027", "united cup 2027 dates", "united cup draw 2027"]
@@ -21,14 +21,14 @@ summary:
   - "The fifth United Cup runs Fri., Jan. 1 to Sun., Jan. 10, 2027, in Perth and Sydney, according to unitedcup.com."
   - "Sydney hosts the two semi-finals on Sat., Jan. 9 and the final on Sun., Jan. 10, 2027."
   - "The 18 teams and six groups were announced Nov. 11, 2026: Perth hosts Groups A, C and E, Sydney hosts Groups B, D and F."
-  - "The final starts at 5:30 p.m. Sydney time on Sun., Jan. 10, which is 1:30 a.m. ET that day. Other 2027 session times are not yet announced; the tables convert 2026 times."
+  - "The final starts at 5:30 p.m. Sydney time on Sun., Jan. 10, which is 1:30 a.m. ET that day. Day 1 in Perth starts at 10 a.m. on Jan. 1 (9 p.m. ET Dec. 31); other 2027 session times are not yet announced, so the tables convert 2026 times for those days."
 faq:
   - q: "When is the United Cup 2027?"
     a: "Fri., Jan. 1 to Sun., Jan. 10, 2027, in Perth and Sydney, according to unitedcup.com."
   - q: "When is the United Cup 2027 draw?"
     a: "The groups were announced Nov. 11, 2026, a day before the Nov. 12 release date the overview gave. Perth hosts Group A (Croatia, Kazakhstan, United States), Group C (Canada, Denmark, Italy) and Group E (Germany, Poland, Switzerland). Sydney hosts Group B (Czechia, Greece, Hungary), Group D (Australia, France, Great Britain) and Group F (Argentina, Belgium, Spain)."
   - q: "What time do United Cup matches start in Eastern Time?"
-    a: "The final starts at 5:30 p.m. in Sydney on Jan. 10, which is 1:30 a.m. ET. Other 2027 session times are not yet announced. In 2026, Perth's day session started at 10 a.m. local time, which is 9 p.m. ET the previous day, and the night session at 5 p.m., which is 4 a.m. ET the same day."
+    a: "The final starts at 5:30 p.m. in Sydney on Jan. 10, which is 1:30 a.m. ET. The schedule page posts Day 1 only: Perth, Fri., Jan. 1, starts at 10 a.m., which is 9 p.m. ET on Thu., Dec. 31, and the evening session is not before 5 p.m., which is 4 a.m. ET on Jan. 1. Other 2027 session times are not yet announced. In 2026, Perth's day session started at 10 a.m. local time, which is 9 p.m. ET the previous day, and the night session at 5 p.m., which is 4 a.m. ET the same day."
   - q: "Where is the United Cup 2027 final?"
     a: "In Sydney on Sun., Jan. 10, 2027, from 5:30 p.m. local time, after two semi-finals there on Sat., Jan. 9, according to unitedcup.com and Tennis Australia."
 sources:
@@ -44,6 +44,10 @@ sources:
     url: "https://www.unitedcup.com/en/about/broadcasters"
     publisher: "United Cup (unitedcup.com)"
     date: "2026-11-13"
+  - title: "Schedule | United Cup | Tennis"
+    url: "https://www.unitedcup.com/en/scores/schedule"
+    publisher: "United Cup (unitedcup.com)"
+    date: "2026-12-10"
   - title: "Overview | United Cup | Tennis"
     url: "https://www.unitedcup.com/en/about/overview"
     publisher: "United Cup (unitedcup.com)"
@@ -73,7 +77,7 @@ assets:
     group: united-cup-2027
     title: "United Cup 2027 Schedule by City and Round, Jan. 1-10"
     subtitle: "Perth and Sydney dates from the official overview"
-    note: "Source: unitedcup.com, Overview (checked Nov. 13, 2026). The teams and groups were announced Nov. 11; most 2027 session times are not yet announced."
+    note: "Source: unitedcup.com, Overview (checked Dec. 10, 2026). The teams and groups were announced Nov. 11; only Day 1 (Jan. 1, Perth) times are posted for 2027."
     description: "A one-page schedule marking each United Cup 2027 round in Perth and Sydney, from the Jan. 1 start to the Jan. 10 final."
     alt: "United Cup 2027 schedule by city and round with group stage, quarter-finals, semi-finals and final"
     data:
@@ -89,7 +93,7 @@ assets:
         - { cells: { round: "Semi-finals (two)", city: "Sydney", dates: "Jan. 9" }, src: 1 }
         - { cells: { round: "Final", city: "Sydney", dates: "Jan. 10" }, src: 1 }
       unconfirmed:
-        - { label: "2027 session times except the final", why: "not yet announced; the final starts 5:30 p.m. Sydney time" }
+        - { label: "2027 session times except Day 1 and the final", why: "not yet announced; Day 1 starts 10 a.m. Perth time and the final 5:30 p.m. Sydney time" }
 draft: false
 downloads:
   - group: "United Cup 2027 Schedule by City and Round printables"
@@ -102,7 +106,7 @@ downloads:
     pages: 1
 ---
 
-**The United Cup 2027 will be played from Fri., Jan. 1 to Sun., Jan. 10, 2027, in Perth and Sydney, according to unitedcup.com, the event's official site.** The site calls it the fifth edition. Tennis Australia announced the 18 teams and six groups on Nov. 11, 2026. Only the final's start time, 5:30 p.m. in Sydney, is announced for 2027, so the other times below use 2026 start times and are labeled that way.
+**The United Cup 2027 will be played from Fri., Jan. 1 to Sun., Jan. 10, 2027, in Perth and Sydney, according to unitedcup.com, the event's official site.** The site calls it the fifth edition. Tennis Australia announced the 18 teams and six groups on Nov. 11, 2026. The schedule page, checked Dec. 10, 2026, posts Day 1 in Perth (Jan. 1, from 10 a.m.) and the final is set for 5:30 p.m. in Sydney. The other days below use 2026 start times and are labeled that way.
 
 ## United Cup 2027 schedule by round
 
@@ -138,11 +142,11 @@ Tennis Australia announced the field on Nov. 11, 2026. Its release says Perth ho
 | Sydney | D | Australia, France, Great Britain |
 | Sydney | F | Argentina, Belgium, Spain |
 
-The release names Grand Slam champions Coco Gauff, Linda Nosková and Emma Raducanu in the field, and says 12 of the world's top 20 players are entered. It also says Talia Gibson and Rinky Hijikata lead Australia. Participation is subject to Association of Tennis Professionals (ATP) rules, and players can withdraw. The overview set two later qualification dates, when a top-10 player can qualify a team at the expense of a combined-ranking team: Nov. 16 for the Women's Tennis Association (WTA) and Nov. 23 for the ATP. After the WTA date, the unitedcup.com teams page still lists the same 18 teams (checked Nov. 16); the ATP date is still to come. The unitedcup.com schedule page has not posted match-by-match times.
+The release names Grand Slam champions Coco Gauff, Linda Nosková and Emma Raducanu in the field, and says 12 of the world's top 20 players are entered. It also says Talia Gibson and Rinky Hijikata lead Australia. Participation is subject to Association of Tennis Professionals (ATP) rules, and players can withdraw. The overview set two later qualification dates, when a top-10 player can qualify a team at the expense of a combined-ranking team: Nov. 16 for the Women's Tennis Association (WTA) and Nov. 23 for the ATP. After both dates, the unitedcup.com teams page still lists the same 18 teams (checked Dec. 10, 2026), with no withdrawal shown. The unitedcup.com schedule page posts match-by-match times for Day 1 only (see the time section below).
 
 ## What time do matches start in the U.S. and UK?
 
-For 2026, unitedcup.com said Perth's day session started at 10:00 a.m. and the night session at 5:00 p.m. local time. In Sydney the day session began at 10:30 a.m. and the second session at 5:30 p.m. Tennis Australia has announced one 2027 time, the final, below. The other 2027 times are not yet announced.
+For 2026, unitedcup.com said Perth's day session started at 10:00 a.m. and the night session at 5:00 p.m. local time. In Sydney the day session began at 10:30 a.m. and the second session at 5:30 p.m. For 2027, the schedule page posts Day 1 in Perth and Tennis Australia announced the final's time. The other 2027 times are not yet announced.
 
 In January, Perth is on Australian Western Standard Time (AWST), UTC+8. Sydney is on AEDT, UTC+11. Greenwich Mean Time (GMT) is UTC+0, ET is UTC-5 and Pacific Time (PT) is UTC-8. The table applies the 2026 start times to the first day of each city, Fri., Jan. 1 in Perth and Sat., Jan. 2 in Sydney.
 
@@ -153,6 +157,21 @@ In January, Perth is on Australian Western Standard Time (AWST), UTC+8. Sydney i
 | Sydney, 10:30 a.m. Sat., Jan. 2 | 11:30 p.m. Fri., Jan. 1 | 6:30 p.m. Fri., Jan. 1 | 3:30 p.m. Fri., Jan. 1 |
 | Sydney, 5:30 p.m. Sat., Jan. 2 | 6:30 a.m. Sat., Jan. 2 | 1:30 a.m. Sat., Jan. 2 | 10:30 p.m. Fri., Jan. 1 |
 | Sydney final, 5:30 p.m. Sun., Jan. 10 (2027 time) | 6:30 a.m. Sun., Jan. 10 | 1:30 a.m. Sun., Jan. 10 | 10:30 p.m. Sat., Jan. 9 |
+
+## Day 1 in Perth: Fri., Jan. 1, 2027
+
+The unitedcup.com schedule page lists Day 1 at the Perth venue. The evening session is "Not Before 5:00 pm", so treat 5 p.m. as the earliest start, not a fixed one. Perth is UTC+8, so 10 a.m. Perth is 2 a.m. GMT on Jan. 1 and 5 p.m. Perth is 9 a.m. GMT.
+
+| Order | Match | Perth | ET | PT | UK (GMT) |
+|---|---|---|---|---|---|
+| 1 | Dino Prizmic (Croatia) vs Aleksandr Shevchenko (Kazakhstan) | Starts at 10 a.m. | 9 p.m. Thu., Dec. 31 | 6 p.m. Thu., Dec. 31 | 2 a.m. Fri., Jan. 1 |
+| 2 | Donna Vekic (Croatia) vs Yulia Putintseva (Kazakhstan) | Follows match 1 | Follows match 1 | Follows match 1 | Follows match 1 |
+| 3 | Mixed doubles, Croatia vs Kazakhstan | Follows match 2 | Follows match 2 | Follows match 2 | Follows match 2 |
+| 4 | Maja Chwalinska (Poland) vs Belinda Bencic (Switzerland) | Not before 5 p.m. | 4 a.m. Fri., Jan. 1 | 1 a.m. Fri., Jan. 1 | 9 a.m. Fri., Jan. 1 |
+| 5 | Hubert Hurkacz (Poland) vs Jerome Kym (Switzerland) | Follows match 4 | Follows match 4 | Follows match 4 | Follows match 4 |
+| 6 | Mixed doubles, Poland vs Switzerland | Follows match 5 | Follows match 5 | Follows match 5 | Follows match 5 |
+
+No other day's order of play is posted yet.
 
 A Sydney night session reaches the U.S. East Coast in the small hours. The 2027 final starts at 5:30 p.m. on Sunday, Jan. 10 in Sydney, which is 1:30 a.m. ET on Sunday and 10:30 p.m. PT on Saturday, Jan. 9. Use the [printable weekly calendar](/printable-weekly-calendar.html) to plan overnight viewing.
 
