@@ -2821,13 +2821,11 @@
  },
  {
   "slug": "how-to-organize-a-family-calendar",
+  "id": 63,
+  "title": "How to Organize a Family Calendar: 5 Steps and Which Format Fits",
   "type": "legacy",
   "primary_query": "how to organize a family calendar: 5 steps and which format fits",
   "cluster": "how-to-organize-a-family-calendar",
-  "id": 63,
-  "title": "How to Organize a Family Calendar: 5 Steps and Which Format Fits",
-  "enabled": true,
-  "published_at": "2026-11-22T17:00:00.000000Z",
   "products": [
    274,
    290,
@@ -2849,9 +2847,16 @@
    "What should go on a family calendar first?",
    "How do you keep one family calendar across two households?"
   ],
+  "related": [],
+  "image": null,
+  "published_at": "2026-11-22T17:00:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
    "274": 13.99,
-   "290": 25.99,
+   "290": 29.99,
    "361": 24.69,
    "1451": 52.99,
    "1552": 25.99
@@ -2955,13 +2960,11 @@
  },
  {
   "slug": "dotted-journals-under-15",
+  "id": 66,
+  "title": "Dotted Journals Under $15: 8 Compared by Price per 100 Pages",
   "type": "legacy",
   "primary_query": "dotted journals under $15: 9 compared by price per 100 pages",
   "cluster": "dotted-journals-under-15",
-  "id": 66,
-  "title": "Dotted Journals Under $15: 8 Compared by Price per 100 Pages",
-  "enabled": true,
-  "published_at": "2026-11-23T09:00:00.000000Z",
   "products": [
    142,
    146,
@@ -2982,15 +2985,22 @@
    "Is 100 gsm enough for a dot grid journal?",
    "What the price cap leaves out"
   ],
+  "related": [],
+  "image": null,
+  "published_at": "2026-11-23T09:00:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
    "142": 9.99,
-   "146": 7.89,
-   "153": 11.19,
-   "154": 6.39,
-   "155": 7.09,
+   "146": 9.99,
+   "153": 13.99,
+   "154": 7.19,
+   "155": 8.48,
    "218": 9.99,
    "250": 14.95,
-   "1194": 11.99
+   "1194": 14.99
   }
  },
  {
@@ -3967,13 +3977,11 @@
  },
  {
   "slug": "best-sticky-notes-and-tabs-for-planners",
+  "id": 87,
+  "title": "Best Sticky Notes and Tabs for Planners: 8 Sets by Job and Price",
   "type": "legacy",
   "primary_query": "best sticky notes and tabs for planners: 8 sets by job and price",
   "cluster": "best-sticky-notes-and-tabs-for-planners",
-  "id": 87,
-  "title": "Best Sticky Notes and Tabs for Planners: 8 Sets by Job and Price",
-  "enabled": true,
-  "published_at": "2026-11-24T16:30:00.000000Z",
   "products": [
    578,
    579,
@@ -4001,6 +4009,13 @@
    "Which tabs mark the months in a planner?",
    "Tabs and notes for the planner year that starts Friday, January 1, 2027"
   ],
+  "related": [],
+  "image": null,
+  "published_at": "2026-11-24T16:30:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
    "578": 6.99,
    "579": 7.99,
@@ -4009,7 +4024,7 @@
    "657": 10.89,
    "1381": 5.99,
    "1401": 8.49,
-   "1429": 10.55
+   "1429": 10.33
   }
  },
  {
@@ -6237,11 +6252,12 @@
   "image": "https://images.pexels.com/photos/10443101/pexels-photo-10443101.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   "published_at": "2026-12-02T17:00:00.000000Z",
   "enabled": true,
-  "price_checked": "2026-11-10",
+  "pillar": false,
+  "price_checked": "2026-12-10",
   "refresh_by": null,
   "prices": {
    "457": 12.96,
-   "491": 33.33,
+   "491": 32.7,
    "495": 9.1,
    "556": 23.96,
    "559": 11.99,
@@ -11554,17 +11570,17 @@
   "published_at": "2026-11-21T21:16:25.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-21",
+  "price_checked": "2026-12-10",
   "refresh_by": "2026-12-21",
   "prices": {
-   "4181": 17.15,
+   "4181": 21.99,
    "5801": 15.99,
    "5807": 24.99,
    "5808": 22.99,
-   "5816": 27.27,
+   "5816": 23.99,
    "5819": 7.99,
    "5822": 11.99,
-   "5833": 13.99
+   "5833": 12.99
   }
  },
  {
@@ -11616,7 +11632,7 @@
  {
   "slug": "sunrise-alarm-clocks-under-50",
   "id": 223,
-  "title": "Sunrise Alarm Clocks Under $50: 9 Picks by Price per Sound",
+  "title": "Sunrise Alarm Clocks Under $50: 8 Picks by Price per Sound",
   "type": "price",
   "primary_query": "sunrise alarm clocks under $50",
   "cluster": "sunrise-under-50",
@@ -11624,7 +11640,6 @@
    5204,
    5210,
    5215,
-   5217,
    5229,
    5241,
    5243,
@@ -11634,7 +11649,6 @@
   "h2": [
    "How we picked these sunrise clocks under $50",
    "What the extra money adds under $50",
-   "Which sunrise clock under $50 adds a bed shaker?",
    "Do sunrise alarm clocks under $50 work as a sound machine?",
    "Which sunrise clock under $50 has an app?",
    "What do you give up on a sunrise clock under $50?"
@@ -11647,17 +11661,16 @@
   "published_at": "2026-11-21T21:17:20.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-21",
+  "price_checked": "2026-12-10",
   "refresh_by": "2026-12-21",
   "prices": {
    "5204": 15.99,
    "5210": 32.99,
    "5215": 35.99,
-   "5217": 63.99,
    "5229": 18.53,
    "5241": 26.99,
    "5243": 29.99,
-   "5486": 33.99,
+   "5486": 36.99,
    "10220": 39.98
   }
  },
@@ -11836,15 +11849,15 @@
   "published_at": "2026-11-28T19:12:40.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-08",
+  "price_checked": "2026-12-10",
   "refresh_by": "2027-01-07",
   "prices": {
    "5418": 699.99,
    "6076": 599.99,
-   "9665": 374.99,
+   "9665": 319.99,
    "9675": 368.98,
-   "9686": 413.99,
-   "9938": 569.99,
+   "9686": 399.99,
+   "9938": 539.99,
    "9952": 389.99,
    "9984": 399.98
   }
