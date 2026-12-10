@@ -1,9 +1,9 @@
 ---
 title: "NBA Cup 2026 Schedule: Oct. 30 to Dec. 11 Final in Indianapolis"
-description: "NBA Cup 2026 semifinals are Tue., Dec. 8: Celtics at Hawks, 7 p.m. ET, Spurs at Grizzlies, 9:30 p.m. ET. Final Dec. 11 in Indianapolis, plus a printable."
+description: "NBA Cup 2026 final: Celtics vs. Spurs, Fri., Dec. 11, 8 p.m. ET (7 CT, 6 MT, 5 PT) on Prime Video in Indianapolis, with semifinal scores and a printable."
 type: explainer
 publishedAt: "2026-10-25T20:18:00-04:00"
-updatedAt: "2026-12-07T03:35:00-05:00"
+updatedAt: "2026-12-09T19:31:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["NBA Cup 2026 schedule", "Emirates NBA Cup 2026", "NBA Cup final 2026 date", "NBA Cup Nights"]
@@ -17,10 +17,10 @@ assets:
     slug: nba-cup-2026-schedule
     group: nba-cup-2026
     title: "NBA Cup 2026 Knockout Schedule"
-    subtitle: "Quarterfinal results, semifinals and the Dec. 11 Championship in ET, CT and PT"
+    subtitle: "Quarterfinal and semifinal results and the Dec. 11 Celtics vs. Spurs Championship in ET, CT and PT"
     kit: watch-guide
-    note: "Source: NBA.com, Emirates NBA Cup key dates and schedule (updated Dec. 6, 2026) and NBA.com, Dec. 7, 2026."
-    description: "The Emirates NBA Cup 2026 quarterfinals, semifinals and Dec. 11 Championship in ET, CT and PT, with a pick box for each game."
+    note: "Source: NBA.com, Emirates NBA Cup key dates and schedule (updated Dec. 9, 2026) and NBA.com, Dec. 7, 2026."
+    description: "The Emirates NBA Cup 2026 quarterfinals, semifinals and the Dec. 11 Celtics vs. Spurs Championship in ET, CT and PT, with a pick box for each game."
     alt: "Printable NBA Cup 2026 knockout schedule with quarterfinal matchups, semifinals and the Championship"
     data:
       pick: "Watching?"
@@ -29,9 +29,9 @@ assets:
         - { start: "2026-12-04T21:30-05:00", title: "San Antonio Spurs vs. Dallas Mavericks (quarterfinal)", channel: "Prime Video", airing: live, src: 4, quote: "Dec. 4: San Antonio Spurs vs. Dallas Mavericks (9:30 p.m. ET, Prime Video)" }
         - { start: "2026-12-05T19:30-05:00", title: "Boston Celtics vs. Detroit Pistons (quarterfinal)", channel: "Prime Video", airing: live, src: 4, quote: "Dec. 5: Boston Celtics vs. Detroit Pistons (7:30 p.m. ET, Prime Video)" }
         - { start: "2026-12-05T22:00-05:00", title: "Memphis Grizzlies vs. Portland Trail Blazers (quarterfinal)", channel: "Prime Video", airing: live, src: 4, quote: "Dec. 5: Memphis Grizzlies vs. Portland Trail Blazers (10 p.m. ET, Prime Video)" }
-        - { start: "2026-12-08T19:00-05:00", title: "Boston Celtics at Atlanta Hawks (semifinal)", channel: "Prime Video", airing: live, src: 4, quote: "Dec. 8: Boston Celtics at Atlanta Hawks (7 p.m. ET, Prime Video)" }
-        - { start: "2026-12-08T21:30-05:00", title: "San Antonio Spurs at Memphis Grizzlies (semifinal)", channel: "Prime Video", airing: live, src: 4, quote: "Dec. 8: San Antonio Spurs at Memphis Grizzlies (9:30 p.m. ET, Prime Video)" }
-        - { start: "2026-12-11T20:00-05:00", title: "Emirates NBA Cup Championship, Hinkle Fieldhouse", channel: "Prime Video", airing: live, src: 4, quote: "Dec. 11: Emirates NBA Cup Championship (8 p.m. ET, Prime Video)" }
+        - { start: "2026-12-08T19:00-05:00", title: "Celtics 111, Hawks 97 (semifinal)", channel: "Prime Video", airing: live, src: 4, quote: "Dec. 8: Boston Celtics at Atlanta Hawks (7 p.m. ET, Prime Video)" }
+        - { start: "2026-12-08T21:30-05:00", title: "Spurs 109, Grizzlies 91 (semifinal)", channel: "Prime Video", airing: live, src: 4, quote: "Dec. 8: San Antonio Spurs at Memphis Grizzlies (9:30 p.m. ET, Prime Video)" }
+        - { start: "2026-12-11T20:00-05:00", title: "Celtics vs. Spurs, Emirates NBA Cup Championship, Hinkle Fieldhouse", channel: "Prime Video", airing: live, src: 4, quote: "Dec. 11: Boston Celtics vs. San Antonio Spurs (8 p.m. ET, Prime Video)" }
 hero:
   src: ../../../../assets/news/nba-cup-2026-schedule-dates-group-play-knockouts-final-indianapolis/nba-cup-2026-schedule-dates-group-play-knockouts-final-indianapolis.webp
   alt: "NBA Cup 2026 final at Hinkle Fieldhouse: the arched roof and empty court of the historic Indianapolis arena"
@@ -45,13 +45,13 @@ hero:
 summary:
   - "The Emirates NBA Cup 2026 begins Fri., Oct. 30 and ends Fri., Dec. 11 with the Championship at Hinkle Fieldhouse in Indianapolis, according to NBA.com."
   - "Group Play has seven dates: Fridays Oct. 30, Nov. 6, 13, 20 and 27, plus Tue., Nov. 24 and Wed., Nov. 25."
-  - "The quarterfinals are done: Hawks 107, 76ers 98 and Spurs 129, Mavericks 122 on Fri., Dec. 4, then Celtics 117, Pistons 103 and Grizzlies 102, Trail Blazers 88 on Sat., Dec. 5."
-  - "The semifinals are Tue., Dec. 8 on Prime Video: Celtics at Hawks at 7 p.m. ET and Spurs at Grizzlies at 9:30 p.m. ET. The Championship is Fri., Dec. 11 at 8 p.m. ET at Hinkle Fieldhouse."
+  - "Semifinals, Tue., Dec. 8: Celtics 111, Hawks 97 and Spurs 109, Grizzlies 91. Quarterfinals, Dec. 4 and 5: Hawks, Spurs, Celtics and Grizzlies won, according to NBA.com."
+  - "The Championship is Boston Celtics vs. San Antonio Spurs on Fri., Dec. 11 at 8 p.m. ET (7 CT, 6 MT, 5 PT) on Prime Video at Hinkle Fieldhouse, according to NBA.com."
 faq:
   - q: "When does the NBA Cup 2026 start?"
     a: "Group Play begins on Fri., Oct. 30, 2026, according to NBA.com."
   - q: "When is the NBA Cup final in 2026?"
-    a: "The Emirates NBA Cup 2026 Championship is on Fri., Dec. 11, at Hinkle Fieldhouse in Indianapolis, according to NBA.com."
+    a: "The Emirates NBA Cup 2026 Championship is Boston Celtics vs. San Antonio Spurs on Fri., Dec. 11, at Hinkle Fieldhouse in Indianapolis, according to NBA.com."
   - q: "What are Cup Nights?"
     a: "NBA Communications describes Cup Nights as 60 games on every Friday from Oct. 30 through Nov. 27."
   - q: "Which network shows the NBA Cup knockout games?"
@@ -59,7 +59,7 @@ faq:
   - q: "What time are the NBA Cup quarterfinals?"
     a: "NBA.com lists 76ers vs. Hawks at 7 p.m. ET and Spurs vs. Mavericks at 9:30 p.m. ET on Fri., Dec. 4, then Celtics vs. Pistons at 7:30 p.m. ET and Grizzlies vs. Trail Blazers at 10 p.m. ET on Sat., Dec. 5, all on Prime Video."
   - q: "What time are the NBA Cup semifinals and final?"
-    a: "On Tue., Dec. 8, Boston plays at Atlanta at 7 p.m. ET (6 p.m. CT, 4 p.m. PT) and San Antonio plays at Memphis at 9:30 p.m. ET (8:30 p.m. CT, 6:30 p.m. PT), both on Prime Video. The Championship is Fri., Dec. 11 at 8 p.m. ET (7 p.m. CT, 5 p.m. PT) at Hinkle Fieldhouse."
+    a: "On Tue., Dec. 8, Boston beat Atlanta 111-97 (7 p.m. ET game) and San Antonio beat Memphis 109-91 (9:30 p.m. ET game), according to NBA.com. The Championship is Boston vs. San Antonio on Fri., Dec. 11 at 8 p.m. ET (7 p.m. CT, 6 p.m. MT, 5 p.m. PT) on Prime Video at Hinkle Fieldhouse."
   - q: "Who won the NBA Cup quarterfinals?"
     a: "Atlanta beat Philadelphia 107-98 and San Antonio beat Dallas 129-122 on Fri., Dec. 4. Boston beat Detroit 117-103 and Memphis beat Portland 102-88 on Sat., Dec. 5, according to NBA.com."
   - q: "Where are the NBA Cup quarterfinals played?"
@@ -79,7 +79,7 @@ sources:
   - title: "Emirates NBA Cup: Key dates and schedule"
     url: "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule"
     publisher: "NBA.com"
-    date: "2026-12-06"
+    date: "2026-12-09"
   - title: "NBA Cup semifinal matchups set: Celtics vs. Hawks and Spurs vs. Grizzlies"
     url: "https://www.nba.com/news/nba-cup-semifinals-set-celtics-hawks-spurs-grizzlies"
     publisher: "NBA.com"
@@ -108,7 +108,7 @@ related: [golden-state-warriors-schedule-november-2026-game-times-tv-nba-cup-pri
 downloads:
   - group: "NBA Cup 2026 Knockout Schedule printables"
     title: "NBA Cup 2026 Knockout Schedule"
-    description: "The Emirates NBA Cup 2026 quarterfinals, semifinals and Dec. 11 Championship in ET, CT and PT, with a pick box for each game."
+    description: "The Emirates NBA Cup 2026 quarterfinals, semifinals and the Dec. 11 Celtics vs. Spurs Championship in ET, CT and PT, with a pick box for each game."
     preview: ../../../../assets/news/nba-cup-2026/nba-cup-2026-schedule.png
     alt: "Printable NBA Cup 2026 knockout schedule with quarterfinal matchups, semifinals and the Championship"
     pdf: "/news/downloads/nba-cup-2026/nba-cup-2026-schedule.pdf"
@@ -117,11 +117,11 @@ downloads:
 draft: false
 ---
 
-**The Emirates NBA Cup 2026 begins on Fri., Oct. 30 and concludes on Fri., Dec. 11 with the Championship at Hinkle Fieldhouse in Indianapolis, according to the National Basketball Association (NBA).** NBA.com says the competition "begins on Oct. 30 and concludes Dec. 11 with the Emirates NBA Cup 2026 Championship." Opening night is a Prime Video doubleheader: the New York Knicks at the Philadelphia 76ers at 7:30 p.m. Eastern Time (ET) and the Los Angeles Lakers at the Golden State Warriors at 10 p.m. ET.
+**The Emirates NBA Cup 2026 Championship is Boston Celtics vs. San Antonio Spurs on Fri., Dec. 11 at 8 p.m. Eastern Time (ET), which is 7 p.m. CT, 6 p.m. MT and 5 p.m. PT, on Prime Video at Hinkle Fieldhouse in Indianapolis, according to NBA.com.** The competition began on Fri., Oct. 30. NBA.com says the competition "begins on Oct. 30 and concludes Dec. 11 with the Emirates NBA Cup 2026 Championship." Opening night was a Prime Video doubleheader: the New York Knicks at the Philadelphia 76ers at 7:30 p.m. ET and the Los Angeles Lakers at the Golden State Warriors at 10 p.m. ET.
 
 ## NBA Cup 2026 quarterfinal schedule and matchups
 
-NBA.com's key-dates page, updated Dec. 6, 2026, lists the four quarterfinals, all on Prime Video, and the results are in. Matchups are worded as NBA.com lists them, and the first-named team is not necessarily the host. Per the NBA's Cup 101 rules, the team with the best Group Play record in each pairing hosts the wild card team.
+NBA.com's key-dates page, updated Dec. 9, 2026, lists the four quarterfinals, all on Prime Video, and the results are in. Matchups are worded as NBA.com lists them, and the first-named team is not necessarily the host. Per the NBA's Cup 101 rules, the team with the best Group Play record in each pairing hosts the wild card team.
 
 | Date | Matchup | Host | ET | CT | PT |
 |---|---|---|---|---|---|
@@ -134,22 +134,22 @@ The quarterfinal winners, per NBA.com on Dec. 7, 2026: Atlanta beat Philadelphia
 
 ## NBA Cup 2026 semifinal times and matchups
 
-Both semifinals are on Tuesday, Dec. 8 on Prime Video, according to NBA.com. Atlanta hosts Boston and Memphis hosts San Antonio.
+Both semifinals were played on Tuesday, Dec. 8 on Prime Video, according to NBA.com. Atlanta hosted Boston and Memphis hosted San Antonio.
 
-| Matchup | City hosting | ET | CT | PT |
-|---|---|---|---|---|
-| Boston Celtics at Atlanta Hawks | Atlanta | 7 p.m. | 6 p.m. | 4 p.m. |
-| San Antonio Spurs at Memphis Grizzlies | Memphis | 9:30 p.m. | 8:30 p.m. | 6:30 p.m. |
+| Matchup | City hosting | Score | ET | CT | PT |
+|---|---|---|---|---|---|
+| Boston Celtics at Atlanta Hawks | Atlanta | Celtics 111, Hawks 97 | 7 p.m. | 6 p.m. | 4 p.m. |
+| San Antonio Spurs at Memphis Grizzlies | Memphis | Spurs 109, Grizzlies 91 | 9:30 p.m. | 8:30 p.m. | 6:30 p.m. |
 
-The winners advance to the Championship. The Championship is Friday, Dec. 11 at 8 p.m. ET (7 p.m. CT, 5 p.m. PT) at Hinkle Fieldhouse, and it does not count in regular-season records.
+The winners, Boston and San Antonio, meet in the Championship on Friday, Dec. 11 at 8 p.m. ET (7 p.m. CT, 6 p.m. MT, 5 p.m. PT) on Prime Video at Hinkle Fieldhouse. It does not count in regular-season records.
 
-Quarterfinal losers in each conference play each other in a regular-season game on Dec. 7, 9 or 10, per Cup 101; the date is not yet set.
+Per Cup 101, quarterfinal losers in each conference play each other in a regular-season game on Dec. 7, 9 or 10. The sources we used do not list those games.
 
 Every round has a dated row below, with its weekday and the network facts the league has confirmed. A one-page printable of the same dates is further down.
 
 ## What are the NBA Cup 2026 dates?
 
-NBA.com lists Group Play on Oct. 30 and on Nov. 6, 13, 20, 24, 25 and 27. The Quarterfinals are Dec. 4 and 5, the semifinals are Dec. 8, and the Championship is on Friday, Dec. 11. The weekdays below are our own calculation from those dates.
+NBA.com lists Group Play on Oct. 30 and on Nov. 6, 13, 20, 24, 25 and 27. The Quarterfinals are Dec. 4 and 5, the semifinals were Dec. 8, and the Championship is on Friday, Dec. 11. The weekdays below are our own calculation from those dates.
 
 | Round | Date | Weekday | What the NBA says |
 |---|---|---|---|
@@ -161,8 +161,8 @@ NBA.com lists Group Play on Oct. 30 and on Nov. 6, 13, 20, 24, 25 and 27. The Qu
 | Group Play | Nov. 25 | Wednesday | Three Group Play games, the day before Thanksgiving |
 | Group Play | Nov. 27 | Friday | A Cup Night; last Group Play date |
 | Quarterfinals | Dec. 4 and 5 | Friday and Saturday | Four games on Prime Video; Hawks, Spurs, Celtics and Grizzlies won |
-| Semifinals | Dec. 8 | Tuesday | Celtics at Hawks, 7 p.m. ET; Spurs at Grizzlies, 9:30 p.m. ET; on Prime Video |
-| Championship | Dec. 11 | Friday | 8 p.m. ET; Hinkle Fieldhouse, Indianapolis; on Prime Video |
+| Semifinals | Dec. 8 | Tuesday | Celtics 111, Hawks 97; Spurs 109, Grizzlies 91; on Prime Video |
+| Championship | Dec. 11 | Friday | Celtics vs. Spurs, 8 p.m. ET (7 CT, 6 MT, 5 PT); Hinkle Fieldhouse, Indianapolis; on Prime Video |
 
 ## What are Cup Nights?
 
@@ -195,6 +195,6 @@ Other Group Play games air on local and regional channels and NBA League Pass. C
 
 ## Is there a printable NBA Cup 2026 schedule?
 
-Yes. The one-page timeline lists the dates from Oct. 30 to Dec. 11, with weekdays, the quarterfinal results and the semifinal and Championship times. Pin it beside the [November 2026 printable calendar](/november-calendars.html) and the [December 2026 printable calendar](/december-calendars.html) to see where the Cup falls among other plans.
+Yes. The one-page timeline lists the dates from Oct. 30 to Dec. 11, with weekdays, the quarterfinal and semifinal results and the Celtics vs. Spurs Championship time. Pin it beside the [November 2026 printable calendar](/november-calendars.html) and the [December 2026 printable calendar](/december-calendars.html) to see where the Cup falls among other plans.
 
 If you follow other sports this fall, the [Monday Night Football schedule](/news/monday-night-football-tonight-cowboys-eagles-mnf-schedule-2026/) lists the Monday games through Jan. 4, 2027, and the [World Series 2026 schedule](/news/world-series-2026-schedule-game-times-tv-channel/) has the baseball dates. The [College Football Playoff rankings schedule](/news/college-football-playoff-rankings-2026-schedule-dates-times/) covers the college season.
