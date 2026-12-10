@@ -24,7 +24,8 @@
     "meta_title": "Farm and Tractor Calendars for 2027"
    },
    "cid": 298,
-   "live": "2026-12-10"
+   "live": "2026-12-10",
+   "products": 35
   },
   {
    "cat": "wildlife-calendars",
@@ -48,7 +49,8 @@
     "meta_title": "Wildlife Calendars for 2027"
    },
    "cid": 300,
-   "live": "2026-12-10"
+   "live": "2026-12-10",
+   "products": 29
   },
   {
    "cat": "train-calendars",
@@ -71,7 +73,8 @@
     "meta_title": "Train Calendars for 2027"
    },
    "cid": 301,
-   "live": "2026-12-10"
+   "live": "2026-12-10",
+   "products": 16
   },
   {
    "cat": "aircraft-calendars",
@@ -94,7 +97,8 @@
     "meta_title": "Aircraft Calendars for 2027"
    },
    "cid": 302,
-   "live": "2026-12-10"
+   "live": "2026-12-10",
+   "products": 16
   },
   {
    "cat": "motorcycle-calendars",
@@ -119,7 +123,7 @@
   },
   {
    "cat": "vintage-and-retro-calendars",
-   "status": "writing",
+   "status": "live",
    "want": 45,
    "min_price": 10,
    "per_brand": 4,
@@ -138,7 +142,9 @@
     "subtitle": "2027 calendars with vintage posters, retro art and nostalgia, compared by size, months covered, grid and paper from each listing.",
     "meta_title": "Vintage and Retro Calendars for 2027"
    },
-   "cid": 316
+   "cid": 316,
+   "live": "2026-12-10",
+   "products": 24
   },
   {
    "cat": "golf-calendars",
@@ -164,7 +170,7 @@
   },
   {
    "cat": "fishing-and-hunting-calendars",
-   "status": "writing",
+   "status": "live",
    "want": 30,
    "min_price": 10,
    "per_brand": 4,
@@ -183,7 +189,9 @@
     "subtitle": "2027 calendars with fishing, hunting and the outdoors, compared by size, months covered, grid and paper from each listing.",
     "meta_title": "Fishing and Hunting Calendars for 2027"
    },
-   "cid": 318
+   "cid": 318,
+   "live": "2026-12-10",
+   "products": 18
   }
  ]
 }
