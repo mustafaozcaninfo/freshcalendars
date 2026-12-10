@@ -97,7 +97,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/new-years-eve/"
     label: "When is New Year's Eve?"
-related: [meadowhall-christmas-opening-hours-2026-boxing-day, uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, trinity-leeds-christmas-opening-hours-2026]
+related: [meadowhall-christmas-opening-hours-2026-boxing-day, york-designer-outlet-christmas-opening-hours-2026, trinity-leeds-christmas-opening-hours-2026]
 downloads:
   - group: "White Rose Leeds Christmas Hours 2026-27 printables"
     title: "White Rose Leeds Christmas Hours 2026-27"
