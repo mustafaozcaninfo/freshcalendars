@@ -242,7 +242,7 @@
    "250": 14.95,
    "258": 12.54,
    "281": 40.99,
-   "282": 5.99,
+   "282": 5.49,
    "296": 11.19,
    "301": 14.99,
    "307": 11.95,
@@ -255,7 +255,7 @@
    "953": 16.99,
    "1247": 9.99,
    "1815": 8.99,
-   "3204": 35.12
+   "3204": 34.99
   }
  },
  {
@@ -634,13 +634,11 @@
  },
  {
   "slug": "travel-journal-gifts-for-travelers",
+  "id": 14,
+  "title": "Travel Journal Gifts for Travelers: 8 Picks by Size and Pages",
   "type": "legacy",
   "primary_query": "travel journal gifts for travelers: 10 picks by size and pages",
   "cluster": "travel-journal-gifts-for-travelers",
-  "id": 14,
-  "title": "Travel Journal Gifts for Travelers: 8 Picks by Size and Pages",
-  "enabled": true,
-  "published_at": "2026-11-10T08:10:00.000000Z",
   "products": [
    256,
    840,
@@ -659,16 +657,23 @@
    "When to order a travel journal gift",
    "Related buying guides"
   ],
+  "related": [],
+  "image": null,
+  "published_at": "2026-11-10T08:10:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
-   "256": 19.1,
+   "256": 19.99,
    "840": 6.99,
    "871": 32.98,
-   "874": 16.39,
+   "874": 19.99,
    "875": 28.04,
    "879": 15.95,
-   "881": 9.95
-  },
-  "price_checked": "2026-11-13"
+   "881": 9.95,
+   "3110": 11.99
+  }
  },
  {
   "slug": "baby-memory-book-gifts-for-new-parents",
@@ -1032,13 +1037,11 @@
  },
  {
   "slug": "best-journal-gift-sets",
+  "id": 22,
+  "title": "Best Journal Gift Sets: What Each Box Holds, Item by Item",
   "type": "legacy",
   "primary_query": "best journal gift sets: what each box holds, item by item",
   "cluster": "best-journal-gift-sets",
-  "id": 22,
-  "title": "Best Journal Gift Sets: What Each Box Holds, Item by Item",
-  "enabled": true,
-  "published_at": "2026-11-14T07:00:00.000000Z",
   "products": [
    155,
    214,
@@ -1058,13 +1061,20 @@
    "What the money buys in each box",
    "When should a journal gift arrive?"
   ],
+  "related": [],
+  "image": null,
+  "published_at": "2026-11-14T07:00:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
-   "155": 7.09,
-   "214": 27.99,
+   "155": 8.48,
+   "214": 29.99,
    "223": 23.99,
    "231": 29.99,
-   "267": 8.49,
-   "1015": 7.19,
+   "267": 9.99,
+   "1015": 8.99,
    "1113": 25.99,
    "1141": 24.95
   }
@@ -1851,13 +1861,11 @@
  },
  {
   "slug": "best-pocket-calendars",
+  "id": 40,
+  "title": "Best 2027 Pocket Calendars: 8 Compared by Size and Months",
   "type": "legacy",
   "primary_query": "best 2027 pocket calendars: 8 compared by size and months",
   "cluster": "best-pocket-calendars",
-  "id": 40,
-  "title": "Best 2027 Pocket Calendars: 8 Compared by Size and Months",
-  "enabled": true,
-  "published_at": "2026-11-17T17:00:00.000000Z",
   "products": [
    391,
    392,
@@ -1884,15 +1892,22 @@
    "Which in-stock pocket calendar has the smallest footprint?",
    "How many months does the purple floral pocket calendar have left?"
   ],
+  "related": [],
+  "image": null,
+  "published_at": "2026-11-17T17:00:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
-   "391": 9.49,
+   "391": 8.99,
    "392": 9.99,
-   "394": 6.98,
+   "394": 7.99,
    "396": 7.99,
-   "1254": 5.99,
+   "1254": 6.99,
    "1327": 5.99,
-   "1328": 8.99,
-   "5960": 5.69
+   "1328": 8.87,
+   "5960": 7.99
   }
  },
  {
@@ -1934,13 +1949,11 @@
  },
  {
   "slug": "best-meal-planners",
+  "id": 42,
+  "title": "Best Meal Planners: 7 Picks by Sheets, Paper and Cost per Sheet",
   "type": "legacy",
   "primary_query": "best meal planners: 7 picks by sheets, paper and cost per sheet",
   "cluster": "best-meal-planners",
-  "id": 42,
-  "title": "Best Meal Planners: 7 Picks by Sheets, Paper and Cost per Sheet",
-  "enabled": true,
-  "published_at": "2026-11-18T09:30:00.000000Z",
   "products": [
    965,
    968,
@@ -1965,10 +1978,17 @@
    "Which meal planner sticks to a refrigerator?",
    "What is the difference between a meal planner and a recipe keeper?"
   ],
+  "related": [],
+  "image": null,
+  "published_at": "2026-11-18T09:30:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
    "965": 5.99,
    "968": 11.99,
-   "971": 7.58,
+   "971": 7.95,
    "990": 22.79,
    "1199": 11.99,
    "1212": 16.99,
@@ -2091,13 +2111,11 @@
  },
  {
   "slug": "best-dry-erase-calendars",
+  "id": 44,
+  "title": "Best Dry Erase Calendars: 10 Picks by Size, Surface and Layout",
   "type": "legacy",
   "primary_query": "best dry erase calendars: 10 picks by size, surface and layout",
   "cluster": "best-dry-erase-calendars",
-  "id": 44,
-  "title": "Best Dry Erase Calendars: 10 Picks by Size, Surface and Layout",
-  "enabled": true,
-  "published_at": "2026-11-18T14:30:00.000000Z",
   "products": [
    358,
    361,
@@ -2122,6 +2140,13 @@
    "Which dry erase calendar fits a refrigerator door?",
    "Can a dry erase calendar replace a printed one?"
   ],
+  "related": [],
+  "image": null,
+  "published_at": "2026-11-18T14:30:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
    "358": 17.99,
    "361": 24.69,
@@ -2129,10 +2154,10 @@
    "411": 49.99,
    "412": 39.99,
    "416": 13.99,
-   "417": 6.99,
+   "417": 4.99,
    "1448": 12.99,
    "1482": 189.99,
-   "1484": 132.99
+   "1484": 139.99
   }
  },
  {
@@ -2313,13 +2338,11 @@
  },
  {
   "slug": "passion-planner-alternatives",
+  "id": 50,
+  "title": "Passion Planner Alternatives: 7 Goal Planners, Cost per Page",
   "type": "legacy",
   "primary_query": "passion planner alternatives: 7 goal planners, cost per page",
   "cluster": "passion-planner-alternatives",
-  "id": 50,
-  "title": "Passion Planner Alternatives: 7 Goal Planners, Cost per Page",
-  "enabled": true,
-  "published_at": "2026-11-20T07:00:00.000000Z",
   "products": [
    196,
    279,
@@ -2346,8 +2369,15 @@
    "Which alternatives include a habit tracker?",
    "Which Passion Planner alternative has budget pages?"
   ],
+  "related": [],
+  "image": null,
+  "published_at": "2026-11-20T07:00:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
-   "196": 9.99,
+   "196": 12.99,
    "279": 19.99,
    "484": 29.95,
    "503": 34.99,
@@ -2461,13 +2491,11 @@
  },
  {
   "slug": "wall-calendar-vs-desk-calendar",
+  "id": 54,
+  "title": "Wall Calendar vs Desk Calendar: Size, Daily Space and Cost",
   "type": "legacy",
   "primary_query": "wall calendar vs desk calendar: size, daily space and cost",
   "cluster": "wall-calendar-vs-desk-calendar",
-  "id": 54,
-  "title": "Wall Calendar vs Desk Calendar: Size, Daily Space and Cost",
-  "enabled": true,
-  "published_at": "2026-11-20T17:00:00.000000Z",
   "products": [
    274,
    290,
@@ -2484,9 +2512,16 @@
    "Can one person use both a wall and a desk calendar?",
    "Print a month first"
   ],
+  "related": [],
+  "image": null,
+  "published_at": "2026-11-20T17:00:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
    "274": 13.99,
-   "290": 25.99,
+   "290": 29.99,
    "296": 11.19,
    "299": 24.99
   }
@@ -6524,7 +6559,7 @@
  {
   "slug": "how-many-christmas-cards-in-a-box",
   "id": 138,
-  "title": "How Many Christmas Cards Come in a Box? 14 to 40 Per Set",
+  "title": "How Many Christmas Cards Come in a Box? 16 to 40 Per Set",
   "type": "explainer",
   "primary_query": "how many christmas cards come in a box",
   "cluster": "christmas-cards-per-box",
@@ -6552,13 +6587,13 @@
   "enabled": true,
   "pillar": false,
   "price_checked": "2026-12-10",
-  "refresh_by": "2026-12-01",
+  "refresh_by": "2027-01-07",
   "prices": {
    "3346": 11.99,
    "3352": 12.99,
    "3361": 16.99,
    "3362": 12.27,
-   "3363": 9.34,
+   "3363": 8.19,
    "3383": 12.08
   }
  },
@@ -7294,16 +7329,16 @@
   "published_at": "2026-11-16T19:47:34.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-16",
-  "refresh_by": "2026-12-01",
+  "price_checked": "2026-12-10",
+  "refresh_by": "2027-01-07",
   "prices": {
-   "212": 4.99,
-   "290": 25.99,
+   "212": 6.99,
+   "290": 29.99,
    "291": 11.99,
    "3612": 14.99,
    "3620": 17.66,
-   "3626": 26.76,
-   "3627": 20.79
+   "3626": 27.1,
+   "3627": 19.6
   }
  },
  {
