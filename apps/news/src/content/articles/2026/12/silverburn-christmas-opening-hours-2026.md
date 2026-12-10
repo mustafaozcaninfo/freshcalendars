@@ -109,7 +109,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, fort-kinnaird-christmas-opening-hours-2026, overgate-dundee-christmas-opening-hours-2026]
+related: [uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, fort-kinnaird-christmas-opening-hours-2026, the-gyle-edinburgh-christmas-opening-hours-2026]
 downloads:
   - group: "Silverburn Christmas Hours 2026-27 printables"
     title: "Silverburn Christmas Hours 2026-27"
