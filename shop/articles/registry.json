@@ -491,13 +491,11 @@
  },
  {
   "slug": "gifts-for-writers-journals-and-pens",
+  "id": 12,
+  "title": "Gifts for Writers: Journals and Pens Paired by Paper and Ink",
   "type": "legacy",
   "primary_query": "gifts for writers: journals and pens paired by paper and ink",
   "cluster": "gifts-for-writers-journals-and-pens",
-  "id": 12,
-  "title": "Gifts for Writers: Journals and Pens Paired by Paper and Ink",
-  "enabled": true,
-  "published_at": "2026-11-10T06:55:00.000000Z",
   "products": [
    214,
    227,
@@ -517,19 +515,25 @@
    "Pens and ink: one pairing rule",
    "What else to add to the gift?"
   ],
+  "related": [],
+  "image": null,
+  "published_at": "2026-11-10T06:55:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
    "214": 29.99,
-   "227": 24.99,
+   "227": 19.99,
    "715": 24.29,
    "719": 19.0,
    "780": 59.0,
-   "874": 25.99,
+   "874": 19.99,
    "879": 15.95,
-   "1121": 25.98,
-   "1122": 12.27,
-   "1270": 9.99
-  },
-  "price_checked": "2026-11-13"
+   "1121": 26.26,
+   "1122": 10.99,
+   "1270": 14.59
+  }
  },
  {
   "slug": "gifts-for-artists-who-sketch",
@@ -744,13 +748,11 @@
  },
  {
   "slug": "planner-gifts-for-college-students",
+  "id": 16,
+  "title": "Planner Gifts for College Students: 9 Picks",
   "type": "legacy",
   "primary_query": "planner gifts for college students: 11 picks, dated or undated",
   "cluster": "planner-gifts-for-college-students",
-  "id": 16,
-  "title": "Planner Gifts for College Students: 9 Picks",
-  "enabled": true,
-  "published_at": "2026-11-10T09:00:00.000000Z",
   "products": [
    71,
    200,
@@ -771,18 +773,24 @@
    "Dated or undated: which planner for which student?",
    "Where to find more student supplies"
   ],
+  "related": [],
+  "image": null,
+  "published_at": "2026-11-10T09:00:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
-   "71": 12.64,
+   "71": 10.44,
    "200": 9.99,
-   "244": 26.99,
+   "244": 24.29,
    "657": 10.89,
-   "1151": 9.99,
+   "1151": 12.99,
    "1187": 3.98,
-   "1195": 11.0,
+   "1195": 13.22,
    "1376": 12.99,
    "1402": 9.99
-  },
-  "price_checked": "2026-11-13"
+  }
  },
  {
   "slug": "leather-journals-under-30",
@@ -1252,29 +1260,27 @@
   "slug": "wall-calendars-under-15",
   "id": 31,
   "title": "2027 Wall Calendars Under $15: 10 Compared by Price per Month",
-  "type": "price",
+  "type": "legacy",
   "primary_query": "2027 wall calendars under $15: 10 compared by price per month",
   "cluster": "wall-calendars-under-15",
   "products": [
    274,
    291,
+   292,
    300,
    938,
    945,
    946,
    950,
    955,
-   957,
    1425
   ],
   "h2": [
-   "How we chose these wall calendars under $15",
-   "Which wall calendar under $15 gives the most months for the money?",
-   "Which of these wall calendars have pockets?",
-   "Which wall calendars under $15 are large?",
-   "Is there a magnetic family wall calendar under $15?",
-   "What do you give up under $15?",
-   "Is there a free calendar to fill a gap before 2027?"
+   "How the ten wall calendars were priced and sorted",
+   "Calendars that run past December 2027",
+   "Pocket calendars for bills, tickets and cards",
+   "Family, big-print and academic wall calendars",
+   "When to buy, and what to do with a gap"
   ],
   "related": [],
   "image": "existing",
@@ -1282,16 +1288,17 @@
   "enabled": true,
   "pillar": false,
   "price_checked": "2026-12-10",
-  "refresh_by": "2026-12-24",
+  "refresh_by": null,
   "prices": {
+   "274": 13.99,
    "291": 11.99,
+   "292": 7.99,
    "300": 12.69,
    "938": 9.98,
    "945": 6.69,
    "946": 14.99,
    "950": 9.99,
    "955": 7.99,
-   "957": 7.99,
    "1425": 9.99
   }
  },
@@ -2737,13 +2744,11 @@
  },
  {
   "slug": "gifts-for-journalers-under-25",
+  "id": 67,
+  "title": "Gifts for Journalers Under $25: 9 Picks, Cost per Roll and Page",
   "type": "legacy",
   "primary_query": "gifts for journalers under $25: 9 picks, cost per roll and page",
   "cluster": "gifts-for-journalers-under-25",
-  "id": 67,
-  "title": "Gifts for Journalers Under $25: 9 Picks, Cost per Roll and Page",
-  "enabled": true,
-  "published_at": "2026-11-10T07:45:00.000000Z",
   "products": [
    153,
    250,
@@ -2763,18 +2768,24 @@
    "Which journal paper goes with markers and fountain pens?",
    "When to buy and what to add for free"
   ],
+  "related": [],
+  "image": null,
+  "published_at": "2026-11-10T07:45:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
-   "153": 11.19,
+   "153": 13.99,
    "250": 14.95,
    "252": 24.95,
-   "267": 8.49,
-   "270": 13.59,
+   "267": 9.99,
+   "270": 15.99,
    "288": 8.73,
-   "301": 11.99,
-   "983": 16.99,
+   "301": 14.99,
+   "983": 17.99,
    "1141": 24.95
-  },
-  "price_checked": "2026-11-13"
+  }
  },
  {
   "slug": "planner-gifts-for-moms",
@@ -3466,13 +3477,11 @@
  },
  {
   "slug": "best-highlighters-for-planners",
+  "id": 85,
+  "title": "Best Highlighters for Planners: 9 Sets by Price per Piece",
   "type": "legacy",
   "primary_query": "best highlighters for planners: 9 sets by price per piece",
   "cluster": "best-highlighters-for-planners",
-  "id": 85,
-  "title": "Best Highlighters for Planners: 9 Sets by Price per Piece",
-  "enabled": true,
-  "published_at": "2026-11-24T14:00:00.000000Z",
   "products": [
    1135,
    1137,
@@ -3498,15 +3507,22 @@
    "Will a highlighter bleed through my planner pages?",
    "Color-coding a printed weekly or monthly spread"
   ],
+  "related": [],
+  "image": null,
+  "published_at": "2026-11-24T14:00:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
    "1135": 6.97,
-   "1137": 29.99,
+   "1137": 28.49,
    "1162": 7.99,
    "1164": 8.99,
    "1183": 9.99,
-   "1187": 4.98,
+   "1187": 3.98,
    "1195": 13.22,
-   "1196": 9.15,
+   "1196": 8.89,
    "2871": 4.98
   }
  },
@@ -4386,13 +4402,11 @@
  },
  {
   "slug": "best-pocket-notebooks",
+  "id": 107,
+  "title": "Best Pocket Notebooks: 10 Compared by Size, Paper and Page Cost",
   "type": "legacy",
   "primary_query": "best pocket notebooks: 10 compared by size, paper and page cost",
   "cluster": "best-pocket-notebooks",
-  "id": 107,
-  "title": "Best Pocket Notebooks: 10 Compared by Size, Paper and Page Cost",
-  "enabled": true,
-  "published_at": "2026-11-24T07:45:00.000000Z",
   "products": [
    829,
    831,
@@ -4416,16 +4430,22 @@
    "Does 3.5 x 5.5 inches fit your pocket?",
    "Printables and reading to carry with a pocket notebook"
   ],
+  "related": [],
+  "image": null,
+  "published_at": "2026-11-24T07:45:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
    "829": 6.99,
-   "831": 9.98,
-   "832": 6.99,
+   "831": 8.98,
+   "832": 7.99,
    "836": 11.99,
    "840": 6.99,
    "909": 14.95,
-   "1692": 12.7,
    "1697": 24.99,
-   "2721": 15.66,
+   "2721": 15.84,
    "3111": 20.7
   }
  },
@@ -5403,19 +5423,19 @@
   "image": "https://images.pexels.com/photos/4475524/pexels-photo-4475524.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   "published_at": "2026-12-04T12:00:00.000000Z",
   "enabled": true,
-  "price_checked": "2026-11-11",
+  "pillar": false,
+  "price_checked": "2026-12-10",
   "refresh_by": null,
   "prices": {
-   "207": 7.98,
+   "207": 8.48,
    "210": 13.99,
-   "211": 9.99,
+   "211": 8.98,
    "231": 29.99,
    "711": 5.99,
-   "712": 11.99,
+   "712": 9.99,
    "749": 4.99,
    "1600": 8.99,
-   "2789": 8.99,
-   "2790": 9.99
+   "2789": 8.99
   }
  },
  {
@@ -11246,7 +11266,7 @@
   "published_at": "2026-11-28T19:15:51.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-28",
+  "price_checked": "2026-12-10",
   "refresh_by": "2026-12-28",
   "prices": {
    "9378": 12.99,
@@ -11254,7 +11274,7 @@
    "9404": 9.99,
    "9419": 29.99,
    "9428": 19.99,
-   "9429": 21.99,
+   "9429": 16.99,
    "9463": 8.99,
    "9945": 15.99,
    "10040": 9.99,
@@ -11539,16 +11559,15 @@
   "published_at": "2026-12-05T10:29:33.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-08",
+  "price_checked": "2026-12-10",
   "refresh_by": "2027-01-07",
   "prices": {
    "566": 19.99,
    "1517": 19.95,
    "1935": 34.95,
    "2168": 29.99,
-   "2205": 29.99,
+   "2205": 34.99,
    "2347": 29.99,
-   "10120": 9.99,
    "10258": 5.99,
    "10267": 24.99
   }
@@ -11954,7 +11973,7 @@
   "published_at": "2026-12-05T10:33:18.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-05",
+  "price_checked": "2026-12-10",
   "refresh_by": "2027-01-05",
   "prices": {
    "9696": 21.99,
@@ -11962,7 +11981,7 @@
    "9761": 24.59,
    "10184": 17.99,
    "10186": 16.99,
-   "10275": 15.99,
+   "10275": 16.99,
    "10284": 24.99
   }
  },
