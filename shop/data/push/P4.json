@@ -82,7 +82,7 @@
   {
    "cat": "art-calendars",
    "cid": 147,
-   "status": "written, reviewed, apply next (batch 2026-12-10-P4-2)",
+   "status": "live",
    "want": 25,
    "min_price": 10,
    "per_brand": 4,
@@ -94,7 +94,9 @@
     "2027 monet van gogh calendar",
     "2027 watercolor illustrated calendar"
    ],
-   "note": "Top-up of an existing category: no mkcat, no move. Stop at 60 live in the category."
+   "note": "Top-up of an existing category: no mkcat, no move. Stop at 60 live in the category.",
+   "live": "2026-12-10",
+   "products": 16
   },
   {
    "cat": "car-and-truck-calendars",
@@ -115,7 +117,7 @@
   },
   {
    "cat": "at-a-glance-planners",
-   "status": "written, reviewed, apply next (batch 2026-12-10-P4-2)",
+   "status": "live",
    "want": 35,
    "min_price": 12,
    "per_brand": 40,
@@ -135,11 +137,13 @@
     "meta_title": "AT-A-GLANCE Planners for 2027"
    },
    "test": "wave-3",
-   "cid": 322
+   "cid": 322,
+   "live": "2026-12-10",
+   "products": 31
   },
   {
    "cat": "blue-sky-planners",
-   "status": "written, reviewed, apply next (batch 2026-12-10-P4-2)",
+   "status": "live",
    "want": 35,
    "min_price": 12,
    "per_brand": 40,
@@ -159,7 +163,9 @@
     "meta_title": "Blue Sky Planners for 2027"
    },
    "test": "wave-3",
-   "cid": 323
+   "cid": 323,
+   "live": "2026-12-10",
+   "products": 27
   },
   {
    "cat": "floral-planners",
