@@ -3,7 +3,7 @@ title: "Dune: Part Three Release Date: Dec. 18, 2026, Tickets and Countdown"
 description: "Dune: Part Three release date is Friday, Dec. 18, 2026, only in cinemas and IMAX. Includes a countdown, ticket status and a printable release tracker."
 type: news
 publishedAt: "2026-11-06T13:49:00-05:00"
-updatedAt: "2026-11-17T00:55:00-05:00"
+updatedAt: "2026-12-10T16:48:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["dune part three release date", "dune 3 release date", "dune part three tickets", "dune part three imax 70mm"]
@@ -67,7 +67,7 @@ faq:
   - q: "Can I buy Dune: Part Three IMAX 70mm tickets?"
     a: "Gizmodo and Ground News reported in April 2026 that tickets for the first IMAX 70mm screenings had gone on sale. A general on-sale date for other formats is not announced."
   - q: "How many days until Dune: Part Three?"
-    a: "From Nov. 6, 2026 it is 42 days. From Dec. 1 it is 17 days."
+    a: "From Dec. 10, 2026 it is 8 days. From Dec. 11 it is 7 days."
   - q: "Who directed Dune: Part Three?"
     a: "Warner Bros. Discovery's title page credits Denis Villeneuve as director."
 sources:
@@ -145,6 +145,7 @@ We counted from the calendar to Friday, Dec. 18, 2026.
 |---|---|
 | Fri., Nov. 6 | 42 |
 | Tue., Dec. 1 | 17 |
+| Thu., Dec. 10 | 8 |
 | Fri., Dec. 11 | 7 |
 
 To count down on paper, mark the date on a [December 2026 printable calendar](/december-calendars.html). Dec. 18 falls the week before Christmas; see [when is Christmas Day](/when-is/christmas-day/) for that holiday.

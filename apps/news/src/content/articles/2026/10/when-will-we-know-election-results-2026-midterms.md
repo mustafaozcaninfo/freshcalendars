@@ -3,7 +3,7 @@ title: "When Do They Start Counting Votes 2026? 17-State Timeline"
 description: "When counting starts in 2026 varies: Florida can process mail ballots 22 days early, Pennsylvania and Wisconsin at 7 a.m. Election Day. 17-state timeline."
 type: explainer
 publishedAt: "2026-10-21T00:30:00-04:00"
-updatedAt: "2026-11-28T15:19:00-05:00"
+updatedAt: "2026-12-10T16:52:00-05:00"
 authors: [christina-gerland]
 category: elections
 keywords: ["when will we know election results 2026", "when will election results start coming in", "2026 midterm results timeline", "election results by state 2026", "when are election results certified"]
@@ -17,7 +17,7 @@ summary:
   - "Results on election night, Tuesday, Nov. 3, 2026, are unofficial. News organizations project winners; states make results official weeks later through the canvass and certification."
   - "Speed depends on state law: Pennsylvania and Wisconsin cannot start processing mail ballots until 7 a.m. on Election Day, while Florida can start 22 days early."
   - "Nevada, Texas, California, New York and Alaska count mail ballots postmarked by Election Day that arrive later. North Carolina and Ohio no longer do."
-  - "Close races can take days, and ranked-choice tallies in Maine and Alaska come later. Georgia holds runoffs, if needed, on Dec. 1."
+  - "Close races can take days, and ranked-choice tallies in Maine and Alaska come later. Georgia's runoff day, if needed, was Dec. 1."
 faq:
   - q: "When will we know who won the 2026 midterms?"
     a: "Many races were projected on election night, Nov. 3, 2026, but close contests and states that count mail ballots slowly can take days. Control of the House or Senate may not be clear until enough close races are called, and official results come only when states certify, mostly in late November and December."
@@ -28,7 +28,7 @@ faq:
   - q: "Which states are slowest to count votes?"
     a: "States that cannot process mail ballots before Election Day, such as Pennsylvania and Wisconsin, and states that accept late-arriving mail ballots or vote mostly by mail, such as California, Nevada and Alaska, usually take longer. California routinely counts for weeks."
   - q: "When is the Georgia runoff in 2026?"
-    a: "Tuesday, Dec. 1, 2026, for any race in which no candidate wins a majority on Nov. 3."
+    a: "Tuesday, Dec. 1, 2026, which has passed, for any race in which no candidate wins a majority on Nov. 3."
   - q: "Can ballots that arrive after Election Day be counted?"
     a: "Yes, where state law allows it. In Watson v. Republican National Committee, decided June 29, 2026, the U.S. Supreme Court upheld Mississippi's law counting ballots postmarked by Election Day that arrive later, so states may keep such grace periods."
 sources:
@@ -168,11 +168,11 @@ draft: false
 
 Election-night totals are unofficial until certified. Minnesota House Public Information Services (Session Daily, Nov. 19, 2026) wrote: "The State Canvassing Board unanimously certified the 2026 General Election results Thursday." The North Carolina State Board of Elections, in "State Board Unanimously Certifies Midterm Elections" (Tuesday, Nov. 24, 2026), wrote: "The State Board of Elections on Tuesday unanimously certified the results of the 2026 midterm elections in North Carolina." The late mail ballot deadlines have passed: California and New York on Nov. 10, Nevada at 5 p.m. Saturday, Nov. 7, and Texas at 5 p.m. Nov. 4. Alaska's ranked-choice tabulation was scheduled for Wednesday, Nov. 18, and Maine also uses ranked-choice rounds. California's Secretary of State says counties "must count and report on all ballots (with some exceptions) by the 13th day after the election," that its office "will post this 'unprocessed ballots report' online and provide daily updates," and that "the frequency of updated results will vary based on the size of each county."
 
-California's Secretary of State now prints the main dates on its elections page: vote-by-mail ballots "must be postmarked on or before Election Day and received by November 10, 2026," "County elections officials must complete final official results by December 3, 2026," and "The Secretary of State will certify results on December 11, 2026." Its canvass page adds one more step, computed from its 13-day rule: counties had to count and report all ballots, with some exceptions, by Monday, Nov. 16.
+California's Secretary of State now prints the main dates on its elections page: vote-by-mail ballots "must be postmarked on or before Election Day and received by November 10, 2026," "County elections officials must complete final official results by December 3, 2026" (a date that has passed), and "The Secretary of State will certify results on December 11, 2026," which is tomorrow. Its canvass page adds one more step, computed from its 13-day rule: counties had to count and report all ballots, with some exceptions, by Monday, Nov. 16.
 
 In Clark County, Nevada, voters could fix a mail ballot signature problem until 5 p.m. on Nov. 9, according to the county Election Department.
 
-Three more states have dates on both sides of Nov. 19. Oregon's Secretary of State lists the dates on its current-election page: the "Last day for counties to receive valid postmarked ballots by mail" was Tuesday, Nov. 10, the "Last day to resolve ballot challenges" was Tuesday, Nov. 24, and Oregon says final results "will be certified and made available on December 10." In Colorado, the Secretary of State's Nov. 2 release says results "will be updated at least once every weekday by 4:00 PM MT through the cure deadline on November 12, with the exception of Veteran's Day, November 11," which is 4 p.m. Mountain Time (MT), or 6 p.m. ET (the cure deadline has passed), and that "after that, election workers will continue to count ballots." Its Nov. 6 release repeats the cure deadline: "Voters have until November 12 to correct any signature or ID issue with their 2026 General Election ballot," through their county or the Colorado BallotCure tool on GoVoteColorado.gov. Nov. 12 was also the "Last day for military and overseas ballots to be received by county clerks," the release says. It listed four later dates: Monday, Nov. 16 (passed), the "Deadline for the Secretary of State's Office to establish the 20-digit random seed for the bipartisan Risk Limiting Audit and notify counties of the ballots selected for audit"; Tuesday, Nov. 24 (passed), the "Deadline for county audit boards to report results of the bipartisan Risk Limiting Audit to the Secretary of State's Office"; Wednesday, Nov. 25 (passed), the "Deadline for county canvass boards to complete canvass and submit official election abstract to Secretary of State's Office"; and Friday, Nov. 27 (passed), the "Deadline for Secretary of State's Office to order a statutory recount, if required."
+Three more states have dates on both sides of Nov. 19. Oregon's Secretary of State lists the dates on its current-election page: the "Last day for counties to receive valid postmarked ballots by mail" was Tuesday, Nov. 10, the "Last day to resolve ballot challenges" was Tuesday, Nov. 24, and Oregon's Secretary of State says "Official final election results were certified on December 10 and are available now." In Colorado, the Secretary of State's Nov. 2 release says results "will be updated at least once every weekday by 4:00 PM MT through the cure deadline on November 12, with the exception of Veteran's Day, November 11," which is 4 p.m. Mountain Time (MT), or 6 p.m. ET (the cure deadline has passed), and that "after that, election workers will continue to count ballots." Its Nov. 6 release repeats the cure deadline: "Voters have until November 12 to correct any signature or ID issue with their 2026 General Election ballot," through their county or the Colorado BallotCure tool on GoVoteColorado.gov. Nov. 12 was also the "Last day for military and overseas ballots to be received by county clerks," the release says. It listed four later dates: Monday, Nov. 16 (passed), the "Deadline for the Secretary of State's Office to establish the 20-digit random seed for the bipartisan Risk Limiting Audit and notify counties of the ballots selected for audit"; Tuesday, Nov. 24 (passed), the "Deadline for county audit boards to report results of the bipartisan Risk Limiting Audit to the Secretary of State's Office"; Wednesday, Nov. 25 (passed), the "Deadline for county canvass boards to complete canvass and submit official election abstract to Secretary of State's Office"; and Friday, Nov. 27 (passed), the "Deadline for Secretary of State's Office to order a statutory recount, if required."
 
 The Pennsylvania Department of State lists Nov. 10 as the last day for county election offices to receive completed military and overseas absentee ballots that were submitted for delivery no later than 11:59 p.m. on Nov. 2, so Pennsylvania counties could receive those ballots through Nov. 10.
 
@@ -219,10 +219,10 @@ What the first numbers contain differs by state. In California, the Secretary of
 |---|---|---|---|
 | Alaska | Reviewed 7 days before; counted from 8 p.m. Nov. 3 | Counted if received within 10 days | Ranked-choice tally was scheduled Nov. 18; certification set for Nov. 25 (passed) |
 | Arizona | 14 days before Election Day | Not counted; due 7 p.m. Nov. 3 | Mon., Nov. 23 (passed); county canvass by Thu., Nov. 19 (passed) |
-| [California](/news/california-election-results-2026-polls-close-8-p-m-pt-when-the-count-ends/) | As they arrive, up to 29 days before | Counted if received by Nov. 10 | Dec. 11 |
+| [California](/news/california-election-results-2026-polls-close-8-p-m-pt-when-the-count-ends/) | As they arrive, up to 29 days before | Counted if received by Nov. 10 | Fri., Dec. 11 (tomorrow) |
 | Florida | 22 days before Election Day | Not counted; due 7 p.m. Nov. 3 | Elections Canvassing Commission met Tue., Nov. 17, 8 a.m. |
 | Georgia | Scanned from the third Monday before; tallied after polls close | Not counted; due 7 p.m. Nov. 3 | About Nov. 20 (passed) |
-| Iowa | The day before Election Day | Not counted; due 8 p.m. Nov. 3 | About Nov. 30 |
+| Iowa | The day before Election Day | Not counted; due 8 p.m. Nov. 3 | About Nov. 30 (passed) |
 | Maine | Before Election Day with notice; counted after polls close | Not counted; due when polls close | By Nov. 23 (passed) |
 | Michigan | Up to 8 days before | Not counted; due 8 p.m. Nov. 3 | County canvass deadline was Tue., Nov. 17; Board of State Canvassers by Mon., Nov. 23 (passed; Michigan Compiled Laws (MCL) 168.842) |
 | Minnesota | Before Election Day | Not counted; due 8 p.m. Nov. 3 | Nov. 19 (State Canvassing Board certified) |
@@ -233,7 +233,7 @@ What the first numbers contain differs by state. In California, the Secretary of
 | Ohio | Before Election Day | No longer counted; due 7:30 p.m. Nov. 3 | Canvass window ran Nov. 8-18 |
 | Pennsylvania | Not before 7 a.m. Nov. 3 | Not counted; due 8 p.m. Nov. 3 (military and overseas ballots received by Nov. 10) | About Nov. 23 (passed) |
 | [Texas](/news/texas-election-results-2026-polls-close-where-to-follow-canvass-dates/) | Before Election Day | Counted if postmarked by 7 p.m. and received by 5 p.m. Nov. 4 | Local canvass deadline was Nov. 17 |
-| Wisconsin | Not before 7 a.m. Nov. 3 | Not counted; due 8 p.m. Nov. 3 | By Dec. 1 |
+| Wisconsin | Not before 7 a.m. Nov. 3 | Not counted; due 8 p.m. Nov. 3 | By Dec. 1 (passed) |
 
 Processing rules come from each state's election law as compiled by the National Conference of State Legislatures; certification dates are computed from state law, as summarized by the Brennan Center's State Court Report, Ohio's from the Secretary of State's 2026 canvass directive, and Arizona's and Nevada's from the state statutes: county boards in Arizona canvass "not later than the third Thursday after the election" and the Secretary of State "on the third Monday following a general election" (Arizona Revised Statutes, sections 16-642 and 16-648); in Nevada "the canvass must be completed on or before the 10th day following the election" and the Supreme Court justices canvass the vote on "the fourth Tuesday of November" (Nevada Revised Statutes 293.387 and 293.395). "About" marks dates that depend on how a statutory deadline falls on the calendar. Every state's mail deadline is in our [mail ballot deadlines list](/news/mail-ballot-deadlines-2026-by-state/).
 
@@ -259,10 +259,10 @@ In Watson v. Republican National Committee, decided June 29, 2026, the U.S. Supr
 | Nov. 24 | North Carolina's State Board of Elections certified the results, per its Nov. 24 release (state canvass set for 11 a.m., per G.S. 163-182.5); Oregon's last day to resolve ballot challenges, per the Secretary of State; Colorado county audit boards were to report Risk Limiting Audit results, per the Colorado Secretary of State |
 | Nov. 25 | Colorado county canvass boards were to complete the canvass and submit the official election abstract, per the Colorado Secretary of State |
 | Nov. 27 | Colorado's deadline for the Secretary of State to order a statutory recount, if one was required |
-| Dec. 1 | Georgia runoff, if needed |
-| Dec. 3 | California counties must complete final official results, per the [Secretary of State's elections page](https://www.sos.ca.gov/elections/) |
-| Dec. 10 | Oregon certifies final results |
-| Dec. 11 | California's Secretary of State certifies the results, per the [elections page](https://www.sos.ca.gov/elections/) |
+| Dec. 1 | Georgia runoff day, if needed (passed) |
+| Dec. 3 | California counties had to complete final official results (passed), per the [Secretary of State's elections page](https://www.sos.ca.gov/elections/) |
+| Dec. 10 | Oregon certified final results, per the Oregon Secretary of State |
+| Dec. 11 | California's Secretary of State certifies the results (tomorrow), per the [elections page](https://www.sos.ca.gov/elections/) |
 | Late Nov.-Dec. | Remaining states certify results |
 | Jan. 3, 2027 | The new Congress is sworn in |
 

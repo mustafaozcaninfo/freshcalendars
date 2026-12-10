@@ -3,7 +3,7 @@ title: "AEW Worlds End 2026: Sat., Dec. 19 in Minneapolis, Start Time"
 description: "All Elite Wrestling (AEW) lists Worlds End for Sat., Dec. 19 at 6 p.m. CT (7 p.m. ET) in Minneapolis. Every AEW show to Jan. 6 in ET, plus a printable."
 type: news
 publishedAt: "2026-11-20T11:19:00-05:00"
-updatedAt: "2026-12-03T11:30:00-05:00"
+updatedAt: "2026-12-10T16:48:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["aew worlds end 2026", "aew worlds end 2026 start time", "aew worlds end date", "aew events december 2026"]
@@ -161,7 +161,7 @@ AEW has not announced the platforms or the price for Worlds End. The last AEW pa
 
 ## AEW and ROH shows from Nov. 21 to Jan. 6
 
-Times are the ones AEW's events page lists for each venue, so a taping may start at a different hour than the television air time. The ET and PT columns are our conversion. Monterrey's listing is on Central Standard Time (CST), and Mexico does not observe daylight saving time, so it matches the Central Time shows in December.
+Times are the ones AEW's events page lists for each venue, so a taping may start at a different hour than the television air time. The ET and PT columns are our conversion. The shows from Nov. 21 to Dec. 9 have taken place. Monterrey's listing is on Central Standard Time (CST), and Mexico does not observe daylight saving time, so it matches the Central Time shows in December.
 
 | Date | Show | Venue and city | Listed local time | ET / PT |
 |---|---|---|---|---|

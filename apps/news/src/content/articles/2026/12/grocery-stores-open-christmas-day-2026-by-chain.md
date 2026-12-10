@@ -3,7 +3,7 @@ title: "Are Grocery Stores Open on Christmas Day 2026? 27 Chains Checked"
 description: "Grocery stores open Christmas Day 2026? Walmart, Target, Costco and Sam's Club are closed Fri., Dec. 25. Eve closing times for 27 chains, plus a printable."
 type: news
 publishedAt: "2026-12-02T20:44:00-05:00"
-updatedAt: "2026-12-02T20:44:00-05:00"
+updatedAt: "2026-12-10T16:48:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["grocery stores open christmas day 2026", "are grocery stores open on christmas 2026", "what grocery stores are open christmas eve 2026", "is kroger open christmas day 2026"]
@@ -117,7 +117,7 @@ sources:
   - title: "2026 Holiday Shopping at Target: Answers to Guests' Most Frequently Asked Questions"
     url: "https://corporate.target.com/press/fact-sheet/2026/11/holiday-shopping-information"
     publisher: "Target"
-    date: "2026-11-27"
+    date: "2026-12-10"
   - title: "What are Costco's holiday closures?"
     url: "https://customerservice.costco.com/app/answers/detail/a_id/701/~/what-are-costcos-holiday-closures"
     publisher: "Costco Wholesale Customer Service"

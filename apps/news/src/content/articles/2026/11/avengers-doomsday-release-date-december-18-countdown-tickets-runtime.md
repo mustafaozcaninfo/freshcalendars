@@ -3,7 +3,7 @@ title: "Avengers: Doomsday Release Date: Dec. 18, Runtime and Countdown"
 description: "Avengers: Doomsday opens in theaters Friday, Dec. 18, 2026, says Disney. The reported runtime is 2 hours and 45 minutes. Free printable countdown."
 type: explainer
 publishedAt: "2026-11-01T04:55:00-05:00"
-updatedAt: "2026-11-28T15:45:00-05:00"
+updatedAt: "2026-12-10T16:48:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["avengers doomsday release date", "avengers doomsday tickets", "avengers doomsday runtime", "how many days until avengers doomsday"]
@@ -11,7 +11,7 @@ assets:
   overlay: true
   kicker: "Avengers: Doomsday · Dec. 18, 2026"
   date: "2026-12-18"
-  card: { top: "Opens in theaters", big: "Fri., Dec. 18", bottom: "20 days from Nov. 28, 2026" }
+  card: { top: "Opens in theaters", big: "Fri., Dec. 18", bottom: "8 days from Dec. 10, 2026" }
   printable:
     slug: avengers-doomsday-countdown-2026
     group: avengers-doomsday-2026
@@ -26,7 +26,7 @@ assets:
       - ["Wed., Dec. 16", "Avengers: Doomsday opens in UK cinemas (Disney UK)"]
       - ["Fri., Dec. 18", "Avengers: Doomsday opens in theaters (Disney)"]
       - ["Dec. 17, 2027", "Avengers: Secret Wars, as reported by Variety in 2025"]
-    note: "Source: The Walt Disney Company (Sept. 3, 2026); Motion Picture Association (MPA) blog, citing The Hollywood Reporter (July 14, 2026); Dunkin' (Oct. 6, 2026); Fandango (checked Nov. 28, 2026); Disney UK (checked Nov. 28, 2026); Variety (May 23, 2025)."
+    note: "Source: The Walt Disney Company (Sept. 3, 2026); Motion Picture Association (MPA) blog, citing The Hollywood Reporter (July 14, 2026); Dunkin' (Oct. 6, 2026); Fandango (checked Dec. 10, 2026); Disney UK (checked Nov. 28, 2026); Variety (May 23, 2025)."
     noKit: "printable predates the kits; a silent update keeps its layout and changes the facts only"
     description: "One-page countdown to Avengers: Doomsday on Dec. 18, 2026, with seven dated rows from the July ticket report to the reported Dec. 17, 2027 Secret Wars date, each with a tick box."
     alt: "Printable Avengers: Doomsday countdown with seven dated rows from July 20 to Dec. 18, 2026 and the reported Dec. 17, 2027 Secret Wars date, each with a tick box"
@@ -53,17 +53,17 @@ hero:
 summary:
   - "The Walt Disney Company says Marvel Studios' Avengers: Doomsday arrives in theaters Dec. 18, 2026, a Friday, and closes out Disney's 2026 films."
   - "A Motion Picture Association (MPA) blog post of July 14, 2026, citing The Hollywood Reporter, put the runtime at two hours and 45 minutes and said it could be tweaked before the final cut."
-  - "From Nov. 28, 2026 the film is 20 days away in the U.S. Disney UK says it opens in UK cinemas Wednesday, Dec. 16, 2026."
+  - "From Dec. 10, 2026 the film is 8 days away in the U.S. Disney UK says it opens in UK cinemas Wednesday, Dec. 16, 2026."
   - "Other international dates, the MPA rating, IMAX, Dolby and 3D formats and standard-showing on-sale dates are not announced on the pages we checked."
 faq:
   - q: "When is the Avengers: Doomsday release date?"
     a: "Disney says Dec. 18, 2026, and Fandango lists Friday, Dec. 18, 2026."
   - q: "How many days until Avengers: Doomsday?"
-    a: "From Nov. 28, 2026 it is 20 days. From Dec. 1 it is 17 days."
+    a: "From Dec. 10, 2026 it is 8 days. From Dec. 11 it is 7 days."
   - q: "How long is Avengers: Doomsday?"
     a: "The Motion Picture Association blog, citing The Hollywood Reporter, reported two hours and 45 minutes in July 2026 and said it could change before the final cut."
   - q: "Are Avengers: Doomsday tickets on sale?"
-    a: "Premium-format Infinity Vision tickets were reported on sale from July 20, 2026. Fandango, checked Nov. 28, still shows no ticket on-sale and a notify-me message for some locations, and a general on-sale date is not announced."
+    a: "Premium-format Infinity Vision tickets were reported on sale from July 20, 2026. Fandango, checked Dec. 10, still shows no ticket on-sale and a notify-me message for some locations, and a general on-sale date is not announced."
   - q: "Is Avengers: Doomsday in IMAX?"
     a: "Disney said Endgame Encore in IMAX and Infinity Vision-certified theaters would carry a sneak peek. IMAX showings of Doomsday itself are not announced."
   - q: "What is the UK release date?"
@@ -84,7 +84,7 @@ sources:
   - title: "Avengers: Doomsday (2026) movie overview"
     url: "https://www.fandango.com/avengers-doomsday-2026-237176/movie-overview"
     publisher: "Fandango"
-    date: "2026-11-28"
+    date: "2026-12-10"
   - title: "Avengers: Doomsday"
     url: "https://www.cinemark.com/movies/avengers-doomsday"
     publisher: "Cinemark"
@@ -118,8 +118,8 @@ We counted from the calendar. Dec. 18, 2026 is a Friday.
 
 | From | Days to Dec. 18, 2026 |
 |---|---|
-| Sat., Nov. 28 | 20 |
 | Tue., Dec. 1 | 17 |
+| Thu., Dec. 10 | 8 |
 | Fri., Dec. 11 | 7 |
 | Thu., Dec. 17 | 1 |
 
@@ -133,7 +133,7 @@ The MPA blog post of July 14, 2026, citing The Hollywood Reporter, gives a runti
 
 Partly. The MPA blog, citing The Hollywood Reporter, says premium-format tickets became available July 20, 2026, "five months ahead of the release date." The format is Infinity Vision, which the post describes as "the new large-format designation that Disney announced would be available for select Doomsday theater screens." The Cinemark page for the film says "See it in Infinity Vision."
 
-For other showings, the Fandango page, checked Nov. 28, shows no ticket on-sale and says "We'll notify you when tickets go on sale in your area" for some locations. A general on-sale date for standard showings is not announced on the pages we checked.
+For other showings, the Fandango page, checked Dec. 10, shows no ticket on-sale and says "We'll notify you when tickets go on sale in your area" for some locations. A general on-sale date for standard showings is not announced on the pages we checked.
 
 ## What is the road to Avengers: Doomsday?
 
