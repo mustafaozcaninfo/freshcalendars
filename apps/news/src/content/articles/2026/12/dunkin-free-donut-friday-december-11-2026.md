@@ -103,7 +103,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas-day/"
     label: "When is Christmas Day 2026?"
-related: [dunkin-christmas-day-2026-open-hours, dunkin-holiday-menu-2026-november-4-avengers-doomsday-menu, starbucks-december-2026-snowcap-marshmallow-bearista-december-1]
+related: [dunkin-christmas-day-2026-open-hours, el-pollo-loco-twelve-days-of-pollo-2026, 7-brew-7-days-of-7-brew-december-2026]
 draft: false
 ---
 

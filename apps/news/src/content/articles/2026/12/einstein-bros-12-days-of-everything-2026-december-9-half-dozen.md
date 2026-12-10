@@ -103,7 +103,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [moes-welcome-to-moes-day-december-9-2026, dollar-general-24-days-of-savings-2026-daily-deals-december-6-12, ulta-big-holiday-beauty-sale-2026-december-6-12-deals]
+related: [moes-welcome-to-moes-day-december-9-2026, el-pollo-loco-twelve-days-of-pollo-2026, 7-brew-7-days-of-7-brew-december-2026]
 downloads:
   - group: "12 Days of Everything 2026 Deal Calendar printables"
     title: "12 Days of Everything 2026 Deal Calendar, Einstein Bros."
