@@ -64,6 +64,8 @@
   if(!ok) return;
   var phone=window.matchMedia && matchMedia('(max-width:640px)').matches;
   if(isProduct && phone) return;
+  /* Since Dec. 11, 2026 the sticky buy bar also shows on wide screens ("fc-dock" below), so the product card would repeat it. */
+  if(isProduct && document.querySelector('[data-cr-dock]') && 'IntersectionObserver' in window) return;
   function ev(name,p){ try{ if(window.gtag) gtag('event',name,p||{}); }catch(e){} }
   function esc(s){ var d=document.createElement('div'); d.textContent=s; return d.innerHTML; }
   function mount(inner,kind){
@@ -168,5 +170,27 @@
   }
   var k=0; function wait(){ if(build() || ++k>20) return; setTimeout(wait,500); }
   if(document.readyState==='complete') setTimeout(wait,1200); else addEventListener('load',function(){ setTimeout(wait,1200); });
+})();
+</script>
+<script>
+/* fc-dock: the theme's sticky buy bar (title, price, retailer button) only shows on phones. Clarity, Dec. 11,
+   2026: on desktop 6% of clicks reached the retailer button against 20% of taps on phones, and the button
+   scrolls away with the right column. From 768 px up this shows the same bar once the "Where to buy" row has
+   left the top of the screen, and hides it again at the footer. The theme's own script keeps the bar's
+   hidden attribute on wide screens, so the class fc-dock-on (styles in header-scripts.html) displays it. */
+(function(){
+  var dock=document.querySelector('[data-cr-dock]'), anchor=document.querySelector('.fs-pp-offers');
+  if(!dock || !anchor || !('IntersectionObserver' in window) || !window.matchMedia) return;
+  var wide=matchMedia('(min-width:768px)'), above=false, foot=false;
+  function render(){
+    var on=wide.matches && above && !foot;
+    dock.classList.toggle('fc-dock-on',on);
+    /* after the theme's own observer, which marks the bar aria-hidden on wide screens */
+    if(wide.matches) setTimeout(function(){ dock.setAttribute('aria-hidden', on ? 'false' : 'true'); },0);
+  }
+  new IntersectionObserver(function(es){ es.forEach(function(e){ above=!e.isIntersecting && e.boundingClientRect.top<0; }); render(); }).observe(anchor);
+  var f=document.querySelector('footer');
+  if(f) new IntersectionObserver(function(es){ es.forEach(function(e){ foot=e.isIntersecting; }); render(); }).observe(f);
+  if(wide.addEventListener) wide.addEventListener('change',render);
 })();
 </script>
