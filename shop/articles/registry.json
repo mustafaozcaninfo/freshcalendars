@@ -304,13 +304,11 @@
  },
  {
   "slug": "best-calendar-year-planners",
+  "id": 8,
+  "title": "Best 2027 Planners: 9 Picks by Date Range, Size and Paper",
   "type": "legacy",
   "primary_query": "best 2027 planners: 9 picks by date range, size and paper",
   "cluster": "best-calendar-year-planners",
-  "id": 8,
-  "title": "Best 2027 Planners: 9 Picks by Date Range, Size and Paper",
-  "enabled": true,
-  "published_at": "2026-11-09T11:50:00.000000Z",
   "products": [
    118,
    191,
@@ -324,7 +322,7 @@
   ],
   "h2": [
    "How the nine 2027 planners were compared",
-   "Lowest cost per month in a 12-month planner: Traceform A5 weekly",
+   "Best for 100 gsm paper: Traceform A5 weekly",
    "Highest score: Amoroud 6.4 x 8.5 in weekly and monthly planner",
    "Best for 15-minute appointments: Poluma 8.26 x 11.4 in appointment book",
    "Best for big monthly pages: Artfan 9 x 11 in monthly planner",
@@ -336,28 +334,32 @@
    "Which 2027 planners state a paper weight?",
    "Which planners start in January 2027?"
   ],
+  "related": [],
+  "image": "https://images.pexels.com/photos/3983719/pexels-photo-3983719.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "published_at": "2026-11-09T11:50:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
    "118": 33.5,
-   "191": 43.18,
-   "196": 6.64,
-   "203": 9.99,
+   "191": 59.99,
+   "196": 12.99,
+   "203": 13.49,
    "212": 6.99,
-   "234": 11.99,
+   "234": 12.99,
    "249": 13.99,
    "281": 40.99,
-   "282": 9.97
-  },
-  "price_checked": "2026-11-21"
+   "282": 5.49
+  }
  },
  {
   "slug": "planner-dates-and-holidays",
+  "id": 9,
+  "title": "2027 Planner Dates: Holidays, Days Off and 52 ISO Weeks",
   "type": "legacy",
   "primary_query": "2027 planner dates: holidays, days off and 52 iso weeks",
   "cluster": "planner-dates-and-holidays",
-  "id": 9,
-  "title": "2027 Planner Dates: Holidays, Days Off and 52 ISO Weeks",
-  "enabled": true,
-  "published_at": "2026-11-09T13:25:00.000000Z",
   "products": [
    118,
    196,
@@ -380,15 +382,21 @@
    "A wall layout for 2027 and 2028: Feteulo 2-year calendar",
    "Free printables for the same 2027 dates"
   ],
+  "related": [],
+  "image": "https://images.unsplash.com/photo-1745123191990-1e3e25bebddd?ixid=M3w5NTExMTl8MHwxfHNlYXJjaHwxfHxleGlzdGluZ3xlbnwxfDB8fHwxNzk2OTI5NzYxfDA&ixlib=rb-4.1.0&w=2400&fit=max&q=85&fm=jpg",
+  "published_at": "2026-11-09T13:25:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
    "118": 33.5,
-   "196": 7.58,
-   "203": 13.99,
-   "212": 8.99,
-   "234": 11.99,
-   "291": 9.99
-  },
-  "price_checked": "2026-11-13"
+   "196": 12.99,
+   "203": 13.49,
+   "212": 6.99,
+   "234": 12.99,
+   "291": 11.99
+  }
  },
  {
   "slug": "best-gratitude-journals",
@@ -2026,13 +2034,11 @@
  },
  {
   "slug": "dated-vs-undated-planner",
+  "id": 53,
+  "title": "Dated vs Undated Planner: Cost Per Month and Pages Wasted",
   "type": "legacy",
   "primary_query": "dated vs undated planner: cost per month and pages wasted",
   "cluster": "dated-vs-undated-planner",
-  "id": 53,
-  "title": "Dated vs Undated Planner: Cost Per Month and Pages Wasted",
-  "enabled": true,
-  "published_at": "2026-11-20T14:30:00.000000Z",
   "products": [
    126,
    196,
@@ -2046,9 +2052,16 @@
    "Which planner suits which planning habit?",
    "Free pages to try undated planning first"
   ],
+  "related": [],
+  "image": "https://images.unsplash.com/photo-1641591375898-4ea428706d0d?ixid=M3w5NTExMTl8MHwxfHNlYXJjaHwyfHxleGlzdGluZ3xlbnwxfDB8fHwxNzk2OTI5NzYxfDA&ixlib=rb-4.1.0&w=2400&fit=max&q=85&fm=jpg",
+  "published_at": "2026-11-20T14:30:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
    "126": 9.99,
-   "196": 9.99,
+   "196": 12.99,
    "1252": 24.99,
    "1472": 7.99
   }
@@ -2087,13 +2100,11 @@
  },
  {
   "slug": "planner-vs-bullet-journal",
+  "id": 55,
+  "title": "Planner vs Bullet Journal: Paper, Pages and Cost Per Page",
   "type": "legacy",
   "primary_query": "planner vs bullet journal: paper, pages and cost per page",
   "cluster": "planner-vs-bullet-journal",
-  "id": 55,
-  "title": "Planner vs Bullet Journal: Paper, Pages and Cost Per Page",
-  "enabled": true,
-  "published_at": "2026-11-21T07:00:00.000000Z",
   "products": [
    153,
    196,
@@ -2107,9 +2118,16 @@
    "Which suits you, by how you plan",
    "Try a printed spread before buying a notebook"
   ],
+  "related": [],
+  "image": "https://images.pexels.com/photos/9532308/pexels-photo-9532308.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "published_at": "2026-11-21T07:00:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
-   "153": 11.19,
-   "196": 8.99,
+   "153": 13.99,
+   "196": 12.99,
    "279": 19.99,
    "1113": 25.99
   }
@@ -2236,13 +2254,11 @@
  },
  {
   "slug": "how-to-make-a-habit-tracker",
+  "id": 60,
+  "title": "How to Make a Habit Tracker: A 31-Day Grid on 5 mm Dot Paper",
   "type": "legacy",
   "primary_query": "how to make a habit tracker: a 31-day grid on 5 mm dot paper",
   "cluster": "how-to-make-a-habit-tracker",
-  "id": 60,
-  "title": "How to Make a Habit Tracker: A 31-Day Grid on 5 mm Dot Paper",
-  "enabled": true,
-  "published_at": "2026-11-22T09:30:00.000000Z",
   "products": [
    503,
    1113,
@@ -2256,10 +2272,17 @@
    "Draw it yourself or buy the layout printed",
    "Where the tracker lives matters more than the layout"
   ],
+  "related": [],
+  "image": "https://images.pexels.com/photos/10999621/pexels-photo-10999621.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "published_at": "2026-11-22T09:30:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
    "503": 34.99,
    "1113": 25.99,
-   "1194": 11.99,
+   "1194": 14.99,
    "1252": 24.99
   }
  },
@@ -4590,19 +4613,19 @@
   "published_at": "2026-11-26T14:32:50.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-26",
+  "price_checked": "2026-12-10",
   "refresh_by": "2026-12-24",
   "prices": {
-   "290": 28.99,
-   "950": 7.99,
+   "290": 29.99,
+   "950": 9.99,
    "2887": 13.99,
-   "3613": 16.99,
+   "3613": 14.44,
    "9233": 18.99,
-   "9235": 13.59,
-   "9236": 15.19,
-   "9240": 12.49,
-   "9242": 6.64,
-   "9243": 9.99,
+   "9235": 16.99,
+   "9236": 19.99,
+   "9240": 17.99,
+   "9242": 17.99,
+   "9243": 13.99,
    "9252": 13.99,
    "9253": 17.99
   }
@@ -7809,21 +7832,20 @@
   "published_at": "2026-11-21T10:51:39.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-21",
+  "price_checked": "2026-12-10",
   "refresh_by": "2026-12-21",
   "prices": {
-   "5156": 15.49,
-   "5160": 25.49,
-   "5162": 16.99,
-   "5186": 31.99,
-   "5191": 19.99,
-   "5197": 23.9,
-   "5213": 19.96,
-   "5253": 31.99,
+   "5156": 18.99,
+   "5160": 29.99,
+   "5162": 22.98,
+   "5186": 33.99,
+   "5191": 24.99,
+   "5197": 30.99,
+   "5253": 39.99,
    "5470": 24.79,
-   "5516": 33.57,
+   "5516": 41.95,
    "5533": 29.3,
-   "5549": 16.99
+   "5549": 17.09
   }
  },
  {
@@ -8833,19 +8855,19 @@
   "published_at": "2026-11-21T21:08:33.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-21",
+  "price_checked": "2026-12-10",
   "refresh_by": "2026-12-21",
   "prices": {
-   "5072": 123.49,
-   "5074": 239.0,
-   "5075": 139.99,
-   "5082": 109.99,
-   "5095": 123.49,
-   "5101": 139.99,
+   "5072": 129.99,
+   "5074": 299.0,
+   "5075": 169.99,
+   "5082": 149.99,
+   "5095": 139.99,
+   "5101": 169.99,
    "5104": 129.99,
-   "5117": 149.83,
-   "5419": 134.99,
-   "5422": 199.99
+   "5117": 139.99,
+   "5419": 149.99,
+   "5422": 269.99
   }
  },
  {
@@ -9902,19 +9924,18 @@
   "published_at": "2026-11-28T19:12:09.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-28",
+  "price_checked": "2026-12-10",
   "refresh_by": "2026-12-28",
   "prices": {
-   "5098": 219.99,
-   "5426": 229.09,
-   "6070": 231.98,
-   "9685": 259.99,
-   "9951": 339.0,
-   "9965": 199.99,
-   "9974": 239.99,
-   "9976": 223.29,
-   "9977": 229.49,
-   "9987": 99.99
+   "5098": 229.98,
+   "5426": 269.99,
+   "6070": 229.99,
+   "9685": 254.99,
+   "9951": 309.99,
+   "9974": 219.99,
+   "9976": 249.99,
+   "9977": 269.99,
+   "9987": 233.99
   }
  },
  {
