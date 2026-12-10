@@ -3,7 +3,7 @@ title: "Pasco County Schools Calendar 2026-27: Winter Break Dec. 21-Jan. 4"
 description: "Pasco County Schools calendar 2026-27: no school Dec. 21-Jan. 4 and March 22-26. Students start Aug. 13 and finish May 28; two Fridays may be off."
 type: news
 publishedAt: "2026-11-04T14:40:00-05:00"
-updatedAt: "2026-11-04T14:40:00-05:00"
+updatedAt: "2026-12-10T17:25:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["pasco county school calendar 2026-27", "pasco spring break 2027", "pasco county schools last day 2027", "pasco winter break 2026"]
@@ -22,7 +22,7 @@ summary:
   - "Pasco County Schools students start Thursday, Aug. 13, 2026, and the last day is Friday, May 28, 2027."
   - "No school for students Nov. 23-27, 2026 (Thanksgiving Break), Dec. 21-31 and Jan. 1 (Winter Break), Jan. 4, 2027 (teacher planning day) and March 22-26, 2027 (Spring Break)."
   - "Two Fridays, Feb. 12 and April 16, 2027, are marked Student Day* and convert to no-school days if they are not needed as make-up time after the first semester."
-  - "June 1-4, 2027 are reserved as make-up days for extended closures; the district has not posted a 2027-28 calendar."
+  - "June 1-4, 2027 are reserved as make-up days for extended closures; the 2027-28 calendar, approved Nov. 3, 2026, starts students Thursday, Aug. 12, 2027."
 faq:
   - q: "When is Pasco County schools winter break in 2026?"
     a: "The calendar marks Dec. 21-31, 2026 and Jan. 1, 2027 as No School - Winter Break. Dec. 18 is the end of the second quarter and semester. Jan. 4 is a teacher planning day with no school for students; the next day on the calendar without a no-school mark is Tuesday, Jan. 5."
@@ -37,13 +37,16 @@ faq:
   - q: "Is there school on Veterans Day in Pasco County?"
     a: "The calendar shows no closure on Wednesday, Nov. 11, 2026."
   - q: "Has Pasco County Schools posted the 2027-28 calendar?"
-    a: "Not yet. This story covers the 2026-27 calendar, approved Nov. 4, 2025."
+    a: "Yes. The 2027-2028 Student/Teacher Calendar is marked \"Board Approved 11/3/2026.\" Students start Thursday, Aug. 12, 2027 and finish Friday, May 26, 2028. Work calendars for staff will be provided at a later date. This story covers the 2026-27 calendar, approved Nov. 4, 2025."
 sources:
   - title: "2026-2027 Student/Teacher Calendar (PDF)"
     url: "https://www.pasco.k12.fl.us/library/home/calendar_26_27.pdf"
     publisher: "Pasco County Schools"
   - title: "Calendar"
     url: "https://www.pasco.k12.fl.us/calendar"
+    publisher: "Pasco County Schools"
+  - title: "2027-2028 Student/Teacher Calendar (PDF)"
+    url: "https://www.pasco.k12.fl.us/library/home/calendar_27-28.pdf"
     publisher: "Pasco County Schools"
 internalLinks:
   - href: "/printable-school-calendar.html"
@@ -87,7 +90,6 @@ assets:
       unconfirmed:
         - { label: "Student Day* on Feb. 12 and April 16, 2027", why: "These days become no-school days if not needed as make-up time after the first semester; the district has not said which" }
         - { label: "June 1-4, 2027 make-up days", why: "Reserved for extended closure make-up; whether any will be used is not known" }
-        - { label: "2027-28 school calendar", why: "Not yet posted by the district" }
       family:
         - "Conferences"
         - "Picture day"
@@ -166,4 +168,21 @@ The calendar reserves June 1-4, 2027 as make-up days for extended closures, acco
 
 ## When does the Pasco County school year start and end?
 
-Teacher planning and PD run Aug. 5-12, with Secondary Meet the Teacher on Aug. 7 and Elementary Meet the Teacher on Aug. 10. Students start Thursday, Aug. 13, 2026 and finish Friday, May 28, 2027. State and District Assessments are listed May 3-28. The 2027-28 calendar is not yet posted. The free printable puts the district's dates on one page, and our [printable school-year calendar](/printable-school-calendar.html) page has more layouts.
+Teacher planning and PD run Aug. 5-12, with Secondary Meet the Teacher on Aug. 7 and Elementary Meet the Teacher on Aug. 10. Students start Thursday, Aug. 13, 2026 and finish Friday, May 28, 2027. State and District Assessments are listed May 3-28. The 2027-28 calendar is covered below. The free printable puts the district's dates on one page, and our [printable school-year calendar](/printable-school-calendar.html) page has more layouts.
+
+## Pasco County 2027-28 school calendar
+
+The district's calendar page links the "printable 2027-2028 Student/Teacher School Year Calendar" in PDF format, "Approved 11/3/26." The PDF header reads "Board Approved 11/3/2026." It says the calendar is for students and teachers only and that work calendars will be provided at a later date, so staff work calendars for 2027-28 are not yet posted. The 2026-27 dates above are unchanged.
+
+| Event | Dates |
+|---|---|
+| Students' first day | Thursday, Aug. 12, 2027 |
+| Thanksgiving Break | Mon., Nov. 22 to Fri., Nov. 26, 2027 |
+| Winter Break | Mon., Dec. 20 to Fri., Dec. 31, 2027 |
+| Teacher planning day, no school for students | Mon., Jan. 3, 2028 |
+| M. L. King Jr. Day | Jan. 17, 2028 |
+| Presidents' Day | Feb. 21, 2028 |
+| Spring Break | Mon., March 20 to Fri., March 24, 2028 |
+| Teacher planning day, no school for students | Mon., March 27, 2028 |
+| Students' last day | Friday, May 26, 2028 |
+| Memorial Day | May 29, 2028 |
