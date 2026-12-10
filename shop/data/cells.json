@@ -892,6 +892,38 @@
    "note": "21 new (25 imported; 3 rejected as sold on a wellness, focus or therapy promise, 1 copy)"
   },
   {
+   "cat": "alarm-clocks",
+   "status": "open",
+   "cid": 133,
+   "want": 14,
+   "min_price": 15,
+   "belongs": "children's clocks that change color or show a light at a set time (ok to wake, toddler clock); describe what the listing says the clock does, no sleep outcomes",
+   "must": "ok[- ]to[- ]wake|toddler (clock|alarm)|(sleep|wake) train|time[- ]to[- ]wake|stay[- ]in[- ]bed",
+   "queries": [
+    "ok to wake clock for kids",
+    "toddler alarm clock night light",
+    "kids sleep training clock"
+   ],
+   "salvage": "kids-ok-to-wake-clocks",
+   "note": "Salvage (Dec. 10): 12 OK-to-wake clock pages passed the writers on Dec. 9 and were lost with that run's cache. No sleep outcomes in the text. Top-up of an existing category: no mkcat, no move. The picks are the products already imported hidden for the dropped cell kids-ok-to-wake-clocks (the platform returns them under their old ids; `batch.py post` puts them in this category). Write and publish what passes, however few; then delete the dropped cell's empty hidden category."
+  },
+  {
+   "cat": "perpetual-calendars",
+   "status": "open",
+   "cid": 135,
+   "want": 15,
+   "min_price": 10,
+   "belongs": "perpetual birthday calendars and family birthday boards with tags (no year printed)",
+   "must": "birthday.{0,40}(calendar|board|reminder|plaque)|(calendar|board).{0,40}birthday",
+   "queries": [
+    "perpetual birthday calendar wall",
+    "family birthday board with tags wooden",
+    "birthday reminder calendar plaque"
+   ],
+   "salvage": "birthday-calendars",
+   "note": "Salvage (Dec. 10): 13 birthday calendar pages passed the writers on Dec. 9 and were lost with that run's cache. Top-up of an existing category: no mkcat, no move. The picks are the products already imported hidden for the dropped cell birthday-calendars (the platform returns them under their old ids; `batch.py post` puts them in this category). Write and publish what passes, however few; then delete the dropped cell's empty hidden category."
+  },
+  {
    "cat": "bible-verse-daily-calendars",
    "status": "open",
    "test": "wave-2",
@@ -909,7 +941,8 @@
     "parent_id": 18,
     "subtitle": "Bible verse daily calendars, compared by format (dated or perpetual), translation named, size and pages.",
     "meta_title": "Bible Verse Daily Calendars"
-   }
+   },
+   "fallback": "page-a-day-calendars"
   },
   {
    "cat": "astrology-planners-and-datebooks",

@@ -244,3 +244,8 @@ Newest at the bottom. Each scheduled routine adds a few lines here (shop/ROUTINE
 - Guides: 274, all enabled, none scheduled. Live products 6,183. Hidden 1,176: 612 cleaned, 478 sold out, 86 others (76 unwritten imports of the last three days, which are the writers' rejects and the picks of dropped cells; 10 written pages hidden since Nov. 9 to 12 with no record).
 - Category 252 `digital-wall-clocks` (created Dec. 1, 34 live written products that also sit in `wall-clocks`, top text and meta written) was never enabled; enabled now. It is a split of `wall-clocks` (97 live) and the clocks family's one retest by a split (main rule 2, Hold). Routine 5 reads it on Dec. 21 with the test cells.
 - Hidden categories 271 `kids-ok-to-wake-clocks` (17 unwritten imports) and 285 `birthday-calendars` (15) belong to dropped cells; the Sunday tidy deletes their unwritten imports and then the empty categories (add 271 and 285 to `EMPTY_CATS`). The 10 old written pages go through `hidden_read.py` and `tidy_hidden.py` the same day.
+
+## 2026-12-10 managing session: no approved page is thrown away (the owner's order)
+
+- `ROUTINES.md`, Routine 2 step 4: a cell is dropped only at the pick, before any writer. After the writers, pages that passed are published in the cell's `fallback` category even when fewer than 15 passed.
+- Two salvage cells are first in the queue: the OK-to-wake clocks (into `alarm-clocks`, id 133) and the birthday calendars (into `perpetual-calendars`, id 135), whose approved pages of Dec. 9 were lost. They are top-ups with a `cid`; publish what passes, then delete the empty hidden categories 271 and 285.
