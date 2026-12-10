@@ -253,7 +253,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas-eve/"
     label: "When is Christmas Eve?"
-related: [uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, primark-christmas-opening-hours-2026-boxing-day, ikea-canada-holiday-hours-2026]
+related: [uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, primark-christmas-opening-hours-2026-boxing-day, toolstation-christmas-opening-hours-2026]
 downloads:
   - group: "IKEA UK Christmas Hours 2026-27 printables"
     title: "IKEA UK Christmas Hours 2026-27: All 26 Stores"
