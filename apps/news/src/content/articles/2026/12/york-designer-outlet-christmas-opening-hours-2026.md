@@ -110,7 +110,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [bicester-village-christmas-opening-hours-2026, bridgend-designer-outlet-christmas-opening-hours-2026, meadowhall-christmas-opening-hours-2026-boxing-day]
+related: [bicester-village-christmas-opening-hours-2026, bridgend-designer-outlet-christmas-opening-hours-2026, west-midlands-designer-outlet-christmas-opening-hours-2026]
 downloads:
   - group: "York Designer Outlet Christmas Hours 2026-27 printables"
     title: "York Designer Outlet Christmas Hours 2026-27"
