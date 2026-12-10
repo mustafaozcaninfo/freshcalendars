@@ -4,7 +4,7 @@
  "cells": [
   {
    "cat": "weekly-desk-planner-pads",
-   "status": "open",
+   "status": "batch 1: picked",
    "want": 35,
    "min_price": 10,
    "per_brand": 3,
@@ -22,11 +22,12 @@
     "parent_id": 1,
     "subtitle": "Weekly planner pads for a desk, compared by sheet count, size and layout from each listing.",
     "meta_title": "Weekly Desk Planner Pads"
-   }
+   },
+   "cid": 307
   },
   {
    "cat": "planners-with-stickers",
-   "status": "open",
+   "status": "batch 1: picked",
    "want": 35,
    "min_price": 12,
    "per_brand": 3,
@@ -44,11 +45,12 @@
     "parent_id": 1,
     "subtitle": "2027 planners that come with stickers, compared by sticker count, layout and page size from each listing.",
     "meta_title": "Planners With Stickers for 2027"
-   }
+   },
+   "cid": 308
   },
   {
    "cat": "planners-for-men",
-   "status": "open",
+   "status": "dropped: 12 picks after two extra queries (most 2027 planners that name men are already in the shop, 82 of 223 results); nearly all say \"women and men\"",
    "want": 35,
    "min_price": 12,
    "per_brand": 3,
@@ -70,7 +72,7 @@
   },
   {
    "cat": "leather-cover-planners",
-   "status": "open",
+   "status": "batch 1: picked",
    "want": 35,
    "min_price": 12,
    "per_brand": 3,
@@ -88,7 +90,8 @@
     "parent_id": 1,
     "subtitle": "2027 planners with a leather or faux leather cover, compared by material stated, layout and page size from each listing.",
     "meta_title": "Leather Cover Planners for 2027"
-   }
+   },
+   "cid": 311
   },
   {
    "cat": "nurse-planners",
