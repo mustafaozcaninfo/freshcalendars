@@ -6129,7 +6129,7 @@
  {
   "slug": "stationery-advent-calendars",
   "id": 139,
-  "title": "Best Stationery Advent Calendars: 12 Picks by Cost per Day",
+  "title": "Best Stationery Advent Calendars: 10 Picks by Cost per Day",
   "type": "best",
   "primary_query": "best stationery advent calendar",
   "cluster": "stationery-advent-calendars",
@@ -6142,15 +6142,12 @@
    3328,
    3332,
    3334,
-   3337,
    3375,
-   5813,
-   5823
+   5813
   ],
   "h2": [
    "How we picked these stationery advent calendars",
    "Pens and desk supplies for an adult",
-   "A scrapbook and stationery kit for a child",
    "A first journal kit for a child, by listed age",
    "DIY journal kits without a listed age range",
    "Licensed stationery for a Hello Kitty fan",
@@ -6168,21 +6165,18 @@
   "published_at": "2026-11-13T06:19:06.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-13",
-  "refresh_by": "2026-12-01",
+  "price_checked": "2026-12-10",
+  "refresh_by": "2026-12-24",
   "prices": {
    "3308": 13.99,
-   "3312": 39.99,
    "3314": 19.99,
    "3318": 19.99,
    "3326": 24.99,
    "3328": 26.99,
    "3332": 29.99,
-   "3334": 22.99,
-   "3337": 15.99,
+   "3334": 21.99,
    "3375": 15.99,
-   "5813": 34.71,
-   "5823": 17.99
+   "5813": 34.71
   }
  },
  {
@@ -6761,12 +6755,11 @@
  {
   "slug": "lego-advent-calendars",
   "id": 149,
-  "title": "LEGO Advent Calendar 2026: 1 Set and 7 Block Alternatives",
+  "title": "LEGO Advent Calendar 2026: 7 Block Calendars Compared",
   "type": "best",
   "primary_query": "lego advent calendar 2026",
   "cluster": "lego-advent",
   "products": [
-   3632,
    3634,
    3635,
    3636,
@@ -6776,15 +6769,14 @@
    7556
   ],
   "h2": [
-   "How we chose these LEGO and building-block advent calendars",
-   "The LEGO-brand set, by what it builds",
+   "How we chose these building-block advent calendars",
    "A capsule-surprise block calendar",
    "Block calendars that build over a thousand pieces",
-   "Block calendars under a dollar a day",
+   "Block calendars at a dollar a day or less",
    "A character-figure block calendar",
-   "Which LEGO advent calendar has the most minifigures?",
+   "Is there a LEGO advent calendar with minifigures in this list?",
    "Which building-block advent calendar costs the least per piece?",
-   "When does a 24-door LEGO advent calendar open in 2026?"
+   "When does a 24-door building-block advent calendar open in 2026?"
   ],
   "related": [
    "stationery-advent-calendars",
@@ -6795,16 +6787,15 @@
   "published_at": "2026-11-20T19:30:55.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-19",
-  "refresh_by": "2026-11-27",
+  "price_checked": "2026-12-10",
+  "refresh_by": "2026-12-24",
   "prices": {
-   "3632": 85.99,
    "3634": 23.99,
    "3635": 32.97,
-   "3636": 12.99,
-   "3637": 15.99,
-   "3638": 25.52,
-   "3639": 28.49,
+   "3636": 14.99,
+   "3637": 17.99,
+   "3638": 23.3,
+   "3639": 35.99,
    "7556": 23.99
   }
  },
@@ -6822,12 +6813,12 @@
    3706,
    3707,
    3719,
-   3732,
    3735,
    3741,
    3750,
    3758,
-   4663
+   4663,
+   9798
   ],
   "h2": [
    "How we chose these beauty advent calendars",
@@ -6837,7 +6828,7 @@
    "Bath, lip and pamper picks",
    "Do beauty advent calendars have full-size products?",
    "How many days does a beauty advent calendar run?",
-   "What is inside the Sephora advent calendar in this list?",
+   "What is inside the Sephora advent calendars in this list?",
    "Which beauty advent calendar gives the most for under a hundred dollars?",
    "When does a 24-door beauty calendar open in 2026?"
   ],
@@ -6850,20 +6841,20 @@
   "published_at": "2026-11-19T08:34:04.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-19",
-  "refresh_by": "2026-11-27",
+  "price_checked": "2026-12-10",
+  "refresh_by": "2026-12-24",
   "prices": {
-   "3684": 22.99,
    "3687": 29.99,
-   "3692": 106.91,
-   "3706": 15.99,
+   "3692": 110.0,
+   "3706": 15.98,
    "3707": 65.0,
    "3719": 98.41,
    "3735": 30.0,
    "3741": 31.99,
    "3750": 14.99,
    "3758": 14.99,
-   "4663": 54.99
+   "4663": 54.99,
+   "9798": 145.33
   }
  },
  {
@@ -8075,21 +8066,19 @@
  {
   "slug": "advent-calendars-for-women",
   "id": 174,
-  "title": "Advent Calendar for Women: 11 Picks by Cost per Day",
+  "title": "Advent Calendar for Women: 9 Picks by Cost per Day",
   "type": "gift",
   "primary_query": "advent calendar for women",
   "cluster": "women-advent",
   "products": [
    3687,
    3698,
-   3704,
+   3707,
    3722,
-   3732,
    3753,
    3860,
    4217,
-   4708,
-   4710,
+   4416,
    4978
   ],
   "h2": [
@@ -8110,16 +8099,16 @@
   "published_at": "2026-11-19T04:02:35.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-19",
-  "refresh_by": "2026-11-27",
+  "price_checked": "2026-12-10",
+  "refresh_by": "2026-12-24",
   "prices": {
    "3687": 29.99,
-   "3722": 28.99,
-   "3753": 49.99,
+   "3698": 24.99,
+   "3707": 65.0,
+   "3753": 43.99,
    "3860": 28.49,
    "4217": 59.99,
-   "4708": 29.99,
-   "4710": 29.99,
+   "4416": 53.53,
    "4978": 155.0
   }
  },
@@ -8133,14 +8122,14 @@
   "products": [
    3698,
    3990,
-   3991,
-   3992,
+   4004,
+   4010,
+   4041,
    4043,
    4056,
    4714,
    4719,
-   4730,
-   4969
+   4730
   ],
   "h2": [
    "How we chose these jewelry advent calendars",
@@ -8160,18 +8149,19 @@
   "published_at": "2026-11-19T04:02:35.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-19",
-  "refresh_by": "2026-11-27",
+  "price_checked": "2026-12-10",
+  "refresh_by": "2026-12-24",
   "prices": {
+   "3698": 24.99,
    "3990": 14.99,
-   "3991": 15.99,
-   "3992": 17.99,
-   "4043": 39.99,
+   "4004": 17.99,
+   "4010": 15.99,
+   "4041": 19.99,
+   "4043": 24.99,
    "4056": 18.61,
-   "4714": 28.99,
+   "4714": 30.99,
    "4719": 16.99,
-   "4730": 79.95,
-   "4969": 15.19
+   "4730": 71.55
   }
  },
  {
