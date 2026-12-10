@@ -824,3 +824,13 @@ Every recorded click (4,043) and visit (14,076) was pulled and split by product 
 **Left alone:** category layout (the category tops test reads on Dec. 12 and 19), the sibling row's position, a "who it suits" summary beside the price (a writing job on every product).
 
 **Readout:** no split test is possible here. Compare desktop click-through for Dec. 12 to 18 with 23.7%, and filter Clarity by the `affiliate_click` event. Backup of the scripts before the change: `.cache/shop/backup/settings-store-2026-12-11-before-dock.json`.
+
+### Guides with no inbound links: 34 to 0 (Dec. 11, 2026)
+
+The platform's Internal Links page counted 52 live guides that no other guide links to (its list repeats rows; our own count over the synced corpus was 34, plus 54 guides with a single inbound link).
+
+- **`tools/article_links.py`** (new) gives every live guide at least two inbound links from related guides. Sources are hand-picked in `articles/also-links.json` where similarity alone chose badly, otherwise TF-IDF similarity plus shared products, with a floor of 0.15 and at most three added links a source. Each source gets one paragraph between `<!--fc-also-->` markers before its last H2, with one hand-written sentence per target ("For a clock that spells out the day, see day clocks under $30 by display and power."). No counts in the sentences, so a retitled guide does not make them wrong. The block is rebuilt on every run.
+- **Written:** 120 links in 92 guides (92 answers of 200, read back; backups `article-<id>-before-also` in `.cache/shop/backup/`). Three platform suggestions approved through Fresh Connect (237, 236, 223; change ids 11672 to 11674); a fourth (225) no longer fitted. Thirteen suggestions left pending: their anchors name another subject than the target.
+- **After:** the platform counts 0 orphans; `article_check.py --orphans` lists only the two unpublished guides. Two guides stay at one inbound link (cat and tea advent calendars: no second related guide above the floor).
+- **Routine:** after each article batch, `article_check.py --sync`, write a sentence in `also-links.json` for each new guide the plan reports as skipped, then `article_links.py --apply` and one cache clear.
+- **Read on Dec. 18:** indexed share of the 34 former orphans in `search_indexing`.

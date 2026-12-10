@@ -471,6 +471,19 @@ What the reads showed that day:
 - **Activity:** shows who changed what (`you` through the API, `FreshStore` for background work) and the owner's notifications, which carry the platform's estimated commission per batch of clicks.
 - **Google, Nov. 10 to Dec. 8:** 1,371 clicks, 153,537 impressions, click rate 0.89%, average position 15.6. Top pages by clicks: the Erin Condren, Happy Planner, Passion Planner and Hobonichi alternatives guides, the Bosch advent calendar product and the fishing advent calendars guide.
 
+**Fresh Connect, second pass (Dec. 11, 2026): what each tool is worth to us.**
+
+| Tool | Use |
+|---|---|
+| `search_indexing` (Google, Bing) | **Daily.** Per-page index status from Search Console, with counts and a 30-day trend, which no key route gives. Dec. 10: 6,872 pages known, 4,187 indexed (965 on Nov. 22), 2,685 excluded, 0 errors. The excluded pages listed are mostly advent products with "Discovered - currently not indexed" or "URL is unknown to Google". `filter: canonical` reported 7 rows whose Google canonical equals the page itself, so none is a real mismatch |
+| `search_performance` | **Weekly.** Queries and pages by clicks; Bing gives totals only (16 clicks, 291 impressions) |
+| `list_internal_links`, `internal_links` | **After every article batch.** The orphan count is the check; approve a suggestion only when its anchor names the target's subject. Its orphan list repeats rows and stops at 50, so count with `tools/article_links.py` |
+| `site_audit`, `recent_activity` | Weekly; the activity notifications carry the platform's estimated commission |
+| `get_site_health`, `search_engine_status`, `feature_access`, `chip_balance` | On demand. Health: all five checks pass. Feature dates: Never Add Dec. 15, Webhooks Dec. 17, Notion Dec. 18 |
+| `update_content`, `bulk_update_text`, `undo_change`, `restore_content` | For small text and SEO edits that should be undoable. Whole article bodies stay with the key and `fs.backup`: passing 20 KB of HTML through a tool call per article is slow, and each site has a daily limit on Fresh Connect changes |
+| `write_article`, `article_factory`, `keyword_ideas`, `fill_categories`, `draft_author_ratings`, `rewrite_stock_texts`, `create_sites` | Never: chips or AI text (section 3) |
+| `set_affiliate_tags`, `set_custom_css`, `apply_style`, `switch_template`, `set_site_live`, `clean_site`, `retire_catalogue`, `delete_content` | Never without the owner's yes in that conversation |
+
 ## 10. What the API cannot do (admin only)
 
 - Create API keys, or one key for several sites.
