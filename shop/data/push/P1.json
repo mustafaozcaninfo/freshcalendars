@@ -94,7 +94,7 @@
   },
   {
    "cat": "flower-and-botanical-calendars",
-   "status": "open",
+   "status": "in work",
    "want": 45,
    "min_price": 10,
    "per_brand": 4,
@@ -112,11 +112,12 @@
     "parent_id": 18,
     "subtitle": "2027 calendars with flowers and botanical art, compared by size, months covered, grid and paper from each listing.",
     "meta_title": "Flower and Botanical Calendars for 2027"
-   }
+   },
+   "cid": 329
   },
   {
    "cat": "travel-and-city-calendars",
-   "status": "open",
+   "status": "in work",
    "want": 45,
    "min_price": 10,
    "per_brand": 4,
@@ -134,11 +135,12 @@
     "parent_id": 18,
     "subtitle": "2027 calendars with cities, countries and travel photography, compared by size, months covered, grid and paper from each listing.",
     "meta_title": "Travel and City Calendars for 2027"
-   }
+   },
+   "cid": 330
   },
   {
    "cat": "space-and-astronomy-calendars",
-   "status": "open",
+   "status": "in work",
    "want": 45,
    "min_price": 10,
    "per_brand": 4,
@@ -156,7 +158,8 @@
     "parent_id": 18,
     "subtitle": "2027 calendars with space, astronomy and the night sky, compared by size, months covered, grid and paper from each listing.",
     "meta_title": "Space and Astronomy Calendars for 2027"
-   }
+   },
+   "cid": 331
   }
  ]
 }
