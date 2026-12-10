@@ -1,30 +1,30 @@
 # The week in numbers (generated, do not edit)
 
-Built 2026-12-10T00:03 UTC. Last 7 days against the 7 before. Sources: `traffic.md` (beacon), `clarity.md`, `search-console.md`. How to read them: `docs/ANALYTICS.md`.
+Built 2026-12-10T09:14 UTC. Last 7 days against the 7 before. Sources: `traffic.md` (beacon), `clarity.md`, `search-console.md`. How to read them: `docs/ANALYTICS.md`.
 
 ## Real readers (beacon)
 
 | | This week | Week before | Change |
 |---|---:|---:|---:|
-| Page views | 9,217 | 16,268 | -43% |
+| Page views | 9,592 | 16,282 | -41% |
 | Avg. seconds on page | 53 | 45 | +19% |
 | Avg. deepest scroll | 22% | 18% | |
-| Views from inside the site | 4.2% | 3.7% | |
+| Views from inside the site | 4.1% | 3.9% | |
 
-Devices: desktop 6,425 (53 s, 19% scroll) · mobile 4,782 (49 s, 23% scroll) · tablet 109 (84 s, 33% scroll)
+Devices: desktop 6,387 (54 s, 19% scroll) · mobile 4,707 (49 s, 23% scroll) · tablet 105 (76 s, 33% scroll)
 
 ## Clarity (daily average)
 
 | | This week | Week before |
 |---|---:|---:|
-| Sessions a day | 1,657 | 2,164 |
-| Pages per session | 1.38 | 1.41 |
-| Mobile scroll | 19% | 19% |
-| Mobile active seconds | 37 | 38 |
+| Sessions a day | 1,585 | 2,078 |
+| Pages per session | 1.40 | 1.42 |
+| Mobile scroll | 19% | 18% |
+| Mobile active seconds | 37 | 36 |
 
 ## Bing search (also Yahoo and DuckDuckGo)
 
-- last 7 days with data: 4,570 clicks, 366,244 impressions (week before: 5,252 clicks, -13%)
+- last 7 days with data: 4,465 clicks, 325,240 impressions (week before: 5,312 clicks, -16%)
 
 ## Google search (/news/, web)
 
@@ -33,23 +33,23 @@ Devices: desktop 6,425 (53 s, 19% scroll) · mobile 4,782 (49 s, 23% scroll) · 
 
 ## Most read categories
 
-- sports: 3,183 views (-29%), 18 per story
-- puzzles: 1,716 views (-7%), 13 per story
-- holidays: 1,676 views (-38%), 12 per story
-- retail-dates: 1,211 views (-65%), 8 per story
-- uk-canada: 763 views (+32%), 7 per story
-- entertainment: 712 views (-0%), 14 per story
+- sports: 3,177 views (-25%), 18 per story
+- puzzles: 1,637 views (-12%), 13 per story
+- holidays: 1,621 views (-38%), 11 per story
+- retail-dates: 1,230 views (-61%), 8 per story
+- uk-canada: 765 views (+30%), 8 per story
+- entertainment: 703 views (-3%), 14 per story
 
 ## Most read stories
 
-- /news/cpkc-holiday-train-2026-schedule-stops-times/: 578 views, 91 s
-- /news/lhsaa-prep-classic-2026-superdome-schedule-kickoff-times/: 291 views, 88 s
+- /news/cpkc-holiday-train-2026-schedule-stops-times/: 540 views, 91 s
+- /news/lhsaa-prep-classic-2026-superdome-schedule-kickoff-times/: 316 views, 89 s
 - /news/nyt-connections-hints-answers-december-5-2026-1273/: 209 views, 59 s
-- /news/ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium/: 193 views, 129 s
-- /news/uil-football-state-championships-2026-schedule-att-stadium/: 189 views, 114 s
-- /news/taco-bell-december-2026-menu-horchata-flamin-hot/: 173 views, 28 s
-- /news/mands-christmas-opening-hours-2026-boxing-day/: 166 views, 35 s
-- /news/ossaa-football-state-championships-2026-schedule/: 166 views, 91 s
-- /news/khsaa-state-football-finals-2026-kroger-field-schedule/: 164 views, 88 s
-- /news/week-numbers-2027-calendar-printable/: 161 views, 21 s
+- /news/ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium/: 202 views, 122 s
+- /news/uil-football-state-championships-2026-schedule-att-stadium/: 198 views, 110 s
+- /news/taco-bell-december-2026-menu-horchata-flamin-hot/: 193 views, 29 s
+- /news/mands-christmas-opening-hours-2026-boxing-day/: 165 views, 35 s
+- /news/week-numbers-2027-calendar-printable/: 162 views, 22 s
+- /news/khsaa-state-football-finals-2026-kroger-field-schedule/: 161 views, 89 s
+- /news/ossaa-football-state-championships-2026-schedule/: 161 views, 92 s
 
