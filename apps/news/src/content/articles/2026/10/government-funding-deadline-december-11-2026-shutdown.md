@@ -1,12 +1,12 @@
 ---
 title: "Government Shutdown Deadline Dec. 11, 2026: Lame-Duck Calendar"
-description: "As of Dec. 9, 2026, Congress has not passed new funding; money runs out Dec. 11. A House committee bill would run to March 19, 2027. What a lapse affects."
+description: "As of Dec. 10, 2026, the House passed a stopgap to March 19, 2027; the Senate has not voted and funding runs out Dec. 11. What a lapse affects."
 type: news
 publishedAt: "2026-10-18T08:50:00-04:00"
-updatedAt: "2026-12-09T07:20:00-05:00"
+updatedAt: "2026-12-10T09:25:00-05:00"
 authors: [christina-gerland]
 category: planning
-keywords: ["government shutdown deadline 2026", "December 11 2026 shutdown", "continuing resolution 2027", "H.R. 6500", "lame duck session 2026"]
+keywords: ["government shutdown deadline 2026", "December 11 2026 shutdown", "continuing resolution 2027", "H.R. 1520", "lame duck session 2026"]
 dateline: "New York"
 hero:
   src: ../../../../assets/news/government-funding-deadline-december-11-2026-shutdown/government-funding-deadline-december-11-2026-shutdown.jpg
@@ -14,14 +14,17 @@ hero:
   title: "Federal government funding deadline, Friday, Dec. 11, 2026"
   caption: "Federal agencies are funded through Friday, Dec. 11, 2026 under a stopgap law signed Sept. 2; the deadline falls five weeks after Election Day."
 summary:
-  - "As of Wed., Dec. 9, 2026, Congress has not passed new funding; on Dec. 8 House Appropriations released a stopgap bill that would run to March 19, 2027."
+  - "As of Thu., Dec. 10, 2026, the House has passed a stopgap bill, 344 to 74 on Dec. 9, that extends funding through March 19, 2027; the Senate has not voted on it."
+  - "No law extending funding past Dec. 11 has been signed as of Dec. 10; the Senate vote date is not yet announced."
   - "Federal agencies are funded through Friday, Dec. 11, 2026, under H.R. 6500, signed Sept. 2 after a 370-48 House vote."
   - "Without new funding, money lapses at the end of Dec. 11, five weeks after the Nov. 3 election."
 faq:
   - q: "When is the next government shutdown deadline?"
-    a: "Friday, Dec. 11, 2026. A continuing resolution signed on Sept. 2, 2026 funds federal agencies through that date. As of Dec. 9, no new funding law has passed."
+    a: "Friday, Dec. 11, 2026. A continuing resolution signed on Sept. 2, 2026 funds federal agencies through that date. As of Dec. 10, no new funding law has been signed; the House passed a stopgap on Dec. 9 and the Senate has not voted on it."
   - q: "What law is funding the government now?"
     a: "H.R. 6500, the Continuing Appropriations and Extensions Act, 2027. President Trump signed it on Sept. 2, 2026, after the House agreed to the Senate's changes 370-48 on Sept. 1."
+  - q: "Has Congress passed a bill to avoid a shutdown?"
+    a: "Partly. As of Dec. 10, 2026, the House passed a bill 344 to 74 on Dec. 9 that extends funding through March 19, 2027. The Senate has not voted on it and no law has been signed."
   - q: "Is the government open right now?"
     a: "Yes. The new fiscal year began on Oct. 1, 2026, and the stopgap law kept agencies funded without a lapse."
   - q: "What happens if Congress misses Dec. 11?"
@@ -35,10 +38,26 @@ sources:
     url: "https://www.appropriations.senate.gov/news/majority/senate-appropriations-committee-releases-continuing-resolution-two-full-year-funding-bills"
     publisher: "Senate Committee on Appropriations"
     date: "2026-12-08"
+  - title: "House Passes Bill to Keep Government Open, Enact MilCon-VA and Leg Branch Appropriations"
+    url: "https://appropriations.house.gov/news/press-releases/house-passes-bill-keep-government-open-enact-milcon-va-and-leg-branch"
+    publisher: "House Committee on Appropriations"
+    date: "2026-12-09"
+  - title: "H.R. 1520 (EAH)"
+    url: "https://www.govinfo.gov/app/details/BILLS-119hr1520eah"
+    publisher: "GovInfo (U.S. Government Publishing Office)"
+    date: "2026-12-09"
+  - title: "Roll Call Votes 119th Congress - 2nd Session"
+    url: "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm"
+    publisher: "U.S. Senate"
+    date: "2026-12-10"
+  - title: "House passes funding stopgap, while Senate defers vote on its CR version"
+    url: "https://breakingdefense.com/2026/12/house-passes-funding-stopgap-while-senate-defers-vote-on-its-cr-version/"
+    publisher: "Breaking Defense"
+    date: "2026-12-09"
   - title: "Senate Floor Activity"
     url: "https://www.senate.gov/legislative/floor_activity_pail.htm"
     publisher: "U.S. Senate"
-    date: "2026-12-09"
+    date: "2026-12-10"
   - title: "Congressional Bill H.R. 6500 Signed into Law"
     url: "https://www.whitehouse.gov/briefings-statements/2026/09/congressional-bill-h-r-6500-signed-into-law/"
     publisher: "The White House"
@@ -82,14 +101,15 @@ related: [supreme-court-december-2026-arguments-dates-cases, medicare-open-enrol
 draft: false
 ---
 
-**As of Wednesday, Dec. 9, 2026, Congress has not passed new funding, so money for federal agencies runs out at the end of Friday, Dec. 11, under the stopgap law President Donald Trump signed Sept. 2; on Dec. 8 the House Appropriations Committee released a new stopgap bill that would run to March 19, 2027, and the Senate Appropriations Committee released its own.** The deadline falls five weeks after the Nov. 3 midterm election, in the lame-duck session, when a Congress whose members may already have lost their seats has to finish the year's spending bills.
+**As of Thursday, Dec. 10, 2026, no law extending federal funding has been signed, so money for federal agencies runs out at the end of Friday, Dec. 11, under the stopgap law President Donald Trump signed Sept. 2; the House passed a stopgap bill 344 to 74 on Dec. 9 that extends funding through March 19, 2027, and the Senate has not voted on it.** The deadline falls five weeks after the Nov. 3 midterm election, in the lame-duck session, when a Congress whose members may already have lost their seats has to finish the year's spending bills.
 
 ## Where the Dec. 11 funding deadline stands
 
-- **Dec. 8, 2026, House:** The House Appropriations Committee released the "Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027." Its release says "A clean, straightforward continuing resolution extends funding through March 19 2027," and the bill enacts two full-year bills, Legislative Branch and Military Construction and Veterans Affairs.
+- **Dec. 9, 2026, House:** The House passed the "Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027" "with a vote of 344 to 74," according to the House Appropriations Committee. The bill extends funding through March 19, 2027, and enacts the full-year Legislative Branch and Military Construction and Veterans Affairs bills. Breaking Defense also reported the vote. GovInfo lists the House-passed text as H.R. 1520, last action Dec. 9. Committee Chairman Tom Cole said Congress "needs to get a funding agreement to President Trump's desk."
+- **Dec. 8, 2026, House committee:** The committee had released the bill the day before the vote.
 - **Dec. 8, 2026, Senate:** The Senate Appropriations Committee released a "Further Continuing Appropriations Act, 2027" plus the full-year Military Construction and Veterans Affairs and Legislative Branch bills. Its page gives no end date or floor timing.
-- **Votes:** No bill number, floor vote or date for either chamber had been posted as of Dec. 9. The House Rules Committee's Dec. 9 meeting lists other bills, and the Senate floor log for Dec. 8 shows no appropriations vote. The vote date is not yet announced.
-- **Deadline:** Dec. 11 remains the operative deadline under H.R. 6500.
+- **Senate vote:** The Senate roll call list for the 2nd session of the 119th Congress shows no vote on H.R. 1520 or a continuing resolution through Dec. 9. The Senate floor log says it recessed at 7:52 p.m. on Dec. 9 and was to convene at 10:00 a.m. on Dec. 10. The Senate vote date is not yet announced.
+- **Deadline:** Dec. 11 remains the operative deadline under H.R. 6500. A lapse would start at 12:01 a.m. on Saturday, Dec. 12.
 
 ## What Congress passed
 
@@ -137,7 +157,8 @@ The most recent full shutdown, from Oct. 1 to Nov. 12, 2025, lasted 43 days, the
 - **Monday, Nov. 9:** Congress returned for the lame-duck session.
 - **Wednesday, Nov. 18:** The Senate made all twelve fiscal 2027 spending bills public; Cole pushed for full-year bills.
 - **Monday, Nov. 23, to Friday, Nov. 27:** Senate state work period for Thanksgiving (Nov. 26), per its tentative schedule; it has ended.
-- **Tuesday, Dec. 8:** House and Senate Appropriations Committees released stopgap bills; the House committee's would run to March 19, 2027.
+- **Tuesday, Dec. 8:** House and Senate Appropriations Committees released stopgap bills.
+- **Wednesday, Dec. 9:** The House passed its stopgap, 344 to 74; it extends funding through March 19, 2027. The Senate has not voted on it.
 - **Friday, Dec. 11:** Funding deadline.
 - **Sunday, Jan. 3, 2027:** The 119th Congress ends and the 120th begins.
 
