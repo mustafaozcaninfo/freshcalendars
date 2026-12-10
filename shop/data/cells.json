@@ -823,7 +823,7 @@
   },
   {
    "cat": "chinese-calendars-2027",
-   "status": "open",
+   "status": "live",
    "test": "wave-2",
    "want": 20,
    "min_price": 6,
@@ -839,11 +839,15 @@
     "parent_id": 18,
     "subtitle": "2027 Chinese calendars for the Year of the Goat, compared by format, size and the dates each listing prints.",
     "meta_title": "2027 Chinese Calendars"
-   }
+   },
+   "cid": 287,
+   "live": "2026-12-10",
+   "products": 15,
+   "note": "15 new, exactly the floor (17 imported, 2 color copies rejected): 9 wall calendars, 2 scrolls, 1 desk flip, 3 Vietnamese lunar calendars (2 of them daily tear-off)"
   },
   {
    "cat": "e-ink-calendars",
-   "status": "open",
+   "status": "dropped: on Dec. 10 nine queries gave 99 listings, 45 already in the shop (the e-ink calendars the shop holds sit in the digital calendar categories); the 10 that passed the filter were developer display boards, a monitor, photo frames and one meeting room scheduler. Category 288 stays hidden and empty; nothing imported",
    "test": "wave-2",
    "want": 20,
    "min_price": 40,
@@ -859,11 +863,12 @@
     "parent_id": 128,
     "subtitle": "E-ink calendar displays, compared by screen size, what they sync with, power and mounting from each listing.",
     "meta_title": "E-Ink Calendars and Displays"
-   }
+   },
+   "cid": 288
   },
   {
    "cat": "sand-timers",
-   "status": "open",
+   "status": "live",
    "test": "wave-2",
    "want": 25,
    "min_price": 8,
@@ -880,7 +885,11 @@
     "parent_id": 128,
     "subtitle": "Sand timers and hourglasses, compared by minutes, pieces in the set, size and material.",
     "meta_title": "Sand Timers and Hourglasses"
-   }
+   },
+   "cid": 289,
+   "live": "2026-12-10",
+   "products": 21,
+   "note": "21 new (25 imported; 3 rejected as sold on a wellness, focus or therapy promise, 1 copy)"
   },
   {
    "cat": "bible-verse-daily-calendars",
@@ -904,7 +913,7 @@
   },
   {
    "cat": "astrology-planners-and-datebooks",
-   "status": "open",
+   "status": "dropped: on Dec. 10 ten queries gave 175 listings; 71 have under five bullets (these are sold as books), 21 are in the shop, and 6 of the 11 that passed are astrology planners or datebooks (the rest wall calendars, a plain planner, a tarot journal). Category 290 stays hidden and empty; nothing imported. Needs the three-bullet rule for named brands (Llewellyn) in batch.py pick",
    "test": "wave-2",
    "want": 25,
    "min_price": 8,
@@ -921,11 +930,12 @@
     "parent_id": 1,
     "subtitle": "2027 astrology planners and datebooks, compared by layout, what each listing tracks and size.",
     "meta_title": "Astrology Planners and Datebooks"
-   }
+   },
+   "cid": 290
   },
   {
    "cat": "a5-daily-planners",
-   "status": "open",
+   "status": "live",
    "from": "daily-planners",
    "want": 30,
    "min_price": 15,
@@ -942,11 +952,15 @@
     "subtitle": "Daily planners in A5 size, compared by days covered, layout and paper from each listing.",
     "meta_title": "A5 Daily Planners"
    },
-   "added": "2026-12-09"
+   "added": "2026-12-09",
+   "cid": 291,
+   "live": "2026-12-10",
+   "products": 17,
+   "note": "7 moved in from daily-planners (20 live after), 10 new (12 imported, 2 rejected as sold on a focus or wellness promise)"
   },
   {
    "cat": "18-month-planners",
-   "status": "open",
+   "status": "dropped: on Dec. 10 no live weekly planner title names 18 months (nothing to move) and nine queries gave 15 planners before any writer rejection, four of them cover or size pairs; 34 of 89 listings are already in the shop under other parents. Category 292 stays hidden and empty; nothing imported. Viable as a split once the live titles carry the span",
    "from": "weekly-planners",
    "want": 30,
    "min_price": 15,
@@ -963,11 +977,12 @@
     "subtitle": "Planners that cover 18 months, compared by start month, layout and page size from each listing.",
     "meta_title": "18-Month Planners, 2027 to 2028"
    },
-   "added": "2026-12-09"
+   "added": "2026-12-09",
+   "cid": 292
   },
   {
    "cat": "b5-weekly-planners",
-   "status": "open",
+   "status": "dropped: on Dec. 10 four live titles name B5 or 7 x 10 and the pick gave 5 weekly planners of that size (73 listings, 16 in the shop, 34 another size). Nothing moved, category 293 stays hidden and empty",
    "from": "weekly-planners",
    "want": 30,
    "min_price": 15,
@@ -984,11 +999,12 @@
     "subtitle": "Weekly planners of about 7 x 10 inches, compared by layout, binding and months covered from each listing.",
     "meta_title": "B5 Weekly Planners, 7 x 10"
    },
-   "added": "2026-12-09"
+   "added": "2026-12-09",
+   "cid": 293
   },
   {
    "cat": "21-inch-digital-calendars-no-subscription",
-   "status": "open",
+   "status": "live",
    "from": "digital-wall-calendars",
    "want": 15,
    "min_price": 40,
@@ -999,14 +1015,17 @@
     "22 inch digital wall calendar no monthly fee",
     "21 inch smart family calendar subscription free"
    ],
-   "note": "Split of digital-wall-calendars (187 live on Dec. 9): 26 live titles name a 21 to 22 inch screen and no subscription. Standing decision 2: expect few new products; the move is the point.",
+   "note": "25 moved in from digital-wall-calendars (167 live after), 2 new: 53 of 60 listings were already in the shop",
    "new": {
     "title": "21 Inch Digital Calendars With No Subscription",
     "parent_id": 129,
     "subtitle": "Digital calendars with a 21 to 22 inch screen and no subscription, compared by resolution, storage and mount from each listing.",
     "meta_title": "21 Inch Digital Calendars With No Subscription"
    },
-   "added": "2026-12-09"
+   "added": "2026-12-09",
+   "cid": 294,
+   "live": "2026-12-10",
+   "products": 27
   },
   {
    "cat": "15-inch-digital-calendars-with-chore-charts",
