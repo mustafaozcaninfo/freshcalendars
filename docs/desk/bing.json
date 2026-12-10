@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T00:03:42.407Z",
+ "generatedAt": "2026-12-10T09:14:28.415Z",
  "site": "https://freshcalendars.com/",
  "daily": [
   {
@@ -2911,6 +2911,12 @@
    "Clicks": 690,
    "Date": "/Date(1796601600000)/",
    "Impressions": 46832
+  },
+  {
+   "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+   "Clicks": 631,
+   "Date": "/Date(1796688000000)/",
+   "Impressions": 43314
   }
  ],
  "queries": [
@@ -4027,6 +4033,14 @@
    "ctr": 0.018518518518518517
   },
   {
+   "key": "nascar 2027 schedule printable",
+   "clicks": 6,
+   "impressions": 108,
+   "posW": 490,
+   "position": 4.537037037037037,
+   "ctr": 0.05555555555555555
+  },
+  {
    "key": "ny giants 2026 schedule printable",
    "clicks": 1,
    "impressions": 108,
@@ -4203,14 +4217,6 @@
    "ctr": 0.1
   },
   {
-   "key": "nascar 2027 schedule printable",
-   "clicks": 4,
-   "impressions": 79,
-   "posW": 316,
-   "position": 4,
-   "ctr": 0.05063291139240506
-  },
-  {
    "key": "what time does the grey cup start on sunday",
    "clicks": 3,
    "impressions": 77,
@@ -4259,19 +4265,19 @@
    "ctr": 0.013888888888888888
   },
   {
-   "key": "snl 11/14/26",
-   "clicks": 1,
-   "impressions": 69,
-   "posW": 276,
-   "position": 4,
-   "ctr": 0.014492753623188406
-  },
-  {
    "key": "focker in law release",
    "clicks": 1,
    "impressions": 69,
    "posW": 345,
    "position": 5,
+   "ctr": 0.014492753623188406
+  },
+  {
+   "key": "snl 11/14/26",
+   "clicks": 1,
+   "impressions": 69,
+   "posW": 276,
+   "position": 4,
    "ctr": 0.014492753623188406
   },
   {
@@ -4305,14 +4311,6 @@
    "posW": 585,
    "position": 9,
    "ctr": 0.03076923076923077
-  },
-  {
-   "key": "2028 calendar printable free",
-   "clicks": 4,
-   "impressions": 65,
-   "posW": 469,
-   "position": 7.2153846153846155,
-   "ctr": 0.06153846153846154
   },
   {
    "key": "free printable calendar 2026 pdf",
@@ -4363,19 +4361,19 @@
    "ctr": 0.015873015873015872
   },
   {
-   "key": "connections november 26",
-   "clicks": 2,
-   "impressions": 63,
-   "posW": 504,
-   "position": 8,
-   "ctr": 0.031746031746031744
-  },
-  {
    "key": "meijer thanksgiving hours 2026",
    "clicks": 2,
    "impressions": 63,
    "posW": 189,
    "position": 3,
+   "ctr": 0.031746031746031744
+  },
+  {
+   "key": "connections november 26",
+   "clicks": 2,
+   "impressions": 63,
+   "posW": 504,
+   "position": 8,
    "ctr": 0.031746031746031744
   },
   {
@@ -4387,19 +4385,19 @@
    "ctr": 0.08064516129032258
   },
   {
-   "key": "connections november 24",
-   "clicks": 2,
-   "impressions": 62,
-   "posW": 434,
-   "position": 7,
-   "ctr": 0.03225806451612903
-  },
-  {
    "key": "is tj maxx open on thanksgiving",
    "clicks": 2,
    "impressions": 62,
    "posW": 124,
    "position": 2,
+   "ctr": 0.03225806451612903
+  },
+  {
+   "key": "connections november 24",
+   "clicks": 2,
+   "impressions": 62,
+   "posW": 434,
+   "position": 7,
    "ctr": 0.03225806451612903
   },
   {
@@ -4419,19 +4417,19 @@
    "ctr": 0.03333333333333333
   },
   {
-   "key": "mhsaa football finals schedule",
-   "clicks": 6,
-   "impressions": 60,
-   "posW": 180,
-   "position": 3,
-   "ctr": 0.1
-  },
-  {
    "key": "2027 calendar with weeks numbered",
    "clicks": 6,
    "impressions": 60,
    "posW": 120,
    "position": 2,
+   "ctr": 0.1
+  },
+  {
+   "key": "mhsaa football finals schedule",
+   "clicks": 6,
+   "impressions": 60,
+   "posW": 180,
+   "position": 3,
    "ctr": 0.1
   },
   {
@@ -4712,6 +4710,14 @@
    "impressions": 36,
    "posW": 108,
    "position": 3,
+   "ctr": 0.05555555555555555
+  },
+  {
+   "key": "2028 calendar printable free",
+   "clicks": 2,
+   "impressions": 36,
+   "posW": 324,
+   "position": 9,
    "ctr": 0.05555555555555555
   },
   {
@@ -5187,14 +5193,6 @@
    "ctr": 0.15384615384615385
   },
   {
-   "key": "connection hints for dec 3",
-   "clicks": 2,
-   "impressions": 12,
-   "posW": 24,
-   "position": 2,
-   "ctr": 0.16666666666666666
-  },
-  {
    "key": "2027 money challenge printable free printable",
    "clicks": 2,
    "impressions": 12,
@@ -5203,12 +5201,12 @@
    "ctr": 0.16666666666666666
   },
   {
-   "key": "santa tracker norad live 2026 schedule",
-   "clicks": 3,
-   "impressions": 11,
-   "posW": 11,
-   "position": 1,
-   "ctr": 0.2727272727272727
+   "key": "connection hints for dec 3",
+   "clicks": 2,
+   "impressions": 12,
+   "posW": 24,
+   "position": 2,
+   "ctr": 0.16666666666666666
   },
   {
    "key": "veterans day 2026 worksheets",
@@ -5216,6 +5214,14 @@
    "impressions": 11,
    "posW": 55,
    "position": 5,
+   "ctr": 0.2727272727272727
+  },
+  {
+   "key": "santa tracker norad live 2026 schedule",
+   "clicks": 3,
+   "impressions": 11,
+   "posW": 11,
+   "position": 1,
    "ctr": 0.2727272727272727
   },
   {
@@ -5227,19 +5233,19 @@
    "ctr": 0.36363636363636365
   },
   {
-   "key": "nyt connections dec 3",
-   "clicks": 2,
-   "impressions": 11,
-   "posW": 88,
-   "position": 8,
-   "ctr": 0.18181818181818182
-  },
-  {
    "key": "when are the snap payments for december 2026 coming",
    "clicks": 2,
    "impressions": 11,
    "posW": 33,
    "position": 3,
+   "ctr": 0.18181818181818182
+  },
+  {
+   "key": "nyt connections dec 3",
+   "clicks": 2,
+   "impressions": 11,
+   "posW": 88,
+   "position": 8,
    "ctr": 0.18181818181818182
   },
   {
@@ -6749,7 +6755,7 @@
    "ctr": 0.07278481012658228
   },
   {
-   "key": "https://freshcalendars.com/when-is/new-years-eve",
+   "key": "https://freshcalendars.com/when-is/new-years-eve/",
    "clicks": 9,
    "impressions": 316,
    "posW": 1580,
@@ -7349,19 +7355,19 @@
    "ctr": 0.11363636363636363
   },
   {
-   "key": "https://freshcalendars.com/news/wvssac-football-championships-2026-schedule-laidley-field/",
-   "clicks": 8,
-   "impressions": 44,
-   "posW": 220,
-   "position": 5,
-   "ctr": 0.18181818181818182
-  },
-  {
    "key": "https://freshcalendars.com/news/downloads/nhl-2026-27/edmonton-oilers-schedule-december-2026.pdf",
    "clicks": 8,
    "impressions": 44,
    "posW": 132,
    "position": 3,
+   "ctr": 0.18181818181818182
+  },
+  {
+   "key": "https://freshcalendars.com/news/wvssac-football-championships-2026-schedule-laidley-field/",
+   "clicks": 8,
+   "impressions": 44,
+   "posW": 220,
+   "position": 5,
    "ctr": 0.18181818181818182
   },
   {
@@ -7382,24 +7388,6 @@
   }
  ],
  "crawl": [
-  {
-   "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
-   "AllOtherCodes": 361,
-   "BlockedByRobotsTxt": 0,
-   "Code2xx": 2976,
-   "Code301": 166,
-   "Code302": 60,
-   "Code4xx": 33,
-   "Code5xx": 2,
-   "ConnectionTimeout": 1,
-   "ContainsMalware": 0,
-   "CrawledPages": 5151,
-   "CrawlErrors": 789,
-   "Date": "/Date(1794096000000)/",
-   "DnsFailures": 0,
-   "InIndex": 3035,
-   "InLinks": 392
-  },
   {
    "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
    "AllOtherCodes": 362,
@@ -7921,6 +7909,24 @@
    "DnsFailures": 0,
    "InIndex": 6672,
    "InLinks": 801
+  },
+  {
+   "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+   "AllOtherCodes": 1170,
+   "BlockedByRobotsTxt": 375,
+   "Code2xx": 7677,
+   "Code301": 349,
+   "Code302": 58,
+   "Code4xx": 61,
+   "Code5xx": 1,
+   "ConnectionTimeout": 0,
+   "ContainsMalware": 0,
+   "CrawledPages": 9521,
+   "CrawlErrors": 55,
+   "Date": "/Date(1796774400000)/",
+   "DnsFailures": 0,
+   "InIndex": 6947,
+   "InLinks": 889
   }
  ],
  "failed": []
