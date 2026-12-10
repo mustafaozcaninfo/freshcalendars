@@ -4,7 +4,7 @@
  "cells": [
   {
    "cat": "mini-wall-calendars",
-   "status": "applied, 8 pages of the batch to retry (429), category not yet enabled",
+   "status": "live",
    "want": 45,
    "min_price": 10,
    "per_brand": 4,
@@ -23,11 +23,13 @@
     "subtitle": "2027 calendars with any theme, in a mini format of about 7 x 7 inches, compared by size, months covered, grid and paper from each listing.",
     "meta_title": "Mini Wall Calendars for 2027"
    },
-   "cid": 303
+   "cid": 303,
+   "live": "2026-12-10",
+   "products": 27
   },
   {
    "cat": "desk-pad-calendars",
-   "status": "applied, 8 pages of the batch to retry (429), category not yet enabled",
+   "status": "live",
    "want": 45,
    "min_price": 10,
    "per_brand": 4,
@@ -46,11 +48,13 @@
     "subtitle": "2027 calendars with a tear-off or bound pad that lies flat on a desk (about 17 x 11 to 22 x 17 inches), compared by size, months covered, grid and paper from each listing.",
     "meta_title": "Desk Pad Calendars for 2027"
    },
-   "cid": 304
+   "cid": 304,
+   "live": "2026-12-10",
+   "products": 45
   },
   {
    "cat": "desk-easel-calendars",
-   "status": "applied, 8 pages of the batch to retry (429), category not yet enabled",
+   "status": "live",
    "want": 45,
    "min_price": 10,
    "per_brand": 4,
@@ -69,11 +73,13 @@
     "subtitle": "2027 calendars with a standing flip or easel calendar for a desk, compared by size, months covered, grid and paper from each listing.",
     "meta_title": "Desk Easel Calendars for 2027"
    },
-   "cid": 305
+   "cid": 305,
+   "live": "2026-12-10",
+   "products": 40
   },
   {
    "cat": "magnetic-fridge-calendars",
-   "status": "applied, 8 pages of the batch to retry (429), category not yet enabled",
+   "status": "9 pages live, category hidden; 24 more imported, 21 drafted and with the reviewer",
    "want": 45,
    "min_price": 10,
    "per_brand": 4,
@@ -92,11 +98,12 @@
     "subtitle": "2027 calendars with a dated 2027 calendar with a magnetic back for a refrigerator, compared by size, months covered, grid and paper from each listing.",
     "meta_title": "Magnetic Fridge Calendars for 2027"
    },
-   "cid": 306
+   "cid": 306,
+   "products": 9
   },
   {
    "cat": "three-month-wall-calendars",
-   "status": "applying",
+   "status": "live",
    "want": 30,
    "min_price": 10,
    "per_brand": 4,
@@ -115,11 +122,13 @@
     "subtitle": "2027 calendars with wall calendars that show three or four months at once, compared by size, months covered, grid and paper from each listing.",
     "meta_title": "Three-Month View Wall Calendars for 2027"
    },
-   "cid": 328
+   "cid": 328,
+   "live": "2026-12-10",
+   "products": 23
   },
   {
    "cat": "coloring-calendars",
-   "status": "applying",
+   "status": "live",
    "want": 30,
    "min_price": 10,
    "per_brand": 4,
@@ -138,11 +147,13 @@
     "subtitle": "2027 calendars with calendars whose pages are meant to be colored in, compared by size, months covered, grid and paper from each listing.",
     "meta_title": "Coloring Calendars for 2027"
    },
-   "cid": 332
+   "cid": 332,
+   "live": "2026-12-10",
+   "products": 16
   },
   {
    "cat": "recipe-and-food-calendars",
-   "status": "applying",
+   "status": "live",
    "want": 30,
    "min_price": 10,
    "per_brand": 4,
@@ -161,7 +172,9 @@
     "subtitle": "2027 calendars with recipes, food, baking or coffee, compared by size, months covered, grid and paper from each listing.",
     "meta_title": "Recipe and Food Calendars for 2027"
    },
-   "cid": 333
+   "cid": 333,
+   "live": "2026-12-10",
+   "products": 21
   },
   {
    "cat": "nfl-team-calendars",
