@@ -242,7 +242,7 @@
    "250": 14.95,
    "258": 12.54,
    "281": 40.99,
-   "282": 5.99,
+   "282": 5.49,
    "296": 11.19,
    "301": 14.99,
    "307": 11.95,
@@ -255,7 +255,7 @@
    "953": 16.99,
    "1247": 9.99,
    "1815": 8.99,
-   "3204": 35.12
+   "3204": 34.99
   }
  },
  {
@@ -586,61 +586,12 @@
   }
  },
  {
-  "slug": "gifts-for-artists-who-sketch",
-  "type": "legacy",
-  "primary_query": "gifts for artists who sketch: 11 picks matched to paper weight",
-  "cluster": "gifts-for-artists-who-sketch",
-  "id": 13,
-  "title": "Gifts for Artists Who Sketch: 11 Picks Matched to Paper Weight",
-  "enabled": true,
-  "published_at": "2026-11-10T07:20:00.000000Z",
-  "products": [
-   480,
-   481,
-   733,
-   981,
-   983,
-   988,
-   1314,
-   1319,
-   1549,
-   1713,
-   1718
-  ],
-  "h2": [
-   "How these eleven gifts were chosen",
-   "Which paper for which medium",
-   "Sketchbooks compared by cost per sheet",
-   "Under ten dollars: pencils, brush pens and two blank journals",
-   "Ten to twenty dollars: pencils, pens and a bigger journal",
-   "Over twenty dollars: a marker set, a pencil kit and a pad",
-   "A sketch a day in 2027: how many pages is that?",
-   "Free printables and where to browse"
-  ],
-  "prices": {
-   "480": 9.99,
-   "481": 9.99,
-   "733": 24.99,
-   "981": 21.99,
-   "983": 19.99,
-   "988": 15.66,
-   "1314": 27.99,
-   "1319": 15.97,
-   "1549": 5.88,
-   "1713": 14.99,
-   "1718": 7.99
-  },
-  "price_checked": "2026-11-13"
- },
- {
   "slug": "travel-journal-gifts-for-travelers",
+  "id": 14,
+  "title": "Travel Journal Gifts for Travelers: 8 Picks by Size and Pages",
   "type": "legacy",
   "primary_query": "travel journal gifts for travelers: 10 picks by size and pages",
   "cluster": "travel-journal-gifts-for-travelers",
-  "id": 14,
-  "title": "Travel Journal Gifts for Travelers: 8 Picks by Size and Pages",
-  "enabled": true,
-  "published_at": "2026-11-10T08:10:00.000000Z",
   "products": [
    256,
    840,
@@ -659,16 +610,23 @@
    "When to order a travel journal gift",
    "Related buying guides"
   ],
+  "related": [],
+  "image": null,
+  "published_at": "2026-11-10T08:10:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
-   "256": 19.1,
+   "256": 19.99,
    "840": 6.99,
    "871": 32.98,
-   "874": 16.39,
+   "874": 19.99,
    "875": 28.04,
    "879": 15.95,
-   "881": 9.95
-  },
-  "price_checked": "2026-11-13"
+   "881": 9.95,
+   "3110": 11.99
+  }
  },
  {
   "slug": "baby-memory-book-gifts-for-new-parents",
@@ -709,42 +667,6 @@
    "420": 39.99,
    "421": 24.95
   }
- },
- {
-  "slug": "baby-memory-book-gifts-for-new-parents",
-  "type": "legacy",
-  "primary_query": "baby memory book gifts for new parents: 7 picks by age range",
-  "cluster": "baby-memory-book-gifts-for-new-parents",
-  "id": 15,
-  "title": "Baby Memory Book Gifts for New Parents: 7 Picks by Age Range",
-  "enabled": true,
-  "published_at": "2026-11-10T08:35:00.000000Z",
-  "products": [
-   369,
-   370,
-   377,
-   378,
-   379,
-   420,
-   421
-  ],
-  "h2": [
-   "Seven books, three stages",
-   "Books for the baby's first year or first five",
-   "Pregnancy journals for parents who are still waiting",
-   "Timing a baby book gift",
-   "More baby and memory books"
-  ],
-  "prices": {
-   "369": 29.95,
-   "370": 18.96,
-   "377": 27.99,
-   "378": 19.96,
-   "379": 15.97,
-   "420": 39.99,
-   "421": 34.95
-  },
-  "price_checked": "2026-11-13"
  },
  {
   "slug": "planner-gifts-for-college-students",
@@ -896,45 +818,6 @@
   }
  },
  {
-  "slug": "best-page-a-day-calendars",
-  "type": "legacy",
-  "primary_query": "best 2027 page-a-day calendars: 10 picks, cost per day table",
-  "cluster": "best-page-a-day-calendars",
-  "id": 18,
-  "title": "Best 2027 Page-a-Day Calendars: 10 Picks, Cost per Day Table",
-  "enabled": true,
-  "published_at": "2026-11-13T09:30:00.000000Z",
-  "products": [
-   637,
-   638,
-   695,
-   1456,
-   1457,
-   1458,
-   1460,
-   1485,
-   1487,
-   1489
-  ],
-  "h2": [
-   "How the ten calendars were compared",
-   "What 365 days and 320 pages mean for 2027",
-   "Lowest cost per day: the blue Daily Word calendar",
-   "A word a day, wall or desk: Word of the Day",
-   "Largest listed page: Life Hacks",
-   "A holiday on every page: Every Day's A Holiday",
-   "For dry humor: the Sarcastic desk calendar",
-   "For quiz fans: Daily Trivia Quest",
-   "For curious people: OMG Facts",
-   "For 70s, 80s and 90s fans: Gen X Trivia",
-   "For word lovers: Forgotten English",
-   "For the desk that needs a talking point: the 3D Earth calendar",
-   "Can a page-a-day calendar also be a planner?",
-   "Which one suits a gift under the tree on Friday, December 25, 2026?"
-  ],
-  "image": "existing"
- },
- {
   "slug": "best-leather-journals",
   "type": "legacy",
   "primary_query": "best leather journals: 8 compared by pages, gsm and refills",
@@ -1032,13 +915,11 @@
  },
  {
   "slug": "best-journal-gift-sets",
+  "id": 22,
+  "title": "Best Journal Gift Sets: What Each Box Holds, Item by Item",
   "type": "legacy",
   "primary_query": "best journal gift sets: what each box holds, item by item",
   "cluster": "best-journal-gift-sets",
-  "id": 22,
-  "title": "Best Journal Gift Sets: What Each Box Holds, Item by Item",
-  "enabled": true,
-  "published_at": "2026-11-14T07:00:00.000000Z",
   "products": [
    155,
    214,
@@ -1058,13 +939,20 @@
    "What the money buys in each box",
    "When should a journal gift arrive?"
   ],
+  "related": [],
+  "image": null,
+  "published_at": "2026-11-14T07:00:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
-   "155": 7.09,
-   "214": 27.99,
+   "155": 8.48,
+   "214": 29.99,
    "223": 23.99,
    "231": 29.99,
-   "267": 8.49,
-   "1015": 7.19,
+   "267": 9.99,
+   "1015": 8.99,
    "1113": 25.99,
    "1141": 24.95
   }
@@ -1321,27 +1209,29 @@
   "slug": "wall-calendars-under-15",
   "id": 31,
   "title": "2027 Wall Calendars Under $15: 10 Compared by Price per Month",
-  "type": "legacy",
+  "type": "price",
   "primary_query": "2027 wall calendars under $15: 10 compared by price per month",
   "cluster": "wall-calendars-under-15",
   "products": [
    274,
    291,
-   292,
    300,
    938,
    945,
    946,
    950,
    955,
+   957,
    1425
   ],
   "h2": [
-   "How the ten wall calendars were priced and sorted",
-   "Calendars that run past December 2027",
-   "Pocket calendars for bills, tickets and cards",
-   "Family, big-print and academic wall calendars",
-   "When to buy, and what to do with a gap"
+   "How we chose these wall calendars under $15",
+   "Which wall calendar under $15 gives the most months for the money?",
+   "Which of these wall calendars have pockets?",
+   "Which wall calendars under $15 are large?",
+   "Is there a magnetic family wall calendar under $15?",
+   "What do you give up under $15?",
+   "Is there a free calendar to fill a gap before 2027?"
   ],
   "related": [],
   "image": "existing",
@@ -1349,37 +1239,38 @@
   "enabled": true,
   "pillar": false,
   "price_checked": "2026-12-10",
-  "refresh_by": null,
+  "refresh_by": "2026-12-24",
   "prices": {
    "274": 13.99,
    "291": 11.99,
-   "292": 7.99,
    "300": 12.69,
    "938": 9.98,
    "945": 6.69,
    "946": 14.99,
    "950": 9.99,
    "955": 7.99,
+   "957": 7.99,
    "1425": 9.99
   }
  },
  {
   "slug": "desk-calendars-under-15",
   "id": 32,
-  "title": "2027 Desk Calendars Under $15: 9 Compared by Size and Page Type",
-  "type": "legacy",
+  "title": "2027 Desk Calendars Under $15: 10 Compared by Size and Page Type",
+  "type": "price",
   "primary_query": "2027 desk calendars under $15: 10 compared by size and page type",
   "cluster": "desk-calendars-under-15",
   "products": [
    296,
-   298,
+   609,
    610,
    616,
    637,
    649,
    1456,
    1457,
-   1460
+   1460,
+   10326
   ],
   "h2": [
    "Four desk calendar formats and how cost per month was computed",
@@ -1400,17 +1291,18 @@
   "enabled": true,
   "pillar": false,
   "price_checked": "2026-12-10",
-  "refresh_by": null,
+  "refresh_by": "2026-12-24",
   "prices": {
    "296": 11.19,
-   "298": 11.79,
+   "609": 15.97,
    "610": 7.79,
    "616": 11.99,
    "637": 7.99,
    "649": 7.99,
    "1456": 9.99,
    "1457": 6.99,
-   "1460": 9.99
+   "1460": 9.99,
+   "10326": 11.99
   }
  },
  {
@@ -1572,53 +1464,6 @@
    "1506": 25.99,
    "1507": 19.99,
    "1832": 47.6
-  }
- },
- {
-  "slug": "best-budget-planners",
-  "type": "legacy",
-  "primary_query": "best budget planners: 9 picks by pages and cost per month",
-  "cluster": "best-budget-planners",
-  "id": 36,
-  "title": "Best Budget Planners: 9 Picks by Pages and Cost per Month",
-  "enabled": true,
-  "published_at": "2026-11-17T07:00:00.000000Z",
-  "products": [
-   207,
-   210,
-   211,
-   231,
-   711,
-   712,
-   1600,
-   1602,
-   1641
-  ],
-  "h2": [
-   "How the nine budget planners were picked",
-   "What each budget book holds",
-   "Price and cost per month",
-   "Most pages and the top Score: SUNEE A5",
-   "Cash envelopes with a planner: Clever Fox Premium",
-   "Bill pockets for paper statements: three 12-pocket books",
-   "Lowest cost per month: the 6.1 x 8.25 in book and And Per Se",
-   "For the envelope challenge: ENOMY A6 binder and Taja",
-   "How many months does each budget book cover?",
-   "Which budget planner lists the most debt-tracker pages?",
-   "What paper weight do these budget planners list?",
-   "How many pay dates does 2027 have?",
-   "Which budget planner suits a paper-and-pen method?"
-  ],
-  "prices": {
-   "207": 7.98,
-   "210": 13.99,
-   "211": 9.99,
-   "231": 29.99,
-   "711": 5.99,
-   "712": 11.99,
-   "1600": 8.99,
-   "1602": 9.99,
-   "1641": 35.99
   }
  },
  {
@@ -1804,60 +1649,12 @@
   }
  },
  {
-  "slug": "best-a5-planners",
-  "type": "legacy",
-  "primary_query": "best a5 planners 2027: 10 compared by listed size and dates",
-  "cluster": "best-a5-planners",
-  "id": 39,
-  "title": "Best A5 Planners 2027: 10 Compared by Listed Size and Dates",
-  "enabled": true,
-  "published_at": "2026-11-17T14:30:00.000000Z",
-  "products": [
-   196,
-   203,
-   208,
-   281,
-   326,
-   1252,
-   1297,
-   1442,
-   1472,
-   2918
-  ],
-  "h2": [
-   "How the ten A5 planners were compared",
-   "Lowest price with a 100 gsm sheet: Traceform weekly planner",
-   "Two A5 spirals with a head start: the 6.3 x 8.5 in hardcover pair",
-   "A5 with an academic calendar: July 2026 to June 2027",
-   "One A5 cover for five years: the 6.2 x 8.4 in monthly planner",
-   "One page per day: the 5.7 x 8.4 in daily planner with 7 a.m. to 8 p.m. hours",
-   "A refillable A5 binder: Fan&Ran leather",
-   "Undated A5 starts: Smart Planner Pro, the green weekly and Panda Planner",
-   "Is a 6.3 x 8.5 in planner still A5?",
-   "Dated, academic or undated: which A5 starts when you do?"
-  ],
-  "prices": {
-   "196": 9.99,
-   "203": 13.99,
-   "208": 8.99,
-   "281": 40.99,
-   "326": 8.99,
-   "1252": 24.99,
-   "1297": 9.99,
-   "1442": 15.99,
-   "1472": 7.99,
-   "2918": 12.16
-  }
- },
- {
   "slug": "best-pocket-calendars",
+  "id": 40,
+  "title": "Best 2027 Pocket Calendars: 8 Compared by Size and Months",
   "type": "legacy",
   "primary_query": "best 2027 pocket calendars: 8 compared by size and months",
   "cluster": "best-pocket-calendars",
-  "id": 40,
-  "title": "Best 2027 Pocket Calendars: 8 Compared by Size and Months",
-  "enabled": true,
-  "published_at": "2026-11-17T17:00:00.000000Z",
   "products": [
    391,
    392,
@@ -1884,15 +1681,22 @@
    "Which in-stock pocket calendar has the smallest footprint?",
    "How many months does the purple floral pocket calendar have left?"
   ],
+  "related": [],
+  "image": null,
+  "published_at": "2026-11-17T17:00:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
-   "391": 9.49,
+   "391": 8.99,
    "392": 9.99,
-   "394": 6.98,
+   "394": 7.99,
    "396": 7.99,
-   "1254": 5.99,
+   "1254": 6.99,
    "1327": 5.99,
-   "1328": 8.99,
-   "5960": 5.69
+   "1328": 8.87,
+   "5960": 7.99
   }
  },
  {
@@ -1934,13 +1738,11 @@
  },
  {
   "slug": "best-meal-planners",
+  "id": 42,
+  "title": "Best Meal Planners: 7 Picks by Sheets, Paper and Cost per Sheet",
   "type": "legacy",
   "primary_query": "best meal planners: 7 picks by sheets, paper and cost per sheet",
   "cluster": "best-meal-planners",
-  "id": 42,
-  "title": "Best Meal Planners: 7 Picks by Sheets, Paper and Cost per Sheet",
-  "enabled": true,
-  "published_at": "2026-11-18T09:30:00.000000Z",
   "products": [
    965,
    968,
@@ -1965,10 +1767,17 @@
    "Which meal planner sticks to a refrigerator?",
    "What is the difference between a meal planner and a recipe keeper?"
   ],
+  "related": [],
+  "image": null,
+  "published_at": "2026-11-18T09:30:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
    "965": 5.99,
    "968": 11.99,
-   "971": 7.58,
+   "971": 7.95,
    "990": 22.79,
    "1199": 11.99,
    "1212": 16.99,
@@ -2033,71 +1842,12 @@
   }
  },
  {
-  "slug": "best-desk-calendars",
-  "id": 43,
-  "title": "Best 2027 Desk Calendars: 10 Picks by Size, Months and Block Size",
-  "type": "legacy",
-  "primary_query": "best 2027 desk calendars: 10 picks by size, months and block size",
-  "cluster": "best-desk-calendars",
-  "products": [
-   296,
-   298,
-   299,
-   608,
-   609,
-   610,
-   611,
-   616,
-   1279,
-   3625
-  ],
-  "h2": [
-   "How the ten desk calendars were compared",
-   "Highest score: the 22 x 17 in desk pad with 12 monthly themes",
-   "For a stylish navy pad: the Mead Cambridge 21-3/4 x 17 in desk pad",
-   "For a desk that doubles as a wall: the 22 x 17 in pad with a woven backboard",
-   "Largest daily block: the AT-A-GLANCE academic pad, July 2026 to June 2027",
-   "Longest stretch on a mat: the 21-month desktop calendar",
-   "Lowest cost per month: GuassLee 18 months, January 2027 to June 2028",
-   "Small desk, scored: the 9.8 x 8.3 in floral standing flip",
-   "Standing flip with ruled blocks: the 10 x 8.3 in, 12-page calendar",
-   "Standing flip with goals and moon phases: the 10 x 8 in A-frame",
-   "Standing flip in six patterns: the 9.8 x 8.3 in mint-board calendar",
-   "Desk pad or standing flip: which one for which desk?",
-   "Should the calendar start in January 2027?",
-   "Which desk calendars run past December 2027?",
-   "Which desk calendars show the daily block size?",
-   "Which desk calendars can hang on a wall?"
-  ],
-  "related": [],
-  "image": "existing",
-  "published_at": "2026-11-18T12:00:00.000000Z",
-  "enabled": true,
-  "pillar": false,
-  "price_checked": "2026-12-10",
-  "refresh_by": null,
-  "prices": {
-   "296": 11.19,
-   "298": 11.79,
-   "299": 24.99,
-   "608": 9.99,
-   "609": 15.97,
-   "610": 7.79,
-   "611": 26.99,
-   "616": 11.99,
-   "1279": 20.69,
-   "3625": 21.78
-  }
- },
- {
   "slug": "best-dry-erase-calendars",
+  "id": 44,
+  "title": "Best Dry Erase Calendars: 10 Picks by Size, Surface and Layout",
   "type": "legacy",
   "primary_query": "best dry erase calendars: 10 picks by size, surface and layout",
   "cluster": "best-dry-erase-calendars",
-  "id": 44,
-  "title": "Best Dry Erase Calendars: 10 Picks by Size, Surface and Layout",
-  "enabled": true,
-  "published_at": "2026-11-18T14:30:00.000000Z",
   "products": [
    358,
    361,
@@ -2122,6 +1872,13 @@
    "Which dry erase calendar fits a refrigerator door?",
    "Can a dry erase calendar replace a printed one?"
   ],
+  "related": [],
+  "image": null,
+  "published_at": "2026-11-18T14:30:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
    "358": 17.99,
    "361": 24.69,
@@ -2129,10 +1886,10 @@
    "411": 49.99,
    "412": 39.99,
    "416": 13.99,
-   "417": 6.99,
+   "417": 4.99,
    "1448": 12.99,
    "1482": 189.99,
-   "1484": 132.99
+   "1484": 139.99
   }
  },
  {
@@ -2313,13 +2070,11 @@
  },
  {
   "slug": "passion-planner-alternatives",
+  "id": 50,
+  "title": "Passion Planner Alternatives: 7 Goal Planners, Cost per Page",
   "type": "legacy",
   "primary_query": "passion planner alternatives: 7 goal planners, cost per page",
   "cluster": "passion-planner-alternatives",
-  "id": 50,
-  "title": "Passion Planner Alternatives: 7 Goal Planners, Cost per Page",
-  "enabled": true,
-  "published_at": "2026-11-20T07:00:00.000000Z",
   "products": [
    196,
    279,
@@ -2346,8 +2101,15 @@
    "Which alternatives include a habit tracker?",
    "Which Passion Planner alternative has budget pages?"
   ],
+  "related": [],
+  "image": null,
+  "published_at": "2026-11-20T07:00:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
-   "196": 9.99,
+   "196": 12.99,
    "279": 19.99,
    "484": 29.95,
    "503": 34.99,
@@ -2461,13 +2223,11 @@
  },
  {
   "slug": "wall-calendar-vs-desk-calendar",
+  "id": 54,
+  "title": "Wall Calendar vs Desk Calendar: Size, Daily Space and Cost",
   "type": "legacy",
   "primary_query": "wall calendar vs desk calendar: size, daily space and cost",
   "cluster": "wall-calendar-vs-desk-calendar",
-  "id": 54,
-  "title": "Wall Calendar vs Desk Calendar: Size, Daily Space and Cost",
-  "enabled": true,
-  "published_at": "2026-11-20T17:00:00.000000Z",
   "products": [
    274,
    290,
@@ -2484,9 +2244,16 @@
    "Can one person use both a wall and a desk calendar?",
    "Print a month first"
   ],
+  "related": [],
+  "image": null,
+  "published_at": "2026-11-20T17:00:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
    "274": 13.99,
-   "290": 25.99,
+   "290": 29.99,
    "296": 11.19,
    "299": 24.99
   }
@@ -2651,39 +2418,6 @@
   }
  },
  {
-  "slug": "how-to-start-a-bullet-journal",
-  "type": "legacy",
-  "primary_query": "how to start a bullet journal: 7 steps and a first-week plan",
-  "cluster": "how-to-start-a-bullet-journal",
-  "id": 59,
-  "title": "How to Start a Bullet Journal: 7 Steps and a First-Week Plan",
-  "enabled": true,
-  "published_at": "2026-11-21T17:00:00.000000Z",
-  "products": [
-   270,
-   983,
-   1113,
-   1194
-  ],
-  "h2": [
-   "Step 1: Pick a notebook and check its dots",
-   "Step 2: Number the pages and start an index",
-   "Step 3: Write a key of four to six symbols",
-   "Step 4: Draw a future log for the next six months",
-   "Step 5: Set up the current month as a calendar page",
-   "Step 6: Add a daily log, then one collection",
-   "Step 7: Review at month end and move what is left",
-   "Your first seven days",
-   "Common first-month snags"
-  ],
-  "prices": {
-   "270": 13.59,
-   "983": 16.99,
-   "1113": 25.99,
-   "1194": 11.99
-  }
- },
- {
   "slug": "how-to-make-a-habit-tracker",
   "id": 60,
   "title": "How to Make a Habit Tracker: A 31-Day Grid on 5 mm Dot Paper",
@@ -2786,13 +2520,11 @@
  },
  {
   "slug": "how-to-organize-a-family-calendar",
+  "id": 63,
+  "title": "How to Organize a Family Calendar: 5 Steps and Which Format Fits",
   "type": "legacy",
   "primary_query": "how to organize a family calendar: 5 steps and which format fits",
   "cluster": "how-to-organize-a-family-calendar",
-  "id": 63,
-  "title": "How to Organize a Family Calendar: 5 Steps and Which Format Fits",
-  "enabled": true,
-  "published_at": "2026-11-22T17:00:00.000000Z",
   "products": [
    274,
    290,
@@ -2814,9 +2546,16 @@
    "What should go on a family calendar first?",
    "How do you keep one family calendar across two households?"
   ],
+  "related": [],
+  "image": null,
+  "published_at": "2026-11-22T17:00:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
    "274": 13.99,
-   "290": 25.99,
+   "290": 29.99,
    "361": 24.69,
    "1451": 52.99,
    "1552": 25.99
@@ -2866,35 +2605,6 @@
   }
  },
  {
-  "slug": "how-to-choose-a-wall-calendar",
-  "type": "legacy",
-  "primary_query": "how to choose a wall calendar: size, months and daily block math",
-  "cluster": "how-to-choose-a-wall-calendar",
-  "id": 64,
-  "title": "How to Choose a Wall Calendar: Size, Months and Daily Block Math",
-  "enabled": true,
-  "published_at": "2026-11-23T06:30:00.000000Z",
-  "products": [
-   274,
-   290,
-   291,
-   292,
-   294,
-   300,
-   955
-  ],
-  "h2": [
-   "Measure the wall first, then compare areas",
-   "How much writing room does one day get?",
-   "Which months should the pages cover?",
-   "Paper, coating and binding in the listings",
-   "Pockets and dry erase: when a calendar does more than a grid",
-   "Picks by answer",
-   "Test the plan on paper before buying"
-  ],
-  "image": "existing"
- },
- {
   "slug": "vertical-vs-horizontal-weekly-planner-layout",
   "type": "legacy",
   "primary_query": "vertical vs horizontal weekly planner layout: space per day",
@@ -2920,13 +2630,11 @@
  },
  {
   "slug": "dotted-journals-under-15",
+  "id": 66,
+  "title": "Dotted Journals Under $15: 8 Compared by Price per 100 Pages",
   "type": "legacy",
   "primary_query": "dotted journals under $15: 9 compared by price per 100 pages",
   "cluster": "dotted-journals-under-15",
-  "id": 66,
-  "title": "Dotted Journals Under $15: 8 Compared by Price per 100 Pages",
-  "enabled": true,
-  "published_at": "2026-11-23T09:00:00.000000Z",
   "products": [
    142,
    146,
@@ -2947,15 +2655,22 @@
    "Is 100 gsm enough for a dot grid journal?",
    "What the price cap leaves out"
   ],
+  "related": [],
+  "image": null,
+  "published_at": "2026-11-23T09:00:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
    "142": 9.99,
-   "146": 7.89,
-   "153": 11.19,
-   "154": 6.39,
-   "155": 7.09,
+   "146": 9.99,
+   "153": 13.99,
+   "154": 7.19,
+   "155": 8.48,
    "218": 9.99,
    "250": 14.95,
-   "1194": 11.99
+   "1194": 14.99
   }
  },
  {
@@ -3323,55 +3038,6 @@
   }
  },
  {
-  "slug": "best-academic-planners",
-  "type": "legacy",
-  "primary_query": "best academic planners 2026-2027: july start, price per month",
-  "cluster": "best-academic-planners",
-  "id": 75,
-  "title": "Best Academic Planners 2026-2027: July Start, Price per Month",
-  "enabled": true,
-  "published_at": "2026-11-23T11:30:00.000000Z",
-  "products": [
-   124,
-   126,
-   128,
-   706,
-   742,
-   893,
-   2283,
-   2918
-  ],
-  "h2": [
-   "How these eight planners were picked",
-   "July start or August start: what the dates cover",
-   "What each planner costs per month",
-   "A5 and hardcover: the BEZEND dot-grid planner",
-   "For middle and high school: Worpice 9 x 11 with 368 stickers",
-   "Checkered cover, 8.5 x 5.8 spiral: ZICOTO",
-   "5 x 8 and wirebound: Blue Sky Enterprise",
-   "Vertical weekly pages in 15-minute slots: Forvencer appointment book",
-   "August start with science, English and math pages: the blue 9 x 11",
-   "Waterproof PVC cover, A5 spiral: the 6.4 x 8.3 planner",
-   "For classroom planning: green teacher planner with nine class periods",
-   "How big a planner can a backpack carry?",
-   "Which academic planners start in July 2026?",
-   "Do any of these academic planners have a waterproof cover?",
-   "Which academic planner is built for lesson planning by class period?",
-   "How many months does the August-start academic planner cover?"
-  ],
-  "prices": {
-   "124": 8.99,
-   "126": 9.99,
-   "128": 7.99,
-   "706": 18.99,
-   "742": 4.24,
-   "893": 10.99,
-   "2283": 4.99,
-   "2918": 12.16
-  },
-  "image": "existing"
- },
- {
   "slug": "best-teacher-planners",
   "id": 76,
   "title": "Best Teacher Planners 2026-2027: Periods, Pages, Price per Week",
@@ -3578,53 +3244,6 @@
    "1079": 16.99,
    "1647": 9.99
   }
- },
- {
-  "slug": "best-lined-journals",
-  "type": "legacy",
-  "primary_query": "best lined journals: 10 compared by line spacing and page cost",
-  "cluster": "best-lined-journals",
-  "id": 79,
-  "title": "Best Lined Journals: 10 Compared by Line Spacing and Page Cost",
-  "enabled": true,
-  "published_at": "2026-11-23T17:45:00.000000Z",
-  "products": [
-   232,
-   1066,
-   1067,
-   1068,
-   1069,
-   1070,
-   1071,
-   1074,
-   1080,
-   1647
-  ],
-  "h2": [
-   "What the ten lined journals were measured on",
-   "Lowest price per page: the A5 black hardcover, 320 pages",
-   "Numbered pages and a contents spread: the A5 brown, 160 pages",
-   "Widest lines: Biuwory, 8.5 mm on 80 gsm paper",
-   "Most space per page: the 8.5 x 11 inch hardcover",
-   "A bigger softcover: B5, 304 numbered pages",
-   "Five A5 journals where the cover or page count decides",
-   "How wide is 7 mm ruling?",
-   "Do lined journals need 100 gsm paper?",
-   "Where to go next"
-  ],
-  "prices": {
-   "232": 14.39,
-   "1066": 8.49,
-   "1067": 5.72,
-   "1068": 15.19,
-   "1069": 5.99,
-   "1070": 8.49,
-   "1071": 15.14,
-   "1074": 17.59,
-   "1080": 15.99,
-   "1647": 9.49
-  },
-  "image": "existing"
  },
  {
   "slug": "best-refillable-journals",
@@ -3893,52 +3512,12 @@
   }
  },
  {
-  "slug": "best-bullet-journal-stencils",
-  "type": "legacy",
-  "primary_query": "best bullet journal stencils: 6 sets by size and price per stencil",
-  "cluster": "best-bullet-journal-stencils",
-  "id": 86,
-  "title": "Best Bullet Journal Stencils: 6 Sets by Size and Price per Stencil",
-  "enabled": true,
-  "published_at": "2026-11-24T15:15:00.000000Z",
-  "products": [
-   270,
-   301,
-   1145,
-   1147,
-   1149,
-   1410
-  ],
-  "h2": [
-   "Six journal stencil sets, sorted by what the listing states",
-   "Best fit for 5 mm dots: Midenco 36-piece set",
-   "Ruler and file bag included: Outus 48-piece set",
-   "A compact 12-piece journal set: Mr. Pen",
-   "Layouts plus stickers: ALODNY 24-piece set",
-   "A theme for every month: 36-piece seasonal set",
-   "For headings and labels only: 6-piece letter and number set",
-   "Will a stencil line up with my notebook's dots?",
-   "Which stencil suits which pen?",
-   "Planning the twelve monthly spreads of 2027"
-  ],
-  "prices": {
-   "270": 15.99,
-   "301": 13.99,
-   "1145": 9.99,
-   "1147": 4.99,
-   "1149": 13.99,
-   "1410": 7.59
-  }
- },
- {
   "slug": "best-sticky-notes-and-tabs-for-planners",
+  "id": 87,
+  "title": "Best Sticky Notes and Tabs for Planners: 8 Sets by Job and Price",
   "type": "legacy",
   "primary_query": "best sticky notes and tabs for planners: 8 sets by job and price",
   "cluster": "best-sticky-notes-and-tabs-for-planners",
-  "id": 87,
-  "title": "Best Sticky Notes and Tabs for Planners: 8 Sets by Job and Price",
-  "enabled": true,
-  "published_at": "2026-11-24T16:30:00.000000Z",
   "products": [
    578,
    579,
@@ -3966,6 +3545,13 @@
    "Which tabs mark the months in a planner?",
    "Tabs and notes for the planner year that starts Friday, January 1, 2027"
   ],
+  "related": [],
+  "image": null,
+  "published_at": "2026-11-24T16:30:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
    "578": 6.99,
    "579": 7.99,
@@ -3974,7 +3560,7 @@
    "657": 10.89,
    "1381": 5.99,
    "1401": 8.49,
-   "1429": 10.55
+   "1429": 10.33
   }
  },
  {
@@ -4023,46 +3609,6 @@
   }
  },
  {
-  "slug": "best-stamps-for-planners",
-  "type": "legacy",
-  "primary_query": "best stamps for planners: 7 picks, from clear sets to date stamps",
-  "cluster": "best-stamps-for-planners",
-  "id": 88,
-  "title": "Best Stamps for Planners: 7 Picks, From Clear Sets to Date Stamps",
-  "enabled": true,
-  "published_at": "2026-11-24T17:45:00.000000Z",
-  "products": [
-   464,
-   465,
-   496,
-   497,
-   498,
-   501,
-   3455
-  ],
-  "h2": [
-   "Seven stamp products for planners, grouped by what they print",
-   "Layout stamps: Zonon 18 designs on four sheets",
-   "One big weekly layout: CRASPIRE clear stamp sheet",
-   "Calendar layout stamps: CRASPIRE months, weeks and numbers",
-   "Fifteen colors: PMLAND washable craft ink pads",
-   "Lowest price per year of dates: refillable self-inking date stamp",
-   "Name-brand office stamp: Amazon Basics self-inking date stamp",
-   "Choose your size and ink: custom self-inking date stamp",
-   "Which ink pad goes with clear planner stamps?",
-   "Is a date stamp useful in a planner?"
-  ],
-  "prices": {
-   "464": 7.99,
-   "465": 9.0,
-   "496": 25.99,
-   "497": 8.47,
-   "498": 7.95,
-   "501": 8.99,
-   "3455": 6.59
-  }
- },
- {
   "slug": "moleskine-alternatives",
   "id": 89,
   "title": "Moleskine Alternatives: 7 Notebooks by Paper Weight and Cost per Page",
@@ -4102,44 +3648,6 @@
    "1067": 7.39,
    "1070": 9.99,
    "1194": 14.99
-  }
- },
- {
-  "slug": "moleskine-alternatives",
-  "type": "legacy",
-  "primary_query": "moleskine alternatives: 7 notebooks by paper weight and cost per page",
-  "cluster": "moleskine-alternatives",
-  "id": 89,
-  "title": "Moleskine Alternatives: 7 Notebooks by Paper Weight and Cost per Page",
-  "enabled": true,
-  "published_at": "2026-11-25T06:30:00.000000Z",
-  "products": [
-   214,
-   252,
-   829,
-   840,
-   1067,
-   1070,
-   1194
-  ],
-  "h2": [
-   "What we know about the original, and what we left out",
-   "How the seven were chosen",
-   "Lined hardcovers that cost less per page",
-   "Thicker paper for wet pens",
-   "Pocket-size notebooks for a coat or a purse",
-   "A larger page for the desk",
-   "Cost per 100 pages, worked out",
-   "If you already own the original"
-  ],
-  "prices": {
-   "214": 27.99,
-   "252": 24.95,
-   "829": 6.99,
-   "840": 6.63,
-   "1067": 5.72,
-   "1070": 8.49,
-   "1194": 11.99
   }
  },
  {
@@ -4409,38 +3917,6 @@
   }
  },
  {
-  "slug": "academic-year-weeks",
-  "type": "legacy",
-  "primary_query": "academic year 2026-2027 weeks: 52.1 in total, 42.7 aug. 17-jun. 11",
-  "cluster": "academic-year-weeks",
-  "id": 98,
-  "title": "Academic Year 2026-2027 Weeks: 52.1 in Total, 42.7 Aug. 17-Jun. 11",
-  "enabled": true,
-  "published_at": "2026-11-26T10:15:00.000000Z",
-  "products": [
-   124,
-   201,
-   1086,
-   2802,
-   2918
-  ],
-  "h2": [
-   "How the week counts are computed",
-   "Federal holidays inside the 2026-27 planner year",
-   "Planner weeks against school weeks",
-   "2026-27 planners that cover the span",
-   "Printables to plan the weeks yourself"
-  ],
-  "prices": {
-   "124": 8.99,
-   "201": 29.95,
-   "1086": 9.99,
-   "2802": 32.95,
-   "2918": 12.16
-  },
-  "image": "existing"
- },
- {
   "slug": "how-to-use-washi-tape-in-a-planner",
   "type": "legacy",
   "primary_query": "how to use washi tape in a planner: 6 steps and strip math",
@@ -4645,7 +4121,7 @@
  {
   "slug": "stocking-stuffers-for-planner-lovers",
   "id": 105,
-  "title": "Stocking Stuffers for Planner Lovers: 26 Picks Under $13",
+  "title": "Stocking Stuffers for Planner Lovers: 24 Picks Under $13",
   "type": "gift",
   "primary_query": "stocking stuffers for planner lovers",
   "cluster": "gifts-stocking",
@@ -4654,7 +4130,6 @@
    71,
    164,
    262,
-   265,
    267,
    470,
    478,
@@ -4663,7 +4138,6 @@
    774,
    902,
    1187,
-   1195,
    1259,
    1260,
    1327,
@@ -4679,10 +4153,10 @@
   ],
   "h2": [
    "Which stocking stuffer fits which planner lover",
-   "How 26 small gifts earned a place",
+   "How 24 small gifts earned a place",
    "Every stocking stuffer in one priced table",
    "Price bands, drawn as bars",
-   "Twenty-six small gifts by budget band",
+   "Twenty-four small gifts by budget band",
    "Which stuffers sit below their list price?",
    "Three stockings, each with a total",
    "Five small pairs for one stocking, with totals",
@@ -4706,24 +4180,22 @@
   "published_at": "2026-11-10T06:05:00.000000Z",
   "enabled": true,
   "pillar": true,
-  "price_checked": "2026-11-13",
+  "price_checked": "2026-12-10",
   "refresh_by": null,
   "prices": {
    "69": 11.59,
-   "71": 12.59,
+   "71": 10.44,
    "164": 9.99,
    "262": 11.99,
-   "265": 13.95,
    "267": 9.99,
    "470": 3.99,
    "478": 5.99,
    "657": 10.89,
    "769": 9.99,
-   "774": 8.99,
+   "774": 7.99,
    "902": 7.99,
-   "1187": 4.98,
-   "1195": 13.22,
-   "1259": 8.72,
+   "1187": 3.98,
+   "1259": 8.99,
    "1260": 6.29,
    "1327": 5.99,
    "1396": 3.99,
@@ -5216,65 +4688,6 @@
   }
  },
  {
-  "slug": "hardcover-journals-with-pen-holder",
-  "id": 117,
-  "title": "Hard Cover Journal With a Pen Holder: 10 Picks, 80 to 160 GSM",
-  "type": "best",
-  "primary_query": "hard cover journal with pen holder",
-  "cluster": "hardcover-pen-loop",
-  "products": [
-   51,
-   160,
-   214,
-   250,
-   480,
-   834,
-   841,
-   1113,
-   1114,
-   1320
-  ],
-  "h2": [
-   "How we picked these ten journals",
-   "VIVID SCRIBBLES A5: the thickest paper in the set",
-   "HUSTLE Co. A5: a mid-price dotted book with a ruler",
-   "Graph Grid Journal: the cheapest way in",
-   "Mini A6 2-Pack: two pocket books with tear-out pages",
-   "newestor Pocket 2-Pack: ruled 100 gsm in the hand",
-   "DreamDove A6: a blank book that snaps shut",
-   "Forvencer B5: the most pages for the money",
-   "Dotted A5 2-Pack: two dot grid books with tabs",
-   "Y&I A5 kit: a dotted hardcover with pens and stencils",
-   "Lemome A5 Blank: an unlined book with dividers",
-   "Does a pen holder fit a thick pen?",
-   "Is 120 gsm enough paper for gel pens and markers?",
-   "Pocket, A5 or B5: which size should you pick?",
-   "Which pen holder journals we left out"
-  ],
-  "related": [
-   "best-dotted-journals",
-   "best-journals-with-numbered-pages",
-   "best-pocket-notebooks"
-  ],
-  "image": "https://images.pexels.com/photos/303532/pexels-photo-303532.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-  "published_at": "2026-11-29T17:00:00.000000Z",
-  "enabled": true,
-  "price_checked": "2026-11-11",
-  "refresh_by": null,
-  "prices": {
-   "51": 4.79,
-   "160": 8.49,
-   "214": 27.99,
-   "250": 14.95,
-   "480": 7.99,
-   "834": 6.39,
-   "841": 9.95,
-   "1113": 25.99,
-   "1114": 10.99,
-   "1320": 19.99
-  }
- },
- {
   "slug": "graph-paper-notebooks-for-math",
   "id": 118,
   "title": "Graph Paper Notebook for Math: 10 Picks by Grid and GSM",
@@ -5466,55 +4879,6 @@
   }
  },
  {
-  "slug": "large-grid-wall-calendars",
-  "id": 121,
-  "title": "Large Wall Calendars With Big Boxes 2027: 9 Picks by Open Size",
-  "type": "best",
-  "primary_query": "large wall calendars with big boxes 2027",
-  "cluster": "wall-large-grid",
-  "products": [
-   274,
-   290,
-   935,
-   938,
-   950,
-   957,
-   1425,
-   9247,
-   10398
-  ],
-  "h2": [
-   "How we lined up these large grid wall calendars",
-   "Open display area, from the two sizes the listing prints",
-   "How big a wall calendar grid do I need?",
-   "What size are the daily writing boxes on these 2027 calendars?",
-   "Do large wall calendars ship folded?",
-   "Which large calendars we set aside"
-  ],
-  "related": [
-   "best-wall-calendars",
-   "wall-calendars-under-15",
-   "how-to-choose-a-wall-calendar"
-  ],
-  "image": "https://images.pexels.com/photos/8459497/pexels-photo-8459497.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-  "published_at": "2026-11-26T14:19:14.000000Z",
-  "enabled": true,
-  "pillar": false,
-  "price_checked": "2026-12-09",
-  "refresh_by": "2027-01-07",
-  "prices": {
-   "274": 13.99,
-   "290": 28.99,
-   "935": 5.99,
-   "938": 9.98,
-   "950": 9.99,
-   "957": 7.99,
-   "1425": 9.99,
-   "9247": 7.99,
-   "10398": 14.99
-  }
- },
- {
   "slug": "family-wall-calendars",
   "id": 122,
   "title": "Best Family Wall Calendars 2027: 10 Picks by People, Size and Months",
@@ -5569,61 +4933,6 @@
    "9243": 13.99,
    "9252": 13.99,
    "9253": 17.99
-  }
- },
- {
-  "slug": "large-print-wall-calendars",
-  "id": 123,
-  "title": "2027 Wall Calendar Large Print: 8 Compared by Month Span",
-  "type": "best",
-  "primary_query": "2027 wall calendar large print",
-  "cluster": "wall-large-print",
-  "products": [
-   274,
-   290,
-   294,
-   298,
-   938,
-   1427,
-   10521,
-   10532
-  ],
-  "h2": [
-   "How we picked these large-print wall calendars",
-   "Jumbo Print Wall Calendar 2027: the biggest type, 14.7 by 23.2 inches open",
-   "Wall Calendar 140gsm: ruled blocks and a notes column, 11.5 by 14.5 inches",
-   "AT-A-GLANCE Academic Desk Pad: large monthly blocks at 21.75 by 17 inches",
-   "Dry Erase Wall Calendar 2027: a reusable 48 by 24 inch surface",
-   "SUNEE 18-Month Wall Calendar: October 2026 to March 2028",
-   "14-Month Grid Calendar: 120 gsm paper, November 2026 to December 2027",
-   "GuassLee 20 by 30 inch Calendar: January 2027 to June 2028",
-   "Great Big Grid 17-Month Planner: multi-country holidays and moon phases",
-   "What size wall calendar reads clearly from across a room?",
-   "Do large-print wall calendars still leave room to write?",
-   "When do 2027 wall calendars drop to their lowest prices?",
-   "Which large-print wall calendars cover more than 12 months?",
-   "Which large-print wall calendars list holidays beyond the US?",
-   "What we left off, and why"
-  ],
-  "related": [
-   "best-wall-calendars",
-   "wall-calendars-under-15",
-   "how-to-choose-a-wall-calendar"
-  ],
-  "image": "https://images.unsplash.com/photo-1606327054476-256fc9690fe2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5NTExMTl8MHwxfHNlYXJjaHwxfHxsYXJnZSUyMHdhbGwlMjBjYWxlbmRhcnxlbnwxfDB8fHwxNzk0NDY5MjA0fDA&ixlib=rb-4.1.0&q=85",
-  "published_at": "2026-12-02T12:00:00.000000Z",
-  "enabled": true,
-  "pillar": false,
-  "price_checked": "2026-12-10",
-  "refresh_by": null,
-  "prices": {
-   "274": 13.99,
-   "290": 29.99,
-   "294": 5.99,
-   "298": 11.79,
-   "938": 9.98,
-   "10521": 7.11,
-   "10532": 6.99
   }
  },
  {
@@ -6109,58 +5418,6 @@
   }
  },
  {
-  "slug": "tear-off-desk-calendars",
-  "id": 132,
-  "title": "Tear Off Desk Calendars 2027: 10 Picks by Month and Size",
-  "type": "best",
-  "primary_query": "tear off desk calendar 2027",
-  "cluster": "desk-tear-off",
-  "products": [
-   296,
-   298,
-   299,
-   609,
-   679,
-   1279,
-   1280,
-   1456,
-   1486,
-   3623
-  ],
-  "h2": [
-   "How we sorted these 2027 desk calendars",
-   "Cost per month covered, so a longer calendar can cost less",
-   "What is the difference between a tear-off and a flip desk calendar?",
-   "Which 2027 desk calendars give the most writing room?",
-   "Do any of these desk calendars cover more than 2027?",
-   "Which 2027 desk calendars have a daily tear-off page?",
-   "Which desk calendars stand upright on the desk?",
-   "Which tear-off desk calendars we left out, and why"
-  ],
-  "related": [
-   "best-desk-calendars",
-   "best-page-a-day-calendars",
-   "desk-calendars-under-15"
-  ],
-  "image": "https://images.pexels.com/photos/38354973/pexels-photo-38354973.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-  "published_at": "2026-12-01T12:00:00.000000Z",
-  "enabled": true,
-  "pillar": false,
-  "price_checked": "2026-12-10",
-  "refresh_by": null,
-  "prices": {
-   "296": 11.19,
-   "298": 11.79,
-   "299": 24.99,
-   "609": 15.97,
-   "679": 8.29,
-   "1279": 20.69,
-   "1280": 15.97,
-   "1486": 18.99,
-   "3623": 11.81
-  }
- },
- {
   "slug": "wedding-planner-books-on-a-budget",
   "id": 133,
   "title": "Wedding Planning Books on a Budget: 10 Compared by Pages",
@@ -6206,11 +5463,12 @@
   "image": "https://images.pexels.com/photos/10443101/pexels-photo-10443101.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   "published_at": "2026-12-02T17:00:00.000000Z",
   "enabled": true,
-  "price_checked": "2026-11-10",
+  "pillar": false,
+  "price_checked": "2026-12-10",
   "refresh_by": null,
   "prices": {
    "457": 12.96,
-   "491": 33.33,
+   "491": 32.7,
    "495": 9.1,
    "556": 23.96,
    "559": 11.99,
@@ -6363,92 +5621,6 @@
  {
   "slug": "best-boxed-christmas-cards",
   "id": 137,
-  "title": "Best Boxed Christmas Cards: 25 Boxes From 14 to 40 Cards",
-  "type": "best",
-  "primary_query": "best boxed christmas cards",
-  "cluster": "boxed-christmas-cards",
-  "products": [
-   3346,
-   3347,
-   3348,
-   3349,
-   3351,
-   3352,
-   3353,
-   3354,
-   3356,
-   3361,
-   3362,
-   3363,
-   3366,
-   3368,
-   3369,
-   3370,
-   3373,
-   3378,
-   3380,
-   3381,
-   3382,
-   3383,
-   3384,
-   3387,
-   3388
-  ],
-  "h2": [
-   "What we compared across the shop\u2019s boxed Christmas cards",
-   "Every boxed Christmas card set, sorted by cost per card",
-   "Boxed Christmas cards by budget band",
-   "Which boxed Christmas cards are below their list price on Nov. 13?",
-   "Boxed Christmas card sizes, drawn to scale",
-   "What does a boxed Christmas card cost per card?",
-   "Do boxed Christmas cards need extra postage?",
-   "Are boxed Christmas cards blank or printed inside?",
-   "When should you mail boxed Christmas cards in 2026?",
-   "Which boxed Christmas cards come with envelopes and seals?",
-   "How we chose these boxed Christmas cards, and what we left out"
-  ],
-  "related": [
-   "christmas-gifts-for-planner-lovers",
-   "christmas-gifts-for-teachers-stationery",
-   "stocking-stuffers-for-planner-lovers"
-  ],
-  "image": "https://images.pexels.com/photos/5725835/pexels-photo-5725835.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-  "published_at": "2026-11-13T06:18:32.000000Z",
-  "enabled": true,
-  "pillar": true,
-  "price_checked": "2026-11-13",
-  "refresh_by": "2026-12-01",
-  "prices": {
-   "3346": 11.99,
-   "3347": 14.99,
-   "3348": 9.99,
-   "3349": 6.95,
-   "3351": 8.99,
-   "3352": 11.99,
-   "3353": 8.99,
-   "3354": 6.49,
-   "3356": 13.33,
-   "3361": 16.99,
-   "3362": 12.55,
-   "3363": 9.34,
-   "3366": 12.27,
-   "3368": 3.73,
-   "3369": 11.95,
-   "3370": 9.99,
-   "3373": 4.99,
-   "3378": 12.48,
-   "3380": 16.87,
-   "3381": 8.79,
-   "3382": 8.99,
-   "3383": 12.34,
-   "3384": 15.49,
-   "3387": 5.99,
-   "3388": 8.99
-  }
- },
- {
-  "slug": "best-boxed-christmas-cards",
-  "id": 137,
   "title": "Best Boxed Christmas Cards: 22 Boxes From 16 to 40 Cards",
   "type": "best",
   "primary_query": "best boxed christmas cards",
@@ -6528,7 +5700,7 @@
  {
   "slug": "how-many-christmas-cards-in-a-box",
   "id": 138,
-  "title": "How Many Christmas Cards Come in a Box? 14 to 40 Per Set",
+  "title": "How Many Christmas Cards Come in a Box? 16 to 40 Per Set",
   "type": "explainer",
   "primary_query": "how many christmas cards come in a box",
   "cluster": "christmas-cards-per-box",
@@ -6556,13 +5728,13 @@
   "enabled": true,
   "pillar": false,
   "price_checked": "2026-12-10",
-  "refresh_by": "2026-12-01",
+  "refresh_by": "2027-01-07",
   "prices": {
    "3346": 11.99,
    "3352": 12.99,
    "3361": 16.99,
    "3362": 12.27,
-   "3363": 9.34,
+   "3363": 8.19,
    "3383": 12.08
   }
  },
@@ -6722,66 +5894,6 @@
   "published_at": "2026-11-13T06:19:42.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-13",
-  "refresh_by": "2026-12-01",
-  "prices": {
-   "3517": 6.99,
-   "3518": 5.99,
-   "3519": 7.95,
-   "3520": 7.99,
-   "3521": 6.99,
-   "3522": 9.99,
-   "3527": 13.99,
-   "3528": 8.99,
-   "3529": 7.98,
-   "3533": 7.39,
-   "3534": 9.99,
-   "3543": 9.99
-  }
- },
- {
-  "slug": "christmas-gift-tags",
-  "id": 141,
-  "title": "Christmas Gift Tags: 12 Packs Compared by Cost per 100 Tags",
-  "type": "best",
-  "primary_query": "christmas gift tags",
-  "cluster": "christmas-gift-tags",
-  "products": [
-   3517,
-   3518,
-   3519,
-   3520,
-   3521,
-   3522,
-   3527,
-   3528,
-   3529,
-   3533,
-   3534,
-   3543
-  ],
-  "h2": [
-   "How we picked these Christmas gift tags, and what we left out",
-   "Printed Christmas tags with a greeting ready to go",
-   "Blank tags you write on yourself",
-   "Small round tags for jars, favors and stockings",
-   "Tag and ribbon kits in one box",
-   "Ribbon on its own, by the yard",
-   "How many tags come in a Christmas gift tag pack?",
-   "What size is a Christmas gift tag?",
-   "Do Christmas gift tags come with string?",
-   "What does one Christmas gift tag cost?",
-   "Christmas 2026 dates to wrap and label by"
-  ],
-  "related": [
-   "christmas-gifts-for-planner-lovers",
-   "gifts-for-journalers-under-25",
-   "christmas-gifts-for-teachers-stationery"
-  ],
-  "image": "https://images.pexels.com/photos/35308747/pexels-photo-35308747.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-  "published_at": "2026-11-13T06:19:42.000000Z",
-  "enabled": true,
-  "pillar": false,
   "price_checked": "2026-12-10",
   "refresh_by": "2027-01-07",
   "prices": {
@@ -6853,121 +5965,6 @@
    "3596": 5.99,
    "3603": 9.99,
    "3605": 12.99
-  }
- },
- {
-  "slug": "christmas-envelope-seals",
-  "id": 142,
-  "title": "Christmas Envelope Seals: 12 Packs by Cost per 100 Seals",
-  "type": "best",
-  "primary_query": "christmas envelope seals",
-  "cluster": "christmas-envelope-seals",
-  "products": [
-   3576,
-   3578,
-   3579,
-   3581,
-   3583,
-   3586,
-   3589,
-   3594,
-   3596,
-   3597,
-   3603,
-   3605
-  ],
-  "h2": [
-   "How we picked these Christmas envelope seals, and what we left out",
-   "Rolls of 500 and 1000 for a long card list",
-   "Embossed foil and wax-look seals",
-   "Small foil 48-packs and a kraft roll",
-   "What size are Christmas envelope seals?",
-   "How many envelope seals do I need?",
-   "Do self-adhesive seals replace licking the envelope?",
-   "Christmas 2026 mailing dates to seal cards by"
-  ],
-  "related": [
-   "christmas-gifts-for-teachers-stationery",
-   "gifts-for-journalers-under-25",
-   "christmas-gifts-for-planner-lovers"
-  ],
-  "image": "https://images.pexels.com/photos/17262454/pexels-photo-17262454.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-  "published_at": "2026-11-13T06:20:00.000000Z",
-  "enabled": true,
-  "pillar": false,
-  "price_checked": "2026-11-13",
-  "refresh_by": "2026-12-01",
-  "prices": {
-   "3576": 9.99,
-   "3578": 9.99,
-   "3579": 14.58,
-   "3581": 7.99,
-   "3583": 8.99,
-   "3586": 6.99,
-   "3589": 9.99,
-   "3594": 4.99,
-   "3596": 4.99,
-   "3597": 5.99,
-   "3603": 9.99,
-   "3605": 12.99
-  }
- },
- {
-  "slug": "greeting-card-organizers",
-  "id": 143,
-  "title": "Greeting Card Organizer: 12 Pocket Books and Boxes Compared",
-  "type": "best",
-  "primary_query": "greeting card organizer",
-  "cluster": "greeting-card-organizers",
-  "products": [
-   3446,
-   3447,
-   3450,
-   3451,
-   3452,
-   3454,
-   3467,
-   3468,
-   3471,
-   3472,
-   3475,
-   3482
-  ],
-  "h2": [
-   "How we picked these greeting card organizers",
-   "Why a greeting card organizer comes in two shapes",
-   "Pocket books that hold the cards you plan to send",
-   "Boxes and binders that store the cards you keep",
-   "How many cards does a greeting card organizer hold?",
-   "Greeting card organizer: book or box?",
-   "Does a greeting card organizer include cards?",
-   "Is there an address section in a greeting card organizer?",
-   "How we chose these greeting card organizers, and what we left out"
-  ],
-  "related": [
-   "christmas-gifts-for-planner-lovers",
-   "christmas-gifts-for-teachers-stationery",
-   "gifts-for-journalers-under-25"
-  ],
-  "image": "https://images.pexels.com/photos/40647299/pexels-photo-40647299.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-  "published_at": "2026-11-13T06:20:17.000000Z",
-  "enabled": true,
-  "pillar": false,
-  "price_checked": "2026-11-13",
-  "refresh_by": "2026-12-01",
-  "prices": {
-   "3446": 15.99,
-   "3447": 21.99,
-   "3450": 11.99,
-   "3451": 19.09,
-   "3452": 8.69,
-   "3454": 9.99,
-   "3467": 22.99,
-   "3468": 32.0,
-   "3471": 9.99,
-   "3472": 15.19,
-   "3475": 19.99,
-   "3482": 17.99
   }
  },
  {
@@ -7248,17 +6245,17 @@
   "published_at": "2026-11-16T19:00:29.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-16",
-  "refresh_by": "2026-12-01",
+  "price_checked": "2026-12-10",
+  "refresh_by": "2027-01-07",
   "prices": {
-   "196": 9.99,
-   "234": 11.99,
-   "273": 6.99,
+   "196": 12.99,
+   "234": 12.99,
+   "273": 5.99,
    "274": 13.99,
-   "294": 7.99,
-   "300": 12.29,
+   "294": 5.99,
+   "300": 12.69,
    "3609": 12.99,
-   "3621": 20.85
+   "3621": 23.67
   }
  },
  {
@@ -7298,16 +6295,16 @@
   "published_at": "2026-11-16T19:47:34.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-16",
-  "refresh_by": "2026-12-01",
+  "price_checked": "2026-12-10",
+  "refresh_by": "2027-01-07",
   "prices": {
-   "212": 4.99,
-   "290": 25.99,
+   "212": 6.99,
+   "290": 29.99,
    "291": 11.99,
    "3612": 14.99,
    "3620": 17.66,
-   "3626": 26.76,
-   "3627": 20.79
+   "3626": 27.1,
+   "3627": 19.6
   }
  },
  {
@@ -7468,63 +6465,6 @@
   }
  },
  {
-  "slug": "advent-calendars-for-kids",
-  "id": 151,
-  "title": "Advent Calendar for Kids: 13 Toy Sets Ranked by Cost per Day",
-  "type": "gift",
-  "primary_query": "advent calendar for kids",
-  "cluster": "kids-advent",
-  "products": [
-   3629,
-   3632,
-   3634,
-   4039,
-   4073,
-   4075,
-   4094,
-   4105,
-   4162,
-   4699,
-   5017,
-   5019,
-   7188
-  ],
-  "h2": [
-   "How we chose these kids advent calendars",
-   "How many days do these kids advent calendars run, and when do they start?",
-   "Every kids advent calendar here, from the lowest cost per day",
-   "Which kids advent calendar suits a toddler?",
-   "Are these kids advent calendars candy free?",
-   "What age does the LEGO kids advent calendar need?",
-   "Is any kids advent calendar under a dollar a day?"
-  ],
-  "related": [
-   "stationery-advent-calendars",
-   "advent-calendar-books"
-  ],
-  "image": "https://images.pexels.com/photos/35650068/pexels-photo-35650068.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-  "published_at": "2026-11-19T08:34:45.000000Z",
-  "enabled": true,
-  "pillar": false,
-  "price_checked": "2026-11-19",
-  "refresh_by": "2026-11-27",
-  "prices": {
-   "3629": 24.99,
-   "3632": 129.99,
-   "3634": 23.99,
-   "4039": 14.99,
-   "4073": 29.3,
-   "4075": 17.49,
-   "4094": 43.99,
-   "4105": 64.99,
-   "4162": 17.09,
-   "4699": 54.99,
-   "5017": 75.0,
-   "5019": 119.99,
-   "7188": 21.99
-  }
- },
- {
   "slug": "dog-advent-calendars",
   "id": 152,
   "title": "Dog Advent Calendar: 12 Treat and Toy Picks by Cost per Day",
@@ -7675,21 +6615,21 @@
   "published_at": "2026-11-19T08:36:46.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-19",
-  "refresh_by": "2026-11-27",
+  "price_checked": "2026-12-10",
+  "refresh_by": "2027-01-07",
   "prices": {
-   "3941": 20.39,
-   "3942": 59.99,
+   "3941": 22.79,
+   "3942": 49.99,
    "3944": 28.99,
    "3947": 28.99,
-   "3948": 25.99,
+   "3948": 19.99,
    "3949": 49.99,
-   "3950": 35.99,
-   "3953": 65.99,
-   "3955": 29.99,
+   "3950": 30.99,
+   "3953": 55.99,
+   "3955": 22.99,
    "3957": 35.99,
-   "3962": 42.49,
-   "4028": 30.99
+   "3962": 46.99,
+   "4028": 29.99
   }
  },
  {
@@ -7733,21 +6673,22 @@
   "published_at": "2026-11-19T04:02:35.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-19",
-  "refresh_by": "2026-11-27",
+  "price_checked": "2026-12-10",
+  "refresh_by": "2027-01-07",
   "prices": {
    "3737": 39.99,
-   "3851": 51.99,
+   "3851": 33.99,
    "3853": 120.0,
-   "3854": 34.99,
+   "3854": 29.94,
+   "3892": 33.38,
    "3896": 55.99,
    "4679": 49.95,
    "4696": 36.99,
    "4818": 82.99,
    "4845": 189.0,
-   "4850": 29.99,
-   "5904": 20.99,
-   "5924": 34.95
+   "4850": 34.99,
+   "5904": 20.0,
+   "5924": 39.95
   }
  },
  {
@@ -7799,7 +6740,7 @@
    "3312": 39.99,
    "3314": 19.99,
    "3318": 19.99,
-   "3326": 24.99,
+   "3326": 19.99,
    "3328": 26.99,
    "3332": 29.99,
    "3334": 21.99,
@@ -7807,66 +6748,6 @@
    "3340": 0.53,
    "3375": 15.99,
    "4457": 25.99,
-   "5794": 42.89
-  }
- },
- {
-  "slug": "advent-calendars-for-teens",
-  "id": 156,
-  "title": "Advent Calendar for Teens: 14 Picks Ranked by Cost per Day",
-  "type": "gift",
-  "primary_query": "advent calendar for teens",
-  "cluster": "teen-advent",
-  "products": [
-   3308,
-   3310,
-   3312,
-   3314,
-   3318,
-   3326,
-   3328,
-   3332,
-   3334,
-   3337,
-   3339,
-   3340,
-   4457,
-   5794
-  ],
-  "h2": [
-   "How we chose these teen advent calendars",
-   "When a 24-door teen advent calendar opens and closes in 2026",
-   "Budget journal advent calendars for teens, under a dollar a day",
-   "Bigger journal kits for teens, about a dollar a day and up",
-   "Non-craft advent calendars for teens",
-   "Are there advent calendars for teens that are not chocolate?",
-   "What is a good low-cost advent calendar for a teen?",
-   "Which teen advent calendar suits a girl who likes journaling?"
-  ],
-  "related": [
-   "stationery-advent-calendars",
-   "advent-calendar-books"
-  ],
-  "image": "https://images.unsplash.com/photo-1606482512676-255bf02be7cf?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5NTExMTl8MHwxfHNlYXJjaHwxfHx0ZWVuJTIwYWR2ZW50JTIwY2FsZW5kYXJ8ZW58MXwwfHx8MTc5NTA3NzQ4Nnww&ixlib=rb-4.1.0&q=85",
-  "published_at": "2026-11-19T04:02:35.000000Z",
-  "enabled": true,
-  "pillar": false,
-  "price_checked": "2026-11-19",
-  "refresh_by": "2026-11-27",
-  "prices": {
-   "3308": 14.43,
-   "3310": 12.59,
-   "3312": 39.99,
-   "3314": 18.8,
-   "3318": 29.99,
-   "3326": 18.74,
-   "3328": 26.99,
-   "3332": 23.36,
-   "3334": 19.99,
-   "3337": 19.99,
-   "3339": 0.53,
-   "3340": 0.53,
-   "4457": 33.99,
    "5794": 42.89
   }
  },
@@ -7917,50 +6798,6 @@
   "redirect": 8998
  },
  {
-  "slug": "funko-pop-advent-calendars",
-  "id": 157,
-  "title": "Funko Pop Advent Calendars: 6 Sets by Days and Cost per Day",
-  "type": "best",
-  "primary_query": "funko pop advent calendar",
-  "cluster": "funko-advent",
-  "products": [
-   4075,
-   4080,
-   4082,
-   4085,
-   4097,
-   4102
-  ],
-  "h2": [
-   "How we picked these Funko Pop advent calendars",
-   "What is the difference between Bitty Pop and Pocket Pop Funko advent calendars?",
-   "Do Funko Pop advent calendars run 24 days or fewer?",
-   "24-door Funko Pop advent calendars, cheapest per day first",
-   "A shorter 13-day Funko countdown calendar",
-   "How many figures are in a Funko Pop advent calendar?",
-   "Which Funko advent calendar is the best value for a collector?",
-   "What age does each Funko Pop advent calendar list?"
-  ],
-  "related": [
-   "advent-calendar-books",
-   "stationery-advent-calendars"
-  ],
-  "image": "https://images.pexels.com/photos/4305433/pexels-photo-4305433.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-  "published_at": "2026-11-19T04:02:35.000000Z",
-  "enabled": true,
-  "pillar": false,
-  "price_checked": "2026-11-19",
-  "refresh_by": "2026-11-27",
-  "prices": {
-   "4075": 17.49,
-   "4080": 34.99,
-   "4082": 44.49,
-   "4085": 24.7,
-   "4097": 54.99,
-   "4102": 207.68
-  }
- },
- {
   "slug": "crystal-advent-calendars",
   "id": 158,
   "title": "Crystal Advent Calendars: 10 Ranked by Cost per Day",
@@ -7995,18 +6832,18 @@
   "published_at": "2026-11-19T04:02:35.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-19",
-  "refresh_by": "2026-11-27",
+  "price_checked": "2026-12-10",
+  "refresh_by": "2027-01-07",
   "prices": {
    "4039": 14.99,
    "4466": 13.99,
    "4468": 9.99,
    "4471": 25.59,
-   "4474": 12.79,
+   "4474": 9.99,
    "4482": 23.99,
    "4484": 29.99,
    "4485": 13.59,
-   "4498": 19.49,
+   "4498": 16.99,
    "4519": 78.97
   }
  },
@@ -8152,17 +6989,19 @@
   "published_at": "2026-11-19T04:02:35.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-19",
-  "refresh_by": "2026-11-27",
+  "price_checked": "2026-12-10",
+  "refresh_by": "2027-01-07",
   "prices": {
    "3663": 29.99,
    "3993": 14.99,
    "4042": 19.99,
+   "4044": 13.95,
+   "4046": 49.95,
    "4420": 19.5,
-   "4589": 21.99,
-   "4606": 16.99,
+   "4589": 23.99,
+   "4606": 15.99,
    "4623": 7.99,
-   "4993": 94.64
+   "4993": 69.99
   }
  },
  {
@@ -8203,15 +7042,15 @@
   "published_at": "2026-11-19T04:02:35.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-19",
-  "refresh_by": "2026-11-27",
+  "price_checked": "2026-12-10",
+  "refresh_by": "2027-01-07",
   "prices": {
    "3310": 14.99,
    "4055": 36.42,
-   "4137": 35.99,
+   "4137": 29.99,
    "4139": 32.99,
-   "4141": 19.99,
-   "4142": 32.99,
+   "4141": 16.99,
+   "4142": 26.99,
    "4145": 20.49,
    "4146": 39.99,
    "4162": 17.09,
@@ -8254,17 +7093,17 @@
   "published_at": "2026-11-19T04:02:35.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-19",
-  "refresh_by": "2026-11-27",
+  "price_checked": "2026-12-10",
+  "refresh_by": "2027-01-07",
   "prices": {
-   "3838": 21.99,
+   "3838": 19.99,
    "4216": 17.99,
    "4217": 59.99,
-   "4219": 26.99,
+   "4219": 28.99,
    "4221": 10.95,
    "4238": 39.99,
-   "4258": 22.99,
-   "5773": 24.99
+   "4258": 21.99,
+   "5773": 19.99
   }
  },
  {
@@ -8412,17 +7251,17 @@
   "published_at": "2026-11-19T04:02:35.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-19",
-  "refresh_by": "2026-11-27",
+  "price_checked": "2026-12-10",
+  "refresh_by": "2027-01-07",
   "prices": {
-   "3851": 51.99,
+   "3851": 33.99,
    "3853": 120.0,
-   "3854": 34.99,
+   "3854": 29.94,
    "3868": 59.99,
    "3896": 55.99,
    "4679": 49.95,
    "4691": 39.99,
-   "4692": 84.05,
+   "4692": 81.09,
    "4696": 36.99,
    "5907": 29.99
   }
@@ -8463,12 +7302,12 @@
   "published_at": "2026-11-19T04:02:35.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-19",
-  "refresh_by": "2026-11-27",
+  "price_checked": "2026-12-10",
+  "refresh_by": "2027-01-07",
   "prices": {
    "3967": 44.99,
    "3968": 21.99,
-   "3969": 15.99,
+   "3969": 14.99,
    "3994": 49.95,
    "3995": 44.99,
    "4024": 18.99,
@@ -8513,17 +7352,17 @@
   "published_at": "2026-11-19T04:02:35.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-19",
-  "refresh_by": "2026-11-27",
+  "price_checked": "2026-12-10",
+  "refresh_by": "2027-01-07",
   "prices": {
    "4317": 16.99,
    "4318": 13.99,
-   "4321": 24.99,
+   "4321": 22.99,
    "4322": 14.99,
    "4329": 7.25,
    "4338": 19.99,
    "4345": 9.99,
-   "5868": 27.99
+   "5868": 28.99
   }
  },
  {
@@ -8715,20 +7554,20 @@
   "published_at": "2026-11-19T08:58:23.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-19",
-  "refresh_by": "2026-11-27",
+  "price_checked": "2026-12-10",
+  "refresh_by": "2027-01-07",
   "prices": {
-   "3799": 13.59,
-   "3809": 14.99,
+   "3799": 16.99,
+   "3809": 19.99,
    "3813": 29.99,
-   "3817": 51.99,
+   "3817": 59.99,
    "3820": 24.99,
    "3822": 29.99,
-   "3825": 22.39,
+   "3825": 27.99,
    "3828": 20.09,
-   "3831": 23.96,
-   "3832": 49.72,
-   "3860": 39.99,
+   "3831": 19.99,
+   "3832": 41.89,
+   "3860": 28.49,
    "5010": 89.99
   }
  },
@@ -8775,48 +7614,6 @@
   },
   "merged_into": "tea-advent-calendars",
   "redirect": 8997
- },
- {
-  "slug": "coffee-advent-calendars",
-  "id": 173,
-  "title": "Coffee Advent Calendars: 4 Ranked by Cost per Day",
-  "type": "best",
-  "primary_query": "coffee advent calendar",
-  "cluster": "coffee-advent",
-  "products": [
-   3840,
-   3843,
-   3862,
-   3888
-  ],
-  "h2": [
-   "How we chose these coffee advent calendars",
-   "Pod coffee advent calendars for single-serve machines",
-   "A specialty single-origin coffee advent calendar",
-   "A full-pot coffee advent calendar for a drip maker",
-   "Ground, pod or brewer: which coffee advent calendar?",
-   "Is there a Keurig or Nespresso coffee advent calendar here?",
-   "How much coffee do you get per day in a coffee advent calendar?",
-   "What is the cheapest coffee advent calendar per cup?",
-   "When does a coffee advent calendar start in December 2026?",
-   "Where coffee advent calendars sit among the rest"
-  ],
-  "related": [
-   "stationery-advent-calendars",
-   "advent-calendar-books"
-  ],
-  "image": "https://images.unsplash.com/photo-1606482512676-255bf02be7cf?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5NTExMTl8MHwxfHNlYXJjaHwxfHxjb2ZmZWUlMjBhZHZlbnQlMjBjYWxlbmRhcnxlbnwxfDB8fHwxNzk1MDc4NzM4fDA&ixlib=rb-4.1.0&q=85",
-  "published_at": "2026-11-19T08:58:55.000000Z",
-  "enabled": true,
-  "pillar": false,
-  "price_checked": "2026-11-19",
-  "refresh_by": "2026-11-27",
-  "prices": {
-   "3840": 59.99,
-   "3843": 69.95,
-   "3862": 9.99,
-   "3888": 39.95
-  }
  },
  {
   "slug": "advent-calendars-for-women",
@@ -8977,63 +7774,6 @@
   }
  },
  {
-  "slug": "paper-advent-calendars",
-  "id": 176,
-  "title": "Traditional Paper Advent Calendars: 11 Ranked by Cost per Day",
-  "type": "best",
-  "primary_query": "traditional paper advent calendar",
-  "cluster": "paper-advent",
-  "products": [
-   3793,
-   4373,
-   4379,
-   4380,
-   4383,
-   4388,
-   4389,
-   4391,
-   4399,
-   4400,
-   4411
-  ],
-  "h2": [
-   "How we chose these traditional paper advent calendars",
-   "German paper advent calendars with a picture behind each door",
-   "British illustrated paper advent calendars from Alison Gardiner and Caspari",
-   "Budget picture advent calendars with a verse or Bible text",
-   "What is behind the doors of a traditional paper advent calendar?",
-   "Do these paper advent calendars have chocolate?",
-   "How many doors does a paper advent calendar have, 24 or 25?",
-   "What makes a German paper advent calendar different?",
-   "Which of these paper advent calendars stand up on their own?",
-   "What dates does a 24-door paper advent calendar cover in 2026?"
-  ],
-  "related": [
-   "advent-calendar-books",
-   "stationery-advent-calendars",
-   "christmas-gifts-for-planner-lovers"
-  ],
-  "image": "https://images.unsplash.com/photo-1606482512676-255bf02be7cf?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5NTExMTl8MHwxfHNlYXJjaHwxfHxwYXBlciUyMGFkdmVudCUyMGNhbGVuZGFyfGVufDF8MHx8fDE3OTUwNzg4MzN8MA&ixlib=rb-4.1.0&q=85",
-  "published_at": "2026-11-19T04:02:35.000000Z",
-  "enabled": true,
-  "pillar": false,
-  "price_checked": "2026-11-19",
-  "refresh_by": "2026-11-27",
-  "prices": {
-   "3793": 6.99,
-   "4373": 19.99,
-   "4379": 19.99,
-   "4380": 13.8,
-   "4383": 9.99,
-   "4388": 16.5,
-   "4389": 16.95,
-   "4391": 19.99,
-   "4399": 23.45,
-   "4400": 6.99,
-   "4411": 9.98
-  }
- },
- {
   "slug": "toy-car-advent-calendars",
   "id": 177,
   "title": "Car Advent Calendars for Kids: 10 Ranked by Cost per Day",
@@ -9074,19 +7814,19 @@
   "published_at": "2026-11-19T04:02:35.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-19",
-  "refresh_by": "2026-11-27",
+  "price_checked": "2026-12-10",
+  "refresh_by": "2027-01-07",
   "prices": {
-   "4499": 22.99,
-   "4502": 26.99,
-   "4507": 61.99,
-   "4511": 27.99,
-   "4514": 15.99,
-   "4518": 20.99,
-   "4520": 32.79,
-   "4521": 27.99,
-   "4522": 19.99,
-   "7317": 28.49
+   "4499": 24.99,
+   "4502": 19.99,
+   "4507": 59.99,
+   "4511": 23.99,
+   "4514": 17.99,
+   "4518": 22.99,
+   "4520": 36.99,
+   "4521": 20.99,
+   "4522": 18.99,
+   "7317": 17.67
   }
  },
  {
@@ -9123,14 +7863,14 @@
   "published_at": "2026-11-19T04:02:35.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-19",
-  "refresh_by": "2026-11-27",
+  "price_checked": "2026-12-10",
+  "refresh_by": "2027-01-07",
   "prices": {
    "4818": 82.99,
    "4820": 39.99,
    "4845": 189.0,
    "4847": 189.0,
-   "4850": 29.99,
+   "4850": 34.99,
    "8041": 74.95
   }
  },
@@ -9234,53 +7974,6 @@
    "5417": 209.99,
    "5427": 764.99,
    "5464": 279.99
-  }
- },
- {
-  "slug": "skylight-calendar-alternatives",
-  "id": 181,
-  "title": "Skylight Calendar Alternatives: 7 Screens vs Its Listed Specs",
-  "type": "alternatives",
-  "primary_query": "skylight calendar alternatives",
-  "cluster": "skylight-alternatives",
-  "products": [
-   5085,
-   5091,
-   5119,
-   5417,
-   5418,
-   5435,
-   5436,
-   5468,
-   5506
-  ],
-  "h2": [
-   "What the Skylight listings actually state",
-   "The alternatives measured against Skylight's specs",
-   "When the Skylight Calendar Max is still the pick",
-   "Which Skylight alternative here states no subscription?",
-   "Can you use an old tablet instead of a Skylight?"
-  ],
-  "related": [
-   "best-calendar-year-planners",
-   "february-calendar"
-  ],
-  "image": "https://images.pexels.com/photos/19915769/pexels-photo-19915769.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-  "published_at": "2026-11-21T10:50:32.000000Z",
-  "enabled": true,
-  "pillar": false,
-  "price_checked": "2026-11-21",
-  "refresh_by": "2026-12-21",
-  "prices": {
-   "5085": 229.99,
-   "5091": 499.99,
-   "5119": 284.99,
-   "5417": 249.0,
-   "5418": 699.99,
-   "5435": 719.99,
-   "5436": 529.99,
-   "5468": 349.99,
-   "5506": 849.99
   }
  },
  {
@@ -9645,60 +8338,6 @@
   }
  },
  {
-  "slug": "wooden-perpetual-calendars",
-  "id": 187,
-  "title": "Wooden Perpetual Calendars: 12 Block Sets by Price and Size",
-  "type": "best",
-  "primary_query": "wooden perpetual calendar",
-  "cluster": "perpetual-calendar",
-  "products": [
-   5319,
-   5323,
-   5326,
-   5329,
-   5333,
-   5335,
-   5336,
-   5347,
-   5351,
-   5354,
-   5356,
-   5358
-  ],
-  "h2": [
-   "How we picked these wooden block calendars",
-   "Each wooden perpetual calendar, from the lowest price up",
-   "How do wooden block calendars show every date from 1 to 31?",
-   "Are these desk calendars solid wood or bamboo?",
-   "Do wooden perpetual calendars need batteries or an app?",
-   "Is a wooden perpetual calendar a good desk gift?"
-  ],
-  "related": [
-   "best-calendar-year-planners",
-   "january-calendar"
-  ],
-  "image": "https://images.pexels.com/photos/29509394/pexels-photo-29509394.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-  "published_at": "2026-11-21T10:53:55.000000Z",
-  "enabled": true,
-  "pillar": false,
-  "price_checked": "2026-11-21",
-  "refresh_by": "2026-12-21",
-  "prices": {
-   "5319": 12.99,
-   "5323": 11.19,
-   "5326": 9.99,
-   "5329": 9.99,
-   "5333": 6.99,
-   "5335": 8.19,
-   "5336": 7.89,
-   "5347": 11.39,
-   "5351": 6.99,
-   "5354": 8.49,
-   "5356": 9.99,
-   "5358": 7.89
-  }
- },
- {
   "slug": "digital-alarm-clocks-with-usb",
   "id": 188,
   "title": "Alarm Clock With USB Charger: 9 Picks by Ports and Display",
@@ -9757,60 +8396,11 @@
   "products": [
    935,
    941,
-   1403,
-   1404,
-   2215,
-   3620,
-   4936
-  ],
-  "h2": [
-   "March 2027 calendar grid with ISO week numbers",
-   "Why March 2027 fills five rows on both calendar layouts",
-   "Holidays and observances in March 2027",
-   "How many working days are in March 2027?",
-   "2027 wall calendars ranked by cost per month left in March",
-   "When does daylight saving time start in March 2027?",
-   "Is Easter in March or April in 2027?",
-   "What day of the week does March 2027 start on?",
-   "When is St. Patrick's Day in 2027?",
-   "Where to get a free printable March 2027 calendar"
-  ],
-  "related": [
-   "february-calendar",
-   "april-calendar",
-   "best-wall-calendars"
-  ],
-  "image": "https://images.pexels.com/photos/29509486/pexels-photo-29509486.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-  "published_at": "2026-11-21T20:18:36.000000Z",
-  "enabled": true,
-  "pillar": false,
-  "price_checked": "2026-11-21",
-  "refresh_by": "2026-12-21",
-  "prices": {
-   "935": 5.99,
-   "941": 12.99,
-   "1403": 12.78,
-   "1404": 9.99,
-   "2215": 16.99,
-   "3620": 17.66,
-   "4936": 14.99
-  }
- },
- {
-  "slug": "march-calendar",
-  "id": 189,
-  "title": "March 2027 Calendar: Starts Monday, Easter on March 28",
-  "type": "dates",
-  "primary_query": "march 2027 calendar",
-  "cluster": "march-calendar",
-  "products": [
-   935,
-   941,
    1404,
    2215,
    3620,
    4936,
-   10399
+   10529
   ],
   "h2": [
    "March 2027 calendar grid with ISO week numbers",
@@ -9834,7 +8424,7 @@
   "enabled": true,
   "pillar": false,
   "price_checked": "2026-12-10",
-  "refresh_by": "2026-12-24",
+  "refresh_by": "2026-12-21",
   "prices": {
    "935": 5.99,
    "941": 12.99,
@@ -9842,7 +8432,7 @@
    "2215": 16.99,
    "3620": 17.66,
    "4936": 14.99,
-   "10399": 8.99
+   "10529": 9.99
   }
  },
  {
@@ -9889,53 +8479,6 @@
    "683": 13.99,
    "3623": 11.81,
    "4777": 9.99
-  }
- },
- {
-  "slug": "april-calendar",
-  "id": 190,
-  "title": "April 2027 Calendar: Starts Thursday, No Federal Holiday",
-  "type": "dates",
-  "primary_query": "april 2027 calendar",
-  "cluster": "april-calendar",
-  "products": [
-   610,
-   613,
-   614,
-   680,
-   683,
-   3623,
-   4777
-  ],
-  "h2": [
-   "April 2027 calendar grid with ISO week numbers",
-   "Does April 2027 take five rows or six on a calendar?",
-   "Holidays and observances in April 2027",
-   "How many working days are in April 2027?",
-   "2027 desk calendars by cost per month left on April 1",
-   "What day of the week does April 1, 2027 fall on?",
-   "When is Earth Day in April 2027?",
-   "Where to get a free printable April 2027 calendar"
-  ],
-  "related": [
-   "march-calendar",
-   "may-calendar",
-   "best-wall-calendars"
-  ],
-  "image": "https://images.pexels.com/photos/29509491/pexels-photo-29509491.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-  "published_at": "2026-11-21T20:19:03.000000Z",
-  "enabled": true,
-  "pillar": false,
-  "price_checked": "2026-11-21",
-  "refresh_by": "2026-12-21",
-  "prices": {
-   "610": 7.19,
-   "613": 5.77,
-   "614": 8.32,
-   "680": 8.49,
-   "683": 8.09,
-   "3623": 12.56,
-   "4777": 14.99
   }
  },
  {
@@ -10029,53 +8572,6 @@
   }
  },
  {
-  "slug": "june-calendar",
-  "id": 192,
-  "title": "June 2027 Calendar: Starts Tuesday, Juneteenth June 19",
-  "type": "dates",
-  "primary_query": "june 2027 calendar",
-  "cluster": "june-calendar",
-  "products": [
-   282,
-   804,
-   807,
-   901,
-   1257,
-   1296,
-   3254
-  ],
-  "h2": [
-   "June 2027 calendar grid with ISO week numbers",
-   "How many rows does June 2027 take on a wall or desk grid?",
-   "Holidays and observances in June 2027",
-   "How many working days are in June 2027?",
-   "2027 monthly planners by cost per month left on June 1",
-   "When is Father's Day in June 2027?",
-   "When is Juneteenth observed in 2027?",
-   "Where to get a free printable June 2027 calendar"
-  ],
-  "related": [
-   "may-calendar",
-   "planner-dates-and-holidays",
-   "best-monthly-planners"
-  ],
-  "image": "https://images.pexels.com/photos/5498340/pexels-photo-5498340.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-  "published_at": "2026-11-21T20:19:54.000000Z",
-  "enabled": true,
-  "pillar": false,
-  "price_checked": "2026-11-21",
-  "refresh_by": "2026-12-21",
-  "prices": {
-   "282": 9.97,
-   "804": 15.19,
-   "807": 14.43,
-   "901": 17.99,
-   "1257": 11.99,
-   "1296": 13.99,
-   "3254": 6.99
-  }
- },
- {
   "slug": "july-calendar",
   "id": 193,
   "title": "July 2027 Calendar: Starts Thursday, July 4 on Sunday",
@@ -10119,53 +8615,6 @@
    "1724": 13.18,
    "1725": 12.99,
    "2570": 26.95
-  }
- },
- {
-  "slug": "july-calendar",
-  "id": 193,
-  "title": "July 2027 Calendar: Starts Thursday, July 4 on Sunday",
-  "type": "dates",
-  "primary_query": "july 2027 calendar",
-  "cluster": "july-calendar",
-  "products": [
-   327,
-   329,
-   400,
-   705,
-   1724,
-   1725,
-   2570
-  ],
-  "h2": [
-   "July 2027 calendar grid with ISO week numbers",
-   "How many rows July 2027 takes on a wall or desk calendar",
-   "Holidays and observances in July 2027",
-   "How many working days does July 2027 have?",
-   "July 2027 weekly planners by cost per month",
-   "When is Independence Day in July 2027?",
-   "Does July 2027 have five Fridays?",
-   "Where to get a free printable July 2027 calendar"
-  ],
-  "related": [
-   "june-calendar",
-   "august-calendar",
-   "planner-dates-and-holidays"
-  ],
-  "image": "https://images.pexels.com/photos/29509468/pexels-photo-29509468.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-  "published_at": "2026-11-21T20:20:22.000000Z",
-  "enabled": true,
-  "pillar": false,
-  "price_checked": "2026-11-21",
-  "refresh_by": "2026-12-21",
-  "prices": {
-   "327": 16.99,
-   "329": 7.59,
-   "400": 11.88,
-   "705": 5.59,
-   "1724": 14.99,
-   "1725": 9.48,
-   "2570": 22.91
   }
  },
  {
@@ -10501,52 +8950,6 @@
   }
  },
  {
-  "slug": "large-digital-wall-clocks",
-  "id": 200,
-  "title": "Large Digital Wall Clocks: 8 Picks From 7.8 to 16 Inches",
-  "type": "best",
-  "primary_query": "large digital wall clock",
-  "cluster": "large-digital-wall-clock",
-  "products": [
-   5272,
-   5289,
-   5290,
-   5291,
-   5308,
-   5313,
-   5408,
-   5409
-  ],
-  "h2": [
-   "How we picked these large digital wall clocks",
-   "Every large digital wall clock, biggest screen first",
-   "How big are the numbers on these large digital wall clocks, not just the screen?",
-   "Which large digital wall clocks set the time and date by themselves?",
-   "Can these large digital wall clocks hang on a wall or stand on a desk?",
-   "Which large digital wall clock shows the most on one face?"
-  ],
-  "related": [
-   "atomic-wall-clocks",
-   "day-clocks-for-seniors",
-   "best-digital-wall-calendars"
-  ],
-  "image": "https://images.unsplash.com/photo-1661626753732-f9f5dfd1fc16?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5NTExMTl8MHwxfHNlYXJjaHwxfHxkaWdpdGFsJTIwd2FsbCUyMGNsb2NrfGVufDF8MHx8fDE3OTUyNTgyNjZ8MA&ixlib=rb-4.1.0&q=85",
-  "published_at": "2026-11-21T21:06:41.000000Z",
-  "enabled": true,
-  "pillar": false,
-  "price_checked": "2026-12-10",
-  "refresh_by": "2026-12-21",
-  "prices": {
-   "5272": 24.99,
-   "5290": 34.99,
-   "5291": 20.97,
-   "5308": 19.99,
-   "5313": 23.99,
-   "5408": 38.99,
-   "5409": 32.99
-  }
- },
- {
   "slug": "wall-clocks-with-day-and-date",
   "id": 201,
   "title": "Wall Clock With Day and Date: 9 Compared by Price per Inch",
@@ -10641,53 +9044,6 @@
    "5213": 24.95,
    "5470": 24.79,
    "5533": 29.3
-  }
- },
- {
-  "slug": "digital-calendars-under-300",
-  "id": 203,
-  "title": "Digital Calendar Under $300: 8 Picks by Price per Inch",
-  "type": "price",
-  "primary_query": "digital calendar under $300",
-  "cluster": "digital-calendar-under-300",
-  "products": [
-   5094,
-   5103,
-   5106,
-   5112,
-   5114,
-   5119,
-   5417,
-   5464
-  ],
-  "h2": [
-   "How we chose these calendars under $300",
-   "What the budget buys as the price climbs",
-   "What you give up by staying under $300",
-   "Which digital calendar under $300 lists the lowest price per inch?",
-   "Do these digital calendars under $300 charge a monthly subscription?",
-   "Will a digital calendar under $300 sync with Google and Apple?"
-  ],
-  "related": [
-   "digital-calendars-without-subscription",
-   "best-digital-wall-calendars",
-   "skylight-calendar-alternatives"
-  ],
-  "image": "https://images.pexels.com/photos/8092407/pexels-photo-8092407.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-  "published_at": "2026-11-21T21:08:06.000000Z",
-  "enabled": true,
-  "pillar": false,
-  "price_checked": "2026-11-21",
-  "refresh_by": "2026-12-21",
-  "prices": {
-   "5094": 269.99,
-   "5103": 159.99,
-   "5106": 229.99,
-   "5112": 186.99,
-   "5114": 229.49,
-   "5119": 284.99,
-   "5417": 249.0,
-   "5464": 249.99
   }
  },
  {
@@ -10982,18 +9338,18 @@
   "published_at": "2026-11-21T21:10:37.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-21",
+  "price_checked": "2026-12-10",
   "refresh_by": "2026-12-21",
   "prices": {
    "3655": 29.99,
-   "3784": 8.98,
+   "3784": 6.99,
    "4425": 21.99,
    "4428": 26.55,
    "4463": 19.99,
-   "4551": 25.99,
-   "4558": 25.99,
+   "4551": 21.99,
+   "4558": 19.99,
    "4820": 39.99,
-   "4839": 13.99,
+   "4839": 15.99,
    "4917": 17.99
   }
  },
@@ -11501,52 +9857,6 @@
   }
  },
  {
-  "slug": "advent-calendars-for-toddlers",
-  "id": 219,
-  "title": "Advent Calendar for Toddlers: 7 Picks by Cost per Day",
-  "type": "gift",
-  "primary_query": "advent calendar for toddlers",
-  "cluster": "advent-toddlers",
-  "products": [
-   4118,
-   4537,
-   4624,
-   4759,
-   4773,
-   4926,
-   4956
-  ],
-  "h2": [
-   "How we picked these toddler advent calendars",
-   "When does a 24-day toddler advent calendar start in 2026?",
-   "Each toddler advent calendar, from the lowest cost per day",
-   "Which toddler advent calendar costs the least per day?",
-   "What age does each toddler advent calendar name?",
-   "Which toddler advent calendars can be reused after Christmas?",
-   "Are these toddler advent calendars candy free?"
-  ],
-  "related": [
-   "advent-calendars-for-kids",
-   "wooden-advent-calendars",
-   "lego-advent-calendars"
-  ],
-  "image": "https://images.pexels.com/photos/6132615/pexels-photo-6132615.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-  "published_at": "2026-11-21T21:15:27.000000Z",
-  "enabled": true,
-  "pillar": false,
-  "price_checked": "2026-11-21",
-  "refresh_by": "2026-12-21",
-  "prices": {
-   "4118": 19.99,
-   "4537": 27.99,
-   "4624": 42.98,
-   "4759": 16.99,
-   "4773": 39.99,
-   "4926": 14.19,
-   "4956": 19.99
-  }
- },
- {
   "slug": "advent-calendars-for-adults",
   "id": 220,
   "title": "Advent Calendar for Adults: 8 Alcohol-Free Picks by Day",
@@ -11629,17 +9939,17 @@
   "published_at": "2026-11-21T21:16:25.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-21",
+  "price_checked": "2026-12-10",
   "refresh_by": "2026-12-21",
   "prices": {
-   "4181": 17.15,
+   "4181": 21.99,
    "5801": 15.99,
    "5807": 24.99,
    "5808": 22.99,
-   "5816": 27.27,
+   "5816": 23.99,
    "5819": 7.99,
    "5822": 11.99,
-   "5833": 13.99
+   "5833": 12.99
   }
  },
  {
@@ -11676,22 +9986,22 @@
   "published_at": "2026-11-21T21:16:53.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-21",
+  "price_checked": "2026-12-10",
   "refresh_by": "2026-12-21",
   "prices": {
-   "4158": 15.99,
-   "4161": 24.79,
-   "4162": 14.39,
-   "4177": 15.99,
-   "4179": 10.19,
-   "4181": 17.15,
+   "4158": 19.99,
+   "4161": 29.98,
+   "4162": 17.09,
+   "4177": 19.99,
+   "4179": 9.99,
+   "4181": 21.99,
    "4807": 15.37
   }
  },
  {
   "slug": "sunrise-alarm-clocks-under-50",
   "id": 223,
-  "title": "Sunrise Alarm Clocks Under $50: 9 Picks by Price per Sound",
+  "title": "Sunrise Alarm Clocks Under $50: 8 Picks by Price per Sound",
   "type": "price",
   "primary_query": "sunrise alarm clocks under $50",
   "cluster": "sunrise-under-50",
@@ -11699,7 +10009,6 @@
    5204,
    5210,
    5215,
-   5217,
    5229,
    5241,
    5243,
@@ -11709,7 +10018,6 @@
   "h2": [
    "How we picked these sunrise clocks under $50",
    "What the extra money adds under $50",
-   "Which sunrise clock under $50 adds a bed shaker?",
    "Do sunrise alarm clocks under $50 work as a sound machine?",
    "Which sunrise clock under $50 has an app?",
    "What do you give up on a sunrise clock under $50?"
@@ -11722,17 +10030,16 @@
   "published_at": "2026-11-21T21:17:20.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-21",
+  "price_checked": "2026-12-10",
   "refresh_by": "2026-12-21",
   "prices": {
    "5204": 15.99,
    "5210": 32.99,
    "5215": 35.99,
-   "5217": 63.99,
    "5229": 18.53,
    "5241": 26.99,
    "5243": 29.99,
-   "5486": 33.99,
+   "5486": 36.99,
    "10220": 39.98
   }
  },
@@ -11911,15 +10218,15 @@
   "published_at": "2026-11-28T19:12:40.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-08",
+  "price_checked": "2026-12-10",
   "refresh_by": "2027-01-07",
   "prices": {
    "5418": 699.99,
    "6076": 599.99,
-   "9665": 374.99,
+   "9665": 319.99,
    "9675": 368.98,
-   "9686": 413.99,
-   "9938": 569.99,
+   "9686": 399.99,
+   "9938": 539.99,
    "9952": 389.99,
    "9984": 399.98
   }
@@ -12015,55 +10322,6 @@
    "9941": 64.99,
    "9959": 69.99,
    "9989": 59.99
-  }
- },
- {
-  "slug": "10-inch-digital-calendars",
-  "id": 229,
-  "title": "10 Inch Digital Calendars: 10 Screens by Price per Inch",
-  "type": "best",
-  "primary_query": "10 inch digital calendar",
-  "cluster": "digital-calendar-10-inch",
-  "products": [
-   5076,
-   5077,
-   5086,
-   5097,
-   5099,
-   6081,
-   9666,
-   9941,
-   9959,
-   9989
-  ],
-  "h2": [
-   "How we chose these 10 inch digital calendars",
-   "Do 10 inch digital calendars come without a monthly fee?",
-   "Which 10 inch models store photos on the device?",
-   "How many calendar apps can a 10 inch screen sync?"
-  ],
-  "related": [
-   "best-digital-wall-calendars",
-   "digital-calendars-without-subscription",
-   "15-inch-digital-calendars"
-  ],
-  "image": "https://images.unsplash.com/photo-1493934558415-9d19f0b2b4d2?ixid=M3w5NTExMTl8MHwxfHNlYXJjaHwxfHxkaWdpdGFsJTIwd2FsbCUyMGNhbGVuZGFyfGVufDF8MHx8fDE3OTU4OTMyMjN8MA&ixlib=rb-4.1.0&w=2400&fit=max&q=85&fm=jpg",
-  "published_at": "2026-11-28T19:13:40.000000Z",
-  "enabled": true,
-  "pillar": false,
-  "price_checked": "2026-11-28",
-  "refresh_by": "2026-12-28",
-  "prices": {
-   "5076": 55.99,
-   "5077": 49.98,
-   "5086": 47.59,
-   "5097": 59.99,
-   "5099": 49.99,
-   "6081": 47.49,
-   "9666": 69.99,
-   "9941": 54.99,
-   "9959": 63.99,
-   "9989": 56.99
   }
  },
  {
@@ -12261,57 +10519,6 @@
    "9945": 15.99,
    "10040": 9.99,
    "10045": 5.99
-  }
- },
- {
-  "slug": "digital-calendars-under-150",
-  "id": 234,
-  "title": "Digital Calendar Under $150: 10 Picks by Screen Size",
-  "type": "price",
-  "primary_query": "digital calendar under $150",
-  "cluster": "digital-calendar-under-150",
-  "products": [
-   5097,
-   5099,
-   6081,
-   9678,
-   9935,
-   9942,
-   9966,
-   9968,
-   9986,
-   10001
-  ],
-  "h2": [
-   "How this under $150 list is built",
-   "The 10.1 inch screens at the bottom of the band",
-   "The 15.6 inch screens that reach the top of the band",
-   "Step up from 10.1 to 15.6 inches and what shifts",
-   "What each step under $150 adds",
-   "Does a wider screen under $150 cost you resolution?"
-  ],
-  "related": [
-   "digital-calendars-under-300",
-   "best-digital-wall-calendars",
-   "15-inch-digital-calendars"
-  ],
-  "image": "https://images.unsplash.com/photo-1770250959829-de36726e99c4?ixid=M3w5NTExMTl8MHwxfHNlYXJjaHwyfHxkaWdpdGFsJTIwd2FsbCUyMGNhbGVuZGFyfGVufDF8MHx8fDE3OTU4OTMyMjN8MA&ixlib=rb-4.1.0&w=2400&fit=max&q=85&fm=jpg",
-  "published_at": "2026-11-28T19:18:47.000000Z",
-  "enabled": true,
-  "pillar": false,
-  "price_checked": "2026-11-28",
-  "refresh_by": "2026-12-28",
-  "prices": {
-   "5097": 59.99,
-   "5099": 49.99,
-   "6081": 47.49,
-   "9678": 63.99,
-   "9935": 139.99,
-   "9942": 113.99,
-   "9966": 99.88,
-   "9968": 139.99,
-   "9986": 99.99,
-   "10001": 139.99
   }
  },
  {
@@ -12884,52 +11091,6 @@
  {
   "slug": "day-clocks-under-30",
   "id": 246,
-  "title": "Day Clock Under $30: 8 Picks by Display and Power",
-  "type": "price",
-  "primary_query": "day clock under $30",
-  "cluster": "day-clocks-under-30",
-  "products": [
-   5139,
-   5448,
-   6094,
-   6095,
-   6101,
-   6109,
-   6110,
-   10310
-  ],
-  "h2": [
-   "What does a day clock under $30 show at a glance?",
-   "What does spending more under $30 add?",
-   "Which day clock under $30 sets its own time?",
-   "Which day clock under $30 holds the most reminders?",
-   "Do day clocks under $30 keep the right time after a power cut?"
-  ],
-  "related": [
-   "day-clocks-for-seniors",
-   "best-sunrise-alarm-clocks",
-   "best-digital-wall-calendars"
-  ],
-  "image": "https://images.pexels.com/photos/35977499/pexels-photo-35977499.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-  "published_at": "2026-12-05T10:32:31.000000Z",
-  "enabled": true,
-  "pillar": false,
-  "price_checked": "2026-12-05",
-  "refresh_by": "2027-01-05",
-  "prices": {
-   "5139": 26.99,
-   "5448": 29.99,
-   "6094": 18.99,
-   "6095": 27.99,
-   "6101": 18.99,
-   "6109": 22.09,
-   "6110": 15.99,
-   "10310": 29.99
-  }
- },
- {
-  "slug": "day-clocks-under-30",
-  "id": 246,
   "title": "Day Clock Under $30: 7 Picks by Display and Power",
   "type": "price",
   "primary_query": "day clock under $30",
@@ -12969,49 +11130,6 @@
    "6109": 25.99,
    "6110": 9.99,
    "10310": 29.99
-  }
- },
- {
-  "slug": "visual-timers-under-15",
-  "id": 247,
-  "title": "Visual Timer Under $15: 6 Silent, Flip and Wind-Up Picks",
-  "type": "price",
-  "primary_query": "visual timer under $15",
-  "cluster": "visual-timers-under-15",
-  "products": [
-   5174,
-   5185,
-   5538,
-   5542,
-   9691,
-   10167
-  ],
-  "h2": [
-   "What more buys across the under $15 band",
-   "Which visual timer under $15 is silent?",
-   "Which visual timer under $15 needs no batteries?",
-   "How does each visual timer under $15 show the time left?",
-   "Which visual timer under $15 can pause a countdown?",
-   "Which visual timer under $15 sticks to a whiteboard or fridge?"
-  ],
-  "related": [
-   "visual-timers-for-kids",
-   "best-digital-wall-calendars",
-   "day-clocks-for-seniors"
-  ],
-  "image": "https://images.pexels.com/photos/34837809/pexels-photo-34837809.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-  "published_at": "2026-12-05T10:32:57.000000Z",
-  "enabled": true,
-  "pillar": false,
-  "price_checked": "2026-12-05",
-  "refresh_by": "2027-01-05",
-  "prices": {
-   "5174": 5.94,
-   "5185": 9.2,
-   "5538": 14.99,
-   "5542": 9.99,
-   "9691": 8.99,
-   "10167": 13.59
   }
  },
  {
@@ -13286,14 +11404,13 @@
  {
   "slug": "christmas-gifts-under-25",
   "id": 253,
-  "title": "Christmas Gifts Under $25: 10 Picks for 7 Kinds of Recipients",
+  "title": "Christmas Gifts Under $25: 9 Picks for 7 Kinds of Recipients",
   "type": "price",
   "primary_query": "christmas gifts under 25 dollars",
   "cluster": "gifts-under-25",
   "products": [
    11184,
    11211,
-   11230,
    11248,
    11262,
    11312,
@@ -13303,8 +11420,8 @@
    11348
   ],
   "h2": [
-   "How we picked these ten gifts",
-   "What do ten gifts under $25 cost side by side?",
+   "How we picked these nine gifts",
+   "What do nine gifts under $25 cost side by side?",
    "Which gift under $25 fits mom or grandma?",
    "Which gift under $25 suits dad?",
    "What can a coworker or a white elephant exchange get under $25?",
@@ -13321,12 +11438,11 @@
   "published_at": "2026-12-06T11:52:27.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-06",
+  "price_checked": "2026-12-10",
   "refresh_by": "2026-12-13",
   "prices": {
    "11184": 19.99,
    "11211": 15.26,
-   "11230": 23.99,
    "11248": 16.99,
    "11262": 17.99,
    "11312": 23.99,
@@ -13350,59 +11466,7 @@
    11245,
    11246,
    11260,
-   11298,
-   11331,
-   11341,
-   11346
-  ],
-  "h2": [
-   "How we picked gifts under $50",
-   "What do ten gifts under $50 cost side by side?",
-   "Which Christmas gift under $50 suits mom or grandma?",
-   "Which gift under $50 suits dad?",
-   "What can a coworker, teacher or white elephant exchange get under $50?",
-   "What should a teen get for Christmas under $50?",
-   "Do these gifts need an outlet or sunlight?",
-   "What do the extra dollars buy within this list?"
-  ],
-  "related": [
-   "christmas-gifts-for-planner-lovers",
-   "stocking-stuffers-for-planner-lovers"
-  ],
-  "image": "https://images.pexels.com/photos/298826/pexels-photo-298826.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-  "published_at": "2026-12-06T11:52:57.000000Z",
-  "enabled": true,
-  "pillar": false,
-  "price_checked": "2026-12-06",
-  "refresh_by": "2026-12-13",
-  "prices": {
-   "11183": 28.45,
-   "11209": 27.99,
-   "11244": 29.99,
-   "11245": 28.99,
-   "11246": 29.49,
-   "11260": 39.99,
-   "11298": 25.99,
-   "11331": 29.95,
-   "11341": 48.43,
-   "11346": 31.99
-  }
- },
- {
-  "slug": "christmas-gifts-under-50",
-  "id": 254,
-  "title": "Christmas Gifts Under $50: 10 Picks in the $25 to $50 Range",
-  "type": "price",
-  "primary_query": "christmas gifts under 50 dollars",
-  "cluster": "gifts-under-50",
-  "products": [
-   11183,
-   11209,
-   11224,
-   11244,
-   11245,
-   11246,
-   11260,
+   11272,
    11298,
    11331,
    11341
@@ -13426,79 +11490,18 @@
   "enabled": true,
   "pillar": false,
   "price_checked": "2026-12-10",
-  "refresh_by": "2026-12-24",
+  "refresh_by": "2026-12-13",
   "prices": {
    "11183": 28.95,
    "11209": 27.99,
-   "11224": 29.98,
    "11244": 33.07,
    "11245": 39.99,
    "11246": 29.49,
    "11260": 39.99,
+   "11272": 32.99,
+   "11298": 25.99,
    "11331": 29.95,
    "11341": 48.43
-  }
- },
- {
-  "slug": "christmas-gifts-by-recipient",
-  "id": 255,
-  "title": "Christmas Gifts by Recipient: 14 Picks for Mom, Dad, Teachers",
-  "type": "gift",
-  "primary_query": "christmas gifts by recipient",
-  "cluster": "gifts-by-recipient",
-  "products": [
-   11190,
-   11219,
-   11235,
-   11237,
-   11247,
-   11267,
-   11280,
-   11291,
-   11303,
-   11316,
-   11329,
-   11336,
-   11347,
-   11353
-  ],
-  "h2": [
-   "How we sorted the gifts by recipient",
-   "What can I give mom for Christmas?",
-   "What do you give dad when he says he needs nothing?",
-   "What are good Christmas gifts for coworkers?",
-   "What Christmas gifts work for teens?",
-   "What do you give grandparents who have everything?",
-   "Which Christmas gifts suit a white elephant exchange?",
-   "Which Christmas gifts for teachers can carry a name?",
-   "How do the gifts compare on price?",
-   "What does one unit cost in each gift?",
-   "Which of these gifts are personalized?"
-  ],
-  "related": [
-   "christmas-gifts-for-planner-lovers",
-   "stocking-stuffers-for-planner-lovers",
-   "planner-gifts-for-moms"
-  ],
-  "image": "https://images.pexels.com/photos/1303080/pexels-photo-1303080.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-  "published_at": "2026-12-06T11:53:22.000000Z",
-  "enabled": true,
-  "pillar": false,
-  "price_checked": "2026-12-10",
-  "refresh_by": "2026-12-13",
-  "prices": {
-   "11190": 65.99,
-   "11219": 79.99,
-   "11237": 99.99,
-   "11247": 19.99,
-   "11267": 69.99,
-   "11280": 13.99,
-   "11291": 68.99,
-   "11303": 19.99,
-   "11316": 15.95,
-   "11329": 109.99,
-   "11336": 84.99,
-   "11353": 15.99
   }
  },
  {
@@ -13562,68 +11565,6 @@
    "11336": 84.99,
    "11347": 24.99,
    "11353": 15.99
-  }
- },
- {
-  "slug": "15-inch-digital-calendars-no-subscription",
-  "id": 256,
-  "title": "15 Inch Digital Calendars With No Subscription: 10 Compared",
-  "type": "best",
-  "primary_query": "15 inch digital calendar no subscription",
-  "cluster": "digital-calendar-15-inch-no-subscription",
-  "products": [
-   5073,
-   5428,
-   5899,
-   10068,
-   10075,
-   10079,
-   10349,
-   10834,
-   11359,
-   11360
-  ],
-  "h2": [
-   "How we chose these 15 inch digital calendars",
-   "What does no subscription mean on a 15 inch digital calendar?",
-   "Is a 15.6 inch screen the same as a 15 inch digital calendar?",
-   "Which 15 inch digital calendar costs least per inch of screen?",
-   "Do 15 inch digital calendars sync with Google, Outlook and iCloud?",
-   "Can a 15 inch digital calendar go on a desk or a refrigerator?",
-   "Zrgzob 15.6 in: lowest price per inch, 64GB",
-   "Nexrary 15.6 in: weather and meal planning",
-   "Avifox 15.6 in: a Nexrary-style feature set",
-   "Bigasuo 15.6 in: a named free app",
-   "Hoocen 15.6 in: magnetic for the refrigerator",
-   "Lphianx 15.6 in: 32GB with magnetic accessories",
-   "Dragon Touch 15 in: automatic rotation",
-   "Fwujwa 15.6 in: voice input",
-   "Emokili 15.6 in: warranty and storage",
-   "Visoreica 15.6 in: conflict alerts",
-   "Should I keep a paper calendar next to a digital one?"
-  ],
-  "related": [
-   "digital-calendars-without-subscription",
-   "15-inch-digital-calendars",
-   "skylight-calendar-alternatives"
-  ],
-  "image": "https://images.pexels.com/photos/1669740/pexels-photo-1669740.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-  "published_at": "2026-12-08T09:34:29.000000Z",
-  "enabled": true,
-  "pillar": false,
-  "price_checked": "2026-12-08",
-  "refresh_by": "2027-01-08",
-  "prices": {
-   "5073": 119.99,
-   "5428": 149.99,
-   "5899": 129.98,
-   "10068": 149.99,
-   "10075": 113.99,
-   "10079": 199.99,
-   "10349": 134.97,
-   "10834": 169.99,
-   "11359": 159.99,
-   "11360": 149.99
   }
  },
  {
@@ -13742,121 +11683,6 @@
    "11366": 399.99,
    "11370": 579.0,
    "11375": 369.99
-  }
- },
- {
-  "slug": "skylight-calendar-max-alternatives",
-  "id": 257,
-  "title": "Skylight Calendar Max Alternatives: 9 Compared by Price per Inch",
-  "type": "alternatives",
-  "primary_query": "skylight calendar max alternatives",
-  "cluster": "skylight-calendar-max-alternatives",
-  "products": [
-   5418,
-   10082,
-   11361,
-   11362,
-   11363,
-   11365,
-   11366,
-   11370,
-   11375
-  ],
-  "h2": [
-   "How we chose these Skylight Calendar Max alternatives",
-   "What does the Skylight Calendar Max listing say it offers?",
-   "Which Skylight Calendar Max alternatives say no subscription?",
-   "Is there a 27 inch alternative to the Skylight Calendar Max that runs apps?",
-   "How much less do Skylight Calendar Max alternatives cost?",
-   "Apolosign 27 in: Android Mode and voice",
-   "Dragon Touch 27 in: 1080 FHD and 32GB",
-   "BSIMB 27 in: lowest 27 inch price here",
-   "Vejld 27 in: weather, recipes and timers",
-   "Cypid 27 in: Full HD and a rotatable mount",
-   "Fullja 27 in: digital whiteboard and photo frame",
-   "JAV 25 in: camera, battery and handle",
-   "Cozyla Neo 24 in: smaller and cheaper per inch",
-   "Hearth Display 27 in: the one with a membership",
-   "When is the Skylight Calendar Max still the right buy?"
-  ],
-  "related": [
-   "skylight-calendar-alternatives",
-   "27-inch-digital-calendars",
-   "hearth-display-alternatives"
-  ],
-  "image": "https://images.unsplash.com/photo-1721989516956-a9b06801038f?ixid=M3w5NTExMTl8MHwxfHNlYXJjaHwxfHxmYW1pbHklMjBraXRjaGVuJTIwd2FsbHxlbnwxfDB8fHwxNzk2NzIyNDkxfDA&ixlib=rb-4.1.0&w=2400&fit=max&q=85&fm=jpg",
-  "published_at": "2026-12-08T09:35:17.000000Z",
-  "enabled": true,
-  "pillar": false,
-  "price_checked": "2026-12-08",
-  "refresh_by": "2027-01-08",
-  "prices": {
-   "5418": 699.99,
-   "10082": 349.99,
-   "11361": 469.99,
-   "11362": 439.98,
-   "11363": 449.99,
-   "11365": 539.99,
-   "11366": 399.99,
-   "11370": 579.0,
-   "11375": 369.99
-  }
- },
- {
-  "slug": "digital-calendar-gifts-for-grandparents",
-  "id": 258,
-  "title": "Digital Calendar Gifts for Grandparents: 11 Picks by Screen Size",
-  "type": "gift",
-  "primary_query": "digital calendar gifts for grandparents",
-  "cluster": "digital-calendar-gifts-grandparents",
-  "products": [
-   5076,
-   5082,
-   5087,
-   5089,
-   5100,
-   5119,
-   10073,
-   10077,
-   10350,
-   10363,
-   11367
-  ],
-  "h2": [
-   "Which gift fits which grandparents?",
-   "How we chose these digital calendars",
-   "10 inch digital calendars for grandparents",
-   "15.6 inch digital calendars for grandparents",
-   "21.5 inch and larger digital calendars for grandparents",
-   "Can family add events to a grandparent's digital calendar from another city?",
-   "Does a digital calendar for grandparents need Wi-Fi?",
-   "Do digital calendars for grandparents charge a subscription?",
-   "Is a digital calendar or a digital photo frame the better gift for grandparents?",
-   "What can you print to go with a digital calendar gift?"
-  ],
-  "related": [
-   "digital-calendars-without-subscription",
-   "10-inch-digital-calendars",
-   "christmas-gifts-by-recipient"
-  ],
-  "image": "https://images.pexels.com/photos/39995477/pexels-photo-39995477.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-  "published_at": "2026-12-08T09:35:44.000000Z",
-  "enabled": true,
-  "pillar": false,
-  "price_checked": "2026-12-09",
-  "refresh_by": "2027-01-08",
-  "prices": {
-   "5076": 55.49,
-   "5082": 149.99,
-   "5087": 55.98,
-   "5089": 55.38,
-   "5100": 49.99,
-   "5119": 349.99,
-   "10073": 159.99,
-   "10077": 249.99,
-   "10350": 99.99,
-   "10363": 224.99,
-   "11367": 429.99
   }
  },
  {
@@ -14044,9 +11870,9 @@
    10132,
    10137,
    10894,
+   10895,
    10899,
-   10900,
-   11416
+   10900
   ],
   "h2": [
    "What do we compare against the Moleskine listing?",
@@ -14067,7 +11893,7 @@
   "enabled": true,
   "pillar": false,
   "price_checked": "2026-12-10",
-  "refresh_by": "2027-01-08",
+  "refresh_by": "2026-12-24",
   "prices": {
    "435": 22.99,
    "437": 13.44,
@@ -14075,9 +11901,9 @@
    "10132": 11.99,
    "10137": 26.59,
    "10894": 20.99,
+   "10895": 31.0,
    "10899": 22.99,
-   "10900": 25.99,
-   "11416": 25.0
+   "10900": 25.99
   }
  },
  {
@@ -14452,67 +12278,6 @@
   }
  },
  {
-  "slug": "digital-calendars-under-200",
-  "id": 267,
-  "title": "Digital Calendar Under $200: 10 Screens Compared per Inch",
-  "type": "price",
-  "primary_query": "digital calendar under $200",
-  "cluster": "digital-calendar-under-200",
-  "products": [
-   5075,
-   5101,
-   5103,
-   9679,
-   9979,
-   9981,
-   10069,
-   10351,
-   10366,
-   11391
-  ],
-  "h2": [
-   "How did we choose these digital calendars under $200?",
-   "How much screen does a digital calendar under $200 give?",
-   "Does a digital calendar under $200 need a subscription?",
-   "Which digital calendars under $200 sync with Google, Apple and Outlook?",
-   "Can a digital calendar under $200 go on a wall or a fridge?",
-   "What does a digital calendar under $200 give up compared with a bigger budget?",
-   "MSEEKER 16 inch with a magnetic mount",
-   "SkyPeace 15.6 inch with two-way sync and 24/7 online support",
-   "Westsee 15.6 inch with a stand and a wall-mount kit",
-   "Dragon Touch 15.6 inch with a 2-year warranty",
-   "YHV 15.6 inch with video calling and split screen",
-   "NGTeco 21.5 inch with six synced calendar services",
-   "The 21.5 inch model with 32GB and AI import",
-   "The 21.5 inch smart calendar with weather and a meal plan",
-   "Winnovo 15.6 inch with a light wood frame and 32GB",
-   "Serify 15.6 inch with a drawing board"
-  ],
-  "related": [
-   "digital-calendars-under-150",
-   "digital-calendars-under-300",
-   "21-inch-digital-calendars"
-  ],
-  "image": "https://images.pexels.com/photos/8213211/pexels-photo-8213211.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-  "published_at": "2026-12-09T09:29:38.000000Z",
-  "enabled": true,
-  "pillar": false,
-  "price_checked": "2026-12-09",
-  "refresh_by": "2027-01-09",
-  "prices": {
-   "5075": 189.99,
-   "5101": 169.99,
-   "5103": 199.99,
-   "9679": 189.0,
-   "9979": 189.98,
-   "9981": 199.0,
-   "10069": 169.98,
-   "10351": 199.99,
-   "10366": 199.99,
-   "11391": 195.99
-  }
- },
- {
   "slug": "hourly-planners-8-5-x-11",
   "id": 268,
   "title": "8.5 x 11 Hourly Planner 2027: 10 Books by Hours Printed",
@@ -14691,63 +12456,6 @@
   }
  },
  {
-  "slug": "moleskine-pocket-planner-alternatives",
-  "id": 270,
-  "title": "Moleskine Pocket Planner Alternatives: 7 by Page Area",
-  "type": "alternatives",
-  "primary_query": "moleskine pocket planner alternatives",
-  "cluster": "moleskine-pocket-planner-alternatives",
-  "products": [
-   3266,
-   10102,
-   10552,
-   10553,
-   10556,
-   11597,
-   11598,
-   11600,
-   11601,
-   11604
-  ],
-  "h2": [
-   "Which alternative fits what you want from the Moleskine?",
-   "How did we match these planners to the Moleskine pocket planners?",
-   "What do the three Moleskine 2027 Pocket originals offer?",
-   "Which alternative matches a daily Moleskine pocket planner?",
-   "Which alternatives match a weekly Moleskine pocket planner?",
-   "Which alternatives match a monthly Moleskine pocket planner?",
-   "Is there a pocket planner with a lower cost per month than Moleskine?",
-   "Which pocket planners lie flat and close with an elastic band?",
-   "What size is a Moleskine pocket planner in inches and centimeters?",
-   "Can I get an undated pocket planner instead?",
-   "Which pocket planner is smaller than the Moleskine?",
-   "When is the Moleskine original still the right buy?"
-  ],
-  "related": [
-   "best-pocket-calendars",
-   "moleskine-daily-planner-alternatives",
-   "moleskine-alternatives"
-  ],
-  "image": "https://images.pexels.com/photos/7054719/pexels-photo-7054719.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-  "published_at": "2026-12-09T17:58:02.000000Z",
-  "enabled": true,
-  "pillar": false,
-  "price_checked": "2026-12-09",
-  "refresh_by": "2027-01-09",
-  "prices": {
-   "3266": 23.0,
-   "10102": 6.09,
-   "10552": 20.2,
-   "10553": 12.99,
-   "10556": 12.99,
-   "11597": 16.99,
-   "11598": 25.0,
-   "11600": 16.99,
-   "11601": 19.99,
-   "11604": 16.95
-  }
- },
- {
   "slug": "undated-hourly-planners-under-15",
   "id": 271,
   "title": "Undated Hourly Planners Under $15: 10 by Hours Printed",
@@ -14799,61 +12507,6 @@
    "10262": 7.99,
    "10264": 11.99,
    "10299": 8.49
-  }
- },
- {
-  "slug": "leuchtturm1917-daily-planner-alternatives",
-  "id": 272,
-  "title": "Leuchtturm1917 Daily Planner Alternatives: 9 Priced by Page",
-  "type": "alternatives",
-  "primary_query": "leuchtturm1917 daily planner alternatives",
-  "cluster": "leuchtturm1917-daily-planner-alternatives",
-  "products": [
-   436,
-   438,
-   1441,
-   2064,
-   11791,
-   11793,
-   11795,
-   11799,
-   11802,
-   11804
-  ],
-  "h2": [
-   "Which Leuchtturm1917 alternative should you pick?",
-   "What does the Leuchtturm1917 Daily Planner A5 2027 list?",
-   "Which alternative has the lowest price per page?",
-   "Is there a Leuchtturm1917 alternative with hourly time slots?",
-   "Which alternative suits you if you want a dated hardcover?",
-   "What if you want finer slots, two columns or a softer cover?",
-   "Is the Hobonichi Techo a Leuchtturm1917 alternative?",
-   "Which alternative is a classic diary with reference pages?",
-   "When is the Leuchtturm1917 still the right buy?",
-   "How do you try a layout before buying?"
-  ],
-  "related": [
-   "moleskine-daily-planner-alternatives",
-   "hobonichi-alternatives",
-   "best-daily-planners"
-  ],
-  "image": "https://images.unsplash.com/photo-1493934558415-9d19f0b2b4d2?ixid=M3w5NTExMTl8MHwxfHNlYXJjaHwxfHxkYWlseSUyMHBsYW5uZXIlMjBkZXNrfGVufDF8MHx8fDE3OTY4OTUxMjd8MA&ixlib=rb-4.1.0&w=2400&fit=max&q=85&fm=jpg",
-  "published_at": "2026-12-10T09:32:05.000000Z",
-  "enabled": true,
-  "pillar": false,
-  "price_checked": "2026-12-10",
-  "refresh_by": "2027-01-10",
-  "prices": {
-   "436": 25.99,
-   "438": 19.98,
-   "1441": 18.99,
-   "2064": 32.5,
-   "11791": 17.99,
-   "11793": 41.99,
-   "11795": 64.9,
-   "11799": 24.99,
-   "11802": 21.99,
-   "11804": 25.99
   }
  },
  {

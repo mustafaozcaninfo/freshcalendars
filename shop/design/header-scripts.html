@@ -1,9 +1,33 @@
 <meta name="theme-color" content="#0e2135" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#080c11" media="(prefers-color-scheme: dark)"><meta name="color-scheme" content="light dark"><script type="speculationrules">{"tag":"fc-shop","prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/out/*"}},{"not":{"href_matches":"/admin/*"}},{"not":{"href_matches":"/livewire/*"}},{"not":{"href_matches":"/cart*"}},{"not":{"href_matches":"/account/*"}},{"not":{"href_matches":"/*\\?*"}},{"not":{"selector_matches":"[rel~=nofollow]"}}]},"eagerness":"moderate"}]}</script>
+<style>
+/* Desktop product page, from the Clarity read of Dec. 11, 2026 (the custom CSS field is full at 50,000
+   characters, so these rules live here). Desktop visits click through less than phones, and the retailer
+   button sat below the first screen at 831 px: it now follows the price, before the summary paragraph, and
+   its "Where to buy" heading is kept for screen readers only. The sticky buy bar the theme shows on phones
+   also shows from 768 px up once the button has scrolled away (footer script "fc-dock"). */
+@media (min-width:1024px){
+  body.cr-prism .fs-pp-stack .fs-pp-inset{display:flex;flex-direction:column}
+  body.cr-prism .fs-pp-inset>h1{order:-5}
+  body.cr-prism .fs-pp-inset>h1+h2{order:-4;margin-top:.75rem!important}
+  body.cr-prism .fs-pp-inset>.fs-pp-price{order:-3;margin-top:1rem!important}
+  body.cr-prism .fs-pp-inset>.fs-pp-offers{order:-2;margin-top:1rem!important}
+  body.cr-prism .fs-pp-inset>.fc-instock{order:-1}
+  body.cr-prism .fs-pp-inset>.fs-pp-offers>.mt-12{margin-top:0!important}
+  body.cr-prism .fs-pp-inset>.fs-pp-offers h3{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+}
+@media (min-width:768px){
+  body.cr-prism .cr-dock.fc-dock-on{display:flex!important;inset-inline:auto!important;left:50%!important;transform:translateX(-50%);width:min(680px,calc(100vw - 48px));bottom:20px!important;padding:10px 12px 10px 20px!important;gap:20px!important;animation:none}
+  body.cr-prism .cr-dock.fc-dock-on .fs-cb--card{flex-wrap:nowrap!important;align-items:center;gap:16px!important;margin:0!important}
+  body.cr-prism .cr-dock.fc-dock-on .fs-cb__price{flex-basis:auto!important;margin:0!important;font-weight:600}
+}
+</style>
 <script>
 /* Google Analytics 4 and Microsoft Clarity, the same property and project as freshcalendars.com/news/
    (apps/news/src/lib/analytics.ts). The queue is set up at once; both libraries load after window load
    (idle, 1.5 s at most), so they never compete with the first paint. A click on a retailer button (data-fs-out, or a link to /out/)
-   is sent as the event "affiliate_click" with the page it was made on. */
+   is sent as the event "affiliate_click" with the page it was made on, and to Clarity as a custom event of the
+   same name, so recordings and heatmaps can be filtered to visits that went to the retailer (Clarity's own
+   "Outbound click" misses these buttons: they carry no href). */
 (function(){
   var id='G-VT08H0GXHZ',cl='z9rxjv1l0s';
   window.dataLayer=window.dataLayer||[];
@@ -23,6 +47,7 @@
     u=u.split('?')[0];
     var m=(a.textContent||'').replace(/\s+/g,' ').trim().slice(0,40);
     gtag('event','affiliate_click',{link_url:u,merchant:((u+' '+m).match(/amazon|ebay|walmart|etsy|aliexpress/i)||[''])[0].toLowerCase(),link_text:m,page_path:location.pathname,transport_type:'beacon'});
+    try{clarity('event','affiliate_click');}catch(x){}
   },true);
 })();
 </script>

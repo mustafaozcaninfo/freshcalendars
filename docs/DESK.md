@@ -156,6 +156,27 @@ The owner asked for the research to start from what earns readers here, by conte
 - **Model B, the complete list:** every case of the question compiled from official sources, the count in the headline (every state, every stop, every game with its time), 60 rows or more when the subject has that many, and the searcher's question as the headline when it is one ("Are liquor stores open on Thanksgiving?").
 - **Not written:** the mid-size roundup that names a few cases of many, and a page whose answer is one date or one time that the search engine shows in its own box.
 
+### Where Google's clicks are (owner's Search Console export, Dec. 10, 2026)
+
+The owner's export of Nov. 11 to Dec. 8, 2026 (web search, the whole property with the shop: 7,642 clicks, 928,112 impressions, click rate 0.82%; the query file holds 2,081 of those clicks, so query numbers show direction, not totals). One 28-day window in a holiday season: it steers the choice of topic and page, and the search desk measures it again before any of it becomes a "measured" lesson.
+
+| Where | Clicks | Impressions | Click rate |
+|---|---:|---:|---:|
+| Printable files as the landing page (203 PDFs and PNGs) | 1,622 | 71,063 | 2.28% |
+| Daily puzzle pages (192) | 1,941 | 195,906 | 0.99% |
+| Other /news/ stories (335) | 1,947 | 212,118 | 0.92% |
+| Queries with "schedule" (49) | 104 | 1,688 | 6.16% |
+| Queries with "pdf", "printable" or "download" (101) | 334 | 8,999 | 3.71% |
+| Queries with "menu" (34) | 107 | 3,295 | 3.25% |
+| School calendar pages (45) | 137 | 51,270 | 0.27% |
+
+- **The printable is the door, so a story with a schedule, a fixture list, a priced menu, a deal calendar or a rate chart ships with one.** A PDF earns two and a half times the click rate of a story: Feast Week tournament calendar 131 clicks at 9.2%, the two Black Friday deals calendars 154 at 12%, the Formula 1 2027 calendar 11% from position 23. Searchers type the topic, the year and "pdf" ("black friday deals 2026 pdf": 50% at position 1; "six nations 2027 fixtures timetable pdf"; "wetherspoons christmas menu 2026 prices pdf free download"). Name the file and the PDF's title in those words, and name the free PDF in the description; put it in the headline only when the printable is what the page is for.
+- **One brand, one date, the hours or the prices: write it three weeks ahead.** Marks & Spencer's Christmas opening hours 73 clicks at 3.6%, Whole Foods Christmas dinner 4.2%, "morrisons christmas opening times 2026" and "cbs holiday schedule 2026" 3% to 6%. This is Model A on Google too, and the United Kingdom's shops and pub menus are as good as the American ones.
+- **The number the searcher asks for stands in the first screen and in the description.** "toby carvery christmas day price 2026" had 1,530 impressions at position 9 and 3 clicks; a page that ranks for a price, an hour or a start date and does not show it in the snippet earns nothing.
+- **Crossword demand is one clue at a time.** One Midi page (Dec. 3) had 18,614 impressions, 7,387 of them on a single clue ("breakaway state #1", position 6.1, 1%), while clue queries where we rank in the top four earn 8% to 23% ("catty corner nyt", "midi catty corner"). The clue's printed wording must be on the page as text; the puzzle desk decides what moves such a page from position 6 to the top four.
+- **Update a ranking page before its date.** Pages at positions 7 to 10 with thousands of impressions and a date still ahead (holiday closures of the Department of Motor Vehicles 7,126 impressions and 32 clicks, free holiday parking 4,028 and 24, spring semester 2027 start dates 5,595 and 5) are the update desk's cheapest clicks: new facts, the description and the printable, and the headline only when it misses the query (the Nov. 22-23 falls were not caused by the edits: untouched stories fell as far, "Learned" in `docs/desk/search-log.md`).
+- **Not worth a brief:** a query the engine answers in its own box ("what day is it": 14,619 impressions, 16 clicks; quarters of 2027; "how many fridays in 2027"), an event whose date has passed, and one more district calendar (a district page at position 1.6 earned 2 clicks from 1,399 impressions: the searcher wants the district's own site).
+
 ### Why Bing wins (manager, Nov. 28, 2026)
 
 The owner asked whether the Bing result comes from how the stories are written or from something hidden. Measured on `bing.json` (28 days to Nov. 26; Bing lists only its 216 largest pages and 300 largest queries) against Search Console (Oct. 29 to Nov. 25).

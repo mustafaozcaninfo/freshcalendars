@@ -7,7 +7,7 @@ A session that works on the shop reads this file first.
 ## Setup (once per machine)
 
 1. **API key.** Ask the owner for the FreshStore API key and save it in `.cache/shop/token` (gitignored), or export it as `FRESHSTORE_TOKEN`. **Never commit it; this repository is public.** Keys are made in the FreshStore admin (Settings > API Keys).
-2. **API reference.** Ask the owner for `api-freshstore.md` and save it as `.cache/shop/api-freshstore.md`. It lists every endpoint and field. Read the section you need before calling an endpoint.
+2. **API guide and reference.** Start with `shop/API.md`: our working guide (keys, guardrails, recipes, webhooks, growth tools, every endpoint, gotchas). The platform's full reference stays out of git: save https://guides.freshstore.com/article/729-freshstore-api as `.cache/shop/api-freshstore.md` and https://www.freshstore.com/developers/openapi as `.cache/shop/openapi-freshstore.yaml`. `python3 shop/tools/api_probe.py` shows, read only, which newer endpoints are open on our store.
 3. **Tools.** `pnpm install` once (Playwright for `ui_shot.mjs` comes with `packages/generator`). The Python tools need only Python 3.
 4. **Claude cloud sessions:**
    - Set `FRESHSTORE_TOKEN` as an environment variable in the cloud environment's settings; a cloud session cannot see a local `.cache/shop/token`.
@@ -808,3 +808,19 @@ Every recorded click (4,043) and visit (14,076) was pulled and split by product 
 - **By source since Nov. 24:** assistants 4,880 visits, 40% clicked a retailer; search engines 1,264 and 21%. Bing held 916 of the shop's pages on Dec. 6.
 - **What follows:** more products only in the families that are clicked, each in a category named for the fact shoppers ask about and no larger than 60, and none in the dead ones. `ROUTINES.md` turns that into five scheduled routines (morning check, products, guides, weekly pruning, weekly review). New tools: `batch.py` (any batch from a plan: create categories, split a parent, pick, fetch, post), `cat_top.py`, `growth_report.py`, `prune.py` (the Dec. 20 rule), `state.py` (ids, ASINs and counters carried in `data/state/` so a fresh machine does not read 6,400 products again). The first 13 cells are in `data/cells.json`.
 - **Not known:** earnings per click (no Associates order report), January demand (no last year), and the platform still changes a day's click count for two or three days.
+
+### Desktop product page: button above the fold, sticky buy bar, Clarity event (Dec. 11, 2026)
+
+**Read (Clarity, shop only, Dec. 9 to 11):** 930 sessions (300 bot sessions left out), 1.64 pages a session, average scroll depth 16.9%, 23 s active time, quick backs 8.9%, dead clicks 4.8%, no rage clicks or script errors. Referrers: Google 123, ChatGPT 85, Bing 4, Perplexity 2. Phones about 60%. On phones about 20% of taps hit the price and Amazon buttons and half hit pictures (the main one opens Amazon since Nov. 24, the thumbnails change the picture). On desktop 6% of clicks hit the retailer button and 45% the pictures. A fifth of phone views and under a third of desktop views pass 20% of the page.
+
+**Why desktop:** the retailer button sat at 795 px on a desktop product page, under the summary paragraph, so most laptop screens opened without it, and the theme's sticky buy bar is limited to phones. Desktop click-through was 23.7% against 35.6% on phones (Nov. 28).
+
+**Changed (scripts only; the custom CSS field is full, so the styles sit in a `<style>` in `design/header-scripts.html`):**
+- From 1024 px the right column is a flex column: title, subtitle, price and ratings, then the retailer row, then the summary. The "Where to buy" heading stays for screen readers. The button's top edge moved from 795 px to about 603 px.
+- `fc-dock` (`design/footer-scripts.html`): from 768 px the theme's buy bar shows once the retailer row has left the top of the screen and hides at the footer. The theme's script keeps the bar's `hidden` attribute on wide screens, so our class `fc-dock-on` displays it. It depends on `[data-cr-dock]` and `.fs-pp-offers`.
+- The suggestion card no longer shows on product pages when the bar exists (it repeated the same button and overlapped the bar under about 1,300 px). Guides, categories and brand pages keep it.
+- A retailer click is also sent to Clarity as the custom event `affiliate_click`; Clarity's own "Outbound click" counted 10 sessions in three days because the buttons carry no `href`.
+
+**Left alone:** category layout (the category tops test reads on Dec. 12 and 19), the sibling row's position, a "who it suits" summary beside the price (a writing job on every product).
+
+**Readout:** no split test is possible here. Compare desktop click-through for Dec. 12 to 18 with 23.7%, and filter Clarity by the `affiliate_click` event. Backup of the scripts before the change: `.cache/shop/backup/settings-store-2026-12-11-before-dock.json`.
