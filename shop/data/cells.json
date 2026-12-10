@@ -935,7 +935,7 @@
   },
   {
    "cat": "a5-daily-planners",
-   "status": "open",
+   "status": "live",
    "from": "daily-planners",
    "want": 30,
    "min_price": 15,
@@ -952,7 +952,11 @@
     "subtitle": "Daily planners in A5 size, compared by days covered, layout and paper from each listing.",
     "meta_title": "A5 Daily Planners"
    },
-   "added": "2026-12-09"
+   "added": "2026-12-09",
+   "cid": 291,
+   "live": "2026-12-10",
+   "products": 17,
+   "note": "7 moved in from daily-planners (20 live after), 10 new (12 imported, 2 rejected as sold on a focus or wellness promise)"
   },
   {
    "cat": "18-month-planners",
@@ -1000,7 +1004,7 @@
   },
   {
    "cat": "21-inch-digital-calendars-no-subscription",
-   "status": "open",
+   "status": "live",
    "from": "digital-wall-calendars",
    "want": 15,
    "min_price": 40,
@@ -1011,14 +1015,17 @@
     "22 inch digital wall calendar no monthly fee",
     "21 inch smart family calendar subscription free"
    ],
-   "note": "Split of digital-wall-calendars (187 live on Dec. 9): 26 live titles name a 21 to 22 inch screen and no subscription. Standing decision 2: expect few new products; the move is the point.",
+   "note": "25 moved in from digital-wall-calendars (167 live after), 2 new: 53 of 60 listings were already in the shop",
    "new": {
     "title": "21 Inch Digital Calendars With No Subscription",
     "parent_id": 129,
     "subtitle": "Digital calendars with a 21 to 22 inch screen and no subscription, compared by resolution, storage and mount from each listing.",
     "meta_title": "21 Inch Digital Calendars With No Subscription"
    },
-   "added": "2026-12-09"
+   "added": "2026-12-09",
+   "cid": 294,
+   "live": "2026-12-10",
+   "products": 27
   },
   {
    "cat": "15-inch-digital-calendars-with-chore-charts",
