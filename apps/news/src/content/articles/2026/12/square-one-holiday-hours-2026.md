@@ -81,7 +81,7 @@ internalLinks:
     label: "When is Christmas Eve?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [whats-open-christmas-boxing-day-2026-canada-by-province, scarborough-town-centre-holiday-hours-2026, mapleview-centre-holiday-hours-2026]
+related: [whats-open-christmas-boxing-day-2026-canada-by-province, scarborough-town-centre-holiday-hours-2026, toronto-premium-outlets-holiday-hours-2026]
 downloads:
   - group: "Square One Holiday Hours 2026-27 printables"
     title: "Square One Holiday Hours 2026-27: Dec. 24 to Jan. 1"
