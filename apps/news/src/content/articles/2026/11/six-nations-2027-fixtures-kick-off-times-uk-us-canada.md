@@ -3,6 +3,7 @@ title: "Six Nations 2027 Fixtures: Opens Feb. 5, Kick-Offs in ET"
 description: "Six Nations 2027 opens Fri., Feb. 5 with Ireland v England at 3:10 p.m. ET. All 15 matches with kick-off times in UK, ET and PT time, plus a printable."
 type: news
 publishedAt: "2026-11-02T06:00:00-05:00"
+updatedAt: "2026-12-10T11:25:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["six nations 2027 fixtures", "six nations 2027 schedule", "six nations 2027 kick off times", "six nations 2027 dates"]
@@ -33,7 +34,7 @@ faq:
   - q: "Is the 2027 Six Nations on TV in the U.S. and Canada?"
     a: "The 2027 broadcasters are not yet announced. In 2026, NBC Sports said every match streamed live on Peacock in the U.S., and Premier Sports was the exclusive rights holder in Canada, Planet Rugby and Advanced Television reported."
   - q: "Is the French home venue confirmed?"
-    a: "Not by the sources we found. Scottish Rugby lists the Stade de France for France v Scotland, but the Irish Times reported on Mar. 9, 2026 that the venue had still to be confirmed for the French home games."
+    a: "Yes. The Stade de France's own ticket pages list both France v Wales on Sat., Feb. 6, 2027 and France v Scotland on Sun., Feb. 21, 2027 at the Stade de France. The pages give no kick-off times."
   - q: "When is the 2027 Women's Six Nations?"
     a: "It starts Sat., Apr. 10, 2027 with Scotland v Ireland at Murrayfield and ends Sat., May 15, 2027, Planet Rugby reported."
 sources:
@@ -55,6 +56,12 @@ sources:
     url: "https://www.irishtimes.com/sport/rugby/2026/03/09/six-nations-2027-fixtures-ireland-to-have-two-more-friday-night-games-next-year/"
     publisher: "The Irish Times"
     date: "2026-03-09"
+  - title: "FRANCE / WALES 2027"
+    url: "https://www.stadefrance.com/en/ticket/france-wales-2027"
+    publisher: "Stade de France"
+  - title: "FRANCE / SCOTLAND 2027"
+    url: "https://www.stadefrance.com/en/ticket/france-scottland-2027"
+    publisher: "Stade de France"
   - title: "Six Nations fixtures"
     url: "https://www.sixnationsrugby.com/en/m6n/fixtures/202700"
     publisher: "Six Nations Rugby"
@@ -137,13 +144,13 @@ Scottish Rugby, the Welsh Rugby Union (WRU), the Irish Rugby Football Union (IRF
 |---|---|---|---|---|---|---|
 | 1, Fri., Feb. 5 | Ireland v England | Aviva Stadium, Dublin | 8:10 p.m. | 9:10 p.m. | 3:10 p.m. | 12:10 p.m. |
 | 1, Sat., Feb. 6 | Scotland v Italy | Scottish Gas Murrayfield, Edinburgh | 2:10 p.m. | 3:10 p.m. | 9:10 a.m. | 6:10 a.m. |
-| 1, Sat., Feb. 6 | France v Wales | Paris (see venue note) | 4:40 p.m. | 5:40 p.m. | 11:40 a.m. | 8:40 a.m. |
+| 1, Sat., Feb. 6 | France v Wales | Stade de France, Saint-Denis | 4:40 p.m. | 5:40 p.m. | 11:40 a.m. | 8:40 a.m. |
 | 2, Sat., Feb. 13 | Italy v Ireland | Stadio Olimpico, Rome | 2:10 p.m. | 3:10 p.m. | 9:10 a.m. | 6:10 a.m. |
 | 2, Sat., Feb. 13 | Scotland v Wales | Murrayfield, Edinburgh | 4:40 p.m. | 5:40 p.m. | 11:40 a.m. | 8:40 a.m. |
 | 2, Sun., Feb. 14 | England v France | Allianz Stadium, Twickenham | 3:10 p.m. | 4:10 p.m. | 10:10 a.m. | 7:10 a.m. |
 | 3, Sat., Feb. 20 | Wales v Ireland | Principality Stadium, Cardiff | 2:10 p.m. | 3:10 p.m. | 9:10 a.m. | 6:10 a.m. |
 | 3, Sat., Feb. 20 | England v Italy | Twickenham | 4:40 p.m. | 5:40 p.m. | 11:40 a.m. | 8:40 a.m. |
-| 3, Sun., Feb. 21 | France v Scotland | Paris (see venue note) | 3:10 p.m. | 4:10 p.m. | 10:10 a.m. | 7:10 a.m. |
+| 3, Sun., Feb. 21 | France v Scotland | Stade de France, Saint-Denis | 3:10 p.m. | 4:10 p.m. | 10:10 a.m. | 7:10 a.m. |
 | 4, Fri., Mar. 5 | Scotland v Ireland | Murrayfield, Edinburgh | 8:10 p.m. | 9:10 p.m. | 3:10 p.m. | 12:10 p.m. |
 | 4, Sat., Mar. 6 | Italy v France | Stadio Olimpico, Rome | 2:10 p.m. | 3:10 p.m. | 9:10 a.m. | 6:10 a.m. |
 | 4, Sat., Mar. 6 | Wales v England | Principality Stadium, Cardiff | 4:40 p.m. | 5:40 p.m. | 11:40 a.m. | 8:40 a.m. |
@@ -189,7 +196,7 @@ The final round is on Super Saturday, Mar. 13, with three matches: Italy v Wales
 
 ## Where are the French home games in 2027?
 
-Scottish Rugby lists the Stade de France in Paris for France v Scotland. The Irish Times reported on Mar. 9, 2026 that "the Stade de France has still to be confirmed for the French home ties," and we did not find a French federation statement confirming the venue. Treat Paris as the host city and the stadium as unconfirmed until the federation announces it. The Six Nations' own [fixtures page](https://www.sixnationsrugby.com/en/m6n/fixtures/202700) is the place to check for any late change.
+Both French home matches are at the Stade de France in Saint-Denis, near Paris, according to the stadium's own ticket pages. The [France v Wales page](https://www.stadefrance.com/en/ticket/france-wales-2027) says the match "will kick off the 2027 Six Nations Championship on the opening day, Saturday 6 February" at the Stade de France. The [France v Scotland page](https://www.stadefrance.com/en/ticket/france-scottland-2027) says "On Sunday 21 February 2027, the French team will face Scotland at the Stade de France." Neither page gives a kick-off time, and we did not find a French federation statement. The Six Nations' own [fixtures page](https://www.sixnationsrugby.com/en/m6n/fixtures/202700) still shows only placeholders for 2027, so check it for any late change.
 
 ## How can you watch the Six Nations in the U.S. and Canada?
 
