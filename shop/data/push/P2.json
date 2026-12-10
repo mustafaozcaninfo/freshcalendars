@@ -4,7 +4,7 @@
  "cells": [
   {
    "cat": "farm-and-tractor-calendars",
-   "status": "open",
+   "status": "writing",
    "want": 45,
    "min_price": 10,
    "per_brand": 4,
@@ -22,11 +22,12 @@
     "parent_id": 18,
     "subtitle": "2027 calendars with farms, barns, cows and tractors, compared by size, months covered, grid and paper from each listing.",
     "meta_title": "Farm and Tractor Calendars for 2027"
-   }
+   },
+   "cid": 298
   },
   {
    "cat": "wildlife-calendars",
-   "status": "open",
+   "status": "writing",
    "want": 45,
    "min_price": 10,
    "per_brand": 4,
@@ -44,11 +45,12 @@
     "parent_id": 18,
     "subtitle": "2027 calendars with wild animals (wolves, bears, big cats, deer), compared by size, months covered, grid and paper from each listing.",
     "meta_title": "Wildlife Calendars for 2027"
-   }
+   },
+   "cid": 300
   },
   {
    "cat": "train-calendars",
-   "status": "open",
+   "status": "writing",
    "want": 30,
    "min_price": 10,
    "per_brand": 4,
@@ -65,11 +67,12 @@
     "parent_id": 18,
     "subtitle": "2027 calendars with trains and railroads, compared by size, months covered, grid and paper from each listing.",
     "meta_title": "Train Calendars for 2027"
-   }
+   },
+   "cid": 301
   },
   {
    "cat": "aircraft-calendars",
-   "status": "open",
+   "status": "writing",
    "want": 30,
    "min_price": 10,
    "per_brand": 4,
@@ -86,11 +89,12 @@
     "parent_id": 18,
     "subtitle": "2027 calendars with aircraft and aviation, compared by size, months covered, grid and paper from each listing.",
     "meta_title": "Aircraft Calendars for 2027"
-   }
+   },
+   "cid": 302
   },
   {
    "cat": "motorcycle-calendars",
-   "status": "open",
+   "status": "dropped: 8 picks after the hand read and two extra queries (most listings have under 5 bullets; pin-up and 2026 editions removed)",
    "want": 30,
    "min_price": 10,
    "per_brand": 4,
@@ -111,7 +115,7 @@
   },
   {
    "cat": "vintage-and-retro-calendars",
-   "status": "open",
+   "status": "writing",
    "want": 45,
    "min_price": 10,
    "per_brand": 4,
@@ -129,11 +133,12 @@
     "parent_id": 18,
     "subtitle": "2027 calendars with vintage posters, retro art and nostalgia, compared by size, months covered, grid and paper from each listing.",
     "meta_title": "Vintage and Retro Calendars for 2027"
-   }
+   },
+   "cid": 316
   },
   {
    "cat": "golf-calendars",
-   "status": "open",
+   "status": "dropped: 10 picks after the hand read and two extra queries (49 listings under 5 bullets, 30 already in the shop)",
    "want": 30,
    "min_price": 10,
    "per_brand": 4,
@@ -155,7 +160,7 @@
   },
   {
    "cat": "fishing-and-hunting-calendars",
-   "status": "open",
+   "status": "writing",
    "want": 30,
    "min_price": 10,
    "per_brand": 4,
@@ -173,7 +178,8 @@
     "parent_id": 18,
     "subtitle": "2027 calendars with fishing, hunting and the outdoors, compared by size, months covered, grid and paper from each listing.",
     "meta_title": "Fishing and Hunting Calendars for 2027"
-   }
+   },
+   "cid": 318
   }
  ]
 }
