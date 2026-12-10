@@ -101,7 +101,7 @@
   },
   {
    "cat": "sports-team-calendars",
-   "status": "in work",
+   "status": "live",
    "want": 45,
    "min_price": 10,
    "per_brand": 4,
@@ -121,7 +121,9 @@
     "subtitle": "2027 calendars with one MLB, NBA, NHL or college team, officially licensed, compared by size, months covered, grid and paper from each listing.",
     "meta_title": "MLB, NBA and NHL Team Calendars for 2027"
    },
-   "cid": 324
+   "cid": 324,
+   "live": "2026-12-10",
+   "products": 27
   },
   {
    "cat": "new-year-countdown-clocks",
@@ -148,7 +150,7 @@
   },
   {
    "cat": "willow-creek-press-calendars",
-   "status": "in work",
+   "status": "live",
    "want": 40,
    "min_price": 10,
    "per_brand": 60,
@@ -168,11 +170,13 @@
     "meta_title": "Willow Creek Press Calendars for 2027"
    },
    "test": "wave-3",
-   "cid": 325
+   "cid": 325,
+   "live": "2026-12-10",
+   "products": 40
   },
   {
    "cat": "lang-calendars",
-   "status": "in work",
+   "status": "live",
    "want": 40,
    "min_price": 10,
    "per_brand": 60,
@@ -192,11 +196,13 @@
     "meta_title": "Lang Calendars for 2027"
    },
    "test": "wave-3",
-   "cid": 326
+   "cid": 326,
+   "live": "2026-12-10",
+   "products": 35
   },
   {
    "cat": "16-month-wall-calendars",
-   "status": "in work",
+   "status": "live",
    "want": 45,
    "min_price": 10,
    "per_brand": 4,
@@ -214,7 +220,9 @@
     "subtitle": "2027 calendars with any subject, covering 16 months (September 2026 to December 2027), compared by size, months covered, grid and paper from each listing.",
     "meta_title": "16-Month Wall Calendars for 2027"
    },
-   "cid": 327
+   "cid": 327,
+   "live": "2026-12-10",
+   "products": 15
   }
  ]
 }

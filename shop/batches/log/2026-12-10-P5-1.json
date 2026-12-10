@@ -60,6 +60,11 @@
 "cat": "music-and-band-calendars",
 "slug": "queen-2027-wall-calendar-16-months-29-5-x-29-5-cm-square"
 },
+"12296": {
+"asin": "B0HLBWPMNF",
+"cat": "music-and-band-calendars",
+"slug": "the-police-2027-wall-calendar-12-months-12x18-paper-usa-made"
+},
 "12297": {
 "asin": "1531961223",
 "cat": "movie-and-tv-calendars",
@@ -104,6 +109,11 @@
 "asin": "B0D9R45M7T",
 "cat": "movie-and-tv-calendars",
 "slug": "lost-in-space-2027-wall-calendar-12-months-made-in-usa-12x18"
+},
+"12308": {
+"asin": "B0HF46RKJN",
+"cat": "movie-and-tv-calendars",
+"slug": "dan-da-dan-2027-wall-calendar-month-to-view-29-5-x-29-5-cm"
 },
 "12309": {
 "asin": "B0HF47B574",
@@ -185,6 +195,11 @@
 "cat": "movie-and-tv-calendars",
 "slug": "lord-of-the-rings-2027-wall-calendar-12x12-in-sunday-start"
 },
+"12330": {
+"asin": "1531961622",
+"cat": "quote-calendars",
+"slug": "words-to-live-by-2027-wall-calendar-quotes-16-month-12-x-12-in"
+},
 "12332": {
 "asin": "1531961630",
 "cat": "quote-calendars",
@@ -236,7 +251,7 @@
 "slug": "presidential-quotes-2027-wall-calendar-12-x-18-in-licensed-images"
 }
 },
-"published_at": "2026-12-10T20:19Z",
+"published_at": "2026-12-10T20:32Z",
 "rejected": {
 "11981": "Subject is cat photography; the listing gives quotes but the calendar's subject is not a quotation, and the title does not name quotes.",
 "12285": "Subject is Fender Custom Shop guitar photography, not a band, singer or music style, and no other category in the table fits.",
