@@ -158,7 +158,7 @@
   },
   {
    "cat": "nfl-team-calendars",
-   "status": "open",
+   "status": "dropped: 8 team calendars at the pick after two extra queries; the cap of 4 a brand holds it under 15 (29 more Lang and Turner listings passed every other filter)",
    "want": 45,
    "min_price": 10,
    "per_brand": 4,
@@ -180,7 +180,7 @@
   },
   {
    "cat": "quilt-and-craft-calendars",
-   "status": "open",
+   "status": "dropped: 3 calendars at the pick; 101 of 162 listings found have fewer than five bullets",
    "want": 30,
    "min_price": 10,
    "per_brand": 4,
