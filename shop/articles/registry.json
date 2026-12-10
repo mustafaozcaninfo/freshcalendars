@@ -1366,21 +1366,20 @@
  {
   "slug": "desk-calendars-under-15",
   "id": 32,
-  "title": "2027 Desk Calendars Under $15: 10 Compared by Size and Page Type",
-  "type": "price",
+  "title": "2027 Desk Calendars Under $15: 9 Compared by Size and Page Type",
+  "type": "legacy",
   "primary_query": "2027 desk calendars under $15: 10 compared by size and page type",
   "cluster": "desk-calendars-under-15",
   "products": [
    296,
-   609,
+   298,
    610,
    616,
    637,
    649,
    1456,
    1457,
-   1460,
-   10326
+   1460
   ],
   "h2": [
    "Four desk calendar formats and how cost per month was computed",
@@ -1401,17 +1400,17 @@
   "enabled": true,
   "pillar": false,
   "price_checked": "2026-12-10",
-  "refresh_by": "2026-12-24",
+  "refresh_by": null,
   "prices": {
    "296": 11.19,
-   "609": 15.97,
+   "298": 11.79,
+   "610": 7.79,
    "616": 11.99,
    "637": 7.99,
    "649": 7.99,
    "1456": 9.99,
    "1457": 6.99,
-   "1460": 9.99,
-   "10326": 11.99
+   "1460": 9.99
   }
  },
  {
@@ -3065,32 +3064,32 @@
   "image": "existing",
   "published_at": "2026-11-10T09:25:00.000000Z",
   "enabled": true,
-  "price_checked": "2026-11-13",
-  "refresh_by": null,
   "pillar": true,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
-   "211": 7.99,
+   "211": 8.98,
    "231": 29.99,
-   "237": 22.98,
+   "237": 29.99,
    "238": 13.66,
    "259": 32.97,
-   "265": 12.95,
+   "265": 13.95,
    "377": 27.99,
    "379": 15.97,
-   "420": 31.99,
-   "463": 12.85,
+   "420": 39.99,
+   "463": 13.01,
    "593": 11.79,
-   "950": 7.99,
+   "950": 9.99,
    "968": 11.99,
    "992": 25.99,
    "1103": 10.99,
    "1133": 24.95,
    "1134": 12.99,
    "1214": 24.97,
-   "1552": 20.79,
-   "1814": 15.29,
-   "2099": 15.29,
-   "2101": 13.59
+   "1552": 25.99,
+   "1814": 15.83,
+   "2099": 13.0,
+   "2101": 16.99
   }
  },
  {
@@ -4465,13 +4464,11 @@
  },
  {
   "slug": "planner-sizes-guide",
+  "id": 100,
+  "title": "Planner Sizes Guide: A5 Listed From 5.43 to 5.8 Inches Wide",
   "type": "legacy",
   "primary_query": "planner sizes guide: a5 listed from 5.43 to 5.8 inches wide",
   "cluster": "planner-sizes-guide",
-  "id": 100,
-  "title": "Planner Sizes Guide: A5 Listed From 5.43 to 5.8 Inches Wide",
-  "enabled": true,
-  "published_at": "2026-11-26T12:45:00.000000Z",
   "products": [
    196,
    227,
@@ -4494,14 +4491,21 @@
    "How many sheets does an A5 ring planner hold?",
    "Which planner size is smallest for carrying in a pocket?"
   ],
+  "related": [],
+  "image": null,
+  "published_at": "2026-11-26T12:45:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
-   "196": 9.99,
-   "227": 24.99,
+   "196": 12.99,
+   "227": 19.99,
    "229": 9.99,
    "279": 19.99,
    "281": 40.99,
    "1127": 11.99,
-   "1432": 9.99,
+   "1432": 12.99,
    "1676": 17.49
   }
  },
@@ -10434,19 +10438,19 @@
   "published_at": "2026-11-21T21:06:08.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-21",
+  "price_checked": "2026-12-10",
   "refresh_by": "2026-12-21",
   "prices": {
    "5221": 11.19,
-   "5225": 11.39,
-   "5254": 15.99,
+   "5225": 12.34,
+   "5254": 19.99,
    "5264": 8.99,
    "5270": 8.55,
-   "5278": 6.99,
+   "5278": 7.99,
    "5488": 9.99,
    "5498": 12.36,
    "5572": 14.99,
-   "9698": 15.33
+   "9698": 16.99
   }
  },
  {
@@ -10578,15 +10582,15 @@
   "published_at": "2026-11-21T21:07:12.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-21",
+  "price_checked": "2026-12-10",
   "refresh_by": "2026-12-21",
   "prices": {
-   "5136": 90.39,
-   "5153": 53.54,
+   "5136": 109.99,
+   "5153": 56.69,
    "5281": 59.99,
-   "5298": 50.99,
+   "5298": 59.99,
    "5306": 44.22,
-   "5309": 34.99,
+   "5309": 28.99,
    "5311": 54.99,
    "5414": 45.99,
    "5442": 59.99
@@ -11066,7 +11070,7 @@
    "How we chose these small business ledger books",
    "Adams Monthly Bookkeeping: the four-column pick",
    "Adams Record Ledger: the hardbound permanent record",
-   "A5 Accounting Ledger Book: the lowest cost per page",
+   "A5 Accounting Ledger Book: the pocketable single-entry log",
    "Accounting Ledger Book with elastic band: the slim everyday log",
    "Expense Tracker Notebook: the low-cost daily log",
    "Boorum & Pease 66 Series: the high-volume account book",
@@ -11083,15 +11087,15 @@
   "published_at": "2026-11-21T21:11:36.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-21",
+  "price_checked": "2026-12-10",
   "refresh_by": "2026-12-21",
   "prices": {
-   "746": 5.99,
+   "746": 7.49,
    "748": 7.95,
    "749": 4.99,
-   "2295": 38.95,
-   "2298": 16.99,
-   "3107": 27.51
+   "2295": 28.97,
+   "2298": 17.99,
+   "3107": 26.77
   }
  },
  {
@@ -14373,13 +14377,13 @@
   "published_at": "2026-12-09T09:29:12.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-09",
+  "price_checked": "2026-12-10",
   "refresh_by": "2027-01-09",
   "prices": {
    "203": 13.49,
    "804": 18.79,
    "805": 12.99,
-   "807": 16.98,
+   "807": 17.99,
    "808": 13.99,
    "809": 18.49,
    "810": 13.99,
@@ -14558,11 +14562,11 @@
   "published_at": "2026-12-09T17:56:25.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-09",
+  "price_checked": "2026-12-10",
   "refresh_by": "2027-01-09",
   "prices": {
    "1065": 36.95,
-   "2501": 22.56,
+   "2501": 22.51,
    "3262": 18.99,
    "9882": 24.95,
    "9934": 19.99,
@@ -14942,7 +14946,7 @@
   "refresh_by": "2027-01-10",
   "prices": {
    "1065": 36.95,
-   "2501": 22.56,
+   "2501": 22.51,
    "9892": 35.99,
    "10127": 24.29
   }
@@ -15038,7 +15042,7 @@
    "5094": 319.99,
    "5418": 699.99,
    "6076": 599.99,
-   "9938": 569.99
+   "9938": 539.99
   }
  }
 ]
