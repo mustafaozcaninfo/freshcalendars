@@ -1,0 +1,207 @@
+{
+ "lane": "P5",
+ "note": "Cells of the push night of Dec. 10, 2026 (shop/briefs/push-lane.md). Only the session of this lane edits this file.",
+ "cells": [
+  {
+   "cat": "music-and-band-calendars",
+   "status": "open",
+   "want": 45,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 wall, desk or daily calendars whose subject is one band, singer or music style, officially licensed",
+   "must": "music|band|rock|beatles|elvis|guitar|jazz|country|official",
+   "queries": [
+    "2027 music wall calendar official",
+    "2027 band calendar official licensed",
+    "2027 guitar rock calendar"
+   ],
+   "fallback": "wall-calendars",
+   "new": {
+    "title": "Music and Band Calendars for 2027",
+    "parent_id": 18,
+    "subtitle": "2027 calendars with one band, singer or music style, officially licensed, compared by size, months covered, grid and paper from each listing.",
+    "meta_title": "Music and Band Calendars for 2027"
+   }
+  },
+  {
+   "cat": "movie-and-tv-calendars",
+   "status": "open",
+   "want": 45,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 wall, desk or daily calendars whose subject is one film or television series, officially licensed",
+   "must": "movie|film|tv|series|official|licensed|star wars|harry potter|disney|marvel",
+   "queries": [
+    "2027 movie wall calendar official",
+    "2027 tv show calendar official licensed",
+    "2027 star wars harry potter calendar"
+   ],
+   "fallback": "wall-calendars",
+   "new": {
+    "title": "Movie and TV Calendars for 2027",
+    "parent_id": 18,
+    "subtitle": "2027 calendars with one film or television series, officially licensed, compared by size, months covered, grid and paper from each listing.",
+    "meta_title": "Movie and TV Calendars for 2027"
+   }
+  },
+  {
+   "cat": "anime-calendars",
+   "status": "open",
+   "want": 45,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 wall, desk or daily calendars whose subject is one anime or manga series, officially licensed",
+   "must": "anime|manga|official|studio ghibli|naruto|one piece|pokemon",
+   "queries": [
+    "2027 anime wall calendar",
+    "2027 anime calendar official licensed",
+    "2027 studio ghibli pokemon calendar"
+   ],
+   "fallback": "wall-calendars",
+   "new": {
+    "title": "Anime Calendars for 2027",
+    "parent_id": 18,
+    "subtitle": "2027 calendars with one anime or manga series, officially licensed, compared by size, months covered, grid and paper from each listing.",
+    "meta_title": "Anime Calendars for 2027"
+   }
+  },
+  {
+   "cat": "quote-calendars",
+   "status": "open",
+   "want": 45,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 wall, desk or daily calendars whose subject is a quotation for each month or day (no religious or wellness promise)",
+   "must": "quote|quotation|sayings|words|motivation|inspir",
+   "queries": [
+    "2027 inspirational quotes wall calendar",
+    "2027 quotes daily desk calendar",
+    "2027 motivational calendar"
+   ],
+   "fallback": "wall-calendars",
+   "new": {
+    "title": "Quote Calendars for 2027",
+    "parent_id": 18,
+    "subtitle": "2027 calendars with a quotation for each month or day (no religious or wellness promise), compared by size, months covered, grid and paper from each listing.",
+    "meta_title": "Quote Calendars for 2027"
+   }
+  },
+  {
+   "cat": "sports-team-calendars",
+   "status": "open",
+   "want": 45,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 wall, desk or daily calendars whose subject is one MLB, NBA, NHL or college team, officially licensed",
+   "must": "\\bMLB\\b|\\bNBA\\b|\\bNHL\\b|NCAA|baseball|basketball|hockey|college",
+   "queries": [
+    "2027 MLB team wall calendar",
+    "2027 NBA team wall calendar",
+    "2027 NHL team calendar",
+    "2027 college team wall calendar"
+   ],
+   "fallback": "wall-calendars",
+   "new": {
+    "title": "MLB, NBA and NHL Team Calendars for 2027",
+    "parent_id": 18,
+    "subtitle": "2027 calendars with one MLB, NBA, NHL or college team, officially licensed, compared by size, months covered, grid and paper from each listing.",
+    "meta_title": "MLB, NBA and NHL Team Calendars for 2027"
+   }
+  },
+  {
+   "cat": "new-year-countdown-clocks",
+   "status": "open",
+   "want": 30,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 wall, desk or daily calendars whose subject is a countdown to New Year 2027 (clocks, blocks, countdown calendars)",
+   "must": "new year|countdown|2027",
+   "queries": [
+    "2027 new years eve countdown clock",
+    "new year countdown calendar 2027",
+    "days until countdown timer new year"
+   ],
+   "fallback": "countdown-blocks",
+   "new": {
+    "title": "New Year Countdown Clocks and Calendars",
+    "parent_id": 18,
+    "subtitle": "2027 calendars with a countdown to New Year 2027 (clocks, blocks, countdown calendars), compared by size, months covered, grid and paper from each listing.",
+    "meta_title": "New Year Countdown Clocks and Calendars"
+   },
+   "test": "wave-3"
+  },
+  {
+   "cat": "willow-creek-press-calendars",
+   "status": "open",
+   "want": 40,
+   "min_price": 10,
+   "per_brand": 60,
+   "pages": 6,
+   "belongs": "2027 wall, desk or daily calendars whose subject is any subject, made by Willow Creek Press",
+   "must": "willow creek",
+   "queries": [
+    "Willow Creek Press 2027 wall calendar",
+    "Willow Creek Press 2027 calendar dogs",
+    "Willow Creek Press 2027 box calendar"
+   ],
+   "fallback": "wall-calendars",
+   "new": {
+    "title": "Willow Creek Press Calendars for 2027",
+    "parent_id": 18,
+    "subtitle": "2027 calendars with any subject, made by Willow Creek Press, compared by size, months covered, grid and paper from each listing.",
+    "meta_title": "Willow Creek Press Calendars for 2027"
+   },
+   "test": "wave-3"
+  },
+  {
+   "cat": "lang-calendars",
+   "status": "open",
+   "want": 40,
+   "min_price": 10,
+   "per_brand": 60,
+   "pages": 6,
+   "belongs": "2027 wall, desk or daily calendars whose subject is any subject, made by Lang",
+   "must": "\\blang\\b",
+   "queries": [
+    "Lang 2027 wall calendar",
+    "Lang 2027 calendar folk art",
+    "Lang 2027 desk calendar"
+   ],
+   "fallback": "wall-calendars",
+   "new": {
+    "title": "Lang Calendars for 2027",
+    "parent_id": 18,
+    "subtitle": "2027 calendars with any subject, made by Lang, compared by size, months covered, grid and paper from each listing.",
+    "meta_title": "Lang Calendars for 2027"
+   },
+   "test": "wave-3"
+  },
+  {
+   "cat": "16-month-wall-calendars",
+   "status": "open",
+   "want": 45,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 wall, desk or daily calendars whose subject is any subject, covering 16 months (September 2026 to December 2027)",
+   "must": "16[- ]month|sixteen",
+   "queries": [
+    "2027 16 month wall calendar",
+    "16-month calendar september 2026 december 2027"
+   ],
+   "fallback": "wall-calendars",
+   "new": {
+    "title": "16-Month Wall Calendars for 2027",
+    "parent_id": 18,
+    "subtitle": "2027 calendars with any subject, covering 16 months (September 2026 to December 2027), compared by size, months covered, grid and paper from each listing.",
+    "meta_title": "16-Month Wall Calendars for 2027"
+   }
+  }
+ ]
+}

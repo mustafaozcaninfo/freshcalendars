@@ -1,0 +1,211 @@
+{
+ "lane": "P6",
+ "note": "Cells of the push night of Dec. 10, 2026 (shop/briefs/push-lane.md). Only the session of this lane edits this file.",
+ "cells": [
+  {
+   "cat": "weekly-desk-planner-pads",
+   "status": "open",
+   "want": 35,
+   "min_price": 10,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "tear-off weekly planner pads that lie on a desk, dated 2027 or undated",
+   "must": "pad|tear",
+   "queries": [
+    "2027 weekly desk planner pad",
+    "weekly planner pad tear off 52 sheets",
+    "undated weekly desk pad planner"
+   ],
+   "fallback": "weekly-planners",
+   "new": {
+    "title": "Weekly Desk Planner Pads",
+    "parent_id": 1,
+    "subtitle": "Weekly planner pads for a desk, compared by sheet count, size and layout from each listing.",
+    "meta_title": "Weekly Desk Planner Pads"
+   }
+  },
+  {
+   "cat": "planners-with-stickers",
+   "status": "open",
+   "want": 35,
+   "min_price": 12,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "2027 planners whose listing includes sticker sheets",
+   "must": "sticker",
+   "queries": [
+    "2027 planner with stickers tabs",
+    "2027 weekly monthly planner sticker sheets",
+    "2027 planner stickers pocket"
+   ],
+   "fallback": "dated-planners",
+   "new": {
+    "title": "Planners With Stickers for 2027",
+    "parent_id": 1,
+    "subtitle": "2027 planners that come with stickers, compared by sticker count, layout and page size from each listing.",
+    "meta_title": "Planners With Stickers for 2027"
+   }
+  },
+  {
+   "cat": "planners-for-men",
+   "status": "open",
+   "want": 35,
+   "min_price": 12,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "2027 planners whose listing names men as the buyer",
+   "must": "\\bmen\\b|\\bmens\\b|for him|masculine",
+   "queries": [
+    "2027 planner for men",
+    "2027 mens planner black leather",
+    "2027 weekly planner for men pocket"
+   ],
+   "fallback": "dated-planners",
+   "new": {
+    "title": "Planners for Men for 2027",
+    "parent_id": 1,
+    "subtitle": "2027 planners sold for men, compared by cover, layout and page size from each listing.",
+    "meta_title": "Planners for Men for 2027"
+   }
+  },
+  {
+   "cat": "leather-cover-planners",
+   "status": "open",
+   "want": 35,
+   "min_price": 12,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "2027 planners with a leather or faux leather cover",
+   "must": "leather",
+   "queries": [
+    "2027 planner leather cover",
+    "2027 faux leather planner weekly monthly",
+    "2027 leather planner refillable"
+   ],
+   "fallback": "dated-planners",
+   "new": {
+    "title": "Leather Cover Planners for 2027",
+    "parent_id": 1,
+    "subtitle": "2027 planners with a leather or faux leather cover, compared by material stated, layout and page size from each listing.",
+    "meta_title": "Leather Cover Planners for 2027"
+   }
+  },
+  {
+   "cat": "nurse-planners",
+   "status": "open",
+   "want": 25,
+   "min_price": 12,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "2027 planners whose listing names nurses",
+   "must": "nurse|nursing",
+   "queries": [
+    "2027 nurse planner",
+    "nurse planner 2027 weekly monthly shift",
+    "nursing student planner 2026-2027"
+   ],
+   "fallback": "dated-planners",
+   "new": {
+    "title": "Nurse Planners for 2027",
+    "parent_id": 1,
+    "subtitle": "2027 planners made for nurses, compared by layout, shift pages and size from each listing.",
+    "meta_title": "Nurse Planners for 2027"
+   }
+  },
+  {
+   "cat": "homeschool-planners",
+   "status": "open",
+   "want": 25,
+   "min_price": 12,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "planners for homeschool lessons, dated 2026-2027 or undated",
+   "must": "homeschool|home school",
+   "queries": [
+    "homeschool planner 2026-2027",
+    "homeschool lesson planner undated",
+    "homeschool planner multiple kids"
+   ],
+   "fallback": "teacher-planners",
+   "new": {
+    "title": "Homeschool Planners",
+    "parent_id": 1,
+    "subtitle": "Homeschool planners, compared by number of students, weeks covered and page size from each listing.",
+    "meta_title": "Homeschool Planners"
+   }
+  },
+  {
+   "cat": "student-planners-2027",
+   "status": "open",
+   "want": 35,
+   "min_price": 12,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "2027 or 2026-2027 planners whose listing names students",
+   "must": "student|school|college",
+   "queries": [
+    "2027 student planner",
+    "student planner 2026-2027 college",
+    "2027 middle high school student planner"
+   ],
+   "fallback": "academic-planners",
+   "new": {
+    "title": "Student Planners for 2027",
+    "parent_id": 1,
+    "subtitle": "Student planners for 2027, compared by dates covered, layout and page size from each listing.",
+    "meta_title": "Student Planners for 2027"
+   }
+  },
+  {
+   "cat": "pocket-planners",
+   "cid": 277,
+   "status": "open",
+   "want": 35,
+   "min_price": 12,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "pocket-size planners for 2027 (about 3.5 x 6 inches)",
+   "must": "pocket|purse|3\\.5",
+   "queries": [
+    "2027 pocket monthly planner purse",
+    "2027 pocket weekly planner 3.5 x 6",
+    "2027 small purse planner"
+   ],
+   "note": "Top-up of an existing category: no mkcat, no move. Stop at 60 live in the category."
+  },
+  {
+   "cat": "budget-planners",
+   "cid": 23,
+   "status": "open",
+   "want": 30,
+   "min_price": 12,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "budget planners and bill organizers, 2027 or undated; no promise of saving or getting out of debt in the text",
+   "must": "budget|bill|expense|financ",
+   "queries": [
+    "2027 budget planner monthly bill organizer",
+    "budget planner undated expense tracker",
+    "2027 financial planner budget book"
+   ],
+   "note": "Top-up of an existing category: no mkcat, no move. Stop at 60 live in the category."
+  },
+  {
+   "cat": "monthly-planners",
+   "cid": 4,
+   "status": "open",
+   "want": 9,
+   "min_price": 12,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "monthly planners for 2027",
+   "must": "month",
+   "queries": [
+    "2027 monthly planner spiral 8.5 x 11",
+    "2027 monthly planner large",
+    "2027 monthly calendar planner book"
+   ],
+   "note": "Top-up of an existing category: no mkcat, no move. Stop at 60 live in the category."
+  }
+ ]
+}
