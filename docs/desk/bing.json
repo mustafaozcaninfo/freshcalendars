@@ -1,13 +1,7 @@
 {
- "generatedAt": "2026-12-09T09:14:24.539Z",
+ "generatedAt": "2026-12-10T00:03:42.407Z",
  "site": "https://freshcalendars.com/",
  "daily": [
-  {
-   "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
-   "Clicks": 1,
-   "Date": "/Date(1754697600000)/",
-   "Impressions": 4173
-  },
   {
    "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
    "Clicks": 5,
@@ -4001,6 +3995,14 @@
    "ctr": 0.03508771929824561
   },
   {
+   "key": "2027 calendar with weeks",
+   "clicks": 7,
+   "impressions": 114,
+   "posW": 376,
+   "position": 3.2982456140350878,
+   "ctr": 0.06140350877192982
+  },
+  {
    "key": "petsmart black friday sale 2026",
    "clicks": 4,
    "impressions": 114,
@@ -4023,14 +4025,6 @@
    "posW": 648,
    "position": 6,
    "ctr": 0.018518518518518517
-  },
-  {
-   "key": "nascar 2027 schedule printable",
-   "clicks": 6,
-   "impressions": 108,
-   "posW": 490,
-   "position": 4.537037037037037,
-   "ctr": 0.05555555555555555
   },
   {
    "key": "ny giants 2026 schedule printable",
@@ -4169,14 +4163,6 @@
    "ctr": 0.047058823529411764
   },
   {
-   "key": "2027 calendar with weeks",
-   "clicks": 5,
-   "impressions": 85,
-   "posW": 289,
-   "position": 3.4,
-   "ctr": 0.058823529411764705
-  },
-  {
    "key": "veterans day free meals 2026 printable list",
    "clicks": 10,
    "impressions": 84,
@@ -4215,6 +4201,14 @@
    "posW": 160,
    "position": 2,
    "ctr": 0.1
+  },
+  {
+   "key": "nascar 2027 schedule printable",
+   "clicks": 4,
+   "impressions": 79,
+   "posW": 316,
+   "position": 4,
+   "ctr": 0.05063291139240506
   },
   {
    "key": "what time does the grey cup start on sunday",
@@ -4265,19 +4259,19 @@
    "ctr": 0.013888888888888888
   },
   {
-   "key": "focker in law release",
-   "clicks": 1,
-   "impressions": 69,
-   "posW": 345,
-   "position": 5,
-   "ctr": 0.014492753623188406
-  },
-  {
    "key": "snl 11/14/26",
    "clicks": 1,
    "impressions": 69,
    "posW": 276,
    "position": 4,
+   "ctr": 0.014492753623188406
+  },
+  {
+   "key": "focker in law release",
+   "clicks": 1,
+   "impressions": 69,
+   "posW": 345,
+   "position": 5,
    "ctr": 0.014492753623188406
   },
   {
@@ -4369,19 +4363,19 @@
    "ctr": 0.015873015873015872
   },
   {
-   "key": "meijer thanksgiving hours 2026",
-   "clicks": 2,
-   "impressions": 63,
-   "posW": 189,
-   "position": 3,
-   "ctr": 0.031746031746031744
-  },
-  {
    "key": "connections november 26",
    "clicks": 2,
    "impressions": 63,
    "posW": 504,
    "position": 8,
+   "ctr": 0.031746031746031744
+  },
+  {
+   "key": "meijer thanksgiving hours 2026",
+   "clicks": 2,
+   "impressions": 63,
+   "posW": 189,
+   "position": 3,
    "ctr": 0.031746031746031744
   },
   {
@@ -4393,19 +4387,19 @@
    "ctr": 0.08064516129032258
   },
   {
-   "key": "is tj maxx open on thanksgiving",
-   "clicks": 2,
-   "impressions": 62,
-   "posW": 124,
-   "position": 2,
-   "ctr": 0.03225806451612903
-  },
-  {
    "key": "connections november 24",
    "clicks": 2,
    "impressions": 62,
    "posW": 434,
    "position": 7,
+   "ctr": 0.03225806451612903
+  },
+  {
+   "key": "is tj maxx open on thanksgiving",
+   "clicks": 2,
+   "impressions": 62,
+   "posW": 124,
+   "position": 2,
    "ctr": 0.03225806451612903
   },
   {
@@ -4537,19 +4531,19 @@
    "ctr": 0.03773584905660377
   },
   {
-   "key": "kohls black friday 2026 hours",
-   "clicks": 2,
-   "impressions": 53,
-   "posW": 159,
-   "position": 3,
-   "ctr": 0.03773584905660377
-  },
-  {
    "key": "connections november 26 2026",
    "clicks": 2,
    "impressions": 53,
    "posW": 318,
    "position": 6,
+   "ctr": 0.03773584905660377
+  },
+  {
+   "key": "kohls black friday 2026 hours",
+   "clicks": 2,
+   "impressions": 53,
+   "posW": 159,
+   "position": 3,
    "ctr": 0.03773584905660377
   },
   {
@@ -5105,7 +5099,7 @@
    "ctr": 0.21428571428571427
   },
   {
-   "key": "tube strike november 26 2026",
+   "key": "operation shoebox 2026",
    "clicks": 2,
    "impressions": 14,
    "posW": 28,
@@ -5113,7 +5107,7 @@
    "ctr": 0.14285714285714285
   },
   {
-   "key": "operation shoebox 2026",
+   "key": "tube strike november 26 2026",
    "clicks": 2,
    "impressions": 14,
    "posW": 28,
@@ -5137,19 +5131,19 @@
    "ctr": 0.46153846153846156
   },
   {
-   "key": "veterans day free meals restaurants",
-   "clicks": 3,
-   "impressions": 13,
-   "posW": 39,
-   "position": 3,
-   "ctr": 0.23076923076923078
-  },
-  {
    "key": "fresno unified calendar 26-27",
    "clicks": 3,
    "impressions": 13,
    "posW": 13,
    "position": 1,
+   "ctr": 0.23076923076923078
+  },
+  {
+   "key": "veterans day free meals restaurants",
+   "clicks": 3,
+   "impressions": 13,
+   "posW": 39,
+   "position": 3,
    "ctr": 0.23076923076923078
   },
   {
@@ -5193,14 +5187,6 @@
    "ctr": 0.15384615384615385
   },
   {
-   "key": "2027 money challenge printable free printable",
-   "clicks": 2,
-   "impressions": 12,
-   "posW": 48,
-   "position": 4,
-   "ctr": 0.16666666666666666
-  },
-  {
    "key": "connection hints for dec 3",
    "clicks": 2,
    "impressions": 12,
@@ -5209,12 +5195,12 @@
    "ctr": 0.16666666666666666
   },
   {
-   "key": "veterans day 2026 worksheets",
-   "clicks": 3,
-   "impressions": 11,
-   "posW": 55,
-   "position": 5,
-   "ctr": 0.2727272727272727
+   "key": "2027 money challenge printable free printable",
+   "clicks": 2,
+   "impressions": 12,
+   "posW": 48,
+   "position": 4,
+   "ctr": 0.16666666666666666
   },
   {
    "key": "santa tracker norad live 2026 schedule",
@@ -5222,6 +5208,14 @@
    "impressions": 11,
    "posW": 11,
    "position": 1,
+   "ctr": 0.2727272727272727
+  },
+  {
+   "key": "veterans day 2026 worksheets",
+   "clicks": 3,
+   "impressions": 11,
+   "posW": 55,
+   "position": 5,
    "ctr": 0.2727272727272727
   },
   {
@@ -5233,19 +5227,19 @@
    "ctr": 0.36363636363636365
   },
   {
-   "key": "when are the snap payments for december 2026 coming",
-   "clicks": 2,
-   "impressions": 11,
-   "posW": 33,
-   "position": 3,
-   "ctr": 0.18181818181818182
-  },
-  {
    "key": "nyt connections dec 3",
    "clicks": 2,
    "impressions": 11,
    "posW": 88,
    "position": 8,
+   "ctr": 0.18181818181818182
+  },
+  {
+   "key": "when are the snap payments for december 2026 coming",
+   "clicks": 2,
+   "impressions": 11,
+   "posW": 33,
+   "position": 3,
    "ctr": 0.18181818181818182
   },
   {
