@@ -85,6 +85,7 @@ internalLinks:
     label: "November 2026 printable calendar"
 related: [college-football-conference-championship-games-2026-schedule-times-tv, sun-belt-championship-game-2026-date-kickoff-time-espn, college-football-bowl-schedule-2026-27-dates-times-tv-cfp]
 draft: false
+noindex: true
 ---
 
 **The 2026 Conference USA Football Championship Game is Friday, Dec. 4, at 6 p.m. ET (5 p.m. CT) on CBS Sports Network, with Liberty hosting Jacksonville State at Williams Stadium in Lynchburg, Va., Conference USA (CUSA) said on Nov. 28, 2026.** FBSchedules had reported in May that the game was set for Friday, Dec. 4.

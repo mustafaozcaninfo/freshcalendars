@@ -3,7 +3,7 @@ title: "Wreaths Across America 2026: Dec. 19 Arlington Schedule, $17 Wreath"
 description: "Wreaths Across America Day 2026 is Saturday, Dec. 19. Arlington placement starts 8 a.m. EST, the Tomb of the Unknown Soldier at noon; a wreath costs $17."
 type: news
 publishedAt: "2026-10-30T05:30:00-04:00"
-updatedAt: "2026-11-14T15:30:00-05:00"
+updatedAt: "2026-12-10T05:30:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["wreaths across america 2026", "wreaths across america day 2026 date", "wreaths across america arlington 2026 schedule", "sponsor a wreath 2026"]
@@ -20,7 +20,7 @@ hero:
 summary:
   - "National Wreaths Across America Day 2026 is Saturday, Dec. 19, at more than 5,500 participating locations, the nonprofit says."
   - "At Arlington National Cemetery, volunteers begin placing wreaths at 8 a.m. Eastern Standard Time (EST), reaching the Tomb of the Unknown Soldier at noon."
-  - "Sunday, Dec. 13, 2026, is Family Pass Holder Day at Arlington, for people with an immediate next of kin buried there."
+  - "Arlington National Cemetery (ANC) holds Family Pass Holder Weekend on Saturday, Dec. 12, and Sunday, Dec. 13, 2026, 8 a.m. to 5 p.m.; wreaths are picked up at the Pentagon North Parking lot."
   - "A wreath sponsorship costs $17; deadlines are set by each location, not nationally."
 faq:
   - q: "When is Wreaths Across America Day 2026?"
@@ -33,13 +33,17 @@ faq:
     a: "Registration is not required but is recommended through the Volunteer button. Arlington says it will not require registration of each volunteer in 2026, and each volunteer receives one wreath to place."
   - q: "Is the U.S. Air Force Memorial open near Arlington?"
     a: "Not for now. Arlington National Cemetery says that beginning on or about Nov. 2, 2026, the U.S. Air Force Memorial and surrounding area will temporarily close to all visitors for utilities and construction work tied to the cemetery's Southern Expansion project."
-  - q: "What is Family Pass Holder Day?"
-    a: "Sunday, Dec. 13, 2026, is Family Pass Holder Day at Arlington, limited to Family Pass Holders, people with an immediate next of kin buried there. No registration is required. Arlington is the only participating cemetery with a Family Pass Holder Day."
+  - q: "What is Family Pass Holder Weekend?"
+    a: "Arlington National Cemetery says Family Pass Holder Weekend runs Saturday, Dec. 12, and Sunday, Dec. 13, 2026, from 8 a.m. to 5 p.m., with wreath distribution ending at 4:30 p.m. Family pass holders pick up wreaths at the Pentagon North Parking lot, one wreath per family pass, and should be ready to show a REAL ID."
 sources:
   - title: "Wreaths Across America Day: Saturday, Dec. 19, 2026"
     url: "https://arlingtoncemetery.mil/WAA/Wreaths-In"
     publisher: "Arlington National Cemetery"
-    date: "2026-10-26"
+    date: "2026-11-25"
+  - title: "Wreaths Across America Family Pass Holder Weekend: Saturday, Dec. 12 and Sunday, Dec. 13, 2026"
+    url: "https://www.arlingtoncemetery.mil/WAA/Family-Pass-Holder-Day"
+    publisher: "Arlington National Cemetery"
+    date: "2026-11-25"
   - title: "Home - Wreaths Across America"
     url: "https://www.wreathsacrossamerica.org/"
     publisher: "Wreaths Across America"
@@ -67,7 +71,7 @@ related: [veterans-day-2026-wednesday-november-11, nyc-veterans-day-parade-2026-
 downloads:
   - group: "Wreaths Across America 2026 printables"
     title: "Wreaths Across America 2026: Arlington Schedule, Sat., Dec. 19"
-    description: "One-page Arlington schedule for Wreaths Across America 2026, with placement times on Dec. 19, Family Pass Holder Day and how to sponsor."
+    description: "One-page Arlington schedule for Wreaths Across America 2026, with placement times on Dec. 19, Family Pass Holder Weekend and how to sponsor."
     preview: ../../../../assets/news/wreaths-across-america-2026/wreaths-across-america-2026-arlington-schedule.png
     alt: "Printable Arlington schedule for Wreaths Across America on Saturday, Dec. 19, 2026, with placement times and sponsorship note"
     pdf: "/news/downloads/wreaths-across-america-2026/wreaths-across-america-2026-arlington-schedule.pdf"
@@ -75,7 +79,7 @@ downloads:
     pages: 1
   - group: "Wreaths Across America 2026 printables"
     title: "Wreaths Across America 2026: Arlington Schedule, Sat., Dec. 19 (ink saver)"
-    description: "One-page Arlington schedule for Wreaths Across America 2026, with placement times on Dec. 19, Family Pass Holder Day and how to sponsor. Ink-saver version."
+    description: "One-page Arlington schedule for Wreaths Across America 2026, with placement times on Dec. 19, Family Pass Holder Weekend and how to sponsor. Ink-saver version."
     preview: ../../../../assets/news/wreaths-across-america-2026/wreaths-across-america-2026-arlington-schedule-ink.png
     alt: "Printable Arlington schedule for Wreaths Across America on Saturday, Dec. 19, 2026, with placement times and sponsorship note, ink-saver version"
     pdf: "/news/downloads/wreaths-across-america-2026/wreaths-across-america-2026-arlington-schedule-ink.pdf"
@@ -91,11 +95,13 @@ assets:
     slug: wreaths-across-america-2026-arlington-schedule
     group: wreaths-across-america-2026
     title: "Wreaths Across America 2026: Arlington Schedule, Sat., Dec. 19"
-    subtitle: "Placement times, Family Pass Holder Day and how to sponsor"
+    subtitle: "Placement times, Family Pass Holder Weekend and how to sponsor"
+    noKit: "Fixed one-event placement schedule from Arlington, not a planner, deadline matrix or watch guide; kept as the existing list printable."
     layout: list
     columns: ["Time or date", "What happens"]
     rows:
-      - { when: "Sun., Dec. 13, 2026", what: "Family Pass Holder Day at Arlington (immediate next of kin only)" }
+      - { when: "Sat., Dec. 12, 2026", what: "Family Pass Holder Weekend, 8 a.m. to 5 p.m.; wreath pick-up at the Pentagon North Parking lot" }
+      - { when: "Sun., Dec. 13, 2026", what: "Family Pass Holder Weekend, day 2; distribution ends 4:30 p.m.; show a REAL ID" }
       - { when: "Sat., Dec. 19 - 8:00 a.m.", what: "Wreath laying begins; each volunteer places one wreath" }
       - { when: "Sat., Dec. 19 - 10:00 a.m.", what: "Wreath presentation at President Taft's gravesite" }
       - { when: "Sat., Dec. 19 - 10:30 a.m.", what: "President Kennedy's and family's gravesite" }
@@ -104,9 +110,8 @@ assets:
       - { when: "Sat., Dec. 19 - 11:30 a.m.", what: "U.S.S. Maine mast" }
       - { when: "Sat., Dec. 19 - 12:00 p.m.", what: "Tomb of the Unknown Soldier" }
       - { when: "Sponsor a wreath", what: "$17 per wreath; sponsor by your location's deadline" }
-    note: "Source: Wreaths Across America, Arlington National Cemetery location page and sponsorship page, accessed Oct. 30, 2026."
-    inkSaver: true
-    description: "One-page Arlington schedule for Wreaths Across America 2026, with placement times on Dec. 19, Family Pass Holder Day and how to sponsor."
+    note: "Source: Arlington National Cemetery (Nov. 25, 2026); Wreaths Across America location and sponsorship pages (Oct. 30, 2026)."
+    description: "One-page Arlington schedule for Wreaths Across America 2026, with placement times on Dec. 19, Family Pass Holder Weekend and how to sponsor."
     alt: "Printable Arlington schedule for Wreaths Across America on Saturday, Dec. 19, 2026, with placement times and sponsorship note"
 ---
 
@@ -134,11 +139,13 @@ The Arlington National Cemetery location page lists the 2026 placement schedule 
 
 The page says there are 268,750 veteran graves at Arlington, which is also the coverage goal. As of Oct. 30, 2026, it showed 29,208 wreaths sponsored, 10.9% of the goal.
 
-Registration is not required but is recommended through the Volunteer button on the location page. Arlington says it will not require registration of each volunteer in 2026. The cemetery's own Wreaths Across America Day page, published Oct. 26, 2026, says members of the general public can take part beginning at 8 a.m. and that registration is not required.
+Registration is not required but is recommended through the Volunteer button on the location page. Arlington says it will not require registration of each volunteer in 2026. The cemetery's own Wreaths Across America Day page, published Nov. 25, 2026, says members of the general public can take part beginning at 8 a.m. and that registration is not required, though it recommends registering with Wreaths Across America for the latest information. The cemetery has posted only a Metro map and a driving map for Dec. 19, and its site notes limited tram and graveside shuttle service throughout December.
 
-## What is Family Pass Holder Day on Dec. 13?
+## What is Family Pass Holder Weekend on Dec. 12-13?
 
-Sunday, Dec. 13, 2026, is Family Pass Holder Day at Arlington, limited to Family Pass Holders, people with an immediate next of kin buried at the cemetery. No registration is required for that day. Arlington is the only participating cemetery with a Family Pass Holder Day.
+Arlington National Cemetery and the Soldiers' and Airmen's Home National Cemetery expanded Family Pass Holder Day to a two-day weekend event this year, on Saturday, Dec. 12, and Sunday, Dec. 13, 2026, from 8 a.m. to 5 p.m. Wreath distribution ends at 4:30 p.m. The cemetery's page, published Nov. 25, 2026, says it was previously a single-day event.
+
+New this year, family pass holders pick up their wreaths at the Pentagon North Parking lot. Wreaths are first come, first served until the supply runs out, with one wreath per family pass, and visitors should be ready to show a REAL ID. The cemetery warns of changes to traffic patterns and access routes near the Pentagon and Arlington, and says more logistical details will follow.
 
 ## How do you sponsor a wreath?
 

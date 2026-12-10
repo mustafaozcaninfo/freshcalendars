@@ -120,6 +120,7 @@ internalLinks:
     label: "December 2026 printable calendar"
 related: [nfl-week-12-schedule-2026-printable-pick-em-sheet-game-times, pittsburgh-steelers-schedule-2026-printable-remaining-games, thursday-night-football-schedule-2026-remaining-games]
 draft: false
+noindex: true
 ---
 
 **The Denver Broncos play the Pittsburgh Steelers on Black Friday Football, Fri., Nov. 27, 2026, at 3 p.m. Eastern Time (ET) on Prime Video, according to Amazon and both teams' schedule pages.** The Steelers list the game as "Fri 11/27 · 3:00 PM EST" and the Broncos as 1:00 p.m. MST, with Prime Video as the network. It is Week 12 and it is played at Acrisure Stadium in Pittsburgh.

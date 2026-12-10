@@ -112,6 +112,7 @@ downloads:
     png: "/news/downloads/thanksgiving-2026/thanksgiving-2026-what-is-closed-planner.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The post office is closed on Thanksgiving Day, Thursday, Nov. 26, 2026: the U.S. Postal Service (USPS) lists "Thursday November 26 Thanksgiving Day" among its 2026 holidays, and the New York Stock Exchange (NYSE) and Nasdaq are closed too.** AARP reports that the Postal Service will not deliver regular mail or packages that day. This story puts Wednesday, Thursday and Friday side by side for mail, federal offices, banks, stocks and bonds. For the day after, see [Black Friday 2026: post office, banks and stock market](/news/black-friday-2026-post-office-banks-stock-market-open/).

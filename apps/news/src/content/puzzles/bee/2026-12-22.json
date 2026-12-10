@@ -1,0 +1,38 @@
+{
+ "center_letter": "i",
+ "outer_letters": "chprty",
+ "pangrams": [
+  "triptych"
+ ],
+ "answers": [
+  "chic",
+  "chichi",
+  "chip",
+  "chippy",
+  "chirp",
+  "chit",
+  "cirri",
+  "citric",
+  "city",
+  "critic",
+  "cryptic",
+  "hippy",
+  "hitch",
+  "itch",
+  "itchy",
+  "itty",
+  "pipit",
+  "pitch",
+  "pitchy",
+  "pith",
+  "pithy",
+  "pity",
+  "pricy",
+  "rich",
+  "thirty",
+  "tipi",
+  "tippy",
+  "trip",
+  "trippy"
+ ]
+}

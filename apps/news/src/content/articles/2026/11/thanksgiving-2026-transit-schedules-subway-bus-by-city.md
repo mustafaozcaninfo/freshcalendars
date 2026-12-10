@@ -129,6 +129,7 @@ assets:
         - { label: "New York City subway and buses", why: "Official page blocked our check on Nov. 25" }
         - { label: "SEPTA, Metra", why: "Thanksgiving 2026 service not yet posted" }
         - { label: "LA Metro", why: "Thanksgiving 2026 service not yet posted" }
+noindex: true
 ---
 
 **On Thursday, Nov. 26, 2026, Bay Area Rapid Transit (BART) runs 8 a.m. to midnight, the Metropolitan Atlanta Rapid Transit Authority (MARTA) runs its Sunday schedule and San Francisco's Muni runs a weekend schedule**, according to each agency's own page. Thanksgiving Day is on the [federal holiday list](https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/) of the U.S. Office of Personnel Management.

@@ -101,6 +101,7 @@ downloads:
     png: "/news/downloads/black-friday-2026/walmart-black-friday-2026-fact-table.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Walmart's three 2026 holiday shopping events run from Nov. 12 through Dec. 2, and each one begins on Walmart.com at 12:01 a.m. Eastern Time (ET), according to the company's Oct. 26 press release.** Early Black Friday Deals ran from Thursday, Nov. 12, through Sunday, Nov. 15. Black Friday Deals began Monday, Nov. 23, and run through Sunday, Nov. 29; Cyber Monday Deals start Monday, Nov. 30. Stores were closed on Thursday, Nov. 26, and opened at 6 a.m. local time on Friday, Nov. 27. Walmart+ members got early access to hot Deal drops at the same minute the first two events opened. The tables below add a time zone conversion and a 2025 comparison, and there is a one-page printable.

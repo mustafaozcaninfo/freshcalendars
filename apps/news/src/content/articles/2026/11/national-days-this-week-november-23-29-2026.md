@@ -140,6 +140,7 @@ downloads:
     png: "/news/downloads/national-days-nov-23-29-2026/national-days-this-week-nov-23-29-2026-planner.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Fourteen observances fall between Monday, Nov. 23 and Sunday, Nov. 29, 2026, and Thanksgiving Day on Thursday, Nov. 26 shares its date with three others.** Each is set by a United Nations (UN) resolution, U.S. law or an organizer, read from that body's own page. The Thanksgiving week planner is below the table.
