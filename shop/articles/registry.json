@@ -1209,27 +1209,29 @@
   "slug": "wall-calendars-under-15",
   "id": 31,
   "title": "2027 Wall Calendars Under $15: 10 Compared by Price per Month",
-  "type": "legacy",
+  "type": "price",
   "primary_query": "2027 wall calendars under $15: 10 compared by price per month",
   "cluster": "wall-calendars-under-15",
   "products": [
    274,
    291,
-   292,
    300,
    938,
    945,
    946,
    950,
    955,
+   957,
    1425
   ],
   "h2": [
-   "How the ten wall calendars were priced and sorted",
-   "Calendars that run past December 2027",
-   "Pocket calendars for bills, tickets and cards",
-   "Family, big-print and academic wall calendars",
-   "When to buy, and what to do with a gap"
+   "How we chose these wall calendars under $15",
+   "Which wall calendar under $15 gives the most months for the money?",
+   "Which of these wall calendars have pockets?",
+   "Which wall calendars under $15 are large?",
+   "Is there a magnetic family wall calendar under $15?",
+   "What do you give up under $15?",
+   "Is there a free calendar to fill a gap before 2027?"
   ],
   "related": [],
   "image": "existing",
@@ -1237,37 +1239,38 @@
   "enabled": true,
   "pillar": false,
   "price_checked": "2026-12-10",
-  "refresh_by": null,
+  "refresh_by": "2026-12-24",
   "prices": {
    "274": 13.99,
    "291": 11.99,
-   "292": 7.99,
    "300": 12.69,
    "938": 9.98,
    "945": 6.69,
    "946": 14.99,
    "950": 9.99,
    "955": 7.99,
+   "957": 7.99,
    "1425": 9.99
   }
  },
  {
   "slug": "desk-calendars-under-15",
   "id": 32,
-  "title": "2027 Desk Calendars Under $15: 9 Compared by Size and Page Type",
-  "type": "legacy",
+  "title": "2027 Desk Calendars Under $15: 10 Compared by Size and Page Type",
+  "type": "price",
   "primary_query": "2027 desk calendars under $15: 10 compared by size and page type",
   "cluster": "desk-calendars-under-15",
   "products": [
    296,
-   298,
+   609,
    610,
    616,
    637,
    649,
    1456,
    1457,
-   1460
+   1460,
+   10326
   ],
   "h2": [
    "Four desk calendar formats and how cost per month was computed",
@@ -1288,17 +1291,18 @@
   "enabled": true,
   "pillar": false,
   "price_checked": "2026-12-10",
-  "refresh_by": null,
+  "refresh_by": "2026-12-24",
   "prices": {
    "296": 11.19,
-   "298": 11.79,
+   "609": 15.97,
    "610": 7.79,
    "616": 11.99,
    "637": 7.99,
    "649": 7.99,
    "1456": 9.99,
    "1457": 6.99,
-   "1460": 9.99
+   "1460": 9.99,
+   "10326": 11.99
   }
  },
  {
@@ -6704,16 +6708,16 @@
    3328,
    3332,
    3334,
-   3337,
    3339,
    3340,
+   3375,
    4457,
    5794
   ],
   "h2": [
    "How we chose these teen advent calendars",
    "When a 24-door teen advent calendar opens and closes in 2026",
-   "Budget journal advent calendars for teens, under a dollar a day",
+   "Budget journal and stationery advent calendars for teens, under a dollar a day",
    "Bigger journal kits for teens, about a dollar a day and up",
    "Non-craft advent calendars for teens",
    "Are there advent calendars for teens that are not chocolate?",
@@ -6729,20 +6733,20 @@
   "enabled": true,
   "pillar": false,
   "price_checked": "2026-12-10",
-  "refresh_by": "2027-01-07",
+  "refresh_by": "2026-12-24",
   "prices": {
    "3308": 13.99,
    "3310": 14.99,
    "3312": 39.99,
    "3314": 19.99,
    "3318": 19.99,
-   "3326": 24.99,
+   "3326": 19.99,
    "3328": 26.99,
    "3332": 29.99,
    "3334": 21.99,
-   "3337": 15.99,
    "3339": 0.53,
    "3340": 0.53,
+   "3375": 15.99,
    "4457": 25.99,
    "5794": 42.89
   }
@@ -11866,9 +11870,9 @@
    10132,
    10137,
    10894,
+   10895,
    10899,
-   10900,
-   11416
+   10900
   ],
   "h2": [
    "What do we compare against the Moleskine listing?",
@@ -11889,7 +11893,7 @@
   "enabled": true,
   "pillar": false,
   "price_checked": "2026-12-10",
-  "refresh_by": "2027-01-08",
+  "refresh_by": "2026-12-24",
   "prices": {
    "435": 22.99,
    "437": 13.44,
@@ -11897,9 +11901,9 @@
    "10132": 11.99,
    "10137": 26.59,
    "10894": 20.99,
+   "10895": 31.0,
    "10899": 22.99,
-   "10900": 25.99,
-   "11416": 25.0
+   "10900": 25.99
   }
  },
  {
