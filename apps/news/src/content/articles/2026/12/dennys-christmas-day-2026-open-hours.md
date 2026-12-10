@@ -82,7 +82,7 @@ internalLinks:
     label: "When is Christmas Day 2026?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [waffle-house-christmas-day-2026-open-hours, golden-corral-christmas-day-2026-open-hours, dennys-holiday-menu-2026-cinnamon-apple-crisp-pancake-slam]
+related: [dennys-12-days-of-dennys-2026, waffle-house-christmas-day-2026-open-hours, dennys-holiday-menu-2026-cinnamon-apple-crisp-pancake-slam]
 downloads:
   - group: "Denny's Christmas 2026 Hours Table printables"
     title: "Denny's Christmas 2026 Hours Table"
