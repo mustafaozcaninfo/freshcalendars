@@ -1518,13 +1518,11 @@
  },
  {
   "slug": "best-a5-planners",
+  "id": 39,
+  "title": "Best A5 Planners 2027: 10 Compared by Listed Size and Dates",
   "type": "legacy",
   "primary_query": "best a5 planners 2027: 10 compared by listed size and dates",
   "cluster": "best-a5-planners",
-  "id": 39,
-  "title": "Best A5 Planners 2027: 10 Compared by Listed Size and Dates",
-  "enabled": true,
-  "published_at": "2026-11-17T14:30:00.000000Z",
   "products": [
    196,
    203,
@@ -1539,7 +1537,7 @@
   ],
   "h2": [
    "How the ten A5 planners were compared",
-   "Lowest price with a 100 gsm sheet: Traceform weekly planner",
+   "A 100 gsm sheet in a soft cover: Traceform weekly planner",
    "Two A5 spirals with a head start: the 6.3 x 8.5 in hardcover pair",
    "A5 with an academic calendar: July 2026 to June 2027",
    "One A5 cover for five years: the 6.2 x 8.4 in monthly planner",
@@ -1549,14 +1547,20 @@
    "Is a 6.3 x 8.5 in planner still A5?",
    "Dated, academic or undated: which A5 starts when you do?"
   ],
+  "related": [],
+  "image": null,
+  "published_at": "2026-11-17T14:30:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
-   "196": 9.99,
-   "203": 13.99,
+   "196": 12.99,
+   "203": 13.49,
    "208": 8.99,
    "281": 40.99,
-   "326": 8.99,
+   "326": 8.09,
    "1252": 24.99,
-   "1297": 9.99,
    "1442": 15.99,
    "1472": 7.99,
    "2918": 12.16
@@ -2236,13 +2240,11 @@
  },
  {
   "slug": "how-to-start-a-bullet-journal",
+  "id": 59,
+  "title": "How to Start a Bullet Journal: 7 Steps and a First-Week Plan",
   "type": "legacy",
   "primary_query": "how to start a bullet journal: 7 steps and a first-week plan",
   "cluster": "how-to-start-a-bullet-journal",
-  "id": 59,
-  "title": "How to Start a Bullet Journal: 7 Steps and a First-Week Plan",
-  "enabled": true,
-  "published_at": "2026-11-21T17:00:00.000000Z",
   "products": [
    270,
    983,
@@ -2260,11 +2262,18 @@
    "Your first seven days",
    "Common first-month snags"
   ],
+  "related": [],
+  "image": null,
+  "published_at": "2026-11-21T17:00:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-10",
+  "refresh_by": null,
   "prices": {
-   "270": 13.59,
-   "983": 16.99,
+   "270": 15.99,
+   "983": 17.99,
    "1113": 25.99,
-   "1194": 11.99
+   "1194": 14.99
   }
  },
  {
@@ -4724,11 +4733,10 @@
   "refresh_by": null,
   "prices": {
    "274": 13.99,
-   "290": 28.99,
+   "290": 29.99,
    "294": 5.99,
    "298": 11.79,
    "938": 9.98,
-   "1427": 17.99,
    "10521": 7.11,
    "10532": 6.99
   }
@@ -5706,19 +5714,18 @@
   "published_at": "2026-11-13T06:20:00.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-13",
-  "refresh_by": "2026-12-01",
+  "price_checked": "2026-12-10",
+  "refresh_by": "2027-01-07",
   "prices": {
    "3576": 9.99,
    "3578": 9.99,
-   "3579": 14.58,
-   "3581": 7.99,
-   "3583": 8.99,
+   "3579": 19.58,
+   "3581": 6.99,
+   "3583": 9.99,
    "3586": 6.99,
    "3589": 9.99,
-   "3594": 4.99,
-   "3596": 4.99,
-   "3597": 5.99,
+   "3594": 5.99,
+   "3596": 5.99,
    "3603": 9.99,
    "3605": 12.99
   }
@@ -8089,19 +8096,18 @@
   "published_at": "2026-11-21T10:53:55.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-21",
+  "price_checked": "2026-12-10",
   "refresh_by": "2026-12-21",
   "prices": {
-   "5319": 12.99,
-   "5323": 11.19,
+   "5319": 9.99,
    "5326": 9.99,
    "5329": 9.99,
-   "5333": 6.99,
-   "5335": 8.19,
-   "5336": 7.89,
-   "5347": 11.39,
+   "5333": 9.99,
+   "5335": 9.09,
+   "5336": 7.69,
+   "5347": 14.89,
    "5351": 6.99,
-   "5354": 8.49,
+   "5354": 9.99,
    "5356": 9.99,
    "5358": 7.89
   }
@@ -11367,18 +11373,16 @@
   "refresh_by": "2026-12-13",
   "prices": {
    "11190": 65.99,
-   "11219": 67.19,
-   "11235": 22.49,
+   "11219": 79.99,
    "11237": 99.99,
    "11247": 19.99,
    "11267": 69.99,
    "11280": 13.99,
    "11291": 68.99,
-   "11303": 18.99,
+   "11303": 19.99,
    "11316": 15.95,
    "11329": 109.99,
    "11336": 84.99,
-   "11347": 24.99,
    "11353": 15.99
   }
  },
@@ -12080,19 +12084,17 @@
   "published_at": "2026-12-09T09:29:38.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-09",
+  "price_checked": "2026-12-10",
   "refresh_by": "2027-01-09",
   "prices": {
-   "5075": 189.99,
-   "5101": 169.99,
+   "5075": 169.99,
    "5103": 199.99,
    "9679": 189.0,
    "9979": 189.98,
-   "9981": 199.0,
+   "9981": 159.99,
    "10069": 169.98,
    "10351": 199.99,
-   "10366": 199.99,
-   "11391": 195.99
+   "10366": 199.99
   }
  },
  {
@@ -12258,12 +12260,12 @@
   "published_at": "2026-12-09T17:58:02.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-09",
+  "price_checked": "2026-12-10",
   "refresh_by": "2027-01-09",
   "prices": {
    "3266": 23.0,
-   "10102": 6.09,
-   "10552": 20.2,
+   "10102": 5.99,
+   "10552": 20.29,
    "10553": 12.99,
    "10556": 12.99,
    "11597": 16.99,
