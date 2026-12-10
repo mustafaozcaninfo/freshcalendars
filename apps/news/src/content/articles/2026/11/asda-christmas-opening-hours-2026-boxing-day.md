@@ -3,7 +3,7 @@ title: "Asda Christmas Opening Times 2026: Day by Day, Dec. 24 to Jan. 4"
 description: "Asda Christmas opening times 2026 are not announced. Last year it shut Dec. 25 and opened 6 a.m. Boxing Day. Every day to Jan. 4, Scottish times and a PDF."
 type: news
 publishedAt: "2026-11-30T12:38:00-05:00"
-updatedAt: "2026-12-10T08:05:00-05:00"
+updatedAt: "2026-12-10T07:40:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["asda christmas opening times 2026", "asda boxing day opening hours", "asda new year's day opening hours", "is asda open on christmas day"]
