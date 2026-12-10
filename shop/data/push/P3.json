@@ -4,7 +4,7 @@
  "cells": [
   {
    "cat": "mini-wall-calendars",
-   "status": "open",
+   "status": "writing",
    "want": 45,
    "min_price": 10,
    "per_brand": 4,
@@ -22,11 +22,12 @@
     "parent_id": 18,
     "subtitle": "2027 calendars with any theme, in a mini format of about 7 x 7 inches, compared by size, months covered, grid and paper from each listing.",
     "meta_title": "Mini Wall Calendars for 2027"
-   }
+   },
+   "cid": 303
   },
   {
    "cat": "desk-pad-calendars",
-   "status": "open",
+   "status": "writing",
    "want": 45,
    "min_price": 10,
    "per_brand": 4,
@@ -44,11 +45,12 @@
     "parent_id": 18,
     "subtitle": "2027 calendars with a tear-off or bound pad that lies flat on a desk (about 17 x 11 to 22 x 17 inches), compared by size, months covered, grid and paper from each listing.",
     "meta_title": "Desk Pad Calendars for 2027"
-   }
+   },
+   "cid": 304
   },
   {
    "cat": "desk-easel-calendars",
-   "status": "open",
+   "status": "writing",
    "want": 45,
    "min_price": 10,
    "per_brand": 4,
@@ -66,11 +68,12 @@
     "parent_id": 18,
     "subtitle": "2027 calendars with a standing flip or easel calendar for a desk, compared by size, months covered, grid and paper from each listing.",
     "meta_title": "Desk Easel Calendars for 2027"
-   }
+   },
+   "cid": 305
   },
   {
    "cat": "magnetic-fridge-calendars",
-   "status": "open",
+   "status": "writing",
    "want": 45,
    "min_price": 10,
    "per_brand": 4,
@@ -88,11 +91,12 @@
     "parent_id": 18,
     "subtitle": "2027 calendars with a dated 2027 calendar with a magnetic back for a refrigerator, compared by size, months covered, grid and paper from each listing.",
     "meta_title": "Magnetic Fridge Calendars for 2027"
-   }
+   },
+   "cid": 306
   },
   {
    "cat": "three-month-wall-calendars",
-   "status": "open",
+   "status": "writing",
    "want": 30,
    "min_price": 10,
    "per_brand": 4,
@@ -110,11 +114,12 @@
     "parent_id": 18,
     "subtitle": "2027 calendars with wall calendars that show three or four months at once, compared by size, months covered, grid and paper from each listing.",
     "meta_title": "Three-Month View Wall Calendars for 2027"
-   }
+   },
+   "cid": 328
   },
   {
    "cat": "coloring-calendars",
-   "status": "open",
+   "status": "writing",
    "want": 30,
    "min_price": 10,
    "per_brand": 4,
@@ -132,11 +137,12 @@
     "parent_id": 18,
     "subtitle": "2027 calendars with calendars whose pages are meant to be colored in, compared by size, months covered, grid and paper from each listing.",
     "meta_title": "Coloring Calendars for 2027"
-   }
+   },
+   "cid": 332
   },
   {
    "cat": "recipe-and-food-calendars",
-   "status": "open",
+   "status": "writing",
    "want": 30,
    "min_price": 10,
    "per_brand": 4,
@@ -154,7 +160,8 @@
     "parent_id": 18,
     "subtitle": "2027 calendars with recipes, food, baking or coffee, compared by size, months covered, grid and paper from each listing.",
     "meta_title": "Recipe and Food Calendars for 2027"
-   }
+   },
+   "cid": 333
   },
   {
    "cat": "nfl-team-calendars",
