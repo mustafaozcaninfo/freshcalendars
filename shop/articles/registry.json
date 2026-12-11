@@ -4860,32 +4860,36 @@
  {
   "slug": "large-grid-wall-calendars",
   "id": 121,
-  "title": "Large Wall Calendars With Big Boxes 2027: 9 Picks by Open Size",
+  "title": "Large Wall Calendars With Big Boxes 2027: 10 Picks by Block Size",
   "type": "best",
   "primary_query": "large wall calendars with big boxes 2027",
   "cluster": "wall-large-grid",
   "products": [
-   274,
-   290,
-   934,
-   935,
-   938,
-   950,
-   957,
-   1425,
-   10398
+   12922,
+   12924,
+   12926,
+   12928,
+   12929,
+   12933,
+   12937,
+   12938,
+   12940,
+   12941
   ],
   "h2": [
-   "How we lined up these large grid wall calendars",
-   "Open display area, from the two sizes the listing prints",
-   "How big a wall calendar grid do I need?",
-   "What size are the daily writing boxes on these 2027 calendars?",
-   "Do large wall calendars ship folded?",
-   "Which large calendars we set aside"
+   "Which large grid wall calendar fits which need",
+   "What we read, and what we compared, for these ten",
+   "Ten calendars side by side: block size, sheet and months",
+   "The ten calendars, one by one",
+   "How big is a \"large grid\" box on a wall calendar?",
+   "What size wall calendar has the biggest boxes?",
+   "Should the daily boxes be ruled or unruled?",
+   "Does a large grid wall calendar run past December 2027?",
+   "Can I print a large grid alternative at home?"
   ],
   "related": [
+   "calendar-by-format",
    "best-wall-calendars",
-   "wall-calendars-under-15",
    "how-to-choose-a-wall-calendar"
   ],
   "image": "https://images.pexels.com/photos/8459497/pexels-photo-8459497.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -4893,17 +4897,17 @@
   "enabled": true,
   "pillar": false,
   "price_checked": "2026-12-11",
-  "refresh_by": "2027-01-07",
+  "refresh_by": "2027-01-08",
   "prices": {
-   "274": 13.99,
-   "290": 29.99,
-   "934": 17.99,
-   "935": 5.99,
-   "938": 9.98,
-   "950": 9.99,
-   "957": 7.99,
-   "1425": 9.99,
-   "10398": 14.99
+   "12922": 14.95,
+   "12924": 15.99,
+   "12926": 17.97,
+   "12929": 17.95,
+   "12933": 19.99,
+   "12937": 43.99,
+   "12938": 13.99,
+   "12940": 15.99,
+   "12941": 18.95
   }
  },
  {
@@ -12916,6 +12920,125 @@
    "12210": 16.95,
    "12403": 22.99,
    "12640": 16.99
+  }
+ },
+ {
+  "slug": "18-month-wall-calendars",
+  "id": 280,
+  "title": "18 Month Wall Calendar 2027: Jan 2027 to Jun 2028, 10 Picks by Size",
+  "type": "best",
+  "primary_query": "18 month wall calendar 2027",
+  "cluster": "wall-18-month",
+  "products": [
+   12968,
+   12975,
+   12977,
+   12978,
+   12979,
+   12980,
+   12984,
+   12985,
+   12986,
+   12989
+  ],
+  "h2": [
+   "Which 18 month wall calendar for which need",
+   "How we chose these 18 month wall calendars",
+   "Size, paper and binding of ten 18 month wall calendars",
+   "What ten 18 month wall calendars cost per month",
+   "Largest listed sheet: the GuassLee 22 x 15 in 18 month wall calendar",
+   "Large sheet with 120 GSM paper: the colorful 15 x 22 in 18 month wall calendar",
+   "Widest daily block: the Yibukiu 17 x 12 in 18 month wall calendar",
+   "Largest daily block: the Peicomiy 12 x 17 in vertical 18 month wall calendar",
+   "Mid-size at 11 x 17 in: the Jotsome 18 month wall calendar",
+   "Floral artwork: the Jokotha 15 x 12 in 18 month wall calendar",
+   "Sunday-start layout: the black and cream 12 x 15 in 18 month wall calendar",
+   "Spiral binding at 11 x 14 in: the 18 month spiral wall calendar",
+   "Heaviest listed paper: the colorful 14 x 11 in 140 GSM 18 month wall calendar",
+   "Smallest listed sheet: the 8.5 x 11 in 18 month wall calendar",
+   "What months does an 18 month wall calendar cover?",
+   "Is an 18 month wall calendar better value than a 12 month one?",
+   "Can you start an 18 month 2027 wall calendar in December 2026?",
+   "What size 18 month wall calendar fits a small wall?",
+   "Where to find more 18 month wall calendars and free printables"
+  ],
+  "related": [
+   "calendar-by-format",
+   "best-wall-calendars",
+   "how-to-choose-a-wall-calendar"
+  ],
+  "image": "https://images.pexels.com/photos/8581118/pexels-photo-8581118.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "published_at": "2026-12-11T21:58:18.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-11",
+  "refresh_by": "2027-01-08",
+  "prices": {
+   "12968": 16.99,
+   "12975": 14.99,
+   "12977": 11.99,
+   "12978": 16.99,
+   "12979": 14.99,
+   "12980": 17.99,
+   "12984": 16.99,
+   "12985": 19.99,
+   "12986": 18.99,
+   "12989": 15.99
+  }
+ },
+ {
+  "slug": "vertical-wall-calendars",
+  "id": 281,
+  "title": "2027 Vertical Wall Calendar: 10 Picks, 5.88 x 16.5 to 24 x 36 in",
+  "type": "best",
+  "primary_query": "2027 vertical wall calendar",
+  "cluster": "wall-vertical",
+  "products": [
+   12932,
+   12952,
+   12953,
+   12956,
+   12957,
+   12961,
+   12962,
+   12963,
+   12965,
+   12966
+  ],
+  "h2": [
+   "Which vertical wall calendar fits which need?",
+   "How we chose these vertical wall calendars",
+   "Ten 2027 vertical wall calendars sorted by listed size",
+   "The ten vertical wall calendars, one by one",
+   "What is a vertical wall calendar?",
+   "How tall a wall space does a vertical wall calendar need?",
+   "Vertical or horizontal wall calendar: which one fits better?",
+   "Does a 2027 vertical wall calendar run past December?",
+   "Which 2027 vertical wall calendar lists the biggest daily blocks?",
+   "Where to look for more vertical wall calendars"
+  ],
+  "related": [
+   "calendar-by-format",
+   "best-wall-calendars",
+   "how-to-choose-a-wall-calendar"
+  ],
+  "image": "https://images.unsplash.com/photo-1611302457661-d24c21494f2a?ixid=M3w5NTExMTl8MHwxfHNlYXJjaHwxfHx3YWxsJTIwY2FsZW5kYXIlMjBoYW5naW5nfGVufDF8MHx8fDE3OTcwMjY0NDh8MA&ixlib=rb-4.1.0&w=2400&fit=max&q=85&fm=jpg",
+  "published_at": "2026-12-11T22:00:46.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-11",
+  "refresh_by": "2027-01-08",
+  "prices": {
+   "12932": 9.99,
+   "12952": 10.99,
+   "12953": 15.99,
+   "12956": 15.99,
+   "12957": 19.99,
+   "12961": 17.99,
+   "12962": 16.99,
+   "12963": 28.99,
+   "12965": 29.98,
+   "12966": 16.99
   }
  }
 ]
