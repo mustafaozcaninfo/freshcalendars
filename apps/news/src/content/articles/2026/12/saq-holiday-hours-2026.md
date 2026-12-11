@@ -93,7 +93,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas-eve/"
     label: "When is Christmas Eve 2026?"
-related: [whats-open-christmas-boxing-day-2026-canada-by-province, the-beer-store-holiday-hours-2026, place-ste-foy-holiday-hours-2026]
+related: [whats-open-christmas-boxing-day-2026-canada-by-province, carrefour-angrignon-holiday-hours-2026, place-ste-foy-holiday-hours-2026]
 downloads:
   - group: "SAQ Holiday Hours 2026-27 printables"
     title: "SAQ Holiday Hours 2026-27: Dec. 24 to Jan. 2"
