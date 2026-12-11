@@ -5,7 +5,7 @@
 {
 "cat": "page-a-day-calendars",
 "cid": 52,
-"status": "open",
+"status": "live 2026-12-11: 58 of 60, supply used up under the filters (shop/reports/push/K3.md)",
 "want": 60,
 "min_price": 10,
 "per_brand": 4,
@@ -18,13 +18,13 @@
 "2027 day to day calendar 365"
 ],
 "fallback": "page-a-day-calendars",
-"live": 51,
-"products": 19
+"live": 58,
+"products": 26
 },
 {
 "cat": "large-print-wall-calendars",
 "cid": 265,
-"status": "open",
+"status": "live 2026-12-11: 27 of 60, supply used up under the filters (shop/reports/push/K3.md)",
 "want": 60,
 "min_price": 10,
 "per_brand": 4,
@@ -81,7 +81,7 @@
 {
 "cat": "magnetic-fridge-calendars",
 "cid": 306,
-"status": "open",
+"status": "live 2026-12-11: 46 of 60, supply used up under the filters (shop/reports/push/K3.md)",
 "want": 60,
 "min_price": 10,
 "per_brand": 4,
@@ -94,13 +94,13 @@
 "2027 magnetic calendar monthly tear off"
 ],
 "fallback": "magnetic-fridge-calendars",
-"live": 44,
-"products": 14
+"live": 46,
+"products": 16
 },
 {
 "cat": "mini-wall-calendars",
 "cid": 303,
-"status": "open",
+"status": "live 2026-12-11: 51 of 60, supply used up under the filters (shop/reports/push/K3.md)",
 "want": 60,
 "min_price": 10,
 "per_brand": 4,
@@ -113,13 +113,13 @@
 "mini calendar 2027 12 month"
 ],
 "fallback": "mini-wall-calendars",
-"live": 50,
-"products": 23
+"live": 51,
+"products": 24
 },
 {
 "cat": "three-month-wall-calendars",
 "cid": 328,
-"status": "open",
+"status": "live 2026-12-11: 41 of 60, supply used up under the filters (shop/reports/push/K3.md)",
 "want": 60,
 "min_price": 10,
 "per_brand": 4,
@@ -132,13 +132,13 @@
 "2027 quarterly wall calendar 3 months at a glance"
 ],
 "fallback": "three-month-wall-calendars",
-"live": 38,
-"products": 15
+"live": 41,
+"products": 19
 },
 {
 "cat": "16-month-wall-calendars",
 "cid": 327,
-"status": "open",
+"status": "live 2026-12-11: 56 of 60, supply used up under the filters (shop/reports/push/K3.md)",
 "want": 60,
 "min_price": 10,
 "per_brand": 4,
@@ -151,13 +151,13 @@
 "2027 wall calendar 16 months"
 ],
 "fallback": "16-month-wall-calendars",
-"live": 38,
-"products": 23
+"live": 56,
+"products": 41
 },
 {
 "cat": "family-wall-calendars",
 "cid": 231,
-"status": "open",
+"status": "live 2026-12-11: 17 of 45, supply used up under the filters (shop/reports/push/K3.md)",
 "want": 45,
 "min_price": 10,
 "per_brand": 4,
@@ -195,7 +195,7 @@
 {
 "cat": "desk-calendars",
 "cid": 21,
-"status": "open",
+"status": "live 2026-12-11: 86 of 90, supply used up under the filters (shop/reports/push/K3.md)",
 "want": 90,
 "min_price": 10,
 "per_brand": 4,
@@ -208,8 +208,8 @@
 "2027 desk calendar spiral"
 ],
 "fallback": "desk-calendars",
-"live": 79,
-"products": 20
+"live": 86,
+"products": 27
 }
 ]
 }
