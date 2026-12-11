@@ -96,7 +96,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [metropolis-at-metrotown-holiday-hours-2026, guildford-town-centre-holiday-hours-2026, whats-open-christmas-boxing-day-2026-canada-by-province]
+related: [metropolis-at-metrotown-holiday-hours-2026, orchard-park-holiday-hours-2026, whats-open-christmas-boxing-day-2026-canada-by-province]
 downloads:
   - group: "Park Royal Holiday Hours 2026-27 printables"
     title: "Park Royal Holiday Hours 2026-27: Dec. 24 to Jan. 1"

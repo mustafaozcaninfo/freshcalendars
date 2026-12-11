@@ -80,7 +80,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [kingsway-mall-holiday-hours-2026, west-edmonton-mall-holiday-hours-2026, cornwall-centre-regina-holiday-hours-2026]
+related: [sunridge-mall-holiday-hours-2026, west-edmonton-mall-holiday-hours-2026, cornwall-centre-regina-holiday-hours-2026]
 downloads:
   - group: "Southcentre Mall Holiday Hours 2026 printables"
     title: "Southcentre Mall Holiday Hours 2026: Dec. 24 to Jan. 1"
