@@ -78,7 +78,7 @@ internalLinks:
     label: "When is Christmas Day?"
   - href: "/holidays/"
     label: "Holidays calendar"
-related: [boxing-day-2026-canada-saturday-december-26-day-off-monday-december-28, is-go-transit-free-new-years-eve-2026-last-trains-union-station, yorkdale-holiday-hours-2026]
+related: [boxing-day-2026-canada-saturday-december-26-day-off-monday-december-28, avalon-mall-holiday-hours-2026, yorkdale-holiday-hours-2026]
 downloads:
   - group: "Canada Christmas and Boxing Day 2026 printables"
     title: "Canada Christmas and Boxing Day 2026: What Is Open"
