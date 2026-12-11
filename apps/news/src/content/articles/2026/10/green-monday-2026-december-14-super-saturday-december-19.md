@@ -3,7 +3,7 @@ title: "Green Monday 2026: Dec. 14, Plus Super Saturday on Dec. 19"
 description: "Green Monday 2026 is Monday, Dec. 14, and Super Saturday is Dec. 19. A day-count table to Christmas and a printable December 2026 shopping calendar."
 type: explainer
 publishedAt: "2026-10-30T15:50:00-04:00"
-updatedAt: "2026-12-06T09:20:00-05:00"
+updatedAt: "2026-12-11T03:50:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["green monday 2026", "super saturday 2026", "when is green monday", "december shopping dates 2026"]
@@ -151,6 +151,17 @@ On Oct. 15, 2026, the NRF forecast that November and December retail sales will 
 Carrier cutoffs for Christmas are in our [USPS holiday shipping deadlines](/news/usps-holiday-shipping-deadlines-2026/) and [FedEx and UPS deadlines](/news/fedex-ups-holiday-shipping-deadlines-2026-christmas/) stories. Walmart has not announced its 2026 cutoffs. In 2025, Walmart said standard orders placed by 12:30 p.m. local time on Dec. 23 would arrive by Christmas. Express Delivery orders were open until 5 p.m. local time on Dec. 24, and same-day pickup and delivery orders until 12 p.m. local time on Dec. 24. Walmart's 2026 page says it does not guarantee delivery by Friday, Dec. 25, 2026. Check Walmart's site for the 2026 times.
 
 Two other chains have posted their final week. Best Buy says its Last-Minute Savings Event runs Dec. 18 to 24, so it covers Super Saturday. Target says a new daily deal runs every day through Dec. 24, and all its stores close by 8 p.m. local time on Christmas Eve.
+
+Target's fact sheet, updated Dec. 10, also dates its final sales. Two start the day before Green Monday, and two cover Super Saturday:
+
+| Dates | Target deal |
+|---|---|
+| Dec. 13 to 19 | 30% off kids' and baby sweaters, sweatpants, outerwear and pajamas |
+| Dec. 13 to 24 | Up to 50% off tech, kitchen appliances and floorcare |
+| Dec. 17 to 24 | Up to 50% off select toys |
+| Dec. 20 to 24 | Buy one, get one 50% off beauty gift sets |
+
+Target says Order Pickup, Drive Up and Same-Day Delivery are all available up to Christmas Eve.
 
 Store hours on Dec. 24 and 25 are in our [Christmas Eve and Christmas Day store hours](/news/christmas-eve-christmas-day-2026-store-hours/) story.
 
