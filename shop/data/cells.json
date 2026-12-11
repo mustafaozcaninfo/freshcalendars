@@ -1059,7 +1059,7 @@
   },
   {
    "cat": "gps-pet-trackers-no-subscription",
-   "status": "open",
+   "status": "live",
    "test": "wave-4",
    "want": 28,
    "min_price": 18,
@@ -1078,11 +1078,14 @@
     "parent_id": 335,
     "subtitle": "Pet trackers whose listing states no subscription, compared by the network it uses, stated range, battery life and weight.",
     "meta_title": "GPS Pet Trackers With No Subscription"
-   }
+   },
+   "cid": 349,
+   "live": "2026-12-11",
+   "products": 17
   },
   {
    "cat": "e-ink-writing-tablets",
-   "status": "open",
+   "status": "live",
    "test": "wave-4",
    "want": 28,
    "min_price": 80,
@@ -1101,7 +1104,10 @@
     "parent_id": 335,
     "subtitle": "E Ink writing tablets, compared by screen size, storage, stylus, battery and subscription terms from each listing.",
     "meta_title": "E Ink Writing Tablets"
-   }
+   },
+   "cid": 350,
+   "live": "2026-12-11",
+   "products": 16
   },
   {
    "cat": "label-makers",
@@ -1371,6 +1377,48 @@
     "meta_title": "90-Day Planners"
    },
    "added": "2026-12-09"
+  },
+  {
+   "cat": "hardcover-planners",
+   "status": "open",
+   "want": 35,
+   "min_price": 12,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "2027 planners whose listing states a hard cover",
+   "must": "hard ?cover",
+   "queries": [
+    "2027 hardcover planner weekly monthly",
+    "2027 hardcover planner spiral",
+    "2027 hard cover daily planner"
+   ],
+   "fallback": "dated-planners",
+   "new": {
+    "title": "Hardcover Planners for 2027",
+    "parent_id": 1,
+    "subtitle": "2027 planners with a hard cover, compared by layout, page size and binding from each listing.",
+    "meta_title": "Hardcover Planners for 2027"
+   },
+   "added": "2026-12-11",
+   "note": "Copied from shop/data/push/P4.json. Supply scan of Dec. 11 (two queries, three pages): 17 pass."
+  },
+  {
+   "cat": "monthly-planners",
+   "cid": 4,
+   "status": "open",
+   "want": 9,
+   "min_price": 12,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "monthly planners for 2027",
+   "must": "month",
+   "queries": [
+    "2027 monthly planner spiral 8.5 x 11",
+    "2027 monthly planner large",
+    "2027 monthly calendar planner book"
+   ],
+   "note": "Top-up of an existing category: no mkcat, no move. Stop at 60 live in the category. Copied from shop/data/push/P6.json. Supply scan of Dec. 11 (two queries, three pages): 14 pass.",
+   "added": "2026-12-11"
   }
  ],
  "push": "Christmas push Dec. 8 to 25, 2026: four cells a day (shop/ROUTINES.md)",
