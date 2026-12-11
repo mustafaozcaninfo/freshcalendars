@@ -84,7 +84,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/when-is/christmas-eve/"
     label: "When is Christmas Eve?"
-related: [yorkdale-holiday-hours-2026, hillcrest-mall-holiday-hours-2026, whats-open-christmas-boxing-day-2026-canada-by-province]
+related: [yorkdale-holiday-hours-2026, dufferin-mall-holiday-hours-2026, whats-open-christmas-boxing-day-2026-canada-by-province]
 downloads:
   - group: "Scarborough Town Centre Holiday Hours 2026-27 printables"
     title: "Scarborough Town Centre Holiday Hours 2026-27: Dec. 24 to Jan. 1"

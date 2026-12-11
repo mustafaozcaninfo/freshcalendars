@@ -88,7 +88,7 @@ internalLinks:
     label: "When is New Year's Eve?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [whats-open-christmas-boxing-day-2026-canada-by-province, hillcrest-mall-holiday-hours-2026, scarborough-town-centre-holiday-hours-2026]
+related: [whats-open-christmas-boxing-day-2026-canada-by-province, scarborough-town-centre-holiday-hours-2026, dufferin-mall-holiday-hours-2026]
 downloads:
   - group: "Yorkdale Holiday Hours 2026-27 printables"
     title: "Yorkdale Holiday Hours 2026-27: Dec. 24 to Jan. 1"
