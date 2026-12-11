@@ -145,7 +145,7 @@
 },
 {
 "cat": "12-x-17-wall-calendars",
-"status": "in work",
+"status": "live 2026-12-11",
 "want": 45,
 "min_price": 10,
 "per_brand": 4,
@@ -165,11 +165,13 @@
 "subtitle": "2027 wall calendars at 12 x 17 inches, compared by binding, block size, months covered and paper from each listing.",
 "meta_title": "2027 Wall Calendars, 12 x 17 Inches"
 },
-"cid": 346
+"cid": 346,
+"live": 23,
+"products": 23
 },
 {
 "cat": "8-5-x-11-wall-calendars",
-"status": "in work",
+"status": "live 2026-12-11",
 "want": 45,
 "min_price": 10,
 "per_brand": 4,
@@ -189,11 +191,13 @@
 "subtitle": "Small 2027 wall calendars at 8.5 x 11 inches, compared by binding, block size, months covered and paper from each listing.",
 "meta_title": "2027 Wall Calendars, 8.5 x 11 Inches"
 },
-"cid": 347
+"cid": 347,
+"live": 20,
+"products": 20
 },
 {
 "cat": "twin-wire-wall-calendars",
-"status": "in work",
+"status": "live 2026-12-11",
 "want": 45,
 "min_price": 10,
 "per_brand": 4,
@@ -213,7 +217,9 @@
 "subtitle": "2027 wall calendars with twin-wire or spiral binding, compared by sheet size, block size, months covered and paper.",
 "meta_title": "2027 Wall Calendars with Twin-Wire Binding"
 },
-"cid": 348
+"cid": 348,
+"live": 18,
+"products": 18
 }
 ]
 }
