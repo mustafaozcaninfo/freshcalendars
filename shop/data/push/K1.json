@@ -1,0 +1,138 @@
+{
+"lane": "K1",
+"note": "Cells of the 2027 calendar load of Dec. 11, 2026 (shop/briefs/calendar-2027-lane.md). Only the session of this lane edits this file.",
+"cells": [
+{
+"cat": "large-grid-wall-calendars",
+"status": "open",
+"want": 45,
+"min_price": 10,
+"per_brand": 4,
+"pages": 6,
+"belongs": "2027 wall calendars whose listing states large or big writing blocks or squares",
+"must": "large (grid|block|square)|big (grid|block|square)|jumbo|extra large",
+"queries": [
+"2027 wall calendar large grid big squares",
+"2027 large block wall calendar",
+"2027 jumbo wall calendar big writing space"
+],
+"fallback": "wall-calendars",
+"new": {
+"title": "2027 Wall Calendars with a Large Grid",
+"parent_id": 18,
+"subtitle": "2027 wall calendars with large writing squares, compared by sheet size, square size, months covered and paper from each listing.",
+"meta_title": "2027 Wall Calendars with a Large Grid"
+}
+},
+{
+"cat": "11-x-17-wall-calendars",
+"status": "open",
+"want": 45,
+"min_price": 10,
+"per_brand": 4,
+"pages": 6,
+"belongs": "2027 wall calendars whose listed size is 11 x 17 inches (or 17 x 11)",
+"must": "11\\s?\"?\\s?x\\s?17|17\\s?\"?\\s?x\\s?11",
+"queries": [
+"2027 wall calendar 11 x 17",
+"2027 wall calendar 17 x 11 monthly",
+"11x17 wall calendar 2027 spiral"
+],
+"fallback": "wall-calendars",
+"new": {
+"title": "2027 Wall Calendars, 11 x 17 Inches",
+"parent_id": 18,
+"subtitle": "2027 wall calendars at 11 x 17 inches, compared by binding, grid, months covered and paper from each listing.",
+"meta_title": "2027 Wall Calendars, 11 x 17 Inches"
+}
+},
+{
+"cat": "vertical-wall-calendars",
+"status": "open",
+"want": 45,
+"min_price": 10,
+"per_brand": 4,
+"pages": 6,
+"belongs": "2027 wall calendars in a tall, slim or vertical format",
+"must": "vertical|slim|narrow|tall",
+"queries": [
+"2027 vertical wall calendar",
+"2027 slim wall calendar narrow",
+"2027 tall wall calendar hanging"
+],
+"fallback": "wall-calendars",
+"new": {
+"title": "2027 Vertical Wall Calendars",
+"parent_id": 18,
+"subtitle": "Tall and slim 2027 wall calendars, compared by width, height, months covered and layout from each listing.",
+"meta_title": "2027 Vertical Wall Calendars"
+}
+},
+{
+"cat": "wall-calendars-with-pockets",
+"status": "open",
+"want": 45,
+"min_price": 10,
+"per_brand": 4,
+"pages": 6,
+"belongs": "2027 wall calendars with a storage pocket on each month or at the bottom",
+"must": "pocket",
+"queries": [
+"2027 pocket wall calendar monthly pockets",
+"2027 wall calendar with storage pockets",
+"2027 family organizer calendar with pocket"
+],
+"fallback": "wall-calendars",
+"new": {
+"title": "2027 Wall Calendars with Pockets",
+"parent_id": 18,
+"subtitle": "2027 wall calendars with a pocket for bills and papers, compared by pocket count, sheet size, grid and months covered.",
+"meta_title": "2027 Wall Calendars with Pockets"
+}
+},
+{
+"cat": "two-year-wall-calendars",
+"status": "open",
+"want": 45,
+"min_price": 10,
+"per_brand": 4,
+"pages": 6,
+"belongs": "Wall calendars that cover 24 months, January 2027 to December 2028",
+"must": "2027\\s?[-\u2013to ]+\\s?2028|two.year|2.year|24.month",
+"queries": [
+"2027-2028 wall calendar two year",
+"2027 2028 wall calendar 24 months",
+"two year wall calendar 2027-2028 monthly"
+],
+"fallback": "wall-calendars",
+"new": {
+"title": "Two-Year Wall Calendars, 2027 to 2028",
+"parent_id": 18,
+"subtitle": "Wall calendars that run 24 months from January 2027, compared by sheet size, grid, binding and paper from each listing.",
+"meta_title": "Two-Year Wall Calendars, 2027 to 2028"
+}
+},
+{
+"cat": "18-month-wall-calendars",
+"status": "open",
+"want": 45,
+"min_price": 10,
+"per_brand": 4,
+"pages": 6,
+"belongs": "Wall calendars that cover 18 months starting in 2027",
+"must": "18.month|jan(uary)?\\.? 2027\\s?[-\u2013to ]+\\s?jun",
+"queries": [
+"18 month wall calendar 2027 2028",
+"2027 wall calendar 18 months jan 2027 jun 2028",
+"18-month calendar 2027 wall monthly"
+],
+"fallback": "wall-calendars",
+"new": {
+"title": "18-Month Wall Calendars from January 2027",
+"parent_id": 18,
+"subtitle": "Wall calendars that cover 18 months from 2027, compared by the months stated, sheet size, grid and binding.",
+"meta_title": "18-Month Wall Calendars from January 2027"
+}
+}
+]
+}

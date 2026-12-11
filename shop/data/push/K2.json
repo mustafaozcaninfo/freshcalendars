@@ -1,0 +1,138 @@
+{
+"lane": "K2",
+"note": "Cells of the 2027 calendar load of Dec. 11, 2026 (shop/briefs/calendar-2027-lane.md). Only the session of this lane edits this file.",
+"cells": [
+{
+"cat": "minimalist-wall-calendars",
+"status": "open",
+"want": 45,
+"min_price": 10,
+"per_brand": 4,
+"pages": 6,
+"belongs": "2027 wall or desk calendars with no pictures: plain, minimalist, black and white or simple grid designs",
+"must": "minimal|plain|simple|black and white|no.frills|basic",
+"queries": [
+"2027 minimalist wall calendar plain",
+"2027 black and white wall calendar simple",
+"2027 simple monthly calendar no pictures"
+],
+"fallback": "wall-calendars",
+"new": {
+"title": "2027 Minimalist Wall Calendars",
+"parent_id": 18,
+"subtitle": "2027 calendars with a plain grid and no pictures, compared by sheet size, square size, binding and paper from each listing.",
+"meta_title": "2027 Minimalist Wall Calendars"
+}
+},
+{
+"cat": "blank-diy-calendars",
+"status": "open",
+"want": 45,
+"min_price": 10,
+"per_brand": 4,
+"pages": 6,
+"belongs": "Blank or do-it-yourself 2027 calendars with empty picture pages for photos, drawings or scrapbooking",
+"must": "blank|diy|create your own|make your own|photo calendar|scrapbook",
+"queries": [
+"2027 blank calendar create your own",
+"2027 diy photo calendar blank pages",
+"make your own calendar 2027 kit"
+],
+"fallback": "wall-calendars",
+"new": {
+"title": "Blank 2027 Calendars to Make Your Own",
+"parent_id": 18,
+"subtitle": "2027 calendars with blank picture pages for your own photos or drawings, compared by page size, paper weight, binding and the months printed.",
+"meta_title": "Blank 2027 Calendars to Make Your Own"
+}
+},
+{
+"cat": "wall-calendars-with-stickers",
+"status": "open",
+"want": 45,
+"min_price": 10,
+"per_brand": 4,
+"pages": 6,
+"belongs": "2027 wall calendars sold with sheets of event or reminder stickers",
+"must": "sticker",
+"queries": [
+"2027 wall calendar with stickers",
+"2027 family calendar stickers included",
+"2027 calendar with reminder stickers monthly"
+],
+"fallback": "wall-calendars",
+"new": {
+"title": "2027 Wall Calendars with Stickers",
+"parent_id": 18,
+"subtitle": "2027 wall calendars that come with stickers, compared by sticker count, sheet size, grid and months covered.",
+"meta_title": "2027 Wall Calendars with Stickers"
+}
+},
+{
+"cat": "jewish-calendars",
+"status": "open",
+"want": 45,
+"min_price": 10,
+"per_brand": 4,
+"pages": 6,
+"belongs": "Jewish or Hebrew calendars for 5787/5788 or 2026 to 2027 with holidays and candle lighting times",
+"must": "jewish|hebrew|578[78]|judaic",
+"queries": [
+"jewish calendar 5787 2026-2027",
+"hebrew calendar 2027 wall",
+"jewish calendar 2027 holidays candle lighting"
+],
+"fallback": "wall-calendars",
+"new": {
+"title": "Jewish Calendars for 5787 and 2027",
+"parent_id": 18,
+"subtitle": "Jewish calendars for 5787 and 2027, compared by the months covered, size, holiday and candle lighting listings and format.",
+"meta_title": "Jewish Calendars for 5787 and 2027"
+}
+},
+{
+"cat": "catholic-liturgical-calendars",
+"status": "open",
+"want": 45,
+"min_price": 10,
+"per_brand": 4,
+"pages": 6,
+"belongs": "2027 Catholic or liturgical calendars that list feast days, saints or the liturgical year",
+"must": "catholic|liturgical|saints?|feast",
+"queries": [
+"2027 catholic calendar liturgical",
+"catholic wall calendar 2027 saints feast days",
+"2027 liturgical calendar wall"
+],
+"fallback": "wall-calendars",
+"new": {
+"title": "Catholic Liturgical Calendars for 2027",
+"parent_id": 18,
+"subtitle": "2027 Catholic calendars, compared by what each lists (feast days, saints, liturgical colors), size and months covered.",
+"meta_title": "Catholic Liturgical Calendars for 2027"
+}
+},
+{
+"cat": "julian-date-calendars",
+"status": "open",
+"want": 45,
+"min_price": 10,
+"per_brand": 4,
+"pages": 6,
+"belongs": "2027 wall or desk calendars that print Julian dates (day of the year numbers)",
+"must": "julian",
+"queries": [
+"2027 julian date calendar",
+"2027 wall calendar with julian dates",
+"2027 desk calendar julian dates day of year"
+],
+"fallback": "wall-calendars",
+"new": {
+"title": "2027 Calendars with Julian Dates",
+"parent_id": 18,
+"subtitle": "2027 calendars that print the day-of-year number, compared by format, size, grid and months covered.",
+"meta_title": "2027 Calendars with Julian Dates"
+}
+}
+]
+}

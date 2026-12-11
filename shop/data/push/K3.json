@@ -1,0 +1,193 @@
+{
+"lane": "K3",
+"note": "Cells of the 2027 calendar load of Dec. 11, 2026 (shop/briefs/calendar-2027-lane.md). Only the session of this lane edits this file.",
+"cells": [
+{
+"cat": "page-a-day-calendars",
+"cid": 52,
+"status": "open",
+"want": 60,
+"min_price": 10,
+"per_brand": 4,
+"pages": 6,
+"belongs": "2027 tear-off or flip daily desk calendars with one page per day",
+"must": "page.a.day|daily|day.to.day|tear.off|365",
+"queries": [
+"2027 page a day desk calendar",
+"2027 daily tear off calendar boxed",
+"2027 day to day calendar 365"
+],
+"fallback": "page-a-day-calendars"
+},
+{
+"cat": "large-print-wall-calendars",
+"cid": 265,
+"status": "open",
+"want": 60,
+"min_price": 10,
+"per_brand": 4,
+"pages": 6,
+"belongs": "2027 wall calendars with large print numbers",
+"must": "large print|big print|large number|easy to read|low vision",
+"queries": [
+"2027 large print wall calendar",
+"2027 big number calendar easy to read",
+"2027 calendar for low vision large print"
+],
+"fallback": "large-print-wall-calendars"
+},
+{
+"cat": "desk-easel-calendars",
+"cid": 305,
+"status": "open",
+"want": 60,
+"min_price": 10,
+"per_brand": 4,
+"pages": 6,
+"belongs": "2027 standing or easel desk calendars",
+"must": "easel|stand(ing|-up| up)?|flip|tent",
+"queries": [
+"2027 standing desk calendar flip",
+"2027 easel desk calendar monthly",
+"2027 desk calendar with stand"
+],
+"fallback": "desk-easel-calendars"
+},
+{
+"cat": "desk-pad-calendars",
+"cid": 304,
+"status": "open",
+"want": 60,
+"min_price": 10,
+"per_brand": 4,
+"pages": 6,
+"belongs": "2027 desk pad or blotter calendars",
+"must": "desk pad|blotter|22\\s?\"?\\s?x\\s?17|17\\s?\"?\\s?x\\s?22|17\\s?\"?\\s?x\\s?11",
+"queries": [
+"2027 desk pad calendar 22 x 17",
+"2027 desk blotter calendar monthly",
+"2027 desk pad calendar 17 x 11"
+],
+"fallback": "desk-pad-calendars"
+},
+{
+"cat": "magnetic-fridge-calendars",
+"cid": 306,
+"status": "open",
+"want": 60,
+"min_price": 10,
+"per_brand": 4,
+"pages": 6,
+"belongs": "2027 magnetic calendars for a refrigerator",
+"must": "magnet|fridge|refrigerator",
+"queries": [
+"2027 magnetic fridge calendar",
+"2027 refrigerator calendar magnetic pad",
+"2027 magnetic calendar monthly tear off"
+],
+"fallback": "magnetic-fridge-calendars"
+},
+{
+"cat": "mini-wall-calendars",
+"cid": 303,
+"status": "open",
+"want": 60,
+"min_price": 10,
+"per_brand": 4,
+"pages": 6,
+"belongs": "2027 mini wall calendars of about 7 x 7 inches",
+"must": "\\bmini\\b|7\\s?\"?\\s?x\\s?7|small wall",
+"queries": [
+"2027 mini wall calendar 7 x 7",
+"2027 small wall calendar mini",
+"mini calendar 2027 12 month"
+],
+"fallback": "mini-wall-calendars"
+},
+{
+"cat": "three-month-wall-calendars",
+"cid": 328,
+"status": "open",
+"want": 60,
+"min_price": 10,
+"per_brand": 4,
+"pages": 6,
+"belongs": "2027 wall calendars that show three months at a time",
+"must": "3.month|three.month|quarter",
+"queries": [
+"2027 three month wall calendar",
+"2027 3 month view calendar wall",
+"2027 quarterly wall calendar 3 months at a glance"
+],
+"fallback": "three-month-wall-calendars"
+},
+{
+"cat": "16-month-wall-calendars",
+"cid": 327,
+"status": "open",
+"want": 60,
+"min_price": 10,
+"per_brand": 4,
+"pages": 6,
+"belongs": "16-month wall calendars for 2027",
+"must": "16.month",
+"queries": [
+"2027 16 month wall calendar",
+"16-month calendar 2027 sept 2026 dec 2027",
+"2027 wall calendar 16 months"
+],
+"fallback": "16-month-wall-calendars"
+},
+{
+"cat": "family-wall-calendars",
+"cid": 231,
+"status": "open",
+"want": 45,
+"min_price": 10,
+"per_brand": 4,
+"pages": 6,
+"belongs": "2027 family organizer wall calendars with a column or row per person",
+"must": "family|column|organizer|mom",
+"queries": [
+"2027 family wall calendar columns",
+"2027 family organizer calendar 5 columns",
+"2027 mom calendar family planner wall"
+],
+"fallback": "family-wall-calendars"
+},
+{
+"cat": "pocket-calendars",
+"cid": 51,
+"status": "open",
+"want": 60,
+"min_price": 10,
+"per_brand": 4,
+"pages": 6,
+"belongs": "2027 pocket calendars and pocket planners of purse size",
+"must": "pocket|purse",
+"queries": [
+"2027 pocket calendar monthly",
+"2027 purse calendar small",
+"2027-2028 pocket calendar two year"
+],
+"fallback": "pocket-calendars"
+},
+{
+"cat": "desk-calendars",
+"cid": 21,
+"status": "open",
+"want": 90,
+"min_price": 10,
+"per_brand": 4,
+"pages": 6,
+"belongs": "2027 desk calendars",
+"must": "desk",
+"queries": [
+"2027 desk calendar monthly",
+"2027 small desk calendar",
+"2027 desk calendar spiral"
+],
+"fallback": "desk-calendars"
+}
+]
+}
