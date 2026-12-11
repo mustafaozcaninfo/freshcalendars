@@ -16,16 +16,27 @@ OWN = {'tr', 'qa'}
 
 
 def main(days):
-    visits, page = [], 1
+    # The log is newest first and had 16,000 rows by Dec. 11, 2026 (161 calls): stop at the first
+    # page that ends before the days asked for, and wait out an empty answer (rate limit).
+    import datetime
+    first = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=days)).strftime('%Y-%m-%d')
+    visits, page, empty = [], 1, 0
     while True:
         s, r = call('GET', f'analytics/visits?per_page=100&page={page}')
+        if s != 200 or not r.get('data'):
+            empty += 1
+            if empty > 6: break
+            time.sleep(15); continue
         visits += r['data']
-        if page >= r['meta']['last_page']: break
+        if page >= r['meta']['last_page'] or r['data'][-1]['first_action_at'][:10] < first: break
         page += 1; time.sleep(1.1)
     day = collections.defaultdict(collections.Counter)
     for v in visits:
         src = v['referrer_type_name']
         if src == 'Direct Entry' and v.get('country_code') in OWN: continue
+        # About 100 visits a day from San Francisco with no referrer, in bursts, never a retailer click
+        # (read Dec. 11, 2026): automated fetches, not shoppers.
+        if src == 'Direct Entry' and (v.get('city') or '').startswith('San Francisco'): continue
         d = v['first_action_at'][:10]
         day[d][src] += 1
         if (v.get('events') or 0) > 0: day[d][src + ' clicked'] += 1
@@ -38,7 +49,7 @@ def main(days):
     if ai:
         n = len(ai); k = sum(1 for v in ai if (v.get('events') or 0) > 0)
         top = collections.Counter(v.get('country_code') for v in ai).most_common(4)
-        print(f"AI assistants, all {n} visits on record: {k} clicked a retailer ({100 * k / n:.0f}%); countries {top}")
+        print(f"AI assistants, the {n} visits read: {k} clicked a retailer ({100 * k / n:.0f}%); countries {top}")
 
 
 if __name__ == '__main__':
