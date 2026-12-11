@@ -146,7 +146,7 @@
 },
 {
 "cat": "ruled-block-wall-calendars",
-"status": "in work",
+"status": "live 2026-12-11",
 "want": 45,
 "min_price": 10,
 "per_brand": 4,
@@ -166,11 +166,13 @@
 "meta_title": "2027 Wall Calendars with Ruled Blocks"
 },
 "cid": 355,
-"note": "added by the lane under rule 7 after a supply look"
+"note": "added by the lane under rule 7 after a supply look",
+"live": 15,
+"products": 15
 },
 {
 "cat": "desk-calendars-with-to-do-lists",
-"status": "in work",
+"status": "live 2026-12-11",
 "want": 45,
 "min_price": 10,
 "per_brand": 4,
@@ -190,7 +192,9 @@
 "meta_title": "2027 Desk Calendars with a To-Do List"
 },
 "cid": 356,
-"note": "added by the lane under rule 7 after a supply look"
+"note": "added by the lane under rule 7 after a supply look",
+"live": 15,
+"products": 15
 }
 ]
 }
