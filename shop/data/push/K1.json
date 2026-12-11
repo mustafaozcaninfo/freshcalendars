@@ -136,6 +136,78 @@
 "meta_title": "18-Month Wall Calendars from January 2027"
 },
 "cid": 345
+},
+{
+"cat": "12-x-17-wall-calendars",
+"status": "in work",
+"want": 45,
+"min_price": 10,
+"per_brand": 4,
+"pages": 6,
+"belongs": "2027 wall calendars whose listed size is 12 x 17 inches (or 17 x 12)",
+"must": "12\\s?[\"\u201d\u2033\u2019']{0,2}\\s?x\\s?17|17\\s?[\"\u201d\u2033\u2019']{0,2}\\s?x\\s?12",
+"queries": [
+"2027 wall calendar 12 x 17",
+"12x17 wall calendar 2027 hanging large",
+"2027 wall calendar 17 x 12 monthly"
+],
+"fallback": "wall-calendars",
+"added": "rule 7, supply look Dec. 11: 25 and 21 title matches not in the shop in two queries",
+"new": {
+"title": "2027 Wall Calendars, 12 x 17 Inches",
+"parent_id": 18,
+"subtitle": "2027 wall calendars at 12 x 17 inches, compared by binding, block size, months covered and paper from each listing.",
+"meta_title": "2027 Wall Calendars, 12 x 17 Inches"
+},
+"cid": 346
+},
+{
+"cat": "8-5-x-11-wall-calendars",
+"status": "in work",
+"want": 45,
+"min_price": 10,
+"per_brand": 4,
+"pages": 6,
+"belongs": "2027 wall calendars whose listed size is 8.5 x 11 inches (or 11 x 8.5)",
+"must": "8\\.5\\s?[\"\u201d\u2033\u2019']{0,2}\\s?x\\s?11|11\\s?[\"\u201d\u2033\u2019']{0,2}\\s?x\\s?8\\.5",
+"queries": [
+"2027 wall calendar 8.5 x 11 small",
+"2027 small wall calendar 8.5 x 11 hanging",
+"2027 wall calendar 11 x 8.5 monthly"
+],
+"fallback": "wall-calendars",
+"added": "rule 7, supply look Dec. 11: 29 title matches not in the shop in one query",
+"new": {
+"title": "2027 Wall Calendars, 8.5 x 11 Inches",
+"parent_id": 18,
+"subtitle": "Small 2027 wall calendars at 8.5 x 11 inches, compared by binding, block size, months covered and paper from each listing.",
+"meta_title": "2027 Wall Calendars, 8.5 x 11 Inches"
+},
+"cid": 347
+},
+{
+"cat": "twin-wire-wall-calendars",
+"status": "in work",
+"want": 45,
+"min_price": 10,
+"per_brand": 4,
+"pages": 6,
+"belongs": "2027 wall calendars whose listing states twin-wire or spiral binding",
+"must": "twin.?wire|spiral|wire.?bound|wire.?o\\b",
+"queries": [
+"2027 wall calendar twin wire binding",
+"2027 spiral bound wall calendar hanging hook",
+"2027 wall calendar wire bound monthly"
+],
+"fallback": "wall-calendars",
+"added": "rule 7, supply look Dec. 11: 33 title matches not in the shop in one query",
+"new": {
+"title": "2027 Wall Calendars with Twin-Wire Binding",
+"parent_id": 18,
+"subtitle": "2027 wall calendars with twin-wire or spiral binding, compared by sheet size, block size, months covered and paper.",
+"meta_title": "2027 Wall Calendars with Twin-Wire Binding"
+},
+"cid": 348
 }
 ]
 }
