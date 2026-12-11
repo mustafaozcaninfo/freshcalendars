@@ -4,7 +4,7 @@
 "cells": [
 {
 "cat": "minimalist-wall-calendars",
-"status": "open",
+"status": "dropped: 17 picks after the hand read and two extra queries, then 6 of them went live tonight through lane K1 (18-month cells), which left 11, under the floor of 15, before any writer",
 "want": 45,
 "min_price": 10,
 "per_brand": 4,
@@ -22,11 +22,12 @@
 "parent_id": 18,
 "subtitle": "2027 calendars with a plain grid and no pictures, compared by sheet size, square size, binding and paper from each listing.",
 "meta_title": "2027 Minimalist Wall Calendars"
-}
+},
+"cid": 351
 },
 {
 "cat": "blank-diy-calendars",
-"status": "open",
+"status": "in work",
 "want": 45,
 "min_price": 10,
 "per_brand": 4,
@@ -44,11 +45,12 @@
 "parent_id": 18,
 "subtitle": "2027 calendars with blank picture pages for your own photos or drawings, compared by page size, paper weight, binding and the months printed.",
 "meta_title": "Blank 2027 Calendars to Make Your Own"
-}
+},
+"cid": 352
 },
 {
 "cat": "wall-calendars-with-stickers",
-"status": "open",
+"status": "in work",
 "want": 45,
 "min_price": 10,
 "per_brand": 4,
@@ -66,11 +68,12 @@
 "parent_id": 18,
 "subtitle": "2027 wall calendars that come with stickers, compared by sticker count, sheet size, grid and months covered.",
 "meta_title": "2027 Wall Calendars with Stickers"
-}
+},
+"cid": 353
 },
 {
 "cat": "jewish-calendars",
-"status": "open",
+"status": "dropped: 6 picks after two extra queries; 136 of the 181 listings found have fewer than five bullets (publisher listings)",
 "want": 45,
 "min_price": 10,
 "per_brand": 4,
@@ -92,7 +95,7 @@
 },
 {
 "cat": "catholic-liturgical-calendars",
-"status": "open",
+"status": "dropped: 4 picks after two extra queries; 131 of the 250 listings found have fewer than five bullets",
 "want": 45,
 "min_price": 10,
 "per_brand": 4,
@@ -114,7 +117,7 @@
 },
 {
 "cat": "julian-date-calendars",
-"status": "open",
+"status": "in work",
 "want": 45,
 "min_price": 10,
 "per_brand": 4,
