@@ -909,7 +909,6 @@ export const PUZZLE_HEROES: [string, string, string, string, string, string, str
   ["nyt-pips-hints-answers-december-23-2026", "pips", "#1e293b", "#a5f3fc", "Pips · Wed., Dec. 23, 2026", "Pips hints today", "Hints for Easy, Medium and Hard, placements at the end.", "nyt-pips-december-23-a"],
   ["nyt-spelling-bee-hints-answers-december-23-2026", "bee", "#1c1917", "#c4b5fd", "Spelling Bee · Wed., Dec. 23, 2026", "Spelling Bee hints", "Hint grid and two-letter list first, the word list at the end.", "nyt-bee-december-23-a"],
   ["contexto-answer-hints-december-16-2026-1550", "contexto", "#1f0f2a", "#fdba74", "Contexto #1550 · Wed., Dec. 16, 2026", "Contexto hints", "Close words and hints first, the secret word only at the end.", "contexto-december-16-a"],
-  ["nyt-crossword-answers-december-6-2026", "crossword", "#1a2a14", "#c4b5fd", "NYT Crossword · Sun., Dec. 6, 2026", "NYT Crossword answers", "A hint for every clue first, the full solved grid at the end.", "nyt-crossword-december-6-a"],
 ];
 
 export async function buildHeroes5(only?: string): Promise<void> {
