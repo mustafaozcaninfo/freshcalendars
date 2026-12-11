@@ -1,9 +1,9 @@
 ---
 title: "DCPS Calendar 2026-27: Winter Break Dec. 21-Jan. 1, Last Day June 17"
-description: "District of Columbia Public Schools (DCPS) calendar 2026-27: winter break Dec. 21 to Jan. 1; spring break March 22-26; last day June 17. 180 student days."
+description: "District of Columbia Public Schools (DCPS) calendar 2026-27 as a printable PDF: winter break Dec. 21-Jan. 1, spring break March 22-26, last day June 17."
 type: news
 publishedAt: "2026-11-04T08:41:00-05:00"
-updatedAt: "2026-11-23T19:25:00-05:00"
+updatedAt: "2026-12-11T07:22:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["dcps calendar 2026-27", "dc public schools calendar 2026-27", "dcps spring break 2027", "dcps winter break 2026", "dcps last day of school 2027"]
@@ -117,7 +117,7 @@ downloads:
 draft: false
 ---
 
-**District of Columbia Public Schools (DCPS) students are off Monday, Dec. 21, 2026 through Friday, Jan. 1, 2027, and Monday, March 22 through Friday, March 26, 2027, and the last day for students is Thursday, June 17, 2027**, according to the district's "School Year 2026-27" calendar (English PDF). The first day was Monday, Aug. 24, 2026. The PDF prints 180 student days and 193 teacher days. As of Nov. 23, 2026, the next no-school days are Wednesday, Nov. 25 (no school for students or teachers), Thursday, Nov. 26, Thanksgiving (holiday), and Friday, Nov. 27 (no school).
+**District of Columbia Public Schools (DCPS) students are off Monday, Dec. 21, 2026 through Friday, Jan. 1, 2027, and Monday, March 22 through Friday, March 26, 2027, and the last day for students is Thursday, June 17, 2027**, according to the district's "School Year 2026-27" calendar (English PDF). The first day was Monday, Aug. 24, 2026. The PDF prints 180 student days and 193 teacher days. Classes resume after winter break on Monday, Jan. 4, 2027; the next no-school days after that are Monday, Jan. 18, a holiday for Martin Luther King Jr. Day, and Tuesday, Jan. 26, a half-day of records and half-day of staff training with no school for students. Download the [DCPS calendar 2026-27 printable PDF](/news/downloads/dcps-2026-27/dcps-calendar-2026-27.pdf).
 
 DCPS posted the calendar on its [School Year 2026-2027 Calendar](https://dcps.dc.gov/page/school-year-2026-2027-calendar) page. The PDF file name carries the number 061126, but it prints no approval date, so we say only that the district posted it.
 
