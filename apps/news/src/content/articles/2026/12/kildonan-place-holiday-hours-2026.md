@@ -1,6 +1,6 @@
 ---
 title: "Kildonan Place Holiday Hours 2026: Boxing Day 8 a.m. to 6 p.m."
-description: "Kildonan Place in Winnipeg is closed Dec. 25 and Jan. 1 and opens 8 a.m. to 6 p.m. on Boxing Day. Day-by-day table, Dec. 21 to Jan. 3, and a free printable."
+description: "Kildonan Place in Winnipeg is closed Dec. 25 and Jan. 1 and opens 8 a.m. to 6 p.m. on Boxing Day. Day-by-day table to Jan. 3 and a free printable."
 type: news
 publishedAt: "2026-12-11T06:40:00-05:00"
 updatedAt: "2026-12-11T06:40:00-05:00"
