@@ -64,6 +64,8 @@ def main(days):
     live = collections.Counter(v.get('cat') for v in m.values()); k7 = collections.Counter(); u7 = collections.defaultdict(set)
     for c in C:
         if c['clicked_at'][:10] in w1: s = cat(c['product_id']) or ''; k7[s] += 1; u7[s].add(c['product_id'])
+    # every category's clicks, not only the 25 printed: the morning check reads it for the BACK list (Routine 1 step 3)
+    json.dump({'day': today.isoformat(), 'clicks_7d': dict(k7)}, open('.cache/shop/audit/cat-clicks-7d.json', 'w'))
     L = [f'# Shop growth report, {today.isoformat()} (generated, do not edit)', '',
          f'Base clicks (everything except advent), last 7 full days: **{b1}** against {b0} the 7 days before ({(b1 - b0) * 100 // max(b0, 1):+d}%). '
          f'All clicks: {sum(sum(day[d].values()) for d in w1)} against {sum(sum(day[d].values()) for d in w0)}. '
