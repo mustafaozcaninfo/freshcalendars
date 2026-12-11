@@ -17,7 +17,9 @@
 "2027 daily tear off calendar boxed",
 "2027 day to day calendar 365"
 ],
-"fallback": "page-a-day-calendars"
+"fallback": "page-a-day-calendars",
+"live": 43,
+"products": 11
 },
 {
 "cat": "large-print-wall-calendars",
@@ -34,12 +36,14 @@
 "2027 big number calendar easy to read",
 "2027 calendar for low vision large print"
 ],
-"fallback": "large-print-wall-calendars"
+"fallback": "large-print-wall-calendars",
+"live": 25,
+"products": 1
 },
 {
 "cat": "desk-easel-calendars",
 "cid": 305,
-"status": "open",
+"status": "live 2026-12-11: at want",
 "want": 60,
 "min_price": 10,
 "per_brand": 4,
@@ -51,12 +55,14 @@
 "2027 easel desk calendar monthly",
 "2027 desk calendar with stand"
 ],
-"fallback": "desk-easel-calendars"
+"fallback": "desk-easel-calendars",
+"live": 60,
+"products": 22
 },
 {
 "cat": "desk-pad-calendars",
 "cid": 304,
-"status": "open",
+"status": "live 2026-12-11: at want",
 "want": 60,
 "min_price": 10,
 "per_brand": 4,
@@ -68,7 +74,9 @@
 "2027 desk blotter calendar monthly",
 "2027 desk pad calendar 17 x 11"
 ],
-"fallback": "desk-pad-calendars"
+"fallback": "desk-pad-calendars",
+"live": 60,
+"products": 16
 },
 {
 "cat": "magnetic-fridge-calendars",
