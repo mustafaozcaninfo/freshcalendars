@@ -18,8 +18,8 @@
 "2027 day to day calendar 365"
 ],
 "fallback": "page-a-day-calendars",
-"live": 46,
-"products": 14
+"live": 47,
+"products": 15
 },
 {
 "cat": "large-print-wall-calendars",
@@ -113,8 +113,8 @@
 "mini calendar 2027 12 month"
 ],
 "fallback": "mini-wall-calendars",
-"live": 41,
-"products": 14
+"live": 47,
+"products": 20
 },
 {
 "cat": "three-month-wall-calendars",
@@ -132,8 +132,8 @@
 "2027 quarterly wall calendar 3 months at a glance"
 ],
 "fallback": "three-month-wall-calendars",
-"live": 34,
-"products": 11
+"live": 38,
+"products": 15
 },
 {
 "cat": "16-month-wall-calendars",
@@ -151,8 +151,8 @@
 "2027 wall calendar 16 months"
 ],
 "fallback": "16-month-wall-calendars",
-"live": 30,
-"products": 15
+"live": 34,
+"products": 19
 },
 {
 "cat": "family-wall-calendars",
@@ -170,8 +170,8 @@
 "2027 mom calendar family planner wall"
 ],
 "fallback": "family-wall-calendars",
-"live": 16,
-"products": 4
+"live": 17,
+"products": 5
 },
 {
 "cat": "pocket-calendars",
@@ -208,8 +208,8 @@
 "2027 desk calendar spiral"
 ],
 "fallback": "desk-calendars",
-"live": 68,
-"products": 9
+"live": 77,
+"products": 18
 }
 ]
 }
