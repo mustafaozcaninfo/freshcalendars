@@ -17,10 +17,10 @@ summary:
   - "Under the international ISO 8601 standard, week 1 of 2027 runs from Monday, Jan. 4 to Sunday, Jan. 10, and 2027 has 52 weeks."
   - "Jan. 1 to 3, 2027 still belong to week 53 of 2026, because 2026 is a 53-week year."
   - "The U.S. system used by Excel's default WEEKNUM starts weeks on Sunday and counts the week of Jan. 1 as week 1, so it numbers 2027 up to week 53."
-  - "Thanksgiving week 2026 is ISO week 48, Monday, Nov. 23 to Sunday, Nov. 29; week 49 starts Monday, Nov. 30, and week 53 closes the year on Dec. 28."
+  - "ISO week 51 runs Monday, Dec. 14 to Sunday, Dec. 20, 2026; week 52 starts Dec. 21, and week 53, from Dec. 28 to Jan. 3, 2027, closes the year."
 faq:
   - q: "What week number is it today?"
-    a: "Thanksgiving week 2026 is ISO week 48, which runs Monday, Nov. 23 to Sunday, Nov. 29. Week 49 starts Monday, Nov. 30, week 50 on Dec. 7 and week 51 on Dec. 14. The U.S. Sunday-start system gives the same numbers for these weeks, with each week starting a day earlier."
+    a: "The week of Monday, Dec. 14 to Sunday, Dec. 20, 2026 is ISO week 51. Week 52 starts Monday, Dec. 21 and week 53 on Dec. 28, running to Sunday, Jan. 3, 2027; week 1 of 2027 starts Monday, Jan. 4. The U.S. Sunday-start system gives the same numbers through Dec. 31, with each week starting a day earlier, then restarts at week 1 on Jan. 1."
   - q: "When does week 1 of 2027 start?"
     a: "Monday, Jan. 4, 2027, under ISO 8601. Week 1 is the week that contains the year's first Thursday, and in 2027 that Thursday is Jan. 7."
   - q: "How many weeks are in 2027?"
@@ -92,18 +92,21 @@ draft: false
 
 **Week 1 of 2027 starts on Monday, Jan. 4**, and the year has **52 weeks** under the International Organization for Standardization (ISO) date standard, ISO 8601. The first three days of January are left over from 2026: Friday, Jan. 1 through Sunday, Jan. 3 are part of week 53 of 2026. The final week, week 52, starts on Monday, Dec. 27, 2027 and ends on Sunday, Jan. 2, 2028.
 
+Jump to: [weeks 51 to 53 and week 1](#what-week-is-it-today), [2027 weeks by month](#2027-week-numbers-by-month), [free printable calendars](#downloads)
+
 ## What week is it today?
 
-The week of Monday, Nov. 23 to Sunday, Nov. 29, 2026, is **ISO week 48**. The weeks after it:
+The week of Monday, Dec. 14 to Sunday, Dec. 20, 2026, is **ISO week 51**. The weeks after it:
 
 | ISO week | Monday to Sunday | U.S. week (Sunday start) |
 |---|---|---|
-| 48 | Nov. 23 to Nov. 29 | 48, from Sunday, Nov. 22 (Thanksgiving, Thursday, Nov. 26) |
-| 49 | Nov. 30 to Dec. 6 | 49, from Sunday, Nov. 29 |
-| 50 | Dec. 7 to Dec. 13 | 50, from Sunday, Dec. 6 |
-| 51 | Dec. 14 to Dec. 20 | 51, from Sunday, Dec. 13 |
+| 51 | Dec. 14 to Dec. 20, 2026 | 51, from Sunday, Dec. 13 |
+| 52 | Dec. 21 to Dec. 27, 2026 | 52, from Sunday, Dec. 20 |
+| 53 | Dec. 28, 2026 to Jan. 3, 2027 | 53, Sunday, Dec. 27 to Thursday, Dec. 31; then week 1 of 2027, Friday, Jan. 1 and Saturday, Jan. 2 |
+| 1 (2027) | Jan. 4 to Jan. 10, 2027 | 2, from Sunday, Jan. 3 |
+| 2 (2027) | Jan. 11 to Jan. 17, 2027 | 3, from Sunday, Jan. 10 |
 
-In the U.S. count, week 1 of 2026 ran from Dec. 28, 2025, to Jan. 3, 2026, so both systems give the same number for these weeks.
+ISO week 53 is the last week of 2026 and holds Jan. 1 to 3, 2027. The two counts split at the turn of the year: the U.S. count starts again at week 1 on Friday, Jan. 1, so from Jan. 3 its numbers run one ahead of ISO's.
 
 ## How many weeks are in 2027?
 
