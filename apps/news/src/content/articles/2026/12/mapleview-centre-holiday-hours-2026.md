@@ -79,7 +79,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [square-one-holiday-hours-2026, oakville-place-holiday-hours-2026, hillcrest-mall-holiday-hours-2026]
+related: [square-one-holiday-hours-2026, oakville-place-holiday-hours-2026, georgian-mall-holiday-hours-2026]
 downloads:
   - group: "Mapleview Centre Holiday Hours 2026 printables"
     title: "Mapleview Centre Holiday Hours 2026: Dec. 24 to Jan. 1"

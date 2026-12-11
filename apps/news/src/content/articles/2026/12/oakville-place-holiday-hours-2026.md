@@ -83,7 +83,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [square-one-holiday-hours-2026, hillcrest-mall-holiday-hours-2026, toronto-premium-outlets-holiday-hours-2026]
+related: [square-one-holiday-hours-2026, hillcrest-mall-holiday-hours-2026, devonshire-mall-holiday-hours-2026]
 downloads:
   - group: "Oakville Place Holiday Hours 2026 printables"
     title: "Oakville Place Holiday Hours 2026: Dec. 24 to Jan. 2"
