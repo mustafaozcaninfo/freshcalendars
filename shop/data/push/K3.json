@@ -18,8 +18,8 @@
 "2027 day to day calendar 365"
 ],
 "fallback": "page-a-day-calendars",
-"live": 43,
-"products": 11
+"live": 46,
+"products": 14
 },
 {
 "cat": "large-print-wall-calendars",
@@ -37,8 +37,8 @@
 "2027 calendar for low vision large print"
 ],
 "fallback": "large-print-wall-calendars",
-"live": 25,
-"products": 1
+"live": 27,
+"products": 3
 },
 {
 "cat": "desk-easel-calendars",
@@ -93,7 +93,9 @@
 "2027 refrigerator calendar magnetic pad",
 "2027 magnetic calendar monthly tear off"
 ],
-"fallback": "magnetic-fridge-calendars"
+"fallback": "magnetic-fridge-calendars",
+"live": 42,
+"products": 12
 },
 {
 "cat": "mini-wall-calendars",
@@ -110,7 +112,9 @@
 "2027 small wall calendar mini",
 "mini calendar 2027 12 month"
 ],
-"fallback": "mini-wall-calendars"
+"fallback": "mini-wall-calendars",
+"live": 41,
+"products": 14
 },
 {
 "cat": "three-month-wall-calendars",
@@ -127,7 +131,9 @@
 "2027 3 month view calendar wall",
 "2027 quarterly wall calendar 3 months at a glance"
 ],
-"fallback": "three-month-wall-calendars"
+"fallback": "three-month-wall-calendars",
+"live": 34,
+"products": 11
 },
 {
 "cat": "16-month-wall-calendars",
@@ -144,7 +150,9 @@
 "16-month calendar 2027 sept 2026 dec 2027",
 "2027 wall calendar 16 months"
 ],
-"fallback": "16-month-wall-calendars"
+"fallback": "16-month-wall-calendars",
+"live": 30,
+"products": 15
 },
 {
 "cat": "family-wall-calendars",
@@ -161,12 +169,14 @@
 "2027 family organizer calendar 5 columns",
 "2027 mom calendar family planner wall"
 ],
-"fallback": "family-wall-calendars"
+"fallback": "family-wall-calendars",
+"live": 16,
+"products": 4
 },
 {
 "cat": "pocket-calendars",
 "cid": 51,
-"status": "open",
+"status": "live 2026-12-11: at want",
 "want": 60,
 "min_price": 10,
 "per_brand": 4,
@@ -178,7 +188,9 @@
 "2027 purse calendar small",
 "2027-2028 pocket calendar two year"
 ],
-"fallback": "pocket-calendars"
+"fallback": "pocket-calendars",
+"live": 60,
+"products": 7
 },
 {
 "cat": "desk-calendars",
@@ -195,7 +207,9 @@
 "2027 small desk calendar",
 "2027 desk calendar spiral"
 ],
-"fallback": "desk-calendars"
+"fallback": "desk-calendars",
+"live": 68,
+"products": 9
 }
 ]
 }
