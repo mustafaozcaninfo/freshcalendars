@@ -1,0 +1,369 @@
+{
+ "started": "2026-12-11",
+ "read_on": "2026-12-22",
+ "rule": "ROUTINES.md, \"What ChatGPT lands on\", title rule",
+ "control": [
+  60,
+  123,
+  128,
+  191,
+  238,
+  240,
+  243,
+  256,
+  301,
+  450,
+  453,
+  458,
+  463,
+  483,
+  495,
+  543,
+  549,
+  552,
+  558,
+  562,
+  564,
+  585,
+  706,
+  715,
+  721,
+  742,
+  746,
+  749,
+  791,
+  839,
+  849,
+  859,
+  873,
+  894,
+  901,
+  910,
+  919,
+  933,
+  971,
+  1057,
+  1087,
+  1093,
+  1100,
+  1103,
+  1108,
+  1155,
+  1166,
+  1170,
+  1213,
+  1314,
+  1356,
+  1373,
+  1424,
+  1438,
+  1464,
+  1507,
+  1600,
+  1616,
+  1619,
+  1642
+ ],
+ "treat": {
+  "42": {
+   "old": "Moleskine Classic Soft Cover Notebook, XL, Dotted, 192 Pages",
+   "new": "Dotted Notebook, XL, Soft Cover, 192 Pages, Elastic Band, Moleskine",
+   "slug": "moleskine-xl-softcover-dotted-notebook-black"
+  },
+  "121": {
+   "old": "Cloth & Paper Travel Notebook Monthly Admin, Lagoon, 3.2 x 6 in",
+   "new": "Monthly Travel Notebook, 3.2 x 6 in, Stitched, Cloth & Paper",
+   "slug": "cloth-paper-travel-notebook-monthly-admin-in-lagoon"
+  },
+  "126": {
+   "old": "Blue Sky Enterprise 2026-2027 Academic Planner, 5x8, Wirebound",
+   "new": "2026-2027 Academic Planner, Weekly and Monthly, 5 x 8 in, Blue Sky",
+   "slug": "blue-sky-2026-2027-academic-planner"
+  },
+  "145": {
+   "old": "PAPERAGE Dotted Journal Notebook, Black, 160 Pages, 5.6 x 8 in",
+   "new": "Dotted Hardcover Journal, 5.6 x 8 in, 160 Pages, 100 gsm, PAPERAGE",
+   "slug": "paperage-dotted-journal-notebook-in-black"
+  },
+  "233": {
+   "old": "Lamare Daily Gratitude Journal for Women with Prompts, 6 Months",
+   "new": "Daily Gratitude Journal, Hardcover, 6 Months of Prompts, Sewn, Lamare",
+   "slug": "lamare-daily-gratitude-journal-for-women-with-prompts"
+  },
+  "239": {
+   "old": "Gratitude Journal for Men: 5-Minute Daily Reflection",
+   "new": "Gratitude Journal for Men, Daily 5-Minute Prompts, Guided Pages",
+   "slug": "gratitude-journal-for-men-5-minute-daily-reflection"
+  },
+  "241": {
+   "old": "Collins Five Year Diary, Black, Undated, Lock and Key Strap",
+   "new": "Undated Five Year Diary, Lock and Key Strap, Black, Collins",
+   "slug": "collins-five-year-diary-in-black"
+  },
+  "255": {
+   "old": "Gotcha Covered Self Care Era Spiral Notebook, 8.5 x 11, 120 Pages",
+   "new": "Spiral Wellness Tracker Notebook, 8.5 x 11 in, 120 Pages, Softcover",
+   "slug": "gotcha-covered-in-my-self-care-era-spiral-notebook-8-5x11"
+  },
+  "293": {
+   "old": "Daisy by bloom daily planners 2026-2027 Student Planner, 7x9",
+   "new": "2026-2027 Student Planner, Vertical Weekly, 7 x 9 in, Spiral, bloom",
+   "slug": "daisy-by-bloom-daily-2026-2027-student-planner-7x9-checkered"
+  },
+  "385": {
+   "old": "Happy Planner Classic Disc-Bound, Jul 2026 to Jun 2027, Gradient Glow",
+   "new": "2026-2027 Disc-Bound Planner, Horizontal Weekly, Tabs, Happy Planner",
+   "slug": "happy-planner-disc-bound-planner-july-2026-june-2027-classic-size"
+  },
+  "451": {
+   "old": "Beechmore A5 Mixed Media Sketchbook, 300 GSM, 96 Pages",
+   "new": "A5 Hardcover Sketchbook, 300 GSM Mixed Media, 96 Pages, Beechmore",
+   "slug": "beechmore-books-a5-mixed-media-sketchbook-300-gsm"
+  },
+  "457": {
+   "old": "Wedding Planner Book, 9 x 11.9 in, 126 Pages, 5 Tabbed Sections",
+   "new": "Hardcover Wedding Planner, 9 x 11.9 in, 5 Tabs, 5 Pockets, 126 Pages",
+   "slug": "wedding-planner-organizer-wedding-planner-book-9-x-11-9"
+  },
+  "460": {
+   "old": "One Line a Day 5 Year Journal, Beige Hardcover, 5 x 8, 368 Pages",
+   "new": "Undated 5 Year Journal, One Line a Day, Hardcover, 5 x 8 in, 368 Pages",
+   "slug": "5-year-journal-one-line-a-day-journal-5-year-memory-book-5x8"
+  },
+  "480": {
+   "old": "DreamDove A6 Blank Journal, Magnetic Clasp, 200 Pages",
+   "new": "A6 Blank Hardcover Journal, 200 Pages, Magnetic Clasp, Pen Loop",
+   "slug": "blank-notebook-hardcover-sketch-book-a6-unlined-journal-magnetic-clasp"
+  },
+  "484": {
+   "old": "Vision Board Kit and Journal, Visions in Motion, Undated",
+   "new": "Undated Vision Board Journal, Hardcover, Stickers, Habit Trackers",
+   "slug": "vision-board-kit-guided-manifestation-journal"
+  },
+  "541": {
+   "old": "One Line a Day Five Year Memory Journal, 7 x 10, 370 Pages",
+   "new": "5 Year Journal, One Line a Day, Hardcover, 7 x 10 in, 370 Pages",
+   "slug": "one-line-a-day-five-year-memory-journal-hardcover-370-pages-7x10"
+  },
+  "545": {
+   "old": "One Line a Day 5 Year Journal, Dated and Lined, 365 Pages",
+   "new": "Dated 5 Year Journal, One Line a Day, Lined, 365 Pages",
+   "slug": "one-line-a-day-5-year-journal-dated-and-lined-365-pages"
+  },
+  "550": {
+   "old": "Birthday Party Planning Checklist Notebook, 100 Pages, 5.5 x 8.5 in",
+   "new": "Birthday Party Planner Notebook, Large Print, 5.5 x 8.5 in, 100 Pages",
+   "slug": "birthday-party-planning-checklist-notebook-100-pages-5-5-x-8-5"
+  },
+  "556": {
+   "old": "Wedding Planner and Organizer, Linen Hardcover, 144 Pages, Cream",
+   "new": "Hardcover Wedding Planner, Linen, 144 Guided Pages, Pockets, Cream",
+   "slug": "wedding-planner-organizer-linen-hardcover-engagement-gift-cream"
+  },
+  "561": {
+   "old": "Party Planner Journal, Event Checklist, To-Do and Guest Lists",
+   "new": "Party Planner Journal, Event Checklist, To-Do List, Guest List Pages",
+   "slug": "party-planner-event-checklist-to-do-list-guest-list"
+  },
+  "563": {
+   "old": "Event Planner and Party Organizer Journal, Self-Guided Pages",
+   "new": "Event and Party Planner Journal, Self-Guided Workbook Pages",
+   "slug": "event-planner-and-party-organizer-event-organizer-journal-notebook"
+  },
+  "565": {
+   "old": "Wedding Planner Book, Undated Checklist Journal, Seating Chart",
+   "new": "Undated Wedding Planner, Checklist, Budget Tracker, Seating Chart",
+   "slug": "wedding-planner-book-undated-checklist-journal-seating-chart"
+  },
+  "596": {
+   "old": "Gratitude Journal for Women, Daily Prompts and Mood Tracking",
+   "new": "Daily Gratitude Journal for Women, Guided Prompts, Mood Tracker",
+   "slug": "gratitude-journal-for-women-daily-mindfulness-practice-mood-tracking"
+  },
+  "711": {
+   "old": "Budget Planner Book with Bill Organizer, 6.1 x 8.25 in, Undated",
+   "new": "Undated Budget Planner, 12 Months, 6.1 x 8.25 in, Twin-Wire, Pocket",
+   "slug": "budget-planner-budget-book-with-bill-organizer-and-expense-tracker"
+  },
+  "720": {
+   "old": "NomadCraftsCo. Vintage Leather Journal, 9 x 6 in, 240 Pages",
+   "new": "Leather Journal, 9 x 6 in, 240 Pages, Deckle Edge, Key Closure",
+   "slug": "nomadcraftsco-vintage-leather-journal"
+  },
+  "741": {
+   "old": "Teacher Planner Jul. 2026 to Jun. 2027, 9\" x 11\", Back Pocket",
+   "new": "2026-2027 Teacher Planner, Weekly and Monthly, 9 x 11 in, Tabs, Pocket",
+   "slug": "teacher-planner-jul-2026-to-jun-2027-9-x-11-back-pocket"
+  },
+  "743": {
+   "old": "Black Teacher Planner Jul. 2026 to Jun. 2027, 8.7\" x 10.8\"",
+   "new": "2026-2027 Teacher Planner, Weekly and Monthly, 8.7 x 10.8 in, Tabs",
+   "slug": "black-teacher-planner-jul-2026-to-jun-2027-8-7-x-10-8"
+  },
+  "748": {
+   "old": "Accounting Ledger Book, 5.8 x 8.3 in, Black, Elastic Band",
+   "new": "Undated Accounting Ledger Book, 5.8 x 8.3 in, 100 gsm, Pocket, Black",
+   "slug": "accounting-ledger-book-5-8-x-8-3-in-black-elastic-band"
+  },
+  "784": {
+   "old": "Workout Log Book, 30-Day Fitness Journal for Strength and Cardio",
+   "new": "30-Day Workout Log Book, Strength and Cardio, Body Measurements",
+   "slug": "workout-log-book-30-day-fitness-journal-for-strength-and"
+  },
+  "836": {
+   "old": "RETTACY A6 Pocket Notebooks, 2 Pack, 160 Numbered Pages, 100gsm",
+   "new": "A6 Pocket Notebooks, 2 Pack, 160 Numbered Pages, 100 gsm, Tabs",
+   "slug": "rettacy-pocket-journal-notebook-2-pack-160-numbered-lined-pages"
+  },
+  "840": {
+   "old": "ZZTX Pocket Notebook, 3.5 x 5.5 in, 192 Ruled Pages, Black PU",
+   "new": "Pocket Notebook, 3.5 x 5.5 in, Hardcover, 192 Ruled Pages, 100 gsm",
+   "slug": "zztx-small-pocket-notebook-3-5x5-5"
+  },
+  "856": {
+   "old": "Mindfulness & Wellness Journal, 90 Days of Guided Reflection",
+   "new": "90-Day Guided Wellness Journal, Daily Mood Tracker and Gratitude",
+   "slug": "mindfulness-wellness-journal-90-days-of-guided-reflection"
+  },
+  "865": {
+   "old": "My Bible Study Journal, 3-Month Guided, 110 Pages, 8.5 x 11",
+   "new": "3-Month Bible Study Journal, Daily Prompts, 8.5 x 11 in, 110 Pages",
+   "slug": "my-bible-study-journal-3-month-guided-journal-first-light-books"
+  },
+  "876": {
+   "old": "WANDERINGS Regular Size Travelers Notebook, Oat, 4.5 x 8.5 in",
+   "new": "Leather Travelers Notebook, 4.5 x 8.5 in, 3 Booklets, Oat, WANDERINGS",
+   "slug": "wanderings-regular-size-travelers-notebook-with-pockets-4-5x8-5"
+  },
+  "899": {
+   "old": "AT-A-GLANCE 2027 Monthly Planner, 13-Month Jan-Jan, 9 x 11, Recycled",
+   "new": "2027 Monthly Planner, 13 Months, 9 x 11 in, Tabs, AT-A-GLANCE Recycled",
+   "slug": "at-a-glance-2027-planner-monthly-13-month-jan-jan-9x11-recycled-black"
+  },
+  "909": {
+   "old": "Field Notes Pitch Black Memo Books, 3 Pack, Dot-Graph, 48 Pages",
+   "new": "Pocket Memo Books, 3 Pack, Dot-Graph, 3.5 x 5.5 in, Field Notes",
+   "slug": "field-notes-3-pack-pitch-black-memo-books-dot-graph"
+  },
+  "918": {
+   "old": "Steadfast and Sustained Church Notes Journal, Spiral, 148 Pages",
+   "new": "A5 Church Notes Journal, Spiral Hardcover, 148 Pages, 70 Sermons",
+   "slug": "steadfast-and-sustained-church-notes-journal-spiral-148"
+  },
+  "922": {
+   "old": "Church Notes Journal with Pen, A5, 240 Pages, Gold Cross",
+   "new": "A5 Church Notes Journal with Pen, 240 Pages, Ribbon, Gold Cross",
+   "slug": "church-notes-journal-with-pen-gift-box-a5-sermon-notes-notebook"
+  },
+  "969": {
+   "old": "Buluer Blank Recipe Book, 144 Pages, 8.5 x 5.5 in, Hardcover",
+   "new": "Hardcover Blank Recipe Book, 8.5 x 5.5 in, 144 Pages, Index, Olive",
+   "slug": "buluer-blank-recipe-book-144-pages-8-5-x-5-5-in-hardcover"
+  },
+  "1040": {
+   "old": "Blood Pressure Log Book, 5.8 x 8.5 Inch, Rose Leaf Cover",
+   "new": "Blood Pressure Log Book, 5.8 x 8.5 in, 4 Entries a Day, Weekly Pages",
+   "slug": "blood-pressure-log-book-5-8-x-8-5-inch-rose-leaf-cover"
+  },
+  "1061": {
+   "old": "Appointment Book 2027, 30-Minute Slots, 8.5 x 11 in, Green",
+   "new": "2027 Appointment Book, 30-Minute Slots, 8.5 x 11 in, Saturday Hours",
+   "slug": "appointment-book-2027-30-minute-interval-hourly-planner-8-5-x11"
+  },
+  "1089": {
+   "old": "Floral Teacher Planner Jul. 2026 to Jun. 2027, 8.3\" x 11\"",
+   "new": "2026-2027 Teacher Planner, 8.3 x 11 in, Twin-Wire, Graph Page, Floral",
+   "slug": "floral-teacher-planner-jul-2026-to-jun-2027-8-3-x-11"
+  },
+  "1094": {
+   "old": "Teachers Change The World Undated Planner, Blush Pink Stripe",
+   "new": "Undated Teacher Planner, 12 Months, 52 Weeks, Blush Pink Stripe",
+   "slug": "teachers-change-the-world-undated-planner-blush-pink-stripe"
+  },
+  "1101": {
+   "old": "Homeschool Planner Aug. 2026 to Jul. 2027, Pretty Flowers",
+   "new": "2026-2027 Homeschool Planner, Weekly and Monthly, Record Book, Floral",
+   "slug": "homeschool-planner-aug-2026-to-jul-2027-pretty-flowers"
+  },
+  "1107": {
+   "old": "Substitute Teacher Emergency Binder Workbook, 2026-2027 Sub Plans",
+   "new": "2026-2027 Substitute Teacher Binder Workbook, Sub Plans, Daily Reports",
+   "slug": "substitute-teacher-emergency-binder-workbook-2026-2027"
+  },
+  "1146": {
+   "old": "Bullet journal stencils, 18 PET pieces with Christmas designs",
+   "new": "Bullet Journal Stencils, 18 Pieces, 5.1 x 7.9 in, Reusable, Christmas",
+   "slug": "bullet-journal-stencils-18pcs-planner-stencil-reusable-set"
+  },
+  "1161": {
+   "old": "Reading Journal and Simple Book Log with Quotes and Reviews",
+   "new": "Reading Journal, Book Log with Quotes, Reviews and Reflections",
+   "slug": "reading-journal-a-simple-book-log-for-book-lovers"
+  },
+  "1168": {
+   "old": "Household Management Planner: Daily Organizer, Chore Chart, Meal Prep",
+   "new": "Daily Household Planner, Chore Chart, Cleaning Schedule, Meal Prep",
+   "slug": "household-management-planner-daily-organizer-chore-chart"
+  },
+  "1212": {
+   "old": "Hardcover Blank Recipe Book, 7 x 10 in, 120 Recipes, 15 Dividers",
+   "new": "Hardcover Blank Recipe Book, 7 x 10 in, 120 Recipes, 15 Dividers",
+   "slug": "hardcover-blank-recipe-book-7-x-10-in-120-recipes-15"
+  },
+  "1228": {
+   "old": "Braveriky Boho Wedding Planner Book, 8 x 10.8 in, 5 Pockets",
+   "new": "Spiral Wedding Planner, 8 x 10.8 in, 5 Tabs, 5 Pockets, Boho",
+   "slug": "braveriky-boho-wedding-planner-book-8-x-10-8-in-5-pockets"
+  },
+  "1341": {
+   "old": "Strathmore 400 Series Hardbound Sketch Journal, 8.5 x 11.5 in",
+   "new": "Hardbound Sketch Journal, 8.5 x 11.5 in, 60 lb Paper, Strathmore 400",
+   "slug": "strathmore-297-12-400-series-hardbound-art-journal-sketch-8-5x11"
+  },
+  "1368": {
+   "old": "LEUCHTTURM1917 A5 Medium Plain Notebook, 251 Numbered Pages",
+   "new": "A5 Plain Hardcover Notebook, 251 Numbered Pages, LEUCHTTURM1917",
+   "slug": "leuchtturm1917-hardcover-notebook-medium-a5-black-plain"
+  },
+  "1422": {
+   "old": "Top Flight Sewn Composition Books, Wide Ruled, 100 Sheets, 2-Pack",
+   "new": "Composition Books, Wide Ruled, 100 Sheets, Sewn, 2 Pack, Top Flight",
+   "slug": "top-flight-sewn-composition-books-wide-ruled-100-sheets-2"
+  },
+  "1436": {
+   "old": "Undated Salon Appointment Book, 6 x 11.5 in, 200 Pages",
+   "new": "Undated Salon Appointment Book, 15-Minute Slots, 6 x 11.5 in",
+   "slug": "appointment-book-daily-hourly-twin-wire"
+  },
+  "1439": {
+   "old": "Undated Salon Appointment Book, 7.8 x 11.5 in, 4 Column",
+   "new": "Undated Appointment Book, 4 Column, 15-Minute Slots, 7.8 x 11.5 in",
+   "slug": "appointment-book-undated-salon-7-8-x-11-5"
+  },
+  "1477": {
+   "old": "Blue Sky 2027 Enterprise Appointment Planner, 15-Minute Slots",
+   "new": "2027 Appointment Planner, Weekly, 15-Minute Slots, Tabs, Blue Sky",
+   "slug": "blue-sky-2027-weekly-monthly-appointment-planner-8-5x11-enterprise"
+  },
+  "1521": {
+   "old": "Lamare Meeting Notebook, 100+ Meetings, Hardcover",
+   "new": "Hardcover Meeting Notebook, 100+ Meetings, Two-Page Spreads, Lamare",
+   "slug": "lamare-meeting-notebook-for-work-organization"
+  },
+  "1602": {
+   "old": "ENOMY A6 Money Saving Binder, 100 Numbered Envelopes, Black",
+   "new": "A6 Money Saving Binder, 100 Numbered Envelopes, PU Leather, Black",
+   "slug": "enomy-a6-money-saving-binder-100-numbered-envelopes-black"
+  },
+  "1617": {
+   "old": "RILIHO Genuine Leather Journal, 260 Pages, 5x7.1 Inches",
+   "new": "Leather Journal, 5 x 7.1 in, 260 Kraft Pages, Hand-Stitched, Brown",
+   "slug": "riliho-leather-journal-notebook-genuine-leather-260-pages-5x7-1-inches"
+  },
+  "1640": {
+   "old": "Clever Fox Budget Planner Mint Green, 5.8 x 8.3 Bill Tracker",
+   "new": "Undated Budget Planner, 5.8 x 8.3 in, Hardcover, 12 Months, Clever Fox",
+   "slug": "clever-fox-budget-planner-monthly-bill-tracker-book-5-8x8-3-mint-green"
+  }
+ }
+}
