@@ -90,13 +90,6 @@
 "redirect": 8663,
 "slug": "skyline-undated-hourly-planner-a5-5-8-x-8-3-in-lavender"
 },
-"10329": {
-"asin": "B0GZKJ81Q1",
-"cat": "desk-calendars",
-"day": "2026-12-10",
-"redirect": 8664,
-"slug": "brownline-2027-monthly-desk-pad-calendar-22-x-17-in-12-months"
-},
 "10421": {
 "asin": "B0HDSN62RW",
 "cat": "page-a-day-calendars",
@@ -132,6 +125,13 @@
 "redirect": 8428,
 "slug": "mupater-5-ft-lighted-countdown-sign-125-leds-remote"
 },
+"1080": {
+"asin": "B0B4K7HV9B",
+"cat": "lined-journals",
+"day": "2026-12-11",
+"redirect": 9651,
+"slug": "lined-journal-notebook-b5-304-numbered-pages-blue-softcover"
+},
 "1084": {
 "asin": "B0CZKP6SL9",
 "cat": "lined-journals",
@@ -145,6 +145,13 @@
 "day": "before 2026-12-07",
 "redirect": 2487,
 "slug": "pinecone-teacher-planner-jul-2026-to-jun-2027-8-5-x-11"
+},
+"1086": {
+"asin": "B08YJ1NY98",
+"cat": "teacher-planners",
+"day": "2026-12-11",
+"redirect": 9652,
+"slug": "oil-painting-teacher-planner-jul-2026-to-jun-2027-8-3-x-11"
 },
 "109": {
 "asin": "B09QT1MH95",
@@ -167,12 +174,26 @@
 "redirect": 6376,
 "slug": "homeschool-planner-for-one-kid-undated-26-weeks-8-5-x-11"
 },
+"11195": {
+"asin": "B0F3X2RZSD",
+"cat": "gifts-for-teens",
+"day": "2026-12-11",
+"redirect": 9728,
+"slug": "stickflip-electronic-flip-challenge-game-10-games-ages-8"
+},
 "11241": {
 "asin": "B0FH58456V",
 "cat": "white-elephant-gifts",
 "day": "2026-12-09",
 "redirect": 8429,
 "slug": "sageme-towel-warmer-bucket-21l-timer-3-temperature-levels"
+},
+"11346": {
+"asin": "B0G5955NVY",
+"cat": "teacher-gifts",
+"day": "2026-12-11",
+"redirect": 9729,
+"slug": "teacher-iced-coffee-sleeves-8-patterns-neoprene-fits-22-24-oz-cups"
 },
 "1140": {
 "asin": "B07FPJ2PCX",
@@ -222,6 +243,13 @@
 "day": "before 2026-12-07",
 "redirect": 7303,
 "slug": "dacono-pastel-highlighters-12-pack-chisel-tip-bible-set"
+},
+"124": {
+"asin": "B0DSC1QKN3",
+"cat": "academic-planners",
+"day": "2026-12-11",
+"redirect": 9647,
+"slug": "2026-2027-student-planner-with-monthly-and-weekly-pages"
 },
 "1278": {
 "asin": "B0BCWLYBS9",
@@ -286,6 +314,13 @@
 "redirect": 6130,
 "slug": "2027-2028-wall-calendar-18-month-monthly-calendar-jan-2027-jun-2028"
 },
+"1403": {
+"asin": "B0GVJC8FZY",
+"cat": "wall-calendars",
+"day": "2026-12-11",
+"redirect": 9653,
+"slug": "blue-sky-2027-monthly-wall-calendar-11x8-75-lindley"
+},
 "143": {
 "asin": "B0HBZM21Z3",
 "cat": "hardcover-bullet-journals",
@@ -299,6 +334,20 @@
 "day": "before 2026-12-07",
 "redirect": 2482,
 "slug": "cloth-paper-2027-dated-weekly-horizontal-planner-inserts"
+},
+"1435": {
+"asin": "B0G7ZN2HBC",
+"cat": "planner-inserts-and-refills",
+"day": "2026-12-11",
+"redirect": 9654,
+"slug": "2026-2027-weekly-monthly-planner-refill-6-hole-3-8x6-8"
+},
+"1458": {
+"asin": "B0HJ8BGST2",
+"cat": "page-a-day-calendars",
+"day": "2026-12-11",
+"redirect": 9655,
+"slug": "2027-3d-earth-desk-calendar-365-day-tear-off"
 },
 "1598": {
 "asin": "B0GXS3HGXF",
@@ -398,6 +447,13 @@
 "redirect": 6516,
 "slug": "post-it-cat330-pop-up-note-dispenser-cat-shape-3-x-3-white"
 },
+"194": {
+"asin": "B0FJPM8L2V",
+"cat": "daily-planners",
+"day": "2026-12-11",
+"redirect": 9648,
+"slug": "day-designer-2026-2027-daily-academic-planner-azure"
+},
 "197": {
 "asin": "B0DJN9Q7C3",
 "cat": "weekly-planners",
@@ -425,6 +481,13 @@
 "day": "2026-12-09",
 "redirect": 8277,
 "slug": "stabilo-boss-original-pastel-pack-of-10"
+},
+"2113": {
+"asin": "B0HGTVHXZ5",
+"cat": "planner-inserts-and-refills",
+"day": "2026-12-11",
+"redirect": 9656,
+"slug": "filofax-2027-week-to-view-refill-personal-pink-unruled"
 },
 "2176": {
 "asin": "B0DJBKR5ZF",
@@ -468,13 +531,6 @@
 "redirect": 8280,
 "slug": "mudpuppy-pawsome-locked-diary-for-kids"
 },
-"2499": {
-"asin": "B07Z2S4SR9",
-"cat": "planner-inserts-and-refills",
-"day": "before 2026-12-07",
-"redirect": 6121,
-"slug": "wanderings-undated-monthly-weekly-planner-inserts-for-a5-6-ring-binder"
-},
 "2568": {
 "asin": "B0B5CBZQ4X",
 "cat": "fitness-and-wellness-journals",
@@ -502,6 +558,13 @@
 "day": "before 2026-12-07",
 "redirect": 6120,
 "slug": "large-desk-pad-calendar-2027-2028-22x17-18-month"
+},
+"2725": {
+"asin": "B0DR9J5183",
+"cat": "decorative-paper",
+"day": "2026-12-11",
+"redirect": 9657,
+"slug": "neutral-cardstock-pack-8-5-x-11-in-5-colors-100-sheets-65lb"
 },
 "275": {
 "asin": "B0GNCW1B3R",
@@ -537,6 +600,13 @@
 "day": "before 2026-12-07",
 "redirect": 6118,
 "slug": "plastic-journal-stencil-ruler-set-3-flexible-geometric-templates"
+},
+"292": {
+"asin": "B0GTYHXCVM",
+"cat": "wall-calendars",
+"day": "2026-12-11",
+"redirect": 9649,
+"slug": "boho-24x36-academic-wall-calendar-2026-2027-school-year-planner"
 },
 "2962": {
 "asin": "B07HK7RNMQ",
@@ -587,6 +657,13 @@
 "redirect": 6433,
 "slug": "yubbaex-nature-washi-tape-36-rolls-plant-prints-15-mm"
 },
+"3240": {
+"asin": "B07KGJYJB9",
+"cat": "wedding-and-event-planners",
+"day": "2026-12-11",
+"redirect": 9658,
+"slug": "wedding-planning-binder-organizer-white"
+},
 "3321": {
 "asin": "B0HCMP2M98",
 "cat": "book-lover-advent-calendars",
@@ -615,12 +692,26 @@
 "redirect": 7306,
 "slug": "stickers-advent-calendar-24-versatile-sheets-for-planners-scrapbooks"
 },
-"3364": {
-"asin": "B0H8SNPQYB",
+"3337": {
+"asin": "B0H6RFL4Y8",
+"cat": "stationery-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9659,
+"slug": "advent-calendar-2026-for-girls-24-day-christmas-countdown-diy-journal-kit-stationery-set-scrapbook-supplies-with-notebooks-pens-stickers-arts-crafts-kit-christmas-gift-for-tween-teen-girls"
+},
+"3380": {
+"asin": "B07FD13148",
 "cat": "boxed-christmas-cards",
-"day": "before 2026-12-07",
-"redirect": 6155,
-"slug": "geeory-boxed-christmas-cards-5x7-inch-baubles-fir-24-with-envelopes-merry-christmas-24-cards-set-5-x-7-folded-themed-holiday-card-value-pack-gummed-envelopes-with-gold-finish-seals"
+"day": "2026-12-11",
+"redirect": 9660,
+"slug": "papyrus-boxed-christmas-cards-with-envelopes-peace-of-the-season-holiday-tree-14-count"
+},
+"3382": {
+"asin": "B07T1N5SPS",
+"cat": "boxed-christmas-cards",
+"day": "2026-12-11",
+"redirect": 9661,
+"slug": "hallmark-image-arts-boxed-christmas-cards-assortment-classic-grinch-4-designs-24-christmas-cards-with-envelopes"
 },
 "3390": {
 "asin": "B0DCBX6RQH",
@@ -671,6 +762,13 @@
 "redirect": 8287,
 "slug": "rubypop-flower-bouquet-block-advent-calendar-24-days-no-vase"
 },
+"3681": {
+"asin": "B0CX7FDWCC",
+"cat": "chocolate-and-candy-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9662,
+"slug": "lindt-teddy-chocolate-advent-calendar-24-days-4-5-oz"
+},
 "3683": {
 "asin": "B0GVPC8VB2",
 "cat": "beauty-advent-calendars",
@@ -706,12 +804,26 @@
 "redirect": 8288,
 "slug": "afflano-2026-makeup-advent-calendar-24-days-for-teens"
 },
+"3739": {
+"asin": "B0GY9TZ3Z6",
+"cat": "beauty-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9663,
+"slug": "peanuts-snoopy-2026-beauty-advent-calendar-24-days"
+},
 "3747": {
 "asin": "B0H9T3V49G",
 "cat": "beauty-advent-calendars",
 "day": "2026-12-10",
 "redirect": 8633,
 "slug": "24-day-skincare-advent-calendar-2026-lavender-spa-box"
+},
+"3756": {
+"asin": "B0DL3MXXQQ",
+"cat": "beauty-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9664,
+"slug": "ulta-beauty-joybright-12-days-of-beauty-advent-calendar"
 },
 "3775": {
 "asin": "B0D4C7P22T",
@@ -727,12 +839,12 @@
 "redirect": 8289,
 "slug": "ready-reindeer-chocolate-advent-calendar-24-milk-chocolates"
 },
-"3790": {
-"asin": "B0D6122XYW",
-"cat": "chocolate-and-candy-advent-calendars",
-"day": "before 2026-12-07",
-"redirect": 6438,
-"slug": "toblerone-tiny-assorted-chocolate-bars-holiday-advent-calendar-24-days"
+"3793": {
+"asin": "B003F30R3E",
+"cat": "paper-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9665,
+"slug": "woodland-holiday-advent-calendar-24-windows-11-x-14-in"
 },
 "3794": {
 "asin": "B08RCVSL51",
@@ -747,13 +859,6 @@
 "day": "before 2026-12-07",
 "redirect": 6417,
 "slug": "taylors-of-harrogate-tea-advent-calendar-2026-48-bags"
-},
-"3801": {
-"asin": "B08GKYQLCC",
-"cat": "tea-and-coffee-advent-calendars",
-"day": "2026-12-09",
-"redirect": 8291,
-"slug": "clipper-organic-tea-advent-calendar-12-flavors-24-bags"
 },
 "3805": {
 "asin": "B0GX65N2X1",
@@ -776,6 +881,13 @@
 "redirect": 6102,
 "slug": "sour-patch-kids-advent-calendar-24-days-48-wrapped-pieces"
 },
+"3840": {
+"asin": "B0C6B4XVQX",
+"cat": "tea-and-coffee-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9666,
+"slug": "christmas-coffee-advent-calendar-2026-24-full-pot-bags"
+},
 "3841": {
 "asin": "B0HFRGXLRQ",
 "cat": "food-advent-calendars",
@@ -796,6 +908,13 @@
 "day": "before 2026-12-07",
 "redirect": 7313,
 "slug": "coffee-advent-calendar-2026-24-instant-coffee-flavours"
+},
+"3850": {
+"asin": "B0DJ1W22X1",
+"cat": "food-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9667,
+"slug": "man-crates-meat-stick-advent-calendar-12-days-2026"
 },
 "3852": {
 "asin": "B09D3Y61MB",
@@ -818,12 +937,12 @@
 "redirect": 6101,
 "slug": "man-crates-2026-meat-advent-calendar-25-meat-sticks"
 },
-"3863": {
-"asin": "B0DMFRXMC1",
-"cat": "chocolate-and-candy-advent-calendars",
-"day": "2026-12-09",
-"redirect": 8293,
-"slug": "24-day-assorted-chocolate-advent-calendar"
+"3862": {
+"asin": "B08MSWV554",
+"cat": "tea-and-coffee-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9668,
+"slug": "coffee-junkie-single-serve-pod-advent-calendar-24-days"
 },
 "3874": {
 "asin": "B0DHB3PYCN",
@@ -845,6 +964,13 @@
 "day": "2026-12-10",
 "redirect": 8634,
 "slug": "book-advent-calendar-2026-24-mini-books-usa-250th"
+},
+"3888": {
+"asin": "B07Z8484PV",
+"cat": "tea-and-coffee-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9669,
+"slug": "nespresso-coffee-advent-calendar-2026-24-original-pods"
 },
 "3890": {
 "asin": "B0B5QZHGJB",
@@ -881,6 +1007,13 @@
 "redirect": 6179,
 "slug": "trouvaile-jewelry-advent-calendar-2026-37-pieces"
 },
+"3992": {
+"asin": "B0HH9JPK7D",
+"cat": "jewelry-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9670,
+"slug": "jewelry-advent-calendar-2026-24-days-for-women"
+},
 "3997": {
 "asin": "B0GXB9MGYS",
 "cat": "jewelry-advent-calendars",
@@ -894,6 +1027,13 @@
 "day": "2026-12-09",
 "redirect": 8295,
 "slug": "zjtape-jewelry-advent-calendar-2026-24-days"
+},
+"4005": {
+"asin": "B0FHH4WKZS",
+"cat": "nativity-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9671,
+"slug": "watersay-felt-nativity-advent-calendar-24-pockets"
 },
 "4006": {
 "asin": "B0FHKZRKM5",
@@ -951,19 +1091,19 @@
 "redirect": 7258,
 "slug": "movinpe-gadget-advent-calendar-2026-24-days-blind-box"
 },
-"4072": {
-"asin": "B009DJ7U0W",
-"cat": "fabric-advent-calendars",
-"day": "2026-12-09",
-"redirect": 8301,
-"slug": "personalized-christmas-tree-advent-calendar-24-ornaments"
-},
 "4074": {
 "asin": "B08D3G1N2W",
 "cat": "jewelry-advent-calendars",
 "day": "2026-12-09",
 "redirect": 8302,
 "slug": "naler-jewelry-advent-calendar-2026-purple-diy-kit-22-charms"
+},
+"4075": {
+"asin": "B0DNRTHCKX",
+"cat": "character-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9672,
+"slug": "funko-bitty-pop-disney-princess-advent-calendar-24-figures"
 },
 "4079": {
 "asin": "B0G36FP5NS",
@@ -1000,6 +1140,13 @@
 "redirect": 6087,
 "slug": "funko-bitty-pop-hello-kitty-advent-calendar-24-figures"
 },
+"4094": {
+"asin": "B0GY8VCG6R",
+"cat": "character-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9673,
+"slug": "marvel-avengers-advent-calendar-2026-24-days-of-accessories"
+},
 "4095": {
 "asin": "B0HF3QNYP2",
 "cat": "beauty-advent-calendars",
@@ -1013,6 +1160,13 @@
 "day": "before 2026-12-07",
 "redirect": 6168,
 "slug": "funko-pocket-pop-nba-advent-calendar-13-mini-figures"
+},
+"4102": {
+"asin": "B0CLFPH5JW",
+"cat": "character-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9674,
+"slug": "stranger-things-funko-pocket-pop-advent-calendar-24-days"
 },
 "4103": {
 "asin": "B0H3P2PWRH",
@@ -1077,6 +1231,13 @@
 "redirect": 6444,
 "slug": "scentorini-12-days-fragrance-advent-calendar"
 },
+"4243": {
+"asin": "B0H4QF9GQC",
+"cat": "beauty-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9675,
+"slug": "lavender-spa-advent-calendar-2026-24-days-for-women"
+},
 "4254": {
 "asin": "B0HBVGBYWT",
 "cat": "beauty-advent-calendars",
@@ -1084,12 +1245,19 @@
 "redirect": 7260,
 "slug": "skincare-spa-advent-calendar-2026-24-numbered-boxes"
 },
-"4279": {
-"asin": "B0GZNLSKXL",
+"4262": {
+"asin": "B0H5W753Q3",
+"cat": "beauty-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9676,
+"slug": "skincare-advent-calendar-2026-24-days-of-bath"
+},
+"4271": {
+"asin": "B0F1XKHZGP",
 "cat": "fidget-toy-advent-calendars",
-"day": "before 2026-12-07",
-"redirect": 6080,
-"slug": "2026-advent-calendar-24-days-of-3d-printed-fidget-toys"
+"day": "2026-12-11",
+"redirect": 9677,
+"slug": "vending-machine-advent-calendar-2026-24-egg-3d-animals"
 },
 "4286": {
 "asin": null,
@@ -1119,12 +1287,12 @@
 "redirect": 6425,
 "slug": "letter-size-discbound-lined-refill-500-sheets-100-gsm"
 },
-"4300": {
-"asin": "B0FRXPJBXZ",
+"4303": {
+"asin": "B0HKHYTT1Q",
 "cat": "fidget-toy-advent-calendars",
-"day": "2026-12-09",
-"redirect": 8305,
-"slug": "fidget-toy-advent-calendar-2026-24-daily-toys"
+"day": "2026-12-11",
+"redirect": 9678,
+"slug": "3d-printed-fidget-advent-calendar-2026-24-pack"
 },
 "4309": {
 "asin": "B0H6J66CVY",
@@ -1154,20 +1322,6 @@
 "redirect": 6410,
 "slug": "fillable-advent-calendar-box-set-24-boxes-13-4-x-12-in"
 },
-"4370": {
-"asin": "B00VGSMS82",
-"cat": "paper-advent-calendars",
-"day": "2026-12-09",
-"redirect": 8308,
-"slug": "spirit-of-christmas-advent-calendar-11-3-4-x-8-1-4-in"
-},
-"4377": {
-"asin": "B07BFJ1CVP",
-"cat": "paper-advent-calendars",
-"day": "2026-12-10",
-"redirect": 8636,
-"slug": "santas-rail-stop-paper-advent-calendar-14-x-11-in"
-},
 "4378": {
 "asin": "B08RCXCPL7",
 "cat": "paper-advent-calendars",
@@ -1175,12 +1329,33 @@
 "redirect": 7261,
 "slug": "winterfest-paper-advent-calendar-11-x-14-in"
 },
+"441": {
+"asin": "B0C1B4QWHH",
+"cat": "one-page-per-day-planners",
+"day": "2026-12-11",
+"redirect": 9650,
+"slug": "daily-planner-2027-one-page-per-day-5-8-x-8-4"
+},
+"4410": {
+"asin": "B07WGQZP3P",
+"cat": "paper-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9679,
+"slug": "santas-sleigh-paper-advent-calendar-11-x-14-in"
+},
 "4417": {
 "asin": "B0DJPY6GWT",
 "cat": "sock-advent-calendars",
 "day": "before 2026-12-07",
 "redirect": 7326,
 "slug": "super-mario-12-days-of-socks-advent-box-12-pairs"
+},
+"4424": {
+"asin": "B0GX7LQNYJ",
+"cat": "sock-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9680,
+"slug": "get-trend-pokemon-sock-advent-calendar-2026-24-pairs"
 },
 "4427": {
 "asin": "B0F9HN9NC7",
@@ -1216,6 +1391,20 @@
 "day": "2026-12-09",
 "redirect": 8312,
 "slug": "south-park-socks-advent-calendar-2026-24-pairs-us-7-12"
+},
+"4445": {
+"asin": "B0DQVBHHC2",
+"cat": "sock-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9681,
+"slug": "marvel-socks-advent-calendar-2026-24-pairs-size-8-12"
+},
+"4447": {
+"asin": "B0CKZ417H3",
+"cat": "sock-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9682,
+"slug": "christmas-sock-advent-calendar-2026-24-pairs-fluffy-socks"
 },
 "4448": {
 "asin": "B0FJFL679H",
@@ -1259,6 +1448,13 @@
 "redirect": 8314,
 "slug": "crystal-advent-calendar-2026-14-polished-and-7-raw-stones"
 },
+"4479": {
+"asin": "B0HHKLK1F9",
+"cat": "crystal-and-gemstone-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9683,
+"slug": "crystal-advent-calendar-2026-24-gemstones-and-necklace"
+},
 "4490": {
 "asin": "B0FLDG1F35",
 "cat": "crystal-and-gemstone-advent-calendars",
@@ -1287,6 +1483,13 @@
 "redirect": 8316,
 "slug": "classic-car-advent-calendar-2026-24-die-cast-vehicles"
 },
+"4537": {
+"asin": "B0FHHDPW9W",
+"cat": "toy-car-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9684,
+"slug": "toddler-car-advent-calendar-2026-24-die-cast-cars"
+},
 "4548": {
 "asin": "B0HL6M41R5",
 "cat": "toy-car-advent-calendars",
@@ -1300,13 +1503,6 @@
 "day": "2026-12-09",
 "redirect": 8317,
 "slug": "paw-patrol-2026-holiday-advent-calendar-24-daily-surprises"
-},
-"4552": {
-"asin": "1805856308",
-"cat": "paper-advent-calendars",
-"day": "before 2026-12-07",
-"redirect": 7333,
-"slug": "disney-storybook-collection-advent-calendar-24-books"
 },
 "4555": {
 "asin": "B0HHY5LCXD",
@@ -1322,12 +1518,26 @@
 "redirect": 8318,
 "slug": "disney-animation-2027-wall-calendar"
 },
+"4587": {
+"asin": "B07218B46X",
+"cat": "nativity-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9685,
+"slug": "bethlehem-nativity-free-standing-advent-calendar-with-nativity-story"
+},
 "4605": {
 "asin": "B0HB4GYHK1",
 "cat": "nativity-advent-calendars",
 "day": "2026-12-09",
 "redirect": 8319,
 "slug": "marspark-christian-advent-calendar-2026-25-scripture-cards"
+},
+"4613": {
+"asin": "B0HPK936WQ",
+"cat": "building-block-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9686,
+"slug": "nativity-story-building-block-advent-calendar-24-days-star"
 },
 "4636": {
 "asin": "B0HPKCB96F",
@@ -1356,6 +1566,34 @@
 "day": "before 2026-12-07",
 "redirect": 7335,
 "slug": "man-crates-houseguys-hot-sauce-advent-calendar-24"
+},
+"4684": {
+"asin": "B0H343F5RD",
+"cat": "beauty-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9687,
+"slug": "catrice-house-of-gold-advent-calendar-24-days"
+},
+"4707": {
+"asin": "B08BHP1P33",
+"cat": "character-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9688,
+"slug": "harry-potter-advent-calendar-2026-24-stationery-surprises"
+},
+"4708": {
+"asin": "B0BNY4XFLP",
+"cat": "sock-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9689,
+"slug": "harry-potter-15-days-of-socks-advent-calendar-15-pairs"
+},
+"4710": {
+"asin": "B08YQXT3P9",
+"cat": "sock-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9690,
+"slug": "harry-potter-houses-12-days-of-socks-advent-gift-box"
 },
 "4713": {
 "asin": "B0DH8KK8NW",
@@ -1392,12 +1630,19 @@
 "redirect": 7337,
 "slug": "funko-pop-harry-potter-advent-calendar-24-figures"
 },
-"4749": {
-"asin": "B0GC94BS98",
+"4753": {
+"asin": "B0H86F8ZPQ",
+"cat": "toy-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9691,
+"slug": "princess-advent-calendar-2026-12-dolls-and-24-dresses"
+},
+"4764": {
+"asin": "B09D764GC9",
 "cat": "character-advent-calendars",
-"day": "before 2026-12-07",
-"redirect": 6068,
-"slug": "american-girl-snowy-surprises-advent-calendar-2026-24-days"
+"day": "2026-12-11",
+"redirect": 9692,
+"slug": "elf-doll-advent-calendar-24-days-of-accessories"
 },
 "4771": {
 "asin": "B0HFMW16V2",
@@ -1419,6 +1664,13 @@
 "day": "before 2026-12-07",
 "redirect": 6067,
 "slug": "thoughts-of-dog-2026-day-to-day-calendar"
+},
+"4814": {
+"asin": "B0H6PHBZV4",
+"cat": "tool-and-hobby-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9693,
+"slug": "bosch-advent-calendar-2026-44-piece-diy-tool-set"
 },
 "4815": {
 "asin": "B0FPXCFS7Y",
@@ -1567,6 +1819,20 @@
 "redirect": 2463,
 "slug": "christmas-mochi-squishy-advent-calendar-2026-24-days"
 },
+"4964": {
+"asin": "B0HD44JB56",
+"cat": "beauty-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9694,
+"slug": "opi-x-m-m-s-nail-lacquer-holiday-advent-calendar-2026-12pc"
+},
+"4969": {
+"asin": "B0F2VSW27G",
+"cat": "jewelry-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9695,
+"slug": "get-trend-hello-kitty-sanrio-advent-calendar-2026-with-charm-bracelet"
+},
 "4979": {
 "asin": "B0HGLL2B8Y",
 "cat": "craft-and-science-advent-calendars",
@@ -1574,12 +1840,26 @@
 "redirect": 6933,
 "slug": "kylie-and-the-machine-sewing-advent-calendar-2026-65-labels"
 },
+"4983": {
+"asin": "B0HHC5ZCW2",
+"cat": "chocolate-and-candy-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9696,
+"slug": "peanuts-x-sugarfina-snoopy-s-house-candy-advent-calendar"
+},
 "4984": {
 "asin": "B07DWBBQLM",
 "cat": "chocolate-and-candy-advent-calendars",
 "day": "before 2026-12-07",
 "redirect": 6162,
 "slug": "hotel-chocolat-truffles-for-two-advent-calendar-2026"
+},
+"4988": {
+"asin": "B0FZBRMLKY",
+"cat": "puzzle-and-game-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9697,
+"slug": "ravensburger-mystery-advent-calendar-2026-24-escape-puzzles"
 },
 "4991": {
 "asin": "B098V1PTG9",
@@ -1602,6 +1882,13 @@
 "redirect": 7339,
 "slug": "national-geographic-2026-gemstone-advent-calendar-with-24-real-gems"
 },
+"5012": {
+"asin": "B0FL18NZTZ",
+"cat": "tea-and-coffee-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9698,
+"slug": "tea-forte-winter-chalet-tea-advent-calendar-with-12-pyramid-infusers"
+},
 "5020": {
 "asin": "B0HJVVQGX8",
 "cat": "beauty-advent-calendars",
@@ -1609,12 +1896,26 @@
 "redirect": 6054,
 "slug": "l-occitane-prestige-24-day-advent-calendar-luxury-skincare-gift-set"
 },
+"5033": {
+"asin": "B0DH3T9ZKD",
+"cat": "pet-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9699,
+"slug": "dog-advent-calendar-with-treats-and-toys-winterwonderland"
+},
 "5045": {
 "asin": "B0HDB96NDC",
 "cat": "pet-advent-calendars",
 "day": "before 2026-12-07",
 "redirect": 6161,
 "slug": "ansee-dog-advent-calendar-2026-with-24-christmas-dog-gifts"
+},
+"5047": {
+"asin": "B0FW7HZGRJ",
+"cat": "pet-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9700,
+"slug": "wufers-singing-snow-globe-dog-advent-calendar-with-24-dog-cookies"
 },
 "5054": {
 "asin": "B0FH9YXGCN",
@@ -1636,13 +1937,6 @@
 "day": "before 2026-12-07",
 "redirect": 6160,
 "slug": "24-days-of-christmas-dog-2026-advent-calendar-with-bone-shaped-treats"
-},
-"5063": {
-"asin": "B0HHSH84N4",
-"cat": "pet-advent-calendars",
-"day": "before 2026-12-07",
-"redirect": 6177,
-"slug": "nocciola-christmas-cat-toys-advent-calendar-2026-with-24-days"
 },
 "5065": {
 "asin": "B09HL3XSWV",
@@ -1671,20 +1965,6 @@
 "day": "before 2026-12-07",
 "redirect": 6046,
 "slug": "catmas-countdown-cabin-holiday-cat-advent-calendar"
-},
-"5092": {
-"asin": "B0H73NQS6J",
-"cat": "digital-wall-calendars",
-"day": "2026-12-09",
-"redirect": 8327,
-"slug": "skyzoo-16-in-digital-calendar-meal-and-chore-planner"
-},
-"5093": {
-"asin": "B0HC62F4FT",
-"cat": "digital-wall-calendars",
-"day": "2026-12-10",
-"redirect": 8641,
-"slug": "skyzoo-14-in-digital-calendar-and-chore-chart"
 },
 "5154": {
 "asin": "B0FGCXSMBD",
@@ -1763,6 +2043,13 @@
 "redirect": 7267,
 "slug": "loftie-alarm-clock-with-sound-machine-and-night-light"
 },
+"5496": {
+"asin": "B0CLBN88HN",
+"cat": "alarm-clocks",
+"day": "2026-12-11",
+"redirect": 9701,
+"slug": "google-nest-hub-7-smart-display-with-google-assistant-chalk"
+},
 "55": {
 "asin": "B0B7K9T6S4",
 "cat": "graph-paper-journals",
@@ -1819,6 +2106,13 @@
 "redirect": 7298,
 "slug": "daily-planner-undated-a5-to-do-list-notebook-spiral"
 },
+"5705": {
+"asin": "B09XWFMXHY",
+"cat": "countdown-blocks",
+"day": "2026-12-11",
+"redirect": 9702,
+"slug": "mostrust-9999-days-countdown-timer-magnetic-model-m281"
+},
 "5748": {
 "asin": "B0GXF4R9R1",
 "cat": "book-lover-advent-calendars",
@@ -1832,6 +2126,13 @@
 "day": "before 2026-12-07",
 "redirect": 6041,
 "slug": "mens-candle-advent-calendar-2026-12-candles-12-oils"
+},
+"5762": {
+"asin": "B0H3NJS98C",
+"cat": "candle-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9703,
+"slug": "candle-advent-calendar-2026-24-days-wreath-shaped-box"
 },
 "5802": {
 "asin": "B0H88QDHGT",
@@ -1931,20 +2232,6 @@
 "redirect": 8334,
 "slug": "christmas-village-sticker-advent-calendar"
 },
-"6052": {
-"asin": "B0GVFY79M8",
-"cat": "tool-and-hobby-advent-calendars",
-"day": "before 2026-12-07",
-"redirect": 6036,
-"slug": "miniverse-make-it-mini-holiday-advent-calendar-24-days"
-},
-"6191": {
-"asin": "B0HJ5YVZW5",
-"cat": "christmas-craft-kits",
-"day": "2026-12-09",
-"redirect": 8335,
-"slug": "angolio-winter-cocoa-craft-kit-123-pieces-8-styles"
-},
 "6291": {
 "asin": "1529861608",
 "cat": "dog-calendars",
@@ -2036,6 +2323,13 @@
 "redirect": 8345,
 "slug": "stretchy-father-christmas-stocking-filler-12-cm"
 },
+"6770": {
+"asin": "B0FSKJJ1D2",
+"cat": "stocking-stuffers",
+"day": "2026-12-11",
+"redirect": 9704,
+"slug": "christmas-stationery-party-favor-set-219-pieces"
+},
 "6810": {
 "asin": null,
 "cat": "stocking-stuffers",
@@ -2056,6 +2350,13 @@
 "day": "2026-12-09",
 "redirect": 8346,
 "slug": "christmas-squishy-toys-25-pack-mochi-party-favors"
+},
+"6826": {
+"asin": "B0CC5VX66X",
+"cat": "christmas-craft-kits",
+"day": "2026-12-11",
+"redirect": 9705,
+"slug": "jtnohx-felt-christmas-ornament-sewing-kit-5-sets"
 },
 "6834": {
 "asin": "B0774X55F8",
@@ -2162,13 +2463,6 @@
 "redirect": 8648,
 "slug": "golf-advent-calendar-2026-for-men-5-balls-10-tees"
 },
-"7040": {
-"asin": "B0HBQ5R73C",
-"cat": "squishy-advent-calendars",
-"day": "before 2026-12-07",
-"redirect": 7275,
-"slug": "axolotl-squishy-advent-calendar-2026-24-glitter-axolotls"
-},
 "7041": {
 "asin": null,
 "cat": "squishy-advent-calendars",
@@ -2260,6 +2554,13 @@
 "redirect": 8355,
 "slug": "magnetic-wooden-animal-train-advent-calendar-2026-24-days"
 },
+"7213": {
+"asin": "B0HK43NKNY",
+"cat": "dice-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9706,
+"slug": "ziotl-mtg-dice-advent-calendar-24-days-of-rpg-dice"
+},
 "7229": {
 "asin": "B0H6RZY86S",
 "cat": "dinosaur-advent-calendars",
@@ -2288,12 +2589,26 @@
 "redirect": 8358,
 "slug": "puffdecolab-dinosaur-advent-calendar-2026-24-figures"
 },
+"7260": {
+"asin": "B0BRSJQNV6",
+"cat": "dinosaur-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9707,
+"slug": "mattel-jurassic-world-advent-calendar-24-days-30-pieces"
+},
 "7282": {
 "asin": "B0H61X7JKF",
 "cat": "slime-advent-calendars",
 "day": "before 2026-12-07",
 "redirect": 6940,
 "slug": "slime-advent-calendar-2026-10-scented-slimes-21-add-ins"
+},
+"7283": {
+"asin": "B0H32HQJ3H",
+"cat": "slime-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9708,
+"slug": "scented-slime-advent-calendar-2026-12-pots-24-doors"
 },
 "7415": {
 "asin": "B0DLBW8MRX",
@@ -2330,12 +2645,12 @@
 "redirect": 6470,
 "slug": "minecraft-sock-advent-calendar-12-pairs-for-ages-6-8"
 },
-"7498": {
-"asin": "B0HHL3CFSM",
-"cat": "beauty-advent-calendars",
-"day": "before 2026-12-07",
-"redirect": 6471,
-"slug": "holiday-advent-calendar"
+"7491": {
+"asin": "B0F2GK2SQV",
+"cat": "character-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9709,
+"slug": "get-trend-hello-kitty-hair-accessory-advent-calendar-2026"
 },
 "7513": {
 "asin": "B0FYJ3K779",
@@ -2350,13 +2665,6 @@
 "day": "2026-12-09",
 "redirect": 8363,
 "slug": "gamer-advent-calendar-2026-24-mystery-game-boxes"
-},
-"7565": {
-"asin": "B0CLFPG8GF",
-"cat": "character-advent-calendars",
-"day": "before 2026-12-07",
-"redirect": 6525,
-"slug": "funko-pocket-pop-disney-pixar-advent-calendar-24-days"
 },
 "7567": {
 "asin": "B0D49QB1N2",
@@ -2378,6 +2686,13 @@
 "day": "before 2026-12-07",
 "redirect": 6472,
 "slug": "schleich-horse-club-horse-club-advent-calender-2026-kids-5-99240"
+},
+"7613": {
+"asin": "B0HJV4Z87S",
+"cat": "character-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9710,
+"slug": "capybara-advent-calendar-2026-24-keychains-and-figures"
 },
 "7614": {
 "asin": "B0HPF6D9C3",
@@ -2456,12 +2771,12 @@
 "redirect": 6477,
 "slug": "micromallows-advent-calendar-2026-24-holiday-figures"
 },
-"7797": {
-"asin": "B0HHS1PBLQ",
-"cat": "puzzle-and-game-advent-calendars",
-"day": "2026-12-10",
-"redirect": 8651,
-"slug": "mystery-escape-room-advent-calendar-24-days-of-puzzles"
+"7796": {
+"asin": "B0HLVP4NQK",
+"cat": "highland-cow-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9711,
+"slug": "highland-cow-advent-calendar-2026-24-pvc-cows-1-57-in"
 },
 "7799": {
 "asin": "B0HPL7843C",
@@ -2505,6 +2820,13 @@
 "redirect": 8371,
 "slug": "beetles-wishful-eve-cat-eye-gel-advent-calendar-12-days"
 },
+"7842": {
+"asin": "B0FNDHFXDQ",
+"cat": "nail-polish-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9712,
+"slug": "gel-nail-advent-calendar-2026-24-days-37-piece-kit"
+},
 "7847": {
 "asin": "B0HLFRNFT2",
 "cat": "sewing-and-quilting-advent-calendars",
@@ -2518,6 +2840,13 @@
 "day": "2026-12-09",
 "redirect": 8372,
 "slug": "sewing-advent-calendar-24-flat-acrylic-ornaments"
+},
+"7883": {
+"asin": "B00413SG6M",
+"cat": "nativity-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9713,
+"slug": "kubla-crafts-nativity-fabric-advent-calendar"
 },
 "7885": {
 "asin": null,
@@ -2589,6 +2918,20 @@
 "redirect": 7349,
 "slug": "plusinno-fishing-advent-calendar-2026-24-lures-and-a-box"
 },
+"7967": {
+"asin": "B0FN13G7D4",
+"cat": "fishing-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9714,
+"slug": "catch-co-mystery-tackle-box-12-days-of-fishmas-35-baits"
+},
+"7968": {
+"asin": "B0FQTHVP2C",
+"cat": "fishing-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9715,
+"slug": "fishing-lure-advent-calendar-2026-24-days-for-anglers"
+},
 "7971": {
 "asin": "B0FNWHY3QV",
 "cat": "fishing-advent-calendars",
@@ -2603,12 +2946,26 @@
 "redirect": 6485,
 "slug": "fishing-advent-calendar-2026-lures-and-outdoor-edc-gear-24-days"
 },
+"7975": {
+"asin": "B0HJW8ZQ9C",
+"cat": "fishing-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9716,
+"slug": "fishing-advent-calendar-2026-24-lures-with-a-tackle-box"
+},
 "7977": {
 "asin": "B0FY2R793P",
 "cat": "fishing-advent-calendars",
 "day": "before 2026-12-07",
 "redirect": 7277,
 "slug": "fishing-tackle-kit-advent-calendar-2026-24-days-bass-and-trout"
+},
+"7978": {
+"asin": "B0FJ1KG3XQ",
+"cat": "fishing-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9717,
+"slug": "fishing-lure-advent-calendar-2026-24-days-for-adults-and-teens"
 },
 "7987": {
 "asin": "B0HBBQ2T58",
@@ -2623,13 +2980,6 @@
 "day": "before 2026-12-07",
 "redirect": 7350,
 "slug": "housolution-fishing-advent-calendar-2026-24-days-of-tools"
-},
-"7989": {
-"asin": "B0F9DTBQRC",
-"cat": "fishing-advent-calendars",
-"day": "before 2026-12-07",
-"redirect": 7351,
-"slug": "hook-eze-fishing-advent-calendar-2026-24-lures-in-a-hard-case"
 },
 "8014": {
 "asin": "B0H8NW93JN",
@@ -2686,6 +3036,13 @@
 "day": "2026-12-10",
 "redirect": 8654,
 "slug": "decspas-wood-halloween-countdown-99-days-9-4-x-6-5-x-2-in"
+},
+"8249": {
+"asin": "B0BQSTLFXH",
+"cat": "pet-advent-calendars",
+"day": "2026-12-11",
+"redirect": 9718,
+"slug": "doggone-christmas-advent-calendar-11-x-14-in-no-chocolate"
 },
 "8262": {
 "asin": "B0DG5GBTK2",
@@ -2764,6 +3121,13 @@
 "redirect": 6491,
 "slug": "vtech-alphabet-apple"
 },
+"8486": {
+"asin": "B0DR3ZFQC6",
+"cat": "hot-wheels-track-sets",
+"day": "2026-12-11",
+"redirect": 9719,
+"slug": "hot-wheels-mega-loop-garage-set-2-loops-car-and-chopper"
+},
 "8487": {
 "asin": "B0G43WNX6Q",
 "cat": "hot-wheels-track-sets",
@@ -2805,6 +3169,13 @@
 "day": "2026-12-09",
 "redirect": 8264,
 "slug": "sensory-textured-stress-balls-24-pack-0-98-inch"
+},
+"8576": {
+"asin": "B0GV6WRPRV",
+"cat": "pokemon-trading-card-tins",
+"day": "2026-12-11",
+"redirect": 9720,
+"slug": "pokemon-tcg-mega-moonlit-tin-4-booster-pack"
 },
 "8585": {
 "asin": "B0H6DTXPK1",
@@ -2897,6 +3268,13 @@
 "redirect": 7281,
 "slug": "novoglow-4-piece-mini-cologne-set-for-men-30-ml-each"
 },
+"8766": {
+"asin": "B0H42M5Z41",
+"cat": "cologne-gift-sets-for-men",
+"day": "2026-12-11",
+"redirect": 9721,
+"slug": "armani-stronger-with-you-trio-set-for-men-3-x-0-5-oz"
+},
 "8789": {
 "asin": "B0FD52FVC1",
 "cat": "cologne-gift-sets-for-men",
@@ -2945,6 +3323,13 @@
 "day": "2026-12-10",
 "redirect": 8660,
 "slug": "mud-pie-nativity-christmas-mug-15-ounce-stoneware"
+},
+"9055": {
+"asin": "B01HV82MZO",
+"cat": "christmas-coffee-mugs",
+"day": "2026-12-11",
+"redirect": 9722,
+"slug": "spode-christmas-tree-latte-mug-22-oz-green-band"
 },
 "9060": {
 "asin": "B0H1QYB6Q9",
@@ -2995,6 +3380,13 @@
 "redirect": 8396,
 "slug": "teacher-desk-calendar-18-month-17-x-11-5-in"
 },
+"9293": {
+"asin": "B0FM8P66ZR",
+"cat": "kids-routine-and-reward-charts",
+"day": "2026-12-11",
+"redirect": 9723,
+"slug": "likarto-magnetic-reward-chart-for-kids-280-magnets-blue"
+},
 "9400": {
 "asin": "B09MD26MDC",
 "cat": "kids-routine-and-reward-charts",
@@ -3008,6 +3400,13 @@
 "day": "2026-12-09",
 "redirect": 8398,
 "slug": "ramadan-advent-calendar-30-drawers-16-9-in-blue"
+},
+"9444": {
+"asin": "B0H7MY6Q6P",
+"cat": "countdown-blocks",
+"day": "2026-12-11",
+"redirect": 9724,
+"slug": "days-until-countdown-blocks-wooden-6-pieces"
 },
 "9472": {
 "asin": "B0HFHN8P9J",
@@ -3030,6 +3429,13 @@
 "redirect": 8271,
 "slug": "calendar-2026-2027-wall-calendar-26-27-jul-2026-dec-2027-15-x-11-5"
 },
+"9552": {
+"asin": "B0HHQCX2QG",
+"cat": "countdown-blocks",
+"day": "2026-12-11",
+"redirect": 9725,
+"slug": "wojogo-wooden-retirement-countdown-blocks-up-to-365-days"
+},
 "956": {
 "asin": "B0H36LDCF8",
 "cat": "wall-calendars",
@@ -3043,6 +3449,13 @@
 "day": "2026-12-09",
 "redirect": 8401,
 "slug": "veriss-digital-countdown-clock-9999-days-8-dog-frames"
+},
+"9564": {
+"asin": "B0HJ8GF7RB",
+"cat": "countdown-blocks",
+"day": "2026-12-11",
+"redirect": 9726,
+"slug": "reversible-countdown-and-perpetual-flip-calendar-black"
 },
 "9567": {
 "asin": "B0GDGY6PZ5",
@@ -3078,6 +3491,13 @@
 "day": "2026-12-09",
 "redirect": 8405,
 "slug": "vacation-countdown-sign-4-x-4-in-days-until-vacation"
+},
+"9590": {
+"asin": "B0G6L2SY5N",
+"cat": "countdown-blocks",
+"day": "2026-12-11",
+"redirect": 9727,
+"slug": "cruise-vacation-countdown-blocks-ocean-wood-9-1-4-in-base"
 },
 "9598": {
 "asin": "B0HL8Z82VJ",
