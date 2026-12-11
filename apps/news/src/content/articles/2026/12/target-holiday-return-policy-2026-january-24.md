@@ -76,7 +76,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
-related: [is-target-open-christmas-day-2026-christmas-eve-hours, amazon-holiday-return-policy-2026-january-31, holiday-return-policies-2026-return-deadlines-by-store]
+related: [is-target-open-christmas-day-2026-christmas-eve-hours, target-holiday-deals-december-13-24-2026, holiday-return-policies-2026-return-deadlines-by-store]
 downloads:
   - group: "Target Holiday Return Dates 2026 printables"
     title: "Target Holiday Return Dates 2026"
