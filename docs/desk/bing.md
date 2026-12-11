@@ -1,14 +1,13 @@
 # Bing Webmaster Tools (generated, do not edit)
 
-Read 2026-12-10T09:14 UTC for https://freshcalendars.com/. Bing's results also appear on Yahoo and DuckDuckGo. Bing's data lags a few days. Source: `scripts/news-bing.mjs`, daily.
+Read 2026-12-11T02:35 UTC for https://freshcalendars.com/. Bing's results also appear on Yahoo and DuckDuckGo. Bing's data lags a few days. Source: `scripts/news-bing.mjs`, daily.
 
 ## Clicks and impressions
 
-Last 7 days with data: 4,465 clicks, 325,240 impressions (the 7 before: 5,312 clicks, 451,885 impressions).
+Last 7 days with data: 4,354 clicks, 302,010 impressions (the 7 before: 4,976 clicks, 428,602 impressions).
 
 | Day | Clicks | Impressions |
 |---|---:|---:|
-| 2026-11-25 | 1,036 | 91,196 |
 | 2026-11-26 | 1,103 | 76,673 |
 | 2026-11-27 | 684 | 57,022 |
 | 2026-11-28 | 565 | 34,768 |
@@ -22,6 +21,7 @@ Last 7 days with data: 4,465 clicks, 325,240 impressions (the 7 before: 5,312 cl
 | 2026-12-06 | 505 | 30,274 |
 | 2026-12-07 | 690 | 46,832 |
 | 2026-12-08 | 631 | 43,314 |
+| 2026-12-09 | 589 | 44,683 |
 
 ## Top queries, last 28 days
 
