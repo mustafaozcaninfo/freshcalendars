@@ -1,9 +1,9 @@
 ---
-title: "Is Christmas Eve a Federal Holiday 2026? No, Only Dec. 25 Is"
-description: "Christmas Eve, Thursday, Dec. 24, 2026, is not a federal holiday. See which past years had an executive order and the stock market's 1 p.m. ET close."
+title: "Is Christmas Eve a Federal Holiday 2026? No, Offices Close by Order"
+description: "Christmas Eve is not a federal holiday. A Dec. 11, 2026 order closes federal agencies Thu., Dec. 24. See past orders and the NYSE 1 p.m. ET close."
 type: explainer
 publishedAt: "2026-10-23T15:25:00-04:00"
-updatedAt: "2026-12-11T03:35:00-05:00"
+updatedAt: "2026-12-11T17:30:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["is christmas eve a federal holiday 2026", "do federal employees get christmas eve off 2026", "is december 24 2026 a holiday", "is the stock market open christmas eve 2026"]
@@ -20,18 +20,18 @@ hero:
   caption: "Christmas Eve, Thursday, Dec. 24, 2026, is not on the federal holiday list. Christmas Day, Friday, Dec. 25, is."
 summary:
   - "Christmas Eve, Thursday, Dec. 24, 2026, is not a federal holiday. The Office of Personnel Management (OPM) lists Christmas Day, Friday, Dec. 25, as the holiday."
-  - "As of Friday, Dec. 11, 2026, no 2026 executive order giving federal workers Christmas Eve off has been issued. Recent such orders came in mid-December."
-  - "In 2018, 2019, 2020, 2024 and 2025, presidents closed most federal offices on Christmas Eve by executive order, but each order covered only that year."
+  - "An executive order signed Dec. 11, 2026 closes executive departments and agencies and excuses their employees on Thursday, Dec. 24, 2026. It does not cover Dec. 26 or Dec. 31."
+  - "In 2018, 2019, 2020, 2024, 2025 and 2026, presidents closed most federal offices on Christmas Eve by executive order, but each order covered only that year."
   - "The New York Stock Exchange closes early, at 1 p.m. Eastern Time (ET), on Thursday, Dec. 24, and is closed on Friday, Dec. 25."
 faq:
   - q: "Is Christmas Eve a federal holiday in 2026?"
     a: "No. Christmas Eve, Thursday, Dec. 24, 2026, is not one of the federal holidays listed by the Office of Personnel Management. Christmas Day, Friday, Dec. 25, is the federal holiday."
   - q: "Do federal employees get Christmas Eve off in 2026?"
-    a: "Not automatically. As of Friday, Dec. 11, 2026, no executive order closing agencies on Dec. 24, 2026 has been issued. Presidents gave federal workers Christmas Eve off by order in 2018, 2019, 2020, 2024 and 2025, each time for that year only."
+    a: "Yes, by executive order rather than by holiday status. An order signed Dec. 11, 2026 says executive departments and agencies shall be closed and their employees excused from duty on Thursday, Dec. 24, 2026. Agency heads may keep certain offices open for national security, defense or other public need. Presidents gave federal workers Christmas Eve off by order in 2018, 2019, 2020, 2024 and 2025 as well, each time for that year only."
   - q: "Is the stock market open on Christmas Eve 2026?"
     a: "Yes, with an early close. The New York Stock Exchange closes at 1 p.m. Eastern Time on Thursday, Dec. 24, 2026, and is closed on Friday, Dec. 25."
-  - q: "Could Dec. 24, 2026 still become a day off for federal workers?"
-    a: "Yes. A president can order executive departments and agencies closed for a specific day. Recent Christmas Eve orders were signed in mid-December. Such orders let agency heads keep offices open for national security, defense or other public needs."
+  - q: "Does the 2026 order also close agencies on Dec. 26 or Dec. 31?"
+    a: "No. The order signed Dec. 11, 2026 covers only Thursday, Dec. 24, 2026. It treats that day as within the scope of Executive Order 11582, the pay and leave rules for holidays. Last year's order, Executive Order 14371, covered Dec. 24 and Dec. 26, 2025."
   - q: "How does a day become a permanent federal holiday?"
     a: "An act of Congress is required, as when Juneteenth National Independence Day was added in 2021. Christmas Day is a permanent federal holiday; Christmas Eve is not."
 sources:
@@ -46,6 +46,10 @@ sources:
     url: "https://www.federalregister.gov/documents/2018/12/21/2018-27945/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on"
     publisher: "Federal Register"
     date: "2018-12-21"
+  - title: "Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026"
+    url: "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/"
+    publisher: "The White House"
+    date: "2026-12-11"
   - title: "Presidential Actions"
     url: "https://www.whitehouse.gov/presidential-actions/"
     publisher: "The White House"
@@ -63,9 +67,9 @@ related: [christmas-eve-christmas-day-2026-store-hours, state-offices-closed-chr
 draft: false
 ---
 
-<p class="callout"><b>Status as of Friday, Dec. 11, 2026.</b> We will update this page if the White House issues a 2026 order closing federal offices on Dec. 24.</p>
+<p class="callout"><b>Status as of Friday, Dec. 11, 2026.</b> An executive order signed Dec. 11, 2026 closes executive departments and agencies on Thursday, Dec. 24, 2026. The order's number is not yet assigned.</p>
 
-**Christmas Eve, Thursday, Dec. 24, 2026, is not a federal holiday.** The U.S. Office of Personnel Management (OPM) lists Christmas Day, Friday, Dec. 25, 2026, as the holiday, not the day before. So, under the standing rules, federal workers report as usual on Dec. 24 unless the president orders otherwise. As of Friday, Dec. 11, 2026, no such order for 2026 had been issued.
+**Christmas Eve, Thursday, Dec. 24, 2026, is not a federal holiday.** The U.S. Office of Personnel Management (OPM) lists Christmas Day, Friday, Dec. 25, 2026, as the holiday, not the day before. Even so, an executive order signed Dec. 11, 2026 and published by The White House says all executive departments and agencies "shall be closed and their employees excused from duty on Thursday, December 24, 2026."
 
 ## Why Christmas Eve is not on the list
 
@@ -75,7 +79,9 @@ What gives federal workers Dec. 24 off, in the years it happens, is a separate s
 
 ## The executive-order pattern
 
-Presidents have repeatedly signed Christmas Eve closure orders, usually in the middle of December. The most recent was Executive Order 14371, "Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2025, and December 26, 2025," signed Dec. 18, 2025 and published in the Federal Register on Dec. 23, 2025. These orders close most offices but let agency heads keep theirs open for reasons of national security, defense or other public need.
+The 2026 order, "Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026," was signed Dec. 11, 2026. Section 2 lets department and agency heads decide that certain offices "must remain open and that certain employees must report for duty on December 24, 2026" for national security, defense or other public need. Section 3 treats the day as within the scope of Executive Order 11582. The order covers Dec. 24 only, not Dec. 26 or Dec. 31, and its executive order number is not yet assigned or published in the Federal Register.
+
+Last year's order was Executive Order 14371, "Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2025, and December 26, 2025," signed Dec. 18, 2025 and published in the Federal Register on Dec. 23, 2025.
 
 | Year | Executive order | Christmas Eve closure |
 |---|---|---|
@@ -87,14 +93,15 @@ Presidents have repeatedly signed Christmas Eve closure orders, usually in the m
 | 2023 | No order in our sources | n/a |
 | 2024 | Executive Order 14129 | Yes |
 | 2025 | Executive Order 14371 (signed Dec. 18) | Yes, Dec. 24 and Dec. 26 |
+| 2026 | Number not yet assigned (signed Dec. 11) | Yes, Dec. 24 only |
 
-We list only orders we could confirm in the Federal Register or White House records. For 2021, 2022 and 2023 we found no Christmas Eve closure order in those sources; that does not by itself prove none existed, so we mark them as not in our sources rather than asserting there was none. Because the 2026 decision, if it comes, would likely arrive in mid-December, there is no way to know today whether federal workers will get Dec. 24, 2026 off.
+We list only orders we could confirm in the Federal Register or White House records. For 2021, 2022 and 2023 we found no Christmas Eve closure order in those sources; that does not by itself prove none existed, so we mark them as not in our sources rather than asserting there was none.
 
 ## Is the stock market open on Christmas Eve 2026?
 
 Yes, with an early close. The New York Stock Exchange (NYSE) closes at 1 p.m. Eastern Time on Thursday, Dec. 24, 2026 (1:15 p.m. for eligible options), and is closed all day on Friday, Dec. 25, according to its published 2026 calendar.
 
-Christmas Day is a federal holiday, so banks and the Federal Reserve observe it; the Federal Reserve's holiday schedule lists Christmas Day, not Christmas Eve. On Dec. 24 itself, store, bank and postal hours are set locally and change year to year, so check each one. Our [Christmas Eve and Christmas Day 2026 store hours](/news/christmas-eve-christmas-day-2026-store-hours/) list tracks what chains have announced.
+Christmas Day is a federal holiday, so banks and the Federal Reserve observe it; the Federal Reserve's holiday schedule lists Christmas Day, not Christmas Eve. The Dec. 11 order covers executive departments and agencies. On Dec. 24 itself, store, bank and postal hours are set locally and change year to year, so check each one. Our [Christmas Eve and Christmas Day 2026 store hours](/news/christmas-eve-christmas-day-2026-store-hours/) list tracks what chains have announced.
 
 ## Key dates
 
@@ -102,7 +109,7 @@ Christmas Day is a federal holiday, so banks and the Federal Reserve observe it;
 
 | Date | Day | What happens | Days from today |
 |---|---|---|---|
-| Dec. 24 | Thursday | Christmas Eve (not a federal holiday) | - |
+| Dec. 24 | Thursday | Christmas Eve (not a federal holiday; executive departments and agencies closed by the Dec. 11 order) | - |
 | Dec. 25 | Friday | Christmas Day (federal holiday) | - |
 | Dec. 31 | Thursday | New Year's Eve (not a federal holiday) | - |
 
