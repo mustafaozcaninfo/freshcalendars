@@ -80,7 +80,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [square-one-holiday-hours-2026, yorkdale-holiday-hours-2026, mapleview-centre-holiday-hours-2026]
+related: [white-oaks-mall-holiday-hours-2026, yorkdale-holiday-hours-2026, mapleview-centre-holiday-hours-2026]
 downloads:
   - group: "Hillcrest Mall Holiday Hours 2026 printables"
     title: "Hillcrest Mall Holiday Hours 2026: Dec. 24 to Jan. 1"

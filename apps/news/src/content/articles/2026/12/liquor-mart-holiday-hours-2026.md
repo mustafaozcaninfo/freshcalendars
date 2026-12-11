@@ -89,7 +89,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/ca-boxing-day/"
     label: "When is Boxing Day in Canada?"
-related: [whats-open-christmas-boxing-day-2026-canada-by-province, lcbo-christmas-and-new-year-hours-2026, saq-holiday-hours-2026]
+related: [whats-open-christmas-boxing-day-2026-canada-by-province, lcbo-christmas-and-new-year-hours-2026, kildonan-place-holiday-hours-2026]
 downloads:
   - group: "Liquor Mart Holiday Hours 2026 printables"
     title: "Liquor Mart Holiday Hours 2026: Dec. 21 to 27"

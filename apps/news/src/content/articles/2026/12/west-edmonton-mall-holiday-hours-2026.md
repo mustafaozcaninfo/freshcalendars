@@ -85,7 +85,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/new-years-day/"
     label: "When is New Year's Day?"
-related: [southcentre-mall-holiday-hours-2026, whats-open-christmas-boxing-day-2026-canada-by-province, kingsway-mall-holiday-hours-2026]
+related: [southcentre-mall-holiday-hours-2026, whats-open-christmas-boxing-day-2026-canada-by-province, kildonan-place-holiday-hours-2026]
 downloads:
   - group: "West Edmonton Mall Holiday Hours 2026 printables"
     title: "West Edmonton Mall Holiday Hours 2026: Dec. 24 to 26"
