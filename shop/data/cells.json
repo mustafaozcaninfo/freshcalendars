@@ -1007,7 +1007,7 @@
   },
   {
    "cat": "video-doorbells-no-subscription",
-   "status": "open",
+   "status": "live",
    "test": "wave-4",
    "want": 28,
    "min_price": 25,
@@ -1026,11 +1026,14 @@
     "parent_id": 335,
     "subtitle": "Video doorbells whose listing states no subscription, compared by storage, resolution, power and chime.",
     "meta_title": "Video Doorbells With No Subscription"
-   }
+   },
+   "cid": 343,
+   "live": "2026-12-11",
+   "products": 27
   },
   {
    "cat": "baby-monitors-no-wifi",
-   "status": "open",
+   "status": "live",
    "test": "wave-4",
    "want": 28,
    "min_price": 30,
@@ -1049,7 +1052,10 @@
     "parent_id": 335,
     "subtitle": "Baby monitors that work without WiFi, compared by screen size, stated range, battery hours and cameras included.",
     "meta_title": "Baby Monitors With No WiFi"
-   }
+   },
+   "cid": 344,
+   "live": "2026-12-11",
+   "products": 24
   },
   {
    "cat": "gps-pet-trackers-no-subscription",
