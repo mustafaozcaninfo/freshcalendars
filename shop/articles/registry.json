@@ -6243,47 +6243,46 @@
   "primary_query": "january 2027 calendar",
   "cluster": "january-calendar",
   "products": [
-   196,
-   234,
-   273,
-   274,
-   294,
-   300,
-   3609,
-   3621
+   9243,
+   10394,
+   10417,
+   11458,
+   12170,
+   12199,
+   12412,
+   12641
   ],
   "h2": [
-   "January 2027 calendar grid with week numbers",
-   "Federal holidays in January 2027",
-   "How many weekdays and weekends does January 2027 have?",
-   "Does January 2027 need five or six rows on a calendar?",
-   "Calendars and planners that start in January 2027",
-   "January 2027 calendars from office and publisher brands",
+   "January 2027 at a glance: grid and holidays",
+   "Which 2027 calendar fits you: the quick picker",
+   "What the eight calendars cost",
+   "2027 calendars that begin in January, by format",
+   "What day does January 2027 start on?",
    "What federal holidays are in January 2027?",
-   "When does ISO week 1 start in January 2027?",
-   "How many paydays land in January 2027?",
-   "Where to get a free printable January 2027 calendar"
+   "How many working days are in January 2027?",
+   "Does January 2027 need five or six rows on a calendar?",
+   "When does ISO week 1 start in January 2027?"
   ],
   "related": [
-   "planner-dates-and-holidays",
-   "best-wall-calendars",
-   "best-calendar-year-planners"
+   "calendar-by-format",
+   "february-calendar",
+   "best-wall-calendars"
   ],
   "image": "https://images.pexels.com/photos/29509476/pexels-photo-29509476.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   "published_at": "2026-11-16T19:00:29.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
-  "refresh_by": "2027-01-07",
+  "price_checked": "2026-12-11",
+  "refresh_by": "2027-01-08",
   "prices": {
-   "196": 12.99,
-   "234": 12.99,
-   "273": 5.99,
-   "274": 13.99,
-   "294": 5.99,
-   "300": 12.69,
-   "3609": 12.99,
-   "3621": 23.67
+   "9243": 13.99,
+   "10394": 11.99,
+   "10417": 9.99,
+   "11458": 12.99,
+   "12170": 20.99,
+   "12199": 18.99,
+   "12412": 13.29,
+   "12641": 13.69
   }
  },
  {
@@ -12858,6 +12857,65 @@
    "11798": 27.2,
    "11801": 25.99,
    "11802": 21.99
+  }
+ },
+ {
+  "slug": "calendar-by-format",
+  "id": 279,
+  "title": "2027 Calendar by Format: 9 Types Compared by Size and Months",
+  "type": "best",
+  "primary_query": "2027 calendar",
+  "cluster": "2027-calendar",
+  "products": [
+   9253,
+   10372,
+   10534,
+   10548,
+   11453,
+   12174,
+   12210,
+   12403,
+   12640
+  ],
+  "h2": [
+   "Why these nine, and how the list was built",
+   "Size, months covered and binding for all nine",
+   "Wall: the AT-A-GLANCE 15 x 12 in monthly with ruled blocks",
+   "Large grid: Carousel Mammoth Grid at 22 x 17 in closed",
+   "Desk pad: MaaIbok 22 x 17 in with to-do and notes",
+   "Desk easel: bloom daily planners standing flip, 10 x 8 in",
+   "Page a day: Mensa 365 puzzle calendar, 5.5 x 5.5 in",
+   "Magnetic: Frasukis 2027 fridge calendar, 11.2 x 13 in",
+   "Pocket: SUNEE hardcover weekly planner, 3.5 x 6 in",
+   "Three-month: AT-A-GLANCE Move-A-Page, 12 x 27 in",
+   "Family organizer: Busy Family wall calendar, 12 x 14 in",
+   "2027 federal holidays by weekday",
+   "Which size wall calendar fits my wall?",
+   "Does a 2027 calendar bought in December cover December 2026?",
+   "What is a three-month calendar view for?",
+   "Wall calendar or desk calendar: which format for 2027?",
+   "More shop guides and free printables"
+  ],
+  "related": [
+   "best-wall-calendars",
+   "best-desk-calendars",
+   "wall-calendar-vs-desk-calendar"
+  ],
+  "image": "https://images.pexels.com/photos/41550565/pexels-photo-41550565.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "published_at": "2026-12-11T21:44:09.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-11",
+  "refresh_by": "2027-01-08",
+  "prices": {
+   "9253": 17.99,
+   "10372": 14.88,
+   "10534": 16.77,
+   "11453": 20.99,
+   "12174": 19.99,
+   "12210": 16.95,
+   "12403": 22.99,
+   "12640": 16.99
   }
  }
 ]
