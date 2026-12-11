@@ -27,7 +27,7 @@
 },
 {
 "cat": "blank-diy-calendars",
-"status": "in work",
+"status": "live 2026-12-11",
 "want": 45,
 "min_price": 10,
 "per_brand": 4,
@@ -46,11 +46,13 @@
 "subtitle": "2027 calendars with blank picture pages for your own photos or drawings, compared by page size, paper weight, binding and the months printed.",
 "meta_title": "Blank 2027 Calendars to Make Your Own"
 },
-"cid": 352
+"cid": 352,
+"live": 16,
+"products": 16
 },
 {
 "cat": "wall-calendars-with-stickers",
-"status": "in work",
+"status": "live 2026-12-11",
 "want": 45,
 "min_price": 10,
 "per_brand": 4,
@@ -69,7 +71,9 @@
 "subtitle": "2027 wall calendars that come with stickers, compared by sticker count, sheet size, grid and months covered.",
 "meta_title": "2027 Wall Calendars with Stickers"
 },
-"cid": 353
+"cid": 353,
+"live": 20,
+"products": 20
 },
 {
 "cat": "jewish-calendars",
@@ -117,7 +121,7 @@
 },
 {
 "cat": "julian-date-calendars",
-"status": "in work",
+"status": "live 2026-12-11",
 "want": 45,
 "min_price": 10,
 "per_brand": 4,
@@ -135,7 +139,58 @@
 "parent_id": 18,
 "subtitle": "2027 calendars that print the day-of-year number, compared by format, size, grid and months covered.",
 "meta_title": "2027 Calendars with Julian Dates"
-}
+},
+"cid": 354,
+"live": 29,
+"products": 29
+},
+{
+"cat": "ruled-block-wall-calendars",
+"status": "in work",
+"want": 45,
+"min_price": 10,
+"per_brand": 4,
+"pages": 6,
+"belongs": "2027 wall calendars whose listing states ruled or lined daily blocks",
+"must": "\\b(ruled|lined)\\b",
+"queries": [
+"2027 wall calendar ruled blocks",
+"2027 monthly wall calendar lined daily blocks",
+"2027 wall calendar ruled daily blocks twin wire"
+],
+"fallback": "wall-calendars",
+"new": {
+"title": "2027 Wall Calendars with Ruled Blocks",
+"parent_id": 18,
+"subtitle": "2027 wall calendars with ruled or lined daily blocks, compared by sheet size, block size, binding and months covered.",
+"meta_title": "2027 Wall Calendars with Ruled Blocks"
+},
+"cid": 355,
+"note": "added by the lane under rule 7 after a supply look"
+},
+{
+"cat": "desk-calendars-with-to-do-lists",
+"status": "in work",
+"want": 45,
+"min_price": 10,
+"per_brand": 4,
+"pages": 6,
+"belongs": "2027 desk calendars (standing, flip or desk pad) whose listing states a to-do list section",
+"must": "to.?do",
+"queries": [
+"2027 desk calendar with to-do list",
+"2027 standing desk calendar memo pad weekly",
+"2027 desk calendar to do list notes monthly"
+],
+"fallback": "desk-calendars",
+"new": {
+"title": "2027 Desk Calendars with a To-Do List",
+"parent_id": 18,
+"subtitle": "2027 desk calendars that print a to-do list beside the dates, compared by size, format, months covered and paper.",
+"meta_title": "2027 Desk Calendars with a To-Do List"
+},
+"cid": 356,
+"note": "added by the lane under rule 7 after a supply look"
 }
 ]
 }
