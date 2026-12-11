@@ -18,8 +18,8 @@
 "2027 day to day calendar 365"
 ],
 "fallback": "page-a-day-calendars",
-"live": 47,
-"products": 15
+"live": 51,
+"products": 19
 },
 {
 "cat": "large-print-wall-calendars",
@@ -94,8 +94,8 @@
 "2027 magnetic calendar monthly tear off"
 ],
 "fallback": "magnetic-fridge-calendars",
-"live": 42,
-"products": 12
+"live": 44,
+"products": 14
 },
 {
 "cat": "mini-wall-calendars",
@@ -113,8 +113,8 @@
 "mini calendar 2027 12 month"
 ],
 "fallback": "mini-wall-calendars",
-"live": 47,
-"products": 20
+"live": 50,
+"products": 23
 },
 {
 "cat": "three-month-wall-calendars",
@@ -151,8 +151,8 @@
 "2027 wall calendar 16 months"
 ],
 "fallback": "16-month-wall-calendars",
-"live": 34,
-"products": 19
+"live": 38,
+"products": 23
 },
 {
 "cat": "family-wall-calendars",
@@ -208,8 +208,8 @@
 "2027 desk calendar spiral"
 ],
 "fallback": "desk-calendars",
-"live": 77,
-"products": 18
+"live": 79,
+"products": 20
 }
 ]
 }
