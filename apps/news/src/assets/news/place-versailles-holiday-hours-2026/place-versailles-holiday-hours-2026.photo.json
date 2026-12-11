@@ -1,0 +1,21 @@
+{
+  "ref": "commons:File:Place Versailles 10.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Place Versailles 10",
+  "page": "https://commons.wikimedia.org/wiki/File:Place_Versailles_10.jpg",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/3/32/Place_Versailles_10.jpg",
+  "width": 4000,
+  "height": 3000,
+  "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Place%20Versailles%2010.jpg?width=640",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "author": "Jean Gagnon",
+  "ok": true,
+  "slug": "place-versailles-holiday-hours-2026",
+  "fetchedAt": "2026-12-10T23:42:13.995Z",
+  "original": "4000×3000",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: Jean Gagnon / Wikimedia Commons, cropped, edited",
+  "overlay": true
+}

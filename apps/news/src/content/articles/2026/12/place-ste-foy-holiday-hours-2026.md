@@ -80,7 +80,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [saq-holiday-hours-2026, boxing-day-2026-canada-saturday-december-26-day-off-monday-december-28, kingsway-mall-holiday-hours-2026]
+related: [saq-holiday-hours-2026, boxing-day-2026-canada-saturday-december-26-day-off-monday-december-28, laurier-quebec-holiday-hours-2026]
 downloads:
   - group: "Place Ste-Foy Holiday Hours 2026 printables"
     title: "Place Ste-Foy Holiday Hours 2026: Dec. 24 to Jan. 1"
