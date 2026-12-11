@@ -3,6 +3,7 @@ title: "Sydney Fireworks 2026 Time: Midnight Show at 8 a.m. ET Dec. 31"
 description: "Sydney's midnight fireworks are at 8 a.m. ET (1 p.m. GMT) and the 9 p.m. show at 5 a.m. ET on Thu., Dec. 31. Times for every US zone, plus a printable."
 type: news
 publishedAt: "2026-11-17T12:50:00-05:00"
+updatedAt: "2026-12-10T21:25:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["sydney fireworks 2026 time", "sydney new years eve fireworks what time us", "sydney fireworks time uk", "what time is midnight in sydney in est"]
@@ -22,7 +23,7 @@ summary:
   - "Sydney's City of Sydney says fireworks light the harbour at 9pm and midnight. On Dec. 31, 2026 that is 5 a.m. ET and 8 a.m. ET, or 10 a.m. and 1 p.m. GMT."
   - "Sydney is on Australian Eastern Daylight Time (AEDT), which is UTC+11, on Dec. 31, so it is 16 hours ahead of Eastern Time and 11 hours ahead of the UK."
   - "The 2026 running order starts with a 7.30pm Smoking Ceremony and a 9pm Calling Country display; the midnight display follows."
-  - "The ABC shows the night on TV and its iview service from 8:45pm Sydney time (4:45 a.m. ET); no stream for viewers outside Australia is announced."
+  - "The official event site has a live stream page that says \"You can watch from anywhere in the world\"; the ABC TV and iview broadcast in Australia starts at 8.45pm Sydney time (4:45 a.m. ET)."
 assets:
   overlay: true
   kicker: "Sydney fireworks, Thu., Dec. 31, 2026"
@@ -47,7 +48,6 @@ assets:
         - { start: "2026-12-31T21:00+11:00", tz: "Australia/Sydney", title: "Calling Country fireworks display", airing: live, src: 2, quote: ["The Cahill Expressway walkway over Circular Quay will close from 4am Thursday 31 December until 6am on Friday 1 January.", "9pm Calling Country fireworks display"] }
         - { start: "2027-01-01T00:00+11:00", tz: "Australia/Sydney", title: "Midnight fireworks display", airing: live, src: 2, quote: ["The Cahill Expressway walkway over Circular Quay will close from 4am Thursday 31 December until 6am on Friday 1 January.", "Midnight fireworks display"] }
       unconfirmed:
-        - { label: "A stream for viewers outside Australia", why: "Not announced yet" }
         - { label: "How long each fireworks display lasts", why: "No official source" }
 downloads:
   - group: "Sydney New Year's Eve 2026 Watch Guide printables"
@@ -95,6 +95,16 @@ sources:
   - title: "Transport | Sydney New Year's Eve"
     url: "https://www.sydneynewyearseve.com/transport"
     publisher: "City of Sydney"
+  - title: "Live stream | Sydney New Year's Eve"
+    url: "https://www.sydneynewyearseve.com/live-stream"
+    publisher: "City of Sydney"
+  - title: "Sydney: where the world's new year begins"
+    url: "https://newshub.medianet.com.au/2026/12/sydney-where-the-worlds-new-year-begins/185225/"
+    publisher: "City of Sydney (Medianet)"
+    date: "2026-12-03"
+  - title: "About | Sydney New Year's Eve"
+    url: "https://www.sydneynewyearseve.com/about"
+    publisher: "City of Sydney"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -107,7 +117,7 @@ faq:
   - q: "What time are the Sydney fireworks in the UK?"
     a: "The 9pm display is at 10 a.m. GMT and the midnight display is at 1 p.m. GMT on Thursday, Dec. 31, 2026."
   - q: "Is there an official stream of the Sydney fireworks for 2026?"
-    a: "The official accessibility page says: \"You can watch the event on the ABC and iview. The broadcast begins at 8:45pm.\" That is 4:45 a.m. ET. No stream for viewers outside Australia has been announced."
+    a: "The official live stream page says \"You can watch from anywhere in the world\" and shows the fireworks at 9pm and midnight Sydney time (5 a.m. and 8 a.m. ET). In Australia, the ABC TV and iview broadcast starts at 8.45pm Sydney time, which is 4:45 a.m. ET."
   - q: "Which Sydney fireworks show suits young children?"
     a: "The guide recommends the 9pm Calling Country fireworks, produced by We Are Warriors, for \"families with young children.\""
 ---
@@ -127,7 +137,7 @@ All rows are Thursday, Dec. 31, 2026. Toronto matches ET. Honolulu is on UTC-10.
 
 ## Sydney New Year's Eve 2026 running order
 
-The City of Sydney's Sept. 2, 2026 release lists the 2026 order. The table adds computed times for each US zone and the UK on Thursday, Dec. 31.
+The City of Sydney's Sept. 2, 2026 release and its schedule page list the 2026 order. The table adds computed times for each US zone and the UK on Thursday, Dec. 31.
 
 | Sydney time | What happens | GMT | ET | CT | MT | PT |
 |---|---|---|---|---|---|---|
@@ -135,15 +145,20 @@ The City of Sydney's Sept. 2, 2026 release lists the 2026 order. The table adds 
 | 8.30pm | Sydney Harbour Bridge pylon projections and lighting effects begin | 9:30 a.m. | 4:30 a.m. | 3:30 a.m. | 2:30 a.m. | 1:30 a.m. |
 | 8:45pm | Welcome to Country | 9:45 a.m. | 4:45 a.m. | 3:45 a.m. | 2:45 a.m. | 1:45 a.m. |
 | 9pm | Calling Country fireworks display | 10 a.m. | 5 a.m. | 4 a.m. | 3 a.m. | 2 a.m. |
+| 9.15pm | Sydney Harbour lights, illuminated boats cross the harbour | 10:15 a.m. | 5:15 a.m. | 4:15 a.m. | 3:15 a.m. | 2:15 a.m. |
 | Midnight | Midnight fireworks display | 1 p.m. | 8 a.m. | 7 a.m. | 6 a.m. | 5 a.m. |
 
-The schedule page also lists "9.15pm, Sydney Harbour lights: Illuminated boats cross the harbour" (5:15 a.m. ET). That page carries no year, so it is shown as the page lists it. It describes the 9pm show as "a celebration of sky, land and sea, presented by Aboriginal and Torres Strait Islander artists." The guide recommends the 9pm Calling Country fireworks, produced by We Are Warriors, for "families with young children."
+The schedule page carries no year, so it is shown as the page lists it. It credits the Welcome to Country to Dark Lightning and the midnight fireworks to Foti International Fireworks, and it describes the 9pm show as "a celebration of sky, land and sea, presented by Aboriginal and Torres Strait Islander artists." The guide recommends the 9pm Calling Country fireworks, produced by We Are Warriors, for "families with young children."
 
 ## How to watch Sydney's fireworks from the US or UK
 
-The official accessibility page says: "You can watch the event on the ABC and iview. The broadcast begins at 8:45pm." The Australian Broadcasting Corporation (ABC) start is 4:45 a.m. ET, with live closed captions, and ABC Radio carries a live audio description of the midnight fireworks. The page names no stream for viewers outside Australia, and none has been announced.
+The official live stream page says: "You can watch from anywhere in the world." It says "See the fireworks on this page at 9pm and midnight" and that "All events take place in Sydney time." That is 5 a.m. ET and 8 a.m. ET on Thursday, Dec. 31.
 
-For context, the City of Sydney said in its Dec. 29, 2025 release that "The ABC will broadcast live from the Sydney Opera House". That was the 2025 plan; the 2026 pages do not say where the broadcast will be based.
+In Australia, the page says: "You can watch the event on ABC and iview. The broadcast begins at 8.45pm." The Australian Broadcasting Corporation (ABC) start is 4:45 a.m. ET, with live closed captions, and ABC Radio carries a live audio description of the midnight fireworks. The page also says to "Watch the Welcome to Country ceremony and Calling Country fireworks at 9pm and the midnight fireworks spectacular." In its Dec. 3, 2026 release, the City of Sydney said "The ABC will broadcast live from the Sydney Opera House to audiences across Australia and the world."
+
+## What the City of Sydney says is new for the 2026 show
+
+The City's Dec. 3, 2026 release says the midnight display has "the largest number of fireworks ever launched from 270 firing locations", with no total count given. It says "The Sydney Harbour Bridge and its pylons will be a canvas for large-scale projections and lighting effects" and lists "more than 26,500 lights, beams and spotlights". The soundtrack is an original score by composer Jessica Wells, and at 9.15pm "more than 60 illuminated vessels" cross the harbour. "Just after 10pm, the Sydney Harbour Bridge and harbour will turn blue" for Beyond Blue, which is 6 a.m. ET. The event site's about page names Foti International as the fireworks company, with creative director Fortunato Foti.
 
 ## What happened on the last New Year's Eve in Sydney
 
