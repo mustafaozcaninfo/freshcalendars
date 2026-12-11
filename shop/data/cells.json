@@ -893,7 +893,7 @@
   },
   {
    "cat": "alarm-clocks",
-   "status": "open",
+   "status": "live",
    "cid": 133,
    "want": 14,
    "min_price": 15,
@@ -905,11 +905,13 @@
     "kids sleep training clock"
    ],
    "salvage": "kids-ok-to-wake-clocks",
-   "note": "Salvage (Dec. 10): 12 OK-to-wake clock pages passed the writers on Dec. 9 and were lost with that run's cache. No sleep outcomes in the text. Top-up of an existing category: no mkcat, no move. The picks are the products already imported hidden for the dropped cell kids-ok-to-wake-clocks (the platform returns them under their old ids; `batch.py post` puts them in this category). Write and publish what passes, however few; then delete the dropped cell's empty hidden category."
+   "note": "Salvage (Dec. 10): 12 OK-to-wake clock pages passed the writers on Dec. 9 and were lost with that run's cache. No sleep outcomes in the text. Top-up of an existing category: no mkcat, no move. The picks are the products already imported hidden for the dropped cell kids-ok-to-wake-clocks (the platform returns them under their old ids; `batch.py post` puts them in this category). Write and publish what passes, however few; then delete the dropped cell's empty hidden category.",
+   "live": "2026-12-11",
+   "products": 7
   },
   {
    "cat": "perpetual-calendars",
-   "status": "open",
+   "status": "live",
    "cid": 135,
    "want": 15,
    "min_price": 10,
@@ -921,11 +923,13 @@
     "birthday reminder calendar plaque"
    ],
    "salvage": "birthday-calendars",
-   "note": "Salvage (Dec. 10): 13 birthday calendar pages passed the writers on Dec. 9 and were lost with that run's cache. Top-up of an existing category: no mkcat, no move. The picks are the products already imported hidden for the dropped cell birthday-calendars (the platform returns them under their old ids; `batch.py post` puts them in this category). Write and publish what passes, however few; then delete the dropped cell's empty hidden category."
+   "note": "Salvage (Dec. 10): 13 birthday calendar pages passed the writers on Dec. 9 and were lost with that run's cache. Top-up of an existing category: no mkcat, no move. The picks are the products already imported hidden for the dropped cell birthday-calendars (the platform returns them under their old ids; `batch.py post` puts them in this category). Write and publish what passes, however few; then delete the dropped cell's empty hidden category.",
+   "live": "2026-12-11",
+   "products": 12
   },
   {
    "cat": "employee-time-clocks",
-   "status": "open",
+   "status": "live",
    "test": "wave-4",
    "want": 28,
    "min_price": 40,
@@ -945,11 +949,14 @@
     "subtitle": "Employee time clocks, compared by punch method, staff limit, fee terms and what each listing states it exports.",
     "meta_title": "Employee Time Clocks With No Monthly Fee"
    },
-   "fallback": "day-clocks"
+   "fallback": "day-clocks",
+   "live": "2026-12-11",
+   "products": 21,
+   "cid": 336
   },
   {
    "cat": "digital-day-counters",
-   "status": "open",
+   "status": "dropped: on Dec. 11 three queries gave 80 listings, 30 already in the shop (in countdown-blocks); 26 passed the filter and 14 of them count days (the rest kitchen timers, tally and lap counters, race clocks), one under the floor of 15. Category 337 stays hidden and empty; nothing imported. Viable as a split that moves the live digital day counters in from countdown-blocks (over 60 live)",
    "test": "wave-4",
    "want": 28,
    "min_price": 15,
@@ -969,11 +976,12 @@
     "subtitle": "Digital day counters, compared by the longest count, display size, power source and mount from each listing.",
     "meta_title": "Digital Day Counters and Countdown Timers"
    },
-   "fallback": "countdown-blocks"
+   "fallback": "countdown-blocks",
+   "cid": 337
   },
   {
    "cat": "security-cameras-no-subscription",
-   "status": "open",
+   "status": "live",
    "test": "wave-4",
    "want": 28,
    "min_price": 25,
@@ -992,7 +1000,10 @@
     "parent_id": 335,
     "subtitle": "Security cameras whose listing states no subscription, compared by storage, resolution, power and field of view.",
     "meta_title": "Security Cameras With No Subscription"
-   }
+   },
+   "live": "2026-12-11",
+   "products": 28,
+   "cid": 338
   },
   {
    "cat": "video-doorbells-no-subscription",

@@ -1,0 +1,115 @@
+{
+"products": {
+"12817": {
+"asin": "B07DP7ZDP5",
+"cat": "employee-time-clocks",
+"slug": "amano-tcx-35-electronic-time-clock-made-in-usa-1-year-warranty"
+},
+"12818": {
+"asin": "B08W87W76X",
+"cat": "employee-time-clocks",
+"slug": "pyramid-2500k1-auto-aligning-time-clock-bundle-100-time-cards"
+},
+"12819": {
+"asin": "B00T85QO7Q",
+"cat": "employee-time-clocks",
+"slug": "amano-tcx-21-analog-time-clock-with-easy-to-read-dial-made-in-usa"
+},
+"12820": {
+"asin": "B0H3WRD6Z4",
+"cat": "employee-time-clocks",
+"slug": "acroprint-m150-digital-time-clock-bundle-50-time-cards-10-slot-rack"
+},
+"12821": {
+"asin": "B0F5Q3CHX5",
+"cat": "employee-time-clocks",
+"slug": "hapattend-h3-fingerprint-time-clock-1000-employees-5-rfid-cards"
+},
+"12822": {
+"asin": "B0DPG7N7YH",
+"cat": "employee-time-clocks",
+"slug": "timozia-m880-time-clock-6-punches-per-day-50-time-cards-auto-align"
+},
+"12823": {
+"asin": "B07HZL1ZY6",
+"cat": "employee-time-clocks",
+"slug": "upunch-cr1000-digital-time-clock-and-date-stamp-50-time-cards"
+},
+"12824": {
+"asin": "B0HMB5VSMW",
+"cat": "employee-time-clocks",
+"slug": "diseleri-fingerprint-rfid-and-pin-time-clock-100-000-logs"
+},
+"12825": {
+"asin": "B0196TBHKC",
+"cat": "employee-time-clocks",
+"slug": "allied-time-at-3500-time-clock-and-stamp-300-print-combinations"
+},
+"12826": {
+"asin": "B00RPL4NC8",
+"cat": "employee-time-clocks",
+"slug": "lathem-1600e-time-clock-and-document-stamp-with-25-time-cards"
+},
+"12827": {
+"asin": "B0793KC846",
+"cat": "employee-time-clocks",
+"slug": "upunch-hn1500-time-clock-bundle-with-100-time-cards-and-rack"
+},
+"12828": {
+"asin": "B0BK8X1874",
+"cat": "employee-time-clocks",
+"slug": "pyramid-3500ss-punch-clock-and-document-stamp-7-day-battery-backup"
+},
+"12829": {
+"asin": "B071761Q5Q",
+"cat": "employee-time-clocks",
+"slug": "lathem-400e-top-feed-time-clock-bundle-200-cards-2-racks"
+},
+"12830": {
+"asin": "B0HC9RBFVR",
+"cat": "employee-time-clocks",
+"slug": "tymelix-face-recognition-time-clock-100-employees-no-monthly-fee"
+},
+"12833": {
+"asin": "B089P3J6G7",
+"cat": "employee-time-clocks",
+"slug": "pyramid-3700-punch-card-time-clock-steel-case-desk-or-wall-mount"
+},
+"12834": {
+"asin": "B07RLY9CBD",
+"cat": "employee-time-clocks",
+"slug": "nile-4500pp-calculating-time-clock-bundle-25-cards-50-employees"
+},
+"12835": {
+"asin": "B0H3WGNYV4",
+"cat": "employee-time-clocks",
+"slug": "acroprint-es700-time-clock-and-date-stamp-bundle-50-time-cards"
+},
+"12836": {
+"asin": "B0CTZZJQLD",
+"cat": "employee-time-clocks",
+"slug": "netcoin-employee-time-clock-bundle-with-50-cards-led-display"
+},
+"12838": {
+"asin": "B0HPFFDHPW",
+"cat": "employee-time-clocks",
+"slug": "ngteco-app-time-clock-fingerprint-and-pin-100-staff-no-monthly-fees"
+},
+"12839": {
+"asin": "B0HNVH91B6",
+"cat": "employee-time-clocks",
+"slug": "ngteco-cloud-time-clock-face-fingerprint-rfid-pin-200-users"
+},
+"12840": {
+"asin": "B0H4KGNFQG",
+"cat": "employee-time-clocks",
+"slug": "hapattend-h4-fingerprint-time-clock-500-employees-no-wifi"
+}
+},
+"published_at": "2026-12-11T05:39Z",
+"rejected": {
+"12831": "biometric clock whose listing states no fee terms",
+"12832": "names an app and gives no fee terms (punch-card exception does not apply)",
+"12837": "unknown brand with only four distinct bullets (one is repeated)"
+}
+}
