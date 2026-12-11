@@ -2,20 +2,20 @@
 
 Brief: `shop/briefs/calendar-2027-lane.md`, task in the starting message. Times are UTC.
 
-## Task 1: new guide for "2027 calendar" (live 22:05)
+## Task 1: new guide for "2027 calendar" (live 21:42)
 
 - `calendar-by-format` (article 279), "2027 Calendar by Format: 9 Types Compared by Size and Months", type `best`, cluster `2027-calendar`, sidebar category 18. No live guide held the query (`GET articles`, 277 read: the nearest were `best-wall-calendars` and `how-to-choose-a-wall-calendar`, one format each).
 - Picker table first, nine picks, one in-stock product per format: wall 10372, large grid 11453, desk pad 12174, desk easel 12210, page a day 10534, magnetic 12403, pocket 10548, three-month 12640, family organizer 9253. Price table dated Dec. 11; the 2027 federal holidays with observed days are computed (Python `datetime`, rules of 5 U.S.C. 6103).
 - Large grid pick comes from `large-print-wall-calendars` (K1's `large-grid-wall-calendars`, 339, was still hidden) and the family organizer from `wall-calendars`: the shop has no family organizer category.
 - Hand edits after the writer: the lede's date sentence, a claim that the 2027 printable covers December 2026 (removed), "most writing space per day" for a listing that states no box size (reworded).
 
-## Task 2: `january-calendar` refreshed (live 22:10)
+## Task 2: `january-calendar` refreshed (live 21:45)
 
 - Same URL, same hero, same title ("January 2027 Calendar: Starts Friday, 2 Federal Holidays": the query was already first). New: the month's facts computed again (starts Friday, 31 days, New Year's Day Jan. 1 and Martin Luther King Jr. Day Jan. 18, 21 weekdays, 19 working days, six rows on a Sunday start, ISO week 1 from Jan. 4), then a picker table and eight picks whose listing states January 2027 to December 2027, one per format: 10394, 11458, 12170, 12199, 12412, 10417, 12641, 9243. All eight old picks left the page (they stay live).
 - One link to the free printable, https://freshcalendars.com/january-2027-calendar/ (opened: 200, "Free Printable January 2027 Calendar PDF with Holidays"); the old link to `january-calendars.html` is gone. The second freshcalendars.com link the checker asks for is https://freshcalendars.com/2027-calendar/ (200).
 - Dropped: the paydays section (not a computed fact).
 
-## Task 3: category 18 `calendars` (22:13)
+## Task 3: category 18 `calendars` (21:46)
 
 - title "Calendars" to "2027 Calendars" (the H1); subtitle "Wall, large grid, three-month, desk pad, desk easel, page-a-day, magnetic and pocket calendars"; meta title "2027 Calendars: Wall, Desk, Page-a-Day, Magnetic and Pocket"; meta description names the same formats; keywords lead with "2027 calendar". Slug and menu label (`link_title` "Calendars") unchanged. Backup of the old texts: `.cache/shop/backup/cat-18-kg-before.json` (old subtitle "Wall and desk calendars for the year ahead", old meta title "Wall and Desk Calendars for 2027").
 - Top text with `cat_top.py`: answer, six picker rows (one per format), three questions. The category has no products of its own, so the facts file was built by hand from 14 in-stock products of its format categories.
