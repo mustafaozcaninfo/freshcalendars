@@ -61,7 +61,7 @@ Set up Dec. 7, 2026 by the owner's order: the shop grows by products, in the fam
 
 ## Routine 2: products (daily, the main one)
 
-The unit of work is a **cell**: one category named for the fact a shopper filters on (a screen size, a slot length, a page size, a date range), holding 15 to 60 products. The queue is `shop/data/cells.json`. Each day take the first two cells with `status: open` (one, if yesterday's run did not finish).
+The unit of work is a **cell**: one category named for the fact a shopper filters on (a screen size, a slot length, a page size, a date range), holding 15 to 60 products. The queue is `shop/data/cells.json`. Each run takes the first four cells with `status: open` (see "Pace" below: three runs a day).
 
 1. Write `.cache/shop/batches/<date>/plan.json` from the two cells (copy the cell objects; the format is in `tools/batch.py`).
 2. `python3 shop/tools/batch.py mkcat <folder>` creates the new categories hidden.
@@ -75,7 +75,15 @@ The unit of work is a **cell**: one category named for the fact a shopper filter
 10. Mark the cells `live` with the date and the product count in `cells.json`. Live check of one category and two products per cell at 390 and 1440 px (`tools/ui_shot.mjs`): status 200, one H1, no overflow.
 11. **Keep the queue full.** When fewer than six cells are open, add six more at the end, in this order of preference: (a) a category over 60 in `reports/daily.md`, split by a fact that appears in many of its product titles; (b) a fact shoppers ask for in the family that has the most clicks per product; (c) a fact from `shop/data/google-suggest-filtered.json` or `longtail-targets.json` that no category covers. Families with under 5 clicks per 100 products get no cells. Dated products: the coming year or later.
 
-Pace: 40 to 70 new products a day (PLAYBOOK 2: 300 to 400 a week) while the weekly review says green; half when it says red.
+Pace (the owner's order of Dec. 11, 2026: 300 new products a day). The task runs three times a day, at 05:07, 13:07 and 21:07 UTC, and each run publishes about 100 new products:
+
+- A run takes four cells in queue order, two at a time (finish and publish two completely, steps 1 to 10, before starting the next two). When the four end under 100 live products and the run is under three hours old, it takes two more. A run starts no new cell once the day's count of products created and live (`GET products?sort=-id&enabled=1`, `created_at` of today, UTC) is 300 or more.
+- Before a run starts it reads the last entry of the log: when the run before it is still at work (no end entry for it), it waits 20 minutes once, then takes cells from the end of the open queue so the two never hold the same cell.
+- 300 is a target for pages that pass, never a reason to pass one: the filters of `batch.py pick`, the writers' rejections, the text rules and the floor of 15 a cell stay as they are. A day that ends under 300 says so in the log with the reason (cells dropped at the pick, supply, time).
+- Cells are sized for it: `want` 40 to 60 and `pages` 5 or more where the supply scan shows it; a themed 2027 calendar cell keeps the $10 floor of `briefs/push-lane.md`.
+- **The queue holds two days of work.** Step 11 reads: when fewer than 24 cells are open, add until 30 are, same order of preference. First in line are the cells the push night left open in `shop/data/push/P*.json` (us-state, fantasy-and-dragon, butterfly-and-insect, floral planners, hardcover planners, budget and monthly top-ups): copy them into `cells.json` (themed calendars under `parent_id` 334). About one cell in three is dropped at the pick, so a scan that shows fewer than 30 passes for a term is not queued.
+- Standing decision 1 holds (new cells only in a family at 15 clicks per 100 or more, tests apart). When that rule leaves the queue short, the day ends short; the weekly review, not the daily run, widens the families.
+- The weekly review halves the pace (two runs, 05:07 and 21:07, by `update_trigger`) when it says red, and says so in `weekly.md`.
 
 ## Routine 3: guides (daily)
 
@@ -158,7 +166,7 @@ Until Dec. 25 the daily routines run at double volume. After Dec. 25 this sectio
 
 Why these families: the Amazon order report the owner sent on Dec. 8 showed that orders follow clicks across the whole catalog (most ordered items are not the product that was clicked), so the measure that pays is clicks per product. That is highest for digital calendars, then planners (hourly, daily, weekly); gifts, clocks and journals sit far below. The report's figures stay out of git.
 
-- **Routine 2: four cells a day instead of two** (80 to 140 new products). Take the cells in queue order. Finish and publish two cells completely (steps 1 to 10) before starting the next two, so a run that is cut short leaves nothing half-live. Stop starting new cells six hours into the run.
+- **Routine 2:** the pace is now set in Routine 2, "Pace" (300 a day in three runs, from Dec. 11); this line no longer applies.
 - **Queue refill (step 11) during the push**, in this order: digital calendars by a second fact (subscription terms, touchscreen, chore chart, mount) while a size category is over 60; 2027-dated planners by layout, page size and slot length; 2027 wall and desk calendars by size and grid only if `reports/daily.md` shows the calendars family at 15 or more clicks per 100 products. No new gift cells: the gift pages of Dec. 6 are at 11 clicks per 100 products, and they are judged on Dec. 20.
 - **Routine 3: four guides a day instead of two.** Two for the cells that went live (as written above; none for a test cell). Two more of type `price` or `alternatives` in digital calendars and 2027 planners (price bands not yet covered; alternatives to a brand whose product page has clicks), built from live products that are in stock, no delivery promises. No new gift guides (standing decision 5).
 - **A run started by hand** (the owner or the managing session fires a routine outside its hour) is a full run: Routine 2 takes the next four open cells, Routine 3 writes up to four more guides, first for live cells that are not tests and have no guide, then `price` and `alternatives`. The per-day counts above are per run. A hand-started Routine 3 skips `article_check.py --sync` when a products run is on the API.
@@ -170,7 +178,7 @@ Why these families: the Amazon order report the owner sent on Dec. 8 showed that
 | Routine | When | Name |
 |---|---|---|
 | 1 morning check | daily 03:17 | shop: morning check |
-| 2 products | daily 05:07 | shop: products |
+| 2 products | daily 05:07, 13:07, 21:07 | shop: products |
 | 3 guides | daily 09:11 | shop: guides |
 | 4 pruning and structure | Sunday 11:23 | shop: weekly pruning |
 | 5 weekly review | Monday 11:37 | shop: weekly review |
