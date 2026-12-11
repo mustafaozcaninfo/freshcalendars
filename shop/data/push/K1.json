@@ -4,7 +4,7 @@
 "cells": [
 {
 "cat": "large-grid-wall-calendars",
-"status": "in work",
+"status": "live 2026-12-11",
 "want": 45,
 "min_price": 10,
 "per_brand": 4,
@@ -23,7 +23,9 @@
 "subtitle": "2027 wall calendars with large writing squares, compared by sheet size, square size, months covered and paper from each listing.",
 "meta_title": "2027 Wall Calendars with a Large Grid"
 },
-"cid": 339
+"cid": 339,
+"live": 20,
+"products": 20
 },
 {
 "cat": "11-x-17-wall-calendars",
@@ -49,7 +51,7 @@
 },
 {
 "cat": "vertical-wall-calendars",
-"status": "in work",
+"status": "live 2026-12-11",
 "want": 45,
 "min_price": 10,
 "per_brand": 4,
@@ -68,7 +70,9 @@
 "subtitle": "Tall and slim 2027 wall calendars, compared by width, height, months covered and layout from each listing.",
 "meta_title": "2027 Vertical Wall Calendars"
 },
-"cid": 341
+"cid": 341,
+"live": 23,
+"products": 23
 },
 {
 "cat": "wall-calendars-with-pockets",
@@ -116,7 +120,7 @@
 },
 {
 "cat": "18-month-wall-calendars",
-"status": "in work",
+"status": "live 2026-12-11",
 "want": 45,
 "min_price": 10,
 "per_brand": 4,
@@ -135,7 +139,9 @@
 "subtitle": "Wall calendars that cover 18 months from 2027, compared by the months stated, sheet size, grid and binding.",
 "meta_title": "18-Month Wall Calendars from January 2027"
 },
-"cid": 345
+"cid": 345,
+"live": 26,
+"products": 26
 },
 {
 "cat": "12-x-17-wall-calendars",
