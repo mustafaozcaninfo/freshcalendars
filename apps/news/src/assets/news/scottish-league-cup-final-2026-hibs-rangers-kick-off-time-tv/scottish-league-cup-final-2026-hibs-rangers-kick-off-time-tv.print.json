@@ -1,14 +1,16 @@
 {
   "v": 3,
   "kit": "watch-guide",
-  "hash": "6dfbbb46a05e22d4",
+  "hash": "da64682329caef54",
   "files": [
     "/news/downloads/scottish-league-cup-final-2026/scottish-league-cup-final-2026-watch-card.pdf"
   ],
   "computed": [
-    "9 a.m.",
     "8 a.m.",
     "7 a.m.",
+    "6 a.m.",
+    "2 p.m.",
+    "9 a.m.",
     "3 p.m."
   ]
 }
