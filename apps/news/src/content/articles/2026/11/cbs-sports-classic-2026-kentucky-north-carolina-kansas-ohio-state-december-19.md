@@ -3,7 +3,7 @@ title: "CBS Sports Classic 2026: Kentucky-UNC at 2:30 p.m. ET, Dec. 19"
 description: "CBS Sports Classic 2026 is Dec. 19 in New York: Kentucky-North Carolina at 2:30 p.m. ET. Tip times in 4 U.S. zones, matchups to 2029, a printable."
 type: news
 publishedAt: "2026-11-15T23:21:00-05:00"
-updatedAt: "2026-11-15T23:21:00-05:00"
+updatedAt: "2026-12-11T13:20:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["cbs sports classic 2026", "kentucky vs north carolina 2026 time", "kansas vs ohio state cbs sports classic", "cbs sports classic tickets"]
@@ -19,7 +19,7 @@ assets:
     group: cbs-sports-classic-2026
     title: "CBS Sports Classic 2026 Viewing Card, Dec. 19"
     subtitle: "Two games at Madison Square Garden, with ET, CT, MT and PT times"
-    note: "Source: CBS Sports Classic FAQ (October 2026) and organizer release of Aug. 25, 2026. The second game's start is approximate."
+    note: "Source: CBS Sports Classic FAQ (December 2026) and organizer release of Aug. 25, 2026. The second game's start is approximate."
     description: "A one-page CBS Sports Classic 2026 viewing card for Dec. 19 with both games, tip times in ET, CT, MT and PT, the channel and a pick column."
     alt: "Printable viewing card for the CBS Sports Classic on Dec. 19, 2026 with two games and tip times in four U.S. time zones"
     data:
@@ -129,7 +129,7 @@ Kentucky Athletics says the event "is broadcast each year on The CBS Television 
 
 ## What time are the CBS Sports Classic games on Dec. 19?
 
-Times are from the organizer's FAQ (last updated October 2026) and its Aug. 25, 2026 release. The Central Time (CT), Mountain Time (MT) and Pacific Time (PT) columns are converted from ET.
+Times are from the organizer's FAQ (last updated December 2026; we rechecked the times on Dec. 11, 2026) and its Aug. 25, 2026 release. The Central Time (CT), Mountain Time (MT) and Pacific Time (PT) columns are converted from ET.
 
 | Game | ET | CT | MT | PT |
 |---|---|---|---|---|
