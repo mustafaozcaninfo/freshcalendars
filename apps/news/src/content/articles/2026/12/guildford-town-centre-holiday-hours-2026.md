@@ -87,7 +87,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [metropolis-at-metrotown-holiday-hours-2026, whats-open-christmas-boxing-day-2026-canada-by-province, ikea-canada-holiday-hours-2026]
+related: [metropolis-at-metrotown-holiday-hours-2026, park-royal-holiday-hours-2026, ikea-canada-holiday-hours-2026]
 downloads:
   - group: "Guildford Town Centre Holiday Hours 2026 printables"
     title: "Guildford Town Centre Holiday Hours 2026: Dec. 20 to Jan. 1"

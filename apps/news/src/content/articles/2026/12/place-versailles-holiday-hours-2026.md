@@ -88,7 +88,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [place-ste-foy-holiday-hours-2026, saq-holiday-hours-2026, laurier-quebec-holiday-hours-2026]
+related: [place-ste-foy-holiday-hours-2026, galeries-danjou-holiday-hours-2026, laurier-quebec-holiday-hours-2026]
 downloads:
   - group: "Place Versailles Holiday Hours 2026 printables"
     title: "Place Versailles Holiday Hours 2026: Dec. 24 to Jan. 2"

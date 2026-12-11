@@ -90,7 +90,7 @@ internalLinks:
     label: "When is New Year's Eve?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [whats-open-christmas-boxing-day-2026-canada-by-province, costco-canada-holiday-hours-2026-boxing-day-december-26, guildford-town-centre-holiday-hours-2026]
+related: [park-royal-holiday-hours-2026, costco-canada-holiday-hours-2026-boxing-day-december-26, guildford-town-centre-holiday-hours-2026]
 downloads:
   - group: "Metrotown Holiday Hours 2026-27 printables"
     title: "Metrotown Holiday Hours 2026-27: Dec. 24 to Jan. 1"
