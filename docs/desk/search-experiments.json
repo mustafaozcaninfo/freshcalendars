@@ -1,71 +1,6 @@
 {
   "experiments": [
     {
-      "slug": "miami-dade-school-calendar-2026-27-breaks",
-      "changedAt": "2026-11-24",
-      "what": "title: \"Miami-Dade School Calendar 2026-27: Last Day Is June 3\" → \"Miami-Dade School Calendar 2026-27: Winter Recess Dec. 21-Jan. 1\"; H2 \"Miami-Dade spring break 2027: March 22-26\" added; description leads with winter recess"
-    },
-    {
-      "slug": "lsat-test-dates-2026-27-registration-deadlines",
-      "changedAt": "2026-11-24",
-      "what": "title: \"LSAT Test Dates 2027: Jan. 13-16, Feb. 12-13, April 8-10, June 9-12\" → unchanged; new first H2 \"January 2027 LSAT dates and registration deadline\" with Dec. 1 11:59 p.m. ET deadline, scheduling Dec. 22, writing Jan. 5, scores Feb. 3, accommodations note; November in past tense"
-    },
-    {
-      "slug": "week-numbers-2027-calendar-printable",
-      "changedAt": "2026-11-24",
-      "what": "title unchanged (\"Week Numbers 2027: Week 1 Starts Jan. 4, Printable Calendars\"); H2 \"How many weeks are in 2027?\" added as second section (52 ISO weeks, Jan. 4, 2027 to Jan. 2, 2028; U.S. count to week 53); FAQ already asked it; \"What week is it today?\" table, summary and FAQ moved to ISO weeks 48-51"
-    },
-    {
-      "slug": "nocturne-apple-tv-release-date-episode-schedule-october-30",
-      "changedAt": "2026-11-24",
-      "what": "title: \"Nocturne Release Date: New Episodes Every Friday to Dec. 25\" → \"Nocturne Episode Release Dates: New Episodes Fridays to Dec. 25\"; table H2 now \"Nocturne episode release dates\"; episode 5 marked released, episode 6 (Nov. 27) next in description, lede, summary, FAQ, hero overlay and printable (episodes 6-10); Apple TV Press releases unchanged, tv.apple.com returned 400 so released status is "
-    },
-    {
-      "slug": "kfc-uk-christmas-menu-2026-gravymas",
-      "changedAt": "2026-11-24",
-      "what": "title unchanged; description to the brief's text; Gravymas prices now \"from\" prices"
-    },
-    {
-      "slug": "home-depot-black-friday-2026-sale-dates-november-5-25-store-hours",
-      "changedAt": "2026-11-24",
-      "what": "title: \"Home Depot Black Friday 2026: Sale Nov. 5 to 25, Open 6 a.m. Nov. 27\" → \"Home Depot Black Friday 2026: Open 6 a.m. Nov. 27, Closed Thanksgiving\"; lede opens with hours (measured on Bing too)"
-    },
-    {
-      "slug": "northside-isd-calendar-2026-27-breaks",
-      "changedAt": "2026-11-24",
-      "what": "title: \"Northside ISD Calendar 2026-27: Winter Break Dec. 21-Jan. 1\" → \"NISD Calendar 2026-27: Winter Break Dec. 21-Jan. 1, Ends May 26\"; description, lede and first summary bullet lead with winter break"
-    },
-    {
-      "slug": "philadelphia-school-district-calendar-2026-27-holidays",
-      "changedAt": "2026-11-24",
-      "what": "title unchanged; closures H2 now \"SDP academic calendar 2026-27: every day off\"; lede now Nov. 25 then Thanksgiving Recess"
-    },
-    {
-      "slug": "lausd-calendar-2026-27-winter-break-spring-break",
-      "changedAt": "2026-11-24",
-      "what": "title unchanged; H2s now \"LAUSD winter (Christmas) break 2026\" and \"LAUSD spring break 2027\""
-    },
-    {
-      "slug": "army-navy-game-2026-date-kickoff-time-metlife-stadium-tv",
-      "changedAt": "2026-11-24",
-      "what": "title: \"Army-Navy Game Kickoff Time 2026: 3 p.m. ET on CBS, Dec. 12\" → \"Army-Navy Game 2026: Saturday, Dec. 12, 3 p.m. ET on CBS\" (Bing brief)"
-    },
-    {
-      "slug": "calendar-quarters-2027-q1-q4-dates-days",
-      "changedAt": "2026-11-24",
-      "what": "title unchanged; H2 \"When does the first quarter of 2027 end?\" added under the lede and FAQ \"When is Q1 2027?\""
-    },
-    {
-      "slug": "peak-ps5-price-crossplay-guide-2026",
-      "changedAt": "2026-11-24",
-      "what": "title unchanged; H2 \"Price by platform\" → \"How much is PEAK on PS5 and Xbox?\""
-    },
-    {
-      "slug": "baltimore-county-public-schools-calendar-2026-27-breaks",
-      "changedAt": "2026-11-24",
-      "what": "title: \"BCPS Calendar 2026-27: Winter Break Dec. 24-Jan. 1, Last Day June 17\" → \"Baltimore County BCPS Calendar 2026-27: Winter Break Dec. 24-Jan. 1\"; Broward County pointer sentence at the end of the first paragraph"
-    },
-    {
       "slug": "howard-county-public-schools-calendar-2026-27-breaks",
       "changedAt": "2026-11-26",
       "what": "title: \"HCPSS Calendar 2026-27: Winter Break Dec. 24-Jan. 1, Last Day June 8\" → \"HCPSS Calendar 2026-27: Printable PDF, Winter Break Dec. 24-Jan. 1\"; description and lede name the printable PDF"
@@ -136,21 +71,9 @@
       "what": "title: \"MMSD Calendar 2026-27: Winter Break Dec. 21 to Jan. 1\" → \"MMSD Calendar 2026-27: Winter Break Dec. 21, Spring Break March 22-26\"; description names the last day and that no full district PDF is out yet"
     },
     {
-      "slug": "free-parking-holidays-2026-meters-thanksgiving-christmas-by-city",
-      "changedAt": "2026-12-02",
-      "kind": "ux",
-      "what": "first sentence and description lead with Christmas Day and New Year's Day; table columns Christmas, New Year's, Thanksgiving, Veterans Day; Thanksgiving and Veterans Day sections moved below and in past tense; all 12 pages rechecked Dec. 2, unchanged"
-    },
-    {
       "slug": "winter-solstice-2026-december-21-shortest-day-sunset-times",
       "changedAt": "2026-12-02",
       "what": "title: \"Winter Solstice 2026: Dec. 21 at 3:50 p.m. ET, Sunset by City\" → \"Winter Solstice 2026, Dec. 21: Time by Zone, Sunset in 8 Cities\"; description as briefed, first sentence unchanged"
-    },
-    {
-      "slug": "ossaa-football-state-championships-2026-schedule",
-      "changedAt": "2026-12-02",
-      "kind": "ux",
-      "what": "Matchup column in the schedule table (Medford vs. Tipton, Pond Creek-Hunter vs. Davenport, Dewar vs. Hollis, Broken Arrow vs. Jenks, Broken Bow vs. Sallisaw, Choctaw vs. Piedmont; \"Not set\" for Dec. 10-12) and each class linked to its current OSSAA bracket; Nov. 27 semifinal results, Dec. 4 ..."
     },
     {
       "slug": "tesco-christmas-delivery-slots-2026-booking-dates-uk-supermarkets",
@@ -203,6 +126,29 @@
       "slug": "taco-bell-december-2026-menu-horchata-flamin-hot",
       "changedAt": "2026-12-09",
       "what": "title: \"Taco Bell New Menu December 2026: Horchata Freeze Arrives Dec. 10\" → unchanged; H2 \"Is Taco Bell doing a holiday meal in 2026?\" with FAQ, description per brief; Butter Chicken Chalupa and Quesadilla Dec. 10 (Dec. 3 post) and permanent Nacho Fries Dec. 10 with $1 offer Dec. 22 (Dec. 8 ..."
+    },
+    {
+      "slug": "government-funding-deadline-december-11-2026-shutdown",
+      "changedAt": "2026-12-09",
+      "kind": "ux",
+      "what": "first sentence and new first H2 \"Where the Dec. 11 funding deadline stands\" give the status as of Dec. 9; summary first bullet updated"
+    },
+    {
+      "slug": "lhsaa-prep-classic-2026-superdome-schedule-kickoff-times",
+      "changedAt": "2026-12-09",
+      "kind": "ux",
+      "what": "the 8 division cells link to their LHSAA brackets, jump line to kickoff times, tickets and TV, printable after the first paragraph"
+    },
+    {
+      "slug": "asda-christmas-opening-hours-2026-boxing-day",
+      "changedAt": "2026-12-10",
+      "what": "title: \"Asda Christmas Opening Hours 2026: Boxing Day 6 a.m. Last Year\" → \"Asda Christmas Opening Times 2026: Day by Day, Dec. 24 to Jan. 4\"; description and first sentence to \"opening times\""
+    },
+    {
+      "slug": "high-school-football-state-championships-2026-dates-by-state",
+      "changedAt": "2026-12-10",
+      "kind": "ux",
+      "what": "\"Still to play\" jump line under the lede, the six finals still ahead first in the table, played rows marked \"(played)\", Georgia, Michigan, Minnesota and Tennessee linked to their own stories"
     }
   ]
 }
