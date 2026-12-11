@@ -3,7 +3,7 @@ title: "Scottish League Cup Final 2026: Hibs v Rangers, Dec. 13 at 3 p.m."
 description: "Hibernian v Rangers is Sun., Dec. 13 at 3 p.m. UK at Hampden, live on Premier Sports. Kick-off in ET and PT, ticket prices by stand and a printable."
 type: news
 publishedAt: "2026-11-19T23:15:00-05:00"
-updatedAt: "2026-11-19T23:15:00-05:00"
+updatedAt: "2026-12-11T05:30:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["scottish league cup final 2026", "premier sports cup final 2026", "hibs v rangers league cup final", "league cup final kick off time"]
@@ -26,6 +26,7 @@ assets:
       landscape: false
       pick: "My pick"
       events:
+        - { start: "2026-12-13T14:00+00:00", tz: "Europe/London", title: "Premier Sports coverage starts", detail: "From Hampden Park", channel: "Premier Sports", airing: live, src: 8, quote: ["Premier Sports Cup Final: Hibernian v Rangers: Sun 13 December | Live from 2pm", "Coverage gets underway from Hampden Park on Sunday at 2pm on Premier Sports"] }
         - { start: "2026-12-13T15:00+00:00", tz: "Europe/London", title: "Premier Sports Cup final: Hibernian v Rangers", detail: "Barclays Hampden, Glasgow", channel: "Premier Sports", airing: live, src: 7, quote: ["Premier Sports Cup Sunday 13th December 2026 15:00 Hibernian v Rangers", "Barclays Hampden on Sunday 13 December, kick-off 3.00pm, live on Premier Sports."] }
       fill: { title: "Final score", labels: ["Hibernian", "Rangers"] }
       unconfirmed:
@@ -45,10 +46,10 @@ summary:
   - "The 2026 Scottish League Cup final, branded the Premier Sports Cup, is Hibernian v Rangers on Sunday, Dec. 13, 2026, with kick-off at 3 p.m. at Barclays Hampden in Glasgow, per the SPFL."
   - "3 p.m. in the UK is 10 a.m. ET, 9 a.m. CT and 7 a.m. PT, computed by Fresh Calendars."
   - "SPFL adult tickets are mostly £42, £49 in the North and South Stands, and £27 and £30 for concessions."
-  - "The SPFL says the final is live on Premier Sports; a U.S. broadcaster has not been announced."
+  - "Premier Sports coverage starts at 2 p.m. UK (9 a.m. ET, 6 a.m. PT) on Sunday, an hour before kick-off, per the SPFL's watch guide; a U.S. broadcaster has not been announced."
 faq:
   - q: "Is there a U.S. broadcaster for the League Cup final?"
-    a: "None has been announced. The SPFL's notice names only Premier Sports, so this page lists no U.S. channel or stream."
+    a: "None has been announced as of Dec. 11, 2026. The SPFL names only Premier Sports, whose coverage starts at 2 p.m. UK (9 a.m. ET), so this page lists no U.S. channel or stream."
   - q: "When do tickets go on sale and how are they delivered?"
     a: "The SPFL says the clubs sell tickets and announce sale details through their own channels, and no on-sale date is confirmed. Tickets are issued digitally through the Barclays Hampden app."
   - q: "Who won the League Cup final last year?"
@@ -81,6 +82,10 @@ sources:
   - title: "Premier Sports Cup Fixtures"
     url: "https://spfl.co.uk/league/league-cup/fixtures"
     publisher: "Scottish Professional Football League (SPFL)"
+  - title: "Premier Sports Cup Final: Watch guide"
+    url: "https://spfl.co.uk/news/premier-sports-cup-final-watch-guide"
+    publisher: "Scottish Professional Football League (SPFL)"
+    date: "2026-12-11"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -114,6 +119,8 @@ The SPFL gives 3.00pm, and Scotland is on Greenwich Mean Time (GMT) in December.
 | Mountain (MT) | UTC-7 | 8 a.m. |
 | Pacific (PT) | UTC-8 | 7 a.m. |
 
+Premier Sports coverage starts an hour earlier, at 2 p.m. in Glasgow, which is 9 a.m. ET, 8 a.m. CT, 7 a.m. MT and 6 a.m. PT (Fresh Calendars conversion of the SPFL watch guide time).
+
 ## How did Hibernian and Rangers reach the final?
 
 The SPFL results page lists both semi-finals: Rangers beat Aberdeen 1-0 on Sat., Oct. 31, and Hibernian beat Hearts 2-1 on Sun., Nov. 1. The Edinburgh Reporter called the Hibs result "a memorable 2-1 Premier Sports Cup semi-final win over Hearts at Barclays Hampden."
@@ -144,7 +151,7 @@ Tickets are issued digitally through the Barclays Hampden app. The clubs sell ti
 
 ## Where to watch the League Cup final
 
-The SPFL says the final is live on Premier Sports. A U.S. or other international broadcaster has not been announced by the SPFL, so none is listed here.
+The SPFL says the final is live on Premier Sports. Its [watch guide](https://spfl.co.uk/news/premier-sports-cup-final-watch-guide), published Dec. 11, 2026, says coverage starts from Hampden Park at 2 p.m. UK time on Sunday, an hour before kick-off. That is 9 a.m. ET and 6 a.m. PT, converted by Fresh Calendars. As of Dec. 11, 2026, the SPFL and Premier Sports have not named a U.S. or other international broadcaster, so none is listed here.
 
 ## Using the League Cup final watch card
 
