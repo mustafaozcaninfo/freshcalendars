@@ -988,13 +988,11 @@
  },
  {
   "slug": "best-fineliner-pens-for-bullet-journaling",
-  "type": "legacy",
-  "primary_query": "best fineliner pens for bullet journaling: tip widths in inches",
-  "cluster": "best-fineliner-pens-for-bullet-journaling",
   "id": 24,
   "title": "Best Fineliner Pens for Bullet Journaling: Tip Widths in Inches",
-  "enabled": true,
-  "published_at": "2026-11-14T12:00:00.000000Z",
+  "type": "best",
+  "primary_query": "best fineliner pens for bullet journaling: tip widths in inches",
+  "cluster": "best-fineliner-pens-for-bullet-journaling",
   "products": [
    961,
    962,
@@ -1002,7 +1000,7 @@
    987,
    988,
    1546,
-   1550
+   2268
   ],
   "h2": [
    "How the seven fineliner sets were chosen",
@@ -1012,10 +1010,26 @@
    "Lowest cost per pen: the 10-color 0.38 mm fiber-nib set",
    "The full range: Sakura Pigma Micron 73-pen color set",
    "A fineliner and a brush in one marker: Ohuhu 60-color dual tip",
-   "Brush and fine tip on one pen: Zebra doodler'z, 18 colors",
+   "One black pen at 0.5 mm: Faber-Castell PITT Artist Pen",
    "How thin should a bullet journal fineliner be?",
    "Do fineliners bleed through bullet journal paper?"
-  ]
+  ],
+  "related": [],
+  "image": "existing",
+  "published_at": "2026-11-14T12:00:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-11",
+  "refresh_by": null,
+  "prices": {
+   "961": 7.39,
+   "962": 15.45,
+   "981": 25.99,
+   "987": 155.94,
+   "988": 15.66,
+   "1546": 17.99,
+   "2268": 5.99
+  }
  },
  {
   "slug": "best-colored-pencils-for-journaling",
@@ -4244,7 +4258,7 @@
   "slug": "best-pocket-notebooks",
   "id": 107,
   "title": "Best Pocket Notebooks: 10 Compared by Size, Paper and Page Cost",
-  "type": "legacy",
+  "type": "best",
   "primary_query": "best pocket notebooks: 10 compared by size, paper and page cost",
   "cluster": "best-pocket-notebooks",
   "products": [
@@ -4252,10 +4266,10 @@
    831,
    832,
    836,
+   838,
    840,
    909,
    1692,
-   1697,
    2721,
    3111
   ],
@@ -4266,25 +4280,26 @@
    "Three A6-family hardcovers",
    "Most pages in one book: 366 lined pages in 3.7 x 6.8 inches",
    "Two packs at exactly 3.5 x 5.5 inches",
-   "For bulk: ZCZN, 60 notebooks of 60 pages",
+   "For a dozen small books: Lzerking, 12 notebooks of 60 pages",
    "Does 3.5 x 5.5 inches fit your pocket?",
    "Printables and reading to carry with a pocket notebook"
   ],
   "related": [],
-  "image": null,
+  "image": "existing",
   "published_at": "2026-11-24T07:45:00.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-11",
   "refresh_by": null,
   "prices": {
    "829": 6.99,
    "831": 8.98,
    "832": 7.99,
    "836": 11.99,
+   "838": 9.49,
    "840": 6.99,
    "909": 14.95,
-   "1697": 24.99,
+   "1692": 15.87,
    "2721": 15.84,
    "3111": 20.7
   }
@@ -4840,12 +4855,12 @@
   "products": [
    274,
    290,
+   934,
    935,
    938,
    950,
    957,
    1425,
-   9247,
    10398
   ],
   "h2": [
@@ -4865,16 +4880,17 @@
   "published_at": "2026-11-26T14:19:14.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-11",
   "refresh_by": "2027-01-07",
   "prices": {
    "274": 13.99,
+   "290": 29.99,
+   "934": 17.99,
    "935": 5.99,
    "938": 9.98,
    "950": 9.99,
    "957": 7.99,
    "1425": 9.99,
-   "9247": 7.99,
    "10398": 14.99
   }
  },
@@ -6477,8 +6493,8 @@
    5042,
    5046,
    5048,
-   5059,
    5062,
+   8230,
    8245,
    8246,
    8274,
@@ -6502,15 +6518,16 @@
   "published_at": "2026-11-19T08:35:23.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-11",
   "refresh_by": "2026-12-24",
   "prices": {
    "5029": 17.99,
    "5034": 23.9,
+   "5042": 64.99,
    "5046": 59.99,
    "5048": 44.99,
-   "5059": 34.79,
    "5062": 25.99,
+   "8230": 24.98,
    "8245": 38.99,
    "8246": 49.99,
    "8274": 28.79,
@@ -6521,20 +6538,19 @@
  {
   "slug": "chocolate-advent-calendars",
   "id": 153,
-  "title": "Best Chocolate Advent Calendars: 10 Ranked by Cost per Day",
+  "title": "Best Chocolate Advent Calendars: 9 Ranked by Cost per Day",
   "type": "best",
   "primary_query": "best chocolate advent calendar",
   "cluster": "chocolate-advent",
   "products": [
    3755,
    3760,
-   3761,
    3764,
+   3765,
    3766,
    3779,
    3784,
    3788,
-   3796,
    3798
   ],
   "h2": [
@@ -6559,19 +6575,18 @@
   "published_at": "2026-11-19T08:36:01.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-19",
+  "price_checked": "2026-12-11",
   "refresh_by": "2026-11-27",
   "prices": {
-   "3755": 35.45,
-   "3760": 9.99,
-   "3761": 18.95,
-   "3764": 22.45,
-   "3766": 25.64,
+   "3755": 29.95,
+   "3760": 6.99,
+   "3764": 22.37,
+   "3765": 7.99,
+   "3766": 24.9,
    "3779": 6.5,
-   "3784": 8.98,
-   "3788": 19.25,
-   "3796": 9.88,
-   "3798": 16.95
+   "3784": 6.99,
+   "3788": 18.99,
+   "3798": 9.99
   }
  },
  {
@@ -6808,12 +6823,12 @@
    4039,
    4466,
    4468,
-   4471,
    4474,
    4482,
    4484,
    4485,
    4498,
+   4504,
    4519
   ],
   "h2": [
@@ -6832,18 +6847,18 @@
   "published_at": "2026-11-19T04:02:35.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-11",
   "refresh_by": "2027-01-07",
   "prices": {
    "4039": 14.99,
    "4466": 13.99,
    "4468": 9.99,
-   "4471": 25.59,
-   "4474": 9.99,
+   "4474": 12.99,
    "4482": 23.99,
    "4484": 29.99,
    "4485": 13.59,
    "4498": 16.99,
+   "4504": 13.99,
    "4519": 78.97
   }
  },
@@ -9361,23 +9376,23 @@
   "primary_query": "book lover advent calendar",
   "cluster": "book-lover-advent",
   "products": [
-   5731,
    5732,
    5733,
    5740,
    5741,
    5745,
    5746,
-   8212
+   8212,
+   8216
   ],
   "h2": [
    "How we picked these book lover advent calendars",
-   "Cheapest per door: Engfa 24 Mini Books",
+   "Complete short stories: Engfa 24 Mini Books",
    "Readable pocket classics: Uiseba 24 Classics",
    "Double-door surprise: Tinrbip 24 Books",
-   "Tree ornaments you reuse: Ubbtwj 24 Readable Ornaments",
+   "Cheapest per door: Ubbtwj 24 Readable Ornaments",
    "Twenty-five days of classics: Hardwind Vol. II",
-   "A finished bookcase to keep: Ronstone 24 Books",
+   "Flat romance ornaments: Romance Reader 24 Book Ornaments",
    "Reading card and prompts: Kydqiener 24 Classics",
    "A 12-day romance for couples: Christmas Eve Love Story Book",
    "Are the mini books in a book lover advent calendar full stories?",
@@ -9393,17 +9408,17 @@
   "published_at": "2026-11-21T21:11:09.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-21",
+  "price_checked": "2026-12-11",
   "refresh_by": "2026-12-21",
   "prices": {
-   "5731": 36.99,
    "5732": 23.99,
    "5733": 29.99,
-   "5740": 18.99,
-   "5741": 21.1,
-   "5745": 14.39,
-   "5746": 34.19,
-   "8212": 17.99
+   "5740": 12.99,
+   "5741": 27.98,
+   "5745": 17.09,
+   "5746": 49.99,
+   "8212": 17.99,
+   "8216": 21.99
   }
  },
  {
@@ -9870,8 +9885,8 @@
    4200,
    4258,
    4517,
-   5731,
-   8026
+   8026,
+   8216
   ],
   "h2": [
    "How we chose these adult advent calendars",
@@ -9891,17 +9906,17 @@
   "published_at": "2026-11-21T21:15:54.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-21",
+  "price_checked": "2026-12-11",
   "refresh_by": "2026-12-21",
   "prices": {
    "3309": 12.99,
    "3342": 16.99,
    "3889": 20.73,
-   "4200": 28.99,
-   "4258": 17.69,
+   "4200": 30.99,
+   "4258": 19.99,
    "4517": 15.99,
-   "5731": 36.99,
-   "8026": 22.55
+   "8026": 29.99,
+   "8216": 21.99
   }
  },
  {
