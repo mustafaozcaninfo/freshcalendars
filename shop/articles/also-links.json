@@ -88,5 +88,10 @@
  "undated-hourly-planners-under-15": {"say": "For hourly rows without dates, see [undated hourly planners under $15 by hours printed]."},
  "visual-timers-for-classroom": {"say": "For a room of students, see [visual timers for the classroom by display size]."},
  "visual-timers-under-15": {"say": "At the lowest prices, see [visual timers under $15: silent, flip and wind-up]."},
- "wooden-perpetual-calendars": {"say": "For block sets, see [wooden perpetual calendars by price and size].", "from": ["desk-calendars-under-15"]}
+ "wooden-perpetual-calendars": {"say": "For block sets, see [wooden perpetual calendars by price and size].", "from": ["desk-calendars-under-15"]},
+ "papier-planner-alternatives": {"say": "For hardcover planners with a designed cover, see [Papier planner alternatives for 2027].", "from": ["bloom-daily-planners-alternatives", "erin-condren-planner-alternatives"]},
+ "at-a-glance-vs-blue-sky-planners": {"say": "To set the two office brands side by side, see [AT-A-GLANCE vs Blue Sky planners at two sizes].", "from": ["at-a-glance-planner-alternatives", "blue-sky-planner-alternatives"]},
+ "brave-elk-daily-planner-review": {"say": "For one page-a-day book read line by line, see the [Brave Elk 2027 daily planner review].", "from": ["best-daily-planners", "daily-planners-under-20"]},
+ "loud-alarm-clocks-for-heavy-sleepers": {"say": "If a standard alarm does not wake you, see [loud alarm clocks for heavy sleepers ranked by decibels].", "from": ["alarm-clocks-under-20", "best-sunrise-alarm-clocks"]},
+ "hobonichi-alternatives": {"say": "For Japanese-style daily books, see [Hobonichi alternatives for 2027 by size].", "from": ["leuchtturm1917-daily-planner-alternatives", "moleskine-pocket-planner-alternatives"]}
 }
