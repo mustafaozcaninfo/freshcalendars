@@ -2043,43 +2043,55 @@
  {
   "slug": "hobonichi-alternatives",
   "id": 49,
-  "title": "Hobonichi Alternatives: 7 Planners and Notebooks by Size and Cost",
+  "title": "Hobonichi Alternatives 2027: 9 Planners by Size and Pages",
   "type": "alternatives",
-  "primary_query": "hobonichi alternatives: 7 a6 to a5 options compared by size and cost",
+  "primary_query": "hobonichi alternatives",
   "cluster": "hobonichi-alternatives",
   "products": [
-   135,
-   208,
-   460,
-   463,
-   829,
-   840,
-   1832
+   2064,
+   10137,
+   10914,
+   11568,
+   11600,
+   11601,
+   11795,
+   11804,
+   12459,
+   12475
   ],
   "h2": [
-   "What does the Hobonichi Techo Original offer?",
-   "How we chose these Hobonichi alternatives",
-   "Which Hobonichi alternative is closest to A6 size?",
-   "Is there a Hobonichi alternative with a page for every day?",
-   "Which Hobonichi alternative has dot-grid pages?",
-   "What if I want one line a day for five years?",
-   "Can a notebook and a printed calendar replace a dated Hobonichi page?",
-   "When is the original still the right buy?"
+   "How we picked these Hobonichi stand-ins",
+   "How do the Hobonichi Techo and its alternatives compare on size, paper and pages?",
+   "What does each Hobonichi stand-in cost per 100 pages?",
+   "Which planners stand in for the Hobonichi A6 Original?",
+   "Which planners stand in for the Hobonichi Techo Cousin A5?",
+   "Which planners stand in for Hobonichi Weeks?",
+   "Do these planners start on the right date for 2027?",
+   "When is the Hobonichi Techo Cousin still the right buy?",
+   "More hardcover choices on the shop"
   ],
-  "related": [],
+  "related": [
+   "leuchtturm1917-daily-planner-alternatives",
+   "moleskine-pocket-planner-alternatives",
+   "moleskine-daily-planner-alternatives"
+  ],
   "image": "existing",
   "published_at": "2026-11-19T14:30:00.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
-  "refresh_by": "2026-12-24",
+  "price_checked": "2026-12-11",
+  "refresh_by": "2027-01-11",
   "prices": {
-   "135": 24.95,
-   "208": 8.99,
-   "460": 18.99,
-   "463": 13.01,
-   "840": 6.99,
-   "1832": 47.6
+   "2064": 32.5,
+   "10137": 26.59,
+   "10914": 27.99,
+   "11568": 28.95,
+   "11600": 16.99,
+   "11601": 19.99,
+   "11795": 64.9,
+   "11804": 25.99,
+   "12459": 23.0,
+   "12475": 25.0
   }
  },
  {
@@ -7490,20 +7502,22 @@
  {
   "slug": "cat-advent-calendars",
   "id": 171,
-  "title": "Cat Advent Calendar: 4 Treat and Fillable Picks by Cost per Day",
+  "title": "Cat Advent Calendar: 6 Treat, Toy and Fillable Picks by Cost per Day",
   "type": "best",
   "primary_query": "cat advent calendar",
   "cluster": "cat-advent",
   "products": [
+   5027,
    5038,
    5044,
    5058,
+   5069,
    8276
   ],
   "h2": [
    "How we chose these cat advent calendars",
-   "Treat, figurine or empty: which cat advent calendar to pick?",
-   "When does a cat advent calendar start in December?",
+   "Treat, toy, figurine or empty: which cat advent calendar to pick?",
+   "Is it too late to buy a cat advent calendar on Dec. 11?",
    "Every cat advent calendar here, by cost per day",
    "Which cat advent calendars can you refill?",
    "Which cat advent calendars skip treats?",
@@ -7517,13 +7531,15 @@
   "published_at": "2026-11-19T08:57:54.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-19",
-  "refresh_by": "2026-11-27",
+  "price_checked": "2026-12-11",
+  "refresh_by": "2027-01-11",
   "prices": {
-   "5038": 21.99,
-   "5044": 15.19,
-   "5058": 24.99,
-   "8276": 27.99
+   "5027": 33.99,
+   "5038": 19.99,
+   "5044": 16.99,
+   "5058": 19.99,
+   "5069": 19.99,
+   "8276": 17.99
   }
  },
  {
@@ -12711,6 +12727,137 @@
    "5418": 699.99,
    "6076": 599.99,
    "9938": 539.99
+  }
+ },
+ {
+  "slug": "at-a-glance-vs-blue-sky-planners",
+  "id": 276,
+  "title": "AT-A-GLANCE vs Blue Sky Planner: 12 Monthly Views Against 18",
+  "type": "versus",
+  "primary_query": "at-a-glance vs blue sky planner",
+  "cluster": "at-a-glance-vs-blue-sky",
+  "products": [
+   3262,
+   12517,
+   12541,
+   12556
+  ],
+  "h2": [
+   "Which is better at 8.5 x 11 inches, AT-A-GLANCE or Blue Sky Sophie?",
+   "How do the 5 x 8 inch DayMinder and Blue Sky Solid Sorbet differ?",
+   "Does the Blue Sky planner start before January 2027?",
+   "How much do the AT-A-GLANCE and Blue Sky planners cost per month?",
+   "What do the AT-A-GLANCE and Blue Sky listings have in common?",
+   "Should you buy AT-A-GLANCE or Blue Sky?"
+  ],
+  "related": [
+   "at-a-glance-planner-alternatives",
+   "blue-sky-planner-alternatives",
+   "weekly-planners-8-5-x-11-under-20"
+  ],
+  "image": "https://images.pexels.com/photos/41550561/pexels-photo-41550561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "published_at": "2026-12-11T09:21:59.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-11",
+  "refresh_by": "2027-01-11",
+  "prices": {
+   "3262": 18.99,
+   "12517": 16.99,
+   "12541": 19.21,
+   "12556": 16.99
+  }
+ },
+ {
+  "slug": "brave-elk-daily-planner-review",
+  "id": 277,
+  "title": "BRAVE ELK 2027 Daily Planner Review: Score 4.7, Size Not Stated",
+  "type": "review",
+  "primary_query": "brave elk 2027 daily planner review",
+  "cluster": "brave-elk-daily-planner-review",
+  "products": [
+   1064,
+   10125,
+   10137,
+   10914
+  ],
+  "h2": [
+   "What does the BRAVE ELK 2027 daily planner listing state?",
+   "What does the BRAVE ELK listing leave out?",
+   "How does the BRAVE ELK planner compare on cost per month?",
+   "Who should pick a planner other than the BRAVE ELK?",
+   "Is the BRAVE ELK daily planner the right size and layout?"
+  ],
+  "related": [
+   "bloom-daily-planners-hourly-planner-review",
+   "best-daily-planners",
+   "daily-planners-under-20"
+  ],
+  "image": "https://images.unsplash.com/photo-1632772998001-cc9bf6f7c852?ixid=M3w5NTExMTl8MHwxfHNlYXJjaHwxfHxkYWlseSUyMHBsYW5uZXIlMjBob3VybHl8ZW58MXwwfHx8MTc5Njk4MDkzOXww&ixlib=rb-4.1.0&w=2400&fit=max&q=85&fm=jpg",
+  "published_at": "2026-12-11T09:22:17.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-11",
+  "refresh_by": "2027-01-11",
+  "prices": {
+   "1064": 17.09,
+   "10125": 12.99,
+   "10137": 26.59,
+   "10914": 27.99
+  }
+ },
+ {
+  "slug": "papier-planner-alternatives",
+  "id": 278,
+  "title": "Papier Planner Alternatives: 9 Hardcovers, Priced by Week",
+  "type": "alternatives",
+  "primary_query": "papier planner alternatives",
+  "cluster": "papier-planner-alternatives",
+  "products": [
+   400,
+   10095,
+   10211,
+   11570,
+   11572,
+   11573,
+   11580,
+   11798,
+   11801,
+   11802
+  ],
+  "h2": [
+   "How we picked these Papier stand-ins",
+   "How do Papier and its alternatives compare on size, paper and layout?",
+   "What does each Papier alternative cost per week covered?",
+   "Which Papier alternative has a designed cover?",
+   "Which Papier alternative has a linen or cloth cover?",
+   "Which Papier alternative has a page a day and 100gsm paper?",
+   "When is a Papier planner still the right buy?",
+   "Do Papier alternatives start on the right date for 2027?",
+   "More planners like Papier in the shop"
+  ],
+  "related": [
+   "bloom-daily-planners-alternatives",
+   "erin-condren-planner-alternatives",
+   "day-designer-alternatives"
+  ],
+  "image": "https://images.pexels.com/photos/6373290/pexels-photo-6373290.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "published_at": "2026-12-11T09:23:46.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-11",
+  "refresh_by": "2027-01-11",
+  "prices": {
+   "400": 12.99,
+   "10095": 22.95,
+   "10211": 15.99,
+   "11570": 20.99,
+   "11572": 17.8,
+   "11573": 22.95,
+   "11580": 24.99,
+   "11798": 27.2,
+   "11801": 25.99,
+   "11802": 21.99
   }
  }
 ]
