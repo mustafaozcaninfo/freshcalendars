@@ -1,0 +1,149 @@
+{
+ "publicationDate": "2026-12-11",
+ "constructors": [
+  "Joel Fagliano"
+ ],
+ "width": 5,
+ "height": 5,
+ "cells": [
+  "A",
+  "P",
+  "P",
+  "S",
+  null,
+  "F",
+  "O",
+  "R",
+  "T",
+  null,
+  "C",
+  "L",
+  "O",
+  "U",
+  "T",
+  null,
+  "E",
+  "L",
+  "M",
+  "O",
+  null,
+  "S",
+  "E",
+  "P",
+  "T"
+ ],
+ "clues": [
+  {
+   "direction": "Across",
+   "label": "1",
+   "text": "Clickable icons on a smart TV",
+   "cells": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "5",
+   "text": "Florida's ___ Lauderdale",
+   "cells": [
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "6",
+   "text": "Something chased by social media influencers",
+   "cells": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "8",
+   "text": "Furry red Muppet",
+   "cells": [
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "9",
+   "text": "Month whose name comes from the Latin word for \"seven,\" except it's not seventh: Abbr.",
+   "cells": [
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "1",
+   "text": "Half of the N.F.L.: Abbr.",
+   "cells": [
+    0,
+    5,
+    10
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "2",
+   "text": "Things seen in subway cars and firehouses",
+   "cells": [
+    1,
+    6,
+    11,
+    16,
+    21
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "3",
+   "text": "Uneducated worker, in Orwell's \"1984\"",
+   "cells": [
+    2,
+    7,
+    12,
+    17,
+    22
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "4",
+   "text": "Totally puzzle",
+   "cells": [
+    3,
+    8,
+    13,
+    18,
+    23
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "7",
+   "text": "Little kid",
+   "cells": [
+    14,
+    19,
+    24
+   ]
+  }
+ ]
+}

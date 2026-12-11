@@ -1,0 +1,1104 @@
+{
+ "editor": "Will Shortz",
+ "publicationDate": "2026-12-11",
+ "constructors": [
+  "Blake Slonecker"
+ ],
+ "width": 15,
+ "height": 15,
+ "cells": [
+  "G",
+  "R",
+  "A",
+  "F",
+  null,
+  "O",
+  "T",
+  "H",
+  "E",
+  "R",
+  null,
+  "C",
+  "E",
+  "S",
+  "T",
+  "R",
+  "O",
+  "M",
+  "A",
+  null,
+  "R",
+  "O",
+  "U",
+  "T",
+  "E",
+  null,
+  "O",
+  "V",
+  "E",
+  "R",
+  "A",
+  "L",
+  "I",
+  "T",
+  "T",
+  "L",
+  "E",
+  "H",
+  "E",
+  "L",
+  "P",
+  "H",
+  "E",
+  "R",
+  "E",
+  "D",
+  "O",
+  "G",
+  "T",
+  "R",
+  "O",
+  "T",
+  null,
+  "R",
+  "E",
+  "L",
+  "E",
+  "N",
+  "T",
+  "S",
+  null,
+  null,
+  "L",
+  "I",
+  "O",
+  "N",
+  "H",
+  "U",
+  "N",
+  "T",
+  "E",
+  "R",
+  "S",
+  null,
+  null,
+  "S",
+  "C",
+  "A",
+  "R",
+  "Y",
+  null,
+  "E",
+  "S",
+  "A",
+  null,
+  "D",
+  "E",
+  "U",
+  "C",
+  "E",
+  "W",
+  "A",
+  "D",
+  "E",
+  null,
+  "A",
+  "P",
+  "O",
+  "L",
+  "O",
+  null,
+  "S",
+  "P",
+  "A",
+  "M",
+  "O",
+  "C",
+  "T",
+  null,
+  null,
+  "R",
+  "A",
+  "T",
+  "O",
+  "N",
+  null,
+  null,
+  "T",
+  "B",
+  "A",
+  "O",
+  "T",
+  "O",
+  "H",
+  null,
+  "T",
+  "R",
+  "O",
+  "P",
+  "E",
+  null,
+  "S",
+  "H",
+  "A",
+  "I",
+  "N",
+  "I",
+  "S",
+  "E",
+  "I",
+  null,
+  "T",
+  "U",
+  "T",
+  null,
+  "C",
+  "C",
+  "E",
+  "L",
+  "L",
+  null,
+  null,
+  "E",
+  "A",
+  "R",
+  "L",
+  "Y",
+  "R",
+  "I",
+  "S",
+  "E",
+  "R",
+  "S",
+  null,
+  null,
+  "T",
+  "H",
+  "E",
+  "R",
+  "M",
+  "A",
+  "L",
+  null,
+  "M",
+  "I",
+  "N",
+  "I",
+  "C",
+  "A",
+  "R",
+  "B",
+  "U",
+  "Y",
+  "S",
+  "A",
+  "P",
+  "I",
+  "G",
+  "I",
+  "N",
+  "A",
+  "P",
+  "O",
+  "K",
+  "E",
+  "S",
+  "L",
+  "O",
+  "E",
+  null,
+  "A",
+  "N",
+  "I",
+  "S",
+  "E",
+  null,
+  "T",
+  "R",
+  "I",
+  "S",
+  "P",
+  "L",
+  "U",
+  "S",
+  null,
+  "Z",
+  "E",
+  "S",
+  "T",
+  "S",
+  null,
+  "S",
+  "E",
+  "N",
+  "T"
+ ],
+ "clues": [
+  {
+   "direction": "Across",
+   "label": "1",
+   "text": "Longtime rival of Navratilova",
+   "cells": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "5",
+   "text": "Self's counterpart, philosophically",
+   "cells": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "10",
+   "text": "\"___ magnifique!\"",
+   "cells": [
+    11,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "14",
+   "text": "Home of la Fontana di Trevi",
+   "cells": [
+    15,
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "15",
+   "text": "En ___",
+   "cells": [
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "16",
+   "text": "Common bet in sports",
+   "cells": [
+    26,
+    27,
+    28,
+    29
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "17",
+   "text": "\"I can't lift this sofa all by myself\"",
+   "cells": [
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "20",
+   "text": "Easy pace",
+   "cells": [
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "21",
+   "text": "Eases up",
+   "cells": [
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "22",
+   "text": "Some Serengeti poachers",
+   "cells": [
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "24",
+   "text": "Chilling",
+   "cells": [
+    75,
+    76,
+    77,
+    78,
+    79
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "26",
+   "text": "Celle-là, across the Pyrenees",
+   "cells": [
+    81,
+    82,
+    83
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "27",
+   "text": "40-40",
+   "cells": [
+    85,
+    86,
+    87,
+    88,
+    89
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "30",
+   "text": "Go just part way in",
+   "cells": [
+    90,
+    91,
+    92,
+    93
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "31",
+   "text": "Ohno on skates",
+   "cells": [
+    95,
+    96,
+    97,
+    98,
+    99
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "33",
+   "text": "Much 29-Down nowadays",
+   "cells": [
+    101,
+    102,
+    103,
+    104
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "34",
+   "text": "___ 1, Intl. Coffee Day",
+   "cells": [
+    105,
+    106,
+    107
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "35",
+   "text": "Finger, in a way",
+   "cells": [
+    110,
+    111,
+    112,
+    113,
+    114
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "36",
+   "text": "Schedule placeholder",
+   "cells": [
+    117,
+    118,
+    119
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "37",
+   "text": "Tho",
+   "cells": [
+    120,
+    121,
+    122,
+    123
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "39",
+   "text": "Enemies-to-lovers or rags-to-riches, in fiction",
+   "cells": [
+    125,
+    126,
+    127,
+    128,
+    129
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "40",
+   "text": "___ Gilgeous-Alexander, two-time N.B.A. M.V.P.",
+   "cells": [
+    131,
+    132,
+    133,
+    134
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "41",
+   "text": "Second-generation Japanese American",
+   "cells": [
+    135,
+    136,
+    137,
+    138,
+    139
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "43",
+   "text": "When repeated, a verbal slap on the wrist",
+   "cells": [
+    141,
+    142,
+    143
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "44",
+   "text": "Flashlight battery",
+   "cells": [
+    145,
+    146,
+    147,
+    148,
+    149
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "45",
+   "text": "Ones up in the dark?",
+   "cells": [
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "48",
+   "text": "Like long johns",
+   "cells": [
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "50",
+   "text": "Subcompact",
+   "cells": [
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "53",
+   "text": "Doesn't know what one's getting",
+   "cells": [
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "55",
+   "text": "Cousin of a plum",
+   "cells": [
+    195,
+    196,
+    197,
+    198
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "56",
+   "text": "Word after star or before seed",
+   "cells": [
+    200,
+    201,
+    202,
+    203,
+    204
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "57",
+   "text": "Speaker in Cooperstown",
+   "cells": [
+    206,
+    207,
+    208,
+    209
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "58",
+   "text": "___ size",
+   "cells": [
+    210,
+    211,
+    212,
+    213
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "59",
+   "text": "Twists at the bar",
+   "cells": [
+    215,
+    216,
+    217,
+    218,
+    219
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "60",
+   "text": "Meaning of some swoosh sounds",
+   "cells": [
+    221,
+    222,
+    223,
+    224
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "1",
+   "text": "Homecoming participant, informally",
+   "cells": [
+    0,
+    15,
+    30,
+    45
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "2",
+   "text": "Brand with the slogan \"Do you love anyone enough to give them your last ___?\"",
+   "cells": [
+    1,
+    16,
+    31,
+    46
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "3",
+   "text": "\"What a lifesaver!\"",
+   "cells": [
+    2,
+    17,
+    32,
+    47,
+    62,
+    77,
+    92,
+    107,
+    122,
+    137,
+    152,
+    167,
+    182,
+    197,
+    212
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "4",
+   "text": "Feature of a bike good on snow",
+   "cells": [
+    3,
+    18,
+    33,
+    48,
+    63,
+    78,
+    93
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "5",
+   "text": "DuPont's debut acrylic fiber",
+   "cells": [
+    5,
+    20,
+    35,
+    50,
+    65
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "6",
+   "text": "Stand on a platform?",
+   "cells": [
+    6,
+    21,
+    36,
+    51,
+    66,
+    81,
+    96,
+    111,
+    126,
+    141,
+    156,
+    171,
+    186,
+    201,
+    216
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "7",
+   "text": "\"Wha …?\"",
+   "cells": [
+    7,
+    22,
+    37
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "8",
+   "text": "Real glass-half-full type",
+   "cells": [
+    8,
+    23,
+    38,
+    53,
+    68,
+    83,
+    98,
+    113,
+    128,
+    143,
+    158,
+    173,
+    188,
+    203,
+    218
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "9",
+   "text": "Sublease",
+   "cells": [
+    9,
+    24,
+    39,
+    54,
+    69
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "10",
+   "text": "Comes together",
+   "cells": [
+    11,
+    26,
+    41,
+    56,
+    71,
+    86,
+    101
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "11",
+   "text": "Ties it",
+   "cells": [
+    12,
+    27,
+    42,
+    57,
+    72,
+    87,
+    102,
+    117,
+    132,
+    147,
+    162,
+    177,
+    192,
+    207,
+    222
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "12",
+   "text": "Spanish artist whose name is a Spanish number in reverse",
+   "cells": [
+    13,
+    28,
+    43,
+    58
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "13",
+   "text": "12-Down in reverse",
+   "cells": [
+    14,
+    29,
+    44,
+    59
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "18",
+   "text": "City of Paris?",
+   "cells": [
+    34,
+    49,
+    64,
+    79
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "19",
+   "text": "Begged",
+   "cells": [
+    40,
+    55,
+    70,
+    85
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "23",
+   "text": "Series of base performances",
+   "cells": [
+    67,
+    82,
+    97,
+    112,
+    127,
+    142,
+    157
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "24",
+   "text": "Show lightheadedness, in a way",
+   "cells": [
+    75,
+    90,
+    105,
+    120,
+    135
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "25",
+   "text": "Some xerophiles",
+   "cells": [
+    76,
+    91,
+    106,
+    121,
+    136
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "28",
+   "text": "Intriguing group",
+   "cells": [
+    88,
+    103,
+    118,
+    133,
+    148
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "29",
+   "text": "A lot of this is 33-Across",
+   "cells": [
+    89,
+    104,
+    119,
+    134,
+    149
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "31",
+   "text": "\"The most intense mode of individualism that the world has known,\" per Oscar Wilde",
+   "cells": [
+    95,
+    110,
+    125
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "32",
+   "text": "Middle of many area codes",
+   "cells": [
+    99,
+    114,
+    129
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "38",
+   "text": "Vehicles leading some processions",
+   "cells": [
+    123,
+    138,
+    153,
+    168,
+    183,
+    198,
+    213
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "40",
+   "text": "Programmers' output",
+   "cells": [
+    131,
+    146,
+    161,
+    176,
+    191,
+    206,
+    221
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "42",
+   "text": "___ Rombauer, author of \"Joy of Cooking\"",
+   "cells": [
+    139,
+    154,
+    169,
+    184
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "44",
+   "text": "John who has been a 17-time W.W.E. world champion",
+   "cells": [
+    145,
+    160,
+    175,
+    190
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "46",
+   "text": "World's highest national capital",
+   "cells": [
+    155,
+    170,
+    185,
+    200,
+    215
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "47",
+   "text": "Reciprocals of cosecants",
+   "cells": [
+    159,
+    174,
+    189,
+    204,
+    219
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "48",
+   "text": "Baker's shortening?",
+   "cells": [
+    165,
+    180,
+    195,
+    210
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "49",
+   "text": "Husk",
+   "cells": [
+    166,
+    181,
+    196,
+    211
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "51",
+   "text": "Homologous",
+   "cells": [
+    178,
+    193,
+    208,
+    223
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "52",
+   "text": "Half of R&R",
+   "cells": [
+    179,
+    194,
+    209,
+    224
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "54",
+   "text": "Grunts",
+   "cells": [
+    187,
+    202,
+    217
+   ]
+  }
+ ]
+}
