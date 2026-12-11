@@ -1,9 +1,9 @@
 ---
 title: "New on HBO Max December 2026: Harry Potter Dec. 25, 88 Titles"
-description: "HBO Max adds 88 titles in December 2026, led by Harry Potter on Fri., Dec. 25 and C.B. Strike on Mon., Dec. 7. Full dated list and a free printable."
+description: "HBO Max adds 88 titles in December 2026, led by Harry Potter on Fri., Dec. 25; C.B. Strike arrived Dec. 7. Full dated list and a free printable."
 type: news
 publishedAt: "2026-11-29T22:40:00-05:00"
-updatedAt: "2026-11-29T22:40:00-05:00"
+updatedAt: "2026-12-10T16:52:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["new on HBO Max December 2026", "what's coming to HBO Max in December 2026", "HBO Max December 2026 schedule", "Harry Potter HBO Max release date"]
@@ -11,7 +11,7 @@ assets:
   overlay: true
   kicker: "HBO Max, December 2026"
   date: "2026-12-25"
-  card: { top: "Harry Potter series on HBO Max", big: "Fri., Dec. 25", bottom: "C.B. Strike arrives Mon., Dec. 7" }
+  card: { top: "Harry Potter series on HBO Max", big: "Fri., Dec. 25", bottom: "C.B. Strike arrived Mon., Dec. 7" }
   printable:
     kit: release-tracker
     slug: hbo-max-december-2026-release-calendar
@@ -57,13 +57,13 @@ downloads:
 summary:
   - "HBO Max adds 88 titles in December 2026, according to TheWrap, TV Guide and Comic Book Resources (CBR), which agree on every date."
   - "Harry Potter and the Philosopher's Stone, season 1, is listed for Fri., Dec. 25; the premiere time is not yet announced."
-  - "C.B. Strike: The Running Grave arrives Mon., Dec. 7, and Luther seasons 1-5 on Wed., Dec. 16."
+  - "C.B. Strike: The Running Grave arrived Mon., Dec. 7, and Luther seasons 1-5 on Wed., Dec. 16."
   - "Tue., Dec. 1 carries 53 titles, mostly films, including the Rocky series and the Scream sequels."
 faq:
   - q: "When does the Harry Potter series come out on HBO Max?"
     a: "Fri., Dec. 25, 2026, according to TheWrap, TV Guide and CBR. The premiere time is not yet announced."
   - q: "What time do new HBO shows premiere in December 2026?"
-    a: "HBO's page lists Seized on Dec. 1 at 9 p.m., My Favorite Murder on Dec. 3 at 9 p.m. and It's Florida, Man season 3 on Dec. 4 at 10 p.m., on HBO. The newsroom lists give no times."
+    a: "HBO's page listed Seized on Dec. 1 at 9 p.m., My Favorite Murder on Dec. 3 at 9 p.m. and It's Florida, Man season 3 on Dec. 4 at 10 p.m., on HBO; all three have aired. The newsroom lists give no times."
   - q: "What is leaving HBO Max in December 2026?"
     a: "No departures are confirmed in the three lists checked."
   - q: "How much does HBO Max cost in December 2026?"
@@ -100,17 +100,17 @@ related: [new-on-netflix-december-2026-release-dates, new-on-hulu-december-2026-
 draft: false
 ---
 
-**HBO Max adds 88 titles in December 2026, led by Harry Potter and the Philosopher's Stone on Fri., Dec. 25 and C.B. Strike: The Running Grave on Mon., Dec. 7.** TheWrap, TV Guide and Comic Book Resources (CBR) list the same title on the same date in every row below.
+**HBO Max adds 88 titles in December 2026, led by Harry Potter and the Philosopher's Stone on Fri., Dec. 25 and C.B. Strike: The Running Grave, which arrived on Mon., Dec. 7.** TheWrap, TV Guide and Comic Book Resources (CBR) list the same title on the same date in every row below.
 
 ## HBO Max new releases by date, December 2026
 
 | Date | Title | Type or network |
 |---|---|---|
-| Tue., Dec. 1 | Seized | HBO Original (9 p.m. on HBO) |
+| Tue., Dec. 1 | Seized | HBO Original (aired 9 p.m. on HBO) |
 | Tue., Dec. 1 | 90 Day Diaries: Sleigh the Holidays, season 1 | The Learning Channel (TLC) |
 | Tue., Dec. 1 | 51 films: A Star Is Born (1954), A Star Is Born (1976), A Star Is Born (2018), A Star Is Born: Extended; Bad Times at the El Royale; The Band Wagon; BlacKkKlansman; Broadway Melody of 1940; Caged; Creed; Creed II; Creed III; Dancing Lady; Dinner at Eight; Dirty Harry; Dr. Jekyll and Mr. Hyde (1941); Free Willy; Friendly Persuasion; George Washington Slept Here; The Golden Compass (2007); The Goonies; Horrible Bosses (2011); Horrible Bosses (Totally Inappropriate Edition); The Iron Giant; The Long, Long Trailer; Mamma Mia! Here We Go Again; Mars Attacks!; Matilda (1996); Meet the Fockers; Meet the Parents; Mrs. Doubtfire; My Girl; The Neverending Story (1984); Night Nurse; Paddington; Percy Jackson: Sea of Monsters; Prisoners; Reefer Madness (1936); Rocky; Rocky II; Rocky III; Rocky IV; Rocky V; Rocky Balboa; Scream 2; Scream 3; Scream 4; The Sisterhood of the Traveling Pants; Unfriended: Dark Web (2018); Buried Alive (2018); Ziegfeld Follies | Films |
-| Thu., Dec. 3 | My Favorite Murder | HBO Original (9 p.m. on HBO) |
-| Fri., Dec. 4 | It's Florida, Man, season 3 | HBO Original (10 p.m. on HBO) |
+| Thu., Dec. 3 | My Favorite Murder | HBO Original (aired 9 p.m. on HBO) |
+| Fri., Dec. 4 | It's Florida, Man, season 3 | HBO Original (aired 10 p.m. on HBO) |
 | Fri., Dec. 4 | I Want Your Sex | Film |
 | Fri., Dec. 4 | The Howard Stern Show, Episode 10 | SiriusXM |
 | Fri., Dec. 4 | Seveso: The Dioxin Disaster | HBO Original |
@@ -147,7 +147,7 @@ draft: false
 
 ## What time do the HBO premieres start?
 
-HBO's own page, read Nov. 29, 2026, gives three times, all on HBO: Seized on Dec. 1 at 9 p.m., My Favorite Murder on Dec. 3 at 9 p.m. and It's Florida, Man season 3 on Dec. 4 at 10 p.m. No time is announced for Harry Potter or any other title. No titles leaving HBO Max in December are confirmed.
+HBO's own page, read Nov. 29, 2026, gave three times, all on HBO and all now past: Seized on Dec. 1 at 9 p.m., My Favorite Murder on Dec. 3 at 9 p.m. and It's Florida, Man season 3 on Dec. 4 at 10 p.m. No time is announced for Harry Potter or any other title. No titles leaving HBO Max in December are confirmed.
 
 ## How much does HBO Max cost in December 2026?
 

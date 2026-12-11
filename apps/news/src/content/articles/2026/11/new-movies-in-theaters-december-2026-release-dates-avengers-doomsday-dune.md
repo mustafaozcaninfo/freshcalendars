@@ -1,9 +1,9 @@
 ---
 title: "New Movies in Theaters December 2026: Avengers and Dune on Dec. 18"
-description: "Seven films have a December 2026 theater date, from Violent Night 2 on Dec. 4 to Jumanji: Open World on Dec. 25. Table by weekday and studio, plus a printable."
+description: "Six films still open in theaters in December 2026, from Avengers: Doomsday on Dec. 18 to Jumanji: Open World on Dec. 25. Violent Night 2 opened Dec. 4."
 type: news
 publishedAt: "2026-11-02T23:01:00-05:00"
-updatedAt: "2026-11-18T01:20:00-05:00"
+updatedAt: "2026-12-10T16:48:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["movies coming out december 2026", "new movies in theaters december 2026", "christmas day 2026 movies", "avengers doomsday release date"]
@@ -42,7 +42,7 @@ hero:
     author: "David Prasad from Fresno, CA., United States"
     authorUrl: "https://www.flickr.com/people/33671002@N00"
 summary:
-  - "Seven films list a December 2026 theater date, five of them on official pages: Violent Night 2 on Fri., Dec. 4, Avengers: Doomsday and Dune: Part Three on Fri., Dec. 18, The Angry Birds Movie 3 on Wed., Dec. 23, and Werwulf on Fri., Dec. 25, plus two reported Dec. 25 openings: Sony's Jumanji: Open World (moved from Dec. 11, per TheWrap and Bleeding Cool) and Neon's Artificial."
+  - "Seven films listed a December 2026 theater date, five of them on official pages; six are still ahead as of Dec. 10. Violent Night 2 opened on Fri., Dec. 4 and shows \"Now Playing\" on its official site. Still to come: Avengers: Doomsday and Dune: Part Three on Fri., Dec. 18, The Angry Birds Movie 3 on Wed., Dec. 23, and Werwulf on Fri., Dec. 25, plus two reported Dec. 25 openings: Sony's Jumanji: Open World (moved from Dec. 11, per TheWrap and Bleeding Cool) and Neon's Artificial."
   - "Disney's page lists Avengers: Doomsday for Dec. 18, and Legendary's page lists Dune: Part Three for the same day."
   - "Focus Features lists Robert Eggers' horror film Werwulf for Christmas Day, Fri., Dec. 25."
   - "Variety and Deadline both list Neon's Artificial for Dec. 25 in a limited release; a wide date is not confirmed."
@@ -55,8 +55,8 @@ faq:
     a: "Focus Features lists Werwulf for Friday, Dec. 25, 2026. TheWrap and Bleeding Cool both report Sony's Jumanji: Open World for Dec. 25, a wide release moved from Dec. 11. Variety and Deadline both list Neon's Artificial for Dec. 25 in a limited release."
   - q: "When does The Angry Birds Movie 3 open?"
     a: "Paramount's page lists Wednesday, Dec. 23, 2026."
-  - q: "When does Violent Night 2 open?"
-    a: "The film's official site and Universal Pictures' announcement, as reported by TheWrap and Bleeding Cool, give Friday, Dec. 4, 2026."
+  - q: "When did Violent Night 2 open?"
+    a: "It opened Friday, Dec. 4, 2026. The film's official site now shows \"Now Playing,\" and Universal Pictures' announcement, as reported by TheWrap and Bleeding Cool, gave that date."
 sources:
   - title: "Avengers: Doomsday | Disney Movies"
     url: "https://movies.disney.com/avengers-doomsday"
@@ -125,7 +125,7 @@ downloads:
 draft: false
 ---
 
-**Seven films list a December 2026 theater date, from "Violent Night 2" on Friday, Dec. 4 to "Jumanji: Open World" on Friday, Dec. 25, and Disney's page puts "Avengers: Doomsday" on Friday, Dec. 18.** Legendary lists "Dune: Part Three" for that same day. The table below sorts every date by weekday, studio and release type, and a free printable calendar follows it.
+**Six of the seven films with a December 2026 theater date are still ahead as of Dec. 10, from "Avengers: Doomsday" on Friday, Dec. 18, per Disney's page, to "Jumanji: Open World" on Friday, Dec. 25.** "Violent Night 2" opened on Friday, Dec. 4, and its official site shows "Now Playing." Legendary lists "Dune: Part Three" for Dec. 18, the same day as the Marvel film. The table below sorts every date by weekday, studio and release type, and a free printable calendar follows it.
 
 ## Which movies open in theaters in December 2026?
 
@@ -133,7 +133,7 @@ Each row uses the studio's or distributor's own page, except "Jumanji: Open Worl
 
 | Date | Weekday | Film | Studio | Release type | Source |
 |---|---|---|---|---|---|
-| Dec. 4 | Friday | Violent Night 2 | Universal Pictures | Theaters | violentnightmovie.com |
+| Dec. 4 | Friday | Violent Night 2 | Universal Pictures | Theaters (opened; "Now Playing") | violentnightmovie.com |
 | Dec. 18 | Friday | Avengers: Doomsday | Marvel Studios, Walt Disney Studios | Theaters | movies.disney.com |
 | Dec. 18 | Friday | Dune: Part Three | Legendary, distributed by Warner Bros. | Theaters | legendary.com |
 | Dec. 23 | Wednesday | The Angry Birds Movie 3 | Paramount | Theaters | paramount.com |
@@ -155,7 +155,7 @@ Legendary's page for "Dune: Part Three" shows "Original Release: December 18, 20
 
 ## Which movies open the week of Christmas 2026?
 
-Christmas Day 2026 is Friday, Dec. 25; see [when is Christmas Day](/when-is/christmas-day/) for the holiday itself. Three films open on Dec. 23 or Dec. 25.
+Christmas Day 2026 is Friday, Dec. 25; see [when is Christmas Day](/when-is/christmas-day/) for the holiday itself. Four films open on Dec. 23 or Dec. 25.
 
 - **"The Angry Birds Movie 3," Wednesday, Dec. 23.** Paramount's page lists "In Theatres" and "Dec 23, 2026."
 - **"Werwulf," Friday, Dec. 25.** Focus Features lists "Dec 25, 2026 | Horror" on a page titled "Werwulf | Get 35mm Tickets Now." The film is from director Robert Eggers.
@@ -170,4 +170,4 @@ Disney's page for "Ice Age: Boiling Point" lists "Release Date: February 5, 2027
 
 ## Where the December 2026 movie dates come from
 
-Every date in the table comes from the studio or distributor page named in its row, checked Nov. 3, 2026; "Jumanji: Open World" comes from TheWrap and Bleeding Cool, and "Artificial" from Variety and Deadline. Studios can move release dates, so check the film's page before you buy tickets.
+Every date in the table comes from the studio or distributor page named in its row, checked Nov. 3, 2026; "Jumanji: Open World" comes from TheWrap and Bleeding Cool, and "Artificial" from Variety and Deadline. "Violent Night 2" shows "Now Playing" on violentnightmovie.com as of Dec. 10, 2026. Studios can move release dates, so check the film's page before you buy tickets.

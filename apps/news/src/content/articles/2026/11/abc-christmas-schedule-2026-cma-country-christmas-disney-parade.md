@@ -3,7 +3,7 @@ title: "ABC Christmas Schedule 2026: Disney Parade Dec. 25 at 10 a.m. ET"
 description: "ABC lists 24 holiday airings Nov. 25-Dec. 31, with the Disney parade Dec. 25 at 10 a.m. ET. Night-by-night table and a printable watch list."
 type: news
 publishedAt: "2026-11-14T16:35:00-05:00"
-updatedAt: "2026-11-28T17:25:00-05:00"
+updatedAt: "2026-12-10T16:55:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["abc christmas schedule 2026", "disney christmas day parade 2026 time", "abc holiday specials 2026", "what time is the disney christmas parade on abc"]
@@ -62,13 +62,13 @@ hero:
 summary:
   - "American Broadcasting Company (ABC) lists 24 holiday airings from Wed., Nov. 25 to Thu., Dec. 31, 2026, in its Oct. 27 release."
   - "The Disney Parks Magical Christmas Day Parade is on Fri., Dec. 25 at 10:00 a.m. EST, which ABC lists as 5:00 a.m. in Mountain and Pacific time."
-  - "The Country Music Association (CMA) special CMA Country Christmas, hosted by Lady A, airs Tue., Dec. 1 from 9:00 to 10:01 p.m. ET."
-  - "Disney names Derek Hough as host of \"The Wonderful World of Disney: Holiday Spectacular\" on Mon., Nov. 30 at 8 p.m. ET; it streams from Tue., Dec. 1. No 2026 parade hosts are announced."
+  - "The Country Music Association (CMA) special CMA Country Christmas, hosted by Lady A, aired Tue., Dec. 1 from 9:00 to 10:01 p.m. ET."
+  - "Disney names Derek Hough as host of \"The Wonderful World of Disney: Holiday Spectacular,\" which aired Mon., Nov. 30 at 8 p.m. ET and has streamed since Tue., Dec. 1. No 2026 parade hosts are announced."
 faq:
   - q: "What time is the Disney Christmas Day parade on ABC in 2026?"
     a: "ABC's release lists Fri., Dec. 25 at 10:00 a.m. EST, 9:00 a.m. CST, 5:00 a.m. MST and 5:00 a.m. PST."
   - q: "Who hosts the 2026 Disney Parks Magical Christmas Day Parade?"
-    a: "ABC and Disney have not announced 2026 parade hosts, and ABC's Oct. 27 release names none. Last year's lineup does not carry over. Disney did name hosts and performers for the Nov. 30 Holiday Spectacular on Nov. 19, 2026: Derek Hough hosts and Quinta Brunson narrates."
+    a: "ABC and Disney have not announced 2026 parade hosts, and ABC's Oct. 27 release names none. Last year's lineup does not carry over. Disney did name hosts and performers for the Nov. 30 Holiday Spectacular on Nov. 19, 2026: Derek Hough hosted and Quinta Brunson narrated."
   - q: "Are Rudolph, Frosty or the Toy Story specials on ABC in 2026?"
     a: "They are not in ABC's release. The 24 airings in the table are the ones it lists."
   - q: "Which ABC specials stream the next day?"
@@ -128,19 +128,19 @@ ABC's release gives four zone times for the parade on Fri., Dec. 25, 2026, and t
 
 The release names no hosts or performers for the 2026 parade. Local ABC stations set their own times in the Central and Mountain zones, so check your listings.
 
-## Which ABC holiday specials air in Thanksgiving week?
+## Which ABC holiday specials aired in Thanksgiving week?
 
-Five airings fall between Nov. 25 and Nov. 30. All times are Eastern and Pacific, per the release.
+Five airings fell between Nov. 25 and Nov. 30. All times are Eastern and Pacific, per the release.
 
 | Date | Time (ET/PT) | Title | Note |
 |---|---|---|---|
-| Wed., Nov. 25 | 8:00-8:30 p.m. | "Mickey's Christmas Carol" | The Wonderful World of Disney Presents |
-| Thu., Nov. 26 | 8:00-11:00 p.m. | "Mary Poppins" | The Wonderful World of Disney Presents |
-| Sun., Nov. 29 | 7:00-11:00 p.m. | "The Sound of Music" | The Wonderful World of Disney Presents |
-| Mon., Nov. 30 | 8:00-10:00 p.m. | "The Wonderful World of Disney: Holiday Spectacular" | Host Derek Hough; narrator Quinta Brunson; streams from Dec. 1 |
-| Mon., Nov. 30 | 10:00-11:00 p.m. | "Santa Claus Is Comin' to Town" | |
+| Wed., Nov. 25 | 8:00-8:30 p.m. | "Mickey's Christmas Carol" | The Wonderful World of Disney Presents; aired |
+| Thu., Nov. 26 | 8:00-11:00 p.m. | "Mary Poppins" | The Wonderful World of Disney Presents; aired |
+| Sun., Nov. 29 | 7:00-11:00 p.m. | "The Sound of Music" | The Wonderful World of Disney Presents; aired |
+| Mon., Nov. 30 | 8:00-10:00 p.m. | "The Wonderful World of Disney: Holiday Spectacular" | Host Derek Hough; narrator Quinta Brunson; has streamed since Dec. 1; aired |
+| Mon., Nov. 30 | 10:00-11:00 p.m. | "Santa Claus Is Comin' to Town" | Aired |
 
-For the Nov. 30 special, the Disney Parks Blog said on Nov. 19, 2026 that Derek Hough is back as host and Quinta Brunson narrates, in her Holiday Spectacular debut. Performers named are Alanis Morissette, Madison Beer, Warren Zeiders, The War and Treaty, Anthony Ramos, aespa and Kelly Clarkson, plus "Dancing with the Stars" pros and troupe dancers. It streams from Tuesday, Dec. 1 at 3 a.m. ET (12 a.m. PT) on Disney+, Hulu and Disney's YouTube channel through Sunday, Jan. 3, 2027. ABC's Oct. 27 release named no host or performers.
+For the Nov. 30 special, the Disney Parks Blog said on Nov. 19, 2026 that Derek Hough was back as host and Quinta Brunson narrated, in her Holiday Spectacular debut. Performers named are Alanis Morissette, Madison Beer, Warren Zeiders, The War and Treaty, Anthony Ramos, aespa and Kelly Clarkson, plus "Dancing with the Stars" pros and troupe dancers. It has streamed since Tuesday, Dec. 1 at 3 a.m. ET (12 a.m. PT) on Disney+, Hulu and Disney's YouTube channel, through Sunday, Jan. 3, 2027. ABC's Oct. 27 release named no host or performers.
 
 Thanksgiving is [Thursday, Nov. 26](/when-is/thanksgiving/), the night of "Mary Poppins."
 
@@ -148,20 +148,20 @@ Thanksgiving is [Thursday, Nov. 26](/when-is/thanksgiving/), the night of "Mary 
 
 | Date | Time (ET/PT) | Title | Note |
 |---|---|---|---|
-| Tue., Dec. 1 | 8:00-9:00 p.m. | "Dancing with the Holidays" | |
-| Tue., Dec. 1 | 9:00-10:01 p.m. | Country Music Association (CMA) "Country Christmas" | Hosted by Lady A |
-| Thu., Dec. 3 | 8:00-9:00 p.m. | Celebrity Family Feud "American Idol" Men vs Women | Host Steve Harvey |
-| Sun., Dec. 6 | 7:00-8:02 p.m. | America's Funniest Home Videos holiday episode | |
-| Sun., Dec. 6 | 8:02-11:00 p.m. | "Die Hard" | |
-| Tue., Dec. 8 | 8:00-11:00 p.m. | "2026 Rock & Roll Hall of Fame Induction Ceremony" | Recorded at the Peacock Theater in Los Angeles |
-| Wed., Dec. 9 | 8:00-8:31 p.m. | Scrubs "My Wonderful Life" | Season finale |
-| Wed., Dec. 9 | 8:31-9:02 p.m. | Abbott Elementary "Parents" | Midseason finale |
-| Thu., Dec. 10 | 8:00-9:00 p.m. | Press Your Luck "Holiday Extravaganza IV: Oh My Gracious!" | Host Elizabeth Banks |
+| Tue., Dec. 1 | 8:00-9:00 p.m. | "Dancing with the Holidays" | Aired |
+| Tue., Dec. 1 | 9:00-10:01 p.m. | Country Music Association (CMA) "Country Christmas" | Hosted by Lady A; aired |
+| Thu., Dec. 3 | 8:00-9:00 p.m. | Celebrity Family Feud "American Idol" Men vs Women | Host Steve Harvey; aired |
+| Sun., Dec. 6 | 7:00-8:02 p.m. | America's Funniest Home Videos holiday episode | Aired |
+| Sun., Dec. 6 | 8:02-11:00 p.m. | "Die Hard" | Aired |
+| Tue., Dec. 8 | 8:00-11:00 p.m. | "2026 Rock & Roll Hall of Fame Induction Ceremony" | Recorded at the Peacock Theater in Los Angeles; aired |
+| Wed., Dec. 9 | 8:00-8:31 p.m. | Scrubs "My Wonderful Life" | Season finale; aired |
+| Wed., Dec. 9 | 8:31-9:02 p.m. | Abbott Elementary "Parents" | Midseason finale; aired |
+| Thu., Dec. 10 | 8:00-9:00 p.m. | Press Your Luck "Holiday Extravaganza IV: Oh My Gracious!" | Host Elizabeth Banks; tonight, Dec. 10 |
 | Sun., Dec. 13 | 8:33-11:00 p.m. | "The Fantastic Four: First Steps" | World premiere on ABC |
 
 ## When does CMA Country Christmas 2026 air on ABC?
 
-Tue., Dec. 1 from 9:00 to 10:01 p.m. ET, after "Dancing with the Holidays." LaughingPlace and American Songwriter, both on Nov. 4, 2026, reported that Lady A hosts, with Dan + Shay, BeBe Winans, Debbie Winans, Grace Bowers, Jordan Davis, Lindsey Stirling, Russell Dickerson, Trisha Yearwood and Zach Top performing, and next-day streaming on Disney+ and Hulu. The [CMA Country Christmas 2026 story](/news/cma-country-christmas-2026-december-1-abc-time-host-performers/) has the zone times and last year's comparison. Next-day streaming is not announced for any other row.
+It aired Tue., Dec. 1 from 9:00 to 10:01 p.m. ET, after "Dancing with the Holidays." LaughingPlace and American Songwriter, both on Nov. 4, 2026, reported that Lady A would host, with Dan + Shay, BeBe Winans, Debbie Winans, Grace Bowers, Jordan Davis, Lindsey Stirling, Russell Dickerson, Trisha Yearwood and Zach Top performing, and next-day streaming on Disney+ and Hulu. The [CMA Country Christmas 2026 story](/news/cma-country-christmas-2026-december-1-abc-time-host-performers/) has the zone times and last year's comparison. Next-day streaming is not announced for any other row.
 
 ## What is on ABC from Dec. 14 to Dec. 25?
 

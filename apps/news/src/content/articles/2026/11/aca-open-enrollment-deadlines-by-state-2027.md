@@ -3,7 +3,7 @@ title: "ACA Open Enrollment 2027 by State: Idaho Dec. 15, California Jan. 31"
 description: "Affordable Care Act (ACA) open enrollment for 2027 ends Jan. 15 on HealthCare.gov, Dec. 15 in Idaho and Jan. 31 in California. See 16 state exchanges."
 type: news
 publishedAt: "2026-11-06T06:00:00-05:00"
-updatedAt: "2026-11-27T15:20:00-05:00"
+updatedAt: "2026-12-10T16:49:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["open enrollment deadline 2027 by state", "covered california open enrollment 2027", "state marketplace deadline 2027", "obamacare deadline by state"]
@@ -252,8 +252,8 @@ Weekdays are computed from the dates; the exchanges' pages print the dates only.
 
 Among the 16 state exchanges in the table:
 
-- **Earliest start:** Your Health Idaho opens Thursday, Oct. 15, and Connecticut's open enrollment began Friday, Oct. 23, according to the Connecticut Insurance Department's July 15, 2026 notice. HealthCare.gov and the other exchanges that state an opening day use Nov. 1.
-- **Earliest end:** Idaho closes Tuesday, Dec. 15, the same day HealthCare.gov's Jan. 1 coverage deadline falls. Vermont Health Connect closes Monday, Dec. 28.
+- **Earliest start:** Your Health Idaho opened Thursday, Oct. 15, and Connecticut's open enrollment began Friday, Oct. 23, according to the Connecticut Insurance Department's July 15, 2026 notice. HealthCare.gov and the other exchanges that state an opening day use Nov. 1.
+- **Earliest end:** Idaho closes Tuesday, Dec. 15, five days away and the same day HealthCare.gov's Jan. 1 coverage deadline falls. Vermont Health Connect closes Monday, Dec. 28.
 - **Latest end:** Covered California's release says enrollment runs "through Jan. 31, 2027," and the New Jersey Department of Banking and Insurance says the same date for GetCoveredNJ. Both ask people to enroll by Dec. 31 for Jan. 1 coverage.
 - **Jan. 15 closers:** Colorado, Connecticut, Georgia, Illinois, Kentucky, Nevada, New Mexico and Oregon list Jan. 15, 2027, the same as HealthCare.gov. Maryland does too, according to two Maryland newsrooms, the first (WYPR) and the second (WMAR), branded WMAR 2 News.
 

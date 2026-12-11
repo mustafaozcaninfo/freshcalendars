@@ -1,9 +1,9 @@
 ---
 title: "MLS Cup Playoffs 2026 Schedule: Wild Card Nov. 19, Cup Dec. 18"
-description: "The Major League Soccer (MLS) Cup playoffs 2026 start with Wild Card matches Thu., Nov. 19; MLS Cup is Fri., Dec. 18. Each round by date, TV, printable."
+description: "Major League Soccer (MLS) playoffs 2026 began with the Wild Card on Thu., Nov. 19; MLS Cup is Fri., Dec. 18. Each round by date, TV, printable."
 type: explainer
 publishedAt: "2026-10-25T20:18:00-04:00"
-updatedAt: "2026-12-04T11:25:00-05:00"
+updatedAt: "2026-12-10T16:48:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["MLS Cup playoffs 2026 schedule", "MLS Cup 2026 date", "MLS playoffs 2026 format", "MLS Decision Day 2026"]
@@ -26,7 +26,7 @@ assets:
       - ["Fri., Nov. 27 to Sat., Nov. 28", "Round One, Game Two"]
       - ["Wed., Dec. 2", "Round One, Game Three (if necessary)"]
       - ["Sat., Dec. 5 to Sun., Dec. 6", "Conference Semifinals"]
-      - ["Fri., Dec. 11 to Sat., Dec. 12", "Conference Finals"]
+      - ["Sat., Dec. 12", "Conference Finals"]
       - ["Fri., Dec. 18", "MLS Cup presented by Audi"]
     note: "Source: Major League Soccer (mlssoccer.com). Dates subject to change."
     description: "Dated Major League Soccer 2026 playoff schedule from Decision Day on Nov. 7 to MLS Cup on Dec. 18, one page."
@@ -44,7 +44,7 @@ hero:
     authorUrl: "https://www.flickr.com/photos/65699349@N00"
 summary:
   - "Major League Soccer (MLS) lists MLS Cup presented by Audi for Fri., Dec. 18, 2026. Decision Day was Sat., Nov. 7, and all 18 playoff spots are confirmed."
-  - "The Wild Card is Thu., Nov. 19: Orlando City host FC Cincinnati at 7:30 p.m. ET (Inter&Co Stadium) and Seattle Sounders FC host Real Salt Lake at 10 p.m. ET (Lumen Field). The conference semifinals are Sat., Dec. 5 (New England Revolution vs. Columbus Crew, 7:30 p.m. ET) and Sun., Dec. 6 (three matches, 12 p.m., 3:30 p.m. and 6:30 p.m. ET); the conference finals are Fri., Dec. 11 to Sat., Dec. 12, with times and venues not yet announced."
+  - "The Wild Card was Thu., Nov. 19: Orlando City hosted FC Cincinnati at 7:30 p.m. ET (Inter&Co Stadium) and Seattle Sounders FC hosted Real Salt Lake at 10 p.m. ET (Lumen Field). The conference semifinals were Sat., Dec. 5 and Sun., Dec. 6. Both conference finals are Sat., Dec. 12: (3) New England Revolution host (5) Charlotte FC at Gillette Stadium at 6:30 p.m. ET, and (3) St. Louis City SC visit (1) Vancouver Whitecaps FC at BC Place at 9 p.m. ET, both on Apple TV."
   - "MLS says every playoff match is on Apple TV; MLS Cup also airs on FOX and FOX Deportes in the U.S. and TSN and RDS in Canada, and select matches on FS1. MLS Cup kickoff is not set: MLS lists 8 p.m. ET or 9 p.m. ET."
   - "MLS says all dates are subject to change."
 faq:
@@ -53,9 +53,11 @@ faq:
   - q: "What time is MLS Cup 2026?"
     a: "MLS lists the Dec. 18 kickoff as 8 p.m. ET or 9 p.m. ET; the time is not set yet, and the venue is not named."
   - q: "When are the MLS conference semifinals in 2026?"
-    a: "Sat., Dec. 5 and Sun., Dec. 6, 2026: Revolution vs. Crew at 7:30 p.m. ET on Saturday, then Charlotte FC vs. FC Cincinnati (12 p.m. ET), FC Dallas vs. St. Louis City SC (3:30 p.m. ET) and Vancouver Whitecaps FC vs. San Jose Earthquakes (6:30 p.m. ET) on Sunday, per MLS."
+    a: "Sat., Dec. 5 and Sun., Dec. 6, 2026: Revolution vs. Crew at 7:30 p.m. ET on Saturday, then Charlotte FC vs. FC Cincinnati (12 p.m. ET), FC Dallas vs. St. Louis City SC (3:30 p.m. ET) and Vancouver Whitecaps FC vs. San Jose Earthquakes (6:30 p.m. ET) on Sunday, per MLS. They have been played."
+  - q: "When are the MLS conference finals in 2026?"
+    a: "Both are Sat., Dec. 12, 2026, on Apple TV, per MLS: (3) New England Revolution host (5) Charlotte FC at Gillette Stadium at 6:30 p.m. ET, and (3) St. Louis City SC visit (1) Vancouver Whitecaps FC at BC Place at 9 p.m. ET."
   - q: "When is MLS Decision Day 2026?"
-    a: "Decision Day was Sat., Nov. 7, 2026, per MLS. After it, MLS will observe the November FIFA international window."
+    a: "Decision Day was Sat., Nov. 7, 2026, per MLS. After it, MLS observed the November FIFA international window."
   - q: "How many teams make the MLS playoffs in 2026?"
     a: "MLS says 18 teams qualify: the top nine in the East and the top nine in the West. The field is complete, with all 18 spots confirmed after Decision Day."
   - q: "Where can I watch the MLS playoffs in 2026?"
@@ -63,6 +65,10 @@ faq:
   - q: "Can the playoff dates change?"
     a: "Yes. MLS states that the dates are subject to change, so check mlssoccer.com before you plan around one."
 sources:
+  - title: "MLS Announces Schedule for Audi 2026 MLS Cup Playoffs Conference Finals"
+    date: "2026-12-06"
+    url: "https://www.mlssoccer.com/news/mls-announces-schedule-for-audi-2026-mls-cup-playoffs-conference-finals"
+    publisher: "Major League Soccer"
   - title: "Audi 2026 MLS Cup Playoffs: Conference Semifinals matchups, schedule"
     date: "2026-12-03"
     url: "https://www.mlssoccer.com/playoffs/2026/news/audi-2026-mls-cup-playoffs-conference-semifinals-matchups-schedule-info-watch"
@@ -122,13 +128,13 @@ downloads:
 draft: false
 ---
 
-**Major League Soccer's (MLS) regular season ended on Decision Day, Saturday, Nov. 7, 2026 (Eastern Conference at 4 p.m. Eastern Time (ET), Western Conference at 7 p.m. ET), the playoffs start with Wild Card matches on Thursday, Nov. 19, and MLS Cup presented by Audi is on Friday, Dec. 18, according to the league's official playoff key dates.** MLS announced the schedule on Mar. 16, 2026, and says the dates are subject to change.
+**Major League Soccer's (MLS) regular season ended on Decision Day, Saturday, Nov. 7, 2026 (Eastern Conference at 4 p.m. Eastern Time (ET), Western Conference at 7 p.m. ET), the playoffs began with Wild Card matches on Thursday, Nov. 19, and MLS Cup presented by Audi is on Friday, Dec. 18, according to the league's official playoff key dates.** MLS announced the schedule on Mar. 16, 2026, and says the dates are subject to change.
 
 This page lays out each round by date with its weekday, lists the final field and the matchups, and says where the games air. A one-page printable of the timeline is below.
 
 ## What is the MLS conference semifinals 2026 schedule?
 
-The four single-game conference semifinals are set for Sat., Dec. 5 and Sun., Dec. 6. Times are ET as posted by MLS on Dec. 3, 2026.
+The four single-game conference semifinals were played Sat., Dec. 5 and Sun., Dec. 6. Times are ET as posted by MLS on Dec. 3, 2026.
 
 | Date | Kickoff ET | Match | Stadium | TV |
 |---|---|---|---|---|
@@ -137,11 +143,22 @@ The four single-game conference semifinals are set for Sat., Dec. 5 and Sun., De
 | Sun., Dec. 6 | 3:30 p.m. | West: (2) FC Dallas vs. (3) St. Louis City SC | Toyota Stadium | Apple TV, FS1, FOX Deportes |
 | Sun., Dec. 6 | 6:30 p.m. | West: (1) Vancouver Whitecaps FC vs. (4) San Jose Earthquakes | BC Place | Apple TV |
 
-Source: Major League Soccer, "Audi 2026 MLS Cup Playoffs: Conference Semifinals matchups, schedule," Dec. 3, 2026. The conference finals are Fri., Dec. 11 to Sat., Dec. 12; MLS has not yet announced their times, venues or TV. MLS Cup is Fri., Dec. 18 at 8 p.m. ET or 9 p.m. ET, with the kickoff not set and the venue not named.
+Source: Major League Soccer, "Audi 2026 MLS Cup Playoffs: Conference Semifinals matchups, schedule," Dec. 3, 2026. MLS Cup is Fri., Dec. 18 at 8 p.m. ET or 9 p.m. ET, with the kickoff not set and the venue not named.
+
+## What are the MLS conference finals 2026 dates and times?
+
+Both conference finals are on Sat., Dec. 12, per MLS's Dec. 6, 2026 announcement.
+
+| Date | Kickoff ET | Match | Stadium | TV |
+|---|---|---|---|---|
+| Sat., Dec. 12 | 6:30 p.m. | East: (3) New England Revolution vs. (5) Charlotte FC | Gillette Stadium | Apple TV |
+| Sat., Dec. 12 | 9 p.m. | West: (1) Vancouver Whitecaps FC vs. (3) St. Louis City SC | BC Place | Apple TV |
+
+Source: Major League Soccer, "MLS Announces Schedule for Audi 2026 MLS Cup Playoffs Conference Finals," Dec. 6, 2026.
 
 ## What is the MLS Cup playoffs 2026 schedule?
 
-MLS publishes one date or range for each stage. Round One is a best-of-3 series. MLS's matchup page says it begins Saturday, Nov. 21, while its key-dates page gives a window that opens Friday, Nov. 20; the posted games run from Sat., Nov. 21 to Wed., Dec. 2.
+MLS publishes one date or range for each stage. Round One is a best-of-3 series. MLS's matchup page says it began Saturday, Nov. 21, while its key-dates page gives a window that opened Friday, Nov. 20; the posted games ran from Sat., Nov. 21 to Wed., Dec. 2.
 
 | Stage | Dates |
 |---|---|
@@ -150,15 +167,15 @@ MLS publishes one date or range for each stage. Round One is a best-of-3 series.
 | Round One, Game One | Sat., Nov. 21 to Tue., Nov. 24 |
 | Round One, Game Two | Fri., Nov. 27 to Sat., Nov. 28 |
 | Round One, Game Three (if necessary) | Wed., Dec. 2 |
-| Conference Semifinals | Sat., Dec. 5 to Sun., Dec. 6 (times in the semifinal table above) |
-| Conference Finals | Fri., Dec. 11 to Sat., Dec. 12 (times and venues not yet announced) |
+| Conference Semifinals | Sat., Dec. 5 to Sun., Dec. 6 (played; times in the semifinal table above) |
+| Conference Finals | Sat., Dec. 12 (East 6:30 p.m. ET, West 9 p.m. ET; details in the conference finals table above) |
 | MLS Cup presented by Audi | Fri., Dec. 18, 8 p.m. ET or 9 p.m. ET (kickoff not set) |
 
-Source: Major League Soccer, 2026. MLS has posted the Wild Card kickoff times and the Round One game days, times, venues and TV (below); game ranges in this table come from that schedule. Mark them on the [November 2026 printable calendar](/november-calendars.html) and the [December 2026 printable calendar](/december-calendars.html).
+Source: Major League Soccer, 2026. MLS posted the Wild Card kickoff times and the Round One game days, times, venues and TV (below); game ranges in this table come from that schedule. Mark them on the [November 2026 printable calendar](/november-calendars.html) and the [December 2026 printable calendar](/december-calendars.html).
 
 ## When is MLS Decision Day 2026?
 
-Decision Day was Sat., Nov. 7, 2026, per MLS, with the East at 4 p.m. ET and the West at 7 p.m. ET. MLS says the field is complete, with all 18 spots confirmed following Decision Day. Nashville SC won their first-ever Supporters' Shield, announced by the club on Oct. 24, 2026. After Decision Day, MLS says it will observe the November Fédération Internationale de Football Association (FIFA) international window, and the Wild Card does not start until Thu., Nov. 19.
+Decision Day was Sat., Nov. 7, 2026, per MLS, with the East at 4 p.m. ET and the West at 7 p.m. ET. MLS says the field is complete, with all 18 spots confirmed following Decision Day. Nashville SC won their first-ever Supporters' Shield, announced by the club on Oct. 24, 2026. After Decision Day, MLS said it would observe the November Fédération Internationale de Football Association (FIFA) international window, and the Wild Card did not start until Thu., Nov. 19.
 
 ## How does the MLS playoffs 2026 format work?
 
@@ -191,7 +208,7 @@ Source: Major League Soccer, 2026.
 
 ## What is the Round One schedule for the MLS playoffs 2026?
 
-MLS's matchup page says the Round One best-of-3 series begins on Saturday, Nov. 21. All times are ET as posted by MLS; "Time not yet announced" means MLS has not posted a kickoff time, and the same goes for a venue. TV channels are Apple TV, FS1, FOX Deportes, The Sports Network (TSN) and Réseau des sports (RDS).
+MLS's matchup page says the Round One best-of-3 series began on Saturday, Nov. 21. All times are ET as posted by MLS; "Time not yet announced" means MLS has not posted a kickoff time, and the same goes for a venue. TV channels are Apple TV, FS1, FOX Deportes, The Sports Network (TSN) and Réseau des sports (RDS).
 
 | Series | Game | Date | Time ET | Venue | TV |
 |---|---|---|---|---|---|
@@ -222,11 +239,11 @@ MLS's matchup page says the Round One best-of-3 series begins on Saturday, Nov. 
 
 Source: Major League Soccer, "Audi 2026 MLS Cup Playoffs: Round One & Wild Card matchups, schedule," accessed Nov. 17, 2026.
 
-Round One is a best-of-3 series. Game Three is played only if it is needed, which is why MLS lists it separately, on Wed., Dec. 2. The conference semifinals (table above) and conference finals follow, and MLS Cup closes the season.
+Round One is a best-of-3 series. Game Three is played only if it is needed, which is why MLS lists it separately, on Wed., Dec. 2. The conference semifinals and conference finals followed, and MLS Cup closes the season.
 
 ## Who hosts each MLS playoff round?
 
-MLS names the host rule for every round. MLS says the Round One dates were added on Oct. 7 and are subject to change.
+MLS names the host rule for every round. MLS said the Round One dates were added on Oct. 7 and are subject to change.
 
 | Round | Dates | Who hosts |
 |---|---|---|
@@ -235,7 +252,7 @@ MLS names the host rule for every round. MLS says the Round One dates were added
 | Round One, Game Two | Fri., Nov. 27 to Sat., Nov. 28 | The lower seed |
 | Round One, Game Three (if necessary) | Wed., Dec. 2 | The higher seed |
 | Conference Semifinals (single game) | Sat., Dec. 5 to Sun., Dec. 6 | The higher seed (single-elimination match) |
-| Conference Finals | Fri., Dec. 11 to Sat., Dec. 12 | The higher seed (single-elimination match) |
+| Conference Finals | Sat., Dec. 12 | The higher seed (single-elimination match) |
 | MLS Cup presented by Audi (primetime) | Fri., Dec. 18 | The finalist with the highest regular-season point total, per MLS's hosting-scenarios page |
 
 Source: Major League Soccer, 2026. MLS says all 16 Round One teams play at least one home game.

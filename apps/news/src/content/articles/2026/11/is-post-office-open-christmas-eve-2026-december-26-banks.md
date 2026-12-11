@@ -3,7 +3,7 @@ title: "Is the Post Office Open Christmas Eve 2026? Dec. 24 Not a Holiday"
 description: "Dec. 24, 2026, is not on the Postal Service holiday list; Dec. 25 is. A Dec. 24-26 grid for mail, banks, stocks and bonds, send-by dates and a printable."
 type: news
 publishedAt: "2026-11-22T07:19:00-05:00"
-updatedAt: "2026-11-22T07:19:00-05:00"
+updatedAt: "2026-12-10T16:48:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["is the post office open on christmas eve 2026", "is mail delivered dec 26 2026", "are banks open christmas eve 2026", "is the stock market open christmas eve 2026"]
@@ -36,8 +36,8 @@ assets:
         - { daysBefore: 7, task: "Mail Priority Mail by Dec. 18" }
         - { daysBefore: 1, task: "Check your Post Office and bank branch hours for Dec. 24" }
       unconfirmed:
-        - { label: "Post Office hours on Dec. 24, 2026", why: "USPS had not posted them as of Nov. 22, 2026" }
-        - { label: "Mail service on Sat., Dec. 26, 2026", why: "USPS had not posted a 2026 note as of Nov. 22, 2026" }
+        - { label: "Post Office hours on Dec. 24, 2026", why: "USPS had not posted them as of Dec. 10, 2026" }
+        - { label: "Mail service on Sat., Dec. 26, 2026", why: "USPS had not posted a 2026 note as of Dec. 10, 2026" }
         - { label: "UPS and FedEx Christmas 2026 service", why: "Their 2026 holiday pages could not be read on Nov. 22" }
 hero:
   src: ../../../../assets/news/is-post-office-open-christmas-eve-2026-december-26-banks/is-post-office-open-christmas-eve-2026-december-26-banks.webp
@@ -119,7 +119,7 @@ downloads:
 draft: false
 ---
 
-**The Postal Service did not list Christmas Eve, Thursday, Dec. 24, 2026, as a holiday, but it did list Friday, Dec. 25.** The U.S. Postal Service (USPS) "Holidays and Events" page shows "Friday December 25 Christmas Day" for 2026 and has no entry for Dec. 24 or Saturday, Dec. 26. The New York Stock Exchange (NYSE) and Nasdaq close early on Dec. 24 and are closed on Dec. 25. USPS has not posted 2026 hours for Christmas Eve, so confirm your own Post Office before you go.
+**The Postal Service did not list Christmas Eve, Thursday, Dec. 24, 2026, as a holiday, but it did list Friday, Dec. 25.** The U.S. Postal Service (USPS) "Holidays and Events" page shows "Friday December 25 Christmas Day" for 2026 and has no entry for Dec. 24 or Saturday, Dec. 26. The New York Stock Exchange (NYSE) and Nasdaq close early on Dec. 24 and are closed on Dec. 25. As of Dec. 10, 2026, USPS had not posted 2026 hours for Christmas Eve or a 2026 note for Dec. 26, so confirm your own Post Office before you go.
 
 ## Christmas week 2026: mail, banks and markets by day
 

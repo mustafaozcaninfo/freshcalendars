@@ -3,7 +3,7 @@ title: "Army-Navy Game 2026: Saturday, Dec. 12, 3 p.m. ET on CBS"
 description: "The Army-Navy Game 2026 kickoff is Saturday, Dec. 12 at 3 p.m. ET on CBS at MetLife Stadium. Times for every U.S. zone and overseas bases."
 type: explainer
 publishedAt: "2026-10-26T02:22:00-04:00"
-updatedAt: "2026-11-28T01:30:00-05:00"
+updatedAt: "2026-12-10T16:49:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["Army-Navy game 2026", "Army Navy game 2026 date", "what time is the Army Navy game", "Army Navy game channel"]
@@ -94,16 +94,16 @@ assets:
     group: army-navy-2026
     title: "Army-Navy 2026 Countdown"
     subtitle: "Dates to mark before the 127th Army-Navy Game on Dec. 12, 2026"
-    columns: ["Date", "What and days to go from Oct. 26"]
+    columns: ["Date", "What and days to go from Dec. 10"]
     layout: list
     noKit: "printable predates the kits; a silent update keeps its layout and changes the facts only"
     rows:
-      - ["Thu., Nov. 26", "Thanksgiving, 31 days to go"]
-      - ["Sat., Dec. 5", "American Athletic Conference championship game, as reported by FBSchedules.com, 40 days to go"]
-      - ["Fri., Dec. 11", "Army-Navy Gala, Ellis Island, by request for Army A Club members (Army athletics), 46 days to go"]
-      - ["Sat., Dec. 12", "127th Army-Navy Game, MetLife Stadium, East Rutherford, N.J., 47 days to go"]
+      - ["Thu., Nov. 26", "Thanksgiving, past"]
+      - ["Sat., Dec. 5", "American Athletic Conference championship game, as reported by FBSchedules.com, past"]
+      - ["Fri., Dec. 11", "Army-Navy Gala, Ellis Island, by request for Army A Club members (Army athletics), 1 day to go"]
+      - ["Sat., Dec. 12", "127th Army-Navy Game, MetLife Stadium, East Rutherford, N.J., 2 days to go"]
       - ["Sat., Dec. 12", "Kickoff 3 p.m. Eastern on CBS (Army athletics); our conversion: noon Pacific, 1 p.m. Mountain, 2 p.m. Central"]
-    note: "Source: Army West Point Athletics, May 27, 2026; U.S. Naval Academy Public Affairs Office; FBSchedules.com. Checked Nov. 13, 2026. Schedule subject to change; conversions and day counts are ours."
+    note: "Source: Army West Point Athletics, May 27, 2026; U.S. Naval Academy Public Affairs Office; FBSchedules.com. Sources checked Nov. 13, 2026. Schedule subject to change; conversions and day counts from Dec. 10 are ours."
     description: "A one-page Army-Navy 2026 countdown with the Thanksgiving, conference title game and Dec. 12 kickoff dates, the CBS channel and days to go."
     alt: "Army-Navy 2026 countdown listing Nov. 26, Dec. 5 and Dec. 12 with days to go and the 3 p.m. Eastern kickoff"
 downloads:
@@ -118,7 +118,7 @@ downloads:
 draft: false
 ---
 
-**The 127th Army-Navy Game is set for Saturday, Dec. 12, 2026, at 3 p.m. Eastern Time (ET) on CBS at MetLife Stadium in East Rutherford, New Jersey, according to Army West Point Athletics.** The department lists the game, presented by United Services Automobile Association (USAA), in its May 27, 2026 kickoff and television announcement. Below: the time in each zone, including overseas bases, and what the sources leave open.
+**The 127th Army-Navy Game is set for this Saturday, Dec. 12, 2026, at 3 p.m. Eastern Time (ET) on CBS at MetLife Stadium in East Rutherford, New Jersey, according to Army West Point Athletics.** The department lists the game, presented by United Services Automobile Association (USAA), in its May 27, 2026 kickoff and television announcement. Below: the time in each zone, including overseas bases, and what the sources leave open.
 
 ## What is the Army-Navy Game 2026 date and time?
 
@@ -163,7 +163,7 @@ At MetLife Stadium in East Rutherford, New Jersey. Both the Army athletics annou
 
 ## Are Army-Navy Game tickets still available?
 
-Army's athletics ticket page says tickets are sold out for the 2026 game. Its face values were $155 for priority seating and $235 for club seating. Army also lists the Army-Navy Gala for Friday, Dec. 11, 2026, at Ellis Island, by request for Army A Club members. The Army-Navy Game site said on Nov. 17, 2026 that Philadelphia is scheduled to host the 2027 game and will host in 2028, 2030, 2032 and 2034. The remaining years will be awarded through a national competitive bidding process beginning in January 2027. That release gives no 2027 date, so we list none.
+Army's athletics ticket page says tickets are sold out for the 2026 game. Its face values were $155 for priority seating and $235 for club seating. Army also lists the Army-Navy Gala for tomorrow, Friday, Dec. 11, 2026, at Ellis Island, by request for Army A Club members. The Army-Navy Game site said on Nov. 17, 2026 that Philadelphia is scheduled to host the 2027 game and will host in 2028, 2030, 2032 and 2034. The remaining years will be awarded through a national competitive bidding process beginning in January 2027. That release gives no 2027 date, so we list none.
 
 ## Who won the Army-Navy Game last year?
 
@@ -171,8 +171,8 @@ As reported by The American Legion, Navy beat Army 17-16 in the 126th game on Sa
 
 ## What else is on the calendar before Dec. 12?
 
-[Thanksgiving](/when-is/thanksgiving/) is Thursday, Nov. 26. FBSchedules.com reports that The American Athletic Conference (AAC) championship game is Saturday, Dec. 5, one week before the Army-Navy Game. For other late-season dates, see our stories on the [college football playoff rankings schedule](/news/college-football-playoff-rankings-2026-schedule-dates-times/) and the [Thanksgiving football schedule](/news/thanksgiving-football-schedule-2026-nfl-college-games/). Our story on the [Heisman Trophy ceremony](/news/heisman-trophy-2026-ceremony-date-finalists-voting-deadline/) covers another late-season date. The [Veterans Day 2026](/news/veterans-day-2026-wednesday-november-11/) story covers Wednesday, Nov. 11.
+[Thanksgiving](/when-is/thanksgiving/) was Thursday, Nov. 26. FBSchedules.com reported that The American Athletic Conference (AAC) championship game was Saturday, Dec. 5, one week before the Army-Navy Game. For other late-season dates, see our stories on the [college football playoff rankings schedule](/news/college-football-playoff-rankings-2026-schedule-dates-times/) and the [Thanksgiving football schedule](/news/thanksgiving-football-schedule-2026-nfl-college-games/). Our story on the [Heisman Trophy ceremony](/news/heisman-trophy-2026-ceremony-date-finalists-voting-deadline/) covers another late-season date. The [Veterans Day 2026](/news/veterans-day-2026-wednesday-november-11/) story covered Wednesday, Nov. 11.
 
 ## Free Army-Navy 2026 countdown
 
-Our printable puts the Thanksgiving, AAC title game and Dec. 12 dates on one page with the days to go from Oct. 26, the CBS channel and the kickoff in three U.S. zones. Mark them on the [December 2026 printable calendar](/december-calendars.html), and see [Christmas Day](/when-is/christmas-day/) for the date after the game.
+Our printable puts the Thanksgiving, AAC title game and Dec. 12 dates on one page with the days to go from Dec. 10, the CBS channel and the kickoff in three U.S. zones. Mark them on the [December 2026 printable calendar](/december-calendars.html), and see [Christmas Day](/when-is/christmas-day/) for the date after the game.

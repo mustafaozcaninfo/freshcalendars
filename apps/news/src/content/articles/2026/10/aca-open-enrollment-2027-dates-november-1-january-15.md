@@ -3,7 +3,7 @@ title: "ACA Open Enrollment 2027: Nov. 1 to Jan. 15, Dec. 15 Deadline"
 description: "Affordable Care Act (ACA) open enrollment for 2027 runs Nov. 1 to Jan. 15. Enroll by Dec. 15 for Jan. 1 coverage. Why a court blocked a shorter window."
 type: news
 publishedAt: "2026-10-19T10:20:00-04:00"
-updatedAt: "2026-11-29T23:26:00-05:00"
+updatedAt: "2026-12-10T16:48:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["ACA open enrollment 2027", "Obamacare open enrollment 2026", "HealthCare.gov open enrollment dates", "open enrollment deadline December 15", "marketplace open enrollment January 15"]
@@ -28,7 +28,7 @@ faq:
   - q: "What happens if I don't do anything during open enrollment?"
     a: "If you already have a Marketplace plan, HealthCare.gov may re-enroll you automatically in the same or a similar plan. Your premium and any subsidy can change, so it is worth logging in to update your income and compare plans."
   - q: "Is Medicare open enrollment the same thing?"
-    a: "No. Medicare open enrollment is a separate window, Oct. 15 to Dec. 7, 2026, for people with Medicare. ACA Marketplace plans are mainly for people under 65 without job-based or government coverage."
+    a: "No. Medicare open enrollment is a separate window for people with Medicare. It ran Oct. 15 to Dec. 7, 2026 and has ended. ACA Marketplace plans are mainly for people under 65 without job-based or government coverage."
   - q: "Where can I get free help enrolling?"
     a: "HealthCare.gov's Find Local Help tool lists trained assisters near you, and the Marketplace call center is 1-800-318-2596."
 sources:
@@ -73,7 +73,7 @@ downloads:
 draft: false
 ---
 
-**Open enrollment for 2027 Affordable Care Act (ACA) health plans on HealthCare.gov opened Sunday, Nov. 1, 2026, and closes Friday, Jan. 15, 2027**, according to the federal Marketplace. The date that matters most is **Tuesday, Dec. 15**: pick a plan and pay the first premium by then, and coverage starts Jan. 1. The window stays the length it has been in recent years because a federal court blocked a 2025 rule that would have ended it on Dec. 15.
+**Open enrollment for 2027 Affordable Care Act (ACA) health plans on HealthCare.gov opened Sunday, Nov. 1, 2026, and closes Friday, Jan. 15, 2027**, according to the federal Marketplace. The date that matters most is **Tuesday, Dec. 15**, five days away: pick a plan and pay the first premium by then, and coverage starts Jan. 1. The window stays the length it has been in recent years because a federal court blocked a 2025 rule that would have ended it on Dec. 15.
 
 ## ACA open enrollment 2027 dates
 
@@ -114,10 +114,10 @@ Our free checklist lists the documents to have ready, from Social Security numbe
 
 ## Not the same as Medicare open enrollment
 
-People with Medicare have a separate window, Oct. 15 to Dec. 7, 2026, covered in our [Medicare open enrollment guide](/news/medicare-open-enrollment-2026-december-7-90-dollar-rebate/). Retirees watching costs can also see how the [3.6% Social Security raise for 2027](/news/social-security-cola-2027-3-6-percent-payment-dates/) lands in January.
+People with Medicare had a separate window, Oct. 15 to Dec. 7, 2026, which has ended; it is covered in our [Medicare open enrollment guide](/news/medicare-open-enrollment-2026-december-7-90-dollar-rebate/). Retirees watching costs can also see how the [3.6% Social Security raise for 2027](/news/social-security-cola-2027-3-6-percent-payment-dates/) lands in January.
 
 ## Mark the dates
 
 Open enrollment began Nov. 1 (see the [November 2026 calendar](/november-calendars.html)); circle Dec. 15 on the [December 2026 calendar](/december-calendars.html) and Jan. 15 on the [January 2027 calendar](/january-calendars.html). Free help is available through HealthCare.gov's Find Local Help tool or the Marketplace call center at 1-800-318-2596.
 
-People with Medicare have a separate window; see [Medicare open enrollment, ending Dec. 7](/news/medicare-open-enrollment-2026-december-7-90-dollar-rebate/).
+People with Medicare had a separate window; see [Medicare open enrollment, which ended Dec. 7](/news/medicare-open-enrollment-2026-december-7-90-dollar-rebate/).

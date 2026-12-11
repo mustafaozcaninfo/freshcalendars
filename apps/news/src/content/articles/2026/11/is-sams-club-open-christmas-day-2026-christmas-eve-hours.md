@@ -3,7 +3,7 @@ title: "Is Sam's Club Open on Christmas Day 2026? Closed; Eve Closes 6 p.m."
 description: "Sam's Club lists Christmas Day closed and Christmas Eve until 6 p.m. (Club members from 9 a.m., Plus from 8 a.m.). Table by day and a printable card."
 type: news
 publishedAt: "2026-11-30T20:47:00-05:00"
-updatedAt: "2026-11-30T20:47:00-05:00"
+updatedAt: "2026-12-10T16:48:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["is sam's club open on christmas day 2026", "sam's club christmas eve hours 2026", "sam's club hours dec 26 2026", "sam's club plus hours christmas eve"]
@@ -126,7 +126,7 @@ The weekdays are computed. The date pages cover [Christmas Eve](/when-is/christm
 
 ## Is Sam's Club open on Christmas Day 2026?
 
-No. The hours page reads "Christmas: Closed," and Sam's Club's 2025 release said "we will remain closed on New Year's Day, Thanksgiving, Christmas Day, and Easter." The hours page does not name a year, which is why this story treats it as the standing schedule rather than a 2026 announcement. Its newsroom had no separate 2026 holiday item on Nov. 30, 2026.
+No. The hours page reads "Christmas: Closed," and Sam's Club's 2025 release said "we will remain closed on New Year's Day, Thanksgiving, Christmas Day, and Easter." The hours page does not name a year, which is why this story treats it as the standing schedule rather than a 2026 announcement. Its newsroom had no separate 2026 holiday item as of Dec. 10, 2026.
 
 ## Sam's Club Christmas Eve hours for Plus and Club members
 

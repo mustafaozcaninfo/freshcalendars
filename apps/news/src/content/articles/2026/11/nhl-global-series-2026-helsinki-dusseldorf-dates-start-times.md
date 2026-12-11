@@ -1,9 +1,9 @@
 ---
-title: "NHL Global Series 2026: Helsinki Nov. 12, 14, Düsseldorf Dec. 18, 20"
-description: "The NHL Global Series 2026 continues in Helsinki on Nov. 14 at 1 p.m. ET after Carolina won Game 1, 4-1. A puck-drop table converts all four games."
+title: "NHL Global Series 2026: Düsseldorf Dec. 18 and 20 After Helsinki"
+description: "The NHL Global Series 2026 moves to Düsseldorf on Dec. 18 (19:00) and Dec. 20 (14:00) local time after Carolina won Game 1 in Helsinki, 4-1. Time table."
 type: news
 publishedAt: "2026-11-07T17:17:00-05:00"
-updatedAt: "2026-11-30T11:20:00-05:00"
+updatedAt: "2026-12-10T16:49:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["nhl global series 2026", "nhl helsinki 2026", "hurricanes kraken helsinki time", "nhl dusseldorf 2026"]
@@ -20,19 +20,19 @@ hero:
     author: "Lasse Keskinen"
     authorUrl: "https://commons.wikimedia.org/wiki/User:Lasse_Keskinen"
 summary:
-  - "The Carolina Hurricanes beat the Seattle Kraken 4-1 in Helsinki on Thursday, Nov. 12. Game 2 is Saturday, Nov. 14, 2026, at 8 p.m. Eastern European Time (EET), per the National Hockey League (NHL)."
-  - "The Carolina Hurricanes convert those puck drops to noon and 1 p.m. Eastern Time (ET); the Seattle Kraken give 9 a.m. and 10 a.m. Pacific Time (PT)."
+  - "The Carolina Hurricanes beat the Seattle Kraken 4-1 in Helsinki on Thursday, Nov. 12. Game 2 was Saturday, Nov. 14, 2026, at 8 p.m. Eastern European Time (EET), per the National Hockey League (NHL)."
+  - "The Carolina Hurricanes converted those puck drops to noon and 1 p.m. Eastern Time (ET); the Seattle Kraken gave 9 a.m. and 10 a.m. Pacific Time (PT)."
   - "NHL.com's German page lists Senators vs. Blackhawks in Düsseldorf on Friday, Dec. 18, at 19:00 and Sunday, Dec. 20, 2026, at 14:00 Central European Time (CET), which is 1 p.m. and 8 a.m. ET by our conversion."
-  - "NHL.com lists Prime Video, NHL Network and Sportsnet One among the Game 2 broadcasters; in Germany both Düsseldorf games are on the free-to-air channel Nitro, its owner's streaming service and Sky Sport; U.S. and Canadian TV is not yet announced."
+  - "NHL.com listed Prime Video, NHL Network and Sportsnet One among the Game 2 broadcasters; in Germany both Düsseldorf games are on the free-to-air channel Nitro, its owner's streaming service and Sky Sport; U.S. and Canadian TV is not yet announced. The Blackhawks' page says tickets are sold out."
 faq:
   - q: "What time is Hurricanes vs. Kraken in Helsinki?"
-    a: "Game 1 was Thursday, Nov. 12, 2026, at 7 p.m. EET (noon ET), and Carolina won 4-1. Game 2 is Saturday, Nov. 14, at 8 p.m. EET (1 p.m. ET), per NHL.com and the Hurricanes."
+    a: "Game 1 was Thursday, Nov. 12, 2026, at 7 p.m. EET (noon ET), and Carolina won 4-1. Game 2 was Saturday, Nov. 14, at 8 p.m. EET (1 p.m. ET), per NHL.com and the Hurricanes."
   - q: "Where are the NHL Global Series games in Finland played?"
-    a: "At Veikkaus Arena in Helsinki, formerly known as Hartwall Arena. The arena says it holds up to 15,500 guests."
+    a: "Both were played at Veikkaus Arena in Helsinki, formerly known as Hartwall Arena. The arena says it holds up to 15,500 guests."
   - q: "What time are the Senators and Blackhawks games in Düsseldorf?"
     a: "NHL.com lists Friday, Dec. 18, at 19:00 and Sunday, Dec. 20, 2026, at 14:00 local time at the dome arena in Düsseldorf. By our conversion that is 1 p.m. ET and 8 a.m. ET."
   - q: "What channel shows the NHL Global Series 2026?"
-    a: "For Game 2, NHL.com lists Prime Video, NHL Network and Sportsnet One, plus local stations in the Seattle market. In Finland, the NHL says fans can watch on Viaplay 1 Urheilu and one other channel. In Germany, NHL.com says both Düsseldorf games are live on the free-to-air channel Nitro, its owner's streaming service and Sky Sport; U.S. and Canadian broadcasters for them are not yet announced."
+    a: "For Game 2, NHL.com listed Prime Video, NHL Network and Sportsnet One, plus local stations in the Seattle market. In Finland, the NHL said fans could watch on Viaplay 1 Urheilu and one other channel. In Germany, NHL.com says both Düsseldorf games are live on the free-to-air channel Nitro, its owner's streaming service and Sky Sport; U.S. and Canadian broadcasters for them are not yet announced."
   - q: "Which team is the home team in Helsinki?"
     a: "The Kraken say each club gets a designated home matchup, but no official page we read says which game is whose."
 sources:
@@ -109,41 +109,39 @@ internalLinks:
 related: [nhl-winter-classic-2027-date-time-avalanche-mammoth-salt-lake-city, chicago-blackhawks-schedule-december-2026-game-times-tv-printable, ottawa-senators-schedule-december-2026-game-times-tv-printable]
 assets:
   overlay: true
-  kicker: "NHL Global Series · Helsinki, Nov. 14"
-  date: "2026-11-14"
-  card: { top: "Hurricanes vs. Kraken, Game 2", big: "1 p.m. ET", bottom: "Sat., Nov. 14 · Carolina won Game 1" }
+  kicker: "NHL Global Series · Düsseldorf, Dec. 18 and 20"
+  date: "2026-12-18"
+  card: { top: "Senators vs. Blackhawks, Düsseldorf", big: "1 p.m. ET", bottom: "Fri., Dec. 18 · 19:00 local time" }
   printable:
     kit: watch-guide
     slug: nhl-global-series-2026-game-schedule
     group: nhl-global-series-2026
     title: "NHL Global Series 2026 Game Schedule"
-    subtitle: "Helsinki, Nov. 14, and Düsseldorf, Dec. 18 and 20"
+    subtitle: "Düsseldorf, Dec. 18 and 20"
     note: "Source: NHL.com, Carolina Hurricanes, Seattle Kraken and NHL.com Deutschland. Eastern Time conversions by Fresh Calendars from the local times NHL.com gives."
-    description: "One-page printable schedule of the three remaining 2026 NHL Global Series games in Helsinki and Düsseldorf, with local and Eastern, Central, Mountain and Pacific times."
-    alt: "Printable schedule of the three remaining NHL Global Series 2026 games in Helsinki and Düsseldorf with start times by U.S. time zone"
+    description: "One-page printable schedule of the two remaining 2026 NHL Global Series games in Düsseldorf, with local and Eastern, Central, Mountain and Pacific times."
+    alt: "Printable schedule of the two remaining NHL Global Series 2026 games in Düsseldorf with start times by U.S. time zone"
     data:
       pick: false
       layout: table
       events:
-        - { start: "2026-11-14T20:00+02:00", tz: "Europe/Helsinki", title: "Hurricanes vs. Kraken, Game 2", detail: "Veikkaus Arena, Helsinki", airing: live, src: 2, quote: "Game 2 – Saturday, Nov. 14, 2026, 8 p.m. EET" }
         - { start: "2026-12-18T19:00+01:00", tz: "Europe/Berlin", title: "Senators vs. Blackhawks", detail: "Düsseldorf dome · Germany: Nitro, Sky Sport, streaming", airing: live, src: 8, quote: ["18. Dezember: 19:00 Uhr", "Dec. 18 and Dec. 20"] }
         - { start: "2026-12-20T14:00+01:00", tz: "Europe/Berlin", title: "Senators vs. Blackhawks", detail: "Düsseldorf dome · Germany: Nitro, Sky Sport, streaming", airing: live, src: 8, quote: ["20. Dezember: 14:00 Uhr", "Dec. 18 and Dec. 20"] }
       unconfirmed:
         - { label: "U.S. and Canadian TV for the two Düsseldorf games", why: "not yet announced" }
-        - { label: "Home team for each Helsinki game", why: "not stated on any official page we read" }
 downloads:
   - group: "NHL Global Series 2026 Game Schedule printables"
     title: "NHL Global Series 2026 Game Schedule"
-    description: "One-page printable schedule of the three remaining 2026 NHL Global Series games in Helsinki and Düsseldorf, with local and Eastern, Central, Mountain and Pacific times."
+    description: "One-page printable schedule of the two remaining 2026 NHL Global Series games in Düsseldorf, with local and Eastern, Central, Mountain and Pacific times."
     preview: ../../../../assets/news/nhl-global-series-2026/nhl-global-series-2026-game-schedule.png
-    alt: "Printable schedule of the three remaining NHL Global Series 2026 games in Helsinki and Düsseldorf with start times by U.S. time zone"
+    alt: "Printable schedule of the two remaining NHL Global Series 2026 games in Düsseldorf with start times by U.S. time zone"
     pdf: "/news/downloads/nhl-global-series-2026/nhl-global-series-2026-game-schedule.pdf"
     png: "/news/downloads/nhl-global-series-2026/nhl-global-series-2026-game-schedule.png"
     pages: 1
 draft: false
 ---
 
-**The Carolina Hurricanes beat the Seattle Kraken 4-1 at Veikkaus Arena in Helsinki on Thursday, Nov. 12, 2026, in Game 1 of the NHL Global Series, according to NHL.com. Game 2 is Saturday, Nov. 14, at 8 p.m. Eastern European Time (EET), which is 1 p.m. Eastern Time (ET).** The Ottawa Senators and Chicago Blackhawks play in Düsseldorf on Dec. 18 and Dec. 20. The puck-drop table below converts all four games to U.S. and U.K. time, and a free printable schedule follows it.
+**The Carolina Hurricanes beat the Seattle Kraken 4-1 at Veikkaus Arena in Helsinki on Thursday, Nov. 12, 2026, in Game 1 of the NHL Global Series, according to NHL.com. Game 2 was Saturday, Nov. 14, at 8 p.m. Eastern European Time (EET), which is 1 p.m. Eastern Time (ET).** The Ottawa Senators and Chicago Blackhawks play in Düsseldorf on Friday, Dec. 18 (19:00 local time) and Sunday, Dec. 20 (14:00 local time). The puck-drop table below converts all four games to U.S. and U.K. time, and a free printable schedule follows it.
 
 ## What time are the four NHL Global Series games?
 
@@ -156,7 +154,7 @@ The National Hockey League (NHL) gave the Finland times in Eastern European Time
 | Fri., Dec. 18: Senators vs. Blackhawks, Düsseldorf | 7 p.m. CET (19:00) | 1 p.m. | Noon | 11 a.m. | 10 a.m. | 6 p.m. |
 | Sun., Dec. 20: Senators vs. Blackhawks, Düsseldorf | 2 p.m. CET (14:00) | 8 a.m. | 7 a.m. | 6 a.m. | 5 a.m. | 1 p.m. |
 
-The Hurricanes list the Helsinki puck drops as "12:00 p.m. ET" and "1:00 p.m. ET", and the Kraken list "9:00 a.m. (PT)" and "10:00 a.m. (PT)". Raleigh and Ottawa are on Eastern Time, Chicago is on Central Time and Seattle is on Pacific Time.
+The Hurricanes listed the Helsinki puck drops as "12:00 p.m. ET" and "1:00 p.m. ET", and the Kraken listed "9:00 a.m. (PT)" and "10:00 a.m. (PT)". Raleigh and Ottawa are on Eastern Time, Chicago is on Central Time and Seattle is on Pacific Time.
 
 ## What was the score of Game 1?
 
@@ -170,11 +168,11 @@ The Kraken said these are their first regular-season games outside North America
 
 ## Where to watch Hurricanes vs. Kraken?
 
-NHL.com says the games are available through international media rightsholders and, in certain territories, on NHL.TV through a streaming partner. In Finland, the NHL's Fan Fest release says fans can watch on Viaplay 1 Urheilu and one other channel. NHL.com lists the Game 2 broadcasters as Prime Video, NHL Network, Sportsnet One and local stations. The Kraken list one local station and Prime Video for Game 1, and two local stations and Prime Video for Game 2. For Düsseldorf, NHL.com's Nov. 10, 2026 release on its expanded German media rights agreement says both games will be broadcast live on the free-to-air channel Nitro, its owner's streaming service and Sky Sport in Germany. U.S. and Canadian broadcasters for the Düsseldorf games are not yet announced.
+NHL.com said the games were available through international media rightsholders and, in certain territories, on NHL.TV through a streaming partner. In Finland, the NHL's Fan Fest release said fans could watch on Viaplay 1 Urheilu and one other channel. NHL.com listed the Game 2 broadcasters as Prime Video, NHL Network, Sportsnet One and local stations. The Kraken listed one local station and Prime Video for Game 1, and two local stations and Prime Video for Game 2. For Düsseldorf, NHL.com's Nov. 10, 2026 release on its expanded German media rights agreement says both games will be broadcast live on the free-to-air channel Nitro, its owner's streaming service and Sky Sport in Germany. U.S. and Canadian broadcasters for the Düsseldorf games are not yet announced.
 
 ## What is the Helsinki Fan Fest schedule?
 
-The NHL's Nov. 4, 2026 release lists a free Fan Fest at Narinkkatori in Helsinki. Times are Finnish local time.
+The NHL's Nov. 4, 2026 release listed a free Fan Fest at Narinkkatori in Helsinki. Times are Finnish local time.
 
 | Day | Hours | Note |
 |---|---|---|
@@ -192,4 +190,4 @@ The week around the games has more events, per NHL.com. The Senators and Blackha
 
 ## Free NHL Global Series printable
 
-Our one-page schedule lists the three games still to play, Game 2 in Helsinki and both Düsseldorf games, with local, Eastern, Central, Mountain and Pacific times. Mark the dates on the [November 2026 printable calendar](/november-calendars.html) and the [December 2026 printable calendar](/december-calendars.html). The games also appear in our list of the [Winter Classic and other 2026-27 NHL special events](/news/nhl-winter-classic-2027-date-time-avalanche-mammoth-salt-lake-city/), and our [Hometown Remix jerseys story](/news/nhl-hometown-remix-jerseys-2026-27-unveil-date-game-schedule/) covers the league's 2026-27 jersey line.
+Our one-page schedule lists the two games still to play, both in Düsseldorf, with local, Eastern, Central, Mountain and Pacific times. Mark the dates on the [November 2026 printable calendar](/november-calendars.html) and the [December 2026 printable calendar](/december-calendars.html). The games also appear in our list of the [Winter Classic and other 2026-27 NHL special events](/news/nhl-winter-classic-2027-date-time-avalanche-mammoth-salt-lake-city/), and our [Hometown Remix jerseys story](/news/nhl-hometown-remix-jerseys-2026-27-unveil-date-game-schedule/) covers the league's 2026-27 jersey line.
