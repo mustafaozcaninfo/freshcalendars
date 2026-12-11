@@ -3,7 +3,7 @@ title: "Australian Open 2027 Dates: Jan. 10-31, Finals Jan. 30-31"
 description: "The Australian Open 2027 runs Jan. 10-31 at Melbourne Park, with finals Jan. 30-31. ET and PT times use 2026 sessions; the 2027 order of play is not out."
 type: news
 publishedAt: "2026-10-28T18:00:00-04:00"
-updatedAt: "2026-12-10T21:25:00-05:00"
+updatedAt: "2026-12-11T13:20:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["australian open 2027 dates", "australian open 2027 schedule", "australian open time zones us uk", "australian open 2027 tv"]
@@ -101,6 +101,10 @@ sources:
     url: "https://ausopen.com/articles/news/six-wildcards-confirmed-australian-open-2027"
     publisher: "Australian Open (ausopen.com)"
     date: "2026-11-30"
+  - title: "Zverev, Alcaraz headline Australian Open field; Who else is on the entry list?"
+    url: "https://www.atptour.com/en/news/australian-open-2027-entry-list"
+    publisher: "ATP Tour"
+    date: "2026-12-09"
   - title: "Shi, Brantmeier, Emerson Jones receive 2027 Australian Open wild cards"
     url: "https://www.wtatennis.com/news/4616709/shi-brantmeier-emerson-jones-receive-2027-australian-open-wild-cards"
     publisher: "Women's Tennis Association (WTA)"
@@ -222,6 +226,12 @@ The first six main-draw wildcards are confirmed, according to a Nov. 30, 2026 ar
 | Reese Brantmeier | United States | Second on the USTA points table; she received the wildcard because "Liu's WTA title in Hong Kong boosted her ranking inside the AO main-draw cutoff" |
 
 The WTA says Shi Han beat Ma Yexin 6-3, 4-6, 6-1 in the Chengdu final. ausopen.com also names two qualifying wildcards, Jake Delaney and Belle Thompson, who "secured AO qualifying wildcards through the Australian Pro Tour qualifying points race." The Australian race ended at the City of Playford Tennis International, where Sweeny beat Tristan Schoolkate in the final, according to Tennis365 and Tennis Uptodate; ausopen.com's article does not give that result.
+
+## Who is on the Australian Open 2027 men's entry list?
+
+The men's singles entry list is out. The ATP Tour wrote on Dec. 9, 2026 that Alexander Zverev, the world No. 1 in the ATP Rankings, and defending champion Carlos Alcaraz top it. Ben Shelton, Daniil Medvedev and Arthur Fils "round out the top five," because world No. 2 Jannik Sinner is "sidelined due to a knee injury."
+
+Novak Djokovic, a 10-time champion in Melbourne, "is set to make his 22nd main-draw appearance in Melbourne, an Open Era record," the ATP says. World No. 11 Alex de Minaur leads the Australians. An entry list can still change through withdrawals before the draw on Jan. 14.
 
 ## Who won the Australian Open in 2026?
 
