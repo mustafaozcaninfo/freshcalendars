@@ -18,7 +18,6 @@ summary:
   - "The longest entries run 12 squares, and no entry reaches 15. Friday's grid had six 15-letter lines."
   - "The grid has 34 black squares, 15.1 percent of 225, against 30 on Friday. It holds 16 three-letter entries and only 8 five-letter ones."
   - "Six clues end in a question mark, and two clues read exactly \"Cut down\"."
-  - "Hints for every clue come first, then a table of the answers."
 faq:
   - q: "Who made the Dec. 12, 2026 NYT Crossword?"
     a: "Kameron Austin Collins constructed the grid and Will Shortz edited it, according to the puzzle data."
