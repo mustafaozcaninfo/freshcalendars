@@ -5160,8 +5160,8 @@
    972,
    973,
    991,
+   992,
    993,
-   995,
    1211,
    1212,
    1213
@@ -5181,8 +5181,21 @@
   "image": "https://images.pexels.com/photos/8100515/pexels-photo-8100515.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   "published_at": "2026-12-04T17:00:00.000000Z",
   "enabled": true,
-  "price_checked": "2026-11-10",
-  "refresh_by": null
+  "pillar": false,
+  "price_checked": "2026-12-12",
+  "refresh_by": null,
+  "prices": {
+   "969": 7.99,
+   "971": 7.95,
+   "972": 17.99,
+   "973": 17.99,
+   "991": 22.99,
+   "992": 25.99,
+   "993": 23.19,
+   "1211": 15.99,
+   "1212": 16.99,
+   "1213": 22.47
+  }
  },
  {
   "slug": "fitness-journals-for-women",
@@ -6139,19 +6152,19 @@
    3488,
    3489,
    3493,
+   3496,
    3498,
    3501,
    3503,
    3504,
    3505,
    3509,
-   3512,
    3514
   ],
   "h2": [
    "Christmas scrapbook paper pads by cost per sheet",
    "Christmas washi tape by length and cost per roll",
-   "Christmas scrapbook kits, boxed with a journal",
+   "Christmas scrapbook kits and sticker books",
    "How we chose this Christmas scrapbook paper, and what we left out",
    "What size is Christmas scrapbook paper?",
    "How long is a Christmas washi roll?",
@@ -6167,20 +6180,20 @@
   "published_at": "2026-11-13T06:20:52.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-12",
   "refresh_by": "2027-01-07",
   "prices": {
    "3487": 9.99,
    "3488": 9.89,
    "3489": 12.25,
    "3493": 7.99,
+   "3496": 13.99,
    "3498": 10.99,
    "3501": 14.99,
    "3503": 8.95,
    "3504": 10.99,
    "3505": 7.99,
    "3509": 12.99,
-   "3512": 12.99,
    "3514": 9.99
   }
  },
@@ -11307,8 +11320,8 @@
   "cluster": "daily-planners-under-20",
   "products": [
    512,
-   526,
    1436,
+   1442,
    1443,
    1445,
    1507,
@@ -11332,17 +11345,17 @@
   "published_at": "2026-12-05T10:34:06.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-05",
+  "price_checked": "2026-12-12",
   "refresh_by": "2027-01-05",
   "prices": {
    "512": 9.99,
-   "526": 14.96,
    "1436": 8.29,
+   "1442": 15.99,
    "1443": 19.96,
    "1445": 19.98,
-   "1507": 19.99,
+   "1507": 17.99,
    "10118": 8.99,
-   "10132": 11.99
+   "10132": 12.99
   }
  },
  {
