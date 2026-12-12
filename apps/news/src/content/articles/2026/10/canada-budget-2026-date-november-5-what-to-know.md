@@ -3,7 +3,7 @@ title: "Canada Budget 2026 Date: Tabled Nov. 5, May 15 Tax Date Proposed"
 description: "Canada's Budget 2026 was tabled Thursday, Nov. 5, 2026, the Department of Finance Canada said. See the proposed May 15 tax date and a dated timeline."
 type: news
 publishedAt: "2026-10-28T18:00:00-04:00"
-updatedAt: "2026-11-05T17:30:00-05:00"
+updatedAt: "2026-12-12T10:00:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["canada budget 2026 date", "federal budget 2026 canada", "when is the federal budget", "budget 2026 november 5"]
@@ -23,7 +23,7 @@ summary:
   - "Finance Minister François-Philippe Champagne tabled Canada's Budget 2026 on Thursday, Nov. 5, 2026, the Department of Finance Canada said; The Canadian Press reported it was tabled Thursday afternoon in the House of Commons."
   - "Proposed May 15 single due date for filing returns and paying taxes owing, applying for the 2027 and subsequent taxation years; the first May 15 deadline would fall in 2028, as The Canadian Press noted."
   - "Other proposals include a one-time 50% increase to the Canada Groceries and Essentials Benefit in early 2027 and a refundable Canada Caregiver Credit of up to $1,260 a year (for 2027)."
-  - "Measures stay proposals until Parliament passes them. The Budget Implementation Act date is not yet announced."
+  - "The House of Commons approved the budget motion 162 to 151 on Nov. 19, 2026. Measures stay proposals until Parliament passes Bill C-43, the Budget 2026 Implementation Act, which passed second reading Dec. 7 and is at committee with no Royal Assent yet, LEGISinfo shows."
 faq:
   - q: "When was the Canada federal budget in 2026?"
     a: "Thursday, Nov. 5, 2026. The Department of Finance Canada released Budget 2026 that day, and The Canadian Press reported it was tabled Thursday afternoon in the House of Commons."
@@ -72,6 +72,18 @@ sources:
     url: "https://ca.news.yahoo.com/budget-2026-liberals-pin-tax-210311049.html"
     publisher: "The Canadian Press, via Yahoo"
     date: "2026-11-05"
+  - title: "C-43 (45-1) - LEGISinfo"
+    url: "https://www.parl.ca/legisinfo/en/bill/45-1/c-43"
+    publisher: "Parliament of Canada"
+    date: "2026-12-12"
+  - title: "Liberals' 2026 budget passes in House of Commons"
+    url: "https://www.cp24.com/news/canada/2026/11/19/liberals-2026-budget-passes-in-house-of-commons/"
+    publisher: "CP24"
+    date: "2026-11-19"
+  - title: "Votes"
+    url: "https://www.ourcommons.ca/Members/en/votes"
+    publisher: "House of Commons of Canada"
+    date: "2026-11-19"
 internalLinks:
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
@@ -102,7 +114,7 @@ assets:
         - { date: "2027-01-31", cells: { Proposal: { text: "Provinces may say they want the common cannabis excise stamp", src: 8 } }, src: 8, quote: "may indicate their desire to do so by January 31, 2027" }
         - { date: "2028-01-01", cells: { Proposal: { text: "Cannabis stamp available to licensed producers", src: 8 } }, src: 8, quote: "on January 1, 2028" }
       unconfirmed:
-        - { label: "Budget Implementation Act", why: "Date not yet announced" }
+        - { label: "Bill C-43 Royal Assent", why: "Not yet; bill at committee Dec. 12, 2026" }
 downloads:
   - group: "Canada Budget 2026 Proposed Dates printables"
     title: "Canada Budget 2026 Proposed Dates, Nov. 5, 2026"
@@ -123,7 +135,7 @@ downloads:
 ---
 
 
-The Department of Finance Canada released Budget 2026 on Thursday, Nov. 5, 2026, in Ottawa, tabled by Finance Minister François-Philippe Champagne. The Canadian Press reported it was tabled Thursday afternoon in the House of Commons. The measures below are proposals until Parliament passes them. A one-page timeline is in the downloads for printing.
+The Department of Finance Canada released Budget 2026 on Thursday, Nov. 5, 2026, in Ottawa, tabled by Finance Minister François-Philippe Champagne. The Canadian Press reported it was tabled Thursday afternoon in the House of Commons. The measures below are proposals until Parliament passes them; Bill C-43 is the budget implementation bill, and as of Dec. 12, 2026 it is at the House of Commons Standing Committee on Finance, with no third reading, Senate passage or Royal Assent yet. A one-page timeline is in the downloads for printing.
 
 ## What was announced on budget day?
 
@@ -133,7 +145,8 @@ The Department of Finance Canada released Budget 2026 on Thursday, Nov. 5, 2026,
 | Tabled by | The Honourable François-Philippe Champagne, Minister of Finance and National Revenue | Department of Finance Canada, Nov. 5, 2026 |
 | Time of day | Thursday afternoon; the department's release gives no hour | The Canadian Press, Nov. 5, 2026 |
 | Measures | Proposed, see the dated list below | Budget 2026 documents |
-| Budget Implementation Act | Date not yet announced | Not in the sources used here |
+| House of Commons vote on the budget motion | Approved Thursday, Nov. 19, 2026, 162 to 151 (vote No. 196, "Budgetary policy") | House of Commons votes; CP24, Nov. 19, 2026 |
+| Bill C-43, Budget 2026 Implementation Act, No. 1 | Bill C-43, first reading Nov. 26, 2026; passed second reading Dec. 7, 2026 (170 to 152, vote No. 242); now at committee, no Royal Assent yet | Parliament of Canada, LEGISinfo, as of Dec. 12, 2026 |
 
 CP24 described it, before the budget, as the second budget under Prime Minister Mark Carney.
 
@@ -166,6 +179,9 @@ The Department of Finance Canada said on Oct. 6, 2025 that, "starting with Budge
 | Tue., Sept. 8, 2026 | Consultations end | Department of Finance Canada |
 | Tue., Oct. 20, 2026 | Budget date announced in question period | The Canadian Press |
 | Thu., Nov. 5, 2026 | Budget 2026 tabled | Department of Finance Canada |
+| Thu., Nov. 19, 2026 | House of Commons approves the budget motion, 162 to 151 | House of Commons votes; CP24 |
+| Thu., Nov. 26, 2026 | Bill C-43 first reading | Parliament of Canada, LEGISinfo |
+| Mon., Dec. 7, 2026 | Bill C-43 passes second reading, referred to the Standing Committee on Finance | Parliament of Canada, LEGISinfo |
 | Fri., Jan. 1, 2027 | Proposed: RDSP family-member change; farm transfer rule | Budget 2026, chapter 6 |
 | Sun., Jan. 31, 2027 | Proposed: provinces may opt in to a cannabis stamp | Budget 2026, chapter 6 |
 | Mon., May 15, 2028 | Proposed single tax due date, first for 2027 returns | Budget 2026, chapter 6; The Canadian Press |
