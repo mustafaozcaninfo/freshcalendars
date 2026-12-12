@@ -1111,7 +1111,7 @@
   },
   {
    "cat": "label-makers",
-   "status": "open",
+   "status": "live",
    "test": "wave-4",
    "want": 28,
    "min_price": 20,
@@ -1130,11 +1130,15 @@
     "parent_id": 335,
     "subtitle": "Label makers, compared by tape widths, connection, power and what is in the box.",
     "meta_title": "Label Makers by Tape Width"
-   }
+   },
+   "live": "2026-12-12",
+   "cid": 357,
+   "products": 26,
+   "note": "Dec. 12: 26 new, 2 near-copies rejected; 14 are 4x6 shipping label printers, each page gives the label widths."
   },
   {
    "cat": "bible-verse-daily-calendars",
-   "status": "open",
+   "status": "dropped: on Dec. 12 the pick kept 0 of 54 listings: batch.py's off-limits filter (BAD) drops every title or bullet with bible, scripture, prayer or god (38), 9 are in the shop. Category 358 stays hidden and empty; nothing imported. The cell cannot run until the owner decides whether the filter makes an exception for it",
    "test": "wave-2",
    "want": 25,
    "min_price": 8,
@@ -1151,7 +1155,8 @@
     "subtitle": "Bible verse daily calendars, compared by format (dated or perpetual), translation named, size and pages.",
     "meta_title": "Bible Verse Daily Calendars"
    },
-   "fallback": "page-a-day-calendars"
+   "fallback": "page-a-day-calendars",
+   "cid": 358
   },
   {
    "cat": "astrology-planners-and-datebooks",
@@ -1271,7 +1276,7 @@
   },
   {
    "cat": "15-inch-digital-calendars-with-chore-charts",
-   "status": "open",
+   "status": "live",
    "from": "digital-wall-calendars",
    "want": 15,
    "min_price": 40,
@@ -1282,18 +1287,21 @@
     "15 inch digital family calendar chore chart touchscreen",
     "16 inch smart calendar chore chart kids"
    ],
-   "note": "Split of digital-wall-calendars: about 20 live titles name a 15 to 16 inch screen and a chore chart. Run after the 21 inch cell.",
+   "note": "Split of digital-wall-calendars: about 20 live titles name a 15 to 16 inch screen and a chore chart. Run after the 21 inch cell. | Dec. 12: 22 moved in from digital-wall-calendars (145 live after), 10 new.",
    "new": {
     "title": "15 Inch Digital Calendars With Chore Charts",
     "parent_id": 129,
     "subtitle": "Digital calendars with a 15 to 16 inch screen and a chore chart, compared by subscription terms, storage and mount from each listing.",
     "meta_title": "15 Inch Digital Calendars With Chore Charts"
    },
-   "added": "2026-12-09"
+   "added": "2026-12-09",
+   "live": "2026-12-12",
+   "cid": 359,
+   "products": 32
   },
   {
    "cat": "5-x-8-weekly-planners",
-   "status": "open",
+   "status": "live",
    "from": "weekly-planners",
    "want": 30,
    "min_price": 15,
@@ -1304,18 +1312,21 @@
     "2027 planner weekly monthly 5.5 x 8.5",
     "small weekly planner 2027 5x8 spiral"
    ],
-   "note": "Split of weekly-planners (69 live on Dec. 9): 11 live titles name 5 x 8.",
+   "note": "Split of weekly-planners (69 live on Dec. 9): 11 live titles name 5 x 8. | Dec. 12: 8 moved in (6 from weekly-planners, 1 each from dated-planners and monthly-planners), 8 new; the pattern was tightened so 6.5 x 8.5 no longer matches.",
    "new": {
     "title": "5 x 8 Weekly Planners for 2027",
     "parent_id": 1,
     "subtitle": "Weekly planners of about 5 x 8 inches for 2027, compared by layout, binding and months covered from each listing.",
     "meta_title": "5 x 8 Weekly Planners for 2027"
    },
-   "added": "2026-12-09"
+   "added": "2026-12-09",
+   "live": "2026-12-12",
+   "cid": 360,
+   "products": 16
   },
   {
    "cat": "9-x-11-monthly-planners",
-   "status": "open",
+   "status": "live",
    "from": "monthly-planners",
    "want": 30,
    "min_price": 15,
@@ -1326,18 +1337,21 @@
     "2027 monthly planner 8.5 x 11 tabs",
     "large monthly planner 2027 9x11"
    ],
-   "note": "Split of monthly-planners (49 live on Dec. 9): only 6 live titles name the size, so it needs 9 or more new; drop it if the pick is short and do not leave the parent under 15.",
+   "note": "Split of monthly-planners (49 live on Dec. 9): only 6 live titles name the size, so it needs 9 or more new; drop it if the pick is short and do not leave the parent under 15. | Dec. 12: 10 moved in from monthly-planners, 21 new.",
    "new": {
     "title": "9 x 11 Monthly Planners for 2027",
     "parent_id": 1,
     "subtitle": "Monthly planners of 9 x 11 and 8.5 x 11 inches for 2027, compared by months covered, daily block size and tabs from each listing.",
     "meta_title": "9 x 11 Monthly Planners for 2027"
    },
-   "added": "2026-12-09"
+   "added": "2026-12-09",
+   "live": "2026-12-12",
+   "cid": 361,
+   "products": 31
   },
   {
    "cat": "15-month-planners",
-   "status": "open",
+   "status": "live",
    "from": "monthly-planners",
    "want": 30,
    "min_price": 15,
@@ -1348,18 +1362,21 @@
     "14 month planner 2027 weekly monthly",
     "2027 planner October 2026 to December 2027"
    ],
-   "note": "Split of monthly-planners: 7 live titles name 13 to 15 months. Run after 18-month-planners; skip if that cell is dropped for supply.",
+   "note": "Split of monthly-planners: 7 live titles name 13 to 15 months. Run after 18-month-planners; skip if that cell is dropped for supply. | Dec. 12: 8 moved in (3 monthly-planners, 4 dated-planners, 1 weekly-planners), 10 new.",
    "new": {
     "title": "13 to 15 Month Planners for 2027",
     "parent_id": 1,
     "subtitle": "Planners that cover 13 to 15 months around 2027, compared by start month, layout and page size from each listing.",
     "meta_title": "13 to 15 Month Planners for 2027"
    },
-   "added": "2026-12-09"
+   "added": "2026-12-09",
+   "live": "2026-12-12",
+   "cid": 362,
+   "products": 18
   },
   {
    "cat": "90-day-planners",
-   "status": "open",
+   "status": "dropped: on Dec. 12 the pick kept 13 of 116 listings, under the floor of 15, and most of those are sold on goal, focus, productivity or wellness promises the writers must reject (26 more were off limits). Category 363 stays hidden and empty; nothing imported",
    "want": 30,
    "min_price": 15,
    "belongs": "undated planners whose listing states a span of 90 days, 12 or 13 weeks, or one quarter",
@@ -1376,11 +1393,12 @@
     "subtitle": "Undated planners that cover 90 days or 12 to 13 weeks, compared by page size, daily layout and pages from each listing.",
     "meta_title": "90-Day Planners"
    },
-   "added": "2026-12-09"
+   "added": "2026-12-09",
+   "cid": 363
   },
   {
    "cat": "hardcover-planners",
-   "status": "open",
+   "status": "live",
    "want": 35,
    "min_price": 12,
    "per_brand": 3,
@@ -1400,7 +1418,10 @@
     "meta_title": "Hardcover Planners for 2027"
    },
    "added": "2026-12-11",
-   "note": "Copied from shop/data/push/P4.json. Supply scan of Dec. 11 (two queries, three pages): 17 pass."
+   "note": "Copied from shop/data/push/P4.json. Supply scan of Dec. 11 (two queries, three pages): 17 pass. | Dec. 12: 28 new, 3 near-copies rejected.",
+   "live": "2026-12-12",
+   "cid": 364,
+   "products": 28
   },
   {
    "cat": "monthly-planners",
@@ -1419,6 +1440,48 @@
    ],
    "note": "Top-up of an existing category: no mkcat, no move. Stop at 60 live in the category. Copied from shop/data/push/P6.json. Supply scan of Dec. 11 (two queries, three pages): 14 pass.",
    "added": "2026-12-11"
+  },
+  {
+   "cat": "27-inch-digital-calendars",
+   "cid": 242,
+   "status": "open",
+   "from": "digital-wall-calendars",
+   "want": 0,
+   "move_max": 22,
+   "min_price": 40,
+   "belongs": "digital calendars with a 27 inch screen",
+   "must": "\\b27(\\.\\d)?\\s?-?(in|inch|\")",
+   "queries": [],
+   "added": "2026-12-12",
+   "note": "Moves only (no mkcat, no pick, no writers): about 22 live titles in digital-wall-calendars (145 live) name a 27 inch screen; 242 holds 37, so stop at 60 live there (move_max 22). Then category tops for both."
+  },
+  {
+   "cat": "32-inch-digital-calendars",
+   "cid": 243,
+   "status": "open",
+   "from": "digital-wall-calendars",
+   "want": 0,
+   "move_max": 30,
+   "min_price": 40,
+   "belongs": "digital calendars with a 32 inch screen",
+   "must": "\\b32(\\.\\d)?\\s?-?(in|inch|\")",
+   "queries": [],
+   "added": "2026-12-12",
+   "note": "Moves only: about 17 live titles in digital-wall-calendars name a 32 inch screen (beware 32GB: the pattern asks for in or inch); 243 holds 22."
+  },
+  {
+   "cat": "10-inch-digital-calendars",
+   "cid": 239,
+   "status": "open",
+   "from": "digital-wall-calendars",
+   "want": 0,
+   "move_max": 24,
+   "min_price": 40,
+   "belongs": "digital calendars with a 10 or 10.1 inch screen",
+   "must": "\\b10(\\.1)?\\s?-?(in|inch|\")",
+   "queries": [],
+   "added": "2026-12-12",
+   "note": "Moves only: about 33 live titles in digital-wall-calendars name a 10.1 inch screen; 239 holds 35, so move_max 24 keeps it under 60. The rest wait for a second fact (no subscription)."
   }
  ],
  "push": "Christmas push Dec. 8 to 25, 2026: four cells a day (shop/ROUTINES.md)",

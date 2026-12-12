@@ -7,7 +7,7 @@
 },
 "10000": {
 "asin": "B0H1J86FW8",
-"cat": "digital-wall-calendars",
+"cat": "15-inch-digital-calendars-with-chore-charts",
 "other": false,
 "slug": "15-6-in-digital-wall-calendar-meal-planner-chore-tracker"
 },
@@ -325,7 +325,7 @@
 },
 "10054": {
 "asin": "B0G61448LB",
-"cat": "digital-wall-calendars",
+"cat": "15-inch-digital-calendars-with-chore-charts",
 "other": false,
 "slug": "skylight-calendar-2-15-in-touchscreen-full-hd-chore-chart"
 },
@@ -457,7 +457,7 @@
 },
 "10076": {
 "asin": "B0H9KYDPJ3",
-"cat": "digital-wall-calendars",
+"cat": "15-inch-digital-calendars-with-chore-charts",
 "other": false,
 "slug": "mcqatb-15-6-in-digital-calendar-full-hd-chore-chart"
 },
@@ -589,13 +589,13 @@
 },
 "10097": {
 "asin": "B0GLS4WN8V",
-"cat": "weekly-planners",
+"cat": "5-x-8-weekly-planners",
 "other": false,
 "slug": "blue-sky-2027-weekly-planner-5-x-8-in-enterprise-twin-wire"
 },
 "10098": {
 "asin": "B0GVJ7TMZ3",
-"cat": "weekly-planners",
+"cat": "5-x-8-weekly-planners",
 "other": false,
 "slug": "blue-sky-2027-weekly-planner-5-x-8-in-clear-cover-baccara"
 },
@@ -1279,7 +1279,7 @@
 },
 "10203": {
 "asin": "B0GVJDY3R5",
-"cat": "weekly-planners",
+"cat": "5-x-8-weekly-planners",
 "other": false,
 "slug": "blue-sky-rachel-parcell-2027-weekly-planner-5-x-8-in-cherie"
 },
@@ -1357,7 +1357,7 @@
 },
 "10215": {
 "asin": "B0GVJDGSLK",
-"cat": "weekly-planners",
+"cat": "5-x-8-weekly-planners",
 "other": false,
 "slug": "blue-sky-2027-weekly-and-monthly-planner-5-x-8-in-analeis"
 },
@@ -1393,13 +1393,13 @@
 },
 "10221": {
 "asin": "B07HKGGSY5",
-"cat": "monthly-planners",
+"cat": "9-x-11-monthly-planners",
 "other": false,
 "slug": "artfan-2027-monthly-planner-12-months-8-5-x-11-in"
 },
 "10222": {
 "asin": "B01JB74076",
-"cat": "monthly-planners",
+"cat": "9-x-11-monthly-planners",
 "other": false,
 "slug": "at-a-glance-2027-monthly-planner-15-months-9-x-11-in"
 },
@@ -1459,7 +1459,7 @@
 },
 "10232": {
 "asin": "B0GVJC7N6C",
-"cat": "monthly-planners",
+"cat": "9-x-11-monthly-planners",
 "other": false,
 "slug": "blue-sky-2027-weekly-and-monthly-planner-8-5-x-11-in-10232"
 },
@@ -2119,7 +2119,7 @@
 },
 "10341": {
 "asin": "B0GQGR7TC6",
-"cat": "digital-wall-calendars",
+"cat": "15-inch-digital-calendars-with-chore-charts",
 "other": false,
 "slug": "kedeek-15-6-in-digital-family-calendar-1080p-chore-chart"
 },
@@ -2155,7 +2155,7 @@
 },
 "10347": {
 "asin": "B0DQ83S39L",
-"cat": "digital-wall-calendars",
+"cat": "15-inch-digital-calendars-with-chore-charts",
 "other": false,
 "slug": "dragon-touch-15-6-in-digital-calendar-1080p-chore-chart"
 },
@@ -2275,7 +2275,7 @@
 },
 "10366": {
 "asin": "B0HJBPXY43",
-"cat": "digital-wall-calendars",
+"cat": "15-inch-digital-calendars-with-chore-charts",
 "other": false,
 "slug": "serify-15-6-in-digital-calendar-chore-chart-drawing-board"
 },
@@ -3277,7 +3277,7 @@
 },
 "10525": {
 "asin": "B0HD6SYNQZ",
-"cat": "weekly-planners",
+"cat": "15-month-planners",
 "other": false,
 "slug": "cagie-2027-weekly-and-monthly-planner-13-months-8-3-x-9-1-in"
 },
@@ -3493,7 +3493,7 @@
 },
 "10559": {
 "asin": "B0H4GJTZPZ",
-"cat": "monthly-planners",
+"cat": "9-x-11-monthly-planners",
 "other": false,
 "slug": "2027-monthly-planner-9-x-11-in-12-months-twin-wire"
 },
@@ -9229,7 +9229,7 @@
 },
 "12063": {
 "asin": "B08HFQLV9J",
-"cat": "weekly-planners",
+"cat": "5-x-8-weekly-planners",
 "other": false,
 "slug": "321done-weekly-planner-pad-5-5x8-5-in-50-sheets-monday-start"
 },
@@ -17147,17 +17147,491 @@
 "other": false,
 "slug": "2027-magnetic-fridge-calendar-14-x-13-5-in-aug-2026-to-dec-2027"
 },
+"13409": {
+"asin": "B0H25MBBPB",
+"cat": "label-makers",
+"other": false,
+"slug": "svantto-st425-thermal-label-printer-4x6-bluetooth-4-0"
+},
 "1341": {
 "asin": "B000KNNVHQ",
 "cat": "sketchbooks-and-blank-journals",
 "other": false,
 "slug": "strathmore-297-12-400-series-hardbound-art-journal-sketch-8-5x11"
 },
+"13410": {
+"asin": "B0FXXC415G",
+"cat": "label-makers",
+"other": false,
+"slug": "volengo-h1100-label-maker-12-mm-laminated-tape-4-tapes-backlit"
+},
+"13411": {
+"asin": "B0F8494XYT",
+"cat": "label-makers",
+"other": false,
+"slug": "ponek-m100-bluetooth-label-maker-0-78-to-2-in-print-width-3-rolls"
+},
+"13412": {
+"asin": "B0BTYD7H28",
+"cat": "label-makers",
+"other": false,
+"slug": "phomemo-241bt-bluetooth-and-usb-4x6-label-printer-1-to-4-6-in-wide"
+},
+"13413": {
+"asin": "B09QXZ7ZRD",
+"cat": "label-makers",
+"other": false,
+"slug": "brother-p-touch-pt-d210-label-maker-12mm-9mm-6mm-3-5mm-tapes"
+},
+"13414": {
+"asin": "B0HF87XYVM",
+"cat": "label-makers",
+"other": false,
+"slug": "supvan-e11-bluetooth-label-maker-0-59-in-tape-keyboard-app"
+},
+"13415": {
+"asin": "B00M4L3KLO",
+"cat": "label-makers",
+"other": false,
+"slug": "dymo-letratag-100h-handheld-label-maker-1-2-in-lt-tape-cassette"
+},
+"13416": {
+"asin": "B0DK9CSBQP",
+"cat": "label-makers",
+"other": false,
+"slug": "gloryang-668bt-bluetooth-4x6-label-printer-1-57-to-4-1-in-labels"
+},
+"13417": {
+"asin": "B0H8Y9ZKKZ",
+"cat": "label-makers",
+"other": false,
+"slug": "etikez-pl50e-bluetooth-4x6-label-printer-1-57-to-4-1-in-labels"
+},
+"13418": {
+"asin": "B0GTNXB1X3",
+"cat": "label-makers",
+"other": false,
+"slug": "typonos-pm240-bluetooth-label-maker-1-to-2-in-labels-3-rolls"
+},
+"13419": {
+"asin": "B0BCW4YMR8",
+"cat": "label-makers",
+"other": false,
+"slug": "niimbot-b1-bluetooth-and-usb-label-printer-2-in-wide-2x1-2-in-roll"
+},
+"13420": {
+"asin": "B0D92N2FDD",
+"cat": "label-makers",
+"other": false,
+"slug": "svantto-4b-2063c-bluetooth-and-usb-4x6-thermal-label-printer"
+},
+"13421": {
+"asin": "B0FYPV5VX4",
+"cat": "label-makers",
+"other": false,
+"slug": "hkhkpi-n40-bluetooth-4x6-label-printer-25mm-to-110mm-paper-width"
+},
+"13422": {
+"asin": "B0DX6RVJF7",
+"cat": "label-makers",
+"other": false,
+"slug": "nulltonex-y813-bluetooth-and-usb-4x6-label-printer-1-57-to-4-3-in"
+},
+"13423": {
+"asin": "B0DQKVML4J",
+"cat": "label-makers",
+"other": false,
+"slug": "supvan-t50m-pro-bluetooth-label-maker-3-4-to-2-in-wide-labels"
+},
+"13425": {
+"asin": "B0BBR7HXRB",
+"cat": "label-makers",
+"other": false,
+"slug": "vixic-d210s-label-maker-12mm-0-47-in-tape-usb-c-4-tapes"
+},
+"13426": {
+"asin": "B0FSKN56ZN",
+"cat": "label-makers",
+"other": false,
+"slug": "rongta-rp425-bluetooth-4x6-label-printer-0-98-to-4-37-in-wide"
+},
+"13427": {
+"asin": "B09QXYND6S",
+"cat": "label-makers",
+"other": false,
+"slug": "brother-p-touch-pth110bp-label-maker-12-mm-tape-4-tapes-keyboard"
+},
+"13428": {
+"asin": "B0HDYXW5LP",
+"cat": "label-makers",
+"other": false,
+"slug": "niimbot-d110-bluetooth-label-maker-12mm-to-15mm-labels-3-rolls"
+},
+"13429": {
+"asin": "B0D9V8R5X9",
+"cat": "label-makers",
+"other": false,
+"slug": "omezizy-d450bt-bluetooth-4x6-label-printer-1-to-4-6-in-30-labels"
+},
 "1343": {
 "asin": "B07M852QFP",
 "cat": "washi-tape",
 "other": false,
 "slug": "hwook-30-rolls-gold-foil-washi-tape-15mm"
+},
+"13430": {
+"asin": "B0G6DYK738",
+"cat": "label-makers",
+"other": false,
+"slug": "munbyn-rw403b-bluetooth-4x6-label-printer-1-57-to-4-25-in-wide"
+},
+"13432": {
+"asin": "B0BXXPHZLR",
+"cat": "label-makers",
+"other": false,
+"slug": "munbyn-realwriter-130b-bluetooth-4x6-label-printer-1-57-to-4-3-in"
+},
+"13433": {
+"asin": "B01MA3EYC5",
+"cat": "label-makers",
+"other": false,
+"slug": "rollo-x1038-usb-4x6-label-printer-1-57-to-4-1-in-windows-mac"
+},
+"13434": {
+"asin": "B09BK3FVLZ",
+"cat": "label-makers",
+"other": false,
+"slug": "dymo-labelmanager-160-label-maker-1-2-in-d1-tape-3-cassettes"
+},
+"13435": {
+"asin": "B0GHN5JMLP",
+"cat": "label-makers",
+"other": false,
+"slug": "arrvel-a42bt-bluetooth-and-usb-4x6-label-printer-1-57-to-4-3-in"
+},
+"13436": {
+"asin": "B0F2HY4RLN",
+"cat": "label-makers",
+"other": false,
+"slug": "makeid-p31s-label-maker-0-75-in-tape-bluetooth-300-dpi"
+},
+"13437": {
+"asin": "B0F6Y56T7V",
+"cat": "15-inch-digital-calendars-with-chore-charts",
+"other": false,
+"slug": "dragon-touch-tm15-15-6-inch-digital-calendar-and-chore-chart"
+},
+"13438": {
+"asin": "B0HKFV8D93",
+"cat": "15-inch-digital-calendars-with-chore-charts",
+"other": false,
+"slug": "woeeno-hy-001-15-6-inch-digital-calendar-and-chore-chart-ai-voice"
+},
+"13439": {
+"asin": "B0HGDGCWYM",
+"cat": "15-inch-digital-calendars-with-chore-charts",
+"other": false,
+"slug": "nework-15-6-inch-digital-calendar-and-chore-chart-full-hd-white"
+},
+"13440": {
+"asin": "B0FF4NY5FH",
+"cat": "15-inch-digital-calendars-with-chore-charts",
+"other": false,
+"slug": "ypi-16-inch-digital-calendar-and-chore-chart-no-subscription-black"
+},
+"13441": {
+"asin": "B0GGHPYGGF",
+"cat": "15-inch-digital-calendars-with-chore-charts",
+"other": false,
+"slug": "flyevfish-15-6-inch-digital-calendar-and-chore-chart-touchscreen"
+},
+"13442": {
+"asin": "B0HJWLGZNC",
+"cat": "15-inch-digital-calendars-with-chore-charts",
+"other": false,
+"slug": "pwosun-15-6-inch-digital-calendar-and-chore-chart-no-subscription"
+},
+"13443": {
+"asin": "B0GF8HMLZG",
+"cat": "15-inch-digital-calendars-with-chore-charts",
+"other": false,
+"slug": "robtomp-15-6-inch-digital-calendar-and-chore-chart-no-subscription"
+},
+"13444": {
+"asin": "B0GT8RYVM2",
+"cat": "15-inch-digital-calendars-with-chore-charts",
+"other": false,
+"slug": "sucetiho-15-6-inch-digital-wall-calendar-and-chore-chart-with-app"
+},
+"13445": {
+"asin": "B0HJGVC9X5",
+"cat": "15-inch-digital-calendars-with-chore-charts",
+"other": false,
+"slug": "canupdog-15-6-inch-wooden-digital-calendar-and-chore-chart-full-hd"
+},
+"13446": {
+"asin": "B0F5PLBPLQ",
+"cat": "15-inch-digital-calendars-with-chore-charts",
+"other": false,
+"slug": "bsimb-15-6-inch-digital-calendar-and-chore-chart-no-subscription-fees"
+},
+"13448": {
+"asin": "B0GVGN6VZ7",
+"cat": "5-x-8-weekly-planners",
+"other": false,
+"slug": "2027-weekly-and-monthly-planner-5-5-x-8-5-in-tabs-twin-wire"
+},
+"13449": {
+"asin": "B0GVGL6HNB",
+"cat": "5-x-8-weekly-planners",
+"other": false,
+"slug": "2027-weekly-and-monthly-planner-5-5-x-8-5-in-twin-wire-tabs"
+},
+"13450": {
+"asin": "B0GVJBHL3N",
+"cat": "5-x-8-weekly-planners",
+"other": false,
+"slug": "2027-weekly-and-monthly-planner-5-x-8-in-15-months-hardcover"
+},
+"13451": {
+"asin": "B0GVJB9ZXB",
+"cat": "5-x-8-weekly-planners",
+"other": false,
+"slug": "2027-weekly-and-monthly-planner-5-x-8-in-12-months-tabs-pocket"
+},
+"13452": {
+"asin": "B0HJJK7RGS",
+"cat": "5-x-8-weekly-planners",
+"other": false,
+"slug": "2027-weekly-and-monthly-planner-5-5-x-8-in-15-months-hardcover"
+},
+"13454": {
+"asin": "B0GVGTXPGJ",
+"cat": "5-x-8-weekly-planners",
+"other": false,
+"slug": "2027-weekly-and-monthly-planner-5-5-x-8-5-in-15-months-tabs"
+},
+"13457": {
+"asin": "B0GVGSTH86",
+"cat": "5-x-8-weekly-planners",
+"other": false,
+"slug": "2027-weekly-planner-refill-5-5-x-8-5-in-desk-size-4-7-ring"
+},
+"13458": {
+"asin": "B0DCVRVP3D",
+"cat": "9-x-11-monthly-planners",
+"other": false,
+"slug": "2027-2030-monthly-planner-9-x-11-in-36-months-back-pocket"
+},
+"13461": {
+"asin": "B00CRDN1RW",
+"cat": "5-x-8-weekly-planners",
+"other": false,
+"slug": "2027-weekly-and-monthly-planner-5-x-8-in-charcoal-twin-wire"
+},
+"13462": {
+"asin": "B0H4PDLF17",
+"cat": "9-x-11-monthly-planners",
+"other": false,
+"slug": "2027-weekly-and-monthly-planner-8-5-x-11-in-hardcover-100-gsm-tabs"
+},
+"13463": {
+"asin": "B0CGLCC6CJ",
+"cat": "9-x-11-monthly-planners",
+"other": false,
+"slug": "2026-2029-monthly-planner-9-x-11-in-36-months-tabs"
+},
+"13464": {
+"asin": "B0HL5G62L5",
+"cat": "9-x-11-monthly-planners",
+"other": false,
+"slug": "2027-weekly-and-monthly-planner-8-5-x-11-in-hardcover-spiral"
+},
+"13465": {
+"asin": "B0H8CXHFVR",
+"cat": "9-x-11-monthly-planners",
+"other": false,
+"slug": "2027-weekly-and-monthly-planner-8-5-x-11-in-hardcover-spiral-tabs"
+},
+"13466": {
+"asin": "B0CNGKL86N",
+"cat": "9-x-11-monthly-planners",
+"other": false,
+"slug": "2027-monthly-planner-9-x-11-in-jan-to-dec-twin-wire-tabs-pocket"
+},
+"13467": {
+"asin": "B0H4ZB4G3S",
+"cat": "9-x-11-monthly-planners",
+"other": false,
+"slug": "2027-weekly-and-monthly-planner-9-x-11-in-hardcover-pen-loop"
+},
+"13468": {
+"asin": "B0D3QFDS27",
+"cat": "9-x-11-monthly-planners",
+"other": false,
+"slug": "2027-weekly-and-monthly-planner-9-x-11-in-hardcover-tabs"
+},
+"13469": {
+"asin": "B0GVJB69C3",
+"cat": "9-x-11-monthly-planners",
+"other": false,
+"slug": "2027-weekly-and-monthly-planner-8-5-x-11-in-12-months-tabs"
+},
+"13470": {
+"asin": "B0HJJV86C7",
+"cat": "9-x-11-monthly-planners",
+"other": false,
+"slug": "2027-weekly-and-monthly-planner-8-5-x-11-in-15-months-hardcover"
+},
+"13472": {
+"asin": "B0H11623WT",
+"cat": "9-x-11-monthly-planners",
+"other": false,
+"slug": "2027-weekly-and-monthly-planner-9-x-11-in-twin-wire-monthly-tabs"
+},
+"13473": {
+"asin": "B0GZZYB8GN",
+"cat": "9-x-11-monthly-planners",
+"other": false,
+"slug": "2027-weekly-and-monthly-planner-8-5-x-11-in-spiral-flexible-cover"
+},
+"13474": {
+"asin": "B0BFPK9C7M",
+"cat": "9-x-11-monthly-planners",
+"other": false,
+"slug": "2027-2031-monthly-planner-9-x-11-in-60-months-twin-wire"
+},
+"13475": {
+"asin": "B0H472WGGW",
+"cat": "9-x-11-monthly-planners",
+"other": false,
+"slug": "2027-weekly-and-monthly-planner-8-5-x-11-in-laminated-tabs-blue-sky"
+},
+"13477": {
+"asin": "B0HN3R36YC",
+"cat": "9-x-11-monthly-planners",
+"other": false,
+"slug": "2027-monthly-planner-8-5-x-11-in-18-months-stitched-binding"
+},
+"13478": {
+"asin": "B0GNDKNWGW",
+"cat": "9-x-11-monthly-planners",
+"other": false,
+"slug": "2027-large-monthly-planner-9-x-11-in-2-page-spreads-bear-tracks"
+},
+"13479": {
+"asin": "B0H8SF4XMV",
+"cat": "9-x-11-monthly-planners",
+"other": false,
+"slug": "2027-weekly-and-monthly-planner-8-5-x-11-in-pu-leather-spiral-tabs"
+},
+"13480": {
+"asin": "B0H11VS7ZZ",
+"cat": "9-x-11-monthly-planners",
+"other": false,
+"slug": "2027-weekly-and-monthly-planner-9-x-11-2-in-vegan-leather-12-months"
+},
+"13481": {
+"asin": "B0HB9ZZJWK",
+"cat": "9-x-11-monthly-planners",
+"other": false,
+"slug": "2027-weekly-and-monthly-planner-8-5-x-11-in-pu-leather-twin-wire"
+},
+"13482": {
+"asin": "B0H8Y9V8NJ",
+"cat": "9-x-11-monthly-planners",
+"other": false,
+"slug": "2027-weekly-and-monthly-planner-9-x-11-in-tabs-twin-wire"
+},
+"13483": {
+"asin": "B0H1579NX2",
+"cat": "9-x-11-monthly-planners",
+"other": false,
+"slug": "2027-weekly-and-monthly-planner-8-5-x-11-in-hardcover-twin-wire"
+},
+"13484": {
+"asin": "B0HD6XKF1N",
+"cat": "15-month-planners",
+"other": false,
+"slug": "2027-weekly-and-monthly-planner-13-months-8-5x11-hardcover-tabs"
+},
+"13485": {
+"asin": "B0GVGRR9WG",
+"cat": "15-month-planners",
+"other": false,
+"slug": "at-a-glance-2027-weekly-monthly-planner-13-months-jan-jan-8-5x11"
+},
+"13486": {
+"asin": "B0HD6J96VT",
+"cat": "15-month-planners",
+"other": false,
+"slug": "2027-weekly-and-monthly-planner-13-months-spiral-hardcover-tabs"
+},
+"13487": {
+"asin": "B0GVH23VH1",
+"cat": "15-month-planners",
+"other": false,
+"slug": "2027-weekly-and-monthly-planner-15-months-oct-dec-8-5x11-tabs"
+},
+"13488": {
+"asin": "B0HJJYC22H",
+"cat": "15-month-planners",
+"other": false,
+"slug": "2027-weekly-and-monthly-pocket-planner-14-months-8x10-navy"
+},
+"13489": {
+"asin": "B0GK8M5XHW",
+"cat": "15-month-planners",
+"other": false,
+"slug": "2027-monthly-and-weekly-planner-15-months-oct-2026-dec-2027-8-5x11"
+},
+"13491": {
+"asin": "B0GW2SXY3D",
+"cat": "15-month-planners",
+"other": false,
+"slug": "blue-sky-2027-weekly-and-monthly-planner-15-months-oct-dec-8-5x11"
+},
+"13492": {
+"asin": "B0HD6YN12X",
+"cat": "15-month-planners",
+"other": false,
+"slug": "2027-planner-13-months-dec-2026-dec-2027-8-5x11-leather-hardcover"
+},
+"13493": {
+"asin": "B0GVGKSBRC",
+"cat": "15-month-planners",
+"other": false,
+"slug": "at-a-glance-2027-monthly-planner-14-months-dec-jan-8x12-twin-wire"
+},
+"13494": {
+"asin": "B0G41B6DGH",
+"cat": "15-month-planners",
+"other": false,
+"slug": "moleskine-2027-15-month-weekly-vertical-planner-xxl-soft-cover"
+},
+"13495": {
+"asin": "B0HL9D969X",
+"cat": "hardcover-planners",
+"other": false,
+"slug": "2027-hardcover-weekly-and-monthly-planner-6-3-x-8-5-in-spiral-tabs"
+},
+"13497": {
+"asin": "B0H4YKN3DP",
+"cat": "hardcover-planners",
+"other": false,
+"slug": "2027-hardcover-weekly-and-monthly-planner-8-5x11-in-spiral-tabs"
+},
+"13498": {
+"asin": "B0HD78LWQG",
+"cat": "hardcover-planners",
+"other": false,
+"slug": "2027-hardcover-weekly-and-monthly-planner-8-3-x-9-3-in-twin-wire"
+},
+"13499": {
+"asin": "B0H7WNQD9M",
+"cat": "hardcover-planners",
+"other": false,
+"slug": "2027-hardcover-weekly-and-monthly-planner-a5-6-3-x-8-5-in-spiral"
 },
 "135": {
 "asin": "B08YDCKBCR",
@@ -17170,6 +17644,150 @@
 "cat": "planner-accessories",
 "other": false,
 "slug": "round-corner-punch-3-in-1-trimmer-photo-card-making"
+},
+"13500": {
+"asin": "B0HGKX1WGZ",
+"cat": "hardcover-planners",
+"other": false,
+"slug": "2027-hardcover-weekly-and-monthly-planner-a5-6-1-x-8-3-in-linen"
+},
+"13502": {
+"asin": "B0GQWJYSGM",
+"cat": "hardcover-planners",
+"other": false,
+"slug": "2027-hardcover-weekly-and-monthly-planner-7-5-x-9-in-stencil"
+},
+"13503": {
+"asin": "B008BUXZF8",
+"cat": "hardcover-planners",
+"other": false,
+"slug": "2027-hardcover-daily-planner-7-5-x-9-5-in-one-page-per-day"
+},
+"13504": {
+"asin": "B0GQWBVMTT",
+"cat": "hardcover-planners",
+"other": false,
+"slug": "2027-hardcover-weekly-and-monthly-planner-8-5-x-11-in-stencil"
+},
+"13505": {
+"asin": "B0HB2ZX2DP",
+"cat": "hardcover-planners",
+"other": false,
+"slug": "2027-hardcover-weekly-and-monthly-planner-8-5x11-in-tabs-pocket"
+},
+"13506": {
+"asin": "B0GVF26CRG",
+"cat": "hardcover-planners",
+"other": false,
+"slug": "2027-hardcover-weekly-and-monthly-planner-8-5-x-10-5-in-hourly"
+},
+"13507": {
+"asin": "B0GQX18VSM",
+"cat": "hardcover-planners",
+"other": false,
+"slug": "2027-hardcover-weekly-and-monthly-planner-a5-5-5-x-8-25-in-stencil"
+},
+"13508": {
+"asin": "B0H9XSW97G",
+"cat": "hardcover-planners",
+"other": false,
+"slug": "2027-hardcover-daily-planner-8-23-x-5-7-in-one-page-per-day-hourly"
+},
+"13509": {
+"asin": "B0G41F8NPF",
+"cat": "hardcover-planners",
+"other": false,
+"slug": "2027-hardcover-weekly-planner-large-5-x-8-25-in-144-pages-moleskine"
+},
+"13510": {
+"asin": "B0GZJP4MVH",
+"cat": "hardcover-planners",
+"other": false,
+"slug": "2027-hardcover-weekly-and-monthly-planner-9-x-11-twin-wire-tabs"
+},
+"13511": {
+"asin": "B0HCBXD3M1",
+"cat": "hardcover-planners",
+"other": false,
+"slug": "2027-hardcover-hourly-planner-weekly-and-monthly-8-5-x-11-in-spiral"
+},
+"13512": {
+"asin": "B0HJWSC34K",
+"cat": "hardcover-planners",
+"other": false,
+"slug": "2027-hardcover-weekly-and-monthly-planner-7-5-x-9-25-in-spiral-tabs"
+},
+"13514": {
+"asin": "B0GX57WV66",
+"cat": "hardcover-planners",
+"other": false,
+"slug": "2027-hardcover-weekly-and-monthly-planner-9-x-11-in-twin-wire"
+},
+"13515": {
+"asin": "B0HB4T2VK1",
+"cat": "hardcover-planners",
+"other": false,
+"slug": "2027-hardcover-weekly-and-monthly-planner-8-5x11-in-160-pages"
+},
+"13516": {
+"asin": "B0H6WSD183",
+"cat": "hardcover-planners",
+"other": false,
+"slug": "2027-hardcover-weekly-and-monthly-planner-8-5-x-11-in-pvc-tabs"
+},
+"13517": {
+"asin": "B0HCBNFTQ4",
+"cat": "hardcover-planners",
+"other": false,
+"slug": "2027-hardcover-weekly-and-monthly-planner-10x11-5-in-hourly-slots"
+},
+"13518": {
+"asin": "B0H4PGJ2FP",
+"cat": "hardcover-planners",
+"other": false,
+"slug": "2027-hardcover-weekly-and-monthly-planner-8-5-x-11-jan-dec-spiral"
+},
+"13519": {
+"asin": "B0HDFCJJN5",
+"cat": "hardcover-planners",
+"other": false,
+"slug": "2027-hardcover-weekly-planner-53-spreads-7-83-x-9-21-inch-spiral"
+},
+"13520": {
+"asin": "B0H38YNK43",
+"cat": "hardcover-planners",
+"other": false,
+"slug": "2027-hardcover-weekly-and-monthly-planner-6-4-x-8-5-in-twin-wire"
+},
+"13521": {
+"asin": "B0FBLZYWBY",
+"cat": "hardcover-planners",
+"other": false,
+"slug": "2027-2029-hardcover-monthly-planner-8-5-x-11-in-36-months-spiral"
+},
+"13522": {
+"asin": "B0H4SL3Q68",
+"cat": "hardcover-planners",
+"other": false,
+"slug": "2027-hardcover-daily-planner-8-25-x-5-75-untimed-brownline"
+},
+"13523": {
+"asin": "B0H7JT12KW",
+"cat": "hardcover-planners",
+"other": false,
+"slug": "2027-hardcover-weekly-planner-5-8-x-8-5-jan-dec-hourly-tabs"
+},
+"13524": {
+"asin": "B0GTB2N85N",
+"cat": "hardcover-planners",
+"other": false,
+"slug": "2027-hardcover-daily-planner-a5-6-x8-5-one-page-per-day-tabs"
+},
+"13525": {
+"asin": "B0G41PWN1D",
+"cat": "hardcover-planners",
+"other": false,
+"slug": "2027-hardcover-weekly-planner-xl-7-5-x-9-75-in-144-pages-moleskine"
 },
 "1354": {
 "asin": "B0C8JR84BV",
@@ -20581,13 +21199,13 @@
 },
 "2247": {
 "asin": "B0H63JNG1C",
-"cat": "dated-planners",
+"cat": "15-month-planners",
 "other": false,
 "slug": "at-a-glance-signature-2027-weekly-monthly-planner-13-months"
 },
 "2248": {
 "asin": "B0GVGVZRZV",
-"cat": "dated-planners",
+"cat": "15-month-planners",
 "other": false,
 "slug": "at-a-glance-harmony-2027-planner-mulberry-13-months-8-5-x"
 },
@@ -20923,7 +21541,7 @@
 },
 "234": {
 "asin": "B0GSRYKBF3",
-"cat": "monthly-planners",
+"cat": "9-x-11-monthly-planners",
 "other": false,
 "slug": "2027-monthly-planner-9-x-11-inch-spiral-calendar-in-blue"
 },
@@ -21277,19 +21895,19 @@
 },
 "2484": {
 "asin": "B0GVGMBBZV",
-"cat": "monthly-planners",
+"cat": "9-x-11-monthly-planners",
 "other": false,
 "slug": "at-a-glance-2027-monthly-planner-15-month-9-x-11-in-navy"
 },
 "2485": {
 "asin": "B0GVH1F1J8",
-"cat": "monthly-planners",
+"cat": "9-x-11-monthly-planners",
 "other": false,
 "slug": "mead-cambridge-2027-weekly-monthly-planner-wildflower-8-5-x"
 },
 "2486": {
 "asin": "B0GVGLPND6",
-"cat": "monthly-planners",
+"cat": "15-month-planners",
 "other": false,
 "slug": "mead-cambridge-catcoq-2027-planner-retro-flower-15-months"
 },
@@ -21667,7 +22285,7 @@
 },
 "2600": {
 "asin": "B0GVJL3BPP",
-"cat": "weekly-planners",
+"cat": "5-x-8-weekly-planners",
 "other": false,
 "slug": "blue-sky-2027-weekly-monthly-planner-5-x-8-in-twin-wire"
 },
@@ -21793,7 +22411,7 @@
 },
 "2626": {
 "asin": "B0GVGWK5KF",
-"cat": "dated-planners",
+"cat": "5-x-8-weekly-planners",
 "other": false,
 "slug": "mead-cambridge-2027-planner-weekly-monthly-5-5x8-5-blush-blossom"
 },
@@ -22603,7 +23221,7 @@
 },
 "2880": {
 "asin": "B0GLRTHX18",
-"cat": "monthly-planners",
+"cat": "15-month-planners",
 "other": false,
 "slug": "blue-sky-2027-15-month-monthly-planner-calendar-8-x10-enterprise"
 },
@@ -23113,7 +23731,7 @@
 },
 "3013": {
 "asin": "B07JHBWD7T",
-"cat": "dated-planners",
+"cat": "15-month-planners",
 "other": false,
 "slug": "blue-sky-2027-15-month-weekly-monthly-planner-8-x10-steel-blue"
 },
@@ -23227,7 +23845,7 @@
 },
 "3050": {
 "asin": "B0GVGR6KF3",
-"cat": "dated-planners",
+"cat": "15-month-planners",
 "other": false,
 "slug": "at-a-glance-2027-15-month-monthly-planner-9-x-11-in-blue"
 },
@@ -23989,13 +24607,13 @@
 },
 "3253": {
 "asin": "B0H4VW32V6",
-"cat": "monthly-planners",
+"cat": "9-x-11-monthly-planners",
 "other": false,
 "slug": "blue-sky-2027-weekly-and-monthly-planner-calendar-8-5x11-gray"
 },
 "3254": {
 "asin": "B0GYQKX8ND",
-"cat": "monthly-planners",
+"cat": "5-x-8-weekly-planners",
 "other": false,
 "slug": "blue-sky-2027-15-month-weekly-monthly-planner-calendar-5x8-soft-blue"
 },
@@ -31627,7 +32245,7 @@
 },
 "5074": {
 "asin": "B0C9V811L6",
-"cat": "digital-wall-calendars",
+"cat": "15-inch-digital-calendars-with-chore-charts",
 "other": false,
 "slug": "skylight-15-in-touchscreen-calendar-and-chore-chart"
 },
@@ -31723,7 +32341,7 @@
 },
 "5092": {
 "asin": "B0H73NQS6J",
-"cat": "digital-wall-calendars",
+"cat": "15-inch-digital-calendars-with-chore-charts",
 "other": false,
 "slug": "skyzoo-16-in-digital-calendar-meal-and-chore-planner"
 },
@@ -31801,7 +32419,7 @@
 },
 "5104": {
 "asin": "B0HGSJKC8N",
-"cat": "digital-wall-calendars",
+"cat": "15-inch-digital-calendars-with-chore-charts",
 "other": false,
 "slug": "ypi-15-6-inch-digital-calendar-smart-chore-chart-white"
 },
@@ -31843,13 +32461,13 @@
 },
 "5110": {
 "asin": "B0GGHP6NTW",
-"cat": "digital-wall-calendars",
+"cat": "15-inch-digital-calendars-with-chore-charts",
 "other": false,
 "slug": "digital-wall-calendar-15-6-inch-touch-screen-chore-chart"
 },
 "5111": {
 "asin": "B0GJBZPZDZ",
-"cat": "digital-wall-calendars",
+"cat": "15-inch-digital-calendars-with-chore-charts",
 "other": false,
 "slug": "digital-wall-calendar-15-6-inch-full-hd-ips-chore-chart"
 },
@@ -31921,7 +32539,7 @@
 },
 "5122": {
 "asin": "B0GGDW2ZLF",
-"cat": "digital-wall-calendars",
+"cat": "15-inch-digital-calendars-with-chore-charts",
 "other": false,
 "slug": "digital-wall-calendar-15-6-inch-touch-family-chore-chart"
 },
@@ -33511,7 +34129,7 @@
 },
 "5419": {
 "asin": "B0GTYD27B2",
-"cat": "digital-wall-calendars",
+"cat": "15-inch-digital-calendars-with-chore-charts",
 "other": false,
 "slug": "dragon-touch-15-6-inch-digital-calendar-chore-chart-family-planner"
 },
@@ -33631,7 +34249,7 @@
 },
 "5454": {
 "asin": "B0GTWHH75G",
-"cat": "digital-wall-calendars",
+"cat": "15-inch-digital-calendars-with-chore-charts",
 "other": false,
 "slug": "15-inch-smart-touchscreen-wall-planner-and-digital-calendar"
 },
@@ -35887,7 +36505,7 @@
 },
 "6083": {
 "asin": "B0GFCRM1WR",
-"cat": "digital-wall-calendars",
+"cat": "15-inch-digital-calendars-with-chore-charts",
 "other": false,
 "slug": "15-6-in-ips-digital-wall-calendar-with-chore-chart-and-alarm"
 },
@@ -42205,7 +42823,7 @@
 },
 "794": {
 "asin": "B0GLR8B1SP",
-"cat": "monthly-planners",
+"cat": "9-x-11-monthly-planners",
 "other": false,
 "slug": "blue-sky-2027-weekly-monthly-planner-calendar-8-5x11-enterprise"
 },
@@ -45997,7 +46615,7 @@
 },
 "899": {
 "asin": "B0GVGX3L1P",
-"cat": "monthly-planners",
+"cat": "9-x-11-monthly-planners",
 "other": false,
 "slug": "at-a-glance-2027-planner-monthly-13-month-jan-jan-9x11-recycled-black"
 },
@@ -46123,7 +46741,7 @@
 },
 "901": {
 "asin": "B0GVGV5Q5K",
-"cat": "monthly-planners",
+"cat": "15-month-planners",
 "other": false,
 "slug": "at-a-glance-2027-planner-monthly-13-month-7x10-embossed-cover-black"
 },
@@ -50653,7 +51271,7 @@
 },
 "9937": {
 "asin": "B0GR3KSL8D",
-"cat": "digital-wall-calendars",
+"cat": "15-inch-digital-calendars-with-chore-charts",
 "other": false,
 "slug": "15-6-in-digital-calendar-5-calendar-sync-chore-rewards"
 },
@@ -50683,7 +51301,7 @@
 },
 "9942": {
 "asin": "B0FGCPSRWX",
-"cat": "digital-wall-calendars",
+"cat": "15-inch-digital-calendars-with-chore-charts",
 "other": false,
 "slug": "15-6-in-digital-calendar-chore-chart-habit-tracker"
 },
@@ -50773,7 +51391,7 @@
 },
 "9956": {
 "asin": "B0H8SHTF8P",
-"cat": "digital-wall-calendars",
+"cat": "15-inch-digital-calendars-with-chore-charts",
 "other": false,
 "slug": "15-6-in-digital-calendar-wood-grain-chore-chart"
 },
@@ -50803,7 +51421,7 @@
 },
 "9961": {
 "asin": "B0GV3KVYL8",
-"cat": "digital-wall-calendars",
+"cat": "15-inch-digital-calendars-with-chore-charts",
 "other": false,
 "slug": "15-6-in-digital-calendar-32gb-chore-chart-kids-rewards"
 },
@@ -50845,7 +51463,7 @@
 },
 "9968": {
 "asin": "B0H1J9N8KX",
-"cat": "digital-wall-calendars",
+"cat": "15-inch-digital-calendars-with-chore-charts",
 "other": false,
 "slug": "15-6-in-digital-calendar-touchscreen-chore-tracker-meal-plan"
 },
@@ -50863,7 +51481,7 @@
 },
 "9971": {
 "asin": "B0F2HFZNPB",
-"cat": "digital-wall-calendars",
+"cat": "15-inch-digital-calendars-with-chore-charts",
 "other": false,
 "slug": "15-6-in-digital-calendar-32gb-chore-chart-wall-or-desk"
 },
@@ -50977,7 +51595,7 @@
 },
 "9990": {
 "asin": "B0H28NCHF9",
-"cat": "digital-wall-calendars",
+"cat": "15-inch-digital-calendars-with-chore-charts",
 "other": false,
 "slug": "15-6-in-digital-wall-calendar-350-nit-ips-chore-chart"
 },

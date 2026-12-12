@@ -1,0 +1,139 @@
+{
+"products": {
+"13409": {
+"asin": "B0H25MBBPB",
+"cat": "label-makers",
+"slug": "svantto-st425-thermal-label-printer-4x6-bluetooth-4-0"
+},
+"13410": {
+"asin": "B0FXXC415G",
+"cat": "label-makers",
+"slug": "volengo-h1100-label-maker-12-mm-laminated-tape-4-tapes-backlit"
+},
+"13411": {
+"asin": "B0F8494XYT",
+"cat": "label-makers",
+"slug": "ponek-m100-bluetooth-label-maker-0-78-to-2-in-print-width-3-rolls"
+},
+"13412": {
+"asin": "B0BTYD7H28",
+"cat": "label-makers",
+"slug": "phomemo-241bt-bluetooth-and-usb-4x6-label-printer-1-to-4-6-in-wide"
+},
+"13413": {
+"asin": "B09QXZ7ZRD",
+"cat": "label-makers",
+"slug": "brother-p-touch-pt-d210-label-maker-12mm-9mm-6mm-3-5mm-tapes"
+},
+"13414": {
+"asin": "B0HF87XYVM",
+"cat": "label-makers",
+"slug": "supvan-e11-bluetooth-label-maker-0-59-in-tape-keyboard-app"
+},
+"13415": {
+"asin": "B00M4L3KLO",
+"cat": "label-makers",
+"slug": "dymo-letratag-100h-handheld-label-maker-1-2-in-lt-tape-cassette"
+},
+"13416": {
+"asin": "B0DK9CSBQP",
+"cat": "label-makers",
+"slug": "gloryang-668bt-bluetooth-4x6-label-printer-1-57-to-4-1-in-labels"
+},
+"13417": {
+"asin": "B0H8Y9ZKKZ",
+"cat": "label-makers",
+"slug": "etikez-pl50e-bluetooth-4x6-label-printer-1-57-to-4-1-in-labels"
+},
+"13418": {
+"asin": "B0GTNXB1X3",
+"cat": "label-makers",
+"slug": "typonos-pm240-bluetooth-label-maker-1-to-2-in-labels-3-rolls"
+},
+"13419": {
+"asin": "B0BCW4YMR8",
+"cat": "label-makers",
+"slug": "niimbot-b1-bluetooth-and-usb-label-printer-2-in-wide-2x1-2-in-roll"
+},
+"13420": {
+"asin": "B0D92N2FDD",
+"cat": "label-makers",
+"slug": "svantto-4b-2063c-bluetooth-and-usb-4x6-thermal-label-printer"
+},
+"13421": {
+"asin": "B0FYPV5VX4",
+"cat": "label-makers",
+"slug": "hkhkpi-n40-bluetooth-4x6-label-printer-25mm-to-110mm-paper-width"
+},
+"13422": {
+"asin": "B0DX6RVJF7",
+"cat": "label-makers",
+"slug": "nulltonex-y813-bluetooth-and-usb-4x6-label-printer-1-57-to-4-3-in"
+},
+"13423": {
+"asin": "B0DQKVML4J",
+"cat": "label-makers",
+"slug": "supvan-t50m-pro-bluetooth-label-maker-3-4-to-2-in-wide-labels"
+},
+"13425": {
+"asin": "B0BBR7HXRB",
+"cat": "label-makers",
+"slug": "vixic-d210s-label-maker-12mm-0-47-in-tape-usb-c-4-tapes"
+},
+"13426": {
+"asin": "B0FSKN56ZN",
+"cat": "label-makers",
+"slug": "rongta-rp425-bluetooth-4x6-label-printer-0-98-to-4-37-in-wide"
+},
+"13427": {
+"asin": "B09QXYND6S",
+"cat": "label-makers",
+"slug": "brother-p-touch-pth110bp-label-maker-12-mm-tape-4-tapes-keyboard"
+},
+"13428": {
+"asin": "B0HDYXW5LP",
+"cat": "label-makers",
+"slug": "niimbot-d110-bluetooth-label-maker-12mm-to-15mm-labels-3-rolls"
+},
+"13429": {
+"asin": "B0D9V8R5X9",
+"cat": "label-makers",
+"slug": "omezizy-d450bt-bluetooth-4x6-label-printer-1-to-4-6-in-30-labels"
+},
+"13430": {
+"asin": "B0G6DYK738",
+"cat": "label-makers",
+"slug": "munbyn-rw403b-bluetooth-4x6-label-printer-1-57-to-4-25-in-wide"
+},
+"13432": {
+"asin": "B0BXXPHZLR",
+"cat": "label-makers",
+"slug": "munbyn-realwriter-130b-bluetooth-4x6-label-printer-1-57-to-4-3-in"
+},
+"13433": {
+"asin": "B01MA3EYC5",
+"cat": "label-makers",
+"slug": "rollo-x1038-usb-4x6-label-printer-1-57-to-4-1-in-windows-mac"
+},
+"13434": {
+"asin": "B09BK3FVLZ",
+"cat": "label-makers",
+"slug": "dymo-labelmanager-160-label-maker-1-2-in-d1-tape-3-cassettes"
+},
+"13435": {
+"asin": "B0GHN5JMLP",
+"cat": "label-makers",
+"slug": "arrvel-a42bt-bluetooth-and-usb-4x6-label-printer-1-57-to-4-3-in"
+},
+"13436": {
+"asin": "B0F2HY4RLN",
+"cat": "label-makers",
+"slug": "makeid-p31s-label-maker-0-75-in-tape-bluetooth-300-dpi"
+}
+},
+"published_at": "2026-12-12T05:35Z",
+"rejected": {
+"13424": "near-copy of 13426 (same Rongta RP425 printer, same maker and design)",
+"13431": "near-copy of 13435 (same Arrvel Bluetooth 4x6 printer with stand, FlashLabel Pro app, different model number only)"
+}
+}
