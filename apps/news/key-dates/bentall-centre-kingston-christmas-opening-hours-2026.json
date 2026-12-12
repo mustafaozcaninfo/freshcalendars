@@ -1,0 +1,7 @@
+[
+  { "date": "2026-12-24", "label": "Bentall Centre closes at 5pm on Christmas Eve" },
+  { "date": "2026-12-25", "label": "Bentall Centre closed on Christmas Day" },
+  { "date": "2026-12-26", "label": "Bentall Centre open 9am to 7pm on Boxing Day" },
+  { "date": "2026-12-31", "label": "Bentall Centre closes at 5pm on New Year's Eve" },
+  { "date": "2027-01-01", "label": "Bentall Centre open noon to 6pm on New Year's Day" }
+]

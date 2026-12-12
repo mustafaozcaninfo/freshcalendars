@@ -110,7 +110,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [dufferin-mall-holiday-hours-2026, whats-open-christmas-boxing-day-2026-canada-by-province, oakville-place-holiday-hours-2026]
+related: [cambridge-centre-holiday-hours-2026, whats-open-christmas-boxing-day-2026-canada-by-province, oakville-place-holiday-hours-2026]
 downloads:
   - group: "Place d'Orléans Holiday Hours 2026 printables"
     title: "Place d'Orléans Holiday Hours 2026: Dec. 20 to Jan. 3"

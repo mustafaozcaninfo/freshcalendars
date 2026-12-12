@@ -95,7 +95,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [whats-open-christmas-boxing-day-2026-canada-by-province, lambton-mall-holiday-hours-2026, devonshire-mall-holiday-hours-2026]
+related: [whats-open-christmas-boxing-day-2026-canada-by-province, cambridge-centre-holiday-hours-2026, devonshire-mall-holiday-hours-2026]
 downloads:
   - group: "White Oaks Mall Holiday Hours 2026 printables"
     title: "White Oaks Mall Holiday Hours 2026: Dec. 14 to Jan. 1"
