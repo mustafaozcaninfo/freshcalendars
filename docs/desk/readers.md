@@ -1,6 +1,6 @@
 # Reader signals (generated, do not edit)
 
-Built 2026-12-11T09:15 UTC by `scripts/news-readers.mjs` from the first-party beacon (last 7 days, `traffic.md`) and Microsoft Clarity (last 24 hours, `clarity.md`). What each desk does with it: `docs/DESK.md`, "Reader data". Puzzle pages are left out of the desk lists (the puzzle desk owns them).
+Built 2026-12-12T02:27 UTC by `scripts/news-readers.mjs` from the first-party beacon (last 7 days, `traffic.md`) and Microsoft Clarity (last 24 hours, `clarity.md`). What each desk does with it: `docs/DESK.md`, "Reader data". Puzzle pages are left out of the desk lists (the puzzle desk owns them).
 
 ## Readers leave fast (search desk: UX briefs)
 
@@ -8,26 +8,25 @@ Story pages with 30+ beacon views whose readers stay under 60% of the site's ave
 
 | Story | Views | Avg. seconds (site) | Avg. scroll | Why |
 |---|---:|---:|---:|---|
-| taco-bell-december-2026-menu-horchata-flamin-hot | 202 | 34 (67) | 30% | leave fast |
-| week-numbers-2027-calendar-printable | 174 | 22 (67) | 34% | leave fast |
-| mands-christmas-opening-hours-2026-boxing-day | 154 | 34 (67) | 15% | leave fast, low scroll |
-| boxing-schedule-december-2026-fight-dates-times | 104 | 62 (67) | 14% | low scroll |
-| army-navy-game-2026-date-kickoff-time-metlife-stadium-tv | 83 | 46 (67) | 15% | low scroll |
-| kennedy-center-honors-2026-date-december-7-capital-one-arena-broadcast | 79 | 95 (67) | 16% | low scroll |
-| fomc-meeting-dates-2027-fed-schedule-december-2026 | 60 | 39 (67) | 10% | leave fast, low scroll |
-| high-school-football-state-championships-2026-dates-by-state | 59 | 29 (67) | 17% | leave fast, low scroll |
-| dollar-general-24-days-of-savings-2026-daily-deals-december-6-12 | 56 | 36 (67) | 22% | leave fast |
-| cta-holiday-train-2026-schedule-lines-dates | 50 | 37 (67) | 23% | leave fast |
-| lunar-new-year-2027-year-of-the-goat | 48 | 20 (67) | 34% | leave fast |
-| cpi-report-november-10-2026-time-october-inflation-ppi-pce-dates | 47 | 2 (67) | 0% | leave fast, low scroll |
-| government-funding-deadline-december-11-2026-shutdown | 46 | 7 (67) | 14% | leave fast, low scroll |
-| chanukah-on-the-square-2026-trafalgar-square-menorah-december-4-12 | 44 | 38 (67) | 26% | leave fast |
-| printable-nfl-schedule-2026-2027-pdf | 41 | 121 (67) | 20% | low scroll |
-| printables | 39 | 11 (67) | 8% | leave fast, low scroll |
-| heisman-trophy-2026-ceremony-date-finalists-voting-deadline | 37 | 38 (67) | 15% | leave fast, low scroll |
-| fa-cup-third-round-2027-date-draw-fixtures | 35 | 43 (67) | 18% | low scroll |
-| ulta-big-holiday-beauty-sale-2026-december-6-12-deals | 33 | 20 (67) | 22% | leave fast |
-| college-finals-week-fall-2026-winter-break-dates-universities | 31 | 39 (67) | 16% | leave fast, low scroll |
+| taco-bell-december-2026-menu-horchata-flamin-hot | 180 | 36 (68) | 28% | leave fast |
+| week-numbers-2027-calendar-printable | 163 | 27 (68) | 34% | leave fast |
+| mands-christmas-opening-hours-2026-boxing-day | 160 | 38 (68) | 14% | leave fast, low scroll |
+| boxing-schedule-december-2026-fight-dates-times | 156 | 54 (68) | 15% | low scroll |
+| army-navy-game-2026-date-kickoff-time-metlife-stadium-tv | 82 | 71 (68) | 18% | low scroll |
+| kennedy-center-honors-2026-date-december-7-capital-one-arena-broadcast | 77 | 96 (68) | 17% | low scroll |
+| chsaa-colorado-football-state-championships-2026-schedule | 76 | 37 (68) | 20% | leave fast |
+| dollar-general-24-days-of-savings-2026-daily-deals-december-6-12 | 71 | 38 (68) | 24% | leave fast |
+| government-funding-deadline-december-11-2026-shutdown | 53 | 8 (68) | 22% | leave fast |
+| fomc-meeting-dates-2027-fed-schedule-december-2026 | 51 | 44 (68) | 11% | low scroll |
+| cta-holiday-train-2026-schedule-lines-dates | 48 | 37 (68) | 23% | leave fast |
+| lunar-new-year-2027-year-of-the-goat | 48 | 21 (68) | 34% | leave fast |
+| high-school-football-state-championships-2026-dates-by-state | 44 | 32 (68) | 19% | leave fast, low scroll |
+| cpi-report-november-10-2026-time-october-inflation-ppi-pce-dates | 38 | 2 (68) | 0% | leave fast, low scroll |
+| printables | 37 | 16 (68) | 5% | leave fast, low scroll |
+| chanukah-on-the-square-2026-trafalgar-square-menorah-december-4-12 | 36 | 39 (68) | 27% | leave fast |
+| ulta-big-holiday-beauty-sale-2026-december-6-12-deals | 35 | 19 (68) | 22% | leave fast |
+| heisman-trophy-2026-ceremony-date-finalists-voting-deadline | 33 | 38 (68) | 15% | leave fast, low scroll |
+| college-finals-week-fall-2026-winter-break-dates-universities | 31 | 41 (68) | 18% | low scroll |
 
 ## Clarity: what readers struggle with (search desk: UX briefs)
 
@@ -49,13 +48,11 @@ Script errors in 30%+ of sessions come from code or ad scripts, never from a sto
 
 Slow taps (Interaction to Next Paint over 200 ms, beacon, 7 days): fix the element or the script named, then compare the share the week after.
 
-- /news/scottish-league-cup-final-2026-hibs-rangers-kick-off-time-tv/: 7 of 24 views with a tap were slow (avg. 158 ms)
-- /news/college-football-conference-championship-games-2026-schedule-times-tv/: 7 of 23 views with a tap were slow (avg. 238 ms)
-- element (not recorded), script (none over 50 ms): 51 slow taps, avg. 304 ms, input delay 26 ms
-- element body, script (none over 50 ms): 16 slow taps, avg. 1,359 ms, input delay 14 ms
-- element div.article-layout, script (none over 50 ms): 13 slow taps, avg. 1,704 ms, input delay 421 ms
-- element div.grippy-host, script (none over 50 ms): 9 slow taps, avg. 294 ms, input delay 192 ms
-- element a, script (none over 50 ms): 8 slow taps, avg. 485 ms, input delay 137 ms
+- element (not recorded), script (none over 50 ms): 48 slow taps, avg. 509 ms, input delay 25 ms
+- element body, script (none over 50 ms): 15 slow taps, avg. 1,380 ms, input delay 29 ms
+- element div.article-layout, script (none over 50 ms): 11 slow taps, avg. 1,986 ms, input delay 466 ms
+- element a, script (none over 50 ms): 10 slow taps, avg. 433 ms, input delay 115 ms
+- element div.grippy-host, script (none over 50 ms): 8 slow taps, avg. 315 ms, input delay 222 ms
 
 ## Reading by category (research desk: weigh topics)
 
@@ -63,26 +60,27 @@ Beacon views of the last 7 days against the 7 before, per category, and views pe
 
 | Category | Views | Week before | Change | Stories read | Views per story | Avg. seconds |
 |---|---:|---:|---:|---:|---:|---:|
-| sports | 2,897 | 3,893 | -26% | 157 | 18 | 69 |
-| holidays | 1,486 | 2,160 | -31% | 132 | 11 | 61 |
-| puzzles | 1,405 | 1,906 | -26% | 142 | 10 | 44 |
-| retail-dates | 1,090 | 2,255 | -52% | 146 | 7 | 43 |
-| uk-canada | 753 | 698 | +8% | 112 | 7 | 38 |
-| entertainment | 648 | 783 | -17% | 51 | 13 | 69 |
-| calendar-guides | 461 | 449 | +3% | 44 | 10 | 36 |
-| money-benefits | 267 | 243 | +10% | 28 | 10 | 47 |
-| school-calendars | 232 | 374 | -38% | 66 | 4 | 38 |
-| sky-events | 207 | 266 | -22% | 14 | 15 | 92 |
-| planning | 146 | 222 | -34% | 20 | 7 | 40 |
-| elections | 102 | 211 | -52% | 26 | 4 | 81 |
-| gaming-tech | 62 | 122 | -49% | 18 | 3 | 41 |
-| (other) | 51 | 60 | -15% | 6 | 9 | 10 |
-| time-change | 13 | 41 | -68% | 4 | 3 | 4 |
+| sports | 2,672 | 3,963 | -33% | 142 | 19 | 72 |
+| puzzles | 1,363 | 1,897 | -28% | 150 | 9 | 42 |
+| holidays | 1,360 | 2,116 | -36% | 128 | 11 | 65 |
+| retail-dates | 1,001 | 1,807 | -45% | 145 | 7 | 45 |
+| uk-canada | 771 | 738 | +4% | 121 | 6 | 40 |
+| entertainment | 616 | 802 | -23% | 48 | 13 | 72 |
+| calendar-guides | 448 | 465 | -4% | 46 | 10 | 41 |
+| money-benefits | 226 | 292 | -23% | 25 | 9 | 51 |
+| school-calendars | 214 | 410 | -48% | 60 | 4 | 49 |
+| sky-events | 200 | 272 | -26% | 13 | 15 | 84 |
+| planning | 151 | 203 | -26% | 21 | 7 | 39 |
+| elections | 103 | 218 | -53% | 25 | 4 | 76 |
+| gaming-tech | 53 | 133 | -60% | 18 | 3 | 47 |
+| (other) | 50 | 63 | -21% | 7 | 7 | 14 |
+| time-change | 16 | 38 | -58% | 7 | 2 | 17 |
 
 ## Reader experiments
 
-- free-parking-holidays-2026-meters-thanksgiving-christmas-by-city (changed 2026-12-02): too small to judge
-- ossaa-football-state-championships-2026-schedule (changed 2026-12-02): win
 - boxing-schedule-december-2026-fight-dates-times (changed 2026-12-07): waiting for 8 days of data
 - ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium (changed 2026-12-08): waiting for 8 days of data
+- government-funding-deadline-december-11-2026-shutdown (changed 2026-12-09): waiting for 8 days of data
+- lhsaa-prep-classic-2026-superdome-schedule-kickoff-times (changed 2026-12-09): waiting for 8 days of data
+- high-school-football-state-championships-2026-dates-by-state (changed 2026-12-10): waiting for 8 days of data
 
