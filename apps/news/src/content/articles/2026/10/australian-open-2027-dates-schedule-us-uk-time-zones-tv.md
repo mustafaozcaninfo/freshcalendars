@@ -3,7 +3,7 @@ title: "Australian Open 2027 Dates: Jan. 10-31, Finals Jan. 30-31"
 description: "The Australian Open 2027 runs Jan. 10-31 at Melbourne Park, with finals Jan. 30-31. ET and PT times use 2026 sessions; the 2027 order of play is not out."
 type: news
 publishedAt: "2026-10-28T18:00:00-04:00"
-updatedAt: "2026-12-11T13:20:00-05:00"
+updatedAt: "2026-12-11T19:27:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["australian open 2027 dates", "australian open 2027 schedule", "australian open time zones us uk", "australian open 2027 tv"]
@@ -101,6 +101,10 @@ sources:
     url: "https://ausopen.com/articles/news/six-wildcards-confirmed-australian-open-2027"
     publisher: "Australian Open (ausopen.com)"
     date: "2026-11-30"
+  - title: "Australian Open 2027 entry lists revealed"
+    url: "https://ausopen.com/articles/news/australian-open-2027-entry-lists-revealed"
+    publisher: "Australian Open (ausopen.com)"
+    date: "2026-12-09"
   - title: "Zverev, Alcaraz headline Australian Open field; Who else is on the entry list?"
     url: "https://www.atptour.com/en/news/australian-open-2027-entry-list"
     publisher: "ATP Tour"
@@ -153,8 +157,8 @@ assets:
         - { date: "2027-01-30", time: TBA, title: "Women's singles final (provisional)", detail: "Provisional schedule, subject to change", src: 4, quote: "which in 2027 will be held on 30 and 31 January" }
         - { date: "2027-01-31", time: TBA, title: "Men's singles final (provisional)", detail: "Provisional schedule, subject to change", src: 4, quote: "which in 2027 will be held on 30 and 31 January" }
       unconfirmed:
-        - { label: "Order of play and session times", why: "Not yet published as of Dec. 10, 2026" }
-        - { label: "Draw ceremony start time", why: "Date is Jan. 14; time not yet posted as of Dec. 10, 2026" }
+        - { label: "Order of play and session times", why: "Not yet published as of Dec. 11, 2026" }
+        - { label: "Draw ceremony start time", why: "Date is Jan. 14; time not yet posted as of Dec. 11, 2026" }
 draft: false
 downloads:
   - group: "Australian Open 2027 Planner printables"
@@ -188,7 +192,7 @@ The rows below come from ausopen.com: the What's On page, the Mar. 23, 2026 anno
 | Main Draw Week Two begins | Jan. 25 | Monday |
 | Finals | Jan. 30 and Jan. 31 | Saturday and Sunday |
 
-The ausopen.com provisional schedule, a one-page PDF with the footer "Match dates and schedule are subject to change. Version current as of August 2026," lists the women's singles final for Saturday, Jan. 30 and the men's singles final for Sunday, Jan. 31, and qualifying for Jan. 11 to Jan. 16. It has no session times or court order. Kids Tennis Day presented by Emirates is Sunday, Jan. 10, the first day of the event, according to an Australian Open article published Nov. 6, 2026, and it is played on five official match courts including a 3,000-seat arena; no start or end time is given. The draw ceremony "takes place live on the Grand Slam Oval stage on Thursday 14 January," according to a Dec. 1, 2026 ausopen.com Opening Week article; the start time was not posted as of Dec. 10, 2026. Early-bird ticket prices have ended: a July 21, 2026 ausopen.com ticketing article offered them until 12:59 p.m. on Monday, Nov. 30, 2026, which, read as Melbourne time, was 8:59 p.m. ET on Sunday, Nov. 29. The article names no time zone, and we found no newer price list on ausopen.com. Tickets are sold through Ticketmaster. Melbourne Park, the venue operator, says in its guide updated Nov. 17, 2026 that daily Ground Pass numbers will be capped for the first time in 2027; the size of the cap is not published. Opening Week includes qualifying, player practice, Kids Tennis Day and live entertainment across the precinct. The What's On page lists the Opening Ceremony for Saturday, Jan. 16; the time is not yet posted. The AO 1 Point Slam takes over Rod Laver Arena on Wednesday, Jan. 13, during Opening Week, with Jannik Sinner, Carlos Alcaraz, Coco Gauff and Naomi Osaka headlining, according to an Oct. 8, 2026 ausopen.com article; tickets start from A$59 (Australian dollars) and no session time is given. The same Dec. 1 article lists three special events under "Other events" for Saturday, Jan. 16, separate from its charity match schedule, all subject to change and in Melbourne time: the Mixed Doubles Showdown from 12:00 to 1:30 p.m., the Grand Slam Showdown Australia v USA from 3:00 to 4:00 p.m. and the Future Rules Doubles Challenge from 4:30 to 6:00 p.m., headlined by Carlos Alcaraz and Elena Rybakina. A Dec. 3, 2026 ausopen.com calendar article confirms Opening Week for Jan. 10-16 with qualifying. The Lawn Tennis Association (LTA), the UK tennis body, lists qualifying for Monday, Jan. 11 to Saturday, Jan. 16. Mark the three weeks on our [January 2027 printable calendar](/january-calendars.html) or use the planner in the downloads box.
+The ausopen.com provisional schedule, a one-page PDF with the footer "Match dates and schedule are subject to change. Version current as of August 2026," lists the women's singles final for Saturday, Jan. 30 and the men's singles final for Sunday, Jan. 31, and qualifying for Jan. 11 to Jan. 16. It has no session times or court order. Kids Tennis Day presented by Emirates is Sunday, Jan. 10, the first day of the event, according to an Australian Open article published Nov. 6, 2026, and it is played on five official match courts including a 3,000-seat arena; no start or end time is given. The draw ceremony "takes place live on the Grand Slam Oval stage on Thursday 14 January," according to a Dec. 1, 2026 ausopen.com Opening Week article; the start time was not posted as of Dec. 11, 2026. Early-bird ticket prices have ended: a July 21, 2026 ausopen.com ticketing article offered them until 12:59 p.m. on Monday, Nov. 30, 2026, which, read as Melbourne time, was 8:59 p.m. ET on Sunday, Nov. 29. The article names no time zone, and we found no newer price list on ausopen.com. Tickets are sold through Ticketmaster. Melbourne Park, the venue operator, says in its guide updated Nov. 17, 2026 that daily Ground Pass numbers will be capped for the first time in 2027; the size of the cap is not published. Opening Week includes qualifying, player practice, Kids Tennis Day and live entertainment across the precinct. The What's On page lists the Opening Ceremony for Saturday, Jan. 16; the time is not yet posted. The AO 1 Point Slam takes over Rod Laver Arena on Wednesday, Jan. 13, during Opening Week, with Jannik Sinner, Carlos Alcaraz, Coco Gauff and Naomi Osaka headlining, according to an Oct. 8, 2026 ausopen.com article; tickets start from A$59 (Australian dollars) and no session time is given. The same Dec. 1 article lists three special events under "Other events" for Saturday, Jan. 16, separate from its charity match schedule, all subject to change and in Melbourne time: the Mixed Doubles Showdown from 12:00 to 1:30 p.m., the Grand Slam Showdown Australia v USA from 3:00 to 4:00 p.m. and the Future Rules Doubles Challenge from 4:30 to 6:00 p.m., headlined by Carlos Alcaraz and Elena Rybakina. A Dec. 3, 2026 ausopen.com calendar article confirms Opening Week for Jan. 10-16 with qualifying. The Lawn Tennis Association (LTA), the UK tennis body, lists qualifying for Monday, Jan. 11 to Saturday, Jan. 16. Mark the three weeks on our [January 2027 printable calendar](/january-calendars.html) or use the planner in the downloads box.
 
 ## What time do Australian Open matches start in the U.S. and UK?
 
@@ -225,13 +229,19 @@ The first six main-draw wildcards are confirmed, according to a Nov. 30, 2026 ar
 | Nishesh Basavareddy | United States | Won the United States Tennis Association (USTA) wildcard challenge, "earning the most ranking points in a five-week window" |
 | Reese Brantmeier | United States | Second on the USTA points table; she received the wildcard because "Liu's WTA title in Hong Kong boosted her ranking inside the AO main-draw cutoff" |
 
-The WTA says Shi Han beat Ma Yexin 6-3, 4-6, 6-1 in the Chengdu final. ausopen.com also names two qualifying wildcards, Jake Delaney and Belle Thompson, who "secured AO qualifying wildcards through the Australian Pro Tour qualifying points race." The Australian race ended at the City of Playford Tennis International, where Sweeny beat Tristan Schoolkate in the final, according to Tennis365 and Tennis Uptodate; ausopen.com's article does not give that result.
+The WTA says Shi Han beat Ma Yexin 6-3, 4-6, 6-1 in the Chengdu final. ausopen.com also names two qualifying wildcards, Jake Delaney and Belle Thompson, who "secured AO qualifying wildcards through the Australian Pro Tour qualifying points race." The Australian race ended at the City of Playford Tennis International, where Sweeny beat Tristan Schoolkate in the final, according to Tennis365 and Tennis Uptodate; ausopen.com's article does not give that result. Five more wildcard entries will be announced in both the men's and women's singles "closer to the tournament," according to the Dec. 9, 2026 entry-list article on ausopen.com.
 
-## Who is on the Australian Open 2027 men's entry list?
+## Who is on the Australian Open 2027 entry lists?
 
-The men's singles entry list is out. The ATP Tour wrote on Dec. 9, 2026 that Alexander Zverev, the world No. 1 in the ATP Rankings, and defending champion Carlos Alcaraz top it. Ben Shelton, Daniil Medvedev and Arthur Fils "round out the top five," because world No. 2 Jannik Sinner is "sidelined due to a knee injury."
+The entry lists for both singles fields are out, according to a Dec. 9, 2026 ausopen.com article. It says 99 of the world's top-100 men and 97 of the top-100 women are set to compete. The ATP Tour wrote on Dec. 9, 2026 that Alexander Zverev, the world No. 1 in the ATP Rankings, and defending champion Carlos Alcaraz top it. Ben Shelton, Daniil Medvedev and Arthur Fils "round out the top five," because world No. 2 Jannik Sinner is "sidelined due to a knee injury."
 
 Novak Djokovic, a 10-time champion in Melbourne, "is set to make his 22nd main-draw appearance in Melbourne, an Open Era record," the ATP says. World No. 11 Alex de Minaur leads the Australians. An entry list can still change through withdrawals before the draw on Jan. 14.
+
+On the women's side, ausopen.com names "top-ranked defending champion Elena Rybakina" first. Mirra Andreeva, "the new world No.2," and third-ranked Aryna Sabalenka, who "has featured in the past four straight AO finals," are also entered. Five women, including Emma Raducanu, the 2021 US Open champion, and Lois Boisson, "are using protected rankings to compete." The last player directly accepted into the women's main draw is world No. 102 Anastasia Zakharova. Six Australian women are entered, led by Talia Gibson, described as a "new top-40 star."
+
+For the men, ausopen.com says world No. 2 Jannik Sinner "is sidelined following recent knee surgery." Four men are entering through protected rankings, including Holger Rune and Thanasi Kokkinakis. The last directly accepted man is 101st-ranked Marin Cilic. Kokkinakis "is one of six Aussie men featured on the men's entry list."
+
+Both 128-player fields will be completed by 16 qualifiers, decided during AO Opening Week, Jan. 10-16, according to ausopen.com.
 
 ## Who won the Australian Open in 2026?
 
