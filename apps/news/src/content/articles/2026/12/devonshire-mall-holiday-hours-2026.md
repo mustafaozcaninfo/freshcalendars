@@ -115,7 +115,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [white-oaks-mall-holiday-hours-2026, whats-open-christmas-boxing-day-2026-canada-by-province, kildonan-place-holiday-hours-2026]
+related: [white-oaks-mall-holiday-hours-2026, whats-open-christmas-boxing-day-2026-canada-by-province, lambton-mall-holiday-hours-2026]
 downloads:
   - group: "Devonshire Mall Holiday Hours 2026 printables"
     title: "Devonshire Mall Holiday Hours 2026: Dec. 20 to Jan. 3"

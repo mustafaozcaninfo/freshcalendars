@@ -89,7 +89,7 @@ internalLinks:
     label: "When is Christmas Day?"
   - href: "/when-is/new-years-day/"
     label: "When is New Year's Day?"
-related: [bridgend-designer-outlet-christmas-opening-hours-2026, york-designer-outlet-christmas-opening-hours-2026, bullring-christmas-opening-hours-2026]
+related: [bridgend-designer-outlet-christmas-opening-hours-2026, york-designer-outlet-christmas-opening-hours-2026, london-designer-outlet-christmas-opening-hours-2026]
 downloads:
   - group: "West Midlands Designer Outlet Christmas Hours 2026-27 printables"
     title: "West Midlands Designer Outlet Christmas Hours 2026-27"
