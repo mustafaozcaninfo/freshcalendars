@@ -149,6 +149,17 @@
       "changedAt": "2026-12-10",
       "kind": "ux",
       "what": "\"Still to play\" jump line under the lede, the six finals still ahead first in the table, played rows marked \"(played)\", Georgia, Michigan, Minnesota and Tennessee linked to their own stories"
+    },
+    {
+      "slug": "dcps-calendar-2026-27-dc-public-schools-breaks",
+      "changedAt": "2026-12-11",
+      "what": "description to the printable PDF (\"District of Columbia Public Schools (DCPS) calendar 2026-27: winter break Dec. 21 to Jan. 1; ...\"), stale \"as of Nov. 23\" sentence out, title kept"
+    },
+    {
+      "slug": "week-numbers-2027-calendar-printable",
+      "changedAt": "2026-12-11",
+      "kind": "ux",
+      "what": "\"What week is it today?\" rewritten for ISO weeks 51-53 and 2027 weeks 1-2, jump line to #what-week-is-it-today, #2027-week-numbers-by-month and #downloads, summary bullet and FAQ moved to weeks 51-53"
     }
   ]
 }
