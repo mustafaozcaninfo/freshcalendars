@@ -1,9 +1,9 @@
 ---
 title: "Tarpon Springs Epiphany 2027: Cross Dive Day Is Wed., Jan. 6"
-description: "Tarpon Springs Epiphany 2027 is Wed., Jan. 6, with services at 8 a.m. The cross dive time is not announced; Jan. 2-6 events and 2026 times side by side."
+description: "Tarpon Springs Epiphany 2027 is Wed., Jan. 6: Orthros 8 a.m., Divine Liturgy 9 a.m. Cross dive time not announced; Jan. 2-6 events, 2026 times."
 type: news
 publishedAt: "2026-11-25T06:00:00-05:00"
-updatedAt: "2026-11-25T06:00:00-05:00"
+updatedAt: "2026-12-11T23:45:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["tarpon springs epiphany 2027", "epiphany cross dive 2027", "tarpon springs epiphany schedule"]
@@ -11,30 +11,34 @@ assets:
   overlay: true
   kicker: "Tarpon Springs Epiphany, Wed., Jan. 6"
   date: "2027-01-06"
-  card: { top: "Cross dive at Spring Bayou", big: "Jan. 6", bottom: "Liturgy 8 a.m., dive time TBA" }
+  card: { top: "Cross dive at Spring Bayou", big: "Jan. 6", bottom: "Liturgy 9 a.m., dive time TBA" }
   printable:
     kit: watch-guide
     slug: tarpon-springs-epiphany-2027-schedule
     group: tarpon-springs-epiphany-2027
     title: "Tarpon Springs Epiphany 2027 Schedule, Jan. 2 to 6"
-    subtitle: "Ball, Blessing of the Fleet, Liturgy and Divers Dance in Tarpon Springs, Florida"
-    note: "Source: Visit St. Pete-Clearwater, Tarpon Springs Epiphany event listing. Cross dive time not yet announced."
-    description: "A one-page Tarpon Springs Epiphany 2027 schedule for Jan. 2 to 6: Epiphany Ball, Blessing of the Fleet, Divine Liturgy and Divers Dance, with times to confirm."
+    subtitle: "Vespers, Ball, Blessing of the Fleet, Liturgy and Divers Ball in Tarpon Springs, Florida"
+    note: "Source: St. Nicholas Greek Orthodox Cathedral calendar and Visit St. Pete-Clearwater listing. Cross dive time not yet announced."
+    description: "A one-page Tarpon Springs Epiphany 2027 schedule for Jan. 2 to 6: Epiphany Ball, Blessing of the Fleet, Divine Liturgy and Divers Ball, with times to confirm."
     alt: "Tarpon Springs Epiphany 2027 schedule for Jan. 2 to 6 with event times in Eastern Time"
     data:
       pick: "Going"
       landscape: false
       events:
-        - { start: "2027-01-02T19:00-05:00", title: "Epiphany Ball", detail: "St. Nicholas Community Center, 348 N. Pinellas Ave.", src: 1, quote: "January 2, 7 p.m.: Epiphany Ball at St. Nicholas Community Center (348 N. Pinellas Ave.)" }
-        - { start: "2027-01-05T13:00-05:00", title: "Blessing of the Fleet", detail: "Historic Sponge Docks, along Dodecanese Boulevard", src: 1, quote: "January 5, 1 p.m.: Blessing of the Fleet at the Historic Sponge Docks (along Dodecanese Boulevard)" }
-        - { start: "2027-01-06T08:00-05:00", title: "Orthros and Hierarchical Divine Liturgy", detail: "St. Nicholas Greek Orthodox Cathedral", src: 1, quote: "January 6, 8 a.m.: Orthros and Hierarchical Divine Liturgy at St. Nicholas Greek Orthodox Cathedral" }
-        - { start: "2027-01-06T20:00-05:00", title: "Divers Dance", detail: "St. Nicholas Community Center, 348 N. Pinellas Ave.", src: 1, quote: "January 6, 8 p.m.: Divers Dance at St. Nicholas Community Center (348 N. Pinellas Ave.)" }
+        - { start: "2027-01-02T17:00-05:00", title: "Vespers", detail: "5 p.m. to 6 p.m., St. Nicholas Greek Orthodox Cathedral", src: "https://www.stnicholastarpon.org", quote: "Jan. 2: Vespers 5:00 PM-6:00 PM" }
+        - { start: "2027-01-02T19:00-05:00", title: "Epiphany Ball", detail: "7 p.m. to 3 a.m., St. Nicholas Community Center", src: "https://www.stnicholastarpon.org", quote: "Jan. 2: Epiphany Ball 7:00 PM-3:00 AM" }
+        - { start: "2027-01-03T18:00-05:00", title: "Great Vespers", detail: "6 p.m. to 7 p.m., St. Nicholas Greek Orthodox Cathedral", src: "https://www.stnicholastarpon.org", quote: "Jan. 3: Great Vespers 6:00 PM-7:00 PM" }
+        - { start: "2027-01-05T13:00-05:00", title: "Blessing of the Fleet", detail: "1 p.m. to 3 p.m., Historic Sponge Docks", src: "https://www.stnicholastarpon.org", quote: "Jan. 5: Blessing of the Fleet 1:00 PM-3:00 PM" }
+        - { start: "2027-01-05T18:00-05:00", title: "AHEPA Epiphany Banquet", detail: "6 p.m. to 11:30 p.m.", src: "https://www.stnicholastarpon.org", quote: "Jan. 5: AHEPA Epiphany Banquet 6:00 PM-11:30 PM" }
+        - { start: "2027-01-06T08:00-05:00", title: "Orthros (Matins)", detail: "St. Nicholas Greek Orthodox Cathedral", src: "https://www.stnicholastarpon.org", quote: "Jan. 6: Orthros/Matins 8am Divine Liturgy 9am Great Blessing of the Waters following Divine Liturgy" }
+        - { start: "2027-01-06T09:00-05:00", title: "Divine Liturgy", detail: "Blessing of the Waters, then procession to Spring Bayou", src: "https://www.stnicholastarpon.org", quote: "Jan. 6: Orthros/Matins 8am Divine Liturgy 9am Great Blessing of the Waters following Divine Liturgy" }
+        - { start: "2027-01-06T20:00-05:00", title: "Epiphany Divers Ball", detail: "8 p.m. to midnight; also called the Divers Dance", src: "https://www.stnicholastarpon.org", quote: "Jan. 6: Epiphany Divers Ball 8:00 PM-12:00 AM" }
       fill: { title: "Epiphany plans", labels: ["Arrive early", "Parking"] }
       unconfirmed:
         - { label: "Cross dive time at Spring Bayou", why: "Listing says exact times are still being finalized" }
-        - { label: "Procession start and route", why: "Listed only as following services" }
-        - { label: "Epiphany Glendi hours at Craig Park", why: "Not given in the listing" }
-        - { label: "Presiding hierarch", why: "Not named in the listing" }
+        - { label: "Procession start and route", why: "Cathedral calendar says it follows the Blessing of the Waters, no clock time" }
+        - { label: "Epiphany Glendi hours at Craig Park", why: "Not given in either source" }
+        - { label: "Presiding hierarch", why: "Not named in either source" }
 hero:
   src: ../../../../assets/news/tarpon-springs-epiphany-2027-january-6-cross-dive-schedule/tarpon-springs-epiphany-2027-january-6-cross-dive-schedule.webp
   alt: "Divers and a crowd at Spring Bayou during the Tarpon Springs Epiphany celebration, a file photo for Tarpon Springs Epiphany 2027"
@@ -47,13 +51,15 @@ hero:
     author: "Walter from Tampa/St Petersburg, Florida"
     authorUrl: "https://www.flickr.com/people/69094753@N05"
 summary:
-  - "Visit St. Pete-Clearwater lists the 121st Tarpon Springs Epiphany for Wednesday, Jan. 6, 2027, at St. Nicholas Greek Orthodox Cathedral."
-  - "Orthros and Hierarchical Divine Liturgy start at 8 a.m.; the cross dive time and procession start are not yet announced."
-  - "Events run Jan. 2 to 6: Epiphany Ball, Blessing of the Fleet, services and Divers Dance. Admission is free."
+  - "Visit St. Pete-Clearwater and the cathedral's own calendar list the 121st Tarpon Springs Epiphany for Wednesday, Jan. 6, 2027."
+  - "Orthros starts at 8 a.m. and Divine Liturgy at 9 a.m., then the Great Blessing of the Waters and the procession to Spring Bayou; the cross dive time is not yet announced."
+  - "Events run Jan. 2 to 6: vespers, Epiphany Ball, Blessing of the Fleet, AHEPA banquet, services and the Divers Ball. Admission is free."
   - "In 2026, Q105 listed the cross toss for 1 p.m., and 74 divers took part."
 faq:
   - q: "What time is the cross dive at Tarpon Springs Epiphany 2027?"
-    a: "Not yet announced. Visit St. Pete-Clearwater says exact times are still being finalized. In 2026, Q105 listed the cross toss for 1 p.m."
+    a: "Not yet announced. The cathedral calendar gives the order (Orthros 8 a.m., Divine Liturgy 9 a.m., Blessing of the Waters, procession to Spring Bayou) but no dive time, and Visit St. Pete-Clearwater says exact times are still being finalized. In 2026, Q105 listed the cross toss for 1 p.m."
+  - q: "What time does the Epiphany service start in Tarpon Springs in 2027?"
+    a: "Orthros (Matins) is at 8 a.m. and Divine Liturgy at 9 a.m. on Jan. 6, according to the cathedral's own calendar. The Great Blessing of the Waters follows the Liturgy."
   - q: "Is Tarpon Springs Epiphany free?"
     a: "Yes. Visit St. Pete-Clearwater says admission is free and open to the public, with food and beverages available for purchase."
   - q: "Who can dive for the cross?"
@@ -61,6 +67,10 @@ faq:
   - q: "Is parking easy at Epiphany in Tarpon Springs?"
     a: "No. Visit St. Pete-Clearwater says thousands attend each year and parking around the cathedral and Spring Bayou is limited, so arrive early."
 sources:
+  - title: "Saint Nicholas Greek Orthodox Cathedral calendar"
+    url: "https://www.stnicholastarpon.org"
+    publisher: "St. Nicholas Greek Orthodox Cathedral, Tarpon Springs"
+    date: "2026-12-12"
   - title: "Tarpon Springs Epiphany"
     url: "https://www.visitstpeteclearwater.com/event/tarpon-springs-epiphany/5414"
     publisher: "Visit St. Pete-Clearwater"
@@ -98,7 +108,7 @@ related: [orthodox-christmas-2027-january-7-three-kings-day-january-6, twelve-da
 downloads:
   - group: "Tarpon Springs Epiphany 2027 Schedule printables"
     title: "Tarpon Springs Epiphany 2027 Schedule, Jan. 2 to 6"
-    description: "A one-page Tarpon Springs Epiphany 2027 schedule for Jan. 2 to 6: Epiphany Ball, Blessing of the Fleet, Divine Liturgy and Divers Dance, with times to confirm."
+    description: "A one-page Tarpon Springs Epiphany 2027 schedule for Jan. 2 to 6: Epiphany Ball, Blessing of the Fleet, Divine Liturgy and Divers Ball, with times to confirm."
     preview: ../../../../assets/news/tarpon-springs-epiphany-2027/tarpon-springs-epiphany-2027-schedule.png
     alt: "Tarpon Springs Epiphany 2027 schedule for Jan. 2 to 6 with event times in Eastern Time"
     pdf: "/news/downloads/tarpon-springs-epiphany-2027/tarpon-springs-epiphany-2027-schedule.pdf"
@@ -107,7 +117,29 @@ downloads:
 draft: false
 ---
 
-**Visit St. Pete-Clearwater, Pinellas County's official tourism office, lists the Tarpon Springs Epiphany celebration for Wednesday, January 6, 2027, "returning for its 121st year" at St. Nicholas Greek Orthodox Cathedral.** Orthros and Hierarchical Divine Liturgy start at 8 a.m. The time of the cross dive at Spring Bayou is not yet announced; the listing says "Exact times are still being finalized." The celebration's own site was not reachable when we checked, so the 2027 schedule here rests on the tourism office's listing.
+**Tarpon Springs Epiphany 2027 is Wednesday, January 6, with Orthros (Matins) at 8 a.m. and Divine Liturgy at 9 a.m., according to the calendar of St. Nicholas Greek Orthodox Cathedral, the host parish.** The cathedral's calendar says the Great Blessing of the Waters follows the Liturgy and the procession to Spring Bayou follows the blessing. The time of the cross dive is not yet announced. Visit St. Pete-Clearwater, Pinellas County's official tourism office, lists the celebration "returning for its 121st year" and says "Exact times are still being finalized." The celebration's own site was not reachable when we checked, so the schedule rests on the cathedral's calendar and the tourism office's listing.
+
+## What is the Tarpon Springs Epiphany schedule for Jan. 2 to 6, 2027?
+
+The cathedral's calendar lists the events below, with end times. Place details come from Visit St. Pete-Clearwater. The 2026 column is Q105's schedule published Jan. 2, 2026, before that year's event, which fell on a Tuesday.
+
+| Day | 2027 event (cathedral calendar, checked Dec. 12, 2026) | 2026 (Q105, pre-event) |
+|---|---|---|
+| Sat., Jan. 2 | 5 p.m. to 6 p.m., Vespers | Not in our sources |
+| Sat., Jan. 2 | 7 p.m. to 3 a.m., Epiphany Ball, St. Nicholas Community Center, 348 N. Pinellas Ave. | Not in our sources |
+| Sun., Jan. 3 | 6 p.m. to 7 p.m., Great Vespers | Not in our sources |
+| Tue., Jan. 5 | 1 p.m. to 3 p.m., Blessing of the Fleet, Historic Sponge Docks, along Dodecanese Boulevard | Not in our sources |
+| Tue., Jan. 5 | 6 p.m. to 11:30 p.m., American Hellenic Educational Progressive Association (AHEPA) Epiphany Banquet | Not in our sources |
+| Wed., Jan. 6 | 8 a.m., Orthros (Matins), St. Nicholas Greek Orthodox Cathedral | Orthros 8 a.m. |
+| Wed., Jan. 6 | 9 a.m., Divine Liturgy, then the Great Blessing of the Waters | Divine Liturgy 9 a.m. |
+| Wed., Jan. 6 | Procession to Spring Bayou "immediately following Blessing of the Waters"; no clock time | Not in our sources |
+| Wed., Jan. 6 | Cross dive: not yet announced | Cross toss at 1 p.m. |
+| Wed., Jan. 6 | Epiphany Glendi at Craig Park: hours not announced | 2 p.m. to 6 p.m., St. Nicholas Community Center |
+| Wed., Jan. 6 | 8 p.m. to midnight, Epiphany Divers Ball (the tourism office calls it the Divers Dance), St. Nicholas Community Center | Not in our sources |
+
+The order on Jan. 6 is the Liturgy, the blessing of the waters, the procession and then the dive. The cathedral calendar and the tourism office both leave out the dive time. The tourism office's listing still reads "January 6, 8 a.m.: Orthros and Hierarchical Divine Liturgy"; the cathedral's calendar puts the Liturgy at 9 a.m. after Orthros at 8 a.m.
+
+For 2026, Q105 wrote that "Archbishop Elpidophoros tosses the cross into the bayou at 1 p.m." The 2027 presiding hierarch is not announced. Do not plan around a 1 p.m. dive until the cross dive time is published; 2026 times are a reference only.
 
 ## What is the Tarpon Springs Epiphany schedule for Jan. 2 to 6, 2027?
 
@@ -127,7 +159,7 @@ For 2026, Q105 wrote that "Archbishop Elpidophoros tosses the cross into the bay
 
 ## What is still not announced for 2027?
 
-The listing gives no cross dive time, procession start or route, Glendi hours, presiding hierarch, road closures, parking lots or livestream. This page will carry them once an official source publishes them.
+Neither source gives a cross dive time, procession clock time or route, Glendi hours, presiding hierarch, road closures, parking lots or livestream. This page will carry them once an official source publishes them.
 
 ## Is it free, and how crowded is it?
 
@@ -155,4 +187,4 @@ Jan. 6 is also Three Kings Day in Western churches; see [Orthodox Christmas 2027
 
 ## Print the Epiphany schedule
 
-The one-page sheet lists the four confirmed events with Eastern Time and tick boxes, and prints the unconfirmed items in words. Mark Jan. 2 to 6 on the [January 2027 printable calendars](/january-calendars.html) or the [printable yearly calendar](/printable-yearly-calendar.html).
+The one-page sheet lists the cathedral's events with Eastern Time and tick boxes, and prints the unconfirmed items in words. Mark Jan. 2 to 6 on the [January 2027 printable calendars](/january-calendars.html) or the [printable yearly calendar](/printable-yearly-calendar.html).
