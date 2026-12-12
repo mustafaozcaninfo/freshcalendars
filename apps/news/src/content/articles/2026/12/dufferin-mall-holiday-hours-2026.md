@@ -117,7 +117,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [yorkdale-holiday-hours-2026, scarborough-town-centre-holiday-hours-2026, lcbo-christmas-and-new-year-hours-2026]
+related: [yorkdale-holiday-hours-2026, scarborough-town-centre-holiday-hours-2026, place-dorleans-holiday-hours-2026]
 downloads:
   - group: "Dufferin Mall Holiday Hours 2026-2027 printables"
     title: "Dufferin Mall Holiday Hours 2026-2027"

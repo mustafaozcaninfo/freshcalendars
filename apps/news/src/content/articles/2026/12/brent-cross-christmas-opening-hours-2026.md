@@ -103,7 +103,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [westfield-london-christmas-opening-hours-2026-boxing-day, the-glades-bromley-christmas-opening-hours-2026, uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28]
+related: [westfield-london-christmas-opening-hours-2026-boxing-day, the-glades-bromley-christmas-opening-hours-2026, london-designer-outlet-christmas-opening-hours-2026]
 downloads:
   - group: "Brent Cross Christmas Hours 2026-27 printables"
     title: "Brent Cross Christmas Hours 2026-27"
