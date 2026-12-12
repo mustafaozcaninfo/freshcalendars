@@ -3,7 +3,7 @@ title: "Girl Scout Cookies 2027: New Cookies Ship Online Jan. 12"
 description: "Girl Scout cookies 2027: Patch Pals and Sparkables ship online Jan. 12. Four councils posted start dates, Dec. 7 to Jan. 13, with a printable date sheet."
 type: news
 publishedAt: "2026-11-05T10:43:00-05:00"
-updatedAt: "2026-11-05T10:43:00-05:00"
+updatedAt: "2026-12-12T11:00:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["girl scout cookies 2027", "when do girl scout cookies go on sale 2027", "new girl scout cookies 2027", "girl scout dog cookie"]
@@ -19,7 +19,7 @@ assets:
     group: girl-scout-cookies-2027
     title: "Girl Scout Cookie Season 2027 Dates by Council"
     subtitle: "National online launch and four councils' start, booth and end dates"
-    note: "Source: Girl Scouts of the USA release, Sept. 8, 2026; Girl Scouts of Eastern Missouri, Western Washington, Northern California and Central Texas cookie pages, read Nov. 5, 2026. Other councils' dates vary; check your council's Cookie Finder."
+    note: "Source: Girl Scouts of the USA release, Sept. 8, 2026; Girl Scouts of Eastern Missouri, Western Washington, North-Central Alabama and Central Texas cookie pages, read Dec. 12, 2026. Other councils' dates vary; check your council's Cookie Finder."
     description: "One-page sheet of Girl Scout Cookie season 2027 dates: the Jan. 12 national online launch and the start, booth and end dates four councils have posted."
     alt: "Printable grid of 2027 Girl Scout Cookie season dates showing the national online launch and four councils' start, booth and end dates"
     data:
@@ -28,7 +28,7 @@ assets:
       rows:
         - date: "2026-12-07"
           cells:
-            Council or event: { text: "Girl Scouts of Northern California", src: 6 }
+            Council or event: { text: "Girl Scouts of North-Central Alabama", src: 6 }
             What happens: { text: "Cookie program begins", src: 6 }
           src: 6
           quote: "The 2026 Girl Scout Cookie Program begins December 7, 2026"
@@ -52,7 +52,7 @@ assets:
           quote: "The 2027 Girl Scout Cookie Program kicks off January 13, 2027"
         - date: "2027-02-05"
           cells:
-            Council or event: { text: "Girl Scouts of Northern California", src: 6 }
+            Council or event: { text: "Girl Scouts of North-Central Alabama", src: 6 }
             What happens: { text: "Cookie booths open", src: 6 }
           src: 6
           quote: "cookie booths open February 5–March 14, 2027"
@@ -70,7 +70,7 @@ assets:
           quote: "March 4: Community Booth Sales Begin"
         - date: "2027-03-14"
           cells:
-            Council or event: { text: "Girl Scouts of Northern California", src: 6 }
+            Council or event: { text: "Girl Scouts of North-Central Alabama", src: 6 }
             What happens: { text: "Cookie booths close", src: 6 }
           src: 6
           quote: "cookie booths open February 5–March 14, 2027"
@@ -97,11 +97,11 @@ hero:
 summary:
   - "Girl Scouts of the USA (GSUSA) said on Sept. 8, 2026 that Patch Pals, its first dog cookie, and Girl Scout Sparkables, its first allergy-friendly cookie, ship online only from Jan. 12, 2027."
   - "GSUSA says cookie season is recognized nationally from January through April, though local dates vary by region."
-  - "Four councils have posted 2027 dates: Northern California starts Dec. 7, 2026, Eastern Missouri Jan. 9, and Western Washington and Central Texas Jan. 13."
+  - "Four councils have posted 2027 dates: North-Central Alabama starts Dec. 7, 2026, Eastern Missouri Jan. 9, and Western Washington and Central Texas Jan. 13."
   - "GSUSA's release does not list a price; check your council's cookie page."
 faq:
   - q: "When do Girl Scout cookies go on sale in 2027?"
-    a: "GSUSA says cookies are available starting as soon as Jan. 12, 2027, and that sales in your area can start earlier. Councils set their own dates: Northern California begins Dec. 7, 2026, Eastern Missouri Jan. 9, Western Washington and Central Texas Jan. 13."
+    a: "GSUSA says cookies are available starting Jan. 12, 2027 or at the start of cookie season in your area, and that sales in your area can start earlier. Councils set their own dates: North-Central Alabama begins Dec. 7, 2026, Eastern Missouri Jan. 9, Western Washington and Central Texas Jan. 13."
   - q: "What is the Girl Scout dog cookie?"
     a: "Patch Pals, developed with the company Bark, are soft-baked, blueberry muffin-flavored dog cookies and the first cookie created just for dogs, per GSUSA's Sept. 8, 2026 release."
   - q: "What are Girl Scout Sparkables?"
@@ -128,9 +128,9 @@ sources:
   - title: "Cookie seller resources"
     url: "https://www.girlscoutsww.org/en/activities/cookies/for-cookie-sellers/cookie-seller-resources.html"
     publisher: "Girl Scouts of Western Washington"
-  - title: "Cookie resources"
+  - title: "Cookie Resources & Support"
     url: "https://www.girlscoutsnca.org/en/cookies/cookie-resources.html"
-    publisher: "Girl Scouts of Northern California"
+    publisher: "Girl Scouts of North-Central Alabama"
   - title: "Cookie program caregiver permission form"
     url: "https://www.gsctx.org/en/members/member-resources/forms-and-documents/cookie-program-caregiver-permission-form.html"
     publisher: "Girl Scouts of Central Texas"
@@ -161,20 +161,20 @@ draft: false
 
 ## Girl Scout cookie 2027 start dates by council
 
-GSUSA says cookie season is recognized nationally from January through April, though local dates vary by region. Its how-to-buy page says cookies are available starting as soon as Jan. 12, 2027, and that sales in your area can start earlier. Each council below gives its own dates on its own site.
+GSUSA says cookie season is recognized nationally from January through April, though local dates vary by region. Its how-to-buy page says cookies are available starting Jan. 12, 2027 or at the start of cookie season in your area, and that sales in your area can start earlier. Each council below gives its own dates on its own site.
 
 | Date | Weekday | Council or event | What the council says |
 |---|---|---|---|
-| Dec. 7, 2026 | Mon. | Girl Scouts of Northern California | Its cookie program begins (the page reads "The 2026 Girl Scout Cookie Program begins December 7, 2026") |
+| Dec. 7, 2026 | Mon. | Girl Scouts of North-Central Alabama | Its cookie program begins (the page reads "The 2026 Girl Scout Cookie Program begins December 7, 2026") |
 | Jan. 9, 2027 | Sat. | Girl Scouts of Eastern Missouri (St. Louis area) | "The Girl Scouts of Eastern Missouri 2027 Cookie Season begins January 9, 2027" |
 | Jan. 12, 2027 | Tue. | GSUSA national launch | Patch Pals and Sparkables ship online |
 | Jan. 13, 2027 | Wed. | Girl Scouts of Western Washington | "The 2027 Girl Scout Cookie Program kicks off January 13, 2027" |
 | Jan. 13 to Feb. 28, 2027 | Wed. to Sun. | Girl Scouts of Central Texas | "The 2027 Girl Scout Cookie Program takes place between January 13, 2027 and February 28, 2027" |
-| Feb. 5 to Mar. 14, 2027 | Fri. to Sun. | Girl Scouts of Northern California | "cookie booths open February 5–March 14, 2027" |
+| Feb. 5 to Mar. 14, 2027 | Fri. to Sun. | Girl Scouts of North-Central Alabama | "cookie booths open February 5–March 14, 2027" |
 | Mar. 4, 2027 | Thu. | Girl Scouts of Western Washington | "March 4: Community Booth Sales Begin" |
 | Mar. 21, 2027 | Sun. | Girl Scouts of Western Washington | "March 21: Cookie Sales End" |
 
-Sources: the council pages named in the sources list, read Nov. 5, 2026. Eastern Missouri's page gives no booth dates or price. Greater Los Angeles, Greater New York, Greater Atlanta, Texas San Jacinto and Northeast Texas had not posted 2027 dates on pages we could read; check your council's Cookie Finder for yours.
+Sources: the council pages named in the sources list, read Dec. 12, 2026. Eastern Missouri's page gives no booth dates or price. Northern California has not posted 2027 dates on its own site. Greater Los Angeles, Greater New York, Greater Atlanta, Texas San Jacinto and Northeast Texas had not posted 2027 dates on pages we could read; check your council's Cookie Finder for yours.
 
 ## What are the two new Girl Scout cookies for 2027?
 
