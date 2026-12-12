@@ -2,8 +2,8 @@
 title: "Cheshire Oaks Christmas Opening Hours 2026: Boxing Day 8am-10pm"
 description: "Cheshire Oaks opens 8am-10pm on Boxing Day, Dec. 26, and closes Dec. 25. Day-by-day hours Dec. 21 to Jan. 3, with a free printable."
 type: news
-publishedAt: "2026-12-12T06:45:00-05:00"
-updatedAt: "2026-12-12T06:45:00-05:00"
+publishedAt: "2026-12-12T07:29:00-05:00"
+updatedAt: "2026-12-12T07:29:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["cheshire oaks christmas opening hours 2026", "cheshire oaks boxing day opening times", "cheshire oaks new year's day opening hours", "is cheshire oaks open on boxing day"]

@@ -2,8 +2,8 @@
 title: "Bentall Centre Christmas Opening Hours 2026: Jan. 1 Noon to 6pm"
 description: "The Bentall Centre is closed Dec. 25, 2026 and opens noon to 6pm on Jan. 1. Hours for every day, Dec. 12 to Jan. 4, and a free printable."
 type: news
-publishedAt: "2026-12-12T06:45:00-05:00"
-updatedAt: "2026-12-12T06:45:00-05:00"
+publishedAt: "2026-12-12T07:29:00-05:00"
+updatedAt: "2026-12-12T07:29:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["bentall centre christmas opening hours 2026", "bentall centre boxing day opening times", "bentall centre kingston new year's day hours", "is the bentall centre open on new year's day"]
@@ -141,7 +141,9 @@ draft: false
 
 | Date | Bentall Centre |
 |---|---|
-| Mon., Dec. 21 to Wed., Dec. 23 | 9am to 8pm |
+| Mon., Dec. 21 | 9am to 8pm |
+| Tue., Dec. 22 | 9am to 8pm |
+| Wed., Dec. 23 | 9am to 8pm |
 | Thu., Dec. 24 (Christmas Eve) | 9am to 5pm |
 | Fri., Dec. 25 (Christmas Day) | Closed |
 | Sat., Dec. 26 (Boxing Day) | 9am to 7pm |

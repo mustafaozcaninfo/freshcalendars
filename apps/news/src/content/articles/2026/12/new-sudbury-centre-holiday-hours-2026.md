@@ -2,8 +2,8 @@
 title: "New Sudbury Centre Holiday Hours 2026: Boxing Day 10 a.m.-6 p.m."
 description: "New Sudbury Centre is closed Dec. 25 and Jan. 1 and shuts at 4 p.m. on Dec. 24 and 31. Day-by-day table to Jan. 3 and a free printable."
 type: news
-publishedAt: "2026-12-12T06:45:00-05:00"
-updatedAt: "2026-12-12T06:45:00-05:00"
+publishedAt: "2026-12-12T07:29:00-05:00"
+updatedAt: "2026-12-12T07:29:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["new sudbury centre holiday hours 2026", "new sudbury centre boxing day hours", "new sudbury centre christmas eve hours", "is new sudbury centre open new year's day"]

@@ -2,8 +2,8 @@
 title: "Cambridge Centre Holiday Hours 2026: Boxing Day 10 a.m. to 6 p.m."
 description: "Cambridge Centre is closed Dec. 25 and Jan. 1 and open Boxing Day 10 a.m. to 6 p.m. Day-by-day table, Dec. 20 to Jan. 3, and a free printable."
 type: news
-publishedAt: "2026-12-12T06:45:00-05:00"
-updatedAt: "2026-12-12T06:45:00-05:00"
+publishedAt: "2026-12-12T07:29:00-05:00"
+updatedAt: "2026-12-12T07:29:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["cambridge centre holiday hours 2026", "cambridge centre boxing day hours", "cambridge centre christmas eve hours", "is cambridge centre open new year's day"]
