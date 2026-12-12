@@ -109,7 +109,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [southcentre-mall-holiday-hours-2026, whats-open-christmas-boxing-day-2026-canada-by-province, kildonan-place-holiday-hours-2026]
+related: [southcentre-mall-holiday-hours-2026, whats-open-christmas-boxing-day-2026-canada-by-province, park-place-lethbridge-holiday-hours-2026]
 downloads:
   - group: "Sunridge Mall Holiday Hours 2026 printables"
     title: "Sunridge Mall Holiday Hours 2026: Dec. 21 to Jan. 3"
