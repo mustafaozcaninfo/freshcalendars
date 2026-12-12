@@ -116,7 +116,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [sunridge-mall-holiday-hours-2026, southcentre-mall-holiday-hours-2026, cornwall-centre-regina-holiday-hours-2026]
+related: [sunridge-mall-holiday-hours-2026, cornwall-centre-regina-holiday-hours-2026, medicine-hat-mall-holiday-hours-2026]
 downloads:
   - group: "Park Place Mall Holiday Hours 2026 printables"
     title: "Park Place Mall Holiday Hours 2026: Dec. 20 to Jan. 3"
