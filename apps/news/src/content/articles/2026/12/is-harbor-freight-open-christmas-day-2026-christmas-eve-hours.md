@@ -78,7 +78,7 @@ internalLinks:
     label: "When is New Year's Day?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [christmas-eve-christmas-day-2026-store-hours, harbor-freight-black-friday-2026-member-early-access-november-23, is-lowes-open-christmas-day-2026-christmas-eve-hours]
+related: [christmas-eve-christmas-day-2026-store-hours, harbor-freight-black-friday-2026-member-early-access-november-23, harbor-freight-december-2026-member-deals-through-december-31]
 downloads:
   - group: "Harbor Freight Christmas and New Year's Hours 2026 printables"
     title: "Harbor Freight Christmas and New Year's Hours 2026"
