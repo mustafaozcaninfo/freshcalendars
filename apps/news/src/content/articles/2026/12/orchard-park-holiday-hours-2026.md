@@ -109,7 +109,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [park-royal-holiday-hours-2026, metropolis-at-metrotown-holiday-hours-2026, whats-open-christmas-boxing-day-2026-canada-by-province]
+related: [park-royal-holiday-hours-2026, metropolis-at-metrotown-holiday-hours-2026, hillside-centre-holiday-hours-2026]
 downloads:
   - group: "Orchard Park Holiday Hours 2026 printables"
     title: "Orchard Park Holiday Hours 2026: Dec. 21 to Jan. 3"
