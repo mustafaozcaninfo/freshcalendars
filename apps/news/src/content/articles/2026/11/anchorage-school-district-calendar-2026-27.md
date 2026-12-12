@@ -1,6 +1,6 @@
 ---
-title: "ASD Calendar 2026-27: Winter Break Dec. 21-31, Last Day May 28"
-description: "Anchorage School District (ASD) calendar 2026-27: winter break Dec. 21-31, spring break March 15-19. Every no-school day in a table, plus a printable."
+title: "ASD Calendar 2026-27 (Anchorage): Winter Break Dec. 21-31, Printable"
+description: "Anchorage School District (ASD) 2026-27 calendar: winter break Dec. 21-31, back Jan. 4, spring break March 15-19. Every day off and a printable PDF."
 type: news
 publishedAt: "2026-11-08T15:20:00-05:00"
 authors: [aaron-kessler]

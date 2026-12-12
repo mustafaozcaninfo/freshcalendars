@@ -1,5 +1,5 @@
 ---
-title: "Federal Pay Period Calendar 2027: 26 NFC Pay Dates, Jan. 7-Dec. 23"
+title: "Federal Pay Period Calendar 2027 Printable: 26 Pay Dates, Holidays"
 description: "The 2027 federal pay calendar has 26 pay dates, every other Thursday from Jan. 7 to Dec. 23. Printable with pay periods, transfer dates and holidays."
 type: news
 publishedAt: "2026-10-27T11:58:00-04:00"
@@ -9,7 +9,7 @@ keywords: ["2027 pay period calendar", "federal pay period calendar 2027", "nfc 
 dateline: "Washington"
 hero:
   src: ../../../../assets/news/federal-pay-period-calendar-2027-pay-dates-nfc-gsa-printable/federal-pay-period-calendar-2027-pay-dates-nfc-gsa-printable.webp
-  alt: "The U.S. Treasury Building in Washington beside a card showing 26 NFC pay dates in the 2027 pay period calendar"
+  alt: "The U.S. Treasury Building in Washington beside a printable 2027 federal pay period calendar card with 26 NFC pay dates and holidays"
   caption: "File photo of the U.S. Treasury Building in Washington. The National Finance Center lists 26 official pay dates in 2027."
   credit: "Photo: MeanieHyaena / Wikimedia Commons, cropped, edited"
   license:

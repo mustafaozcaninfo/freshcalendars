@@ -1,8 +1,9 @@
 ---
 title: "Is Applebee's Open on Christmas Day 2026? Eve Hours Were 11-8 in 2025"
-description: "Applebee's has not posted 2026 holiday hours. A side-by-side of Parade and FOX 9 on 2025, where Christmas Day reports conflict, plus a free printable."
+description: "Applebee's had not posted 2026 holiday hours as of Dec. 12. Last year's Christmas Eve hours, the conflicting Christmas Day reports and a free checklist."
 type: news
 publishedAt: "2026-12-01T06:42:00-05:00"
+updatedAt: "2026-12-12T07:23:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["is applebee's open on christmas day 2026", "applebee's christmas eve hours", "applebee's hours christmas 2026"]
@@ -17,7 +18,7 @@ assets:
     group: applebees-christmas-2026
     title: "Applebee's Christmas 2026 Hours Checklist"
     subtitle: "What is known for Dec. 24-26 and how to check your restaurant"
-    note: "Source: Parade (syndicated copy), Dec. 23, 2025; FOX 9 Minneapolis, Dec. 24, 2025; U.S. Office of Personnel Management. 2026 hours were not announced as of Dec. 1, 2026."
+    note: "Source: Parade (syndicated copy), Dec. 23, 2025; FOX 9 Minneapolis, Dec. 24, 2025; U.S. Office of Personnel Management. 2026 hours were not announced as of Dec. 12, 2026."
     description: "One-page Applebee's Christmas 2026 checklist: 2025 reports on Dec. 24 and 25 hours, where they conflict, how to check your restaurant and what is unconfirmed."
     alt: "Printable Applebee's Christmas 2026 hours checklist with 2025 reports for Christmas Eve and Christmas Day and steps to check your restaurant"
     data:
@@ -32,7 +33,7 @@ assets:
         - { daysBefore: 0, task: "Ask about dine-in, carryout and delivery before you go" }
       fill: ["Restaurant address", "Hours Dec. 24", "Hours Dec. 25", "Hours Dec. 26"]
       unconfirmed:
-        - { label: "2026 Christmas Eve and Day hours", why: "Applebee's had not published them as of Dec. 1, 2026" }
+        - { label: "2026 Christmas Eve and Day hours", why: "Applebee's had not published them as of Dec. 12, 2026" }
 hero:
   src: ../../../../assets/news/applebees-christmas-day-2026-open-hours/applebees-christmas-day-2026-open-hours.webp
   alt: "Applebee's appetizer sampler with chips and spinach-artichoke dip, mozzarella sticks, wings and quesadilla, for is Applebee's open on Christmas Day 2026"
@@ -45,13 +46,13 @@ hero:
     author: "Famartin"
     authorUrl: "https://commons.wikimedia.org/wiki/User:Famartin"
 summary:
-  - "Applebee's had not announced Christmas Eve or Christmas Day 2026 hours as of Dec. 1; those days are Thursday, Dec. 24 and Friday, Dec. 25."
+  - "Applebee's had not announced Christmas Eve or Christmas Day 2026 hours as of Dec. 12; those days are Thursday, Dec. 24 and Friday, Dec. 25."
   - "In 2025, Parade and FOX 9 Minneapolis agreed that Applebee's was open on Christmas Eve from 11 a.m. to 8 p.m."
   - "Their 2025 Christmas Day reports conflict: Parade said all locations were closed, FOX 9 said select locations were open."
   - "Dine Brands says 1,520 of its Applebee's restaurants were franchised at the end of fiscal 2025, and five franchisees owned 57% of them."
 faq:
   - q: "What are Applebee's Christmas Eve hours 2026?"
-    a: "Not announced as of Dec. 1. In 2025, Parade and FOX 9 Minneapolis both reported 11 a.m. to 8 p.m. on Dec. 24, and FOX 9 added that hours vary by location. Treat that as last year's schedule."
+    a: "Not announced as of Dec. 12. In 2025, Parade and FOX 9 Minneapolis both reported 11 a.m. to 8 p.m. on Dec. 24, and FOX 9 added that hours vary by location. Treat that as last year's schedule."
   - q: "Which 2025 report on Applebee's Christmas Day was right?"
     a: "The two reports disagree and neither could be checked against Applebee's own pages, which block automated access. Parade said all locations were closed on Dec. 25, 2025. FOX 9 said select locations were open. Call your restaurant."
   - q: "Why would one Applebee's open when another does not?"
@@ -91,7 +92,7 @@ downloads:
 draft: false
 ---
 
-**Applebee's had not announced Christmas Eve or Christmas Day 2026 hours as of Dec. 1, 2026, and its own website could not be read for this story.** Last year's reports agree on Christmas Eve, 11 a.m. to 8 p.m., but split on Christmas Day, so check your restaurant before you go.
+**Applebee's had not announced Christmas Eve or Christmas Day 2026 hours as of Dec. 12, 2026, and its own website could not be read for this story.** Last year's reports agree on Christmas Eve, 11 a.m. to 8 p.m., but split on Christmas Day, so check your restaurant before you go.
 
 ## Applebee's hours for Dec. 24, 25 and 26, 2026
 
@@ -115,11 +116,16 @@ Neither article cites an Applebee's statement on that point, and Applebee's help
 
 ## Why do Applebee's hours differ by restaurant?
 
-Most Applebee's are owned by franchisees. The Dine Brands Global annual report (Form 10-K) for fiscal 2025, filed with the U.S. Securities and Exchange Commission (SEC), says the company "operated 1,520 Applebee's franchised restaurants and we owned 59 Applebee's restaurants" at the end of the year, Dec. 28, 2025. By our sum that is 1,579 restaurants, about 96% of them franchised.
+The Dine Brands Global annual report (Form 10-K) for fiscal 2025, filed with the U.S. Securities and Exchange Commission (SEC), counts "1,520 Applebee's franchised restaurants" and 59 company-owned ones, so about 96% are franchised (our sum). The filing does not discuss holiday hours, so the link to FOX 9's "hours vary by location" is our reading.
 
-The same filing says: "Our five largest Applebee's franchisees owned 57% of the total 1,520 Applebee's franchised restaurants." The filing does not discuss holiday hours, so the link to FOX 9's "hours vary by location" is our reading.
+## What has Applebee's not announced for Christmas 2026?
 
-## How to check your Applebee's before Christmas
+- Christmas Eve, Christmas Day and Dec. 26 hours.
+- Any holiday promotion or gift card offer: none was found as of Dec. 12.
+
+## Print the Applebee's Christmas 2026 checklist
+
+Before you go, check your own restaurant in four steps; the sheet repeats them.
 
 1. Search for your restaurant in the Applebee's app or on its locator, which is the chain's own listing.
 2. Note the hours shown for Thursday, Dec. 24, and Friday, Dec. 25, and whether they differ from a normal day.
@@ -127,12 +133,5 @@ The same filing says: "Our five largest Applebee's franchisees owned 57% of the 
 4. Check again on Dec. 24 in case the listing changes.
 
 Steps 2 to 4 are our advice, not an Applebee's rule.
-
-## What has Applebee's not announced for Christmas 2026?
-
-- Christmas Eve, Christmas Day and Dec. 26 hours.
-- Any holiday promotion or gift card offer: none was found as of Dec. 1.
-
-## Print the Applebee's Christmas 2026 checklist
 
 The one-page sheet lists both 2025 reports side by side, with space to write your restaurant's hours for Dec. 24, 25 and 26. For other chains, see [Christmas Eve and Christmas Day 2026 store hours](/news/christmas-eve-christmas-day-2026-store-hours/), [McDonald's Christmas Day hours](/news/mcdonalds-christmas-day-2026-open-hours/) and [Dunkin' Christmas Day hours](/news/dunkin-christmas-day-2026-open-hours/).
