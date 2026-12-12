@@ -34,3 +34,9 @@ Brief: `shop/briefs/calendar-2027-lane.md`, task in the starting message. Times 
 - Hand edits after the writers: wording about how a sheet is packed ("ships rolled"), a seller's self-description, a use claim no listing makes (gel pens), a claim that the 2027 printable covers months of 2028.
 - Open points seen in listings (on the pages as written, for the product lanes): 12957 sits in `vertical-wall-calendars` but its listing gives 22 x 17 in; 12975's feature heading says 12-Month while its title says January 2027 to June 2028; 12938 mentions "18 months of pages" in a 12-month listing; products 12951 and 12981 read as not enabled with no offer.
 - `category_guides.py` run after the three; live check at 390 px: 200, one H1, no overflow.
+
+## Stop (logged Dec. 12, 05:50)
+
+- The session's worker stopped after the push of 22:05 and came back at 05:48, past the 02:30 stop. No half-hour read of K1 and K2 ran in between and no further guide was started. Guides of task 4: 3 of at most 8.
+- Left, live with 15 or more products and no guide from this lane (read from `main` at 05:48): K1 `12-x-17-wall-calendars` (346, 23), `8-5-x-11-wall-calendars` (347, 20), `twin-wire-wall-calendars` (348, 18); K2 `blank-diy-calendars` (352, 16), `wall-calendars-with-stickers` (353, 20), `julian-date-calendars` (354, 29), `ruled-block-wall-calendars` (355, 15), `desk-calendars-with-to-do-lists` (356, 15). Routine 3 takes them as cells that went live in the last three days; check the registry for a guide that already holds a cell's query before writing a new one (as with large grid).
+- Not run: `article_check.py --sync` and `--orphans` (each new guide is linked from its category by `category_guides.py` and from `january-calendar` or `calendar-by-format`'s siblings; the two new cell guides have no inbound link from an older guide yet), and `relink.py` (the managing session's).
