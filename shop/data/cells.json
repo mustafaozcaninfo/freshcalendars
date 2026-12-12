@@ -1426,7 +1426,7 @@
   {
    "cat": "monthly-planners",
    "cid": 4,
-   "status": "open",
+   "status": "live",
    "want": 9,
    "min_price": 12,
    "per_brand": 3,
@@ -1438,13 +1438,15 @@
     "2027 monthly planner large",
     "2027 monthly calendar planner book"
    ],
-   "note": "Top-up of an existing category: no mkcat, no move. Stop at 60 live in the category. Copied from shop/data/push/P6.json. Supply scan of Dec. 11 (two queries, three pages): 14 pass.",
-   "added": "2026-12-11"
+   "note": "Top-up of an existing category: no mkcat, no move. Stop at 60 live in the category. Copied from shop/data/push/P6.json. Supply scan of Dec. 11 (two queries, three pages): 14 pass. | Dec. 12, 13:07 run: 32 new monthly-only planners live, sorted by fit: 12 here, 7 in two-year-monthly-planners (40), 6 in five-year-monthly-planners (42), 7 in 9-x-11-monthly-planners (38); 1 color copy rejected.",
+   "added": "2026-12-11",
+   "live": "2026-12-12",
+   "products": 48
   },
   {
    "cat": "27-inch-digital-calendars",
    "cid": 242,
-   "status": "open",
+   "status": "live",
    "from": "digital-wall-calendars",
    "want": 0,
    "move_max": 22,
@@ -1453,12 +1455,14 @@
    "must": "\\b27(\\.\\d)?\\s?-?(in|inch|\")",
    "queries": [],
    "added": "2026-12-12",
-   "note": "Moves only (no mkcat, no pick, no writers): about 22 live titles in digital-wall-calendars (145 live) name a 27 inch screen; 242 holds 37, so stop at 60 live there (move_max 22). Then category tops for both."
+   "note": "Moves only (no mkcat, no pick, no writers): about 22 live titles in digital-wall-calendars (145 live) name a 27 inch screen; 242 holds 37, so stop at 60 live there (move_max 22). Then category tops for both. | Dec. 12: 21 moved out of the parent; the category still reads 37 live because those pages were already listed in it.",
+   "live": "2026-12-12",
+   "products": 37
   },
   {
    "cat": "32-inch-digital-calendars",
    "cid": 243,
-   "status": "open",
+   "status": "live",
    "from": "digital-wall-calendars",
    "want": 0,
    "move_max": 30,
@@ -1467,12 +1471,14 @@
    "must": "\\b32(\\.\\d)?\\s?-?(in|inch|\")",
    "queries": [],
    "added": "2026-12-12",
-   "note": "Moves only: about 17 live titles in digital-wall-calendars name a 32 inch screen (beware 32GB: the pattern asks for in or inch); 243 holds 22."
+   "note": "Moves only: about 17 live titles in digital-wall-calendars name a 32 inch screen (beware 32GB: the pattern asks for in or inch); 243 holds 22. | Dec. 12: 16 moved out of the parent; still 22 live (already listed here).",
+   "live": "2026-12-12",
+   "products": 22
   },
   {
    "cat": "10-inch-digital-calendars",
    "cid": 239,
-   "status": "open",
+   "status": "live",
    "from": "digital-wall-calendars",
    "want": 0,
    "move_max": 24,
@@ -1481,7 +1487,69 @@
    "must": "\\b10(\\.1)?\\s?-?(in|inch|\")",
    "queries": [],
    "added": "2026-12-12",
-   "note": "Moves only: about 33 live titles in digital-wall-calendars name a 10.1 inch screen; 239 holds 35, so move_max 24 keeps it under 60. The rest wait for a second fact (no subscription)."
+   "note": "Moves only: about 33 live titles in digital-wall-calendars name a 10.1 inch screen; 239 holds 35, so move_max 24 keeps it under 60. The rest wait for a second fact (no subscription). | Dec. 12: 24 moved out of the parent; still 35 live (already listed here).",
+   "live": "2026-12-12",
+   "products": 35
+  },
+  {
+   "cat": "21-inch-digital-calendars",
+   "cid": 241,
+   "status": "live",
+   "from": "digital-wall-calendars",
+   "want": 0,
+   "move_max": 29,
+   "min_price": 40,
+   "belongs": "digital calendars with a 21 or 21.5 inch screen",
+   "must": "\\b21(\\.5)?\\s?-?(in|inch|\")",
+   "queries": [],
+   "added": "2026-12-12",
+   "note": "Moves only: about 23 live titles in digital-wall-calendars (79 live) name a 21 or 21.5 inch screen; 241 holds 31, so move_max 29 stops at 60. | Dec. 12: 23 moved out of the parent; 31 live (already listed here).",
+   "live": "2026-12-12",
+   "products": 31
+  },
+  {
+   "cat": "10-inch-digital-calendars",
+   "cid": 239,
+   "status": "live",
+   "from": "digital-wall-calendars",
+   "want": 0,
+   "move_max": 24,
+   "min_price": 40,
+   "belongs": "digital calendars with a 10 or 10.1 inch screen",
+   "must": "\\b10(\\.1)?\\s?-?(in|inch|\")",
+   "queries": [],
+   "added": "2026-12-12",
+   "note": "Moves only, second pass: the 13:07 run moved 24 (its cap) and 239 still reads 35 live, because the moved pages were already listed there; about 12 more titles in digital-wall-calendars name 10.1 inch. | Dec. 12: 11 moved out of the parent; 35 live.",
+   "live": "2026-12-12",
+   "products": 35
+  },
+  {
+   "cat": "hardcover-planners",
+   "cid": 364,
+   "status": "open",
+   "from": "weekly-planners",
+   "want": 0,
+   "move_max": 11,
+   "min_price": 12,
+   "belongs": "2027 planners with a hard cover",
+   "must": "hardcover|hard cover",
+   "queries": [],
+   "added": "2026-12-12",
+   "note": "Moves only: 11 live titles in weekly-planners (71 live) name a hardcover; 364 holds 28. Brings weekly-planners to 60."
+  },
+  {
+   "cat": "undated-planners",
+   "cid": 31,
+   "status": "open",
+   "from": "weekly-planners",
+   "want": 0,
+   "move_max": 14,
+   "min_price": 12,
+   "belongs": "planners with no printed dates",
+   "must": "undated",
+   "queries": [],
+   "added": "2026-12-12",
+   "note": "Moves only: 14 live titles in weekly-planners name undated; 31 holds 38."
   }
  ],
  "push": "Christmas push Dec. 8 to 25, 2026: four cells a day (shop/ROUTINES.md)",
