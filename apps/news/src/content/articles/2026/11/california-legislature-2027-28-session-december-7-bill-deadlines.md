@@ -1,6 +1,6 @@
 ---
 title: "California Legislature 2027-28 Session: Convenes Mon., Dec. 7"
-description: "California's Legislature reconvenes Jan. 4, 2027; bills must be introduced by Feb. 19. The full 2027 deadline table from the Senate calendar and a printable."
+description: "California's Legislature reconvenes Jan. 4, 2027; bills must be introduced by Feb. 19. Full 2027 deadline table from the Senate calendar and a printable."
 type: explainer
 publishedAt: "2026-11-10T13:18:00-05:00"
 updatedAt: "2026-12-12T15:30:00-05:00"
