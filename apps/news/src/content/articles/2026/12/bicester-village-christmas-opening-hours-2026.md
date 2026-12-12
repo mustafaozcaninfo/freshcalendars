@@ -85,7 +85,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [the-oracle-reading-christmas-opening-hours-2026, york-designer-outlet-christmas-opening-hours-2026, oxford-street-christmas-opening-hours-2026]
+related: [cheshire-oaks-christmas-opening-hours-2026, york-designer-outlet-christmas-opening-hours-2026, oxford-street-christmas-opening-hours-2026]
 downloads:
   - group: "Bicester Village Christmas Hours 2026 printables"
     title: "Bicester Village Christmas Hours 2026"
