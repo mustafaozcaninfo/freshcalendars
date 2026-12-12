@@ -64,7 +64,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable 2027 yearly calendar"
-related: [social-security-payment-schedule-november-2026-veterans-day-shift, veterans-day-2026-wednesday-november-11, social-security-cola-2027-3-6-percent-payment-dates]
+related: [social-security-payment-schedule-november-2026-veterans-day-shift, veterans-day-2026-wednesday-november-11, va-disability-rates-2027-chart-100-percent-4080]
 assets:
   overlay: true
   kicker: "VA disability pay · Fri., Oct. 30, 2026"
