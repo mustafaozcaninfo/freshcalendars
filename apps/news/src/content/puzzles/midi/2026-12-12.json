@@ -1,0 +1,394 @@
+{
+ "title": "Tangled Web",
+ "editor": "Ian Livengood",
+ "publicationDate": "2026-12-12",
+ "constructors": [
+  "Geoffrey Schorkopf"
+ ],
+ "width": 9,
+ "height": 9,
+ "cells": [
+  null,
+  null,
+  null,
+  "S",
+  "I",
+  "T",
+  "C",
+  "O",
+  "M",
+  null,
+  null,
+  "C",
+  "A",
+  "T",
+  "H",
+  "O",
+  "D",
+  "E",
+  null,
+  "M",
+  "A",
+  "L",
+  "A",
+  "Y",
+  "S",
+  "I",
+  "A",
+  "S",
+  "O",
+  "S",
+  null,
+  null,
+  null,
+  "M",
+  "U",
+  "D",
+  "I",
+  "N",
+  "T",
+  "E",
+  "R",
+  "C",
+  "O",
+  "M",
+  null,
+  "C",
+  "E",
+  "L",
+  "L",
+  "A",
+  "R",
+  null,
+  null,
+  null,
+  null,
+  "T",
+  "E",
+  "A",
+  "T",
+  "A",
+  "B",
+  "L",
+  "E",
+  null,
+  null,
+  "S",
+  "N",
+  "I",
+  "F",
+  "T",
+  "E",
+  "R",
+  null,
+  null,
+  null,
+  "D",
+  "O",
+  "T",
+  "C",
+  "O",
+  "M"
+ ],
+ "clues": [
+  {
+   "direction": "Across",
+   "label": "1",
+   "text": "\"Having trouble training your puppy? Check out the website ___!\"",
+   "cells": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "7",
+   "text": "Battery terminal",
+   "cells": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "8",
+   "text": "Kuala Lumpur's country",
+   "cells": [
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "9",
+   "text": "Message that (one hopes!) might be visible in plane sight?",
+   "cells": [
+    27,
+    28,
+    29
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "10",
+   "text": "Soggy wrestling surface",
+   "cells": [
+    33,
+    34,
+    35
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "11",
+   "text": "\"Can't find where to lay a body to rest? Check out the website ___!\"",
+   "cells": [
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "15",
+   "text": "Wine storage place",
+   "cells": [
+    45,
+    46,
+    47,
+    48,
+    49,
+    50
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "16",
+   "text": "Surface for plates of scones and cups of chai",
+   "cells": [
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "20",
+   "text": "Brandy glass",
+   "cells": [
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "21",
+   "text": "\"Ready to learn Morse code? Check out the website ___!\"",
+   "cells": [
+    75,
+    76,
+    77,
+    78,
+    79,
+    80
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "1",
+   "text": "Spanish seasoning that becomes its English translation when \"t\" is added to the end",
+   "cells": [
+    3,
+    12,
+    21
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "2",
+   "text": "\"Don't call ___ comeback!\"",
+   "cells": [
+    4,
+    13,
+    22
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "3",
+   "text": "\"Know ___ enemy\"",
+   "cells": [
+    5,
+    14,
+    23
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "4",
+   "text": "Carrie Bradshaw's signature cocktail on \"Sex and the City\"",
+   "cells": [
+    6,
+    15,
+    24,
+    33,
+    42
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "5",
+   "text": "Hatred",
+   "cells": [
+    7,
+    16,
+    25,
+    34,
+    43
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "6",
+   "text": "Fermented honey quaff",
+   "cells": [
+    8,
+    17,
+    26,
+    35
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "7",
+   "text": "Dwellings for some knights",
+   "cells": [
+    11,
+    20,
+    29,
+    38,
+    47,
+    56,
+    65
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "8",
+   "text": "Painter Claude",
+   "cells": [
+    19,
+    28,
+    37,
+    46,
+    55
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "9",
+   "text": "\"___ 'em! Woof! Woof! Woof!\" (Georgia Bulldogs chant)",
+   "cells": [
+    27,
+    36,
+    45
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "12",
+   "text": "Spiral-horned antelope",
+   "cells": [
+    39,
+    48,
+    57,
+    66,
+    75
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "13",
+   "text": "6:7 or 7:11",
+   "cells": [
+    40,
+    49,
+    58,
+    67,
+    76
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "14",
+   "text": "Cross-stitch or crossword construction",
+   "cells": [
+    41,
+    50,
+    59,
+    68,
+    77
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "17",
+   "text": "Popular cryptocurrency: Abbr.",
+   "cells": [
+    60,
+    69,
+    78
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "18",
+   "text": "Actor DiCaprio, familiarly",
+   "cells": [
+    61,
+    70,
+    79
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "19",
+   "text": "\"Uhh, I mean ...\"",
+   "cells": [
+    62,
+    71,
+    80
+   ]
+  }
+ ]
+}
