@@ -1,8 +1,9 @@
 ---
-title: "BVSD Calendar 2026-27: Off Nov. 23-27, Spring Break March 15-19"
-description: "Boulder Valley School District (BVSD) has no classes Nov. 23-27 and Dec. 21-Jan. 4; students return Jan. 5. Every day off with weekdays, plus a printable."
+title: "BVSD Calendar 2026-27: Printable PDF, Spring Break March 15-19"
+description: "Boulder Valley School District (BVSD) 2026-27 calendar as a printable PDF: winter break Dec. 21-Jan. 4, spring break March 15-19, last day May 20."
 type: explainer
 publishedAt: "2026-11-13T10:17:00-05:00"
+updatedAt: "2026-12-13T07:20:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["bvsd calendar 2026-27", "boulder valley school district winter break 2026", "bvsd spring break 2027", "bvsd thanksgiving break 2026"]
@@ -19,8 +20,8 @@ hero:
     author: "Eddyl"
     authorUrl: "https://commons.wikimedia.org/w/index.php?title=User:Eddyl&action=edit&redlink=1"
 summary:
-  - "The Boulder Valley School District (BVSD) calendar lists Thanksgiving break as Nov. 25-27, 2026, and a separate PDF adds conference exchange days Nov. 23-24, so students have no classes Monday to Friday, Nov. 23-27."
-  - "Winter break is Dec. 21-31 on the district's web page and Dec. 21 to Jan. 4 in the PDF; the second semester begins Tuesday, Jan. 5, 2027."
+  - "Winter break is Dec. 21-31 on the Boulder Valley School District (BVSD) web page and Dec. 21 to Jan. 4 in the PDF; the second semester begins Tuesday, Jan. 5, 2027."
+  - "Thanksgiving break was Nov. 23-27, 2026: the page lists Nov. 25-27 and the PDF adds conference exchange days Nov. 23-24."
   - "Spring break is Monday to Friday, March 15-19, 2027, and the last day for students is Thursday, May 20, 2027."
   - "Feb. 15-17, 2027 is a three-day stretch off: Presidents' Day, a conference exchange day and a teacher professional development day."
 faq:
@@ -42,7 +43,7 @@ sources:
   - title: "Academic Calendar 2026 - 2027 (PDF)"
     url: "https://resources.finalsite.net/images/v1768421420/bvsdorg/gegsgiqnkgzm7dirmlom/26-27ApprovedAcademicCalendarsxlsx-2026-2027.pdf"
     publisher: "Boulder Valley School District"
-    date: "2026-11-13"
+    date: "2026-12-13"
 internalLinks:
   - href: "/printable-school-calendar.html"
     label: "Printable school-year calendar 2026-27"
@@ -99,16 +100,16 @@ downloads:
 draft: false
 ---
 
-**The Boulder Valley School District (BVSD) has no classes Monday to Friday, Nov. 23-27, 2026, and from Monday, Dec. 21, 2026 to Monday, Jan. 4, 2027, and students return Tuesday, Jan. 5**, according to the district's calendar page and its Academic Calendar 2026 - 2027 PDF. Spring break is March 15-19, 2027, and the last day for students is Thursday, May 20, 2027.
+**Boulder Valley School District (BVSD) students are off from Monday, Dec. 21, 2026 to Monday, Jan. 4, 2027 and return Tuesday, Jan. 5**, according to the district's calendar page and its Academic Calendar 2026 - 2027 PDF. Thanksgiving break was Monday to Friday, Nov. 23-27, 2026. Spring break is March 15-19, 2027, and the last day for students is Thursday, May 20, 2027. Get the [BVSD calendar 2026-27 printable PDF](/news/downloads/bvsd-2026-27/boulder-valley-school-district-calendar-2026-27.pdf).
 
-The district's web page and its PDF label the breaks differently, so the table below merges them. Both were read Nov. 13, 2026. The page says the calendar is "created and approved by the Board of Education every two years" and prints no approval date. The PDF says the calendar is for kindergarten through 12th grade (K-12) only.
+The district's web page and its PDF label the breaks differently, so the table below merges them. The page was read Nov. 13, 2026 and the PDF again Dec. 13, 2026. The page says the calendar is "created and approved by the Board of Education every two years" and prints no approval date. The PDF says the calendar is for kindergarten through 12th grade (K-12) only.
 
 ## BVSD breaks in 2026-27
 
 | Break | District's dates | No classes for students | Back in class |
 |---|---|---|---|
 | Fall break | Oct. 12-13 (page) | Mon.-Tue., Oct. 12-13, 2026 (past) | Wed., Oct. 14 |
-| Thanksgiving | Nov. 25-27 (page), Nov. 23-27 (PDF) | Mon.-Fri., Nov. 23-27, 2026 | Mon., Nov. 30 |
+| Thanksgiving | Nov. 25-27 (page), Nov. 23-27 (PDF) | Mon.-Fri., Nov. 23-27, 2026 (past) | Mon., Nov. 30 |
 | Winter break | Dec. 21-31 (page), Dec. 21 - Jan. 4 (PDF) | Mon., Dec. 21, 2026 to Mon., Jan. 4, 2027 | Tue., Jan. 5, 2027 |
 | Spring break | March 15-19 (page) | Mon.-Fri., March 15-19, 2027 | Mon., March 22 |
 
