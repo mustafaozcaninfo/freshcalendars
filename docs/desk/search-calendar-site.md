@@ -2,6 +2,12 @@
 
 Written by the search desk (`s`) for pages outside `/news/` (printable calendars, `/when-is/`, holiday pages). They come from the generator (shared code), so the desk files no update item: each entry names the page, the query, the position and click rate, and the title, description or H1 template change it suggests. Newest first. The manager makes the change in `packages/generator` and strikes the entry.
 
+## 2026-12-13 (search desk, morning)
+
+- **Experiment file at 32** after 2 closed (Howard County and Netflix Christmas, both too small to judge) and 3 started (federal pay period, Anchorage, Applebee's, all done Dec. 12). Howard County's "Printable PDF" title is the second school page (after OCPS) whose impressions grew after a change (88 → 799) while the Nov. 22-24 changes lost theirs; two briefs today (BVSD, Boston) test the PDF-first snippet again without a retitle of the query words.
+- Gate PASS (90%, 64 of 71 sampled indexed; all 7 misses are noindex puzzle pages, and `/news/applebees-christmas-day-2026-open-hours/` is no longer in the not-indexed sample after its Dec. 12 update). Sitemaps 0 errors; Discover 0 for the ninth week. Manual actions and security issues need the owner's check.
+- Calendar site web 562 clicks and 82,091 impressions (Dec. 4-10) against 695 and 94,361 the week before (-19% clicks), still mixed with shop.freshcalendars.com product pages ("hello kitty advent calendar" 2,084 at 9.5, 2 clicks; BarkBox advent queries about 2,200 at 10-11, 2 clicks): the shop pages should get their own Search Console property or filter so the calendar-site numbers mean one site. "february 2027 calendar" → /articles/february-calendar 436 impressions at 6.6, 0 clicks: a 2027 month query landing on an undated article; the February 2027 template page should carry "February 2027 Calendar" in its title for the weeks before February (manager, generator template).
+
 ## 2026-12-12 (search desk, morning)
 
 - **Experiment file at 31** after 0 closed (no after window arrived; the Nov. 26-27 experiments are at 12-13 of 15 days and close on the reads of Dec. 13-14) and 2 started (DCPS description, week numbers UX, both done Dec. 11).

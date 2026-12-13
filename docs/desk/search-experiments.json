@@ -1,16 +1,6 @@
 {
   "experiments": [
     {
-      "slug": "howard-county-public-schools-calendar-2026-27-breaks",
-      "changedAt": "2026-11-26",
-      "what": "title: \"HCPSS Calendar 2026-27: Winter Break Dec. 24-Jan. 1, Last Day June 8\" → \"HCPSS Calendar 2026-27: Printable PDF, Winter Break Dec. 24-Jan. 1\"; description and lede name the printable PDF"
-    },
-    {
-      "slug": "netflix-christmas-movies-2026-release-dates-holiday-watch-list",
-      "changedAt": "2026-11-26",
-      "what": "title: \"Netflix Christmas Movies 2026: 32 Holiday Titles Dated Nov. 1-28\" → \"Netflix Christmas Movies 2026: Every Release Date, Nov. 1 to Dec. 2\"; description, lede and summary"
-    },
-    {
       "slug": "clark-county-school-district-calendar-2026-27-breaks",
       "changedAt": "2026-11-27",
       "what": "title: \"CCSD Calendar 2026-27: Veterans Day Nov. 11, Thanksgiving Nov. 25-27\" → \"Clark County CCSD Calendar 2026-27: Winter Break Dec. 21-Jan. 1\""
@@ -160,6 +150,21 @@
       "changedAt": "2026-12-11",
       "kind": "ux",
       "what": "\"What week is it today?\" rewritten for ISO weeks 51-53 and 2027 weeks 1-2, jump line to #what-week-is-it-today, #2027-week-numbers-by-month and #downloads, summary bullet and FAQ moved to weeks 51-53"
+    },
+    {
+      "slug": "federal-pay-period-calendar-2027-pay-dates-nfc-gsa-printable",
+      "changedAt": "2026-12-12",
+      "what": "title: \"Federal Pay Period Calendar 2027: 26 NFC Pay Dates, Jan. 7-Dec. 23\" → \"Federal Pay Period Calendar 2027 Printable: 26 Pay Dates, Holidays\"; hero alt"
+    },
+    {
+      "slug": "anchorage-school-district-calendar-2026-27",
+      "changedAt": "2026-12-12",
+      "what": "title: \"ASD Calendar 2026-27: Winter Break Dec. 21-31, Last Day May 28\" → \"ASD Calendar 2026-27 (Anchorage): Winter Break Dec. 21-31, Printable\"; description names Anchorage and the PDF"
+    },
+    {
+      "slug": "applebees-christmas-day-2026-open-hours",
+      "changedAt": "2026-12-12",
+      "what": "indexing brief, title unchanged: \"why hours differ\" cut to two sentences, \"how to check\" merged into the checklist, description dated Dec. 12 (crawled, not indexed)"
     }
   ]
 }
