@@ -3,6 +3,7 @@ title: "Federal Pay Period Calendar 2027 Printable: 26 Pay Dates, Holidays"
 description: "The 2027 federal pay calendar has 26 pay dates, every other Thursday from Jan. 7 to Dec. 23. Printable with pay periods, transfer dates and holidays."
 type: news
 publishedAt: "2026-10-27T11:58:00-04:00"
+updatedAt: "2026-12-13T11:40:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["2027 pay period calendar", "federal pay period calendar 2027", "nfc pay period calendar 2027", "gsa payroll calendar 2027", "2027 federal pay dates"]
@@ -88,7 +89,7 @@ sources:
   - title: "2027 payroll calendar | GSA"
     url: "https://www.gsa.gov/buy-through-us/purchasing-programs/shared-services/payroll-shared-services/payroll-calendars/2027-payroll-calendar"
     publisher: "U.S. General Services Administration"
-    date: "2026-09-21"
+    date: "2026-12-04"
   - title: "Leave Year Beginning and Ending Dates"
     url: "https://www.opm.gov/policy-data-oversight/pay-leave/leave-administration/fact-sheets/leave-year-beginning-and-ending-dates/"
     publisher: "U.S. Office of Personnel Management"
@@ -185,7 +186,7 @@ NFC has two months with three pay dates, April and September. GSA's calendar has
 
 ## Why NFC and GSA pay period numbers differ
 
-GSA publishes its own 2027 payroll calendar, last updated Sept. 21, 2026, and its pay period numbers run one ahead of NFC's. GSA labels the period ending Jan. 9 "Pay Period 1" (also the end of its 2026 leave year) and the period ending Jan. 23 "Pay Period 2", which is NFC's PP01 (Jan. 10-23). GSA's "Pay Period 26 end, Q4 end" is Dec. 25, and it lists "2028 Pay Period 1 end" as Jan. 8, 2028.
+GSA publishes its own 2027 payroll calendar, last updated Dec. 4, 2026, and its pay period numbers run one ahead of NFC's. GSA labels the period ending Jan. 9 "Pay Period 1" (also the end of its 2026 leave year) and the period ending Jan. 23 "Pay Period 2", which is NFC's PP01 (Jan. 10-23). GSA's "Pay Period 26 end, Q4 end" is Dec. 25, and it lists "2028 Pay Period 1 end" as Jan. 8, 2028.
 
 | 2027 pay period ends | NFC number | GSA number |
 |---|---|---|
