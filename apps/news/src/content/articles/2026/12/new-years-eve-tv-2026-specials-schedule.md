@@ -27,10 +27,10 @@ assets:
         - { start: "2026-12-31T18:00-05:00", title: "Times Square Alliance free live webcast begins", detail: "Online, ball drop at midnight", src: 6, airing: live, quote: ["Both free live webcasts begin at 6:00pm on December 31"] }
         - { start: "2026-12-31T20:00-05:00", title: "Dick Clark's New Year's Rockin' Eve with Ryan Seacrest 2027 (to 4 a.m. ET)", channel: "ABC", stream: "Disney+", airing: delayed, src: 1, quote: ["Thursday, Dec. 31, Beginning at 8/7c on ABC and Disney+"] }
         - { start: "2026-12-31T20:00-05:00", title: "NBC100: The Countdown (to 10 p.m.)", channel: "NBC", airing: eastern, src: 3, quote: ["Thursday, Dec. 31, 8-10 p.m."] }
-        - { start: "2026-12-31T20:00-05:00", title: "New Year's Eve Live: Nashville's Big Bash, part 1 (to 10 p.m.)", channel: "CBS", stream: "Paramount+", airing: eastern, src: 10, quote: ["(8:00-10:00 PM, ET/PT; 10:30 PM-1:05 AM, ET/PT) on the CBS Television Network"] }
+        - { start: "2026-12-31T20:00-05:00", title: "New Year's Eve Live: Nashville's Big Bash, early show (to 10 p.m.)", channel: "CBS", stream: "Paramount+", airing: eastern, src: 10, quote: ["Thursday, Dec. 31 on CBS", "(8:00-10:00 PM, ET/PT; 10:30 PM-1:05 AM, ET/PT) on the CBS Television Network"] }
         - { start: "2026-12-31T20:00-05:00", title: "Bienvenido 2027 (to 1:30 a.m. ET)", channel: "Telemundo", airing: delayed, src: 5, quote: ["Dec. 31", "a partir de las 8pm/7c"] }
         - { start: "2026-12-31T22:30-05:00", title: "A Toast to 2026! (to 12:30 a.m.)", channel: "NBC", airing: eastern, src: 3, quote: ["Thursday, Dec. 31, 10:30 p.m.-12:30 a.m."] }
-        - { start: "2026-12-31T22:30-05:00", title: "New Year's Eve Live: Nashville's Big Bash, part 2 (to 1:05 a.m.)", channel: "CBS", stream: "Paramount+", airing: eastern, src: 10, quote: ["(8:00-10:00 PM, ET/PT; 10:30 PM-1:05 AM, ET/PT) on the CBS Television Network"] }
+        - { start: "2026-12-31T22:30-05:00", title: "New Year's Eve Live: Nashville's Big Bash, late show (to 1:05 a.m.)", channel: "CBS", stream: "Paramount+", airing: eastern, src: 10, quote: ["Thursday, Dec. 31 on CBS", "(8:00-10:00 PM, ET/PT; 10:30 PM-1:05 AM, ET/PT) on the CBS Television Network"] }
       unconfirmed:
         - { label: "CNN and Fox News 2026 programming", why: "Neither network had announced it as of Dec. 13, 2026" }
         - { label: "Univision, PBS and FOX broadcast", why: "No official announcement found as of Dec. 13, 2026" }

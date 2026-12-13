@@ -118,7 +118,7 @@ We worked out every zone except Eastern from the 8:15 p.m. ET kickoff. NFL.com s
 
 ## What channel and local station carry Steelers at Jaguars?
 
-ESPN carries the game nationally, per NFL.com and both teams. The Steelers say it is also carried by a local station in the Pittsburgh market. The Jaguars say fans can watch on ESPN or locally on CBS47. We found no simulcast on any official page, so we name none.
+ESPN has it. That is the national channel, per NFL.com and both teams. The Steelers say it is also carried by a local station in the Pittsburgh market. The Jaguars say fans can watch on ESPN or locally on CBS47. We found no simulcast on any official page, so we name none.
 
 The Jaguars add that all of their games stream on NFL+, on a mobile device or tablet only. The Steelers say NFL+ Premium lets fans watch on a phone or tablet.
 
@@ -128,7 +128,7 @@ The Jaguars list Joe Buck as play-by-play announcer, Troy Aikman as analyst and 
 
 ## What are the records going into Week 14?
 
-Both teams are 8-4, according to the Jaguars' game page. This is a Week 14 matchup at Jacksonville's home field.
+Both teams are 8-4, according to the Jaguars' game page, which calls this a home game in a Monday Night Football matchup in Week 14. Jacksonville hosts.
 
 ## Which Monday night games are left in 2026?
 
@@ -144,4 +144,4 @@ Several Week 16 games are flexible, with dates and times to be set: Buccaneers a
 
 ## Is there a printable Steelers at Jaguars watch guide?
 
-Yes. The one-page guide shows the 8:15 p.m. ET kickoff on ESPN in Eastern, Central, Mountain and Pacific time, with a line for your pick. Pin it next to the [December 2026 printable calendar](/december-calendars.html), or look ahead with the [January 2027 printable calendar](/january-calendars.html).
+Yes. It is free. The one-page guide shows the 8:15 p.m. ET kickoff on ESPN in Eastern, Central, Mountain and Pacific time, with a line for your pick. Pin it next to the [December 2026 printable calendar](/december-calendars.html), or look ahead with the [January 2027 printable calendar](/january-calendars.html).
