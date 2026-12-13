@@ -153,7 +153,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [naia-football-championship-2026-december-19-fort-worth, celebration-bowl-2026-december-12-time-tv-meac-swac, ncaa-division-ii-football-championship-2026-december-19-mckinney]
+related: [college-football-playoff-quarterfinals-2026-27-fiesta-cotton-peach-rose, naia-football-championship-2026-december-19-fort-worth, celebration-bowl-2026-december-12-time-tv-meac-swac]
 draft: false
 ---
 

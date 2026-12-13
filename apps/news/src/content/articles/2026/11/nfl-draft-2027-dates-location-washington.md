@@ -113,7 +113,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/may-calendars.html"
     label: "May 2027 printable calendar"
-related: [super-bowl-lxi-2027-date-sofi-stadium-channel-halftime, nfl-playoff-schedule-2027-wild-card-divisional-championship-super-bowl-lxi, printable-nfl-schedule-2026-2027-pdf]
+related: [super-bowl-lxi-2027-date-sofi-stadium-channel-halftime, nfl-playoff-schedule-2027-wild-card-divisional-championship-super-bowl-lxi, senior-bowl-2027-date-kickoff-time-shrine-bowl]
 downloads:
   - group: "NFL Draft 2027 printables"
     title: "NFL Draft 2027: Road to Round 1, Jan. 6 to May 1"
