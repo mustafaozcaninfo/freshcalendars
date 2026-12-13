@@ -77,7 +77,7 @@ internalLinks:
     label: "When is Christmas Eve?"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [kings-christmas-message-2026-time-uk-us-canada-australia, messiah-2026-sing-alongs-performances, westminster-abbey-st-pauls-christmas-services-2026-times-tickets]
+related: [kings-christmas-message-2026-time-uk-us-canada-australia, royal-institution-christmas-lectures-2026-bbc-four-time-jim-al-khalili, westminster-abbey-st-pauls-christmas-services-2026-times-tickets]
 draft: false
 assets:
   overlay: true
