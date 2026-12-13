@@ -73,7 +73,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [fast-food-open-on-christmas-day-2026, cyber-monday-2026-food-deals-chipotle-red-robin-baskin-robbins, el-pollo-loco-twelve-days-of-pollo-2026]
+related: [fast-food-open-on-christmas-day-2026, potbelly-bogo-december-14-18-2026, el-pollo-loco-twelve-days-of-pollo-2026]
 downloads:
   - group: "Church's Texas Chicken Holiday Deals 2026 printables"
     title: "Church's Texas Chicken Holiday Deals 2026"
