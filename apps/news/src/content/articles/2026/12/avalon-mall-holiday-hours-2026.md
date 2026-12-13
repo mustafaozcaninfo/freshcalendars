@@ -105,7 +105,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [whats-open-christmas-boxing-day-2026-canada-by-province, hillcrest-mall-holiday-hours-2026, metropolis-at-metrotown-holiday-hours-2026]
+related: [whats-open-christmas-boxing-day-2026-canada-by-province, hillcrest-mall-holiday-hours-2026, mic-mac-mall-holiday-hours-2026]
 downloads:
   - group: "Avalon Mall Holiday Hours 2026 printables"
     title: "Avalon Mall Holiday Hours 2026: Dec. 17 to Jan. 1"

@@ -109,7 +109,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [square-one-holiday-hours-2026, scarborough-town-centre-holiday-hours-2026, whats-open-christmas-boxing-day-2026-canada-by-province]
+related: [square-one-holiday-hours-2026, upper-canada-mall-holiday-hours-2026, whats-open-christmas-boxing-day-2026-canada-by-province]
 downloads:
   - group: "Bramalea City Centre Holiday Hours 2026 printables"
     title: "Bramalea City Centre Holiday Hours 2026: Dec. 20 to Jan. 3"
