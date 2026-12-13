@@ -13261,5 +13261,202 @@
    "5419": 149.99,
    "9670": 349.99
   }
+ },
+ {
+  "slug": "vod-vs-mseeker-digital-calendar",
+  "id": 286,
+  "title": "VOD vs MSEEKER Digital Calendar: Sync, Resolution, Price per Inch",
+  "type": "versus",
+  "primary_query": "vod vs mseeker digital calendar",
+  "cluster": "vod-vs-mseeker",
+  "products": [
+   9981,
+   10087,
+   11360
+  ],
+  "h2": [
+   "Quick picker: which listing fits your need",
+   "How the two listings were compared",
+   "Spec table: VOD 15.6 in beside MSEEKER 16 in",
+   "Price: the gap and what it comes to per inch",
+   "Subscription wording in each listing",
+   "Calendar sync: which services each names",
+   "Screen, resolution and Wi-Fi details",
+   "Where the two listings match",
+   "VOD 15.6 in: what the listing states",
+   "MSEEKER 16 in: what the listing states",
+   "A third option: HOOCEN 15.6 in in white",
+   "Does the VOD digital calendar need a subscription?",
+   "Is VOD or MSEEKER cheaper per inch of screen?",
+   "Which digital calendar syncs with Cozi and Yahoo?",
+   "What is the difference between a 15.6 inch and a 16 inch digital calendar?",
+   "Can a digital calendar go on the fridge?",
+   "Is a paper weekly page enough while you decide?"
+  ],
+  "related": [
+   "15-inch-digital-calendars-no-subscription",
+   "skylight-calendar-vs-dragon-touch",
+   "digital-chore-chart-calendars-under-150"
+  ],
+  "image": "https://images.pexels.com/photos/19797336/pexels-photo-19797336.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "published_at": "2026-12-13T09:28:02.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-13",
+  "refresh_by": "2027-01-10",
+  "prices": {
+   "9981": 159.99,
+   "10087": 139.99,
+   "11360": 169.99
+  }
+ },
+ {
+  "slug": "traceform-a5-weekly-planner-review",
+  "id": 287,
+  "title": "Traceform Weekly Planner Review: Score 4.4, 100 gsm Paper, A5",
+  "type": "review",
+  "primary_query": "traceform weekly planner review",
+  "cluster": "traceform-a5-weekly-planner-review",
+  "products": [
+   196,
+   1789,
+   11567
+  ],
+  "h2": [
+   "Quick picker: Traceform or an alternative",
+   "How this review was built",
+   "Traceform A5 against BEZEND and Taja in numbers",
+   "What the Traceform listing states",
+   "What the 4.4 out of 5 rests on",
+   "The A5 size, and what it means for page space",
+   "Cost per month against the two alternatives",
+   "Alternatives for buyers the Traceform does not suit",
+   "Is the Traceform A5 weekly planner worth buying?",
+   "What size is the Traceform planner in inches?",
+   "Is 100 gsm paper thick enough for a planner?",
+   "Does the Traceform planner lay flat?",
+   "Does the Traceform planner have month tabs or an hourly layout?"
+  ],
+  "related": [
+   "best-a5-planners",
+   "best-weekly-planners",
+   "daily-vs-weekly-planner"
+  ],
+  "image": "https://images.unsplash.com/photo-1506784983877-45594efa4cbe?ixid=M3w5NTExMTl8MHwxfHNlYXJjaHwxfHx3ZWVrbHklMjBwbGFubmVyJTIwbm90ZWJvb2t8ZW58MXwwfHx8MTc5NzE1NDEwMHww&ixlib=rb-4.1.0&w=2400&fit=max&q=85&fm=jpg",
+  "published_at": "2026-12-13T09:28:18.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-13",
+  "refresh_by": "2027-01-10",
+  "prices": {
+   "196": 12.99,
+   "1789": 11.99,
+   "11567": 17.99
+  }
+ },
+ {
+  "slug": "9-x-11-monthly-planners-under-15",
+  "id": 288,
+  "title": "9 x 11 Monthly Planners Under $15: Cost per Month for 10",
+  "type": "price",
+  "primary_query": "9 x 11 monthly planners under $15",
+  "cluster": "9-x-11-monthly-planners-under-15",
+  "products": [
+   234,
+   794,
+   10221,
+   10559,
+   13540,
+   13541,
+   13542,
+   13543,
+   13545,
+   13549
+  ],
+  "h2": [
+   "Which 9 x 11 planner fits which need",
+   "How the ten were chosen, and what was left out",
+   "Ten planners by price, with the cost of each month",
+   "The ten listings, one by one",
+   "Is a 9 x 11 planner larger than a sheet of Letter paper?",
+   "Which of the ten list the size of the daily blocks?",
+   "What do the listings say about covers and binding?",
+   "Why do two listings say 18 months for a January to December book?",
+   "Can I start a 2027 monthly planner before January 1?"
+  ],
+  "related": [
+   "best-monthly-planners",
+   "planners-under-15",
+   "two-year-monthly-planners-under-10"
+  ],
+  "image": "https://images.unsplash.com/photo-1632772998001-cc9bf6f7c852?ixid=M3w5NTExMTl8MHwxfHNlYXJjaHwxfHxtb250aGx5JTIwcGxhbm5lciUyMGRlc2t8ZW58MXwwfHx8MTc5NzE1NDI1Nnww&ixlib=rb-4.1.0&w=2400&fit=max&q=85&fm=jpg",
+  "published_at": "2026-12-13T09:30:54.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-13",
+  "refresh_by": "2027-01-10",
+  "prices": {
+   "234": 12.99,
+   "794": 14.99,
+   "10221": 12.99,
+   "10559": 9.97,
+   "13540": 13.99,
+   "13541": 12.99,
+   "13542": 12.99,
+   "13543": 12.99,
+   "13545": 14.99,
+   "13549": 14.89
+  }
+ },
+ {
+  "slug": "15-month-planners-under-20",
+  "id": 289,
+  "title": "15 Month Planners Under $20: 8 Books Covering 13 to 15 Months",
+  "type": "price",
+  "primary_query": "15 month planners under $20",
+  "cluster": "15-month-planners-under-20",
+  "products": [
+   901,
+   2880,
+   3013,
+   3050,
+   13487,
+   13488,
+   13491,
+   13493
+  ],
+  "h2": [
+   "Pick by what you need from the extra months",
+   "What the shop's 15 month category holds",
+   "Eight planners by price and cost per month",
+   "The eight listings, one at a time",
+   "Why do some of these planners cover only 13 or 14 months?",
+   "How many months of a 15 month planner are left in mid-December 2026?",
+   "Is a January to March planner a better buy than one that starts in October?",
+   "Should I pick weekly and monthly pages or monthly only?",
+   "Which of the eight list a pen loop?",
+   "What does the AT-A-GLANCE guarantee cover?"
+  ],
+  "related": [
+   "at-a-glance-vs-blue-sky-planners",
+   "academic-planner-vs-calendar-year-planner",
+   "best-monthly-planners"
+  ],
+  "image": "https://images.pexels.com/photos/1059381/pexels-photo-1059381.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "published_at": "2026-12-13T09:31:25.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-13",
+  "refresh_by": "2027-01-10",
+  "prices": {
+   "901": 17.17,
+   "2880": 19.95,
+   "3013": 19.99,
+   "3050": 19.37,
+   "13487": 19.99,
+   "13488": 16.95,
+   "13491": 19.99,
+   "13493": 16.5
+  }
  }
 ]

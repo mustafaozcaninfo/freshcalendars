@@ -3,6 +3,7 @@ title: "CPP Payment Dates January 2027: Jan. 27 and Feb. 24"
 description: "Canada Pension Plan (CPP) pays Jan. 27 and Feb. 24, 2027, per Service Canada. One table lists every federal and provincial date, plus a printable."
 type: news
 publishedAt: "2026-11-22T19:35:00-05:00"
+updatedAt: "2026-12-13T01:19:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["CPP payment dates January 2027", "CCB payment date January 2027", "OAS payment dates 2027", "Canada benefit payment dates 2027"]
@@ -27,13 +28,15 @@ assets:
       - ["Thu., Jan. 21", "Canada Disability Benefit"]
       - ["Mon., Jan. 25", "Newfoundland and Labrador disability benefit"]
       - ["Wed., Jan. 27", "CPP, OAS and GIS"]
+      - ["Thu., Jan. 28", "Veterans disability pension"]
       - ["Wed., Feb. 10", "Ontario Trillium Benefit"]
       - ["Thu., Feb. 18", "Canada Disability Benefit"]
       - ["Fri., Feb. 19", "Canada Child Benefit"]
       - ["Wed., Feb. 24", "CPP, OAS and GIS"]
       - ["Thu., Feb. 25", "Newfoundland and Labrador disability benefit"]
+      - ["Thu., Feb. 25", "Veterans disability pension"]
       - ["Fri., Feb. 26", "Alberta child and family benefit"]
-    note: "Source: Service Canada, Benefits payment dates calendar (page details Nov. 12, 2026). No Veterans disability pension or British Columbia date is listed for 2027."
+    note: "Source: Service Canada, Benefits payment dates calendar (page details Dec. 11, 2026). No British Columbia date is listed for 2027."
     description: "One-page printable calendar of Canada's federal and provincial benefit payment dates for January and February 2027: CPP, OAS, GIS, CCB and the Canada Disability Benefit."
     alt: "Printable two-month calendar of Canada benefit payment dates for January and February 2027 with numbered markers and a legend"
 hero:
@@ -56,7 +59,7 @@ faq:
   - q: "When is the CCB payment in January 2027?"
     a: "The Canada Child Benefit is listed for Wednesday, Jan. 20, 2027. The February date is Friday, Feb. 19."
   - q: "Will OAS go up in January 2027?"
-    a: "Service Canada has not announced OAS amounts for January to March 2027. The last posted amounts are for October to December 2026: up to $762.50 a month at ages 65 to 74 and up to $838.75 at 75 and older."
+    a: "Yes. Service Canada says OAS benefits rise 0.4% for the January to March 2027 quarter, based on the Consumer Price Index (CPI), and 3.1% over the past year. The dollar amounts are not yet posted; the last posted amounts are for October to December 2026: up to $762.50 a month at ages 65 to 74 and up to $838.75 at 75 and older."
   - q: "Is there a February 2027 payment for the Canada Groceries and Essentials Benefit?"
     a: "The Service Canada calendar lists no February 2027 payment. The Canada Revenue Agency (CRA) says payments come 4 times in a year, and the calendar lists Jan. 5, 2027."
   - q: "What is the 2027 CPP maximum monthly pension?"
@@ -65,7 +68,7 @@ sources:
   - title: "Benefits payment dates"
     url: "https://www.canada.ca/en/services/benefits/calendar.html"
     publisher: "Service Canada, Government of Canada"
-    date: "2026-11-12"
+    date: "2026-12-11"
   - title: "Payment dates for CRA administered benefits and credits"
     url: "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html"
     publisher: "Canada Revenue Agency"
@@ -81,6 +84,7 @@ sources:
   - title: "Old Age Security payment amounts"
     url: "https://www.canada.ca/en/services/benefits/publicpensions/cpp/old-age-security/payments.html"
     publisher: "Service Canada, Government of Canada"
+    date: "2026-11-23"
   - title: "CPP payment amounts"
     url: "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html"
     publisher: "Service Canada, Government of Canada"
@@ -110,7 +114,7 @@ draft: false
 
 **The Canada Pension Plan (CPP) pays on Wednesday, Jan. 27 and Wednesday, Feb. 24, 2027**, according to the Service Canada benefits payment calendar. Old Age Security (OAS), the Guaranteed Income Supplement (GIS), the Allowance and the Allowance for the Survivor use the same two dates. The table below sets every federal and provincial date for January and February next to the date the Canada Revenue Agency (CRA) listed a year earlier.
 
-<p class="callout"><b>Read Nov. 22, 2026.</b> The Service Canada calendar page was last changed Nov. 12, 2026. The CRA payment-dates page, last changed Oct. 14, 2026, has no 2027 rows yet, so the 2026 column comes from its January and February 2026 rows.</p>
+<p class="callout"><b>Read Dec. 13, 2026.</b> The Service Canada calendar page was last changed Dec. 11, 2026. The CRA payment-dates page, last changed Oct. 14, 2026, has no 2027 rows yet, so the 2026 column comes from its January and February 2026 rows.</p>
 
 ## Which benefits pay in January and February 2027?
 
@@ -123,11 +127,13 @@ draft: false
 | Jan. 21 | Thursday | Canada Disability Benefit (CDB) | Not on the CRA page |
 | Jan. 25 | Monday | Newfoundland and Labrador Disability Benefit (NLDB) | Not on the CRA page |
 | Jan. 27 | Wednesday | CPP, OAS, GIS, Allowance, Allowance for the Survivor | Not on the CRA page |
+| Jan. 28 | Thursday | Veterans disability pension | Not on the CRA page |
 | Feb. 10 | Wednesday | Ontario Trillium Benefit (OTB) | Feb. 10, 2026 (Tuesday) |
 | Feb. 18 | Thursday | Canada Disability Benefit (CDB) | Not on the CRA page |
 | Feb. 19 | Friday | Canada Child Benefit (CCB) | Feb. 20, 2026 (Friday) |
 | Feb. 24 | Wednesday | CPP, OAS, GIS, Allowance, Allowance for the Survivor | Not on the CRA page |
 | Feb. 25 | Thursday | Newfoundland and Labrador Disability Benefit (NLDB) | Not on the CRA page |
+| Feb. 25 | Thursday | Veterans disability pension | Not on the CRA page |
 | Feb. 26 | Friday | Alberta Child and Family Benefit (ACFB) | Feb. 27, 2026 (Friday) |
 
 The weekdays were computed from the dates on the Service Canada calendar. Print the one-page sheet in the downloads box to mark each date, or use the [January 2027 printable calendar](/january-calendars.html) and the [February 2027 printable calendar](/february-calendars.html).
@@ -143,12 +149,11 @@ The calendar lists the Canada Child Benefit on Wednesday, Jan. 20 and Friday, Fe
 | Canada Groceries and Essentials Benefit (CGEB) | Jan. 5, 2027 only. The CRA calls it the Canada Groceries and Essentials Benefit (formerly the GST/HST credit) and says you receive payments 4 times in a year. No April, July or October 2027 date is confirmed here. |
 | Advanced Canada workers benefit | Jan. 12, 2027 only; no February entry. |
 | Alberta Child and Family Benefit | Feb. 26, 2027 only; no January entry. |
-| Veterans disability pension | No 2027 row on the calendar. |
 | British Columbia | No 2027 row on the calendar. |
 
 ## How much will OAS and CPP pay in 2027?
 
-OAS amounts for January to March 2027 are not yet announced. The last posted amounts are for October to December 2026.
+Service Canada says Old Age Security benefits will increase by 0.4% for the January to March 2027 quarter, based on changes in the Consumer Price Index (CPI), for an increase of 3.1% over the past year from January 2026 to January 2027. The dollar amounts for the quarter are not yet posted; the last posted amounts are for October to December 2026.
 
 | Benefit | Last posted amount |
 |---|---|
