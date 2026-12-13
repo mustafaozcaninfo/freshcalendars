@@ -1714,12 +1714,12 @@
    },
    "cid": 371,
    "live": "2026-12-13",
-   "products": 38,
-   "note": "Dec. 13, 21:07 run: 39 imported (1 acrylic board taken out at the pick), 38 live, 1 rejected (copy)."
+   "products": 53,
+   "note": "Dec. 13, 21:07 run: 39 imported (1 acrylic board taken out at the pick), 38 live, 1 rejected (copy); 15 glass boards of 72 in and wider picked for large-magnetic-whiteboards were placed here in the same run. 53 live: a top-up would pass 60, split by size first."
   },
   {
    "cat": "large-magnetic-whiteboards",
-   "status": "open",
+   "status": "live",
    "test": "wave-5",
    "want": 40,
    "min_price": 80,
@@ -1738,11 +1738,15 @@
     "parent_id": 365,
     "subtitle": "Large magnetic whiteboards compared by size, wall or rolling stand, frame and surface from each listing.",
     "meta_title": "Large Magnetic Whiteboards, 6 ft and Wider"
-   }
+   },
+   "cid": 372,
+   "live": "2026-12-13",
+   "products": 23,
+   "note": "Dec. 13, 21:07 run: 40 picked, 1 taken out (40 x 24 in), 16 glass boards sent to glass-whiteboards, 24 imported here, 23 live (1 moved in from glass by the writer, 1 rejected: 48 in wide, 1 glass-tagged board was not glass)."
   },
   {
    "cat": "micro-cut-paper-shredders",
-   "status": "open",
+   "status": "live",
    "test": "wave-5",
    "want": 40,
    "min_price": 80,
@@ -1761,7 +1765,11 @@
     "parent_id": 335,
     "subtitle": "Micro-cut shredders compared by sheets per pass, security level, run time and bin size from each listing.",
     "meta_title": "Micro-Cut Paper Shredders"
-   }
+   },
+   "cid": 373,
+   "live": "2026-12-13",
+   "products": 21,
+   "note": "Dec. 13, 21:07 run: the pick kept 21 of 103 (34 over the brand cap of 3, 15 off limits: the filter reads \"blade\"), 21 live, 0 rejected."
   },
   {
    "cat": "thermal-label-printers",
