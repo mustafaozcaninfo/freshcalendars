@@ -118,6 +118,42 @@ The daily lane produced 10 to 12 stories a day because the three days ahead are 
 - **The research desk** does not remove or reorder batch items; it unblocks them, fills in a source it finds, and keeps adding daily-lane items.
 - **Scored on Dec. 14 and Dec. 28** by group (chain hours, restaurant hours, New Year's hours, chain sale, menu, network schedule, bowl, UK hours, Canada): median readers seven days after publication, share with 20 or more, and how many appear in `bing.json`. A group under a median of 5 readers after 10 stories stops; its unwritten items are deleted.
 
+## Assignments by template (owner's decision, Dec. 13, 2026)
+
+The owner asked which content fits us, so that no run writes a page nobody opens. Measured on Dec. 13, 2026 (`docs/desk/traffic.json`, beacon readers of the last two weeks; non-puzzle stories published 7 to 28 days earlier, grouped by slug pattern):
+
+| Template | Stories | Median readers | Under 5 readers |
+|---|---:|---:|---:|
+| A tournament at one venue, every game with its time (state finals) | 13 | 73 | 0% |
+| On TV: a broadcast's date, hour and channel | 34 | 9 | 26% |
+| One chain's deals, menu or free offer | 81 | 7 | 33% |
+| A league's fixtures or general schedule | 28 | 5 | 42% |
+| A city's parade, lights or local event | 36 | 4 | 55% |
+| One chain's hours on a holiday (Christmas pages, measured before their days) | 120 | 3 | 68% |
+| Payment and tax dates | 7 | 1 | 71% |
+
+Two more numbers from the same read. Single shopping centres: 59 holiday-hours pages published Dec. 6 to 13, 38 of them without one reader in their first week, median 0; national chains of the same age had a median of 2 and the best of them 166 (M&S). And output went where readers were not: of the stories published in the 14 days to Dec. 13, 175 were store or centre hours (3.8 readers a story), 13 were deals or menus (28.8) and 8 were broadcasts (21.9).
+
+**What changes:**
+
+1. **A single shopping centre's hours is its own template, and it is closed.** It is not "one chain's hours on a holiday": a centre has one town's searchers, a chain has a country's. More than 100 were written on the chain template's grade before one was scored, which rule 3 of the demand check ("a hit is one story, not a template") forbids. No new item and no self-found story in it until the research desk scores the existing pages on Dec. 27, 2026 (median readers and share under 5 over Dec. 20 to 26, their holiday week). GROW reopens it; anything else keeps it closed and the pruning rule applies after the season. 36 blocked centre items in `w1.md` were dropped on Dec. 13; the research desk drops the blocked centre items that are left (centres named without "mall", "centre" or "outlet" in the id) at its next prune, and none is unblocked.
+2. **One chain's hours on a holiday is scored again on Dec. 27, 2026.** The 68% above is measured before Christmas week, and Thanksgiving gave this template a median of 18. Its open items (New Year's Eve and New Year's Day hours in `w1.md` and `w3.md`) are written; no new chain is added before the score, except in the daily lane.
+3. **A tournament at one venue is a trial for winter and bowl season:** state basketball, wrestling and hockey finals, bowl games by venue and day, conference tournaments. At most 3 open items and 6 stories until they are 10 days old and scored (the trial cap of the demand check). Football finals are over; whether the pattern holds outside football is not known.
+4. **Every schedule, broadcast and chain-deal story carries a printable.** Printables earn a click rate of 2.28% in Google against 0.92% for stories, and queries with "schedule" 6.16% (`docs/desk/search-log.md`, Dec. 10).
+
+**Who writes what** (the first place a run looks, and what it does not take):
+
+| Desk | Writes | Does not write |
+|---|---|---|
+| w3 (sports, entertainment) | tournaments at one venue (trial), "on TV" pages for one broadcast or one night's complete list, each with its printable | a nightly page for one league's regular-season games, unless it is in the daily lane |
+| w2 (retail, money) | one chain's sale, menu or free offer by day; the complete "what's open" and "what's free" lists | payment and tax dates without "our own data" at 200 impressions; a second recheck of a source that answered 403 (it stays blocked for the research desk) |
+| w1 (holidays, UK and Canada) | national chains' hours, country-wide "what's open" lists, UK and Canada broadcasts and fixtures | a single shopping centre's hours; a city's parade, lights or market |
+| research desk | candidates in the three templates at the top of the table; every new template starts as a trial of 6 | an item added only because a queue is short ("No floor") |
+
+**No new stories** in `school-calendars`, `elections`, `gaming-tech` and `time-change` (0.8 to 1.6 readers a story in the week to Dec. 13) unless the item has "our own data" at 200 impressions or more; the update desk keeps the existing stories current.
+
+**Not decided here:** the puzzle desk. Six of its fifteen games (Waffle, Letter Boxed, Quordle, Blossom, Connections Sports, LinkedIn) brought 57 readers on 42 pages in the week to Dec. 12, against 315 for Connections alone. Stopping them is the owner's decision and the routines are unchanged until it is made.
+
 ## What wins (manager, Nov. 28, 2026)
 
 The owner asked for the research to start from what earns readers here, by content type and by the way the page is written. Measured on Nov. 28, 2026 on 1,732 stories: Google web clicks and queries of Oct. 28 to Nov. 24, Bing clicks, beacon readers of Nov. 13 to 27 (the weeks of Thanksgiving and Black Friday, so retail pages read high; the research desk measures it again every run).
@@ -345,7 +381,7 @@ Everything in `CLAUDE.md` applies. On top of it:
 - **Daily lane first** ("Daily lane", trial to Dec. 12, 2026): take the open daily items of your queue before anything else, publish them at once, and when there is none find your own in your beat for today, tomorrow and the day after (`Demand: daily lane, <event date>`). Never start one whose event begins in under three hours.
 - **The first screen** ("What wins", "The first screen"): the answer is the first sentence of the body, the main table starts within the first 150 words, a Model A story stays at about 700 to 1,000 words plus its table and is never padded, a Model B story keeps its whole list and loses only the text that repeats it.
 - **Model A or Model B** ("What wins"): a new story is either the narrow page (one brand or one event, date and hour in the headline) or the complete list (every case, the count in the headline, the searcher's question as the headline when it is one). A roundup of a few cases of many is not written; make it complete or narrow it to one.
-- **No `Demand:` line, no story** ("Demand check"). Read the scoreboard line of the newest run in `docs/desk/research-log.md` before a self-found topic: a city's parade or lights, an award show's start time, a session or tax date and a district calendar are HOLD templates on Nov. 26, 2026, and a run that has nothing passing writes fewer stories or none.
+- **No `Demand:` line, no story** ("Demand check"). "Assignments by template" (Dec. 13, 2026) says what your desk writes first and what it does not take: a single shopping centre's hours is closed until it is scored on Dec. 27. Read the scoreboard line of the newest run in `docs/desk/research-log.md` before a self-found topic: a city's parade or lights, an award show's start time, a session or tax date and a district calendar are HOLD templates on Nov. 26, 2026, and a run that has nothing passing writes fewer stories or none.
 - **Stay in your beat.** A good topic in another beat goes in the report for the manager, not into your queue.
 - **Printables use a kit from the category's list** (owner decisions 2026-11-03; every category has one, table in the `news-article` skill, "Printables"): ask `news-researcher` for the PRINTABLE DATA block of that kit, with a `quote:` from the source on every dated or timed item. `noKit: "<why>"` (or `assets.customPrintable` for a story's own generator) only when the sheet is not that kind; name it in your run report. `news-assets` and the audit's `10-PDF-KIT` refuse anything else.
 - **Files you may change:** your stories, their images and printables, existing stories in your categories (updates and the `related` or link lines of the 1-2 stories that link back to a new one), your queue file, and the `apps/news/key-dates/<slug>.json` files for your stories' dates.
