@@ -109,7 +109,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [metropolis-at-metrotown-holiday-hours-2026, guildford-town-centre-holiday-hours-2026, whats-open-christmas-boxing-day-2026-canada-by-province]
+related: [metropolis-at-metrotown-holiday-hours-2026, guildford-town-centre-holiday-hours-2026, sevenoaks-shopping-centre-holiday-hours-2026]
 downloads:
   - group: "Coquitlam Centre Holiday Hours 2026 printables"
     title: "Coquitlam Centre Holiday Hours 2026: Dec. 20 to Jan. 3"
