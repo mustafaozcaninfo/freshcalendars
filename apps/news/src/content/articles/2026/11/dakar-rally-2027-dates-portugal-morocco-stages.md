@@ -3,7 +3,7 @@ title: "Dakar Rally 2027 Dates: Jan. 9-23, Portugal to Marrakech Stages"
 description: "Dakar Rally 2027 runs Jan. 9-23 from Portugal to Marrakech, Morocco. A prologue, 12 stages, 7,824 km and the Jan. 17 rest day in Agadir, day by day."
 type: news
 publishedAt: "2026-11-04T12:58:00-05:00"
-updatedAt: "2026-11-14T17:10:00-05:00"
+updatedAt: "2026-12-12T19:25:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["dakar 2027", "dakar rally 2027 dates", "dakar 2027 route", "dakar 2027 stages"]
@@ -19,7 +19,7 @@ assets:
     group: dakar-2027
     title: "Dakar Rally 2027 Stage Calendar: Jan. 9-23"
     subtitle: "Prologue, 12 stages, transfer day and rest day with timed and total kilometres"
-    note: "Source: Dakar official route page (dakar.com), read Nov. 14, 2026, matching the Atalayar and Autoguide stage lists of Oct. 30, 2026. Dates subject to approval by the International Automobile Federation (FIA) World Motor Sport Council, per Reuters."
+    note: "Source: Dakar official route page (dakar.com), read Nov. 14, 2026, matching the Atalayar and Autoguide stage lists of Oct. 30, 2026. Base moved to Portimão, per MotoSport and Diadejogo (Dec. 2026). Dates subject to approval by the International Automobile Federation (FIA) World Motor Sport Council, per Reuters."
     description: "A one-page Dakar Rally 2027 stage calendar: prologue Jan. 9, 12 stages, the Jan. 11 transfer, the Jan. 17 rest day in Agadir and the Jan. 23 finish in Marrakech."
     alt: "Printable Dakar Rally 2027 stage calendar listing each day from Jan. 9 to Jan. 23 with timed and total kilometres"
     data:
@@ -29,7 +29,7 @@ assets:
         - { key: route, label: "Route" }
         - { key: note, label: "Distance" }
       rows:
-        - { cells: { stage: "Prologue", date: "Sat., Jan. 9", route: "Loulé/Faro (Algarve Stadium) loop", note: "29 km timed; total 129 km" }, src: 6, quote: "Prologue (Algarve) - Saturday 9 January: 29 km timed and 100 km liaison (total of 129 km)." }
+        - { cells: { stage: "Prologue", date: "Sat., Jan. 9", route: "Algarve (route under review after base moved to Portimão)", note: "29 km timed; total 129 km on the Oct. 30 route" }, src: 6, quote: "Prologue (Algarve) - Saturday 9 January: 29 km timed and 100 km liaison (total of 129 km)." }
         - { cells: { stage: "1", date: "Sun., Jan. 10", route: "Loulé loop (Algarve)", note: "100 km timed; total 300 km" }, src: 3, quote: "LOULE > LOULE | 300 km | 100 km | Step 1" }
         - { cells: { stage: "Transfer", date: "Mon., Jan. 11", route: "Loulé - Bouarfa", note: "590 km liaison and sea voyage; not a stage" }, src: 6, quote: "Transport (Loulé - Bouarfa) - Monday 11 January: 590 km liaison and Mediterranean Sea voyage." }
         - { cells: { stage: "2", date: "Tue., Jan. 12", route: "Bouarfa - Bouarfa", note: "390 km timed; total 490 km" }, src: 3, quote: "BOUÂRFA > BOUÂRFA | 490 km | 390 km | Step 2" }
@@ -45,8 +45,8 @@ assets:
         - { cells: { stage: "11", date: "Fri., Jan. 22", route: "Smara - Marrakech", note: "455 km timed; total 1,035 km" }, src: 6, quote: "Stage 11 (Smara - Marrakech) - Friday 22 January: 455 km timed and 580 km liaison (total of 1,035 km)." }
         - { cells: { stage: "12", date: "Sat., Jan. 23", route: "Marrakech - Marrakech", note: "22 km timed; finish; total 240 km" }, src: 6, quote: "Stage 12 (Marrakech - Marrakech) - Saturday 23 January: 22 km timed and 218 km liaison (total of 240 km)." }
       unconfirmed:
-        - { label: "Stage start times", why: "Not yet announced as of Nov. 14, 2026" }
-        - { label: "TV and streaming", why: "No U.S. or UK broadcaster found as of Nov. 14, 2026" }
+        - { label: "Stage start times", why: "Not yet announced as of Dec. 12, 2026" }
+        - { label: "TV and streaming", why: "No U.S. or UK broadcaster found as of Dec. 12, 2026" }
 hero:
   src: ../../../../assets/news/dakar-rally-2027-dates-portugal-morocco-stages/dakar-rally-2027-dates-portugal-morocco-stages.webp
   alt: "Jemaa el-Fnaa square in the Marrakech medina, the finish city of the Dakar Rally 2027, in a file photo"
@@ -59,20 +59,28 @@ hero:
     author: "karel291"
     authorUrl: "https://web.archive.org/web/20161102223838/http://www.panoramio.com/user/1275365?with_photo_id=114353191"
 summary:
-  - "The 49th Dakar Rally runs Jan. 9-23, 2027, from Loulé-Faro in Portugal to Marrakech in Morocco, Reuters and Morocco World News report."
+  - "The 49th Dakar Rally runs Jan. 9-23, 2027, from Portugal to Marrakech in Morocco, Reuters and Morocco World News report; MotoSport and Diadejogo say the base moved to Portimão in December."
   - "It has a prologue on Sat., Jan. 9 and 12 stages, with a rest day in Agadir on Sun., Jan. 17."
   - "The route covers 7,824 km, of which 4,341 km are timed, and the dates are subject to approval by the International Automobile Federation (FIA) World Motor Sport Council."
-  - "Stage start times are not yet announced, and no U.S. or UK broadcaster has been named; Australia's SBS carries it."
+  - "Stage start times are not yet announced as of Dec. 12, 2026, and no U.S. or UK broadcaster has been named; Australia's SBS carries it."
 faq:
   - q: "When is the Dakar Rally 2027?"
     a: "Jan. 9-23, 2027, with the prologue on Sat., Jan. 9 and the finish in Marrakech on Sat., Jan. 23, according to Reuters and Morocco World News. The dates are subject to FIA World Motor Sport Council approval."
   - q: "Where does the Dakar Rally 2027 start and finish?"
-    a: "It starts at the Algarve Stadium at Loulé-Faro in Portugal and finishes in Marrakech, Morocco, per Autoguide, Diário de Notícias and Morocco World News."
+    a: "It starts in the Algarve, Portugal, and finishes in Marrakech, Morocco, per Autoguide, Diário de Notícias and Morocco World News. In December, MotoSport and Diadejogo reported that the base and pre-race checks moved from the Algarve Stadium to the Algarve International Circuit (Autódromo Internacional do Algarve) in Portimão. The two reports differ on where the Jan. 9 start and prologue run, and the organizer had not confirmed the new prologue route on a page we could read as of Dec. 12, 2026."
   - q: "How many stages does the Dakar Rally 2027 have?"
     a: "A prologue plus 12 stages, per Autoguide. Morocco hosts 11 of the 12 stages, per Morocco World News, and there is a rest day in Agadir."
   - q: "What time do the Dakar Rally 2027 stages start, and where can I watch?"
-    a: "Stage start times are not yet announced as of Nov. 14, 2026. The organizer says the rally is broadcast in 190 countries, and SBS shows extended highlights of every stage in Australia. No U.S. or UK broadcaster has been named."
+    a: "Stage start times are not yet announced as of Dec. 12, 2026. The organizer says the rally is broadcast in 190 countries, and SBS shows 52-minute extended highlights each afternoon in Australia and early each morning on SBS On Demand. No U.S. or UK broadcaster has been named."
 sources:
+  - title: "Dakar 2027: partida passa do Estádio Algarve para Portimão"
+    url: "https://www.motosport.com.pt/tt/dakar-2027-partida-passa-do-estadio-algarve-para-portimao/"
+    publisher: "MotoSport"
+    date: "2026-12-06"
+  - title: "Dakar 2027 parte da Marina de Vilamoura a 9 de janeiro"
+    url: "https://diadejogo.pt/noticias/dakar-2027-parte-da-marina-de-vilamoura-a-9-de-janeiro-2026-12-11"
+    publisher: "Diadejogo"
+    date: "2026-12-11"
   - title: "Rallying: Dakar Rally 2027 will be held in Portugal and Morocco, organisers say"
     url: "https://www.thestar.com.my/sport/others/2026/10/30/rallying-dakar-rally-2027-will-be-held-in-portugal-and-morocco-organisers-say"
     publisher: "Reuters via The Star"
@@ -127,9 +135,11 @@ related: [united-cup-2027-dates-schedule-time-zones, f1-calendar-2027-race-dates
 draft: false
 ---
 
-**The 49th Dakar Rally will run from Saturday, Jan. 9 to Saturday, Jan. 23, 2027, from Loulé-Faro in Portugal to Marrakech in Morocco, according to Reuters and Morocco World News.** Diário de Notícias, the Portuguese daily, also reports the route between Loulé-Faro and Marrakech. The event has a prologue on Jan. 9 and then 12 stages, per Autoguide.
+**The 49th Dakar Rally will run from Saturday, Jan. 9 to Saturday, Jan. 23, 2027, from Portugal to Marrakech in Morocco, according to Reuters and Morocco World News.** The event has a prologue on Jan. 9 and then 12 stages, per Autoguide. In December, two Portuguese newsrooms, MotoSport (Dec. 6) and Diadejogo (Dec. 11), reported that the rally's base moved from the Algarve Stadium, between Loulé and Faro, to the Algarve International Circuit (Autódromo Internacional do Algarve) in Portimão, with the dates unchanged. MotoSport gives the reason as too many entries.
 
-The organizer's own route page at dakar.com, read on Nov. 14, 2026, lists the same prologue, 12 stages, dates, towns and distances as the table below. The dates are subject to approval by the International Automobile Federation (FIA) World Motor Sport Council, Reuters and Al Jazeera both report. One report we read gives different dates and stage counts than the others; we did not use it.
+The two reports differ on the Jan. 9 start. MotoSport implies Portimão. Diadejogo says the start is at Vilamoura Marina, with a prologue in the Ourique area. The organizer had not confirmed the new prologue route on a page we could read as of Dec. 12, 2026, so the prologue row below shows the original Oct. 30 figures.
+
+The organizer's own route page at dakar.com, read on Nov. 14, 2026, before the base moved, lists the same prologue, 12 stages, dates, towns and distances as the table below. The dates are subject to approval by the International Automobile Federation (FIA) World Motor Sport Council, Reuters and Al Jazeera both report. One report we read gives different dates and stage counts than the others; we did not use it.
 
 ## Why did the Dakar Rally 2027 move to Portugal and Morocco?
 
@@ -141,9 +151,9 @@ Morocco World News says Morocco hosts 11 of the 12 stages, and Al Jazeera says M
 
 | Day | Date | Stage | Route | Timed km | Total km |
 |---|---|---|---|---|---|
-| Sat. | Jan. 9 | Prologue | Loulé/Faro (Algarve Stadium) loop | 29 | 129 |
-| Sun. | Jan. 10 | Stage 1 | Loulé loop, Algarve | 100 | 300 |
-| Mon. | Jan. 11 | Transfer | Loulé - Bouarfa, with a Mediterranean Sea voyage | 0 | 590 |
+| Sat. | Jan. 9 | Prologue | Algarve (route under review after the base moved to Portimão) | 29 | 129 |
+| Sun. | Jan. 10 | Stage 1 | Loulé loop, Algarve (original route) | 100 | 300 |
+| Mon. | Jan. 11 | Transfer | Loulé - Bouarfa, with a Mediterranean Sea voyage (original route) | 0 | 590 |
 | Tue. | Jan. 12 | Stage 2 | Bouarfa - Bouarfa | 390 | 490 |
 | Wed. | Jan. 13 | Stage 3 | Bouarfa - Bouarfa | 410 | 490 |
 | Thu. | Jan. 14 | Stage 4 | Bouarfa - Zagora | 490 | 750 |
@@ -158,7 +168,7 @@ Morocco World News says Morocco hosts 11 of the 12 stages, and Al Jazeera says M
 | Sat. | Jan. 23 | Stage 12 | Marrakech - Marrakech | 22 | 240 |
 | | | **Total** | | **4,341** | **7,824** |
 
-Total km is the timed special plus the liaison, the road section between timed stretches. The Jan. 11 transfer is not a stage.
+The prologue, Stage 1 and transfer rows are from the route published Oct. 30, before the base moved. Total km is the timed special plus the liaison, the road section between timed stretches. The Jan. 11 transfer is not a stage.
 
 ## How far is the Dakar Rally 2027, and which stage is longest?
 
@@ -166,11 +176,11 @@ Autoguide reports that the 49th edition "will cover 7,824 kilometres, including 
 
 ## What is not yet announced for the Dakar Rally 2027?
 
-Stage start times are not yet announced as of Nov. 14, 2026, and we found no U.S. or UK broadcaster. The organizer says the Dakar is broadcast in 190 countries. In Australia, the Special Broadcasting Service (SBS) says it will show extended highlights of every stage, 52 minutes each, on SBS On Demand and on air each afternoon. Reuters and Al Jazeera report that the dates await approval by the FIA World Motor Sport Council.
+Stage start times are not yet announced as of Dec. 12, 2026, and we found no U.S. or UK broadcaster. The organizer says the Dakar is broadcast in 190 countries. In Australia, the Special Broadcasting Service (SBS) says it will show extended highlights of every stage, 52 minutes each afternoon in Australia and early each morning on SBS On Demand. Reuters and Al Jazeera report that the dates await approval by the FIA World Motor Sport Council.
 
 ## Before the first stage
 
-The organizer's pages say the service park opens in Loulé-Faro on Jan. 5, with administrative and technical scrutineering there from Jan. 6 to 8. On Nov. 9 it said 350 competitors had registered, and registration stays open until Nov. 20.
+The organizer's earlier pages say the service park opens on Jan. 5, with administrative and technical scrutineering from Jan. 6 to 8. MotoSport and Diadejogo place the base and the pre-race checks at the Algarve International Circuit in Portimão, not the Algarve Stadium. On Nov. 9 the organizer said 350 competitors had registered, with registration open until Nov. 20.
 
 ## Dakar Rally 2027 dates to mark on a January 2027 calendar
 

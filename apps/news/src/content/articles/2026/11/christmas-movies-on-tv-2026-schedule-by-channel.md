@@ -3,7 +3,7 @@ title: "25 Days of Christmas 2026 Schedule: Freeform, Dec. 1-25"
 description: "Freeform's 25 Days of Christmas 2026 schedule runs Tuesday, Dec. 1 to Dec. 25. See all 235 airings by night in ET and PT, plus a free printable calendar."
 type: explainer
 publishedAt: "2026-11-04T06:43:00-05:00"
-updatedAt: "2026-11-28T15:20:00-05:00"
+updatedAt: "2026-12-12T19:25:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["christmas movies on tv tonight 2026", "25 days of christmas 2026 schedule", "freeform 25 days of christmas 2026", "christmas movies on tv 2026 schedule"]
@@ -55,7 +55,7 @@ assets:
         - { start: "2026-12-25T20:20-05:00", title: "Home Alone 2", detail: "Evening kickoff", channel: "Freeform", airing: eastern, src: 1, quote: "Dec. 25: 8:20 p.m. Home Alone 2" }
       fill: { title: "My Christmas movie nights", labels: ["Movie night I will not miss", "Who I am watching with"] }
       unconfirmed:
-        - { label: "ABC, AMC, CBS and NBC 2026 holiday lineups", why: "Not posted on an official site as of Nov. 14, 2026" }
+        - { label: "CBS 2026 holiday lineup", why: "Not posted on Paramount Press Express as of Dec. 12, 2026" }
 hero:
   src: ../../../../assets/news/christmas-movies-on-tv-2026-schedule-by-channel/christmas-movies-on-tv-2026-schedule-by-channel.webp
   alt: "A lit Christmas tree beside a flat-screen television in a family room, for Christmas movies on TV 2026"
@@ -71,7 +71,7 @@ summary:
   - "Freeform's 25 Days of Christmas 2026 returns Tuesday, Dec. 1 and runs through Dec. 25, with Christmas films listed every night from 7 a.m. Eastern Time (ET), according to Freeform's schedule published Nov. 2, 2026."
   - "Freeform lists 235 airings over the 25 days. How the Grinch Stole Christmas (2000) airs 18 times, and Home Alone and Home Alone 2 air 17 times each."
   - "Three Freeform premieres are marked: Ice Age: A Mammoth Christmas on Dec. 2, A Very Jonas Christmas Movie on Dec. 7 and Mickey's Home Alone on Dec. 19."
-  - "Turner Broadcasting System (TBS) and Turner Network Television (TNT) list their 'A Christmas Story' 24-hour marathons for Dec. 24-25. ABC, American Movie Classics (AMC), CBS and NBC had not posted 2026 holiday schedules on official sites on Nov. 14, 2026."
+  - "Turner Broadcasting System (TBS) and Turner Network Television (TNT) list their 'A Christmas Story' 24-hour marathons for Dec. 24-25. NBC posted its 2026 holiday lineup on Nov. 18, American Movie Classics (AMC) its \"Best Christmas Ever\" schedule (Nov. 30 to Dec. 26) and ABC lists The Santa Clause on Wed., Dec. 23 at 9 p.m. ET. CBS had not posted a 2026 holiday schedule on Paramount Press Express as of Dec. 12, 2026."
 faq:
   - q: "What Christmas movies are on TV tonight in 2026?"
     a: "From Tuesday, Dec. 1 the night-by-night table lists every Freeform film with its time. Freeform's schedule starts Dec. 1; for Hallmark and Lifetime premieres, see our separate stories linked above."
@@ -81,6 +81,8 @@ faq:
     a: "Freeform prints its times as EST/PST, so the East and West Coast feeds show the same clock time. Viewers in the Central and Mountain time zones should check local listings."
   - q: "Which nights have the most of one movie?"
     a: "On Dec. 11 all nine listings are Santa Clause films, on Dec. 18 all eight are Home Alone films, and on Dec. 4 eight of nine are Grinch films."
+  - q: "Which Christmas movies are on NBC, ABC and AMC in 2026?"
+    a: "NBC's lineup, posted Nov. 18, 2026, includes Shrek the Halls and Dolly Parton's Mountain Magic Christmas on Wed., Dec. 16, It's a Wonderful Life on Thu., Dec. 24 from 8 p.m. and How the Grinch Stole Christmas from 8 p.m. on Fri., Dec. 25. ABC lists The Santa Clause on Wed., Dec. 23 at 9 p.m. ET. AMC's Best Christmas Ever runs Nov. 30 to Dec. 26. CBS has not posted a 2026 holiday schedule as of Dec. 12, 2026."
   - q: "Can the Freeform schedule change?"
     a: "Yes. Freeform says all programming is subject to change, so check the guide on the day."
 sources:
@@ -92,6 +94,18 @@ sources:
     url: "http://www.thefutoncritic.com/news/2026/11/10/tbss-all-i-watch-for-christmas-and-tnts-christmas-maximus-programming-kicks-off-the-holiday-season-beginning-friday-november-13-311214/20261110wbd01"
     publisher: "Warner Bros. Discovery (press release via The Futon Critic)"
     date: "2026-11-10"
+  - title: "NBC Announces Full 2026 Holiday Programming Lineup"
+    url: "https://www.nbcuniversal.com/article/nbc-announces-full-2026-holiday-programming-lineup"
+    publisher: "NBCUniversal"
+    date: "2026-11-18"
+  - title: "ABC press releases, Disney Entertainment Press"
+    url: "https://www.detpress.com/abc"
+    publisher: "Disney Entertainment Press"
+    date: "2026-12-10"
+  - title: "Check Out the Full Schedule for AMC's Best Christmas Ever 2026"
+    url: "https://www.amc.com/bce26"
+    publisher: "AMC Talk, amc.com"
+    date: "2026-11-18"
 downloads:
   - group: "Freeform 25 Days of Christmas 2026 Viewing Calendar printables"
     title: "Freeform 25 Days of Christmas 2026 Viewing Calendar"
@@ -100,7 +114,7 @@ downloads:
     alt: "Printable Freeform 25 Days of Christmas 2026 viewing calendar with each night's evening movie from Dec. 1 to Dec. 25 and a column for your pick"
     pdf: "/news/downloads/christmas-movies-on-tv-2026/freeform-25-days-of-christmas-2026-viewing-calendar.pdf"
     png: "/news/downloads/christmas-movies-on-tv-2026/freeform-25-days-of-christmas-2026-viewing-calendar.png"
-    pages: 4
+    pages: 2
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -186,9 +200,9 @@ We counted every listing in the schedule, including overnight ones, and grouped 
 
 Counted by family, the three Santa Clause films air 36 times, the first two Home Alone films 34 times and the two Grinch films 23 times (18 for the 2000 version and 5 for the 2018 version). Home Alone 3 airs five times and The Nightmare Before Christmas five times.
 
-## What is not posted yet for other channels?
+## Christmas movies on other networks in 2026
 
-Warner Bros. Discovery posted the Turner Broadcasting System (TBS) and Turner Network Television (TNT) holiday schedule on Nov. 10, 2026. TBS's "All I Watch for Christmas" and TNT's "Christmas Maximus" began Friday, Nov. 13. The four 24-hour marathons, in Eastern Time (ET), are below. The Elf marathon started Friday, Nov. 27 and runs until 8 p.m. today, Saturday, Nov. 28, when the Christmas Vacation marathon starts.
+Warner Bros. Discovery posted the Turner Broadcasting System (TBS) and Turner Network Television (TNT) holiday schedule on Nov. 10, 2026. TBS's "All I Watch for Christmas" and TNT's "Christmas Maximus" began Friday, Nov. 13. The four 24-hour marathons, in Eastern Time (ET), are below. The Elf marathon ran from Friday, Nov. 27, and the Christmas Vacation marathon started at 8 p.m. on Saturday, Nov. 28.
 
 | Marathon | Network | Runs |
 |---|---|---|
@@ -197,13 +211,55 @@ Warner Bros. Discovery posted the Turner Broadcasting System (TBS) and Turner Ne
 | A Christmas Story | TBS | Thu., Dec. 24, 8 p.m. to Fri., Dec. 25, 8 p.m. |
 | A Christmas Story | TNT | Thu., Dec. 24, 9 p.m. to Fri., Dec. 25, 9 p.m. |
 
-The full list of other airings is in the Warner Bros. Discovery release. The other networks have not published 2026 holiday schedules on a source we could use as of Nov. 14, 2026, so none is listed here.
+The full list of other airings is in the Warner Bros. Discovery release.
 
-- ABC: we could not load ABC's press site, so its 2026 holiday lineup is not covered.
-- American Movie Classics (AMC): its "Best Christmas Ever" 2026 schedule is not announced.
-- CBS and NBC: 2026 holiday specials such as Rudolph, Frosty and It's a Wonderful Life are not posted.
+### NBC's 2026 holiday lineup
 
-This story will be updated when those networks post their schedules. Hallmark, Lifetime and Netflix are in the stories linked above.
+NBCUniversal announced NBC's full 2026 holiday lineup on Nov. 18, 2026, and lists its times as both ET and Pacific Time (PT). Airings before Dec. 13 have already aired.
+
+| Date | Time (ET/PT) | Title | Encore |
+|---|---|---|---|
+| Thu., Dec. 3 | 8-8:30 p.m. | How the Grinch Stole Christmas (aired) | Fri., Dec. 25 at 8 p.m. |
+| Thu., Dec. 3 | 8:30-9 p.m. | Frosty the Snowman (aired) | Wed., Dec. 16 at 8 p.m. |
+| Fri., Dec. 4 | 8-9:15 p.m. | Rudolph the Red-Nosed Reindeer (aired) | Thu., Dec. 17 at 8 p.m. |
+| Fri., Dec. 11 | 8-10 p.m. | A Saturday Night Live Christmas (aired) | None listed |
+| Wed., Dec. 16 | 8:30-9 p.m. | Shrek the Halls | Fri., Dec. 18 at 8 p.m. |
+| Wed., Dec. 16 | 9-11 p.m. | Dolly Parton's Mountain Magic Christmas | None listed |
+| Thu., Dec. 24 | 8-11 p.m. | It's a Wonderful Life | None listed |
+| Fri., Dec. 25 | From 8 p.m. | How the Grinch Stole Christmas | None listed |
+
+### ABC's 2026 Christmas listings
+
+Disney Entertainment Press, in releases dated Dec. 7 and Dec. 10, 2026, lists two ABC holiday items. No other ABC holiday movie dates are confirmed on official pages.
+
+| Date | Time (ET) | What |
+|---|---|---|
+| Wed., Dec. 23 | 9-11 p.m. | The Santa Clause on ABC; it also streams on Disney+ |
+| Fri., Dec. 25 | 10 a.m. | Disney Parks Magical Christmas Day Parade premieres on ABC; 11 a.m. on Disney+ and Hulu |
+
+Freeform's own noon airing of the parade on Dec. 25 is listed in the night-by-night table above.
+
+### American Movie Classics (AMC) "Best Christmas Ever" 2026
+
+AMC's "Best Christmas Ever" schedule, posted Nov. 18, 2026, runs "beginning November 30 and running through December 26," with times in ET and PT. AMC lists these marathon start times in ET.
+
+| Date | Start (ET) |
+|---|---|
+| Mon., Nov. 30 | 7 p.m. (Die Hard; Trading Places at 10 p.m.) |
+| Sat., Dec. 5 | 5 p.m. |
+| Sun., Dec. 6 | 6 p.m. |
+| Mon., Dec. 7 | 9 p.m. |
+| Wed., Dec. 9 | 6 p.m. |
+| Fri., Dec. 11 | 1 p.m. (Holiday with the Griswolds) |
+| Sat., Dec. 12 | 6 p.m. |
+| Sun., Dec. 13 | 2:45 p.m. |
+| Fri., Dec. 18 | 6 p.m., running through Sun., Dec. 20 |
+| Thu., Dec. 24 to Fri., Dec. 25 | A Dec. 24-25 block |
+| Sat., Dec. 26 | 8:15 a.m. |
+
+### CBS
+
+CBS had not posted a 2026 holiday schedule on Paramount Press Express as of Dec. 12, 2026. Hallmark, Lifetime and Netflix are in the stories linked above.
 
 ## Print the 25-night Christmas movie calendar
 
