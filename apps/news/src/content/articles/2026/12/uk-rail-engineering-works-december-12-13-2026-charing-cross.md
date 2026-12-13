@@ -75,7 +75,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/uk-holidays/"
     label: "UK holidays"
-related: [uk-rail-engineering-works-december-7-11-2026-fenchurch-street, uk-rail-engineering-works-december-5-6-2026-bedford-liverpool-street, uk-trains-christmas-2026-no-trains-december-25-26-paddington-closed]
+related: [uk-rail-engineering-works-december-7-11-2026-fenchurch-street, uk-rail-engineering-works-december-14-18-2026-lewisham-gravesend, uk-trains-christmas-2026-no-trains-december-25-26-paddington-closed]
 downloads:
   - group: "UK Rail Engineering Works printables"
     title: "UK Rail Engineering Works, Dec. 12 to 13, 2026"

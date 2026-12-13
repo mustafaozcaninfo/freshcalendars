@@ -90,7 +90,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [edinburghs-christmas-2026-dates-big-wheel-hogmanay-torchlight, up-helly-aa-2027-january-26-shetland-fire-festival-dates, new-years-countdown-2027-midnight-every-time-zone]
+related: [edinburghs-christmas-2026-dates-big-wheel-hogmanay-torchlight, up-helly-aa-2027-january-26-shetland-fire-festival-dates, new-years-eve-tv-2026-uk-hootenanny-bbc-london-fireworks-times]
 draft: false
 assets:
   overlay: true
