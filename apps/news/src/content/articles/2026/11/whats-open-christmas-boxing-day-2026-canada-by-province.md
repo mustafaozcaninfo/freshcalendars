@@ -179,6 +179,8 @@ Dec. 28, 2026, is the Monday after Boxing Day. A dash means the page does not co
 
 Nova Scotia's Labour, Skills and Immigration department lists Christmas Day (Dec. 25, 2026) and Boxing Day (Dec. 26, 2026) in its table of designated retail closing days. The page's exemptions were not confirmed, so none are listed here.
 
+Mall hours: [Halifax Shopping Centre](/news/halifax-shopping-centre-holiday-hours-2026/) and [Mic Mac Mall](/news/mic-mac-mall-holiday-hours-2026/) close Dec. 26 and open Sun. Dec. 27.
+
 New Brunswick's Days of Rest Act names "Christmas Day" and "Boxing Day" among its prescribed days of rest. The act exempts a drug store with under 850 square metres of public area and a retail business that normally employs no more than three people and sells mainly food, newspapers, tobacco or confectionery. The text is as consolidated on the province's laws site, which is marked current to Jan. 1, 2024.
 
 Newfoundland and Labrador's Shops' Closing Act lists "Christmas Day" and "Boxing Day" as holidays "in all areas of the province". On a holiday a shop owner "shall not admit members of the public to that shop." The exemptions in that act were not confirmed here.

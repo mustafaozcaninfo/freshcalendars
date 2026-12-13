@@ -1,0 +1,149 @@
+{
+ "publicationDate": "2026-12-13",
+ "constructors": [
+  "Christina Iverson"
+ ],
+ "width": 5,
+ "height": 5,
+ "cells": [
+  null,
+  "H",
+  "A",
+  "R",
+  "D",
+  null,
+  "A",
+  "H",
+  "O",
+  "Y",
+  "B",
+  "R",
+  "Y",
+  "C",
+  "E",
+  "R",
+  "E",
+  "E",
+  "K",
+  "S",
+  "A",
+  "S",
+  "S",
+  null,
+  null
+ ],
+ "clues": [
+  {
+   "direction": "Across",
+   "label": "1",
+   "text": "With 3-Down, genre for Black Sabbath and Def Leppard",
+   "cells": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "5",
+   "text": "\"Hello there!,\" on a ship",
+   "cells": [
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "6",
+   "text": "___ Canyon National Park",
+   "cells": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "7",
+   "text": "Re-e-e-ally stinks",
+   "cells": [
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "8",
+   "text": "Hee-hawer",
+   "cells": [
+    20,
+    21,
+    22
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "1",
+   "text": "Furry animals whose name sounds like what makes up fur",
+   "cells": [
+    1,
+    6,
+    11,
+    16,
+    21
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "2",
+   "text": "\"Oh, of course\"",
+   "cells": [
+    2,
+    7,
+    12,
+    17,
+    22
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "3",
+   "text": "With 1-Across, like well-toned abs",
+   "cells": [
+    3,
+    8,
+    13,
+    18
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "4",
+   "text": "Hair salon supplies",
+   "cells": [
+    4,
+    9,
+    14,
+    19
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "6",
+   "text": "One might be strapless or racerback",
+   "cells": [
+    10,
+    15,
+    20
+   ]
+  }
+ ]
+}
