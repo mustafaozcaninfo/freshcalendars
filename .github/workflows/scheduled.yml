@@ -113,17 +113,9 @@ jobs:
           fi
           echo "sha=$sha" >>"$GITHUB_OUTPUT"
       - uses: ./.github/actions/setup
-      - name: Restore image cache
-        id: image_cache
-        uses: actions/cache/restore@v6
+      - uses: ./.github/actions/image-cache
         with:
-          path: apps/news/node_modules/.astro/assets
-          key: news-images-${{ hashFiles('apps/news/src/assets/**', 'apps/news/src/components/Hero.astro') }}-${{ github.run_id }}
-          restore-keys: |
-            news-images-${{ hashFiles('apps/news/src/assets/**', 'apps/news/src/components/Hero.astro') }}-
-            news-images-
-      - if: steps.image_cache.outputs.cache-matched-key == ''
-        run: cloudflare/deploy.sh pull-image-cache
+          r2: "true"
       - name: Trending stories (Cloudflare analytics, optional)
         # Ranks the last 24 hours of story views for the "Trending now" box; without the token or
         # when Cloudflare fails it warns and the build leaves the box out (scripts/news-trending.mjs).

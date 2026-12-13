@@ -1,0 +1,36 @@
+name: Restore the /news/ image cache
+description: >
+  Fills apps/news/node_modules/.astro/assets (Astro's encoded hero variants) before a /news/ build,
+  from the pack in R2 (cloudflare/deploy.sh "Astro's image cache"). Needs rclone (setup with
+  rclone: "true") and the R2 keys in the job's env. Without the keys (a pull request from a fork)
+  or without a pack it falls back to the last GitHub cache and, with keys, the per-entry copy in R2.
+inputs:
+  r2:
+    description: '"true" when the job has the R2 keys'
+    default: "false"
+outputs:
+  pack:
+    description: Id of the pack that was restored, empty when a fallback was used
+    value: ${{ steps.pack.outputs.pack }}
+runs:
+  using: composite
+  steps:
+    - name: Restore the image cache pack from R2
+      id: pack
+      if: inputs.r2 == 'true'
+      shell: bash
+      run: cloudflare/deploy.sh restore-image-cache
+    # Fallbacks. The GitHub cache was last saved on Nov. 30, 2026 (it can no longer be saved, see
+    # deploy.sh); it stays as a base for as long as GitHub keeps it.
+    - name: "Fallback: last GitHub cache"
+      if: steps.pack.outputs.pack == ''
+      uses: actions/cache/restore@v6
+      with:
+        path: apps/news/node_modules/.astro/assets
+        key: news-images-none-${{ github.run_id }}
+        restore-keys: news-images-
+    # Lists every cache object in R2 (a few minutes): only when there is no pack.
+    - name: "Fallback: fill what is missing from R2"
+      if: steps.pack.outputs.pack == '' && inputs.r2 == 'true'
+      shell: bash
+      run: cloudflare/deploy.sh pull-image-cache
