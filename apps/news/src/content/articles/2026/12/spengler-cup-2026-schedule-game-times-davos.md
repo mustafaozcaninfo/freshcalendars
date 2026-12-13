@@ -155,7 +155,7 @@ The group placings then set the knockout. On Dec. 29 the second-placed team of o
 
 ## Where to watch the Spengler Cup in the US and Canada
 
-The tournament's website names Schweizer Radio und Fernsehen (SRF) Sport as the official broadcaster. A 2026 U.S. or Canadian broadcaster is not yet announced, so no channel is listed here.
+The tournament's website names Schweizer Radio und Fernsehen (SRF) Sport as the official broadcaster. As of Dec. 13, 2026, no U.S. or Canadian broadcaster is announced, so no channel is listed here.
 
 ## Who won the 2025 Spengler Cup?
 
