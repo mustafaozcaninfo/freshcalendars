@@ -431,3 +431,7 @@ Newest at the bottom. Each scheduled routine adds a few lines here (shop/ROUTINE
 - The day stands at 0 of 300 new pages. Reason: an empty queue, by supply and standing decision 1. Open for Monday's review (Dec. 14, 11:37 UTC) or the owner, unchanged: widen the families (clocks 10.3, gifts 10.5), count move-only splits of the clock categories as the Hold retest, or lower the scan floor of 30.
 - Next run first: read `cells.json`; if it is still empty, log one line and stop without a scan.
 - Dec. 13, manager: the owner's order after the read of pages with "calendar" in the title (ROUTINES.md, "Test wave 5"). The queue was empty; 14 cells of $80 and over queued (`wave-5`), parent category 365 `home-office-furniture-and-storage` created (enabled, not in the menu). No new paper calendar cells until Dec. 21; digital calendars have no new supply.
+
+## 2026-12-13 16:10 UTC, managing session: guide queue (owner's order)
+
+Read: 22 digital calendar guides take 1.86 ChatGPT sessions a guide in seven sampled days (planner guides 0.38, paper calendar 0.23); 141 of 261 digital calendars are in no guide. Opened `shop/data/guide-queue.json`: 30 digital calendar guides by a second requirement (size with subscription terms, sync, chore chart, price bands, brand alternatives) and 15 for paper products that sell (page-a-day, appointment books, daily planners, refills). Routine 3 writes six a day from Dec. 14 (rules in ROUTINES.md, "Guide queue"); Routine 5 reads the result on Dec. 28. No advent.
