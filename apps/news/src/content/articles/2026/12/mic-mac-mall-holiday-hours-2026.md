@@ -117,7 +117,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [halifax-shopping-centre-holiday-hours-2026, whats-open-christmas-boxing-day-2026-canada-by-province, avalon-mall-holiday-hours-2026]
+related: [halifax-shopping-centre-holiday-hours-2026, regent-mall-holiday-hours-2026, whats-open-christmas-boxing-day-2026-canada-by-province]
 downloads:
   - group: "Mic Mac Mall Holiday Hours 2026 printables"
     title: "Mic Mac Mall Holiday Hours 2026: Dec. 20 to Jan. 3"
