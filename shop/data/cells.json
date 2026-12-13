@@ -1892,6 +1892,420 @@
     "subtitle": "Wall clocks of 30 inches and more, compared by diameter, material, movement and battery from each listing.",
     "meta_title": "Wall Clocks, 30 Inches and Larger"
    }
+  },
+  {
+   "cat": "dry-erase-wall-calendars-48-inch-and-larger",
+   "status": "open",
+   "test": "wave-6",
+   "want": 40,
+   "min_price": 50,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "dry erase or whiteboard calendars 48 inches wide or more",
+   "must": "(4[6-9]|[5-9]\\d)\\s?-?\\s?(inch|in\\b|\\\"|x)",
+   "queries": [
+    "dry erase calendar whiteboard 48 x 36 monthly magnetic framed",
+    "large dry erase wall calendar 72 x 48 yearly",
+    "glass dry erase calendar board 48 inch monthly"
+   ],
+   "added": "2026-12-13",
+   "new": {
+    "title": "Dry Erase Wall Calendars, 48 Inches and Larger",
+    "parent_id": 50,
+    "subtitle": "Large dry erase wall calendars compared by board size, layout, surface and mounting from each listing.",
+    "meta_title": "Dry Erase Wall Calendars, 48 Inches and Larger"
+   }
+  },
+  {
+   "cat": "acrylic-wall-calendars",
+   "status": "open",
+   "test": "wave-6",
+   "want": 40,
+   "min_price": 40,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "clear or frosted acrylic dry erase calendars that hang on a wall",
+   "must": "acrylic",
+   "queries": [
+    "acrylic calendar for wall dry erase large clear",
+    "acrylic wall calendar 24 x 18 monthly weekly set",
+    "frosted acrylic calendar wall gold standoffs"
+   ],
+   "added": "2026-12-13",
+   "new": {
+    "title": "Acrylic Wall Calendars",
+    "parent_id": 50,
+    "subtitle": "Acrylic wall calendars compared by panel size, thickness, layout and hardware from each listing.",
+    "meta_title": "Acrylic Wall Calendars"
+   }
+  },
+  {
+   "cat": "wall-calendar-frames",
+   "status": "open",
+   "test": "wave-6",
+   "want": 40,
+   "min_price": 25,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "frames and holders that hang or hold a wall calendar",
+   "must": "calendar",
+   "queries": [
+    "calendar frame wall hanging wood 12 x 24",
+    "wall calendar holder magnetic wood hanger frame",
+    "calendar frame 11 x 17 wall mount"
+   ],
+   "added": "2026-12-13",
+   "new": {
+    "title": "Wall Calendar Frames and Holders",
+    "parent_id": 18,
+    "subtitle": "Calendar frames and holders compared by the calendar size they fit, material and mounting from each listing.",
+    "meta_title": "Wall Calendar Frames and Holders"
+   }
+  },
+  {
+   "cat": "outdoor-clocks-waterproof",
+   "status": "open",
+   "test": "wave-6",
+   "want": 40,
+   "min_price": 50,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "wall clocks the listing states are for outdoor use",
+   "must": "outdoor|waterproof|weather.?resistant|patio",
+   "queries": [
+    "outdoor clock waterproof 18 inch thermometer patio",
+    "large outdoor wall clock 24 inch metal weatherproof",
+    "outdoor clock with thermometer and hygrometer pool"
+   ],
+   "added": "2026-12-13",
+   "new": {
+    "title": "Outdoor Clocks, Waterproof",
+    "parent_id": 134,
+    "subtitle": "Outdoor wall clocks compared by diameter, weather rating as listed, thermometer and material from each listing.",
+    "meta_title": "Outdoor Clocks, Waterproof"
+   }
+  },
+  {
+   "cat": "world-time-zone-clocks",
+   "status": "open",
+   "test": "wave-6",
+   "want": 40,
+   "min_price": 50,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "clocks that show two or more time zones at once",
+   "must": "time zone|world|dual time|multi.?zone",
+   "queries": [
+    "world time zone wall clock digital multiple time zones",
+    "multi time zone clock 4 zones led office",
+    "world clock wall 3 time zones analog"
+   ],
+   "added": "2026-12-13",
+   "new": {
+    "title": "World Time Zone Clocks",
+    "parent_id": 134,
+    "subtitle": "Time zone clocks compared by the number of zones shown, display, size and power from each listing.",
+    "meta_title": "World Time Zone Clocks"
+   }
+  },
+  {
+   "cat": "mobile-whiteboards-on-wheels",
+   "status": "open",
+   "test": "wave-6",
+   "want": 40,
+   "min_price": 80,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "whiteboards on a rolling stand",
+   "must": "mobile|rolling|wheels|caster|stand",
+   "queries": [
+    "mobile whiteboard on wheels double sided 48 x 36",
+    "rolling whiteboard 72 x 40 magnetic reversible",
+    "mobile glass whiteboard on stand 60 inch"
+   ],
+   "added": "2026-12-13",
+   "new": {
+    "title": "Mobile Whiteboards on Wheels",
+    "parent_id": 365,
+    "subtitle": "Rolling whiteboards compared by board size, sides, magnetic surface and stand height from each listing.",
+    "meta_title": "Mobile Whiteboards on Wheels"
+   }
+  },
+  {
+   "cat": "l-shaped-desks",
+   "status": "open",
+   "test": "wave-6",
+   "want": 40,
+   "min_price": 80,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "L-shaped desks for a home office",
+   "must": "l.?shaped|corner",
+   "queries": [
+    "l shaped desk 60 inch with drawers",
+    "l shaped computer desk 66 inch power outlet",
+    "corner desk l shaped 55 inch with shelves"
+   ],
+   "added": "2026-12-13",
+   "new": {
+    "title": "L-Shaped Desks by Size",
+    "parent_id": 365,
+    "subtitle": "L-shaped desks compared by both side lengths, depth, weight capacity and storage from each listing.",
+    "meta_title": "L-Shaped Desks by Size"
+   }
+  },
+  {
+   "cat": "computer-desks-60-inch-and-wider",
+   "status": "open",
+   "test": "wave-6",
+   "want": 40,
+   "min_price": 80,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "straight computer or writing desks 60 inches wide or more",
+   "must": "(6\\d|7\\d|8\\d)\\s?-?\\s?(inch|in\\b|\\\")",
+   "queries": [
+    "computer desk 60 inch with drawers home office",
+    "63 inch computer desk large writing desk",
+    "71 inch office desk long two person"
+   ],
+   "added": "2026-12-13",
+   "new": {
+    "title": "Computer Desks, 60 Inches and Wider",
+    "parent_id": 365,
+    "subtitle": "Desks 60 inches and wider compared by width, depth, weight capacity and drawers from each listing.",
+    "meta_title": "Computer Desks, 60 Inches and Wider"
+   }
+  },
+  {
+   "cat": "desks-with-file-drawers",
+   "status": "open",
+   "test": "wave-6",
+   "want": 40,
+   "min_price": 80,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "office desks with a drawer the listing states holds hanging files",
+   "must": "file|filing",
+   "queries": [
+    "executive desk with file drawer lockable 55 inch",
+    "computer desk with file drawer letter legal",
+    "office desk with locking drawers and file cabinet"
+   ],
+   "added": "2026-12-13",
+   "new": {
+    "title": "Desks with File Drawers",
+    "parent_id": 365,
+    "subtitle": "Desks with file drawers compared by desk size, file sizes held, locks and drawer count from each listing.",
+    "meta_title": "Desks with File Drawers"
+   }
+  },
+  {
+   "cat": "bookcases-with-doors",
+   "status": "open",
+   "test": "wave-6",
+   "want": 40,
+   "min_price": 80,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "office bookcases and storage cabinets with doors",
+   "must": "door",
+   "queries": [
+    "bookcase with doors 5 shelf office storage cabinet",
+    "metal storage cabinet with lock 72 inch adjustable shelves",
+    "bookcase with glass doors 71 inch"
+   ],
+   "added": "2026-12-13",
+   "new": {
+    "title": "Bookcases and Storage Cabinets with Doors",
+    "parent_id": 365,
+    "subtitle": "Bookcases and cabinets with doors compared by height, shelves, shelf capacity and lock from each listing.",
+    "meta_title": "Bookcases and Storage Cabinets with Doors"
+   }
+  },
+  {
+   "cat": "printer-stands-with-storage",
+   "status": "open",
+   "test": "wave-6",
+   "want": 40,
+   "min_price": 50,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "stands and carts made to hold a printer",
+   "must": "printer",
+   "queries": [
+    "printer stand with storage rolling 3 tier",
+    "printer table with drawers and power outlet",
+    "large printer stand cabinet with doors wheels"
+   ],
+   "added": "2026-12-13",
+   "new": {
+    "title": "Printer Stands with Storage",
+    "parent_id": 365,
+    "subtitle": "Printer stands compared by top size, weight capacity, shelves and wheels from each listing.",
+    "meta_title": "Printer Stands with Storage"
+   }
+  },
+  {
+   "cat": "key-cabinets-with-lock",
+   "status": "open",
+   "test": "wave-6",
+   "want": 40,
+   "min_price": 40,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "wall cabinets and boxes that store keys behind a lock",
+   "must": "key",
+   "queries": [
+    "key cabinet wall mount combination lock 48 key",
+    "key lock box cabinet 100 keys steel",
+    "key safe wall mounted digital 30 hooks"
+   ],
+   "added": "2026-12-13",
+   "new": {
+    "title": "Key Cabinets with a Lock",
+    "parent_id": 365,
+    "subtitle": "Key cabinets compared by key count, lock type, size and material from each listing.",
+    "meta_title": "Key Cabinets with a Lock"
+   }
+  },
+  {
+   "cat": "cash-boxes-with-lock",
+   "status": "open",
+   "test": "wave-6",
+   "want": 40,
+   "min_price": 40,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "cash boxes with a key or combination lock",
+   "must": "cash",
+   "queries": [
+    "cash box with combination lock money tray steel",
+    "large cash box with key lock 5 compartment tray",
+    "cash drawer 16 inch 5 bill 6 coin"
+   ],
+   "added": "2026-12-13",
+   "new": {
+    "title": "Cash Boxes with a Lock",
+    "parent_id": 365,
+    "subtitle": "Cash boxes compared by size, tray compartments, lock type and material from each listing.",
+    "meta_title": "Cash Boxes with a Lock"
+   }
+  },
+  {
+   "cat": "dual-monitor-arms",
+   "status": "open",
+   "test": "wave-6",
+   "want": 40,
+   "min_price": 50,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "desk mounts that hold two monitors",
+   "must": "dual|two monitors|2 monitors",
+   "queries": [
+    "dual monitor arm gas spring 32 inch",
+    "dual monitor stand heavy duty 34 inch 26 lbs each",
+    "dual monitor desk mount clamp grommet 27 inch"
+   ],
+   "added": "2026-12-13",
+   "new": {
+    "title": "Dual Monitor Arms",
+    "parent_id": 335,
+    "subtitle": "Dual monitor arms compared by screen size held, weight per arm, VESA pattern and mount type from each listing.",
+    "meta_title": "Dual Monitor Arms"
+   }
+  },
+  {
+   "cat": "laptop-docking-stations-dual-monitor",
+   "status": "open",
+   "test": "wave-6",
+   "want": 40,
+   "min_price": 80,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "docking stations the listing states drive two or more monitors",
+   "must": "dock",
+   "queries": [
+    "laptop docking station dual monitor usb-c 100w",
+    "thunderbolt 4 dock dual 4k 96w",
+    "usb c docking station 3 monitors displaylink"
+   ],
+   "added": "2026-12-13",
+   "new": {
+    "title": "Laptop Docking Stations for Two Monitors",
+    "parent_id": 335,
+    "subtitle": "Docking stations compared by monitors driven, resolution, charging watts and ports from each listing.",
+    "meta_title": "Laptop Docking Stations for Two Monitors"
+   }
+  },
+  {
+   "cat": "laminators-13-inch",
+   "status": "open",
+   "test": "wave-6",
+   "want": 40,
+   "min_price": 50,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "laminators that take pouches 12 inches wide or more",
+   "must": "laminat",
+   "queries": [
+    "laminator 13 inch thermal a3",
+    "13 inch laminator machine 6 roller",
+    "wide format laminator 12 inch hot cold"
+   ],
+   "added": "2026-12-13",
+   "new": {
+    "title": "Laminators, 13 Inch",
+    "parent_id": 335,
+    "subtitle": "13 inch laminators compared by pouch width, pouch thickness, warm-up time and rollers from each listing.",
+    "meta_title": "Laminators, 13 Inch"
+   }
+  },
+  {
+   "cat": "portable-monitors-15-inch",
+   "status": "open",
+   "test": "wave-6",
+   "want": 40,
+   "min_price": 80,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "portable monitors with 15 to 16 inch screens",
+   "must": "portable",
+   "queries": [
+    "portable monitor 15.6 inch usb-c 1080p",
+    "portable monitor 16 inch 2.5k 120hz",
+    "portable touchscreen monitor 15.6 inch with stand"
+   ],
+   "added": "2026-12-13",
+   "new": {
+    "title": "Portable Monitors, 15 to 16 Inch",
+    "parent_id": 335,
+    "subtitle": "Portable monitors compared by screen size, resolution, refresh rate, ports and weight from each listing.",
+    "meta_title": "Portable Monitors, 15 to 16 Inch"
+   }
+  },
+  {
+   "cat": "clamp-desk-lamps",
+   "status": "open",
+   "test": "wave-6",
+   "want": 40,
+   "min_price": 50,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "desk lamps that clamp to the desk edge",
+   "must": "clamp",
+   "queries": [
+    "led desk lamp clamp 31 inch architect dimmable",
+    "desk lamp with clamp dual head 24w",
+    "monitor light bar clamp desk lamp wide"
+   ],
+   "added": "2026-12-13",
+   "new": {
+    "title": "Clamp Desk Lamps",
+    "parent_id": 335,
+    "subtitle": "Clamp desk lamps compared by bar width, watts, color temperatures and arm reach from each listing.",
+    "meta_title": "Clamp Desk Lamps"
+   }
   }
  ],
  "push": "Christmas push Dec. 8 to 25, 2026: four cells a day (shop/ROUTINES.md)",
