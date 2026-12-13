@@ -1557,7 +1557,7 @@
   },
   {
    "cat": "electric-standing-desks",
-   "status": "open",
+   "status": "live",
    "test": "wave-5",
    "want": 40,
    "min_price": 80,
@@ -1576,11 +1576,15 @@
     "parent_id": 365,
     "subtitle": "Electric standing desks compared by desktop size, height range, weight capacity, motors and presets from each listing.",
     "meta_title": "Electric Standing Desks by Size"
-   }
+   },
+   "cid": 366,
+   "live": "2026-12-13",
+   "products": 38,
+   "note": "Dec. 13 hand-started run: 40 picked, 38 pages live, 2 rejected (a color copy, a listing sold on a health promise)."
   },
   {
    "cat": "standing-desk-converters",
-   "status": "open",
+   "status": "live",
    "test": "wave-5",
    "want": 40,
    "min_price": 80,
@@ -1599,11 +1603,15 @@
     "parent_id": 365,
     "subtitle": "Standing desk converters compared by surface width, height range, weight capacity and keyboard tray from each listing.",
     "meta_title": "Standing Desk Converters"
-   }
+   },
+   "cid": 367,
+   "live": "2026-12-13",
+   "products": 38,
+   "note": "Dec. 13 hand-started run: 39 picked (one blemished unit taken out by hand), 38 live, 1 rejected (no surface width stated)."
   },
   {
    "cat": "office-chairs-400-lb-capacity",
-   "status": "open",
+   "status": "live",
    "test": "wave-5",
    "want": 40,
    "min_price": 80,
@@ -1622,11 +1630,15 @@
     "parent_id": 365,
     "subtitle": "Office chairs compared by stated weight capacity, seat width, seat height range and adjustments from each listing.",
     "meta_title": "Office Chairs Rated for 300 to 500 lb"
-   }
+   },
+   "cid": 368,
+   "live": "2026-12-13",
+   "products": 27,
+   "note": "Dec. 13 hand-started run: 36 picked (2 pain-relief titles and 2 reception chairs taken out by hand), 27 live, 9 rejected (8 sold on back pain or health promises, 1 copy). The slug says 400 lb, the title and the pages 300 to 500 lb as listed."
   },
   {
    "cat": "lockable-filing-cabinets",
-   "status": "open",
+   "status": "live",
    "test": "wave-5",
    "want": 40,
    "min_price": 80,
@@ -1645,7 +1657,11 @@
     "parent_id": 365,
     "subtitle": "Lockable filing cabinets compared by drawers, file sizes held, dimensions and material from each listing.",
     "meta_title": "Filing Cabinets with a Lock"
-   }
+   },
+   "cid": 369,
+   "live": "2026-12-13",
+   "products": 37,
+   "note": "Dec. 13 hand-started run: 40 picked, 37 live, 3 rejected (no lock stated, 2 copies)."
   },
   {
    "cat": "fireproof-document-safes",
