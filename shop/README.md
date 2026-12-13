@@ -834,3 +834,26 @@ The platform's Internal Links page counted 52 live guides that no other guide li
 - **After:** the platform counts 0 orphans; `article_check.py --orphans` lists only the two unpublished guides. Two guides stay at one inbound link (cat and tea advent calendars: no second related guide above the floor).
 - **Routine:** after each article batch, `article_check.py --sync`, write a sentence in `also-links.json` for each new guide the plan reports as skipped, then `article_links.py --apply` and one cache clear.
 - **Read on Dec. 18:** indexed share of the 34 former orphans in `search_indexing`.
+
+### ChatGPT after the advent season, and Bing's index (read of Dec. 13, 2026)
+
+Checkpoint for "ChatGPT as the growth channel" above. Sources: `docs/desk/clarity.json` history (ChatGPT landing URLs), `docs/desk/bing-shop.md`, `ai_traffic.py`, six questions asked in ChatGPT.
+
+- **Bing's index grew five times in nine days:** 639 pages on Dec. 3, 3,383 on Dec. 12; crawl went from 83 to 1,617 pages a day. Bing search itself stays small: 35 clicks and 797 impressions on Dec. 11, the highest day (0 to 4 clicks a day until Dec. 9); 51 visits from Bing in 30 days.
+- **ChatGPT visits halved, and the whole fall is advent.** Landing sessions a day: 250 advent and 93 other in the week of Nov. 24 to 30; 54 advent and 152 other in the week of Dec. 7 to 13. The other families rose 64% and reached 600 distinct pages (398 before).
+- **What carries the other families:** digital calendars and clocks 29 to 53 sessions a day (0 before Nov. 23), planners 27 to 50, 2027 calendars 17 to 36. The top four pages are digital calendar products of Amazon-native brands with the size and "no subscription" in the name (17 to 22 sessions a week each).
+- **The index is no longer the limit.** The other families have stood at 150 to 175 sessions a day since Dec. 4 while Bing's index went from 639 to 3,383. A lag is possible: read again on Dec. 20.
+- **Six questions (US, temporary chat, web search on, "Where can I buy ...? Show me a few to buy, with links", one run each):**
+
+  | Question | Our links | Other hosts linked |
+  |---|---|---|
+  | 15 inch digital wall calendar, no subscription | 3 products | walmart (2) |
+  | 2027 appointment book with 15-minute slots | 6 (4 products, the category, the guide) | none |
+  | undated daily planner, one page per day, hourly lines | 3 products | walmart, janesagenda, shop.app |
+  | funny 2027 page-a-day desk calendar for dad | 1 product | pageaday (4), calendars.com, willowcreekpress, shop.tiktok |
+  | sunrise alarm clock under $40 | 0 | amazon (2), walmart (3) |
+  | large 2027 wall calendar, big boxes, family of five | 0 | organizedmomcollective, homeandkind, booksamillion, swiftcalendars, calendars.com, tfpublishing |
+
+- **Reading:** the stand-in model holds outside the season. We are linked where the question names a spec (size, slot length, layout) and the sellers are Amazon-native brands; we are absent where a publisher or maker has its own store (wall calendars, page-a-day) and where the kind is a mass product (alarm clocks). The family wall calendar guide, live since Dec. 2, did not change that answer.
+- **Watch:** ChatGPT printed amazon.com links for a question that names no store (alarm clocks). On Nov. 27 that happened only when the shopper named Amazon. If it spreads to our kinds, the stand-in advantage shrinks.
+- **What to build next:** kinds defined by a spec, sold by Amazon-native brands, each with a category, a guide titled in the question's words and five or more products. Measure with other-family sessions a day (152 now), not the total, until the next season.

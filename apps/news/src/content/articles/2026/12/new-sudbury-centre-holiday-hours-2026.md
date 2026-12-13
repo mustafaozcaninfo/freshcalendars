@@ -113,7 +113,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [devonshire-mall-holiday-hours-2026, whats-open-christmas-boxing-day-2026-canada-by-province, white-oaks-mall-holiday-hours-2026]
+related: [devonshire-mall-holiday-hours-2026, whats-open-christmas-boxing-day-2026-canada-by-province, station-mall-holiday-hours-2026]
 downloads:
   - group: "New Sudbury Centre Holiday Hours 2026 printables"
     title: "New Sudbury Centre Holiday Hours 2026: Dec. 19 to Jan. 3"

@@ -1,0 +1,122 @@
+{
+"day": "2026-12-13",
+"merges": [
+{
+"disabled": 200,
+"failed": [],
+"from": "kids-and-teen-journals",
+"from_id": 63,
+"left": 0,
+"products": [
+2868,
+2845,
+2844,
+2827,
+2457,
+2031
+],
+"redirect": 865,
+"redirect_status": 200,
+"to": "lined-journals",
+"to_id": 39
+},
+{
+"disabled": 200,
+"failed": [],
+"from": "self-care-journals",
+"from_id": 45,
+"left": 0,
+"products": [
+2878,
+2876,
+2847,
+2826,
+2821,
+2077,
+2051,
+2047,
+1915,
+856,
+849
+],
+"redirect": 861,
+"redirect_status": 200,
+"to": "fitness-and-wellness-journals",
+"to_id": 29
+},
+{
+"disabled": 200,
+"failed": [],
+"from": "goal-and-habit-journals",
+"from_id": 46,
+"left": 0,
+"products": [
+2354,
+2352,
+2350,
+1932,
+1926,
+1925,
+1924,
+1914,
+503,
+489,
+484
+],
+"redirect": 862,
+"redirect_status": 200,
+"to": "guided-journals",
+"to_id": 19
+},
+{
+"disabled": 200,
+"failed": [],
+"from": "dream-and-creative-journals",
+"from_id": 48,
+"left": 0,
+"products": [
+2706,
+2697,
+2310,
+2306,
+1887,
+1886,
+1885,
+1880,
+1853,
+629,
+260
+],
+"redirect": 863,
+"redirect_status": 200,
+"to": "guided-journals",
+"to_id": 19
+},
+{
+"disabled": 200,
+"failed": [],
+"from": "travel-and-reading-journals",
+"from_id": 28,
+"left": 0,
+"products": [
+2801,
+2798,
+2398,
+2396,
+2395,
+2394,
+2022,
+1994,
+1161,
+1157,
+1155,
+256,
+243
+],
+"redirect": 10568,
+"redirect_status": 200,
+"to": "guided-journals",
+"to_id": 19
+}
+]
+}
