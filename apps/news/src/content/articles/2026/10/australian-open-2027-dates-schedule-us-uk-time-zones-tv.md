@@ -3,7 +3,7 @@ title: "Australian Open 2027 Dates: Jan. 10-31, Finals Jan. 30-31"
 description: "The Australian Open 2027 runs Jan. 10-31 at Melbourne Park, with finals Jan. 30-31. ET and PT times use 2026 sessions; the 2027 order of play is not out."
 type: news
 publishedAt: "2026-10-28T18:00:00-04:00"
-updatedAt: "2026-12-13T05:25:00-05:00"
+updatedAt: "2026-12-13T11:20:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["australian open 2027 dates", "australian open 2027 schedule", "australian open time zones us uk", "australian open 2027 tv"]
@@ -112,6 +112,10 @@ sources:
   - title: "Zverev, Alcaraz headline Australian Open field; Who else is on the entry list?"
     url: "https://www.atptour.com/en/news/australian-open-2027-entry-list"
     publisher: "ATP Tour"
+    date: "2026-12-09"
+  - title: "Madison Keys to miss Australian Open, says she'll be back on court soon"
+    url: "https://www.wtatennis.com/news/4621266/madison-keys-to-miss-australian-open-says-shell-be-back-on-court-soon"
+    publisher: "Women's Tennis Association (WTA)"
     date: "2026-12-09"
   - title: "Shi, Brantmeier, Emerson Jones receive 2027 Australian Open wild cards"
     url: "https://www.wtatennis.com/news/4616709/shi-brantmeier-emerson-jones-receive-2027-australian-open-wild-cards"
@@ -245,7 +249,7 @@ The entry lists for both singles fields are out, according to a Dec. 9, 2026 aus
 
 Novak Djokovic, a 10-time champion in Melbourne, "is set to make his 22nd main-draw appearance in Melbourne, an Open Era record," the ATP says. World No. 11 Alex de Minaur leads the Australians. An entry list can still change through withdrawals before the draw on Jan. 14.
 
-On the women's side, ausopen.com names "top-ranked defending champion Elena Rybakina" first. Mirra Andreeva, "the new world No.2," and third-ranked Aryna Sabalenka, who "has featured in the past four straight AO finals," are also entered. Five women, including Emma Raducanu, the 2021 US Open champion, and Lois Boisson, "are using protected rankings to compete." The last player directly accepted into the women's main draw is world No. 102 Anastasia Zakharova. Six Australian women are entered, led by Talia Gibson, described as a "new top-40 star."
+On the women's side, ausopen.com names "top-ranked defending champion Elena Rybakina" first. Mirra Andreeva, "the new world No.2," and third-ranked Aryna Sabalenka, who "has featured in the past four straight AO finals," are also entered. Five women, including Emma Raducanu, the 2021 US Open champion, and Lois Boisson, "are using protected rankings to compete." The last player directly accepted into the women's main draw is world No. 102 Anastasia Zakharova. Six Australian women are entered, led by Talia Gibson, described as a "new top-40 star." Madison Keys is not on the list: the WTA reported on Dec. 9 that she wrote "my name is not on the entry list for the 2027 @australianopen" and gave no return date.
 
 For the men, ausopen.com says world No. 2 Jannik Sinner "is sidelined following recent knee surgery." Four men are entering through protected rankings, including Holger Rune and Thanasi Kokkinakis. The last directly accepted man is 101st-ranked Marin Cilic. Kokkinakis "is one of six Aussie men featured on the men's entry list."
 
