@@ -97,7 +97,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [nfl-week-13-schedule-2026-printable-pick-em-sheet-game-times, monday-night-football-tonight-panthers-buccaneers-mnf-november-30-2026, thanksgiving-football-schedule-2026-nfl-college-games]
+related: [nfl-week-13-schedule-2026-printable-pick-em-sheet-game-times, monday-night-football-tonight-steelers-jaguars-mnf-december-14-2026, monday-night-football-tonight-panthers-buccaneers-mnf-november-30-2026]
 draft: false
 ---
 
