@@ -3,7 +3,7 @@ title: "Tube Strike Dates: 8 Walkouts, Nov. 26 to Feb. 25, Next Dec. 17"
 description: "Rail, Maritime and Transport (RMT) union Tube drivers plan 8 strikes; the first was Nov. 26. Next: noon Thu., Dec. 17. Start and end of each strike."
 type: news
 publishedAt: "2026-11-16T18:37:00-05:00"
-updatedAt: "2026-11-28T15:47:00-05:00"
+updatedAt: "2026-12-13T05:25:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["tube strike dates", "tube strike november 2026", "tube strike december 2026", "london underground strike 2027"]
@@ -20,15 +20,15 @@ hero:
     author: "citytransportinfo"
     authorUrl: "https://www.flickr.com/people/47739225@N08"
 summary:
-  - "Time Out London, IanVisits and Railnews list eight 24-hour strikes by London Underground train drivers, each starting at noon, from Thu., Nov. 26, 2026 to Thu., Feb. 25, 2027. The first has taken place; the next starts at noon on Thu., Dec. 17."
+  - "Time Out London, IanVisits and Railnews list eight 24-hour strikes by London Underground train drivers, each starting at noon, from Thu., Nov. 26, 2026 to Thu., Feb. 25, 2027. The first has taken place; the next starts at noon on Thu., Dec. 17. Both December strikes were still on as of Dec. 11."
   - "Time Out London and London Journal give 11:59 the next day as the end of the Nov. 26, Dec. 17, Dec. 19, Jan. 4 and Jan. 6 strikes; Time Out's Nov. 16 list gave 12pm for all eight."
   - "Friday, Nov. 27 (Black Friday) fell inside the first strike and Saturday, Dec. 19, the last Saturday before Christmas, falls inside the third; there is no strike on Dec. 24 to 26 or Jan. 1."
-  - "Which lines run on each date is not confirmed; IanVisits says the impact will be confirmed closer to the date."
+  - "Talks at the Advisory, Conciliation and Arbitration Service (Acas) on Dec. 9 did not call off the strikes; Transport for London (TfL) and the RMT are due to meet again on Mon., Dec. 14, according to Made in Shoreditch. Which lines run on each date is not confirmed."
 faq:
   - q: "When is the next Tube strike?"
-    a: "Thursday, Dec. 17, 2026, from 12:00 to 11:59 on Friday, Dec. 18, according to London Journal. The first strike, from noon on Thursday, Nov. 26 to 11.59am on Friday, Nov. 27, has taken place, according to Time Out London."
+    a: "Thursday, Dec. 17, 2026, from 12:00 to 11:59 on Friday, Dec. 18, according to London Journal, and the strike was still on as of Dec. 11, according to Time Out London. A second strike runs from noon on Saturday, Dec. 19 to 11.59am on Sunday, Dec. 20. Talks on Dec. 9 did not stop either; the sides are due to meet again on Monday, Dec. 14. Any call-off would be announced by the RMT or TfL, so check TfL before you travel. The first strike, from noon on Thursday, Nov. 26 to 11.59am on Friday, Nov. 27, has taken place, according to Time Out London."
   - q: "Do Tube strikes affect the Elizabeth line?"
-    a: "Time Out London says the Elizabeth line is \"not a London Underground service\" and runs normally on Tube strike days, and that no London Overground strikes are planned."
+    a: "Time Out London says the Elizabeth line is \"not a London Underground service\" and runs normally on Tube strike days, and that no London Overground strikes are planned. In its Dec. 11 article, Time Out London says the Elizabeth line will not be affected by the strikes on Dec. 17 to 20."
   - q: "Which Tube lines will run during the strikes?"
     a: "Not confirmed. IanVisits says the impact will be confirmed closer to the date. Check Transport for London (TfL) before you travel."
   - q: "Is there a Tube strike at Christmas or New Year?"
@@ -37,7 +37,7 @@ sources:
   - title: "London Tube Strikes Winter and Christmas 2026/2027: Full List of Dates, Lines Impacted and Travel Advice"
     url: "https://www.timeout.com/london/news/tube-and-train-strikes-christmas-winter-2026-2027-full-list-of-dates-and-lines-110626"
     publisher: "Time Out London"
-    date: "2026-11-16"
+    date: "2026-12-10"
   - title: "Tube strikes announced in the weeks up to Christmas"
     url: "https://ianvisits.co.uk/articles/tube-strikes-announced-in-the-weeks-up-to-christmas-93869"
     publisher: "IanVisits"
@@ -54,6 +54,14 @@ sources:
     url: "https://londonjournal.co.uk/2026/11/26/tube-strike-dates-london/"
     publisher: "London Journal"
     date: "2026-11-26"
+  - title: "London Tube Strikes December 2026: Is the Elizabeth Line affected by industrial action next week?"
+    url: "https://www.timeout.com/london/news/december-2026-tube-strikes-elizabeth-line-next-week-121126"
+    publisher: "Time Out London"
+    date: "2026-12-11"
+  - title: "Two 24-hour Tube strikes by RMT drivers remain on for 17 and 19 December after Acas talks fell short, and the sides meet again on Monday"
+    url: "https://madeinshoreditch.co.uk/2026/12/10/tube-strikes-17-19-december-acas-talks/"
+    publisher: "Made in Shoreditch"
+    date: "2026-12-10"
 internalLinks:
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
@@ -110,7 +118,7 @@ assets:
         - { label: "Which Tube lines run", why: "Not confirmed; IanVisits says the impact will be confirmed closer to the date" }
 ---
 
-**Train drivers on the London Underground who belong to the Rail, Maritime and Transport (RMT) union plan eight 24-hour strikes, the first from noon on Thursday, Nov. 26, 2026 to 11.59am on Friday, Nov. 27, and the next starting at noon on Thursday, Dec. 17**, according to Time Out London, London Journal, IanVisits and Railnews. Time Out lists the dates through Thursday, Feb. 25, 2027. The table below adds the day each strike ends and the days it covers, and a printable planner is attached.
+**Train drivers on the London Underground who belong to the Rail, Maritime and Transport (RMT) union plan eight 24-hour strikes, the first from noon on Thursday, Nov. 26, 2026 to 11.59am on Friday, Nov. 27, and the next starting at noon on Thursday, Dec. 17**, according to Time Out London, London Journal, IanVisits and Railnews. Both December strikes (Dec. 17 and Dec. 19) were still scheduled as of Friday, Dec. 11, according to Time Out London and Made in Shoreditch. Time Out lists the dates through Thursday, Feb. 25, 2027. The table below adds the day each strike ends and the days it covers, and a printable planner is attached.
 
 ## Tube strike dates from November 2026 to February 2027
 
@@ -141,6 +149,10 @@ Three dates stand out on a calendar:
 
 No strike appears in the lists on Christmas Eve, Christmas Day or Boxing Day, or on Friday, Jan. 1. For rail closures on those days, see our story on [UK trains at Christmas 2026](/news/uk-trains-christmas-2026-no-trains-december-25-26-paddington-closed/). If you are going to the [London New Year's Day Parade](/news/london-new-years-day-parade-2027-start-time-route-tickets/), Jan. 1 is not a strike day in any of the three lists.
 
+## Will the December strikes go ahead after the Acas talks?
+
+Made in Shoreditch reported on Dec. 10 that both 24-hour strikes, on Dec. 17 and Dec. 19, remained scheduled. Citing the Evening Standard, it says talks at the Advisory, Conciliation and Arbitration Service (Acas) on Wednesday, Dec. 9 "failed to deliver a sufficient breakthrough for the industrial action to be called off". A TfL spokesperson said the two sides met that day and "will meet again on Monday to continue discussions with them". The sides are due to meet on Monday, Dec. 14. Time Out London's Dec. 11 article gives the windows as noon on Dec. 17 to 11.59am on Dec. 18 and noon on Dec. 19 to 11.59am on Dec. 20. The outcome of the Dec. 14 talks is not known. A call-off would be announced by the RMT or TfL, so check TfL before you travel.
+
 ## Why are Tube drivers striking?
 
 Time Out says the dispute is over "a so-called voluntary four-day working week alongside a new Trains Modernisation Framework". Railnews quotes RMT general secretary Eddie Dempsey: "London Underground is attempting to dress up a wholesale attack on drivers' working conditions as a voluntary four-day week." Time Out quotes Nick Dent, Transport for London (TfL) director of customer operations: "This will also mean less time at work for Tube drivers."
@@ -149,8 +161,8 @@ Railnews also reports that the unions are divided. Finn Brennan of the train dri
 
 ## Will the Elizabeth line and Overground run?
 
-Time Out says the Elizabeth line is "not a London Underground service" and "runs normally on tube strike days", and that no London Overground strikes are planned. This point rests on Time Out alone.
+Time Out says the Elizabeth line is "not a London Underground service" and "runs normally on tube strike days", and that no London Overground strikes are planned. Time Out London's Dec. 11 article repeats it for the December strikes: "The Lizzie line won't be impacted by the strikes on December 17-20." Its list updated Dec. 10 says it lists no Elizabeth line strikes and no strikes for the London Overground network.
 
 ## Which Tube lines will run during a strike?
 
-That is not confirmed. IanVisits says the impact will be confirmed closer to the date, and we have not found a TfL service plan for any strike. Check TfL's journey planner before each date. For the rest of the month, a [November 2026 printable calendar](/november-calendars.html) and a [December 2026 printable calendar](/december-calendars.html) leave room to mark the strike hours, and our page on [UK holidays](/uk-holidays/) lists the bank holidays.
+That is not confirmed. IanVisits says the impact will be confirmed closer to the date, and we have not found a TfL service plan for any strike. Time Out's Dec. 11 article says TfL "has not confirmed which lines will be most affected" and that services will run "on most lines". Check TfL's journey planner before each date. For the rest of the month, a [November 2026 printable calendar](/november-calendars.html) and a [December 2026 printable calendar](/december-calendars.html) leave room to mark the strike hours, and our page on [UK holidays](/uk-holidays/) lists the bank holidays.
