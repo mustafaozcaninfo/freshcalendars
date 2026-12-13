@@ -178,6 +178,16 @@ The owner's order of Dec. 10: test whether the logic that sells here carries to 
 - Text rules on top of the briefs: the subscription, storage, network and range facts are quoted as "the listing states"; no promise of safety, security, sleep or finding a lost pet; a baby monitor page says nothing about health or sleep.
 - Verdict by Routine 5 on the first Monday a cell is seven days live, by two numbers: clicks per 100 pages and ChatGPT landings per 100 pages in those seven days (`chatgpt_landings.py`). Pass at 15 clicks per 100 or more: six more cells of the same term ("no subscription" in other devices) and the group enters the menu. 5 to 14: one more week. Under 5: failed, cleaned by the 14-day rule, and the next wave tries another shape. The table goes into `weekly.md` and one line a cell into `learned.md`.
 
+### Test wave 5 (opened Dec. 13, 2026): $80 and over, the owner's order
+
+The read of Dec. 13 (products seven or more days old, Dec. 6 to 12): a title with "calendar" gets 21.5 retailer clicks per 100 pages against 11.8 without, and the gap is two groups: digital calendars (64.5 per 100, clicked at $177 on average) and advent (18.4, $28). Paper 2027 calendars get 13 per 100 at $15. One digital calendar page carries about 55 times the clicked value of a paper wall calendar page. So the next cells are dear products chosen by a stated requirement.
+
+- 14 cells with `"test": "wave-5"` in `cells.json`, `min_price` 80, `per_brand` 3: under the new parent 365 `home-office-furniture-and-storage` (enabled, not in the menu) electric standing desks, desk converters, office chairs by weight capacity, lockable filing cabinets, fireproof safes, glass whiteboards, whiteboards of 6 ft and wider; under 335 micro-cut shredders, 4 x 6 label printers, duplex scanners, smart locks with no subscription, photo frames of 15 in and larger; under 128 Wi-Fi weather stations and wall clocks of 30 in and larger. Supply scan of Dec. 13 (5 pages, $80 floor): 27 to 46 listings pass for each, none in the shop.
+- The rules of wave 4 apply (PLAYBOOK 2 set aside for these cells, the text rules, no guide until a cell passes, verdict by clicks and ChatGPT landings per 100 pages on the first Monday a cell is seven days live). Routine 2 takes these first, four a run. Chairs, desks and walking aids: no health, posture or pain claims; sizes and capacities as the listing states them.
+- **No new paper calendar cells** until the weekly review of Dec. 21 has read the 1,160 added from Dec. 10 to 12.
+- **Digital calendars have no new supply** (Dec. 13: 43 to 46 of 50 results already in the shop). They grow only by splits that move live products into a second-fact category (touchscreen, chore chart, mount), which the weekly review designs.
+- Not queued: under-desk walking pads (health claims in most listings), portable monitors (supply is there, 34 pass; hold as reserve), e-ink tablets and time clocks (supply used up).
+
 ## Christmas push (Dec. 8 to Dec. 25, 2026; the owner's order of Dec. 8)
 
 Until Dec. 25 the daily routines run at double volume. After Dec. 25 this section no longer applies; the weekly review of Dec. 28 deletes it.

@@ -1554,8 +1554,330 @@
    "note": "Moves only: 14 live titles in weekly-planners name undated; 31 holds 38. | Dec. 12, 21:07 run: 14 moved out of weekly-planners (47 live after); 52 live.",
    "live": "2026-12-12",
    "products": 52
+  },
+  {
+   "cat": "electric-standing-desks",
+   "status": "open",
+   "test": "wave-5",
+   "want": 40,
+   "min_price": 80,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "electric height-adjustable standing desks whose listing states the desktop size in inches",
+   "must": "standing desk|sit.stand|height adjustable",
+   "queries": [
+    "electric standing desk 48 x 24",
+    "electric standing desk 55 x 28 dual motor",
+    "electric standing desk 63 inch memory presets"
+   ],
+   "added": "2026-12-13",
+   "new": {
+    "title": "Electric Standing Desks by Size",
+    "parent_id": 365,
+    "subtitle": "Electric standing desks compared by desktop size, height range, weight capacity, motors and presets from each listing.",
+    "meta_title": "Electric Standing Desks by Size"
+   }
+  },
+  {
+   "cat": "standing-desk-converters",
+   "status": "open",
+   "test": "wave-5",
+   "want": 40,
+   "min_price": 80,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "desk risers that turn a fixed desk into a sit-stand desk, with the surface width stated",
+   "must": "converter|riser",
+   "queries": [
+    "standing desk converter 36 inch",
+    "standing desk riser 32 inch dual monitor",
+    "electric standing desk converter 40 inch"
+   ],
+   "added": "2026-12-13",
+   "new": {
+    "title": "Standing Desk Converters",
+    "parent_id": 365,
+    "subtitle": "Standing desk converters compared by surface width, height range, weight capacity and keyboard tray from each listing.",
+    "meta_title": "Standing Desk Converters"
+   }
+  },
+  {
+   "cat": "office-chairs-400-lb-capacity",
+   "status": "open",
+   "test": "wave-5",
+   "want": 40,
+   "min_price": 80,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "office chairs whose listing states a weight capacity of 300 lb or more",
+   "must": "(3|4|5)\\d\\d\\s?-?\\s?(lb|lbs|pound)",
+   "queries": [
+    "office chair 400 lb capacity big and tall",
+    "office chair 500 lbs wide seat",
+    "ergonomic office chair 350 lb capacity headrest"
+   ],
+   "added": "2026-12-13",
+   "new": {
+    "title": "Office Chairs Rated for 300 to 500 lb",
+    "parent_id": 365,
+    "subtitle": "Office chairs compared by stated weight capacity, seat width, seat height range and adjustments from each listing.",
+    "meta_title": "Office Chairs Rated for 300 to 500 lb"
+   }
+  },
+  {
+   "cat": "lockable-filing-cabinets",
+   "status": "open",
+   "test": "wave-5",
+   "want": 40,
+   "min_price": 80,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "filing cabinets with a lock, with the drawer count and the file sizes stated",
+   "must": "lock",
+   "queries": [
+    "filing cabinet 3 drawer lockable letter legal",
+    "lateral file cabinet 2 drawer with lock",
+    "mobile file cabinet lock under desk"
+   ],
+   "added": "2026-12-13",
+   "new": {
+    "title": "Filing Cabinets with a Lock",
+    "parent_id": 365,
+    "subtitle": "Lockable filing cabinets compared by drawers, file sizes held, dimensions and material from each listing.",
+    "meta_title": "Filing Cabinets with a Lock"
+   }
+  },
+  {
+   "cat": "fireproof-document-safes",
+   "status": "open",
+   "test": "wave-5",
+   "want": 40,
+   "min_price": 80,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "fireproof safes and boxes for documents whose listing states a fire rating or tested time and temperature",
+   "must": "fire",
+   "queries": [
+    "fireproof safe box documents 1 hour",
+    "fireproof document safe 1700F",
+    "fireproof waterproof safe letter size files"
+   ],
+   "added": "2026-12-13",
+   "new": {
+    "title": "Fireproof Safes for Documents",
+    "parent_id": 365,
+    "subtitle": "Fireproof document safes compared by stated fire rating, inside size, lock type and weight from each listing.",
+    "meta_title": "Fireproof Safes for Documents"
+   }
+  },
+  {
+   "cat": "glass-whiteboards",
+   "status": "open",
+   "test": "wave-5",
+   "want": 40,
+   "min_price": 80,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "glass dry erase boards with the board size stated",
+   "must": "glass",
+   "queries": [
+    "glass whiteboard magnetic 48 x 36",
+    "glass dry erase board 72 x 48",
+    "glass whiteboard 36 x 24 frameless"
+   ],
+   "added": "2026-12-13",
+   "new": {
+    "title": "Glass Whiteboards by Size",
+    "parent_id": 365,
+    "subtitle": "Glass whiteboards compared by size, magnetic surface, mounting and what is included from each listing.",
+    "meta_title": "Glass Whiteboards by Size"
+   }
+  },
+  {
+   "cat": "large-magnetic-whiteboards",
+   "status": "open",
+   "test": "wave-5",
+   "want": 40,
+   "min_price": 80,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "magnetic whiteboards 72 inches wide or more, wall mounted or on a rolling stand",
+   "must": "72|96|6\\s?(ft|feet|\\')|8\\s?(ft|feet|\\')",
+   "queries": [
+    "magnetic whiteboard 72 x 48 aluminum frame",
+    "rolling whiteboard 72 x 40 double sided",
+    "whiteboard 96 x 48 magnetic wall"
+   ],
+   "added": "2026-12-13",
+   "new": {
+    "title": "Large Magnetic Whiteboards, 6 ft and Wider",
+    "parent_id": 365,
+    "subtitle": "Large magnetic whiteboards compared by size, wall or rolling stand, frame and surface from each listing.",
+    "meta_title": "Large Magnetic Whiteboards, 6 ft and Wider"
+   }
+  },
+  {
+   "cat": "micro-cut-paper-shredders",
+   "status": "open",
+   "test": "wave-5",
+   "want": 40,
+   "min_price": 80,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "paper shredders whose listing states micro-cut and a sheet capacity",
+   "must": "micro",
+   "queries": [
+    "paper shredder micro cut 12 sheet",
+    "micro cut shredder 20 sheet 60 minute",
+    "micro cut paper shredder p-5 home office"
+   ],
+   "added": "2026-12-13",
+   "new": {
+    "title": "Micro-Cut Paper Shredders",
+    "parent_id": 335,
+    "subtitle": "Micro-cut shredders compared by sheets per pass, security level, run time and bin size from each listing.",
+    "meta_title": "Micro-Cut Paper Shredders"
+   }
+  },
+  {
+   "cat": "thermal-label-printers",
+   "status": "open",
+   "test": "wave-5",
+   "want": 40,
+   "min_price": 80,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "thermal shipping label printers that print 4 x 6 inch labels",
+   "must": "4\\s?\"?\\s?x\\s?6|4x6",
+   "queries": [
+    "thermal label printer 4x6 bluetooth shipping",
+    "shipping label printer 4x6 usb 300dpi",
+    "wireless thermal label printer 4 x 6"
+   ],
+   "added": "2026-12-13",
+   "new": {
+    "title": "Thermal Label Printers, 4 x 6",
+    "parent_id": 335,
+    "subtitle": "4 x 6 thermal label printers compared by connection, print speed, resolution and label widths from each listing.",
+    "meta_title": "Thermal Label Printers, 4 x 6"
+   }
+  },
+  {
+   "cat": "document-scanners-duplex",
+   "status": "open",
+   "test": "wave-5",
+   "want": 40,
+   "min_price": 80,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "document scanners with an automatic feeder that scan both sides, with pages per minute stated",
+   "must": "duplex|two.sided|double.sided",
+   "queries": [
+    "document scanner duplex ppm automatic feeder",
+    "duplex document scanner 40 ppm wireless",
+    "portable document scanner duplex usb"
+   ],
+   "added": "2026-12-13",
+   "new": {
+    "title": "Duplex Document Scanners",
+    "parent_id": 335,
+    "subtitle": "Duplex document scanners compared by pages per minute, feeder capacity, connection and daily volume from each listing.",
+    "meta_title": "Duplex Document Scanners"
+   }
+  },
+  {
+   "cat": "smart-locks-no-subscription",
+   "status": "open",
+   "test": "wave-5",
+   "want": 40,
+   "min_price": 80,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "keypad or fingerprint smart door locks whose listing states no subscription or no monthly fee",
+   "must": "no (monthly|subscription)|subscription[- ]free|without (a )?subscription|no monthly fee",
+   "queries": [
+    "smart lock keypad fingerprint no subscription",
+    "keyless entry door lock no monthly fee app",
+    "smart deadbolt fingerprint no subscription"
+   ],
+   "added": "2026-12-13",
+   "new": {
+    "title": "Keypad Smart Locks With No Subscription",
+    "parent_id": 335,
+    "subtitle": "Smart locks with no subscription, compared by unlock methods, connection, battery and door fit from each listing.",
+    "meta_title": "Keypad Smart Locks With No Subscription"
+   }
+  },
+  {
+   "cat": "15-inch-digital-photo-frames",
+   "status": "open",
+   "test": "wave-5",
+   "want": 40,
+   "min_price": 80,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "digital picture frames with a screen of 15 inches or more",
+   "must": "1[5-9](\\.\\d)?\\s?-?\\s?(inch|in\\b|\")|2\\d(\\.\\d)?\\s?-?\\s?(inch|in\\b|\")",
+   "queries": [
+    "digital picture frame 15.6 inch wifi 32gb",
+    "large digital photo frame 21.5 inch",
+    "digital picture frame 17 inch touch screen"
+   ],
+   "added": "2026-12-13",
+   "new": {
+    "title": "Digital Photo Frames, 15 Inches and Larger",
+    "parent_id": 335,
+    "subtitle": "Digital photo frames of 15 inches and larger, compared by screen size, resolution, storage and subscription terms.",
+    "meta_title": "Digital Photo Frames, 15 Inches and Larger"
+   }
+  },
+  {
+   "cat": "wifi-weather-stations",
+   "status": "open",
+   "test": "wave-5",
+   "want": 40,
+   "min_price": 80,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "home weather stations with an outdoor sensor and a Wi-Fi connection",
+   "must": "wi-?fi",
+   "queries": [
+    "weather station wifi color display outdoor sensor",
+    "wifi weather station rain gauge wind",
+    "home weather station wifi 7 in 1"
+   ],
+   "added": "2026-12-13",
+   "new": {
+    "title": "Wi-Fi Weather Stations",
+    "parent_id": 128,
+    "subtitle": "Wi-Fi weather stations compared by sensors, display size, transmission range and power from each listing.",
+    "meta_title": "Wi-Fi Weather Stations"
+   }
+  },
+  {
+   "cat": "wall-clocks-30-inch-and-larger",
+   "status": "open",
+   "test": "wave-5",
+   "want": 40,
+   "min_price": 80,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "wall clocks 30 inches wide or more",
+   "must": "(3\\d|4\\d|5\\d|60)\\s?-?\\s?(inch|in\\b|\")",
+   "queries": [
+    "large wall clock 30 inch oversized",
+    "wall clock 36 inch metal",
+    "oversized wall clock 40 inch farmhouse"
+   ],
+   "added": "2026-12-13",
+   "new": {
+    "title": "Wall Clocks, 30 Inches and Larger",
+    "parent_id": 128,
+    "subtitle": "Wall clocks of 30 inches and more, compared by diameter, material, movement and battery from each listing.",
+    "meta_title": "Wall Clocks, 30 Inches and Larger"
+   }
   }
  ],
  "push": "Christmas push Dec. 8 to 25, 2026: four cells a day (shop/ROUTINES.md)",
- "tests": "Test wave 1 (Dec. 8, 2026): cells with \"test\": \"wave-1\" open one small category each in a product shape not yet tried. Judged by Routine 5 seven days after going live (shop/ROUTINES.md, Tests). Test wave 2 (Dec. 9, 2026): eleven cells with \"test\": \"wave-2\", all in shapes the shop does not hold (a supply scan on Dec. 9 found 0 to 4 of the first 20 listings in the shop for each). Test wave 4 (Dec. 10, 2026, the owner's order): eight cells with \"test\": \"wave-4\" outside the calendar subject, in the shape that sells digital calendars (a measured fact plus the subscription or connection term shoppers ask assistants about). Supply scan of Dec. 10: 22 to 43 listings pass the filters in five pages for each."
+ "tests": "Test wave 1 (Dec. 8, 2026): cells with \"test\": \"wave-1\" open one small category each in a product shape not yet tried. Judged by Routine 5 seven days after going live (shop/ROUTINES.md, Tests). Test wave 2 (Dec. 9, 2026): eleven cells with \"test\": \"wave-2\", all in shapes the shop does not hold (a supply scan on Dec. 9 found 0 to 4 of the first 20 listings in the shop for each). Test wave 4 (Dec. 10, 2026, the owner's order): eight cells with \"test\": \"wave-4\" outside the calendar subject, in the shape that sells digital calendars (a measured fact plus the subscription or connection term shoppers ask assistants about). Supply scan of Dec. 10: 22 to 43 listings pass the filters in five pages for each. Wave 5 (Dec. 13, 2026): 14 cells of $80 and over outside the calendar subject (ROUTINES.md, \"Test wave 5\")."
 }
