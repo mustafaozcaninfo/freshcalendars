@@ -1,10 +1,10 @@
 # Search Console (generated, do not edit)
 
-Read 2026-12-13T01:09 UTC for sc-domain:freshcalendars.com. Windows end 3 days before the read (Search Console data is late). Source: `scripts/news-gsc.mjs`, daily. Web, image and Discover results are separate: each section says which.
+Read 2026-12-13T09:13 UTC for sc-domain:freshcalendars.com. Windows end 3 days before the read (Search Console data is late). Source: `scripts/news-gsc.mjs`, daily. Web, image and Discover results are separate: each section says which.
 
 ## Gate for the phase decision (docs/DESK.md)
 
-- PASS: At least 60% of /news/ URLs published 7 to 21 days ago are indexed — 89% (63 of 71 sampled)
+- PASS: At least 60% of /news/ URLs published 7 to 21 days ago are indexed — 90% (64 of 71 sampled)
 - PASS: /news/ clicks and impressions did not fall two weeks in a row — no
 - CHECK: No manual action and no security issue — not in the API: check Search Console > Security & Manual Actions
 
@@ -292,16 +292,15 @@ Ranking in web results but absent from image results (hero alt text, caption, fi
 
 ## Indexing
 
-Sample of 90 stories published 2 to 21 days ago (the gate counts the 71 that are 7 to 21 days old): 82 Submitted and indexed, 8 Excluded by ‘noindex’ tag.
+Sample of 90 stories published 2 to 21 days ago (the gate counts the 71 that are 7 to 21 days old): 83 Submitted and indexed, 7 Excluded by ‘noindex’ tag.
 
-- not indexed: /news/nyt-connections-hints-answers-november-23-2026-1261/ (Excluded by ‘noindex’ tag), 21 days old
-- not indexed: /news/nyt-connections-sports-edition-hints-answers-november-22-2026-790/ (Excluded by ‘noindex’ tag), 21 days old
-- not indexed: /news/nyt-connections-sports-edition-hints-answers-november-23-2026-791/ (Excluded by ‘noindex’ tag), 20 days old
-- not indexed: /news/swac-championship-game-2026-date-kickoff-time-tv/ (Excluded by ‘noindex’ tag), 19 days old
-- not indexed: /news/contexto-answer-hints-november-26-2026-1530/ (Excluded by ‘noindex’ tag), 18 days old
-- not indexed: /news/nyt-connections-sports-edition-hints-answers-november-27-2026-795/ (Excluded by ‘noindex’ tag), 16 days old
-- not indexed: /news/contexto-answer-hints-november-29-2026-1533/ (Excluded by ‘noindex’ tag), 15 days old
-- not indexed: /news/is-best-buy-open-christmas-day-2026-christmas-eve-hours/ (Excluded by ‘noindex’ tag), 12 days old
+- not indexed: /news/waffle-answer-hints-today-november-22-2026-1766/ (Excluded by ‘noindex’ tag), 21 days old
+- not indexed: /news/nyt-crossword-answers-november-23-2026/ (Excluded by ‘noindex’ tag), 20 days old
+- not indexed: /news/nyt-connections-hints-answers-november-24-2026-1262/ (Excluded by ‘noindex’ tag), 20 days old
+- not indexed: /news/blossom-word-game-answers-november-23-2026/ (Excluded by ‘noindex’ tag), 20 days old
+- not indexed: /news/nyt-mini-crossword-answers-november-25-2026/ (Excluded by ‘noindex’ tag), 18 days old
+- not indexed: /news/contexto-answer-hints-november-28-2026-1532/ (Excluded by ‘noindex’ tag), 16 days old
+- not indexed: /news/nyt-spelling-bee-hints-answers-november-30-2026/ (Excluded by ‘noindex’ tag), 14 days old
 
 ## Sitemaps
 
