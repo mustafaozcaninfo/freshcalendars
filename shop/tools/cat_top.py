@@ -76,6 +76,7 @@ def check(slugs):
         miss = nums(txt) - allnum
         if miss: e.append(f'numbers in answer or questions not in any listing {sorted(miss)}')
         full = txt + ' ' + ' '.join(x['need'] + ' ' + x['why'] for x in r)
+        for p in P.values(): full = full.replace(p['name'], ' ')   # our own page titles are not wording (a safe is named "Safe")
         b = sorted({m.group(0).lower() for m in BAN.finditer(full)})
         if b: e.append(f'banned wording {b}')
         if '<' in full: e.append('HTML in text')

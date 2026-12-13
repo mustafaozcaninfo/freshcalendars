@@ -1665,7 +1665,7 @@
   },
   {
    "cat": "fireproof-document-safes",
-   "status": "open",
+   "status": "live",
    "test": "wave-5",
    "want": 40,
    "min_price": 80,
@@ -1684,11 +1684,15 @@
     "parent_id": 365,
     "subtitle": "Fireproof document safes compared by stated fire rating, inside size, lock type and weight from each listing.",
     "meta_title": "Fireproof Safes for Documents"
-   }
+   },
+   "cid": 370,
+   "live": "2026-12-13",
+   "products": 18,
+   "note": "Dec. 13, 21:07 run: 36 imported (3 safes with only a fireproof bag taken out at the pick), 18 live, 18 rejected by the writers (14 state no fire rating, time or temperature for the safe itself, 3 name only a fireproof bag, 1 fabric case)."
   },
   {
    "cat": "glass-whiteboards",
-   "status": "open",
+   "status": "live",
    "test": "wave-5",
    "want": 40,
    "min_price": 80,
@@ -1707,7 +1711,11 @@
     "parent_id": 365,
     "subtitle": "Glass whiteboards compared by size, magnetic surface, mounting and what is included from each listing.",
     "meta_title": "Glass Whiteboards by Size"
-   }
+   },
+   "cid": 371,
+   "live": "2026-12-13",
+   "products": 38,
+   "note": "Dec. 13, 21:07 run: 39 imported (1 acrylic board taken out at the pick), 38 live, 1 rejected (copy)."
   },
   {
    "cat": "large-magnetic-whiteboards",
