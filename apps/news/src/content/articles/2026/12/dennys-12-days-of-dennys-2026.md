@@ -106,7 +106,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [dennys-christmas-day-2026-open-hours, el-pollo-loco-twelve-days-of-pollo-2026, einstein-bros-12-days-of-everything-2026-december-9-half-dozen]
+related: [dennys-christmas-day-2026-open-hours, el-pollo-loco-twelve-days-of-pollo-2026, the-melt-free-meltburger-december-15-2026]
 downloads:
   - group: "12 Days of Denny's 2026 printables"
     title: "12 Days of Denny's 2026: Deals Dec. 12-23"

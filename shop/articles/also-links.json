@@ -97,5 +97,9 @@
  "5-x-8-weekly-planners-under-20": {"say": "For a smaller page, see [5 x 8 weekly planners under $20 by cost per month].", "from": ["weekly-planners-8-5-x-11-under-20", "blue-sky-planner-alternatives"]},
  "bezend-appointment-book-review": {"say": "For one four-column book read line by line, see the [BEZEND 2027 appointment book review].", "from": ["appointment-books-15-minute-slots", "salon-appointment-books"]},
  "digital-chore-chart-calendars-under-150": {"say": "For 15.6 inch screens with a chore chart, see [digital chore chart calendars under $150].", "from": ["digital-calendars-under-150", "15-inch-digital-calendars"]},
- "skylight-calendar-vs-dragon-touch": {"say": "To set Skylight beside a lower-priced brand, see [Skylight Calendar vs Dragon Touch at 15 inches].", "from": ["skylight-calendar-alternatives", "skylight-calendar-vs-hearth-display"]}
+ "skylight-calendar-vs-dragon-touch": {"say": "To set Skylight beside a lower-priced brand, see [Skylight Calendar vs Dragon Touch at 15 inches].", "from": ["skylight-calendar-alternatives", "skylight-calendar-vs-hearth-display"]},
+ "9-x-11-monthly-planners-under-15": {"say": "For large monthly books in the lowest price band, see [9 x 11 monthly planners under $15].", "from": ["best-monthly-planners", "two-year-monthly-planners-under-10"]},
+ "15-month-planners-under-20": {"say": "For books that run past twelve months, see [15 month planners under $20].", "from": ["at-a-glance-vs-blue-sky-planners", "academic-planner-vs-calendar-year-planner"]},
+ "vod-vs-mseeker-digital-calendar": {"say": "For two 32GB touchscreens read side by side, see [VOD vs MSEEKER digital calendars].", "from": ["15-inch-digital-calendars-no-subscription", "skylight-calendar-vs-dragon-touch"]},
+ "traceform-a5-weekly-planner-review": {"say": "For one A5 soft cover weekly read from its listing, see the [Traceform A5 weekly planner review].", "from": ["best-a5-planners", "best-weekly-planners"]}
 }
