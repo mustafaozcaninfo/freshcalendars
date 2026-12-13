@@ -87,7 +87,7 @@ internalLinks:
     label: "When is New Year's Day?"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [times-square-ball-drop-2026-time-how-to-watch-time-zones, abc-christmas-schedule-2026-cma-country-christmas-disney-parade, new-years-countdown-2027-midnight-every-time-zone]
+related: [times-square-ball-drop-2026-time-how-to-watch-time-zones, new-years-eve-tv-2026-specials-schedule, new-years-countdown-2027-midnight-every-time-zone]
 faq:
   - q: "Is New Year's Rockin' Eve on Disney+ in 2027?"
     a: "Yes. ABC says the 2027 show simulcasts on Disney+ alongside the ABC broadcast, a first for the franchise. ABC has not said which Disney+ plans include it."

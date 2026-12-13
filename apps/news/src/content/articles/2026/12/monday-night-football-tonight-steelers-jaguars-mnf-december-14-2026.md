@@ -1,6 +1,6 @@
 ---
 title: "Monday Night Football: Steelers at Jaguars, Dec. 14, 8:15 p.m. ET"
-description: "Steelers at Jaguars kicks off Mon., Dec. 14, 2026, at 8:15 p.m. ET on ESPN. Kickoff in every time zone, local channels in both cities and the Monday games left."
+description: "Steelers at Jaguars kicks off Mon., Dec. 14, 2026, at 8:15 p.m. ET on ESPN. Kickoff in every time zone, local channels and the Monday games left."
 type: news
 publishedAt: "2026-12-13T10:35:00-05:00"
 authors: [jessica-hartwell]

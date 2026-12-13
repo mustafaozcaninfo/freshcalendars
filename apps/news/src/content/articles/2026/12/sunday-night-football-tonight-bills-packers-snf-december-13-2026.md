@@ -1,6 +1,6 @@
 ---
 title: "Sunday Night Football: Bills at Packers, Dec. 13, 8:20 p.m. ET"
-description: "Bills at Packers is Sunday Night Football on Dec. 13, 2026, 8:20 p.m. ET on NBC. Kickoff in every U.S. time zone, the games still to come and a printable guide."
+description: "Bills at Packers is Sunday Night Football on Dec. 13, 2026, at 8:20 p.m. ET on NBC. Kickoff in every U.S. time zone, games still to come, printable guide."
 type: news
 publishedAt: "2026-12-13T10:35:00-05:00"
 authors: [jessica-hartwell]
