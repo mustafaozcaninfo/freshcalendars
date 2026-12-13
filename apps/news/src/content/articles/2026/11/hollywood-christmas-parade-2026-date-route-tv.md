@@ -151,7 +151,7 @@ draft: false
 | The CW airing | Fri., Dec. 18 | 8:00 to 10:00 p.m. ET/PT | The CW |
 | The CW encore | Thu., Dec. 24 | 8:00 to 10:00 p.m. ET/PT | The CW |
 
-The organizer's home page gave the parade date as "Sunday, November 29th, 2026," and Xinhua reported it took place on Sunday, Nov. 29. The 6 p.m. start comes from the two newsrooms; the Beverly Press story is dated Nov. 12 and MyNewsLA's Nov. 6. In 2025 the organizer's page also gave a 6:00 p.m. start. The parade is in Los Angeles, so the parade-day times are Pacific Time (PT). The CW airings run 8:00 to 10:00 p.m. in both ET and PT.
+The organizer's home page gave the parade date as "Sunday, November 29th, 2026," and Xinhua reported it took place on Sunday, Nov. 29. The 6 p.m. start comes from the two newsrooms; the Beverly Press story is dated Nov. 12 and MyNewsLA's Nov. 6. In 2025 the organizer's page also gave a 6:00 p.m. start. The parade is in Los Angeles, so the parade-day times are Pacific Time (PT): the 5:30 p.m. pre-parade show was 8:30 p.m. ET and the 6 p.m. step-off 9 p.m. ET. The CW airings run 8:00 to 10:00 p.m. in both ET and PT.
 
 The CW's Oct. 27 release said Santa and his reindeer close the parade. It named Erik Estrada, Laura McKenzie and Elizabeth Stanton as hosts and added Dean Cain as the fourth. MyNewsLA and the Beverly Press named Montel Williams instead of Cain, so the fourth host is not settled in our sources. The organizer's own "Meet the hosts" section showed photos labeled Elizabeth, Erik, Laura and Montel. For other holiday programming on The CW and the other networks, see our [Christmas movies on TV schedule](/news/christmas-movies-on-tv-2026-schedule-by-channel/).
 
