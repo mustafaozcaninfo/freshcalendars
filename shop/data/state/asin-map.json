@@ -6265,7 +6265,7 @@
 },
 "1155": {
 "asin": "1631737848",
-"cat": "travel-and-reading-journals",
+"cat": "guided-journals",
 "other": false,
 "slug": "book-journal-reading-log-for-book-lovers-readers-audiobooks"
 },
@@ -6361,7 +6361,7 @@
 },
 "1157": {
 "asin": "B0GXKSWZ23",
-"cat": "travel-and-reading-journals",
+"cat": "guided-journals",
 "other": false,
 "slug": "reading-log-for-book-lovers-a-book-tracker-journal"
 },
@@ -6583,7 +6583,7 @@
 },
 "1161": {
 "asin": "B0H9RSZR2Q",
-"cat": "travel-and-reading-journals",
+"cat": "guided-journals",
 "other": false,
 "slug": "reading-journal-a-simple-book-log-for-book-lovers"
 },
@@ -20089,7 +20089,7 @@
 },
 "1915": {
 "asin": "B0BX99Z6MW",
-"cat": "self-care-journals",
+"cat": "fitness-and-wellness-journals",
 "other": false,
 "slug": "clever-fox-self-care-journal"
 },
@@ -20359,7 +20359,7 @@
 },
 "1994": {
 "asin": "B0FGWTBJX2",
-"cat": "travel-and-reading-journals",
+"cat": "guided-journals",
 "other": false,
 "slug": "travel-journal-itinerary-organizer"
 },
@@ -20467,7 +20467,7 @@
 },
 "2022": {
 "asin": "B079ZT4676",
-"cat": "travel-and-reading-journals",
+"cat": "guided-journals",
 "other": false,
 "slug": "moleskine-passion-journal-books-hard-cover-large-steel-blue"
 },
@@ -20545,7 +20545,7 @@
 },
 "2047": {
 "asin": "B0BFFNZBYW",
-"cat": "self-care-journals",
+"cat": "fitness-and-wellness-journals",
 "other": false,
 "slug": "clever-fox-self-care-journal-pocket"
 },
@@ -20569,7 +20569,7 @@
 },
 "2051": {
 "asin": "B09HC96K78",
-"cat": "self-care-journals",
+"cat": "fitness-and-wellness-journals",
 "other": false,
 "slug": "clever-fox-self-care-journal-rose-gold"
 },
@@ -20665,7 +20665,7 @@
 },
 "2077": {
 "asin": "B0G94XHQDK",
-"cat": "self-care-journals",
+"cat": "fitness-and-wellness-journals",
 "other": false,
 "slug": "clever-fox-mental-health-anxiety-journal"
 },
@@ -21889,25 +21889,25 @@
 },
 "2394": {
 "asin": "B0865YX5WR",
-"cat": "travel-and-reading-journals",
+"cat": "guided-journals",
 "other": false,
 "slug": "clever-fox-travel-journal-vacation-planner-organizer-5-8x8-3"
 },
 "2395": {
 "asin": "B0D5CQ91KQ",
-"cat": "travel-and-reading-journals",
+"cat": "guided-journals",
 "other": false,
 "slug": "clever-fox-travel-journal-vacation-planner-organizer-3-7x6-7-pocket"
 },
 "2396": {
 "asin": "B0F8W1TMF5",
-"cat": "travel-and-reading-journals",
+"cat": "guided-journals",
 "other": false,
 "slug": "clever-fox-usa-travel-journal-50-states-planner-organizer"
 },
 "2398": {
 "asin": "B0DBZFQDS8",
-"cat": "travel-and-reading-journals",
+"cat": "guided-journals",
 "other": false,
 "slug": "clever-fox-reading-journal-premium-book-tracker-log"
 },
@@ -21979,7 +21979,7 @@
 },
 "243": {
 "asin": "B0D9KNQV32",
-"cat": "travel-and-reading-journals",
+"cat": "guided-journals",
 "other": false,
 "slug": "zicoto-beautiful-reading-journal-sage-linen-hardcover"
 },
@@ -22333,7 +22333,7 @@
 },
 "256": {
 "asin": "B0GXVGJJQM",
-"cat": "travel-and-reading-journals",
+"cat": "guided-journals",
 "other": false,
 "slug": "reading-journal-for-book-lovers-linen-hardcover-with-slipcase"
 },
@@ -22909,7 +22909,7 @@
 },
 "2697": {
 "asin": "B095P55F21",
-"cat": "dream-and-creative-journals",
+"cat": "guided-journals",
 "other": false,
 "slug": "dream-journal-notebook-with-guided-prompts-moon-and-stars"
 },
@@ -22921,7 +22921,7 @@
 },
 "2706": {
 "asin": "B09KN9YLT4",
-"cat": "dream-and-creative-journals",
+"cat": "guided-journals",
 "other": false,
 "slug": "music-journal-hardcover-manuscript-notebook-12-staves-100"
 },
@@ -23125,7 +23125,7 @@
 },
 "2798": {
 "asin": "1593594283",
-"cat": "travel-and-reading-journals",
+"cat": "guided-journals",
 "other": false,
 "slug": "travel-journal-compact-journal-series-peter-pauper-press"
 },
@@ -23137,7 +23137,7 @@
 },
 "2801": {
 "asin": "B0851MYBD7",
-"cat": "travel-and-reading-journals",
+"cat": "guided-journals",
 "other": false,
 "slug": "reading-log-for-100-books-with-prompts-wishlist-and-loan"
 },
@@ -23179,7 +23179,7 @@
 },
 "2821": {
 "asin": "B0BY937RKQ",
-"cat": "self-care-journals",
+"cat": "fitness-and-wellness-journals",
 "other": false,
 "slug": "clever-fox-self-love-journal-1794339743-4374"
 },
@@ -23197,13 +23197,13 @@
 },
 "2826": {
 "asin": "B0DBZ644H8",
-"cat": "self-care-journals",
+"cat": "fitness-and-wellness-journals",
 "other": false,
 "slug": "clever-fox-self-care-journal-premium"
 },
 "2827": {
 "asin": "B0F8NJDB92",
-"cat": "kids-and-teen-journals",
+"cat": "lined-journals",
 "other": false,
 "slug": "mood-tracker-journal-set-for-teen-girls-women"
 },
@@ -23257,19 +23257,19 @@
 },
 "2844": {
 "asin": "B09P52G2ZF",
-"cat": "kids-and-teen-journals",
+"cat": "lined-journals",
 "other": false,
 "slug": "cagie-blue-locking-diary-b6-296-gold-edged-pages"
 },
 "2845": {
 "asin": "B01KXZ35S0",
-"cat": "kids-and-teen-journals",
+"cat": "lined-journals",
 "other": false,
 "slug": "smitco-girls-diary-with-lock-key"
 },
 "2847": {
 "asin": "B09QY3QMFM",
-"cat": "self-care-journals",
+"cat": "fitness-and-wellness-journals",
 "other": false,
 "slug": "promptly-self-love-journal-52-weeks-wildflower-linen"
 },
@@ -23335,7 +23335,7 @@
 },
 "2868": {
 "asin": "1452174849",
-"cat": "kids-and-teen-journals",
+"cat": "lined-journals",
 "other": false,
 "slug": "just-between-us-interactive-mother-daughter-journal-chronicle-books"
 },
@@ -23389,7 +23389,7 @@
 },
 "2876": {
 "asin": "B0DNLT3J7Y",
-"cat": "self-care-journals",
+"cat": "fitness-and-wellness-journals",
 "other": false,
 "slug": "mental-health-guided-journal-undated-12-week-cbt-reset"
 },
@@ -23401,7 +23401,7 @@
 },
 "2878": {
 "asin": "1792339496",
-"cat": "self-care-journals",
+"cat": "fitness-and-wellness-journals",
 "other": false,
 "slug": "worry-for-nothing-guided-anxiety-journal-cbt-mental-health-journal"
 },
