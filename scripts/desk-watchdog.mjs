@@ -26,7 +26,9 @@ const GRACE = 20 * MIN;      // the session itself merges right after CI; give i
 const NO_CI = 20 * MIN;      // a head commit this old with no checks never got a CI run
 const STALL = 3 * H;         // docs/DESK.md "Claiming"
 const SILENT = 8 * H;        // writers run every 6 h; one missed run shows here
-const OLD_MERGED = 6 * H;    // a branch in main younger than this may be a run that has not committed yet
+const OLD_MERGED = 6 * H;
+const REFRESH_MSG = "Merge main (desk watchdog: CI was red behind a green main)";
+const MAX_REFRESH = 2;       // times main is merged into one red desk pull request before a person is asked    // a branch in main younger than this may be a run that has not committed yet
 // Lines both sides add to these files belong together (docs/DESK.md "Writer rules").
 const UNION = ["docs/desk/*.md"];
 
@@ -75,6 +77,30 @@ const forks = allPrs.filter((p) => p.isCrossRepository !== false);
 if (forks.length) attention.push(`pull request(s) from outside this repository, not handled by the watchdog (review by hand, never merge unread): ${forks.map((p) => `#${p.number}`).join(", ")}`);
 const openHeads = new Set(prs.map((p) => p.headRefName));
 
+// Main's own CI, read first: a red desk pull request is refreshed only from a green main.
+const mainRuns = JSON.parse(gh("run", "list", "--workflow", "ci.yml", "--branch", "main", "--event", "push", "--limit", "5",
+  "--json", "conclusion,status,createdAt,url"));
+const lastDone = mainRuns.find((r) => r.status === "completed");
+const behindMain = (ref) => spawnSync("git", ["merge-base", "--is-ancestor", "origin/main", ref]).status !== 0;
+
+/**
+ * The newest check run of each name on a commit. The pull request's own rollup is empty once the
+ * watchdog has pushed to the branch: that push's pull_request run waits for an approval nobody
+ * gives ("action_required"), and the rollup then shows nothing, not even the runs the watchdog
+ * started (workflow_dispatch). Read from the rollup alone, such a pull request looked as if no CI
+ * had ever run: it was started again every 30 minutes and never merged (Dec. 13, 2026).
+ */
+function commitChecks(sha) {
+  const runs = JSON.parse(gh("api", `repos/{owner}/{repo}/commits/${sha}/check-runs?per_page=100`,
+    "--jq", '[.check_runs[] | select(.app.slug == "github-actions") | {name, status, conclusion, startedAt: .started_at, completedAt: .completed_at}]'));
+  const newest = new Map();
+  for (const r of runs) {
+    const old = newest.get(r.name);
+    if (!old || Date.parse(r.startedAt ?? 0) > Date.parse(old.startedAt ?? 0)) newest.set(r.name, r);
+  }
+  return [...newest.values()].map((r) => ({ ...r, status: r.status?.toUpperCase(), conclusion: r.conclusion?.toUpperCase() }));
+}
+
 // 1. Desk pull requests. Each one is handled on its own: an error is reported and the run goes on,
 // so one bad pull request never stops the merges, the publish, the cleanup or the report.
 let merged = 0;
@@ -93,7 +119,8 @@ function deskPr(pr, tag) {
   const ref = `origin/${pr.headRefName}`;
   if (pr.mergeable === "CONFLICTING") { mergeMain(pr, tag); return 0; }
   if (pr.mergeable !== "MERGEABLE") return 0; // GitHub is still working it out; next run
-  const checks = (pr.statusCheckRollup ?? []).map((c) => ({
+  const rollup = pr.statusCheckRollup?.length ? pr.statusCheckRollup : commitChecks(pr.headRefOid);
+  const checks = rollup.map((c) => ({
     name: c.name ?? c.context,
     done: c.status ? c.status === "COMPLETED" : c.state !== "PENDING",
     ok: ["SUCCESS", "SKIPPED", "NEUTRAL"].includes(c.conclusion ?? c.state),
@@ -106,7 +133,15 @@ function deskPr(pr, tag) {
   }
   if (checks.some((c) => !c.done)) return 0;
   const failed = checks.filter((c) => !c.ok).map((c) => c.name);
-  if (failed.length) { attention.push(`${tag}: CI failed (${failed.join(", ")}); needs a fix commit`); return 0; }
+  if (failed.length) {
+    // The writer's session is over, so nobody merges main in. When the branch is behind a green
+    // main the failure may be main's own, fixed since (the build ran out of memory on every pull
+    // request on Dec. 12-13, 2026): merge main in and run CI again, a few times at most.
+    const refreshed = git("log", "--format=%s", `origin/main..${ref}`).split("\n").filter((l) => l === REFRESH_MSG).length;
+    if (lastDone?.conclusion === "success" && behindMain(ref) && refreshed < MAX_REFRESH) mergeMain(pr, tag, `CI failed (${failed.join(", ")}) behind a green main`, REFRESH_MSG);
+    else attention.push(`${tag}: CI failed (${failed.join(", ")}); needs a fix commit`);
+    return 0;
+  }
   const green = Math.max(...checks.map((c) => c.at));
   if (NOW - green < GRACE) return 0;
   // Main's copy of the scope rule, so the pull request cannot change the check that judges it.
@@ -129,21 +164,21 @@ if (merged) act("starting CI on main so the merged stories publish", () => gh("w
 // 1b. Main itself red: a red main is never published and every open pull request inherits the failure,
 // so it is the first thing a person should see. A red pull request that is only behind a main that has
 // since gone green needs main merged in, not a fix.
-const mainRuns = JSON.parse(gh("run", "list", "--workflow", "ci.yml", "--branch", "main", "--event", "push", "--limit", "5",
-  "--json", "conclusion,status,createdAt,url"));
-const lastDone = mainRuns.find((r) => r.status === "completed");
 if (lastDone && lastDone.conclusion === "failure") attention.push(`main CI is red (${ago(Date.parse(lastDone.createdAt))}): ${lastDone.url}; nothing publishes until it is fixed`);
 else if (lastDone) {
   for (const pr of prs) {
     if (pr.isDraft || DESK_PR.test(pr.title)) continue;
     const red = (pr.statusCheckRollup ?? []).some((c) => (c.conclusion ?? c.state) === "FAILURE");
-    if (red && !inMain(`origin/${pr.headRefName}`) && spawnSync("git", ["merge-base", "--is-ancestor", "origin/main", `origin/${pr.headRefName}`]).status !== 0)
+    if (red && !inMain(`origin/${pr.headRefName}`) && behindMain(`origin/${pr.headRefName}`))
       attention.push(`#${pr.number} ${pr.title.slice(0, 60)}: CI red and the branch is behind a green main; merge main in and re-run CI`);
   }
 }
 
-/** Merges main into a conflicting desk branch when only UNION files conflict, then starts its CI. */
-function mergeMain(pr, tag) {
+/**
+ * Merges main into a desk branch, then starts its CI: a conflicting branch when only UNION files
+ * conflict, or (with `why`) a red branch that is behind a green main.
+ */
+function mergeMain(pr, tag, why = "conflicted with main in queue lines only", msg = "Merge main (desk watchdog: queue lines from both sides)") {
   const b = pr.headRefName;
   const dir = path.join(tmpdir(), `desk-watchdog-${pr.number}`);
   try {
@@ -152,8 +187,8 @@ function mergeMain(pr, tag) {
     writeFileSync(attrs, UNION.map((p) => `${p} merge=union\n`).join(""));
     const wt = (...a) => execFileSync("git", ["-C", dir, ...a], { encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }).trim();
     wt("-c", `core.attributesFile=${attrs}`, "-c", "user.name=github-actions[bot]",
-      "-c", "user.email=41898282+github-actions[bot]@users.noreply.github.com", "merge", "--no-edit", "-m", "Merge main (desk watchdog: queue lines from both sides)", "origin/main");
-    act(`${tag}: conflicted with main in queue lines only; merged main, kept both sides, starting CI`, () => {
+      "-c", "user.email=41898282+github-actions[bot]@users.noreply.github.com", "merge", "--no-edit", "-m", msg, "origin/main");
+    act(`${tag}: ${why}; merged main, kept both sides of the queue files, starting CI`, () => {
       wt("push", "-q", "origin", `HEAD:refs/heads/${b}`);
       gh("workflow", "run", "ci.yml", "--ref", b);
     });
