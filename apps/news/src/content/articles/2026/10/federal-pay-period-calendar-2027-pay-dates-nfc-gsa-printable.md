@@ -3,7 +3,7 @@ title: "Federal Pay Period Calendar 2027 Printable: 26 Pay Dates, Holidays"
 description: "The 2027 federal pay calendar has 26 pay dates, every other Thursday from Jan. 7 to Dec. 23. Printable with pay periods, transfer dates and holidays."
 type: news
 publishedAt: "2026-10-27T11:58:00-04:00"
-updatedAt: "2026-12-13T11:40:00-05:00"
+updatedAt: "2026-12-13T11:15:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["2027 pay period calendar", "federal pay period calendar 2027", "nfc pay period calendar 2027", "gsa payroll calendar 2027", "2027 federal pay dates"]
