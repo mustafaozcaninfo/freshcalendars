@@ -1526,7 +1526,7 @@
   {
    "cat": "hardcover-planners",
    "cid": 364,
-   "status": "open",
+   "status": "live",
    "from": "weekly-planners",
    "want": 0,
    "move_max": 11,
@@ -1535,12 +1535,14 @@
    "must": "hardcover|hard cover",
    "queries": [],
    "added": "2026-12-12",
-   "note": "Moves only: 11 live titles in weekly-planners (71 live) name a hardcover; 364 holds 28. Brings weekly-planners to 60."
+   "note": "Moves only: 11 live titles in weekly-planners (71 live) name a hardcover; 364 holds 28. Brings weekly-planners to 60. | Dec. 12, 21:07 run: 10 moved out of weekly-planners (108, an undated A6 hardcover, went to undated-planners instead); 38 live.",
+   "live": "2026-12-12",
+   "products": 38
   },
   {
    "cat": "undated-planners",
    "cid": 31,
-   "status": "open",
+   "status": "live",
    "from": "weekly-planners",
    "want": 0,
    "move_max": 14,
@@ -1549,7 +1551,9 @@
    "must": "undated",
    "queries": [],
    "added": "2026-12-12",
-   "note": "Moves only: 14 live titles in weekly-planners name undated; 31 holds 38."
+   "note": "Moves only: 14 live titles in weekly-planners name undated; 31 holds 38. | Dec. 12, 21:07 run: 14 moved out of weekly-planners (47 live after); 52 live.",
+   "live": "2026-12-12",
+   "products": 52
   }
  ],
  "push": "Christmas push Dec. 8 to 25, 2026: four cells a day (shop/ROUTINES.md)",

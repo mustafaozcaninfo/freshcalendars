@@ -3,7 +3,7 @@ title: "Stonehaven Fireballs 2026: Midnight Dec. 31, No Tickets Needed"
 description: "The Stonehaven Fireballs start at midnight on Dec. 31, 7 p.m. ET, free, no tickets. Scotland's fire festivals to Jan. 26 in one table, plus a printable."
 type: news
 publishedAt: "2026-11-24T06:00:00-05:00"
-updatedAt: "2026-11-24T06:00:00-05:00"
+updatedAt: "2026-12-12T15:25:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["stonehaven fireballs 2026", "stonehaven fireballs time", "hogmanay fire festivals scotland", "burning of the clavie 2027", "up helly aa 2027"]
@@ -22,7 +22,7 @@ hero:
 summary:
   - "The Stonehaven fireball festival starts at midnight on Dec. 31 and lasts approximately 20 minutes, the organisers say; midnight in Scotland is 7 p.m. ET and 4 p.m. PT on Thursday, Dec. 31, 2026."
   - "There is no entry fee and tickets are not required, but the High Street closes to new arrivals when it reaches capacity, which can happen any time after 11.00pm."
-  - "Other fire festivals follow: the Burning of the Clavie in Burghead on Jan. 11, 2027, and Up Helly Aa in Lerwick, Shetland, on Tuesday, Jan. 26, 2027. Neither start time is confirmed."
+  - "Other fire festivals follow: the Burning of the Clavie in Burghead on Jan. 11, 2027, and Up Helly Aa in Lerwick, Shetland, on Tuesday, Jan. 26, 2027. The Up Helly Aa procession is lit at 7:30 p.m. GMT (2:30 p.m. ET); the Clavie start time is not confirmed."
 faq:
   - q: "What time do the Stonehaven Fireballs start in 2026?"
     a: "At midnight on December 31st, the organisers say, and the ceremony lasts approximately 20 minutes. That is 7 p.m. ET and 4 p.m. PT on Thursday, Dec. 31, 2026."
@@ -35,7 +35,7 @@ faq:
   - q: "When is the Burning of the Clavie in 2027?"
     a: "VisitScotland says New Year is celebrated in Burghead on 11 January, known as old Hogmanay. Jan. 11, 2027 is a Monday. A start time is not confirmed."
   - q: "When is Up Helly Aa in 2027?"
-    a: "On Tuesday 26th January 2027, the Up Helly Aa site says. The festival is held in Lerwick, Shetland. No procession time is confirmed."
+    a: "On Tuesday 26th January 2027, the Up Helly Aa site says. The festival is held in Lerwick, Shetland. The procession is lit at 19:30 GMT (7:30 p.m. there, 2:30 p.m. ET) on the Hillhead, below the Town Hall."
 sources:
   - title: "The Stonehaven Fireballs - a unique way to celebrate the new year!"
     url: "https://stonehavenfireballs.com/"
@@ -48,7 +48,7 @@ sources:
   - title: "Up Helly Aa 2027 | Up Helly Aa"
     url: "https://www.uphellyaa.org/up-helly-aa-2027/"
     publisher: "Up Helly Aa"
-    date: "2026-11-24"
+    date: "2026-12-12"
   - title: "Hogmanay & New Year Breaks in Scotland"
     url: "https://www.visitscotland.com/things-to-do/events/christmas-winter-festivals/hogmanay"
     publisher: "VisitScotland"
@@ -62,6 +62,10 @@ sources:
   - title: "The A702 Trunk Road (Biggar) Temporary Prohibition on Use of Road (No. 2) Order 2025"
     url: "https://www.transport.gov.scot/road-order/the-a702-trunk-road-biggar-temporary-prohibition-on-use-of-road-no-2-order-2025"
     publisher: "Transport Scotland"
+  - title: "Hogmanay in Aberdeen and Aberdeenshire"
+    url: "https://visitabdn.com/hogmanay"
+    publisher: "VisitAberdeenshire"
+    date: "2026-12-12"
 downloads:
   - group: "Scotland Fire Festivals 2026-27 Timeline printables"
     title: "Scotland Fire Festivals 2026-27 Timeline"
@@ -99,7 +103,7 @@ assets:
     group: scotland-fire-festivals-2026-27
     title: "Scotland Fire Festivals 2026-27 Timeline"
     subtitle: "Stonehaven Fireballs, Burghead Clavie and Up Helly Aa dates"
-    note: "Source: Stonehaven Fireballs organisers (stonehavenfireballs.com); VisitAberdeenshire; VisitScotland (Hogmanay); Up Helly Aa (uphellyaa.org). Stonehaven midnight is 12 a.m. GMT, 7 p.m. ET and 4 p.m. PT on Dec. 31. Start times for Burghead and Lerwick are not confirmed."
+    note: "Source: Stonehaven Fireballs organisers (stonehavenfireballs.com); VisitAberdeenshire; VisitScotland (Hogmanay); Up Helly Aa (uphellyaa.org). Stonehaven midnight is 12 a.m. GMT, 7 p.m. ET and 4 p.m. PT on Dec. 31. Lerwick: procession lit at 19:30 GMT (2:30 p.m. ET). The Burghead start time is not confirmed."
     description: "A one-page timeline of the Stonehaven Fireballs on Dec. 31, 2026, the Burghead Clavie on Jan. 11, 2027 and Up Helly Aa on Jan. 26, 2027, with US times."
     alt: "Printable timeline of Scotland's fire festivals: Stonehaven Fireballs at midnight Dec. 31, 2026, Burghead Clavie Jan. 11 and Up Helly Aa Jan. 26, 2027"
     data:
@@ -115,9 +119,9 @@ assets:
           src: 4
           quote: "New Year is celebrated on 11 January"
         - date: "2027-01-26"
-          cells: { Town: "Lerwick, Shetland, Up Helly Aa", Time: "Not confirmed", Tickets: "Not announced" }
+          cells: { Town: "Lerwick, Shetland, Up Helly Aa", Time: "7:30 p.m. GMT, 2:30 p.m. ET", Tickets: "Not announced" }
           src: 3
-          quote: "Up Helly Aa 2027 is on Tuesday 26th January 2027."
+          quote: ["Up Helly Aa 2027 is on Tuesday 26th January 2027.", "19:30 Procession commences."]
       unconfirmed:
         - { label: "Comrie Flambeaux and Biggar Hogmanay Bonfire", why: "2026-27 timings not yet announced" }
 ---
@@ -126,7 +130,7 @@ assets:
 
 ## What time are the Stonehaven Fireballs in 2026?
 
-The organisers' page, headed "Stonehaven Fireballs 2027" for the ceremony that welcomes the new year, says the festival "starts at midnight, and lasts for approximately 20 minutes. It is followed immediately afterwards by a fireworks display." VisitAberdeenshire lists the ceremony on Stonehaven High Street, AB39 2XN, for "Thursday 31 December" at "12:00am". Midnight in Stonehaven is Greenwich Mean Time (GMT), so the ceremony begins at 7 p.m. ET and 4 p.m. PT on Dec. 31. Add the date to the [December 2026 printable calendar](/december-calendars.html) or see [when is New Year's Eve](/when-is/new-years-eve/).
+The organisers' page, headed "Stonehaven Fireballs 2027" for the ceremony that welcomes the new year, says the festival "starts at midnight, and lasts for approximately 20 minutes. It is followed immediately afterwards by a fireworks display." VisitAberdeenshire lists the ceremony on Stonehaven High Street, AB39 2XN, for "Thursday 31 December" at "12:00am". Midnight in Stonehaven is Greenwich Mean Time (GMT), so the ceremony begins at 7 p.m. ET and 4 p.m. PT on Dec. 31. VisitAberdeenshire adds that visitors are advised to arrive early for a good spot, from 22:00, and that "The gates close at 23:40." Add the date to the [December 2026 printable calendar](/december-calendars.html) or see [when is New Year's Eve](/when-is/new-years-eve/).
 
 ## Plan your night in Stonehaven
 
@@ -136,11 +140,12 @@ The organisers say "People start to gather in the High Street from 10.00pm onwar
 |---|---|---|---|
 | People start to gather on the High Street | 10 p.m. | 5 p.m. | 2 p.m. |
 | Access can close at capacity (any time after) | 11 p.m. | 6 p.m. | 3 p.m. |
+| Gates close (VisitAberdeenshire) | 11:40 p.m. | 6:40 p.m. | 3:40 p.m. |
 | Fireballs ceremony starts | Midnight | 7 p.m. | 4 p.m. |
 | Ceremony ends (approximately 20 minutes) | About 12:20 a.m. | About 7:20 p.m. | About 4:20 p.m. |
 | Fireworks display | Immediately afterwards | Right after the ceremony | Right after the ceremony |
 
-All rows are Dec. 31 in the US; the UK side crosses into Jan. 1 at midnight. The ceremony end is our sum of midnight and the organisers' 20 minutes. The organisers invite donations; entry is free.
+All rows are Dec. 31 in the US; the UK side crosses into Jan. 1 at midnight. The 11:40 p.m. gate time is VisitAberdeenshire's; the organisers give only "any time after 11.00pm." The ceremony end is our sum of midnight and the organisers' 20 minutes. The organisers invite donations; entry is free.
 
 ## Which Scottish fire festivals follow Dec. 31, 2026?
 
@@ -152,7 +157,7 @@ Each name links to its official page. US times are only given where the source g
 | [Comrie Flambeaux](https://comrie.org.uk/?p=125) | Comrie | Not announced | Not announced | Not announced | 2026-27 timings not yet announced |
 | [Biggar Hogmanay Bonfire](https://www.southlanarkshire.gov.uk/directory-record/673857/biggar-community-council-biggar-cornets-club-bonfire-committee-31-december-2025-125-2025-) | Biggar | Not announced | Not announced | Not announced | 2026 not yet announced; last year's details below |
 | [Burning of the Clavie](https://www.visitscotland.com/things-to-do/events/christmas-winter-festivals/hogmanay) | Burghead | Mon., Jan. 11, 2027 | Not announced | Not announced | Date from VisitScotland; time not confirmed |
-| [Up Helly Aa](https://www.uphellyaa.org/up-helly-aa-2027/) | Lerwick, Shetland | Tue., Jan. 26, 2027 | Not announced | Not announced | Date confirmed; time not confirmed |
+| [Up Helly Aa](https://www.uphellyaa.org/up-helly-aa-2027/) | Lerwick, Shetland | Tue., Jan. 26, 2027 | 7:30 p.m. GMT, 2:30 p.m. ET | Not announced | Date and procession time confirmed by organiser |
 
 Weekdays are computed from the dates.
 
@@ -162,7 +167,7 @@ VisitScotland's Hogmanay page says New Year is celebrated on 11 January, known a
 
 ## When is Up Helly Aa 2027?
 
-The Up Helly Aa site says "Up Helly Aa 2027 is on Tuesday 26th January 2027." The festival is held in Lerwick, Shetland, "on the last Tuesday in January every year," its site says. No procession time is confirmed in the pages we read; see the [Up Helly Aa 2027 date story](/news/up-helly-aa-2027-january-26-shetland-fire-festival-dates/), and the day before is [Burns Night](/news/burns-night-2027-january-25-burns-supper-order-of-events/). Mark both on the [January 2027 printable calendar](/january-calendars.html).
+The Up Helly Aa site says "Up Helly Aa 2027 is on Tuesday 26th January 2027." The festival is held in Lerwick, Shetland, "on the last Tuesday in January every year," its site says. The organiser says the procession "will light up at 19:30 on the Hillhead (below the Town Hall)," which is 2:30 p.m. ET. The Jarl Squad's morning march leaves Islesburgh Community Centre at 08:15. See the [Up Helly Aa 2027 date story](/news/up-helly-aa-2027-january-26-shetland-fire-festival-dates/), and the day before is [Burns Night](/news/burns-night-2027-january-25-burns-supper-order-of-events/). Mark both on the [January 2027 printable calendar](/january-calendars.html).
 
 ## What do Comrie and Biggar publish?
 
@@ -172,4 +177,4 @@ For Biggar, the 2026 plans are not yet announced. Last year, a South Lanarkshire
 
 ## Printable: Scotland fire festivals timeline
 
-The one-page sheet lists the Stonehaven midnight start (7 p.m. ET), the Clavie date and the Up Helly Aa date, with a day-count strip toward Jan. 26 and tick boxes. Where a time is unconfirmed, it says so. For midnight in other zones, see the [New Year's countdown for 2027](/news/new-years-countdown-2027-midnight-every-time-zone/).
+The one-page sheet lists the Stonehaven midnight start (7 p.m. ET), the Clavie date and the Up Helly Aa date, with a day-count strip toward Jan. 26 and tick boxes. Where a time is not confirmed, it says so. For midnight in other zones, see the [New Year's countdown for 2027](/news/new-years-countdown-2027-midnight-every-time-zone/).

@@ -1,5 +1,8 @@
 [
-  { "date": "2026-11-30", "label": "California Legislature 2025-26 session ends (adjournment sine die at midnight)" },
-  { "date": "2026-12-07", "label": "California Legislature convenes 2027-28 session at 12 noon" },
-  { "date": "2027-01-01", "label": "California statutes enacted in 2026 take effect" }
+  { "date": "2027-01-04", "label": "California Legislature reconvenes" },
+  { "date": "2027-02-19", "label": "California: last day for bills to be introduced" },
+  { "date": "2027-06-04", "label": "California: last day for each house to pass bills introduced in that house" },
+  { "date": "2027-06-15", "label": "California Budget Bill must be passed by midnight" },
+  { "date": "2027-09-10", "label": "California: last day for each house to pass bills" },
+  { "date": "2027-10-10", "label": "California: last day for Governor to sign or veto bills passed by Sept. 10" }
 ]
