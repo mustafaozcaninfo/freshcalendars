@@ -198,33 +198,120 @@ deploy() {
   summary "Deployed: /news/ ${NEWS_SHA:-$deployed_news} ($([[ $news_fresh == 1 ]] && echo new || echo unchanged)), calendar $([[ "${CALENDAR_FRESH:-0}" == 1 ]] && echo "rebuilt" || echo unchanged), $(( $(date +%s) - start ))s"
 }
 
-# Astro's image cache (apps/news/node_modules/.astro/assets), kept in R2 as well as in the
-# GitHub cache: a cold cache re-encodes every hero variant (~30 min).
+# Astro's image cache (apps/news/node_modules/.astro/assets): a cold cache re-encodes every hero
+# variant (~30 min), so it is kept in R2, in three places under the state bucket:
+#   astro-cache/            every entry as its own object (the complete copy)
+#   astro-cache-pack/<id>/  the same entries as PARTS tar files; astro-cache-pack/current names the id
+#   astro-cache-new/        one small list per run: the entries that run added since the pack
+# A run restores the pack (a few large downloads), then fetches only the entries the lists name
+# and it lacks, so it never lists the 120,000 objects of astro-cache/. A publishing run that finds
+# PACK_EVERY or more entries outside the pack writes a new pack and deletes the lists it covers.
+# The GitHub cache did this until Nov. 30, 2026: past about 120,000 files actions/cache could no
+# longer save ("Maximum call stack size exceeded", a warning only), so every run encoded the
+# images added since, 15,000 of them and 13 minutes by Dec. 13; and it stops at 10 GB a repository.
 IMAGE_CACHE=apps/news/node_modules/.astro/assets
+PACK="$STATE/astro-cache-pack"
+NEWLOG="$STATE/astro-cache-new"
+PARTS=8
+PACK_EVERY="${PACK_EVERY:-3000}"
+# What restore learned, for push and pack later in the same job.
+DELTA="${RUNNER_TEMP:-${TMPDIR:-/tmp}}/image-cache-delta"
+
 pull_image_cache() { mkdir -p "$IMAGE_CACHE"; "${RCLONE[@]}" copy "$STATE/astro-cache" "$IMAGE_CACHE" --ignore-existing || true; }
+
+# Prints "pack=<id>" to GITHUB_OUTPUT when the pack was restored whole; without it the caller
+# falls back to the GitHub cache and pull-image-cache. Never fails the job.
+restore_image_cache() {
+  rm -rf "$DELTA"; mkdir -p "$IMAGE_CACHE" "$DELTA/logs"
+  local id; id="$(state_get astro-cache-pack/current)"
+  if [[ -z "$id" ]]; then log "image cache: no pack in R2"; return 0; fi
+  local pids=() p ok=1 i
+  for ((i = 0; i < PARTS; i++)); do
+    ( set -o pipefail; rclone cat "$PACK/$id/part-$i.tar" | tar -xf - -C "$IMAGE_CACHE" ) & pids+=($!)
+  done
+  for p in "${pids[@]}"; do wait "$p" || ok=0; done
+  if [[ $ok != 1 ]]; then log "image cache: pack $id did not restore whole"; return 0; fi
+  # Entries added since the pack: the runs' lists say which, so only those are fetched.
+  "${RCLONE[@]}" copy "$NEWLOG" "$DELTA/logs" >/dev/null 2>&1 || true
+  (cd "$DELTA/logs" && find . -type f | sed 's#^\./##' | sort) >"$DELTA/seen"
+  (cd "$DELTA/logs" && find . -type f -exec cat {} +) | sort -u >"$DELTA/names"
+  local f; while IFS= read -r f; do [[ -e "$IMAGE_CACHE/$f" ]] || printf '%s\n' "$f"; done <"$DELTA/names" >"$DELTA/missing"
+  [[ -s "$DELTA/missing" ]] && { "${RCLONE[@]}" copy "$STATE/astro-cache" "$IMAGE_CACHE" --files-from-raw "$DELTA/missing" --no-traverse || true; }
+  echo "$id" >"$DELTA/restored"
+  log "image cache: pack $id, $(find "$IMAGE_CACHE" -type f | wc -l | tr -d ' ') entries, $(wc -l <"$DELTA/names" | tr -d ' ') added since the pack ($(wc -l <"$DELTA/missing" | tr -d ' ') fetched), ${SECONDS}s"
+  [[ -n "${GITHUB_OUTPUT:-}" ]] && echo "pack=$id" >>"$GITHUB_OUTPUT"
+  return 0
+}
+
 # IMAGE_CACHE_SINCE=<file>: only cache entries newer than it (written by this build), without
-# listing the remote copy.
+# listing the remote copy; their names also go to astro-cache-new/ for the next runs' restore.
 push_image_cache() {
   if [[ -n "${IMAGE_CACHE_SINCE:-}" && -f "$IMAGE_CACHE_SINCE" ]]; then
     local new; new="$(mktemp)"
     (cd "$IMAGE_CACHE" && find . -type f -newer "$IMAGE_CACHE_SINCE" | sed 's#^\./##') >"$new"
     log "image cache: $(wc -l <"$new" | tr -d ' ') new entries"
-    [[ -s "$new" ]] && "${RCLONE[@]}" copy "$IMAGE_CACHE" "$STATE/astro-cache" --files-from-raw "$new" --no-traverse || true
+    if [[ -s "$new" ]] && "${RCLONE[@]}" copy "$IMAGE_CACHE" "$STATE/astro-cache" --files-from-raw "$new" --no-traverse; then
+      local name; name="$(date -u +%Y%m%dT%H%M%SZ)-${GITHUB_RUN_ID:-local}-${GITHUB_JOB:-job}.txt"
+      rclone copyto "$new" "$NEWLOG/$name" || true
+      mkdir -p "$DELTA"; cat "$new" >>"$DELTA/names"; echo "$name" >>"$DELTA/seen"
+    fi
     rm -f "$new"
   else
     "${RCLONE[@]}" copy "$IMAGE_CACHE" "$STATE/astro-cache" --ignore-existing || true
   fi
 }
 
+# Writes a new pack from this job's cache directory when there is none, or when PACK_EVERY entries
+# have gathered outside the one this job restored. Never fails the job: a pack that did not upload
+# whole is removed and the old one stays current.
+pack_image_cache() {
+  [[ "${DRY_RUN:-0}" == "1" ]] && return 0
+  local cur restored="" outside=0
+  cur="$(state_get astro-cache-pack/current)"
+  [[ -f "$DELTA/restored" ]] && restored="$(<"$DELTA/restored")"
+  [[ -f "$DELTA/names" ]] && outside="$(sort -u "$DELTA/names" | wc -l | tr -d ' ')"
+  if [[ -n "$cur" ]]; then
+    # Another run's pack, or one this job could not restore: this directory may lack entries.
+    if [[ "$cur" != "$restored" ]]; then log "image cache: pack $cur is not the one restored here; not packing"; return 0; fi
+    if (( outside < PACK_EVERY )); then log "image cache: $outside entries outside the pack (packs at $PACK_EVERY)"; return 0; fi
+  fi
+  local id work pids=() p ok=1 i
+  id="$(date -u +%Y%m%dT%H%M%SZ)-${GITHUB_RUN_ID:-local}"
+  work="$(mktemp -d)"
+  (cd "$IMAGE_CACHE" && find . -type f | sed 's#^\./##') >"$work/all"
+  for ((i = 0; i < PARTS; i++)); do
+    awk -v n="$PARTS" -v i="$i" 'NR % n == i' "$work/all" >"$work/list-$i"
+    ( set -o pipefail; tar -cf - -C "$IMAGE_CACHE" -T "$work/list-$i" | rclone rcat "$PACK/$id/part-$i.tar" ) & pids+=($!)
+  done
+  for p in "${pids[@]}"; do wait "$p" || ok=0; done
+  if [[ $ok != 1 ]]; then
+    log "image cache: new pack did not upload whole; keeping ${cur:-none}"
+    rclone purge "$PACK/$id" >/dev/null 2>&1 || true
+    rm -rf "$work"; return 0
+  fi
+  # The pack before the last stays one more round for runs still downloading it.
+  local old; old="$(state_get astro-cache-pack/previous)"
+  [[ -n "$cur" ]] && state_put astro-cache-pack/previous "$cur"
+  state_put astro-cache-pack/current "$id"
+  # Lists this job read (and its own) are inside the new pack; a list written since is kept.
+  [[ -s "$DELTA/seen" ]] && { rclone delete "$NEWLOG" --files-from-raw "$DELTA/seen" >/dev/null 2>&1 || true; }
+  [[ -n "$old" && "$old" != "$cur" ]] && { rclone purge "$PACK/$old" >/dev/null 2>&1 || true; }
+  summary "Image cache: new pack $id ($(wc -l <"$work/all" | tr -d ' ') entries, ${SECONDS}s)"
+  rm -rf "$work"
+  return 0
+}
+
 case "${1:-}" in
   images) upload_images ;;
   state-get) state_get "$2" ;;
   pull-image-cache) pull_image_cache ;;
+  restore-image-cache) restore_image_cache ;;
   push-image-cache) push_image_cache ;;
+  pack-image-cache) pack_image_cache ;;
   deploy) deploy ;;
   sync-calendar-assets) sync_calendar_assets ;;
   pull-calendar-assets) pull_calendar_assets ;;
   pull-calendar-state) pull_calendar_state ;;
   push-calendar-state) push_calendar_state ;;
-  *) echo "usage: $0 images|pull-image-cache|push-image-cache|deploy|sync-calendar-assets|pull-calendar-assets|pull-calendar-state|push-calendar-state" >&2; exit 2 ;;
+  *) echo "usage: $0 images|pull-image-cache|restore-image-cache|push-image-cache|pack-image-cache|deploy|sync-calendar-assets|pull-calendar-assets|pull-calendar-state|push-calendar-state" >&2; exit 2 ;;
 esac
