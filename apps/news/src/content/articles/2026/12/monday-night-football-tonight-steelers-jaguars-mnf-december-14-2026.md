@@ -36,29 +36,38 @@ hero:
   src: ../../../../assets/news/monday-night-football-tonight-steelers-jaguars-mnf-december-14-2026/monday-night-football-tonight-steelers-jaguars-mnf-december-14-2026.webp
   alt: "Aerial view of EverBank Stadium in Jacksonville, site of Steelers at Jaguars on Monday Night Football"
   caption: "File aerial photo of EverBank Stadium, where the Jaguars host the Steelers on Dec. 14, 2026."
-  credit: "Photo: Quintin Soloviev / Wikimedia Commons, cropped"
+  credit: "Photo: Quintin Soloviev / Wikimedia Commons, cropped, edited"
   license:
     name: "CC BY 4.0"
     url: "https://creativecommons.org/licenses/by/4.0"
     source: "https://commons.wikimedia.org/wiki/File:EverBank_Stadium_aerial_view.jpg"
     author: "Quintin Soloviev"
     authorUrl: "https://commons.wikimedia.org/wiki/User:Quintin_Soloviev"
+downloads:
+  - group: "Steelers at Jaguars Monday Night Football Watch Guide printables"
+    title: "Steelers at Jaguars Monday Night Football Watch Guide, Dec. 14, 2026"
+    description: "A one-page Steelers at Jaguars watch guide for Mon., Dec. 14, 2026: the 8:15 p.m. ET kickoff on ESPN in every U.S. time zone, with a pick line."
+    preview: ../../../../assets/news/nfl-2026/steelers-at-jaguars-mnf-watch-guide-2026.png
+    alt: "Printable watch guide for Steelers at Jaguars on Monday Night Football, Dec. 14, 2026, with kickoff in four U.S. time zones"
+    pdf: "/news/downloads/nfl-2026/steelers-at-jaguars-mnf-watch-guide-2026.pdf"
+    png: "/news/downloads/nfl-2026/steelers-at-jaguars-mnf-watch-guide-2026.png"
+    pages: 1
 summary:
   - "The Pittsburgh Steelers play the Jacksonville Jaguars on Monday Night Football (MNF), Mon., Dec. 14, 2026, at 8:15 p.m. Eastern Time (ET) on ESPN at EverBank Stadium, per NFL.com and both teams."
   - "That is 7:15 p.m. Central, 6:15 p.m. Mountain and 5:15 p.m. Pacific; in the United Kingdom it is 1:15 a.m. on Tuesday, Dec. 15."
-  - "Local TV is WTAE in the Pittsburgh market and CBS47 in Jacksonville, per the teams. Both teams are 8-4, per jaguars.com."
+  - "Local TV is a Pittsburgh-market station named by the Steelers and CBS47 in Jacksonville, per the teams. Both teams are 8-4, per jaguars.com."
   - "Three Monday games remain after this one: Dec. 21, Dec. 28 and Jan. 4, each at 8:15 p.m. ET on ESPN, per NFL.com."
 faq:
   - q: "What time is Steelers at Jaguars on Monday Night Football?"
     a: "Kickoff is 8:15 p.m. ET on Mon., Dec. 14, 2026, per NFL.com. That is 7:15 p.m. Central, 6:15 p.m. Mountain and 5:15 p.m. Pacific."
   - q: "What channel is Steelers at Jaguars on?"
-    a: "ESPN nationally, per NFL.com. The Steelers list WTAE in the Pittsburgh market, and the Jaguars list CBS47 locally."
+    a: "ESPN nationally, per NFL.com. The Steelers name a local station in the Pittsburgh market, and the Jaguars list CBS47 locally."
   - q: "Where is Steelers at Jaguars played?"
     a: "At EverBank Stadium in Jacksonville, Florida, per the Jaguars."
   - q: "What time is Steelers at Jaguars in the United Kingdom?"
     a: "1:15 a.m. on Tuesday, Dec. 15, on Greenwich Mean Time (GMT), worked out from the 8:15 p.m. ET kickoff."
   - q: "How can I listen to Steelers at Jaguars on the radio?"
-    a: "In Pittsburgh, the Steelers list WDVE 102.5 FM and WBGG 970 AM. In Jacksonville, the Jaguars list 1010 XL, 92.5 FM and 99.9 FM Gator Country."
+    a: "In Pittsburgh, the Steelers list 102.5 FM and 970 AM. In Jacksonville, the Jaguars list 1010 XL, 92.5 FM and 99.9 FM Gator Country."
 sources:
   - title: "NFL Week 14 Schedule 2026: Games, Times, Matchups & Tickets"
     url: "https://www.nfl.com/schedules/2026/by-week/week-14"
@@ -109,13 +118,13 @@ We worked out every zone except Eastern from the 8:15 p.m. ET kickoff. NFL.com s
 
 ## What channel and local station carry Steelers at Jaguars?
 
-ESPN carries the game nationally, per NFL.com and both teams. The Steelers say it is also on WTAE in the Pittsburgh market. The Jaguars say fans can watch on ESPN or locally on CBS47. We found no simulcast on any official page, so we name none.
+ESPN carries the game nationally, per NFL.com and both teams. The Steelers say it is also carried by a local station in the Pittsburgh market. The Jaguars say fans can watch on ESPN or locally on CBS47. We found no simulcast on any official page, so we name none.
 
 The Jaguars add that all of their games stream on NFL+, on a mobile device or tablet only. The Steelers say NFL+ Premium lets fans watch on a phone or tablet.
 
 ## Who is on the broadcast and the radio?
 
-The Jaguars list Joe Buck as play-by-play announcer, Troy Aikman as analyst and Lisa Salters or Laura Rutledge on the sideline. For radio, the Steelers list WDVE 102.5 FM and WBGG 970 AM in the Pittsburgh area. The Jaguars list 1010 XL, 92.5 FM and 99.9 FM Gator Country.
+The Jaguars list Joe Buck as play-by-play announcer, Troy Aikman as analyst and Lisa Salters or Laura Rutledge on the sideline. For radio, the Steelers list 102.5 FM and 970 AM in the Pittsburgh area. The Jaguars list 1010 XL, 92.5 FM and 99.9 FM Gator Country.
 
 ## What are the records going into Week 14?
 
