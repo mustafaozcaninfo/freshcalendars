@@ -101,5 +101,11 @@
  "9-x-11-monthly-planners-under-15": {"say": "For large monthly books in the lowest price band, see [9 x 11 monthly planners under $15].", "from": ["best-monthly-planners", "two-year-monthly-planners-under-10"]},
  "15-month-planners-under-20": {"say": "For books that run past twelve months, see [15 month planners under $20].", "from": ["at-a-glance-vs-blue-sky-planners", "academic-planner-vs-calendar-year-planner"]},
  "vod-vs-mseeker-digital-calendar": {"say": "For two 32GB touchscreens read side by side, see [VOD vs MSEEKER digital calendars].", "from": ["15-inch-digital-calendars-no-subscription", "skylight-calendar-vs-dragon-touch"]},
- "traceform-a5-weekly-planner-review": {"say": "For one A5 soft cover weekly read from its listing, see the [Traceform A5 weekly planner review].", "from": ["best-a5-planners", "best-weekly-planners"]}
+ "traceform-a5-weekly-planner-review": {"say": "For one A5 soft cover weekly read from its listing, see the [Traceform A5 weekly planner review].", "from": ["best-a5-planners", "best-weekly-planners"]},
+ "21-inch-digital-calendars-no-subscription": {"say": "For this size with no monthly fee in the listing, see [21 inch digital calendars with no subscription].", "from": ["21-inch-digital-calendars", "21-inch-digital-calendars-under-200"]},
+ "27-inch-digital-calendars-no-subscription": {"say": "For the largest common size without a monthly fee in the listing, see [27 inch digital calendars with no subscription].", "from": ["27-inch-digital-calendars", "skylight-calendar-max-alternatives"]},
+ "digital-calendars-with-chore-chart": {"say": "To compare what each chore chart does, see [digital calendars with a chore chart from 10 to 32 inches].", "from": ["digital-chore-chart-calendars-under-150", "best-digital-wall-calendars"]},
+ "digital-calendars-with-google-calendar-sync": {"say": "If your events live in Google, see [digital calendars that sync with Google Calendar].", "from": ["digital-calendars-without-subscription", "15-inch-digital-calendars-no-subscription"]},
+ "digital-calendars-for-apple-icloud-calendar": {"say": "If your household uses Apple devices, see [digital calendars that work with iCloud].", "from": ["skylight-calendar-alternatives", "digital-calendars-without-subscription"]},
+ "15-inch-digital-calendars-under-100": {"say": "For the lowest price band at this size, see [15 inch digital calendars under $100].", "from": ["digital-calendars-under-100", "15-inch-digital-calendars"]}
 }
