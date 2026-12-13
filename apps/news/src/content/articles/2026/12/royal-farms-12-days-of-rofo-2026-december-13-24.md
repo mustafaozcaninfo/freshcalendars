@@ -99,7 +99,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
-related: [dennys-12-days-of-dennys-2026, gas-stations-open-christmas-day-2026-sheetz-wawa-7-eleven, 7-brew-7-days-of-7-brew-december-2026]
+related: [dennys-12-days-of-dennys-2026, gas-stations-open-christmas-day-2026-sheetz-wawa-7-eleven, coffee-bean-12-days-of-gifts-2026-december-13-25]
 downloads:
   - group: "Royal Farms 12 Days of ROFO 2026 Calendar (PDF) printables"
     title: "Royal Farms 12 Days of ROFO 2026 Calendar (PDF)"
