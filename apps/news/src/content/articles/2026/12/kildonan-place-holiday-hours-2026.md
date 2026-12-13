@@ -114,7 +114,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [liquor-mart-holiday-hours-2026, whats-open-christmas-boxing-day-2026-canada-by-province, west-edmonton-mall-holiday-hours-2026]
+related: [garden-city-shopping-centre-holiday-hours-2026, liquor-mart-holiday-hours-2026, whats-open-christmas-boxing-day-2026-canada-by-province]
 downloads:
   - group: "Kildonan Place Holiday Hours 2026 printables"
     title: "Kildonan Place Holiday Hours 2026: Dec. 21 to Jan. 3"

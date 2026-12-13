@@ -109,7 +109,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [lambton-mall-holiday-hours-2026, devonshire-mall-holiday-hours-2026, white-oaks-mall-holiday-hours-2026]
+related: [lambton-mall-holiday-hours-2026, devonshire-mall-holiday-hours-2026, station-mall-holiday-hours-2026]
 downloads:
   - group: "Intercity Mall Holiday Hours 2026 printables"
     title: "Intercity Mall Holiday Hours 2026: Dec. 19 to Jan. 3"

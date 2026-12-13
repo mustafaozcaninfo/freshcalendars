@@ -108,7 +108,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [guildford-town-centre-holiday-hours-2026, orchard-park-holiday-hours-2026, park-royal-holiday-hours-2026]
+related: [guildford-town-centre-holiday-hours-2026, orchard-park-holiday-hours-2026, pine-centre-mall-holiday-hours-2026]
 downloads:
   - group: "Cottonwood Mall Holiday Hours 2026 printables"
     title: "Cottonwood Mall Holiday Hours 2026: Dec. 20 to Jan. 3"
