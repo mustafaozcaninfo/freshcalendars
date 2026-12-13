@@ -1,0 +1,2161 @@
+{
+ "title": "Time Changes",
+ "editor": "Will Shortz",
+ "publicationDate": "2026-12-13",
+ "constructors": [
+  "Erik Agard"
+ ],
+ "width": 21,
+ "height": 21,
+ "cells": [
+  "I",
+  "D",
+  "I",
+  "D",
+  null,
+  "S",
+  "C",
+  "A",
+  "R",
+  "Y",
+  null,
+  null,
+  null,
+  "A",
+  "H",
+  "I",
+  null,
+  "R",
+  "U",
+  "S",
+  "H",
+  "N",
+  "O",
+  "S",
+  "E",
+  null,
+  "H",
+  "A",
+  "V",
+  "E",
+  "A",
+  "T",
+  null,
+  "S",
+  "L",
+  "A",
+  "M",
+  "D",
+  "A",
+  "N",
+  "C",
+  "E",
+  "A",
+  "R",
+  "E",
+  "A",
+  null,
+  "E",
+  "V",
+  "I",
+  "N",
+  "C",
+  "E",
+  null,
+  "A",
+  "I",
+  "R",
+  "L",
+  "I",
+  "F",
+  "T",
+  "E",
+  "D",
+  "J",
+  "O",
+  "E",
+  "L",
+  null,
+  "D",
+  "E",
+  "A",
+  "T",
+  "H",
+  "R",
+  "A",
+  "Y",
+  null,
+  "P",
+  "O",
+  "S",
+  "T",
+  "I",
+  "N",
+  "G",
+  "A",
+  "W",
+  "W",
+  null,
+  null,
+  null,
+  "R",
+  "R",
+  "A",
+  "T",
+  "E",
+  "D",
+  null,
+  "P",
+  "S",
+  "S",
+  "T",
+  null,
+  "L",
+  "E",
+  "E",
+  "M",
+  "A",
+  "H",
+  "O",
+  "G",
+  "A",
+  "N",
+  "Y",
+  null,
+  null,
+  "N",
+  "A",
+  "N",
+  "A",
+  null,
+  "T",
+  "A",
+  "R",
+  null,
+  null,
+  null,
+  null,
+  "T",
+  "A",
+  "T",
+  "E",
+  "R",
+  "S",
+  null,
+  "A",
+  "D",
+  "C",
+  "R",
+  "E",
+  "E",
+  "P",
+  null,
+  "L",
+  "A",
+  "W",
+  "S",
+  null,
+  null,
+  null,
+  "T",
+  "H",
+  "E",
+  "M",
+  null,
+  "M",
+  "A",
+  "R",
+  "E",
+  null,
+  "G",
+  "A",
+  "R",
+  "B",
+  null,
+  "B",
+  "O",
+  "M",
+  "B",
+  null,
+  "A",
+  "Y",
+  "E",
+  null,
+  null,
+  "E",
+  "A",
+  "S",
+  "Y",
+  null,
+  "P",
+  "A",
+  "N",
+  "E",
+  "L",
+  null,
+  "B",
+  "R",
+  "I",
+  "E",
+  "A",
+  "D",
+  "O",
+  "R",
+  "A",
+  "B",
+  "L",
+  "Y",
+  null,
+  "L",
+  "O",
+  "O",
+  "T",
+  null,
+  "L",
+  "U",
+  "C",
+  "I",
+  "L",
+  "L",
+  "E",
+  "C",
+  "M",
+  "U",
+  null,
+  "H",
+  "O",
+  "L",
+  "I",
+  "D",
+  "A",
+  "Y",
+  "R",
+  "E",
+  "S",
+  "O",
+  "R",
+  "T",
+  null,
+  "D",
+  "E",
+  "F",
+  "T",
+  "I",
+  "M",
+  "P",
+  "A",
+  "N",
+  "I",
+  null,
+  "O",
+  "N",
+  "E",
+  "S",
+  null,
+  "L",
+  "A",
+  "B",
+  "O",
+  "R",
+  "D",
+  "A",
+  "Y",
+  "O",
+  "R",
+  "E",
+  "O",
+  null,
+  "N",
+  "O",
+  "E",
+  "N",
+  "D",
+  null,
+  "C",
+  "L",
+  "A",
+  "D",
+  null,
+  null,
+  "H",
+  "O",
+  "T",
+  null,
+  "R",
+  "E",
+  "A",
+  "P",
+  null,
+  "E",
+  "T",
+  "T",
+  "E",
+  null,
+  "A",
+  "H",
+  "A",
+  "B",
+  null,
+  "W",
+  "H",
+  "O",
+  "M",
+  null,
+  null,
+  null,
+  "S",
+  "N",
+  "I",
+  "T",
+  null,
+  "T",
+  "H",
+  "I",
+  "N",
+  "N",
+  "E",
+  "D",
+  null,
+  "S",
+  "A",
+  "U",
+  "D",
+  "I",
+  "S",
+  null,
+  null,
+  null,
+  null,
+  "N",
+  "H",
+  "L",
+  null,
+  "E",
+  "N",
+  "I",
+  "D",
+  null,
+  null,
+  "H",
+  "O",
+  "G",
+  "M",
+  "A",
+  "N",
+  "A",
+  "Y",
+  "N",
+  "A",
+  "H",
+  null,
+  "R",
+  "O",
+  "A",
+  "R",
+  null,
+  "T",
+  "O",
+  "S",
+  "S",
+  "I",
+  "N",
+  null,
+  null,
+  null,
+  "A",
+  "W",
+  "E",
+  "I",
+  "R",
+  "A",
+  "N",
+  "I",
+  "A",
+  "N",
+  null,
+  "E",
+  "A",
+  "R",
+  "T",
+  "H",
+  "D",
+  "A",
+  "Y",
+  null,
+  "E",
+  "T",
+  "T",
+  "A",
+  "E",
+  "I",
+  "D",
+  "A",
+  "L",
+  "F",
+  "I",
+  "T",
+  "R",
+  null,
+  "R",
+  "E",
+  "A",
+  "D",
+  "T",
+  "O",
+  null,
+  "D",
+  "I",
+  "O",
+  "R",
+  "C",
+  "A",
+  "N",
+  "D",
+  "L",
+  "E",
+  "M",
+  "A",
+  "S",
+  null,
+  "A",
+  "P",
+  "P",
+  "E",
+  "A",
+  "R",
+  null,
+  "G",
+  "O",
+  "I",
+  "N",
+  "E",
+  "S",
+  "T",
+  "A",
+  null,
+  "R",
+  "E",
+  "X",
+  null,
+  null,
+  null,
+  "S",
+  "E",
+  "N",
+  "S",
+  "E",
+  null,
+  "E",
+  "N",
+  "T",
+  "S"
+ ],
+ "clues": [
+  {
+   "direction": "Across",
+   "label": "1",
+   "text": "Statement of confession consisting of the same two letters twice",
+   "cells": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "5",
+   "text": "Like the movies directed by Jordan Peele ",
+   "cells": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "10",
+   "text": "___ tuna (redundant fish name)",
+   "cells": [
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "13",
+   "text": "\"A.S.A.P.!\"",
+   "cells": [
+    17,
+    18,
+    19,
+    20
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "17",
+   "text": "Carrot, for a snowman",
+   "cells": [
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "18",
+   "text": "Attempt",
+   "cells": [
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "20",
+   "text": "Bounce around in a mosh pit",
+   "cells": [
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "22",
+   "text": "Neck of the woods",
+   "cells": [
+    42,
+    43,
+    44,
+    45
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "23",
+   "text": "Show clearly",
+   "cells": [
+    47,
+    48,
+    49,
+    50,
+    51,
+    52
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "24",
+   "text": "Evacuated via helicopter, e.g.",
+   "cells": [
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "25",
+   "text": "N.B.A. star Embiid",
+   "cells": [
+    63,
+    64,
+    65,
+    66
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "26",
+   "text": "Lethal sci-fi weapon",
+   "cells": [
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "28",
+   "text": "Social media activity",
+   "cells": [
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "29",
+   "text": "\"How sad for you!\"",
+   "cells": [
+    84,
+    85,
+    86
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "30",
+   "text": "Like the movies directed by Jordan Peele ",
+   "cells": [
+    90,
+    91,
+    92,
+    93,
+    94,
+    95
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "31",
+   "text": "Muted \"Hey!\"",
+   "cells": [
+    97,
+    98,
+    99,
+    100
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "32",
+   "text": "___ Roy Chapman, historian who inspired \"The Lowdown\" ",
+   "cells": [
+    102,
+    103,
+    104
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "33",
+   "text": "Diana Ross film whose theme song became a #1 hit",
+   "cells": [
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "37",
+   "text": "Family nickname",
+   "cells": [
+    115,
+    116,
+    117,
+    118
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "39",
+   "text": "Besmirch",
+   "cells": [
+    120,
+    121,
+    122
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "41",
+   "text": "Ingredients in some picnic salads, familiarly",
+   "cells": [
+    127,
+    128,
+    129,
+    130,
+    131,
+    132
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "42",
+   "text": "Phenomenon that might lead you to cry \"Out, damned spot!\"?",
+   "cells": [
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "45",
+   "text": "\"One has a moral responsibility to disobey unjust ___\": M.L.K. Jr.",
+   "cells": [
+    142,
+    143,
+    144,
+    145
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "48",
+   "text": "Those guys",
+   "cells": [
+    149,
+    150,
+    151,
+    152
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "49",
+   "text": "Filly, eventually",
+   "cells": [
+    154,
+    155,
+    156,
+    157
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "50",
+   "text": "Attire",
+   "cells": [
+    159,
+    160,
+    161,
+    162
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "52",
+   "text": "Experience a comedian's nightmare",
+   "cells": [
+    164,
+    165,
+    166,
+    167
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "54",
+   "text": "Cry that may be made with a salute",
+   "cells": [
+    169,
+    170,
+    171
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "55",
+   "text": "\"Ooh, calm down now\"",
+   "cells": [
+    174,
+    175,
+    176,
+    177
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "56",
+   "text": "Discussion group",
+   "cells": [
+    179,
+    180,
+    181,
+    182,
+    183
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "57",
+   "text": "Cocktail party spread",
+   "cells": [
+    185,
+    186,
+    187,
+    188
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "58",
+   "text": "In a precious way",
+   "cells": [
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "61",
+   "text": "Spoils",
+   "cells": [
+    198,
+    199,
+    200,
+    201
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "63",
+   "text": "Title woman in a 1957 Little Richard  #1 R&B hit",
+   "cells": [
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "65",
+   "text": "Pittsburgh sch. for future engineers",
+   "cells": [
+    210,
+    211,
+    212
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "66",
+   "text": "Certain vacation destination … or, when interpreted another way, a hint to the five pairs of shaded answers in this puzzle",
+   "cells": [
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "69",
+   "text": "Hi-___ (like some screens)",
+   "cells": [
+    228,
+    229,
+    230
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "70",
+   "text": "Hemispherical instruments",
+   "cells": [
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
+    237
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "72",
+   "text": "11 halves?",
+   "cells": [
+    239,
+    240,
+    241,
+    242
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "73",
+   "text": "Annual celebration first observed in New York City in 1882",
+   "cells": [
+    244,
+    245,
+    246,
+    247,
+    248,
+    249,
+    250,
+    251
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "75",
+   "text": "Frozen yogurt mix-in",
+   "cells": [
+    252,
+    253,
+    254,
+    255
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "76",
+   "text": "Very much",
+   "cells": [
+    257,
+    258,
+    259,
+    260,
+    261
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "78",
+   "text": "Attired",
+   "cells": [
+    263,
+    264,
+    265,
+    266
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "80",
+   "text": "\"Sexiest Man Alive\"-worthy",
+   "cells": [
+    269,
+    270,
+    271
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "81",
+   "text": "Harvest",
+   "cells": [
+    273,
+    274,
+    275,
+    276
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "82",
+   "text": "Kitchen add-on?",
+   "cells": [
+    278,
+    279,
+    280,
+    281
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "83",
+   "text": "Fictional captain with a biblical name",
+   "cells": [
+    283,
+    284,
+    285,
+    286
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "84",
+   "text": "To ___ it may concern",
+   "cells": [
+    288,
+    289,
+    290,
+    291
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "86",
+   "text": "Foul mood",
+   "cells": [
+    295,
+    296,
+    297,
+    298
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "88",
+   "text": "Got sparser",
+   "cells": [
+    300,
+    301,
+    302,
+    303,
+    304,
+    305,
+    306
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "90",
+   "text": "Medina residents",
+   "cells": [
+    308,
+    309,
+    310,
+    311,
+    312,
+    313
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "92",
+   "text": "Org. for Red Wings and Blue Jackets",
+   "cells": [
+    318,
+    319,
+    320
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "94",
+   "text": "Oklahoma city",
+   "cells": [
+    322,
+    323,
+    324,
+    325
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "95",
+   "text": "Scottish New Year's celebration in which someone might bring you whisky, shortbread or a lump of coal",
+   "cells": [
+    328,
+    329,
+    330,
+    331,
+    332,
+    333,
+    334,
+    335
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "97",
+   "text": "\"Thanks, but I'll pass\"",
+   "cells": [
+    336,
+    337,
+    338
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "100",
+   "text": "Crowd noise",
+   "cells": [
+    340,
+    341,
+    342,
+    343
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "102",
+   "text": "Add for no extra charge",
+   "cells": [
+    345,
+    346,
+    347,
+    348,
+    349,
+    350
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "105",
+   "text": "Mind-blown feeling",
+   "cells": [
+    354,
+    355,
+    356
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "106",
+   "text": "Like the Azadi Tower and Golestan Palace",
+   "cells": [
+    357,
+    358,
+    359,
+    360,
+    361,
+    362,
+    363
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "108",
+   "text": "April celebration since 1970 that's now observed in 190+ countries",
+   "cells": [
+    365,
+    366,
+    367,
+    368,
+    369,
+    370,
+    371,
+    372
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "110",
+   "text": "Singer James",
+   "cells": [
+    374,
+    375,
+    376,
+    377
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "111",
+   "text": "Islamic celebration whose name translates to \"Festival of Breaking the Fast\"",
+   "cells": [
+    378,
+    379,
+    380,
+    381,
+    382,
+    383,
+    384,
+    385,
+    386
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "113",
+   "text": "Entertain at bedtime, maybe",
+   "cells": [
+    388,
+    389,
+    390,
+    391,
+    392,
+    393
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "114",
+   "text": "House in Paris",
+   "cells": [
+    395,
+    396,
+    397,
+    398
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "115",
+   "text": "Celebration in which a flame, wax and wick represent Christ's divinity, body and soul",
+   "cells": [
+    399,
+    400,
+    401,
+    402,
+    403,
+    404,
+    405,
+    406,
+    407
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "116",
+   "text": "Show up",
+   "cells": [
+    409,
+    410,
+    411,
+    412,
+    413,
+    414
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "117",
+   "text": "\"How's it ___?\"",
+   "cells": [
+    416,
+    417,
+    418,
+    419
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "118",
+   "text": "\"Cómo ___ usted?\"",
+   "cells": [
+    420,
+    421,
+    422,
+    423
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "119",
+   "text": "Apt name for a demolition derby driver?",
+   "cells": [
+    425,
+    426,
+    427
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "120",
+   "text": "Catch a vibe of",
+   "cells": [
+    431,
+    432,
+    433,
+    434,
+    435
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "121",
+   "text": "Otoscope wielders, for short",
+   "cells": [
+    437,
+    438,
+    439,
+    440
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "1",
+   "text": "Up the creek",
+   "cells": [
+    0,
+    21,
+    42,
+    63,
+    84,
+    105
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "2",
+   "text": "Ethiopian chicken stew",
+   "cells": [
+    1,
+    22,
+    43,
+    64,
+    85,
+    106,
+    127
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "3",
+   "text": "\"OK, fair point\"",
+   "cells": [
+    2,
+    23,
+    44,
+    65,
+    86,
+    107,
+    128,
+    149,
+    170,
+    191,
+    212,
+    233,
+    254,
+    275,
+    296
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "4",
+   "text": "\"It's a ___!\"",
+   "cells": [
+    3,
+    24,
+    45,
+    66
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "5",
+   "text": "Get rid of",
+   "cells": [
+    5,
+    26,
+    47,
+    68
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "6",
+   "text": "Big, dark, echoey places",
+   "cells": [
+    6,
+    27,
+    48,
+    69,
+    90,
+    111,
+    132
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "7",
+   "text": "One section of a zoo, maybe",
+   "cells": [
+    7,
+    28,
+    49,
+    70,
+    91,
+    112
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "8",
+   "text": "Designer Oscar de la ___",
+   "cells": [
+    8,
+    29,
+    50,
+    71,
+    92
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "9",
+   "text": "Opulent mode of ocean transport",
+   "cells": [
+    9,
+    30,
+    51,
+    72,
+    93
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "10",
+   "text": "Cairo's Muhammad ___ Mosque",
+   "cells": [
+    13,
+    34,
+    55
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "11",
+   "text": "Triangular instruments",
+   "cells": [
+    14,
+    35,
+    56,
+    77,
+    98
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "12",
+   "text": "\"This is way beyond me\"",
+   "cells": [
+    15,
+    36,
+    57,
+    78,
+    99,
+    120
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "13",
+   "text": "Makeshift mode of ocean transport",
+   "cells": [
+    17,
+    38,
+    59,
+    80
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "14",
+   "text": "Up to",
+   "cells": [
+    18,
+    39,
+    60,
+    81,
+    102
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "15",
+   "text": "Something to set at the beginning of a story",
+   "cells": [
+    19,
+    40,
+    61,
+    82,
+    103
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "16",
+   "text": "Answer noncommittally",
+   "cells": [
+    20,
+    41,
+    62,
+    83,
+    104
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "19",
+   "text": "Celebrated ancient playwright who was born in Carthage and came to Rome as a slave",
+   "cells": [
+    31,
+    52,
+    73,
+    94,
+    115,
+    136,
+    157
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "20",
+   "text": "Perhaps",
+   "cells": [
+    33,
+    54,
+    75
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "21",
+   "text": "Opposite of proximal",
+   "cells": [
+    37,
+    58,
+    79,
+    100,
+    121,
+    142
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "27",
+   "text": "Purim's month on the Hebrew calendar",
+   "cells": [
+    74,
+    95,
+    116,
+    137
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "31",
+   "text": "Heaping helping of praise",
+   "cells": [
+    97,
+    118,
+    139,
+    160,
+    181
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "34",
+   "text": "Common survey answer",
+   "cells": [
+    108,
+    129,
+    150,
+    171,
+    192
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "35",
+   "text": "\"Gosh!\"",
+   "cells": [
+    109,
+    130,
+    151
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "36",
+   "text": "Pitcher, metonymically",
+   "cells": [
+    110,
+    131,
+    152
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "38",
+   "text": "Cancel out",
+   "cells": [
+    117,
+    138,
+    159,
+    180,
+    201,
+    222
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "40",
+   "text": "Midrash writer",
+   "cells": [
+    122,
+    143,
+    164,
+    185,
+    206
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "42",
+   "text": "Common batteries",
+   "cells": [
+    134,
+    155,
+    176
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "43",
+   "text": "Terra firma",
+   "cells": [
+    135,
+    156,
+    177,
+    198,
+    219,
+    240,
+    261
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "44",
+   "text": "Bring up ahead of time, as a website",
+   "cells": [
+    140,
+    161,
+    182,
+    203,
+    224,
+    245,
+    266
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "46",
+   "text": "Supervillain's goal",
+   "cells": [
+    144,
+    165,
+    186,
+    207,
+    228,
+    249,
+    270,
+    291,
+    312,
+    333,
+    354,
+    375,
+    396,
+    417,
+    438
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "47",
+   "text": "Be friendly to, in a way",
+   "cells": [
+    145,
+    166,
+    187,
+    208,
+    229,
+    250,
+    271
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "49",
+   "text": "Polite question",
+   "cells": [
+    154,
+    175,
+    196,
+    217
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "51",
+   "text": "Bit of writing on a book jacket",
+   "cells": [
+    162,
+    183,
+    204,
+    225,
+    246
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "53",
+   "text": "Like bodybuilders",
+   "cells": [
+    167,
+    188,
+    209,
+    230,
+    251
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "54",
+   "text": "Looks up to",
+   "cells": [
+    169,
+    190,
+    211,
+    232,
+    253,
+    274,
+    295
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "55",
+   "text": "Rapper with the nickname \"Misdemeanor\"",
+   "cells": [
+    174,
+    195,
+    216,
+    237,
+    258,
+    279,
+    300
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "56",
+   "text": "Brand whose logo features a rearing horse",
+   "cells": [
+    179,
+    200,
+    221,
+    242,
+    263,
+    284,
+    305
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "58",
+   "text": "It takes many characters to make a strong one",
+   "cells": [
+    189,
+    210,
+    231,
+    252,
+    273
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "59",
+   "text": "\"Knew it!\"",
+   "cells": [
+    193,
+    214,
+    235
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "60",
+   "text": "\"___ chance!\"",
+   "cells": [
+    194,
+    215,
+    236,
+    257,
+    278
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "62",
+   "text": "\"___ Como Va\" (Santana song)",
+   "cells": [
+    199,
+    220,
+    241
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "64",
+   "text": "R&D exec",
+   "cells": [
+    205,
+    226,
+    247
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "67",
+   "text": "Defeated",
+   "cells": [
+    218,
+    239,
+    260,
+    281,
+    302,
+    323
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "68",
+   "text": "Serving of ribs",
+   "cells": [
+    223,
+    244,
+    265,
+    286
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "71",
+   "text": "Stop by for a sec",
+   "cells": [
+    234,
+    255,
+    276,
+    297,
+    318
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "74",
+   "text": "1970s Valerie Harper sitcom ",
+   "cells": [
+    248,
+    269,
+    290,
+    311,
+    332
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "77",
+   "text": "Nothingness, with \"the\"",
+   "cells": [
+    259,
+    280,
+    301,
+    322,
+    343
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "79",
+   "text": "Wee chap",
+   "cells": [
+    264,
+    285,
+    306
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "83",
+   "text": "Country with the highest average elevation in Europe",
+   "cells": [
+    283,
+    304,
+    325,
+    346,
+    367,
+    388,
+    409
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "84",
+   "text": "Move back and forth",
+   "cells": [
+    288,
+    309,
+    330
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "85",
+   "text": "Evidence of a beehive",
+   "cells": [
+    289,
+    310,
+    331
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "87",
+   "text": "Frisson",
+   "cells": [
+    298,
+    319,
+    340,
+    361,
+    382,
+    403
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "89",
+   "text": "___ Prose, author of the best-selling mystery \"The Maid\" ",
+   "cells": [
+    303,
+    324,
+    345,
+    366
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "90",
+   "text": "Classical music pieces",
+   "cells": [
+    308,
+    329,
+    350,
+    371,
+    392,
+    413,
+    434
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "91",
+   "text": "Made sure of something",
+   "cells": [
+    313,
+    334,
+    355,
+    376,
+    397,
+    418,
+    439
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "93",
+   "text": "Laceless shoe",
+   "cells": [
+    320,
+    341,
+    362,
+    383,
+    404,
+    425
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "95",
+   "text": "Like some cameras and costs",
+   "cells": [
+    328,
+    349,
+    370,
+    391,
+    412,
+    433
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "96",
+   "text": "Has unrequited feelings (for)",
+   "cells": [
+    335,
+    356,
+    377,
+    398,
+    419,
+    440
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "97",
+   "text": "Relative who's usually younger",
+   "cells": [
+    336,
+    357,
+    378,
+    399,
+    420
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "98",
+   "text": "Classical music pieces",
+   "cells": [
+    337,
+    358,
+    379,
+    400,
+    421
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "99",
+   "text": "\"I wish you ___\"",
+   "cells": [
+    338,
+    359,
+    380,
+    401,
+    422
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "101",
+   "text": "Netflix category",
+   "cells": [
+    342,
+    363,
+    384,
+    405,
+    426
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "103",
+   "text": "Choreography components",
+   "cells": [
+    347,
+    368,
+    389,
+    410,
+    431
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "104",
+   "text": "Influence the development of",
+   "cells": [
+    348,
+    369,
+    390,
+    411,
+    432
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "107",
+   "text": "Nothing",
+   "cells": [
+    360,
+    381,
+    402,
+    423
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "108",
+   "text": "Settings on \"The Pitt\" and \"The Resident,\" in brief",
+   "cells": [
+    365,
+    386,
+    407
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "109",
+   "text": "Olden times",
+   "cells": [
+    372,
+    393,
+    414,
+    435
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "110",
+   "text": "Beat by a whisker",
+   "cells": [
+    374,
+    395,
+    416,
+    437
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "112",
+   "text": "Duty",
+   "cells": [
+    385,
+    406,
+    427
+   ]
+  }
+ ]
+}

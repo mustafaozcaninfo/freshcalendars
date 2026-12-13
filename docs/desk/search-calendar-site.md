@@ -2,6 +2,12 @@
 
 Written by the search desk (`s`) for pages outside `/news/` (printable calendars, `/when-is/`, holiday pages). They come from the generator (shared code), so the desk files no update item: each entry names the page, the query, the position and click rate, and the title, description or H1 template change it suggests. Newest first. The manager makes the change in `packages/generator` and strikes the entry.
 
+## 2026-12-12 (search desk, morning)
+
+- **Experiment file at 31** after 0 closed (no after window arrived; the Nov. 26-27 experiments are at 12-13 of 15 days and close on the reads of Dec. 13-14) and 2 started (DCPS description, week numbers UX, both done Dec. 11).
+- Gate PASS (93%, 67 of 72 sampled indexed). Of the 5 misses, 4 are noindex puzzle pages and one is `/news/applebees-christmas-day-2026-open-hours/` (Crawled - currently not indexed, 11 days old), briefed to the update desk as a near-copy of the same-week restaurant Christmas pages; if more of that batch (Golden Corral, Olive Garden, Texas Roadhouse, IHOP, Denny's) turn up unindexed, that is a volume signal for the manager. Sitemaps 0 errors; Discover 0 for the eleventh week; manual actions and security issues need the owner's check.
+- Calendar site web 572 clicks and 81,806 impressions (Dec. 3-9) against 673 and 92,362, still mixed with shop.freshcalendars.com pages; "what day is it" → /calendar-tools/day-of-year/ 14,639 impressions at 10.3, 16 clicks, a query Google answers itself; "february 2027 calendar" → /articles/february-calendar 417 impressions at 6.5, 0 clicks (a shop URL, if it is one, belongs to the shop team). No template change proposed.
+
 ## 2026-12-11 (search desk, morning)
 
 - **The Nov. 24 batch fell like the Nov. 23 one (for the manager).** All 13 Nov. 24 search experiments closed today with no win: 2 losses, 7 flat, 4 too small to judge. Those with enough data lost 27% to 83% of their impressions and most slipped 6 to 44 positions, with the title changed (Miami-Dade 6.3 → 30.5, BCPS 7.2 → 30.1) or untouched (LSAT 21.2 → 65.6, LAUSD 4.4 → 10.4). With the Dec. 10 control group (untouched pages fell as far), this points away from the briefs and toward something site-wide in late November; the decision on what to look at (the Nov. 23 pruning and merges, lost internal links, school-calendar pages as a type) is still open from Dec. 10. The only Nov. 24 page whose clicks rose is the week-numbers page (3 → 9), which also leads /news/ in image clicks.

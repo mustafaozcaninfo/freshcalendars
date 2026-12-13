@@ -3,6 +3,7 @@ title: "PGCPS Calendar 2026-27: Winter Break Dec. 21-Jan. 1, Last Day June 15"
 description: "Prince George's County Public Schools (PGCPS) calendar 2026-27: first day Aug. 25, winter break Dec. 21-Jan. 1, last day June 15. Lists three make-up days."
 type: news
 publishedAt: "2026-11-02T20:34:00-05:00"
+updatedAt: "2026-12-12T11:15:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["pgcps calendar 2026-27", "prince george's county public schools calendar 2026-2027", "pgcps winter break 2026", "pgcps spring break 2027", "pgcps last day of school 2027"]
@@ -37,12 +38,16 @@ faq:
   - q: "Are PGCPS schools closed on Election Day 2026?"
     a: "Yes. The calendar lists Tuesday, Nov. 3, 2026 as Election Day, with schools and offices closed. Veterans Day, Nov. 11, is not listed as a closure, but students are off that Wednesday for Parent-Teacher Conferences."
   - q: "Is the 2027-28 PGCPS calendar out?"
-    a: "Not yet published. We found no proposed 2027-28 calendar from PGCPS, so this story covers only 2026-27."
+    a: "Yes. The Board of Education approved the 2027-2028 calendar on Oct. 22, 2026. Students start Tuesday, Aug. 24, 2027, winter break is Dec. 22-30, 2027, spring break is April 10-13, 2028, and the last day is Friday, June 9, 2028, if no emergency closures occur."
 sources:
   - title: "Prince George's County Public Schools 2026-2027 School Calendar (PDF)"
     url: "https://www.pgcps.org/globalassets/featured-pages/about-pgcps/docs---about-pgcps/calendars/2026-2027-school-year-calendar.pdf/"
     publisher: "Prince George's County Public Schools"
     date: "2026-07-16"
+  - title: "2027-2028 School Year Calendar as a Grid"
+    url: "https://www.pgcps.org/about-pgcps/school-calendar/2027-2028-school-year-calendar"
+    publisher: "Prince George's County Public Schools"
+    date: "2026-10-22"
 internalLinks:
   - href: "/printable-school-calendar.html"
     label: "Printable school-year calendar 2026-27"
@@ -135,7 +140,7 @@ The calendar names three make-up days. The Board of Education approved the calen
 | Make-up day | Weekday | What the calendar lists |
 |---|---|---|
 | April 19, 2027 | Monday | No school for students; professional development; potential inclement weather make-up day |
-| June 16, 2027 | Wednesday | Make-up day, after the scheduled last day |
+| June 16, 2027 | Wednesday | Make-up day, after the scheduled last day; also labeled "Last Day for Teachers" |
 | June 17, 2027 | Thursday | Make-up day, after the scheduled last day |
 
 ## Which PGCPS days are early dismissal?
@@ -178,7 +183,17 @@ PGCPS students are off Dec. 21 to Jan. 1 and Mar. 26 to Apr. 2, and the last day
 
 ## Is the 2027-28 PGCPS calendar set?
 
-Not yet published. We found no proposed 2027-28 calendar from PGCPS, so this story covers only the 2026-27 calendar. This story is about Prince George's County, Maryland, not Prince George County, Virginia, which is a separate school district.
+Yes. The Board of Education approved the 2027-2028 calendar on Oct. 22, 2026, according to the district's "2027-2028 School Year Calendar as a Grid" (header "Approved October 22, 2026"). Students start Tuesday, Aug. 24, 2027, and the last day is Friday, June 9, 2028. The calendar has 180 student days and 192 teacher days (195 for new teachers).
+
+| 2027-28 date | Weekday | What the calendar lists |
+|---|---|---|
+| Aug. 24, 2027 | Tuesday | First day for all students |
+| Dec. 22-30, 2027 | Wednesday-Thursday | "Schools and Offices Closed (Winter & Christmas Break)" |
+| April 10-13, 2028 | Monday-Thursday | "Schools Closed (Spring Break)" |
+| June 9, 2028 | Friday | Last day for students, if no emergency closure days occur |
+| June 12, 13 and 14, 2028 | Monday-Wednesday | Potential make-up days |
+
+The district says "The Board reserves the right to monitor the dates and plans here for technical adjustments." This story is about Prince George's County, Maryland, not Prince George County, Virginia, which is a separate school district.
 
 ## What happens on the first day and Student Orientation Day?
 

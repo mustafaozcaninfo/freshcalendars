@@ -94,7 +94,7 @@ internalLinks:
     label: "When is Christmas Day?"
   - href: "/when-is/new-years-day/"
     label: "When is New Year's Day?"
-related: [st-davids-cardiff-christmas-opening-hours-2026, york-designer-outlet-christmas-opening-hours-2026, west-midlands-designer-outlet-christmas-opening-hours-2026]
+related: [cheshire-oaks-christmas-opening-hours-2026, york-designer-outlet-christmas-opening-hours-2026, west-midlands-designer-outlet-christmas-opening-hours-2026]
 downloads:
   - group: "Bridgend Designer Outlet Christmas Times 2026-27 printables"
     title: "Bridgend Designer Outlet Christmas Times 2026-27"

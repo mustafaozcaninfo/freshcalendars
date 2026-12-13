@@ -1,0 +1,35 @@
+{
+ "center_letter": "e",
+ "outer_letters": "chimny",
+ "pangrams": [
+  "chimney"
+ ],
+ "answers": [
+  "chime",
+  "chyme",
+  "emcee",
+  "eminence",
+  "enemy",
+  "heinie",
+  "heme",
+  "hence",
+  "henchmen",
+  "hymen",
+  "icemen",
+  "imminence",
+  "innie",
+  "meme",
+  "mice",
+  "mien",
+  "mime",
+  "mince",
+  "mine",
+  "nene",
+  "nice",
+  "niche",
+  "niece",
+  "nine",
+  "yecch",
+  "yech"
+ ]
+}

@@ -1,6 +1,6 @@
 # Traffic (generated, do not edit)
 
-Read 2026-12-11T09:00 UTC from Cloudflare's edge analytics for freshcalendars.com, last 7 days (UTC days). Every page the edge served to a real browser counts, so these numbers are higher than Google Analytics, which misses ad-blocked visits and readers who leave before the page finishes loading. Self-declared bots are left out; unlabeled bots are not, and they are many: real search traffic is mostly mobile, so a desktop share far above half means bots and crawlers inflate these totals. Treat them as an upper bound and use the trend and the story ranking. Source: `scripts/news-traffic.mjs`, daily.
+Read 2026-12-13T01:00 UTC from Cloudflare's edge analytics for freshcalendars.com, last 7 days (UTC days). Every page the edge served to a real browser counts, so these numbers are higher than Google Analytics, which misses ad-blocked visits and readers who leave before the page finishes loading. Self-declared bots are left out; unlabeled bots are not, and they are many: real search traffic is mostly mobile, so a desktop share far above half means bots and crawlers inflate these totals. Treat them as an upper bound and use the trend and the story ranking. Source: `scripts/news-traffic.mjs`, daily.
 
 ## Real readers (first-party beacon)
 
@@ -8,78 +8,78 @@ Page views of /news/ sent by the reader's own browser to /api/pv when they leave
 
 | Day | Views | Avg. seconds on page | Avg. deepest scroll |
 |---|---:|---:|---:|
-| 2026-12-05 | 1,559 | 59 | 24% |
-| 2026-12-06 | 1,449 | 57 | 24% |
 | 2026-12-07 | 1,405 | 58 | 23% |
 | 2026-12-08 | 1,219 | 59 | 25% |
 | 2026-12-09 | 1,191 | 53 | 21% |
 | 2026-12-10 | 1,386 | 49 | 22% |
-| 2026-12-11 | 470 | 51 | 21% |
-| **Total** | **8,679** | | |
+| 2026-12-11 | 1,369 | 61 | 22% |
+| 2026-12-12 | 1,179 | 49 | 22% |
+| 2026-12-13 | 84 | 48 | 21% |
+| **Total** | **7,833** | | |
 
 ### Where readers came from
 
 | Source | Views | Share |
 |---|---:|---:|
-| Direct or app (no referrer) | 2,582 | 25.3% |
-| Bing | 2,242 | 22.0% |
-| DuckDuckGo | 1,837 | 18.0% |
-| Google | 1,504 | 14.8% |
-| Yahoo | 1,263 | 12.4% |
-| Inside the site | 434 | 4.3% |
-| Other sites | 219 | 2.1% |
-| Social | 80 | 0.8% |
-| AI assistants | 19 | 0.2% |
-| Yandex | 7 | 0.1% |
+| Direct or app (no referrer) | 2,167 | 23.6% |
+| Bing | 2,120 | 23.1% |
+| DuckDuckGo | 1,660 | 18.1% |
+| Google | 1,346 | 14.6% |
+| Yahoo | 1,176 | 12.8% |
+| Inside the site | 413 | 4.5% |
+| Other sites | 202 | 2.2% |
+| Social | 75 | 0.8% |
+| AI assistants | 21 | 0.2% |
+| Yandex | 8 | 0.1% |
 
-Other sites, top 10: search.brave.com (104), www.ecosia.org (81), www.msn.com (11), kagi.com (5), www.tryrating.com (3), safe.menlosecurity.com (2), note.com (2), www.startpage.com (2), statics.dod.teams.microsoft.us (2), api.microsoft.ai (2)
+Other sites, top 10: search.brave.com (91), www.ecosia.org (75), www.msn.com (13), www.startpage.com (5), www.tryrating.com (2), safe.menlosecurity.com (2), l.meta.ai (2), kagi.com (2), duck.ai (2), api.microsoft.ai (2)
 
 ### Top pages
 
 | Page | Views | Avg. seconds | Avg. deepest scroll |
 |---|---:|---:|---:|
-| /news/cpkc-holiday-train-2026-schedule-stops-times/ | 533 | 83 | 27% |
-| /news/lhsaa-prep-classic-2026-superdome-schedule-kickoff-times/ | 415 | 87 | 28% |
-| /news/uil-football-state-championships-2026-schedule-att-stadium/ | 220 | 103 | 29% |
-| /news/ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium/ | 219 | 117 | 28% |
-| /news/nyt-connections-hints-answers-december-5-2026-1273/ | 208 | 59 | 29% |
-| /news/taco-bell-december-2026-menu-horchata-flamin-hot/ | 202 | 34 | 30% |
-| /news/ossaa-football-state-championships-2026-schedule/ | 186 | 76 | 24% |
-| /news/week-numbers-2027-calendar-printable/ | 174 | 22 | 34% |
-| /news/winter-solstice-2026-december-21-shortest-day-sunset-times/ | 161 | 74 | 22% |
-| /news/mands-christmas-opening-hours-2026-boxing-day/ | 154 | 34 | 15% |
-| /news/home-alone-on-tv-2026-freeform-abc-schedule/ | 151 | 64 | 23% |
-| /news/nyt-connections-hints-answers-december-6-2026-1274/ | 149 | 44 | 26% |
-| /news/khsaa-state-football-finals-2026-kroger-field-schedule/ | 136 | 58 | 25% |
-| /news/mshsaa-football-state-championships-2026-show-me-bowl-schedule/ | 111 | 76 | 27% |
-| /news/whole-foods-christmas-dinner-2026-order-by-december-22/ | 108 | 55 | 32% |
-| /news/boxing-schedule-december-2026-fight-dates-times/ | 104 | 62 | 14% |
-| /news/trans-siberian-orchestra-2026-tour-dates-show-times/ | 100 | 63 | 25% |
-| /news/hanukkah-2026-dates-calendar/ | 96 | 69 | 23% |
-| /news/chsaa-colorado-football-state-championships-2026-schedule/ | 95 | 42 | 21% |
-| /news/college-football-conference-championship-games-2026-schedule-times-tv/ | 90 | 83 | 25% |
+| /news/cpkc-holiday-train-2026-schedule-stops-times/ | 508 | 86 | 28% |
+| /news/lhsaa-prep-classic-2026-superdome-schedule-kickoff-times/ | 403 | 84 | 28% |
+| /news/uil-football-state-championships-2026-schedule-att-stadium/ | 324 | 90 | 31% |
+| /news/ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium/ | 209 | 106 | 29% |
+| /news/ossaa-football-state-championships-2026-schedule/ | 190 | 81 | 29% |
+| /news/taco-bell-december-2026-menu-horchata-flamin-hot/ | 174 | 35 | 27% |
+| /news/week-numbers-2027-calendar-printable/ | 168 | 27 | 34% |
+| /news/boxing-schedule-december-2026-fight-dates-times/ | 165 | 54 | 15% |
+| /news/mands-christmas-opening-hours-2026-boxing-day/ | 163 | 38 | 15% |
+| /news/winter-solstice-2026-december-21-shortest-day-sunset-times/ | 156 | 67 | 21% |
+| /news/home-alone-on-tv-2026-freeform-abc-schedule/ | 145 | 61 | 24% |
+| /news/trans-siberian-orchestra-2026-tour-dates-show-times/ | 93 | 100 | 27% |
+| /news/whole-foods-christmas-dinner-2026-order-by-december-22/ | 93 | 68 | 37% |
 | /news/nyt-connections-hints-answers-december-7-2026-1275/ | 88 | 29 | 29% |
-| /news/army-navy-game-2026-date-kickoff-time-metlife-stadium-tv/ | 83 | 46 | 15% |
-| /news/kennedy-center-honors-2026-date-december-7-capital-one-arena-broadcast/ | 79 | 95 | 16% |
-| /news/mpssaa-maryland-football-state-championships-2026-schedule/ | 65 | 92 | 32% |
-| /news/california-international-marathon-2026-start-time-road-closures/ | 63 | 66 | 26% |
-| /news/fomc-meeting-dates-2027-fed-schedule-december-2026/ | 60 | 39 | 10% |
-| /news/high-school-football-state-championships-2026-dates-by-state/ | 59 | 29 | 17% |
-| /news/nyt-connections-hints-answers-december-11-2026-1279/ | 58 | 37 | 33% |
-| /news/dollar-general-24-days-of-savings-2026-daily-deals-december-6-12/ | 56 | 36 | 22% |
-| /news/costco-holiday-savings-event-2026-december-5-24/ | 55 | 60 | 34% |
-| /news/cbs-holiday-specials-2026-schedule-kids-choice-awards-soul-train-new-years-eve/ | 52 | 52 | 36% |
-| /news/college-football-awards-2026-date-time-espn-finalists/ | 50 | 85 | 38% |
-| /news/cta-holiday-train-2026-schedule-lines-dates/ | 50 | 37 | 23% |
-| /news/scottish-league-cup-final-2026-hibs-rangers-kick-off-time-tv/ | 49 | 48 | 28% |
-| /news/lunar-new-year-2027-year-of-the-goat/ | 48 | 20 | 34% |
-| /news/cpi-report-november-10-2026-time-october-inflation-ppi-pce-dates/ | 47 | 2 | 0% |
-| /news/aia-football-state-championships-2026-schedule-kickoff-times/ | 46 | 69 | 30% |
-| /news/government-funding-deadline-december-11-2026-shutdown/ | 46 | 7 | 14% |
-| /news/chanukah-on-the-square-2026-trafalgar-square-menorah-december-4-12/ | 44 | 38 | 26% |
+| /news/nyt-connections-hints-answers-december-6-2026-1274/ | 84 | 45 | 25% |
+| /news/scottish-league-cup-final-2026-hibs-rangers-kick-off-time-tv/ | 84 | 51 | 29% |
+| /news/dollar-general-24-days-of-savings-2026-daily-deals-december-6-12/ | 83 | 39 | 26% |
+| /news/kennedy-center-honors-2026-date-december-7-capital-one-arena-broadcast/ | 78 | 94 | 17% |
+| /news/army-navy-game-2026-date-kickoff-time-metlife-stadium-tv/ | 74 | 72 | 22% |
+| /news/hanukkah-2026-dates-calendar/ | 73 | 62 | 22% |
+| /news/nyt-connections-hints-answers-december-11-2026-1279/ | 69 | 33 | 30% |
+| /news/college-football-awards-2026-date-time-espn-finalists/ | 56 | 81 | 37% |
+| /news/costco-holiday-savings-event-2026-december-5-24/ | 54 | 67 | 33% |
+| /news/government-funding-deadline-december-11-2026-shutdown/ | 53 | 8 | 22% |
+| /news/cbs-holiday-specials-2026-schedule-kids-choice-awards-soul-train-new-years-eve/ | 51 | 50 | 33% |
+| /news/california-international-marathon-2026-start-time-road-closures/ | 50 | 65 | 25% |
+| /news/fomc-meeting-dates-2027-fed-schedule-december-2026/ | 49 | 48 | 13% |
+| /news/cta-holiday-train-2026-schedule-lines-dates/ | 49 | 33 | 21% |
+| /news/lunar-new-year-2027-year-of-the-goat/ | 48 | 21 | 34% |
+| /news/early-decision-release-dates-2026-stanford-mit-notre-dame/ | 45 | 71 | 22% |
+| /news/ | 43 | 7 | 9% |
+| /news/wordle-hint-answer-today-december-12-2026-2002/ | 43 | 25 | 22% |
 | /news/nyt-connections-hints-answers-december-9-2026-1277/ | 42 | 45 | 27% |
+| /news/nyt-connections-hints-answers-december-8-2026-1276/ | 40 | 52 | 24% |
+| /news/cpi-report-november-10-2026-time-october-inflation-ppi-pce-dates/ | 39 | 2 | 0% |
+| /news/moes-welcome-to-moes-day-december-9-2026/ | 38 | 152 | 22% |
+| /news/asda-christmas-opening-hours-2026-boxing-day/ | 38 | 28 | 13% |
+| /news/ulta-big-holiday-beauty-sale-2026-december-6-12-deals/ | 38 | 23 | 22% |
+| /news/what-calendar-year-is-the-same-as-2027/ | 37 | 116 | 14% |
+| /news/printables/ | 36 | 19 | 9% |
 
-Devices: desktop 5,492 (58 s, 22% scroll) · mobile 4,600 (48 s, 22% scroll) · tablet 95 (105 s, 35% scroll)
+Devices: desktop 4,933 (61 s, 23% scroll) · mobile 4,161 (48 s, 22% scroll) · tablet 94 (98 s, 36% scroll)
 
 ### Interaction to Next Paint (INP): how fast the page answers a tap
 
@@ -87,65 +87,67 @@ Views where the reader tapped, clicked or typed. Google counts a page as good wh
 
 | Device | Views with a tap | Over 200 ms | Avg. slowest interaction |
 |---|---:|---:|---:|
-| mobile | 1,121 | 10.5% | 154 ms |
-| desktop | 799 | 9.1% | 154 ms |
-| tablet | 13 | 7.7% | 82 ms |
+| mobile | 997 | 10.9% | 150 ms |
+| desktop | 770 | 8.3% | 163 ms |
+| tablet | 14 | 7.1% | 82 ms |
 
 Pages with the most slow taps:
 
 | Page | Views with a tap | Over 200 ms | Avg. |
 |---|---:|---:|---:|
-| /news/mands-christmas-opening-hours-2026-boxing-day/ | 92 | 11 | 135 ms |
-| /news/cpkc-holiday-train-2026-schedule-stops-times/ | 126 | 9 | 121 ms |
-| /news/scottish-league-cup-final-2026-hibs-rangers-kick-off-time-tv/ | 24 | 7 | 158 ms |
-| /news/college-football-conference-championship-games-2026-schedule-times-tv/ | 23 | 7 | 238 ms |
-| /news/ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium/ | 36 | 7 | 210 ms |
-| /news/ossaa-football-state-championships-2026-schedule/ | 39 | 6 | 363 ms |
-| /news/asda-christmas-opening-hours-2026-boxing-day/ | 10 | 6 | 354 ms |
-| /news/lhsaa-prep-classic-2026-superdome-schedule-kickoff-times/ | 109 | 5 | 146 ms |
-| /news/boxing-schedule-december-2026-fight-dates-times/ | 34 | 5 | 134 ms |
-| /news/fa-cup-third-round-2027-date-draw-fixtures/ | 20 | 3 | 130 ms |
-| /news/aldi-uk-christmas-opening-hours-2026-boxing-day/ | 12 | 3 | 501 ms |
-| /news/cbs-holiday-specials-2026-schedule-kids-choice-awards-soul-train-new-years-eve/ | 11 | 3 | 158 ms |
-| /news/mpssaa-maryland-football-state-championships-2026-schedule/ | 12 | 3 | 157 ms |
+| /news/mands-christmas-opening-hours-2026-boxing-day/ | 95 | 15 | 159 ms |
+| /news/scottish-league-cup-final-2026-hibs-rangers-kick-off-time-tv/ | 40 | 10 | 144 ms |
+| /news/cpkc-holiday-train-2026-schedule-stops-times/ | 112 | 9 | 165 ms |
+| /news/lhsaa-prep-classic-2026-superdome-schedule-kickoff-times/ | 110 | 8 | 171 ms |
+| /news/ossaa-football-state-championships-2026-schedule/ | 36 | 7 | 433 ms |
+| /news/boxing-schedule-december-2026-fight-dates-times/ | 51 | 6 | 119 ms |
+| /news/ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium/ | 34 | 6 | 232 ms |
+| /news/asda-christmas-opening-hours-2026-boxing-day/ | 17 | 6 | 250 ms |
+| /news/uil-football-state-championships-2026-schedule-att-stadium/ | 39 | 4 | 245 ms |
 | /news/nyt-connections-hints-answers-december-10-2026-1278/ | 12 | 3 | 119 ms |
-| /news/khsaa-state-football-finals-2026-kroger-field-schedule/ | 26 | 3 | 117 ms |
+| /news/aldi-uk-christmas-opening-hours-2026-boxing-day/ | 14 | 3 | 431 ms |
+| /news/fa-cup-third-round-2027-date-draw-fixtures/ | 14 | 3 | 138 ms |
+| /news/publix-christmas-dinner-2026-holiday-meals-48-hours/ | 8 | 2 | 419 ms |
+| /news/metrocentre-christmas-opening-hours-2026/ | 5 | 2 | 181 ms |
+| /news/cbs-holiday-specials-2026-schedule-kids-choice-awards-soul-train-new-years-eve/ | 8 | 2 | 171 ms |
 
 What was tapped, and the script that ran longest in that frame:
 
 | Element | Script | Slow taps | Avg. INP | Avg. input delay |
 |---|---|---:|---:|---:|
-| (not recorded) | (none over 50 ms) | 51 | 304 ms | 26 ms |
-| body | (none over 50 ms) | 16 | 1,359 ms | 14 ms |
-| div.article-layout | (none over 50 ms) | 13 | 1,704 ms | 421 ms |
-| div.grippy-host | (none over 50 ms) | 9 | 294 ms | 192 ms |
-| a | (none over 50 ms) | 8 | 485 ms | 137 ms |
-| (not recorded) | inline | 7 | 407 ms | 20 ms |
-| a.pt-btn | (none over 50 ms) | 7 | 2,998 ms | 0 ms |
-| p.news-lede | (none over 50 ms) | 5 | 1,698 ms | 693 ms |
-| li | (none over 50 ms) | 4 | 342 ms | 71 ms |
-| html.news | (none over 50 ms) | 4 | 1,166 ms | 468 ms |
-| p | (none over 50 ms) | 3 | 520 ms | 373 ms |
-| a | pagead2.googlesyndication.com | 3 | 240 ms | 27 ms |
-| summary | (none over 50 ms) | 3 | 3,848 ms | 228 ms |
-| figure.hero | (none over 50 ms) | 3 | 461 ms | 431 ms |
-| body | pagead2.googlesyndication.com | 3 | 368 ms | 1 ms |
-| h1 | (none over 50 ms) | 3 | 320 ms | 229 ms |
-| summary.nav-toggle | (none over 50 ms) | 2 | 280 ms | 13 ms |
-| div.article-layout | pagead2.googlesyndication.com | 2 | 1,000 ms | 364 ms |
-| html.news | fundingchoicesmessages.google.com | 2 | 1,060 ms | 9 ms |
+| (not recorded) | (none over 50 ms) | 55 | 510 ms | 25 ms |
+| body | (none over 50 ms) | 15 | 1,441 ms | 29 ms |
+| div.article-layout | (none over 50 ms) | 11 | 1,942 ms | 406 ms |
+| a | (none over 50 ms) | 10 | 442 ms | 146 ms |
+| a.pt-btn | (none over 50 ms) | 7 | 2,851 ms | 0 ms |
+| div.grippy-host | (none over 50 ms) | 7 | 327 ms | 253 ms |
+| a.btn | (none over 50 ms) | 4 | 1,788 ms | 61 ms |
+| html.news | (none over 50 ms) | 4 | 1,188 ms | 468 ms |
+| (not recorded) | inline | 4 | 328 ms | 19 ms |
+| a | pagead2.googlesyndication.com | 4 | 314 ms | 25 ms |
+| p.news-lede | (none over 50 ms) | 3 | 1,075 ms | 880 ms |
+| a | freshcalendars.com | 2 | 460 ms | 344 ms |
 | span.d | (none over 50 ms) | 2 | 4,948 ms | 4,929 ms |
+| li | (none over 50 ms) | 2 | 452 ms | 99 ms |
+| a.pz-go | pagead2.googlesyndication.com | 2 | 312 ms | 29 ms |
+| div.article-layout | pagead2.googlesyndication.com | 2 | 1,000 ms | 364 ms |
+| div.article-byline-row | (none over 50 ms) | 2 | 680 ms | 201 ms |
+| aside.ad-slot | (none over 50 ms) | 2 | 464 ms | 334 ms |
+| body | pagead2.googlesyndication.com | 2 | 424 ms | 126 ms |
+| html.news | fundingchoicesmessages.google.com | 2 | 1,060 ms | 9 ms |
 
 ### Reader experiments (UX briefs, 7 days before and after)
 
 | Story | Changed | Before: views, s, scroll | After: views, s, scroll | Result |
 |---|---|---|---|---|
-| free-parking-holidays-2026-meters-thanksgiving-christmas-by-city | 2026-12-02 | 121, 30, 20% | 6, 38, 41% | too small to judge |
-| ossaa-football-state-championships-2026-schedule | 2026-12-02 | 158, 65, 28% | 166, 91, 24% | win |
 | boxing-schedule-december-2026-fight-dates-times | 2026-12-07 | - | waiting | waiting |
 | ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium | 2026-12-08 | - | waiting | waiting |
+| government-funding-deadline-december-11-2026-shutdown | 2026-12-09 | - | waiting | waiting |
+| lhsaa-prep-classic-2026-superdome-schedule-kickoff-times | 2026-12-09 | - | waiting | waiting |
+| high-school-football-state-championships-2026-dates-by-state | 2026-12-10 | - | waiting | waiting |
+| week-numbers-2027-calendar-printable | 2026-12-11 | - | waiting | waiting |
 
-Countries: US 7,022 · GB 811 · AU 425 · CA 375 · TR 111 · IN 98 · NZ 92 · BR 80 · CO 79 · AR 72 · PH 64 · DE 52 · MY 51 · NL 40 · JP 33
+Countries: US 5,934 · GB 909 · CA 407 · AU 319 · TR 127 · IN 106 · BR 96 · CO 75 · NZ 74 · AR 66 · PH 64 · MY 56 · DE 47 · FR 41 · VN 40
 
 ## Calendar site readers (first-party beacon)
 
@@ -153,125 +155,125 @@ The same beacon on the calendar pages (home, month, year and holiday pages), mea
 
 | Day | Views | Avg. seconds on page | Avg. deepest scroll |
 |---|---:|---:|---:|
-| 2026-12-05 | 170 | 23 | 18% |
-| 2026-12-06 | 137 | 22 | 10% |
 | 2026-12-07 | 230 | 23 | 15% |
 | 2026-12-08 | 242 | 24 | 19% |
 | 2026-12-09 | 211 | 25 | 15% |
 | 2026-12-10 | 218 | 24 | 16% |
-| 2026-12-11 | 72 | 40 | 16% |
-| **Total** | **1,280** | | |
+| 2026-12-11 | 220 | 32 | 17% |
+| 2026-12-12 | 116 | 20 | 16% |
+| 2026-12-13 | 1 | 3 | 0% |
+| **Total** | **1,238** | | |
 
 ### Where readers came from
 
 | Source | Views | Share |
 |---|---:|---:|
-| Inside the site | 572 | 38.9% |
-| Direct or app (no referrer) | 430 | 29.2% |
-| Bing | 258 | 17.5% |
-| Google | 105 | 7.1% |
-| Yahoo | 51 | 3.5% |
-| DuckDuckGo | 38 | 2.6% |
-| Other sites | 14 | 1.0% |
-| Social | 2 | 0.1% |
+| Inside the site | 523 | 38.1% |
+| Direct or app (no referrer) | 386 | 28.1% |
+| Bing | 245 | 17.8% |
+| Google | 121 | 8.8% |
+| Yahoo | 49 | 3.6% |
+| DuckDuckGo | 29 | 2.1% |
+| Other sites | 16 | 1.2% |
+| Social | 3 | 0.2% |
 | AI assistants | 1 | 0.1% |
 
-Other sites, top 10: www.ecosia.org (4), www.baidu.com (4), search.brave.com (3), app.ahrefs.com (2), www.clker.com (1)
+Other sites, top 10: www.ecosia.org (6), www.baidu.com (4), search.brave.com (3), app.ahrefs.com (2), www.clker.com (1)
 
 ### Top pages
 
 | Page | Views | Avg. seconds | Avg. deepest scroll |
 |---|---:|---:|---:|
-| / | 413 | 21 | 10% |
-| /december-calendars.html | 145 | 28 | 10% |
-| /calendars/ | 90 | 17 | 40% |
-| /monthly-calendars/ | 81 | 24 | 48% |
-| /printable-yearly-calendar.html | 71 | 39 | 24% |
-| /january-calendars.html | 63 | 47 | 7% |
-| /2028-calendar/ | 44 | 91 | 22% |
-| /printable-calendars.html | 43 | 36 | 9% |
-| /blank-calendars.html | 28 | 30 | 10% |
-| /calendar-tools/ | 26 | 14 | 28% |
-| /june-calendars.html | 20 | 26 | 6% |
-| /november-calendars.html | 19 | 19 | 5% |
+| / | 386 | 15 | 9% |
+| /december-calendars.html | 131 | 26 | 10% |
+| /calendars/ | 84 | 17 | 34% |
+| /monthly-calendars/ | 80 | 19 | 48% |
+| /printable-yearly-calendar.html | 73 | 40 | 23% |
+| /january-calendars.html | 63 | 74 | 8% |
+| /printable-calendars.html | 45 | 37 | 8% |
+| /blank-calendars.html | 32 | 36 | 10% |
+| /2028-calendar/ | 32 | 115 | 22% |
+| /calendar-tools/ | 29 | 12 | 25% |
+| /january-2026-calendar/ | 21 | 15 | 19% |
+| /february-calendars.html | 18 | 17 | 13% |
 | /october-2026-calendar/ | 18 | 23 | 10% |
-| /printable-weekly-calendar.html | 17 | 21 | 18% |
-| /holidays/ | 17 | 33 | 15% |
-| /february-calendars.html | 17 | 21 | 8% |
-| /november-2026-calendar/ | 16 | 9 | 7% |
-| /march-calendars.html | 15 | 28 | 5% |
-| /printable-school-calendar.html | 14 | 8 | 11% |
-| /page/about/ | 13 | 6 | 27% |
-| /october-calendars.html | 12 | 56 | 5% |
-| /calendar-tools/day-of-year/ | 10 | 1 | 0% |
-| /uk-holidays/ | 10 | 24 | 36% |
-| /printable-blank-yearly-calendar.html | 10 | 10 | 17% |
-| /january-2026-calendar/ | 10 | 21 | 22% |
-| /when-is/new-years-eve/ | 9 | 23 | 15% |
-| /may-2026-calendar/ | 9 | 2 | 0% |
-| /november-2028-calendar/ | 8 | 7 | 4% |
-| /printable-monday-start-calendar.html | 8 | 108 | 16% |
-| /april-calendars.html | 8 | 26 | 3% |
-| /july-calendars.html | 7 | 15 | 5% |
-| /may-2028-calendar/ | 7 | 9 | 7% |
-| /when-is/christmas-eve/ | 7 | 13 | 6% |
-| /august-calendars.html | 7 | 9 | 17% |
-| /march-2028-calendar/ | 6 | 9 | 7% |
+| /holidays/ | 17 | 14 | 21% |
+| /printable-weekly-calendar.html | 17 | 21 | 21% |
+| /november-calendars.html | 16 | 13 | 4% |
+| /november-2026-calendar/ | 14 | 10 | 9% |
+| /printable-monday-start-calendar.html | 12 | 60 | 22% |
+| /march-calendars.html | 12 | 24 | 8% |
+| /2027-calendar/ | 12 | 24 | 27% |
+| /october-calendars.html | 12 | 54 | 9% |
+| /june-calendars.html | 11 | 38 | 13% |
+| /page/about/ | 10 | 7 | 25% |
+| /may-2026-calendar/ | 10 | 2 | 0% |
+| /printable-school-calendar.html | 10 | 9 | 4% |
+| /november-2028-calendar/ | 9 | 6 | 7% |
+| /august-calendars.html | 9 | 8 | 17% |
+| /printable-blank-yearly-calendar.html | 9 | 9 | 19% |
+| /uk-holidays/ | 9 | 18 | 39% |
+| /april-calendars.html | 8 | 27 | 5% |
+| /may-calendars.html | 8 | 13 | 5% |
+| /july-calendars.html | 7 | 12 | 7% |
+| /calendar-tools/day-of-year/ | 7 | 1 | 0% |
+| /when-is/christmas-eve/ | 7 | 15 | 13% |
+| /when-is/new-years-eve/ | 7 | 15 | 16% |
 | /december-2027-calendar/ | 6 | 8 | 11% |
-| /december-2028-calendar/ | 6 | 9 | 6% |
-| /may-calendars.html | 6 | 13 | 4% |
-| /april-2028-calendar/ | 6 | 11 | 14% |
-| /july-2028-calendar/ | 6 | 8 | 7% |
+| /december-2026-calendar/ | 5 | 7 | 15% |
+| /july-2028-calendar/ | 5 | 9 | 4% |
+| /calendar-tools/week-number/ | 5 | 81 | 28% |
+| /march-2028-calendar/ | 5 | 9 | 4% |
 
-Devices: desktop 1,191 (26 s, 17% scroll) · mobile 266 (21 s, 10% scroll) · tablet 14 (15 s, 26% scroll)
+Devices: desktop 1,084 (26 s, 17% scroll) · mobile 275 (20 s, 9% scroll) · tablet 14 (15 s, 26% scroll)
 
-Countries: US 867 · TR 90 · GB 80 · CA 70 · PK 51 · QA 36 · AU 35 · PH 25 · IE 21 · ZA 17 · IN 14 · MY 12 · CN 11 · NZ 10 · TH 8
+Countries: US 761 · TR 106 · GB 76 · CA 58 · PK 51 · PH 45 · AU 34 · IE 22 · IN 18 · ZA 17 · NZ 13 · MY 12 · QA 11 · FR 10 · CN 9
 
 ## Core Web Vitals (Cloudflare Web Analytics)
 
 Measured in real browsers by the Cloudflare beacon, bots left out, last 7 days. Google's "good" limits at the 75th percentile: Largest Contentful Paint (LCP) 2.5 s, Interaction to Next Paint (INP) 200 ms, Cumulative Layout Shift (CLS) 0.1.
 
-Page loads: 2026-12-04 1,550 · 2026-12-05 1,870 · 2026-12-06 1,730 · 2026-12-07 1,790 · 2026-12-08 2,020 · 2026-12-09 1,730 · 2026-12-10 1,900 · 2026-12-11 660
+Page loads: 2026-12-06 1,680 · 2026-12-07 1,790 · 2026-12-08 2,020 · 2026-12-09 1,730 · 2026-12-10 1,900 · 2026-12-11 2,110 · 2026-12-12 1,610 · 2026-12-13 60
 
 | Device | Samples | LCP p75 | INP p75 | CLS p75 |
 |---|---:|---:|---:|---:|
-| desktop | 5,859 | 1.22 s (87% good) | 48 ms (98% good) | 0.003 (99% good) |
-| mobile | 4,301 | 0.57 s (98% good) | 56 ms (98% good) | 0.000 (99% good) |
-| tablet | 395 | 1.16 s (95% good) | 128 ms (83% good) | 0.003 (98% good) |
+| desktop | 5,540 | 1.62 s (84% good) | 48 ms (98% good) | 0.003 (100% good) |
+| mobile | 3,860 | 0.61 s (98% good) | 48 ms (97% good) | 0.000 (98% good) |
+| tablet | 390 | 0.98 s (100% good) | 80 ms (88% good) | 0.008 (100% good) |
 
 Pages over a limit (10+ samples):
 
 | Page | Samples | LCP p75 | INP p75 | CLS p75 |
 |---|---:|---:|---:|---:|
-| /news/fomc-meeting-dates-2027-fed-schedule-december-2026/ | 55 | 2.90 s (62% good) | 24 ms (100% good) | 0.034 (100% good) |
+| /news/fomc-meeting-dates-2027-fed-schedule-december-2026/ | 45 | 2.80 s (60% good) | 24 ms (100% good) | 0.034 (100% good) |
 
 Elements behind slow taps (INP over 200 ms):
 
-- html.news>ins.adsbygoogle.adsbygoogle-noablate>div.grippy-host on /news/cpkc-holiday-train-2026-schedule-stops-times/: 90
-- (unknown) on /printable-yearly-calendar.html: 90
-- (unknown) on /december-calendars.html: 60
-- html.news>ins.adsbygoogle.adsbygoogle-noablate>div.grippy-host on /news/ossaa-football-state-championships-2026-schedule/: 50
-- (unknown) on /january-calendars.html: 50
-- html.news>ins.adsbygoogle.adsbygoogle-noablate>div.grippy-host on /news/ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium/: 50
-- div.studio-columns>div.studio-visual>div.studio-preview>button.next.preview-arrow on /january-calendars.html: 40
+- html.news>ins.adsbygoogle.adsbygoogle-noablate>div.grippy-host on /news/cpkc-holiday-train-2026-schedule-stops-times/: 100
+- div.studio-columns>div.studio-visual>div.studio-thumbnails>button>img on /printable-yearly-calendar.html: 60
+- (unknown) on /december-calendars.html: 50
 - div.studio-columns>div.studio-visual>div.studio-thumbnails>button>img on /blank-calendars.html: 40
-- html.news>ins.adsbygoogle.adsbygoogle-noablate>div.grippy-host on /news/lhsaa-prep-classic-2026-superdome-schedule-kickoff-times/: 40
-- #main>div.concept-wrap.library-layout>section.library-main>div.library-toolbar>label>select on /monthly-calendars/: 40
-- section.concept-wrap.popular-calendars>div.calendar-shelf>article.shelf-card>a.shelf-preview>img on /: 40
-- #main>div.article-layout>article.article.news-wrap>div.prose-news>ul>li>details.pz-hint>summary on /news/nyt-connections-hints-answers-december-6-2026-1274/: 40
+- div.studio-columns>div.studio-visual>div.studio-preview>button.next.preview-arrow on /january-calendars.html: 40
+- (unknown) on /january-calendars.html: 40
+- html.news>ins.adsbygoogle.adsbygoogle-noablate>div.grippy-host on /news/lhsaa-prep-classic-2026-superdome-schedule-kickoff-times/: 30
+- #main>div.concept-wrap.library-layout>section.library-main>div.library-toolbar>label>select on /monthly-calendars/: 30
+- div.studio-columns>div.studio-visual>div.studio-thumbnails>button>img on /december-calendars.html: 30
+- html.news>ins.adsbygoogle.adsbygoogle-noablate>div.grippy-host on /news/ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium/: 30
+- html.news>ins.adsbygoogle.adsbygoogle-noablate>div.grippy-host on /news/ossaa-football-state-championships-2026-schedule/: 30
+- #main>div.article-layout>aside.aside>div.stick>nav.toc-side>ol>li>a on /news/cpkc-holiday-train-2026-schedule-stops-times/: 30
 
 What the largest paint is:
 
-- #main>div.article-layout>article.article.news-wrap>p.news-lede: 3,510 samples, p75 0.84 s
-- (unknown): 2,110 samples, p75 0.09 s
-- #main>div.article-layout>article.article.news-wrap>figure.hero>picture>img: 1,570 samples, p75 1.08 s
-- #main>div.article-layout>article.article.news-wrap>h1: 940 samples, p75 1.07 s
-- section.calendar-detail.concept-wrap>div.studio-columns>div.studio-visual>div.studio-preview>img: 530 samples, p75 0.66 s
-- #main>section.calendar-detail.concept-wrap>div.studio-columns>div.studio-options>p: 320 samples, p75 0.04 s
-- #main>div.article-layout>article.article.news-wrap>div.prose-news>p: 320 samples, p75 2.77 s
-- #main>section.home-hero>img.hero-photograph: 220 samples, p75 0.54 s
-- #main>section.concept-wrap.dated-month.dated-page.tools-page>p.tool-lead: 150 samples, p75 0.78 s
-- div.concept-wrap.library-layout>section.library-main>div.library-grid>article.library-card>a>img: 130 samples, p75 1.02 s
+- #main>div.article-layout>article.article.news-wrap>p.news-lede: 3,033 samples, p75 0.95 s
+- (unknown): 2,182 samples, p75 0.13 s
+- #main>div.article-layout>article.article.news-wrap>figure.hero>picture>img: 1,687 samples, p75 1.45 s
+- #main>div.article-layout>article.article.news-wrap>h1: 824 samples, p75 0.93 s
+- section.calendar-detail.concept-wrap>div.studio-columns>div.studio-visual>div.studio-preview>img: 408 samples, p75 0.64 s
+- #main>div.article-layout>article.article.news-wrap>div.prose-news>p: 230 samples, p75 2.91 s
+- #main>section.calendar-detail.concept-wrap>div.studio-columns>div.studio-options>p: 230 samples, p75 0.04 s
+- #main>section.home-hero>img.hero-photograph: 182 samples, p75 0.69 s
+- #main>section.calendar-detail.concept-wrap>div.studio-columns>div.studio-options>h1: 121 samples, p75 0.08 s
+- #main>section.concept-wrap.dated-month.dated-page.tools-page>p.tool-lead: 105 samples, p75 0.75 s
 
 ## Edge requests (upper bound)
 
@@ -279,85 +281,85 @@ What the largest paint is:
 
 | Day | /news/ stories | Calendar pages | Printable PDFs |
 |---|---:|---:|---:|
-| 2026-12-04 | 33,190 | 1,412 | 3,480 |
-| 2026-12-05 | 40,140 | 1,220 | 3,439 |
-| 2026-12-06 | 26,599 | 1,104 | 4,199 |
-| 2026-12-07 | 23,623 | 1,100 | 3,295 |
-| 2026-12-08 | 23,773 | 1,400 | 2,719 |
-| 2026-12-09 | 24,765 | 1,070 | 2,600 |
-| 2026-12-10 | 25,756 | 1,220 | 2,596 |
-| **Total** | **197,846** | **8,526** | **22,328** |
+| 2026-12-06 | 29,786 | 1,090 | 2,433 |
+| 2026-12-07 | 26,171 | 1,080 | 4,949 |
+| 2026-12-08 | 24,063 | 1,101 | 3,135 |
+| 2026-12-09 | 23,283 | 1,055 | 2,474 |
+| 2026-12-10 | 24,680 | 1,481 | 2,713 |
+| 2026-12-11 | 27,894 | 1,160 | 2,501 |
+| 2026-12-12 | 22,721 | 877 | 2,182 |
+| **Total** | **178,598** | **7,844** | **20,387** |
 
 ## Top /news/ stories
 
 | Story | Views |
 |---|---:|
-| /news/dollar-general-24-days-of-savings-2026-daily-deals-december-6-12/ | 5,964 |
-| /news/hyde-park-winter-wonderland-2026-dates-opening-times-tickets/ | 4,823 |
-| /news/canada-post-holiday-shipping-deadlines-2026-christmas/ | 3,354 |
-| /news/costco-holiday-savings-event-2026-december-5-24/ | 2,104 |
-| /news/california-property-tax-december-10-2026-by-county/ | 1,679 |
-| /news/brooklyn-grand-army-plaza-menorah-2026-lighting-times/ | 1,420 |
-| /news/december-2026-calendar-printable/ | 1,361 |
-| /news/chicago-menorah-lighting-2026-daley-plaza-december-8/ | 1,242 |
-| /news/uk-rail-engineering-works-december-7-11-2026-fenchurch-street/ | 1,206 |
-| /news/lhsaa-prep-classic-2026-superdome-schedule-kickoff-times/ | 1,137 |
-| /news/taco-bell-december-2026-menu-horchata-flamin-hot/ | 1,068 |
-| /news/honolulu-marathon-2026-start-time-road-closures/ | 949 |
-| /news/ulta-big-holiday-beauty-sale-2026-december-6-12-deals/ | 902 |
-| /news/nyt-crossword-answers-december-10-2026/ | 879 |
-| /news/whole-foods-christmas-dinner-2026-order-by-december-22/ | 879 |
-| /news/michaels-black-friday-2026-free-advent-calendar-november-27/ | 878 |
-| /news/nyc-middle-school-admissions-fall-2027-deadline-december-11/ | 865 |
-| /news/menorah-lightings-canada-2026-toronto-ottawa-vancouver/ | 845 |
-| /news/cpkc-holiday-train-2026-schedule-stops-times/ | 813 |
-| /news/national-menorah-lighting-2026-ellipse-december-6/ | 812 |
-| /news/ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium/ | 791 |
-| /news/dallas-marathon-2026-start-time-december-13-road-closures/ | 781 |
-| /news/printables/ | 774 |
-| /news/uk-rail-engineering-works-december-5-6-2026-bedford-liverpool-street/ | 764 |
-| /news/atlanta-menorah-lightings-2026-decatur-marietta-kennesaw-acworth/ | 721 |
-| /news/houston-menorah-lighting-2026-city-hall-december-6/ | 689 |
-| /news/disney-pin-advent-calendar-2026-christmas-cookies/ | 679 |
-| /news/phoenix-menorah-lightings-2026-scottsdale-mesa-biltmore/ | 662 |
-| /news/fomc-meeting-dates-2027-fed-schedule-december-2026/ | 660 |
-| /news/costco-december-2026-savings-book-november-16-december-20/ | 658 |
-| /news/california-international-marathon-2026-start-time-road-closures/ | 656 |
-| /news/dallas-menorah-lighting-2026-klyde-warren-park-december-6/ | 635 |
-| /news/home-alone-on-tv-2026-freeform-abc-schedule/ | 629 |
-| /news/spotify-audible-holiday-deals-2026-premium-free-trial-end-dates/ | 628 |
-| /news/college-football-conference-championship-games-2026-schedule-times-tv/ | 622 |
-| /news/when-will-we-know-election-results-2026-midterms/ | 609 |
-| /news/little-debbie-christmas-tree-cakes-2026/ | 608 |
-| /news/7-brew-7-days-of-7-brew-december-2026/ | 606 |
-| /news/nyt-connections-hints-answers-december-6-2026-1274/ | 578 |
-| /news/detroit-menorah-lighting-2026-campus-martius-december-6/ | 576 |
+| /news/dollar-general-24-days-of-savings-2026-daily-deals-december-6-12/ | 6,555 |
+| /news/canada-post-holiday-shipping-deadlines-2026-christmas/ | 3,793 |
+| /news/costco-holiday-savings-event-2026-december-5-24/ | 2,371 |
+| /news/ulta-big-holiday-beauty-sale-2026-december-6-12-deals/ | 1,888 |
+| /news/california-property-tax-december-10-2026-by-county/ | 1,809 |
+| /news/is-walmart-open-christmas-day-2026-christmas-eve-hours/ | 1,759 |
+| /news/brooklyn-grand-army-plaza-menorah-2026-lighting-times/ | 1,335 |
+| /news/honolulu-marathon-2026-start-time-road-closures/ | 1,248 |
+| /news/uk-rail-engineering-works-december-7-11-2026-fenchurch-street/ | 1,242 |
+| /news/chicago-menorah-lighting-2026-daley-plaza-december-8/ | 1,207 |
+| /news/dallas-marathon-2026-start-time-december-13-road-closures/ | 1,197 |
+| /news/early-decision-release-dates-2026-stanford-mit-notre-dame/ | 1,146 |
+| /news/hyde-park-winter-wonderland-2026-dates-opening-times-tickets/ | 1,138 |
+| /news/nyc-middle-school-admissions-fall-2027-deadline-december-11/ | 1,082 |
+| /news/nyt-crossword-answers-december-10-2026/ | 1,005 |
+| /news/ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium/ | 976 |
+| /news/lhsaa-prep-classic-2026-superdome-schedule-kickoff-times/ | 854 |
+| /news/whole-foods-christmas-dinner-2026-order-by-december-22/ | 830 |
+| /news/cpkc-holiday-train-2026-schedule-stops-times/ | 820 |
+| /news/taco-bell-december-2026-menu-horchata-flamin-hot/ | 783 |
+| /news/uk-rail-engineering-works-december-12-13-2026-charing-cross/ | 775 |
+| /news/houston-menorah-lighting-2026-city-hall-december-6/ | 764 |
+| /news/spotify-audible-holiday-deals-2026-premium-free-trial-end-dates/ | 718 |
+| /news/st-lucia-day-2026-december-13-lucia-events-us/ | 714 |
+| /news/phoenix-menorah-lightings-2026-scottsdale-mesa-biltmore/ | 713 |
+| /news/act-december-12-2026-test-day-checklist-score-release/ | 695 |
+| /news/steam-winter-sale-2026-dates-december-17-steam-sale-calendar-2027/ | 674 |
+| /news/printables/ | 651 |
+| /news/disney-pin-advent-calendar-2026-christmas-cookies/ | 645 |
+| /news/7-brew-7-days-of-7-brew-december-2026/ | 624 |
+| /news/wordle-hint-answer-today-december-10-2026-2000/ | 610 |
+| /news/dallas-menorah-lighting-2026-klyde-warren-park-december-6/ | 610 |
+| /news/detroit-menorah-lighting-2026-campus-martius-december-6/ | 583 |
+| /news/atlanta-menorah-lightings-2026-decatur-marietta-kennesaw-acworth/ | 578 |
+| /news/tim-hortons-holiday-menu-2026-canada/ | 559 |
+| /news/cpi-report-december-10-2026-time-november-inflation/ | 522 |
+| /news/little-debbie-christmas-tree-cakes-2026/ | 504 |
+| /news/menorah-lightings-canada-2026-toronto-ottawa-vancouver/ | 479 |
+| /news/home-alone-on-tv-2026-freeform-abc-schedule/ | 477 |
+| /news/our-lady-of-guadalupe-day-2026-december-12-las-posadas-december-16-24/ | 474 |
 
 ## Top calendar pages
 
 | Page | Views |
 |---|---:|
-| /december-calendars.html | 858 |
-| /february-calendars.html | 747 |
-| /september-calendars.html | 671 |
-| /january-calendars.html | 655 |
-| /printable-yearly-calendar.html | 507 |
-| /november-calendars.html | 459 |
-| /april-calendars.html | 445 |
-| /printable-calendars.html | 427 |
-| /march-calendars.html | 392 |
-| /may-calendars.html | 375 |
-| /blank-calendars.html | 371 |
-| /printable-weekly-calendar.html | 364 |
-| /october-calendars.html | 296 |
-| /june-calendars.html | 268 |
-| /printable-school-calendar.html | 263 |
+| /december-calendars.html | 740 |
+| /february-calendars.html | 634 |
+| /september-calendars.html | 631 |
+| /printable-yearly-calendar.html | 488 |
+| /january-calendars.html | 466 |
+| /april-calendars.html | 434 |
+| /november-calendars.html | 374 |
+| /printable-weekly-calendar.html | 369 |
+| /blank-calendars.html | 357 |
+| /march-calendars.html | 357 |
+| /printable-calendars.html | 340 |
+| /printable-school-calendar.html | 331 |
+| /may-calendars.html | 324 |
+| /july-calendars.html | 311 |
+| /august-calendars.html | 295 |
 
 ## Countries (/news/)
 
-US 153,700 · BR 5,945 · GB 3,687 · FR 3,340 · MX 2,486 · IN 1,975 · CA 1,865 · VN 1,501 · PL 1,359 · TR 1,186 · ES 1,009 · JP 1,003
+US 140,311 · BR 5,465 · FR 3,208 · GB 2,796 · MX 1,822 · VN 1,528 · IN 1,476 · CA 1,387 · HK 1,172 · TR 1,052 · BD 991 · PL 990
 
 ## Devices (/news/)
 
-desktop 190,548 · mobile 6,107 · tablet 298
+desktop 172,590 · mobile 5,729 · tablet 279
 

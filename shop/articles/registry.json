@@ -2049,7 +2049,7 @@
   "cluster": "hobonichi-alternatives",
   "products": [
    2064,
-   10137,
+   10900,
    10914,
    11568,
    11600,
@@ -2079,15 +2079,15 @@
   "published_at": "2026-11-19T14:30:00.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-11",
+  "price_checked": "2026-12-13",
   "refresh_by": "2027-01-11",
   "prices": {
    "2064": 32.5,
-   "10137": 26.59,
-   "10914": 27.99,
+   "10900": 25.99,
+   "10914": 22.99,
    "11568": 28.95,
    "11600": 16.99,
-   "11601": 19.99,
+   "11601": 15.99,
    "11795": 64.9,
    "11804": 25.99,
    "12459": 23.0,
@@ -5160,8 +5160,8 @@
    972,
    973,
    991,
+   992,
    993,
-   995,
    1211,
    1212,
    1213
@@ -5181,8 +5181,21 @@
   "image": "https://images.pexels.com/photos/8100515/pexels-photo-8100515.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   "published_at": "2026-12-04T17:00:00.000000Z",
   "enabled": true,
-  "price_checked": "2026-11-10",
-  "refresh_by": null
+  "pillar": false,
+  "price_checked": "2026-12-12",
+  "refresh_by": null,
+  "prices": {
+   "969": 7.99,
+   "971": 7.95,
+   "972": 17.99,
+   "973": 17.99,
+   "991": 22.99,
+   "992": 25.99,
+   "993": 23.19,
+   "1211": 15.99,
+   "1212": 16.99,
+   "1213": 22.47
+  }
  },
  {
   "slug": "fitness-journals-for-women",
@@ -5901,8 +5914,8 @@
    3528,
    3529,
    3533,
-   3534,
-   3543
+   3543,
+   3545
   ],
   "h2": [
    "How we picked these Christmas gift tags, and what we left out",
@@ -5926,12 +5939,12 @@
   "published_at": "2026-11-13T06:19:42.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-13",
   "refresh_by": "2027-01-07",
   "prices": {
    "3517": 6.99,
    "3518": 5.99,
-   "3519": 8.95,
+   "3519": 9.49,
    "3520": 7.99,
    "3521": 6.99,
    "3522": 9.89,
@@ -5939,8 +5952,8 @@
    "3528": 8.99,
    "3529": 7.98,
    "3533": 7.79,
-   "3534": 11.99,
-   "3543": 9.99
+   "3543": 9.99,
+   "3545": 9.99
   }
  },
  {
@@ -6139,19 +6152,19 @@
    3488,
    3489,
    3493,
+   3496,
    3498,
    3501,
    3503,
    3504,
    3505,
    3509,
-   3512,
    3514
   ],
   "h2": [
    "Christmas scrapbook paper pads by cost per sheet",
    "Christmas washi tape by length and cost per roll",
-   "Christmas scrapbook kits, boxed with a journal",
+   "Christmas scrapbook kits and sticker books",
    "How we chose this Christmas scrapbook paper, and what we left out",
    "What size is Christmas scrapbook paper?",
    "How long is a Christmas washi roll?",
@@ -6167,20 +6180,20 @@
   "published_at": "2026-11-13T06:20:52.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-12",
   "refresh_by": "2027-01-07",
   "prices": {
    "3487": 9.99,
    "3488": 9.89,
    "3489": 12.25,
    "3493": 7.99,
+   "3496": 13.99,
    "3498": 10.99,
    "3501": 14.99,
    "3503": 8.95,
    "3504": 10.99,
    "3505": 7.99,
    "3509": 12.99,
-   "3512": 12.99,
    "3514": 9.99
   }
  },
@@ -8273,16 +8286,16 @@
   "cluster": "atomic-wall-clock",
   "products": [
    5276,
-   5281,
    5285,
    5288,
+   5289,
+   5290,
    5294,
-   5295,
    5297,
    5298,
+   5301,
    5306,
    5307,
-   5309,
    5311
   ],
   "h2": [
@@ -8302,20 +8315,21 @@
   "published_at": "2026-11-21T10:53:20.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-13",
   "refresh_by": "2026-12-21",
   "prices": {
    "5276": 41.97,
-   "5281": 59.99,
    "5285": 39.99,
    "5288": 39.95,
+   "5289": 27.06,
+   "5290": 34.99,
    "5294": 34.99,
-   "5295": 43.99,
    "5297": 39.99,
    "5298": 59.99,
+   "5301": 29.99,
    "5306": 44.22,
    "5307": 41.59,
-   "5309": 28.99
+   "5311": 54.99
   }
  },
  {
@@ -8949,9 +8963,9 @@
    5290,
    5291,
    5308,
-   5313,
    5408,
-   9739
+   9739,
+   10590
   ],
   "h2": [
    "How we picked these large digital wall clocks",
@@ -8970,7 +8984,7 @@
   "published_at": "2026-11-21T21:06:41.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-13",
   "refresh_by": "2026-12-24",
   "prices": {
    "5272": 24.99,
@@ -8978,9 +8992,9 @@
    "5290": 34.99,
    "5291": 20.97,
    "5308": 19.99,
-   "5313": 23.99,
    "5408": 38.99,
-   "9739": 34.99
+   "9739": 34.99,
+   "10590": 19.99
   }
  },
  {
@@ -8993,13 +9007,13 @@
   "products": [
    5136,
    5153,
-   5281,
    5298,
+   5301,
    5306,
-   5309,
    5311,
    5414,
-   5442
+   5442,
+   10583
   ],
   "h2": [
    "How we picked these day-and-date wall clocks",
@@ -9019,18 +9033,18 @@
   "published_at": "2026-11-21T21:07:12.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-13",
   "refresh_by": "2026-12-21",
   "prices": {
-   "5136": 109.99,
+   "5136": 98.99,
    "5153": 56.69,
-   "5281": 59.99,
    "5298": 59.99,
+   "5301": 29.99,
    "5306": 44.22,
-   "5309": 28.99,
    "5311": 54.99,
    "5414": 45.99,
-   "5442": 59.99
+   "5442": 59.99,
+   "10583": 39.99
   }
  },
  {
@@ -10230,12 +10244,12 @@
   "products": [
    5418,
    6076,
-   9665,
    9675,
    9686,
    9938,
    9952,
-   9984
+   9984,
+   11363
   ],
   "h2": [
    "How we chose these 27 inch screens",
@@ -10252,17 +10266,17 @@
   "published_at": "2026-11-28T19:12:40.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-13",
   "refresh_by": "2027-01-07",
   "prices": {
    "5418": 699.99,
    "6076": 599.99,
-   "9665": 319.99,
    "9675": 368.98,
    "9686": 399.99,
    "9938": 539.99,
    "9952": 389.99,
-   "9984": 399.98
+   "9984": 399.98,
+   "11363": 359.99
   }
  },
  {
@@ -11307,8 +11321,8 @@
   "cluster": "daily-planners-under-20",
   "products": [
    512,
-   526,
    1436,
+   1442,
    1443,
    1445,
    1507,
@@ -11332,17 +11346,17 @@
   "published_at": "2026-12-05T10:34:06.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-05",
+  "price_checked": "2026-12-12",
   "refresh_by": "2027-01-05",
   "prices": {
    "512": 9.99,
-   "526": 14.96,
    "1436": 8.29,
+   "1442": 15.99,
    "1443": 19.96,
    "1445": 19.98,
-   "1507": 19.99,
+   "1507": 17.99,
    "10118": 8.99,
-   "10132": 11.99
+   "10132": 12.99
   }
  },
  {
@@ -11902,11 +11916,11 @@
    437,
    439,
    10132,
-   10137,
+   10267,
    10894,
    10895,
-   10899,
-   10900
+   10900,
+   11804
   ],
   "h2": [
    "What do we compare against the Moleskine listing?",
@@ -11926,18 +11940,18 @@
   "published_at": "2026-12-08T21:17:32.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-13",
   "refresh_by": "2026-12-24",
   "prices": {
    "435": 22.99,
    "437": 13.44,
    "439": 16.99,
-   "10132": 11.99,
-   "10137": 26.59,
+   "10132": 12.99,
+   "10267": 24.99,
    "10894": 20.99,
    "10895": 31.0,
-   "10899": 22.99,
-   "10900": 25.99
+   "10900": 25.99,
+   "11804": 25.99
   }
  },
  {
@@ -12260,7 +12274,6 @@
   "primary_query": "digital calendar under $200",
   "cluster": "digital-calendar-under-200",
   "products": [
-   5075,
    5101,
    5103,
    9679,
@@ -12268,8 +12281,9 @@
    9981,
    10069,
    10351,
-   10366,
-   11391
+   10352,
+   10363,
+   11387
   ],
   "h2": [
    "How did we choose these digital calendars under $200?",
@@ -12281,13 +12295,13 @@
    "MSEEKER 16 inch with a magnetic mount",
    "SkyPeace 15.6 inch with two-way sync and 24/7 online support",
    "Westsee 15.6 inch with a stand and a wall-mount kit",
-   "Dragon Touch 15.6 inch with a 2-year warranty",
+   "Bulldex 21.5 inch with 1080P anti-glare and 32GB",
    "YHV 15.6 inch with video calling and split screen",
-   "NGTeco 21.5 inch with six synced calendar services",
+   "YosaToo 21.5 inch with Full HD and six synced calendar services",
    "The 21.5 inch model with 32GB and AI import",
    "The 21.5 inch smart calendar with weather and a meal plan",
    "Winnovo 15.6 inch with a light wood frame and 32GB",
-   "Serify 15.6 inch with a drawing board"
+   "Lehwey 21.5 inch with 64GB and wall-only mounting"
   ],
   "related": [
    "digital-calendars-under-150",
@@ -12298,17 +12312,19 @@
   "published_at": "2026-12-09T09:29:38.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-13",
   "refresh_by": "2027-01-09",
   "prices": {
-   "5075": 169.99,
+   "5101": 169.99,
    "5103": 199.99,
    "9679": 189.0,
    "9979": 189.98,
    "9981": 159.99,
    "10069": 169.98,
    "10351": 199.99,
-   "10366": 199.99
+   "10352": 188.0,
+   "10363": 179.99,
+   "11387": 199.99
   }
  },
  {
@@ -12648,18 +12664,18 @@
   "products": [
    9965,
    9979,
+   10052,
    10346,
    10351,
    10352,
+   10363,
    11384,
-   11387,
-   11390,
-   11391
+   11387
   ],
   "h2": [
    "Which 21 inch digital calendar should you pick?",
    "How did we find the screens in this band?",
-   "What does each of the nine cost on Dec. 10, 2026?",
+   "What does each of the nine cost on Dec. 13, 2026?",
    "Which listings state a subscription and which stay silent?",
    "Which calendars will these screens sync with?",
    "Do 21.5 inch digital calendars have the same screen quality?",
@@ -12676,18 +12692,18 @@
   "published_at": "2026-12-10T09:33:45.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-13",
   "refresh_by": "2027-01-10",
   "prices": {
    "9965": 199.99,
    "9979": 189.98,
+   "10052": 197.99,
    "10346": 199.99,
    "10351": 199.99,
-   "10352": 199.99,
+   "10352": 188.0,
+   "10363": 179.99,
    "11384": 199.99,
-   "11387": 199.99,
-   "11390": 199.95,
-   "11391": 195.99
+   "11387": 199.99
   }
  },
  {
@@ -12781,7 +12797,7 @@
   "products": [
    1064,
    10125,
-   10137,
+   10894,
    10914
   ],
   "h2": [
@@ -12800,13 +12816,13 @@
   "published_at": "2026-12-11T09:22:17.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-11",
+  "price_checked": "2026-12-13",
   "refresh_by": "2027-01-11",
   "prices": {
    "1064": 17.09,
    "10125": 12.99,
-   "10137": 26.59,
-   "10914": 27.99
+   "10894": 20.99,
+   "10914": 22.99
   }
  },
  {
@@ -13039,6 +13055,211 @@
    "12963": 28.99,
    "12965": 29.98,
    "12966": 16.99
+  }
+ },
+ {
+  "slug": "5-x-8-weekly-planners-under-20",
+  "id": 282,
+  "title": "5 x 8 Weekly Planners Under $20: Cost per Month Compared",
+  "type": "price",
+  "primary_query": "5 x 8 weekly planner 2027 under $20",
+  "cluster": "5-x-8-weekly-planner-under-20",
+  "products": [
+   2600,
+   3254,
+   10097,
+   10203,
+   10215,
+   13450,
+   13451,
+   13452,
+   13461
+  ],
+  "h2": [
+   "How these nine 5 x 8 planners were picked",
+   "From the cheapest to the dearest: what changes in a 5 x 8 weekly planner",
+   "Nine 5 x 8 weekly planners, one by one",
+   "Which of these 5 x 8 planners sit below their listed price?",
+   "What you give up with a 5 x 8 weekly planner under $20",
+   "Is a 5 x 8 weekly planner big enough to write in?",
+   "Is a 5 x 8 planner the same size as an A5 planner?",
+   "Does a 2027 planner start in January or in 2026?",
+   "Which 5 x 8 weekly planners have a hard cover?"
+  ],
+  "related": [
+   "weekly-planners-8-5-x-11-under-20",
+   "at-a-glance-vs-blue-sky-planners",
+   "blue-sky-planner-alternatives"
+  ],
+  "image": "https://images.unsplash.com/photo-1506485338023-6ce5f36692df?ixid=M3w5NTExMTl8MHwxfHNlYXJjaHwxfHx3ZWVrbHklMjBwbGFubmVyJTIwZGVza3xlbnwxfDB8fHwxNzk3MDY3MzU1fDA&ixlib=rb-4.1.0&w=2400&fit=max&q=85&fm=jpg",
+  "published_at": "2026-12-12T09:22:33.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-12",
+  "refresh_by": "2027-01-09",
+  "prices": {
+   "2600": 17.99,
+   "3254": 6.99,
+   "10097": 9.99,
+   "10203": 16.99,
+   "10215": 14.99,
+   "13450": 19.95,
+   "13451": 15.99,
+   "13452": 19.95,
+   "13461": 19.01
+  }
+ },
+ {
+  "slug": "bezend-appointment-book-review",
+  "id": 283,
+  "title": "BEZEND Appointment Book Review: Score 5.0, 4 Columns, A4",
+  "type": "review",
+  "primary_query": "bezend appointment book review",
+  "cluster": "bezend-appointment-book-review",
+  "products": [
+   10282,
+   10305,
+   11393,
+   11399
+  ],
+  "h2": [
+   "BEZEND 2027 appointment book: Score and listed specs",
+   "What the BEZEND listing promises and what it leaves out",
+   "How many appointment slots a BEZEND day page offers",
+   "Appointment books for buyers the BEZEND does not suit",
+   "Is the BEZEND appointment book A4 or US letter?",
+   "Does the BEZEND appointment book cover January to December 2027?",
+   "Does a four-column appointment book work for a solo stylist?",
+   "Does the BEZEND appointment book have a pen loop and a pocket?"
+  ],
+  "related": [
+   "appointment-books-15-minute-slots",
+   "salon-appointment-books",
+   "appointment-books-under-15"
+  ],
+  "image": "https://images.pexels.com/photos/6809657/pexels-photo-6809657.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "published_at": "2026-12-12T09:22:59.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-12",
+  "refresh_by": "2027-01-09",
+  "prices": {
+   "10282": 18.99,
+   "10305": 34.99,
+   "11393": 24.99,
+   "11399": 27.99
+  }
+ },
+ {
+  "slug": "digital-chore-chart-calendars-under-150",
+  "id": 284,
+  "title": "15 Inch Digital Calendar With Chore Chart Under $150: 10 Compared",
+  "type": "price",
+  "primary_query": "15 inch digital calendar with chore chart under $150",
+  "cluster": "digital-chore-chart-calendar-under-150",
+  "products": [
+   5104,
+   5110,
+   9937,
+   9990,
+   10366,
+   13437,
+   13440,
+   13444,
+   13445,
+   13446
+  ],
+  "h2": [
+   "Which chore chart calendar under $150 fits which need?",
+   "How we picked these chore chart calendars",
+   "Ten chore chart calendars under $150, sorted by price",
+   "What the higher prices in this band add, listing by listing",
+   "Sucetiho 15.6 in: the lowest price here, with six sync platforms named",
+   "The unbranded 15.6 in 350-nit IPS screen: a stated brightness and 20 members",
+   "YPI 15.6 in, white: a no-subscription line and 32GB",
+   "FotoCube-app 15.6 in calendar: widgets, 32GB and a three-mode screen",
+   "BSIMB 15.6 in: stars and rewards, with one paid feature named",
+   "Unbranded five-calendar sync screen: weather and a 2-year warranty",
+   "Serify 15.6 in: a drawing board and recipes in a wood frame",
+   "Canupdog 15.6 in: Full HD in a distressed wood finish",
+   "YPI 16 in, black: the largest screen here, with a no-subscription line",
+   "Dragon Touch TM15 15.6 in: the top of the band, with Magic Import marked as paid",
+   "Is there a 15 inch digital calendar with a chore chart under $150?",
+   "Which chore chart calendars under $150 say they need no subscription?",
+   "Do cheap digital chore chart calendars work without Wi-Fi?",
+   "How many family members can a 15.6 inch chore chart calendar hold?",
+   "Should I try a paper chore chart before buying a 15.6 inch screen?"
+  ],
+  "related": [
+   "digital-calendars-under-150",
+   "15-inch-digital-calendars-no-subscription",
+   "skylight-calendar-alternatives"
+  ],
+  "image": "https://images.unsplash.com/photo-1747747005251-9e38c25b339b?ixid=M3w5NTExMTl8MHwxfHNlYXJjaHwxfHxkaWdpdGFsJTIwd2FsbCUyMGNhbGVuZGFyJTIwa2l0Y2hlbnxlbnwxfDB8fHwxNzk3MDY3NDI3fDA&ixlib=rb-4.1.0&w=2400&fit=max&q=85&fm=jpg",
+  "published_at": "2026-12-12T09:23:45.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-12",
+  "refresh_by": "2027-01-09",
+  "prices": {
+   "5104": 109.99,
+   "5110": 127.99,
+   "9937": 135.99,
+   "9990": 99.99,
+   "10366": 139.95,
+   "13437": 149.99,
+   "13440": 142.99,
+   "13444": 89.99,
+   "13445": 139.99,
+   "13446": 129.99
+  }
+ },
+ {
+  "slug": "skylight-calendar-vs-dragon-touch",
+  "id": 285,
+  "title": "Skylight Calendar vs Dragon Touch: Plus Plan and Price per Inch",
+  "type": "versus",
+  "primary_query": "skylight calendar vs dragon touch digital calendar",
+  "cluster": "skylight-vs-dragon-touch",
+  "products": [
+   5074,
+   5075,
+   5419,
+   9670
+  ],
+  "h2": [
+   "Skylight Calendar or Dragon Touch: which fits which need?",
+   "How we compared Skylight and Dragon Touch",
+   "Skylight and Dragon Touch side by side, with price per inch",
+   "Skylight Plus plan against Dragon Touch free features",
+   "Screen size and hardware: 15 inches against 15.6 inches",
+   "Where Skylight and Dragon Touch match",
+   "Skylight Calendar 2: the newest Skylight hardware in this comparison",
+   "Skylight Calendar 1: Skylight with named sync for Cozi and Yahoo",
+   "Dragon Touch 15.6 in, 1080P: no monthly fees stated, 2-year warranty",
+   "Dragon Touch 15.6 in, chore chart listing: the lowest price here",
+   "Do Skylight Calendars need a subscription?",
+   "What do you lose on a Skylight Calendar without Plus?",
+   "Does the Dragon Touch digital calendar work without Wi-Fi?",
+   "Does the Dragon Touch calendar sync with Google Calendar and iCloud?",
+   "Is Skylight Calendar or Dragon Touch the better family calendar?"
+  ],
+  "related": [
+   "skylight-calendar-alternatives",
+   "skylight-calendar-vs-hearth-display",
+   "15-inch-digital-calendars"
+  ],
+  "image": "https://images.unsplash.com/photo-1747747005251-9e38c25b339b?ixid=M3w5NTExMTl8MHwxfHNlYXJjaHwxfHxmYW1pbHklMjB3YWxsJTIwY2FsZW5kYXIlMjBraXRjaGVufGVufDF8MHx8fDE3OTcwNjc0NTJ8MA&ixlib=rb-4.1.0&w=2400&fit=max&q=85&fm=jpg",
+  "published_at": "2026-12-12T09:24:10.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-12",
+  "refresh_by": "2027-01-09",
+  "prices": {
+   "5074": 299.0,
+   "5075": 169.99,
+   "5419": 149.99,
+   "9670": 349.99
   }
  }
 ]

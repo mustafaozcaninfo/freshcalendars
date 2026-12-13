@@ -3,7 +3,7 @@ title: "Sydney Hobart 2026 Start Time: 1 p.m. Dec. 26, 9 p.m. ET Dec. 25"
 description: "The Sydney Hobart 2026 starts at 1 p.m. Sydney time on Sat., Dec. 26: 9 p.m. ET on Dec. 25 and 2 a.m. in the UK. Every U.S. zone and the harbour rules."
 type: explainer
 publishedAt: "2026-11-04T07:30:00-05:00"
-updatedAt: "2026-11-14T17:01:00-05:00"
+updatedAt: "2026-12-12T19:25:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["sydney to hobart 2026 start time", "sydney hobart 2026 start time us", "how to watch sydney hobart 2026", "sydney hobart 2026 where to watch start"]
@@ -39,11 +39,11 @@ sources:
   - title: "Rolex Sydney to Hobart Yacht Race | NSW Government"
     url: "https://www.nsw.gov.au/driving-boating-and-transport/boating-and-marine/using-waterways-boating-and-transport-information/boating-on-sydney-harbour/sydney-harbour-major-events/rolex-sydney-to-hobart-yacht-race"
     publisher: "NSW Government"
-    date: "2026-11-14"
+    date: "2026-12-12"
   - title: "Rolex Sydney Hobart 2026"
     url: "https://rolexsydneyhobart.com/race/2026/"
     publisher: "Cruising Yacht Club of Australia (CYCA)"
-    date: "2026-11-14"
+    date: "2026-12-12"
   - title: "The countdown to the 2026 Rolex Sydney Hobart begins"
     url: "https://rolexsydneyhobart.com/race/2026/news/pre-race/the-countdown-to-the-2026-rolex-sydney-hobart-begins/"
     publisher: "Rolex Sydney Hobart"
@@ -55,7 +55,7 @@ sources:
   - title: "Live broadcast"
     url: "https://rolexsydneyhobart.com/spectators/how-to-follow-the-start/live-broadcast"
     publisher: "Rolex Sydney Hobart"
-    date: "2026-11-14"
+    date: "2026-12-12"
   - title: "Sydney Hobart 2026 broadcast and coverage report"
     url: "https://www.sailsmagazine.com.au/?p=114142"
     publisher: "Sails Magazine"
@@ -159,6 +159,13 @@ Perth is on Australian Western Standard Time (AWST), UTC plus 8 hours, and Auckl
 
 The race site says the Boxing Day start "will be broadcast live on the Nine Network and streamed on 9Now." The page says international viewers can catch the live broadcast on the race website or through YouTube on the Cruising Yacht Club of Australia (CYCA) television feed. The page names no U.S. broadcaster, so none is listed here.
 
+The Live broadcast page also lists daily race shows with "Full race updates from expert sailors and commentators, at 10am and 4pm AEDT," from Dec. 27 to Dec. 31. By our conversion, the 10 a.m. AEDT show is 6 p.m. ET and 3 p.m. PT on the previous calendar day, and 11 p.m. GMT the previous day. The 4 p.m. AEDT show is 12 a.m. ET (midnight) on the same date, 9 p.m. PT the previous day, and 5 a.m. GMT. For the Dec. 27 shows, that is 6 p.m. ET Dec. 26 and 12 a.m. ET Dec. 27.
+
+| Show (AEDT) | Dates in Sydney | ET | PT | GMT |
+|---|---|---|---|---|
+| 10 a.m. | Dec. 27 to 31 | 6 p.m. the day before | 3 p.m. the day before | 11 p.m. the day before |
+| 4 p.m. | Dec. 27 to 31 | 12 a.m. (midnight) the same date | 9 p.m. the day before | 5 a.m. the same date |
+
 Sails Magazine reported on Sept. 3, 2026 that coverage begins at 12:30 p.m. ahead of the 1 p.m. start. The race site does not say that, so treat it as reported and check the broadcast page closer to the date. By our conversion 12:30 p.m. AEDT is 8:30 p.m. ET on Friday, Dec. 25.
 
 ## Where to watch the Sydney Hobart start in person, and the harbour rules
@@ -168,7 +175,7 @@ The race site says Sydney Harbour's headlands and bays "provide excellent vantag
 | Item | Detail | Local time (AEDT) | ET, Fri., Dec. 25 |
 |---|---|---|---|
 | Land viewing | South Head, North Head, Christison Park (Vaucluse), Watsons Bay, Lady Bay Beach | Race start 1 p.m. | 9 p.m. |
-| Big Screen | CYCA screen at the Sydney Race Village | Not stated | Not stated |
+| Big Screen | CYCA screen at the Sydney Race Village | Not listed | Not listed |
 | Speed limit | 6 knot maximum speed and no wash restrictions | 11:30 a.m. to 2:20 p.m. | 7:30 p.m. to 10:20 p.m. |
 | Exclusion zone | Active around the start | 12 p.m. to 2:20 p.m. | 8 p.m. to 10:20 p.m. |
 | Non-competing vessels | No sails hoisted | 12 p.m. to 2:20 p.m. | 8 p.m. to 10:20 p.m. |

@@ -93,5 +93,9 @@
  "at-a-glance-vs-blue-sky-planners": {"say": "To set the two office brands side by side, see [AT-A-GLANCE vs Blue Sky planners at two sizes].", "from": ["at-a-glance-planner-alternatives", "blue-sky-planner-alternatives"]},
  "brave-elk-daily-planner-review": {"say": "For one page-a-day book read line by line, see the [Brave Elk 2027 daily planner review].", "from": ["best-daily-planners", "daily-planners-under-20"]},
  "loud-alarm-clocks-for-heavy-sleepers": {"say": "If a standard alarm does not wake you, see [loud alarm clocks for heavy sleepers ranked by decibels].", "from": ["alarm-clocks-under-20", "best-sunrise-alarm-clocks"]},
- "hobonichi-alternatives": {"say": "For Japanese-style daily books, see [Hobonichi alternatives for 2027 by size].", "from": ["leuchtturm1917-daily-planner-alternatives", "moleskine-pocket-planner-alternatives"]}
+ "hobonichi-alternatives": {"say": "For Japanese-style daily books, see [Hobonichi alternatives for 2027 by size].", "from": ["leuchtturm1917-daily-planner-alternatives", "moleskine-pocket-planner-alternatives"]},
+ "5-x-8-weekly-planners-under-20": {"say": "For a smaller page, see [5 x 8 weekly planners under $20 by cost per month].", "from": ["weekly-planners-8-5-x-11-under-20", "blue-sky-planner-alternatives"]},
+ "bezend-appointment-book-review": {"say": "For one four-column book read line by line, see the [BEZEND 2027 appointment book review].", "from": ["appointment-books-15-minute-slots", "salon-appointment-books"]},
+ "digital-chore-chart-calendars-under-150": {"say": "For 15.6 inch screens with a chore chart, see [digital chore chart calendars under $150].", "from": ["digital-calendars-under-150", "15-inch-digital-calendars"]},
+ "skylight-calendar-vs-dragon-touch": {"say": "To set Skylight beside a lower-priced brand, see [Skylight Calendar vs Dragon Touch at 15 inches].", "from": ["skylight-calendar-alternatives", "skylight-calendar-vs-hearth-display"]}
 }

@@ -107,7 +107,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [whats-open-christmas-boxing-day-2026-canada-by-province, mapleview-centre-holiday-hours-2026, kildonan-place-holiday-hours-2026]
+related: [whats-open-christmas-boxing-day-2026-canada-by-province, mapleview-centre-holiday-hours-2026, lansdowne-place-holiday-hours-2026]
 downloads:
   - group: "Georgian Mall Holiday Hours 2026 printables"
     title: "Georgian Mall Holiday Hours 2026: Dec. 24 to Jan. 4"

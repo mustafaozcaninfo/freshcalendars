@@ -90,7 +90,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [grand-arcade-cambridge-christmas-opening-hours-2026, uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, victoria-centre-nottingham-christmas-opening-hours-2026]
+related: [grand-arcade-cambridge-christmas-opening-hours-2026, bentall-centre-kingston-christmas-opening-hours-2026, victoria-centre-nottingham-christmas-opening-hours-2026]
 downloads:
   - group: "Chantry Place Christmas Hours 2026-27 printables"
     title: "Chantry Place Christmas Hours 2026-27"
