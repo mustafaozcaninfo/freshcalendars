@@ -94,7 +94,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [nfl-week-13-schedule-2026-printable-pick-em-sheet-game-times, printable-nfl-pickem-sheets-2026, nfl-week-15-schedule-2026-printable-pick-em-sheet-game-times]
+related: [sunday-night-football-tonight-bills-packers-snf-december-13-2026, printable-nfl-pickem-sheets-2026, nfl-week-15-schedule-2026-printable-pick-em-sheet-game-times]
 draft: false
 ---
 
