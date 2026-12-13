@@ -104,14 +104,18 @@ export function purgeSharedCss(css, used) {
   }).join("");
 }
 
-/** Class names, ids and every word inside inline scripts across all pages. */
-function usedTokens(pages) {
-  const used = new Set();
-  for (const html of pages) {
-    for (const m of html.matchAll(/\s(?:class|id)="([^"]*)"/g)) for (const t of m[1].split(/\s+/)) if (t) used.add(t);
-    for (const m of html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/g)) for (const t of m[1].matchAll(/[A-Za-z_][\w-]*/g)) used.add(t[0]);
-  }
-  return used;
+/** Adds one page's class names, ids and every word inside its inline scripts to the used set. */
+function addTokens(html, used) {
+  for (const m of html.matchAll(/\s(?:class|id)="([^"]*)"/g)) for (const t of m[1].split(/\s+/)) if (t) used.add(t);
+  for (const m of html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/g)) for (const t of m[1].matchAll(/[A-Za-z_][\w-]*/g)) used.add(t[0]);
+}
+
+/** Runs fn over items with at most `limit` in flight. */
+async function pool(items, limit, fn) {
+  let next = 0;
+  await Promise.all(Array.from({ length: Math.min(limit, items.length) }, async () => {
+    while (next < items.length) await fn(items[next++]);
+  }));
 }
 
 async function htmlFiles(dir) {
@@ -124,21 +128,38 @@ async function htmlFiles(dir) {
   return files;
 }
 
-/** Minifies every .html file under dir in place; returns [files, bytes before, bytes after]. */
+/** Pages held in memory at once (see minifyHtmlDir). */
+const IN_FLIGHT = 8;
+
+/**
+ * Minifies every .html file under dir in place; returns [files, bytes before, bytes after].
+ * Two passes over the files with a few pages in memory at a time: holding every page and its
+ * minified copy at once (about 230 KB each, twice) ran the build out of heap at 2,500 pages
+ * (Dec. 2026). Pass 1 minifies each page and collects the class names in use; pass 2 swaps in
+ * the trimmed shared stylesheet, which needs the names from every page.
+ */
 export async function minifyHtmlDir(dir) {
   let before = 0, after = 0;
   const files = await htmlFiles(dir);
-  const pages = await Promise.all(files.map((f) => readFile(f, "utf8")));
-  const min = await Promise.all(pages.map(minifyHtml));
   // The shared stylesheet is the first <style> of each page and starts with the font faces.
   const first = (h) => /<style>(@font-face[\s\S]*?)<\/style>/.exec(h)?.[1];
-  const shared = first(min[0]);
-  const trimmed = shared && purgeSharedCss(shared, usedTokens(min));
-  for (const [i, f] of files.entries()) {
-    const out = shared && first(min[i]) === shared ? min[i].replace(`<style>${shared}</style>`, () => `<style>${trimmed}</style>`) : min[i];
-    before += Buffer.byteLength(pages[i]);
+  const used = new Set();
+  let shared;
+  const minifyOne = async (f) => {
+    const html = await readFile(f, "utf8");
+    const min = await minifyHtml(html);
+    before += Buffer.byteLength(html);
+    addTokens(min, used);
+    if (f === files[0]) shared = first(min);
+    await writeFile(f, min);
+  };
+  await pool(files, IN_FLIGHT, minifyOne);
+  const trimmed = shared && purgeSharedCss(shared, used);
+  await pool(files, IN_FLIGHT, async (f) => {
+    const min = await readFile(f, "utf8");
+    const out = shared && first(min) === shared ? min.replace(`<style>${shared}</style>`, () => `<style>${trimmed}</style>`) : min;
     after += Buffer.byteLength(out);
-    await writeFile(f, out);
-  }
+    if (out !== min) await writeFile(f, out);
+  });
   return [files.length, before, after];
 }
