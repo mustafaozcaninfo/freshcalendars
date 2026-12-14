@@ -105,7 +105,7 @@ internalLinks:
     label: "When is Christmas Day?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [christmas-eve-christmas-day-2026-store-hours, is-walmart-open-thanksgiving-2026-black-friday-6-am, walmart-black-friday-2026-dates-november-12-23-walmart-plus-early-access]
+related: [christmas-eve-christmas-day-2026-store-hours, is-walmart-open-thanksgiving-2026-black-friday-6-am, is-walmart-open-new-years-day-2027-new-years-eve-hours]
 downloads:
   - group: "Walmart Christmas Hours 2026 and 2025 Delivery Cut-Offs printables"
     title: "Walmart Christmas Hours 2026 and 2025 Delivery Cut-Offs"

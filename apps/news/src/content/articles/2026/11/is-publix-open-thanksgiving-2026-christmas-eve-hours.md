@@ -96,7 +96,7 @@ internalLinks:
     label: "When is Easter?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [publix-christmas-dinner-2026-holiday-meals-48-hours, whats-open-thanksgiving-2026-grocery-stores-walmart-costco, is-food-lion-open-christmas-day-2026-christmas-eve-hours]
+related: [publix-christmas-dinner-2026-holiday-meals-48-hours, is-publix-open-new-years-day-2027-new-years-eve-hours, whats-open-thanksgiving-2026-grocery-stores-walmart-costco]
 downloads:
   - group: "Publix Holiday Hours 2026 printables"
     title: "Publix Holiday Hours 2026: Thanksgiving to Easter 2027"
