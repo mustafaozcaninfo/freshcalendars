@@ -98,7 +98,7 @@ internalLinks:
     label: "When is Christmas Day?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [christmas-eve-christmas-day-2026-store-hours, safeway-christmas-dinner-2026-order-by-dates-holiday-meals, is-winco-open-christmas-day-2026-christmas-eve-hours]
+related: [christmas-eve-christmas-day-2026-store-hours, safeway-christmas-dinner-2026-order-by-dates-holiday-meals, is-safeway-open-new-years-day-2027-new-years-eve-hours]
 downloads:
   - group: "Safeway Christmas Hours 2026 printables"
     title: "Safeway Christmas Hours 2026: What Was Reported for 2025"
