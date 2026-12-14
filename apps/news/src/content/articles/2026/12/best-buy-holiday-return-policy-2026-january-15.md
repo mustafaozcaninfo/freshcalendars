@@ -98,7 +98,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
-related: [best-buy-cyber-monday-2026-dates-return-window-price-match, is-best-buy-open-christmas-day-2026-christmas-eve-hours, amazon-holiday-return-policy-2026-january-31]
+related: [best-buy-cyber-monday-2026-dates-return-window-price-match, is-best-buy-open-christmas-day-2026-christmas-eve-hours, best-buy-december-2026-sales-last-minute-savings-december-18-24]
 downloads:
   - group: "Best Buy Holiday Return-By Dates 2026 printables"
     title: "Best Buy Holiday Return-By Dates 2026"
