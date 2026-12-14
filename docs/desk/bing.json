@@ -1,13 +1,7 @@
 {
- "generatedAt": "2026-12-13T09:14:28.671Z",
+ "generatedAt": "2026-12-14T00:51:14.014Z",
  "site": "https://freshcalendars.com/",
  "daily": [
-  {
-   "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
-   "Clicks": 1,
-   "Date": "/Date(1755043200000)/",
-   "Impressions": 10364
-  },
   {
    "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
    "Clicks": 3,
@@ -3841,14 +3835,6 @@
    "ctr": 0.05504587155963303
   },
   {
-   "key": "nascar 2027 schedule printable",
-   "clicks": 6,
-   "impressions": 108,
-   "posW": 490,
-   "position": 4.537037037037037,
-   "ctr": 0.05555555555555555
-  },
-  {
    "key": "ny giants 2026 schedule printable",
    "clicks": 1,
    "impressions": 108,
@@ -4001,6 +3987,14 @@
    "ctr": 0.1
   },
   {
+   "key": "nascar 2027 schedule printable",
+   "clicks": 4,
+   "impressions": 79,
+   "posW": 316,
+   "position": 4,
+   "ctr": 0.05063291139240506
+  },
+  {
    "key": "what time does the grey cup start on sunday",
    "clicks": 3,
    "impressions": 77,
@@ -4041,6 +4035,14 @@
    "ctr": 0.05333333333333334
   },
   {
+   "key": "2027 calendar week numbers",
+   "clicks": 6,
+   "impressions": 74,
+   "posW": 206,
+   "position": 2.7837837837837838,
+   "ctr": 0.08108108108108109
+  },
+  {
    "key": "college football thanksgiving day",
    "clicks": 11,
    "impressions": 73,
@@ -4057,19 +4059,19 @@
    "ctr": 0.013888888888888888
   },
   {
-   "key": "snl 11/14/26",
-   "clicks": 1,
-   "impressions": 69,
-   "posW": 276,
-   "position": 4,
-   "ctr": 0.014492753623188406
-  },
-  {
    "key": "focker in law release",
    "clicks": 1,
    "impressions": 69,
    "posW": 345,
    "position": 5,
+   "ctr": 0.014492753623188406
+  },
+  {
+   "key": "snl 11/14/26",
+   "clicks": 1,
+   "impressions": 69,
+   "posW": 276,
+   "position": 4,
    "ctr": 0.014492753623188406
   },
   {
@@ -4399,14 +4401,6 @@
    "posW": 322,
    "position": 7,
    "ctr": 0.043478260869565216
-  },
-  {
-   "key": "2027 calendar week numbers",
-   "clicks": 4,
-   "impressions": 45,
-   "posW": 90,
-   "position": 2,
-   "ctr": 0.08888888888888889
   },
   {
    "key": "england v new zealand rugby kick off time",
@@ -4937,7 +4931,7 @@
    "ctr": 0.13333333333333333
   },
   {
-   "key": "operation shoebox 2026",
+   "key": "tube strike november 26 2026",
    "clicks": 2,
    "impressions": 14,
    "posW": 28,
@@ -4945,7 +4939,7 @@
    "ctr": 0.14285714285714285
   },
   {
-   "key": "tube strike november 26 2026",
+   "key": "operation shoebox 2026",
    "clicks": 2,
    "impressions": 14,
    "posW": 28,
@@ -5009,19 +5003,19 @@
    "ctr": 0.15384615384615385
   },
   {
-   "key": "2027 money challenge printable free printable",
-   "clicks": 2,
-   "impressions": 12,
-   "posW": 48,
-   "position": 4,
-   "ctr": 0.16666666666666666
-  },
-  {
    "key": "connection hints for dec 3",
    "clicks": 2,
    "impressions": 12,
    "posW": 24,
    "position": 2,
+   "ctr": 0.16666666666666666
+  },
+  {
+   "key": "2027 money challenge printable free printable",
+   "clicks": 2,
+   "impressions": 12,
+   "posW": 48,
+   "position": 4,
    "ctr": 0.16666666666666666
   },
   {
@@ -5281,14 +5275,6 @@
    "ctr": 0.6666666666666666
   },
   {
-   "key": "rugby nations championship 2026 kick off today",
-   "clicks": 2,
-   "impressions": 2,
-   "posW": 8,
-   "position": 4,
-   "ctr": 1
-  },
-  {
    "key": "when is strictly final 2026",
    "clicks": 2,
    "impressions": 2,
@@ -5297,12 +5283,12 @@
    "ctr": 1
   },
   {
-   "key": "morrisons opening times christmas and new year 2026/2027",
-   "clicks": 3,
+   "key": "rugby nations championship 2026 kick off today",
+   "clicks": 2,
    "impressions": 2,
-   "posW": 10,
-   "position": 5,
-   "ctr": 1.5
+   "posW": 8,
+   "position": 4,
+   "ctr": 1
   },
   {
    "key": "valentines day 2027 download pdf",
@@ -5310,6 +5296,14 @@
    "impressions": 2,
    "posW": 8,
    "position": 4,
+   "ctr": 1.5
+  },
+  {
+   "key": "morrisons opening times christmas and new year 2026/2027",
+   "clicks": 3,
+   "impressions": 2,
+   "posW": 10,
+   "position": 5,
    "ctr": 1.5
   },
   {
