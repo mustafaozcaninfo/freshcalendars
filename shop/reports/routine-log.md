@@ -520,3 +520,10 @@ Read: 22 digital calendar guides take 1.86 ChatGPT sessions a guide in seven sam
 ## 2026-12-14 routine 2 (products, 13:07 UTC run)
 
 - Pace half, no cells taken. `"pace"` in `shop/data/cells.json` reads `half` (weekly review of Dec. 14, gate red), so this run stopped after reading it: no cell opened, no product moved, picked, written, rejected or published, and the shop API was not called. 17 cells stay open, first `acrylic-wall-calendars`; the day stands at 154 of the half-pace target of 200. Next run (21:07 UTC): the open wave 6 cells in order, no candidates scan; the NGTeco 15.6 in retry (B0H4FZK98S) is still owed.
+
+## 2026-12-14 20:00 UTC, managing session: pace full, 11 Grow cells first (owner's order)
+
+- The owner read the weekly review and ordered an attack. `"pace"` set to `full` in `cells.json`.
+- Supply scan of 28 planner and digital calendar candidates (`supply_scan.py`, one query, four pages): the supply is thin, not used up. Queued at the front, in this order: `portable-digital-calendars-with-battery` (new, parent 129, 15 pass), `leather-cover-planners` (top-up, 25), `a4-daily-planners` (new, 20), `a4-undated-weekly-planners` (new under 31, 23), `a5-planner-inserts` and `personal-size-planner-inserts` (new under 37, 23 and 25), top-ups of `academic-planners` (25), `five-year-monthly-planners` (25), `pocket-planners` (21), `disc-bound-planners` (19), `undated-daily-planners` (19). Not queued: zipper, large print, vertical weekly, two-column appointment books, 11 x 17 monthly, undated monthly (7 to 15 pass, most results already in the shop), budget planners and meal pads (purpose cells), yearly wall planners (paper calendar, waits for Dec. 21), digital calendars with a stand (7), e-ink calendars (0).
+- Test cells of waves 5 and 6: four a day at most until Dec. 21 (ROUTINES.md, "Pace").
+- **Next products run first (21:07):** the first four cells above. The note of Dec. 13 on the NGTeco 15.6 in still stands if not done.
