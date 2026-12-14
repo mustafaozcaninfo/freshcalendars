@@ -1206,17 +1206,18 @@
   "published_at": "2026-11-15T17:00:00.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-14",
   "refresh_by": "2026-12-24",
   "prices": {
    "196": 12.99,
    "208": 8.99,
-   "212": 6.99,
+   "212": 6.88,
    "234": 12.99,
    "249": 13.99,
+   "282": 6.99,
    "431": 5.79,
    "1371": 8.99,
-   "2918": 12.16
+   "2918": 11.55
   }
  },
  {
@@ -1466,17 +1467,18 @@
   "published_at": "2026-11-16T17:00:00.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-14",
   "refresh_by": "2026-12-24",
   "prices": {
    "6": 20.29,
    "135": 24.95,
    "208": 8.99,
+   "434": 27.99,
    "436": 25.99,
    "520": 26.99,
    "1442": 15.99,
-   "1506": 25.99,
-   "1507": 19.99,
+   "1506": 26.99,
+   "1507": 17.99,
    "1832": 47.6
   }
  },
@@ -1666,7 +1668,7 @@
   "slug": "best-pocket-calendars",
   "id": 40,
   "title": "Best 2027 Pocket Calendars: 8 Compared by Size and Months",
-  "type": "legacy",
+  "type": "best",
   "primary_query": "best 2027 pocket calendars: 8 compared by size and months",
   "cluster": "best-pocket-calendars",
   "products": [
@@ -1676,13 +1678,13 @@
    396,
    1254,
    1327,
-   1328,
-   5960
+   5960,
+   10541
   ],
   "h2": [
    "How the eight pocket calendars were compared",
-   "The smallest page: AT-A-GLANCE 3.5 x 6 in",
-   "Lowest cost per month: Taja 6.5 x 3.5 in two-year monthly",
+   "Checkbook size, two years: TF Publishing 3.5 x 6.5 in",
+   "Lowest cost per month, tied: Taja 6.5 x 3.5 in two-year monthly",
    "A second 24-month book with a printed cover: watercolor flower",
    "Weekly pages in a pocket size: the A6 leather-cover planner",
    "Weekly and monthly with a stated weight: oil painting cover, 164 g",
@@ -1696,11 +1698,11 @@
    "How many months does the purple floral pocket calendar have left?"
   ],
   "related": [],
-  "image": null,
+  "image": "existing",
   "published_at": "2026-11-17T17:00:00.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-14",
   "refresh_by": null,
   "prices": {
    "391": 8.99,
@@ -1709,8 +1711,8 @@
    "396": 7.99,
    "1254": 6.99,
    "1327": 5.99,
-   "1328": 8.87,
-   "5960": 7.99
+   "5960": 7.99,
+   "10541": 6.99
   }
  },
  {
@@ -2926,16 +2928,16 @@
   "published_at": "2026-11-19T17:00:00.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-14",
   "refresh_by": "2026-12-24",
   "prices": {
    "112": 17.5,
    "196": 12.99,
    "279": 19.99,
    "281": 40.99,
-   "282": 5.49,
+   "282": 6.99,
    "1832": 47.6,
-   "2918": 12.16
+   "2918": 11.55
   }
  },
  {
@@ -4280,7 +4282,7 @@
    836,
    838,
    840,
-   909,
+   910,
    1692,
    2721,
    3111
@@ -4301,7 +4303,7 @@
   "published_at": "2026-11-24T07:45:00.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-11",
+  "price_checked": "2026-12-14",
   "refresh_by": null,
   "prices": {
    "829": 6.99,
@@ -4310,7 +4312,7 @@
    "836": 11.99,
    "838": 9.49,
    "840": 6.99,
-   "909": 14.95,
+   "910": 8.95,
    "1692": 15.87,
    "2721": 15.84,
    "3111": 20.7
@@ -6852,10 +6854,10 @@
    4466,
    4468,
    4474,
-   4482,
    4484,
    4485,
    4498,
+   4500,
    4504,
    4519
   ],
@@ -6875,17 +6877,17 @@
   "published_at": "2026-11-19T04:02:35.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-11",
+  "price_checked": "2026-12-14",
   "refresh_by": "2027-01-07",
   "prices": {
    "4039": 14.99,
    "4466": 13.99,
    "4468": 9.99,
    "4474": 12.99,
-   "4482": 23.99,
    "4484": 29.99,
    "4485": 13.59,
    "4498": 16.99,
+   "4500": 19.99,
    "4504": 13.99,
    "4519": 78.97
   }
@@ -6958,7 +6960,7 @@
    4740,
    4745,
    4975,
-   8108
+   9831
   ],
   "h2": [
    "How we chose these puzzle advent calendars",
@@ -6977,7 +6979,7 @@
   "published_at": "2026-11-19T04:02:35.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-14",
   "refresh_by": "2026-12-24",
   "prices": {
    "4121": 35.99,
@@ -6986,10 +6988,10 @@
    "4163": 29.9,
    "4183": 29.95,
    "4187": 39.99,
-   "4740": 42.99,
+   "4740": 30.09,
    "4745": 47.49,
-   "4975": 29.99,
-   "8108": 17.99
+   "4975": 23.99,
+   "9831": 15.99
   }
  },
  {
@@ -7004,18 +7006,18 @@
    3993,
    4042,
    4044,
-   4046,
    4420,
    4589,
    4606,
-   4623,
-   4993
+   4993,
+   7757,
+   9864
   ],
   "h2": [
    "How we chose these nativity advent calendars",
    "Build-a-scene nativity calendars that add a figure a day",
    "Felt nativity advent calendars with pockets and fabric figures",
-   "Paper and chocolate nativity advent calendars for a wall or mantel",
+   "Paper and card nativity advent calendars for a wall or a bag",
    "What is a nativity advent calendar?",
    "Which nativity advent calendar builds a full scene by Christmas Eve?",
    "Do these nativity advent calendars include the nativity story or Bible text?",
@@ -7032,19 +7034,19 @@
   "published_at": "2026-11-19T04:02:35.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-14",
   "refresh_by": "2027-01-07",
   "prices": {
    "3663": 29.99,
-   "3993": 14.99,
+   "3993": 13.99,
    "4042": 19.99,
    "4044": 13.95,
-   "4046": 49.95,
    "4420": 19.5,
-   "4589": 23.99,
-   "4606": 15.99,
-   "4623": 7.99,
-   "4993": 69.99
+   "4589": 21.99,
+   "4606": 13.99,
+   "4993": 69.99,
+   "7757": 25.49,
+   "9864": 7.99
   }
  },
  {
@@ -7323,8 +7325,8 @@
    3994,
    3995,
    4024,
+   4031,
    4035,
-   4037,
    4068,
    4101
   ],
@@ -7345,7 +7347,7 @@
   "published_at": "2026-11-19T04:02:35.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-14",
   "refresh_by": "2027-01-07",
   "prices": {
    "3967": 44.99,
@@ -7354,10 +7356,10 @@
    "3994": 49.95,
    "3995": 44.99,
    "4024": 18.99,
+   "4031": 22.0,
    "4035": 37.99,
-   "4037": 26.99,
-   "4068": 19.99,
-   "4101": 17.88
+   "4068": 17.99,
+   "4101": 16.88
   }
  },
  {
@@ -7523,17 +7525,17 @@
   "primary_query": "cat advent calendar",
   "cluster": "cat-advent",
   "products": [
-   5027,
    5038,
    5044,
    5058,
    5069,
-   8276
+   8276,
+   9775
   ],
   "h2": [
    "How we chose these cat advent calendars",
    "Treat, toy, figurine or empty: which cat advent calendar to pick?",
-   "Is it too late to buy a cat advent calendar on Dec. 11?",
+   "Is it too late to buy a cat advent calendar on Dec. 14?",
    "Every cat advent calendar here, by cost per day",
    "Which cat advent calendars can you refill?",
    "Which cat advent calendars skip treats?",
@@ -7547,15 +7549,15 @@
   "published_at": "2026-11-19T08:57:54.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-11",
+  "price_checked": "2026-12-14",
   "refresh_by": "2027-01-11",
   "prices": {
-   "5027": 33.99,
-   "5038": 19.99,
+   "5038": 16.99,
    "5044": 16.99,
-   "5058": 19.99,
+   "5058": 16.99,
    "5069": 19.99,
-   "8276": 17.99
+   "8276": 13.99,
+   "9775": 35.99
   }
  },
  {
@@ -7725,7 +7727,7 @@
    4010,
    4041,
    4043,
-   4056,
+   4077,
    4714,
    4719,
    4730
@@ -7748,16 +7750,16 @@
   "published_at": "2026-11-19T04:02:35.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-14",
   "refresh_by": "2026-12-24",
   "prices": {
    "3698": 24.99,
    "3990": 14.99,
-   "4004": 17.99,
+   "4004": 15.99,
    "4010": 15.99,
    "4041": 19.99,
    "4043": 24.99,
-   "4056": 18.61,
+   "4077": 19.99,
    "4714": 30.99,
    "4719": 16.99,
    "4730": 71.55
@@ -8962,9 +8964,9 @@
    5289,
    5290,
    5291,
-   5308,
    5408,
    9739,
+   10580,
    10590
   ],
   "h2": [
@@ -8984,16 +8986,16 @@
   "published_at": "2026-11-21T21:06:41.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-13",
+  "price_checked": "2026-12-14",
   "refresh_by": "2026-12-24",
   "prices": {
    "5272": 24.99,
    "5289": 27.06,
    "5290": 34.99,
    "5291": 20.97,
-   "5308": 19.99,
    "5408": 38.99,
    "9739": 34.99,
+   "10580": 33.79,
    "10590": 19.99
   }
  },
@@ -11513,7 +11515,7 @@
    11244,
    11245,
    11246,
-   11260,
+   11263,
    11272,
    11298,
    11331,
@@ -11537,15 +11539,15 @@
   "published_at": "2026-12-06T11:52:57.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-14",
   "refresh_by": "2026-12-13",
   "prices": {
    "11183": 28.95,
    "11209": 27.99,
    "11244": 33.07,
-   "11245": 39.99,
+   "11245": 43.99,
    "11246": 29.49,
-   "11260": 39.99,
+   "11263": 38.97,
    "11272": 32.99,
    "11298": 25.99,
    "11331": 29.95,

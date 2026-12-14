@@ -178,7 +178,8 @@ def check(path, live=False):
         W('"best" outside a best-of page: state the criterion or drop it')
 
     # Prices: only inside a dated price table
-    for chunk in re.split(r'<table\b.*?</table>', c, flags=re.S | re.I):
+    # The related-links block of article_links.py quotes other guides' titles ("day clocks under $30"): a price band, not a price
+    for chunk in re.split(r'<table\b.*?</table>', re.sub(r'<!--fc-also-->.*?<!--/fc-also-->', '', c, flags=re.S), flags=re.S | re.I):
         if re.search(r'\$\s?\d', text_of(chunk)) and typ != 'price': F('dollar amounts only inside a table (prices change daily)')
         elif re.search(r'\$\s?\d', text_of(chunk)) and typ == 'price':
             for m in re.finditer(r'[^.]*\$\s?\d[^.]*', text_of(chunk)):
