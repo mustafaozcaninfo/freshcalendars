@@ -1905,7 +1905,7 @@
   },
   {
    "cat": "wall-clocks-30-inch-and-larger",
-   "status": "open",
+   "status": "live",
    "test": "wave-5",
    "want": 40,
    "min_price": 80,
@@ -1924,11 +1924,15 @@
     "parent_id": 128,
     "subtitle": "Wall clocks of 30 inches and more, compared by diameter, material, movement and battery from each listing.",
     "meta_title": "Wall Clocks, 30 Inches and Larger"
-   }
+   },
+   "cid": 379,
+   "live": "2026-12-14",
+   "products": 38,
+   "note": "Dec. 14, 05:07 run: the pick kept 40 of 134; 2 copies of the JALL digital clock taken out by hand, 38 live, 0 rejected. Several listings give a second size under 30 in (pages say so)."
   },
   {
    "cat": "dry-erase-wall-calendars-48-inch-and-larger",
-   "status": "open",
+   "status": "live",
    "test": "wave-6",
    "want": 40,
    "min_price": 50,
@@ -1947,7 +1951,11 @@
     "parent_id": 50,
     "subtitle": "Large dry erase wall calendars compared by board size, layout, surface and mounting from each listing.",
     "meta_title": "Dry Erase Wall Calendars, 48 Inches and Larger"
-   }
+   },
+   "cid": 380,
+   "live": "2026-12-14",
+   "products": 18,
+   "note": "Dec. 14, 05:07 run: the pick kept 40 of 124; 19 taken out by hand (14 plain whiteboards with no calendar grid, 4 boards of 46 or 47 in, 1 copy), 18 live, 3 rejected (2 under 48 in by their details, 1 color copy)."
   },
   {
    "cat": "acrylic-wall-calendars",

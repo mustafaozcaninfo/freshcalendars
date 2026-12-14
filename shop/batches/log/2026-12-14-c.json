@@ -140,6 +140,21 @@
 "cat": "wall-clocks-30-inch-and-larger",
 "slug": "micwic-30-inch-rustic-wall-clock-distressed-wood-metal-frame"
 },
+"13988": {
+"asin": "B0D2HGWCMZ",
+"cat": "wall-clocks-30-inch-and-larger",
+"slug": "emax-home-30-in-farmhouse-wall-clock-wood-and-metal-silent-quartz"
+},
+"13989": {
+"asin": "B0HJ5CKQNH",
+"cat": "wall-clocks-30-inch-and-larger",
+"slug": "clxeast-30-in-square-metal-wall-clock-black-roman-numerals"
+},
+"13990": {
+"asin": "B00FE5JOB2",
+"cat": "wall-clocks-30-inch-and-larger",
+"slug": "black-and-wood-wall-clock-36-in-silent-quartz-handcrafted-in-usa"
+},
 "13991": {
 "asin": "B0GC576B8Z",
 "cat": "wall-clocks-30-inch-and-larger",
@@ -164,6 +179,11 @@
 "asin": "B0CFXQJG1V",
 "cat": "wall-clocks-30-inch-and-larger",
 "slug": "1st-owned-40-inch-wall-clock-roman-numerals-non-ticking-battery"
+},
+"13996": {
+"asin": "B0GNTXPCVG",
+"cat": "dry-erase-wall-calendars-48-inch-and-larger",
+"slug": "2027-wet-and-dry-erase-wall-calendar-47-x-72-in-12-months"
 },
 "13997": {
 "asin": "B0GDTMQ5H9",
@@ -190,12 +210,81 @@
 "cat": "dry-erase-wall-calendars-48-inch-and-larger",
 "slug": "glass-calendar-whiteboard-48-x-36-in-frameless-yearly"
 },
+"14002": {
+"asin": "B0F87WKDSD",
+"cat": "dry-erase-wall-calendars-48-inch-and-larger",
+"slug": "birouwe-magnetic-glass-whiteboard-with-monthly-calendar-48-x-36-in"
+},
+"14003": {
+"asin": "B0FLCDZLTW",
+"cat": "dry-erase-wall-calendars-48-inch-and-larger",
+"slug": "arcobis-dry-erase-calendar-with-cork-48-x-30-in-magnetic"
+},
+"14004": {
+"asin": "B0FMYGMPQS",
+"cat": "dry-erase-wall-calendars-48-inch-and-larger",
+"slug": "dry-erase-calendar-with-cork-strip-48-x-36-in-double-sided"
+},
+"14005": {
+"asin": "B0FL26QRB1",
+"cat": "dry-erase-wall-calendars-48-inch-and-larger",
+"slug": "wingwise-glass-calendar-whiteboard-48-x-36-in-frameless-magnetic"
+},
+"14006": {
+"asin": "B0GNTRYHSX",
+"cat": "dry-erase-wall-calendars-48-inch-and-larger",
+"slug": "2027-reversible-wet-and-dry-erase-wall-calendar-32-x-48-in-5-pack"
+},
+"14007": {
+"asin": "B0H97K8ZRR",
+"cat": "dry-erase-wall-calendars-48-inch-and-larger",
+"slug": "yearly-glass-calendar-whiteboard-72-x-48-in-magnetic-frameless"
+},
+"14008": {
+"asin": "B0DFQ38Y5K",
+"cat": "dry-erase-wall-calendars-48-inch-and-larger",
+"slug": "4-month-dry-erase-calendar-48-x-36-in-double-sided-magnetic"
+},
+"14009": {
+"asin": "B01NAQNOE1",
+"cat": "dry-erase-wall-calendars-48-inch-and-larger",
+"slug": "swiftglimpse-blank-yearly-wall-calendar-48-x-72-in-laminated"
+},
+"14010": {
+"asin": "B083Y5VBR7",
+"cat": "dry-erase-wall-calendars-48-inch-and-larger",
+"slug": "audio-visual-direct-magnetic-glass-calendar-board-48-x-36-in-white"
+},
+"14011": {
+"asin": "B07Y4YMGHK",
+"cat": "dry-erase-wall-calendars-48-inch-and-larger",
+"slug": "undated-12-month-dry-erase-wall-calendar-48-x-60-in-laminated"
+},
+"14013": {
+"asin": "B0GXJH155H",
+"cat": "dry-erase-wall-calendars-48-inch-and-larger",
+"slug": "wingwise-magnetic-glass-calendar-board-48-x-30-in-monthly-frameless"
+},
+"14014": {
+"asin": "B0F83YC3D4",
+"cat": "dry-erase-wall-calendars-48-inch-and-larger",
+"slug": "magnetic-glass-dry-erase-calendar-48-x-36-in-monthly-frameless"
+},
+"14016": {
+"asin": "B0D1K7T55J",
+"cat": "dry-erase-wall-calendars-48-inch-and-larger",
+"slug": "comix-magnetic-monthly-calendar-whiteboard-48-x-36-in-aluminum-frame"
+},
 "14018": {
 "asin": "B0F377CCVV",
 "cat": "dry-erase-wall-calendars-48-inch-and-larger",
 "slug": "magnetic-glass-whiteboard-calendar-48-x-36-in-4-mm-monthly"
 }
 },
-"published_at": "2026-12-14T05:55Z",
-"rejected": {}
+"published_at": "2026-12-14T05:58Z",
+"rejected": {
+"14012": "product details list 35.43 x 35.43 inches and size 35 in, under 48 inches on both sides, despite the 48 x 36 title",
+"14015": "near-copy of 14010 (same Audio-Visual Direct glass board, black instead of white)",
+"14017": "listing gives an overall size of 47.6 x 34.6 inches with the frame, under 48 inches on both sides"
+}
 }
