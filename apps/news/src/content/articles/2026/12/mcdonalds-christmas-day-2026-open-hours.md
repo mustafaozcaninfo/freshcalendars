@@ -97,7 +97,7 @@ internalLinks:
     label: "When is Christmas Day 2026?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [christmas-eve-christmas-day-2026-store-hours, burger-king-christmas-day-2026-open-hours, fast-food-open-on-christmas-day-2026]
+related: [christmas-eve-christmas-day-2026-store-hours, burger-king-christmas-day-2026-open-hours, is-mcdonalds-open-new-years-day-2027-new-years-eve-hours]
 downloads:
   - group: "McDonald's Christmas 2026 Hours Checklist printables"
     title: "McDonald's Christmas 2026 Hours Checklist"
