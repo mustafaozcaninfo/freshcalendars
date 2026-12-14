@@ -857,3 +857,27 @@ Checkpoint for "ChatGPT as the growth channel" above. Sources: `docs/desk/clarit
 - **Reading:** the stand-in model holds outside the season. We are linked where the question names a spec (size, slot length, layout) and the sellers are Amazon-native brands; we are absent where a publisher or maker has its own store (wall calendars, page-a-day) and where the kind is a mass product (alarm clocks). The family wall calendar guide, live since Dec. 2, did not change that answer.
 - **Watch:** ChatGPT printed amazon.com links for a question that names no store (alarm clocks). On Nov. 27 that happened only when the shopper named Amazon. If it spreads to our kinds, the stand-in advantage shrinks.
 - **What to build next:** kinds defined by a spec, sold by Amazon-native brands, each with a category, a guide titled in the question's words and five or more products. Measure with other-family sessions a day (152 now), not the total, until the next season.
+
+### Do new pages reach ChatGPT? Cohorts by creation day (read of Dec. 14, 2026)
+
+Products and guides created since Nov. 30 (`GET products`, `GET articles`), joined with the ChatGPT landing URLs in the daily Clarity exports of Nov. 30 to Dec. 14. Clarity lists the last 24 hours of each day and may cut the page list, so read the shares against each other, not as totals.
+
+| Created | Live products | With a ChatGPT session | Sessions | Median days to the first |
+|---|---:|---:|---:|---:|
+| Nov. 30 | 254 | 78 (31%) | 221 | 5 |
+| Dec. 1 | 290 | 81 (28%) | 132 | 7 |
+| Dec. 5 | 143 | 11 (8%) | 28 | 6 |
+| Dec. 8 | 126 | 27 (21%) | 65 | 3 |
+| Dec. 9 | 213 | 21 (10%) | 35 | 3 |
+| Dec. 10 | 956 | 16 (2%) | 26 | 3 |
+| Dec. 11 | 553 | 6 (1%) | 6 | 3 |
+| Dec. 12 | 135 | 5 (4%) | 8 | 2 |
+| Dec. 13 and 14 | 409 | 0 | 0 | none yet |
+
+- **Discovery got faster:** the first ChatGPT visit came after 5 to 7 days at the end of November and comes after 2 to 3 days now.
+- **By kind, all products created since Nov. 30:** planners 109 of 558 (20%, 193 sessions), digital calendars and clocks 50 of 305 (16%, 185 sessions), calendars 53 of 1,427 (4%, 86 sessions), other 24 of 733 (3%, 41 sessions).
+- **The Dec. 10 and 11 batch is low:** 1,183 of its 1,509 products are wall calendars (teams, animals, places), the kind where ChatGPT linked publishers' own stores in the Dec. 13 questions. Three to four days is early; read again on Dec. 18.
+- **The Dec. 13 batch is outside the subject** (office chairs, standing desks, whiteboards, shredders): no ChatGPT visit yet, read on Dec. 18.
+- **Top new products:** VOD 15.6 in digital calendar 40 sessions, Hoocen 15.6 in 27, Brave Elk one-page-per-day planner 15.
+- **Guides:** 27 of the 79 published since Nov. 30 had a ChatGPT session and 43 had a session from any source. Best: `digital-calendars-under-100` 9, `digital-calendars-under-200` 6, `15-inch-digital-calendars-no-subscription` 5; `15-inch-digital-calendars-under-100` had 3 within a day of going live. Alternatives guides draw little from ChatGPT and more overall (`clever-fox-planner-alternatives` 3 and 14).
+- **Day of Dec. 13** (`ai_traffic.py`): 254 assistant visits (104 clicked), 149 search visits, 192 retailer clicks, the highest day since Dec. 8.
