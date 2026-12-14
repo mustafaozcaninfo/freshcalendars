@@ -2181,6 +2181,43 @@
    "added": "2026-12-14"
   },
   {
+   "cat": "trivia-and-word-daily-calendars",
+   "cid": 269,
+   "status": "open",
+   "want": 25,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "2027 daily desk calendars that teach a word, a phrase or a language each day",
+   "must": "word|language|french|spanish|italian|german|vocabulary|phrase",
+   "queries": [
+    "french word a day calendar 2027",
+    "spanish word of the day calendar 2027 page a day",
+    "word of the day desk calendar 2027 vocabulary"
+   ],
+   "note": "Queued Dec. 14 from the shop's own search report (owner's file of 165 searched phrases: 'French desk calendar', 'French word of the Day desk calendar'). Top-up of an existing category, stop at 60 live. Page-a-day reads 52 clicks per 100.",
+   "added": "2026-12-14"
+  },
+  {
+   "cat": "wall-calendars-with-pockets",
+   "status": "open",
+   "from": "wall-calendars",
+   "want": 0,
+   "move_max": 30,
+   "min_price": 8,
+   "belongs": "2027 wall calendars with storage pockets",
+   "must": "pocket",
+   "queries": [],
+   "note": "Queued Dec. 14 from the shop's own search report ('wall calendars with pockets', 'wall calendar 15 x 22 with storage pocket', 3 searches). Moves only, so the hold on new paper calendar products until Dec. 21 is kept: 18 live titles name pockets, in wall-calendars, family-wall-calendars and 18-month-wall-calendars; move those whose home is wall-calendars or family-wall-calendars. K1 dropped this cell on Dec. 11 for supply, not for demand.",
+   "added": "2026-12-14",
+   "new": {
+    "title": "2027 Wall Calendars with Pockets",
+    "parent_id": 18,
+    "subtitle": "Wall calendars with storage pockets compared by size, pocket count, date range and paper from each listing.",
+    "meta_title": "2027 Wall Calendars with Pockets"
+   }
+  },
+  {
    "cat": "acrylic-wall-calendars",
    "status": "open",
    "test": "wave-6",

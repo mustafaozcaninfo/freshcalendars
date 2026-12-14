@@ -535,3 +535,9 @@ Read: 22 digital calendar guides take 1.86 ChatGPT sessions a guide in seven sam
 - Only the owner can do: approve or reject 9 internal link suggestions and read the Searches report (22 keywords) in the admin panel.
 - Left for Routine 5: the homepage still shows four advent rows (192, 193, 194, 195); after Dec. 25 they go below the planner and digital calendar rows or off.
 - Routine 1 has a new step 6 for this list.
+
+## 2026-12-14 21:00 UTC, managing session: the shop's search report (165 phrases from the owner)
+
+- Most phrases have a category already (cats, funny, three-month, large grid, 18-month, large print, hardcover, vertical, movie and TV, blank, pocket planners) or are advent (about 40). Brand searches for digital calendars (ikismet, IntreLife, Skyzoo) each have their product live.
+- Queued, after the Grow cells and before the tests: a top-up of `trivia-and-word-daily-calendars` with language and word-a-day calendars ("French word of the Day desk calendar"), and the move-only cell `wall-calendars-with-pockets` (18 live titles, 3 searches).
+- Not queued, the owner's to decide: faith planners (6 phrases: faith, Christian, scripture; the off-limits filter drops them) and licensed calendars (about 10 phrases: Star Wars, Marvel, Harry Potter, Snoopy, Dilbert, One Piece; the five-bullet filter drops publisher listings, the three-bullet rule would open them). Both wait: licensed calendars are picture themes and paper calendars, read on Dec. 21.
