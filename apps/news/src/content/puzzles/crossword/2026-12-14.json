@@ -1,0 +1,1184 @@
+{
+ "editor": "Will Shortz",
+ "publicationDate": "2026-12-14",
+ "constructors": [
+  "Mike Graczyk"
+ ],
+ "width": 16,
+ "height": 15,
+ "cells": [
+  "A",
+  "B",
+  "B",
+  "A",
+  null,
+  "I",
+  "R",
+  "K",
+  "S",
+  null,
+  "M",
+  "A",
+  "N",
+  "O",
+  null,
+  null,
+  "S",
+  "E",
+  "A",
+  "N",
+  null,
+  "V",
+  "O",
+  "I",
+  "P",
+  null,
+  "A",
+  "L",
+  "O",
+  "H",
+  "A",
+  null,
+  "F",
+  "A",
+  "L",
+  "K",
+  "L",
+  "A",
+  "N",
+  "D",
+  "I",
+  "S",
+  "L",
+  "A",
+  "N",
+  "D",
+  "S",
+  null,
+  "A",
+  "V",
+  "A",
+  "L",
+  "O",
+  "N",
+  null,
+  "F",
+  "R",
+  "E",
+  "E",
+  null,
+  null,
+  "R",
+  "K",
+  "O",
+  "R",
+  "E",
+  "N",
+  "E",
+  "W",
+  null,
+  "B",
+  "L",
+  "A",
+  "N",
+  "K",
+  "S",
+  "L",
+  "A",
+  "T",
+  "E",
+  "A",
+  "R",
+  "C",
+  "S",
+  null,
+  "S",
+  "E",
+  "A",
+  "L",
+  null,
+  null,
+  "T",
+  "U",
+  "T",
+  "O",
+  "R",
+  "S",
+  "S",
+  "E",
+  null,
+  "O",
+  "A",
+  "T",
+  "S",
+  null,
+  "O",
+  "V",
+  "A",
+  "L",
+  null,
+  null,
+  null,
+  null,
+  null,
+  "D",
+  "E",
+  "C",
+  "K",
+  "T",
+  "H",
+  "E",
+  "H",
+  "A",
+  "L",
+  "L",
+  "S",
+  null,
+  null,
+  null,
+  null,
+  null,
+  "T",
+  "H",
+  "E",
+  "E",
+  null,
+  "Y",
+  "A",
+  "L",
+  "E",
+  null,
+  "H",
+  "E",
+  "S",
+  "A",
+  "B",
+  "A",
+  "T",
+  "E",
+  null,
+  null,
+  "W",
+  "E",
+  "R",
+  "E",
+  null,
+  "H",
+  "I",
+  "V",
+  "E",
+  "S",
+  "O",
+  "L",
+  "A",
+  "R",
+  "F",
+  "L",
+  "A",
+  "R",
+  "E",
+  null,
+  "T",
+  "A",
+  "P",
+  "E",
+  "S",
+  "L",
+  "T",
+  "D",
+  null,
+  null,
+  "A",
+  "L",
+  "S",
+  "O",
+  null,
+  "A",
+  "L",
+  "U",
+  "M",
+  "N",
+  "A",
+  null,
+  "C",
+  "R",
+  "I",
+  "T",
+  "I",
+  "C",
+  "A",
+  "L",
+  "A",
+  "C",
+  "C",
+  "L",
+  "A",
+  "I",
+  "M",
+  null,
+  "H",
+  "I",
+  "T",
+  "I",
+  "T",
+  null,
+  "B",
+  "L",
+  "A",
+  "H",
+  null,
+  "U",
+  "T",
+  "N",
+  "E",
+  null,
+  null,
+  "N",
+  "O",
+  "S",
+  "H",
+  null,
+  "I",
+  "S",
+  "A",
+  "Y",
+  null,
+  "P",
+  "E",
+  "G",
+  "S"
+ ],
+ "clues": [
+  {
+   "direction": "Across",
+   "label": "1",
+   "text": "\"Waterloo\" group",
+   "cells": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "5",
+   "text": "Rubs the wrong way",
+   "cells": [
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "9",
+   "text": "Hand, in Honduras",
+   "cells": [
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "13",
+   "text": "Astin of \"The Goonies\"",
+   "cells": [
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "14",
+   "text": "Tech that allows you to make phone calls over Wi-Fi",
+   "cells": [
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "15",
+   "text": "Hi in HI",
+   "cells": [
+    26,
+    27,
+    28,
+    29,
+    30
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "17",
+   "text": "South Atlantic archipelago",
+   "cells": [
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "20",
+   "text": "Frankie who starred in 1965's \"Beach Blanket Bingo\"",
+   "cells": [
+    48,
+    49,
+    50,
+    51,
+    52,
+    53
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "21",
+   "text": "At no cost",
+   "cells": [
+    55,
+    56,
+    57,
+    58
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "22",
+   "text": "\"Citizen Kane\" film studio",
+   "cells": [
+    61,
+    62,
+    63
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "24",
+   "text": "Get more Food & Wine or Better Homes & Gardens",
+   "cells": [
+    64,
+    65,
+    66,
+    67,
+    68
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "25",
+   "text": "Tabula rasa",
+   "cells": [
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "28",
+   "text": "Story trajectories",
+   "cells": [
+    80,
+    81,
+    82,
+    83
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "29",
+   "text": "Christmas ___",
+   "cells": [
+    85,
+    86,
+    87,
+    88
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "30",
+   "text": "One-on-one instructor",
+   "cells": [
+    91,
+    92,
+    93,
+    94,
+    95
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "31",
+   "text": "Chicago-to-Atlanta dir.",
+   "cells": [
+    96,
+    97,
+    98
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "32",
+   "text": "Staple in a stable",
+   "cells": [
+    100,
+    101,
+    102,
+    103
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "33",
+   "text": "Ellipse shape",
+   "cells": [
+    105,
+    106,
+    107,
+    108
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "35",
+   "text": "Christmas carol suggested by this puzzle's circled letters",
+   "cells": [
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "39",
+   "text": "The old you?",
+   "cells": [
+    131,
+    132,
+    133,
+    134
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "40",
+   "text": "Ivy in Connecticut",
+   "cells": [
+    136,
+    137,
+    138,
+    139
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "41",
+   "text": "\"___ Just Not That Into You\" (2009 rom-com)",
+   "cells": [
+    141,
+    142,
+    143
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "44",
+   "text": "Let up",
+   "cells": [
+    144,
+    145,
+    146,
+    147,
+    148
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "47",
+   "text": "\"Mistakes ___ made …\"",
+   "cells": [
+    151,
+    152,
+    153,
+    154
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "48",
+   "text": "Where the queen bee rules",
+   "cells": [
+    156,
+    157,
+    158,
+    159
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "49",
+   "text": "Phenomenon that often occurs near a sunspot",
+   "cells": [
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "52",
+   "text": "Audio records",
+   "cells": [
+    171,
+    172,
+    173,
+    174,
+    175
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "53",
+   "text": "Cousin of Inc.",
+   "cells": [
+    176,
+    177,
+    178
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "54",
+   "text": "\"And another thing …\"",
+   "cells": [
+    181,
+    182,
+    183,
+    184
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "55",
+   "text": "Typical Bryn Mawr grad",
+   "cells": [
+    186,
+    187,
+    188,
+    189,
+    190,
+    191
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "56",
+   "text": "Raves all around",
+   "cells": [
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "60",
+   "text": "\"Strike up the band!\"",
+   "cells": [
+    209,
+    210,
+    211,
+    212,
+    213
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "61",
+   "text": "Insipid",
+   "cells": [
+    215,
+    216,
+    217,
+    218
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "62",
+   "text": "___ Reader (digest magazine)",
+   "cells": [
+    220,
+    221,
+    222,
+    223
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "63",
+   "text": "Bite between meals",
+   "cells": [
+    226,
+    227,
+    228,
+    229
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "64",
+   "text": "\"Look here, old chap!\"",
+   "cells": [
+    231,
+    232,
+    233,
+    234
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "65",
+   "text": "Things to hang your hat on",
+   "cells": [
+    236,
+    237,
+    238,
+    239
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "1",
+   "text": "To the extent that",
+   "cells": [
+    0,
+    16,
+    32,
+    48,
+    64,
+    80,
+    96
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "2",
+   "text": "Builders of dams",
+   "cells": [
+    1,
+    17,
+    33,
+    49,
+    65,
+    81,
+    97
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "3",
+   "text": "Even, as a scale",
+   "cells": [
+    2,
+    18,
+    34,
+    50,
+    66,
+    82,
+    98,
+    114
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "4",
+   "text": "Joints covered by high-top sneakers",
+   "cells": [
+    3,
+    19,
+    35,
+    51,
+    67,
+    83
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "5",
+   "text": "Czech tennis star Lendl",
+   "cells": [
+    5,
+    21,
+    37,
+    53
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "6",
+   "text": "Howard who directed 2000's \"How the Grinch Stole Christmas\"",
+   "cells": [
+    6,
+    22,
+    38
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "7",
+   "text": "Original member of the Teen Titans",
+   "cells": [
+    7,
+    23,
+    39,
+    55,
+    71,
+    87,
+    103,
+    119
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "8",
+   "text": "Inflationary path",
+   "cells": [
+    8,
+    24,
+    40,
+    56,
+    72,
+    88
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "9",
+   "text": "\"Bohemian Rhapsody\" actor Rami",
+   "cells": [
+    10,
+    26,
+    42,
+    58,
+    74
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "10",
+   "text": "Chicken ___ king",
+   "cells": [
+    11,
+    27,
+    43
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "11",
+   "text": "French denial",
+   "cells": [
+    12,
+    28,
+    44
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "12",
+   "text": "\"Well, fiddlesticks!\"",
+   "cells": [
+    13,
+    29,
+    45,
+    61,
+    77,
+    93
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "16",
+   "text": "Invite out for",
+   "cells": [
+    30,
+    46,
+    62,
+    78,
+    94
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "18",
+   "text": "High's opposite",
+   "cells": [
+    36,
+    52,
+    68
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "19",
+   "text": "One of D.C.'s 100",
+   "cells": [
+    41,
+    57,
+    73
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "23",
+   "text": "\"___ the fields we go, / Laughing all the way\"",
+   "cells": [
+    63,
+    79,
+    95
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "25",
+   "text": "Davis of \"All About Eve\"",
+   "cells": [
+    70,
+    86,
+    102,
+    118,
+    134
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "26",
+   "text": "Well past the \"sell by\" date, say",
+   "cells": [
+    75,
+    91,
+    107,
+    123,
+    139
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "27",
+   "text": "Respite",
+   "cells": [
+    76,
+    92,
+    108,
+    124
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "29",
+   "text": "\"So be good for goodness' ___!\"",
+   "cells": [
+    85,
+    101,
+    117,
+    133
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "32",
+   "text": "Ferric oxide pigment",
+   "cells": [
+    100,
+    116,
+    132,
+    148,
+    164
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "33",
+   "text": "Chicago air hub",
+   "cells": [
+    105,
+    121,
+    137,
+    153,
+    169
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "34",
+   "text": "Hollow between hills",
+   "cells": [
+    106,
+    122,
+    138,
+    154
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "36",
+   "text": "Jazzy James",
+   "cells": [
+    115,
+    131,
+    147,
+    163
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "37",
+   "text": "Reactions to dad jokes, often",
+   "cells": [
+    120,
+    136,
+    152,
+    168,
+    184,
+    200,
+    216,
+    232
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "38",
+   "text": "Fellow member of one's crew",
+   "cells": [
+    125,
+    141,
+    157,
+    173,
+    189,
+    205,
+    221,
+    237
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "42",
+   "text": "Time after dusk",
+   "cells": [
+    142,
+    158,
+    174,
+    190,
+    206,
+    222,
+    238
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "43",
+   "text": "Seeds on some bagels",
+   "cells": [
+    143,
+    159,
+    175,
+    191,
+    207,
+    223,
+    239
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "44",
+   "text": "Syst. of unspoken communication",
+   "cells": [
+    144,
+    160,
+    176
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "45",
+   "text": "Really mess up",
+   "cells": [
+    145,
+    161,
+    177,
+    193,
+    209
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "46",
+   "text": "Buzz around in space?",
+   "cells": [
+    146,
+    162,
+    178,
+    194,
+    210,
+    226
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "47",
+   "text": "It can spice up a chirashi bowl",
+   "cells": [
+    151,
+    167,
+    183,
+    199,
+    215,
+    231
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "48",
+   "text": "Call to account, as before a judge",
+   "cells": [
+    156,
+    172,
+    188,
+    204,
+    220,
+    236
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "50",
+   "text": "Resolute belief",
+   "cells": [
+    165,
+    181,
+    197,
+    213,
+    229
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "51",
+   "text": "Cousin of Inc.",
+   "cells": [
+    166,
+    182,
+    198
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "52",
+   "text": "Special attention, for short",
+   "cells": [
+    171,
+    187,
+    203
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "55",
+   "text": "Feeling it after a workout",
+   "cells": [
+    186,
+    202,
+    218,
+    234
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "57",
+   "text": "Skater Midori",
+   "cells": [
+    195,
+    211,
+    227
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "58",
+   "text": "\"___ the season!\"",
+   "cells": [
+    196,
+    212,
+    228
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "59",
+   "text": "Like the Iowa Cubs",
+   "cells": [
+    201,
+    217,
+    233
+   ]
+  }
+ ]
+}

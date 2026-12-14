@@ -1,0 +1,437 @@
+{
+ "title": "A-head of the Game",
+ "editor": "Ian Livengood",
+ "publicationDate": "2026-12-14",
+ "constructors": [
+  "Jeffrey Martinovic"
+ ],
+ "width": 9,
+ "height": 9,
+ "cells": [
+  "A",
+  "I",
+  "D",
+  "E",
+  null,
+  null,
+  "P",
+  "A",
+  "W",
+  "N",
+  "O",
+  "E",
+  "L",
+  null,
+  "H",
+  "A",
+  "S",
+  "H",
+  "D",
+  "U",
+  "C",
+  "K",
+  "S",
+  "A",
+  "U",
+  "C",
+  "E",
+  null,
+  null,
+  null,
+  null,
+  "A",
+  "L",
+  "L",
+  "O",
+  "T",
+  "D",
+  "U",
+  "C",
+  "K",
+  "B",
+  "O",
+  "O",
+  "T",
+  "S",
+  "U",
+  "S",
+  "H",
+  "E",
+  "R",
+  null,
+  null,
+  null,
+  null,
+  "G",
+  "O",
+  "O",
+  "S",
+  "E",
+  "B",
+  "U",
+  "M",
+  "P",
+  null,
+  "N",
+  "I",
+  "H",
+  null,
+  "A",
+  "S",
+  "I",
+  "A",
+  null,
+  "E",
+  "R",
+  "A",
+  null,
+  "S",
+  "E",
+  "A",
+  "T"
+ ],
+ "clues": [
+  {
+   "direction": "Across",
+   "label": "1",
+   "text": "Assistant",
+   "cells": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "5",
+   "text": "Something a dog \"high-fives\" with",
+   "cells": [
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "8",
+   "text": "Festive season",
+   "cells": [
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "9",
+   "text": "___ brown (McDonald's breakfast offering)",
+   "cells": [
+    14,
+    15,
+    16,
+    17
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "10",
+   "text": "Orange condiment served with egg rolls",
+   "cells": [
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "12",
+   "text": "Dole out",
+   "cells": [
+    31,
+    32,
+    33,
+    34,
+    35
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "13",
+   "text": "Wet-weather footwear pioneered by L.L.Bean",
+   "cells": [
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "17",
+   "text": "Greeter at a wedding",
+   "cells": [
+    45,
+    46,
+    47,
+    48,
+    49
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "18",
+   "text": "Bit of an involuntary fear response",
+   "cells": [
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "23",
+   "text": "Partner of the C.D.C.",
+   "cells": [
+    64,
+    65,
+    66
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "24",
+   "text": "What one of the five Olympic rings represents",
+   "cells": [
+    68,
+    69,
+    70,
+    71
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "25",
+   "text": "Notable time period",
+   "cells": [
+    73,
+    74,
+    75
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "26",
+   "text": "Hoped-for thing during the game found at the starts of 10-, 13- and 18-Across",
+   "cells": [
+    77,
+    78,
+    79,
+    80
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "1",
+   "text": "\"Your point being?\"",
+   "cells": [
+    0,
+    9,
+    18
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "2",
+   "text": "Promissory note, informally",
+   "cells": [
+    1,
+    10,
+    19
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "3",
+   "text": "Festive month: Abbr.",
+   "cells": [
+    2,
+    11,
+    20
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "4",
+   "text": "Animal whose antlers can grow an inch a day ",
+   "cells": [
+    3,
+    12,
+    21
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "5",
+   "text": "Sao ___, biggest city in South America",
+   "cells": [
+    6,
+    15,
+    24,
+    33,
+    42
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "6",
+   "text": "Fancy piece of neckwear",
+   "cells": [
+    7,
+    16,
+    25,
+    34,
+    43
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "7",
+   "text": "Stimulates, as an appetite",
+   "cells": [
+    8,
+    17,
+    26,
+    35,
+    44
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "9",
+   "text": "Sign of goodness",
+   "cells": [
+    14,
+    23,
+    32,
+    41
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "11",
+   "text": "Buffalo hockey player",
+   "cells": [
+    22,
+    31,
+    40,
+    49,
+    58
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "13",
+   "text": "Really enjoyed",
+   "cells": [
+    36,
+    45,
+    54
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "14",
+   "text": "Highway that connects Maine to Florida, for short",
+   "cells": [
+    37,
+    46,
+    55,
+    64,
+    73
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "15",
+   "text": "Singer's group",
+   "cells": [
+    38,
+    47,
+    56,
+    65,
+    74
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "16",
+   "text": "Pop star who once stylized her name with a $ as the third letter",
+   "cells": [
+    39,
+    48,
+    57,
+    66,
+    75
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "19",
+   "text": "Common undergraduate degrees, for short",
+   "cells": [
+    59,
+    68,
+    77
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "20",
+   "text": "Take advantage of",
+   "cells": [
+    60,
+    69,
+    78
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "21",
+   "text": "___ Wallace, Uma Thurman's character in \"Pulp Fiction\"",
+   "cells": [
+    61,
+    70,
+    79
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "22",
+   "text": "Apt anagram of \"tap\"",
+   "cells": [
+    62,
+    71,
+    80
+   ]
+  }
+ ]
+}
