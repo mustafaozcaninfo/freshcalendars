@@ -527,3 +527,11 @@ Read: 22 digital calendar guides take 1.86 ChatGPT sessions a guide in seven sam
 - Supply scan of 28 planner and digital calendar candidates (`supply_scan.py`, one query, four pages): the supply is thin, not used up. Queued at the front, in this order: `portable-digital-calendars-with-battery` (new, parent 129, 15 pass), `leather-cover-planners` (top-up, 25), `a4-daily-planners` (new, 20), `a4-undated-weekly-planners` (new under 31, 23), `a5-planner-inserts` and `personal-size-planner-inserts` (new under 37, 23 and 25), top-ups of `academic-planners` (25), `five-year-monthly-planners` (25), `pocket-planners` (21), `disc-bound-planners` (19), `undated-daily-planners` (19). Not queued: zipper, large print, vertical weekly, two-column appointment books, 11 x 17 monthly, undated monthly (7 to 15 pass, most results already in the shop), budget planners and meal pads (purpose cells), yearly wall planners (paper calendar, waits for Dec. 21), digital calendars with a stand (7), e-ink calendars (0).
 - Test cells of waves 5 and 6: four a day at most until Dec. 21 (ROUTINES.md, "Pace").
 - **Next products run first (21:07):** the first four cells above. The note of Dec. 13 on the NGTeco 15.6 in still stands if not done.
+
+## 2026-12-14 20:40 UTC, managing session: the platform's recommendations (owner's order)
+
+- Read `GET recommendations` (9 items). Done: homepage row 192, hidden product 4471 swapped for 4812 (most clicked live advent product not in the row; `store/warnings` now empty); top text for parent 335 (paragraph and table of 10 child categories) and the table of 365 rewritten with its 7 live children; cache cleared.
+- Declined: "12 month wall calendar" category (3 searches; every wall calendar is 12 months, the category would copy `wall-calendars`); "2027 faith planners" (1 search; the off-limits filter drops them, cell 358; the owner decides on an exception); Walmart and AliExpress (Amazon US only).
+- Only the owner can do: approve or reject 9 internal link suggestions and read the Searches report (22 keywords) in the admin panel.
+- Left for Routine 5: the homepage still shows four advent rows (192, 193, 194, 195); after Dec. 25 they go below the planner and digital calendar rows or off.
+- Routine 1 has a new step 6 for this list.
