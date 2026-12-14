@@ -70,10 +70,10 @@ internalLinks:
 related: [social-security-cola-2027-3-6-percent-payment-dates, medicare-open-enrollment-2026-december-7-90-dollar-rebate, social-security-payment-schedule-october-2026-who-gets-paid-today]
 downloads:
   - group: "Social Security 2027 printables"
-    title: "Social Security Increase 2027 Chart"
+    title: "Social Security Increase 2027 Chart: 3.6% COLA by Benefit Amount"
     description: "Monthly benefits from $600 to $5,100 before and after the 3.6% COLA, with the raise per month and per year."
     preview: ../../../../assets/news/social-security-2027/social-security-increase-2027-chart.png
-    alt: "Social Security increase 2027 chart printable: monthly benefits from $600 to $5,100 before and after the 3.6% COLA"
+    alt: "Social Security 2027 COLA increase chart printable: monthly benefits from $600 to $5,100 before and after the 3.6% COLA"
     pdf: "/news/downloads/social-security-2027/social-security-increase-2027-chart.pdf"
     png: "/news/downloads/social-security-2027/social-security-increase-2027-chart.png"
     pages: 1
