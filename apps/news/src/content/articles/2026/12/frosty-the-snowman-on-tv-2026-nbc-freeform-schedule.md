@@ -68,7 +68,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
-related: [rudolph-the-red-nosed-reindeer-on-tv-2026-nbc-december-4, nbc-holiday-specials-2026-schedule-tree-lighting-december-2, christmas-movies-on-tv-2026-schedule-by-channel]
+related: [rudolph-the-red-nosed-reindeer-on-tv-2026-nbc-december-4, nbc-holiday-specials-2026-schedule-tree-lighting-december-2, santa-claus-is-comin-to-town-on-tv-2026-freeform-schedule]
 downloads:
   - group: "Frosty the Snowman on TV 2026 Schedule Printable printables"
     title: "Frosty the Snowman on TV 2026 Schedule Printable"

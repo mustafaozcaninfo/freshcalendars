@@ -69,7 +69,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
-related: [christmas-movies-on-tv-2026-schedule-by-channel, santa-clause-on-tv-2026-freeform-schedule, home-alone-on-tv-2026-freeform-abc-schedule]
+related: [arthur-christmas-on-tv-2026-freeform-schedule, santa-clause-on-tv-2026-freeform-schedule, home-alone-on-tv-2026-freeform-abc-schedule]
 downloads:
   - group: "Nightmare Before Christmas on TV 2026 Watch Sheet printables"
     title: "Nightmare Before Christmas on TV 2026 Watch Sheet"
