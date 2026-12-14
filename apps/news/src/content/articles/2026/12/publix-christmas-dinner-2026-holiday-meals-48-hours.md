@@ -110,7 +110,7 @@ internalLinks:
     label: "When is Christmas?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [is-publix-open-thanksgiving-2026-christmas-eve-hours, christmas-dinner-2026-planner-cooking-timeline-printable, is-kroger-open-christmas-day-2026-christmas-eve-hours]
+related: [is-publix-open-thanksgiving-2026-christmas-eve-hours, christmas-dinner-2026-planner-cooking-timeline-printable, safeway-christmas-dinner-2026-order-by-dates-holiday-meals]
 downloads:
   - group: "Publix Christmas Dinner 2026 printables"
     title: "Publix Christmas Dinner 2026: Dinners and Order-By Days"
