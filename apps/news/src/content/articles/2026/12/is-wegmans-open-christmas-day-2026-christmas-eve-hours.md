@@ -106,7 +106,7 @@ internalLinks:
     label: "When is Christmas Day?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [grocery-stores-open-christmas-day-2026-by-chain, is-shoprite-open-christmas-day-2026-christmas-eve-hours, christmas-eve-christmas-day-2026-store-hours]
+related: [grocery-stores-open-christmas-day-2026-by-chain, is-shoprite-open-christmas-day-2026-christmas-eve-hours, wegmans-christmas-dinner-2026-ham-dinner-for-12-under-60]
 downloads:
   - group: "Wegmans Christmas and New Year's Hours 2026 printables"
     title: "Wegmans Christmas and New Year's Hours 2026"

@@ -160,7 +160,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas-day/"
     label: "When is Christmas Day?"
-related: [grocery-stores-open-christmas-day-2026-by-chain, christmas-eve-christmas-day-2026-store-hours, churchs-texas-chicken-holiday-deals-december-2026]
+related: [grocery-stores-open-christmas-day-2026-by-chain, christmas-eve-christmas-day-2026-store-hours, cracker-barrel-christmas-2026-heat-and-serve-pickup-december-21-28]
 downloads:
   - group: "Fast Food Open on Christmas Day 2026 Checklist printables"
     title: "Fast Food Open on Christmas Day 2026 Checklist"

@@ -84,7 +84,7 @@ internalLinks:
     label: "When is Thanksgiving 2026?"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [restaurants-open-thanksgiving-2026-hours-by-chain, popeyes-cajun-turkey-2026-order-pickup-only-no-shipping, bob-evans-christmas-day-2026-open-hours]
+related: [restaurants-open-thanksgiving-2026-hours-by-chain, bob-evans-christmas-2026-farmhouse-feast-order-by-december-24, bob-evans-christmas-day-2026-open-hours]
 downloads:
   - group: "Bob Evans Thanksgiving 2026 Farmhouse Feast Planner printables"
     title: "Bob Evans Thanksgiving 2026 Farmhouse Feast Planner"

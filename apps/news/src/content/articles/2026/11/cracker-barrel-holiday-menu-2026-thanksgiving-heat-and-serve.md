@@ -88,7 +88,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/when-is/thanksgiving/"
     label: "When is Thanksgiving?"
-related: [holiday-menus-2026-every-chain-tracker, restaurants-open-thanksgiving-2026-hours-by-chain, popeyes-cajun-turkey-2026-order-pickup-only-no-shipping]
+related: [holiday-menus-2026-every-chain-tracker, restaurants-open-thanksgiving-2026-hours-by-chain, cracker-barrel-christmas-2026-heat-and-serve-pickup-december-21-28]
 downloads:
   - group: "Cracker Barrel Thanksgiving Heat & Serve 2026 Dates printables"
     title: "Cracker Barrel Thanksgiving Heat & Serve 2026 Dates"
