@@ -2898,46 +2898,52 @@
  {
   "slug": "erin-condren-planner-alternatives",
   "id": 71,
-  "title": "Erin Condren Planner Alternatives: 7 Picks by Size and Layout",
+  "title": "Erin Condren Planner Alternatives: 9 Dated 2027 Picks by Size",
   "type": "alternatives",
-  "primary_query": "erin condren planner alternatives: 7 picks by size and layout",
+  "primary_query": "erin condren planner alternatives",
   "cluster": "erin-condren-planner-alternatives",
   "products": [
-   112,
    196,
-   279,
    281,
    282,
-   1832,
-   2918
+   13498,
+   13502,
+   13504,
+   13506,
+   13512,
+   13519
   ],
   "h2": [
-   "How we chose these Erin Condren alternatives",
-   "Which Erin Condren alternative has horizontal weekly pages?",
-   "Which planner has an hourly day page?",
-   "Is there a ring-binder planner with refills?",
-   "Which dated weekly planners start in January?",
-   "Can an undated planner replace a dated one?",
-   "Which alternative fits a July to June school year?",
-   "Which Erin Condren alternative costs least per month?",
-   "Which of these planners state a paper weight?",
-   "When is an Erin Condren planner still worth a look?"
+   "How we matched these Erin Condren alternatives",
+   "Which Erin Condren alternative has a vertical or horizontal weekly layout?",
+   "Which Erin Condren alternative has hourly slots?",
+   "Which Erin Condren alternative has coil binding?",
+   "Are there Erin Condren alternatives with stickers included?",
+   "Which Erin Condren alternative comes in A5 or near-A5 size?",
+   "Is there a cheaper planner than the Erin Condren LifePlanner?",
+   "When is the Erin Condren LifePlanner still the right choice?"
   ],
-  "related": [],
+  "related": [
+   "papier-planner-alternatives",
+   "passion-planner-alternatives",
+   "happy-planner-alternatives"
+  ],
   "image": "existing",
   "published_at": "2026-11-19T17:00:00.000000Z",
   "enabled": true,
   "pillar": false,
   "price_checked": "2026-12-14",
-  "refresh_by": "2026-12-24",
+  "refresh_by": "2027-01-13",
   "prices": {
-   "112": 17.5,
    "196": 12.99,
-   "279": 19.99,
    "281": 40.99,
    "282": 6.99,
-   "1832": 47.6,
-   "2918": 11.55
+   "13498": 23.73,
+   "13502": 26.95,
+   "13504": 36.95,
+   "13506": 22.99,
+   "13512": 36.0,
+   "13519": 44.99
   }
  },
  {
@@ -13758,6 +13764,261 @@
    "10075": 99.99,
    "10350": 99.99,
    "13444": 89.99
+  }
+ },
+ {
+  "slug": "digital-calendars-with-meal-planner",
+  "id": 296,
+  "title": "Digital Calendar With Meal Planner: 8 Listings Compared by Detail",
+  "type": "best",
+  "primary_query": "digital calendar with meal planner",
+  "cluster": "digital-calendar-meal-planner",
+  "products": [
+   5092,
+   9953,
+   9972,
+   10000,
+   10063,
+   10083,
+   10339,
+   11390
+  ],
+  "h2": [
+   "How we chose these eight meal-planner calendars",
+   "Which digital calendar with a meal planner fits your kitchen?",
+   "Which digital calendar with a meal planner has no subscription?",
+   "How many meals a day can a digital calendar plan?",
+   "Can a digital calendar turn meals into a grocery list?",
+   "Does the Skylight Calendar have a meal planner?",
+   "What screen size works for a meal planner in the kitchen?",
+   "What does each screen cost per inch of diagonal?",
+   "Can a printed meal plan sit next to the screen?"
+  ],
+  "related": [
+   "digital-calendars-with-chore-chart",
+   "digital-calendars-without-subscription",
+   "15-inch-digital-calendars"
+  ],
+  "image": "https://images.pexels.com/photos/7705354/pexels-photo-7705354.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "published_at": "2026-12-14T09:30:45.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-14",
+  "refresh_by": "2027-01-13",
+  "prices": {
+   "5092": 139.99,
+   "9953": 169.99,
+   "9972": 269.99,
+   "10000": 149.99,
+   "10063": 69.99,
+   "10083": 149.99,
+   "10339": 69.99,
+   "11390": 219.95
+  }
+ },
+ {
+  "slug": "dragon-touch-digital-calendar-alternatives",
+  "id": 297,
+  "title": "Dragon Touch Digital Calendar Alternatives: 8 Screens by Size",
+  "type": "alternatives",
+  "primary_query": "dragon touch digital calendar alternatives",
+  "cluster": "dragon-touch-digital-calendar-alternatives",
+  "products": [
+   5108,
+   6071,
+   9658,
+   9667,
+   10050,
+   10337,
+   11372,
+   11803
+  ],
+  "h2": [
+   "How we chose these Dragon Touch alternatives",
+   "What do Dragon Touch listings promise?",
+   "Does the Dragon Touch digital calendar need a subscription?",
+   "Which Dragon Touch alternatives match the 10.1 and 15.6 inch sizes?",
+   "Which Dragon Touch alternatives match the 21.5 inch size?",
+   "Does the Dragon Touch calendar sync with Google and Apple calendars?",
+   "What is the cheapest alternative to a Dragon Touch digital calendar?",
+   "When is a Dragon Touch calendar still the right buy?",
+   "Which size should you compare, and what can paper cover?"
+  ],
+  "related": [
+   "skylight-calendar-vs-dragon-touch",
+   "skylight-calendar-alternatives",
+   "21-inch-digital-calendars-no-subscription"
+  ],
+  "image": "https://images.unsplash.com/photo-1649433391719-2e784576d044?ixid=M3w5NTExMTl8MHwxfHNlYXJjaHwxfHxkaWdpdGFsJTIwd2FsbCUyMGNhbGVuZGFyJTIwaG9tZXxlbnwxfDB8fHwxNzk3MjQwNjcyfDA&ixlib=rb-4.1.0&w=2400&fit=max&q=85&fm=jpg",
+  "published_at": "2026-12-14T09:31:10.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-14",
+  "refresh_by": "2027-01-13",
+  "prices": {
+   "5108": 279.99,
+   "6071": 119.99,
+   "9658": 219.98,
+   "9667": 49.99,
+   "10050": 299.99,
+   "10337": 154.99,
+   "11372": 192.99,
+   "11803": 259.99
+  }
+ },
+ {
+  "slug": "10-inch-digital-calendars-no-subscription",
+  "id": 298,
+  "title": "10 Inch Digital Calendars With No Subscription: 8 Compared",
+  "type": "best",
+  "primary_query": "10 inch digital calendar no subscription",
+  "cluster": "digital-calendar-10-inch-no-subscription",
+  "products": [
+   5089,
+   5090,
+   5100,
+   5116,
+   9959,
+   9969,
+   9978,
+   10081
+  ],
+  "h2": [
+   "How were these 10 inch calendars chosen?",
+   "What does each listing say about subscription, sync and storage?",
+   "Which 10 inch digital calendar suits which household?",
+   "Does a 10 inch digital calendar with no subscription cost less per inch?",
+   "Can a 10.1 inch digital calendar sync with Google Calendar without paying?",
+   "What happens if the maker's app stops working?",
+   "Does screen resolution differ between these 10 inch calendars?",
+   "Is a 10 inch digital calendar better on a desk or on the wall?",
+   "Where else can I look?"
+  ],
+  "related": [
+   "10-inch-digital-calendars",
+   "digital-calendars-without-subscription",
+   "15-inch-digital-calendars-no-subscription"
+  ],
+  "image": "https://images.pexels.com/photos/19055620/pexels-photo-19055620.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "published_at": "2026-12-14T09:31:35.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-14",
+  "refresh_by": "2027-01-13",
+  "prices": {
+   "5089": 55.38,
+   "5090": 71.99,
+   "5100": 49.99,
+   "5116": 79.99,
+   "9959": 69.99,
+   "9969": 86.99,
+   "9978": 45.99,
+   "10081": 89.99
+  }
+ },
+ {
+  "slug": "page-a-day-calendars-trivia-and-facts",
+  "id": 299,
+  "title": "Trivia Page a Day Calendars 2027: 9 Compared by Subject and Size",
+  "type": "best",
+  "primary_query": "trivia page a day calendar 2027",
+  "cluster": "page-a-day-trivia-and-facts",
+  "products": [
+   10423,
+   11170,
+   11486,
+   11489,
+   11494,
+   13063,
+   13353,
+   13390,
+   13401
+  ],
+  "h2": [
+   "How were these trivia calendars chosen?",
+   "Which trivia page-a-day calendars are there for 2027, side by side?",
+   "Which trivia page-a-day calendar suits which reader?",
+   "How much does a trivia page-a-day calendar cost per page?",
+   "Does a trivia page-a-day calendar print the answer on the back?",
+   "Is there a sports trivia page-a-day calendar for 2027?",
+   "Page-a-day or day-to-day calendar: which is better for trivia?",
+   "Where can I compare more 2027 daily calendars?"
+  ],
+  "related": [
+   "best-page-a-day-calendars",
+   "tear-off-desk-calendars",
+   "desk-calendars-under-15"
+  ],
+  "image": "https://images.pexels.com/photos/41550558/pexels-photo-41550558.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "published_at": "2026-12-14T09:32:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-14",
+  "refresh_by": "2027-01-13",
+  "prices": {
+   "10423": 12.99,
+   "11170": 9.99,
+   "11486": 9.99,
+   "11489": 18.29,
+   "11494": 24.95,
+   "13063": 16.77,
+   "13353": 17.87,
+   "13390": 18.99,
+   "13401": 18.99
+  }
+ },
+ {
+  "slug": "hardcover-planners-under-20",
+  "id": 300,
+  "title": "Hardcover Planner Under $20: 10 Picks by Size and Cost per Month",
+  "type": "price",
+  "primary_query": "hardcover planner under 20",
+  "cluster": "hardcover-planners-under-20",
+  "products": [
+   13495,
+   13499,
+   13500,
+   13505,
+   13514,
+   13516,
+   13518,
+   13521,
+   13523,
+   13524
+  ],
+  "h2": [
+   "How we picked these hardcover planners",
+   "What does each hardcover planner cost per month?",
+   "Which hardcover planner under $20 fits my need?",
+   "Which hardcover planner has a pocket and an elastic closure?",
+   "Which hardcover planner lies flat?",
+   "What size hardcover planner fits in a bag?",
+   "Weekly or daily: which hardcover layout is under $20?",
+   "Do these hardcover planners start in January 2027?",
+   "What do you give up with a hardcover planner at this price?"
+  ],
+  "related": [
+   "planners-under-15",
+   "daily-planners-under-20",
+   "weekly-planners-8-5-x-11-under-20"
+  ],
+  "image": "https://images.pexels.com/photos/5240019/pexels-photo-5240019.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "published_at": "2026-12-14T09:32:40.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-14",
+  "refresh_by": "2027-01-13",
+  "prices": {
+   "13495": 18.99,
+   "13499": 15.99,
+   "13500": 13.99,
+   "13505": 15.99,
+   "13514": 12.99,
+   "13516": 12.99,
+   "13518": 18.99,
+   "13521": 13.99,
+   "13523": 12.99,
+   "13524": 19.99
   }
  }
 ]
