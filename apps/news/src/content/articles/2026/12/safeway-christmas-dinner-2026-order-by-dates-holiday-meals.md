@@ -1,6 +1,6 @@
 ---
 title: "Safeway Christmas Dinner 2026: Order by Dec. 20 for Dec. 23 Pickup"
-description: "Safeway says dinners need 72 hours: order by Dec. 19 for Dec. 22 pickup, Dec. 20 for Dec. 23, Dec. 21 for Dec. 24. Every date for trays too, plus a printable."
+description: "Safeway says dinners need 72 hours: order by Dec. 19 for Dec. 22 pickup, Dec. 20 for Dec. 23, Dec. 21 for Dec. 24. Tray dates and a printable too."
 type: news
 publishedAt: "2026-12-13T20:51:00-05:00"
 updatedAt: "2026-12-13T20:51:00-05:00"

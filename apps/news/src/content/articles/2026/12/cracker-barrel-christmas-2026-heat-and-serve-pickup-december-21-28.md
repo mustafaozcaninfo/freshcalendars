@@ -1,6 +1,6 @@
 ---
 title: "Cracker Barrel Christmas 2026: Heat & Serve Pickup Dec. 21-28"
-description: "Cracker Barrel's Christmas Heat & Serve pickup runs Dec. 21-28, 2026, with 12 hours' notice. Each of three meals with servings, plus a free pickup calendar."
+description: "Cracker Barrel's Christmas Heat & Serve pickup runs Dec. 21-28, 2026, with 12 hours' notice. All three meals with servings, plus a free pickup calendar."
 type: news
 publishedAt: "2026-12-13T20:51:00-05:00"
 updatedAt: "2026-12-13T20:51:00-05:00"
@@ -129,8 +129,12 @@ The weekdays, computed for 2026:
 | Date | Weekday | What the guide says |
 |---|---|---|
 | Dec. 21 | Monday | First day of the pickup window |
+| Dec. 22 | Tuesday | Inside the window |
+| Dec. 23 | Wednesday | Inside the window |
 | Dec. 24 | Thursday | Inside the window; Christmas Eve hours not posted |
 | Dec. 25 | Friday | Restaurants generally closed on Christmas Day |
+| Dec. 26 | Saturday | Inside the window |
+| Dec. 27 | Sunday | Inside the window |
 | Dec. 28 | Monday | Last day of the window |
 
 ## Is Cracker Barrel open on Christmas Day 2026?
