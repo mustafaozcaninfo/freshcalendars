@@ -541,3 +541,9 @@ Read: 22 digital calendar guides take 1.86 ChatGPT sessions a guide in seven sam
 - Most phrases have a category already (cats, funny, three-month, large grid, 18-month, large print, hardcover, vertical, movie and TV, blank, pocket planners) or are advent (about 40). Brand searches for digital calendars (ikismet, IntreLife, Skyzoo) each have their product live.
 - Queued, after the Grow cells and before the tests: a top-up of `trivia-and-word-daily-calendars` with language and word-a-day calendars ("French word of the Day desk calendar"), and the move-only cell `wall-calendars-with-pockets` (18 live titles, 3 searches).
 - Not queued, the owner's to decide: faith planners (6 phrases: faith, Christian, scripture; the off-limits filter drops them) and licensed calendars (about 10 phrases: Star Wars, Marvel, Harry Potter, Snoopy, Dilbert, One Piece; the five-bullet filter drops publisher listings, the three-bullet rule would open them). Both wait: licensed calendars are picture themes and paper calendars, read on Dec. 21.
+
+## 2026-12-14 21:20 UTC, managing session: faith planners opened (owner's order)
+
+- `batch.py`: a cell with `"allow_faith": true` is picked with `BAD_NO_FAITH` (the off-limits filter without christian, bible, prayer, scripture, god, jesus). `briefs/batch-task.md` and ROUTINES.md ("Faith products") carry the text rule: describe the product, no promise about faith or any outcome.
+- Two cells at the very front of the queue: `christian-planners` (new, parent 1, want 40; 28 to 29 pass in the scan) and `bible-verse-daily-calendars` (category 358, hidden and empty since Dec. 12, want 25; 23 pass).
+- **Next products run first:** these two cells. Read every written page of both for outcome wording before publishing; `cat_top.py` tops under the same rule.

@@ -1958,6 +1958,50 @@
    "note": "Dec. 14, 05:07 run: the pick kept 40 of 124; 19 taken out by hand (14 plain whiteboards with no calendar grid, 4 boards of 46 or 47 in, 1 copy), 18 live, 3 rejected (2 under 48 in by their details, 1 color copy)."
   },
   {
+   "cat": "christian-planners",
+   "status": "open",
+   "allow_faith": true,
+   "want": 40,
+   "min_price": 10,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "2027 or undated planners the listing names as Christian or faith planners, or that print a Bible verse on their pages",
+   "must": "christian|faith|scripture|bible|verse|catholic|prayer|devotion",
+   "queries": [
+    "2027 christian planner weekly monthly scripture",
+    "2027 faith planner for women bible verses hardcover",
+    "christian planner 2027 daily prayer undated"
+   ],
+   "note": "Queued Dec. 14, the owner's order after the shop's search report (six searches: faith planner, Christian planner, scripture). allow_faith lifts only the faith words of the off-limits filter. Writers: describe the product by its format (layout, page size, pages, date range, the translation or the number of verses the listing names); never a promise about faith, prayer, peace, growth or any other outcome, even when the listing makes one; a listing that can only be described by such a promise is rejected. Supply scan of Dec. 14: 28 and 29 pass for two queries.",
+   "added": "2026-12-14",
+   "new": {
+    "title": "2027 Christian and Faith Planners",
+    "parent_id": 1,
+    "subtitle": "Christian and faith planners compared by layout, page size, date range and the verses or sections each listing names.",
+    "meta_title": "2027 Christian and Faith Planners"
+   }
+  },
+  {
+   "cat": "bible-verse-daily-calendars",
+   "cid": 358,
+   "status": "open",
+   "allow_faith": true,
+   "want": 25,
+   "min_price": 8,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "2027 page-a-day and perpetual desk calendars with a Bible verse per day",
+   "must": "(bible|scripture|verse|psalm|devotion).{0,60}calendar|calendar.{0,60}(bible|scripture|verse)",
+   "queries": [
+    "2027 daily bible verse calendar",
+    "scripture page a day calendar 2027",
+    "perpetual bible verse desk calendar flip"
+   ],
+   "note": "Queued Dec. 14, the owner's order after the shop's search report (six searches: faith planner, Christian planner, scripture). allow_faith lifts only the faith words of the off-limits filter. Writers: describe the product by its format (layout, page size, pages, date range, the translation or the number of verses the listing names); never a promise about faith, prayer, peace, growth or any other outcome, even when the listing makes one; a listing that can only be described by such a promise is rejected. Category 358 exists, hidden and empty (the cell of Dec. 12 was dropped at the filter): fill and enable it, no mkcat. Supply scan of Dec. 14: 23 pass.",
+   "added": "2026-12-14",
+   "fallback": "page-a-day-calendars"
+  },
+  {
    "cat": "portable-digital-calendars-with-battery",
    "status": "open",
    "want": 25,

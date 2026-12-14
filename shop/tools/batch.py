@@ -23,6 +23,11 @@ from fs import call  # noqa: E402
 
 STATE = 'shop/data/state/'      # ids, ASINs and slugs only: kept in git so a fresh machine starts where the last one stopped
 BAD = re.compile(r"wine|whiskey|whisky|bourbon|beer|cocktail|vodka|tequila|shot glass|flask|cbd|hemp|vape|cigar|ash ?tray|knife|knives|blade|tactical|supplement|vitamin|massag|heating pad|pain relief|weight loss|\badult\b|sexy|naughty|fart|poop|penis|boob|f\*|sh\*t|bitch|renewed|refurbished|\bused\b|lottery|adhd|autis|dementia|alzheimer|anxiety|insomnia|christian|bible|prayer|scripture|\bgod\b|jesus", re.I)
+# A cell with "allow_faith": true (the owner's order of Dec. 14, 2026: visitors search the shop for faith planners) is
+# checked without the faith words; every other off-limits word still applies. The pages describe the product only.
+FAITH = r"|christian|bible|prayer|scripture|\bgod\b|jesus"
+BAD_NO_FAITH = re.compile(BAD.pattern.replace(FAITH, ''), re.I)
+assert BAD_NO_FAITH.pattern != BAD.pattern
 OLD = re.compile(r'\b20(1\d|2[0-5])\b')          # dated for a past year
 NO_IMAGE = '/I/01RmK+J4pJL'
 
@@ -68,7 +73,7 @@ def pick(D):
             elif len(d['features']) < 5: drop['under 5 bullets'] += 1
             elif not d.get('image') or NO_IMAGE in d['image']: drop['no picture'] += 1
             elif not re.search(r'\d', t): drop['no number in title'] += 1
-            elif BAD.search(txt): drop['off limits'] += 1
+            elif (BAD_NO_FAITH if c.get('allow_faith') else BAD).search(txt): drop['off limits'] += 1
             elif OLD.search(t) and str(year + 1) not in t and str(year) not in t: drop['past year'] += 1
             elif must and not must.search(txt): drop['not this kind'] += 1
             elif par in parents: drop['same parent'] += 1
