@@ -29,7 +29,7 @@ assets:
         - cells: { item: "New Year's Eve (last year, 2025)", hours: "Listed as open, hours vary by location" }
           src: 3
           quote: "Make sure to check local hours as they may vary by location."
-        - cells: { item: "New Year's Day (last year, Jan. 1, 2026)", hours: "Opens at 10 a.m., per CBS News" }
+        - cells: { item: "New Year's Day (last year, Jan. 1, 2026)", hours: "Open at 10 a.m., per CBS News" }
           src: 1
           quote: "Taco Bell will open at 10 a.m. on New Year's Day"
         - cells: { item: "New Year's Day (last year, Jan. 1, 2026)", hours: "Open, hours may vary by location" }
