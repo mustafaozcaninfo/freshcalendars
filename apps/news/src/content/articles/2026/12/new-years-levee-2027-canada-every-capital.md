@@ -1,0 +1,192 @@
+---
+title: "New Year's Levee 2027: Ontario Is Sunday, Jan. 3, Every Province"
+description: "Ontario's levee is Sunday, Jan. 3, 2027; Newfoundland and Labrador's is Jan. 1. Every province and territory in one table, plus a free printable."
+type: news
+publishedAt: "2026-12-14T06:45:00-05:00"
+updatedAt: "2026-12-14T06:45:00-05:00"
+authors: [christina-gerland]
+category: uk-canada
+keywords: ["new years levee 2027", "new year's levee 2027 toronto", "lieutenant governor levee 2027", "new years day levee st john's 2027"]
+dateline: "Toronto"
+hero:
+  src: ../../../../assets/news/new-years-levee-2027-canada-every-capital/new-years-levee-2027-canada-every-capital.webp
+  alt: "Government House in St. John's, Newfoundland and Labrador, a stone mansion with a glass conservatory, host of a new year's levee 2027"
+  caption: "Government House in St. John's in August 2012, a file photo. The Lieutenant Governor's levee is held here on Jan. 1, 2027."
+  credit: "Photo: Skeezix1000 / Wikimedia Commons, cropped, edited"
+  license:
+    name: "CC BY-SA 3.0"
+    url: "https://creativecommons.org/licenses/by-sa/3.0"
+    source: "https://commons.wikimedia.org/wiki/File:Government_House_St._John%27s_August_2012_(2).jpg"
+    author: "Skeezix1000"
+    authorUrl: "https://commons.wikimedia.org/wiki/User:Skeezix1000"
+summary:
+  - "Ontario's Lieutenant Governor welcomes guests at Queen's Park on Sunday, Jan. 3, 2027, from 12 p.m. to 2:30 p.m., and admission is free."
+  - "Newfoundland and Labrador's levee is Friday, Jan. 1, 2027, from 2:30 p.m. to 4:30 p.m. at Government House in St. John's, free."
+  - "Saskatchewan's levee is reported for Friday, Jan. 1, from 1 p.m. to 4 p.m. in Regina, per SaskToday and GX94 Radio."
+  - "Alberta, Nova Scotia, New Brunswick, British Columbia, Prince Edward Island and Yukon have not announced 2027; Quebec, Manitoba, the Northwest Territories, Nunavut and the Governor General were not found."
+faq:
+  - q: "Do you need an invitation to attend a levee?"
+    a: "Nova Scotia's 2026 notice said attendees did not need an invitation. Ontario says admission is free, and Alberta's 2026 page called its levee free and open to the public. Newfoundland and Labrador lists the cost as free."
+  - q: "Is a levee the same as a mayor's levee?"
+    a: "No. This table lists the levees of lieutenant governors, commissioners and the Governor General. Ontario's office says levees bring communities together with lieutenant governors, mayors and other officials; no mayor's 2027 levee is listed here."
+  - q: "Can children go?"
+    a: "Alberta's 2026 page said its levee is suitable for all ages. The other pages read for this story do not address age."
+sources:
+  - title: "The Lieutenant Governor's New Year's Levee: A Tradition of Welcome"
+    url: "https://lgontario.ca/en/the-lieutenant-governors-new-years-levee-a-tradition-of-welcome/"
+    publisher: "Office of the Lieutenant Governor of Ontario"
+    date: "2026-12-07"
+  - title: "The Annual New Year's Day Levee"
+    url: "https://www.govhouse.nl.ca/event/the-annual-new-years-day-levee/"
+    publisher: "Government House Newfoundland and Labrador"
+    date: "2026-12-14"
+  - title: "Lt.-Gov. McIntyre to greet guests in inner sanctum of Government House on New Year's Day"
+    url: "https://www.gx94radio.com/2026/12/13/lt-gov-mcintyre-to-greet-guests-in-inner-sanctum-of-government-house-on-new-years-day/"
+    publisher: "GX94 Radio / SaskToday"
+    date: "2026-12-13"
+  - title: "New Year's Day Levee 2026"
+    url: "https://lieutenantgovernor.ab.ca/news/new-year-s-day-levee-2026/"
+    publisher: "Office of the Lieutenant Governor of Alberta"
+  - title: "Nova Scotians invited to attend 2026 New Year's Day levee"
+    url: "https://news.novascotia.ca/en/2025/12/19/nova-scotians-invited-attend-2026-new-years-day-levee"
+    publisher: "Government of Nova Scotia"
+    date: "2025-12-19"
+  - title: "Réception de la lieutenante-gouverneure pour accueillir la nouvelle année"
+    url: "https://www.gnb.ca/fr/nouvelles/n-b.2025.12.reception-de-la-lieutenante-gouverneure-pour-accueillir-la-nouvelle-annee-12-2025.html"
+    publisher: "Government of New Brunswick"
+    date: "2025-12-29"
+  - title: "Government House Holiday Events"
+    url: "https://ltgov.bc.ca/?p=64541"
+    publisher: "Government House British Columbia"
+  - title: "New Year's Day Levee"
+    url: "https://www.charlottetown.ca/levee"
+    publisher: "City of Charlottetown"
+  - title: "Events"
+    url: "https://commissionerofyukon.ca/events"
+    publisher: "Commissioner of Yukon"
+  - title: "Her Honour to host her first Lieutenant Governor's New Year's Day Levee"
+    url: "https://ltgov.sk.ca/news/her-honour-to-host-her-first-lieutenant-governors-new-years-day-levee"
+    publisher: "Office of the Lieutenant Governor of Saskatchewan"
+internalLinks:
+  - href: "/when-is/new-years-day/"
+    label: "When is New Year's Day?"
+  - href: "/january-calendars.html"
+    label: "January 2027 printable calendar"
+related: [whats-open-new-years-day-2027-canada-by-province, new-years-eve-2026-canada-fireworks-calgary-niagara-falls-montreal, canada-statutory-holidays-2027-federal-general-holidays]
+draft: false
+downloads:
+  - group: "New Year's Levee 2027 printables"
+    title: "New Year's Levee 2027: Canada Levee List"
+    description: "One-page list of the 2027 new year's levee in Ontario, Newfoundland and Labrador and Saskatchewan, with last year's levees in Alberta, Nova Scotia, British Columbia and Yukon."
+    preview: ../../../../assets/news/new-years-levee-2027/new-years-levee-2027-canada-levee-list.png
+    alt: "Printable table of new year's levees in Canada for 2027 by province, with times, places and status"
+    pdf: "/news/downloads/new-years-levee-2027/new-years-levee-2027-canada-levee-list.pdf"
+    png: "/news/downloads/new-years-levee-2027/new-years-levee-2027-canada-levee-list.png"
+    pages: 1
+  - group: "New Year's Levee 2027 printables"
+    title: "New Year's Levee 2027: Canada Levee List (A4)"
+    description: "One-page list of the 2027 new year's levee in Ontario, Newfoundland and Labrador and Saskatchewan, with last year's levees in Alberta, Nova Scotia, British Columbia and Yukon. A4 paper."
+    preview: ../../../../assets/news/new-years-levee-2027/new-years-levee-2027-canada-levee-list-a4.png
+    alt: "Printable table of new year's levees in Canada for 2027 by province, with times, places and status, A4"
+    pdf: "/news/downloads/new-years-levee-2027/new-years-levee-2027-canada-levee-list-a4.pdf"
+    png: "/news/downloads/new-years-levee-2027/new-years-levee-2027-canada-levee-list-a4.png"
+    pages: 1
+assets:
+  overlay: true
+  kicker: "New Year's Levees, Jan. 1-3, 2027"
+  date: "2027-01-01"
+  card: { top: "Newfoundland and Labrador levee", big: "Fri., Jan. 1", bottom: "St. John's, 2:30 to 4:30 p.m." }
+  printable:
+    kit: fact-table
+    slug: new-years-levee-2027-canada-levee-list
+    group: new-years-levee-2027
+    title: "New Year's Levee 2027: Canada Levee List"
+    subtitle: "Confirmed 2027 levees and last year's dates, as read Dec. 14, 2026"
+    note: "Source: Office of the Lieutenant Governor of Ontario (Dec. 7, 2026); Government House Newfoundland and Labrador; GX94 Radio / SaskToday (Dec. 13, 2026); Alberta, Nova Scotia, British Columbia and Yukon official pages."
+    description: "One-page list of the 2027 new year's levee in Ontario, Newfoundland and Labrador and Saskatchewan, with last year's levees in Alberta, Nova Scotia, British Columbia and Yukon."
+    alt: "Printable table of new year's levees in Canada for 2027 by province, with times, places and status"
+    landscape: true
+    data:
+      highlight: host
+      columns:
+        - { key: host, label: "Host" }
+        - { key: date, label: "Date" }
+        - { key: hours, label: "Hours" }
+        - { key: place, label: "Place" }
+        - { key: status, label: "Status" }
+      rows:
+        - cells: { host: "Ontario", date: "Sun., Jan. 3, 2027", hours: "12 to 2:30 p.m.", place: "Queen's Park, Toronto", status: "Confirmed 2027" }
+          src: 1
+          quote: "welcome guests on January 3 from 12 p.m. to 2:30 p.m."
+        - cells: { host: "Newfoundland and Labrador", date: "Fri., Jan. 1, 2027", hours: "2:30 to 4:30 p.m.", place: "50 Military Road, St. John's", status: "Confirmed 2027" }
+          src: 2
+          quote: "January 1, 2027 @ 2:30 pm - 4:30 pm"
+        - cells: { host: "Saskatchewan", date: "Fri., Jan. 1, 2027", hours: "1 to 4 p.m.", place: "Government House, Regina", status: "Reported" }
+          src: 3
+          quote: "Lieutenant Governor's New Year's Day Levee on Friday, Jan. 1 from 1 to 4 p.m."
+        - cells: { host: "Alberta", date: "Thu., Jan. 1, 2026", hours: "1 to 2:30 p.m.", place: "Government House, Edmonton", status: "Last year only" }
+          src: 4
+          quote: "Thursday, January 1, 2026 from 1:00 to 2:30 pm at Government House"
+        - cells: { host: "Nova Scotia", date: "Thu., Jan. 1, 2026", hours: "11 a.m. to 12:30 p.m.", place: "1451 Barrington St., Halifax", status: "Last year only" }
+          src: 5
+          quote: "Doors will be open from 11 a.m. to 12:30 p.m."
+        - cells: { host: "British Columbia", date: "Thu., Jan. 1, 2026", hours: "No levee", place: "Government House, Victoria", status: "Last year only" }
+          src: 7
+          quote: "On January 1, 2026, there will be no Levée at Government House in Victoria."
+        - cells: { host: "Yukon", date: "Sat., Jan. 3, 2026", hours: "No time given", place: "Whitehorse", status: "Last year only" }
+          src: 9
+          quote: "The Commissioner's New Year's Levee was held on January 3, 2026, in Whitehorse."
+      unconfirmed:
+        - { label: "New Brunswick", why: "2027 levee not announced" }
+        - { label: "Prince Edward Island", why: "Lieutenant Governor's 2027 levee not announced" }
+        - { label: "Quebec", why: "Not found" }
+        - { label: "Manitoba", why: "Not found" }
+        - { label: "Northwest Territories", why: "Not found" }
+        - { label: "Nunavut", why: "Not found" }
+        - { label: "Governor General", why: "Not found" }
+---
+
+The Lieutenant Governor of Ontario will welcome guests to the New Year's Levee on Sunday, Jan. 3, 2027, from 12 p.m. to 2:30 p.m., the Office of the Lieutenant Governor of Ontario said on Dec. 7, 2026. Newfoundland and Labrador's levee is on Friday, Jan. 1, 2027, per Government House. The table lists every province, territory and the Governor General, and the free printable keeps the confirmed ones on one sheet.
+
+Ontario's office says levees "bring communities together with lieutenant governors, mayors and other officials," and calls the levee "one of the oldest continuously observed public traditions in Canada." For New Year's Day itself, see [what is open in Canada on Jan. 1, 2027](/news/whats-open-new-years-day-2027-canada-by-province/) and [when New Year's Day falls](/when-is/new-years-day/).
+
+## New Year's levee 2027 by province and territory
+
+Only Ontario and Newfoundland and Labrador have official 2027 pages. Saskatchewan's is reported by one newsroom, and the rest show last year's levee or nothing. Where a row gives 2026, that is last year's levee, not a 2027 date.
+
+| Host | Date | Hours | Place | Status |
+|---|---|---|---|---|
+| [Ontario](https://lgontario.ca/en/the-lieutenant-governors-new-years-levee-a-tradition-of-welcome/) | Sun., Jan. 3, 2027 | 12 p.m. to 2:30 p.m. | Queen's Park, Toronto (111 Wellesley St. W) | Confirmed 2027 |
+| [Newfoundland and Labrador](https://www.govhouse.nl.ca/event/the-annual-new-years-day-levee/) | Fri., Jan. 1, 2027 | 2:30 p.m. to 4:30 p.m. | Government House, 50 Military Road, St. John's | Confirmed 2027 |
+| [Saskatchewan](https://www.gx94radio.com/2026/12/13/lt-gov-mcintyre-to-greet-guests-in-inner-sanctum-of-government-house-on-new-years-day/) | Fri., Jan. 1, 2027 | 1 p.m. to 4 p.m. | Government House, 4607 Dewdney Ave., Regina | Reported |
+| [Alberta](https://lieutenantgovernor.ab.ca/news/new-year-s-day-levee-2026/) | 2027 not announced; last year Thu., Jan. 1, 2026 | Last year 1:00 to 2:30 p.m. | Government House, 12845 102 Avenue, Edmonton | Last year only |
+| [Nova Scotia](https://news.novascotia.ca/en/2025/12/19/nova-scotians-invited-attend-2026-new-years-day-levee) | 2027 not announced; last year Thu., Jan. 1, 2026 | Last year 11 a.m. to 12:30 p.m. | Government House, 1451 Barrington St., Halifax | Last year only |
+| [New Brunswick](https://www.gnb.ca/fr/nouvelles/n-b.2025.12.reception-de-la-lieutenante-gouverneure-pour-accueillir-la-nouvelle-annee-12-2025.html) | 2027 not announced; last year Jan. 1, 2026 | Last year 1 p.m. to 3 p.m. | Government House, Fredericton | Last year only |
+| [British Columbia](https://ltgov.bc.ca/?p=64541) | 2027 not announced; none on Jan. 1, 2026 | No levee last year | Government House, Victoria | Last year only |
+| [Prince Edward Island](https://www.charlottetown.ca/levee) | Lieutenant Governor's 2027 levee not announced; the city held one on Thu., Jan. 1, 2026 | No times given | City Hall, Charlottetown | Last year only |
+| [Yukon](https://commissionerofyukon.ca/events) | 2027 not announced; last year Sat., Jan. 3, 2026 | No time given | Whitehorse | Last year only |
+| Quebec | Not yet announced | Not yet announced | Not yet announced | Not announced |
+| Manitoba | Not yet announced | Not yet announced | Not yet announced | Not announced |
+| Northwest Territories | Not yet announced | Not yet announced | Not yet announced | Not announced |
+| Nunavut | Not yet announced | Not yet announced | Not yet announced | Not announced |
+| Governor General (Rideau Hall) | Not yet announced | Not yet announced | Not yet announced | Not announced |
+
+The Prince Edward Island row is the City of Charlottetown's levee, held at City Hall, not the Lieutenant Governor's. For Quebec, Manitoba, the Northwest Territories, Nunavut and the Governor General, no 2027 levee notice was found on Dec. 14, 2026; the Governor General's New Year's message of Dec. 31, 2025, mentions no levee.
+
+## When is the Ontario levee at Queen's Park?
+
+The Office of the Lieutenant Governor of Ontario says the Lieutenant Governor will "welcome guests on January 3 from 12 p.m. to 2:30 p.m." in the Lieutenant Governor's suite at Queen's Park, at 111 Wellesley St. W in Toronto. Jan. 3, 2027, is a Sunday. Admission is free. The office adds that levees bring communities together with lieutenant governors, mayors and other officials.
+
+## When is the New Year's Day levee in St. John's?
+
+Government House Newfoundland and Labrador lists the Annual New Year's Day Levee for January 1, 2027, from 2:30 p.m. to 4:30 p.m. at 50 Military Road, St. John's. The cost is free, and the page says the levee "will return on New Year's Day 2027."
+
+## Is there a Saskatchewan levee on Jan. 1, 2027?
+
+GX94 Radio and SaskToday reported on Dec. 13, 2026, that Saskatchewan's Lieutenant Governor will hold a New Year's Day levee on Friday, Jan. 1, from 1 to 4 p.m. in Government House at 4607 Dewdney Ave. in Regina, free of charge. It is labeled reported because one newsroom carries it. That matches the official 2026 levee, held on Thursday, Jan. 1, 2026, from 1:00 to 4:00 p.m. at the same address, per the Lieutenant Governor of Saskatchewan.
+
+## What did the other provinces do last year?
+
+Last year's details are not 2027 dates. Alberta's levee ran from 1:00 to 2:30 p.m. on Thursday, Jan. 1, 2026, at Government House in Edmonton, free and open to the public. Nova Scotia opened the doors at 1451 Barrington St. from 11 a.m. to 12:30 p.m. on Jan. 1, 2026; admission was free and attendees did not need an invitation. New Brunswick's Lieutenant Governor held a reception at Government House in Fredericton from 1 p.m. to 3 p.m. on Jan. 1, 2026, with music and light refreshments. British Columbia said there would be no levee at Government House in Victoria on Jan. 1, 2026. Yukon's Commissioner held the levee on Jan. 3, 2026, in Whitehorse; the events page gives no time or venue.
+
+Check each office's page before you go: hours change from year to year, and several 2027 notices are still to come. Print the one-page list for the fridge, then add the provincial offices' notices as they appear.
