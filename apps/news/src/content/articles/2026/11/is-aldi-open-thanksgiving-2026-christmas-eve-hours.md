@@ -3,7 +3,7 @@ title: "Is Aldi Open on Thanksgiving 2026? Closed Thu., Nov. 26"
 description: "Aldi stores are closed Thanksgiving, Thu., Nov. 26, 2026, per FOX 4 and Yahoo Shopping. Holidays to New Year's Day, the under-$39 meal and a printable."
 type: news
 publishedAt: "2026-11-20T15:33:00-05:00"
-updatedAt: "2026-11-25T15:01:00-05:00"
+updatedAt: "2026-12-14T03:22:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["is aldi open on thanksgiving 2026", "aldi thanksgiving hours 2026", "aldi christmas eve hours", "aldi holiday hours 2026"]
@@ -86,7 +86,7 @@ sources:
     url: "https://www.fox4news.com/news/thanksgiving-day-store-hours-2026-which-dfw-grocery-stores-retailers-open"
     publisher: "FOX 4 Dallas-Fort Worth (KDFW)"
     date: "2026-11-19"
-  - title: "Thanksgiving store hours for 2026: When do Kroger, Meijer, Aldi, CVS, Bass Pro Shops and more stores open for holiday shopping?"
+  - title: "Thanksgiving store hours 2026: What time do Kroger, Aldi, CVS, Bass Pro Shops and more stores open today?"
     url: "https://shopping.yahoo.com/deals/breaking-news/article/thanksgiving-store-hours-for-2026-when-do-kroger-meijer-aldi-cvs-bass-pro-shops-and-more-stores-open-for-holiday-shopping-181334553.html"
     publisher: "Yahoo Shopping"
     date: "2026-11-18"
@@ -101,12 +101,12 @@ sources:
   - title: "Thanksgiving Press Release"
     url: "https://corporate.aldi.us/newsroom/news/thanksgiving-press-release"
     publisher: "ALDI"
-    date: "2026-11-25"
+    date: "2025-10-15"
   - title: "New Year's grocery store hours: What's open, closed"
     url: "https://www.fox35orlando.com/news/new-years-grocery-store-hours-whats-open-closed"
     publisher: "FOX 35 Orlando"
     date: "2025-12-31"
-  - title: "Host Thanksgiving for 10 for Under $39 | ALDI US"
+  - title: "Thanksgiving for 10 under $39 | ALDI US"
     url: "https://www.aldi.us/store/aldi/pages/thanksgiving-meal"
     publisher: "ALDI"
     date: "2026-11-25"
