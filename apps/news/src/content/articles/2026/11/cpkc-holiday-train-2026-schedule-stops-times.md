@@ -3,7 +3,7 @@ title: "CPKC Holiday Train 2026 Schedule: 182 Stops, Nov. 19 to Dec. 20"
 description: "The Canadian Pacific Kansas City (CPKC) Holiday Train 2026 runs Nov. 19 to Dec. 20 with 182 free stops. Every stop, date, local show time."
 type: news
 publishedAt: "2026-11-06T13:55:00-05:00"
-updatedAt: "2026-11-19T01:44:00-05:00"
+updatedAt: "2026-12-14T09:25:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["cpkc holiday train 2026 schedule", "holiday train 2026", "canadian pacific holiday train 2026", "holiday train schedule", "cpkc holiday train stops"]
@@ -63,7 +63,7 @@ summary:
   - "This story lists every community, date and local show time by state and province, with a printable of 22 big-city stops."
 faq:
   - q: "When does the CPKC Holiday Train start in 2026?"
-    a: "The U.S. train's first show is today, Thursday, Nov. 19, 2026, at Montreal West, Quebec, at 7:00 p.m. Eastern Time (ET). The Canada train's first show is Saturday, Nov. 21, at Jackman, Maine, at 7:45 p.m. ET, according to CPKC's route schedules."
+    a: "The U.S. train's first show was Thursday, Nov. 19, 2026, at Montreal West, Quebec, at 7:00 p.m. Eastern Time (ET). The Canada train's first show was Saturday, Nov. 21, at Jackman, Maine, at 7:45 p.m. ET, according to CPKC's route schedules."
   - q: "Is the CPKC Holiday Train free?"
     a: "Yes. CPKC says every Holiday Train event is free and warns that any source charging for tickets is fraudulent. It asks visitors to bring a cash donation or a non-perishable food item, and says every donation stays in the community where it is given."
   - q: "When is the CPKC Holiday Train in Calgary and Winnipeg in 2026?"
@@ -113,13 +113,13 @@ downloads:
 draft: false
 ---
 
-**The Canadian Pacific Kansas City (CPKC) Holiday Train 2026 tour runs from Nov. 19 to Dec. 20 and makes 182 stops across the United States and Canada, CPKC says, with a free trackside concert at each one.** CPKC runs two decorated trains at the same time: the U.S. Holiday Train, which starts in Montreal West, Quebec, today, Thursday, Nov. 19, and ends in Weyburn, Saskatchewan, on Sunday, Dec. 20; and the Canada Holiday Train, which starts in Jackman, Maine, on Saturday, Nov. 21, and ends in Port Coquitlam, British Columbia, on Sunday, Dec. 20. The tables below list every community, date and local show time from CPKC's two route schedules, read Nov. 6.
+**The Canadian Pacific Kansas City (CPKC) Holiday Train 2026 tour runs from Nov. 19 to Dec. 20 and makes 182 stops across the United States and Canada, CPKC says, with a free trackside concert at each one.** CPKC runs two decorated trains at the same time: the U.S. Holiday Train, which started in Montreal West, Quebec, on Thursday, Nov. 19, and ends in Weyburn, Saskatchewan, on Sunday, Dec. 20; and the Canada Holiday Train, which started in Jackman, Maine, on Saturday, Nov. 21, and ends in Port Coquitlam, British Columbia, on Sunday, Dec. 20. The tables below list every community, date and local show time from CPKC's two route schedules, read Nov. 6.
 
 CPKC lists the show times in local time without a time zone, so this story labels each stop with its zone: Eastern Time (ET), Central Time (CT), Mountain Time (MT) or Pacific Time (PT). Saskatchewan keeps Central Standard Time all year and does not move its clocks, so in December its times match Central Time (CT).
 
 ## How CPKC runs two Holiday Trains in 2026
 
-CPKC says the Holiday Train is in its 28th year and calls it "a celebration of generosity, community and the power of coming together to help neighbours in need." The company's Oct. 13 announcement says the 2026 tour kicks off Nov. 19 in Montreal, today, "beginning a 32-day journey with 182 stops." Progressive Railroading reported 10 new stops this year in Texas, Louisiana, Mississippi and Missouri.
+CPKC says the Holiday Train is in its 28th year and calls it "a celebration of generosity, community and the power of coming together to help neighbours in need." The company's Oct. 13 announcement says the 2026 tour kicks off Nov. 19 in Montreal, "beginning a 32-day journey with 182 stops." Progressive Railroading reported 10 new stops this year in Texas, Louisiana, Mississippi and Missouri.
 
 The names can mislead: the train CPKC calls the Canada Holiday Train actually begins in Maine, then crosses into Quebec and New York before running west across Ontario and the Prairie provinces to the British Columbia coast. The U.S. Holiday Train begins in Quebec, drops through Ontario into the U.S. South, then turns north through Wisconsin and Minnesota to finish in Saskatchewan. CPKC gives the tour total as 182 stops; the two route schedules counted here on Nov. 6 list 184 trackside events.
 
@@ -353,7 +353,7 @@ Minnesota has 25 stops from Dec. 11 to Dec. 18, with Allen Stone through Dec. 14
 | Wed., Dec. 16 | 6:00 to 6:30 p.m. CT | Buffalo | 5 Street Northeast | Shawnee Kish and Jamie Fine |
 | Wed., Dec. 16 | 7:30 to 8:00 p.m. CT | Annandale | Downtown Park - Harrison Street | Shawnee Kish and Jamie Fine |
 | Wed., Dec. 16 | 9:00 to 9:30 p.m. CT | Kimball | Willow Creek Park - 230 Main Street South | Shawnee Kish and Jamie Fine |
-| Thu., Dec. 17 | 10:15 to 10:45 a.m. CT | Glenwood | 20 15 Street Northeast | Shawnee Kish and Jaime Fine |
+| Thu., Dec. 17 | 10:15 to 10:45 a.m. CT | Glenwood | 20 15 Street Northeast | Shawnee Kish and Jamie Fine |
 | Thu., Dec. 17 | 11:45 a.m. to 12:15 p.m. CT | Alexandria | 8 Avenue & Nokomis | Shawnee Kish and Jamie Fine |
 | Thu., Dec. 17 | 2:45 to 3:15 p.m. CT | Detroit Lakes | Holmes Street Railroad Crossing near Holmes Community Center - 826 Summit | Shawnee Kish and Jamie Fine |
 | Thu., Dec. 17 | 4:20 to 4:50 p.m. CT | Mahnomen | US 59 & East Washington Avenue | Shawnee Kish and Jamie Fine |
@@ -368,7 +368,7 @@ Six North Dakota stops run on Dec. 18 and Dec. 19 with Shawnee Kish and Jamie Fi
 | Date | Local time | Community | Where to stand | Performers |
 |---|---|---|---|---|
 | Fri., Dec. 18 | 6:45 to 7:15 p.m. CT | Hankinson | 122 1 Street | Shawnee Kish and Jamie Fine |
-| Fri., Dec. 18 | 9:15 to 9:45 p.m. CT | Enderlin | 101 Harvest Lane | Shawnee Kish and Jaime Fine |
+| Fri., Dec. 18 | 9:15 to 9:45 p.m. CT | Enderlin | 101 Harvest Lane | Shawnee Kish and Jamie Fine |
 | Sat., Dec. 19 | 1:45 to 2:15 p.m. CT | Carrington | 601 6 Avenue Northeast | Shawnee Kish and Jamie Fine |
 | Sat., Dec. 19 | 4:00 to 4:30 p.m. CT | Harvey | 600 Lincoln Avenue | Shawnee Kish and Jamie Fine |
 | Sat., Dec. 19 | 6:45 to 7:15 p.m. CT | Minot | 10 Main Street North | Shawnee Kish and Jamie Fine |
