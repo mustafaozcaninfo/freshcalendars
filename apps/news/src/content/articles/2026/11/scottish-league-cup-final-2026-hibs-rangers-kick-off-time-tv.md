@@ -91,7 +91,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [carabao-cup-quarter-finals-2026-27-fixtures-kickoff-times-tv, fa-cup-third-round-2027-date-draw-fixtures, copa-libertadores-final-2026-palmeiras-estudiantes-time-montevideo]
+related: [carabao-cup-quarter-finals-2026-27-fixtures-kickoff-times-tv, fa-cup-third-round-2027-date-draw-fixtures, old-firm-derby-january-3-2027-rangers-celtic-kick-off-time-sky]
 downloads:
   - group: "Scottish League Cup Final 2026 Watch Card printables"
     title: "Scottish League Cup Final 2026 Watch Card, Dec. 13"
