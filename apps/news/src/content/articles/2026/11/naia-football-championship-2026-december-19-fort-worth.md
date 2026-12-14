@@ -1,9 +1,9 @@
 ---
-title: "NAIA Football Championship 2026: Dec. 19 in Fort Worth, Final 8 Set"
-description: "The National Association of Intercollegiate Athletics (NAIA) title game is Sat., Dec. 19 in Fort Worth. Semifinals Dec. 12, sites, 2025 kickoff time."
+title: "NAIA Football Championship 2026: Montana Tech vs. Indiana Wesleyan"
+description: "Montana Tech plays Indiana Wesleyan Dec. 19, noon CT, in Fort Worth for the National Association of Intercollegiate Athletics (NAIA) title. TV, scores."
 type: news
 publishedAt: "2026-11-30T16:42:00-05:00"
-updatedAt: "2026-12-10T16:51:00-05:00"
+updatedAt: "2026-12-14T15:50:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["naia football championship 2026", "naia football playoffs 2026 bracket", "naia national championship game 2026 time", "naia quarterfinals 2026"]
@@ -16,23 +16,21 @@ assets:
     kit: watch-guide
     slug: naia-football-championship-2026-watch-guide
     group: naia-football-championship-2026
-    title: "NAIA Football Championship 2026 Watch Guide: Dec. 5 to Dec. 19"
-    subtitle: "Quarterfinals, semifinals and the national final in Fort Worth"
-    note: "Source: NAIA (naia.org), 2026 football championship page, July 8, 2026 announcement and Nov. 28, 2026 quarterfinal release. Kickoff times not announced are marked to be announced."
-    description: "A watch guide for the 2026 NAIA football playoffs: the Dec. 5 quarterfinals, the Dec. 12 semifinals and the Dec. 19 national final in Fort Worth, with space for picks."
-    alt: "Printable NAIA football championship 2026 watch guide from the Dec. 5 quarterfinals to the Dec. 19 final in Fort Worth"
+    title: "NAIA Football Championship 2026 Watch Guide: Dec. 19 Final"
+    subtitle: "Montana Tech vs. Indiana Wesleyan in Fort Worth"
+    note: "Source: NAIA (naia.org), Dec. 13, 2026 title game release. Ticket prices for 2026 were not announced."
+    description: "A watch guide for the 2026 NAIA football national final: Montana Tech against Indiana Wesleyan on Dec. 19 in Fort Worth, with space for your score pick."
+    alt: "Printable NAIA football championship 2026 watch guide for the Dec. 19 final, Montana Tech against Indiana Wesleyan, in Fort Worth"
     data:
       events:
-        - { date: "2026-12-05", time: TBA, title: "Quarterfinals, four campus sites", detail: "Top four seeds host; pairings in the story", channel: "NAIA Network", airing: live, src: 3, quote: ["the Dec. 5 quarterfinals will also see No. 5 Marian (Ind.) at Montana Tech"] }
-        - { date: "2026-12-12", time: TBA, title: "Semifinals, campus sites", detail: "Pairings and sites not announced", channel: "NAIA Network", airing: live, src: 2, quote: ["Dec. 12"] }
-        - { date: "2026-12-19", time: TBA, title: "NAIA Football National Championship", detail: "Crowley ISD Multipurpose Stadium, Fort Worth, Texas", channel: "NAIA family of broadcast networks", airing: live, src: 1, quote: ["The 2026 NAIA Football National Championship Game is scheduled for Saturday, Dec. 19", "Crowley ISD Multipurpose Stadium in Fort Worth, Texas"] }
-      fill: { title: "My bracket", labels: ["Semifinal 1 winner", "Semifinal 2 winner", "National champion"] }
+        - { start: "2026-12-19T12:00-06:00", title: "NAIA Football National Championship: No. 4 Montana Tech vs. No. 7 Indiana Wesleyan", detail: "Crowley ISD Multipurpose Stadium, Fort Worth, Texas", channel: "NAIA Network (naianetwork.com)", stream: "YouTube (youtube.com/playnaia)", airing: live, src: 12, quote: ["Dec. 19", "Kickoff is slated for Noon CT"] }
+      fill: { title: "My score pick", labels: ["Montana Tech", "Indiana Wesleyan", "National champion"] }
       unconfirmed:
-        - { label: "2026 kickoff times", why: "The NAIA had not announced them as of Nov. 30, 2026" }
+        - { label: "2026 ticket prices", why: "The NAIA had not posted them on naia.org as of Dec. 14, 2026" }
 hero:
   src: ../../../../assets/news/naia-football-championship-2026-december-19-fort-worth/naia-football-championship-2026-december-19-fort-worth.webp
-  alt: "NAIA football championship 2026 quarterfinalist Benedictine on the field against Tabor in a 2013 game"
-  caption: "File photo, 2013: Tabor against Benedictine (Kan.), a 2026 NAIA football quarterfinalist."
+  alt: "NAIA football championship 2026 semifinalist Benedictine on the field against Tabor in a 2013 game"
+  caption: "File photo, 2013: Tabor against Benedictine (Kan.), a 2026 NAIA football semifinalist."
   credit: "Photo: Paulmcdonald / Wikimedia Commons, cropped, edited"
   license:
     name: "CC BY-SA 3.0"
@@ -41,19 +39,21 @@ hero:
     author: "Paulmcdonald"
     authorUrl: "https://commons.wikimedia.org/wiki/User:Paulmcdonald"
 summary:
-  - "The 2026 NAIA Football National Championship Game is Saturday, Dec. 19, at Crowley Independent School District (ISD) Multipurpose Stadium in Fort Worth, Texas. The kickoff time has not been announced."
-  - "Eight teams played in the quarterfinals on Saturday, Dec. 5, at the home sites of the top four seeds. The semifinals are Saturday, Dec. 12, at campus sites."
-  - "Defending champion Grand View (Iowa) is out, beaten by Lindsey Wilson (Ky.) in the second round."
-  - "Games stream live on the NAIA Network. Last year's final kicked off at 12:05 p.m. Central Time (CT), which was 1:05 p.m. ET."
+  - "No. 4 Montana Tech meets No. 7 Indiana Wesleyan in the 71st NAIA Football National Championship Game on Saturday, Dec. 19, 2026, at Crowley Independent School District (ISD) Multipurpose Stadium in Fort Worth, Texas. Kickoff is noon Central Time (CT), 1 p.m. ET."
+  - "Indiana Wesleyan beat No. 3 Benedictine (Kan.) 31-13 on Dec. 12 to reach its first NAIA national championship game. Montana Tech beat No. 9 Lindsey Wilson (Ky.) 38-22 at Butte, Mont."
+  - "The game airs live on the NAIA Network at naianetwork.com, with simulcast coverage on YouTube. Pregame starts at 10 a.m. CT."
+  - "Defending champion Grand View (Iowa) lost to Lindsey Wilson in the second round."
 faq:
   - q: "What time is the 2026 NAIA football championship game?"
-    a: "The NAIA has not announced the 2026 kickoff time. Last year's game began at 12:05 p.m. CT, 1:05 p.m. ET, per the NAIA's 2025 game-day page."
+    a: "Kickoff is slated for noon CT on Saturday, Dec. 19, which is 1 p.m. ET, 11 a.m. Mountain Time and 10 a.m. Pacific Time, per the NAIA. Pregame starts at 10 a.m. CT."
+  - q: "Who plays in the 2026 NAIA football championship game?"
+    a: "No. 4 Montana Tech and No. 7 Indiana Wesleyan, per the NAIA. Indiana Wesleyan is 13-1 and in its first national championship game."
   - q: "Where is the 2026 NAIA football championship game?"
     a: "At Crowley ISD Multipurpose Stadium in Fort Worth, Texas, for the second straight year, per the NAIA."
-  - q: "How do I watch the NAIA football playoffs?"
-    a: "The NAIA said all series games stream live on the NAIA Network at naianetwork.com. The championship game airs on the NAIA family of broadcast networks at naia.org/watch."
+  - q: "How do I watch the NAIA football championship game?"
+    a: "The NAIA said the game airs live on the NAIA Network at naianetwork.com, with simulcast coverage on YouTube at youtube.com/playnaia."
   - q: "How much are NAIA championship tickets in 2026?"
-    a: "The NAIA had not posted 2026 prices on naia.org as of Nov. 30. In 2025 an adult ticket was $32, an NAIA student $22 and a child $16.75, with parking at $11."
+    a: "The NAIA had not posted 2026 prices on naia.org as of Dec. 14. In 2025 an adult ticket was $32, an NAIA student $22 and a child $16.75, with parking at $11."
 sources:
   - title: "NAIA Football Championship Game Returns to Texas in 2026"
     url: "https://www.naia.org/news/football/championship-game/"
@@ -86,12 +86,28 @@ sources:
   - title: "2025 NAIA football championship tickets"
     url: "https://www.naia.org/sports/fball/2025-26/Releases/Tickets"
     publisher: "National Association of Intercollegiate Athletics (NAIA)"
+  - title: "Indiana Wesleyan Upsets College of Idaho, Joining Benedictine (Kan.), Montana Tech, Lindsey Wilson (Ky.) in Dec. 12 NAIA Football Championship Series Semifinals"
+    url: "https://www.naia.org/news/football/indiana-wesleyan-upsets-college-of-idaho-joining-benedictine-kan-montana-tech-lindsey-wilson-ky-in-dec-12-naia-football-championship-series-semifinals/"
+    publisher: "National Association of Intercollegiate Athletics (NAIA)"
+    date: "2026-12-06"
+  - title: "No. 7 Indiana Wesleyan Takes Down No. 3 Benedictine, 31-13, to Reach First NAIA National Championship Game"
+    url: "https://www.naia.org/news/football/no-7-indiana-wesleyan-takes-down-no-3-benedictine-31-13-to-reach-first-naia-national-championship-game/"
+    publisher: "National Association of Intercollegiate Athletics (NAIA)"
+    date: "2026-12-12"
+  - title: "Wilson's 339 total yards, three scores power No. 4 Montana Tech over No. 9 Lindsey Wilson (Ky.)"
+    url: "https://www.naia.org/news/football/wilsons-339-total-yards-three-scores-power-no-4-montana-tech-over-no-9-lindsey-wilson-ky/"
+    publisher: "National Association of Intercollegiate Athletics (NAIA)"
+    date: "2026-12-12"
+  - title: "No. 4 Montana Tech, No. 7 Indiana Wesleyan to Meet Saturday in 71st NAIA Football Championship Game"
+    url: "https://www.naia.org/news/football/no-4-montana-tech-no-7-indiana-wesleyan-to-meet-saturday-in-71st-naia-football-championship-game/"
+    publisher: "National Association of Intercollegiate Athletics (NAIA)"
+    date: "2026-12-13"
 downloads:
   - group: "NAIA Football Championship 2026 Watch Guide printables"
-    title: "NAIA Football Championship 2026 Watch Guide: Dec. 5 to Dec. 19"
-    description: "A watch guide for the 2026 NAIA football playoffs: the Dec. 5 quarterfinals, the Dec. 12 semifinals and the Dec. 19 national final in Fort Worth, with space for picks."
+    title: "NAIA Football Championship 2026 Watch Guide: Dec. 19 Final"
+    description: "A watch guide for the 2026 NAIA football national final: Montana Tech against Indiana Wesleyan on Dec. 19 in Fort Worth, with space for your score pick."
     preview: ../../../../assets/news/naia-football-championship-2026/naia-football-championship-2026-watch-guide.png
-    alt: "Printable NAIA football championship 2026 watch guide from the Dec. 5 quarterfinals to the Dec. 19 final in Fort Worth"
+    alt: "Printable NAIA football championship 2026 watch guide for the Dec. 19 final, Montana Tech against Indiana Wesleyan, in Fort Worth"
     pdf: "/news/downloads/naia-football-championship-2026/naia-football-championship-2026-watch-guide.pdf"
     png: "/news/downloads/naia-football-championship-2026/naia-football-championship-2026-watch-guide.png"
     pages: 1
@@ -104,32 +120,44 @@ related: [fcs-playoffs-2026-bracket-schedule-dates-championship-nashville, colle
 draft: false
 ---
 
-**The 2026 NAIA Football National Championship Game is Saturday, Dec. 19, at Crowley Independent School District (ISD) Multipurpose Stadium in Fort Worth, Texas, according to the National Association of Intercollegiate Athletics (NAIA); the kickoff time has not been announced.** The quarterfinals were played Saturday, Dec. 5, and the semifinals are Saturday, Dec. 12, at campus sites.
+**No. 4 Montana Tech and No. 7 Indiana Wesleyan meet in the 71st NAIA Football National Championship Game on Saturday, Dec. 19, 2026, at Crowley Independent School District (ISD) Multipurpose Stadium in Fort Worth, Texas, according to the National Association of Intercollegiate Athletics (NAIA); kickoff is slated for noon Central Time (CT).** That is 1 p.m. Eastern Time (ET), 11 a.m. Mountain Time and 10 a.m. Pacific Time. Pregame starts at 10 a.m. CT.
 
-## NAIA football playoffs 2026 schedule: what is left
+## NAIA football championship game 2026: time, site and TV
 
-| Round | Date | Where | Time |
-|---|---|---|---|
-| Quarterfinals (4 games) | Sat., Dec. 5 (played) | Home sites of the top four seeds | Not announced |
-| Semifinals (2 games) | Sat., Dec. 12 | Campus sites; pairings and sites not announced | Not announced |
-| National Championship Game | Sat., Dec. 19 | Crowley ISD Multipurpose Stadium, Fort Worth, Texas | Not announced |
+| Item | Detail |
+|---|---|
+| Date | Sat., Dec. 19, 2026 |
+| Matchup | No. 4 Montana Tech vs. No. 7 Indiana Wesleyan |
+| Kickoff | Noon CT (1 p.m. ET, 11 a.m. MT, 10 a.m. PT) |
+| Pregame | 10 a.m. CT |
+| Site | Crowley ISD Multipurpose Stadium, Fort Worth, Texas |
+| Watch | NAIA Network at naianetwork.com; simulcast on YouTube at youtube.com/playnaia |
 
-The NAIA's championship page lists the campus-site rounds as Nov. 21, Nov. 28, Dec. 5 and Dec. 12, with the final on Dec. 19. Weekdays are computed from the calendar.
+The NAIA's Dec. 13 release said the game "will air live on the NAIA Network at www.naianetwork.com" with "simulcast coverage on YouTube at www.youtube.com/playnaia." The ET, Mountain and Pacific times are our conversion of the NAIA's noon CT.
 
-## NAIA quarterfinals 2026: matchups and sites
+## NAIA semifinals 2026: how the final was set
 
-The NAIA released the pairings on Nov. 28 after the second round. The higher seed hosted each game.
+Both semifinals were played Saturday, Dec. 12, at the home sites of the higher seeds.
 
-| Game | Site | Time |
+| Game | Site | Score |
 |---|---|---|
-| No. 7 Indiana Wesleyan at No. 1 College of Idaho | Caldwell, Idaho | Not announced |
-| No. 9 Lindsey Wilson (Ky.) at No. 2 St. Thomas (Fla.) | Miami Gardens, Fla. | Not announced |
-| No. 6 Morningside (Iowa) at No. 3 Benedictine (Kan.) | Atchison, Kan. | Not announced |
-| No. 5 Marian (Ind.) at No. 4 Montana Tech | Butte, Mont. | Not announced |
+| No. 7 Indiana Wesleyan at No. 3 Benedictine (Kan.) | Atchison, Kan. | Indiana Wesleyan 31, Benedictine 13 |
+| No. 9 Lindsey Wilson (Ky.) at No. 4 Montana Tech | Alumni Coliseum, Butte, Mont. | Montana Tech 38, Lindsey Wilson 22 |
 
-The NAIA's release said that "along with the top four seeds, the Dec. 5 quarterfinals will also see No. 5 Marian (Ind.) at Montana Tech." The semifinal pairings depend on these results, so none are listed here.
+Indiana Wesleyan, 13-1, reaches its first NAIA national championship game, per the NAIA's Dec. 12 recap.
 
-## NAIA playoff results so far: first and second rounds
+## NAIA quarterfinals 2026: results
+
+The quarterfinals were played Saturday, Dec. 5, per the NAIA's Dec. 6 recap. The pairings had come out on Nov. 28.
+
+| Game | Site | Result |
+|---|---|---|
+| No. 7 Indiana Wesleyan at No. 1 College of Idaho | Caldwell, Idaho | Indiana Wesleyan 58, College of Idaho 14 |
+| No. 9 Lindsey Wilson (Ky.) at No. 2 St. Thomas (Fla.) | Miami Gardens, Fla. | Lindsey Wilson 41, St. Thomas 29 |
+| No. 6 Morningside (Iowa) at No. 3 Benedictine (Kan.) | Atchison, Kan. | Benedictine 28, Morningside 18 |
+| No. 5 Marian (Ind.) at No. 4 Montana Tech | Butte, Mont. | Montana Tech 31, Marian 6 |
+
+## NAIA playoff results: first and second rounds
 
 | Round | Date | Result |
 |---|---|---|
@@ -146,15 +174,11 @@ The NAIA's release said that "along with the top four seeds, the Dec. 5 quarterf
 | Second round | Nov. 28 | Indiana Wesleyan won over Campbellsville |
 | Second round | Nov. 28 | Lindsey Wilson (Ky.) won over Grand View (Iowa) |
 
-Scores for the last four second-round games are not in the sources used here, so they are listed as wins. Grand View won the 2025 title, which means the defending champion is out.
+Scores for the last four second-round games are not in the sources used here, so they are listed as wins. Grand View won the 2025 title, so the defending champion was out after the second round.
 
-## What time is the NAIA national championship game?
+## Where to watch the NAIA football championship
 
-The 2026 kickoff time is not yet announced. The NAIA's game-day page for last year's final said "Kickoff at 12:05 p.m." That was in 2025, in Fort Worth, which is on Central Time (CT); it equals 1:05 p.m. Eastern Time (ET). Treat it as last year's time only. The NAIA's July 8, 2026 announcement said the game "will air on the NAIA family of broadcast networks at www.naia.org/watch."
-
-## Where to watch the NAIA football playoffs
-
-The NAIA said in its Nov. 25 notebook: "All games stream live on the NAIA Network at naianetwork.com." That covers the series games, and the final is on the NAIA's broadcast networks (see above).
+The game airs live on the NAIA Network at naianetwork.com, with simulcast coverage on YouTube, per the NAIA's Dec. 13 release. The NAIA's July 8, 2026 announcement also listed the NAIA family of broadcast networks at naia.org/watch.
 
 ## Who won the 2025 NAIA football championship?
 
@@ -162,8 +186,8 @@ Grand View (Iowa) beat Keiser (Fla.) 22-16 on Saturday, Dec. 20, 2025, at Crowle
 
 ## Tickets for the NAIA final
 
-The NAIA's championship page links to GoFan and lists no 2026 prices. In 2025, an adult ticket was $32, an NAIA student $22, a child $16.75 and parking $11, per the NAIA.
+The NAIA had not posted 2026 prices on naia.org as of Dec. 14, and its championship page links to GoFan. In 2025, an adult ticket was $32, an NAIA student $22, a child $16.75 and parking $11, per the NAIA.
 
 ## Printable NAIA football championship watch guide
 
-The one-page guide lists the quarterfinals, semifinals and final with the Dec. 19 site, marks every kickoff time as not announced, and leaves lines for your bracket. Keep it next to the [December 2026 printable calendar](/december-calendars.html) or a [printable weekly calendar](/printable-weekly-calendar.html). For the rest of the postseason, see the [Football Championship Subdivision (FCS) playoffs bracket and dates](/news/fcs-playoffs-2026-bracket-schedule-dates-championship-nashville/) and the [college football bowl schedule](/news/college-football-bowl-schedule-2026-27-dates-times-tv-cfp/). Times can change; check naia.org.
+The one-page guide lists the Dec. 19 matchup, noon CT kickoff in four time zones, site and channels, and leaves lines for your score pick. Keep it next to the [December 2026 printable calendar](/december-calendars.html) or a [printable weekly calendar](/printable-weekly-calendar.html). For the rest of the postseason, see the [Football Championship Subdivision (FCS) playoffs bracket and dates](/news/fcs-playoffs-2026-bracket-schedule-dates-championship-nashville/) and the [college football bowl schedule](/news/college-football-bowl-schedule-2026-27-dates-times-tv-cfp/). Times can change; check naia.org.

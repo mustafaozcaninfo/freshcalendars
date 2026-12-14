@@ -1959,7 +1959,7 @@
   },
   {
    "cat": "christian-planners",
-   "status": "open",
+   "status": "live",
    "allow_faith": true,
    "want": 40,
    "min_price": 10,
@@ -1979,12 +1979,15 @@
     "parent_id": 1,
     "subtitle": "Christian and faith planners compared by layout, page size, date range and the verses or sections each listing names.",
     "meta_title": "2027 Christian and Faith Planners"
-   }
+   },
+   "cid": 381,
+   "live": "2026-12-14",
+   "products": 21
   },
   {
    "cat": "bible-verse-daily-calendars",
    "cid": 358,
-   "status": "open",
+   "status": "live",
    "allow_faith": true,
    "want": 25,
    "min_price": 8,
@@ -1999,11 +2002,13 @@
    ],
    "note": "Queued Dec. 14, the owner's order after the shop's search report (six searches: faith planner, Christian planner, scripture). allow_faith lifts only the faith words of the off-limits filter. Writers: describe the product by its format (layout, page size, pages, date range, the translation or the number of verses the listing names); never a promise about faith, prayer, peace, growth or any other outcome, even when the listing makes one; a listing that can only be described by such a promise is rejected. Category 358 exists, hidden and empty (the cell of Dec. 12 was dropped at the filter): fill and enable it, no mkcat. Supply scan of Dec. 14: 23 pass.",
    "added": "2026-12-14",
-   "fallback": "page-a-day-calendars"
+   "fallback": "page-a-day-calendars",
+   "live": "2026-12-14",
+   "products": 20
   },
   {
    "cat": "portable-digital-calendars-with-battery",
-   "status": "open",
+   "status": "dropped: on Dec. 14 the pick kept 3 of 112 listings (77 already in the shop, 21 not this kind) and one of the 3 states no built-in battery; under the floor of 15. Category 382 stays hidden and empty; nothing imported",
    "want": 25,
    "min_price": 50,
    "per_brand": 3,
@@ -2022,12 +2027,13 @@
     "parent_id": 129,
     "subtitle": "Digital calendars with a built-in battery, compared by screen size, battery as listed, stand and subscription terms.",
     "meta_title": "Portable Digital Calendars with a Battery"
-   }
+   },
+   "cid": 382
   },
   {
    "cat": "leather-cover-planners",
    "cid": 311,
-   "status": "open",
+   "status": "live",
    "want": 30,
    "min_price": 20,
    "per_brand": 3,
@@ -2040,11 +2046,13 @@
     "leather planner 2027 zip organizer refillable"
    ],
    "note": "Queued Dec. 14 by the managing session (owner: attack in the families that sell). Supply scan of Dec. 14 (one query, four pages): 25 pass. Top-up of an existing category: no mkcat, no move. Stop at 60 live in the category. Title rule of 'What ChatGPT lands on': year first, format, two or three requirement words, brand last.",
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "live": "2026-12-14",
+   "products": 42
   },
   {
    "cat": "a4-daily-planners",
-   "status": "open",
+   "status": "dropped: on Dec. 14 the pick kept 16 of 135 (47 already in the shop) and 9 were A4 daily planners dated 2027 or undated after weekly diaries, 2026 editions and a five-year journal were taken out; under the floor of 15. Category 383 stays hidden and empty; nothing imported",
    "want": 30,
    "min_price": 15,
    "per_brand": 3,
@@ -2063,11 +2071,12 @@
     "parent_id": 1,
     "subtitle": "A4 daily planners for 2027 compared by page layout, time slots, pages and binding from each listing.",
     "meta_title": "2027 Daily Planners, A4"
-   }
+   },
+   "cid": 383
   },
   {
    "cat": "a4-undated-weekly-planners",
-   "status": "open",
+   "status": "dropped: on Dec. 14 the pick kept 13 of 121 with A4 or 8.5 x 11 in in the title (26 already in the shop) and 9 were weekly planners after daily planners and a 2025-2026 edition were taken out; under the floor of 15. Category 384 stays hidden and empty; nothing imported",
    "want": 30,
    "min_price": 12,
    "per_brand": 3,
@@ -2086,11 +2095,12 @@
     "parent_id": 31,
     "subtitle": "A4 undated weekly planners compared by weeks, page layout, paper weight and binding from each listing.",
     "meta_title": "Undated Weekly Planners, A4"
-   }
+   },
+   "cid": 384
   },
   {
    "cat": "a5-planner-inserts",
-   "status": "open",
+   "status": "live",
    "want": 30,
    "min_price": 8,
    "per_brand": 3,
@@ -2109,11 +2119,14 @@
     "parent_id": 37,
     "subtitle": "A5 six-ring planner inserts compared by layout, date range, sheets and paper weight from each listing.",
     "meta_title": "2027 Planner Inserts, A5 6-Ring"
-   }
+   },
+   "cid": 385,
+   "live": "2026-12-14",
+   "products": 22
   },
   {
    "cat": "personal-size-planner-inserts",
-   "status": "open",
+   "status": "dropped: on Dec. 14 the pick kept 14 of 113 (27 already in the shop, 7 under five bullets) and 11 were planner inserts after lined and graph paper were taken out; under the floor of 15. Category 386 stays hidden and empty; nothing imported",
    "want": 30,
    "min_price": 8,
    "per_brand": 3,
@@ -2132,12 +2145,13 @@
     "parent_id": 37,
     "subtitle": "Personal size planner inserts compared by layout, date range, sheets and paper weight from each listing.",
     "meta_title": "2027 Planner Inserts, Personal Size"
-   }
+   },
+   "cid": 386
   },
   {
    "cat": "academic-planners",
    "cid": 5,
-   "status": "open",
+   "status": "live",
    "want": 14,
    "min_price": 10,
    "per_brand": 3,
@@ -2150,12 +2164,14 @@
     "academic planner 2027-2028 a5 daily"
    ],
    "note": "Queued Dec. 14 by the managing session (owner: attack in the families that sell). Supply scan of Dec. 14 (one query, four pages): 25 pass. Top-up of an existing category: no mkcat, no move. Stop at 60 live in the category. Title rule of 'What ChatGPT lands on': year first, format, two or three requirement words, brand last.",
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "live": "2026-12-14",
+   "products": 50
   },
   {
    "cat": "five-year-monthly-planners",
    "cid": 276,
-   "status": "open",
+   "status": "live",
    "want": 18,
    "min_price": 8,
    "per_brand": 3,
@@ -2168,7 +2184,9 @@
     "five year monthly planner 2027-2031 pocket"
    ],
    "note": "Queued Dec. 14 by the managing session (owner: attack in the families that sell). Supply scan of Dec. 14 (one query, four pages): 25 pass. Top-up of an existing category: no mkcat, no move. Stop at 60 live in the category. Title rule of 'What ChatGPT lands on': year first, format, two or three requirement words, brand last.",
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "live": "2026-12-14",
+   "products": 57
   },
   {
    "cat": "pocket-planners",
