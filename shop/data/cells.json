@@ -1773,7 +1773,7 @@
   },
   {
    "cat": "thermal-label-printers",
-   "status": "open",
+   "status": "live",
    "test": "wave-5",
    "want": 40,
    "min_price": 80,
@@ -1792,11 +1792,15 @@
     "parent_id": 335,
     "subtitle": "4 x 6 thermal label printers compared by connection, print speed, resolution and label widths from each listing.",
     "meta_title": "Thermal Label Printers, 4 x 6"
-   }
+   },
+   "cid": 374,
+   "live": "2026-12-14",
+   "products": 23,
+   "note": "Dec. 14, 05:07 run: the pick kept 29 of 86; 6 taken out by hand (5 label packs, 1 printer of 3 in), 23 live, 0 rejected."
   },
   {
    "cat": "document-scanners-duplex",
-   "status": "open",
+   "status": "live",
    "test": "wave-5",
    "want": 40,
    "min_price": 80,
@@ -1815,11 +1819,15 @@
     "parent_id": 335,
     "subtitle": "Duplex document scanners compared by pages per minute, feeder capacity, connection and daily volume from each listing.",
     "meta_title": "Duplex Document Scanners"
-   }
+   },
+   "cid": 375,
+   "live": "2026-12-14",
+   "products": 21,
+   "note": "Dec. 14, 05:07 run: the pick kept 27 of 111; 3 taken out by hand (a laser multifunction, a card scanner, a photo scanner), 21 live, 3 rejected (a copy, no feeder, no pages per minute)."
   },
   {
    "cat": "smart-locks-no-subscription",
-   "status": "open",
+   "status": "dropped: on Dec. 14 the pick kept 10 of 115 listings, under the floor of 15 (51 do not state no subscription or no monthly fee, 33 have no number in the title, 13 off limits). Category 376 stays hidden and empty; nothing imported",
    "test": "wave-5",
    "want": 40,
    "min_price": 80,
@@ -1838,11 +1846,12 @@
     "parent_id": 335,
     "subtitle": "Smart locks with no subscription, compared by unlock methods, connection, battery and door fit from each listing.",
     "meta_title": "Keypad Smart Locks With No Subscription"
-   }
+   },
+   "cid": 376
   },
   {
    "cat": "15-inch-digital-photo-frames",
-   "status": "open",
+   "status": "live",
    "test": "wave-5",
    "want": 40,
    "min_price": 80,
@@ -1861,11 +1870,15 @@
     "parent_id": 335,
     "subtitle": "Digital photo frames of 15 inches and larger, compared by screen size, resolution, storage and subscription terms.",
     "meta_title": "Digital Photo Frames, 15 Inches and Larger"
-   }
+   },
+   "cid": 377,
+   "live": "2026-12-14",
+   "products": 36,
+   "note": "Dec. 14, 05:07 run: the pick kept 40 of 139 (27 already in the shop); 1 taken out by hand (a 10 in frame), 36 live, 3 rejected (2 copies, 1 with a 10.1 in size in its details)."
   },
   {
    "cat": "wifi-weather-stations",
-   "status": "open",
+   "status": "live",
    "test": "wave-5",
    "want": 40,
    "min_price": 80,
@@ -1884,7 +1897,11 @@
     "parent_id": 128,
     "subtitle": "Wi-Fi weather stations compared by sensors, display size, transmission range and power from each listing.",
     "meta_title": "Wi-Fi Weather Stations"
-   }
+   },
+   "cid": 378,
+   "live": "2026-12-14",
+   "products": 18,
+   "note": "Dec. 14, 05:07 run: the pick kept 26 of 100; 1 taken out by hand, 2 not imported by the platform, 18 live, 5 rejected (listings that say no Wi-Fi or describe none)."
   },
   {
    "cat": "wall-clocks-30-inch-and-larger",
