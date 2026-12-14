@@ -78,7 +78,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
-related: [how-the-grinch-stole-christmas-on-tv-2026-nbc-december-3, christmas-movies-on-tv-2026-schedule-by-channel, nbc-holiday-specials-2026-schedule-tree-lighting-december-2]
+related: [frosty-the-snowman-on-tv-2026-nbc-freeform-schedule, christmas-movies-on-tv-2026-schedule-by-channel, nbc-holiday-specials-2026-schedule-tree-lighting-december-2]
 downloads:
   - group: "Rudolph on NBC 2026 Watch Card printables"
     title: "Rudolph on NBC 2026 Watch Card, Dec. 4 and 17"
