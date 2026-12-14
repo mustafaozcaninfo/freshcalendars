@@ -80,7 +80,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/black-friday/"
     label: "When is Black Friday 2026?"
-related: [build-a-bear-black-friday-2026-deals-november-21-30, black-friday-2026-giveaways-first-customers-by-store, cyber-monday-2026-date-sale-start-times-by-store]
+related: [chuck-e-cheese-gift-card-deal-2026-1000-bonus-e-tickets-through-december-31, build-a-bear-black-friday-2026-deals-november-21-30, cyber-monday-2026-date-sale-start-times-by-store]
 downloads:
   - group: "Chuck E. Cheese Black Friday 2026 Dates and Holiday Hours printables"
     title: "Chuck E. Cheese Black Friday 2026 Dates and Holiday Hours"

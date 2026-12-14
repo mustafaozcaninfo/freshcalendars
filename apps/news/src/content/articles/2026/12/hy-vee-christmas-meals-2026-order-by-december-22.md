@@ -91,7 +91,7 @@ internalLinks:
     label: "When is Christmas?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [is-hy-vee-open-christmas-day-2026-christmas-eve-hours, publix-christmas-dinner-2026-holiday-meals-48-hours, safeway-christmas-dinner-2026-order-by-dates-holiday-meals]
+related: [is-hy-vee-open-christmas-day-2026-christmas-eve-hours, publix-christmas-dinner-2026-holiday-meals-48-hours, fresh-market-christmas-dinner-2026-order-by-december-21]
 downloads:
   - group: "Hy-Vee Christmas Meals 2026 printables"
     title: "Hy-Vee Christmas Meals 2026: Order and Pickup Dates"

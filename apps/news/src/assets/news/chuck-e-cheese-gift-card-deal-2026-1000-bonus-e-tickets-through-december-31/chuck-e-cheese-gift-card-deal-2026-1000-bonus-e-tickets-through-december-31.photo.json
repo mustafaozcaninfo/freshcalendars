@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:2d7b5d84-a077-41b2-97d3-a0aaa46b11fa",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Chuck-E-Cheese's ... Portage, MI (43070420532)",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=91215322",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Chuck-E-Cheese%27s_..._Portage%2C_MI_%2843070420532%29.jpg",
+  "width": 2592,
+  "height": 1944,
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "thumb": "https://api.openverse.org/v1/images/2d7b5d84-a077-41b2-97d3-a0aaa46b11fa/thumb/",
+  "author": "Kzoo Cowboy",
+  "authorUrl": "https://www.flickr.com/people/92871081@N03",
+  "ok": true,
+  "slug": "chuck-e-cheese-gift-card-deal-2026-1000-bonus-e-tickets-through-december-31",
+  "fetchedAt": "2026-12-14T19:45:17.215Z",
+  "original": "2592×1944",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: Kzoo Cowboy / wikimedia, cropped, edited",
+  "overlay": true
+}
