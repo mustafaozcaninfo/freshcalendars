@@ -108,7 +108,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [cpkc-holiday-train-2026-schedule-stops-times, zoo-lights-2026-dates-national-zoo-bronx-lincoln-park-la-denver-houston, christmas-parades-2026-us-cities-dates-times-routes]
+related: [cpkc-holiday-train-2026-schedule-stops-times, zoo-lights-2026-dates-national-zoo-bronx-lincoln-park-la-denver-houston, polar-express-on-tv-2026-amc-schedule]
 draft: false
 assets:
   overlay: true

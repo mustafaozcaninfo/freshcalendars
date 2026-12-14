@@ -120,7 +120,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
-related: [a-christmas-story-on-tv-2026-tbs-tnt-marathon-december-24, hallmark-countdown-to-christmas-2026-schedule-printable, home-alone-on-tv-2026-freeform-abc-schedule]
+related: [a-christmas-story-on-tv-2026-tbs-tnt-marathon-december-24, elf-on-tv-2026-amc-schedule, home-alone-on-tv-2026-freeform-abc-schedule]
 draft: false
 ---
 
