@@ -80,7 +80,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
-related: [christmas-movies-on-tv-2026-schedule-by-channel, home-alone-on-tv-2026-freeform-abc-schedule, a-christmas-story-on-tv-2026-tbs-tnt-marathon-december-24]
+related: [christmas-movies-on-tv-2026-schedule-by-channel, home-alone-on-tv-2026-freeform-abc-schedule, four-christmases-on-tv-2026-amc-schedule]
 downloads:
   - group: "Christmas Vacation on TV 2026 Schedule Printable printables"
     title: "Christmas Vacation on TV 2026 Schedule Printable: 15 AMC Airings"
