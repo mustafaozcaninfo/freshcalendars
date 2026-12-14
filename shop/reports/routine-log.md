@@ -520,3 +520,30 @@ Read: 22 digital calendar guides take 1.86 ChatGPT sessions a guide in seven sam
 ## 2026-12-14 routine 2 (products, 13:07 UTC run)
 
 - Pace half, no cells taken. `"pace"` in `shop/data/cells.json` reads `half` (weekly review of Dec. 14, gate red), so this run stopped after reading it: no cell opened, no product moved, picked, written, rejected or published, and the shop API was not called. 17 cells stay open, first `acrylic-wall-calendars`; the day stands at 154 of the half-pace target of 200. Next run (21:07 UTC): the open wave 6 cells in order, no candidates scan; the NGTeco 15.6 in retry (B0H4FZK98S) is still owed.
+
+## 2026-12-14 20:00 UTC, managing session: pace full, 11 Grow cells first (owner's order)
+
+- The owner read the weekly review and ordered an attack. `"pace"` set to `full` in `cells.json`.
+- Supply scan of 28 planner and digital calendar candidates (`supply_scan.py`, one query, four pages): the supply is thin, not used up. Queued at the front, in this order: `portable-digital-calendars-with-battery` (new, parent 129, 15 pass), `leather-cover-planners` (top-up, 25), `a4-daily-planners` (new, 20), `a4-undated-weekly-planners` (new under 31, 23), `a5-planner-inserts` and `personal-size-planner-inserts` (new under 37, 23 and 25), top-ups of `academic-planners` (25), `five-year-monthly-planners` (25), `pocket-planners` (21), `disc-bound-planners` (19), `undated-daily-planners` (19). Not queued: zipper, large print, vertical weekly, two-column appointment books, 11 x 17 monthly, undated monthly (7 to 15 pass, most results already in the shop), budget planners and meal pads (purpose cells), yearly wall planners (paper calendar, waits for Dec. 21), digital calendars with a stand (7), e-ink calendars (0).
+- Test cells of waves 5 and 6: four a day at most until Dec. 21 (ROUTINES.md, "Pace").
+- **Next products run first (21:07):** the first four cells above. The note of Dec. 13 on the NGTeco 15.6 in still stands if not done.
+
+## 2026-12-14 20:40 UTC, managing session: the platform's recommendations (owner's order)
+
+- Read `GET recommendations` (9 items). Done: homepage row 192, hidden product 4471 swapped for 4812 (most clicked live advent product not in the row; `store/warnings` now empty); top text for parent 335 (paragraph and table of 10 child categories) and the table of 365 rewritten with its 7 live children; cache cleared.
+- Declined: "12 month wall calendar" category (3 searches; every wall calendar is 12 months, the category would copy `wall-calendars`); "2027 faith planners" (1 search; the off-limits filter drops them, cell 358; the owner decides on an exception); Walmart and AliExpress (Amazon US only).
+- Only the owner can do: approve or reject 9 internal link suggestions and read the Searches report (22 keywords) in the admin panel.
+- Left for Routine 5: the homepage still shows four advent rows (192, 193, 194, 195); after Dec. 25 they go below the planner and digital calendar rows or off.
+- Routine 1 has a new step 6 for this list.
+
+## 2026-12-14 21:00 UTC, managing session: the shop's search report (165 phrases from the owner)
+
+- Most phrases have a category already (cats, funny, three-month, large grid, 18-month, large print, hardcover, vertical, movie and TV, blank, pocket planners) or are advent (about 40). Brand searches for digital calendars (ikismet, IntreLife, Skyzoo) each have their product live.
+- Queued, after the Grow cells and before the tests: a top-up of `trivia-and-word-daily-calendars` with language and word-a-day calendars ("French word of the Day desk calendar"), and the move-only cell `wall-calendars-with-pockets` (18 live titles, 3 searches).
+- Not queued, the owner's to decide: faith planners (6 phrases: faith, Christian, scripture; the off-limits filter drops them) and licensed calendars (about 10 phrases: Star Wars, Marvel, Harry Potter, Snoopy, Dilbert, One Piece; the five-bullet filter drops publisher listings, the three-bullet rule would open them). Both wait: licensed calendars are picture themes and paper calendars, read on Dec. 21.
+
+## 2026-12-14 21:20 UTC, managing session: faith planners opened (owner's order)
+
+- `batch.py`: a cell with `"allow_faith": true` is picked with `BAD_NO_FAITH` (the off-limits filter without christian, bible, prayer, scripture, god, jesus). `briefs/batch-task.md` and ROUTINES.md ("Faith products") carry the text rule: describe the product, no promise about faith or any outcome.
+- Two cells at the very front of the queue: `christian-planners` (new, parent 1, want 40; 28 to 29 pass in the scan) and `bible-verse-daily-calendars` (category 358, hidden and empty since Dec. 12, want 25; 23 pass).
+- **Next products run first:** these two cells. Read every written page of both for outcome wording before publishing; `cat_top.py` tops under the same rule.

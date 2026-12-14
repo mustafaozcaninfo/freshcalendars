@@ -12,7 +12,7 @@ Each product has a `category`:
 
 Rules on top of the brief:
 - A product may sit better in another category of this table: add `"move": "<slug>"` to its object. Do not reject for that.
-- Reject (`{"id": N, "reject": "reason"}`) a product that does not have the fact its category is named for (a 10 inch screen in a 15 inch category and no better category in the table), is sold on a health, sleep, stress, focus or faith promise, names a medical condition as its purpose, or is dated for a past year.
+- Reject (`{"id": N, "reject": "reason"}`) a product that does not have the fact its category is named for (a 10 inch screen in a 15 inch category and no better category in the table), is sold on a health, sleep, stress, focus or faith promise (in a category for Christian or faith products, opened on the owner's order of Dec. 14, 2026, the faith subject itself is not a reason to reject: describe the format, the date range and the verses or sections the listing names, and reject only a listing that cannot be described without a promise about faith, prayer or any other outcome), names a medical condition as its purpose, or is dated for a past year.
 - Subscription, app and account facts: write exactly what the listing states ("the listing states no subscription is required"); when it says nothing, the "Not stated" row says so.
 - Electric items: power source and any stated certification as "the listing states"; never say safe.
 - Never promise delivery by any date.
