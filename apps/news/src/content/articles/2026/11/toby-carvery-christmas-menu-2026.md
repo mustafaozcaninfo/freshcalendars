@@ -112,7 +112,7 @@ internalLinks:
 related: [harvester-christmas-menu-2026, sizzling-pubs-christmas-menu-2026, frankie-and-bennys-christmas-menu-2026]
 downloads:
   - group: "Toby Carvery Christmas 2026 printables"
-    title: "Toby Carvery Christmas 2026: Prices by Day"
+    title: "Toby Carvery Christmas Day 2026 Price: From £67.99, Prices by Day"
     description: "One-page card of every Toby Carvery 2026 festive price: weekday, Saturday and Sunday dining, Christmas Day, Boxing Day and Breakfast with Santa dates."
     preview: ../../../../assets/news/toby-carvery-christmas-menu-2026/toby-carvery-christmas-menu-2026-card.png
     alt: "Printable Toby Carvery Christmas 2026 price card listing festive, Christmas Day, Boxing Day and Breakfast with Santa prices"
@@ -120,7 +120,7 @@ downloads:
     png: "/news/downloads/toby-carvery-christmas-menu-2026/toby-carvery-christmas-menu-2026-card.png"
     pages: 1
   - group: "Toby Carvery Christmas 2026 printables"
-    title: "Toby Carvery Christmas 2026: Prices by Day (A4)"
+    title: "Toby Carvery Christmas Day 2026 Price: From £67.99, Prices by Day (A4)"
     description: "One-page card of every Toby Carvery 2026 festive price: weekday, Saturday and Sunday dining, Christmas Day, Boxing Day and Breakfast with Santa dates. A4 paper."
     preview: ../../../../assets/news/toby-carvery-christmas-menu-2026/toby-carvery-christmas-menu-2026-card-a4.png
     alt: "Printable Toby Carvery Christmas 2026 price card listing festive, Christmas Day, Boxing Day and Breakfast with Santa prices, A4"

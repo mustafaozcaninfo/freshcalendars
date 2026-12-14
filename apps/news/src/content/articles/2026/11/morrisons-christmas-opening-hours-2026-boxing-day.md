@@ -1,9 +1,9 @@
 ---
 title: "Morrisons Christmas Opening Hours 2026: Open Boxing Day Last Year"
-description: "Morrisons has not announced 2026 Christmas hours. Last year it closed Dec. 25 and opened Boxing Day 9 a.m.-6 p.m. Every day to Jan. 4 in a table and PDF."
+description: "Morrisons Christmas opening times 2026: not yet announced. In 2025 it shut Dec. 25 and opened Boxing Day 9 a.m.-6 p.m. Every day to Jan. 4, plus a PDF."
 type: news
 publishedAt: "2026-11-30T18:40:00-05:00"
-updatedAt: "2026-11-30T18:40:00-05:00"
+updatedAt: "2026-12-14T07:25:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 dateline: "London"
@@ -69,7 +69,7 @@ hero:
     author: "Lucas Kendall"
     authorUrl: "https://www.wikidata.org/wiki/Q125695900"
 summary:
-  - "Morrisons has not announced its 2026 Christmas or New Year hours; no Morrisons page that could be read on Nov. 30, 2026 lists them."
+  - "Morrisons has not announced its 2026 Christmas or New Year hours; no Morrisons page that could be read on Dec. 14, 2026 lists them."
   - "In 2025, four newsrooms reported Morrisons closed on Christmas Day, open 6 a.m. to 6 p.m. on Christmas Eve and 9 a.m. to 6 p.m. on Boxing Day."
   - "Boxing Day, Saturday, Dec. 26, 2026, has its bank holiday on Monday, Dec. 28, per GOV.UK; Scotland's New Year substitute day is Monday, Jan. 4, 2027."
   - "Large shops in England and Wales may open only six hours on Sunday, Dec. 27, within 10 a.m. to 6 p.m., under the Sunday Trading Act 1994."
@@ -146,7 +146,7 @@ downloads:
 draft: false
 ---
 
-**Morrisons has not announced its 2026 Christmas opening hours; last year it closed every large store on Christmas Day and opened 9 a.m. to 6 p.m. on Boxing Day, according to Hello! magazine, Heart and Leading Britain's Conversation (LBC).** No Morrisons page that could be read on Nov. 30, 2026 lists this year's hours, so every 2026 hour below is "not yet announced" and the 2025 hours are labelled as last year's.
+**Morrisons has not announced its 2026 Christmas opening times as of Dec. 14, 2026; last year it closed every large store on Christmas Day and opened 9 a.m. to 6 p.m. on Boxing Day, according to Hello! magazine, Heart and Leading Britain's Conversation (LBC).** No Morrisons page that could be read on Dec. 14, 2026, including its December media centre releases, lists this year's hours, so every 2026 hour below is "not yet announced" and the 2025 hours are labelled as last year's.
 
 ## Morrisons Christmas and New Year hours, Dec. 24 to Jan. 4
 
@@ -201,7 +201,7 @@ Morrisons' corporate news of Oct. 1, 2025 said Delivery Pass holders could "guar
 
 ## How to check your Morrisons store
 
-Morrisons has not posted 2026 festive hours on any page that could be read on Nov. 30, 2026, so check your store's page on Morrisons' website again closer to Christmas. To compare chains, see the [Sainsbury's](/news/sainsburys-christmas-opening-hours-2026-boxing-day/), [Asda](/news/asda-christmas-opening-hours-2026-boxing-day/) and [Aldi UK](/news/aldi-uk-christmas-opening-hours-2026-boxing-day/) hours stories.
+Morrisons has not posted 2026 festive hours on any page that could be read on Dec. 14, 2026, so check your store's page on Morrisons' website again closer to Christmas. To compare chains, see the [Sainsbury's](/news/sainsburys-christmas-opening-hours-2026-boxing-day/), [Asda](/news/asda-christmas-opening-hours-2026-boxing-day/) and [Aldi UK](/news/aldi-uk-christmas-opening-hours-2026-boxing-day/) hours stories.
 
 ## Print the Morrisons Christmas hours sheet
 
