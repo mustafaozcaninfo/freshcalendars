@@ -101,7 +101,7 @@ Thirteen tiles have five letters or fewer, and Boyfriend is the only one over si
 
 ## Solving tips
 
-Start with the hardest-looking pair. Skin and Skinny look like relatives, so decide which of them has a clear job before you spend a try. If you track streaks, cross off each day on a [December 2026 printable calendar](/december-calendars.html) or start the next stretch on a [January 2027 printable calendar](/january-calendars.html).
+Start with the hardest-looking pair. Pause there. Skin and Skinny look like relatives, so decide which of them has a clear job before you spend a try. If you track streaks, cross off each day on a [December 2026 printable calendar](/december-calendars.html) or start the next stretch on a [January 2027 printable calendar](/january-calendars.html).
 
 ## Today's Connections answers (spoilers)
 
@@ -114,7 +114,7 @@ Stop here if you still want to solve it yourself.
 
 ## Which tiles nearly fit another group on the Dec. 26 board
 
-Bob, Mom and Non are palindromes, and each one belongs to a different group. Skin shares its first four letters with Skinny but is not a jeans entry. The table checks each near miss against the real group titles.
+Bob, Mom and Non are palindromes, and each one belongs to a different group. Skin is the trap. It shares its first four letters with Skinny, yet the puzzle files it with the fried snacks, which only clicks once you picture a plate of potato skins sitting beside tots, chips and fries. The table checks each near miss against the real group titles.
 
 | Tile | Tempting fit | Why it tempts | Where it lands |
 |---|---|---|---|
@@ -123,7 +123,7 @@ Bob, Mom and Non are palindromes, and each one belongs to a different group. Ski
 | Skinny | Unit of a Potato-Based Snack | It contains Skin | Kinds of Jeans |
 | Non | Move Up and Down | It differs from Nod by one letter | Negative Prefixes |
 
-A solver who spots the three palindromes and submits them is wrong at once. A cleaner start is the prefixes, because Non is the only one of them that has a look-alike on the board.
+A solver who spots the three palindromes and submits them is wrong at once. Skip that guess. A cleaner start is the prefixes, because Non is the only one of them that has a look-alike on the board.
 
 1. **Negative Prefixes.** Anti, Dis, Non and Un. Non is the one that wanders toward the verbs.
 2. **Move Up and Down.** Bob, Bop, Bounce and Nod, once Non is removed.
