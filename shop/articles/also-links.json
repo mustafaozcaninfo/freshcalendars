@@ -34,7 +34,6 @@
  "travel-alarm-clocks": {"say": "For a suitcase, see [travel alarm clocks on batteries by packed size]."},
  "wall-clocks-under-25": {"say": "For a low-priced clock on the wall, see [wall clocks under $25, silent and digital, by size]."},
  "wedding-planner-books-on-a-budget": {"say": "Planning a wedding on paper? See [wedding planning books on a budget, compared by pages].", "from": ["christmas-planner-books", "budget-planners-for-bills"]},
-
  "10-inch-digital-calendars": {"say": "For the smallest screens, see [10 inch digital calendars by price per inch]."},
  "12-day-advent-calendars": {"say": "For a shorter countdown, see [12 days of Christmas advent calendars by cost per day]."},
  "15-inch-digital-calendars-no-subscription": {"say": "For mid-size screens with no monthly fee, see [15 inch digital calendars with no subscription]."},
@@ -107,5 +106,10 @@
  "digital-calendars-with-chore-chart": {"say": "To compare what each chore chart does, see [digital calendars with a chore chart from 10 to 32 inches].", "from": ["digital-chore-chart-calendars-under-150", "best-digital-wall-calendars"]},
  "digital-calendars-with-google-calendar-sync": {"say": "If your events live in Google, see [digital calendars that sync with Google Calendar].", "from": ["digital-calendars-without-subscription", "15-inch-digital-calendars-no-subscription"]},
  "digital-calendars-for-apple-icloud-calendar": {"say": "If your household uses Apple devices, see [digital calendars that work with iCloud].", "from": ["skylight-calendar-alternatives", "digital-calendars-without-subscription"]},
- "15-inch-digital-calendars-under-100": {"say": "For the lowest price band at this size, see [15 inch digital calendars under $100].", "from": ["digital-calendars-under-100", "15-inch-digital-calendars"]}
+ "15-inch-digital-calendars-under-100": {"say": "For the lowest price band at this size, see [15 inch digital calendars under $100].", "from": ["digital-calendars-under-100", "15-inch-digital-calendars"]},
+ "hardcover-planners-under-20": {"say": "For a rigid cover at a lower price, see [2027 hardcover planners in a price band].", "from": ["papier-planner-alternatives", "planners-under-15"]},
+ "digital-calendars-with-meal-planner": {"say": "If dinner plans belong on the same screen, see [digital calendars with a meal planner].", "from": ["digital-calendars-with-chore-chart", "digital-calendars-without-subscription"]},
+ "dragon-touch-digital-calendar-alternatives": {"say": "For other brands at the same screen sizes, see [Dragon Touch digital calendar alternatives].", "from": ["skylight-calendar-vs-dragon-touch", "skylight-calendar-alternatives"]},
+ "10-inch-digital-calendars-no-subscription": {"say": "For desk-size screens whose listings state no subscription, see [10 inch digital calendars with no subscription].", "from": ["10-inch-digital-calendars", "15-inch-digital-calendars-no-subscription"]},
+ "page-a-day-calendars-trivia-and-facts": {"say": "For a daily question or fact on each sheet, see [2027 trivia page-a-day calendars].", "from": ["best-page-a-day-calendars", "tear-off-desk-calendars"]}
 }

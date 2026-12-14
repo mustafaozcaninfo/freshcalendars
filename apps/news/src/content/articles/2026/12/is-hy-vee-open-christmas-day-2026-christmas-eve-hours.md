@@ -105,7 +105,7 @@ internalLinks:
     label: "When is Christmas Day?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [is-schnucks-open-christmas-day-2026-christmas-eve-hours, is-meijer-open-christmas-day-2026-christmas-eve-hours, is-winco-open-christmas-day-2026-christmas-eve-hours]
+related: [hy-vee-christmas-meals-2026-order-by-december-22, is-meijer-open-christmas-day-2026-christmas-eve-hours, is-winco-open-christmas-day-2026-christmas-eve-hours]
 downloads:
   - group: "Is Hy-Vee Open on Christmas Day 2026? Hours Card printables"
     title: "Is Hy-Vee Open on Christmas Day 2026? Hours Card"
