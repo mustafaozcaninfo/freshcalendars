@@ -3,7 +3,7 @@ title: "Green Monday 2026: Dec. 14, Plus Super Saturday on Dec. 19"
 description: "Green Monday 2026 is Monday, Dec. 14, and Super Saturday is Dec. 19. A day-count table to Christmas and a printable December 2026 shopping calendar."
 type: explainer
 publishedAt: "2026-10-30T15:50:00-04:00"
-updatedAt: "2026-12-12T03:28:00-05:00"
+updatedAt: "2026-12-14T15:45:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["green monday 2026", "super saturday 2026", "when is green monday", "december shopping dates 2026"]
@@ -69,6 +69,10 @@ sources:
     url: "https://corporate.target.com/press/fact-sheet/2026/11/holiday-shopping-information"
     publisher: "Target"
     date: "2026-11-27"
+  - title: "Last-Minute Holiday Shopping at Target"
+    url: "https://corporate.target.com/press/fact-sheet/2026/12/last-minute-holiday-shopping"
+    publisher: "Target"
+    date: "2026-12-10"
   - title: "UK bank holidays"
     url: "https://www.gov.uk/bank-holidays"
     publisher: "GOV.UK"
@@ -140,7 +144,7 @@ Green Monday falls on the second Monday of December, which is Dec. 14 in 2026. I
 
 ## When is Super Saturday 2026, and how many people shop?
 
-Super Saturday is the last Saturday before Christmas. In 2026 that is Dec. 19. No 2026 NRF estimate has been released.
+Super Saturday is the last Saturday before Christmas. In 2026 that is Dec. 19. As of Dec. 14, the NRF has not released a 2026 estimate.
 
 For last year, the NRF said on Dec. 15, 2025 that an estimated 158.9 million consumers planned to shop on the last Saturday before Christmas, up from 157.2 million in 2024. Of those, 71.6 million (45%) planned to shop both in store and online. Those figures describe Super Saturday 2025, on Dec. 20, 2025.
 
@@ -165,7 +169,7 @@ Target's fact sheet, updated Dec. 10, also dates its final sales. Two start the 
 | Dec. 17 to 24 | Up to 50% off select toys |
 | Dec. 20 to 24 | Buy one, get one 50% off beauty gift sets |
 
-Target says Order Pickup, Drive Up and Same-Day Delivery are all available up to Christmas Eve.
+Target says Order Pickup, Drive Up and Same-Day Delivery are all available up to Christmas Eve. Its last-minute fact sheet, updated Dec. 10, gives the Dec. 24 cutoffs: place a pickup or Drive Up order before 6 p.m. local time to get it that day, and order Same-Day Delivery by 3 p.m. local time. Opening times vary by store, and all stores close by 8 p.m. local time. These times are Target's only; Best Buy's are in the next table.
 
 Best Buy's Dec. 4, 2026 post lists its final-week dates and cutoffs:
 

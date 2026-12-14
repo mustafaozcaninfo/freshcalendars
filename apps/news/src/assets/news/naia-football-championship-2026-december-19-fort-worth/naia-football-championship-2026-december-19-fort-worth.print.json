@@ -1,9 +1,13 @@
 {
   "v": 3,
   "kit": "watch-guide",
-  "hash": "c6f26301fc37650d",
+  "hash": "b7a462c77feedca6",
   "files": [
     "/news/downloads/naia-football-championship-2026/naia-football-championship-2026-watch-guide.pdf"
   ],
-  "computed": []
+  "computed": [
+    "noon",
+    "11 a.m.",
+    "10 a.m."
+  ]
 }
