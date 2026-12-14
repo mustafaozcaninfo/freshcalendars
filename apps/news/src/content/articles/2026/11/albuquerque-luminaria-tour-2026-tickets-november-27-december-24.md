@@ -1,9 +1,9 @@
 ---
-title: "Albuquerque Luminaria Tour 2026: Tickets Nov. 27 at 8 a.m., $1.50"
-description: "ABQRide's Luminaria Tour tickets go on sale Fri., Nov. 27, 2026, at 8 a.m. Mountain Time, $1.50. Four Dec. 24 departures in Mountain and Eastern Time."
+title: "Albuquerque Luminaria Tour 2026: All Four Dec. 24 Tours Sold Out"
+description: "Albuquerque Luminaria Tour 2026: all four Dec. 24 tours are marked sold out on ABQRide's page as of Dec. 13. Departure times in Mountain and Eastern Time."
 type: news
 publishedAt: "2026-11-25T19:25:00-05:00"
-updatedAt: "2026-11-25T19:25:00-05:00"
+updatedAt: "2026-12-13T23:20:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["albuquerque luminaria tour 2026", "luminaria tour tickets 2026", "abq ride luminaria tour 2026", "canyon road farolito walk 2026"]
@@ -20,19 +20,19 @@ hero:
     author: "camerafiend at English Wikipedia"
     authorUrl: "https://en.wikipedia.org/wiki/User:camerafiend"
 summary:
-  - "ABQRide, the City of Albuquerque's transit department, sells Luminaria Tour tickets online only from 8:00 a.m. Mountain Time (MT) on Black Friday, Nov. 27, 2026, which is 10 a.m. ET."
-  - "Tickets cost $1.50, with a limit of 5 per purchase; ABQRide says they typically sell out within a few hours."
+  - "All four Thursday, Dec. 24, 2026 Luminaria Tours are marked sold out on luminariatour.com, the ABQRide page, as of Dec. 13, 2026; the page lists no waitlist or extra departures."
+  - "Tickets went on sale online only at 8:00 a.m. Mountain Time (MT) on Nov. 27, 2026, at $1.50, with a limit of 5 per purchase."
   - "Four tours leave the Albuquerque Convention Center on Thursday, Dec. 24, 2026, at 5:30, 5:45, 6:00 and 6:15 p.m. MT (7:30, 7:45, 8:00 and 8:15 p.m. ET)."
   - "Tourism Santa Fe lists the Canyon Road Farolito Walk on Christmas Eve; 2026 hours, closures and shuttles are not yet announced."
 faq:
-  - q: "When do Albuquerque Luminaria Tour tickets go on sale in 2026?"
-    a: "At 8:00 a.m. Mountain Time on Black Friday, Nov. 27, 2026, according to ABQRide. That is 10 a.m. Eastern Time."
+  - q: "Are Albuquerque Luminaria Tour tickets sold out in 2026?"
+    a: "They went on sale at 8:00 a.m. Mountain Time (10 a.m. Eastern Time) on Black Friday, Nov. 27, 2026, according to ABQRide. As of Dec. 13, 2026, all four Dec. 24 tours show sold out on luminariatour.com, and the page lists no waitlist or extra departures."
   - q: "How much is the Albuquerque Luminaria Tour in 2026?"
-    a: "ABQRide lists the price as $1.50, with a limit of 5 tickets per purchase."
+    a: "ABQRide lists the price as $1.50, with a limit of 5 tickets per purchase. As of Dec. 13, 2026, all four tours are marked sold out."
   - q: "Where do the Luminaria Tour buses leave from?"
     a: "The tour begins and ends at the Albuquerque Convention Center. Buses pick up on 2nd Street, on the east side of the Convention Center."
   - q: "Can you buy Luminaria Tour tickets at the door?"
-    a: "No. ABQRide says tickets will only be sold online."
+    a: "No. ABQRide says tickets will only be sold online and no longer by phone or at the Hold My Ticket box office."
   - q: "What is the difference between a luminaria and a farolito?"
     a: "The New Mexico Tourism Department says paper lanterns are known as farolitos in northern New Mexico, where luminaria still refers to the original bonfires. South of Santa Fe, the paper lanterns are more commonly called luminarias."
 sources:
@@ -67,7 +67,7 @@ related: [christmas-eve-christmas-day-2026-store-hours, our-lady-of-guadalupe-da
 downloads:
   - group: "Albuquerque Luminaria Tour 2026 Ticket and Departure Guide printables"
     title: "Albuquerque Luminaria Tour 2026 Ticket and Departure Guide"
-    description: "One page with the Nov. 27 ticket sale, the four Dec. 24 Luminaria Tour departures in Mountain and Eastern Time, and the Santa Fe Canyon Road walk."
+    description: "One page with the Nov. 27 ticket sale, the sold-out status as of Dec. 13, the four Dec. 24 Luminaria Tour departures in Mountain and Eastern Time, and the Santa Fe Canyon Road walk."
     preview: ../../../../assets/news/albuquerque-luminaria-tour-2026/albuquerque-luminaria-tour-2026-ticket-and-departure-guide.png
     alt: "Printable guide to the Albuquerque Luminaria Tour 2026 with the ticket sale time and four departure times."
     pdf: "/news/downloads/albuquerque-luminaria-tour-2026/albuquerque-luminaria-tour-2026-ticket-and-departure-guide.pdf"
@@ -78,46 +78,46 @@ assets:
   overlay: true
   kicker: "Luminaria Tour, Dec. 24, 2026"
   date: "2026-12-24"
-  card: { top: "Tickets on sale Nov. 27", big: "8 a.m. MT", bottom: "$1.50, online only" }
+  card: { top: "Dec. 24 tours, all four", big: "Sold out", bottom: "per ABQRide, Dec. 13" }
   printable:
     kit: watch-guide
     slug: albuquerque-luminaria-tour-2026-ticket-and-departure-guide
     group: albuquerque-luminaria-tour-2026
     title: "Albuquerque Luminaria Tour 2026 Ticket and Departure Guide"
-    subtitle: "Tickets Nov. 27, tours Dec. 24, 2026 (Mountain Time with Eastern Time)"
+    subtitle: "All four Dec. 24 tours sold out as of Dec. 13, 2026 (Mountain Time with Eastern Time)"
     note: "Source: ABQRide, luminariatour.com; City of Albuquerque events page; Tourism Santa Fe, December events. Santa Fe 2026 hours are not yet announced."
-    description: "One page with the Nov. 27 ticket sale, the four Dec. 24 Luminaria Tour departures in Mountain and Eastern Time, and the Santa Fe Canyon Road walk."
+    description: "One page with the Nov. 27 ticket sale, the sold-out status as of Dec. 13, the four Dec. 24 Luminaria Tour departures in Mountain and Eastern Time, and the Santa Fe Canyon Road walk."
     alt: "Printable guide to the Albuquerque Luminaria Tour 2026 with the ticket sale time and four departure times."
     data:
       layout: table
       events:
         - start: "2026-11-27T08:00-07:00"
-          title: "Luminaria Tour tickets go on sale"
+          title: "Luminaria Tour tickets went on sale"
           detail: "Online only; $1.50; limit of 5 per purchase"
           airing: live
           src: 1
           quote: ["Tickets go on sale at 8:00 a.m. on Black Friday, November 27, 2026."]
         - start: "2026-12-24T17:30-07:00"
           title: "Luminaria Tour, first departure"
-          detail: "Albuquerque Convention Center, 2nd Street side"
+          detail: "sold out as of Dec. 13; Convention Center, 2nd Street side"
           airing: live
           src: 1
           quote: ["Four tours will originate from the Downtown Convention Center on Thursday, December 24, 2026, at 5:30 PM, 5:45 PM, 6:00 PM, and 6:15 PM."]
         - start: "2026-12-24T17:45-07:00"
           title: "Luminaria Tour, second departure"
-          detail: "Albuquerque Convention Center, 2nd Street side"
+          detail: "sold out as of Dec. 13; Convention Center, 2nd Street side"
           airing: live
           src: 1
           quote: ["Four tours will originate from the Downtown Convention Center on Thursday, December 24, 2026, at 5:30 PM, 5:45 PM, 6:00 PM, and 6:15 PM."]
         - start: "2026-12-24T18:00-07:00"
           title: "Luminaria Tour, third departure"
-          detail: "Albuquerque Convention Center, 2nd Street side"
+          detail: "sold out as of Dec. 13; Convention Center, 2nd Street side"
           airing: live
           src: 1
           quote: ["Four tours will originate from the Downtown Convention Center on Thursday, December 24, 2026, at 5:30 PM, 5:45 PM, 6:00 PM, and 6:15 PM."]
         - start: "2026-12-24T18:15-07:00"
           title: "Luminaria Tour, fourth departure"
-          detail: "Albuquerque Convention Center, 2nd Street side"
+          detail: "sold out as of Dec. 13; Convention Center, 2nd Street side"
           airing: live
           src: 1
           quote: ["Four tours will originate from the Downtown Convention Center on Thursday, December 24, 2026, at 5:30 PM, 5:45 PM, 6:00 PM, and 6:15 PM."]
@@ -130,28 +130,24 @@ assets:
           quote: ["on Christmas Eve (December 24)."]
 ---
 
-**ABQRide, the City of Albuquerque's transit department, puts Luminaria Tour tickets on sale at 8:00 a.m. Mountain Time (MT) on Black Friday, Nov. 27, 2026, which is 10 a.m. ET.** The price is $1.50, tickets are sold online only, and the tour runs Thursday, Dec. 24, 2026. Mark both days on the [December 2026 printable calendar](/december-calendars.html) and the [November 2026 printable calendar](/november-calendars.html).
+**All four Thursday, Dec. 24, 2026 Albuquerque Luminaria Tours are marked "sold out" on luminariatour.com, the page run by ABQRide, the City of Albuquerque's transit department, as of Dec. 13, 2026.** Tickets went on sale online only at 8:00 a.m. Mountain Time (MT), 10 a.m. ET, on Black Friday, Nov. 27, at $1.50. The page lists no waitlist, released tickets or extra departures. Mark the tour day on the [December 2026 printable calendar](/december-calendars.html) and the [November 2026 printable calendar](/november-calendars.html).
 
-ABQRide's Luminaria Tour page says tickets "typically sell out within a few hours of sales." Plan to be ready when the sale opens.
+ABQRide's Luminaria Tour page says tickets "typically sell out within a few hours of sales." The city's events page, unchanged as of Dec. 13, still lists the tour for Dec. 24 from 5:30 to 7:00 p.m. and posts no road-closure notice.
 
-## When do Luminaria Tour tickets go on sale, and what do you need?
+## Are Luminaria Tour tickets still available, and what were the terms?
 
-The sale starts Friday, Nov. 27, 2026, at 8:00 a.m. MT. In Eastern Time that is 10 a.m., because Mountain Time is two hours behind. ABQRide's page lists these terms:
+The sale opened Friday, Nov. 27, 2026, at 8:00 a.m. MT, which is 10 a.m. in Eastern Time because Mountain Time is two hours behind. As of Dec. 13, each of the four Dec. 24 tours shows "sold out." ABQRide's page lists these terms:
 
 - Price: $1.50.
 - Tickets will only be sold online.
 - Limit of 5 tickets maximum per purchase.
+- No sales by phone or at the Hold My Ticket box office.
 
-A checklist for Friday morning:
-
-1. Open luminariatour.com a few minutes before 8:00 a.m. MT (10 a.m. ET).
-2. Decide the departure time you want, and a second choice.
-3. Count your group: no more than 5 tickets per purchase.
-4. Have your payment ready; there is no sale at the door, since tickets are online only.
+ABQRide also says tour-goers are encouraged to arrive at least 20 minutes before their scheduled departure time, the event is rain or shine, and the parking rate is $10. If you already hold tickets, those are the details to plan around.
 
 ## What time do the Albuquerque Luminaria Tour buses leave on Dec. 24, 2026?
 
-ABQRide says four tours originate from the Downtown Convention Center on Thursday, Dec. 24, 2026. The city's events page lists the window as 5:30 p.m. to 7:00 p.m. at the Albuquerque Convention Center.
+ABQRide says four tours (all sold out as of Dec. 13) originate from the Downtown Convention Center on Thursday, Dec. 24, 2026. The city's events page lists the window as 5:30 p.m. to 7:00 p.m. at the Albuquerque Convention Center.
 
 | Tour | Departs (MT) | Departs (ET) |
 |---|---|---|
