@@ -45,6 +45,9 @@ def _post(url, body, headers):
         t = e.read().decode('utf8', 'ignore')
         try: return e.code, json.loads(t)
         except ValueError: return e.code, {'raw': t[:300]}
+    except (TimeoutError, urllib.error.URLError, ConnectionError) as e:
+        # A read timeout 20 minutes into a stock pass ended the whole run (Dec. 14, 2026): status 0 lets the caller retry or skip.
+        return 0, {'raw': str(e)[:200]}
 
 
 def token():
@@ -63,7 +66,7 @@ def call(op, body):
         if wait > 0: time.sleep(wait)
         s, r = _post(f'{API}/catalog/v1/{op}', {'marketplace': MARKET, 'partnerTag': TAG, **body}, {'Authorization': 'Bearer ' + token(), 'x-marketplace': MARKET})
         _last[0] = time.time()
-        if s != 429: return s, r
+        if s not in (429, 0): return s, r
         time.sleep(min(int(r.get('retryAfterSeconds') or 5 * (attempt + 1)), 60))
     return s, r
 
