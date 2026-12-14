@@ -102,7 +102,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [sports-on-tv-today-december-14-2026, carabao-cup-quarter-finals-2026-27-fixtures-kickoff-times-tv, boston-bruins-schedule-december-2026-game-times-tv-printable]
+related: [sports-on-tv-today-december-16-2026, carabao-cup-quarter-finals-2026-27-fixtures-kickoff-times-tv, boston-bruins-schedule-december-2026-game-times-tv-printable]
 draft: false
 downloads:
   - group: "Sports on TV Tuesday printables"
