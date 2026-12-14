@@ -37,6 +37,7 @@ pnpm news:serve              # preview on http://localhost:4324/news/ (pass a po
 pnpm smoke:contrast          # WCAG AA text contrast on every built page (after fc gen-meta + news:build); run it by hand when the theme or colors change, CI does not
 pnpm news:dashboard          # local read-only editorial report in dist/editorial/ (freshness, duplicates, sources, SEO, CI); never publish it
 pnpm news:verify-live [slug] # after auto-publish: the story is live with the right canonical, H1, dates and sitemap row (--wait 600 polls)
+pnpm news:update-list [slug] # the update desk's list: stale stories that draw traffic, most-read first (stories below the traffic bar are not updated, docs/DESK.md "The traffic bar")
 ```
 
 Do not run Lighthouse (`news:lighthouse`, `smoke:lighthouse`). The goal is fast, correct publishing.
