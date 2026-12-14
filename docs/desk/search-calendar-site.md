@@ -2,6 +2,13 @@
 
 Written by the search desk (`s`) for pages outside `/news/` (printable calendars, `/when-is/`, holiday pages). They come from the generator (shared code), so the desk files no update item: each entry names the page, the query, the position and click rate, and the title, description or H1 template change it suggests. Newest first. The manager makes the change in `packages/generator` and strikes the entry.
 
+## 2026-12-14 (search desk, morning)
+
+- **Gate FAIL, phase decision for Monday.** /news/ web clicks fell two weeks in a row (1,659, 1,614, 1,368 for the weeks to Nov. 27, Dec. 4 and Dec. 11; impressions -9% this week). The gate rule moves the desk down one phase, to 2; phase 3 is the owner's instruction of Nov. 30, so it is the owner's call (recommendation and reasons under "Weekly" in `search-log.md`). Indexing PASS (86%, 60 of 70); sitemaps 0 errors; Discover 0 for the tenth week. Manual actions and security issues need the owner's check.
+- **/news/post-office-uk-christmas-opening-hours-2026/ read as "Excluded by 'noindex' tag"** at 7 days (258 impressions at 40.9), the only non-puzzle page in the sample. The live page today serves `index, follow` and the right canonical, and nothing in the story or `articles.ts` sets noindex, so Google likely crawled it during a build that marked it (Dec. 7, the day of #1207 "one build instant so a story going live mid-build cannot break CI"). Manager: request indexing for this URL in Search Console (URL Inspection) before Christmas week, and check whether other stories published Dec. 7 got the same tag.
+- **Printables carry the queries again**: three of today's briefs (Social Security chart, Toby Carvery, and Ollie's/Black Friday before them) are PDFs whose Search Console title is the `downloads:` title. Code idea: let the audit warn when a download title lacks the story's first keyword, so the PDF result names the query. Measure on the two PDF briefs filed today.
+- Calendar site web 569 clicks and 84,028 impressions (Dec. 5-11) against 690 and 93,511 (-18% clicks); still mixed with shop.freshcalendars.com product pages (Hello Kitty, BarkBox, ChapStick advent queries); "what day is it" on /calendar-tools/day-of-year/ 14,827 at 10.4 is a query Google answers itself, no template change suggested.
+
 ## 2026-12-13 (search desk, morning)
 
 - **Experiment file at 32** after 2 closed (Howard County and Netflix Christmas, both too small to judge) and 3 started (federal pay period, Anchorage, Applebee's, all done Dec. 12). Howard County's "Printable PDF" title is the second school page (after OCPS) whose impressions grew after a change (88 → 799) while the Nov. 22-24 changes lost theirs; two briefs today (BVSD, Boston) test the PDF-first snippet again without a retitle of the query words.
