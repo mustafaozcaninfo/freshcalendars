@@ -3,7 +3,7 @@ title: "When Is Home Alone on TV 2026? All 35 Airings on Freeform and ABC"
 description: "Home Alone began on Freeform Dec. 1 and airs on ABC Dec. 24 at 8 p.m. ET. All 35 airings by date and hour, the Dec. 18 triple feature, a printable."
 type: news
 publishedAt: "2026-11-30T16:52:00-05:00"
-updatedAt: "2026-12-10T16:48:00-05:00"
+updatedAt: "2026-12-14T17:30:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["when is home alone on tv 2026", "home alone freeform schedule 2026", "home alone on abc 2026", "home alone 2 on tv 2026"]
@@ -60,7 +60,7 @@ assets:
         - { start: "2026-12-25T17:50-05:00", title: "Home Alone", channel: "Freeform", airing: eastern, src: 1, quote: ["Friday, Dec. 25", '5:50 p.m. EST/PST – "Home Alone"'] }
         - { start: "2026-12-25T20:20-05:00", title: "Home Alone 2: Lost in New York", channel: "Freeform", airing: eastern, src: 1, quote: ["Friday, Dec. 25", '8:20 p.m. EST/PST – "Home Alone 2: Lost in New York"'] }
       unconfirmed:
-        - { label: "Streaming for Home Alone in 2026", why: "Disney has not announced it for 2026" }
+        - { label: "Where the original 1990 film streams in 2026", why: "Disney's December list names only the sequels" }
 hero:
   src: ../../../../assets/news/home-alone-on-tv-2026-freeform-abc-schedule/home-alone-on-tv-2026-freeform-abc-schedule.webp
   alt: "The Winnetka, Illinois house used as the McCallister home in Home Alone, a photo for Home Alone on TV in 2026"
@@ -76,12 +76,12 @@ summary:
   - "Freeform's 25 Days of Christmas schedule, posted Nov. 2, 2026, has Home Alone and Home Alone 2: Lost in New York back to back on 15 days from Tue., Dec. 1 to Fri., Dec. 25."
   - "That is 34 Freeform airings, 17 of each film, with three double features on Fri., Dec. 18."
   - "ABC airs Home Alone (1990) on Thu., Dec. 24 from 8 to 10:15 p.m. ET/PT, per Laughing Place, MickeyVisit and americantv."
-  - "Disney has not announced 2026 streaming; in 2025 the film streamed on Disney+ and Hulu."
+  - "The four Home Alone sequels and Home Sweet Home Alone came to Hulu on Tue., Dec. 1, 2026, per Disney's Nov. 19 release, which does not list the 1990 original."
 faq:
   - q: "Is Home Alone on Freeform on Christmas Eve 2026?"
     a: "No. Freeform's schedule has no Home Alone airing on Dec. 24 and none before Dec. 1. ABC airs the film that night at 8 p.m. ET."
   - q: "Can you stream Home Alone in 2026?"
-    a: "Disney has not announced 2026 streaming. In 2025, Disney+ listed the film as streaming and coming to Hulu on Dec. 1."
+    a: "The sequels can be streamed on Hulu. Disney's Nov. 19, 2026 release lists Home Alone 2: Lost in New York, Home Alone 3, Home Alone 4, Home Alone: The Holiday Heist and Home Sweet Home Alone for Hulu on Dec. 1. It does not list the original 1990 film, and Disney has not said where it streams in 2026."
   - q: "How many Home Alone airings were there in 2025?"
     a: "In 2025, Freeform aired the two films 37 times, 18 of Home Alone and 19 of Home Alone 2, per Laughing Place and Cord Cutters News."
   - q: "Is Mickey's Home Alone on TV too?"
@@ -107,10 +107,14 @@ sources:
     url: "https://www.americantv.com/how-to-watch-home-alone-on-abc-directv.php"
     publisher: "americantv"
     date: "2026-10-29"
-  - title: "Disney+ Holiday 2025"
-    url: "https://press.disneyplus.com/news/holiday-2025"
+  - title: "Next on Disney+ and Hulu: December 2026"
+    url: "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
     publisher: "Disney+ Press"
-    date: "2025-11-19"
+    date: "2026-11-19"
+  - title: "Disney+ Celebrates 35 Years of Home Alone with Multiple Experiences That Bring The Holiday Classic To Life"
+    url: "https://press.disneyplus.com/news/home-alone-35th-anniversary"
+    publisher: "Disney+ Press"
+    date: "2025-12-04"
   - title: "Freeform Announces Full 25 Days of Christmas 2025 Schedule"
     url: "https://cordcuttersnews.com/freeform-announces-full-25-days-of-christmas-2025-schedule/"
     publisher: "Cord Cutters News"
@@ -137,7 +141,7 @@ Freeform began airing Home Alone and Home Alone 2: Lost in New York back to back
 
 ## Home Alone on TV 2026: all 35 airings by date and hour
 
-Freeform's "25 Days of Christmas" schedule (Nov. 2, 2026) prints the times as EST/PST, so they are listed here in Eastern. ABC's own page could not be reached; Laughing Place, MickeyVisit and americantv agree on the Dec. 24 slot. Freeform says "All programming is subject to change." Every Freeform airing is a double feature, Home Alone first, then Home Alone 2. The Dec. 1 to Dec. 9 airings have aired; the two on Thu., Dec. 10 are today.
+Freeform's "25 Days of Christmas" schedule (Nov. 2, 2026) prints the times as EST/PST, so they are listed here in Eastern. ABC's own page could not be reached; Laughing Place, MickeyVisit and americantv agree on the Dec. 24 slot. Freeform says "All programming is subject to change." Every Freeform airing is a double feature, Home Alone first, then Home Alone 2. The airings from Dec. 1 to Dec. 13 have aired.
 
 | Date | Time (ET) | Channel | Film |
 |---|---|---|---|
@@ -187,7 +191,9 @@ Freeform has 34 airings in 2026, 17 of each film. In 2025 it aired the two films
 
 ## Can you stream Home Alone in 2026?
 
-Disney has not announced 2026 streaming. In 2025, Disney+ listed the film as "Now Streaming on Disney+ and coming to Hulu December 1." Treat that as last year's.
+The Home Alone sequels came to Hulu on Tue., Dec. 1, 2026, per Disney's "Next on Disney+ and Hulu: December 2026" release of Nov. 19: Home Alone 2: Lost in New York (1992), Home Alone 3 (1997), Home Alone 4 (2002), Home Alone: The Holiday Heist (2012) and Home Sweet Home Alone (2021). The release does not list the original 1990 film for Hulu, and Disney has not said where the original streams in 2026. It also lists a "Home Alone" holiday playlist on Disney+ as upcoming, without naming the titles in it.
+
+In 2025, Disney+ said: "The entire Home Alone franchise is now streaming on Disney+ and Hulu." Treat that as last year's.
 
 ## Is Mickey's Home Alone on too?
 

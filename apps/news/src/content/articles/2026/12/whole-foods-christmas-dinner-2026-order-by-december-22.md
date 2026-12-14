@@ -1,9 +1,9 @@
 ---
-title: "Whole Foods Christmas Dinner 2026: Order by Dec. 22, From $139.99"
-description: "Whole Foods says order Christmas catering by 12/22. Eight meals for 4 to 12 people, $139.99 to $499.99, with a computed price per person and a printable."
+title: "Whole Foods Christmas Dinner 2026: Order by Dec. 22, From $79.99"
+description: "Whole Foods says order Christmas catering by 12/22. Eight meals for 4 to 12 people, $79.99 to $499.99, with a computed price per person and a printable."
 type: news
 publishedAt: "2026-12-02T14:40:00-05:00"
-updatedAt: "2026-12-02T14:40:00-05:00"
+updatedAt: "2026-12-14T17:30:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["whole foods christmas dinner 2026", "whole foods christmas catering order deadline", "whole foods prime rib meal price", "whole foods holiday meals 2026"]
@@ -11,14 +11,14 @@ assets:
   overlay: true
   kicker: "Whole Foods, Christmas 2026"
   date: "2026-12-22"
-  card: { top: "Order Christmas catering by", big: "Tue., Dec. 22", bottom: "Meals for 4 to 12 from $139.99" }
+  card: { top: "Order Christmas catering by", big: "Tue., Dec. 22", bottom: "Meals for 4 to 12 from $79.99" }
   printable:
     kit: fact-table
     slug: whole-foods-christmas-meals-2026-prices
     group: whole-foods-christmas-2026
     title: "Whole Foods Christmas Meals 2026: Prices and Order-By Date"
     subtitle: "Eight catering meals for 4 to 12 people, listed price and computed price per person"
-    note: "Source: Whole Foods Market, Christmas Catering page, read Dec. 2, 2026. The page says to order by 12/22 (Tue., Dec. 22, 2026) and that catering orders need 48 hours' notice. Prices are as listed on the national page and can vary by store. Price per person is computed."
+    note: "Source: Whole Foods Market, Christmas Catering page, read Dec. 14, 2026. The page says to order by 12/22 (Tue., Dec. 22, 2026) and that catering orders need 48 hours' notice. Prices are as listed on the national page and can vary by store. Price per person is computed."
     description: "One-page list of the eight Whole Foods Christmas catering meals for 2026 with servings, listed prices, price per person and the Dec. 22 order-by date."
     alt: "Printable table of eight Whole Foods Christmas catering meals for 2026 with price and price per person"
     data:
@@ -40,9 +40,6 @@ assets:
         - cells: { meal: "Prime Rib Meal", serves: "8", price: "$279.99", per: "35.00" }
           src: 1
           quote: "Prime Rib Meal for 8 $279.99"
-        - cells: { meal: "Cider-Brined Smoked Whole Turkey Meal", serves: "8", price: "$199.99", per: "25.00" }
-          src: 1
-          quote: "Cider-Brined Smoked Whole Turkey Meal for 8 $199.99"
         - cells: { meal: "Classic Whole Roast Turkey Meal", serves: "8", price: "$169.99", per: "21.25" }
           src: 1
           quote: "Classic Whole Roast Turkey Meal for 8 $169.99"
@@ -52,9 +49,12 @@ assets:
         - cells: { meal: "Braised Lamb Shank Meal", serves: "4", price: "$139.99", per: "35.00" }
           src: 1
           quote: "Braised Lamb Shank Meal for 4 $139.99"
+        - cells: { meal: "Heritage Ham Meal", serves: "4", price: "$79.99", per: "20.00" }
+          src: 1
+          quote: "Heritage Ham Meal for 4 $79.99"
       note: "Order by Tue., Dec. 22, 2026. Write your pickup date and time here."
       unconfirmed:
-        - { label: "Pickup dates and Prime member prices", why: "Not on the Christmas Catering page read Dec. 2, 2026" }
+        - { label: "Pickup dates and Prime member prices", why: "Not on the Christmas Catering page read Dec. 14, 2026" }
 hero:
   src: ../../../../assets/news/whole-foods-christmas-dinner-2026-order-by-december-22/whole-foods-christmas-dinner-2026-order-by-december-22.webp
   alt: "Whole Foods Christmas dinner 2026 catering: a Whole Foods Market store front in Colonie, New York, file photo"
@@ -67,9 +67,9 @@ hero:
     author: "Tyler A. McNeil"
     authorUrl: "https://commons.wikimedia.org/wiki/User:CapitalRegion"
 summary:
-  - "Whole Foods Market's Christmas Catering page, read Dec. 2, 2026, says to order Christmas catering by 12/22, which is Tuesday, Dec. 22, 2026."
-  - "The page lists eight Christmas meals for 4 to 12 people, from $139.99 for the Braised Lamb Shank Meal (4 people) to $499.99 for the Holiday Extravaganza (12 people)."
-  - "Computed from the listed prices, the Maple Bourbon Ham Meal is the lowest per person at $20.00, and the Holiday Extravaganza and Beef Tenderloin Meal cost about $41 to $42 per person."
+  - "Whole Foods Market's Christmas Catering page, read Dec. 14, 2026, says to order Christmas catering by 12/22, which is Tuesday, Dec. 22, 2026."
+  - "The page lists eight Christmas meals for 4 to 12 people, from $79.99 for the Heritage Ham Meal (4 people) to $499.99 for the Holiday Extravaganza (12 people)."
+  - "Computed from the listed prices, the Heritage Ham Meal and the Maple Bourbon Ham Meal are the lowest per person at $20.00 each, and the Holiday Extravaganza and Beef Tenderloin Meal cost about $41 to $42 per person."
   - "Pickup dates, Prime member prices and 2026 Christmas Eve and Christmas Day store hours are not posted."
 faq:
   - q: "How much is the Whole Foods prime rib meal for Christmas 2026?"
@@ -84,7 +84,7 @@ sources:
   - title: "Christmas Catering"
     url: "https://www.wholefoodsmarket.com/departments/catering/christmas-catering"
     publisher: "Whole Foods Market"
-    date: "2026-12-02"
+    date: "2026-12-14"
 internalLinks:
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
@@ -103,7 +103,7 @@ downloads:
 draft: false
 ---
 
-**Whole Foods Market's Christmas Catering page, read Dec. 2, 2026, says to order Christmas catering by 12/22, which is Tuesday, Dec. 22.** The page lists eight Christmas meals for 4 to 12 people, priced from $139.99 for the Braised Lamb Shank Meal (4 people) to $499.99 for the Holiday Extravaganza (12 people). Prices are as listed on the national page and can vary by store.
+**Whole Foods Market's Christmas Catering page, read Dec. 14, 2026, says to order Christmas catering by 12/22, which is Tuesday, Dec. 22.** The page lists eight Christmas meals for 4 to 12 people, priced from $79.99 for the Heritage Ham Meal (4 people) to $499.99 for the Holiday Extravaganza (12 people). Prices are as listed on the national page and can vary by store.
 
 The page itself carries no year beside the 12/22 banner, so we read it as this year's Christmas, Friday, Dec. 25, 2026 (see [when is Christmas](/when-is/christmas/)). The table adds a price per person, which we computed by dividing each listed price by the number of guests.
 
@@ -117,12 +117,12 @@ Whole Foods says you can "serve gatherings of 4-12 with one of our 20 chef-inspi
 | Holiday Feast | 12 | $449.99 | $37.50 |
 | Beef Tenderloin Meal | 8 | $329.99 | $41.25 |
 | Prime Rib Meal | 8 | $279.99 | $35.00 |
-| Cider-Brined Smoked Whole Turkey Meal | 8 | $199.99 | $25.00 |
 | Classic Whole Roast Turkey Meal | 8 | $169.99 | $21.25 |
 | Maple Bourbon Ham Meal | 8 | $159.99 | $20.00 |
 | Braised Lamb Shank Meal | 4 | $139.99 | $35.00 |
+| Heritage Ham Meal | 4 | $79.99 | $20.00 |
 
-The Braised Lamb Shank Meal has the lowest listed price but not the lowest price per person: the Maple Bourbon Ham Meal, at $20.00, is lower, followed by the Classic Whole Roast Turkey Meal at $21.25. Among the 12-person meals, the Holiday Feast is $4.17 per person below the Holiday Extravaganza. Each price per person is rounded to the cent.
+The Heritage Ham Meal has the lowest listed price and, with the Maple Bourbon Ham Meal, the lowest price per person at $20.00 each, followed by the Classic Whole Roast Turkey Meal at $21.25. The Braised Lamb Shank Meal, also for 4, is $35.00 per person. Among the 12-person meals, the Holiday Feast is $4.17 per person below the Holiday Extravaganza. Each price per person is rounded to the cent.
 
 The page also lists Christmas appetizers and desserts; we did not record their items or prices.
 
@@ -152,4 +152,4 @@ The free one-page sheet lists all eight meals with servings, the listed price an
 
 ## Sources for the Whole Foods figures
 
-Meals, prices, the 12/22 banner and the 48-hour rule come from Whole Foods Market's Christmas Catering page, read Dec. 2, 2026. The page shows no publication date. The per-person amounts are our own arithmetic.
+Meals, prices, the 12/22 banner and the 48-hour rule come from Whole Foods Market's Christmas Catering page, read Dec. 14, 2026. The page shows no publication date. The per-person amounts are our own arithmetic.
