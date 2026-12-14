@@ -1,6 +1,6 @@
 ---
 title: "When Is Four Christmases on TV in 2026? 8 AMC Airings, Dec. 19-26"
-description: "Four Christmases airs on American Movie Classics (AMC) Sat., Dec. 19 at 11:30 a.m. ET and 7 more times to Dec. 26. All times in ET and PT, free printable PDF."
+description: "Four Christmases airs on American Movie Classics (AMC) Sat., Dec. 19 at 11:30 a.m. ET and 7 more times to Dec. 26. Times in ET and PT, free printable PDF."
 type: news
 publishedAt: "2026-12-14T16:35:00-05:00"
 updatedAt: "2026-12-14T16:35:00-05:00"
@@ -100,11 +100,11 @@ AMC lists the 12:15 a.m. airing under Saturday, Dec. 19, after the 10:15 p.m. sh
 
 ## Which airing is the one to check on Christmas Day?
 
-The 10:30 a.m. slot on Fri., Dec. 25. AMC's page lists two movies at 10:30 a.m. that day, Four Christmases and Fred Claus, and does not explain the overlap. Check your own AMC listing for that slot before you plan around it. The 3 p.m. airing on Christmas Day has no such double listing. Christmas is Fri., Dec. 25 ([when is Christmas](/when-is/christmas/)).
+The 10:30 a.m. slot on Fri., Dec. 25. AMC's page lists two movies at 10:30 a.m. that day, Four Christmases and Fred Claus, and does not explain the overlap. Check your own AMC listing for that slot. The 3 p.m. airing on Christmas Day has no such double listing. Christmas is Fri., Dec. 25 ([when is Christmas](/when-is/christmas/)).
 
 ## Airings already past
 
-AMC's schedule also had Four Christmases on Wed., Dec. 2 at 10 p.m., Tue., Dec. 8 at 5 p.m. and Mon., Dec. 14 at 9 p.m. Those have aired, so the table above starts with the next one.
+AMC's schedule also had Four Christmases on Wed., Dec. 2 at 10 p.m., Tue., Dec. 8 at 5 p.m. and Mon., Dec. 14 at 9 p.m. Those have aired. The table starts with the next one, on Sat., Dec. 19.
 
 ## What else is on AMC in the same marathons?
 

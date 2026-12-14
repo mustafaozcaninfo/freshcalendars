@@ -1,6 +1,6 @@
 ---
 title: "Is Trader Joe's Open on New Year's Day 2027? Closed Jan. 1 Last Year"
-description: "Trader Joe's has not announced 2027 New Year's hours. Last year it was closed Jan. 1 and closed at 5 p.m. Dec. 31. Sources side by side and a free printable."
+description: "Trader Joe's has not announced 2027 New Year's hours. Last year it was closed Jan. 1 and closed at 5 p.m. Dec. 31. Sources side by side, free printable."
 type: news
 publishedAt: "2026-12-14T16:36:00-05:00"
 updatedAt: "2026-12-14T16:36:00-05:00"
