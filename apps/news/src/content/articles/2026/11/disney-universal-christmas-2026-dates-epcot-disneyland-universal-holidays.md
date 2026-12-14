@@ -3,7 +3,7 @@ title: "EPCOT Festival of the Holidays 2026: Nov. 27 to Dec. 30, 34 Days"
 description: "Experimental Prototype Community of Tomorrow (EPCOT) holds its Festival of the Holidays Nov. 27 to Dec. 30, 2026. Table of Disneyland and Universal dates."
 type: news
 publishedAt: "2026-11-05T23:25:00-05:00"
-updatedAt: "2026-11-21T15:46:00-05:00"
+updatedAt: "2026-12-13T19:40:00-05:00"
 authors: [jessica-hartwell]
 dateline: "Orlando"
 category: entertainment
@@ -75,6 +75,18 @@ sources:
     url: "https://disneyland.disney.go.com/"
     publisher: "Disneyland Resort"
     date: "2026-11-14"
+  - title: "Christmas Fantasy Parade | Disneyland Resort"
+    url: "https://disneyland.disney.go.com/entertainment/disneyland/christmas-fantasy-parade/"
+    publisher: "Disneyland Resort"
+    date: "2026-12-13"
+  - title: "Disneyland Holiday Entertainment: Christmas Parade, Fireworks, and More"
+    url: "https://disneyparksblog.com/disneyland/disneyland-holiday-entertainment-christmas-parade-fireworks-and-more/"
+    publisher: "Disney Parks Blog"
+    date: "2026-11-12"
+  - title: "Universal Orlando Holiday Parade featuring Macy's | Universal Orlando"
+    url: "https://www.universalorlando.com/webcontent/en/us/things-to-do/events/universals-holiday-parade"
+    publisher: "Universal Orlando Resort"
+    date: "2026-12-13"
   - title: "Universal Orlando Resort"
     url: "https://www.universalorlando.com/"
     publisher: "Universal Orlando Resort"
@@ -115,8 +127,9 @@ assets:
       - ["Wed., Nov. 25 to Wed., Jan. 6, 2027", "Guardians of the Galaxy: Cosmic Rewind holiday tracks, EPCOT"]
       - ["Fri., Nov. 27 to Wed., Dec. 30", "EPCOT International Festival of the Holidays (34 days)"]
       - ["Fri., Nov. 27 to Wed., Dec. 30", "Candlelight Processional, nightly at 4:45, 6:30 and 8:00 p.m. EST, America Gardens Theatre (narrators in the story)"]
-      - ["Not yet announced", "A Christmas Fantasy Parade and Universal Holiday Parade featuring Macy's dates and times"]
-    note: "Source: Disney Parks Blog and Disneyland Resort, read Nov. 14, 2026; Universal Orlando, read Nov. 5, 2026."
+      - ["Fri., Nov. 13 to Wed., Jan. 6, 2027", "A Christmas Fantasy Parade, Disneyland (may not run every day; showtimes in the Disneyland app)"]
+      - ["Sat., Nov. 14 to Sun., Jan. 3, 2027", "Universal's Holiday Parade featuring Macy's, Universal Orlando (showtimes in the Universal Orlando app)"]
+    note: "Source: Disney Parks Blog and Disneyland Resort, read Dec. 13, 2026; Universal Orlando, read Dec. 13, 2026."
     description: "A one-page list of the start and end dates for EPCOT, Disney World, Disneyland Resort and Universal Orlando holiday events in 2026, with ticket notes."
     alt: "Printable list of Disney and Universal holiday event dates for 2026, from Nov. 7 to Jan. 6, 2027"
 ---
@@ -172,11 +185,11 @@ The Disney Parks Blog says the Walt Disney World holiday season runs from Nov. 1
 
 ## What are the Disneyland Resort holiday dates?
 
-The Disney Parks Blog foodie guide of Nov. 4, 2026 says Disneyland Resort is "bringing plenty of seasonal flavors to unwrap from November 13, 2026, through January 6, 2027." Disney Festival of Holidays at Disney California Adventure returns for the same dates, according to the Disney Parks Blog. Disneyland's home page and the Disney Parks Blog guide of Nov. 13 name A Christmas Fantasy Parade and "it's a small world" Holiday, but neither gives parade dates or times, so those are not yet announced here.
+The Disney Parks Blog foodie guide of Nov. 4, 2026 says Disneyland Resort is "bringing plenty of seasonal flavors to unwrap from November 13, 2026, through January 6, 2027." Disney Festival of Holidays at Disney California Adventure returns for the same dates, according to the Disney Parks Blog. Disneyland's home page and the Disney Parks Blog guide of Nov. 13 name A Christmas Fantasy Parade and "it's a small world" Holiday. The parade's Disneyland Resort page gives its dates as November 13, 2026, through January 6, 2027, which is Friday, Nov. 13 to Wednesday, Jan. 6, 2027, down Main Street, U.S.A. That page notes the parade "may not occur daily and showtimes are subject to change," so check the Disneyland app for showtimes.
 
 ## What are the Universal Orlando holiday dates?
 
-Universal Orlando lists its holidays from Nov. 14, 2026 to Jan. 3, 2027, and they have begun. Its holiday page names Christmas in The Wizarding World of Harry Potter across three theme parks, and an optional reserved viewing area for the Universal Holiday Parade featuring Macy's. Parade and show dates and times were not on the pages we read.
+Universal Orlando lists its holidays from Nov. 14, 2026 to Jan. 3, 2027, and they have begun. Its holiday page names Christmas in The Wizarding World of Harry Potter across three theme parks, and an optional reserved viewing area for the Universal Holiday Parade featuring Macy's. Its Universal's Holiday Parade featuring Macy's page lists event dates of Nov. 14, 2026 to Jan. 3, 2027, which is Saturday, Nov. 14 to Sunday, Jan. 3, and sends guests to the Universal Orlando Resort mobile app for the most up-to-date information, so showtimes are in the app.
 
 Two other events have their own windows. The Grinch & Friends Character Breakfast runs on select dates from Nov. 14, 2026 to Jan. 3, 2027 and needs separate Islands of Adventure admission. The Universal Holiday Tour, a guided daytime tour, runs on select dates from Nov. 14, 2026 to Jan. 2, 2027, with reservations required and separate park admission. We found no price for the tour.
 
