@@ -81,7 +81,7 @@ internalLinks:
     label: "When is Christmas Eve?"
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
-related: [christmas-movies-on-tv-2026-schedule-by-channel, christmas-movie-bingo-2026-printable-cards, christmas-vacation-on-tv-2026-amc-schedule]
+related: [christmas-movies-on-tv-2026-schedule-by-channel, disney-a-christmas-carol-on-tv-2026-freeform-schedule, christmas-vacation-on-tv-2026-amc-schedule]
 downloads:
   - group: "A Christmas Story Marathon 2026 Watch Sheet printables"
     title: "A Christmas Story Marathon 2026 Watch Sheet, Dec. 24"

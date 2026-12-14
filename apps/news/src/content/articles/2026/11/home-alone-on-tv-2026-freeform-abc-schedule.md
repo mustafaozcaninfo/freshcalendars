@@ -120,7 +120,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
-related: [santa-clause-on-tv-2026-freeform-schedule, christmas-movies-on-tv-2026-schedule-by-channel, abc-christmas-schedule-2026-cma-country-christmas-disney-parade]
+related: [santa-clause-on-tv-2026-freeform-schedule, nightmare-before-christmas-on-tv-2026-freeform-schedule, abc-christmas-schedule-2026-cma-country-christmas-disney-parade]
 downloads:
   - group: "Home Alone on TV 2026 Watch Sheet printables"
     title: "Home Alone on TV 2026 Watch Sheet: All 35 Airings"

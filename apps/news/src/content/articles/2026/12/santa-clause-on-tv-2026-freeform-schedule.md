@@ -93,7 +93,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
-related: [christmas-movies-on-tv-2026-schedule-by-channel, home-alone-on-tv-2026-freeform-abc-schedule]
+related: [christmas-movies-on-tv-2026-schedule-by-channel, home-alone-on-tv-2026-freeform-abc-schedule, disney-a-christmas-carol-on-tv-2026-freeform-schedule]
 downloads:
   - group: "The Santa Clause on TV 2026 Schedule Printable printables"
     title: "The Santa Clause on TV 2026 Schedule Printable"
