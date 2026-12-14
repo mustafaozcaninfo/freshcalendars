@@ -99,7 +99,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [holiday-menus-2026-every-chain-tracker, starbucks-holiday-menu-2026-red-cup-day-date, wendys-christmas-day-2026-open-hours]
+related: [holiday-menus-2026-every-chain-tracker, wendys-frosty-key-tag-2027-3-dollars-on-sale-until-january-31, wendys-christmas-day-2026-open-hours]
 draft: false
 ---
 
