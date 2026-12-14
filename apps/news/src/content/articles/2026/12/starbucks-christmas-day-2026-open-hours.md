@@ -89,7 +89,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/holidays/"
     label: "2026 holidays list"
-related: [christmas-eve-christmas-day-2026-store-hours, starbucks-december-2026-snowcap-marshmallow-bearista-december-1, pf-changs-open-christmas-day-2026-2-to-9-pm-holiday-menu]
+related: [christmas-eve-christmas-day-2026-store-hours, starbucks-december-2026-snowcap-marshmallow-bearista-december-1, is-starbucks-open-new-years-day-2027-new-years-eve-hours]
 downloads:
   - group: "Starbucks Christmas Hours 2026 and What 2025 Looked Like printables"
     title: "Starbucks Christmas Hours 2026 and What 2025 Looked Like"

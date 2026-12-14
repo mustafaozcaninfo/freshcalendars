@@ -113,7 +113,7 @@ internalLinks:
     label: "When is Christmas?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [restaurants-open-thanksgiving-2026-hours-by-chain, waffle-house-christmas-day-2026-open-hours, christmas-eve-christmas-day-2026-store-hours]
+related: [restaurants-open-thanksgiving-2026-hours-by-chain, waffle-house-christmas-day-2026-open-hours, is-chick-fil-a-open-new-years-day-2027-new-years-eve-hours]
 downloads:
   - group: "Chick-fil-A Holiday Hours 2026 printables"
     title: "Chick-fil-A Holiday Hours 2026: Thanksgiving to Jan. 1, 2027"
