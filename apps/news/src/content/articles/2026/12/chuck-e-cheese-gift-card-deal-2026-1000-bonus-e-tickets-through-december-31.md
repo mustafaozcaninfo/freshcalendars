@@ -117,7 +117,7 @@ They are not usable at once. The release says they "are delivered via email imme
 
 ## What is the $15 bonus card offer?
 
-The gift cards page reads: "Buy a $50 Gift Card Online, Get a $15 Bonus Card!" It adds "Online gift card offer valid through 12/31/26." Bonus cards are "valid 1/1/27–2/28/27 at participating locations," the limit is four per guest and the page lists the offer for U.S. buyers only.
+The gift cards page reads: "Buy a $50 Gift Card Online, Get a $15 Bonus Card!" It adds "Online gift card offer valid through 12/31/26." Bonus cards are "valid 1/1/27–2/28/27 at participating locations," that is, from Jan. 1 to Feb. 28, 2027, the limit is four per guest and the page lists the offer for U.S. buyers only.
 
 The page lists no start date, and neither source says whether this offer and the bonus E-Tickets can be combined. They are different products: a bonus card against bonus E-Tickets.
 
