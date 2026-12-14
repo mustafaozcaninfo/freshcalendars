@@ -72,14 +72,24 @@ assets:
       note: "Tick each item as it goes in the cart. Excludes AK, HI, OK, PR and WI for the ham basket."
 hero:
   src: ../../../../assets/news/walmart-holiday-ham-meal-basket-2026-feeds-10-for-35/walmart-holiday-ham-meal-basket-2026-feeds-10-for-35.webp
-  alt: "Home and pharmacy entrance of the Walmart Supercenter in Lake Park, Florida, file photo, Walmart holiday ham meal basket 2026"
-  caption: "File photo of the Walmart Supercenter in Lake Park, Florida, by FLGALine1999; not a picture of the meal basket."
-  credit: "Photo: FLGALine1999 / Wikimedia Commons, cropped, edited"
+  alt: "Slices of a spiral-cut glazed ham, file photo for the Walmart holiday ham meal basket 2026"
+  caption: "File photo of a spiral-cut glazed ham by @joefoodie; it is not the ham sold in Walmart's basket."
+  credit: "Photo: @joefoodie from USA / Wikimedia Commons, cropped, edited"
   license:
-    name: "CC0"
-    url: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-    source: "https://commons.wikimedia.org/wiki/File:Walmart_Supercenter_-_Lake_Park,_FL.jpg"
-    author: "FLGALine1999"
+    name: "CC BY 2.0"
+    url: "https://creativecommons.org/licenses/by/2.0"
+    source: "https://commons.wikimedia.org/wiki/File:Spiral_glazed_ham.jpg"
+    author: "@joefoodie from USA"
+    authorUrl: "https://www.flickr.com/people/98178986@N00"
+downloads:
+  - group: "Walmart Holiday Ham Meal Basket 2026 printables"
+    title: "Walmart Holiday Ham Meal Basket 2026: Items and Last Dates"
+    description: "One page with the Walmart Holiday Ham Meal Basket items, the $35 price for 10 people and the last dates to buy it and to shop on Christmas Eve 2026."
+    preview: ../../../../assets/news/walmart-holiday-ham-meal-basket-2026/walmart-holiday-ham-meal-basket-2026-items-dates.png
+    alt: "Printable checklist of the Walmart Holiday Ham Meal Basket items and last shopping dates for Dec. 24 to 28, 2026"
+    pdf: "/news/downloads/walmart-holiday-ham-meal-basket-2026/walmart-holiday-ham-meal-basket-2026-items-dates.pdf"
+    png: "/news/downloads/walmart-holiday-ham-meal-basket-2026/walmart-holiday-ham-meal-basket-2026-items-dates.png"
+    pages: 1
 summary:
   - "Walmart's Holiday Ham Meal Basket serves 10 people for $35, or $3.50 per person, and is sold as a one-click basket from Dec. 1 through Dec. 24, 2026."
   - "Walmart's turkey meal basket also serves 10 for $35 and is available through Dec. 24, 2026; it has 17 unique products and 26 total items, against 19 items in the ham basket."

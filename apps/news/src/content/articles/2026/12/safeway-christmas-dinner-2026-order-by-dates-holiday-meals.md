@@ -79,7 +79,7 @@ internalLinks:
     label: "When is Christmas?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [is-safeway-open-christmas-day-2026-christmas-eve-hours, whole-foods-christmas-dinner-2026-order-by-december-22, christmas-dinner-2026-planner-cooking-timeline-printable]
+related: [is-safeway-open-christmas-day-2026-christmas-eve-hours, whole-foods-christmas-dinner-2026-order-by-december-22, stop-and-shop-holiday-feast-2026-feeds-8-under-40]
 downloads:
   - group: "Safeway Christmas Dinner 2026 printables"
     title: "Safeway Christmas Dinner 2026: Order-By Dates"

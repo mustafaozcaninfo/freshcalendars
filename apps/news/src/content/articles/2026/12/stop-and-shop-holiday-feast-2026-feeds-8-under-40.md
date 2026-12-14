@@ -104,6 +104,15 @@ internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
 related: [is-stop-and-shop-open-christmas-day-2026-christmas-eve-hours, publix-christmas-dinner-2026-holiday-meals-48-hours, wegmans-christmas-dinner-2026-ham-dinner-for-12-under-60]
+downloads:
+  - group: "Stop & Shop Holiday Feast 2026 printables"
+    title: "Stop & Shop Holiday Feast 2026: Shopping List and Dates"
+    description: "One-page checklist of the eight items in Stop & Shop's holiday feast for eight under $40, with the Dec. 4 price match and Dec. 11 to 24 feast dates."
+    preview: ../../../../assets/news/stop-and-shop-holiday-feast-2026/stop-and-shop-holiday-feast-2026-shopping-list.png
+    alt: "Printable checklist of the eight items in the Stop & Shop holiday feast for eight under $40, with dates for Dec. 2026"
+    pdf: "/news/downloads/stop-and-shop-holiday-feast-2026/stop-and-shop-holiday-feast-2026-shopping-list.pdf"
+    png: "/news/downloads/stop-and-shop-holiday-feast-2026/stop-and-shop-holiday-feast-2026-shopping-list.png"
+    pages: 1
 draft: false
 ---
 
@@ -128,7 +137,7 @@ The release names these items under the heading "A Holiday Feast for Eight Under
 
 Source: Stop & Shop news release, Dec. 8, 2026.
 
-The release gives no price for any single item and no weight for the ham, so the total cannot be checked from the page. Dividing the stated "under $40" by eight servings gives under $5 a person, the same figure the release states.
+The release gives no price for any single item and no weight for the ham, so the total cannot be checked from the page. Dividing the "under $40" in the release by eight servings gives under $5 a person, the same figure the release gives.
 
 ## Which dates matter for the Stop & Shop deal?
 

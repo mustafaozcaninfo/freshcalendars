@@ -2,8 +2,8 @@
 title: "Hy-Vee Christmas Meals 2026: Order by Dec. 22, Pickup by 4 p.m."
 description: "Hy-Vee takes Christmas meal orders until 11:59 p.m. Dec. 22; pickup runs to 4 p.m. Dec. 24. Week table with weekdays and a free printable PDF."
 type: news
-publishedAt: "2026-12-14T02:40:00-05:00"
-updatedAt: "2026-12-14T02:40:00-05:00"
+publishedAt: "2026-12-14T06:00:00-05:00"
+updatedAt: "2026-12-14T06:00:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["hy-vee christmas dinner 2026", "hy-vee holiday meals christmas", "hy-vee christmas meal order deadline", "is hy-vee open christmas day 2026"]
@@ -92,6 +92,15 @@ internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
 related: [is-hy-vee-open-christmas-day-2026-christmas-eve-hours, publix-christmas-dinner-2026-holiday-meals-48-hours, safeway-christmas-dinner-2026-order-by-dates-holiday-meals]
+downloads:
+  - group: "Hy-Vee Christmas Meals 2026 printables"
+    title: "Hy-Vee Christmas Meals 2026: Order and Pickup Dates"
+    description: "One page with the Hy-Vee Christmas 2026 order-by day, Christmas Eve pickup time, store closing day and deal windows, with weekdays."
+    preview: ../../../../assets/news/hy-vee-christmas-meals-2026/hy-vee-christmas-meals-2026-dates.png
+    alt: "Printable table of Hy-Vee Christmas 2026 dates: order by Dec. 22, pickup until 4 p.m. Dec. 24, stores closed Dec. 25"
+    pdf: "/news/downloads/hy-vee-christmas-meals-2026/hy-vee-christmas-meals-2026-dates.pdf"
+    png: "/news/downloads/hy-vee-christmas-meals-2026/hy-vee-christmas-meals-2026-dates.png"
+    pages: 1
 draft: false
 ---
 
