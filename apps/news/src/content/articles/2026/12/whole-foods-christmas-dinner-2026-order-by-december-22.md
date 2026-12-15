@@ -3,7 +3,7 @@ title: "Whole Foods Christmas Dinner 2026: Order by Dec. 22, From $79.99"
 description: "Whole Foods says order Christmas catering by 12/22. Eight meals for 4 to 12 people, $79.99 to $499.99, with a computed price per person and a printable."
 type: news
 publishedAt: "2026-12-02T14:40:00-05:00"
-updatedAt: "2026-12-14T17:30:00-05:00"
+updatedAt: "2026-12-15T17:20:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["whole foods christmas dinner 2026", "whole foods christmas catering order deadline", "whole foods prime rib meal price", "whole foods holiday meals 2026"]
@@ -70,14 +70,14 @@ summary:
   - "Whole Foods Market's Christmas Catering page, read Dec. 14, 2026, says to order Christmas catering by 12/22, which is Tuesday, Dec. 22, 2026."
   - "The page lists eight Christmas meals for 4 to 12 people, from $79.99 for the Heritage Ham Meal (4 people) to $499.99 for the Holiday Extravaganza (12 people)."
   - "Computed from the listed prices, the Heritage Ham Meal and the Maple Bourbon Ham Meal are the lowest per person at $20.00 each, and the Holiday Extravaganza and Beef Tenderloin Meal cost about $41 to $42 per person."
-  - "Pickup dates, Prime member prices and 2026 Christmas Eve and Christmas Day store hours are not posted."
+  - "Whole Foods' Holiday Store Hours page says \"We're closed on Christmas Day\" and that many stores open modified hours on Christmas Eve, with times on each store's page. Pickup dates and Prime member prices are not posted."
 faq:
   - q: "How much is the Whole Foods prime rib meal for Christmas 2026?"
     a: "The Prime Rib Meal for 8 is $279.99 on the Christmas Catering page, which works out to $35.00 per person. Prices can vary by store."
   - q: "Does the 48-hour rule change the Dec. 22 date?"
     a: "The page states both. A pickup at 5 p.m. on Thu., Dec. 24 needs an order placed 48 hours earlier, at 5 p.m. on Tue., Dec. 22. Whole Foods has not posted pickup dates."
   - q: "Are Whole Foods stores open on Christmas Day 2026?"
-    a: "Whole Foods has not posted 2026 holiday hours. Our Christmas Eve and Christmas Day store hours roundup is updated as chains publish them."
+    a: "No. Whole Foods' Holiday Store Hours page says \"We're closed on Christmas Day.\" It also says many stores open modified hours on Christmas Eve and to check your local store page; no chain-wide Christmas Eve time is posted. Our Christmas Eve and Christmas Day store hours roundup tracks what chains publish."
   - q: "Does Whole Foods list Christmas appetizers and desserts?"
     a: "Yes, the Christmas Catering page also lists appetizers and desserts. We did not record their items or prices."
 sources:
@@ -85,6 +85,10 @@ sources:
     url: "https://www.wholefoodsmarket.com/departments/catering/christmas-catering"
     publisher: "Whole Foods Market"
     date: "2026-12-14"
+  - title: "Holiday Store Hours"
+    url: "https://www.wholefoodsmarket.com/company-info/holiday-store-hours"
+    publisher: "Whole Foods Market"
+    date: "2026-12-15"
 internalLinks:
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
@@ -138,9 +142,11 @@ The same page has a general rule: "All catering orders must be placed 48 hours a
 | Dec. 24 | Thursday | Christmas Eve; a pickup that day needs the order 48 hours ahead, by the page's rule |
 | Dec. 25 | Friday | Christmas Day |
 
-## Does Whole Foods have Prime prices or posted holiday hours?
+## Is Whole Foods open on Christmas Eve and Christmas Day?
 
-Not on the page we read. Prime member prices and pickup dates are not listed, and Whole Foods has not posted 2026 holiday hours. Our [Christmas Eve and Christmas Day 2026 store hours](/news/christmas-eve-christmas-day-2026-store-hours/) roundup tracks what chains have published, and the [Trader Joe's Christmas hours](/news/is-trader-joes-open-christmas-day-2026-christmas-eve-hours/) story covers another grocer. Check your store's page before you plan the pickup trip.
+Whole Foods Market's Holiday Store Hours page, read Dec. 15, 2026, says: "We're closed on Christmas Day." It also says: "Many of our stores are open for modified hours on Thanksgiving, Christmas Eve, New Year's Eve and New Year's Day," and "Check your local store page for details." The page lists no chain-wide Christmas Eve times, so the hours for a pickup trip on Dec. 24 are on each store's page. The page shows no publication date.
+
+The Christmas Catering page does not list Prime member prices or pickup dates. Our [Christmas Eve and Christmas Day 2026 store hours](/news/christmas-eve-christmas-day-2026-store-hours/) roundup tracks what chains have published, and the [Trader Joe's Christmas hours](/news/is-trader-joes-open-christmas-day-2026-christmas-eve-hours/) story covers another grocer. Check your store's page before you plan the pickup trip.
 
 ## How to plan the rest of the Christmas dinner
 
