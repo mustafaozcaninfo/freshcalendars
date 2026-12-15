@@ -66,7 +66,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [college-football-bowl-schedule-2026-27-dates-times-tv-cfp, cfp-national-championship-2027-date-kickoff-time-las-vegas, army-navy-game-2026-date-kickoff-time-metlife-stadium-tv]
+related: [cfp-first-round-2026-schedule-kickoff-times-tv-december-18-19, college-football-bowl-schedule-2026-27-dates-times-tv-cfp, cfp-national-championship-2027-date-kickoff-time-las-vegas]
 assets:
   overlay: true
   kicker: "CFP quarterfinals, Dec. 30 and Jan. 1"
