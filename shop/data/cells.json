@@ -2473,7 +2473,7 @@
   },
   {
    "cat": "l-shaped-desks",
-   "status": "open",
+   "status": "live",
    "test": "wave-6",
    "want": 40,
    "min_price": 80,
@@ -2492,11 +2492,14 @@
     "parent_id": 365,
     "subtitle": "L-shaped desks compared by both side lengths, depth, weight capacity and storage from each listing.",
     "meta_title": "L-Shaped Desks by Size"
-   }
+   },
+   "live": "2026-12-15",
+   "cid": 390,
+   "products": 38
   },
   {
    "cat": "computer-desks-60-inch-and-wider",
-   "status": "open",
+   "status": "live",
    "test": "wave-6",
    "want": 40,
    "min_price": 80,
@@ -2515,7 +2518,10 @@
     "parent_id": 365,
     "subtitle": "Desks 60 inches and wider compared by width, depth, weight capacity and drawers from each listing.",
     "meta_title": "Computer Desks, 60 Inches and Wider"
-   }
+   },
+   "live": "2026-12-15",
+   "cid": 391,
+   "products": 28
   },
   {
    "cat": "desks-with-file-drawers",
@@ -2745,6 +2751,342 @@
     "parent_id": 335,
     "subtitle": "Clamp desk lamps compared by bar width, watts, color temperatures and arm reach from each listing.",
     "meta_title": "Clamp Desk Lamps"
+   }
+  },
+  {
+   "cat": "mail-sorters-and-literature-organizers",
+   "status": "open",
+   "test": "wave-6",
+   "want": 40,
+   "min_price": 50,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "literature organizers and mail sorters with a stated number of compartments",
+   "must": "compartment|slot",
+   "queries": [
+    "literature organizer mail sorter 36 compartments",
+    "adjustable literature organizer 24 compartment wood",
+    "mailroom sorter 72 slot classroom mailbox"
+   ],
+   "added": "2026-12-15",
+   "scan": "2026-12-15 pm",
+   "new": {
+    "title": "Mail Sorters and Literature Organizers by Compartments",
+    "parent_id": 365,
+    "subtitle": "Mail sorters and literature organizers compared by compartment count, compartment size, material and overall size from each listing.",
+    "meta_title": "Mail Sorters and Literature Organizers by Compartments"
+   }
+  },
+  {
+   "cat": "document-cameras",
+   "status": "open",
+   "test": "wave-6",
+   "want": 40,
+   "min_price": 50,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "document cameras for a desk or classroom",
+   "must": "document camera",
+   "queries": [
+    "document camera 4k usb for teachers",
+    "document camera 13mp a3 auto focus",
+    "wireless document camera hdmi classroom"
+   ],
+   "added": "2026-12-15",
+   "scan": "2026-12-15 pm",
+   "new": {
+    "title": "Document Cameras by Resolution",
+    "parent_id": 335,
+    "subtitle": "Document cameras compared by resolution, capture area, connections and focus from each listing.",
+    "meta_title": "Document Cameras by Resolution"
+   }
+  },
+  {
+   "cat": "under-desk-keyboard-trays",
+   "status": "open",
+   "test": "wave-6",
+   "want": 40,
+   "min_price": 40,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "keyboard trays that mount or clamp under a desk",
+   "must": "keyboard tray",
+   "queries": [
+    "under desk keyboard tray clamp on 27 inch",
+    "keyboard tray under desk slide out 30 inch",
+    "adjustable keyboard tray under desk tilt swivel"
+   ],
+   "added": "2026-12-15",
+   "scan": "2026-12-15 pm",
+   "new": {
+    "title": "Under-Desk Keyboard Trays by Width",
+    "parent_id": 365,
+    "subtitle": "Under-desk keyboard trays compared by tray width, mount type, slide length and desk thickness held from each listing.",
+    "meta_title": "Under-Desk Keyboard Trays by Width"
+   }
+  },
+  {
+   "cat": "monitor-stands-with-drawers",
+   "status": "open",
+   "test": "wave-6",
+   "want": 40,
+   "min_price": 40,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "monitor stands and risers with a drawer or storage",
+   "must": "monitor (stand|riser)",
+   "queries": [
+    "dual monitor stand riser with drawer 42 inch",
+    "monitor stand riser with drawer and usb ports",
+    "wood monitor riser 2 tier with storage 39 inch"
+   ],
+   "added": "2026-12-15",
+   "scan": "2026-12-15 pm",
+   "new": {
+    "title": "Monitor Stands with Drawers",
+    "parent_id": 365,
+    "subtitle": "Monitor stands with drawers compared by length, weight capacity, drawers and ports from each listing.",
+    "meta_title": "Monitor Stands with Drawers"
+   }
+  },
+  {
+   "cat": "office-chair-mats-tempered-glass",
+   "status": "open",
+   "test": "wave-6",
+   "want": 40,
+   "min_price": 60,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "tempered glass chair mats for an office chair",
+   "must": "chair mat",
+   "queries": [
+    "tempered glass chair mat 46 x 53",
+    "glass chair mat for carpet 36 x 46",
+    "glass office chair mat 48 x 60 1/4 inch thick"
+   ],
+   "added": "2026-12-15",
+   "scan": "2026-12-15 pm",
+   "new": {
+    "title": "Tempered Glass Chair Mats by Size",
+    "parent_id": 365,
+    "subtitle": "Tempered glass chair mats compared by size, thickness, stated weight capacity and edges from each listing.",
+    "meta_title": "Tempered Glass Chair Mats by Size"
+   }
+  },
+  {
+   "cat": "moving-gear-wall-clocks",
+   "status": "open",
+   "test": "wave-6",
+   "want": 40,
+   "min_price": 40,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "wall clocks with visible moving gears",
+   "must": "gear",
+   "queries": [
+    "moving gear wall clock large 24 inch",
+    "steampunk wall clock with moving gears 20 inch",
+    "industrial gear wall clock 27 inch real moving gears"
+   ],
+   "added": "2026-12-15",
+   "scan": "2026-12-15 pm",
+   "new": {
+    "title": "Moving Gear Wall Clocks by Size",
+    "parent_id": 128,
+    "subtitle": "Moving gear wall clocks compared by diameter, material, battery type and movement from each listing.",
+    "meta_title": "Moving Gear Wall Clocks by Size"
+   }
+  },
+  {
+   "cat": "conference-speakerphones",
+   "status": "open",
+   "test": "wave-6",
+   "want": 40,
+   "min_price": 50,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "speakerphones for meetings that connect by USB or Bluetooth",
+   "must": "speakerphone|conference speaker",
+   "queries": [
+    "conference speakerphone bluetooth usb 360 microphone",
+    "usb speakerphone 6 microphones daisy chain",
+    "conference room speaker and microphone 16 ft pickup"
+   ],
+   "added": "2026-12-15",
+   "scan": "2026-12-15 pm",
+   "new": {
+    "title": "Conference Speakerphones by Microphones and Range",
+    "parent_id": 335,
+    "subtitle": "Conference speakerphones compared by microphone count, pickup range, connections and battery from each listing.",
+    "meta_title": "Conference Speakerphones by Microphones and Range"
+   }
+  },
+  {
+   "cat": "shipping-scales-440-lb",
+   "status": "open",
+   "test": "wave-6",
+   "want": 40,
+   "min_price": 40,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "digital shipping and postal scales with a stated capacity",
+   "must": "scale",
+   "queries": [
+    "shipping scale 440 lb digital postal",
+    "postal scale 110 lb with usb and adapter",
+    "heavy duty shipping scale 660 lb stainless platform"
+   ],
+   "added": "2026-12-15",
+   "scan": "2026-12-15 pm",
+   "new": {
+    "title": "Shipping Scales by Capacity",
+    "parent_id": 335,
+    "subtitle": "Shipping scales compared by capacity, readability, platform size and power from each listing.",
+    "meta_title": "Shipping Scales by Capacity"
+   }
+  },
+  {
+   "cat": "wall-file-organizers-5-pocket",
+   "status": "open",
+   "test": "wave-6",
+   "want": 40,
+   "min_price": 40,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "wall-mounted file organizers with a stated number of pockets or tiers",
+   "must": "pocket|tier",
+   "queries": [
+    "wall file organizer 5 pocket hanging metal",
+    "wall mounted file holder 6 tier mesh",
+    "hanging wall file organizer 10 pocket wood"
+   ],
+   "added": "2026-12-15",
+   "scan": "2026-12-15 pm",
+   "new": {
+    "title": "Wall File Organizers by Pockets",
+    "parent_id": 365,
+    "subtitle": "Wall file organizers compared by pocket count, pocket size, material and mounting from each listing.",
+    "meta_title": "Wall File Organizers by Pockets"
+   }
+  },
+  {
+   "cat": "desktop-hutches-and-desk-shelves",
+   "status": "open",
+   "test": "wave-6",
+   "want": 40,
+   "min_price": 50,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "hutches and shelf units that stand on a desktop",
+   "must": "hutch|desktop (book)?shel",
+   "queries": [
+    "desk hutch desktop bookshelf 47 inch",
+    "desktop hutch organizer with drawers 39 inch",
+    "desk shelf hutch 3 tier wood 55 inch"
+   ],
+   "added": "2026-12-15",
+   "scan": "2026-12-15 pm",
+   "new": {
+    "title": "Desk Hutches and Desktop Shelves by Width",
+    "parent_id": 365,
+    "subtitle": "Desk hutches and desktop shelves compared by width, tiers, height and material from each listing.",
+    "meta_title": "Desk Hutches and Desktop Shelves by Width"
+   }
+  },
+  {
+   "cat": "drafting-tables-adjustable-tilt",
+   "status": "open",
+   "test": "wave-6",
+   "want": 40,
+   "min_price": 80,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "drafting and drawing tables with a tilting top",
+   "must": "draft",
+   "queries": [
+    "drafting table adjustable tilt 40 inch",
+    "drafting desk with drawers tiltable tabletop",
+    "glass drafting table adjustable height 42 inch"
+   ],
+   "added": "2026-12-15",
+   "scan": "2026-12-15 pm",
+   "new": {
+    "title": "Drafting Tables with a Tilting Top",
+    "parent_id": 365,
+    "subtitle": "Drafting tables compared by top size, tilt range, height range and storage from each listing.",
+    "meta_title": "Drafting Tables with a Tilting Top"
+   }
+  },
+  {
+   "cat": "portable-inkless-printers",
+   "status": "open",
+   "test": "wave-6",
+   "want": 40,
+   "min_price": 60,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "portable printers the listing states print without ink",
+   "must": "portable",
+   "queries": [
+    "portable printer inkless thermal bluetooth 8.5 x 11",
+    "portable thermal printer letter a4 wireless",
+    "mobile printer for travel no ink 300dpi"
+   ],
+   "added": "2026-12-15",
+   "scan": "2026-12-15 pm",
+   "new": {
+    "title": "Portable Inkless Printers",
+    "parent_id": 335,
+    "subtitle": "Portable inkless printers compared by paper size, resolution, connection and battery from each listing.",
+    "meta_title": "Portable Inkless Printers"
+   }
+  },
+  {
+   "cat": "comb-binding-machines",
+   "status": "open",
+   "test": "wave-6",
+   "want": 40,
+   "min_price": 40,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "comb, wire and coil binding machines",
+   "must": "binding",
+   "queries": [
+    "comb binding machine 21 hole 450 sheet",
+    "coil binding machine electric 46 holes",
+    "wire binding machine 34 hole 3:1"
+   ],
+   "added": "2026-12-15",
+   "scan": "2026-12-15 pm",
+   "new": {
+    "title": "Binding Machines by Holes and Sheet Capacity",
+    "parent_id": 335,
+    "subtitle": "Binding machines compared by hole count, punch capacity, binding capacity and binding type from each listing.",
+    "meta_title": "Binding Machines by Holes and Sheet Capacity"
+   }
+  },
+  {
+   "cat": "bill-counters-counterfeit-detection",
+   "status": "open",
+   "test": "wave-6",
+   "want": 40,
+   "min_price": 60,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "money counting machines with counterfeit detection the listing names",
+   "must": "bill counter|money counter",
+   "queries": [
+    "money counter machine counterfeit detection uv mg",
+    "mixed denomination bill counter 2 cis",
+    "bill counter 1300 bills per minute value count"
+   ],
+   "added": "2026-12-15",
+   "scan": "2026-12-15 pm",
+   "new": {
+    "title": "Bill Counters with Counterfeit Detection",
+    "parent_id": 335,
+    "subtitle": "Bill counters compared by counting speed, detection types named, hopper capacity and modes from each listing.",
+    "meta_title": "Bill Counters with Counterfeit Detection"
    }
   }
  ],
