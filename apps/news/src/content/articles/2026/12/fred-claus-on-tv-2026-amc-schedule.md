@@ -2,8 +2,8 @@
 title: "Fred Claus on TV 2026: AMC Airs It Twice on Christmas Day"
 description: "Fred Claus airs on American Movie Classics (AMC) Fri., Dec. 25 at 10:30 a.m. and 11:30 p.m. ET/PT. All 5 airings with ET and PT times and a free printable."
 type: news
-publishedAt: "2026-12-14T22:40:00-05:00"
-updatedAt: "2026-12-14T22:40:00-05:00"
+publishedAt: "2026-12-14T23:41:00-05:00"
+updatedAt: "2026-12-14T23:41:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["fred claus on tv 2026", "when is fred claus on tv", "fred claus amc schedule", "fred claus christmas day amc"]

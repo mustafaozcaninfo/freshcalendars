@@ -2,8 +2,8 @@
 title: "Is Whole Foods Open on New Year's Day 2027? Modified Hours"
 description: "Whole Foods stores keep modified hours on Dec. 31 and Jan. 1, 2027; times are not posted. Last year's hours from two newsrooms and a free card."
 type: news
-publishedAt: "2026-12-14T22:40:00-05:00"
-updatedAt: "2026-12-14T22:40:00-05:00"
+publishedAt: "2026-12-14T23:41:00-05:00"
+updatedAt: "2026-12-14T23:41:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["is whole foods open on new years day 2027", "whole foods new years eve hours", "whole foods hours new years day", "is whole foods open new years eve 2026"]

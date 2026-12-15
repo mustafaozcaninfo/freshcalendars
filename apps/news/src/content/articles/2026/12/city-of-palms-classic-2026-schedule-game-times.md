@@ -2,8 +2,8 @@
 title: "City of Palms Classic 2026 Schedule: All 38 Games, Dec. 18-23"
 description: "City of Palms Classic 2026 runs Dec. 18-23 in Fort Myers; the final, Game 38, is at 7:30 p.m. ET. All 38 game times, bracket paths and a free printable."
 type: news
-publishedAt: "2026-12-14T22:44:00-05:00"
-updatedAt: "2026-12-14T22:44:00-05:00"
+publishedAt: "2026-12-14T23:41:00-05:00"
+updatedAt: "2026-12-14T23:41:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["city of palms classic 2026 schedule", "city of palms classic 2026 bracket", "city of palms classic tickets 2026", "city of palms classic championship time"]

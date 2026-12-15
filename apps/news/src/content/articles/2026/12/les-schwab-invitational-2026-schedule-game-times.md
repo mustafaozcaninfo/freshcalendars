@@ -2,8 +2,8 @@
 title: "Les Schwab Invitational 2026 Schedule: All 32 Games, Dec. 26-30"
 description: "The Les Schwab Invitational plays 32 games Dec. 26-30 at Viking Pavilion in Portland. Every game time in PT and ET, the 16 teams and a free printable."
 type: news
-publishedAt: "2026-12-14T22:41:00-05:00"
-updatedAt: "2026-12-14T22:41:00-05:00"
+publishedAt: "2026-12-14T23:41:00-05:00"
+updatedAt: "2026-12-14T23:41:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["les schwab invitational 2026 schedule", "les schwab invitational 2026 teams", "les schwab invitational tickets", "lsi 2026 bracket"]
