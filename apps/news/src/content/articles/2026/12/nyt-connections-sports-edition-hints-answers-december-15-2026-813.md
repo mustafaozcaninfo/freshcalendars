@@ -19,8 +19,8 @@ summary:
   - "Past the spoiler heading, league and school pages back up who or what the entries are, and the page says which ones it could not check."
   - "One group is only partly backed by an official page; the answer section says which entries were checked and which were not."
 faq:
-  - q: "Which team plays in each purple tile's arena on the #813 board?"
-    a: "Spoilers. Per NHL.com, Prudential Center is in Newark for the New Jersey Devils, UBS Arena is in Elmont for the New York Islanders, Xcel Energy Center is in St. Paul for the Minnesota Wild, and Amerant Bank Arena is in Sunrise for the Florida Panthers."
+  - q: "Are all four yellow schools inside Philadelphia city limits?"
+    a: "Spoilers. Yes. Saint Joseph's, Temple, Drexel and La Salle each give a Philadelphia street address or ZIP code on their own About page."
   - q: "Does St. Brown or St. Paul start a group by itself?"
     a: "Spoilers. No. St. Brown is a football player in the blue group and St. Paul is a hockey city in the purple group. The shared St. is a coincidence."
   - q: "What are the Connections: Sports Edition answers for Dec. 15, 2026?"
@@ -41,9 +41,6 @@ sources:
     url: "https://dailydigest.com/games/hints/connections-sports/2026-12-15/"
     publisher: "Daily Digest"
     date: "2026-12-15"
-  - title: "Member Clubs"
-    url: "https://www.nhl.com/cs/info/nhl-affiliates-member-clubs"
-    publisher: "NHL.com"
   - title: "USC's Caleb Williams Selected as No. 1 Overall Pick by Chicago Bears in 2024 NFL Draft"
     url: "https://usctrojans.com/news/2024/4/25/football-uscs-caleb-williams-selected-as-no-1-overall-pick-by-chicago-bears-in-2024-nfl-draft.aspx"
     publisher: "USC Athletics"
@@ -97,17 +94,6 @@ Still solving? Stop here. Nerds Chalk, Beebom and Daily Digest agree on all sixt
 - **Green, Words That Can Come Before "Coach":** Head, Assistant, Hitting, Bench
 - **Blue, USC Alumni in NFL:** St. Brown, Darnold, London, Williams
 - **Purple, Locations of NHL Arenas:** St. Paul, Newark, Sunrise, Elmont
-
-## The purple arenas, by team and city
-
-The NHL.com "Member Clubs" page lists the four rinks this way:
-
-| City | Arena | Team | Address |
-|---|---|---|---|
-| St. Paul, MN | Xcel Energy Center | Minnesota Wild | 199 Kellogg Blvd W |
-| Newark, NJ | Prudential Center | New Jersey Devils | 25 Lafayette St |
-| Sunrise, FL | Amerant Bank Arena | Florida Panthers | 1 Panther Pkwy |
-| Elmont, NY | UBS Arena | New York Islanders | 2400 Hempstead Turnpike |
 
 ## Who each entry is
 
