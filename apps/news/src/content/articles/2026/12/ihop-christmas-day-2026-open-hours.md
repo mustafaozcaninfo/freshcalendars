@@ -79,7 +79,7 @@ internalLinks:
     label: "When is Christmas Day 2026?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [waffle-house-christmas-day-2026-open-hours, dunkin-christmas-day-2026-open-hours, is-ihop-open-new-years-day-2027-new-years-eve-hours]
+related: [ihop-gift-card-deal-2026-5-bonus-card-through-january-3, dunkin-christmas-day-2026-open-hours, is-ihop-open-new-years-day-2027-new-years-eve-hours]
 downloads:
   - group: "IHOP Christmas 2026 Hours Table printables"
     title: "IHOP Christmas 2026 Hours Table"
