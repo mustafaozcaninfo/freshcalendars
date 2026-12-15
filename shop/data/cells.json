@@ -2408,6 +2408,52 @@
    "cid": 389
   },
   {
+   "cat": "b5-planners",
+   "status": "open",
+   "want": 40,
+   "min_price": 12,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "2027 or undated planners whose listing states B5 or about 7 x 10 inches, any layout (the weekly-only cell of Dec. 10 was dropped at 5)",
+   "must": "\\bb5\\b|7 ?x ?10|6\\.9 ?x ?9\\.8|7\\.6 ?x ?10",
+   "queries": [
+    "2027 planner B5 weekly monthly",
+    "B5 planner 2027 daily hourly spiral",
+    "2027 planner 7 x 10 hardcover"
+   ],
+   "new": {
+    "title": "2027 B5 Planners",
+    "parent_id": 1,
+    "subtitle": "B5 planners for 2027, compared by page size in inches, layout and months covered from each listing.",
+    "meta_title": "2027 B5 Planners (About 7 x 10 in)"
+   },
+   "note": "Queued Dec. 15 by the managing session on the owner's order (fill the planner supply now). Step 11's scan of Dec. 15 (one query, four pages): 23 pass, under the 24 line, so scout the pick with a scratch plan (cid 0) and all three queries over six pages BEFORE mkcat; under 15 real products after the title read: drop, no category. Not a test cell. Title rule of 'The year in the title': year first.",
+   "added": "2026-12-15"
+  },
+  {
+   "cat": "half-letter-planners",
+   "status": "open",
+   "want": 40,
+   "min_price": 12,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "2027 or undated planners whose listing states 5.5 x 8.5 inches (half letter)",
+   "must": "5\\.5 ?(x|by) ?8\\.5|half[- ]letter",
+   "queries": [
+    "2027 planner 5.5 x 8.5 weekly monthly",
+    "2027 daily planner 5.5 x 8.5 spiral",
+    "half letter planner 2027"
+   ],
+   "new": {
+    "title": "2027 Planners, 5.5 x 8.5 in",
+    "parent_id": 1,
+    "subtitle": "Half letter planners for 2027, compared by layout, binding and months covered from each listing.",
+    "meta_title": "2027 Planners 5.5 x 8.5 in (Half Letter)"
+   },
+   "note": "Queued Dec. 15 by the managing session on the owner's order (fill the planner supply now). Step 11's scan of Dec. 15 (one query, four pages): 17 pass, under the 24 line, so scout the pick with a scratch plan (cid 0) and all three queries over six pages BEFORE mkcat; under 15 real products after the title read: drop, no category. Not a test cell. Title rule of 'The year in the title': year first.",
+   "added": "2026-12-15"
+  },
+  {
    "cat": "l-shaped-desks",
    "status": "open",
    "test": "wave-6",
