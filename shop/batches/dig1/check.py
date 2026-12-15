@@ -20,7 +20,7 @@ NEED = {'no_subscription': r'subscription|monthly fee|fees?\b|membership',
         'lock_or_sleep': r'lock|sleep|night|auto|schedul|timer',
         'warranty': r'\d+.{0,12}(month|year|day)|(month|year|day).{0,12}\d+|lifetime'}
 SERVICES = r'google|icloud|apple|outlook|yahoo|cozi|teamsnap|microsoft|office ?365|exchange|caldav|ical\b'
-PAID = re.compile(r'(require|need)s? (a |an )?(paid|plus|premium|subscription|membership)|subscription (is )?required|paid plan|plus plan', re.I)
+PAID = re.compile(r'(require|need)s? (a |an )?(paid|plus|premium|subscription|membership)|(?<!no )(?<!without )(?<!zero )subscription (is )?required|paid plan|plus plan', re.I)
 BAN = re.compile(r"\b(perfect|ultimate|best|must-have|premium|luxury|luxurious|amazing|stunning|elevate[sd]?|journey|effortless(ly)?|game-changer|high-quality|top-notch|ideal|seamless(ly)?|robust|vibrant|crisp|hub|tested|hands-on|we tried|easy|easily|reliable|smooth(ly)?|sharp|stress|anxiety|adhd|productiv\w+|gift)\b", re.I)
 NOTE = " Fresh Calendars Score, worked out from the maker's published details; we did not test it by hand."
 SILENT = 'The listing does not state whether a subscription is needed'
