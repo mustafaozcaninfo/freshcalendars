@@ -3,7 +3,7 @@ title: "Costco December 2026 Savings Book: Valid Nov. 16 to Dec. 20"
 description: "Costco's member-only warehouse savings book is valid Nov. 16 to Dec. 20, 2026. Item-by-item savings with limits, days left, and a printable checklist."
 type: news
 publishedAt: "2026-11-30T08:38:00-05:00"
-updatedAt: "2026-11-30T08:38:00-05:00"
+updatedAt: "2026-12-15T11:45:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["costco december 2026 savings book", "costco december 2026 coupon book", "costco warehouse savings december 2026", "costco savings book end date"]
@@ -19,7 +19,7 @@ assets:
     group: costco-december-2026-savings-book
     title: "Costco December 2026 Savings Book Checklist, Nov. 16 to Dec. 20"
     subtitle: "Warehouse savings with purchase limits, valid Nov. 16 to Dec. 20, 2026"
-    note: "Source: Costco Wholesale, Member-Only Warehouse Savings page (valid 11/16/26 - 12/20/26), Holiday Savings page and customer service holiday closures list, read Nov. 30, 2026. Pricing may vary by location; no start or end hour is given."
+    note: "Source: Costco Wholesale, Member-Only Warehouse Savings page (valid 11/16/26 - 12/20/26), Holiday Savings page and customer service holiday closures list, read Dec. 15, 2026. Pricing may vary by location; no start or end hour is given."
     description: "Checklist of Costco's December 2026 warehouse savings book: 23 items with the saving and purchase limit, valid Nov. 16 to Dec. 20, plus the Christmas Day closure."
     alt: "Printable checklist of Costco's December 2026 warehouse savings book valid Nov. 16 to Dec. 20, with savings and purchase limits"
     data:
@@ -62,9 +62,9 @@ assets:
         - cells: { dept: "Personal care", item: "Oral-B iO5 toothbrush", saving: "Save $70", limit: "3" }
           src: 1
           quote: "Save $70, Limit 3"
-        - cells: { dept: "Personal care", item: "Shark FlexStyle IonCurl styling system", saving: "Save $60", limit: "See listing" }
+        - cells: { dept: "Personal care", item: "Shark FlexStyle IonCurl styling system", saving: "Save $60", limit: "5" }
           src: 1
-          quote: "$60 OFF"
+          quote: "$60 OFF; Limit 5. Includes a bag."
         - cells: { dept: "Furniture", item: "Thomasville Caler Convertible Sleeper Sectional with Storage", saving: "$1,399.99 after $500 off", limit: "5" }
           src: 1
           quote: "$1,399.99 after $500 off, Limit 5"
@@ -104,10 +104,10 @@ assets:
         - cells: { dept: "Closure", item: "Warehouses closed Christmas Day, Fri., Dec. 25", saving: "Closed", limit: "n/a" }
           src: 3
           quote: "Christmas Day"
-      note: "Savings are as listed on Costco's page on Nov. 30, 2026. Pricing may vary by location and online. Start and end hours are not given."
+      note: "Savings are as listed on Costco's page on Dec. 15, 2026. Pricing may vary by location and online. Start and end hours are not given."
       unconfirmed:
-        - { label: "Next savings book after Dec. 20", why: "Costco had not posted dates as of Nov. 30, 2026" }
-        - { label: "Christmas Eve, Dec. 26 and New Year's Eve hours", why: "Costco had not posted 2026 hours as of Nov. 30, 2026" }
+        - { label: "Next savings book after Dec. 20", why: "Costco had not posted dates as of Dec. 15, 2026" }
+        - { label: "Christmas Eve, Dec. 26 and New Year's Eve hours", why: "Costco had not posted 2026 hours as of Dec. 15, 2026" }
 hero:
   src: ../../../../assets/news/costco-december-2026-savings-book-november-16-december-20/costco-december-2026-savings-book-november-16-december-20.webp
   alt: "Costco December 2026 savings book: a Costco warehouse aisle with pallet racks of boxed goods"
@@ -121,12 +121,12 @@ hero:
     authorUrl: "https://commons.wikimedia.org/wiki/User:ArnoldReinhold"
 summary:
   - "Costco's Member-Only Warehouse Savings page is valid 11/16/26 to 12/20/26: Monday, Nov. 16 through Sunday, Dec. 20, 2026."
-  - "From Monday, Nov. 30, the book has 20 days left. Costco's Black Friday and Cyber Monday pages end Nov. 30."
+  - "On Tuesday, Dec. 15, the book has 5 days left. Costco's separate Holiday Savings Event runs Dec. 5 to Dec. 24 in warehouses and Dec. 5 to Dec. 25 online."
   - "Where Costco's page shows a purchase limit it is 2, 3 or 5 for the big items; Costco gives no start or end hour."
   - "Costco has not posted the next savings book after Dec. 20 or Christmas Eve hours."
 faq:
   - q: "When does the next Costco savings book start after Dec. 20?"
-    a: "Costco had not posted dates for a next book as of Nov. 30, 2026. Its Member-Only Warehouse Savings page is the place to look after Dec. 20."
+    a: "Costco had not posted dates for a next book as of Dec. 15, 2026. Its Member-Only Warehouse Savings page is the place to look after Dec. 20."
   - q: "Are Costco's online prices the same as warehouse prices?"
     a: "Not always. The page says \"Pricing shown is warehouse pricing\" and that items \"May be available online for a delivered price.\" Compare the listing on Costco.com before you order."
   - q: "Is Costco open on Christmas Eve 2026?"
@@ -146,19 +146,19 @@ sources:
   - title: "Member-Only Warehouse Savings"
     url: "https://www.costco.com/o/-/warehouse-savings"
     publisher: "Costco Wholesale"
-    date: "2026-11-30"
+    date: "2026-12-15"
   - title: "Holiday Savings"
     url: "https://www.costco.com/o/-/holiday-savings"
     publisher: "Costco Wholesale"
-    date: "2026-11-30"
+    date: "2026-12-15"
   - title: "What are Costco's holiday closures?"
     url: "https://customerservice.costco.com/app/answers/answer_view/a_id/701/~/what-are-costco%E2%80%99s-holiday-closures%3F"
     publisher: "Costco Wholesale"
-    date: "2026-11-30"
+    date: "2026-12-15"
   - title: "Promotion terms and conditions"
     url: "https://www.costco.com/promo-terms-conditions.html"
     publisher: "Costco Wholesale"
-    date: "2026-11-30"
+    date: "2026-12-15"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -168,7 +168,7 @@ related: [costco-return-policy-christmas-2026-90-day-electronics, costco-holiday
 draft: false
 ---
 
-**Costco's Member-Only Warehouse Savings book is valid Monday, Nov. 16, through Sunday, Dec. 20, 2026, according to Costco Wholesale.** The page reads "Valid 11/16/26 - 12/20/26", so on Monday, Nov. 30 the book has 20 days left. Costco's page gives no start or end hour. The items below are as listed on Nov. 30, 2026, with the limit where Costco shows one, and a printable checklist follows.
+**Costco's Member-Only Warehouse Savings book is valid Monday, Nov. 16, through Sunday, Dec. 20, 2026, according to Costco Wholesale.** The page reads "Valid 11/16/26 - 12/20/26", so on Tuesday, Dec. 15 the book has 5 days left. Costco's page gives no start or end hour. The items below are as listed on Dec. 15, 2026, with the limit where Costco shows one, and a printable checklist follows.
 
 ## Costco December 2026 savings by department
 
@@ -184,7 +184,7 @@ draft: false
 | Kitchen | [Ninja Flip toaster oven and air fryer](https://www.costco.com/o/-/warehouse-savings) | Save $40 | See listing |
 | Home | [Shark BreatheClear Max air purifier](https://www.costco.com/o/-/warehouse-savings) | Save $70 | See listing |
 | Personal care | [Oral-B iO5 toothbrush](https://www.costco.com/o/-/warehouse-savings) | Save $70 | 3 |
-| Personal care | [Shark FlexStyle IonCurl styling system](https://www.costco.com/o/-/warehouse-savings) | Save $60 | See listing |
+| Personal care | [Shark FlexStyle IonCurl styling system](https://www.costco.com/o/-/warehouse-savings) | Save $60 | Limit 5 |
 | Furniture | [Thomasville Caler Convertible Sleeper Sectional with Storage](https://www.costco.com/o/-/warehouse-savings) | $1,399.99 after $500 off | 5 |
 | Furniture | [Osaki Pro Vivant 5D massage chair](https://www.costco.com/o/-/warehouse-savings) | Save $1,500 | See listing |
 | Furniture | [Karson Leather Power CloudZero Reclining Sectional](https://www.costco.com/o/-/warehouse-savings) | Save $600 | See listing |
@@ -205,10 +205,11 @@ These 23 rows are a selection from the page, not the full book. The page also ca
 | Date | Day | Days left | What happens |
 |---|---|---|---|
 | Nov. 16, 2026 | Monday | 34 | Book starts: "Valid 11/16/26 - 12/20/26" |
-| Nov. 30, 2026 | Monday | 20 | Pre-Thanksgiving, Black Friday and Cyber Monday pages end |
+| Nov. 30, 2026 | Monday | 20 | Pre-Thanksgiving, Black Friday and Cyber Monday pages ended |
+| Dec. 15, 2026 | Tuesday | 5 | Date of the latest check of Costco's pages |
 | Dec. 20, 2026 | Sunday | 0 | Last day of the book |
 
-Costco's Holiday Savings page reads "Savings Valid Oct. 30 - Nov. 30, 2026", with Pre-Thanksgiving Day valid Nov. 16 to Nov. 30, Black Friday valid Nov. 27 to Nov. 30 and Cyber Monday on Nov. 30. Those end today, while the warehouse savings book continues. Costco.com lists no separate December event. Our [Costco Cyber Monday story](/news/costco-cyber-monday-2026-november-30-online-only/) covers the online-only offers and the [Costco Black Friday story](/news/costco-black-friday-2026-dates-november-27-30-pre-thanksgiving-savings-november-16/) the earlier window. The [December 2026 calendar](/december-calendars.html) shows the weeks to Dec. 20.
+Costco's earlier Holiday Savings window, Oct. 30 to Nov. 30, 2026, has ended, along with the Pre-Thanksgiving, Black Friday and Cyber Monday offers. The Holiday Savings page, titled "Holiday Savings Event", now reads "Valid 12/5/26 - 12/24/26 In-Warehouse | Valid 12/5/26 - 12/25/26 Online". That event runs Dec. 5 to Dec. 24 in warehouses and Dec. 5 to Dec. 25 online, so it overlaps the savings book until the book ends Sunday, Dec. 20. Our [Costco Holiday Savings Event story](/news/costco-holiday-savings-event-2026-december-5-24/) has its details. Our [Costco Cyber Monday story](/news/costco-cyber-monday-2026-november-30-online-only/) covers the online-only offers and the [Costco Black Friday story](/news/costco-black-friday-2026-dates-november-27-30-pre-thanksgiving-savings-november-16/) the earlier window. The [December 2026 calendar](/december-calendars.html) shows the weeks to Dec. 20.
 
 ## Does Costco limit how many savings items you can buy?
 
@@ -226,4 +227,4 @@ Costco's customer service page lists the days its U.S. warehouses are closed: Ne
 
 ## Print the Costco December 2026 savings checklist
 
-The two-page printable lists the table rows with saving and limit, the Nov. 16 to Dec. 20 book dates and the Christmas Day closure. It reflects Costco's page as read on Nov. 30, 2026.
+The two-page printable lists the table rows with saving and limit, the Nov. 16 to Dec. 20 book dates and the Christmas Day closure. It reflects Costco's page as read on Dec. 15, 2026.
