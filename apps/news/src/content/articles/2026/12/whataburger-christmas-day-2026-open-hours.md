@@ -80,7 +80,7 @@ internalLinks:
     label: "When is Christmas Day 2026?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [christmas-eve-christmas-day-2026-store-hours, mcdonalds-christmas-day-2026-open-hours, waffle-house-christmas-day-2026-open-hours]
+related: [christmas-eve-christmas-day-2026-store-hours, whataburger-holiday-menu-2026-bacon-blaze-sleigh-berry-prices, waffle-house-christmas-day-2026-open-hours]
 downloads:
   - group: "Whataburger Christmas 2026 Hours Checklist printables"
     title: "Whataburger Christmas 2026 Hours Checklist"
