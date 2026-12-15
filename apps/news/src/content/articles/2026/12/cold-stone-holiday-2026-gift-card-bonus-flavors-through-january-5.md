@@ -83,7 +83,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/february-calendars.html"
     label: "February 2027 printable calendar"
-related: [restaurant-gift-card-deals-2026-bonus-cards-cheesecake-factory-panera-red-robin, chuck-e-cheese-gift-card-deal-2026-1000-bonus-e-tickets-through-december-31, shake-shack-holiday-shake-2026-ferrero-rocher-hazelnut-chocolate]
+related: [restaurant-gift-card-deals-2026-bonus-cards-cheesecake-factory-panera-red-robin, chuck-e-cheese-gift-card-deal-2026-1000-bonus-e-tickets-through-december-31, carvel-gift-card-deal-2026-5-reward-card-through-january-3]
 downloads:
   - group: "Cold Stone Holiday 2026 printables"
     title: "Cold Stone Holiday 2026: Gift Card and Treat Dates"

@@ -71,7 +71,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [dunkin-free-donut-friday-december-11-2026, churchs-texas-chicken-holiday-deals-december-2026, dennys-12-days-of-dennys-2026]
+related: [noodles-and-company-december-2026-deals-gift-card-bonus, churchs-texas-chicken-holiday-deals-december-2026, dennys-12-days-of-dennys-2026]
 draft: false
 ---
 
