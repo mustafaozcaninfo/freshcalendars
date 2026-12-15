@@ -1,10 +1,10 @@
 # Search Console (generated, do not edit)
 
-Read 2026-12-15T06:35 UTC for sc-domain:freshcalendars.com. Windows end 3 days before the read (Search Console data is late). Source: `scripts/news-gsc.mjs`, daily. Web, image and Discover results are separate: each section says which.
+Read 2026-12-15T09:14 UTC for sc-domain:freshcalendars.com. Windows end 3 days before the read (Search Console data is late). Source: `scripts/news-gsc.mjs`, daily. Web, image and Discover results are separate: each section says which.
 
 ## Gate for the phase decision (docs/DESK.md)
 
-- PASS: At least 60% of /news/ URLs published 7 to 21 days ago are indexed — 88% (61 of 69 sampled)
+- PASS: At least 60% of /news/ URLs published 7 to 21 days ago are indexed — 91% (64 of 70 sampled)
 - PASS: /news/ clicks and impressions did not fall two weeks in a row — no
 - CHECK: No manual action and no security issue — not in the API: check Search Console > Security & Manual Actions
 
@@ -291,15 +291,13 @@ Ranking in web results but absent from image results (hero alt text, caption, fi
 
 ## Indexing
 
-Sample of 90 stories published 2 to 21 days ago (the gate counts the 69 that are 7 to 21 days old): 82 Submitted and indexed, 8 Excluded by ‘noindex’ tag.
+Sample of 90 stories published 2 to 21 days ago (the gate counts the 70 that are 7 to 21 days old): 84 Submitted and indexed, 6 Excluded by ‘noindex’ tag.
 
 - not indexed: /news/black-friday-nfl-game-2026-broncos-steelers-time-prime-video/ (Excluded by ‘noindex’ tag), 20 days old
-- not indexed: /news/nyt-mini-crossword-answers-november-25-2026/ (Excluded by ‘noindex’ tag), 20 days old
 - not indexed: /news/nyt-connections-sports-edition-hints-answers-november-25-2026-793/ (Excluded by ‘noindex’ tag), 20 days old
 - not indexed: /news/nyt-mini-crossword-answers-november-26-2026/ (Excluded by ‘noindex’ tag), 19 days old
 - not indexed: /news/nyt-mini-crossword-answers-november-27-2026/ (Excluded by ‘noindex’ tag), 18 days old
 - not indexed: /news/blossom-word-game-answers-november-28-2026/ (Excluded by ‘noindex’ tag), 17 days old
-- not indexed: /news/contexto-answer-hints-november-30-2026-1534/ (Excluded by ‘noindex’ tag), 16 days old
 - not indexed: /news/nyt-spelling-bee-hints-answers-december-2-2026/ (Excluded by ‘noindex’ tag), 14 days old
 
 ## Sitemaps
