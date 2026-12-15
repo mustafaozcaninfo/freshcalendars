@@ -110,7 +110,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "printable weekly calendar"
-related: [college-basketball-opening-night-2026-top-25-games-times-tv-champions-classic, college-basketball-2026-27-key-dates-season-start-march-madness-printable, feast-week-2026-college-basketball-tournaments-dates-maui-battle-4-atlantis-players-era]
+related: [college-basketball-opening-night-2026-top-25-games-times-tv-champions-classic, college-basketball-2026-27-key-dates-season-start-march-madness-printable, city-of-palms-classic-2026-schedule-game-times]
 downloads:
   - group: "CBS Sports Classic 2026 Viewing Card printables"
     title: "CBS Sports Classic 2026 Viewing Card, Dec. 19"

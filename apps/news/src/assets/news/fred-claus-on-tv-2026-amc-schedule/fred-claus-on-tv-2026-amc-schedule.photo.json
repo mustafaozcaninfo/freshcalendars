@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:9b240d45-86ea-4282-8e46-3cc4f0d5470d",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "File:Santa's Workshop - North Pole NY.jpg",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=12435736",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Santa%27s_Workshop_-_North_Pole_NY.jpg",
+  "width": 1756,
+  "height": 1130,
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "thumb": "https://api.openverse.org/v1/images/9b240d45-86ea-4282-8e46-3cc4f0d5470d/thumb/",
+  "author": "Mwanner",
+  "authorUrl": "https://en.wikipedia.org/wiki/User:Mwanner",
+  "ok": true,
+  "slug": "fred-claus-on-tv-2026-amc-schedule",
+  "fetchedAt": "2026-12-15T03:42:50.116Z",
+  "original": "1756×1130",
+  "output": "1756×988",
+  "cropped": true,
+  "credit": "Photo: Mwanner / wikimedia, cropped, edited",
+  "overlay": true
+}
