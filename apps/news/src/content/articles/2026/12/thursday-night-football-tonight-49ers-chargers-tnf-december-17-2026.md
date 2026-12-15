@@ -90,7 +90,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [thursday-night-football-schedule-2026-remaining-games, nfl-week-15-schedule-2026-printable-pick-em-sheet-game-times, monday-night-football-tonight-steelers-jaguars-mnf-december-14-2026]
+related: [sports-on-tv-today-december-17-2026, thursday-night-football-schedule-2026-remaining-games, nfl-week-15-schedule-2026-printable-pick-em-sheet-game-times]
 draft: false
 ---
 
