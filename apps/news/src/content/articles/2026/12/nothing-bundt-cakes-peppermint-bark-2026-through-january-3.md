@@ -28,11 +28,11 @@ assets:
         - { key: mine, label: "My plan" }
       rows:
         - { cells: { date: "Nov. 30 to Sun., Jan. 3, 2027", what: "Peppermint Bark Made With GHIRARDELLI, while supplies last", mine: "Size: ____" }, src: 1, quote: "Our Peppermint Bark Made With GHIRARDELLI® (available for a limited time, Nov 30 to Jan 3)" }
-        - { cells: { date: "Nov. 30 to Sun., Dec. 13", what: "Sugar Cookie Bundtlets: ended", mine: "Noted: ____" }, src: 1, quote: "Sugar Cookie Cake, topped with holiday sprinkles and cookie crumbles, is available Nov 30 to Dec 13 as Bundtlets only." }
+        - { cells: { date: "Nov. 30 to Sun., Dec. 13", what: "Sugar Cookie Bundtlets: ended", mine: "____" }, src: 1, quote: "Sugar Cookie Cake, topped with holiday sprinkles and cookie crumbles, is available Nov 30 to Dec 13 as Bundtlets only." }
         - { cells: { date: "Any day", what: "Order 30 days ahead: Dec. 24 pickup from Nov. 24, Dec. 31 pickup from Dec. 1", mine: "Pickup date: ____" }, src: 1, quote: "Pro tip: advance order up to 30 days, delivery too." }
         - { cells: { date: "Thu., Dec. 24", what: "Hours vary by Bakery on Christmas Eve", mine: "Hours: ____" }, src: 1, quote: "Hours vary by Bakery, including on Thanksgiving, Christmas Eve, Christmas Day, New Year's Eve and New Year's Day." }
         - { cells: { date: "Any day", what: "Message card $0.50, first sentiment flag free", mine: "Message: ____" }, src: 1, quote: "Add a message card for $0.50, and your first sentiment flag is free." }
-        - { cells: { date: "Any day", what: "Same-day options depend on location, inventory and ordering time", mine: "Noted: ____" }, src: 1, quote: "Same-day availability depends on location, inventory, and ordering time. Confirm options during checkout." }
+        - { cells: { date: "Any day", what: "Same-day options depend on location, inventory and ordering time", mine: "____" }, src: 1, quote: "Same-day availability depends on location, inventory, and ordering time. Confirm options during checkout." }
       note: "Prices, sizes and Dec. 24 and Dec. 25 hours were not given by Nothing Bundt Cakes."
       unconfirmed:
         - { label: "Christmas Eve and Christmas Day hours", why: "They vary by Bakery and the page lists none" }
