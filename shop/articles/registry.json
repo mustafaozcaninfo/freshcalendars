@@ -997,10 +997,10 @@
    961,
    962,
    981,
-   987,
    988,
    1546,
-   2268
+   2268,
+   2631
   ],
   "h2": [
    "How the seven fineliner sets were chosen",
@@ -1008,7 +1008,7 @@
    "The widest nib spread: Winsor & Newton, 5 black fineliners",
    "Color in a fine tip: Sakura Pigma Micron 005, 8 colors",
    "Lowest cost per pen: the 10-color 0.38 mm fiber-nib set",
-   "The full range: Sakura Pigma Micron 73-pen color set",
+   "Many colors, one marker-like tip: Stabilo Point 88, 40 colors",
    "A fineliner and a brush in one marker: Ohuhu 60-color dual tip",
    "One black pen at 0.5 mm: Faber-Castell PITT Artist Pen",
    "How thin should a bullet journal fineliner be?",
@@ -1019,16 +1019,16 @@
   "published_at": "2026-11-14T12:00:00.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-11",
+  "price_checked": "2026-12-15",
   "refresh_by": null,
   "prices": {
    "961": 7.39,
-   "962": 15.45,
+   "962": 13.84,
    "981": 25.99,
-   "987": 155.94,
    "988": 15.66,
    "1546": 17.99,
-   "2268": 5.99
+   "2268": 5.99,
+   "2631": 45.86
   }
  },
  {
@@ -1122,29 +1122,43 @@
  },
  {
   "slug": "best-scrapbook-paper-pads",
-  "type": "legacy",
-  "primary_query": "best scrapbook paper pads: paper per dollar for 6 picks",
-  "cluster": "best-scrapbook-paper-pads",
   "id": 28,
   "title": "Best Scrapbook Paper Pads: Paper per Dollar for 6 Picks",
-  "enabled": true,
-  "published_at": "2026-11-15T12:00:00.000000Z",
+  "type": "best",
+  "primary_query": "best scrapbook paper pads: paper per dollar for 6 picks",
+  "cluster": "best-scrapbook-paper-pads",
   "products": [
    167,
    168,
    302,
    1010,
    1011,
-   1627
+   1637
   ],
   "h2": [
    "What the listings say about these scrapbook paper pads",
    "Soft Romantic: the most paper per dollar in a 12 x 12 in pad",
-   "Bloom and Vintage Artisan: matched 12 x 12 in pads with different looks",
+   "Bloom: a 12 x 12 in pad with pastel florals",
+   "Small squares for junk journals: the Vintage Floral 6 x 6 in pad",
    "Small sheets for pocket journals: the 5.5 x 8.3 in grid pad",
    "Junk journal scraps: the Vintage paper packs",
    "Which paper weight works for a journal page?"
-  ]
+  ],
+  "related": [],
+  "image": "existing",
+  "published_at": "2026-11-15T12:00:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-15",
+  "refresh_by": null,
+  "prices": {
+   "167": 9.99,
+   "168": 5.99,
+   "302": 8.99,
+   "1010": 13.99,
+   "1011": 9.99,
+   "1637": 4.95
+  }
  },
  {
   "slug": "new-year-gifts-journals",
@@ -8301,9 +8315,9 @@
    5294,
    5297,
    5298,
-   5301,
    5306,
    5307,
+   5310,
    5311
   ],
   "h2": [
@@ -8323,20 +8337,20 @@
   "published_at": "2026-11-21T10:53:20.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-13",
+  "price_checked": "2026-12-15",
   "refresh_by": "2026-12-21",
   "prices": {
    "5276": 41.97,
    "5285": 39.99,
    "5288": 39.95,
-   "5289": 27.06,
+   "5289": 29.99,
    "5290": 34.99,
    "5294": 34.99,
    "5297": 39.99,
    "5298": 59.99,
-   "5301": 29.99,
    "5306": 44.22,
    "5307": 41.59,
+   "5310": 22.99,
    "5311": 54.99
   }
  },
@@ -9016,18 +9030,18 @@
    5136,
    5153,
    5298,
-   5301,
    5306,
    5311,
    5414,
    5442,
+   9756,
    10583
   ],
   "h2": [
    "How we picked these day-and-date wall clocks",
    "If you want a certain feature, start here",
    "Atomic wall clocks that add the weekday and date",
-   "Large day clocks that spell the weekday out",
+   "Plug-in clocks with larger screens",
    "Do day-and-date wall clocks set the weekday themselves?",
    "Which day-and-date wall clock has the largest display?",
    "Can a day-and-date wall clock sit on a desk instead?"
@@ -9041,17 +9055,17 @@
   "published_at": "2026-11-21T21:07:12.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-13",
+  "price_checked": "2026-12-15",
   "refresh_by": "2026-12-21",
   "prices": {
    "5136": 98.99,
    "5153": 56.69,
    "5298": 59.99,
-   "5301": 29.99,
    "5306": 44.22,
    "5311": 54.99,
-   "5414": 45.99,
+   "5414": 42.49,
    "5442": 59.99,
+   "9756": 22.76,
    "10583": 39.99
   }
  },
@@ -9135,14 +9149,14 @@
   "published_at": "2026-11-21T21:08:06.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-15",
   "refresh_by": "2026-12-21",
   "prices": {
    "5103": 199.99,
    "5106": 239.99,
    "5112": 197.49,
-   "5114": 269.99,
-   "5119": 291.99,
+   "5114": 239.99,
+   "5119": 286.99,
    "5417": 209.99,
    "5464": 279.99
   }
@@ -9181,18 +9195,18 @@
   "published_at": "2026-11-21T21:08:33.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-15",
   "refresh_by": "2026-12-21",
   "prices": {
    "5072": 129.99,
-   "5074": 299.0,
-   "5075": 169.99,
+   "5074": 239.0,
+   "5075": 149.99,
    "5082": 149.99,
    "5095": 139.99,
    "5101": 169.99,
-   "5104": 129.99,
+   "5104": 109.99,
    "5117": 139.99,
-   "5419": 149.99,
+   "5419": 139.99,
    "5422": 269.99
   }
  },
@@ -9302,7 +9316,7 @@
   "products": [
    3746,
    3758,
-   4002,
+   4014,
    4036,
    4060,
    4179,
@@ -9313,16 +9327,16 @@
   ],
   "h2": [
    "How we chose these advent calendars for girls",
-   "Lowest cost per day: Istooll Charm Bracelet",
-   "Makeup and nails together: De'lanci 24-Day Kit",
-   "Screen-free craft: Haobxistem Bead Painting",
-   "Build two bracelets: Raisly DIY Jewelry",
-   "Frozen theme for ages 4 to 12: Istooll Princess",
-   "Water-based nail polish: Namonppy Set",
-   "Rocks and gems: Gem Dig Kit",
-   "A keepsake she wears: Harry Potter Jewelry",
+   "Lowest cost per day: Haobxistem Bead Painting",
+   "Build two bracelets: 24-Charm Bracelet Kit",
+   "Fixed bracelet days: Istooll Charm Bracelet",
    "Pretend play for ages 3 to 8: Ludmila Princess Dolls",
+   "Makeup and nails together: De'lanci 24-Day Kit",
+   "A keepsake she wears: Harry Potter Jewelry",
+   "Water-based nail polish: Namonppy Set",
    "Bath and body spa: Body and Earth",
+   "Frozen theme for ages 4 to 12: Istooll Princess",
+   "Rocks and gems: Gem Dig Kit",
    "What age is an advent calendar for girls meant for?",
    "Jewelry or makeup: which advent calendar suits a girl better?",
    "Are these advent calendars for girls reusable?"
@@ -9336,17 +9350,18 @@
   "published_at": "2026-11-21T21:10:06.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-11-21",
+  "price_checked": "2026-12-15",
   "refresh_by": "2026-12-21",
   "prices": {
-   "3746": 29.99,
-   "3758": 14.99,
-   "4002": 19.99,
+   "3746": 19.99,
+   "3758": 16.99,
+   "4014": 11.99,
    "4036": 21.99,
+   "4060": 15.99,
    "4179": 9.99,
-   "4491": 19.99,
+   "4491": 24.99,
    "4719": 16.99,
-   "4762": 19.99,
+   "4762": 15.99,
    "4867": 18.99
   }
  },
@@ -9969,7 +9984,7 @@
   "cluster": "diamond-painting-advent",
   "products": [
    4181,
-   5801,
+   5804,
    5807,
    5808,
    5816,
@@ -9995,17 +10010,17 @@
   "published_at": "2026-11-21T21:16:25.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-15",
   "refresh_by": "2026-12-21",
   "prices": {
    "4181": 21.99,
-   "5801": 15.99,
+   "5804": 21.88,
    "5807": 24.99,
    "5808": 22.99,
    "5816": 23.99,
    "5819": 7.99,
    "5822": 11.99,
-   "5833": 12.99
+   "5833": 9.99
   }
  },
  {
@@ -10228,16 +10243,17 @@
   "published_at": "2026-11-28T19:12:09.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-15",
   "refresh_by": "2026-12-28",
   "prices": {
    "5098": 229.98,
-   "5426": 269.99,
-   "6070": 229.99,
-   "9685": 254.99,
+   "5426": 229.49,
+   "6070": 199.99,
+   "9685": 239.99,
    "9951": 309.99,
+   "9965": 199.99,
    "9974": 219.99,
-   "9976": 249.99,
+   "9976": 239.99,
    "9977": 269.99,
    "9987": 233.99
   }
@@ -10320,14 +10336,15 @@
   "published_at": "2026-11-28T19:13:10.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-15",
   "refresh_by": "2027-01-07",
   "prices": {
    "5435": 719.99,
-   "9960": 599.99,
+   "9960": 499.99,
+   "9973": 764.99,
    "9982": 629.99,
-   "9983": 549.99,
-   "9985": 499.99,
+   "9983": 449.99,
+   "9985": 449.99,
    "9991": 879.99,
    "10354": 422.99
   }
@@ -10366,18 +10383,19 @@
   "published_at": "2026-11-28T19:13:40.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-15",
   "refresh_by": "2026-12-28",
   "prices": {
    "5076": 55.49,
    "5077": 75.98,
    "5086": 53.18,
+   "5097": 59.99,
    "5099": 49.99,
-   "6081": 45.99,
+   "6081": 37.99,
    "9666": 99.99,
    "9941": 64.99,
    "9959": 69.99,
-   "9989": 59.99
+   "9989": 55.99
   }
  },
  {
@@ -10611,14 +10629,14 @@
   "published_at": "2026-11-28T19:18:47.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-15",
   "refresh_by": "2026-12-28",
   "prices": {
    "5097": 59.99,
    "5099": 49.99,
-   "6081": 45.99,
-   "9678": 79.99,
-   "9942": 85.49,
+   "6081": 37.99,
+   "9678": 69.99,
+   "9942": 113.99,
    "9966": 110.98,
    "9968": 139.99,
    "9986": 139.99
@@ -11152,9 +11170,9 @@
   "primary_query": "day clock under $30",
   "cluster": "day-clocks-under-30",
   "products": [
+   5123,
    5139,
    5448,
-   6094,
    6101,
    6109,
    6110,
@@ -11163,7 +11181,7 @@
   "h2": [
    "What does a day clock under $30 show at a glance?",
    "What does spending more under $30 add?",
-   "Which day clock under $30 sets its own time?",
+   "Which day clock under $30 handles daylight saving on its own?",
    "Which day clock under $30 holds the most reminders?",
    "Do day clocks under $30 keep the right time after a power cut?"
   ],
@@ -11176,16 +11194,16 @@
   "published_at": "2026-12-05T10:32:31.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-15",
   "refresh_by": "2027-01-05",
   "prices": {
+   "5123": 26.99,
    "5139": 29.99,
    "5448": 29.99,
-   "6094": 20.99,
    "6101": 19.99,
    "6109": 25.99,
    "6110": 9.99,
-   "10310": 29.99
+   "10310": 25.49
   }
  },
  {
@@ -11670,18 +11688,19 @@
   "published_at": "2026-12-08T09:34:29.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-15",
   "refresh_by": "2026-12-24",
   "prices": {
-   "5073": 119.99,
+   "5073": 189.99,
    "5083": 159.39,
-   "5428": 169.99,
+   "5428": 139.99,
    "5899": 129.98,
-   "10075": 109.99,
-   "10079": 199.99,
-   "10349": 134.97,
+   "10075": 99.99,
+   "10079": 149.99,
+   "10349": 128.22,
+   "10834": 169.99,
    "11359": 169.99,
-   "11360": 149.99
+   "11360": 178.99
   }
  },
  {
@@ -11782,19 +11801,19 @@
   "published_at": "2026-12-08T09:35:44.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-15",
   "refresh_by": "2027-01-08",
   "prices": {
    "5076": 55.49,
    "5082": 149.99,
-   "5087": 55.98,
-   "5089": 55.38,
+   "5087": 49.99,
+   "5089": 53.38,
    "5100": 49.99,
-   "5119": 291.99,
+   "5119": 286.99,
    "10073": 159.99,
    "10077": 249.99,
    "10350": 99.99,
-   "10363": 224.99,
+   "10363": 179.99,
    "11367": 429.99
   }
  },
@@ -11874,9 +11893,9 @@
    9929,
    9950,
    10131,
+   10188,
    10268,
-   10481,
-   11406
+   10481
   ],
   "h2": [
    "What do we compare in a 30 minute hourly planner?",
@@ -11896,20 +11915,20 @@
   "published_at": "2026-12-08T21:16:38.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-15",
   "refresh_by": "2027-01-08",
   "prices": {
-   "518": 8.99,
+   "518": 9.99,
    "1063": 9.99,
    "2116": 11.99,
    "9889": 12.99,
    "9913": 16.99,
-   "9929": 7.85,
-   "9950": 7.49,
+   "9929": 7.99,
+   "9950": 7.99,
    "10131": 9.99,
+   "10188": 12.99,
    "10268": 29.99,
-   "10481": 13.99,
-   "11406": 16.0
+   "10481": 13.99
   }
  },
  {
@@ -12043,8 +12062,8 @@
    10267,
    10510,
    10516,
+   10895,
    10914,
-   10983,
    11413,
    11420
   ],
@@ -12055,7 +12074,7 @@
    "Do all A5 daily planners share one size?",
    "Which alternatives have a daily task list like the original's?",
    "How many time rows does each day page print?",
-   "Bezend 30-minute: a task list and a half-hour schedule",
+   "Moleskine: a hardcover page per day with a pocket",
    "Kesote: A5 hourly pages at the lowest listed price",
    "Traceform and the unbranded A5: two listings, one text",
    "AT-A-GLANCE: ruled days and a 3-year reference calendar",
@@ -12074,7 +12093,7 @@
   "published_at": "2026-12-08T21:18:39.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-15",
   "refresh_by": "2027-01-08",
   "prices": {
    "138": 11.99,
@@ -12083,8 +12102,8 @@
    "10267": 24.99,
    "10510": 16.99,
    "10516": 25.99,
-   "10914": 27.99,
-   "10983": 29.99,
+   "10895": 31.0,
+   "10914": 22.99,
    "11413": 15.98,
    "11420": 19.99
   }
@@ -13928,7 +13947,7 @@
    11170,
    11486,
    11489,
-   11494,
+   11490,
    13063,
    13353,
    13390,
@@ -13953,14 +13972,14 @@
   "published_at": "2026-12-14T09:32:00.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-14",
+  "price_checked": "2026-12-15",
   "refresh_by": "2027-01-13",
   "prices": {
    "10423": 12.99,
    "11170": 9.99,
    "11486": 9.99,
    "11489": 18.29,
-   "11494": 24.95,
+   "11490": 9.99,
    "13063": 16.77,
    "13353": 17.87,
    "13390": 18.99,

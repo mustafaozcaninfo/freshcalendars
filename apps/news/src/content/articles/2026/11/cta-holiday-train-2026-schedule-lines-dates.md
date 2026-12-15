@@ -3,7 +3,7 @@ title: "CTA Holiday Train 2026 Schedule: Every Line, Nov. 27 to Dec. 22"
 description: "The Chicago Transit Authority (CTA) Holiday Train runs Nov. 27 to Dec. 22, starting on the Orange and Green lines. Times by line, bus routes, Santa photos."
 type: news
 publishedAt: "2026-11-24T18:40:00-05:00"
-updatedAt: "2026-11-24T18:40:00-05:00"
+updatedAt: "2026-12-14T21:25:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["cta holiday train 2026 schedule", "cta holiday train 2026", "cta holiday bus 2026", "cta holiday train photos with santa"]
@@ -57,7 +57,7 @@ hero:
 summary:
   - "The Allstate CTA Holiday Train runs Nov. 27 to Dec. 22, 2026, starting on the Orange and Green lines at Midway at 3:00 p.m., according to the Chicago Transit Authority (CTA)."
   - "The train takes one or two rail lines a day: Orange and Green, Green, Orange and Brown, Pink, Blue, Red, Purple, and the Yellow Line on Dec. 22."
-  - "Photos with Santa are on four Saturdays (Nov. 28, Dec. 5, 12 and 19) at 11 station stops, and the Holiday Bus has its own photo stops on 10 days."
+  - "Photos with Santa are on four Saturdays (Nov. 28, Dec. 5, 12 and 19) at 11 station stops, and the Holiday Bus has its own photo stops on 12 days."
   - "Normal CTA fares apply, the train stops at all stations on its route, and CTA says boarding is not guaranteed."
 faq:
   - q: "When does the CTA Holiday Train start in 2026?"
@@ -97,7 +97,7 @@ downloads:
 draft: false
 ---
 
-**The Allstate-sponsored Chicago Transit Authority (CTA) Holiday Train runs Nov. 27 to Dec. 22, 2026, starting Friday, Nov. 27, on the Orange and Green lines, with its first departure from Midway toward the Loop at 3:00 p.m., according to [CTA's Holiday Train & Bus page](https://www.transitchicago.com/holidayfleet/).** The Holiday Bus began its run on Tuesday, Nov. 24, on the #56 Milwaukee route. The tables below give every departure time by line, the Santa photo stops and the bus route for each day, read from CTA's schedule on Nov. 24.
+**The Allstate-sponsored Chicago Transit Authority (CTA) Holiday Train runs Nov. 27 to Dec. 22, 2026, starting Friday, Nov. 27, on the Orange and Green lines, with its first departure from Midway toward the Loop at 3:00 p.m., according to [CTA's Holiday Train & Bus page](https://www.transitchicago.com/holidayfleet/).** The Holiday Bus began its run on Tuesday, Nov. 24, on the #56 Milwaukee route. The tables below give every departure time by line, the Santa photo stops and the bus route for each day, read from CTA's schedule on Dec. 14.
 
 Jump to: [schedule by date](#cta-holiday-train-2026-schedule-by-date-and-line), [Santa photo stops](#photos-with-santa-on-the-holiday-train), [Holiday Bus routes](#cta-holiday-bus-2026-routes-by-day)
 
@@ -150,7 +150,7 @@ CTA schedules train photo sessions with Santa on four Saturdays. A CTA employee 
 
 ## CTA Holiday Bus 2026 routes by day
 
-The 60-foot Holiday Bus has been part of the tradition since 2014, CTA says, and it travels multiple bus routes in regular service between late November and late December. Times are approximate. CTA lists two time windows for the #6 Jackson Park on Thursday, Dec. 17, and for the #29 State on Friday, Dec. 18; they are printed here as CTA shows them.
+The 60-foot Holiday Bus has been part of the tradition since 2014, CTA says, and it travels multiple bus routes in regular service between late November and late December. Times are approximate. CTA has changed the hours for two runs and struck out the old times on its page: the #6 Jackson Park on Thursday, Dec. 17, now runs from about 10:10 a.m. until 4:30 p.m. (was 2:20 p.m. until 5:00 p.m.), and the #29 State on Friday, Dec. 18, from about 3:15 p.m. until 6:30 p.m. (was 2:25 p.m. until 5:45 p.m.).
 
 | Date | Route | Approximate hours | Photos with Santa |
 |---|---|---|---|
@@ -171,8 +171,8 @@ The 60-foot Holiday Bus has been part of the tradition since 2014, CTA says, and
 | [Sat., Dec. 12](https://www.transitchicago.com/holidayfleet/) | #4 Cottage Grove | 11:25 a.m. until 5:45 p.m. | 115th/Cottage Grove, 2:55-3:55 p.m. |
 | [Tue., Dec. 15](https://www.transitchicago.com/holidayfleet/) | #28 Stony Island | 12:45 p.m. until 7:30 p.m. | Union Station, 4:20-5:20 p.m. |
 | [Wed., Dec. 16](https://www.transitchicago.com/holidayfleet/) | #J14 Jeffrey Jump | 11:50 a.m. until 7:30 p.m. | None listed |
-| [Thu., Dec. 17](https://www.transitchicago.com/holidayfleet/) | #6 Jackson Park | "2:20p until 5:00p" and "10:10a until 4:30p" | None listed |
-| [Fri., Dec. 18](https://www.transitchicago.com/holidayfleet/) | #29 State | "2:25p until 5:45p" and "3:15p until 6:30p" | None listed |
+| [Thu., Dec. 17](https://www.transitchicago.com/holidayfleet/) | #6 Jackson Park | 10:10 a.m. until 4:30 p.m. (changed from 2:20-5:00 p.m.) | None listed |
+| [Fri., Dec. 18](https://www.transitchicago.com/holidayfleet/) | #29 State | 3:15 p.m. until 6:30 p.m. (changed from 2:25-5:45 p.m.) | None listed |
 | [Sat., Dec. 19](https://www.transitchicago.com/holidayfleet/) | #29 State | 12:20 p.m. until 7:30 p.m. | Navy Pier, 1:50-2:50 p.m. |
 | [Mon., Dec. 21](https://www.transitchicago.com/holidayfleet/) | #34 South Michigan | 11:20 a.m. until 6:30 p.m. | 95th Red Line station, 2:05-3:05 p.m. |
 
