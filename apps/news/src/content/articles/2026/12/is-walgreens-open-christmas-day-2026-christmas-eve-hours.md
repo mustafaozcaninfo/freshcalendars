@@ -96,7 +96,7 @@ internalLinks:
     label: "When is Christmas Day?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [christmas-eve-christmas-day-2026-store-hours, is-walgreens-open-thanksgiving-2026-pharmacies-cvs, is-cvs-open-christmas-day-2026-christmas-eve-hours]
+related: [christmas-eve-christmas-day-2026-store-hours, is-walgreens-open-thanksgiving-2026-pharmacies-cvs, is-walgreens-open-new-years-day-2027-new-years-eve-hours]
 downloads:
   - group: "Walgreens Christmas Hours 2026 Card printables"
     title: "Walgreens Christmas Hours 2026 Card"
