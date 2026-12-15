@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T06:35:38.057Z",
+ "generatedAt": "2026-12-15T09:14:00.070Z",
  "site": "sc-domain:freshcalendars.com",
  "windows": [
   {
@@ -135,7 +135,7 @@
  "gate": [
   {
    "rule": "At least 60% of /news/ URLs published 7 to 21 days ago are indexed",
-   "value": "88% (61 of 69 sampled)",
+   "value": "91% (64 of 70 sampled)",
    "pass": true
   },
   {
@@ -2455,18 +2455,12 @@
   ]
  },
  "indexed": {
-  "checked": 69,
+  "checked": 70,
   "sampled": 90,
-  "indexed": 61,
+  "indexed": 64,
   "notIndexed": [
    {
     "url": "https://freshcalendars.com/news/black-friday-nfl-game-2026-broncos-steelers-time-prime-video/",
-    "status": "not indexed",
-    "state": "Excluded by ‘noindex’ tag",
-    "age": 20
-   },
-   {
-    "url": "https://freshcalendars.com/news/nyt-mini-crossword-answers-november-25-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 20
@@ -2496,12 +2490,6 @@
     "age": 17
    },
    {
-    "url": "https://freshcalendars.com/news/contexto-answer-hints-november-30-2026-1534/",
-    "status": "not indexed",
-    "state": "Excluded by ‘noindex’ tag",
-    "age": 16
-   },
-   {
     "url": "https://freshcalendars.com/news/nyt-spelling-bee-hints-answers-december-2-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
@@ -2509,8 +2497,8 @@
    }
   ],
   "states": {
-   "Submitted and indexed": 82,
-   "Excluded by ‘noindex’ tag": 8
+   "Submitted and indexed": 84,
+   "Excluded by ‘noindex’ tag": 6
   },
   "unknown": 0
  },
