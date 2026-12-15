@@ -1,6 +1,6 @@
 ---
 title: "Years With the Same Calendar as 2027: 2021 and 2010, Next 2038"
-description: "2021 is the latest year with the same calendar as 2027, and 2038 is the next. All start on a Friday with 365 days. See 21 matches and a printable list."
+description: "2021 and 2010 share the 2027 calendar; 2038 is next. Reusing a 2021 calendar? Easter moves to March 28 and Juneteenth may be missing. Printable list."
 type: explainer
 publishedAt: "2026-10-23T14:09:00-04:00"
 authors: [jessica-hartwell]
