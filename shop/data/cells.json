@@ -2524,6 +2524,187 @@
    "products": 28
   },
   {
+   "cat": "yearly-dry-erase-wall-planners",
+   "status": "open",
+   "want": 40,
+   "min_price": 15,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "wall planners or calendars showing a full year (12 months) on one sheet that the listing calls dry erase, wet erase, laminated or erasable",
+   "must": "year|annual|12[- ]month",
+   "queries": [
+    "dry erase yearly wall calendar 12 month project planner large",
+    "2027 yearly wall calendar laminated erasable large",
+    "annual wall planner 2027 dry erase 36 x 24"
+   ],
+   "note": "Queued Dec. 15 on the owner's order (the owner's own list of 14 ideas, each checked against the live categories and scanned through the Creators API: one query, four pages, 28 pass). Owner-ordered: does not count toward the four test cells a day. Scout the pick with a scratch plan (cid 0) and all three queries BEFORE mkcat; under 15 real products after the title read: drop, no category. Sizes and counts as the listing states; no outcome wording.",
+   "added": "2026-12-15",
+   "test": "wave-7",
+   "new": {
+    "title": "2027 Dry Erase Yearly Wall Planners",
+    "parent_id": 18,
+    "subtitle": "Dry erase wall planners that show all of 2027 on one sheet, compared by size in inches, lamination and orientation from each listing.",
+    "meta_title": "2027 Dry Erase Yearly Wall Planners"
+   }
+  },
+  {
+   "cat": "yearly-wall-planners",
+   "status": "open",
+   "want": 40,
+   "min_price": 12,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "wall planners showing all of 2027 on one sheet",
+   "must": "year|annual|12[- ]month",
+   "queries": [
+    "2027 yearly wall planner full year at a glance laminated",
+    "2027 year at a glance wall calendar poster",
+    "2027 annual wall planner large"
+   ],
+   "note": "Queued Dec. 15 on the owner's order (the owner's own list of 14 ideas, each checked against the live categories and scanned through the Creators API: one query, four pages, 26 pass). Owner-ordered: does not count toward the four test cells a day. Scout the pick with a scratch plan (cid 0) and all three queries BEFORE mkcat; under 15 real products after the title read: drop, no category. Sizes and counts as the listing states; no outcome wording.",
+   "added": "2026-12-15",
+   "cid": 268
+  },
+  {
+   "cat": "glass-dry-erase-calendars",
+   "status": "open",
+   "want": 40,
+   "min_price": 30,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "glass boards printed with a calendar grid (month or week); plain glass whiteboards belong in glass-whiteboards",
+   "must": "glass",
+   "queries": [
+    "glass dry erase calendar magnetic wall monthly",
+    "tempered glass calendar board wall 36 x 24",
+    "magnetic glass monthly calendar whiteboard frameless"
+   ],
+   "note": "Queued Dec. 15 on the owner's order (the owner's own list of 14 ideas, each checked against the live categories and scanned through the Creators API: one query, four pages, 21 pass). Owner-ordered: does not count toward the four test cells a day. Scout the pick with a scratch plan (cid 0) and all three queries BEFORE mkcat; under 15 real products after the title read: drop, no category. Sizes and counts as the listing states; no outcome wording.",
+   "added": "2026-12-15",
+   "test": "wave-7",
+   "new": {
+    "title": "Glass Dry Erase Calendars",
+    "parent_id": 18,
+    "subtitle": "Glass dry erase calendar boards, compared by size in inches, magnetic surface and grid (month or week) from each listing.",
+    "meta_title": "Glass Dry Erase Calendars for the Wall"
+   }
+  },
+  {
+   "cat": "magnetic-weekly-planner-whiteboards",
+   "status": "open",
+   "want": 40,
+   "min_price": 25,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "wall-mounted whiteboards printed with a weekly grid, 24 inches wide or more; fridge magnets belong in magnetic-fridge-calendars",
+   "must": "weekly|week",
+   "queries": [
+    "large magnetic weekly planner whiteboard wall 36 x 24",
+    "weekly dry erase board for wall framed magnetic",
+    "weekly schedule whiteboard wall 48 x 36"
+   ],
+   "note": "Queued Dec. 15 on the owner's order (the owner's own list of 14 ideas, each checked against the live categories and scanned through the Creators API: one query, four pages, 20 pass). Owner-ordered: does not count toward the four test cells a day. Scout the pick with a scratch plan (cid 0) and all three queries BEFORE mkcat; under 15 real products after the title read: drop, no category. Sizes and counts as the listing states; no outcome wording.",
+   "added": "2026-12-15",
+   "test": "wave-7",
+   "new": {
+    "title": "Weekly Planner Whiteboards for the Wall",
+    "parent_id": 18,
+    "subtitle": "Wall whiteboards printed with a weekly grid, compared by size in inches, magnetic surface and frame from each listing.",
+    "meta_title": "Weekly Planner Whiteboards, Magnetic, for the Wall"
+   }
+  },
+  {
+   "cat": "meal-planner-boards",
+   "status": "open",
+   "want": 40,
+   "min_price": 15,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "reusable boards for a weekly menu or meal plan (acrylic, magnetic, chalk or dry erase); paper pads belong in meal-planners",
+   "must": "meal|menu",
+   "queries": [
+    "weekly meal planner board magnetic dry erase menu board",
+    "acrylic menu board weekly meal planner for wall",
+    "wooden weekly menu board kitchen wall"
+   ],
+   "note": "Queued Dec. 15 on the owner's order (the owner's own list of 14 ideas, each checked against the live categories and scanned through the Creators API: one query, four pages, 19 and 16 (two queries) pass). Owner-ordered: does not count toward the four test cells a day. Scout the pick with a scratch plan (cid 0) and all three queries BEFORE mkcat; under 15 real products after the title read: drop, no category. Sizes and counts as the listing states; no outcome wording.",
+   "added": "2026-12-15",
+   "test": "wave-7",
+   "new": {
+    "title": "Meal Planner Boards for the Wall",
+    "parent_id": 18,
+    "subtitle": "Weekly menu boards for the wall or fridge, compared by material (acrylic, magnetic, chalk), size in inches and what is in the box.",
+    "meta_title": "Weekly Meal Planner Boards and Menu Boards"
+   }
+  },
+  {
+   "cat": "teacher-planners",
+   "status": "open",
+   "want": 40,
+   "min_price": 12,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "teacher planners and lesson plan books for 2027-2028 or undated",
+   "must": "teacher|lesson",
+   "queries": [
+    "2027-2028 teacher planner lesson plan book",
+    "teacher planner 2027-2028 academic year",
+    "undated teacher lesson planner 40 weeks"
+   ],
+   "note": "Queued Dec. 15 on the owner's order (the owner's own list of 14 ideas, each checked against the live categories and scanned through the Creators API: one query, four pages, 20 pass). Owner-ordered: does not count toward the four test cells a day. Scout the pick with a scratch plan (cid 0) and all three queries BEFORE mkcat; under 15 real products after the title read: drop, no category. Sizes and counts as the listing states; no outcome wording.",
+   "added": "2026-12-15",
+   "cid": 22
+  },
+  {
+   "cat": "digital-photo-frames-with-calendar",
+   "status": "open",
+   "want": 40,
+   "min_price": 40,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "digital photo frames whose listing states a calendar function; family calendar displays belong in the digital calendar categories",
+   "must": "frame",
+   "queries": [
+    "digital photo frame with calendar clock wifi",
+    "wifi digital picture frame calendar clock weather touch screen",
+    "digital photo frame 10.1 calendar alarm clock"
+   ],
+   "note": "Queued Dec. 15 on the owner's order (the owner's own list of 14 ideas, each checked against the live categories and scanned through the Creators API: one query, four pages, 16 pass). Owner-ordered: does not count toward the four test cells a day. Scout the pick with a scratch plan (cid 0) and all three queries BEFORE mkcat; under 15 real products after the title read: drop, no category. Sizes and counts as the listing states; no outcome wording.",
+   "added": "2026-12-15",
+   "test": "wave-7",
+   "new": {
+    "title": "Digital Photo Frames with a Calendar",
+    "parent_id": 128,
+    "subtitle": "Digital photo frames whose listing states a calendar or clock view, compared by screen size, resolution and storage.",
+    "meta_title": "Digital Photo Frames with Calendar and Clock"
+   },
+   "move_from": "digital-photo-frames"
+  },
+  {
+   "cat": "kanban-and-project-boards",
+   "status": "open",
+   "want": 40,
+   "min_price": 25,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "whiteboards printed with or sold with kanban, scrum, project or timeline columns and cards",
+   "must": "kanban|scrum|project|agile|gantt",
+   "queries": [
+    "project planning board magnetic dry erase kanban",
+    "kanban board magnetic whiteboard cards",
+    "scrum board whiteboard magnetic project tracker wall"
+   ],
+   "note": "Queued Dec. 15 on the owner's order (the owner's own list of 14 ideas, each checked against the live categories and scanned through the Creators API: one query, four pages, 16 and 11 (two queries) pass). Owner-ordered: does not count toward the four test cells a day. Scout the pick with a scratch plan (cid 0) and all three queries BEFORE mkcat; under 15 real products after the title read: drop, no category. Sizes and counts as the listing states; no outcome wording.",
+   "added": "2026-12-15",
+   "test": "wave-7",
+   "new": {
+    "title": "Kanban and Project Planning Boards",
+    "parent_id": 365,
+    "subtitle": "Whiteboards printed or sold for project tracking, compared by size in inches, columns and what is in the box from each listing.",
+    "meta_title": "Kanban Boards and Project Planning Whiteboards"
+   }
+  },
+  {
    "cat": "desks-with-file-drawers",
    "status": "open",
    "test": "wave-6",
