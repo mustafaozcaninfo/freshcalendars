@@ -120,7 +120,7 @@ The weekdays are computed.
 
 For Thursday, Jan. 1, 2026, two newsrooms gave the same window. Fortune wrote on Jan. 1, 2026: "Best Buy will be open from 10 a.m. to 8 p.m." CBS News wrote the same day: "Best Buy is open 10 a.m. to 8 p.m."
 
-Best Buy has said nothing yet about 2027. Check the [Best Buy store finder](https://stores.bestbuy.com/) for your own store before you go.
+Best Buy has said nothing yet about 2027. Check the [Best Buy store finder](https://stores.bestbuy.com/) for your own store before you go, and look again on Wednesday, Dec. 30, the day before New Year's Eve.
 
 ## What time does Best Buy close on New Year's Eve?
 
