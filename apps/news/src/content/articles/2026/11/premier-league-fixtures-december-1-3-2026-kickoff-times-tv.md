@@ -71,7 +71,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "printable weekly calendar"
-related: [premier-league-fixtures-november-21-29-2026-kickoff-times-tv, premier-league-boxing-day-2026-fixtures-kickoff-times-tv, fpl-deadlines-2026-27-every-gameweek-deadline-time-uk-us-chip-dates]
+related: [premier-league-fixtures-december-19-21-2026-kickoff-times-tv, premier-league-boxing-day-2026-fixtures-kickoff-times-tv, fpl-deadlines-2026-27-every-gameweek-deadline-time-uk-us-chip-dates]
 downloads:
   - group: "Premier League Midweek Fixtures printables"
     title: "Premier League Midweek Fixtures, Dec. 1-3, 2026"
