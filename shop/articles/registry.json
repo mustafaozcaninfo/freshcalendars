@@ -1600,7 +1600,7 @@
   "primary_query": "best hourly planners for time blocking: slot length and hours compared",
   "cluster": "best-hourly-planners-for-time-blocking",
   "id": 38,
-  "title": "Best Hourly Planners for Time Blocking: Slot Length and Hours Compared",
+  "title": "Best Hourly Planners for Time Blocking 2027: Slots and Hours Compared",
   "enabled": true,
   "published_at": "2026-11-17T12:00:00.000000Z",
   "products": [
@@ -5717,7 +5717,7 @@
    3388
   ],
   "h2": [
-   "What we compared across the shop\u2019s boxed Christmas cards",
+   "What we compared across the shop’s boxed Christmas cards",
    "Every boxed Christmas card set, sorted by cost per card",
    "Boxed Christmas cards by budget band",
    "Which boxed Christmas cards are below their list price on Dec. 10?",
@@ -10645,7 +10645,7 @@
  {
   "slug": "day-designer-alternatives",
   "id": 235,
-  "title": "Day Designer Alternatives: 7 Planners by Size and Layout",
+  "title": "Day Designer Alternatives 2027: 7 Planners by Size and Layout",
   "type": "alternatives",
   "primary_query": "day designer alternatives",
   "cluster": "day-designer-alternatives",
@@ -10741,7 +10741,7 @@
  {
   "slug": "blue-sky-planner-alternatives",
   "id": 237,
-  "title": "Blue Sky Planner Alternatives: 7 Weekly Planners by Size and Cover",
+  "title": "Blue Sky Planner Alternatives 2027: 7 Weekly Planners by Size",
   "type": "alternatives",
   "primary_query": "blue sky planner alternatives",
   "cluster": "blue-sky-planner-alternatives",
@@ -11294,7 +11294,7 @@
  {
   "slug": "appointment-books-under-15",
   "id": 249,
-  "title": "Appointment Book Under $15: 8 Dated and Undated Picks by Slot",
+  "title": "2027 Appointment Book Under $15: 8 Dated and Undated Picks by Slot",
   "type": "price",
   "primary_query": "appointment book under $15",
   "cluster": "appointment-books-under-15",
@@ -11880,7 +11880,7 @@
  {
   "slug": "hourly-planners-30-minute-slots",
   "id": 260,
-  "title": "Hourly Planner With 30 Minute Slots: 11 Books by Row Count",
+  "title": "Hourly Planner With 30 Minute Slots 2027: 11 Books by Row Count",
   "type": "best",
   "primary_query": "hourly planner with 30 minute slots",
   "cluster": "hourly-30-minute-slots",
@@ -11934,7 +11934,7 @@
  {
   "slug": "moleskine-daily-planner-alternatives",
   "id": 261,
-  "title": "Moleskine Daily Planner Alternatives: Price per 100 Pages",
+  "title": "Moleskine Daily Planner Alternatives 2027: Price per 100 Pages",
   "type": "alternatives",
   "primary_query": "moleskine daily planner alternatives",
   "cluster": "moleskine-daily-planner-alternatives",
@@ -11984,7 +11984,7 @@
  {
   "slug": "weekly-planners-8-5-x-11-under-20",
   "id": 262,
-  "title": "8.5 x 11 Weekly Planner Under $20: 11 Dated, 1 Undated",
+  "title": "2027 8.5 x 11 Weekly Planner Under $20: 11 Dated, 1 Undated",
   "type": "price",
   "primary_query": "8.5 x 11 weekly planner under $20",
   "cluster": "letter-size-weekly-under-20",
@@ -12051,7 +12051,7 @@
  {
   "slug": "franklincovey-planner-alternatives",
   "id": 263,
-  "title": "FranklinCovey Planner Alternatives: 9 Daily Planners Compared",
+  "title": "FranklinCovey Planner Alternatives 2027: 9 Daily Planners Compared",
   "type": "alternatives",
   "primary_query": "franklincovey planner alternatives",
   "cluster": "franklincovey-planner-alternatives",
@@ -12111,7 +12111,7 @@
  {
   "slug": "bloom-daily-planners-alternatives",
   "id": 264,
-  "title": "Bloom Daily Planners Alternatives: 8 A5 Planners Compared",
+  "title": "Bloom Daily Planners Alternatives 2027: 8 A5 Planners Compared",
   "type": "alternatives",
   "primary_query": "bloom daily planners alternatives",
   "cluster": "bloom-daily-planners-alternatives",
@@ -12235,7 +12235,7 @@
  {
   "slug": "five-year-monthly-planners",
   "id": 266,
-  "title": "5 Year Monthly Planner: 10 Picks by Size, Block and Cost",
+  "title": "5 Year Monthly Planner 2027-2031: 10 Picks by Size, Block and Cost",
   "type": "best",
   "primary_query": "5 year monthly planner",
   "cluster": "five-year-monthly-planner",
@@ -12478,7 +12478,7 @@
  {
   "slug": "moleskine-pocket-planner-alternatives",
   "id": 270,
-  "title": "Moleskine Pocket Planner Alternatives: 7 by Page Area",
+  "title": "Moleskine Pocket Planner Alternatives 2027: 7 by Page Area",
   "type": "alternatives",
   "primary_query": "moleskine pocket planner alternatives",
   "cluster": "moleskine-pocket-planner-alternatives",
@@ -12589,7 +12589,7 @@
  {
   "slug": "leuchtturm1917-daily-planner-alternatives",
   "id": 272,
-  "title": "Leuchtturm1917 Daily Planner Alternatives: 9 Priced by Page",
+  "title": "Leuchtturm1917 Daily Planner Alternatives 2027: 9 Priced by Page",
   "type": "alternatives",
   "primary_query": "leuchtturm1917 daily planner alternatives",
   "cluster": "leuchtturm1917-daily-planner-alternatives",
@@ -12778,7 +12778,7 @@
  {
   "slug": "at-a-glance-vs-blue-sky-planners",
   "id": 276,
-  "title": "AT-A-GLANCE vs Blue Sky Planner: 12 Monthly Views Against 18",
+  "title": "AT-A-GLANCE vs Blue Sky Planner 2027: 12 Monthly Views Against 18",
   "type": "versus",
   "primary_query": "at-a-glance vs blue sky planner",
   "cluster": "at-a-glance-vs-blue-sky",
@@ -12855,7 +12855,7 @@
  {
   "slug": "papier-planner-alternatives",
   "id": 278,
-  "title": "Papier Planner Alternatives: 9 Hardcovers, Priced by Week",
+  "title": "Papier Planner Alternatives 2027: 9 Hardcovers, Priced by Week",
   "type": "alternatives",
   "primary_query": "papier planner alternatives",
   "cluster": "papier-planner-alternatives",
@@ -13087,7 +13087,7 @@
  {
   "slug": "5-x-8-weekly-planners-under-20",
   "id": 282,
-  "title": "5 x 8 Weekly Planners Under $20: Cost per Month Compared",
+  "title": "2027 5 x 8 Weekly Planners Under $20: Cost per Month Compared",
   "type": "price",
   "primary_query": "5 x 8 weekly planner 2027 under $20",
   "cluster": "5-x-8-weekly-planner-under-20",
@@ -13384,7 +13384,7 @@
  {
   "slug": "9-x-11-monthly-planners-under-15",
   "id": 288,
-  "title": "9 x 11 Monthly Planners Under $15: Cost per Month for 10",
+  "title": "2027 9 x 11 Monthly Planners Under $15: Cost per Month for 10",
   "type": "price",
   "primary_query": "9 x 11 monthly planners under $15",
   "cluster": "9-x-11-monthly-planners-under-15",
@@ -13438,7 +13438,7 @@
  {
   "slug": "15-month-planners-under-20",
   "id": 289,
-  "title": "15 Month Planners Under $20: 8 Books Covering 13 to 15 Months",
+  "title": "2027 15 Month Planners Under $20: 8 Books Covering 13 to 15 Months",
   "type": "price",
   "primary_query": "15 month planners under $20",
   "cluster": "15-month-planners-under-20",
@@ -13989,7 +13989,7 @@
  {
   "slug": "hardcover-planners-under-20",
   "id": 300,
-  "title": "Hardcover Planner Under $20: 10 Picks by Size and Cost per Month",
+  "title": "2027 Hardcover Planner Under $20: 10 Picks by Size and Cost per Month",
   "type": "price",
   "primary_query": "hardcover planner under 20",
   "cluster": "hardcover-planners-under-20",

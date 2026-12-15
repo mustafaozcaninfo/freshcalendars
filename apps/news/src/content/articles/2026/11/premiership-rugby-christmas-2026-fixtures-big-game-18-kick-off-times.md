@@ -69,7 +69,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/uk-boxing-day/"
     label: "When is Boxing Day in the UK?"
-related: [champions-cup-round-2-2026-fixtures-kick-off-times-uk-us, premier-league-boxing-day-2026-fixtures-kickoff-times-tv, nations-championship-rugby-november-2026-fixtures-kick-off-times-uk-us]
+related: [champions-cup-round-2-2026-fixtures-kick-off-times-uk-us, urc-derbies-2026-27-fixtures-kick-off-times-munster-leinster-december-27, premier-league-boxing-day-2026-fixtures-kickoff-times-tv]
 assets:
   overlay: true
   kicker: "Premiership Rugby, Dec. 26-28, 2026"

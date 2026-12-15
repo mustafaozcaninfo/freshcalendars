@@ -112,7 +112,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January printable calendar"
-related: [premier-league-fixtures-december-19-21-2026-kickoff-times-tv, january-transfer-window-2027-dates-premier-league-deadline-day, fpl-deadlines-2026-27-every-gameweek-deadline-time-uk-us-chip-dates]
+related: [premier-league-fixtures-december-19-21-2026-kickoff-times-tv, premier-league-fixtures-december-29-january-3-2027-kickoff-times-tv, january-transfer-window-2027-dates-premier-league-deadline-day]
 downloads:
   - group: "Premier League Festive Fixtures printables"
     title: "Premier League Festive Fixtures, Dec. 26, 2026 to Jan. 7, 2027"

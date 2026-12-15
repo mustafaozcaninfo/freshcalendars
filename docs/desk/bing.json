@@ -1,13 +1,7 @@
 {
- "generatedAt": "2026-12-14T09:15:55.626Z",
+ "generatedAt": "2026-12-15T06:36:32.206Z",
  "site": "https://freshcalendars.com/",
  "daily": [
-  {
-   "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
-   "Clicks": 3,
-   "Date": "/Date(1755129600000)/",
-   "Impressions": 9521
-  },
   {
    "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
    "Clicks": 2,
@@ -2917,6 +2911,12 @@
    "Clicks": 421,
    "Date": "/Date(1797033600000)/",
    "Impressions": 26801
+  },
+  {
+   "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+   "Clicks": 503,
+   "Date": "/Date(1797120000000)/",
+   "Impressions": 27812
   }
  ],
  "queries": [
@@ -3841,14 +3841,6 @@
    "ctr": 0.05504587155963303
   },
   {
-   "key": "nascar 2027 schedule printable",
-   "clicks": 6,
-   "impressions": 108,
-   "posW": 490,
-   "position": 4.537037037037037,
-   "ctr": 0.05555555555555555
-  },
-  {
    "key": "ny giants 2026 schedule printable",
    "clicks": 1,
    "impressions": 108,
@@ -4001,6 +3993,14 @@
    "ctr": 0.1
   },
   {
+   "key": "nascar 2027 schedule printable",
+   "clicks": 4,
+   "impressions": 79,
+   "posW": 316,
+   "position": 4,
+   "ctr": 0.05063291139240506
+  },
+  {
    "key": "what time does the grey cup start on sunday",
    "clicks": 3,
    "impressions": 77,
@@ -4065,19 +4065,19 @@
    "ctr": 0.013888888888888888
   },
   {
-   "key": "focker in law release",
-   "clicks": 1,
-   "impressions": 69,
-   "posW": 345,
-   "position": 5,
-   "ctr": 0.014492753623188406
-  },
-  {
    "key": "snl 11/14/26",
    "clicks": 1,
    "impressions": 69,
    "posW": 276,
    "position": 4,
+   "ctr": 0.014492753623188406
+  },
+  {
+   "key": "focker in law release",
+   "clicks": 1,
+   "impressions": 69,
+   "posW": 345,
+   "position": 5,
    "ctr": 0.014492753623188406
   },
   {
@@ -4095,6 +4095,14 @@
    "posW": 585,
    "position": 9,
    "ctr": 0.03076923076923077
+  },
+  {
+   "key": "2028 calendar printable free",
+   "clicks": 4,
+   "impressions": 65,
+   "posW": 469,
+   "position": 7.2153846153846155,
+   "ctr": 0.06153846153846154
   },
   {
    "key": "free printable calendar 2026 pdf",
@@ -4153,19 +4161,19 @@
    "ctr": 0.015873015873015872
   },
   {
-   "key": "meijer thanksgiving hours 2026",
-   "clicks": 2,
-   "impressions": 63,
-   "posW": 189,
-   "position": 3,
-   "ctr": 0.031746031746031744
-  },
-  {
    "key": "connections november 26",
    "clicks": 2,
    "impressions": 63,
    "posW": 504,
    "position": 8,
+   "ctr": 0.031746031746031744
+  },
+  {
+   "key": "meijer thanksgiving hours 2026",
+   "clicks": 2,
+   "impressions": 63,
+   "posW": 189,
+   "position": 3,
    "ctr": 0.031746031746031744
   },
   {
@@ -4177,14 +4185,6 @@
    "ctr": 0.08064516129032258
   },
   {
-   "key": "is tj maxx open on thanksgiving",
-   "clicks": 2,
-   "impressions": 62,
-   "posW": 124,
-   "position": 2,
-   "ctr": 0.03225806451612903
-  },
-  {
    "key": "connections november 24",
    "clicks": 2,
    "impressions": 62,
@@ -4193,12 +4193,12 @@
    "ctr": 0.03225806451612903
   },
   {
-   "key": "2027 calendar with weeks numbered",
-   "clicks": 6,
-   "impressions": 60,
-   "posW": 120,
+   "key": "is tj maxx open on thanksgiving",
+   "clicks": 2,
+   "impressions": 62,
+   "posW": 124,
    "position": 2,
-   "ctr": 0.1
+   "ctr": 0.03225806451612903
   },
   {
    "key": "mhsaa football finals schedule",
@@ -4206,6 +4206,14 @@
    "impressions": 60,
    "posW": 180,
    "position": 3,
+   "ctr": 0.1
+  },
+  {
+   "key": "2027 calendar with weeks numbered",
+   "clicks": 6,
+   "impressions": 60,
+   "posW": 120,
+   "position": 2,
    "ctr": 0.1
   },
   {
@@ -4313,19 +4321,19 @@
    "ctr": 0.03773584905660377
   },
   {
-   "key": "kohls black friday 2026 hours",
-   "clicks": 2,
-   "impressions": 53,
-   "posW": 159,
-   "position": 3,
-   "ctr": 0.03773584905660377
-  },
-  {
    "key": "connections november 26 2026",
    "clicks": 2,
    "impressions": 53,
    "posW": 318,
    "position": 6,
+   "ctr": 0.03773584905660377
+  },
+  {
+   "key": "kohls black friday 2026 hours",
+   "clicks": 2,
+   "impressions": 53,
+   "posW": 159,
+   "position": 3,
    "ctr": 0.03773584905660377
   },
   {
@@ -4510,14 +4518,6 @@
    "impressions": 36,
    "posW": 108,
    "position": 3,
-   "ctr": 0.05555555555555555
-  },
-  {
-   "key": "2028 calendar printable free",
-   "clicks": 2,
-   "impressions": 36,
-   "posW": 324,
-   "position": 9,
    "ctr": 0.05555555555555555
   },
   {
@@ -5041,14 +5041,6 @@
    "ctr": 0.36363636363636365
   },
   {
-   "key": "when are the snap payments for december 2026 coming",
-   "clicks": 2,
-   "impressions": 11,
-   "posW": 33,
-   "position": 3,
-   "ctr": 0.18181818181818182
-  },
-  {
    "key": "nyt connections dec 3",
    "clicks": 2,
    "impressions": 11,
@@ -5057,11 +5049,11 @@
    "ctr": 0.18181818181818182
   },
   {
-   "key": "connections december 7 2026",
+   "key": "when are the snap payments for december 2026 coming",
    "clicks": 2,
    "impressions": 11,
-   "posW": 44,
-   "position": 4,
+   "posW": 33,
+   "position": 3,
    "ctr": 0.18181818181818182
   },
   {
@@ -5070,6 +5062,14 @@
    "impressions": 11,
    "posW": 11,
    "position": 1,
+   "ctr": 0.18181818181818182
+  },
+  {
+   "key": "connections december 7 2026",
+   "clicks": 2,
+   "impressions": 11,
+   "posW": 44,
+   "position": 4,
    "ctr": 0.18181818181818182
   },
   {
@@ -5313,11 +5313,11 @@
    "ctr": 1.5
   },
   {
-   "key": "week number 2027 calendar",
+   "key": "calendar 2027 with cw format",
    "clicks": 2,
    "impressions": 2,
-   "posW": 2,
-   "position": 1,
+   "posW": 4,
+   "position": 2,
    "ctr": 1
   }
  ],
@@ -7406,24 +7406,6 @@
  "crawl": [
   {
    "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
-   "AllOtherCodes": 354,
-   "BlockedByRobotsTxt": 0,
-   "Code2xx": 3234,
-   "Code301": 177,
-   "Code302": 58,
-   "Code4xx": 34,
-   "Code5xx": 3,
-   "ConnectionTimeout": 7,
-   "ContainsMalware": 0,
-   "CrawledPages": 7429,
-   "CrawlErrors": 52,
-   "Date": "/Date(1794528000000)/",
-   "DnsFailures": 0,
-   "InIndex": 3262,
-   "InLinks": 405
-  },
-  {
-   "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
    "AllOtherCodes": 347,
    "BlockedByRobotsTxt": 0,
    "Code2xx": 3372,
@@ -7943,6 +7925,24 @@
    "DnsFailures": 0,
    "InIndex": 9809,
    "InLinks": 1287
+  },
+  {
+   "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+   "AllOtherCodes": 1475,
+   "BlockedByRobotsTxt": 546,
+   "Code2xx": 11489,
+   "Code301": 600,
+   "Code302": 58,
+   "Code4xx": 58,
+   "Code5xx": 1,
+   "ConnectionTimeout": 0,
+   "ContainsMalware": 0,
+   "CrawledPages": 11449,
+   "CrawlErrors": 49,
+   "Date": "/Date(1797206400000)/",
+   "DnsFailures": 0,
+   "InIndex": 10630,
+   "InLinks": 1745
   }
  ],
  "failed": []
