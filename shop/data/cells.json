@@ -2409,7 +2409,7 @@
   },
   {
    "cat": "b5-planners",
-   "status": "open",
+   "status": "dropped: on Dec. 15 the scout pick (scratch plan, three queries, six pages, 165 listings) kept 13 before the title read: 80 already in the shop, 49 without B5 or 7 x 10 in the listing, 8 off limits. Under the floor of 15, so no category was created and nothing was imported",
    "want": 40,
    "min_price": 12,
    "per_brand": 3,
@@ -2432,7 +2432,7 @@
   },
   {
    "cat": "half-letter-planners",
-   "status": "open",
+   "status": "dropped: on Dec. 15 the scout pick (scratch plan, three queries, six pages, 145 listings) kept 11, and 9 of them are refill pages for disc or ring binders, not planners: 58 already in the shop, 59 without 5.5 x 8.5 in the listing. Under the floor of 15, so no category was created and nothing was imported",
    "want": 40,
    "min_price": 12,
    "per_brand": 3,
@@ -2451,6 +2451,24 @@
     "meta_title": "2027 Planners 5.5 x 8.5 in (Half Letter)"
    },
    "note": "Queued Dec. 15 by the managing session on the owner's order (fill the planner supply now). Step 11's scan of Dec. 15 (one query, four pages): 17 pass, under the 24 line, so scout the pick with a scratch plan (cid 0) and all three queries over six pages BEFORE mkcat; under 15 real products after the title read: drop, no category. Not a test cell. Title rule of 'The year in the title': year first.",
+   "added": "2026-12-15"
+  },
+  {
+   "cat": "a5-planner-inserts",
+   "cid": 385,
+   "status": "open",
+   "want": 20,
+   "min_price": 8,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "dated or undated refill pages for A5 six-ring binders",
+   "must": "(?=.*\\ba5\\b)(?=.*(insert|refill))",
+   "queries": [
+    "2027 A5 planner inserts 6 ring refill",
+    "A5 6 hole planner refill 2027 monthly weekly dated",
+    "A5 planner refill paper undated daily 6 ring inserts"
+   ],
+   "note": "Queued Dec. 15 by the hand-started products run, step 11. Supply scan of Dec. 15 (one query, four pages): 16 pass with insert or refill and A5 in the listing, 13 of 40 already in the shop. Top-up of an existing category (22 live): no mkcat, no move, so the floor of 15 does not apply; stop at 60 live. Not a test cell. Year first in the title of a dated refill.",
    "added": "2026-12-15"
   },
   {
