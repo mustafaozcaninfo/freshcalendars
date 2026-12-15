@@ -86,7 +86,7 @@ internalLinks:
     label: "When is New Year's Day?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [christmas-eve-christmas-day-2026-store-hours, applebees-christmas-day-2026-open-hours, olive-garden-christmas-day-2026-open-hours]
+related: [chilis-gift-card-deal-2026-10-bonus-card-through-december-31, applebees-christmas-day-2026-open-hours, olive-garden-christmas-day-2026-open-hours]
 downloads:
   - group: "Chili's Christmas 2026 Hours Checklist printables"
     title: "Chili's Christmas 2026 Hours Checklist"
