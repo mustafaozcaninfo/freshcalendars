@@ -86,7 +86,7 @@ internalLinks:
     label: "When is New Year's Day?"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [is-walgreens-open-christmas-day-2026-christmas-eve-hours, whats-open-new-years-eve-new-years-day-2027, is-target-open-new-years-day-2027-new-years-eve-hours]
+related: [is-walgreens-open-christmas-day-2026-christmas-eve-hours, whats-open-new-years-eve-new-years-day-2027, is-cvs-open-new-years-day-2027-new-years-eve-hours]
 downloads:
   - group: "Walgreens New Year's Hours 2027 Card printables"
     title: "Walgreens New Year's Hours 2027 Card"

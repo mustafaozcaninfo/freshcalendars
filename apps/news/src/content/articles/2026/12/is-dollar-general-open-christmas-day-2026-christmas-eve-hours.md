@@ -103,7 +103,7 @@ internalLinks:
     label: "When is Christmas Day?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [christmas-eve-christmas-day-2026-store-hours, is-family-dollar-open-christmas-day-2026-christmas-eve-hours, dollar-general-24-days-of-savings-2026-daily-deals-december-6-12]
+related: [christmas-eve-christmas-day-2026-store-hours, is-dollar-general-open-new-years-day-2027-new-years-eve-hours, dollar-general-24-days-of-savings-2026-daily-deals-december-6-12]
 downloads:
   - group: "Dollar General Christmas Hours 2026 printables"
     title: "Dollar General Christmas Hours 2026: What Was Reported for 2025"
