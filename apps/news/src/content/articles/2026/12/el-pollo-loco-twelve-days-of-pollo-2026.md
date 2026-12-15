@@ -81,7 +81,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [einstein-bros-12-days-of-everything-2026-december-9-half-dozen, dunkin-free-donut-friday-december-11-2026, taco-bell-december-2026-menu-horchata-flamin-hot]
+related: [einstein-bros-12-days-of-everything-2026-december-9-half-dozen, del-taco-holiday-menu-2026-gansito-shake-birria-through-december-28, taco-bell-december-2026-menu-horchata-flamin-hot]
 downloads:
   - group: "El Pollo Loco 12 Days of Pollo 2026 printables"
     title: "El Pollo Loco 12 Days of Pollo 2026, Dec. 10-13 Deals"
