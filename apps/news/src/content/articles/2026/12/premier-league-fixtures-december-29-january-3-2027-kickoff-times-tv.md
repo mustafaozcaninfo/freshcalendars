@@ -91,7 +91,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [premier-league-boxing-day-2026-fixtures-kickoff-times-tv, premier-league-fixtures-december-19-21-2026-kickoff-times-tv, january-transfer-window-2027-dates-premier-league-deadline-day]
+related: [premier-league-boxing-day-2026-fixtures-kickoff-times-tv, premier-league-fixtures-january-5-7-2027-kickoff-times-tv, january-transfer-window-2027-dates-premier-league-deadline-day]
 downloads:
   - group: "Premier League Fixtures printables"
     title: "Premier League Fixtures, Dec. 29, 2026 to Jan. 3, 2027"
@@ -151,9 +151,9 @@ Only one game is listed for Friday, Jan. 1: Leeds United v Everton at Elland Roa
 
 The US channel for each game is not yet announced. NBC Sports says Matchweeks 17 to 20 cover December 26-27, December 29-30, January 1-3 and January 5-7, and that all games are shown on NBC, USA Network and Peacock.
 
-## What comes before Matchweek 18?
+## What comes before and after Matchweeks 18 and 19?
 
-Matchweek 17 is the Boxing Day round on Saturday, Dec. 26 and Sunday, Dec. 27; see the [Boxing Day fixtures guide](/news/premier-league-boxing-day-2026-fixtures-kickoff-times-tv/). For the round before that, see the [Dec. 19-21 fixtures](/news/premier-league-fixtures-december-19-21-2026-kickoff-times-tv/). Transfer window dates are in the [January transfer window guide](/news/january-transfer-window-2027-dates-premier-league-deadline-day/).
+Matchweek 17 is the Boxing Day round on Saturday, Dec. 26 and Sunday, Dec. 27; see the [Boxing Day fixtures guide](/news/premier-league-boxing-day-2026-fixtures-kickoff-times-tv/). For the round before that, see the [Dec. 19-21 fixtures](/news/premier-league-fixtures-december-19-21-2026-kickoff-times-tv/). The next round, Matchweek 20, is the [Jan. 5-7 fixtures guide](/news/premier-league-fixtures-january-5-7-2027-kickoff-times-tv/). Transfer window dates are in the [January transfer window guide](/news/january-transfer-window-2027-dates-premier-league-deadline-day/).
 
 ## Premier League Dec. 29-Jan. 3 printable
 
