@@ -3,6 +3,7 @@ title: "John Lewis Christmas Opening Hours 2026: Oxford Street Shut Boxing Day"
 description: "John Lewis has not posted chain-wide 2026 hours. Oxford Street lists Christmas Eve 10am to 6pm and Boxing Day closed; Stratford, Click & Collect cut-offs."
 type: news
 publishedAt: "2026-12-07T06:10:00-05:00"
+updatedAt: "2026-12-15T01:20:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["john lewis christmas opening hours 2026", "is john lewis open on boxing day 2026", "john lewis christmas eve closing time", "john lewis click and collect christmas 2026"]
@@ -167,11 +168,16 @@ These come from John Lewis's [Christmas delivery schedule](https://www.johnlewis
 | Service | Order by | Arrives or collect by |
 |---|---|---|
 | Standard home delivery | Sun., Dec. 20, 10pm | By 6pm on Thu., Dec. 24 |
+| Standard home delivery, large items | Thu., Dec. 17, 2pm | Thu., Dec. 24 |
+| Next day or named day delivery | Tue., Dec. 22, 8pm | By 6pm on Wed., Dec. 23 |
+| Next day or named day, before 11:30am | Tue., Dec. 22, 8pm | By 11:30am on Wed., Dec. 23 |
+| Next day delivery, large items | Tue., Dec. 22, 2pm | Wed., Dec. 23 |
+| Same day evening delivery (selected postcodes inside the M25) | Tue., Dec. 22, 10am | By 10pm on Tue., Dec. 22 |
 | John Lewis Click & Collect | Wed., Dec. 23, 6pm | Store closing time, Thu., Dec. 24 |
 | Local collection points | Tue., Dec. 22, 4pm | By 6pm on Thu., Dec. 24 |
 | Waitrose Click & Collect | Wed., Dec. 23, 4pm | Store closing time, Thu., Dec. 24 |
 
-Click & Collect pickup ends at the closing time of your shop, so the Christmas Eve hours above set the real deadline.
+John Lewis says the dates are subject to change depending on demand. Click & Collect pickup ends at the closing time of your shop, so the Christmas Eve hours above set the real deadline.
 
 ## John Lewis New Year's Eve and New Year's Day
 
