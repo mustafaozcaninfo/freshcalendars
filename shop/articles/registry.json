@@ -2113,51 +2113,49 @@
  {
   "slug": "passion-planner-alternatives",
   "id": 50,
-  "title": "Passion Planner Alternatives: 7 Goal Planners, Cost per Page",
-  "type": "legacy",
-  "primary_query": "passion planner alternatives: 7 goal planners, cost per page",
+  "title": "Passion Planner Alternatives 2027: 8 Dated Picks by Layout",
+  "type": "alternatives",
+  "primary_query": "passion planner alternatives",
   "cluster": "passion-planner-alternatives",
   "products": [
    196,
-   279,
-   484,
-   503,
-   574,
-   1252,
-   1472
+   9916,
+   10125,
+   10268,
+   10271,
+   14071,
+   14079,
+   14084
   ],
   "h2": [
-   "What the original lists, and what each alternative covers",
-   "A 12-week goal system: 12 Week Focus Planner",
-   "Daily pages with a quarterly layout: Panda Planner Classic",
-   "Weekly goals and habits for less: the Green Hardcover",
-   "A dated weekly with a reflection box: Traceform A5",
-   "Budget and goals together: GoGirl Planner PRO",
-   "A full-size daily page: the A4 undated planner",
-   "Guided reflection instead of a calendar: Vision Board Kit",
-   "Cost per planning page, worked out",
-   "Which one fits which goal habit",
-   "What is the closest alternative to the Passion Planner roadmap?",
-   "Which Passion Planner alternatives are undated?",
-   "Which alternative has the lowest cost per page?",
-   "Which alternatives include a habit tracker?",
-   "Which Passion Planner alternative has budget pages?"
+   "How were these Passion Planner alternatives picked?",
+   "What does the Passion Planner list, and what do the alternatives name?",
+   "Which Passion Planner alternative fits which layout?",
+   "What does each Passion Planner alternative cost per month covered?",
+   "Which Passion Planner alternatives run past December 2027?",
+   "When is the original Passion Planner still the right buy?",
+   "Can a free weekly printable help you pick a Passion Planner alternative?"
   ],
-  "related": [],
-  "image": null,
+  "related": [
+   "erin-condren-planner-alternatives",
+   "clever-fox-planner-alternatives",
+   "vertical-vs-horizontal-weekly-planner-layout"
+  ],
+  "image": "https://images.pexels.com/photos/269610/pexels-photo-269610.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   "published_at": "2026-11-20T07:00:00.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
-  "refresh_by": null,
+  "price_checked": "2026-12-15",
+  "refresh_by": "2027-01-14",
   "prices": {
    "196": 12.99,
-   "279": 19.99,
-   "484": 29.95,
-   "503": 34.99,
-   "574": 18.99,
-   "1252": 24.99,
-   "1472": 7.99
+   "9916": 14.49,
+   "10125": 16.59,
+   "10268": 29.99,
+   "10271": 26.99,
+   "14071": 21.99,
+   "14079": 24.99,
+   "14084": 24.99
   }
  },
  {
@@ -5717,7 +5715,7 @@
    3388
   ],
   "h2": [
-   "What we compared across the shop’s boxed Christmas cards",
+   "What we compared across the shop\u2019s boxed Christmas cards",
    "Every boxed Christmas card set, sorted by cost per card",
    "Boxed Christmas cards by budget band",
    "Which boxed Christmas cards are below their list price on Dec. 10?",
@@ -14038,6 +14036,275 @@
    "13521": 13.99,
    "13523": 12.99,
    "13524": 19.99
+  }
+ },
+ {
+  "slug": "digital-calendars-with-two-way-sync",
+  "id": 301,
+  "title": "Digital Calendar Two Way Sync: 10 Screens by Calendar Service",
+  "type": "best",
+  "primary_query": "digital calendar two way sync",
+  "cluster": "digital-calendar-two-way-sync",
+  "products": [
+   5084,
+   6073,
+   6075,
+   9688,
+   9966,
+   10050,
+   10080,
+   11358,
+   11372,
+   11374
+  ],
+  "h2": [
+   "Which digital calendar with two-way sync fits the services you use?",
+   "How did we pick these two-way sync digital calendars?",
+   "What does each listing say about two-way sync?",
+   "What does a two-way sync digital calendar cost per inch of screen?",
+   "What is two-way sync on a digital calendar?",
+   "Which two-way sync digital calendar suits which household?",
+   "Can a free printable calendar help while you decide?",
+   "Where can you compare more digital calendars?"
+  ],
+  "related": [
+   "digital-calendars-with-google-calendar-sync",
+   "digital-calendars-for-apple-icloud-calendar",
+   "digital-calendars-without-subscription"
+  ],
+  "image": "https://images.unsplash.com/photo-1649433391719-2e784576d044?ixid=M3w5NTExMTl8MHwxfHNlYXJjaHwxfHxkaWdpdGFsJTIwY2FsZW5kYXIlMjBmYW1pbHklMjB3YWxsfGVufDF8MHx8fDE3OTczMjcwNzJ8MA&ixlib=rb-4.1.0&w=2400&fit=max&q=85&fm=jpg",
+  "published_at": "2026-12-15T09:31:10.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-15",
+  "refresh_by": "2027-01-14",
+  "prices": {
+   "5084": 99.99,
+   "6073": 169.99,
+   "6075": 229.99,
+   "9688": 125.99,
+   "9966": 110.98,
+   "10050": 299.99,
+   "10080": 309.98,
+   "11358": 148.19,
+   "11372": 192.99,
+   "11374": 199.99
+  }
+ },
+ {
+  "slug": "digital-calendars-with-outlook-sync",
+  "id": 302,
+  "title": "Digital Calendar That Syncs With Outlook: 10 by Screen Size",
+  "type": "best",
+  "primary_query": "digital calendar that syncs with outlook",
+  "cluster": "digital-calendar-outlook-sync",
+  "products": [
+   5105,
+   5421,
+   9975,
+   10056,
+   10061,
+   10064,
+   10338,
+   11357,
+   11378,
+   13438
+  ],
+  "h2": [
+   "Which digital calendar that syncs with Outlook should you pick?",
+   "How did we pick these Outlook sync digital calendars?",
+   "What exactly does each listing say about Outlook?",
+   "How much does an Outlook-compatible screen cost per inch?",
+   "Which Outlook sync screen suits your room?",
+   "Is any of these Outlook screens two-way for Outlook?",
+   "Can a free printable calendar fill the gap while you choose?",
+   "Where else can you compare digital calendars?"
+  ],
+  "related": [
+   "digital-calendars-with-two-way-sync",
+   "digital-calendars-with-google-calendar-sync",
+   "digital-calendars-without-subscription"
+  ],
+  "image": "https://images.unsplash.com/photo-1649433391719-2e784576d044?ixid=M3w5NTExMTl8MHwxfHNlYXJjaHwxfHxkaWdpdGFsJTIwY2FsZW5kYXIlMjB3YWxsJTIwZmFtaWx5fGVufDF8MHx8fDE3OTczMjcwOTd8MA&ixlib=rb-4.1.0&w=2400&fit=max&q=85&fm=jpg",
+  "published_at": "2026-12-15T09:31:35.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-15",
+  "refresh_by": "2027-01-14",
+  "prices": {
+   "5105": 71.99,
+   "5421": 209.99,
+   "9975": 189.0,
+   "10056": 399.99,
+   "10061": 269.99,
+   "10064": 239.99,
+   "10338": 219.99,
+   "11357": 139.99,
+   "11378": 499.99,
+   "13438": 179.99
+  }
+ },
+ {
+  "slug": "leather-cover-planners-under-25",
+  "id": 303,
+  "title": "2027 Leather Planner Under $25: 10 Picks by Size and Cost per Month",
+  "type": "price",
+  "primary_query": "leather planner under 25",
+  "cluster": "leather-cover-planners-under-25",
+  "products": [
+   12069,
+   12073,
+   12075,
+   12090,
+   12091,
+   12093,
+   12094,
+   14067,
+   14073,
+   14082
+  ],
+  "h2": [
+   "How we picked these leather planners",
+   "How do these leather planners compare on size, cover and paper?",
+   "How much does a leather planner under $25 cost per month?",
+   "The ten leather planners under $25, one by one",
+   "Is the cover on a leather planner under $25 real leather?",
+   "Which leather planner under $25 has the biggest page?",
+   "Which leather planner under $25 has weekly pages and which is monthly only?",
+   "Can I print a free 2027 page to test a layout before buying a leather planner?",
+   "Where else can I look if a leather planner under $25 is not right?"
+  ],
+  "related": [
+   "hardcover-planners-under-20",
+   "planners-under-15",
+   "daily-planners-under-20"
+  ],
+  "image": "https://images.unsplash.com/photo-1642166900939-4f6b9db890ca?ixid=M3w5NTExMTl8MHwxfHNlYXJjaHwxfHxsZWF0aGVyJTIwcGxhbm5lciUyMG9uJTIwZGVza3xlbnwxfDB8fHwxNzk3MzI3MTMxfDA&ixlib=rb-4.1.0&w=2400&fit=max&q=85&fm=jpg",
+  "published_at": "2026-12-15T09:32:09.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-15",
+  "refresh_by": "2027-01-14",
+  "prices": {
+   "12069": 12.99,
+   "12073": 12.99,
+   "12075": 15.99,
+   "12090": 14.99,
+   "12091": 15.99,
+   "12093": 13.99,
+   "12094": 17.99,
+   "14067": 21.99,
+   "14073": 20.36,
+   "14082": 23.99
+  }
+ },
+ {
+  "slug": "pocket-planners-under-10",
+  "id": 304,
+  "title": "2027 Pocket Planner Under $10: 11 Picks by Size and Cost per Month",
+  "type": "price",
+  "primary_query": "pocket planner under 10",
+  "cluster": "pocket-planners-under-10",
+  "products": [
+   10102,
+   10550,
+   10551,
+   14134,
+   14137,
+   14142,
+   14143,
+   14145,
+   14150,
+   14153,
+   14154
+  ],
+  "h2": [
+   "How we picked these pocket planners",
+   "What does each pocket planner under $10 cover, and how big is it?",
+   "How much does a pocket planner under $10 cost per month?",
+   "The eleven pocket planners under $10, one by one",
+   "Which pocket planners under $10 are monthly only?",
+   "Is a 14-month or 36-month pocket planner a better deal than a 12-month one?",
+   "Will a pocket planner under $10 state its paper weight?",
+   "Can I print a free 2027 page before buying a pocket planner?",
+   "What other pocket planner options are there beyond these eleven?"
+  ],
+  "related": [
+   "moleskine-pocket-planner-alternatives",
+   "best-pocket-calendars",
+   "planners-under-15"
+  ],
+  "image": "https://images.pexels.com/photos/29359845/pexels-photo-29359845.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "published_at": "2026-12-15T09:32:37.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-15",
+  "refresh_by": "2027-01-14",
+  "prices": {
+   "10102": 6.09,
+   "10550": 8.68,
+   "10551": 8.99,
+   "14134": 8.97,
+   "14137": 9.49,
+   "14142": 8.99,
+   "14143": 9.99,
+   "14145": 9.49,
+   "14150": 8.49,
+   "14153": 9.99,
+   "14154": 9.49
+  }
+ },
+ {
+  "slug": "appointment-books-30-minute-slots",
+  "id": 305,
+  "title": "Appointment Book 30 Minute Slots 2027: 11 Compared by Hours",
+  "type": "best",
+  "primary_query": "appointment book 30 minute slots",
+  "cluster": "appointment-book-30-minute",
+  "products": [
+   1657,
+   1658,
+   2620,
+   5398,
+   9908,
+   9921,
+   10090,
+   10270,
+   10414,
+   10495,
+   12498
+  ],
+  "h2": [
+   "How were these 30-minute appointment books picked?",
+   "Which appointment book prints the most 30-minute slots in a day?",
+   "What does an appointment book with 30-minute slots cost per month?",
+   "Do 30-minute appointment books print Saturday and Sunday?",
+   "Which 30-minute appointment book fits which kind of week?",
+   "Can a free printable show whether 30-minute slots are enough?"
+  ],
+  "related": [
+   "appointment-books-15-minute-slots",
+   "appointment-books-under-15",
+   "hourly-planners-30-minute-slots"
+  ],
+  "image": "https://images.unsplash.com/photo-1632772998001-cc9bf6f7c852?ixid=M3w5NTExMTl8MHwxfHNlYXJjaHwxfHxhcHBvaW50bWVudCUyMGJvb2slMjBwbGFubmVyfGVufDF8MHx8fDE3OTczMjcyMDB8MA&ixlib=rb-4.1.0&w=2400&fit=max&q=85&fm=jpg",
+  "published_at": "2026-12-15T09:33:19.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-15",
+  "refresh_by": "2027-01-14",
+  "prices": {
+   "1657": 9.99,
+   "1658": 12.95,
+   "2620": 6.99,
+   "5398": 14.49,
+   "9908": 9.97,
+   "9921": 13.99,
+   "10090": 22.99,
+   "10270": 9.99,
+   "10414": 9.99,
+   "10495": 9.99,
+   "12498": 24.99
   }
  }
 ]

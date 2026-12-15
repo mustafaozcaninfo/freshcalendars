@@ -111,5 +111,10 @@
  "digital-calendars-with-meal-planner": {"say": "If dinner plans belong on the same screen, see [digital calendars with a meal planner].", "from": ["digital-calendars-with-chore-chart", "digital-calendars-without-subscription"]},
  "dragon-touch-digital-calendar-alternatives": {"say": "For other brands at the same screen sizes, see [Dragon Touch digital calendar alternatives].", "from": ["skylight-calendar-vs-dragon-touch", "skylight-calendar-alternatives"]},
  "10-inch-digital-calendars-no-subscription": {"say": "For desk-size screens whose listings state no subscription, see [10 inch digital calendars with no subscription].", "from": ["10-inch-digital-calendars", "15-inch-digital-calendars-no-subscription"]},
- "page-a-day-calendars-trivia-and-facts": {"say": "For a daily question or fact on each sheet, see [2027 trivia page-a-day calendars].", "from": ["best-page-a-day-calendars", "tear-off-desk-calendars"]}
+ "page-a-day-calendars-trivia-and-facts": {"say": "For a daily question or fact on each sheet, see [2027 trivia page-a-day calendars].", "from": ["best-page-a-day-calendars", "tear-off-desk-calendars"]},
+ "leather-cover-planners-under-25": {"say": "For a leather, faux leather or vegan leather cover at a lower price, see [2027 leather planners under $25].", "from": ["hardcover-planners-under-20", "planners-under-15"]},
+ "pocket-planners-under-10": {"say": "For a book that fits a purse or a coat pocket, see [2027 pocket planners under $10].", "from": ["moleskine-pocket-planner-alternatives", "planners-under-15"]},
+ "digital-calendars-with-two-way-sync": {"say": "For screens whose listings state two-way sync, see [digital calendars with two-way sync].", "from": ["digital-calendars-with-google-calendar-sync", "digital-calendars-for-apple-icloud-calendar"]},
+ "digital-calendars-with-outlook-sync": {"say": "For screens whose listings name Outlook, see [digital calendars that sync with Outlook].", "from": ["digital-calendars-with-google-calendar-sync", "digital-calendars-without-subscription"]},
+ "appointment-books-30-minute-slots": {"say": "For half-hour lines in place of quarter hours, see [2027 appointment books with 30-minute slots].", "from": ["appointment-books-15-minute-slots", "appointment-books-under-15"]}
 }
