@@ -82,7 +82,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [cold-stone-holiday-2026-gift-card-bonus-flavors-through-january-5, restaurant-gift-card-deals-2026-bonus-cards-cheesecake-factory-panera-red-robin, baskin-robbins-holiday-menu-2026-turkey-cake]
+related: [cold-stone-holiday-2026-gift-card-bonus-flavors-through-january-5, restaurant-gift-card-deals-2026-bonus-cards-cheesecake-factory-panera-red-robin, cinemark-gift-card-deal-2026-5-bonus-with-40-through-december-31]
 downloads:
   - group: "Carvel Gift Card Deal 2026 printables"
     title: "Carvel Gift Card Deal 2026: Reward Card and Holiday Dates"
