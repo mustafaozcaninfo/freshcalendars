@@ -3,7 +3,7 @@ title: "Green Monday 2026: Dec. 14, Plus Super Saturday on Dec. 19"
 description: "Green Monday 2026 is Monday, Dec. 14, and Super Saturday is Dec. 19. A day-count table to Christmas and a printable December 2026 shopping calendar."
 type: explainer
 publishedAt: "2026-10-30T15:50:00-04:00"
-updatedAt: "2026-12-14T15:45:00-05:00"
+updatedAt: "2026-12-15T03:30:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["green monday 2026", "super saturday 2026", "when is green monday", "december shopping dates 2026"]
@@ -169,19 +169,20 @@ Target's fact sheet, updated Dec. 10, also dates its final sales. Two start the 
 | Dec. 17 to 24 | Up to 50% off select toys |
 | Dec. 20 to 24 | Buy one, get one 50% off beauty gift sets |
 
-Target says Order Pickup, Drive Up and Same-Day Delivery are all available up to Christmas Eve. Its last-minute fact sheet, updated Dec. 10, gives the Dec. 24 cutoffs: place a pickup or Drive Up order before 6 p.m. local time to get it that day, and order Same-Day Delivery by 3 p.m. local time. Opening times vary by store, and all stores close by 8 p.m. local time. These times are Target's only; Best Buy's are in the next table.
+Target says Order Pickup, Drive Up and Same-Day Delivery are all available up to Christmas Eve. Its last-minute fact sheet, updated Dec. 10, gives the Dec. 24 cutoffs: place a pickup or Drive Up order before 6 p.m. local time to get it that day, and order Same-Day Delivery by 3 p.m. local time. Opening times vary by store, and all stores close by 8 p.m. local time. Stores are open extended hours through Dec. 23 and closed on Christmas Day. On New Year's Eve and New Year's Day all Target stores are open, with hours varying by location. These times are Target's only; Best Buy's are in the next table.
 
 Best Buy's Dec. 4, 2026 post lists its final-week dates and cutoffs:
 
 | Best Buy date or cutoff | What it says |
 |---|---|
-| Dec. 11 to 17 | Gift-Ready Deals: save up to 50% on the latest holiday gifts, which covers Green Monday |
+| Dec. 11 to 17 | Save up to 50% on the latest holiday gifts, which covers Green Monday |
+| Dec. 1 to 24 | A new one-day-only offer every day at BestBuy.com |
 | Dec. 18 to 24 | Last-Minute Savings Event |
 | Dec. 23, 10:30 a.m. Central time | Order by then for free next-day delivery on select gifts |
 | Dec. 24, 12 p.m. local time | Order by then for same-day delivery on select gifts |
 | Dec. 24, 5 p.m. local time | Order by then to pick up in store or curbside until 7 p.m. that day |
 | Dec. 24, 7 p.m. local time | Stores are open until then |
-| Dec. 25 to 31 | Year-End Sale: use holiday gift cards to score deals |
+| Dec. 25 to 31 | Use holiday gift cards on deals |
 
 Store hours on Dec. 24 and 25 are in our [Christmas Eve and Christmas Day store hours](/news/christmas-eve-christmas-day-2026-store-hours/) story.
 
