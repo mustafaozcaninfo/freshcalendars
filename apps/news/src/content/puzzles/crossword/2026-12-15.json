@@ -1,0 +1,1134 @@
+{
+ "editor": "Will Shortz",
+ "publicationDate": "2026-12-15",
+ "constructors": [
+  "Kiran Pandey"
+ ],
+ "width": 15,
+ "height": 15,
+ "cells": [
+  "P",
+  "O",
+  "D",
+  "C",
+  "A",
+  "S",
+  "T",
+  null,
+  null,
+  "W",
+  "H",
+  "A",
+  "L",
+  "E",
+  "S",
+  "E",
+  "A",
+  "R",
+  "A",
+  "C",
+  "H",
+  "E",
+  null,
+  "N",
+  "O",
+  "O",
+  "N",
+  "I",
+  "S",
+  "H",
+  "T",
+  "H",
+  "U",
+  "R",
+  "M",
+  "A",
+  "N",
+  null,
+  "I",
+  "W",
+  "A",
+  "N",
+  "T",
+  "T",
+  "O",
+  "S",
+  "U",
+  "M",
+  null,
+  "E",
+  "R",
+  "S",
+  "A",
+  "T",
+  "Z",
+  null,
+  null,
+  "M",
+  "A",
+  "W",
+  null,
+  null,
+  null,
+  "T",
+  "S",
+  "K",
+  null,
+  "B",
+  "R",
+  "A",
+  "D",
+  "B",
+  "U",
+  "R",
+  "Y",
+  "R",
+  "I",
+  "C",
+  "E",
+  null,
+  "B",
+  "O",
+  "B",
+  "O",
+  null,
+  "E",
+  "L",
+  "S",
+  null,
+  null,
+  "E",
+  "P",
+  "E",
+  "E",
+  null,
+  "A",
+  "W",
+  "E",
+  null,
+  "B",
+  "E",
+  "A",
+  "T",
+  "S",
+  null,
+  "C",
+  "O",
+  "N",
+  "T",
+  "A",
+  "I",
+  "N",
+  "Y",
+  "O",
+  "U",
+  "R",
+  "S",
+  "E",
+  "L",
+  "F",
+  null,
+  "S",
+  "T",
+  "I",
+  "N",
+  "T",
+  null,
+  "R",
+  "A",
+  "T",
+  null,
+  "T",
+  "S",
+  "A",
+  "R",
+  null,
+  null,
+  "E",
+  "M",
+  "O",
+  null,
+  "S",
+  "O",
+  "F",
+  "T",
+  null,
+  "I",
+  "T",
+  "T",
+  "Y",
+  "K",
+  "A",
+  "R",
+  "E",
+  "N",
+  "I",
+  "N",
+  "A",
+  null,
+  "E",
+  "A",
+  "T",
+  null,
+  null,
+  null,
+  "A",
+  "L",
+  "F",
+  null,
+  null,
+  "M",
+  "O",
+  "D",
+  "E",
+  "R",
+  "N",
+  null,
+  "O",
+  "P",
+  "I",
+  "P",
+  "L",
+  "O",
+  "W",
+  "I",
+  "N",
+  "G",
+  null,
+  "K",
+  "N",
+  "I",
+  "E",
+  "V",
+  "E",
+  "L",
+  "P",
+  "I",
+  "L",
+  "A",
+  "T",
+  "E",
+  "S",
+  null,
+  "G",
+  "U",
+  "M",
+  "B",
+  "A",
+  "L",
+  "L",
+  "A",
+  "N",
+  "D",
+  "N",
+  "O",
+  "W",
+  null,
+  null,
+  "S",
+  "T",
+  "A",
+  "B",
+  "L",
+  "E",
+  "S"
+ ],
+ "clues": [
+  {
+   "direction": "Across",
+   "label": "1",
+   "text": "Digital media portmanteau",
+   "cells": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "8",
+   "text": "Mammals with blowholes",
+   "cells": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "14",
+   "text": "Ailment for a swimmer",
+   "cells": [
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "15",
+   "text": "Around midday",
+   "cells": [
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "16",
+   "text": "\"Kill Bill: Volume 1\" actress",
+   "cells": [
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "17",
+   "text": "\"Let me do it!\"",
+   "cells": [
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "18",
+   "text": "Put two and two together, perhaps",
+   "cells": [
+    45,
+    46,
+    47
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "19",
+   "text": "Not the real deal",
+   "cells": [
+    49,
+    50,
+    51,
+    52,
+    53,
+    54
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "21",
+   "text": "Gaping chasm",
+   "cells": [
+    57,
+    58,
+    59
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "22",
+   "text": "[Disappointing!]",
+   "cells": [
+    63,
+    64,
+    65
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "23",
+   "text": "Author of \"The Martian Chronicles\" and \"Fahrenheit 451\"",
+   "cells": [
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "26",
+   "text": "University in Houston",
+   "cells": [
+    75,
+    76,
+    77,
+    78
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "29",
+   "text": "Stereotypical clown name",
+   "cells": [
+    80,
+    81,
+    82,
+    83
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "31",
+   "text": "Trains above ground",
+   "cells": [
+    85,
+    86,
+    87
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "32",
+   "text": "Olympic blade",
+   "cells": [
+    90,
+    91,
+    92,
+    93
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "33",
+   "text": "Leave open-mouthed",
+   "cells": [
+    95,
+    96,
+    97
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "34",
+   "text": "Prominent features of many rap songs",
+   "cells": [
+    99,
+    100,
+    101,
+    102,
+    103
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "36",
+   "text": "\"Let's not get too excited\" ... or what might aptly be said to 16-, 23-, 46- and 60-Across?",
+   "cells": [
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "40",
+   "text": "Period of work",
+   "cells": [
+    121,
+    122,
+    123,
+    124,
+    125
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "41",
+   "text": "Traitor",
+   "cells": [
+    127,
+    128,
+    129
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "42",
+   "text": "The last one was sent into exile after World War II",
+   "cells": [
+    131,
+    132,
+    133,
+    134
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "43",
+   "text": "Member of a subculture with long bangs and black fingernails",
+   "cells": [
+    137,
+    138,
+    139
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "44",
+   "text": "It's not hard!",
+   "cells": [
+    141,
+    142,
+    143,
+    144
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "45",
+   "text": "Wee, informally",
+   "cells": [
+    146,
+    147,
+    148,
+    149
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "46",
+   "text": "Titular socialite in a Leo Tolstoy novel",
+   "cells": [
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "49",
+   "text": "\"Let's ___\" (comment after saying grace)",
+   "cells": [
+    159,
+    160,
+    161
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "51",
+   "text": "1980s TV extraterrestrial",
+   "cells": [
+    165,
+    166,
+    167
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "52",
+   "text": "Variety of English spoken today",
+   "cells": [
+    170,
+    171,
+    172,
+    173,
+    174,
+    175
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "54",
+   "text": "Big name in nail polish",
+   "cells": [
+    177,
+    178,
+    179
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "57",
+   "text": "Activity often following a snowfall",
+   "cells": [
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "60",
+   "text": "Motorcycle stuntman credited by Guinness with 433 bone fractures",
+   "cells": [
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "62",
+   "text": "Certain mind-body fitness regimen",
+   "cells": [
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "63",
+   "text": "Candy from a machine",
+   "cells": [
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "64",
+   "text": "\"Without further ado ...\"",
+   "cells": [
+    210,
+    211,
+    212,
+    213,
+    214,
+    215
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "65",
+   "text": "Places for keeping stock",
+   "cells": [
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "1",
+   "text": "Furry friends",
+   "cells": [
+    0,
+    15,
+    30,
+    45
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "2",
+   "text": "Home of America's Iolani Palace",
+   "cells": [
+    1,
+    16,
+    31,
+    46
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "3",
+   "text": "Conga, e.g.",
+   "cells": [
+    2,
+    17,
+    32,
+    47
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "4",
+   "text": "Uber order",
+   "cells": [
+    3,
+    18,
+    33
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "5",
+   "text": "Pinnacles",
+   "cells": [
+    4,
+    19,
+    34,
+    49,
+    64
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "6",
+   "text": "Someone in a precarious and vulnerable position, so to speak",
+   "cells": [
+    5,
+    20,
+    35,
+    50,
+    65,
+    80,
+    95,
+    110,
+    125
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "7",
+   "text": "Exemplars of attractiveness",
+   "cells": [
+    6,
+    21,
+    36,
+    51
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "8",
+   "text": "\"Dayum!\"",
+   "cells": [
+    9,
+    24,
+    39,
+    54,
+    69
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "9",
+   "text": "Rule-making grp. for a residential community",
+   "cells": [
+    10,
+    25,
+    40
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "10",
+   "text": "Former Texas governor ___ Richards",
+   "cells": [
+    11,
+    26,
+    41
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "11",
+   "text": "Single-factor evaluation",
+   "cells": [
+    12,
+    27,
+    42,
+    57,
+    72,
+    87,
+    102,
+    117,
+    132,
+    147
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "12",
+   "text": "\"To be,\" in Spanish",
+   "cells": [
+    13,
+    28,
+    43,
+    58,
+    73
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "13",
+   "text": "Having a flair for the dramatic",
+   "cells": [
+    14,
+    29,
+    44,
+    59,
+    74
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "15",
+   "text": "Starbucks cold brew with microbubbles",
+   "cells": [
+    23,
+    38,
+    53,
+    68,
+    83
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "20",
+   "text": "1969 album with an iconic crosswalk cover",
+   "cells": [
+    52,
+    67,
+    82,
+    97,
+    112,
+    127,
+    142,
+    157,
+    172
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "22",
+   "text": "When golfers start",
+   "cells": [
+    63,
+    78,
+    93,
+    108,
+    123,
+    138,
+    153
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "24",
+   "text": "Animals \"in headlights\"",
+   "cells": [
+    70,
+    85,
+    100,
+    115
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "25",
+   "text": "\"Darnation!\"",
+   "cells": [
+    71,
+    86,
+    101,
+    116,
+    131,
+    146,
+    161
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "26",
+   "text": "Supporting letter, in brief",
+   "cells": [
+    75,
+    90,
+    105
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "27",
+   "text": "Wall Street debuts, for short",
+   "cells": [
+    76,
+    91,
+    106,
+    121
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "28",
+   "text": "Marilyn Monroe, in the first issue of Playboy",
+   "cells": [
+    77,
+    92,
+    107,
+    122,
+    137,
+    152,
+    167,
+    182,
+    197,
+    212
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "30",
+   "text": "Take responsibility for",
+   "cells": [
+    81,
+    96,
+    111
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "34",
+   "text": "Kind of winter squash",
+   "cells": [
+    99,
+    114,
+    129,
+    144,
+    159,
+    174,
+    189,
+    204,
+    219
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "35",
+   "text": "One in a blind",
+   "cells": [
+    103,
+    118,
+    133,
+    148
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "37",
+   "text": "Unnamed commenter, for short",
+   "cells": [
+    109,
+    124,
+    139,
+    154
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "38",
+   "text": "Big galoot",
+   "cells": [
+    113,
+    128,
+    143
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "39",
+   "text": "Word after small or fish",
+   "cells": [
+    119,
+    134,
+    149
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "44",
+   "text": "Makes out, British-style",
+   "cells": [
+    141,
+    156,
+    171,
+    186,
+    201
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "46",
+   "text": "Phi Beta follower",
+   "cells": [
+    150,
+    165,
+    180,
+    195,
+    210
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "47",
+   "text": "Fully committed",
+   "cells": [
+    151,
+    166,
+    181,
+    196,
+    211
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "48",
+   "text": "\"It's my first day on the job\"",
+   "cells": [
+    155,
+    170,
+    185,
+    200,
+    215
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "50",
+   "text": "Feminine side, in Jungian psychology",
+   "cells": [
+    160,
+    175,
+    190,
+    205,
+    220
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "53",
+   "text": "Heart charts, for short",
+   "cells": [
+    173,
+    188,
+    203,
+    218
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "54",
+   "text": "Shape whose name comes from the Latin for \"egg\"",
+   "cells": [
+    177,
+    192,
+    207,
+    222
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "55",
+   "text": "Soccer player famous for his bicycle kick",
+   "cells": [
+    178,
+    193,
+    208,
+    223
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "56",
+   "text": "Societal woes",
+   "cells": [
+    179,
+    194,
+    209,
+    224
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "58",
+   "text": "Pale",
+   "cells": [
+    183,
+    198,
+    213
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "59",
+   "text": "Figure skater Midori",
+   "cells": [
+    184,
+    199,
+    214
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "61",
+   "text": "Decline",
+   "cells": [
+    191,
+    206,
+    221
+   ]
+  }
+ ]
+}
