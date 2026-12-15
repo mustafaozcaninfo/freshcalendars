@@ -83,7 +83,7 @@ internalLinks:
     label: "When is Christmas Day?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [is-home-depot-open-christmas-day-2026-christmas-eve-hours, christmas-eve-christmas-day-2026-store-hours, lowes-black-friday-2026-deals-start-october-29-12-days-of-deals-november-16]
+related: [is-home-depot-open-christmas-day-2026-christmas-eve-hours, christmas-eve-christmas-day-2026-store-hours, is-lowes-open-new-years-day-2027-new-years-eve-hours]
 downloads:
   - group: "Lowe's Christmas Hours and Deal Drops 2026 printables"
     title: "Lowe's Christmas Hours and Deal Drops 2026"

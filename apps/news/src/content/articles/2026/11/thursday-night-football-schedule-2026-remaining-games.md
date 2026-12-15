@@ -118,7 +118,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/thanksgiving/"
     label: "When is Thanksgiving?"
-related: [thursday-night-football-tonight-chiefs-rams-tnf-december-3-2026, thanksgiving-football-schedule-2026-nfl-college-games, new-on-prime-video-december-2026-release-dates]
+related: [thursday-night-football-tonight-chiefs-rams-tnf-december-3-2026, thanksgiving-football-schedule-2026-nfl-college-games, thursday-night-football-tonight-49ers-chargers-tnf-december-17-2026]
 draft: false
 ---
 

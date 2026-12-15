@@ -30,7 +30,7 @@ internalLinks:
     label: "When is New Year's Eve?"
   - href: "/january-calendars.html"
     label: "January printable calendars"
-related: [costco-holiday-hours-closures-2026-2027, christmas-eve-christmas-day-2026-store-hours, is-trader-joes-open-new-years-day-2027-new-years-eve-hours]
+related: [costco-holiday-hours-closures-2026-2027, is-lowes-open-new-years-day-2027-new-years-eve-hours, is-trader-joes-open-new-years-day-2027-new-years-eve-hours]
 faq:
   - q: "Is the stock market open on New Year's Eve 2026?"
     a: "Yes. The New York Stock Exchange (NYSE) has no early close on Thursday, Dec. 31, 2026. Its only early close in late 2026 is Thursday, Dec. 24, at 1:00 p.m. Eastern Time (ET)."
@@ -131,7 +131,7 @@ downloads:
 | Walgreens (2025-26 hours, last year) | Stores open; pharmacy hours may vary | Stores open; pharmacy hours may vary |
 | Target | All stores open | Store hours vary by location; check Target's Store Locator |
 | Walmart, Kroger, CVS, Trader Joe's, Aldi | Not yet announced; check the store locator | Not yet announced; check the store locator |
-| Home Depot | Closes 6 p.m. | Open 9 a.m. to 8 p.m. |
+| [Home Depot](/news/is-home-depot-open-new-years-day-2027-new-years-eve-hours/) | Closes 6 p.m. | Open 9 a.m. to 8 p.m. |
 | Lowe's, Starbucks, UPS, FedEx | Not yet announced; check the store locator | Not yet announced; check the store locator |
 
 A printable version of these rows, "New Year's Eve and Day 2027 closures," is in the downloads for this story.
@@ -154,6 +154,6 @@ The Federal Reserve Board's holiday list for 2027 includes "New Year's Day, Janu
 
 Costco's customer service page lists New Year's Day among the days its U.S. warehouses are closed; our [Costco holiday hours and closures](/news/costco-holiday-hours-closures-2026-2027/) story has the full list. Whole Foods Market says "many of our stores are open for modified hours on Thanksgiving, Christmas Eve, New Year's Eve and New Year's Day," so its hours depend on the store.
 
-Walgreens is last year's data only. Its 2025-26 holiday hours page said stores were open on New Year's Eve and New Year's Day, with pharmacy hours that may vary. Home Depot's 2026 holiday hours page lists New Year's Eve, Thursday, Dec. 31, with a 6 p.m. close and New Year's Day, Friday, Jan. 1, 2027, from 9 a.m. to 8 p.m.; it notes that times can vary by location. Target's 2026 holiday shopping fact sheet, updated Nov. 5, 2026, says all stores are open on New Year's Eve, Dec. 31, and that on New Year's Day, Jan. 1, store hours vary by location, with hours for any store in Target's Store Locator. Walmart, Kroger, CVS, Trader Joe's, Aldi, Lowe's, Starbucks, UPS and FedEx have not announced 2026-27 hours, so use each store locator closer to the date. The same question for the previous holiday is answered in our [Christmas Eve and Christmas Day 2026 store hours](/news/christmas-eve-christmas-day-2026-store-hours/) story, and the federal calendar for the year is in [federal holidays 2027 and observed dates](/news/federal-holidays-2027-observed-dates-list/).
+[Walgreens](/news/is-walgreens-open-new-years-day-2027-new-years-eve-hours/) is last year's data only. Its 2025-26 holiday hours page said stores were open on New Year's Eve and New Year's Day, with pharmacy hours that may vary. Home Depot's 2026 holiday hours page lists New Year's Eve, Thursday, Dec. 31, with a 6 p.m. close and New Year's Day, Friday, Jan. 1, 2027, from 9 a.m. to 8 p.m.; it notes that times can vary by location. Target's 2026 holiday shopping fact sheet, updated Nov. 5, 2026, says all stores are open on New Year's Eve, Dec. 31, and that on New Year's Day, Jan. 1, store hours vary by location, with hours for any store in Target's Store Locator. Walmart, Kroger, CVS, Trader Joe's, Aldi, Lowe's, Starbucks, UPS and FedEx have not announced 2026-27 hours, so use each store locator closer to the date. The same question for the previous holiday is answered in our [Christmas Eve and Christmas Day 2026 store hours](/news/christmas-eve-christmas-day-2026-store-hours/) story, and the federal calendar for the year is in [federal holidays 2027 and observed dates](/news/federal-holidays-2027-observed-dates-list/).
 
 Plan the first week of the year on our [January printable calendars](/january-calendars.html). For the New Year's Eve celebration itself, see our [Times Square ball drop](/news/times-square-ball-drop-2026-time-how-to-watch-time-zones/) guide, with the time and how to watch.
