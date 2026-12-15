@@ -80,7 +80,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
-related: [christmas-movies-on-tv-2026-schedule-by-channel, home-alone-on-tv-2026-freeform-abc-schedule, four-christmases-on-tv-2026-amc-schedule]
+related: [christmas-movies-on-tv-2026-schedule-by-channel, four-christmases-on-tv-2026-amc-schedule, fred-claus-on-tv-2026-amc-schedule]
 downloads:
   - group: "Elf on TV 2026 Schedule Printable printables"
     title: "Elf on TV 2026 Schedule Printable: 14 AMC Airings"

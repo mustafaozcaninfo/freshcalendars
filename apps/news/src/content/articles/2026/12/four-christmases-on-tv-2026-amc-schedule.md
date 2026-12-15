@@ -66,7 +66,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
-related: [elf-on-tv-2026-amc-schedule, christmas-vacation-on-tv-2026-amc-schedule, polar-express-on-tv-2026-amc-schedule]
+related: [elf-on-tv-2026-amc-schedule, christmas-vacation-on-tv-2026-amc-schedule, fred-claus-on-tv-2026-amc-schedule]
 downloads:
   - group: "Four Christmases on TV 2026 Schedule Printable printables"
     title: "Four Christmases on TV 2026 Schedule Printable: 7 AMC Airings"
