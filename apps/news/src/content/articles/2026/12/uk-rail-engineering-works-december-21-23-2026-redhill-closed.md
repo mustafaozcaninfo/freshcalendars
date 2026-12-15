@@ -95,7 +95,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/uk-boxing-day/"
     label: "When is Boxing Day in the UK?"
-related: [uk-rail-engineering-works-december-19-20-2026-cannon-street, uk-trains-christmas-2026-no-trains-december-25-26-paddington-closed, london-tube-strike-dates-november-december-2026-january-2027]
+related: [uk-rail-engineering-works-december-29-31-2026-liverpool-street-shenfield, uk-trains-christmas-2026-no-trains-december-25-26-paddington-closed, london-tube-strike-dates-november-december-2026-january-2027]
 downloads:
   - group: "UK Rail Engineering Works printables"
     title: "UK Rail Engineering Works, Dec. 21 to 23, 2026"
@@ -181,7 +181,7 @@ National Rail's incident page for TransPennine Express, updated Dec. 10, lists N
 
 ## What is not confirmed for Dec. 21-23?
 
-Southern and Thameslink festive pages returned an access error, so only the National Rail wording above is used. No extra pre-Christmas trains are listed on the pages read. National Rail's Christmas guide covers Dec. 24, 2026 to Jan. 4, 2027; our story on [UK trains at Christmas 2026](/news/uk-trains-christmas-2026-no-trains-december-25-26-paddington-closed/) covers Dec. 24 onward.
+Southern and Thameslink festive pages returned an access error, so only the National Rail wording above is used. No extra pre-Christmas trains are listed on the pages read. National Rail's Christmas guide covers Dec. 24, 2026 to Jan. 4, 2027; our story on [UK trains at Christmas 2026](/news/uk-trains-christmas-2026-no-trains-december-25-26-paddington-closed/) covers Dec. 24 onward, and our [Dec. 29-31 table](/news/uk-rail-engineering-works-december-29-31-2026-liverpool-street-shenfield/) lists the works in force on the last three days of the year.
 
 ## Which Redhill and Dec. 21-23 dates should you keep?
 
