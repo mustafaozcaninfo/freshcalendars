@@ -73,7 +73,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [restaurant-gift-card-deals-2026-bonus-cards-cheesecake-factory-panera-red-robin, cold-stone-holiday-2026-gift-card-bonus-flavors-through-january-5, potbelly-bogo-december-14-18-2026]
+related: [restaurant-gift-card-deals-2026-bonus-cards-cheesecake-factory-panera-red-robin, cold-stone-holiday-2026-gift-card-bonus-flavors-through-january-5, subway-gift-card-deal-2026-free-footlong-per-50-through-december-31]
 downloads:
   - group: "Noodles & Company December 2026 Offers and Dates printables"
     title: "Noodles & Company December 2026 Offers and Dates"
