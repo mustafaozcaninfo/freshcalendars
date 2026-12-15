@@ -79,7 +79,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas/"
     label: "When is Christmas 2026?"
-related: [taco-bell-december-2026-menu-horchata-flamin-hot, el-pollo-loco-twelve-days-of-pollo-2026, churchs-texas-chicken-holiday-deals-december-2026]
+related: [taco-bell-december-2026-menu-horchata-flamin-hot, el-pollo-loco-twelve-days-of-pollo-2026, qdoba-free-queso-december-23-2026-full-moon]
 downloads:
   - group: "Del Taco Holiday Menu 2026 printables"
     title: "Del Taco Holiday Menu 2026: Items and Deals to Dec. 28"

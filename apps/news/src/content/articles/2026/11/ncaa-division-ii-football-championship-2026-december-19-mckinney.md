@@ -1,9 +1,9 @@
 ---
 title: "Division II Football Championship 2026: Dec. 19, 4 p.m. ET, McKinney"
-description: "The Division II football title game is Dec. 19 at 4 p.m. ET in McKinney, Texas. Dec. 12 semifinal times, results, the Stagg Bowl date and a printable."
+description: "Division II football final: Ferris St. vs. Harding, Dec. 19 at 4 p.m. ET in McKinney, Texas, on ESPNU. Semifinal scores, Stagg Bowl date and a printable."
 type: news
 publishedAt: "2026-11-26T11:40:00-05:00"
-updatedAt: "2026-12-08T13:19:00-05:00"
+updatedAt: "2026-12-15T03:30:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["division 2 football championship 2026", "ncaa d2 football playoffs 2026 schedule", "d2 national championship game 2026 time", "stagg bowl 2026"]
@@ -21,18 +21,18 @@ hero:
     authorUrl: "https://commons.wikimedia.org/wiki/User:Ranch9613"
 summary:
   - "The National Collegiate Athletic Association (NCAA) Division II football championship is Sat., Dec. 19, 2026, at McKinney Independent School District (ISD) Stadium in McKinney, Texas. Kickoff is 3 p.m. Central Time, 4 p.m. ET."
-  - "The semifinals are Sat., Dec. 12: Ferris St. vs. UNC Pembroke at noon ET and Slippery Rock vs. Harding at 3:30 p.m. ET, both on ESPN+. The second round and quarterfinals are final."
-  - "Ferris State beat Harding 42-21 in the 2025 final; both teams are in the 2026 semifinals."
+  - "The final is Ferris St. vs. Harding, a rematch of the 2025 final. Harding's schedule lists the game on ESPNU."
+  - "The Dec. 12 semifinals are final: Ferris St. 42, UNC Pembroke 10, and Harding 42, Slippery Rock 35. Ferris State beat Harding 42-21 in the 2025 final."
   - "The Division III Stagg Bowl is Sun., Jan. 3, 2027, in Salem, Va. The National Association of Intercollegiate Athletics (NAIA) final is also Dec. 19, in Fort Worth."
 faq:
   - q: "What channel is the Division II championship game on?"
-    a: "ESPN's Nov. 10, 2026 release lists Division II football on ESPN+ and ESPNU from Nov. 21 to Dec. 19. NCAA.com lists both Dec. 12 semifinals on ESPN+. The channel for the Dec. 19 final is not yet announced."
-  - q: "What time are the Division II semifinals on Dec. 12?"
-    a: "Ferris St. vs. UNC Pembroke is at 12 p.m. ET and Slippery Rock vs. Harding at 3:30 p.m. ET, both on ESPN+, per NCAA.com."
+    a: "ESPN's Nov. 10, 2026 release lists Division II football on ESPN+ and ESPNU from Nov. 21 to Dec. 19. NCAA.com listed both Dec. 12 semifinals on ESPN+. The Dec. 19 final is on ESPNU, per Harding University's schedule."
+  - q: "Who won the Division II semifinals on Dec. 12?"
+    a: "Ferris St. beat UNC Pembroke 42-10 and Harding beat Slippery Rock 42-35. NCAA.com had set the games for 12 p.m. ET and 3:30 p.m. ET on ESPN+."
   - q: "How much are tickets to the Division II final?"
-    a: "Visit McKinney says tickets are sold through the NCAA. No price was posted in the sources read."
+    a: "Visit McKinney lists tickets as on sale now, with a purchase link to the McKinney ISD box office. No price was posted in the sources read."
   - q: "Who hosts the Division II semifinals?"
-    a: "The NCAA game pages list teams, times and ESPN+. They do not name a host or stadium, so none is given here."
+    a: "Ferris St. hosted UNC Pembroke at Top Taggart Field, per the Great Lakes Intercollegiate Athletic Conference (GLIAC). Harding played at Slippery Rock, Pa., per Harding University's schedule."
   - q: "When is the Stagg Bowl in 2026?"
     a: "Sun., Jan. 3, 2027, at Salem Stadium in Salem, Va., per NCAA.org. Kickoff time and channel are not yet announced."
 sources:
@@ -80,6 +80,18 @@ sources:
     url: "https://www.naia.org/news/football/championship-game/"
     publisher: "National Association of Intercollegiate Athletics (NAIA)"
     date: "2026-07-08"
+  - title: "Texas Bound! Ferris State marches back to DII National Championship game with big semifinal win"
+    url: "https://gliac.org/news/2026/12/13/football-texas-bound-ferris-state-marches-back-to-dii-national-championship-game-with-big-semifinal-win.aspx"
+    publisher: "Great Lakes Intercollegiate Athletic Conference (GLIAC)"
+    date: "2026-12-13"
+  - title: "2026 Football Schedule"
+    url: "https://hardingsports.com/sports/football/schedule/2026"
+    publisher: "Harding University Athletics"
+    date: "2026-12-15"
+  - title: "Miller's 75-Yard Touchdown Sprint Propels No. 3 Seed Harding Into NCAA National Championship Game"
+    url: "https://hardingsports.com/news/2026/12/12/football-millers-75-yard-touchdown-sprint-propels-no-3-seed-harding-into-ncaa-national-championship-game.aspx"
+    publisher: "Harding University Athletics"
+    date: "2026-12-12"
 internalLinks:
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
@@ -90,16 +102,16 @@ assets:
   overlay: true
   kicker: "NCAA Division II Final, Sat., Dec. 19"
   date: "2026-12-19"
-  card: { top: "McKinney ISD Stadium", big: "4 p.m. ET", bottom: "Semifinals Sat., Dec. 12" }
+  card: { top: "McKinney ISD Stadium", big: "4 p.m. ET", bottom: "Ferris St. vs. Harding" }
   printable:
     kit: watch-guide
     slug: division-ii-football-championship-2026-watch-guide
     group: ncaa-division-ii-football-championship-2026
     title: "Division II Football Championship 2026 Watch Guide"
-    subtitle: "Semifinals Dec. 12 to the Dec. 19 final in McKinney, Texas"
-    note: "Source: NCAA.com 2026 DII bracket (second-round times, posted in UTC) and game pages (semifinals), NCAA.org and Visit McKinney (final), NCAA.org Division III page (Stagg Bowl). Other zones are computed by Fresh Calendars."
-    description: "A watch guide for the 2026 Division II football playoffs: the Dec. 12 semifinals, the Dec. 19 final in McKinney and the Jan. 3 Stagg Bowl, in four U.S. zones."
-    alt: "Printable Division II football championship 2026 watch guide with the semifinals, the Dec. 19 final in McKinney and the Stagg Bowl"
+    subtitle: "Semifinal results and the Dec. 19 final in McKinney, Texas"
+    note: "Source: NCAA.com 2026 DII bracket (second-round times, posted in UTC) and GLIAC and Harding Athletics (semifinal results, final teams and channel), NCAA.org and Visit McKinney (final), NCAA.org Division III page (Stagg Bowl). Other zones are computed by Fresh Calendars."
+    description: "A watch guide for the 2026 Division II football playoffs: the Dec. 12 semifinal scores, the Dec. 19 final in McKinney and the Jan. 3 Stagg Bowl, in four U.S. zones."
+    alt: "Printable Division II football championship 2026 watch guide with the semifinal scores, the Dec. 19 final in McKinney and the Stagg Bowl"
     data:
       pick: "My pick"
       events:
@@ -112,56 +124,55 @@ assets:
         - { start: "2026-11-28T19:00+00:00", title: "Harding vs. Northwest Mo. St.", detail: "Second round", airing: live, src: 1, quote: ["Harding", "Northwest Mo. St.", "Nov. 28, 7:00 PM UTC"] }
         - { start: "2026-11-28T20:00+00:00", title: "CSU Pueblo vs. Central Wash.", detail: "Second round", airing: live, src: 1, quote: ["CSU Pueblo", "Central Wash.", "Nov. 28, 8:00 PM UTC"] }
         - { date: "2026-12-05", time: TBA, title: "Quarterfinals (final)", detail: "Slippery Rock, UNC Pembroke, Ferris St., Harding win", airing: live, src: 1, quote: ["Dec. 5", "Harding", "CSU Pueblo"] }
-        - { start: "2026-12-12T12:00-05:00", title: "Semifinal: Ferris St. vs. UNC Pembroke", detail: "ESPN+", airing: live, src: 4, quote: ["December 12, 2026 - 12:00 PM EST", "ESPN+"] }
-        - { start: "2026-12-12T15:30-05:00", title: "Semifinal: Slippery Rock vs. Harding", detail: "ESPN+", airing: live, src: 5, quote: ["December 12, 2026 - 3:30 PM EST", "ESPN+"] }
-        - { start: "2026-12-19T15:00-06:00", title: "Division II championship", detail: "McKinney ISD Stadium, McKinney, Texas", airing: live, src: 3, quote: ["December 19, 2026", "Kickoff at 3 p.m."] }
+        - { date: "2026-12-12", time: TBA, title: "Semifinal (final): Ferris St. 42, UNC Pembroke 10", detail: "At Top Taggart Field", airing: live, src: 14, quote: ["defeating UNC Pembroke 42-10 on Saturday (Dec. 12)", "Top Taggart Field"] }
+        - { date: "2026-12-12", time: TBA, title: "Semifinal (final): Harding 42, Slippery Rock 35", detail: "At Slippery Rock, Pa.", airing: live, src: 15, quote: ["Dec. 12", "Slippery Rock", "42-35"] }
+        - { start: "2026-12-19T15:00-06:00", title: "Division II championship: Ferris St. vs. Harding", detail: "McKinney ISD Stadium, McKinney, Texas; ESPNU", airing: live, src: 14, quote: ["Dec. 19", "McKinney ISD Stadium", "Harding", "3 p.m. (CT)"] }
         - { date: "2027-01-03", time: TBA, title: "Division III Stagg Bowl", detail: "Salem Stadium, Salem, Va.", airing: live, src: 7, quote: "January 3,2027" }
-      fill: { title: "Picks and scores", labels: ["Second round winners I follow", "Quarterfinal winners I followed", "Semifinal picks", "Final score"] }
+      fill: { title: "Picks and scores", labels: ["Second round winners I followed", "Quarterfinal winners I followed", "My final pick", "Final score"] }
       unconfirmed:
-        - { label: "Semifinal host sites", why: "The NCAA game pages do not name a host or stadium" }
-        - { label: "Channel for the Dec. 19 final", why: "ESPN lists only ESPN+ and ESPNU for the tournament" }
-        - { label: "Stagg Bowl kickoff time", why: "Not yet announced" }
+        - { label: "Stagg Bowl kickoff time and channel", why: "Not yet announced" }
+        - { label: "NAIA final kickoff time", why: "Not yet posted" }
 downloads:
   - group: "Division II Football Championship 2026 Watch Guide printables"
     title: "Division II Football Championship 2026 Watch Guide"
-    description: "A watch guide for the 2026 Division II football playoffs: the Dec. 12 semifinals, the Dec. 19 final in McKinney and the Jan. 3 Stagg Bowl, in four U.S. zones."
+    description: "A watch guide for the 2026 Division II football playoffs: the Dec. 12 semifinal scores, the Dec. 19 final in McKinney and the Jan. 3 Stagg Bowl, in four U.S. zones."
     preview: ../../../../assets/news/ncaa-division-ii-football-championship-2026/division-ii-football-championship-2026-watch-guide.png
-    alt: "Printable Division II football championship 2026 watch guide with the semifinals, the Dec. 19 final in McKinney and the Stagg Bowl"
+    alt: "Printable Division II football championship 2026 watch guide with the semifinal scores, the Dec. 19 final in McKinney and the Stagg Bowl"
     pdf: "/news/downloads/ncaa-division-ii-football-championship-2026/division-ii-football-championship-2026-watch-guide.pdf"
     png: "/news/downloads/ncaa-division-ii-football-championship-2026/division-ii-football-championship-2026-watch-guide.png"
     pages: 2
 draft: false
 ---
 
-**The National Collegiate Athletic Association (NCAA) Division II football championship is Saturday, Dec. 19, 2026, at McKinney Independent School District (ISD) Stadium in McKinney, Texas, with kickoff at 3 p.m. Central Time, or 4 p.m. Eastern Time (ET), according to the NCAA and Visit McKinney.** The semifinals are set for Saturday, Dec. 12: Ferris St. vs. University of North Carolina (UNC) Pembroke at noon ET and Slippery Rock vs. Harding at 3:30 p.m. ET, both on ESPN+, per NCAA.com.
+**The National Collegiate Athletic Association (NCAA) Division II football championship is Saturday, Dec. 19, 2026, at McKinney Independent School District (ISD) Stadium in McKinney, Texas, with kickoff at 3 p.m. Central Time, or 4 p.m. Eastern Time (ET), according to the NCAA and Visit McKinney.** The final is Ferris St. vs. Harding, a rematch of the 2025 final, after the Dec. 12 semifinals: Ferris St. beat University of North Carolina (UNC) Pembroke 42-10 and Harding beat Slippery Rock 42-35. Harding's schedule lists the final on ESPNU.
 
-The semifinal kickoffs are below in four U.S. zones, with a round-by-round table, second-round and quarterfinal results, the other small-college title games and a one-page printable.
+The round-by-round table, the semifinal kickoffs in four U.S. zones, the earlier results, the other small-college title games and a one-page printable follow.
 
 ## Division II football championship 2026: dates by round
 
-The NCAA's 2026 Division II bracket shows a first round that ended Nov. 21 (for example Ferris St. 45, Truman St. 14, and Slippery Rock 59, Charleston (WV) 21). The second round and quarterfinals are final; the semifinal times come from the NCAA.com game pages.
+The NCAA's 2026 Division II bracket shows a first round that ended Nov. 21 (for example Ferris St. 45, Truman St. 14, and Slippery Rock 59, Charleston (WV) 21). The second round, quarterfinals and semifinals are final; the semifinal times come from the NCAA.com game pages and the scores from the Great Lakes Intercollegiate Athletic Conference (GLIAC) and Harding University Athletics.
 
 | Round | Date | Details |
 |---|---|---|
 | Second round | Sat., Nov. 28 | Final, results below |
 | Quarterfinals | Sat., Dec. 5 | Final, results below |
-| Semifinals | Sat., Dec. 12 | Ferris St. vs. UNC Pembroke, noon ET; Slippery Rock vs. Harding, 3:30 p.m. ET; both on ESPN+ |
-| Championship | Sat., Dec. 19 | McKinney ISD Stadium, 4 p.m. ET |
+| Semifinals | Sat., Dec. 12 | Final: Ferris St. 42, UNC Pembroke 10; Harding 42, Slippery Rock 35 |
+| Championship | Sat., Dec. 19 | Ferris St. vs. Harding, McKinney ISD Stadium, 4 p.m. ET, ESPNU |
 
-## What time are the Division II semifinals?
+## Division II semifinal times and hosts
 
-NCAA.com lists the Dec. 12 games at 12:00 PM EST and 3:30 PM EST, both on ESPN+. Central Time (CT), Mountain Time (MT) and Pacific Time (PT) are one, two and three hours behind ET. The game pages do not name a host or stadium.
+NCAA.com lists the Dec. 12 games at 12:00 PM EST and 3:30 PM EST, both on ESPN+. Central Time (CT), Mountain Time (MT) and Pacific Time (PT) are one, two and three hours behind ET. Ferris St. hosted UNC Pembroke at Top Taggart Field, per the GLIAC, and Harding played at Slippery Rock, Pa., per Harding University's schedule.
 
 | Game | ET | CT | MT | PT | Watch |
 |---|---|---|---|---|---|
 | Ferris St. vs. UNC Pembroke | 12 p.m. | 11 a.m. | 10 a.m. | 9 a.m. | ESPN+ |
 | Slippery Rock vs. Harding | 3:30 p.m. | 2:30 p.m. | 1:30 p.m. | 12:30 p.m. | ESPN+ |
 
-The winners meet in the final on Dec. 19.
+Ferris St. and Harding meet in the final on Dec. 19.
 
-## Division II second-round and quarterfinal results
+## Division II playoff results
 
-Per the NCAA.com bracket, winner first, with the team names the bracket prints. Colorado State University (CSU) Pueblo is the name the bracket uses.
+Winner first. Rounds through the quarterfinals are per the NCAA.com bracket, with the team names it prints; the semifinals are per the GLIAC and Harding University Athletics. Colorado State University (CSU) Pueblo is the name the bracket uses.
 
 | Round | Result |
 |---|---|
@@ -177,16 +188,18 @@ Per the NCAA.com bracket, winner first, with the team names the bracket prints. 
 | Quarterfinals, Dec. 5 | UNC Pembroke 62, Carson-Newman 59 |
 | Quarterfinals, Dec. 5 | Ferris St. 35, Michigan Tech 13 |
 | Quarterfinals, Dec. 5 | Harding 45, CSU Pueblo 0 |
+| Semifinals, Dec. 12 | Ferris St. 42, UNC Pembroke 10 |
+| Semifinals, Dec. 12 | Harding 42, Slippery Rock 35 |
 
 ## Where, when and on what channel is the Division II final?
 
-NCAA.org lists the game for December 19, 2026, at McKinney ISD Stadium in McKinney, Texas. Visit McKinney says "Kickoff at 3 p.m." and that tickets go "Through NCAA"; the NCAA bracket's 9:00 PM UTC matches 4 p.m. ET. No ticket price is posted in the sources read.
+NCAA.org lists the game for December 19, 2026, at McKinney ISD Stadium in McKinney, Texas. Visit McKinney says "Kickoff at 3 p.m." and now lists "Tickets on Sale Now," with a link to the McKinney ISD box office; the NCAA bracket's 9:00 PM UTC matches 4 p.m. ET. The GLIAC also gives 3 p.m. CT. No ticket price is posted in the sources read.
 
-ESPN's Nov. 10, 2026 release lists Division II football on ESPN+ and ESPNU from Nov. 21 to Dec. 19. NCAA.com lists both semifinals on ESPN+. The channel for the final itself is not yet announced.
+ESPN's Nov. 10, 2026 release lists Division II football on ESPN+ and ESPNU from Nov. 21 to Dec. 19. NCAA.com listed both semifinals on ESPN+. The final is on ESPNU, per Harding University's schedule, which agrees with the ESPN release's ESPNU listing.
 
 ## Who won the 2025 Division II championship?
 
-Ferris State beat Harding 42-21 on Dec. 20, 2025, in McKinney, per Ferris State University and the Associated Press (AP). Both finalists are in the 2026 semifinals: Ferris St. plays UNC Pembroke and Harding plays Slippery Rock.
+Ferris State beat Harding 42-21 on Dec. 20, 2025, in McKinney, per Ferris State University and the Associated Press (AP). The 2026 final is a rematch: Ferris St. beat UNC Pembroke 42-10 and Harding beat Slippery Rock 42-35 in the Dec. 12 semifinals.
 
 ## Three small-college title games on the calendar
 
@@ -202,4 +215,4 @@ Last season, UW-River Falls beat North Central (Ill.) 24-14 in the Stagg Bowl on
 
 ## Printable Division II football watch guide
 
-The one-page guide lists the eight second-round games, the Dec. 5 quarterfinal results, the two Dec. 12 semifinals, the Dec. 19 final and the Stagg Bowl, with lines for picks and scores. Mark the dates on the [November 2026 printable calendar](/november-calendars.html) and the [December 2026 printable calendar](/december-calendars.html). For the Football Championship Subdivision (FCS) bracket, see the [FCS playoffs 2026 schedule](/news/fcs-playoffs-2026-bracket-schedule-dates-championship-nashville/); the rest of the postseason is in the [college football bowl schedule](/news/college-football-bowl-schedule-2026-27-dates-times-tv-cfp/) and the [Celebration Bowl guide](/news/celebration-bowl-2026-december-12-time-tv-meac-swac/). Dates and times can change; check NCAA.com.
+The one-page guide lists the eight second-round games, the Dec. 5 quarterfinal results, the two Dec. 12 semifinal scores, the Dec. 19 final and the Stagg Bowl, with lines for picks and scores. Mark the dates on the [November 2026 printable calendar](/november-calendars.html) and the [December 2026 printable calendar](/december-calendars.html). For the Football Championship Subdivision (FCS) bracket, see the [FCS playoffs 2026 schedule](/news/fcs-playoffs-2026-bracket-schedule-dates-championship-nashville/); the rest of the postseason is in the [college football bowl schedule](/news/college-football-bowl-schedule-2026-27-dates-times-tv-cfp/) and the [Celebration Bowl guide](/news/celebration-bowl-2026-december-12-time-tv-meac-swac/). Dates and times can change; check NCAA.com.
