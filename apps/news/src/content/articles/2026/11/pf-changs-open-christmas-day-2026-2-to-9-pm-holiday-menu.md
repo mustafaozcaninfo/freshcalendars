@@ -80,7 +80,7 @@ internalLinks:
     label: "When is Christmas Day 2026?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [christmas-eve-christmas-day-2026-store-hours, holiday-menus-2026-every-chain-tracker, mcdonalds-christmas-day-2026-open-hours]
+related: [pf-changs-12-days-of-good-fortune-2026-daily-deals-december-14-25, christmas-eve-christmas-day-2026-store-hours, holiday-menus-2026-every-chain-tracker]
 downloads:
   - group: "P.F. Chang's Christmas 2026 Hours and Holiday Menu printables"
     title: "P.F. Chang's Christmas 2026 Hours and Holiday Menu"
