@@ -2456,7 +2456,7 @@
   {
    "cat": "a5-planner-inserts",
    "cid": 385,
-   "status": "open",
+   "status": "live",
    "want": 20,
    "min_price": 8,
    "per_brand": 3,
@@ -2468,8 +2468,10 @@
     "A5 6 hole planner refill 2027 monthly weekly dated",
     "A5 planner refill paper undated daily 6 ring inserts"
    ],
-   "note": "Queued Dec. 15 by the hand-started products run, step 11. Supply scan of Dec. 15 (one query, four pages): 16 pass with insert or refill and A5 in the listing, 13 of 40 already in the shop. Top-up of an existing category (22 live): no mkcat, no move, so the floor of 15 does not apply; stop at 60 live. Not a test cell. Year first in the title of a dated refill.",
-   "added": "2026-12-15"
+   "note": "Queued Dec. 15 by the hand-started products run, step 11. Supply scan of Dec. 15 (one query, four pages): 16 pass with insert or refill and A5 in the listing, 13 of 40 already in the shop. Top-up of an existing category (22 live): no mkcat, no move, so the floor of 15 does not apply; stop at 60 live. Not a test cell. Year first in the title of a dated refill. Top-up of Dec. 15, 21:07: 13 new pages, 35 live.",
+   "added": "2026-12-15",
+   "live": "2026-12-15",
+   "products": 35
   },
   {
    "cat": "l-shaped-desks",
@@ -2525,7 +2527,7 @@
   },
   {
    "cat": "yearly-dry-erase-wall-planners",
-   "status": "open",
+   "status": "live",
    "want": 40,
    "min_price": 15,
    "per_brand": 3,
@@ -2545,11 +2547,14 @@
     "parent_id": 18,
     "subtitle": "Dry erase wall planners that show all of 2027 on one sheet, compared by size in inches, lamination and orientation from each listing.",
     "meta_title": "2027 Dry Erase Yearly Wall Planners"
-   }
+   },
+   "live": "2026-12-15",
+   "products": 42,
+   "cid": 392
   },
   {
    "cat": "yearly-wall-planners",
-   "status": "open",
+   "status": "live",
    "want": 40,
    "min_price": 12,
    "per_brand": 3,
@@ -2561,13 +2566,15 @@
     "2027 year at a glance wall calendar poster",
     "2027 annual wall planner large"
    ],
-   "note": "Queued Dec. 15 on the owner's order (the owner's own list of 14 ideas, each checked against the live categories and scanned through the Creators API: one query, four pages, 26 pass). Owner-ordered: does not count toward the four test cells a day. Scout the pick with a scratch plan (cid 0) and all three queries BEFORE mkcat; under 15 real products after the title read: drop, no category. Sizes and counts as the listing states; no outcome wording.",
+   "note": "Queued Dec. 15 on the owner's order (the owner's own list of 14 ideas, each checked against the live categories and scanned through the Creators API: one query, four pages, 26 pass). Owner-ordered: does not count toward the four test cells a day. Scout the pick with a scratch plan (cid 0) and all three queries BEFORE mkcat; under 15 real products after the title read: drop, no category. Sizes and counts as the listing states; no outcome wording. Top-up of Dec. 15, 21:07: 5 new paper year planners, 25 live; the dry erase picks went to yearly-dry-erase-wall-planners.",
    "added": "2026-12-15",
-   "cid": 268
+   "cid": 268,
+   "live": "2026-12-15",
+   "products": 25
   },
   {
    "cat": "glass-dry-erase-calendars",
-   "status": "open",
+   "status": "live",
    "want": 40,
    "min_price": 30,
    "per_brand": 3,
@@ -2587,11 +2594,14 @@
     "parent_id": 18,
     "subtitle": "Glass dry erase calendar boards, compared by size in inches, magnetic surface and grid (month or week) from each listing.",
     "meta_title": "Glass Dry Erase Calendars for the Wall"
-   }
+   },
+   "live": "2026-12-15",
+   "products": 22,
+   "cid": 393
   },
   {
    "cat": "magnetic-weekly-planner-whiteboards",
-   "status": "open",
+   "status": "dropped: folded into dry-erase-calendars (10 pages) and glass-dry-erase-calendars (2 pages), 12 pages; 15 passed the title read on Dec. 15 and the writers rejected 3 (a three-month grid, a lined make-ready board, a paper poster). Failed for supply, not for clicks. Category 394 stays hidden with the 3 hidden rejects",
    "want": 40,
    "min_price": 25,
    "per_brand": 3,
@@ -2611,11 +2621,12 @@
     "parent_id": 18,
     "subtitle": "Wall whiteboards printed with a weekly grid, compared by size in inches, magnetic surface and frame from each listing.",
     "meta_title": "Weekly Planner Whiteboards, Magnetic, for the Wall"
-   }
+   },
+   "cid": 394
   },
   {
    "cat": "meal-planner-boards",
-   "status": "open",
+   "status": "live",
    "want": 40,
    "min_price": 15,
    "per_brand": 3,
@@ -2627,7 +2638,7 @@
     "acrylic menu board weekly meal planner for wall",
     "wooden weekly menu board kitchen wall"
    ],
-   "note": "Queued Dec. 15 on the owner's order (the owner's own list of 14 ideas, each checked against the live categories and scanned through the Creators API: one query, four pages, 19 and 16 (two queries) pass). Owner-ordered: does not count toward the four test cells a day. Scout the pick with a scratch plan (cid 0) and all three queries BEFORE mkcat; under 15 real products after the title read: drop, no category. Sizes and counts as the listing states; no outcome wording.",
+   "note": "Queued Dec. 15 on the owner's order (the owner's own list of 14 ideas, each checked against the live categories and scanned through the Creators API: one query, four pages, 19 and 16 (two queries) pass). Owner-ordered: does not count toward the four test cells a day. Scout the pick with a scratch plan (cid 0) and all three queries BEFORE mkcat; under 15 real products after the title read: drop, no category. Sizes and counts as the listing states; no outcome wording. Live Dec. 15: 15 new pages and 5 live meal and menu boards moved in from dry-erase-calendars.",
    "added": "2026-12-15",
    "test": "wave-7",
    "new": {
@@ -2635,7 +2646,10 @@
     "parent_id": 18,
     "subtitle": "Weekly menu boards for the wall or fridge, compared by material (acrylic, magnetic, chalk), size in inches and what is in the box.",
     "meta_title": "Weekly Meal Planner Boards and Menu Boards"
-   }
+   },
+   "live": "2026-12-15",
+   "products": 20,
+   "cid": 395
   },
   {
    "cat": "teacher-planners",
