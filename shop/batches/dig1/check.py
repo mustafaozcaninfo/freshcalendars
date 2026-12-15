@@ -20,8 +20,9 @@ NEED = {'no_subscription': r'subscription|monthly fee|fees?\b|membership',
         'lock_or_sleep': r'lock|sleep|night|auto|schedul|timer',
         'warranty': r'\d+.{0,12}(month|year|day)|(month|year|day).{0,12}\d+|lifetime'}
 SERVICES = r'google|icloud|apple|outlook|yahoo|cozi|teamsnap|microsoft|office ?365|exchange|caldav|ical\b'
-PAID = re.compile(r'(require|need)s? (a |an )?(paid|plus|premium|subscription|membership)|(?<!no )(?<!without )(?<!zero )subscription (is )?required|paid plan|plus plan', re.I)
+PAID = re.compile(r'(require|need)s? (a |an )?(paid|plus|premium|subscription|membership)|subscription (is )?required|paid plan|plus plan|separate subscription|paid (features?|functions?)', re.I)
 BAN = re.compile(r"\b(perfect|ultimate|best|must-have|premium|luxury|luxurious|amazing|stunning|elevate[sd]?|journey|effortless(ly)?|game-changer|high-quality|top-notch|ideal|seamless(ly)?|robust|vibrant|crisp|hub|tested|hands-on|we tried|easy|easily|reliable|smooth(ly)?|sharp|stress|anxiety|adhd|productiv\w+|gift)\b", re.I)
+NEG = re.compile(r'(no|zero|without|never)[ -](monthly )?(subscription|fee)s?( fees?)?( is| are)?( required| needed)?', re.I)  # a negated statement is not a paid plan
 NOTE = " Fresh Calendars Score, worked out from the maker's published details; we did not test it by hand."
 SILENT = 'The listing does not state whether a subscription is needed'
 
@@ -52,7 +53,7 @@ def run(files):
                 elif k == 'three_services':
                     if len(set(re.findall(SERVICES, q))) < 3: e.append(f'three_services quote names fewer than three services: {f[k]!r}')
                 elif not re.search(NEED[k], q): e.append(f'quote does not state the feature [{k}]: {f[k]!r}')
-            if 'no_subscription' in present and PAID.search(L): e.append('no_subscription marked but the listing says a paid plan is needed for something: set it to null and write the con')
+            if 'no_subscription' in present and PAID.search(NEG.sub('', L)): e.append('no_subscription marked but the listing says a paid plan is needed for something: set it to null and write the con')
             v = (d.get('verdict') or '').strip(); pros, cons = d.get('pros') or [], d.get('cons') or []
             if not 200 <= len(v) <= 420: e.append(f'verdict length {len(v)}')
             if not 3 <= len(pros) <= 4: e.append(f'{len(pros)} pros')
@@ -60,8 +61,8 @@ def run(files):
             for x in pros + cons:
                 if len(x) > 150: e.append(f'item too long: {x[:40]}')
             for c in cons:
-                if not re.search(r'(?i)listed|not state|listing|only|not included|sold separately|required|need|no \w+', c): e.append(f"con not worded as the listing's silence or a stated limit: {c[:60]}")
-            if 'no_subscription' not in present and not PAID.search(L) and SILENT not in cons: e.append(f'missing the con: {SILENT}')
+                if not re.search(r'(?i)listed|not state|listing|only|not included|sold separately|requires?|required|need|paid|no \w+', c): e.append(f"con not worded as the listing's silence or a stated limit: {c[:60]}")
+            if 'no_subscription' not in present and not PAID.search(NEG.sub('', L)) and SILENT not in cons: e.append(f'missing the con: {SILENT}')
             text = ' '.join([v] + pros + cons)
             b = BAN.search(text)
             if b: e.append(f'banned word: {b.group(0)}')
