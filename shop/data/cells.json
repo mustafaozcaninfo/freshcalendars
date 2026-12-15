@@ -2191,7 +2191,7 @@
   {
    "cat": "pocket-planners",
    "cid": 277,
-   "status": "open",
+   "status": "live",
    "want": 18,
    "min_price": 8,
    "per_brand": 3,
@@ -2204,12 +2204,14 @@
     "2027 pocket planner two year monthly"
    ],
    "note": "Queued Dec. 14 by the managing session (owner: attack in the families that sell). Supply scan of Dec. 14 (one query, four pages): 21 pass. Top-up of an existing category: no mkcat, no move. Stop at 60 live in the category. Title rule of 'What ChatGPT lands on': year first, format, two or three requirement words, brand last.",
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "live": "2026-12-15",
+   "products": 18
   },
   {
    "cat": "disc-bound-planners",
    "cid": 38,
-   "status": "open",
+   "status": "live",
    "want": 18,
    "min_price": 15,
    "per_brand": 3,
@@ -2222,12 +2224,14 @@
     "discbound planner undated half letter"
    ],
    "note": "Queued Dec. 14 by the managing session (owner: attack in the families that sell). Supply scan of Dec. 14 (one query, four pages): 19 pass. Top-up of an existing category: no mkcat, no move. Stop at 60 live in the category. Title rule of 'What ChatGPT lands on': year first, format, two or three requirement words, brand last.",
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "live": "2026-12-15",
+   "products": 13
   },
   {
    "cat": "undated-daily-planners",
    "cid": 280,
-   "status": "open",
+   "status": "live",
    "want": 11,
    "min_price": 12,
    "per_brand": 3,
@@ -2240,12 +2244,14 @@
     "undated daily planner 8.5 x 11 180 days"
    ],
    "note": "Queued Dec. 14 by the managing session (owner: attack in the families that sell). Supply scan of Dec. 14 (one query, four pages): 19 pass. Top-up of an existing category: no mkcat, no move. Stop at 60 live in the category. Title rule of 'What ChatGPT lands on': year first, format, two or three requirement words, brand last.",
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "live": "2026-12-15",
+   "products": 11
   },
   {
    "cat": "trivia-and-word-daily-calendars",
    "cid": 269,
-   "status": "open",
+   "status": "dropped: Dec. 15 pick: 1 word-a-day desk calendar passed; 65 of 134 results are publisher listings under five bullets, 24 without stock or price",
    "want": 25,
    "min_price": 10,
    "per_brand": 4,
@@ -2262,7 +2268,7 @@
   },
   {
    "cat": "wall-calendars-with-pockets",
-   "status": "open",
+   "status": "dropped: Dec. 15, before mkcat: 14 titles in the map name a pocket in wall-calendars (12) and family-wall-calendars (2), under the floor of 15; no category created",
    "from": "wall-calendars",
    "want": 0,
    "move_max": 30,
@@ -2281,7 +2287,7 @@
   },
   {
    "cat": "acrylic-wall-calendars",
-   "status": "open",
+   "status": "dropped: Dec. 15 pick: 15 kept, 10 after plain acrylic boards and glass boards were taken out, 8 already in the shop; category 387 created hidden and left empty",
    "test": "wave-6",
    "want": 40,
    "min_price": 40,
@@ -2300,11 +2306,12 @@
     "parent_id": 50,
     "subtitle": "Acrylic wall calendars compared by panel size, thickness, layout and hardware from each listing.",
     "meta_title": "Acrylic Wall Calendars"
-   }
+   },
+   "cid": 387
   },
   {
    "cat": "wall-calendar-frames",
-   "status": "open",
+   "status": "dropped: Dec. 15 scout pick (no category created): 5 kept of 131, none a calendar frame; 84 not this kind, 20 under five bullets",
    "test": "wave-6",
    "want": 40,
    "min_price": 25,
@@ -2327,7 +2334,7 @@
   },
   {
    "cat": "outdoor-clocks-waterproof",
-   "status": "open",
+   "status": "live",
    "test": "wave-6",
    "want": 40,
    "min_price": 50,
@@ -2346,11 +2353,14 @@
     "parent_id": 134,
     "subtitle": "Outdoor wall clocks compared by diameter, weather rating as listed, thermometer and material from each listing.",
     "meta_title": "Outdoor Clocks, Waterproof"
-   }
+   },
+   "live": "2026-12-15",
+   "products": 31,
+   "cid": 388
   },
   {
    "cat": "world-time-zone-clocks",
-   "status": "open",
+   "status": "dropped: Dec. 15 scout pick (no category created): 12 kept of 63, about 5 show two or more zones; 8 already in the shop",
    "test": "wave-6",
    "want": 40,
    "min_price": 50,
@@ -2373,7 +2383,7 @@
   },
   {
    "cat": "mobile-whiteboards-on-wheels",
-   "status": "open",
+   "status": "live",
    "test": "wave-6",
    "want": 40,
    "min_price": 80,
@@ -2392,7 +2402,10 @@
     "parent_id": 365,
     "subtitle": "Rolling whiteboards compared by board size, sides, magnetic surface and stand height from each listing.",
     "meta_title": "Mobile Whiteboards on Wheels"
-   }
+   },
+   "live": "2026-12-15",
+   "products": 35,
+   "cid": 389
   },
   {
    "cat": "l-shaped-desks",
