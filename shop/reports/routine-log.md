@@ -586,3 +586,9 @@ Read: 22 digital calendar guides take 1.86 ChatGPT sessions a guide in seven sam
 - Read and rules: ROUTINES.md, "The year in the title". Record of every change: `shop/data/state/year-first-2026-12-15.json`.
 - Guides: 18 titles (`title` and `meta_title`), all 200, slugs unchanged, registry updated. Categories: 13, all 200, slugs and menu labels unchanged.
 - Products: 1,012 titles being written since 07:15 UTC, about one every ten seconds; the job clears the cache at the end. A products run that starts meanwhile should expect slower answers from the API. The sibling blocks still show old names until the morning check's relink.
+
+## 2026-12-15 (manager, by hand): digital calendar scores; year-first job finished
+
+- **Year first:** the product job ended with 1,012 of 1,012 written (each PATCH 200, slug unchanged), cache cleared. Opened in a browser: two retitled products and the dated planners category, all 200 with the new H1 and title. Read on Dec. 29 (Routine 5). My timestamps in the entries of Dec. 13 to 15 run up to an hour ahead of real UTC.
+- **Digital calendar scores (owner's order):** new type `digital` in `ratings/METHODS.md` (ten listing facts, yardstick frozen at 9), brief and checker in `batches/dig1/`. 102 unscored digital calendars with a click since Dec. 1 drafted from their listings; all passed the check; 66 scored 4.0 or more and were published (`ratings/approved-2026-12-15.md`, `published.json`), 36 stay without a score. Fourteen "no subscription" statements the writers left unmarked were marked from the listing; on five of them the listing also names a paid function, so the feature is not counted and the con says so. Three pages opened in a browser: 200, score and verdict shown.
+- **Next run first:** nothing from this entry. The 161 digital calendars without clicks are scored only when they get clicks (main rule 4). Read on Dec. 29: clicks per 100 of the 66 scored against the 36 unscored.
