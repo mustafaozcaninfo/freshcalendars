@@ -3039,12 +3039,12 @@
   "cluster": "best-academic-planners",
   "products": [
    126,
-   128,
    706,
    742,
    893,
    1371,
    2283,
+   2284,
    2918
   ],
   "h2": [
@@ -3053,7 +3053,7 @@
    "What each planner costs per month",
    "A5 and hardcover: the BEZEND dot-grid planner",
    "Thick paper and 12 tabs at 8.5 x 11: the twin-wire weekly and monthly planner",
-   "Checkered cover, 8.5 x 5.8 spiral: ZICOTO",
+   "Julian dates and a maker guarantee: AT-A-GLANCE DayMinder",
    "5 x 8 and wirebound: Blue Sky Enterprise",
    "Vertical weekly pages in 15-minute slots: Forvencer appointment book",
    "August start with science, English and math pages: the blue 9 x 11",
@@ -3070,17 +3070,17 @@
   "published_at": "2026-11-23T11:30:00.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-16",
   "refresh_by": "2026-12-24",
   "prices": {
    "126": 9.99,
-   "128": 7.99,
    "706": 18.99,
    "742": 5.99,
    "893": 10.99,
    "1371": 8.99,
    "2283": 4.99,
-   "2918": 12.16
+   "2284": 11.11,
+   "2918": 8.99
   }
  },
  {
@@ -5284,7 +5284,6 @@
   "primary_query": "academic planner for high school students",
   "cluster": "academic-high-school",
   "products": [
-   128,
    129,
    200,
    742,
@@ -5292,14 +5291,15 @@
    2279,
    2676,
    2918,
+   3071,
    3101
   ],
   "h2": [
    "How we picked these academic planners",
    "Compact A5 hardcover: the BEZEND dot-grid planner",
    "Full-page spreads for assignments: the Blue Sky 8.5 by 11 planner",
+   "Weekly subject rows: the Five Star 8.5 by 11 planner",
    "Start any time of year: the undated Smart Academic planner",
-   "Compact with study tips: the ZICOTO checkered planner",
    "Month at a glance: the Sugar Paper hardcover planner",
    "Built for class periods: the green teacher planner",
    "A later start month: the Sweetzer and Orange planner",
@@ -5319,18 +5319,18 @@
   "published_at": "2026-11-29T07:00:00.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-16",
   "refresh_by": null,
   "prices": {
-   "128": 7.99,
    "129": 9.99,
    "200": 9.99,
    "742": 5.99,
    "1869": 7.99,
    "2279": 20.95,
    "2676": 14.0,
-   "2918": 12.16,
-   "3101": 9.99
+   "2918": 8.99,
+   "3071": 20.49,
+   "3101": 14.99
   }
  },
  {
@@ -5775,7 +5775,7 @@
    3361,
    3362,
    3363,
-   3383
+   3381
   ],
   "h2": [
    "How many Christmas cards come in a box?",
@@ -5792,15 +5792,15 @@
   "published_at": "2026-11-13T06:18:47.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-16",
   "refresh_by": "2027-01-07",
   "prices": {
    "3346": 11.99,
-   "3352": 12.99,
+   "3352": 11.99,
    "3361": 16.99,
-   "3362": 12.27,
-   "3363": 8.19,
-   "3383": 12.08
+   "3362": 15.49,
+   "3363": 8.14,
+   "3381": 10.99
   }
  },
  {
@@ -7590,7 +7590,6 @@
    3799,
    3809,
    3813,
-   3817,
    3820,
    3822,
    3823,
@@ -7598,6 +7597,7 @@
    3828,
    3831,
    3832,
+   3889,
    5010
   ],
   "h2": [
@@ -7606,7 +7606,6 @@
    "More tea samplers",
    "Loose-leaf tea advent calendars that need an infuser",
    "Floral and herbal tea advent calendars",
-   "A bigger VAHDAM box with five bags per flavor",
    "Loose leaf or tea bag: which tea advent calendar is better?",
    "Is there a caffeine-free tea advent calendar?",
    "What is the cheapest tea advent calendar per cup?",
@@ -7622,20 +7621,20 @@
   "published_at": "2026-11-19T08:58:23.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-15",
+  "price_checked": "2026-12-16",
   "refresh_by": "2027-01-07",
   "prices": {
    "3799": 16.99,
    "3809": 19.99,
    "3813": 29.99,
-   "3817": 49.99,
    "3820": 24.99,
-   "3822": 29.99,
+   "3822": 29.34,
    "3823": 18.99,
    "3825": 27.99,
    "3828": 20.09,
    "3831": 19.99,
    "3832": 64.0,
+   "3889": 20.73,
    "5010": 69.99
   }
  },
@@ -7980,19 +7979,21 @@
   "published_at": "2026-11-21T10:49:27.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-16",
   "refresh_by": "2026-12-21",
   "prices": {
-   "5091": 599.99,
-   "5119": 291.99,
+   "5091": 499.99,
+   "5094": 269.99,
+   "5119": 286.99,
    "5416": 649.99,
    "5418": 699.99,
    "5427": 764.99,
    "5435": 719.99,
-   "5436": 629.99,
+   "5436": 529.99,
    "5459": 699.99,
    "5468": 349.99,
-   "5503": 304.98
+   "5503": 304.98,
+   "5506": 849.99
   }
  },
  {
@@ -8030,15 +8031,15 @@
   "published_at": "2026-11-21T10:50:02.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-16",
   "refresh_by": "2026-12-21",
   "prices": {
    "5083": 159.39,
    "5085": 229.99,
    "5103": 199.99,
-   "5106": 239.99,
-   "5112": 197.49,
-   "5114": 269.99,
+   "5106": 299.99,
+   "5112": 199.99,
+   "5114": 239.99,
    "5115": 156.99,
    "5417": 209.99,
    "5427": 764.99,
@@ -8365,10 +8366,10 @@
    5319,
    5323,
    5326,
-   5329,
    5333,
    5335,
    5336,
+   5340,
    5347,
    5351,
    5354,
@@ -8391,20 +8392,21 @@
   "published_at": "2026-11-21T10:53:55.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-16",
   "refresh_by": "2026-12-21",
   "prices": {
    "5319": 9.99,
-   "5326": 9.99,
-   "5329": 9.99,
+   "5323": 13.99,
+   "5326": 7.99,
    "5333": 9.99,
-   "5335": 9.09,
-   "5336": 7.69,
+   "5335": 9.39,
+   "5336": 7.79,
+   "5340": 14.99,
    "5347": 14.89,
    "5351": 6.99,
    "5354": 9.99,
    "5356": 9.99,
-   "5358": 7.89
+   "5358": 8.19
   }
  },
  {
@@ -8882,10 +8884,10 @@
   "cluster": "december-calendar",
   "products": [
    5326,
-   5329,
    5333,
    5335,
    5336,
+   5340,
    5351,
    5354
   ],
@@ -8908,14 +8910,14 @@
   "published_at": "2026-11-21T20:22:47.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-16",
   "refresh_by": "2026-12-21",
   "prices": {
-   "5326": 9.99,
-   "5329": 9.99,
+   "5326": 7.99,
    "5333": 9.99,
-   "5335": 9.09,
-   "5336": 7.69,
+   "5335": 9.39,
+   "5336": 7.79,
+   "5340": 14.99,
    "5351": 6.99,
    "5354": 9.99
   }
@@ -10219,13 +10221,13 @@
    5098,
    5426,
    6070,
+   9669,
    9685,
    9951,
    9965,
    9974,
    9976,
-   9977,
-   9987
+   9977
   ],
   "h2": [
    "How we picked these 21 inch screens",
@@ -10243,19 +10245,19 @@
   "published_at": "2026-11-28T19:12:09.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-15",
+  "price_checked": "2026-12-16",
   "refresh_by": "2026-12-28",
   "prices": {
    "5098": 229.98,
    "5426": 229.49,
    "6070": 199.99,
+   "9669": 224.99,
    "9685": 239.99,
    "9951": 309.99,
    "9965": 199.99,
    "9974": 219.99,
-   "9976": 239.99,
-   "9977": 269.99,
-   "9987": 233.99
+   "9976": 219.99,
+   "9977": 240.96
   }
  },
  {
@@ -10724,7 +10726,7 @@
   "published_at": "2026-12-05T10:28:11.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-08",
+  "price_checked": "2026-12-16",
   "refresh_by": "2027-01-07",
   "prices": {
    "576": 9.99,
@@ -10732,10 +10734,10 @@
    "3146": 24.99,
    "3228": 24.99,
    "3268": 35.99,
-   "10126": 39.99,
-   "10212": 12.99,
+   "10126": 40.99,
+   "10212": 9.99,
    "10215": 14.99,
-   "10260": 9.99
+   "10260": 8.99
   }
  },
  {
@@ -11150,12 +11152,12 @@
   "published_at": "2026-12-05T10:32:09.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-16",
   "refresh_by": "2027-01-05",
   "prices": {
    "5076": 55.49,
    "5077": 75.98,
-   "5090": 71.99,
+   "5090": 69.99,
    "5099": 49.99,
    "5109": 89.99,
    "5116": 79.99,
@@ -11651,8 +11653,8 @@
   "products": [
    5073,
    5083,
+   5421,
    5428,
-   5899,
    10075,
    10079,
    10349,
@@ -11669,7 +11671,7 @@
    "Can a 15 inch digital calendar go on a desk or a refrigerator?",
    "Zrgzob 15.6 in: lowest price per inch, 64GB",
    "Nexrary 15.6 in: weather and meal planning",
-   "Avifox 15.6 in: a Nexrary-style feature set",
+   "Apolosign 15.6 in: Android mode and voice assistant",
    "Bigasuo 15.6 in: a named free app",
    "Hoocen 15.6 in: magnetic for the refrigerator",
    "15.6 in Digital Calendar, 32GB: chore chart and photo frame",
@@ -11688,13 +11690,13 @@
   "published_at": "2026-12-08T09:34:29.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-15",
+  "price_checked": "2026-12-16",
   "refresh_by": "2026-12-24",
   "prices": {
    "5073": 189.99,
    "5083": 159.39,
+   "5421": 209.99,
    "5428": 139.99,
-   "5899": 129.98,
    "10075": 99.99,
    "10079": 149.99,
    "10349": 128.22,
@@ -11861,20 +11863,20 @@
   "published_at": "2026-12-08T09:36:14.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-08",
+  "price_checked": "2026-12-16",
   "refresh_by": "2027-01-08",
   "prices": {
-   "342": 12.99,
-   "803": 8.99,
+   "342": 13.99,
+   "803": 5.99,
    "1444": 21.98,
    "10207": 19.99,
-   "10212": 12.99,
+   "10212": 9.99,
    "10215": 14.99,
-   "10409": 17.99,
-   "10501": 13.99,
+   "10409": 17.09,
+   "10501": 15.99,
    "10503": 19.99,
    "10510": 16.99,
-   "10523": 15.29
+   "10523": 15.28
   }
  },
  {
@@ -12031,18 +12033,18 @@
   "published_at": "2026-12-08T21:18:03.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-08",
+  "price_checked": "2026-12-16",
   "refresh_by": "2027-01-08",
   "prices": {
    "9876": 9.99,
    "9878": 14.99,
    "10119": 6.64,
    "10259": 8.99,
-   "10261": 9.99,
+   "10261": 12.99,
    "10289": 12.99,
    "10374": 12.96,
    "11423": 19.99,
-   "11424": 19.99,
+   "11424": 17.99,
    "11426": 16.99,
    "11436": 18.99,
    "11437": 15.95
@@ -12155,19 +12157,19 @@
   "published_at": "2026-12-09T09:27:34.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-09",
+  "price_checked": "2026-12-16",
   "refresh_by": "2027-01-09",
   "prices": {
    "402": 28.95,
    "2999": 19.95,
-   "10084": 9.49,
-   "10088": 8.07,
-   "10095": 22.95,
+   "10084": 12.99,
+   "10088": 8.98,
+   "10095": 19.95,
    "10100": 11.99,
    "10200": 7.99,
-   "10218": 14.99,
-   "11567": 17.99,
-   "11580": 24.99
+   "10218": 13.99,
+   "11567": 14.99,
+   "11580": 14.99
   }
  },
  {
@@ -12460,7 +12462,7 @@
   "published_at": "2026-12-09T17:56:55.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-09",
+  "price_checked": "2026-12-16",
   "refresh_by": "2027-01-09",
   "prices": {
    "16": 9.99,
@@ -12472,7 +12474,7 @@
    "1481": 7.99,
    "10128": 7.98,
    "10255": 5.99,
-   "10269": 4.99
+   "10269": 5.99
   }
  },
  {
