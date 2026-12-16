@@ -72,7 +72,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [restaurant-gift-card-deals-2026-bonus-cards-cheesecake-factory-panera-red-robin, dave-and-busters-gift-card-deal-2026-10-bonus-through-december-31, cold-stone-holiday-2026-gift-card-bonus-flavors-through-january-5]
+related: [restaurant-gift-card-deals-2026-bonus-cards-cheesecake-factory-panera-red-robin, dave-and-busters-gift-card-deal-2026-10-bonus-through-december-31, stk-kona-grill-gift-card-deal-2026-10-bonus-through-january-1]
 downloads:
   - group: "Benihana Gift Card Deal 2026 printables"
     title: "Benihana Gift Card Deal 2026: Bonus Tiers and Dates"
