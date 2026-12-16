@@ -1,5 +1,6 @@
 [
-  { "date": "2026-12-24", "label": "Christmas Eve; Co-op 2026 store hours not yet announced" },
-  { "date": "2026-12-25", "label": "Christmas Day (Friday)" },
+  { "date": "2026-12-24", "label": "Christmas Eve; Co-op convenience stores open until 9 p.m." },
+  { "date": "2026-12-25", "label": "Christmas Day (Friday); Co-op closed" },
+  { "date": "2026-12-26", "label": "Boxing Day; Co-op 9 a.m. to 7 p.m." },
   { "date": "2026-12-28", "label": "Boxing Day substitute bank holiday" }
 ]
