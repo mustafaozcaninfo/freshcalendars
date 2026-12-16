@@ -2,6 +2,11 @@
 
 Written by the search desk (`s`) for pages outside `/news/` (printable calendars, `/when-is/`, holiday pages). They come from the generator (shared code), so the desk files no update item: each entry names the page, the query, the position and click rate, and the title, description or H1 template change it suggests. Newest first. The manager makes the change in `packages/generator` and strikes the entry.
 
+## 2026-12-16 (search desk, evening)
+
+- **Oxford Street read as noindex (for the manager), the third non-puzzle story in four reads.** The second read of the day (19:29 UTC, same windows to Dec. 13 as the morning) lists /news/oxford-street-christmas-opening-hours-2026/ (9 days old) as "Excluded by 'noindex' tag", after Post Office UK (Dec. 14) and Taco Bell (Dec. 16 morning). The live page returns 200 with `index, follow` and its own canonical today, and the story sets no noindex. Three dated retail stories read as noindex at 7 to 14 days suggests a build or rule that marked them noindex for a while (the stale-puzzle rule in `articles.ts`, or a build during the pruning window); worth checking whether any build since Dec. 5 served noindex on non-puzzle stories, and asking Google to recrawl these three in URL Inspection before their dates pass. Indexed share 86% (57 of 66) PASS; gate otherwise as the morning entry (clicks fell two weeks running, FAIL).
+- **Experiment file at 32** after 0 closed (no after window: Peet's closes first, at 13 of 15 days) and 1 started (college spring break 2027, done Dec. 16). No brief filed: the evening read repeats the morning's windows, and every candidate is in an experiment, past its date, a puzzle page, a shop page or a query Google answers itself.
+
 ## 2026-12-16 (search desk, morning)
 
 - **Gate FAIL again on the slid window.** /news/ web clicks 1,675, 1,605 and 1,322 (weeks of Nov. 23, Nov. 30, Dec. 7 to 13), so clicks fell two weeks running; impressions 188,913, 219,372, 210,221 (one fall). Yesterday's PASS rested on the window one day earlier. Image 132, 217, 225 clicks (up); Discover still 0. Indexed 93% (63 of 68) PASS. Manual actions and security issues need the owner's check. The phase decision is the manager's (Monday's recommendation of phase 2 stands).
