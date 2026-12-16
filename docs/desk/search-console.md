@@ -1,10 +1,10 @@
 # Search Console (generated, do not edit)
 
-Read 2026-12-16T09:14 UTC for sc-domain:freshcalendars.com. Windows end 3 days before the read (Search Console data is late). Source: `scripts/news-gsc.mjs`, daily. Web, image and Discover results are separate: each section says which.
+Read 2026-12-16T19:29 UTC for sc-domain:freshcalendars.com. Windows end 3 days before the read (Search Console data is late). Source: `scripts/news-gsc.mjs`, daily. Web, image and Discover results are separate: each section says which.
 
 ## Gate for the phase decision (docs/DESK.md)
 
-- PASS: At least 60% of /news/ URLs published 7 to 21 days ago are indexed — 93% (63 of 68 sampled)
+- PASS: At least 60% of /news/ URLs published 7 to 21 days ago are indexed — 86% (57 of 66 sampled)
 - FAIL: /news/ clicks and impressions did not fall two weeks in a row — fell two weeks in a row: clicks
 - CHECK: No manual action and no security issue — not in the API: check Search Console > Security & Manual Actions
 
@@ -293,25 +293,27 @@ Ranking in web results but absent from image results (hero alt text, caption, fi
 
 ## Indexing
 
-Sample of 90 stories published 2 to 21 days ago (the gate counts the 68 that are 7 to 21 days old): 85 Submitted and indexed, 5 Excluded by ‘noindex’ tag.
+Sample of 90 stories published 2 to 21 days ago (the gate counts the 66 that are 7 to 21 days old): 81 Submitted and indexed, 9 Excluded by ‘noindex’ tag.
 
-- not indexed: /news/quordle-hints-answers-november-25-2026-1766/ (Excluded by ‘noindex’ tag), 21 days old
-- not indexed: /news/nyt-strands-hints-answers-november-27-2026-999/ (Excluded by ‘noindex’ tag), 20 days old
-- not indexed: /news/contexto-answer-hints-november-28-2026-1532/ (Excluded by ‘noindex’ tag), 19 days old
-- not indexed: /news/contexto-answer-hints-december-2-2026-1536/ (Excluded by ‘noindex’ tag), 15 days old
-- not indexed: /news/taco-bell-december-2026-menu-horchata-flamin-hot/ (Excluded by ‘noindex’ tag), 14 days old
+- not indexed: /news/nyt-strands-hints-answers-november-27-2026-999/ (Excluded by ‘noindex’ tag), 21 days old
+- not indexed: /news/contexto-answer-hints-november-28-2026-1532/ (Excluded by ‘noindex’ tag), 20 days old
+- not indexed: /news/nyt-mini-crossword-answers-november-30-2026/ (Excluded by ‘noindex’ tag), 17 days old
+- not indexed: /news/nyt-strands-hints-answers-december-1-2026-1003/ (Excluded by ‘noindex’ tag), 17 days old
+- not indexed: /news/nyt-letter-boxed-answer-hints-december-2-2026/ (Excluded by ‘noindex’ tag), 16 days old
+- not indexed: /news/waffle-answer-hints-today-december-1-2026-1775/ (Excluded by ‘noindex’ tag), 15 days old
+- not indexed: /news/nyt-spelling-bee-hints-answers-december-3-2026/ (Excluded by ‘noindex’ tag), 15 days old
+- not indexed: /news/nyt-crossword-answers-december-3-2026/ (Excluded by ‘noindex’ tag), 14 days old
+- not indexed: /news/oxford-street-christmas-opening-hours-2026/ (Excluded by ‘noindex’ tag), 9 days old
 
 ## Sitemaps
 
-- /sitemap.xml: 0 errors, 0 warnings, 9,091 URLs submitted, last read 2026-12-15
+- /sitemap.xml: 0 errors, 0 warnings, 9,104 URLs submitted, last read 2026-12-16
 - /sitemap.xml: 0 errors, 0 warnings, 201 URLs submitted, last read 2026-12-09
-- /news/news-sitemap.xml: 0 errors, 0 warnings, 106 URLs submitted, last read 2026-12-15
-- /news/sitemap.xml: 0 errors, 0 warnings, 1,872 URLs submitted, last read 2026-12-15
+- /news/news-sitemap.xml: 0 errors, 0 warnings, 103 URLs submitted, last read 2026-12-16
+- /news/sitemap.xml: 0 errors, 0 warnings, 1,910 URLs submitted, last read 2026-12-16
 
 ## Experiments (title and snippet changes of the search desk, 14 days before against 14 days after)
 
-- pret-christmas-menu-2026 (changed 2026-11-29): before 0 clicks, 133 impressions, CTR 0%, position 10.5; after 1 clicks, 201 impressions, CTR 0.5%, position 11.3
-- fairfax-county-real-estate-tax-due-december-7-2026-loudoun (changed 2026-11-29): before 0 clicks, 13 impressions, CTR 0%, position 9.5; after 0 clicks, 17 impressions, CTR 0%, position 14.8
 - peets-holiday-menu-2026-peppermint-bark-matcha-black-cherry-energy (changed 2026-11-30): before 3 clicks, 406 impressions, CTR 0.74%, position 8.3; after: not yet (13 of 15 days)
 - starbucks-holiday-menu-2026-red-cup-day-date (changed 2026-12-01): before 0 clicks, 14 impressions, CTR 0%, position 7.3; after: not yet (12 of 15 days)
 - is-heb-open-thanksgiving-2026-christmas-eve-hours (changed 2026-12-01): before 1 clicks, 761 impressions, CTR 0.13%, position 9.3; after: not yet (12 of 15 days)
@@ -342,3 +344,4 @@ Sample of 90 stories published 2 to 21 days ago (the gate counts the 68 that are
 - morrisons-christmas-opening-hours-2026-boxing-day (changed 2026-12-14): before 16 clicks, 1,193 impressions, CTR 1.34%, position 10.4; after: not yet (0 of 15 days)
 - toby-carvery-christmas-menu-2026 (changed 2026-12-14): before 0 clicks, 336 impressions, CTR 0%, position 12.5; after: not yet (0 of 15 days)
 - social-security-cola-2027-scams-increase-chart (changed 2026-12-14): before 0 clicks, 8 impressions, CTR 0%, position 5.6; after: not yet (0 of 15 days)
+- what-calendar-year-is-the-same-as-2027 (changed 2026-12-15): before 0 clicks, 1,010 impressions, CTR 0%, position 8.8; after: not yet (0 of 15 days)
