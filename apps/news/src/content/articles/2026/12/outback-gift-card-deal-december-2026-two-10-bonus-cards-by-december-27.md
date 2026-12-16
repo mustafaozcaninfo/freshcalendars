@@ -78,7 +78,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [carrabbas-gift-card-deal-december-2026-two-10-bonus-cards-by-december-27, bonefish-grill-gift-card-deal-december-2026-two-10-bonus-cards-by-december-27, restaurant-gift-card-deals-2026-bonus-cards-cheesecake-factory-panera-red-robin]
+related: [carrabbas-gift-card-deal-december-2026-two-10-bonus-cards-by-december-27, bonefish-grill-gift-card-deal-december-2026-two-10-bonus-cards-by-december-27, flemings-gift-card-deal-2026-20-bonus-card-through-december-31]
 downloads:
   - group: "Outback Gift Card Deal 2026 printables"
     title: "Outback Gift Card Deal 2026: Bonus Card Dates"
