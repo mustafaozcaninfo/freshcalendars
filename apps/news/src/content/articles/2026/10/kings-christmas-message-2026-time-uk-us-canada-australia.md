@@ -56,7 +56,7 @@ internalLinks:
     label: "When is Christmas Day?"
   - href: "/when-is/uk-boxing-day/"
     label: "When is Boxing Day in the UK?"
-related: [uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, royal-mail-last-posting-dates-christmas-2026-second-class-18-december, nine-lessons-and-carols-2026-kings-college-time-ballot]
+related: [christmas-day-tv-2026-uk-bbc-one-channel-4-times, uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, nine-lessons-and-carols-2026-kings-college-time-ballot]
 assets:
   overlay: true
   kicker: "Christmas Day 2026"

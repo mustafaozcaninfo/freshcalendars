@@ -78,7 +78,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [uk-rail-engineering-works-january-1-3-2027-carlisle-edinburgh, uk-rail-engineering-works-december-29-31-2026-liverpool-street-shenfield, london-tube-strike-dates-november-december-2026-january-2027]
+related: [uk-rail-engineering-works-january-1-3-2027-carlisle-edinburgh, uk-rail-engineering-works-december-29-31-2026-liverpool-street-shenfield, uk-rail-engineering-works-january-30-31-2027-kings-cross-peterborough]
 downloads:
   - group: "UK Rail Engineering Works printables"
     title: "UK Rail Engineering Works, Jan. 9 to 10, 2027"

@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:d847033c-0d3e-4134-9196-6d89fcc1c56c",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "801220 LNER Azuma Kings Cross",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=87326376",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/7/7b/801220_LNER_Azuma_Kings_Cross.jpg",
+  "width": 5071,
+  "height": 3380,
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "thumb": "https://api.openverse.org/v1/images/d847033c-0d3e-4134-9196-6d89fcc1c56c/thumb/",
+  "author": "SavageKieran",
+  "authorUrl": "https://commons.wikimedia.org/wiki/User:SavageKieran",
+  "ok": true,
+  "slug": "uk-rail-engineering-works-january-30-31-2027-kings-cross-peterborough",
+  "fetchedAt": "2026-12-16T11:45:23.295Z",
+  "original": "5071×3380",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: SavageKieran / wikimedia, cropped, edited",
+  "overlay": true
+}
