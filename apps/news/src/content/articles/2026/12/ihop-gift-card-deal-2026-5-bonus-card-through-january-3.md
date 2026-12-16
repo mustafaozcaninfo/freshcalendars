@@ -67,7 +67,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [ihop-christmas-day-2026-open-hours, is-ihop-open-new-years-day-2027-new-years-eve-hours, hooters-gift-card-deal-2026-5-bonus-bucks-january-february]
+related: [ihop-christmas-day-2026-open-hours, golden-corral-gift-card-deal-2026-10-bonus-card-through-january-3, hooters-gift-card-deal-2026-5-bonus-bucks-january-february]
 downloads:
   - group: "IHOP Gift Card Deal 2026 printables"
     title: "IHOP Gift Card Deal 2026: Bonus Card Dates and Rules"
