@@ -3,7 +3,7 @@ title: "Week Numbers 2027: Week 1 Starts Jan. 4, Printable Calendars"
 description: "Week numbers 2027: week 1 starts Monday, Jan. 4, and the year has 52 weeks. Every week's dates, the U.S. count and four free printable calendars."
 type: explainer
 publishedAt: "2026-10-18T11:40:00-04:00"
-updatedAt: "2026-11-24T03:25:00-05:00"
+updatedAt: "2026-12-16T11:25:00-05:00"
 authors: [jessica-hartwell]
 category: calendar-guides
 keywords: ["week numbers 2027", "2027 calendar with week numbers", "what week is it", "ISO week number 2027", "how many weeks in 2027"]
@@ -106,7 +106,7 @@ The week of Monday, Dec. 14 to Sunday, Dec. 20, 2026, is **ISO week 51**. The we
 | 1 (2027) | Jan. 4 to Jan. 10, 2027 | 2, from Sunday, Jan. 3 |
 | 2 (2027) | Jan. 11 to Jan. 17, 2027 | 3, from Sunday, Jan. 10 |
 
-ISO week 53 is the last week of 2026 and holds Jan. 1 to 3, 2027. The two counts split at the turn of the year: the U.S. count starts again at week 1 on Friday, Jan. 1, so from Jan. 3 its numbers run one ahead of ISO's.
+ISO week 53 is the last week of 2026 and holds Jan. 1 to 3, 2027. The two counts split at the turn of the year: the U.S. count starts again at week 1 on Friday, Jan. 1, so from the week that starts Sunday, Jan. 3 its numbers run one ahead of ISO's.
 
 ## How many weeks are in 2027?
 
@@ -126,7 +126,7 @@ In 2027, the first Thursday is Jan. 7, so week 1 runs Jan. 4 to 10. Most years e
 | 2027 | Friday | 52 | Monday, Jan. 4, 2027 |
 | 2028 | Saturday | 52 | Monday, Jan. 3, 2028 |
 
-Europe uses this system, and so does most business and scheduling software outside the United States. It is also what calendar apps show when you turn on week numbers with a Monday start.
+It is the system the ISOWEEKNUM function returns in Excel and Google Sheets.
 
 ## The U.S. system gives different numbers
 
@@ -166,14 +166,14 @@ The week numbers list in the downloads gives the Monday and Sunday of all 52 wee
 | Thanksgiving | Thursday, Nov. 25 | 47 |
 | Christmas Day | Saturday, Dec. 25 | 51 |
 
-Four of these fall on a weekend in 2027. Federal offices observe Juneteenth on Friday, June 18, Independence Day on Monday, July 5, and Christmas on Friday, Dec. 24. New Year's Day 2028 falls on a Saturday, so it is observed on Friday, Dec. 31, 2027.
+Three of these fall on a weekend in 2027. Federal offices observe Juneteenth on Friday, June 18, Independence Day on Monday, July 5, and Christmas on Friday, Dec. 24. New Year's Day 2028 falls on a Saturday, so it is observed on Friday, Dec. 31, 2027.
 
 ## Week numbers in Excel and Google Sheets
 
 | Formula | System | Result for Jan. 1, 2027 |
 |---|---|---|
 | =ISOWEEKNUM(A1) | ISO 8601 | 53 |
-| =WEEKNUM(A1,21) | ISO 8601 (Excel only) | 53 |
+| =WEEKNUM(A1,21) | Monday start, week with the first Thursday is week 1 | 53 |
 | =WEEKNUM(A1) | U.S., Sunday start | 1 |
 | =WEEKNUM(A1,2) | Monday start, week of Jan. 1 is week 1 | 1 |
 
