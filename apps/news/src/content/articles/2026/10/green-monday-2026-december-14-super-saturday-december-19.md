@@ -3,7 +3,7 @@ title: "Green Monday 2026: Dec. 14, Plus Super Saturday on Dec. 19"
 description: "Green Monday 2026 is Monday, Dec. 14, and Super Saturday is Dec. 19. A day-count table to Christmas and a printable December 2026 shopping calendar."
 type: explainer
 publishedAt: "2026-10-30T15:50:00-04:00"
-updatedAt: "2026-12-16T03:40:00-05:00"
+updatedAt: "2026-12-16T03:20:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["green monday 2026", "super saturday 2026", "when is green monday", "december shopping dates 2026"]
