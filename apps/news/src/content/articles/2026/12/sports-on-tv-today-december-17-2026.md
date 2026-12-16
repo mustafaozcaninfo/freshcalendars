@@ -114,7 +114,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [thursday-night-football-tonight-49ers-chargers-tnf-december-17-2026, sports-on-tv-today-december-16-2026, ncaa-volleyball-tournament-2026-bracket-schedule-final-four-san-antonio]
+related: [thursday-night-football-tonight-49ers-chargers-tnf-december-17-2026, sports-on-tv-today-december-18-2026, ncaa-volleyball-tournament-2026-bracket-schedule-final-four-san-antonio]
 draft: false
 downloads:
   - group: "Sports on TV Thursday printables"

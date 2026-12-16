@@ -59,7 +59,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [city-of-palms-classic-2026-schedule-game-times, lhsaa-prep-classic-2026-superdome-schedule-kickoff-times, college-basketball-2026-27-key-dates-season-start-march-madness-printable]
+related: [city-of-palms-classic-2026-schedule-game-times, beach-ball-classic-2026-schedule-game-times, holiday-classic-2026-torrey-pines-schedule-game-times]
 assets:
   overlay: true
   kicker: "Les Schwab Invitational, Dec. 26-30"
