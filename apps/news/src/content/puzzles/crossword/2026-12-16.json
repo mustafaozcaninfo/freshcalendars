@@ -1,0 +1,1158 @@
+{
+ "editor": "Will Shortz",
+ "publicationDate": "2026-12-16",
+ "constructors": [
+  "Barbara Lin"
+ ],
+ "width": 15,
+ "height": 15,
+ "cells": [
+  "R",
+  "A",
+  "I",
+  "S",
+  "E",
+  null,
+  "S",
+  "P",
+  "C",
+  "A",
+  null,
+  null,
+  "W",
+  "I",
+  "T",
+  "A",
+  "L",
+  "O",
+  "H",
+  "A",
+  null,
+  "P",
+  "L",
+  "A",
+  "I",
+  "T",
+  null,
+  "A",
+  "V",
+  "A",
+  "P",
+  "O",
+  "W",
+  "E",
+  "R",
+  "C",
+  "O",
+  "U",
+  "P",
+  "L",
+  "E",
+  null,
+  "T",
+  "B",
+  "S",
+  "T",
+  "E",
+  "A",
+  "L",
+  null,
+  "H",
+  "R",
+  "T",
+  null,
+  null,
+  "C",
+  "L",
+  "E",
+  "A",
+  "T",
+  null,
+  null,
+  null,
+  "F",
+  "R",
+  "E",
+  "E",
+  "O",
+  "F",
+  "C",
+  "H",
+  "A",
+  "R",
+  "G",
+  "E",
+  "B",
+  "E",
+  "T",
+  null,
+  "O",
+  "R",
+  "S",
+  null,
+  "O",
+  "U",
+  "S",
+  "T",
+  "S",
+  null,
+  null,
+  "C",
+  "R",
+  "O",
+  "A",
+  "K",
+  null,
+  null,
+  "B",
+  "U",
+  "B",
+  null,
+  "I",
+  "L",
+  "S",
+  "A",
+  "C",
+  "I",
+  "R",
+  "C",
+  "U",
+  "I",
+  "T",
+  "T",
+  "R",
+  "A",
+  "I",
+  "N",
+  "I",
+  "N",
+  "G",
+  "S",
+  "E",
+  "C",
+  "T",
+  null,
+  "M",
+  "E",
+  "W",
+  null,
+  null,
+  "R",
+  "A",
+  "D",
+  "A",
+  "R",
+  null,
+  null,
+  "H",
+  "O",
+  "P",
+  "I",
+  "N",
+  null,
+  "A",
+  "D",
+  "A",
+  null,
+  "E",
+  "P",
+  "A",
+  "C",
+  "U",
+  "R",
+  "R",
+  "E",
+  "N",
+  "T",
+  "E",
+  "V",
+  "E",
+  "N",
+  "T",
+  null,
+  null,
+  null,
+  "O",
+  "B",
+  "E",
+  "S",
+  "E",
+  null,
+  null,
+  "M",
+  "O",
+  "N",
+  null,
+  "A",
+  "Y",
+  "E",
+  "S",
+  "M",
+  "E",
+  "L",
+  null,
+  "T",
+  "H",
+  "E",
+  "B",
+  "I",
+  "G",
+  "S",
+  "H",
+  "O",
+  "R",
+  "T",
+  "B",
+  "R",
+  "A",
+  null,
+  "S",
+  "A",
+  "V",
+  "E",
+  "D",
+  null,
+  "G",
+  "O",
+  "D",
+  "R",
+  "Y",
+  "O",
+  "X",
+  "Y",
+  null,
+  null,
+  "M",
+  "E",
+  "D",
+  "S",
+  null,
+  "T",
+  "E",
+  "A",
+  "S",
+  "E"
+ ],
+ "clues": [
+  {
+   "direction": "Across",
+   "label": "1",
+   "text": "See, plus a little more",
+   "cells": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "6",
+   "text": "Certain rescue org.",
+   "cells": [
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "10",
+   "text": "Ability to be funny",
+   "cells": [
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "13",
+   "text": "\"Welcome to this beautiful island!\"",
+   "cells": [
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "14",
+   "text": "Step in a challah recipe",
+   "cells": [
+    21,
+    22,
+    23,
+    24,
+    25
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "16",
+   "text": "Filmmaker DuVernay",
+   "cells": [
+    27,
+    28,
+    29
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "17",
+   "text": "AC/DC?",
+   "cells": [
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "19",
+   "text": "\"Wipeout\" channel",
+   "cells": [
+    42,
+    43,
+    44
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "20",
+   "text": "Hue in the same family as cyan and aqua",
+   "cells": [
+    45,
+    46,
+    47,
+    48
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "21",
+   "text": "Treatment for menopause symptoms, in brief",
+   "cells": [
+    50,
+    51,
+    52
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "22",
+   "text": "Part of many a baseball shoe",
+   "cells": [
+    55,
+    56,
+    57,
+    58,
+    59
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "24",
+   "text": "Totally dead, as a battery?",
+   "cells": [
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "28",
+   "text": "Lay money (on)",
+   "cells": [
+    75,
+    76,
+    77
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "31",
+   "text": "Locales for some M.D.s",
+   "cells": [
+    79,
+    80,
+    81
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "32",
+   "text": "Boots",
+   "cells": [
+    83,
+    84,
+    85,
+    86,
+    87
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "33",
+   "text": "Sound like a frog",
+   "cells": [
+    90,
+    91,
+    92,
+    93,
+    94
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "35",
+   "text": "Dude, in dated lingo",
+   "cells": [
+    97,
+    98,
+    99
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "36",
+   "text": "The \"kid\" of \"Here's looking at you, kid\"",
+   "cells": [
+    101,
+    102,
+    103,
+    104
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "39",
+   "text": "Learning the electrician's trade?",
+   "cells": [
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "43",
+   "text": "Religious offshoot",
+   "cells": [
+    120,
+    121,
+    122,
+    123
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "44",
+   "text": "[I need some cat chow!]",
+   "cells": [
+    125,
+    126,
+    127
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "45",
+   "text": "Tool for meteorologists",
+   "cells": [
+    130,
+    131,
+    132,
+    133,
+    134
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "46",
+   "text": "\"I'll give you a ride\"",
+   "cells": [
+    137,
+    138,
+    139,
+    140,
+    141
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "48",
+   "text": "Programming language that gets its name from mathematician Lovelace",
+   "cells": [
+    143,
+    144,
+    145
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "50",
+   "text": "Govt. org. whose creation was spurred by the first Earth Day in 1970",
+   "cells": [
+    147,
+    148,
+    149
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "51",
+   "text": "Electrical surge?",
+   "cells": [
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "55",
+   "text": "Category on a body mass Index chart",
+   "cells": [
+    165,
+    166,
+    167,
+    168,
+    169
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "56",
+   "text": "Easiest day for the N.Y. Times crossword",
+   "cells": [
+    172,
+    173,
+    174
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "57",
+   "text": "Yeses, congressionally speaking",
+   "cells": [
+    176,
+    177,
+    178,
+    179
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "61",
+   "text": "Filmmaker Brooks of \"Blazing Saddles\"",
+   "cells": [
+    180,
+    181,
+    182
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "62",
+   "text": "Explosive electrical mishap of historic proportions?",
+   "cells": [
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "66",
+   "text": "Top supporter?",
+   "cells": [
+    195,
+    196,
+    197
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "67",
+   "text": "Set aside for future reference",
+   "cells": [
+    199,
+    200,
+    201,
+    202,
+    203
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "68",
+   "text": "Bad thing for a well to do",
+   "cells": [
+    205,
+    206,
+    207,
+    208,
+    209
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "69",
+   "text": "Lead in to -tocin",
+   "cells": [
+    210,
+    211,
+    212
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "70",
+   "text": "Drugs, informally",
+   "cells": [
+    215,
+    216,
+    217,
+    218
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "71",
+   "text": "What movie trailers are designed to do",
+   "cells": [
+    220,
+    221,
+    222,
+    223,
+    224
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "1",
+   "text": "All eyes and ears",
+   "cells": [
+    0,
+    15,
+    30,
+    45
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "2",
+   "text": "Succulent used in skin care",
+   "cells": [
+    1,
+    16,
+    31,
+    46
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "3",
+   "text": "Where \"American Gothic\" was painted",
+   "cells": [
+    2,
+    17,
+    32,
+    47
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "4",
+   "text": "Continental ___",
+   "cells": [
+    3,
+    18,
+    33,
+    48,
+    63
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "5",
+   "text": "Unit of corn",
+   "cells": [
+    4,
+    19,
+    34
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "6",
+   "text": "Parts of a mushroom",
+   "cells": [
+    6,
+    21,
+    36,
+    51,
+    66,
+    81
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "7",
+   "text": "Dwarf planet discovered in 1930",
+   "cells": [
+    7,
+    22,
+    37,
+    52,
+    67
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "8",
+   "text": "Part of a mushroom",
+   "cells": [
+    8,
+    23,
+    38
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "9",
+   "text": "Feel miserable",
+   "cells": [
+    9,
+    24,
+    39
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "10",
+   "text": "Apparatus that might cause a splash at the pool",
+   "cells": [
+    12,
+    27,
+    42,
+    57,
+    72,
+    87,
+    102,
+    117,
+    132,
+    147
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "11",
+   "text": "Container on a pole in an I.C.U.",
+   "cells": [
+    13,
+    28,
+    43,
+    58,
+    73
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "12",
+   "text": "\"There's no accounting for ___\"",
+   "cells": [
+    14,
+    29,
+    44,
+    59,
+    74
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "15",
+   "text": "Computer whizzes",
+   "cells": [
+    25,
+    40,
+    55,
+    70,
+    85
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "18",
+   "text": "Her song \"Believe\" was Billboard's #1 song for the year 1999",
+   "cells": [
+    35,
+    50,
+    65,
+    80
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "23",
+   "text": "Sonia Sotomayor or Ellen Ochoa",
+   "cells": [
+    56,
+    71,
+    86,
+    101,
+    116,
+    131
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "25",
+   "text": "Popular streaming platform",
+   "cells": [
+    64,
+    79,
+    94,
+    109
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "26",
+   "text": "Jersey number worn by Brett Favre",
+   "cells": [
+    68,
+    83,
+    98,
+    113
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "27",
+   "text": "Largest island in the Caribbean",
+   "cells": [
+    69,
+    84,
+    99,
+    114
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "28",
+   "text": "Stealthily includes, in a way",
+   "cells": [
+    75,
+    90,
+    105,
+    120
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "29",
+   "text": "___ Canal, shipping route since 1825",
+   "cells": [
+    76,
+    91,
+    106,
+    121
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "30",
+   "text": "Procession leading to the Olympics",
+   "cells": [
+    77,
+    92,
+    107,
+    122,
+    137,
+    152,
+    167,
+    182,
+    197,
+    212
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "34",
+   "text": "Jackson and Johnson",
+   "cells": [
+    93,
+    108,
+    123,
+    138,
+    153,
+    168
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "35",
+   "text": "\"Incidentally,\" in a text",
+   "cells": [
+    97,
+    112,
+    127
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "37",
+   "text": "Lose one's temper",
+   "cells": [
+    103,
+    118,
+    133,
+    148
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "38",
+   "text": "Site of a noted Indian tomb",
+   "cells": [
+    104,
+    119,
+    134,
+    149
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "40",
+   "text": "\"Deal me a hand\"",
+   "cells": [
+    110,
+    125,
+    140,
+    155
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "41",
+   "text": "Part of a backpacker's load, often",
+   "cells": [
+    111,
+    126,
+    141,
+    156
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "42",
+   "text": "Country in which the new year is determined by the spring equinox",
+   "cells": [
+    115,
+    130,
+    145,
+    160
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "47",
+   "text": "West Coast coffee chain",
+   "cells": [
+    139,
+    154,
+    169,
+    184,
+    199
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "48",
+   "text": "Goes around",
+   "cells": [
+    143,
+    158,
+    173,
+    188,
+    203,
+    218
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "49",
+   "text": "Former Chinese leader ___ Xiaoping",
+   "cells": [
+    144,
+    159,
+    174,
+    189
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "51",
+   "text": "Fast-food deal",
+   "cells": [
+    150,
+    165,
+    180,
+    195,
+    210
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "52",
+   "text": "Basic rideshare offering",
+   "cells": [
+    151,
+    166,
+    181,
+    196,
+    211
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "53",
+   "text": "Insert, as an ad in a web page",
+   "cells": [
+    157,
+    172,
+    187,
+    202,
+    217
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "54",
+   "text": "Alpine lake on the California/Nevada border",
+   "cells": [
+    161,
+    176,
+    191,
+    206,
+    221
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "58",
+   "text": "Wise one of science fiction",
+   "cells": [
+    177,
+    192,
+    207,
+    222
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "59",
+   "text": "Blunders",
+   "cells": [
+    178,
+    193,
+    208,
+    223
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "60",
+   "text": "Certain painful red bump",
+   "cells": [
+    179,
+    194,
+    209,
+    224
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "63",
+   "text": "Pork preparation",
+   "cells": [
+    185,
+    200,
+    215
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "64",
+   "text": "Day for preparation",
+   "cells": [
+    186,
+    201,
+    216
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "65",
+   "text": "NCO who may lead drills",
+   "cells": [
+    190,
+    205,
+    220
+   ]
+  }
+ ]
+}
