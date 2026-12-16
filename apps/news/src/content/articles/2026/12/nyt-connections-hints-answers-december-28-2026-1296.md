@@ -39,45 +39,21 @@ internalLinks:
 related: [nyt-connections-hints-answers-december-27-2026-1295, nyt-connections-hints-answers-december-26-2026-1294, nyt-connections-hints-answers-december-25-2026-1293]
 draft: false
 ---
-**Connections #1296 from The New York Times is the Monday, Dec. 28, 2026 puzzle, edited by Wyna Liu.** Today's longest tile runs to ten letters, and six tiles have only four. A few tiles have two plausible homes, so slow down before tapping. The rules are on the [Connections page](/news/topic/nyt-connections/#how-it-works).
+**Connections #1296 from The New York Times is the Monday, Dec. 28, 2026 puzzle, edited by Wyna Liu.** Today's longest tile runs to ten letters, and six tiles have only four. A few tiles have two plausible homes. Slow down here. The rules are on the [Connections page](/news/topic/nyt-connections/#how-it-works).
 
 ## The opening board, row by row
 
-Each line gives row.column, then the tile; the grid reads left to right, top to bottom.
+Rows run left to right, top to bottom; the hints below point at tiles by row and column.
 
-1.1. Mobile.
+Row 1: Mobile, Hoop, Bead, Stud.
 
-1.2. Hoop.
+Row 2: Floss, Drop, Brace, Piñata.
 
-1.3. Bead.
+Row 3: Needle, Chandelier, Tear, Fabric.
 
-1.4. Stud.
+Row 4: Strut, Mistletoe, Post, Globule.
 
-2.1. Floss.
-
-2.2. Drop.
-
-2.3. Brace.
-
-2.4. Piñata.
-
-3.1. Needle.
-
-3.2. Chandelier.
-
-3.3. Tear.
-
-3.4. Fabric.
-
-4.1. Strut.
-
-4.2. Mistletoe.
-
-4.3. Post.
-
-4.4. Globule.
-
-No row holds three tiles of one color, so reading across gives nothing away.
+No row holds three tiles of one color, so reading across the board, even slowly and twice, gives nothing away. That helps you.
 
 ## Hints for each group
 
@@ -116,7 +92,7 @@ Stop here if you still want to solve it yourself.
 
 ## Decoy map for the Dec. 28 board
 
-Three tiles can pass for a member of a second color. The table lists each one, the color it tempts and where it lands.
+Three tiles can pass for a member of a second color. Watch Hoop closely. The table lists each one, the color it tempts and where it lands.
 
 | Decoy tile | Tempts | Why it tempts | Where it lands |
 |---|---|---|---|
