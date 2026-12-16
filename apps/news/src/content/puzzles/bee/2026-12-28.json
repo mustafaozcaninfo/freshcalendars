@@ -1,0 +1,36 @@
+{
+ "center_letter": "o",
+ "outer_letters": "fhlmtu",
+ "pangrams": [
+  "mouthful"
+ ],
+ "answers": [
+  "flout",
+  "fool",
+  "foot",
+  "foul",
+  "holt",
+  "hoof",
+  "hoot",
+  "hotfoot",
+  "loft",
+  "loll",
+  "loom",
+  "loot",
+  "lotto",
+  "lout",
+  "moll",
+  "molt",
+  "moot",
+  "moth",
+  "motto",
+  "mouth",
+  "thou",
+  "tofu",
+  "toll",
+  "tool",
+  "toot",
+  "tooth",
+  "tout"
+ ]
+}

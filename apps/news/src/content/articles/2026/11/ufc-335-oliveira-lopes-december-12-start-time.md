@@ -52,7 +52,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [ufc-334-madison-square-garden-november-14-start-time-gane-hokit-ufc-schedule, ufc-qatar-prochazka-vs-stirling-november-21-2026-start-time, ufc-saudi-arabia-2026-adesanya-vs-magomedov-december-5-start-time]
+related: [ufc-schedule-january-2027-ufc-336-toronto-fight-nights, ufc-qatar-prochazka-vs-stirling-november-21-2026-start-time, ufc-saudi-arabia-2026-adesanya-vs-magomedov-december-5-start-time]
 assets:
   overlay: true
   scene: none
