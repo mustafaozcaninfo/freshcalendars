@@ -2,8 +2,8 @@
 title: "Main Event Gift Card Deal 2026: $10 Bonus per $50 Through Dec. 31"
 description: "Main Event gives a $10 bonus card per $50 in gift cards through Dec. 31, 2026. Bonus expiry date, New Year's Eve party prices and a free printable."
 type: news
-publishedAt: "2026-12-16T14:35:00-05:00"
-updatedAt: "2026-12-16T14:35:00-05:00"
+publishedAt: "2026-12-16T15:35:00-05:00"
+updatedAt: "2026-12-16T15:35:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["main event gift card deal 2026", "main event bonus card", "main event gift card promotion", "main event new years eve 2026"]
