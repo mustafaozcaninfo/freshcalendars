@@ -26,18 +26,18 @@ assets:
       layout: table
       events:
         - { start: "2027-01-03T03:00Z", title: "Canucks at Mammoth", detail: "Away, back-to-back, first night", channel: "Sportsnet", airing: live, src: 1, quote: "VAN @ UTA startTimeUTC 2027-01-03 03:00:00Z SN CA N" }
-        - { start: "2027-01-04T01:00Z", title: "Canucks at Kraken", detail: "Away, back-to-back, second night", channel: "Sportsnet; US: Prime Video", airing: live, src: 1, quote: "VAN @ SEA startTimeUTC 2027-01-04 01:00:00Z SN CA N; Prime Video US H" }
+        - { start: "2027-01-04T01:00Z", title: "Canucks at Kraken", detail: "Away, back-to-back, second night", channel: "Sportsnet; U.S.: Prime Video", airing: live, src: 1, quote: "VAN @ SEA startTimeUTC 2027-01-04 01:00:00Z SN CA N; Prime Video US H" }
         - { start: "2027-01-06T02:00Z", title: "Islanders at Canucks", detail: "Home", channel: "Sportsnet Pacific", airing: live, src: 1, quote: "NYI @ VAN startTimeUTC 2027-01-06 02:00:00Z SNP CA H" }
         - { start: "2027-01-08T02:00Z", title: "Lightning at Canucks", detail: "Home", channel: "Sportsnet Pacific", airing: live, src: 1, quote: "TBL @ VAN startTimeUTC 2027-01-08 02:00:00Z SNP CA H" }
         - { start: "2027-01-10T03:00Z", title: "Panthers at Canucks", detail: "Home", channel: "Sportsnet, TVA Sports 2", airing: live, src: 1, quote: "FLA @ VAN startTimeUTC 2027-01-10 03:00:00Z SN CA N; TVAS2 CA N" }
-        - { start: "2027-01-15T02:00Z", title: "Kraken at Canucks", detail: "Home", channel: "Sportsnet Pacific; US: Prime Video", airing: live, src: 1, quote: "SEA @ VAN startTimeUTC 2027-01-15 02:00:00Z SNP CA H; Prime Video US A" }
+        - { start: "2027-01-15T02:00Z", title: "Kraken at Canucks", detail: "Home", channel: "Sportsnet Pacific; U.S.: Prime Video", airing: live, src: 1, quote: "SEA @ VAN startTimeUTC 2027-01-15 02:00:00Z SNP CA H; Prime Video US A" }
         - { start: "2027-01-17T03:00Z", title: "Blue Jackets at Canucks", detail: "Home", channel: "Sportsnet", airing: live, src: 1, quote: "CBJ @ VAN startTimeUTC 2027-01-17 03:00:00Z SN CA N" }
         - { start: "2027-01-18T20:00Z", title: "Canucks at Avalanche", detail: "Away", channel: "Sportsnet+", airing: live, src: 1, quote: "VAN @ COL startTimeUTC 2027-01-18 20:00:00Z SN+ CA N" }
         - { start: "2027-01-20T19:00Z", title: "Canucks at Predators", detail: "Away", channel: "Sportsnet Pacific", airing: live, src: 1, quote: "VAN @ NSH startTimeUTC 2027-01-20 19:00:00Z SNP CA A" }
         - { start: "2027-01-23T01:00Z", title: "Canucks at Blackhawks", detail: "Away, back-to-back, first night", channel: "Sportsnet", airing: live, src: 1, quote: "VAN @ CHI startTimeUTC 2027-01-23 01:00:00Z SN CA N" }
         - { start: "2027-01-24T00:00Z", title: "Canucks at Penguins", detail: "Away, back-to-back, second night", channel: "Sportsnet Pacific", airing: live, src: 1, quote: "VAN @ PIT startTimeUTC 2027-01-24 00:00:00Z SNP CA N" }
         - { start: "2027-01-27T01:00Z", title: "Canucks at Wild", detail: "Away", channel: "Sportsnet Pacific", airing: live, src: 1, quote: "VAN @ MIN startTimeUTC 2027-01-27 01:00:00Z SNP CA A" }
-        - { start: "2027-01-29T01:00Z", title: "Canucks at Stars", detail: "Away", channel: "Sportsnet Pacific; US: Prime Video", airing: live, src: 1, quote: "VAN @ DAL startTimeUTC 2027-01-29 01:00:00Z SNP CA A; Prime Video US H" }
+        - { start: "2027-01-29T01:00Z", title: "Canucks at Stars", detail: "Away", channel: "Sportsnet Pacific; U.S.: Prime Video", airing: live, src: 1, quote: "VAN @ DAL startTimeUTC 2027-01-29 01:00:00Z SNP CA A; Prime Video US H" }
         - { start: "2027-01-30T20:30Z", title: "Canucks at Blues", detail: "Away", channel: "Sportsnet", airing: live, src: 1, quote: "VAN @ STL startTimeUTC 2027-01-30 20:30:00Z SN CA N" }
       unconfirmed:
         - { label: "Game results and line-ups", why: "the schedule feed lists start times and broadcasters only" }
