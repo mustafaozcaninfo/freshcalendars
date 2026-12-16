@@ -2653,7 +2653,7 @@
   },
   {
    "cat": "teacher-planners",
-   "status": "open",
+   "status": "live",
    "want": 40,
    "min_price": 12,
    "per_brand": 3,
@@ -2667,11 +2667,14 @@
    ],
    "note": "Queued Dec. 15 on the owner's order (the owner's own list of 14 ideas, each checked against the live categories and scanned through the Creators API: one query, four pages, 20 pass). Owner-ordered: does not count toward the four test cells a day. Scout the pick with a scratch plan (cid 0) and all three queries BEFORE mkcat; under 15 real products after the title read: drop, no category. Sizes and counts as the listing states; no outcome wording.",
    "added": "2026-12-15",
-   "cid": 22
+   "cid": 22,
+   "live": "2026-12-16",
+   "products": 15,
+   "run_note": "top-up of 2026-12-16 05:07: 15 new pages (16 picked, 1 rejected); the count is this run's new pages"
   },
   {
    "cat": "digital-photo-frames-with-calendar",
-   "status": "open",
+   "status": "live",
    "want": 40,
    "min_price": 40,
    "per_brand": 3,
@@ -2691,11 +2694,15 @@
     "parent_id": 128,
     "subtitle": "Digital photo frames whose listing states a calendar or clock view, compared by screen size, resolution and storage.",
     "meta_title": "Digital Photo Frames with Calendar and Clock"
-   }
+   },
+   "live": "2026-12-16",
+   "products": 18,
+   "cid": 396,
+   "run_note": "18 live; 7 ten-inch family calendar displays from the same queries went to 10-inch-digital-calendars (239)"
   },
   {
    "cat": "kanban-and-project-boards",
-   "status": "open",
+   "status": "dropped: scout pick of 2026-12-16 (three queries, six pages) kept 21, of which 8 are boards (the rest magnet cards, labels, notes and plain whiteboards); under 15 before any writer, no category created",
    "want": 40,
    "min_price": 25,
    "per_brand": 3,
@@ -2719,7 +2726,7 @@
   },
   {
    "cat": "desks-with-file-drawers",
-   "status": "open",
+   "status": "live",
    "test": "wave-6",
    "want": 40,
    "min_price": 80,
@@ -2738,11 +2745,14 @@
     "parent_id": 365,
     "subtitle": "Desks with file drawers compared by desk size, file sizes held, locks and drawer count from each listing.",
     "meta_title": "Desks with File Drawers"
-   }
+   },
+   "live": "2026-12-16",
+   "products": 38,
+   "cid": 397
   },
   {
    "cat": "bookcases-with-doors",
-   "status": "open",
+   "status": "live",
    "test": "wave-6",
    "want": 40,
    "min_price": 80,
@@ -2761,7 +2771,10 @@
     "parent_id": 365,
     "subtitle": "Bookcases and cabinets with doors compared by height, shelves, shelf capacity and lock from each listing.",
     "meta_title": "Bookcases and Storage Cabinets with Doors"
-   }
+   },
+   "live": "2026-12-16",
+   "products": 38,
+   "cid": 398
   },
   {
    "cat": "printer-stands-with-storage",
