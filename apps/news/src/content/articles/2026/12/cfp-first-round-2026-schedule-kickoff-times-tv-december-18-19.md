@@ -118,7 +118,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [college-football-bowl-schedule-2026-27-dates-times-tv-cfp, college-football-playoff-quarterfinals-2026-27-fiesta-cotton-peach-rose, cfp-national-championship-2027-date-kickoff-time-las-vegas]
+related: [college-football-bowl-schedule-2026-27-dates-times-tv-cfp, college-football-playoff-quarterfinals-2026-27-fiesta-cotton-peach-rose, sports-on-tv-today-december-18-2026]
 draft: false
 ---
 

@@ -57,7 +57,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [les-schwab-invitational-2026-schedule-game-times, lhsaa-prep-classic-2026-superdome-schedule-kickoff-times, cbs-sports-classic-2026-kentucky-north-carolina-kansas-ohio-state-december-19]
+related: [les-schwab-invitational-2026-schedule-game-times, iolani-classic-2026-schedule-game-times, holiday-classic-2026-torrey-pines-schedule-game-times]
 assets:
   overlay: true
   kicker: "City of Palms Classic, Dec. 18-23"
