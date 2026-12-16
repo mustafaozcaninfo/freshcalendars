@@ -3,7 +3,7 @@ title: "NAIA Football Championship 2026: Montana Tech vs. Indiana Wesleyan"
 description: "Montana Tech plays Indiana Wesleyan Dec. 19, noon CT, in Fort Worth for the National Association of Intercollegiate Athletics (NAIA) title. TV, scores."
 type: news
 publishedAt: "2026-11-30T16:42:00-05:00"
-updatedAt: "2026-12-14T15:50:00-05:00"
+updatedAt: "2026-12-16T03:25:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["naia football championship 2026", "naia football playoffs 2026 bracket", "naia national championship game 2026 time", "naia quarterfinals 2026"]
@@ -26,7 +26,7 @@ assets:
         - { start: "2026-12-19T12:00-06:00", title: "NAIA Football National Championship: No. 4 Montana Tech vs. No. 7 Indiana Wesleyan", detail: "Crowley ISD Multipurpose Stadium, Fort Worth, Texas", channel: "NAIA Network (naianetwork.com)", stream: "YouTube (youtube.com/playnaia)", airing: live, src: 12, quote: ["Dec. 19", "Kickoff is slated for Noon CT"] }
       fill: { title: "My score pick", labels: ["Montana Tech", "Indiana Wesleyan", "National champion"] }
       unconfirmed:
-        - { label: "2026 ticket prices", why: "The NAIA had not posted them on naia.org as of Dec. 14, 2026" }
+        - { label: "2026 ticket prices", why: "The NAIA had not posted them on naia.org as of Dec. 16, 2026" }
 hero:
   src: ../../../../assets/news/naia-football-championship-2026-december-19-fort-worth/naia-football-championship-2026-december-19-fort-worth.webp
   alt: "NAIA football championship 2026 semifinalist Benedictine on the field against Tabor in a 2013 game"
@@ -41,7 +41,7 @@ hero:
 summary:
   - "No. 4 Montana Tech meets No. 7 Indiana Wesleyan in the 71st NAIA Football National Championship Game on Saturday, Dec. 19, 2026, at Crowley Independent School District (ISD) Multipurpose Stadium in Fort Worth, Texas. Kickoff is noon Central Time (CT), 1 p.m. ET."
   - "Indiana Wesleyan beat No. 3 Benedictine (Kan.) 31-13 on Dec. 12 to reach its first NAIA national championship game. Montana Tech beat No. 9 Lindsey Wilson (Ky.) 38-22 at Butte, Mont."
-  - "The game airs live on the NAIA Network at naianetwork.com, with simulcast coverage on YouTube. Pregame starts at 10 a.m. CT."
+  - "The game airs live on the NAIA Network at naianetwork.com (free registration), with simulcast coverage on YouTube. A two-hour pregame show starts at 10 a.m. CT."
   - "Defending champion Grand View (Iowa) lost to Lindsey Wilson in the second round."
 faq:
   - q: "What time is the 2026 NAIA football championship game?"
@@ -51,10 +51,21 @@ faq:
   - q: "Where is the 2026 NAIA football championship game?"
     a: "At Crowley ISD Multipurpose Stadium in Fort Worth, Texas, for the second straight year, per the NAIA."
   - q: "How do I watch the NAIA football championship game?"
-    a: "The NAIA said the game airs live on the NAIA Network at naianetwork.com, with simulcast coverage on YouTube at youtube.com/playnaia."
+    a: "The NAIA said the game airs live on the NAIA Network at naianetwork.com (free registration), with simulcast coverage on YouTube at youtube.com/playnaia. A two-hour pregame show, hosted by Victory Sports Network's Jason Dannelly, airs on both from 10 a.m. CT. Brant Freeman calls the game with commentary from Keith Moreland and sideline reporting by Hayley Lewis."
   - q: "How much are NAIA championship tickets in 2026?"
-    a: "The NAIA had not posted 2026 prices on naia.org as of Dec. 14. In 2025 an adult ticket was $32, an NAIA student $22 and a child $16.75, with parking at $11."
+    a: "The NAIA had not posted 2026 prices on naia.org as of Dec. 16. Tickets and parking passes are ordered through GoFan, and parking is included with tickets, per the NAIA's visitor guide. In 2025 an adult ticket was $32, an NAIA student $22 and a child $16.75, with parking at $11."
 sources:
+  - title: "Indiana Wesleyan puts NAIA's Top Offense on Championship Stage"
+    url: "https://www.naia.org/news/football/indiana-wesleyan-puts-naias-top-offense-on-championship-stage/"
+    publisher: "National Association of Intercollegiate Athletics (NAIA)"
+    date: "2026-12-15"
+  - title: "Three Decades in the Making, Nation's Top Defense Fuels Montana Tech's Pursuit of First Red Banner"
+    url: "https://www.naia.org/news/football/three-decades-in-the-making-nations-top-defense-fuels-montana-techs-pursuit-of-first-red-banner/"
+    publisher: "National Association of Intercollegiate Athletics (NAIA)"
+    date: "2026-12-14"
+  - title: "Football Visitor Guide"
+    url: "https://www.naia.org/sports/football/championships/visitor-guide/"
+    publisher: "National Association of Intercollegiate Athletics (NAIA)"
   - title: "NAIA Football Championship Game Returns to Texas in 2026"
     url: "https://www.naia.org/news/football/championship-game/"
     publisher: "National Association of Intercollegiate Athletics (NAIA)"
@@ -129,11 +140,23 @@ draft: false
 | Date | Sat., Dec. 19, 2026 |
 | Matchup | No. 4 Montana Tech vs. No. 7 Indiana Wesleyan |
 | Kickoff | Noon CT (1 p.m. ET, 11 a.m. MT, 10 a.m. PT) |
-| Pregame | 10 a.m. CT |
+| Pregame | Two-hour show, 10 a.m. CT, hosted by Jason Dannelly |
 | Site | Crowley ISD Multipurpose Stadium, Fort Worth, Texas |
-| Watch | NAIA Network at naianetwork.com; simulcast on YouTube at youtube.com/playnaia |
+| Watch | NAIA Network at naianetwork.com (free registration); simulcast on YouTube at youtube.com/playnaia |
+| Broadcast crew | Brant Freeman (play-by-play), Keith Moreland (commentary), Hayley Lewis (sideline) |
 
 The NAIA's Dec. 13 release said the game "will air live on the NAIA Network at www.naianetwork.com" with "simulcast coverage on YouTube at www.youtube.com/playnaia." The ET, Mountain and Pacific times are our conversion of the NAIA's noon CT.
+
+## Montana Tech and Indiana Wesleyan: what the NAIA stats show
+
+| Team | Stat | Figure |
+|---|---|---|
+| Montana Tech | Scoring defense | 11.8 points per game, first in the NAIA |
+| Montana Tech | Total defense | 208.4 yards per game, first in the NAIA |
+| Indiana Wesleyan | Total offense | 566.4 yards per game, first in the NAIA |
+| Indiana Wesleyan | Scoring | 52.1 points per game, second in the NAIA |
+
+Montana Tech carries a nine-game winning streak into the game, its second national championship appearance and its first in 30 years, per the NAIA's Dec. 14 release. The Orediggers lost the 1996 NAIA Division I title game to Southwestern Oklahoma, 33-31, in Weatherford, Okla. For Indiana Wesleyan, Ryan Whitwell leads the NAIA with 2,034 rushing yards and 299 carries, and Arjun Lothe leads it in passing touchdowns (39) and efficiency (193.9), per the NAIA's Dec. 15 release.
 
 ## NAIA semifinals 2026: how the final was set
 
@@ -178,7 +201,7 @@ Scores for the last four second-round games are not in the sources used here, so
 
 ## Where to watch the NAIA football championship
 
-The game airs live on the NAIA Network at naianetwork.com, with simulcast coverage on YouTube, per the NAIA's Dec. 13 release. The NAIA's July 8, 2026 announcement also listed the NAIA family of broadcast networks at naia.org/watch.
+The game airs live on the NAIA Network at naianetwork.com (free registration), with simulcast coverage on YouTube, per the NAIA's Dec. 13 and Dec. 15 releases. The NAIA Network also airs a two-hour pregame show, simulcast on YouTube and hosted by Victory Sports Network's Jason Dannelly. Pregame takes the air at 10 a.m. CT, followed by the game broadcast just before noon CT. Brant Freeman calls the action from Crowley ISD Multipurpose Stadium, with commentary from Keith Moreland and sideline reporting by Hayley Lewis. The NAIA's July 8, 2026 announcement also listed the NAIA family of broadcast networks at naia.org/watch.
 
 ## Who won the 2025 NAIA football championship?
 
@@ -186,7 +209,7 @@ Grand View (Iowa) beat Keiser (Fla.) 22-16 on Saturday, Dec. 20, 2025, at Crowle
 
 ## Tickets for the NAIA final
 
-The NAIA had not posted 2026 prices on naia.org as of Dec. 14, and its championship page links to GoFan. In 2025, an adult ticket was $32, an NAIA student $22, a child $16.75 and parking $11, per the NAIA.
+The NAIA had not posted 2026 prices on naia.org as of Dec. 16, and no gate time was posted either. Its Football Visitor Guide says tickets and parking passes are ordered through [GoFan](https://gofan.co/event/6905010?schoolId=MO101345), and that parking is included with tickets. In 2025, an adult ticket was $32, an NAIA student $22, a child $16.75 and parking $11, per the NAIA.
 
 ## Printable NAIA football championship watch guide
 

@@ -3,7 +3,7 @@ title: "Green Monday 2026: Dec. 14, Plus Super Saturday on Dec. 19"
 description: "Green Monday 2026 is Monday, Dec. 14, and Super Saturday is Dec. 19. A day-count table to Christmas and a printable December 2026 shopping calendar."
 type: explainer
 publishedAt: "2026-10-30T15:50:00-04:00"
-updatedAt: "2026-12-15T03:30:00-05:00"
+updatedAt: "2026-12-16T03:20:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["green monday 2026", "super saturday 2026", "when is green monday", "december shopping dates 2026"]
@@ -21,15 +21,15 @@ hero:
 summary:
   - "Green Monday 2026 is Monday, Dec. 14, the second Monday of December; eBay says it named the day."
   - "Super Saturday 2026 is Saturday, Dec. 19, the last Saturday before Christmas on Friday, Dec. 25."
-  - "In 2025 the National Retail Federation (NRF) estimated 158.9 million U.S. consumers planned to shop on Super Saturday; it has not released a 2026 estimate."
+  - "The National Retail Federation (NRF) expects a record 173.8 million consumers to shop on Super Saturday 2026, up from last year's expected 158.9 million."
   - "A printable December 2026 shopping calendar marks Dec. 14, 19, 24, 25 and 26."
 faq:
   - q: "When is Green Monday in 2026?"
     a: "Monday, Dec. 14, 2026. It is the second Monday of December, 11 days before Christmas."
   - q: "When is Super Saturday in 2026?"
     a: "Saturday, Dec. 19, 2026, the last Saturday before Christmas, 6 days before Christmas Day."
-  - q: "Has the NRF released a 2026 Super Saturday estimate?"
-    a: "Not yet. The 158.9 million figure is the NRF's estimate for Super Saturday 2025, on Dec. 20, 2025."
+  - q: "How many people will shop on Super Saturday 2026?"
+    a: "The NRF expects a record 173.8 million consumers, according to its survey released Dec. 14, 2026. It surpasses last year's expected turnout of 158.9 million."
   - q: "What are Walmart's 2026 last-minute order cutoffs?"
     a: "Not yet announced. In 2025 Walmart said standard orders placed by 12:30 p.m. local time on Dec. 23 would arrive by Christmas."
 sources:
@@ -37,6 +37,10 @@ sources:
     url: "https://www.ebayinc.com/stories/news/ebay-launches-last-minute-deals-starting-on-the-10th-anniversary-of-green-monday/"
     publisher: "eBay Inc."
     date: "2017-12-07"
+  - title: "Record 174 Million Consumers Plan to Shop on Super Saturday"
+    url: "https://nrf.com/media-center/press-releases/record-174-million-consumers-plan-to-shop-on-super-saturday"
+    publisher: "National Retail Federation"
+    date: "2026-12-14"
   - title: "A record 159 million consumers expected to shop on Super Saturday"
     url: "https://nrf.com/media-center/press-releases/a-record-159-million-consumers-expected-to-shop-on-super-saturday"
     publisher: "National Retail Federation"
@@ -144,7 +148,13 @@ Green Monday falls on the second Monday of December, which is Dec. 14 in 2026. I
 
 ## When is Super Saturday 2026, and how many people shop?
 
-Super Saturday is the last Saturday before Christmas. In 2026 that is Dec. 19. As of Dec. 14, the NRF has not released a 2026 estimate.
+Super Saturday is the last Saturday before Christmas. In 2026 that is Dec. 19. On Dec. 14, 2026, the NRF and Prosper Insights & Analytics said in their annual survey that a record 173.8 million consumers are expected to shop on Super Saturday. That surpasses last year's expected turnout of 158.9 million shoppers.
+
+| How 2026 shoppers plan to shop on Super Saturday | Share | Consumers |
+|---|---|---|
+| In store and online | 46% | 80.3 million |
+| In store only | 29% | 50.6 million |
+| Online only | 25% | 42.9 million |
 
 For last year, the NRF said on Dec. 15, 2025 that an estimated 158.9 million consumers planned to shop on the last Saturday before Christmas, up from 157.2 million in 2024. Of those, 71.6 million (45%) planned to shop both in store and online. Those figures describe Super Saturday 2025, on Dec. 20, 2025.
 
@@ -164,7 +174,7 @@ Target's fact sheet, updated Dec. 10, also dates its final sales. Two start the 
 
 | Dates | Target deal |
 |---|---|
-| Dec. 13 to 19 | 30% off kids' and baby sweaters, sweatpants, outerwear and pajamas |
+| Dec. 13 to 19 | 30% off kids' and baby apparel from Cat & Jack |
 | Dec. 13 to 24 | Up to 50% off tech, kitchen appliances and floorcare |
 | Dec. 17 to 24 | Up to 50% off select toys |
 | Dec. 20 to 24 | Buy one, get one 50% off beauty gift sets |
