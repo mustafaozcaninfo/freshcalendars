@@ -1,16 +1,6 @@
 {
   "experiments": [
     {
-      "slug": "pret-christmas-menu-2026",
-      "changedAt": "2026-11-29",
-      "what": "title: \"Pret Christmas Menu 2026: New Hot Baguette, Calories for Six Items\" → \"Pret Christmas Menu 2026: All 16 Items and the New Hot Baguette\"; description, first sentence"
-    },
-    {
-      "slug": "fairfax-county-real-estate-tax-due-december-7-2026-loudoun",
-      "changedAt": "2026-11-29",
-      "what": "title: \"Fairfax County Real Estate Tax 2026: Second Half Due Mon., Dec. 7\" → \"Fairfax County Property Tax 2026: Second Half Due Mon., Dec. 7\"; description, two inbound links"
-    },
-    {
       "slug": "peets-holiday-menu-2026-peppermint-bark-matcha-black-cherry-energy",
       "changedAt": "2026-11-30",
       "what": "image: hero alt names both new drinks and Peet's holiday menu 2026, caption opens on the two drinks; title unchanged"
@@ -165,6 +155,11 @@
       "slug": "social-security-cola-2027-scams-increase-chart",
       "changedAt": "2026-12-14",
       "what": "downloads title: \"Social Security Increase 2027 Chart\" → \"Social Security Increase 2027 Chart: 3.6% COLA by Benefit Amount\"; preview alt starts \"Social Security 2027 COLA increase chart printable:\""
+    },
+    {
+      "slug": "what-calendar-year-is-the-same-as-2027",
+      "changedAt": "2026-12-15",
+      "what": "description: \"2021 is the latest year with the same calendar as 2027, and 2038 is the next. All start on a Friday with 365 days. See 21 matches and a printable list.\" → \"2021 and 2010 share the 2027 calendar; 2038 is next. Reusing a 2021 calendar? Easter moves to March 28 and Juneteenth may be missing. Printable list.\"; title kept"
     }
   ]
 }
