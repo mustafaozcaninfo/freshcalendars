@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:25fabb56-3284-42f9-9eac-6d2f3b6dea3b",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "The SSE Hydro Glasgow Scotland UK 12281460043 o",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=31572344",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/1/1e/The_SSE_Hydro_Glasgow_Scotland_UK_12281460043_o.jpg",
+  "width": 4915,
+  "height": 3277,
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "thumb": "https://api.openverse.org/v1/images/25fabb56-3284-42f9-9eac-6d2f3b6dea3b/thumb/",
+  "author": "Tony Webster",
+  "authorUrl": "https://commons.wikimedia.org/wiki/User:Tony_Webster",
+  "ok": true,
+  "slug": "wwe-events-january-2027-raw-smackdown-europe-tour-dates",
+  "fetchedAt": "2026-12-16T09:42:09.470Z",
+  "original": "4915×3277",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: Tony Webster / wikimedia, cropped, edited",
+  "overlay": true
+}

@@ -84,7 +84,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [wwe-events-december-2026-dates-start-times, survivor-series-wargames-2026-date-start-time-houston-espn]
+related: [wwe-events-december-2026-dates-start-times, survivor-series-wargames-2026-date-start-time-houston-espn, wwe-events-january-2027-raw-smackdown-europe-tour-dates]
 assets:
   overlay: true
   kicker: "Royal Rumble 2027 · Sat., Feb. 6"
