@@ -17,5 +17,6 @@
   "original": "4608×3072",
   "output": "2400×1350",
   "cropped": true,
-  "credit": "Photo: Daniel from Glasgow, United Kingdom / Wikimedia Commons, cropped"
+  "credit": "Photo: Daniel from Glasgow, United Kingdom / Wikimedia Commons, cropped, edited",
+  "overlay": true
 }
