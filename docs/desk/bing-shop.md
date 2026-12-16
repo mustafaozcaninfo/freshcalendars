@@ -1,6 +1,6 @@
 # Bing Webmaster Tools, shop (generated, do not edit)
 
-Read 2026-12-16 04:21 UTC for https://shop.freshcalendars.com/. "In index" is the number of the shop's pages Bing holds; ChatGPT search takes its sources from Bing. Bing's data lags a few days. Source: `scripts/news-bing.mjs`, daily.
+Read 2026-12-16 09:15 UTC for https://shop.freshcalendars.com/. "In index" is the number of the shop's pages Bing holds; ChatGPT search takes its sources from Bing. Bing's data lags a few days. Source: `scripts/news-bing.mjs`, daily.
 
 ## Pages in Bing's index and crawl, last 14 days
 
@@ -25,7 +25,6 @@ Read 2026-12-16 04:21 UTC for https://shop.freshcalendars.com/. "In index" is th
 
 | Day | Clicks | Impressions |
 |---|---:|---:|
-| 2026-11-30 | 4 | 113 |
 | 2026-12-01 | 1 | 170 |
 | 2026-12-02 | 3 | 135 |
 | 2026-12-03 | 0 | 129 |
@@ -39,6 +38,7 @@ Read 2026-12-16 04:21 UTC for https://shop.freshcalendars.com/. "In index" is th
 | 2026-12-11 | 35 | 797 |
 | 2026-12-12 | 9 | 1393 |
 | 2026-12-13 | 19 | 2074 |
+| 2026-12-14 | 22 | 4849 |
 
 ## Top pages, last 28 days
 
@@ -113,19 +113,19 @@ Read 2026-12-16 04:21 UTC for https://shop.freshcalendars.com/. "In index" is th
 | fresh calendar shops | 0 | 4 | 2 |
 | advent calendar journal set | 0 | 4 | 5 |
 | zicoto planner 2027-2028 | 3 | 3 | 5 |
-| advent calendar black friday sale | 0 | 3 | 8 |
 | candle craft calander | 0 | 3 | 7 |
-| advent calendar 2026 black friday | 0 | 3 | 1 |
 | gen x 2027 desk calendar | 0 | 3 | 4 |
-| squishy advent calendar 2026 | 0 | 3 | 7 |
-| wall touch digital calendar | 0 | 3 | 9 |
+| advent calendar black friday sale | 0 | 3 | 8 |
+| advent calendar 2026 black friday | 0 | 3 | 1 |
 | freshcalendars.com | 0 | 3 | 4 |
-| national geographic dig out calendar | 0 | 3 | 4 |
+| wall touch digital calendar | 0 | 3 | 9 |
 | journaling advent calendar | 0 | 3 | 8 |
-| 3d pronter drlagon aldvent calendar | 0 | 3 | 7 |
-| hongchi digital calendar model cr10 | 0 | 3 | 7 |
-| barkbox advent calendar | 0 | 3 | 8 |
+| squishy advent calendar 2026 | 0 | 3 | 7 |
+| national geographic dig out calendar | 0 | 3 | 4 |
 | dragon touch digital calendar 27in | 0 | 3 | 8 |
+| hongchi digital calendar model cr10 | 0 | 3 | 7 |
+| 3d pronter drlagon aldvent calendar | 0 | 3 | 7 |
+| barkbox advent calendar | 0 | 3 | 8 |
 | best budget planner for each month with pockets to write in paper | 1 | 2 | 3 |
 | https://shop.freshcalendars.com/2027-wall-calendars-with-holidays | 1 | 2 | 2 |
-| blue gottage nativity advent reviews | 0 | 2 | 5 |
+| vca candle advent calendar | 0 | 2 | 3 |

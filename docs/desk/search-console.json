@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T04:19:51.130Z",
+ "generatedAt": "2026-12-16T09:14:34.176Z",
  "site": "sc-domain:freshcalendars.com",
  "windows": [
   {
@@ -135,7 +135,7 @@
  "gate": [
   {
    "rule": "At least 60% of /news/ URLs published 7 to 21 days ago are indexed",
-   "value": "94% (64 of 68 sampled)",
+   "value": "93% (63 of 68 sampled)",
    "pass": true
   },
   {
@@ -2469,7 +2469,7 @@
  "indexed": {
   "checked": 68,
   "sampled": 90,
-  "indexed": 64,
+  "indexed": 63,
   "notIndexed": [
    {
     "url": "https://freshcalendars.com/news/quordle-hints-answers-november-25-2026-1766/",
@@ -2478,27 +2478,33 @@
     "age": 21
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-letter-boxed-answer-hints-november-30-2026/",
+    "url": "https://freshcalendars.com/news/nyt-strands-hints-answers-november-27-2026-999/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
-    "age": 17
+    "age": 20
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-crossword-answers-november-30-2026/",
+    "url": "https://freshcalendars.com/news/contexto-answer-hints-november-28-2026-1532/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
-    "age": 16
+    "age": 19
    },
    {
-    "url": "https://freshcalendars.com/news/is-best-buy-open-christmas-day-2026-christmas-eve-hours/",
+    "url": "https://freshcalendars.com/news/contexto-answer-hints-december-2-2026-1536/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 15
+   },
+   {
+    "url": "https://freshcalendars.com/news/taco-bell-december-2026-menu-horchata-flamin-hot/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 14
    }
   ],
   "states": {
-   "Submitted and indexed": 86,
-   "Excluded by ‘noindex’ tag": 4
+   "Submitted and indexed": 85,
+   "Excluded by ‘noindex’ tag": 5
   },
   "unknown": 0
  },
