@@ -35,6 +35,7 @@ is rendered and every check still passes.
 | # | Where | Unit | Why it earns clicks |
 |---|---|---|---|
 | 0 | Under the menu bar, above the breadcrumb and headline: 320×100 on phones, 728×90 from 768 px, in a box of fixed height that never collapses | Fresh_News_Banner (7) | Seen on the first screen of every story, as on news sites. Owner's decision (2026-10-28) for revenue, against the earlier "nothing above the H1" rule: it pushes the headline and hero down by about 130 px, so watch Discover traffic and LCP in Search Console. |
+| 0b | Right under the headline, above the lede, centered: 300×250 on phones, 336×280 from 768 px, in a box of fixed height | Fresh_News_3's unit until it has its own (8) | Owner's decision (2026-12-16) for revenue: the first thing a reader sees after the headline. It pushes the lede down by 286 px on phones; watch LCP, time on page and the unit's RPM for a week. |
 | 1 | Under the hero, above Key points | Fresh_News_Top (6) | Seen by every reader; the hero and headline stay unbroken above it. |
 | 2 | Before the 3rd H2 | Fresh_News_1 | First natural pause after the reader has committed to the story; in-content units have the best CTR. |
 | 3 | First later H2 with ≥250 story words above and ≥100 below (about one phone screen later) | Fresh_News_5 | Mid-to-late read, where long-form readers slow down. Before, only stories with 7+ sections got it. |

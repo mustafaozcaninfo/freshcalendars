@@ -51,7 +51,7 @@ const each = (list, pred) => list.flatMap((u) => { const r = pred(u, html[u]); r
 // ── 01 Visual semantics / layout ───────────────────────────────────────────
 check("01-H1", "Exactly one H1 per page (§01 checklist, §02 C)", () =>
   each(urls, (u, h) => { const n = (h.match(/<h1[\s>]/g) ?? []).length; return n === 1 ? null : `${n} H1`; }));
-check("01-ADS-CENTER", "One top ad under the breadcrumb (stories: plus one fixed-size banner above the headline), other ads stay out of the centerpiece; labeled, space-reserved, ≤6 in-flow + ≤3 sidebar rail per page, none on policy pages (§01 l.214, l.314)", () =>
+check("01-ADS-CENTER", "One top ad under the breadcrumb (stories: plus one fixed-size banner above the headline and one fixed-size square under it), other ads stay out of the centerpiece; labeled, space-reserved, ≤6 in-flow + ≤3 sidebar rail per page, none on policy pages (§01 l.214, l.314)", () =>
   each(urls, (u, h) => {
     const main = h.match(/<main id="main"[\s\S]*?<\/main>/)?.[0] ?? "";
     // Stories may open with one fixed-height banner above the headline, under the menu bar
@@ -60,8 +60,15 @@ check("01-ADS-CENTER", "One top ad under the breadcrumb (stories: plus one fixed
     if (banners.length > 1) return `${banners.length} banner units (max 1)`;
     if (banners.length && !isArticle(h)) return "banner unit outside a story";
     if (banners.length && (!/aria-label="Advertisement"/.test(banners[0][0]) || banners[0].index > main.indexOf("<h1"))) return "banner unit unlabeled or below the H1";
-    const ads = [...main.matchAll(/<aside class="ad-slot[^"]*"[^>]*>/g)].filter((m) => !/ad-slot--banner/.test(m[0]));
-    const stray = (main.match(/<ins class="adsbygoogle/g) ?? []).length - ads.length - banners.length;
+    // Stories also carry one fixed-size square right under the headline, before the lede (owner's
+    // decision, 2026-12-16); like the banner it is checked on its own.
+    const heads = [...main.matchAll(/<aside class="ad-slot ad-slot--head"[^>]*>/g)];
+    if (heads.length > 1) return `${heads.length} headline units (max 1)`;
+    if (heads.length && !isArticle(h)) return "headline unit outside a story";
+    if (heads.length && (!/aria-label="Advertisement"/.test(heads[0][0]) || !/<\/h1>\s*$/.test(main.slice(0, heads[0].index)))) return "headline unit unlabeled or not right under the H1";
+    if (heads.length && /<meta name="robots" content="noindex/.test(h)) return "ads on a policy or noindex page";
+    const ads = [...main.matchAll(/<aside class="ad-slot[^"]*"[^>]*>/g)].filter((m) => !/ad-slot--(banner|head)/.test(m[0]));
+    const stray = (main.match(/<ins class="adsbygoogle/g) ?? []).length - ads.length - banners.length - heads.length;
     if (stray) return `${stray} ad unit(s) outside an .ad-slot wrapper`;
     if (!ads.length) return null;
     if (/<meta name="robots" content="noindex/.test(h) || /\/(about|editorial-policy|corrections-policy|masthead)\/$/.test(u)) return "ads on a policy or noindex page";

@@ -12,6 +12,9 @@ export const NEWS_AD_UNITS = {
   5: "7542210911", // Fresh_News_5: end of page, above the footer
   6: "8981385284", // Fresh_News_Top: top of every page, under the breadcrumb
   7: "2999236762", // Fresh_News_Banner: fixed 320x100 / 728x90 banner above the story headline
+  // Square under the story headline (owner's decision, 2026-12-16). It reuses the Fresh_News_3 unit,
+  // which already serves a fixed 300x250; give it its own unit in AdSense to report it separately.
+  8: "3950625273",
 };
 export const ADS_ENABLED = process.env.NEWS_ADS !== "0";
 
