@@ -2778,7 +2778,7 @@
   },
   {
    "cat": "printer-stands-with-storage",
-   "status": "open",
+   "status": "live",
    "test": "wave-6",
    "want": 40,
    "min_price": 50,
@@ -2797,11 +2797,14 @@
     "parent_id": 365,
     "subtitle": "Printer stands compared by top size, weight capacity, shelves and wheels from each listing.",
     "meta_title": "Printer Stands with Storage"
-   }
+   },
+   "live": "2026-12-16",
+   "products": 28,
+   "cid": 399
   },
   {
    "cat": "key-cabinets-with-lock",
-   "status": "open",
+   "status": "live",
    "test": "wave-6",
    "want": 40,
    "min_price": 40,
@@ -2820,7 +2823,10 @@
     "parent_id": 365,
     "subtitle": "Key cabinets compared by key count, lock type, size and material from each listing.",
     "meta_title": "Key Cabinets with a Lock"
-   }
+   },
+   "live": "2026-12-16",
+   "products": 32,
+   "cid": 400
   },
   {
    "cat": "cash-boxes-with-lock",
