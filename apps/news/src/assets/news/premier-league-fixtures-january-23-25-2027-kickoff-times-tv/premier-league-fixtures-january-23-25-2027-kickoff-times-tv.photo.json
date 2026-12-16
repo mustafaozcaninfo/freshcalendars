@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:5f084775-6375-4919-8d57-ae2d380b57b0",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Old Trafford football ground - geograph.org.uk - 1770907",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=14593078",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/6/65/Old_Trafford_football_ground_-_geograph.org.uk_-_1770907.jpg",
+  "width": 2272,
+  "height": 1712,
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "thumb": "https://api.openverse.org/v1/images/5f084775-6375-4919-8d57-ae2d380b57b0/thumb/",
+  "author": "Bill Boaden",
+  "authorUrl": "https://www.geograph.org.uk/profile/42541",
+  "ok": true,
+  "slug": "premier-league-fixtures-january-23-25-2027-kickoff-times-tv",
+  "fetchedAt": "2026-12-16T11:45:35.923Z",
+  "original": "2272×1712",
+  "output": "2272×1278",
+  "cropped": true,
+  "credit": "Photo: Bill Boaden / wikimedia, cropped, edited",
+  "overlay": true
+}

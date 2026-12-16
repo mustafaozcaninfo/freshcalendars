@@ -52,7 +52,7 @@ internalLinks:
     label: "When is New Year's Eve?"
   - href: "/when-is/new-years-day/"
     label: "When is New Year's Day?"
-related: [new-years-countdown-2027-midnight-every-time-zone, edinburghs-christmas-2026-dates-big-wheel-hogmanay-torchlight, stonehaven-fireballs-2026-hogmanay-midnight-no-tickets]
+related: [christmas-day-tv-2026-uk-bbc-one-channel-4-times, new-years-countdown-2027-midnight-every-time-zone, edinburghs-christmas-2026-dates-big-wheel-hogmanay-torchlight]
 assets:
   overlay: true
   kicker: "UK New Year's Eve, Thu., Dec. 31"

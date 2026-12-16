@@ -1,0 +1,22 @@
+{
+  "ref": "openverse:58231e26-27b1-490d-98b6-7b4fb5ce25e9",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "London King's Cross Station - Platforms 0 to 8 and open ticket barriers",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=112712194",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/7/74/London_King%27s_Cross_Station_-_Platforms_0_to_8_and_open_ticket_barriers.jpg",
+  "width": 4608,
+  "height": 3456,
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "thumb": "https://api.openverse.org/v1/images/58231e26-27b1-490d-98b6-7b4fb5ce25e9/thumb/",
+  "author": "ell brown",
+  "ok": true,
+  "slug": "uk-rail-engineering-works-january-23-24-2027-kings-cross-grantham",
+  "fetchedAt": "2026-12-16T11:45:16.378Z",
+  "original": "4608×3456",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: ell brown / wikimedia, cropped, edited",
+  "overlay": true
+}

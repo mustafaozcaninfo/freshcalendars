@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:08b34e73-3df0-42ba-a6ca-af8e61a17b3a",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "BBC Broadcasting House, London (14742996463)",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=73346416",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/f/fd/BBC_Broadcasting_House%2C_London_%2814742996463%29.jpg",
+  "width": 3072,
+  "height": 4608,
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "thumb": "https://api.openverse.org/v1/images/08b34e73-3df0-42ba-a6ca-af8e61a17b3a/thumb/",
+  "author": "James Jordan",
+  "authorUrl": "https://www.flickr.com/people/108564184@N04",
+  "ok": true,
+  "slug": "christmas-day-tv-2026-uk-bbc-one-channel-4-times",
+  "fetchedAt": "2026-12-16T11:45:45.597Z",
+  "original": "3072×4608",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: James Jordan / wikimedia, cropped, edited",
+  "overlay": true
+}
