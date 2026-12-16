@@ -164,6 +164,11 @@ const fontPreload = [
   .ad-slot--banner{height:136px;min-height:136px;margin:0 auto;padding:.5rem 0;border-top:0;overflow:hidden}
   .ad-slot--banner ins.ad-banner{width:320px;height:100px}
   @media (min-width:768px){ .ad-slot--banner{height:126px;min-height:126px} .ad-slot--banner ins.ad-banner{width:728px;height:90px} }
+  /* Square under the story headline: a fixed-size unit centered in a box of fixed height, so the
+     lede below it never moves whether it fills or not. */
+  .ad-slot--head{height:286px;min-height:286px;margin:.9rem auto 1.1rem;padding:.4rem 0 .6rem;overflow:hidden}
+  .ad-slot--head ins.ad-head{width:300px;height:250px}
+  @media (min-width:768px){ .ad-slot--head{height:316px;min-height:316px} .ad-slot--head ins.ad-head{width:336px;height:280px} }
   /* House card in a reserved ad box (AdSlot.astro): fills the box until an ad arrives or when none
      comes; the ad sits above it and hides it once filled. Kept out of the tab order and the
      accessibility tree (the same printables are linked in the page). */

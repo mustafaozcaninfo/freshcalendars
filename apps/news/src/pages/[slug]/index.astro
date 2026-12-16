@@ -187,6 +187,7 @@ const puzzleDay = pzThis ? {
     ]} />
     <p class="kicker" data-cat={category.id}><a href={categoryPath(category.id)}>{category.data.name}</a></p>
     <h1 class={d.title.length > 80 ? "long" : undefined}>{d.title}</h1>
+    {showAds && <AdSlot unit={8} variant="head" />}
     <p class="news-lede">{d.description}</p>
     {puzzleJump.length > 0 && (
       <nav class="pz-jump" aria-label="Jump to">
