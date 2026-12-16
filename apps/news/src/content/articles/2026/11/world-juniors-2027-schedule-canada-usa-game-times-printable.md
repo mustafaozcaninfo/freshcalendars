@@ -3,7 +3,7 @@ title: "World Juniors 2027 Schedule: Canada, USA Times, Dec. 26-Jan. 5"
 description: "The World Juniors 2027 schedule starts Dec. 26, 2026, with Canada at 7 p.m. ET in Edmonton. Game times for Canada and the USA, plus a free printable."
 type: news
 publishedAt: "2026-10-31T19:44:00-04:00"
-updatedAt: "2026-12-10T16:49:00-05:00"
+updatedAt: "2026-12-16T13:25:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["world juniors 2027 schedule", "world junior hockey championship 2027 schedule", "canada world juniors schedule", "wjc 2027 edmonton red deer"]
@@ -44,6 +44,22 @@ downloads:
     png: "/news/downloads/world-juniors-2027/world-juniors-2027-full-schedule.png"
     pages: 1
 sources:
+  - title: "2026-27 National Junior Team"
+    url: "https://video.hockeycanada.ca/en-ca/team-canada/men/junior/2026-27"
+    publisher: "Hockey Canada"
+    date: "2026-12-16"
+  - title: "Road to World Juniors begins: Team Canada reveals 2027 IIHF World Junior Hockey Championship roster"
+    url: "https://www.tsn.ca/hockey-canada/article/road-to-world-juniors-begins-team-canada-reveals-2027-roster/"
+    publisher: "TSN"
+    date: "2026-12-07"
+  - title: "Hockey Canada reveals world junior hockey championship roster"
+    url: "https://www.cp24.com/news/sports/2026/12/07/hockey-canada-reveals-world-junior-hockey-championship-roster/"
+    publisher: "CP24"
+    date: "2026-12-07"
+  - title: "USA announces 29-player roster for 2027 World Junior camp"
+    url: "https://www.nhl.com/news/usa-announces-roster-for-2027-world-junior-camp"
+    publisher: "NHL.com"
+    date: "2026-12-14"
   - title: "2027 IIHF World Junior Championship Tickets"
     url: "https://video.hockeycanada.ca/en-ca/team-canada/men/junior/2026-27/tickets"
     publisher: "Hockey Canada"
@@ -191,11 +207,11 @@ All four round-robin games for Canada are at Rogers Place, at 7 p.m. ET, and the
 | Tue., Dec. 29 | Norway vs Canada | Edmonton | 7:00 p.m. | 5:00 p.m. |
 | Thu., Dec. 31 | Czechia vs Canada | Edmonton | 7:00 p.m. | 5:00 p.m. |
 
-The Canadian Press and The Sports Network (TSN) reported the Switzerland opener on Sept. 22, 2026. Hockey Canada lists Canada's National Junior Team Training Camp for Dec. 13-22, 2026 in Calgary, Alberta. The first practice is Sunday, Dec. 13 from 8 p.m. to 9 p.m. MT at WinSport Event Centre, Rink B, with practices there through Dec. 19, and the page says ice times are subject to change. The roster is not yet announced.
+The Canadian Press and The Sports Network (TSN) reported the Switzerland opener on Sept. 22, 2026. Hockey Canada lists Canada's National Junior Team Training Camp for Dec. 13-22, 2026 in Calgary, Alberta. The first practice is Sunday, Dec. 13 from 8 p.m. to 9 p.m. MT at WinSport Event Centre, Rink B, with practices there through Dec. 19, and the page says ice times are subject to change. Hockey Canada named its 22-player roster on Monday, Dec. 7, 2026, with head coach Misha Donskov, as TSN and CP24 reported that day.
 
 ## When does the United States play?
 
-The United States is in Group A and plays all four round-robin games in Red Deer, in the late slots.
+The United States is in Group A and plays all four round-robin games in Red Deer, in the late slots. NHL.com reported on Dec. 14, 2026 that USA Hockey invited 29 players (three goalies, 10 defensemen and 16 forwards) to a camp with head coach Adam Nightingale, held Tuesday through Thursday (Dec. 15-17) at USA Hockey Arena in Plymouth, Michigan. NHL.com says the official 25-player roster is expected to be announced by Dec. 24.
 
 | Date | Game | Place | ET | MT |
 |---|---|---|---|---|
@@ -206,7 +222,7 @@ The United States is in Group A and plays all four round-robin games in Red Deer
 
 ## World Juniors 2027 pre-tournament games
 
-Hockey Canada's pre-tournament schedule lists 12 games from Thursday, Dec. 17 to Wednesday, Dec. 23, 2026 in Alberta. It gives times in Alberta local time; the ET column is our conversion (ET is MT plus two hours). Canada plays Finland in Red Deer on Dec. 18, then Sweden in Red Deer on Dec. 20 and in Edmonton on Dec. 22. The United States plays Latvia on Dec. 21 and Czechia on Dec. 23. The USA Hockey camp and preliminary roster are not yet announced.
+Hockey Canada's pre-tournament schedule lists 12 games from Thursday, Dec. 17 to Wednesday, Dec. 23, 2026 in Alberta. It gives times in Alberta local time; the ET column is our conversion (ET is MT plus two hours). Canada plays Finland in Red Deer on Dec. 18, then Sweden in Red Deer on Dec. 20 and in Edmonton on Dec. 22. The United States plays Latvia on Dec. 21 and Czechia on Dec. 23.
 
 | Date | Game | Place | ET | MT |
 |---|---|---|---|---|
