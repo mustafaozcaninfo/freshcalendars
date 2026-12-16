@@ -96,7 +96,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [survivor-series-wargames-2026-date-start-time-houston-espn, royal-rumble-2027-date-february-6-state-farm-stadium-glendale, aew-worlds-end-2026-date-start-time-minneapolis]
+related: [survivor-series-wargames-2026-date-start-time-houston-espn, royal-rumble-2027-date-february-6-state-farm-stadium-glendale, wwe-events-january-2027-raw-smackdown-europe-tour-dates]
 assets:
   overlay: true
   kicker: "WWE in December · Dec. 4-30, 2026"
