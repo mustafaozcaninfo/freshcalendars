@@ -67,7 +67,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [uk-rail-engineering-works-january-23-24-2027-kings-cross-grantham, uk-rail-engineering-works-january-16-17-2027-rugby-stafford, uk-rail-engineering-works-january-1-3-2027-carlisle-edinburgh]
+related: [uk-rail-engineering-works-january-23-24-2027-kings-cross-grantham, uk-rail-engineering-works-january-16-17-2027-rugby-stafford, uk-rail-engineering-works-february-6-7-2027-redhill]
 downloads:
   - group: "UK Rail Engineering Works printables"
     title: "UK Rail Engineering Works, Jan. 30 to 31, 2027"
