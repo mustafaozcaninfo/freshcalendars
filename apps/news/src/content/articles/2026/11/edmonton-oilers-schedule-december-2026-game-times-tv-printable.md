@@ -92,7 +92,7 @@ internalLinks:
     label: "Printable weekly calendar"
   - href: "/when-is/ca-boxing-day/"
     label: "When is Boxing Day in Canada?"
-related: [edmonton-oilers-schedule-november-2026-game-times-tv-printable, minnesota-wild-schedule-december-2026-game-times-tv-printable, calgary-flames-schedule-december-2026-game-times-tv-printable]
+related: [edmonton-oilers-schedule-november-2026-game-times-tv-printable, minnesota-wild-schedule-december-2026-game-times-tv-printable, edmonton-oilers-schedule-january-2027-game-times-tv-printable]
 draft: false
 ---
 

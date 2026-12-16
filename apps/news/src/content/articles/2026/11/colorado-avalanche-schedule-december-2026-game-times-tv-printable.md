@@ -85,7 +85,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [nhl-winter-classic-2027-date-time-avalanche-mammoth-salt-lake-city, minnesota-wild-schedule-december-2026-game-times-tv-printable, winnipeg-jets-schedule-december-2026-game-times-tv-printable]
+related: [nhl-winter-classic-2027-date-time-avalanche-mammoth-salt-lake-city, minnesota-wild-schedule-december-2026-game-times-tv-printable, colorado-avalanche-schedule-january-2027-game-times-tv-printable]
 draft: false
 ---
 
