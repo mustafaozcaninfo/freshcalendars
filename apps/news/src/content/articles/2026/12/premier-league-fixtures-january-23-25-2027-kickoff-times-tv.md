@@ -1,6 +1,6 @@
 ---
 title: "Premier League Fixtures Jan. 23-25, 2027: Man Utd v Liverpool 11:30 ET"
-description: "Man Utd v Liverpool is Sun., Jan. 24 at 4:30 p.m. UK time, 11:30 a.m. ET. All 10 Premier League kickoffs in UK and ET time, UK channels and a free printable."
+description: "Man Utd v Liverpool is Sun., Jan. 24 at 4:30 p.m. UK time, 11:30 a.m. ET. All 10 kickoffs in UK time and ET, UK channels and a free printable."
 type: news
 publishedAt: "2026-12-16T06:42:00-05:00"
 updatedAt: "2026-12-16T06:42:00-05:00"

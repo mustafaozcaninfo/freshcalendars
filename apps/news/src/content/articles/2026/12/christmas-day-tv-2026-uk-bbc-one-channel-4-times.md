@@ -193,6 +193,23 @@ BBC One and BBC Two both list The King at 3:00pm, and Channel 4's Alternative Ch
 
 Times for Independent Television (ITV) channel ITV1 and for Channel 5 are not confirmed here. ITV's press centre and itv.com returned errors when checked on Dec. 16, 2026, and Channel 5's guide could not be read. Each broadcaster's own streaming guide, including My5 for Channel 5, is the place to check.
 
+## Christmas Day 2026 TV times for viewers in the U.S.
+
+UK time is five hours ahead of Eastern Time (ET) on Dec. 25, so the planner converts each start. Our conversion of the UK listings:
+
+| UK time | ET | Programme |
+|---|---|---|
+| 10:15 | 5:15 a.m. | Christmas Morning (BBC One) |
+| 14:55 | 9:55 a.m. | Channel 4's Alternative Christmas Message |
+| 15:00 | 10:00 a.m. | The King (BBC One) |
+| 17:20 | 12:20 p.m. | Strictly Come Dancing (BBC One) |
+| 18:40 | 1:40 p.m. | Michael McIntyre's The Wheel (BBC One) |
+| 19:40 | 2:40 p.m. | EastEnders Part 1 (BBC One), Mog's Bad Thing (Channel 4) |
+| 20:10 | 3:10 p.m. | Call the Midwife, Parkinson, The Great Christmas Bake Off |
+| 21:10 | 4:10 p.m. | Amandaland (BBC One), Morecambe and Wise (BBC Two) |
+| 21:25 | 4:25 p.m. | Gogglebox 2026 (Channel 4) |
+| 22:10 | 5:10 p.m. | EastEnders Part 2 (BBC One) |
+
 ## Print the Christmas Day TV 2026 viewing planner
 
 The free one-page sheet lists the main BBC One, BBC Two and Channel 4 starts in UK time and U.S. time zones, with a pick column. Pair it with our [December 2026 printable calendar](/december-calendars.html). For the day itself, see [when is Christmas](/when-is/christmas/). The next big night of UK television is [New Year's Eve](/news/new-years-eve-tv-2026-uk-hootenanny-bbc-london-fireworks-times/), and Boxing Day opening hours are in the [UK bank holidays guide](/news/uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28/).
