@@ -1,13 +1,7 @@
 {
- "generatedAt": "2026-12-15T09:15:11.063Z",
+ "generatedAt": "2026-12-16T04:21:09.706Z",
  "site": "https://freshcalendars.com/",
  "daily": [
-  {
-   "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
-   "Clicks": 2,
-   "Date": "/Date(1755216000000)/",
-   "Impressions": 8269
-  },
   {
    "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
    "Clicks": 0,
@@ -3809,14 +3803,6 @@
    "ctr": 0.02586206896551724
   },
   {
-   "key": "2027 calendar with weeks",
-   "clicks": 7,
-   "impressions": 114,
-   "posW": 376,
-   "position": 3.2982456140350878,
-   "ctr": 0.06140350877192982
-  },
-  {
    "key": "petsmart black friday sale 2026",
    "clicks": 4,
    "impressions": 114,
@@ -3977,6 +3963,14 @@
    "ctr": 0.022988505747126436
   },
   {
+   "key": "2027 calendar with weeks",
+   "clicks": 5,
+   "impressions": 85,
+   "posW": 289,
+   "position": 3.4,
+   "ctr": 0.058823529411764705
+  },
+  {
    "key": "calendar printable",
    "clicks": 3,
    "impressions": 84,
@@ -4039,6 +4033,14 @@
    "posW": 300,
    "position": 4,
    "ctr": 0.05333333333333334
+  },
+  {
+   "key": "2027 calendar week numbers",
+   "clicks": 6,
+   "impressions": 74,
+   "posW": 206,
+   "position": 2.7837837837837838,
+   "ctr": 0.08108108108108109
   },
   {
    "key": "college football thanksgiving day",
@@ -4193,19 +4195,19 @@
    "ctr": 0.03225806451612903
   },
   {
-   "key": "2027 calendar with weeks numbered",
-   "clicks": 6,
-   "impressions": 60,
-   "posW": 120,
-   "position": 2,
-   "ctr": 0.1
-  },
-  {
    "key": "mhsaa football finals schedule",
    "clicks": 6,
    "impressions": 60,
    "posW": 180,
    "position": 3,
+   "ctr": 0.1
+  },
+  {
+   "key": "2027 calendar with weeks numbered",
+   "clicks": 6,
+   "impressions": 60,
+   "posW": 120,
+   "position": 2,
    "ctr": 0.1
   },
   {
@@ -4399,14 +4401,6 @@
    "posW": 322,
    "position": 7,
    "ctr": 0.043478260869565216
-  },
-  {
-   "key": "2027 calendar week numbers",
-   "clicks": 4,
-   "impressions": 45,
-   "posW": 90,
-   "position": 2,
-   "ctr": 0.08888888888888889
   },
   {
    "key": "england v new zealand rugby kick off time",
@@ -4937,7 +4931,7 @@
    "ctr": 0.13333333333333333
   },
   {
-   "key": "operation shoebox 2026",
+   "key": "tube strike november 26 2026",
    "clicks": 2,
    "impressions": 14,
    "posW": 28,
@@ -4945,7 +4939,7 @@
    "ctr": 0.14285714285714285
   },
   {
-   "key": "tube strike november 26 2026",
+   "key": "operation shoebox 2026",
    "clicks": 2,
    "impressions": 14,
    "posW": 28,
@@ -5057,19 +5051,19 @@
    "ctr": 0.18181818181818182
   },
   {
-   "key": "connections december 7 2026",
-   "clicks": 2,
-   "impressions": 11,
-   "posW": 44,
-   "position": 4,
-   "ctr": 0.18181818181818182
-  },
-  {
    "key": "2027 calender with weeks",
    "clicks": 2,
    "impressions": 11,
    "posW": 11,
    "position": 1,
+   "ctr": 0.18181818181818182
+  },
+  {
+   "key": "connections december 7 2026",
+   "clicks": 2,
+   "impressions": 11,
+   "posW": 44,
+   "position": 4,
    "ctr": 0.18181818181818182
   },
   {
@@ -6723,7 +6717,7 @@
    "ctr": 0.08544303797468354
   },
   {
-   "key": "https://freshcalendars.com/when-is/new-years-eve",
+   "key": "https://freshcalendars.com/when-is/new-years-eve/",
    "clicks": 9,
    "impressions": 316,
    "posW": 1580,
@@ -7406,24 +7400,6 @@
  "crawl": [
   {
    "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
-   "AllOtherCodes": 347,
-   "BlockedByRobotsTxt": 0,
-   "Code2xx": 3372,
-   "Code301": 179,
-   "Code302": 58,
-   "Code4xx": 39,
-   "Code5xx": 2,
-   "ConnectionTimeout": 6,
-   "ContainsMalware": 0,
-   "CrawledPages": 7685,
-   "CrawlErrors": 50,
-   "Date": "/Date(1794614400000)/",
-   "DnsFailures": 0,
-   "InIndex": 3391,
-   "InLinks": 408
-  },
-  {
-   "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
    "AllOtherCodes": 328,
    "BlockedByRobotsTxt": 0,
    "Code2xx": 3614,
@@ -7943,6 +7919,24 @@
    "DnsFailures": 0,
    "InIndex": 10630,
    "InLinks": 1745
+  },
+  {
+   "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+   "AllOtherCodes": 1523,
+   "BlockedByRobotsTxt": 585,
+   "Code2xx": 12099,
+   "Code301": 649,
+   "Code302": 57,
+   "Code4xx": 52,
+   "Code5xx": 1,
+   "ConnectionTimeout": 0,
+   "ContainsMalware": 0,
+   "CrawledPages": 10647,
+   "CrawlErrors": 39,
+   "Date": "/Date(1797292800000)/",
+   "DnsFailures": 0,
+   "InIndex": 11217,
+   "InLinks": 2088
   }
  ],
  "failed": []
