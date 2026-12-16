@@ -2,7 +2,7 @@
 title: "Canadiens Schedule January 2027: 14 Games, French and English TV"
 description: "The Canadiens play 14 games in January 2027, seven at Centre Bell. Times in ET with French and English TV side by side, plus a free printable PDF."
 type: news
-publishedAt: "2026-12-16T16:38:00-05:00"
+publishedAt: "2026-12-16T16:48:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["canadiens schedule january 2027", "montreal canadiens january 2027 games", "horaire canadiens janvier 2027"]

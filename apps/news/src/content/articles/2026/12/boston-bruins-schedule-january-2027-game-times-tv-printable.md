@@ -2,7 +2,7 @@
 title: "Bruins Schedule January 2027: 15 Games, ABC on Jan. 16"
 description: "The Bruins play 15 games in January 2027, nine on the road. Every date, ET start time and TV channel in one table, plus a free printable PDF."
 type: news
-publishedAt: "2026-12-16T16:40:00-05:00"
+publishedAt: "2026-12-16T16:46:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["bruins schedule january 2027", "boston bruins january 2027 games", "boston bruins schedule january 2027"]

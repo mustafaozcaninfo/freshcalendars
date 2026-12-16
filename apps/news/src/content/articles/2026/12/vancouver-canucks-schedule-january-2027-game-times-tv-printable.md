@@ -2,7 +2,7 @@
 title: "Canucks Schedule January 2027: 14 Games, Nine on the Road"
 description: "The Canucks play 14 games in January 2027, nine on the road, opening Jan. 2 at Utah. Every game in PT and ET with Canadian and U.S. TV, plus a printable."
 type: news
-publishedAt: "2026-12-16T16:40:00-05:00"
+publishedAt: "2026-12-16T16:47:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["canucks schedule january 2027", "vancouver canucks january 2027 games", "vancouver canucks schedule january 2027"]
