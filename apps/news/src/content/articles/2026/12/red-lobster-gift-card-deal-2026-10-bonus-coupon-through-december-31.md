@@ -82,7 +82,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/february-calendars.html"
     label: "February 2027 printable calendar"
-related: [red-lobster-christmas-day-2026-open-hours, restaurant-gift-card-deals-2026-bonus-cards-cheesecake-factory-panera-red-robin, chilis-gift-card-deal-2026-10-bonus-card-through-december-31]
+related: [red-lobster-christmas-day-2026-open-hours, eddie-merlots-gift-card-deal-2026-25-bonus-per-100-online, restaurant-gift-card-deals-2026-bonus-cards-cheesecake-factory-panera-red-robin]
 downloads:
   - group: "Red Lobster Gift Card Deal 2026 printables"
     title: "Red Lobster Gift Card Deal 2026: Bonus Coupon Dates"
