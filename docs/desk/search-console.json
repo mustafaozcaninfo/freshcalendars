@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T09:14:02.760Z",
+ "generatedAt": "2026-12-17T15:49:03.582Z",
  "site": "sc-domain:freshcalendars.com",
  "windows": [
   {
@@ -135,7 +135,7 @@
  "gate": [
   {
    "rule": "At least 60% of /news/ URLs published 7 to 21 days ago are indexed",
-   "value": "91% (60 of 66 sampled)",
+   "value": "94% (60 of 64 sampled)",
    "pass": true
   },
   {
@@ -2461,50 +2461,38 @@
   ]
  },
  "indexed": {
-  "checked": 66,
+  "checked": 64,
   "sampled": 90,
   "indexed": 60,
   "notIndexed": [
    {
-    "url": "https://freshcalendars.com/news/nyt-letter-boxed-answer-hints-november-28-2026/",
+    "url": "https://freshcalendars.com/news/nyt-mini-crossword-answers-november-27-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
-    "age": 20
+    "age": 21
    },
    {
-    "url": "https://freshcalendars.com/news/contexto-answer-hints-november-29-2026-1533/",
-    "status": "not indexed",
-    "state": "Excluded by ‘noindex’ tag",
-    "age": 19
-   },
-   {
-    "url": "https://freshcalendars.com/news/wordle-hint-answer-today-november-30-2026-1990/",
+    "url": "https://freshcalendars.com/news/nyt-mini-crossword-answers-november-30-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 18
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-spelling-bee-hints-answers-december-2-2026/",
+    "url": "https://freshcalendars.com/news/nyt-strands-hints-answers-december-1-2026-1003/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
-    "age": 16
+    "age": 17
    },
    {
     "url": "https://freshcalendars.com/news/contexto-answer-hints-december-3-2026-1537/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 15
-   },
-   {
-    "url": "https://freshcalendars.com/news/nyt-pips-hints-answers-december-5-2026/",
-    "status": "not indexed",
-    "state": "Excluded by ‘noindex’ tag",
-    "age": 13
    }
   ],
   "states": {
-   "Submitted and indexed": 84,
-   "Excluded by ‘noindex’ tag": 6
+   "Submitted and indexed": 86,
+   "Excluded by ‘noindex’ tag": 4
   },
   "unknown": 0
  },
@@ -2513,8 +2501,8 @@
    "path": "https://shop.freshcalendars.com/sitemap.xml",
    "errors": 0,
    "warnings": 0,
-   "lastDownloaded": "2026-12-16T16:24:59.020Z",
-   "submitted": 9363
+   "lastDownloaded": "2026-12-17T12:53:30.293Z",
+   "submitted": 9354
   },
   {
    "path": "https://freshcalendars.com/sitemap.xml",
@@ -2527,36 +2515,18 @@
    "path": "https://freshcalendars.com/news/news-sitemap.xml",
    "errors": 0,
    "warnings": 0,
-   "lastDownloaded": "2026-12-16T15:22:34.019Z",
-   "submitted": 103
+   "lastDownloaded": "2026-12-17T12:52:05.476Z",
+   "submitted": 102
   },
   {
    "path": "https://freshcalendars.com/news/sitemap.xml",
    "errors": 0,
    "warnings": 0,
    "lastDownloaded": "2026-12-16T16:24:55.026Z",
-   "submitted": 1910
+   "submitted": 1943
   }
  ],
  "experiments": [
-  {
-   "slug": "peets-holiday-menu-2026-peppermint-bark-matcha-black-cherry-energy",
-   "changedAt": "2026-11-30",
-   "what": "image: hero alt names both new drinks and Peet's holiday menu 2026, caption opens on the two drinks; title unchanged",
-   "before": {
-    "clicks": 3,
-    "impressions": 406,
-    "ctr": 0.74,
-    "position": 8.3
-   },
-   "after": {
-    "clicks": 0,
-    "impressions": 52,
-    "ctr": 0,
-    "position": 8.2
-   },
-   "daysAfter": 14
-  },
   {
    "slug": "starbucks-holiday-menu-2026-red-cup-day-date",
    "changedAt": "2026-12-01",

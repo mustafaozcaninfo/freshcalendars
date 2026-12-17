@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T09:15:06.984Z",
+ "generatedAt": "2026-12-17T15:50:05.620Z",
  "site": "https://freshcalendars.com/",
  "daily": [
   {
@@ -3841,14 +3841,6 @@
    "ctr": 0.05504587155963303
   },
   {
-   "key": "nascar 2027 schedule printable",
-   "clicks": 6,
-   "impressions": 108,
-   "posW": 490,
-   "position": 4.537037037037037,
-   "ctr": 0.05555555555555555
-  },
-  {
    "key": "ny giants 2026 schedule printable",
    "clicks": 1,
    "impressions": 108,
@@ -4001,6 +3993,14 @@
    "ctr": 0.1
   },
   {
+   "key": "nascar 2027 schedule printable",
+   "clicks": 4,
+   "impressions": 79,
+   "posW": 316,
+   "position": 4,
+   "ctr": 0.05063291139240506
+  },
+  {
    "key": "what time does the grey cup start on sunday",
    "clicks": 3,
    "impressions": 77,
@@ -4095,6 +4095,14 @@
    "posW": 585,
    "position": 9,
    "ctr": 0.03076923076923077
+  },
+  {
+   "key": "2028 calendar printable free",
+   "clicks": 4,
+   "impressions": 65,
+   "posW": 469,
+   "position": 7.2153846153846155,
+   "ctr": 0.06153846153846154
   },
   {
    "key": "free printable calendar 2026 pdf",
@@ -4510,14 +4518,6 @@
    "impressions": 36,
    "posW": 108,
    "position": 3,
-   "ctr": 0.05555555555555555
-  },
-  {
-   "key": "2028 calendar printable free",
-   "clicks": 2,
-   "impressions": 36,
-   "posW": 324,
-   "position": 9,
    "ctr": 0.05555555555555555
   },
   {
@@ -5041,14 +5041,6 @@
    "ctr": 0.36363636363636365
   },
   {
-   "key": "nyt connections dec 3",
-   "clicks": 2,
-   "impressions": 11,
-   "posW": 88,
-   "position": 8,
-   "ctr": 0.18181818181818182
-  },
-  {
    "key": "when are the snap payments for december 2026 coming",
    "clicks": 2,
    "impressions": 11,
@@ -5057,11 +5049,11 @@
    "ctr": 0.18181818181818182
   },
   {
-   "key": "connections december 7 2026",
+   "key": "nyt connections dec 3",
    "clicks": 2,
    "impressions": 11,
-   "posW": 44,
-   "position": 4,
+   "posW": 88,
+   "position": 8,
    "ctr": 0.18181818181818182
   },
   {
@@ -5070,6 +5062,14 @@
    "impressions": 11,
    "posW": 11,
    "position": 1,
+   "ctr": 0.18181818181818182
+  },
+  {
+   "key": "connections december 7 2026",
+   "clicks": 2,
+   "impressions": 11,
+   "posW": 44,
+   "position": 4,
    "ctr": 0.18181818181818182
   },
   {
