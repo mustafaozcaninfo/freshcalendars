@@ -82,7 +82,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/when-is/new-years-day/"
     label: "When is New Year's Day?"
-related: [uk-trains-christmas-2026-no-trains-december-25-26-paddington-closed, uk-rail-engineering-works-january-9-10-2027-chester-holyhead, london-tube-strike-dates-november-december-2026-january-2027]
+related: [uk-trains-christmas-2026-no-trains-december-25-26-paddington-closed, uk-rail-engineering-works-january-4-8-2027-three-bridges-brighton, london-tube-strike-dates-november-december-2026-january-2027]
 downloads:
   - group: "UK Rail Engineering Works printables"
     title: "UK Rail Engineering Works, Jan. 1 to 3, 2027"
