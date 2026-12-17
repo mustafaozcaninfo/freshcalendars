@@ -110,7 +110,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [uk-rail-engineering-works-january-16-17-2027-rugby-stafford, uk-rail-engineering-works-january-30-31-2027-kings-cross-peterborough, uk-rail-engineering-works-february-13-14-2027-crewe-brighton]
+related: [uk-rail-engineering-works-january-16-17-2027-rugby-stafford, uk-rail-engineering-works-january-30-31-2027-kings-cross-peterborough, uk-rail-engineering-works-january-25-29-2027-manchester-airport]
 downloads:
   - group: "UK Rail Engineering Works printables"
     title: "UK Rail Engineering Works, Jan. 23 to 24, 2027"
