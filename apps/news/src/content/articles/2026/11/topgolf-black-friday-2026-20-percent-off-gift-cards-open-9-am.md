@@ -78,7 +78,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [restaurant-gift-card-deals-2026-bonus-cards-cheesecake-factory-panera-red-robin, when-does-black-friday-end-2026-sale-end-dates-by-store, restaurants-open-thanksgiving-2026-hours-by-chain]
+related: [restaurant-gift-card-deals-2026-bonus-cards-cheesecake-factory-panera-red-robin, when-does-black-friday-end-2026-sale-end-dates-by-store, topgolf-gift-card-deal-december-2026-free-hour-with-75-card]
 downloads:
   - group: "Topgolf Holiday Dates 2026 printables"
     title: "Topgolf Holiday Dates 2026: Black Friday, Thanksgiving, Christmas"
