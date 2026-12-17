@@ -3,7 +3,7 @@ title: "WWE Events December 2026: Perth Dec. 12, John Cena Classic Dec. 14"
 description: "World Wrestling Entertainment (WWE) lists Wrestlepalooza: Perth Sat., Dec. 12 at 7:30 p.m. local, and the John Cena Classic Dec. 14 at 8 p.m. ET on Netflix."
 type: news
 publishedAt: "2026-11-06T16:42:00-05:00"
-updatedAt: "2026-12-10T16:48:00-05:00"
+updatedAt: "2026-12-16T23:25:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["wwe december 2026 schedule", "wwe events december 2026", "wwe john cena classic date", "wrestlepalooza perth 2026 time"]
@@ -33,7 +33,7 @@ faq:
   - q: "How can you watch Worlds Collide: Doomsday and Guerra de Titanes?"
     a: "WWE's event pages for both shows list a date and a time but do not say where they stream, so this story does not name a broadcaster."
   - q: "Is there a WWE show on Dec. 25?"
-    a: "No show is listed for Dec. 25 on the WWE pages we checked. The Holiday Live Tour stop at Madison Square Garden is Saturday, Dec. 26."
+    a: "No show is listed for Dec. 25 on the WWE pages we checked. The Holiday Live Tour stop at Madison Square Garden is Saturday, Dec. 26, listed at 7:30 PM."
 sources:
   - title: "Wrestlepalooza 2026 | WWE"
     url: "https://www.wwe.com/shows/wrestlepalooza/2026"
@@ -91,6 +91,58 @@ sources:
     url: "https://www.wwe.com/shows/the-john-cena-classic"
     publisher: "WWE"
     date: "2026-12-01"
+  - title: "Holiday Live Tour Returns to The Garden, New York | WWE"
+    url: "https://www.wwe.com/event/holiday-live-tour"
+    publisher: "WWE"
+    date: "2026-12-17"
+  - title: "New Zealand Live Tour, Auckland | WWE"
+    url: "https://www.wwe.com/event/new-zealand-live-tour"
+    publisher: "WWE"
+    date: "2026-12-17"
+  - title: "Holiday Live Tour, Trenton | WWE"
+    url: "https://www.wwe.com/event/holiday-live-tour-9"
+    publisher: "WWE"
+    date: "2026-12-17"
+  - title: "Friday Night SmackDown, Hartford | WWE"
+    url: "https://www.wwe.com/event/friday-night-smackdown-93"
+    publisher: "WWE"
+    date: "2026-12-17"
+  - title: "Holiday Live Tour, Wilkes-Barre | WWE"
+    url: "https://www.wwe.com/event/holiday-live-tour-4"
+    publisher: "WWE"
+    date: "2026-12-17"
+  - title: "AAA Live Tour, Sacramento | WWE"
+    url: "https://www.wwe.com/event/aaa-live-tour-2"
+    publisher: "WWE"
+    date: "2026-12-17"
+  - title: "Holiday Live Tour, Syracuse | WWE"
+    url: "https://www.wwe.com/event/holiday-live-tour-0"
+    publisher: "WWE"
+    date: "2026-12-17"
+  - title: "Holiday Live Tour, Hampton | WWE"
+    url: "https://www.wwe.com/event/holiday-live-tour-5"
+    publisher: "WWE"
+    date: "2026-12-17"
+  - title: "AAA Live Tour, Fresno | WWE"
+    url: "https://www.wwe.com/event/aaa-live-tour-0"
+    publisher: "WWE"
+    date: "2026-12-17"
+  - title: "Holiday Live Tour, Detroit | WWE"
+    url: "https://www.wwe.com/event/holiday-live-tour-1"
+    publisher: "WWE"
+    date: "2026-12-17"
+  - title: "Holiday Live Tour, Nashville | WWE"
+    url: "https://www.wwe.com/event/holiday-live-tour-6"
+    publisher: "WWE"
+    date: "2026-12-17"
+  - title: "Holiday Live Tour, Pittsburgh | WWE"
+    url: "https://www.wwe.com/event/holiday-live-tour-2"
+    publisher: "WWE"
+    date: "2026-12-17"
+  - title: "Holiday Live Tour, Columbus | WWE"
+    url: "https://www.wwe.com/event/holiday-live-tour-7"
+    publisher: "WWE"
+    date: "2026-12-17"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -107,8 +159,8 @@ assets:
     slug: wwe-december-2026-watch-guide
     group: wwe-december-2026
     title: "WWE December 2026 Watch Guide: Dates, Venues and Times"
-    subtitle: "Confirmed WWE and AAA dates, Dec. 3 to Dec. 28, 2026"
-    note: "Source: WWE (wwe.com, corporate.wwe.com), checked Dec. 1, 2026. Start times only where WWE lists them; Wrestlepalooza: Perth shows WWE's U.S. stream time, the rest are converted by Fresh Calendars from the listed local time."
+    subtitle: "Confirmed WWE and AAA dates, Dec. 3 to Dec. 30, 2026"
+    note: "Source: WWE (wwe.com, corporate.wwe.com), checked Dec. 17, 2026. Start times only where WWE lists them; Wrestlepalooza: Perth shows WWE's U.S. stream time, the rest are converted by Fresh Calendars from the listed local time."
     description: "A WWE December 2026 watch guide with each confirmed date, venue and listed start time, converted to Eastern, Central, Mountain and Pacific Time."
     alt: "WWE December 2026 watch guide listing Wrestlepalooza: Perth, the John Cena Classic and other December dates with time zones"
     landscape: true
@@ -154,11 +206,19 @@ assets:
           title: "Worlds Collide: Doomsday, ESPN Wide World of Sports, Orlando, FL"
           src: 5
           quote: "Tuesday, December 15 | 7:30 PM"
-        - date: "2026-12-17"
-          time: TBA
-          title: "Auckland, Spark Arena"
-          src: 11
-          quote: "visit Auckland on Thursday, December 17"
+        - start: "2026-12-17T19:30+13:00"
+          tz: "Pacific/Auckland"
+          title: "New Zealand Live Tour, Spark Arena, Auckland"
+          src: 16
+          quote: "Thursday, December 17 | 7:30 PM"
+        - start: "2026-12-17T19:30-05:00"
+          title: "Holiday Live Tour, Cure Insurance Arena, Trenton, NJ"
+          src: 17
+          quote: "Thursday, December 17 | 7:30 PM"
+        - start: "2026-12-18T19:30-05:00"
+          title: "Friday Night SmackDown, PeoplesBank Arena, Hartford, CT"
+          src: 18
+          quote: "Friday, December 18 | 7:30 PM"
         - start: "2026-12-19T19:00-06:00"
           tz: "America/Mexico_City"
           title: "AAA Guerra de Titanes, Arena Guadalajara, Guadalajara"
@@ -168,17 +228,55 @@ assets:
           title: "Two Shows, One Night: Raw & SmackDown, Capital One Arena, Washington, DC"
           src: 7
           quote: "Monday, December 21 | 6:30 PM"
-        - date: "2026-12-26"
-          time: TBA
+        - start: "2026-12-26T19:30-05:00"
           title: "Holiday Live Tour, Madison Square Garden, New York City"
-          src: 9
-          quote: 'Saturday, Dec. 26 | New York City | Madison Square Garden'
+          src: 15
+          quote: "Saturday, December 26 | 7:30 PM"
+        - start: "2026-12-26T19:30-05:00"
+          title: "Holiday Live Tour, Mohegan Arena at Casey Plaza, Wilkes-Barre, PA"
+          src: 19
+          quote: "Saturday, December 26 | 7:30 PM"
+        - start: "2026-12-26T19:30-08:00"
+          tz: "America/Los_Angeles"
+          title: "AAA Live Tour, Sacramento Memorial Auditorium, Sacramento, CA"
+          src: 20
+          quote: "Saturday, December 26 | 7:30 PM"
+        - start: "2026-12-27T19:30-05:00"
+          title: "Holiday Live Tour, Oncenter War Memorial Arena, Syracuse, NY"
+          src: 21
+          quote: "Sunday, December 27 | 7:30 PM"
+        - start: "2026-12-27T19:30-05:00"
+          title: "Holiday Live Tour, Hampton Coliseum, Hampton, VA"
+          src: 22
+          quote: "Sunday, December 27 | 7:30 PM"
+        - start: "2026-12-27T19:30-08:00"
+          tz: "America/Los_Angeles"
+          title: "AAA Live Tour, Selland Arena, Fresno, CA"
+          src: 23
+          quote: "Sunday, December 27 | 7:30 PM"
         - start: "2026-12-28T18:30-05:00"
           title: "Two Shows, One Night: Raw & SmackDown, Benchmark International Arena, Tampa, FL"
           src: 8
           quote: "Monday, December 28 | 6:30 PM"
+        - start: "2026-12-29T19:30-05:00"
+          title: "Holiday Live Tour, Little Caesars Arena, Detroit, MI"
+          src: 24
+          quote: "Tuesday, December 29 | 7:30 PM"
+        - start: "2026-12-29T19:30-06:00"
+          tz: "America/Chicago"
+          title: "Holiday Live Tour, Bridgestone Arena, Nashville, TN"
+          src: 25
+          quote: "Tuesday, December 29 | 7:30 PM"
+        - start: "2026-12-30T19:30-05:00"
+          title: "Holiday Live Tour, PPG Paints Arena, Pittsburgh, PA"
+          src: 26
+          quote: "Wednesday, December 30 | 7:30 PM"
+        - start: "2026-12-30T19:30-05:00"
+          title: "Holiday Live Tour, Columbus Civic Center, Columbus, GA"
+          src: 27
+          quote: "Wednesday, December 30 | 7:30 PM"
       unconfirmed:
-        - { label: "Holiday Live Tour and Raw and SmackDown start times", why: "WWE lists dates and venues only" }
+        - { label: "Start times for the Dec. 3 to Dec. 11 shows", why: "WWE lists dates and venues only" }
 downloads:
   - group: "WWE December 2026 Watch Guide printables"
     title: "WWE December 2026 Watch Guide: Dates, Venues and Times"
@@ -187,7 +285,7 @@ downloads:
     alt: "WWE December 2026 watch guide listing Wrestlepalooza: Perth, the John Cena Classic and other December dates with time zones"
     pdf: "/news/downloads/wwe-december-2026/wwe-december-2026-watch-guide.pdf"
     png: "/news/downloads/wwe-december-2026/wwe-december-2026-watch-guide.png"
-    pages: 1
+    pages: 2
 draft: false
 ---
 
@@ -195,7 +293,7 @@ draft: false
 
 ## WWE December 2026 schedule: dates, venues and times
 
-WWE's event pages list local times without a time zone. The last column gives WWE's own U.S. stream times for the two shows where WWE's show pages state one, and our Eastern, Pacific Time (PT) and Greenwich Mean Time (GMT) conversion of the listed time for the rest; the Orlando, Washington and Tampa times are Eastern, and U.S. clocks are on standard time in December. The Rockford stop was at the Bank of Montreal (BMO) Center. The Dec. 3, 4, 7 and 9 shows have taken place.
+WWE's event pages list local times without a time zone. The last column gives WWE's own U.S. stream times for the two shows where WWE's show pages state one, and our Eastern, Pacific Time (PT) and Greenwich Mean Time (GMT) conversion of the listed time for the rest; the Orlando, Washington, Tampa and other eastern-city times are Eastern, the Sacramento and Fresno times are Pacific, the Nashville time is Central, and U.S. clocks are on standard time in December. The Rockford stop was at the Bank of Montreal (BMO) Center. The Dec. 3, 4, 7 and 9 shows have taken place.
 
 | Date | Event | Venue and city | Listed local time | ET / PT / GMT |
 |---|---|---|---|---|
@@ -208,13 +306,24 @@ WWE's event pages list local times without a time zone. The last column gives WW
 | Mon., Dec. 14 | John Cena Classic | ESPN Wide World of Sports, Orlando, FL | 7:30 PM | 8 p.m. ET / 5 p.m. PT on Netflix (WWE show page) |
 | Tue., Dec. 15 | Worlds Collide: Doomsday | ESPN Wide World of Sports, Orlando, FL | 7:30 PM | 7:30 p.m. ET / 4:30 p.m. PT / 12:30 a.m. GMT Wed., Dec. 16 |
 | Tue., Dec. 15 | Brisbane show | Brisbane Entertainment Centre | Not listed | Not listed |
-| Thu., Dec. 17 | Auckland show | Spark Arena, Auckland | Not listed | Not listed |
+| Thu., Dec. 17 | New Zealand Live Tour | Spark Arena, Auckland | 7:30 PM | 1:30 a.m. ET / 10:30 p.m. PT Wed., Dec. 16 / 6:30 a.m. GMT |
+| Thu., Dec. 17 | Holiday Live Tour | Cure Insurance Arena, Trenton, NJ | 7:30 PM | 7:30 p.m. ET / 4:30 p.m. PT / 12:30 a.m. GMT Fri., Dec. 18 |
+| Fri., Dec. 18 | Friday Night SmackDown | PeoplesBank Arena, Hartford, CT | 7:30 PM | 7:30 p.m. ET / 4:30 p.m. PT / 12:30 a.m. GMT Sat., Dec. 19 |
 | Sat., Dec. 19 | Guerra de Titanes (AAA) | Arena Guadalajara, Guadalajara, Jalisco | 7:00 PM | 8 p.m. ET / 5 p.m. PT / 1 a.m. GMT Sun., Dec. 20 |
 | Mon., Dec. 21 | Two Shows, One Night: Raw & SmackDown | Capital One Arena, Washington, DC | 6:30 PM | 6:30 p.m. ET / 3:30 p.m. PT / 11:30 p.m. GMT |
-| Sat., Dec. 26 | Holiday Live Tour | Madison Square Garden, New York City | Not confirmed | Not confirmed |
+| Sat., Dec. 26 | Holiday Live Tour | Madison Square Garden, New York City | 7:30 PM | 7:30 p.m. ET / 4:30 p.m. PT / 12:30 a.m. GMT Sun., Dec. 27 |
+| Sat., Dec. 26 | Holiday Live Tour | Mohegan Arena at Casey Plaza, Wilkes-Barre, PA | 7:30 PM | 7:30 p.m. ET / 4:30 p.m. PT / 12:30 a.m. GMT Sun., Dec. 27 |
+| Sat., Dec. 26 | AAA Live Tour | Sacramento Memorial Auditorium, Sacramento, CA | 7:30 PM | 10:30 p.m. ET / 7:30 p.m. PT / 3:30 a.m. GMT Sun., Dec. 27 |
+| Sun., Dec. 27 | Holiday Live Tour | Oncenter War Memorial Arena, Syracuse, NY | 7:30 PM | 7:30 p.m. ET / 4:30 p.m. PT / 12:30 a.m. GMT Mon., Dec. 28 |
+| Sun., Dec. 27 | Holiday Live Tour | Hampton Coliseum, Hampton, VA | 7:30 PM | 7:30 p.m. ET / 4:30 p.m. PT / 12:30 a.m. GMT Mon., Dec. 28 |
+| Sun., Dec. 27 | AAA Live Tour | Selland Arena, Fresno, CA | 7:30 PM | 10:30 p.m. ET / 7:30 p.m. PT / 3:30 a.m. GMT Mon., Dec. 28 |
 | Mon., Dec. 28 | Two Shows, One Night: Raw & SmackDown | Benchmark International Arena, Tampa, FL | 6:30 PM | 6:30 p.m. ET / 3:30 p.m. PT / 11:30 p.m. GMT |
+| Tue., Dec. 29 | Holiday Live Tour | Little Caesars Arena, Detroit, MI | 7:30 PM | 7:30 p.m. ET / 4:30 p.m. PT / 12:30 a.m. GMT Wed., Dec. 30 |
+| Tue., Dec. 29 | Holiday Live Tour | Bridgestone Arena, Nashville, TN | 7:30 PM | 8:30 p.m. ET / 5:30 p.m. PT / 1:30 a.m. GMT Wed., Dec. 30 |
+| Wed., Dec. 30 | Holiday Live Tour | PPG Paints Arena, Pittsburgh, PA | 7:30 PM | 7:30 p.m. ET / 4:30 p.m. PT / 12:30 a.m. GMT Thu., Dec. 31 |
+| Wed., Dec. 30 | Holiday Live Tour | Columbus Civic Center, Columbus, GA | 7:30 PM | 7:30 p.m. ET / 4:30 p.m. PT / 12:30 a.m. GMT Thu., Dec. 31 |
 
-Perth is on Australian Western Standard Time (UTC plus 8). The Perth event page's 7:30 PM and the show page's 7 a.m. ET are both WWE's figures, and each is shown as WWE gives it. Guadalajara does not observe daylight saving time, so its 7:00 PM listing is 8 p.m. ET by our conversion. The Rockford, Grand Rapids, Toledo, Perth, Melbourne, Brisbane and Auckland dates come from WWE's announcements of Sept. 8, Sept. 23, Aug. 26 and Oct. 11, 2026, which give dates and venues only.
+Perth is on Australian Western Standard Time (UTC plus 8). The Perth event page's 7:30 PM and the show page's 7 a.m. ET are both WWE's figures, and each is shown as WWE gives it. Auckland is on New Zealand daylight time (UTC plus 13) in December, so its 7:30 PM listing is 1:30 a.m. ET on Thursday, Dec. 17. Guadalajara does not observe daylight saving time, so its 7:00 PM listing is 8 p.m. ET by our conversion. The Rockford, Grand Rapids, Toledo, Perth, Melbourne and Brisbane dates come from WWE's announcements of Sept. 8, Sept. 23, Aug. 26 and Oct. 11, 2026, which give dates and venues only.
 
 ## When is Wrestlepalooza: Perth and what time does it start?
 
@@ -232,7 +341,7 @@ WWE lists Worlds Collide: Doomsday for "Tuesday, December 15 | 7:30 PM" at ESPN 
 
 ## Which WWE shows are later in December?
 
-Guerra de Titanes, from Lucha Libre AAA Worldwide (AAA), is listed for "Saturday, December 19 | 7:00 PM" at Arena Guadalajara. The two Raw and SmackDown double-header nights are Monday, Dec. 21, in Washington and Monday, Dec. 28, in Tampa, both at 6:30 PM. The Holiday Live Tour stops at Madison Square Garden on Saturday, Dec. 26; its Rockford stop at the BMO Center was on Thursday, Dec. 3, per WWE's Sept. 23 announcement, with no start times confirmed.
+Guerra de Titanes, from Lucha Libre AAA Worldwide (AAA), is listed for "Saturday, December 19 | 7:00 PM" at Arena Guadalajara. The two Raw and SmackDown double-header nights are Monday, Dec. 21, in Washington and Monday, Dec. 28, in Tampa, both at 6:30 PM. The Holiday Live Tour stops at Madison Square Garden on Saturday, Dec. 26, listed at "Saturday, December 26 | 7:30 PM" on WWE's event page, and WWE lists further tour and AAA Live Tour stops on Dec. 26, 27, 29 and 30, all at 7:30 PM local; the table has each venue. Its Rockford stop at the BMO Center was on Thursday, Dec. 3, per WWE's Sept. 23 announcement, with no start time confirmed.
 
 ## Not announced
 

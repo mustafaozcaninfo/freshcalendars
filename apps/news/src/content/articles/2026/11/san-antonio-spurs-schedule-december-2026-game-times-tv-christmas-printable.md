@@ -108,7 +108,7 @@ internalLinks:
     label: "printable weekly calendar"
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
-related: [san-antonio-spurs-schedule-november-2026-game-times-tv-nba-cup-printable, knicks-schedule-december-2026-game-times-tv-christmas-printable, christmas-day-2026-games-nba-nfl-schedule-times-tv]
+related: [san-antonio-spurs-schedule-november-2026-game-times-tv-nba-cup-printable, san-antonio-spurs-schedule-january-2027-game-times-tv-printable, christmas-day-2026-games-nba-nfl-schedule-times-tv]
 draft: false
 ---
 
