@@ -1,6 +1,6 @@
 ---
 title: "Taco Bell New Menu December 2026: Horchata Freeze Arrives Dec. 10"
-description: "Taco Bell's Horchata Freeze, permanent Nacho Fries, Birria Dipping Quesadilla and Butter Chicken Chalupa all started Dec. 10, 2026. Dates, prices, printable."
+description: "Taco Bell's Horchata Freeze, permanent Nacho Fries, Birria Dipping Quesadilla and Butter Chicken Chalupa started Dec. 10, 2026. Dates, prices, printable."
 type: news
 publishedAt: "2026-12-02T14:42:00-05:00"
 updatedAt: "2026-12-17T01:20:00-05:00"
