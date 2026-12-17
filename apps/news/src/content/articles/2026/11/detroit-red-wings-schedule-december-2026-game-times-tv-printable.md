@@ -91,7 +91,7 @@ internalLinks:
     label: "Printable weekly calendar"
   - href: "/when-is/christmas-day/"
     label: "When is Christmas Day?"
-related: [boston-bruins-schedule-december-2026-game-times-tv-printable, rangers-schedule-december-2026-game-times-tv-printable, toronto-maple-leafs-schedule-december-2026-game-times-tv-printable]
+related: [boston-bruins-schedule-december-2026-game-times-tv-printable, detroit-red-wings-schedule-january-2027-game-times-tv-printable, toronto-maple-leafs-schedule-december-2026-game-times-tv-printable]
 draft: false
 ---
 

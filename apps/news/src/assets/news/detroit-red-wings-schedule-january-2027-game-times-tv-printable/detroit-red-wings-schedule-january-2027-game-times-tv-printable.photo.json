@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:18723da6-3d07-490f-8c39-d81e5a9ee0b1",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Little Caesar Arena Detroit",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=69882786",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Little_Caesar_Arena_Detroit.jpg",
+  "width": 3264,
+  "height": 2448,
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "thumb": "https://api.openverse.org/v1/images/18723da6-3d07-490f-8c39-d81e5a9ee0b1/thumb/",
+  "author": "Ed from Queens, USA",
+  "authorUrl": "https://www.flickr.com/people/19195351@N00",
+  "ok": true,
+  "slug": "detroit-red-wings-schedule-january-2027-game-times-tv-printable",
+  "fetchedAt": "2026-12-17T15:40:30.082Z",
+  "original": "3264×2448",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: Ed from Queens, USA / wikimedia, cropped, edited",
+  "overlay": true
+}
