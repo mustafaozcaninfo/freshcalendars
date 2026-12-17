@@ -80,7 +80,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [firebirds-gift-card-deal-2026-20-bonus-holiday-feast-december-23-24, outback-gift-card-deal-december-2026-two-10-bonus-cards-by-december-27, restaurant-gift-card-deals-2026-bonus-cards-cheesecake-factory-panera-red-robin]
+related: [firebirds-gift-card-deal-2026-20-bonus-holiday-feast-december-23-24, outback-gift-card-deal-december-2026-two-10-bonus-cards-by-december-27, saltgrass-gift-card-deal-2026-two-10-reward-cards-per-50]
 downloads:
   - group: "Perry's Steakhouse Gift Card Deal 2026 printables"
     title: "Perry's Steakhouse Gift Card Deal 2026: Holiday Dates"
