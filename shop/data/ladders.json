@@ -1,0 +1,265 @@
+{
+ "note": "Query ladders of the pilot (ROUTINES.md, \"The query ladder pilot\"). Counts are in-stock products by the Creators API read of 2026-12-17; no listing text is stored here. page: the URL that answers the rung, or null when it is a gap (then guide-queue.json has the row).",
+ "read": "2026-12-17",
+ "baseline": {
+  "window": "2026-12-10 to 2026-12-16",
+  "source": "analytics/clicks by product, Clarity daily exports"
+ },
+ "categories": {
+  "15-inch-digital-calendars-no-subscription": {
+   "live": 45,
+   "in_stock": 40,
+   "dead": 4,
+   "dated_later": 1,
+   "clicks_7d": 43,
+   "near_copies": 5,
+   "price_quartiles": [
+    109.99,
+    148.19,
+    169.99,
+    189.99,
+    299.99
+   ],
+   "rungs": [
+    {
+     "depth": 1,
+     "query": "digital wall calendar",
+     "page": "/categories/digital-wall-calendars"
+    },
+    {
+     "depth": 2,
+     "query": "15 inch digital calendar",
+     "page": "/categories/15-inch-digital-calendars"
+    },
+    {
+     "depth": 3,
+     "query": "15 inch digital calendar no subscription",
+     "page": "/categories/15-inch-digital-calendars-no-subscription"
+    },
+    {
+     "depth": 3,
+     "query": "15 inch digital calendar under 100",
+     "page": "/articles/15-inch-digital-calendars-under-100"
+    },
+    {
+     "depth": 3,
+     "query": "15 inch digital calendar under 150",
+     "page": null,
+     "supply": 15
+    },
+    {
+     "depth": 3,
+     "query": "15 inch digital calendar wall mount",
+     "page": null,
+     "supply": 24
+    },
+    {
+     "depth": 3,
+     "query": "15 inch digital calendar with chore chart",
+     "page": "/categories/15-inch-digital-calendars-with-chore-charts",
+     "guide": null,
+     "supply": 38
+    },
+    {
+     "depth": 3,
+     "query": "magnetic digital calendar for the fridge",
+     "page": null,
+     "supply": 1,
+     "note": "one product, 15 clicks in 7 days: scan supply before writing"
+    },
+    {
+     "depth": 5,
+     "query": "skylight calendar 15 alternatives under 150",
+     "page": null
+    }
+   ]
+  },
+  "21-inch-digital-calendars": {
+   "live": 30,
+   "in_stock": 26,
+   "dead": 2,
+   "dated_later": 2,
+   "clicks_7d": 19,
+   "near_copies": 3,
+   "price_quartiles": [
+    197.99,
+    199.99,
+    219.99,
+    229.99,
+    349.99
+   ],
+   "rungs": [
+    {
+     "depth": 2,
+     "query": "21 inch digital calendar",
+     "page": "/categories/21-inch-digital-calendars"
+    },
+    {
+     "depth": 3,
+     "query": "21 inch digital calendar no subscription",
+     "page": "/categories/21-inch-digital-calendars-no-subscription"
+    },
+    {
+     "depth": 3,
+     "query": "21 inch digital calendar under 200",
+     "page": "/articles/21-inch-digital-calendars-under-200",
+     "supply": 7
+    },
+    {
+     "depth": 3,
+     "query": "21 inch digital calendar under 250",
+     "page": null,
+     "supply": 23
+    },
+    {
+     "depth": 5,
+     "query": "dragon touch digital calendar alternatives",
+     "page": "/articles/dragon-touch-digital-calendar-alternatives"
+    },
+    {
+     "depth": 5,
+     "query": "echo show 21 alternatives family calendar",
+     "page": null,
+     "note": "the listing with the best sales rank in the category"
+    }
+   ]
+  },
+  "appointment-books-15-minute-slots": {
+   "live": 54,
+   "in_stock": 50,
+   "dead": 1,
+   "dated_later": 3,
+   "clicks_7d": 30,
+   "near_copies": 13,
+   "price_quartiles": [
+    8.49,
+    11.24,
+    16.99,
+    21.95,
+    34.99
+   ],
+   "rungs": [
+    {
+     "depth": 1,
+     "query": "appointment book 2027",
+     "page": "/categories/appointment-books-15-minute-slots"
+    },
+    {
+     "depth": 2,
+     "query": "appointment book 15 minute slots",
+     "page": "/articles/appointment-books-15-minute-slots"
+    },
+    {
+     "depth": 3,
+     "query": "appointment book 8.5 x 11",
+     "page": "/articles/appointment-books-8-5-x-11",
+     "supply": 23
+    },
+    {
+     "depth": 3,
+     "query": "appointment book under 15",
+     "page": "/articles/appointment-books-under-15",
+     "supply": 20
+    },
+    {
+     "depth": 3,
+     "query": "salon appointment book",
+     "page": "/articles/salon-appointment-books",
+     "supply": 39
+    },
+    {
+     "depth": 3,
+     "query": "undated appointment book 15 minute",
+     "page": null,
+     "supply": 13
+    },
+    {
+     "depth": 3,
+     "query": "leather appointment book 15 minute",
+     "page": null,
+     "supply": 17
+    },
+    {
+     "depth": 3,
+     "query": "4 column appointment book",
+     "page": null,
+     "supply": 4,
+     "note": "thin in this category: scan before writing"
+    },
+    {
+     "depth": 5,
+     "query": "at-a-glance appointment book alternatives",
+     "page": null
+    },
+    {
+     "depth": 5,
+     "query": "bezend planner alternatives",
+     "page": null
+    }
+   ]
+  },
+  "one-page-per-day-planners": {
+   "live": 29,
+   "in_stock": 27,
+   "dead": 2,
+   "dated_later": 0,
+   "clicks_7d": 19,
+   "near_copies": 5,
+   "price_quartiles": [
+    11.99,
+    16.99,
+    19.99,
+    25.99,
+    66.95
+   ],
+   "rungs": [
+    {
+     "depth": 1,
+     "query": "daily planner 2027",
+     "page": "/articles/best-daily-planners"
+    },
+    {
+     "depth": 2,
+     "query": "one page per day planner 2027",
+     "page": "/categories/one-page-per-day-planners",
+     "guide": null,
+     "supply": 25
+    },
+    {
+     "depth": 3,
+     "query": "a5 daily planner one page per day",
+     "page": null,
+     "supply": 10
+    },
+    {
+     "depth": 3,
+     "query": "one page per day planner under 20",
+     "page": null,
+     "supply": 14
+    },
+    {
+     "depth": 3,
+     "query": "hardcover daily planner one page per day",
+     "page": null,
+     "supply": 10
+    },
+    {
+     "depth": 3,
+     "query": "hourly one page per day planner",
+     "page": null,
+     "supply": 11
+    },
+    {
+     "depth": 5,
+     "query": "moleskine daily planner alternatives",
+     "page": "/articles/moleskine-daily-planner-alternatives"
+    },
+    {
+     "depth": 5,
+     "query": "at-a-glance daily planner alternatives",
+     "page": null
+    }
+   ]
+  }
+ }
+}

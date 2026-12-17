@@ -3,6 +3,137 @@
  "read_on": "2026-12-28",
  "queue": [
   {
+   "slug": "15-inch-digital-calendars-under-150",
+   "type": "price",
+   "query": "15 inch digital calendar under 150",
+   "lane": "pilot",
+   "supply": 15,
+   "done": false
+  },
+  {
+   "slug": "one-page-per-day-planners-2027",
+   "type": "best",
+   "query": "one page per day planner 2027",
+   "lane": "pilot",
+   "supply": 25,
+   "done": false
+  },
+  {
+   "slug": "appointment-books-15-minute-undated",
+   "type": "best",
+   "query": "undated appointment book 15 minute",
+   "lane": "pilot",
+   "supply": 13,
+   "done": false
+  },
+  {
+   "slug": "21-inch-digital-calendars-under-250",
+   "type": "price",
+   "query": "21 inch digital calendar under 250",
+   "lane": "pilot",
+   "supply": 23,
+   "done": false
+  },
+  {
+   "slug": "magnetic-digital-calendars-for-the-fridge",
+   "type": "best",
+   "query": "magnetic digital calendar for fridge",
+   "lane": "pilot",
+   "done": false
+  },
+  {
+   "slug": "skylight-calendar-15-alternatives-under-150",
+   "type": "alternatives",
+   "query": "skylight calendar alternatives under 150",
+   "lane": "pilot",
+   "done": false
+  },
+  {
+   "slug": "15-inch-digital-calendars-with-chore-chart",
+   "type": "best",
+   "query": "15 inch digital calendar with chore chart",
+   "lane": "pilot",
+   "done": false
+  },
+  {
+   "slug": "appointment-books-4-column",
+   "type": "best",
+   "query": "4 column appointment book 2027",
+   "lane": "pilot",
+   "done": false
+  },
+  {
+   "slug": "bezend-planner-alternatives",
+   "type": "alternatives",
+   "query": "bezend planner alternatives",
+   "lane": "pilot",
+   "done": false
+  },
+  {
+   "slug": "wall-mounted-15-inch-digital-calendars",
+   "type": "best",
+   "query": "15 inch digital calendar wall mount",
+   "lane": "pilot",
+   "supply": 24,
+   "done": false
+  },
+  {
+   "slug": "one-page-per-day-planners-under-20",
+   "type": "price",
+   "query": "one page per day planner under 20",
+   "lane": "pilot",
+   "supply": 14,
+   "done": false
+  },
+  {
+   "slug": "at-a-glance-appointment-book-alternatives",
+   "type": "alternatives",
+   "query": "at-a-glance appointment book alternatives",
+   "lane": "pilot",
+   "supply": 50,
+   "done": false
+  },
+  {
+   "slug": "a5-one-page-per-day-planners",
+   "type": "best",
+   "query": "a5 daily planner one page per day 2027",
+   "lane": "pilot",
+   "supply": 10,
+   "done": false
+  },
+  {
+   "slug": "echo-show-21-alternatives-for-a-family-calendar",
+   "type": "alternatives",
+   "query": "echo show 21 alternatives family calendar",
+   "lane": "pilot",
+   "supply": 26,
+   "done": false
+  },
+  {
+   "slug": "leather-cover-appointment-books-15-minute",
+   "type": "best",
+   "query": "leather appointment book 15 minute",
+   "lane": "pilot",
+   "supply": 17,
+   "done": false
+  },
+  {
+   "slug": "at-a-glance-daily-planner-alternatives",
+   "type": "alternatives",
+   "query": "at-a-glance daily planner alternatives",
+   "lane": "pilot",
+   "supply": 27,
+   "done": false
+  },
+  {
+   "slug": "hardcover-one-page-per-day-planners",
+   "type": "best",
+   "query": "hardcover daily planner one page per day",
+   "lane": "pilot",
+   "supply": 10,
+   "done": false
+  },
+  {
    "slug": "21-inch-digital-calendars-no-subscription",
    "type": "best",
    "query": "21 inch digital calendar no subscription",
@@ -150,23 +281,9 @@
    "done": false
   },
   {
-   "slug": "magnetic-digital-calendars-for-the-fridge",
-   "type": "best",
-   "query": "magnetic digital calendar for fridge",
-   "lane": "digital",
-   "done": false
-  },
-  {
    "slug": "digital-calendars-with-rolling-stand",
    "type": "best",
    "query": "digital calendar with stand",
-   "lane": "digital",
-   "done": false
-  },
-  {
-   "slug": "skylight-calendar-15-alternatives-under-150",
-   "type": "alternatives",
-   "query": "skylight calendar alternatives under 150",
    "lane": "digital",
    "done": false
   },
@@ -203,14 +320,8 @@
    "type": "price",
    "query": "21 inch digital calendar under 150",
    "lane": "digital",
-   "done": false
-  },
-  {
-   "slug": "15-inch-digital-calendars-with-chore-chart",
-   "type": "best",
-   "query": "15 inch digital calendar with chore chart",
-   "lane": "digital",
-   "done": false
+   "done": "thin",
+   "note": "Creators API, Dec. 17: the cheapest in-stock 21.5 in screen is $197.99"
   },
   {
    "slug": "page-a-day-calendars-trivia-and-facts",
@@ -269,23 +380,9 @@
    "done": false
   },
   {
-   "slug": "appointment-books-4-column",
-   "type": "best",
-   "query": "4 column appointment book 2027",
-   "lane": "selling",
-   "done": false
-  },
-  {
    "slug": "undated-daily-planners-8-5-x-11",
    "type": "best",
    "query": "undated daily planner 8.5 x 11",
-   "lane": "selling",
-   "done": false
-  },
-  {
-   "slug": "bezend-planner-alternatives",
-   "type": "alternatives",
-   "query": "bezend planner alternatives",
    "lane": "selling",
    "done": false
   },
@@ -317,5 +414,19 @@
    "lane": "selling",
    "done": false
   }
- ]
+ ],
+ "pilot": {
+  "opened": "2026-12-17",
+  "read_on": [
+   "2026-12-24",
+   "2026-12-31"
+  ],
+  "categories": [
+   "15-inch-digital-calendars-no-subscription",
+   "21-inch-digital-calendars",
+   "appointment-books-15-minute-slots",
+   "one-page-per-day-planners"
+  ],
+  "rule": "ROUTINES.md, \"The query ladder pilot\""
+ }
 }
