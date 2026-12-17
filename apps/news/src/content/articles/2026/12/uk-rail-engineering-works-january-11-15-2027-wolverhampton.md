@@ -91,7 +91,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [uk-rail-engineering-works-january-9-10-2027-chester-holyhead, uk-rail-engineering-works-january-16-17-2027-rugby-stafford, uk-rail-engineering-works-january-1-3-2027-carlisle-edinburgh]
+related: [uk-rail-engineering-works-january-4-8-2027-three-bridges-brighton, uk-rail-engineering-works-january-9-10-2027-chester-holyhead, uk-rail-engineering-works-january-16-17-2027-rugby-stafford]
 downloads:
   - group: "UK Rail Engineering Works printables"
     title: "UK Rail Engineering Works, Jan. 11 to 15, 2027"
