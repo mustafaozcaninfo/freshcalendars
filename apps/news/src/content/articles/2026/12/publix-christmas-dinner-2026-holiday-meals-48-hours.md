@@ -3,7 +3,7 @@ title: "Publix Christmas Dinner 2026: Order 48 Hours Ahead, Meals Feed 3 to 15"
 description: "Publix says to order holiday dinners at least 48 hours ahead. For Dec. 24 pickup, order by Dec. 22. Every dinner by servings, order-by days, printable."
 type: news
 publishedAt: "2026-12-02T14:50:00-05:00"
-updatedAt: "2026-12-02T14:50:00-05:00"
+updatedAt: "2026-12-17T05:25:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["publix christmas dinner 2026", "publix holiday dinner order", "publix christmas dinner order deadline", "publix ham dinner feeds 8"]
@@ -19,7 +19,7 @@ assets:
     group: publix-christmas-dinner-2026
     title: "Publix Christmas Dinner 2026: Dinners and Order-By Days"
     subtitle: "Heat-and-serve dinners by servings and the last order day for each pickup day"
-    note: "Source: Publix Super Markets, Holiday Meals page, read Dec. 2, 2026. Order-by days are computed from the 48-hour rule at the same time of day as pickup. Prices vary by store."
+    note: "Source: Publix Super Markets, Holiday Meals page, read Dec. 2, 2026, and StoreHours page, read Dec. 17, 2026. Order-by days are computed from the 48-hour rule at the same time of day as pickup. Prices vary by store."
     description: "One page with every Publix heat-and-serve holiday dinner and how many it feeds, plus the order-by day for pickup on Dec. 21 to 24, 2026."
     alt: "Printable table of Publix heat-and-serve holiday dinners with servings and order-by days for Dec. 21 to 24, 2026"
     data:
@@ -57,10 +57,12 @@ assets:
         - cells: { item: "Pickup Thu., Dec. 24", detail: "Order by Tue., Dec. 22" }
           src: 1
           quote: "Order at least 48 hours in advance."
+        - cells: { item: "Christmas Eve, Thu., Dec. 24", detail: "Stores close 7 p.m." }
+          src: 4
+          quote: "All stores will close at 7 p.m. on Christmas Eve and will be closed on Christmas Day, December 25."
       note: "Write your store's pickup time here: ______"
       unconfirmed:
-        - { label: "Publix's own last order date for Christmas", why: "Not on the Holiday Meals page as of Dec. 2, 2026" }
-        - { label: "Christmas Eve closing time", why: "Posted in stores, not on the Publix pages read" }
+        - { label: "Publix's own last order date for Christmas", why: "Not on the Holiday Meals page as of Dec. 17, 2026" }
 hero:
   src: ../../../../assets/news/publix-christmas-dinner-2026-holiday-meals-48-hours/publix-christmas-dinner-2026-holiday-meals-48-hours.webp
   alt: "Prepared-foods case at a Publix supermarket in Miami, a file photo for Publix Christmas dinner 2026"
@@ -74,7 +76,7 @@ hero:
 summary:
   - "Publix Super Markets says holiday dinners need at least 48 hours of advance notice and are ready two days after the order at the earliest."
   - "Publix lists heat-and-serve ham and turkey dinners that feed 3 to 15 people; its page says its holiday dinners feed 2 to 18."
-  - "Publix has not announced a last order date for Christmas. Computed from the 48-hour rule, the last order for Thursday, Dec. 24 pickup is Tuesday, Dec. 22."
+  - "Publix has not announced a last order date for Christmas, and stores close at 7 p.m. on Christmas Eve. Computed from the 48-hour rule, the last order for Thursday, Dec. 24 pickup is Tuesday, Dec. 22."
   - "Publix's Holiday Meals page shows no prices; one Louisville newsroom listed local prices on Dec. 2, 2026."
 faq:
   - q: "Can I order a Publix holiday dinner the day before?"
@@ -84,7 +86,7 @@ faq:
   - q: "How many stores does Publix have?"
     a: "Per Publix's facts and figures page, 1,455 stores in eight states: Alabama 97, Florida 899, Georgia 221, Kentucky 11, North Carolina 66, South Carolina 75, Tennessee 62 and Virginia 24."
   - q: "Are Publix stores open on Christmas Day?"
-    a: "No. Publix says its stores are closed on Christmas, as covered in our Publix holiday hours story. Christmas Day 2026 is Friday, Dec. 25."
+    a: "No. Publix's StoreHours page, read Dec. 17, 2026, says all stores close at 7 p.m. on Christmas Eve, Thu., Dec. 24, and are closed on Christmas Day, Friday, Dec. 25. Our Publix holiday hours story has more."
 sources:
   - title: "Holiday Meals | Publix Super Markets"
     url: "https://www.publix.com/mc/holiday-dinners-from-publix/holiday-meals-from-publix"
@@ -100,7 +102,7 @@ sources:
   - title: "Store hours | Publix Super Markets"
     url: "https://www.publix.com/StoreHours"
     publisher: "Publix Super Markets"
-    date: "2026-11-22"
+    date: "2026-12-17"
   - title: "13 restaurants, grocery stores to order Christmas dinner to go in Louisville"
     url: "https://www.yahoo.com/lifestyle/articles/13-restaurants-grocery-stores-order-100256368.html"
     publisher: "Louisville Courier Journal (via Yahoo)"
@@ -158,7 +160,7 @@ Publix has not posted a last order date for Christmas. The Holiday Meals page sa
 | Wed., Dec. 23 | Mon., Dec. 21 |
 | Thu., Dec. 24 | Tue., Dec. 22 |
 
-Christmas Day, Friday, Dec. 25, is not in the table. Publix says in its Q&A, covered in [our Publix holiday hours story](/news/is-publix-open-thanksgiving-2026-christmas-eve-hours/), that its stores are closed on Christmas and close early on Christmas Eve, with the times posted in stores. Publix's [StoreHours page](https://www.publix.com/StoreHours), last updated Nov. 22, 2026, lists no holiday hours, so the Christmas Eve closing time is not announced. A Dec. 24 pickup is therefore a pickup before an early close; ask your Deli for the time. The [Christmas 2026 date page](/when-is/christmas/) has the calendar.
+Christmas Day, Friday, Dec. 25, is not in the table. Publix's [StoreHours page](https://www.publix.com/StoreHours), read Dec. 17, 2026, carries a Holiday Store Hours notice: "All stores will close at 7 p.m. on Christmas Eve and will be closed on Christmas Day, December 25." Christmas Eve is Thursday, Dec. 24, so a Dec. 24 pickup has to happen before the 7 p.m. close. Our [Publix holiday hours story](/news/is-publix-open-thanksgiving-2026-christmas-eve-hours/) has more on store hours. Publix has posted no New Year's Eve or New Year's Day hours. The [Christmas 2026 date page](/when-is/christmas/) has the calendar.
 
 ## How much does a Publix holiday dinner cost?
 
@@ -188,4 +190,4 @@ The free one-page sheet lists every dinner above with how many it feeds, the ord
 
 ## What Publix has not announced
 
-Not yet announced as of Dec. 2, 2026: a last order date for Christmas, prices on the Holiday Meals page and the Christmas Eve closing time.
+Not yet announced as of Dec. 17, 2026: a last order date for Christmas and prices on the Holiday Meals page. Publix stores close at 7 p.m. on Christmas Eve, Thu., Dec. 24, and are closed on Christmas Day, per the StoreHours page.
