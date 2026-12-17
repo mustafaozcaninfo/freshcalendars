@@ -124,7 +124,7 @@ internalLinks:
     label: "printable weekly calendar"
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
-related: [miami-heat-schedule-november-2026-game-times-tv-nba-cup-printable, nba-cup-2026-schedule-dates-group-play-knockouts-final-indianapolis, christmas-day-2026-games-nba-nfl-schedule-times-tv]
+related: [miami-heat-schedule-november-2026-game-times-tv-nba-cup-printable, nba-cup-2026-schedule-dates-group-play-knockouts-final-indianapolis, miami-heat-schedule-january-2027-game-times-tv-printable]
 downloads:
   - group: "Miami Heat Schedule printables"
     title: "Miami Heat Schedule, December 2026"
