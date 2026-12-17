@@ -1,0 +1,21 @@
+{
+  "ref": "commons:File:Fenchurch Street Station.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Fenchurch Street Station",
+  "page": "https://commons.wikimedia.org/wiki/File:Fenchurch_Street_Station.jpg",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/3/33/Fenchurch_Street_Station.jpg",
+  "width": 4288,
+  "height": 2848,
+  "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Fenchurch%20Street%20Station.jpg?width=640",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "author": "Joshua Brown",
+  "ok": true,
+  "slug": "uk-rail-engineering-works-february-27-28-2027-fenchurch-street",
+  "fetchedAt": "2026-12-16T23:43:21.239Z",
+  "original": "4288×2848",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: Joshua Brown / Wikimedia Commons, cropped, edited",
+  "overlay": true
+}
