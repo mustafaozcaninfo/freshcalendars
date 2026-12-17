@@ -1,9 +1,9 @@
 ---
 title: "UIL State Championship Schedule 2026: 12 Finals Dec. 16-19"
-description: "The University Interscholastic League (UIL) plays 12 Texas football state finals Dec. 16-19 at AT&T Stadium. Every kickoff in CT and ET, plus a printable."
+description: "The University Interscholastic League (UIL) plays 12 Texas football state finals Dec. 16-19 at AT&T Stadium. All matchups, scores so far, CT and ET times."
 type: news
 publishedAt: "2026-11-08T22:50:00-05:00"
-updatedAt: "2026-12-02T01:20:00-05:00"
+updatedAt: "2026-12-17T01:20:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["uil state championship schedule 2026", "uil football state championship 2026", "uil state championship tickets 2026", "texas high school football state championship 2026"]
@@ -20,10 +20,10 @@ hero:
     author: "Michael Barera"
     authorUrl: "https://commons.wikimedia.org/wiki/User:Michael_Barera"
 summary:
-  - "The University Interscholastic League (UIL) lists its 12 football state championship games, classes 1A to 6A, Wednesday to Saturday, Dec. 16-19, 2026, at AT&T Stadium in Arlington."
+  - "The University Interscholastic League (UIL) lists its 12 football state championship games, classes 1A to 6A, Wednesday to Saturday, Dec. 16-19, 2026, at AT&T Stadium in Arlington, and all 12 matchups are now listed."
   - "Each day has three games: Wednesday at 11 a.m., 2 p.m. and 7 p.m., and Thursday to Saturday at 11 a.m., 3 p.m. and 7 p.m., local time at the stadium."
   - "UIL's state championship page lists tickets at $23 per day through SeatGeek, while its spectator page still shows $20 for the public and $15 with a school code; none are sold at the stadium."
-  - "All 12 games are free on participating television stations and the streaming platforms of Nexstar Media and Mission Broadcasting, and no matchup is set yet."
+  - "All 12 games are free on participating television stations and the streaming platforms of Nexstar Media and Mission Broadcasting, and Strawn, Gordon and Windthorst won Wednesday's three finals."
 faq:
   - q: "Where can fans watch the UIL football state championships?"
     a: "UIL says all 12 games are free through participating television stations and digital platforms run by Nexstar Media and Mission Broadcasting, and availability varies by market. Its page lists CW33+ for Dallas, CW39+ for Houston and eL+ for Lubbock, among others."
@@ -39,7 +39,7 @@ sources:
   - title: "Football State Championships"
     url: "https://www.uiltexas.org/football/state"
     publisher: "University Interscholastic League"
-    date: "2026-12-02"
+    date: "2026-12-17"
   - title: "Football"
     url: "https://www.uiltexas.org/football"
     publisher: "University Interscholastic League"
@@ -47,15 +47,15 @@ sources:
   - title: "Football State Championships Spectator Information"
     url: "https://www.uiltexas.org/football/state/football-state-championships-spectator-information"
     publisher: "University Interscholastic League"
-    date: "2026-12-02"
+    date: "2026-12-17"
   - title: "2026 UIL Football State Championships: Where to Watch"
     url: "https://www.uiltexas.org/football/state/football-state-championships-broadcast-information"
     publisher: "University Interscholastic League"
-    date: "2026-11-14"
+    date: "2026-12-17"
   - title: "Results - Football State Championships"
     url: "https://www.uiltexas.org/football/state/results"
     publisher: "University Interscholastic League"
-    date: "2026-11-14"
+    date: "2026-12-17"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -73,41 +73,39 @@ assets:
     group: uil-football-state-championships-2026
     title: "UIL Football State Championships 2026 Game Schedule"
     subtitle: "AT&T Stadium, Arlington, Dec. 16-19"
-    note: "Source: University Interscholastic League, Football State Championships page, read Dec. 2, 2026. The page prints no time zone; times are read as Central Time at the stadium and Eastern Time is computed by Fresh Calendars."
-    description: "Printable schedule of the 12 UIL football state championship games, Dec. 16-19, 2026, with Eastern and Central times and blank team lines."
-    alt: "Printable schedule of the 12 UIL football state championship games at AT&T Stadium with Eastern and Central times and blank lines for the teams"
+    note: "Source: University Interscholastic League, Football State Championships page, read Dec. 17, 2026. The page prints no time zone; times are read as Central Time at the stadium and Eastern Time is computed by Fresh Calendars."
+    description: "Printable schedule of the 12 UIL football state championship games, Dec. 16-19, 2026, with the matchups, Eastern and Central times and a line for each score."
+    alt: "Printable schedule of the 12 UIL football state championship games at AT&T Stadium with the matchups, Eastern and Central times and a line for each score"
     data:
       pick: "Teams and score"
       layout: days
       events:
-        - { start: "2026-12-16T11:00-06:00", title: "1A Six-Man Division 2", detail: "AT&T Stadium, Arlington", airing: live, src: 1, quote: ["Wednesday, December 16", "1A Six-Man Division 2 | 11:00 am"] }
-        - { start: "2026-12-16T14:00-06:00", title: "1A Six-Man Division 1", detail: "AT&T Stadium, Arlington", airing: live, src: 1, quote: ["Wednesday, December 16", "1A Six-Man Division 1 | 2:00 pm"] }
-        - { start: "2026-12-16T19:00-06:00", title: "2A Division 2", detail: "AT&T Stadium, Arlington", airing: live, src: 1, quote: ["Wednesday, December 16", "2A Division 2 | 7:00 pm"] }
-        - { start: "2026-12-17T11:00-06:00", title: "3A Division 2", detail: "AT&T Stadium, Arlington", airing: live, src: 1, quote: ["Thursday, December 17", "3A Division 2 | 11:00 am"] }
-        - { start: "2026-12-17T15:00-06:00", title: "2A Division 1", detail: "AT&T Stadium, Arlington", airing: live, src: 1, quote: ["Thursday, December 17", "2A Division 1 | 3:00 pm"] }
-        - { start: "2026-12-17T19:00-06:00", title: "3A Division 1", detail: "AT&T Stadium, Arlington", airing: live, src: 1, quote: ["Thursday, December 17", "3A Division 1 | 7:00 pm"] }
-        - { start: "2026-12-18T11:00-06:00", title: "5A Division 2", detail: "AT&T Stadium, Arlington", airing: live, src: 1, quote: ["Friday, December 18", "5A Division 2 | 11:00 am"] }
-        - { start: "2026-12-18T15:00-06:00", title: "4A Division 2", detail: "AT&T Stadium, Arlington", airing: live, src: 1, quote: ["Friday, December 18", "4A Division 2 | 3:00 pm"] }
-        - { start: "2026-12-18T19:00-06:00", title: "6A Division 2", detail: "AT&T Stadium, Arlington", airing: live, src: 1, quote: ["Friday, December 18", "6A Division 2 | 7:00 pm"] }
-        - { start: "2026-12-19T11:00-06:00", title: "5A Division 1", detail: "AT&T Stadium, Arlington", airing: live, src: 1, quote: ["Saturday, December 19", "5A Division 1 | 11:00 am"] }
-        - { start: "2026-12-19T15:00-06:00", title: "4A Division 1", detail: "AT&T Stadium, Arlington", airing: live, src: 1, quote: ["Saturday, December 19", "4A Division 1 | 3:00 pm"] }
-        - { start: "2026-12-19T19:00-06:00", title: "6A Division 1", detail: "AT&T Stadium, Arlington", airing: live, src: 1, quote: ["Saturday, December 19", "6A Division 1 | 7:00 pm"] }
-      fill: { title: "Matchups once the playoffs are done", labels: ["Wednesday and Thursday matchups", "Friday and Saturday matchups", "Where I am watching"] }
-      unconfirmed:
-        - { label: "Matchups in all 12 games", why: "not yet decided; the playoffs began Nov. 12" }
+        - { start: "2026-12-16T11:00-06:00", title: "1A Six-Man Division 2", detail: "Matador Motley County (13-1) vs. Strawn (12-2); Strawn 46-38", airing: live, src: 1, quote: ["Wednesday, December 16", "1A Six-Man Division 2 | 11:00 am"] }
+        - { start: "2026-12-16T14:00-06:00", title: "1A Six-Man Division 1", detail: "Jayton (13-1) vs. Gordon (13-0); Gordon 84-64", airing: live, src: 1, quote: ["Wednesday, December 16", "1A Six-Man Division 1 | 2:00 pm"] }
+        - { start: "2026-12-16T19:00-06:00", title: "2A Division 2", detail: "Windthorst (14-1) vs. Bremond (15-0); Windthorst 40-24", airing: live, src: 1, quote: ["Wednesday, December 16", "2A Division 2 | 7:00 pm"] }
+        - { start: "2026-12-17T11:00-06:00", title: "3A Division 2", detail: "Canadian (12-3) vs. Jefferson (14-1)", airing: live, src: 1, quote: ["Thursday, December 17", "3A Division 2 | 11:00 am"] }
+        - { start: "2026-12-17T15:00-06:00", title: "2A Division 1", detail: "Muenster (14-1) vs. Shiner (15-0)", airing: live, src: 1, quote: ["Thursday, December 17", "2A Division 1 | 3:00 pm"] }
+        - { start: "2026-12-17T19:00-06:00", title: "3A Division 1", detail: "Gunter (14-1) vs. Columbus (15-0)", airing: live, src: 1, quote: ["Thursday, December 17", "3A Division 1 | 7:00 pm"] }
+        - { start: "2026-12-18T11:00-06:00", title: "5A Division 2", detail: "Mansfield Timberview (15-0) vs. Fort Bend Crawford (14-1)", airing: live, src: 1, quote: ["Friday, December 18", "5A Division 2 | 11:00 am"] }
+        - { start: "2026-12-18T15:00-06:00", title: "4A Division 2", detail: "Brock (14-1) vs. Robinson (13-2)", airing: live, src: 1, quote: ["Friday, December 18", "4A Division 2 | 3:00 pm"] }
+        - { start: "2026-12-18T19:00-06:00", title: "6A Division 2", detail: "North Crowley (15-0) vs. Sheldon King (14-1)", airing: live, src: 1, quote: ["Friday, December 18", "6A Division 2 | 7:00 pm"] }
+        - { start: "2026-12-19T11:00-06:00", title: "5A Division 1", detail: "Frisco Lone Star (15-0) vs. Comal Smithson Valley (14-0)", airing: live, src: 1, quote: ["Saturday, December 19", "5A Division 1 | 11:00 am"] }
+        - { start: "2026-12-19T15:00-06:00", title: "4A Division 1", detail: "Lindale (15-0) vs. Stephenville (15-0)", airing: live, src: 1, quote: ["Saturday, December 19", "4A Division 1 | 3:00 pm"] }
+        - { start: "2026-12-19T19:00-06:00", title: "6A Division 1", detail: "Allen (15-0) vs. Katy (15-0)", airing: live, src: 1, quote: ["Saturday, December 19", "6A Division 1 | 7:00 pm"] }
+      fill: { title: "My notes", labels: ["Games I am watching", "Where I am watching"] }
 downloads:
   - group: "UIL Football State Championships 2026 Game Schedule printables"
     title: "UIL Football State Championships 2026 Game Schedule"
-    description: "Printable schedule of the 12 UIL football state championship games, Dec. 16-19, 2026, with Eastern and Central times and blank team lines."
+    description: "Printable schedule of the 12 UIL football state championship games, Dec. 16-19, 2026, with the matchups, Eastern and Central times and a line for each score."
     preview: ../../../../assets/news/uil-football-state-championships-2026/uil-football-state-championships-2026-game-schedule.png
-    alt: "Printable schedule of the 12 UIL football state championship games at AT&T Stadium with Eastern and Central times and blank lines for the teams"
+    alt: "Printable schedule of the 12 UIL football state championship games at AT&T Stadium with the matchups, Eastern and Central times and a line for each score"
     pdf: "/news/downloads/uil-football-state-championships-2026/uil-football-state-championships-2026-game-schedule.pdf"
     png: "/news/downloads/uil-football-state-championships-2026/uil-football-state-championships-2026-game-schedule.png"
     pages: 2
 draft: false
 ---
 
-**The University Interscholastic League (UIL) schedules its 12 Texas high school football state championship games for Wednesday to Saturday, Dec. 16-19, 2026, at AT&T Stadium in Arlington, three games a day, according to its state championships page.** Classes 1A to 6A are covered, and no matchup is set yet. The table gives each game with its time in Central Time (CT) and Eastern Time (ET), plus last season's champion in each division.
+**The University Interscholastic League (UIL) schedules its 12 Texas high school football state championship games for Wednesday to Saturday, Dec. 16-19, 2026, at AT&T Stadium in Arlington, three games a day, according to its state championships page.** Classes 1A to 6A are covered, and all 12 matchups are now listed. Strawn, Gordon and Windthorst won Wednesday's three finals. The table gives each game with its time in Central Time (CT) and Eastern Time (ET), the teams with their records, scores for played games and last season's champion in each division.
 
 ## UIL football state championship schedule 2026
 
@@ -115,20 +113,20 @@ UIL's page prints the times without a time zone. Arlington is on Central Time an
 
 | Day | Class and division | Kickoff (CT) | Kickoff (ET) | 2025 champion | Teams |
 |---|---|---|---|---|---|
-| Wed., Dec. 16 | 1A Six-Man Division 2 | 11 a.m. | 12 p.m. | Jayton | Not yet decided |
-| Wed., Dec. 16 | 1A Six-Man Division 1 | 2 p.m. | 3 p.m. | Gordon | Not yet decided |
-| Wed., Dec. 16 | 2A Division 2 | 7 p.m. | 8 p.m. | Muenster | Not yet decided |
-| Thu., Dec. 17 | 3A Division 2 | 11 a.m. | 12 p.m. | Wall | Not yet decided |
-| Thu., Dec. 17 | 2A Division 1 | 3 p.m. | 4 p.m. | Hamilton | Not yet decided |
-| Thu., Dec. 17 | 3A Division 1 | 7 p.m. | 8 p.m. | Yoakum | Not yet decided |
-| Fri., Dec. 18 | 5A Division 2 | 11 a.m. | 12 p.m. | Dallas South Oak Cliff | Not yet decided |
-| Fri., Dec. 18 | 4A Division 2 | 3 p.m. | 4 p.m. | Carthage | Not yet decided |
-| Fri., Dec. 18 | 6A Division 2 | 7 p.m. | 8 p.m. | DeSoto | Not yet decided |
-| Sat., Dec. 19 | 5A Division 1 | 11 a.m. | 12 p.m. | Comal Smithson Valley | Not yet decided |
-| Sat., Dec. 19 | 4A Division 1 | 3 p.m. | 4 p.m. | Stephenville | Not yet decided |
-| Sat., Dec. 19 | 6A Division 1 | 7 p.m. | 8 p.m. | Galena Park North Shore | Not yet decided |
+| Wed., Dec. 16 | 1A Six-Man Division 2 | 11 a.m. | 12 p.m. | Jayton | Matador Motley County (13-1) vs. Strawn (12-2), final: Strawn 46-38 |
+| Wed., Dec. 16 | 1A Six-Man Division 1 | 2 p.m. | 3 p.m. | Gordon | Jayton (13-1) vs. Gordon (13-0), final: Gordon 84-64 |
+| Wed., Dec. 16 | 2A Division 2 | 7 p.m. | 8 p.m. | Muenster | Windthorst (14-1) vs. Bremond (15-0), final: Windthorst 40-24 |
+| Thu., Dec. 17 | 3A Division 2 | 11 a.m. | 12 p.m. | Wall | Canadian (12-3) vs. Jefferson (14-1) |
+| Thu., Dec. 17 | 2A Division 1 | 3 p.m. | 4 p.m. | Hamilton | Muenster (14-1) vs. Shiner (15-0) |
+| Thu., Dec. 17 | 3A Division 1 | 7 p.m. | 8 p.m. | Yoakum | Gunter (14-1) vs. Columbus (15-0) |
+| Fri., Dec. 18 | 5A Division 2 | 11 a.m. | 12 p.m. | Dallas South Oak Cliff | Mansfield Timberview (15-0) vs. Fort Bend Crawford (14-1) |
+| Fri., Dec. 18 | 4A Division 2 | 3 p.m. | 4 p.m. | Carthage | Brock (14-1) vs. Robinson (13-2) |
+| Fri., Dec. 18 | 6A Division 2 | 7 p.m. | 8 p.m. | DeSoto | North Crowley (15-0) vs. Sheldon King (14-1) |
+| Sat., Dec. 19 | 5A Division 1 | 11 a.m. | 12 p.m. | Comal Smithson Valley | Frisco Lone Star (15-0) vs. Comal Smithson Valley (14-0) |
+| Sat., Dec. 19 | 4A Division 1 | 3 p.m. | 4 p.m. | Stephenville | Lindale (15-0) vs. Stephenville (15-0) |
+| Sat., Dec. 19 | 6A Division 1 | 7 p.m. | 8 p.m. | Galena Park North Shore | Allen (15-0) vs. Katy (15-0) |
 
-Wednesday's middle game is at 2 p.m. while the other three days use 3 p.m., per the page. The Teams column on UIL's page is blank, so the matchups are not decided.
+Wednesday's middle game is at 2 p.m. while the other three days use 3 p.m., per the page. UIL's page lists each matchup as "X vs. Y" with records and no home or visitor marker. As of Dec. 17, 2026, its results page shows three scores, all from Wednesday: Strawn 46-38 over Matador Motley County, Gordon 84-64 over Jayton and Windthorst 40-24 over Bremond. Gordon repeated as 1A Six-Man Division 1 champion, the same division it won in 2025.
 
 ## When does the UIL playoff run before the finals?
 
@@ -147,7 +145,7 @@ District certification is listed for Nov. 7. Week Three overlaps the Thanksgivin
 
 ## UIL state championship tickets 2026
 
-As of Dec. 2, 2026, UIL's state championship page shows "Tickets $23" under each day's heading (Wed., Dec. 16, Thu., Dec. 17, Fri., Dec. 18 and Sat., Dec. 19), each linked to SeatGeek. UIL's spectator information page lists different prices:
+As of Dec. 17, 2026, UIL's state championship page shows "Tickets $23" under each day's heading (Wed., Dec. 16, Thu., Dec. 17, Fri., Dec. 18 and Sat., Dec. 19), each linked to SeatGeek. UIL's spectator information page lists different prices:
 
 - General public: $20.
 - Participating school: $15, which needs a code from a participating school once the team qualifies.
@@ -194,4 +192,4 @@ These are the 2025 season champions, from UIL's results and archive pages.
 
 ## Free UIL state finals printable
 
-The printable schedule lists all 12 games with CT and ET kickoffs and blank lines for the matchups. Mark the dates on the [December 2026 printable calendar](/december-calendars.html) and the playoff weeks on the [November 2026 printable calendar](/november-calendars.html). Other states' final dates are in our [state-by-state list of high school football championships](/news/high-school-football-state-championships-2026-dates-by-state/), and Michigan's schedule is in the [Michigan High School Athletic Association finals story](/news/mhsaa-football-finals-2026-ford-field-schedule-kickoff-times/).
+The printable schedule lists all 12 games with the matchups, CT and ET kickoffs and a line for each score. Mark the dates on the [December 2026 printable calendar](/december-calendars.html) and the playoff weeks on the [November 2026 printable calendar](/november-calendars.html). Other states' final dates are in our [state-by-state list of high school football championships](/news/high-school-football-state-championships-2026-dates-by-state/), and Michigan's schedule is in the [Michigan High School Athletic Association finals story](/news/mhsaa-football-finals-2026-ford-field-schedule-kickoff-times/).
