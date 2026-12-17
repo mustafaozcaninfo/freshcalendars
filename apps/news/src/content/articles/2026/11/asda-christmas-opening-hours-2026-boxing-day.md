@@ -74,7 +74,7 @@ faq:
   - q: "Is Asda open on Christmas Day 2026?"
     a: "Asda has not announced it. In 2025 all Asda stores were shut on Christmas Day, per Hello! and LBC, and the law bars large shops in England, Wales and Scotland from opening on Friday, Dec. 25, 2026."
   - q: "What time does Asda open on Boxing Day 2026?"
-    a: "Not announced. Last year Asda opened at 6 a.m. on Boxing Day, or 8 a.m. in Scotland, per Hello! and LBC; Heart reported 9 a.m. Boxing Day 2026 is Saturday, Dec. 26."
+    a: "Not announced. Last year Asda opened at 6 a.m. on Boxing Day, or 8 a.m. in Scotland, per Hello! and LBC; Heart reported 9 a.m. In 2026, Boxing Day is Saturday, Dec. 26."
   - q: "What are Asda's New Year's Day opening hours?"
     a: "Asda has not announced 2027 hours. On New Year's Day 2026 stores ran 10 a.m. to 5 p.m., and Scottish stores 11 a.m. to 6 p.m., per Hello! and LBC; The Independent reported 9 a.m. to 6 p.m."
   - q: "Can Asda open for longer on Sunday, Dec. 27, 2026?"

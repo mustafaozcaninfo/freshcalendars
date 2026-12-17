@@ -3,7 +3,7 @@ title: "John Lewis Christmas Opening Hours 2026: Oxford Street Shut Boxing Day"
 description: "John Lewis has not posted chain-wide 2026 hours. Oxford Street lists Christmas Eve 10am to 6pm and Boxing Day closed; Stratford, Click & Collect cut-offs."
 type: news
 publishedAt: "2026-12-07T06:10:00-05:00"
-updatedAt: "2026-12-15T01:20:00-05:00"
+updatedAt: "2026-12-17T09:26:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["john lewis christmas opening hours 2026", "is john lewis open on boxing day 2026", "john lewis christmas eve closing time", "john lewis click and collect christmas 2026"]
@@ -54,7 +54,7 @@ assets:
           quote: "New Year's Day: CLOSED"
       note: "Write your John Lewis shop's hours for each day here once it posts them."
       unconfirmed:
-        - { label: "Chain-wide 2026-27 John Lewis shop hours", why: "Not posted on johnlewis.com as of Dec. 7, 2026" }
+        - { label: "Chain-wide 2026-27 John Lewis shop hours", why: "Not posted on johnlewis.com as of Dec. 17, 2026" }
 hero:
   src: ../../../../assets/news/john-lewis-christmas-opening-hours-2026/john-lewis-christmas-opening-hours-2026.webp
   alt: "John Lewis shop on Oxford Street, London, for John Lewis Christmas opening hours 2026"
@@ -66,7 +66,7 @@ hero:
     source: "https://commons.wikimedia.org/wiki/File:John_Lewis,_Oxford_Street_2026-04-01.jpg"
     author: "Matt Brown"
 summary:
-  - "John Lewis had not posted chain-wide 2026 Christmas and New Year shop hours on johnlewis.com on Dec. 7, 2026; its shop pages say shops are open until Dec. 24 with extended hours."
+  - "John Lewis had not posted chain-wide 2026 Christmas and New Year shop hours on johnlewis.com on Dec. 17, 2026; its shop pages say shops are open until Dec. 24 with extended hours."
   - "The Oxford Street business district lists the John Lewis shop as open 10am to 6pm on Christmas Eve, closed on Boxing Day and New Year's Day, and open 10am to 6pm on New Year's Eve."
   - "Westfield says the Stratford City shop opens 10am to 5pm on Christmas Eve and 10am to 7pm on Boxing Day, with normal hours from Dec. 28."
   - "John Lewis Click & Collect orders must be placed by 6 p.m. on Wednesday, Dec. 23, and collected by closing time on Dec. 24; standard home delivery closes Sunday, Dec. 20 at 10 p.m."
@@ -140,7 +140,7 @@ The Oxford Street column is the [Oxford Street business district's festive list]
 
 | Date | Oxford Street shop | Stratford City shop (Westfield) |
 |---|---|---|
-| Sat., Dec. 19 | 10am to 9pm | Not posted |
+| Sat., Dec. 19 | 10am to 9pm | Closes 9pm (Dec. 14 to 19) |
 | Mon., Dec. 21 to Wed., Dec. 23 | Not posted | Closes 10pm |
 | Thu., Dec. 24 | 10am to 6pm | 10am to 5pm |
 | Fri., Dec. 25 | No row posted | Not posted |
