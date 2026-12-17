@@ -3088,7 +3088,7 @@
   },
   {
    "cat": "moving-gear-wall-clocks",
-   "status": "open",
+   "status": "live",
    "test": "wave-6",
    "want": 40,
    "min_price": 40,
@@ -3108,7 +3108,10 @@
     "parent_id": 128,
     "subtitle": "Moving gear wall clocks compared by diameter, material, battery type and movement from each listing.",
     "meta_title": "Moving Gear Wall Clocks by Size"
-   }
+   },
+   "live": "2026-12-17",
+   "products": 30,
+   "cid": 401
   },
   {
    "cat": "conference-speakerphones",
@@ -3301,6 +3304,125 @@
     "subtitle": "Bill counters compared by counting speed, detection types named, hopper capacity and modes from each listing.",
     "meta_title": "Bill Counters with Counterfeit Detection"
    }
+  },
+  {
+   "cat": "weekly-planner-pads",
+   "cid": 307,
+   "status": "open",
+   "want": 40,
+   "min_price": 12,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "undated tear-off weekly planner pads for a desk, named by sheet count and sheet size",
+   "must": "pad|tear[- ]off",
+   "queries": [
+    "weekly planner pad undated tear off 52 sheets 8.5 x 11",
+    "weekly desk planner pad 52 weeks 11 x 8.5",
+    "undated weekly planner notepad tear off sheets a4"
+   ],
+   "note": "Queued Dec. 17 (21:07 run) from the supply scan of Dec. 17 (one query, four pages): 27 pass. Grow family (planners), queued at 15 passes or more by the rule of Dec. 14. Scout the pick with all three queries before any mkcat; under 15 real products after the title read: drop. Year first in dated titles. Category 307 (weekly-desk-planner-pads) exists hidden with 13 products and its history was not read: read which of the 13 are written and in stock first; the cell reuses that category (the plan's cat must be its slug, weekly-desk-planner-pads) and it is enabled only at 15 live.",
+   "added": "2026-12-17"
+  },
+  {
+   "cat": "daily-planner-pads",
+   "status": "open",
+   "want": 40,
+   "min_price": 12,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "undated tear-off daily planner pads with an hourly schedule or to-do list, named by sheet count and sheet size",
+   "must": "pad|tear[- ]off",
+   "queries": [
+    "daily planner notepad undated tear off 50 sheets hourly schedule",
+    "daily planner pad 8.5 x 11 undated 52 sheets",
+    "daily schedule pad a5 tear off 60 sheets"
+   ],
+   "note": "Queued Dec. 17 (21:07 run) from the supply scan of Dec. 17 (one query, four pages): 21 pass. Grow family (planners), queued at 15 passes or more by the rule of Dec. 14. Scout the pick with all three queries before any mkcat; under 15 real products after the title read: drop. Year first in dated titles. Check against notepads-and-to-do-lists (58): a pad already there is not imported twice.",
+   "added": "2026-12-17",
+   "new": {
+    "title": "Daily Planner Pads",
+    "parent_id": 1,
+    "subtitle": "Undated tear-off daily planner pads compared by sheet count, sheet size and schedule hours from each listing.",
+    "meta_title": "Daily Planner Pads by Sheet Count and Size"
+   }
+  },
+  {
+   "cat": "three-year-monthly-planners",
+   "status": "open",
+   "from": "five-year-monthly-planners",
+   "want": 30,
+   "min_price": 10,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "monthly planners that cover three years, 2027 to 2029",
+   "must": "2027\\s?-\\s?2029|3[- ]year|three[- ]year|36[- ]month",
+   "queries": [
+    "2027-2029 three year monthly planner 36 months",
+    "3 year monthly planner 2027-2029 8.5 x 11",
+    "three year pocket planner 2027-2029"
+   ],
+   "note": "Queued Dec. 17 (21:07 run) from the supply scan of Dec. 17 (one query, four pages): 19 pass. Grow family (planners), queued at 15 passes or more by the rule of Dec. 14. Scout the pick with all three queries before any mkcat; under 15 real products after the title read: drop. Year first in dated titles. five-year-monthly-planners holds 57 live, three-year ones among them: the move step takes those out first.",
+   "added": "2026-12-17",
+   "new": {
+    "title": "2027-2029 Three-Year Monthly Planners",
+    "parent_id": 1,
+    "subtitle": "Three-year monthly planners for 2027 to 2029, compared by page size, binding and tabs from each listing.",
+    "meta_title": "2027-2029 Three-Year Monthly Planners"
+   }
+  },
+  {
+   "cat": "daily-planners",
+   "cid": 2,
+   "status": "open",
+   "want": 30,
+   "min_price": 15,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "2027 dated daily planners with one page per day or an hourly day schedule",
+   "must": "daily|page per day|day per page",
+   "queries": [
+    "2027 daily planner hourly 7am to 8pm one page per day 8.5 x 11",
+    "2027 daily planner hardcover 365 days",
+    "2027 daily appointment planner hourly spiral"
+   ],
+   "note": "Queued Dec. 17 (21:07 run) from the supply scan of Dec. 17 (one query, four pages): 17 pass. Grow family (planners), queued at 15 passes or more by the rule of Dec. 14. Scout the pick with all three queries before any mkcat; under 15 real products after the title read: drop. Year first in dated titles. Top-up of an existing category (22 live): no mkcat, no move, stop at 60 live.",
+   "added": "2026-12-17"
+  },
+  {
+   "cat": "weekly-planners",
+   "cid": 3,
+   "status": "open",
+   "want": 9,
+   "min_price": 15,
+   "per_brand": 2,
+   "pages": 6,
+   "belongs": "2027 dated weekly planners",
+   "must": "weekly",
+   "queries": [
+    "2027 weekly planner spiral 12 months tabs",
+    "2027 weekly planner hardcover 8.5 x 11",
+    "2027 weekly planner a5 tabs"
+   ],
+   "note": "Queued Dec. 17 (21:07 run) from the supply scan of Dec. 17 (one query, four pages): 23 pass. Grow family (planners), queued at 15 passes or more by the rule of Dec. 14. Scout the pick with all three queries before any mkcat; under 15 real products after the title read: drop. Year first in dated titles. Top-up of an existing category at 51 live: want 9, stop at 60 live. The pick may run under the floor of 15 new because the category is already open; publish what passes.",
+   "added": "2026-12-17"
+  },
+  {
+   "cat": "monthly-planners",
+   "cid": 4,
+   "status": "open",
+   "want": 10,
+   "min_price": 15,
+   "per_brand": 2,
+   "pages": 6,
+   "belongs": "2027 dated monthly planners",
+   "must": "monthly",
+   "queries": [
+    "2027 monthly planner 12 months tabs",
+    "2027 monthly planner 8.5 x 11 spiral",
+    "2027 monthly planner hardcover"
+   ],
+   "note": "Queued Dec. 17 (21:07 run) from the supply scan of Dec. 17 (one query, four pages): 16 pass. Grow family (planners), queued at 15 passes or more by the rule of Dec. 14. Scout the pick with all three queries before any mkcat; under 15 real products after the title read: drop. Year first in dated titles. Top-up of an existing category at 50 live: want 10, stop at 60 live. The pick may run under the floor of 15 new because the category is already open; publish what passes.",
+   "added": "2026-12-17"
   }
  ],
  "push": "Christmas push Dec. 8 to 25, 2026: four cells a day (shop/ROUTINES.md)",
