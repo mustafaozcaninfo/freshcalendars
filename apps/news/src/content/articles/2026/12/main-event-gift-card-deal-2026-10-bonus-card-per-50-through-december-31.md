@@ -85,7 +85,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [dave-and-busters-gift-card-deal-2026-10-bonus-through-december-31, chuck-e-cheese-gift-card-deal-2026-1000-bonus-e-tickets-through-december-31, restaurant-gift-card-deals-2026-bonus-cards-cheesecake-factory-panera-red-robin]
+related: [dave-and-busters-gift-card-deal-2026-10-bonus-through-december-31, chuck-e-cheese-gift-card-deal-2026-1000-bonus-e-tickets-through-december-31, rainforest-cafe-gift-card-deal-2026-two-10-reward-cards-per-50]
 downloads:
   - group: "Main Event Gift Card Deal 2026 printables"
     title: "Main Event Gift Card Deal 2026: Bonus Card Dates"

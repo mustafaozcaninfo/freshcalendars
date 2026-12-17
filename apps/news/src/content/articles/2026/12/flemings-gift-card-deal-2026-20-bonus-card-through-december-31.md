@@ -74,7 +74,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/february-calendars.html"
     label: "February 2027 printable calendar"
-related: [outback-gift-card-deal-december-2026-two-10-bonus-cards-by-december-27, bonefish-grill-gift-card-deal-december-2026-two-10-bonus-cards-by-december-27, stk-kona-grill-gift-card-deal-2026-10-bonus-through-january-1]
+related: [outback-gift-card-deal-december-2026-two-10-bonus-cards-by-december-27, bonefish-grill-gift-card-deal-december-2026-two-10-bonus-cards-by-december-27, del-friscos-gift-card-deal-2026-two-50-reward-cards-per-250]
 downloads:
   - group: "Fleming's Gift Card Deal 2026 printables"
     title: "Fleming's Gift Card Deal 2026: Bonus Card Dates"
