@@ -1,13 +1,7 @@
 {
- "generatedAt": "2026-12-16T19:31:23.335Z",
+ "generatedAt": "2026-12-17T09:15:06.984Z",
  "site": "https://freshcalendars.com/",
  "daily": [
-  {
-   "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
-   "Clicks": 0,
-   "Date": "/Date(1755302400000)/",
-   "Impressions": 3978
-  },
   {
    "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
    "Clicks": 2,
@@ -2917,6 +2911,12 @@
    "Clicks": 709,
    "Date": "/Date(1797206400000)/",
    "Impressions": 44586
+  },
+  {
+   "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+   "Clicks": 593,
+   "Date": "/Date(1797292800000)/",
+   "Impressions": 41910
   }
  ],
  "queries": [
@@ -3841,6 +3841,14 @@
    "ctr": 0.05504587155963303
   },
   {
+   "key": "nascar 2027 schedule printable",
+   "clicks": 6,
+   "impressions": 108,
+   "posW": 490,
+   "position": 4.537037037037037,
+   "ctr": 0.05555555555555555
+  },
+  {
    "key": "ny giants 2026 schedule printable",
    "clicks": 1,
    "impressions": 108,
@@ -3993,14 +4001,6 @@
    "ctr": 0.1
   },
   {
-   "key": "nascar 2027 schedule printable",
-   "clicks": 4,
-   "impressions": 79,
-   "posW": 316,
-   "position": 4,
-   "ctr": 0.05063291139240506
-  },
-  {
    "key": "what time does the grey cup start on sunday",
    "clicks": 3,
    "impressions": 77,
@@ -4097,14 +4097,6 @@
    "ctr": 0.03076923076923077
   },
   {
-   "key": "2028 calendar printable free",
-   "clicks": 4,
-   "impressions": 65,
-   "posW": 469,
-   "position": 7.2153846153846155,
-   "ctr": 0.06153846153846154
-  },
-  {
    "key": "free printable calendar 2026 pdf",
    "clicks": 2,
    "impressions": 65,
@@ -4161,19 +4153,19 @@
    "ctr": 0.015873015873015872
   },
   {
-   "key": "meijer thanksgiving hours 2026",
-   "clicks": 2,
-   "impressions": 63,
-   "posW": 189,
-   "position": 3,
-   "ctr": 0.031746031746031744
-  },
-  {
    "key": "connections november 26",
    "clicks": 2,
    "impressions": 63,
    "posW": 504,
    "position": 8,
+   "ctr": 0.031746031746031744
+  },
+  {
+   "key": "meijer thanksgiving hours 2026",
+   "clicks": 2,
+   "impressions": 63,
+   "posW": 189,
+   "position": 3,
    "ctr": 0.031746031746031744
   },
   {
@@ -4185,19 +4177,19 @@
    "ctr": 0.08064516129032258
   },
   {
-   "key": "is tj maxx open on thanksgiving",
-   "clicks": 2,
-   "impressions": 62,
-   "posW": 124,
-   "position": 2,
-   "ctr": 0.03225806451612903
-  },
-  {
    "key": "connections november 24",
    "clicks": 2,
    "impressions": 62,
    "posW": 434,
    "position": 7,
+   "ctr": 0.03225806451612903
+  },
+  {
+   "key": "is tj maxx open on thanksgiving",
+   "clicks": 2,
+   "impressions": 62,
+   "posW": 124,
+   "position": 2,
    "ctr": 0.03225806451612903
   },
   {
@@ -4321,19 +4313,19 @@
    "ctr": 0.03773584905660377
   },
   {
-   "key": "kohls black friday 2026 hours",
-   "clicks": 2,
-   "impressions": 53,
-   "posW": 159,
-   "position": 3,
-   "ctr": 0.03773584905660377
-  },
-  {
    "key": "connections november 26 2026",
    "clicks": 2,
    "impressions": 53,
    "posW": 318,
    "position": 6,
+   "ctr": 0.03773584905660377
+  },
+  {
+   "key": "kohls black friday 2026 hours",
+   "clicks": 2,
+   "impressions": 53,
+   "posW": 159,
+   "position": 3,
    "ctr": 0.03773584905660377
   },
   {
@@ -4518,6 +4510,14 @@
    "impressions": 36,
    "posW": 108,
    "position": 3,
+   "ctr": 0.05555555555555555
+  },
+  {
+   "key": "2028 calendar printable free",
+   "clicks": 2,
+   "impressions": 36,
+   "posW": 324,
+   "position": 9,
    "ctr": 0.05555555555555555
   },
   {
@@ -5009,19 +5009,19 @@
    "ctr": 0.15384615384615385
   },
   {
-   "key": "connection hints for dec 3",
-   "clicks": 2,
-   "impressions": 12,
-   "posW": 24,
-   "position": 2,
-   "ctr": 0.16666666666666666
-  },
-  {
    "key": "2027 money challenge printable free printable",
    "clicks": 2,
    "impressions": 12,
    "posW": 48,
    "position": 4,
+   "ctr": 0.16666666666666666
+  },
+  {
+   "key": "connection hints for dec 3",
+   "clicks": 2,
+   "impressions": 12,
+   "posW": 24,
+   "position": 2,
    "ctr": 0.16666666666666666
   },
   {
@@ -5297,19 +5297,19 @@
    "ctr": 1
   },
   {
-   "key": "morrisons opening times christmas and new year 2026/2027",
-   "clicks": 3,
-   "impressions": 2,
-   "posW": 10,
-   "position": 5,
-   "ctr": 1.5
-  },
-  {
    "key": "valentines day 2027 download pdf",
    "clicks": 3,
    "impressions": 2,
    "posW": 8,
    "position": 4,
+   "ctr": 1.5
+  },
+  {
+   "key": "morrisons opening times christmas and new year 2026/2027",
+   "clicks": 3,
+   "impressions": 2,
+   "posW": 10,
+   "position": 5,
    "ctr": 1.5
   },
   {
@@ -7406,24 +7406,6 @@
  "crawl": [
   {
    "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
-   "AllOtherCodes": 328,
-   "BlockedByRobotsTxt": 0,
-   "Code2xx": 3614,
-   "Code301": 193,
-   "Code302": 58,
-   "Code4xx": 32,
-   "Code5xx": 2,
-   "ConnectionTimeout": 8,
-   "ContainsMalware": 0,
-   "CrawledPages": 7201,
-   "CrawlErrors": 48,
-   "Date": "/Date(1794700800000)/",
-   "DnsFailures": 0,
-   "InIndex": 3616,
-   "InLinks": 421
-  },
-  {
-   "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
    "AllOtherCodes": 366,
    "BlockedByRobotsTxt": 1,
    "Code2xx": 4184,
@@ -7943,6 +7925,24 @@
    "DnsFailures": 0,
    "InIndex": 11217,
    "InLinks": 2088
+  },
+  {
+   "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+   "AllOtherCodes": 1550,
+   "BlockedByRobotsTxt": 616,
+   "Code2xx": 12799,
+   "Code301": 713,
+   "Code302": 57,
+   "Code4xx": 58,
+   "Code5xx": 0,
+   "ConnectionTimeout": 1,
+   "ContainsMalware": 0,
+   "CrawledPages": 10558,
+   "CrawlErrors": 40,
+   "Date": "/Date(1797379200000)/",
+   "DnsFailures": 0,
+   "InIndex": 11869,
+   "InLinks": 2324
   }
  ],
  "failed": []
