@@ -1,8 +1,8 @@
 ---
-title: "Premier League Fixtures Jan. 30-Feb. 1, 2027: Man City v Arsenal 11:30 ET"
+title: "Premier League Fixtures Jan. 30-Feb. 1: Man City v Arsenal 11:30 ET"
 description: "Man City v Arsenal is Sun., Jan. 31 at 4:30 p.m. UK time, 11:30 a.m. ET. All 10 kickoffs in UK time and ET, UK channels and a free printable."
 type: news
-publishedAt: "2026-12-16T18:40:00-05:00"
+publishedAt: "2026-12-16T20:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["premier league fixtures january 2027", "man city v arsenal kick off time", "premier league fixtures this weekend", "liverpool v everton january 2027"]

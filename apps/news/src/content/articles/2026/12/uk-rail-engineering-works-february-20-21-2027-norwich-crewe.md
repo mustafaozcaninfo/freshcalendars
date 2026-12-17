@@ -2,8 +2,8 @@
 title: "UK Train Engineering Works Feb. 20-21: Buses Ely-Norwich, Crewe Shut"
 description: "Crewe and Three Bridges to Brighton shut for their last weekend, Feb. 20-21, 2027, and buses replace trains Ely to Norwich. All 8 works and a printable."
 type: news
-publishedAt: "2026-12-16T18:40:00-05:00"
-updatedAt: "2026-12-16T18:40:00-05:00"
+publishedAt: "2026-12-16T20:10:00-05:00"
+updatedAt: "2026-12-16T20:10:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["train engineering works this weekend", "ely norwich rail replacement february 2027", "crewe station closed february 2027", "brighton main line closure february 2027"]

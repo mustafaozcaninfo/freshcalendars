@@ -2,8 +2,8 @@
 title: "UK Train Engineering Works Jan. 18-22: Late Trains Cut at Reading"
 description: "Five night works start Jan. 18, 2027, per National Rail, from Reading to Liverpool. Table of all nine works for Jan. 18-22 and a free printable."
 type: news
-publishedAt: "2026-12-16T18:40:00-05:00"
-updatedAt: "2026-12-16T18:40:00-05:00"
+publishedAt: "2026-12-16T20:10:00-05:00"
+updatedAt: "2026-12-16T20:10:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["train engineering works this week", "rail replacement buses january 2027", "late night trains cancelled reading january 2027", "liverpool lime street late night buses"]

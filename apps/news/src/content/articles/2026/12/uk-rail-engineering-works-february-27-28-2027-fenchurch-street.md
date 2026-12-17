@@ -2,8 +2,8 @@
 title: "UK Train Engineering Works Feb. 27-28: No Trains at Fenchurch Street"
 description: "No trains run to Fenchurch Street on Feb. 27-28, 2027 and Crewe shuts Feb. 28. Table of all 10 works posted by Dec. 16, with buses and a printable."
 type: news
-publishedAt: "2026-12-16T18:39:00-05:00"
-updatedAt: "2026-12-16T18:39:00-05:00"
+publishedAt: "2026-12-16T20:10:00-05:00"
+updatedAt: "2026-12-16T20:10:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["train engineering works this weekend", "fenchurch street closed february 2027", "rail replacement buses 27 february 2027", "crewe closed 28 february"]
