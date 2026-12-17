@@ -101,7 +101,7 @@ internalLinks:
     label: "printable weekly calendar"
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
-related: [celtics-schedule-november-2026-game-times-tv-nba-cup-printable, christmas-day-2026-games-nba-nfl-schedule-times-tv, nba-cup-2026-schedule-dates-group-play-knockouts-final-indianapolis]
+related: [celtics-schedule-november-2026-game-times-tv-nba-cup-printable, celtics-schedule-january-2027-game-times-tv-printable, christmas-day-2026-games-nba-nfl-schedule-times-tv]
 downloads:
   - group: "Celtics Schedule printables"
     title: "Celtics Schedule, December 2026"
