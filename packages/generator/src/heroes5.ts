@@ -992,6 +992,9 @@ export const PUZZLE_HEROES: [string, string, string, string, string, string, str
   ["nyt-strands-hints-answers-december-28-2026-1030", "strands", "#0f2f3a", "#fdba74", "Strands #1030 · Mon., Dec. 28, 2026", "Strands hints today", "Spangram and theme-word hints first, answers at the end.", "nyt-strands-december-28-a"],
   ["nyt-pips-hints-answers-december-28-2026", "pips", "#1e293b", "#fde68a", "Pips · Mon., Dec. 28, 2026", "Pips hints today", "Hints for Easy, Medium and Hard, placements at the end.", "nyt-pips-december-28-a"],
   ["nyt-spelling-bee-hints-answers-december-28-2026", "bee", "#1c1917", "#a5f3fc", "Spelling Bee · Mon., Dec. 28, 2026", "Spelling Bee hints", "Hint grid and two-letter list first, the word list at the end.", "nyt-bee-december-28-a"],
+  ["nyt-mini-crossword-answers-december-17-2026", "mini", "#2a1630", "#86efac", "NYT Mini · Thu., Dec. 17, 2026", "NYT Mini answers", "A hint for every clue first, the full grid at the end.", "nyt-mini-december-17-a"],
+  ["nyt-midi-crossword-answers-december-17-2026", "midi", "#13261f", "#f9a8d4", "NYT Midi · Thu., Dec. 17, 2026", "NYT Midi answers", "A hint for every clue and the theme first, the full grid at the end.", "nyt-midi-december-17-a"],
+  ["nyt-crossword-answers-december-17-2026", "crossword", "#141c2e", "#fde68a", "NYT Crossword · Thu., Dec. 17, 2026", "NYT Crossword answers", "A hint for every clue first, the full solved grid at the end.", "nyt-crossword-december-17-a"],
 ];
 
 export async function buildHeroes5(only?: string): Promise<void> {

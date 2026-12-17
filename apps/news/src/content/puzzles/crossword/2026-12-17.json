@@ -1,0 +1,1200 @@
+{
+ "editor": "Will Shortz",
+ "publicationDate": "2026-12-17",
+ "constructors": [
+  "Daniel Bodily"
+ ],
+ "width": 16,
+ "height": 15,
+ "cells": [
+  "C",
+  "A",
+  "S",
+  "H",
+  null,
+  "A",
+  "W",
+  "S",
+  "N",
+  "A",
+  "P",
+  null,
+  "O",
+  "M",
+  "A",
+  "N",
+  "N",
+  "U",
+  "K",
+  "E",
+  null,
+  "N",
+  "A",
+  "T",
+  "U",
+  "R",
+  "E",
+  null,
+  "L",
+  "A",
+  "S",
+  "S",
+  "B",
+  "R",
+  "I",
+  "M",
+  null,
+  "G",
+  "L",
+  "O",
+  "B",
+  "E",
+  "S",
+  null,
+  "D",
+  "O",
+  "H",
+  "A",
+  "C",
+  "A",
+  "M",
+  "P",
+  "B",
+  "E",
+  "L",
+  "L",
+  "S",
+  "S",
+  "O",
+  "U",
+  "P",
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  "E",
+  "L",
+  "S",
+  "A",
+  null,
+  null,
+  null,
+  "M",
+  "A",
+  "R",
+  "S",
+  "H",
+  null,
+  null,
+  "F",
+  "I",
+  "N",
+  null,
+  null,
+  "F",
+  "I",
+  "R",
+  "E",
+  "P",
+  "L",
+  "A",
+  "C",
+  "E",
+  null,
+  "M",
+  "I",
+  "N",
+  "C",
+  "E",
+  "S",
+  null,
+  "V",
+  "E",
+  "X",
+  null,
+  null,
+  "T",
+  "U",
+  "X",
+  null,
+  "E",
+  "X",
+  "C",
+  "H",
+  "A",
+  "N",
+  "G",
+  "E",
+  "D",
+  "I",
+  "G",
+  "I",
+  "T",
+  "S",
+  null,
+  "E",
+  "L",
+  "I",
+  null,
+  null,
+  "T",
+  "I",
+  "A",
+  null,
+  "O",
+  "T",
+  "O",
+  "O",
+  "L",
+  "E",
+  null,
+  "T",
+  "E",
+  "N",
+  "N",
+  "I",
+  "S",
+  "P",
+  "R",
+  "O",
+  null,
+  null,
+  "R",
+  "U",
+  "E",
+  null,
+  null,
+  "A",
+  "E",
+  "S",
+  "O",
+  "P",
+  null,
+  null,
+  null,
+  "R",
+  "F",
+  "I",
+  "D",
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  "F",
+  "O",
+  "R",
+  "T",
+  "U",
+  "N",
+  "E",
+  "C",
+  "O",
+  "O",
+  "K",
+  "I",
+  "E",
+  "E",
+  "T",
+  "T",
+  "A",
+  null,
+  "O",
+  "T",
+  "T",
+  "A",
+  "W",
+  "A",
+  null,
+  "P",
+  "I",
+  "C",
+  "A",
+  "S",
+  "E",
+  "M",
+  "I",
+  null,
+  "B",
+  "O",
+  "A",
+  "T",
+  "E",
+  "R",
+  null,
+  "E",
+  "W",
+  "E",
+  "S",
+  "P",
+  "A",
+  "I",
+  "R",
+  null,
+  "S",
+  "P",
+  "H",
+  "E",
+  "R",
+  "E",
+  null,
+  "C",
+  "I",
+  "T",
+  "Y"
+ ],
+ "clues": [
+  {
+   "direction": "Across",
+   "label": "1",
+   "text": "Mint green?",
+   "cells": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "5",
+   "text": "\"Oh, no, you didn't!\"",
+   "cells": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "11",
+   "text": "Sultan Haitham bin Tariq's land",
+   "cells": [
+    12,
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "15",
+   "text": "Quickly heat up, informally",
+   "cells": [
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "16",
+   "text": "Mother who \"calls\"",
+   "cells": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "17",
+   "text": "Miss",
+   "cells": [
+    28,
+    29,
+    30,
+    31
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "18",
+   "text": "Cup lip",
+   "cells": [
+    32,
+    33,
+    34,
+    35
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "19",
+   "text": "Worldly figures?",
+   "cells": [
+    37,
+    38,
+    39,
+    40,
+    41,
+    42
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "20",
+   "text": "Qatar's capital",
+   "cells": [
+    44,
+    45,
+    46,
+    47
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "21",
+   "text": "Clue found elsewhere in this puzzle",
+   "cells": [
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "24",
+   "text": "Arendellian princess",
+   "cells": [
+    68,
+    69,
+    70,
+    71
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "25",
+   "text": "Wetland",
+   "cells": [
+    75,
+    76,
+    77,
+    78,
+    79
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "29",
+   "text": "Humpback's fluke, e.g.",
+   "cells": [
+    82,
+    83,
+    84
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "31",
+   "text": "Clue found elsewhere in this puzzle",
+   "cells": [
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "35",
+   "text": "Prepares, as garlic",
+   "cells": [
+    97,
+    98,
+    99,
+    100,
+    101,
+    102
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "38",
+   "text": "Trouble",
+   "cells": [
+    104,
+    105,
+    106
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "39",
+   "text": "Bond wore a white one in \"Goldfinger\"",
+   "cells": [
+    109,
+    110,
+    111
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "40",
+   "text": "Something you might do after a first date ... or what you must do to the italicized clues to find their hidden partners",
+   "cells": [
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "44",
+   "text": "___ Lilly & Company",
+   "cells": [
+    128,
+    129,
+    130
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "45",
+   "text": "Pepa vis-à-vis Mirabel, in Disney's \"Encanto\"",
+   "cells": [
+    133,
+    134,
+    135
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "46",
+   "text": "Actor Peter of \"Becket\"",
+   "cells": [
+    137,
+    138,
+    139,
+    140,
+    141,
+    142
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "47",
+   "text": "Clue found elsewhere in this puzzle",
+   "cells": [
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "51",
+   "text": "Regret",
+   "cells": [
+    155,
+    156,
+    157
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "52",
+   "text": "\"Slow and steady wins the race\" source",
+   "cells": [
+    160,
+    161,
+    162,
+    163,
+    164
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "53",
+   "text": "___ chip (credit card tech)",
+   "cells": [
+    168,
+    169,
+    170,
+    171
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "56",
+   "text": "Clue found elsewhere in this puzzle",
+   "cells": [
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "64",
+   "text": "James or Jones of jazz",
+   "cells": [
+    192,
+    193,
+    194,
+    195
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "67",
+   "text": "It's home to both Senators and senators",
+   "cells": [
+    197,
+    198,
+    199,
+    200,
+    201,
+    202
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "68",
+   "text": "12-point unit, in typography",
+   "cells": [
+    204,
+    205,
+    206,
+    207
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "69",
+   "text": "Riveted rig",
+   "cells": [
+    208,
+    209,
+    210,
+    211
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "70",
+   "text": "Stiff straw hat",
+   "cells": [
+    213,
+    214,
+    215,
+    216,
+    217,
+    218
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "71",
+   "text": "Flock stock",
+   "cells": [
+    220,
+    221,
+    222,
+    223
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "72",
+   "text": "Noah's Ark grouping",
+   "cells": [
+    224,
+    225,
+    226,
+    227
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "73",
+   "text": "Realm",
+   "cells": [
+    229,
+    230,
+    231,
+    232,
+    233,
+    234
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "74",
+   "text": "Osaka, e.g.",
+   "cells": [
+    236,
+    237,
+    238,
+    239
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "1",
+   "text": "\"Squawk Box\" channel",
+   "cells": [
+    0,
+    16,
+    32,
+    48
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "2",
+   "text": "Mystique",
+   "cells": [
+    1,
+    17,
+    33,
+    49
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "3",
+   "text": "2% alternative",
+   "cells": [
+    2,
+    18,
+    34,
+    50
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "4",
+   "text": "Eco-friendly necklace fiber",
+   "cells": [
+    3,
+    19,
+    35,
+    51
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "5",
+   "text": "I'm working for heaven's sake!",
+   "cells": [
+    5,
+    21,
+    37,
+    53,
+    69
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "6",
+   "text": "Four are built in a game of mahjong",
+   "cells": [
+    6,
+    22,
+    38,
+    54,
+    70
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "7",
+   "text": "Canonized Norwegian king",
+   "cells": [
+    7,
+    23,
+    39,
+    55,
+    71,
+    87
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "8",
+   "text": "Very short pencils, e.g.",
+   "cells": [
+    8,
+    24,
+    40,
+    56
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "9",
+   "text": "Wonder Woman foe",
+   "cells": [
+    9,
+    25,
+    41,
+    57
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "10",
+   "text": "Chihuahua change",
+   "cells": [
+    10,
+    26,
+    42,
+    58
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "11",
+   "text": "Longtime friend",
+   "cells": [
+    12,
+    28,
+    44,
+    60,
+    76,
+    92
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "12",
+   "text": "Subject of a Warhol series",
+   "cells": [
+    13,
+    29,
+    45
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "13",
+   "text": "You'll find it at the base of a chimney",
+   "cells": [
+    14,
+    30,
+    46
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "14",
+   "text": "Govt. group employing cryptologists",
+   "cells": [
+    15,
+    31,
+    47
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "22",
+   "text": "Lift at the gym",
+   "cells": [
+    52,
+    68,
+    84,
+    100,
+    116
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "23",
+   "text": "\"Out\" crier",
+   "cells": [
+    59,
+    75,
+    91
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "26",
+   "text": "Baby's shaker",
+   "cells": [
+    77,
+    93,
+    109,
+    125,
+    141,
+    157
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "27",
+   "text": "\"___ me while I kiss this guy\" (famous misheard lyric)",
+   "cells": [
+    78,
+    94,
+    110,
+    126,
+    142
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "28",
+   "text": "Use curse words?",
+   "cells": [
+    79,
+    95,
+    111
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "29",
+   "text": "Extras at a Southern restaurant, colloquially",
+   "cells": [
+    82,
+    98,
+    114,
+    130,
+    146,
+    162
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "30",
+   "text": "It means business, in brief",
+   "cells": [
+    83,
+    99,
+    115
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "32",
+   "text": "\"___ been had!\"",
+   "cells": [
+    88,
+    104,
+    120
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "33",
+   "text": "Have a second go at",
+   "cells": [
+    89,
+    105,
+    121,
+    137
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "34",
+   "text": "Escape room objective",
+   "cells": [
+    90,
+    106,
+    122,
+    138
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "35",
+   "text": "All-out brawl",
+   "cells": [
+    97,
+    113,
+    129,
+    145,
+    161
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "36",
+   "text": "Grub",
+   "cells": [
+    101,
+    117,
+    133,
+    149
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "37",
+   "text": "Barbershop sound",
+   "cells": [
+    102,
+    118,
+    134,
+    150
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "41",
+   "text": "Bayou fish",
+   "cells": [
+    119,
+    135,
+    151
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "42",
+   "text": "It's big in Spain",
+   "cells": [
+    123,
+    139,
+    155,
+    171,
+    187
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "43",
+   "text": "Debtor's note",
+   "cells": [
+    124,
+    140,
+    156
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "44",
+   "text": "Something a pilot tries to meet or beat, in brief",
+   "cells": [
+    128,
+    144,
+    160
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "48",
+   "text": "\"That's cheating!\"",
+   "cells": [
+    147,
+    163,
+    179,
+    195,
+    211,
+    227
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "49",
+   "text": "Stock issuance event, for short",
+   "cells": [
+    148,
+    164,
+    180
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "50",
+   "text": "Rococo",
+   "cells": [
+    152,
+    168,
+    184,
+    200,
+    216,
+    232
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "54",
+   "text": "Like three vis-à-vis four",
+   "cells": [
+    169,
+    185,
+    201,
+    217,
+    233
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "55",
+   "text": "\"That's important to me\"",
+   "cells": [
+    170,
+    186,
+    202,
+    218,
+    234
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "57",
+   "text": "Takes badly?",
+   "cells": [
+    181,
+    197,
+    213,
+    229
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "58",
+   "text": "Sporty roof option",
+   "cells": [
+    182,
+    198,
+    214,
+    230
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "59",
+   "text": "State with the slogan \"Life Elevated\"",
+   "cells": [
+    183,
+    199,
+    215,
+    231
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "60",
+   "text": "Grp. whose members own around 80% of the world's known oil reserves",
+   "cells": [
+    188,
+    204,
+    220,
+    236
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "61",
+   "text": "Fuzzy fruit",
+   "cells": [
+    189,
+    205,
+    221,
+    237
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "62",
+   "text": "\"Ricochet\" rapper",
+   "cells": [
+    190,
+    206,
+    222,
+    238
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "63",
+   "text": "\"Hey, watch it!\"",
+   "cells": [
+    191,
+    207,
+    223,
+    239
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "64",
+   "text": "Mentalist's ability, in brief",
+   "cells": [
+    192,
+    208,
+    224
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "65",
+   "text": "Chinese restaurant freebie",
+   "cells": [
+    193,
+    209,
+    225
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "66",
+   "text": "Unwanted share cropping?",
+   "cells": [
+    194,
+    210,
+    226
+   ]
+  }
+ ]
+}
