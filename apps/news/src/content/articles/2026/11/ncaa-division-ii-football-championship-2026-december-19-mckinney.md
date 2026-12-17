@@ -3,7 +3,7 @@ title: "Division II Football Championship 2026: Dec. 19, 4 p.m. ET, McKinney"
 description: "Division II football final: Ferris St. vs. Harding, Dec. 19 at 4 p.m. ET in McKinney, Texas, on ESPNU. Semifinal scores, Stagg Bowl date and a printable."
 type: news
 publishedAt: "2026-11-26T11:40:00-05:00"
-updatedAt: "2026-12-15T23:15:00-05:00"
+updatedAt: "2026-12-17T17:30:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["division 2 football championship 2026", "ncaa d2 football playoffs 2026 schedule", "d2 national championship game 2026 time", "stagg bowl 2026"]
@@ -23,7 +23,7 @@ summary:
   - "The National Collegiate Athletic Association (NCAA) Division II football championship is Sat., Dec. 19, 2026, at McKinney Independent School District (ISD) Stadium in McKinney, Texas. Kickoff is 3 p.m. Central Time, 4 p.m. ET."
   - "The final is Ferris St. vs. Harding, a rematch of the 2025 final. Harding's schedule lists the game on ESPNU."
   - "The Dec. 12 semifinals are final: Ferris St. 42, UNC Pembroke 10, and Harding 42, Slippery Rock 35. Ferris State beat Harding 42-21 in the 2025 final."
-  - "The Division III semifinals are Dec. 19: Cortland vs. Baldwin Wallace at noon ET and Wis.-Whitewater vs. Wheaton (IL) at 3 p.m. ET. The Stagg Bowl is Sun., Jan. 3, 2027, in Salem, Va. The National Association of Intercollegiate Athletics (NAIA) final is also Dec. 19, in Fort Worth."
+  - "The Division III semifinals are Dec. 19: Cortland vs. Baldwin Wallace at noon ET and Wis.-Whitewater vs. Wheaton (IL) at 3 p.m. ET. The Stagg Bowl is Sun., Jan. 3, 2027, in Salem, Va. The National Association of Intercollegiate Athletics (NAIA) final is also Dec. 19, in Fort Worth, at 1 p.m. ET."
 faq:
   - q: "What channel is the Division II championship game on?"
     a: "ESPN's Nov. 10, 2026 release lists Division II football on ESPN+ and ESPNU from Nov. 21 to Dec. 19. NCAA.com listed both Dec. 12 semifinals on ESPN+. The Dec. 19 final is on ESPNU, per Harding University's schedule."
@@ -96,6 +96,10 @@ sources:
     url: "https://www.ncaa.com/brackets/football/d3/2026"
     publisher: "NCAA.com"
     date: "2026-12-16"
+  - title: "No. 4 Montana Tech, No. 7 Indiana Wesleyan to Meet Saturday in 71st NAIA Football Championship Game"
+    url: "https://www.naia.org/news/football/no-4-montana-tech-no-7-indiana-wesleyan-to-meet-saturday-in-71st-naia-football-championship-game/"
+    publisher: "National Association of Intercollegiate Athletics (NAIA)"
+    date: "2026-12-13"
 internalLinks:
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
@@ -135,7 +139,6 @@ assets:
       fill: { title: "Picks and scores", labels: ["Second round winners I followed", "Quarterfinal winners I followed", "My final pick", "Final score"] }
       unconfirmed:
         - { label: "Stagg Bowl kickoff time and channel", why: "Not yet announced" }
-        - { label: "NAIA final kickoff time", why: "Not yet posted" }
 downloads:
   - group: "Division II Football Championship 2026 Watch Guide printables"
     title: "Division II Football Championship 2026 Watch Guide"
@@ -210,12 +213,12 @@ Ferris State beat Harding 42-21 on Dec. 20, 2025, in McKinney, per Ferris State 
 | Level | Date | Site | Kickoff |
 |---|---|---|---|
 | NCAA Division II | Sat., Dec. 19, 2026 | McKinney ISD Stadium, McKinney, Texas | 4 p.m. ET (3 p.m. CT) |
-| National Association of Intercollegiate Athletics (NAIA) | Sat., Dec. 19, 2026 | Crowley ISD Multipurpose Stadium, Fort Worth, Texas | Not yet announced |
+| National Association of Intercollegiate Athletics (NAIA) | Sat., Dec. 19, 2026 | Crowley ISD Multipurpose Stadium, Fort Worth, Texas | No. 4 Montana Tech vs. No. 7 Indiana Wesleyan, 1 p.m. ET (12 p.m. CT, 11 a.m. MT, 10 a.m. PT) |
 | NCAA Division III semifinal | Sat., Dec. 19, 2026 | Not listed on the bracket | Cortland vs. Baldwin Wallace, 12 p.m. ET (11 a.m. CT, 10 a.m. MT, 9 a.m. PT) |
 | NCAA Division III semifinal | Sat., Dec. 19, 2026 | Not listed on the bracket | Wis.-Whitewater vs. Wheaton (IL), 3 p.m. ET (2 p.m. CT, 1 p.m. MT, 12 p.m. PT) |
 | NCAA Division III (Stagg Bowl) | Sun., Jan. 3, 2027 | Salem Stadium, Salem, Va. | Not yet announced |
 
-The NAIA says its game "will air on the NAIA family of broadcast networks at www.naia.org/watch." For Division III, ESPN's release lists "ESPN+/ESPNU*/ESPN (*Tape Delay)" from Nov. 21 to Jan. 3, with no channel yet set for the Stagg Bowl. The NCAA.com Division III bracket lists the Dec. 19 semifinals as "12/19 - 5:00PM UTC" and "12/19 - 8:00PM UTC" and the championship as "01/03" with a time to be announced (TBA); it names no host and no channel for the semifinals, so the semifinal channels are not listed. The quarterfinals are final: Wis.-Whitewater 31, Saint John's (MN) 14; Cortland 38, Endicott 22; Wheaton (IL) 41, Linfield 7; Baldwin Wallace 35, Wis.-Platteville 7.
+The NAIA's Dec. 13 release says "Kickoff is slated for Noon CT" and that the game "will air live on the NAIA Network at www.naianetwork.com (free registration)," with a YouTube simulcast. For Division III, ESPN's release lists "ESPN+/ESPNU*/ESPN (*Tape Delay)" from Nov. 21 to Jan. 3, with no channel yet set for the Stagg Bowl. The NCAA.com Division III bracket lists the Dec. 19 semifinals as "12/19 - 5:00PM UTC" and "12/19 - 8:00PM UTC" and the championship as "01/03" with a time to be announced (TBA); it names no host and no channel for the semifinals, so the semifinal channels are not listed. The quarterfinals are final: Wis.-Whitewater 31, Saint John's (MN) 14; Cortland 38, Endicott 22; Wheaton (IL) 41, Linfield 7; Baldwin Wallace 35, Wis.-Platteville 7.
 
 Last season, UW-River Falls beat North Central (Ill.) 24-14 in the Stagg Bowl on Jan. 4, 2026, at Tom Benson Hall of Fame Stadium in Canton, Ohio, per the AP and North Central College. The 2026 season's game moves to Salem.
 
