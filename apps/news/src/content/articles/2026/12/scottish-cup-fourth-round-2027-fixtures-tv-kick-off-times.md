@@ -2,8 +2,8 @@
 title: "Scottish Cup Fourth Round 2027: All 16 Ties, 5 Live on TV"
 description: "Scottish Cup fourth round is Jan. 15-18, 2027: Motherwell v Celtic Sun. at 4 p.m. UK. All 16 ties, TV kick-offs in ET and PT, and a free printable."
 type: news
-publishedAt: "2026-12-17T06:38:00-05:00"
-updatedAt: "2026-12-17T06:38:00-05:00"
+publishedAt: "2026-12-17T07:50:00-05:00"
+updatedAt: "2026-12-17T07:50:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["scottish cup fourth round 2027", "scottish cup tv picks january 2027", "motherwell v celtic scottish cup kick off", "ross county v rangers scottish cup tv"]

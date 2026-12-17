@@ -2,8 +2,8 @@
 title: "Hockey Night in Canada Is Now Saturday Night Hockey: January Games"
 description: "Sportsnet's Saturday Night Hockey replaced Hockey Night in Canada. All 29 January 2027 Saturday games with a Canadian team: ET start, TV, printable."
 type: news
-publishedAt: "2026-12-17T06:39:00-05:00"
-updatedAt: "2026-12-17T06:39:00-05:00"
+publishedAt: "2026-12-17T07:50:00-05:00"
+updatedAt: "2026-12-17T07:50:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["hockey night in canada tonight", "hockey night in canada schedule january 2027", "saturday night hockey schedule", "saturday night hockey sportsnet january 2027", "nhl games saturday canada tv"]
