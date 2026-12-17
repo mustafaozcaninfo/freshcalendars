@@ -3,6 +3,7 @@ title: "Holiday Tipping Guide 2026: Emily Post Amounts, USPS $20 Limit"
 description: "Emily Post suggests $15 to $80 for a doorman and $20 to $80 for a superintendent; USPS carriers may take noncash gifts up to $20. Printable checklist."
 type: explainer
 publishedAt: "2026-10-30T15:30:00-04:00"
+updatedAt: "2026-12-17T03:25:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["holiday tipping guide 2026", "how much to tip doorman for holidays", "holiday tips mail carrier", "how much to tip babysitter at Christmas"]
@@ -53,7 +54,7 @@ summary:
   - "Emily Post's guide has no entry for teachers, tutors or coaches; school gift rules vary, so check with the school."
 faq:
   - q: "Can I tip my mail carrier cash at Christmas?"
-    a: "No. The U.S. Postal Service (USPS) says employees may not accept cash, checks, money orders or cash equivalents. A non-cash gift worth $20 or less per occasion is allowed."
+    a: "No. The U.S. Postal Service (USPS) says employees may not accept cash, checks, money orders or cash equivalents, and its Dec. 2025 holiday ethics guide names Zelle, Venmo and credit card-branded gift cards. A non-cash gift worth $20 or less per occasion is allowed."
   - q: "How much should I tip a teacher?"
     a: "The Emily Post Institute's holiday guide has no amount for teachers. Gift rules vary by school, so ask the school what is allowed."
   - q: "Are these amounts required?"
@@ -65,6 +66,10 @@ sources:
   - title: "Current Employees - Ethics"
     url: "https://about.usps.com/who/legal/ethics/current-employees.htm"
     publisher: "U.S. Postal Service"
+  - title: "How to spread cheer, steer clear and have no fear"
+    url: "https://news.usps.com/2025/12/02/how-to-spread-cheer-steer-clear-and-have-no-fear/"
+    publisher: "USPS Employee News"
+    date: "2025-12-02"
   - title: "As the holidays near, here's a reminder about gifts"
     url: "https://news.usps.com/2024/12/03/as-the-holidays-near-heres-a-reminder-about-gifts/"
     publisher: "USPS Employee News"
@@ -138,6 +143,8 @@ Emily Post also says any gift or tip should come with "a short handwritten note 
 Emily Post lists a mail carrier as "small gift only" and points to USPS rules. The [USPS ethics page for current employees](https://about.usps.com/who/legal/ethics/current-employees.htm) says an employee "may accept a non-cash gift with a market value of $20 or less per occasion from a customer" but "not more than $50 worth of gifts from that same customer in a calendar year."
 
 Accepting "cash, including cash equivalents" is prohibited, and USPS gives Visa, Mastercard and American Express gift cards as examples. A [USPS Employee News reminder from Dec. 3, 2024](https://news.usps.com/2024/12/03/as-the-holidays-near-heres-a-reminder-about-gifts/) repeats the point: "Employees may not accept cash, checks, money orders or cash equivalents."
+
+The newest USPS holiday ethics guide, [published in USPS Employee News on Dec. 2, 2025](https://news.usps.com/2025/12/02/how-to-spread-cheer-steer-clear-and-have-no-fear/), names payment apps too: "Employees can never accept cash or cash equivalents such as Zelle, Venmo or credit card-branded gift cards." It also says "An employee must return a gift to the sender or pay its fair market value if it is valued at more than $20." So a Venmo or Zelle transfer to your carrier counts as cash, and a gift above $20 goes back to you or costs the carrier its value.
 
 Emily Post's USPS section adds that snacks and beverages or perishable gifts that are not part of a meal are allowed, and small gifts should be "clearly no more than $20 in value." Perishable gifts worth more "must be shared with the entire branch." If you are also mailing presents, see the [USPS holiday shipping deadlines for 2026](/news/usps-holiday-shipping-deadlines-2026/).
 
