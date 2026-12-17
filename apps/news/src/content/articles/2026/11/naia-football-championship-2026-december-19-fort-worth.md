@@ -3,7 +3,7 @@ title: "NAIA Football Championship 2026: Montana Tech vs. Indiana Wesleyan"
 description: "Montana Tech plays Indiana Wesleyan Dec. 19, noon CT, in Fort Worth for the National Association of Intercollegiate Athletics (NAIA) title. TV, scores."
 type: news
 publishedAt: "2026-11-30T16:42:00-05:00"
-updatedAt: "2026-12-16T03:25:00-05:00"
+updatedAt: "2026-12-17T17:30:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["naia football championship 2026", "naia football playoffs 2026 bracket", "naia national championship game 2026 time", "naia quarterfinals 2026"]
@@ -18,15 +18,13 @@ assets:
     group: naia-football-championship-2026
     title: "NAIA Football Championship 2026 Watch Guide: Dec. 19 Final"
     subtitle: "Montana Tech vs. Indiana Wesleyan in Fort Worth"
-    note: "Source: NAIA (naia.org), Dec. 13, 2026 title game release. Ticket prices for 2026 were not announced."
+    note: "Source: NAIA (naia.org), Dec. 13, 2026 title game release."
     description: "A watch guide for the 2026 NAIA football national final: Montana Tech against Indiana Wesleyan on Dec. 19 in Fort Worth, with space for your score pick."
     alt: "Printable NAIA football championship 2026 watch guide for the Dec. 19 final, Montana Tech against Indiana Wesleyan, in Fort Worth"
     data:
       events:
         - { start: "2026-12-19T12:00-06:00", title: "NAIA Football National Championship: No. 4 Montana Tech vs. No. 7 Indiana Wesleyan", detail: "Crowley ISD Multipurpose Stadium, Fort Worth, Texas", channel: "NAIA Network (naianetwork.com)", stream: "YouTube (youtube.com/playnaia)", airing: live, src: 12, quote: ["Dec. 19", "Kickoff is slated for Noon CT"] }
       fill: { title: "My score pick", labels: ["Montana Tech", "Indiana Wesleyan", "National champion"] }
-      unconfirmed:
-        - { label: "2026 ticket prices", why: "The NAIA had not posted them on naia.org as of Dec. 16, 2026" }
 hero:
   src: ../../../../assets/news/naia-football-championship-2026-december-19-fort-worth/naia-football-championship-2026-december-19-fort-worth.webp
   alt: "NAIA football championship 2026 semifinalist Benedictine on the field against Tabor in a 2013 game"
@@ -40,21 +38,31 @@ hero:
     authorUrl: "https://commons.wikimedia.org/wiki/User:Paulmcdonald"
 summary:
   - "No. 4 Montana Tech meets No. 7 Indiana Wesleyan in the 71st NAIA Football National Championship Game on Saturday, Dec. 19, 2026, at Crowley Independent School District (ISD) Multipurpose Stadium in Fort Worth, Texas. Kickoff is noon Central Time (CT), 1 p.m. ET."
-  - "Indiana Wesleyan beat No. 3 Benedictine (Kan.) 31-13 on Dec. 12 to reach its first NAIA national championship game. Montana Tech beat No. 9 Lindsey Wilson (Ky.) 38-22 at Butte, Mont."
+  - "Indiana Wesleyan beat No. 3 Benedictine (Kan.) 31-13 on Dec. 12 to reach its first NAIA national championship game. Montana Tech beat No. 9 Lindsey Wilson (Ky.) 38-22 at Butte, Mont. Both teams are 13-1 and seek their first Red Banner."
   - "The game airs live on the NAIA Network at naianetwork.com (free registration), with simulcast coverage on YouTube. A two-hour pregame show starts at 10 a.m. CT."
   - "Defending champion Grand View (Iowa) lost to Lindsey Wilson in the second round."
 faq:
   - q: "What time is the 2026 NAIA football championship game?"
     a: "Kickoff is slated for noon CT on Saturday, Dec. 19, which is 1 p.m. ET, 11 a.m. Mountain Time and 10 a.m. Pacific Time, per the NAIA. Pregame starts at 10 a.m. CT."
   - q: "Who plays in the 2026 NAIA football championship game?"
-    a: "No. 4 Montana Tech and No. 7 Indiana Wesleyan, per the NAIA. Indiana Wesleyan is 13-1 and in its first national championship game."
+    a: "No. 4 Montana Tech and No. 7 Indiana Wesleyan, per the NAIA. Both teams are 13-1, and Indiana Wesleyan is in its first national championship game."
   - q: "Where is the 2026 NAIA football championship game?"
     a: "At Crowley ISD Multipurpose Stadium in Fort Worth, Texas, for the second straight year, per the NAIA."
   - q: "How do I watch the NAIA football championship game?"
     a: "The NAIA said the game airs live on the NAIA Network at naianetwork.com (free registration), with simulcast coverage on YouTube at youtube.com/playnaia. A two-hour pregame show, hosted by Victory Sports Network's Jason Dannelly, airs on both from 10 a.m. CT. Brant Freeman calls the game with commentary from Keith Moreland and sideline reporting by Hayley Lewis."
   - q: "How much are NAIA championship tickets in 2026?"
-    a: "The NAIA had not posted 2026 prices on naia.org as of Dec. 16. Tickets and parking passes are ordered through GoFan, and parking is included with tickets, per the NAIA's visitor guide. In 2025 an adult ticket was $32, an NAIA student $22 and a child $16.75, with parking at $11."
+    a: "Per the NAIA on Dec. 17, an adult general admission ticket is $32.50, an NAIA student ticket (ID required) $22 and a youth ticket (ages 5-12) $16.75, with processing fees included. Parking is a separate $11 pass, and fans who already bought tickets return to GoFan to add one."
+  - q: "What time do the gates open for the NAIA championship game?"
+    a: "Stadium gates open at 10 a.m. CT and the parking lot opens at 8 a.m. CT, per the NAIA on Dec. 17. Tailgating is permitted in the stadium parking lot, and a clear bag policy is in effect."
 sources:
+  - title: "Know Before You Go: 2026 NAIA Football National Championship Game in Fort Worth"
+    url: "https://www.naia.org/news/football/know-before-you-go-2026-naia-football-national-championship-game-in-fort-worth/"
+    publisher: "National Association of Intercollegiate Athletics (NAIA)"
+    date: "2026-12-17"
+  - title: "2026 NAIA Football Championship Game Media Guide"
+    url: "https://www.naia.org/news/football/2026-naia-football-championship-game-media-guide/"
+    publisher: "National Association of Intercollegiate Athletics (NAIA)"
+    date: "2026-12-16"
   - title: "Indiana Wesleyan puts NAIA's Top Offense on Championship Stage"
     url: "https://www.naia.org/news/football/indiana-wesleyan-puts-naias-top-offense-on-championship-stage/"
     publisher: "National Association of Intercollegiate Athletics (NAIA)"
@@ -167,7 +175,7 @@ Both semifinals were played Saturday, Dec. 12, at the home sites of the higher s
 | No. 7 Indiana Wesleyan at No. 3 Benedictine (Kan.) | Atchison, Kan. | Indiana Wesleyan 31, Benedictine 13 |
 | No. 9 Lindsey Wilson (Ky.) at No. 4 Montana Tech | Alumni Coliseum, Butte, Mont. | Montana Tech 38, Lindsey Wilson 22 |
 
-Indiana Wesleyan, 13-1, reaches its first NAIA national championship game, per the NAIA's Dec. 12 recap.
+Indiana Wesleyan, 13-1, reaches its first NAIA national championship game, per the NAIA's Dec. 12 recap. Montana Tech is also 13-1: both teams are seeking their first Red Banner, per the NAIA's Dec. 16 media guide.
 
 ## NAIA quarterfinals 2026: results
 
@@ -209,7 +217,27 @@ Grand View (Iowa) beat Keiser (Fla.) 22-16 on Saturday, Dec. 20, 2025, at Crowle
 
 ## Tickets for the NAIA final
 
-The NAIA had not posted 2026 prices on naia.org as of Dec. 16, and no gate time was posted either. Its Football Visitor Guide says tickets and parking passes are ordered through [GoFan](https://gofan.co/event/6905010?schoolId=MO101345), and that parking is included with tickets. In 2025, an adult ticket was $32, an NAIA student $22, a child $16.75 and parking $11, per the NAIA.
+The NAIA's Dec. 17 "Know Before You Go" guide lists these prices, which include processing fees, through [GoFan](https://gofan.co/event/6905010?schoolId=MO101345):
+
+| Ticket | Price |
+|---|---|
+| Adult general admission | $32.50 |
+| NAIA student (ID required) | $22 |
+| Youth general admission (ages 5-12) | $16.75 |
+| Parking pass | $11 |
+
+Parking is a separate pass: fans who already bought game tickets return to GoFan to buy one, per the NAIA.
+
+## Gates, parking and tailgating for the NAIA final
+
+| Item | Time or rule |
+|---|---|
+| Parking lot opens | 8 a.m. CT |
+| Stadium gates open | 10 a.m. CT |
+| Pregame on air | 10 a.m. CT |
+| Kickoff | Noon CT |
+| Tailgating | Permitted in the stadium parking lot |
+| Bags | Clear bag policy in effect |
 
 ## Printable NAIA football championship watch guide
 
