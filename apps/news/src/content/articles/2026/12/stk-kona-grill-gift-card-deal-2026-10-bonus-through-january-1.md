@@ -74,7 +74,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [benihana-gift-card-deal-2026-10-bonus-through-january-1, flemings-gift-card-deal-2026-20-bonus-card-through-december-31, restaurant-gift-card-deals-2026-bonus-cards-cheesecake-factory-panera-red-robin]
+related: [benihana-gift-card-deal-2026-10-bonus-through-january-1, melting-pot-donate-and-dine-2026-give-20-get-30-through-december-27, restaurant-gift-card-deals-2026-bonus-cards-cheesecake-factory-panera-red-robin]
 downloads:
   - group: "STK and Kona Grill Gift Card Deal 2026 printables"
     title: "STK and Kona Grill Gift Card Deal 2026: Bonus Dates"

@@ -93,7 +93,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/february-calendars.html"
     label: "February 2027 printable calendar"
-related: [topgolf-black-friday-2026-20-percent-off-gift-cards-open-9-am, lucky-strike-gift-card-deal-2026-25-bonus-on-100-through-december-27, main-event-gift-card-deal-2026-10-bonus-card-per-50-through-december-31]
+related: [massage-envy-gift-card-deal-2026-free-40-promo-card-with-150, lucky-strike-gift-card-deal-2026-25-bonus-on-100-through-december-27, main-event-gift-card-deal-2026-10-bonus-card-per-50-through-december-31]
 downloads:
   - group: "Topgolf Gift Card Deal December 2026 printables"
     title: "Topgolf Gift Card Deal December 2026: Bonus Hour Dates"

@@ -77,7 +77,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [flemings-gift-card-deal-2026-20-bonus-card-through-december-31, eddie-merlots-gift-card-deal-2026-25-bonus-per-100-online, del-friscos-gift-card-deal-2026-two-50-reward-cards-per-250]
+related: [flemings-gift-card-deal-2026-20-bonus-card-through-december-31, eddie-merlots-gift-card-deal-2026-25-bonus-per-100-online, mortons-christmas-2026-chateaubriand-dinner-179-for-two]
 downloads:
   - group: "Ruth's Chris Gift Card Promotion 2026 printables"
     title: "Ruth's Chris Gift Card Promotion 2026: Bonus and Holiday Sides Dates"

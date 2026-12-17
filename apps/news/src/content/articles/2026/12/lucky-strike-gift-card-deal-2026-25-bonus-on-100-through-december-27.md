@@ -89,7 +89,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [dave-and-busters-gift-card-deal-2026-10-bonus-through-december-31, chuck-e-cheese-gift-card-deal-2026-1000-bonus-e-tickets-through-december-31, cinemark-gift-card-deal-2026-5-bonus-with-40-through-december-31]
+related: [dave-and-busters-gift-card-deal-2026-10-bonus-through-december-31, chuck-e-cheese-gift-card-deal-2026-1000-bonus-e-tickets-through-december-31, hand-and-stone-gift-card-deal-2026-bonus-card-up-to-75]
 downloads:
   - group: "Lucky Strike Gift Card Deal 2026 printables"
     title: "Lucky Strike Gift Card Deal 2026: Bonus and New Year's Eve Dates"
