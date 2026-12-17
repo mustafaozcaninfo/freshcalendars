@@ -92,7 +92,7 @@ internalLinks:
     label: "printable weekly calendar"
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
-related: [cleveland-cavaliers-schedule-november-2026-game-times-tv-nba-cup-printable, celtics-schedule-december-2026-game-times-tv-christmas-printable, knicks-schedule-december-2026-game-times-tv-christmas-printable]
+related: [cleveland-cavaliers-schedule-november-2026-game-times-tv-nba-cup-printable, celtics-schedule-december-2026-game-times-tv-christmas-printable, cleveland-cavaliers-schedule-january-2027-game-times-tv-printable]
 draft: false
 ---
 
