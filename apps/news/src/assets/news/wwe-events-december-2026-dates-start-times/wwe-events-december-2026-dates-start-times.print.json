@@ -1,7 +1,7 @@
 {
   "v": 3,
   "kit": "watch-guide",
-  "hash": "2de099f4ba292822",
+  "hash": "8583cd2cec8476aa",
   "files": [
     "/news/downloads/wwe-december-2026/wwe-december-2026-watch-guide.pdf"
   ],
@@ -12,9 +12,15 @@
     "6:30 p.m.",
     "5:30 p.m.",
     "4:30 p.m.",
+    "12:30 a.m.",
+    "11:30 p.m.",
+    "10:30 p.m.",
+    "7:30 p.m.",
     "7 p.m.",
     "6 p.m.",
     "5 p.m.",
-    "3:30 p.m."
+    "3:30 p.m.",
+    "9:30 p.m.",
+    "8:30 p.m."
   ]
 }
