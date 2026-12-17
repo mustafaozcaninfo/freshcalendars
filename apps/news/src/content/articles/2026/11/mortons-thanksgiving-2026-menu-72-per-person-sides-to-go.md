@@ -73,7 +73,7 @@ internalLinks:
     label: "When is Thanksgiving 2026?"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [restaurants-open-thanksgiving-2026-hours-by-chain, bob-evans-thanksgiving-2026-farmhouse-feast-order-by-november-25, cracker-barrel-holiday-menu-2026-thanksgiving-heat-and-serve]
+related: [restaurants-open-thanksgiving-2026-hours-by-chain, bob-evans-thanksgiving-2026-farmhouse-feast-order-by-november-25, mortons-christmas-2026-chateaubriand-dinner-179-for-two]
 downloads:
   - group: "Morton's Thanksgiving 2026 Dinner and Sides Planner printables"
     title: "Morton's Thanksgiving 2026 Dinner and Sides Planner"
