@@ -180,7 +180,7 @@ ESPN's schedule lists six men's games on national channels, from 2 p.m. ET (Flor
 
 ## What is on TV Saturday, Dec. 19?
 
-The Football Championship Subdivision (FCS) semifinals and the NCAA Division II final are Saturday. See [FCS playoffs 2026 bracket and schedule](/news/fcs-playoffs-2026-bracket-schedule-dates-championship-nashville/) and [NCAA Division II football championship, Dec. 19, in McKinney](/news/ncaa-division-ii-football-championship-2026-december-19-mckinney/). No NFL game is scheduled Friday. The weekend's Premier League matches are in [Premier League fixtures, Dec. 19 to 21](/news/premier-league-fixtures-december-19-21-2026-kickoff-times-tv/). Thursday's list is in [sports on TV today, Dec. 17](/news/sports-on-tv-today-december-17-2026/).
+The Football Championship Subdivision (FCS) semifinals and the NCAA Division II final are Saturday. See [FCS playoffs 2026 bracket and schedule](/news/fcs-playoffs-2026-bracket-schedule-dates-championship-nashville/) and [NCAA Division II football championship, Dec. 19, in McKinney](/news/ncaa-division-ii-football-championship-2026-december-19-mckinney/). No NFL game is scheduled Friday. The weekend's Premier League matches are in [Premier League fixtures, Dec. 19 to 21](/news/premier-league-fixtures-december-19-21-2026-kickoff-times-tv/). Saturday's full list is in [sports on TV today, Dec. 19](/news/sports-on-tv-today-december-19-2026/). Thursday's list is in [sports on TV today, Dec. 17](/news/sports-on-tv-today-december-17-2026/).
 
 ## Printable sports on TV sheet for Friday
 
