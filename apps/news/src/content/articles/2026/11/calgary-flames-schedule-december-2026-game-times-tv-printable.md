@@ -86,7 +86,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [vancouver-canucks-schedule-december-2026-game-times-tv-printable, edmonton-oilers-schedule-december-2026-game-times-tv-printable, winnipeg-jets-schedule-december-2026-game-times-tv-printable]
+related: [vancouver-canucks-schedule-december-2026-game-times-tv-printable, edmonton-oilers-schedule-december-2026-game-times-tv-printable, calgary-flames-schedule-january-2027-game-times-tv-printable]
 draft: false
 ---
 

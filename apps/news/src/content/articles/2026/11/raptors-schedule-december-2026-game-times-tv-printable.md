@@ -122,7 +122,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "printable weekly calendar"
-related: [raptors-schedule-november-2026-game-times-tv-nba-cup-printable, san-antonio-spurs-schedule-december-2026-game-times-tv-christmas-printable, toronto-maple-leafs-schedule-december-2026-game-times-tv-printable]
+related: [raptors-schedule-november-2026-game-times-tv-nba-cup-printable, san-antonio-spurs-schedule-december-2026-game-times-tv-christmas-printable, raptors-schedule-january-2027-game-times-tv-printable]
 draft: false
 ---
 
