@@ -73,7 +73,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [scottish-league-cup-final-2026-hibs-rangers-kick-off-time-tv, premier-league-boxing-day-2026-fixtures-kickoff-times-tv]
+related: [scottish-league-cup-final-2026-hibs-rangers-kick-off-time-tv, premier-league-boxing-day-2026-fixtures-kickoff-times-tv, scottish-cup-fourth-round-2027-fixtures-tv-kick-off-times]
 downloads:
   - group: "Old Firm Derby 2027 Watch Guide printables"
     title: "Old Firm Derby 2027 Watch Guide: Rangers v Celtic, Jan. 3"
