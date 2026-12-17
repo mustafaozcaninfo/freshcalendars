@@ -54,7 +54,7 @@ internalLinks:
     label: "When is Christmas Day?"
   - href: "/when-is/new-years-eve/"
     label: "When is New Year's Eve?"
-related: [uk-parliament-christmas-recess-2026-december-17-return-january-5, whats-open-boxing-day-2026-uk-bank-holiday-monday-december-28, post-office-uk-christmas-opening-hours-2026]
+related: [uk-parliament-christmas-recess-2026-december-17-return-january-5, whats-open-boxing-day-2026-uk-bank-holiday-monday-december-28, uk-christmas-bin-collections-2026-by-council]
 downloads:
   - group: "UK Christmas and New Year Leave Planner printables"
     title: "UK Christmas and New Year Leave Planner, 2026 to 2027"

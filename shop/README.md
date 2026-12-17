@@ -883,3 +883,12 @@ Products and guides created since Nov. 30 (`GET products`, `GET articles`), join
 - **Top new products:** VOD 15.6 in digital calendar 40 sessions, Hoocen 15.6 in 27, Brave Elk one-page-per-day planner 15.
 - **Guides:** 27 of the 79 published since Nov. 30 had a ChatGPT session and 43 had a session from any source. Best: `digital-calendars-under-100` 9, `digital-calendars-under-200` 6, `15-inch-digital-calendars-no-subscription` 5; `15-inch-digital-calendars-under-100` had 3 within a day of going live. Alternatives guides draw little from ChatGPT and more overall (`clever-fox-planner-alternatives` 3 and 14).
 - **Day of Dec. 13** (`ai_traffic.py`): 254 assistant visits (104 clicked), 149 search visits, 192 retailer clicks, the highest day since Dec. 8.
+
+### Back to the subject: waves 4 to 6 closed, last advent row off the homepage (Dec. 17, 2026)
+
+The owner's order after the read of Dec. 17 (products created Dec. 9 to 16, `analytics/clicks` of Dec. 3 to 16, Clarity exports of Dec. 9 to 16).
+
+- **Risers, clicks in Dec. 3 to 9 against Dec. 10 to 16:** NGTeco 21.5 in digital calendar 4 to 19, Hoocen 15.6 in 6 to 15, Bulldex 21.5 in 4 to 9, JSUSOU 32 in 0 to 7, two new daily planners 0 to 7 and 0 to 6. Total clicks 1,260 and 1,201, on 741 and 798 products.
+- **New pages by kind:** planners 481 pages and 111 clicks, paper calendars 1,364 and 156, digital calendars and clocks 134 and 9, outside the subject 824 and 16 (office furniture and equipment 527 and 2).
+- **Done:** 19 open wave 6 cells dropped in `data/cells.json`; `ROUTINES.md` has the order ("Back to the subject") and the candidates scan is limited to the subject; `reports/learned.md` has the numbers. The 29 live cells of waves 4 to 6 keep their pages until the verdict of Dec. 21.
+- **Homepage:** section 192 ("Most Searched Advent Calendars This Week") switched off, not deleted; no advent row is left on. Backup `home-sections-2026-12-17-before-advent-row-off.json`. The Christmas gift rows (221, 24) stay until Dec. 25.
