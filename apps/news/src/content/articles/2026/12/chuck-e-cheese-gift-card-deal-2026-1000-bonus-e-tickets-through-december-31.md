@@ -81,7 +81,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [chuck-e-cheese-black-friday-2026-2000-bonus-e-tickets, lucky-strike-gift-card-deal-2026-25-bonus-on-100-through-december-27, dave-and-busters-gift-card-deal-2026-10-bonus-through-december-31]
+related: [chuck-e-cheese-black-friday-2026-2000-bonus-e-tickets, lucky-strike-gift-card-deal-2026-25-bonus-on-100-through-december-27, rainforest-cafe-gift-card-deal-2026-two-10-reward-cards-per-50]
 downloads:
   - group: "Chuck E. Cheese Gift Card Deal 2026 printables"
     title: "Chuck E. Cheese Gift Card Deal 2026: Dates and Holiday Hours"
