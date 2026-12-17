@@ -78,7 +78,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [carrabbas-gift-card-deal-december-2026-two-10-bonus-cards-by-december-27, red-lobster-gift-card-deal-2026-10-bonus-coupon-through-december-31, del-friscos-gift-card-deal-2026-two-50-reward-cards-per-250]
+related: [carrabbas-gift-card-deal-december-2026-two-10-bonus-cards-by-december-27, ruths-chris-gift-card-deal-2026-10-percent-bonus-on-300-through-december-31, del-friscos-gift-card-deal-2026-two-50-reward-cards-per-250]
 downloads:
   - group: "Eddie Merlot's Gift Card Deal 2026 printables"
     title: "Eddie Merlot's Gift Card Deal 2026: Bonus Card Dates"
