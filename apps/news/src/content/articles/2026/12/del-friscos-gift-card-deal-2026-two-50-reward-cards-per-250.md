@@ -81,7 +81,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [flemings-gift-card-deal-2026-20-bonus-card-through-december-31, eddie-merlots-gift-card-deal-2026-25-bonus-per-100-online, perrys-steakhouse-gift-card-deal-2026-25-reward-card-per-125]
+related: [flemings-gift-card-deal-2026-20-bonus-card-through-december-31, eddie-merlots-gift-card-deal-2026-25-bonus-per-100-online, ruths-chris-gift-card-deal-2026-10-percent-bonus-on-300-through-december-31]
 downloads:
   - group: "Del Frisco's Gift Card Deal 2026 printables"
     title: "Del Frisco's Gift Card Deal 2026: Reward Card Dates"
