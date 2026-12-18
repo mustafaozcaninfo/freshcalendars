@@ -79,7 +79,7 @@ Count the four slots from the left and read the ladder top to bottom. The six st
 | 3 | 2 |
 | 4 | 1 |
 
-Slot 2 and slot 4 move once each, and slots 1 and 3 do the rest. Rung 3 is the only step that touches the last letter, so a clue that stalls the fourth slot is likely rung 3. The slot order never repeats back to back: no slot changes on two steps in a row.
+Slot 2 and slot 4 move once each. Slots 1 and 3 do the rest of the work, two changes apiece, and the first of them comes on the very first rung. Rung 3 is the only step that touches the last letter, so a clue that stalls the fourth slot is likely rung 3. The slot order never repeats back to back: no slot changes on two steps in a row.
 
 ## LinkedIn games and how many sources agree for Dec. 18, 2026
 
@@ -120,4 +120,4 @@ Last chance to look away.
 
 Pinpoint's clues are Party, Card, Computer, Arcade and Role-playing, and each one pairs with the word "game". The Crossclimb ladder opens on Game and ends on Bird, and the end-word clue asks for a two-word phrase for an animal hunted for food, like a quail or pheasant: game bird.
 
-Between the ends, the words drift from "Ditto!" to sand and a band, so the theme lives only at the top and bottom. The Role-playing clue points at the G in role-playing game, which is the same word again.
+One word ties them. Between the ends, the words drift from "Ditto!" to sand and a band, so the theme lives only at the top and bottom. The Role-playing clue points at the G in role-playing game, which is the same word again.
