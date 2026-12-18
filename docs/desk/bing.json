@@ -1,13 +1,7 @@
 {
- "generatedAt": "2026-12-17T15:50:05.620Z",
+ "generatedAt": "2026-12-18T09:16:14.046Z",
  "site": "https://freshcalendars.com/",
  "daily": [
-  {
-   "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
-   "Clicks": 2,
-   "Date": "/Date(1755388800000)/",
-   "Impressions": 4637
-  },
   {
    "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
    "Clicks": 3,
@@ -2917,6 +2911,12 @@
    "Clicks": 593,
    "Date": "/Date(1797292800000)/",
    "Impressions": 41910
+  },
+  {
+   "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+   "Clicks": 649,
+   "Date": "/Date(1797379200000)/",
+   "Impressions": 45669
   }
  ],
  "queries": [
@@ -3841,6 +3841,14 @@
    "ctr": 0.05504587155963303
   },
   {
+   "key": "nascar 2027 schedule printable",
+   "clicks": 6,
+   "impressions": 108,
+   "posW": 490,
+   "position": 4.537037037037037,
+   "ctr": 0.05555555555555555
+  },
+  {
    "key": "ny giants 2026 schedule printable",
    "clicks": 1,
    "impressions": 108,
@@ -3993,14 +4001,6 @@
    "ctr": 0.1
   },
   {
-   "key": "nascar 2027 schedule printable",
-   "clicks": 4,
-   "impressions": 79,
-   "posW": 316,
-   "position": 4,
-   "ctr": 0.05063291139240506
-  },
-  {
    "key": "what time does the grey cup start on sunday",
    "clicks": 3,
    "impressions": 77,
@@ -4065,19 +4065,19 @@
    "ctr": 0.013888888888888888
   },
   {
-   "key": "snl 11/14/26",
-   "clicks": 1,
-   "impressions": 69,
-   "posW": 276,
-   "position": 4,
-   "ctr": 0.014492753623188406
-  },
-  {
    "key": "focker in law release",
    "clicks": 1,
    "impressions": 69,
    "posW": 345,
    "position": 5,
+   "ctr": 0.014492753623188406
+  },
+  {
+   "key": "snl 11/14/26",
+   "clicks": 1,
+   "impressions": 69,
+   "posW": 276,
+   "position": 4,
    "ctr": 0.014492753623188406
   },
   {
@@ -4095,14 +4095,6 @@
    "posW": 585,
    "position": 9,
    "ctr": 0.03076923076923077
-  },
-  {
-   "key": "2028 calendar printable free",
-   "clicks": 4,
-   "impressions": 65,
-   "posW": 469,
-   "position": 7.2153846153846155,
-   "ctr": 0.06153846153846154
   },
   {
    "key": "free printable calendar 2026 pdf",
@@ -4161,19 +4153,19 @@
    "ctr": 0.015873015873015872
   },
   {
-   "key": "connections november 26",
-   "clicks": 2,
-   "impressions": 63,
-   "posW": 504,
-   "position": 8,
-   "ctr": 0.031746031746031744
-  },
-  {
    "key": "meijer thanksgiving hours 2026",
    "clicks": 2,
    "impressions": 63,
    "posW": 189,
    "position": 3,
+   "ctr": 0.031746031746031744
+  },
+  {
+   "key": "connections november 26",
+   "clicks": 2,
+   "impressions": 63,
+   "posW": 504,
+   "position": 8,
    "ctr": 0.031746031746031744
   },
   {
@@ -4185,14 +4177,6 @@
    "ctr": 0.08064516129032258
   },
   {
-   "key": "connections november 24",
-   "clicks": 2,
-   "impressions": 62,
-   "posW": 434,
-   "position": 7,
-   "ctr": 0.03225806451612903
-  },
-  {
    "key": "is tj maxx open on thanksgiving",
    "clicks": 2,
    "impressions": 62,
@@ -4201,12 +4185,12 @@
    "ctr": 0.03225806451612903
   },
   {
-   "key": "2027 calendar with weeks numbered",
-   "clicks": 6,
-   "impressions": 60,
-   "posW": 120,
-   "position": 2,
-   "ctr": 0.1
+   "key": "connections november 24",
+   "clicks": 2,
+   "impressions": 62,
+   "posW": 434,
+   "position": 7,
+   "ctr": 0.03225806451612903
   },
   {
    "key": "mhsaa football finals schedule",
@@ -4214,6 +4198,14 @@
    "impressions": 60,
    "posW": 180,
    "position": 3,
+   "ctr": 0.1
+  },
+  {
+   "key": "2027 calendar with weeks numbered",
+   "clicks": 6,
+   "impressions": 60,
+   "posW": 120,
+   "position": 2,
    "ctr": 0.1
   },
   {
@@ -4518,6 +4510,14 @@
    "impressions": 36,
    "posW": 108,
    "position": 3,
+   "ctr": 0.05555555555555555
+  },
+  {
+   "key": "2028 calendar printable free",
+   "clicks": 2,
+   "impressions": 36,
+   "posW": 324,
+   "position": 9,
    "ctr": 0.05555555555555555
   },
   {
@@ -4937,7 +4937,7 @@
    "ctr": 0.13333333333333333
   },
   {
-   "key": "operation shoebox 2026",
+   "key": "tube strike november 26 2026",
    "clicks": 2,
    "impressions": 14,
    "posW": 28,
@@ -4945,7 +4945,7 @@
    "ctr": 0.14285714285714285
   },
   {
-   "key": "tube strike november 26 2026",
+   "key": "operation shoebox 2026",
    "clicks": 2,
    "impressions": 14,
    "posW": 28,
@@ -5281,19 +5281,19 @@
    "ctr": 0.6666666666666666
   },
   {
-   "key": "rugby nations championship 2026 kick off today",
-   "clicks": 2,
-   "impressions": 2,
-   "posW": 8,
-   "position": 4,
-   "ctr": 1
-  },
-  {
    "key": "when is strictly final 2026",
    "clicks": 2,
    "impressions": 2,
    "posW": 12,
    "position": 6,
+   "ctr": 1
+  },
+  {
+   "key": "rugby nations championship 2026 kick off today",
+   "clicks": 2,
+   "impressions": 2,
+   "posW": 8,
+   "position": 4,
    "ctr": 1
   },
   {
@@ -7406,24 +7406,6 @@
  "crawl": [
   {
    "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
-   "AllOtherCodes": 366,
-   "BlockedByRobotsTxt": 1,
-   "Code2xx": 4184,
-   "Code301": 196,
-   "Code302": 58,
-   "Code4xx": 54,
-   "Code5xx": 2,
-   "ConnectionTimeout": 0,
-   "ContainsMalware": 0,
-   "CrawledPages": 7651,
-   "CrawlErrors": 74,
-   "Date": "/Date(1794787200000)/",
-   "DnsFailures": 0,
-   "InIndex": 4007,
-   "InLinks": 427
-  },
-  {
-   "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
    "AllOtherCodes": 363,
    "BlockedByRobotsTxt": 1,
    "Code2xx": 4177,
@@ -7943,6 +7925,24 @@
    "DnsFailures": 0,
    "InIndex": 11869,
    "InLinks": 2324
+  },
+  {
+   "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+   "AllOtherCodes": 1610,
+   "BlockedByRobotsTxt": 660,
+   "Code2xx": 13250,
+   "Code301": 765,
+   "Code302": 57,
+   "Code4xx": 60,
+   "Code5xx": 5,
+   "ConnectionTimeout": 0,
+   "ContainsMalware": 0,
+   "CrawledPages": 10861,
+   "CrawlErrors": 53,
+   "Date": "/Date(1797465600000)/",
+   "DnsFailures": 0,
+   "InIndex": 12261,
+   "InLinks": 2495
   }
  ],
  "failed": []

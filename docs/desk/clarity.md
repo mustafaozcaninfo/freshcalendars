@@ -1,6 +1,6 @@
 # Microsoft Clarity (generated, do not edit)
 
-Read 2026-12-17T09:15 UTC from the Clarity Data Export API, last 24 hours (UTC). Sessions are Clarity's; bot sessions are counted apart. Heatmaps and recordings are in the Clarity dashboard. Source: `scripts/news-clarity.mjs`, daily.
+Read 2026-12-18T09:16 UTC from the Clarity Data Export API, last 24 hours (UTC). Sessions are Clarity's; bot sessions are counted apart. Heatmaps and recordings are in the Clarity dashboard. Source: `scripts/news-clarity.mjs`, daily.
 
 ## By page
 
@@ -8,271 +8,271 @@ Read 2026-12-17T09:15 UTC from the Clarity Data Export API, last 24 hours (UTC).
 
 | Url | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| / | 51 | 1.96 | 98.04 | 1 | 1 |
-| /news/ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium/ | 50 | 10 | 90 | 5 | 7 |
-| /news/uil-football-state-championships-2026-schedule-att-stadium/ | 39 | 20.51 | 79.49 | 8 | 15 |
-| /news/mands-christmas-opening-hours-2026-boxing-day/ | 38 | 2.63 | 97.37 | 1 | 1 |
-| /news/cpkc-holiday-train-2026-schedule-stops-times/ | 35 | 2.86 | 97.14 | 1 | 1 |
-| /news/nyt-midi-crossword-answers-december-16-2026/ | 27 | 0 | 100 | 0 | 0 |
-| /news/winter-solstice-2026-december-21-shortest-day-sunset-times/ | 25 | 16 | 84 | 4 | 5 |
-| /news/whole-foods-christmas-dinner-2026-order-by-december-22/ | 25 | 16 | 84 | 4 | 6 |
-| /news/nyt-connections-hints-answers-december-17-2026-1285/ | 23 | 8.70 | 91.30 | 2 | 2 |
-| /news/week-numbers-2027-calendar-printable/ | 21 | 4.76 | 95.24 | 1 | 1 |
-| https://shop.freshcalendars.com/ | 17 | 5.88 | 94.12 | 1 | 6 |
-| /printable-yearly-calendar.html | 15 | 13.33 | 86.67 | 2 | 2 |
-| /december-calendars.html | 14 | 7.14 | 92.86 | 1 | 1 |
-| /news/state-offices-closed-christmas-eve-2026-by-state/ | 12 | 0 | 100 | 0 | 0 |
-| /news/heb-christmas-meals-2026-true-texas-bbq-prices-december-24-pickup/ | 12 | 0 | 100 | 0 | 0 |
-| /news/nyt-strands-hints-answers-december-17-2026-1019/ | 11 | 0 | 100 | 0 | 0 |
-| /news/dennys-12-days-of-dennys-2026/ | 11 | 27.27 | 72.73 | 3 | 4 |
-| /news/naia-football-championship-2026-december-19-fort-worth/ | 11 | 9.09 | 90.91 | 1 | 1 |
-| /news/sports-on-tv-today-december-16-2026/ | 10 | 0 | 100 | 0 | 0 |
-| /news/fresh-market-christmas-dinner-2026-order-by-december-21/ | 10 | 20 | 80 | 2 | 2 |
-| /news/bob-evans-christmas-2026-farmhouse-feast-order-by-december-24/ | 10 | 10 | 90 | 1 | 3 |
-| /news/home-alone-on-tv-2026-freeform-abc-schedule/ | 9 | 0 | 100 | 0 | 0 |
-| /news/wordle-hint-answer-today-december-17-2026-2007/ | 9 | 0 | 100 | 0 | 0 |
-| /news/holiday-tipping-guide-2026-how-much-to-tip/ | 8 | 0 | 100 | 0 | 0 |
-| /news/ncaa-division-ii-football-championship-2026-december-19-mckinney/ | 8 | 25 | 75 | 2 | 3 |
+| /news/thursday-night-football-tonight-49ers-chargers-tnf-december-17-2026/ | 53 | 9.43 | 90.57 | 5 | 9 |
+| /news/mands-christmas-opening-hours-2026-boxing-day/ | 47 | 4.26 | 95.74 | 2 | 2 |
+| / | 36 | 2.78 | 97.22 | 1 | 1 |
+| /news/whole-foods-christmas-dinner-2026-order-by-december-22/ | 28 | 7.14 | 92.86 | 2 | 2 |
+| /news/cpkc-holiday-train-2026-schedule-stops-times/ | 27 | 11.11 | 88.89 | 3 | 4 |
+| /news/uil-football-state-championships-2026-schedule-att-stadium/ | 21 | 14.29 | 85.71 | 3 | 3 |
+| /news/week-numbers-2027-calendar-printable/ | 15 | 0 | 100 | 0 | 0 |
+| /news/winter-solstice-2026-december-21-shortest-day-sunset-times/ | 14 | 7.14 | 92.86 | 1 | 1 |
+| /news/state-offices-closed-christmas-eve-2026-by-state/ | 13 | 0 | 100 | 0 | 0 |
+| /news/home-alone-on-tv-2026-freeform-abc-schedule/ | 13 | 7.69 | 92.31 | 1 | 1 |
+| /news/fresh-market-christmas-dinner-2026-order-by-december-21/ | 12 | 16.67 | 83.33 | 2 | 3 |
+| /news/nyt-strands-hints-answers-december-18-2026-1020/ | 11 | 9.09 | 90.91 | 1 | 1 |
+| /news/heb-christmas-meals-2026-true-texas-bbq-prices-december-24-pickup/ | 10 | 30 | 70 | 3 | 4 |
+| /news/best-buy-december-2026-sales-last-minute-savings-december-18-24/ | 10 | 10 | 90 | 1 | 3 |
+| /printable-yearly-calendar.html | 10 | 10 | 90 | 1 | 4 |
+| /news/nyt-connections-hints-answers-december-18-2026-1286/ | 9 | 0 | 100 | 0 | 0 |
+| /december-calendars.html | 8 | 0 | 100 | 0 | 0 |
+| /news/coffee-bean-12-days-of-gifts-2026-december-13-25/ | 8 | 12.50 | 87.50 | 1 | 2 |
+| /news/ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium/ | 8 | 0 | 100 | 0 | 0 |
+| /news/whole-foods-christmas-dinner-2026-order-by-december-22/?utm_source=chatgpt.com | 8 | 0 | 100 | 0 | 0 |
+| /news/holiday-tipping-guide-2026-how-much-to-tip/ | 7 | 0 | 100 | 0 | 0 |
+| /news/ | 7 | 0 | 100 | 0 | 0 |
+| /news/bob-evans-christmas-2026-farmhouse-feast-order-by-december-24/ | 7 | 0 | 100 | 0 | 0 |
+| /january-calendars.html | 7 | 0 | 100 | 0 | 0 |
+| /news/cbs-holiday-specials-2026-schedule-kids-choice-awards-soul-train-new-years-eve/ | 7 | 0 | 100 | 0 | 0 |
 
 #### ExcessiveScroll
 
 | Url | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| / | 51 | 0 | 100 | 0 | 0 |
-| /news/ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium/ | 50 | 0 | 100 | 0 | 0 |
-| /news/uil-football-state-championships-2026-schedule-att-stadium/ | 39 | 0 | 100 | 0 | 0 |
-| /news/mands-christmas-opening-hours-2026-boxing-day/ | 38 | 0 | 100 | 0 | 0 |
-| /news/cpkc-holiday-train-2026-schedule-stops-times/ | 35 | 0 | 100 | 0 | 0 |
-| /news/nyt-midi-crossword-answers-december-16-2026/ | 27 | 0 | 100 | 0 | 0 |
-| /news/winter-solstice-2026-december-21-shortest-day-sunset-times/ | 25 | 0 | 100 | 0 | 0 |
-| /news/whole-foods-christmas-dinner-2026-order-by-december-22/ | 25 | 0 | 100 | 0 | 0 |
-| /news/nyt-connections-hints-answers-december-17-2026-1285/ | 23 | 0 | 100 | 0 | 0 |
-| /news/week-numbers-2027-calendar-printable/ | 21 | 0 | 100 | 0 | 0 |
-| https://shop.freshcalendars.com/ | 17 | 0 | 100 | 0 | 0 |
-| /printable-yearly-calendar.html | 15 | 0 | 100 | 0 | 0 |
-| /december-calendars.html | 14 | 0 | 100 | 0 | 0 |
-| /news/state-offices-closed-christmas-eve-2026-by-state/ | 12 | 0 | 100 | 0 | 0 |
-| /news/heb-christmas-meals-2026-true-texas-bbq-prices-december-24-pickup/ | 12 | 0 | 100 | 0 | 0 |
-| /news/nyt-strands-hints-answers-december-17-2026-1019/ | 11 | 0 | 100 | 0 | 0 |
-| /news/dennys-12-days-of-dennys-2026/ | 11 | 0 | 100 | 0 | 0 |
-| /news/naia-football-championship-2026-december-19-fort-worth/ | 11 | 0 | 100 | 0 | 0 |
-| /news/sports-on-tv-today-december-16-2026/ | 10 | 0 | 100 | 0 | 0 |
-| /news/fresh-market-christmas-dinner-2026-order-by-december-21/ | 10 | 0 | 100 | 0 | 0 |
-| /news/bob-evans-christmas-2026-farmhouse-feast-order-by-december-24/ | 10 | 0 | 100 | 0 | 0 |
-| /news/home-alone-on-tv-2026-freeform-abc-schedule/ | 9 | 0 | 100 | 0 | 0 |
-| /news/wordle-hint-answer-today-december-17-2026-2007/ | 9 | 0 | 100 | 0 | 0 |
-| /news/holiday-tipping-guide-2026-how-much-to-tip/ | 8 | 0 | 100 | 0 | 0 |
-| /news/ncaa-division-ii-football-championship-2026-december-19-mckinney/ | 8 | 0 | 100 | 0 | 0 |
+| /news/thursday-night-football-tonight-49ers-chargers-tnf-december-17-2026/ | 53 | 0 | 100 | 0 | 0 |
+| /news/mands-christmas-opening-hours-2026-boxing-day/ | 47 | 0 | 100 | 0 | 0 |
+| / | 36 | 0 | 100 | 0 | 0 |
+| /news/whole-foods-christmas-dinner-2026-order-by-december-22/ | 28 | 0 | 100 | 0 | 0 |
+| /news/cpkc-holiday-train-2026-schedule-stops-times/ | 27 | 0 | 100 | 0 | 0 |
+| /news/uil-football-state-championships-2026-schedule-att-stadium/ | 21 | 0 | 100 | 0 | 0 |
+| /news/week-numbers-2027-calendar-printable/ | 15 | 0 | 100 | 0 | 0 |
+| /news/winter-solstice-2026-december-21-shortest-day-sunset-times/ | 14 | 0 | 100 | 0 | 0 |
+| /news/state-offices-closed-christmas-eve-2026-by-state/ | 13 | 0 | 100 | 0 | 0 |
+| /news/home-alone-on-tv-2026-freeform-abc-schedule/ | 13 | 0 | 100 | 0 | 0 |
+| /news/fresh-market-christmas-dinner-2026-order-by-december-21/ | 12 | 0 | 100 | 0 | 0 |
+| /news/nyt-strands-hints-answers-december-18-2026-1020/ | 11 | 0 | 100 | 0 | 0 |
+| /news/heb-christmas-meals-2026-true-texas-bbq-prices-december-24-pickup/ | 10 | 0 | 100 | 0 | 0 |
+| /news/best-buy-december-2026-sales-last-minute-savings-december-18-24/ | 10 | 0 | 100 | 0 | 0 |
+| /printable-yearly-calendar.html | 10 | 0 | 100 | 0 | 0 |
+| /news/nyt-connections-hints-answers-december-18-2026-1286/ | 9 | 0 | 100 | 0 | 0 |
+| /december-calendars.html | 8 | 0 | 100 | 0 | 0 |
+| /news/coffee-bean-12-days-of-gifts-2026-december-13-25/ | 8 | 0 | 100 | 0 | 0 |
+| /news/ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium/ | 8 | 0 | 100 | 0 | 0 |
+| /news/whole-foods-christmas-dinner-2026-order-by-december-22/?utm_source=chatgpt.com | 8 | 0 | 100 | 0 | 0 |
+| /news/holiday-tipping-guide-2026-how-much-to-tip/ | 7 | 0 | 100 | 0 | 0 |
+| /news/ | 7 | 0 | 100 | 0 | 0 |
+| /news/bob-evans-christmas-2026-farmhouse-feast-order-by-december-24/ | 7 | 0 | 100 | 0 | 0 |
+| /january-calendars.html | 7 | 0 | 100 | 0 | 0 |
+| /news/cbs-holiday-specials-2026-schedule-kids-choice-awards-soul-train-new-years-eve/ | 7 | 0 | 100 | 0 | 0 |
 
 #### RageClickCount
 
 | Url | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| / | 51 | 0 | 100 | 0 | 0 |
-| /news/ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium/ | 50 | 0 | 100 | 0 | 0 |
-| /news/uil-football-state-championships-2026-schedule-att-stadium/ | 39 | 2.56 | 97.44 | 1 | 1 |
-| /news/mands-christmas-opening-hours-2026-boxing-day/ | 38 | 0 | 100 | 0 | 0 |
-| /news/cpkc-holiday-train-2026-schedule-stops-times/ | 35 | 0 | 100 | 0 | 0 |
-| /news/nyt-midi-crossword-answers-december-16-2026/ | 27 | 0 | 100 | 0 | 0 |
-| /news/winter-solstice-2026-december-21-shortest-day-sunset-times/ | 25 | 0 | 100 | 0 | 0 |
-| /news/whole-foods-christmas-dinner-2026-order-by-december-22/ | 25 | 0 | 100 | 0 | 0 |
-| /news/nyt-connections-hints-answers-december-17-2026-1285/ | 23 | 0 | 100 | 0 | 0 |
-| /news/week-numbers-2027-calendar-printable/ | 21 | 0 | 100 | 0 | 0 |
-| https://shop.freshcalendars.com/ | 17 | 5.88 | 94.12 | 1 | 1 |
-| /printable-yearly-calendar.html | 15 | 0 | 100 | 0 | 0 |
-| /december-calendars.html | 14 | 0 | 100 | 0 | 0 |
-| /news/state-offices-closed-christmas-eve-2026-by-state/ | 12 | 0 | 100 | 0 | 0 |
-| /news/heb-christmas-meals-2026-true-texas-bbq-prices-december-24-pickup/ | 12 | 0 | 100 | 0 | 0 |
-| /news/nyt-strands-hints-answers-december-17-2026-1019/ | 11 | 0 | 100 | 0 | 0 |
-| /news/dennys-12-days-of-dennys-2026/ | 11 | 0 | 100 | 0 | 0 |
-| /news/naia-football-championship-2026-december-19-fort-worth/ | 11 | 0 | 100 | 0 | 0 |
-| /news/sports-on-tv-today-december-16-2026/ | 10 | 0 | 100 | 0 | 0 |
-| /news/fresh-market-christmas-dinner-2026-order-by-december-21/ | 10 | 0 | 100 | 0 | 0 |
-| /news/bob-evans-christmas-2026-farmhouse-feast-order-by-december-24/ | 10 | 0 | 100 | 0 | 0 |
-| /news/home-alone-on-tv-2026-freeform-abc-schedule/ | 9 | 0 | 100 | 0 | 0 |
-| /news/wordle-hint-answer-today-december-17-2026-2007/ | 9 | 0 | 100 | 0 | 0 |
-| /news/holiday-tipping-guide-2026-how-much-to-tip/ | 8 | 0 | 100 | 0 | 0 |
-| /news/ncaa-division-ii-football-championship-2026-december-19-mckinney/ | 8 | 0 | 100 | 0 | 0 |
+| /news/thursday-night-football-tonight-49ers-chargers-tnf-december-17-2026/ | 53 | 0 | 100 | 0 | 0 |
+| /news/mands-christmas-opening-hours-2026-boxing-day/ | 47 | 0 | 100 | 0 | 0 |
+| / | 36 | 0 | 100 | 0 | 0 |
+| /news/whole-foods-christmas-dinner-2026-order-by-december-22/ | 28 | 0 | 100 | 0 | 0 |
+| /news/cpkc-holiday-train-2026-schedule-stops-times/ | 27 | 0 | 100 | 0 | 0 |
+| /news/uil-football-state-championships-2026-schedule-att-stadium/ | 21 | 0 | 100 | 0 | 0 |
+| /news/week-numbers-2027-calendar-printable/ | 15 | 0 | 100 | 0 | 0 |
+| /news/winter-solstice-2026-december-21-shortest-day-sunset-times/ | 14 | 0 | 100 | 0 | 0 |
+| /news/state-offices-closed-christmas-eve-2026-by-state/ | 13 | 0 | 100 | 0 | 0 |
+| /news/home-alone-on-tv-2026-freeform-abc-schedule/ | 13 | 0 | 100 | 0 | 0 |
+| /news/fresh-market-christmas-dinner-2026-order-by-december-21/ | 12 | 0 | 100 | 0 | 0 |
+| /news/nyt-strands-hints-answers-december-18-2026-1020/ | 11 | 0 | 100 | 0 | 0 |
+| /news/heb-christmas-meals-2026-true-texas-bbq-prices-december-24-pickup/ | 10 | 0 | 100 | 0 | 0 |
+| /news/best-buy-december-2026-sales-last-minute-savings-december-18-24/ | 10 | 0 | 100 | 0 | 0 |
+| /printable-yearly-calendar.html | 10 | 0 | 100 | 0 | 0 |
+| /news/nyt-connections-hints-answers-december-18-2026-1286/ | 9 | 0 | 100 | 0 | 0 |
+| /december-calendars.html | 8 | 0 | 100 | 0 | 0 |
+| /news/coffee-bean-12-days-of-gifts-2026-december-13-25/ | 8 | 0 | 100 | 0 | 0 |
+| /news/ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium/ | 8 | 0 | 100 | 0 | 0 |
+| /news/whole-foods-christmas-dinner-2026-order-by-december-22/?utm_source=chatgpt.com | 8 | 0 | 100 | 0 | 0 |
+| /news/holiday-tipping-guide-2026-how-much-to-tip/ | 7 | 0 | 100 | 0 | 0 |
+| /news/ | 7 | 0 | 100 | 0 | 0 |
+| /news/bob-evans-christmas-2026-farmhouse-feast-order-by-december-24/ | 7 | 0 | 100 | 0 | 0 |
+| /january-calendars.html | 7 | 0 | 100 | 0 | 0 |
+| /news/cbs-holiday-specials-2026-schedule-kids-choice-awards-soul-train-new-years-eve/ | 7 | 0 | 100 | 0 | 0 |
 
 #### QuickbackClick
 
 | Url | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| / | 51 | 15.69 | 84.31 | 8 | 8 |
-| /news/ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium/ | 50 | 4 | 96 | 2 | 2 |
-| /news/uil-football-state-championships-2026-schedule-att-stadium/ | 39 | 5.13 | 94.87 | 2 | 2 |
-| /news/mands-christmas-opening-hours-2026-boxing-day/ | 38 | 0 | 100 | 0 | 0 |
-| /news/cpkc-holiday-train-2026-schedule-stops-times/ | 35 | 2.86 | 97.14 | 1 | 1 |
-| /news/nyt-midi-crossword-answers-december-16-2026/ | 27 | 0 | 100 | 0 | 0 |
-| /news/winter-solstice-2026-december-21-shortest-day-sunset-times/ | 25 | 0 | 100 | 0 | 0 |
-| /news/whole-foods-christmas-dinner-2026-order-by-december-22/ | 25 | 8 | 92 | 3 | 3 |
-| /news/nyt-connections-hints-answers-december-17-2026-1285/ | 23 | 0 | 100 | 0 | 0 |
-| /news/week-numbers-2027-calendar-printable/ | 21 | 0 | 100 | 0 | 0 |
-| https://shop.freshcalendars.com/ | 17 | 5.88 | 94.12 | 1 | 1 |
-| /printable-yearly-calendar.html | 15 | 13.33 | 86.67 | 4 | 4 |
-| /december-calendars.html | 14 | 0 | 100 | 0 | 0 |
-| /news/state-offices-closed-christmas-eve-2026-by-state/ | 12 | 8.33 | 91.67 | 1 | 1 |
-| /news/heb-christmas-meals-2026-true-texas-bbq-prices-december-24-pickup/ | 12 | 8.33 | 91.67 | 1 | 1 |
-| /news/nyt-strands-hints-answers-december-17-2026-1019/ | 11 | 0 | 100 | 0 | 0 |
-| /news/dennys-12-days-of-dennys-2026/ | 11 | 0 | 100 | 0 | 0 |
-| /news/naia-football-championship-2026-december-19-fort-worth/ | 11 | 0 | 100 | 0 | 0 |
-| /news/sports-on-tv-today-december-16-2026/ | 10 | 0 | 100 | 0 | 0 |
-| /news/fresh-market-christmas-dinner-2026-order-by-december-21/ | 10 | 10 | 90 | 1 | 1 |
-| /news/bob-evans-christmas-2026-farmhouse-feast-order-by-december-24/ | 10 | 10 | 90 | 1 | 1 |
-| /news/home-alone-on-tv-2026-freeform-abc-schedule/ | 9 | 0 | 100 | 0 | 0 |
-| /news/wordle-hint-answer-today-december-17-2026-2007/ | 9 | 11.11 | 88.89 | 1 | 1 |
-| /news/holiday-tipping-guide-2026-how-much-to-tip/ | 8 | 0 | 100 | 0 | 0 |
-| /news/ncaa-division-ii-football-championship-2026-december-19-mckinney/ | 8 | 12.50 | 87.50 | 1 | 1 |
+| /news/thursday-night-football-tonight-49ers-chargers-tnf-december-17-2026/ | 53 | 0 | 100 | 0 | 0 |
+| /news/mands-christmas-opening-hours-2026-boxing-day/ | 47 | 0 | 100 | 0 | 0 |
+| / | 36 | 8.33 | 91.67 | 3 | 3 |
+| /news/whole-foods-christmas-dinner-2026-order-by-december-22/ | 28 | 0 | 100 | 0 | 0 |
+| /news/cpkc-holiday-train-2026-schedule-stops-times/ | 27 | 0 | 100 | 0 | 0 |
+| /news/uil-football-state-championships-2026-schedule-att-stadium/ | 21 | 0 | 100 | 0 | 0 |
+| /news/week-numbers-2027-calendar-printable/ | 15 | 6.67 | 93.33 | 1 | 1 |
+| /news/winter-solstice-2026-december-21-shortest-day-sunset-times/ | 14 | 7.14 | 92.86 | 1 | 1 |
+| /news/state-offices-closed-christmas-eve-2026-by-state/ | 13 | 0 | 100 | 0 | 0 |
+| /news/home-alone-on-tv-2026-freeform-abc-schedule/ | 13 | 0 | 100 | 0 | 0 |
+| /news/fresh-market-christmas-dinner-2026-order-by-december-21/ | 12 | 0 | 100 | 0 | 0 |
+| /news/nyt-strands-hints-answers-december-18-2026-1020/ | 11 | 0 | 100 | 0 | 0 |
+| /news/heb-christmas-meals-2026-true-texas-bbq-prices-december-24-pickup/ | 10 | 0 | 100 | 0 | 0 |
+| /news/best-buy-december-2026-sales-last-minute-savings-december-18-24/ | 10 | 0 | 100 | 0 | 0 |
+| /printable-yearly-calendar.html | 10 | 0 | 100 | 0 | 0 |
+| /news/nyt-connections-hints-answers-december-18-2026-1286/ | 9 | 0 | 100 | 0 | 0 |
+| /december-calendars.html | 8 | 0 | 100 | 0 | 0 |
+| /news/coffee-bean-12-days-of-gifts-2026-december-13-25/ | 8 | 0 | 100 | 0 | 0 |
+| /news/ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium/ | 8 | 0 | 100 | 0 | 0 |
+| /news/whole-foods-christmas-dinner-2026-order-by-december-22/?utm_source=chatgpt.com | 8 | 0 | 100 | 0 | 0 |
+| /news/holiday-tipping-guide-2026-how-much-to-tip/ | 7 | 0 | 100 | 0 | 0 |
+| /news/ | 7 | 0 | 100 | 0 | 0 |
+| /news/bob-evans-christmas-2026-farmhouse-feast-order-by-december-24/ | 7 | 0 | 100 | 0 | 0 |
+| /january-calendars.html | 7 | 0 | 100 | 0 | 0 |
+| /news/cbs-holiday-specials-2026-schedule-kids-choice-awards-soul-train-new-years-eve/ | 7 | 0 | 100 | 0 | 0 |
 
 #### ScriptErrorCount
 
 | Url | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| / | 51 | 0 | 100 | 0 | 0 |
-| /news/ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium/ | 50 | 2 | 98 | 1 | 2 |
-| /news/uil-football-state-championships-2026-schedule-att-stadium/ | 39 | 0 | 100 | 0 | 0 |
-| /news/mands-christmas-opening-hours-2026-boxing-day/ | 38 | 0 | 100 | 0 | 0 |
-| /news/cpkc-holiday-train-2026-schedule-stops-times/ | 35 | 2.86 | 97.14 | 1 | 1 |
-| /news/nyt-midi-crossword-answers-december-16-2026/ | 27 | 0 | 100 | 0 | 0 |
-| /news/winter-solstice-2026-december-21-shortest-day-sunset-times/ | 25 | 0 | 100 | 0 | 0 |
-| /news/whole-foods-christmas-dinner-2026-order-by-december-22/ | 25 | 0 | 100 | 0 | 0 |
-| /news/nyt-connections-hints-answers-december-17-2026-1285/ | 23 | 0 | 100 | 0 | 0 |
-| /news/week-numbers-2027-calendar-printable/ | 21 | 0 | 100 | 0 | 0 |
-| https://shop.freshcalendars.com/ | 17 | 0 | 100 | 0 | 0 |
-| /printable-yearly-calendar.html | 15 | 0 | 100 | 0 | 0 |
-| /december-calendars.html | 14 | 0 | 100 | 0 | 0 |
-| /news/state-offices-closed-christmas-eve-2026-by-state/ | 12 | 0 | 100 | 0 | 0 |
-| /news/heb-christmas-meals-2026-true-texas-bbq-prices-december-24-pickup/ | 12 | 0 | 100 | 0 | 0 |
-| /news/nyt-strands-hints-answers-december-17-2026-1019/ | 11 | 0 | 100 | 0 | 0 |
-| /news/dennys-12-days-of-dennys-2026/ | 11 | 18.18 | 81.82 | 2 | 4 |
-| /news/naia-football-championship-2026-december-19-fort-worth/ | 11 | 0 | 100 | 0 | 0 |
-| /news/sports-on-tv-today-december-16-2026/ | 10 | 0 | 100 | 0 | 0 |
-| /news/fresh-market-christmas-dinner-2026-order-by-december-21/ | 10 | 0 | 100 | 0 | 0 |
-| /news/bob-evans-christmas-2026-farmhouse-feast-order-by-december-24/ | 10 | 0 | 100 | 0 | 0 |
-| /news/home-alone-on-tv-2026-freeform-abc-schedule/ | 9 | 0 | 100 | 0 | 0 |
-| /news/wordle-hint-answer-today-december-17-2026-2007/ | 9 | 0 | 100 | 0 | 0 |
-| /news/holiday-tipping-guide-2026-how-much-to-tip/ | 8 | 0 | 100 | 0 | 0 |
-| /news/ncaa-division-ii-football-championship-2026-december-19-mckinney/ | 8 | 12.50 | 87.50 | 1 | 2 |
+| /news/thursday-night-football-tonight-49ers-chargers-tnf-december-17-2026/ | 53 | 0 | 100 | 0 | 0 |
+| /news/mands-christmas-opening-hours-2026-boxing-day/ | 47 | 0 | 100 | 0 | 0 |
+| / | 36 | 0 | 100 | 0 | 0 |
+| /news/whole-foods-christmas-dinner-2026-order-by-december-22/ | 28 | 0 | 100 | 0 | 0 |
+| /news/cpkc-holiday-train-2026-schedule-stops-times/ | 27 | 3.70 | 96.30 | 1 | 1 |
+| /news/uil-football-state-championships-2026-schedule-att-stadium/ | 21 | 0 | 100 | 0 | 0 |
+| /news/week-numbers-2027-calendar-printable/ | 15 | 6.67 | 93.33 | 1 | 2 |
+| /news/winter-solstice-2026-december-21-shortest-day-sunset-times/ | 14 | 0 | 100 | 0 | 0 |
+| /news/state-offices-closed-christmas-eve-2026-by-state/ | 13 | 0 | 100 | 0 | 0 |
+| /news/home-alone-on-tv-2026-freeform-abc-schedule/ | 13 | 0 | 100 | 0 | 0 |
+| /news/fresh-market-christmas-dinner-2026-order-by-december-21/ | 12 | 8.33 | 91.67 | 1 | 2 |
+| /news/nyt-strands-hints-answers-december-18-2026-1020/ | 11 | 0 | 100 | 0 | 0 |
+| /news/heb-christmas-meals-2026-true-texas-bbq-prices-december-24-pickup/ | 10 | 0 | 100 | 0 | 0 |
+| /news/best-buy-december-2026-sales-last-minute-savings-december-18-24/ | 10 | 0 | 100 | 0 | 0 |
+| /printable-yearly-calendar.html | 10 | 0 | 100 | 0 | 0 |
+| /news/nyt-connections-hints-answers-december-18-2026-1286/ | 9 | 0 | 100 | 0 | 0 |
+| /december-calendars.html | 8 | 0 | 100 | 0 | 0 |
+| /news/coffee-bean-12-days-of-gifts-2026-december-13-25/ | 8 | 0 | 100 | 0 | 0 |
+| /news/ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium/ | 8 | 0 | 100 | 0 | 0 |
+| /news/whole-foods-christmas-dinner-2026-order-by-december-22/?utm_source=chatgpt.com | 8 | 0 | 100 | 0 | 0 |
+| /news/holiday-tipping-guide-2026-how-much-to-tip/ | 7 | 0 | 100 | 0 | 0 |
+| /news/ | 7 | 0 | 100 | 0 | 0 |
+| /news/bob-evans-christmas-2026-farmhouse-feast-order-by-december-24/ | 7 | 28.57 | 71.43 | 2 | 4 |
+| /january-calendars.html | 7 | 0 | 100 | 0 | 0 |
+| /news/cbs-holiday-specials-2026-schedule-kids-choice-awards-soul-train-new-years-eve/ | 7 | 14.29 | 85.71 | 1 | 2 |
 
 #### ErrorClickCount
 
 | Url | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| / | 51 | 0 | 100 | 0 | 0 |
-| /news/ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium/ | 50 | 0 | 100 | 0 | 0 |
-| /news/uil-football-state-championships-2026-schedule-att-stadium/ | 39 | 0 | 100 | 0 | 0 |
-| /news/mands-christmas-opening-hours-2026-boxing-day/ | 38 | 0 | 100 | 0 | 0 |
-| /news/cpkc-holiday-train-2026-schedule-stops-times/ | 35 | 0 | 100 | 0 | 0 |
-| /news/nyt-midi-crossword-answers-december-16-2026/ | 27 | 0 | 100 | 0 | 0 |
-| /news/winter-solstice-2026-december-21-shortest-day-sunset-times/ | 25 | 0 | 100 | 0 | 0 |
-| /news/whole-foods-christmas-dinner-2026-order-by-december-22/ | 25 | 0 | 100 | 0 | 0 |
-| /news/nyt-connections-hints-answers-december-17-2026-1285/ | 23 | 0 | 100 | 0 | 0 |
-| /news/week-numbers-2027-calendar-printable/ | 21 | 0 | 100 | 0 | 0 |
-| https://shop.freshcalendars.com/ | 17 | 0 | 100 | 0 | 0 |
-| /printable-yearly-calendar.html | 15 | 0 | 100 | 0 | 0 |
-| /december-calendars.html | 14 | 0 | 100 | 0 | 0 |
-| /news/state-offices-closed-christmas-eve-2026-by-state/ | 12 | 0 | 100 | 0 | 0 |
-| /news/heb-christmas-meals-2026-true-texas-bbq-prices-december-24-pickup/ | 12 | 0 | 100 | 0 | 0 |
-| /news/nyt-strands-hints-answers-december-17-2026-1019/ | 11 | 0 | 100 | 0 | 0 |
-| /news/dennys-12-days-of-dennys-2026/ | 11 | 0 | 100 | 0 | 0 |
-| /news/naia-football-championship-2026-december-19-fort-worth/ | 11 | 0 | 100 | 0 | 0 |
-| /news/sports-on-tv-today-december-16-2026/ | 10 | 0 | 100 | 0 | 0 |
-| /news/fresh-market-christmas-dinner-2026-order-by-december-21/ | 10 | 0 | 100 | 0 | 0 |
-| /news/bob-evans-christmas-2026-farmhouse-feast-order-by-december-24/ | 10 | 0 | 100 | 0 | 0 |
-| /news/home-alone-on-tv-2026-freeform-abc-schedule/ | 9 | 0 | 100 | 0 | 0 |
-| /news/wordle-hint-answer-today-december-17-2026-2007/ | 9 | 0 | 100 | 0 | 0 |
-| /news/holiday-tipping-guide-2026-how-much-to-tip/ | 8 | 0 | 100 | 0 | 0 |
-| /news/ncaa-division-ii-football-championship-2026-december-19-mckinney/ | 8 | 0 | 100 | 0 | 0 |
+| /news/thursday-night-football-tonight-49ers-chargers-tnf-december-17-2026/ | 53 | 0 | 100 | 0 | 0 |
+| /news/mands-christmas-opening-hours-2026-boxing-day/ | 47 | 0 | 100 | 0 | 0 |
+| / | 36 | 0 | 100 | 0 | 0 |
+| /news/whole-foods-christmas-dinner-2026-order-by-december-22/ | 28 | 0 | 100 | 0 | 0 |
+| /news/cpkc-holiday-train-2026-schedule-stops-times/ | 27 | 0 | 100 | 0 | 0 |
+| /news/uil-football-state-championships-2026-schedule-att-stadium/ | 21 | 0 | 100 | 0 | 0 |
+| /news/week-numbers-2027-calendar-printable/ | 15 | 0 | 100 | 0 | 0 |
+| /news/winter-solstice-2026-december-21-shortest-day-sunset-times/ | 14 | 0 | 100 | 0 | 0 |
+| /news/state-offices-closed-christmas-eve-2026-by-state/ | 13 | 0 | 100 | 0 | 0 |
+| /news/home-alone-on-tv-2026-freeform-abc-schedule/ | 13 | 0 | 100 | 0 | 0 |
+| /news/fresh-market-christmas-dinner-2026-order-by-december-21/ | 12 | 0 | 100 | 0 | 0 |
+| /news/nyt-strands-hints-answers-december-18-2026-1020/ | 11 | 0 | 100 | 0 | 0 |
+| /news/heb-christmas-meals-2026-true-texas-bbq-prices-december-24-pickup/ | 10 | 0 | 100 | 0 | 0 |
+| /news/best-buy-december-2026-sales-last-minute-savings-december-18-24/ | 10 | 0 | 100 | 0 | 0 |
+| /printable-yearly-calendar.html | 10 | 0 | 100 | 0 | 0 |
+| /news/nyt-connections-hints-answers-december-18-2026-1286/ | 9 | 0 | 100 | 0 | 0 |
+| /december-calendars.html | 8 | 0 | 100 | 0 | 0 |
+| /news/coffee-bean-12-days-of-gifts-2026-december-13-25/ | 8 | 0 | 100 | 0 | 0 |
+| /news/ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium/ | 8 | 0 | 100 | 0 | 0 |
+| /news/whole-foods-christmas-dinner-2026-order-by-december-22/?utm_source=chatgpt.com | 8 | 0 | 100 | 0 | 0 |
+| /news/holiday-tipping-guide-2026-how-much-to-tip/ | 7 | 0 | 100 | 0 | 0 |
+| /news/ | 7 | 0 | 100 | 0 | 0 |
+| /news/bob-evans-christmas-2026-farmhouse-feast-order-by-december-24/ | 7 | 0 | 100 | 0 | 0 |
+| /january-calendars.html | 7 | 0 | 100 | 0 | 0 |
+| /news/cbs-holiday-specials-2026-schedule-kids-choice-awards-soul-train-new-years-eve/ | 7 | 0 | 100 | 0 | 0 |
 
 #### ScrollDepth
 
 | Url | averageScrollDepth |
 |---|---:|
-| /news/category/retail-dates/page/4/ | 100 |
-| /guides/classroom-printable-calendars.html | 100 |
-| /search?q=2027+Kids+Jokes+Calendar | 100 |
-| /news/election-day-2026-weather-forecast-polling-place-changes/ | 100 |
-| /when-is/uk-new-years-day/ | 100 |
-| /news/swac-championship-game-2026-date-kickoff-time-tv/ | 100 |
-| /news/first-day-hikes-2027-state-parks/#google_vignette | 99 |
-| /news/holiday-classic-2026-torrey-pines-schedule-game-times/#google_vignette | 98 |
-| /monthly-calendars/?design=landscape-soft&year=2027 | 91 |
-| https://shop.freshcalendars.com/products/tiny-nightmares-advent-calendar-21-days-horror-fi | 91 |
+| /printable-monday-start-calendar.html | 100 |
+| /news/category/puzzles/page/38/ | 100 |
+| /news/nyt-crossword-answers-november-6-2026/ | 100 |
+| /news/saltgrass-gift-card-deal-2026-two-10-reward-cards-per-50/ | 100 |
+| /news/crumbl-cookie-flavors-this-week-december-14-20-2026/ | 100 |
+| /news/nyc-holiday-nostalgia-train-2026-schedule-sundays/ | 100 |
+| /when-is/uk-christmas-day/ | 100 |
+| https://shop.freshcalendars.com/articles/types-of-journals?utm_source=chatgpt.com | 99 |
+| /news/best-buy-december-2026-sales-last-minute-savings-december-18-24/#google_vignette | 95 |
+| /printable-calendars.html?year=2026&style=landscape-wall&paper=letter&start=sunday | 92 |
+| https://shop.freshcalendars.com/products/2027-planner-8-5-x-11-weekly-monthly-calendar-boo | 89 |
 | https://shop.freshcalendars.com/products/2027-easel-desk-calendar-6-5-x-6-in-15-months-oct | 87 |
-| https://shop.freshcalendars.com/products/lzerking-mini-pocket-notebooks-bulk-3-5-x-5-5-12- | 87 |
-| /news/printable-nfl-schedule-2026-2027-pdf/#downloads | 87 |
-| /page/contact/ | 82 |
-| /news/farmhouse-inns-christmas-menu-2026/ | 82 |
-| /news/castlepoint-bournemouth-christmas-opening-hours-2026/ | 79.33 |
-| /news/vision-board-2027-printable-goal-worksheets/#google_vignette | 77 |
-| https://shop.freshcalendars.com/articles/erin-condren-planner-alternatives#which-erin-cond | 76 |
-| /monthly-calendars/ | 75.80 |
-| /news/nyt-pips-hints-answers-december-16-2026/ | 75 |
-| https://shop.freshcalendars.com/products/wolves-2027-square-wall-calendar-16-months-12-x-1 | 74 |
-| https://shop.freshcalendars.com/brands/movinpe | 73 |
-| /news/nyt-pips-hints-answers-december-17-2026/#google_vignette | 71 |
-| /news/seaworld-black-friday-2026-annual-pass-prices-busch-gardens/ | 71 |
-| /news/whole-foods-christmas-dinner-2026-order-by-december-22/#google_vignette | 70.25 |
+| https://shop.freshcalendars.com/products/mukawa-vintage-2027-wall-calendar-with-pocket-11- | 86 |
+| https://shop.freshcalendars.com/categories/16-month-wall-calendars | 86 |
+| https://shop.freshcalendars.com/products/2027-standing-flip-desk-calendar-10-x-9-in-spiral | 83 |
+| /news/week-numbers-2027-calendar-printable/#downloads | 81 |
+| https://shop.freshcalendars.com/products/ooraii-5-25-10-50-min-cube-timer-gravity-flip-vib | 80 |
+| https://shop.freshcalendars.com/categories/trivia-and-word-daily-calendars | 80 |
+| https://shop.freshcalendars.com/categories/weekly-planners?utm_source=chatgpt.com | 77.50 |
+| /calendars/?q=Landscape+ | 77 |
+| /news/christmas-card-list-printable-2026-mailing-deadlines/ | 76.50 |
+| /calendars/?q=Lan | 76 |
+| /calendars/?q=Lans | 76 |
+| https://shop.freshcalendars.com/products/christmas-train-advent-calendar-2026-790-blocks?u | 75 |
+| /news/moon-phases-2027-full-moon-calendar/ | 75 |
 
 #### Traffic
 
 | Url | totalSessionCount | totalBotSessionCount | distinctUserCount | pagesPerSessionPercentage |
 |---|---:|---:|---:|---:|
-| /news/ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium/ | 50 | 1 | 45 | 1.24 |
-| /news/mands-christmas-opening-hours-2026-boxing-day/ | 38 | 3 | 38 | 1 |
-| /news/cpkc-holiday-train-2026-schedule-stops-times/ | 35 | 3 | 33 | 1.31 |
-| /news/nyt-midi-crossword-answers-december-16-2026/ | 27 | 0 | 26 | 1.07 |
-| /news/whole-foods-christmas-dinner-2026-order-by-december-22/ | 25 | 0 | 25 | 1.68 |
-| /news/winter-solstice-2026-december-21-shortest-day-sunset-times/ | 25 | 2 | 24 | 1.08 |
-| /news/nyt-connections-hints-answers-december-17-2026-1285/ | 23 | 1 | 22 | 1.17 |
-| /news/week-numbers-2027-calendar-printable/ | 21 | 1 | 21 | 1.19 |
-| https://shop.freshcalendars.com/ | 17 | 2 | 16 | 2.65 |
-| /printable-yearly-calendar.html | 15 | 1 | 15 | 7 |
-| /news/state-offices-closed-christmas-eve-2026-by-state/ | 12 | 0 | 12 | 1.08 |
-| /news/heb-christmas-meals-2026-true-texas-bbq-prices-december-24-pickup/ | 12 | 1 | 9 | 1.42 |
-| /news/dennys-12-days-of-dennys-2026/ | 11 | 0 | 10 | 1.36 |
-| /news/naia-football-championship-2026-december-19-fort-worth/ | 11 | 1 | 11 | 1.09 |
-| /news/nyt-strands-hints-answers-december-17-2026-1019/ | 11 | 0 | 11 | 1.09 |
-| /news/bob-evans-christmas-2026-farmhouse-feast-order-by-december-24/ | 10 | 0 | 9 | 1.30 |
-| /news/sports-on-tv-today-december-16-2026/ | 10 | 0 | 9 | 1.10 |
-| /news/fresh-market-christmas-dinner-2026-order-by-december-21/ | 10 | 3 | 10 | 2.30 |
-| /news/wordle-hint-answer-today-december-17-2026-2007/ | 9 | 0 | 9 | 1.44 |
-| /news/home-alone-on-tv-2026-freeform-abc-schedule/ | 9 | 0 | 9 | 1.11 |
-| /news/coffee-bean-12-days-of-gifts-2026-december-13-25/ | 8 | 0 | 8 | 1 |
-| /news/holiday-tipping-guide-2026-how-much-to-tip/ | 8 | 1 | 8 | 1 |
-| /news/ncaa-division-ii-football-championship-2026-december-19-mckinney/ | 8 | 0 | 8 | 1.13 |
-| /news/costco-holiday-savings-event-2026-december-5-24/ | 8 | 0 | 8 | 1.50 |
-| /news/nyt-connections-hints-answers-december-16-2026-1284/ | 8 | 1 | 7 | 2.38 |
+| /news/thursday-night-football-tonight-49ers-chargers-tnf-december-17-2026/ | 53 | 3 | 52 | 1.21 |
+| /news/mands-christmas-opening-hours-2026-boxing-day/ | 47 | 8 | 47 | 1 |
+| / | 36 | 20 | 34 | 1.56 |
+| /news/whole-foods-christmas-dinner-2026-order-by-december-22/ | 28 | 1 | 28 | 1.36 |
+| /news/cpkc-holiday-train-2026-schedule-stops-times/ | 27 | 10 | 26 | 1.37 |
+| /news/uil-football-state-championships-2026-schedule-att-stadium/ | 21 | 3 | 19 | 1.52 |
+| /news/week-numbers-2027-calendar-printable/ | 15 | 1 | 15 | 1.07 |
+| /news/winter-solstice-2026-december-21-shortest-day-sunset-times/ | 14 | 5 | 14 | 1.29 |
+| /news/state-offices-closed-christmas-eve-2026-by-state/ | 13 | 2 | 11 | 1 |
+| /news/home-alone-on-tv-2026-freeform-abc-schedule/ | 13 | 0 | 13 | 1.08 |
+| /news/fresh-market-christmas-dinner-2026-order-by-december-21/ | 12 | 0 | 10 | 1.33 |
+| /news/nyt-strands-hints-answers-december-18-2026-1020/ | 11 | 0 | 11 | 1.27 |
+| /news/heb-christmas-meals-2026-true-texas-bbq-prices-december-24-pickup/ | 10 | 0 | 10 | 1.40 |
+| /news/best-buy-december-2026-sales-last-minute-savings-december-18-24/ | 10 | 0 | 10 | 1 |
+| /printable-yearly-calendar.html | 10 | 8 | 9 | 5.20 |
+| /news/nyt-connections-hints-answers-december-18-2026-1286/ | 9 | 0 | 9 | 1.22 |
+| /december-calendars.html | 8 | 4 | 8 | 4.75 |
+| /news/coffee-bean-12-days-of-gifts-2026-december-13-25/ | 8 | 0 | 6 | 1 |
+| /news/ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium/ | 8 | 1 | 8 | 1 |
+| /news/whole-foods-christmas-dinner-2026-order-by-december-22/?utm_source=chatgpt.com | 8 | 0 | 5 | 1.13 |
+| /news/holiday-tipping-guide-2026-how-much-to-tip/ | 7 | 0 | 7 | 1.29 |
+| /news/ | 7 | 0 | 7 | 1.29 |
+| /news/bob-evans-christmas-2026-farmhouse-feast-order-by-december-24/ | 7 | 1 | 6 | 1 |
+| /january-calendars.html | 7 | 4 | 7 | 3.14 |
+| /news/cbs-holiday-specials-2026-schedule-kids-choice-awards-soul-train-new-years-eve/ | 7 | 0 | 7 | 1 |
 
 #### EngagementTime
 
 | Url | totalTime | activeTime |
 |---|---:|---:|
-| /news/nyt-crossword-answers-december-13-2026/ | 2,198 | 411 |
-| https://shop.freshcalendars.com/articles/planners-for-adhd?utm_source=chatgpt.com | 1,273 | 19 |
-| https://shop.freshcalendars.com/products/joyin-squishy-advent-calendar-2026-24-slow-rising | 1,266 | 11 |
-| /news/edmonton-oilers-schedule-january-2027-game-times-tv-printable/#google_vignette | 1,195 | 43 |
-| /news/nyt-strands-hints-answers-december-16-2026-1018/ | 1,189 | 501 |
-| /news/is-walgreens-open-new-years-day-2027-new-years-eve-hours/ | 1,104 | 1 |
-| https://shop.freshcalendars.com/products/dly-oasis-starry-sky-2027-wall-calendar-24-x-36-i | 978 | 374 |
-| /news/metropolis-at-metrotown-holiday-hours-2026/ | 752 | 209 |
-| /news/stock-market-holidays-2027-nyse-closed-dates/ | 746 | 318 |
-| /news/new-laws-january-1-2027-by-state/?utm_source=chatgpt.com | 738 | 98 |
-| https://shop.freshcalendars.com/products/2027-easel-desk-calendar-6-5-x-6-in-15-months-oct | 714 | 348 |
-| /news/peets-holiday-menu-2026-peppermint-bark-matcha-black-cherry-energy/ | 666 | 666 |
-| /news/santa-clause-on-tv-2026-freeform-schedule/ | 639 | 75 |
-| /news/contexto-answer-hints-december-17-2026-1551/#todays-contexto-answer-spoilers | 628 | 4 |
-| https://shop.freshcalendars.com/products/dekala-sunrise-alarm-clock-pulse-wake-95-db-7-the | 614 | 22 |
-| /news/subway-gift-card-deal-2026-free-footlong-per-50-through-december-31/ | 604 | 130 |
-| /news/spengler-cup-2026-schedule-game-times-davos/ | 586 | 388 |
-| /news/ncaa-volleyball-tournament-2026-bracket-schedule-final-four-san-antonio/ | 570 | 79 |
-| https://shop.freshcalendars.com/products/candle-advent-calendar-2026-24-days-red-and-gold- | 546 | 0 |
-| /news/frosty-the-snowman-on-tv-2026-nbc-freeform-schedule/ | 528 | 89 |
-| /news/nyt-spelling-bee-hints-answers-december-16-2026/ | 515 | 33 |
-| /news/lifetime-christmas-movies-2026-schedule-its-a-wonderful-lifetime/ | 486 | 391 |
-| /news/nyt-pips-hints-answers-december-16-2026/ | 485 | 158 |
-| /news/wordle-answers-2026-full-list-repeat-answers/ | 483 | 332 |
-| https://shop.freshcalendars.com/products/guasslee-2027-standing-flip-desk-calendar-12-mont | 477 | 12 |
+| /news/city-of-palms-classic-2026-schedule-game-times/ | 2,165 | 44 |
+| /news/tax-calendar-2027-irs-deadlines/ | 1,892 | 84 |
+| https://shop.freshcalendars.com/products/2027-planner-agenda-planner-2027-weekly-monthly-p | 1,836 | 31 |
+| /news/nyt-connections-sports-edition-hints-answers-december-17-2026-815/#google_vignette | 1,635 | 14 |
+| https://shop.freshcalendars.com/products/bulldex-21-5-in-digital-calendar-1080p-gold-no-su | 1,626 | 57 |
+| https://shop.freshcalendars.com/products/2027-planner-8-5-x-11-weekly-monthly-calendar-boo | 1,448 | 1,403 |
+| /news/guildford-town-centre-holiday-hours-2026/ | 1,294 | 106 |
+| https://shop.freshcalendars.com/products/yhv-15-6-in-digital-calendar-video-calling-split- | 1,266 | 7 |
+| https://shop.freshcalendars.com/products/hoocen-15-6-inch-magnetic-digital-calendar-no-sub | 1,061 | 11 |
+| /news/dennys-holiday-menu-2026-cinnamon-apple-crisp-pancake-slam/ | 904 | 881 |
+| https://shop.freshcalendars.com/products/yosatoo-21-5-in-digital-calendar-1920-x-1080-no-s | 732 | 7 |
+| https://shop.freshcalendars.com/articles/digital-calendars-under-200 | 695 | 104 |
+| /news/contexto-answer-hints-december-13-2026-1547/ | 637 | 30 |
+| https://shop.freshcalendars.com/products/facbotall-bookcase-with-doors-6-tier-73-in-tall-d | 628 | 326 |
+| https://shop.freshcalendars.com/articles/hobonichi-alternatives?utm_source=chatgpt.com | 611 | 26 |
+| https://shop.freshcalendars.com/products/asten-undated-a5-hourly-refill-200-pages-6-ring | 603 | 0 |
+| /news/red-lobster-gift-card-deal-2026-10-bonus-coupon-through-december-31/ | 602 | 329 |
+| https://shop.freshcalendars.com/products/2027-new-year-glitter-glasses-6-plastic-pairs-wit | 599 | 568 |
+| https://shop.freshcalendars.com/products/12-day-advent-calendar-12-self-care-and-bath-gift | 595 | 595 |
+| https://shop.freshcalendars.com/products/emshoi-dotted-journal-notebook-b5-size | 593 | 25 |
+| https://shop.freshcalendars.com/categories/21-inch-digital-calendars?sort=price-asc | 575 | 6 |
+| /news/galeries-danjou-holiday-hours-2026/ | 572 | 44 |
+| /news/fred-claus-on-tv-2026-amc-schedule/ | 559 | 9 |
+| https://shop.freshcalendars.com/products/2027-daily-planner-12-month-appointment?utm_sourc | 558 | 6 |
+| /news/halifax-shopping-centre-holiday-hours-2026/#google_vignette | 546 | 4 |
 
 ## By channel
 
@@ -280,91 +280,91 @@ Read 2026-12-17T09:15 UTC from the Clarity Data Export API, last 24 hours (UTC).
 
 | Channel | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| OrganicSearch | 813 | 7.75 | 92.25 | 63 | 101 |
-| Other | 457 | 2.63 | 97.37 | 12 | 14 |
-| AiPlatform | 270 | 4.44 | 95.56 | 13 | 17 |
-| Direct | 130 | 5.38 | 94.62 | 8 | 17 |
-| Referral | 102 | 3.92 | 96.08 | 4 | 6 |
+| OrganicSearch | 617 | 7.29 | 92.71 | 45 | 61 |
+| Other | 394 | 3.30 | 96.70 | 13 | 22 |
+| AiPlatform | 164 | 4.27 | 95.73 | 7 | 9 |
+| Referral | 116 | 7.76 | 92.24 | 9 | 11 |
+| Direct | 77 | 9.09 | 90.91 | 7 | 11 |
 
 #### ExcessiveScroll
 
 | Channel | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| OrganicSearch | 813 | 0 | 100 | 0 | 0 |
-| Other | 457 | 0 | 100 | 0 | 0 |
-| AiPlatform | 270 | 0 | 100 | 0 | 0 |
-| Direct | 130 | 0 | 100 | 0 | 0 |
-| Referral | 102 | 0 | 100 | 0 | 0 |
+| OrganicSearch | 617 | 0 | 100 | 0 | 0 |
+| Other | 394 | 0 | 100 | 0 | 0 |
+| AiPlatform | 164 | 0 | 100 | 0 | 0 |
+| Referral | 116 | 0 | 100 | 0 | 0 |
+| Direct | 77 | 0 | 100 | 0 | 0 |
 
 #### RageClickCount
 
 | Channel | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| OrganicSearch | 813 | 0.25 | 99.75 | 2 | 2 |
-| Other | 457 | 0 | 100 | 0 | 0 |
-| AiPlatform | 270 | 0 | 100 | 0 | 0 |
-| Direct | 130 | 0.77 | 99.23 | 1 | 1 |
-| Referral | 102 | 0 | 100 | 0 | 0 |
+| OrganicSearch | 617 | 0 | 100 | 0 | 0 |
+| Other | 394 | 0 | 100 | 0 | 0 |
+| AiPlatform | 164 | 0 | 100 | 0 | 0 |
+| Referral | 116 | 0 | 100 | 0 | 0 |
+| Direct | 77 | 0 | 100 | 0 | 0 |
 
 #### QuickbackClick
 
 | Channel | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| OrganicSearch | 813 | 4.43 | 95.57 | 44 | 45 |
-| Other | 457 | 1.97 | 98.03 | 9 | 9 |
-| AiPlatform | 270 | 11.11 | 88.89 | 41 | 41 |
-| Direct | 130 | 16.92 | 83.08 | 33 | 37 |
-| Referral | 102 | 3.92 | 96.08 | 4 | 4 |
+| OrganicSearch | 617 | 2.27 | 97.73 | 17 | 17 |
+| Other | 394 | 1.27 | 98.73 | 6 | 6 |
+| AiPlatform | 164 | 9.15 | 90.85 | 18 | 18 |
+| Referral | 116 | 2.59 | 97.41 | 3 | 3 |
+| Direct | 77 | 16.88 | 83.12 | 20 | 20 |
 
 #### ScriptErrorCount
 
 | Channel | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| OrganicSearch | 813 | 0.86 | 99.14 | 7 | 13 |
-| Other | 457 | 0.22 | 99.78 | 1 | 2 |
-| AiPlatform | 270 | 0 | 100 | 0 | 0 |
-| Direct | 130 | 0 | 100 | 0 | 0 |
-| Referral | 102 | 0.98 | 99.02 | 1 | 1 |
+| OrganicSearch | 617 | 1.46 | 98.54 | 9 | 17 |
+| Other | 394 | 1.02 | 98.98 | 4 | 8 |
+| AiPlatform | 164 | 0 | 100 | 0 | 0 |
+| Referral | 116 | 0.86 | 99.14 | 1 | 1 |
+| Direct | 77 | 0 | 100 | 0 | 0 |
 
 #### ErrorClickCount
 
 | Channel | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| OrganicSearch | 813 | 0 | 100 | 0 | 0 |
-| Other | 457 | 0 | 100 | 0 | 0 |
-| AiPlatform | 270 | 0 | 100 | 0 | 0 |
-| Direct | 130 | 0 | 100 | 0 | 0 |
-| Referral | 102 | 0 | 100 | 0 | 0 |
+| OrganicSearch | 617 | 0 | 100 | 0 | 0 |
+| Other | 394 | 0 | 100 | 0 | 0 |
+| AiPlatform | 164 | 0 | 100 | 0 | 0 |
+| Referral | 116 | 0 | 100 | 0 | 0 |
+| Direct | 77 | 0 | 100 | 0 | 0 |
 
 #### ScrollDepth
 
 | Channel | averageScrollDepth |
 |---|---:|
-| OrganicSearch | 29.81 |
-| Direct | 24.25 |
-| Referral | 23.88 |
-| Other | 17.81 |
-| AiPlatform | 14.18 |
+| OrganicSearch | 29.95 |
+| Referral | 20.77 |
+| Other | 19.72 |
+| Direct | 18.49 |
+| AiPlatform | 17.48 |
 
 #### Traffic
 
 | Channel | totalSessionCount | totalBotSessionCount | distinctUserCount | pagesPerSessionPercentage |
 |---|---:|---:|---:|---:|
-| OrganicSearch | 813 | 33 | 775 | 1.48 |
-| Other | 457 | 122 | 431 | 1.26 |
-| AiPlatform | 270 | 2 | 261 | 1.71 |
-| Direct | 130 | 2 | 121 | 3.58 |
-| Referral | 102 | 3 | 96 | 1.27 |
+| OrganicSearch | 617 | 32 | 592 | 1.29 |
+| Other | 394 | 275 | 373 | 1.20 |
+| AiPlatform | 164 | 2 | 155 | 1.65 |
+| Referral | 116 | 2 | 110 | 1.29 |
+| Direct | 77 | 3 | 76 | 3.14 |
 
 #### EngagementTime
 
 | Channel | totalTime | activeTime |
 |---|---:|---:|
-| Direct | 139 | 21 |
-| OrganicSearch | 120 | 67 |
-| Referral | 108 | 68 |
-| AiPlatform | 88 | 20 |
-| Other | 84 | 26 |
+| OrganicSearch | 124 | 51 |
+| AiPlatform | 123 | 25 |
+| Direct | 107 | 26 |
+| Referral | 107 | 49 |
+| Other | 91 | 44 |
 
 ## By device
 
@@ -372,80 +372,72 @@ Read 2026-12-17T09:15 UTC from the Clarity Data Export API, last 24 hours (UTC).
 
 | Device | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| PC | 809 | 6.55 | 93.45 | 56 | 89 |
-| Mobile | 780 | 4.36 | 95.64 | 35 | 49 |
-| Tablet | 83 | 10.84 | 89.16 | 9 | 17 |
-| Other | 1 | 0 | 100 | 0 | 0 |
+| PC | 640 | 5.31 | 94.69 | 34 | 51 |
+| Mobile | 592 | 6.08 | 93.92 | 36 | 44 |
+| Tablet | 86 | 12.79 | 87.21 | 11 | 19 |
 
 #### ExcessiveScroll
 
 | Device | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| PC | 809 | 0 | 100 | 0 | 0 |
-| Mobile | 780 | 0 | 100 | 0 | 0 |
-| Tablet | 83 | 0 | 100 | 0 | 0 |
-| Other | 1 | 0 | 100 | 0 | 0 |
+| PC | 640 | 0 | 100 | 0 | 0 |
+| Mobile | 592 | 0 | 100 | 0 | 0 |
+| Tablet | 86 | 0 | 100 | 0 | 0 |
 
 #### RageClickCount
 
 | Device | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| PC | 809 | 0.12 | 99.88 | 1 | 1 |
-| Mobile | 780 | 0.13 | 99.87 | 1 | 1 |
-| Tablet | 83 | 1.20 | 98.80 | 1 | 1 |
-| Other | 1 | 0 | 100 | 0 | 0 |
+| PC | 640 | 0 | 100 | 0 | 0 |
+| Mobile | 592 | 0 | 100 | 0 | 0 |
+| Tablet | 86 | 0 | 100 | 0 | 0 |
 
 #### QuickbackClick
 
 | Device | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| PC | 809 | 4.70 | 95.30 | 63 | 67 |
-| Mobile | 780 | 6.28 | 93.72 | 63 | 64 |
-| Tablet | 83 | 2.41 | 97.59 | 5 | 5 |
-| Other | 1 | 0 | 100 | 0 | 0 |
+| PC | 640 | 2.03 | 97.97 | 23 | 23 |
+| Mobile | 592 | 4.56 | 95.44 | 40 | 40 |
+| Tablet | 86 | 1.16 | 98.84 | 1 | 1 |
 
 #### ScriptErrorCount
 
 | Device | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| PC | 809 | 0.62 | 99.38 | 5 | 10 |
-| Mobile | 780 | 0.51 | 99.49 | 4 | 6 |
-| Tablet | 83 | 0 | 100 | 0 | 0 |
-| Other | 1 | 0 | 100 | 0 | 0 |
+| PC | 640 | 1.41 | 98.59 | 9 | 17 |
+| Mobile | 592 | 0.84 | 99.16 | 5 | 9 |
+| Tablet | 86 | 0 | 100 | 0 | 0 |
 
 #### ErrorClickCount
 
 | Device | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| PC | 809 | 0 | 100 | 0 | 0 |
-| Mobile | 780 | 0 | 100 | 0 | 0 |
-| Tablet | 83 | 0 | 100 | 0 | 0 |
-| Other | 1 | 0 | 100 | 0 | 0 |
+| PC | 640 | 0 | 100 | 0 | 0 |
+| Mobile | 592 | 0 | 100 | 0 | 0 |
+| Tablet | 86 | 0 | 100 | 0 | 0 |
 
 #### ScrollDepth
 
 | Device | averageScrollDepth |
 |---|---:|
-| Tablet | 28.68 |
-| PC | 27.11 |
-| Mobile | 19.17 |
-| Other | 6 |
+| PC | 27.25 |
+| Tablet | 26.93 |
+| Mobile | 20.01 |
 
 #### Traffic
 
 | Device | totalSessionCount | totalBotSessionCount | distinctUserCount | pagesPerSessionPercentage |
 |---|---:|---:|---:|---:|
-| PC | 809 | 53 | 770 | 1.44 |
-| Mobile | 780 | 27 | 731 | 1.38 |
-| Tablet | 83 | 19 | 79 | 1.39 |
-| Other | 1 | 62 | 1 | 1 |
+| PC | 640 | 95 | 609 | 1.28 |
+| Mobile | 592 | 103 | 561 | 1.33 |
+| Tablet | 86 | 20 | 82 | 1.23 |
+| Other | 0 | 94 | 0 |  |
 
 #### EngagementTime
 
 | Device | totalTime | activeTime |
 |---|---:|---:|
-| PC | 135 | 51 |
-| Tablet | 117 | 65 |
-| Mobile | 90 | 45 |
-| Other | 6 | 6 |
+| PC | 135 | 52 |
+| Mobile | 100 | 38 |
+| Tablet | 89 | 59 |
 
