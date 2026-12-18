@@ -1,9 +1,9 @@
 ---
 title: "Best Buy December 2026 Sales: Last-Minute Savings Dec. 18-24"
-description: "Best Buy's Gift-Ready Deals end Dec. 17; Last-Minute Savings run Dec. 18-24. Every December sale window, Dec. 24 cutoffs by hour and a free printable."
+description: "Best Buy's Last-Minute Savings Event runs Dec. 18-24 with deals under $100. Every December sale window, Dec. 24 cutoffs by hour and a free printable."
 type: news
 publishedAt: "2026-12-14T08:44:00-05:00"
-updatedAt: "2026-12-14T08:44:00-05:00"
+updatedAt: "2026-12-18T07:35:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["best buy december sale 2026", "best buy last minute deals 2026", "best buy last minute savings event 2026", "best buy year end sale 2026"]
@@ -11,7 +11,7 @@ assets:
   overlay: true
   kicker: "Best Buy December sales, Dec. 18-24"
   date: "2026-12-18"
-  card: { top: "Last-Minute Savings Event", big: "Dec. 18-24", bottom: "Gift-Ready Deals end Dec. 17" }
+  card: { top: "Last-Minute Savings Event", big: "Dec. 18-24", bottom: "Gift-Ready Deals ended Dec. 17" }
   printable:
     kit: fact-table
     slug: best-buy-december-2026-sales-and-cutoffs
@@ -33,9 +33,9 @@ assets:
         - cells: { when: "Dec. 11-17", what: "Gift-Ready Deals", detail: "Friday through Thursday" }
           src: 1
           quote: "Friday, Dec. 11, through Thursday, Dec. 17"
-        - cells: { when: "Dec. 18-24", what: "Last-Minute Savings Event", detail: "Final gift runs" }
-          src: 2
-          quote: "Our Last-Minute Savings Event runs Dec. 18-24, so customers can make those final gift runs count."
+        - cells: { when: "Dec. 18-24", what: "Last-Minute Savings Event", detail: "Final doorbusters, deals under $100, flash sales" }
+          src: 1
+          quote: "Mark your calendar for Dec. 18 and grab great deals on this holiday's must-have tech through Dec. 24, including our final set of doorbusters. With deals under $100, flash sales, giftable Apple deals, and last-minute offers on TVs, mobile, gaming and more"
         - cells: { when: "Dec. 23, 10:30 a.m. CST", what: "Order for free next-day delivery", detail: "Select gifts; 11:30 a.m. ET" }
           src: 1
           quote: "Order by 10:30 a.m. CST on Dec. 23 for free next-day delivery on select gifts."
@@ -48,9 +48,9 @@ assets:
         - cells: { when: "Dec. 24, 7 p.m.", what: "Shop in stores until", detail: "Local time" }
           src: 1
           quote: "Shop in our stores until 7 p.m. local time on Dec. 24."
-        - cells: { when: "Dec. 25-31", what: "Year-End Sale", detail: "Holiday gift cards on TVs" }
+        - cells: { when: "Dec. 25-31", what: "Year-End Sale", detail: "Holiday gift cards on TVs, computers, phones, appliances" }
           src: 1
-          quote: "From Dec. 25 through Dec. 31, use your holiday gift cards to score great deals on TVs"
+          quote: "From Dec. 25 through Dec. 31, use your holiday gift cards to score great deals on TVs, computers, phones, major appliances and more"
       note: "Christmas Eve opening time, Dec. 26 hours and Christmas Day store status are not announced in 2026."
 hero:
   src: ../../../../assets/news/best-buy-december-2026-sales-last-minute-savings-december-18-24/best-buy-december-2026-sales-last-minute-savings-december-18-24.webp
@@ -63,13 +63,13 @@ hero:
     source: "https://commons.wikimedia.org/wiki/File:Best_Buy_E-mobility_Aisle_Dadeland_Station.jpg"
     author: "Phillip Pessar"
 summary:
-  - "Best Buy's Gift-Ready Deals run Friday, Dec. 11, through Thursday, Dec. 17, and the Last-Minute Savings Event runs Dec. 18-24, 2026."
-  - "The Year-End Sale runs Dec. 25-31, with holiday gift cards pointed at TVs, and 24 Days of More offers one new one-day deal each day through Dec. 24."
+  - "Best Buy's Gift-Ready Deals ran Friday, Dec. 11, through Thursday, Dec. 17, and the Last-Minute Savings Event runs Dec. 18-24, 2026, with final doorbusters and deals under $100."
+  - "The Year-End Sale runs Dec. 25-31, with holiday gift cards pointed at TVs, computers, phones and major appliances, and 24 Days of More offers one new one-day deal each day through Dec. 24."
   - "On Dec. 24, order by 12 p.m. local time for same-day delivery and by 5 p.m. for pickup; stores stay open until 7 p.m. local time."
-  - "Best Buy has not posted deal prices for these events, its Christmas Eve opening time or its Christmas Day store status."
+  - "Best Buy names deals under $100 but lists no individual deal prices, and has not posted its Christmas Eve opening time or its Christmas Day store status."
 faq:
   - q: "How much are Best Buy's Last-Minute Savings in 2026?"
-    a: "Not announced. Best Buy's newsroom gives the Dec. 18-24 dates but no prices or percentages for the event."
+    a: "Best Buy's newsroom names deals under $100 for the Dec. 18-24 event, plus flash sales and giftable Apple deals, but lists no individual deal prices."
   - q: "Is Best Buy open on Christmas Day 2026?"
     a: "Best Buy's Dec. 4 page does not say. It points last-minute shoppers to an e-Gift Card on the app or site. Its Christmas Eve store close is 7 p.m. local time."
   - q: "What time does Best Buy open on Dec. 24, 2026?"
@@ -111,24 +111,24 @@ related: [is-best-buy-open-christmas-day-2026-christmas-eve-hours, best-buy-holi
 draft: false
 ---
 
-**Best Buy's Gift-Ready Deals end Thursday, Dec. 17, 2026, and its Last-Minute Savings Event runs Dec. 18-24.** The dates come from Best Buy's newsroom, corporate.bestbuy.com, in its Dec. 4, 2026 holiday deals post and its Oct. 27, 2026 holiday calendar.
+**Best Buy's Gift-Ready Deals ended Thursday, Dec. 17, 2026, and its Last-Minute Savings Event runs Dec. 18-24.** The dates come from Best Buy's newsroom, corporate.bestbuy.com, in its Dec. 4, 2026 holiday deals post and its Oct. 27, 2026 holiday calendar.
 
 ## Best Buy December 2026 sale windows
 
-| Dates | Sale | Covers | Status on Dec. 14 |
+| Dates | Sale | Covers | Status on Dec. 18 |
 |---|---|---|---|
-| Dec. 1-24 | 24 Days of More | A new one-day-only offer every day at BestBuy.com | Live |
+| Dec. 1-24 | 24 Days of More | A new one-day-only offer every day at BestBuy.com | Live through Dec. 24 |
 | Through Dec. 6 | Cyber Week Deals | Not detailed in the Dec. 4 post | Ended |
 | Mon., Dec. 7-Thu., Dec. 10 | Apple Sales Event | Apple products | Ended |
-| Fri., Dec. 11-Thu., Dec. 17 | Gift-Ready Deals | Gift deals | Live, ends Thursday |
-| Fri., Dec. 18-Thu., Dec. 24 | Last-Minute Savings Event | Not detailed beyond "final gift runs" | Next |
-| Fri., Dec. 25-Thu., Dec. 31 | Year-End Sale | TVs, with holiday gift cards | Later |
+| Fri., Dec. 11-Thu., Dec. 17 | Gift-Ready Deals | Gift deals | Ended Dec. 17 |
+| Fri., Dec. 18-Thu., Dec. 24 | Last-Minute Savings Event | Final doorbusters, deals under $100, flash sales, giftable Apple deals, last-minute offers on TVs, mobile, gaming | Live through Dec. 24 |
+| Fri., Dec. 25-Thu., Dec. 31 | Year-End Sale | TVs, computers, phones, major appliances and more, with holiday gift cards and new deals under $100 every day | Starts Dec. 25 |
 
-Best Buy's Dec. 4 post says to "mark your calendar" for the Last-Minute Savings Event from Dec. 18 through Dec. 24. The Oct. 27 calendar describes it as the event "so customers can make those final gift runs count." Neither page lists deal prices or percentages for December, so none are given here.
+Best Buy's Dec. 4 post says to "mark your calendar for Dec. 18" and shop through Dec. 24, "including our final set of doorbusters." It lists deals under $100, flash sales, giftable Apple deals, and last-minute offers on TVs, mobile, gaming and more. The Oct. 27 calendar describes the event as a way for customers to "make those final gift runs count." Best Buy names "deals under $100" but lists no individual deal prices or percentages, so none are given here.
 
 ## What is the Best Buy Year-End Sale?
 
-From Dec. 25 through Dec. 31, Best Buy says shoppers can "use your holiday gift cards to score great deals on TVs." That is the only product category named for the Year-End Sale. For last-minute gifts on Dec. 25, the same page points shoppers to an e-Gift Card on the Best Buy app or site. It does not say whether stores are open that day; see [Is Best Buy open on Christmas Day 2026](/news/is-best-buy-open-christmas-day-2026-christmas-eve-hours/) for what is and is not announced.
+From Dec. 25 through Dec. 31, Best Buy says shoppers can "use your holiday gift cards to score great deals on TVs, computers, phones, major appliances and more, with new deals under $100 every day." The post also offers a trade-in of used tech for a Best Buy e-Gift Card. For last-minute gifts on Dec. 25, the same page points shoppers to an e-Gift Card on the Best Buy app or site. It does not say whether stores are open that day; see [Is Best Buy open on Christmas Day 2026](/news/is-best-buy-open-christmas-day-2026-christmas-eve-hours/) for what is and is not announced.
 
 ## Best Buy Dec. 23-24 cutoffs by hour
 
