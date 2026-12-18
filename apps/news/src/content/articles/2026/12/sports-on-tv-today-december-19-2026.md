@@ -119,7 +119,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [sports-on-tv-today-december-18-2026, cfp-first-round-2026-schedule-kickoff-times-tv-december-18-19, nfl-week-15-schedule-2026-printable-pick-em-sheet-game-times]
+related: [sports-on-tv-today-december-20-2026, cfp-first-round-2026-schedule-kickoff-times-tv-december-18-19, nfl-week-15-schedule-2026-printable-pick-em-sheet-game-times]
 draft: false
 downloads:
   - group: "Sports on TV Saturday printables"
