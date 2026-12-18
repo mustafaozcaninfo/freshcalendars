@@ -98,7 +98,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [nfl-week-14-schedule-2026-printable-pick-em-sheet-game-times, sports-on-tv-today-december-14-2026, pittsburgh-steelers-schedule-2026-printable-remaining-games]
+related: [nfl-week-14-schedule-2026-printable-pick-em-sheet-game-times, monday-night-football-tonight-patriots-chiefs-mnf-december-21-2026, pittsburgh-steelers-schedule-2026-printable-remaining-games]
 draft: false
 ---
 
@@ -136,7 +136,7 @@ Three more Monday games follow, all at 8:15 p.m. ET on ESPN, per the NFL.com Wee
 
 | Week | Date | Game |
 |---|---|---|
-| 15 | Mon., Dec. 21 | Patriots at Chiefs |
+| 15 | Mon., Dec. 21 | [Patriots at Chiefs](/news/monday-night-football-tonight-patriots-chiefs-mnf-december-21-2026/) |
 | 16 | Mon., Dec. 28 | Giants at Lions |
 | 17 | Mon., Jan. 4 | Texans at Packers |
 
