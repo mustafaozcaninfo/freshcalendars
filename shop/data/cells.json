@@ -3444,7 +3444,7 @@
   },
   {
    "cat": "undated-monthly-planners",
-   "status": "open",
+   "status": "dropped: Dec. 18 scout pick (13:07 run, three queries, six pages, 155 listings, no category created): 40 kept, of which one is a monthly-only undated planner; the rest are undated weekly-and-monthly, daily, budget and goal planners, bullet journals and inserts. 33 already in the shop. Under 15 before any writer",
    "want": 40,
    "min_price": 15,
    "per_brand": 3,
@@ -3467,7 +3467,7 @@
   },
   {
    "cat": "a5-6-ring-binder-planners",
-   "status": "open",
+   "status": "dropped: Dec. 18 scout pick (13:07 run, three queries, six pages, 99 listings, no category created): 31 kept, of which four or five are complete A5 6-ring planners with dated or undated inserts; the rest are empty binders, lined notebooks and inserts alone. Under 15 before any writer",
    "want": 40,
    "min_price": 20,
    "per_brand": 3,
@@ -3490,7 +3490,7 @@
   },
   {
    "cat": "vertical-weekly-planners",
-   "status": "open",
+   "status": "live",
    "want": 40,
    "min_price": 15,
    "per_brand": 3,
@@ -3509,11 +3509,15 @@
     "parent_id": 1,
     "subtitle": "Weekly planners for 2027 with vertical day columns, compared by page size, hours shown and binding from each listing.",
     "meta_title": "2027 Vertical Weekly Planners"
-   }
+   },
+   "cid": 404,
+   "live": "2026-12-18",
+   "products": 19,
+   "new_products": 19
   },
   {
    "cat": "a5-undated-weekly-planners",
-   "status": "open",
+   "status": "dropped: Dec. 18 scout pick (13:07 run, three queries, six pages, 110 listings, no category created): 17 kept, 10 to 12 of them A5 undated weekly planners after budget books, ledgers, to-do notebooks and a manifestation journal were taken out; 22 already in the shop, 16 off limits. Under 15 before any writer",
    "want": 40,
    "min_price": 15,
    "per_brand": 3,
@@ -3536,7 +3540,7 @@
   },
   {
    "cat": "wall-clocks-24-inch",
-   "status": "open",
+   "status": "live",
    "want": 40,
    "min_price": 40,
    "per_brand": 3,
@@ -3556,11 +3560,15 @@
     "subtitle": "Wall clocks 24 inches across, compared by diameter, material, movement and battery type from each listing.",
     "meta_title": "24 Inch Wall Clocks"
    },
-   "test": "wave-7"
+   "test": "wave-7",
+   "cid": 405,
+   "live": "2026-12-18",
+   "products": 37,
+   "new_products": 37
   },
   {
    "cat": "large-display-stopwatch-timers",
-   "status": "open",
+   "status": "live",
    "want": 40,
    "min_price": 40,
    "per_brand": 3,
@@ -3580,7 +3588,11 @@
     "subtitle": "Large display stopwatch and countdown timers for a wall or tripod, compared by digit height, size, power and remote from each listing.",
     "meta_title": "Large Display Stopwatch Timers"
    },
-   "test": "wave-7"
+   "test": "wave-7",
+   "cid": 406,
+   "live": "2026-12-18",
+   "products": 21,
+   "new_products": 21
   },
   {
    "cat": "alarm-clocks-with-wireless-charging",
@@ -3596,13 +3608,83 @@
     "bedside alarm clock wireless charging station digital",
     "alarm clock qi wireless charger usb port dimmer"
    ],
-   "note": "Queued Dec. 18 (05:07 run) from the supply scan of Dec. 18 (one query, four pages): 27 pass. Test cell (clocks and timers, inside the subject), queued at 24 passes or more; tagged with the newest wave. Scout the pick with all three queries before any mkcat; under 15 real products after the title read: drop. Reject any listing sold on a sleep promise; charging watts and certifications only as \"the listing states\".",
+   "note": "Queued Dec. 18 (05:07 run) from the supply scan of Dec. 18 (one query, four pages): 27 pass. Test cell (clocks and timers, inside the subject), queued at 24 passes or more; tagged with the newest wave. Scout the pick with all three queries before any mkcat; under 15 real products after the title read: drop. Reject any listing sold on a sleep promise; charging watts and certifications only as \"the listing states\". Dec. 18 (13:07 run): scouted, not opened and left for the review of Dec. 21. 40 kept of 82, but about 18 are alarm clocks first; the rest are phone charging stations with a clock, three lamps, two gun safes and a charger with no clock, and six of the 18 are sound machines (sleep wording likely). A pick needs the title read; expect a fold into alarm-clocks if under 15 pass.",
    "added": "2026-12-18",
    "new": {
     "title": "Alarm Clocks With Wireless Charging",
     "parent_id": 128,
     "subtitle": "Alarm clocks with a wireless charging pad, compared by charging watts, display, alarms and ports from each listing.",
     "meta_title": "Alarm Clocks With Wireless Charging"
+   },
+   "test": "wave-7"
+  },
+  {
+   "cat": "2027-2028-two-year-weekly-planners",
+   "status": "dropped: Dec. 18 scout pick (13:07 run, three queries, six pages, 127 listings, no category created): 21 kept and one of them is a 24-month weekly planner; six are 18-month planners (Jan 2027 to Jun 2028), nine are July-to-June academic planners and five are monthly-only. 69 already in the shop. The scan regex 2027-2028 matched the academic year, so its 19 passes were not two-year planners. Under 15 before any writer",
+   "want": 40,
+   "min_price": 15,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "weekly planners dated for two years, 2027-2028 (24 months or more of weekly pages), named by page size and binding",
+   "must": "2027\\s?-\\s?2028",
+   "queries": [
+    "2027-2028 weekly planner two year",
+    "2 year weekly planner 2027-2028 8.5 x 11 hardcover",
+    "2027-2028 weekly monthly planner 24 months spiral"
+   ],
+   "note": "Queued Dec. 18 (13:07 run) from the supply scan of Dec. 18 (one query, four pages): 19 pass, 10 brands. Grow family (planners), queued at 15 passes or more by the rule of Dec. 14. Scout the pick with all three queries before any mkcat; under 15 real products after the title read: drop. Check against two-year-monthly-planners: monthly-only two-year planners belong there and are not imported twice. Academic 2027-2028 (July to June) planners do not belong. Year range first in titles.",
+   "added": "2026-12-18",
+   "new": {
+    "title": "2027-2028 Two-Year Weekly Planners",
+    "parent_id": 1,
+    "subtitle": "Two-year weekly planners for 2027-2028 compared by months covered, page size, cover and binding from each listing.",
+    "meta_title": "2027-2028 Two-Year Weekly Planners"
+   }
+  },
+  {
+   "cat": "9-x-11-weekly-planners",
+   "status": "dropped: Dec. 18 scout pick (13:07 run, three queries, six pages, 133 listings, no category created): 17 kept, three of them 2027 weekly planners of 9 x 11 in (two one design); nine are monthly-only planners of two or three years and five are July-to-June academic planners. 61 already in the shop. Under 15 before any writer",
+   "want": 40,
+   "min_price": 15,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "2027 weekly and monthly planners whose listing states a 9 x 11 inch page or cover size",
+   "must": "9\\s?[\"”']{0,2}\\s?x\\s?11",
+   "queries": [
+    "2027 planner twin wire monthly tabs pocket 9 x 11",
+    "2027 weekly monthly planner 9 x 11 large",
+    "2027 planner 9\" x 11\" hardcover spiral weekly"
+   ],
+   "note": "Queued Dec. 18 (13:07 run) from the supply scan of Dec. 18 (one query, four pages): 27 pass, 9 brands. Grow family (planners), queued at 15 passes or more by the rule of Dec. 14. Scout the pick with all three queries before any mkcat; under 15 real products after the title read: drop. Check against 9-x-11-monthly-planners (live): monthly-only planners belong there; this cell takes weekly layouts. Year first in titles.",
+   "added": "2026-12-18",
+   "new": {
+    "title": "2027 Weekly Planners, 9 x 11 Inch",
+    "parent_id": 1,
+    "subtitle": "Weekly planners for 2027 in the 9 x 11 inch size, compared by layout, tabs, binding and cover from each listing.",
+    "meta_title": "2027 Weekly Planners, 9 x 11 Inch"
+   }
+  },
+  {
+   "cat": "wall-clocks-20-inch",
+   "status": "open",
+   "want": 40,
+   "min_price": 40,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "wall clocks whose listing states a 20 inch diameter",
+   "must": "\\b20[- ]?(inch|in\\b|\")",
+   "queries": [
+    "20 inch wall clock large",
+    "large wall clock 20 inch silent non ticking",
+    "20 inch metal wall clock roman numerals battery operated"
+   ],
+   "note": "Queued Dec. 18 (13:07 run) from the supply scan of Dec. 18 (one query, four pages): 28 pass, 17 brands, none in the shop. Test cell (clocks, inside the subject), queued at 24 passes or more; tagged with the newest wave like wall-clocks-24-inch, its sibling shape, which is unread: the review may hold this cell until that one has a verdict. Scout the pick with all three queries before any mkcat; under 15 real products after the title read: drop.",
+   "added": "2026-12-18",
+   "new": {
+    "title": "20 Inch Wall Clocks",
+    "parent_id": 128,
+    "subtitle": "Wall clocks 20 inches across, compared by diameter, material, movement and battery type from each listing.",
+    "meta_title": "20 Inch Wall Clocks"
    },
    "test": "wave-7"
   }
