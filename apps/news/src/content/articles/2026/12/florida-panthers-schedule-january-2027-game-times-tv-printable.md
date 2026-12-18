@@ -84,7 +84,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [montreal-canadiens-schedule-january-2027-game-times-tv-printable, detroit-red-wings-schedule-january-2027-game-times-tv-printable, edmonton-oilers-schedule-january-2027-game-times-tv-printable]
+related: [montreal-canadiens-schedule-january-2027-game-times-tv-printable, detroit-red-wings-schedule-january-2027-game-times-tv-printable, tampa-bay-lightning-schedule-january-2027-game-times-tv-printable]
 draft: false
 ---
 
