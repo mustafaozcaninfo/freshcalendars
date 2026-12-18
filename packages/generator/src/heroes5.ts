@@ -1006,6 +1006,9 @@ export const PUZZLE_HEROES: [string, string, string, string, string, string, str
   ["nyt-mini-crossword-answers-december-17-2026", "mini", "#2a1630", "#86efac", "NYT Mini · Thu., Dec. 17, 2026", "NYT Mini answers", "A hint for every clue first, the full grid at the end.", "nyt-mini-december-17-a"],
   ["nyt-midi-crossword-answers-december-17-2026", "midi", "#13261f", "#f9a8d4", "NYT Midi · Thu., Dec. 17, 2026", "NYT Midi answers", "A hint for every clue and the theme first, the full grid at the end.", "nyt-midi-december-17-a"],
   ["nyt-crossword-answers-december-17-2026", "crossword", "#141c2e", "#fde68a", "NYT Crossword · Thu., Dec. 17, 2026", "NYT Crossword answers", "A hint for every clue first, the full solved grid at the end.", "nyt-crossword-december-17-a"],
+  ["nyt-mini-crossword-answers-december-18-2026", "mini", "#2a1630", "#fdba74", "NYT Mini · Fri., Dec. 18, 2026", "NYT Mini answers", "A hint for every clue first, the full grid at the end.", "nyt-mini-december-18-a"],
+  ["nyt-midi-crossword-answers-december-18-2026", "midi", "#13261f", "#a5f3fc", "NYT Midi · Fri., Dec. 18, 2026", "NYT Midi answers", "A hint for every clue and the theme first, the full grid at the end.", "nyt-midi-december-18-a"],
+  ["nyt-crossword-answers-december-18-2026", "crossword", "#141c2e", "#86efac", "NYT Crossword · Fri., Dec. 18, 2026", "NYT Crossword answers", "A hint for every clue first, the full solved grid at the end.", "nyt-crossword-december-18-a"],
 ];
 
 export async function buildHeroes5(only?: string): Promise<void> {
