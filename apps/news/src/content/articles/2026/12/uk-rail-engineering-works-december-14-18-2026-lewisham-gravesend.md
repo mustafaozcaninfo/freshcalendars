@@ -91,7 +91,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/uk-holidays/"
     label: "UK holidays"
-related: [uk-rail-engineering-works-december-12-13-2026-charing-cross, uk-rail-engineering-works-december-21-23-2026-redhill-closed, uk-trains-christmas-2026-no-trains-december-25-26-paddington-closed]
+related: [uk-rail-engineering-works-december-12-13-2026-charing-cross, uk-rail-engineering-works-december-21-23-2026-redhill-closed, uk-rail-engineering-works-february-8-12-2027-lewisham-finsbury-park]
 downloads:
   - group: "UK Rail Engineering Works printables"
     title: "UK Rail Engineering Works, Dec. 14 to 18, 2026"
