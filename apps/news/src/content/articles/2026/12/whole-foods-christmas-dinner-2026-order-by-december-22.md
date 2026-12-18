@@ -3,7 +3,7 @@ title: "Whole Foods Christmas Dinner 2026: Order by Dec. 22, From $79.99"
 description: "Whole Foods says order Christmas catering by 12/22. Meals for 4 to 12 people from $79.99 to $499.99, with a computed price per person and a printable."
 type: news
 publishedAt: "2026-12-02T14:40:00-05:00"
-updatedAt: "2026-12-17T21:30:00-05:00"
+updatedAt: "2026-12-18T15:30:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["whole foods christmas dinner 2026", "whole foods christmas catering order deadline", "whole foods prime rib meal price", "whole foods holiday meals 2026"]
@@ -140,14 +140,14 @@ Across the 13 meals above, the Maple Bourbon Ham Meal for 8 and the Heritage Ham
 
 ## Whole Foods Christmas desserts and best sellers: prices
 
-On Dec. 17 the Christmas Catering page also showed a "Christmas Best Sellers" row and a "Christmas Desserts" row, and the line "Up to 30% Off Holiday Showstoppers. Prices as marked." with no dates given. The prices below are those shown on the page on Dec. 17; on Dec. 18 the Heritage Ham, Salt & Pepper Prime Rib Roast and Classic Just-the-Sides Package prices were unchanged. Store prices may vary.
+On Dec. 17 the Christmas Catering page also showed a "Christmas Best Sellers" row and a "Christmas Desserts" row, and the line "Up to 30% Off Holiday Showstoppers. Prices as marked." with no dates given. The prices below are those shown on the page on Dec. 17, except the Wellshire Farms Maple Bourbon Ham, which was read on Dec. 18 at $7.55 per lb. On Dec. 18 the Heritage Ham, Salt & Pepper Prime Rib Roast and Classic Just-the-Sides Package prices were unchanged. Store prices may vary.
 
 | Christmas Best Sellers | Serves | Price on the page |
 |---|---|---|
 | Salt & Pepper Prime Rib Roast | 8 | $179.99 |
 | Roasted Beef Tenderloin | 8 | $229.99 |
 | Classic Just-the-Sides Package | 4 | $59.99 |
-| Wellshire Farms Maple Bourbon Ham | not listed | $2.70 per lb |
+| Wellshire Farms Maple Bourbon Ham | not listed | $7.55 per lb (Dec. 18) |
 | Heritage Ham | 4 | $39.99 |
 | Goat Cheese Stuffed Mushrooms | 4 | $21.99 |
 
@@ -166,7 +166,7 @@ The desserts row is introduced as "Chef-inspired crowd-pleasers like Bûche de N
 
 ## What is the Whole Foods Christmas catering order deadline?
 
-The banner on the Christmas Catering page, read Dec. 18, reads "Order Christmas Catering by 12/22." That is Tuesday, Dec. 22, 2026, three days before Christmas Day.
+The banner on the Christmas Catering page, read Dec. 18, reads "Last Chance Order Christmas Catering by 12/22." That is Tuesday, Dec. 22, 2026, three days before Christmas Day.
 
 The same page has a general rule, shown in the image text on its help section: "All catering orders must be placed 48 hours ahead of your pickup date and time." The rule is separate from the Dec. 22 banner. Counted back from the rule, a pickup at a given time on Thursday, Dec. 24 needs an order placed at that time on Tuesday, Dec. 22. Whole Foods has not posted pickup dates, so treat the 48 hours as a minimum and place the order early.
 
@@ -192,4 +192,4 @@ The free one-page sheet lists the eight meals from the Dec. 18 carousel with ser
 
 ## Sources for the Whole Foods figures
 
-Meals, prices, the 12/22 banner and the 48-hour rule come from Whole Foods Market's Christmas Catering page, read Dec. 18, 2026. Five further meals are from the Dec. 16 read. The best sellers and desserts prices were read Dec. 17, 2026. The page shows no publication date. The per-person amounts are our own arithmetic.
+Meals, prices, the 12/22 banner and the 48-hour rule come from Whole Foods Market's Christmas Catering page, read Dec. 18, 2026. Five further meals are from the Dec. 16 read. The best sellers and desserts prices were read Dec. 17, 2026, and the Wellshire Farms ham price on Dec. 18, 2026. The page shows no publication date. The per-person amounts are our own arithmetic.
