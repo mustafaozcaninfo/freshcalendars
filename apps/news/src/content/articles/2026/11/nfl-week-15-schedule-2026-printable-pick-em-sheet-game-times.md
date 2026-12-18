@@ -101,7 +101,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [nfl-week-14-schedule-2026-printable-pick-em-sheet-game-times, thursday-night-football-tonight-49ers-chargers-tnf-december-17-2026, nfl-week-16-schedule-2026-printable-pick-em-sheet-game-times]
+related: [monday-night-football-tonight-patriots-chiefs-mnf-december-21-2026, sunday-night-football-tonight-lions-vikings-snf-december-20-2026, nfl-week-16-schedule-2026-printable-pick-em-sheet-game-times]
 draft: false
 ---
 

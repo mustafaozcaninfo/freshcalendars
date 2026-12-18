@@ -86,7 +86,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [boston-bruins-schedule-december-2026-game-times-tv-printable, toronto-maple-leafs-schedule-january-2027-game-times-tv-printable]
+related: [boston-bruins-schedule-december-2026-game-times-tv-printable, toronto-maple-leafs-schedule-january-2027-game-times-tv-printable, rangers-schedule-january-2027-game-times-tv-printable]
 draft: false
 ---
 
