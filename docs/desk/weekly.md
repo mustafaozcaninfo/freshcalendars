@@ -1,17 +1,17 @@
 # The week in numbers (generated, do not edit)
 
-Built 2026-12-18T09:16 UTC. Last 7 days against the 7 before. Sources: `traffic.md` (beacon), `clarity.md`, `search-console.md`. How to read them: `docs/ANALYTICS.md`.
+Built 2026-12-18T15:47 UTC. Last 7 days against the 7 before. Sources: `traffic.md` (beacon), `clarity.md`, `search-console.md`. How to read them: `docs/ANALYTICS.md`.
 
 ## Real readers (beacon)
 
 | | This week | Week before | Change |
 |---|---:|---:|---:|
-| Page views | 8,393 | 9,578 | -12% |
+| Page views | 8,764 | 9,578 | -8% |
 | Avg. seconds on page | 52 | 57 | -8% |
 | Avg. deepest scroll | 22% | 23% | |
-| Views from inside the site | 4.5% | 4.3% | |
+| Views from inside the site | 4.6% | 4.3% | |
 
-Devices: desktop 5,049 (59 s, 21% scroll) · mobile 4,164 (47 s, 23% scroll) · tablet 79 (59 s, 31% scroll)
+Devices: desktop 5,084 (58 s, 21% scroll) · mobile 4,196 (47 s, 23% scroll) · tablet 75 (61 s, 30% scroll)
 
 ## Clarity (daily average)
 
@@ -33,23 +33,23 @@ Devices: desktop 5,049 (59 s, 21% scroll) · mobile 4,164 (47 s, 23% scroll) · 
 
 ## Most read categories
 
-- sports: 2,082 views (-28%), 14 per story
-- uk-canada: 1,275 views (+69%), 8 per story
-- retail-dates: 1,254 views (+15%), 8 per story
-- holidays: 1,145 views (-23%), 12 per story
-- puzzles: 1,091 views (-22%), 8 per story
-- entertainment: 548 views (-15%), 10 per story
+- sports: 2,045 views (-28%), 13 per story
+- uk-canada: 1,319 views (+75%), 8 per story
+- retail-dates: 1,288 views (+22%), 8 per story
+- holidays: 1,133 views (-22%), 11 per story
+- puzzles: 1,113 views (-19%), 9 per story
+- entertainment: 550 views (-14%), 10 per story
 
 ## Most read stories
 
-- /news/uil-football-state-championships-2026-schedule-att-stadium/: 458 views, 95 s
-- /news/mands-christmas-opening-hours-2026-boxing-day/: 383 views, 43 s
-- /news/cpkc-holiday-train-2026-schedule-stops-times/: 372 views, 90 s
-- /news/ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium/: 306 views, 95 s
-- /news/winter-solstice-2026-december-21-shortest-day-sunset-times/: 189 views, 59 s
-- /news/week-numbers-2027-calendar-printable/: 170 views, 27 s
-- /news/whole-foods-christmas-dinner-2026-order-by-december-22/: 141 views, 68 s
-- /news/lhsaa-prep-classic-2026-superdome-schedule-kickoff-times/: 134 views, 54 s
-- /news/home-alone-on-tv-2026-freeform-abc-schedule/: 125 views, 50 s
-- /news/scottish-league-cup-final-2026-hibs-rangers-kick-off-time-tv/: 107 views, 50 s
+- /news/uil-football-state-championships-2026-schedule-att-stadium/: 459 views, 96 s
+- /news/mands-christmas-opening-hours-2026-boxing-day/: 417 views, 42 s
+- /news/cpkc-holiday-train-2026-schedule-stops-times/: 368 views, 86 s
+- /news/ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium/: 300 views, 94 s
+- /news/winter-solstice-2026-december-21-shortest-day-sunset-times/: 190 views, 60 s
+- /news/week-numbers-2027-calendar-printable/: 171 views, 22 s
+- /news/whole-foods-christmas-dinner-2026-order-by-december-22/: 142 views, 68 s
+- /news/lhsaa-prep-classic-2026-superdome-schedule-kickoff-times/: 123 views, 52 s
+- /news/home-alone-on-tv-2026-freeform-abc-schedule/: 122 views, 49 s
+- /news/scottish-league-cup-final-2026-hibs-rangers-kick-off-time-tv/: 102 views, 51 s
 

@@ -1,10 +1,10 @@
 # Search Console (generated, do not edit)
 
-Read 2026-12-18T09:14 UTC for sc-domain:freshcalendars.com. Windows end 3 days before the read (Search Console data is late). Source: `scripts/news-gsc.mjs`, daily. Web, image and Discover results are separate: each section says which.
+Read 2026-12-18T15:45 UTC for sc-domain:freshcalendars.com. Windows end 3 days before the read (Search Console data is late). Source: `scripts/news-gsc.mjs`, daily. Web, image and Discover results are separate: each section says which.
 
 ## Gate for the phase decision (docs/DESK.md)
 
-- PASS: At least 60% of /news/ URLs published 7 to 21 days ago are indexed — 95% (61 of 64 sampled)
+- PASS: At least 60% of /news/ URLs published 7 to 21 days ago are indexed — 87% (55 of 63 sampled)
 - FAIL: /news/ clicks and impressions did not fall two weeks in a row — fell two weeks in a row: clicks
 - CHECK: No manual action and no security issue — not in the API: check Search Console > Security & Manual Actions
 
@@ -290,23 +290,26 @@ Ranking in web results but absent from image results (hero alt text, caption, fi
 
 ## Indexing
 
-Sample of 90 stories published 2 to 21 days ago (the gate counts the 64 that are 7 to 21 days old): 87 Submitted and indexed, 3 Excluded by ‘noindex’ tag.
+Sample of 90 stories published 2 to 21 days ago (the gate counts the 63 that are 7 to 21 days old): 82 Submitted and indexed, 8 Excluded by ‘noindex’ tag.
 
-- not indexed: /news/nyt-crossword-answers-november-29-2026/ (Excluded by ‘noindex’ tag), 19 days old
-- not indexed: /news/nyt-spelling-bee-hints-answers-november-30-2026/ (Excluded by ‘noindex’ tag), 19 days old
+- not indexed: /news/blossom-word-game-answers-november-28-2026/ (Excluded by ‘noindex’ tag), 20 days old
+- not indexed: /news/nyt-letter-boxed-answer-hints-november-30-2026/ (Excluded by ‘noindex’ tag), 19 days old
+- not indexed: /news/nyt-mini-crossword-answers-november-30-2026/ (Excluded by ‘noindex’ tag), 19 days old
+- not indexed: /news/nyt-connections-sports-edition-hints-answers-november-30-2026-798/ (Excluded by ‘noindex’ tag), 18 days old
 - not indexed: /news/is-best-buy-open-christmas-day-2026-christmas-eve-hours/ (Excluded by ‘noindex’ tag), 17 days old
+- not indexed: /news/nyt-spelling-bee-hints-answers-december-3-2026/ (Excluded by ‘noindex’ tag), 16 days old
+- not indexed: /news/primark-christmas-opening-hours-2026-boxing-day/ (Excluded by ‘noindex’ tag), 13 days old
+- not indexed: /news/contexto-answer-hints-december-9-2026-1543/ (Excluded by ‘noindex’ tag), 10 days old
 
 ## Sitemaps
 
-- /sitemap.xml: 0 errors, 0 warnings, 9,353 URLs submitted, last read 2026-12-17
+- /sitemap.xml: 0 errors, 0 warnings, 9,558 URLs submitted, last read 2026-12-18
 - /sitemap.xml: 0 errors, 0 warnings, 201 URLs submitted, last read 2026-12-09
-- /news/news-sitemap.xml: 0 errors, 0 warnings, 102 URLs submitted, last read 2026-12-17
+- /news/news-sitemap.xml: 0 errors, 0 warnings, 102 URLs submitted, last read 2026-12-18
 - /news/sitemap.xml: 0 errors, 0 warnings, 1,943 URLs submitted, last read 2026-12-17
 
 ## Experiments (title and snippet changes of the search desk, 14 days before against 14 days after)
 
-- starbucks-holiday-menu-2026-red-cup-day-date (changed 2026-12-01): before 0 clicks, 14 impressions, CTR 0%, position 7.3; after 0 clicks, 14 impressions, CTR 0%, position 43.4
-- is-heb-open-thanksgiving-2026-christmas-eve-hours (changed 2026-12-01): before 1 clicks, 761 impressions, CTR 0.13%, position 9.3; after 0 clicks, 780 impressions, CTR 0%, position 42.5
 - dmv-holiday-closures-2026-thanksgiving-christmas-eve-by-state (changed 2026-12-02): before 29 clicks, 6,672 impressions, CTR 0.43%, position 8.6; after: not yet (13 of 15 days)
 - madison-metropolitan-school-district-calendar-2026-27 (changed 2026-12-02): before 1 clicks, 1,624 impressions, CTR 0.06%, position 7.2; after: not yet (13 of 15 days)
 - winter-solstice-2026-december-21-shortest-day-sunset-times (changed 2026-12-02): before 1 clicks, 340 impressions, CTR 0.29%, position 10.9; after: not yet (13 of 15 days)
