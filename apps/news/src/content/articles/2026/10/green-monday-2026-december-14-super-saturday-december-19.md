@@ -87,7 +87,7 @@ internalLinks:
     label: "When is Christmas Day?"
   - href: "/when-is/cyber-monday/"
     label: "When is Cyber Monday?"
-related: [small-business-saturday-2026-participating-stores-events, usps-holiday-shipping-deadlines-2026, christmas-eve-christmas-day-2026-store-hours]
+related: [amazon-super-saturday-2026-deals-december-19-20, usps-holiday-shipping-deadlines-2026, christmas-eve-christmas-day-2026-store-hours]
 assets:
   overlay: true
   kicker: "December shopping 2026"
