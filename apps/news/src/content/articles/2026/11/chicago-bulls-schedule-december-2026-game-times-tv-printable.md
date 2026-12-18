@@ -82,7 +82,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "printable weekly calendar"
-related: [chicago-bulls-schedule-november-2026-game-times-tv-nba-cup-printable, nba-cup-2026-schedule-dates-group-play-knockouts-final-indianapolis, miami-heat-schedule-december-2026-game-times-tv-christmas-printable]
+related: [chicago-bulls-schedule-november-2026-game-times-tv-nba-cup-printable, nba-cup-2026-schedule-dates-group-play-knockouts-final-indianapolis, chicago-bulls-schedule-january-2027-game-times-tv-printable]
 downloads:
   - group: "Bulls Schedule printables"
     title: "Bulls Schedule, December 2026"

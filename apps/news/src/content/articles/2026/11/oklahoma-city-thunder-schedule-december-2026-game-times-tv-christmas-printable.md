@@ -98,7 +98,7 @@ internalLinks:
     label: "printable weekly calendar"
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
-related: [oklahoma-city-thunder-schedule-november-2026-game-times-tv-nba-cup-printable, christmas-day-2026-games-nba-nfl-schedule-times-tv, nba-cup-2026-schedule-dates-group-play-knockouts-final-indianapolis]
+related: [oklahoma-city-thunder-schedule-january-2027-game-times-tv-printable, oklahoma-city-thunder-schedule-november-2026-game-times-tv-nba-cup-printable, christmas-day-2026-games-nba-nfl-schedule-times-tv]
 downloads:
   - group: "Thunder Schedule printables"
     title: "Thunder Schedule, December 2026"

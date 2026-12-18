@@ -88,7 +88,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [76ers-schedule-december-2026-game-times-tv-christmas-printable, rangers-schedule-december-2026-game-times-tv-printable, pittsburgh-penguins-schedule-december-2026-game-times-tv-printable]
+related: [philadelphia-flyers-schedule-january-2027-game-times-tv-printable, rangers-schedule-december-2026-game-times-tv-printable, pittsburgh-penguins-schedule-december-2026-game-times-tv-printable]
 draft: false
 ---
 
