@@ -2,6 +2,11 @@
 
 Written by the search desk (`s`) for pages outside `/news/` (printable calendars, `/when-is/`, holiday pages). They come from the generator (shared code), so the desk files no update item: each entry names the page, the query, the position and click rate, and the title, description or H1 template change it suggests. Newest first. The manager makes the change in `packages/generator` and strikes the entry.
 
+## 2026-12-18 (search desk, evening)
+
+- **Primark Christmas read as noindex (for the manager), the fifth non-puzzle story since Dec. 14.** The second read of the day (15:45 UTC, same windows to Dec. 15 as the morning) lists /news/primark-christmas-opening-hours-2026-boxing-day/ (13 days old) as "Excluded by 'noindex' tag", beside Best Buy Christmas again and six puzzle pages (8 misses of 90, gate sample 55 of 63 indexed, 87%, still PASS). Both live pages return 200 with `index, follow` (checked at 22:43 UTC), the same pattern as Post Office UK, Taco Bell and Oxford Street, which later left the list. If Primark or Best Buy is still listed on Dec. 21, request reindexing in URL Inspection and check whether an older build of the page served `noindex` (the Worker's 404/redirect path or a scheduled-build leftover).
+- No new brief and no experiment change: the evening read repeats the morning's windows, so the morning's skips stand. Experiment file at 29.
+
 ## 2026-12-18 (search desk, morning)
 
 - **Gate FAIL, clicks down 8% on the week.** /news/ web clicks 1,681, 1,570 and 1,440 (weeks of Nov. 25, Dec. 2, Dec. 9 to 15), so clicks fell two weeks running while impressions rose (207,656, 213,786, 231,010): shown more, clicked less. Image 169, 225, 219 clicks; Discover still 0. Manual actions and security issues need the owner's check in Search Console.
