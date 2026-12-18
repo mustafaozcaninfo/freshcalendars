@@ -71,7 +71,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [uk-rail-engineering-works-february-27-28-2027-fenchurch-street, uk-rail-engineering-works-february-20-21-2027-norwich-crewe, uk-rail-engineering-works-february-13-14-2027-crewe-brighton]
+related: [uk-rail-engineering-works-february-27-28-2027-fenchurch-street, uk-rail-engineering-works-february-20-21-2027-norwich-crewe, uk-rail-engineering-works-march-8-12-2027-swansea-port-talbot]
 downloads:
   - group: "UK Rail Engineering Works printables"
     title: "UK Rail Engineering Works, Mar. 6 to 7, 2027"

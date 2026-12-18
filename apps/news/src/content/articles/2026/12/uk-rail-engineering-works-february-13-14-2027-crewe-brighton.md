@@ -94,7 +94,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [uk-rail-engineering-works-february-20-21-2027-norwich-crewe, uk-rail-engineering-works-january-30-31-2027-kings-cross-peterborough, uk-rail-engineering-works-february-8-12-2027-lewisham-finsbury-park]
+related: [uk-rail-engineering-works-february-20-21-2027-norwich-crewe, uk-rail-engineering-works-february-15-19-2027-seven-sisters, uk-rail-engineering-works-february-8-12-2027-lewisham-finsbury-park]
 downloads:
   - group: "UK Rail Engineering Works printables"
     title: "UK Rail Engineering Works, Feb. 13 to 14, 2027"
