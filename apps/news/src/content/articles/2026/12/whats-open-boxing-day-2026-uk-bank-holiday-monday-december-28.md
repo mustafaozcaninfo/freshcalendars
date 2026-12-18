@@ -76,7 +76,7 @@ internalLinks:
     label: "When is Boxing Day in the UK?"
   - href: "/when-is/christmas-day/"
     label: "When is Christmas Day?"
-related: [uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, uk-trains-christmas-2026-no-trains-december-25-26-paddington-closed, uk-christmas-bin-collections-2026-by-council]
+related: [uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, uk-trains-christmas-2026-no-trains-december-25-26-paddington-closed, uk-supermarket-christmas-opening-hours-2026]
 downloads:
   - group: "UK Boxing Day 2026 printables"
     title: "UK Boxing Day 2026: What Is Open on Dec. 26 and Dec. 28"
