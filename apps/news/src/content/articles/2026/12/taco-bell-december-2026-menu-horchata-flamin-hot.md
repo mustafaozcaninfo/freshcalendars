@@ -3,7 +3,7 @@ title: "Taco Bell New Menu December 2026: Horchata Freeze Arrives Dec. 10"
 description: "Taco Bell's Horchata Freeze, permanent Nacho Fries, Birria Dipping Quesadilla and Butter Chicken Chalupa started Dec. 10, 2026. Dates, prices, printable."
 type: news
 publishedAt: "2026-12-02T14:42:00-05:00"
-updatedAt: "2026-12-17T01:20:00-05:00"
+updatedAt: "2026-12-17T19:45:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["taco bell new menu december 2026", "taco bell horchata freeze release date", "taco bell spicy sidekicks plush", "taco bell make it flamin hot end date"]
@@ -18,7 +18,7 @@ assets:
     group: taco-bell-december-2026
     title: "Taco Bell December 2026 Menu Dates: Horchata, Plush, Flamin' Hot"
     subtitle: "Dated Taco Bell offers from Dec. 1, 2026 to Jan. 6, 2027, and last year's late-December launches"
-    note: "Source: Taco Bell newsroom releases dated Oct. 15, Nov. 12, Nov. 18, Nov. 20 and Nov. 30, Dec. 3, Dec. 8 and Dec. 10, 2026, and Dec. 11 and Dec. 17, 2025. Participating U.S. locations; prices may vary."
+    note: "Source: Taco Bell newsroom releases dated Oct. 15, Nov. 12, Nov. 18, Nov. 20 and Nov. 30, Dec. 3, Dec. 8, Dec. 10 and Dec. 17, 2026, and Dec. 11 and Dec. 17, 2025. Participating U.S. locations; prices may vary."
     description: "One-page list of Taco Bell's December 2026 dates: Make It Flamin' Hot through Dec. 9, Spicy Sidekicks plush on Dec. 8 and the Horchata Freeze on Dec. 10."
     alt: "Printable list of Taco Bell December 2026 menu dates with the Dec. 8 plush launch, Dec. 9 Flamin' Hot end and Dec. 10 horchata drinks"
     data:
@@ -38,6 +38,8 @@ assets:
         - { cells: { date: "Thu., Dec. 10", what: "Discovery Luxe Box with the Birria Dipping Quesadilla", note: "Participating U.S. locations, limited time, $9" }, src: 10, quote: "the $9* Discovery Luxe Box has it covered with the new Birria Dipping Quesadilla" }
         - { cells: { date: "Dec. 10 to Jan. 6, 2027", what: "Fries for Life sweepstakes (five winners)", note: "Rewards members 18+, 12:00 a.m. PT Dec. 10 to 11:59 p.m. PT Jan. 6" }, src: 9, quote: "12:00 a.m. PT 12/10/26 to 11:59 p.m. PT 1/6/27" }
         - { cells: { date: "Fri., Dec. 11", what: "Butter Chicken Chalupa celebration event", note: "12:00 to 1:30 p.m. ET" }, src: 8, quote: "December 11, 2026 | 12:00 – 1:30 PM ET" }
+        - { cells: { date: "Thu., Dec. 17", what: "Quesarito on the menu in 2026", note: "Participating Taco Bell locations, limited time, $4.99; no end date given" }, src: 11, quote: "available for $4.99* at participating Taco Bell locations for a limited time" }
+        - { cells: { date: "Dec. 17 to Jan. 6, 2027", what: "Calm app: free 30-day Calm Premium trial", note: "Open the app by Jan. 6; offer valid through 1/31/27 or until codes run out" }, src: 11, quote: "a complimentary 30-day Calm Premium trial" }
         - { cells: { date: "Tue., Dec. 22", what: "$1 Regular Nacho Fries for 20,000 Rewards Members", note: "Until 11:59 p.m. PT" }, src: 9, quote: "on December 22, 20,000 Rewards Members can score $1 Regular Nacho Fries" }
         - { cells: { date: "Thu., Dec. 18, 2025", what: "Last year: Cheesy Dipping Burritos and Steak Garlic Nacho Fries", note: "$5.49 and $4.99 in 2025" }, src: 6 }
         - { cells: { date: "Thu., Dec. 18, 2025", what: "Last year: Quesarito returned", note: "$4.99 in 2025" }, src: 7 }
@@ -57,7 +59,7 @@ summary:
   - "Taco Bell's Strawberry Horchata Refresca, Vanilla Spiced Horchata Refresca and a new Vanilla Spiced Horchata Freeze arrived nationwide Thursday, Dec. 10, 2026, for a limited time; Refrescas are $4.19 medium and $4.59 large."
   - "Spicy Sidekicks plush mystery bags went on sale Tuesday, Dec. 8, at $14.99 per bag while supplies last (limit 5 per order); Make It Flamin' Hot runs through Dec. 9."
   - "Butter Chicken Chalupa and Butter Chicken Quesadilla ($5.99), the Birria Dipping Quesadilla ($5.49) and returning Shredded Beef Nacho Fries ($5.49) started Dec. 10, the day Nacho Fries became permanent; prices vary by location."
-  - "As of Dec. 17, 2026, Taco Bell has not announced a holiday meal or box; in 2025 its late-December launches began Dec. 18."
+  - "As of Dec. 17, 2026, Taco Bell has not announced a holiday meal or box; its Dec. 17 release has the Quesarito on the menu at $4.99 for a limited time, and in 2025 its late-December launches began Dec. 18."
 faq:
   - q: "Is Taco Bell doing a holiday meal in 2026?"
     a: "Taco Bell has not announced a holiday meal or box for 2026 as of Dec. 17, 2026. In 2025, its late-December launches began Dec. 18."
@@ -108,6 +110,10 @@ sources:
     url: "https://www.tacobell.com/newsroom/birria-dipping-quesadilla"
     publisher: "Taco Bell"
     date: "2026-12-10"
+  - title: "Custom Guided Meditation from Calm"
+    url: "https://www.tacobell.com/newsroom/calm-taco-bell-guided-meditation"
+    publisher: "Taco Bell"
+    date: "2026-12-17"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -141,15 +147,17 @@ draft: false
 | Thu., Dec. 10 | Birria Dipping Quesadilla and Shredded Beef Nacho Fries | Participating U.S. locations, limited time | $5.49 each; $9 Discovery Luxe Box |
 | Dec. 10 to Jan. 6, 2027 | Fries for Life sweepstakes (five winners, each a $4,700 Taco Bell gift card) | Registered Taco Bell Rewards members 18+ | Gift card prize |
 | Fri., Dec. 11 | Butter Chicken Chalupa celebration event | 12:00 to 1:30 p.m. ET | No price given |
+| Thu., Dec. 17 | Quesarito on the menu in 2026 | Participating Taco Bell locations, limited time | $4.99*; no end date given |
+| Dec. 17 to Jan. 6, 2027 | Calm app: free 30-day Calm Premium trial | Open the Calm app by Jan. 6; valid through 1/31/27 or until codes run out | Free |
 | Tue., Dec. 22 | $1 Regular Nacho Fries for 20,000 Rewards Members | Taco Bell Rewards | $1 |
 | Thu., Dec. 18, 2025 (last year) | Cheesy Dipping Burritos and Steak Garlic Nacho Fries | Taco Bell | $5.49 and $4.99 |
 | Thu., Dec. 18, 2025 (last year) | Quesarito returned | Taco Bell | $4.99 |
 
-Source: Taco Bell newsroom releases dated Oct. 15, Nov. 12, Nov. 18, Nov. 20 and Nov. 30, Dec. 3, Dec. 8 and Dec. 10, 2026, and Dec. 11 and Dec. 17, 2025. Prices with * are the newsroom's prices and may vary by location; delivery prices may be higher.
+Source: Taco Bell newsroom releases dated Oct. 15, Nov. 12, Nov. 18, Nov. 20 and Nov. 30, Dec. 3, Dec. 8, Dec. 10 and Dec. 17, 2026, and Dec. 11 and Dec. 17, 2025. Prices with * are the newsroom's prices and may vary by location; delivery prices may be higher.
 
 ## Is Taco Bell doing a holiday meal in 2026?
 
-Taco Bell has not announced a holiday meal or box for 2026 as of Dec. 17, 2026. Last year's late-December launches, both from Dec. 18, 2025: Cheesy Dipping Burritos at $5.49 and Steak Garlic Nacho Fries at $4.99 (Dec. 11, 2025 [newsroom post](https://www.tacobell.com/newsroom/taco-bells-beloved-cheesy-dipping-burritos-are-back)), and the Quesarito at $4.99 with a $1 Quesarito Tuesday Drop on Dec. 23, 2025 for the first 30,000 Rewards Members (Dec. 17, 2025 [newsroom post](https://www.tacobell.com/newsroom/taco-bell-brings-back-the-quesarito)).
+Taco Bell has not announced a holiday meal or box for 2026 as of Dec. 17, 2026. The Quesarito is on the menu in 2026: a Dec. 17, 2026 [newsroom post](https://www.tacobell.com/newsroom/calm-taco-bell-guided-meditation) says it is "available for $4.99* at participating Taco Bell locations for a limited time," with no start or end date given. The same post says fans who open the Calm meditation app from Dec. 17 through Jan. 6 get "a complimentary 30-day Calm Premium trial," valid through 1/31/27 or until the supply of codes runs out. Last year's late-December launches, both from Dec. 18, 2025: Cheesy Dipping Burritos at $5.49 and Steak Garlic Nacho Fries at $4.99 (Dec. 11, 2025 [newsroom post](https://www.tacobell.com/newsroom/taco-bells-beloved-cheesy-dipping-burritos-are-back)), and the Quesarito at $4.99 with a $1 Quesarito Tuesday Drop on Dec. 23, 2025 for the first 30,000 Rewards Members (Dec. 17, 2025 [newsroom post](https://www.tacobell.com/newsroom/taco-bell-brings-back-the-quesarito)).
 
 ## When does the Taco Bell Horchata Freeze come out?
 
@@ -181,4 +189,4 @@ For Dec. 24-26 hours, see [whether Taco Bell is open on Christmas Day 2026](/new
 
 ## Print the Taco Bell December 2026 dates
 
-The free printable puts the Dec. 4, 8, 9, 10, 11 and 22 dates, the sweepstakes window to Jan. 6, 2027,, prices and last year's Dec. 18 launches on one US Letter page.
+The free printable puts the Dec. 4, 8, 9, 10, 11, 17 and 22 dates, the sweepstakes window to Jan. 6, 2027, prices and last year's Dec. 18 launches on one US Letter page.
