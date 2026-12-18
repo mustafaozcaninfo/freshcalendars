@@ -2,7 +2,7 @@
 title: "Florida Panthers Schedule January 2027: 14 Games, Rangers on TNT"
 description: "The Florida Panthers play 14 January 2027 games, five at home, opening Jan. 1 at Nashville. Every start in ET with U.S. and Canadian TV, plus a printable."
 type: news
-publishedAt: "2026-12-18T11:30:00-05:00"
+publishedAt: "2026-12-18T12:50:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["florida panthers schedule january 2027", "panthers hockey schedule january 2027", "florida panthers january 2027 games tv"]
@@ -27,11 +27,11 @@ assets:
       events:
         - { start: "2027-01-01T19:00Z", title: "Panthers at Predators", detail: "Away, afternoon", channel: "SCRIPPS", airing: live, src: 1, quote: "FLA @ NSH startTimeUTC 2027-01-01 19:00:00Z SCRIPPS US A; SCRIPPS US H" }
         - { start: "2027-01-02T18:00Z", title: "Canadiens at Panthers", detail: "Home, back-to-back, second night", channel: "SCRIPPS; TVAS, TSN2 (Canada)", airing: live, src: 1, quote: "MTL @ FLA startTimeUTC 2027-01-02 18:00:00Z TVAS CA N; SCRIPPS US H; TSN2 CA A" }
-        - { start: "2027-01-06T01:00Z", title: "Panthers at Flames", detail: "Away, Western road trip, game 1", channel: "SCRIPPS; SN1 (Canada)", airing: live, src: 1, quote: "FLA @ CGY startTimeUTC 2027-01-06 01:00:00Z SN1 CA N; SCRIPPS US A" }
-        - { start: "2027-01-08T01:00Z", title: "Panthers at Oilers", detail: "Away, Western road trip, game 2", channel: "SCRIPPS; TVAS2 (Canada)", airing: live, src: 1, quote: "FLA @ EDM startTimeUTC 2027-01-08 01:00:00Z TVAS2 CA N; SCRIPPS US A; SNW CA H" }
-        - { start: "2027-01-10T03:00Z", title: "Panthers at Canucks", detail: "Away, Western road trip, game 3", channel: "SCRIPPS; SN, TVAS2 (Canada)", airing: live, src: 1, quote: "FLA @ VAN startTimeUTC 2027-01-10 03:00:00Z SN CA N; TVAS2 CA N; SCRIPPS US A" }
-        - { start: "2027-01-13T02:40Z", title: "Panthers at Kraken", detail: "Away, Western road trip, game 4", channel: "SCRIPPS; SN1, TVAS (Canada)", airing: live, src: 1, quote: "FLA @ SEA startTimeUTC 2027-01-13 02:40:00Z SN1 CA N; TVAS CA N; SCRIPPS US A; Prime Video US H; KONG US H" }
-        - { start: "2027-01-15T02:30Z", title: "Panthers at Wild", detail: "Away, Western road trip, game 5, national TV", channel: "ESPN; SN+, TVAS (Canada)", airing: live, src: 1, quote: "FLA @ MIN startTimeUTC 2027-01-15 02:30:00Z ESPN US N; SN+ CA N; TVAS CA N" }
+        - { start: "2027-01-06T01:00Z", title: "Panthers at Flames", detail: "Away, Western road trip", channel: "SCRIPPS; SN1 (Canada)", airing: live, src: 1, quote: "FLA @ CGY startTimeUTC 2027-01-06 01:00:00Z SN1 CA N; SCRIPPS US A" }
+        - { start: "2027-01-08T01:00Z", title: "Panthers at Oilers", detail: "Away, Western road trip", channel: "SCRIPPS; TVAS2 (Canada)", airing: live, src: 1, quote: "FLA @ EDM startTimeUTC 2027-01-08 01:00:00Z TVAS2 CA N; SCRIPPS US A; SNW CA H" }
+        - { start: "2027-01-10T03:00Z", title: "Panthers at Canucks", detail: "Away, Western road trip", channel: "SCRIPPS; SN, TVAS2 (Canada)", airing: live, src: 1, quote: "FLA @ VAN startTimeUTC 2027-01-10 03:00:00Z SN CA N; TVAS2 CA N; SCRIPPS US A" }
+        - { start: "2027-01-13T02:40Z", title: "Panthers at Kraken", detail: "Away, Western road trip", channel: "SCRIPPS; SN1, TVAS (Canada)", airing: live, src: 1, quote: "FLA @ SEA startTimeUTC 2027-01-13 02:40:00Z SN1 CA N; TVAS CA N; SCRIPPS US A; Prime Video US H; KONG US H" }
+        - { start: "2027-01-15T02:30Z", title: "Panthers at Wild", detail: "Away, Western road trip, national TV", channel: "ESPN; SN+, TVAS (Canada)", airing: live, src: 1, quote: "FLA @ MIN startTimeUTC 2027-01-15 02:30:00Z ESPN US N; SN+ CA N; TVAS CA N" }
         - { start: "2027-01-16T23:00Z", title: "Golden Knights at Panthers", detail: "Home", channel: "SCRIPPS", airing: live, src: 1, quote: "VGK @ FLA startTimeUTC 2027-01-16 23:00:00Z SCRIPPS US H; SCRIPPS US A" }
         - { start: "2027-01-19T00:30Z", title: "Senators at Panthers", detail: "Home", channel: "SCRIPPS; SN+, TVAS (Canada)", airing: live, src: 1, quote: "OTT @ FLA startTimeUTC 2027-01-19 00:30:00Z SN+ CA N; TVAS CA N; SCRIPPS US H" }
         - { start: "2027-01-22T00:00Z", title: "Hurricanes at Panthers", detail: "Home", channel: "SCRIPPS; SN, TVAS (Canada)", airing: live, src: 1, quote: "CAR @ FLA startTimeUTC 2027-01-22 00:00:00Z SN CA N; TVAS CA N; SCRIPPS US H; HHN US A; CARNHL US A" }

@@ -2,7 +2,7 @@
 title: "Blackhawks Schedule January 2027: 16 Games, Stars on TNT Jan. 20"
 description: "The Blackhawks play 16 games in January 2027, seven at home, opening Jan. 1 vs. Boston. Start times in ET and CT, U.S. and Canadian TV, and a printable."
 type: news
-publishedAt: "2026-12-18T11:20:00-05:00"
+publishedAt: "2026-12-18T12:40:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["blackhawks schedule january 2027", "chicago blackhawks january 2027 games", "blackhawks games january 2027 tv"]

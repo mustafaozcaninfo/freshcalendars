@@ -2,7 +2,7 @@
 title: "Golden Knights Schedule January 2027: 14 Games, Oilers on TNT Jan. 20"
 description: "The Golden Knights play 14 games in January 2027, seven at home, opening Jan. 2 against Colorado. Every start in ET and PT with TV, plus a printable."
 type: news
-publishedAt: "2026-12-18T11:35:00-05:00"
+publishedAt: "2026-12-18T12:55:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["golden knights schedule january 2027", "vegas golden knights january 2027 games", "golden knights games january 2027 tv"]

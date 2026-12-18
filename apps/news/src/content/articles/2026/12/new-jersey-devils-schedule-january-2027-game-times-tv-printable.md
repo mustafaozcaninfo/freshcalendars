@@ -2,7 +2,7 @@
 title: "Devils Schedule January 2027: 16 Games, Oilers on TNT Jan. 28"
 description: "The Devils play 16 games in January 2027, seven at home, opening Jan. 1 at Anaheim. Every start in ET with U.S. and Canadian TV, plus a printable."
 type: news
-publishedAt: "2026-12-18T11:25:00-05:00"
+publishedAt: "2026-12-18T12:45:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["devils schedule january 2027", "new jersey devils january 2027 games", "devils games january 2027 tv"]
