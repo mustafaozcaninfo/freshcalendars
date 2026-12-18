@@ -107,7 +107,7 @@ internalLinks:
     label: "When is New Year's Day?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [christmas-eve-christmas-day-2026-store-hours, michaels-black-friday-2026-free-advent-calendar-november-27, is-hobby-lobby-open-christmas-day-2026-christmas-eve-hours]
+related: [christmas-eve-christmas-day-2026-store-hours, hobby-lobby-christmas-clearance-2026, is-hobby-lobby-open-christmas-day-2026-christmas-eve-hours]
 downloads:
   - group: "Michaels Christmas and New Year's Hours 2026 printables"
     title: "Michaels Christmas and New Year's Hours 2026"
