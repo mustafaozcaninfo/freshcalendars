@@ -101,7 +101,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "printable yearly calendar"
-related: [new-years-eve-2026-canada-fireworks-calgary-niagara-falls-montreal, whats-open-christmas-boxing-day-2026-canada-by-province, christmas-2026-transit-schedules-by-city]
+related: [new-years-eve-2026-canada-fireworks-calgary-niagara-falls-montreal, new-years-eve-tv-2026-canada-cbc-countdown-bye-bye-times, christmas-2026-transit-schedules-by-city]
 downloads:
   - group: "GO Transit New Year's Eve 2026 Last Trains from Union Station printables"
     title: "GO Transit New Year's Eve 2026 Last Trains from Union Station"

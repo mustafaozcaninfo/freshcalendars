@@ -79,7 +79,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/when-is/new-years-eve/"
     label: "When is New Year's Eve?"
-related: [uk-rail-engineering-works-january-16-17-2027-rugby-stafford, uk-trains-christmas-2026-no-trains-december-25-26-paddington-closed, london-tube-strike-dates-november-december-2026-january-2027]
+related: [uk-rail-engineering-works-december-24-28-2026-birmingham-new-street, uk-trains-christmas-2026-no-trains-december-25-26-paddington-closed, london-tube-strike-dates-november-december-2026-january-2027]
 downloads:
   - group: "UK Rail Engineering Works printables"
     title: "UK Rail Engineering Works, Dec. 29 to 31, 2026"

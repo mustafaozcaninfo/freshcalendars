@@ -95,7 +95,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/uk-boxing-day/"
     label: "When is Boxing Day in the UK?"
-related: [uk-rail-engineering-works-december-29-31-2026-liverpool-street-shenfield, uk-trains-christmas-2026-no-trains-december-25-26-paddington-closed, london-tube-strike-dates-november-december-2026-january-2027]
+related: [uk-rail-engineering-works-december-29-31-2026-liverpool-street-shenfield, uk-trains-christmas-2026-no-trains-december-25-26-paddington-closed, uk-rail-engineering-works-december-24-28-2026-birmingham-new-street]
 downloads:
   - group: "UK Rail Engineering Works printables"
     title: "UK Rail Engineering Works, Dec. 21 to 23, 2026"
