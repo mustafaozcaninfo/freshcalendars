@@ -8,7 +8,7 @@
    "query": "15 inch digital calendar under 150",
    "lane": "pilot",
    "supply": 15,
-   "done": false
+   "done": "2026-12-18"
   },
   {
    "slug": "one-page-per-day-planners-2027",
@@ -16,7 +16,8 @@
    "query": "one page per day planner 2027",
    "lane": "pilot",
    "supply": 25,
-   "done": false
+   "done": "2026-12-18",
+   "published_as": "one-page-per-day-planners"
   },
   {
    "slug": "appointment-books-15-minute-undated",
@@ -24,7 +25,7 @@
    "query": "undated appointment book 15 minute",
    "lane": "pilot",
    "supply": 13,
-   "done": false
+   "done": "2026-12-18"
   },
   {
    "slug": "21-inch-digital-calendars-under-250",
@@ -107,7 +108,7 @@
    "query": "echo show 21 alternatives family calendar",
    "lane": "pilot",
    "supply": 26,
-   "done": false
+   "done": "2026-12-18"
   },
   {
    "slug": "leather-cover-appointment-books-15-minute",

@@ -120,5 +120,9 @@
  "digital-calendars-with-alexa-or-voice-control": {"say": "If you want to speak events instead of typing them, see [digital calendars with Alexa or voice control].", "from": ["best-digital-wall-calendars", "digital-calendars-with-two-way-sync"]},
  "a5-dated-planner-refills-6-ring": {"say": "For dated pages only, see [2027 A5 refills for 6-ring binders compared].", "from": ["best-a5-planner-inserts-and-refills", "best-a5-planners"]},
  "teacher-planners-under-20": {"say": "On a classroom budget, see [teacher planners under $20 by periods and weeks].", "from": ["best-teacher-planners", "planners-under-15"]},
- "appointment-books-8-5-x-11": {"say": "For the full letter-size page, see [8.5 x 11 appointment books for 2027 by time slots].", "from": ["appointment-books-15-minute-slots", "appointment-books-30-minute-slots"]}
+ "appointment-books-8-5-x-11": {"say": "For the full letter-size page, see [8.5 x 11 appointment books for 2027 by time slots].", "from": ["appointment-books-15-minute-slots", "appointment-books-30-minute-slots"]},
+ "15-inch-digital-calendars-under-150": {"say": "One price step up, see [15 inch digital calendars under $150 by storage and sync].", "from": ["15-inch-digital-calendars-under-100", "digital-calendars-under-150"]},
+ "echo-show-21-alternatives-for-a-family-calendar": {"say": "If a smart display is on your list too, see [Echo Show 21 alternatives for a family calendar].", "from": ["21-inch-digital-calendars-no-subscription", "digital-calendars-with-alexa-or-voice-control"]},
+ "one-page-per-day-planners": {"say": "For a full page for every date, see [2027 one page per day planners compared].", "from": ["best-daily-planners", "moleskine-daily-planner-alternatives"]},
+ "appointment-books-15-minute-undated": {"say": "To start on any date, see [undated appointment books with 15-minute slots].", "from": ["appointment-books-15-minute-slots", "salon-appointment-books"]}
 }

@@ -5762,7 +5762,7 @@
    3388
   ],
   "h2": [
-   "What we compared across the shop\u2019s boxed Christmas cards",
+   "What we compared across the shop’s boxed Christmas cards",
    "Every boxed Christmas card set, sorted by cost per card",
    "Boxed Christmas cards by budget band",
    "Which boxed Christmas cards are below their list price on Dec. 10?",
@@ -14637,6 +14637,219 @@
    "11400": 27.99,
    "11404": 17.49,
    "11411": 21.99
+  }
+ },
+ {
+  "slug": "15-inch-digital-calendars-under-150",
+  "id": 311,
+  "title": "15 Inch Digital Calendar Under $150: 12 Screens by Price per Inch",
+  "type": "price",
+  "primary_query": "15 inch digital calendar under 150",
+  "cluster": "digital-calendar-15-inch-under-150",
+  "products": [
+   5075,
+   5079,
+   5104,
+   5117,
+   9676,
+   9688,
+   10053,
+   10060,
+   10337,
+   10353,
+   10366,
+   11372
+  ],
+  "h2": [
+   "How were these 15 inch digital calendars under $150 chosen?",
+   "What does each 15 inch digital calendar under $150 list?",
+   "Do 15 inch digital calendars under $150 need a subscription?",
+   "Which calendars does a 15 inch digital calendar sync with?",
+   "Which 15 inch digital calendar under $150 fits my home?",
+   "How much does each inch of a 15 inch digital calendar cost?",
+   "What do you give up with a 15 inch digital calendar under $150?"
+  ],
+  "related": [
+   "15-inch-digital-calendars-under-100",
+   "digital-calendars-under-150",
+   "15-inch-digital-calendars-no-subscription"
+  ],
+  "image": "https://images.unsplash.com/photo-1649433391719-2e784576d044?ixid=M3w5NTExMTl8MHwxfHNlYXJjaHwxfHxkaWdpdGFsJTIwd2FsbCUyMGNhbGVuZGFyJTIwdG91Y2hzY3JlZW58ZW58MXwwfHx8MTc5NzU4NjQ1NXww&ixlib=rb-4.1.0&w=2400&fit=max&q=85&fm=jpg",
+  "published_at": "2026-12-18T09:34:13.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-18",
+  "refresh_by": "2027-01-18",
+  "prices": {
+   "5075": 149.99,
+   "5079": 135.99,
+   "5104": 119.99,
+   "5117": 139.99,
+   "9676": 139.99,
+   "9688": 125.99,
+   "10053": 139.99,
+   "10060": 128.24,
+   "10337": 139.99,
+   "10353": 149.99,
+   "10366": 139.95,
+   "11372": 134.99
+  }
+ },
+ {
+  "slug": "echo-show-21-alternatives-for-a-family-calendar",
+  "id": 312,
+  "title": "Echo Show 21 Alternatives: 9 Family Calendars by Price per Inch",
+  "type": "alternatives",
+  "primary_query": "echo show 21 alternatives family calendar",
+  "cluster": "echo-show-21-alternatives",
+  "products": [
+   5096,
+   5108,
+   5114,
+   5468,
+   6079,
+   9656,
+   9673,
+   9939,
+   10064,
+   10348
+  ],
+  "h2": [
+   "How were these Echo Show 21 alternatives chosen?",
+   "What can replace an Echo Show 21 as a family calendar?",
+   "Which calendars do Echo Show 21 alternatives sync?",
+   "Does an Echo Show 21 alternative need a subscription?",
+   "Which Echo Show 21 alternatives mount on a wall or a fridge?",
+   "Which Echo Show 21 alternative suits my home?",
+   "When is the Echo Show 21 still the right buy as a family calendar?"
+  ],
+  "related": [
+   "21-inch-digital-calendars-no-subscription",
+   "21-inch-digital-calendars-under-200",
+   "digital-calendars-with-alexa-or-voice-control"
+  ],
+  "image": "https://images.pexels.com/photos/16423104/pexels-photo-16423104.jpeg?auto=compress&cs=tinysrgb&w=2400",
+  "published_at": "2026-12-18T09:34:41.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-18",
+  "refresh_by": "2027-01-18",
+  "prices": {
+   "5096": 199.99,
+   "5108": 219.99,
+   "5114": 239.99,
+   "5468": 349.99,
+   "6079": 309.99,
+   "9656": 199.98,
+   "9673": 229.99,
+   "9939": 224.99,
+   "10064": 219.99,
+   "10348": 289.99
+  }
+ },
+ {
+  "slug": "one-page-per-day-planners",
+  "id": 313,
+  "title": "One Page Per Day Planner 2027: 12 Compared by Weekend Pages",
+  "type": "best",
+  "primary_query": "one page per day planner 2027",
+  "cluster": "one-page-per-day-planner-2027",
+  "products": [
+   138,
+   2452,
+   10267,
+   10510,
+   10516,
+   10894,
+   10895,
+   10897,
+   10900,
+   10914,
+   11414,
+   11420
+  ],
+  "h2": [
+   "How these 12 one page per day planners were picked",
+   "Which 2027 planners give Saturday and Sunday their own page?",
+   "Which one page per day planners print hourly time slots?",
+   "The twelve, one at a time: which planner fits me?",
+   "Do these 2027 daily planners start in January?",
+   "What size is a one page per day planner: A5 or bigger?",
+   "Is a 400-page planner really one page per day?",
+   "Which one page per day planner costs least per day?"
+  ],
+  "related": [
+   "best-daily-planners",
+   "daily-planners-under-20",
+   "moleskine-daily-planner-alternatives"
+  ],
+  "image": "https://images.unsplash.com/photo-1558478551-be297c7bb253?ixid=M3w5NTExMTl8MHwxfHNlYXJjaHwxfHxkYWlseSUyMHBsYW5uZXIlMjBvcGVuJTIwb24lMjBkZXNrfGVufDF8MHx8fDE3OTc1ODY1MTl8MA&ixlib=rb-4.1.0&w=2400&fit=max&q=85&fm=jpg",
+  "published_at": "2026-12-18T09:35:17.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-18",
+  "refresh_by": "2027-01-18",
+  "prices": {
+   "138": 11.99,
+   "2452": 66.95,
+   "10267": 24.99,
+   "10510": 16.99,
+   "10516": 24.99,
+   "10894": 19.99,
+   "10895": 31.0,
+   "10897": 19.98,
+   "10900": 25.99,
+   "10914": 22.99,
+   "11414": 39.95,
+   "11420": 19.99
+  }
+ },
+ {
+  "slug": "appointment-books-15-minute-undated",
+  "id": 314,
+  "title": "Undated Appointment Book, 15-Minute Slots: 8 Compared by Columns",
+  "type": "best",
+  "primary_query": "undated appointment book 15 minute",
+  "cluster": "appointment-book-15-minute-undated",
+  "products": [
+   1057,
+   1437,
+   9931,
+   10190,
+   10301,
+   10543,
+   10967,
+   11397
+  ],
+  "h2": [
+   "How these 8 undated 15-minute appointment books were picked",
+   "Can I start an undated appointment book in any month?",
+   "How many appointments fit on a 15-minute appointment book page?",
+   "Which undated appointment book is closest to 8.5 x 11?",
+   "How many columns does a hair stylist's appointment book need?",
+   "Which undated appointment books run from 6 AM?",
+   "The eight books, one at a time: which fits my appointments?"
+  ],
+  "related": [
+   "appointment-books-15-minute-slots",
+   "appointment-books-8-5-x-11",
+   "salon-appointment-books"
+  ],
+  "image": "https://images.unsplash.com/photo-1782927510662-78eb8329ec34?ixid=M3w5NTExMTl8MHwxfHNlYXJjaHwxfHxhcHBvaW50bWVudCUyMGJvb2slMjBzYWxvbiUyMGRlc2t8ZW58MXwwfHx8MTc5NzU4NjU0Nnww&ixlib=rb-4.1.0&w=2400&fit=max&q=85&fm=jpg",
+  "published_at": "2026-12-18T09:35:45.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-18",
+  "refresh_by": "2027-01-18",
+  "prices": {
+   "1057": 8.99,
+   "1437": 8.49,
+   "9931": 27.99,
+   "10190": 20.99,
+   "10301": 11.49,
+   "10543": 18.99,
+   "10967": 21.99,
+   "11397": 21.99
   }
  }
 ]
