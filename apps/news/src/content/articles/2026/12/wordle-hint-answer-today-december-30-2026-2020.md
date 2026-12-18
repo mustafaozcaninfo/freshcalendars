@@ -2,8 +2,8 @@
 title: "Wordle #2020 Hints & Answer Today, December 30, 2026"
 description: "Wordle #2020 for Wednesday, Dec. 30, 2026: graded clues, the answer, and a history check of 2,020 past answers: no repeat, only 17 reuse the same vowel."
 type: explainer
-publishedAt: "2026-12-18T05:30:00-05:00"
-updatedAt: "2026-12-18T05:30:00-05:00"
+publishedAt: "2026-12-29T00:05:00-05:00"
+updatedAt: "2026-12-29T00:05:00-05:00"
 authors: [news-desk]
 category: puzzles
 keywords: ["Wordle hint today", "Wordle 2020", "Wordle answer December 30 2026", "Wordle today", "Wordle clues"]

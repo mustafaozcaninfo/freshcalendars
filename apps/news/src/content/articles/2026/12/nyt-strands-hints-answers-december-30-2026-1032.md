@@ -2,8 +2,8 @@
 title: "Strands #1032 Hints & Answers Today, December 30, 2026"
 description: "Strands #1032, Wed., Dec. 30, 2026, clue \"High esteem\": hints and routes for 7 entries, a 14-tile spangram that splits the board, then every answer."
 type: explainer
-publishedAt: "2026-12-18T05:30:00-05:00"
-updatedAt: "2026-12-18T05:30:00-05:00"
+publishedAt: "2026-12-29T00:05:00-05:00"
+updatedAt: "2026-12-29T00:05:00-05:00"
 authors: [news-desk]
 category: puzzles
 keywords: ["Strands hints today", "NYT Strands December 30 2026", "Strands 1032", "Strands spangram today", "Strands answers today"]

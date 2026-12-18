@@ -2,8 +2,8 @@
 title: "NYT Pips Hints & Answers Today, December 30, 2026"
 description: "Pips for Wednesday, Dec. 30, 2026: 5, 8 and 16 dominoes, the tile that opens each board, two hints per level, then the full placements."
 type: explainer
-publishedAt: "2026-12-18T05:30:00-05:00"
-updatedAt: "2026-12-18T05:30:00-05:00"
+publishedAt: "2026-12-29T00:05:00-05:00"
+updatedAt: "2026-12-29T00:05:00-05:00"
 authors: [news-desk]
 category: puzzles
 keywords: ["Pips hints today", "NYT Pips answers today", "Pips December 30 2026", "Pips hard answer", "NYT Pips solution"]

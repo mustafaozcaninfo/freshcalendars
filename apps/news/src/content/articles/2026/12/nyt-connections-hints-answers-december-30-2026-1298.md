@@ -2,8 +2,8 @@
 title: "Connections #1298 Hints & Answers Today, December 30, 2026"
 description: "Connections #1298, Wednesday, Dec. 30, 2026: two hints per color, the answers, and which rows and columns of the opening board hold two of a color."
 type: explainer
-publishedAt: "2026-12-18T05:30:00-05:00"
-updatedAt: "2026-12-18T05:30:00-05:00"
+publishedAt: "2026-12-29T00:05:00-05:00"
+updatedAt: "2026-12-29T00:05:00-05:00"
 authors: [news-desk]
 category: puzzles
 keywords: ["Connections hints today", "NYT Connections December 30 2026", "Connections 1298", "Connections answers today", "NYT Connections hints"]

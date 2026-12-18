@@ -2,8 +2,8 @@
 title: "Spelling Bee Hints & Answers Today, December 30, 2026"
 description: "Spelling Bee for Wednesday, Dec. 30, 2026: center R, 59 words, 267 points, Genius at 187, one pangram, and 19 answers that end in Y."
 type: explainer
-publishedAt: "2026-12-18T05:30:00-05:00"
-updatedAt: "2026-12-18T05:30:00-05:00"
+publishedAt: "2026-12-29T00:05:00-05:00"
+updatedAt: "2026-12-29T00:05:00-05:00"
 authors: [news-desk]
 category: puzzles
 keywords: ["Spelling Bee hints today", "Spelling Bee answers today", "NYT Spelling Bee December 30 2026", "Spelling Bee center letter R", "Spelling Bee Genius score"]
