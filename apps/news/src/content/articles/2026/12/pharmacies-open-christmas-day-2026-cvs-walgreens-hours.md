@@ -1,6 +1,6 @@
 ---
 title: "Pharmacies Open on Christmas Day 2026: Walgreens 9 a.m. to 5 p.m."
-description: "About 5,300 Walgreens pharmacies open 9 a.m.-5 p.m. Fri., Dec. 25; Walmart, Publix, Costco closed. Chain table with the year of each value, plus a printable."
+description: "About 5,300 Walgreens pharmacies open 9 a.m.-5 p.m. Fri., Dec. 25; Walmart, Publix, Costco closed. Chain table with each value's year, plus a printable."
 type: news
 publishedAt: "2026-12-18T14:45:00-05:00"
 updatedAt: "2026-12-18T14:45:00-05:00"
