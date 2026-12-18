@@ -1,0 +1,117 @@
+{
+"products": {
+"14827": {
+"asin": "B0CZS28YTN",
+"cat": "large-display-stopwatch-timers",
+"slug": "large-led-stopwatch-timer-clock-15-2-in-2-7-in-digits-app-remote"
+},
+"14828": {
+"asin": "B0928NWTJQ",
+"cat": "large-display-stopwatch-timers",
+"slug": "led-race-clock-5-in-digits-count-up-stopwatch-remote-and-app"
+},
+"14829": {
+"asin": "B0DGS4HVPZ",
+"cat": "large-display-stopwatch-timers",
+"slug": "large-gym-timer-clock-15-in-led-2-6-in-digits-stopwatch-remote"
+},
+"14831": {
+"asin": "B07MQD5MV7",
+"cat": "large-display-stopwatch-timers",
+"slug": "led-stopwatch-timer-wall-clock-16-3-x-3-9-in-count-up-remote"
+},
+"14832": {
+"asin": "B0B5HRH4R9",
+"cat": "large-display-stopwatch-timers",
+"slug": "ivation-24-in-led-digital-wall-clock-3-25-in-digits-stopwatch-timer"
+},
+"14834": {
+"asin": "B0H6ZCV27R",
+"cat": "large-display-stopwatch-timers",
+"slug": "large-led-stopwatch-timer-10-in-wide-2-wireless-buttons-interval"
+},
+"14835": {
+"asin": "B0HFJTT87K",
+"cat": "large-display-stopwatch-timers",
+"slug": "16-5-in-gym-timer-large-led-display-count-up-stopwatch-remote"
+},
+"14836": {
+"asin": "B0GZVB6LG7",
+"cat": "large-display-stopwatch-timers",
+"slug": "large-led-gym-timer-1-5-in-digits-stopwatch-count-up-interval"
+},
+"14837": {
+"asin": "B0DWSG57F4",
+"cat": "large-display-stopwatch-timers",
+"slug": "cordless-race-clock-25-6-in-led-count-up-stopwatch-tripod-6-4-ft"
+},
+"14838": {
+"asin": "B0CWLSBF1L",
+"cat": "large-display-stopwatch-timers",
+"slug": "26-in-led-wall-clock-5-3-in-digits-stopwatch-countdown-count-up"
+},
+"14839": {
+"asin": "B01E15DE16",
+"cat": "large-display-stopwatch-timers",
+"slug": "led-countdown-wall-clock-2-3-in-digits-stopwatch-count-up-interval"
+},
+"14840": {
+"asin": "B0FYXGLG5T",
+"cat": "large-display-stopwatch-timers",
+"slug": "gym-timer-clock-7-rgb-colors-stopwatch-count-up-interval-remote"
+},
+"14841": {
+"asin": "B0F6NF31XL",
+"cat": "large-display-stopwatch-timers",
+"slug": "13-3-in-led-wall-interval-timer-count-up-stopwatch-remote"
+},
+"14842": {
+"asin": "B0FFGWRS29",
+"cat": "large-display-stopwatch-timers",
+"slug": "28-4-in-led-digital-wall-clock-6-in-digits-countdown-stopwatch"
+},
+"14844": {
+"asin": "B0D8PK3VJ9",
+"cat": "large-display-stopwatch-timers",
+"slug": "bluetooth-gym-timer-clock-15-in-led-2-3-in-digits-stopwatch-app"
+},
+"14845": {
+"asin": "B07B3VCX6C",
+"cat": "large-display-stopwatch-timers",
+"slug": "ledgital-14-in-led-gym-timer-clock-stopwatch-count-up-remote"
+},
+"14846": {
+"asin": "B01IN4GK3A",
+"cat": "large-display-stopwatch-timers",
+"slug": "bestled-interval-timer-stopwatch-clock-14-x-4-in-ir-remote"
+},
+"14848": {
+"asin": "B0H4S23GJ5",
+"cat": "large-display-stopwatch-timers",
+"slug": "ivation-24-in-led-wall-clock-5-in-digits-stopwatch-timer-remote"
+},
+"14849": {
+"asin": "B01IT9DPS2",
+"cat": "large-display-stopwatch-timers",
+"slug": "semi-outdoor-led-race-clock-5-in-digits-count-up-stopwatch-remote"
+},
+"14850": {
+"asin": "B0H46QG5C6",
+"cat": "large-display-stopwatch-timers",
+"slug": "ivation-24-in-outdoor-led-clock-ip65-4-in-digits-stopwatch-timer"
+},
+"14852": {
+"asin": "B0H5Q3X623",
+"cat": "large-display-stopwatch-timers",
+"slug": "27-in-led-countdown-timer-wall-clock-stopwatch-retractable-stand"
+}
+},
+"published_at": "2026-12-18T13:38Z",
+"rejected": {
+"14830": "near-copy of 14835 (same YVLEZ model 406, same 15.7 x 5.1 in body, differs only in color)",
+"14833": "near-copy of 14827 (same SERPHIX model CT-105, 15.2 x 4 x 1.5 in, 2.7 inch digits)",
+"14843": "near-copy of 14838 (same maker design: 25.8 x 6.5 in, 5.3 inch numbers, 8 alarms, 7-color light, differs only in brand label and color)",
+"14847": "near-copy of 14842 (same CHKOSDA model CH3389, same 27.55 x 1.5 x 6.5 in body, differs only in color and listing text)",
+"14851": "near-copy of 14846 (same BESTLED 14 x 4 x 1.5 in interval/stopwatch wall clock with IR remote)"
+}
+}
