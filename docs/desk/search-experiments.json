@@ -1,16 +1,6 @@
 {
   "experiments": [
     {
-      "slug": "starbucks-holiday-menu-2026-red-cup-day-date",
-      "changedAt": "2026-12-01",
-      "what": "title: \"Starbucks Holiday Menu 2026 Began Nov. 5; Red Cup Day Is Nov. 17\" → \"Starbucks Holiday Menu 2026: New Tiramisu Velvet Latte, Every Drink\"; description, first sentence, first H2 (Bing and Search Console)"
-    },
-    {
-      "slug": "is-heb-open-thanksgiving-2026-christmas-eve-hours",
-      "changedAt": "2026-12-01",
-      "what": "title: \"Is H-E-B Open on Thanksgiving 2026? 6 a.m. to Noon, Pharmacy Closed\" → \"Is H-E-B Open on Christmas Eve 2026? Hours and Last Year's Times\"; Christmas section first, Thanksgiving in past tense"
-    },
-    {
       "slug": "dmv-holiday-closures-2026-thanksgiving-christmas-eve-by-state",
       "changedAt": "2026-12-02",
       "what": "title: \"Is the DMV Open the Day After Thanksgiving 2026? 8 States Checked\" → \"Is the DMV Open on Christmas Eve 2026? 8 States Checked\"; description and first sentence lead with Dec. 24, Christmas Eve H2 first"

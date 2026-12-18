@@ -2,6 +2,13 @@
 
 Written by the search desk (`s`) for pages outside `/news/` (printable calendars, `/when-is/`, holiday pages). They come from the generator (shared code), so the desk files no update item: each entry names the page, the query, the position and click rate, and the title, description or H1 template change it suggests. Newest first. The manager makes the change in `packages/generator` and strikes the entry.
 
+## 2026-12-18 (search desk, morning)
+
+- **Gate FAIL, clicks down 8% on the week.** /news/ web clicks 1,681, 1,570 and 1,440 (weeks of Nov. 25, Dec. 2, Dec. 9 to 15), so clicks fell two weeks running while impressions rose (207,656, 213,786, 231,010): shown more, clicked less. Image 169, 225, 219 clicks; Discover still 0. Manual actions and security issues need the owner's check in Search Console.
+- **Best Buy Christmas read as noindex (for the manager).** The indexing sample lists /news/is-best-buy-open-christmas-day-2026-christmas-eve-hours/ (17 days old) as "Excluded by 'noindex' tag". The live page returns 200 with `index, follow` (checked at 10:42 UTC), the same pattern as Post Office UK, Taco Bell and Oxford Street (Dec. 14 to 16), which cleared on later reads. With Christmas a week away, a URL Inspection "Request indexing" in Search Console is worth the owner's minute if the next read still lists it.
+- Calendar site web 737 clicks and 88,457 impressions (Dec. 9-15) against 569 and 86,265 (+30% clicks), still mixed with shop.freshcalendars.com pages. "what day is it" → /calendar-tools/day-of-year/ 15,286 at 10.4, 18 clicks, a query Google answers itself; "bank holiday dates" → /uk-holidays/ 397 at 6.6, 0 clicks (Google shows the list; no template change proposed).
+- **Experiment file at 29** after 2 closed (Starbucks: too small; H-E-B: loss, position 9.3 → 42.5 after the Thanksgiving → Christmas Eve retitle, recorded in "Learned" with OCPS) and 0 started. No brief filed: every candidate is in an experiment, past its date, changed in the last 3 days, a puzzle or shop page, or a query Google answers itself.
+
 ## 2026-12-17 (search desk, morning)
 
 - **Gate FAIL, clicks down 19% on the week.** /news/ web clicks 1,648, 1,636 and 1,327 (weeks of Nov. 24, Dec. 1, Dec. 8 to 14), so clicks fell two weeks running while impressions rose (196,652, 217,239, 218,875): the pages are shown as much as before and clicked less, and the last week's top click earners are dated (Home Alone, M&S, Whole Foods) while the puzzle and Black Friday pages that carried November are gone. Image 135, 242, 211 clicks (-13% on the week); Discover 0. Indexed 91% (60 of 66) PASS. Manual actions and security issues need the owner's check. The phase decision is the manager's.
