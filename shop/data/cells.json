@@ -3308,7 +3308,7 @@
   {
    "cat": "weekly-planner-pads",
    "cid": 307,
-   "status": "open",
+   "status": "live",
    "want": 40,
    "min_price": 12,
    "per_brand": 3,
@@ -3321,11 +3321,14 @@
     "undated weekly planner notepad tear off sheets a4"
    ],
    "note": "Queued Dec. 17 (21:07 run) from the supply scan of Dec. 17 (one query, four pages): 27 pass. Grow family (planners), queued at 15 passes or more by the rule of Dec. 14. Scout the pick with all three queries before any mkcat; under 15 real products after the title read: drop. Year first in dated titles. Category 307 (weekly-desk-planner-pads) exists hidden with 13 products and its history was not read: read which of the 13 are written and in stock first; the cell reuses that category (the plan's cat must be its slug, weekly-desk-planner-pads) and it is enabled only at 15 live.",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "live": "2026-12-18",
+   "products": 27,
+   "slug": "weekly-desk-planner-pads"
   },
   {
    "cat": "daily-planner-pads",
-   "status": "open",
+   "status": "dropped: folded into daily-planners, 13 pages; 17 passed the title read on Dec. 18 and the writers rejected 4 (one sold on stress and health promises, one a lined spiral notebook, two near-copies). Failed for supply, not for clicks. Category 402 stays hidden with the 4 hidden rejects",
    "want": 40,
    "min_price": 12,
    "per_brand": 3,
@@ -3344,11 +3347,12 @@
     "parent_id": 1,
     "subtitle": "Undated tear-off daily planner pads compared by sheet count, sheet size and schedule hours from each listing.",
     "meta_title": "Daily Planner Pads by Sheet Count and Size"
-   }
+   },
+   "cid": 402
   },
   {
    "cat": "three-year-monthly-planners",
-   "status": "open",
+   "status": "live",
    "from": "five-year-monthly-planners",
    "want": 30,
    "min_price": 10,
@@ -3368,12 +3372,17 @@
     "parent_id": 1,
     "subtitle": "Three-year monthly planners for 2027 to 2029, compared by page size, binding and tabs from each listing.",
     "meta_title": "2027-2029 Three-Year Monthly Planners"
-   }
+   },
+   "live": "2026-12-18",
+   "products": 46,
+   "moved": 18,
+   "new_products": 28,
+   "cid": 403
   },
   {
    "cat": "daily-planners",
    "cid": 2,
-   "status": "open",
+   "status": "live",
    "want": 30,
    "min_price": 15,
    "per_brand": 3,
@@ -3386,12 +3395,15 @@
     "2027 daily appointment planner hourly spiral"
    ],
    "note": "Queued Dec. 17 (21:07 run) from the supply scan of Dec. 17 (one query, four pages): 17 pass. Grow family (planners), queued at 15 passes or more by the rule of Dec. 14. Scout the pick with all three queries before any mkcat; under 15 real products after the title read: drop. Year first in dated titles. Top-up of an existing category (22 live): no mkcat, no move, stop at 60 live.",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "live": "2026-12-18",
+   "products": 48,
+   "new_products": 16
   },
   {
    "cat": "weekly-planners",
    "cid": 3,
-   "status": "open",
+   "status": "live",
    "want": 9,
    "min_price": 15,
    "per_brand": 2,
@@ -3404,12 +3416,15 @@
     "2027 weekly planner a5 tabs"
    ],
    "note": "Queued Dec. 17 (21:07 run) from the supply scan of Dec. 17 (one query, four pages): 23 pass. Grow family (planners), queued at 15 passes or more by the rule of Dec. 14. Scout the pick with all three queries before any mkcat; under 15 real products after the title read: drop. Year first in dated titles. Top-up of an existing category at 51 live: want 9, stop at 60 live. The pick may run under the floor of 15 new because the category is already open; publish what passes.",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "live": "2026-12-18",
+   "products": 55,
+   "new_products": 9
   },
   {
    "cat": "monthly-planners",
    "cid": 4,
-   "status": "open",
+   "status": "live",
    "want": 10,
    "min_price": 15,
    "per_brand": 2,
@@ -3422,7 +3437,174 @@
     "2027 monthly planner hardcover"
    ],
    "note": "Queued Dec. 17 (21:07 run) from the supply scan of Dec. 17 (one query, four pages): 16 pass. Grow family (planners), queued at 15 passes or more by the rule of Dec. 14. Scout the pick with all three queries before any mkcat; under 15 real products after the title read: drop. Year first in dated titles. Top-up of an existing category at 50 live: want 10, stop at 60 live. The pick may run under the floor of 15 new because the category is already open; publish what passes.",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "live": "2026-12-18",
+   "products": 49,
+   "new_products": 2
+  },
+  {
+   "cat": "undated-monthly-planners",
+   "status": "open",
+   "want": 40,
+   "min_price": 15,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "undated monthly planners (month grids with no printed dates), named by months covered and page size",
+   "must": "undated",
+   "queries": [
+    "undated monthly planner 12 months hardcover",
+    "undated monthly planner 8.5 x 11 spiral 24 months",
+    "undated monthly calendar planner a5 start any month"
+   ],
+   "note": "Queued Dec. 18 (05:07 run) from the supply scan of Dec. 18 (one query, four pages): 24 pass. Grow family (planners), queued at 15 passes or more by the rule of Dec. 14. Scout the pick with all three queries before any mkcat; under 15 real products after the title read: drop. Check against undated-planners (54 live): a planner already there is not imported twice; weekly or daily undated planners do not belong.",
+   "added": "2026-12-18",
+   "new": {
+    "title": "Undated Monthly Planners",
+    "parent_id": 1,
+    "subtitle": "Undated monthly planners compared by months covered, page size, binding and cover from each listing.",
+    "meta_title": "Undated Monthly Planners"
+   }
+  },
+  {
+   "cat": "a5-6-ring-binder-planners",
+   "status": "open",
+   "want": 40,
+   "min_price": 20,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "A5 planners in a 6-ring binder sold with 2027 dated or undated planner inserts (a complete planner, not inserts alone and not an empty binder)",
+   "must": "6[- ]ring",
+   "queries": [
+    "2027 A5 6 ring binder planner with inserts",
+    "a5 6 ring planner binder 2027 weekly monthly refillable",
+    "2027 refillable a5 ring planner leather 6 ring dated inserts"
+   ],
+   "note": "Queued Dec. 18 (05:07 run) from the supply scan of Dec. 18 (one query, four pages): 22 pass. Grow family (planners), queued at 15 passes or more by the rule of Dec. 14. Scout the pick with all three queries before any mkcat; under 15 real products after the title read: drop. Inserts alone go to a5-planner-inserts and are taken out at the title read. Year first in dated titles.",
+   "added": "2026-12-18",
+   "new": {
+    "title": "2027 A5 6-Ring Binder Planners",
+    "parent_id": 1,
+    "subtitle": "A5 6-ring binder planners for 2027 compared by ring size, inserts included, cover and closure from each listing.",
+    "meta_title": "2027 A5 6-Ring Binder Planners"
+   }
+  },
+  {
+   "cat": "vertical-weekly-planners",
+   "status": "open",
+   "want": 40,
+   "min_price": 15,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "2027 dated weekly planners whose listing states a vertical layout (day columns)",
+   "must": "vertical",
+   "queries": [
+    "2027 vertical weekly planner hourly columns",
+    "2027 weekly planner vertical layout 8.5 x 11",
+    "2027 vertical weekly planner a5 hardcover"
+   ],
+   "note": "Queued Dec. 18 (05:07 run) from the supply scan of Dec. 18 (one query, four pages): 19 pass. Grow family (planners), queued at 15 passes or more by the rule of Dec. 14. Scout the pick with all three queries before any mkcat; under 15 real products after the title read: drop. Dropped once on Dec. 9 (15 picks, four of them color pairs); six brands in the scan, so the pick may end under 15: drop then. Year first in dated titles.",
+   "added": "2026-12-18",
+   "new": {
+    "title": "2027 Vertical Weekly Planners",
+    "parent_id": 1,
+    "subtitle": "Weekly planners for 2027 with vertical day columns, compared by page size, hours shown and binding from each listing.",
+    "meta_title": "2027 Vertical Weekly Planners"
+   }
+  },
+  {
+   "cat": "a5-undated-weekly-planners",
+   "status": "open",
+   "want": 40,
+   "min_price": 15,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "undated weekly planners in A5 size (about 5.8 x 8.3 in), named by weeks covered and binding",
+   "must": "(?=.*undated)(?=.*(\\bA5\\b|5\\.[5-9]\\s?\"?\\s?x\\s?8))",
+   "queries": [
+    "undated weekly planner a5 hardcover 52 weeks",
+    "a5 undated weekly planner 5.8 x 8.3 spiral",
+    "undated weekly planner a5 53 weeks start any time"
+   ],
+   "note": "Queued Dec. 18 (05:07 run) from the supply scan of Dec. 18 (one query, four pages): 18 pass. Grow family (planners), queued at 15 passes or more by the rule of Dec. 14. Scout the pick with all three queries before any mkcat; under 15 real products after the title read: drop. Check against a5-weekly-planners and undated-planners: nothing imported twice.",
+   "added": "2026-12-18",
+   "new": {
+    "title": "A5 Undated Weekly Planners",
+    "parent_id": 1,
+    "subtitle": "A5 undated weekly planners compared by weeks covered, page size, cover and binding from each listing.",
+    "meta_title": "A5 Undated Weekly Planners"
+   }
+  },
+  {
+   "cat": "wall-clocks-24-inch",
+   "status": "open",
+   "want": 40,
+   "min_price": 40,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "wall clocks whose listing states a 24 inch diameter",
+   "must": "24[- ]?(inch|in\\b|\")",
+   "queries": [
+    "24 inch wall clock large",
+    "large wall clock 24 inch silent non ticking",
+    "24 inch metal wall clock roman numerals battery operated"
+   ],
+   "note": "Queued Dec. 18 (05:07 run) from the supply scan of Dec. 18 (one query, four pages): 32 pass. Test cell (clocks and timers, inside the subject), queued at 24 passes or more; tagged with the newest wave. Scout the pick with all three queries before any mkcat; under 15 real products after the title read: drop. wall-clocks holds 99 live: if live titles name 24 inches, add \"from\": \"wall-clocks\" and run the move first.",
+   "added": "2026-12-18",
+   "new": {
+    "title": "24 Inch Wall Clocks",
+    "parent_id": 128,
+    "subtitle": "Wall clocks 24 inches across, compared by diameter, material, movement and battery type from each listing.",
+    "meta_title": "24 Inch Wall Clocks"
+   },
+   "test": "wave-7"
+  },
+  {
+   "cat": "large-display-stopwatch-timers",
+   "status": "open",
+   "want": 40,
+   "min_price": 40,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "wall or stand timers with a large LED display that the listing says count up as a stopwatch, named by digit height or display size",
+   "must": "stopwatch",
+   "queries": [
+    "large display stopwatch timer wall",
+    "large led stopwatch countdown timer remote 1.8 inch digits",
+    "jumbo digital stopwatch wall clock count up timer"
+   ],
+   "note": "Queued Dec. 18 (05:07 run) from the supply scan of Dec. 18 (one query, four pages): 27 pass. Test cell (clocks and timers, inside the subject), queued at 24 passes or more; tagged with the newest wave. Scout the pick with all three queries before any mkcat; under 15 real products after the title read: drop. No fitness or training outcome wording on the pages. Gym interval timers scanned 23 on Dec. 17: a listing that fits both belongs here.",
+   "added": "2026-12-18",
+   "new": {
+    "title": "Large Display Stopwatch Timers",
+    "parent_id": 128,
+    "subtitle": "Large display stopwatch and countdown timers for a wall or tripod, compared by digit height, size, power and remote from each listing.",
+    "meta_title": "Large Display Stopwatch Timers"
+   },
+   "test": "wave-7"
+  },
+  {
+   "cat": "alarm-clocks-with-wireless-charging",
+   "status": "open",
+   "want": 40,
+   "min_price": 40,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "alarm clocks with a built-in wireless phone charging pad, the wattage as the listing states it",
+   "must": "wireless charg",
+   "queries": [
+    "alarm clock with wireless charger 15W",
+    "bedside alarm clock wireless charging station digital",
+    "alarm clock qi wireless charger usb port dimmer"
+   ],
+   "note": "Queued Dec. 18 (05:07 run) from the supply scan of Dec. 18 (one query, four pages): 27 pass. Test cell (clocks and timers, inside the subject), queued at 24 passes or more; tagged with the newest wave. Scout the pick with all three queries before any mkcat; under 15 real products after the title read: drop. Reject any listing sold on a sleep promise; charging watts and certifications only as \"the listing states\".",
+   "added": "2026-12-18",
+   "new": {
+    "title": "Alarm Clocks With Wireless Charging",
+    "parent_id": 128,
+    "subtitle": "Alarm clocks with a wireless charging pad, compared by charging watts, display, alarms and ports from each listing.",
+    "meta_title": "Alarm Clocks With Wireless Charging"
+   },
+   "test": "wave-7"
   }
  ],
  "push": "Christmas push Dec. 8 to 25, 2026: four cells a day (shop/ROUTINES.md)",
