@@ -32,7 +32,7 @@ assets:
         - { start: "2027-01-27T21:00+01:00", title: "Villarreal v Manchester United", detail: "Champions League, away", src: 4, quote: ["Wed. Jan. 27, 2027", "Kick-offs are 21:00 unless stated; all times CET."] }
       unconfirmed:
         - { label: "Chelsea v Manchester United, FA Cup third round", why: "The FA has not yet dated the tie within the Jan. 8-11 weekend" }
-        - { label: "TV for the Champions League games", why: "Not yet announced as of Dec. 19, 2026" }
+        - { label: "TV for the Champions League games", why: "UEFA has not yet announced the broadcasters" }
 hero:
   src: ../../../../assets/news/man-utd-fixtures-january-2027-kick-off-times-tv/man-utd-fixtures-january-2027-kick-off-times-tv.webp
   alt: "Man Utd fixtures January 2027: aerial view of Old Trafford, where Manchester United host Newcastle and Liverpool"

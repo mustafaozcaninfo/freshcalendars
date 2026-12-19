@@ -36,7 +36,7 @@ assets:
       unconfirmed:
         - { label: "Liverpool v Coventry City, Sat., Jan. 2", why: "15:00 is the league's default; no TV pick listed" }
         - { label: "Carabao Cup first leg day and time", why: "Crystal Palace FC said finalised dates will follow in due course" }
-        - { label: "US channel for each game", why: "NBC Sports lists NBC, USA Network and Peacock for all 380 games, not a channel per game" }
+        - { label: "U.S. channel for each game", why: "NBC Sports lists NBC, USA Network and Peacock for all 380 games, not a channel per game" }
 hero:
   src: ../../../../assets/news/liverpool-fixtures-january-2027-kick-off-times-tv/liverpool-fixtures-january-2027-kick-off-times-tv.webp
   alt: "Liverpool fixtures January 2027: Anfield's Main Stand exterior seen across Stanley Park, with trees in front"
