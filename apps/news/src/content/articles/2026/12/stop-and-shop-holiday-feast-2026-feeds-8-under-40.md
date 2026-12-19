@@ -103,7 +103,7 @@ internalLinks:
     label: "When is Christmas?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [is-stop-and-shop-open-christmas-day-2026-christmas-eve-hours, publix-christmas-dinner-2026-holiday-meals-48-hours, wegmans-christmas-dinner-2026-ham-dinner-for-12-under-60]
+related: [is-stop-and-shop-open-christmas-day-2026-christmas-eve-hours, giant-martins-christmas-2026-free-ham-400-points-through-december-24, wegmans-christmas-dinner-2026-ham-dinner-for-12-under-60]
 downloads:
   - group: "Stop & Shop Holiday Feast 2026 printables"
     title: "Stop & Shop Holiday Feast 2026: Shopping List and Dates"

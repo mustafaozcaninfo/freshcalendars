@@ -88,7 +88,7 @@ internalLinks:
     label: "When is Christmas?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [bob-evans-christmas-day-2026-open-hours, whole-foods-christmas-dinner-2026-order-by-december-22, christmas-dinner-2026-planner-cooking-timeline-printable]
+related: [bob-evans-christmas-day-2026-open-hours, whole-foods-christmas-dinner-2026-order-by-december-22, honeybaked-christmas-2026-gold-pickup-sale-through-december-22]
 downloads:
   - group: "Bob Evans Christmas 2026 Farmhouse Feast Menu and Servings printables"
     title: "Bob Evans Christmas 2026 Farmhouse Feast Menu and Servings"
