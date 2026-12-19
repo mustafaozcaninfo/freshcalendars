@@ -3,7 +3,7 @@ title: "John Lewis Christmas Opening Hours 2026: Oxford Street Shut Boxing Day"
 description: "John Lewis says only Trafford and Stratford City shops open on Boxing Day 2026; the rest reopen Dec. 27. Oxford Street Christmas Eve: 10am to 6pm."
 type: news
 publishedAt: "2026-12-07T06:10:00-05:00"
-updatedAt: "2026-12-18T01:30:00-05:00"
+updatedAt: "2026-12-19T01:25:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["john lewis christmas opening hours 2026", "is john lewis open on boxing day 2026", "john lewis christmas eve closing time", "john lewis click and collect christmas 2026"]
@@ -167,7 +167,7 @@ Only two shops. In its [Winter Sale Guide 2026](https://www.johnlewis.com/conten
 
 ## John Lewis Christmas Eve closing time
 
-John Lewis says its online Winter Sale begins at 5pm on Thursday, Dec. 24. The Oxford Street district lists Christmas Eve as 10am to 6pm, and Westfield lists Stratford City as 10am to 5pm. Last year, Marketing Stockport gave Cheadle as 9am to 5pm on Wednesday, Dec. 24, 2025. Drapers reported most shops closing at 5pm in 2025. Shops differ, so check yours.
+John Lewis says its online Winter Sale begins at 5pm on Thursday, Dec. 24, and that the sale ends on Sunday, Jan. 31, 2027, online and in-store. The Oxford Street district lists Christmas Eve as 10am to 6pm, and Westfield lists Stratford City as 10am to 5pm. Last year, Marketing Stockport gave Cheadle as 9am to 5pm on Wednesday, Dec. 24, 2025. Drapers reported most shops closing at 5pm in 2025. Shops differ, so check yours.
 
 ## John Lewis delivery and Click & Collect cut-offs for Christmas 2026
 
