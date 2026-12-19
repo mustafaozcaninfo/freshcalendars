@@ -88,7 +88,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [minnesota-wild-schedule-december-2026-game-times-tv-printable, colorado-avalanche-schedule-january-2027-game-times-tv-printable]
+related: [minnesota-wild-schedule-december-2026-game-times-tv-printable, colorado-avalanche-schedule-january-2027-game-times-tv-printable, st-louis-blues-schedule-january-2027-game-times-tv-printable]
 draft: false
 ---
 

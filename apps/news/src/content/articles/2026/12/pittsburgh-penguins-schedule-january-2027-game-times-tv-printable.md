@@ -88,7 +88,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [pittsburgh-penguins-schedule-december-2026-game-times-tv-printable, minnesota-wild-schedule-january-2027-game-times-tv-printable, new-york-islanders-schedule-january-2027-game-times-tv-printable]
+related: [pittsburgh-penguins-schedule-december-2026-game-times-tv-printable, minnesota-wild-schedule-january-2027-game-times-tv-printable, columbus-blue-jackets-schedule-january-2027-game-times-tv-printable]
 draft: false
 ---
 
