@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:2ea2ed98-26e1-46f0-9c0e-55e8a8aa6f0e",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Glazed Spiral Ham three slices (26611962477)",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=78706358",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/5/50/Glazed_Spiral_Ham_three_slices_%2826611962477%29.jpg",
+  "width": 1600,
+  "height": 1200,
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "thumb": "https://api.openverse.org/v1/images/2ea2ed98-26e1-46f0-9c0e-55e8a8aa6f0e/thumb/",
+  "author": "Willis Lam",
+  "authorUrl": "https://www.flickr.com/people/85567416@N03",
+  "ok": true,
+  "slug": "honeybaked-christmas-2026-gold-pickup-sale-through-december-22",
+  "fetchedAt": "2026-12-19T01:51:38.823Z",
+  "original": "1600×1200",
+  "output": "1600×900",
+  "cropped": true,
+  "credit": "Photo: Willis Lam / wikimedia, cropped, edited",
+  "overlay": true
+}

@@ -129,7 +129,7 @@ internalLinks:
     label: "When is Christmas?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [is-walmart-open-christmas-day-2026-christmas-eve-hours, publix-christmas-dinner-2026-holiday-meals-48-hours, wegmans-christmas-dinner-2026-ham-dinner-for-12-under-60]
+related: [is-walmart-open-christmas-day-2026-christmas-eve-hours, honeybaked-christmas-2026-gold-pickup-sale-through-december-22, wegmans-christmas-dinner-2026-ham-dinner-for-12-under-60]
 draft: false
 ---
 
