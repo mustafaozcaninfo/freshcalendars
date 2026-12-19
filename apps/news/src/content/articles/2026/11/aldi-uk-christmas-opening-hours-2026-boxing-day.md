@@ -3,7 +3,7 @@ title: "Aldi Christmas Opening Hours 2026: Closed Boxing Day, Jan. 1"
 description: "Aldi UK stores close Dec. 25, Dec. 26 and Jan. 1, per Aldi's Sept. 2 release. Every day to Jan. 4 with reported Dec. 24 and 31 hours, plus a printable."
 type: news
 publishedAt: "2026-11-30T18:38:00-05:00"
-updatedAt: "2026-12-16T21:30:00-05:00"
+updatedAt: "2026-12-19T09:45:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 dateline: "London"
@@ -19,7 +19,7 @@ assets:
     group: aldi-uk-christmas-hours-2026
     title: "Aldi UK Christmas Hours 2026-27: Dec. 24 to Jan. 4"
     subtitle: "Aldi's confirmed closures for 2026-27, the Sunday rule and last year's hours"
-    note: "Source: Aldi UK press centre (Sept. 2, 2026 and Sept. 10, 2025); GOV.UK bank holidays; legislation.gov.uk (Sunday Trading Act 1994); Express (Nov. 15, 2026); The Independent (Dec. 14, 2026); LBC (Dec. 24, 2025). Aldi has not published 2026 hours for open days."
+    note: "Source: Aldi UK press centre (Sept. 2, 2026 and Sept. 10, 2025); GOV.UK bank holidays; legislation.gov.uk (Sunday Trading Act 1994); Express (Nov. 15, 2026); The Independent (Dec. 14, 2026); Grocery Gazette (Dec. 16, 2026); LBC (Dec. 24, 2025). Aldi has not published 2026 hours for open days."
     description: "One-page Aldi UK Christmas hours 2026-27 sheet: each day from Dec. 24 to Jan. 4, the closures Aldi confirmed, the Sunday rule and 2025 hours, with a line for your store."
     alt: "Printable Aldi UK Christmas opening hours 2026-27 table from Dec. 24 to Jan. 4 showing 2026 status and 2025 hours"
     data:
@@ -28,9 +28,9 @@ assets:
         - { key: status, label: "2026 status" }
         - { key: last, label: "2025" }
       rows:
-        - cells: { date: "Thu., Dec. 24, Christmas Eve", status: "7 a.m. to 6 p.m. per Express and The Independent; Aldi gave no time, hours vary by store", last: "Closed at 6 p.m." }
-          src: 10
-          quote: "Christmas Eve: Open from 7am to 6pm."
+        - cells: { date: "Thu., Dec. 24, Christmas Eve", status: "7 a.m. to 6 p.m.; Scotland 8 a.m. to 6 p.m.; per Express, Grocery Gazette", last: "Closed at 6 p.m." }
+          src: 7
+          quote: "Thursday, December 24 (Christmas Eve): 7am-6pm (England and Wales); 8am-6pm (Scotland)"
         - cells: { date: "Fri., Dec. 25, Christmas Day", status: "Closed", last: "Closed" }
           src: 5
           quote: "The UK's biggest discounter will close on Christmas Day and Boxing Day, before welcoming customers back on Sunday 27th December 2026."
@@ -73,10 +73,10 @@ summary:
   - "Aldi UK said on Sept. 2, 2026 that all its stores close on Christmas Day, Boxing Day (Sat., Dec. 26) and New Year's Day (Fri., Jan. 1, 2027)."
   - "Stores reopen Sunday, Dec. 27, 2026 and Saturday, Jan. 2, 2027, per Aldi; opening times in the days before Christmas vary by store."
   - "Large shops in England and Wales may open only six hours on Sunday, Dec. 27, within 10 a.m. to 6 p.m., under the Sunday Trading Act 1994."
-  - "Aldi has published no 2026 times. The Express and The Independent report 7 a.m. to 6 p.m. on Dec. 24 and 8 a.m. to 6 p.m. on Dec. 31; Dec. 27, 28 and Jan. 2 are not announced."
+  - "Aldi has published no 2026 times. The Express and Grocery Gazette report 7 a.m. to 6 p.m. on Dec. 24 (8 a.m. in Scotland), and the Express and The Independent report 8 a.m. to 6 p.m. on Dec. 31; Dec. 27, 28 and Jan. 2 are not announced."
 faq:
   - q: "What time does Aldi close on Christmas Eve 2026?"
-    a: "Aldi has not published a time; its release says opening times vary locally. The Express and The Independent both report 7 a.m. to 6 p.m. on Thursday, Dec. 24. Check your store in the Aldi Store Finder."
+    a: "Aldi has not published a time; its release says opening times vary locally. The Express and Grocery Gazette both report 7 a.m. to 6 p.m. on Thursday, Dec. 24 in England and Wales and 8 a.m. to 6 p.m. in Scotland. Check your store in the Aldi Store Finder."
   - q: "Is Aldi open on Sunday, Dec. 27, 2026?"
     a: "Yes, Aldi says stores welcome customers back that day. Aldi did not give the hours, and a large shop in England or Wales can open only six continuous hours between 10 a.m. and 6 p.m."
   - q: "Will Aldi be open on Monday, Dec. 28?"
@@ -123,6 +123,10 @@ sources:
     url: "https://www.independent.co.uk/bulletin/lifestyle/aldi-christmas-opening-hours-2026-new-years-b3100230.html"
     publisher: "The Independent"
     date: "2026-12-14"
+  - title: "Aldi reveals quietest times for the Christmas food shop"
+    url: "https://www.grocerygazette.co.uk/2026/12/16/aldi-reveals-quietest-times-for-the-christmas-food-shop/"
+    publisher: "Grocery Gazette"
+    date: "2026-12-16"
 internalLinks:
   - href: "/when-is/uk-boxing-day/"
     label: "When is Boxing Day in the UK?"
@@ -151,7 +155,7 @@ downloads:
 draft: false
 ---
 
-**Aldi UK will close all its stores on Christmas Day, Boxing Day (Saturday, Dec. 26) and New Year's Day (Friday, Jan. 1, 2027), according to a press release from the Aldi UK press centre dated Sept. 2, 2026.** Stores reopen on Sunday, Dec. 27, 2026 and on Saturday, Jan. 2, 2027. Aldi has published no hours for the days it is open. The Express and The Independent report 7 a.m. to 6 p.m. on Christmas Eve and 8 a.m. to 6 p.m. on New Year's Eve; the other open days say "not announced".
+**Aldi UK will close all its stores on Christmas Day, Boxing Day (Saturday, Dec. 26) and New Year's Day (Friday, Jan. 1, 2027), according to a press release from the Aldi UK press centre dated Sept. 2, 2026.** Stores reopen on Sunday, Dec. 27, 2026 and on Saturday, Jan. 2, 2027. Aldi has published no hours for the days it is open. The Express and Grocery Gazette report 7 a.m. to 6 p.m. on Christmas Eve in England and Wales (8 a.m. to 6 p.m. in Scotland), and the Express and The Independent report 8 a.m. to 6 p.m. on New Year's Eve; the other open days say "not announced".
 
 ## Aldi UK Christmas and New Year hours, Dec. 24 to Jan. 4
 
@@ -159,7 +163,7 @@ The table sets Aldi's confirmed closures beside the bank holiday shift and the S
 
 | Date | 2026 status | 2025 |
 |---|---|---|
-| Thu., Dec. 24, Christmas Eve | 7 a.m. to 6 p.m. per Express and The Independent; Aldi gave no time, hours vary by store | Closed at 6 p.m. |
+| Thu., Dec. 24, Christmas Eve | 7 a.m. to 6 p.m. in England and Wales, 8 a.m. to 6 p.m. in Scotland, per Express and Grocery Gazette; Aldi gave no time, hours vary by store | Closed at 6 p.m. |
 | Fri., Dec. 25, Christmas Day | Closed | Closed |
 | Sat., Dec. 26, Boxing Day | Closed | Closed |
 | Sun., Dec. 27 | Reopens; hours not announced; large stores in England and Wales limited to six hours | Reopened Sat., Dec. 27, 2025 |
@@ -189,7 +193,7 @@ Aldi did the same last year. Its Sept. 10, 2025 release said the chain "will clo
 
 Aldi's 2026 release says only: "Opening times will vary locally in the days before Christmas, with many stores extending their hours to help customers pick up everything they need for the festive period." It gives no time for Dec. 24 or Dec. 31.
 
-The Express reported on Nov. 15, 2026 that stores open 7 a.m. to 6 p.m. on Thursday, Dec. 24 in England and Wales. The Independent, on Dec. 14, 2026, listed "Christmas Eve: Open from 7am to 6pm." and advised customers to use the store locator to confirm local times. Aldi itself has not published these times, so they are newsroom reports and hours vary by store. In 2025, Leading Britain's Conversation (LBC) reported "Christmas Eve: 7am to 6pm", and the Scottish Daily Express listed 8 a.m. to 6 p.m. in Scotland.
+The Express reported on Nov. 15, 2026 that stores open 7 a.m. to 6 p.m. on Thursday, Dec. 24 in England and Wales and 8 a.m. to 6 p.m. in Scotland. Grocery Gazette, on Dec. 16, 2026, reported that the morning opening times stay the same on Dec. 24 and that stores close at 6 p.m. The Independent, on Dec. 14, 2026, listed "Christmas Eve: Open from 7am to 6pm." and advised customers to use the store locator to confirm local times. Aldi itself has not published these times, so they are newsroom reports and hours vary by store. For Dec. 21 to 23, Grocery Gazette reports that Aldi plans to open from 7 a.m. to 10 p.m. in England and Wales, with Scottish stores opening from 8 a.m.; Aldi's quietest times are after 8 p.m. on those days. In 2025, Leading Britain's Conversation (LBC) reported "Christmas Eve: 7am to 6pm", and the Scottish Daily Express listed 8 a.m. to 6 p.m. in Scotland.
 
 For New Year's Eve, Thursday, Dec. 31, 2026, the Express and The Independent both report 8 a.m. to 6 p.m.; Aldi has not published a time. Last year, LBC reported "New Year's Eve: 8am to 6pm" and the Scottish Daily Express listed Wednesday, Dec. 31, 2025 as 8 a.m. until 6 p.m. in Scotland. See [New Year's Eve 2026](/when-is/new-years-eve/) for the date.
 
