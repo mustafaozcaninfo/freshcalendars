@@ -100,7 +100,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "printable weekly calendar"
-related: [carabao-cup-fourth-round-2026-schedule-kickoff-times-tv-us-uk, sports-on-tv-today-december-15-2026, scottish-league-cup-final-2026-hibs-rangers-kick-off-time-tv]
+related: [carabao-cup-semi-finals-2027-everton-man-city-liverpool-palace, carabao-cup-fourth-round-2026-schedule-kickoff-times-tv-us-uk, sports-on-tv-today-december-15-2026]
 downloads:
   - group: "Carabao Cup Quarter-Finals 2026 Watch Guide printables"
     title: "Carabao Cup Quarter-Finals 2026 Watch Guide"
@@ -144,7 +144,7 @@ Fleetwood Town drew 1-1 with Arsenal and won 5-3 on penalties, Liverpool drew 1-
 
 ## What comes after the quarter-finals?
 
-The EFL's round dates, reported by The League Paper via Yahoo Sports on June 23, 2026, put the semi-final first legs in the week commencing Monday, Jan. 11, 2027 and the second legs in the week commencing Monday, Feb. 1, 2027. The final is scheduled for Sunday, March 21, 2027, and Paramount+ lists it at Wembley Stadium. The semi-final draw date has not been announced.
+The EFL's round dates, reported by The League Paper via Yahoo Sports on June 23, 2026, put the semi-final first legs in the week commencing Monday, Jan. 11, 2027 and the second legs in the week commencing Monday, Feb. 1, 2027. The final is scheduled for Sunday, March 21, 2027, and Paramount+ lists it at Wembley Stadium. The draw has since been made: Everton play Manchester City and Liverpool play Crystal Palace, as set out in our [Carabao Cup semi-finals story](/news/carabao-cup-semi-finals-2027-everton-man-city-liverpool-palace/).
 
 | Stage | Scheduled date |
 |---|---|
