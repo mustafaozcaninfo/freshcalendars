@@ -55,7 +55,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
-related: [kings-christmas-message-2026-time-uk-us-canada-australia, new-years-eve-tv-2026-uk-hootenanny-bbc-london-fireworks-times, uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28]
+related: [christmas-eve-tv-2026-uk-bbc-one-channel-4-times, kings-christmas-message-2026-time-uk-us-canada-australia, new-years-eve-tv-2026-uk-hootenanny-bbc-london-fireworks-times]
 assets:
   overlay: true
   kicker: "Christmas Day TV, Fri., Dec. 25, 2026"
@@ -212,4 +212,4 @@ UK time is five hours ahead of Eastern Time (ET) on Dec. 25, so the planner conv
 
 ## Print the Christmas Day TV 2026 viewing planner
 
-The free one-page sheet lists the main BBC One, BBC Two and Channel 4 starts in UK time and U.S. time zones, with a pick column. Pair it with our [December 2026 printable calendar](/december-calendars.html). For the day itself, see [when is Christmas](/when-is/christmas/). The next big night of UK television is [New Year's Eve](/news/new-years-eve-tv-2026-uk-hootenanny-bbc-london-fireworks-times/), and Boxing Day opening hours are in the [UK bank holidays guide](/news/uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28/).
+The free one-page sheet lists the main BBC One, BBC Two and Channel 4 starts in UK time and U.S. time zones, with a pick column. Pair it with our [December 2026 printable calendar](/december-calendars.html). For the day itself, see [when is Christmas](/when-is/christmas/). The next big night of UK television is [New Year's Eve](/news/new-years-eve-tv-2026-uk-hootenanny-bbc-london-fireworks-times/), Boxing Day programmes are in our [Boxing Day TV guide](/news/boxing-day-tv-2026-uk-bbc-one-channel-4-times/), and opening hours are in the [UK bank holidays guide](/news/uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28/).
