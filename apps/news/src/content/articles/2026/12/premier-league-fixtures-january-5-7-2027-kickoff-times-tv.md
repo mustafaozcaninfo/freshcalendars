@@ -78,7 +78,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [premier-league-fixtures-january-16-18-2027-kickoff-times-tv, arsenal-fixtures-january-2027-kick-off-times-tv, fa-cup-third-round-2027-date-draw-fixtures]
+related: [premier-league-fixtures-january-16-18-2027-kickoff-times-tv, arsenal-fixtures-january-2027-kick-off-times-tv, chelsea-fixtures-january-2027-kick-off-times-tv]
 downloads:
   - group: "Premier League Fixtures printables"
     title: "Premier League Fixtures, Jan. 5-7, 2027"
