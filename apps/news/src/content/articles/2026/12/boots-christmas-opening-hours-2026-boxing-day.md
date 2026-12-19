@@ -3,7 +3,7 @@ title: "Boots Christmas Opening Hours 2026: 750+ Open, Order by Dec. 17"
 description: "Over 750 Boots pharmacies open on festive bank holidays in 2026, trade press reports; order repeat prescriptions by Dec. 17. Dec. 24 to Jan. 4 table."
 type: news
 publishedAt: "2026-12-03T18:38:00-05:00"
-updatedAt: "2026-12-16T01:25:00-05:00"
+updatedAt: "2026-12-19T11:26:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["boots christmas opening times 2026", "boots boxing day opening hours", "is boots open on christmas day", "pharmacies open christmas day 2026 uk"]
@@ -110,6 +110,10 @@ sources:
     url: "https://www.thepharmacist.co.uk/community/pharmacy-teams-urged-to-remind-patients-to-order-medicines-ahead-of-christmas/"
     publisher: "The Pharmacist"
     date: "2026-12-14"
+  - title: "Winter 2026-27 Bank Holiday Pharmacy Opening Hours: Isle of Wight"
+    url: "https://www.england.nhs.uk/south-east/wp-content/uploads/sites/45/2026/12/Isle-of-Wight-Pharmacy-Opening-Times-Winter-BH-2026-27.pdf"
+    publisher: "NHS England"
+    date: "2026-12-08"
   - title: "Find a pharmacy"
     url: "https://www.nhs.uk/service-search/pharmacy/find-a-pharmacy"
     publisher: "NHS"
@@ -144,7 +148,7 @@ downloads:
 draft: false
 ---
 
-**Over 750 Boots pharmacies will stay open over the 2026 festive bank holidays, Retail Times reported on Dec. 9, 2026, and Boots wants repeat prescriptions ordered before Thursday, Dec. 17.** The Pharmacist (Dec. 14, 2026) agrees. Boots has not published store-by-store hours for Dec. 24 to Jan. 4, so every hour below is marked not yet announced. Boots' own newsroom shows no 2026 festive item, so these figures come from the two trade titles.
+**Over 750 Boots pharmacies will stay open over the 2026 festive bank holidays, Retail Times reported on Dec. 9, 2026, and Boots wants repeat prescriptions ordered before Thursday, Dec. 17.** The Pharmacist (Dec. 14, 2026) agrees. Boots has not published chain-wide hours for Dec. 24 to Jan. 4, so every chain-wide hour in the first table is marked not yet announced. National Health Service (NHS) England's regional rotas do list some branches: the [Isle of Wight table](#boots-isle-of-wight-bank-holiday-hours) below has seven Boots stores, all closed on Christmas Day. Boots' own newsroom shows no 2026 festive item, so the chain-wide figures come from the two trade titles.
 
 ## Boots pharmacy dates from Christmas Eve 2026 to Jan. 4
 
@@ -161,9 +165,25 @@ Weekdays and bank holidays come from the [GOV.UK bank holiday list](https://www.
 | Fri., Jan. 1, 2027, New Year's Day | Yes | Pharmacies open; Boots Online Doctor on a reduced service | Retail Times: selected stores open; Online Doctor reduced service |
 | Mon., Jan. 4, 2027 | Scotland only (2nd January substitute day) | No hours published | Not yet announced |
 
+## Boots Isle of Wight bank holiday hours
+
+NHS England South East lists Boots branches in its winter 2026-27 bank holiday pharmacy rota for the Isle of Wight. The document says details are correct at publishing but subject to change, so confirm with the branch. Every Boots branch listed is closed on Christmas Day; Newport and Ryde open on Monday, Dec. 28, and Newport also opens on New Year's Day. This covers the Isle of Wight only; other areas have their own rotas, and no other area's hours are listed here.
+
+| Branch | Fri., Dec. 25 | Sat., Dec. 26 | Mon., Dec. 28 | Fri., Jan. 1, 2027 |
+|---|---|---|---|---|
+| Bembridge (Your Local Boots Pharmacy) | Closed | 9 a.m. to 1 p.m. and 2 p.m. to 5 p.m. | Closed | Closed |
+| Freshwater, 1 Moa Place (Your Local Boots Pharmacy) | Closed | 9 a.m. to 5 p.m. | Closed | Closed |
+| Newport (Boots the Chemists) | Closed | 8 a.m. to 5:30 p.m. | 10 a.m. to 4 p.m. | 10 a.m. to 4 p.m. |
+| Ryde (Boots the Chemists) | Closed | 9 a.m. to 2 p.m. and 3 p.m. to 5 p.m. | 10 a.m. to 4 p.m. | Closed |
+| Sandown | Closed | 9 a.m. to 1 p.m. and 2 p.m. to 5 p.m. | Closed | Closed |
+| Shanklin | Closed | 9 a.m. to 4 p.m. | Closed | Closed |
+| Ventnor | Closed | 9 a.m. to 1:30 p.m. and 2 p.m. to 5:30 p.m. | Closed | Closed |
+
+Source: [NHS England South East, Isle of Wight pharmacy opening times, winter 2026-27](https://www.england.nhs.uk/south-east/wp-content/uploads/sites/45/2026/12/Isle-of-Wight-Pharmacy-Opening-Times-Winter-BH-2026-27.pdf), uploaded December 2026.
+
 ## Is Boots open on Christmas Day 2026?
 
-Boots has not published hours. Retail Times quotes Boots: "over 750 Boots pharmacies will remain open to help provide essential healthcare over the Christmas period" and "Selected Boots pharmacies will be open on one or more of the festive bank holidays." That means not every pharmacy opens on every day. Retail Times says "Boots Opticians will remain open throughout the festive period, with the exception of Christmas Day," and that Online Doctor runs "excluding Christmas Day and with a reduced service on New Year's Day." Christmas Day 2026 is Friday, Dec. 25 (the [Christmas Eve page](/when-is/christmas-eve/) has the run-up).
+Boots has not published chain-wide hours. Retail Times quotes Boots: "over 750 Boots pharmacies will remain open to help provide essential healthcare over the Christmas period" and "Selected Boots pharmacies will be open on one or more of the festive bank holidays." That means not every pharmacy opens on every day. Retail Times says "Boots Opticians will remain open throughout the festive period, with the exception of Christmas Day," and that Online Doctor runs "excluding Christmas Day and with a reduced service on New Year's Day." Christmas Day 2026 is Friday, Dec. 25 (the [Christmas Eve page](/when-is/christmas-eve/) has the run-up).
 
 The reason Boots gave in its Dec. 9, 2025 release was: "With most GP practices closed on Christmas Day, Boxing Day and New Year's Day, over 750 Boots pharmacies will remain open to help provide essential healthcare over the Christmas period." GP means general practitioner, the family doctor surgery. Retail Times sends readers to boots.com for individual store times. Boots' [Boots in numbers](https://www.boots-uk.com/about-boots-uk/our-purpose-and-values/boots-in-numbers/) page says "We have over 1,800 stores," with figures accurate as at Feb. 28, 2026.
 
@@ -190,8 +210,8 @@ Boots' Dec. 15, 2025 release said: "Customers can order up until Monday 22 Decem
 A short checklist:
 
 - Order repeat prescriptions before Thursday, Dec. 17 and ask when they will be ready.
-- Check your own store's hours on boots.com or in store; Boots said in 2025 that hours "may be limited."
-- Use the National Health Service (NHS) [Find a pharmacy](https://www.nhs.uk/service-search/pharmacy/find-a-pharmacy) service to see which pharmacies near you are open.
+- Check your own store's hours on boots.com or in store, and look for your area's NHS England bank holiday pharmacy rota; Boots said in 2025 that hours "may be limited."
+- Use the NHS [Find a pharmacy](https://www.nhs.uk/service-search/pharmacy/find-a-pharmacy) service to see which pharmacies near you are open.
 - If you need help and are unsure where to go, [NHS 111](https://111.nhs.uk/) online can say what to do next.
 - Write the hours on the printable card once the store posts them.
 
