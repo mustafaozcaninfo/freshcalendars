@@ -3,7 +3,7 @@ title: "Costco Holiday Savings Event 2026: Dec. 5 to 24, 33 Deals Listed"
 description: "Costco's Holiday Savings event runs Dec. 5 to 24 in warehouses and to Dec. 25 online, 2026: 33 offers with limits, warehouse-only items and a printable."
 type: news
 publishedAt: "2026-12-05T09:45:00-05:00"
-updatedAt: "2026-12-14T17:30:00-05:00"
+updatedAt: "2026-12-18T21:30:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["costco holiday savings event 2026", "costco holiday savings december 2026", "costco deals december 2026", "costco holiday savings end date"]
@@ -19,7 +19,7 @@ assets:
     group: costco-holiday-savings-event-2026
     title: "Costco Holiday Savings Event 2026 Checklist, Dec. 5 to 24"
     subtitle: "33 offers with limits, in warehouses Dec. 5 to 24 and online to Dec. 25, 2026"
-    note: "Source: Costco Wholesale, Holiday Savings page (valid 12/5/26 - 12/24/26 in-warehouse, 12/5/26 - 12/25/26 online) and customer service holiday closures list, read Dec. 14, 2026. Pricing may vary by location; hours are set per warehouse."
+    note: "Source: Costco Wholesale, Holiday Savings page (valid 12/5/26 - 12/24/26 in-warehouse, 12/5/26 - 12/25/26 online) and customer service standing holiday closures list, read Dec. 18, 2026. Pricing may vary by location; hours are set per warehouse."
     description: "Checklist of Costco's Holiday Savings event: 33 offers with price or saving, limit and channel, in warehouses Dec. 5 to 24 and online to Dec. 25, 2026."
     alt: "Printable checklist of Costco's Holiday Savings event, Dec. 5 to 24, 2026, with prices, savings, limits and where each offer is sold"
     data:
@@ -65,12 +65,12 @@ assets:
         - cells: { item: "Homedics 2-in-1 Portable Steam Sauna + Red Light Wands", saving: "$199.99 after $100 off", limit: "5", where: "Warehouse + online" }
           src: 1
           quote: "$199.99 After $100 OFF, Limit 5"
-        - cells: { item: "Tresanti Aurora 47\" Sit Stand Desk", saving: "$199.99 after $80 off", limit: "5", where: "Warehouse + online" }
+        - cells: { item: "Tresanti Aurora 47\" Sit Stand Desk", saving: "$179.99 after $100 off", limit: "5", where: "Warehouse + online" }
           src: 1
-          quote: "$199.99 After $80 OFF, Limit 5"
-        - cells: { item: "Recon Gaming Office Chair", saving: "$149.99 after $50 off", limit: "5", where: "Warehouse + online" }
+          quote: "$179.99 After $100 OFF, Limit 5"
+        - cells: { item: "Recon Gaming Office Chair", saving: "$129.99 after $70 off", limit: "5", where: "Warehouse + online" }
           src: 1
-          quote: "$149.99 After $50 OFF, Limit 5"
+          quote: "$129.99 After $70 OFF, Limit 5"
         - cells: { item: "Samsung 34\" ViewFinity 120Hz Ultra-Wide Curved Monitor", saving: "$199.99 after $50 off", limit: "5", where: "Warehouse + online" }
           src: 1
           quote: "$199.99 After $50 OFF, Limit 5"
@@ -92,15 +92,15 @@ assets:
         - cells: { item: "Pierre Chicken Cordon Bleu, 56 oz", saving: "Save $5", limit: "None", where: "Warehouse only" }
           src: 1
           quote: "Save $5"
+        - cells: { item: "Bark Harry Potter Dog Toy, 3 pk", saving: "$14.99 after $5 off", limit: "5", where: "Warehouse + online" }
+          src: 1
+          quote: "$14.99 After $5 OFF, Limit 5"
         - cells: { item: "Hershey's Kisses, 56 oz", saving: "Save $4.50", limit: "None", where: "Warehouse + online" }
           src: 1
           quote: "Save $4.50"
         - cells: { item: "Royal Asia Coconut Shrimp, 2 lbs", saving: "Save $4.10", limit: "None", where: "Warehouse only" }
           src: 1
           quote: "Save $4.10"
-        - cells: { item: "Bark Harry Potter Dog Toy, 3 pk", saving: "$15.99 after $4 off", limit: "5", where: "Warehouse + online" }
-          src: 1
-          quote: "$15.99 After $4 OFF, Limit 5"
         - cells: { item: "Cuisine Adventures Mini Quiche, Variety Pack, 72 ct", saving: "Save $4", limit: "None", where: "Warehouse only" }
           src: 1
           quote: "Save $4"
@@ -140,9 +140,9 @@ assets:
         - cells: { item: "My First Smart Pad Interactive Activity Pad", saving: "$19.99", limit: "None", where: "Warehouse only" }
           src: 1
           quote: "$19.99"
-      note: "Prices and savings are as listed on Costco's page on Dec. 14, 2026. Pricing may vary by location. Hours are set per warehouse."
+      note: "Prices and savings are as listed on Costco's page on Dec. 18, 2026. Pricing may vary by location. Hours are set per warehouse."
       unconfirmed:
-        - { label: "Chain-wide warehouse hours on Dec. 24, 2026", why: "Costco had not posted them as of Dec. 14, 2026" }
+        - { label: "Chain-wide warehouse hours on Dec. 24, 2026", why: "Costco had not posted them as of Dec. 18, 2026" }
 hero:
   src: ../../../../assets/news/costco-holiday-savings-event-2026-december-5-24/costco-holiday-savings-event-2026-december-5-24.webp
   alt: "Costco Holiday Savings event 2026: long aisles and high steel shelving inside a Costco warehouse"
@@ -181,11 +181,11 @@ sources:
   - title: "Holiday Savings"
     url: "https://www.costco.com/o/-/holiday-savings"
     publisher: "Costco Wholesale"
-    date: "2026-12-14"
+    date: "2026-12-18"
   - title: "What are Costco's holiday closures?"
     url: "https://customerservice.costco.com/app/answers/detail/a_id/701/~/what-are-costcos-holiday-closures"
     publisher: "Costco Wholesale"
-    date: "2026-12-14"
+    date: "2026-12-18"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -211,8 +211,8 @@ TV rows keep the makers' terms: ultra high definition (UHD) and light-emitting d
 | [HP Omnibook 3 14" Touchscreen Copilot+ PC](https://www.costco.com/o/-/holiday-savings) | $599.99 after $200 off | 2 | Warehouse and online |  |
 | [KitchenAid 6 Quart Bowl-Lift Stand Mixer](https://www.costco.com/o/-/holiday-savings) | $299.99 after $100 off | 5 | Warehouse and online |  |
 | [Homedics 2-in-1 Portable Steam Sauna + Red Light Wands](https://www.costco.com/o/-/holiday-savings) | $199.99 after $100 off | 5 | Warehouse and online |  |
-| [Tresanti Aurora 47" Sit Stand Desk](https://www.costco.com/o/-/holiday-savings) | $199.99 after $80 off | 5 | Warehouse and online |  |
-| [Recon Gaming Office Chair](https://www.costco.com/o/-/holiday-savings) | $149.99 after $50 off | 5 | Warehouse and online |  |
+| [Tresanti Aurora 47" Sit Stand Desk](https://www.costco.com/o/-/holiday-savings) | $179.99 after $100 off | 5 | Warehouse and online |  |
+| [Recon Gaming Office Chair](https://www.costco.com/o/-/holiday-savings) | $129.99 after $70 off | 5 | Warehouse and online |  |
 | [Samsung 34" ViewFinity 120Hz Ultra-Wide Curved Monitor](https://www.costco.com/o/-/holiday-savings) | $199.99 after $50 off | 5 | Warehouse and online |  |
 | [Sharper Image Air Compression Boots Leg Recovery System](https://www.costco.com/o/-/holiday-savings) | $119.99 after $30 off | 5 | Warehouse and online |  |
 | [Sharper Image Power Percussion Duo Deep Tissue Massager](https://www.costco.com/o/-/holiday-savings) | $79.99 after $20 off | 5 | Warehouse and online |  |
@@ -220,9 +220,9 @@ TV rows keep the makers' terms: ultra high definition (UHD) and light-emitting d
 | [Cadet Toro Bully Hide Chews for Dogs, 12 pk](https://www.costco.com/o/-/holiday-savings) | Save $6.50 | None shown | Warehouse and online |  |
 | [San Pellegrino Soda Italiana Zero](https://www.costco.com/o/-/holiday-savings) | Save $6 | 10 | Warehouse only |  |
 | [Pierre Chicken Cordon Bleu, 56 oz](https://www.costco.com/o/-/holiday-savings) | Save $5 | None shown | Warehouse only |  |
+| [Bark Harry Potter Dog Toy, 3 pk](https://www.costco.com/o/-/holiday-savings) | $14.99 after $5 off | 5 | Warehouse and online |  |
 | [Hershey's Kisses, 56 oz](https://www.costco.com/o/-/holiday-savings) | Save $4.50 | None shown | Warehouse and online |  |
 | [Royal Asia Coconut Shrimp, 2 lbs](https://www.costco.com/o/-/holiday-savings) | Save $4.10 | None shown | Warehouse only |  |
-| [Bark Harry Potter Dog Toy, 3 pk](https://www.costco.com/o/-/holiday-savings) | $15.99 after $4 off | 5 | Warehouse and online |  |
 | [Cuisine Adventures Mini Quiche, Variety Pack, 72 ct](https://www.costco.com/o/-/holiday-savings) | Save $4 | None shown | Warehouse only |  |
 | [La Dolce Vita Almond Biscotti, 40 oz](https://www.costco.com/o/-/holiday-savings) | Save $3.80 | 5 | Warehouse and online |  |
 | [Holiday Coloring and Activity Floor Pad](https://www.costco.com/o/-/holiday-savings) | $9.99 after $3 off | None shown | Warehouse only |  |
@@ -237,7 +237,7 @@ TV rows keep the makers' terms: ultra high definition (UHD) and light-emitting d
 | [Hisense 55" Class QD7 Series 4K LED TV](https://www.costco.com/o/-/holiday-savings) | $269.99 | 10 | Warehouse and online | Allstate 3-Year Protection Plan bundle included |
 | [My First Smart Pad Interactive Activity Pad](https://www.costco.com/o/-/holiday-savings) | $19.99 | None shown | Warehouse only |  |
 
-Prices are as listed on Dec. 14, 2026. The last seven rows show a price with no dollar-off amount on the page. The page says "Pricing may vary by location in AK, HI, PR, Costco Business Centers and online" and "Promotions differ in Puerto Rico and Costco Business Centers." Alaska (AK), Hawaii (HI) and Puerto Rico (PR) shoppers should check their own warehouse. The two diamond jewelry offers, each $1,000 off, are the largest dollar savings on the list.
+Prices are as listed on Dec. 18, 2026. The last seven rows show a price with no dollar-off amount on the page. The page says "Pricing may vary by location in AK, HI, PR, Costco Business Centers and online" and "Promotions differ in Puerto Rico and Costco Business Centers." Alaska (AK), Hawaii (HI) and Puerto Rico (PR) shoppers should check their own warehouse. The two diamond jewelry offers, each $1,000 off, are the largest dollar savings on the list.
 
 ## How many days are left in the Costco holiday event?
 
@@ -259,7 +259,7 @@ The page shows a limit on 25 of the 33 offers. Thirteen are limited to 5, eight 
 
 ## Is Costco open when the holiday event ends?
 
-Costco's customer service page lists Christmas Day among the days U.S. warehouses are closed, which falls on Friday, Dec. 25, 2026. So the last warehouse day is Thursday, Dec. 24, and online orders are the only way to buy on Dec. 25. Costco had not posted chain-wide hours for Dec. 24; hours are set per warehouse on costco.com's warehouse pages. Our [Costco holiday hours and closures story](/news/costco-holiday-hours-closures-2026-2027/) has the closure dates. The member-only [December savings book](/news/costco-december-2026-savings-book-november-16-december-20/) is a separate offer; check each page for its own dates. If you plan to give an electronic gift, the [Costco return policy story](/news/costco-return-policy-christmas-2026-90-day-electronics/) covers returns.
+Costco's standing holiday closures list on its customer service page, read Dec. 18, 2026, names Christmas Day among the days U.S. warehouses are closed, which falls on Friday, Dec. 25, 2026. So the last warehouse day is Thursday, Dec. 24, and online orders are the only way to buy on Dec. 25. Costco had not posted chain-wide hours for Dec. 24; hours are set per warehouse on costco.com's warehouse pages. Our [Costco holiday hours and closures story](/news/costco-holiday-hours-closures-2026-2027/) has the closure dates. The member-only [December savings book](/news/costco-december-2026-savings-book-november-16-december-20/) is a separate offer; check each page for its own dates. If you plan to give an electronic gift, the [Costco return policy story](/news/costco-return-policy-christmas-2026-90-day-electronics/) covers returns.
 
 ## What has Costco not said about the holiday event?
 
@@ -268,4 +268,4 @@ Costco's customer service page lists Christmas Day among the days U.S. warehouse
 
 ## Print the Costco Holiday Savings checklist
 
-The printable lists the three key dates, the Christmas Day closure and all 33 offers with price or saving, limit and where each is sold. It reflects Costco's page as read on Dec. 14, 2026.
+The printable lists the three key dates, the Christmas Day closure and all 33 offers with price or saving, limit and where each is sold. It reflects Costco's page as read on Dec. 18, 2026.
