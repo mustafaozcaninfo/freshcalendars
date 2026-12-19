@@ -123,7 +123,7 @@ The feed marks no U.S. network as national for any Blue Jackets game this month.
 
 After a home game on Friday, Jan. 8, Columbus plays four straight away games: Tuesday, Jan. 12, at Calgary, Friday, Jan. 15, at Edmonton, Saturday, Jan. 16, at Vancouver and Monday, Jan. 18, at Seattle. In our conversion the starts are 8 p.m. ET (6 p.m. Mountain Time, MT), 8 p.m. ET (6 p.m. MT), 10 p.m. ET (7 p.m. Pacific Time, PT) and 4 p.m. ET (1 p.m. PT). The Jan. 16 game at Vancouver is the latest start of the month in ET. The hosts are covered in the [Flames](/news/calgary-flames-schedule-january-2027-game-times-tv-printable/), [Oilers](/news/edmonton-oilers-schedule-january-2027-game-times-tv-printable/) and [Canucks](/news/vancouver-canucks-schedule-january-2027-game-times-tv-printable/) January schedules.
 
-The other road games are Jan. 3 at the New York Rangers, Jan. 7 at the New Jersey Devils, Jan. 23 at Ottawa ([Senators schedule](/news/ottawa-senators-schedule-january-2027-game-times-tv-printable/)) and Jan. 26 at Boston ([Bruins schedule](/news/boston-bruins-schedule-january-2027-game-times-tv-printable/)).
+The other road games are Jan. 3 at the New York Rangers, Jan. 7 at the New Jersey Devils in Newark, Jan. 23 at Ottawa ([Senators schedule](/news/ottawa-senators-schedule-january-2027-game-times-tv-printable/)) and Jan. 26 at Boston ([Bruins schedule](/news/boston-bruins-schedule-january-2027-game-times-tv-printable/)).
 
 ## Blue Jackets home dates and back-to-backs, counted from the feed
 

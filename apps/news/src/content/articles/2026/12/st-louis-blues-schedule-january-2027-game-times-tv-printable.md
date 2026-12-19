@@ -129,7 +129,7 @@ The Blues are in California on Wednesday, Jan. 13, at the Los Angeles Kings and 
 These are our own counts from the feed:
 
 - **Back-to-backs:** two. Jan. 2 and 3 (at Minnesota, then home against Calgary) and Jan. 13 and 14 (at Los Angeles, then at Anaheim).
-- **Home and away:** seven home games (Jan. 3, 8, 16, 23, 26, 28 and 30) and six away games (Jan. 2, 5, 13, 14, 18 and 21).
+- **Home and away:** seven home games (Jan. 3, 8, 16, 23, 26, 28 and 30) and six away games (Jan. 2 at Minnesota, Jan. 5 at Carolina, Jan. 13 and 14 in California, Jan. 18 at Toronto and Jan. 21 at Montréal).
 - **Home stretch:** Jan. 23, 26, 28 and 30 are four in a row at Enterprise Center, and they end the month.
 - **Longest road swing:** two games, Jan. 13 and 14 in California and Jan. 18 and 21 at Toronto and Montréal.
 - **Start times:** 7 p.m. ET for six games (Jan. 2, 3, 5, 16, 21 and 23), 8 p.m. on Jan. 8, 26 and 28, 10 p.m. on Jan. 13 and 14, 7:30 p.m. on Jan. 18 and 3:30 p.m. on Jan. 30, the earliest start of the month.
