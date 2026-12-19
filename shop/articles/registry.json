@@ -1204,12 +1204,12 @@
   "cluster": "planners-under-15",
   "products": [
    196,
-   208,
    212,
    234,
    249,
    282,
    431,
+   433,
    1371,
    2918
   ],
@@ -1226,18 +1226,18 @@
   "published_at": "2026-11-15T17:00:00.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-14",
+  "price_checked": "2026-12-19",
   "refresh_by": "2026-12-24",
   "prices": {
    "196": 12.99,
-   "208": 8.99,
-   "212": 6.88,
-   "234": 12.99,
+   "212": 6.99,
+   "234": 12.49,
    "249": 13.99,
-   "282": 6.99,
+   "282": 7.99,
    "431": 5.79,
+   "433": 9.99,
    "1371": 8.99,
-   "2918": 11.55
+   "2918": 8.99
   }
  },
  {
@@ -1460,7 +1460,7 @@
   "products": [
    6,
    135,
-   208,
+   433,
    434,
    436,
    520,
@@ -1474,7 +1474,7 @@
    "Hours, dates and page area side by side",
    "Price, cost per month and Score",
    "Longest printed day: the pink 8.5 x 11 in hardcover",
-   "Cheapest here, with a Score of 5.0: Smart Planner Pro",
+   "Cheapest here, undated, with an hourly schedule: Blush Pink Undated Daily Planner",
    "Lowest cost per month for 2027: the A5 book with 400 pages",
    "Maroon leather, 5.8 x 8.4 in: a dated 2027 book with a leather hardcover",
    "Black, one page per day, 5.8 x 8.4 in",
@@ -1493,14 +1493,14 @@
   "published_at": "2026-11-16T17:00:00.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-14",
+  "price_checked": "2026-12-19",
   "refresh_by": "2026-12-24",
   "prices": {
    "6": 20.29,
    "135": 24.95,
-   "208": 8.99,
+   "433": 9.99,
    "434": 27.99,
-   "436": 25.99,
+   "436": 20.99,
    "520": 26.99,
    "1442": 15.99,
    "1506": 26.99,
@@ -2076,6 +2076,7 @@
   "primary_query": "hobonichi alternatives",
   "cluster": "hobonichi-alternatives",
   "products": [
+   138,
    2064,
    10900,
    10914,
@@ -2083,7 +2084,6 @@
    11600,
    11601,
    11795,
-   11804,
    12459,
    12475
   ],
@@ -2107,9 +2107,10 @@
   "published_at": "2026-11-19T14:30:00.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-13",
+  "price_checked": "2026-12-19",
   "refresh_by": "2027-01-11",
   "prices": {
+   "138": 11.99,
    "2064": 32.5,
    "10900": 25.99,
    "10914": 22.99,
@@ -2117,7 +2118,6 @@
    "11600": 16.99,
    "11601": 15.99,
    "11795": 64.9,
-   "11804": 25.99,
    "12459": 23.0,
    "12475": 25.0
   }
@@ -5762,7 +5762,7 @@
    3388
   ],
   "h2": [
-   "What we compared across the shop’s boxed Christmas cards",
+   "What we compared across the shop\u2019s boxed Christmas cards",
    "Every boxed Christmas card set, sorted by cost per card",
    "Boxed Christmas cards by budget band",
    "Which boxed Christmas cards are below their list price on Dec. 10?",
@@ -11990,6 +11990,7 @@
   "primary_query": "moleskine daily planner alternatives",
   "cluster": "moleskine-daily-planner-alternatives",
   "products": [
+   138,
    435,
    437,
    439,
@@ -11997,8 +11998,7 @@
    10267,
    10894,
    10895,
-   10900,
-   11804
+   10900
   ],
   "h2": [
    "What do we compare against the Moleskine listing?",
@@ -12018,18 +12018,18 @@
   "published_at": "2026-12-08T21:17:32.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-13",
+  "price_checked": "2026-12-19",
   "refresh_by": "2026-12-24",
   "prices": {
+   "138": 11.99,
    "435": 22.99,
    "437": 13.44,
    "439": 16.99,
    "10132": 12.99,
    "10267": 24.99,
-   "10894": 20.99,
+   "10894": 19.99,
    "10895": 31.0,
-   "10900": 25.99,
-   "11804": 25.99
+   "10900": 25.99
   }
  },
  {
@@ -12479,8 +12479,8 @@
   "cluster": "undated-daily-planners-under-10",
   "products": [
    16,
-   208,
    431,
+   433,
    512,
    523,
    524,
@@ -12511,12 +12511,12 @@
   "published_at": "2026-12-09T17:56:55.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-16",
+  "price_checked": "2026-12-19",
   "refresh_by": "2027-01-09",
   "prices": {
-   "16": 9.99,
-   "208": 8.99,
+   "16": 9.49,
    "431": 5.79,
+   "433": 9.99,
    "512": 9.99,
    "523": 8.95,
    "524": 9.99,
@@ -12645,6 +12645,7 @@
   "primary_query": "leuchtturm1917 daily planner alternatives",
   "cluster": "leuchtturm1917-daily-planner-alternatives",
   "products": [
+   138,
    436,
    438,
    2064,
@@ -12653,8 +12654,7 @@
    11793,
    11795,
    11799,
-   11802,
-   11804
+   11802
   ],
   "h2": [
    "Which Leuchtturm1917 alternative should you pick?",
@@ -12677,18 +12677,19 @@
   "published_at": "2026-12-10T09:32:05.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
+  "price_checked": "2026-12-19",
   "refresh_by": "2026-12-24",
   "prices": {
-   "436": 25.99,
-   "438": 19.98,
+   "138": 11.99,
+   "436": 20.99,
+   "438": 13.98,
    "2064": 32.5,
    "2859": 18.96,
-   "11791": 17.99,
-   "11793": 41.99,
+   "11791": 16.99,
+   "11793": 39.76,
    "11795": 64.9,
-   "11802": 21.99,
-   "11804": 25.99
+   "11799": 21.99,
+   "11802": 19.79
   }
  },
  {
