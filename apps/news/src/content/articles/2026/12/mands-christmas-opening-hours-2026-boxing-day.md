@@ -1,9 +1,9 @@
 ---
 title: "M&S Christmas Opening Hours 2026: Closed Dec. 25 and 26"
-description: "Three M&S stores list Christmas Day and Boxing Day 2026 as closed and Christmas Eve to 6 p.m. Store table, last year's hours and a PDF."
+description: "Four M&S stores list Christmas Day and Boxing Day 2026 as closed; Christmas Eve closes 6 or 7 p.m. Store table, last year's hours and a PDF."
 type: news
 publishedAt: "2026-12-01T06:00:00-05:00"
-updatedAt: "2026-12-15T13:30:00-05:00"
+updatedAt: "2026-12-18T19:30:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 dateline: "London"
@@ -18,52 +18,52 @@ assets:
     slug: mands-christmas-hours-2026-2027
     group: mands-christmas-hours-2026
     title: "M&S Christmas Hours 2026-27: Dec. 22 to Jan. 4"
-    subtitle: "Three M&S stores' 2026 hours, bank holidays and M&S's 2025 hours as newsrooms reported them"
-    note: "Source: M&S store pages for York, Longbridge and Glasgow Silverburn (checked Dec. 15, 2026); GOV.UK bank holidays; HELLO! and LBC (Dec. 2025). No national 2026 M&S schedule is announced."
-    description: "One-page M&S Christmas hours 2026-27 sheet: three M&S stores' 2026 hours, the bank holiday shift and M&S's 2025 hours from Dec. 22 to Jan. 4, with a line for your store."
-    alt: "Printable M&S Christmas opening hours 2026-27 table from Dec. 22 to Jan. 4 showing three stores' 2026 hours and 2025 hours"
+    subtitle: "Four M&S stores' 2026 hours, bank holidays and M&S's 2025 hours as newsrooms reported them"
+    note: "Source: M&S store pages for York, Longbridge, Glasgow Silverburn and Marble Arch (checked Dec. 18, 2026); GOV.UK bank holidays; HELLO! and LBC (Dec. 2025). No national 2026 M&S schedule is announced."
+    description: "One-page M&S Christmas hours 2026-27 sheet: four M&S stores' 2026 hours, the bank holiday shift and M&S's 2025 hours from Dec. 22 to Jan. 4, with a line for your store."
+    alt: "Printable M&S Christmas opening hours 2026-27 table from Dec. 22 to Jan. 4 showing four stores' 2026 hours and 2025 hours"
     data:
       columns:
         - { key: date, label: "Date" }
-        - { key: status, label: "2026: York, Longbridge, Silverburn" }
+        - { key: status, label: "2026 hours, four stores" }
         - { key: hours, label: "M&S 2025 hours" }
       rows:
-        - cells: { date: "Tue., Dec. 22 to Wed., Dec. 23", status: "York 8 a.m.-8 p.m.; Longbridge 7 a.m.-10 p.m.; Silverburn 6 a.m.-11 p.m.", hours: "Not given" }
+        - cells: { date: "Tue., Dec. 22 to Wed., Dec. 23", status: "York 8-8; Longbridge 7-10; Silverburn 6-11; Marble Arch 8-10 (a.m. to p.m.)", hours: "Not given" }
           src: 11
           quote: "08:00 - 20:00"
-        - cells: { date: "Thu., Dec. 24, Christmas Eve", status: "Opens 8, 7 and 6 a.m.; all three close 6 p.m.", hours: "6 a.m. to 6 p.m." }
+        - cells: { date: "Thu., Dec. 24, Christmas Eve", status: "Opens 8, 7, 6 a.m. (Marble Arch 8); close 6 p.m. (Marble Arch 7 p.m.)", hours: "6 a.m. to 6 p.m." }
           src: 11
           quote: "08:00 - 18:00"
-        - cells: { date: "Fri., Dec. 25, Christmas Day", status: "Closed at all three stores", hours: "Closed" }
+        - cells: { date: "Fri., Dec. 25, Christmas Day", status: "Closed at all four stores", hours: "Closed" }
           src: 11
           quote: "Closed"
-        - cells: { date: "Sat., Dec. 26, Boxing Day", status: "Closed at all three stores, Silverburn included", hours: "Closed in England, Wales and Northern Ireland; Scotland 9 a.m. to 6 p.m. (LBC only)" }
+        - cells: { date: "Sat., Dec. 26, Boxing Day", status: "Closed at all four stores, Silverburn included", hours: "Closed in England, Wales and Northern Ireland; Scotland 9 a.m. to 6 p.m. (LBC only)" }
           src: 13
           quote: "Closed"
-        - cells: { date: "Sun., Dec. 27", status: "York 11 a.m. to 5 p.m.; Longbridge 10 a.m. to 4 p.m.; Silverburn 8 a.m. to 7 p.m.", hours: "8 a.m. to 8 p.m., larger shops to 10 p.m. (Dec. 27-30)" }
+        - cells: { date: "Sun., Dec. 27", status: "York 11-5; Longbridge 10-4; Silverburn 8-7; Marble Arch noon-6 (a.m. to p.m.)", hours: "8 a.m. to 8 p.m., larger shops to 10 p.m. (Dec. 27-30)" }
           src: 11
           quote: "11:00 - 17:00"
-        - cells: { date: "Mon., Dec. 28 to Wed., Dec. 30", status: "Close 7 p.m. (York), 8 p.m. (Longbridge), 9 p.m. (Silverburn); all open 8 a.m.", hours: "8 a.m. to 8 p.m., larger shops to 10 p.m." }
+        - cells: { date: "Mon., Dec. 28 to Wed., Dec. 30", status: "Close 7 p.m. York, 8 Longbridge, 9 Silverburn, 10 Marble Arch; all open 8 a.m.", hours: "8 a.m. to 8 p.m., larger shops to 10 p.m." }
           src: 11
           quote: "08:00 - 19:00"
-        - cells: { date: "Thu., Dec. 31, New Year's Eve", status: "8 a.m. to 6 p.m. at all three stores", hours: "8 a.m. to 6 p.m." }
+        - cells: { date: "Thu., Dec. 31, New Year's Eve", status: "8 a.m. to 6 p.m. at York, Longbridge, Silverburn; Marble Arch 8 a.m. to 7 p.m.", hours: "8 a.m. to 6 p.m." }
           src: 11
           quote: "08:00 - 18:00"
-        - cells: { date: "Fri., Jan. 1, 2027, New Year's Day", status: "Closed at all three stores", hours: "Closed in England, Wales and Northern Ireland; Scotland from 10 a.m. to 6 p.m. (LBC only)" }
+        - cells: { date: "Fri., Jan. 1, 2027, New Year's Day", status: "Closed at all four stores", hours: "Closed in England, Wales and Northern Ireland; Scotland from 10 a.m. to 6 p.m. (LBC only)" }
           src: 11
           quote: "Closed"
-        - cells: { date: "Sat., Jan. 2, 2027", status: "York 8 a.m. to 7 p.m.; Longbridge 8 a.m. to 8 p.m.; Silverburn 9 a.m. to 7 p.m.", hours: "No 2025 match" }
+        - cells: { date: "Sat., Jan. 2, 2027", status: "York 8-7; Longbridge 8-8; Silverburn 9-7; Marble Arch 8-10 (a.m. to p.m.)", hours: "No 2025 match" }
           src: 11
           quote: "08:00 - 19:00"
-        - cells: { date: "Sun., Jan. 3, 2027", status: "York 11 a.m. to 5 p.m.; Longbridge 10 a.m. to 4 p.m.; Silverburn 10 a.m. to 7 p.m.", hours: "No 2025 match" }
+        - cells: { date: "Sun., Jan. 3, 2027", status: "York 11-5; Longbridge 10-4; Silverburn 10-7; Marble Arch noon-6 (a.m. to p.m.)", hours: "No 2025 match" }
           src: 11
           quote: "11:00 - 17:00"
-        - cells: { date: "Mon., Jan. 4, 2027", status: "York 8 a.m.-7 p.m.; Longbridge 8 a.m.-8 p.m.; Silverburn 9 a.m.-9 p.m.", hours: "No 2025 match" }
+        - cells: { date: "Mon., Jan. 4, 2027", status: "York 8-7; Longbridge 8-8; Silverburn 9-9; Marble Arch 9-10 (a.m. to p.m.)", hours: "No 2025 match" }
           src: 11
           quote: "08:00 - 19:00"
       note: "Hours vary by store: write your store's posted hours for Dec. 24, Dec. 26 and Jan. 1 here."
       unconfirmed:
-        - { label: "A national M&S schedule of 2026-27 Christmas and New Year store hours", why: "Not on M&S's press releases page, whose newest items were dated Dec. 15, 2026" }
+        - { label: "A national M&S schedule of 2026-27 Christmas and New Year store hours", why: "Not on M&S's press releases page, whose newest items were dated Dec. 17, 2026" }
 hero:
   src: ../../../../assets/news/mands-christmas-opening-hours-2026-boxing-day/mands-christmas-opening-hours-2026-boxing-day.webp
   alt: "Marks & Spencer store on London Road, Derby, a file photo for M&S Christmas opening hours 2026"
@@ -76,19 +76,19 @@ hero:
     author: "Peter Barr"
     authorUrl: "https://www.geograph.org.uk/profile/28954"
 summary:
-  - "Three Marks & Spencer (M&S) stores whose pages list 2026 hours, York, Longbridge in Birmingham and Glasgow Silverburn, show Christmas Day and Boxing Day closed on Dec. 15, 2026."
-  - "Christmas Eve closes at 6 p.m. at all three, New Year's Eve runs 8 a.m. to 6 p.m. and New Year's Day is closed; opening times differ by store."
-  - "M&S has not announced a national 2026 schedule, and the three store pages list Jan. 2 hours (Silverburn 9 a.m. to 7 p.m.) and Mon., Jan. 4 (Silverburn 9 a.m. to 9 p.m.); M&S Christmas Food to Order has closed."
+  - "Four Marks & Spencer (M&S) stores whose pages list 2026 hours, York, Longbridge in Birmingham, Glasgow Silverburn and Marble Arch in London, show Christmas Day and Boxing Day closed on Dec. 18, 2026."
+  - "Christmas Eve closes at 6 p.m. at York, Longbridge and Silverburn and 7 p.m. at Marble Arch, and New Year's Day is closed at all four; hours differ by store."
+  - "M&S has not announced a national 2026 schedule, and the four store pages list Jan. 2 hours (Silverburn 9 a.m. to 7 p.m.) and Mon., Jan. 4 (Silverburn 9 a.m. to 9 p.m.); M&S Christmas Food to Order has closed."
   - "GOV.UK puts the Boxing Day substitute bank holiday on Monday, Dec. 28, 2026, in England, Wales and Scotland. In 2025, Hello! magazine and LBC reported M&S closed Dec. 25-26."
 faq:
   - q: "Is M&S open on Christmas Day 2026?"
-    a: "Closed at the three stores whose M&S pages list 2026 hours (York, Longbridge, Glasgow Silverburn), checked Dec. 15. M&S has no national announcement, and the law bars large shops in England, Wales and Scotland from opening that day."
+    a: "Closed at the four stores whose M&S pages list 2026 hours (York, Longbridge, Glasgow Silverburn, Marble Arch in London), checked Dec. 18, 2026. M&S has no national announcement, and the law bars large shops in England, Wales and Scotland from opening that day."
   - q: "What time does M&S close on Christmas Eve?"
-    a: "6 p.m. at York, Longbridge and Glasgow Silverburn, which open at 8, 7 and 6 a.m. In 2025, Hello! magazine and LBC reported 6 a.m. to 6 p.m. at M&S Food Halls."
+    a: "6 p.m. at York, Longbridge and Glasgow Silverburn, which open at 8, 7 and 6 a.m.; Marble Arch in London is 8 a.m. to 7 p.m. In 2025, Hello! magazine and LBC reported 6 a.m. to 6 p.m. at M&S Food Halls."
   - q: "Is M&S open on Boxing Day 2026?"
-    a: "Closed on Saturday, Dec. 26 at all three stores listed, including Glasgow Silverburn in Scotland. Hours vary by store, so check the M&S store finder for yours."
+    a: "Closed on Saturday, Dec. 26 at all four stores listed, including Glasgow Silverburn in Scotland. Hours vary by store, so check the M&S store finder for yours."
   - q: "Is M&S open on New Year's Day 2027?"
-    a: "Closed on Jan. 1 at York, Longbridge and Glasgow Silverburn. The same pages list Saturday, Jan. 2 as 8 a.m. to 7 p.m. at York, 8 a.m. to 8 p.m. at Longbridge and 9 a.m. to 7 p.m. at Silverburn."
+    a: "Closed on Jan. 1 at York, Longbridge, Glasgow Silverburn and Marble Arch. The same pages list Saturday, Jan. 2 as 8 a.m. to 7 p.m. at York, 8 a.m. to 8 p.m. at Longbridge, 9 a.m. to 7 p.m. at Silverburn and 8 a.m. to 10 p.m. at Marble Arch."
   - q: "Can I still order M&S Christmas food for collection?"
     a: "No. On Dec. 12, 2026 the M&S Christmas Food site said ordering is closed and that M&S will be back with festive food for Christmas 2027."
 sources:
@@ -129,19 +129,23 @@ sources:
   - title: "M&S press releases"
     url: "https://corporate.marksandspencer.com/media/press-releases"
     publisher: "Marks & Spencer"
-    date: "2026-12-15"
+    date: "2026-12-18"
   - title: "York Marks and Spencer: Opening Times"
     url: "https://www.marksandspencer.com/stores/york-246"
     publisher: "Marks & Spencer"
-    date: "2026-12-15"
+    date: "2026-12-18"
   - title: "Longbridge Marks and Spencer: Opening Times"
     url: "https://www.marksandspencer.com/stores/longbridge-1861"
     publisher: "Marks & Spencer"
-    date: "2026-12-15"
+    date: "2026-12-18"
   - title: "Glasgow Silverburn Marks and Spencer: Opening Times"
     url: "https://www.marksandspencer.com/stores/glasgow-silverburn-9137"
     publisher: "Marks & Spencer"
-    date: "2026-12-15"
+    date: "2026-12-18"
+  - title: "Marble Arch Marks and Spencer: Opening Times"
+    url: "https://www.marksandspencer.com/stores/marble-arch-0770"
+    publisher: "Marks & Spencer"
+    date: "2026-12-18"
 internalLinks:
   - href: "/when-is/uk-boxing-day/"
     label: "When is Boxing Day in the UK?"
@@ -153,61 +157,61 @@ related: [tesco-christmas-opening-hours-2026-boxing-day, uk-christmas-bank-holid
 downloads:
   - group: "M&S Christmas Hours 2026-27 printables"
     title: "M&S Christmas Hours 2026-27: Dec. 22 to Jan. 4"
-    description: "One-page M&S Christmas hours 2026-27 sheet: three M&S stores' 2026 hours, the bank holiday shift and M&S's 2025 hours from Dec. 22 to Jan. 4, with a line for your store."
+    description: "One-page M&S Christmas hours 2026-27 sheet: four M&S stores' 2026 hours, the bank holiday shift and M&S's 2025 hours from Dec. 22 to Jan. 4, with a line for your store."
     preview: ../../../../assets/news/mands-christmas-hours-2026/mands-christmas-hours-2026-2027.png
-    alt: "Printable M&S Christmas opening hours 2026-27 table from Dec. 22 to Jan. 4 showing three stores' 2026 hours and 2025 hours"
+    alt: "Printable M&S Christmas opening hours 2026-27 table from Dec. 22 to Jan. 4 showing four stores' 2026 hours and 2025 hours"
     pdf: "/news/downloads/mands-christmas-hours-2026/mands-christmas-hours-2026-2027.pdf"
     png: "/news/downloads/mands-christmas-hours-2026/mands-christmas-hours-2026-2027.png"
     pages: 1
   - group: "M&S Christmas Hours 2026-27 printables"
     title: "M&S Christmas Hours 2026-27: Dec. 22 to Jan. 4 (A4)"
-    description: "One-page M&S Christmas hours 2026-27 sheet: three M&S stores' 2026 hours, the bank holiday shift and M&S's 2025 hours from Dec. 22 to Jan. 4, with a line for your store. A4 paper."
+    description: "One-page M&S Christmas hours 2026-27 sheet: four M&S stores' 2026 hours, the bank holiday shift and M&S's 2025 hours from Dec. 22 to Jan. 4, with a line for your store. A4 paper."
     preview: ../../../../assets/news/mands-christmas-hours-2026/mands-christmas-hours-2026-2027-a4.png
-    alt: "Printable M&S Christmas opening hours 2026-27 table from Dec. 22 to Jan. 4 showing three stores' 2026 hours and 2025 hours, A4"
+    alt: "Printable M&S Christmas opening hours 2026-27 table from Dec. 22 to Jan. 4 showing four stores' 2026 hours and 2025 hours, A4"
     pdf: "/news/downloads/mands-christmas-hours-2026/mands-christmas-hours-2026-2027-a4.pdf"
     png: "/news/downloads/mands-christmas-hours-2026/mands-christmas-hours-2026-2027-a4.png"
     pages: 1
 draft: false
 ---
 
-**Three Marks & Spencer (M&S) stores whose pages list 2026 hours, York, Longbridge in Birmingham and Glasgow Silverburn, show Christmas Day and Boxing Day as "Closed" (checked Dec. 15, 2026).** Christmas Eve closes at 6 p.m. at all three, New Year's Eve runs 8 a.m. to 6 p.m. and New Year's Day is closed. Last year, Hello! magazine and Leading Britain's Conversation (LBC) reported M&S closed on Christmas Day and Boxing Day in England, Wales and Northern Ireland.
+**Four Marks & Spencer (M&S) stores whose pages list 2026 hours, York, Longbridge in Birmingham, Glasgow Silverburn and Marble Arch in London, show Christmas Day and Boxing Day as "Closed" (checked Dec. 18, 2026).** Christmas Eve closes at 6 p.m. at York, Longbridge and Silverburn, while Marble Arch stays open to 7 p.m. on Christmas Eve and New Year's Eve, so closing times vary by store. New Year's Eve runs 8 a.m. to 6 p.m. at the other three, and New Year's Day is closed at all four. Last year, Hello! magazine and Leading Britain's Conversation (LBC) reported M&S closed on Christmas Day and Boxing Day in England, Wales and Northern Ireland.
 
-## 2026 hours at three M&S stores
+## 2026 hours at four M&S stores
 
-Hours vary by store; check the M&S store finder for yours. These rows come from each store's own "Opening Times" page, read on Dec. 15, 2026.
+Hours vary by store; check the M&S store finder for yours. These rows come from each store's own "Opening Times" page, read on Dec. 18, 2026.
 
-| Date | [York](https://www.marksandspencer.com/stores/york-246) | [Longbridge, Birmingham](https://www.marksandspencer.com/stores/longbridge-1861) | [Glasgow Silverburn](https://www.marksandspencer.com/stores/glasgow-silverburn-9137) |
-|---|---|---|---|
-| Thu., Dec. 24 | 8 a.m. to 6 p.m. | 7 a.m. to 6 p.m. | 6 a.m. to 6 p.m. |
-| Fri., Dec. 25 | Closed | Closed | Closed |
-| Sat., Dec. 26 | Closed | Closed | Closed |
-| Sun., Dec. 27 | 11 a.m. to 5 p.m. (browsing from 10:45 a.m.) | 10 a.m. to 4 p.m. | 8 a.m. to 7 p.m. |
-| Mon., Dec. 28 to Wed., Dec. 30 | 8 a.m. to 7 p.m. | 8 a.m. to 8 p.m. | 8 a.m. to 9 p.m. |
-| Thu., Dec. 31 | 8 a.m. to 6 p.m. | 8 a.m. to 6 p.m. | 8 a.m. to 6 p.m. |
-| Fri., Jan. 1, 2027 | Closed | Closed | Closed |
-| Sat., Jan. 2, 2027 | 8 a.m. to 7 p.m. | 8 a.m. to 8 p.m. | 9 a.m. to 7 p.m. |
-| Sun., Jan. 3, 2027 | 11 a.m. to 5 p.m. (browsing from 10:45 a.m.) | 10 a.m. to 4 p.m. | 10 a.m. to 7 p.m. |
-| Mon., Jan. 4, 2027 | 8 a.m. to 7 p.m. | 8 a.m. to 8 p.m. | 9 a.m. to 9 p.m. |
+| Date | [York](https://www.marksandspencer.com/stores/york-246) | [Longbridge, Birmingham](https://www.marksandspencer.com/stores/longbridge-1861) | [Glasgow Silverburn](https://www.marksandspencer.com/stores/glasgow-silverburn-9137) | [Marble Arch, London](https://www.marksandspencer.com/stores/marble-arch-0770) |
+|---|---|---|---|---|
+| Thu., Dec. 24 | 8 a.m. to 6 p.m. | 7 a.m. to 6 p.m. | 6 a.m. to 6 p.m. | 8 a.m. to 7 p.m. |
+| Fri., Dec. 25 | Closed | Closed | Closed | Closed |
+| Sat., Dec. 26 | Closed | Closed | Closed | Closed |
+| Sun., Dec. 27 | 11 a.m. to 5 p.m. (browsing from 10:45 a.m.) | 10 a.m. to 4 p.m. | 8 a.m. to 7 p.m. | noon to 6 p.m. (browsing from 11:30 a.m.) |
+| Mon., Dec. 28 to Wed., Dec. 30 | 8 a.m. to 7 p.m. | 8 a.m. to 8 p.m. | 8 a.m. to 9 p.m. | 8 a.m. to 10 p.m. |
+| Thu., Dec. 31 | 8 a.m. to 6 p.m. | 8 a.m. to 6 p.m. | 8 a.m. to 6 p.m. | 8 a.m. to 7 p.m. |
+| Fri., Jan. 1, 2027 | Closed | Closed | Closed | Closed |
+| Sat., Jan. 2, 2027 | 8 a.m. to 7 p.m. | 8 a.m. to 8 p.m. | 9 a.m. to 7 p.m. | 8 a.m. to 10 p.m. |
+| Sun., Jan. 3, 2027 | 11 a.m. to 5 p.m. (browsing from 10:45 a.m.) | 10 a.m. to 4 p.m. | 10 a.m. to 7 p.m. | noon to 6 p.m. (browsing from 11:30 a.m.) |
+| Mon., Jan. 4, 2027 | 8 a.m. to 7 p.m. | 8 a.m. to 8 p.m. | 9 a.m. to 9 p.m. | 9 a.m. to 10 p.m. |
 
-On Dec. 21-23 the same pages show 8 a.m. to 8 p.m. at York, 7 a.m. to 10 p.m. at Longbridge and 6 a.m. to 11 p.m. at Silverburn. The store pages list Mon., Jan. 4 without a year; Jan. 4 is a Monday in 2027. It is Scotland's 2nd January substitute bank holiday, and Silverburn's row is 9 a.m. to 9 p.m.
+On Dec. 21-23 the same pages show 8 a.m. to 8 p.m. at York, 7 a.m. to 10 p.m. at Longbridge and 6 a.m. to 11 p.m. at Silverburn; Marble Arch shows 8 a.m. to 10 p.m. on Dec. 21-23. The store pages list Mon., Jan. 4 without a year; Jan. 4 is a Monday in 2027. It is Scotland's 2nd January substitute bank holiday, Silverburn's row is 9 a.m. to 9 p.m. and Marble Arch's is 9 a.m. to 10 p.m.
 
 ## M&S Christmas and New Year hours, Dec. 22 to Jan. 4
 
-M&S has not announced a national 2026 schedule: its press releases page had nothing on opening hours, and its newest items were dated Dec. 15, 2026. The 2025 column is last year's, not a forecast, and the bank holiday notes come from GOV.UK.
+M&S has not announced a national 2026 schedule: its press releases page had nothing on opening hours, and its newest items were dated Dec. 17, 2026. The 2025 column is last year's, not a forecast, and the bank holiday notes come from GOV.UK.
 
-| Date | 2026: York, Longbridge, Silverburn | M&S 2025 hours |
+| Date | 2026: York, Longbridge, Silverburn, Marble Arch | M&S 2025 hours |
 |---|---|---|
-| Tue., Dec. 22 to Wed., Dec. 23 | Open 8 a.m. to 8 p.m. (York), 7 a.m. to 10 p.m. (Longbridge), 6 a.m. to 11 p.m. (Silverburn) | Not given |
-| Thu., Dec. 24, Christmas Eve | Opens 8, 7 and 6 a.m.; all three close 6 p.m. | 6 a.m. to 6 p.m. |
-| Fri., Dec. 25, Christmas Day | Closed at all three stores | Closed |
-| Sat., Dec. 26, Boxing Day | Closed at all three stores, Silverburn included | Closed in England, Wales and Northern Ireland; Scotland 9 a.m. to 6 p.m. (LBC only) |
-| Sun., Dec. 27 | York 11 a.m. to 5 p.m.; Longbridge 10 a.m. to 4 p.m.; Silverburn 8 a.m. to 7 p.m. | 8 a.m. to 8 p.m., larger shops to 10 p.m. (Dec. 27-30) |
-| Mon., Dec. 28 to Wed., Dec. 30 | Open 8 a.m. to 7 p.m. (York), 8 p.m. (Longbridge), 9 p.m. (Silverburn); Dec. 28 is the Boxing Day bank holiday | 8 a.m. to 8 p.m., larger shops to 10 p.m. |
-| Thu., Dec. 31, New Year's Eve | 8 a.m. to 6 p.m. at all three stores | 8 a.m. to 6 p.m. |
-| Fri., Jan. 1, 2027, New Year's Day | Closed at all three stores | Closed in England, Wales and Northern Ireland; Scotland from 10 a.m. to 6 p.m. (LBC only) |
-| Sat., Jan. 2, 2027 | York 8 a.m. to 7 p.m.; Longbridge 8 a.m. to 8 p.m.; Silverburn 9 a.m. to 7 p.m. | No 2025 match |
-| Sun., Jan. 3, 2027 | York 11 a.m. to 5 p.m.; Longbridge 10 a.m. to 4 p.m.; Silverburn 10 a.m. to 7 p.m. | No 2025 match |
-| Mon., Jan. 4, 2027 | York 8 a.m. to 7 p.m.; Longbridge 8 a.m. to 8 p.m.; Silverburn 9 a.m. to 9 p.m. (Scotland: 2nd January substitute day) | No 2025 match |
+| Tue., Dec. 22 to Wed., Dec. 23 | Open 8 a.m. to 8 p.m. (York), 7 a.m. to 10 p.m. (Longbridge), 6 a.m. to 11 p.m. (Silverburn), 8 a.m. to 10 p.m. (Marble Arch) | Not given |
+| Thu., Dec. 24, Christmas Eve | Opens 8, 7, 6 a.m. (Marble Arch 8); close 6 p.m. (Marble Arch 7 p.m.) | 6 a.m. to 6 p.m. |
+| Fri., Dec. 25, Christmas Day | Closed at all four stores | Closed |
+| Sat., Dec. 26, Boxing Day | Closed at all four stores, Silverburn included | Closed in England, Wales and Northern Ireland; Scotland 9 a.m. to 6 p.m. (LBC only) |
+| Sun., Dec. 27 | York 11 a.m. to 5 p.m.; Longbridge 10 a.m. to 4 p.m.; Silverburn 8 a.m. to 7 p.m.; Marble Arch noon to 6 p.m. | 8 a.m. to 8 p.m., larger shops to 10 p.m. (Dec. 27-30) |
+| Mon., Dec. 28 to Wed., Dec. 30 | Open 8 a.m. to 7 p.m. (York), 8 p.m. (Longbridge), 9 p.m. (Silverburn), 10 p.m. (Marble Arch); Dec. 28 is the Boxing Day bank holiday | 8 a.m. to 8 p.m., larger shops to 10 p.m. |
+| Thu., Dec. 31, New Year's Eve | 8 a.m. to 6 p.m. at York, Longbridge, Silverburn; Marble Arch 8 a.m. to 7 p.m. | 8 a.m. to 6 p.m. |
+| Fri., Jan. 1, 2027, New Year's Day | Closed at all four stores | Closed in England, Wales and Northern Ireland; Scotland from 10 a.m. to 6 p.m. (LBC only) |
+| Sat., Jan. 2, 2027 | York 8 a.m. to 7 p.m.; Longbridge 8 a.m. to 8 p.m.; Silverburn 9 a.m. to 7 p.m.; Marble Arch 8 a.m. to 10 p.m. | No 2025 match |
+| Sun., Jan. 3, 2027 | York 11 a.m. to 5 p.m.; Longbridge 10 a.m. to 4 p.m.; Silverburn 10 a.m. to 7 p.m.; Marble Arch noon to 6 p.m. | No 2025 match |
+| Mon., Jan. 4, 2027 | York 8 a.m. to 7 p.m.; Longbridge 8 a.m. to 8 p.m.; Silverburn 9 a.m. to 9 p.m.; Marble Arch 9 a.m. to 10 p.m. (Scotland: 2nd January substitute day) | No 2025 match |
 
 "No 2025 match" means the 2025 calendar fell differently and the newsrooms' lists have no row for that day. A [free printable](#print-the-m-s-christmas-hours-sheet) carries the same rows.
 
@@ -217,7 +221,7 @@ On Dec. 12, 2026, the M&S Christmas Food site was headed "M&S Christmas Food To 
 
 M&S's food planning page lists "From 22 December" for shopping "fresh, responsibly sourced seafood and fresh M&S Select Farms turkeys for your big-day lunch." For Dec. 24 it says: "pick up last-minute essentials like fresh bread, fresh flowers and anything you've forgotten". An M&S page published Sept. 22, 2026 says pre-orders for Christmas delivery opened Nov. 12.
 
-M&S's press releases page showed nothing on opening hours, with its newest items dated Dec. 15, 2026. Its Oct. 8, 2026 release was about recruiting 11,000 colleagues for Christmas.
+M&S's press releases page showed nothing on opening hours, with its newest items dated Dec. 17, 2026. Its Oct. 8, 2026 release was about recruiting 11,000 colleagues for Christmas.
 
 ## What M&S did last Christmas and Boxing Day
 
@@ -231,7 +235,7 @@ In 2024, an M&S statement quoted by Retail Gazette on Dec. 19, 2024 said: "Our s
 
 Dec. 26, 2026 is a Saturday. GOV.UK lists Christmas Day, Friday, Dec. 25, and "28 December | Monday | Boxing Day (substitute day)" for England and Wales and for Scotland, and New Year's Day, Friday, Jan. 1, 2027. For Scotland it also lists "4 January | Monday | 2nd January (substitute day)". See [Boxing Day in the UK](/when-is/uk-boxing-day/) for the date, and the [UK Christmas bank holidays story](/news/uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28/) for each nation.
 
-For shoppers, Saturday, Dec. 26 is the day itself and Monday, Dec. 28 is the bank holiday. The three stores above are closed on the Saturday and open Dec. 28.
+For shoppers, Saturday, Dec. 26 is the day itself and Monday, Dec. 28 is the bank holiday. The four stores above are closed on the Saturday and open Dec. 28.
 
 ## Why large M&S stores close on Christmas Day
 
@@ -241,8 +245,8 @@ Neither Act is cited here as a rule for Boxing Day or New Year's Day; those clos
 
 ## How to check your M&S store
 
-Hours differ by branch, so open your store's page in the M&S store finder: the three pages above list 2026 hours, and others may differ. Plan the rest of the week with the [December 2026 calendar](/december-calendars.html).
+Hours differ by branch, so open your store's page in the M&S store finder: the four pages above list 2026 hours, and others may differ. Plan the rest of the week with the [December 2026 calendar](/december-calendars.html).
 
 ## Print the M&S Christmas hours sheet
 
-The free printable lists each day from Dec. 22 to Jan. 4 with the bank holiday shift, three stores' 2026 hours, M&S's 2025 hours and a line to write your store's posted times.
+The free printable lists each day from Dec. 22 to Jan. 4 with the bank holiday shift, four stores' 2026 hours, M&S's 2025 hours and a line to write your store's posted times.
