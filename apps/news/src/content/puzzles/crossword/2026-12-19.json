@@ -1,0 +1,1116 @@
+{
+ "editor": "Will Shortz",
+ "publicationDate": "2026-12-19",
+ "constructors": [
+  "Rafael Musa and Brian Callahan"
+ ],
+ "width": 15,
+ "height": 15,
+ "cells": [
+  "A",
+  "T",
+  "S",
+  "I",
+  "G",
+  "N",
+  "S",
+  null,
+  null,
+  "O",
+  "C",
+  "T",
+  "I",
+  "L",
+  "E",
+  "T",
+  "H",
+  "E",
+  "L",
+  "O",
+  "O",
+  "P",
+  null,
+  null,
+  "S",
+  "H",
+  "A",
+  "M",
+  "E",
+  "S",
+  "A",
+  "R",
+  "E",
+  "Y",
+  "O",
+  "U",
+  "O",
+  "K",
+  null,
+  "H",
+  "A",
+  "B",
+  "I",
+  "T",
+  "S",
+  "D",
+  "O",
+  "M",
+  null,
+  "S",
+  "N",
+  "O",
+  "R",
+  "T",
+  "E",
+  "D",
+  null,
+  "N",
+  "S",
+  "A",
+  null,
+  "W",
+  "E",
+  "R",
+  "E",
+  null,
+  "L",
+  "I",
+  "R",
+  "A",
+  "S",
+  null,
+  "T",
+  "R",
+  "Y",
+  "A",
+  "B",
+  "I",
+  "E",
+  null,
+  "O",
+  "S",
+  "L",
+  "O",
+  null,
+  null,
+  "S",
+  "H",
+  "O",
+  null,
+  "H",
+  "A",
+  "N",
+  "S",
+  "E",
+  "L",
+  null,
+  "L",
+  "O",
+  "G",
+  "I",
+  "T",
+  "E",
+  "C",
+  "H",
+  "A",
+  "C",
+  "M",
+  "I",
+  "L",
+  "A",
+  "N",
+  null,
+  "P",
+  "A",
+  "R",
+  "A",
+  "S",
+  "K",
+  "I",
+  "S",
+  "K",
+  "Y",
+  "D",
+  "I",
+  "V",
+  "E",
+  "R",
+  null,
+  "S",
+  "A",
+  "Y",
+  "A",
+  "A",
+  "H",
+  null,
+  "J",
+  "O",
+  "E",
+  null,
+  null,
+  "W",
+  "A",
+  "S",
+  "P",
+  null,
+  "U",
+  "M",
+  "N",
+  "O",
+  "R",
+  "E",
+  "F",
+  null,
+  "A",
+  "P",
+  "L",
+  "I",
+  "T",
+  null,
+  "S",
+  "P",
+  "E",
+  "D",
+  null,
+  "A",
+  "R",
+  "F",
+  null,
+  "D",
+  "A",
+  "Y",
+  "T",
+  "R",
+  "I",
+  "P",
+  null,
+  "B",
+  "R",
+  "O",
+  "I",
+  "S",
+  "I",
+  "T",
+  "O",
+  "N",
+  null,
+  "T",
+  "I",
+  "M",
+  "E",
+  "P",
+  "O",
+  "O",
+  "R",
+  "S",
+  "E",
+  "C",
+  "U",
+  "R",
+  "E",
+  null,
+  null,
+  "P",
+  "A",
+  "L",
+  "E",
+  "A",
+  "L",
+  "E",
+  "E",
+  "Y",
+  "E",
+  "G",
+  "E",
+  "L",
+  null,
+  null,
+  "E",
+  "N",
+  "T",
+  "I",
+  "T",
+  "L",
+  "E"
+ ],
+ "clues": [
+  {
+   "direction": "Across",
+   "label": "1",
+   "text": "Handle introductions",
+   "cells": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "8",
+   "text": "45° section of a circle",
+   "cells": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "14",
+   "text": "Chicago neighborhood that's home to Grant Park",
+   "cells": [
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "15",
+   "text": "Puts down",
+   "cells": [
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "16",
+   "text": "Question after an accident",
+   "cells": [
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "18",
+   "text": "Outfits for sisters",
+   "cells": [
+    39,
+    40,
+    41,
+    42,
+    43,
+    44
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "19",
+   "text": "Fan following?",
+   "cells": [
+    45,
+    46,
+    47
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "20",
+   "text": "Reacted to a hilarious joke, maybe",
+   "cells": [
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "22",
+   "text": "\"The Puzzle Palace\" org.",
+   "cells": [
+    57,
+    58,
+    59
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "23",
+   "text": "\"I Knew You ___ Trouble\" (Taylor Swift hit)",
+   "cells": [
+    61,
+    62,
+    63,
+    64
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "25",
+   "text": "Coins featuring Mustafa Kemal Atatürk",
+   "cells": [
+    66,
+    67,
+    68,
+    69,
+    70
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "26",
+   "text": "Touchdown : football :: __ : rugby",
+   "cells": [
+    72,
+    73,
+    74
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "27",
+   "text": "Man's nickname that sounds like a blood type",
+   "cells": [
+    75,
+    76,
+    77,
+    78
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "28",
+   "text": "City named Christiania until 1925",
+   "cells": [
+    80,
+    81,
+    82,
+    83
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "29",
+   "text": "\"Dexter\" network, for short",
+   "cells": [
+    86,
+    87,
+    88
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "30",
+   "text": "\"Grimms' Fairy Tales\" boy",
+   "cells": [
+    90,
+    91,
+    92,
+    93,
+    94,
+    95
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "32",
+   "text": "Big name in computer keyboards",
+   "cells": [
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "36",
+   "text": "Italian soccer powerhouse",
+   "cells": [
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "38",
+   "text": "Compete in a hybrid winter sport",
+   "cells": [
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "39",
+   "text": "Person falling for a hobby?",
+   "cells": [
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "41",
+   "text": "Depressing words from a doctor?",
+   "cells": [
+    129,
+    130,
+    131,
+    132,
+    133,
+    134
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "42",
+   "text": "Mud",
+   "cells": [
+    136,
+    137,
+    138
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "43",
+   "text": "Exterminator's target",
+   "cells": [
+    141,
+    142,
+    143,
+    144
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "45",
+   "text": "\"Yep, not happening\"",
+   "cells": [
+    146,
+    147,
+    148,
+    149
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "46",
+   "text": "Zebra on a field with Lions",
+   "cells": [
+    150,
+    151,
+    152
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "47",
+   "text": "Class for avid readers, in brief",
+   "cells": [
+    154,
+    155,
+    156,
+    157,
+    158
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "49",
+   "text": "Ignored all the signs?",
+   "cells": [
+    160,
+    161,
+    162,
+    163
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "50",
+   "text": "Onomatopoeic sound whose Spanish equivalent is \"guau\"",
+   "cells": [
+    165,
+    166,
+    167
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "51",
+   "text": "Quick jaunt, maybe",
+   "cells": [
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "53",
+   "text": "___ hug",
+   "cells": [
+    177,
+    178,
+    179
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "55",
+   "text": "\"This thing working?\"",
+   "cells": [
+    180,
+    181,
+    182,
+    183,
+    184,
+    185
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "57",
+   "text": "Short on leisure hours because of constant demands, in modern lingo",
+   "cells": [
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "59",
+   "text": "Unlike the password \"abc123\"",
+   "cells": [
+    195,
+    196,
+    197,
+    198,
+    199,
+    200
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "60",
+   "text": "Sierra Nevada, e.g.",
+   "cells": [
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "61",
+   "text": "Cosmetic that addresses puffiness and dark circles",
+   "cells": [
+    210,
+    211,
+    212,
+    213,
+    214,
+    215
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "62",
+   "text": "Name",
+   "cells": [
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "1",
+   "text": "Not much",
+   "cells": [
+    0,
+    15,
+    30,
+    45
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "2",
+   "text": "Retro apparel at a stadium",
+   "cells": [
+    1,
+    16,
+    31,
+    46,
+    61,
+    76,
+    91,
+    106,
+    121,
+    136,
+    151,
+    166,
+    181,
+    196,
+    211
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "3",
+   "text": "Executive order?",
+   "cells": [
+    2,
+    17,
+    32,
+    47,
+    62,
+    77,
+    92,
+    107,
+    122,
+    137,
+    152,
+    167,
+    182,
+    197,
+    212
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "4",
+   "text": "Texting alternative to a Face Blowing a Kiss emoji",
+   "cells": [
+    3,
+    18,
+    33
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "5",
+   "text": "Golden ___",
+   "cells": [
+    4,
+    19,
+    34,
+    49,
+    64
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "6",
+   "text": "Palate, pallet or palette",
+   "cells": [
+    5,
+    20,
+    35,
+    50
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "7",
+   "text": "They're all wound up",
+   "cells": [
+    6,
+    21,
+    36,
+    51,
+    66,
+    81
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "8",
+   "text": "Jackson Jr. of \"Cocaine Bear\"",
+   "cells": [
+    9,
+    24,
+    39,
+    54,
+    69
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "9",
+   "text": "Ballot discards",
+   "cells": [
+    10,
+    25,
+    40,
+    55,
+    70
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "10",
+   "text": "Diet soda discontinued in 2020",
+   "cells": [
+    11,
+    26,
+    41
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "11",
+   "text": "\"You and me both!\"",
+   "cells": [
+    12,
+    27,
+    42,
+    57,
+    72,
+    87,
+    102,
+    117,
+    132,
+    147,
+    162,
+    177,
+    192,
+    207,
+    222
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "12",
+   "text": "\"It's time to get moving!\"",
+   "cells": [
+    13,
+    28,
+    43,
+    58,
+    73,
+    88,
+    103,
+    118,
+    133,
+    148,
+    163,
+    178,
+    193,
+    208,
+    223
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "13",
+   "text": "GRE component",
+   "cells": [
+    14,
+    29,
+    44,
+    59,
+    74
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "17",
+   "text": "Creature near the bottom of the marine food chain",
+   "cells": [
+    37,
+    52,
+    67,
+    82,
+    97
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "21",
+   "text": "Apt rhyme for \"group\"",
+   "cells": [
+    53,
+    68,
+    83,
+    98,
+    113
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "24",
+   "text": "Live",
+   "cells": [
+    63,
+    78,
+    93,
+    108,
+    123,
+    138
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "27",
+   "text": "Understanding sounds",
+   "cells": [
+    75,
+    90,
+    105,
+    120
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "28",
+   "text": "Man's name that anagrams to a shape",
+   "cells": [
+    80,
+    95,
+    110,
+    125
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "29",
+   "text": "Eschew retirement",
+   "cells": [
+    86,
+    101,
+    116,
+    131,
+    146,
+    161
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "31",
+   "text": "\"The Righteous Gemstones\" patriarch",
+   "cells": [
+    94,
+    109,
+    124
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "33",
+   "text": "[Heavens to Murgatroyd!]",
+   "cells": [
+    99,
+    114,
+    129,
+    144
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "34",
+   "text": "Savings option, for short",
+   "cells": [
+    100,
+    115,
+    130
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "35",
+   "text": "Cheerful greeting",
+   "cells": [
+    104,
+    119,
+    134,
+    149
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "37",
+   "text": "As of yesterday, say",
+   "cells": [
+    111,
+    126,
+    141,
+    156,
+    171
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "40",
+   "text": "Bonnie ___, first female guitarist with a signature Fender line",
+   "cells": [
+    127,
+    142,
+    157,
+    172,
+    187
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "44",
+   "text": "Variety",
+   "cells": [
+    143,
+    158,
+    173,
+    188,
+    203,
+    218
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "46",
+   "text": "What a good review might lead to",
+   "cells": [
+    150,
+    165,
+    180,
+    195,
+    210
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "47",
+   "text": "Treasure",
+   "cells": [
+    154,
+    169,
+    184,
+    199,
+    214
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "48",
+   "text": "Entrance to a secret room, maybe",
+   "cells": [
+    155,
+    170,
+    185,
+    200,
+    215
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "49",
+   "text": "Said \"Cue you eye zed,\" for \"quiz\"",
+   "cells": [
+    160,
+    175,
+    190,
+    205,
+    220
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "52",
+   "text": "N.B.A. (and \"Dancing With the Stars\") champion Shumpert",
+   "cells": [
+    174,
+    189,
+    204,
+    219
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "54",
+   "text": "Willie in the Hockey Hall of Fame",
+   "cells": [
+    179,
+    194,
+    209,
+    224
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "56",
+   "text": "Harbor vessel",
+   "cells": [
+    183,
+    198,
+    213
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "58",
+   "text": "Charlottetown's province: Abbr.",
+   "cells": [
+    191,
+    206,
+    221
+   ]
+  }
+ ]
+}
