@@ -3687,6 +3687,40 @@
     "meta_title": "20 Inch Wall Clocks"
    },
    "test": "wave-7"
+  },
+  {
+   "cat": "softcover-planners",
+   "status": "live",
+   "want": 40,
+   "min_price": 10,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "2027 planners whose listing states a soft cover (softcover, soft cover, flexible cover); the title names the soft cover, the layout and the page size",
+   "must": "(?s)(?=.*soft ?cover)(?=.*2027)(?=.*planner)",
+   "must_title": "soft ?cover",
+   "from": "weekly-planners",
+   "queries": [
+    "2027 softcover weekly planner",
+    "2027 planner soft cover flexible monthly weekly",
+    "softcover planner 2027 daily",
+    "Leuchtturm1917 2027 planner softcover",
+    "2027 monthly planner softcover 8.5 x 11",
+    "2027 pocket planner soft cover"
+   ],
+   "note": "Queued and opened Dec. 19 (05:07 run) from the supply scan of Dec. 19 (24 passes, 7 brands, one query) and a scout pick of three queries (16 kept, all 2027 planners with a stated soft cover). Binding is a requirement; the sibling hardcover-planners reads 39 clicks per 100 against 21.9 for the family. | Dec. 19: 24 kept by the pick with six queries, 2 color copies taken out by hand, 22 imported, 21 written and live, 1 rejected by the writer (14855, listing contradicts itself on its date range); 1 moved in from weekly-planners (10214).",
+   "added": "2026-12-19",
+   "new": {
+    "title": "2027 Softcover Planners",
+    "link_title": "Softcover Planners",
+    "parent_id": 1,
+    "subtitle": "2027 planners with a soft, flexible cover, compared by layout, page size, binding and page count from each listing.",
+    "meta_title": "2027 Softcover Planners"
+   },
+   "cid": 407,
+   "live": "2026-12-19",
+   "products": 22,
+   "new_products": 21,
+   "fallback": "a5-weekly-planners"
   }
  ],
  "push": "Christmas push Dec. 8 to 25, 2026: four cells a day (shop/ROUTINES.md)",
