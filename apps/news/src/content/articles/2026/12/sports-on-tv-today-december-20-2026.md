@@ -108,7 +108,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [sports-on-tv-today-december-19-2026, sunday-night-football-tonight-lions-vikings-snf-december-20-2026, nfl-week-15-schedule-2026-printable-pick-em-sheet-game-times]
+related: [sports-on-tv-today-december-19-2026, sunday-night-football-tonight-lions-vikings-snf-december-20-2026, sports-on-tv-today-december-21-2026]
 draft: false
 downloads:
   - group: "Sports on TV Sunday printables"
@@ -172,7 +172,7 @@ The Premier League lists Nottingham Forest v Everton, Brighton & Hove Albion v I
 
 ## What is on TV Saturday and Monday?
 
-Saturday's College Football Playoff games and NFL games are in [sports on TV today, Dec. 19](/news/sports-on-tv-today-december-19-2026/). Monday, Dec. 21 has Patriots at Chiefs on Monday Night Football at 8:15 p.m. ET; see [Patriots at Chiefs, Monday Night Football](/news/monday-night-football-tonight-patriots-chiefs-mnf-december-21-2026/).
+Saturday's College Football Playoff games and NFL games are in [sports on TV today, Dec. 19](/news/sports-on-tv-today-december-19-2026/). [Monday, Dec. 21](/news/sports-on-tv-today-december-21-2026/) has Patriots at Chiefs on Monday Night Football at 8:15 p.m. ET; see [Patriots at Chiefs, Monday Night Football](/news/monday-night-football-tonight-patriots-chiefs-mnf-december-21-2026/).
 
 ## Printable sports on TV sheet for Sunday
 

@@ -84,7 +84,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [toronto-maple-leafs-schedule-december-2026-game-times-tv-printable, ottawa-senators-schedule-january-2027-game-times-tv-printable, saturday-night-hockey-schedule-january-2027-sportsnet]
+related: [toronto-maple-leafs-schedule-december-2026-game-times-tv-printable, ottawa-senators-schedule-january-2027-game-times-tv-printable, buffalo-sabres-schedule-january-2027-game-times-tv-printable]
 draft: false
 ---
 
