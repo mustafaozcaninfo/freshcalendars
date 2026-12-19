@@ -3665,6 +3665,79 @@
    }
   },
   {
+   "cat": "a5-daily-planners",
+   "cid": 291,
+   "status": "open",
+   "want": 45,
+   "min_price": 10,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "2027 daily planners whose listing states A5 (about 5.8 x 8.3 in) and a page per day",
+   "must": "(?s)(?=.*2027)(?=.*\\ba5\\b)(?=.*daily)",
+   "queries": [
+    "2027 A5 daily planner page per day",
+    "2027 daily planner A5 hardcover one page per day hourly",
+    "A5 2027 day per page diary planner"
+   ],
+   "note": "Queued Dec. 19 by the managing session (owner: find what sells). Read of Dec. 5 to 18: 16 products took 15 clicks, 60 per 100 a week, second among planner sizes. Supply scan of Dec. 19 (one query, four pages): 17 pass, 7 brands, 20 of 40 already in the shop. Grow family, so 15 passes or more queue it (Routine 2, Pace). Scout the pick with every query before any mkcat or import; under 15 real products: drop. Title rule of 'What ChatGPT lands on': year first, format, two or three requirements. Top-up of an existing category: no mkcat, no move. Stop at 45 live in the category.",
+   "added": "2026-12-19"
+  },
+  {
+   "cat": "a5-hourly-planners",
+   "status": "open",
+   "want": 40,
+   "min_price": 10,
+   "per_brand": 3,
+   "pages": 6,
+   "from": "hourly-planners",
+   "belongs": "2027 planners whose listing states A5 and hourly or half-hour lines; the title names A5, the slot length and the hours",
+   "must": "(?s)(?=.*2027)(?=.*\\ba5\\b)(?=.*hour)",
+   "must_title": "\\ba5\\b",
+   "queries": [
+    "2027 A5 hourly planner",
+    "2027 A5 weekly planner hourly schedule vertical",
+    "A5 2027 appointment planner half hour"
+   ],
+   "note": "Queued Dec. 19 by the managing session (owner: find what sells). Read of Dec. 5 to 18: hourly-planners 48.6 clicks per 100 a week, a5-daily 60.3, a5-weekly 54.7; no category holds the two facts together. Supply scan of Dec. 19 (one query, four pages): 17 pass, 8 brands, 15 of 39 already in the shop. Grow family, so 15 passes or more queue it (Routine 2, Pace). Scout the pick with every query before any mkcat or import; under 15 real products: drop. Title rule of 'What ChatGPT lands on': year first, format, two or three requirements.",
+   "added": "2026-12-19"
+  },
+  {
+   "cat": "b6-planners",
+   "status": "open",
+   "want": 30,
+   "min_price": 10,
+   "per_brand": 5,
+   "pages": 6,
+   "belongs": "2027 planners whose listing states B6 (about 5 x 7 in)",
+   "must": "(?s)(?=.*2027)(?=.*\\bb6\\b)",
+   "must_title": "\\bb6\\b",
+   "queries": [
+    "2027 B6 planner",
+    "2027 planner B6 weekly monthly hardcover",
+    "B6 2027 daily planner"
+   ],
+   "note": "Queued Dec. 19 by the managing session (owner: find what sells). Read of Dec. 5 to 18: the page size is the fact buyers type in the planner family (A5 daily 60.3, A5 weekly 54.7 per 100 a week). Supply scan of Dec. 19 (one query, four pages): 17 pass but only 4 brands, 3 of 40 in the shop; per_brand 5 for that reason. b5-planners and half-letter-planners fell at the scout, so read the pick hard. Grow family, so 15 passes or more queue it (Routine 2, Pace). Scout the pick with every query before any mkcat or import; under 15 real products: drop. Title rule of 'What ChatGPT lands on': year first, format, two or three requirements.",
+   "added": "2026-12-19"
+  },
+  {
+   "cat": "a6-planners",
+   "status": "open",
+   "want": 30,
+   "min_price": 10,
+   "per_brand": 6,
+   "pages": 6,
+   "belongs": "2027 planners whose listing states A6 (about 4.1 x 5.8 in)",
+   "must": "(?s)(?=.*2027)(?=.*\\ba6\\b)",
+   "must_title": "\\ba6\\b",
+   "queries": [
+    "2027 A6 planner",
+    "2027 A6 pocket planner weekly",
+    "A6 2027 daily planner hardcover"
+   ],
+   "note": "Queued Dec. 19 by the managing session (owner: find what sells). Read of Dec. 5 to 18: pocket-planners 25.5 per 100 a week; A6 is its stated size. Supply scan of Dec. 19 (one query, four pages): 19 pass but only 3 brands, 4 of 34 in the shop; per_brand 6 for that reason. Drop it at the scout if the three brands are color copies of one book. Grow family, so 15 passes or more queue it (Routine 2, Pace). Scout the pick with every query before any mkcat or import; under 15 real products: drop. Title rule of 'What ChatGPT lands on': year first, format, two or three requirements.",
+   "added": "2026-12-19"
+  },
+  {
    "cat": "wall-clocks-20-inch",
    "status": "open",
    "want": 40,
