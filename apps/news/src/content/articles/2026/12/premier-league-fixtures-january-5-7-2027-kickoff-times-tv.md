@@ -78,7 +78,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [premier-league-fixtures-january-16-18-2027-kickoff-times-tv, premier-league-fixtures-december-29-january-3-2027-kickoff-times-tv, fa-cup-third-round-2027-date-draw-fixtures]
+related: [premier-league-fixtures-january-16-18-2027-kickoff-times-tv, carabao-cup-semi-finals-2027-everton-man-city-liverpool-palace, fa-cup-third-round-2027-date-draw-fixtures]
 downloads:
   - group: "Premier League Fixtures printables"
     title: "Premier League Fixtures, Jan. 5-7, 2027"
