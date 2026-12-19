@@ -102,7 +102,7 @@ internalLinks:
     label: "When is Christmas Day?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [grocery-stores-open-christmas-day-2026-by-chain, is-hannaford-open-christmas-day-2026-christmas-eve-hours, is-market-basket-open-christmas-day-2026-christmas-eve-hours]
+related: [price-chopper-holiday-dinners-2026-order-3-days-ahead-menu-prices, grocery-stores-open-christmas-day-2026-by-chain, is-hannaford-open-christmas-day-2026-christmas-eve-hours]
 downloads:
   - group: "Price Chopper and Market 32 Christmas Hours 2026 printables"
     title: "Price Chopper and Market 32 Christmas Hours 2026"

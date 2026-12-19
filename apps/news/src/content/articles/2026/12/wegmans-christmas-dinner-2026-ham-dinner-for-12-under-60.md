@@ -105,7 +105,7 @@ internalLinks:
     label: "When is Christmas?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [is-wegmans-open-christmas-day-2026-christmas-eve-hours, whole-foods-christmas-dinner-2026-order-by-december-22, walmart-holiday-ham-meal-basket-2026-feeds-10-for-35]
+related: [is-wegmans-open-christmas-day-2026-christmas-eve-hours, whole-foods-christmas-dinner-2026-order-by-december-22, stew-leonards-christmas-dinners-2026-prices-for-4-and-8]
 downloads:
   - group: "Wegmans Christmas Dinner 2026 printables"
     title: "Wegmans Christmas Dinner 2026: Entrees and Reheating"
