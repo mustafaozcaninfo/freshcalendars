@@ -91,7 +91,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [premier-league-boxing-day-2026-fixtures-kickoff-times-tv, premier-league-fixtures-january-5-7-2027-kickoff-times-tv, january-transfer-window-2027-dates-premier-league-deadline-day]
+related: [premier-league-boxing-day-2026-fixtures-kickoff-times-tv, premier-league-fixtures-january-5-7-2027-kickoff-times-tv, man-city-fixtures-january-2027-kick-off-times-tv]
 downloads:
   - group: "Premier League Fixtures printables"
     title: "Premier League Fixtures, Dec. 29, 2026 to Jan. 3, 2027"

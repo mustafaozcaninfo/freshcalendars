@@ -125,7 +125,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [fa-cup-second-round-draw-2026-time-tv-ball-numbers, fa-cup-first-round-2026-27-fixtures-tv-picks-kickoff-times, scottish-league-cup-final-2026-hibs-rangers-kick-off-time-tv]
+related: [fa-cup-second-round-draw-2026-time-tv-ball-numbers, fa-cup-first-round-2026-27-fixtures-tv-picks-kickoff-times, arsenal-fixtures-january-2027-kick-off-times-tv]
 downloads:
   - group: "FA Cup 2026-27 Round Calendar printables"
     title: "FA Cup 2026-27 Round Calendar: Dates and Prize Money"
