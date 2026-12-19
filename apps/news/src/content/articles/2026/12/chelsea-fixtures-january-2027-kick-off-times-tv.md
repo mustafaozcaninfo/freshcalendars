@@ -122,7 +122,7 @@ The [Manchester United January 2027 fixtures](/news/man-utd-fixtures-january-202
 
 ## How can U.S. fans watch Chelsea in January 2027?
 
-No channel is confirmed for any of the six games. NBC Sports lists NBC, USA Network and Peacock for Premier League games but no channel per game, so the five league games read "channel not yet listed" on the printable. A U.S. channel for the FA Cup tie was not found.
+No U.S. channel is confirmed for any of the six games as of Dec. 19, 2026. NBC Sports lists NBC, USA Network and Peacock for Premier League games but no channel per game, so the five league games read "channel not yet listed" on the printable. A U.S. channel for the FA Cup tie was not found.
 
 ## Do Chelsea play in the Carabao Cup or Europe in January?
 

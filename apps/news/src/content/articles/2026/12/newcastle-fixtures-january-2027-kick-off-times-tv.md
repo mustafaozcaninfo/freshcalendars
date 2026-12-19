@@ -138,7 +138,7 @@ No. Newcastle have no European games in January; the Union of European Football 
 
 ## Where can U.S. fans watch Newcastle in January?
 
-A U.S. channel for each game is not yet confirmed. The UK channel for the Fulham and Brighton games is also not listed, because they carry no broadcast pick.
+A U.S. channel for each game is not yet confirmed as of Dec. 19, 2026. The UK channel for the Fulham and Brighton games is also not listed, because they carry no broadcast pick.
 
 ## Printable Newcastle fixtures for January 2027
 
