@@ -80,7 +80,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/february-calendars.html"
     label: "February 2027 printable calendar"
-related: [premier-league-fixtures-january-23-25-2027-kickoff-times-tv, premier-league-fixtures-january-16-18-2027-kickoff-times-tv, premier-league-fixtures-january-5-7-2027-kickoff-times-tv]
+related: [premier-league-fixtures-january-23-25-2027-kickoff-times-tv, premier-league-fixtures-january-16-18-2027-kickoff-times-tv, man-city-fixtures-january-2027-kick-off-times-tv]
 downloads:
   - group: "Premier League Fixtures printables"
     title: "Premier League Fixtures, Jan. 30-Feb. 1, 2027"

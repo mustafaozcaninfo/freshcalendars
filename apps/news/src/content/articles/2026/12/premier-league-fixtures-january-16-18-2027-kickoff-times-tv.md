@@ -77,7 +77,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "printable weekly calendar"
-related: [premier-league-fixtures-january-23-25-2027-kickoff-times-tv, premier-league-fixtures-january-5-7-2027-kickoff-times-tv, premier-league-fixtures-december-29-january-3-2027-kickoff-times-tv]
+related: [premier-league-fixtures-january-23-25-2027-kickoff-times-tv, premier-league-fixtures-january-5-7-2027-kickoff-times-tv, man-utd-fixtures-january-2027-kick-off-times-tv]
 downloads:
   - group: "Premier League Fixtures printables"
     title: "Premier League Fixtures, Jan. 16-18, 2027"

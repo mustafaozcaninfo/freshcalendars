@@ -103,7 +103,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/february-calendars.html"
     label: "February 2027 printable calendar"
-related: [carabao-cup-quarter-finals-2026-27-fixtures-kickoff-times-tv, fa-cup-third-round-2027-date-draw-fixtures, premier-league-fixtures-january-5-7-2027-kickoff-times-tv]
+related: [carabao-cup-quarter-finals-2026-27-fixtures-kickoff-times-tv, fa-cup-third-round-2027-date-draw-fixtures, liverpool-fixtures-january-2027-kick-off-times-tv]
 downloads:
   - group: "Carabao Cup Semi-Finals 2027 Watch Guide printables"
     title: "Carabao Cup Semi-Finals 2027 Watch Guide"
