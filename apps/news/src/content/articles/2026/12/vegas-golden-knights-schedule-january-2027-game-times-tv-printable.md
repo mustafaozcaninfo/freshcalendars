@@ -85,7 +85,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [colorado-avalanche-schedule-january-2027-game-times-tv-printable, edmonton-oilers-schedule-january-2027-game-times-tv-printable, los-angeles-kings-schedule-january-2027-game-times-tv-printable]
+related: [colorado-avalanche-schedule-january-2027-game-times-tv-printable, anaheim-ducks-schedule-january-2027-game-times-tv-printable, san-jose-sharks-schedule-january-2027-game-times-tv-printable]
 draft: false
 ---
 
