@@ -249,6 +249,10 @@ The read of Dec. 13 (products seven or more days old, Dec. 6 to 12): a title wit
 - Not queued: under-desk walking pads (health claims in most listings), portable monitors (supply is there, 34 pass; hold as reserve), e-ink tablets and time clocks (supply used up).
 
 
+### Test wave 8 (opened Dec. 19, 2026): the nearest kinds, the owner's order
+
+The supply scans of Dec. 19 showed that the shop already holds 28 to 36 of every 36 to 40 listings Amazon returns for digital calendars and that planner candidates end under 20 passes, so the families that sell cannot fill the queue. Four cells inside the subject where supply is left are queued as `"test": "wave-8"`: `dry-erase-calendars-24-x-18` (31 passes), `dry-erase-calendars-36-x-24` (24), `chalkboard-calendars` (31) and `japanese-calendars-2027` (17, sibling of the best paper calendar category). They are taken before any other test cell and do not count toward the four test cells a day; each is scouted with all its queries before `mkcat` and dropped under 15. Routine 5 reads each seven days after it goes live: 15 clicks per 100 products a week or more keeps the kind and allows its siblings (other stated sizes); under 5 closes it. The top-up of `chinese-calendars-2027` (57 per 100 a week) is not a test.
+
 ### Test wave 6 (opened Dec. 13, 2026): 18 cells from the second supply scan
 
 **Closed to new cells on Dec. 17, 2026 (the owner's order, "Back to the subject" above). What follows is the record of the test and the rule for its verdict.**

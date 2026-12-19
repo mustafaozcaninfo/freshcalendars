@@ -3741,6 +3741,98 @@
    "added": "2026-12-19"
   },
   {
+   "cat": "chinese-calendars-2027",
+   "cid": 287,
+   "status": "open",
+   "want": 45,
+   "min_price": 8,
+   "per_brand": 8,
+   "pages": 6,
+   "belongs": "2027 Chinese calendars: lunar dates, the Year of the Goat, tear-off daily or monthly wall formats",
+   "must": "(?s)(?=.*2027)(?=.*chinese)",
+   "queries": [
+    "2027 chinese calendar year of the goat",
+    "2027 chinese wall calendar lunar dates large",
+    "2027 chinese daily tear off calendar"
+   ],
+   "note": "Queued Dec. 19 by the managing session (owner: the nearest kinds that can still turn). Second supply scan of Dec. 19 (32 candidates in paper calendars, boards and clocks, one query, four pages): 29 pass, 5 brands, 8 of 40 in the shop. The category is the best paper calendar cell: 15 products, 11 clicks in 14 days, 57 per 100 a week, 53% of its products clicked. Top-up of an existing category: no mkcat, no move; per_brand 8 because five brands hold the supply. Stop at 45 live. Scout the pick with every query before any mkcat or import; under 15 real products: drop.",
+   "added": "2026-12-19"
+  },
+  {
+   "cat": "dry-erase-calendars-24-x-18",
+   "status": "open",
+   "test": "wave-8",
+   "want": 40,
+   "min_price": 15,
+   "per_brand": 3,
+   "pages": 6,
+   "from": "dry-erase-calendars",
+   "belongs": "dry erase calendars whose listing states 24 x 18 in",
+   "must": "(?s)(?=.*dry[- ]erase)(?=.*(24 ?\"? ?x ?18|18 ?\"? ?x ?24))",
+   "queries": [
+    "dry erase calendar 24 x 18",
+    "magnetic dry erase monthly calendar 24 x 18 wall framed",
+    "18 x 24 dry erase calendar whiteboard"
+   ],
+   "note": "Queued Dec. 19 by the managing session (owner: the nearest kinds that can still turn). Second supply scan of Dec. 19 (32 candidates in paper calendars, boards and clocks, one query, four pages): 31 pass, 18 brands, 3 of 39 in the shop. Sibling of dry-erase-wall-calendars-48-inch-and-larger (38.9 per 100 a week) and glass-dry-erase-calendars (31.8); the parent dry-erase-calendars holds 64. Test cell, wave-8 (ROUTINES.md, Tests): read seven days after it goes live. Scout the pick with every query before any mkcat or import; under 15 real products: drop.",
+   "added": "2026-12-19"
+  },
+  {
+   "cat": "dry-erase-calendars-36-x-24",
+   "status": "open",
+   "test": "wave-8",
+   "want": 40,
+   "min_price": 15,
+   "per_brand": 3,
+   "pages": 6,
+   "from": "dry-erase-calendars",
+   "belongs": "dry erase calendars whose listing states 36 x 24 in",
+   "must": "(?s)(?=.*dry[- ]erase)(?=.*(36 ?\"? ?x ?24|24 ?\"? ?x ?36))",
+   "queries": [
+    "dry erase calendar 36 x 24 wall monthly",
+    "large magnetic dry erase calendar 36 x 24 framed",
+    "24 x 36 dry erase calendar whiteboard"
+   ],
+   "note": "Queued Dec. 19 by the managing session (owner: the nearest kinds that can still turn). Second supply scan of Dec. 19 (32 candidates in paper calendars, boards and clocks, one query, four pages): 24 pass, 18 brands, 7 of 36 in the shop (23 on the first scan's query). Same siblings as the 24 x 18 cell. Test cell, wave-8 (ROUTINES.md, Tests): read seven days after it goes live. Scout the pick with every query before any mkcat or import; under 15 real products: drop.",
+   "added": "2026-12-19"
+  },
+  {
+   "cat": "chalkboard-calendars",
+   "status": "open",
+   "test": "wave-8",
+   "want": 40,
+   "min_price": 15,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "wall calendars with a chalkboard surface, monthly or weekly grid; the title names the size and whether it is magnetic or framed",
+   "must": "(?s)(?=.*chalkboard)(?=.*calendar)",
+   "queries": [
+    "chalkboard calendar wall monthly",
+    "magnetic chalkboard calendar framed large",
+    "chalkboard wall calendar decal monthly planner"
+   ],
+   "note": "Queued Dec. 19 by the managing session (owner: the nearest kinds that can still turn). Second supply scan of Dec. 19 (32 candidates in paper calendars, boards and clocks, one query, four pages): 31 pass, 15 brands, 1 of 38 in the shop. A kind the shop does not hold, next to the dry erase boards. Test cell, wave-8 (ROUTINES.md, Tests): read seven days after it goes live. Scout the pick with every query before any mkcat or import; under 15 real products: drop.",
+   "added": "2026-12-19"
+  },
+  {
+   "cat": "japanese-calendars-2027",
+   "status": "open",
+   "test": "wave-8",
+   "want": 30,
+   "min_price": 8,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "2027 calendars made for or about Japan: Japanese holidays and rokuyo, or Japanese art and woodblock prints, with the size in the title",
+   "must": "(?s)(?=.*2027)(?=.*japan)",
+   "queries": [
+    "2027 japanese calendar",
+    "2027 japan wall calendar woodblock ukiyo-e",
+    "2027 japanese desk calendar holidays"
+   ],
+   "note": "Queued Dec. 19 by the managing session (owner: the nearest kinds that can still turn). Second supply scan of Dec. 19 (32 candidates in paper calendars, boards and clocks, one query, four pages): 17 pass, 10 brands, 10 of 38 in the shop. Under the 24 of a test cell, queued on the owner's order as the sibling of chinese-calendars-2027 (57 per 100 a week); the scout decides. Test cell, wave-8 (ROUTINES.md, Tests): read seven days after it goes live. Scout the pick with every query before any mkcat or import; under 15 real products: drop.",
+   "added": "2026-12-19"
+  },
+  {
    "cat": "wall-clocks-20-inch",
    "status": "open",
    "want": 40,
@@ -3821,5 +3913,5 @@
   }
  ],
  "push": "Christmas push Dec. 8 to 25, 2026: four cells a day (shop/ROUTINES.md)",
- "tests": "Test wave 1 (Dec. 8, 2026): cells with \"test\": \"wave-1\" open one small category each in a product shape not yet tried. Judged by Routine 5 seven days after going live (shop/ROUTINES.md, Tests). Test wave 2 (Dec. 9, 2026): eleven cells with \"test\": \"wave-2\", all in shapes the shop does not hold (a supply scan on Dec. 9 found 0 to 4 of the first 20 listings in the shop for each). Test wave 4 (Dec. 10, 2026, the owner's order): eight cells with \"test\": \"wave-4\" outside the calendar subject, in the shape that sells digital calendars (a measured fact plus the subscription or connection term shoppers ask assistants about). Supply scan of Dec. 10: 22 to 43 listings pass the filters in five pages for each. Wave 5 (Dec. 13, 2026): 14 cells of $80 and over outside the calendar subject (ROUTINES.md, \"Test wave 5\"). Closed Dec. 17, 2026 (the owner's order): waves 4, 5 and 6 get no new cells; their open cells are dropped and the live ones are judged on Dec. 21 by the rule above (ROUTINES.md, \"Back to the subject\")."
+ "tests": "Test wave 1 (Dec. 8, 2026): cells with \"test\": \"wave-1\" open one small category each in a product shape not yet tried. Judged by Routine 5 seven days after going live (shop/ROUTINES.md, Tests). Test wave 2 (Dec. 9, 2026): eleven cells with \"test\": \"wave-2\", all in shapes the shop does not hold (a supply scan on Dec. 9 found 0 to 4 of the first 20 listings in the shop for each). Test wave 4 (Dec. 10, 2026, the owner's order): eight cells with \"test\": \"wave-4\" outside the calendar subject, in the shape that sells digital calendars (a measured fact plus the subscription or connection term shoppers ask assistants about). Supply scan of Dec. 10: 22 to 43 listings pass the filters in five pages for each. Wave 5 (Dec. 13, 2026): 14 cells of $80 and over outside the calendar subject (ROUTINES.md, \"Test wave 5\"). Closed Dec. 17, 2026 (the owner's order): waves 4, 5 and 6 get no new cells; their open cells are dropped and the live ones are judged on Dec. 21 by the rule above (ROUTINES.md, \"Back to the subject\"). Wave 8 (Dec. 19, 2026, the owner's order after the supply in digital calendars and planners ran out): four cells with \"test\": \"wave-8\" inside the subject (dry erase calendars 24 x 18 and 36 x 24 in, chalkboard calendars, Japanese calendars), read seven days after each goes live; they are taken first and do not count toward the four test cells a day."
 }
