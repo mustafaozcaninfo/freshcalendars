@@ -92,7 +92,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "printable weekly calendar"
-related: [cleveland-cavaliers-schedule-december-2026-game-times-tv-printable, dallas-mavericks-schedule-january-2027-game-times-tv-printable, raptors-schedule-january-2027-game-times-tv-printable]
+related: [cleveland-cavaliers-schedule-december-2026-game-times-tv-printable, detroit-pistons-schedule-january-2027-game-times-tv-printable, raptors-schedule-january-2027-game-times-tv-printable]
 draft: false
 ---
 
