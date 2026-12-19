@@ -111,21 +111,21 @@ The NBA's PDF is marked "subject to change." PT is ET minus three hours. Weekday
 
 | Date | Game | Home or away | PT | ET | National TV |
 |---|---|---|---|---|---|
-| Fri., Jan. 1 | Clippers at Toronto | Away | 4:30 p.m. | 7:30 p.m. | None listed |
-| Sun., Jan. 3 | Clippers at Washington | Away | 4 p.m. | 7 p.m. | None listed |
-| Tue., Jan. 5 | Clippers at Orlando | Away | 4 p.m. | 7 p.m. | None listed |
-| Thu., Jan. 7 | Clippers at Milwaukee | Away | 5 p.m. | 8 p.m. | None listed |
-| Sat., Jan. 9 | Boston at Clippers | Home | 7:30 p.m. | 10:30 p.m. | None listed |
-| Mon., Jan. 11 | Lakers at Clippers | Home | 7 p.m. | 10 p.m. | Peacock and NBCSN |
-| Thu., Jan. 14 | Clippers at Sacramento | Away | 7 p.m. | 10 p.m. | None listed |
-| Fri., Jan. 15 | Orlando at Clippers | Home | 7:30 p.m. | 10:30 p.m. | NBA TV (team page) |
-| Mon., Jan. 18 | Phoenix at Clippers | Home | 7:30 p.m. | 10:30 p.m. | NBA TV (team page) |
-| Wed., Jan. 20 | Clippers at Utah | Away | 6 p.m. | 9 p.m. | None listed |
-| Fri., Jan. 22 | Washington at Clippers | Home | 7:30 p.m. | 10:30 p.m. | None listed |
-| Sun., Jan. 24 | Clippers at New York | Away | 4 p.m. | 7 p.m. | None listed |
-| Mon., Jan. 25 | Clippers at Philadelphia | Away | 4 p.m. | 7 p.m. | None listed |
-| Wed., Jan. 27 | Clippers at Boston | Away | 4:30 p.m. | 7:30 p.m. | None listed |
-| Fri., Jan. 29 | Clippers at Brooklyn | Away | 4:30 p.m. | 7:30 p.m. | None listed |
+| Fri., Jan. 1 | Clippers at Toronto Raptors | Away | 4:30 p.m. | 7:30 p.m. | None listed |
+| Sun., Jan. 3 | Clippers at Washington Wizards | Away | 4 p.m. | 7 p.m. | None listed |
+| Tue., Jan. 5 | Clippers at Orlando Magic | Away | 4 p.m. | 7 p.m. | None listed |
+| Thu., Jan. 7 | Clippers at Milwaukee Bucks | Away | 5 p.m. | 8 p.m. | None listed |
+| Sat., Jan. 9 | Boston Celtics at Clippers | Home | 7:30 p.m. | 10:30 p.m. | None listed |
+| Mon., Jan. 11 | Los Angeles Lakers at Clippers | Home | 7 p.m. | 10 p.m. | Peacock and NBCSN |
+| Thu., Jan. 14 | Clippers at Sacramento Kings | Away | 7 p.m. | 10 p.m. | None listed |
+| Fri., Jan. 15 | Orlando Magic at Clippers | Home | 7:30 p.m. | 10:30 p.m. | NBA TV (team page) |
+| Mon., Jan. 18 | Phoenix Suns at Clippers | Home | 7:30 p.m. | 10:30 p.m. | NBA TV (team page) |
+| Wed., Jan. 20 | Clippers at Utah Jazz | Away | 6 p.m. | 9 p.m. | None listed |
+| Fri., Jan. 22 | Washington Wizards at Clippers | Home | 7:30 p.m. | 10:30 p.m. | None listed |
+| Sun., Jan. 24 | Clippers at New York Knicks | Away | 4 p.m. | 7 p.m. | None listed |
+| Mon., Jan. 25 | Clippers at Philadelphia 76ers | Away | 4 p.m. | 7 p.m. | None listed |
+| Wed., Jan. 27 | Clippers at Boston Celtics | Away | 4:30 p.m. | 7:30 p.m. | None listed |
+| Fri., Jan. 29 | Clippers at Brooklyn Nets | Away | 4:30 p.m. | 7:30 p.m. | None listed |
 
 The Jan. 15 and Jan. 18 games show no network in the PDF, but NBA.com's team schedule page lists NBA TV for both. Jan. 18 is Martin Luther King Jr. (MLK) Day.
 
