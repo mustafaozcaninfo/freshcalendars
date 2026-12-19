@@ -84,7 +84,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [washington-capitals-schedule-december-2026-game-times-tv-printable, pittsburgh-penguins-schedule-january-2027-game-times-tv-printable, ottawa-senators-schedule-january-2027-game-times-tv-printable]
+related: [washington-capitals-schedule-december-2026-game-times-tv-printable, pittsburgh-penguins-schedule-january-2027-game-times-tv-printable, carolina-hurricanes-schedule-january-2027-game-times-tv-printable]
 draft: false
 ---
 
