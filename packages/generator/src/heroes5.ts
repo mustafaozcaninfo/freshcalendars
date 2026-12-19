@@ -1024,6 +1024,13 @@ export const PUZZLE_HEROES: [string, string, string, string, string, string, str
   ["nyt-strands-hints-answers-december-30-2026-1032", "strands", "#0f2f3a", "#fdba74", "Strands #1032 · Wed., Dec. 30, 2026", "Strands hints today", "Spangram and theme-word hints first, answers at the end.", "nyt-strands-december-30-a"],
   ["nyt-pips-hints-answers-december-30-2026", "pips", "#1e293b", "#fca5a5", "Pips · Wed., Dec. 30, 2026", "Pips hints today", "Hints for Easy, Medium and Hard, placements at the end.", "nyt-pips-december-30-a"],
   ["nyt-spelling-bee-hints-answers-december-30-2026", "bee", "#1c1917", "#a5f3fc", "Spelling Bee · Wed., Dec. 30, 2026", "Spelling Bee hints", "Hint grid and two-letter list first, the word list at the end.", "nyt-bee-december-30-a"],
+  ["nyt-letter-boxed-answer-hints-december-22-2026", "letterboxed", "#3d1f1a", "#fdba74", "Letter Boxed · Tue., Dec. 22, 2026", "Letter Boxed hints", "Par 5 on Tuesday: first letters and lengths, the route at the end.", "nyt-letter-boxed-december-22-a"],
+  ["contexto-answer-hints-december-24-2026-1558", "contexto", "#1f0f2a", "#86efac", "Contexto #1558 · Thu., Dec. 24, 2026", "Contexto hints", "Close words and hints first, the secret word only at the end.", "contexto-december-24-a"],
+  ["wordle-hint-answer-today-december-31-2026-2021", "wordle", "#121213", "#f9a8d4", "Wordle #2021 · Thu., Dec. 31, 2026", "Wordle hints today", "Clues from gentle to strong, the answer only at the end.", "wordle-december-31-a"],
+  ["nyt-connections-hints-answers-december-31-2026-1299", "connections", "#1e1a3a", "#fde68a", "Connections #1299 · Thu., Dec. 31, 2026", "Connections hints", "Two hints for every group first, answers only at the end.", "nyt-connections-december-31-a"],
+  ["nyt-strands-hints-answers-december-31-2026-1033", "strands", "#0f2f3a", "#c4b5fd", "Strands #1033 · Thu., Dec. 31, 2026", "Strands hints today", "Spangram and theme-word hints first, answers at the end.", "nyt-strands-december-31-a"],
+  ["nyt-pips-hints-answers-december-31-2026", "pips", "#1e293b", "#86efac", "Pips · Thu., Dec. 31, 2026", "Pips hints today", "Hints for Easy, Medium and Hard, placements at the end.", "nyt-pips-december-31-a"],
+  ["nyt-spelling-bee-hints-answers-december-31-2026", "bee", "#1c1917", "#fca5a5", "Spelling Bee · Thu., Dec. 31, 2026", "Spelling Bee hints", "Hint grid and two-letter list first, the word list at the end.", "nyt-bee-december-31-a"],
 ];
 
 export async function buildHeroes5(only?: string): Promise<void> {
