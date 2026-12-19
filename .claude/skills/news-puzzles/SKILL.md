@@ -93,7 +93,7 @@ Two scheduled routines run this workflow every day (`docs/PUZZLE-ROUTINES.md`): 
    node scripts/news-puzzle-titles.mjs   # sets the standard title (H1 and <title>) on every new page (13-PUZZLE-TITLE)
    pnpm news:abbrev                # 1 second: abbreviations and the audit's writing rules (banned words, superlatives) on the pages you changed
    pnpm news:puzzle-check          # answers vs saved official data (seconds; run it after every edit)
-   pnpm news:build && pnpm news:verify && pnpm news:seo-audit && pnpm test
+   NEWS_INCLUDE_FUTURE=1 pnpm news:build && pnpm news:verify && pnpm news:seo-audit && pnpm test
    ```
 
    Scheduled pages are not in the build until their time, so `news:puzzle-check` is the gate that covers them. If it fails, fix the page, never the data or the check. If the data itself looks wrong, refetch with `--force` and compare.

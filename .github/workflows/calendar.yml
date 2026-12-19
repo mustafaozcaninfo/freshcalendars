@@ -23,6 +23,10 @@ concurrency:
   cancel-in-progress: false
 
 env:
+  # Node's default heap stops near 4 GB whatever the machine has; the /news/ build died there on
+  # Dec. 12-13, 2026 ("JavaScript heap out of memory", exit 134). The runner has 16 GB. Set here:
+  # GitHub refuses NODE_OPTIONS written to $GITHUB_ENV by a step (an error line in every run).
+  NODE_OPTIONS: --max-old-space-size=8192
   JOB: ${{ inputs.job }}
   SITE_BASE: ${{ vars.SITE_BASE || 'https://freshcalendars.com' }}
 

@@ -18,11 +18,6 @@ runs:
     - name: Install
       shell: bash
       run: pnpm install --frozen-lockfile
-    # Node's default heap stops near 4 GB whatever the machine has; the /news/ build died there
-    # on Dec. 12-13, 2026 ("JavaScript heap out of memory", exit 134). The runner has 16 GB.
-    - name: Give Node a larger heap
-      shell: bash
-      run: echo "NODE_OPTIONS=--max-old-space-size=8192" >>"$GITHUB_ENV"
     - name: Install rclone
       if: inputs.rclone == 'true'
       shell: bash

@@ -49,9 +49,20 @@ jobs:
       NEWS_INDEXNOW: ${{ vars.CF_LIVE == '1' && '1' || '0' }}
       NEWS_INDEX_SUBMIT: ${{ vars.CF_LIVE == '1' && '1' || '0' }}
     steps:
+      # The action retries three times within a second; when github.com refused connections for
+      # longer (Dec. 18, 2026, a green build left unpublished) the job failed. Try once more later.
       - uses: actions/checkout@v7
+        id: checkout
+        continue-on-error: true
         with:
           fetch-depth: 0 # deploy.sh compares the build's commit with the deployed one
+      - name: Wait before a second checkout
+        if: steps.checkout.outcome == 'failure'
+        run: sleep 60
+      - uses: actions/checkout@v7
+        if: steps.checkout.outcome == 'failure'
+        with:
+          fetch-depth: 0
       - uses: ./.github/actions/setup
         with:
           rclone: "true"
