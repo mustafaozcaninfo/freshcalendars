@@ -214,11 +214,16 @@ UK time is five hours ahead of ET on Dec. 26, so the planner converts each start
 | UK time | ET | Programme |
 |---|---|---|
 | 12:30pm | 7:30 a.m. | Aston Villa v Leeds (TNT Sports) |
+| 2:40pm | 9:40 a.m. | Home Alone 3 (Channel 4) |
+| 3:25pm | 10:25 a.m. | The Sound of Music (BBC One) |
+| 3:45pm | 10:45 a.m. | Final Score (BBC Two) |
+| 4:55pm | 11:55 a.m. | Mulan (Channel 4) |
 | 5:30pm | 12:30 p.m. | Hull v Liverpool (Sky Sports) |
 | 7:30pm | 2:30 p.m. | EastEnders (BBC One) |
 | 8pm | 3 p.m. | Call the Midwife (BBC One), Newcastle v Man City (Sky Sports) |
 | 9pm | 4 p.m. | Ludwig Christmas Special (BBC One), Dolly Parton at the BBC (BBC Two), The Big Fat Quiz of the Year 2026 (Channel 4) |
 | 10:45pm | 5:45 p.m. | Match of the Day (BBC One) |
+| 11pm | 6 p.m. | The World's End (Channel 4) |
 
 ## Print the Boxing Day TV 2026 viewing planner
 

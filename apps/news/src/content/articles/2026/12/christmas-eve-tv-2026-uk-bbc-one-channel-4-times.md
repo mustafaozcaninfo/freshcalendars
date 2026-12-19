@@ -203,11 +203,17 @@ UK time is five hours ahead of Eastern Time (ET) on Dec. 24. Our conversion of t
 
 | UK time | ET | Programme |
 |---|---|---|
+| 3:05pm | 10:05 a.m. | Nativity! (BBC One) |
+| 4:10pm | 11:10 a.m. | The Snowman (Channel 4) |
 | 5:45pm | 12:45 p.m. | Carols from King's (BBC Two), Home Alone (Channel 4) |
 | 7:30pm | 2:30 p.m. | EastEnders (BBC One), Celebrity Mastermind (BBC Two) |
+| 7:45pm | 2:45 p.m. | Festive Pottery Throw Down (Channel 4) |
 | 8:00pm | 3:00 p.m. | Celebrity MasterChef: Christmas Cook-Off 2026 (BBC One) |
+| 8:30pm | 3:30 p.m. | University Challenge Christmas 2026 (BBC Two) |
 | 9:00pm | 4:00 p.m. | Would I Lie to You? (BBC One), Gone Fishing (BBC Two), 8 Out of 10 Cats Does Countdown (Channel 4) |
 | 10:00pm | 5:00 p.m. | Miranda (BBC One), The Last Leg of Christmas (Channel 4) |
+| 11:00pm | 6:00 p.m. | Shaun of the Dead (Channel 4) |
+| 11:10pm | 6:10 p.m. | Not Going Out: Panto (BBC One) |
 | 11:50pm | 6:50 p.m. | Midnight Mass from Clifton Cathedral (BBC One) |
 
 ## Print the Christmas Eve TV 2026 viewing planner
