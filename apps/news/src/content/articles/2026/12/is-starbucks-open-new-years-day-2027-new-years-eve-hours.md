@@ -85,7 +85,7 @@ internalLinks:
     label: "When is New Year's Day?"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [starbucks-christmas-day-2026-open-hours, whats-open-new-years-eve-new-years-day-2027, is-mcdonalds-open-new-years-day-2027-new-years-eve-hours]
+related: [starbucks-christmas-day-2026-open-hours, whats-open-new-years-eve-new-years-day-2027, starbucks-for-life-2026-ends-december-21]
 downloads:
   - group: "Starbucks New Year's Hours 2027 Card printables"
     title: "Starbucks New Year's Hours 2027 Card"
