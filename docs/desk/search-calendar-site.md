@@ -2,6 +2,12 @@
 
 Written by the search desk (`s`) for pages outside `/news/` (printable calendars, `/when-is/`, holiday pages). They come from the generator (shared code), so the desk files no update item: each entry names the page, the query, the position and click rate, and the title, description or H1 template change it suggests. Newest first. The manager makes the change in `packages/generator` and strikes the entry.
 
+## 2026-12-19 (search desk, morning)
+
+- **Gate back to PASS, clicks +2% on the week.** /news/ web clicks 1,614, 1,518 and 1,554 (weeks of Nov. 26, Dec. 3, Dec. 10 to 16) and impressions 208,107, 209,849 and 253,764 (+21%), so the two-week fall of the Dec. 17-18 reads ends with this window. Image 192, 221, 225 clicks; Discover still 0 (tenth week). Indexing 58 of 62 sampled (94%); the 4 misses are noindex puzzle pages, and Best Buy and Primark Christmas are no longer read as noindex. Manual actions and security issues need the owner's check in Search Console.
+- Calendar site web 751 clicks and 90,314 impressions (Dec. 10-16) against 572 and 81,806 (+31% clicks), still mixed with shop.freshcalendars.com pages. "what day is it" → /calendar-tools/day-of-year/ 15,462 at 10.4, 18 clicks, a query Google answers itself; "bank holiday dates" → /uk-holidays/ 538 at 6.6, 0 clicks (Google shows the list). No template change proposed.
+- **Experiment file at 26** after 3 closed (DMV: loss, position 8.6 → 16.8 after the Thanksgiving → Christmas Eve retitle, now three results in "Learned"; MMSD and winter solstice: loss by one click) and 0 started. No brief filed: every candidate is in an experiment, past or within days of its date, changed in the last 3 days, a puzzle or shop page, or a query Google answers itself.
+
 ## 2026-12-18 (search desk, evening)
 
 - **Primark Christmas read as noindex (for the manager), the fifth non-puzzle story since Dec. 14.** The second read of the day (15:45 UTC, same windows to Dec. 15 as the morning) lists /news/primark-christmas-opening-hours-2026-boxing-day/ (13 days old) as "Excluded by 'noindex' tag", beside Best Buy Christmas again and six puzzle pages (8 misses of 90, gate sample 55 of 63 indexed, 87%, still PASS). Both live pages return 200 with `index, follow` (checked at 22:43 UTC), the same pattern as Post Office UK, Taco Bell and Oxford Street, which later left the list. If Primark or Best Buy is still listed on Dec. 21, request reindexing in URL Inspection and check whether an older build of the page served `noindex` (the Worker's 404/redirect path or a scheduled-build leftover).
