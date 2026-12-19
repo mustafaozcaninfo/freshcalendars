@@ -3667,7 +3667,7 @@
   {
    "cat": "a5-daily-planners",
    "cid": 291,
-   "status": "open",
+   "status": "live",
    "want": 45,
    "min_price": 10,
    "per_brand": 3,
@@ -3679,12 +3679,15 @@
     "2027 daily planner A5 hardcover one page per day hourly",
     "A5 2027 day per page diary planner"
    ],
-   "note": "Queued Dec. 19 by the managing session (owner: find what sells). Read of Dec. 5 to 18: 16 products took 15 clicks, 60 per 100 a week, second among planner sizes. Supply scan of Dec. 19 (one query, four pages): 17 pass, 7 brands, 20 of 40 already in the shop. Grow family, so 15 passes or more queue it (Routine 2, Pace). Scout the pick with every query before any mkcat or import; under 15 real products: drop. Title rule of 'What ChatGPT lands on': year first, format, two or three requirements. Top-up of an existing category: no mkcat, no move. Stop at 45 live in the category.",
-   "added": "2026-12-19"
+   "note": "Queued Dec. 19 by the managing session (owner: find what sells). Read of Dec. 5 to 18: 16 products took 15 clicks, 60 per 100 a week, second among planner sizes. Supply scan of Dec. 19 (one query, four pages): 17 pass, 7 brands, 20 of 40 already in the shop. Grow family, so 15 passes or more queue it (Routine 2, Pace). Scout the pick with every query before any mkcat or import; under 15 real products: drop. Title rule of 'What ChatGPT lands on': year first, format, two or three requirements. Top-up of an existing category: no mkcat, no move. Stop at 45 live in the category. | Dec. 19 (13:07 run): scout with three queries kept 11 real page-a-day books, with four more queries 18, so it was opened; the pick with seven queries kept 31, 11 taken out by hand (7 refill sets, 3 weekly planners, 2 color copies; one BEZEND added back from the scout), 20 imported, 19 written and live, 1 rejected by the writer (14876, color copy of 14886). Top-up: no mkcat, no move; 35 live.",
+   "added": "2026-12-19",
+   "live": "2026-12-19",
+   "new_products": 19,
+   "products": 35
   },
   {
    "cat": "a5-hourly-planners",
-   "status": "open",
+   "status": "dropped: Dec. 19 scout pick (13:07 run, seven queries over two scouts, six pages, about 300 listings, no category created, nothing imported): 9 new A5 planners with printed hours after color copies, an insert set and a 5 x 8 book were taken out (176 results already in the shop), and 4 live titles in hourly-planners name A5; 13, under the floor of 15 before any writer. About 30 live titles in other categories name A5 and hours (undated-hourly-planners 7, leather-cover 4, half-hour 3, one-page-per-day 3); viable only as a move-only split if the review wants one",
    "want": 40,
    "min_price": 10,
    "per_brand": 3,
@@ -3703,7 +3706,7 @@
   },
   {
    "cat": "b6-planners",
-   "status": "open",
+   "status": "dropped: Dec. 19 scout pick (13:07 run, three queries, six pages, 134 listings, no category created, nothing imported): 12 kept, 10 of them B6 planners after two five-year journals were taken out (three Leuchtturm1917 B6+, the rest Japanese imports at $27 to $40 with low sales rank); 44 already in the shop, 14 without stock or price. Under 15 before any writer",
    "want": 30,
    "min_price": 10,
    "per_brand": 5,
@@ -3721,7 +3724,7 @@
   },
   {
    "cat": "a6-planners",
-   "status": "open",
+   "status": "dropped: Dec. 19 scout pick (13:07 run, three queries, six pages, 121 listings, no category created, nothing imported): 14 kept, about 10 different A6 planners after a refill, a five-year book and Hobonichi language and week-start copies were taken out (the same reading as the 05:07 scout); 40 already in the shop and pocket-planners is at its cap of 60. Under 15 before any writer",
    "want": 30,
    "min_price": 10,
    "per_brand": 6,
@@ -3794,6 +3797,27 @@
    "products": 22,
    "new_products": 21,
    "fallback": "a5-weekly-planners"
+  },
+  {
+   "cat": "planners-with-stickers",
+   "cid": 308,
+   "want": 35,
+   "min_price": 10,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "2027 planners whose listing states that planner stickers come with the book; the title names the stickers (the count when the listing gives one), the layout and the page size",
+   "must": "(?s)(?=.*2027)(?=.*sticker)(?=.*planner)",
+   "queries": [
+    "2027 planner with stickers weekly monthly",
+    "2027 planner sticker sheets included hardcover spiral",
+    "2027 daily planner with stickers and tabs"
+   ],
+   "status": "live",
+   "live": "2026-12-19",
+   "products": 40,
+   "new_products": 18,
+   "added": "2026-12-19",
+   "note": "Queued and opened Dec. 19 (13:07 run) as a top-up of category 308 (22 live, 17 clicks in 7 days: 77 per 100, the best planner category in daily.md). Supply scan of Dec. 19 (one query, four pages): 15 pass, 7 brands; scout pick with three queries kept 21, every listing states stickers. One taken out by hand (a title with a profanity abbreviation), 20 imported, 18 written and live, 2 rejected by the writer as cover copies (14896 of 14897, 14902 of 14909). No mkcat, no move; 40 live."
   }
  ],
  "push": "Christmas push Dec. 8 to 25, 2026: four cells a day (shop/ROUTINES.md)",
