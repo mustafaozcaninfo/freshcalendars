@@ -79,7 +79,7 @@ internalLinks:
     label: "When is Christmas Day 2026?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [panera-holiday-menu-2026-peppermint-pistachio-white-mocha-snowman-cup, restaurant-gift-card-deals-2026-bonus-cards-cheesecake-factory-panera-red-robin, christmas-eve-christmas-day-2026-store-hours]
+related: [panera-holiday-menu-2026-peppermint-pistachio-white-mocha-snowman-cup, panera-gift-card-deal-2026-10-bonus-card-per-50-through-december-31, christmas-eve-christmas-day-2026-store-hours]
 downloads:
   - group: "Panera Christmas 2026 Hours Checklist printables"
     title: "Panera Christmas 2026 Hours Checklist"

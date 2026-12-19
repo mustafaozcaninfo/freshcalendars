@@ -190,7 +190,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas-day/"
     label: "When is Christmas Day?"
-related: [christmas-eve-christmas-day-2026-store-hours, giant-martins-christmas-2026-free-ham-400-points-through-december-24, pharmacies-open-christmas-day-2026-cvs-walgreens-hours]
+related: [christmas-eve-christmas-day-2026-store-hours, pharmacies-open-christmas-day-2026-cvs-walgreens-hours, bristol-farms-christmas-2026-order-by-december-22-store-hours]
 downloads:
   - group: "Grocery Stores Open Christmas Day 2026 printables"
     title: "Grocery Stores Open Christmas Day 2026: Hours by Chain"
