@@ -85,7 +85,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [vancouver-canucks-schedule-december-2026-game-times-tv-printable, edmonton-oilers-schedule-january-2027-game-times-tv-printable]
+related: [vancouver-canucks-schedule-december-2026-game-times-tv-printable, edmonton-oilers-schedule-january-2027-game-times-tv-printable, seattle-kraken-schedule-january-2027-game-times-tv-printable]
 draft: false
 ---
 
