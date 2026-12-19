@@ -2274,6 +2274,36 @@ function termsOfUseBody(): string {
 `;
 }
 
+/**
+ * Ad units for the pages built outside the classic templates: the dated month and year pages, the
+ * date tools, the countdown pages and the two calendar libraries. They went live without one unit
+ * (owner, Dec. 19, 2026: every page carries ads). Same plan as the classic pages: a fixed-size
+ * header unit under the H1 and its lead (300x250 on phones up to 728x90 on wide screens, sized in
+ * CSS so the box never moves the page), one responsive unit before the second H2 and one at the
+ * end. Slots are the legacy Fresh Calendars ones of the matching page family.
+ */
+function hubAds(body: string, kind: "month" | "year" | "tool" | "countdown" | "library"): string {
+  const [top, mid] =
+    kind === "month" ? [ADS.monthTop, ADS.monthMid]
+    : kind === "year" ? [ADS.yearTop, ADS.yearMid]
+    : kind === "countdown" ? [ADS.blankTop, ADS.holiday]
+    : kind === "library" ? [ADS.homeTop, ADS.homeMid]
+    : [ADS.blankTop, ADS.blankMid];
+  const label = `FreshCalendars_${kind[0]!.toUpperCase()}${kind.slice(1)}Page`;
+  let out = body;
+  // A countdown page answers in the box under its H1 (the number of days): the unit goes under
+  // that box, never between the question and its answer.
+  const lead = /<\/h1>\s*(?:<div class="du-answer">[\s\S]*?<\/div>|<p[^>]*>[\s\S]*?<\/p>)?/.exec(out);
+  if (lead) out = out.slice(0, lead.index + lead[0].length) + adUnit(top, `${label}_Top`, "header") + out.slice(lead.index + lead[0].length);
+  if (kind !== "library") {
+    const h2 = [...out.matchAll(/<h2[\s>]/g)];
+    if (h2.length >= 2) out = out.slice(0, h2[1]!.index) + adUnit(mid, `${label}_Mid`, "banner") + out.slice(h2[1]!.index);
+  }
+  const end = out.lastIndexOf("</section>");
+  if (end >= 0) out = out.slice(0, end) + adUnit(ADS.inArticle, `${label}_Bottom`, "banner") + out.slice(end);
+  return out;
+}
+
 export function renderConceptHubs(home: SeoMeta, today: Date): { meta: SeoMeta; html: string; file: string }[] {
   const hubs: { id: string; path: string; title: string; description: string; body: string; crumbs?: { name: string; url: string }[]; holiday?: { slug: string; year: number }; canonicalPath?: string; sheet?: { year: number; month?: number }; ld?: Record<string, unknown>[] }[] = [
     { id: "calendar-library", path: "/calendars/", title: `Free Printable Calendars ${home.calendar.year} and ${home.calendar.year! + 1} to Download`, description: `Free printable calendars for ${home.calendar.year} and ${home.calendar.year! + 1}: monthly, yearly, blank and weekly designs. Pick a design, paper size and start day, then download PDF or PNG.`, body: calendarLibrary(today, false) + datedIndexNav(today) },
@@ -2296,7 +2326,9 @@ export function renderConceptHubs(home: SeoMeta, today: Date): { meta: SeoMeta; 
     meta.searchImages = p.sheet ? sheetSearchImages(p.sheet.year, p.sheet.month) : [];
     if (p.ld) meta.extraLd = p.ld;
     meta.ogImagePath = ogImagePath; meta.openGraph.images = [{ url: ogUrl, width: 1200, height: 630, alt: p.title }]; meta.twitter.image = ogUrl;
-    return { meta, html: layout(meta, tool && !dated ? `${p.body}<script>${TOOLS_JS}</script>` : p.body, { today }), file: p.path.slice(1) + "index.html" };
+    const kind = p.sheet ? (p.sheet.month ? "month" : "year") : p.path.startsWith("/days-until/") ? "countdown" : tool ? "tool" : "library";
+    const body = hubAds(p.body, kind);
+    return { meta, html: layout(meta, tool && !dated ? `${body}<script>${TOOLS_JS}</script>` : body, { today }), file: p.path.slice(1) + "index.html" };
   });
 }
 
