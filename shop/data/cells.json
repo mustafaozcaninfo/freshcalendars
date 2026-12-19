@@ -3743,7 +3743,7 @@
   {
    "cat": "chinese-calendars-2027",
    "cid": 287,
-   "status": "open",
+   "status": "live",
    "want": 45,
    "min_price": 8,
    "per_brand": 8,
@@ -3756,11 +3756,14 @@
     "2027 chinese daily tear off calendar"
    ],
    "note": "Queued Dec. 19 by the managing session (owner: the nearest kinds that can still turn). Second supply scan of Dec. 19 (32 candidates in paper calendars, boards and clocks, one query, four pages): 29 pass, 5 brands, 8 of 40 in the shop. The category is the best paper calendar cell: 15 products, 11 clicks in 14 days, 57 per 100 a week, 53% of its products clicked. Top-up of an existing category: no mkcat, no move; per_brand 8 because five brands hold the supply. Stop at 45 live. Scout the pick with every query before any mkcat or import; under 15 real products: drop.",
-   "added": "2026-12-19"
+   "added": "2026-12-19",
+   "products": 33,
+   "new_products": 18,
+   "live": "2026-12-19"
   },
   {
    "cat": "dry-erase-calendars-24-x-18",
-   "status": "open",
+   "status": "live",
    "test": "wave-8",
    "want": 40,
    "min_price": 15,
@@ -3775,11 +3778,23 @@
     "18 x 24 dry erase calendar whiteboard"
    ],
    "note": "Queued Dec. 19 by the managing session (owner: the nearest kinds that can still turn). Second supply scan of Dec. 19 (32 candidates in paper calendars, boards and clocks, one query, four pages): 31 pass, 18 brands, 3 of 39 in the shop. Sibling of dry-erase-wall-calendars-48-inch-and-larger (38.9 per 100 a week) and glass-dry-erase-calendars (31.8); the parent dry-erase-calendars holds 64. Test cell, wave-8 (ROUTINES.md, Tests): read seven days after it goes live. Scout the pick with every query before any mkcat or import; under 15 real products: drop.",
-   "added": "2026-12-19"
+   "added": "2026-12-19",
+   "cid": 408,
+   "products": 36,
+   "new_products": 29,
+   "moved": 7,
+   "live": "2026-12-19",
+   "new": {
+    "title": "24 x 18 Inch Dry Erase Calendars",
+    "parent_id": 50,
+    "subtitle": "Dry erase calendar boards 24 x 18 inches, compared by frame, magnetic surface, cork section and grid (month or week) from each listing.",
+    "meta_title": "24 x 18 Inch Dry Erase Calendars for the Wall"
+   },
+   "must_title": "(24 ?(\\\"|in(ch(es)?)?\\.?|\\'\\')? ?x ?18|18 ?(\\\"|in(ch(es)?)?\\.?|\\'\\')? ?x ?24)"
   },
   {
    "cat": "dry-erase-calendars-36-x-24",
-   "status": "open",
+   "status": "live",
    "test": "wave-8",
    "want": 40,
    "min_price": 15,
@@ -3794,11 +3809,23 @@
     "24 x 36 dry erase calendar whiteboard"
    ],
    "note": "Queued Dec. 19 by the managing session (owner: the nearest kinds that can still turn). Second supply scan of Dec. 19 (32 candidates in paper calendars, boards and clocks, one query, four pages): 24 pass, 18 brands, 7 of 36 in the shop (23 on the first scan's query). Same siblings as the 24 x 18 cell. Test cell, wave-8 (ROUTINES.md, Tests): read seven days after it goes live. Scout the pick with every query before any mkcat or import; under 15 real products: drop.",
-   "added": "2026-12-19"
+   "added": "2026-12-19",
+   "cid": 409,
+   "products": 33,
+   "new_products": 20,
+   "moved": 13,
+   "live": "2026-12-19",
+   "new": {
+    "title": "36 x 24 Inch Dry Erase Calendars",
+    "parent_id": 50,
+    "subtitle": "Dry erase calendar boards and sheets 36 x 24 inches, compared by surface, frame, months shown and mounting from each listing.",
+    "meta_title": "36 x 24 Inch Dry Erase Calendars for the Wall"
+   },
+   "must_title": "(36 ?(\\\"|in(ch(es)?)?\\.?|\\'\\')? ?x ?24|24 ?(\\\"|in(ch(es)?)?\\.?|\\'\\')? ?x ?36)"
   },
   {
    "cat": "chalkboard-calendars",
-   "status": "open",
+   "status": "live",
    "test": "wave-8",
    "want": 40,
    "min_price": 15,
@@ -3812,11 +3839,21 @@
     "chalkboard wall calendar decal monthly planner"
    ],
    "note": "Queued Dec. 19 by the managing session (owner: the nearest kinds that can still turn). Second supply scan of Dec. 19 (32 candidates in paper calendars, boards and clocks, one query, four pages): 31 pass, 15 brands, 1 of 38 in the shop. A kind the shop does not hold, next to the dry erase boards. Test cell, wave-8 (ROUTINES.md, Tests): read seven days after it goes live. Scout the pick with every query before any mkcat or import; under 15 real products: drop.",
-   "added": "2026-12-19"
+   "added": "2026-12-19",
+   "cid": 410,
+   "products": 23,
+   "new_products": 23,
+   "live": "2026-12-19",
+   "new": {
+    "title": "Chalkboard Calendars",
+    "parent_id": 18,
+    "subtitle": "Chalkboard wall calendars with a monthly or weekly grid, compared by size in inches, magnetic surface and frame from each listing.",
+    "meta_title": "Chalkboard Calendars for the Wall"
+   }
   },
   {
    "cat": "japanese-calendars-2027",
-   "status": "open",
+   "status": "live",
    "test": "wave-8",
    "want": 30,
    "min_price": 8,
@@ -3830,7 +3867,17 @@
     "2027 japanese desk calendar holidays"
    ],
    "note": "Queued Dec. 19 by the managing session (owner: the nearest kinds that can still turn). Second supply scan of Dec. 19 (32 candidates in paper calendars, boards and clocks, one query, four pages): 17 pass, 10 brands, 10 of 38 in the shop. Under the 24 of a test cell, queued on the owner's order as the sibling of chinese-calendars-2027 (57 per 100 a week); the scout decides. Test cell, wave-8 (ROUTINES.md, Tests): read seven days after it goes live. Scout the pick with every query before any mkcat or import; under 15 real products: drop.",
-   "added": "2026-12-19"
+   "added": "2026-12-19",
+   "cid": 411,
+   "products": 19,
+   "new_products": 19,
+   "live": "2026-12-19",
+   "new": {
+    "title": "2027 Japanese Calendars",
+    "parent_id": 18,
+    "subtitle": "2027 calendars made in or about Japan, compared by size in inches, format and the art or holidays each listing names.",
+    "meta_title": "2027 Japanese Calendars"
+   }
   },
   {
    "cat": "wall-clocks-20-inch",

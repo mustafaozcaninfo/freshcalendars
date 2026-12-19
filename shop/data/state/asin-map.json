@@ -2293,19 +2293,19 @@
 },
 "10369": {
 "asin": "B0GPYDT974",
-"cat": "dry-erase-calendars",
+"cat": "dry-erase-calendars-36-x-24",
 "other": false,
 "slug": "swiftglimpse-2027-wet-and-dry-erase-calendar-24-x-36-in-burgundy"
 },
 "10370": {
 "asin": "B0GNTWXS91",
-"cat": "dry-erase-calendars",
+"cat": "dry-erase-calendars-36-x-24",
 "other": false,
 "slug": "swiftglimpse-2027-wet-and-dry-erase-calendar-24-x-36-in-navy"
 },
 "10371": {
 "asin": "B0BJPWPFNG",
-"cat": "dry-erase-calendars",
+"cat": "dry-erase-calendars-36-x-24",
 "other": false,
 "slug": "dly-oasis-2027-erasable-calendar-24-x-36-in-starry-sky-blue"
 },
@@ -2317,7 +2317,7 @@
 },
 "10373": {
 "asin": "B004E3NL1Y",
-"cat": "dry-erase-calendars",
+"cat": "dry-erase-calendars-36-x-24",
 "other": false,
 "slug": "at-a-glance-2027-dry-erase-wall-calendar-36-x-24-in-reversible"
 },
@@ -2461,7 +2461,7 @@
 },
 "10397": {
 "asin": "B0CFY1Y7RJ",
-"cat": "dry-erase-calendars",
+"cat": "dry-erase-calendars-36-x-24",
 "other": false,
 "slug": "dly-oasis-2027-wet-and-dry-erase-calendar-24-x-36-in-folded"
 },
@@ -23017,13 +23017,13 @@
 },
 "14408": {
 "asin": "B0F7XTH95V",
-"cat": "dry-erase-calendars",
+"cat": "dry-erase-calendars-24-x-18",
 "other": false,
 "slug": "weekly-planner-whiteboard-24-x-18-in-magnetic-cork-strip"
 },
 "14409": {
 "asin": "B0D3DZ6JWW",
-"cat": "dry-erase-calendars",
+"cat": "dry-erase-calendars-36-x-24",
 "other": false,
 "slug": "monday-friday-week-whiteboard-36-x-24-in-magnetic-aluminum"
 },
@@ -23035,13 +23035,13 @@
 },
 "14410": {
 "asin": "B0GV3CSW7X",
-"cat": "dry-erase-calendars",
+"cat": "dry-erase-calendars-24-x-18",
 "other": false,
 "slug": "arcobis-monthly-and-weekly-wall-whiteboard-24-x-18-in-gold-frame"
 },
 "14412": {
 "asin": "B0DHXMSL5M",
-"cat": "dry-erase-calendars",
+"cat": "dry-erase-calendars-36-x-24",
 "other": false,
 "slug": "onavia-weekly-calendar-whiteboard-36-x-24-in-hourly-magnetic"
 },
@@ -23065,25 +23065,25 @@
 },
 "14416": {
 "asin": "B0GGRBNF1N",
-"cat": "dry-erase-calendars",
+"cat": "dry-erase-calendars-36-x-24",
 "other": false,
 "slug": "kodapage-weekly-and-monthly-dry-erase-wall-calendar-36-x-24-in"
 },
 "14417": {
 "asin": "B0F82LGSZS",
-"cat": "dry-erase-calendars",
+"cat": "dry-erase-calendars-24-x-18",
 "other": false,
 "slug": "walglass-weekly-planner-whiteboard-24-x-18-in-magnetic-aluminum"
 },
 "14418": {
 "asin": "B0DZ6T1KJ7",
-"cat": "dry-erase-calendars",
+"cat": "dry-erase-calendars-24-x-18",
 "other": false,
 "slug": "lincia-weekly-planner-whiteboard-24-x-18-in-magnetic-double-sided"
 },
 "14419": {
 "asin": "B0FRFMDRFP",
-"cat": "dry-erase-calendars",
+"cat": "dry-erase-calendars-24-x-18",
 "other": false,
 "slug": "weekly-whiteboard-with-corkboard-24-x-18-in-magnetic-silver"
 },
@@ -23899,7 +23899,7 @@
 },
 "1455": {
 "asin": "B0DQ9KDL96",
-"cat": "dry-erase-calendars",
+"cat": "dry-erase-calendars-36-x-24",
 "other": false,
 "slug": "ondisplay-personalized-acrylic-family-calendar-planner"
 },
@@ -26063,11 +26063,71 @@
 "other": false,
 "slug": "2027-happy-planner-classic-sticker-sheet-8-25-x-9-75-in-twin-loop"
 },
+"14916": {
+"asin": "B0GWR9BFLB",
+"cat": "chinese-calendars-2027",
+"other": false,
+"slug": "2027-chinese-daily-calendar-compact-32k-s-3-8-x-5-5-in-tung-shing"
+},
+"14917": {
+"asin": "B0FB6V1DW1",
+"cat": "chinese-calendars-2027",
+"other": false,
+"slug": "2027-chinese-zodiac-tear-off-wall-calendar-16k-daily-pages"
+},
+"14919": {
+"asin": "B0DDHQJJS1",
+"cat": "chinese-calendars-2027",
+"other": false,
+"slug": "2027-chinese-daily-tear-off-wall-calendar-16k-s-365-pages"
+},
 "1492": {
 "asin": "B0HCSWJ15W",
 "cat": "planner-inserts-and-refills",
 "other": false,
 "slug": "2027-weekly-monthly-planner-refills-a5-6-hole"
+},
+"14920": {
+"asin": "B0CLC89B25",
+"cat": "chinese-calendars-2027",
+"other": false,
+"slug": "2027-chinese-wall-calendar-red-hanging-string-26-77-x-14-57-in"
+},
+"14921": {
+"asin": "B09F8P8JD7",
+"cat": "chinese-calendars-2027",
+"other": false,
+"slug": "2027-chinese-daily-calendar-16k-365-pages-10-x-6-9-in-lunar-dates"
+},
+"14922": {
+"asin": "B0HDTWRDSN",
+"cat": "chinese-calendars-2027",
+"other": false,
+"slug": "2027-chinese-new-year-wall-calendar-monthly-26-8-x-14-6-in"
+},
+"14923": {
+"asin": "B0H6QW7B3C",
+"cat": "chinese-calendars-2027",
+"other": false,
+"slug": "2027-chinese-monthly-wall-calendar-red-lanyard-26-8-x-14-5-in"
+},
+"14924": {
+"asin": "B0H87WV2QK",
+"cat": "chinese-calendars-2027",
+"other": false,
+"slug": "2027-chinese-desk-calendar-monthly-spiral-bound-standing-fu-design"
+},
+"14927": {
+"asin": "B0HKCNF2HW",
+"cat": "chinese-calendars-2027",
+"other": false,
+"slug": "2027-chinese-scroll-wall-calendar-goat-year-30-x-12-5-in"
+},
+"14929": {
+"asin": "B0HL83HQ8N",
+"cat": "chinese-calendars-2027",
+"other": false,
+"slug": "2027-chinese-daily-tear-off-calendar-18k-s-365-pages-5-4-x-7-7-in"
 },
 "1493": {
 "asin": "B0HG4S58LT",
@@ -26075,11 +26135,605 @@
 "other": false,
 "slug": "may-paper-co-2027-a5-weekly-planner-refill-filofax-a5"
 },
+"14930": {
+"asin": "B0DBK4MQ1G",
+"cat": "chinese-calendars-2027",
+"other": false,
+"slug": "2027-chinese-monthly-wall-calendar-goat-year-26-77-x-14-57-in"
+},
+"14931": {
+"asin": "B09F8W5MX6",
+"cat": "chinese-calendars-2027",
+"other": false,
+"slug": "2027-chinese-daily-calendar-32k-365-pages-lunar-and-solar-dates"
+},
+"14932": {
+"asin": "B0FQNWMMJG",
+"cat": "chinese-calendars-2027",
+"other": false,
+"slug": "2027-chinese-monthly-wall-calendar-year-of-the-goat-loose-leaf"
+},
+"14933": {
+"asin": "B0H4WN59H8",
+"cat": "chinese-calendars-2027",
+"other": false,
+"slug": "2027-chinese-lunar-wall-calendar-12-months-26-8-x-14-5-in-gold-foil"
+},
+"14935": {
+"asin": "B0HKRWV58H",
+"cat": "chinese-calendars-2027",
+"other": false,
+"slug": "2027-chinese-goat-wall-calendar-tear-off-months-16-5-x-29-9-in"
+},
+"14936": {
+"asin": "B0H16T49LJ",
+"cat": "chinese-calendars-2027",
+"other": false,
+"slug": "2027-chinese-scroll-wall-calendar-12-months-76-20-x-31-80-cm"
+},
+"14937": {
+"asin": "B0HJZ3YRXL",
+"cat": "chinese-calendars-2027",
+"other": false,
+"slug": "2027-chinese-wall-calendar-gold-foil-fu-double-wire-11-x-17-in"
+},
+"14938": {
+"asin": "B0HJ94SPX1",
+"cat": "chinese-calendars-2027",
+"other": false,
+"slug": "2027-chinese-daily-tear-off-calendar-18k-7-68-x-5-43-in-solar-terms"
+},
+"14939": {
+"asin": "B0G5XFFCK8",
+"cat": "dry-erase-calendars-24-x-18",
+"other": false,
+"slug": "dry-erase-calendar-whiteboard-24-x-18-in-7-color-design"
+},
+"14940": {
+"asin": "B0DLN3Z8PD",
+"cat": "dry-erase-calendars-24-x-18",
+"other": false,
+"slug": "wood-framed-dry-erase-calendar-24-x-18-in-magnetic-vintage-white"
+},
+"14941": {
+"asin": "B0H63CC7YG",
+"cat": "dry-erase-calendars-24-x-18",
+"other": false,
+"slug": "2027-self-adhesive-dry-erase-yearly-wall-calendar-24-x-18-in"
+},
+"14942": {
+"asin": "B0CHY7D1BM",
+"cat": "dry-erase-calendars-24-x-18",
+"other": false,
+"slug": "comix-calendar-whiteboard-and-corkboard-combo-24-x-18-in"
+},
+"14943": {
+"asin": "B0D1FLG8GP",
+"cat": "dry-erase-calendars-24-x-18",
+"other": false,
+"slug": "monthly-calendar-whiteboard-24-x-18-in-dry-erase-black-frame"
+},
+"14944": {
+"asin": "B0CFW33QYF",
+"cat": "dry-erase-calendars-24-x-18",
+"other": false,
+"slug": "monthly-calendar-cork-board-and-dry-erase-board-24-x-18-in"
+},
+"14945": {
+"asin": "B09CPHZ2QX",
+"cat": "dry-erase-calendars-24-x-18",
+"other": false,
+"slug": "dry-erase-monthly-calendar-whiteboard-24-x-18-in-aluminum-frame"
+},
+"14946": {
+"asin": "B0H7RWMWPV",
+"cat": "dry-erase-calendars-24-x-18",
+"other": false,
+"slug": "dry-erase-calendar-with-cork-board-24-x-18-in-black-wooden-frame"
+},
+"14947": {
+"asin": "B0DD3C88NX",
+"cat": "dry-erase-calendars-24-x-18",
+"other": false,
+"slug": "magnetic-monthly-calendar-whiteboard-24-x-18-in-wooden-frame-comix"
+},
+"14950": {
+"asin": "B0GHX8J6TM",
+"cat": "dry-erase-calendars-24-x-18",
+"other": false,
+"slug": "dry-erase-monthly-wall-calendar-24-x-18-in-plastic-frame"
+},
+"14951": {
+"asin": "B0FM3V43GQ",
+"cat": "dry-erase-calendars-24-x-18",
+"other": false,
+"slug": "monthly-dry-erase-calendar-24-x-18-in-white-wood-style-frame"
+},
+"14952": {
+"asin": "B0DSSN5W15",
+"cat": "dry-erase-calendars-24-x-18",
+"other": false,
+"slug": "double-sided-dry-erase-calendar-and-cork-board-24-x-18-in"
+},
+"14953": {
+"asin": "B0FH61FNW4",
+"cat": "dry-erase-calendars-24-x-18",
+"other": false,
+"slug": "monthly-calendar-whiteboard-and-cork-board-24-x-18-in-double-sided"
+},
+"14954": {
+"asin": "B005VERQCK",
+"cat": "dry-erase-calendars-24-x-18",
+"other": false,
+"slug": "self-adhesive-dry-erase-monthly-planning-surface-24-x-18-in"
+},
+"14955": {
+"asin": "B0BZP754M3",
+"cat": "dry-erase-calendars-24-x-18",
+"other": false,
+"slug": "monthly-calendar-whiteboard-24-x-18-in-cork-strip-magnetic"
+},
+"14956": {
+"asin": "B0DZ6TNS6P",
+"cat": "dry-erase-calendars-24-x-18",
+"other": false,
+"slug": "weekly-dry-erase-planner-whiteboard-24-x-18-in-double-sided"
+},
+"14957": {
+"asin": "B0FHHZM1Q7",
+"cat": "dry-erase-calendars-24-x-18",
+"other": false,
+"slug": "monthly-dry-erase-calendar-24-x-18-in-corkboard-back-silver"
+},
+"14959": {
+"asin": "B0GV313L6Z",
+"cat": "dry-erase-calendars-24-x-18",
+"other": false,
+"slug": "monthly-weekly-calendar-whiteboard-24-x-18-in-magnetic-black"
+},
+"14960": {
+"asin": "B0DB5FS7HZ",
+"cat": "dry-erase-calendars-24-x-18",
+"other": false,
+"slug": "dry-erase-calendar-whiteboard-24-x-18-in-gold-aluminum-frame"
+},
+"14961": {
+"asin": "B0FFM6YKMS",
+"cat": "dry-erase-calendars-24-x-18",
+"other": false,
+"slug": "dry-erase-calendar-with-cork-board-24-x-18-in-magnetic-silver-frame"
+},
+"14962": {
+"asin": "B0D2MRRW8C",
+"cat": "dry-erase-calendars-24-x-18",
+"other": false,
+"slug": "magnetic-dry-erase-wall-calendar-24-x-18-in-double-sided-black"
+},
+"14963": {
+"asin": "B07GXG59YS",
+"cat": "dry-erase-calendars-24-x-18",
+"other": false,
+"slug": "dry-erase-calendar-with-cork-24-x-18-in-magnetic-3-in-1-wall-board"
+},
+"14965": {
+"asin": "B0FSCQ3VF6",
+"cat": "dry-erase-calendars-24-x-18",
+"other": false,
+"slug": "double-sided-dry-erase-calendar-whiteboard-24-x-18-in-aluminum-frame"
+},
+"14966": {
+"asin": "B0CW31J6G2",
+"cat": "dry-erase-calendars-24-x-18",
+"other": false,
+"slug": "dry-erase-calendar-whiteboard-with-corkboard-24-x-18-in-black-frame"
+},
+"14967": {
+"asin": "B0DLNMYR21",
+"cat": "dry-erase-calendars-24-x-18",
+"other": false,
+"slug": "dry-erase-calendar-whiteboard-24-x-18-in-double-sided-black-frame"
+},
+"14968": {
+"asin": "B0G3STK3PS",
+"cat": "dry-erase-calendars-24-x-18",
+"other": false,
+"slug": "monthly-calendar-whiteboard-24-x-18-in-wooden-frame-magnetic-white"
+},
+"14969": {
+"asin": "B0DBVGX74X",
+"cat": "dry-erase-calendars-24-x-18",
+"other": false,
+"slug": "monthly-calendar-whiteboard-and-cork-board-combo-24-x-18-in"
+},
+"14971": {
+"asin": "B0GWRMK88Y",
+"cat": "dry-erase-calendars-24-x-18",
+"other": false,
+"slug": "magnetic-dry-erase-calendar-and-cork-board-24-x-18-in"
+},
+"14972": {
+"asin": "B0C6THLQLD",
+"cat": "dry-erase-calendars-24-x-18",
+"other": false,
+"slug": "magnetic-dry-erase-calendar-24-x-18-in-cork-strip-aluminum"
+},
+"14976": {
+"asin": "B0C37DNV9P",
+"cat": "dry-erase-calendars-36-x-24",
+"other": false,
+"slug": "dry-erase-calendar-36-x-24-inches-magnetic-undated-aluminum"
+},
+"14977": {
+"asin": "B0DJ47Z7N7",
+"cat": "dry-erase-calendars-36-x-24",
+"other": false,
+"slug": "dry-erase-wall-calendar-24x36-in-undated-monthly-rolled"
+},
+"14978": {
+"asin": "B01MY84RCG",
+"cat": "dry-erase-calendars-36-x-24",
+"other": false,
+"slug": "dry-erase-annual-wall-calendar-24x36-in-blank-laminated-12-months"
+},
+"14979": {
+"asin": "B0DRXYDJJ2",
+"cat": "dry-erase-calendars-36-x-24",
+"other": false,
+"slug": "dry-erase-monthly-wall-calendar-36x24-inch-undated-portrait-rolled"
+},
+"14980": {
+"asin": "B0983DSFR5",
+"cat": "dry-erase-calendars-36-x-24",
+"other": false,
+"slug": "glass-dry-erase-calendar-board-36x24-in-magnetic-frameless-3-x-2-ft"
+},
+"14981": {
+"asin": "B07K67RL18",
+"cat": "dry-erase-calendars-36-x-24",
+"other": false,
+"slug": "dry-erase-calendar-24-x-36-monthly-cork-strip-silver-frame"
+},
+"14982": {
+"asin": "B0HKCMMZPP",
+"cat": "dry-erase-calendars-36-x-24",
+"other": false,
+"slug": "undated-dry-erase-wall-calendar-24-x-36-3-month-vertical-rolled"
+},
+"14983": {
+"asin": "B0DF24R7RR",
+"cat": "dry-erase-calendars-36-x-24",
+"other": false,
+"slug": "dry-erase-calendar-36-x-24-double-sided-cork-combo-black-frame"
+},
+"14984": {
+"asin": "B0CGLP5LQD",
+"cat": "dry-erase-calendars-36-x-24",
+"other": false,
+"slug": "dry-erase-calendar-whiteboard-36-x-24-inches-magnetic-aluminum-frame"
+},
+"14985": {
+"asin": "B0FDQFD2MZ",
+"cat": "dry-erase-calendars-36-x-24",
+"other": false,
+"slug": "glass-dry-erase-calendar-36-x-24-3-month-frameless-marker-tray"
+},
+"14986": {
+"asin": "B0HFLVBSL5",
+"cat": "dry-erase-calendars-36-x-24",
+"other": false,
+"slug": "dry-erase-calendar-24-x-36-magnetic-silver-frame-3-markers"
+},
+"14987": {
+"asin": "B0FHVHPBB1",
+"cat": "dry-erase-calendars-36-x-24",
+"other": false,
+"slug": "dry-erase-calendar-36-x24-cork-board-combo-wood-frame-magnetic"
+},
+"14988": {
+"asin": "B09C35CMVH",
+"cat": "dry-erase-calendars-36-x-24",
+"other": false,
+"slug": "magnetic-calendar-whiteboard-36-x-24-monthly-aluminium-frame"
+},
+"14989": {
+"asin": "B0DDXKRTC5",
+"cat": "dry-erase-calendars-36-x-24",
+"other": false,
+"slug": "dry-erase-calendar-36-x-24-4-month-double-sided-magnetic"
+},
+"14990": {
+"asin": "B07RFJDLLT",
+"cat": "dry-erase-calendars-36-x-24",
+"other": false,
+"slug": "dry-erase-wall-calendar-24-x36-undated-monthly-rolled-non-magnetic"
+},
+"14991": {
+"asin": "B0H2HPPCK2",
+"cat": "dry-erase-calendars-36-x-24",
+"other": false,
+"slug": "2027-wet-and-dry-erase-wall-calendar-24-x-36-in-folded-2-pack"
+},
+"14992": {
+"asin": "B0HCP27QM4",
+"cat": "chalkboard-calendars",
+"other": false,
+"slug": "chalkboard-calendar-with-cork-board-24-x-18-in-magnetic-wood-frame"
+},
+"14993": {
+"asin": "B0H8C42QT5",
+"cat": "chalkboard-calendars",
+"other": false,
+"slug": "chalkboard-calendar-36-x-24-in-double-sided-magnetic-pine-frame"
+},
+"14994": {
+"asin": "B0DD34GZQ5",
+"cat": "dry-erase-calendars-36-x-24",
+"other": false,
+"slug": "dry-erase-calendar-36-x-24-monthly-cork-combo-black-wood-frame"
+},
+"14995": {
+"asin": "B0HF7SZLMJ",
+"cat": "dry-erase-calendars-36-x-24",
+"other": false,
+"slug": "2027-dry-erase-wall-calendar-24-x-36-reversible-folded-4-markers"
+},
+"14996": {
+"asin": "B0731FPBDY",
+"cat": "chalkboard-calendars",
+"other": false,
+"slug": "chalkboard-calendar-23-x-29-in-framed-monthly-magnetic-white"
+},
+"14998": {
+"asin": "B0CHCQKRQ4",
+"cat": "dry-erase-calendars-36-x-24",
+"other": false,
+"slug": "glass-dry-erase-calendar-24x36-in-undated-12-months-magnetic"
+},
+"14999": {
+"asin": "B0FH2S49HN",
+"cat": "chalkboard-calendars",
+"other": false,
+"slug": "chalkboard-calendar-24-x-16-in-double-sided-magnetic-wooden-frame"
+},
 "150": {
 "asin": "B087C2G14T",
 "cat": "softcover-bullet-journals",
 "other": false,
 "slug": "yrl-softcover-bullet-notebook-journal-a5-medium"
+},
+"15002": {
+"asin": "B0FY66432K",
+"cat": "chalkboard-calendars",
+"other": false,
+"slug": "chalkboard-calendar-20-x-28-in-magnetic-rustic-brown-frame"
+},
+"15003": {
+"asin": "B089SBZ9VT",
+"cat": "chalkboard-calendars",
+"other": false,
+"slug": "chalkboard-calendar-18-x-24-in-magnetic-white-frame-cork"
+},
+"15005": {
+"asin": "B0GNVZV9DK",
+"cat": "dry-erase-calendars-36-x-24",
+"other": false,
+"slug": "2027-wet-and-dry-erase-wall-calendar-24-x-36-rolled-navy"
+},
+"15006": {
+"asin": "B0G48CLRV4",
+"cat": "chalkboard-calendars",
+"other": false,
+"slug": "chalkboard-calendar-24-x-18-in-monthly-magnetic-wood-grain-frame"
+},
+"15007": {
+"asin": "B0GQHS16VW",
+"cat": "chalkboard-calendars",
+"other": false,
+"slug": "chalkboard-calendar-24-x-18-in-magnetic-6-row-grid-wood-frame"
+},
+"15008": {
+"asin": "B0BXKFM9QQ",
+"cat": "chalkboard-calendars",
+"other": false,
+"slug": "chalkboard-calendar-17-7-x-23-6-in-magnetic-black-wood-frame"
+},
+"15009": {
+"asin": "B0DRCQJ3S3",
+"cat": "chalkboard-calendars",
+"other": false,
+"slug": "chalkboard-calendar-36-x-24-in-magnetic-rustic-brown-8-magnets"
+},
+"15010": {
+"asin": "B0FY268QVH",
+"cat": "chalkboard-calendars",
+"other": false,
+"slug": "dollar-boss-chalkboard-calendar-cork-combo-36-x-24-in-rustic-brown"
+},
+"15011": {
+"asin": "B0GZVJSPMJ",
+"cat": "chalkboard-calendars",
+"other": false,
+"slug": "chalkboard-calendar-36-x-24-in-magnetic-undated-monthly-pine-frame"
+},
+"15012": {
+"asin": "B09YS73P98",
+"cat": "chalkboard-calendars",
+"other": false,
+"slug": "magnetic-chalkboard-calendar-16-x-20-in-monthly-rustic-wood-frame"
+},
+"15013": {
+"asin": "B0BYCRMYK1",
+"cat": "chalkboard-calendars",
+"other": false,
+"slug": "chalkboard-calendar-bulletin-combo-13-x-17-in-magnetic-black-frame"
+},
+"15014": {
+"asin": "B07DXTD358",
+"cat": "chalkboard-calendars",
+"other": false,
+"slug": "chalkboard-calendar-cork-combo-36-x-24-in-magnetic-rustic-brown"
+},
+"15015": {
+"asin": "B0G2BY9DS4",
+"cat": "chalkboard-calendars",
+"other": false,
+"slug": "chalkboard-calendar-17x13-in-magnetic-monthly-natural-wood-frame"
+},
+"15016": {
+"asin": "B0FWRF9VV1",
+"cat": "chalkboard-calendars",
+"other": false,
+"slug": "chalkboard-calendar-24-x-18-in-magnetic-cork-strip-pine-frame"
+},
+"15017": {
+"asin": "B094DTQLBL",
+"cat": "chalkboard-calendars",
+"other": false,
+"slug": "chalkboard-calendar-20-x30-magnetic-gold-frame-monthly"
+},
+"15019": {
+"asin": "B0GRBFLFMR",
+"cat": "chalkboard-calendars",
+"other": false,
+"slug": "chalkboard-calendar-13-x-17-in-4-in-1-monthly-and-weekly-cork-board"
+},
+"15020": {
+"asin": "B0H6PZ7H7L",
+"cat": "chalkboard-calendars",
+"other": false,
+"slug": "chalkboard-calendar-16-x12-magnetic-double-sided-wood-frame"
+},
+"15021": {
+"asin": "B0BZNSK6ZP",
+"cat": "chalkboard-calendars",
+"other": false,
+"slug": "chalkboard-calendar-13-x-17-in-monthly-magnetic-pine-frame"
+},
+"15022": {
+"asin": "B0FLY9B3ZN",
+"cat": "chalkboard-calendars",
+"other": false,
+"slug": "chalkboard-calendar-13-x-17-in-weekly-magnetic-pine-frame"
+},
+"15023": {
+"asin": "B087KYTGGN",
+"cat": "chalkboard-calendars",
+"other": false,
+"slug": "chalkboard-calendar-20-x-30-in-magnetic-weekly-and-monthly-black"
+},
+"15024": {
+"asin": "1806941066",
+"cat": "japanese-calendars-2027",
+"other": false,
+"slug": "2027-japanese-art-wall-calendar-ohara-koson-12-x-12-in-flame-tree"
+},
+"15025": {
+"asin": "B0FHJSMPP7",
+"cat": "japanese-calendars-2027",
+"other": false,
+"slug": "2027-japan-wall-calendar-12-x-24-in-open-okamzik-nov-dec-2026-page"
+},
+"15026": {
+"asin": "B0H6FBJD15",
+"cat": "japanese-calendars-2027",
+"other": false,
+"slug": "2027-japanese-woodblock-calendar-hasui-2-month-23-9-x-16-7-in"
+},
+"15027": {
+"asin": "B0GVGNCD8J",
+"cat": "japanese-calendars-2027",
+"other": false,
+"slug": "2027-japan-wall-calendar-12-x-24-in-13-photos-marble-city-press"
+},
+"15028": {
+"asin": "180694104X",
+"cat": "japanese-calendars-2027",
+"other": false,
+"slug": "2027-japanese-art-wall-calendar-ogata-gekko-12-x-12-in-flame-tree"
+},
+"15029": {
+"asin": "B0HP5JQ934",
+"cat": "japanese-calendars-2027",
+"other": false,
+"slug": "2027-japanese-sumo-art-wall-calendar-11-8-x-15-6-in-reiwa-9"
+},
+"15030": {
+"asin": "B0GMTZ4JHG",
+"cat": "japanese-calendars-2027",
+"other": false,
+"slug": "2027-hokusai-japanese-art-wall-calendar-12-x-24-in-open-red-ember"
+},
+"15031": {
+"asin": "1529860040",
+"cat": "japanese-calendars-2027",
+"other": false,
+"slug": "2027-japanese-woodblocks-wall-calendar-12-x-12-in-carousel-calendars"
+},
+"15032": {
+"asin": "B0HHN8TWR4",
+"cat": "japanese-calendars-2027",
+"other": false,
+"slug": "2027-japan-wall-calendar-12x12-in-sunday-start-grupo-erik"
+},
+"15033": {
+"asin": "B0GMTGHWGD",
+"cat": "japanese-calendars-2027",
+"other": false,
+"slug": "2027-japan-wall-calendar-12-x-24-in-open-14-months-red-ember"
+},
+"15034": {
+"asin": "B0H6F3GHVT",
+"cat": "japanese-calendars-2027",
+"other": false,
+"slug": "2027-japanese-wall-calendar-kyoto-gardens-21-1-x-15-in-13-pages"
+},
+"15035": {
+"asin": "B09JGNZYDK",
+"cat": "japanese-calendars-2027",
+"other": false,
+"slug": "2027-japanese-woodblock-wall-calendar-12x18-in-paper-poster-foundry"
+},
+"15036": {
+"asin": "1549260863",
+"cat": "japanese-calendars-2027",
+"other": false,
+"slug": "2027-japan-wall-calendar-12-x-24-in-open-willow-creek-press"
+},
+"15037": {
+"asin": "1637713495",
+"cat": "japanese-calendars-2027",
+"other": false,
+"slug": "2027-japanese-prints-mini-wall-calendar-7-x-7-in-full-moon"
+},
+"15038": {
+"asin": "B0H2JYCHFG",
+"cat": "japanese-calendars-2027",
+"other": false,
+"slug": "2027-japanese-art-wall-calendar-12-x-12-in-3-languages-graphique"
+},
+"15040": {
+"asin": "B0GN4QYV3G",
+"cat": "japanese-calendars-2027",
+"other": false,
+"slug": "2027-japan-wall-calendar-12-x-24-in-open-pacific-waters-press"
+},
+"15041": {
+"asin": "B0GV91JX11",
+"cat": "japanese-calendars-2027",
+"other": false,
+"slug": "2027-japan-square-wall-calendar-12-x-12-in-16-months"
+},
+"15042": {
+"asin": "B0H6F6CGHK",
+"cat": "japanese-calendars-2027",
+"other": false,
+"slug": "2027-japanese-wall-calendar-rokuyo-notes-21-1-x-15-in-13-pages"
+},
+"15043": {
+"asin": "1806941627",
+"cat": "japanese-calendars-2027",
+"other": false,
+"slug": "2027-japanese-woodblocks-slim-wall-calendar-5-88-x-16-5-in"
 },
 "1506": {
 "asin": "B0B5QD9HLK",
@@ -34225,7 +34879,7 @@
 },
 "3627": {
 "asin": "B0GVGWXZ7N",
-"cat": "dry-erase-calendars",
+"cat": "dry-erase-calendars-36-x-24",
 "other": false,
 "slug": "at-a-glance-2027-erasable-wall-planner-36-x-24-horizontal"
 },
@@ -34495,7 +35149,7 @@
 },
 "368": {
 "asin": "B0CF4DSFXN",
-"cat": "dry-erase-calendars",
+"cat": "dry-erase-calendars-36-x-24",
 "other": false,
 "slug": "marribol-black-glass-monthly-dry-erase-calendar-24-x-36-in"
 },
@@ -36427,7 +37081,7 @@
 },
 "411": {
 "asin": "B0BKG8HFQP",
-"cat": "dry-erase-calendars",
+"cat": "dry-erase-calendars-36-x-24",
 "other": false,
 "slug": "white-board-calendar-36-x-24-in-aluminum-frame-magnetic"
 },
@@ -36475,7 +37129,7 @@
 },
 "412": {
 "asin": "B0BM3HPKD9",
-"cat": "dry-erase-calendars",
+"cat": "dry-erase-calendars-24-x-18",
 "other": false,
 "slug": "comix-magnetic-monthly-whiteboard-calendar-24-x-18-in"
 },
@@ -36505,7 +37159,7 @@
 },
 "413": {
 "asin": "B075DWZTWM",
-"cat": "dry-erase-calendars",
+"cat": "dry-erase-calendars-24-x-18",
 "other": false,
 "slug": "dry-erase-calendar-with-cork-board-24-x-18-in-magnetic"
 },
@@ -36547,7 +37201,7 @@
 },
 "414": {
 "asin": "B0DZH1J612",
-"cat": "dry-erase-calendars",
+"cat": "dry-erase-calendars-36-x-24",
 "other": false,
 "slug": "calenbo-4-month-magnetic-dry-erase-wall-calendar-36-x-24-in"
 },
