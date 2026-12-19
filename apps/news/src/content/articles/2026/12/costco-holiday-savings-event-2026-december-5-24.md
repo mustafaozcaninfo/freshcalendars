@@ -212,7 +212,7 @@ TV rows keep the makers' terms: ultra high definition (UHD) and light-emitting d
 | [KitchenAid 6 Quart Bowl-Lift Stand Mixer](https://www.costco.com/o/-/holiday-savings) | $299.99 after $100 off | 5 | Warehouse and online |  |
 | [Homedics 2-in-1 Portable Steam Sauna + Red Light Wands](https://www.costco.com/o/-/holiday-savings) | $199.99 after $100 off | 5 | Warehouse and online |  |
 | [Tresanti Aurora 47" Sit Stand Desk](https://www.costco.com/o/-/holiday-savings) | $179.99 after $100 off | 5 | Warehouse and online |  |
-| [Recon Gaming Office Chair](https://www.costco.com/o/-/holiday-savings) | $149.99 after $50 off | 5 | Warehouse and online |  |
+| [Recon Gaming Office Chair](https://www.costco.com/o/-/holiday-savings) | $129.99 after $70 off | 5 | Warehouse and online |  |
 | [Samsung 34" ViewFinity 120Hz Ultra-Wide Curved Monitor](https://www.costco.com/o/-/holiday-savings) | $199.99 after $50 off | 5 | Warehouse and online |  |
 | [Sharper Image Air Compression Boots Leg Recovery System](https://www.costco.com/o/-/holiday-savings) | $119.99 after $30 off | 5 | Warehouse and online |  |
 | [Sharper Image Power Percussion Duo Deep Tissue Massager](https://www.costco.com/o/-/holiday-savings) | $79.99 after $20 off | 5 | Warehouse and online |  |
