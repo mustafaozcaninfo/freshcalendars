@@ -92,7 +92,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "printable weekly calendar"
-related: [golden-state-warriors-schedule-december-2026-game-times-tv-christmas-printable, lakers-schedule-january-2027-game-times-tv-printable, san-antonio-spurs-schedule-january-2027-game-times-tv-printable]
+related: [golden-state-warriors-schedule-december-2026-game-times-tv-christmas-printable, lakers-schedule-january-2027-game-times-tv-printable, la-clippers-schedule-january-2027-game-times-tv-printable]
 draft: false
 ---
 
