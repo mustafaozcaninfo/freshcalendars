@@ -89,7 +89,7 @@ internalLinks:
     label: "When is Christmas Day?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [is-publix-open-thanksgiving-2026-christmas-eve-hours, is-aldi-open-thanksgiving-2026-christmas-eve-hours, is-food-lion-open-christmas-day-2026-christmas-eve-hours]
+related: [winn-dixie-holiday-deli-meal-2026-39-99-through-december-29, is-publix-open-thanksgiving-2026-christmas-eve-hours, is-food-lion-open-christmas-day-2026-christmas-eve-hours]
 downloads:
   - group: "Winn-Dixie Christmas Hours 2026 printables"
     title: "Winn-Dixie Christmas Hours 2026: What Was Reported for 2025"

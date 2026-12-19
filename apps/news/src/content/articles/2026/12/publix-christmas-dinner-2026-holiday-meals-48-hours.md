@@ -112,7 +112,7 @@ internalLinks:
     label: "When is Christmas?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [hy-vee-christmas-meals-2026-order-by-december-22, christmas-dinner-2026-planner-cooking-timeline-printable, safeway-christmas-dinner-2026-order-by-dates-holiday-meals]
+related: [winn-dixie-holiday-deli-meal-2026-39-99-through-december-29, christmas-dinner-2026-planner-cooking-timeline-printable, safeway-christmas-dinner-2026-order-by-dates-holiday-meals]
 downloads:
   - group: "Publix Christmas Dinner 2026 printables"
     title: "Publix Christmas Dinner 2026: Dinners and Order-By Days"
