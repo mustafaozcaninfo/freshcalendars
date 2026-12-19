@@ -124,5 +124,9 @@
  "15-inch-digital-calendars-under-150": {"say": "One price step up, see [15 inch digital calendars under $150 by storage and sync].", "from": ["15-inch-digital-calendars-under-100", "digital-calendars-under-150"]},
  "echo-show-21-alternatives-for-a-family-calendar": {"say": "If a smart display is on your list too, see [Echo Show 21 alternatives for a family calendar].", "from": ["21-inch-digital-calendars-no-subscription", "digital-calendars-with-alexa-or-voice-control"]},
  "one-page-per-day-planners": {"say": "For a full page for every date, see [2027 one page per day planners compared].", "from": ["best-daily-planners", "moleskine-daily-planner-alternatives"]},
- "appointment-books-15-minute-undated": {"say": "To start on any date, see [undated appointment books with 15-minute slots].", "from": ["appointment-books-15-minute-slots", "salon-appointment-books"]}
+ "appointment-books-15-minute-undated": {"say": "To start on any date, see [undated appointment books with 15-minute slots].", "from": ["appointment-books-15-minute-slots", "salon-appointment-books"]},
+ "21-inch-digital-calendars-under-250": {"say": "With a little more to spend, see [21 inch digital calendars under $250].", "from": ["21-inch-digital-calendars-under-200", "21-inch-digital-calendars-no-subscription"]},
+ "wall-mounted-15-inch-digital-calendars": {"say": "For what each listing puts in the box for hanging, see [15 inch digital calendars with a wall mount].", "from": ["15-inch-digital-calendars-no-subscription", "15-inch-digital-calendars-under-150"]},
+ "one-page-per-day-planners-under-20": {"say": "On a tighter budget, see [2027 one page per day planners under $20].", "from": ["one-page-per-day-planners", "daily-planners-under-20"]},
+ "leather-cover-appointment-books-15-minute": {"say": "For a leather-look cover, see [leather appointment books with 15-minute slots].", "from": ["appointment-books-15-minute-slots", "appointment-books-8-5-x-11"]}
 }

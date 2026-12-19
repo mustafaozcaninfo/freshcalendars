@@ -33,14 +33,15 @@
    "query": "21 inch digital calendar under 250",
    "lane": "pilot",
    "supply": 23,
-   "done": false
+   "done": "2026-12-19"
   },
   {
    "slug": "magnetic-digital-calendars-for-the-fridge",
    "type": "best",
    "query": "magnetic digital calendar for fridge",
    "lane": "pilot",
-   "done": false
+   "done": "thin",
+   "note": "3 makers in stock in the 15 and 21 inch categories on 2026-12-19 (JSUSOU, MSEEKER, HOOCEN)"
   },
   {
    "slug": "skylight-calendar-15-alternatives-under-150",
@@ -61,7 +62,8 @@
    "type": "best",
    "query": "4 column appointment book 2027",
    "lane": "pilot",
-   "done": false
+   "done": "thin",
+   "note": "4 in stock on 2026-12-19"
   },
   {
    "slug": "bezend-planner-alternatives",
@@ -76,7 +78,7 @@
    "query": "15 inch digital calendar wall mount",
    "lane": "pilot",
    "supply": 24,
-   "done": false
+   "done": "2026-12-19"
   },
   {
    "slug": "one-page-per-day-planners-under-20",
@@ -84,7 +86,7 @@
    "query": "one page per day planner under 20",
    "lane": "pilot",
    "supply": 14,
-   "done": false
+   "done": "2026-12-19"
   },
   {
    "slug": "at-a-glance-appointment-book-alternatives",
@@ -116,7 +118,7 @@
    "query": "leather appointment book 15 minute",
    "lane": "pilot",
    "supply": 17,
-   "done": false
+   "done": "2026-12-19"
   },
   {
    "slug": "at-a-glance-daily-planner-alternatives",
