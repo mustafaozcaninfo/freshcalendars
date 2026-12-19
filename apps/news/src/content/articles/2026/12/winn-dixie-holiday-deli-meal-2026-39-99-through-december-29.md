@@ -44,7 +44,7 @@ assets:
         - cells: { fact: "Side options listed", detail: "Six: two stuffings, green bean casserole, two mashed sides, gravy" }
           src: 1
           quote: "Side options include cornbread stuffing, homestyle stuffing, green bean casserole, mashed sweet potatoes, mashed potatoes and homestyle gravy."
-        - cells: { fact: "Sold through", detail: "Tue., Dec. 29, 2026" }
+        - cells: { fact: "Available through", detail: "Tue., Dec. 29, 2026" }
           src: 1
           quote: "Available through Dec. 29 in the Deli department"
         - cells: { fact: "Where", detail: "Deli department" }

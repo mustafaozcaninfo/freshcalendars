@@ -29,7 +29,7 @@ assets:
         - cells: { item: "Turkey Dinner", detail: "Serves 8-10, with sides, buns and dessert", price: "$239.99" }
           src: 1
           quote: "Turkey Dinner for 8-10 $239.99"
-        - cells: { item: "Fully Cooked Whole Turkey", detail: "Sold alone", price: "$99.99" }
+        - cells: { item: "Fully Cooked Whole Turkey", detail: "Turkey alone", price: "$99.99" }
           src: 1
           quote: "Fully Cooked Whole Turkey $99.99"
         - cells: { item: "Mashed Potatoes", detail: "Side", price: "$5.49" }
