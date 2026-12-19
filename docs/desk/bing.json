@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T09:14:41.694Z",
+ "generatedAt": "2026-12-19T15:01:53.959Z",
  "site": "https://freshcalendars.com/",
  "daily": [
   {
@@ -3665,14 +3665,6 @@
    "ctr": 0.012903225806451613
   },
   {
-   "key": "2027 calendar with weeks",
-   "clicks": 6,
-   "impressions": 154,
-   "posW": 462,
-   "position": 3,
-   "ctr": 0.03896103896103896
-  },
-  {
    "key": "publix christmas dinner",
    "clicks": 1,
    "impressions": 148,
@@ -3727,6 +3719,14 @@
    "posW": 630,
    "position": 5,
    "ctr": 0.015873015873015872
+  },
+  {
+   "key": "2027 calendar with weeks",
+   "clicks": 4,
+   "impressions": 125,
+   "posW": 375,
+   "position": 3,
+   "ctr": 0.032
   },
   {
    "key": "free printable december 2026 calendar",
@@ -3991,6 +3991,14 @@
    "posW": 292,
    "position": 4.294117647058823,
    "ctr": 0.07352941176470588
+  },
+  {
+   "key": "2028 calendar printable free",
+   "clicks": 4,
+   "impressions": 65,
+   "posW": 469,
+   "position": 7.2153846153846155,
+   "ctr": 0.06153846153846154
   },
   {
    "key": "free printable calendar 2026 pdf",
@@ -4302,14 +4310,6 @@
    "impressions": 36,
    "posW": 108,
    "position": 3,
-   "ctr": 0.05555555555555555
-  },
-  {
-   "key": "2028 calendar printable free",
-   "clicks": 2,
-   "impressions": 36,
-   "posW": 324,
-   "position": 9,
    "ctr": 0.05555555555555555
   },
   {
@@ -4841,19 +4841,19 @@
    "ctr": 0.15384615384615385
   },
   {
-   "key": "connection hints for dec 3",
-   "clicks": 2,
-   "impressions": 12,
-   "posW": 24,
-   "position": 2,
-   "ctr": 0.16666666666666666
-  },
-  {
    "key": "2027 money challenge printable free printable",
    "clicks": 2,
    "impressions": 12,
    "posW": 48,
    "position": 4,
+   "ctr": 0.16666666666666666
+  },
+  {
+   "key": "connection hints for dec 3",
+   "clicks": 2,
+   "impressions": 12,
+   "posW": 24,
+   "position": 2,
    "ctr": 0.16666666666666666
   },
   {
@@ -4913,19 +4913,19 @@
    "ctr": 0.18181818181818182
   },
   {
-   "key": "connections december 7 2026",
-   "clicks": 2,
-   "impressions": 11,
-   "posW": 44,
-   "position": 4,
-   "ctr": 0.18181818181818182
-  },
-  {
    "key": "2027 calender with weeks",
    "clicks": 2,
    "impressions": 11,
    "posW": 11,
    "position": 1,
+   "ctr": 0.18181818181818182
+  },
+  {
+   "key": "connections december 7 2026",
+   "clicks": 2,
+   "impressions": 11,
+   "posW": 44,
+   "position": 4,
    "ctr": 0.18181818181818182
   },
   {
@@ -5137,14 +5137,6 @@
    "ctr": 0.5
   },
   {
-   "key": "baha'i calendar 2027",
-   "clicks": 3,
-   "impressions": 4,
-   "posW": 4,
-   "position": 1,
-   "ctr": 0.75
-  },
-  {
    "key": "2027 savings challenge jamaican money",
    "clicks": 3,
    "impressions": 4,
@@ -5153,12 +5145,12 @@
    "ctr": 0.75
   },
   {
-   "key": "ces 2027 keynote",
+   "key": "baha'i calendar 2027",
    "clicks": 3,
-   "impressions": 3,
-   "posW": 9,
-   "position": 3,
-   "ctr": 1
+   "impressions": 4,
+   "posW": 4,
+   "position": 1,
+   "ctr": 0.75
   },
   {
    "key": "chiefs schedule 2026-2027 season printable calendar",
@@ -5166,6 +5158,14 @@
    "impressions": 3,
    "posW": 3,
    "position": 1,
+   "ctr": 1
+  },
+  {
+   "key": "ces 2027 keynote",
+   "clicks": 3,
+   "impressions": 3,
+   "posW": 9,
+   "position": 3,
    "ctr": 1
   },
   {
@@ -5193,11 +5193,11 @@
    "ctr": 0.6666666666666666
   },
   {
-   "key": "what channel is the scottish cup final on",
+   "key": "when are the sens games in germany 2026",
    "clicks": 2,
    "impressions": 3,
-   "posW": 15,
-   "position": 5,
+   "posW": 9,
+   "position": 3,
    "ctr": 0.6666666666666666
   },
   {
@@ -5209,11 +5209,11 @@
    "ctr": 0.6666666666666666
   },
   {
-   "key": "when are the sens games in germany 2026",
+   "key": "what channel is the scottish cup final on",
    "clicks": 2,
    "impressions": 3,
-   "posW": 9,
-   "position": 3,
+   "posW": 15,
+   "position": 5,
    "ctr": 0.6666666666666666
   },
   {
@@ -5249,22 +5249,6 @@
    "ctr": 1
   },
   {
-   "key": "m & s opening hours 21/12/26",
-   "clicks": 2,
-   "impressions": 2,
-   "posW": 8,
-   "position": 4,
-   "ctr": 1
-  },
-  {
-   "key": "2027 pdf",
-   "clicks": 2,
-   "impressions": 2,
-   "posW": 238,
-   "position": 119,
-   "ctr": 1
-  },
-  {
    "key": "wrc calendar 2027 download",
    "clicks": 2,
    "impressions": 2,
@@ -5278,6 +5262,22 @@
    "impressions": 2,
    "posW": 20,
    "position": 10,
+   "ctr": 1
+  },
+  {
+   "key": "m & s opening hours 21/12/26",
+   "clicks": 2,
+   "impressions": 2,
+   "posW": 8,
+   "position": 4,
+   "ctr": 1
+  },
+  {
+   "key": "2027 pdf",
+   "clicks": 2,
+   "impressions": 2,
+   "posW": 238,
+   "position": 119,
    "ctr": 1
   },
   {

@@ -1,10 +1,10 @@
 # Search Console (generated, do not edit)
 
-Read 2026-12-19T09:13 UTC for sc-domain:freshcalendars.com. Windows end 3 days before the read (Search Console data is late). Source: `scripts/news-gsc.mjs`, daily. Web, image and Discover results are separate: each section says which.
+Read 2026-12-19T15:00 UTC for sc-domain:freshcalendars.com. Windows end 3 days before the read (Search Console data is late). Source: `scripts/news-gsc.mjs`, daily. Web, image and Discover results are separate: each section says which.
 
 ## Gate for the phase decision (docs/DESK.md)
 
-- PASS: At least 60% of /news/ URLs published 7 to 21 days ago are indexed — 94% (58 of 62 sampled)
+- PASS: At least 60% of /news/ URLs published 7 to 21 days ago are indexed — 85% (52 of 61 sampled)
 - PASS: /news/ clicks and impressions did not fall two weeks in a row — no
 - CHECK: No manual action and no security issue — not in the API: check Search Console > Security & Manual Actions
 
@@ -288,25 +288,27 @@ Ranking in web results but absent from image results (hero alt text, caption, fi
 
 ## Indexing
 
-Sample of 90 stories published 2 to 21 days ago (the gate counts the 62 that are 7 to 21 days old): 86 Submitted and indexed, 4 Excluded by ‘noindex’ tag.
+Sample of 90 stories published 2 to 21 days ago (the gate counts the 61 that are 7 to 21 days old): 81 Submitted and indexed, 9 Excluded by ‘noindex’ tag.
 
-- not indexed: /news/nyt-crossword-answers-november-30-2026/ (Excluded by ‘noindex’ tag), 19 days old
-- not indexed: /news/blossom-word-game-answers-november-30-2026/ (Excluded by ‘noindex’ tag), 19 days old
-- not indexed: /news/nyt-mini-crossword-answers-december-8-2026/ (Excluded by ‘noindex’ tag), 11 days old
-- not indexed: /news/nyt-spelling-bee-hints-answers-december-10-2026/ (Excluded by ‘noindex’ tag), 10 days old
+- not indexed: /news/contexto-answer-hints-november-30-2026-1534/ (Excluded by ‘noindex’ tag), 20 days old
+- not indexed: /news/nyt-strands-hints-answers-december-1-2026-1003/ (Excluded by ‘noindex’ tag), 19 days old
+- not indexed: /news/nyt-crossword-answers-december-3-2026/ (Excluded by ‘noindex’ tag), 16 days old
+- not indexed: /news/nyt-pips-hints-answers-december-5-2026/ (Excluded by ‘noindex’ tag), 15 days old
+- not indexed: /news/nyt-mini-crossword-answers-december-5-2026/ (Excluded by ‘noindex’ tag), 14 days old
+- not indexed: /news/primark-christmas-opening-hours-2026-boxing-day/ (Excluded by ‘noindex’ tag), 14 days old
+- not indexed: /news/nyt-midi-crossword-answers-december-7-2026/ (Excluded by ‘noindex’ tag), 12 days old
+- not indexed: /news/nyt-pips-hints-answers-december-9-2026/ (Excluded by ‘noindex’ tag), 11 days old
+- not indexed: /news/quordle-hints-answers-december-9-2026-1780/ (Excluded by ‘noindex’ tag), 10 days old
 
 ## Sitemaps
 
-- /sitemap.xml: 0 errors, 0 warnings, 9,562 URLs submitted, last read 2026-12-18
-- /sitemap.xml: 0 errors, 0 warnings, 201 URLs submitted, last read 2026-12-09
-- /news/news-sitemap.xml: 0 errors, 0 warnings, 102 URLs submitted, last read 2026-12-18
-- /news/sitemap.xml: 0 errors, 0 warnings, 1,975 URLs submitted, last read 2026-12-18
+- /sitemap.xml: 0 errors, 0 warnings, 9,542 URLs submitted, last read 2026-12-19
+- /sitemap.xml: 0 errors, 0 warnings, 201 URLs submitted, last read 2026-12-19
+- /news/news-sitemap.xml: 0 errors, 0 warnings, 93 URLs submitted, last read 2026-12-19
+- /news/sitemap.xml: 0 errors, 0 warnings, 1,966 URLs submitted, last read 2026-12-18
 
 ## Experiments (title and snippet changes of the search desk, 14 days before against 14 days after)
 
-- dmv-holiday-closures-2026-thanksgiving-christmas-eve-by-state (changed 2026-12-02): before 29 clicks, 6,672 impressions, CTR 0.43%, position 8.6; after 5 clicks, 899 impressions, CTR 0.56%, position 16.8
-- madison-metropolitan-school-district-calendar-2026-27 (changed 2026-12-02): before 1 clicks, 1,624 impressions, CTR 0.06%, position 7.2; after 0 clicks, 1,334 impressions, CTR 0%, position 9.3
-- winter-solstice-2026-december-21-shortest-day-sunset-times (changed 2026-12-02): before 1 clicks, 340 impressions, CTR 0.29%, position 10.9; after 0 clicks, 368 impressions, CTR 0%, position 12.3
 - tesco-christmas-delivery-slots-2026-booking-dates-uk-supermarkets (changed 2026-12-03): before 0 clicks, 14 impressions, CTR 0%, position 35.8; after: not yet (13 of 15 days)
 - trans-siberian-orchestra-2026-tour-dates-show-times (changed 2026-12-03): before 1 clicks, 108 impressions, CTR 0.93%, position 13.9; after: not yet (13 of 15 days)
 - spring-semester-2027-start-dates-colleges (changed 2026-12-04): before 3 clicks, 3,544 impressions, CTR 0.08%, position 8.4; after: not yet (12 of 15 days)

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T09:13:39.265Z",
+ "generatedAt": "2026-12-19T15:00:12.352Z",
  "site": "sc-domain:freshcalendars.com",
  "windows": [
   {
@@ -135,7 +135,7 @@
  "gate": [
   {
    "rule": "At least 60% of /news/ URLs published 7 to 21 days ago are indexed",
-   "value": "94% (58 of 62 sampled)",
+   "value": "85% (52 of 61 sampled)",
    "pass": true
   },
   {
@@ -2437,38 +2437,68 @@
   ]
  },
  "indexed": {
-  "checked": 62,
+  "checked": 61,
   "sampled": 90,
-  "indexed": 58,
+  "indexed": 52,
   "notIndexed": [
    {
-    "url": "https://freshcalendars.com/news/nyt-crossword-answers-november-30-2026/",
+    "url": "https://freshcalendars.com/news/contexto-answer-hints-november-30-2026-1534/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 20
+   },
+   {
+    "url": "https://freshcalendars.com/news/nyt-strands-hints-answers-december-1-2026-1003/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 19
    },
    {
-    "url": "https://freshcalendars.com/news/blossom-word-game-answers-november-30-2026/",
+    "url": "https://freshcalendars.com/news/nyt-crossword-answers-december-3-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
-    "age": 19
+    "age": 16
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-mini-crossword-answers-december-8-2026/",
+    "url": "https://freshcalendars.com/news/nyt-pips-hints-answers-december-5-2026/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 15
+   },
+   {
+    "url": "https://freshcalendars.com/news/nyt-mini-crossword-answers-december-5-2026/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 14
+   },
+   {
+    "url": "https://freshcalendars.com/news/primark-christmas-opening-hours-2026-boxing-day/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 14
+   },
+   {
+    "url": "https://freshcalendars.com/news/nyt-midi-crossword-answers-december-7-2026/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 12
+   },
+   {
+    "url": "https://freshcalendars.com/news/nyt-pips-hints-answers-december-9-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 11
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-spelling-bee-hints-answers-december-10-2026/",
+    "url": "https://freshcalendars.com/news/quordle-hints-answers-december-9-2026-1780/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 10
    }
   ],
   "states": {
-   "Submitted and indexed": 86,
-   "Excluded by ‘noindex’ tag": 4
+   "Submitted and indexed": 81,
+   "Excluded by ‘noindex’ tag": 9
   },
   "unknown": 0
  },
@@ -2477,86 +2507,32 @@
    "path": "https://shop.freshcalendars.com/sitemap.xml",
    "errors": 0,
    "warnings": 0,
-   "lastDownloaded": "2026-12-18T11:23:59.162Z",
-   "submitted": 9562
+   "lastDownloaded": "2026-12-19T12:39:04.030Z",
+   "submitted": 9542
   },
   {
    "path": "https://freshcalendars.com/sitemap.xml",
    "errors": 0,
    "warnings": 0,
-   "lastDownloaded": "2026-12-09T15:18:31.091Z",
+   "lastDownloaded": "2026-12-19T12:43:50.997Z",
    "submitted": 201
   },
   {
    "path": "https://freshcalendars.com/news/news-sitemap.xml",
    "errors": 0,
    "warnings": 0,
-   "lastDownloaded": "2026-12-18T13:20:50.235Z",
-   "submitted": 102
+   "lastDownloaded": "2026-12-19T12:32:37.548Z",
+   "submitted": 93
   },
   {
    "path": "https://freshcalendars.com/news/sitemap.xml",
    "errors": 0,
    "warnings": 0,
    "lastDownloaded": "2026-12-18T20:17:29.656Z",
-   "submitted": 1975
+   "submitted": 1966
   }
  ],
  "experiments": [
-  {
-   "slug": "dmv-holiday-closures-2026-thanksgiving-christmas-eve-by-state",
-   "changedAt": "2026-12-02",
-   "what": "title: \"Is the DMV Open the Day After Thanksgiving 2026? 8 States Checked\" → \"Is the DMV Open on Christmas Eve 2026? 8 States Checked\"; description and first sentence lead with Dec. 24, Christmas Eve H2 first",
-   "before": {
-    "clicks": 29,
-    "impressions": 6672,
-    "ctr": 0.43,
-    "position": 8.6
-   },
-   "after": {
-    "clicks": 5,
-    "impressions": 899,
-    "ctr": 0.56,
-    "position": 16.8
-   },
-   "daysAfter": 14
-  },
-  {
-   "slug": "madison-metropolitan-school-district-calendar-2026-27",
-   "changedAt": "2026-12-02",
-   "what": "title: \"MMSD Calendar 2026-27: Winter Break Dec. 21 to Jan. 1\" → \"MMSD Calendar 2026-27: Winter Break Dec. 21, Spring Break March 22-26\"; description names the last day and that no full district PDF is out yet",
-   "before": {
-    "clicks": 1,
-    "impressions": 1624,
-    "ctr": 0.06,
-    "position": 7.2
-   },
-   "after": {
-    "clicks": 0,
-    "impressions": 1334,
-    "ctr": 0,
-    "position": 9.3
-   },
-   "daysAfter": 14
-  },
-  {
-   "slug": "winter-solstice-2026-december-21-shortest-day-sunset-times",
-   "changedAt": "2026-12-02",
-   "what": "title: \"Winter Solstice 2026: Dec. 21 at 3:50 p.m. ET, Sunset by City\" → \"Winter Solstice 2026, Dec. 21: Time by Zone, Sunset in 8 Cities\"; description as briefed, first sentence unchanged",
-   "before": {
-    "clicks": 1,
-    "impressions": 340,
-    "ctr": 0.29,
-    "position": 10.9
-   },
-   "after": {
-    "clicks": 0,
-    "impressions": 368,
-    "ctr": 0,
-    "position": 12.3
-   },
-   "daysAfter": 14
-  },
   {
    "slug": "tesco-christmas-delivery-slots-2026-booking-dates-uk-supermarkets",
    "changedAt": "2026-12-03",
