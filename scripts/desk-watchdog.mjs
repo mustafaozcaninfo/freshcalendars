@@ -34,7 +34,19 @@ const UNION = ["docs/desk/*.md"];
 
 const run = (cmd, args) => execFileSync(cmd, args, { encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }).trim();
 const git = (...a) => run("git", a);
-const gh = (...a) => run("gh", a);
+// GitHub answers a call with a server error now and then ("Something went wrong while executing
+// your query", Dec. 16, 2026: the run failed and mailed the owner). Such a call is tried three
+// times, 20 s apart; any other error is thrown at once.
+const TRANSIENT = /Something went wrong|HTTP 50[0234]|timeout|timed out|connection reset|Could not resolve|error connecting/i;
+const gh = (...a) => {
+  for (let n = 1; ; n++) {
+    try { return run("gh", a); }
+    catch (e) {
+      if (n === 3 || !TRANSIENT.test(`${e.stderr ?? ""} ${e.message}`)) throw e;
+      spawnSync("sleep", ["20"]);
+    }
+  }
+};
 const did = [];
 const attention = [];
 // One failed action (GitHub refusing a push or a branch delete for a moment, as on Nov. 5, 2026:

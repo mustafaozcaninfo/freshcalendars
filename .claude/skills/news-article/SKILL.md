@@ -264,7 +264,7 @@ You do not add metadata by hand. On every build `apps/news/src/lib/pdf-meta.mjs`
 ## 5. Check
 
 ```bash
-pnpm news:build && pnpm news:verify && pnpm news:seo-audit && pnpm test
+NEWS_INCLUDE_FUTURE=1 pnpm news:build && pnpm news:verify && pnpm news:seo-audit && pnpm test
 ```
 
 All must pass, including every `10-PDF-*` check for any printable. Open one PDF from `dist/news/downloads/<group>/` and check the title in the viewer's title bar, the top-right link and that the text can be selected. Then read the page: `pnpm news:serve` and open `http://localhost:4324/news/<slug>/`. Check the hero, tables on a narrow window, and that every link opens.

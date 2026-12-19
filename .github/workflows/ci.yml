@@ -15,6 +15,10 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 env:
+  # Node's default heap stops near 4 GB whatever the machine has; the /news/ build died there on
+  # Dec. 12-13, 2026 ("JavaScript heap out of memory", exit 134). The runner has 16 GB. Set here:
+  # GitHub refuses NODE_OPTIONS written to $GITHUB_ENV by a step (an error line in every run).
+  NODE_OPTIONS: --max-old-space-size=8192
   # Only main publishes. A run started by hand or by the desk watchdog on a pull request branch
   # (its pushes start no CI of their own) only checks it.
   PUBLISH: ${{ github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch') }}

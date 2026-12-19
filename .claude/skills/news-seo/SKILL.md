@@ -112,4 +112,4 @@ No deceptive pages or redirects, no fake accounts or networks, no unprovable sup
 - [ ] Hero is unique and printable is built from the story's facts (`news-visuals`).
 - [ ] Two calendar links, up to three related stories, linked in context; 1-2 existing stories on the same topic now link to this one.
 - [ ] Headline is the `<title>` (no `seoTitle`): query first in the searcher's words, one fact, 40-70 characters, true of this page only; description 120-155 characters, key fact plus what only this page has; no H2 or opening copied from other stories; no clock-change hook outside a time-change story.
-- [ ] `pnpm news:build && pnpm news:verify && pnpm news:seo-audit && pnpm test` pass.
+- [ ] `NEWS_INCLUDE_FUTURE=1 pnpm news:build && pnpm news:verify && pnpm news:seo-audit && pnpm test` pass.
