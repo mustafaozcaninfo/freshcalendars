@@ -1,6 +1,6 @@
 ---
 title: "Hawks Schedule January 2027: 15 Games, 8 at State Farm Arena"
-description: "The Hawks play 15 games in January 2027, 8 at State Farm Arena, opening Sat., Jan. 2, at 7:30 p.m. ET. Every start in ET, national and local TV, a printable."
+description: "The Hawks play 15 games in January 2027, 8 at home, opening Jan. 2 vs Dallas at 7:30 p.m. ET. Every start with national and local TV, plus a printable."
 type: news
 publishedAt: "2026-12-19T10:37:00-05:00"
 updatedAt: "2026-12-19T10:37:00-05:00"
