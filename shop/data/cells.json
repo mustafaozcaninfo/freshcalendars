@@ -3957,6 +3957,36 @@
    "new_products": 18,
    "added": "2026-12-19",
    "note": "Queued and opened Dec. 19 (13:07 run) as a top-up of category 308 (22 live, 17 clicks in 7 days: 77 per 100, the best planner category in daily.md). Supply scan of Dec. 19 (one query, four pages): 15 pass, 7 brands; scout pick with three queries kept 21, every listing states stickers. One taken out by hand (a title with a profanity abbreviation), 20 imported, 18 written and live, 2 rejected by the writer as cover copies (14896 of 14897, 14902 of 14909). No mkcat, no move; 40 live."
+  },
+  {
+   "cat": "planners-with-pen-loop",
+   "status": "live",
+   "want": 40,
+   "min_price": 10,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "2027 planners whose listing states a pen loop or pen holder; the title names the pen loop, the layout and the page size",
+   "must": "(?s)(?=.*pen[- ]?(loop|holder))(?=.*2027)(?=.*planner)",
+   "must_title": "pen[- ]?(loop|holder)",
+   "queries": [
+    "2027 planner with pen loop",
+    "2027 weekly monthly planner pen holder elastic closure",
+    "2027 hardcover planner pen loop inner pocket"
+   ],
+   "note": "Queued and opened Dec. 20 (05:07 run) from the supply scan of Dec. 20 (17 passes, 10 brands, one query) and a scout pick of three queries (31 kept, all 2027 planners with a stated pen loop or holder). A stated feature a buyer types, like the sibling planners-with-stickers. | Dec. 20: 31 kept by the scout pick, 5 taken out by hand (four July-to-June books, one cover copy), 26 imported, 25 written and live, 1 rejected by the writer (15063, three date ranges in one listing).",
+   "added": "2026-12-20",
+   "new": {
+    "title": "2027 Planners With a Pen Loop",
+    "link_title": "Planners With a Pen Loop",
+    "parent_id": 1,
+    "subtitle": "2027 planners with a pen loop or pen holder, compared by layout, page size, cover and binding from each listing.",
+    "meta_title": "2027 Planners With a Pen Loop"
+   },
+   "fallback": "hardcover-planners",
+   "cid": 412,
+   "live": "2026-12-20",
+   "products": 25,
+   "new_products": 25
   }
  ],
  "push": "Christmas push Dec. 8 to 25, 2026: four cells a day (shop/ROUTINES.md)",
