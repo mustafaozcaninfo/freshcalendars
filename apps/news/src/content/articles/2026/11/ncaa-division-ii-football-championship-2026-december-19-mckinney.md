@@ -1,6 +1,6 @@
 ---
 title: "Division II Football Championship 2026: Ferris St. Beats Harding 34-21"
-description: "Ferris St. beat Harding 34-21 for the Division II football title on Dec. 19. Division III semifinal scores, Stagg Bowl on Jan. 3 at 8 p.m. ET and a printable."
+description: "Ferris St. beat Harding 34-21 for the Division II football title on Dec. 19. Division III semifinal scores, Stagg Bowl Jan. 3 at 8 p.m. ET and a printable."
 type: news
 publishedAt: "2026-11-26T11:40:00-05:00"
 updatedAt: "2026-12-19T21:45:00-05:00"
