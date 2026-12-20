@@ -1,25 +1,25 @@
 ---
-title: "Hobby Lobby Christmas Clearance 2026: 60% Off Through Dec. 19"
-description: "Hobby Lobby's weekly ad takes 60% off Christmas items through Sat., Dec. 19, 2026. Category table, what is excluded, store hours to Jan. 3 and a printable."
+title: "Hobby Lobby Christmas Clearance 2026: 60% Off Through Dec. 26"
+description: "Hobby Lobby's weekly ad keeps 60% off Christmas items in stores through Sat., Dec. 26, 2026. Categories, exclusions, hours to Jan. 3 and a printable."
 type: news
 publishedAt: "2026-12-18T06:00:00-05:00"
-updatedAt: "2026-12-18T06:00:00-05:00"
+updatedAt: "2026-12-20T05:30:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["hobby lobby christmas clearance 2026", "hobby lobby 60% off christmas", "hobby lobby christmas sale 2026", "hobby lobby christmas 90% off"]
 assets:
   overlay: true
-  kicker: "Hobby Lobby Christmas sale, Dec. 14-19"
-  date: "2026-12-19"
-  card: { top: "Christmas items", big: "60% off", bottom: "In stores through Sat., Dec. 19" }
+  kicker: "Hobby Lobby Christmas sale, Dec. 21-26"
+  date: "2026-12-26"
+  card: { top: "Christmas items", big: "60% off", bottom: "In stores through Sat., Dec. 26" }
   printable:
     kit: fact-table
     slug: hobby-lobby-christmas-sale-and-hours-2026
     group: hobby-lobby-christmas-2026
     title: "Hobby Lobby Christmas Sale and Hours 2026"
     subtitle: "60% off Christmas categories and holiday store hours from Hobby Lobby"
-    note: "Source: Hobby Lobby weekly ad, hobbylobby.com/weekly-ad (read Dec. 18, 2026); Hobby Lobby newsroom, Holiday Hours (Nov. 2, 2026)."
-    description: "One-page Hobby Lobby Christmas 2026 card: the 60% off categories, the Dec. 19 sale end, exclusions and Christmas Eve to New Year's Day hours."
+    note: "Source: Hobby Lobby weekly ad, hobbylobby.com/weekly-ad (read Dec. 20, 2026); Hobby Lobby newsroom, Holiday Hours (Nov. 2, 2026)."
+    description: "One-page Hobby Lobby Christmas 2026 card: the 60% off categories, the Dec. 26 sale end, exclusions and Christmas Eve to New Year's Day hours."
     alt: "Printable Hobby Lobby Christmas sale and hours 2026 card with 60% off categories and holiday store hours"
     data:
       columns:
@@ -27,16 +27,16 @@ assets:
         - { key: when, label: "Dates or hours" }
         - { key: detail, label: "Details" }
       rows:
-        - cells: { what: "Christmas sale in stores", when: "Mon., Dec. 14-Sat., Dec. 19", detail: "Last day in stores" }
+        - cells: { what: "Christmas sale in stores", when: "Mon., Dec. 21-Sat., Dec. 26", detail: "Last day in stores" }
           src: 1
-          quote: "Prices good in stores Mon, Dec 14-Sat, Dec 19 2026."
-        - cells: { what: "Christmas sale online", when: "Sun., Dec. 13-Sat., Dec. 19", detail: "Some advertised items not available online" }
+          quote: "Prices good in stores Mon, Dec 21-Sat, Dec 26, 2026."
+        - cells: { what: "Christmas sale online", when: "Sun., Dec. 20-Sat., Dec. 26", detail: "Online prices" }
           src: 1
-          quote: "Prices good online Sun, Dec 13 –Sat Dec 19, 2026."
-        - cells: { what: "Christmas Trees", when: "Through Dec. 19", detail: "12 in - 12 ft; 60% off" }
+          quote: "Prices good online Sun, Dec 20–Sat, Dec 26 2026."
+        - cells: { what: "Christmas Trees", when: "Through Dec. 26", detail: "12 in - 12 ft; 60% off" }
           src: 1
           quote: "60% off Christmas Trees 12 in - 12 ft"
-        - cells: { what: "Christmas Decor", when: "Through Dec. 19", detail: "Includes fabric; 60% off" }
+        - cells: { what: "Christmas Decor", when: "Through Dec. 26", detail: "Includes fabric; 60% off" }
           src: 1
           quote: "60% off Christmas Decor Includes fabric"
         - cells: { what: "Does not include", when: "Party & Tableware, Decor", detail: "Candy, food, light sets, Scotch tape" }
@@ -54,7 +54,7 @@ assets:
         - cells: { what: "New Year's Day hours", when: "Fri., Jan. 1", detail: "9 a.m. to 5:30 p.m." }
           src: 2
           quote: "New Year's Day – 9 a.m. to 5:30 p.m."
-      note: "The weekly ad from Dec. 21 and any deeper Christmas markdowns are not announced."
+      note: "Deeper Christmas markdowns (66%, 80%, 90% off) are not announced."
 hero:
   src: ../../../../assets/news/hobby-lobby-christmas-clearance-2026/hobby-lobby-christmas-clearance-2026.webp
   alt: "Red and white Christmas ornaments on Hobby Lobby shelves under a Christmas sign, for Hobby Lobby Christmas clearance 2026"
@@ -67,23 +67,23 @@ hero:
     author: "Mjrmtg"
     authorUrl: "https://commons.wikimedia.org/wiki/User:Mjrmtg"
 summary:
-  - "Hobby Lobby's weekly ad takes 60% off Christmas items in stores Mon., Dec. 14, through Sat., Dec. 19, 2026, and online Sun., Dec. 13, through Sat., Dec. 19."
+  - "Hobby Lobby's weekly ad takes 60% off Christmas items in stores Mon., Dec. 21, through Sat., Dec. 26, 2026, and online Sun., Dec. 20, through Sat., Dec. 26."
   - "The 60% covers six Christmas groups, from party and tableware to trees, floral and light sets; candy, food and Scotch tape are left out."
-  - "Hobby Lobby has not announced when Christmas items drop further, or its next weekly ad."
-  - "Stores are open 9 a.m. to 5:30 p.m. on Thu., Dec. 24, closed Fri., Dec. 25, and closed on Sundays."
+  - "The previous ad, Dec. 14-19 in stores, also had 60% off; Hobby Lobby has not announced a deeper Christmas markdown."
+  - "Stores are open 9 a.m. to 5:30 p.m. on Thu., Dec. 24, closed Fri., Dec. 25, and closed on Sundays, including Dec. 20 and Dec. 27."
 faq:
   - q: "Does Hobby Lobby have Christmas items at 90% off in 2026?"
-    a: "Not announced. The weekly ad for Dec. 14-19 lists 60% off, and Hobby Lobby has not published dates for deeper Christmas markdowns."
+    a: "Not announced. The weekly ad for Dec. 21-26 lists 60% off, as the Dec. 14-19 ad did, and Hobby Lobby has not published dates for deeper Christmas markdowns."
   - q: "Is the Hobby Lobby 60% off Christmas sale online too?"
-    a: "Yes, with limits. The ad says prices are good online Sun., Dec. 13, through Sat., Dec. 19, and that some advertised items are not available online."
+    a: "Yes. The ad says prices are good online Sun., Dec. 20, through Sat., Dec. 26, 2026."
   - q: "Does the 60% off apply to items already marked down?"
-    a: "No. The ad's fine print says it does not apply to pre-reduced items, and that sales are subject to supply in stock."
+    a: "No. The ad's fine print says it does not apply to pre-reduced items."
   - q: "Is Hobby Lobby open Sunday, Dec. 20, 2026?"
-    a: "No. Hobby Lobby says its stores are closed on Sunday. The ad's header says valid through Dec. 20, but its fine print gives Dec. 19 as the last in-store day."
+    a: "No. Hobby Lobby says its stores are closed on Sunday, so the new ad's in-store prices start Mon., Dec. 21. Online prices start Sun., Dec. 20."
 downloads:
   - group: "Hobby Lobby Christmas Sale and Hours 2026 printables"
     title: "Hobby Lobby Christmas Sale and Hours 2026"
-    description: "One-page Hobby Lobby Christmas 2026 card: the 60% off categories, the Dec. 19 sale end, exclusions and Christmas Eve to New Year's Day hours."
+    description: "One-page Hobby Lobby Christmas 2026 card: the 60% off categories, the Dec. 26 sale end, exclusions and Christmas Eve to New Year's Day hours."
     preview: ../../../../assets/news/hobby-lobby-christmas-2026/hobby-lobby-christmas-sale-and-hours-2026.png
     alt: "Printable Hobby Lobby Christmas sale and hours 2026 card with 60% off categories and holiday store hours"
     pdf: "/news/downloads/hobby-lobby-christmas-2026/hobby-lobby-christmas-sale-and-hours-2026.pdf"
@@ -93,7 +93,7 @@ sources:
   - title: "Hobby Lobby weekly ad"
     url: "https://www.hobbylobby.com/weekly-ad"
     publisher: "Hobby Lobby"
-    date: "2026-12-18"
+    date: "2026-12-20"
   - title: "HOLIDAY HOURS"
     url: "https://newsroom.hobbylobby.com/articles/holiday-hours-3"
     publisher: "Hobby Lobby"
@@ -109,7 +109,7 @@ related: [is-hobby-lobby-open-christmas-day-2026-christmas-eve-hours, is-michael
 draft: false
 ---
 
-**Hobby Lobby's weekly ad takes 60% off Christmas items in stores through Saturday, Dec. 19, 2026.** The prices are good in stores Mon., Dec. 14, through Sat., Dec. 19, and online Sun., Dec. 13, through Sat., Dec. 19, according to the ad at hobbylobby.com/weekly-ad, read Dec. 18, 2026.
+**Hobby Lobby's weekly ad keeps 60% off Christmas items in stores through Saturday, Dec. 26, 2026.** The prices are good in stores Mon., Dec. 21, through Sat., Dec. 26, and online Sun., Dec. 20, through Sat., Dec. 26, according to the ad at hobbylobby.com/weekly-ad, read Dec. 20, 2026. The previous ad, Dec. 14-19 in stores, also took 60% off Christmas items.
 
 ## Hobby Lobby 60% off Christmas categories
 
@@ -124,30 +124,27 @@ draft: false
 
 ## What does the Hobby Lobby Christmas sale leave out?
 
-Under Party & Tableware and Decor, the ad says the sale "does not include candy, food, light sets, or Scotch® tape." Christmas Light Sets appear in the ad as their own 60% off group. The fine print adds that "some advertised items not available online," that sales are "subject to supply in stock," and that the ad "does not apply to pre-reduced items."
+Under Party & Tableware and Decor, the ad says the sale "does not include candy, food, light sets, or Scotch® tape." Christmas Light Sets appear in the ad as their own 60% off group. The fine print adds that the ad "does not apply to pre-reduced items."
 
-The same ad lists other departments at smaller discounts: Home Decor and Decorative Hardware at 40% off, Mirrors & Lamps at 50% off and Textiles at 40% off. The ad says Christmas items are not included in its Home Decor discount.
+## When does the sale end: Dec. 26 or Dec. 27?
 
-## When does the sale end: Dec. 19 or Dec. 20?
-
-The ad's header says "Valid through December 20, 2026." Its fine print gives Saturday, Dec. 19 as the last day in stores and online. Hobby Lobby says its stores are closed on Sunday, so Dec. 19 is the last day to shop in person.
+The ad's header says "Valid through December 27, 2026." Its fine print gives Saturday, Dec. 26 as the last day in stores and online. Hobby Lobby says its stores are closed on Sunday, so Dec. 26 is the last day to shop in person.
 
 ## Will Hobby Lobby Christmas items go to 90% off?
 
-Not announced. Hobby Lobby has not published dates for deeper Christmas markdowns, such as 66%, 80% or 90% off, and has not posted its next weekly ad, which would start Dec. 21. Hobby Lobby posts a new weekly ad each week, and this page will be updated when the next one is out.
+Not announced. Hobby Lobby has not published dates for deeper Christmas markdowns, such as 66%, 80% or 90% off, in this ad or any other official page.
 
-## Hobby Lobby shopping days, Dec. 18 to Jan. 3
+## Hobby Lobby shopping days, Dec. 20 to Jan. 3
 
 Hobby Lobby's holiday hours come from its newsroom, published Nov. 2, 2026. It lists regular store hours as Monday through Saturday, 9 a.m. to 8 p.m., with stores closed Sunday.
 
 | Date | Day | Hobby Lobby stores |
 |---|---|---|
-| Dec. 18 | Fri. | 60% off Christmas sale; regular hours |
-| Dec. 19 | Sat. | Last day of the 60% off sale; regular hours |
 | Dec. 20 | Sun. | Closed |
+| Dec. 21 | Mon. | First in-store day of the 60% off ad; regular hours |
 | Dec. 24 | Thu. | Christmas Eve, 9 a.m. to 5:30 p.m. |
 | Dec. 25 | Fri. | Christmas Day, closed |
-| Dec. 26 | Sat. | Regular hours |
+| Dec. 26 | Sat. | Last day of the 60% off ad; regular hours |
 | Dec. 27 | Sun. | Closed |
 | Dec. 31 | Thu. | New Year's Eve, 9 a.m. to 5:30 p.m. |
 | Jan. 1, 2027 | Fri. | New Year's Day, 9 a.m. to 5:30 p.m. |
