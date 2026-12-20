@@ -3,7 +3,7 @@ title: "Primark Christmas Opening Hours 2026: Shut on Christmas Day Last Year"
 description: "Primark has not posted chain-wide 2026 hours. Two London stores have: Marble Arch 8am to 8pm on Dec. 24. Day-by-day table, 2025 hours and printable."
 type: news
 publishedAt: "2026-12-05T06:50:00-05:00"
-updatedAt: "2026-12-16T01:25:00-05:00"
+updatedAt: "2026-12-19T19:30:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["primark christmas opening times 2026", "primark boxing day opening hours", "is primark open on christmas day", "primark christmas eve closing time"]
@@ -31,9 +31,9 @@ assets:
         - cells: { date: "Thu., Dec. 24, Christmas Eve", status: "Marble Arch and Tottenham Court Road: 8am to 8pm", last: "Most stores 9 a.m. to 6 p.m.; Oxford Street until 8 p.m. (Drapers)" }
           src: 4
           quote: "Christmas Eve: 8am – 8pm"
-        - cells: { date: "Fri., Dec. 25, Christmas Day", status: "Not yet announced; bank holiday", last: "Closed (Drapers; Chester Standard)" }
-          src: 2
-          quote: "Primark will only close its doors on Christmas Day this year"
+        - cells: { date: "Fri., Dec. 25, Christmas Day", status: "Large shops in England and Wales must close by law; Primark 2026 not yet announced", last: "Closed (Drapers; Chester Standard)" }
+          src: 5
+          quote: "must close on Christmas Day"
         - cells: { date: "Sat., Dec. 26, Boxing Day", status: "Marble Arch 8am to 10pm; Tottenham Court Road 9am to 10pm", last: "Open; Oxford Street to 10 p.m. (Drapers); Chester store closed" }
           src: 4
           quote: "Boxing Day: 8am – 10pm"
@@ -67,7 +67,7 @@ summary:
   - "Boxing Day 2026 is Saturday, Dec. 26, and GOV.UK puts the substitute bank holiday on Monday, Dec. 28."
 faq:
   - q: "Is Primark open on Christmas Day 2026?"
-    a: "Primark has not said, and the Oxford Street district list gives no Christmas Day entry for its two London stores. Drapers and the Chester and District Standard both reported its stores closed on Christmas Day 2025. Christmas Day 2026 is Friday, Dec. 25."
+    a: "Primark has not said, and the Oxford Street district list gives no Christmas Day entry for its two London stores. GOV.UK says large shops (over 280 square metres) in England and Wales must close on Christmas Day, and Scotland has no trading hours restrictions. Drapers and the Chester and District Standard both reported its stores closed on Christmas Day 2025. Christmas Day 2026 is Friday, Dec. 25."
   - q: "Is Primark open on Boxing Day 2026?"
     a: "Primark has not posted chain-wide hours for Saturday, Dec. 26. The Oxford Street district lists Marble Arch 8am to 10pm and Tottenham Court Road 9am to 10pm. In 2025, Drapers reported stores open, with the Oxford Street flagship open until 10 p.m., while the Chester and District Standard said its Chester store was closed."
   - q: "What time does Primark close on Christmas Eve?"
@@ -75,7 +75,7 @@ faq:
   - q: "Is Primark open on New Year's Eve 2026?"
     a: "The Oxford Street district lists Primark Marble Arch and Tottenham Court Road both 8am to 9pm on Thursday, Dec. 31; other stores are not announced. In 2025, Drapers reported it understood Primark stores would stay open on New Year's Eve."
   - q: "How do I check my Primark store's hours?"
-    a: "Use the store finder on Primark's website for your branch. Chain-wide 2026 hours had not been posted on Dec. 16, 2026; the Oxford Street district page lists two London stores."
+    a: "Use the store finder on Primark's website for your branch. Chain-wide 2026 hours had not been posted on Dec. 19, 2026; the Oxford Street district page lists two London stores."
 sources:
   - title: "Bank holidays"
     url: "https://www.gov.uk/bank-holidays"
@@ -91,6 +91,9 @@ sources:
     url: "https://www.oxfordstreet.co.uk/whats-happening/festive-opening-hours/"
     publisher: "Oxford Street"
     date: "2026-12-01"
+  - title: "Trading hours for retailers: the law"
+    url: "https://www.gov.uk/trading-hours-for-retailers-the-law"
+    publisher: "GOV.UK"
 internalLinks:
   - href: "/when-is/uk-boxing-day/"
     label: "When is Boxing Day in the UK?"
@@ -128,7 +131,7 @@ Weekdays are computed from the [GOV.UK bank holiday list](https://www.gov.uk/ban
 | Date | 2026 status | Primark in 2025 |
 |---|---|---|
 | Thu., Dec. 24, Christmas Eve | Marble Arch and Tottenham Court Road: 8am to 8pm; other stores not announced | Most stores 9 a.m. to 6 p.m.; Oxford Street flagship until 8 p.m. (Drapers) |
-| Fri., Dec. 25, Christmas Day | Not yet announced; bank holiday | Closed (Drapers; Chester Standard) |
+| Fri., Dec. 25, Christmas Day | Large shops in England and Wales must close by law; Primark 2026 not yet announced | Closed (Drapers; Chester Standard) |
 | Sat., Dec. 26, Boxing Day | Marble Arch 8am to 10pm; Tottenham Court Road 9am to 10pm; other stores not announced | Open, Oxford Street until 10 p.m. (Drapers); Chester Foregate Street closed |
 | Mon., Dec. 28, Boxing Day substitute day | Not yet announced; bank holiday | Not reported |
 | Thu., Dec. 31, New Year's Eve | Marble Arch and Tottenham Court Road: 8am to 9pm; other stores not announced | Open (Drapers); reduced hours at Chester Foregate Street |
@@ -136,11 +139,11 @@ Weekdays are computed from the [GOV.UK bank holiday list](https://www.gov.uk/ban
 
 ## Is Primark open on Christmas Day 2026?
 
-Primark has not said, and the Oxford Street district list has no Christmas Day entry for either London store. Drapers wrote in December 2025 that "Primark will only close its doors on Christmas Day this year." The Chester and District Standard, a Newsquest title, also listed the Chester Foregate Street store as "closed on Christmas Day, Boxing Day, and with reduced hours on New Year's Eve." Two newsrooms agree on the Christmas Day closure for 2025. Christmas Day 2026 is Friday, Dec. 25, and Christmas Eve is Thursday, Dec. 24 ([Christmas Eve dates](/when-is/christmas-eve/)).
+Primark has not said, and the Oxford Street district list has no Christmas Day entry for either London store. On GOV.UK's [trading hours for retailers](https://www.gov.uk/trading-hours-for-retailers-the-law) page, large shops (over 280 square metres) in England and Wales "must close on Christmas Day," and "There are no trading hours restrictions in Scotland." The page does not cover Northern Ireland, and Primark has not said how its Scottish or Northern Irish stores will trade. Drapers wrote in December 2025 that "Primark will only close its doors on Christmas Day this year." The Chester and District Standard, a Newsquest title, also listed the Chester Foregate Street store as "closed on Christmas Day, Boxing Day, and with reduced hours on New Year's Eve." Two newsrooms agree on the Christmas Day closure for 2025. Christmas Day 2026 is Friday, Dec. 25, and Christmas Eve is Thursday, Dec. 24 ([Christmas Eve dates](/when-is/christmas-eve/)).
 
 ## What time does Primark close on Christmas Eve?
 
-The Oxford Street district lists Primark Marble Arch and Primark Tottenham Court Road at 8am to 8pm on Thursday, Dec. 24, 2026, and the same page lists both stores from 8am to 10pm on Saturday, Dec. 19. Other stores are not announced. For 2025, Drapers reported "the majority of stores remaining open from 9am to 6pm on Christmas Eve" and "the fashion retailer's Oxford Street flagship remaining open until 8pm on Christmas Eve and 10pm on Boxing Day." The Chester and District Standard said the Chester Foregate Street store was "expected to close at around 5pm on Christmas Eve," so one branch finished an hour earlier than the majority.
+The Oxford Street district lists Primark Marble Arch and Primark Tottenham Court Road at 8am to 8pm on Thursday, Dec. 24, 2026. Other stores are not announced. For 2025, Drapers reported "the majority of stores remaining open from 9am to 6pm on Christmas Eve" and "the fashion retailer's Oxford Street flagship remaining open until 8pm on Christmas Eve and 10pm on Boxing Day." The Chester and District Standard said the Chester Foregate Street store was "expected to close at around 5pm on Christmas Eve," so one branch finished an hour earlier than the majority.
 
 ## Primark Boxing Day opening hours
 
@@ -150,7 +153,7 @@ Boxing Day 2026 falls on Saturday, Dec. 26. GOV.UK lists "28 December, Monday, B
 
 ## Primark on New Year's Eve and New Year's Day
 
-The Oxford Street district lists both London stores at 8am to 9pm on Thursday, Dec. 31, 2026, and 9am to 10pm on Friday, Jan. 1, 2027. Other stores are not announced. Drapers wrote in 2025: "It is understood that Primark stores will also remain open on New Year's Eve." The Chester store had reduced hours that day. Thursday, Dec. 31, 2026 is New Year's Eve. Hours for New Year's Day 2025, and for Scotland's Jan. 2 holiday, were not reported in either 2025 source. GOV.UK lists Friday, Jan. 1, 2027 as New Year's Day.
+The Oxford Street district lists both London stores at 8am to 9pm on Thursday, Dec. 31, 2026, and 9am to 10pm on Friday, Jan. 1, 2027. Other stores are not announced. Drapers wrote in 2025: "It is understood that Primark stores will also remain open on New Year's Eve." The Chester store had reduced hours that day. Thursday, Dec. 31, 2026 is New Year's Eve. Hours for New Year's Day 2025, and for Scotland's "2nd January (substitute day)" on Monday, Jan. 4, 2027, were not reported in either 2025 source. GOV.UK lists Friday, Jan. 1, 2027 as New Year's Day.
 
 ## How to check your Primark store
 
