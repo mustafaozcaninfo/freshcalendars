@@ -91,7 +91,7 @@ internalLinks:
     label: "When is Christmas?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [gelsons-christmas-dinner-2026-order-by-december-22, whole-foods-christmas-dinner-2026-order-by-december-22, hy-vee-christmas-meals-2026-order-by-december-22]
+related: [kowalskis-christmas-dinner-2026-pickup-by-noon-december-24, whole-foods-christmas-dinner-2026-order-by-december-22, hy-vee-christmas-meals-2026-order-by-december-22]
 downloads:
   - group: "Lunds & Byerlys Christmas Dinner 2026 printables"
     title: "Lunds & Byerlys Christmas Dinner 2026: Prices and Pickup Dates"
