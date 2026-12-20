@@ -98,7 +98,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "printable weekly calendar"
-related: [la-clippers-schedule-january-2027-game-times-tv-printable, dallas-mavericks-schedule-january-2027-game-times-tv-printable, denver-nuggets-schedule-january-2027-game-times-tv-printable]
+related: [utah-jazz-schedule-january-2027-game-times-tv-printable, dallas-mavericks-schedule-january-2027-game-times-tv-printable, sacramento-kings-schedule-january-2027-game-times-tv-printable]
 draft: false
 ---
 

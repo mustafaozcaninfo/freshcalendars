@@ -86,7 +86,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "printable weekly calendar"
-related: [milwaukee-bucks-schedule-december-2026-game-times-tv-printable, 76ers-schedule-january-2027-game-times-tv-printable, indiana-pacers-schedule-january-2027-game-times-tv-printable]
+related: [milwaukee-bucks-schedule-december-2026-game-times-tv-printable, 76ers-schedule-january-2027-game-times-tv-printable, charlotte-hornets-schedule-january-2027-game-times-tv-printable]
 draft: false
 ---
 
