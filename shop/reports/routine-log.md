@@ -857,3 +857,12 @@ Read: 22 digital calendar guides take 1.86 ChatGPT sessions a guide in seven sam
 - No score published, nothing deleted, no category or product touched, so no relink, no cache clear and no live check were needed.
 - Open points, unchanged: the NGTeco 15.6 in retry (B0H4FZK98S); the child tables of parents 1, 18 and 50; 301 unwritten hidden imports wait for a run that may delete (pruning entry).
 - Next run first (21:07): read this entry; if no cell was added, log "queue held for the review" and stop. The review of Dec. 21 decides `wall-clocks-20-inch`, the wave verdicts and a new candidate list.
+
+## 2026-12-20 routine 2 (products, 21:07 UTC run)
+
+- **Queue held for the review: no cell taken, nothing imported, nothing written, nothing changed in the shop.** Start steps passed (`main` current, state pulled, shop API 200 with 8,891 live, Creators API answered a one-page search, pace `full`; the 13:07 run had its end entry and nothing ran after it).
+- Why: `cells.json` was not changed since the 05:07 run (last commit that touched it: 53f9c911). The only open cell is `wall-clocks-20-inch`, held for the review of Dec. 21 (same shape as the unread `wall-clocks-24-inch` test). No new scan, as the 13:07 entry set out: the planner and digital calendar candidates the log does not show as scanned are used up (16 on Dec. 20, under the 20 the rule asks for), and main rule 6 adds no volume while the fall in assistant visits has no named cause.
+- The day ends at 25 created and live of 300 (`planners-with-pen-loop`, 05:07): short for supply inside the subject and for the held queue, not for time (about 10 minutes).
+- No score published, nothing deleted, no category or product touched, so no relink, no cache clear and no live check were needed.
+- Open points, unchanged: the NGTeco 15.6 in retry (B0H4FZK98S); the child tables of parents 1, 18 and 50; 301 unwritten hidden imports wait for a run that may delete (pruning entry).
+- Next run first (Dec. 21, 05:07): read this entry; if no cell was added, log "queue held for the review" and stop. The review of Dec. 21 (11:37) decides `wall-clocks-20-inch`, the wave verdicts and a new candidate list; the 13:07 run is the first that can work from it.
