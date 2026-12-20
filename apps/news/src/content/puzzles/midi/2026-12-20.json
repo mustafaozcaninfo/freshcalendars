@@ -1,0 +1,532 @@
+{
+ "title": "Sun Day",
+ "editor": "Ian Livengood",
+ "publicationDate": "2026-12-20",
+ "constructors": [
+  "Kareem Ayas"
+ ],
+ "width": 10,
+ "height": 11,
+ "cells": [
+  "A",
+  "C",
+  "D",
+  "C",
+  null,
+  null,
+  "H",
+  "E",
+  "L",
+  "P",
+  "B",
+  "E",
+  "E",
+  "R",
+  null,
+  null,
+  "O",
+  "W",
+  "I",
+  "E",
+  "S",
+  "O",
+  "L",
+  "A",
+  "R",
+  "P",
+  "O",
+  "W",
+  "E",
+  "R",
+  null,
+  null,
+  null,
+  "Y",
+  "E",
+  "A",
+  "R",
+  null,
+  null,
+  null,
+  null,
+  null,
+  "C",
+  "O",
+  "M",
+  "M",
+  "A",
+  "S",
+  null,
+  null,
+  "C",
+  "O",
+  "A",
+  "L",
+  null,
+  null,
+  "Y",
+  "A",
+  "W",
+  "N",
+  "A",
+  "L",
+  "T",
+  "A",
+  null,
+  null,
+  "S",
+  "L",
+  "A",
+  "Y",
+  "F",
+  "I",
+  "N",
+  null,
+  null,
+  null,
+  null,
+  "I",
+  "N",
+  "C",
+  null,
+  "V",
+  "I",
+  "T",
+  "A",
+  "M",
+  "I",
+  "N",
+  "D",
+  null,
+  null,
+  "E",
+  "P",
+  "I",
+  "S",
+  "O",
+  "D",
+  "E",
+  "S",
+  null,
+  null,
+  null,
+  null,
+  "E",
+  "L",
+  "M",
+  "O",
+  null,
+  null,
+  null
+ ],
+ "clues": [
+  {
+   "direction": "Across",
+   "label": "1",
+   "text": "Rock band with aptly titled albums such as \"Power Up\" and \"Powerage\"",
+   "cells": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "5",
+   "text": "\"Thanks, you've been a great ___\"",
+   "cells": [
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "9",
+   "text": "Sam Adams or Dos Equis",
+   "cells": [
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "10",
+   "text": "Boo-boo",
+   "cells": [
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "11",
+   "text": "Energy created by the image in this puzzle",
+   "cells": [
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "14",
+   "text": "Time it takes Earth to revolve around this puzzle's image",
+   "cells": [
+    33,
+    34,
+    35,
+    36
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "15",
+   "text": ",,,",
+   "cells": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "17",
+   "text": "Stereotypical stocking stuffer for the naughty",
+   "cells": [
+    50,
+    51,
+    52,
+    53
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "19",
+   "text": "[This is sooo boring]",
+   "cells": [
+    56,
+    57,
+    58,
+    59
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "22",
+   "text": "Tall, in Spanish",
+   "cells": [
+    60,
+    61,
+    62,
+    63
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "23",
+   "text": "Off, as a dragon",
+   "cells": [
+    66,
+    67,
+    68,
+    69
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "24",
+   "text": "Bit of snorkeling gear",
+   "cells": [
+    70,
+    71,
+    72
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "25",
+   "text": "\"Monsters, ___\" (Pixar film)",
+   "cells": [
+    77,
+    78,
+    79
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "26",
+   "text": "Something produced when human skin is exposed to this puzzle's image",
+   "cells": [
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "31",
+   "text": "\"The Simpsons\" has over 800 of them",
+   "cells": [
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "32",
+   "text": "Fuzzy red \"Sesame Street\" character",
+   "cells": [
+    103,
+    104,
+    105,
+    106
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "1",
+   "text": "\"Washboard\" features",
+   "cells": [
+    0,
+    10,
+    20
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "2",
+   "text": "Corp. head",
+   "cells": [
+    1,
+    11,
+    21
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "3",
+   "text": "Keyboard key that is also a traditional state abbreviation",
+   "cells": [
+    2,
+    12,
+    22
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "4",
+   "text": "Brand of colorful markers",
+   "cells": [
+    3,
+    13,
+    23,
+    33,
+    43,
+    53,
+    63
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "5",
+   "text": "Cries of joy",
+   "cells": [
+    6,
+    16,
+    26,
+    36,
+    46,
+    56,
+    66
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "6",
+   "text": "[Gross!]",
+   "cells": [
+    7,
+    17,
+    27
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "7",
+   "text": "Make up stuff",
+   "cells": [
+    8,
+    18,
+    28
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "8",
+   "text": "___ diem",
+   "cells": [
+    9,
+    19,
+    29
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "12",
+   "text": "Sleep stage, in brief",
+   "cells": [
+    24,
+    34,
+    44
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "13",
+   "text": "H.R. lead on \"Archer\"",
+   "cells": [
+    25,
+    35,
+    45
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "15",
+   "text": "Temptation for a tabby or tom",
+   "cells": [
+    42,
+    52,
+    62,
+    72,
+    82,
+    92
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "16",
+   "text": "Solution for cleaning contact lenses",
+   "cells": [
+    47,
+    57,
+    67,
+    77,
+    87,
+    97
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "17",
+   "text": "Half-___ (coffee order)",
+   "cells": [
+    50,
+    60,
+    70
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "18",
+   "text": "Classic martini (or hummus) garnish",
+   "cells": [
+    51,
+    61,
+    71,
+    81,
+    91
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "20",
+   "text": "Sticks for magicians and T.S.A. agents",
+   "cells": [
+    58,
+    68,
+    78,
+    88,
+    98
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "21",
+   "text": "MoMA's home, for short",
+   "cells": [
+    59,
+    69,
+    79
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "27",
+   "text": "Even score",
+   "cells": [
+    83,
+    93,
+    103
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "28",
+   "text": "Silent way to communicate, for short",
+   "cells": [
+    84,
+    94,
+    104
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "29",
+   "text": "Certain parent",
+   "cells": [
+    85,
+    95,
+    105
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "30",
+   "text": "Words before a ring exchange",
+   "cells": [
+    86,
+    96,
+    106
+   ]
+  }
+ ]
+}
