@@ -100,7 +100,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [amazon-holiday-return-policy-2026-january-31, apple-black-friday-2026-shopping-event-november-27-30, christmas-eve-christmas-day-2026-store-hours]
+related: [amazon-holiday-return-policy-2026-january-31, apple-christmas-delivery-2026-order-by-december-22, christmas-eve-christmas-day-2026-store-hours]
 downloads:
   - group: "Apple Holiday Return Policy 2026 printables"
     title: "Apple Holiday Return Policy 2026: Return-By Dates"
