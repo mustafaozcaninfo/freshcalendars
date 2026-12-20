@@ -17,14 +17,14 @@ summary:
   - "Contexto #1558 is for Thursday, Dec. 24, 2026, and its secret word has 7 letters, four of them vowel letters, with one letter used twice."
   - "The top 30 sort into 7 milestone occasions, 7 meeting and show words, 7 people and memory words, 5 meals and outings and 4 school-tie words."
   - "Only the base verb form of a related word is in the game's 500 closest words; its plural, its -ed form and its -ing form are not."
-  - "Words for meeting again are a detour: together is rank 110, meet 208, return 323 and back 434."
+  - "Words for meeting again are a detour: together is rank 111, meet 209, return 324 and back 435."
 faq:
   - q: "What is the Contexto answer for Dec. 24, 2026?"
     a: "Spoiler: Reunion."
   - q: "Does Contexto rank the plural or other forms of Reunion?"
-    a: "Spoiler: only partly. Reunite is rank 19, but reunions, reunited and reuniting are not among the game's 500 closest words, and neither are union, unite or reconcile."
+    a: "Spoiler: only partly. Reunite is rank 20, but reunions, reunited and reuniting are not among the game's 500 closest words, and neither are union, unite or reconcile."
   - q: "Why is a misspelled word in the closest-words list for #1558?"
-    a: "Spoiler: the game ranks words by how they appear in text, and its list includes common misspellings. Aniversary is rank 126 and anniversay is rank 231, while the correct anniversary is rank 2."
+    a: "Spoiler: the game ranks words by how they appear in text, and its list includes common misspellings. Aniversary is rank 127 and anniversay is rank 232, while the correct anniversary is rank 3."
 sources:
   - title: "Contexto"
     url: "https://contexto.me/"
@@ -42,8 +42,8 @@ draft: false
 ## Hints for game #1558
 
 1. It has 7 letters, four of them vowel letters, and one letter appears twice.
-2. Think of people coming together: gathering is rank 1, and anniversary is rank 2.
-3. Think of a school tie: homecoming is rank 3, and alumnus is rank 5.
+2. Think of people coming together: gathering is rank 2, and anniversary is rank 3.
+3. Think of a school tie: homecoming is rank 4, and alumnus is rank 6.
 
 Planning the holiday week? The [December 2026 calendar](/december-calendars.html) and the [January 2027 calendar](/january-calendars.html) are free to print. Yesterday's puzzle is on the [game #1557 page](/news/contexto-answer-hints-december-23-2026-1557/).
 
@@ -61,13 +61,13 @@ This ranking is tidy. Nearly every close word is an event, a person or a memory,
 
 | Group | Words | Why it sits near the answer |
 |---|---|---|
-| Milestone occasions | anniversary (2), celebration (4), wedding (6), birthday (7), honeymoon (20), holiday (26), ceremony (30) | Dated occasions that bring a crowd together. |
-| Meetings and shows | gathering (1), event (10), weekend (11), concert (13), meeting (14), fundraiser (22), rehearsal (23) | Plain words for an organized get-together. |
-| People and memory | family (12), friend (15), attend (16), memorable (21), memory (24), farewell (25), date (28) | Who comes, and what stays with them afterward. |
-| Meals and outings | dinner (8), picnic (17), outing (18), banquet (27), potluck (29) | Where the group sits down together. |
-| School ties | homecoming (3), alumnus (5), graduation (9), reunite (19) | The school-year sense of coming back. |
+| Milestone occasions | anniversary (3), celebration (5), wedding (7), birthday (8), honeymoon (21), holiday (27), ceremony (31) | Dated occasions that bring a crowd together. |
+| Meetings and shows | gathering (2), event (11), weekend (12), concert (14), meeting (15), fundraiser (23), rehearsal (24) | Plain words for an organized get-together. |
+| People and memory | family (13), friend (16), attend (17), memorable (22), memory (25), farewell (26), date (29) | Who comes, and what stays with them afterward. |
+| Meals and outings | dinner (9), picnic (18), outing (19), banquet (28), potluck (30) | Where the group sits down together. |
+| School ties | homecoming (4), alumnus (6), graduation (10), reunite (20) | The school-year sense of coming back. |
 
-Seven words fill each of the first three groups, and school ties is the smallest at 4. Anniversary (2) and celebration (4) are the longest neighbors at 11 letters, and date (28) is the shortest at 4. Nine of the 30 share the answer's 7 letters: alumnus, wedding, weekend, concert, meeting, reunite, holiday, banquet and potluck.
+Seven words fill each of the first three groups, and school ties is the smallest at 4. Anniversary (3) and celebration (5) are the longest neighbors at 11 letters, and date (29) is the shortest at 4. Nine of the 30 share the answer's 7 letters: alumnus, wedding, weekend, concert, meeting, reunite, holiday, banquet and potluck.
 
 ## Near-miss check: which forms of the word does the game rank?
 
@@ -83,12 +83,12 @@ A reader who types a close cousin of the secret word often gets nothing useful, 
 | unite | not in the 500 |
 | reconcile | not in the 500 |
 
-Only the base verb made the list. The plural and the other inflected forms did not. The same holds for people-words: alumnus is rank 5, alumna is 56 and alums is 354.
+Only the base verb made the list. The plural and the other inflected forms did not. The same holds for people-words: alumnus is rank 6, alumna is 57 and alums is 355.
 
-The list also keeps common misspellings. Aniversary sits at rank 126 and anniversay at 231, both far behind the correct spelling at rank 2.
+The list also keeps common misspellings. Aniversary sits at rank 127 and anniversay at 232, both far behind the correct spelling at rank 3.
 
 ## Two tempting wrong paths in #1558
 
-**The meeting-again path.** The word is about meeting again, so again is the natural guess, and it is not among the 500 words at all. Together is rank 110, meet 208, return 323 and back 434.
+**The meeting-again path.** The word is about meeting again, so again is the natural guess, and it is not among the 500 words at all. Together is rank 111, meet 209, return 324 and back 435.
 
-**The school path.** Homecoming and alumnus are close, but the classroom is not. Classmate is rank 31, school is 85, high school (written as one word) is 109 and class is 317.
+**The school path.** Homecoming and alumnus are close, but the classroom is not. Classmate is rank 32, school is 86, high school (written as one word) is 110 and class is 318.
