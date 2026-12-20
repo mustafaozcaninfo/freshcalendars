@@ -118,7 +118,7 @@ draft: false
 
 **Everton host Manchester City and Liverpool host Crystal Palace in the Carabao Cup semi-final first legs, played in the midweek of Jan. 12-13, 2027, Sky Sports reported on Dec. 18, 2026.** The second legs are on Feb. 2-3 and the final is on Sunday, Mar. 21, 2027. Kick-off times are not yet announced.
 
-The draw was made live on Sky Sports on Thursday, Dec. 17, after Fleetwood Town v Everton, Yahoo Sports reported. Manchester City are the holders, according to Sky Sports. The table has each leg and who shows it; a printable with blank kick-off, score and aggregate columns is further down.
+The draw was made live on Sky Sports on Thursday, Dec. 17, after Fleetwood Town v Everton, Yahoo Sports reported. Manchester City are the holders, according to Sky Sports. The table has each leg and who shows it; a printable with blank kick-off, score and aggregate columns is further down. Everton's other January games are in the [Everton fixtures guide](/news/everton-fixtures-january-2027-kick-off-times-tv/).
 
 ## Carabao Cup semi-final fixtures, both legs
 
