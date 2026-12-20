@@ -103,7 +103,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "printable weekly calendar"
-related: [san-antonio-spurs-schedule-january-2027-game-times-tv-printable, dallas-mavericks-schedule-january-2027-game-times-tv-printable, oklahoma-city-thunder-schedule-january-2027-game-times-tv-printable]
+related: [san-antonio-spurs-schedule-january-2027-game-times-tv-printable, dallas-mavericks-schedule-january-2027-game-times-tv-printable, minnesota-timberwolves-schedule-january-2027-game-times-tv-printable]
 draft: false
 ---
 

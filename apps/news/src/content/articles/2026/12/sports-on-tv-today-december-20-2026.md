@@ -108,7 +108,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [sports-on-tv-today-december-19-2026, sunday-night-football-tonight-lions-vikings-snf-december-20-2026, sports-on-tv-today-december-21-2026]
+related: [sunday-night-football-tonight-lions-vikings-snf-december-20-2026, sports-on-tv-today-december-21-2026, sports-on-tv-today-december-22-2026]
 draft: false
 downloads:
   - group: "Sports on TV Sunday printables"

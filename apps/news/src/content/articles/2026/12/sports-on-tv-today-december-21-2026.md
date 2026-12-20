@@ -94,7 +94,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [sports-on-tv-today-december-20-2026, monday-night-football-tonight-patriots-chiefs-mnf-december-21-2026, college-football-bowl-schedule-2026-27-dates-times-tv-cfp]
+related: [sports-on-tv-today-december-20-2026, monday-night-football-tonight-patriots-chiefs-mnf-december-21-2026, sports-on-tv-today-december-22-2026]
 draft: false
 downloads:
   - group: "Sports on TV Monday printables"
