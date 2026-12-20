@@ -97,7 +97,7 @@ internalLinks:
     label: "printable weekly calendar"
   - href: "/when-is/martin-luther-king-jr-day/"
     label: "When is Martin Luther King Jr. Day?"
-related: [knicks-schedule-december-2026-game-times-tv-christmas-printable, lakers-schedule-january-2027-game-times-tv-printable, atlanta-hawks-schedule-january-2027-game-times-tv-printable]
+related: [knicks-schedule-december-2026-game-times-tv-christmas-printable, brooklyn-nets-schedule-january-2027-game-times-tv-printable, atlanta-hawks-schedule-january-2027-game-times-tv-printable]
 draft: false
 ---
 
