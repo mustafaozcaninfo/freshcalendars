@@ -1,9 +1,9 @@
 ---
 title: "Simbang Gabi 2026: Dec. 16-24, With Diocese of Arlington Mass Times"
-description: "Simbang Gabi 2026 runs Dec. 16-24. Weekdays for all nine nights, 40 Diocese of Arlington Mass times and a printable nine-night tracker."
+description: "Simbang Gabi 2026 runs Dec. 16-24. Weekdays for all nine nights, 41 Diocese of Arlington Mass times and a printable nine-night tracker."
 type: explainer
 publishedAt: "2026-11-19T18:38:00-05:00"
-updatedAt: "2026-12-04T09:24:00-05:00"
+updatedAt: "2026-12-20T13:20:00-05:00"
 authors: [christina-gerland]
 category: holidays
 dateline: "Arlington, Va."
@@ -22,7 +22,7 @@ hero:
 summary:
   - "The nine-day Simbang Gabi in the Philippines begins Dec. 16, 2026 and ends Dec. 24, 2026, per the Archdiocese of Manila's guidelines reported on Nov. 13."
   - "Dec. 16 is a Wednesday and Dec. 24 is a Thursday, Christmas Eve."
-  - "The Diocese of Arlington in Virginia lists 40 Masses from Tuesday, Dec. 15 to Thursday, Dec. 24; St. Leo the Great in Fairfax holds 5:00 a.m. Masses on nine straight days and Holy Family in Woodbridge lists 9:00 a.m. Masses on eight dates."
+  - "The Diocese of Arlington in Virginia lists 41 Masses from Tuesday, Dec. 15 to Thursday, Dec. 24; St. Leo the Great in Fairfax holds 5:00 a.m. Masses on nine straight days and Holy Family in Woodbridge lists 9:00 a.m. Masses on eight dates."
   - "Manila's circular lets evening Masses begin as early as 6 p.m. and says dawn celebrations may start at 5:30 a.m."
 faq:
   - q: "What is the difference between Simbang Gabi and Misa de Gallo?"
@@ -112,7 +112,7 @@ assets:
           labels: ["Parish I will attend", "Mass time", "Who is coming with me", "Sweets to bring after Mass"]
 ---
 
-**Simbang Gabi 2026 begins Wednesday, Dec. 16 and ends Thursday, Dec. 24, under the Archdiocese of Manila's 2026 guidelines, as a Philippine broadcaster reported on Nov. 13, 2026.** The United States Conference of Catholic Bishops (USCCB) describes the same novena as running from Dec. 16 until Christmas Eve. In the Diocese of Arlington in Virginia, the Mass list printed on its Simbang Gabi 2026 page starts a night earlier, on Tuesday, Dec. 15, and holds 40 Masses through Dec. 24. The tables give the weekday for every night and each Arlington parish time, and a printable tracker is at the end.
+**Simbang Gabi 2026 begins Wednesday, Dec. 16 and ends Thursday, Dec. 24, under the Archdiocese of Manila's 2026 guidelines, as a Philippine broadcaster reported on Nov. 13, 2026.** The United States Conference of Catholic Bishops (USCCB) describes the same novena as running from Dec. 16 until Christmas Eve. In the Diocese of Arlington in Virginia, the Mass list printed on its Simbang Gabi 2026 page starts a night earlier, on Tuesday, Dec. 15, and holds 41 Masses through Dec. 24. The tables give the weekday for every night and each Arlington parish time, and a printable tracker is at the end.
 
 ## What are the Simbang Gabi 2026 dates?
 
@@ -123,7 +123,7 @@ The table adds the weekdays and the number of Masses the Diocese of Arlington li
 | Night | Date | Weekday | Arlington Masses listed |
 |---|---|---|---|
 | Opening evening | Dec. 15 | Tuesday | 3 |
-| 1 | Dec. 16 | Wednesday | 2 |
+| 1 | Dec. 16 | Wednesday | 3 |
 | 2 | Dec. 17 | Thursday | 6 |
 | 3 | Dec. 18 | Friday | 9 |
 | 4 | Dec. 19 | Saturday | 8 |
@@ -135,7 +135,7 @@ The table adds the weekdays and the number of Masses the Diocese of Arlington li
 
 ## What are the Simbang Gabi Mass times in the Diocese of Arlington?
 
-The [Catholic Diocese of Arlington's Simbang Gabi 2026 page](https://www.arlingtondiocese.org/simbanggabi2026/), read Dec. 4, 2026, prints the schedule below. The page spells one parish "Annadale"; the town is Annandale. It also labels Dec. 24 as a Wednesday, but Dec. 24, 2026 is a Thursday. The diocese asks readers to "keep checking" its page "for any updates and additional dates."
+The [Catholic Diocese of Arlington's Simbang Gabi 2026 page](https://www.arlingtondiocese.org/simbanggabi2026/), read Dec. 20, 2026, prints the schedule below. The page spells one parish "Annadale"; the town is Annandale. It also labels Dec. 24 as a Wednesday, but Dec. 24, 2026 is a Thursday. The diocese asks readers to "keep checking" its page "for any updates and additional dates."
 
 | Parish | Date | Time (ET) | Note on the diocese page |
 |---|---|---|---|
@@ -143,6 +143,7 @@ The [Catholic Diocese of Arlington's Simbang Gabi 2026 page](https://www.arlingt
 | St. Theresa, Ashburn | Tue., Dec. 15 | 7:00 p.m. | |
 | St. Leo the Great, Fairfax | Wed., Dec. 16 to Thu., Dec. 24 | 5:00 a.m. | Listed on each of the nine dates |
 | Holy Family, Woodbridge | Tue., Dec. 15 to Sat., Dec. 19 and Mon., Dec. 21 to Wed., Dec. 23 | 9:00 a.m. | Listed on eight dates: Dec. 15-19 and 21-23 |
+| St. Robert Bellarmine, Fairfax | Wed., Dec. 16 | 7:00 p.m. | |
 | Christ the Redeemer, Sterling | Thu., Dec. 17 | 6:00 p.m. | |
 | Our Lady of Good Counsel, Vienna | Thu., Dec. 17 | 7:00 p.m. | |
 | Corpus Christi, Aldie | Thu., Dec. 17 | 7:00 p.m. | |

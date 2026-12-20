@@ -3,7 +3,7 @@ title: "Boots Christmas Opening Hours 2026: 750+ Open, Order by Dec. 17"
 description: "Over 750 Boots pharmacies open on festive bank holidays in 2026, trade press reports; order repeat prescriptions by Dec. 17. Dec. 24 to Jan. 4 table."
 type: news
 publishedAt: "2026-12-03T18:38:00-05:00"
-updatedAt: "2026-12-19T11:26:00-05:00"
+updatedAt: "2026-12-20T13:25:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["boots christmas opening times 2026", "boots boxing day opening hours", "is boots open on christmas day", "pharmacies open christmas day 2026 uk"]
@@ -114,6 +114,10 @@ sources:
     url: "https://www.england.nhs.uk/south-east/wp-content/uploads/sites/45/2026/12/Isle-of-Wight-Pharmacy-Opening-Times-Winter-BH-2026-27.pdf"
     publisher: "NHS England"
     date: "2026-12-08"
+  - title: "Winter 2026-27 Bank Holiday Pharmacy Opening Hours: Portsmouth and Southampton"
+    url: "https://www.england.nhs.uk/south-east/wp-content/uploads/sites/45/2026/12/Hampshire-Pharmacy-Opening-Times-Winter-BH-2026-27.pdf"
+    publisher: "NHS England South East"
+    date: "2026-12-08"
   - title: "Find a pharmacy"
     url: "https://www.nhs.uk/service-search/pharmacy/find-a-pharmacy"
     publisher: "NHS"
@@ -148,7 +152,7 @@ downloads:
 draft: false
 ---
 
-**Over 750 Boots pharmacies will stay open over the 2026 festive bank holidays, Retail Times reported on Dec. 9, 2026, and Boots wants repeat prescriptions ordered before Thursday, Dec. 17.** The Pharmacist (Dec. 14, 2026) agrees. Boots has not published chain-wide hours for Dec. 24 to Jan. 4, so every chain-wide hour in the first table is marked not yet announced. National Health Service (NHS) England's regional rotas do list some branches: the [Isle of Wight table](#boots-isle-of-wight-bank-holiday-hours) below has seven Boots stores, all closed on Christmas Day. Boots' own newsroom shows no 2026 festive item, so the chain-wide figures come from the two trade titles.
+**Over 750 Boots pharmacies will stay open over the 2026 festive bank holidays, Retail Times reported on Dec. 9, 2026, and Boots wants repeat prescriptions ordered before Thursday, Dec. 17.** The Pharmacist (Dec. 14, 2026) agrees. Boots has not published chain-wide hours for Dec. 24 to Jan. 4, so every chain-wide hour in the first table is marked not yet announced. National Health Service (NHS) England's regional rotas do list some branches: the [Isle of Wight, Portsmouth and Southampton tables](#boots-bank-holiday-hours-in-the-isle-of-wight-portsmouth-and-southampton) below list 14 Boots stores, all closed on Christmas Day. Boots' own newsroom shows no 2026 festive item, so the chain-wide figures come from the two trade titles.
 
 ## Boots pharmacy dates from Christmas Eve 2026 to Jan. 4
 
@@ -165,9 +169,9 @@ Weekdays and bank holidays come from the [GOV.UK bank holiday list](https://www.
 | Fri., Jan. 1, 2027, New Year's Day | Yes | Pharmacies open; Boots Online Doctor on a reduced service | Retail Times: selected stores open; Online Doctor reduced service |
 | Mon., Jan. 4, 2027 | Scotland only (2nd January substitute day) | No hours published | Not yet announced |
 
-## Boots Isle of Wight bank holiday hours
+## Boots bank holiday hours in the Isle of Wight, Portsmouth and Southampton
 
-NHS England South East lists Boots branches in its winter 2026-27 bank holiday pharmacy rota for the Isle of Wight. The document says details are correct at publishing but subject to change, so confirm with the branch. Every Boots branch listed is closed on Christmas Day; Newport and Ryde open on Monday, Dec. 28, and Newport also opens on New Year's Day. This covers the Isle of Wight only; other areas have their own rotas, and no other area's hours are listed here.
+NHS England South East lists Boots branches in its winter 2026-27 bank holiday pharmacy rota for the Isle of Wight. The document says details are correct at publishing but subject to change, so confirm with the branch. Every Boots branch listed is closed on Christmas Day; Newport and Ryde open on Monday, Dec. 28, and Newport also opens on New Year's Day. Portsmouth and Southampton follow in the next two tables; other areas have their own rotas, and their hours are not listed here.
 
 | Branch | Fri., Dec. 25 | Sat., Dec. 26 | Mon., Dec. 28 | Fri., Jan. 1, 2027 |
 |---|---|---|---|---|
@@ -180,6 +184,22 @@ NHS England South East lists Boots branches in its winter 2026-27 bank holiday p
 | Ventnor | Closed | 9 a.m. to 1:30 p.m. and 2 p.m. to 5:30 p.m. | Closed | Closed |
 
 Source: [NHS England South East, Isle of Wight pharmacy opening times, winter 2026-27](https://www.england.nhs.uk/south-east/wp-content/uploads/sites/45/2026/12/Isle-of-Wight-Pharmacy-Opening-Times-Winter-BH-2026-27.pdf), uploaded December 2026.
+
+### Boots in Portsmouth and Southampton
+
+The same NHS England South East rota lists seven more Boots the Chemists branches in Portsmouth and Southampton. Its note reads: "The pharmacies listed below should be open as shown. The details are correct at the time of publishing but are subject to change." All seven are closed on Christmas Day. On Fri., Jan. 1, 2027, only Gunwharf Quays and Above Bar Street open.
+
+| Branch | Fri., Dec. 25 | Sat., Dec. 26 | Mon., Dec. 28 | Fri., Jan. 1, 2027 |
+|---|---|---|---|---|
+| 194-204 Commercial Road, Portsmouth PO1 1HB (02392 825248) | Closed | 9 a.m. to 5:30 p.m. | 9 a.m. to 5:30 p.m. | Closed |
+| 31/33 Palmerston Road, Southsea PO5 3QQ (02392 821046) | Closed | 9 a.m. to 1:15 p.m. and 1:30 p.m. to 5:30 p.m. | Closed | Closed |
+| Unit 85a & B, Gunwharf Quays, Portsmouth PO1 3TZ (02392 750223) | Closed | 9:30 a.m. to 6 p.m. | 10 a.m. to 5:30 p.m. | 10 a.m. to 6 p.m. |
+| 233 Portswood Road, Portswood SO17 2NF (02380 554217) | Closed | 9 a.m. to 1 p.m. and 2 p.m. to 5:30 p.m. | Closed | Closed |
+| West Quay Retail Park, Southampton SO15 1BA (02380 335622) | Closed | 8 a.m. to 9 p.m. | 9 a.m. to 6 p.m. | Closed |
+| 19-29 Above Bar Street, Southampton SO14 7DX (02380 333983) | Closed | 9 a.m. to 6 p.m. | 8 a.m. to 6 p.m. | 8 a.m. to 6 p.m. |
+| 9-11 High Street, Shirley, Southampton SO15 3NJ (02380 772181) | Closed | 9 a.m. to 5:30 p.m. | Closed | Closed |
+
+Source: [NHS England South East, Winter 2026-27 Bank Holiday Pharmacy Opening Hours: Portsmouth and Southampton](https://www.england.nhs.uk/south-east/wp-content/uploads/sites/45/2026/12/Hampshire-Pharmacy-Opening-Times-Winter-BH-2026-27.pdf), PDF created Dec. 8, 2026.
 
 ## Is Boots open on Christmas Day 2026?
 
