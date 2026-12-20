@@ -130,7 +130,7 @@ Arsenal host Newcastle United at Emirates Stadium on Saturday, Jan. 23 at 17:30 
 
 ## Why are four Sunday games at 14:00?
 
-Crystal Palace v Tottenham Hotspur, Everton v Brentford, Nottingham Forest v Bournemouth and Sunderland v Coventry City all start at 14:00 UK time (9 a.m. ET) on Sky Sports. The league marks the Palace, Forest and Sunderland games as moved "due to Palace, Bournemouth and Sunderland's matches in European competition the preceding Thursday". Liverpool and Manchester United then play at 16:30 (11:30 a.m. ET).
+Crystal Palace v Tottenham Hotspur, Everton v Brentford, Nottingham Forest v Bournemouth and Sunderland v Coventry City all start at 14:00 UK time (9 a.m. ET) on Sky Sports. The league marks the Palace, Forest and Sunderland games as moved "due to Palace, Bournemouth and Sunderland's matches in European competition the preceding Thursday". Liverpool and Manchester United then play at 16:30 (11:30 a.m. ET). The [Sunderland fixtures guide](/news/sunderland-fixtures-january-2027-kick-off-times-tv/) has all eight of that club's January games.
 
 ## Which Premier League games are on US TV from Jan. 23?
 
