@@ -93,7 +93,7 @@ internalLinks:
     label: "When is Christmas?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [lego-advent-calendars-2026-prices-whats-inside, harry-and-david-christmas-delivery-2026-express-order-by-december-21-23, usps-holiday-shipping-deadlines-2026]
+related: [lego-advent-calendars-2026-prices-whats-inside, nike-christmas-delivery-2026-fastest-order-by-december-23, usps-holiday-shipping-deadlines-2026]
 draft: false
 downloads:
   - group: "LEGO Christmas 2026 Order Deadlines printables"

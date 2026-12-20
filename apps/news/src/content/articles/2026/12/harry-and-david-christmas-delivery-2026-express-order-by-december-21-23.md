@@ -81,7 +81,7 @@ internalLinks:
     label: "When is Christmas?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [omaha-steaks-christmas-delivery-2026-order-by-december-21, fedex-ups-holiday-shipping-deadlines-2026-christmas, godiva-christmas-delivery-2026-next-day-order-by-december-22]
+related: [omaha-steaks-christmas-delivery-2026-order-by-december-21, fedex-ups-holiday-shipping-deadlines-2026-christmas, brooklinen-christmas-delivery-2026-rush-order-by-december-22]
 draft: false
 downloads:
   - group: "Harry & David Christmas 2026 Order Deadlines printables"

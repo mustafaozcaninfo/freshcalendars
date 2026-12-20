@@ -86,7 +86,7 @@ internalLinks:
     label: "When is Christmas?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [shutterfly-christmas-deadline-2026-super-rush-by-december-21, usps-holiday-shipping-deadlines-2026, christmas-card-list-printable-2026-mailing-deadlines]
+related: [shutterfly-christmas-deadline-2026-super-rush-by-december-21, hallmark-christmas-delivery-2026-rush-order-by-december-21, usps-holiday-shipping-deadlines-2026]
 draft: false
 downloads:
   - group: "Vistaprint Christmas 2026 Order Deadlines printables"
