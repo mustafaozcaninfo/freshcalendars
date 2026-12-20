@@ -128,5 +128,9 @@
  "21-inch-digital-calendars-under-250": {"say": "With a little more to spend, see [21 inch digital calendars under $250].", "from": ["21-inch-digital-calendars-under-200", "21-inch-digital-calendars-no-subscription"]},
  "wall-mounted-15-inch-digital-calendars": {"say": "For what each listing puts in the box for hanging, see [15 inch digital calendars with a wall mount].", "from": ["15-inch-digital-calendars-no-subscription", "15-inch-digital-calendars-under-150"]},
  "one-page-per-day-planners-under-20": {"say": "On a tighter budget, see [2027 one page per day planners under $20].", "from": ["one-page-per-day-planners", "daily-planners-under-20"]},
- "leather-cover-appointment-books-15-minute": {"say": "For a leather-look cover, see [leather appointment books with 15-minute slots].", "from": ["appointment-books-15-minute-slots", "appointment-books-8-5-x-11"]}
+ "leather-cover-appointment-books-15-minute": {"say": "For a leather-look cover, see [leather appointment books with 15-minute slots].", "from": ["appointment-books-15-minute-slots", "appointment-books-8-5-x-11"]},
+ "15-inch-digital-calendars-with-chore-chart": {"say": "For the 15 inch screens alone, see [15 inch digital calendars with a chore chart].", "from": ["digital-calendars-with-chore-chart", "digital-chore-chart-calendars-under-150"]},
+ "a5-one-page-per-day-planners": {"say": "For the A5 books alone, see [A5 one page per day planners for 2027].", "from": ["one-page-per-day-planners", "one-page-per-day-planners-under-20"]},
+ "three-year-monthly-planners-under-15": {"say": "For 36 months in one book, see [2027-2029 three year monthly planners under $15].", "from": ["two-year-monthly-planners-under-10", "five-year-monthly-planners"]},
+ "vertical-weekly-planners": {"say": "For the books that set each day in a column, see [vertical weekly planners for 2027].", "from": ["weekly-planners-with-hourly-time-slots", "vertical-vs-horizontal-weekly-planner-layout"]}
 }

@@ -55,7 +55,7 @@
    "type": "best",
    "query": "15 inch digital calendar with chore chart",
    "lane": "pilot",
-   "done": false
+   "done": "2026-12-20"
   },
   {
    "slug": "appointment-books-4-column",
@@ -102,7 +102,7 @@
    "query": "a5 daily planner one page per day 2027",
    "lane": "pilot",
    "supply": 10,
-   "done": false
+   "done": "2026-12-20"
   },
   {
    "slug": "echo-show-21-alternatives-for-a-family-calendar",
