@@ -120,7 +120,7 @@ Manchester City host Arsenal at the Etihad Stadium on Sunday, Jan. 31 at 16:30 U
 
 ## What time is Liverpool v Everton?
 
-Liverpool host Everton at Anfield on Saturday, Jan. 30 at 12:30 UK time, 7:30 a.m. ET (4:30 a.m. PT), on TNT Sports. Later that day Chelsea host Nottingham Forest at 17:30 (12:30 p.m. ET) on Sky Sports.
+Liverpool host Everton at Anfield on Saturday, Jan. 30 at 12:30 UK time, 7:30 a.m. ET (4:30 a.m. PT), on TNT Sports. Later that day Chelsea host Nottingham Forest at 17:30 (12:30 p.m. ET) on Sky Sports. Forest's other January games are in the [Nottingham Forest fixtures guide](/news/nottingham-forest-fixtures-january-2027-kick-off-times-tv/).
 
 ## Why are four Sunday games at 14:00?
 

@@ -129,7 +129,7 @@ The US channel for each game is not yet announced as of Dec. 15, 2026. The Premi
 
 ## What comes before these games?
 
-The previous round runs Tuesday, Jan. 5 to Thursday, Jan. 7; see the [Jan. 5-7 fixtures guide](/news/premier-league-fixtures-january-5-7-2027-kickoff-times-tv/) and the [Dec. 29-Jan. 3 fixtures guide](/news/premier-league-fixtures-december-29-january-3-2027-kickoff-times-tv/). The [FA Cup third round guide](/news/fa-cup-third-round-2027-date-draw-fixtures/) covers the cup.
+The previous round runs Tuesday, Jan. 5 to Thursday, Jan. 7; see the [Jan. 5-7 fixtures guide](/news/premier-league-fixtures-january-5-7-2027-kickoff-times-tv/) and the [Dec. 29-Jan. 3 fixtures guide](/news/premier-league-fixtures-december-29-january-3-2027-kickoff-times-tv/). The [FA Cup third round guide](/news/fa-cup-third-round-2027-date-draw-fixtures/) covers the cup. Brentford's Monday game has its own page in the [Brighton fixtures guide](/news/brighton-fixtures-january-2027-kick-off-times-tv/).
 
 ## Premier League Jan. 16-18 printable
 
