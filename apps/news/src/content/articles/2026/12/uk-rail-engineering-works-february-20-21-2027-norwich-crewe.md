@@ -83,7 +83,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [uk-rail-engineering-works-february-13-14-2027-crewe-brighton, uk-rail-engineering-works-february-6-7-2027-redhill]
+related: [uk-rail-engineering-works-february-13-14-2027-crewe-brighton, uk-rail-engineering-works-february-6-7-2027-redhill, uk-rail-engineering-works-february-22-26-2027-stirling]
 downloads:
   - group: "UK Rail Engineering Works printables"
     title: "UK Rail Engineering Works, Feb. 20 to 21, 2027"
