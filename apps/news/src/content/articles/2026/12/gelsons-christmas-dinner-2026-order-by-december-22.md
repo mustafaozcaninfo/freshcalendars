@@ -105,7 +105,7 @@ internalLinks:
     label: "When is Christmas?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [whole-foods-christmas-dinner-2026-order-by-december-22, fresh-market-christmas-dinner-2026-order-by-december-21, safeway-christmas-dinner-2026-order-by-dates-holiday-meals]
+related: [whole-foods-christmas-dinner-2026-order-by-december-22, fresh-market-christmas-dinner-2026-order-by-december-21, ajs-fine-foods-holiday-dinners-2026-reserve-by-december-22]
 downloads:
   - group: "Gelson's Christmas Dinner 2026 printables"
     title: "Gelson's Christmas Dinner 2026: Prices and Order-By Date"
