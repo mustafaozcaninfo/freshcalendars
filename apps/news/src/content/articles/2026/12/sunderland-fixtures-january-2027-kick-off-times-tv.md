@@ -152,3 +152,5 @@ A U.S. channel for each game is not yet confirmed as of Dec. 19, 2026. The UK ch
 ## Printable Sunderland fixtures for January 2027
 
 The one-page "Sunderland Fixtures, January 2027" PDF lists all 8 games with UK time, ET, Central, Mountain and Pacific Time columns, the UK channel where one is listed and a score box. The two Europa League games show a time to be announced. Keep it beside the [January 2027 printable calendar](/january-calendars.html) or the [printable weekly calendar](/printable-weekly-calendar.html).
+
+Sunderland's opening game, at home to Hull City on Jan. 2, is also in the [Hull City fixtures guide](/news/hull-city-fixtures-january-2027-kick-off-times-tv/).

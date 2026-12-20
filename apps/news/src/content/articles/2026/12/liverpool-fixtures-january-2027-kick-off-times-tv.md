@@ -150,7 +150,7 @@ NBC Sports said on Dec. 18, 2026 that all 380 Premier League games air across NB
 
 Three have a confirmed UK broadcaster in the sources: Sunderland v Liverpool on Sky Sports (Jan. 5), Manchester United v Liverpool on Sky Sports (Jan. 24) and Liverpool v Everton on TNT Sports (Jan. 30). The FA Cup tie at Nottingham Forest on Jan. 9 is on BBC One and TNT Sports 2, and the FA also lists HBO Max and iPlayer.
 
-The Jan. 2 and Jan. 16 league games show no broadcaster, which leaves them with the default 15:00 start. Sky Sports said on Dec. 18 that all Carabao Cup semi-finals are live on Sky Sports; the day and kick-off of Liverpool's home leg are not set. The Champions League times for Inter and RC Lens come from Liverpool FC, which says "All kick-off times are UK." The UEFA fixture list dates the Inter game "19/01/2027". The UK channel for those two games is not confirmed.
+The Jan. 2 and Jan. 16 league games show no broadcaster, which leaves them with the default 15:00 start. The Jan. 2 opponent has its own month in the [Coventry City fixtures guide](/news/coventry-fixtures-january-2027-kick-off-times-tv/). Sky Sports said on Dec. 18 that all Carabao Cup semi-finals are live on Sky Sports; the day and kick-off of Liverpool's home leg are not set. The Champions League times for Inter and RC Lens come from Liverpool FC, which says "All kick-off times are UK." The UEFA fixture list dates the Inter game "19/01/2027". The UK channel for those two games is not confirmed.
 
 ## When is the Carabao Cup semi-final against Crystal Palace?
 

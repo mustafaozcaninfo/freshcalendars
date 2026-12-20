@@ -156,3 +156,5 @@ A U.S. channel for each game is not yet confirmed as of Dec. 19, 2026. The UK ch
 ## Printable Nottingham Forest fixtures for January 2027
 
 The one-page "Nottingham Forest Fixtures, January 2027" PDF lists all 6 games with UK time, ET, Central, Mountain and Pacific Time columns, the UK channel where one is listed and a score box. Keep it beside the [January 2027 printable calendar](/january-calendars.html) or the [printable weekly calendar](/printable-weekly-calendar.html).
+
+Forest's Jan. 5 visitors have their own month in the [Hull City fixtures guide](/news/hull-city-fixtures-january-2027-kick-off-times-tv/).

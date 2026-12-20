@@ -136,7 +136,7 @@ The UK channels are Sky Sports and Turner Network Television (TNT) Sports. The t
 | Sun., Jan. 24 | Premier League | Everton v Brentford | 14:00 | 9 a.m. | Sky Sports |
 | Sat., Jan. 30 | Premier League | Liverpool v Everton | 12:30 | 7:30 a.m. | TNT Sports |
 
-Three of the seven are at home and four are away. Home games are Aston Villa, Manchester City and Brentford; the away games are Leeds, Wolverhampton Wanderers, Coventry City and Liverpool. The Premier League lists all January fixtures in GMT with a 15:00 default, so the 12:30 and 14:00 starts are listed times.
+Three of the seven are at home and four are away. Home games are Aston Villa, Manchester City and Brentford; the away games are Leeds, Wolverhampton Wanderers, Coventry City and Liverpool. The Premier League lists all January fixtures in GMT with a 15:00 default, so the 12:30 and 14:00 starts are listed times. Brentford's other January games are in the [Brentford fixtures guide](/news/brentford-fixtures-january-2027-kick-off-times-tv/).
 
 ## Which Everton games are on Sky Sports and TNT Sports?
 

@@ -98,7 +98,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "printable weekly calendar"
-related: [everton-fixtures-january-2027-kick-off-times-tv, chelsea-fixtures-january-2027-kick-off-times-tv, premier-league-fixtures-january-5-7-2027-kickoff-times-tv]
+related: [everton-fixtures-january-2027-kick-off-times-tv, coventry-fixtures-january-2027-kick-off-times-tv, premier-league-fixtures-january-5-7-2027-kickoff-times-tv]
 downloads:
   - group: "Leeds Fixtures printables"
     title: "Leeds Fixtures, January 2027"

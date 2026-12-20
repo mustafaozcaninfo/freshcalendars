@@ -130,7 +130,7 @@ The table gives each game in UK time (Greenwich Mean Time, GMT) and Eastern Time
 | Thu., Jan. 28 | Europa League, league phase | Salzburg v Crystal Palace | 20:00 (21:00 CET) | 3 p.m. | Not listed |
 | Sun., Jan. 31 | Premier League | Hull City v Crystal Palace | 14:00 | 9 a.m. | Sky Sports |
 
-Three of the nine are at home and six are away. Home games are Chelsea, Sparta Praha and Spurs; the away games are Brentford, Leeds United, Liverpool twice, Salzburg and Hull City. The Premier League's amendments list all fixtures in GMT with 15:00 as the kick-off unless another time is given, so the 15:00 starts at Brentford and Liverpool are the league's default, with no channel listed.
+Three of the nine are at home and six are away. Home games are Chelsea, Sparta Praha and Spurs; the away games are Brentford, Leeds United, Liverpool twice, Salzburg and Hull City. The Premier League's amendments list all fixtures in GMT with 15:00 as the kick-off unless another time is given, so the 15:00 starts at Brentford and Liverpool are the league's default, with no channel listed. The Jan. 2 hosts have their own month in the [Brentford fixtures guide](/news/brentford-fixtures-january-2027-kick-off-times-tv/).
 
 ## Which Crystal Palace games are on Sky Sports and HBO Max?
 
