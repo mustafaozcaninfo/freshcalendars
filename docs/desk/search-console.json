@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T09:13:51.688Z",
+ "generatedAt": "2026-12-20T15:15:39.387Z",
  "site": "sc-domain:freshcalendars.com",
  "windows": [
   {
@@ -135,7 +135,7 @@
  "gate": [
   {
    "rule": "At least 60% of /news/ URLs published 7 to 21 days ago are indexed",
-   "value": "95% (60 of 63 sampled)",
+   "value": "95% (59 of 62 sampled)",
    "pass": true
   },
   {
@@ -2437,27 +2437,27 @@
   ]
  },
  "indexed": {
-  "checked": 63,
+  "checked": 62,
   "sampled": 90,
-  "indexed": 60,
+  "indexed": 59,
   "notIndexed": [
    {
-    "url": "https://freshcalendars.com/news/nyt-spelling-bee-hints-answers-december-3-2026/",
+    "url": "https://freshcalendars.com/news/nyt-midi-crossword-answers-december-3-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
-    "age": 18
+    "age": 17
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-crossword-answers-december-5-2026/",
+    "url": "https://freshcalendars.com/news/blossom-word-game-answers-december-3-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
-    "age": 15
+    "age": 17
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-connections-sports-edition-hints-answers-december-8-2026-806/",
+    "url": "https://freshcalendars.com/news/nyt-connections-hints-answers-december-8-2026-1276/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
-    "age": 12
+    "age": 13
    }
   ],
   "states": {
@@ -2471,8 +2471,8 @@
    "path": "https://shop.freshcalendars.com/sitemap.xml",
    "errors": 0,
    "warnings": 0,
-   "lastDownloaded": "2026-12-19T12:39:04.030Z",
-   "submitted": 9546
+   "lastDownloaded": "2026-12-20T10:17:03.170Z",
+   "submitted": 9551
   },
   {
    "path": "https://freshcalendars.com/sitemap.xml",
@@ -2485,54 +2485,18 @@
    "path": "https://freshcalendars.com/news/news-sitemap.xml",
    "errors": 0,
    "warnings": 0,
-   "lastDownloaded": "2026-12-19T12:32:37.548Z",
-   "submitted": 93
+   "lastDownloaded": "2026-12-20T14:15:17.891Z",
+   "submitted": 107
   },
   {
    "path": "https://freshcalendars.com/news/sitemap.xml",
    "errors": 0,
    "warnings": 0,
    "lastDownloaded": "2026-12-19T20:41:56.730Z",
-   "submitted": 2009
+   "submitted": 2023
   }
  ],
  "experiments": [
-  {
-   "slug": "tesco-christmas-delivery-slots-2026-booking-dates-uk-supermarkets",
-   "changedAt": "2026-12-03",
-   "what": "title: \"Tesco Christmas Delivery Slots 2026: Opened to All on 5 November\" → \"Tesco Christmas Delivery Slots 2026: 20 to 24 Dec, Edit Deadlines\"; description and first sentence lead with the 20 to 24 Dec window and edit deadlines, booking dates in past tense, edit-deadlines H2 and supermarket ...",
-   "before": {
-    "clicks": 0,
-    "impressions": 14,
-    "ctr": 0,
-    "position": 35.8
-   },
-   "after": {
-    "clicks": 0,
-    "impressions": 29,
-    "ctr": 0,
-    "position": 22.8
-   },
-   "daysAfter": 14
-  },
-  {
-   "slug": "trans-siberian-orchestra-2026-tour-dates-show-times",
-   "changedAt": "2026-12-03",
-   "what": "title: \"Trans-Siberian Orchestra 2026 Tour: 56 Cities, Show Times by City\" → \"Trans-Siberian Orchestra 2026 Schedule: Every Show to Dec. 30\"; description per brief; first sentence names next shows Dec. 3 Charleston and Fresno and the Dec. 30 St. Louis finale; 40 upcoming dates table first, 16 ...",
-   "before": {
-    "clicks": 1,
-    "impressions": 108,
-    "ctr": 0.93,
-    "position": 13.9
-   },
-   "after": {
-    "clicks": 1,
-    "impressions": 118,
-    "ctr": 0.85,
-    "position": 22.8
-   },
-   "daysAfter": 14
-  },
   {
    "slug": "spring-semester-2027-start-dates-colleges",
    "changedAt": "2026-12-04",
