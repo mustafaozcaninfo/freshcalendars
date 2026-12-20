@@ -44,7 +44,11 @@ def main(apply):
     scored = {str(x.get('id')) for x in json.load(open('shop/ratings/published.json'))} if os.path.exists('shop/ratings/published.json') else set()
     seen = ''.join(open(f).read() for f in ('docs/desk/search-console.json', 'docs/desk/bing-shop.json') if os.path.exists(f))
     age = lambda p: (today - dt.date.fromisoformat(p['created_at'][:10])).days
-    quiet = [p for p in P if age(p) >= 30 and not (p.get('analytics_visits') or 0) and str(p['id']) not in clicked | used | scored
+    # the docstring's third exception: a category under 30 days old (a new cell) is still waiting for its first read;
+    # a product the map has no category for is left alone too
+    born = {c['slug']: c['created_at'][:10] for c in pages('categories') if c.get('created_at')}
+    young = {str(p['id']) for p in P if (today - dt.date.fromisoformat(born.get((m.get(str(p['id'])) or {}).get('cat'), today.isoformat()))).days < 30}
+    quiet = [p for p in P if age(p) >= 30 and not (p.get('analytics_visits') or 0) and str(p['id']) not in clicked | used | scored | young
              and p.get('author_rating') in (None, '', 0) and '/products/' + p['slug'] not in seen]
     s1 = [p for p in quiet if not p.get('hide_from_search_engines')]
     s2 = [p for p in quiet if p.get('hide_from_search_engines') and str(p['id']) in st and (today - dt.date.fromisoformat(st[str(p['id'])])).days >= 60]
