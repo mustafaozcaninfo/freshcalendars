@@ -43,7 +43,7 @@ assets:
         - { start: "2027-01-29T19:30-05:00", title: "Clippers at Nets", detail: "Home", airing: live, src: 1, quote: "Fri. 1/29/27 [Jan. 29] LA Clippers at Brooklyn 7:30 PM 7:30 PM" }
         - { start: "2027-01-31T18:00-05:00", title: "Nets at Magic", detail: "Away", airing: live, src: 1, quote: "Sun. 1/31/27 [Jan. 31] Brooklyn at Orlando 6:00 PM 6:00 PM" }
       unconfirmed:
-        - { label: "Changes after Aug. 13, 2026", why: "the NBA's schedule is marked subject to change" }
+        - { label: "Schedule changes after Aug. 13, 2026", why: "the NBA's schedule is marked subject to change" }
 hero:
   src: ../../../../assets/news/brooklyn-nets-schedule-january-2027-game-times-tv-printable/brooklyn-nets-schedule-january-2027-game-times-tv-printable.webp
   alt: "Nets schedule January 2027: Barclays Center in Brooklyn seen from Flatbush Avenue, home arena of the Brooklyn Nets"
