@@ -123,7 +123,7 @@ Three are at home and three are away. The Premier League lists no time for Newca
 
 Four of the six Premier League and cup games have a UK channel. The league's Oct. 19, 2026 fixture list has Brighton v Manchester United on Saturday, Jan. 2 at 12:30 on TNT Sports and Brighton v Bournemouth on Tuesday, Jan. 5 at 19:30 on Sky Sports. Brentford v Brighton on Monday, Jan. 18 at 20:00 is on Sky Sports and Brighton v Manchester City on Saturday, Jan. 23 at 20:00 is on TNT Sports, per the league's Nov. 19, 2026 amendments.
 
-The [Man Utd fixtures guide](/news/man-utd-fixtures-january-2027-kick-off-times-tv/) and the [Man City fixtures guide](/news/man-city-fixtures-january-2027-kick-off-times-tv/) have those clubs' other January games.
+The [Man Utd fixtures guide](/news/man-utd-fixtures-january-2027-kick-off-times-tv/) and the [Man City fixtures guide](/news/man-city-fixtures-january-2027-kick-off-times-tv/) have those clubs' other January games. The [Bournemouth fixtures guide](/news/bournemouth-fixtures-january-2027-kick-off-times-tv/) has Bournemouth's other January games.
 
 ## Brighton have a Monday night game and a Saturday night game
 

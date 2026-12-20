@@ -124,7 +124,7 @@ The Central, Mountain and Pacific columns are our conversion from UK time: Centr
 | Bournemouth v Fulham, Jan. 31 | 14:00 | 9 a.m. | 8 a.m. | 7 a.m. | 6 a.m. |
 
 ## Which Fulham games are on Sky Sports?
-
+ The [Bournemouth fixtures guide](/news/bournemouth-fixtures-january-2027-kick-off-times-tv/) has all eight of that club's January games.
 Two so far. The Premier League's Oct. 19, 2026 fixture list has Fulham v Spurs on Wednesday, Jan. 6 at 19:30 on Sky Sports. Bournemouth v Fulham on Sunday, Jan. 31 is a 14:00 start on Sky Sports, per the league's Nov. 19, 2026 amendments, which say the move is "due to Palace, Bournemouth and Sunderland's matches in European competition the preceding Thursday".
 
 ## Which Fulham games have no UK TV pick yet?
