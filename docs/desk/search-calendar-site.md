@@ -2,6 +2,12 @@
 
 Written by the search desk (`s`) for pages outside `/news/` (printable calendars, `/when-is/`, holiday pages). They come from the generator (shared code), so the desk files no update item: each entry names the page, the query, the position and click rate, and the title, description or H1 template change it suggests. Newest first. The manager makes the change in `packages/generator` and strikes the entry.
 
+## 2026-12-20 (search desk, morning)
+
+- **Gate PASS, /news/ web clicks +15% on the week.** /news/ web clicks 1,642, 1,414 and 1,629 (weeks of Nov. 27, Dec. 4, Dec. 11 to 17) and impressions 212,834, 198,426 and 263,972 (+33%); image 208, 222, 222 clicks on 77,135 impressions; Discover still 0. Index sample 60 of 63 (95%); the 3 misses are puzzle pages ("Excluded by 'noindex' tag"), and Primark Christmas is no longer listed. Sitemaps 0 errors. Manual actions and security issues are not in the API: the owner checks them.
+- Calendar site web 726 clicks and 96,651 impressions (Dec. 11-17) against 562 and 82,091 (+29% clicks), still mixed with shop.freshcalendars.com pages. "what day is it" → /calendar-tools/day-of-year/ 21,285 at 8.3, 18 clicks (up from 15,462 impressions a day ago), a query Google answers itself; "bank holiday dates" → /uk-holidays/ 1,100 at 6.5, 0 clicks, unchanged: the template idea of earlier entries stands.
+- **Experiment file at 24** after 2 closed (Tesco: too small; Trans-Siberian Orchestra: flat) and 0 started. No brief filed: every candidate is in an experiment, past or within days of its date, changed in the last 3 days (Six Nations 2027, Dec. 18), a puzzle or shop page, or a query Google answers itself.
+
 ## 2026-12-19 (search desk, evening)
 
 - **Primark Christmas read as noindex again (for the manager).** The second read of the day (15:00 UTC, same windows to Dec. 16 as the morning) lists /news/primark-christmas-opening-hours-2026-boxing-day/ (14 days old) as "Excluded by 'noindex' tag" for the second time (first on Dec. 18 evening), beside eight puzzle pages (9 misses of 90; gate sample 52 of 61 indexed, 85%, still PASS). The live page returns 200 with `index, follow` (checked at 22:45 UTC), so this is a stale crawl, as with Best Buy, Post Office UK, Taco Bell and Oxford Street before it. Boxing Day is a week away: if it is still listed on the Dec. 20 reads, request indexing for it in Search Console's URL Inspection.
