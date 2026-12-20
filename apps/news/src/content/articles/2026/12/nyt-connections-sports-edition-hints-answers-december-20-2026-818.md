@@ -55,7 +55,7 @@ draft: false
 
 **Connections: Sports Edition #818 is the Sunday, Dec. 20, 2026 puzzle from The Athletic and New York Times Games.** Two hints wait under each color, and all sixteen answers stay below the spoiler heading.
 
-Sunday's grid mixes one field, one pool, a few cities and a word that fills a blank. Saturday's solution is on the [Sports Edition #817 page](/news/nyt-connections-sports-edition-hints-answers-december-19-2026-817/). The rules are on our [Connections page](/news/topic/nyt-connections/#how-it-works).
+Sunday's grid mixes one field, one pool, a few cities and a word that fills a blank. Several tiles on this board seem to have two plausible homes until the whole set of sixteen is in view, so it pays to read every tile once before you lock in a first guess. Saturday's solution is on the [Sports Edition #817 page](/news/nyt-connections-sports-edition-hints-answers-december-19-2026-817/). The rules are on our [Connections page](/news/topic/nyt-connections/#how-it-works).
 
 ## Hints for puzzle #818
 
@@ -72,7 +72,7 @@ Letter counts leave out spaces and hyphens.
 
 ## Red herrings on the #818 board
 
-Back, Free and one more tile can read as football terms, and a football read of the grid only covers part of it. Test each of the three against the other tiles before you commit.
+Back, Free and one more tile can read as football terms, and a football read of the grid only covers part of it. Distrust that read. Test each of the three against the other tiles before you commit.
 
 Six tiles are place names, and not all six belong to the same group. Sort by what the tile does in a sentence, not by where it sits on a map.
 
@@ -107,7 +107,7 @@ NBA.com's bio for LeBron James lists him with the Philadelphia 76ers and says he
 
 ## Why Philadelphia fits the player group
 
-Philadelphia is the tile most likely to be left over. The player's bio lists it as his current team, so it joins Cleveland, Los Angeles and Miami as a fourth stop. Los Angeles, Miami, Manchester and Kentucky are all places, so the place-name sort has to be split by what each one completes.
+Philadelphia is the tile most likely to be left over. NBA.com settles it. The player's bio lists it as his current team, so it joins Cleveland, Los Angeles and Miami as a fourth stop. Los Angeles, Miami, Manchester and Kentucky are all places, so the place-name sort has to be split by what each one completes.
 
 | Tile | Could pass for | Where it goes |
 |---|---|---|
