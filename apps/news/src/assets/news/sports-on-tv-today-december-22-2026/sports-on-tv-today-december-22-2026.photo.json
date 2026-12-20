@@ -1,0 +1,22 @@
+{
+  "ref": "openverse:db7f0909-966f-470c-8658-1cbeecf17ffe",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "2022 Independence Bowl field",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=127016987",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/a/a9/2022_Independence_Bowl_field.jpg",
+  "width": 4608,
+  "height": 2080,
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "thumb": "https://api.openverse.org/v1/images/db7f0909-966f-470c-8658-1cbeecf17ffe/thumb/",
+  "author": "Reddit user strakerak",
+  "ok": true,
+  "slug": "sports-on-tv-today-december-22-2026",
+  "fetchedAt": "2026-12-20T03:40:10.475Z",
+  "original": "4608×2080",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: Reddit user strakerak / wikimedia, cropped, edited",
+  "overlay": true
+}
