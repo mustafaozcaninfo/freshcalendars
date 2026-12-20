@@ -1,6 +1,6 @@
 ---
 title: "Fulham Fixtures January 2027: 6 Games, Kick-Off Times and TV"
-description: "Fulham play 6 games in January 2027, starting at Nottingham Forest on Jan. 2. Kick-offs in UK time and ET, UK TV, games without a pick and a free printable."
+description: "Fulham play 6 games in January 2027, starting at Nottingham Forest on Jan. 2. Kick-offs in UK time and ET, UK TV picks so far and a free printable."
 type: news
 publishedAt: "2026-12-20T06:20:00-05:00"
 updatedAt: "2026-12-20T06:20:00-05:00"

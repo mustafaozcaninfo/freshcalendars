@@ -1,6 +1,6 @@
 ---
 title: "Leeds Fixtures January 2027: 6 Games, Kick-Off Times and TV"
-description: "Leeds United play 6 games in January 2027, from Everton on Jan. 1 (3 p.m. ET). Every kick-off in UK time and ET, UK TV and a free printable with a score box."
+description: "Leeds United play 6 games in January 2027, from Everton on Jan. 1 (3 p.m. ET). Kick-offs in UK time and ET, UK TV and a free printable with a score box."
 type: news
 publishedAt: "2026-12-20T06:10:00-05:00"
 updatedAt: "2026-12-20T06:10:00-05:00"
