@@ -1,14 +1,13 @@
 # Bing Webmaster Tools (generated, do not edit)
 
-Read 2026-12-20T15:16 UTC for https://freshcalendars.com/. Bing's results also appear on Yahoo and DuckDuckGo. Bing's data lags a few days. Source: `scripts/news-bing.mjs`, daily.
+Read 2026-12-21T09:15 UTC for https://freshcalendars.com/. Bing's results also appear on Yahoo and DuckDuckGo. Bing's data lags a few days. Source: `scripts/news-bing.mjs`, daily.
 
 ## Clicks and impressions
 
-Last 7 days with data: 3,982 clicks, 259,977 impressions (the 7 before: 4,305 clicks, 273,913 impressions).
+Last 7 days with data: 4,029 clicks, 256,293 impressions (the 7 before: 4,141 clicks, 271,241 impressions).
 
 | Day | Clicks | Impressions |
 |---|---:|---:|
-| 2026-12-05 | 585 | 29,473 |
 | 2026-12-06 | 505 | 30,274 |
 | 2026-12-07 | 690 | 46,832 |
 | 2026-12-08 | 631 | 43,314 |
@@ -22,6 +21,7 @@ Last 7 days with data: 3,982 clicks, 259,977 impressions (the 7 before: 4,305 cl
 | 2026-12-16 | 649 | 45,669 |
 | 2026-12-17 | 527 | 38,566 |
 | 2026-12-18 | 580 | 34,633 |
+| 2026-12-19 | 468 | 23,117 |
 
 ## Top queries, last 28 days
 
@@ -87,33 +87,33 @@ Queries at position 2.5 to 20 with 50+ impressions and a click rate under 3%: th
 
 | Page | Impressions | Clicks | Click rate | Avg. position |
 |---|---:|---:|---:|---:|
-| /news/winter-solstice-2026-december-21-shortest-day-sunset-times/ | 24,302 | 117 | 0.5% | 6.4 |
-| /news/downloads/week-numbers-2027/week-number-calendar-2027.pdf | 17,734 | 789 | 4.4% | 4.2 |
-| / | 14,377 | 250 | 1.7% | 7.0 |
+| /news/winter-solstice-2026-december-21-shortest-day-sunset-times/ | 29,903 | 169 | 0.6% | 6.5 |
+| /news/downloads/week-numbers-2027/week-number-calendar-2027.pdf | 27,070 | 1,191 | 4.4% | 4.1 |
+| / | 17,674 | 310 | 1.8% | 7.0 |
+| /news/cpkc-holiday-train-2026-schedule-stops-times/ | 16,119 | 803 | 5.0% | 5.2 |
+| /news/army-navy-game-2026-date-kickoff-time-metlife-stadium-tv/ | 13,134 | 105 | 0.8% | 5.6 |
 | /news/is-the-day-after-thanksgiving-a-state-holiday-2026-states-closed-november-27/ | 13,104 | 191 | 1.5% | 5.0 |
-| /news/cpkc-holiday-train-2026-schedule-stops-times/ | 12,703 | 674 | 5.3% | 5.0 |
+| /news/downloads/week-numbers-2027/week-number-calendar-2026.pdf | 10,272 | 181 | 1.8% | 5.1 |
 | /news/black-friday-2026-ad-tracker-walmart-target-best-buy/ | 10,177 | 151 | 1.5% | 6.5 |
 | /news/cracker-barrel-holiday-menu-2026-thanksgiving-heat-and-serve/ | 10,110 | 58 | 0.6% | 6.0 |
 | /news/thanksgiving-football-schedule-2026-nfl-college-games/ | 9,592 | 854 | 8.9% | 4.3 |
-| /news/army-navy-game-2026-date-kickoff-time-metlife-stadium-tv/ | 8,233 | 84 | 1.0% | 4.8 |
-| /2028-calendar/ | 7,560 | 147 | 1.9% | 6.7 |
+| /december-calendars.html | 8,854 | 99 | 1.1% | 7.0 |
+| /2028-calendar/ | 8,415 | 171 | 2.0% | 6.7 |
 | /news/when-does-advent-start-2026-november-29-advent-wreath-candles/ | 7,482 | 65 | 0.9% | 7.0 |
-| /december-calendars.html | 6,658 | 76 | 1.1% | 7.0 |
+| /news/uil-football-state-championships-2026-schedule-att-stadium/ | 7,096 | 386 | 5.4% | 5.7 |
+| /calendars/ | 6,965 | 152 | 2.2% | 5.6 |
+| /news/trans-siberian-orchestra-2026-tour-dates-show-times/ | 6,644 | 74 | 1.1% | 3.7 |
 | /news/tractor-supply-black-friday-2026-hours-thanksgiving-closed/ | 6,102 | 24 | 0.4% | 6.3 |
 | /news/is-christmas-eve-a-federal-holiday-2026/ | 5,922 | 27 | 0.5% | 6.2 |
-| /calendars/ | 5,440 | 122 | 2.2% | 5.5 |
 | /news/liquor-stores-open-thanksgiving-2026-by-state/ | 5,297 | 313 | 5.9% | 3.0 |
-| /news/downloads/week-numbers-2027/week-number-calendar-2026.pdf | 5,194 | 78 | 1.5% | 5.2 |
+| /news/ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium/ | 5,054 | 340 | 6.7% | 4.7 |
 | /news/home-depot-black-friday-2026-sale-dates-november-5-25-store-hours/ | 4,983 | 37 | 0.7% | 7.0 |
-| /news/trans-siberian-orchestra-2026-tour-dates-show-times/ | 4,942 | 55 | 1.1% | 3.6 |
+| /news/ncaa-volleyball-tournament-2026-bracket-schedule-final-four-san-antonio/ | 4,431 | 74 | 1.7% | 6.7 |
+| /news/mands-christmas-opening-hours-2026-boxing-day/ | 4,306 | 347 | 8.1% | 4.0 |
+| /news/christmas-card-list-printable-2026-mailing-deadlines/ | 4,204 | 24 | 0.6% | 4.5 |
 | /news/kohls-black-friday-2026-dates-early-access-november-6-store-hours/ | 4,190 | 86 | 2.1% | 5.0 |
-| /news/college-football-conference-championship-games-2026-schedule-times-tv/ | 4,120 | 100 | 2.4% | 6.6 |
-| /news/is-kroger-open-thanksgiving-2026-pharmacy-hours/ | 3,901 | 9 | 0.2% | 7.0 |
-| /news/nyt-connections-hints-answers-december-3-2026-1271/ | 3,890 | 50 | 1.3% | 6.0 |
-| /news/nations-championship-rugby-november-2026-fixtures-kick-off-times-uk-us/ | 3,885 | 166 | 4.3% | 6.0 |
-| /news/costco-holiday-hours-closures-2026-2027/ | 3,699 | 17 | 0.5% | 6.0 |
 
 ## Crawl and index
 
-Latest day 2026-12-19: 10,988 pages crawled, 51 crawl errors, 13,152 pages in the index, 3,104 inbound links, 740 blocked by robots.txt.
+Latest day 2026-12-20: 12,703 pages crawled, 62 crawl errors, 13,463 pages in the index, 3,319 inbound links, 772 blocked by robots.txt.
 
