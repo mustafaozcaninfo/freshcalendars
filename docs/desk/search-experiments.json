@@ -1,16 +1,6 @@
 {
   "experiments": [
     {
-      "slug": "spring-semester-2027-start-dates-colleges",
-      "changedAt": "2026-12-04",
-      "what": "title: \"Spring Semester 2027 Start Dates: Jan. 11 at 12 of 24 Universities\" → \"Spring Semester 2027 Start Dates: 24 Universities, Jan. 6 to Jan. 27\"; description and first sentence give the Jan. 6 to Jan. 27 range (FSU and UNC spelled out failed the 155 limit, so the description names Florida ..."
-    },
-    {
-      "slug": "long-beach-unified-calendar-2026-27",
-      "changedAt": "2026-12-04",
-      "what": "title: \"LBUSD Calendar 2026-27: Winter Break Dec. 21-Jan. 1, Last Day June 10\" → \"LBUSD Calendar 2026-27 (Long Beach): Winter Break Dec. 21-Jan. 1, PDF\"; description as briefed; first paragraph ends with the printable PDF link; district PDF rechecked, dates unchanged, updatedAt kept"
-    },
-    {
       "slug": "saint-louis-public-schools-calendar-2026-27",
       "changedAt": "2026-12-06",
       "what": "title: \"SLPS Calendar 2026-27: Winter Break Dec. 21-Jan. 1, Last Day May 27\" → \"SLPS Calendar 2026-27: Printable PDF, Winter Break Dec. 21-Jan. 1\"; description as briefed; lede ends with a link to the printable PDF; all dates rechecked against the district PDF, unchanged; slps.org/calendar 403"
