@@ -112,7 +112,7 @@ assets:
         - { start: "2026-12-30T20:15+01:00", title: "1. Group Torriani vs Winner Game 8", detail: "Semifinal", src: 1, quote: ["30 December 2026 (30.12)", "20:15"] }
         - { start: "2026-12-31T12:10+01:00", title: "Winner Game 10 vs Winner Game 9", detail: "Final", src: 1, quote: ["31 December 2026 (31.12)", "12:10"] }
       unconfirmed:
-        - { label: "U.S. TV channel or stream", why: "Not yet announced as of Dec. 21, 2026" }
+        - { label: "U.S. channel or stream", why: "Not yet announced as of Dec. 21, 2026" }
 draft: false
 ---
 
