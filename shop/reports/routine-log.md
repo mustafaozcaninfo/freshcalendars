@@ -916,3 +916,11 @@ Read: 22 digital calendar guides take 1.86 ChatGPT sessions a guide in seven sam
 - The day stands at 0 created and live; cells opened 0, products moved 0, picked 0, written 0, rejected 0. No score published, nothing deleted, no category or product touched, so no relink, cache clear or live check.
 - Open points, unchanged: the NGTeco 15.6 in retry (B0H4FZK98S); the child tables of parents 1, 18 and 50; 301 unwritten hidden imports wait for a run that may delete.
 - Next run first (21:07): read `"pace"` and the open cells again. If the owner set the pace to `full` or added cells, work them as written; if not, log that the queue is empty and stop.
+
+## 2026-12-21 routine 2 (products, 21:07 UTC run)
+
+- **Pace half, queue empty, no cells taken.** `cells.json` still reads `"pace": "half"` and holds no open cell (106 live, the rest dropped); nobody set the pace back to `full` or added cells since the review of 11:37, so by "This week" in `ROUTINES.md` the run stopped after the start steps: no scan, no new cell, no top-up, nothing imported, written or published.
+- Start steps passed: `main` current (9ffcc2f5), state pulled, shop API 200 with 8,866 live (the same as at 13:07). The Creators API was not called: no step needed it.
+- The day ends at 0 created and live against the half-pace target of 200, for the reason above (no open cell, no supply in the Grow family, planners in Harvest). Cells opened 0, products moved 0, picked 0, written 0, rejected 0. No score published, nothing deleted, no category or product touched, so no relink, cache clear or live check.
+- Open points, unchanged: the NGTeco 15.6 in retry (B0H4FZK98S); the child tables of parents 1, 18 and 50; 301 unwritten hidden imports wait for a run that may delete.
+- Next run first (Dec. 22, 05:07): read `"pace"` and the open cells again. If the owner set the pace to `full` or added cells, work them as written; if not, log one line and stop.
