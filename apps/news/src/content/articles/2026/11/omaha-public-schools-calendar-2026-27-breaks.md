@@ -1,6 +1,6 @@
 ---
 title: "Omaha Public Schools Calendar 2026-27: Winter Recess Dec. 21-Jan. 4"
-description: "Omaha Public Schools calendar 2026-27: no school Nov. 23-27, Dec. 21-Jan. 4 and March 15-19. Last student day is May 26, 2027; every no-school day listed."
+description: "Omaha Public Schools (OPS) calendar 2026-27 as a printable PDF: winter recess Dec. 21-Jan. 4, spring recess March 15-19, last student day May 26, 2027."
 type: news
 publishedAt: "2026-11-07T21:11:00-05:00"
 authors: [aaron-kessler]
@@ -69,7 +69,7 @@ assets:
     kit: school-year
     slug: omaha-public-schools-calendar-2026-27
     group: omaha-public-schools-2026-27
-    title: "Omaha Public Schools Calendar 2026-27"
+    title: "Omaha Public Schools (OPS) Calendar 2026-27: Every Day Off"
     subtitle: "Recesses, no-school days, first day and last day, OPS district calendar"
     note: "Source: Omaha Public Schools, 2026-2027 Calendar (PDF, updated 4/7/2026). Shows no-school days for all students; grade-specific days are in the story."
     description: "Omaha Public Schools 2026-27 recesses, no-school days, first day and last day on one printable page."
@@ -99,7 +99,7 @@ assets:
         - "Picture day"
 downloads:
   - group: "Omaha Public Schools Calendar 2026-27 printables"
-    title: "Omaha Public Schools Calendar 2026-27"
+    title: "Omaha Public Schools (OPS) Calendar 2026-27: Every Day Off"
     description: "Omaha Public Schools 2026-27 recesses, no-school days, first day and last day on one printable page."
     preview: ../../../../assets/news/omaha-public-schools-2026-27/omaha-public-schools-calendar-2026-27.png
     alt: "Omaha Public Schools 2026-27 printable school-year calendar with recesses, no-school days and the first and last day"

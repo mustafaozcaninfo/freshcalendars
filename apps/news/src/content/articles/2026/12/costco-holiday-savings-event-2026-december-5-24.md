@@ -3,7 +3,7 @@ title: "Costco Holiday Savings Event 2026: Dec. 5 to 24, 33 Deals Listed"
 description: "Costco's Holiday Savings event runs Dec. 5 to 24 in warehouses and to Dec. 25 online, 2026: 33 offers with limits, warehouse-only items and a printable."
 type: news
 publishedAt: "2026-12-05T09:45:00-05:00"
-updatedAt: "2026-12-18T21:30:00-05:00"
+updatedAt: "2026-12-21T07:30:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["costco holiday savings event 2026", "costco holiday savings december 2026", "costco deals december 2026", "costco holiday savings end date"]
@@ -19,7 +19,7 @@ assets:
     group: costco-holiday-savings-event-2026
     title: "Costco Holiday Savings Event 2026 Checklist, Dec. 5 to 24"
     subtitle: "33 offers with limits, in warehouses Dec. 5 to 24 and online to Dec. 25, 2026"
-    note: "Source: Costco Wholesale, Holiday Savings page (valid 12/5/26 - 12/24/26 in-warehouse, 12/5/26 - 12/25/26 online) and customer service standing holiday closures list, read Dec. 18, 2026. Pricing may vary by location; hours are set per warehouse."
+    note: "Source: Costco Wholesale, Holiday Savings page (valid 12/5/26 - 12/24/26 in-warehouse, 12/5/26 - 12/25/26 online) and customer service standing holiday closures list, read Dec. 21, 2026. Pricing may vary by location; hours are set per warehouse."
     description: "Checklist of Costco's Holiday Savings event: 33 offers with price or saving, limit and channel, in warehouses Dec. 5 to 24 and online to Dec. 25, 2026."
     alt: "Printable checklist of Costco's Holiday Savings event, Dec. 5 to 24, 2026, with prices, savings, limits and where each offer is sold"
     data:
@@ -140,9 +140,9 @@ assets:
         - cells: { item: "My First Smart Pad Interactive Activity Pad", saving: "$19.99", limit: "None", where: "Warehouse only" }
           src: 1
           quote: "$19.99"
-      note: "Prices and savings are as listed on Costco's page on Dec. 18, 2026. Pricing may vary by location. Hours are set per warehouse."
+      note: "Prices and savings are as listed on Costco's page on Dec. 21, 2026. Pricing may vary by location. Hours are set per warehouse."
       unconfirmed:
-        - { label: "Chain-wide warehouse hours on Dec. 24, 2026", why: "Costco had not posted them as of Dec. 18, 2026" }
+        - { label: "Chain-wide warehouse hours on Dec. 24, 2026", why: "Costco had not posted them as of Dec. 21, 2026" }
 hero:
   src: ../../../../assets/news/costco-holiday-savings-event-2026-december-5-24/costco-holiday-savings-event-2026-december-5-24.webp
   alt: "Costco Holiday Savings event 2026: long aisles and high steel shelving inside a Costco warehouse"
@@ -167,7 +167,7 @@ faq:
   - q: "Do you need a membership for the Costco holiday offers?"
     a: "The terms say \"Active Costco membership required for warehouse purchases.\" Costco gives no membership rule for online orders on that page."
   - q: "Is Costco open on Christmas Eve 2026?"
-    a: "Costco had not posted chain-wide hours for Thursday, Dec. 24, 2026. Christmas Day is on the closure list; hours for other days are set per warehouse on the warehouse's page on costco.com."
+    a: "Costco had not posted chain-wide hours for Thursday, Dec. 24, 2026. Christmas Day is on the closure list; hours for other days are set per warehouse on the warehouse's page on costco.com. Costco's customer service page lists phone support hours for Dec. 24 (5 a.m. to 3 p.m. Pacific time for online orders, 6 a.m. to 3 p.m. for membership and warehouse support), which are not warehouse hours."
 downloads:
   - group: "Costco Holiday Savings Event 2026 Checklist printables"
     title: "Costco Holiday Savings Event 2026 Checklist, Dec. 5 to 24"
@@ -181,11 +181,15 @@ sources:
   - title: "Holiday Savings"
     url: "https://www.costco.com/o/-/holiday-savings"
     publisher: "Costco Wholesale"
-    date: "2026-12-18"
+    date: "2026-12-21"
   - title: "What are Costco's holiday closures?"
     url: "https://customerservice.costco.com/app/answers/detail/a_id/701/~/what-are-costcos-holiday-closures"
     publisher: "Costco Wholesale"
-    date: "2026-12-18"
+    date: "2026-12-21"
+  - title: "Contact Us"
+    url: "https://customerservice.costco.com/app/answers/answer_view/a_id/8162/~/contact-us"
+    publisher: "Costco Wholesale"
+    date: "2026-12-07"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -237,7 +241,7 @@ TV rows keep the makers' terms: ultra high definition (UHD) and light-emitting d
 | [Hisense 55" Class QD7 Series 4K LED TV](https://www.costco.com/o/-/holiday-savings) | $269.99 | 10 | Warehouse and online | Allstate 3-Year Protection Plan bundle included |
 | [My First Smart Pad Interactive Activity Pad](https://www.costco.com/o/-/holiday-savings) | $19.99 | None shown | Warehouse only |  |
 
-Prices are as listed on Dec. 18, 2026. The last seven rows show a price with no dollar-off amount on the page. The page says "Pricing may vary by location in AK, HI, PR, Costco Business Centers and online" and "Promotions differ in Puerto Rico and Costco Business Centers." Alaska (AK), Hawaii (HI) and Puerto Rico (PR) shoppers should check their own warehouse. The two diamond jewelry offers, each $1,000 off, are the largest dollar savings on the list.
+Prices are as listed on Dec. 21, 2026. The last seven rows show a price with no dollar-off amount on the page. The page says "Pricing may vary by location in AK, HI, PR, Costco Business Centers and online" and "Promotions differ in Puerto Rico and Costco Business Centers." Alaska (AK), Hawaii (HI) and Puerto Rico (PR) shoppers should check their own warehouse. The two diamond jewelry offers, each $1,000 off, are the largest dollar savings on the list.
 
 ## How many days are left in the Costco holiday event?
 
@@ -259,7 +263,7 @@ The page shows a limit on 25 of the 33 offers. Thirteen are limited to 5, eight 
 
 ## Is Costco open when the holiday event ends?
 
-Costco's standing holiday closures list on its customer service page, read Dec. 18, 2026, names Christmas Day among the days U.S. warehouses are closed, which falls on Friday, Dec. 25, 2026. So the last warehouse day is Thursday, Dec. 24, and online orders are the only way to buy on Dec. 25. Costco had not posted chain-wide hours for Dec. 24; hours are set per warehouse on costco.com's warehouse pages. Our [Costco holiday hours and closures story](/news/costco-holiday-hours-closures-2026-2027/) has the closure dates. The member-only [December savings book](/news/costco-december-2026-savings-book-november-16-december-20/) is a separate offer; check each page for its own dates. If you plan to give an electronic gift, the [Costco return policy story](/news/costco-return-policy-christmas-2026-90-day-electronics/) covers returns.
+Costco's standing holiday closures list on its customer service page, read Dec. 21, 2026, names Christmas Day among the days U.S. warehouses are closed, which falls on Friday, Dec. 25, 2026. So the last warehouse day is Thursday, Dec. 24, and online orders are the only way to buy on Dec. 25. Costco had not posted chain-wide hours for Dec. 24; hours are set per warehouse on costco.com's warehouse pages. Costco's customer service "Contact Us" page lists holiday hours for its phone support lines, not for warehouses: online orders support is open 5 a.m. to 3 p.m. Pacific time (8 a.m. to 6 p.m. ET) on Dec. 24 and closed on Dec. 25, and membership and warehouse support is open 6 a.m. to 3 p.m. Pacific time (9 a.m. to 6 p.m. ET) on Dec. 24. Our [Costco holiday hours and closures story](/news/costco-holiday-hours-closures-2026-2027/) has the closure dates. The member-only [December savings book](/news/costco-december-2026-savings-book-november-16-december-20/) is a separate offer; check each page for its own dates. If you plan to give an electronic gift, the [Costco return policy story](/news/costco-return-policy-christmas-2026-90-day-electronics/) covers returns.
 
 ## What has Costco not said about the holiday event?
 
@@ -268,4 +272,4 @@ Costco's standing holiday closures list on its customer service page, read Dec. 
 
 ## Print the Costco Holiday Savings checklist
 
-The printable lists the three key dates, the Christmas Day closure and all 33 offers with price or saving, limit and where each is sold. It reflects Costco's page as read on Dec. 18, 2026.
+The printable lists the three key dates, the Christmas Day closure and all 33 offers with price or saving, limit and where each is sold. It reflects Costco's page as read on Dec. 21, 2026.
