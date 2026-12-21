@@ -151,7 +151,7 @@ No. The Premier League's fixtures release has the round on Sunday, Dec. 27 and T
 
 ## What is on TV Sunday?
 
-Sunday's list is in [sports on TV today, Dec. 27](/news/sports-on-tv-today-december-27-2026/).
+Sunday's list is in [sports on TV today, Dec. 27](/news/sports-on-tv-today-december-27-2026/). Tuesday's list is in [sports on TV today, Dec. 29](/news/sports-on-tv-today-december-29-2026/).
 
 ## Printable sports on TV sheet for Monday
 

@@ -103,7 +103,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/when-is/new-years-day/"
     label: "When is New Year's Day?"
-related: [new-years-rockin-eve-2027-time-hosts-abc-disney-plus, cbs-holiday-specials-2026-schedule-kids-choice-awards-soul-train-new-years-eve, new-years-countdown-2027-midnight-every-time-zone]
+related: [new-years-rockin-eve-2027-time-hosts-abc-disney-plus, vienna-new-years-concert-2027-pbs-time-how-to-watch, new-years-countdown-2027-midnight-every-time-zone]
 downloads:
   - group: "New Year's Eve TV 2026 Viewing Schedule printables"
     title: "New Year's Eve TV 2026 Viewing Schedule, Dec. 31"
