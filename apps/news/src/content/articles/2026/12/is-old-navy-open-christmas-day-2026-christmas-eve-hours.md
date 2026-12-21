@@ -94,7 +94,7 @@ internalLinks:
     label: "When is Christmas Day?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [old-navy-black-friday-2026-deals-november-23-december-1, is-tj-maxx-open-christmas-day-2026-christmas-eve-hours, christmas-eve-christmas-day-2026-store-hours]
+related: [old-navy-black-friday-2026-deals-november-23-december-1, is-tj-maxx-open-christmas-day-2026-christmas-eve-hours, old-navy-christmas-delivery-2026-priority-order-by-december-22]
 downloads:
   - group: "Old Navy Christmas Hours and Return Deadline 2026 printables"
     title: "Old Navy Christmas Hours and Return Deadline 2026"
