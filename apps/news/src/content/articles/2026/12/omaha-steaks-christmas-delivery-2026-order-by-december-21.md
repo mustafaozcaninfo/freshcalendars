@@ -78,7 +78,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas-day/"
     label: "When is Christmas Day"
-related: [fedex-ups-holiday-shipping-deadlines-2026-christmas, sees-candies-christmas-delivery-2026-overnight-order-by-december-22, brooklinen-christmas-delivery-2026-rush-order-by-december-22]
+related: [fedex-ups-holiday-shipping-deadlines-2026-christmas, sees-candies-christmas-delivery-2026-overnight-order-by-december-22, wolfermans-christmas-delivery-2026-overnight-order-by-december-23]
 draft: false
 downloads:
   - group: "Omaha Steaks Christmas 2026 Order Deadlines printables"

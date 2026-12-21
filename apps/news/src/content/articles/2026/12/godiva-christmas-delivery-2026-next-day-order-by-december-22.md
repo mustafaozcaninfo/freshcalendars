@@ -86,7 +86,7 @@ internalLinks:
     label: "When is Christmas?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [lindt-christmas-delivery-2026-expedited-order-by-december-20, zappos-christmas-delivery-2026-order-by-december-22-5-pm-et, fedex-ups-holiday-shipping-deadlines-2026-christmas]
+related: [cheryls-cookies-christmas-delivery-2026-overnight-order-by-december-23, zappos-christmas-delivery-2026-order-by-december-22-5-pm-et, fedex-ups-holiday-shipping-deadlines-2026-christmas]
 draft: false
 downloads:
   - group: "Godiva Christmas 2026 Order Deadlines printables"
