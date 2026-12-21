@@ -132,5 +132,7 @@
  "15-inch-digital-calendars-with-chore-chart": {"say": "For the 15 inch screens alone, see [15 inch digital calendars with a chore chart].", "from": ["digital-calendars-with-chore-chart", "digital-chore-chart-calendars-under-150"]},
  "a5-one-page-per-day-planners": {"say": "For the A5 books alone, see [A5 one page per day planners for 2027].", "from": ["one-page-per-day-planners", "one-page-per-day-planners-under-20"]},
  "three-year-monthly-planners-under-15": {"say": "For 36 months in one book, see [2027-2029 three year monthly planners under $15].", "from": ["two-year-monthly-planners-under-10", "five-year-monthly-planners"]},
- "vertical-weekly-planners": {"say": "For the books that set each day in a column, see [vertical weekly planners for 2027].", "from": ["weekly-planners-with-hourly-time-slots", "vertical-vs-horizontal-weekly-planner-layout"]}
+ "vertical-weekly-planners": {"say": "For the books that set each day in a column, see [vertical weekly planners for 2027].", "from": ["weekly-planners-with-hourly-time-slots", "vertical-vs-horizontal-weekly-planner-layout"]},
+ "planners-with-pen-loop-under-15": {"say": "For books with a place for the pen, see [2027 planners with a pen loop under $15].", "from": ["hardcover-planners-under-20", "pocket-planners-under-10"]},
+ "softcover-planners-under-20": {"say": "For flexible covers, see [2027 softcover planners under $20].", "from": ["hardcover-planners-under-20", "5-x-8-weekly-planners-under-20"]}
 }
