@@ -64,7 +64,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/uk-boxing-day/"
     label: "When is Boxing Day in the UK?"
-related: [christmas-day-tv-2026-uk-bbc-one-channel-4-times, premier-league-boxing-day-2026-fixtures-kickoff-times-tv, new-years-day-tv-2027-uk-bbc-one-bbc-two-times]
+related: [sunday-tv-december-27-2026-uk, premier-league-boxing-day-2026-fixtures-kickoff-times-tv, bank-holiday-monday-tv-december-28-2026-uk]
 assets:
   overlay: true
   kicker: "Boxing Day TV, Sat., Dec. 26, 2026"

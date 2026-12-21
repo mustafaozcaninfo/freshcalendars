@@ -74,7 +74,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/february-calendars.html"
     label: "February 2027 printable calendar"
-related: [old-firm-derby-january-3-2027-rangers-celtic-kick-off-time-sky, scottish-league-cup-final-2026-hibs-rangers-kick-off-time-tv, fa-cup-third-round-2027-date-draw-fixtures]
+related: [old-firm-derby-january-3-2027-rangers-celtic-kick-off-time-sky, scottish-league-cup-final-2026-hibs-rangers-kick-off-time-tv, scottish-premiership-festive-fixtures-2026-kick-off-times-tv]
 downloads:
   - group: "Scottish Cup Fourth Round 2027 Watch Guide printables"
     title: "Scottish Cup Fourth Round 2027 Watch Guide: Jan. 15-18 TV Ties"
