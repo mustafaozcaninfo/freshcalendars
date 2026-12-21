@@ -86,7 +86,7 @@ internalLinks:
     label: "When is Christmas?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [harry-and-david-christmas-delivery-2026-express-order-by-december-21-23, ghirardelli-christmas-delivery-2026-overnight-order-by-december-22, fedex-ups-holiday-shipping-deadlines-2026-christmas]
+related: [harry-and-david-christmas-delivery-2026-express-order-by-december-21-23, cheryls-cookies-christmas-delivery-2026-overnight-order-by-december-23, fedex-ups-holiday-shipping-deadlines-2026-christmas]
 draft: false
 downloads:
   - group: "See's Candies Christmas 2026 Order Deadlines printables"
