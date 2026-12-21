@@ -92,7 +92,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "printable weekly calendar"
-related: [nfl-week-15-schedule-2026-printable-pick-em-sheet-game-times, monday-night-football-tonight-steelers-jaguars-mnf-december-14-2026, nfl-playoff-schedule-2027-wild-card-divisional-championship-super-bowl-lxi]
+related: [nfl-week-15-schedule-2026-printable-pick-em-sheet-game-times, monday-night-football-tonight-steelers-jaguars-mnf-december-14-2026, monday-night-football-tonight-giants-lions-mnf-december-28-2026]
 draft: false
 ---
 
