@@ -104,7 +104,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
-related: [thursday-night-football-tonight-49ers-chargers-tnf-december-17-2026, nfl-week-16-schedule-2026-printable-pick-em-sheet-game-times, christmas-day-2026-games-nba-nfl-schedule-times-tv]
+related: [thursday-night-football-tonight-49ers-chargers-tnf-december-17-2026, thursday-night-football-tonight-ravens-bengals-tnf-december-31-2026, christmas-day-2026-games-nba-nfl-schedule-times-tv]
 draft: false
 ---
 
