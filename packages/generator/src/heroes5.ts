@@ -1052,6 +1052,12 @@ export const PUZZLE_HEROES: [string, string, string, string, string, string, str
   ["nyt-strands-hints-answers-january-1-2027-1034", "strands", "#0f2f3a", "#fdba74", "Strands #1034 · Fri., Jan. 1, 2027", "Strands hints today", "Spangram and theme-word hints first, answers at the end.", "nyt-strands-january-1-a"],
   ["nyt-pips-hints-answers-january-1-2027", "pips", "#1e293b", "#fca5a5", "Pips · Fri., Jan. 1, 2027", "Pips hints today", "Hints for Easy, Medium and Hard, placements at the end.", "nyt-pips-january-1-a"],
   ["nyt-spelling-bee-hints-answers-january-1-2027", "bee", "#1c1917", "#a5f3fc", "Spelling Bee · Fri., Jan. 1, 2027", "Spelling Bee hints", "Hint grid and two-letter list first, the word list at the end.", "nyt-bee-january-1-a"],
+  ["nyt-mini-crossword-answers-december-21-2026", "mini", "#2a1630", "#fde68a", "NYT Mini · Mon., Dec. 21, 2026", "NYT Mini answers", "Monday's 5-by-5: a hint for every clue, the full grid at the end.", "nyt-mini-december-21-a"],
+  ["nyt-midi-crossword-answers-december-21-2026", "midi", "#13261f", "#86efac", "NYT Midi · Mon., Dec. 21, 2026", "NYT Midi answers", "View Points: clue hints and the theme explained, then the grid.", "nyt-midi-december-21-a"],
+  ["nyt-crossword-answers-december-21-2026", "crossword", "#141c2e", "#c4b5fd", "NYT Crossword · Mon., Dec. 21, 2026", "NYT Crossword answers", "Monday's 15-by-15: a hint for every clue, then the grid.", "nyt-crossword-december-21-a"],
+  ["nyt-letter-boxed-answer-hints-december-25-2026", "letterboxed", "#3d1f1a", "#fdba74", "Letter Boxed · Fri., Dec. 25, 2026", "Letter Boxed hints", "Par 6 on Christmas Day: first letters and lengths, the route at the end.", "nyt-letter-boxed-december-25-a"],
+  ["contexto-answer-hints-december-26-2026-1560", "contexto", "#1f0f2a", "#a5f3fc", "Contexto #1560 · Sat., Dec. 26, 2026", "Contexto hints", "Close words and hints first, the secret word only at the end.", "contexto-december-26-a"],
+  ["contexto-answer-hints-december-27-2026-1561", "contexto", "#1f0f2a", "#86efac", "Contexto #1561 · Sun., Dec. 27, 2026", "Contexto hints", "Close words and hints first, the secret word only at the end.", "contexto-december-27-a"],
 ];
 
 export async function buildHeroes5(only?: string): Promise<void> {
