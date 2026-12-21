@@ -147,7 +147,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, whats-open-boxing-day-2026-uk-bank-holiday-monday-december-28, christmas-new-year-trash-pickup-2026-by-city]
+related: [uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, whats-open-boxing-day-2026-uk-bank-holiday-monday-december-28, uk-christmas-tree-collection-2027-by-council]
 draft: false
 assets:
   overlay: true
@@ -259,3 +259,5 @@ Birmingham, Manchester, Glasgow, Sheffield, Liverpool, Bradford and Cardiff had 
 The PDF, Christmas Bin Collections 2026 by UK Council, carries the 18 rows above on two landscape pages, with space for your own notes. Mark your own bin day on the [December 2026 printable calendar](/december-calendars.html) and the [January 2027 printable calendar](/january-calendars.html).
 
 Councils can change a schedule after it is posted, so check your address on the council page before putting bins out.
+
+Recycling centre hours differ from bin days: see [tip opening times at Christmas 2026 at 14 UK councils](/news/uk-tip-opening-hours-christmas-2026-by-council/).
