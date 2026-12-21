@@ -141,7 +141,7 @@ assets:
           src: 8
           quote: ["Thu - Dec 24, 2026", "Starting at 2:00 PM"]
       unconfirmed:
-        - { label: "Prelim start time", why: "MVP lists it as TBA; Gulf News says 4pm Dubai time (7 a.m. ET); no ring-walk time is posted" }
+        - { label: "Prelims start time", why: "MVP lists it as TBA; Gulf News says 4pm Dubai time (7 a.m. ET); no ring-walk time is posted" }
 
 downloads:
   - group: "Boxing Schedule December 2026 printables"
