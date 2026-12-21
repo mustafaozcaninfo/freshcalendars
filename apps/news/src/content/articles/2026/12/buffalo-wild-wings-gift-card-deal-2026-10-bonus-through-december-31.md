@@ -78,7 +78,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/february-calendars.html"
     label: "February 2027 printable calendar"
-related: [restaurant-gift-card-deals-2026-bonus-cards-cheesecake-factory-panera-red-robin, chilis-gift-card-deal-2026-10-bonus-card-through-december-31, dave-and-busters-gift-card-deal-2026-10-bonus-through-december-31]
+related: [restaurant-gift-card-deals-2026-bonus-cards-cheesecake-factory-panera-red-robin, chilis-gift-card-deal-2026-10-bonus-card-through-december-31, red-robin-gift-card-deal-2026-25-bonus-buck-with-100-online]
 downloads:
   - group: "Buffalo Wild Wings Gift Card Deal 2026 printables"
     title: "Buffalo Wild Wings Gift Card Deal 2026: Bonus Coupon Dates"
