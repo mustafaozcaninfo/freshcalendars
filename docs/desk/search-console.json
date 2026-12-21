@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T09:14:05.040Z",
+ "generatedAt": "2026-12-21T18:57:25.552Z",
  "site": "sc-domain:freshcalendars.com",
  "windows": [
   {
@@ -135,7 +135,7 @@
  "gate": [
   {
    "rule": "At least 60% of /news/ URLs published 7 to 21 days ago are indexed",
-   "value": "91% (58 of 64 sampled)",
+   "value": "92% (59 of 64 sampled)",
    "pass": true
   },
   {
@@ -2451,48 +2451,42 @@
  "indexed": {
   "checked": 64,
   "sampled": 90,
-  "indexed": 58,
+  "indexed": 59,
   "notIndexed": [
    {
-    "url": "https://freshcalendars.com/news/blossom-word-game-answers-november-30-2026/",
+    "url": "https://freshcalendars.com/news/nyt-spelling-bee-hints-answers-december-2-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 21
    },
    {
-    "url": "https://freshcalendars.com/news/waffle-answer-hints-today-december-1-2026-1775/",
-    "status": "not indexed",
-    "state": "Excluded by ‘noindex’ tag",
-    "age": 20
-   },
-   {
-    "url": "https://freshcalendars.com/news/nyt-connections-hints-answers-december-3-2026-1271/",
+    "url": "https://freshcalendars.com/news/contexto-answer-hints-december-4-2026-1538/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 19
    },
    {
+    "url": "https://freshcalendars.com/news/nyt-connections-sports-edition-hints-answers-december-4-2026-802/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 17
+   },
+   {
     "url": "https://freshcalendars.com/news/nyt-crossword-answers-december-5-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
-    "age": 16
+    "age": 17
    },
    {
-    "url": "https://freshcalendars.com/news/wordle-hint-answer-today-december-6-2026-1996/",
+    "url": "https://freshcalendars.com/news/wordle-hint-answer-today-december-12-2026-2002/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
-    "age": 16
-   },
-   {
-    "url": "https://freshcalendars.com/news/nyt-spelling-bee-hints-answers-december-10-2026/",
-    "status": "not indexed",
-    "state": "Excluded by ‘noindex’ tag",
-    "age": 12
+    "age": 11
    }
   ],
   "states": {
-   "Excluded by ‘noindex’ tag": 6,
-   "Submitted and indexed": 84
+   "Submitted and indexed": 85,
+   "Excluded by ‘noindex’ tag": 5
   },
   "unknown": 0
  },
@@ -2501,8 +2495,8 @@
    "path": "https://shop.freshcalendars.com/sitemap.xml",
    "errors": 0,
    "warnings": 0,
-   "lastDownloaded": "2026-12-20T10:17:03.170Z",
-   "submitted": 9606
+   "lastDownloaded": "2026-12-21T11:00:04.130Z",
+   "submitted": 9588
   },
   {
    "path": "https://freshcalendars.com/sitemap.xml",
@@ -2515,54 +2509,18 @@
    "path": "https://freshcalendars.com/news/news-sitemap.xml",
    "errors": 0,
    "warnings": 0,
-   "lastDownloaded": "2026-12-20T14:15:17.891Z",
-   "submitted": 107
+   "lastDownloaded": "2026-12-21T13:07:42.304Z",
+   "submitted": 108
   },
   {
    "path": "https://freshcalendars.com/news/sitemap.xml",
    "errors": 0,
    "warnings": 0,
-   "lastDownloaded": "2026-12-20T17:45:30.167Z",
-   "submitted": 2066
+   "lastDownloaded": "2026-12-21T16:14:39.562Z",
+   "submitted": 2067
   }
  ],
  "experiments": [
-  {
-   "slug": "spring-semester-2027-start-dates-colleges",
-   "changedAt": "2026-12-04",
-   "what": "title: \"Spring Semester 2027 Start Dates: Jan. 11 at 12 of 24 Universities\" → \"Spring Semester 2027 Start Dates: 24 Universities, Jan. 6 to Jan. 27\"; description and first sentence give the Jan. 6 to Jan. 27 range (FSU and UNC spelled out failed the 155 limit, so the description names Florida ...",
-   "before": {
-    "clicks": 3,
-    "impressions": 3544,
-    "ctr": 0.08,
-    "position": 8.4
-   },
-   "after": {
-    "clicks": 8,
-    "impressions": 6019,
-    "ctr": 0.13,
-    "position": 9.7
-   },
-   "daysAfter": 14
-  },
-  {
-   "slug": "long-beach-unified-calendar-2026-27",
-   "changedAt": "2026-12-04",
-   "what": "title: \"LBUSD Calendar 2026-27: Winter Break Dec. 21-Jan. 1, Last Day June 10\" → \"LBUSD Calendar 2026-27 (Long Beach): Winter Break Dec. 21-Jan. 1, PDF\"; description as briefed; first paragraph ends with the printable PDF link; district PDF rechecked, dates unchanged, updatedAt kept",
-   "before": {
-    "clicks": 2,
-    "impressions": 629,
-    "ctr": 0.32,
-    "position": 6.6
-   },
-   "after": {
-    "clicks": 1,
-    "impressions": 853,
-    "ctr": 0.12,
-    "position": 10.3
-   },
-   "daysAfter": 14
-  },
   {
    "slug": "saint-louis-public-schools-calendar-2026-27",
    "changedAt": "2026-12-06",
