@@ -24,19 +24,19 @@ assets:
     alt: "Printable Disney Store Christmas 2026 order-by sheet showing the Dec. 21 2-Day Express cutoff"
     data:
       target: { date: "2026-12-24", label: "Gifts by Dec. 24" }
-      columns: ["Item", "Cutoff"]
+      columns: ["Shipping", "Cutoff"]
       rows:
         - date: "2026-12-18"
-          cells: { Item: "Standard shipping (passed, reported)", Cutoff: "Dec. 18" }
+          cells: { Shipping: "Standard shipping (passed, reported)", Cutoff: "Dec. 18" }
           src: 2
           quote: ["You can get standard shipping from the Disney Store with delivery by Dec. 24 if you order by Dec. 18."]
         - date: "2026-12-21"
-          cells: { Item: "2-Day Express Shipping", Cutoff: "10 a.m. PT, 1 p.m. ET, 12 p.m. CT, 11 a.m. MT, 9 a.m. AKT, 8 a.m. HT" }
+          cells: { Shipping: "2-Day Express Shipping", Cutoff: "10 a.m. PT, 1 p.m. ET, 12 p.m. CT, 11 a.m. MT, 9 a.m. AKT, 8 a.m. HT" }
           src: 1
           quote: ["Order by 10AM PT on December 21 to receive gifts by December 24 with 2-Day Express Shipping."]
       unconfirmed:
         - { label: "Digital gift card cutoff", why: "Disney's homepage gives no cutoff for the digital gift card" }
-        - { label: "Any express tier later than 2-Day Express", why: "Disney's homepage lists none" }
+        - { label: "Cutoff later than 2-Day Express", why: "Disney's homepage lists none" }
 hero:
   src: ../../../../assets/news/disney-store-christmas-delivery-2026-order-by-december-21/disney-store-christmas-delivery-2026-order-by-december-21.webp
   alt: "Disney Store Christmas delivery 2026: shelves of plush and apparel inside the Disney Store in Temecula, California, file photo"
