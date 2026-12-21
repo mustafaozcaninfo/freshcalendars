@@ -3,7 +3,7 @@ title: "Whole Foods Christmas Dinner 2026: Order by Dec. 22, From $79.99"
 description: "Whole Foods says order Christmas catering by 12/22. On Dec. 20, eight meals for 4 to 8 people ran $79.99 to $279.99, with price per person and a printable."
 type: news
 publishedAt: "2026-12-02T14:40:00-05:00"
-updatedAt: "2026-12-20T05:30:00-05:00"
+updatedAt: "2026-12-20T17:33:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["whole foods christmas dinner 2026", "whole foods christmas catering order deadline", "whole foods prime rib meal price", "whole foods holiday meals 2026"]
@@ -46,12 +46,12 @@ assets:
         - cells: { meal: "Burgundy-Braised Brisket Meal", serves: "8", price: "$199.99", per: "25.00" }
           src: 1
           quote: "Burgundy-Braised Brisket Meal for 8 $199.99"
-        - cells: { meal: "Classic Roast Turkey Breast Meal", serves: "4", price: "$89.99", per: "22.50" }
-          src: 1
-          quote: "Classic Roast Turkey Breast Meal for 4 $89.99"
         - cells: { meal: "Classic Roast Whole Turkey Meal", serves: "4", price: "$99.99", per: "25.00" }
           src: 1
           quote: "Classic Roast Whole Turkey Meal for 4 $99.99"
+        - cells: { meal: "Cider-Brined Smoked Turkey Breast Meal", serves: "4", price: "$124.99", per: "31.25" }
+          src: 1
+          quote: "Cider-Brined Smoked Turkey Breast Meal for 4 $124.99"
       note: "Order by Tue., Dec. 22, 2026. Write your pickup date and time here."
       unconfirmed:
         - { label: "Pickup dates and Prime member prices", why: "Not on the Christmas Catering page read Dec. 20, 2026" }
@@ -69,7 +69,7 @@ hero:
 summary:
   - "Whole Foods Market's Christmas Catering page, read Dec. 20, 2026, says to order Christmas catering by 12/22, which is Tuesday, Dec. 22, 2026."
   - "The page describes its lineup as 20 meals for gatherings of 4 to 12. The carousel on Dec. 20 showed eight, from $79.99 for the Heritage Ham Meal (4 people) to $279.99 for the Prime Rib Meal (8 people). The 12-person Holiday Extravaganza at $499.99 was listed on Dec. 18."
-  - "Computed from the 14 meals listed this month, the Maple Bourbon Ham Meal for 8 and the Heritage Ham Meal for 4 are the lowest per person at $20.00 each, and the Beef Wellington Meal for 4 (listed Dec. 19) is the highest at $45.00."
+  - "Computed from the 15 meals listed this month, the Maple Bourbon Ham Meal for 8 and the Heritage Ham Meal for 4 are the lowest per person at $20.00 each, and the Beef Wellington Meal for 4 (listed Dec. 19) is the highest at $45.00."
   - "Whole Foods' Holiday Store Hours page says \"We're closed on Christmas Day\" and that many stores open modified hours on Christmas Eve, with times on each store's page. Pickup dates and Prime member prices are not posted."
 faq:
   - q: "How much is the Whole Foods prime rib meal for Christmas 2026?"
@@ -123,10 +123,10 @@ The first table lists the eight meals in the "Christmas Meals" carousel on Dec. 
 | Classic Whole Roast Turkey Meal | 8 | $169.99 | $21.25 |
 | Cider-Brined Smoked Whole Turkey Meal | 8 | $199.99 | $25.00 |
 | Burgundy-Braised Brisket Meal | 8 | $199.99 | $25.00 |
-| Classic Roast Turkey Breast Meal | 4 | $89.99 | $22.50 |
 | Classic Roast Whole Turkey Meal | 4 | $99.99 | $25.00 |
+| Cider-Brined Smoked Turkey Breast Meal | 4 | $124.99 | $31.25 |
 
-Six more meals were listed earlier and are not in the carousel on Dec. 20. The page still says there are 20 meals, so they may still be offered; each price below is from the date shown.
+Seven more meals were listed earlier and are not in the carousel on Dec. 20. The page still says there are 20 meals, so they may still be offered; each price below is from the date shown.
 
 | Listed earlier, not in the Dec. 20 carousel | Date read | Serves | Listed price | Per person (computed) |
 |---|---|---|---|---|
@@ -136,8 +136,9 @@ Six more meals were listed earlier and are not in the carousel on Dec. 20. The p
 | Beef Tenderloin Meal | Dec. 16 | 8 | $329.99 | $41.25 |
 | Braised Lamb Shank Meal | Dec. 16 | 4 | $139.99 | $35.00 |
 | Cider-Glazed Salmon Meal | Dec. 16 | 4 | $89.99 | $22.50 |
+| Classic Roast Turkey Breast Meal | Dec. 20 (morning) | 4 | $89.99 | $22.50 |
 
-Across the 14 meals above, the Maple Bourbon Ham Meal for 8 and the Heritage Ham Meal for 4 have the lowest price per person at $20.00 each, followed by the Classic Whole Roast Turkey Meal for 8 at $21.25. The Heritage Ham Meal at $79.99 is also the lowest listed price. The Beef Wellington Meal for 4 (Dec. 19) is the highest at $45.00 per person, ahead of the Holiday Extravaganza (Dec. 18) at $41.67 and the Beef Tenderloin Meal (Dec. 16) at $41.25. Each price per person is rounded to the cent.
+Across the 15 meals above, the Maple Bourbon Ham Meal for 8 and the Heritage Ham Meal for 4 have the lowest price per person at $20.00 each, followed by the Classic Whole Roast Turkey Meal for 8 at $21.25. The Heritage Ham Meal at $79.99 is also the lowest listed price. The Beef Wellington Meal for 4 (Dec. 19) is the highest at $45.00 per person, ahead of the Holiday Extravaganza (Dec. 18) at $41.67 and the Beef Tenderloin Meal (Dec. 16) at $41.25. Each price per person is rounded to the cent.
 
 ## Whole Foods Christmas desserts and best sellers: prices
 
