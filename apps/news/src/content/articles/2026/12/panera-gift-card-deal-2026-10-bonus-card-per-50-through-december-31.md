@@ -71,7 +71,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [restaurant-gift-card-deals-2026-bonus-cards-cheesecake-factory-panera-red-robin, panera-holiday-menu-2026-peppermint-pistachio-white-mocha-snowman-cup, subway-gift-card-deal-2026-free-footlong-per-50-through-december-31]
+related: [restaurant-gift-card-deals-2026-bonus-cards-cheesecake-factory-panera-red-robin, panera-holiday-menu-2026-peppermint-pistachio-white-mocha-snowman-cup, cheesecake-factory-gift-card-deal-2026-15-bonus-per-50-through-december-31]
 downloads:
   - group: "Panera Gift Card Deal 2026 printables"
     title: "Panera Gift Card Deal 2026: Bonus Card Buy and Use Dates"

@@ -75,7 +75,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/february-calendars.html"
     label: "February 2027 printable calendar"
-related: [ihop-gift-card-deal-2026-5-bonus-card-through-january-3, restaurant-gift-card-deals-2026-bonus-cards-cheesecake-factory-panera-red-robin, saltgrass-gift-card-deal-2026-two-10-reward-cards-per-50]
+related: [ihop-gift-card-deal-2026-5-bonus-card-through-january-3, restaurant-gift-card-deals-2026-bonus-cards-cheesecake-factory-panera-red-robin, logans-roadhouse-gift-card-deal-2026-10-bonus-per-50-through-december-31]
 downloads:
   - group: "Golden Corral Gift Card Deal 2026 printables"
     title: "Golden Corral Gift Card Deal 2026: Bonus Card Dates"
