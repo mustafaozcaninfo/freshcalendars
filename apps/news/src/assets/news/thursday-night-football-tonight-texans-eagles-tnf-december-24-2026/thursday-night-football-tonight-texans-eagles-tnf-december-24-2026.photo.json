@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:49242142-99ce-4406-87be-07b48e23e3ab",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Lincoln Financial Field (Aerial view)",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=54301892",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Lincoln_Financial_Field_%28Aerial_view%29.jpg",
+  "width": 2629,
+  "height": 1734,
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "thumb": "https://api.openverse.org/v1/images/49242142-99ce-4406-87be-07b48e23e3ab/thumb/",
+  "author": "Ron Reiring",
+  "authorUrl": "https://www.flickr.com/photos/84263554@N00",
+  "ok": true,
+  "slug": "thursday-night-football-tonight-texans-eagles-tnf-december-24-2026",
+  "fetchedAt": "2026-12-21T03:40:45.769Z",
+  "original": "2629×1734",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: Ron Reiring / wikimedia, cropped, edited",
+  "overlay": true
+}

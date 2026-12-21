@@ -102,7 +102,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [nfl-week-15-schedule-2026-printable-pick-em-sheet-game-times, sports-on-tv-today-december-20-2026, detroit-lions-schedule-2026-printable-remaining-games]
+related: [nfl-week-15-schedule-2026-printable-pick-em-sheet-game-times, sports-on-tv-today-december-20-2026, sports-on-tv-today-december-27-2026]
 draft: false
 ---
 
