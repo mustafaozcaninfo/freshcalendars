@@ -61,7 +61,7 @@ related: [linkedin-games-answers-today-december-20-2026-queens-tango-zip, linked
 draft: false
 ---
 
-**Monday, Dec. 21, 2026 has Pinpoint #965 and Crossclimb #965, both printed by independent solution pages that match each other.** Queens, Tango, Zip and Mini Sudoku show only a number, and Patches and Wend show nothing. Hints come first; the solutions wait in the last section.
+**Monday, Dec. 21, 2026 has Pinpoint #965 and Crossclimb #965, both printed by independent solution pages that match each other.** Queens, Tango, Zip and Mini Sudoku show only a number, and Patches and Wend show nothing. Hints come first. Answers wait at the end.
 
 ## Nudges for Pinpoint #965 and Crossclimb #965
 
@@ -84,7 +84,7 @@ Number the four slots from the left and read the ladder from the top down. The s
 | 3 | 1 |
 | 4 | 1 |
 
-Slot 1 moves on steps 1, 3 and 6, half of all moves, yet it never moves twice in a row. Slot 4 moves on step 2, slot 3 on step 4 and slot 2 on step 5, each only once.
+Slot 1 does most of the work. It moves on steps 1, 3 and 6, half of all moves, yet it never moves twice in a row, so each of its changes is separated by a step that alters some other part of the word. Slot 4 moves on step 2, slot 3 on step 4 and slot 2 on step 5, each only once.
 
 ## Same number, same day: every LinkedIn game on Dec. 21, 2026
 
@@ -105,7 +105,7 @@ Sunday's solutions are on the [previous LinkedIn games page](/news/linkedin-game
 
 ## Monday's LinkedIn answers, Dec. 21, 2026 (spoilers)
 
-Scroll on only if you want the solutions.
+Stop here if you are still solving.
 
 - **Pinpoint #965:** Hand gestures.
 - **Crossclimb #965:** Back, Rack, Race, Lace, Lane, Lone, Bone. The middle five are Rack, Race, Lace, Lane and Lone; Back and Bone are the end words.
