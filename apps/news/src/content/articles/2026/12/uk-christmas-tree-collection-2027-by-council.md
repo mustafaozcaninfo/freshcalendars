@@ -188,17 +188,17 @@ Each row follows the council's own page, read on Dec. 21, 2026 (Tower Hamlets, W
 | [Adur & Worthing](https://www.adur-worthing.gov.uk/christmas-opening-hours/) | From Wed., Jan. 13 | Out by 6:30am on your next bin day | No booking; page dated Dec. 14, 2026 |
 | [South Staffordshire](https://www.sstaffs.gov.uk/bins-and-recycling/christmas-and-new-year-collections-20262027) | Any garden waste collection day in January | In or next to the garden waste bin; 6ft or shorter | One tree per subscription |
 
-Brighton & Hove's collection is arranged by AtaLoss and Swindon's by Prospect Hospice. Hounslow's drop-off dates run from Dec. 18, 2026 to Jan. 29, 2027, so a tree can go before the kerbside round starts.
+Brighton & Hove's collection is arranged by AtaLoss and Swindon's by Prospect Hospice. Hounslow's drop-off dates run from Dec. 18, 2026 to Jan. 29, 2027, so a tree can go before the kerbside round starts. Liverpool has no kerbside round at all.
 
 ## Which London boroughs collect real trees first?
 
-Of the seven London boroughs in the table, four start on Monday, Jan. 4: Tower Hamlets, Richmond upon Thames, Hounslow and Wandsworth. Tower Hamlets, Richmond and Hounslow stop on Friday, Jan. 15; Wandsworth says its collections run throughout the month. Merton asks for trees out by 6am on Thursday, Jan. 7. Croydon and Redbridge start on Monday, Jan. 11, and Redbridge runs to Friday, Jan. 22. Croydon says normal collections return on Monday, Jan. 18.
+Of the seven London boroughs in the table, four start on Monday, Jan. 4: Tower Hamlets, Richmond upon Thames, Hounslow and Wandsworth. Tower Hamlets, Richmond and Hounslow stop on Friday, Jan. 15; Wandsworth says its collections run throughout the month. Merton asks for trees out by 6am on Thursday, Jan. 7. Croydon and Redbridge start on Monday, Jan. 11, and Redbridge runs to Friday, Jan. 22. Croydon says normal collections return on Monday, Jan. 18. Seven boroughs, three start dates.
 
 Check the weekdays against the [January 2027 printable calendar](/january-calendars.html) and the [UK holidays page](/uk-holidays/). Bin days around Christmas Day and New Year's Day are in [Christmas bin collections 2026 by council](/news/uk-christmas-bin-collections-2026-by-council/).
 
 ## What does a Christmas tree collection cost?
 
-Two councils in the table charge: County Durham £10 per tree and Nottingham £8 per tree. Merton and Redbridge describe their collections as free, and Bristol calls its booked collection free. Swindon's Prospect Hospice collection is for a donation, and Redbridge lists a Haven House Children's Hospice donation collection with booking.
+Two councils in the table charge. County Durham asks £10 per tree; Nottingham asks £8 and takes one tree per household. Merton and Redbridge describe their collections as free, and Bristol calls its booked collection free. Swindon's Prospect Hospice collection is for a donation, and Redbridge lists a Haven House Children's Hospice donation collection with booking.
 
 ## Booking deadlines and size rules to check
 
