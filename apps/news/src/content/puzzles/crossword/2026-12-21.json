@@ -1,0 +1,1134 @@
+{
+ "editor": "Will Shortz",
+ "publicationDate": "2026-12-21",
+ "constructors": [
+  "Alessandro Zamora"
+ ],
+ "width": 15,
+ "height": 15,
+ "cells": [
+  "S",
+  "L",
+  "A",
+  "B",
+  "S",
+  null,
+  "A",
+  "R",
+  "T",
+  "Y",
+  null,
+  "T",
+  "W",
+  "I",
+  "N",
+  "P",
+  "E",
+  "D",
+  "R",
+  "O",
+  null,
+  "S",
+  "E",
+  "E",
+  "P",
+  null,
+  "A",
+  "H",
+  "O",
+  "Y",
+  "L",
+  "E",
+  "V",
+  "E",
+  "L",
+  null,
+  "T",
+  "S",
+  "A",
+  "R",
+  null,
+  "K",
+  "I",
+  "N",
+  "G",
+  "A",
+  "R",
+  "E",
+  "W",
+  "E",
+  "T",
+  "H",
+  "E",
+  "R",
+  "E",
+  "Y",
+  "E",
+  "T",
+  null,
+  null,
+  "T",
+  "A",
+  "R",
+  null,
+  null,
+  "A",
+  "M",
+  "A",
+  null,
+  "S",
+  "U",
+  "P",
+  "E",
+  "R",
+  "B",
+  "S",
+  "T",
+  "B",
+  "E",
+  "R",
+  "N",
+  "A",
+  "R",
+  "D",
+  null,
+  "P",
+  "I",
+  "L",
+  "A",
+  "F",
+  null,
+  null,
+  null,
+  "L",
+  "A",
+  "D",
+  null,
+  "C",
+  "O",
+  "W",
+  null,
+  "T",
+  "I",
+  "F",
+  "F",
+  null,
+  "A",
+  "R",
+  "E",
+  "W",
+  "E",
+  "T",
+  "H",
+  "E",
+  "R",
+  "E",
+  "Y",
+  "E",
+  "T",
+  null,
+  "E",
+  "X",
+  "E",
+  "C",
+  null,
+  "M",
+  "I",
+  "C",
+  null,
+  "A",
+  "G",
+  "O",
+  null,
+  null,
+  null,
+  "W",
+  "E",
+  "D",
+  "T",
+  "O",
+  null,
+  "P",
+  "E",
+  "R",
+  "S",
+  "O",
+  "N",
+  "A",
+  "G",
+  "E",
+  "E",
+  "L",
+  "B",
+  "O",
+  "W",
+  "S",
+  null,
+  "N",
+  "E",
+  "S",
+  null,
+  null,
+  "N",
+  "O",
+  "N",
+  null,
+  null,
+  "A",
+  "R",
+  "E",
+  "W",
+  "E",
+  "T",
+  "H",
+  "E",
+  "R",
+  "E",
+  "Y",
+  "E",
+  "T",
+  "O",
+  "K",
+  "R",
+  "A",
+  null,
+  "I",
+  "D",
+  "E",
+  "A",
+  null,
+  "A",
+  "R",
+  "O",
+  "S",
+  "E",
+  "R",
+  "I",
+  "O",
+  "T",
+  null,
+  "S",
+  "I",
+  "R",
+  "S",
+  null,
+  "M",
+  "I",
+  "N",
+  "O",
+  "R",
+  "B",
+  "A",
+  "N",
+  "E",
+  null,
+  "S",
+  "E",
+  "S",
+  "H",
+  null,
+  "P",
+  "E",
+  "E",
+  "K",
+  "S"
+ ],
+ "clues": [
+  {
+   "direction": "Across",
+   "label": "1",
+   "text": "Big chunks of concrete",
+   "cells": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "6",
+   "text": "Creative in a snooty way",
+   "cells": [
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "10",
+   "text": "Small mattress size",
+   "cells": [
+    11,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "14",
+   "text": "Actor Pascal of \"The Last of Us\"",
+   "cells": [
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "15",
+   "text": "Ooze",
+   "cells": [
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "16",
+   "text": "Sailor's greeting",
+   "cells": [
+    26,
+    27,
+    28,
+    29
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "17",
+   "text": "Video game segment",
+   "cells": [
+    30,
+    31,
+    32,
+    33,
+    34
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "18",
+   "text": "Long-past Russian ruler",
+   "cells": [
+    36,
+    37,
+    38,
+    39
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "19",
+   "text": "Large mattress size",
+   "cells": [
+    41,
+    42,
+    43,
+    44
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "20",
+   "text": "Mildly annoying question on a road trip",
+   "cells": [
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "23",
+   "text": "Preservative used on railroad ties",
+   "cells": [
+    60,
+    61,
+    62
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "24",
+   "text": "Physicians' org.",
+   "cells": [
+    65,
+    66,
+    67
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "25",
+   "text": "Exceptional",
+   "cells": [
+    69,
+    70,
+    71,
+    72,
+    73,
+    74
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "28",
+   "text": "Breed of the dog Beethoven in the 1992 film \"Beethoven\"",
+   "cells": [
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "32",
+   "text": "Rice dish prepared with broth",
+   "cells": [
+    85,
+    86,
+    87,
+    88,
+    89
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "33",
+   "text": "Male counterpart of a lass",
+   "cells": [
+    93,
+    94,
+    95
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "34",
+   "text": "Bull's mate",
+   "cells": [
+    97,
+    98,
+    99
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "36",
+   "text": "Petty quarrel",
+   "cells": [
+    101,
+    102,
+    103,
+    104
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "37",
+   "text": "Fairly annoying question on a road trip",
+   "cells": [
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "41",
+   "text": "Business V.I.P.",
+   "cells": [
+    120,
+    121,
+    122,
+    123
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "42",
+   "text": "Aid for an M.C.",
+   "cells": [
+    125,
+    126,
+    127
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "43",
+   "text": "Word after \"Four score and seven years\"",
+   "cells": [
+    129,
+    130,
+    131
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "44",
+   "text": "Dead set on, as a plan",
+   "cells": [
+    135,
+    136,
+    137,
+    138,
+    139
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "46",
+   "text": "Someone of rank or distinction",
+   "cells": [
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "51",
+   "text": "Pasta alternatives to shells or wagon wheels",
+   "cells": [
+    150,
+    151,
+    152,
+    153,
+    154,
+    155
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "53",
+   "text": "The Legend of Zelda console, for short",
+   "cells": [
+    157,
+    158,
+    159
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "54",
+   "text": "Prefix with believer or binary",
+   "cells": [
+    162,
+    163,
+    164
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "55",
+   "text": "VERY annoying question on a road trip",
+   "cells": [
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "59",
+   "text": "Gumbo vegetable",
+   "cells": [
+    180,
+    181,
+    182,
+    183
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "61",
+   "text": "What every invention starts out as",
+   "cells": [
+    185,
+    186,
+    187,
+    188
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "62",
+   "text": "Came up, as a problem",
+   "cells": [
+    190,
+    191,
+    192,
+    193,
+    194
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "63",
+   "text": "Hilarious sort",
+   "cells": [
+    195,
+    196,
+    197,
+    198
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "64",
+   "text": "The Knights of the Round Table, e.g.",
+   "cells": [
+    200,
+    201,
+    202,
+    203
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "65",
+   "text": "Child, legally",
+   "cells": [
+    205,
+    206,
+    207,
+    208,
+    209
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "66",
+   "text": "___ of one's existence",
+   "cells": [
+    210,
+    211,
+    212,
+    213
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "67",
+   "text": "Time dedicated to an activity, in brief",
+   "cells": [
+    215,
+    216,
+    217,
+    218
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "68",
+   "text": "Gets an early look at the gifts, say",
+   "cells": [
+    220,
+    221,
+    222,
+    223,
+    224
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "1",
+   "text": "Sounds of water balloons",
+   "cells": [
+    0,
+    15,
+    30,
+    45,
+    60,
+    75
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "2",
+   "text": "Ogle",
+   "cells": [
+    1,
+    16,
+    31,
+    46,
+    61,
+    76
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "3",
+   "text": "Quickly or slickly, but not prickly",
+   "cells": [
+    2,
+    17,
+    32,
+    47,
+    62,
+    77
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "4",
+   "text": "Cold ___ (kind of coffee ... or a beer)",
+   "cells": [
+    3,
+    18,
+    33,
+    48
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "5",
+   "text": "Shoe part",
+   "cells": [
+    4,
+    19,
+    34,
+    49
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "6",
+   "text": "Ailment affecting the airways",
+   "cells": [
+    6,
+    21,
+    36,
+    51,
+    66,
+    81
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "7",
+   "text": "Jet Propulsion Laboratory and the Broad Institute, for two",
+   "cells": [
+    7,
+    22,
+    37,
+    52,
+    67,
+    82,
+    97,
+    112,
+    127,
+    142,
+    157,
+    172,
+    187,
+    202,
+    217
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "8",
+   "text": "Rip, as wrapping paper",
+   "cells": [
+    8,
+    23,
+    38,
+    53
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "9",
+   "text": "Belgian battle site of W.W. I",
+   "cells": [
+    9,
+    24,
+    39,
+    54,
+    69
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "10",
+   "text": "Show some compassion toward",
+   "cells": [
+    11,
+    26,
+    41,
+    56,
+    71,
+    86,
+    101,
+    116,
+    131,
+    146
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "11",
+   "text": "Fib for the sake of courtesy, maybe",
+   "cells": [
+    12,
+    27,
+    42,
+    57,
+    72,
+    87,
+    102,
+    117
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "12",
+   "text": "Charged particle",
+   "cells": [
+    13,
+    28,
+    43
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "13",
+   "text": "Big Apple N.F.L. team, on scoreboards",
+   "cells": [
+    14,
+    29,
+    44
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "21",
+   "text": "Two-seated bicycle",
+   "cells": [
+    50,
+    65,
+    80,
+    95,
+    110,
+    125
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "22",
+   "text": "\"Indeedy!\"",
+   "cells": [
+    55,
+    70,
+    85
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "26",
+   "text": "Natural form of transport that purportedly brought lemurs' ancestors to Madagascar",
+   "cells": [
+    73,
+    88,
+    103,
+    118
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "27",
+   "text": "Closest member of one's clique, in brief",
+   "cells": [
+    74,
+    89,
+    104
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "29",
+   "text": "Voters, collectively",
+   "cells": [
+    78,
+    93,
+    108,
+    123,
+    138,
+    153,
+    168,
+    183,
+    198,
+    213
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "30",
+   "text": "Unmasked, as emotion",
+   "cells": [
+    79,
+    94,
+    109
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "31",
+   "text": "Hoofed forest female",
+   "cells": [
+    83,
+    98,
+    113
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "35",
+   "text": "Fish with a \"cleaner\" variety that eats parasites off the skin of other fish",
+   "cells": [
+    99,
+    114,
+    129,
+    144,
+    159,
+    174
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "37",
+   "text": "Skating jump",
+   "cells": [
+    106,
+    121,
+    136,
+    151
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "38",
+   "text": "Frozen pizza brand named for a German W.W. I flying ace",
+   "cells": [
+    107,
+    122,
+    137,
+    152,
+    167,
+    182,
+    197,
+    212
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "39",
+   "text": "Helpful suggestion",
+   "cells": [
+    111,
+    126,
+    141
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "40",
+   "text": "Id's partner, to Freud",
+   "cells": [
+    115,
+    130,
+    145
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "41",
+   "text": "Ram's mate",
+   "cells": [
+    120,
+    135,
+    150
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "45",
+   "text": "\"You ___ me big time!\"",
+   "cells": [
+    139,
+    154,
+    169
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "47",
+   "text": "Discuss again",
+   "cells": [
+    143,
+    158,
+    173,
+    188,
+    203,
+    218
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "48",
+   "text": "\"Who wants to volunteer?\"",
+   "cells": [
+    147,
+    162,
+    177,
+    192,
+    207,
+    222
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "49",
+   "text": "Proceeds in an acceptable fashion",
+   "cells": [
+    148,
+    163,
+    178,
+    193,
+    208,
+    223
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "50",
+   "text": "Comes in",
+   "cells": [
+    149,
+    164,
+    179,
+    194,
+    209,
+    224
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "52",
+   "text": "___ Miss (hot chocolate brand)",
+   "cells": [
+    155,
+    170,
+    185,
+    200,
+    215
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "56",
+   "text": "Actress Falco of \"The Sopranos\"",
+   "cells": [
+    171,
+    186,
+    201,
+    216
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "57",
+   "text": "A.D.A.-compliant building feature",
+   "cells": [
+    175,
+    190,
+    205,
+    220
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "58",
+   "text": "Lakeside Pennsylvania city",
+   "cells": [
+    176,
+    191,
+    206,
+    221
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "59",
+   "text": "Ball",
+   "cells": [
+    180,
+    195,
+    210
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "60",
+   "text": "Optima automaker",
+   "cells": [
+    181,
+    196,
+    211
+   ]
+  }
+ ]
+}
