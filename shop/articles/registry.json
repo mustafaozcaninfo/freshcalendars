@@ -9562,13 +9562,13 @@
    748,
    749,
    2295,
-   2298,
+   2297,
    3107
   ],
   "h2": [
    "What a small business ledger book has to get right",
    "How we chose these small business ledger books",
-   "Adams Monthly Bookkeeping: the four-column pick",
+   "Adams Easy to Use Account Book: the two-column pick",
    "Adams Record Ledger: the hardbound permanent record",
    "A5 Accounting Ledger Book: the pocketable single-entry log",
    "Accounting Ledger Book with elastic band: the slim everyday log",
@@ -9587,15 +9587,15 @@
   "published_at": "2026-11-21T21:11:36.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
-  "refresh_by": "2026-12-21",
+  "price_checked": "2026-12-21",
+  "refresh_by": "2027-01-18",
   "prices": {
    "746": 7.49,
    "748": 7.95,
    "749": 4.99,
-   "2295": 28.97,
-   "2298": 17.99,
-   "3107": 26.77
+   "2295": 27.16,
+   "2297": 16.32,
+   "3107": 27.51
   }
  },
  {
@@ -11908,7 +11908,6 @@
   "products": [
    342,
    803,
-   1444,
    10207,
    10212,
    10215,
@@ -11916,7 +11915,8 @@
    10501,
    10503,
    10510,
-   10523
+   10523,
+   10914
   ],
   "h2": [
    "Which 2027 planner fits which person?",
@@ -11942,12 +11942,11 @@
   "published_at": "2026-12-08T09:36:14.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-16",
+  "price_checked": "2026-12-21",
   "refresh_by": "2027-01-08",
   "prices": {
    "342": 13.99,
    "803": 5.99,
-   "1444": 21.98,
    "10207": 19.99,
    "10212": 9.99,
    "10215": 14.99,
@@ -11955,7 +11954,8 @@
    "10501": 15.99,
    "10503": 19.99,
    "10510": 16.99,
-   "10523": 15.28
+   "10523": 12.12,
+   "10914": 22.99
   }
  },
  {
@@ -13686,11 +13686,11 @@
   "products": [
    9962,
    9996,
+   10058,
    10078,
    10093,
    10340,
    10353,
-   11385,
    13443
   ],
   "h2": [
@@ -13711,16 +13711,16 @@
   "published_at": "2026-12-13T16:06:29.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-13",
+  "price_checked": "2026-12-21",
   "refresh_by": "2027-01-10",
   "prices": {
-   "9962": 359.99,
-   "9996": 229.99,
-   "10078": 139.0,
+   "9962": 299.99,
+   "9996": 229.97,
+   "10058": 399.99,
+   "10078": 149.0,
    "10093": 299.98,
    "10340": 69.99,
    "10353": 149.99,
-   "11385": 369.99,
    "13443": 149.99
   }
  },
@@ -14183,13 +14183,13 @@
   "primary_query": "digital calendar that syncs with outlook",
   "cluster": "digital-calendar-outlook-sync",
   "products": [
+   5083,
    5105,
    5421,
    9975,
    10056,
    10061,
    10064,
-   10338,
    11357,
    11378,
    13438
@@ -14213,18 +14213,18 @@
   "published_at": "2026-12-15T09:31:35.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-15",
+  "price_checked": "2026-12-21",
   "refresh_by": "2027-01-14",
   "prices": {
+   "5083": 169.99,
    "5105": 71.99,
    "5421": 209.99,
    "9975": 189.0,
-   "10056": 399.99,
+   "10056": 399.98,
    "10061": 269.99,
-   "10064": 239.99,
-   "10338": 219.99,
+   "10064": 219.99,
    "11357": 139.99,
-   "11378": 499.99,
+   "11378": 419.99,
    "13438": 179.99
   }
  },
@@ -14393,24 +14393,22 @@
  },
  {
   "slug": "32-inch-digital-calendars-under-500",
+  "id": 306,
+  "title": "32 Inch Digital Calendar Under $500: 10 Picks by Price per Inch",
   "type": "price",
   "primary_query": "32 inch digital calendar under 500",
   "cluster": "32-inch-digital-calendars-under-500",
-  "id": 306,
-  "title": "32 Inch Digital Calendar Under $500: 10 Picks by Price per Inch",
-  "enabled": true,
-  "published_at": "2026-12-16T09:29:35.000000Z",
   "products": [
    9936,
    9940,
+   9963,
    9985,
    10058,
    10344,
    10354,
    11378,
    11379,
-   11382,
-   11385
+   11382
   ],
   "h2": [
    "Which 32 inch digital calendar under $500 fits your need?",
@@ -14427,20 +14425,23 @@
    "27-inch-digital-calendars-no-subscription",
    "digital-calendars-without-subscription"
   ],
+  "image": "https://images.pexels.com/photos/16423103/pexels-photo-16423103.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "published_at": "2026-12-16T09:29:35.000000Z",
+  "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-16",
+  "price_checked": "2026-12-21",
   "refresh_by": "2027-01-15",
   "prices": {
    "9936": 499.99,
    "9940": 489.98,
+   "9963": 489.99,
    "9985": 449.99,
-   "10058": 464.08,
-   "10344": 459.99,
-   "10354": 422.99,
-   "11378": 499.99,
+   "10058": 399.99,
+   "10344": 369.99,
+   "10354": 469.99,
+   "11378": 419.99,
    "11379": 399.99,
-   "11382": 479.99,
-   "11385": 359.99
+   "11382": 419.99
   }
  },
  {
