@@ -87,7 +87,7 @@ internalLinks:
     label: "When is Christmas?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [harry-and-david-christmas-delivery-2026-express-order-by-december-21-23, omaha-steaks-christmas-delivery-2026-order-by-december-21, usps-holiday-shipping-deadlines-2026]
+related: [harry-and-david-christmas-delivery-2026-express-order-by-december-21-23, brooklinen-christmas-delivery-2026-rush-order-by-december-22, usps-holiday-shipping-deadlines-2026]
 draft: false
 downloads:
   - group: "Wolferman's Christmas 2026 Order Deadlines printables"
