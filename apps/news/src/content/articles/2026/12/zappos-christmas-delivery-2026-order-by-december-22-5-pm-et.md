@@ -93,7 +93,7 @@ internalLinks:
     label: "When is Christmas?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [amazon-holiday-return-policy-2026-january-31, fedex-ups-holiday-shipping-deadlines-2026-christmas, godiva-christmas-delivery-2026-next-day-order-by-december-22]
+related: [amazon-holiday-return-policy-2026-january-31, fedex-ups-holiday-shipping-deadlines-2026-christmas, gap-christmas-delivery-2026-priority-order-by-december-22]
 draft: false
 downloads:
   - group: "Zappos Christmas 2026 Order Deadline printables"
