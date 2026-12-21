@@ -74,7 +74,7 @@ internalLinks:
     label: "When is Christmas?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [sees-candies-christmas-delivery-2026-overnight-order-by-december-22, usps-holiday-shipping-deadlines-2026, shutterfly-christmas-deadline-2026-super-rush-by-december-21]
+related: [sees-candies-christmas-delivery-2026-overnight-order-by-december-22, disney-store-christmas-delivery-2026-order-by-december-21, shutterfly-christmas-deadline-2026-super-rush-by-december-21]
 draft: false
 downloads:
   - group: "Hallmark Christmas 2026 Order Deadlines printables"
