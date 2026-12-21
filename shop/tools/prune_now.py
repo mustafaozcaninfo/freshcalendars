@@ -5,7 +5,7 @@
 
 Hidden: a live product 14 days old or more with no visit (analytics_visits) and no retailer click ever, in a family
 named in FAMILIES (top-level category slugs: families under 5 clicks per 100 products, and advent once its season is
-over). Never touched: a product a live guide shows, a product with a rating, a product without a category in the map.
+over) or in a failed test category named in CATS. Never touched: a product a live guide shows, a product with a rating, a product without a category in the map.
 Nothing is deleted: enabled false plus a 301, the record in .cache/shop/audit/pruned.json (state.py carries it), so
 `PATCH products/{id} {"enabled": true}` and `DELETE redirects/{id}` bring a page back. Run relink.py --apply afterwards.
 Slow on purpose (one write every 2.5 s): the daily routines share the 60 calls a minute."""
@@ -13,7 +13,12 @@ import datetime as dt, json, os, re, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from fs import call  # noqa: E402
 A = '.cache/shop/audit/'; MIN_AGE = 14
-FAMILIES = {'journaling-supplies', 'bullet-journals', 'guided-journals', 'holiday-cards-and-gift-wrap', 'patriotic-and-military', 'advent-calendars'}
+FAMILIES = {'journaling-supplies', 'bullet-journals', 'guided-journals', 'holiday-cards-and-gift-wrap', 'patriotic-and-military', 'advent-calendars',
+            # the test areas outside the subject, failed at the review of Dec. 21, 2026 (ROUTINES.md, "Back to the subject")
+            'home-and-office-devices', 'home-office-furniture-and-storage'}
+# Failed test cells that sit inside a family that is not Clean (weekly.md of Dec. 21, 2026): cleaned by category.
+CATS = {'baby-milestone-cards-and-calendars', 'sand-timers', 'employee-time-clocks', 'wifi-weather-stations', 'wall-clocks-30-inch-and-larger',
+        'yearly-wall-planners'}
 
 
 def w(method, path, body=None, wait=1.05):
@@ -46,7 +51,7 @@ def main(apply):
     used = {i for a in pages('articles') if a.get('enabled') for i in re.findall(r'\[product id="(\d+)"\]', a.get('content') or '')}
     age = lambda p: (today - dt.date.fromisoformat(p['created_at'][:10])).days
     dead = [p for p in P if age(p) >= MIN_AGE and not (p.get('analytics_visits') or 0) and str(p['id']) not in clicked | used
-            and p.get('author_rating') in (None, '', 0) and top((m.get(str(p['id'])) or {}).get('cat')) in FAMILIES]
+            and p.get('author_rating') in (None, '', 0) and (top((m.get(str(p['id'])) or {}).get('cat')) in FAMILIES or (m.get(str(p['id'])) or {}).get('cat') in CATS)]
     by = {}
     for p in dead: c = m[str(p['id'])]['cat']; by[c] = by.get(c, 0) + 1
     print(f'live {len(P)} | clicked ever {len(clicked)} | in guides {len(used)} | to hide {len(dead)}')

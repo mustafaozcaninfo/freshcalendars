@@ -34,6 +34,16 @@ Set up Dec. 7, 2026 by the owner's order: the shop grows by products, in the fam
 
 **7. The hidden shelf holds three kinds only**, each with a record in `shop/data/state/`: pages cleaned for no visits (`pruned.json`, 301 to the category), written pages that are sold out (`stock-hidden.json`, 301, reopened when back in stock in a family that is not Clean), and the writers' rejects of the last seven days. Anything else hidden is cleared every Sunday by Routine 4: `python3 shop/tools/hidden_read.py`, then `python3 shop/tools/tidy_hidden.py` (report) and `--apply`. Deleting is allowed for one case only: a product that was never written and never visited (the owner's order of Dec. 9, 2026). A page that was ever live is hidden with a 301, never deleted. Hidden categories with no products that no open cell names are deleted in the same pass (edit `EMPTY_CATS` in the tool).
 
+## This week (the weekly review of Dec. 21, 2026; the review of Dec. 28 rewrites or deletes this section)
+
+The gate read red (`reports/weekly.md`): the share of new products with a click fell from 26.1% to 11.3%, and assistant visits fell from about 250 a day to about 100 from Dec. 17 in every family, with no proved cause. Numbers in `reports/learned.md` (2026-12-21).
+
+- **Routine 2:** `"pace"` is `half` and `cells.json` holds no open cell. Planners are in Harvest (39, 24, 19 clicks per 100 in three weeks), digital calendars have no supply, paper calendars are in Hold at 11. A run writes its log line and stops: no scan, no new cell, no top-up, unless the owner sets the pace back to `full` or adds cells. `wall-clocks-20-inch` is closed until the 24 inch test is read on Dec. 28.
+- **Routine 3:** at most four new guides a day: open pilot rows first, then alternatives rows of `guide-queue.json`, then one row of the digital lane; plus the daily alternatives refresh and the daily rebuild. No guide for a planner cell while planners are in Harvest. No research agent for a guide built from listings; an alternatives guide still reads the maker's own page.
+- **Routine 4 (Dec. 27):** `prune_now.py --apply` now also covers the two test areas outside the subject and the failed test categories named in the tool. Of the 72 guides the 14-day rule reaches, retire only those of types no longer written (legacy, how-to, versus, review, dates, explainer, gift) that have no row in Search Console or Bing; advent guides wait for their season; `best`, `price` and `alternatives` guides wait for the owner.
+- **Routine 1:** as written. When the 7-day report is read on Dec. 27 and 28, say in the first line whether assistant visits came back above 150 a day after Dec. 26.
+- **Test verdicts** are in `cells.json` (`"test": "passed"` or `"failed"`, the wave in `"wave"`, the numbers in `"verdict"`). Waves 7 and 8 and `moving-gear-wall-clocks` are read on Dec. 28.
+
 ## Back to the subject (the owner's order of Dec. 17, 2026; it closes test waves 4, 5 and 6)
 
 **No new cell, product, category or guide outside calendars, planners, clocks and digital calendar screens.** PLAYBOOK 2 ("The subject") applies again to every cell; the exceptions of waves 4, 5 and 6 are over.

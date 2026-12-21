@@ -1,145 +1,192 @@
-# Shop weekly review, Dec. 14, 2026
+# Shop weekly review, Dec. 21, 2026
 
-**Assistant visits fell 34% week on week (1,647 against 2,503). The cause is named: the advent season ending. ChatGPT landings on advent pages went from 978 to 315; on every other page they rose, 971 to 1,087.**
+**Assistant visits fell 24% week on week (1,253 against 1,647), and the whole fall is in the last four days: about 250 a day until Dec. 16, about 100 a day from Dec. 18. That is under the 30% line for a full week, but the daily rate has more than halved. The cause is not proved. The most likely one is the end of Christmas ordering; this report says what was checked and what would disprove it. No volume is added this week.**
 
-Week read: Dec. 7 to 13 (seven full days) against Nov. 30 to Dec. 6.
+Week read: Dec. 14 to 20 (seven full days) against Dec. 7 to 13.
 
-**Gate: red, by the letter of the rule. Pace: half.** Two of the four readings fell, both by little. If you read them as flat, one line puts the pace back (see "Only the owner can decide", point 1).
+**Gate: red. Pace: half.** Two of the four readings fell.
 
 ## The four readings
 
 | Reading | This week | Week before | Result |
 |---|---:|---:|---|
-| Base clicks (everything except advent) | 853 | 883 | red: down 3% |
-| Products added 7 to 14 days ago with at least one click, advent left out | 26.1% (181 of 694) | 11.3% (167 of 1,473) | green |
-| Assistant visits, and the share that clicked a retailer | 1,647 and 37.0% | 2,503 and 38.1% | red: visits down 34%, click-through down 1.1 points |
-| Pages in Bing's index | 4,152 (Dec. 13) | 916 (Dec. 6) | green, 4.5 times as many |
+| Base clicks (everything except advent) | 859 | 853 | green: up 1% |
+| Products added 7 to 14 days ago with at least one click, advent left out | 11.3% (275 of 2,441) | 26.1% (181 of 694) | red |
+| Assistant visits, and the share that clicked a retailer | 1,253 and 37.4% | 1,647 and 37.0% | red: visits down 24%; the click-through held |
+| Pages in Bing's index | 7,154 (Dec. 20) | 4,152 (Dec. 13) | green |
 
 How to read them:
 
-- **Base clicks.** The week ended higher than it began: 112, 93, 113, 117, 121, 136, 161 a day. The 3% fall comes from the first days of the week. The shop added 2,238 live products from Dec. 7 to 13 and those pages took 211 of the week's 1,120 clicks, so the base held only because of them; the older pages earned less than the week before.
-- **New products with a click.** Measured the same way for both groups (clicks up to seven days after the group's last day). The newer group is smaller and better chosen: 42% of its planners and 45% of its digital calendars were clicked, against 7% of its gift pages. With advent counted the reading is also up, 26% against 19%.
-- **Assistants.** The fall in visits is advent alone, so it is not a fault of the shop. The click-through is the part that is truly down: 40.2%, 38.1%, 37.0% in three weeks, now just under the 38 to 43% band the playbook calls normal. One point is within what chance moves on 1,600 visits, but it is the second week in the same direction, and last week's review called the same movement red.
-- **Bing.** Bing's own searchers sent 61 clicks in six days against 12 in the week before. Still small; the index count matters because ChatGPT search draws on it.
-- **Search engines** sent 684 visits (682 the week before) and 20% clicked a retailer. Google's 36 listed shop pages have 502 clicks in 28 days against 391 a week ago.
+- **Base clicks** are level for the week only because it began strong. By day: 189, 133, 153, 122, 85, 75, 102. The last three days run at about 60% of the first four. The 1,099 products added this week took 93 of the week's 969 clicks.
+- **New products with a click.** The group added Dec. 7 to 13 is three and a half times the size of the one before and much weaker. By kind: digital calendars 40% clicked (16 of 40), planners 22% (84 of 386), paper calendars 12% (147 of 1,254), the test pages outside calendars 1.5% (6 of 403). The paper calendars and the outside tests pull the number down; planners alone would read about the same as last week's whole group.
+- **Assistants.** People who arrive still click as often as before (37%). Fewer arrive.
+- **Bing** holds 7,154 shop pages. Its own searchers sent 104 clicks in the week to Dec. 19 against 64. But Bing showed the shop 5,134 times on Dec. 15 and 853 times on Dec. 19 (see below).
+- **Search engines** sent 820 visits (684 the week before) and 20% clicked a retailer. Google's 35 listed shop pages have 544 clicks in 28 days against 502 a week ago.
 
-A note on the numbers: this morning's daily report read Dec. 9 at 258 clicks and Dec. 13 at 108. The click log read again at midday says 146 and 192. I ran the daily report again, so `daily.md` and `history.csv` now match this review (base 853, where the morning said 866).
+## The fall from Dec. 17: what was checked
+
+It starts around midday UTC on Dec. 17 and has not recovered by this morning.
+
+| | Dec. 14 to 17, a day | Dec. 18 to 20, a day |
+|---|---:|---:|
+| Assistant visits (the shop's visit log) | 238 | 101 |
+| Search engine visits | 139 | 88 |
+| Retailer clicks, all | 169 | 97 |
+| ChatGPT landings outside advent (Clarity, four daily exports each) | 178 | 96 |
+
+What the data rules out:
+
+- **It is not one family or one kind of page.** ChatGPT landings fell by 35% to 60% in every family and on products, guides and category pages alike (planners down 49%, digital calendars 57%, paper calendars 39%, guides 47%, categories 37%).
+- **It is not the title change of Dec. 15.** Digital calendars were not retitled and fell as much as planners.
+- **It is not only ChatGPT.** Search visits, direct visits and Bing's impressions fell in the same days. Visits that do not come from ChatGPT fell 34% in Clarity.
+- **The pages answer.** The storefront returns 200 to a browser, Bing's crawl shows no errors and no blocked pages, the index is still growing, and visitors click at the same rate.
+- **Nothing the shop did on Dec. 17 touches all pages.** That morning nine guides were retired, one homepage row was switched off and the rules were changed; none of that reaches product pages in every family.
+
+What that leaves: demand. Dec. 17 and 18 are the last days an ordinary order arrives before Christmas, and much of what this shop sells in December is bought as a gift. That fits a fall in every channel at once. **It is a likely cause, not a proved one.** The test is simple: planners and 2027 calendars are also bought for the new year, so visits should rise again from Dec. 26. If the days of Dec. 26 to 28 stay near 100 assistant visits, the season is not the cause, and the next places to look are Bing's impressions and what ChatGPT answers for the six test questions.
+
+Because the cause is not proved, the main rule's point 6 is applied as if the line had been crossed: no new volume until the review of Dec. 28.
 
 ## Families and their state
 
-Clicks per 100 live products, Dec. 7 to 13. The live counts here are products that are enabled today; `daily.md` counts hidden rows too and runs a little lower.
+Clicks per 100 live products, Dec. 14 to 20, counted on products that are enabled today.
 
-| Family | Live | Clicks | Per 100 | Week before (clicks) | State |
-|---|---:|---:|---:|---:|---|
-| Digital calendars | 266 | 203 | 76 | 174 | Grow |
-| Planners | 1,267 | 298 | 24 | 351 | Grow, on watch |
-| Advent | 1,514 | 267 | 18 | 833 | Harvest (out of season) |
-| Gifts and Christmas | 579 | 69 | 12 | 75 | Hold |
-| Clocks and timers | 642 | 56 | 9 | 74 | Hold |
-| Calendars | 1,839 | 153 | 8 | 81 | Hold |
-| Journals and supplies | 1,382 | 72 | 5 | 77 | Hold, at the line |
-| Tests outside calendars (waves 4 to 6) | 567 | 2 | not read yet | 0 | 0 to 2 days old |
+| Family | Live | Clicks | Per 100 | Week before (per 100, clicks) | State |
+|---|---:|---:|---:|---|---|
+| Digital calendars | 289 | 150 | 52 | 76, 203 | Grow, on watch: one falling week |
+| Planners | 1,673 | 319 | 19 | 24, 298 | **Harvest** (39, 24, 19: falling two weeks running) |
+| Calendars | 1,973 | 221 | 11 | 8, 153 | Hold |
+| Advent | 1,483 | 110 | 7 | 18, 267 | Harvest (out of season) |
+| Gifts and Christmas | 568 | 38 | 7 | 12, 69 | Hold; the season ends Dec. 25 |
+| Clocks and timers | 787 | 50 | 6 | 9, 56 | Hold |
+| Journals and supplies | 1,359 | 74 | 5 | 5, 72 | Hold, at the line |
+| Tests outside the subject | 730 | 7 | 1 | 2 clicks | Clean |
 
-- **Planners** fell from 39 per 100 to 24: clicks went down 15% while the pages grew 41%. One falling week is not yet Harvest (the rule asks for two), and the planner supply on Amazon is used up anyway, so nothing is being added. If it falls again on Dec. 21 it moves to Harvest.
-- **Calendars** almost doubled their clicks (81 to 153), but 1,289 new pages came in, so per 100 it reads 8. The 1,160 paper calendars of Dec. 10 to 12 are read on Dec. 21 as planned; no new paper calendar cells before that.
-- **Journals and supplies** read 5.2, up from under 5, because pages with no visits were hidden, not because they sell more. It gets nothing new either way.
+- **Planners move to Harvest by the letter of the rule.** Their clicks went up (298 to 319) while 406 pages were added, so the number per 100 fell for the second week. Harvest means: nothing new, keep stock and prices right. In practice little changes, because the planner supply on Amazon is used up: in four days the runs scanned 159 candidate cells and opened ten small ones. It is read again on Dec. 28; one steady week puts planners back in Grow.
+- **Digital calendars** stay in Grow, but there is nothing to add: the shop already holds 28 to 36 of every 36 to 40 listings Amazon returns.
+- **Paper calendars** are in Hold. The 1,154 added from Dec. 10 to 12 took 129 clicks this week, 11 per 100. That is the reading that was waited for: it is not enough for new paper calendar cells. Best of them: 2027 Chinese calendars 57 per 100, music 40, flowers 35, page-a-day 31. No click at all: mini wall calendars (47 pages), julian date (29), 12 x 17 (23), dog calendars (20), large grid (19), with stickers (18).
+- **Gift pages** (the reading due Dec. 20): 7 per 100. No new gift cells, as decided.
 
 ## Cells: best and worst
 
-No cell is seven full days old (the first went live on Dec. 8), so there are no verdicts this week: nothing was added to the queue and nothing was dropped. The first verdicts are due on Dec. 21. An early look, clicks from the day after a cell went live to Dec. 13:
+Cells seven days old or more, clicks per 100 pages in the week, with the category they were split from.
 
-| Best so far | Products | Clicks | Days |
-|---|---:|---:|---:|
-| 15 inch digital calendars with no subscription | 46 | 40 | 5 |
-| One page per day planners | 30 | 24 | 5 |
-| 21 inch digital calendars with no subscription | 27 | 16 | 3 |
+| Best | Pages | Clicks | Per 100 | Parent |
+|---|---:|---:|---:|---|
+| 21 inch digital calendars with no subscription | 27 | 31 | 115 | 87 |
+| 21 inch digital calendars | 29 | 16 | 55 | 87 |
+| 10 inch digital calendars | 42 | 22 | 52 | 87 |
 
-| Worst so far | Products | Clicks | Days |
-|---|---:|---:|---:|
-| Baby milestone cards and calendars (test) | 26 | 0 | 4 |
-| Moon phase calendars (test) | 19 | 0 | 4 |
-| Ramadan countdown calendars (test, season is February) | 52 | 2 | 5 |
+| Worst | Pages | Clicks | Per 100 | Parent |
+|---|---:|---:|---:|---|
+| 13 to 15 month planners | 17 | 0 | 0 | 12 |
+| Perpetual calendars (top-up) | 74 | 2 | 3 | |
+| Alarm clocks (top-up) | 107 | 6 | 6 | |
 
-The planner splits by slot length and page size are all ahead of what is left in their parents: 15-minute appointment books 23 clicks on 54 products in five days, half-hour planners 14 on 41, A5 weekly 22 on 49 in four days, against 0.1 to 0.3 clicks per product in a full week for the parent categories. That fits what was learned on Dec. 11: a category named for a requirement gets asked about.
+What the cells say by kind:
 
-The screen-size categories opened on Dec. 1 have their full week now (clicks per product, Dec. 7 to 13): 21 inch 1.33, 32 inch 0.41, 10 inch 0.31, 27 inch 0.21, against 1.13 for what remains in the parent. The 15 inch category was split by a second fact, and the two halves differ sharply: "no subscription" 1.09, "with chore charts" 0.22 (that one is two days old).
+- **Planners split by layout, slot length or page size beat what is left in their parent.** One page per day 46 against 15 for daily planners; A5 weekly 33 against 15 for weekly planners; two-year monthly 25 against 12; hardcover 46. The rule gives such a kind six more cells. There are none to give: every candidate of this kind was scanned and scouted this week and fell under 15 products. The kind is proved and used up.
+- **Planners named for a span, an audience or a binding do not.** 13 to 15 month 0, 9 x 11 monthly 8, teacher 5, Christian 10, disc-bound 4. No open cells of these kinds exist, so there is nothing to drop; none will be queued.
+- **Inside digital calendars the second fact matters.** "No subscription" at 21 inch 115; the 15 inch "no subscription" category fell from 100 in its first week to 36; "with chore charts" 22, under a third of its parent.
 
-### Tests, early look (no verdicts before Dec. 21)
+### Test verdicts
 
-| Test cell | Wave | Live since | Products | Clicks | ChatGPT landings |
-|---|---|---|---:|---:|---:|
-| Trivia and word daily calendars | 1 | Dec. 8 | 15 | 9 | 12 |
-| Gardening calendars | 2 | Dec. 9 | 22 | 11 | 8 |
-| Chinese calendars 2027 | 2 | Dec. 10 | 15 | 5 | 4 |
-| New Year's Eve 2027 party supplies | 2 | Dec. 9 | 26 | 4 | 3 |
-| Large print wall calendars | 1 | Dec. 8 | 27 | 3 | 1 |
-| Digital photo frames | 1 | Dec. 9 | 29 | 2 | 2 |
-| Ramadan countdown calendars | 1 | Dec. 8 | 52 | 2 | 3 |
-| Yearly wall planners | 1 | Dec. 8 | 20 | 1 | 3 |
-| Moon phase calendars | 2 | Dec. 9 | 19 | 0 | 2 |
-| Baby milestone cards and calendars | 2 | Dec. 9 | 26 | 0 | 0 |
-| Sand timers | 2 | Dec. 10 | 20 | 0 | 0 |
-| Wave 4, seven cells (cameras, doorbells, baby monitors, pet trackers, tablets, label makers, time clocks) | 4 | Dec. 11 and 12 | 158 | 2 | 1 |
-| Wave 5 and 6, fourteen cells ($80 and over) | 5, 6 | Dec. 13 and 14 | 409 | 0 | 0 |
+Clicks in the first seven days after a cell went live, per 100 pages. 15 or more passes, 5 to 14 gets one more week, under 5 fails.
 
-The wave 4 pages are two days old and new pages wait four to seven days for their first ChatGPT visit, so their zeros say nothing yet.
+| Test cell | Wave | Pages | Clicks | Per 100 | Verdict |
+|---|---|---:|---:|---:|---|
+| Trivia and word daily calendars | 1 | 14 | 11 | 79 | passed |
+| Gardening calendars | 2 | 21 | 12 | 57 | passed |
+| Dry erase wall calendars, 48 inches and larger | 6 | 18 | 7 | 45 (six days) | passed |
+| Chinese calendars 2027 | 2 | 32 | 10 | 31 | passed |
+| New Year's Eve 2027 party supplies | 2 | 26 | 7 | 27 | judged Jan. 4, as written |
+| Outdoor clocks, waterproof | 6 | 29 | 3 | 15 (five days) | one more week |
+| Large print wall calendars | 1 | 26 | 3 | 12 | one more week |
+| Moon phase calendars | 2 | 18 | 2 | 11 | one more week |
+| Video doorbells with no subscription | 4 | 27 | 3 | 11 | one more week, nothing added |
+| E Ink writing tablets | 4 | 14 | 1 | 7 | one more week, nothing added |
+| Digital photo frames | 1 | 28 | 2 | 7 | one more week |
+| Computer desks, 60 inches and wider | 6 | 28 | 1 | 5 (five days) | one more week, nothing added |
+| Yearly wall planners | 1 | 25 | 1 | 4 | failed |
+| Ramadan countdown calendars | 1 | 52 | 2 | 4 | not judged: its season is February |
+| Label makers | 4 | 26 | 1 | 4 | failed |
+| Mobile whiteboards on wheels | 6 | 34 | 1 | 4 (five days) | failed |
+| Digital photo frames, 15 inches and larger | 5 | 35 | 1 | 3 | failed |
+| Baby milestone cards, sand timers | 2 | 46 | 0 | 0 | failed |
+| Time clocks, security cameras, baby monitors, pet trackers | 4 | 85 | 0 | 0 | failed |
+| Standing desks, converters, chairs, filing cabinets, safes, glass and large whiteboards, shredders, label printers, scanners, weather stations, wall clocks of 30 inches | 5 | 346 | 0 | 0 | failed |
+| L-shaped desks, desks with file drawers, bookcases, printer stands, key cabinets | 6 | 171 | 0 | 0 (four or five days) | failed |
+
+- **The test outside the subject is over, and your order of Dec. 17 was right.** Of the 29 cells of waves 4, 5 and 6, 24 failed, three limp into one more week on one to three clicks each, and the two that did anything are a calendar and a clock. The 766 pages of those cells took 7 clicks in the week and 9 ChatGPT landings. Nothing is deleted: Sunday's run hides the pages that have had no visit at 14 days, with a redirect to their category, and merges the empty categories.
+- **No cell outside the subject reads 15 or more**, so there is nothing of that kind to bring to you.
+- **The four passes are all inside the subject, and three are one shape: a paper calendar named for what it prints** (lunar dates, planting dates, a word a day), not for its picture. Their siblings were scanned on Dec. 19 and Amazon has almost none left (almanac 5 passes, word of the day 2, Korean 2, Hindu 3). The dry erase sizes are already running as wave 8. So the passes add two guides to the queue (gardening, Chinese calendars) and no cells.
+- Not yet seven days live, read on Dec. 28: wave 7 (yearly dry erase planners 9 clicks on 42 pages in five days, glass dry erase calendars 4 on 22, meal planner boards 0 on 20, photo frames with a calendar, 24 inch wall clocks, stopwatch timers), wave 8 (the two dry erase sizes, chalkboard, Japanese calendars) and moving gear wall clocks.
 
 ## Guides
 
-ChatGPT landings per guide in seven daily reads (Dec. 8 to 14), with the week before in brackets:
+ChatGPT landings per guide in seven daily reads (Dec. 15 to 21), the week before in brackets, then all sessions per guide:
 
-| Type | Guides | Per guide |
-|---|---:|---:|
-| Price bands | 30 | 0.97 (0.60) |
-| Alternatives | 22 | 0.82 (0.32) |
-| Best-of | 112 | 0.62 (1.10) |
-| Gift | 17 | 0.47 (0.71) |
-| Older guides (legacy) | 80 | 0.35 (0.23) |
-| Review | 7 | 0.14 (0.14) |
-| Versus | 6 | 0 (0) |
-| Dates, how-to, explainer | 19 | 0 (0.05) |
+| Type | Guides | ChatGPT per guide | All sessions per guide |
+|---|---:|---:|---:|
+| Alternatives | 25 | 1.28 (0.80) | 3.9 |
+| Price bands | 40 | 0.88 (0.72) | 1.6 |
+| Best-of | 130 | 0.35 (0.55) | 1.2 |
+| Older guides (legacy) | 73 | 0.15 (0.33) | 0.5 |
+| Gift | 17 | 0.12 (0.47) | 0.7 |
+| Review, versus, how-to, dates, explainer | 25 | 0.16 | 0.5 |
 
-The three types the routines write are still the three that earn. Gift guides stay under the 0.5 line, so none are written. Best-of fell because many best-of guides are advent guides. The eight comparison and review guides written so far for content test C1 have no landing yet; the test is read on Dec. 21.
+Alternatives and price guides rose in a week when everything else fell. They stay the two types written first. Gift guides stay under the 0.5 line.
+
+The 29 guides published since Dec. 14 took 33 sessions together in the seven reads (20 from ChatGPT), about one a guide. The family's older digital guides stood at 2.9 a guide a week. The queue is read properly on Dec. 28 as planned; on this early look it is under half.
 
 **The alternatives track** (Google, 28 days, against a week ago):
 
-| Guide | Clicks | Impressions | Position | A week ago |
-|---|---:|---:|---:|---|
-| Erin Condren alternatives | 28 | 951 | 7.1 | 21 clicks, 615, position 7.1 |
-| Happy Planner alternatives | 25 | 553 | 6.2 | 18, 368, 6.1 |
-| Passion Planner alternatives | 22 | 578 | 5.8 | 11, 378, 5.6 |
-| Hobonichi alternatives | 19 | 1,665 | 8.5 | 15, 1,051, 8.4 |
+| Guide | Clicks | Impressions | Position | A week ago | Refreshed |
+|---|---:|---:|---:|---|---|
+| Erin Condren alternatives | 35 | 1,308 | 7.7 | 28, 951, position 7.1 | Dec. 14 |
+| Passion Planner alternatives | 32 | 881 | 5.6 | 22, 578, 5.8 | Dec. 15 |
+| Happy Planner alternatives | 30 | 852 | 6.5 | 25, 553, 6.2 | Dec. 16 |
+| Hobonichi alternatives | 24 | 2,560 | 8.7 | 19, 1,665, 8.5 | Dec. 11 |
 
-All four gained clicks and impressions and none gained a position. Erin Condren was refreshed today and Hobonichi only restocked, so next Monday is the first reading of a refresh. The other 18 alternatives guides are not among Google's listed pages yet.
+All four gained clicks and impressions again. One gained a position (Passion Planner); three slipped a little. This is the first of three weeks the rule allows a refresh to show.
 
-Google page two: `best-page-a-day-calendars` now qualifies for the one-time fix (527 impressions, position 11.8), next to `loud-alarm-clocks-for-heavy-sleepers` (3,417 impressions, position 10.3, still there).
+**Five new brands proposed** (Google autocomplete returns an alternatives query for each, and none is sold on Amazon): DAKboard and Mango Display (digital calendar screens), Plum Paper, Golden Coil and Laurel Denise (planners). They are in the guide queue; each is written only if five or more live, in-stock products qualify. In reserve: Planner Pad, Jibun Techo, Hobonichi Weeks, Echo Show 15.
+
+Google page two: `loud-alarm-clocks-for-heavy-sleepers` (5,026 impressions, position 10.6) and `best-page-a-day-calendars` (728, position 11.7) both still qualify for the one-time fix and have not had it.
+
+## Other readings that were due
+
+- **Retitle test R1** (due Dec. 22, read a day early): of the 60 retitled planners and journals, 3 had a ChatGPT visit (4 sessions) in ten days; of the 60 left alone, 2 (2 sessions). Retailer clicks went the other way, 0 against 5. By the letter that is "1.5 times", on five pages. It is noise. The 150 retitles a day were not started.
+- **Content test C1** ended on Dec. 17 by your order; nothing to read.
+- **The clocks split of Dec. 1** still cannot be read: the shop's product map credits those products to the parent category.
 
 ## What the routines do differently this week
 
-1. **Products run twice a day, not three times.** `cells.json` says `"pace": "half"`. I had no tool in this session to change the schedule itself, so the 13:07 task still starts; I added a line to `ROUTINES.md` telling that run to read the pace, write one log line and stop. The day's target is 200.
-2. **No new test cells until the first tests are read.** 32 test cells are live with no verdict and 17 more are open. While the pace is half, a run that finds the queue empty stops and does not scan for more candidates. The 17 open cells of wave 6 are taken in order.
-3. **The time goes to repairs.** The Monday price check is still owed on about 134 guides, and 12 guides show a sold-out pick. The morning check keeps its limit of ten repairs a day and does the price check in two halves.
-4. **Guides stay as you ordered on Dec. 13** (six a day from the guide queue); see point 2 below.
-5. **Advent pages with no visits are not hidden.** Sunday's pruning run asked about 39 of them. Advent is in Harvest, which keeps pages live, and 12 of the 39 are Ramadan countdowns whose season is February. The 30-day rule that starts on Dec. 20 will cover them like every other page.
-6. **The clock categories get no new split.** The 05:07 run of Dec. 13 asked whether a move-only split counts as the one retest a Hold family may have. Clocks already had that retest: eight split categories were opened on Dec. 1. They cannot be read, because the shop's product map still credits their clicks to the parent category. That needs fixing before another split is worth anything.
-7. **Bing's order is rewritten** (`shop/data/bing-priority.txt`): the category pages of live cells, the alternatives guides, 278 pages ChatGPT has landed on that Bing was never sent, the newer guides, then the week's new products.
-
-Due on Dec. 21: verdicts for test waves 1, 2 and 4 and the eight wave 5 cells of Dec. 13, the gift pages (Dec. 20), the 1,160 paper calendars, content test C1, and the planner family's second week. The retitle test R1 is read on Dec. 22.
+1. **Products: half pace, and in practice no new cells.** `cells.json` says `"pace": "half"` and holds no open cell. Planners are in Harvest, digital calendars have no supply, paper calendars are in Hold. The runs will write one line a day and stop. That is intended.
+2. **`wall-clocks-20-inch` is closed until Dec. 28.** It is the same shape as the 24 inch test, which has no click in its first two days.
+3. **Guides: at most four new a day.** First the open pilot rows, then alternatives rows, then one row from the digital lane; plus the daily refresh of an alternatives guide and the daily rebuild of an older planner guide. No guide for a planner cell while planners are in Harvest (`weekly-desk-planner-pads` and `planners-with-stickers` wait). The Christmas push says a red review on Dec. 21 ends the six a day.
+4. **Guide queue tidied.** Four pilot alternatives rows are closed: autocomplete returns no query for them (Skylight under $150, Bezend, two At-A-Glance). Two rows are marked thin because they would repeat guides already written (hardcover one page per day; Cozyla 32 inch). Seven rows added: the five brands above and a best-of each for gardening and Chinese calendars.
+5. **The research step stays off for guides built from listings.** Three runs logged it as unused. An alternatives guide still needs the maker's own page read for the named brand's facts.
+6. **Cleaning.** `prune_now.py` now covers the two test areas outside the subject and six failed test categories inside it. On Sunday it hides their pages that have had no visit and no click at 14 days, with a redirect.
+7. **The 72 guides Sunday's run asked about.** On Dec. 27 it retires only the guides of types that are no longer written (older guides, how-to, versus, review, dates, explainer, gift: about 36) when they also have no row in Search Console or Bing. The 14 advent guides wait for their season. The 22 best-of, price and alternatives guides are yours to decide (point 4 below).
+8. **Bing's order is rewritten** (`shop/data/bing-priority.txt`): the one alternatives guide not yet sent, 108 product pages ChatGPT landed on this week that Bing was never sent, the 23 newest guides, then Sunday's list.
+9. **Dec. 28 review:** the pilot's first reading (due Dec. 24), the guide queue, the title change of Dec. 15 and the scored digital calendars (due Dec. 29), waves 7 and 8, the Christmas rows off the homepage, the Christmas push section out of `ROUTINES.md`.
 
 ## Open points for the routines
 
-- `daily.md` files the test cells outside calendars under "journals and supplies" (and a few under clocks and calendars), because the report sorts by words in the category name. Until the report gets a family for them, read journals and supplies without them.
-- The click log changed two days' counts by a third between 03:17 and midday (Dec. 9 down, Dec. 13 up). The morning check's alarm lines (25% for base clicks) should not be read off the newest day.
-- `ROUTINES.md` says in one place that a routine never publishes scores and in another that scores of 4.0 or more are published without asking (your approval of Dec. 9). The second is the main rule and wins; the older line should go.
-- Cells that were dropped for a tool reason, not for lack of demand: licensed 2027 calendars and astrology planners (their listings have three bullets, the filter wants five), and large print planners, family organizer calendars, OK-to-wake clocks and day counters (the shop holds them inside a parent, so they can only be opened as splits).
-- Three sessions today saw `main` reported as a forced update when they first fetched it. Nothing of the shop was missing. It is most likely how a shallow clone reports a fetch, but nobody has checked.
+- The scheduled runs of Dec. 16 at 21:07 and of Dec. 17 at 03:17, 05:07, 09:11 and 13:07 left no log entry and no commit. They either did not start or stopped before writing.
+- `daily.md` still counts hidden products and files the outside tests under journals and supplies; its family numbers run lower than this report's.
+- `article_check.py --sync` blanks `published_at` on retired guides on every run, and the guide publisher hands out a stock photo other guides already use. Both are repaired by hand each day.
+- The session clock runs slow, so times in the log are approximate.
+- This clone is shallow; the "forced update" notice on the first fetch is that and nothing else. The Clarity history needed `git fetch --shallow-since`.
 
 ## Only the owner can decide
 
-1. **Whether this week is red.** Base clicks are down 3% and rising inside the week; the assistants' fall is advent, and their click-through is down one point. By the rule as written that is two falling readings, so I set half pace, which is also the smaller step. To go back to 300 a day, change `"pace": "half"` to `"full"` in `shop/data/cells.json`, or say so to any session. If you want half pace to hold properly, disable or move the 13:07 run of "shop: products" in your scheduled tasks; I could not.
-2. **The guide queue against the gate.** `ROUTINES.md` says a red review drops the Christmas push to the normal pace, and your order of Dec. 13 says six guides a day until the queue is used up. I left the guides at six, because the order is newer and the guides are in the one family that reads 76 clicks per 100. Say so if red should halve them too.
-3. **Bible verse daily calendars.** The cell could not run: the product filter drops every listing with "bible", "scripture" or "prayer" in it. It runs only if you allow an exception for this one category.
-4. **An Associates order report for Dec. 7 to 13.** Waves 5 and 6 bet that a dear product is worth many cheap ones. Clicks will show on Dec. 21 whether people come; only the order report shows whether they buy.
-5. **Score approvals:** none waiting. Your standing approval of Dec. 9 covers them.
+1. **Whether to hold or to attack.** Last week you answered a red gate with full pace. This week the gate is red again, the queue is empty and the traffic has halved with no proved cause, so I held. To overrule: set `"pace": "full"` in `shop/data/cells.json` and name where the products should come from, because the scans inside the subject are spent. The honest choices are (a) wait for Dec. 26 to 28 to show whether the visits come back, (b) allow paper calendar cells at 11 clicks per 100, under the line of 15, or (c) lower the floor of 15 products a cell for planners.
+2. **Amazon refuses 206 live products through its API** (`ItemNotAccessible`, sixth day; planners 73, calendars 34). The listings are live on Amazon. Please look in Associates for the reason, and say whether the stock check may treat that answer as "no verdict" for good. Until then each morning run protects about 195 sellable pages with a one-off guard.
+3. **An Associates order report for Dec. 14 to 20.** Clicks say the outside tests failed; only orders say what a digital calendar click is worth against a planner click.
+4. **22 best-of, price and alternatives guides with no session in 14 days** (among them `blue-sky-planner-alternatives`, `10-inch-digital-calendars`, `planners-under-15`, `best-desk-calendars`). The rule of Dec. 17 retires them. I left them, because the Clarity list is capped and these are the types that earn. Say "retire" and Sunday's run does it.
+5. **`christmas-gifts-under-50`** holds two picks now priced under its own $25 floor. A new title without the floor, or two swaps; after Dec. 25 it hardly matters.
+6. **Admin screens:** 650 internal link suggestions and the visitor searches report (27 keywords).
+7. **Score approvals:** none waiting.
 
-Method: clicks from the shop's click log (5,134 rows, read Dec. 14 at midday) joined to each product's category; live counts and creation dates from the product list of the same hour; visits by source from the shop's visit log as `tools/growth_report.py` reads it; ChatGPT landings from the daily Clarity exports in git (Dec. 8 to 14 against Dec. 1 to 7), split by "advent" in the page address or the product's category; Bing from `docs/desk/bing-shop.md`; Google from `docs/desk/search-console.json` of Dec. 14 and Dec. 7. The platform still changes a day's count for two or three days.
+Method: clicks from the shop's click log (6,059 rows, read Dec. 21 at midday) joined to each product's category in the product map; live counts and creation dates from the product list of the same hour; visits by source from the shop's visit log; ChatGPT landings from the daily Clarity exports in git (exports of Dec. 15 to 21 against Dec. 8 to 14, each covering the 24 hours to 09:15 UTC); Bing from `docs/desk/bing-shop.md`; Google from `docs/desk/search-console.json` of Dec. 21 and Dec. 14. The platform still changes a day's count for two or three days: the morning report read this week's base clicks as 871.

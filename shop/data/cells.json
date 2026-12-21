@@ -1,6 +1,6 @@
 {
  "note": "The queue of attribute cells (shop/ROUTINES.md, routine 2). status: open, live (date), dropped (why). Add cells at the end; the routine takes open cells from the top.",
- "pace": "full",
+ "pace": "half",
  "cells": [
   {
    "cat": "15-inch-digital-calendars-no-subscription",
@@ -257,7 +257,8 @@
    },
    "live": "2026-12-08",
    "products": 24,
-   "cid": 265
+   "cid": 265,
+   "verdict": "Review of Dec. 21: 3 clicks on 26 live pages in 7 days after going live, 11.5 per 100 a week: one more week, read again on Dec. 28. No new cells."
   },
   {
    "cat": "family-organizer-calendars",
@@ -307,7 +308,7 @@
   {
    "cat": "trivia-and-word-daily-calendars",
    "status": "live",
-   "test": "wave-1",
+   "test": "passed",
    "want": 25,
    "min_price": 8,
    "belongs": "2027 page-a-day desk calendars of trivia, words, puzzles, jokes or facts",
@@ -326,12 +327,14 @@
    },
    "live": "2026-12-08",
    "products": 15,
-   "cid": 269
+   "cid": 269,
+   "wave": "wave-1",
+   "verdict": "Review of Dec. 21: 11 clicks on 14 live pages in 7 days after going live, 78.6 per 100 a week: passed."
   },
   {
    "cat": "yearly-wall-planners",
    "status": "live",
-   "test": "wave-1",
+   "test": "failed",
    "want": 25,
    "min_price": 8,
    "belongs": "2027 full-year wall planners that show 12 months on one sheet",
@@ -349,7 +352,9 @@
    },
    "live": "2026-12-08",
    "products": 20,
-   "cid": 268
+   "cid": 268,
+   "wave": "wave-1",
+   "verdict": "Review of Dec. 21: 1 clicks on 25 live pages in 7 days after going live, 4.0 per 100 a week: failed. No top-up, no guide; prune_now.py hides pages with no visit at 14 days and Routine 4 merges the category."
   },
   {
    "cat": "easter-countdown-calendars",
@@ -434,7 +439,8 @@
    },
    "live": "2026-12-09",
    "products": 29,
-   "cid": 270
+   "cid": 270,
+   "verdict": "Review of Dec. 21: 2 clicks on 28 live pages in 7 days after going live, 7.1 per 100 a week: one more week, read again on Dec. 28. No new cells."
   },
   {
    "cat": "kids-ok-to-wake-clocks",
@@ -730,12 +736,13 @@
    "cid": 282,
    "live": "2026-12-09",
    "products": 19,
-   "note": "19 new (third run of Dec. 9), eight queries"
+   "note": "19 new (third run of Dec. 9), eight queries",
+   "verdict": "Review of Dec. 21: 2 clicks on 18 live pages in 7 days after going live, 11.1 per 100 a week: one more week, read again on Dec. 28. No new cells."
   },
   {
    "cat": "gardening-calendars",
    "status": "live",
-   "test": "wave-2",
+   "test": "passed",
    "want": 20,
    "min_price": 8,
    "belongs": "2027 wall calendars and almanac calendars for gardeners (planting dates, garden photos)",
@@ -754,7 +761,9 @@
    "cid": 283,
    "live": "2026-12-09",
    "products": 22,
-   "note": "22 new (third run of Dec. 9), eight queries; three are plantable seed paper calendars, kept to three of fourteen near-identical listings"
+   "note": "22 new (third run of Dec. 9), eight queries; three are plantable seed paper calendars, kept to three of fourteen near-identical listings",
+   "wave": "wave-2",
+   "verdict": "Review of Dec. 21: 12 clicks on 21 live pages in 7 days after going live, 57.1 per 100 a week: passed."
   },
   {
    "cat": "kids-magnetic-calendars",
@@ -799,7 +808,7 @@
   {
    "cat": "baby-milestone-cards-and-calendars",
    "status": "live",
-   "test": "wave-2",
+   "test": "failed",
    "want": 25,
    "min_price": 8,
    "belongs": "first-year baby calendars and monthly milestone cards, blocks or blankets that mark each month; no health or development claims",
@@ -819,12 +828,14 @@
    "cid": 286,
    "live": "2026-12-09",
    "products": 26,
-   "note": "26 new (third run of Dec. 9): 12 blankets, 9 block, disc and sign sets, 5 first-year calendars"
+   "note": "26 new (third run of Dec. 9): 12 blankets, 9 block, disc and sign sets, 5 first-year calendars",
+   "wave": "wave-2",
+   "verdict": "Review of Dec. 21: 0 clicks on 26 live pages in 7 days after going live, 0.0 per 100 a week: failed. No top-up, no guide; prune_now.py hides pages with no visit at 14 days and Routine 4 merges the category."
   },
   {
    "cat": "chinese-calendars-2027",
    "status": "live",
-   "test": "wave-2",
+   "test": "passed",
    "want": 20,
    "min_price": 6,
    "belongs": "2027 Chinese and lunar wall or desk calendars for the Year of the Goat (calendars only, not decorations)",
@@ -843,7 +854,9 @@
    "cid": 287,
    "live": "2026-12-10",
    "products": 15,
-   "note": "15 new, exactly the floor (17 imported, 2 color copies rejected): 9 wall calendars, 2 scrolls, 1 desk flip, 3 Vietnamese lunar calendars (2 of them daily tear-off)"
+   "note": "15 new, exactly the floor (17 imported, 2 color copies rejected): 9 wall calendars, 2 scrolls, 1 desk flip, 3 Vietnamese lunar calendars (2 of them daily tear-off)",
+   "wave": "wave-2",
+   "verdict": "Review of Dec. 21: 10 clicks on 32 live pages in 7 days after going live, 31.2 per 100 a week: passed."
   },
   {
    "cat": "e-ink-calendars",
@@ -869,7 +882,7 @@
   {
    "cat": "sand-timers",
    "status": "live",
-   "test": "wave-2",
+   "test": "failed",
    "want": 25,
    "min_price": 8,
    "belongs": "sand timers and hourglasses sold with stated minutes",
@@ -889,7 +902,9 @@
    "cid": 289,
    "live": "2026-12-10",
    "products": 21,
-   "note": "21 new (25 imported; 3 rejected as sold on a wellness, focus or therapy promise, 1 copy)"
+   "note": "21 new (25 imported; 3 rejected as sold on a wellness, focus or therapy promise, 1 copy)",
+   "wave": "wave-2",
+   "verdict": "Review of Dec. 21: 0 clicks on 20 live pages in 7 days after going live, 0.0 per 100 a week: failed. No top-up, no guide; prune_now.py hides pages with no visit at 14 days and Routine 4 merges the category."
   },
   {
    "cat": "alarm-clocks",
@@ -930,7 +945,7 @@
   {
    "cat": "employee-time-clocks",
    "status": "live",
-   "test": "wave-4",
+   "test": "failed",
    "want": 28,
    "min_price": 40,
    "per_brand": 2,
@@ -952,7 +967,9 @@
    "fallback": "day-clocks",
    "live": "2026-12-11",
    "products": 21,
-   "cid": 336
+   "cid": 336,
+   "wave": "wave-4",
+   "verdict": "Review of Dec. 21: 0 clicks on 19 live pages in 7 days after going live, 0.0 per 100 a week: failed. No top-up, no guide; prune_now.py hides pages with no visit at 14 days and Routine 4 merges the category."
   },
   {
    "cat": "digital-day-counters",
@@ -982,7 +999,7 @@
   {
    "cat": "security-cameras-no-subscription",
    "status": "live",
-   "test": "wave-4",
+   "test": "failed",
    "want": 28,
    "min_price": 25,
    "per_brand": 2,
@@ -1003,7 +1020,9 @@
    },
    "live": "2026-12-11",
    "products": 28,
-   "cid": 338
+   "cid": 338,
+   "wave": "wave-4",
+   "verdict": "Review of Dec. 21: 0 clicks on 28 live pages in 7 days after going live, 0.0 per 100 a week: failed. No top-up, no guide; prune_now.py hides pages with no visit at 14 days and Routine 4 merges the category."
   },
   {
    "cat": "video-doorbells-no-subscription",
@@ -1029,12 +1048,13 @@
    },
    "cid": 343,
    "live": "2026-12-11",
-   "products": 27
+   "products": 27,
+   "verdict": "Review of Dec. 21: 3 clicks on 27 live pages in 7 days after going live, 11.1 per 100 a week: one more week, read again on Dec. 28. No new cells."
   },
   {
    "cat": "baby-monitors-no-wifi",
    "status": "live",
-   "test": "wave-4",
+   "test": "failed",
    "want": 28,
    "min_price": 30,
    "per_brand": 2,
@@ -1055,12 +1075,14 @@
    },
    "cid": 344,
    "live": "2026-12-11",
-   "products": 24
+   "products": 24,
+   "wave": "wave-4",
+   "verdict": "Review of Dec. 21: 0 clicks on 24 live pages in 7 days after going live, 0.0 per 100 a week: failed. No top-up, no guide; prune_now.py hides pages with no visit at 14 days and Routine 4 merges the category."
   },
   {
    "cat": "gps-pet-trackers-no-subscription",
    "status": "live",
-   "test": "wave-4",
+   "test": "failed",
    "want": 28,
    "min_price": 18,
    "per_brand": 2,
@@ -1081,7 +1103,9 @@
    },
    "cid": 349,
    "live": "2026-12-11",
-   "products": 17
+   "products": 17,
+   "wave": "wave-4",
+   "verdict": "Review of Dec. 21: 0 clicks on 14 live pages in 7 days after going live, 0.0 per 100 a week: failed. No top-up, no guide; prune_now.py hides pages with no visit at 14 days and Routine 4 merges the category."
   },
   {
    "cat": "e-ink-writing-tablets",
@@ -1107,12 +1131,13 @@
    },
    "cid": 350,
    "live": "2026-12-11",
-   "products": 16
+   "products": 16,
+   "verdict": "Review of Dec. 21: 1 clicks on 14 live pages in 7 days after going live, 7.1 per 100 a week: one more week, read again on Dec. 28. No new cells."
   },
   {
    "cat": "label-makers",
    "status": "live",
-   "test": "wave-4",
+   "test": "failed",
    "want": 28,
    "min_price": 20,
    "per_brand": 2,
@@ -1134,7 +1159,9 @@
    "live": "2026-12-12",
    "cid": 357,
    "products": 26,
-   "note": "Dec. 12: 26 new, 2 near-copies rejected; 14 are 4x6 shipping label printers, each page gives the label widths."
+   "note": "Dec. 12: 26 new, 2 near-copies rejected; 14 are 4x6 shipping label printers, each page gives the label widths.",
+   "wave": "wave-4",
+   "verdict": "Review of Dec. 21: 1 clicks on 26 live pages in 7 days after going live, 3.8 per 100 a week: failed. No top-up, no guide; prune_now.py hides pages with no visit at 14 days and Routine 4 merges the category."
   },
   {
    "cat": "bible-verse-daily-calendars",
@@ -1558,7 +1585,7 @@
   {
    "cat": "electric-standing-desks",
    "status": "live",
-   "test": "wave-5",
+   "test": "failed",
    "want": 40,
    "min_price": 80,
    "per_brand": 3,
@@ -1580,12 +1607,14 @@
    "cid": 366,
    "live": "2026-12-13",
    "products": 38,
-   "note": "Dec. 13 hand-started run: 40 picked, 38 pages live, 2 rejected (a color copy, a listing sold on a health promise)."
+   "note": "Dec. 13 hand-started run: 40 picked, 38 pages live, 2 rejected (a color copy, a listing sold on a health promise).",
+   "wave": "wave-5",
+   "verdict": "Review of Dec. 21: 0 clicks on 38 live pages in 7 days after going live, 0.0 per 100 a week: failed. No top-up, no guide; prune_now.py hides pages with no visit at 14 days and Routine 4 merges the category."
   },
   {
    "cat": "standing-desk-converters",
    "status": "live",
-   "test": "wave-5",
+   "test": "failed",
    "want": 40,
    "min_price": 80,
    "per_brand": 3,
@@ -1607,12 +1636,14 @@
    "cid": 367,
    "live": "2026-12-13",
    "products": 38,
-   "note": "Dec. 13 hand-started run: 39 picked (one blemished unit taken out by hand), 38 live, 1 rejected (no surface width stated)."
+   "note": "Dec. 13 hand-started run: 39 picked (one blemished unit taken out by hand), 38 live, 1 rejected (no surface width stated).",
+   "wave": "wave-5",
+   "verdict": "Review of Dec. 21: 0 clicks on 37 live pages in 7 days after going live, 0.0 per 100 a week: failed. No top-up, no guide; prune_now.py hides pages with no visit at 14 days and Routine 4 merges the category."
   },
   {
    "cat": "office-chairs-400-lb-capacity",
    "status": "live",
-   "test": "wave-5",
+   "test": "failed",
    "want": 40,
    "min_price": 80,
    "per_brand": 3,
@@ -1634,12 +1665,14 @@
    "cid": 368,
    "live": "2026-12-13",
    "products": 27,
-   "note": "Dec. 13 hand-started run: 36 picked (2 pain-relief titles and 2 reception chairs taken out by hand), 27 live, 9 rejected (8 sold on back pain or health promises, 1 copy). The slug says 400 lb, the title and the pages 300 to 500 lb as listed."
+   "note": "Dec. 13 hand-started run: 36 picked (2 pain-relief titles and 2 reception chairs taken out by hand), 27 live, 9 rejected (8 sold on back pain or health promises, 1 copy). The slug says 400 lb, the title and the pages 300 to 500 lb as listed.",
+   "wave": "wave-5",
+   "verdict": "Review of Dec. 21: 0 clicks on 26 live pages in 7 days after going live, 0.0 per 100 a week: failed. No top-up, no guide; prune_now.py hides pages with no visit at 14 days and Routine 4 merges the category."
   },
   {
    "cat": "lockable-filing-cabinets",
    "status": "live",
-   "test": "wave-5",
+   "test": "failed",
    "want": 40,
    "min_price": 80,
    "per_brand": 3,
@@ -1661,12 +1694,14 @@
    "cid": 369,
    "live": "2026-12-13",
    "products": 37,
-   "note": "Dec. 13 hand-started run: 40 picked, 37 live, 3 rejected (no lock stated, 2 copies)."
+   "note": "Dec. 13 hand-started run: 40 picked, 37 live, 3 rejected (no lock stated, 2 copies).",
+   "wave": "wave-5",
+   "verdict": "Review of Dec. 21: 0 clicks on 37 live pages in 7 days after going live, 0.0 per 100 a week: failed. No top-up, no guide; prune_now.py hides pages with no visit at 14 days and Routine 4 merges the category."
   },
   {
    "cat": "fireproof-document-safes",
    "status": "live",
-   "test": "wave-5",
+   "test": "failed",
    "want": 40,
    "min_price": 80,
    "per_brand": 3,
@@ -1688,12 +1723,14 @@
    "cid": 370,
    "live": "2026-12-13",
    "products": 18,
-   "note": "Dec. 13, 21:07 run: 36 imported (3 safes with only a fireproof bag taken out at the pick), 18 live, 18 rejected by the writers (14 state no fire rating, time or temperature for the safe itself, 3 name only a fireproof bag, 1 fabric case)."
+   "note": "Dec. 13, 21:07 run: 36 imported (3 safes with only a fireproof bag taken out at the pick), 18 live, 18 rejected by the writers (14 state no fire rating, time or temperature for the safe itself, 3 name only a fireproof bag, 1 fabric case).",
+   "wave": "wave-5",
+   "verdict": "Review of Dec. 21: 0 clicks on 17 live pages in 7 days after going live, 0.0 per 100 a week: failed. No top-up, no guide; prune_now.py hides pages with no visit at 14 days and Routine 4 merges the category."
   },
   {
    "cat": "glass-whiteboards",
    "status": "live",
-   "test": "wave-5",
+   "test": "failed",
    "want": 40,
    "min_price": 80,
    "per_brand": 3,
@@ -1715,12 +1752,14 @@
    "cid": 371,
    "live": "2026-12-13",
    "products": 53,
-   "note": "Dec. 13, 21:07 run: 39 imported (1 acrylic board taken out at the pick), 38 live, 1 rejected (copy); 15 glass boards of 72 in and wider picked for large-magnetic-whiteboards were placed here in the same run. 53 live: a top-up would pass 60, split by size first."
+   "note": "Dec. 13, 21:07 run: 39 imported (1 acrylic board taken out at the pick), 38 live, 1 rejected (copy); 15 glass boards of 72 in and wider picked for large-magnetic-whiteboards were placed here in the same run. 53 live: a top-up would pass 60, split by size first.",
+   "wave": "wave-5",
+   "verdict": "Review of Dec. 21: 0 clicks on 52 live pages in 7 days after going live, 0.0 per 100 a week: failed. No top-up, no guide; prune_now.py hides pages with no visit at 14 days and Routine 4 merges the category."
   },
   {
    "cat": "large-magnetic-whiteboards",
    "status": "live",
-   "test": "wave-5",
+   "test": "failed",
    "want": 40,
    "min_price": 80,
    "per_brand": 3,
@@ -1742,12 +1781,14 @@
    "cid": 372,
    "live": "2026-12-13",
    "products": 23,
-   "note": "Dec. 13, 21:07 run: 40 picked, 1 taken out (40 x 24 in), 16 glass boards sent to glass-whiteboards, 23 imported here, 23 live (1 moved in from glass by the writer, 1 rejected: 48 in wide, 1 glass-tagged board was not glass)."
+   "note": "Dec. 13, 21:07 run: 40 picked, 1 taken out (40 x 24 in), 16 glass boards sent to glass-whiteboards, 23 imported here, 23 live (1 moved in from glass by the writer, 1 rejected: 48 in wide, 1 glass-tagged board was not glass).",
+   "wave": "wave-5",
+   "verdict": "Review of Dec. 21: 0 clicks on 23 live pages in 7 days after going live, 0.0 per 100 a week: failed. No top-up, no guide; prune_now.py hides pages with no visit at 14 days and Routine 4 merges the category."
   },
   {
    "cat": "micro-cut-paper-shredders",
    "status": "live",
-   "test": "wave-5",
+   "test": "failed",
    "want": 40,
    "min_price": 80,
    "per_brand": 3,
@@ -1769,12 +1810,14 @@
    "cid": 373,
    "live": "2026-12-13",
    "products": 21,
-   "note": "Dec. 13, 21:07 run: the pick kept 21 of 103 (34 over the brand cap of 3, 15 off limits: the filter reads \"blade\"), 21 live, 0 rejected."
+   "note": "Dec. 13, 21:07 run: the pick kept 21 of 103 (34 over the brand cap of 3, 15 off limits: the filter reads \"blade\"), 21 live, 0 rejected.",
+   "wave": "wave-5",
+   "verdict": "Review of Dec. 21: 0 clicks on 21 live pages in 7 days after going live, 0.0 per 100 a week: failed. No top-up, no guide; prune_now.py hides pages with no visit at 14 days and Routine 4 merges the category."
   },
   {
    "cat": "thermal-label-printers",
    "status": "live",
-   "test": "wave-5",
+   "test": "failed",
    "want": 40,
    "min_price": 80,
    "per_brand": 3,
@@ -1796,12 +1839,14 @@
    "cid": 374,
    "live": "2026-12-14",
    "products": 23,
-   "note": "Dec. 14, 05:07 run: the pick kept 29 of 86; 6 taken out by hand (5 label packs, 1 printer of 3 in), 23 live, 0 rejected."
+   "note": "Dec. 14, 05:07 run: the pick kept 29 of 86; 6 taken out by hand (5 label packs, 1 printer of 3 in), 23 live, 0 rejected.",
+   "wave": "wave-5",
+   "verdict": "Review of Dec. 21: 0 clicks on 22 live pages in 6 days after going live, 0.0 per 100 a week: failed. No top-up, no guide; prune_now.py hides pages with no visit at 14 days and Routine 4 merges the category."
   },
   {
    "cat": "document-scanners-duplex",
    "status": "live",
-   "test": "wave-5",
+   "test": "failed",
    "want": 40,
    "min_price": 80,
    "per_brand": 3,
@@ -1823,7 +1868,9 @@
    "cid": 375,
    "live": "2026-12-14",
    "products": 21,
-   "note": "Dec. 14, 05:07 run: the pick kept 27 of 111; 3 taken out by hand (a laser multifunction, a card scanner, a photo scanner), 21 live, 3 rejected (a copy, no feeder, no pages per minute)."
+   "note": "Dec. 14, 05:07 run: the pick kept 27 of 111; 3 taken out by hand (a laser multifunction, a card scanner, a photo scanner), 21 live, 3 rejected (a copy, no feeder, no pages per minute).",
+   "wave": "wave-5",
+   "verdict": "Review of Dec. 21: 0 clicks on 20 live pages in 6 days after going live, 0.0 per 100 a week: failed. No top-up, no guide; prune_now.py hides pages with no visit at 14 days and Routine 4 merges the category."
   },
   {
    "cat": "smart-locks-no-subscription",
@@ -1852,7 +1899,7 @@
   {
    "cat": "15-inch-digital-photo-frames",
    "status": "live",
-   "test": "wave-5",
+   "test": "failed",
    "want": 40,
    "min_price": 80,
    "per_brand": 3,
@@ -1874,12 +1921,14 @@
    "cid": 377,
    "live": "2026-12-14",
    "products": 36,
-   "note": "Dec. 14, 05:07 run: the pick kept 40 of 139 (27 already in the shop); 1 taken out by hand (a 10 in frame), 36 live, 3 rejected (2 copies, 1 with a 10.1 in size in its details)."
+   "note": "Dec. 14, 05:07 run: the pick kept 40 of 139 (27 already in the shop); 1 taken out by hand (a 10 in frame), 36 live, 3 rejected (2 copies, 1 with a 10.1 in size in its details).",
+   "wave": "wave-5",
+   "verdict": "Review of Dec. 21: 1 clicks on 35 live pages in 6 days after going live, 3.3 per 100 a week: failed. No top-up, no guide; prune_now.py hides pages with no visit at 14 days and Routine 4 merges the category."
   },
   {
    "cat": "wifi-weather-stations",
    "status": "live",
-   "test": "wave-5",
+   "test": "failed",
    "want": 40,
    "min_price": 80,
    "per_brand": 3,
@@ -1901,12 +1950,14 @@
    "cid": 378,
    "live": "2026-12-14",
    "products": 18,
-   "note": "Dec. 14, 05:07 run: the pick kept 26 of 100; 1 taken out by hand, 2 not imported by the platform, 18 live, 5 rejected (listings that say no Wi-Fi or describe none)."
+   "note": "Dec. 14, 05:07 run: the pick kept 26 of 100; 1 taken out by hand, 2 not imported by the platform, 18 live, 5 rejected (listings that say no Wi-Fi or describe none).",
+   "wave": "wave-5",
+   "verdict": "Review of Dec. 21: 0 clicks on 17 live pages in 6 days after going live, 0.0 per 100 a week: failed. No top-up, no guide; prune_now.py hides pages with no visit at 14 days and Routine 4 merges the category."
   },
   {
    "cat": "wall-clocks-30-inch-and-larger",
    "status": "live",
-   "test": "wave-5",
+   "test": "failed",
    "want": 40,
    "min_price": 80,
    "per_brand": 3,
@@ -1928,12 +1979,14 @@
    "cid": 379,
    "live": "2026-12-14",
    "products": 38,
-   "note": "Dec. 14, 05:07 run: the pick kept 40 of 134; 2 copies of the JALL digital clock taken out by hand, 38 live, 0 rejected. Several listings give a second size under 30 in (pages say so)."
+   "note": "Dec. 14, 05:07 run: the pick kept 40 of 134; 2 copies of the JALL digital clock taken out by hand, 38 live, 0 rejected. Several listings give a second size under 30 in (pages say so).",
+   "wave": "wave-5",
+   "verdict": "Review of Dec. 21: 0 clicks on 36 live pages in 6 days after going live, 0.0 per 100 a week: failed. No top-up, no guide; prune_now.py hides pages with no visit at 14 days and Routine 4 merges the category."
   },
   {
    "cat": "dry-erase-wall-calendars-48-inch-and-larger",
    "status": "live",
-   "test": "wave-6",
+   "test": "passed",
    "want": 40,
    "min_price": 50,
    "per_brand": 3,
@@ -1955,7 +2008,9 @@
    "cid": 380,
    "live": "2026-12-14",
    "products": 18,
-   "note": "Dec. 14, 05:07 run: the pick kept 40 of 124; 19 taken out by hand (14 plain whiteboards with no calendar grid, 4 boards of 46 or 47 in, 1 copy), 18 live, 3 rejected (2 under 48 in by their details, 1 color copy)."
+   "note": "Dec. 14, 05:07 run: the pick kept 40 of 124; 19 taken out by hand (14 plain whiteboards with no calendar grid, 4 boards of 46 or 47 in, 1 copy), 18 live, 3 rejected (2 under 48 in by their details, 1 color copy).",
+   "wave": "wave-6",
+   "verdict": "Review of Dec. 21: 7 clicks on 18 live pages in 6 days after going live, 45.4 per 100 a week: passed."
   },
   {
    "cat": "christian-planners",
@@ -2356,7 +2411,8 @@
    },
    "live": "2026-12-15",
    "products": 31,
-   "cid": 388
+   "cid": 388,
+   "verdict": "Review of Dec. 21: 3 clicks on 29 live pages in 5 days after going live, 14.5 per 100 a week: one more week, read again on Dec. 28. No new cells."
   },
   {
    "cat": "world-time-zone-clocks",
@@ -2384,7 +2440,7 @@
   {
    "cat": "mobile-whiteboards-on-wheels",
    "status": "live",
-   "test": "wave-6",
+   "test": "failed",
    "want": 40,
    "min_price": 80,
    "per_brand": 3,
@@ -2405,7 +2461,9 @@
    },
    "live": "2026-12-15",
    "products": 35,
-   "cid": 389
+   "cid": 389,
+   "wave": "wave-6",
+   "verdict": "Review of Dec. 21: 1 clicks on 34 live pages in 5 days after going live, 4.1 per 100 a week: failed. No top-up, no guide; prune_now.py hides pages with no visit at 14 days and Routine 4 merges the category."
   },
   {
    "cat": "b5-planners",
@@ -2476,7 +2534,7 @@
   {
    "cat": "l-shaped-desks",
    "status": "live",
-   "test": "wave-6",
+   "test": "failed",
    "want": 40,
    "min_price": 80,
    "per_brand": 3,
@@ -2497,7 +2555,9 @@
    },
    "live": "2026-12-15",
    "cid": 390,
-   "products": 38
+   "products": 38,
+   "wave": "wave-6",
+   "verdict": "Review of Dec. 21: 0 clicks on 37 live pages in 5 days after going live, 0.0 per 100 a week: failed. No top-up, no guide; prune_now.py hides pages with no visit at 14 days and Routine 4 merges the category."
   },
   {
    "cat": "computer-desks-60-inch-and-wider",
@@ -2523,7 +2583,8 @@
    },
    "live": "2026-12-15",
    "cid": 391,
-   "products": 28
+   "products": 28,
+   "verdict": "Review of Dec. 21: 1 clicks on 28 live pages in 5 days after going live, 5.0 per 100 a week: one more week, read again on Dec. 28. No new cells."
   },
   {
    "cat": "yearly-dry-erase-wall-planners",
@@ -2727,7 +2788,7 @@
   {
    "cat": "desks-with-file-drawers",
    "status": "live",
-   "test": "wave-6",
+   "test": "failed",
    "want": 40,
    "min_price": 80,
    "per_brand": 3,
@@ -2748,12 +2809,14 @@
    },
    "live": "2026-12-16",
    "products": 38,
-   "cid": 397
+   "cid": 397,
+   "wave": "wave-6",
+   "verdict": "Review of Dec. 21: 0 clicks on 38 live pages in 4 days after going live, 0.0 per 100 a week: failed. No top-up, no guide; prune_now.py hides pages with no visit at 14 days and Routine 4 merges the category."
   },
   {
    "cat": "bookcases-with-doors",
    "status": "live",
-   "test": "wave-6",
+   "test": "failed",
    "want": 40,
    "min_price": 80,
    "per_brand": 3,
@@ -2774,12 +2837,14 @@
    },
    "live": "2026-12-16",
    "products": 38,
-   "cid": 398
+   "cid": 398,
+   "wave": "wave-6",
+   "verdict": "Review of Dec. 21: 0 clicks on 38 live pages in 4 days after going live, 0.0 per 100 a week: failed. No top-up, no guide; prune_now.py hides pages with no visit at 14 days and Routine 4 merges the category."
   },
   {
    "cat": "printer-stands-with-storage",
    "status": "live",
-   "test": "wave-6",
+   "test": "failed",
    "want": 40,
    "min_price": 50,
    "per_brand": 3,
@@ -2800,12 +2865,14 @@
    },
    "live": "2026-12-16",
    "products": 28,
-   "cid": 399
+   "cid": 399,
+   "wave": "wave-6",
+   "verdict": "Review of Dec. 21: 0 clicks on 26 live pages in 4 days after going live, 0.0 per 100 a week: failed. No top-up, no guide; prune_now.py hides pages with no visit at 14 days and Routine 4 merges the category."
   },
   {
    "cat": "key-cabinets-with-lock",
    "status": "live",
-   "test": "wave-6",
+   "test": "failed",
    "want": 40,
    "min_price": 40,
    "per_brand": 3,
@@ -2826,7 +2893,9 @@
    },
    "live": "2026-12-16",
    "products": 32,
-   "cid": 400
+   "cid": 400,
+   "wave": "wave-6",
+   "verdict": "Review of Dec. 21: 0 clicks on 32 live pages in 4 days after going live, 0.0 per 100 a week: failed. No top-up, no guide; prune_now.py hides pages with no visit at 14 days and Routine 4 merges the category."
   },
   {
    "cat": "cash-boxes-with-lock",
@@ -3881,7 +3950,7 @@
   },
   {
    "cat": "wall-clocks-20-inch",
-   "status": "open",
+   "status": "dropped: held by the review of Dec. 21, 2026, not scouted and no category created: the same shape as wall-clocks-24-inch (405, live Dec. 18, 0 clicks on 37 pages in its first two days) in a family at 6.4 clicks per 100. The review of Dec. 28 sets it back to open if the 24 inch cell reads 15 or more",
    "want": 40,
    "min_price": 40,
    "per_brand": 3,
@@ -3990,5 +4059,6 @@
   }
  ],
  "push": "Christmas push Dec. 8 to 25, 2026: four cells a day (shop/ROUTINES.md)",
- "tests": "Test wave 1 (Dec. 8, 2026): cells with \"test\": \"wave-1\" open one small category each in a product shape not yet tried. Judged by Routine 5 seven days after going live (shop/ROUTINES.md, Tests). Test wave 2 (Dec. 9, 2026): eleven cells with \"test\": \"wave-2\", all in shapes the shop does not hold (a supply scan on Dec. 9 found 0 to 4 of the first 20 listings in the shop for each). Test wave 4 (Dec. 10, 2026, the owner's order): eight cells with \"test\": \"wave-4\" outside the calendar subject, in the shape that sells digital calendars (a measured fact plus the subscription or connection term shoppers ask assistants about). Supply scan of Dec. 10: 22 to 43 listings pass the filters in five pages for each. Wave 5 (Dec. 13, 2026): 14 cells of $80 and over outside the calendar subject (ROUTINES.md, \"Test wave 5\"). Closed Dec. 17, 2026 (the owner's order): waves 4, 5 and 6 get no new cells; their open cells are dropped and the live ones are judged on Dec. 21 by the rule above (ROUTINES.md, \"Back to the subject\"). Wave 8 (Dec. 19, 2026, the owner's order after the supply in digital calendars and planners ran out): four cells with \"test\": \"wave-8\" inside the subject (dry erase calendars 24 x 18 and 36 x 24 in, chalkboard calendars, Japanese calendars), read seven days after each goes live; they are taken first and do not count toward the four test cells a day."
+ "tests": "Test wave 1 (Dec. 8, 2026): cells with \"test\": \"wave-1\" open one small category each in a product shape not yet tried. Judged by Routine 5 seven days after going live (shop/ROUTINES.md, Tests). Test wave 2 (Dec. 9, 2026): eleven cells with \"test\": \"wave-2\", all in shapes the shop does not hold (a supply scan on Dec. 9 found 0 to 4 of the first 20 listings in the shop for each). Test wave 4 (Dec. 10, 2026, the owner's order): eight cells with \"test\": \"wave-4\" outside the calendar subject, in the shape that sells digital calendars (a measured fact plus the subscription or connection term shoppers ask assistants about). Supply scan of Dec. 10: 22 to 43 listings pass the filters in five pages for each. Wave 5 (Dec. 13, 2026): 14 cells of $80 and over outside the calendar subject (ROUTINES.md, \"Test wave 5\"). Closed Dec. 17, 2026 (the owner's order): waves 4, 5 and 6 get no new cells; their open cells are dropped and the live ones are judged on Dec. 21 by the rule above (ROUTINES.md, \"Back to the subject\"). Wave 8 (Dec. 19, 2026, the owner's order after the supply in digital calendars and planners ran out): four cells with \"test\": \"wave-8\" inside the subject (dry erase calendars 24 x 18 and 36 x 24 in, chalkboard calendars, Japanese calendars), read seven days after each goes live; they are taken first and do not count toward the four test cells a day.",
+ "review": "Dec. 21, 2026 (shop/reports/weekly.md): gate red, pace half. No open cell. Planners in Harvest, digital calendars Grow with no supply, paper calendars Hold: no run adds a cell or scans before the review of Dec. 28 unless the owner sets pace back to full."
 }
