@@ -1,10 +1,10 @@
 # Search Console (generated, do not edit)
 
-Read 2026-12-21T09:14 UTC for sc-domain:freshcalendars.com. Windows end 3 days before the read (Search Console data is late). Source: `scripts/news-gsc.mjs`, daily. Web, image and Discover results are separate: each section says which.
+Read 2026-12-21T18:57 UTC for sc-domain:freshcalendars.com. Windows end 3 days before the read (Search Console data is late). Source: `scripts/news-gsc.mjs`, daily. Web, image and Discover results are separate: each section says which.
 
 ## Gate for the phase decision (docs/DESK.md)
 
-- PASS: At least 60% of /news/ URLs published 7 to 21 days ago are indexed — 91% (58 of 64 sampled)
+- PASS: At least 60% of /news/ URLs published 7 to 21 days ago are indexed — 92% (59 of 64 sampled)
 - PASS: /news/ clicks and impressions did not fall two weeks in a row — no
 - CHECK: No manual action and no security issue — not in the API: check Search Console > Security & Manual Actions
 
@@ -290,26 +290,23 @@ Ranking in web results but absent from image results (hero alt text, caption, fi
 
 ## Indexing
 
-Sample of 90 stories published 2 to 21 days ago (the gate counts the 64 that are 7 to 21 days old): 6 Excluded by ‘noindex’ tag, 84 Submitted and indexed.
+Sample of 90 stories published 2 to 21 days ago (the gate counts the 64 that are 7 to 21 days old): 85 Submitted and indexed, 5 Excluded by ‘noindex’ tag.
 
-- not indexed: /news/blossom-word-game-answers-november-30-2026/ (Excluded by ‘noindex’ tag), 21 days old
-- not indexed: /news/waffle-answer-hints-today-december-1-2026-1775/ (Excluded by ‘noindex’ tag), 20 days old
-- not indexed: /news/nyt-connections-hints-answers-december-3-2026-1271/ (Excluded by ‘noindex’ tag), 19 days old
-- not indexed: /news/nyt-crossword-answers-december-5-2026/ (Excluded by ‘noindex’ tag), 16 days old
-- not indexed: /news/wordle-hint-answer-today-december-6-2026-1996/ (Excluded by ‘noindex’ tag), 16 days old
-- not indexed: /news/nyt-spelling-bee-hints-answers-december-10-2026/ (Excluded by ‘noindex’ tag), 12 days old
+- not indexed: /news/nyt-spelling-bee-hints-answers-december-2-2026/ (Excluded by ‘noindex’ tag), 21 days old
+- not indexed: /news/contexto-answer-hints-december-4-2026-1538/ (Excluded by ‘noindex’ tag), 19 days old
+- not indexed: /news/nyt-connections-sports-edition-hints-answers-december-4-2026-802/ (Excluded by ‘noindex’ tag), 17 days old
+- not indexed: /news/nyt-crossword-answers-december-5-2026/ (Excluded by ‘noindex’ tag), 17 days old
+- not indexed: /news/wordle-hint-answer-today-december-12-2026-2002/ (Excluded by ‘noindex’ tag), 11 days old
 
 ## Sitemaps
 
-- /sitemap.xml: 0 errors, 0 warnings, 9,606 URLs submitted, last read 2026-12-20
+- /sitemap.xml: 0 errors, 0 warnings, 9,588 URLs submitted, last read 2026-12-21
 - /sitemap.xml: 0 errors, 0 warnings, 201 URLs submitted, last read 2026-12-19
-- /news/news-sitemap.xml: 0 errors, 0 warnings, 107 URLs submitted, last read 2026-12-20
-- /news/sitemap.xml: 0 errors, 0 warnings, 2,066 URLs submitted, last read 2026-12-20
+- /news/news-sitemap.xml: 0 errors, 0 warnings, 108 URLs submitted, last read 2026-12-21
+- /news/sitemap.xml: 0 errors, 0 warnings, 2,067 URLs submitted, last read 2026-12-21
 
 ## Experiments (title and snippet changes of the search desk, 14 days before against 14 days after)
 
-- spring-semester-2027-start-dates-colleges (changed 2026-12-04): before 3 clicks, 3,544 impressions, CTR 0.08%, position 8.4; after 8 clicks, 6,019 impressions, CTR 0.13%, position 9.7
-- long-beach-unified-calendar-2026-27 (changed 2026-12-04): before 2 clicks, 629 impressions, CTR 0.32%, position 6.6; after 1 clicks, 853 impressions, CTR 0.12%, position 10.3
 - saint-louis-public-schools-calendar-2026-27 (changed 2026-12-06): before 0 clicks, 380 impressions, CTR 0%, position 11; after: not yet (12 of 15 days)
 - boxing-schedule-december-2026-fight-dates-times (changed 2026-12-07): before 1 clicks, 28 impressions, CTR 3.57%, position 21.2; after: not yet (11 of 15 days)
 - ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium (changed 2026-12-08): before 0 clicks, 14 impressions, CTR 0%, position 7.4; after: not yet (10 of 15 days)
