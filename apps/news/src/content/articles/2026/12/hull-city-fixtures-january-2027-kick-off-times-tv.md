@@ -93,7 +93,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "printable weekly calendar"
-related: [sunderland-fixtures-january-2027-kick-off-times-tv, nottingham-forest-fixtures-january-2027-kick-off-times-tv, arsenal-fixtures-january-2027-kick-off-times-tv]
+related: [ipswich-fixtures-january-2027-kick-off-times-tv, nottingham-forest-fixtures-january-2027-kick-off-times-tv, arsenal-fixtures-january-2027-kick-off-times-tv]
 downloads:
   - group: "Hull City Fixtures printables"
     title: "Hull City Fixtures, January 2027"
