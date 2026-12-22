@@ -2,6 +2,12 @@
 
 Written by the search desk (`s`) for pages outside `/news/` (printable calendars, `/when-is/`, holiday pages). They come from the generator (shared code), so the desk files no update item: each entry names the page, the query, the position and click rate, and the title, description or H1 template change it suggests. Newest first. The manager makes the change in `packages/generator` and strikes the entry.
 
+## 2026-12-22 (search desk, morning)
+
+- **Gate PASS; /news/ web 1,890 clicks and 300,971 impressions (Dec. 13-19) against 1,299 and 197,444 the week before (+45% clicks).** Image 211 clicks on 77,538 impressions; Discover still 0. Index sample 58 of 64 (91%); all 6 misses are noindex puzzle pages. Sitemaps 0 errors (news sitemap 108 URLs). Manual actions and security issues still need the owner's check in Search Console.
+- Calendar site web 679 clicks and 101,135 impressions (Dec. 13-19) against 600 and 83,022, still mixed with shop.freshcalendars.com pages. "what day is it" → /calendar-tools/day-of-year/ 29,571 at 6.8, 20 clicks, a query Google answers itself; "bank holiday dates" → /uk-holidays/ 1,602 at 6.3, 0 clicks (Google shows the list). No template change proposed.
+- **Experiment file at 23**, 0 closed (none with an after window; SLPS at 13 of 15 days), 0 started. No brief filed: the only new rows are two puzzle pages (Midi Dec. 19, LinkedIn Dec. 19) and one image gap (Hand & Stone gift card deal, published Dec. 17, 177 web impressions, two days of data); every other candidate is in an experiment, past or within days of its date, or a query Google answers itself.
+
 ## 2026-12-21 (search desk, morning)
 
 - **Weekly: gate PASS, /news/ web clicks +26% on the week.** /news/ web 1,717 clicks and 281,981 impressions (Dec. 12-18) against 1,368 and 196,700; image 218 clicks on 77,120 impressions; Discover still 0 (tenth week). Index sample 58 of 64 (91%); all 6 misses are noindex puzzle pages, so no non-puzzle noindex read this time. Sitemaps 0 errors (news sitemap 107 URLs). Manual actions and security issues need the owner's check. Phase recommendation in `search-log.md` "Weekly": keep 3 through Christmas week, read the gate again Dec. 28.
