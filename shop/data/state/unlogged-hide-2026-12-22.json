@@ -1,0 +1,902 @@
+{
+"ids": [
+121,
+341,
+615,
+684,
+876,
+943,
+951,
+1356,
+1787,
+2298,
+2882,
+3016,
+4103,
+4330,
+4361,
+4385,
+4387,
+4402,
+4410,
+4749,
+4769,
+4770,
+4848,
+5199,
+5202,
+5228,
+5260,
+5293,
+5328,
+5685,
+5874,
+5959,
+5982,
+5999,
+6262,
+6425,
+6745,
+6808,
+6839,
+7226,
+7399,
+7426,
+7797,
+8330,
+8363,
+8364,
+8365,
+8882,
+8903,
+8976,
+9022,
+9048,
+9088,
+9089,
+9106,
+9152,
+9352,
+9430,
+9440,
+9606,
+9709,
+9749,
+9817,
+9862,
+9884,
+9955,
+9992,
+9993,
+10042,
+10066,
+10096,
+10227,
+10231,
+10249,
+10274,
+10321,
+10323,
+10361,
+10411,
+10416,
+10447,
+10477,
+10487,
+10533,
+11405,
+11416,
+11470,
+11474,
+11553,
+11794,
+11807,
+11870,
+11920,
+11923,
+11929,
+12155,
+12176,
+12177,
+12185,
+12348,
+12493,
+12527,
+12531,
+12533,
+12534,
+12535,
+12537,
+12538,
+12542,
+12545,
+12546,
+12550,
+12551,
+12554,
+12755,
+12943,
+12987,
+13040,
+13055,
+13170,
+13281,
+13284,
+13316,
+13321,
+13324,
+13330,
+13397,
+13467,
+13489,
+13546,
+13555,
+13595,
+13610,
+13668,
+13684,
+13689,
+13766,
+13802,
+13850,
+13859,
+13962,
+13971,
+14046,
+14094,
+14120,
+14139,
+14141,
+14168,
+14249,
+14288,
+14433
+],
+"in_stock_hidden": [],
+"note": "Read-only record by the Routine 2 run of Dec. 22, 13:07 UTC: products found enabled=false with updated_at 2026-12-22 08:38 to 08:46 UTC, hidden by no logged run. Nothing was changed by this run.",
+"strike": {
+"10042": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"10066": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"10096": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"10227": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"10231": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"10249": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"10274": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"10321": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"10323": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"10361": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"10411": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"10416": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"10447": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"10477": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"10487": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"10533": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"11405": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"11416": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"11470": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"11474": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"11553": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"11794": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"11807": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"11870": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"11920": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"11923": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"11929": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"121": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"12155": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"12176": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"12177": {
+"day": "2026-12-22",
+"n": 1,
+"why": "OUT_OF_STOCK"
+},
+"12185": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"12348": {
+"day": "2026-12-22",
+"n": 1,
+"why": "OUT_OF_STOCK"
+},
+"12493": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"12527": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"12531": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"12533": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"12534": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"12535": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"12537": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"12538": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"12542": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"12545": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"12546": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"12550": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"12551": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"12554": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"12755": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"12943": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"12987": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"13040": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"13055": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"13170": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"13281": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"13284": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"13316": {
+"day": "2026-12-19",
+"n": 1,
+"why": "ItemNotAccessible"
+},
+"13321": {
+"day": "2026-12-22",
+"n": 1,
+"why": "not returned"
+},
+"13324": {
+"day": "2026-12-19",
+"n": 2,
+"why": "ItemNotAccessible"
+},
+"13330": {
+"day": "2026-12-19",
+"n": 2,
+"why": "ItemNotAccessible"
+},
+"13397": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"13467": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"13489": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"13546": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"13555": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"1356": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"13595": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"13610": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"13668": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"13684": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"13689": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"13766": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"13802": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"13850": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"13859": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"13962": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"13971": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"14046": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"14094": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"14120": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"14139": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"14141": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"14168": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"14249": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"14288": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"14433": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"1787": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"2298": {
+"day": "2026-12-22",
+"n": 5,
+"why": "OUT_OF_STOCK"
+},
+"2882": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"3016": {
+"day": "2026-12-19",
+"n": 2,
+"why": "ItemNotAccessible"
+},
+"341": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"4103": {
+"day": "2026-12-22",
+"n": 1,
+"why": "OUT_OF_STOCK"
+},
+"4330": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"4361": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"4385": {
+"day": "2026-12-22",
+"n": 1,
+"why": "OUT_OF_STOCK"
+},
+"4387": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"4402": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"4410": {
+"day": "2026-12-22",
+"n": 1,
+"why": "OUT_OF_STOCK"
+},
+"4749": {
+"day": "2026-12-22",
+"n": 1,
+"why": "OUT_OF_STOCK"
+},
+"4769": null,
+"4770": null,
+"4848": {
+"day": "2026-12-22",
+"n": 1,
+"why": "OUT_OF_STOCK"
+},
+"5199": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"5202": {
+"day": "2026-12-22",
+"n": 5,
+"why": "OUT_OF_STOCK"
+},
+"5228": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"5260": {
+"day": "2026-12-22",
+"n": 1,
+"why": "OUT_OF_STOCK"
+},
+"5293": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"5328": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"5685": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"5874": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"5959": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"5982": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"5999": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"615": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"6262": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"6425": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"6745": {
+"day": "2026-12-19",
+"n": 2,
+"why": "ItemNotAccessible"
+},
+"6808": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"6839": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"684": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"7226": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"7399": null,
+"7426": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"7797": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"8330": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"8363": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"8364": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"8365": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"876": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"8882": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"8903": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"8976": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"9022": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"9048": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"9088": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"9089": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"9106": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"9152": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"9352": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"943": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"9430": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"9440": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"951": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"9606": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"9709": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"9749": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"9817": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"9862": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"9884": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"9955": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"9992": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+},
+"9993": {
+"day": "2026-12-19",
+"n": 3,
+"why": "ItemNotAccessible"
+}
+}
+}
