@@ -1,6 +1,6 @@
 ---
 title: "Strands #1036 Hints & Answers Today, January 3, 2027"
-description: "Strands #1036, Sun., Jan. 3, 2027, clue \"Good to know!\": graded hints, each word's length, rows and columns on the 6-by-8 board, then the answers."
+description: "Strands #1036 for Sunday, Jan. 3, 2027: graded hints, the length of each word, its rows and columns on the 6-by-8 board, then the answers."
 type: explainer
 publishedAt: "2027-01-02T00:05:00-05:00"
 updatedAt: "2027-01-02T00:05:00-05:00"
@@ -14,7 +14,7 @@ hero:
   title: "Strands #1036 hints, Jan. 3, 2027"
   caption: "Strands puzzle #1036 for Sunday, Jan. 3, 2027: hints first, answers only at the end."
 summary:
-  - 'Puzzle #1036 is Sunday''s Strands, dated Jan. 3, 2027, and its clue reads "Good to know!".'
+  - "Puzzle #1036 is Sunday's Strands, dated Jan. 3, 2027, and its three-word clue ends in an exclamation point."
   - "Five theme words and one spangram fill the board, with theme words of 4, 7, 7, 9 and 10 letters."
   - "The two left columns are sealed off from the rest of the grid and hold exactly two words, 9 and 7 letters long."
   - "The top-right quarter of the board, rows 1 to 4 and columns 4 to 6, contains no spangram tile at all."
@@ -37,9 +37,11 @@ internalLinks:
 related: [nyt-strands-hints-answers-january-2-2027-1035, nyt-strands-hints-answers-january-1-2027-1034, nyt-strands-hints-answers-december-31-2026-1033]
 draft: false
 ---
-**Strands #1036, the New York Times (NYT) puzzle for Sunday, Jan. 3, 2027, carries the clue "Good to know!"** Tracy Bennett is listed as both constructor and editor. Six entries use up all 48 tiles, and if a five-word theme set is new to you, the basics are on our [Strands page](/news/topic/nyt-strands/#how-it-works). Hints come first, sorted by row and column, and the words wait behind the spoiler line.
+**Strands #1036, the New York Times (NYT) puzzle for Sunday, Jan. 3, 2027, has a three-word clue about useful knowledge.** Tracy Bennett is listed as both constructor and editor. Six entries use up all 48 tiles, and if a five-word theme set is new to you, the basics are on our [Strands page](/news/topic/nyt-strands/#how-it-works). Hints come first, sorted by row and column, and the words wait behind the spoiler line.
 
 ## Spangram hints
+
+The clue, exactly as the game prints it: "Good to know!"
 
 - Hint 1: The theme is about things a student can take classes in. The spangram names the broad kind of college education that brings many of them together.
 - Hint 2: It is a two-word phrase of 11 letters, an adjective followed by a plural noun. Three of its letters show up twice.
