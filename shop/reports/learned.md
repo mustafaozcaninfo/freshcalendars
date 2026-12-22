@@ -61,6 +61,8 @@ Dated lines, newest at the bottom. Routine 5 adds to it every Monday (`ROUTINES.
 
 ## 2026-12-22
 
-- Open: the fall of Dec. 17 has no proved cause. The main site's ChatGPT landings rose in the same days, so it is the shop's own. The pages checked open for ChatGPT and Bing user agents. Bing impressions fell before the ChatGPT visits did.
+- Open: the fall of Dec. 17 has no proved cause. The main site's ChatGPT landings rose in the same days, so it is the shop's own. The pages checked open for ChatGPT and Bing user agents.
 - Test: the year-first titles of Dec. 15 were taken back on the owner's order. Read Dec. 29 and Jan. 5 against dated products that were never retitled (`ROUTINES.md`, "The year in the title").
 - Changed the same day: the 26 categories of home and office devices and of office furniture left the header menu (`show_in_menu` false, pages stay live). Two changes on one day, so a site-wide rise cannot be credited to either.
+- Disproved: Bing's fall as the cause. In Bing Webmaster Tools, Search Performance split by type: image search went 314 (Dec. 10), 4.7K (Dec. 15), 661 (Dec. 20) and brought 22 clicks in the month; web and chat went 503 (Dec. 14), 393, 434, 285, 299, 216, 247 (Dec. 20, a Sunday). Visitors from Bing: 13 a day on Dec. 14 to 16, 10 a day on Dec. 17 to 21. ChatGPT sent 228 visitors on Dec. 9 with 232 Bing impressions and 87 on Dec. 19 with 853. No penalty notice; one recommendation (few links from strong sites). Rule: `docs/desk/bing-shop.md` adds all types together, so read the web and chat filter in the panel before drawing anything from its impressions.
+- Open: why image impressions rose and fell. Bing took in thousands of new pages from Dec. 10 to 16, and FreshStore changed product picture hosting on Dec. 15; neither is shown to be the cause. Worth no work at 0.1% click rate.

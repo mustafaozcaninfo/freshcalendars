@@ -237,7 +237,7 @@ The owner's order of Dec. 10: test whether the logic that sells here carries to 
 
 ### The year in the title (read and applied Dec. 15, 2026, the owner's finding)
 
-**Taken back on Dec. 22, 2026 by the owner's order.** Shop traffic fell from Dec. 17 (assistant visits a day 238 on Dec. 14 to 17, 101 on Dec. 18 to 21), and the owner suspects the mass title change. The old `title` and `meta_title` of the 1,012 products, 18 guides and 13 categories are back (`shop/data/state/year-first-2026-12-15.json`, the `old` values). The cause is not proved: pages with changed and unchanged titles fell alike, and Bing impressions fell from 5,134 (Dec. 15) to 908 (Dec. 20). What holds now, over the rules below:
+**Taken back on Dec. 22, 2026 by the owner's order.** Shop traffic fell from Dec. 17 (assistant visits a day 238 on Dec. 14 to 17, 101 on Dec. 18 to 21), and the owner suspects the mass title change. The old `title` and `meta_title` of the 1,012 products, 18 guides and 13 categories are back (`shop/data/state/year-first-2026-12-15.json`, the `old` values). The cause is not proved: pages with changed and unchanged titles fell alike, and the fall in Bing impressions of the same days was image search (`reports/learned.md`, 2026-12-22), so it does not explain the visits. What holds now, over the rules below:
 
 - No routine moves the year, or retitles live pages in bulk, without the owner's yes. A live page's title changes only to correct a fact.
 - New pages may still start with the year: their title never changed. Pages made since Dec. 15 stay as they are.
