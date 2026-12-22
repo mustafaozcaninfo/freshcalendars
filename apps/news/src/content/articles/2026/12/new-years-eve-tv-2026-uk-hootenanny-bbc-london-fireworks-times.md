@@ -52,7 +52,7 @@ internalLinks:
     label: "When is New Year's Eve?"
   - href: "/when-is/new-years-day/"
     label: "When is New Year's Day?"
-related: [christmas-day-tv-2026-uk-bbc-one-channel-4-times, new-years-day-tv-2027-uk-bbc-one-bbc-two-times, new-years-countdown-2027-midnight-every-time-zone]
+related: [christmas-day-tv-2026-uk-bbc-one-channel-4-times, new-years-day-tv-2027-uk-bbc-one-bbc-two-times, wednesday-tv-december-30-2026-uk]
 assets:
   overlay: true
   kicker: "UK New Year's Eve, Thu., Dec. 31"
