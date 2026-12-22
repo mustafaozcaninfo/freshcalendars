@@ -153,7 +153,7 @@ The NHL schedule feed, read Dec. 19, lists 11 games. Three have national U.S. TV
 | 8:00 p.m. | Flames at Stars | Regional channels and Prime Video for the Stars; a Canadian channel |
 | 9:40 p.m. | Sharks at Kraken | Regional channels and Prime Video for the Kraken; a regional channel for the Sharks; Canadian channels |
 
-The NBA's one game without national TV, Toronto at Washington at 7 p.m. ET, is also local only.
+The NBA's one game without national TV, Toronto at Washington at 7 p.m. ET, is also local only. Arenas and channel names for the full hockey slate are in [NHL games today, Dec. 22](/news/nhl-games-today-december-22-2026/).
 
 ## Is there college basketball on TV today?
 

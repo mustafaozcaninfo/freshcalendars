@@ -165,7 +165,7 @@ The Monday game, Texans at Packers, is at 8:15 p.m. ET on ESPN on Jan. 4.
 
 ## Eagles at 49ers: can Sunday Night Football still be flexed?
 
-Yes. NBC Sports' May 11, 2026 release lists "Sun., Jan. 3, 2027 (8:20pm ET) – Sunday Night Football (NBC, Peacock)". The NFL's [flexible scheduling procedures](https://www.nfl.com/legal/flexible-scheduling-procedures) let Sunday games in Weeks 14-17 change "at least 6 days in advance," which for Jan. 3 means by Monday, Dec. 28. Check NFL.com for the final Sunday Night Football (SNF) matchup.
+Yes. NBC Sports' May 11, 2026 release lists "Sun., Jan. 3, 2027 (8:20pm ET) – Sunday Night Football (NBC, Peacock)". The NFL's [flexible scheduling procedures](https://www.nfl.com/legal/flexible-scheduling-procedures) let Sunday games in Weeks 14-17 change "at least 6 days in advance," which for Jan. 3 means by Monday, Dec. 28. Check NFL.com for the final Sunday Night Football (SNF) matchup. More on the kickoff and the flex date is in the [Eagles at 49ers Sunday night guide](/news/sunday-night-football-tonight-eagles-49ers-snf-january-3-2027/).
 
 ## World Darts Championship final at Alexandra Palace
 

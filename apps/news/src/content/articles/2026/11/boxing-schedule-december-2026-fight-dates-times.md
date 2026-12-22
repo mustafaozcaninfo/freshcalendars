@@ -114,7 +114,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [fury-vs-joshua-december-11-2026-fight-time-ring-walk-netflix, ufc-334-madison-square-garden-november-14-start-time-gane-hokit-ufc-schedule, ufc-saudi-arabia-2026-adesanya-vs-magomedov-december-5-start-time]
+related: [fury-vs-joshua-december-11-2026-fight-time-ring-walk-netflix, boxing-schedule-january-2027-fight-dates-times, ufc-saudi-arabia-2026-adesanya-vs-magomedov-december-5-start-time]
 assets:
   overlay: true
   scene: none
