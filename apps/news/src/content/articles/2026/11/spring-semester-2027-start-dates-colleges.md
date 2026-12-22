@@ -3,7 +3,7 @@ title: "Spring Semester 2027 Start Dates: 24 Universities, Jan. 6 to Jan. 27"
 description: "Spring semester 2027 starts Jan. 6 (Florida State) to Jan. 27 (Maryland) at 24 universities; 12 start Mon., Jan. 11. The table adds the add deadline."
 type: news
 publishedAt: "2026-11-04T13:10:00-05:00"
-updatedAt: "2026-12-04T07:25:00-05:00"
+updatedAt: "2026-12-22T11:25:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["spring semester 2027 start date", "when does spring semester start 2027", "spring 2027 classes begin", "spring 2027 first day of classes"]
@@ -82,10 +82,10 @@ sources:
     url: "https://registrar.utah.edu/academic-calendars/spring2027.php"
     publisher: "University of Utah registrar"
     date: "2026-12-04"
-  - title: "Parts of Term"
-    url: "https://reg.uga.edu/calendars/parts-of-term/"
+  - title: "Academic Calendars - UGA Office of the Registrar"
+    url: "https://reg.uga.edu/calendars/academic-calendars/"
     publisher: "University of Georgia registrar"
-    date: "2026-12-04"
+    date: "2026-12-22"
   - title: "2026 - 2027 Academic Calendar"
     url: "https://www.lsu.edu/registrar/academics/academic-calendars/2026-2027/2026-2027-academic-calendar.php"
     publisher: "Louisiana State University registrar"
@@ -147,7 +147,7 @@ assets:
     group: spring-semester-2027
     title: "Spring Semester 2027: First Days at 24 Universities"
     subtitle: "First day, add deadline, spring break and last class, from each registrar"
-    note: "Source: each university's registrar or catalog calendar, read Dec. 4, 2026 (UNC, Florida, NC State, Iowa and Maryland as of Nov. 4). Dates are subject to change; check your registrar."
+    note: "Source: each university's registrar or catalog calendar, read Dec. 4, 2026 (UNC, Florida, NC State, Iowa and Maryland as of Nov. 4; Georgia Dec. 22). Dates are subject to change; check your registrar."
     description: "Two-page table of the spring 2027 first day, last day to add, spring break and last class at 24 universities, from each registrar calendar."
     alt: "Table of spring semester 2027 first days at 24 universities from Jan. 6 to Jan. 27"
     landscape: true
@@ -172,7 +172,7 @@ assets:
       - { cells: { school: "University of Southern California (USC)", first: "Mon., Jan. 11", add: "Not listed", brk: "Mar. 14-21", last: "Apr. 30" }, src: 10 }
       - { cells: { school: "NC State", first: "Mon., Jan. 11", add: "Not listed", brk: "Mar. 15-19", last: "Apr. 27" }, src: 11 }
       - { cells: { school: "University of Utah", first: "Mon., Jan. 11", add: "Jan. 22", brk: "Mar. 6-14", last: "Apr. 27" }, src: 12 }
-      - { cells: { school: "University of Georgia (UGA)", first: "Mon., Jan. 11", add: "Jan. 15", brk: "Not listed", last: "Apr. 26" }, src: 13 }
+      - { cells: { school: "University of Georgia (UGA)", first: "Mon., Jan. 11", add: "Jan. 15", brk: "Mar. 8-12", last: "Apr. 26" }, src: 13 }
       - { cells: { school: "Louisiana State University (LSU)", first: "Mon., Jan. 11", add: "Jan. 21", brk: "Mar. 8-12", last: "May 1" }, src: 14 }
       - { cells: { school: "Indiana University Bloomington", first: "Mon., Jan. 11", add: "Not listed", brk: "Not listed", last: "Not listed" }, src: 15 }
       - { cells: { school: "University of Arizona", first: "Wed., Jan. 13", add: "Not listed", brk: "Not listed", last: "May 5 (session ends)" }, src: 16 }
@@ -198,7 +198,7 @@ downloads:
 draft: false
 ---
 
-The first day of spring semester 2027 ranges from Wednesday, Jan. 6 to Wednesday, Jan. 27 at the 24 big universities whose registrar calendars we read. Classes begin on Monday, Jan. 11 at 12 of the 24: Ohio State, the University of Texas (UT) at Austin, Florida, Penn State, Arizona State University (ASU), Kentucky, the University of Southern California (USC), NC State, Utah, the University of Georgia (UGA), Louisiana State University (LSU) and Indiana Bloomington. We rechecked the registrar pages on Dec. 4, 2026; the North Carolina (Chapel Hill), Florida, NC State, Iowa and Maryland pages did not load that day, so their dates are from Nov. 4. Seven more start Tuesday, Jan. 19, the day after Martin Luther King Jr. (MLK) Day on Monday, Jan. 18.
+The first day of spring semester 2027 ranges from Wednesday, Jan. 6 to Wednesday, Jan. 27 at the 24 big universities whose registrar calendars we read. Classes begin on Monday, Jan. 11 at 12 of the 24: Ohio State, the University of Texas (UT) at Austin, Florida, Penn State, Arizona State University (ASU), Kentucky, the University of Southern California (USC), NC State, Utah, the University of Georgia (UGA), Louisiana State University (LSU) and Indiana Bloomington. We rechecked the registrar pages on Dec. 4, 2026; the North Carolina (Chapel Hill), Florida, NC State, Iowa and Maryland pages did not load that day, so their dates are from Nov. 4; Georgia's are from its calendar page as of Dec. 22. Seven more start Tuesday, Jan. 19, the day after Martin Luther King Jr. (MLK) Day on Monday, Jan. 18.
 
 Florida State University (FSU) and the University of North Carolina (UNC) at Chapel Hill start earliest, on Wednesday, Jan. 6. The University of Maryland, College Park starts latest, on Wednesday, Jan. 27. Every date below is 2027, and every registrar warns that calendars can change.
 
@@ -220,7 +220,7 @@ The table is sorted by first day. The add column is the one most lists leave out
 | University of Southern California (USC) | Mon., Jan. 11 | Not listed | Mar. 14-21 | Apr. 30 | May 12 |
 | NC State | Mon., Jan. 11 | Not listed | Mar. 15-19 | Apr. 27 | May 5 |
 | University of Utah | Mon., Jan. 11 | Jan. 22 | Mar. 6-14 | Apr. 27 | May 5 |
-| University of Georgia (UGA) | Mon., Jan. 11 | Jan. 15 | Not listed | Apr. 26 | May 4 |
+| University of Georgia (UGA) | Mon., Jan. 11 | Jan. 15 | Mar. 8-12 | Apr. 26 | May 4 |
 | Louisiana State University (LSU) | Mon., Jan. 11 | Jan. 21 | Mar. 8-12 | May 1 | May 8 |
 | Indiana University Bloomington | Mon., Jan. 11 | Not listed | Not listed | Not listed | Not listed |
 | University of Arizona | Wed., Jan. 13 | Not listed | Not listed | May 5 (session ends) | Not listed |
