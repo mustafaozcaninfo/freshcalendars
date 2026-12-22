@@ -199,7 +199,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
-related: [costco-december-2026-savings-book-november-16-december-20, costco-holiday-hours-closures-2026-2027, costco-return-policy-christmas-2026-90-day-electronics]
+related: [costco-december-2026-savings-book-november-16-december-20, costco-holiday-hours-closures-2026-2027, costco-savings-book-december-21-january-18-2027]
 draft: false
 ---
 
