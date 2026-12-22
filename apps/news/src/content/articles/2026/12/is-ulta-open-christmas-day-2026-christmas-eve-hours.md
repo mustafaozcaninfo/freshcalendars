@@ -3,7 +3,7 @@ title: "Is Ulta Open on Christmas Day 2026? Not Announced; Returns to Jan. 31"
 description: "Ulta Beauty has not posted Dec. 24-26, 2026 hours. Returns for Nov. 1-Dec. 31 buys run to Jan. 31, 2027. Last year's Eve hours, a table and a card."
 type: news
 publishedAt: "2026-12-05T14:41:00-05:00"
-updatedAt: "2026-12-05T14:41:00-05:00"
+updatedAt: "2026-12-22T02:48:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["is ulta open on christmas day 2026", "ulta christmas eve hours 2026", "ulta hours dec 26 2026", "ulta holiday return policy 2026"]
@@ -94,7 +94,7 @@ internalLinks:
     label: "When is Christmas Day?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [is-sally-beauty-open-christmas-day-2026-christmas-eve-hours, christmas-eve-christmas-day-2026-store-hours, ulta-black-friday-2026-store-hours-thanksgiving-cyber-monday]
+related: [is-sally-beauty-open-christmas-day-2026-christmas-eve-hours, christmas-eve-christmas-day-2026-store-hours, ulta-christmas-delivery-2026-store-pickup-until-december-24]
 downloads:
   - group: "Ulta Christmas 2026 Hours and Returns Card printables"
     title: "Ulta Christmas 2026 Hours and Returns Card"
@@ -143,7 +143,7 @@ Only eligible products qualify for the holiday window, so check the product on t
 
 ## Ulta Same Day Delivery and pickup around Dec. 24
 
-Ulta's Guest Services page says "The Same Day Delivery order cutoff time is based on your local store's closing time; you'll see that at checkout." Orders placed after the cutoff "will deliver the following day." Buy online, pick up in store (BOPIS) and Same Day Delivery orders "process immediately," it adds. Because the cutoff follows the store's closing time, a store's Christmas Eve hours set that day's cutoff. Ulta has not posted a Christmas shipping cutoff that we could confirm.
+Ulta's Guest Services page says "The Same Day Delivery order cutoff time is based on your local store's closing time; you'll see that at checkout." Orders placed after the cutoff "will deliver the following day." Buy online, pick up in store (BOPIS) and Same Day Delivery orders "process immediately," it adds. Because the cutoff follows the store's closing time, a store's Christmas Eve hours set that day's cutoff. Ulta's [2026 holiday shipping deadlines page](https://www.ulta.com/guestservices/shipping-cutoff) sets 11 a.m. local time on Dec. 24 for same-day delivery and 5 p.m. local time for store pickup; every cutoff is in the [Ulta Christmas shipping 2026 story](/news/ulta-christmas-delivery-2026-store-pickup-until-december-24/).
 
 ## How to check one Ulta store before Dec. 24
 

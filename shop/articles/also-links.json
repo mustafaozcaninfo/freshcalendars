@@ -1,5 +1,7 @@
 {
  "_about": "Sentences tools/article_links.py adds to related guides so no guide is left without inbound links. Key: target slug. 'say': the sentence, with the link text in [brackets]. 'from': source slugs chosen by hand; when absent the tool picks the most related guides.",
+ "dakboard-alternatives": {"say": "If a DAKboard wall display was on your list, see [DAKboard alternatives from 21.5 to 27 inches].", "from": ["skylight-calendar-alternatives", "21-inch-digital-calendars-no-subscription"]},
+ "mango-display-alternatives": {"say": "If an app on a spare screen is the other option, see [Mango Display alternatives with no subscription in the listing].", "from": ["digital-calendars-without-subscription", "15-inch-digital-calendars-no-subscription"]},
  "32-inch-digital-calendars": {"say": "For the largest wall hubs, see [32 inch digital calendars from Full HD to 4K]."},
  "advent-calendars-for-boys": {"say": "For a wider mix of themes, see [advent calendars for boys by cost per day]."},
  "advent-calendars-for-toddlers": {"say": "For the youngest children, see [advent calendars for toddlers by cost per day]."},

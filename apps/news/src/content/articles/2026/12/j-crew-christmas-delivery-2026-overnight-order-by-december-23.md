@@ -103,7 +103,7 @@ internalLinks:
     label: "When is Christmas?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [gap-christmas-delivery-2026-priority-order-by-december-22, old-navy-christmas-delivery-2026-priority-order-by-december-22, fedex-ups-holiday-shipping-deadlines-2026-christmas]
+related: [gap-christmas-delivery-2026-priority-order-by-december-22, urban-outfitters-christmas-delivery-2026-express-order-by-december-23, fedex-ups-holiday-shipping-deadlines-2026-christmas]
 draft: false
 downloads:
   - group: "J.Crew Christmas 2026 Order Deadlines printables"
