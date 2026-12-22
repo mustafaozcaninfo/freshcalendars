@@ -190,7 +190,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas-day/"
     label: "When is Christmas Day?"
-related: [christmas-eve-christmas-day-2026-store-hours, pharmacies-open-christmas-day-2026-cvs-walgreens-hours, is-tops-open-christmas-day-2026-christmas-eve-hours]
+related: [christmas-eve-christmas-day-2026-store-hours, pharmacies-open-christmas-day-2026-cvs-walgreens-hours, is-fareway-open-christmas-day-2026-christmas-eve-hours]
 downloads:
   - group: "Grocery Stores Open Christmas Day 2026 printables"
     title: "Grocery Stores Open Christmas Day 2026: Hours by Chain"
