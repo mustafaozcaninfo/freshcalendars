@@ -143,6 +143,8 @@ The NHL schedule feed, read Dec. 20, lists seven games and no U.S. national chan
 | 7:00 p.m. | Senators at Islanders | TSN; regional channel in the U.S. |
 | 8:00 p.m. | Avalanche at Ducks | Sportsnet; Prime Video in the Avalanche's U.S. market, plus regional channels |
 
+Arenas and every listed channel are in [NHL games today, Dec. 27](/news/nhl-games-today-december-27-2026/).
+
 ## Is there an NBA game on national TV Sunday, Dec. 27?
 
 NBC Sports' 2026-27 schedule release lists NBC and Peacock games on Dec. 21, 22, 28 and 29, and none on Dec. 27. NBA.com's lists for ABC, ESPN and Prime Video were not readable when we checked, so those channels are not confirmed and no NBA rows are in the table or the printable.

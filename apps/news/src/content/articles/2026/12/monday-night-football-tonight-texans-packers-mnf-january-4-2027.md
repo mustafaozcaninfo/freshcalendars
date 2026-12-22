@@ -121,7 +121,7 @@ Yes. The league's [flexible scheduling procedures](https://www.nfl.com/legal/fle
 | Sun., Jan. 3 | 8:20 p.m. | Eagles at 49ers | NBC |
 | Mon., Jan. 4 | 8:15 p.m. | Texans at Packers | ESPN |
 
-These are the night and Saturday games; our [NFL Week 17 schedule and pick'em sheet](/news/nfl-week-17-schedule-2026-printable-pick-em-sheet-game-times/) has the wider slate. A week before the Green Bay game, the Monday matchup is [Giants at Lions on Dec. 28](/news/monday-night-football-tonight-giants-lions-mnf-december-28-2026/).
+These are the night and Saturday games; our [NFL Week 17 schedule and pick'em sheet](/news/nfl-week-17-schedule-2026-printable-pick-em-sheet-game-times/) has the wider slate. Other Jan. 4 games are in [sports on TV today](/news/sports-on-tv-today-january-4-2027/). A week before the Green Bay game, the Monday matchup is [Giants at Lions on Dec. 28](/news/monday-night-football-tonight-giants-lions-mnf-december-28-2026/).
 
 ## Printable Texans at Packers watch guide
 

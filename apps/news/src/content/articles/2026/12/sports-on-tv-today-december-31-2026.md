@@ -127,7 +127,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [thursday-night-football-tonight-ravens-bengals-tnf-december-31-2026, nhl-winter-classic-2027-date-time-avalanche-mammoth-salt-lake-city, world-juniors-2027-schedule-canada-usa-game-times-printable]
+related: [thursday-night-football-tonight-ravens-bengals-tnf-december-31-2026, sports-on-tv-today-january-5-2027, world-juniors-2027-schedule-canada-usa-game-times-printable]
 draft: false
 ---
 

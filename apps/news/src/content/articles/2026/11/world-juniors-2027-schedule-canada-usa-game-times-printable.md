@@ -105,7 +105,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [boxing-day-2026-canada-saturday-december-26-day-off-monday-december-28, nhl-winter-classic-2027-date-time-avalanche-mammoth-salt-lake-city, grey-cup-2026-date-kickoff-time-calgary-cfl-playoffs]
+related: [boxing-day-2026-canada-saturday-december-26-day-off-monday-december-28, nhl-winter-classic-2027-date-time-avalanche-mammoth-salt-lake-city, sports-on-tv-today-january-5-2027]
 assets:
   overlay: true
   kicker: "World Juniors 2027 · Dec. 26 to Jan. 5"
