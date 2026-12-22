@@ -91,7 +91,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [nhl-games-today-december-26-2026, sports-on-tv-today-december-27-2026, nhl-winter-classic-2027-date-time-avalanche-mammoth-salt-lake-city]
+related: [nhl-games-today-december-26-2026, sports-on-tv-today-december-27-2026, nhl-games-today-december-28-2026]
 draft: false
 ---
 

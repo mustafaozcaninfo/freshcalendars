@@ -93,7 +93,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [sports-on-tv-today-december-28-2026, college-football-bowl-schedule-2026-27-dates-times-tv-cfp, world-juniors-2027-schedule-canada-usa-game-times-printable]
+related: [nhl-games-today-december-29-2026, college-football-bowl-schedule-2026-27-dates-times-tv-cfp, world-juniors-2027-schedule-canada-usa-game-times-printable]
 downloads:
   - group: "Sports on TV Tuesday printables"
     title: "Sports on TV Tuesday, Dec. 29, 2026"
