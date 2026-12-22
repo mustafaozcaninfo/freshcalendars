@@ -5675,20 +5675,20 @@
    748,
    749,
    1446,
-   2298
+   2297
   ],
   "h2": [
    "How we picked these small business budget books",
    "Spending Log Notebook: 108 pages at 6 by 9 inches",
    "Budget Book with Bill Organizer: 12 undated months",
+   "And Per Se Budget Planner: 16 undated months with trackers",
    "A5 Ledger Book: 128 pages and 3,480 entry lines",
    "Account Tracker Ledger: columns for every transaction",
-   "And Per Se Budget Planner: 16 undated months with trackers",
    "Small Business Planner and Notebook: daily to monthly pages",
-   "Small Business Monthly Planner: sales, expenses and goals",
    "Budget Book with Running Balance: 12 bill pockets",
+   "Small Business Monthly Planner: sales, expenses and goals",
    "SOLIGT Budget Planner: 12 pockets and blank categories",
-   "Adams Bookkeeping Record Book: a letter-size four-column ledger",
+   "Adams Account Book: two columns on 80 pages",
    "What is the difference between a budget planner and a ledger?",
    "Does a small business need a dated or undated budget book?",
    "How many pages should a business ledger have?",
@@ -5702,8 +5702,21 @@
   "image": "https://images.pexels.com/photos/6328966/pexels-photo-6328966.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   "published_at": "2026-12-03T07:00:00.000000Z",
   "enabled": true,
-  "price_checked": "2026-11-10",
-  "refresh_by": null
+  "pillar": false,
+  "price_checked": "2026-12-22",
+  "refresh_by": "2027-01-19",
+  "prices": {
+   "207": 7.48,
+   "210": 13.99,
+   "585": 11.25,
+   "711": 5.99,
+   "712": 9.99,
+   "746": 7.49,
+   "748": 7.95,
+   "749": 4.99,
+   "1446": 9.99,
+   "2297": 15.14
+  }
  },
  {
   "slug": "when-to-mail-christmas-cards",
@@ -9184,15 +9197,16 @@
   "published_at": "2026-11-21T21:07:40.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
-  "refresh_by": "2026-12-21",
+  "price_checked": "2026-12-22",
+  "refresh_by": "2027-01-05",
   "prices": {
-   "5156": 18.99,
+   "5156": 16.99,
    "5160": 29.99,
-   "5162": 22.98,
+   "5162": 17.99,
    "5197": 30.99,
    "5213": 24.95,
-   "5470": 24.79,
+   "5470": 27.99,
+   "5516": 41.95,
    "5533": 29.3
   }
  },
@@ -9275,19 +9289,19 @@
   "published_at": "2026-11-21T21:08:33.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-15",
-  "refresh_by": "2026-12-21",
+  "price_checked": "2026-12-22",
+  "refresh_by": "2027-01-05",
   "prices": {
    "5072": 129.99,
    "5074": 239.0,
    "5075": 149.99,
    "5082": 149.99,
-   "5095": 139.99,
+   "5095": 99.99,
    "5101": 169.99,
-   "5104": 109.99,
+   "5104": 119.99,
    "5117": 139.99,
    "5419": 139.99,
-   "5422": 269.99
+   "5422": 169.99
   }
  },
  {
@@ -9817,15 +9831,15 @@
   "published_at": "2026-11-21T21:13:37.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
-  "refresh_by": "2026-12-21",
+  "price_checked": "2026-12-22",
+  "refresh_by": "2027-01-05",
   "prices": {
-   "5237": 13.98,
+   "5237": 13.99,
    "5249": 11.69,
    "5258": 23.99,
-   "5259": 14.99,
+   "5259": 18.99,
    "5493": 42.74,
-   "10150": 63.99
+   "10150": 51.99
   }
  },
  {
@@ -9925,14 +9939,14 @@
   "primary_query": "kids alarm clock",
   "cluster": "kids-alarm",
   "products": [
-   5202,
    5204,
    5214,
    5225,
    5259,
    5566,
    5572,
-   10223
+   10223,
+   12816
   ],
   "h2": [
    "How we chose these kids alarm clocks",
@@ -9950,17 +9964,17 @@
   "published_at": "2026-11-21T21:14:50.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-09",
-  "refresh_by": "2026-12-21",
+  "price_checked": "2026-12-22",
+  "refresh_by": "2027-01-19",
   "prices": {
-   "5202": 19.99,
    "5204": 15.99,
    "5214": 39.99,
    "5225": 12.34,
-   "5259": 14.99,
-   "5566": 36.09,
+   "5259": 18.99,
+   "5566": 32.28,
    "5572": 14.99,
-   "10223": 31.33
+   "10223": 31.33,
+   "12816": 19.99
   }
  },
  {
@@ -10924,12 +10938,12 @@
   "primary_query": "panda planner alternatives",
   "cluster": "panda-planner-alternatives",
   "products": [
-   566,
    1517,
    1935,
    2168,
    2205,
    2347,
+   3124,
    10120,
    10258,
    10267
@@ -10951,16 +10965,17 @@
   "published_at": "2026-12-05T10:29:33.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
-  "refresh_by": "2027-01-07",
+  "price_checked": "2026-12-22",
+  "refresh_by": "2027-01-19",
   "prices": {
-   "566": 19.99,
    "1517": 19.95,
    "1935": 34.95,
    "2168": 29.99,
-   "2205": 34.99,
+   "2205": 26.99,
    "2347": 29.99,
-   "10258": 5.99,
+   "3124": 22.49,
+   "10120": 9.99,
+   "10258": 6.99,
    "10267": 24.99
   }
  },
