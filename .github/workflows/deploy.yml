@@ -48,6 +48,9 @@ jobs:
       # (repository variable CF_LIVE=1, set at the cutover).
       NEWS_INDEXNOW: ${{ vars.CF_LIVE == '1' && '1' || '0' }}
       NEWS_INDEX_SUBMIT: ${{ vars.CF_LIVE == '1' && '1' || '0' }}
+      # AnindaIndex paused by the owner on Dec. 22, 2026 while its API has a temporary fix. Stories keep
+      # joining the queue; delete this line and the next deploy sends them. IndexNow is not affected.
+      ANINDA_INDEX_PAUSED: "1"
     steps:
       # The action retries three times within a second; when github.com refused connections for
       # longer (Dec. 18, 2026, a green build left unpublished) the job failed. Try once more later.

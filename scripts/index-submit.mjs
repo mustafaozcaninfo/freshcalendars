@@ -16,7 +16,8 @@
  *        more new URLs than this in one run are refused, so an empty target or a rebuild can never
  *        spend the day's credits), ANINDA_INDEX_MAX_UPDATED (default 60, the same guard for updated
  *        stories: a change that touches every page's modified time is not sent), ANINDA_INDEX_STATE (default <repo>/.index-submit/state.json),
- *        ANINDA_INDEX_DRY=1 (log only).
+ *        ANINDA_INDEX_DRY=1 (log only), ANINDA_INDEX_PAUSED=1 (URLs join the queue, nothing is sent;
+ *        the first run without it sends the queue).
  */
 import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from "node:fs";
@@ -31,6 +32,7 @@ const INSTANT = process.env.ANINDA_INDEX_INSTANT === "1";
 const MAX_NEW = Number(process.env.ANINDA_INDEX_MAX || 25);
 const MAX_UPDATED = Number(process.env.ANINDA_INDEX_MAX_UPDATED || 60);
 const DRY = process.env.ANINDA_INDEX_DRY === "1";
+const PAUSED = process.env.ANINDA_INDEX_PAUSED === "1";
 const STATE_FILE = process.env.ANINDA_INDEX_STATE || path.join(ROOT, ".index-submit/state.json");
 /** A queued URL that keeps failing with a 400 (bad URL, no credit) is dropped after this many tries. */
 const MAX_TRIES = 5;
@@ -140,6 +142,10 @@ async function main() {
     else for (const [u, m] of changed) { s.pending[e][u] = 0; s.pendingMod[e][u] = m; }
   }
   if (!DRY) save(s);
+  if (PAUSED) {
+    for (const e of ENGINES) log(`${e}: paused, nothing sent; ${Object.keys(s.pending[e]).length} URL(s) queued`);
+    return;
+  }
   for (const [i, e] of ENGINES.entries()) {
     if (!Object.keys(s.pending[e]).length) continue;
     if (i) await sleep(1100);
