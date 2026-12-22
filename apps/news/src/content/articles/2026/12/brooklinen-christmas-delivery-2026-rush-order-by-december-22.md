@@ -128,7 +128,7 @@ Brooklinen says orders are processed by the end of the next business day where p
 
 ## What if you miss the Rush cutoff?
 
-Brooklinen's page says that if you missed the cutoff for an online purchase, you can shop in person at any of its retail locations. The page gives no store holiday hours for Dec. 24 or Dec. 25 and no list of stores, so check with the store before you go. For other retailers' cutoffs the same week, see the [Harry & David express deadlines](/news/harry-and-david-christmas-delivery-2026-express-order-by-december-21-23/) and the [USPS holiday shipping deadlines](/news/usps-holiday-shipping-deadlines-2026/).
+Brooklinen's page says that if you missed the cutoff for an online purchase, you can shop in person at any of its retail locations. The page gives no store holiday hours for Dec. 24 or Dec. 25 and no list of stores, so check with the store before you go. For other retailers' cutoffs the same week, see the [Harry & David express deadlines](/news/harry-and-david-christmas-delivery-2026-express-order-by-december-21-23/) and the [USPS holiday shipping deadlines](/news/usps-holiday-shipping-deadlines-2026/). For apparel gifts, the [Skims Priority order deadline](/news/skims-christmas-delivery-2026-priority-order-by-december-22/) is also Dec. 22.
 
 ## Brooklinen return policy for holiday gifts
 
