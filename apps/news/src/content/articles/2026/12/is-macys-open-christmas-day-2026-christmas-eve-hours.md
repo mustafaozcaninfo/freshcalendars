@@ -91,7 +91,7 @@ internalLinks:
     label: "When is New Year's Day?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [christmas-eve-christmas-day-2026-store-hours, macys-santaland-2026-reservations-november-20-herald-square, is-kohls-open-christmas-day-2026-christmas-eve-hours]
+related: [christmas-eve-christmas-day-2026-store-hours, macys-santaland-2026-reservations-november-20-herald-square, is-nordstrom-open-christmas-day-2026-christmas-eve-hours]
 downloads:
   - group: "Macy's Christmas Hours 2026 and 2025 Reference printables"
     title: "Macy's Christmas Hours 2026 and 2025 Reference"
