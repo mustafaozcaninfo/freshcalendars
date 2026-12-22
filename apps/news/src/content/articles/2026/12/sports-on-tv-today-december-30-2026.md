@@ -96,7 +96,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [college-football-playoff-quarterfinals-2026-27-fiesta-cotton-peach-rose, sports-on-tv-today-december-29-2026, college-football-bowl-schedule-2026-27-dates-times-tv-cfp]
+related: [college-football-playoff-quarterfinals-2026-27-fiesta-cotton-peach-rose, sports-on-tv-today-december-31-2026, college-football-bowl-schedule-2026-27-dates-times-tv-cfp]
 draft: false
 downloads:
   - group: "Sports on TV Wednesday printables"
