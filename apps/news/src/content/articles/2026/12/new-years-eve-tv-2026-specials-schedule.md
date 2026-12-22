@@ -3,6 +3,7 @@ title: "New Year's Eve TV 2026: 5 Specials, Times and Channels"
 description: "New Year's Eve TV 2026 on Thu., Dec. 31: ABC, NBC, CBS and Telemundo start at 8 p.m. ET. One table with streaming and hosts, plus a printable schedule."
 type: news
 publishedAt: "2026-12-13T10:38:00-05:00"
+updatedAt: "2026-12-22T07:36:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["new years eve tv specials 2026", "new year's eve tv schedule 2026", "what channel is new year's eve on", "new year's eve countdown shows 2026"]
@@ -32,8 +33,8 @@ assets:
         - { start: "2026-12-31T22:30-05:00", title: "A Toast to 2026! (to 12:30 a.m.)", channel: "NBC", airing: eastern, src: 3, quote: ["Thursday, Dec. 31, 10:30 p.m.-12:30 a.m."] }
         - { start: "2026-12-31T22:30-05:00", title: "New Year's Eve Live: Nashville's Big Bash, late show (to 1:05 a.m.)", channel: "CBS", stream: "Paramount+", airing: eastern, src: 10, quote: ["Thursday, Dec. 31 on CBS", "(8:00-10:00 PM, ET/PT; 10:30 PM-1:05 AM, ET/PT) on the CBS Television Network"] }
       unconfirmed:
-        - { label: "CNN and Fox News 2026 programming", why: "Neither network had announced it as of Dec. 13, 2026" }
-        - { label: "Univision, PBS and FOX broadcast", why: "No official announcement found as of Dec. 13, 2026" }
+        - { label: "CNN and Fox News 2026 programming", why: "Neither network had announced it as of Dec. 22, 2026" }
+        - { label: "Univision, PBS and FOX broadcast", why: "No official announcement found as of Dec. 22, 2026" }
 hero:
   src: ../../../../assets/news/new-years-eve-tv-2026-specials-schedule/new-years-eve-tv-2026-specials-schedule.webp
   alt: "Stage lights and falling balloons at a New Year's Eve concert at the Ryman Auditorium in Nashville, for New Year's Eve TV specials 2026"
@@ -48,7 +49,7 @@ hero:
 summary:
   - "ABC, NBC, CBS and Telemundo each list a New Year's Eve special that starts at 8 p.m. ET on Thursday, Dec. 31, 2026."
   - "Five confirmed shows: Rockin' Eve (ABC and Disney+), NBC100: The Countdown, A Toast to 2026! (both NBC), New Year's Eve Live: Nashville's Big Bash (CBS and Paramount+) and Bienvenido 2027 (Telemundo)."
-  - "CNN and Fox News had not announced 2026 programming as of Dec. 13; their 2025 start times are listed as last year's."
+  - "CNN and Fox News had not announced 2026 programming as of Dec. 22; their 2025 start times are listed as last year's."
   - "A free one-page printable lists every start time with a pick box."
 faq:
   - q: "Which network has the first New Year's Eve countdown show on Dec. 31, 2026?"
@@ -96,6 +97,14 @@ sources:
     url: "https://www.paramountpressexpress.com/cbs-entertainment/shows/new-years-eve-live-nashvilles-big-bash/releases/?view=113442-hardy-little-big-town-and-the-red-clay-strays-to-perform-on-new-years-eve-live-nashvilles-big-bash-thursday-dec-31-on-cbs"
     publisher: "CBS Entertainment (Paramount Press Express)"
     date: "2026-10-20"
+  - title: "From Music City to Times Square: country music's biggest stars come together for \"New Year's Eve Live: Nashville's Big Bash,\" airing Dec. 31 on CBS and Paramount+"
+    url: "https://www.paramountpressexpress.com/cbs-entertainment/shows/new-years-eve-live-nashvilles-big-bash/releases/?view=113690-from-music-city-to-times-square-country-musics-biggest-stars-come-together-for-new-years-eve-live-nashvilles-big-bash-airing-dec-31-on-cbs-and-paramou"
+    publisher: "CBS Entertainment (Paramount Press Express)"
+    date: "2026-12-08"
+  - title: "CBS expands its Times Square footprint for the biggest celebration of the year on \"New Year's Eve Live: Nashville's Big Bash\""
+    url: "https://www.paramountpressexpress.com/cbs-entertainment/shows/new-years-eve-live-nashvilles-big-bash/releases/?view=113730-cbs-expands-its-times-square-footprint-for-the-biggest-celebration-of-the-year-on-new-years-eve-live-nashvilles-big-bash"
+    publisher: "CBS Entertainment (Paramount Press Express)"
+    date: "2026-12-15"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -124,7 +133,7 @@ draft: false
 |---|---|---|---|---|---|
 | Dick Clark's New Year's Rockin' Eve with Ryan Seacrest 2027 | ABC | 8 p.m.-4 a.m. | 7 p.m. CT; ABC lists Eastern/Pacific times for the block | Disney+ (simulcast) | Ryan Seacrest; Rita Ora (New York), Druski (Chicago), Julianne Hough and Rob Gronkowski (Las Vegas) |
 | NBC100: The Countdown | NBC | 8-10 p.m. | 8-10 p.m. PT | None named by NBC | Savannah Guthrie and Craig Melvin |
-| New Year's Eve Live: Nashville's Big Bash | CBS | 8-10 p.m. and 10:30 p.m.-1:05 a.m. | Same clock times in PT | Paramount+ (Premium) live and next day | Performers Hardy, Little Big Town, The Red Clay Strays; no host named |
+| New Year's Eve Live: Nashville's Big Bash | CBS | 8-10 p.m. and 10:30 p.m.-1:05 a.m. | Same clock times in PT | Paramount+ (Premium) live and next day | Little Big Town; Carly Pearce and Haley Baylee (Times Square); performers include Blake Shelton, Keith Urban, Miranda Lambert, Brad Paisley, Darius Rucker, Ella Langley, Hardy and Jordan Davis |
 | A Toast to 2026! | NBC | 10:30 p.m.-12:30 a.m. | 10:30 p.m.-12:30 a.m. PT | None named by NBC | Hoda Kotb and Jenna Bush Hager |
 | Bienvenido 2027 | Telemundo | 8 p.m.-1:30 a.m. | 7 p.m. CT | None named | None named |
 
@@ -138,7 +147,7 @@ ABC says the show runs "Beginning at 8/7c on ABC and Disney+," and its Oct. 27 s
 
 NBCUniversal's Nov. 18 lineup lists two NBC shows, with "Times listed are both ET/PT." "NBC100: The Countdown" runs 8-10 p.m. with Savannah Guthrie and Craig Melvin, counting down 100 moments of NBC's centennial. "A Toast to 2026!" follows at 10:30 p.m.-12:30 a.m. with Hoda Kotb and Jenna Bush Hager. The release names no streaming service.
 
-CBS's "New Year's Eve Live: Nashville's Big Bash" airs "(8:00-10:00 PM, ET/PT; 10:30 PM-1:05 AM, ET/PT) on the CBS Television Network, and streaming live on Paramount+ (Premium) and next day," per CBS's Oct. 20, 2026 release, which names Hardy, Little Big Town and The Red Clay Strays as the first performers. The show's own Paramount Press Express page rounds the end to 1:00 a.m.; the release is the more specific of the two. CBS has not named a host. The rest of CBS's December lineup is in the [CBS holiday specials 2026 schedule](/news/cbs-holiday-specials-2026-schedule-kids-choice-awards-soul-train-new-years-eve/).
+CBS's "New Year's Eve Live: Nashville's Big Bash" airs "(8:00-10:00 PM, ET/PT; 10:30 PM-1:05 AM, ET/PT) on the CBS Television Network, and streaming live on Paramount+ (Premium) and next day," per CBS's Oct. 20, 2026 release, which names Hardy, Little Big Town and The Red Clay Strays as the first performers. The show's own Paramount Press Express page rounds the end to 1:00 a.m.; the release is the more specific of the two. CBS's Dec. 8 release names Little Big Town as host and lists Blake Shelton, Keith Urban, Miranda Lambert, Brad Paisley, Darius Rucker and Ella Langley among the performers. On Dec. 15, CBS added Carly Pearce and Haley Baylee as hosts live from Times Square, performances by Jordan Davis and Tucker Wetmore, and a Broadway segment with Kristin Chenoweth and stars of "Dolly: A True Original Musical." The rest of CBS's December lineup is in the [CBS holiday specials 2026 schedule](/news/cbs-holiday-specials-2026-schedule-kids-choice-awards-soul-train-new-years-eve/).
 
 Telemundo's "Bienvenido 2027" starts "a partir de las 8pm/7c" and runs until "1:30am/12:30c," according to Telemundo 51, a Telemundo station, in a listing published Nov. 23, 2026.
 
