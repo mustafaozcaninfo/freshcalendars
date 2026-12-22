@@ -63,10 +63,11 @@ const KEY: { key: string; short: string; long: string; color: string }[] = [
   { key: "2026-12-31", short: "SSI for January", long: "Thu., Dec. 31, 2026: January Supplemental Security Income (SSI) paid early, because Jan. 1 is a holiday", color: "#6a1b9a" },
   { key: "2027-01-01", short: "New Year's Day", long: "Fri., Jan. 1: New Year's Day, federal holiday; federal offices, banks and markets closed", color: "#c62828" },
   { key: "2027-01-13", short: "Social Security", long: "Wed., Jan. 13: Social Security payment for birthdays on the 1st to 10th", color: "#1565c0" },
-  { key: "2027-01-15", short: "ACA + IRS deadline", long: "Fri., Jan. 15: last day of HealthCare.gov open enrollment; fourth-quarter 2026 estimated tax payment due", color: "#00796b" },
+  { key: "2027-01-15", short: "IRS estimated tax", long: "Fri., Jan. 15: fourth-quarter 2026 estimated tax payment due", color: "#00796b" },
   { key: "2027-01-18", short: "MLK Jr. Day", long: "Mon., Jan. 18: Martin Luther King Jr. Day, federal holiday", color: "#c62828" },
   { key: "2027-01-20", short: "Social Security", long: "Wed., Jan. 20: Social Security payment for birthdays on the 11th to 20th", color: "#1565c0" },
   { key: "2027-01-27", short: "Social Security", long: "Wed., Jan. 27: Social Security payment for birthdays on the 21st to 31st", color: "#1565c0" },
+  { key: "2027-01-31", short: "ACA deadline", long: "Sun., Jan. 31: last day of HealthCare.gov open enrollment for 2027 plans", color: "#00796b" },
   { key: "2027-02-01", short: "W-2 due", long: "Mon., Feb. 1: employers' W-2 and 1099-NEC deadline, moved from Sun., Jan. 31", color: "#ef6c00" },
 ];
 
@@ -441,7 +442,7 @@ function keyDates(f: string): string {
   } });
   const list = KEY.map((k, i) => `<li><i style="background:${k.color}">${i + 1}</i><span>${k.long}</span></li>`).join("");
   return doc(f, LETTER, css, [`<section class="page t11"><h1>January 2027 Calendar<span>Key Dates and Deadlines</span></h1>${g}<ol>${list}</ol>
-    <p class="src">Source: U.S. Office of Personnel Management (federal holidays); Social Security Administration, Schedule of Social Security Payments 2027; Internal Revenue Service (IRS), Form 1040-ES; HealthCare.gov. Most states that run their own marketplace set their own deadline.</p>
+    <p class="src">Source: U.S. Office of Personnel Management (federal holidays); Social Security Administration, Schedule of Social Security Payments 2027; Internal Revenue Service (IRS), Form 1040-ES; HealthCare.gov. The HealthCare.gov date is for states that use HealthCare.gov.</p>
     <div class="foot">${FOOT}</div></section>`]);
 }
 
