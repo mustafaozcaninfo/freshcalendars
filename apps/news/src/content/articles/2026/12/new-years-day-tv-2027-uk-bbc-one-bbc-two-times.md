@@ -63,7 +63,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/when-is/new-years-day/"
     label: "When is New Year's Day?"
-related: [christmas-day-tv-2026-uk-bbc-one-channel-4-times, vienna-new-years-concert-2027-pbs-time-how-to-watch, new-years-eve-tv-2026-uk-hootenanny-bbc-london-fireworks-times]
+related: [saturday-tv-january-2-2027-uk, vienna-new-years-concert-2027-pbs-time-how-to-watch, new-years-eve-tv-2026-uk-hootenanny-bbc-london-fireworks-times]
 assets:
   overlay: true
   kicker: "New Year's Day TV, Fri., Jan. 1, 2027"
