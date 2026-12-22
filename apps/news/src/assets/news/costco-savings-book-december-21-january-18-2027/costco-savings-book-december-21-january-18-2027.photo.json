@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:466d9400-2a20-4c0a-94d0-638e61dfbdd5",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Costco SSF interior",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=3549622",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Costco_SSF_interior.JPG",
+  "width": 2272,
+  "height": 1704,
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "thumb": "https://api.openverse.org/v1/images/466d9400-2a20-4c0a-94d0-638e61dfbdd5/thumb/",
+  "author": "BrokenSphere",
+  "authorUrl": "https://commons.wikimedia.org/wiki/User:BrokenSphere",
+  "ok": true,
+  "slug": "costco-savings-book-december-21-january-18-2027",
+  "fetchedAt": "2026-12-22T19:46:18.591Z",
+  "original": "2272×1704",
+  "output": "2272×1278",
+  "cropped": true,
+  "credit": "Photo: BrokenSphere / wikimedia, cropped, edited",
+  "overlay": true
+}
