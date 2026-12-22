@@ -58,3 +58,9 @@ Dated lines, newest at the bottom. Routine 5 adds to it every Monday (`ROUTINES.
 - Guides, ChatGPT landings per guide in seven exports (week before): alternatives 1.28 (0.80), price 0.88 (0.72), best 0.35 (0.55), legacy 0.15 (0.33), gift 0.12 (0.47). Alternatives and price rose in a falling week. The four planner alternatives guides on Google, 28 days: 121 clicks against 94 a week ago; one of four gained a position after its refresh.
 - Retitle test R1, ten days: 3 of 60 retitled pages had a ChatGPT visit (4 sessions) against 2 of 60 (2 sessions); retailer clicks 0 against 5. Too few to call; no retitle run started.
 - Rule changed (ROUTINES.md, "This week"): gate red on Dec. 21 (new products with a click, assistant visits), pace half, no open cell and no scan until Dec. 28; guides at most four new a day and none for a planner cell while planners are in Harvest.
+
+## 2026-12-22
+
+- Open: the fall of Dec. 17 has no proved cause. The main site's ChatGPT landings rose in the same days, so it is the shop's own. The pages checked open for ChatGPT and Bing user agents. Bing impressions fell before the ChatGPT visits did.
+- Test: the year-first titles of Dec. 15 were taken back on the owner's order. Read Dec. 29 and Jan. 5 against dated products that were never retitled (`ROUTINES.md`, "The year in the title").
+- Changed the same day: the 26 categories of home and office devices and of office furniture left the header menu (`show_in_menu` false, pages stay live). Two changes on one day, so a site-wide rise cannot be credited to either.
