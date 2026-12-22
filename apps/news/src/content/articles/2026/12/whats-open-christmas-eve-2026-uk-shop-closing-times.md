@@ -144,7 +144,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas-eve/"
     label: "When is Christmas Eve?"
-related: [whats-open-boxing-day-2026-uk-bank-holiday-monday-december-28, uk-supermarket-christmas-opening-hours-2026, uk-trains-christmas-2026-no-trains-december-25-26-paddington-closed]
+related: [whats-open-boxing-day-2026-uk-bank-holiday-monday-december-28, uk-supermarket-christmas-opening-hours-2026, whats-open-christmas-day-2026-uk]
 downloads:
   - group: "UK Christmas Eve 2026 Shop Closing Times Checklist printables"
     title: "UK Christmas Eve 2026 Shop Closing Times Checklist"

@@ -60,7 +60,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/when-is/new-years-day/"
     label: "When is New Year's Day?"
-related: [london-new-years-eve-fireworks-2026-tickets-times-closures, rose-parade-2027-date-start-time-by-time-zone-route-floatfest, whats-open-new-years-eve-new-years-day-2027]
+related: [london-new-years-eve-fireworks-2026-tickets-times-closures, rose-parade-2027-date-start-time-by-time-zone-route-floatfest, whats-open-new-years-day-2027-uk]
 downloads:
   - group: "London New Year's Day Parade 2027 Watch Guide printables"
     title: "London New Year's Day Parade 2027 Watch Guide"
