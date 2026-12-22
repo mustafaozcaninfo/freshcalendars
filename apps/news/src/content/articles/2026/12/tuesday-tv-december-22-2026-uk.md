@@ -120,21 +120,21 @@ BBC Two starts Operation Mincemeat, in which, in the BBC's words, "a mocked idea
 
 Each row is a time when at least one programme starts. A dash means that channel starts nothing then; an earlier show may still be running. News bulletins are left out.
 
-| UK time | BBC One | BBC Two | Channel 4 |
-|---|---|---|---|
-| 5pm | - | - | Kirstie's Handmade Christmas (repeat) |
-| 6pm | - | - | A Place in the Sun (repeat) |
-| 6:10pm | - | Flog It! | - |
-| 6:30pm | Celebrity Escape to the Country | - | - |
-| 7pm | - | House of Games | Jimmy Doherty's Big Bear Christmas (new) |
-| 7:30pm | EastEnders | Celebrity Mastermind | - |
-| 8pm | The Secret Diary of Adrian Mole Aged 13 3/4 | Only Connect | Prue and Sandi's South African Adventure (new) |
-| 8:30pm | The Secret Diary of Adrian Mole Aged 13 3/4 | University Challenge | - |
-| 9pm | The Cleaner | Operation Mincemeat | Austrian Train at Christmas (new) |
-| 10pm | - | - | Gogglebox Festive Special (repeat) |
-| 10:45pm | Raye's This Symphony May Contain Hope | - | - |
-| 11pm | - | The Godfather Part II | - |
-| 11:35pm | - | - | Finding Father Christmas (repeat) |
+| UK time | ET | BBC One | BBC Two | Channel 4 |
+|---|---|---|---|---|
+| 5pm | 12 p.m. | - | - | Kirstie's Handmade Christmas (repeat) |
+| 6pm | 1 p.m. | - | - | A Place in the Sun (repeat) |
+| 6:10pm | 1:10 p.m. | - | Flog It! | - |
+| 6:30pm | 1:30 p.m. | Celebrity Escape to the Country | - | - |
+| 7pm | 2 p.m. | - | House of Games | Jimmy Doherty's Big Bear Christmas (new) |
+| 7:30pm | 2:30 p.m. | EastEnders | Celebrity Mastermind | - |
+| 8pm | 3 p.m. | The Secret Diary of Adrian Mole Aged 13 3/4 | Only Connect | Prue and Sandi's South African Adventure (new) |
+| 8:30pm | 3:30 p.m. | The Secret Diary of Adrian Mole Aged 13 3/4 | University Challenge | - |
+| 9pm | 4 p.m. | The Cleaner | Operation Mincemeat | Austrian Train at Christmas (new) |
+| 10pm | 5 p.m. | - | - | Gogglebox Festive Special (repeat) |
+| 10:45pm | 5:45 p.m. | Raye's This Symphony May Contain Hope | - | - |
+| 11pm | 6 p.m. | - | The Godfather Part II | - |
+| 11:35pm | 6:35 p.m. | - | - | Finding Father Christmas (repeat) |
 
 BBC One's news is at 6pm and 10pm, with BBC London at 6:20pm and 10:35pm. The regional slot differs outside London.
 

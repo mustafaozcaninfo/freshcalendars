@@ -120,20 +120,20 @@ draft: false
 
 "Not listed" means no programme starts on that channel at that time; earlier shows may still be running. News bulletins are left out.
 
-| UK time | BBC One | BBC Two | Channel 4 |
-|---|---|---|---|
-| 5.15pm | Pointless Celebrities | Not listed | Not listed |
-| 5.30pm | Not listed | Not listed | The Martian |
-| 6.30pm | Celebrity Escape to the Country | Not listed | Not listed |
-| 7pm | The Secret Diary of Adrian Mole Aged 13 3/4 | House of Games | Not listed |
-| 7.30pm | EastEnders | Celebrity Mastermind | Not listed |
-| 8pm | The Secret Genius of The Traitors | Only Connect | A Haunting in Venice |
-| 8.30pm | Not listed | University Challenge | Not listed |
-| 9pm | Have I Got an End-of-Year Quiz for You | The Double Life of Charles Dickens | Not listed |
-| 10pm | Not listed | Maria | Not listed |
-| 10.05pm | Not listed | Not listed | The Green Mile |
-| 10.30pm | Match of the Day | Not listed | Not listed |
-| 11.55pm | Not listed | Respect | Not listed |
+| UK time | ET | BBC One | BBC Two | Channel 4 |
+|---|---|---|---|---|
+| 5.15pm | 12:15 p.m. | Pointless Celebrities | Not listed | Not listed |
+| 5.30pm | 12:30 p.m. | Not listed | Not listed | The Martian |
+| 6.30pm | 1:30 p.m. | Celebrity Escape to the Country | Not listed | Not listed |
+| 7pm | 2 p.m. | The Secret Diary of Adrian Mole Aged 13 3/4 | House of Games | Not listed |
+| 7.30pm | 2:30 p.m. | EastEnders | Celebrity Mastermind | Not listed |
+| 8pm | 3 p.m. | The Secret Genius of The Traitors | Only Connect | A Haunting in Venice |
+| 8.30pm | 3:30 p.m. | Not listed | University Challenge | Not listed |
+| 9pm | 4 p.m. | Have I Got an End-of-Year Quiz for You | The Double Life of Charles Dickens | Not listed |
+| 10pm | 5 p.m. | Not listed | Maria | Not listed |
+| 10.05pm | 5:05 p.m. | Not listed | Not listed | The Green Mile |
+| 10.30pm | 5:30 p.m. | Match of the Day | Not listed | Not listed |
+| 11.55pm | 6:55 p.m. | Not listed | Respect | Not listed |
 
 All three channels start something at 8pm. A Haunting in Venice runs to 10.05pm, so watching it live means missing both 9pm starts.
 
