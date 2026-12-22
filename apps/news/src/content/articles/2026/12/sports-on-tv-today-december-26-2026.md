@@ -110,7 +110,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [christmas-day-2026-games-nba-nfl-schedule-times-tv, college-football-bowl-schedule-2026-27-dates-times-tv-cfp, nfl-week-16-schedule-2026-printable-pick-em-sheet-game-times]
+related: [nhl-games-today-december-26-2026, college-football-bowl-schedule-2026-27-dates-times-tv-cfp, nfl-week-16-schedule-2026-printable-pick-em-sheet-game-times]
 draft: false
 downloads:
   - group: "Sports on TV Saturday printables"

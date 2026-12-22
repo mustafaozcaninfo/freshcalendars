@@ -161,7 +161,7 @@ Central Time (CT) is one hour behind ET, Mountain Time (MT) two hours and Pacifi
 
 Two more games belong to the day. NFL.com's four designated matchups are Commanders at Jaguars, Chiefs at Chargers, Broncos at Patriots and Rams at Buccaneers: two play Saturday, Jan. 2, at 4:30 p.m. ET on NBC and Peacock and 8 p.m. ET on Peacock, and the other two play Sunday. Which pair lands on Sunday, and at what time, is not yet announced. NFL.com says "Specific dates and start times for the designated Week 17 matchups will be determined and announced at a later date." The whole week is in [NFL Week 17 schedule and pick'em sheet](/news/nfl-week-17-schedule-2026-printable-pick-em-sheet-game-times/).
 
-The Monday game, Texans at Packers, is at 8:15 p.m. ET on ESPN on Jan. 4.
+The Monday game, Texans at Packers, is at 8:15 p.m. ET on ESPN on Jan. 4, the same day as the World Juniors semifinals in [sports on TV for Jan. 4](/news/sports-on-tv-today-january-4-2027/).
 
 ## Eagles at 49ers: can Sunday Night Football still be flexed?
 
