@@ -54,7 +54,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [bank-holiday-monday-tv-december-28-2026-uk, premier-league-fixtures-december-29-january-3-2027-kickoff-times-tv, new-years-eve-tv-2026-uk-hootenanny-bbc-london-fireworks-times]
+related: [bank-holiday-monday-tv-december-28-2026-uk, tuesday-tv-january-5-2027-uk, new-years-eve-tv-2026-uk-hootenanny-bbc-london-fireworks-times]
 assets:
   overlay: true
   kicker: "TV guide, Tue., Dec. 29, 2026"
