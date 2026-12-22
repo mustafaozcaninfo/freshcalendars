@@ -55,7 +55,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
-related: [christmas-eve-tv-2026-uk-bbc-one-channel-4-times, kings-christmas-message-2026-time-uk-us-canada-australia, new-years-eve-tv-2026-uk-hootenanny-bbc-london-fireworks-times]
+related: [christmas-eve-tv-2026-uk-bbc-one-channel-4-times, kings-christmas-message-2026-time-uk-us-canada-australia, wednesday-tv-december-23-2026-uk]
 assets:
   overlay: true
   kicker: "Christmas Day TV, Fri., Dec. 25, 2026"

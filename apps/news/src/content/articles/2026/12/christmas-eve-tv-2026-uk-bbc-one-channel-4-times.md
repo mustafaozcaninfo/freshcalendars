@@ -55,7 +55,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
-related: [christmas-day-tv-2026-uk-bbc-one-channel-4-times, nine-lessons-and-carols-2026-kings-college-time-ballot, new-years-eve-tv-2026-uk-hootenanny-bbc-london-fireworks-times]
+related: [christmas-day-tv-2026-uk-bbc-one-channel-4-times, nine-lessons-and-carols-2026-kings-college-time-ballot, wednesday-tv-december-23-2026-uk]
 assets:
   overlay: true
   kicker: "Christmas Eve TV, Thu., Dec. 24, 2026"
