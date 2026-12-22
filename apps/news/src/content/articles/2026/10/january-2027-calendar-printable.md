@@ -3,7 +3,7 @@ title: "January 2027 Calendar Printable: 12 Free Templates, PDF"
 description: "January 2027 starts on Friday, Jan. 1 and has 31 days. Get 12 free printable calendar templates in PDF, with holidays, week numbers and moon phases."
 type: explainer
 publishedAt: "2026-10-26T04:50:00-04:00"
-updatedAt: "2026-11-23T15:48:38-05:00"
+updatedAt: "2026-12-22T13:30:00-05:00"
 authors: [jessica-hartwell]
 category: calendar-guides
 keywords: ["january 2027 calendar", "january 2027 calendar printable", "january 2027 calendar with holidays", "printable january 2027 calendar pdf", "blank january 2027 calendar"]
@@ -53,8 +53,11 @@ sources:
   - title: "Dates and deadlines for 2027 health insurance"
     url: "https://www.healthcare.gov/quick-guide/dates-and-deadlines/"
     publisher: "HealthCare.gov (Centers for Medicare & Medicaid Services)"
+  - title: "Trump Administration Extends Obamacare Enrollment After Complaints About New ID Requirements"
+    url: "https://kffhealthnews.org/insurance/obamacare-aca-marketplace-deadlines-extended-open-enrollment-new-identity-rules/"
+    publisher: "KFF Health News"
   - title: "Meteor Shower Calendar"
-    url: "https://www.amsmeteors.org/meteor-showers/meteor-shower-calendar/"
+    url: "https://www.amsmeteors.org/calendar/"
     publisher: "American Meteor Society"
   - title: "2026-27 National Football League important dates"
     url: "https://www.nfl.com/news/2026-27-national-football-league-important-dates"
@@ -164,9 +167,9 @@ downloads:
     pages: 1
   - group: "January 2027 calendar templates"
     title: "January 2027 Calendar With Key Dates and Deadlines"
-    description: "January 2027 calendar with Social Security paydays, the Jan. 15 health plan and estimated tax deadlines and both federal holidays numbered."
+    description: "January 2027 calendar with Social Security paydays, the Jan. 15 estimated tax and Jan. 31 HealthCare.gov deadlines and both federal holidays numbered."
     preview: ../../../../assets/news/january-2027-calendar/january-2027-calendar-key-dates-deadlines.png
-    alt: "January 2027 calendar with key dates: Social Security paydays, Jan. 15 deadlines and federal holidays numbered"
+    alt: "January 2027 calendar with key dates: Social Security paydays, Jan. 15 and Jan. 31 deadlines and federal holidays numbered"
     pdf: "/news/downloads/january-2027-calendar/january-2027-calendar-key-dates-deadlines.pdf"
     png: "/news/downloads/january-2027-calendar/january-2027-calendar-key-dates-deadlines.png"
     pages: 1
@@ -211,16 +214,15 @@ Two rows below are federal holidays. The rest are dates that go on a January cal
 | Fri., Jan. 1 | New Year's Day, federal holiday; Harvard Regular Decision deadline | OPM; Harvard admissions page |
 | Sat., Jan. 2, 9:33 p.m. EST | Earth at perihelion, its closest point to the Sun for the year | U.S. Naval Observatory |
 | Sun., Jan. 3, about 10:30 p.m. EST | Quadrantid meteor shower peak night begins (Jan. 3-4) | American Meteor Society |
-| Sun., Jan. 3 | 32nd Critics Choice Awards on USA Network, 7 to 10 p.m. Eastern Time (ET) | Critics Choice Association |
+| Sun., Jan. 3 | 32nd Critics Choice Awards on E! and USA Network, 7 to 10 p.m. Eastern Time (ET) | Critics Choice Association |
 | Tue., Jan. 5 | Stanford, Penn and Brown Regular Decision deadlines | Each college's admissions page |
 | Wed., Jan. 6 | Three Kings Day | Fresh Calendars |
 | Thu., Jan. 7 | Orthodox Christmas | Fresh Calendars' calendar arithmetic |
 | Thu., Jan. 7, 3:24 p.m. EST | New moon | U.S. Naval Observatory |
 | Sat., Jan. 9 to Sun., Jan. 10 | National Football League (NFL) Week 18, the end of the regular season | NFL |
-| Sun., Jan. 10 | 84th Golden Globes on CBS | Golden Globes |
+| Sun., Jan. 10 | 84th Golden Globes on CBS, 8 p.m. ET | Golden Globes |
 | Wed., Jan. 13 | Social Security payment, birthdays on the 1st to 10th | Social Security Administration |
 | Fri., Jan. 15 | Fourth-quarter 2026 estimated tax payment due | Internal Revenue Service (IRS) |
-| Fri., Jan. 15 | Last day of HealthCare.gov open enrollment for 2027 plans | HealthCare.gov |
 | Fri., Jan. 15, 3:34 p.m. EST | First quarter Moon | U.S. Naval Observatory |
 | Sat., Jan. 16 to Mon., Jan. 18 | NFL Wild Card Weekend | NFL |
 | Mon., Jan. 18 | Martin Luther King Jr. Day, federal holiday | OPM |
@@ -232,8 +234,9 @@ Two rows below are federal holidays. The rest are dates that go on a January cal
 | Wed., Jan. 27 | Social Security payment, birthdays on the 21st to 31st | Social Security Administration |
 | Fri., Jan. 29, 5:55 a.m. EST | Last quarter Moon | U.S. Naval Observatory |
 | Sun., Jan. 31 | NFL American Football Conference (AFC) and National Football Conference (NFC) Championship Games | NFL |
+| Sun., Jan. 31 | Last day of HealthCare.gov open enrollment for 2027 plans | HealthCare.gov |
 
-The perihelion date depends on the time zone. The Naval Observatory lists it at 02:33 Universal Time (UT) on Jan. 3, which is still the evening of Jan. 2 in the United States. States that run their own health insurance marketplace can set a later deadline than Jan. 15. The IRS has not yet announced when the 2027 filing season opens.
+The perihelion date depends on the time zone. The Naval Observatory lists it at 02:33 Universal Time (UT) on Jan. 3, which is still the evening of Jan. 2 in the United States. The Jan. 31 enrollment date is for states that use HealthCare.gov. The IRS has not yet announced when the 2027 filing season opens.
 
 New Year's Day does not move this time. Jan. 1, 2027 is a Friday, so nobody gets an extra observed day, and the three-day weekend runs Jan. 1 to 3. Some 2027 calendars online still show Saturday, Jan. 2 as "New Year's Day observed"; OPM lists no such day. The full list of 2027 days off is in our [federal holidays 2027](/news/federal-holidays-2027-observed-dates-list/) story, and stock market closures are in [stock market holidays 2027](/news/stock-market-holidays-2027-nyse-closed-dates/).
 
@@ -335,9 +338,9 @@ Fourteen habit rows across 31 day columns, each headed with its weekday letter s
 
 ### 11. January 2027 Calendar With Key Dates and Deadlines
 
-This is the sheet built from the dates in this story: the early January Supplemental Security Income (SSI) payment, the three Social Security paydays, the Jan. 15 deadlines and the W-2 date that moves to Feb. 1.
+This is the sheet built from the dates in this story: the early January Supplemental Security Income (SSI) payment, the three Social Security paydays, the Jan. 15 estimated tax payment, the Jan. 31 HealthCare.gov deadline and the W-2 date that moves to Feb. 1.
 
-<a class="tpl" href="/news/downloads/january-2027-calendar/january-2027-calendar-key-dates-deadlines.pdf"><img title="Download January 2027 Calendar With Key Dates and Deadlines (PDF)" src="/news/downloads/january-2027-calendar/january-2027-calendar-key-dates-deadlines.webp" alt="January 2027 calendar with key dates: Social Security paydays, Jan. 15 deadlines and federal holidays numbered" width="1100" height="1424" loading="lazy" decoding="async"></a>
+<a class="tpl" href="/news/downloads/january-2027-calendar/january-2027-calendar-key-dates-deadlines.pdf"><img title="Download January 2027 Calendar With Key Dates and Deadlines (PDF)" src="/news/downloads/january-2027-calendar/january-2027-calendar-key-dates-deadlines.webp" alt="January 2027 calendar with key dates: Social Security paydays, Jan. 15 and Jan. 31 deadlines and federal holidays numbered" width="1100" height="1424" loading="lazy" decoding="async"></a>
 
 [Download the January 2027 Calendar With Key Dates and Deadlines PDF](/news/downloads/january-2027-calendar/january-2027-calendar-key-dates-deadlines.pdf), [PNG image](/news/downloads/january-2027-calendar/january-2027-calendar-key-dates-deadlines.png). Key dates, US Letter, one page.
 

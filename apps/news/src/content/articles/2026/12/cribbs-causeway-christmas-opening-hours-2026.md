@@ -3,7 +3,7 @@ title: "Cribbs Causeway Christmas Opening Hours 2026: Closed Dec. 25"
 description: "The Mall at Cribbs Causeway is closed Dec. 25, 2026 and open 10am to 6pm on Boxing Day. Day-by-day hours for Dec. 14 to Jan. 2 and a free printable."
 type: news
 publishedAt: "2026-12-08T18:51:00-05:00"
-updatedAt: "2026-12-08T18:51:00-05:00"
+updatedAt: "2026-12-22T13:25:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["cribbs causeway christmas opening hours 2026", "cribbs boxing day opening hours", "is cribbs causeway open new year's day", "cribbs christmas eve opening times"]
@@ -85,15 +85,15 @@ sources:
   - title: "The Mall at Cribbs Causeway Opening Hours"
     url: "https://mallcribbs.com/stores/opening-hours"
     publisher: "The Mall at Cribbs Causeway"
-    date: "2026-12-08"
+    date: "2026-12-22"
   - title: "The Mall at Cribbs Causeway"
     url: "https://www.mallcribbs.com/"
     publisher: "The Mall at Cribbs Causeway"
-    date: "2026-12-08"
-  - title: "Marks & Spencer, Cribbs Causeway store page"
-    url: "https://www.mallcribbs.com/stores/marks-spencer"
-    publisher: "The Mall at Cribbs Causeway"
-    date: "2026-12-08"
+    date: "2026-12-22"
+  - title: "Marks & Spencer Cribbs Causeway store"
+    url: "https://www.marksandspencer.com/stores/cribbs-causeway-6473"
+    publisher: "Marks & Spencer"
+    date: "2026-12-22"
   - title: "Bank holidays"
     url: "https://www.gov.uk/bank-holidays"
     publisher: "GOV.UK"
@@ -160,20 +160,23 @@ Monday, Dec. 28 is the Boxing Day substitute bank holiday on the GOV.UK list. Th
 
 ## Marks & Spencer at Cribbs Causeway against the mall
 
-Individual stores can keep their own hours, and the mall says some differ. The Marks & Spencer (M&S) page on the mall's site lists store hours that do not match the mall's on several days.
+Individual stores can keep their own hours, and the mall says some differ. The Marks & Spencer (M&S) store page for Cribbs Causeway, read on Dec. 22, 2026, lists hours that do not match the mall's on several days.
 
 | Date | Mall | M&S at Cribbs |
 |---|---|---|
+| Tue., Dec. 22 and Wed., Dec. 23 | 9am to 9pm | 6am to 10pm |
 | Thu., Dec. 24 | 9am to 5pm | 6am to 6pm |
 | Fri., Dec. 25 | Closed | Closed |
 | Sat., Dec. 26 | 10am to 6pm | Closed |
 | Sun., Dec. 27 | 11am to 5pm | 11am to 5pm |
 | Mon., Dec. 28 to Wed., Dec. 30 | 9:30am to 8pm | 8:30am to 8pm |
-| Thu., Dec. 31 | 9am to 5pm | 8:30am to 8pm |
+| Thu., Dec. 31 | 9am to 5pm | 8:30am to 6pm |
 | Fri., Jan. 1, 2027 | Closed | Closed |
 | Sat., Jan. 2 | Standard hours | 8am to 8pm |
+| Sun., Jan. 3 | Standard hours | 11am to 5pm |
+| Mon., Jan. 4 | Standard hours | 8:30am to 8pm |
 
-M&S is closed on Boxing Day while the mall is open, and on Christmas Eve the store runs an hour past the mall's 5pm close. Both pages are the mall's own listings, so check the store before a trip.
+M&S is closed on Boxing Day while the mall is open, and on Christmas Eve the store runs an hour past the mall's 5pm close. On New Year's Eve, M&S closes at 6pm, also an hour after the mall.
 
 ## New Year's Eve and New Year's Day at Cribbs Causeway
 
