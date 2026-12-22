@@ -3,7 +3,7 @@ title: "Spengler Cup 2026 Schedule: Dec. 26-31 Times in ET, No Team Canada"
 description: "The 98th Spengler Cup runs Dec. 26-31, 2026 in Davos: games at 9:10 a.m. and 2:15 p.m. ET, final 6:10 a.m. ET Dec. 31. All 11 games, with PT times."
 type: news
 publishedAt: "2026-12-13T06:10:00-05:00"
-updatedAt: "2026-12-21T13:40:00-05:00"
+updatedAt: "2026-12-22T17:25:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["spengler cup 2026", "spengler cup 2026 schedule", "spengler cup 2026 teams", "spengler cup time et"]
@@ -67,6 +67,14 @@ sources:
   - title: "Spengler Cup tickets"
     url: "https://www.spenglercup.ch/en/tickets"
     publisher: "Spengler Cup Davos"
+  - title: "U.S. Collegiate Selects Announce 2026 Coaching Staff"
+    url: "https://www.collegehockeyinc.com/2026/07/u-s-collegiate-selects-announce-2026-coaching-staff/"
+    publisher: "College Hockey Inc."
+    date: "2026-07-29"
+  - title: "Spengler Cup – 2026 U.S. Collegiate Selects Roster"
+    url: "https://www.collegehockeyinc.com/spengler-cup-2026-u-s-collegiate-selects-roster/"
+    publisher: "College Hockey Inc."
+    date: "2026-12-14"
 downloads:
   - group: "Spengler Cup 2026 Schedule printables"
     title: "Spengler Cup 2026 Schedule, Dec. 26-31"
@@ -130,6 +138,12 @@ Six teams are named: the Schlittschuh-Club Langnau (SCL) Tigers, Adler Mannheim,
 | Cattini | U.S. Collegiate Selects, Frölunda HC, HC Davos | 8:15 p.m. Davos time (2:15 p.m. ET) |
 
 College Hockey Inc. wrote on June 4, 2026 that the evening games start at "8:15 p.m. local time (CET)", meaning Central European Time (CET), UTC+1.
+
+## U.S. Collegiate Selects 2026 coach and roster
+
+Mike Souza is back on the U.S. Collegiate Selects staff and is head coach this year, College Hockey Inc. announced on July 29, 2026. Scott Sandelin of Minnesota Duluth and Casey Jones of Cornell are the assistant coaches.
+
+The College Hockey Inc. roster page, last updated Dec. 14, 2026, has 25 active players, including three goalies, and lists four players as out with injury. The organization reported the same day that Augustana goalie Langevin was the final replacement added to the team.
 
 ## Is Team Canada playing in 2026?
 
