@@ -25,10 +25,10 @@ assets:
     data:
       pick: "My pick"
       events:
-        - { start: "2027-01-04T16:30-05:00", title: "World Juniors semifinal 1", detail: "Rogers Place, Edmonton", channel: "NHL Network (US); TSN, RDS (Canada)", airing: live, src: 4, quote: ["The semifinals are Jan. 4 at Rogers Place", "Semifinal 1, 4:30 p.m. ET"] }
+        - { start: "2027-01-04T16:30-05:00", title: "World Juniors semifinal 1", detail: "Rogers Place, Edmonton", channel: "NHL Network (U.S.); TSN, RDS (Canada)", airing: live, src: 4, quote: ["The semifinals are Jan. 4 at Rogers Place", "Semifinal 1, 4:30 p.m. ET"] }
         - { start: "2027-01-04T19:00-05:00", title: "NBA: Bulls at Pacers", channel: "Peacock, NBCSN", airing: live, src: 5, quote: ["Mon., Jan. 4", "Chicago Bulls at Indiana Pacers", "7 p.m."] }
         - { start: "2027-01-04T20:15-05:00", title: "NFL: Texans at Packers, Monday Night Football", detail: "Lambeau Field", channel: "ESPN", airing: live, src: 1, quote: "Jan 4 | Monday | 8:15 PM | ESPN | Texans at Packers | Lambeau Field (Green Bay)" }
-        - { start: "2027-01-04T20:30-05:00", title: "World Juniors semifinal 2", detail: "Rogers Place, Edmonton", channel: "NHL Network (US); TSN, RDS (Canada)", airing: live, src: 4, quote: ["The semifinals are Jan. 4 at Rogers Place", "Semifinal 2, 8:30 p.m. ET"] }
+        - { start: "2027-01-04T20:30-05:00", title: "World Juniors semifinal 2", detail: "Rogers Place, Edmonton", channel: "NHL Network (U.S.); TSN, RDS (Canada)", airing: live, src: 4, quote: ["The semifinals are Jan. 4 at Rogers Place", "Semifinal 2, 8:30 p.m. ET"] }
 hero:
   src: ../../../../assets/news/sports-on-tv-today-january-4-2027/sports-on-tv-today-january-4-2027.webp
   alt: "The ice rink and stands inside Rogers Place in Edmonton, where World Juniors semifinals are on TV today, Monday, Jan. 4, 2027"
