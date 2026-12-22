@@ -124,7 +124,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [college-football-bowl-schedule-2026-27-dates-times-tv-cfp, world-juniors-2027-schedule-canada-usa-game-times-printable, nfl-week-17-schedule-2026-printable-pick-em-sheet-game-times]
+related: [college-football-bowl-schedule-2026-27-dates-times-tv-cfp, world-juniors-2027-schedule-canada-usa-game-times-printable, nhl-games-today-january-2-2027]
 draft: false
 downloads:
   - group: "Sports on TV Saturday printables"
