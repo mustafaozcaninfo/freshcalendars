@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T09:13:53.917Z",
+ "generatedAt": "2026-12-22T16:43:22.317Z",
  "site": "sc-domain:freshcalendars.com",
  "windows": [
   {
@@ -135,7 +135,7 @@
  "gate": [
   {
    "rule": "At least 60% of /news/ URLs published 7 to 21 days ago are indexed",
-   "value": "91% (58 of 64 sampled)",
+   "value": "83% (52 of 63 sampled)",
    "pass": true
   },
   {
@@ -2479,50 +2479,80 @@
   ]
  },
  "indexed": {
-  "checked": 64,
+  "checked": 63,
   "sampled": 90,
-  "indexed": 58,
+  "indexed": 52,
   "notIndexed": [
    {
-    "url": "https://freshcalendars.com/news/waffle-answer-hints-today-december-1-2026-1775/",
+    "url": "https://freshcalendars.com/news/nyt-crossword-answers-december-3-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
-    "age": 21
+    "age": 20
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-strands-hints-answers-december-7-2026-1009/",
+    "url": "https://freshcalendars.com/news/waffle-answer-hints-today-december-3-2026-1777/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 19
+   },
+   {
+    "url": "https://freshcalendars.com/news/nyt-crossword-answers-december-4-2026/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 19
+   },
+   {
+    "url": "https://freshcalendars.com/news/wordle-hint-answer-today-december-5-2026-1995/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 18
+   },
+   {
+    "url": "https://freshcalendars.com/news/nyt-spelling-bee-hints-answers-december-6-2026/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 17
+   },
+   {
+    "url": "https://freshcalendars.com/news/nyt-connections-hints-answers-december-7-2026-1275/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 16
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-pips-hints-answers-december-8-2026/",
+    "url": "https://freshcalendars.com/news/nyt-midi-crossword-answers-december-7-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
-    "age": 15
+    "age": 16
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-connections-hints-answers-december-9-2026-1277/",
-    "status": "not indexed",
-    "state": "Excluded by ‘noindex’ tag",
-    "age": 14
-   },
-   {
-    "url": "https://freshcalendars.com/news/nyt-connections-sports-edition-hints-answers-december-8-2026-806/",
-    "status": "not indexed",
-    "state": "Excluded by ‘noindex’ tag",
-    "age": 14
-   },
-   {
-    "url": "https://freshcalendars.com/news/waffle-answer-hints-today-december-9-2026-1783/",
+    "url": "https://freshcalendars.com/news/blossom-word-game-answers-december-9-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 13
+   },
+   {
+    "url": "https://freshcalendars.com/news/nyt-midi-crossword-answers-december-10-2026/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 13
+   },
+   {
+    "url": "https://freshcalendars.com/news/wordle-hint-answer-today-december-12-2026-2002/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 11
+   },
+   {
+    "url": "https://freshcalendars.com/news/nyt-connections-hints-answers-december-13-2026-1281/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 10
    }
   ],
   "states": {
-   "Submitted and indexed": 84,
-   "Excluded by ‘noindex’ tag": 6
+   "Submitted and indexed": 79,
+   "Excluded by ‘noindex’ tag": 11
   },
   "unknown": 0
  },
@@ -2532,7 +2562,7 @@
    "errors": 0,
    "warnings": 0,
    "lastDownloaded": "2026-12-22T07:26:49.493Z",
-   "submitted": 9588
+   "submitted": 9590
   },
   {
    "path": "https://freshcalendars.com/sitemap.xml",
@@ -2545,15 +2575,15 @@
    "path": "https://freshcalendars.com/news/news-sitemap.xml",
    "errors": 0,
    "warnings": 0,
-   "lastDownloaded": "2026-12-21T13:07:42.304Z",
-   "submitted": 108
+   "lastDownloaded": "2026-12-22T13:35:17.923Z",
+   "submitted": 100
   },
   {
    "path": "https://freshcalendars.com/news/sitemap.xml",
    "errors": 0,
    "warnings": 0,
-   "lastDownloaded": "2026-12-21T16:14:39.562Z",
-   "submitted": 2103
+   "lastDownloaded": "2026-12-22T15:31:30.789Z",
+   "submitted": 2095
   }
  ],
  "experiments": [

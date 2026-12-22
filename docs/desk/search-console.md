@@ -1,10 +1,10 @@
 # Search Console (generated, do not edit)
 
-Read 2026-12-22T09:13 UTC for sc-domain:freshcalendars.com. Windows end 3 days before the read (Search Console data is late). Source: `scripts/news-gsc.mjs`, daily. Web, image and Discover results are separate: each section says which.
+Read 2026-12-22T16:43 UTC for sc-domain:freshcalendars.com. Windows end 3 days before the read (Search Console data is late). Source: `scripts/news-gsc.mjs`, daily. Web, image and Discover results are separate: each section says which.
 
 ## Gate for the phase decision (docs/DESK.md)
 
-- PASS: At least 60% of /news/ URLs published 7 to 21 days ago are indexed — 91% (58 of 64 sampled)
+- PASS: At least 60% of /news/ URLs published 7 to 21 days ago are indexed — 83% (52 of 63 sampled)
 - PASS: /news/ clicks and impressions did not fall two weeks in a row — no
 - CHECK: No manual action and no security issue — not in the API: check Search Console > Security & Manual Actions
 
@@ -291,21 +291,26 @@ Ranking in web results but absent from image results (hero alt text, caption, fi
 
 ## Indexing
 
-Sample of 90 stories published 2 to 21 days ago (the gate counts the 64 that are 7 to 21 days old): 84 Submitted and indexed, 6 Excluded by ‘noindex’ tag.
+Sample of 90 stories published 2 to 21 days ago (the gate counts the 63 that are 7 to 21 days old): 79 Submitted and indexed, 11 Excluded by ‘noindex’ tag.
 
-- not indexed: /news/waffle-answer-hints-today-december-1-2026-1775/ (Excluded by ‘noindex’ tag), 21 days old
-- not indexed: /news/nyt-strands-hints-answers-december-7-2026-1009/ (Excluded by ‘noindex’ tag), 16 days old
-- not indexed: /news/nyt-pips-hints-answers-december-8-2026/ (Excluded by ‘noindex’ tag), 15 days old
-- not indexed: /news/nyt-connections-hints-answers-december-9-2026-1277/ (Excluded by ‘noindex’ tag), 14 days old
-- not indexed: /news/nyt-connections-sports-edition-hints-answers-december-8-2026-806/ (Excluded by ‘noindex’ tag), 14 days old
-- not indexed: /news/waffle-answer-hints-today-december-9-2026-1783/ (Excluded by ‘noindex’ tag), 13 days old
+- not indexed: /news/nyt-crossword-answers-december-3-2026/ (Excluded by ‘noindex’ tag), 20 days old
+- not indexed: /news/waffle-answer-hints-today-december-3-2026-1777/ (Excluded by ‘noindex’ tag), 19 days old
+- not indexed: /news/nyt-crossword-answers-december-4-2026/ (Excluded by ‘noindex’ tag), 19 days old
+- not indexed: /news/wordle-hint-answer-today-december-5-2026-1995/ (Excluded by ‘noindex’ tag), 18 days old
+- not indexed: /news/nyt-spelling-bee-hints-answers-december-6-2026/ (Excluded by ‘noindex’ tag), 17 days old
+- not indexed: /news/nyt-connections-hints-answers-december-7-2026-1275/ (Excluded by ‘noindex’ tag), 16 days old
+- not indexed: /news/nyt-midi-crossword-answers-december-7-2026/ (Excluded by ‘noindex’ tag), 16 days old
+- not indexed: /news/blossom-word-game-answers-december-9-2026/ (Excluded by ‘noindex’ tag), 13 days old
+- not indexed: /news/nyt-midi-crossword-answers-december-10-2026/ (Excluded by ‘noindex’ tag), 13 days old
+- not indexed: /news/wordle-hint-answer-today-december-12-2026-2002/ (Excluded by ‘noindex’ tag), 11 days old
+- not indexed: /news/nyt-connections-hints-answers-december-13-2026-1281/ (Excluded by ‘noindex’ tag), 10 days old
 
 ## Sitemaps
 
-- /sitemap.xml: 0 errors, 0 warnings, 9,588 URLs submitted, last read 2026-12-22
+- /sitemap.xml: 0 errors, 0 warnings, 9,590 URLs submitted, last read 2026-12-22
 - /sitemap.xml: 0 errors, 0 warnings, 201 URLs submitted, last read 2026-12-19
-- /news/news-sitemap.xml: 0 errors, 0 warnings, 108 URLs submitted, last read 2026-12-21
-- /news/sitemap.xml: 0 errors, 0 warnings, 2,103 URLs submitted, last read 2026-12-21
+- /news/news-sitemap.xml: 0 errors, 0 warnings, 100 URLs submitted, last read 2026-12-22
+- /news/sitemap.xml: 0 errors, 0 warnings, 2,095 URLs submitted, last read 2026-12-22
 
 ## Experiments (title and snippet changes of the search desk, 14 days before against 14 days after)
 
