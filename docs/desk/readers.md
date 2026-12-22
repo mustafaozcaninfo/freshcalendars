@@ -1,6 +1,6 @@
 # Reader signals (generated, do not edit)
 
-Built 2026-12-21T18:58 UTC by `scripts/news-readers.mjs` from the first-party beacon (last 7 days, `traffic.md`) and Microsoft Clarity (last 24 hours, `clarity.md`). What each desk does with it: `docs/DESK.md`, "Reader data". Puzzle pages are left out of the desk lists (the puzzle desk owns them).
+Built 2026-12-22T09:15 UTC by `scripts/news-readers.mjs` from the first-party beacon (last 7 days, `traffic.md`) and Microsoft Clarity (last 24 hours, `clarity.md`). What each desk does with it: `docs/DESK.md`, "Reader data". Puzzle pages are left out of the desk lists (the puzzle desk owns them).
 
 ## Readers leave fast (search desk: UX briefs)
 
@@ -8,34 +8,34 @@ Story pages with 30+ beacon views whose readers stay under 60% of the site's ave
 
 | Story | Views | Avg. seconds (site) | Avg. scroll | Why |
 |---|---:|---:|---:|---|
-| mands-christmas-opening-hours-2026-boxing-day | 660 | 36 (65) | 14% | leave fast, low scroll |
-| week-numbers-2027-calendar-printable | 140 | 34 (65) | 39% | leave fast |
-| naia-football-championship-2026-december-19-fort-worth | 107 | 77 (65) | 19% | low scroll |
-| state-offices-closed-christmas-eve-2026-by-state | 104 | 40 (65) | 18% | low scroll |
-| asda-christmas-opening-hours-2026-boxing-day | 78 | 32 (65) | 12% | leave fast, low scroll |
-| ncaa-division-ii-football-championship-2026-december-19-mckinney | 67 | 72 (65) | 15% | low scroll |
-| best-buy-december-2026-sales-last-minute-savings-december-18-24 | 46 | 38 (65) | 31% | leave fast |
-| costco-holiday-savings-event-2026-december-5-24 | 46 | 30 (65) | 29% | leave fast |
-| lunar-new-year-2027-year-of-the-goat | 46 | 24 (65) | 31% | leave fast |
-| seasons-2027-equinox-solstice-dates-times | 44 | 90 (65) | 11% | low scroll |
-| trans-siberian-orchestra-2026-tour-dates-show-times | 44 | 46 (65) | 20% | low scroll |
-| john-lewis-christmas-opening-hours-2026 | 41 | 33 (65) | 19% | leave fast, low scroll |
-| printables | 38 | 21 (65) | 18% | leave fast, low scroll |
-| costco-december-2026-savings-book-november-16-december-20 | 37 | 174 (65) | 18% | low scroll |
-| early-decision-release-dates-2026-stanford-mit-notre-dame | 37 | 69 (65) | 15% | low scroll |
-| college-spring-break-2027-dates-universities | 35 | 32 (65) | 15% | leave fast, low scroll |
-| cpi-report-november-10-2026-time-october-inflation-ppi-pce-dates | 32 | 3 (65) | 0% | leave fast, low scroll |
-| aldi-uk-christmas-opening-hours-2026-boxing-day | 32 | 50 (65) | 18% | low scroll |
-| how-often-does-the-calendar-repeat | 31 | 153 (65) | 18% | low scroll |
+| mands-christmas-opening-hours-2026-boxing-day | 708 | 39 (63) | 14% | low scroll |
+| week-numbers-2027-calendar-printable | 137 | 32 (63) | 38% | leave fast |
+| state-offices-closed-christmas-eve-2026-by-state | 117 | 42 (63) | 19% | low scroll |
+| naia-football-championship-2026-december-19-fort-worth | 105 | 74 (63) | 19% | low scroll |
+| asda-christmas-opening-hours-2026-boxing-day | 89 | 51 (63) | 13% | low scroll |
+| ncaa-division-ii-football-championship-2026-december-19-mckinney | 65 | 73 (63) | 15% | low scroll |
+| john-lewis-christmas-opening-hours-2026 | 44 | 38 (63) | 18% | low scroll |
+| costco-holiday-savings-event-2026-december-5-24 | 43 | 31 (63) | 28% | leave fast |
+| best-buy-december-2026-sales-last-minute-savings-december-18-24 | 43 | 31 (63) | 27% | leave fast |
+| seasons-2027-equinox-solstice-dates-times | 41 | 61 (63) | 11% | low scroll |
+| trans-siberian-orchestra-2026-tour-dates-show-times | 41 | 45 (63) | 20% | low scroll |
+| lunar-new-year-2027-year-of-the-goat | 40 | 25 (63) | 32% | leave fast |
+| costco-december-2026-savings-book-november-16-december-20 | 37 | 177 (63) | 20% | low scroll |
+| bob-evans-christmas-day-2026-open-hours | 37 | 83 (63) | 19% | low scroll |
+| printables | 35 | 23 (63) | 20% | leave fast, low scroll |
+| early-decision-release-dates-2026-stanford-mit-notre-dame | 34 | 71 (63) | 13% | low scroll |
+| college-spring-break-2027-dates-universities | 33 | 33 (63) | 16% | leave fast, low scroll |
+| white-rose-leeds-christmas-opening-hours-2026 | 33 | 33 (63) | 14% | leave fast, low scroll |
+| aldi-uk-christmas-opening-hours-2026-boxing-day | 33 | 43 (63) | 17% | low scroll |
+| cpi-report-november-10-2026-time-october-inflation-ppi-pce-dates | 32 | 3 (63) | 0% | leave fast, low scroll |
+| iceland-christmas-opening-hours-2026-boxing-day | 30 | 35 (63) | 16% | leave fast, low scroll |
+| january-2027-calendar-printable | 30 | 19 (63) | 19% | leave fast, low scroll |
 
 ## Clarity: what readers struggle with (search desk: UX briefs)
 
 Pages with 10+ sessions in 24 hours and dead clicks 15%+, rage clicks 5%+ or quick-backs 10%+. Watch the page's recordings in Clarity before writing the brief.
 
-| Story | Sessions | Problem |
-|---|---:|---|
-| winn-dixie-holiday-deli-meal-2026-39-99-through-december-29 | 12 | dead clicks 25% |
-| fresh-market-christmas-dinner-2026-order-by-december-21 | 12 | dead clicks 25%, quick-back 17% |
+- none today
 
 ## For the manager (code, layout or ads)
 
@@ -45,12 +45,12 @@ Script errors in 30%+ of sessions come from code or ad scripts, never from a sto
 
 Slow taps (Interaction to Next Paint over 200 ms, beacon, 7 days): fix the element or the script named, then compare the share the week after.
 
-- /news/asda-christmas-opening-hours-2026-boxing-day/: 13 of 38 views with a tap were slow (avg. 245 ms)
-- element (not recorded), script (none over 50 ms): 109 slow taps, avg. 473 ms, input delay 27 ms
-- element body, script (none over 50 ms): 19 slow taps, avg. 2,317 ms, input delay 29 ms
-- element div.grippy-host, script (none over 50 ms): 9 slow taps, avg. 446 ms, input delay 219 ms
-- element a, script (none over 50 ms): 8 slow taps, avg. 447 ms, input delay 15 ms
+- /news/asda-christmas-opening-hours-2026-boxing-day/: 14 of 45 views with a tap were slow (avg. 235 ms)
+- element (not recorded), script (none over 50 ms): 119 slow taps, avg. 464 ms, input delay 26 ms
+- element body, script (none over 50 ms): 23 slow taps, avg. 1,993 ms, input delay 37 ms
+- element div.grippy-host, script (none over 50 ms): 10 slow taps, avg. 426 ms, input delay 197 ms
 - element a, script pagead2.googlesyndication.com: 8 slow taps, avg. 355 ms, input delay 23 ms
+- element a, script (none over 50 ms): 7 slow taps, avg. 473 ms, input delay 16 ms
 
 ## Reading by category (research desk: weigh topics)
 
@@ -58,21 +58,21 @@ Beacon views of the last 7 days against the 7 before, per category, and views pe
 
 | Category | Views | Week before | Change | Stories read | Views per story | Avg. seconds |
 |---|---:|---:|---:|---:|---:|---:|
-| retail-dates | 1,835 | 989 | +86% | 177 | 10 | 62 |
-| uk-canada | 1,769 | 1,036 | +71% | 161 | 11 | 38 |
-| sports | 1,591 | 2,282 | -30% | 168 | 9 | 59 |
-| puzzles | 1,205 | 1,054 | +14% | 116 | 10 | 44 |
-| holidays | 975 | 1,192 | -18% | 94 | 10 | 64 |
-| entertainment | 606 | 550 | +10% | 53 | 11 | 57 |
-| sky-events | 529 | 224 | +136% | 13 | 41 | 70 |
-| calendar-guides | 471 | 497 | -5% | 46 | 10 | 45 |
-| money-benefits | 236 | 210 | +12% | 34 | 7 | 36 |
-| school-calendars | 222 | 227 | -2% | 50 | 4 | 36 |
-| planning | 115 | 147 | -22% | 20 | 6 | 25 |
-| elections | 63 | 84 | -25% | 13 | 5 | 69 |
-| gaming-tech | 57 | 51 | +12% | 18 | 3 | 12 |
-| (other) | 48 | 53 | -9% | 2 | 24 | 17 |
-| time-change | 20 | 15 | +33% | 4 | 5 | 8 |
+| retail-dates | 1,901 | 1,042 | +82% | 181 | 11 | 59 |
+| uk-canada | 1,858 | 1,040 | +79% | 157 | 12 | 40 |
+| sports | 1,553 | 2,246 | -31% | 178 | 9 | 57 |
+| puzzles | 1,196 | 1,072 | +12% | 116 | 10 | 44 |
+| holidays | 946 | 1,181 | -20% | 89 | 11 | 65 |
+| entertainment | 598 | 525 | +14% | 54 | 11 | 63 |
+| sky-events | 594 | 228 | +161% | 12 | 50 | 73 |
+| calendar-guides | 459 | 496 | -7% | 44 | 10 | 43 |
+| money-benefits | 232 | 205 | +13% | 31 | 7 | 33 |
+| school-calendars | 222 | 235 | -6% | 54 | 4 | 36 |
+| planning | 125 | 141 | -11% | 20 | 6 | 24 |
+| elections | 68 | 70 | -3% | 13 | 5 | 66 |
+| gaming-tech | 55 | 49 | +12% | 15 | 4 | 11 |
+| (other) | 44 | 51 | -14% | 4 | 11 | 19 |
+| time-change | 24 | 15 | +60% | 6 | 4 | 11 |
 
 ## Reader experiments
 

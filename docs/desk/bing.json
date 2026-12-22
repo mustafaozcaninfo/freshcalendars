@@ -1,13 +1,7 @@
 {
- "generatedAt": "2026-12-21T18:58:36.552Z",
+ "generatedAt": "2026-12-22T09:15:04.788Z",
  "site": "https://freshcalendars.com/",
  "daily": [
-  {
-   "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
-   "Clicks": 8,
-   "Date": "/Date(1755734400000)/",
-   "Impressions": 12169
-  },
   {
    "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
    "Clicks": 8,
@@ -2917,6 +2911,12 @@
    "Clicks": 468,
    "Date": "/Date(1797638400000)/",
    "Impressions": 23117
+  },
+  {
+   "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+   "Clicks": 539,
+   "Date": "/Date(1797724800000)/",
+   "Impressions": 26429
   }
  ],
  "queries": [
@@ -4017,19 +4017,19 @@
    "ctr": 0.046875
   },
   {
-   "key": "meijer thanksgiving hours 2026",
-   "clicks": 2,
-   "impressions": 63,
-   "posW": 189,
-   "position": 3,
-   "ctr": 0.031746031746031744
-  },
-  {
    "key": "connections november 26",
    "clicks": 2,
    "impressions": 63,
    "posW": 504,
    "position": 8,
+   "ctr": 0.031746031746031744
+  },
+  {
+   "key": "meijer thanksgiving hours 2026",
+   "clicks": 2,
+   "impressions": 63,
+   "posW": 189,
+   "position": 3,
    "ctr": 0.031746031746031744
   },
   {
@@ -4873,19 +4873,19 @@
    "ctr": 0.25
   },
   {
-   "key": "ghsa football playoffs 2026 schedule",
-   "clicks": 2,
-   "impressions": 12,
-   "posW": 72,
-   "position": 6,
-   "ctr": 0.16666666666666666
-  },
-  {
    "key": "john lewis opeing times over xmas",
    "clicks": 2,
    "impressions": 12,
    "posW": 36,
    "position": 3,
+   "ctr": 0.16666666666666666
+  },
+  {
+   "key": "ghsa football playoffs 2026 schedule",
+   "clicks": 2,
+   "impressions": 12,
+   "posW": 72,
+   "position": 6,
    "ctr": 0.16666666666666666
   },
   {
@@ -5097,7 +5097,7 @@
    "ctr": 0.6
   },
   {
-   "key": "thursday 24 december 2026 christmas eve",
+   "key": "10  december connection hints",
    "clicks": 2,
    "impressions": 5,
    "posW": 10,
@@ -5105,7 +5105,7 @@
    "ctr": 0.4
   },
   {
-   "key": "10  december connection hints",
+   "key": "thursday 24 december 2026 christmas eve",
    "clicks": 2,
    "impressions": 5,
    "posW": 10,
@@ -5137,19 +5137,19 @@
    "ctr": 0.5
   },
   {
-   "key": "2027 savings challenge jamaican money",
-   "clicks": 3,
-   "impressions": 4,
-   "posW": 24,
-   "position": 6,
-   "ctr": 0.75
-  },
-  {
    "key": "baha'i calendar 2027",
    "clicks": 3,
    "impressions": 4,
    "posW": 4,
    "position": 1,
+   "ctr": 0.75
+  },
+  {
+   "key": "2027 savings challenge jamaican money",
+   "clicks": 3,
+   "impressions": 4,
+   "posW": 24,
+   "position": 6,
    "ctr": 0.75
   },
   {
@@ -5177,30 +5177,6 @@
    "ctr": 0.6666666666666666
   },
   {
-   "key": "when are the sens games in germany 2026",
-   "clicks": 2,
-   "impressions": 3,
-   "posW": 9,
-   "position": 3,
-   "ctr": 0.6666666666666666
-  },
-  {
-   "key": "bentalls kingston christmas opening times",
-   "clicks": 2,
-   "impressions": 3,
-   "posW": 6,
-   "position": 2,
-   "ctr": 0.6666666666666666
-  },
-  {
-   "key": "what channel is the scottish cup final on",
-   "clicks": 2,
-   "impressions": 3,
-   "posW": 15,
-   "position": 5,
-   "ctr": 0.6666666666666666
-  },
-  {
    "key": "upper canada mall holiday hours",
    "clicks": 2,
    "impressions": 3,
@@ -5214,6 +5190,30 @@
    "impressions": 3,
    "posW": 21,
    "position": 7,
+   "ctr": 0.6666666666666666
+  },
+  {
+   "key": "when are the sens games in germany 2026",
+   "clicks": 2,
+   "impressions": 3,
+   "posW": 9,
+   "position": 3,
+   "ctr": 0.6666666666666666
+  },
+  {
+   "key": "what channel is the scottish cup final on",
+   "clicks": 2,
+   "impressions": 3,
+   "posW": 15,
+   "position": 5,
+   "ctr": 0.6666666666666666
+  },
+  {
+   "key": "bentalls kingston christmas opening times",
+   "clicks": 2,
+   "impressions": 3,
+   "posW": 6,
+   "position": 2,
    "ctr": 0.6666666666666666
   },
   {
@@ -5249,11 +5249,11 @@
    "ctr": 1
   },
   {
-   "key": "m & s opening hours 21/12/26",
+   "key": "is thare free car parking over xmas",
    "clicks": 2,
    "impressions": 2,
-   "posW": 8,
-   "position": 4,
+   "posW": 2,
+   "position": 1,
    "ctr": 1
   },
   {
@@ -5265,6 +5265,14 @@
    "ctr": 1
   },
   {
+   "key": "m&s plymouth opening times over christmas",
+   "clicks": 2,
+   "impressions": 2,
+   "posW": 20,
+   "position": 10,
+   "ctr": 1
+  },
+  {
    "key": "wrc calendar 2027 download",
    "clicks": 2,
    "impressions": 2,
@@ -5273,19 +5281,11 @@
    "ctr": 1
   },
   {
-   "key": "is thare free car parking over xmas",
+   "key": "m & s opening hours 21/12/26",
    "clicks": 2,
    "impressions": 2,
-   "posW": 2,
-   "position": 1,
-   "ctr": 1
-  },
-  {
-   "key": "m&s plymouth opening times over christmas",
-   "clicks": 2,
-   "impressions": 2,
-   "posW": 20,
-   "position": 10,
+   "posW": 8,
+   "position": 4,
    "ctr": 1
   },
   {
@@ -6699,7 +6699,7 @@
    "ctr": 0.08544303797468354
   },
   {
-   "key": "https://freshcalendars.com/when-is/new-years-eve/",
+   "key": "https://freshcalendars.com/when-is/new-years-eve",
    "clicks": 9,
    "impressions": 316,
    "posW": 1580,
@@ -7131,7 +7131,7 @@
    "ctr": 0.078125
   },
   {
-   "key": "https://freshcalendars.com/news/swiss-chalet-festive-special-2026-scratch-and-win-december-27/",
+   "key": "https://freshcalendars.com/news/planets-visible-december-2026-night-sky-calendar-geminids-solstice/",
    "clicks": 6,
    "impressions": 128,
    "posW": 768,
@@ -7139,7 +7139,7 @@
    "ctr": 0.046875
   },
   {
-   "key": "https://freshcalendars.com/news/planets-visible-december-2026-night-sky-calendar-geminids-solstice/",
+   "key": "https://freshcalendars.com/news/swiss-chalet-festive-special-2026-scratch-and-win-december-27/",
    "clicks": 6,
    "impressions": 128,
    "posW": 768,
@@ -7380,24 +7380,6 @@
   }
  ],
  "crawl": [
-  {
-   "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
-   "AllOtherCodes": 404,
-   "BlockedByRobotsTxt": 13,
-   "Code2xx": 4604,
-   "Code301": 207,
-   "Code302": 58,
-   "Code4xx": 60,
-   "Code5xx": 2,
-   "ConnectionTimeout": 17,
-   "ContainsMalware": 0,
-   "CrawledPages": 7698,
-   "CrawlErrors": 91,
-   "Date": "/Date(1795132800000)/",
-   "DnsFailures": 0,
-   "InIndex": 4322,
-   "InLinks": 442
-  },
   {
    "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
    "AllOtherCodes": 429,
@@ -7919,6 +7901,24 @@
    "DnsFailures": 0,
    "InIndex": 13463,
    "InLinks": 3319
+  },
+  {
+   "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+   "AllOtherCodes": 1844,
+   "BlockedByRobotsTxt": 816,
+   "Code2xx": 15009,
+   "Code301": 1012,
+   "Code302": 57,
+   "Code4xx": 59,
+   "Code5xx": 0,
+   "ConnectionTimeout": 0,
+   "ContainsMalware": 0,
+   "CrawledPages": 13088,
+   "CrawlErrors": 49,
+   "Date": "/Date(1797811200000)/",
+   "DnsFailures": 0,
+   "InIndex": 13823,
+   "InLinks": 3516
   }
  ],
  "failed": []
