@@ -972,3 +972,11 @@ Read: 22 digital calendar guides take 1.86 ChatGPT sessions a guide in seven sam
 - The 136 guarded products (`ItemNotAccessible`, two strikes or more) of the 151 hidden at 08:38 to 08:46 UTC are live again, their 136 redirects of that morning are deleted. The other 15 stay hidden, with their redirects. The open point on the 151 in the Dec. 22, 13:07 entry is closed; do not hide the 136 for `ItemNotAccessible`. Live count expected: 8,853. `relink.py` was not run.
 - 26 categories (335, 365 and their children) left the header menu, pages live.
 - Checked: 22 products re-read in the API and 30 live pages, all right.
+
+## 2026-12-22 routine 2 (products, 21:07 UTC run)
+
+- **Pace half, queue empty, no cells taken.** `cells.json` still reads `"pace": "half"` and holds no open cell (106 live, the rest dropped); nobody set the pace back to `full` or added cells, so by "This week" in `ROUTINES.md` the run stopped after the start steps: no scan, no new cell, no top-up, nothing imported, written or published.
+- Start steps passed: `main` current (5a0938ec), state pulled, shop API 200 with **8,853 live**, the count the managing session expected after it reopened the 136 guarded products (8,717 at 13:07). The Creators API was not called: no step needed it.
+- The day ends at 0 created and live against the half-pace target of 200, for the reason above (no open cell, no supply in the Grow family, planners in Harvest). Cells opened 0, products moved 0, picked 0, written 0, rejected 0. No score published, nothing deleted, no category or product touched, so no relink, cache clear or live check.
+- Open points, unchanged: `relink.py` was not run after the 136 were reopened (the managing session's note; the morning check of Dec. 23 runs it if its stock pass hides anything, otherwise it is still owed); the NGTeco 15.6 in retry (B0H4FZK98S); the child tables of parents 1, 18 and 50; 301 unwritten hidden imports wait for a run that may delete.
+- Next run first (Dec. 23, 05:07): read `"pace"` and the open cells again. If the owner set the pace to `full` or added cells, work them as written; if not, log one line and stop.
