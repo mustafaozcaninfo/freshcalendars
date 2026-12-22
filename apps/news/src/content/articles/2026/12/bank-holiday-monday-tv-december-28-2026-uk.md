@@ -63,7 +63,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/uk-boxing-day/"
     label: "When is Boxing Day in the UK?"
-related: [boxing-day-tv-2026-uk-bbc-one-channel-4-times, sunday-tv-december-27-2026-uk, whats-open-boxing-day-2026-uk-bank-holiday-monday-december-28]
+related: [boxing-day-tv-2026-uk-bbc-one-channel-4-times, sunday-tv-december-27-2026-uk, tuesday-tv-december-29-2026-uk]
 assets:
   overlay: true
   kicker: "TV guide, Mon., Dec. 28, 2026"
