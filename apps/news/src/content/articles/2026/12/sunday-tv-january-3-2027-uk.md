@@ -55,7 +55,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [saturday-tv-january-2-2027-uk, old-firm-derby-january-3-2027-rangers-celtic-kick-off-time-sky, sunday-tv-december-27-2026-uk]
+related: [saturday-tv-january-2-2027-uk, old-firm-derby-january-3-2027-rangers-celtic-kick-off-time-sky, monday-tv-january-4-2027-uk]
 assets:
   overlay: true
   kicker: "TV guide, Sun., Jan. 3, 2027"
