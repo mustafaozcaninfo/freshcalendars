@@ -91,7 +91,7 @@ internalLinks:
     label: "When is Christmas?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [apple-holiday-return-policy-2026-january-8, zappos-christmas-delivery-2026-order-by-december-22-5-pm-et, fedex-ups-holiday-shipping-deadlines-2026-christmas]
+related: [apple-holiday-return-policy-2026-january-8, zappos-christmas-delivery-2026-order-by-december-22-5-pm-et, kendra-scott-christmas-delivery-2026-next-day-order-by-december-22]
 draft: false
 downloads:
   - group: "Apple Christmas Delivery Deadlines 2026 printables"
