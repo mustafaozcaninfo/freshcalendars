@@ -1,7 +1,7 @@
 {
   "v": 3,
   "kit": "watch-guide",
-  "hash": "d64640400c90ca0a",
+  "hash": "9e6ec1e7cdd2f221",
   "files": [
     "/news/downloads/ces-2027/ces-2027-keynote-watch-guide.pdf"
   ],
@@ -12,11 +12,15 @@
     "10:30 a.m.",
     "9:30 a.m.",
     "8:30 a.m.",
-    "4 p.m.",
-    "3 p.m.",
-    "2 p.m.",
+    "12:40 p.m.",
+    "11:40 a.m.",
+    "10:40 a.m.",
+    "1 p.m.",
+    "noon",
+    "11 a.m.",
     "7 p.m.",
     "6 p.m.",
-    "5 p.m."
+    "5 p.m.",
+    "10 a.m."
   ]
 }
