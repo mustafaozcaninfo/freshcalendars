@@ -86,7 +86,7 @@ internalLinks:
     label: "When is New Year's Eve?"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [nhl-winter-classic-2027-date-time-avalanche-mammoth-salt-lake-city, sports-on-tv-today-december-31-2026, nhl-games-today-december-29-2026]
+related: [nhl-winter-classic-2027-date-time-avalanche-mammoth-salt-lake-city, sports-on-tv-today-december-31-2026, nhl-games-today-january-1-2027]
 draft: false
 ---
 
