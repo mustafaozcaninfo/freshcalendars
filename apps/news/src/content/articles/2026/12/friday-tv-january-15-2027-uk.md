@@ -2,8 +2,8 @@
 title: "TV Guide Friday Jan. 15, 2027 UK: Traitors Episode 8, 8pm BBC One"
 description: "The Traitors Episode 8 is on BBC One at 8pm on Friday, Jan. 15, 2027, against Masters snooker on BBC Two. UK and ET clash grid and a free planner."
 type: news
-publishedAt: "2026-12-23T06:47:00-05:00"
-updatedAt: "2026-12-23T06:47:00-05:00"
+publishedAt: "2026-12-23T08:11:00-05:00"
+updatedAt: "2026-12-23T08:11:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["tv guide friday 15 january 2027", "what's on tv tonight 15 january uk", "the traitors series 5 episode 8", "graham norton show ewan mcgregor"]
