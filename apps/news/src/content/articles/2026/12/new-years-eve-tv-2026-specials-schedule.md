@@ -3,7 +3,7 @@ title: "New Year's Eve TV 2026: 5 Specials, Times and Channels"
 description: "New Year's Eve TV 2026 on Thu., Dec. 31: ABC, NBC, CBS and Telemundo start at 8 p.m. ET. One table with streaming and hosts, plus a printable schedule."
 type: news
 publishedAt: "2026-12-13T10:38:00-05:00"
-updatedAt: "2026-12-22T07:36:00-05:00"
+updatedAt: "2026-12-23T17:20:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["new years eve tv specials 2026", "new year's eve tv schedule 2026", "what channel is new year's eve on", "new year's eve countdown shows 2026"]
@@ -135,7 +135,7 @@ draft: false
 | NBC100: The Countdown | NBC | 8-10 p.m. | 8-10 p.m. PT | None named by NBC | Savannah Guthrie and Craig Melvin |
 | New Year's Eve Live: Nashville's Big Bash | CBS | 8-10 p.m. and 10:30 p.m.-1:05 a.m. | Same clock times in PT | Paramount+ (Premium) live and next day | Little Big Town; Carly Pearce and Haley Baylee (Times Square); performers include Blake Shelton, Keith Urban, Miranda Lambert, Brad Paisley, Darius Rucker, Ella Langley, Hardy and Jordan Davis |
 | A Toast to 2026! | NBC | 10:30 p.m.-12:30 a.m. | 10:30 p.m.-12:30 a.m. PT | None named by NBC | Hoda Kotb and Jenna Bush Hager |
-| Bienvenido 2027 | Telemundo | 8 p.m.-1:30 a.m. | 7 p.m. CT | None named | None named |
+| Bienvenido 2027 | Telemundo | 8 p.m.-1:30 a.m. | 7 p.m. CT | None named | Carlos Adyan, Lourdes Stephen and Chiky Bombom (Times Square); also Queens, Mexico City, Puerto Rico and Miami |
 
 Times are as the networks list them: ABC "8/7c," NBC "both ET/PT," CBS "ET/PT" and Telemundo "8pm/7c." NBC and CBS show the same clock time for Eastern and Pacific, so the West Coast hour matches the East. None of the three says whether the Pacific feed is live or on tape, so check your local station. Dec. 31, 2026 is a Thursday.
 
@@ -149,11 +149,11 @@ NBCUniversal's Nov. 18 lineup lists two NBC shows, with "Times listed are both E
 
 CBS's "New Year's Eve Live: Nashville's Big Bash" airs "(8:00-10:00 PM, ET/PT; 10:30 PM-1:05 AM, ET/PT) on the CBS Television Network, and streaming live on Paramount+ (Premium) and next day," per CBS's Oct. 20, 2026 release, which names Hardy, Little Big Town and The Red Clay Strays as the first performers. The show's own Paramount Press Express page rounds the end to 1:00 a.m.; the release is the more specific of the two. CBS's Dec. 8 release names Little Big Town as host and lists Blake Shelton, Keith Urban, Miranda Lambert, Brad Paisley, Darius Rucker and Ella Langley among the performers. On Dec. 15, CBS added Carly Pearce and Haley Baylee as hosts live from Times Square, performances by Jordan Davis and Tucker Wetmore, and a Broadway segment with Kristin Chenoweth and stars of "Dolly: A True Original Musical." The rest of CBS's December lineup is in the [CBS holiday specials 2026 schedule](/news/cbs-holiday-specials-2026-schedule-kids-choice-awards-soul-train-new-years-eve/).
 
-Telemundo's "Bienvenido 2027" starts "a partir de las 8pm/7c" and runs until "1:30am/12:30c," according to Telemundo 51, a Telemundo station, in a listing published Nov. 23, 2026.
+Telemundo's "Bienvenido 2027" starts "a partir de las 8pm/7c" and runs until "1:30am/12:30c," according to Telemundo 51, a Telemundo station, in a listing published Nov. 23, 2026. The listing puts Carlos Adyan, Lourdes Stephen and Chiky Bombom in "Times Square de Nueva York" and names Olga Tañón, Ozuna and Gente de Zona among the performers.
 
 ## Where can I watch New Year's Eve online for free before 8 p.m.?
 
-The Times Square Alliance says "Both free live webcasts begin at 6:00pm on December 31," with the ball drop at midnight. Its mobile streams run from 6 p.m. on Dec. 31 to 12:15 a.m. on Jan. 1. The page says the webcast link "will be posted in December 2026," so look for it on the [Times Square Alliance webcast page](https://www.timessquarenyc.org/nye/nye-live-webcast). For midnight in every zone, see the [New Year's countdown by time zone](/news/new-years-countdown-2027-midnight-every-time-zone/).
+The Times Square Alliance says "Both free live webcasts begin at 6:00pm on December 31," with the ball drop at midnight. Its mobile streams run from 6 p.m. on Dec. 31 to 12:15 a.m. on Jan. 1. The [Times Square Alliance webcast page](https://www.timessquarenyc.org/nye/nye-live-webcast) is live and also lists a livestream with open captions and American Sign Language (ASL) interpretation on YouTube. For midnight in every zone, see the [New Year's countdown by time zone](/news/new-years-countdown-2027-midnight-every-time-zone/).
 
 ## Which networks have not announced New Year's Eve 2026 shows yet?
 
