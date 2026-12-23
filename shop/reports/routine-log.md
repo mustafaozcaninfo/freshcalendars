@@ -1020,3 +1020,10 @@ Read: 22 digital calendar guides take 1.86 ChatGPT sessions a guide in seven sam
 - Cells opened 0, products moved 0, picked 0, written 0, rejected 0, 0 created and live. No score published, nothing deleted, no category or product touched, so no relink, cache clear or live check by this run.
 - Open points, unchanged and not this routine's to close: about 390 pages wait for `relink.py --apply` (morning check of Dec. 24); the NGTeco 15.6 in retry (B0H4FZK98S); the child tables of parents 1, 18 and 50; 301 unwritten hidden imports wait for a run that may delete.
 - Next run first (21:07): read `"pace"` and the open cells again. If the owner set the pace to `full` or added cells, work them as written; if not, log one line and stop.
+
+## 2026-12-23, 20:35 UTC, managing session, on the owner's orders
+
+- **Nine top-ups queued** (22 queries scanned, one query and four pages each): `10-inch-digital-calendars` (17 pass, 16 brands: digital supply is not used up at this size), `dry-erase-wall-calendars-48-inch-and-larger`, `32-inch-digital-calendars`, `one-page-per-day-planners`, `hardcover-planners`, `quote-calendars`, `travelers-notebooks`, `fishing-and-hunting-calendars`, `flower-and-botanical-calendars`. Rule in `ROUTINES.md`, "This week". Not queued, supply gone: hourly 2027 (8), letter-size hourly (5), vertical weekly (8), family (4), gardening (5), space (9), music (8); `yearly-dry-erase-wall-planners` scans 17 but stands at 50.
+- **Relink** of the 385 pages the morning run left: finished before the 21:07 run (`done {200: 385} cache 200`). The morning check of Dec. 24 owes no relink for it.
+- A second morning check started by mistake at 20:20 UTC was stopped before it touched the shop.
+- Next run first (21:07 UTC): the first four open cells.
