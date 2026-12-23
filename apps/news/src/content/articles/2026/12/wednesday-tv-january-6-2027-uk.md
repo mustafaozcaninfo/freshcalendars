@@ -51,7 +51,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [the-traitors-2027-start-date-series-5-bbc, premier-league-fixtures-january-5-7-2027-kickoff-times-tv, tuesday-tv-january-5-2027-uk]
+related: [the-traitors-2027-start-date-series-5-bbc, premier-league-fixtures-january-5-7-2027-kickoff-times-tv, wednesday-tv-january-13-2027-uk]
 assets:
   overlay: true
   kicker: "TV guide, Wed., Jan. 6, 2027"

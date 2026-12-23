@@ -47,7 +47,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [saturday-tv-january-9-2027-uk, sunday-tv-january-3-2027-uk, monday-tv-january-4-2027-uk]
+related: [saturday-tv-january-9-2027-uk, sunday-tv-january-3-2027-uk, monday-tv-january-11-2027-uk]
 assets:
   overlay: true
   kicker: "TV guide, Sun., Jan. 10, 2027"
