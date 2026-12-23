@@ -1,6 +1,6 @@
 # Bing Webmaster Tools, shop (generated, do not edit)
 
-Read 2026-12-23 09:15 UTC for https://shop.freshcalendars.com/. "In index" is the number of the shop's pages Bing holds; ChatGPT search takes its sources from Bing. Bing's data lags a few days. Source: `scripts/news-bing.mjs`, daily.
+Read 2026-12-23 16:36 UTC for https://shop.freshcalendars.com/. "In index" is the number of the shop's pages Bing holds; ChatGPT search takes its sources from Bing. Bing's data lags a few days. Source: `scripts/news-bing.mjs`, daily.
 
 ## Pages in Bing's index and crawl, last 14 days
 
@@ -110,22 +110,22 @@ Read 2026-12-23 09:15 UTC for https://shop.freshcalendars.com/. "In index" is th
 | hyperi clock gift for dad | 0 | 6 | 7 |
 | empty advent calendars to fill | 0 | 5 | 8.8 |
 | hotel chocolat hot chocolate advent calendar | 0 | 5 | 9 |
-| plantable seed calendar 2027 | 0 | 5 | 9 |
 | pocket calendar 2027 | 0 | 5 | 7 |
+| plantable seed calendar 2027 | 0 | 5 | 9 |
 | golden retriever 2027 calendar | 0 | 5 | 8 |
 | oxford weekly planner | 2 | 4 | 3.3 |
 | blackfridayadventcalendars | 0 | 4 | 4 |
 | freshcalendars weekly | 0 | 4 | 4 |
-| freshcalenders.com | 0 | 4 | 3 |
 | 2027 wall calendar with holidays | 0 | 4 | 6 |
+| freshcalenders.com | 0 | 4 | 3 |
 | https://shop.freshcalendars.com/products/ensight-2027-appointment-book-15-minute-slots-8-5-x-11-in-floral | 2 | 4 | 2 |
 | advent calendar journal set | 0 | 4 | 5 |
-| fresh calendar shops | 0 | 4 | 2 |
 | harry potter hogwarts 24 day premium advent calendar | 0 | 4 | 10 |
+| fresh calendar shops | 0 | 4 | 2 |
 | https://shop.freshcalendars.com/categories/calendars | 2 | 4 | 2 |
-| https://shop.freshcalendars.com/products/2027-mini-hawaii-wall-calendar-7-x-7-rick-sharp-art | 1 | 4 | 2 |
 | https://shop.freshcalendars.com/articles/digital-calendars-with-google-calendar-sync | 1 | 4 | 2 |
+| https://shop.freshcalendars.com/products/2027-mini-hawaii-wall-calendar-7-x-7-rick-sharp-art | 1 | 4 | 2 |
 | pocket calendar for 2027 only | 0 | 4 | 7 |
 | lemome+floral+2027+ | 0 | 4 | 3 |
 | zicoto planner 2027-2028 | 3 | 3 | 5 |
-| candle craft calander | 0 | 3 | 7 |
+| advent calendar 2026 black friday | 0 | 3 | 1 |
