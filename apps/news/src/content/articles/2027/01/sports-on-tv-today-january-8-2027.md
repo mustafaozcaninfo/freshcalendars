@@ -81,7 +81,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [sports-on-tv-today-january-6-2027, 76ers-schedule-january-2027-game-times-tv-printable, miami-heat-schedule-january-2027-game-times-tv-printable]
+related: [sports-on-tv-today-january-6-2027, 76ers-schedule-january-2027-game-times-tv-printable, nhl-games-today-january-8-2027]
 draft: false
 downloads:
   - group: "Sports on TV Friday printables"

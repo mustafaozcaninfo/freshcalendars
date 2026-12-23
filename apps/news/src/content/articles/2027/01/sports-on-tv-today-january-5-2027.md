@@ -90,7 +90,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [world-juniors-2027-schedule-canada-usa-game-times-printable, sports-on-tv-today-january-4-2027, sports-on-tv-today-january-6-2027]
+related: [world-juniors-2027-schedule-canada-usa-game-times-printable, sports-on-tv-today-january-4-2027, nhl-games-today-january-5-2027]
 draft: false
 downloads:
   - group: "Sports on TV Tuesday printables"
