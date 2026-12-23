@@ -35,15 +35,15 @@ assets:
         - { label: "TV listings", why: "NHL listings as of Dec. 23, 2026 and can change" }
 hero:
   src: ../../../../assets/news/nhl-games-today-january-8-2027/nhl-games-today-january-8-2027.webp
-  alt: "Ducks and Islanders at Honda Center in Anaheim, a file photo of the arena where Stars at Ducks closes the NHL games today, Jan. 8, 2027"
-  caption: "File photo: Islanders at Ducks, Honda Center, Dec. 9, 2013. Dallas visits Anaheim there at 10 p.m. ET (7 p.m. Pacific) on Friday, Jan. 8, 2027."
-  credit: "Photo: Doug Kerr from Albany, NY, United States / Wikimedia Commons, cropped, edited"
+  alt: "Sharks game at SAP Center at San Jose seen from the upper seats, the arena where Capitals at Sharks closes the NHL games today, Jan. 8, 2027"
+  caption: "File photo: a Sharks game at SAP Center at San Jose. Washington visits the Sharks there at 10 p.m. ET (7 p.m. Pacific) on Friday, Jan. 8, 2027."
+  credit: "Photo: Travis Wise from Bay Area, California, United States / Wikimedia Commons, edited"
   license:
-    name: "CC BY-SA 2.0"
-    url: "https://creativecommons.org/licenses/by-sa/2.0"
-    source: "https://commons.wikimedia.org/wiki/File:Anaheim_Ducks_vs._New_York_Islanders_-_December_9,_2013_(11347877653).jpg"
-    author: "Doug Kerr from Albany, NY, United States"
-    authorUrl: "https://www.flickr.com/people/7327243@N05"
+    name: "CC BY 2.0"
+    url: "https://creativecommons.org/licenses/by/2.0"
+    source: "https://commons.wikimedia.org/wiki/File:SAP_Center_at_San_Jose-Ice_Hockey.jpg"
+    author: "Travis Wise from Bay Area, California, United States"
+    authorUrl: "https://www.flickr.com/people/94599716@N06"
 downloads:
   - group: "NHL Friday Jan. 8 printables"
     title: "NHL Friday Jan. 8, 2027 Watch Sheet"

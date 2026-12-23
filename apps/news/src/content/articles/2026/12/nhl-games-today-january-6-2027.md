@@ -99,9 +99,9 @@ Listed channel codes include (ALT), (ABTV), (MNMT) and (NBCSCA).
 
 ## Boston at Montreal on TNT opens a four-game Wednesday
 
-The schedule is a small one, with four games and eight teams. After the 7:30 p.m. ET start at Centre Bell, the next puck drop is two hours later, when Ottawa visits Colorado at 9:30 p.m. ET. Washington at Los Angeles and Dallas at San Jose follow half an hour after that.
+Four games. Eight teams. After the 7:30 p.m. ET start at Centre Bell, the next puck drop is two hours later, when Ottawa visits Colorado at 9:30 p.m. ET. Washington at Los Angeles and Dallas at San Jose follow half an hour after that.
 
-Ottawa has 51 points, the most among the eight teams playing, in the NHL's standings data read Dec. 23. Games played before Jan. 6 can change that. For the rest of Montreal's month, see the [Canadiens January 2027 schedule](/news/montreal-canadiens-schedule-january-2027-game-times-tv-printable/).
+Ottawa has 51 points, the most among the eight teams playing, in the NHL's standings data read Dec. 23. Games played between Dec. 23 and the night of Jan. 6 can still change that order before puck drop in Montreal. For the rest of Montreal's month, see the [Canadiens January 2027 schedule](/news/montreal-canadiens-schedule-january-2027-game-times-tv-printable/).
 
 ## TNT, Prime Video and Canadian channels for Jan. 6
 
