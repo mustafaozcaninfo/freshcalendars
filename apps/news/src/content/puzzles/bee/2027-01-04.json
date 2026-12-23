@@ -1,0 +1,42 @@
+{
+ "center_letter": "p",
+ "outer_letters": "afilmy",
+ "pangrams": [
+  "amplify"
+ ],
+ "answers": [
+  "amply",
+  "appall",
+  "apply",
+  "fillip",
+  "flap",
+  "flappy",
+  "flip",
+  "flippy",
+  "impala",
+  "imply",
+  "lamp",
+  "limp",
+  "limply",
+  "lippy",
+  "pail",
+  "palapa",
+  "pall",
+  "palm",
+  "palmy",
+  "palp",
+  "pampa",
+  "papa",
+  "papal",
+  "papally",
+  "papaya",
+  "papilla",
+  "pappy",
+  "pilaf",
+  "pill",
+  "pimp",
+  "pimply",
+  "play",
+  "yappy"
+ ]
+}
