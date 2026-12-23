@@ -86,7 +86,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [rangers-schedule-december-2026-game-times-tv-printable, boston-bruins-schedule-january-2027-game-times-tv-printable, columbus-blue-jackets-schedule-january-2027-game-times-tv-printable]
+related: [rangers-schedule-december-2026-game-times-tv-printable, boston-bruins-schedule-january-2027-game-times-tv-printable, sports-on-tv-today-january-7-2027]
 draft: false
 ---
 
