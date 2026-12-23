@@ -114,7 +114,7 @@ internalLinks:
     label: "When is New Year's Day?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [is-whole-foods-open-new-years-day-2027-new-years-eve-hours, whats-open-new-years-eve-new-years-day-2027, whole-foods-christmas-dinner-2026-order-by-december-22]
+related: [is-whole-foods-open-new-years-day-2027-new-years-eve-hours, whats-open-new-years-eve-new-years-day-2027, heb-new-years-eve-2026-party-trays-order-12-hours-ahead]
 downloads:
   - group: "Whole Foods New Year's Eve party platters 2026 printables"
     title: "Whole Foods New Year's Eve party platters 2026: prices and order-by times"

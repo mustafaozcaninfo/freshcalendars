@@ -95,7 +95,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
-related: [wegmans-christmas-dinner-2026-ham-dinner-for-12-under-60, whole-foods-christmas-dinner-2026-order-by-december-22, publix-christmas-dinner-2026-holiday-meals-48-hours]
+related: [heb-new-years-eve-2026-party-trays-order-12-hours-ahead, whole-foods-christmas-dinner-2026-order-by-december-22, publix-christmas-dinner-2026-holiday-meals-48-hours]
 downloads:
   - group: "H-E-B True Texas BBQ Christmas Meals 2026 printables"
     title: "H-E-B True Texas BBQ Christmas Meals 2026: Prices"
