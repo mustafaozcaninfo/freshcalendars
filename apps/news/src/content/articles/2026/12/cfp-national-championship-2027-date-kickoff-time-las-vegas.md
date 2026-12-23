@@ -112,7 +112,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [college-football-bowl-schedule-2026-27-dates-times-tv-cfp, super-bowl-lxi-2027-date-sofi-stadium-channel-halftime, college-football-transfer-portal-window-2027-dates-january-4]
+related: [college-football-bowl-schedule-2026-27-dates-times-tv-cfp, sports-on-tv-today-january-15-2027, college-football-transfer-portal-window-2027-dates-january-4]
 draft: false
 ---
 

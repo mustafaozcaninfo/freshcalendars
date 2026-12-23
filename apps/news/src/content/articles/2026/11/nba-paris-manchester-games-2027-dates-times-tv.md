@@ -65,7 +65,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [nba-cup-2026-schedule-dates-group-play-knockouts-final-indianapolis, san-antonio-spurs-schedule-january-2027-game-times-tv-printable, san-antonio-spurs-schedule-november-2026-game-times-tv-nba-cup-printable]
+related: [nba-cup-2026-schedule-dates-group-play-knockouts-final-indianapolis, san-antonio-spurs-schedule-january-2027-game-times-tv-printable, sports-on-tv-today-january-14-2027]
 assets:
   overlay: true
   kicker: "NBA Europe · Jan. 14 and 17, 2027"

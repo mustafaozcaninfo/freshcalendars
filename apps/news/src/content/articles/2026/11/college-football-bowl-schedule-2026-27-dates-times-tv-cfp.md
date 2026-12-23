@@ -153,7 +153,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [college-football-playoff-quarterfinals-2026-27-fiesta-cotton-peach-rose, sports-on-tv-today-december-23-2026, sports-on-tv-today-january-2-2027]
+related: [college-football-playoff-quarterfinals-2026-27-fiesta-cotton-peach-rose, sports-on-tv-today-january-15-2027, sports-on-tv-today-january-2-2027]
 draft: false
 ---
 
