@@ -79,7 +79,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [nhl-games-today-january-4-2027, sports-on-tv-today-january-8-2027, columbus-blue-jackets-schedule-january-2027-game-times-tv-printable]
+related: [nhl-games-today-january-9-2027, sports-on-tv-today-january-8-2027, columbus-blue-jackets-schedule-january-2027-game-times-tv-printable]
 draft: false
 ---
 
