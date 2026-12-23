@@ -108,7 +108,7 @@ internalLinks:
     label: "When is Christmas?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [whole-foods-christmas-dinner-2026-order-by-december-22, hy-vee-christmas-meals-2026-order-by-december-22, bristol-farms-christmas-2026-order-by-december-22-store-hours]
+related: [whole-foods-christmas-dinner-2026-order-by-december-22, fresh-market-new-years-eve-2026-party-platters-chicken-parmesan, bristol-farms-christmas-2026-order-by-december-22-store-hours]
 downloads:
   - group: "The Fresh Market Holiday Meals 2026 printables"
     title: "The Fresh Market Holiday Meals 2026: Prices and Order-By Date"
