@@ -1,9 +1,9 @@
 ---
 title: "The Fresh Market Christmas Dinner 2026: Order by Dec. 21, 2 p.m."
-description: "The Fresh Market takes holiday meal orders until 2 p.m. ET Dec. 21. All 8 meals with prices and per-person cost, plus a free printable PDF."
+description: "The Fresh Market holiday meal ordering closed Dec. 21 at 2 p.m.; pickup runs to Dec. 24 by 5 p.m. All 8 meals with prices, plus a printable PDF."
 type: news
 publishedAt: "2026-12-14T14:44:00-05:00"
-updatedAt: "2026-12-14T14:44:00-05:00"
+updatedAt: "2026-12-23T09:45:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["fresh market christmas dinner 2026", "the fresh market holiday meals 2026", "fresh market christmas meal prices", "fresh market holiday meal order deadline"]
@@ -18,9 +18,9 @@ assets:
     slug: fresh-market-holiday-meals-2026-prices
     group: fresh-market-christmas-2026
     title: "The Fresh Market Holiday Meals 2026: Prices and Order-By Date"
-    subtitle: "Eight meals, price and price per person. Order by Mon., Dec. 21, 2 p.m. ET; pickup Dec. 21-24"
-    note: "Source: The Fresh Market pressroom, Nov. 12, 2026, and the holiday page, read Dec. 14, 2026. Order online by Dec. 21 at 2 p.m. ET, while supplies last; pickup Dec. 21-24 by 5 p.m.; pay at pickup, in store only. Christmas Eve and Christmas Day store hours are not announced."
-    description: "One-page list of the eight Fresh Market holiday meals for 2026 with servings, price, TFM Rewards price, price per person and the Dec. 21 order-by time."
+    subtitle: "Eight meals, price and price per person. Ordering closed Mon., Dec. 21, 2 p.m.; pickup Dec. 21-24"
+    note: "Source: The Fresh Market pressroom, Nov. 12, 2026, read Dec. 23, 2026. Online ordering closed Dec. 21 at 2 p.m.; pickup Dec. 21-24 by 5 p.m.; pay at pickup, in store only. Christmas Eve and Christmas Day store hours are not announced."
+    description: "One-page list of the eight Fresh Market holiday meals for 2026 with servings, price, TFM Rewards price, price per person and the Dec. 21 ordering cutoff."
     alt: "Printable table of eight The Fresh Market holiday meals for 2026 with price, member price and price per person"
     data:
       columns:
@@ -54,7 +54,7 @@ assets:
         - cells: { meal: "Holiday Brunch", serves: "4", price: "$24.99", member: "none listed", per: "$6.25" }
           src: 1
           quote: "Holiday Brunch (Serves 4): Ready to heat. $24.99 ($6.25 per person)"
-      note: "Order online by Mon., Dec. 21, 2 p.m. ET. Pickup Dec. 21-24. My pickup day and time: ______"
+      note: "Online ordering closed Mon., Dec. 21, 2 p.m. Pickup Dec. 21-24 by 5 p.m. My pickup day and time: ______"
       unconfirmed:
         - { label: "Christmas Eve and Christmas Day 2026 store hours", why: "Not announced in the pages read" }
 hero:
@@ -69,17 +69,19 @@ hero:
     author: "Harrison Keely"
     authorUrl: "https://commons.wikimedia.org/wiki/User:Hkeely"
 summary:
-  - "The Fresh Market takes holiday meal orders online until 2 p.m. ET on Monday, Dec. 21, 2026, while supplies last, with pickup Dec. 21-24 by 5 p.m."
-  - "Eight meals are listed, from the $21.99 Holiday Turkey Market Meal Kit for 2 to the $199.99 Ultimate Ham & Turkey Meal for 12-14."
+  - "The Fresh Market's online holiday ordering closed at 2 p.m. on Monday, Dec. 21, 2026; pickup of orders already placed runs through Thursday, Dec. 24, by 5 p.m."
+  - "Eight meals were on the menu, from the $21.99 Holiday Turkey Market Meal Kit for 2 to the $199.99 Ultimate Ham & Turkey Meal for 12-14."
   - "Guests pay at pickup in store; delivery and online prepayment are not available for these reservations."
   - "Christmas Eve and Christmas Day 2026 store hours are not announced."
 faq:
+  - q: "Can I still order a Fresh Market Christmas dinner?"
+    a: "Not through the online holiday window, which closed Monday, Dec. 21. The official pages list no later ordering option, so call your store."
   - q: "Can I get The Fresh Market holiday meals delivered?"
     a: "No. The Fresh Market's catering frequently asked questions page says holiday meals and a la carte orders from its catering site are for in-store pickup only, and that delivery and online prepayment are not available for these reservations."
   - q: "Can I change or cancel a Fresh Market holiday order?"
-    a: "Yes, online, up to 48 hours before pickup, according to the same page."
+    a: "The same page allows online edits or cancellations up to 48 hours before pickup. For a Dec. 24 pickup, that window ran out on Dec. 22."
   - q: "Does The Fresh Market have a Christmas-named meal in 2026?"
-    a: "Not in its release. The Nov. 12 release says December holiday ordering uses the same menu as Thanksgiving, with no separate Christmas meal named."
+    a: "Not in its release. The Nov. 12 release says December holiday ordering used the same menu as Thanksgiving, with no separate Christmas meal named."
   - q: "What is the Little Big Meal?"
     a: "A weekly meal that serves four for $25, with a new menu each week, except the week of Thanksgiving, per The Fresh Market."
 sources:
@@ -90,11 +92,11 @@ sources:
   - title: "Holiday meals"
     url: "https://www.thefreshmarket.com/holiday"
     publisher: "The Fresh Market"
-    date: "2026-12-14"
+    date: "2026-12-23"
   - title: "Holiday catering frequently asked questions"
     url: "https://www.thefreshmarket.com/catering-faq"
     publisher: "The Fresh Market"
-    date: "2026-12-14"
+    date: "2026-12-23"
   - title: "The Fresh Market Launches $7 Meals 7 Days A Week Starting Nov. 30"
     url: "https://www.thefreshmarket.com/pressroom/7-dailydeals"
     publisher: "The Fresh Market"
@@ -112,7 +114,7 @@ related: [whole-foods-christmas-dinner-2026-order-by-december-22, fresh-market-n
 downloads:
   - group: "The Fresh Market Holiday Meals 2026 printables"
     title: "The Fresh Market Holiday Meals 2026: Prices and Order-By Date"
-    description: "One-page list of the eight Fresh Market holiday meals for 2026 with servings, price, TFM Rewards price, price per person and the Dec. 21 order-by time."
+    description: "One-page list of the eight Fresh Market holiday meals for 2026 with servings, price, TFM Rewards price, price per person and the Dec. 21 ordering cutoff."
     preview: ../../../../assets/news/fresh-market-christmas-2026/fresh-market-holiday-meals-2026-prices.png
     alt: "Printable table of eight The Fresh Market holiday meals for 2026 with price, member price and price per person"
     pdf: "/news/downloads/fresh-market-christmas-2026/fresh-market-holiday-meals-2026-prices.pdf"
@@ -121,11 +123,11 @@ downloads:
 draft: false
 ---
 
-**The Fresh Market's holiday page says to order online by 2 p.m. ET on Monday, Dec. 21, 2026, while supplies last, with pickup from Dec. 21 to 24.** The company's Nov. 12, 2026 newsroom release adds that pickup is "by 5 p.m." and that guests pay in store. The release lists eight meals, from $21.99 for two people to $199.99 for 12-14; all eight are in the table below with each price per person.
+**The Fresh Market's online holiday ordering closed at 2 p.m. on Monday, Dec. 21, 2026, and pickup of orders already placed runs through Thursday, Dec. 24, by 5 p.m., according to the company's Nov. 12, 2026 newsroom release.** The official pages list no later ordering option, so call your store if you still need a meal. The release lists eight meals, from $21.99 for two people to $199.99 for 12-14; all eight are in the table below with each price per person. Guests pay at pickup in store.
 
 ## The Fresh Market holiday meal prices for 2026
 
-The release calls this "The Thanksgiving and Holiday menu" and says December ordering uses "the same menu." It never names a Christmas meal, so these are the meals to order for Christmas week. The Fresh Market (TFM) Rewards program gives a lower price on two of them.
+The release calls this "The Thanksgiving and Holiday menu" and says December ordering uses "the same menu." It never names a Christmas meal, so these were the meals on offer for Christmas week. The Fresh Market (TFM) Rewards program gives a lower price on two of them.
 
 | Meal | Serves | Price | TFM Rewards price | Per person, as low as | Format |
 |---|---|---|---|---|---|
@@ -154,18 +156,18 @@ Match the number of people at the table to the "Serves" column.
 
 The release names whipped potatoes, herb stuffing, scalloped potatoes and roasted butternut squash among the sides. It also lists add-ons: a la carte turkeys and hams, standing rib roasts, sides, rolls, appetizers, pies and cakes.
 
-## When to order, pick up and pay
+## Fresh Market holiday pickup and payment dates
 
 | Step | Date and time | Source |
 |---|---|---|
-| Holiday ordering opens | Fri., Nov. 27 | Nov. 12 release |
-| Order online by | Mon., Dec. 21, 2 p.m. ET, while supplies last | Holiday page |
+| Holiday ordering opened | Fri., Nov. 27 | Nov. 12 release |
+| Online ordering closed | Mon., Dec. 21, 2 p.m. | Nov. 12 release |
 | Pickup window | Mon., Dec. 21 to Thu., Dec. 24, by 5 p.m. | Nov. 12 release |
 | Payment | At pickup, in store | Nov. 12 release |
 
-The release says guests "pay when they pick up their meal in store" and that "December holiday orders will also be paid at pickup." The release does not give a time zone for the 2 p.m. deadline; the holiday page says ET. From Dec. 14, that leaves seven days.
+The release says guests "pay when they pick up their meal in store" and that "December holiday orders will also be paid at pickup."
 
-The catering frequently asked questions (FAQ) page says holiday meals and a la carte orders from the catering site are "available for in-store pickup only." It adds that "delivery and online prepayment are not available for these holiday reservations." Orders "can be edited or canceled online up to 48 hours before pickup."
+The catering frequently asked questions (FAQ) page says holiday meals and a la carte orders from the catering site are "available for in-store pickup only." It adds that "delivery and online prepayment are not available for these holiday reservations." Orders "can be edited or canceled online up to 48 hours before pickup," a point that has passed for every pickup day through Dec. 24.
 
 ## Are the Fresh Market stores open on Christmas?
 
@@ -189,6 +191,6 @@ Its Little Big Meal serves four for $25 with a new menu each week, except the we
 
 ## Print the Fresh Market holiday meals sheet
 
-The free one-page PDF has the eight meals with serves, price, member price and per-person price, plus the order-by time and a line to write your pickup day. Mark Dec. 21 on a [December 2026 printable calendar](/december-calendars.html) as well.
+The free one-page PDF has the eight meals with serves, price, member price and per-person price, plus the Dec. 21 ordering cutoff and a line to write your pickup day. Mark your pickup day on a [December 2026 printable calendar](/december-calendars.html) as well.
 
 Other grocers set their own deadlines. See [Whole Foods' Christmas dinner order-by date](/news/whole-foods-christmas-dinner-2026-order-by-december-22/), [Hy-Vee's Christmas meal dates](/news/hy-vee-christmas-meals-2026-order-by-december-22/) and [Publix's 48-hour rule](/news/publix-christmas-dinner-2026-holiday-meals-48-hours/).

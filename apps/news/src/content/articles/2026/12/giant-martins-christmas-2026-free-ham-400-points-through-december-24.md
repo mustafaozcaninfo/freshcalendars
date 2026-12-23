@@ -3,7 +3,7 @@ title: "Giant Free Ham 2026: 400 Choice Points Through Dec. 24"
 description: "Giant and Martin's card holders can redeem 400 Choice points for a free ham through Dec. 24. Christmas and New Year's hours in one table, plus a printable."
 type: news
 publishedAt: "2026-12-18T20:50:00-05:00"
-updatedAt: "2026-12-18T20:50:00-05:00"
+updatedAt: "2026-12-23T09:45:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["giant free ham 2026", "giant christmas eve hours 2026", "martin's free ham", "giant choice points free ham"]
@@ -18,7 +18,7 @@ assets:
     group: giant-martins-christmas-2026
     title: "Giant and Martin's Holiday Hours 2026: Christmas and New Year's"
     subtitle: "Store and pharmacy hours and the 400 Choice points free ham offer"
-    note: "Source: Mass Market Retailers and The Shelby Report, both Dec. 14, 2026, reporting The Giant Company's holiday announcement. The Dec. 24 end date of the ham offer is from The Shelby Report. Check your store before you go."
+    note: "Source: Mass Market Retailers and The Shelby Report, both Dec. 14, 2026, reporting The Giant Company's holiday announcement. The Dec. 24 end date of the ham offer is from The Shelby Report. Ordering rule: Giant Entertaining site, read Dec. 23, 2026. Check your store before you go."
     description: "One-page table of Giant and Martin's store and pharmacy hours for Christmas Eve, Christmas Day, New Year's Eve and New Year's Day 2026, with the free ham offer."
     alt: "Printable table of Giant and Martin's store and pharmacy hours for Christmas and New Year's 2026"
     data:
@@ -42,9 +42,11 @@ assets:
         - cells: { day: "Free ham offer", stores: "400 Choice points, through Dec. 24", pharmacies: "Card holders" }
           src: 1
           quote: "Card holders can also redeem 400 Choice points for a free ham through Dec. 24."
-      note: "Entertaining orders need 48 hours' notice: for a Thu., Dec. 24 pickup, order by the same time on Tue., Dec. 22. Ham size and limit per card: not stated."
+      note:
+        - "Online Entertaining orders need 48 hours. The Christmas Eve online cut-off passed Tue., Dec. 22; call the store directly if you need faster service."
+        - "For a 2 p.m. pickup on Thu., Dec. 31, order online by 2 p.m. on Tue., Dec. 29."
       unconfirmed:
-        - { label: "Free ham size, brand and limit per card", why: "Not stated in the trade reports read Dec. 18, 2026" }
+        - { label: "Free ham size, brand and limit per card", why: "Not stated in the trade reports read Dec. 23, 2026" }
 hero:
   src: ../../../../assets/news/giant-martins-christmas-2026-free-ham-400-points-through-december-24/giant-martins-christmas-2026-free-ham-400-points-through-december-24.webp
   alt: "Giant free ham 2026 offer: a Giant store in Bradford Plaza, West Chester, Pennsylvania, file photo"
@@ -68,8 +70,8 @@ faq:
     a: "The Shelby Report lists a frozen bone-in turkey breast, a Tofurky roast, a Stouffer's party-size entree or $1 per pound off other select hams up to 14 pounds."
   - q: "Is there a limit on free hams per card?"
     a: "Neither report says. Ask at the store."
-  - q: "When must I order a Giant Entertaining tray for Christmas Eve?"
-    a: "The Giant Entertaining site says 48 hours are required for all online orders. For a pickup at 2 p.m. on Thu., Dec. 24, that means ordering by 2 p.m. on Tue., Dec. 22."
+  - q: "Can I still order a Giant Entertaining tray for Christmas Eve?"
+    a: "The online cut-off passed on Tue., Dec. 22, because the Giant Entertaining site requires 48 hours for all online orders. For faster service, the site says to call the store directly."
 sources:
   - title: "The Giant Co. Builds Holiday Push Around Private Brands, Free Ham Offer"
     url: "https://theshelbyreport.com/2026/12/14/the-giant-co-builds-holiday-push-around-private-brands-free-ham-offer/"
@@ -82,7 +84,7 @@ sources:
   - title: "Giant Entertaining - The Giant Company"
     url: "https://entertaining.giantfoodstores.com/"
     publisher: "The Giant Company"
-    date: "2026-12-18"
+    date: "2026-12-23"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -126,11 +128,13 @@ Both reports give the same hours. Mass Market Retailers adds the weekdays.
 
 The hours are chain-wide as reported. They do not say whether any single store differs, so check yours. The free ham offer and the Christmas Eve closing time fall on the same day: redeem the points by Thursday, Dec. 24, and before the 6 p.m. store close.
 
-## When should you order from Giant Entertaining for Christmas Eve?
+## Can you still order from Giant Entertaining for Christmas Eve?
 
 Mass Market Retailers says shoppers can "order party trays, fully prepared dinners, desserts, and even flowers and balloons through Giant and Martin's Entertaining." The Shelby Report names a chicken nugget platter, the Hissho Sushi Jewel Box and shrimp rings among the prepared options. Prices and menus are not announced in either report.
 
-The Giant Entertaining site says: "48 hours are required for all Entertaining online orders." Counted from that rule, a pickup at 2 p.m. on Thursday, Dec. 24 needs an order placed by 2 p.m. on Tuesday, Dec. 22. Stores close at 6 p.m. on Christmas Eve, so a later pickup time that day does not apply. For New Year's Eve, a 2 p.m. pickup on Thursday, Dec. 31 means ordering by 2 p.m. on Tuesday, Dec. 29. That count is ours from the 48-hour rule.
+The Giant Entertaining site says: "48 hours are required for all Entertaining online orders." The online cut-off for a 2 p.m. pickup on Thursday, Dec. 24, passed at 2 p.m. on Tuesday, Dec. 22. The site also says: "If you need faster service, please call the store directly."
+
+For New Year's Eve, a 2 p.m. pickup on Thursday, Dec. 31 means ordering by 2 p.m. on Tuesday, Dec. 29. That count is ours from the 48-hour rule.
 
 ## How does it compare with other grocers?
 
@@ -142,4 +146,4 @@ The free one-page sheet lists the four days with store and pharmacy hours, the f
 
 ## Sources for the Giant figures
 
-The ham offer, alternatives and hours come from The Shelby Report and Mass Market Retailers (both Dec. 14, 2026). The 48-hour ordering rule is from the Giant Entertaining site, read Dec. 18, 2026.
+The ham offer, alternatives and hours come from The Shelby Report and Mass Market Retailers (both Dec. 14, 2026). The 48-hour ordering rule is from the Giant Entertaining site, read Dec. 23, 2026.
