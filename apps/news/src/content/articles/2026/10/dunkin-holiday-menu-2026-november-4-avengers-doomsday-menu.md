@@ -111,7 +111,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "printable weekly calendar"
-related: [starbucks-holiday-menu-2026-red-cup-day-date, dunkin-christmas-day-2026-open-hours, holiday-menus-2026-every-chain-tracker]
+related: [dunkin-new-menu-december-30-2026-banana-milk, dunkin-christmas-day-2026-open-hours, holiday-menus-2026-every-chain-tracker]
 downloads:
   - group: "Dunkin' Nov. 4 printables"
     title: "Dunkin' Nov. 4, 2026 Lineup Checklist"
