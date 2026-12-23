@@ -149,7 +149,7 @@ The run from 5:30pm is The Hit List, then Big Night of Musicals by the National 
 
 BBC Two's afternoon starts with My Fair Lady at 3:25pm. Celebrity Antiques Road Trip at 6:10pm has Roxy Shahidi against Matthew Wolfenden, and the channel ends the night with 40 Duets at the BBC at 11:20pm.
 
-Friday's listings are in our [New Year's Day TV guide](/news/new-years-day-tv-2027-uk-bbc-one-bbc-two-times/), the next day's in the [Sunday, Jan. 3 TV guide](/news/sunday-tv-january-3-2027-uk/), and the series background in [The Traitors Series 5 start date](/news/the-traitors-2027-start-date-series-5-bbc/).
+Friday's listings are in our [New Year's Day TV guide](/news/new-years-day-tv-2027-uk-bbc-one-bbc-two-times/), the next day's in the [Sunday, Jan. 3 TV guide](/news/sunday-tv-january-3-2027-uk/), and the series background in [The Traitors Series 5 start date](/news/the-traitors-2027-start-date-series-5-bbc/). The next Saturday is in the [Jan. 9 TV guide](/news/saturday-tv-january-9-2027-uk/).
 
 ## Which football matches are on TV in the UK on Jan. 2?
 

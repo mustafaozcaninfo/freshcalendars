@@ -3,6 +3,7 @@ title: "Premier League Fixtures Jan. 30-Feb. 1: Man City v Arsenal 11:30 ET"
 description: "Man City v Arsenal is Sun., Jan. 31 at 4:30 p.m. UK time, 11:30 a.m. ET. All 10 kickoffs in UK time and ET, UK channels and a free printable."
 type: news
 publishedAt: "2026-12-16T20:10:00-05:00"
+updatedAt: "2026-12-22T18:55:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["premier league fixtures january 2027", "man city v arsenal kick off time", "premier league fixtures this weekend", "liverpool v everton january 2027"]
@@ -132,7 +133,7 @@ The US channel for each game is not yet announced as of Dec. 16, 2026. The leagu
 
 ## What comes next after Feb. 1?
 
-The previous round is covered in the [Jan. 23-25 fixtures guide](/news/premier-league-fixtures-january-23-25-2027-kickoff-times-tv/), with earlier ones in the [Jan. 16-18 guide](/news/premier-league-fixtures-january-16-18-2027-kickoff-times-tv/) and the [Jan. 5-7 guide](/news/premier-league-fixtures-january-5-7-2027-kickoff-times-tv/). The league's timetable lists live TV picks for Matchweeks 24 to 27, the February games, for the week commencing Dec. 21, 2026. Until then, the games of Saturday, Feb. 6 are not yet announced as TV picks.
+The previous round is covered in the [Jan. 23-25 fixtures guide](/news/premier-league-fixtures-january-23-25-2027-kickoff-times-tv/), with earlier ones in the [Jan. 16-18 guide](/news/premier-league-fixtures-january-16-18-2027-kickoff-times-tv/) and the [Jan. 5-7 guide](/news/premier-league-fixtures-january-5-7-2027-kickoff-times-tv/). The league released the February TV picks on Dec. 22, 2026: the next round, with Arsenal v Liverpool at 4:30 p.m. on Sunday, Feb. 7, is in the [Feb. 5-7 fixtures guide](/news/premier-league-fixtures-february-5-7-2027-kickoff-times-tv/).
 
 ## Premier League Jan. 30-Feb. 1 printable
 

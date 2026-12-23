@@ -182,4 +182,4 @@ Listings for Channel 4, Independent Television (ITV) channel ITV1 and Channel 5 
 
 ## Free Jan. 7 TV planner PDF
 
-The printable planner puts the main BBC One and BBC Two starts from 6pm in UK time and U.S. time zones, with a column for your pick. Mark the date on the [January 2027 printable calendar](/january-calendars.html), or plan the week on a [printable weekly calendar](/printable-weekly-calendar.html). The night before is in the [Wednesday, Jan. 6 TV guide](/news/wednesday-tv-january-6-2027-uk/).
+The printable planner puts the main BBC One and BBC Two starts from 6pm in UK time and U.S. time zones, with a column for your pick. Mark the date on the [January 2027 printable calendar](/january-calendars.html), or plan the week on a [printable weekly calendar](/printable-weekly-calendar.html). The night before is in the [Wednesday, Jan. 6 TV guide](/news/wednesday-tv-january-6-2027-uk/). The next night is in the [Friday, Jan. 8 TV guide](/news/friday-tv-january-8-2027-uk/).
