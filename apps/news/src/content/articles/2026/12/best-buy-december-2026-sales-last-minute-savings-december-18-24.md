@@ -3,7 +3,7 @@ title: "Best Buy December 2026 Sales: Last-Minute Savings Dec. 18-24"
 description: "Best Buy's Last-Minute Savings Event runs Dec. 18-24 with deals under $100. Every December sale window, Dec. 24 cutoffs by hour and a free printable."
 type: news
 publishedAt: "2026-12-14T08:44:00-05:00"
-updatedAt: "2026-12-18T07:35:00-05:00"
+updatedAt: "2026-12-23T15:25:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["best buy december sale 2026", "best buy last minute deals 2026", "best buy last minute savings event 2026", "best buy year end sale 2026"]
@@ -86,6 +86,10 @@ downloads:
     png: "/news/downloads/best-buy-december-2026/best-buy-december-2026-sales-and-cutoffs.png"
     pages: 1
 sources:
+  - title: "Best Buy Return & Exchange Policy"
+    url: "https://www.bestbuy.com/returns"
+    publisher: "Best Buy"
+    date: "2026-12-23"
   - title: "Best Buy keeps the holiday cheer going with deals and fast ways to get your gifts"
     url: "https://corporate.bestbuy.com/2026/holiday-deals/"
     publisher: "Best Buy"
@@ -147,7 +151,7 @@ The Dec. 23 cutoff is the only one given in Central Time; the conversion to 11:3
 
 ## Price match and returns after the sales
 
-Best Buy says that "If the price of a product sold by Best Buy drops during the holiday season, we'll match it." Limitations apply, and Marketplace products are excluded. Best Buy says most purchases made Oct. 30 through Dec. 31 can be returned through Jan. 15, 2027, a Friday; My Best Buy Plus and Total members get until Jan. 31, 2027, a Sunday. The [Best Buy holiday return policy](/news/best-buy-holiday-return-policy-2026-january-15/) story has the full details.
+Best Buy says that "If the price of a product sold by Best Buy drops during the holiday season, we'll match it." Limitations apply, and Marketplace products are excluded. Best Buy's [return policy](https://www.bestbuy.com/returns) says most purchases made Oct. 30 through Dec. 31 can be returned through Jan. 15, 2027, a Friday. My Best Buy Plus and Total members get until Jan. 31, 2027, a Sunday, only for purchases made Oct. 30 to Dec. 3; member purchases on or after Dec. 4 get 60 days, so a Last-Minute Savings buy has its own date on the receipt. The [Best Buy holiday return policy](/news/best-buy-holiday-return-policy-2026-january-15/) story has the full details.
 
 Comparing another chain's sale dates? [Target's holiday deals](/news/target-holiday-deals-december-13-24-2026/) run Dec. 13-24 on a separate schedule. Mark the dates on the [December 2026 printable calendar](/december-calendars.html); the [Christmas date page](/when-is/christmas/) has the holiday itself.
 
