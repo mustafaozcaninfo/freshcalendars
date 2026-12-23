@@ -1,0 +1,470 @@
+{
+ "title": "Return to Form",
+ "editor": "Ian Livengood",
+ "publicationDate": "2026-12-23",
+ "constructors": [
+  "Sam Ezersky"
+ ],
+ "width": 9,
+ "height": 10,
+ "cells": [
+  "L",
+  "O",
+  "W",
+  null,
+  null,
+  null,
+  "F",
+  "O",
+  "L",
+  "I",
+  "B",
+  "I",
+  "S",
+  null,
+  "M",
+  "I",
+  "M",
+  "E",
+  "N",
+  "I",
+  "T",
+  "E",
+  null,
+  "I",
+  "N",
+  "F",
+  "I",
+  null,
+  "S",
+  "H",
+  "A",
+  "D",
+  "I",
+  "N",
+  "G",
+  null,
+  null,
+  null,
+  null,
+  "H",
+  "I",
+  "S",
+  null,
+  null,
+  null,
+  null,
+  "A",
+  "D",
+  "O",
+  "S",
+  null,
+  "B",
+  "R",
+  "A",
+  null,
+  "C",
+  "I",
+  "R",
+  "C",
+  "U",
+  "L",
+  "A",
+  "R",
+  "R",
+  "E",
+  "A",
+  "S",
+  "O",
+  "N",
+  "I",
+  "N",
+  "G",
+  "B",
+  "O",
+  "R",
+  "E",
+  null,
+  "I",
+  "M",
+  "T",
+  "O",
+  "I",
+  "F",
+  "Y",
+  null,
+  null,
+  "S",
+  "P",
+  "O",
+  "T"
+ ],
+ "clues": [
+  {
+   "direction": "Across",
+   "label": "1",
+   "text": "[See next clue]",
+   "cells": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "4",
+   "text": "Follow around",
+   "cells": [
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "7",
+   "text": "Wading bird hidden in \"hibiscus\"",
+   "cells": [
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "9",
+   "text": "Silent performer who might pretend to be trapped in a box",
+   "cells": [
+    14,
+    15,
+    16,
+    17
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "10",
+   "text": "[See next clue]",
+   "cells": [
+    18,
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "11",
+   "text": "Infinite loop",
+   "cells": [
+    23,
+    24,
+    25,
+    26
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "12",
+   "text": "Filling in, as a bubble on a multiple-choice test",
+   "cells": [
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "14",
+   "text": "___ and hers towels",
+   "cells": [
+    39,
+    40,
+    41
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "15",
+   "text": "Big commotions",
+   "cells": [
+    46,
+    47,
+    48,
+    49
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "17",
+   "text": "Undergarment that can get all twisted up in the washing machine",
+   "cells": [
+    51,
+    52,
+    53
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "20",
+   "text": "With 22-Across, certain logical flaw ... or what'll help you figure out how to enter several Across answers?",
+   "cells": [
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "22",
+   "text": "See 20-Across",
+   "cells": [
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "23",
+   "text": "Snoozefest",
+   "cells": [
+    72,
+    73,
+    74,
+    75
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "24",
+   "text": "\"Are you saying that ___ blame?\"",
+   "cells": [
+    77,
+    78,
+    79,
+    80
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "25",
+   "text": "[See next clue]",
+   "cells": [
+    81,
+    82,
+    83
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "26",
+   "text": "Spotify wrapped",
+   "cells": [
+    86,
+    87,
+    88,
+    89
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "1",
+   "text": "___-Manuel Miranda",
+   "cells": [
+    0,
+    9,
+    18
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "2",
+   "text": "Sashes for Japanese robes",
+   "cells": [
+    1,
+    10,
+    19,
+    28
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "3",
+   "text": "Accompanying",
+   "cells": [
+    2,
+    11,
+    20,
+    29
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "4",
+   "text": "Helsinki native",
+   "cells": [
+    6,
+    15,
+    24,
+    33
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "5",
+   "text": "\"Holy @#$%!,\" in a text",
+   "cells": [
+    7,
+    16,
+    25,
+    34
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "6",
+   "text": "Hawaiian garland",
+   "cells": [
+    8,
+    17,
+    26
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "8",
+   "text": "Aquatic creature with an equine-shaped head",
+   "cells": [
+    12,
+    21,
+    30,
+    39,
+    48,
+    57,
+    66,
+    75
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "9",
+   "text": "Nintendo console avatars",
+   "cells": [
+    14,
+    23,
+    32,
+    41
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "13",
+   "text": "Genre for the Bee Gees",
+   "cells": [
+    31,
+    40,
+    49,
+    58,
+    67
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "15",
+   "text": "___ spades (powerful card)",
+   "cells": [
+    46,
+    55,
+    64,
+    73,
+    82
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "16",
+   "text": "\"Dear ...\" book",
+   "cells": [
+    47,
+    56,
+    65,
+    74,
+    83
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "17",
+   "text": "Goodyear flier",
+   "cells": [
+    51,
+    60,
+    69,
+    78,
+    87
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "18",
+   "text": "Made a dash for",
+   "cells": [
+    52,
+    61,
+    70,
+    79,
+    88
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "19",
+   "text": "Specialized vocabulary",
+   "cells": [
+    53,
+    62,
+    71,
+    80,
+    89
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "21",
+   "text": "Sports team outfits, informally",
+   "cells": [
+    59,
+    68,
+    77,
+    86
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "22",
+   "text": "Baseball slugger's stat",
+   "cells": [
+    63,
+    72,
+    81
+   ]
+  }
+ ]
+}
