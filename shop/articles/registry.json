@@ -1626,7 +1626,7 @@
   "primary_query": "best hourly planners for time blocking: slot length and hours compared",
   "cluster": "best-hourly-planners-for-time-blocking",
   "id": 38,
-  "title": "Best Hourly Planners for Time Blocking 2027: Slots and Hours Compared",
+  "title": "Best Hourly Planners for Time Blocking: Slot Length and Hours Compared",
   "enabled": true,
   "published_at": "2026-11-17T12:00:00.000000Z",
   "products": [
@@ -10753,7 +10753,7 @@
  {
   "slug": "day-designer-alternatives",
   "id": 235,
-  "title": "Day Designer Alternatives 2027: 7 Planners by Size and Layout",
+  "title": "Day Designer Alternatives: 7 Planners by Size and Layout",
   "type": "alternatives",
   "primary_query": "day designer alternatives",
   "cluster": "day-designer-alternatives",
@@ -10849,7 +10849,7 @@
  {
   "slug": "blue-sky-planner-alternatives",
   "id": 237,
-  "title": "Blue Sky Planner Alternatives 2027: 7 Weekly Planners by Size",
+  "title": "Blue Sky Planner Alternatives: 7 Weekly Planners by Size and Cover",
   "type": "alternatives",
   "primary_query": "blue sky planner alternatives",
   "cluster": "blue-sky-planner-alternatives",
@@ -11415,7 +11415,7 @@
  {
   "slug": "appointment-books-under-15",
   "id": 249,
-  "title": "2027 Appointment Book Under $15: 8 Dated and Undated Picks by Slot",
+  "title": "Appointment Book Under $15: 8 Dated and Undated Picks by Slot",
   "type": "price",
   "primary_query": "appointment book under $15",
   "cluster": "appointment-books-under-15",
@@ -11996,7 +11996,7 @@
  {
   "slug": "hourly-planners-30-minute-slots",
   "id": 260,
-  "title": "Hourly Planner With 30 Minute Slots 2027: 11 Books by Row Count",
+  "title": "Hourly Planner With 30 Minute Slots: 11 Books by Row Count",
   "type": "best",
   "primary_query": "hourly planner with 30 minute slots",
   "cluster": "hourly-30-minute-slots",
@@ -12050,7 +12050,7 @@
  {
   "slug": "moleskine-daily-planner-alternatives",
   "id": 261,
-  "title": "Moleskine Daily Planner Alternatives 2027: Price per 100 Pages",
+  "title": "Moleskine Daily Planner Alternatives: Price per 100 Pages",
   "type": "alternatives",
   "primary_query": "moleskine daily planner alternatives",
   "cluster": "moleskine-daily-planner-alternatives",
@@ -12100,7 +12100,7 @@
  {
   "slug": "weekly-planners-8-5-x-11-under-20",
   "id": 262,
-  "title": "2027 8.5 x 11 Weekly Planner Under $20: 11 Dated, 1 Undated",
+  "title": "8.5 x 11 Weekly Planner Under $20: 11 Dated, 1 Undated",
   "type": "price",
   "primary_query": "8.5 x 11 weekly planner under $20",
   "cluster": "letter-size-weekly-under-20",
@@ -12167,7 +12167,7 @@
  {
   "slug": "franklincovey-planner-alternatives",
   "id": 263,
-  "title": "FranklinCovey Planner Alternatives 2027: 9 Daily Planners Compared",
+  "title": "FranklinCovey Planner Alternatives: 9 Daily Planners Compared",
   "type": "alternatives",
   "primary_query": "franklincovey planner alternatives",
   "cluster": "franklincovey-planner-alternatives",
@@ -12227,7 +12227,7 @@
  {
   "slug": "bloom-daily-planners-alternatives",
   "id": 264,
-  "title": "Bloom Daily Planners Alternatives 2027: 8 A5 Planners Compared",
+  "title": "Bloom Daily Planners Alternatives: 8 A5 Planners Compared",
   "type": "alternatives",
   "primary_query": "bloom daily planners alternatives",
   "cluster": "bloom-daily-planners-alternatives",
@@ -12351,7 +12351,7 @@
  {
   "slug": "five-year-monthly-planners",
   "id": 266,
-  "title": "5 Year Monthly Planner 2027-2031: 10 Picks by Size, Block and Cost",
+  "title": "5 Year Monthly Planner: 10 Picks by Size, Block and Cost",
   "type": "best",
   "primary_query": "5 year monthly planner",
   "cluster": "five-year-monthly-planner",
@@ -12594,7 +12594,7 @@
  {
   "slug": "moleskine-pocket-planner-alternatives",
   "id": 270,
-  "title": "Moleskine Pocket Planner Alternatives 2027: 7 by Page Area",
+  "title": "Moleskine Pocket Planner Alternatives: 7 by Page Area",
   "type": "alternatives",
   "primary_query": "moleskine pocket planner alternatives",
   "cluster": "moleskine-pocket-planner-alternatives",
@@ -12705,7 +12705,7 @@
  {
   "slug": "leuchtturm1917-daily-planner-alternatives",
   "id": 272,
-  "title": "Leuchtturm1917 Daily Planner Alternatives 2027: 9 Priced by Page",
+  "title": "Leuchtturm1917 Daily Planner Alternatives: 9 Priced by Page",
   "type": "alternatives",
   "primary_query": "leuchtturm1917 daily planner alternatives",
   "cluster": "leuchtturm1917-daily-planner-alternatives",
@@ -12895,7 +12895,7 @@
  {
   "slug": "at-a-glance-vs-blue-sky-planners",
   "id": 276,
-  "title": "AT-A-GLANCE vs Blue Sky Planner 2027: 12 Monthly Views Against 18",
+  "title": "AT-A-GLANCE vs Blue Sky Planner: 12 Monthly Views Against 18",
   "type": "versus",
   "primary_query": "at-a-glance vs blue sky planner",
   "cluster": "at-a-glance-vs-blue-sky",
@@ -12972,7 +12972,7 @@
  {
   "slug": "papier-planner-alternatives",
   "id": 278,
-  "title": "Papier Planner Alternatives 2027: 9 Hardcovers, Priced by Week",
+  "title": "Papier Planner Alternatives: 9 Hardcovers, Priced by Week",
   "type": "alternatives",
   "primary_query": "papier planner alternatives",
   "cluster": "papier-planner-alternatives",
@@ -13204,7 +13204,7 @@
  {
   "slug": "5-x-8-weekly-planners-under-20",
   "id": 282,
-  "title": "2027 5 x 8 Weekly Planners Under $20: Cost per Month Compared",
+  "title": "5 x 8 Weekly Planners Under $20: Cost per Month Compared",
   "type": "price",
   "primary_query": "5 x 8 weekly planner 2027 under $20",
   "cluster": "5-x-8-weekly-planner-under-20",
@@ -13501,7 +13501,7 @@
  {
   "slug": "9-x-11-monthly-planners-under-15",
   "id": 288,
-  "title": "2027 9 x 11 Monthly Planners Under $15: Cost per Month for 10",
+  "title": "9 x 11 Monthly Planners Under $15: Cost per Month for 10",
   "type": "price",
   "primary_query": "9 x 11 monthly planners under $15",
   "cluster": "9-x-11-monthly-planners-under-15",
@@ -13555,7 +13555,7 @@
  {
   "slug": "15-month-planners-under-20",
   "id": 289,
-  "title": "2027 15 Month Planners Under $20: 8 Books Covering 13 to 15 Months",
+  "title": "15 Month Planners Under $20: 8 Books Covering 13 to 15 Months",
   "type": "price",
   "primary_query": "15 month planners under $20",
   "cluster": "15-month-planners-under-20",
@@ -13968,15 +13968,17 @@
    11803
   ],
   "h2": [
-   "How we chose these Dragon Touch alternatives",
-   "What do Dragon Touch listings promise?",
-   "Does the Dragon Touch digital calendar need a subscription?",
-   "Which Dragon Touch alternatives match the 10.1 and 15.6 inch sizes?",
-   "Which Dragon Touch alternatives match the 21.5 inch size?",
-   "Does the Dragon Touch calendar sync with Google and Apple calendars?",
-   "What is the cheapest alternative to a Dragon Touch digital calendar?",
-   "When is a Dragon Touch calendar still the right buy?",
-   "Which size should you compare, and what can paper cover?"
+   "How we chose these alternatives",
+   "How do the prices and fee wording compare?",
+   "10 inches: a small screen next to the Dragon Touch 10 in",
+   "15.6 inches: three screens against the Dragon Touch 15.6 in",
+   "21.5 inches: four screens against the Dragon Touch 21.5 in",
+   "Does a Dragon Touch digital calendar need a subscription?",
+   "Which calendars sync with Google and Apple?",
+   "What is the lowest-priced Dragon Touch alternative?",
+   "When is a Dragon Touch still the right buy?",
+   "Which size should you buy?",
+   "What can a paper calendar still cover?"
   ],
   "related": [
    "skylight-calendar-vs-dragon-touch",
@@ -13987,17 +13989,17 @@
   "published_at": "2026-12-14T09:31:10.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-14",
-  "refresh_by": "2027-01-13",
+  "price_checked": "2026-12-23",
+  "refresh_by": "2027-01-20",
   "prices": {
-   "5108": 279.99,
+   "5108": 219.99,
    "6071": 119.99,
-   "9658": 219.98,
+   "9658": 199.99,
    "9667": 49.99,
    "10050": 299.99,
-   "10337": 154.99,
-   "11372": 192.99,
-   "11803": 259.99
+   "10337": 139.99,
+   "11372": 134.99,
+   "11803": 219.99
   }
  },
  {
@@ -14104,7 +14106,7 @@
  {
   "slug": "hardcover-planners-under-20",
   "id": 300,
-  "title": "2027 Hardcover Planner Under $20: 10 Picks by Size and Cost per Month",
+  "title": "Hardcover Planner Under $20: 10 Picks by Size and Cost per Month",
   "type": "price",
   "primary_query": "hardcover planner under 20",
   "cluster": "hardcover-planners-under-20",
@@ -15581,6 +15583,109 @@
    "11373": 134.99,
    "13446": 129.99,
    "14456": 59.99
+  }
+ },
+ {
+  "slug": "apolosign-digital-calendar-alternatives",
+  "id": 327,
+  "title": "Apolosign Digital Calendar Alternatives: 9 Screens in 3 Sizes",
+  "type": "alternatives",
+  "primary_query": "apolosign digital calendar alternatives",
+  "cluster": "apolosign-digital-calendar-alternatives",
+  "products": [
+   9663,
+   9679,
+   9685,
+   10355,
+   10359,
+   10834,
+   11362,
+   11363,
+   11391
+  ],
+  "h2": [
+   "How we chose",
+   "Do these alternatives charge a monthly subscription?",
+   "Which 15.6-inch calendar can replace an Apolosign?",
+   "Which 21.5-inch calendar is the closest swap?",
+   "Which 27-inch calendar costs the least next to Apolosign?",
+   "How much storage and memory do you give up?",
+   "Which size should you hang: 15.6, 21.5 or 27 inches?",
+   "When is Apolosign still the right buy?",
+   "Do you still need a paper calendar as backup?"
+  ],
+  "related": [
+   "21-inch-digital-calendars-no-subscription",
+   "15-inch-digital-calendars-no-subscription",
+   "digital-calendars-without-subscription"
+  ],
+  "image": "https://images.pexels.com/photos/38568/apple-imac-ipad-workplace-38568.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "published_at": "2026-12-23T09:33:01.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-23",
+  "refresh_by": "2027-01-20",
+  "prices": {
+   "9663": 299.99,
+   "9679": 189.0,
+   "9685": 213.99,
+   "10355": 259.99,
+   "10359": 169.0,
+   "10834": 169.99,
+   "11362": 399.99,
+   "11363": 299.99,
+   "11391": 195.99
+  }
+ },
+ {
+  "slug": "hearth-display-alternatives-no-subscription",
+  "id": 328,
+  "title": "Hearth Display Alternatives, No Subscription: 8 Wall Screens",
+  "type": "alternatives",
+  "primary_query": "hearth display alternative no subscription",
+  "cluster": "hearth-display-alternatives-no-subscription",
+  "products": [
+   9963,
+   10334,
+   10354,
+   10356,
+   11361,
+   11365,
+   11379,
+   11387
+  ],
+  "h2": [
+   "How we chose",
+   "Eight screens beside Hearth, with the words each listing uses",
+   "Does Hearth Display work without a subscription?",
+   "What does a Hearth membership cost over three years?",
+   "Which Hearth Display alternative matches its 27 inch screen?",
+   "Should you go bigger than Hearth with a 32 inch screen?",
+   "Can a 21.5 inch screen stand in for Hearth Display?",
+   "What does \"no subscription\" mean on these eight listings?",
+   "When does buying the Hearth Display itself still make sense?",
+   "Can paper cover the job while you decide?"
+  ],
+  "related": [
+   "hearth-display-alternatives",
+   "skylight-calendar-vs-hearth-display",
+   "digital-calendars-without-subscription"
+  ],
+  "image": "https://images.unsplash.com/photo-1493934558415-9d19f0b2b4d2?ixid=M3w5NTExMTl8MHwxfHNlYXJjaHwxfHxmYW1pbHklMjBjYWxlbmRhciUyMHdhbGwlMjBoYWxsd2F5fGVufDF8MHx8fDE3OTgwMTg0MDd8MA&ixlib=rb-4.1.0&w=2400&fit=max&q=85&fm=jpg",
+  "published_at": "2026-12-23T09:33:26.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-23",
+  "refresh_by": "2027-01-20",
+  "prices": {
+   "9963": 369.99,
+   "10334": 299.99,
+   "10354": 422.99,
+   "10356": 259.99,
+   "11361": 299.99,
+   "11365": 529.99,
+   "11379": 399.99,
+   "11387": 199.99
   }
  }
 ]

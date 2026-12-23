@@ -136,5 +136,7 @@
  "three-year-monthly-planners-under-15": {"say": "For 36 months in one book, see [2027-2029 three year monthly planners under $15].", "from": ["two-year-monthly-planners-under-10", "five-year-monthly-planners"]},
  "vertical-weekly-planners": {"say": "For the books that set each day in a column, see [vertical weekly planners for 2027].", "from": ["weekly-planners-with-hourly-time-slots", "vertical-vs-horizontal-weekly-planner-layout"]},
  "planners-with-pen-loop-under-15": {"say": "For books with a place for the pen, see [2027 planners with a pen loop under $15].", "from": ["hardcover-planners-under-20", "pocket-planners-under-10"]},
- "softcover-planners-under-20": {"say": "For flexible covers, see [2027 softcover planners under $20].", "from": ["hardcover-planners-under-20", "5-x-8-weekly-planners-under-20"]}
+ "softcover-planners-under-20": {"say": "For flexible covers, see [2027 softcover planners under $20].", "from": ["hardcover-planners-under-20", "5-x-8-weekly-planners-under-20"]},
+ "apolosign-digital-calendar-alternatives": {"say": "If an Apolosign screen was on your list, see [nine Apolosign alternatives in its three sizes].", "from": ["cozyla-calendar-alternatives", "27-inch-digital-calendars-no-subscription"]},
+ "hearth-display-alternatives-no-subscription": {"say": "For screens whose listings word a no-subscription line, see [Hearth Display alternatives with no subscription].", "from": ["hearth-display-alternatives", "skylight-calendar-vs-hearth-display"]}
 }
