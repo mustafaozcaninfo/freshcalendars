@@ -119,7 +119,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas/"
     label: "When is Christmas 2026?"
-related: [taco-bell-christmas-day-2026-open-hours, holiday-menus-2026-every-chain-tracker, burger-king-peanuts-holiday-menu-2026-december-1]
+related: [taco-bell-new-menu-january-2027-luxe-value-prices, taco-bell-christmas-day-2026-open-hours, holiday-menus-2026-every-chain-tracker]
 downloads:
   - group: "Taco Bell December 2026 Menu Dates printables"
     title: "Taco Bell December 2026 Menu Dates: Horchata, Plush, Flamin' Hot"
