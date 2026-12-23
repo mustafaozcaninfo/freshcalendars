@@ -1,9 +1,9 @@
 ---
 title: "Hy-Vee Christmas Meals 2026: Order by Dec. 22, Pickup by 4 p.m."
-description: "Hy-Vee takes Christmas meal orders until 11:59 p.m. Dec. 22; pickup runs to 4 p.m. Dec. 24. Week table with weekdays and a free printable PDF."
+description: "Hy-Vee's premade Christmas meal ordering closed at 11:59 p.m. Dec. 22. Pickup runs to 4 p.m. Dec. 24, the last day of the $35 Holiday Meal Deal."
 type: news
 publishedAt: "2026-12-14T06:00:00-05:00"
-updatedAt: "2026-12-14T06:00:00-05:00"
+updatedAt: "2026-12-23T13:35:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["hy-vee christmas dinner 2026", "hy-vee holiday meals christmas", "hy-vee christmas meal order deadline", "is hy-vee open christmas day 2026"]
@@ -20,8 +20,8 @@ assets:
     title: "Hy-Vee Christmas Meals 2026: Order and Pickup Dates"
     subtitle: "Christmas week at Hy-Vee, Dec. 13 to 25, 2026"
     note: "Source: Hy-Vee corporate newsroom, release of Oct. 29, 2026, and the 12 Deals of Christmas page, Dec. 13, 2026. The Christmas Eve closing time is not announced."
-    description: "One page with the Hy-Vee Christmas 2026 order-by day, Christmas Eve pickup time, store closing day and deal windows, with weekdays."
-    alt: "Printable table of Hy-Vee Christmas 2026 dates: order by Dec. 22, pickup until 4 p.m. Dec. 24, stores closed Dec. 25"
+    description: "One page with the Hy-Vee Christmas 2026 order closing day, Christmas Eve pickup time, store closing day and deal windows, with weekdays."
+    alt: "Printable table of Hy-Vee Christmas 2026 dates: ordering closed Dec. 22, pickup until 4 p.m. Dec. 24, stores closed Dec. 25"
     data:
       columns:
         - { key: day, label: "Date" }
@@ -30,7 +30,7 @@ assets:
         - cells: { day: "Sun., Dec. 13 to Thu., Dec. 24", what: "12 Deals of Christmas window; limits apply" }
           src: 2
           quote: "Valid Dec. 13–24. Limits apply."
-        - cells: { day: "Tue., Dec. 22, 11:59 p.m.", what: "Last time to order a premade Christmas meal" }
+        - cells: { day: "Tue., Dec. 22, 11:59 p.m.", what: "Premade Christmas meal ordering closed" }
           src: 1
           quote: "until 11:59 p.m. on Dec. 22 for Christmas."
         - cells: { day: "Thu., Dec. 24, 4 p.m.", what: "Premade meal pickup ends" }
@@ -61,13 +61,13 @@ hero:
     author: "Runner1928"
     authorUrl: "https://commons.wikimedia.org/wiki/User:Runner1928"
 summary:
-  - "Hy-Vee's premade Christmas meals can be ordered until 11:59 p.m. on Tuesday, Dec. 22, 2026, and picked up until 4 p.m. on Christmas Eve, Thursday, Dec. 24."
-  - "Premade meals are for parties of 2 to 12 and include a choice of protein with prepared sides that only need reheating."
+  - "Ordering for Hy-Vee's premade Christmas meals closed at 11:59 p.m. on Tuesday, Dec. 22, 2026; meals already ordered can be picked up until 4 p.m. on Thursday, Dec. 24."
+  - "The premade meals are for parties of 2 to 12 and include a choice of protein with prepared sides that only need reheating."
   - "The Holiday Meal Deal feeds 10 for under $35 and runs in-store and online through Dec. 24; the Gluten-Free version costs $50 or less."
   - "All Hy-Vee stores are closed on Christmas Day, Friday, Dec. 25. The Christmas Eve closing time is not announced."
 faq:
-  - q: "What is the Hy-Vee Christmas meal order deadline in 2026?"
-    a: "Hy-Vee's Oct. 29, 2026 release says premade Holiday Meals can be ordered until 11:59 p.m. on Dec. 22 for Christmas. Dec. 22, 2026 is a Tuesday."
+  - q: "Can you still order a Hy-Vee premade Christmas meal for 2026?"
+    a: "No. Under Hy-Vee's Oct. 29, 2026 release, ordering for Christmas ran until 11:59 p.m. on Tuesday, Dec. 22. Hy-Vee has announced no extension."
   - q: "Is Hy-Vee open on Christmas Day 2026?"
     a: "No. Hy-Vee says all of its stores will be closed on Thanksgiving Day and Christmas Day. Christmas Day 2026 is Friday, Dec. 25."
   - q: "Does the $35 Holiday Meal Deal cover Christmas?"
@@ -86,6 +86,10 @@ sources:
   - title: "Elevated Holiday Feast, Serves 8-12"
     url: "https://hy-vee.com/shop/Elevated-Holiday-Feast-Serves-8-12-P12682C175.aspx"
     publisher: "Hy-Vee"
+  - title: "HyVee announces all retail locations will be closed Christmas Day"
+    url: "https://www.kttc.com/2025/12/24/hyvee-announces-all-retail-locations-will-be-closed-christmas-day/"
+    publisher: "KTTC"
+    date: "2025-12-24"
 internalLinks:
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
@@ -95,35 +99,35 @@ related: [is-hy-vee-open-christmas-day-2026-christmas-eve-hours, publix-christma
 downloads:
   - group: "Hy-Vee Christmas Meals 2026 printables"
     title: "Hy-Vee Christmas Meals 2026: Order and Pickup Dates"
-    description: "One page with the Hy-Vee Christmas 2026 order-by day, Christmas Eve pickup time, store closing day and deal windows, with weekdays."
+    description: "One page with the Hy-Vee Christmas 2026 order closing day, Christmas Eve pickup time, store closing day and deal windows, with weekdays."
     preview: ../../../../assets/news/hy-vee-christmas-meals-2026/hy-vee-christmas-meals-2026-dates.png
-    alt: "Printable table of Hy-Vee Christmas 2026 dates: order by Dec. 22, pickup until 4 p.m. Dec. 24, stores closed Dec. 25"
+    alt: "Printable table of Hy-Vee Christmas 2026 dates: ordering closed Dec. 22, pickup until 4 p.m. Dec. 24, stores closed Dec. 25"
     pdf: "/news/downloads/hy-vee-christmas-meals-2026/hy-vee-christmas-meals-2026-dates.pdf"
     png: "/news/downloads/hy-vee-christmas-meals-2026/hy-vee-christmas-meals-2026-dates.png"
     pages: 1
 draft: false
 ---
 
-**Hy-Vee says in its Oct. 29, 2026 newsroom release that premade Christmas meals can be ordered until 11:59 p.m. on Tuesday, Dec. 22, and picked up until 4 p.m. on Christmas Eve, Thursday, Dec. 24.** The same release says all Hy-Vee stores will be closed on Christmas Day, Friday, Dec. 25. The week below puts those dates, the $35 Holiday Meal Deal and the 12 Deals of Christmas window on one table.
+**Ordering for Hy-Vee's premade Christmas meals closed at 11:59 p.m. on Tuesday, Dec. 22, 2026, the deadline set in the company's Oct. 29 newsroom release.** Meals already ordered can be picked up until 4 p.m. on Christmas Eve, Thursday, Dec. 24. Hy-Vee has announced no extension, and all of its stores will be closed on Christmas Day, Friday, Dec. 25.
 
-## Hy-Vee Christmas week dates to mark
+## What can you still get at Hy-Vee before Christmas?
 
-Weekdays are computed for 2026. Every date and time comes from Hy-Vee's release or its 12 Deals of Christmas page.
+The $35 Holiday Meal Deal runs in-store and online through Thursday, Dec. 24. The 12 Deals of Christmas also end that day, with a pizza offer for Dec. 24 only.
+
+## Hy-Vee Christmas week dates
 
 | Date | What happens | Source |
 |---|---|---|
 | Sun., Dec. 13 to Thu., Dec. 24 | 12 Deals of Christmas window; "Limits apply." | 12 Deals page |
-| Tue., Dec. 22, 11:59 p.m. | Last time to order a premade Christmas meal | Oct. 29 release |
+| Tue., Dec. 22, 11:59 p.m. | Premade Christmas meal ordering closed | Oct. 29 release |
 | Thu., Dec. 24, 4 p.m. | Premade meal pickup ends | Oct. 29 release |
 | Thu., Dec. 24 | Last day of the Holiday Meal Deal | Oct. 29 release |
 | Thu., Dec. 24 | Day 12 deal: 14-in. Mia Italian single-topping pizza, $5.99 | 12 Deals page |
 | Fri., Dec. 25 | All Hy-Vee stores closed | Oct. 29 release |
 
-The order deadline leaves eight days from Dec. 14 to Dec. 22. Hy-Vee gives the deadline as a time of day, 11:59 p.m., so an order placed on Dec. 22 itself counts.
-
 ## What do Hy-Vee's premade Christmas meals include?
 
-Hy-Vee's release says the meals "are available for parties of 2 to 12 and include a choice of protein with prepared sides that only require reheating." The release gives party sizes, not meal names or prices; those are set in Hy-Vee's online ordering, so check the price for your store when you order.
+Hy-Vee's release says the meals "are available for parties of 2 to 12 and include a choice of protein with prepared sides that only require reheating." The release gives party sizes, not meal names or prices; those are set in Hy-Vee's online ordering.
 
 One related product page shows what a larger meal can look like. Hy-Vee's [Elevated Holiday Feast, Serves 8-12](https://hy-vee.com/shop/Elevated-Holiday-Feast-Serves-8-12-P12682C175.aspx) lists "Crowd's Choice Gourmet Ham & Turkey, Serves 12 (Heat & Eat)". The page shows no price.
 
@@ -144,14 +148,14 @@ Hy-Vee's 12 Deals of Christmas page says "Valid Dec. 13–24. Limits apply." It 
 
 ## Is Hy-Vee open on Christmas Day 2026?
 
-No. Hy-Vee's release says "all Hy-Vee stores will be closed on Thanksgiving Day and Christmas Day." Christmas Day 2026 is Friday, Dec. 25, which is why the pickup window ends on Christmas Eve. Hy-Vee has not announced a Christmas Eve 2026 closing time in the pages read, so confirm your store's time before you go. Our [Hy-Vee Christmas Day and Christmas Eve hours story](/news/is-hy-vee-open-christmas-day-2026-christmas-eve-hours/) covers store hours, and the [Christmas 2026 date page](/when-is/christmas/) has the calendar.
+No. Hy-Vee's release says "all Hy-Vee stores will be closed on Thanksgiving Day and Christmas Day." Christmas Day 2026 is Friday, Dec. 25, which is why the pickup window ends on Christmas Eve. Hy-Vee has not announced a Christmas Eve 2026 closing time, so confirm your store's time before you go. In 2025, many stores closed early on Christmas Eve, [KTTC reported](https://www.kttc.com/2025/12/24/hyvee-announces-all-retail-locations-will-be-closed-christmas-day/) on Dec. 24, 2025, without giving one closing time. Our [Hy-Vee Christmas Day and Christmas Eve hours story](/news/is-hy-vee-open-christmas-day-2026-christmas-eve-hours/) covers store hours, and the [Christmas 2026 date page](/when-is/christmas/) has the calendar.
 
 For other grocers, see [Publix's 48-hour Christmas dinner rule](/news/publix-christmas-dinner-2026-holiday-meals-48-hours/) and [Safeway's Christmas dinner order-by dates](/news/safeway-christmas-dinner-2026-order-by-dates-holiday-meals/).
 
 ## Print the Hy-Vee Christmas dates sheet
 
-The free one-page PDF lists the dates in the table above with weekdays and a line to write your store's pickup time. Mark Dec. 22 on a [December 2026 printable calendar](/december-calendars.html) as well.
+The free one-page PDF lists the dates in the table above with weekdays and a line to write your store's pickup time. Mark the Dec. 24 pickup on a [December 2026 printable calendar](/december-calendars.html) as well.
 
 ## What Hy-Vee has not announced
 
-Not announced in the pages read: premade meal names and prices, and the Christmas Eve 2026 store closing time.
+Hy-Vee has not announced a Christmas Eve 2026 store closing time or New Year's hours. Its release gives no premade meal names or prices.
