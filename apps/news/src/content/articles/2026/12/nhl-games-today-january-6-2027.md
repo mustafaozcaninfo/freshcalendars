@@ -78,7 +78,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [nhl-games-today-january-4-2027, sports-on-tv-today-january-6-2027, montreal-canadiens-schedule-january-2027-game-times-tv-printable]
+related: [nhl-games-today-january-13-2027, sports-on-tv-today-january-6-2027, montreal-canadiens-schedule-january-2027-game-times-tv-printable]
 draft: false
 ---
 
