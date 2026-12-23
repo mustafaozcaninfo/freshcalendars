@@ -36,13 +36,13 @@ assets:
         - cells: { day: "Fri., Dec. 25", pickup: "All stores closed", order: "No pickup" }
           src: 1
           quote: "Dec. 25: All stores are closed"
-        - cells: { day: "Sat., Dec. 26", pickup: "Opens at 11 a.m.", order: "11 a.m. Fri., Dec. 25, for an 11 a.m. pickup" }
+        - cells: { day: "Sat., Dec. 26", pickup: "Open at 11 a.m.", order: "11 a.m. Fri., Dec. 25, for an 11 a.m. pickup" }
           src: 1
           quote: "Dec. 26: Meals 2GO and Catering open at 11am"
         - cells: { day: "Thu., Dec. 31", pickup: "10 a.m. to 6 p.m.", order: "10 a.m. to 6 p.m. Wed., Dec. 30, matching your pickup time" }
           src: 1
           quote: "Dec. 31: Pickup is 10am–6pm"
-        - cells: { day: "Fri., Jan. 1", pickup: "Opens at 11 a.m.", order: "11 a.m. Thu., Dec. 31, for an 11 a.m. pickup" }
+        - cells: { day: "Fri., Jan. 1", pickup: "Open at 11 a.m.", order: "11 a.m. Thu., Dec. 31, for an 11 a.m. pickup" }
           src: 1
           quote: "Jan. 1: Meals 2GO and Catering open at 11am"
       note: "Orders are taken while supplies last. Write your pickup day, time and order number here."
