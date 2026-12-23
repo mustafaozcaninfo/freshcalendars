@@ -1,11 +1,6 @@
 {
   "experiments": [
     {
-      "slug": "saint-louis-public-schools-calendar-2026-27",
-      "changedAt": "2026-12-06",
-      "what": "title: \"SLPS Calendar 2026-27: Winter Break Dec. 21-Jan. 1, Last Day May 27\" → \"SLPS Calendar 2026-27: Printable PDF, Winter Break Dec. 21-Jan. 1\"; description as briefed; lede ends with a link to the printable PDF; all dates rechecked against the district PDF, unchanged; slps.org/calendar 403"
-    },
-    {
       "slug": "boxing-schedule-december-2026-fight-dates-times",
       "changedAt": "2026-12-07",
       "kind": "ux",
