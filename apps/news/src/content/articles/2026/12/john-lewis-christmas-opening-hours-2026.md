@@ -3,7 +3,7 @@ title: "John Lewis Christmas Opening Hours 2026: Oxford Street Shut Boxing Day"
 description: "John Lewis says only Trafford and Stratford City shops open on Boxing Day 2026; the rest reopen Dec. 27. Oxford Street Christmas Eve: 10am to 6pm."
 type: news
 publishedAt: "2026-12-07T06:10:00-05:00"
-updatedAt: "2026-12-22T15:25:00-05:00"
+updatedAt: "2026-12-23T15:25:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["john lewis christmas opening hours 2026", "is john lewis open on boxing day 2026", "john lewis christmas eve closing time", "john lewis click and collect christmas 2026"]
@@ -81,7 +81,7 @@ faq:
   - q: "Is John Lewis open on Christmas Day 2026?"
     a: "John Lewis has not said. The Oxford Street list has no Christmas Day row. Christmas Day is Friday, Dec. 25."
   - q: "When is the John Lewis Click & Collect deadline for Christmas 2026?"
-    a: "John Lewis Click & Collect orders must be placed by 6pm on Dec. 23 for collection by store closing time on Dec. 24. Local collection points closed orders at 4pm on Dec. 21, and Waitrose Click & Collect closes at 10am on Dec. 23."
+    a: "John Lewis Click & Collect orders must be placed by 6pm on Dec. 23 for collection by store closing time on Dec. 24. Local collection points closed orders at 4pm on Dec. 21, and Waitrose Click & Collect closes at 4pm on Dec. 23."
   - q: "How do I check my John Lewis shop's hours?"
     a: "Use the shop page under Our shops on johnlewis.com. Hours for 2026 had not been posted for most shops when this was written."
 sources:
@@ -183,7 +183,7 @@ These come from John Lewis's [Christmas delivery schedule](https://www.johnlewis
 | Same day evening delivery (selected postcodes inside the M25) | Mon., Dec. 21, 10am | By 10pm on Tue., Dec. 22 |
 | John Lewis Click & Collect | Wed., Dec. 23, 6pm | Store closing time, Thu., Dec. 24 |
 | Local collection points | Mon., Dec. 21, 4pm | By 6pm on Thu., Dec. 24 |
-| Waitrose Click & Collect | Wed., Dec. 23, 10am | Store closing time, Thu., Dec. 24 |
+| Waitrose Click & Collect | Wed., Dec. 23, 4pm | Store closing time, Thu., Dec. 24 |
 
 John Lewis says the dates are subject to change depending on demand. Click & Collect pickup ends at the closing time of your shop, so the Christmas Eve hours above set the real deadline.
 
