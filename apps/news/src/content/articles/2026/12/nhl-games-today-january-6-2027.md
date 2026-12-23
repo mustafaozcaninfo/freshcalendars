@@ -99,20 +99,20 @@ Listed channel codes include (ALT), (ABTV), (MNMT) and (NBCSCA).
 
 ## Boston at Montreal on TNT opens a four-game Wednesday
 
-Four games. Eight teams. After the 7:30 p.m. ET start at Centre Bell, the next puck drop is two hours later, when Ottawa visits Colorado at 9:30 p.m. ET. Washington at Los Angeles and Dallas at San Jose follow half an hour after that.
+Four games. Eight teams. After the 7:30 p.m. ET start at Centre Bell, the next puck drop is two hours later, when Ottawa visits Colorado at 9:30 p.m. ET. Washington at Los Angeles and Dallas at San Jose follow half an hour after that, so a viewer on the West Coast can watch both of the late games after dinner, at 7:00 p.m. Pacific Time, while fans in the East stay up past 10:00 p.m.
 
 Ottawa has 51 points, the most among the eight teams playing, in the NHL's standings data read Dec. 23. Games played between Dec. 23 and the night of Jan. 6 can still change that order before puck drop in Montreal. For the rest of Montreal's month, see the [Canadiens January 2027 schedule](/news/montreal-canadiens-schedule-january-2027-game-times-tv-printable/).
 
 ## TNT, Prime Video and Canadian channels for Jan. 6
 
-All four games have a U.S. listing. The NHL's data shows these:
+Each game has a U.S. channel:
 
 - Bruins at Canadiens: TNT and HBO Max
 - Senators at Avalanche: ALT
 - Capitals at Kings: ABTV and MNMT
 - Stars at Sharks: Prime Video and NBCSCA
 
-Two games carry a Canadian listing. Bruins at Canadiens is on Prime, and Senators at Avalanche is on TSN5 and RDS2. No ESPN, ABC or NHL Network telecast appears on the date. Listings can change, so check your provider for the channel where you live.
+Two games carry a Canadian listing. Bruins at Canadiens is on Prime, and Senators at Avalanche is on TSN5 and RDS2. No ESPN game. No ABC game. Listings can change, so check your provider for the channel where you live.
 
 ## Printable sheet for Wednesday's four matchups
 
