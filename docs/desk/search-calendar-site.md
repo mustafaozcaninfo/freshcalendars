@@ -2,6 +2,12 @@
 
 Written by the search desk (`s`) for pages outside `/news/` (printable calendars, `/when-is/`, holiday pages). They come from the generator (shared code), so the desk files no update item: each entry names the page, the query, the position and click rate, and the title, description or H1 template change it suggests. Newest first. The manager makes the change in `packages/generator` and strikes the entry.
 
+## 2026-12-23 (search desk, morning)
+
+- **Gate PASS; /news/ web 2,011 clicks and 311,232 impressions (Dec. 14-20) against 1,322 and 210,221 the week before (+52% clicks, +48% impressions).** Image 203 clicks on 77,487 impressions (clicks -10% on 225); Discover still 0. Index sample 57 of 64 (89%); all 7 misses are noindex puzzle pages. Sitemaps 0 errors (news sitemap 100 URLs). Manual actions and security issues still need the owner's check in Search Console.
+- Calendar site web 634 clicks and 99,622 impressions (Dec. 14-20) against 637 and 82,605, still mixed with shop.freshcalendars.com pages. "what day is it" → /calendar-tools/day-of-year/ 30,912 at 6.7, 20 clicks, a query Google answers itself; "bank holiday dates" → /uk-holidays/ 1,719 at 6.6, 0 clicks (Google shows the list). No template change proposed.
+- **Experiment file at 22**: SLPS closed flat (0 clicks in both windows, impressions 380 → 513, position 11 → 11.6), 0 started. No brief filed: the only new rows are the Home Alone TV schedule ("when is home alone on tv 2026", 1,080 at 3.8, 50 clicks, airings Dec. 24-25, too close to its date) and the Shutterfly image gap (deadline Dec. 21 passed); every other candidate is in an experiment, past or within days of its date, or a query Google answers itself.
+
 ## 2026-12-22 (search desk, morning)
 
 - **Gate PASS; /news/ web 1,890 clicks and 300,971 impressions (Dec. 13-19) against 1,299 and 197,444 the week before (+45% clicks).** Image 211 clicks on 77,538 impressions; Discover still 0. Index sample 58 of 64 (91%); all 6 misses are noindex puzzle pages. Sitemaps 0 errors (news sitemap 108 URLs). Manual actions and security issues still need the owner's check in Search Console.
