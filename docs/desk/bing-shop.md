@@ -1,12 +1,11 @@
 # Bing Webmaster Tools, shop (generated, do not edit)
 
-Read 2026-12-22 16:44 UTC for https://shop.freshcalendars.com/. "In index" is the number of the shop's pages Bing holds; ChatGPT search takes its sources from Bing. Bing's data lags a few days. Source: `scripts/news-bing.mjs`, daily.
+Read 2026-12-23 09:15 UTC for https://shop.freshcalendars.com/. "In index" is the number of the shop's pages Bing holds; ChatGPT search takes its sources from Bing. Bing's data lags a few days. Source: `scripts/news-bing.mjs`, daily.
 
 ## Pages in Bing's index and crawl, last 14 days
 
 | Day | In index | Crawled | 2xx | 301 | 4xx | 5xx | Blocked by robots.txt |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| 2026-12-08 | 1404 | 447 | 1425 | 50 | 0 | 0 | 0 |
 | 2026-12-09 | 1607 | 280 | 1634 | 73 | 1 | 0 | 0 |
 | 2026-12-10 | 2029 | 663 | 2058 | 109 | 2 | 0 | 0 |
 | 2026-12-11 | 2459 | 674 | 2490 | 155 | 3 | 0 | 0 |
@@ -20,6 +19,7 @@ Read 2026-12-22 16:44 UTC for https://shop.freshcalendars.com/. "In index" is th
 | 2026-12-19 | 6914 | 978 | 6967 | 608 | 1 | 0 | 0 |
 | 2026-12-20 | 7154 | 941 | 7211 | 664 | 0 | 0 | 0 |
 | 2026-12-21 | 7428 | 1035 | 7487 | 734 | 1 | 0 | 0 |
+| 2026-12-22 | 7704 | 829 | 7763 | 797 | 0 | 0 | 0 |
 
 ## Clicks and impressions, last 14 days
 
@@ -55,8 +55,8 @@ Read 2026-12-22 16:44 UTC for https://shop.freshcalendars.com/. "In index" is th
 | https://shop.freshcalendars.com/categories/lang-calendars | 0 | 28 | 6 |
 | https://shop.freshcalendars.com/ | 5 | 27 | 2.6 |
 | https://shop.freshcalendars.com/products/hotel-chocolat-hot-chocolate-advent-calendar-2026-24-days | 0 | 25 | 7 |
-| https://shop.freshcalendars.com/articles/harry-potter-advent-calendars | 0 | 24 | 5.9 |
 | https://shop.freshcalendars.com/articles/best-weekly-planners | 2 | 23 | 4.9 |
+| https://shop.freshcalendars.com/articles/harry-potter-advent-calendars | 0 | 23 | 5.9 |
 | https://shop.freshcalendars.com/articles/best-budget-planners | 2 | 21 | 6.1 |
 | https://shop.freshcalendars.com/products/nat-geo-science-advent-calendar-2026-24-day-kit | 2 | 21 | 7.2 |
 | https://shop.freshcalendars.com/products/barkbox-dog-advent-calendar-2026-toys-and-treats | 2 | 21 | 5.4 |
@@ -65,8 +65,8 @@ Read 2026-12-22 16:44 UTC for https://shop.freshcalendars.com/. "In index" is th
 | https://shop.freshcalendars.com/categories/squishy-advent-calendars | 0 | 18 | 6.4 |
 | https://shop.freshcalendars.com/articles/best-pocket-calendars | 2 | 14 | 5.6 |
 | https://shop.freshcalendars.com/categories/one-page-per-day-planners | 2 | 13 | 5 |
-| https://shop.freshcalendars.com/products/maaibok-2027-wall-calendar-with-moon-phases-12-x-24-in-open | 0 | 13 | 8 |
 | https://shop.freshcalendars.com/categories/sand-timers | 0 | 13 | 6 |
+| https://shop.freshcalendars.com/products/maaibok-2027-wall-calendar-with-moon-phases-12-x-24-in-open | 0 | 13 | 8 |
 | https://shop.freshcalendars.com/categories/golf-advent-calendars | 1 | 12 | 4.9 |
 | https://shop.freshcalendars.com/articles/lego-advent-calendars | 1 | 11 | 3 |
 | https://shop.freshcalendars.com/categories/wildlife-calendars | 0 | 11 | 5 |
@@ -110,18 +110,18 @@ Read 2026-12-22 16:44 UTC for https://shop.freshcalendars.com/. "In index" is th
 | hyperi clock gift for dad | 0 | 6 | 7 |
 | empty advent calendars to fill | 0 | 5 | 8.8 |
 | hotel chocolat hot chocolate advent calendar | 0 | 5 | 9 |
-| pocket calendar 2027 | 0 | 5 | 7 |
 | plantable seed calendar 2027 | 0 | 5 | 9 |
+| pocket calendar 2027 | 0 | 5 | 7 |
 | golden retriever 2027 calendar | 0 | 5 | 8 |
 | oxford weekly planner | 2 | 4 | 3.3 |
 | blackfridayadventcalendars | 0 | 4 | 4 |
-| freshcalenders.com | 0 | 4 | 3 |
 | freshcalendars weekly | 0 | 4 | 4 |
+| freshcalenders.com | 0 | 4 | 3 |
 | 2027 wall calendar with holidays | 0 | 4 | 6 |
 | https://shop.freshcalendars.com/products/ensight-2027-appointment-book-15-minute-slots-8-5-x-11-in-floral | 2 | 4 | 2 |
-| harry potter hogwarts 24 day premium advent calendar | 0 | 4 | 10 |
 | advent calendar journal set | 0 | 4 | 5 |
 | fresh calendar shops | 0 | 4 | 2 |
+| harry potter hogwarts 24 day premium advent calendar | 0 | 4 | 10 |
 | https://shop.freshcalendars.com/categories/calendars | 2 | 4 | 2 |
 | https://shop.freshcalendars.com/products/2027-mini-hawaii-wall-calendar-7-x-7-rick-sharp-art | 1 | 4 | 2 |
 | https://shop.freshcalendars.com/articles/digital-calendars-with-google-calendar-sync | 1 | 4 | 2 |

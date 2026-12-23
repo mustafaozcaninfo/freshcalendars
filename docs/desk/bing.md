@@ -1,6 +1,6 @@
 # Bing Webmaster Tools (generated, do not edit)
 
-Read 2026-12-22T16:44 UTC for https://freshcalendars.com/. Bing's results also appear on Yahoo and DuckDuckGo. Bing's data lags a few days. Source: `scripts/news-bing.mjs`, daily.
+Read 2026-12-23T09:15 UTC for https://freshcalendars.com/. Bing's results also appear on Yahoo and DuckDuckGo. Bing's data lags a few days. Source: `scripts/news-bing.mjs`, daily.
 
 ## Clicks and impressions
 
@@ -115,5 +115,5 @@ Queries at position 2.5 to 20 with 50+ impressions and a click rate under 3%: th
 
 ## Crawl and index
 
-Latest day 2026-12-21: 13,088 pages crawled, 49 crawl errors, 13,823 pages in the index, 3,516 inbound links, 816 blocked by robots.txt.
+Latest day 2026-12-22: 13,244 pages crawled, 45 crawl errors, 14,189 pages in the index, 3,740 inbound links, 847 blocked by robots.txt.
 
