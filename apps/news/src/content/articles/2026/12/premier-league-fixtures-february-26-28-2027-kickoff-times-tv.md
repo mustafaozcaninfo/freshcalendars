@@ -36,7 +36,7 @@ assets:
         - { start: "2027-02-28T14:00+00:00", tz: "Europe/London", title: "Aston Villa v Chelsea", detail: "Villa Park", channel: "Sky Sports", src: 1, quote: ["Sunday 28 February", "14:00 Aston Villa v Chelsea (Sky Sports)"] }
         - { start: "2027-02-28T16:30+00:00", tz: "Europe/London", title: "Manchester United v Arsenal", detail: "Old Trafford", channel: "Sky Sports", src: 1, quote: ["Sunday 28 February", "16:30 Man Utd v Arsenal (Sky Sports)"] }
       unconfirmed:
-        - { label: "US channel for each game", why: "not announced as of Dec. 23, 2026" }
+        - { label: "U.S. channel for each game", why: "not announced as of Dec. 23, 2026" }
 hero:
   src: ../../../../assets/news/premier-league-fixtures-february-26-28-2027-kickoff-times-tv/premier-league-fixtures-february-26-28-2027-kickoff-times-tv.webp
   alt: "Premier League fixtures February 2027: Tottenham Hotspur Stadium seen from the east, where Spurs host Liverpool"

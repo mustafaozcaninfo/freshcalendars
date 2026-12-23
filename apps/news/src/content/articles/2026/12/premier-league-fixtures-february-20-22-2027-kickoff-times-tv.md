@@ -37,7 +37,7 @@ assets:
         - { start: "2027-02-22T20:00+00:00", tz: "Europe/London", title: "Brighton & Hove Albion v Tottenham Hotspur", detail: "American Express Stadium", channel: "Sky Sports", src: 1, quote: ["Monday 22 February", "20:00 Brighton v Spurs (Sky Sports)"] }
       unconfirmed:
         - { label: "Arsenal v Fulham kickoff", why: "moves to 20:00 GMT on Feb. 20 if Arsenal are scheduled away in the Champions League knockout playoff round on Wed., Feb. 17" }
-        - { label: "US channel for each game", why: "not announced as of Dec. 23, 2026" }
+        - { label: "U.S. channel for each game", why: "not announced as of Dec. 23, 2026" }
 hero:
   src: ../../../../assets/news/premier-league-fixtures-february-20-22-2027-kickoff-times-tv/premier-league-fixtures-february-20-22-2027-kickoff-times-tv.webp
   alt: "Premier League fixtures Feb. 20-22, 2027: the City Ground in Nottingham seen across the River Trent in daylight"
