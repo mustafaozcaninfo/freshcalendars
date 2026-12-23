@@ -1024,6 +1024,6 @@ Read: 22 digital calendar guides take 1.86 ChatGPT sessions a guide in seven sam
 ## 2026-12-23, 20:35 UTC, managing session, on the owner's orders
 
 - **Nine top-ups queued** (22 queries scanned, one query and four pages each): `10-inch-digital-calendars` (17 pass, 16 brands: digital supply is not used up at this size), `dry-erase-wall-calendars-48-inch-and-larger`, `32-inch-digital-calendars`, `one-page-per-day-planners`, `hardcover-planners`, `quote-calendars`, `travelers-notebooks`, `fishing-and-hunting-calendars`, `flower-and-botanical-calendars`. Rule in `ROUTINES.md`, "This week". Not queued, supply gone: hourly 2027 (8), letter-size hourly (5), vertical weekly (8), family (4), gardening (5), space (9), music (8); `yearly-dry-erase-wall-planners` scans 17 but stands at 50.
-- **Relink** of the 385 pages the morning run left: started 20:31 UTC in the managing session. The 21:07 run may meet slower API answers; on 429 wait and retry.
+- **Relink** of the 385 pages the morning run left: finished before the 21:07 run (`done {200: 385} cache 200`). The morning check of Dec. 24 owes no relink for it.
 - A second morning check started by mistake at 20:20 UTC was stopped before it touched the shop.
 - Next run first (21:07 UTC): the first four open cells.
