@@ -104,7 +104,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [sports-on-tv-today-january-6-2027, rangers-schedule-january-2027-game-times-tv-printable, lakers-schedule-january-2027-game-times-tv-printable]
+related: [sports-on-tv-today-january-6-2027, rangers-schedule-january-2027-game-times-tv-printable, nhl-games-today-january-7-2027]
 draft: false
 ---
 
