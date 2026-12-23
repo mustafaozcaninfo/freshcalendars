@@ -13149,20 +13149,20 @@
  {
   "slug": "vertical-wall-calendars",
   "id": 281,
-  "title": "2027 Vertical Wall Calendar: 10 Picks, 5.88 x 16.5 to 24 x 36 in",
+  "title": "2027 Vertical Wall Calendar: 10 Picks, 5.88 x 16.5 to 16.75 x 25 in",
   "type": "best",
   "primary_query": "2027 vertical wall calendar",
   "cluster": "wall-vertical",
   "products": [
    12932,
+   12946,
+   12950,
    12952,
    12953,
    12956,
    12957,
    12961,
    12962,
-   12963,
-   12965,
    12966
   ],
   "h2": [
@@ -13186,18 +13186,18 @@
   "published_at": "2026-12-11T22:00:46.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-11",
-  "refresh_by": "2027-01-08",
+  "price_checked": "2026-12-23",
+  "refresh_by": "2027-01-20",
   "prices": {
-   "12932": 9.99,
+   "12932": 12.99,
+   "12946": 15.67,
+   "12950": 9.55,
    "12952": 10.99,
    "12953": 15.99,
    "12956": 15.99,
    "12957": 19.99,
    "12961": 17.99,
-   "12962": 16.99,
-   "12963": 28.99,
-   "12965": 29.98,
+   "12962": 14.99,
    "12966": 16.99
   }
  },
@@ -13767,14 +13767,14 @@
   "primary_query": "digital calendar that syncs with google calendar",
   "cluster": "digital-calendar-google-calendar-sync",
   "products": [
-   5107,
-   5113,
    6072,
+   9674,
    9684,
    9969,
    10058,
    10365,
-   11390
+   11390,
+   14459
   ],
   "h2": [
    "How we chose these Google Calendar listings",
@@ -13795,17 +13795,17 @@
   "published_at": "2026-12-13T16:06:54.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-13",
-  "refresh_by": "2027-01-10",
+  "price_checked": "2026-12-23",
+  "refresh_by": "2027-01-20",
   "prices": {
-   "5107": 49.99,
-   "5113": 99.99,
    "6072": 143.97,
+   "9674": 89.99,
    "9684": 229.99,
-   "9969": 86.99,
-   "10058": 464.08,
-   "10365": 385.99,
-   "11390": 219.95
+   "9969": 79.99,
+   "10058": 369.99,
+   "10365": 309.99,
+   "11390": 219.95,
+   "14459": 72.99
   }
  },
  {
@@ -13860,14 +13860,13 @@
  {
   "slug": "15-inch-digital-calendars-under-100",
   "id": 295,
-  "title": "15 Inch Digital Calendars Under $100: Six Priced 5.77 to 6.41 per Inch",
+  "title": "15 Inch Digital Calendars Under $100: Five at 5.77 to 6.41 per Inch",
   "type": "price",
   "primary_query": "15 inch digital calendar under 100",
   "cluster": "digital-calendar-15-inch-under-100",
   "products": [
+   5095,
    5111,
-   9672,
-   9682,
    10075,
    10350,
    13444
@@ -13875,7 +13874,7 @@
   "h2": [
    "How we chose calendars under the cap",
    "Is there a 15 inch digital calendar under $100 in the shop?",
-   "Why do five of these calendars cost the same?",
+   "Why do four of these calendars cost the same?",
    "What does a list price say about a calendar under $100?",
    "Is 15.6 inches big enough next to a 10 inch calendar?",
    "Which of these calendars sync with Google, iCloud and Outlook?",
@@ -13891,12 +13890,11 @@
   "published_at": "2026-12-13T16:07:43.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-13",
-  "refresh_by": "2027-01-10",
+  "price_checked": "2026-12-23",
+  "refresh_by": "2027-01-20",
   "prices": {
+   "5095": 99.99,
    "5111": 99.99,
-   "9672": 99.99,
-   "9682": 99.99,
    "10075": 99.99,
    "10350": 99.99,
    "13444": 89.99

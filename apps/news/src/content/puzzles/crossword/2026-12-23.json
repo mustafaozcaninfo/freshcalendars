@@ -1,0 +1,1154 @@
+{
+ "editor": "Will Shortz",
+ "publicationDate": "2026-12-23",
+ "constructors": [
+  "Trevor Rechnitz and Jeff Chen"
+ ],
+ "width": 15,
+ "height": 15,
+ "cells": [
+  "G",
+  "E",
+  "E",
+  null,
+  "G",
+  "L",
+  "U",
+  "G",
+  "S",
+  null,
+  null,
+  "B",
+  "A",
+  "S",
+  "H",
+  "L",
+  "E",
+  "X",
+  null,
+  "M",
+  "A",
+  "R",
+  "I",
+  "N",
+  "E",
+  null,
+  "A",
+  "C",
+  "H",
+  "E",
+  "A",
+  "R",
+  "T",
+  null,
+  "T",
+  "Y",
+  "D",
+  "B",
+  "O",
+  "L",
+  null,
+  "L",
+  "A",
+  "I",
+  "R",
+  "S",
+  "I",
+  "R",
+  "I",
+  null,
+  "S",
+  "U",
+  "B",
+  "W",
+  "A",
+  "Y",
+  "L",
+  "I",
+  "N",
+  "E",
+  "S",
+  "E",
+  "A",
+  "T",
+  "A",
+  "C",
+  null,
+  null,
+  "S",
+  "N",
+  "U",
+  "B",
+  null,
+  null,
+  null,
+  null,
+  null,
+  "P",
+  "O",
+  "P",
+  "L",
+  "A",
+  "R",
+  null,
+  null,
+  "M",
+  "O",
+  "G",
+  "U",
+  "L",
+  "B",
+  "O",
+  "O",
+  null,
+  "P",
+  "A",
+  "L",
+  "E",
+  "S",
+  "T",
+  null,
+  "Y",
+  "A",
+  "L",
+  "E",
+  "A",
+  "H",
+  "I",
+  null,
+  "T",
+  "I",
+  "T",
+  "A",
+  "N",
+  "I",
+  "C",
+  null,
+  "I",
+  "N",
+  "N",
+  "R",
+  "I",
+  "N",
+  "G",
+  null,
+  "M",
+  "A",
+  "D",
+  "A",
+  "M",
+  "E",
+  null,
+  "N",
+  "A",
+  "S",
+  "B",
+  "O",
+  "T",
+  "O",
+  "X",
+  null,
+  null,
+  "S",
+  "P",
+  "E",
+  "N",
+  "D",
+  "S",
+  null,
+  null,
+  null,
+  null,
+  null,
+  "D",
+  "E",
+  "E",
+  "D",
+  null,
+  null,
+  "S",
+  "T",
+  "E",
+  "A",
+  "M",
+  "S",
+  "C",
+  "R",
+  "O",
+  "S",
+  "S",
+  "W",
+  "O",
+  "R",
+  "D",
+  "S",
+  null,
+  "C",
+  "Y",
+  "A",
+  "N",
+  "H",
+  "I",
+  "V",
+  "E",
+  null,
+  "E",
+  "M",
+  "E",
+  "R",
+  "I",
+  "L",
+  null,
+  "I",
+  "D",
+  "O",
+  "E",
+  "D",
+  "E",
+  "N",
+  null,
+  "R",
+  "E",
+  "N",
+  "E",
+  "G",
+  "E",
+  null,
+  "N",
+  "E",
+  "T",
+  "F",
+  "E",
+  "N",
+  "D",
+  null,
+  null,
+  "D",
+  "O",
+  "W",
+  "N",
+  "S",
+  null,
+  "G",
+  "A",
+  "S"
+ ],
+ "clues": [
+  {
+   "direction": "Across",
+   "label": "1",
+   "text": "\"Golly!\"",
+   "cells": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "4",
+   "text": "Sounds of wine pouring",
+   "cells": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "9",
+   "text": "Hit, as a piñata",
+   "cells": [
+    11,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "13",
+   "text": "Podcaster/computer scientist Fridman",
+   "cells": [
+    15,
+    16,
+    17
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "14",
+   "text": "Jarhead",
+   "cells": [
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "16",
+   "text": "Post-marathon feeling",
+   "cells": [
+    26,
+    27,
+    28,
+    29
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "17",
+   "text": "\"___ is not what you see, but what you make others see\": Edgar Degas",
+   "cells": [
+    30,
+    31,
+    32
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "18",
+   "text": "Big name in bathroom cleaners",
+   "cells": [
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "19",
+   "text": "Superman's Fortress of Solitude, e.g.",
+   "cells": [
+    41,
+    42,
+    43,
+    44
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "20",
+   "text": "Assistant juggling millions of requests",
+   "cells": [
+    45,
+    46,
+    47,
+    48
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "22",
+   "text": "\"Eat fresh\"?",
+   "cells": [
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "24",
+   "text": "Northwest airport, familiarly",
+   "cells": [
+    60,
+    61,
+    62,
+    63,
+    64,
+    65
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "26",
+   "text": "Give the cold shoulder",
+   "cells": [
+    68,
+    69,
+    70,
+    71
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "27",
+   "text": "Aspen or cottonwood",
+   "cells": [
+    77,
+    78,
+    79,
+    80,
+    81,
+    82
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "30",
+   "text": "Big cheese",
+   "cells": [
+    85,
+    86,
+    87,
+    88,
+    89
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "34",
+   "text": "Utterance that might elicit a jump",
+   "cells": [
+    90,
+    91,
+    92
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "36",
+   "text": "Most in need of sunscreen, say",
+   "cells": [
+    94,
+    95,
+    96,
+    97,
+    98,
+    99
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "39",
+   "text": "Home to the Jackson School of Global Affairs",
+   "cells": [
+    101,
+    102,
+    103,
+    104
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "40",
+   "text": "Fish often served raw",
+   "cells": [
+    105,
+    106,
+    107
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "41",
+   "text": "Monumental",
+   "cells": [
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "43",
+   "text": "Stay there!",
+   "cells": [
+    117,
+    118,
+    119
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "44",
+   "text": "Word before bearer or leader",
+   "cells": [
+    120,
+    121,
+    122,
+    123
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "46",
+   "text": "___ Tussauds",
+   "cells": [
+    125,
+    126,
+    127,
+    128,
+    129,
+    130
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "47",
+   "text": "\"If I Ruled the World\" rapper",
+   "cells": [
+    132,
+    133,
+    134
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "48",
+   "text": "What helps keep a straight face?",
+   "cells": [
+    135,
+    136,
+    137,
+    138,
+    139
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "50",
+   "text": "Doesn't save",
+   "cells": [
+    142,
+    143,
+    144,
+    145,
+    146,
+    147
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "52",
+   "text": "Title page?",
+   "cells": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "55",
+   "text": "Readies, in a way, as a suit or dress",
+   "cells": [
+    159,
+    160,
+    161,
+    162,
+    163,
+    164
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "58",
+   "text": "\"Pen of Presidents\"?",
+   "cells": [
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "63",
+   "text": "Shade of blue used for printing",
+   "cells": [
+    176,
+    177,
+    178,
+    179
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "64",
+   "text": "Frenetic household, so to speak",
+   "cells": [
+    180,
+    181,
+    182,
+    183
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "65",
+   "text": "Former Food Network star Lagasse",
+   "cells": [
+    185,
+    186,
+    187,
+    188,
+    189,
+    190
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "67",
+   "text": "Offering at an altar?",
+   "cells": [
+    192,
+    193,
+    194
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "68",
+   "text": "Ancient locale for apple picking?",
+   "cells": [
+    195,
+    196,
+    197,
+    198
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "69",
+   "text": "Flake (on), as a deal",
+   "cells": [
+    200,
+    201,
+    202,
+    203,
+    204,
+    205
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "70",
+   "text": "After fees and taxes",
+   "cells": [
+    207,
+    208,
+    209
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "71",
+   "text": "Manage",
+   "cells": [
+    210,
+    211,
+    212,
+    213
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "72",
+   "text": "Half of this puzzle's answers",
+   "cells": [
+    216,
+    217,
+    218,
+    219,
+    220
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "73",
+   "text": "It's found in a Shell",
+   "cells": [
+    222,
+    223,
+    224
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "1",
+   "text": "It can help with self-reflection",
+   "cells": [
+    0,
+    15,
+    30,
+    45,
+    60
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "2",
+   "text": "Triggering a tingle, say",
+   "cells": [
+    1,
+    16,
+    31,
+    46,
+    61
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "3",
+   "text": "\"Chew it before you do it\"?",
+   "cells": [
+    2,
+    17,
+    32,
+    47,
+    62,
+    77,
+    92,
+    107,
+    122,
+    137
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "4",
+   "text": "World clock std.",
+   "cells": [
+    4,
+    19,
+    34
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "5",
+   "text": "\"Betcha can't eat just one!\"?",
+   "cells": [
+    5,
+    20,
+    35,
+    50,
+    65,
+    80,
+    95,
+    110,
+    125
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "6",
+   "text": "Pakistani language",
+   "cells": [
+    6,
+    21,
+    36,
+    51
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "7",
+   "text": "Musician Barry who has written or co-written 16 #1 Billboard Hot 100 hits",
+   "cells": [
+    7,
+    22,
+    37,
+    52
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "8",
+   "text": "Winter blankets",
+   "cells": [
+    8,
+    23,
+    38,
+    53,
+    68
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "9",
+   "text": "Person assisting servers",
+   "cells": [
+    11,
+    26,
+    41,
+    56,
+    71,
+    86,
+    101
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "10",
+   "text": "Smoothie berry",
+   "cells": [
+    12,
+    27,
+    42,
+    57
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "11",
+   "text": "Hebrew letter on a dreidel",
+   "cells": [
+    13,
+    28,
+    43,
+    58
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "12",
+   "text": "\"___ comes Santa Claus, ___ comes Santa Claus …\"",
+   "cells": [
+    14,
+    29,
+    44,
+    59
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "15",
+   "text": "Zest",
+   "cells": [
+    24,
+    39,
+    54,
+    69
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "21",
+   "text": "Midori who landed seven triple jumps in one program at the 1988 Winter Olympics",
+   "cells": [
+    48,
+    63,
+    78
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "23",
+   "text": "\"Dee-lish!\"",
+   "cells": [
+    55,
+    70,
+    85
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "25",
+   "text": "Date with a dr.",
+   "cells": [
+    64,
+    79,
+    94,
+    109
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "28",
+   "text": "Ski resort in Utah",
+   "cells": [
+    81,
+    96,
+    111,
+    126
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "29",
+   "text": "Touches Braille letters, say",
+   "cells": [
+    82,
+    97,
+    112,
+    127,
+    142
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "31",
+   "text": "\"America's #1 scent\"?",
+   "cells": [
+    87,
+    102,
+    117,
+    132,
+    147,
+    162,
+    177,
+    192,
+    207,
+    222
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "32",
+   "text": "Long arm bone",
+   "cells": [
+    88,
+    103,
+    118,
+    133
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "33",
+   "text": "Focusing aid",
+   "cells": [
+    89,
+    104,
+    119,
+    134
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "34",
+   "text": "Cutting remark",
+   "cells": [
+    90,
+    105,
+    120,
+    135
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "35",
+   "text": "Home to Browns and Reds",
+   "cells": [
+    91,
+    106,
+    121,
+    136
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "37",
+   "text": "Jacket closer",
+   "cells": [
+    98,
+    113,
+    128,
+    143
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "38",
+   "text": "\"All the News That's Fit to Print\"?",
+   "cells": [
+    99,
+    114,
+    129,
+    144,
+    159,
+    174,
+    189,
+    204,
+    219
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "42",
+   "text": "Bit of change",
+   "cells": [
+    115,
+    130,
+    145,
+    160
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "45",
+   "text": "Blessing",
+   "cells": [
+    123,
+    138,
+    153,
+    168,
+    183,
+    198,
+    213
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "49",
+   "text": "Cancels, with \"out\"",
+   "cells": [
+    139,
+    154,
+    169
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "51",
+   "text": "N.Y.E. month",
+   "cells": [
+    146,
+    161,
+    176
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "53",
+   "text": "Decorative pitcher",
+   "cells": [
+    155,
+    170,
+    185,
+    200
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "54",
+   "text": "Like many mosques and stadiums",
+   "cells": [
+    156,
+    171,
+    186,
+    201,
+    216
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "56",
+   "text": "Titular Tyler Perry character",
+   "cells": [
+    163,
+    178,
+    193,
+    208,
+    223
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "57",
+   "text": "Little brats",
+   "cells": [
+    164,
+    179,
+    194,
+    209,
+    224
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "58",
+   "text": "Poacher, sometimes",
+   "cells": [
+    165,
+    180,
+    195,
+    210
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "59",
+   "text": "It's occasionally hitched",
+   "cells": [
+    166,
+    181,
+    196,
+    211
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "60",
+   "text": "Pizzeria fixture",
+   "cells": [
+    167,
+    182,
+    197,
+    212
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "61",
+   "text": "Onetime stop on the Virginia & Truckee Railroad",
+   "cells": [
+    172,
+    187,
+    202,
+    217
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "62",
+   "text": "Took a turn, in some card games",
+   "cells": [
+    173,
+    188,
+    203,
+    218
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "66",
+   "text": "Guitar innovator Paul",
+   "cells": [
+    190,
+    205,
+    220
+   ]
+  }
+ ]
+}
