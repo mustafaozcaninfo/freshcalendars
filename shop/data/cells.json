@@ -4058,6 +4058,24 @@
    "new_products": 25
   },
   {
+   "cat": "10-inch-digital-calendars",
+   "cid": 239,
+   "status": "open",
+   "want": 18,
+   "min_price": 50,
+   "per_brand": 4,
+   "pages": 6,
+   "belongs": "digital calendars with a touch screen of 10 to 10.9 inches; a photo frame counts only when the listing states a calendar that syncs",
+   "must": "\\b10(\\.\\d)?\\s?-?\\s?(inch|in\\b|\\\"|”)",
+   "queries": [
+    "digital calendar 10.1 inch touchscreen chore chart kids",
+    "10 inch digital family calendar no subscription wifi",
+    "10.1 inch smart calendar desk wall sync google"
+   ],
+   "note": "Queued Dec. 23, 2026 by the managing session on the owner's order (\"send some products to the queue\"). Top-up of a live category that earns clicks: 40 clicks per 100 in the last seven days; digital calendars lead the shop. Supply scan of Dec. 23 (one query, four pages each): 17, 16 brands (median $75) pass. No mkcat, no move; the floor of 15 does not apply to a top-up, publish what passes. Stop at 60 live in the category. A title follows ROUTINES 'The year in the title' as it stands now.",
+   "added": "2026-12-23"
+  },
+  {
    "cat": "dry-erase-wall-calendars-48-inch-and-larger",
    "cid": 380,
    "status": "open",
@@ -4204,5 +4222,5 @@
  ],
  "push": "Christmas push Dec. 8 to 25, 2026: four cells a day (shop/ROUTINES.md)",
  "tests": "Test wave 1 (Dec. 8, 2026): cells with \"test\": \"wave-1\" open one small category each in a product shape not yet tried. Judged by Routine 5 seven days after going live (shop/ROUTINES.md, Tests). Test wave 2 (Dec. 9, 2026): eleven cells with \"test\": \"wave-2\", all in shapes the shop does not hold (a supply scan on Dec. 9 found 0 to 4 of the first 20 listings in the shop for each). Test wave 4 (Dec. 10, 2026, the owner's order): eight cells with \"test\": \"wave-4\" outside the calendar subject, in the shape that sells digital calendars (a measured fact plus the subscription or connection term shoppers ask assistants about). Supply scan of Dec. 10: 22 to 43 listings pass the filters in five pages for each. Wave 5 (Dec. 13, 2026): 14 cells of $80 and over outside the calendar subject (ROUTINES.md, \"Test wave 5\"). Closed Dec. 17, 2026 (the owner's order): waves 4, 5 and 6 get no new cells; their open cells are dropped and the live ones are judged on Dec. 21 by the rule above (ROUTINES.md, \"Back to the subject\"). Wave 8 (Dec. 19, 2026, the owner's order after the supply in digital calendars and planners ran out): four cells with \"test\": \"wave-8\" inside the subject (dry erase calendars 24 x 18 and 36 x 24 in, chalkboard calendars, Japanese calendars), read seven days after each goes live; they are taken first and do not count toward the four test cells a day.",
- "review": "Dec. 21, 2026 (shop/reports/weekly.md): gate red, pace half. No open cell. Planners in Harvest, digital calendars Grow with no supply, paper calendars Hold: no run adds a cell or scans before the review of Dec. 28 unless the owner sets pace back to full. Dec. 23, 2026: the owner ordered products into the queue; eight top-ups added, pace stays half (05:07 and 21:07 runs, four cells each)."
+ "review": "Dec. 21, 2026 (shop/reports/weekly.md): gate red, pace half. No open cell. Planners in Harvest, digital calendars Grow with no supply, paper calendars Hold: no run adds a cell or scans before the review of Dec. 28 unless the owner sets pace back to full. Dec. 23, 2026: the owner ordered products into the queue; nine top-ups added, pace stays half (05:07 and 21:07 runs, four cells each)."
 }
