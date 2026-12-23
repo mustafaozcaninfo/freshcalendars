@@ -101,7 +101,7 @@ Channel codes in the listings include (MSGSN), (SN-PIT), (DSN), (SNW), (NBCSCA),
 
 ## Penguins at Islanders is the TNT game at UBS Arena
 
-TNT and HBO Max carry the Pittsburgh visit nationally in the U.S., and SN-PIT appears as a regional listing for the same game. The Islanders have 43 points from 37 games and the Penguins 33 from 37, per the NHL's standings as of Dec. 23. The 7:30 start is 4:30 p.m. on the West Coast.
+It is the night's only national U.S. game. TNT and HBO Max carry the Pittsburgh visit, and SN-PIT appears as a regional listing for the same game. The Islanders have 43 points from 37 games and the Penguins 33 from 37, per the NHL's standings as of Dec. 23. On the West Coast, the 7:30 start is 4:30 p.m.
 
 For the rest of the night on television, including basketball, see [sports on TV for Jan. 13, 2027](/news/sports-on-tv-today-january-13-2027/).
 
@@ -119,7 +119,7 @@ These NHL figures are as of Dec. 23, three weeks before the games, and games pla
 
 ## Canadian TV and regional channels for Jan. 13
 
-Two of the five games carry a Canadian listing: Devils at Canadiens on Prime and Sharks at Oilers on SNW. In the U.S., Detroit at Utah is listed on DSN, Mammoth+ and Utah16, San Jose at Edmonton on NBCSCA, and St. Louis at Los Angeles on ABTV, BN+ and STLNHL. Listings can change, so check your provider for the channel where you live.
+Two of the five games carry a Canadian listing: Devils at Canadiens on Prime and Sharks at Oilers on SNW. In the U.S., Detroit at Utah is listed on DSN, Mammoth+ and Utah16, San Jose at Edmonton on NBCSCA, and St. Louis at Los Angeles on ABTV, BN+ and STLNHL. Listings can change. Check your provider.
 
 ## Free Wednesday NHL watch sheet with a My pick column
 
