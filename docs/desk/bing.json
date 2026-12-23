@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T09:15:37.928Z",
+ "generatedAt": "2026-12-23T16:36:15.013Z",
  "site": "https://freshcalendars.com/",
  "daily": [
   {
@@ -3659,6 +3659,14 @@
    "ctr": 0.012903225806451613
   },
   {
+   "key": "2027 calendar with weeks",
+   "clicks": 6,
+   "impressions": 154,
+   "posW": 462,
+   "position": 3,
+   "ctr": 0.03896103896103896
+  },
+  {
    "key": "publix christmas dinner",
    "clicks": 1,
    "impressions": 148,
@@ -3713,14 +3721,6 @@
    "posW": 630,
    "position": 5,
    "ctr": 0.015873015873015872
-  },
-  {
-   "key": "2027 calendar with weeks",
-   "clicks": 4,
-   "impressions": 125,
-   "posW": 375,
-   "position": 3,
-   "ctr": 0.032
   },
   {
    "key": "free printable december 2026 calendar",
@@ -3987,14 +3987,6 @@
    "ctr": 0.07352941176470588
   },
   {
-   "key": "2028 calendar printable free",
-   "clicks": 4,
-   "impressions": 65,
-   "posW": 469,
-   "position": 7.2153846153846155,
-   "ctr": 0.06153846153846154
-  },
-  {
    "key": "free printable calendar 2026 pdf",
    "clicks": 2,
    "impressions": 65,
@@ -4019,14 +4011,6 @@
    "ctr": 0.046875
   },
   {
-   "key": "connections november 26",
-   "clicks": 2,
-   "impressions": 63,
-   "posW": 504,
-   "position": 8,
-   "ctr": 0.031746031746031744
-  },
-  {
    "key": "meijer thanksgiving hours 2026",
    "clicks": 2,
    "impressions": 63,
@@ -4035,12 +4019,12 @@
    "ctr": 0.031746031746031744
   },
   {
-   "key": "is tj maxx open on thanksgiving",
+   "key": "connections november 26",
    "clicks": 2,
-   "impressions": 62,
-   "posW": 124,
-   "position": 2,
-   "ctr": 0.03225806451612903
+   "impressions": 63,
+   "posW": 504,
+   "position": 8,
+   "ctr": 0.031746031746031744
   },
   {
    "key": "connections november 24",
@@ -4048,6 +4032,14 @@
    "impressions": 62,
    "posW": 434,
    "position": 7,
+   "ctr": 0.03225806451612903
+  },
+  {
+   "key": "is tj maxx open on thanksgiving",
+   "clicks": 2,
+   "impressions": 62,
+   "posW": 124,
+   "position": 2,
    "ctr": 0.03225806451612903
   },
   {
@@ -4307,6 +4299,14 @@
    "ctr": 0.05555555555555555
   },
   {
+   "key": "2028 calendar printable free",
+   "clicks": 2,
+   "impressions": 36,
+   "posW": 324,
+   "position": 9,
+   "ctr": 0.05555555555555555
+  },
+  {
    "key": "free printable calendar 2028 pdf",
    "clicks": 6,
    "impressions": 35,
@@ -4563,19 +4563,19 @@
    "ctr": 0.11538461538461539
   },
   {
-   "key": "calendar 2026 with week numbers",
-   "clicks": 3,
-   "impressions": 25,
-   "posW": 50,
-   "position": 2,
-   "ctr": 0.12
-  },
-  {
    "key": "aldi christmas opening times",
    "clicks": 3,
    "impressions": 25,
    "posW": 100,
    "position": 4,
+   "ctr": 0.12
+  },
+  {
+   "key": "calendar 2026 with week numbers",
+   "clicks": 3,
+   "impressions": 25,
+   "posW": 50,
+   "position": 2,
    "ctr": 0.12
   },
   {
@@ -4891,19 +4891,19 @@
    "ctr": 0.36363636363636365
   },
   {
-   "key": "nyt connections dec 3",
-   "clicks": 2,
-   "impressions": 11,
-   "posW": 88,
-   "position": 8,
-   "ctr": 0.18181818181818182
-  },
-  {
    "key": "when are the snap payments for december 2026 coming",
    "clicks": 2,
    "impressions": 11,
    "posW": 33,
    "position": 3,
+   "ctr": 0.18181818181818182
+  },
+  {
+   "key": "nyt connections dec 3",
+   "clicks": 2,
+   "impressions": 11,
+   "posW": 88,
+   "position": 8,
    "ctr": 0.18181818181818182
   },
   {
@@ -5091,7 +5091,7 @@
    "ctr": 0.6
   },
   {
-   "key": "10  december connection hints",
+   "key": "thursday 24 december 2026 christmas eve",
    "clicks": 2,
    "impressions": 5,
    "posW": 10,
@@ -5099,7 +5099,7 @@
    "ctr": 0.4
   },
   {
-   "key": "thursday 24 december 2026 christmas eve",
+   "key": "10  december connection hints",
    "clicks": 2,
    "impressions": 5,
    "posW": 10,
@@ -5179,6 +5179,14 @@
    "ctr": 0.6666666666666666
   },
   {
+   "key": "what channel is the scottish cup final on",
+   "clicks": 2,
+   "impressions": 3,
+   "posW": 15,
+   "position": 5,
+   "ctr": 0.6666666666666666
+  },
+  {
    "key": "upper canada mall holiday hours",
    "clicks": 2,
    "impressions": 3,
@@ -5203,14 +5211,6 @@
    "ctr": 0.6666666666666666
   },
   {
-   "key": "what channel is the scottish cup final on",
-   "clicks": 2,
-   "impressions": 3,
-   "posW": 15,
-   "position": 5,
-   "ctr": 0.6666666666666666
-  },
-  {
    "key": "morrisons opening times christmas and new year 2026/2027",
    "clicks": 3,
    "impressions": 2,
@@ -5227,6 +5227,14 @@
    "ctr": 1.5
   },
   {
+   "key": "week number 2027 calendar",
+   "clicks": 2,
+   "impressions": 2,
+   "posW": 2,
+   "position": 1,
+   "ctr": 1
+  },
+  {
    "key": "calendar 2027 with cw format",
    "clicks": 2,
    "impressions": 2,
@@ -5235,7 +5243,15 @@
    "ctr": 1
   },
   {
-   "key": "week number 2027 calendar",
+   "key": "is thare free car parking over xmas",
+   "clicks": 2,
+   "impressions": 2,
+   "posW": 2,
+   "position": 1,
+   "ctr": 1
+  },
+  {
+   "key": "wrc calendar 2027 download",
    "clicks": 2,
    "impressions": 2,
    "posW": 2,
@@ -5259,14 +5275,6 @@
    "ctr": 1
   },
   {
-   "key": "is thare free car parking over xmas",
-   "clicks": 2,
-   "impressions": 2,
-   "posW": 2,
-   "position": 1,
-   "ctr": 1
-  },
-  {
    "key": "m & s opening hours 21/12/26",
    "clicks": 2,
    "impressions": 2,
@@ -5275,11 +5283,11 @@
    "ctr": 1
   },
   {
-   "key": "wrc calendar 2027 download",
+   "key": "fight card boxing 11 december",
    "clicks": 2,
    "impressions": 2,
-   "posW": 2,
-   "position": 1,
+   "posW": 4,
+   "position": 2,
    "ctr": 1
   },
   {
@@ -5288,14 +5296,6 @@
    "impressions": 2,
    "posW": 2,
    "position": 1,
-   "ctr": 1
-  },
-  {
-   "key": "fight card boxing 11 december",
-   "clicks": 2,
-   "impressions": 2,
-   "posW": 4,
-   "position": 2,
    "ctr": 1
   },
   {
@@ -6693,7 +6693,7 @@
    "ctr": 0.08544303797468354
   },
   {
-   "key": "https://freshcalendars.com/when-is/new-years-eve",
+   "key": "https://freshcalendars.com/when-is/new-years-eve/",
    "clicks": 9,
    "impressions": 316,
    "posW": 1580,
@@ -7125,7 +7125,7 @@
    "ctr": 0.078125
   },
   {
-   "key": "https://freshcalendars.com/news/planets-visible-december-2026-night-sky-calendar-geminids-solstice/",
+   "key": "https://freshcalendars.com/news/swiss-chalet-festive-special-2026-scratch-and-win-december-27/",
    "clicks": 6,
    "impressions": 128,
    "posW": 768,
@@ -7133,7 +7133,7 @@
    "ctr": 0.046875
   },
   {
-   "key": "https://freshcalendars.com/news/swiss-chalet-festive-special-2026-scratch-and-win-december-27/",
+   "key": "https://freshcalendars.com/news/planets-visible-december-2026-night-sky-calendar-geminids-solstice/",
    "clicks": 6,
    "impressions": 128,
    "posW": 768,

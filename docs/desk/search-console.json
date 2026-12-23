@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T09:14:25.206Z",
+ "generatedAt": "2026-12-23T16:34:27.211Z",
  "site": "sc-domain:freshcalendars.com",
  "windows": [
   {
@@ -135,7 +135,7 @@
  "gate": [
   {
    "rule": "At least 60% of /news/ URLs published 7 to 21 days ago are indexed",
-   "value": "89% (57 of 64 sampled)",
+   "value": "81% (52 of 64 sampled)",
    "pass": true
   },
   {
@@ -2481,54 +2481,84 @@
  "indexed": {
   "checked": 64,
   "sampled": 90,
-  "indexed": 57,
+  "indexed": 52,
   "notIndexed": [
    {
-    "url": "https://freshcalendars.com/news/contexto-answer-hints-december-4-2026-1538/",
-    "status": "not indexed",
-    "state": "Excluded by ‘noindex’ tag",
-    "age": 20
-   },
-   {
-    "url": "https://freshcalendars.com/news/waffle-answer-hints-today-december-3-2026-1777/",
-    "status": "not indexed",
-    "state": "Excluded by ‘noindex’ tag",
-    "age": 20
-   },
-   {
-    "url": "https://freshcalendars.com/news/nyt-connections-sports-edition-hints-answers-december-4-2026-802/",
+    "url": "https://freshcalendars.com/news/nyt-midi-crossword-answers-december-5-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 19
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-letter-boxed-answer-hints-december-7-2026/",
+    "url": "https://freshcalendars.com/news/nyt-pips-hints-answers-december-7-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 17
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-crossword-answers-december-9-2026/",
+    "url": "https://freshcalendars.com/news/nyt-connections-hints-answers-december-8-2026-1276/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 16
+   },
+   {
+    "url": "https://freshcalendars.com/news/waffle-answer-hints-today-december-7-2026-1781/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 16
+   },
+   {
+    "url": "https://freshcalendars.com/news/contexto-answer-hints-december-9-2026-1543/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 15
+   },
+   {
+    "url": "https://freshcalendars.com/news/blossom-word-game-answers-december-8-2026/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 15
+   },
+   {
+    "url": "https://freshcalendars.com/news/nyt-mini-crossword-answers-december-9-2026/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 15
+   },
+   {
+    "url": "https://freshcalendars.com/news/quordle-hints-answers-december-9-2026-1780/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 14
    },
    {
-    "url": "https://freshcalendars.com/news/wordle-hint-answer-today-december-10-2026-2000/",
+    "url": "https://freshcalendars.com/news/quordle-hints-answers-december-10-2026-1781/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
-    "age": 14
+    "age": 13
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-letter-boxed-answer-hints-december-14-2026/",
+    "url": "https://freshcalendars.com/news/nyt-connections-hints-answers-december-12-2026-1280/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
-    "age": 10
+    "age": 12
+   },
+   {
+    "url": "https://freshcalendars.com/news/nyt-spelling-bee-hints-answers-december-13-2026/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 11
+   },
+   {
+    "url": "https://freshcalendars.com/news/nyt-connections-sports-edition-hints-answers-december-12-2026-810/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 11
    }
   ],
   "states": {
-   "Submitted and indexed": 83,
-   "Excluded by ‘noindex’ tag": 7
+   "Submitted and indexed": 78,
+   "Excluded by ‘noindex’ tag": 12
   },
   "unknown": 0
  },
@@ -2538,7 +2568,7 @@
    "errors": 0,
    "warnings": 0,
    "lastDownloaded": "2026-12-23T07:12:22.487Z",
-   "submitted": 9579
+   "submitted": 9581
   },
   {
    "path": "https://freshcalendars.com/sitemap.xml",
@@ -2551,36 +2581,18 @@
    "path": "https://freshcalendars.com/news/news-sitemap.xml",
    "errors": 0,
    "warnings": 0,
-   "lastDownloaded": "2026-12-22T13:35:17.923Z",
-   "submitted": 100
+   "lastDownloaded": "2026-12-23T15:31:06.936Z",
+   "submitted": 104
   },
   {
    "path": "https://freshcalendars.com/news/sitemap.xml",
    "errors": 0,
    "warnings": 0,
    "lastDownloaded": "2026-12-22T15:31:30.789Z",
-   "submitted": 2135
+   "submitted": 2174
   }
  ],
  "experiments": [
-  {
-   "slug": "saint-louis-public-schools-calendar-2026-27",
-   "changedAt": "2026-12-06",
-   "what": "title: \"SLPS Calendar 2026-27: Winter Break Dec. 21-Jan. 1, Last Day May 27\" → \"SLPS Calendar 2026-27: Printable PDF, Winter Break Dec. 21-Jan. 1\"; description as briefed; lede ends with a link to the printable PDF; all dates rechecked against the district PDF, unchanged; slps.org/calendar 403",
-   "before": {
-    "clicks": 0,
-    "impressions": 380,
-    "ctr": 0,
-    "position": 11
-   },
-   "after": {
-    "clicks": 0,
-    "impressions": 513,
-    "ctr": 0,
-    "position": 11.6
-   },
-   "daysAfter": 14
-  },
   {
    "slug": "boxing-schedule-december-2026-fight-dates-times",
    "changedAt": "2026-12-07",
