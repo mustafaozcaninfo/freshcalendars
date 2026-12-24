@@ -253,7 +253,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [costco-december-2026-savings-book-november-16-december-20, costco-holiday-savings-event-2026-december-5-24, costco-holiday-hours-closures-2026-2027]
+related: [costco-membership-deal-2026-20-shop-card-gold-star-through-march-14, costco-holiday-savings-event-2026-december-5-24, costco-holiday-hours-closures-2026-2027]
 draft: false
 ---
 
