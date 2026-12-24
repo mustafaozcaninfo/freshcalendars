@@ -88,7 +88,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [nhl-games-today-january-13-2027, nhl-games-today-january-9-2027, saturday-night-hockey-schedule-january-2027-sportsnet]
+related: [nhl-games-today-january-13-2027, nhl-games-today-january-17-2027, saturday-night-hockey-schedule-january-2027-sportsnet]
 draft: false
 ---
 

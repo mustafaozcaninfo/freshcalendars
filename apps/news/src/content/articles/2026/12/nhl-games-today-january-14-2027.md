@@ -85,7 +85,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [sports-on-tv-today-january-14-2027, nhl-games-today-january-13-2027, nhl-games-today-january-12-2027]
+related: [sports-on-tv-today-january-14-2027, nhl-games-today-january-13-2027, nhl-games-today-january-21-2027]
 draft: false
 ---
 
