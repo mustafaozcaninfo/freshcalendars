@@ -1,9 +1,9 @@
 ---
 title: "CPI Report December 2026: Thursday, Dec. 10 at 8:30 a.m. ET"
-description: "The November Consumer Price Index (CPI) is out Thursday, Dec. 10 at 8:30 a.m. ET. Every 2027 CPI release day with weekdays, plus a free printable."
+description: "The Consumer Price Index (CPI) fell 0.1% in November 2026 and rose 3.7% over 12 months. Every 2027 CPI release day with weekdays, plus a free printable."
 type: news
 publishedAt: "2026-12-08T14:44:00-05:00"
-updatedAt: "2026-12-08T14:44:00-05:00"
+updatedAt: "2026-12-24T11:24:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["cpi report december 2026", "cpi release time december 10 2026", "november cpi 2026", "when is the next cpi report"]
@@ -19,19 +19,19 @@ hero:
     author: "Harrison Keely"
     authorUrl: "https://commons.wikimedia.org/wiki/User:Hkeely"
 summary:
-  - "The Bureau of Labor Statistics (BLS) releases the Consumer Price Index (CPI) for November 2026 on Thursday, Dec. 10, 2026, at 8:30 a.m. Eastern Time (ET), together with Real Earnings."
-  - "The Producer Price Index (PPI) for November follows on Tuesday, Dec. 15, and the Bureau of Economic Analysis (BEA) lists Personal Income and Outlays, which carries the personal consumption expenditures (PCE) price index, for Wednesday, Dec. 23."
-  - "The October 2026 CPI had no 12-month change; the BLS has not said whether November's will be affected."
+  - "The Consumer Price Index (CPI) decreased 0.1% seasonally adjusted in November 2026 and rose 3.7% over the 12 months ending November, the Bureau of Labor Statistics (BLS) reported on Thursday, Dec. 10."
+  - "The index less food and energy rose 0.2% in November and 2.9% over the year."
+  - "The Producer Price Index (PPI) for November was released on Tuesday, Dec. 15, and the December 2026 CPI is scheduled for Wednesday, Jan. 13, 2027, at 8:30 a.m. Eastern Time (ET)."
   - "The BLS CPI schedule runs to Dec. 10, 2027, and a printable lists all 13 release days from Dec. 10, 2026."
 faq:
-  - q: "What time does the November 2026 CPI come out?"
-    a: "8:30 a.m. ET on Thursday, Dec. 10, 2026, on the BLS schedule. Real Earnings for November is on the same morning at the same time."
-  - q: "Will the November CPI include a 12-month change?"
-    a: "The BLS has not said. Its Nov. 10 notice covers October 2026 only and does not mention November."
+  - q: "What time did the November 2026 CPI come out?"
+    a: "8:30 a.m. ET on Thursday, Dec. 10, 2026. Real Earnings for November was on the BLS schedule for the same morning at the same time."
+  - q: "What was core inflation in November 2026?"
+    a: "The index for all items less food and energy rose 0.2% in November and 2.9% over the year, according to the BLS."
   - q: "When is the first CPI report of 2027?"
     a: "Wednesday, Jan. 13, 2027, at 8:30 a.m. ET, covering December 2026."
   - q: "Does the CPI decide the 2027 Social Security increase?"
-    a: "The 3.6% cost-of-living adjustment (COLA) for 2027 was announced on Oct. 14, 2026, per Fox Business and CBS News. The November CPI does not change it."
+    a: "The 3.6% cost-of-living adjustment (COLA) for 2027 was announced on Oct. 14, 2026, per Fox Business and CBS News. The November CPI did not change it."
 sources:
   - title: "Release Calendar, December 2026"
     url: "https://www.bls.gov/schedule/2026/12_sched.htm"
@@ -41,10 +41,10 @@ sources:
     url: "https://www.bls.gov/schedule/news_release/cpi.htm"
     publisher: "U.S. Bureau of Labor Statistics"
     date: "2026-12-08"
-  - title: "Consumer Price Index Summary, October 2026"
+  - title: "Consumer Price Index Summary"
     url: "https://www.bls.gov/news.release/cpi.nr0.htm"
     publisher: "U.S. Bureau of Labor Statistics"
-    date: "2026-11-10"
+    date: "2026-12-10"
   - title: "October 2026 12-Month Percent Changes"
     url: "https://www.bls.gov/cpi/notices/2026/12m-changes-202610.htm"
     publisher: "U.S. Bureau of Labor Statistics"
@@ -69,6 +69,10 @@ sources:
     url: "https://cbsnews.com/news/social-security-cola-2027-increase"
     publisher: "CBS News"
     date: "2026-10-14"
+  - title: "U.S. inflation eased in November as energy costs drop, new CPI data shows"
+    url: "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/"
+    publisher: "CBS News"
+    date: "2026-12-10"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -117,7 +121,18 @@ assets:
         - { date: "2027-12-10", cells: { "Month covered": "November 2027" }, src: 2, quote: "November 2027 | Dec. 10, 2027 | 08:30 AM" }
 ---
 
-**The Bureau of Labor Statistics (BLS) releases the Consumer Price Index (CPI) for November 2026 on Thursday, Dec. 10, 2026, at 8:30 a.m. Eastern Time (ET), according to its December 2026 release calendar.** Real Earnings for November comes out the same morning at the same time. Below are the data week through Dec. 23 and the full 2027 CPI calendar with weekdays; a printable carries all 13 release days.
+**The Consumer Price Index for All Urban Consumers (CPI-U) "decreased 0.1 percent on a seasonally adjusted basis in November," the Bureau of Labor Statistics (BLS) reported on Thursday, Dec. 10, 2026, at 8:30 a.m. Eastern Time (ET).** Over the 12 months ending November, the all items index rose 3.7%, not seasonally adjusted. CBS News reported the same monthly and 12-month figures.
+
+## What did the November 2026 CPI show?
+
+| Index | November, seasonally adjusted | 12 months ending November |
+|---|---|---|
+| All items | down 0.1% | up 3.7% |
+| All items less food and energy | up 0.2% | up 2.9% |
+
+Source: BLS Consumer Price Index Summary, Dec. 10, 2026. On the core measure, the BLS wrote: "The all items less food and energy index rose 2.9 percent over the year."
+
+The October report, published Tuesday, Nov. 10, 2026, had no 12-month change. A BLS notice of that date said it "cannot publish 12-month percent changes for October 2026 for indexes where October 2025 data are unavailable," because October 2025 data were not collected during the 2025 lapse in appropriations. Our [October 2026 CPI story](/news/cpi-report-november-10-2026-time-october-inflation-ppi-pce-dates/) has the October table.
 
 ## Inflation releases from Dec. 10 to Dec. 23, 2026
 
@@ -128,17 +143,11 @@ assets:
 | Tue., Dec. 15 | 8:30 a.m. | Producer Price Index (PPI), BLS | November 2026 | BLS schedule |
 | Wed., Dec. 23 | Time not confirmed | Personal Income and Outlays (BEA) | November 2026 | BEA |
 
-The BEA page for Personal Income and Outlays lists "Next Release: December 23, 2026." The Bureau of Economic Analysis (BEA) release carries the personal consumption expenditures (PCE) price index. The pages checked on Dec. 8 give no release time for it, so none is printed here.
-
-## Will the November CPI have a 12-month change?
-
-Not known yet. The BLS published the October 2026 CPI on Tuesday, Nov. 10, 2026: the all items index "increased 0.4 percent on a seasonally adjusted basis in October," and the index less food and energy rose 0.3 percent. It published no 12-month change. A BLS notice dated Nov. 10 says it "cannot publish 12-month percent changes for October 2026 for indexes where October 2025 data are unavailable." October 2025 data were not collected during the 2025 lapse in appropriations.
-
-The notice covers October only. The BLS has not said whether November 2026 12-month changes are affected, and this story makes no forecast of the November figures. Our [October 2026 CPI story](/news/cpi-report-november-10-2026-time-october-inflation-ppi-pce-dates/) has the October table.
+On Dec. 8, the BEA page for Personal Income and Outlays listed "Next Release: December 23, 2026." That Bureau of Economic Analysis (BEA) release carries the personal consumption expenditures (PCE) price index. The pages checked that day gave no release time for it, so none is printed here.
 
 ## CPI release dates for 2027
 
-The BLS schedule for the CPI lists every release at 8:30 a.m. ET. The weekdays below were computed by us from the BLS dates.
+The December 2026 CPI is "scheduled to be published on Wednesday, January 13, 2027, at 8:30 a.m. (ET)," according to the BLS. Its CPI schedule lists every release at 8:30 a.m. ET. The weekdays below were computed by us from the BLS dates.
 
 | Month covered | Release date | ET time |
 |---|---|---|
@@ -157,13 +166,13 @@ The BLS schedule for the CPI lists every release at 8:30 a.m. ET. The weekdays b
 
 Source: BLS Schedule of Releases for the Consumer Price Index, checked Dec. 8, 2026. Put the dates on the [December 2026 printable calendar](/december-calendars.html) and the [January 2027 printable calendar](/january-calendars.html).
 
-## When is the PPI for November and December 2026?
+## PPI release dates for November and December 2026
 
-The BLS schedule for the Producer Price Index lists the November 2026 PPI for Tuesday, Dec. 15, 2026, at 8:30 a.m. ET, five days after the CPI. The December 2026 PPI is Thursday, Jan. 14, 2027, at 8:30 a.m. ET, one day after that month's CPI on Jan. 13.
+The Producer Price Index (PPI) for November 2026 was released on Tuesday, Dec. 15, 2026, at 8:30 a.m. ET, five days after the CPI. The BLS schedule lists the December 2026 PPI for Thursday, Jan. 14, 2027, at 8:30 a.m. ET, one day after that month's CPI on Jan. 13.
 
 ## How does the CPI relate to the 2027 Social Security increase?
 
-Fox Business and CBS News reported on Oct. 14, 2026, that the Social Security Administration announced a 3.6% cost-of-living adjustment (COLA) for 2027. CBS News wrote that "more than 75 million Americans will get a 3.6% boost." By law the COLA follows the rise in a CPI measure, the Consumer Price Index for Urban Wage Earners and Clerical Workers (CPI-W), from the third quarter of one year to the third quarter of the next, as the [2027 COLA story](/news/social-security-cola-2027-3-6-percent-payment-dates/) explains. The 3.6% is already set, so the Dec. 10 report does not change it.
+Fox Business and CBS News reported on Oct. 14, 2026, that the Social Security Administration announced a 3.6% cost-of-living adjustment (COLA) for 2027. CBS News wrote that "more than 75 million Americans will get a 3.6% boost." By law the COLA follows the rise in a CPI measure, the Consumer Price Index for Urban Wage Earners and Clerical Workers (CPI-W), from the third quarter of one year to the third quarter of the next, as the [2027 COLA story](/news/social-security-cola-2027-3-6-percent-payment-dates/) explains. The 3.6% was already set, so the Dec. 10 report did not change it.
 
 ## Related release calendars
 

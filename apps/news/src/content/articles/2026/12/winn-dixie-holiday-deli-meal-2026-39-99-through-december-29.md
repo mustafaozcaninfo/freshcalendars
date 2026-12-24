@@ -3,7 +3,7 @@ title: "Winn-Dixie Christmas Dinner 2026: $39.99 Deli Meal Through Dec. 29"
 description: "Winn-Dixie's $39.99 heat-and-serve deli meal serves three to five through Dec. 29, 2026. Price per person, what is in it, days left and a free printable."
 type: news
 publishedAt: "2026-12-19T14:41:00-05:00"
-updatedAt: "2026-12-19T14:41:00-05:00"
+updatedAt: "2026-12-24T11:27:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["winn dixie christmas dinner 2026", "winn dixie holiday meal 2026", "winn dixie $39.99 holiday meal", "winn dixie heat and serve meal"]
@@ -18,7 +18,7 @@ assets:
     group: winn-dixie-holiday-deli-meal-2026
     title: "Winn-Dixie Holiday Deli Meal 2026: Facts and Dates"
     subtitle: "The $39.99 Heat-and-Serve Holiday Deli Meal Deal, sold through Dec. 29"
-    note: "Source: The Winn-Dixie Company news release, Business Wire, Nov. 12, 2026. The release gives no heating instructions, order deadline or store hours."
+    note: "Source: The Winn-Dixie Company news release, Business Wire, Nov. 12, 2026. The release gives no heating instructions or order deadline. Store hours: Mass Market Retailers, NBC Miami and FOX 13 Tampa Bay, December 2026."
     description: "One-page fact sheet for Winn-Dixie's $39.99 Heat-and-Serve Holiday Deli Meal Deal: price, servings, meat choice, rolls, side options and the Dec. 29, 2026 end date."
     alt: "Printable fact sheet for the Winn-Dixie $39.99 Heat-and-Serve Holiday Deli Meal Deal in 2026"
     data:
@@ -50,11 +50,10 @@ assets:
         - cells: { fact: "Where", detail: "Deli department" }
           src: 1
           quote: "Available through Dec. 29 in the Deli department"
-      note: "Christmas Eve is Thu., Dec. 24 and Christmas Day is Fri., Dec. 25. Winn-Dixie has not announced its hours for either day."
+      note: "Stores close at 8 p.m. on Christmas Eve, Thu., Dec. 24, and are closed on Christmas Day, Fri., Dec. 25."
       unconfirmed:
-        - { label: "Order deadline or pre-order", why: "Not announced by Winn-Dixie as of Dec. 19, 2026" }
-        - { label: "Heating instructions and time", why: "Not announced by Winn-Dixie as of Dec. 19, 2026" }
-        - { label: "Christmas Eve and Christmas Day 2026 store hours", why: "Not announced by Winn-Dixie as of Dec. 19, 2026" }
+        - { label: "Order deadline or pre-order", why: "Not announced by Winn-Dixie as of Dec. 24, 2026" }
+        - { label: "Heating instructions and time", why: "Not announced by Winn-Dixie as of Dec. 24, 2026" }
 hero:
   src: ../../../../assets/news/winn-dixie-holiday-deli-meal-2026-39-99-through-december-29/winn-dixie-holiday-deli-meal-2026-39-99-through-december-29.webp
   alt: "Winn-Dixie supermarket interior with the hot deli case in Miami, file photo, for the Winn-Dixie Christmas dinner 2026 deli meal"
@@ -69,7 +68,7 @@ summary:
   - "The Winn-Dixie Company's Heat-and-Serve Holiday Deli Meal Deal costs $39.99 and is available through Dec. 29, 2026 in the Deli department."
   - "The release says the meal serves three to five people, which works out to about $13.33, $10.00 or $8.00 each at three, four or five."
   - "It includes a choice of Dietz & Watson Carvers ham or turkey, four Reser's sides and a 12-count package of King's Hawaiian dinner rolls."
-  - "Winn-Dixie has not announced an order deadline, heating instructions or its Christmas Eve and Christmas Day 2026 hours."
+  - "Stores close at 8 p.m. on Christmas Eve, Dec. 24, and are closed Christmas Day, Dec. 25. No order deadline or heating instructions have been announced."
 faq:
   - q: "Do I have to pre-order the Winn-Dixie holiday meal?"
     a: "The release gives no pre-order or order-by date. It says the meal is available in the Deli department through Dec. 29. Ask the deli at your store."
@@ -89,7 +88,19 @@ sources:
   - title: "Winn-Dixie homepage"
     url: "https://www.winndixie.com"
     publisher: "The Winn-Dixie Company"
-    date: "2026-12-19"
+    date: "2026-12-24"
+  - title: "The Winn-Dixie Company donates $100,000 to Blessings in a Backpack Donation"
+    url: "https://massmarketretailers.com/the-winn-dixie-company-donates-100-000-to-blessings-in-a-backpack-donation/"
+    publisher: "Mass Market Retailers"
+    date: "2026-12-16"
+  - title: "Christmas Day in South Florida 2026: What's open and closed"
+    url: "https://www.nbcmiami.com/news/local/christmas-day-in-south-florida-2026-whats-open-and-closed/3903406/"
+    publisher: "NBC 6 South Florida"
+    date: "2026-12-22"
+  - title: "Christmas 2026: Here's what's open and closed"
+    url: "https://www.fox13news.com/news/christmas-2026-whats-open-closed"
+    publisher: "FOX 13 Tampa Bay"
+    date: "2026-12-21"
 internalLinks:
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
@@ -110,7 +121,7 @@ draft: false
 
 **The Winn-Dixie Company said in a Business Wire release dated Nov. 12, 2026 that its Heat-and-Serve Holiday Deli Meal Deal costs $39.99 and is "available through Dec. 29 in the Deli department."** The release says the meal serves three to five people. Dec. 29 is a Tuesday, so the meal is on sale for Christmas Eve, Thursday, Dec. 24, and for four days after Christmas Day.
 
-The Winn-Dixie homepage, checked Dec. 19, 2026, still promotes it: "Ready to heat holiday dinner, just $39.99." and "Pick up your holiday favorites in the deli."
+The Winn-Dixie homepage, checked Dec. 24, 2026, still promotes it: "Ready to heat holiday dinner, just $39.99."
 
 ## What is in the Winn-Dixie $39.99 holiday deli meal?
 
@@ -144,16 +155,15 @@ Our calculation from the $39.99 price and the "three to five people" in the rele
 
 ## How many days are left to buy it?
 
-Counting from Saturday, Dec. 19, 2026, the date of our check, to the Dec. 29 end date in the release:
+Stores close at 8 p.m. on Christmas Eve, Thursday, Dec. 24, according to [Mass Market Retailers](https://massmarketretailers.com/the-winn-dixie-company-donates-100-000-to-blessings-in-a-backpack-donation/), which carries the company's announcement, and [NBC Miami](https://www.nbcmiami.com/news/local/christmas-day-in-south-florida-2026-whats-open-and-closed/3903406/). They are closed on Christmas Day, Friday, Dec. 25, according to Mass Market Retailers and [FOX 13 Tampa Bay](https://www.fox13news.com/news/christmas-2026-whats-open-closed), so the meal cannot be bought that day. The offer runs through Tuesday, Dec. 29.
 
-| Date | Day | Days left including that day |
+| Date | Day | Calendar days left through Dec. 29, including that day |
 |---|---|---|
-| Dec. 19 | Saturday | 11 |
-| Dec. 24 | Thursday (Christmas Eve) | 6 |
-| Dec. 25 | Friday (Christmas Day) | 5 |
+| Dec. 24 | Thursday (Christmas Eve, close at 8 p.m.) | 6 |
+| Dec. 25 | Friday (Christmas Day, closed) | 5 |
 | Dec. 29 | Tuesday (last day) | 1 |
 
-Whether a store sells the meal on Christmas Day depends on whether it is open, and Winn-Dixie has not announced 2026 hours. Our [Winn-Dixie Christmas hours story](/news/is-winn-dixie-open-christmas-day-2026-christmas-eve-hours/) tracks what the chain has and has not posted. The [Christmas 2026 date page](/when-is/christmas/) has the calendar, and Dec. 29 fits on a [December 2026 printable calendar](/december-calendars.html).
+The [Winn-Dixie Christmas hours story](/news/is-winn-dixie-open-christmas-day-2026-christmas-eve-hours/) covers the chain's holiday schedule. The [Christmas 2026 date page](/when-is/christmas/) has the calendar, and Dec. 29 fits on a [December 2026 printable calendar](/december-calendars.html).
 
 ## Other Winn-Dixie meal deals from the Nov. 12 release
 
@@ -169,4 +179,4 @@ The free one-page sheet lists the price, servings, meat choice, rolls, the six s
 
 ## What Winn-Dixie has not announced
 
-As of Dec. 19, 2026: an order or pre-order deadline, heating instructions and time, which four sides come with the meal, whether supplies are limited, and the Christmas Eve and Christmas Day 2026 store hours.
+As of Dec. 24, 2026, there is no announced order or pre-order deadline and there are no published heating instructions or time. The Nov. 12 release does not say which four sides come with the meal or whether supplies are limited.
