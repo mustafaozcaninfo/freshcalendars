@@ -41,5 +41,6 @@
   "vars": { "CONTACT_FROM": "contact@notify.freshcalendars.com" },
   // Secrets (wrangler secret put): TURNSTILE_SECRET, CONTACT_TO, GH_DISPATCH_TOKEN, and STRIPE_SECRET
   // (a restricted key that can only read Checkout Sessions; /api/order, docs/PACKS.md).
+  // SHOP_WEBHOOK_SECRET is a GitHub Actions secret that deploy.sh uploads (cloudflare/shop-hook.js).
   "observability": { "enabled": true, "head_sampling_rate": 0.1 }
 }

@@ -169,7 +169,15 @@ deploy() {
   if [[ "${DRY_RUN:-0}" == "1" ]]; then
     pnpm exec wrangler deploy --dry-run --outdir dist/cf/worker
   else
-    pnpm exec wrangler deploy --message "news ${NEWS_SHA:-$deployed_news} calendar ${CALENDAR_SHA:-state}"
+    # The shop webhook's signing secret comes from GitHub Actions; the Worker's other secrets stay as they are.
+    local -a secret_args=()
+    if [[ -n "${SHOP_WEBHOOK_SECRET:-}" ]]; then
+      local secrets; secrets="$(mktemp)"
+      node -e 'process.stdout.write(JSON.stringify({ SHOP_WEBHOOK_SECRET: process.env.SHOP_WEBHOOK_SECRET }))' >"$secrets"
+      secret_args=(--secrets-file "$secrets")
+    fi
+    pnpm exec wrangler deploy ${secret_args[@]+"${secret_args[@]}"} --message "news ${NEWS_SHA:-$deployed_news} calendar ${CALENDAR_SHA:-state}"
+    if [[ -n "${secrets:-}" ]]; then rm -f "$secrets"; fi
   fi
 
   # Record what is live. The tar leaves out what R2 already holds.

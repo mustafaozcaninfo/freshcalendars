@@ -265,6 +265,8 @@ call('DELETE', 'webhooks/12')                              # 204; its delivery l
 
 `format: "basecamp"` posts each event as one line in a Basecamp chat; the default `json` is the signed envelope. A webhook made through the API belongs to the key that made it and switches off when that key is revoked.
 
+**Ours (Dec. 24, 2026).** One webhook, `offer.dead` and `product.retired`, to `https://freshcalendars.com/api/shop-hook`. The Worker (`cloudflare/shop-hook.js`) checks the signature and keeps each event in the private state bucket under `shop-hooks/`; the daily Search Console workflow turns them into `docs/desk/shop-dead-offers.md`, the guides that still show a dead product, which Routine 1 repairs first. The signing secret is the GitHub Actions secret `SHOP_WEBHOOK_SECRET`, uploaded to the Worker by `cloudflare/deploy.sh`. It was made in the admin, so it does not depend on any API key. To replace the secret: make a new webhook, set the GitHub secret, let a deploy run, send a test, then delete the old one.
+
 **Delivery.** The site POSTs this body with headers `X-FreshStore-Event`, `X-FreshStore-Delivery`, `X-FreshStore-Signature` and `User-Agent: FreshStore-Webhooks/1.0`:
 
 ```json

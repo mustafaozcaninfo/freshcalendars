@@ -6,11 +6,13 @@
 //                        other calendar file goes to the CDN host as before (301);
 //   - /api/contact       the contact form (Turnstile, then email to the owner and a copy in R2);
 //   - /api/pv            the first-party page-view beacon (Workers Analytics Engine, see pageView);
+//   - /api/shop-hook     signed events from the shop: dead offers, retired products (shop-hook.js);
 //   - anything no file answers: old calendar URLs (301) or the site's 404 page.
 // Its cron trigger starts the timed GitHub Actions jobs (cron.js).
 // Everything else that used to need PHP or nginx (/news/ 301s, image moves) is in _redirects.
 import { legacyRedirect, noPageRedirect } from "./legacy-redirects.js";
 import { scheduled } from "./cron.js";
+import { shopHook } from "./shop-hook.js";
 import { CDN, PACKS, packFile } from "./products.js";
 import PDF_CANONICAL from "../dist/cf/pdf-canonical.json";
 import DOWNLOAD_VERSIONS from "../dist/cf/download-versions.json";
@@ -36,6 +38,7 @@ export default {
       if (path === "/api/contact" || path === "/api/contact.php") return await contact(request, env, ctx);
       if (path === "/api/pv") return await pageView(request, env);
       if (path === "/api/order") return await order(request, env);
+      if (path === "/api/shop-hook") return await shopHook(request, env);
       if (path.startsWith("/news/downloads/")) return await download(request, env, path, ctx);
       if (path.startsWith("/assets/")) {
         return /\.pdf$/i.test(path) ? await download(request, env, path, ctx) : Response.redirect(`${CDN_ORIGIN}${path}${url.search}`, 301);

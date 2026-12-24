@@ -89,6 +89,18 @@ jobs:
         env:
           CLARITY_API_TOKEN: ${{ secrets.CLARITY_API_TOKEN }}
         run: node scripts/news-clarity.mjs
+      - name: Guides that show a dead product
+        if: ${{ !inputs.export }}
+        # The shop's webhook events, kept by the Worker (cloudflare/shop-hook.js); optional.
+        continue-on-error: true
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          CF_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          aws s3 sync "s3://freshcalendars-state/shop-hooks/events" "$RUNNER_TEMP/shop-hooks" --endpoint-url "https://${CF_ACCOUNT_ID}.r2.cloudflarestorage.com" --only-show-errors
+          node scripts/shop-dead-offers.mjs "$RUNNER_TEMP/shop-hooks"
       - name: Reader signals and the weekly page
         if: ${{ !inputs.export }}
         # docs/desk/readers.md (what the desks act on), weekly.md (the owner's page) and the Clarity
@@ -101,7 +113,7 @@ jobs:
           # The identity must be set for the whole step: the rebase below re-commits when main has moved.
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for f in search-console.json search-console.md search-console-pages.json bing.json bing.md bing-shop.json bing-shop.md bing-shop-submitted.json traffic.json traffic.md clarity.json clarity.md clarity-history.json readers.md weekly.md; do
+          for f in search-console.json search-console.md search-console-pages.json bing.json bing.md bing-shop.json bing-shop.md bing-shop-submitted.json traffic.json traffic.md clarity.json clarity.md clarity-history.json readers.md weekly.md shop-dead-offers.json shop-dead-offers.md; do
             if [ -f "docs/desk/$f" ]; then git add "docs/desk/$f"; fi
           done
           if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
