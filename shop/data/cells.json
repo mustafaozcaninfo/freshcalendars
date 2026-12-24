@@ -1234,7 +1234,7 @@
   },
   {
    "cat": "18-month-planners",
-   "status": "dropped: on Dec. 10 no live weekly planner title names 18 months (nothing to move) and nine queries gave 15 planners before any writer rejection, four of them cover or size pairs; 34 of 89 listings are already in the shop under other parents. Category 292 stays hidden and empty; nothing imported. Viable as a split once the live titles carry the span",
+   "status": "live",
    "from": "weekly-planners",
    "want": 30,
    "min_price": 15,
@@ -1246,7 +1246,7 @@
     "18 month weekly planner 2027"
    ],
    "new": {
-    "title": "18-Month Planners, 2027 to 2028",
+    "title": "18-Month Planners 2027-2028",
     "parent_id": 1,
     "subtitle": "Planners that cover 18 months, compared by start month, layout and page size from each listing.",
     "meta_title": "18-Month Planners, 2027 to 2028"

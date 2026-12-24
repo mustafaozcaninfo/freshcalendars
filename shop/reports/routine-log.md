@@ -1059,3 +1059,11 @@ Read: 22 digital calendar guides take 1.86 ChatGPT sessions a guide in seven sam
 - Listings that contradict themselves, stated on the page: 15132, 15134, 15140, 15141, 15149 and 15154 (two or more sizes), 15156 and 15162 (a year in the title, no years printed), 15176 and 15180 (two colors), 15195 and 15196 (12 or 14 months), 15200 (weekends).
 - Open points: (1) `batch.py pick` still compares ASINs only; the text check against sibling categories is worth building in. (2) The review of Dec. 28 reads the new pages apart from the old: ids 15130 to 15200, in `shop/batches/log/2026-12-24a.json` and `2026-12-24b.json`. (3) Product 137 still has no category in `asin-map.json`, so relink skips it. (4) Unchanged: the NGTeco 15.6 in retry (B0H4FZK98S); the child tables of parents 1, 18 and 50; the unwritten hidden imports.
 - Next run first (Dec. 24, 21:07): `flower-and-botanical-calendars`, the last open cell. After it the queue is empty, and no cell is added before the review of Dec. 28.
+
+## 2026-12-24 owner's order: 18-month planners opened
+
+- Category 292 (`18-month-planners`), dropped on Dec. 10 for lack of supply, is live: 17 planners already in the shop state January 2027 to June 2028 and were in stock. Visitors searched "2027-2028 18 month planner" 5 times in 30 days.
+- The 17 were **added** to it and keep their old category (breadcrumb, sibling block and `asin-map.json` unchanged), so this is a second home, not a move. A later `move` would replace the old category: do not run it on this cell.
+- Links: `<!--fc-18m-->` in the bottom text of academic, two-year monthly and 15-month planners, and in the guides best-monthly-planners, best-weekly-planners and 15-month-planners-under-20.
+- `cat_top.py facts` reads `asin-map.json` and finds none of the 17: build the facts file from `categories/292/products`.
+- Read on Jan. 7: sessions and clicks per 100 of the category page.
