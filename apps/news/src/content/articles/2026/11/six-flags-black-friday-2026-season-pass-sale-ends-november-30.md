@@ -128,7 +128,7 @@ internalLinks:
     label: "When is Black Friday 2026?"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [seaworld-black-friday-2026-annual-pass-prices-busch-gardens, cruise-black-friday-2026-princess-cunard-royal-caribbean-dates, legoland-black-friday-2026-annual-pass-sale-ends-november-29]
+related: [seaworld-black-friday-2026-annual-pass-prices-busch-gardens, cruise-black-friday-2026-princess-cunard-royal-caribbean-dates, six-flags-free-gold-pass-upgrade-ends-december-27-2026]
 downloads:
   - group: "Six Flags Black Friday 2026 Silver Pass Prices by Park printables"
     title: "Six Flags Black Friday 2026 Silver Pass Prices by Park"
