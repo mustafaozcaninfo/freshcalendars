@@ -3,7 +3,7 @@ title: "H-E-B Christmas Meals 2026: Smoked Turkey Meal $99, Dec. 24 Pickup"
 description: "H-E-B's True Texas BBQ Christmas meals start at $99 and need 72 hours' notice. Price per person for every meal and a latest-order table by pickup slot."
 type: news
 publishedAt: "2026-12-08T14:40:00-05:00"
-updatedAt: "2026-12-08T14:40:00-05:00"
+updatedAt: "2026-12-24T01:45:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["heb christmas meals 2026", "heb holiday meals 2026", "heb smoked turkey christmas 2026", "true texas bbq holiday menu"]
@@ -53,9 +53,7 @@ assets:
         - cells: { item: "A la carte prime rib roast", serves: "3 to 5", price: "$139", per: "27.80 to 46.33" }
           src: 1
           quote: "PRIME RIB ROAST $139"
-      note: "Call your True Texas BBQ and order 72 hours ahead. Write your pickup time here: ____"
-      unconfirmed:
-        - { label: "Christmas Eve 2026 store hours", why: "Not announced by H-E-B as of Dec. 8, 2026" }
+      note: "By our 72-hour count, ordering for Dec. 24 pickup has closed. Write your pickup time here: ____"
 hero:
   src: ../../../../assets/news/heb-christmas-meals-2026-true-texas-bbq-prices-december-24-pickup/heb-christmas-meals-2026-true-texas-bbq-prices-december-24-pickup.webp
   alt: "H-E-B Christmas meals 2026: sliced smoked brisket with a smoke ring, file photo"
@@ -70,26 +68,30 @@ hero:
 summary:
   - "H-E-B's True Texas BBQ holiday catering menu, read Dec. 8, 2026, lists four meals from $99 (Smoked Turkey Breast Meal, 4 to 6 servings) to $249 (Whole Smoked Brisket Meal, 8 to 12 servings)."
   - "Meals are hot or cold with 72 hours advance notice and prepayment; the Christmas Eve pickup window is 11:00 AM to 5:00 PM."
-  - "By our arithmetic, a pickup at 11 a.m. on Thursday, Dec. 24 means ordering by 11 a.m. on Monday, Dec. 21; H-E-B prints no order-by date."
-  - "Christmas Eve and Christmas Day 2026 store hours are not announced."
+  - "Ordering for Christmas Eve pickup has closed: by the 72-hour rule, even the 5 p.m. slot needed an order by 5 p.m. on Monday, Dec. 21."
+  - "CBS Texas and ABC News report H-E-B stores open 6 a.m. to 8 p.m. on Christmas Eve and closed on Christmas Day; hours can vary by store."
 faq:
   - q: "How do I order an H-E-B True Texas BBQ holiday meal?"
-    a: "The menu says to call your True Texas BBQ directly or stop by. It prints no phone number and shows no online ordering, so call the location you plan to use."
+    a: "The menu says to call your True Texas BBQ directly or stop by. It prints no phone number and shows no online ordering. Ordering for Christmas Eve 2026 pickup has closed under the 72-hour rule."
   - q: "Does the menu include ham or tamales?"
     a: "No. The menu lists turkey, brisket and prime rib meals, a la carte meats, sides, desserts and holiday fixin's."
   - q: "Can I swap a side in a holiday meal?"
     a: "No. The menu page with the four meals says no substitutions. Extra sides are sold separately at $30 each."
   - q: "Are H-E-B stores open on Christmas Day 2026?"
-    a: "Not announced for 2026. Our H-E-B hours story has last year's times and is updated if H-E-B posts new ones."
+    a: "No. CBS Texas and ABC News report that H-E-B is closed on Dec. 25, 2026. CBS Texas, citing H-E-B's website, adds that pharmacies are closed too and regular hours return Dec. 26."
 sources:
   - title: "HOLIDAY Catering Menu (True Texas BBQ)"
     url: "https://images.heb.com/is/content/HEBGrocery/PDF/ttbbq-holiday-catering-menu-2026.pdf"
     publisher: "H-E-B"
     date: "2026-12-08"
-  - title: "Here are the holiday hours for H-E-B, Target and more"
-    url: "https://spectrumlocalnews.com/tx/south-texas-el-paso/news/2025/12/23/here-are-the-holiday-hours-for-h-e-b--target-and-more"
-    publisher: "Spectrum News"
-    date: "2025-12-23"
+  - title: "Need to handle last-minute Christmas shopping? What's open and closed in North Texas"
+    url: "https://www.cbsnews.com/texas/news/last-minute-christmas-shopping-north-texas-stores-12-23-2026/"
+    publisher: "CBS News Texas"
+    date: "2026-12-23"
+  - title: "Grocery store holiday hours: Which retailers are open and closed this Christmas"
+    url: "https://abcnews.com/GMA/Food/Grocery-stores-open-Christmas-2026/story?id=139013162"
+    publisher: "ABC News"
+    date: "2026-12-21"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -108,7 +110,7 @@ downloads:
 draft: false
 ---
 
-**H-E-B's True Texas BBQ holiday catering menu, read Dec. 8, 2026, lists four Christmas meals from $99 to $249, ordered with 72 hours' notice and picked up on Christmas Eve between 11:00 AM and 5:00 PM.** The cheapest is the Smoked Turkey Breast Meal at $99 for about 4 to 6 people. The menu says to call your True Texas BBQ or stop by, and "Prepayment required."
+**H-E-B's True Texas BBQ holiday catering menu, read Dec. 8, 2026, lists four Christmas meals from $99 to $249, ordered with 72 hours' notice and picked up on Christmas Eve between 11:00 AM and 5:00 PM.** The cheapest is the Smoked Turkey Breast Meal at $99 for about 4 to 6 people. The menu says to call your True Texas BBQ or stop by, and "Prepayment required." By that 72-hour rule, ordering for Christmas Eve pickup has closed.
 
 These are counter-smoked meals from the True Texas BBQ locations inside H-E-B stores, not the grocery side's Meal Simple program. The menu adds "Menu may vary per location." Christmas Eve is Thursday, Dec. 24, 2026 (see [when is Christmas](/when-is/christmas/)).
 
@@ -160,17 +162,33 @@ Counting back 72 hours from the time you pick a slot gives a date. That is our a
 | 2 p.m. | 2 p.m., Mon., Dec. 21 |
 | 5 p.m. | 5 p.m., Mon., Dec. 21 |
 
-Call early: slots are limited, and you need a time before you can pay. The free printable below puts the meals, servings and the 72-hour rule on one page.
+The latest of these times, 5 p.m. on Monday, Dec. 21, has passed, so ordering for Christmas Eve pickup has closed. The free printable below puts the meals, servings and the 72-hour rule on one page.
 
-## How do you order, and what about store hours?
+## H-E-B ordering and Christmas 2026 store hours
 
-The menu's "How to order" box says to call your True Texas BBQ directly or stop by. The number is blank in the PDF, and the menu shows no online ordering, so call the location you plan to use.
+The menu's "How to order" box says to call your True Texas BBQ directly or stop by. The number is blank in the PDF, and the menu shows no online ordering. For Christmas Eve 2026 pickup, the 72-hour window to order has closed.
 
-H-E-B has not announced Christmas Eve or Christmas Day 2026 store hours. In 2025, Spectrum News reported stores open 6 a.m. to 8 p.m. on Christmas Eve with pharmacies closing at 5 p.m., and closed on Christmas Day. Our [H-E-B Christmas Eve and Thanksgiving hours story](/news/is-heb-open-thanksgiving-2026-christmas-eve-hours/) has the sourced details. A True Texas BBQ pickup slot is separate from store hours, so confirm both with your location.
+CBS Texas and ABC News report that H-E-B stores are open 6 a.m. to 8 p.m. on Christmas Eve, Thursday, Dec. 24, and closed on Christmas Day, Friday, Dec. 25. Hours can vary by store.
+
+CBS Texas, citing H-E-B's website, gives these further times:
+
+| Service | Christmas Eve, Dec. 24 |
+|---|---|
+| H-E-B pharmacy | Closes at 5 p.m. |
+| H-E-B curbside pickup | 7 a.m. to 7 p.m. |
+| H-E-B home delivery | 7 a.m. to 6:30 p.m. |
+| Central Market stores | 7 a.m. to 8 p.m. |
+| Central Market curbside and delivery | Close at 6 p.m. |
+| Central Market pharmacies | Close at 5 p.m. |
+| Joe V's Smart Shop | 7 a.m. to 8 p.m. |
+
+CBS Texas also reports that H-E-B, Central Market and Joe V's Smart Shop locations, including H-E-B and Central Market pharmacies, are closed on Christmas Day. Regular hours return Saturday, Dec. 26, when H-E-B and Central Market curbside pickup and home delivery reopen at 9 a.m.
+
+Our [H-E-B Christmas Eve and Thanksgiving hours story](/news/is-heb-open-thanksgiving-2026-christmas-eve-hours/) covers more on store hours. A True Texas BBQ pickup slot is separate from store hours, so confirm both with your location.
 
 ## How does this compare with other grocery Christmas meals?
 
-Whole Foods asks for orders by Dec. 22 and 48 hours' notice, and Publix says 48 hours. The [Whole Foods Christmas dinner 2026](/news/whole-foods-christmas-dinner-2026-order-by-december-22/) story has that chain's prices per person, and the [Publix Christmas dinner 2026](/news/publix-christmas-dinner-2026-holiday-meals-48-hours/) story covers Publix. A [December 2026 calendar](/december-calendars.html) is a place to write the call date and pickup time.
+Whole Foods asked for orders by Dec. 22 and 48 hours' notice, and Publix says 48 hours. The [Whole Foods Christmas dinner 2026](/news/whole-foods-christmas-dinner-2026-order-by-december-22/) story has that chain's prices per person, and the [Publix Christmas dinner 2026](/news/publix-christmas-dinner-2026-holiday-meals-48-hours/) story covers Publix. A [December 2026 calendar](/december-calendars.html) is a place to write the pickup time.
 
 ## Print the H-E-B Christmas meals price sheet
 
@@ -178,4 +196,4 @@ The one-page sheet lists the four meals and four a la carte meats with servings,
 
 ## Sources for the H-E-B figures
 
-Meals, prices, contents, the 72-hour rule and the Christmas Eve window come from H-E-B's True Texas BBQ holiday catering menu PDF, read Dec. 8, 2026. The 2025 store hours are from Spectrum News, Dec. 23, 2025. The per-person amounts and order times are our own arithmetic.
+Meals, prices, contents, the 72-hour rule and the Christmas Eve window come from H-E-B's True Texas BBQ holiday catering menu PDF, read Dec. 8, 2026. The 2026 store hours are from CBS News Texas, Dec. 23, 2026, and ABC News, Dec. 21, 2026. The per-person amounts and order times are our own arithmetic.
