@@ -3,7 +3,7 @@ title: "State Offices Closed Christmas Eve 2026: Dec. 24 by State"
 description: "Nine of eleven states we checked close state offices on Thursday, Dec. 24, 2026. North Carolina's break runs five days in a row. Each state's own wording."
 type: news
 publishedAt: "2026-11-06T06:00:00-05:00"
-updatedAt: "2026-12-08T21:20:00-05:00"
+updatedAt: "2026-12-23T21:22:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["are state offices closed christmas eve 2026", "is christmas eve a state holiday 2026", "state holidays christmas eve 2026", "state employee holidays december 2026"]
@@ -18,7 +18,7 @@ assets:
     group: christmas-2026
     title: "State Offices on Christmas Eve 2026: Closed or Open by State"
     subtitle: "Thursday, Dec. 24, 2026, from each state's own holiday page"
-    note: "Source: each state's own 2026 holiday page (Kentucky, North Carolina, Texas, Georgia, Indiana, Arkansas, Florida, Oklahoma, Virginia, New York, Maryland), read Nov. 6, Nov. 24 and Dec. 8, 2026; U.S. Office of Personnel Management (OPM)."
+    note: "Source: each state's own 2026 holiday page (Kentucky, North Carolina, Texas, Georgia, Indiana, Arkansas, Florida, Oklahoma, Virginia, New York, Maryland), read Nov. 6, Nov. 24, Dec. 8 and Dec. 23, 2026; U.S. Office of Personnel Management (OPM); White House executive order of Dec. 11, 2026."
     description: "One-page check of which states close state offices on Christmas Eve, Thursday, Dec. 24, 2026, and which do not list it, with the states we could not confirm."
     alt: "Printable sheet of state office status on Christmas Eve 2026, by state"
     data:
@@ -35,7 +35,7 @@ assets:
         - { name: "Virginia", status: closed, detail: "Christmas Eve is an observed state holiday", src: 13, quote: "Christmas Eve - Thursday, December 24, 2026" }
         - { name: "New York", status: open, detail: "List names Christmas Day, Friday, Dec. 25, only", src: 8, quote: "Christmas Day" }
         - { name: "Maryland", status: open, detail: "List names Christmas Day, Friday, Dec. 25, only", src: 9, quote: "Christmas Day: Friday December 25" }
-        - { name: "Federal offices", status: open, detail: "Dec. 24 is not a federal holiday; Dec. 25 is", src: 10, quote: "Friday, December 25: Christmas Day" }
+        - { name: "Federal offices", status: closed, detail: "Closed by executive order signed Dec. 11, 2026; Dec. 25 is the legal holiday", src: 14, quote: "All executive departments and agencies of the Federal Government shall be closed and their employees excused from duty on Thursday, December 24, 2026" }
       tasks:
         - { daysBefore: 14, task: "Check your agency's human resources page or union contract" }
         - { daysBefore: 0, task: "Offices on the closed list are shut; check your own state" }
@@ -55,14 +55,14 @@ hero:
     authorUrl: "https://web.archive.org/web/20161102072258/http://www.panoramio.com/user/2184098?with_photo_id=126600221"
 summary:
   - "Of the eleven states whose 2026 pages we read, nine close state offices on Thursday, Dec. 24, 2026: Kentucky, North Carolina, Texas, Georgia, Indiana, Arkansas, Florida, Oklahoma and Virginia."
-  - "New York and Maryland list only Christmas Day, Friday, Dec. 25; Dec. 24 is not a federal holiday on the U.S. Office of Personnel Management (OPM) list."
+  - "New York and Maryland list only Christmas Day, Friday, Dec. 25; an executive order closes federal executive agencies on Dec. 24, though the U.S. Office of Personnel Management (OPM) lists only Dec. 25 as the legal holiday."
   - "Georgia and Indiana put Washington's Birthday on Dec. 24, so the day off is not called Christmas Eve on their lists."
   - "North Carolina lists Dec. 24, 25 and 28, which with the weekend is five days in a row; Kentucky's Dec. 24-25 gives four."
 faq:
   - q: "Is Christmas Eve a state holiday in 2026?"
     a: "In nine of the eleven states we read, yes: Kentucky, North Carolina, Texas, Georgia, Indiana, Arkansas, Oklahoma and Virginia list Thursday, Dec. 24, 2026, and Florida's governor added it as a closure. New York and Maryland do not."
   - q: "Is Christmas Eve a federal holiday in 2026?"
-    a: "No. The U.S. Office of Personnel Management (OPM) lists Christmas Day, Friday, Dec. 25. As of Dec. 8, 2026, we found no 2026 order closing federal offices on Dec. 24."
+    a: "No, it is not a legal holiday, but federal executive agencies are closed Thursday, Dec. 24, 2026, by an executive order signed Dec. 11, 2026. Some offices may stay open for national security, defense or other public need."
   - q: "What does the Texas skeleton crew rule mean?"
     a: "The Texas Comptroller says a state agency must have enough state employees on duty to conduct business during the skeleton crew holidays on its list. The page does not say which agencies stay open."
   - q: "Is my state on the list?"
@@ -120,6 +120,10 @@ sources:
     url: "https://www.dhrm.virginia.gov/stateemployeeresources/holiday-schedule-and-observances"
     publisher: "Virginia Department of Human Resource Management (DHRM)"
     date: "2026-12-08"
+  - title: "Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026"
+    url: "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/"
+    publisher: "The White House"
+    date: "2026-12-11"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -138,7 +142,7 @@ downloads:
 draft: false
 ---
 
-**Nine of the eleven states whose 2026 pages we read close state offices on Thursday, Dec. 24, 2026: Kentucky, North Carolina, Texas, Georgia, Indiana, Arkansas, Florida, Oklahoma and Virginia.** New York and Maryland list only Christmas Day, Friday, Dec. 25. Each state sets its own calendar for state employees, and the table below uses each state's own page and its own name for the day, read Nov. 6, Nov. 24 and Dec. 8, 2026. Dec. 24 is not a federal holiday, as the story on [whether Christmas Eve is a federal holiday](/news/is-christmas-eve-a-federal-holiday-2026/) explains.
+**Nine of the eleven states whose 2026 pages we read close state offices on Thursday, Dec. 24, 2026: Kentucky, North Carolina, Texas, Georgia, Indiana, Arkansas, Florida, Oklahoma and Virginia.** New York and Maryland list only Christmas Day, Friday, Dec. 25. Each state sets its own calendar for state employees, and the table below uses each state's own page and its own name for the day, read Nov. 6, Nov. 24, Dec. 8 and Dec. 23, 2026. Federal executive agencies are closed Dec. 24 by executive order, although the day is not a legal federal holiday, as the story on [whether Christmas Eve is a federal holiday](/news/is-christmas-eve-a-federal-holiday-2026/) explains.
 
 ## Which states close state offices on Dec. 24, 2026?
 
@@ -184,6 +188,6 @@ The Texas Comptroller's page marks Christmas Eve Day as "Office closed" and says
 
 We did not confirm the day on the state's own page for Michigan, South Carolina, Tennessee, Pennsylvania, Louisiana, Wisconsin, Ohio and other states. They are not marked closed or open. Wisconsin's state holidays page names "Christmas Eve Day" on December 24 but shows no 2026 date, so we did not count it as closed. Check with your agency's human resources office or your union contract, which can differ from a state's published list.
 
-## Could federal offices close on Dec. 24?
+## Federal offices close Dec. 24 by executive order
 
-The U.S. Office of Personnel Management (OPM) [federal holidays page](https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/) lists "Friday, December 25: Christmas Day" and not Dec. 24. As of Dec. 8, 2026, we found no 2026 order closing federal offices on Dec. 24. In 2025, an executive order closed federal agencies on Dec. 24 and Dec. 26; that was last year's order. For stores, see [Christmas Eve and Christmas Day 2026 store hours](/news/christmas-eve-christmas-day-2026-store-hours/).
+An [executive order signed Dec. 11, 2026](https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/) says "All executive departments and agencies of the Federal Government shall be closed and their employees excused from duty on Thursday, December 24, 2026, the day before Christmas Day." Agency heads may determine that certain offices and installations must remain open, and that certain employees must report for duty, for reasons of national security, defense or other public need. The U.S. Office of Personnel Management (OPM) [federal holidays page](https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/) still lists only "Friday, December 25: Christmas Day" as the legal holiday. In 2025, an executive order closed federal agencies on Dec. 24 and Dec. 26. For stores, see [Christmas Eve and Christmas Day 2026 store hours](/news/christmas-eve-christmas-day-2026-store-hours/).

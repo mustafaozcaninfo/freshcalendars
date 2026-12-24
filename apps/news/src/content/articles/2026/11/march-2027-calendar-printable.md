@@ -241,6 +241,8 @@ No date in the table is a federal holiday. Pi Day falls on Sunday, Mar. 14, the 
 
 Ash Wednesday, the start of Lent, was Feb. 10, according to the Church of England, which is why Mothering Sunday lands on Mar. 7 and Palm Sunday on Mar. 21. Good Friday is not a federal holiday, and our [Easter 2027 guide](/news/easter-2027-march-28-good-friday-easter-monday-whats-open/) covers what is open that weekend and in the UK. Eid al-Fitr, which follows Ramadan, depends on the sighting of the Moon, so its date is not confirmed and it is not on the printable; our [Ramadan 2027 calendar](/news/ramadan-2027-calendar-dates-timetable/) tracks the month. St. Patrick's Day parades are listed in our [St. Patrick's Day 2027 story](/news/st-patricks-day-2027-wednesday-march-17-parades-by-city/), and the equinox time for 11 cities is in our [Nowruz 2027 story](/news/nowruz-2027-date-equinox-time/).
 
+Gym members have one more March date: Orangetheory's [2027 Transformation Challenge](/news/orangetheory-transformation-challenge-2027-dates-january-25-40-fee/) ends Sunday, Mar. 21, according to the company's promotion terms.
+
 ## State holidays in March 2027: Texas, Vermont and California
 
 Federal offices work the whole month, yet three states give March its own days. The Federal Reserve's holiday schedule for 2027 has no closure in March either, so banks keep normal hours.

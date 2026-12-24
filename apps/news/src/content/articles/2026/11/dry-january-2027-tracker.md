@@ -65,7 +65,7 @@ internalLinks:
     label: "January printable calendars by year"
   - href: "/printable-monthly-calendar.html"
     label: "Printable monthly calendar"
-related: [january-2027-calendar-printable, 2027-habit-tracker-printable, veganuary-2027-dates-how-to-sign-up]
+related: [planet-fitness-new-year-deal-2027-1-down-15-a-month-through-december-31, 2027-habit-tracker-printable, veganuary-2027-dates-how-to-sign-up]
 downloads:
   - group: "Dry January 2027 printables"
     title: "Dry January 2027: 31-Day Tracker"

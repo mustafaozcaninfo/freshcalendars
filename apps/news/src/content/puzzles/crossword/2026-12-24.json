@@ -1,0 +1,1196 @@
+{
+ "editor": "Will Shortz",
+ "publicationDate": "2026-12-24",
+ "constructors": [
+  "David J. Kahn"
+ ],
+ "width": 16,
+ "height": 15,
+ "cells": [
+  "C",
+  "A",
+  "B",
+  "L",
+  "E",
+  "S",
+  null,
+  "P",
+  "R",
+  "E",
+  "P",
+  "S",
+  null,
+  "L",
+  "E",
+  "E",
+  "A",
+  "T",
+  "E",
+  "A",
+  "S",
+  "E",
+  null,
+  "H",
+  "O",
+  "R",
+  "R",
+  "O",
+  "RL",
+  "A",
+  "N",
+  "D",
+  "TS",
+  "E",
+  "L",
+  "I",
+  "O",
+  "T",
+  null,
+  "I",
+  "M",
+  "N",
+  "O",
+  "T",
+  "S",
+  "U",
+  "R",
+  "E",
+  null,
+  "B",
+  "I",
+  "L",
+  null,
+  "P",
+  "A",
+  "L",
+  "E",
+  "S",
+  "T",
+  null,
+  "T",
+  "R",
+  "O",
+  "N",
+  "G",
+  "R",
+  "E",
+  "A",
+  "SE",
+  "R",
+  "S",
+  null,
+  null,
+  "T",
+  "I",
+  "T",
+  "I",
+  "A",
+  "N",
+  "S",
+  "L",
+  "U",
+  "V",
+  null,
+  "H",
+  "I",
+  "N",
+  "T",
+  "S",
+  null,
+  "P",
+  "A",
+  "N",
+  null,
+  null,
+  null,
+  "O",
+  "N",
+  "E",
+  null,
+  "I",
+  "C",
+  "E",
+  "U",
+  "P",
+  null,
+  null,
+  "R",
+  "E",
+  "P",
+  "S",
+  null,
+  "M",
+  "C",
+  "M",
+  null,
+  "N",
+  "E",
+  "R",
+  "D",
+  "I",
+  "E",
+  "S",
+  "T",
+  null,
+  "A",
+  "W",
+  "E",
+  null,
+  "H",
+  "E",
+  "F",
+  "T",
+  null,
+  null,
+  "O",
+  "K",
+  "A",
+  "P",
+  "I",
+  null,
+  "V",
+  "O",
+  "X",
+  null,
+  null,
+  null,
+  "R",
+  "O",
+  "M",
+  null,
+  "R",
+  "E",
+  "S",
+  "I",
+  "N",
+  null,
+  "A",
+  "R",
+  "P",
+  "M",
+  "A",
+  "S",
+  "O",
+  "N",
+  "I",
+  "C",
+  null,
+  null,
+  "E",
+  "D",
+  "G",
+  "A",
+  "R",
+  "D",
+  "O",
+  "O",
+  "R",
+  "A",
+  "L",
+  null,
+  "N",
+  "O",
+  "E",
+  "L",
+  "L",
+  "E",
+  null,
+  "B",
+  "O",
+  "B",
+  null,
+  "D",
+  "I",
+  "V",
+  "I",
+  "S",
+  "I",
+  "B",
+  "L",
+  "E",
+  null,
+  "R",
+  "R",
+  "A",
+  "T",
+  "E",
+  "D",
+  "EL",
+  "D",
+  "O",
+  "C",
+  "T",
+  "O",
+  "R",
+  "O",
+  "W",
+  null,
+  "W",
+  "E",
+  "S",
+  "T",
+  "L",
+  "A",
+  "T",
+  "E",
+  "R",
+  null,
+  "U",
+  "N",
+  "A",
+  "I",
+  "D",
+  null,
+  "EB",
+  "W",
+  "H",
+  "I",
+  "T",
+  "E"
+ ],
+ "clues": [
+  {
+   "direction": "Across",
+   "label": "1",
+   "text": "Boosters of a sort",
+   "cells": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "7",
+   "text": "Gets ready",
+   "cells": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "12",
+   "text": "___ shore",
+   "cells": [
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "15",
+   "text": "Stress-free",
+   "cells": [
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "16",
+   "text": "Scary amusement park in 17-Down books",
+   "cells": [
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "18",
+   "text": "See 1-Down",
+   "cells": [
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "19",
+   "text": "\"Hmm, beats me\"",
+   "cells": [
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "20",
+   "text": "Cartoonist Keane",
+   "cells": [
+    49,
+    50,
+    51
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "21",
+   "text": "Least bright",
+   "cells": [
+    53,
+    54,
+    55,
+    56,
+    57,
+    58
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "23",
+   "text": "\"___: Ares\" (2025 Disney film)",
+   "cells": [
+    60,
+    61,
+    62,
+    63
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "24",
+   "text": "Teen gang in the 25-Down book \"The Outsiders\"",
+   "cells": [
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "26",
+   "text": "Certain Italian Renaissance paintings",
+   "cells": [
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "28",
+   "text": "Valentine candy word",
+   "cells": [
+    80,
+    81,
+    82
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "29",
+   "text": "Things requested in a game of riddles",
+   "cells": [
+    84,
+    85,
+    86,
+    87,
+    88
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "32",
+   "text": "Work (out)",
+   "cells": [
+    90,
+    91,
+    92
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "33",
+   "text": "United",
+   "cells": [
+    96,
+    97,
+    98
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "34",
+   "text": "Freeze over",
+   "cells": [
+    100,
+    101,
+    102,
+    103,
+    104
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "35",
+   "text": "Union V.I.P.s",
+   "cells": [
+    107,
+    108,
+    109,
+    110
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "38",
+   "text": "Year the first Michelin Guide was published",
+   "cells": [
+    112,
+    113,
+    114
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "39",
+   "text": "Most likely to attend a comic con, maybe",
+   "cells": [
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "42",
+   "text": "Stupefied feeling",
+   "cells": [
+    125,
+    126,
+    127
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "44",
+   "text": "Importance",
+   "cells": [
+    129,
+    130,
+    131,
+    132
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "46",
+   "text": "Elusive Congo animal",
+   "cells": [
+    135,
+    136,
+    137,
+    138,
+    139
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "47",
+   "text": "___ populi",
+   "cells": [
+    141,
+    142,
+    143
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "48",
+   "text": "CD follower",
+   "cells": [
+    147,
+    148,
+    149
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "50",
+   "text": "Paint component",
+   "cells": [
+    151,
+    152,
+    153,
+    154,
+    155
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "51",
+   "text": "\"The Sun Recircled\" artist, 1966",
+   "cells": [
+    157,
+    158,
+    159
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "52",
+   "text": "Kind of lodge",
+   "cells": [
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "56",
+   "text": "Lucia's love in \"Lucia di Lammermoor\"",
+   "cells": [
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "58",
+   "text": "Like some traditions",
+   "cells": [
+    176,
+    177,
+    178,
+    179
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "59",
+   "text": "Good name for a girl born on Christmas Day",
+   "cells": [
+    181,
+    182,
+    183,
+    184,
+    185,
+    186
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "62",
+   "text": "Hope for laughs?",
+   "cells": [
+    188,
+    189,
+    190
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "63",
+   "text": "Not forever united",
+   "cells": [
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "65",
+   "text": "Steamy but not hard-core, say",
+   "cells": [
+    202,
+    203,
+    204,
+    205,
+    206,
+    207
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "68",
+   "text": "See 52-Down",
+   "cells": [
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "69",
+   "text": "Area near Beverly Hills, for short",
+   "cells": [
+    218,
+    219,
+    220,
+    221,
+    222,
+    223
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "70",
+   "text": "Three times, in an Rx",
+   "cells": [
+    224,
+    225,
+    226
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "71",
+   "text": "W.H.O.-provided assistance, e.g.",
+   "cells": [
+    228,
+    229,
+    230,
+    231,
+    232
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "72",
+   "text": "See 41-Down",
+   "cells": [
+    234,
+    235,
+    236,
+    237,
+    238,
+    239
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "1",
+   "text": "\"Practical\" ones in an 18-Across book of poems",
+   "cells": [
+    0,
+    16,
+    32
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "2",
+   "text": "Had a midmorning meal",
+   "cells": [
+    1,
+    17,
+    33,
+    49,
+    65,
+    81,
+    97,
+    113,
+    129
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "3",
+   "text": "\"I kid you not\"",
+   "cells": [
+    2,
+    18,
+    34,
+    50,
+    66,
+    82,
+    98,
+    114,
+    130
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "4",
+   "text": "Boxer Ali who won 21 bouts by knockout",
+   "cells": [
+    3,
+    19,
+    35,
+    51,
+    67
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "5",
+   "text": "What that is, in Tabasco",
+   "cells": [
+    4,
+    20,
+    36
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "6",
+   "text": "Predetermined cost",
+   "cells": [
+    5,
+    21,
+    37,
+    53,
+    69,
+    85,
+    101,
+    117
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "7",
+   "text": "Knight who co-founded Nike",
+   "cells": [
+    7,
+    23,
+    39,
+    55
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "8",
+   "text": "Treaty of ___, 1957 document creating the European Economic Community",
+   "cells": [
+    8,
+    24,
+    40,
+    56
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "9",
+   "text": "Max at the MoMA",
+   "cells": [
+    9,
+    25,
+    41,
+    57,
+    73
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "10",
+   "text": "Guidance from someone who knows how",
+   "cells": [
+    10,
+    26,
+    42,
+    58,
+    74,
+    90
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "11",
+   "text": "Big tippler",
+   "cells": [
+    11,
+    27,
+    43
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "12",
+   "text": "First lady of the early 2000s",
+   "cells": [
+    13,
+    29,
+    45,
+    61,
+    77
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "13",
+   "text": "Company whose misconduct led to the collapse of its accounting firm",
+   "cells": [
+    14,
+    30,
+    46,
+    62,
+    78
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "14",
+   "text": "Serene settings",
+   "cells": [
+    15,
+    31,
+    47,
+    63,
+    79
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "17",
+   "text": "See 16-Across",
+   "cells": [
+    28,
+    44,
+    60,
+    76,
+    92,
+    108
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "22",
+   "text": "Former SAG president Ed",
+   "cells": [
+    54,
+    70,
+    86,
+    102,
+    118
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "24",
+   "text": "Grab (onto)",
+   "cells": [
+    64,
+    80,
+    96,
+    112
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "25",
+   "text": "See 24-Across",
+   "cells": [
+    68,
+    84,
+    100,
+    116,
+    132,
+    148,
+    164
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "27",
+   "text": "Dressing garishly, informally, with \"up\"",
+   "cells": [
+    75,
+    91,
+    107,
+    123,
+    139,
+    155,
+    171
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "30",
+   "text": "Henry VIII, for one",
+   "cells": [
+    87,
+    103,
+    119,
+    135,
+    151
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "31",
+   "text": "Rapidly increase",
+   "cells": [
+    88,
+    104,
+    120,
+    136,
+    152
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "36",
+   "text": "\"King of the High C's\"",
+   "cells": [
+    109,
+    125,
+    141,
+    157,
+    173,
+    189,
+    205,
+    221,
+    237
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "37",
+   "text": "A scabbard may be attached to one",
+   "cells": [
+    110,
+    126,
+    142,
+    158,
+    174,
+    190,
+    206,
+    222,
+    238
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "40",
+   "text": "Stand for a sketch",
+   "cells": [
+    121,
+    137,
+    153,
+    169,
+    185
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "41",
+   "text": "Home of Wilbur's friend in a 72-Across children's book",
+   "cells": [
+    122,
+    138,
+    154,
+    170,
+    186,
+    202,
+    218,
+    234
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "43",
+   "text": "Fair",
+   "cells": [
+    127,
+    143,
+    159,
+    175
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "45",
+   "text": "Horse around",
+   "cells": [
+    131,
+    147,
+    163,
+    179,
+    195,
+    211
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "49",
+   "text": "Lowly aide",
+   "cells": [
+    149,
+    165,
+    181,
+    197,
+    213,
+    229
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "52",
+   "text": "Vintage Ford owned by Coalhouse Walker Jr. in the 68-Across book \"Ragtime\"",
+   "cells": [
+    160,
+    176,
+    192,
+    208,
+    224
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "53",
+   "text": "Take for ___",
+   "cells": [
+    161,
+    177,
+    193,
+    209,
+    225
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "54",
+   "text": "Enjoy thoroughly",
+   "cells": [
+    162,
+    178,
+    194,
+    210,
+    226
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "55",
+   "text": "Snake with a hood",
+   "cells": [
+    166,
+    182,
+    198,
+    214,
+    230
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "57",
+   "text": "Embarrass",
+   "cells": [
+    172,
+    188,
+    204,
+    220,
+    236
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "60",
+   "text": "People in \"The Time Machine\"",
+   "cells": [
+    183,
+    199,
+    215,
+    231
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "61",
+   "text": "Blue",
+   "cells": [
+    184,
+    200,
+    216,
+    232
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "64",
+   "text": "___ Hopps, rabbit in the \"Zootopia\" franchise",
+   "cells": [
+    196,
+    212,
+    228
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "66",
+   "text": "VCR button",
+   "cells": [
+    203,
+    219,
+    235
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "67",
+   "text": "Actor Daniel ___ Kim",
+   "cells": [
+    207,
+    223,
+    239
+   ]
+  }
+ ]
+}
