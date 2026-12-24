@@ -127,4 +127,6 @@ Prime Video appears on Blue Jackets at Kraken for Seattle's market, with KONG al
 
 ## Free Monday NHL watch sheet with a My pick column
 
+On the sheet, (US) marks a U.S. channel and (CA) a Canadian one.
+
 The free NHL Monday Jan. 18, 2027 Watch Sheet PDF lists the 10 games in start-time order with four time zones, arenas, TV and a column for your picks. Mark the date on the [January 2027 printable calendar](/january-calendars.html) or plan around it on the [printable weekly calendar](/printable-weekly-calendar.html). Two days earlier, see the [NHL games on Jan. 16](/news/nhl-games-today-january-16-2027/).

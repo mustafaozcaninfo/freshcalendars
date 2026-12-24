@@ -115,4 +115,6 @@ The figures come from the NHL's standings as of Dec. 24, more than three weeks b
 
 ## Free Sunday NHL watch sheet with a My pick column
 
+On the sheet, (US) marks a U.S. channel and (CA) a Canadian one.
+
 The NHL Sunday Jan. 17, 2027 Watch Sheet is a free PDF with the four games, four time zones, arenas, TV and a column for your picks. Mark the date on the [January 2027 printable calendar](/january-calendars.html) or add it to the [printable weekly calendar](/printable-weekly-calendar.html). The same weekend's slates are in [NHL games on Jan. 16](/news/nhl-games-today-january-16-2027/) and [NHL games on Jan. 15](/news/nhl-games-today-january-15-2027/).
