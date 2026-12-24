@@ -4186,7 +4186,7 @@
   {
    "cat": "travelers-notebooks",
    "cid": 42,
-   "status": "open",
+   "status": "live",
    "want": 25,
    "min_price": 10,
    "per_brand": 4,
@@ -4199,12 +4199,15 @@
     "leather travelers notebook planner refillable"
    ],
    "note": "Queued Dec. 23, 2026 by the managing session on the owner's order (\"send some products to the queue\"). Top-up of a live category that earns clicks: 35 clicks per 100 in the last seven days. Supply scan of Dec. 23 (one query, four pages each): 16 (5 of 36 listings in the shop) pass. No mkcat, no move; the floor of 15 does not apply to a top-up, publish what passes. Stop at 60 live in the category. A title follows ROUTINES 'The year in the title' as it stands now.",
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "live": "2026-12-24",
+   "products": 45,
+   "new_products": 25
   },
   {
    "cat": "fishing-and-hunting-calendars",
    "cid": 318,
-   "status": "open",
+   "status": "live",
    "want": 14,
    "min_price": 10,
    "per_brand": 4,
@@ -4217,7 +4220,10 @@
     "2027 tide calendar wall"
    ],
    "note": "Queued Dec. 23, 2026 by the managing session on the owner's order (\"send some products to the queue\"). Top-up of a live category that earns clicks: 28 clicks per 100 in the last seven days. Supply scan of Dec. 23 (one query, four pages each): 13 pass. No mkcat, no move; the floor of 15 does not apply to a top-up, publish what passes. Stop at 60 live in the category. A title follows ROUTINES 'The year in the title' as it stands now.",
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "live": "2026-12-24",
+   "products": 28,
+   "new_products": 10
   },
   {
    "cat": "flower-and-botanical-calendars",
