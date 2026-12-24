@@ -1576,47 +1576,55 @@
  },
  {
   "slug": "best-undated-planners",
-  "type": "legacy",
-  "primary_query": "best undated planners: 10 picks by layout and cost per unit",
-  "cluster": "best-undated-planners",
   "id": 37,
   "title": "Best Undated Planners: 10 Picks by Layout and Cost per Unit",
-  "enabled": true,
-  "published_at": "2026-11-17T09:30:00.000000Z",
+  "type": "best",
+  "primary_query": "best undated planners",
+  "cluster": "best-undated-planners",
   "products": [
-   566,
    567,
    574,
    642,
    644,
    1247,
    1252,
-   1288,
    1472,
+   1479,
+   1918,
    3129
   ],
   "h2": [
-   "How the ten undated planners were compared",
-   "What each undated planner holds",
-   "Price and cost per week, day or page",
-   "Longest printed day: the A4 hourly daily planner",
-   "Daily books at A5 size: Panda Planner, Goal Crazy and Legend hourly",
-   "Weekly spreads for a full year: green hardcover, RETTACY and Nextnoid",
-   "Monthly, weekly and daily in one: CHOOXIAO and the pink spiral",
-   "Pocket size: the Legend 3.5 x 6.2 in planner",
-   "Will a 52-week planner last through 2027?",
+   "How did we choose these ten undated planners?",
+   "Which undated planner layout holds what, and at what cost per unit?",
+   "What size and paper do these undated planners have?",
+   "Which undated planner is right for daily, hour-by-hour pages?",
+   "Which undated weekly planner should you buy for a whole year?",
+   "Can a blank dated-by-you notepad or a pocket book replace a planner?",
+   "Will a 52-week undated planner last through 2027?",
+   "Daily or weekly: which undated planner layout fits your days?",
    "Do undated planners need a calendar next to them?"
   ],
+  "related": [
+   "panda-planner-alternatives",
+   "undated-daily-planners-under-10",
+   "undated-hourly-planners-under-15"
+  ],
+  "image": "https://images.pexels.com/photos/8251117/pexels-photo-8251117.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "published_at": "2026-11-17T09:30:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-24",
+  "refresh_by": "2027-01-21",
   "prices": {
-   "566": 19.99,
    "567": 23.99,
    "574": 18.99,
    "642": 15.99,
    "644": 11.99,
    "1247": 9.99,
    "1252": 24.99,
-   "1288": 9.98,
    "1472": 7.99,
+   "1479": 14.99,
+   "1918": 27.49,
    "3129": 34.95
   }
  },
@@ -11195,27 +11203,25 @@
   "primary_query": "hearth display alternatives",
   "cluster": "hearth-display-alternatives",
   "products": [
-   5416,
    5429,
    9661,
-   9952,
+   9686,
    10049,
    10056,
    10059,
    11361,
    11363,
-   11366
+   11366,
+   11367
   ],
   "h2": [
-   "How were these Hearth Display alternatives chosen?",
-   "How do the Hearth Display and nine alternatives compare?",
-   "Does the Hearth Display need a subscription or membership?",
-   "What size is the Hearth Display, and which alternatives match it?",
-   "Does the Hearth Display have a chore chart, and who lists one?",
-   "Which Hearth Display alternatives sync Google, Apple and Outlook calendars?",
-   "How does the Hearth Display mount on a wall?",
-   "One section per product",
-   "When is the Hearth Display still the right choice?"
+   "How did we choose these Hearth Display alternatives?",
+   "How much do Hearth Display alternatives cost per screen inch?",
+   "What does the Hearth Display membership cost, and is it required?",
+   "Which Hearth Display alternative fits your wall and routine?",
+   "Which Hearth Display alternatives sync with Google Calendar?",
+   "Will a 27 inch Hearth Display alternative fit the same spot?",
+   "Is the Hearth Display still worth picking over these alternatives?"
   ],
   "related": [
    "skylight-calendar-alternatives",
@@ -11226,19 +11232,19 @@
   "published_at": "2026-12-05T10:31:43.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-20",
-  "refresh_by": "2027-01-20",
+  "price_checked": "2026-12-24",
+  "refresh_by": "2027-01-21",
   "prices": {
-   "5416": 649.99,
    "5429": 699.99,
-   "9661": 339.99,
-   "9952": 349.99,
+   "9661": 299.99,
+   "9686": 329.99,
    "10049": 519.99,
    "10056": 399.98,
    "10059": 319.99,
-   "11361": 319.99,
+   "11361": 299.99,
    "11363": 299.99,
-   "11366": 369.99
+   "11366": 369.99,
+   "11367": 399.99
   }
  },
  {
@@ -15689,6 +15695,59 @@
    "11365": 529.99,
    "11379": 399.99,
    "11387": 199.99
+  }
+ },
+ {
+  "slug": "digital-calendars-with-reward-charts-for-kids",
+  "id": 329,
+  "title": "Digital Calendar With Reward Chart: Stars or Points on 10 Screens",
+  "type": "best",
+  "primary_query": "digital calendar with reward chart",
+  "cluster": "digital-calendar-reward-chart",
+  "products": [
+   5079,
+   5080,
+   5086,
+   5122,
+   9663,
+   9979,
+   11380,
+   11390,
+   14459,
+   15075
+  ],
+  "h2": [
+   "How did we choose these reward chart calendars?",
+   "Which digital calendar reward charts count stars, and which count points?",
+   "What does each reward chart calendar list, one by one?",
+   "Can you set your own rewards on a digital calendar reward chart?",
+   "Does a digital calendar with a reward chart need a subscription?",
+   "What screen size works for a family reward chart?",
+   "Is a paper reward chart worth trying before buying a screen?",
+   "Where can you compare more reward chart calendars?"
+  ],
+  "related": [
+   "digital-calendars-with-chore-chart",
+   "15-inch-digital-calendars-with-chore-chart",
+   "digital-chore-chart-calendars-under-150"
+  ],
+  "image": "https://images.unsplash.com/photo-1758687125687-512a331f6a0a?ixid=M3w5NTExMTl8MHwxfHNlYXJjaHwyfHxraWRzJTIwY2hvcmVzJTIwaG9tZXxlbnwxfDB8fHwxNzk4MTA0MTk5fDA&ixlib=rb-4.1.0&w=2400&fit=max&q=85&fm=jpg",
+  "published_at": "2026-12-24T09:20:40.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-24",
+  "refresh_by": "2027-01-21",
+  "prices": {
+   "5079": 135.99,
+   "5080": 59.99,
+   "5086": 69.99,
+   "5122": 129.99,
+   "9663": 299.99,
+   "9979": 189.69,
+   "11380": 499.99,
+   "11390": 199.95,
+   "14459": 72.99,
+   "15075": 56.99
   }
  }
 ]

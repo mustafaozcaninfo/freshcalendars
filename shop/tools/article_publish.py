@@ -49,7 +49,8 @@ def main(path, dry):
     a = r['data']; print('saved', a['id'], a['slug'], 'enabled' if a.get('enabled') else f"scheduled {a.get('published_at')}")
     used = {r.get('image') for r in reg if r.get('image')}
     img = None
-    if not (old and old.get('image')):
+    # A draft with "image": "existing" keeps the live hero even when the registry has no image for it (hero of best-undated-planners lost, Dec. 24, 2026)
+    if not (old and (old.get('image') or d.get('image') == 'existing')):
         time.sleep(1.1)
         s, st = call('GET', 'images/stock?query=' + re.sub(r'\s+', '+', d['image_query'].strip()) + '&quantity=12')
         img = next((x['url'] for x in st.get('data', []) if x['url'] not in used and (x.get('width') or 0) >= 1600), None)
@@ -64,7 +65,7 @@ def main(path, dry):
     entry = {'slug': a['slug'], 'id': a['id'], 'title': d['title'], 'type': d['type'], 'primary_query': d['primary_query'].lower().strip(),
              'cluster': d['cluster'], 'products': sorted({int(x) for x in re.findall(r'\[product id="(\d+)"\]', c)}),
              'h2': [ac.text_of(x) for x in re.findall(r'<h2\b[^>]*>(.*?)</h2>', c, re.S | re.I)],
-             'related': d.get('related') or [], 'image': img or (old or {}).get('image'),
+             'related': d.get('related') or [], 'image': img or (old or {}).get('image') or (d.get('image') if old else None),
              'published_at': a.get('published_at'), 'enabled': a.get('enabled'), 'pillar': bool(d.get('pillar')),
              'price_checked': d.get('price_checked'), 'refresh_by': d.get('refresh_by')}
     entry['prices'] = prices_for(entry['products'])   # what article_prices.py compares against later

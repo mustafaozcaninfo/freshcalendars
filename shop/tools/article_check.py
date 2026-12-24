@@ -67,15 +67,22 @@ def sync():
     reg = {r['slug']: r for r in load(REGISTRY, [])}
     page = 1
     while True:
-        s, d = call('GET', f'articles?per_page=50&page={page}')
+        # A list page that comes back without "meta" ended the loop early on Dec. 23, 2026 (125 guides missed): ask again.
+        for _ in range(6):
+            s, d = call('GET', f'articles?per_page=50&page={page}')
+            if s == 200 and d.get('meta'): break
+            time.sleep(15)
+        else: raise SystemExit(f'articles page {page} answered {s} without meta: sync stopped, registry not written')
         for a in d.get('data', []):
-            s2, f = call('GET', f"articles/{a['id']}")
-            if s2 == 429: time.sleep(25); s2, f = call('GET', f"articles/{a['id']}")   # 60 requests a minute, shared
-            f = f['data']
+            f = a   # the list carries the full body (checked Dec. 24, 2026): 7 calls instead of one per article
+            if 'content' not in a:
+                s2, f = call('GET', f"articles/{a['id']}")
+                if s2 == 429: time.sleep(25); s2, f = call('GET', f"articles/{a['id']}")   # 60 requests a minute, shared
+                f = f['data']
             c = f.get('content') or ''
             (CORPUS / f"{f['slug']}.html").write_text(c)
             r = reg.get(f['slug'], {'slug': f['slug'], 'type': 'legacy', 'primary_query': f['title'].lower(), 'cluster': f['slug']})
-            r.update({'id': f['id'], 'title': f['title'], 'enabled': f.get('enabled'), 'published_at': f.get('published_at'),
+            r.update({'id': f['id'], 'title': f['title'], 'enabled': f.get('enabled'), 'published_at': f.get('published_at') or r.get('published_at'),
                       'products': sorted({int(x) for x in re.findall(r'\[product id="(\d+)"\]', c)}),
                       'h2': [text_of(x) for x in re.findall(r'<h2\b[^>]*>(.*?)</h2>', c, re.S | re.I)]})
             reg[f['slug']] = r
