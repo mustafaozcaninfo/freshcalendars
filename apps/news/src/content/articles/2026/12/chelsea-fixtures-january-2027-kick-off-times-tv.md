@@ -80,7 +80,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "printable weekly calendar"
-related: [man-utd-fixtures-january-2027-kick-off-times-tv, crystal-palace-fixtures-january-2027-kick-off-times-tv, carabao-cup-semi-finals-2027-everton-man-city-liverpool-palace]
+related: [man-utd-fixtures-january-2027-kick-off-times-tv, crystal-palace-fixtures-january-2027-kick-off-times-tv, chelsea-fixtures-february-2027-kick-off-times-tv]
 downloads:
   - group: "Chelsea Fixtures printables"
     title: "Chelsea Fixtures, January 2027"
