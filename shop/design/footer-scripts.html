@@ -194,3 +194,22 @@
   if(wide.addEventListener) wide.addEventListener('change',render);
 })();
 </script>
+<script>
+/* fc-prime: one quiet line under a product's Amazon offer that links to the Prime free trial (an Associates bounty, the owner's
+   order of Dec. 24, 2026). It never says this item ships with Prime: we do not know that. The link is a plain one, not
+   data-fs-out, so its clicks count as "prime_click" in Analytics and Clarity and never as a product click. */
+(function(){
+  var box=document.querySelector('.fs-pp-offers');
+  if(!box || document.querySelector('.fc-prime')) return;
+  var offer=[].some.call(box.querySelectorAll('a[data-fs-out]'),function(a){ return /at Amazon/i.test(a.textContent); });
+  if(!offer) return;
+  var p=document.createElement('p'); p.className='fc-prime';
+  p.style.cssText='margin:.75rem 0 0;font-size:.875rem;line-height:1.5';
+  p.innerHTML='New to Prime? <a href="https://www.amazon.com/prime?tag=freshcalendar-20" target="_blank" rel="sponsored nofollow noopener" style="text-decoration:underline;text-underline-offset:2px;font-weight:600">See the Prime free trial at Amazon</a> for free delivery on eligible items. Paid link. A trial renews as a paid membership unless you cancel.';
+  p.querySelector('a').addEventListener('click',function(){
+    try{ if(window.gtag) gtag('event','prime_click',{page_path:location.pathname,transport_type:'beacon'}); }catch(e){}
+    try{ if(window.clarity) clarity('event','prime_click'); }catch(e){}
+  });
+  box.appendChild(p);
+})();
+</script>
