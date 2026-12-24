@@ -195,21 +195,34 @@
 })();
 </script>
 <script>
-/* fc-prime: one quiet line under a product's Amazon offer that links to the Prime free trial (an Associates bounty, the owner's
-   order of Dec. 24, 2026). It never says this item ships with Prime: we do not know that. The link is a plain one, not
-   data-fs-out, so its clicks count as "prime_click" in Analytics and Clarity and never as a product click. */
+/* fc-prime: a small card under a product's Amazon offer that links to the Prime free trial (an Associates bounty, the owner's
+   order of Dec. 24, 2026). The drawing is ours: Amazon's logos and banners need its permission. The button is outlined so the
+   green buy button stays the first choice. It never says this item ships with Prime: we do not know that. The link is a plain
+   one, not data-fs-out, so its clicks count as "prime_click" in Analytics and Clarity and never as a product click. */
 (function(){
   var box=document.querySelector('.fs-pp-offers');
   if(!box || document.querySelector('.fc-prime')) return;
   var offer=[].some.call(box.querySelectorAll('a[data-fs-out]'),function(a){ return /at Amazon/i.test(a.textContent); });
   if(!offer) return;
-  var p=document.createElement('p'); p.className='fc-prime';
-  p.style.cssText='margin:.75rem 0 0;font-size:.875rem;line-height:1.5';
-  p.innerHTML='New to Prime? <a href="https://www.amazon.com/prime?tag=freshcalendar-20" target="_blank" rel="sponsored nofollow noopener" style="text-decoration:underline;text-underline-offset:2px;font-weight:600">See the Prime free trial at Amazon</a> for free delivery on eligible items. Paid link. A trial renews as a paid membership unless you cancel.';
-  p.querySelector('a').addEventListener('click',function(){
+  var css=document.createElement('style');
+  css.textContent='.fc-prime{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:.25rem 1rem;margin-top:1.25rem;padding:1rem;border:1px solid rgba(var(--fc-link),.35);border-radius:1rem;background:rgba(var(--fc-link),.07)}'
+    +'.fc-prime svg{width:3.5rem;height:3.5rem;color:rgb(var(--fc-link))}'
+    +'.fc-prime__t{margin:0;font-weight:700;font-size:1.05rem;line-height:1.3}'
+    +'.fc-prime__s{margin:.15rem 0 0;font-size:.875rem;line-height:1.4}'
+    +'.fc-prime__b{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 1.1rem;border:2px solid rgb(var(--fc-link));border-radius:.75rem;color:rgb(var(--fc-link));font-weight:700;font-size:.95rem;white-space:nowrap;text-decoration:none}'
+    +'.fc-prime__b:hover,.fc-prime__b:focus-visible{background:rgba(var(--fc-link),.14)}'
+    +'.fc-prime__n{grid-column:1/-1;margin:.35rem 0 0;font-size:.75rem;line-height:1.4}'
+    +'@media (max-width:640px){.fc-prime{grid-template-columns:auto 1fr}.fc-prime__b{grid-column:1/-1;margin-top:.5rem}}';
+  document.head.appendChild(css);
+  var c=document.createElement('aside'); c.className='fc-prime'; c.setAttribute('aria-label','Prime free trial');
+  c.innerHTML='<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 18h22v26H20z" fill="currentColor" fill-opacity=".14"/><path d="M42 26h9l7 9v9H42z"/><path d="M27 18v9l4-3 4 3v-9"/><circle cx="29" cy="47" r="5" fill="currentColor" fill-opacity=".3"/><circle cx="50" cy="47" r="5" fill="currentColor" fill-opacity=".3"/><path d="M4 24h10M8 32h6M4 40h10"/></svg>'
+    +'<div><p class="fc-prime__t">Try Prime free</p><p class="fc-prime__s">New members get free delivery on eligible items.</p></div>'
+    +'<a class="fc-prime__b" href="https://www.amazon.com/prime?tag=freshcalendar-20" target="_blank" rel="sponsored nofollow noopener">See the free trial</a>'
+    +'<p class="fc-prime__n">Paid link to Amazon. The trial renews as a paid membership unless you cancel.</p>';
+  c.querySelector('a').addEventListener('click',function(){
     try{ if(window.gtag) gtag('event','prime_click',{page_path:location.pathname,transport_type:'beacon'}); }catch(e){}
     try{ if(window.clarity) clarity('event','prime_click'); }catch(e){}
   });
-  box.appendChild(p);
+  box.appendChild(c);
 })();
 </script>
