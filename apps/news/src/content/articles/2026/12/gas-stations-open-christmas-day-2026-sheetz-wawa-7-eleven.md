@@ -128,7 +128,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas-day/"
     label: "When is Christmas Day?"
-related: [royal-farms-12-days-of-rofo-2026-december-13-24, fast-food-open-on-christmas-day-2026, christmas-eve-christmas-day-2026-store-hours]
+related: [royal-farms-12-days-of-rofo-2026-december-13-24, sheetz-free-coffee-christmas-2026-20-cents-off-gas, christmas-eve-christmas-day-2026-store-hours]
 downloads:
   - group: "Christmas Day 2026 Fuel Stop Checklist printables"
     title: "Christmas Day 2026 Fuel Stop Checklist: Gas Stations and Clubs"

@@ -86,7 +86,7 @@ internalLinks:
     label: "When is New Year's Eve?"
   - href: "/when-is/new-years-day/"
     label: "When is New Year's Day?"
-related: [is-publix-open-thanksgiving-2026-christmas-eve-hours, whats-open-new-years-eve-new-years-day-2027, publix-christmas-dinner-2026-holiday-meals-48-hours]
+related: [publix-new-years-eve-2026-party-platters-order-24-hours-ahead, whats-open-new-years-eve-new-years-day-2027, publix-christmas-dinner-2026-holiday-meals-48-hours]
 downloads:
   - group: "Publix New Year's Hours 2026-27 and Last Year's Closing Times printables"
     title: "Publix New Year's Hours 2026-27 and Last Year's Closing Times"
