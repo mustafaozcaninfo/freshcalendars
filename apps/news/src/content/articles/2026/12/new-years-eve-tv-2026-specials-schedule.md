@@ -176,7 +176,7 @@ The Times Square Alliance says "Both free live webcasts begin at 6:00pm on Decem
 | PBS | Not yet announced | Not listed here |
 | FOX (broadcast) | Not yet announced | Not listed here |
 
-The CNN and Fox News times are from 2025, not this year. The 2026 shows may differ.
+The CNN and Fox News times are from 2025, not this year. The 2026 shows may differ. PBS and FOX had no New Year's Eve special listed in their own announcements as of Dec. 24, 2026.
 
 ## Can I print the New Year's Eve TV schedule for 2026?
 
