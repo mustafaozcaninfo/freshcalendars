@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:1b555c8f-3577-49be-9745-1d03376da7d8",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "ATTCenter",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=2493275",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/8/8f/ATTCenter.jpg",
+  "width": 2048,
+  "height": 1536,
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "thumb": "https://api.openverse.org/v1/images/1b555c8f-3577-49be-9745-1d03376da7d8/thumb/",
+  "author": "Dknights411 at English Wikipedia",
+  "authorUrl": "https://en.wikipedia.org/wiki/User:Dknights411",
+  "ok": true,
+  "slug": "sports-on-tv-today-january-22-2027",
+  "fetchedAt": "2026-12-24T21:51:12.826Z",
+  "original": "2048×1536",
+  "output": "2048×1152",
+  "cropped": true,
+  "credit": "Photo: Dknights411 at English Wikipedia / wikimedia, cropped, edited",
+  "overlay": true
+}
