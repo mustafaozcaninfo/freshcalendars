@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:a05863e8-ded3-4377-9292-72b987c64017",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Scotiabank Arena - 2018 (cropped)",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=71001118",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/5/57/Scotiabank_Arena_-_2018_%28cropped%29.jpg",
+  "width": 3895,
+  "height": 2454,
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "thumb": "https://api.openverse.org/v1/images/a05863e8-ded3-4377-9292-72b987c64017/thumb/",
+  "author": "Paperfire",
+  "authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Paperfire&action=edit&redlink=1",
+  "ok": true,
+  "slug": "nhl-games-today-january-11-2027",
+  "fetchedAt": "2026-12-24T15:39:59.347Z",
+  "original": "3895×2454",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: Paperfire / wikimedia, cropped, edited",
+  "overlay": true
+}
