@@ -103,7 +103,7 @@ internalLinks:
     label: "When is Christmas Eve?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [is-trader-joes-open-christmas-day-2026-christmas-eve-hours, is-safeway-open-christmas-day-2026-christmas-eve-hours, is-natural-grocers-open-christmas-day-2026-christmas-eve-hours]
+related: [is-trader-joes-open-christmas-day-2026-christmas-eve-hours, sprouts-new-years-eve-2026-party-trays-order-48-hours-ahead, is-natural-grocers-open-christmas-day-2026-christmas-eve-hours]
 downloads:
   - group: "Sprouts Christmas Hours 2026 printables"
     title: "Sprouts Christmas Hours 2026: Posted Holiday Hours"

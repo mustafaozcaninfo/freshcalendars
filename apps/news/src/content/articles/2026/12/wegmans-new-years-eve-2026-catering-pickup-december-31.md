@@ -91,7 +91,7 @@ internalLinks:
     label: "When is New Year's Day?"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [is-wegmans-open-christmas-day-2026-christmas-eve-hours, wegmans-christmas-dinner-2026-ham-dinner-for-12-under-60, whats-open-new-years-eve-new-years-day-2027]
+related: [is-wegmans-open-christmas-day-2026-christmas-eve-hours, giant-martins-new-years-eve-2026-party-trays-order-48-hours-ahead, whats-open-new-years-eve-new-years-day-2027]
 downloads:
   - group: "Wegmans Holiday Catering Pickup Times 2026-27 printables"
     title: "Wegmans Holiday Catering Pickup Times 2026-27"

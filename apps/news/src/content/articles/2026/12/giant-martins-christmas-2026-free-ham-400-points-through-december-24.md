@@ -90,7 +90,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
-related: [grocery-stores-open-christmas-day-2026-by-chain, stop-and-shop-holiday-feast-2026-feeds-8-under-40, wegmans-christmas-dinner-2026-ham-dinner-for-12-under-60]
+related: [grocery-stores-open-christmas-day-2026-by-chain, giant-martins-new-years-eve-2026-party-trays-order-48-hours-ahead, wegmans-christmas-dinner-2026-ham-dinner-for-12-under-60]
 downloads:
   - group: "Giant and Martin's Holiday Hours 2026 printables"
     title: "Giant and Martin's Holiday Hours 2026: Christmas and New Year's"
