@@ -93,7 +93,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [seaworld-black-friday-2026-annual-pass-prices-busch-gardens, six-flags-black-friday-2026-season-pass-sale-ends-november-30, lego-insiders-weekend-black-friday-2026-dates-november-21-22]
+related: [seaworld-black-friday-2026-annual-pass-prices-busch-gardens, six-flags-black-friday-2026-season-pass-sale-ends-november-30, legoland-annual-pass-holiday-sale-ends-january-3-2027]
 downloads:
   - group: "Legoland Black Friday 2026 deals by park printables"
     title: "Legoland Black Friday 2026 deals by park"
