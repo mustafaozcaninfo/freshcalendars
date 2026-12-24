@@ -100,7 +100,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "printable weekly calendar"
-related: [knicks-schedule-january-2027-game-times-tv-printable, 76ers-schedule-january-2027-game-times-tv-printable, celtics-schedule-january-2027-game-times-tv-printable]
+related: [knicks-schedule-january-2027-game-times-tv-printable, 76ers-schedule-january-2027-game-times-tv-printable, sports-on-tv-today-january-20-2027]
 draft: false
 ---
 

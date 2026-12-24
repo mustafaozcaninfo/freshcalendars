@@ -93,7 +93,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "printable weekly calendar"
-related: [dallas-mavericks-schedule-december-2026-game-times-tv-printable, memphis-grizzlies-schedule-january-2027-game-times-tv-printable, phoenix-suns-schedule-january-2027-game-times-tv-printable]
+related: [dallas-mavericks-schedule-december-2026-game-times-tv-printable, memphis-grizzlies-schedule-january-2027-game-times-tv-printable, sports-on-tv-today-january-19-2027]
 draft: false
 ---
 

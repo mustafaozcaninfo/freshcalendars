@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:42227401-98a6-4d2b-aa5b-c8ed4306317b",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Pepsi Center, Denver - panoramio",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=53473506",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Pepsi_Center%2C_Denver_-_panoramio.jpg",
+  "width": 3264,
+  "height": 2448,
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "thumb": "https://api.openverse.org/v1/images/42227401-98a6-4d2b-aa5b-c8ed4306317b/thumb/",
+  "author": "Alen Ištoković",
+  "authorUrl": "https://web.archive.org/web/20161023190808/http://www.panoramio.com/user/341624?with_photo_id=53110535",
+  "ok": true,
+  "slug": "sports-on-tv-today-january-19-2027",
+  "fetchedAt": "2026-12-24T21:53:03.135Z",
+  "original": "3264×2448",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: Alen Ištoković / wikimedia, cropped, edited",
+  "overlay": true
+}
