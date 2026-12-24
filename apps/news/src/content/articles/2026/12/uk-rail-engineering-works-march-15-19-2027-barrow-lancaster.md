@@ -65,7 +65,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [uk-rail-engineering-works-march-8-12-2027-swansea-port-talbot, uk-rail-engineering-works-march-6-7-2027-euston, uk-rail-engineering-works-march-1-5-2027-reading-guildford]
+related: [uk-rail-engineering-works-march-8-12-2027-swansea-port-talbot, uk-rail-engineering-works-march-6-7-2027-euston, uk-rail-engineering-works-march-13-14-2027-coventry-birmingham]
 downloads:
   - group: "UK Rail Engineering Works printables"
     title: "UK Rail Engineering Works, Mar. 15 to 19, 2027"
