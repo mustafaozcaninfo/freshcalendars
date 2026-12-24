@@ -102,7 +102,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [six-flags-black-friday-2026-season-pass-sale-ends-november-30, when-does-black-friday-end-2026-sale-end-dates-by-store, hersheypark-2027-season-pass-prices-free-christmas-candylane]
+related: [six-flags-black-friday-2026-season-pass-sale-ends-november-30, seaworld-busch-gardens-annual-pass-holiday-sale-2026-prices, hersheypark-2027-season-pass-prices-free-christmas-candylane]
 downloads:
   - group: "SeaWorld and Busch Gardens Black Friday 2026 Price Sheet printables"
     title: "SeaWorld and Busch Gardens Black Friday 2026 Price Sheet"

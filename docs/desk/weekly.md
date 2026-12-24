@@ -1,17 +1,17 @@
 # The week in numbers (generated, do not edit)
 
-Built 2026-12-24T09:15 UTC. Last 7 days against the 7 before. Sources: `traffic.md` (beacon), `clarity.md`, `search-console.md`. How to read them: `docs/ANALYTICS.md`.
+Built 2026-12-24T16:29 UTC. Last 7 days against the 7 before. Sources: `traffic.md` (beacon), `clarity.md`, `search-console.md`. How to read them: `docs/ANALYTICS.md`.
 
 ## Real readers (beacon)
 
 | | This week | Week before | Change |
 |---|---:|---:|---:|
-| Page views | 10,305 | 9,304 | +11% |
-| Avg. seconds on page | 47 | 54 | -14% |
+| Page views | 11,105 | 9,304 | +19% |
+| Avg. seconds on page | 46 | 54 | -15% |
 | Avg. deepest scroll | 20% | 22% | |
-| Views from inside the site | 3.5% | 4.8% | |
+| Views from inside the site | 3.3% | 4.8% | |
 
-Devices: mobile 5,535 (43 s, 21% scroll) · desktop 5,523 (52 s, 19% scroll) · tablet 108 (62 s, 28% scroll)
+Devices: mobile 5,895 (42 s, 20% scroll) · desktop 5,588 (52 s, 19% scroll) · tablet 116 (60 s, 28% scroll)
 
 ## Clarity (daily average)
 
@@ -33,23 +33,23 @@ Devices: mobile 5,535 (43 s, 21% scroll) · desktop 5,523 (52 s, 19% scroll) · 
 
 ## Most read categories
 
-- uk-canada: 2,830 views (+133%), 16 per story
-- retail-dates: 2,208 views (+85%), 12 per story
-- sports: 1,413 views (-35%), 7 per story
-- puzzles: 1,171 views (+4%), 11 per story
-- holidays: 860 views (-27%), 11 per story
-- entertainment: 583 views (+11%), 11 per story
+- uk-canada: 3,246 views (+161%), 18 per story
+- retail-dates: 2,265 views (+85%), 12 per story
+- sports: 1,407 views (-34%), 7 per story
+- puzzles: 1,182 views (+6%), 10 per story
+- holidays: 847 views (-28%), 11 per story
+- entertainment: 582 views (+10%), 12 per story
 
 ## Most read stories
 
-- /news/mands-christmas-opening-hours-2026-boxing-day/: 1,026 views, 38 s
-- /news/winter-solstice-2026-december-21-shortest-day-sunset-times/: 495 views, 78 s
-- /news/asda-christmas-opening-hours-2026-boxing-day/: 239 views, 40 s
-- /news/whole-foods-christmas-dinner-2026-order-by-december-22/: 221 views, 56 s
-- /news/giant-martins-christmas-2026-free-ham-400-points-through-december-24/: 190 views, 55 s
-- /news/boots-christmas-opening-hours-2026-boxing-day/: 189 views, 36 s
-- /news/bob-evans-christmas-2026-farmhouse-feast-order-by-december-24/: 157 views, 70 s
-- /news/cpkc-holiday-train-2026-schedule-stops-times/: 151 views, 94 s
-- /news/hobby-lobby-christmas-clearance-2026/: 140 views, 69 s
-- /news/home-alone-on-tv-2026-freeform-abc-schedule/: 132 views, 86 s
+- /news/mands-christmas-opening-hours-2026-boxing-day/: 1,101 views, 38 s
+- /news/winter-solstice-2026-december-21-shortest-day-sunset-times/: 488 views, 78 s
+- /news/asda-christmas-opening-hours-2026-boxing-day/: 337 views, 39 s
+- /news/boots-christmas-opening-hours-2026-boxing-day/: 277 views, 36 s
+- /news/whole-foods-christmas-dinner-2026-order-by-december-22/: 211 views, 57 s
+- /news/giant-martins-christmas-2026-free-ham-400-points-through-december-24/: 205 views, 59 s
+- /news/bob-evans-christmas-2026-farmhouse-feast-order-by-december-24/: 160 views, 70 s
+- /news/hobby-lobby-christmas-clearance-2026/: 147 views, 67 s
+- /news/cpkc-holiday-train-2026-schedule-stops-times/: 144 views, 95 s
+- /news/home-alone-on-tv-2026-freeform-abc-schedule/: 139 views, 84 s
 
