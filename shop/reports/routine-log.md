@@ -1085,3 +1085,7 @@ Read: 22 digital calendar guides take 1.86 ChatGPT sessions a guide in seven sam
 - Start steps passed: `main` current (077167dc), state pulled, shop API 200 with **8,948 live**. The Creators API was not called: no step needed it.
 - Cells opened 0, products moved 0, picked 0, written 0, rejected 0, live 0. Nothing in the shop was changed.
 - Next run first (21:07): `flower-and-botanical-calendars`, with the picks compared with the live pages (sibling categories too) before the import. After it the queue is empty, and no cell is added before the review of Dec. 28.
+
+## 2026-12-24 owner session (20:00 UTC, the card fault from the guides run is fixed)
+
+- The Amazon button outside the "View our related products" cards (noted by routine 3 of Dec. 24): `.fs-cb--card` now has `flex-direction:row` in `shop/design/custom.css`, live. The cards stacked in a column, where the price line's `flex-basis:100%` took the whole height. Checked at 375 and 1440 px on two guides, a category, the homepage and a product page: no broken card, no overflow.

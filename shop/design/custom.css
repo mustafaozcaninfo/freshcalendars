@@ -210,7 +210,7 @@ body.cr-prism .cr-card__body .mt-3{margin-top:.25rem!important}
 body.cr-prism .cr-card__body span.text-skin-light{font-size:.8125rem}
 body.cr-prism .cr-card .fs-cb{margin-top:.75rem}
 /* One clear action per card: the price button; "View product" becomes a quiet link */
-body.cr-prism .fs-cb--card{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-start;gap:.125rem .875rem}
+body.cr-prism .fs-cb--card{display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:flex-start;gap:.125rem .875rem}
 body.cr-prism .fs-cb--card>.fs-cb__price{flex-basis:100%}
 body.cr-prism .fs-cb--card .fs-cb__link--page{width:auto;flex:0 0 auto}
 body.cr-prism .fs-cb--card .fs-cb__link--page .fs-bb--secondary{border:0;background:none;min-height:32px;padding:0;width:auto;font-size:.875rem;font-weight:600;color:rgb(var(--fc-muted))}
