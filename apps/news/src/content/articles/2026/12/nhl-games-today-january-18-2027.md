@@ -82,7 +82,7 @@ internalLinks:
     label: "When is Martin Luther King Jr. Day?"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [nhl-games-today-january-17-2027, nhl-games-today-january-16-2027, nba-mlk-day-2027-games-times-tv]
+related: [nhl-games-today-january-19-2027, nhl-games-today-january-17-2027, nba-mlk-day-2027-games-times-tv]
 draft: false
 ---
 
