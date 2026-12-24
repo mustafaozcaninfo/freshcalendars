@@ -49,7 +49,7 @@ hero:
 summary:
   - "Univision's special starts at 7 p.m. ET on Thursday, Dec. 31, 2026; ABC, NBC, CBS and Telemundo list 8 p.m. ET starts."
   - "Six confirmed specials: ¡Feliz 2027! (Univision and ViX), Rockin' Eve (ABC and Disney+), NBC100: The Countdown, A Toast to 2026! (both NBC), New Year's Eve Live: Nashville's Big Bash (CBS and Paramount+) and Bienvenido 2027 (Telemundo)."
-  - "CNN and Fox News had not announced 2026 programming as of Dec. 24; their 2025 start times are listed as last year's."
+  - "CNN and Fox News had not announced 2026 programming as of Dec. 22; their 2025 start times are listed as last year's."
   - "A free one-page printable lists the ABC, NBC, CBS and Telemundo start times with a pick box."
 faq:
   - q: "Which network has the first New Year's Eve countdown show on Dec. 31, 2026?"
