@@ -40,7 +40,7 @@ draft: false
 
 ## Sunday's board by tile length
 
-Short words dominate: six tiles have four letters and four have five. After those come one tile of six, two of seven (counting the two-word entry without its space), two of nine and a lone ten-letter word. Do not sort by size, though, because long and short entries share colors.
+Short words dominate: six tiles have four letters and four have five. After those come one tile of six, two of seven (counting the two-word entry without its space), two of nine and a lone ten-letter word. Size is a trap. Long and short entries share colors, so do not sort by length.
 
 ## Hints for each group
 
