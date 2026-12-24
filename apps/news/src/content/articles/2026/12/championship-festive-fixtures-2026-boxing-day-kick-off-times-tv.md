@@ -98,7 +98,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [premier-league-boxing-day-2026-fixtures-kickoff-times-tv, premier-league-fixtures-december-29-january-3-2027-kickoff-times-tv, boxing-day-tv-2026-uk-bbc-one-channel-4-times]
+related: [premier-league-boxing-day-2026-fixtures-kickoff-times-tv, premier-league-fixtures-december-29-january-3-2027-kickoff-times-tv, league-one-league-two-boxing-day-2026-fixtures-kick-off-times]
 downloads:
   - group: "Championship Festive Fixtures printables"
     title: "Championship Festive Fixtures, Dec. 26, 2026 to Jan. 1, 2027"
