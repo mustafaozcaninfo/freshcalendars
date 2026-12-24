@@ -59,7 +59,7 @@ internalLinks:
     label: "January printable calendars by year"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [january-2027-calendar-printable, vision-board-2027-printable-goal-worksheets, long-weekends-2027-pto-planner-bridge-days]
+related: [january-2027-calendar-printable, vision-board-2027-printable-goal-worksheets, anytime-fitness-1-enrollment-fee-deal-through-january-31-2027]
 downloads:
   - group: "January 2027 reset planner"
     title: "January 2027 Reset Planner: Goals, Habits and Monthly Review"
