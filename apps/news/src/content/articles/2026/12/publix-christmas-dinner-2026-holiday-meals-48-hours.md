@@ -3,7 +3,7 @@ title: "Publix Christmas Dinner 2026: Order 48 Hours Ahead, Meals Feed 3 to 15"
 description: "Publix says to order holiday dinners at least 48 hours ahead. For Dec. 24 pickup, order by Dec. 22. Every dinner by servings, order-by days, printable."
 type: news
 publishedAt: "2026-12-02T14:50:00-05:00"
-updatedAt: "2026-12-17T05:25:00-05:00"
+updatedAt: "2026-12-23T17:20:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["publix christmas dinner 2026", "publix holiday dinner order", "publix christmas dinner order deadline", "publix ham dinner feeds 8"]
@@ -84,7 +84,7 @@ faq:
   - q: "Does Publix list prices for its holiday dinners?"
     a: "Not on the Holiday Meals page read on Dec. 2, 2026. The Louisville Courier Journal listed local prices that day, such as $79.99 for the ham dinner that serves eight, for stores in its area only."
   - q: "How many stores does Publix have?"
-    a: "Per Publix's facts and figures page, 1,455 stores in eight states: Alabama 97, Florida 899, Georgia 221, Kentucky 11, North Carolina 66, South Carolina 75, Tennessee 62 and Virginia 24."
+    a: "Per Publix's facts and figures page, 1,459 stores in eight states: Alabama 97, Florida 902, Georgia 222, Kentucky 11, North Carolina 66, South Carolina 75, Tennessee 62 and Virginia 24."
   - q: "Are Publix stores open on Christmas Day?"
     a: "No. Publix's StoreHours page, read Dec. 17, 2026, says all stores close at 7 p.m. on Christmas Eve, Thu., Dec. 24, and are closed on Christmas Day, Friday, Dec. 25. Our Publix holiday hours story has more."
 sources:
@@ -99,6 +99,7 @@ sources:
   - title: "Facts and figures | Publix Super Markets"
     url: "https://corporate.publix.com/newsroom/facts-and-figures"
     publisher: "Publix Super Markets"
+    date: "2026-12-23"
   - title: "Store hours | Publix Super Markets"
     url: "https://www.publix.com/StoreHours"
     publisher: "Publix Super Markets"
@@ -176,7 +177,7 @@ The Louisville Courier Journal listed Louisville-area Publix prices in a Dec. 2,
 | Turkey Dinner | 15 | $139.99 |
 | Turkey Breast Dinner | 8 | $79.99 |
 
-Kentucky has 11 of Publix's 1,455 stores, per Publix's facts and figures page, so prices in the other seven states in its footprint (Alabama, Florida, Georgia, North Carolina, South Carolina, Tennessee and Virginia) may differ. Check the price for your store when you order.
+Kentucky has 11 of Publix's 1,459 stores, per Publix's facts and figures page, so prices in the other seven states in its footprint (Alabama, Florida, Georgia, North Carolina, South Carolina, Tennessee and Virginia) may differ. Check the price for your store when you order.
 
 ## How do you plan a Publix dinner for your group?
 
