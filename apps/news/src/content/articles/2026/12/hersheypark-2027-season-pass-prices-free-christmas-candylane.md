@@ -82,7 +82,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable calendar on one page"
-related: [seaworld-black-friday-2026-annual-pass-prices-busch-gardens, six-flags-black-friday-2026-season-pass-sale-ends-november-30, legoland-black-friday-2026-annual-pass-sale-ends-november-29]
+related: [seaworld-black-friday-2026-annual-pass-prices-busch-gardens, six-flags-black-friday-2026-season-pass-sale-ends-november-30, holiday-world-season-pass-2027-save-40-through-january-1]
 downloads:
   - group: "Hersheypark 2027 Season Pass Price Sheet printables"
     title: "Hersheypark 2027 Season Pass Price Sheet"

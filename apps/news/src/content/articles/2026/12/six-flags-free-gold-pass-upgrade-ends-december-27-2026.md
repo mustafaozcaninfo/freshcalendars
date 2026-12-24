@@ -99,7 +99,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [six-flags-black-friday-2026-season-pass-sale-ends-november-30, six-flags-holiday-in-the-park-2026-dates-by-park, legoland-black-friday-2026-annual-pass-sale-ends-november-29]
+related: [six-flags-black-friday-2026-season-pass-sale-ends-november-30, six-flags-holiday-in-the-park-2026-dates-by-park, holiday-world-season-pass-2027-save-40-through-january-1]
 downloads:
   - group: "Six Flags Gold Pass Sale Prices by Park printables"
     title: "Six Flags Gold Pass Sale Prices by Park, December 2026"

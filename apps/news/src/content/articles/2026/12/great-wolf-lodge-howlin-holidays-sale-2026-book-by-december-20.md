@@ -202,7 +202,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [winter-break-2026-school-districts-dates, topgolf-gift-card-deal-december-2026-free-hour-with-75-card, puttshack-gift-card-deal-2026-10-bonus-per-50-through-december-24]
+related: [sesame-place-season-pass-2027-holiday-sale-prices, topgolf-gift-card-deal-december-2026-free-hour-with-75-card, puttshack-gift-card-deal-2026-10-bonus-per-50-through-december-24]
 draft: false
 ---
 
