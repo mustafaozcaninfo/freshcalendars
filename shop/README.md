@@ -903,3 +903,10 @@ The owner's order after the read of Dec. 17 (products created Dec. 9 to 16, `ana
 - **Not touched:** the twelve month pages (`january-calendar` to `december-calendar`; three had visits, the rest are read by season) and the nine comparison and review guides under 14 days old.
 - **The query ladder pilot:** `data/ladders.json` holds the four ladders and the Creators API counts, `data/guide-queue.json` has 17 rows with `"lane": "pilot"` at the front, `ROUTINES.md` has the method and the two reading dates (Dec. 24 and 31). `21-inch-digital-calendars-under-150` in the queue is marked thin: the cheapest in-stock 21.5 in screen costs $197.99.
 - **Found and left to the morning stock pass:** 9 dead listings in the four categories (3 out of stock, 6 not returned by `getItems`).
+
+## Homepage after Christmas (Dec. 24, 2026)
+
+- Off: section 221 "Christmas Gifts by Kind" and 24 "Gift Ideas for Planner Lovers" (it led to the Christmas gift guide). The advent rows were already off.
+- Row 216 is now "Most Clicked Digital Calendars in Stock, Dec. 10 to 23", from the click report; a sold-out product with 22 clicks was left out. Row 219 lost "New This Week" and shows the most clicked in-stock wall calendar of each theme. Row 22 is the most clicked 2027 planners in stock.
+- The card "Top score for 2027" sat on a planner scored 4.7 while others score 5.0: the badge now states a fact of the listing. "Highest Fresh Calendars Scores" shows eight 5.0 products that are in stock; one shown before was sold out.
+- "Shop by Type" holds six kinds of the subject. The settings as they were: `data/state/home-sections-2026-12-24.json`.
