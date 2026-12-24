@@ -3,7 +3,7 @@ title: "Spengler Cup 2026 Schedule: Dec. 26-31 Times in ET, No Team Canada"
 description: "The 98th Spengler Cup runs Dec. 26-31, 2026 in Davos: games at 9:10 a.m. and 2:15 p.m. ET, final 6:10 a.m. ET Dec. 31. All 11 games, with PT times."
 type: news
 publishedAt: "2026-12-13T06:10:00-05:00"
-updatedAt: "2026-12-22T17:25:00-05:00"
+updatedAt: "2026-12-23T19:30:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["spengler cup 2026", "spengler cup 2026 schedule", "spengler cup 2026 teams", "spengler cup time et"]
@@ -22,7 +22,7 @@ summary:
   - "The 98th Spengler Cup runs Saturday, Dec. 26 to Thursday, Dec. 31, 2026 in Davos, Switzerland, with 11 games."
   - "Games start at 3:10 p.m. and 8:15 p.m. Davos time (9:10 a.m. and 2:15 p.m. ET). The final on Dec. 31 is at 12:10 p.m. in Davos, 6:10 a.m. ET."
   - "Six teams play: Schlittschuh-Club Langnau (SCL) Tigers, Adler Mannheim, Ilves Tampere, HC Davos, Frölunda HC and U.S. Collegiate Selects. The Sports Network (TSN) reported in May that Team Canada will not take part."
-  - "In Canada, TSN lists all 11 games on TSN Premium. No U.S. broadcaster is announced; Schweizer Radio und Fernsehen (SRF) Sport is the official broadcaster."
+  - "In Canada, TSN lists all 11 games on TSN Premium. In the U.S., all 11 games stream live and on demand on ESPN+, College Hockey Inc. says."
 faq:
   - q: "What time is the Spengler Cup in ET?"
     a: "The afternoon game at 3:10 p.m. Davos time is 9:10 a.m. ET, and the evening game at 8:15 p.m. is 2:15 p.m. ET. The Dec. 31 final at 12:10 p.m. Davos time is 6:10 a.m. ET."
@@ -33,7 +33,7 @@ faq:
   - q: "Who won the 2025 Spengler Cup?"
     a: "HC Davos beat U.S. Collegiate Selects 6-3 in the final on Dec. 31, 2025, for the club's 17th title, bluewin.ch and Daily Faceoff reported."
   - q: "Where can I watch the Spengler Cup in the US and Canada?"
-    a: "In Canada, TSN's schedule lists all 11 games on TSN Premium. A 2026 U.S. broadcaster is not yet announced; in 2025 the organizer said U.S. Collegiate Selects games were available on a free YouTube stream on spenglercup.ch. SRF Sport is the official broadcaster."
+    a: "In Canada, TSN's schedule lists all 11 games on TSN Premium. In the U.S., all 11 games stream live and on demand on ESPN+, College Hockey Inc. said on Dec. 23, 2026."
 sources:
   - title: "Spengler Cup Davos"
     url: "https://www.spenglercup.ch/en/"
@@ -60,10 +60,6 @@ sources:
   - title: "Canadian Hockey on TSN National Broadcast Schedule"
     url: "https://www.tsn.ca/hockey-canada/canadian-hockey-on-tsn-national-broadcast-schedule-1.1928694"
     publisher: "TSN"
-  - title: "Follow Spengler Cup live: worldwide and accessible to everyone"
-    url: "https://www.spenglercup.ch/en/news/follow-spengler-cup-live-worldwide-and-accessible-everyone"
-    publisher: "Spengler Cup Davos"
-    date: "2025-12-14"
   - title: "Spengler Cup tickets"
     url: "https://www.spenglercup.ch/en/tickets"
     publisher: "Spengler Cup Davos"
@@ -75,6 +71,10 @@ sources:
     url: "https://www.collegehockeyinc.com/spengler-cup-2026-u-s-collegiate-selects-roster/"
     publisher: "College Hockey Inc."
     date: "2026-12-14"
+  - title: "U.S. Collegiate Selects Games at 2026 Spengler Cup to Air on ESPN+, TSN"
+    url: "https://www.collegehockeyinc.com/2026/12/u-s-collegiate-selects-games-at-2026-spengler-cup-to-air-on-espn-tsn/"
+    publisher: "College Hockey Inc."
+    date: "2026-12-23"
 downloads:
   - group: "Spengler Cup 2026 Schedule printables"
     title: "Spengler Cup 2026 Schedule, Dec. 26-31"
@@ -101,7 +101,7 @@ assets:
     group: spengler-cup-2026
     title: "Spengler Cup 2026 Schedule, Dec. 26-31"
     subtitle: "Davos, Switzerland. All 11 games in Davos time, ET, CT and PT."
-    note: "Source: Spengler Cup Davos (spenglercup.ch), College Hockey Inc. and TSN. Davos is on Central European Time (CET), 6 hours ahead of ET. Canada: all 11 games on TSN Premium (TSN schedule, subject to change). U.S. broadcaster not yet announced."
+    note: "Source: Spengler Cup Davos (spenglercup.ch), College Hockey Inc. and TSN. Davos is on Central European Time (CET), 6 hours ahead of ET. Canada: all 11 games on TSN Premium (TSN schedule, subject to change). U.S.: all 11 games on ESPN+, live and on demand (College Hockey Inc., Dec. 23, 2026)."
     description: "A Spengler Cup 2026 schedule sheet: all 11 games from Dec. 26 to 31 in Davos time, ET, CT and PT, with a box for each result."
     alt: "Spengler Cup 2026 schedule listing 11 games with start times in Davos time and four U.S. time zones"
     data:
@@ -119,8 +119,6 @@ assets:
         - { start: "2026-12-30T15:10+01:00", title: "1. Group Cattini vs Winner Game 7", detail: "Semifinal", src: 1, quote: ["30 December 2026 (30.12)", "15:10"] }
         - { start: "2026-12-30T20:15+01:00", title: "1. Group Torriani vs Winner Game 8", detail: "Semifinal", src: 1, quote: ["30 December 2026 (30.12)", "20:15"] }
         - { start: "2026-12-31T12:10+01:00", title: "Winner Game 10 vs Winner Game 9", detail: "Final", src: 1, quote: ["31 December 2026 (31.12)", "12:10"] }
-      unconfirmed:
-        - { label: "U.S. channel or stream", why: "Not yet announced as of Dec. 21, 2026" }
 draft: false
 ---
 
@@ -181,7 +179,7 @@ The tournament's website names Schweizer Radio und Fernsehen (SRF) Sport as the 
 
 **Canada:** TSN's "Canadian Hockey on TSN National Broadcast Schedule" has a "2026 Spengler Cup" table that lists all 11 games on TSN Premium. TSN lists broadcast windows on the hour in ET (9 a.m. and 2 p.m., and 6 a.m. for the Dec. 31 final); the faceoffs in the table above are the tournament's. TSN's page says "Schedules subject to change."
 
-**U.S.:** as of Dec. 21, 2026, no U.S. broadcaster or stream is announced on any official page. Last year, in 2025, the organizer said U.S. Collegiate Selects games were "available via YouTube live stream on the Spengler Cup website", and that where no official broadcaster airs the games they are "available live and free of charge via YouTube live stream on the Spengler Cup website." That is the 2025 arrangement, not a 2026 announcement.
+**U.S.:** College Hockey Inc., which runs the U.S. Collegiate Selects team, wrote on Dec. 23, 2026: "All games at the 2026 Spengler Cup will be available live (and on-demand) on ESPN+ in the United States."
 
 ## Who won the 2025 Spengler Cup?
 
@@ -193,4 +191,4 @@ The tournament's ticket page says: "Single ticket sales started on Tuesday, 8 Se
 
 ## Free Spengler Cup 2026 schedule PDF
 
-The two-page printable lists all 11 games with Davos time, ET, CT and PT and a box for each result. Its source note names the tournament, College Hockey Inc. and TSN, and gives the Canadian channel (TSN Premium); the U.S. channel is marked not yet announced. For other hockey abroad, see the [NHL Global Series 2026 start times](/news/nhl-global-series-2026-helsinki-dusseldorf-dates-start-times/) and the [NHL Winter Classic 2027 date and time](/news/nhl-winter-classic-2027-date-time-avalanche-mammoth-salt-lake-city/).
+The two-page printable lists all 11 games with Davos time, ET, CT and PT and a box for each result. Its source note names the tournament, College Hockey Inc. and TSN, and gives where to watch: TSN Premium in Canada and ESPN+ in the U.S. For other hockey abroad, see the [NHL Global Series 2026 start times](/news/nhl-global-series-2026-helsinki-dusseldorf-dates-start-times/) and the [NHL Winter Classic 2027 date and time](/news/nhl-winter-classic-2027-date-time-avalanche-mammoth-salt-lake-city/).
