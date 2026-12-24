@@ -63,7 +63,7 @@ related: [linkedin-games-answers-today-december-23-2026-queens-tango-zip, linked
 draft: false
 ---
 
-**Thursday, Dec. 24, 2026 brings Pinpoint #968 and Crossclimb #968 on LinkedIn, each confirmed by at least two solution sites.** Take only as much help as you need: the hints below keep the words hidden.
+**Thursday, Dec. 24, 2026 brings Pinpoint #968 and Crossclimb #968 on LinkedIn, each confirmed by at least two solution sites.** Need help? Take only as much as you want, because every hint below keeps the words hidden until you choose to open it and the solved ladder waits at the very end.
 
 ## Hints for today's category and ladder
 
@@ -77,7 +77,7 @@ draft: false
 
 ## How the two ends of Crossclimb #968 compare
 
-Put the top and bottom words side by side and their first letters do not match. The third letters do, and that position holds all the way through the ladder, so once you have it you can copy it into every row. The remaining three boxes all differ between the two ends, which means each of them has to be changed somewhere along the way.
+Put the top and bottom words side by side and their first letters do not match. The third letters do. That position holds all the way through the ladder, so once you have it you can copy it into every row before you think about any of the clues. The remaining three boxes all differ between the two ends, which means each of them has to be changed somewhere along the way.
 
 ## Puzzle numbers by date, Dec. 18 to Dec. 24
 
@@ -93,7 +93,7 @@ Pinpoint and Crossclimb have shared a number on each of these seven days, rising
 | Wednesday, Dec. 23 | #967 |
 | Thursday, Dec. 24 | #968 |
 
-Within this run, subtracting 944 from a number gives the December date, so 968 lands on the 24th.
+A quick trick for this run: subtract 944 from a number and you get the December date, so 968 lands on the 24th. Easy.
 
 ## Which of the eight games are solved here
 
