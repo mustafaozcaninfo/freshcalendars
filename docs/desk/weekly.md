@@ -1,55 +1,55 @@
 # The week in numbers (generated, do not edit)
 
-Built 2026-12-23T16:36 UTC. Last 7 days against the 7 before. Sources: `traffic.md` (beacon), `clarity.md`, `search-console.md`. How to read them: `docs/ANALYTICS.md`.
+Built 2026-12-24T09:15 UTC. Last 7 days against the 7 before. Sources: `traffic.md` (beacon), `clarity.md`, `search-console.md`. How to read them: `docs/ANALYTICS.md`.
 
 ## Real readers (beacon)
 
 | | This week | Week before | Change |
 |---|---:|---:|---:|
-| Page views | 10,242 | 9,401 | +9% |
-| Avg. seconds on page | 47 | 54 | -12% |
+| Page views | 10,305 | 9,304 | +11% |
+| Avg. seconds on page | 47 | 54 | -14% |
 | Avg. deepest scroll | 20% | 22% | |
-| Views from inside the site | 3.8% | 4.7% | |
+| Views from inside the site | 3.5% | 4.8% | |
 
-Devices: desktop 5,492 (52 s, 20% scroll) · mobile 5,188 (44 s, 21% scroll) · tablet 126 (66 s, 27% scroll)
+Devices: mobile 5,535 (43 s, 21% scroll) · desktop 5,523 (52 s, 19% scroll) · tablet 108 (62 s, 28% scroll)
 
 ## Clarity (daily average)
 
 | | This week | Week before |
 |---|---:|---:|
-| Sessions a day | 1,461 | 1,591 |
-| Pages per session | 1.32 | 1.40 |
-| Mobile scroll | 20% | 19% |
-| Mobile active seconds | 38 | 36 |
+| Sessions a day | 1,475 | 1,629 |
+| Pages per session | 1.30 | 1.39 |
+| Mobile scroll | 19% | 19% |
+| Mobile active seconds | 37 | 38 |
 
 ## Bing search (also Yahoo and DuckDuckGo)
 
-- last 7 days with data: 4,065 clicks, 254,910 impressions (week before: 4,139 clicks, -2%)
+- last 7 days with data: 4,126 clicks, 250,835 impressions (week before: 4,120 clicks, +0%)
 
 ## Google search (/news/, web)
 
-- 2026-12-14..2026-12-20: 2,011 clicks, 311,232 impressions
-- 2026-12-07..2026-12-13: 1,322 clicks, 210,221 impressions
+- 2026-12-15..2026-12-21: 2,100 clicks, 329,004 impressions
+- 2026-12-08..2026-12-14: 1,327 clicks, 218,875 impressions
 
 ## Most read categories
 
-- uk-canada: 2,381 views (+105%), 14 per story
-- retail-dates: 2,112 views (+85%), 11 per story
-- sports: 1,490 views (-32%), 8 per story
-- puzzles: 1,198 views (+11%), 10 per story
-- holidays: 871 views (-27%), 11 per story
-- sky-events: 589 views (+140%), 42 per story
+- uk-canada: 2,830 views (+133%), 16 per story
+- retail-dates: 2,208 views (+85%), 12 per story
+- sports: 1,413 views (-35%), 7 per story
+- puzzles: 1,171 views (+4%), 11 per story
+- holidays: 860 views (-27%), 11 per story
+- entertainment: 583 views (+11%), 11 per story
 
 ## Most read stories
 
-- /news/mands-christmas-opening-hours-2026-boxing-day/: 913 views, 37 s
-- /news/winter-solstice-2026-december-21-shortest-day-sunset-times/: 518 views, 79 s
-- /news/whole-foods-christmas-dinner-2026-order-by-december-22/: 244 views, 56 s
-- /news/cpkc-holiday-train-2026-schedule-stops-times/: 179 views, 92 s
-- /news/uil-football-state-championships-2026-schedule-att-stadium/: 172 views, 89 s
-- /news/giant-martins-christmas-2026-free-ham-400-points-through-december-24/: 163 views, 47 s
-- /news/asda-christmas-opening-hours-2026-boxing-day/: 161 views, 45 s
-- /news/bob-evans-christmas-2026-farmhouse-feast-order-by-december-24/: 151 views, 72 s
-- /news/fresh-market-christmas-dinner-2026-order-by-december-21/: 130 views, 53 s
-- /news/home-alone-on-tv-2026-freeform-abc-schedule/: 128 views, 89 s
+- /news/mands-christmas-opening-hours-2026-boxing-day/: 1,026 views, 38 s
+- /news/winter-solstice-2026-december-21-shortest-day-sunset-times/: 495 views, 78 s
+- /news/asda-christmas-opening-hours-2026-boxing-day/: 239 views, 40 s
+- /news/whole-foods-christmas-dinner-2026-order-by-december-22/: 221 views, 56 s
+- /news/giant-martins-christmas-2026-free-ham-400-points-through-december-24/: 190 views, 55 s
+- /news/boots-christmas-opening-hours-2026-boxing-day/: 189 views, 36 s
+- /news/bob-evans-christmas-2026-farmhouse-feast-order-by-december-24/: 157 views, 70 s
+- /news/cpkc-holiday-train-2026-schedule-stops-times/: 151 views, 94 s
+- /news/hobby-lobby-christmas-clearance-2026/: 140 views, 69 s
+- /news/home-alone-on-tv-2026-freeform-abc-schedule/: 132 views, 86 s
 

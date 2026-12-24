@@ -1,13 +1,7 @@
 {
- "generatedAt": "2026-12-23T16:36:15.013Z",
+ "generatedAt": "2026-12-24T09:15:15.891Z",
  "site": "https://freshcalendars.com/",
  "daily": [
-  {
-   "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
-   "Clicks": 1,
-   "Date": "/Date(1755907200000)/",
-   "Impressions": 4615
-  },
   {
    "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
    "Clicks": 2,
@@ -2911,6 +2905,18 @@
    "Clicks": 539,
    "Date": "/Date(1797724800000)/",
    "Impressions": 26429
+  },
+  {
+   "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+   "Clicks": 667,
+   "Date": "/Date(1797811200000)/",
+   "Impressions": 42071
+  },
+  {
+   "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+   "Clicks": 696,
+   "Date": "/Date(1797897600000)/",
+   "Impressions": 40350
   }
  ],
  "queries": [
@@ -3987,6 +3993,14 @@
    "ctr": 0.07352941176470588
   },
   {
+   "key": "2028 calendar printable free",
+   "clicks": 4,
+   "impressions": 65,
+   "posW": 469,
+   "position": 7.2153846153846155,
+   "ctr": 0.06153846153846154
+  },
+  {
    "key": "free printable calendar 2026 pdf",
    "clicks": 2,
    "impressions": 65,
@@ -4051,19 +4065,19 @@
    "ctr": 0.11475409836065574
   },
   {
-   "key": "2027 calendar with weeks numbered",
-   "clicks": 6,
-   "impressions": 60,
-   "posW": 120,
-   "position": 2,
-   "ctr": 0.1
-  },
-  {
    "key": "mhsaa football finals schedule",
    "clicks": 6,
    "impressions": 60,
    "posW": 180,
    "position": 3,
+   "ctr": 0.1
+  },
+  {
+   "key": "2027 calendar with weeks numbered",
+   "clicks": 6,
+   "impressions": 60,
+   "posW": 120,
+   "position": 2,
    "ctr": 0.1
   },
   {
@@ -4147,19 +4161,19 @@
    "ctr": 0.05555555555555555
   },
   {
-   "key": "kohls black friday 2026 hours",
-   "clicks": 2,
-   "impressions": 53,
-   "posW": 159,
-   "position": 3,
-   "ctr": 0.03773584905660377
-  },
-  {
    "key": "connections november 26 2026",
    "clicks": 2,
    "impressions": 53,
    "posW": 318,
    "position": 6,
+   "ctr": 0.03773584905660377
+  },
+  {
+   "key": "kohls black friday 2026 hours",
+   "clicks": 2,
+   "impressions": 53,
+   "posW": 159,
+   "position": 3,
    "ctr": 0.03773584905660377
   },
   {
@@ -4299,14 +4313,6 @@
    "ctr": 0.05555555555555555
   },
   {
-   "key": "2028 calendar printable free",
-   "clicks": 2,
-   "impressions": 36,
-   "posW": 324,
-   "position": 9,
-   "ctr": 0.05555555555555555
-  },
-  {
    "key": "free printable calendar 2028 pdf",
    "clicks": 6,
    "impressions": 35,
@@ -4441,14 +4447,6 @@
    "posW": 90,
    "position": 3,
    "ctr": 0.1
-  },
-  {
-   "key": "nascar 2027 schedule printable",
-   "clicks": 2,
-   "impressions": 29,
-   "posW": 174,
-   "position": 6,
-   "ctr": 0.06896551724137931
   },
   {
    "key": "calendar 2027 with weeks",
@@ -4867,19 +4865,19 @@
    "ctr": 0.25
   },
   {
-   "key": "john lewis opeing times over xmas",
-   "clicks": 2,
-   "impressions": 12,
-   "posW": 36,
-   "position": 3,
-   "ctr": 0.16666666666666666
-  },
-  {
    "key": "ghsa football playoffs 2026 schedule",
    "clicks": 2,
    "impressions": 12,
    "posW": 72,
    "position": 6,
+   "ctr": 0.16666666666666666
+  },
+  {
+   "key": "john lewis opeing times over xmas",
+   "clicks": 2,
+   "impressions": 12,
+   "posW": 36,
+   "position": 3,
    "ctr": 0.16666666666666666
   },
   {
@@ -5003,19 +5001,19 @@
    "ctr": 0.375
   },
   {
-   "key": "john lewis christmas opening hours",
-   "clicks": 4,
-   "impressions": 8,
-   "posW": 16,
-   "position": 2,
-   "ctr": 0.5
-  },
-  {
    "key": "weekly calendar 2027 with week numbers",
    "clicks": 4,
    "impressions": 8,
    "posW": 8,
    "position": 1,
+   "ctr": 0.5
+  },
+  {
+   "key": "john lewis christmas opening hours",
+   "clicks": 4,
+   "impressions": 8,
+   "posW": 16,
+   "position": 2,
    "ctr": 0.5
   },
   {
@@ -5091,7 +5089,7 @@
    "ctr": 0.6
   },
   {
-   "key": "thursday 24 december 2026 christmas eve",
+   "key": "10  december connection hints",
    "clicks": 2,
    "impressions": 5,
    "posW": 10,
@@ -5099,7 +5097,7 @@
    "ctr": 0.4
   },
   {
-   "key": "10  december connection hints",
+   "key": "thursday 24 december 2026 christmas eve",
    "clicks": 2,
    "impressions": 5,
    "posW": 10,
@@ -5147,14 +5145,6 @@
    "ctr": 0.75
   },
   {
-   "key": "ces 2027 keynote",
-   "clicks": 3,
-   "impressions": 3,
-   "posW": 9,
-   "position": 3,
-   "ctr": 1
-  },
-  {
    "key": "chiefs schedule 2026-2027 season printable calendar",
    "clicks": 3,
    "impressions": 3,
@@ -5163,27 +5153,19 @@
    "ctr": 1
   },
   {
+   "key": "ces 2027 keynote",
+   "clicks": 3,
+   "impressions": 3,
+   "posW": 9,
+   "position": 3,
+   "ctr": 1
+  },
+  {
    "key": "weekly calendar 2027 number of weeks",
    "clicks": 2,
    "impressions": 3,
    "posW": 3,
    "position": 1,
-   "ctr": 0.6666666666666666
-  },
-  {
-   "key": "when are the sens games in germany 2026",
-   "clicks": 2,
-   "impressions": 3,
-   "posW": 9,
-   "position": 3,
-   "ctr": 0.6666666666666666
-  },
-  {
-   "key": "what channel is the scottish cup final on",
-   "clicks": 2,
-   "impressions": 3,
-   "posW": 15,
-   "position": 5,
    "ctr": 0.6666666666666666
   },
   {
@@ -5200,6 +5182,22 @@
    "impressions": 3,
    "posW": 21,
    "position": 7,
+   "ctr": 0.6666666666666666
+  },
+  {
+   "key": "when are the sens games in germany 2026",
+   "clicks": 2,
+   "impressions": 3,
+   "posW": 9,
+   "position": 3,
+   "ctr": 0.6666666666666666
+  },
+  {
+   "key": "what channel is the scottish cup final on",
+   "clicks": 2,
+   "impressions": 3,
+   "posW": 15,
+   "position": 5,
    "ctr": 0.6666666666666666
   },
   {
@@ -5227,14 +5225,6 @@
    "ctr": 1.5
   },
   {
-   "key": "week number 2027 calendar",
-   "clicks": 2,
-   "impressions": 2,
-   "posW": 2,
-   "position": 1,
-   "ctr": 1
-  },
-  {
    "key": "calendar 2027 with cw format",
    "clicks": 2,
    "impressions": 2,
@@ -5243,7 +5233,7 @@
    "ctr": 1
   },
   {
-   "key": "is thare free car parking over xmas",
+   "key": "week number 2027 calendar",
    "clicks": 2,
    "impressions": 2,
    "posW": 2,
@@ -5252,6 +5242,22 @@
   },
   {
    "key": "wrc calendar 2027 download",
+   "clicks": 2,
+   "impressions": 2,
+   "posW": 2,
+   "position": 1,
+   "ctr": 1
+  },
+  {
+   "key": "m & s opening hours 21/12/26",
+   "clicks": 2,
+   "impressions": 2,
+   "posW": 8,
+   "position": 4,
+   "ctr": 1
+  },
+  {
+   "key": "is thare free car parking over xmas",
    "clicks": 2,
    "impressions": 2,
    "posW": 2,
@@ -5272,14 +5278,6 @@
    "impressions": 2,
    "posW": 238,
    "position": 119,
-   "ctr": 1
-  },
-  {
-   "key": "m & s opening hours 21/12/26",
-   "clicks": 2,
-   "impressions": 2,
-   "posW": 8,
-   "position": 4,
    "ctr": 1
   },
   {
@@ -5313,6 +5311,14 @@
    "posW": 1,
    "position": 1,
    "ctr": 5
+  },
+  {
+   "key": "connections game hints 3rd december2026",
+   "clicks": 2,
+   "impressions": 1,
+   "posW": 2,
+   "position": 2,
+   "ctr": 2
   }
  ],
  "pages": [
@@ -6693,7 +6699,7 @@
    "ctr": 0.08544303797468354
   },
   {
-   "key": "https://freshcalendars.com/when-is/new-years-eve/",
+   "key": "https://freshcalendars.com/when-is/new-years-eve",
    "clicks": 9,
    "impressions": 316,
    "posW": 1580,
@@ -7376,24 +7382,6 @@
  "crawl": [
   {
    "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
-   "AllOtherCodes": 459,
-   "BlockedByRobotsTxt": 35,
-   "Code2xx": 5026,
-   "Code301": 212,
-   "Code302": 58,
-   "Code4xx": 54,
-   "Code5xx": 1,
-   "ConnectionTimeout": 2,
-   "ContainsMalware": 0,
-   "CrawledPages": 8082,
-   "CrawlErrors": 59,
-   "Date": "/Date(1795305600000)/",
-   "DnsFailures": 0,
-   "InIndex": 4671,
-   "InLinks": 432
-  },
-  {
-   "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
    "AllOtherCodes": 527,
    "BlockedByRobotsTxt": 51,
    "Code2xx": 5209,
@@ -7913,6 +7901,24 @@
    "DnsFailures": 0,
    "InIndex": 14189,
    "InLinks": 3740
+  },
+  {
+   "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+   "AllOtherCodes": 1992,
+   "BlockedByRobotsTxt": 872,
+   "Code2xx": 15648,
+   "Code301": 1129,
+   "Code302": 56,
+   "Code4xx": 46,
+   "Code5xx": 0,
+   "ConnectionTimeout": 0,
+   "ContainsMalware": 0,
+   "CrawledPages": 13419,
+   "CrawlErrors": 37,
+   "Date": "/Date(1797984000000)/",
+   "DnsFailures": 0,
+   "InIndex": 14413,
+   "InLinks": 4010
   }
  ],
  "failed": []
