@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T09:14:05.523Z",
+ "generatedAt": "2026-12-24T16:28:28.813Z",
  "site": "sc-domain:freshcalendars.com",
  "windows": [
   {
@@ -135,7 +135,7 @@
  "gate": [
   {
    "rule": "At least 60% of /news/ URLs published 7 to 21 days ago are indexed",
-   "value": "86% (55 of 64 sampled)",
+   "value": "90% (57 of 63 sampled)",
    "pass": true
   },
   {
@@ -2485,68 +2485,50 @@
   ]
  },
  "indexed": {
-  "checked": 64,
+  "checked": 63,
   "sampled": 90,
-  "indexed": 55,
+  "indexed": 57,
   "notIndexed": [
    {
-    "url": "https://freshcalendars.com/news/blossom-word-game-answers-december-3-2026/",
-    "status": "not indexed",
-    "state": "Excluded by ‘noindex’ tag",
-    "age": 21
-   },
-   {
-    "url": "https://freshcalendars.com/news/nyt-strands-hints-answers-december-5-2026-1007/",
-    "status": "not indexed",
-    "state": "Excluded by ‘noindex’ tag",
-    "age": 20
-   },
-   {
-    "url": "https://freshcalendars.com/news/nyt-spelling-bee-hints-answers-december-6-2026/",
+    "url": "https://freshcalendars.com/news/nyt-connections-hints-answers-december-6-2026-1274/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 19
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-connections-hints-answers-december-7-2026-1275/",
+    "url": "https://freshcalendars.com/news/nyt-spelling-bee-hints-answers-december-9-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
-    "age": 18
+    "age": 16
    },
    {
-    "url": "https://freshcalendars.com/news/contexto-answer-hints-december-11-2026-1545/",
+    "url": "https://freshcalendars.com/news/nyt-spelling-bee-hints-answers-december-10-2026/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 15
+   },
+   {
+    "url": "https://freshcalendars.com/news/nyt-mini-crossword-answers-december-11-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 14
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-connections-sports-edition-hints-answers-december-10-2026-808/",
-    "status": "not indexed",
-    "state": "Excluded by ‘noindex’ tag",
-    "age": 14
-   },
-   {
-    "url": "https://freshcalendars.com/news/contexto-answer-hints-december-12-2026-1546/",
+    "url": "https://freshcalendars.com/news/blossom-word-game-answers-december-11-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 13
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-spelling-bee-hints-answers-december-13-2026/",
-    "status": "not indexed",
-    "state": "Excluded by ‘noindex’ tag",
-    "age": 12
-   },
-   {
-    "url": "https://freshcalendars.com/news/nyt-connections-sports-edition-hints-answers-december-12-2026-810/",
+    "url": "https://freshcalendars.com/news/nyt-pips-hints-answers-december-13-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 12
    }
   ],
   "states": {
-   "Submitted and indexed": 81,
-   "Excluded by ‘noindex’ tag": 9
+   "Submitted and indexed": 84,
+   "Excluded by ‘noindex’ tag": 6
   },
   "unknown": 0
  },
@@ -2556,7 +2538,7 @@
    "errors": 0,
    "warnings": 0,
    "lastDownloaded": "2026-12-24T05:57:40.572Z",
-   "submitted": 9572
+   "submitted": 9573
   },
   {
    "path": "https://freshcalendars.com/sitemap.xml",
@@ -2577,29 +2559,10 @@
    "errors": 0,
    "warnings": 0,
    "lastDownloaded": "2026-12-23T17:14:31.579Z",
-   "submitted": 2174
+   "submitted": 2203
   }
  ],
  "experiments": [
-  {
-   "slug": "boxing-schedule-december-2026-fight-dates-times",
-   "changedAt": "2026-12-07",
-   "kind": "ux",
-   "what": "jump line added, Fury vs Joshua and Bivol vs Smith rows link to their sections, Dec. 4 and 5 cards moved to an \"Already fought\" line, \"Eight cards still to come\", first paragraph cut; facts: Fury vs Joshua prelims 3 p.m. ET on Netflix's TikTok and main card 6 p.m. ET / 3 p.m. PT on Netflix, ...",
-   "before": {
-    "clicks": 1,
-    "impressions": 28,
-    "ctr": 3.57,
-    "position": 21.2
-   },
-   "after": {
-    "clicks": 4,
-    "impressions": 152,
-    "ctr": 2.63,
-    "position": 9.9
-   },
-   "daysAfter": 14
-  },
   {
    "slug": "ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium",
    "changedAt": "2026-12-08",
