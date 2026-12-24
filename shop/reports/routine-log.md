@@ -1078,3 +1078,10 @@ Read: 22 digital calendar guides take 1.86 ChatGPT sessions a guide in seven sam
 - Linked in: one sentence in `also-links.json`, written into `digital-calendars-with-chore-chart` and `15-inch-digital-calendars-with-chore-chart`; `category_guides.py` 5 bottoms (the `fc-18m` lines are intact); `guide_backlinks.py` 22 product pages; cache cleared; `--orphans` lists the same seven as before. Live check at 390 and 1440 px of the three: status 200, one H1, no console errors, only the overflow above.
 - Not written: the three planner alternatives rows (planners in Harvest; still the review's question) and a second digital row ("This week" allows one). Contradictions stated on the pages: Nexrary 9979 (21.5 and 10.1 in), CYPID 11363 (record 14 x 14 x 7 in), Panda 1252 (2027 and undated), Legend 567 (undated and 2025-2026), Clever Fox 1918, Asten 574, VALOME 1472. Hearth's plan table needs a hand check at `refresh_by` (Jan. 21).
 - Next run first (Dec. 25, 09:11): `24-inch-digital-calendars` (six in stock or thin); the refresh of `cozyla-calendar-alternatives` if a pick is out, else the next alternatives guide by age; the rebuild of `best-calendar-year-planners`.
+
+## 2026-12-24 routine 2 (products, 13:07 UTC run)
+
+- **Pace half, no cells taken.** `cells.json` reads `"pace": "half"`, and at half pace the 13:07 run logs and stops. The one open cell, `flower-and-botanical-calendars`, is left for the 21:07 run as the 05:07 entry set out.
+- Start steps passed: `main` current (077167dc), state pulled, shop API 200 with **8,948 live**. The Creators API was not called: no step needed it.
+- Cells opened 0, products moved 0, picked 0, written 0, rejected 0, live 0. Nothing in the shop was changed.
+- Next run first (21:07): `flower-and-botanical-calendars`, with the picks compared with the live pages (sibling categories too) before the import. After it the queue is empty, and no cell is added before the review of Dec. 28.
