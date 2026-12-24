@@ -91,7 +91,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [sports-on-tv-today-january-14-2027, cfp-national-championship-2027-date-kickoff-time-las-vegas, college-football-bowl-schedule-2026-27-dates-times-tv-cfp]
+related: [sports-on-tv-today-january-14-2027, nhl-games-today-january-15-2027, college-football-bowl-schedule-2026-27-dates-times-tv-cfp]
 draft: false
 downloads:
   - group: "Sports on TV Friday printables"

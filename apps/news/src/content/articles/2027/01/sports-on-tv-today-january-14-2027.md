@@ -95,7 +95,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [nba-paris-manchester-games-2027-dates-times-tv, college-football-playoff-quarterfinals-2026-27-fiesta-cotton-peach-rose, sports-on-tv-today-january-8-2027]
+related: [nba-paris-manchester-games-2027-dates-times-tv, college-football-playoff-quarterfinals-2026-27-fiesta-cotton-peach-rose, nhl-games-today-january-14-2027]
 draft: false
 downloads:
   - group: "Sports on TV Thursday printables"

@@ -84,7 +84,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [nhl-games-today-january-12-2027, sports-on-tv-today-january-7-2027, chicago-blackhawks-schedule-january-2027-game-times-tv-printable]
+related: [nhl-games-today-january-12-2027, sports-on-tv-today-january-7-2027, nhl-games-today-january-16-2027]
 draft: false
 ---
 
