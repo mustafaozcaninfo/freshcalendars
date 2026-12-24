@@ -4228,7 +4228,7 @@
   {
    "cat": "flower-and-botanical-calendars",
    "cid": 329,
-   "status": "open",
+   "status": "live",
    "want": 14,
    "min_price": 10,
    "per_brand": 4,
@@ -4241,7 +4241,10 @@
     "2027 vintage botanical print calendar"
    ],
    "note": "Queued Dec. 23, 2026 by the managing session on the owner's order (\"send some products to the queue\"). Top-up of a live category that earns clicks: 26 clicks per 100 in the last seven days. Supply scan of Dec. 23 (one query, four pages each): 12 pass. No mkcat, no move; the floor of 15 does not apply to a top-up, publish what passes. Stop at 60 live in the category. A title follows ROUTINES 'The year in the title' as it stands now.",
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "live": "2026-12-24",
+   "products": 37,
+   "new_products": 14
   }
  ],
  "push": "Christmas push Dec. 8 to 25, 2026: four cells a day (shop/ROUTINES.md)",
