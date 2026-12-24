@@ -1,0 +1,841 @@
+[
+{
+"id": 1,
+"block": "highlight-boxes",
+"name": "Highlight Boxes",
+"position": 10,
+"enabled": true,
+"placeable": true,
+"settings": {
+"boxes": [
+{
+"link": {
+"link": "https://shop.freshcalendars.com/articles/appointment-books-15-minute-slots",
+"new_tab": false,
+"link_text": "",
+"no_follow": false
+},
+"show": true,
+"title": "2027 appointment books",
+"subtitle": "15-minute slots, by hours and page size"
+},
+{
+"link": {
+"link": "https://shop.freshcalendars.com/articles/best-digital-wall-calendars",
+"new_tab": false,
+"link_text": "",
+"no_follow": false
+},
+"show": true,
+"title": "Digital wall calendars",
+"subtitle": "10 to 32 inch screens by price per inch"
+},
+{
+"link": {
+"link": "https://shop.freshcalendars.com/categories/calendars",
+"new_tab": false,
+"link_text": "",
+"no_follow": false
+},
+"show": true,
+"title": "2027 wall calendars",
+"subtitle": "By theme: horses, birds, farms, space"
+}
+]
+}
+},
+{
+"id": 2,
+"block": "hero",
+"name": "Hero",
+"position": 20,
+"enabled": true,
+"placeable": true,
+"settings": {
+"image": {
+"alt": "A person writing notes in a desk calendar with a pen",
+"src": "https://images.pexels.com/photos/6172482/pexels-photo-6172482.jpeg?auto=compress&cs=tinysrgb&w=1920",
+"title": "2027 planners and calendars"
+},
+"layout": "hero-overlayed",
+"overlay": "light",
+"fit_mode": "cover",
+"max_height": "medium",
+"button_link": {
+"link": "https://shop.freshcalendars.com/categories/planners",
+"new_tab": false,
+"link_text": "",
+"no_follow": false
+},
+"button_text": "Shop 2027 planners",
+"focal_point": "center",
+"text_colour": "dark",
+"text_position": "middle-left",
+"background_color": "#111827"
+}
+},
+{
+"id": 22,
+"block": "products",
+"name": "Products",
+"position": 30,
+"enabled": true,
+"placeable": true,
+"settings": {
+"link": {
+"link": "https://shop.freshcalendars.com/categories/dated-planners",
+"new_tab": false,
+"link_text": "",
+"no_follow": false
+},
+"mode": "custom",
+"title": "2027 Planners, Ready for January",
+"offset": 0,
+"shuffle": false,
+"quantity": 8,
+"link_text": "All 2027 planners",
+"custom_ids": [
+9892,
+196,
+11567,
+10267,
+1127,
+10116,
+10305,
+282
+],
+"space_above": "standard",
+"space_below": "standard"
+}
+},
+{
+"id": 216,
+"block": "products",
+"name": "Products",
+"position": 40,
+"enabled": true,
+"placeable": true,
+"settings": {
+"link": {
+"link": "https://shop.freshcalendars.com/categories/clocks-and-digital-calendars",
+"new_tab": false,
+"link_text": "",
+"no_follow": false
+},
+"mode": "custom",
+"title": "Most Clicked Digital Calendars, Week of Dec. 8",
+"offset": 0,
+"shuffle": false,
+"quantity": 8,
+"link_text": "All clocks and digital calendars",
+"custom_ids": [
+11360,
+9981,
+10087,
+10352,
+9661,
+11388,
+10078,
+10363
+],
+"space_above": "standard",
+"space_below": "standard"
+}
+},
+{
+"id": 219,
+"block": "products",
+"name": "Products",
+"position": 50,
+"enabled": true,
+"placeable": true,
+"settings": {
+"link": {
+"link": "https://shop.freshcalendars.com/categories/calendars",
+"new_tab": false,
+"link_text": "",
+"no_follow": false
+},
+"mode": "custom",
+"title": "New This Week: 2027 Wall Calendars by Theme",
+"offset": 0,
+"shuffle": false,
+"quantity": 8,
+"link_text": "All calendars",
+"custom_ids": [
+12367,
+12377,
+12397,
+11849,
+11948,
+12787,
+12732,
+12704
+],
+"space_above": "standard",
+"space_below": "standard"
+}
+},
+{
+"id": 220,
+"block": "featured-categories",
+"name": "Featured Categories",
+"position": 60,
+"enabled": true,
+"placeable": true,
+"settings": {
+"link": {
+"link": "https://shop.freshcalendars.com/categories/calendars",
+"new_tab": false,
+"link_text": "",
+"no_follow": false
+},
+"title": "2027 Calendars by Theme: Horses, Birds, Farms and More",
+"shuffle": false,
+"quantity": 8,
+"link_text": "All calendar themes",
+"custom_ids": [
+295,
+296,
+299,
+298,
+300,
+331,
+330,
+329
+],
+"space_above": "standard",
+"space_below": "standard"
+}
+},
+{
+"id": 5,
+"block": "featured-categories",
+"name": "Featured Categories",
+"position": 70,
+"enabled": true,
+"placeable": true,
+"settings": {
+"link": {
+"link": "internal:page:categories",
+"new_tab": false,
+"link_text": "",
+"no_follow": false
+},
+"title": "Shop by Type",
+"quantity": 6,
+"link_text": "All categories",
+"custom_ids": [
+61,
+65,
+128,
+3,
+20,
+67
+]
+}
+},
+{
+"id": 217,
+"block": "featured-articles",
+"name": "Featured Articles",
+"position": 80,
+"enabled": true,
+"placeable": true,
+"settings": {
+"link": {
+"link": "https://shop.freshcalendars.com/articles",
+"new_tab": false,
+"link_text": "",
+"no_follow": false
+},
+"title": "2027 Planner and Digital Calendar Guides",
+"shuffle": false,
+"quantity": 6,
+"link_text": "All guides",
+"custom_ids": [
+8,
+34,
+38,
+37,
+3,
+179
+],
+"space_above": "standard",
+"space_below": "standard"
+}
+},
+{
+"id": 196,
+"block": "products",
+"name": "Products",
+"position": 90,
+"enabled": true,
+"placeable": true,
+"settings": {
+"link": {
+"link": "https://shop.freshcalendars.com/all-products",
+"new_tab": false,
+"link_text": "",
+"no_follow": false
+},
+"mode": "trending",
+"title": "Trending Across the Shop",
+"offset": 0,
+"shuffle": false,
+"quantity": 8,
+"link_text": "All products",
+"custom_ids": [],
+"space_above": "standard",
+"space_below": "standard"
+}
+},
+{
+"id": 215,
+"block": "products",
+"name": "Products",
+"position": 100,
+"enabled": false,
+"placeable": true,
+"settings": {
+"link": {
+"link": "https://shop.freshcalendars.com/black-friday-advent-calendar-deals",
+"new_tab": false,
+"link_text": "",
+"no_follow": false
+},
+"mode": "custom",
+"title": "Largest Advent Calendar Price Cuts",
+"offset": 0,
+"shuffle": false,
+"quantity": 8,
+"link_text": "All 569 advent calendars below list",
+"custom_ids": [
+7015,
+7032,
+8038,
+7084,
+6999,
+7003,
+7049,
+4929
+],
+"space_above": "standard",
+"space_below": "standard"
+}
+},
+{
+"id": 192,
+"block": "products",
+"name": "Products",
+"position": 110,
+"enabled": false,
+"placeable": true,
+"settings": {
+"link": {
+"link": "https://shop.freshcalendars.com/categories/advent-calendars",
+"new_tab": false,
+"link_text": "",
+"no_follow": false
+},
+"mode": "custom",
+"title": "Most Searched Advent Calendars This Week",
+"offset": 0,
+"shuffle": false,
+"quantity": 8,
+"link_text": "All advent calendars",
+"custom_ids": [
+3375,
+4348,
+4322,
+4356,
+4438,
+4817,
+4931,
+9786
+],
+"space_above": "standard",
+"space_below": "standard"
+}
+},
+{
+"id": 193,
+"block": "featured-categories",
+"name": "Featured Categories",
+"position": 120,
+"enabled": false,
+"placeable": true,
+"settings": {
+"link": {
+"link": "https://shop.freshcalendars.com/categories/advent-calendars",
+"new_tab": false,
+"link_text": "",
+"no_follow": false
+},
+"title": "Advent Calendars by Kind",
+"shuffle": false,
+"quantity": 8,
+"link_text": "All 21 kinds",
+"custom_ids": [
+109,
+77,
+113,
+120,
+122,
+112,
+85,
+127
+],
+"space_above": "standard",
+"space_below": "standard"
+}
+},
+{
+"id": 221,
+"block": "featured-categories",
+"name": "Featured Categories",
+"position": 130,
+"enabled": true,
+"placeable": true,
+"settings": {
+"link": {
+"link": "https://shop.freshcalendars.com/categories/christmas-gifts",
+"new_tab": false,
+"link_text": "",
+"no_follow": false
+},
+"title": "Christmas Gifts by Kind",
+"shuffle": false,
+"quantity": 8,
+"link_text": "All Christmas gifts",
+"custom_ids": [
+207,
+208,
+218,
+216,
+212,
+220,
+226,
+140
+],
+"space_above": "standard",
+"space_below": "standard"
+}
+},
+{
+"id": 194,
+"block": "products",
+"name": "Products",
+"position": 140,
+"enabled": false,
+"placeable": true,
+"settings": {
+"link": {
+"link": "https://shop.freshcalendars.com/categories/building-block-advent-calendars",
+"new_tab": false,
+"link_text": "",
+"no_follow": false
+},
+"mode": "custom",
+"title": "Advent Calendars From Brands You Know",
+"offset": 0,
+"shuffle": false,
+"quantity": 8,
+"link_text": "LEGO and building block calendars",
+"custom_ids": [
+4476,
+3317,
+3741,
+4726,
+3896,
+3799,
+5046,
+4521
+],
+"space_above": "standard",
+"space_below": "standard"
+}
+},
+{
+"id": 195,
+"block": "products",
+"name": "Products",
+"position": 150,
+"enabled": false,
+"placeable": true,
+"settings": {
+"link": {
+"link": "https://shop.freshcalendars.com/categories/wooden-advent-calendars",
+"new_tab": false,
+"link_text": "",
+"no_follow": false
+},
+"mode": "custom",
+"title": "Wooden Advent Calendars to Refill Every Year",
+"offset": 0,
+"shuffle": false,
+"quantity": 4,
+"link_text": "All wooden advent calendars",
+"custom_ids": [
+3941,
+3942,
+3944,
+3948
+],
+"space_above": "standard",
+"space_below": "standard"
+}
+},
+{
+"id": 23,
+"block": "pick-cards",
+"name": "Pick Cards",
+"position": 160,
+"enabled": true,
+"placeable": true,
+"settings": {
+"cards": [
+{
+"link": {
+"link": "",
+"new_tab": false,
+"link_text": "",
+"no_follow": false
+},
+"text": "Dated January to December 2027, with 12 monthly tabs.",
+"badge": "Top score for 2027",
+"heading": "2027 Weekly and Monthly Planner",
+"product_id": 282
+},
+{
+"link": {
+"link": "",
+"new_tab": false,
+"link_text": "",
+"no_follow": false
+},
+"text": "160 gsm paper and 200 numbered pages.",
+"badge": "160 gsm paper",
+"heading": "VIVID SCRIBBLES A5 Dotted Journal",
+"product_id": 214
+},
+{
+"link": {
+"link": "",
+"new_tab": false,
+"link_text": "",
+"no_follow": false
+},
+"text": "20 x 30 in, from January 2027 to June 2028.",
+"badge": "For the wall",
+"heading": "GuassLee Extra Large Wall Calendar",
+"product_id": 290
+},
+{
+"link": {
+"link": "",
+"new_tab": false,
+"link_text": "",
+"no_follow": false
+},
+"text": "35 colors in one set, with a gift box.",
+"badge": "Gift-ready",
+"heading": "Zebra Mildliner 35-Color Set",
+"product_id": 1136
+},
+{
+"link": {
+"link": "",
+"new_tab": false,
+"link_text": "",
+"no_follow": false
+},
+"text": "",
+"badge": "",
+"heading": "",
+"product_id": 0
+},
+{
+"link": {
+"link": "",
+"new_tab": false,
+"link_text": "",
+"no_follow": false
+},
+"text": "",
+"badge": "",
+"heading": "",
+"product_id": 0
+},
+{
+"link": {
+"link": "",
+"new_tab": false,
+"link_text": "",
+"no_follow": false
+},
+"text": "",
+"badge": "",
+"heading": "",
+"product_id": 0
+},
+{
+"link": {
+"link": "",
+"new_tab": false,
+"link_text": "",
+"no_follow": false
+},
+"text": "",
+"badge": "",
+"heading": "",
+"product_id": 0
+}
+],
+"title": "Our Picks by Need",
+"opening": true,
+"space_above": "standard",
+"space_below": "standard"
+}
+},
+{
+"id": 24,
+"block": "products",
+"name": "Products",
+"position": 170,
+"enabled": true,
+"placeable": true,
+"settings": {
+"link": {
+"link": "https://shop.freshcalendars.com/articles/christmas-gifts-for-planner-lovers",
+"new_tab": false,
+"link_text": "",
+"no_follow": false
+},
+"mode": "custom",
+"title": "Gift Ideas for Planner Lovers",
+"offset": 0,
+"shuffle": false,
+"quantity": 4,
+"link_text": "Read the gift guide",
+"custom_ids": [
+1136,
+2788,
+223,
+1113,
+9388,
+267,
+214,
+231
+],
+"space_above": "standard",
+"space_below": "standard"
+}
+},
+{
+"id": 25,
+"block": "products",
+"name": "Products",
+"position": 180,
+"enabled": true,
+"placeable": true,
+"settings": {
+"link": {
+"link": "https://shop.freshcalendars.com/special-offers",
+"new_tab": false,
+"link_text": "",
+"no_follow": false
+},
+"mode": "special_offers",
+"title": "Below Their List Price Today",
+"offset": 0,
+"shuffle": false,
+"quantity": 4,
+"link_text": "All products below list price",
+"custom_ids": [],
+"space_above": "standard",
+"space_below": "standard"
+}
+},
+{
+"id": 4,
+"block": "content",
+"name": "Content Section",
+"position": 190,
+"enabled": false,
+"placeable": true,
+"settings": {
+"title": "A Printed Calendar and a Planner Work Well Together",
+"content": "<p>A printed calendar keeps the whole month or year in view on a wall, a fridge or a desk. A planner or notebook holds the details: daily tasks, notes, habits and longer goals. <a href=\"https://freshcalendars.com/\">Fresh Calendars</a> has free printable monthly, yearly, weekly and school calendars, and this shop collects the paper tools that go with them.</p>\n<p>Browse dated and undated planners, dot grid and lined notebooks, pens that write cleanly on thin paper, stickers and washi tape. Each product page links to the retailers that sell it. Prices and availability are set by the retailer and can change.</p>"
+}
+},
+{
+"id": 3,
+"block": "featured-products",
+"name": "Featured Products",
+"position": 200,
+"enabled": true,
+"placeable": true,
+"settings": {
+"link": {
+"link": "https://shop.freshcalendars.com/how-we-rate-products",
+"new_tab": false,
+"link_text": "",
+"no_follow": false
+},
+"title": "Highest Fresh Calendars Scores",
+"quantity": 4,
+"link_text": "How we score products",
+"custom_ids": [
+290,
+208,
+244,
+256,
+299,
+257,
+252,
+211
+]
+}
+},
+{
+"id": 167,
+"block": "content",
+"name": "Content Section",
+"position": 210,
+"enabled": true,
+"placeable": true,
+"settings": {
+"title": "Find a Planner by Size, Paper and Dates",
+"content": "<p>Lists built from what each listing states, with a table of specs and prices:</p><ul><li><a href=\"/2027-planners-a5\">2027 planners in A5</a></li><li><a href=\"/2027-planners-8-5-x-11\">2027 planners, 8.5 x 11 in</a></li><li><a href=\"/2027-appointment-books-15-minute\">2027 appointment books, 15-minute slots</a></li><li><a href=\"/undated-weekly-planners-a5\">Undated weekly planners in A5</a></li><li><a href=\"/a5-dotted-journals-numbered-pages\">A5 dotted journals with numbered pages</a></li><li><a href=\"/notebooks-160gsm-paper\">Notebooks with 160 gsm paper</a></li><li><a href=\"/2027-wall-calendars-with-holidays\">2027 wall calendars with holidays</a></li><li><a href=\"/christmas-cards-24-pack\">Christmas cards in 24 packs</a></li><li><a href=\"/diy-journal-advent-calendars\">DIY journal advent calendars</a></li></ul><p><a href=\"/planner-and-journal-finder\"><strong>All lists in the Planner and Journal Finder</strong></a></p>",
+"space_above": "standard",
+"space_below": "standard"
+}
+},
+{
+"id": 26,
+"block": "shop-by-tag",
+"name": "Shop by Tag",
+"position": 220,
+"enabled": true,
+"placeable": true,
+"settings": {
+"title": "Shop by Size, Dates and Page Style",
+"display": "chips",
+"show_counts": true,
+"space_above": "standard",
+"space_below": "standard",
+"tag_group_ids": [
+3,
+1,
+5
+]
+}
+},
+{
+"id": 6,
+"block": "featured-articles",
+"name": "Featured Articles",
+"position": 230,
+"enabled": false,
+"placeable": true,
+"settings": {
+"link": {
+"link": "https://shop.freshcalendars.com/article-category/advent-calendar-guides",
+"new_tab": false,
+"link_text": "",
+"no_follow": false
+},
+"title": "Advent Calendar Guides",
+"quantity": 3,
+"link_text": "All advent guides",
+"custom_ids": [
+149,
+150,
+151,
+152,
+153,
+154
+]
+}
+},
+{
+"id": 7,
+"block": "offer-box",
+"name": "Offer Box",
+"position": 240,
+"enabled": true,
+"placeable": true,
+"settings": {
+"text": "Print a monthly, yearly, weekly or school calendar for free on Fresh Calendars, then keep the details in your planner.",
+"image": {
+"alt": "A printed monthly calendar on a desk",
+"src": "",
+"title": "Free printable calendars from Fresh Calendars"
+},
+"title": "Free Printable Calendars",
+"show_from": "2026-12-01",
+"button_link": {
+"link": "https://freshcalendars.com/calendars/",
+"new_tab": false,
+"link_text": "",
+"no_follow": false
+},
+"button_text": "Get free calendars"
+}
+},
+{
+"id": 218,
+"block": "offer-box",
+"name": "Offer Box",
+"position": 250,
+"enabled": false,
+"placeable": true,
+"settings": {
+"text": "Advent calendars priced 15% or more below the retailer's list price, largest cut first. The table is rebuilt from retailer prices through Cyber Monday, Nov. 30.",
+"image": {
+"alt": "",
+"src": "",
+"title": ""
+},
+"title": "Black Friday Advent Calendar Deals",
+"show_from": "",
+"image_veil": "full",
+"show_until": "2026-11-30",
+"button_link": {
+"link": "https://shop.freshcalendars.com/black-friday-advent-calendar-deals",
+"new_tab": false,
+"link_text": "",
+"no_follow": false
+},
+"button_text": "See the price cuts",
+"space_above": "standard",
+"space_below": "standard"
+}
+},
+{
+"id": 8,
+"block": "testimonials",
+"name": "Testimonials",
+"position": 260,
+"enabled": false,
+"placeable": true,
+"settings": {
+"items": [
+{
+"text": "",
+"author": ""
+},
+{
+"text": "",
+"author": ""
+},
+{
+"text": "",
+"author": ""
+}
+],
+"title": ""
+}
+}
+]

@@ -45,6 +45,16 @@ The gate read red (`reports/weekly.md`): the share of new products with a click 
 - **Routine 1:** as written. When the 7-day report is read on Dec. 27 and 28, say in the first line whether assistant visits came back above 150 a day after Dec. 26.
 - **Test verdicts** are in `cells.json` (`"test": "passed"` or `"failed"`, the wave in `"wave"`, the numbers in `"verdict"`). Waves 7 and 8 and `moving-gear-wall-clocks` are read on Dec. 28.
 
+## The depot (the owner's order of Dec. 24, 2026)
+
+Finished work that waits for the owner: guides, product pages, category tops, in `shop/depot/`. **Nothing in it is published by any routine while `shop/depot/STATUS.json` says `hold`.** Only the owner's own words change that; `python3 shop/tools/depot.py release <slug>` refuses until then.
+
+- **Routine 3** runs `python3 shop/tools/depot.py list` before it writes and leaves every query of the depot alone: no guide with the same meaning, no row for it in `guide-queue.json`.
+- **Routine 2** does not import a product whose ASIN is in `shop/depot/products/`, and opens no cell that `shop/depot/cells.json` names.
+- After the release: at most four guides a day from the depot, in the order of `shop/depot/PLAN.md`, in place of new writing. Prices, stock and dates are filled in on the day (`render --live`), so a stored guide is not stale; one whose picks fell under seven in stock goes back to the writer.
+
+**Reading the live texts.** `shop/briefs/text-read.md` is the reader's brief, `shop/tools/text_edits.py` checks, applies and takes back exact replacements. Every applied batch has its record in `shop/data/state/text-edits-<date>.json`; `undo <record>` puts the old text back. The first full read was Dec. 24, 2026: 316 guides, 294 categories, 129 brand pages, the product pages with clicks or a finding of the script. Titles are not touched by it.
+
 ## Back to the subject (the owner's order of Dec. 17, 2026; it closes test waves 4, 5 and 6)
 
 **No new cell, product, category or guide outside calendars, planners, clocks and digital calendar screens.** PLAYBOOK 2 ("The subject") applies again to every cell; the exceptions of waves 4, 5 and 6 are over.
