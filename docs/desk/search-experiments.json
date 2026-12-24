@@ -1,12 +1,6 @@
 {
   "experiments": [
     {
-      "slug": "boxing-schedule-december-2026-fight-dates-times",
-      "changedAt": "2026-12-07",
-      "kind": "ux",
-      "what": "jump line added, Fury vs Joshua and Bivol vs Smith rows link to their sections, Dec. 4 and 5 cards moved to an \"Already fought\" line, \"Eight cards still to come\", first paragraph cut; facts: Fury vs Joshua prelims 3 p.m. ET on Netflix's TikTok and main card 6 p.m. ET / 3 p.m. PT on Netflix, ..."
-    },
-    {
       "slug": "ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium",
       "changedAt": "2026-12-08",
       "kind": "ux",
