@@ -22,8 +22,7 @@ hero:
 summary:
   - "Ontario's Lieutenant Governor welcomes guests at Queen's Park on Sunday, Jan. 3, 2027, from 12 p.m. to 2:30 p.m., and admission is free."
   - "Newfoundland and Labrador's levee is Friday, Jan. 1, 2027, from 2:30 p.m. to 4:30 p.m. at Government House in St. John's, free."
-  - "Saskatchewan's levee is reported for Friday, Jan. 1, from 1 p.m. to 4 p.m. in Regina, per SaskToday and GX94 Radio."
-  - "Alberta's levee is Friday, Jan. 1, 2027, from 1:00 to 2:30 p.m. at Government House in Edmonton, free and open to the public."
+  - "Alberta's levee is Friday, Jan. 1, from 1:00 to 2:30 p.m. at Government House in Edmonton, free; Saskatchewan's is reported for the same day, 1 p.m. to 4 p.m. in Regina, per SaskToday and GX94 Radio."
   - "Nova Scotia, New Brunswick, British Columbia, Prince Edward Island and Yukon have not announced 2027; Quebec, Manitoba, the Northwest Territories, Nunavut and the Governor General were not found."
 faq:
   - q: "Do you need an invitation to attend a levee?"
