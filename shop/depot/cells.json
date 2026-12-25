@@ -1,0 +1,374 @@
+{
+ "cells": {
+  "10-inch-digital-calendars": {
+   "cid": 239,
+   "belongs": "what the category name \"10 Inch Digital Calendars\" says",
+   "order": 2
+  },
+  "15-inch-digital-calendars-no-subscription": {
+   "cid": 259,
+   "belongs": "what the category name \"15 Inch Digital Calendars With No Subscription\" says",
+   "order": 2
+  },
+  "21-inch-digital-calendars": {
+   "cid": 241,
+   "belongs": "what the category name \"21 Inch Digital Calendars\" says",
+   "order": 2
+  },
+  "27-inch-digital-calendars": {
+   "cid": 242,
+   "belongs": "what the category name \"24 to 27 Inch Digital Calendars\" says",
+   "order": 2
+  },
+  "a5-daily-planners": {
+   "cid": 291,
+   "belongs": "what the category name \"A5 Daily Planners\" says",
+   "order": 1
+  },
+  "a5-weekly-planners": {
+   "cid": 273,
+   "belongs": "what the category name \"A5 Weekly Planners\" says",
+   "order": 1
+  },
+  "a6-planners": {
+   "new": {
+    "title": "A6 Planners",
+    "parent_id": 1,
+    "subtitle": "Planners with A6 pages, about 4.1 x 5.8 inches, dated for 2027 or undated."
+   },
+   "belongs": "a planner in A6 size, dated 2027 or undated",
+   "order": 1
+  },
+  "academic-planners": {
+   "cid": 5,
+   "belongs": "what the category name \"Academic Planners\" says",
+   "order": 1
+  },
+  "academic-planners-2027-2028": {
+   "new": {
+    "title": "2027-2028 Academic Planners",
+    "parent_id": 1,
+    "subtitle": "Planners for the 2027-2028 school year, compared by first and last month, page size and layout."
+   },
+   "belongs": "a planner for the 2027-2028 school year (mid 2027 to mid 2028)",
+   "order": 1
+  },
+  "academic-wall-calendars-2027-2028": {
+   "new": {
+    "title": "2027-2028 Academic Wall Calendars",
+    "parent_id": 20,
+    "subtitle": "Wall calendars that run from mid 2027 to mid 2028, with the size and first month as listed."
+   },
+   "belongs": "a wall calendar for the 2027-2028 school year (mid 2027 to mid 2028)",
+   "order": 1
+  },
+  "alarm-clocks": {
+   "cid": 133,
+   "belongs": "what the category name \"Alarm Clocks\" says",
+   "order": 2
+  },
+  "art-calendars": {
+   "cid": 147,
+   "belongs": "what the category name \"Art Calendars\" says",
+   "order": 1
+  },
+  "atomic-clocks-with-calendar": {
+   "new": {
+    "title": "Atomic Clocks with a Calendar",
+    "parent_id": 128,
+    "subtitle": "Radio-set clocks that also show the date, compared by digit size, power source and extra readings."
+   },
+   "belongs": "an atomic (radio-set) clock that also shows the date",
+   "order": 1
+  },
+  "beach-and-ocean-calendars": {
+   "cid": 299,
+   "belongs": "what the category name \"Beach and Ocean Calendars for 2027\" says",
+   "order": 1
+  },
+  "budget-planners": {
+   "cid": 23,
+   "belongs": "what the category name \"Budget Planners\" says",
+   "order": 1
+  },
+  "business-planners": {
+   "cid": 36,
+   "belongs": "what the category name \"Business and Work Planners\" says",
+   "order": 1
+  },
+  "calendars-by-theme": {
+   "cid": 334,
+   "belongs": "what the category name \"2027 Calendars by Theme\" says",
+   "order": 1
+  },
+  "clocks-and-digital-calendars": {
+   "cid": 128,
+   "belongs": "what the category name \"Clocks and Digital Calendars\" says",
+   "order": 2
+  },
+  "countdown-timer-clocks": {
+   "new": {
+    "title": "Countdown Timer Clocks",
+    "parent_id": 128,
+    "subtitle": "Digital clocks and timers that count down hours, minutes or days, with the display size, range and power source as listed."
+   },
+   "belongs": "a clock or display that counts down days or time",
+   "order": 2
+  },
+  "dated-planners": {
+   "cid": 61,
+   "belongs": "what the category name \"2027 Planners\" says",
+   "order": 1
+  },
+  "day-clocks": {
+   "cid": 130,
+   "belongs": "what the category name \"Day and Date Clocks\" says",
+   "order": 2
+  },
+  "desk-calendars": {
+   "cid": 21,
+   "belongs": "what the category name \"Desk Calendars\" says",
+   "order": 1
+  },
+  "desk-clocks-with-date": {
+   "new": {
+    "title": "Desk Clocks with a Date Display",
+    "parent_id": 128,
+    "subtitle": "Desk clocks that show the date beside the time, compared by size, display and power source."
+   },
+   "belongs": "a desk clock that shows the date",
+   "order": 2
+  },
+  "desk-easel-calendars": {
+   "cid": 305,
+   "belongs": "what the category name \"Desk Easel Calendars for 2027\" says",
+   "order": 1
+  },
+  "desk-pad-calendars": {
+   "cid": 304,
+   "belongs": "what the category name \"Desk Pad Calendars for 2027\" says",
+   "order": 1
+  },
+  "digital-photo-frames-with-calendar": {
+   "cid": 396,
+   "belongs": "what the category name \"Digital Photo Frames with a Calendar\" says",
+   "order": 2
+  },
+  "dry-erase-calendars": {
+   "cid": 50,
+   "belongs": "what the category name \"Dry Erase and Magnetic Calendars\" says",
+   "order": 2
+  },
+  "family-planners": {
+   "cid": 33,
+   "belongs": "what the category name \"Family and Home Planners\" says",
+   "order": 1
+  },
+  "family-wall-calendars": {
+   "cid": 231,
+   "belongs": "what the category name \"Family Wall Calendars 2027\" says",
+   "order": 1
+  },
+  "farm-and-tractor-calendars": {
+   "cid": 298,
+   "belongs": "what the category name \"Farm and Tractor Calendars for 2027\" says",
+   "order": 1
+  },
+  "gardening-calendars": {
+   "cid": 283,
+   "belongs": "what the category name \"Gardening Calendars\" says",
+   "order": 1
+  },
+  "hourly-planners": {
+   "cid": 32,
+   "belongs": "what the category name \"Hourly and Appointment Planners\" says",
+   "order": 1
+  },
+  "julian-date-calendars": {
+   "cid": 354,
+   "belongs": "what the category name \"2027 Calendars with Julian Dates\" says",
+   "order": 1
+  },
+  "kids-learning-calendar-clocks": {
+   "new": {
+    "title": "Teaching Clocks and Calendars for Kids",
+    "parent_id": 128,
+    "subtitle": "Clocks and calendars made to teach the time, days, months and weather, with the parts as listed."
+   },
+   "belongs": "a teaching calendar or clock for children (days, months, weather, telling time)",
+   "order": 1
+  },
+  "large-print-wall-calendars": {
+   "cid": 265,
+   "belongs": "what the category name \"Large Print Wall Calendars\" says",
+   "order": 1
+  },
+  "leather-cover-planners": {
+   "cid": 311,
+   "belongs": "what the category name \"Leather Cover Planners for 2027\" says",
+   "order": 1
+  },
+  "letter-size-hourly-planners": {
+   "cid": 279,
+   "belongs": "what the category name \"Letter-Size Hourly Planners, 8.5 x 11\" says",
+   "order": 1
+  },
+  "magnetic-fridge-calendars": {
+   "cid": 306,
+   "belongs": "what the category name \"Magnetic Fridge Calendars for 2027\" says",
+   "order": 1
+  },
+  "meal-planners": {
+   "cid": 34,
+   "belongs": "what the category name \"Meal Planners and Recipe Books\" says",
+   "order": 1
+  },
+  "nature-and-national-park-calendars": {
+   "cid": 146,
+   "belongs": "what the category name \"Nature and National Park Calendars\" says",
+   "order": 1
+  },
+  "perpetual-calendars": {
+   "cid": 135,
+   "belongs": "what the category name \"Perpetual Calendars\" says",
+   "order": 2
+  },
+  "pet-breed-calendars": {
+   "new": {
+    "title": "Dog and Cat Breed Calendars for 2027",
+    "parent_id": 334,
+    "subtitle": "2027 calendars about one breed, from retrievers to corgis, with page size and month count as listed."
+   },
+   "belongs": "a 2027 calendar about one dog or cat breed",
+   "order": 1
+  },
+  "planner-inserts-and-refills": {
+   "cid": 37,
+   "belongs": "what the category name \"Planner Inserts and Refills\" says",
+   "order": 1
+  },
+  "pocket-planners": {
+   "cid": 277,
+   "belongs": "what the category name \"Pocket Planners for 2027\" says",
+   "order": 1
+  },
+  "softcover-planners": {
+   "cid": 407,
+   "belongs": "what the category name \"2027 Softcover Planners\" says",
+   "order": 1
+  },
+  "space-and-astronomy-calendars": {
+   "cid": 331,
+   "belongs": "what the category name \"Space and Astronomy Calendars for 2027\" says",
+   "order": 1
+  },
+  "sunrise-alarm-clocks": {
+   "cid": 132,
+   "belongs": "what the category name \"Sunrise Alarm Clocks\" says",
+   "order": 2
+  },
+  "teacher-planners": {
+   "cid": 22,
+   "belongs": "what the category name \"Teacher Planners\" says",
+   "order": 1
+  },
+  "three-month-wall-calendars": {
+   "cid": 328,
+   "belongs": "what the category name \"Three-Month View Wall Calendars for 2027\" says",
+   "order": 1
+  },
+  "three-year-monthly-planners": {
+   "cid": 403,
+   "belongs": "what the category name \"2027-2029 Three-Year Monthly Planners\" says",
+   "order": 1
+  },
+  "train-calendars": {
+   "cid": 301,
+   "belongs": "what the category name \"Train Calendars for 2027\" says",
+   "order": 1
+  },
+  "travel-and-city-calendars": {
+   "cid": 330,
+   "belongs": "what the category name \"Travel and City Calendars for 2027\" says",
+   "order": 1
+  },
+  "two-year-monthly-planners": {
+   "cid": 275,
+   "belongs": "what the category name \"Two-Year Monthly Planners, 2027 to 2028\" says",
+   "order": 1
+  },
+  "undated-daily-planners": {
+   "cid": 280,
+   "belongs": "what the category name \"Undated Daily Planners\" says",
+   "order": 2
+  },
+  "undated-hourly-planners": {
+   "cid": 278,
+   "belongs": "what the category name \"Undated Hourly Planners\" says",
+   "order": 2
+  },
+  "undated-planners": {
+   "cid": 31,
+   "belongs": "what the category name \"Undated Planners\" says",
+   "order": 2
+  },
+  "vertical-weekly-planners": {
+   "cid": 404,
+   "belongs": "what the category name \"2027 Vertical Weekly Planners\" says",
+   "order": 1
+  },
+  "vintage-and-retro-calendars": {
+   "cid": 316,
+   "belongs": "what the category name \"Vintage and Retro Calendars for 2027\" says",
+   "order": 1
+  },
+  "visual-timers": {
+   "cid": 131,
+   "belongs": "what the category name \"Visual Timers\" says",
+   "order": 2
+  },
+  "wall-calendars": {
+   "cid": 20,
+   "belongs": "what the category name \"Wall Calendars\" says",
+   "order": 1
+  },
+  "wall-clocks": {
+   "cid": 134,
+   "belongs": "what the category name \"Wall Clocks\" says",
+   "order": 2
+  },
+  "weekly-desk-planner-pads": {
+   "cid": 307,
+   "belongs": "what the category name \"Weekly Desk Planner Pads\" says",
+   "order": 1
+  },
+  "weekly-planners": {
+   "cid": 3,
+   "belongs": "what the category name \"Weekly Planners\" says",
+   "order": 1
+  },
+  "weekly-planners-with-tabs": {
+   "new": {
+    "title": "2027 Weekly Planners with Tabs",
+    "parent_id": 1,
+    "subtitle": "2027 weekly planners whose listing states month tabs, compared by page size, paper and cover."
+   },
+   "belongs": "a 2027 weekly planner with month tabs stated",
+   "order": 1
+  },
+  "world-time-zone-clocks": {
+   "new": {
+    "title": "World Time Zone Clocks",
+    "parent_id": 128,
+    "subtitle": "Clocks that show more than one time zone, compared by the number of zones, size and power source."
+   },
+   "belongs": "a clock showing more than one time zone",
+   "order": 2
+  },
+  "yearly-dry-erase-wall-planners": {
+   "cid": 392,
+   "belongs": "what the category name \"2027 Dry Erase Yearly Wall Planners\" says",
+   "order": 2
+  }
+ }
+}
