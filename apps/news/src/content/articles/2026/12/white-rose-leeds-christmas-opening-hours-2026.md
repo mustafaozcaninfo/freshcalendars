@@ -3,6 +3,7 @@ title: "White Rose Christmas Opening Hours 2026: Christmas Eve From 8am"
 description: "White Rose in Leeds opens 8am to 5pm on Christmas Eve 2026 and 9am to 7pm on Boxing Day. Hours for Dec. 14 to Jan. 1, both Boxing Day rows and a printable."
 type: news
 publishedAt: "2026-12-07T18:37:00-05:00"
+updatedAt: "2026-12-25T07:21:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["white rose christmas opening hours 2026", "white rose leeds boxing day opening times", "white rose centre christmas eve hours", "white rose new years day"]
@@ -118,7 +119,7 @@ downloads:
 draft: false
 ---
 
-**White Rose in Leeds opens at 8am and closes at 5pm on Christmas Eve, Thursday, Dec. 24, 2026, and is closed on Christmas Day, according to the centre's Christmas opening hours page.** The page was checked on Dec. 7, 2026. It lists two Boxing Day rows, one for Saturday, Dec. 26 and one for Monday, Dec. 28.
+**White Rose in Leeds opens at 8am and closes at 5pm on Christmas Eve, Thursday, Dec. 24, 2026, and is closed on Christmas Day, according to the centre's Christmas opening hours page.** The page was checked on Dec. 25, 2026. It lists two Boxing Day rows, one for Saturday, Dec. 26 and one for Monday, Dec. 28.
 
 ## White Rose Christmas hours, Dec. 14 to Jan. 1
 
@@ -157,7 +158,7 @@ The centre's Christmas page lists "Santa's Grotto: 14th November–24th December
 
 ## How to check your White Rose shop or restaurant
 
-The centre says it has "over 120 shops". Its page says restaurants, bars and leisure venues often stay open later and that "times vary by venue", so the table gives the centre's hours, not each venue's. The page lists no anchor store, car park or cinema hours, and this story does not give any.
+The centre says it has "over 120 shops". Its opening hours page says restaurants, bars and leisure facilities "are open until late" and asks visitors to check their store or restaurant "as times may vary", so the table gives the centre's hours, not each venue's. The page lists no anchor store, car park or cinema hours, and this story does not give any.
 
 Meadowhall, another large Yorkshire centre, has its own dates in our [Meadowhall Christmas hours story](/news/meadowhall-christmas-opening-hours-2026-boxing-day/), and the [Trafford Centre hours](/news/trafford-centre-christmas-opening-hours-2026-boxing-day/) cover Greater Manchester.
 
