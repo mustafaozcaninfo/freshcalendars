@@ -69,10 +69,10 @@ function sheet(fonts: string): string {
   .nb .note{margin-top:8px;font-size:9px;color:#5a6b75;line-height:1.4}`;
   const page = `<section class="page nb"><header><div><h1>NFL Playoff Bracket 2027</h1><p class="sub">Fill in the seeds after Week 18 (Jan. 10, 2027) · Super Bowl LXI is Sun., Feb. 14, 2027</p></div></header>
   <div class="main">${side("American Football Conference", false)}
-    <div class="center"><div class="sb"><h2>Super Bowl LXI</h2><p>Sun., Feb. 14, 2027<br>SoFi Stadium, Inglewood, California</p><div class="t"><b>AFC</b><i></i><u></u></div><div class="t"><b>NFC</b><i></i><u></u></div><div class="champ">Champion<i></i></div></div>
+    <div class="center"><div class="sb"><h2>Super Bowl LXI</h2><p>Sun., Feb. 14, 2027, 6 p.m. ET<br>SoFi Stadium, Inglewood, California</p><div class="t"><b>AFC</b><i></i><u></u></div><div class="t"><b>NFC</b><i></i><u></u></div><div class="champ">Champion<i></i></div></div>
       <div class="how"><b>How it works</b><br>Seven teams per conference: seeds 1-4 are division winners, 5-7 are wild cards. Only No. 1 gets a bye. In the Divisional round the lowest remaining seed visits the highest.</div></div>
     ${side("National Football Conference", true)}</div>
-  <p class="note">Source: NFL.com, 2026-27 National Football League important dates (round dates); NBC Sports, Jan. 7, 2026, and CBS Sports, Jan. 6, 2025 (format). Kickoff times and TV not yet announced.</p>
+  <p class="note">Source: NFL.com, 2026-27 National Football League important dates (round dates); NBC Sports, Jan. 7, 2026, and CBS Sports, Jan. 6, 2025 (format); ESPN, Dec. 1, 2026 (Super Bowl kickoff). Wild Card to Championship kickoff times and TV not yet announced.</p>
   <div class="foot">Free printable from Fresh Calendars · freshcalendars.com/news/nfl-playoff-schedule-2027-wild-card-divisional-championship-super-bowl-lxi/</div></section>`;
   return doc(fonts, LETTER_LANDSCAPE, css, [page]);
 }
