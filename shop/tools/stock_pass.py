@@ -91,18 +91,20 @@ def main(apply):
     m, live = asin_map()
     known = live & set(m)
     dead = {i: 'no offer in the shop' for i in known if not m[i]['asin'] and not m[i].get('other')}
-    ids = sorted((i for i in known if m[i]['asin']), key=int); checked = 0
+    ids = sorted((i for i in known if m[i]['asin']), key=int); checked = 0; prices = {}
     for k in range(0, len(ids), 10):
         chunk = ids[k:k + 10]
         got, err = ac.items([m[i]['asin'] for i in chunk])
         if any('status' in e for e in err): continue   # the call itself failed: no verdict for these ten today
         checked += len(chunk)
+        prices.update({a: {k: d.get(k) for k in ('price', 'was', 'stock')} for a, d in (got or {}).items()})
         for i in chunk:
             d = (got or {}).get(m[i]['asin'])
             if not d: dead[i] = 'not returned'
             elif d.get('stock') not in ('IN_STOCK', 'IN_STOCK_SCARCE', 'LEADTIME', 'PREORDER', 'BACKORDER', 'AVAILABLE_DATE'): dead[i] = str(d.get('stock') or 'no offer')
             elif not d.get('price'): dead[i] = 'no price'
             elif NO_IMAGE in (d.get('image') or ''): dead[i] = 'no image on Amazon'
+    json.dump({'day': today, 'prices': prices}, open(A / 'amazon-now.json', 'w'))   # price_sync.py reads it
     if checked < 0.9 * len(ids): sys.exit(f'only {checked} of {len(ids)} products could be checked; nothing changed')
     if len(dead) > 0.08 * len(ids): sys.exit(f'{len(dead)} of {len(ids)} read as dead, more than 8%: that is an API fault, not stock; nothing changed')
     strikes = load(STRIKES, {})

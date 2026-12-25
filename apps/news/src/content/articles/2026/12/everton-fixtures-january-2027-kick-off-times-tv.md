@@ -108,7 +108,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "printable weekly calendar"
-related: [carabao-cup-semi-finals-2027-everton-man-city-liverpool-palace, liverpool-fixtures-january-2027-kick-off-times-tv, leeds-fixtures-january-2027-kick-off-times-tv]
+related: [carabao-cup-semi-finals-2027-everton-man-city-liverpool-palace, liverpool-fixtures-january-2027-kick-off-times-tv, everton-fixtures-february-2027-kick-off-times-tv]
 downloads:
   - group: "Everton Fixtures printables"
     title: "Everton Fixtures, January 2027"

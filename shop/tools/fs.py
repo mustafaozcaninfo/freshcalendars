@@ -2,13 +2,15 @@
 
 The API key is never stored in the repository. Set it once per machine, either as the
 environment variable FRESHSTORE_TOKEN or in the gitignored file .cache/shop/token.
-Rate limit: 60 requests a minute per key, shared by every caller, so run one API script at a time
-and keep about one second between calls.
+Rate limit: 60 requests a minute per key, shared by every caller. `call` waits for its turn by itself: all
+scripts on this machine share one list of request times (.cache/shop/rate.json), 57 a minute at most, so two
+scripts can run side by side and none needs a pause of its own. FS_PER_MIN lowers the share
+of one script; the file .cache/shop/rate-cap (a number) lowers it for all while something else uses the key.
 
     from fs import call, WORK
     status, body = call('GET', 'products/213')
 """
-import json, os, time, urllib.request, urllib.error
+import fcntl, json, os, time, urllib.request, urllib.error
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -27,10 +29,26 @@ def _token():
     return t
 
 
+def _turn():
+    """Wait until fewer than 57 requests were sent in the last minute, by any script on this machine."""
+    while True:
+        cap = int((WORK / 'rate-cap').read_text() if (WORK / 'rate-cap').exists() else os.environ.get('FS_PER_MIN') or 57)
+        with open(WORK / 'rate.json', 'a+') as f:
+            fcntl.flock(f, fcntl.LOCK_EX); f.seek(0)
+            try: seen = json.loads(f.read() or '[]')
+            except ValueError: seen = []
+            now = time.time(); seen = [x for x in seen if now - x < 61]
+            if len(seen) < cap:
+                f.seek(0); f.truncate(); f.write(json.dumps(seen + [now])); return
+            wait = seen[len(seen) - cap] + 61.1 - now
+        time.sleep(max(.05, wait))
+
+
 def call(method, path, body=None, retries=3):
     """Returns (status, json). Retries on 429 and network errors."""
     data = json.dumps(body).encode() if body is not None else None
     for attempt in range(retries):
+        _turn()
         req = urllib.request.Request(BASE + path, data=data, method=method, headers={
             'Authorization': 'Bearer ' + _token(), 'User-Agent': 'FreshCalendarsScript/1.0',
             'Content-Type': 'application/json', 'Accept': 'application/json'})

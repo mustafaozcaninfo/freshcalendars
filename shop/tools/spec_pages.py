@@ -4,10 +4,12 @@ Each page is an intersection of stated specs that no category covers, with a com
 them from being doorway pages: 8 or more live, priced, in-stock products; no page whose product set overlaps
 another's by more than 60%; every table value is read from the listing; prose is written per page.
 
-  python3 shop/tools/fetchall.py                 # fresh catalog first (delete .cache/shop/audit/products-*.json)
+  python3 shop/tools/catalog_fast.py             # fresh catalog first (about 17 minutes; fetchall.py is the slow way)
   python3 shop/tools/spec_pages.py build         # data for every definition -> .cache/shop/spec/<slug>.json, prints counts
   python3 shop/tools/spec_pages.py publish <slug>|all   # create or update the page (needs prose in shop/data/spec-pages.json)
   python3 shop/tools/spec_pages.py link-categories   # add the lists to the bottom text of their parent categories
+  python3 shop/tools/spec_pages.py prosecheck <slug> ...  # rewritten prose in .cache/shop/spec/<slug>.prose.json; counts and prices as {placeholders}
+  python3 shop/tools/spec_pages.py adopt <slug> ...       # into the registry, then publish; a refresh later needs no rewriting
   python3 shop/tools/spec_pages.py refresh       # rebuild tables and product blocks of every published page (prices, stock)
 """
 import datetime as dt, html, json, os, re, sys, time
@@ -30,15 +32,23 @@ def spec(p):
     o = o[0]; T = o['title']; L = T + '\n' + '\n'.join(o.get('features') or []); l = L.lower(); t = T.lower()
     s = {'id': p['id'], 'slug': p['slug'], 'title': p['title'], 'link': p.get('link_title') or p['title'], 'cats': [c['slug'] for c in p.get('categories') or []],
          'rating': p.get('author_rating'), 'price': float(o['price']) if o.get('price') else None,
-         'full': float(o['price_full']) if o.get('price_full') else None, 'stock': o.get('stock_available'), 'checked': (o.get('price_checked_at') or '')[:10], 't': t, 'l': l}
+         'full': float(o['price_full']) if o.get('price_full') else None, 'stock': o.get('stock_available'), 'checked': (o.get('price_checked_at') or '')[:10], 't': t, 'l': l, 'own': p['title'].lower()}
     def num(rx, lo, hi):
         for src in (t, l):
             m = re.search(rx, src)
             if m and lo <= int(m.group(1)) <= hi: return int(m.group(1))
     s['gsm'] = num(r'(\d{2,3})\s?(?:gsm|g/m2|g/m²|g/㎡|g/sm)', 50, 400)
-    s['pages'] = num(r'(\d{2,4})\s*(?:numbered |lined |dotted |thick |blank |ruled )?pages', 20, 1500)
+    pg = r'(\d{2,4})\s*(?:numbered |lined |dotted |thick |blank |ruled )?pages'
+    m = re.search(pg, t) or next((x for x in re.finditer(pg, l) if int(x.group(1)) >= 60 or not re.search(r'lined|dotted|blank|ruled|numbered', x.group(0))), None)
+    s['pages'] = int(m.group(1)) if m and 20 <= int(m.group(1)) <= 1500 else None   # "24 lined pages" in a planner are its notes pages, not the book
     s['pack'] = num(r'(\d{2,4})\s*(?:-\s*)?(?:pack|count|pcs|pieces|cards|ct)\b', 6, 5000) or num(r'(?:set|pack|box) of (\d{2,4})', 6, 5000)
-    s['size'] = next((k for k, rx in {'a5': r'\ba5\b', 'a6': r'\ba6\b', 'a4': r'\ba4\b', 'b5': r'\bb5\b', 'b6': r'\bb6\b', 'letter': r'8\.5\s?["”″\'’]*\s?[x×]\s?11', 'pocket': r'\bpocket[- ]size|3\.5\s?["”″]?\s?x\s?5\.5'}.items() if re.search(rx, l)), None)
+    SZ = {'a5': r'\ba5\b', 'a6': r'\ba6\b', 'a4': r'\ba4\b', 'b5': r'\bb5\b', 'b6': r'\bb6\b', 'letter': r'8\.5\s?["”″\'’]*\s?[x×]\s?11(?![.\d])', 'pocket': r'\bpocket[- ]size|3\.5\s?["”″]?\s?x\s?5\.5'}
+    # The title decides. The bullets count only when they name one size and the title states no other measure:
+    # sellers list the sizes of a whole range in the bullets, which put 4 x 6 books on the 8.5 x 11 page.
+    named = lambda x: [k for k, rx in SZ.items() if re.search(rx, x)]
+    s['size'] = (named(t) or named(p['title'].lower()) or [None])[0]
+    if not s['size'] and not re.search(r'\bpocket\b|\d\s?["”″]?\s?(?:in\b|inch\w*)?\s?[x×]\s?\d', t + ' ' + p['title'].lower()):
+        k = named(l); s['size'] = k[0] if len(k) == 1 else None
     s['ruling'] = next((k for k, rx in {'dotted': r'dotted|dot grid|dot-grid', 'graph': r'graph|quad ruled|squared', 'lined': r'\blined\b|college ruled|wide ruled|\bruled\b', 'blank': r'\bblank\b|unlined'}.items() if re.search(rx, t)), None)
     s['cover'] = next((k for k, rx in {'leather': r'leather', 'hardcover': r'hardcover|hard cover', 'softcover': r'softcover|soft cover'}.items() if re.search(rx, t)), None)
     m = re.search(r'(?<![\d/.-])(?<!\d )(\d{1,2}(?:\.\d{1,2})?)\s?(?:["”″]|\'\'|’’|in\b|inch(?:es)?)?\s?[x×]\s?(\d{1,2}(?:\.\d{1,2})?)\s?(?:["”″]|\'\'|’’|in\b|inch)', t)
@@ -48,23 +58,27 @@ def spec(p):
         s['dims'] = f'{m1.group(1)} in' if m1 else None
     s['cover_any'] = s['cover'] or next((k for k, rx in {'leather': r'leather', 'hardcover': r'hardcover|hard cover', 'softcover': r'softcover|soft cover'}.items() if re.search(rx, l)), None)
     s['spiral'] = bool(re.search(r'spiral|twin[- ]wire|wire[- ]?bound|wirebound', l))
-    s['undated'] = bool(re.search(r'undated', l))
+    s['undated'] = bool(re.search(r'undated', l)) and not re.search(r'20(26|27|28)', t)
     s['y2027'] = bool(re.search(r'2027', t)); s['academic'] = bool(re.search(r'2026\s?[-–/]\s?(20)?27|academic|jul(y|\.)? 2026', t))
+    s['sy2627'] = bool(re.search(r'2026\s?[-–/]\s?(20)?27\b|(jun|jul|aug)\w*\.?\s*2026|2026 .{0,30}(jun|jul)\w*\.? 2027', t)) and not re.search(r'2027\s?[-–/]\s?(20)?28|2028|(?<!\d)2026\s?[-–]\s?dec', t)
     s['layout'] = [k for k, rx in {'daily': r'daily|page[- ]a[- ]day|one page per day', 'weekly': r'weekly', 'monthly': r'monthly', 'hourly': r'hourly|appointment|\d+[- ]minute'}.items() if re.search(rx, t)]
     s['dates'] = 'Undated' if s['undated'] else '2026-2027' if s['academic'] else '2027' if s['y2027'] else ''
+    # 'magnetic' is about the product's own back, not a clasp or the board behind it
     s['f'] = [k for k, rx in {
         'numbered': r'numbered pages|page numbers', 'penloop': r'pen (loop|holder)',
         'pocket': r'(inner|back|expandable|inside|storage|document|gusseted|interior) pockets?|pocket (in|on|at) the (back|inside)|pockets? for (notes|receipts|loose|storage|cards|photos)',
         'tabs': r'(monthly|month|laminated|divider|index|side|colored) tabs?|tabbed', 'layflat': r'lay[s -]*flat', 'ribbon': r'ribbon',
-        'elastic': r'elastic', 'stickers': r'stickers?', 'holidays': r'holidays?', 'magnetic': r'magnet', 'giftbox': r'gift box|gift-boxed|gift ready box'}.items() if re.search(rx, l)]
+        'elastic': r'elastic', 'stickers': r'stickers?', 'holidays': r'holidays?', 'magnetic': r'(?<!non-)(?<!non )(?<!not )magnetic (?!closure|clasp|snap|white ?board|surface|dry|board)|magnets? (?:on|at|in) the back|magnet (?:back|strip)|for (?:the )?(?:fridge|refrigerator)', 'giftbox': r'gift box|gift-boxed|gift ready box'}.items() if re.search(rx, l)]
     return s
 
 
 PL = ('planners', 'daily-planners', 'weekly-planners', 'monthly-planners', 'academic-planners', 'dated-planners', 'undated-planners', 'hourly-planners', 'teacher-planners', 'business-planners', 'family-planners')
 JR = ('hardcover-bullet-journals', 'softcover-bullet-journals', 'dotted-paper-journals', 'graph-paper-journals', 'numbered-pages-journals', 'refillable-journals', 'lined-journals', 'leather-journals', 'pocket-notebooks', 'spiral-and-composition-notebooks', 'sketchbooks-and-blank-journals', 'travelers-notebooks')
 CAL = ('wall-calendars', 'desk-calendars', 'dry-erase-calendars', 'pocket-calendars', 'page-a-day-calendars')
+FOIL = r'gold(?:en)?[- ](?:\w+[- ])?foil|foil[- ](?:stamped )?gold'
 inc = lambda s, *c: any(x in s['cats'] for x in c)
-isP = lambda s: inc(s, *PL); isJ = lambda s: inc(s, *JR); isC = lambda s: inc(s, *CAL)
+isP = lambda s: inc(s, *PL) and not re.search(r'\binserts?\b|\brefills?\b', s['t'] + ' ' + s['own']);   # a bound or ring planner, not loose pages
+isJ = lambda s: inc(s, *JR); isC = lambda s: inc(s, *CAL)
 # Advent calendars of every kind: the hub category and its subcategories (not the activity books)
 isA = lambda s: any(c == 'advent-calendars' or c.endswith('-advent-calendars') for c in s['cats'])
 HOL = ('boxed-christmas-cards', 'thank-you-cards', 'greeting-card-organizers', 'christmas-scrapbook-paper-and-washi-tape', 'gift-tags-and-ribbon', 'christmas-planners-and-organizers', 'envelope-seals-and-holiday-stickers')
@@ -92,7 +106,7 @@ D = {
  'lined-journals-100gsm-paper': ('Lined Journals With 100 gsm Paper or Heavier', 'lined ruling and a stated paper weight of 100 gsm or more', lambda s: isJ(s) and s['ruling'] == 'lined' and g(s) >= 100, 'size pages gsm cover', ['lined-journals']),
  'notebooks-160gsm-paper': ('Notebooks and Journals With 160 gsm Paper', 'a stated paper weight of 160 gsm or more, in any size or ruling', lambda s: isJ(s) and g(s) >= 160, 'size ruling pages gsm', ['dotted-paper-journals', 'sketchbooks-and-blank-journals']),
  'b5-notebooks': ('B5 Notebooks and Journals', 'B5 size stated in the listing', lambda s: isJ(s) and s['size'] == 'b5', 'ruling pages gsm cover', ['spiral-and-composition-notebooks', 'lined-journals']),
- 'a6-pocket-notebooks': ('A6 and Pocket Size Notebooks', 'A6 or pocket size (3.5 x 5.5 in) stated in the listing', lambda s: isJ(s) and s['size'] in ('a6', 'pocket') and not re.search(r'cover for|inserts?\b|refills?\b', s['t']), 'size ruling pages gsm', ['pocket-notebooks']),
+ 'a6-pocket-notebooks': ('A6 and Pocket Size Notebooks', 'A6 or pocket size (3.5 x 5.5 in) stated in the listing', lambda s: isJ(s) and s['size'] in ('a6', 'pocket') and not re.search(r'\bcover\b(?! notebook| journal)|\bcase\b|inserts?\b|refills?\b', s['t'].replace('hard cover', '').replace('soft cover', '').replace('leather cover', '')), 'size ruling pages gsm', ['pocket-notebooks']),
  'lined-leather-journals': ('Lined Leather Journals', 'a leather cover named in the title and lined pages', lambda s: isJ(s) and s['cover'] == 'leather' and s['ruling'] == 'lined', 'size pages gsm', ['leather-journals', 'lined-journals']),
  'journals-in-a-gift-box': ('Journals That Come in a Gift Box', 'a gift box stated in the listing', lambda s: (isJ(s) or inc(s, 'gratitude-journals', 'five-year-journals', 'prayer-journals')) and 'giftbox' in s['f'] and re.search(r'journal|notebook|diary', s['t']), 'size pages gsm', ['journal-gift-sets']),
  '2027-planners-a5': ('2027 Planners in A5', 'dated for 2027 and A5 size', lambda s: isP(s) and y27(s) and s['size'] == 'a5', 'layout pages gsm cover', ['dated-planners']),
@@ -105,29 +119,29 @@ D = {
  '2027-planners-100gsm-paper': ('2027 Planners With 100 gsm Paper or Heavier', 'dated for 2027 with a stated paper weight of 100 gsm or more', lambda s: isP(s) and y27(s) and g(s) >= 100, 'size layout gsm cover', ['dated-planners']),
  '2027-2028-two-year-planners': ('2027-2028 Two-Year Planners', 'two calendar years, 2027 and 2028, in one book', lambda s: (isP(s) or inc(s, 'pocket-calendars')) and re.search(r'2027\s?[-–‑]\s?2028', s['t']), 'size layout cover', ['monthly-planners', 'dated-planners']),
  '2027-2031-five-year-planners': ('2027-2031 Five-Year Monthly Planners', 'five years, 2027 to 2031, in one book', lambda s: re.search(r'2027\s?[-–]\s?2031', s['t']), 'size cover', ['monthly-planners']),
- 'academic-planners-2026-2027-8-5-x-11': ('2026-2027 Academic Planners, 8.5 x 11 Inches', 'the 2026-2027 school year and 8.5 x 11 in (Letter) size', lambda s: isP(s) and s['academic'] and s['size'] == 'letter', 'layout gsm cover', ['academic-planners']),
- 'academic-planners-2026-2027-a5': ('2026-2027 Academic Planners in A5', 'the 2026-2027 school year and A5 size', lambda s: isP(s) and s['academic'] and s['size'] == 'a5', 'layout gsm cover', ['academic-planners']),
+ 'academic-planners-2026-2027-8-5-x-11': ('2026-2027 Academic Planners, 8.5 x 11 Inches', 'the 2026-2027 school year and 8.5 x 11 in (Letter) size', lambda s: isP(s) and s['sy2627'] and s['size'] == 'letter', 'layout gsm cover', ['academic-planners']),
+ 'academic-planners-2026-2027-a5': ('2026-2027 Academic Planners in A5', 'the 2026-2027 school year and A5 size', lambda s: isP(s) and s['sy2627'] and s['size'] == 'a5', 'layout gsm cover', ['academic-planners']),
  'undated-weekly-planners-a5': ('Undated Weekly Planners in A5', 'no printed dates, a weekly layout and A5 size', lambda s: isP(s) and s['undated'] and 'weekly' in s['layout'] and s['size'] == 'a5', 'pages gsm cover', ['undated-planners', 'weekly-planners']),
- 'undated-daily-planners-with-schedule': ('Undated Daily Planners With a Timed Schedule', 'no printed dates, a daily layout and hourly or timed rows', lambda s: isP(s) and s['undated'] and 'daily' in s['layout'] and 'hourly' in s['layout'], 'size pages gsm', ['undated-planners', 'daily-planners']),
+ 'undated-daily-planners-with-schedule': ('Undated Daily Planners With a Timed Schedule', 'no printed dates, a daily layout and hourly or timed rows', lambda s: isP(s) and s['undated'] and 'daily' in s['layout'] and 'hourly' in s['layout'] and not ('weekly' in s['layout'] and re.search(r'\bpads?\b|notepad', s['t'])), 'size pages gsm', ['undated-planners', 'daily-planners']),
  'undated-planners-120gsm-paper': ('Undated Planners With 120 gsm Paper', 'no printed dates and a stated paper weight of 120 gsm or more', lambda s: isP(s) and s['undated'] and g(s) >= 120, 'size layout pages gsm', ['undated-planners']),
  'undated-planners-with-stickers': ('Undated Planners That Include Stickers', 'no printed dates and stickers stated in the listing', lambda s: isP(s) and s['undated'] and 'stickers' in s['f'], 'size layout gsm', ['undated-planners']),
  'budget-planners-with-pockets': ('Budget Planners With Pockets', 'a budget planner with pockets stated in the listing', lambda s: inc(s, 'budget-planners') and re.search(r'pocket', s['l']), 'size pages gsm', ['budget-planners']),
- 'teacher-planners-2026-2027': ('2026-2027 Teacher Planners', 'a teacher or lesson planner for the 2026-2027 school year', lambda s: inc(s, 'teacher-planners') and s['academic'], 'size gsm cover', ['teacher-planners']),
+ 'teacher-planners-2026-2027': ('2026-2027 Teacher Planners', 'a teacher or lesson planner for the 2026-2027 school year', lambda s: inc(s, 'teacher-planners') and s['sy2627'], 'size gsm cover', ['teacher-planners']),
  '2027-wall-calendars-with-holidays': ('2027 Wall Calendars With Holidays Printed', 'a 2027 wall calendar whose listing states printed holidays', lambda s: inc(s, 'wall-calendars') and s['y2027'] and 'holidays' in s['f'], 'size spiral', ['wall-calendars']),
- '2027-desk-calendars-with-stand': ('2027 Desk Calendars With a Stand', 'a 2027 desk calendar with a stand or easel stated', lambda s: inc(s, 'desk-calendars') and s['y2027'] and re.search(r'\bstand\b|easel|standing|flip', s['l']), 'size spiral', ['desk-calendars']),
- 'magnetic-fridge-calendars': ('Magnetic Fridge Calendars', 'a calendar with a magnet or magnetic back stated', lambda s: isC(s) and 'magnetic' in s['f'], 'size dates', ['dry-erase-calendars', 'wall-calendars']),
+ '2027-desk-calendars-with-stand': ('2027 Desk Calendars With a Stand', 'a 2027 desk calendar with a stand or easel stated', lambda s: inc(s, 'desk-calendars') and s['y2027'] and re.search(r'\bstand\b|easel|standing|tent', s['l']) and not re.search(r'desk pad|desk blotter|desktop pad', s['t']), 'size spiral', ['desk-calendars']),
+ 'magnetic-fridge-calendars': ('Magnetic Fridge Calendars', 'a magnetic calendar whose title names a fridge or refrigerator', lambda s: isC(s) and 'magnetic' in s['f'] and re.search(r'fridge|refrigerator', s['t'] + ' ' + s['own']) and not re.search(r'non-? ?magnetic', s['l']), 'size dates', ['dry-erase-calendars', 'wall-calendars']),
  '2027-pocket-planners': ('2027 Pocket Planners and Calendars', 'dated for 2027 and pocket size', lambda s: s['y2027'] and (inc(s, 'pocket-calendars') or (isP(s) and s['size'] == 'pocket')), 'layout cover', ['pocket-calendars']),
  'magnetic-meal-planners': ('Magnetic Meal Planners and Grocery List Pads', 'a meal, menu or grocery planner with a magnetic back', lambda s: 'magnetic' in s['f'] and re.search(r'meal|menu|grocery', s['t']), 'size', ['meal-planners']),
 
  # Holiday family (Nov. 12, 2026)
  'religious-christmas-cards': ('Religious Christmas Cards in Boxed Sets', 'a boxed Christmas card set whose listing names a religious, Nativity or Bible verse design', lambda s: inc(s, 'boxed-christmas-cards') and re.search(r'religious|nativity|christian|bible|scripture|blessing|church|jesus', s['l']), 'pack dims', ['boxed-christmas-cards']),
- 'gold-foil-christmas-cards': ('Gold Foil Christmas Cards in Boxed Sets', 'a boxed Christmas card set with gold foil stated in the listing', lambda s: inc(s, 'boxed-christmas-cards') and re.search(r'gold foil|foil', s['l']), 'pack dims', ['boxed-christmas-cards']),
+ 'gold-foil-christmas-cards': ('Gold Foil Christmas Cards in Boxed Sets', 'a boxed Christmas card set whose listing states gold foil', lambda s: inc(s, 'boxed-christmas-cards') and re.search(FOIL, s['l']), 'pack dims', ['boxed-christmas-cards']),
  'christmas-cards-24-pack': ('Christmas Cards in 24 Packs', 'a boxed Christmas card set of 24 cards', lambda s: inc(s, 'boxed-christmas-cards') and s['pack'] == 24, 'dims', ['boxed-christmas-cards']),
  'thank-you-cards-bulk-packs': ('Thank You Cards in Packs of 48 or More', 'a thank you card pack of 48 cards or more', lambda s: inc(s, 'thank-you-cards') and (s['pack'] or 0) >= 48, 'pack dims', ['thank-you-cards']),
  'gold-foil-thank-you-cards': ('Thank You Cards With Gold Foil', 'a thank you card pack with gold foil stated in the listing', lambda s: inc(s, 'thank-you-cards') and re.search(r'gold foil', s['l']), 'pack dims', ['thank-you-cards']),
- 'diy-journal-advent-calendars': ('DIY Journal Advent Calendars', 'an advent calendar whose daily openings hold journal or stationery supplies', lambda s: inc(s, 'advent-calendars') and re.search(r'journal|stationery|scrapbook|sticker', s['l']), 'pack', ['advent-calendars']),
- 'advent-books-for-couples-and-families': ('Advent Activity Books for Couples and Families', 'an advent activity book written for two players, couples or a family', lambda s: inc(s, 'advent-activity-books-and-journals') and re.search(r'couple|family|two players|for two|kids vs|grandma|mom and daughter', s['l']), 'dims', ['advent-activity-books-and-journals']),
- 'christmas-envelope-seals-gold-foil': ('Gold Foil Christmas Envelope Seals', 'a pack of Christmas seals or stickers with gold foil stated', lambda s: inc(s, 'envelope-seals-and-holiday-stickers') and re.search(r'gold', s['l']) and re.search(r'foil', s['l']), 'pack dims', ['envelope-seals-and-holiday-stickers']),
+ 'diy-journal-advent-calendars': ('DIY Journal Advent Calendars', 'an advent calendar whose title names journal, scrapbook, washi or stationery supplies', lambda s: inc(s, 'advent-calendars') and s['price'] >= 4 and re.search(r'journal|stationery|scrapbook|washi', s['t']) and 'ramadan' not in s['t'], 'pack', ['advent-calendars']),
+ 'advent-books-for-couples-and-families': ('Advent Activity Books for Couples and Families', 'an advent activity book written for two players, couples or a family', lambda s: inc(s, 'advent-activity-books-and-journals') and s['price'] >= 4 and not re.search(r'\bcards\b', s['t'] + ' ' + s['own']) and re.search(r'couple|family|two players|for two|kids vs|grandma|mom and daughter', s['l']), 'dims', ['advent-activity-books-and-journals']),
+ 'christmas-envelope-seals-gold-foil': ('Gold Foil Christmas Envelope Seals', 'a pack of Christmas seals or stickers with gold foil stated', lambda s: inc(s, 'envelope-seals-and-holiday-stickers') and re.search(FOIL, s['l']), 'pack dims', ['envelope-seals-and-holiday-stickers']),
  # Deal pages: only offers whose stored price is 15% or more below the stored list price. Sorted by the size of the cut.
  'black-friday-planner-deals': ('Black Friday Planner and Calendar Deals 2026', 'a price 15% or more below the list price the retailer shows, on a planner or calendar', lambda s: (isP(s) or isC(s) or inc(s, 'budget-planners', 'meal-planners')) and off(s) >= .15, 'dates size list off', ['dated-planners', 'wall-calendars'], 'off'),
  'black-friday-journal-deals': ('Black Friday Journal and Stationery Deals 2026', 'a price 15% or more below the list price the retailer shows, on a journal, notebook, pen set or planner supply', lambda s: (isJ(s) or inc(s, *ST) or inc(s, *GJ)) and off(s) >= .15, 'size list off', ['dotted-paper-journals', 'pens'], 'off'), 'black-friday-advent-calendar-deals': ('Black Friday Advent Calendar Deals 2026', 'a price 15% or more below the list price the retailer shows, on an advent calendar', lambda s: isA(s) and off(s) >= .15, 'kind days list off', ['advent-calendars'], 'off'),
@@ -192,16 +206,16 @@ def table(d):
 
 
 def build():
-    M = members(); out = {}
+    M = members(); out = {}; on = json.loads(REG.read_text()) if REG.exists() else {}
     for k, rows in M.items():
-        if len(rows) < 8: print(f'skip {k}: {len(rows)} products'); continue
+        if len(rows) < (4 if on.get(k, {}).get('page_id') else 8): print(f'skip {k}: {len(rows)} products'); continue
         out[k] = data(k, M)
-    keys = sorted(out, key=lambda k: -len(out[k]['ids']))
+    keys = sorted(out, key=lambda k: -len(out[k]['ids'])); live = json.loads(REG.read_text()) if REG.exists() else {}   # a page that is live is refreshed, never dropped
     for i, a in enumerate(keys):  # drop the smaller page of any pair that shares most products
         for b in keys[i + 1:]:
             if a in out and b in out:
                 A, B = set(out[a]['ids']), set(out[b]['ids'])
-                if len(A & B) / len(A | B) > 0.6: print(f'drop {b}: overlaps {a} {len(A & B)}/{len(A | B)}'); out.pop(b)
+                if len(A & B) / len(A | B) > 0.6 and not live.get(b, {}).get('page_id'): print(f'drop {b}: overlaps {a} {len(A & B)}/{len(A | B)}'); out.pop(b)
     for k, d in out.items(): (OUT / f'{k}.json').write_text(json.dumps(d, indent=1))
     print(len(out), 'pages:', ', '.join(f"{k} ({out[k]['stats']['count']})" for k in out))
     return out
@@ -224,8 +238,8 @@ def publish(slug):
     reg = json.loads(REG.read_text()) if REG.exists() else {}
     d = json.loads((OUT / f'{slug}.json').read_text()); r = reg.get(slug) or sys.exit(f'{slug}: no prose in {REG}')
     prose = r['prose']
-    if d.get('deal'):  # deal pages change daily: their prose carries {placeholders} filled from today's stats
-        v = dict(d['stats'], checked=d['checked'], lowest=d['lowest']); v['price_low'] = usd(v['price_low'])
+    if d.get('deal') or r.get('dynamic'):  # their prose carries {placeholders} filled from today's stats
+        v = dict(d['stats'], checked=d['checked'], lowest=d['lowest'], highest=d['highest']); v.update({k: usd(v[k]) for k in ('price_low', 'price_high', 'median_price')})
         prose = json.loads(json.dumps(prose), object_hook=lambda o: {k: (x.format_map(v) if isinstance(x, str) else x) for k, x in o.items()})
     elif r.get('count') and r['count'] != d['stats']['count']: print(f"STALE PROSE {slug}: written for {r['count']} products, now {d['stats']['count']}; rewrite its prose")
     main, tail = sections(d, prose, reg)
@@ -251,6 +265,36 @@ def publish(slug):
     if s != 200: sys.exit(f'{slug}: sections {s} {str(res)[:400]}')
     r['count'] = r.get('count') if (not d.get('deal') and r.get('count')) else d['stats']['count']; r['live_count'] = d['stats']['count']; r['updated'] = dt.date.today().isoformat(); reg[slug] = r
     REG.write_text(json.dumps(reg, indent=1) + '\n'); print('published', slug, r['page_id'], d['stats']['count']); time.sleep(1.1)
+
+
+def filled(slug, prose):
+    d = json.loads((OUT / f'{slug}.json').read_text()); v = dict(d['stats'], checked=d['checked'], lowest=d['lowest'], highest=d['highest']); v.update({k: usd(v[k]) for k in ('price_low', 'price_high', 'median_price')})
+    return json.loads(json.dumps(prose), object_hook=lambda o: {k: (x.format_map(v) if isinstance(x, str) else x) for k, x in o.items()}), d
+
+
+def prosecheck(slugs):
+    """Prose waiting in .cache/shop/spec/<slug>.prose.json: placeholders fill, lengths, no typed price or count."""
+    import article_check as ac
+    bad = 0
+    for s in slugs:
+        e = []
+        try: raw = json.loads((OUT / f'{s}.prose.json').read_text()); p, d = filled(s, raw)
+        except Exception as x: print('FAIL', s, type(x).__name__, x); bad += 1; continue
+        if set(p) != {'subtitle', 'meta_title', 'meta_description', 'intro', 'qa', 'cards_title', 'printable'}: e.append(f'keys {sorted(p)}')
+        if not 30 <= len(p['meta_title']) <= 65: e.append(f"meta_title {len(p['meta_title'])} (30-65)")
+        if not 100 <= len(p['meta_description']) <= 160: e.append(f"meta_description {len(p['meta_description'])} (100-160, filled)")
+        if not 40 <= len(ac.text_of(p['intro']).split()) <= 120: e.append('intro 40 to 120 words')
+        if not 3 <= len(p['qa']) <= 5: e.append('3 to 5 questions')
+        t = ' '.join([raw['subtitle'], raw['meta_title'], raw['meta_description'], raw['intro'], raw['printable']] + [q['q'] + ' ' + q['a'] for q in raw['qa']])
+        if '$' in t: e.append('a typed price: use {price_low}, {price_high}, {median_price}')
+        n = str(d['stats']['count'])
+        if re.search(rf'(?<![\w.])(?:{n})(?![\w.])', re.sub(r'\{\w+\}|[\d.]+ (?:x|by) [\d./]+', '', t)): e.append(f'the count {n} is typed: use {{count}}')
+        for nm, rx in (('banned', ac.BANNED), ('testing claim', ac.FAKE_TEST), ('urgency', ac.URGENCY)):
+            m = re.search(r'\b(?:' + rx + r')\b', ac.text_of(t), re.I)
+            if m: e.append(f'{nm}: {m.group(0)}')
+        if '\u2014' in t or '!' in ac.text_of(t): e.append('em dash or exclamation mark')
+        print('FAIL' if e else 'PASS', s, e or ''); bad += bool(e)
+    return bad
 
 
 GROUPS = (('Holiday cards and advent calendars', lambda k: any(w in k for w in ('christmas', 'thank-you', 'advent'))), ('2027 planners', lambda k: k.startswith('2027-') and 'calendar' not in k), ('School year planners', lambda k: 'academic' in k or 'teacher' in k),
@@ -309,6 +353,12 @@ def link_categories():
 if __name__ == '__main__':
     a = sys.argv[1:] or sys.exit(__doc__)
     if a[0] == 'build': build()
+    elif a[0] == 'prosecheck': sys.exit(1 if prosecheck(a[1:]) else 0)
+    elif a[0] == 'adopt':        # checked prose into the registry; its numbers are filled in at every publish from now on
+        if prosecheck(a[1:]): sys.exit(1)
+        reg = json.loads(REG.read_text())
+        for k in a[1:]: reg[k].update(prose=json.loads((OUT / f'{k}.prose.json').read_text()), dynamic=True, count=None)
+        REG.write_text(json.dumps(reg, indent=1) + '\n'); print('adopted', len(a) - 1)
     elif a[0] == 'link-categories': link_categories()
     elif a[0] in ('publish', 'refresh'):
         if a[0] == 'refresh': build()
