@@ -1,9 +1,9 @@
 ---
-title: "Are Liquor Stores Open on Christmas 2026? Closed in 11 States"
-description: "Liquor stores close on Christmas Day, Dec. 25, 2026, in 11 states and on New Year's Day in 3. Each state's rule, Christmas Eve hours and a printable list."
+title: "Are Liquor Stores Open on Christmas 2026? Closed in 13 States"
+description: "Liquor stores are closed on Christmas Day, Dec. 25, 2026, in 13 states and on New Year's Day in 4. Each state's rule, Dec. 31 hours and a printable list."
 type: explainer
 publishedAt: "2026-11-15T06:00:00-05:00"
-updatedAt: "2026-11-15T06:00:00-05:00"
+updatedAt: "2026-12-25T13:45:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["are liquor stores open on christmas 2026", "can you buy alcohol on christmas day", "liquor stores open new years day 2027", "pa liquor store christmas eve hours 2026"]
@@ -18,35 +18,35 @@ assets:
     group: christmas-2026
     title: "Liquor Stores on Christmas Day 2026: States Closed"
     subtitle: "Where package or state liquor stores close on Friday, Dec. 25, by statute or state notice"
-    note: "Source: state statutes and liquor authorities named in the story (Pennsylvania Liquor Control Board, Texas Alcoholic Beverage Commission, Connecticut Department of Consumer Protection and the Minnesota, New Hampshire, Massachusetts, Rhode Island, Idaho, North Carolina, Delaware, Mississippi and Michigan pages), read Nov. 14, 2026. Prep steps are our suggestions."
-    description: "One-page sheet of the 11 states whose liquor stores close on Christmas Day 2026, with each rule, New Year's Day closures and the states not confirmed."
-    alt: "Printable sheet of states where liquor stores are closed on Christmas Day 2026, with the rule for each state and a countdown to Dec. 25"
+    note: "Source: state statutes and liquor authority pages linked in the story; closures rechecked Dec. 25, 2026, except Mississippi (read Nov. 14). Prep steps are our suggestions."
+    description: "One-page sheet of the 13 states whose liquor stores close on Christmas Day 2026, with each rule, New Year's Day closures and the states not confirmed."
+    alt: "Printable sheet of states where liquor stores are closed on Christmas Day 2026, with the rule for each state on Friday, Dec. 25"
     data:
       holiday: { date: "2026-12-25", name: "Christmas Day", src: 10, quote: "Friday, December 25" }
       status:
-        - { name: "Pennsylvania", status: closed, detail: "State wine and spirits stores; also Jan. 1; close by 6 p.m. Dec. 24", src: 1, quote: "Christmas Day – Friday, December 25, 2026 All stores will be closed." }
-        - { name: "Texas", status: closed, detail: "Package stores; also Jan. 1, Sundays and Thanksgiving", src: 2, quote: "Closed on Sunday, Thanksgiving Day, Christmas Day and New Year's Day." }
-        - { name: "Connecticut", status: closed, detail: "Package stores; also Jan. 1, per the state's Dec. 2025 alert", src: 14, quote: "Package stores must remain closed on Christmas Day and New Year's Day." }
-        - { name: "Minnesota", status: closed, detail: "Off-sale; no sales after 8 p.m. Dec. 24", src: 3, quote: "(4) on Christmas Day, December 25; or (5) after 8:00 p.m. on Christmas Eve, December 24." }
+        - { name: "Pennsylvania", status: closed, detail: "State stores; also Jan. 1", src: 1, quote: "Christmas Day – Friday, December 25, 2026 All stores will be closed." }
+        - { name: "Texas", status: closed, detail: "Package stores; also Jan. 1", src: 2, quote: "Closed on Sunday, Thanksgiving Day, Christmas Day and New Year's Day." }
+        - { name: "Connecticut", status: closed, detail: "Also Jan. 1 (Dec. 2025 alert)", src: 14, quote: "Package stores must remain closed on Christmas Day and New Year's Day." }
+        - { name: "Minnesota", status: closed, detail: "Off-sale", src: 3, quote: "(4) on Christmas Day, December 25; or (5) after 8:00 p.m. on Christmas Eve, December 24." }
         - { name: "New Hampshire", status: closed, detail: "State liquor stores", src: 4, quote: "no state liquor store may be opened for business at any time on Easter or Thanksgiving day, whenever appointed, and Christmas day." }
-        - { name: "Massachusetts", status: closed, detail: "Package stores; Thanksgiving too", src: 5, quote: "no licensee under section 15 shall sell or deliver any alcoholic beverages on the last Monday in May before 12:00 noon, Thanksgiving day or Christmas day." }
-        - { name: "Rhode Island", status: closed, detail: "Licenses under Title 3; Sundays have exceptions", src: 6, quote: "nor on Christmas day" }
-        - { name: "Idaho", status: closed, detail: "State liquor stores; Thanksgiving too", src: 7, quote: "On any Thanksgiving, Christmas or Memorial Day." }
-        - { name: "North Carolina", status: closed, detail: "ABC stores; every Sunday too", src: 8, quote: "No ABC store shall be open, and no ABC store employee shall sell alcoholic beverages, on any Sunday, Thanksgiving Day, or Christmas Day." }
-        - { name: "Delaware", status: closed, detail: "Off-premises licensees; Easter too", src: 9, quote: "No holder of a license for the sale of alcoholic liquors for off-premises consumption shall sell or deliver the same on Thanksgiving, Easter or Christmas" }
-        - { name: "Mississippi", status: closed, detail: "Package stores; no Sunday sales", src: 11, quote: "Package stores are not allowed Sunday sales and may not open on Christmas Day." }
-        - { name: "Michigan", status: limited, detail: "No retail sales until noon on Dec. 25", src: 12, quote: "between the hours of 11:59 p.m. on December 24 and 12 noon on December 25" }
+        - { name: "Massachusetts", status: closed, detail: "Package stores", src: 5, quote: "no licensee under section 15 shall sell or deliver any alcoholic beverages on the last Monday in May before 12:00 noon, Thanksgiving day or Christmas day." }
+        - { name: "Rhode Island", status: closed, detail: "Title 3 licenses", src: 6, quote: "nor on Christmas day" }
+        - { name: "Idaho", status: closed, detail: "State liquor stores", src: 7, quote: "On any Thanksgiving, Christmas or Memorial Day." }
+        - { name: "North Carolina", status: closed, detail: "ABC stores", src: 8, quote: "No ABC store shall be open, and no ABC store employee shall sell alcoholic beverages, on any Sunday, Thanksgiving Day, or Christmas Day." }
+        - { name: "Delaware", status: closed, detail: "Off-premises sellers", src: 9, quote: "No holder of a license for the sale of alcoholic liquors for off-premises consumption shall sell or deliver the same on Thanksgiving, Easter or Christmas" }
+        - { name: "Mississippi", status: closed, detail: "Package stores", src: 11, quote: "Package stores are not allowed Sunday sales and may not open on Christmas Day." }
+        - { name: "Utah", status: closed, detail: "State liquor stores", src: 16, quote: "All state liquor stores will close early on December 24 and will be closed Friday, December 25, 2026 for Christmas Day." }
+        - { name: "Alabama", status: closed, detail: "State ABC stores; also Jan. 1", src: 15, quote: "All stores will be closed on Friday, December 25, 2026." }
+        - { name: "Michigan", status: limited, detail: "No sales until noon Dec. 25", src: 12, quote: "between the hours of 11:59 p.m. on December 24 and 12 noon on December 25" }
       tasks:
-        - { daysBefore: 14, task: "Check your state's rule in the table; plan purchases" }
-        - { daysBefore: 7, task: "Buy wine and spirits if your state's stores close" }
-        - { daysBefore: 1, task: "Last shopping day: Pennsylvania closes by 6 p.m., Minnesota off-sale by 8 p.m." }
-        - { daysBefore: 0, task: "Stores closed in the 11 states; call a store elsewhere" }
-      fill: ["Notes"]
+        - { daysBefore: 1, task: "Pennsylvania stores closed by 6 p.m., Minnesota off-sale ended at 8 p.m." }
+        - { daysBefore: 0, task: "Stores closed in the 13 states; call a store elsewhere" }
       unconfirmed:
         - { label: "New York", why: "No statewide Christmas or New Year's closure found in the section we read; stores set hours" }
         - { label: "Virginia", why: "The state ABC site blocked automated access on Nov. 14, 2026" }
-        - { label: "Utah, Ohio, Alabama, Oklahoma, Iowa, Indiana", why: "Not checked for 2026" }
-        - { label: "New Jersey, Maine, Vermont, Montana, West Virginia, Washington", why: "Not checked for 2026" }
+        - { label: "Utah on New Year's Day", why: "Not yet posted on Dec. 25, 2026" }
+        - { label: "Ohio, Oklahoma, Iowa, Indiana, New Jersey", why: "Not checked for 2026" }
+        - { label: "Maine, Vermont, Montana, West Virginia, Washington", why: "Not checked for 2026" }
 hero:
   src: ../../../../assets/news/liquor-stores-open-christmas-new-years-2026-by-state/liquor-stores-open-christmas-new-years-2026-by-state.webp
   alt: "Shelves of rum bottles with price tags in a liquor store, a file photo for liquor stores open on Christmas 2026"
@@ -59,19 +59,19 @@ hero:
     author: "User:O'Dea"
     authorUrl: "https://commons.wikimedia.org/wiki/User:O%27Dea"
 summary:
-  - "Liquor stores are closed on Christmas Day, Friday, Dec. 25, 2026, in 11 states: Pennsylvania, Texas, Connecticut, Minnesota, New Hampshire, Massachusetts, Rhode Island, Idaho, North Carolina, Delaware and Mississippi."
-  - "On New Year's Day, Friday, Jan. 1, 2027, stores are closed in Pennsylvania and Texas, and in Connecticut per the state's December 2025 alert."
-  - "Pennsylvania stores close by 6 p.m. on Christmas Eve, Thursday, Dec. 24, and by 8 p.m. on New Year's Eve; Minnesota off-sale ends at 8 p.m. on Dec. 24."
-  - "Michigan bars retail sales from 11:59 p.m. on Dec. 24 to noon on Dec. 25. Virginia and 12 other states could not be confirmed."
+  - "Liquor stores are closed on Christmas Day, Friday, Dec. 25, 2026, in 13 states: Pennsylvania, Texas, Connecticut, Minnesota, New Hampshire, Massachusetts, Rhode Island, Idaho, North Carolina, Delaware, Mississippi, Utah and Alabama."
+  - "On New Year's Day, Friday, Jan. 1, 2027, stores are closed in Pennsylvania, Texas and Alabama (state-run stores), and in Connecticut per the state's December 2025 alert."
+  - "On New Year's Eve, Thursday, Dec. 31, Pennsylvania stores close by 8 p.m."
+  - "Michigan barred retail sales from 11:59 p.m. on Dec. 24 to noon on Dec. 25. Virginia, New York and 10 other states are not confirmed."
 faq:
   - q: "Can you buy alcohol on Christmas Day 2026 if your state closes liquor stores?"
-    a: "The closures in the table cover package stores, state stores and off-premises licensees as each source words it. We read no source for grocery beer and wine hours in those states, so check the store."
+    a: "In Connecticut, grocery stores cannot sell beer on Christmas Day or New Year's Day, the Department of Consumer Protection (DCP) said in December 2025; we found no December 2026 notice. For the other listed states we read no source on grocery beer and wine hours, so check the store."
   - q: "What time do Pennsylvania liquor stores close on Christmas Eve 2026?"
-    a: "The Pennsylvania Liquor Control Board says all stores open at their normally scheduled start time on Thursday, Dec. 24, 2026 and close by 6 p.m. On Thursday, Dec. 31 they close by 8 p.m."
+    a: "The Pennsylvania Liquor Control Board scheduled all stores to open at their normal start time on Thursday, Dec. 24, 2026 and close by 6 p.m. On Thursday, Dec. 31 they close by 8 p.m."
   - q: "Are liquor stores open on New Year's Day 2027?"
-    a: "In Pennsylvania and Texas they are closed on Friday, Jan. 1, 2027, and Connecticut's Department of Consumer Protection (DCP) said in December 2025 that package stores must stay closed on New Year's Day. The other sources we read name no New Year's Day closure."
+    a: "Not in Pennsylvania, Texas or Alabama's state-run stores, which are closed on Friday, Jan. 1, 2027. Connecticut's DCP said in December 2025 that package stores must stay closed that day. Utah had not posted a New Year's Day notice on Dec. 25."
   - q: "Are Michigan liquor stores open on Christmas Day?"
-    a: "Michigan Compiled Laws (MCL) 436.2113 bars retail sales from 11:59 p.m. on Dec. 24 to 12 noon on Dec. 25, so sales cannot start before noon on Christmas Day."
+    a: "Michigan Compiled Laws (MCL) 436.2113 bars retail sales from 11:59 p.m. on Dec. 24 to 12 noon on Dec. 25, so sales could not start before noon on Christmas Day."
   - q: "Does the table cover bars and restaurants?"
     a: "No. It covers stores that sell alcohol to take away, as each state's source words it."
 sources:
@@ -118,6 +118,12 @@ sources:
     url: "https://portal.ct.gov/dcp/news-releases-from-the-department-of-consumer-protection/2025-news-releases/consumer-alert-last-christmas-we-gave-you-advice"
     publisher: "Connecticut Department of Consumer Protection"
     date: "2025-12-23"
+  - title: "Holiday Hours of Operation 2026"
+    url: "https://alabcboard.gov/stores/holiday-hours"
+    publisher: "Alabama Alcoholic Beverage Control Board"
+  - title: "Department of Alcoholic Beverage Services home page"
+    url: "https://abs.utah.gov/"
+    publisher: "Utah Department of Alcoholic Beverage Services"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -127,16 +133,18 @@ related: [liquor-stores-open-thanksgiving-2026-by-state, christmas-eve-christmas
 downloads:
   - group: "Liquor Stores on Christmas Day 2026 printables"
     title: "Liquor Stores on Christmas Day 2026: States Closed"
-    description: "One-page sheet of the 11 states whose liquor stores close on Christmas Day 2026, with each rule, New Year's Day closures and the states not confirmed."
+    description: "One-page sheet of the 13 states whose liquor stores close on Christmas Day 2026, with each rule, New Year's Day closures and the states not confirmed."
     preview: ../../../../assets/news/christmas-2026/liquor-stores-christmas-new-years-2026-state-sheet.png
-    alt: "Printable sheet of states where liquor stores are closed on Christmas Day 2026, with the rule for each state and a countdown to Dec. 25"
+    alt: "Printable sheet of states where liquor stores are closed on Christmas Day 2026, with the rule for each state on Friday, Dec. 25"
     pdf: "/news/downloads/christmas-2026/liquor-stores-christmas-new-years-2026-state-sheet.pdf"
     png: "/news/downloads/christmas-2026/liquor-stores-christmas-new-years-2026-state-sheet.png"
     pages: 1
 draft: false
 ---
 
-**Liquor stores are closed on Christmas Day, Friday, Dec. 25, 2026, in 11 states: Pennsylvania, Texas, Connecticut, Minnesota, New Hampshire, Massachusetts, Rhode Island, Idaho, North Carolina, Delaware and Mississippi, according to each state's statute or liquor authority.** Three of them also close on New Year's Day, Friday, Jan. 1, 2027: Pennsylvania, Texas and Connecticut. The Pennsylvania Liquor Control Board (PLCB) lists all stores closed on both days, and the Texas Alcoholic Beverage Commission (TABC) lists Christmas Day and New Year's Day among its package-store closures. The dates come from the U.S. Office of Personnel Management (OPM), which lists Christmas Day on Friday, Dec. 25, and New Year's Day on Friday, Jan. 1, 2027 ([When is Christmas?](/when-is/christmas/)). The table covers stores only; for chains see [Christmas Eve and Christmas Day 2026 store hours](/news/christmas-eve-christmas-day-2026-store-hours/).
+**Liquor stores are closed on Christmas Day, Friday, Dec. 25, 2026, in 13 states: Pennsylvania, Texas, Connecticut, Minnesota, New Hampshire, Massachusetts, Rhode Island, Idaho, North Carolina, Delaware, Mississippi, Utah and Alabama, according to each state's statute or liquor authority.** They include the Pennsylvania Liquor Control Board (PLCB) and the Texas Alcoholic Beverage Commission (TABC). Alabama's closure covers the state board's own stores. The dates come from the U.S. Office of Personnel Management (OPM), which lists Christmas Day on Friday, Dec. 25, and New Year's Day on Friday, Jan. 1, 2027 ([When is Christmas?](/when-is/christmas/)). The table covers stores only; for chains see [Christmas Eve and Christmas Day 2026 store hours](/news/christmas-eve-christmas-day-2026-store-hours/).
+
+Next up: on New Year's Eve, Thursday, Dec. 31, Pennsylvania stores close by 8 p.m. On New Year's Day, Friday, Jan. 1, 2027, stores are closed in Pennsylvania, Texas, Connecticut (per a December 2025 state alert) and Alabama (state-run stores). Alabama's board also said all its stores will be open on Saturday, Dec. 26.
 
 ## Which states close liquor stores on Christmas Day 2026?
 
@@ -155,29 +163,33 @@ Each state name links to the official page the row's fact comes from. A state ma
 | [North Carolina](https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_18B/GS_18B-802.html) | Closed | General Statutes (G.S.) 18B-802: no Alcoholic Beverage Control (ABC) store may be open | Not named |
 | [Delaware](https://delcode.delaware.gov/title4/c007/index.html) | Closed | Title 4, chapter 7: no off-premises licensee may sell or deliver | Not named |
 | [Mississippi](https://www.dor.ms.gov/abc/abc-enforcement/hours-sale-alcoholic-beverages) | Closed | Department of Revenue: package stores may not open on Christmas Day | No statewide rule |
+| [Utah](https://abs.utah.gov/) | Closed | Department of Alcoholic Beverage Services: all state liquor stores | Not yet posted |
+| [Alabama](https://alabcboard.gov/stores/holiday-hours) | Closed | Alabama Alcoholic Beverage Control (ABC) Board: its own ABC stores only | Closed |
 
-"Not named" means the source we read has no New Year's Day wording; stores there may still keep shorter hours. Texas also closes package stores on Sundays, and its answers page adds that a Christmas Day or New Year's Day that falls on a Sunday moves the closure to Monday, which does not apply in 2026 because both days are Fridays. North Carolina's rule names every Sunday as well as Christmas Day.
+"Not named" means the source we read has no New Year's Day wording; stores there may still keep shorter hours. Texas also closes package stores on Sundays, and its answers page adds that a Christmas Day or New Year's Day that falls on a Sunday moves the closure to Monday, which does not apply this season because both days are Fridays. North Carolina's rule names every Sunday as well as Christmas Day.
 
-## What are liquor store hours on Christmas Eve and New Year's Eve?
+## What are liquor store hours on New Year's Eve 2026, and what were Christmas Eve's?
 
-Christmas Eve is Thursday, Dec. 24, 2026, and New Year's Eve is Thursday, Dec. 31. These are the rules we found.
+New Year's Eve is Thursday, Dec. 31, 2026. Christmas Eve was Thursday, Dec. 24. These are the rules we found.
 
 | State | Christmas Eve, Dec. 24 | New Year's Eve, Dec. 31 |
 |---|---|---|
-| [Pennsylvania](https://www.pa.gov/agencies/lcb/shop-wine-spirits/holiday-hours.html) | Stores open at their normally scheduled start time and close by 6 p.m. | Stores open at their normally scheduled start time and close by 8 p.m. |
-| [Minnesota](https://www.revisor.mn.gov/statutes/cite/340A.504) | No off-sale after 8 p.m. | Monday-to-Saturday off-sale hours of 8 a.m. to 10 p.m. apply |
-| [Michigan](https://legislature.mi.gov/Laws/MCL?objectName=mcl-436-2113) | No retail sale from 11:59 p.m. | No holiday rule in the section we read |
+| [Pennsylvania](https://www.pa.gov/agencies/lcb/shop-wine-spirits/holiday-hours.html) | Stores were scheduled to open at their normal start time and close by 6 p.m. | Stores open at their normally scheduled start time and close by 8 p.m. |
+| [Minnesota](https://www.revisor.mn.gov/statutes/cite/340A.504) | Off-sale ended at 8 p.m. | Monday-to-Saturday off-sale hours of 8 a.m. to 10 p.m. apply |
+| [Michigan](https://legislature.mi.gov/Laws/MCL?objectName=mcl-436-2113) | Retail sales barred from 11:59 p.m. | No holiday rule in the section we read |
+| [Utah](https://abs.utah.gov/) | State stores were set to close early; no time given | Not confirmed |
+| [Alabama](https://alabcboard.gov/stores/holiday-hours) | Retail stores were scheduled for 8 a.m. to 4 p.m. | No hours given |
 
-The Pennsylvania page points to the store locator on the Fine Wine & Good Spirits website for each store's own hours. Michigan Compiled Laws (MCL) 436.2113 bars retail sales between 11:59 p.m. on Dec. 24 and 12 noon on Dec. 25, so a Michigan store can sell on Christmas Eve until 11:59 p.m. and on Christmas Day from noon. The Texas, Connecticut and other sources state no Christmas Eve or New Year's Eve rule.
+The Pennsylvania page points to the store locator on the Fine Wine & Good Spirits website for each store's own hours. Michigan Compiled Laws (MCL) 436.2113 bars retail sales between 11:59 p.m. on Dec. 24 and 12 noon on Dec. 25, so a Michigan store could sell on Christmas Eve until 11:59 p.m. and can sell again from noon on Christmas Day. The Texas and Connecticut sources state no Christmas Eve or New Year's Eve rule.
 
 ## Which states close liquor stores on New Year's Day 2027?
 
-Three: Pennsylvania, Texas and Connecticut. Pennsylvania's board lists Friday, Jan. 1, 2027, as a day "All stores will be closed." The Texas Alcoholic Beverage Commission names New Year's Day in the same sentence as Christmas Day. Connecticut's Department of Consumer Protection said in its Dec. 23, 2025 alert that package stores must remain closed on Christmas Day and New Year's Day; we cite that notice, not a statute. In Mississippi the state page sets no statewide New Year's rule, though its city list notes a local rule in Cleveland. Pin the date on the [December 2026 printable calendar](/december-calendars.html).
+Four: Pennsylvania, Texas, Connecticut and Alabama. Pennsylvania's board lists Friday, Jan. 1, 2027, as a day "All stores will be closed." The Texas Alcoholic Beverage Commission names New Year's Day in the same sentence as Christmas Day. Connecticut's Department of Consumer Protection said in its Dec. 23, 2025 alert that package stores must remain closed on Christmas Day and New Year's Day; we cite that notice, not a statute. Alabama's board says all its stores will be closed on Friday, Jan. 1, 2027. Utah's department had posted no New Year's Day notice on Dec. 25. In Mississippi the state page sets no statewide New Year's rule, though its city list notes a local rule in Cleveland. Pin the date on the [December 2026 printable calendar](/december-calendars.html).
 
 ## Which states could not be confirmed for Christmas?
 
-These stay out of the table. Virginia's alcohol authority site blocked automated access on Nov. 14, 2026, so no Virginia hours are given. New York's Alcoholic Beverage Control Law section 105 has no Christmas or New Year's rule in the section we read, so stores set their own hours. We did not check Utah, Ohio, Alabama, Oklahoma, Iowa, Indiana, New Jersey, Maine, Vermont, Montana, West Virginia or Washington for 2026. Check your state liquor authority or the store before you go.
+These stay out of the table. Virginia's alcohol authority site blocked automated access on Nov. 14, 2026, so no Virginia hours are given. New York's Alcoholic Beverage Control Law section 105 has no Christmas or New Year's rule in the section we read, so stores set their own hours. We did not check Ohio, Oklahoma, Iowa, Indiana, New Jersey, Maine, Vermont, Montana, West Virginia or Washington for 2026. Check your state liquor authority or the store before you go.
 
 ## Print the Christmas liquor store sheet
 
-The free one-page printable lists the 11 closed states with the rule for each, a countdown to Dec. 25 and the states not confirmed. The same question for Thanksgiving, with Pennsylvania's other dates, is in [liquor stores open on Thanksgiving 2026](/news/liquor-stores-open-thanksgiving-2026-by-state/), and the holiday-week calendar for chains and groceries is in [what is open on New Year's Eve and New Year's Day 2027](/news/whats-open-new-years-eve-new-years-day-2027/).
+The free one-page printable lists the 13 closed states with the rule for each, New Year's Day closures and the states not confirmed. The same question for Thanksgiving, with Pennsylvania's other dates, is in [liquor stores open on Thanksgiving 2026](/news/liquor-stores-open-thanksgiving-2026-by-state/), and the holiday-week calendar for chains and groceries is in [what is open on New Year's Eve and New Year's Day 2027](/news/whats-open-new-years-eve-new-years-day-2027/).
