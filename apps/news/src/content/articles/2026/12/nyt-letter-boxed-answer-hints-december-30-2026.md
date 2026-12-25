@@ -52,7 +52,7 @@ draft: false
 
 ## How many accepted words use each letter?
 
-Count the letters before you spend a guess. The figures below are words that contain the letter at least once.
+Count first. The figures below are words that contain the letter at least once.
 
 | Side | Letter counts | Words touching the side |
 |---|---|---|
@@ -61,7 +61,7 @@ Count the letters before you spend a guess. The figures below are words that con
 | 3 | W 191, N 647, U 324 | 891 |
 | 4 | A 618, L 314, H 232 | 912 |
 
-W sits at the bottom, followed by H and B. N and A are everywhere and will probably get used without any effort, so build around a W word first and let the common letters take care of themselves. W is also a weak place to stop, ending just 24 words, the same as U. U is stranger still at the front, opening only 10.
+W sits at the bottom, followed by H and B. N and A are everywhere and will probably get used without any effort, so build around a W word first and let the common letters take care of themselves. W is also a weak place to stop, ending just 24 words, the same as U. U is stranger still at the front. Only 10 words open with it.
 
 ## Which jumps between sides are blocked?
 
@@ -72,13 +72,13 @@ Five never happen anywhere on the list: B to G, W to G, N to L, L to R and H to 
 - R to W, only in Barwing
 - U to O, only in Gluon
 
-The other three are N to R (Inro), H to G (Throughgang) and H to B (Highborn). Against that, I to N appears 390 times and N to G 347 times, which explains why 300 words finish on G.
+The other three are N to R (Inro), H to G (Throughgang) and H to B (Highborn). Against that, I to N appears 390 times and N to G 347 times, and those two common jumps together are the reason that 300 of the 1,097 words, more than a quarter of the list, finish on G.
 
 ## How generous is Wednesday's list?
 
 It holds 1,097 words, three more than Tuesday's 1,094, but the number of clean pairs rises from 23 to 33. Those pairs start from 29 separate openers, so many different first words lead somewhere. T is the handover 21 times, G six times, O four times, and I and N once each.
 
-Short entries dominate: 233 words have 4 letters and 186 have 5. At the far end, seven run to 12 letters and two to 13, Ingurgitating and Ingurgitation. No single word uses more than 10 of the 12 letters, so one-word finishes are out.
+Short entries dominate: 233 words have 4 letters and 186 have 5. At the far end, seven run to 12 letters and two to 13, Ingurgitating and Ingurgitation. No single word uses more than 10 of the 12 letters. One-word finishes are out.
 
 ## Four hints, light to strong
 
