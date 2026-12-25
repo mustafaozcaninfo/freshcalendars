@@ -1139,3 +1139,10 @@ Read: 22 digital calendar guides take 1.86 ChatGPT sessions a guide in seven sam
 - The registry diff also holds titles and picks of guides other sessions changed since Dec. 24 (`--sync` wrote the live state).
 - Open points: (1) The three planner alternatives rows wait: does an alternatives guide count as "adding" in Harvest (review of Dec. 28)? (2) Cozyla's membership table needs a hand check at `refresh_by` (Jan. 21); `article_prices.py` cannot see it. (3) The pages of 196, 212, 234, 249, 281 and 282 may still name `best-calendar-year-planners` in their guide block. (4) Listings that contradict themselves, stated on the pages: 10196 (8.5 x 11 and 8 x 11), 191 (daily and "weekly monthly"), 10334 (Full HD and HD), 6080, 15070 and 15076 (sizes that do not fit the screen). (5) `digital-calendars-with-rolling-stand` has one matching product in stock and will be thin.
 - Next run first (Dec. 26, 09:11): `digital-calendars-with-wood-frame` (24 in stock name wood); the next alternatives guide by age; the rebuild of `best-planners-for-work-and-small-business`.
+
+## 2026-12-25 routine 2 (products, 21:07 UTC run)
+
+- **No open cell, nothing taken.** `cells.json` reads `"pace": "half"` and holds no open cell; "This week" in `ROUTINES.md` allows no scan, new cell or top-up before the review of Dec. 28 unless the owner sets the pace to `full` or adds cells. The day ends at 0 created and live against the half-pace 200, for that reason.
+- Start steps passed: `main` current (32016c7c), state pulled, shop API 200 with 8,881 live. The Creators API was not called: no step needed it. The depot reads `hold`.
+- Cells opened 0, products moved 0, picked 0, written 0, rejected 0, live 0. Nothing in the shop was changed; the state files were pulled and, being unchanged, not pushed back.
+- Next run first (Dec. 26, 05:07): read `"pace"` and the open cells again; with none open, log one line and stop.
