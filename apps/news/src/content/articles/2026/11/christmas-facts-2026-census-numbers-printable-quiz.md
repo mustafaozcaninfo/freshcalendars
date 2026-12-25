@@ -3,7 +3,7 @@ title: "Christmas Facts 2026: 20 Trivia Questions From Federal Data"
 description: "Christmas is Friday, Dec. 25, 2026. Get 20 trivia questions with sourced answers from the Census Bureau and federal agencies, plus a free printable quiz."
 type: explainer
 publishedAt: "2026-11-15T18:40:00-05:00"
-updatedAt: "2026-11-15T18:40:00-05:00"
+updatedAt: "2026-12-25T03:43:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["christmas facts", "christmas trivia questions and answers printable", "christmas trivia 2026", "christmas quiz printable"]
@@ -44,7 +44,7 @@ assets:
             - { q: "How many toy and game employer establishments in 2023?", a: "485", src: 1, quote: "485 establishments" }
             - { q: "Which Christmas-named place has 2,657 people?", a: "Santa Claus, Ind.", src: 1, quote: "Santa Claus, Ind. (2,657)" }
       unconfirmed:
-        - { label: "Census Bureau 2026 holiday edition", why: "no 2026 Facts for Features holiday edition was posted as of Nov. 15, 2026" }
+        - { label: "Census Bureau 2026 holiday edition figures", why: "posted Dec. 9, 2026; not read, so the quiz uses the 2025 edition" }
 hero:
   src: ../../../../assets/news/christmas-facts-2026-census-numbers-printable-quiz/christmas-facts-2026-census-numbers-printable-quiz.webp
   alt: "Rows of Christmas trees on a tree farm in Iowa, for Christmas facts 2026"
@@ -58,13 +58,13 @@ hero:
 summary:
   - "Christmas is Friday, Dec. 25, 2026, 40 days after Nov. 15 (our calculation). The 20 questions below come from the Census Bureau and four other federal sources."
   - "The U.S. Department of Agriculture (USDA) counted more than 14.5 million Christmas trees cut in 2022, on about 16,000 tree farms."
-  - "The Census Bureau's newest holiday edition, published Dec. 16, 2025, uses 2024 data, because no 2026 edition was posted as of Nov. 15."
+  - "The quiz uses the Census Bureau's 2025 holiday edition, published Dec. 16, 2025, with 2024 data; a 2026 edition was posted Dec. 9, 2026 and its figures were not read."
   - "A free one-page quiz picks 12 of the 20 questions, with the answers on a cut-off strip."
 faq:
   - q: "What is a good Christmas trivia question about trees?"
     a: "How many Christmas trees did U.S. farms cut in 2022? More than 14.5 million, according to the U.S. Department of Agriculture's Economic Research Service."
   - q: "Are these Christmas facts from 2026 Census numbers?"
-    a: "No. The Census Bureau had not posted a 2026 holiday edition as of Nov. 15, 2026, so the Census numbers come from its Dec. 16, 2025 edition and refer to 2023 and 2024."
+    a: "No. The Census Bureau posted its 2026 holiday edition on Dec. 9, 2026, but its figures were not read for this quiz, so the Census numbers come from the Dec. 16, 2025 edition and refer to 2023 and 2024."
   - q: "When was the first National Christmas Tree lit?"
     a: "On Dec. 24, 1923, when President Calvin Coolidge lit it on the Ellipse, according to the National Park Service."
 sources:
@@ -72,6 +72,10 @@ sources:
     url: "https://www.census.gov/newsroom/facts-for-features/2025/holiday-season.html"
     publisher: "U.S. Census Bureau"
     date: "2025-12-16"
+  - title: "Facts for Features"
+    url: "https://www.census.gov/newsroom/facts-for-features.html"
+    publisher: "U.S. Census Bureau"
+    date: "2026-12-09"
   - title: "Chart of Note: Christmas trees"
     url: "https://www.ers.usda.gov/data-products/charts-of-note/110530"
     publisher: "USDA Economic Research Service"
@@ -111,7 +115,7 @@ downloads:
 draft: false
 ---
 
-**Christmas falls on Friday, Dec. 25, 2026, and these 20 trivia questions draw on the Census Bureau's newest holiday edition and four other federal sources.** The Census Bureau published "The 2025 Winter Holiday Season" on Dec. 16, 2025, and its Facts for Features list showed no 2026 holiday edition as of Nov. 15, 2026. So the Census numbers below describe 2023 and 2024, and each answer carries its source and the year it refers to. A free one-page quiz prints with the answers on a cut-off strip.
+**Christmas falls on Friday, Dec. 25, 2026, and these 20 trivia questions draw on the Census Bureau's 2025 holiday edition and four other federal sources.** The Census Bureau published "The 2025 Winter Holiday Season" on Dec. 16, 2025, and its Facts for Features list now includes "The 2026 Winter Holiday Season," dated Dec. 9, 2026. Its figures were not read for this quiz, so the Census numbers below come from the 2025 edition and describe 2023 and 2024, and each answer carries its source and the year it refers to. A free one-page quiz prints with the answers on a cut-off strip.
 
 ## Christmas tree trivia: how many are cut and where
 

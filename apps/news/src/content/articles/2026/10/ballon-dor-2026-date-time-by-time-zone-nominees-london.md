@@ -1,9 +1,9 @@
 ---
 title: "Ballon d'Or 2026 Time: 4 p.m. ET Ceremony, Kane and Putellas Win"
-description: "The Ballon d'Or 2026 ceremony was Monday, Oct. 26 at 4 p.m. ET (9 p.m. London). Harry Kane and Alexia Putellas won; full winners list by award."
+description: "The Ballon d'Or 2026 ceremony was Monday, Oct. 26 at 4 p.m. ET (8 p.m. London). Harry Kane and Alexia Putellas won; full winners list by award."
 type: news
 publishedAt: "2026-10-25T13:05:00-04:00"
-updatedAt: "2026-11-14T17:06:00-05:00"
+updatedAt: "2026-12-25T02:59:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["Ballon d'Or 2026 winners", "Ballon d'Or 2026 winner", "who won the Ballon d'Or 2026", "Ballon d'Or 2026 nominees"]
@@ -23,7 +23,7 @@ summary:
   - "Harry Kane won the men's 2026 Ballon d'Or and Alexia Putellas won the women's award at the London Palladium on Monday, Oct. 26, the Ballon d'Or organizers say."
   - "Kane is the first English men's winner in 25 years and finished ahead of Kylian Mbappé and Lamine Yamal, ESPN reported."
   - "Putellas won her third Ballon d'Or, ahead of Ewa Pajor and Melchie Dumornay, ESPN reported."
-  - "The ceremony was held at 4 p.m. Eastern Time (ET), 9 p.m. in London, hosted by Thierry Henry and Kate Scott."
+  - "The ceremony was held at 4 p.m. Eastern Time (ET), 8 p.m. in London, hosted by Thierry Henry and Kate Scott."
 faq:
   - q: "Who won the Ballon d'Or 2026?"
     a: "Harry Kane of Bayern Munich won the men's Ballon d'Or and Alexia Putellas won the women's award at the London Palladium on Monday, Oct. 26, 2026, the Ballon d'Or organizers say."
@@ -111,7 +111,7 @@ Harry Kane and Alexia Putellas won the 2026 Ballon d'Or at the ceremony in Londo
 
 <iframe class="video-embed" src="https://www.youtube-nocookie.com/embed/HGWyEj23Qdk?autoplay=1&mute=1&playsinline=1&rel=0" title="Ballon d'Or 2026 ceremony" style="width:100%;aspect-ratio:16/9;height:auto;border:0;border-radius:10px;margin:0 0 1.25rem;display:block" loading="eager" allow="autoplay; encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-**Harry Kane and Alexia Putellas won the 2026 Ballon d'Or at the London Palladium on Monday, Oct. 26, the Ballon d'Or organizers said.** Kane, of Bayern Munich, won the men's award and Putellas won the women's. The ceremony was held at 4 p.m. Eastern Time (ET), 9 p.m. in London, hosted by Thierry Henry and Kate Scott. Below: the full winners list by award, how the voting finished, and both nominee lists.
+**Harry Kane and Alexia Putellas won the 2026 Ballon d'Or at the London Palladium on Monday, Oct. 26, the Ballon d'Or organizers said.** Kane, of Bayern Munich, won the men's award and Putellas won the women's. The ceremony was held at 4 p.m. Eastern Time (ET), 8 p.m. in London, hosted by Thierry Henry and Kate Scott. Below: the full winners list by award, how the voting finished, and both nominee lists.
 
 ## Who won the Ballon d'Or 2026?
 

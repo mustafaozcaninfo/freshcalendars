@@ -3,7 +3,7 @@ title: "HCPSS Calendar 2026-27: Printable PDF, Winter Break Dec. 24-Jan. 1"
 description: "Howard County Public School System (HCPSS) calendar 2026-27 as a free printable PDF: winter break Dec. 24-Jan. 1, spring break Mar. 22-29, last day June 8."
 type: explainer
 publishedAt: "2026-11-04T14:55:00-05:00"
-updatedAt: "2026-11-26T07:20:00-05:00"
+updatedAt: "2026-12-25T03:43:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["hcpss calendar 2026-27", "howard county schools spring break 2027", "howard county schools winter break 2026", "hcpss last day of school 2027"]
@@ -23,7 +23,7 @@ summary:
   - "The Howard County Public School System (HCPSS) in Maryland has winter break Dec. 24, 2026 to Jan. 1, 2027, and spring break Mar. 22-29, 2027."
   - "Thanksgiving week had no full school day: early dismissals Nov. 23 and 24, then no school Nov. 25, 26 and 27."
   - "The last scheduled day is Tuesday, June 8, 2027, a 3-hour early dismissal that may become a full day if inclement weather days are used."
-  - "June 9-16, 2027 are set aside as inclement weather days; if all six were used, the year would run to June 16."
+  - "June 9-11 and June 14-16, 2027 'May be used as inclement weather days' on the calendar; if all six were used, the year would run to June 16."
 faq:
   - q: "When is Howard County schools spring break in 2027?"
     a: "Monday, Mar. 22 to Monday, Mar. 29, 2027, six weekdays. The HCPSS calendar lists it as \"Schools closed* – Spring Break (Offices Closed 03/26, 03/29).\""
@@ -34,7 +34,7 @@ faq:
   - q: "When is the last day of school in Howard County in 2027?"
     a: "Tuesday, June 8, 2027, a 3-hour early dismissal. The calendar says it may become a full day if inclement weather days are used."
   - q: "When is the first day of school in Howard County in 2026?"
-    a: "Monday, Aug. 24, 2026 for K-12 students and Thursday, Aug. 27 for pre-K and Regional Early Childhood Center (RECC) students. Staff start Thursday, Aug. 13."
+    a: "Monday, Aug. 24, 2026 for K-12 students and Thursday, Aug. 27 for pre-K and Regional Early Childhood Center (RECC) students. Staff started Thursday, Aug. 13."
   - q: "Does Howard County have school on Election Day 2026?"
     a: "No. The calendar lists Tuesday, Nov. 3, 2026 as schools and offices closed."
   - q: "Is the 2027-28 HCPSS calendar posted?"
@@ -46,6 +46,7 @@ sources:
   - title: "2026-2027 Calendar: Dates Only"
     url: "https://www.hcpss.org/calendar/2026-27-dates-only/"
     publisher: "Howard County Public School System"
+    date: "2026-12-25"
   - title: "HCPSS Calendar"
     url: "https://www.hcpss.org/calendar/"
     publisher: "Howard County Public School System"
@@ -192,7 +193,7 @@ Tuesday, June 8, 2027 is the "Last Scheduled Day", a 3-hour early dismissal. The
 
 ## How do inclement weather days work in the HCPSS calendar?
 
-The calendar lists "06/09 - 06/16/2027 | May be used as inclement weather days": June 9-11 and June 14-16, six weekdays. The July 2026 HCPSS News post says "Three additional inclement weather days have been added for a total of six inclement weather days" and lists the six as June 9-11 and June 14-16. If all six were used, the year would run to Wednesday, June 16, our count. The post also says Jan. 14-15, 2027 are now full days for all students, and Feb. 11-12 are now early dismissals for elementary schools for parent-teacher conferences. The printable lists June 9-16 as unconfirmed.
+The calendar lists "June 9-11 & June 14-16, 2027 | May be used as inclement weather days": six optional weekdays, not set aside as school days. The July 2026 HCPSS News post says "Three additional inclement weather days have been added for a total of six inclement weather days" and lists the six as June 9-11 and June 14-16. If all six were used, the year would run to Wednesday, June 16, our count. The post also says Jan. 14-15, 2027 are now full days for all students, and Feb. 11-12 are now early dismissals for elementary schools for parent-teacher conferences. The printable lists June 9-16 as unconfirmed.
 
 ## When does the 2027-28 HCPSS school year start?
 
@@ -200,4 +201,4 @@ The Howard County Board of Education has approved the 2027-2028 calendar, the [H
 
 ## When does the Howard County school year start in 2026-27?
 
-K-12 students start Monday, Aug. 24, 2026, and pre-K/RECC students Thursday, Aug. 27. The free printable puts the system's dates on one page, and our [printable school-year calendar](/printable-school-calendar.html) page has more layouts.
+K-12 students started Monday, Aug. 24, 2026, and pre-K/RECC students Thursday, Aug. 27. The free printable puts the system's dates on one page, and our [printable school-year calendar](/printable-school-calendar.html) page has more layouts.

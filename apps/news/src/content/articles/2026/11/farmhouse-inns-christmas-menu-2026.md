@@ -4,7 +4,7 @@ description: "Farmhouse Inns Turkey & Tinsel is 2 courses for £13.99. Every dis
 type: news
 dateline: "London"
 publishedAt: "2026-11-23T18:45:00-05:00"
-updatedAt: "2026-11-23T18:45:00-05:00"
+updatedAt: "2026-12-25T03:43:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["farmhouse inns christmas menu 2026", "farmhouse inns christmas day", "farmhouse inns turkey and tinsel", "farmhouse inns breakfast with santa"]
@@ -89,8 +89,8 @@ hero:
     authorUrl: "https://www.flickr.com/people/53499099@N00"
 summary:
   - "Farmhouse Inns sells any 2 courses from its Turkey & Tinsel menu for £13.99 per person, with a third course for £3 extra, which makes £16.99 (our sum). Each pub sets the dates."
-  - "Christmas Day, Friday 25 December 2026, has a deposit of £10 per adult and £10 per child, and no sit-down price is published. Menu choices and payment are due by 11 December, or 18 December for later bookings."
-  - "Breakfast with Santa is £11.99 per adult and £10.99 per child on 6, 12, 13, 19, 20, 23 and 24 December, and Dinner with Santa is £12.99 and £11.99 on 21 and 22 December."
+  - "Christmas Day, Friday 25 December 2026, had a deposit of £10 per adult and £10 per child, and no sit-down price was published. Menu choices and payment were due by 11 December, or 18 December for later bookings. The page is now headed for Christmas Day 2027."
+  - "Breakfast with Santa is £11.99 per adult and £10.99 per child on 6, 12, 13, 19, 20 and 23 December, and £12.99 and £11.99 on 24 December. Dinner with Santa was £12.99 and £11.99 on 21 and 22 December."
   - "The Christmas Day carvery is listed at 1,914 kcal, against the 2,000 kcal a day the menu says adults need."
 faq:
   - q: "How much is the Farmhouse Inns Christmas Day menu in 2026?"
@@ -104,16 +104,16 @@ faq:
   - q: "Is there a children's price for Turkey & Tinsel?"
     a: "Not given. The page gives one price, £13.99 per person for 2 courses, and no separate child price."
   - q: "Which Farmhouse Inns Christmas Day payment date applies to me?"
-    a: "The page gives two rules: payment in full by 1 December 2026, and choices and final payment by 11 December for bookings made on or before that day. Farmhouse Inns says to check the terms and conditions in your booking confirmation."
+    a: "The page gave two rules: payment in full by 1 December 2026, and choices and final payment by 11 December for bookings made on or before that day. Farmhouse Inns said to check the terms and conditions in your booking confirmation."
 sources:
   - title: "Turkey & Tinsel Menu | Farmhouse Inns"
     url: "https://www.farmhouseinns.co.uk/christmas/turkey-and-tinsel"
     publisher: "Farmhouse Inns"
     date: "2026-11-23"
-  - title: "Christmas Day 2026 | Farmhouse Inns"
+  - title: "Book now for Christmas Day 2027 at Farmhouse | Farmhouse Inns"
     url: "https://www.farmhouseinns.co.uk/christmas/christmas-day"
     publisher: "Farmhouse Inns"
-    date: "2026-11-23"
+    date: "2026-12-25"
   - title: "Breakfast With Santa | Farmhouse Inns"
     url: "https://www.farmhouseinns.co.uk/christmas/breakfast-with-santa"
     publisher: "Farmhouse Inns"
@@ -214,7 +214,7 @@ The menu says "As each and every carvery plate is different, calorie information
 
 ## How do Farmhouse Inns Christmas Day bookings work in 2026?
 
-The Christmas Day page says "For just one tasty price, you can choose any starter, main and dessert." The price is not on the page or in the PDF, so it is set by each pub and not published centrally. The menu is "Available 25th December 2026", pre-orders opened on 21 October 2026, and the page gives no sitting times.
+The Christmas Day page says "For just one tasty price, you can choose any starter, main and dessert." The price is not on the page or in the PDF, so it is set by each pub and not published centrally. The 2026 menu was "Available 25th December 2026", pre-orders opened on 21 October 2026, and the page gave no sitting times. The page is now headed "Book now for Christmas Day 2027" and says "Please note the full Christmas Day price and menu will be confirmed later in 2027."
 
 | Date | What the page says | Weekday |
 |---|---|---|
@@ -249,9 +249,9 @@ The signature cakes come with cream (282 kcal) or vanilla ice cream (97 kcal). A
 
 ## When are Farmhouse Inns Breakfast with Santa and Dinner with Santa?
 
-Breakfast with Santa runs on seven dates in 2026. The page says 6 December is for special educational needs (SEN), "an SEN-friendly and accessible event". Deposits are due no later than 48 hours before, and cancelling more than 48 hours before earns a full deposit refund. For an event on Saturday 12 December, 48 hours earlier is Thursday 10 December at the same time of day. The page says "Not all of our pubs offer Breakfast with Santa."
+Breakfast with Santa ran on seven dates in 2026. The page said 6 December was for special educational needs (SEN), "an SEN-friendly and accessible event". Deposits were due no later than 48 hours before, and cancelling more than 48 hours before earned a full deposit refund. For an event on Saturday 12 December, 48 hours earlier is Thursday 10 December at the same time of day. The page says "Not all of our pubs offer Breakfast with Santa."
 
-Dinner with Santa runs on Monday 21 and Tuesday 22 December at £12.99 for adults and £11.99 for children, with a £5 deposit per adult and child. A family of two adults and two children pays £10.99 x 2 + £11.99 x 2 = £45.96 for Breakfast with Santa on a regular date and £49.96 on Christmas Eve (our arithmetic from the page's prices).
+Dinner with Santa ran on Monday 21 and Tuesday 22 December at £12.99 for adults and £11.99 for children, with a £5 deposit per adult and child. A family of two adults and two children pays £10.99 x 2 + £11.99 x 2 = £45.96 for Breakfast with Santa on a regular date and £49.96 on Christmas Eve (our arithmetic from the page's prices).
 
 ## How does Farmhouse Inns compare with Toby Carvery?
 

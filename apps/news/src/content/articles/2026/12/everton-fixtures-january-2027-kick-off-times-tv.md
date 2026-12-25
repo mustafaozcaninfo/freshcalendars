@@ -3,6 +3,7 @@ title: "Everton Fixtures January 2027: 7 Games, Leeds Away on New Year's Day"
 description: "Everton play 7 games in January 2027, starting at Leeds on Jan. 1. Every kick-off in UK time and ET, UK TV, the Carabao Cup semi and a free printable."
 type: news
 publishedAt: "2026-12-19T19:35:00-05:00"
+updatedAt: "2026-12-25T04:50:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["everton fixtures january 2027", "everton fixtures", "everton tv schedule january 2027", "everton kick off times"]
@@ -154,7 +155,7 @@ Everton travel to Wolverhampton Wanderers on Friday, Jan. 8, 2027, kick-off 19:3
 
 ## When is Everton v Manchester City in the Carabao Cup?
 
-Sky Sports says "Everton will host holders Manchester City at the Hill Dickinson Stadium in the early January first leg" and "The first legs will be played in the midweek of January 12-13". Jan. 12 is a Tuesday and Jan. 13 a Wednesday. The day and kick-off are not yet announced as of Dec. 19, 2026, and the second leg on Feb. 2-3 at the Etihad Stadium is outside January. Everton host Manchester City on Dec. 29 and again in this first leg.
+Sky Sports says "Everton will host holders Manchester City at the Hill Dickinson Stadium in the early January first leg" and "The first legs will be played in the midweek of January 12-13". Jan. 12 is a Tuesday and Jan. 13 a Wednesday. The day and kick-off are not yet announced as of Dec. 19, 2026, and the second leg on Feb. 3-4 at the Etihad Stadium is outside January. Everton host Manchester City on Dec. 29 and again in this first leg.
 
 ## Do Everton play in Europe in January?
 

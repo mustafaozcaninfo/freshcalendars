@@ -1,9 +1,9 @@
 ---
-title: "Whataburger Holiday Menu 2026: Bacon Blaze and Shake Prices From $3.69"
+title: "Whataburger Holiday Menu 2026: Bacon Blaze, Drinks From $3.69"
 description: "Whataburger's 2026 holiday menu has four items from $3.69 to $9.99. Every starting price, last year's 12 Days of Whatacheer dates and a free printable."
 type: news
 publishedAt: "2026-12-14T20:55:00-05:00"
-updatedAt: "2026-12-14T20:55:00-05:00"
+updatedAt: "2026-12-25T02:59:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["whataburger holiday menu 2026", "whataburger white chocolate raspberry shake", "whataburger sleigh berry whatafresher", "whataburger bacon blaze chicken price"]

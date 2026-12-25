@@ -1,5 +1,8 @@
 [
   { "date": "2027-01-12", "label": "Minnesota Legislature: 2027-2028 session convenes" },
   { "date": "2027-01-26", "label": "Minnesota: governor's budget due (fourth Tuesday in January)" },
+  { "date": "2027-03-19", "label": "Minnesota Legislature: 1st committee deadline, 5:00 pm" },
+  { "date": "2027-04-02", "label": "Minnesota Legislature: 2nd committee deadline, 5:00 pm" },
+  { "date": "2027-04-09", "label": "Minnesota Legislature: 3rd committee deadline, 5:00 pm" },
   { "date": "2027-05-17", "label": "Minnesota: last day a regular session may meet under the constitution" }
 ]

@@ -1,9 +1,9 @@
 ---
 title: "See's Candies Christmas Delivery 2026: Overnight Order by Dec. 22"
-description: "See's Candies lists Tue., Dec. 22 as its last Overnight order date for Christmas. Shipping cost by order size, Christmas Eve shops and a free printable."
+description: "See's Candies listed Tue., Dec. 22 as its last Overnight order date for Christmas. Shipping cost by order size, Dec. 24 shops and a free printable."
 type: news
 publishedAt: "2026-12-20T02:58:00-05:00"
-updatedAt: "2026-12-20T02:58:00-05:00"
+updatedAt: "2026-12-25T03:53:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["see's candies christmas delivery 2026", "see's candies shipping deadline christmas", "see's candy last day to order christmas", "see's candies christmas eve hours"]
@@ -53,17 +53,17 @@ hero:
     author: "Evan-Amos"
     authorUrl: "https://commons.wikimedia.org/wiki/User:Evan-Amos"
 summary:
-  - "See's Candies' shipping page lists Tue., Dec. 22 as the date to order with Overnight Shipping for Christmas; Standard (12/15) and Expedited (12/18) have passed."
-  - "The page says orders placed after 6:30 AM PST are processed the next business day, so an order on Dec. 22 is safest early in the day."
+  - "See's Candies' shipping page listed Tue., Dec. 22 as the date to order with Overnight Shipping for Christmas, after Standard (12/15) and Expedited (12/18)."
+  - "The page says orders placed after 6:30 AM PST are processed the next business day, so an order on Dec. 22 was safest early in the day."
   - "Standard shipping is free on each shipment of $80 or more, for a limited time, in the contiguous U.S."
-  - "See's says its shops are open Christmas Eve; Christmas Day hours are not yet announced."
+  - "See's said its shops were open Christmas Eve, Dec. 24; Christmas Day hours were not published as of Dec. 20, 2026."
 faq:
-  - q: "Does See's Candies say an Overnight order on Dec. 22 arrives by Dec. 25?"
-    a: "The Christmas Gifts page says to get it by Christmas with Overnight Shipping or Pick Up in Shop. The shipping page gives no guarantee beyond that, so check the date at checkout."
+  - q: "Did See's Candies say an Overnight order on Dec. 22 arrives by Dec. 25?"
+    a: "The Christmas Gifts page said to get it by Christmas with Overnight Shipping or Pick Up in Shop. The shipping page gave no guarantee beyond that."
   - q: "Can an order be shipped for Saturday delivery?"
     a: "The shipping page lists Saturday Delivery at $25.95 to $44.95 per shipment by order size. It gives no holiday dates for it, so none are stated here."
   - q: "Are See's shops open on Christmas Day?"
-    a: "Not yet announced. See's has published no Christmas Day hours as of Dec. 20, 2026."
+    a: "See's had published no Christmas Day hours as of Dec. 20, 2026."
 sources:
   - title: "Chocolate & Candy Delivery Shipping Rates | See's Candies"
     url: "https://www.sees.com/help/shipping-rates"
@@ -99,7 +99,7 @@ downloads:
     pages: 1
 ---
 
-See's Candies' shipping page lists Tuesday, Dec. 22 as the date to order with Overnight Shipping for Christmas, the last of three Christmas dates the company shows. The other two have passed: Tuesday, Dec. 15 for Standard and Friday, Dec. 18 for Expedited. The page, read Dec. 20, 2026, carries no year on these lines, so confirm the date at checkout.
+See's Candies' shipping page listed Tuesday, Dec. 22 as the date to order with Overnight Shipping for Christmas, the last of three Christmas dates the company showed. The other two were Tuesday, Dec. 15 for Standard and Friday, Dec. 18 for Expedited. The page, read Dec. 20, 2026, carried no year on these lines.
 
 ## See's Candies Christmas order dates by shipping method
 
@@ -116,7 +116,7 @@ The shipping page prints the dates as "Order by 12/15 with Standard Shipping", "
 
 See's does not name a cutoff hour for Dec. 22. Its shipping page says: "Orders placed after 6:30 AM PST will be processed the following business day." The page also says: "Orders may need up to two business days to process before shipping." Pacific Standard Time (PST) is three hours behind Eastern Time, so 6:30 a.m. PST is 9:30 a.m. ET.
 
-Read together, an order placed late on Dec. 22 may be processed on Dec. 23. See's does not say whether that still makes Christmas, so order early on Dec. 22 if the gift has to arrive by Dec. 25.
+Read together, an order placed late on Dec. 22 may have been processed on Dec. 23. See's did not say whether that still made Christmas, so early on Dec. 22 was the safer time for a gift due by Dec. 25.
 
 ## What does See's shipping cost by order size?
 
@@ -131,13 +131,13 @@ The shipping page prices each shipment by its subtotal. Prices below are as prin
 | $100 to $129.99 | $20.95, free with promotion | $30.95 | $36.95 | $37.95 |
 | $130 and up | $26.95, free with promotion | $36.95 | $43.95 | $44.95 |
 
-The page offers free Standard Shipping on each shipment of $80 or more as a limited-time deal for the contiguous U.S. that excludes P.O. boxes and Army Post Office (APO) and Fleet Post Office (FPO) addresses. It adds that the delivery date can be no later than 1/10/2027 to qualify. Standard has passed for Christmas, so the free-shipping line matters for orders that are not meant to arrive by Dec. 25.
+The page offers free Standard Shipping on each shipment of $80 or more as a limited-time deal for the contiguous U.S. that excludes P.O. boxes and Army Post Office (APO) and Fleet Post Office (FPO) addresses. It adds that the delivery date can be no later than 1/10/2027 to qualify. Standard's Christmas date was Dec. 15, so the free-shipping line mattered for orders not meant to arrive by Dec. 25.
 
-## Are See's shops open on Christmas Eve?
+## Were See's shops open on Christmas Eve?
 
-The See's homepage says under its Pick Up heading: "We're open Christmas Eve." It gives no hours, so check the shop's page in the locator before going. The Christmas Gifts page offers the other route to a gift in hand: "Get it by Christmas with Overnight Shipping or Pick Up in Shop."
+The See's homepage said under its Pick Up heading: "We're open Christmas Eve." It gave no hours. The Christmas Gifts page offers the other route to a gift in hand: "Get it by Christmas with Overnight Shipping or Pick Up in Shop."
 
-Christmas Day and Dec. 26 shop hours are not yet announced; See's has no page for them. In 2025, according to a See's release on PR Newswire dated Dec. 1, 2025, "See's Holiday Gifting Centers will remain open through December 24 in select markets across the U.S." That is last year's note and not a 2026 schedule. See's locator at chocolateshops.sees.com says "See's Candies has 200+ chocolate shops."
+Christmas Day and Dec. 26 shop hours were not published as of Dec. 20, 2026; See's had no page for them. In 2025, according to a See's release on PR Newswire dated Dec. 1, 2025, "See's Holiday Gifting Centers will remain open through December 24 in select markets across the U.S." That is last year's note and not a 2026 schedule. See's locator at chocolateshops.sees.com says "See's Candies has 200+ chocolate shops."
 
 ## What do See's Christmas gifts cost?
 

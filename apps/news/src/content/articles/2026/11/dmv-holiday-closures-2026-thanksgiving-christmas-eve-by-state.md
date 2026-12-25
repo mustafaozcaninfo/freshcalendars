@@ -1,9 +1,9 @@
 ---
 title: "Is the DMV Open on Christmas Eve 2026? 8 States Checked"
-description: "Department of Motor Vehicles (DMV) on Christmas Eve 2026: Maryland, North Carolina and Indiana close Thu., Dec. 24; California and D.C. list no closure."
+description: "Department of Motor Vehicles (DMV) on Christmas Eve 2026: Maryland, North Carolina and Indiana closed Dec. 24; D.C. closed at 2 p.m. State table."
 type: news
 publishedAt: "2026-11-17T19:18:00-05:00"
-updatedAt: "2026-12-24T09:22:00-05:00"
+updatedAt: "2026-12-25T03:42:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["is the dmv open the day after thanksgiving 2026", "dmv holiday closures 2026", "is the dmv open christmas eve 2026", "is the dmv open black friday"]
@@ -27,7 +27,7 @@ assets:
         - { name: "California", status: closed, detail: "Nov. 26-27 and Dec. 25 on the DMV list", src: 1, quote: "Thursday, November 26 and Friday, November 27 – Thanksgiving" }
         - { name: "North Carolina", status: closed, detail: "Nov. 26-27, Dec. 24-25 and Dec. 28", src: 2, quote: "Friday, Nov. 27, 2026" }
         - { name: "Pennsylvania", status: closed, detail: "Nov. 26-27 and Dec. 25; Dec. 24 not listed", src: 3, quote: "November 27, 2026 – Day after Thanksgiving" }
-        - { name: "District of Columbia", status: closed, detail: "Nov. 26-27 and Dec. 25; Dec. 24 not listed", src: 4, quote: "Thursday, November 26 & Friday, November 27" }
+        - { name: "District of Columbia", status: closed, detail: "Nov. 26-27 and Dec. 25; closes 2 p.m. Dec. 24", src: 4, quote: "Thursday, November 26 & Friday, November 27" }
         - { name: "Washington", status: closed, detail: "Native American Heritage Day, Nov. 27", src: 5, quote: "Native American Heritage Day Friday, November 27, 2026" }
         - { name: "Indiana", status: closed, detail: "Lincoln's Birthday on Nov. 27; Dec. 24-25 too", src: 7, quote: "Lincoln's Birthday Friday November 27, 2026" }
         - { name: "Texas state offices", status: closed, detail: "State schedule; Dec. 24-25 too; DPS posted no notice", src: 8, quote: "Day after Thanksgiving | Office closed | 11-27-26" }
@@ -49,7 +49,7 @@ hero:
     author: "Oregon Department of Transportation"
     authorUrl: "https://www.flickr.com/people/28364885@N02"
 summary:
-  - "On Thursday, Dec. 24, 2026, Maryland, North Carolina and Indiana list a DMV closure; California, Pennsylvania, Washington and the District of Columbia do not."
+  - "On Thursday, Dec. 24, 2026, Maryland, North Carolina and Indiana listed a DMV closure and the District of Columbia closed its facilities at 2 p.m.; California, Pennsylvania and Washington did not list the day."
   - "Friday, Dec. 25 is a closure on every DMV page that lists December dates, North Carolina adds Monday, Dec. 28, and Maryland also closes Saturday, Dec. 26."
   - "Texas state offices close Dec. 24 and Dec. 25 on the Comptroller's schedule, but the Texas Department of Public Safety has not posted its own notice."
   - "For Thanksgiving week, six of seven DMV pages listed Friday, Nov. 27, 2026 as a closure; Maryland's notice said normal operations resumed that day."
@@ -68,7 +68,7 @@ sources:
   - title: "DMV Holidays Schedule"
     url: "https://www.ncdot.gov/dmv/offices-services/locate-dmv-office/Pages/holidays-schedule.aspx"
     publisher: "North Carolina Department of Transportation"
-    date: "2026-12-24"
+    date: "2026-12-25"
   - title: "Holiday Closings"
     url: "https://www.pa.gov/agencies/dmv/alerts/holiday-closings"
     publisher: "Pennsylvania Department of Transportation"
@@ -76,7 +76,7 @@ sources:
   - title: "2026 Holiday Closing Schedule"
     url: "https://dmv.dc.gov/page/2026-holiday-closing-schedule"
     publisher: "District of Columbia Department of Motor Vehicles"
-    date: "2026-12-24"
+    date: "2026-12-25"
   - title: "2026 driver licensing holiday schedule"
     url: "https://dol.wa.gov/node/2115"
     publisher: "Washington State Department of Licensing"
@@ -121,20 +121,20 @@ downloads:
 draft: false
 ---
 
-**Maryland, North Carolina and Indiana list Thursday, Dec. 24, 2026, as a DMV closure, and Texas state offices close that day, while California, Pennsylvania, Washington and the District of Columbia do not list it.** Maryland's Motor Vehicle Administration (MVA) announced on Dec. 21 that all branch offices and Vehicle Emissions Inspection Program (VEIP) stations are closed from Thursday, Dec. 24, through Saturday, Dec. 26. The table gives each state's Christmas and Thanksgiving dates from its own pages, with the Christmas pages read Dec. 24, 2026, and a printable checklist carries the Black Friday column. The date of the holiday itself is on [When is Thanksgiving?](/when-is/thanksgiving/).
+**Maryland, North Carolina and Indiana list Thursday, Dec. 24, 2026, as a DMV closure, Texas state offices close that day and the District of Columbia DMV closes all facilities at 2 p.m., while California, Pennsylvania and Washington do not list it.** Maryland's Motor Vehicle Administration (MVA) announced on Dec. 21 that all branch offices and Vehicle Emissions Inspection Program (VEIP) stations are closed from Thursday, Dec. 24, through Saturday, Dec. 26. The table gives each state's Christmas and Thanksgiving dates from its own pages, with the Christmas pages read Dec. 24, 2026, and a printable checklist carries the Black Friday column. The date of the holiday itself is on [When is Thanksgiving?](/when-is/thanksgiving/).
 
 ## Is the DMV open on Christmas Eve 2026?
 
-Thursday, Dec. 24 is a closure in three of the seven DMV pages. Maryland's MVA says branch offices and VEIP stations resume normal operations on Monday, Dec. 28, 2026, and customers with appointments on Dec. 24 will be contacted about rescheduling. North Carolina lists "Thursday, Dec. 24, 2026," and Indiana lists "Washington's Birthday Thursday December 24, 2026," another holiday it moves to a December date. California, Pennsylvania, the District of Columbia and Washington do not list Dec. 24. Christmas Day, Friday, Dec. 25, is a closure on every page that lists December dates. North Carolina adds Monday, Dec. 28, 2026, so its offices are shut for five days in a row with the weekend. The state-office story on [Christmas Eve by state](/news/state-offices-closed-christmas-eve-2026-by-state/) covers other state workers, and the [December 2026 printable calendar](/december-calendars.html) shows the dates. A [Dec. 11 executive order](https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/) closing federal executive departments and agencies on Dec. 24 covers federal offices, not state DMVs.
+Thursday, Dec. 24 is a closure in three of the seven DMV pages. Maryland's MVA says branch offices and VEIP stations resume normal operations on Monday, Dec. 28, 2026, and customers with appointments on Dec. 24 will be contacted about rescheduling. North Carolina lists "Thursday, Dec. 24, 2026," and Indiana lists "Washington's Birthday Thursday December 24, 2026," another holiday it moves to a December date. The District of Columbia DMV says "All DC DMV facilities will close at 2pm on Thursday, December 24," a partial-day closure. California, Pennsylvania and Washington do not list Dec. 24. Christmas Day, Friday, Dec. 25, is a closure on every page that lists December dates. North Carolina adds Monday, Dec. 28, 2026, so its offices are shut for five days in a row with the weekend. The state-office story on [Christmas Eve by state](/news/state-offices-closed-christmas-eve-2026-by-state/) covers other state workers, and the [December 2026 printable calendar](/december-calendars.html) shows the dates. A [Dec. 11 executive order](https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/) closing federal executive departments and agencies on Dec. 24 covers federal offices, not state DMVs.
 
 ## DMV closures by state, Thanksgiving to Christmas 2026
 
 | State | Thu., Dec. 24 | Fri., Dec. 25 | Thu., Nov. 26 | Fri., Nov. 27 | Later dates and online |
 |---|---|---|---|---|---|
 | [California](https://qr.dmv.ca.gov/portal/?p=5335) | Not on the closure list | Closed | Closed | Closed | Fri., Jan. 1, 2027 |
-| [North Carolina](https://www.ncdot.gov/dmv/offices-services/locate-dmv-office/Pages/holidays-schedule.aspx) | Closed | Closed | Closed | Closed | Mon., Dec. 28; no 2027 row yet |
+| [North Carolina](https://www.ncdot.gov/dmv/offices-services/locate-dmv-office/Pages/holidays-schedule.aspx) | Closed | Closed | Closed | Closed | Mon., Dec. 28; 2027 rows posted: Fri., Jan. 1 and Dec. 23, 24, 27, 2027 |
 | [Pennsylvania](https://www.pa.gov/agencies/dmv/alerts/holiday-closings) | Not listed | Closed | Closed | Closed ("Day after Thanksgiving") | Fri., Jan. 1, 2027 |
-| [District of Columbia](https://dmv.dc.gov/page/2026-holiday-closing-schedule) | Not on the list | Closed | Closed | Closed | Its Jan. 1 row is for 2026 |
+| [District of Columbia](https://dmv.dc.gov/page/2026-holiday-closing-schedule) | Closes at 2 p.m. | Closed | Closed | Closed | Its Jan. 1 row is for 2026 |
 | [Washington](https://dol.wa.gov/node/2115) | No row | Closed | Closed | Closed (Native American Heritage Day) | Not in the rows we read |
 | [Maryland](https://mva.maryland.gov/news/mva-announces-closures-christmas-holiday-new-years-day-2027) | Closed | Closed | Closed | Normal operations resume | Sat., Dec. 26; Fri., Jan. 1, and Sat., Jan. 2, 2027 |
 | [Indiana](https://www.in.gov/bmv/branch-locations-and-hours/bmv-holiday-schedule/) | Closed (Washington's Birthday) | Closed | Closed | Closed (Lincoln's Birthday) | Not in the rows we read |

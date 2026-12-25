@@ -3,7 +3,7 @@ title: "Christmas 2026 Transit Schedules: Sunday Service, Free NYE Rides"
 description: "Christmas 2026 transit: Boston, Portland, Atlanta, Seattle and Austin run Sunday service Dec. 25. A four-holiday table and 3 free New Year's Eve rides."
 type: news
 publishedAt: "2026-11-23T12:41:00-05:00"
-updatedAt: "2026-12-05T11:30:00-05:00"
+updatedAt: "2026-12-25T03:40:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["christmas day 2026 transit schedule", "is public transit running on christmas day 2026", "free transit new years eve 2026", "new year's day 2027 bus schedule"]
@@ -89,7 +89,7 @@ sources:
   - title: "Christmas Day 2026"
     url: "https://www.wmata.com/events/christmas-day-2026.html"
     publisher: "Washington Metropolitan Area Transit Authority"
-    date: "2026-12-05"
+    date: "2026-12-25"
   - title: "Metro plans single tracking in two areas of D.C. during winter"
     url: "https://www.wmata.com/news/metro-plans-single-tracking-in-two-areas-of-d-c--during-winter-c.html"
     publisher: "Washington Metropolitan Area Transit Authority"
@@ -129,7 +129,7 @@ assets:
         - { name: "Capital Metro (Austin)", status: limited, detail: "Reduced Sunday service; no rail", src: 5, quote: "Christmas Day Friday, Dec. 25 Reduced Sunday Service - No Rail, UT Service, Night Owl or Express service." }
         - { name: "Houston METRO", status: limited, detail: "Bus and rail Sunday; Park & Ride off except 500", src: 10, quote: "Will operate on a Sunday schedule" }
         - { name: "Muni (San Francisco)", status: limited, detail: "Weekend schedule", src: 11, quote: "12/25/2026 | Christmas Day | Weekend Schedule" }
-        - { name: "WMATA (Washington)", status: limited, detail: "Metrorail 6 am to midnight; Metrobus TBD", src: 12, quote: "Hours: 6 am - midnight" }
+        - { name: "WMATA (Washington)", status: limited, detail: "Metrorail 6 am to midnight; Metrobus Sunday service", src: 12, quote: "Hours: 6 am - midnight; Schedule: Sunday service" }
       tasks:
         - { daysBefore: 7, task: "Open your agency's holiday page and note the schedule type for Dec. 24, 25, 31 and Jan. 1" }
         - { daysBefore: 2, task: "Look up your route's timetable for the day you travel" }
@@ -158,7 +158,7 @@ Entries are the agencies' own wording or a close paraphrase. Sound Transit's col
 | [Metro Transit (Minneapolis-St. Paul)](https://metrotransit.org/holiday-fares) | Not listed | Listed as a holiday service day | Not listed | Listed as a holiday service day |
 | [Houston: Metropolitan Transit Authority of Harris County (METRO)](https://www.ridemetro.org/alerts/holiday-schedules) | Local Bus, Park & Ride and METRORail on a regular schedule | Local Bus and METRORail on a Sunday schedule; Park & Ride does not operate, except the 500 Downtown Direct on a Sunday schedule | Local Bus, Park & Ride and METRORail on a regular schedule | Not checked |
 | [Muni (San Francisco)](https://www.sfmta.com/getting-around/muni/routes-stops/muni-holiday-schedules) | No holiday schedule listed | Weekend Schedule | No holiday schedule listed | Not checked |
-| [Washington Metropolitan Area Transit Authority (WMATA)](https://www.wmata.com/events/christmas-day-2026.html) | Not yet posted | Metrorail 6 a.m. to midnight; Metrobus schedule to be determined (TBD) | Not yet posted | Not checked |
+| [Washington Metropolitan Area Transit Authority (WMATA)](https://www.wmata.com/events/christmas-day-2026.html) | Not yet posted | Metrorail 6 a.m. to midnight; Metrobus on a Sunday service schedule | Not yet posted | Not checked |
 
 *Sound Transit: "Additional service may be provided on ST Express and Link if resources allow."
 
@@ -186,7 +186,7 @@ TriMet says bus lines that normally do not run on Sundays are not in service on 
 
 ## What are Washington, Houston and San Francisco running on Christmas Day?
 
-WMATA lists Metrorail hours of 6 a.m. to midnight on Dec. 25, with the Red Line every 10 minutes and the Yellow, Green, Orange, Silver and Blue lines every 15 to 16 minutes. Metrobus is listed as "TBD", and WMATA says "Regular fares are in effect on holidays." WMATA's single-tracking notice, updated Dec. 4, 2026, says Yellow Line trains run every 8 minutes every day from Dec. 18 to 30 except Christmas Day, when they "will run every 16 minutes."
+WMATA lists Metrorail hours of 6 a.m. to midnight on Dec. 25, with the Red Line every 10 minutes and the Yellow, Green, Orange, Silver and Blue lines every 15 to 16 minutes. Metrobus is listed as "Sunday service", and WMATA says "Regular fares are in effect on holidays." WMATA's single-tracking notice, updated Dec. 4, 2026, says Yellow Line trains run every 8 minutes every day from Dec. 18 to 30 except Christmas Day, when they "will run every 16 minutes."
 
 Houston METRO runs Local Bus and METRORail on a Sunday schedule on Dec. 25. Park & Ride does not operate, except the 500 Downtown Direct, which runs on a Sunday schedule. All three services run on a regular schedule on Dec. 24 and Dec. 31.
 

@@ -3,7 +3,7 @@ title: "2027 Quarter Dates: Q1 Is Jan. 1 to Mar. 31, 90 Days"
 description: "The first quarter of 2027 runs Fri., Jan. 1 to Wed., Mar. 31, 90 days. See Q2 to Q4 with weekday counts, plus tax and federal fiscal quarters."
 type: explainer
 publishedAt: "2026-11-04T16:38:00-05:00"
-updatedAt: "2026-11-24T09:22:00-05:00"
+updatedAt: "2026-12-25T03:43:00-05:00"
 authors: [jessica-hartwell]
 category: calendar-guides
 keywords: ["2027 quarter dates", "q1 2027 dates", "when does q2 2027 start", "q4 2027 end date", "2027 quarters calendar"]
@@ -71,7 +71,7 @@ sources:
   - title: "About Form 1040-ES, Estimated Tax for Individuals"
     url: "https://www.irs.gov/forms-pubs/about-form-1040-es"
     publisher: "Internal Revenue Service"
-    date: "2026-11-04"
+    date: "2026-12-09"
   - title: "31 U.S.C. 1102, Fiscal year"
     url: "https://www.govinfo.gov/content/pkg/USCODE-2024-title31/html/USCODE-2024-title31-subtitleII-chap11-sec1102.htm"
     publisher: "U.S. Government Publishing Office"
@@ -117,7 +117,7 @@ The first half (H1) of the year, Jan. 1 to June 30, has 181 days. The second hal
 
 ## When are the IRS quarterly tax dates for 2027?
 
-They are not the calendar quarters. The IRS "About Form 1040-ES" page, last reviewed Sept. 17, 2026, still lists the 2026 form, so the IRS has not yet announced 2027 estimated tax dates. Last year's schedule is the guide. For tax year 2026, IRS Publication 505 gave four payment periods:
+They are not the calendar quarters. The IRS "About Form 1040-ES" page, last reviewed or updated Dec. 9, 2026, still lists only the 2026 form, so the IRS has not yet announced 2027 estimated tax dates. Last year's schedule is the guide. For tax year 2026, IRS Publication 505 gave four payment periods:
 
 | Tax year 2026 period | Due date |
 |---|---|

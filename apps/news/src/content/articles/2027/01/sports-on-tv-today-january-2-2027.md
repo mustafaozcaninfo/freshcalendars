@@ -1,9 +1,9 @@
 ---
 title: "Sports on TV Today, Jan. 2, 2027: NFL Saturday and Four Bowls"
-description: "Jan. 2, 2027: Citrus Bowl noon ET, NFL on NBC 4:30 p.m., Liberty Bowl 7:30, darts semifinals, World Juniors quarterfinals. Printable."
+description: "Jan. 2, 2027: Commanders at Jaguars 4:30 p.m. ET on NBC, Chiefs at Chargers 8 p.m. on Peacock, Citrus Bowl noon, Liberty Bowl 7:30. Printable."
 type: news
 publishedAt: "2026-12-21T17:11:00-05:00"
-updatedAt: "2026-12-21T17:11:00-05:00"
+updatedAt: "2026-12-25T03:06:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["sports on TV today", "sports on TV Saturday January 2 2027", "NFL Saturday games January 2", "Citrus Bowl 2027 time channel", "printable sports TV schedule"]
@@ -11,14 +11,14 @@ assets:
   overlay: true
   kicker: "Sports on TV, Sat., Jan. 2, 2027"
   date: "2027-01-02"
-  card: { top: "NFL on NBC and Peacock", big: "4:30 p.m. ET", bottom: "Citrus noon, Liberty 7:30 p.m." }
+  card: { top: "Commanders at Jaguars, NBC", big: "4:30 p.m. ET", bottom: "Chiefs at Chargers 8 p.m., Peacock" }
   printable:
     kit: watch-guide
     slug: sports-on-tv-saturday-january-2-2027
     group: sports-tv-2027
     title: "Sports on TV Saturday, Jan. 2, 2027"
     subtitle: "NFL, four bowls, darts and World Juniors in ET, CT, MT and PT"
-    note: "Source: NBC Sports Pressbox (May 11, 2026); ESPN Press Room (June 3, 2026); Ethos Citrus Bowl; SERVPRO First Responder Bowl; LSU Athletics; WFTV; NCAA.com (Dec. 6, 2026); Alexandra Palace (Nov. 18, 2026); NHL.com (Sept. 22, 2026). Time-zone conversions are ours."
+    note: "Source: NFL.com (Dec. 25, 2026); NBC Sports Pressbox (May 11, 2026); ESPN Press Room (June 3, 2026); Ethos Citrus Bowl; SERVPRO First Responder Bowl; LSU Athletics; WFTV; NCAA.com (Dec. 6, 2026); Alexandra Palace (Nov. 18, 2026); NHL.com (Sept. 22, 2026). Time-zone conversions are ours."
     description: "A sports on TV sheet for Saturday, Jan. 2, 2027: two NFL games, four bowls, darts semifinals and five World Juniors games with ET, CT, MT and PT times."
     alt: "Printable sports on TV sheet for Saturday, Jan. 2, 2027, listing twelve events with times in four zones and channels"
     data:
@@ -31,13 +31,12 @@ assets:
         - { start: "2027-01-02T14:30-06:00", title: "First Responder Bowl: Memphis vs. Louisiana Tech", detail: "Gerald J. Ford Stadium, Dallas", channel: "ABC", airing: live, src: 6, quote: ["will be played Saturday, Jan. 2, 2027", "set for 2:30 p.m. (CT) on ABC"] }
         - { start: "2027-01-02T15:30-05:00", title: "World Juniors: quarterfinal 2", detail: "Rogers Place, Edmonton", channel: "NHL Network", airing: live, src: 8, quote: ["Jan. 2", "3:30 p.m. ET"] }
         - { start: "2027-01-02T16:30-05:00", title: "Arizona Bowl: Ohio vs. North Dakota State", detail: "Casino Del Sol Stadium, Tucson", channel: "The CW", airing: live, src: 13, quote: ["Jan. 2", "4:30 p.m."] }
-        - { start: "2027-01-02T16:30-05:00", title: "NFL Week 17: teams not yet announced", detail: "Stadium not yet announced", channel: "NBC, Peacock", airing: live, src: 1, quote: "will be an afternoon matchup on NBC and Peacock at 4:30 p.m. ET on Jan. 2" }
+        - { start: "2027-01-02T16:30-05:00", title: "NFL Week 17: Commanders at Jaguars", detail: "EverBank Stadium, Jacksonville", channel: "NBC, Peacock", airing: live, src: 1, quote: "will be an afternoon matchup on NBC and Peacock at 4:30 p.m. ET on Jan. 2" }
         - { start: "2027-01-02T18:00-05:00", title: "World Juniors: quarterfinal 3", detail: "Marchant Crane Centrium, Red Deer", channel: "NHL Network", airing: live, src: 8, quote: ["Jan. 2", "6 p.m. ET"] }
         - { start: "2027-01-02T19:30-05:00", title: "AutoZone Liberty Bowl: LSU vs. Iowa State", detail: "Simmons Bank Liberty Stadium, Memphis", channel: "ABC", airing: live, src: 3, quote: ["LSU will face Iowa State in the AutoZone Liberty Bowl on Jan. 2", "7:30 p.m."] }
-        - { start: "2027-01-02T20:00-05:00", title: "NFL Week 17: teams not yet announced", detail: "Peacock NFL Exclusive", channel: "Peacock", airing: live, src: 1, quote: ["on Jan. 2", "will be followed by the Peacock NFL Exclusive at 8 p.m. ET"] }
+        - { start: "2027-01-02T20:00-05:00", title: "NFL Week 17: Chiefs at Chargers", detail: "SoFi Stadium; Peacock NFL Exclusive", channel: "Peacock", airing: live, src: 1, quote: ["on Jan. 2", "will be followed by the Peacock NFL Exclusive at 8 p.m. ET"] }
         - { start: "2027-01-02T20:30-05:00", title: "World Juniors: quarterfinal 4", detail: "Rogers Place, Edmonton", channel: "NHL Network", airing: live, src: 8, quote: ["Jan. 2", "8:30 p.m. ET"] }
       unconfirmed:
-        - { label: "NFL matchups", why: "Teams not yet announced as of Dec. 21, 2026" }
         - { label: "U.S. TV for the Premier League", why: "Not yet posted" }
 hero:
   src: ../../../../assets/news/sports-on-tv-today-january-2-2027/sports-on-tv-today-january-2-2027.webp
@@ -51,12 +50,12 @@ hero:
     author: "Chris Gent from Orlando, Fla., USA"
     authorUrl: "https://www.flickr.com/people/9127004@N06"
 summary:
-  - "NBC Sports has two NFL games on Saturday, Jan. 2, 2027: 4:30 p.m. Eastern Time (ET) on NBC and Peacock and 8 p.m. ET on Peacock. The teams are not yet announced."
+  - "Saturday, Jan. 2, 2027 has two National Football League (NFL) games: Commanders at Jaguars at 4:30 p.m. Eastern Time (ET) on NBC and Peacock and Chiefs at Chargers at 8 p.m. ET on Peacock."
   - "Four bowls: Citrus at noon ET, First Responder at 3:30 p.m. and Liberty, where Louisiana State University (LSU) plays Iowa State, at 7:30 p.m. on ABC, plus the Arizona Bowl at 4:30 p.m. on The CW."
   - "The World Junior Championship has four quarterfinals and a relegation game from 11 a.m. ET, on NHL Network in the United States."
 faq:
   - q: "Who is playing in the NFL on Saturday, Jan. 2, 2027?"
-    a: "The two matchups had not been named as of Dec. 21, 2026. NFL.com lists four candidate games, and two of them will move to Saturday."
+    a: "Commanders at Jaguars at 4:30 p.m. ET on NBC and Chiefs at Chargers at 8 p.m. ET on Peacock, per NFL.com. Rams at Buccaneers and Broncos at Patriots play Sunday, Jan. 3."
   - q: "What time is the Citrus Bowl?"
     a: "Noon ET on ABC, from Camping World Stadium in Orlando, with Oklahoma against Wisconsin."
   - q: "What channel is the Liberty Bowl on?"
@@ -71,7 +70,7 @@ sources:
   - title: "NFL 2026 schedule, Week 17"
     url: "https://www.nfl.com/schedules/2026/by-week/reg-17"
     publisher: "NFL.com"
-    date: "2026-12-21"
+    date: "2026-12-25"
   - title: "ESPN unveils 32-game college football Bowl Season slate for 2026-27 season"
     url: "https://espnpressroom.com/press-release/espn-unveils-32-game-college-football-bowl-season-slate-for-2026-27-season/"
     publisher: "ESPN Press Room"
@@ -137,7 +136,7 @@ downloads:
     pages: 1
 ---
 
-**Saturday, Jan. 2, 2027 has two NFL games, at 4:30 p.m. ET on NBC and Peacock and at 8 p.m. ET on Peacock, with teams not yet announced, per NBC Sports.** Four bowls are on: ABC carries the Citrus Bowl at noon ET, the First Responder Bowl at 3:30 p.m. and the Liberty Bowl, where Louisiana State University (LSU) plays Iowa State, at 7:30 p.m.; The CW has the Arizona Bowl at 4:30 p.m. The World Junior Championship plays its quarterfinals on NHL Network.
+**Saturday, Jan. 2, 2027 has two NFL games: Commanders at Jaguars at 4:30 p.m. ET on NBC and Peacock and Chiefs at Chargers at 8 p.m. ET on Peacock, per NFL.com.** Four bowls are on: ABC carries the Citrus Bowl at noon ET, the First Responder Bowl at 3:30 p.m. and the Liberty Bowl, where Louisiana State University (LSU) plays Iowa State, at 7:30 p.m.; The CW has the Arizona Bowl at 4:30 p.m. The World Junior Championship plays its quarterfinals on NHL Network.
 
 | ET | CT | MT | PT | Game | TV (U.S.) |
 |---|---|---|---|---|---|
@@ -147,29 +146,25 @@ downloads:
 | 2:30 p.m. | 1:30 p.m. | 12:30 p.m. | 11:30 a.m. | [Professional Darts Corporation (PDC) World Darts Championship semifinals, Alexandra Palace, London](https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/) | not confirmed |
 | 3:30 p.m. | 2:30 p.m. | 1:30 p.m. | 12:30 p.m. | [First Responder Bowl: Memphis vs. Louisiana Tech, Dallas](https://www.firstresponderbowl.com/news/2026/6/3/servpro-first-responder-bowl-to-be-played-saturday-january-2) | ABC |
 | 3:30 p.m. | 2:30 p.m. | 1:30 p.m. | 12:30 p.m. | [World Juniors: quarterfinal 2, Edmonton](https://www.nhl.com/news/2027-world-junior-championship-schedule-announced) | NHL Network |
-| 4:30 p.m. | 3:30 p.m. | 2:30 p.m. | 1:30 p.m. | [NFL: teams not yet announced](https://www.nbcsports.com/pressbox/press-releases/nbc-sports-acquires-extra-nfl-week-17-regular-season-game-to-be-played-saturday-jan-2-2027-at-4-30-pm-et-on-nbc-and-peacock) | NBC, Peacock |
+| 4:30 p.m. | 3:30 p.m. | 2:30 p.m. | 1:30 p.m. | [NFL: Commanders at Jaguars, Jacksonville](https://www.nfl.com/schedules/2026/by-week/reg-17) | NBC, Peacock |
 | 4:30 p.m. | 3:30 p.m. | 2:30 p.m. | 1:30 p.m. | [Arizona Bowl: Ohio vs. North Dakota State, Tucson](https://www.ncaa.com/news/football/article/2026-12-06/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times) | The CW |
 | 6:00 p.m. | 5:00 p.m. | 4:00 p.m. | 3:00 p.m. | [World Juniors: quarterfinal 3, Red Deer](https://www.nhl.com/news/2027-world-junior-championship-schedule-announced) | NHL Network |
 | 7:30 p.m. | 6:30 p.m. | 5:30 p.m. | 4:30 p.m. | [AutoZone Liberty Bowl: LSU vs. Iowa State, Memphis](https://lsusports.net/news/2026/12/06/lsu-to-face-iowa-state-in-2027-liberty-bowl) | ABC |
-| 8:00 p.m. | 7:00 p.m. | 6:00 p.m. | 5:00 p.m. | [NFL: teams not yet announced](https://www.nbcsports.com/pressbox/press-releases/nbc-sports-acquires-extra-nfl-week-17-regular-season-game-to-be-played-saturday-jan-2-2027-at-4-30-pm-et-on-nbc-and-peacock) | Peacock |
+| 8:00 p.m. | 7:00 p.m. | 6:00 p.m. | 5:00 p.m. | [NFL: Chiefs at Chargers, Inglewood](https://www.nfl.com/schedules/2026/by-week/reg-17) | Peacock |
 | 8:30 p.m. | 7:30 p.m. | 6:30 p.m. | 5:30 p.m. | [World Juniors: quarterfinal 4, Edmonton](https://www.nhl.com/news/2027-world-junior-championship-schedule-announced) | NHL Network |
 
 Central Time (CT) is one hour behind ET, Mountain Time (MT) two hours and Pacific Time (PT) three hours. We worked out the time-zone columns from the start times in the linked sources.
 
-## NFL Week 17 on Saturday: four candidates for two TV slots
+## NFL Week 17 on Saturday: Commanders at Jaguars and Chiefs at Chargers
 
-[NBC Sports' May 11, 2026 release](https://www.nbcsports.com/pressbox/press-releases/nbc-sports-acquires-extra-nfl-week-17-regular-season-game-to-be-played-saturday-jan-2-2027-at-4-30-pm-et-on-nbc-and-peacock) sets an afternoon matchup on NBC and Peacock at 4:30 p.m. ET, followed by the Peacock NFL Exclusive at 8 p.m. ET. The Peacock game will also be broadcast on NBC stations in the competing teams' markets.
+[NFL.com's Week 17 schedule](https://www.nfl.com/schedules/2026/by-week/reg-17), read Dec. 25, 2026, lists Commanders at Jaguars on Saturday, Jan. 2, at 4:30 p.m. ET on NBC. [NBC Sports' May 11, 2026 release](https://www.nbcsports.com/pressbox/press-releases/nbc-sports-acquires-extra-nfl-week-17-regular-season-game-to-be-played-saturday-jan-2-2027-at-4-30-pm-et-on-nbc-and-peacock) puts that afternoon game on NBC and Peacock, followed by the Peacock NFL Exclusive at 8 p.m. ET, which NFL.com lists as Chiefs at Chargers. The Peacock game will also be broadcast on NBC stations in the competing teams' markets.
 
-[NFL.com's Week 17 page](https://www.nfl.com/schedules/2026/by-week/reg-17) says two of four designated matchups will be played Saturday, with dates and start times to be announced later. The two not picked play Sunday, Jan. 3.
+| Saturday game | Venue | Kickoff (ET) | TV |
+|---|---|---|---|
+| Commanders at Jaguars | EverBank Stadium | 4:30 p.m. | NBC, Peacock |
+| Chiefs at Chargers | SoFi Stadium | 8 p.m. | Peacock |
 
-| Candidate game | Venue | Saturday slot |
-|---|---|---|
-| Commanders at Jaguars | EverBank Stadium | not yet announced |
-| Chiefs at Chargers | SoFi Stadium | not yet announced |
-| Broncos at Patriots | Gillette Stadium | not yet announced |
-| Rams at Buccaneers | Raymond James Stadium | not yet announced |
-
-The rest of the week is in the [NFL Week 17 schedule and pick'em sheet](/news/nfl-week-17-schedule-2026-printable-pick-em-sheet-game-times/).
+The other two designated games, Broncos at Patriots and Rams at Buccaneers, play Sunday, Jan. 3, per NFL.com. The rest of the week is in the [NFL Week 17 schedule and pick'em sheet](/news/nfl-week-17-schedule-2026-printable-pick-em-sheet-game-times/).
 
 ## Four bowls on ABC and The CW: Citrus to Liberty
 
@@ -216,4 +211,4 @@ Neither [the ABC/ESPN list on NBA.com](https://www.nba.com/news/every-nba-game-o
 
 ## Free printable for Saturday's games
 
-The printable lists the two NFL slots, the four bowls, the darts semifinals and the five World Juniors games in ET, CT, MT and PT, with a pick column. Write the NFL teams in once they are named, and keep the sheet with the [January 2027 printable calendar](/january-calendars.html) or a [printable weekly calendar](/printable-weekly-calendar.html).
+The printable lists the two NFL slots, the four bowls, the darts semifinals and the five World Juniors games in ET, CT, MT and PT, with a pick column. Keep the sheet with the [January 2027 printable calendar](/january-calendars.html) or a [printable weekly calendar](/printable-weekly-calendar.html).

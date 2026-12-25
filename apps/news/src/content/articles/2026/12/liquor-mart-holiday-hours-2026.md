@@ -1,8 +1,9 @@
 ---
-title: "Liquor Mart Christmas Hours 2026: 64 Stores Close 6 p.m. Dec. 24"
-description: "All 64 Manitoba Liquor Marts close at 6 p.m. Dec. 24 and are closed Dec. 25. Every store's hours for Dec. 24-27 in one table, plus a printable."
+title: "Liquor Mart Christmas Hours 2026: All 64 Stores Closed Dec. 25"
+description: "All 64 Manitoba Liquor Marts are closed Dec. 25; they closed at 6 p.m. Dec. 24. Every store's hours for Dec. 24-27 in one table, plus a printable."
 type: news
 publishedAt: "2026-12-10T06:42:00-05:00"
+updatedAt: "2026-12-25T04:08:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 dateline: "Winnipeg"
@@ -11,7 +12,7 @@ assets:
   overlay: true
   kicker: "Liquor Marts, Christmas 2026"
   date: "2026-12-24"
-  card: { top: "Christmas Eve", big: "Close 6 p.m.", bottom: "Closed Dec. 25" }
+  card: { top: "Christmas Day, Fri. Dec. 25", big: "Closed", bottom: "All 64 stores" }
   printable:
     kit: fact-table
     slug: liquor-mart-holiday-hours-2026-checklist
@@ -49,7 +50,7 @@ assets:
 hero:
   src: ../../../../assets/news/liquor-mart-holiday-hours-2026/liquor-mart-holiday-hours-2026.webp
   alt: "A Liquor Mart store in Winnipeg, Manitoba, a file photo for Liquor Mart Christmas hours 2026"
-  caption: "File photo of a Liquor Mart in Winnipeg. All Manitoba Liquor Marts close at 6 p.m. on Dec. 24, 2026."
+  caption: "File photo of a Liquor Mart in Winnipeg. All Manitoba Liquor Marts closed at 6 p.m. on Dec. 24, 2026."
   credit: "Photo: Ccyyrree / Wikimedia Commons, cropped, edited"
   license:
     name: "CC0"
@@ -58,17 +59,17 @@ hero:
     author: "Ccyyrree"
     authorUrl: "https://commons.wikimedia.org/wiki/User:Ccyyrree"
 summary:
-  - "All 64 Liquor Marts (37 in Winnipeg, 4 in Brandon, 23 in rural Manitoba) close at 6 p.m. on Thursday, Dec. 24, 2026."
   - "Every Liquor Mart is closed on Friday, Dec. 25, 2026."
+  - "All 64 Liquor Marts (37 in Winnipeg, 4 in Brandon, 23 in rural Manitoba) closed at 6 p.m. on Thursday, Dec. 24, 2026."
   - "On Saturday, Dec. 26 and Sunday, Dec. 27, most Winnipeg and Brandon stores are open 11 a.m.-6 p.m.; True North Square is closed both days."
   - "Hours for Dec. 28 to Jan. 2, 2027 were not yet posted on Dec. 10; the page shows three weeks at a time."
 faq:
   - q: "Are Liquor Marts open on Christmas Eve 2026?"
-    a: "Yes, until 6 p.m. on Thursday, Dec. 24. Winnipeg and Brandon stores open at 8 a.m. (Northgate at 10 a.m.); rural stores open at 9 or 10 a.m."
+    a: "Yes, until 6 p.m. on Thursday, Dec. 24. Winnipeg and Brandon stores opened at 8 a.m. (Northgate at 10 a.m.); rural stores opened at 9 or 10 a.m."
   - q: "Are Liquor Marts open on Boxing Day 2026?"
     a: "Yes, with shorter hours, except True North Square in Winnipeg, which is closed Dec. 26 and 27. Winnipeg and Brandon stores run 11 a.m.-6 p.m.; rural hours vary by town."
   - q: "What are Liquor Mart hours in Winnipeg in December 2026?"
-    a: "Winnipeg stores are on 9 a.m.-11 p.m. hours Dec. 21-23, with a few earlier closings, then 8 a.m.-6 p.m. on Dec. 24. The table above lists each store."
+    a: "Winnipeg stores were on 9 a.m.-11 p.m. hours Dec. 21-23, with a few earlier closings, then 8 a.m.-6 p.m. on Dec. 24. The table above lists each store."
   - q: "Are Liquor Marts open on New Year's Eve 2026?"
     a: "Not yet posted. The Liquor Marts page showed hours only through Sunday, Dec. 27 on Dec. 10, and adds a week at a time."
   - q: "Does Manitoba law close stores on Christmas Day?"
@@ -110,7 +111,7 @@ downloads:
 draft: false
 ---
 
-All 64 Liquor Marts in Manitoba close at 6 p.m. on Thursday, Dec. 24, 2026, and every one is closed on Christmas Day, according to the Manitoba Liquor & Lotteries "Liquor Marts Hours of Operation" page, read Dec. 10, 2026. The page lists each store's hours for Dec. 7 to Dec. 27.
+Every Liquor Mart in Manitoba is closed on Christmas Day, Friday, Dec. 25, 2026, and all 64 closed at 6 p.m. on Thursday, Dec. 24, according to the Manitoba Liquor & Lotteries "Liquor Marts Hours of Operation" page, read Dec. 10, 2026. The page lists each store's hours for Dec. 7 to Dec. 27.
 
 ## Liquor Mart hours Dec. 24 to 27 by region
 
@@ -128,7 +129,7 @@ All but one Winnipeg store and all four Brandon stores. True North Square in Win
 
 ## Liquor Mart hours Dec. 21 to 23 before the holiday
 
-The week before Christmas runs longer hours. Most Winnipeg stores are listed at 9 a.m.-11 p.m. on Dec. 21, 22 and 23, and all four Brandon stores are listed at 9 a.m.-11 p.m. Some Winnipeg stores close earlier on those days:
+The week before Christmas ran longer hours. Most Winnipeg stores were listed at 9 a.m.-11 p.m. on Dec. 21, 22 and 23, and all four Brandon stores were listed at 9 a.m.-11 p.m. Some Winnipeg stores closed earlier on those days:
 
 - Gateway and Main & Pritchard: 9 a.m.-10 p.m. on all three days. Sargent Avenue and St. Annes: 9 a.m.-10 p.m. on Dec. 21 and 22, then 9 a.m.-11 p.m. on Dec. 23.
 - Hargrave & Ellice: 9 a.m.-9 p.m.
@@ -230,11 +231,10 @@ No. The Government of Manitoba's Employment Standards fact sheet "Sunday and Hol
 
 For other provinces, see [what is open on Christmas and Boxing Day 2026 in Canada by province](/news/whats-open-christmas-boxing-day-2026-canada-by-province/), the [Liquor Control Board of Ontario (LCBO) holiday hours](/news/lcbo-christmas-and-new-year-hours-2026/) and the [Société des alcools du Québec (SAQ) holiday hours in Quebec](/news/saq-holiday-hours-2026/).
 
-## What to do before Dec. 24
+## What to check for Dec. 26 and 27
 
-- Find your store in the table and note its Dec. 24 closing time, 6 p.m. at every store.
-- Plan Christmas Day purchases for Dec. 24 or earlier; every store is closed on Dec. 25.
-- If you shop Dec. 26 or 27, check your store's row, because rural hours differ and True North Square is closed.
+- Every store is closed on Fri., Dec. 25; Dec. 24 closing was 6 p.m. at every store.
+- If you shop Dec. 26 or 27, find your store in the table and check your store's row, because rural hours differ and True North Square is closed.
 - Check liquormarts.ca/hours again for the Dec. 28 to Jan. 2 rows.
 
 ## Free printable: Liquor Mart holiday hours 2026

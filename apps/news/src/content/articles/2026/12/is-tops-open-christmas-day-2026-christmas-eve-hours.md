@@ -1,9 +1,9 @@
 ---
-title: "Is Tops Open on Christmas Day 2026? No; Stores Close 7 p.m. Dec. 24"
-description: "Tops Markets says every store closes at 7 p.m. Dec. 24 and stays closed Dec. 25. A Dec. 24-26 table of what is confirmed and a free holiday planner."
+title: "Is Tops Open on Christmas Day 2026? No; Closed Dec. 25, Reopen Dec. 26"
+description: "Tops Markets says every store stays closed Dec. 25 and reopens Dec. 26; Dec. 24 closing was 7 p.m. A Dec. 24-26 table and a free holiday planner."
 type: news
 publishedAt: "2026-12-20T20:38:00-05:00"
-updatedAt: "2026-12-20T20:38:00-05:00"
+updatedAt: "2026-12-25T03:45:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["is tops open on christmas day 2026", "tops markets christmas eve hours 2026", "tops friendly markets holiday hours", "is tops open christmas eve"]
@@ -11,7 +11,7 @@ assets:
   overlay: true
   kicker: "Tops Markets, Christmas 2026"
   date: "2026-12-25"
-  card: { top: "Christmas Day, Fri., Dec. 25", big: "Closed", bottom: "Dec. 24: close at 7 p.m." }
+  card: { top: "Christmas Day, Fri., Dec. 25", big: "Closed", bottom: "Reopens Sat., Dec. 26" }
   printable:
     kit: holiday-planner
     slug: tops-christmas-2026-holiday-planner
@@ -28,8 +28,6 @@ assets:
         - { name: "Christmas Day, Fri., Dec. 25", status: closed, detail: "All stores closed", src: 1, quote: "remain closed on Friday, Dec. 25" }
         - { name: "Sat., Dec. 26", status: open, detail: "Regular hours; check your store", src: 1, quote: "reopen regular hours on Saturday, Dec. 26" }
       tasks:
-        - { daysBefore: 4, task: "Dec. 21: look up your store's regular hours in the store locator" }
-        - { daysBefore: 1, task: "Dec. 24: shop before the 7 p.m. close" }
         - { daysBefore: 0, task: "Dec. 25: all Tops stores are closed" }
       fill: ["Store address", "Regular hours", "Pharmacy hours", "Fuel station hours"]
       unconfirmed:
@@ -48,7 +46,7 @@ hero:
     author: "G. Edward Johnson"
     authorUrl: "https://commons.wikimedia.org/wiki/User:Lorax"
 summary:
-  - "Tops Markets says all stores close at 7 p.m. on Thursday, Dec. 24, stay closed on Friday, Dec. 25 and reopen regular hours on Saturday, Dec. 26."
+  - "Tops Markets says all stores stay closed on Friday, Dec. 25 and reopen regular hours on Saturday, Dec. 26; it said stores close at 7 p.m. on Thursday, Dec. 24."
   - "Tops has not posted a Dec. 24 opening time, pharmacy or fuel station holiday hours, or New Year's hours."
   - "On Thanksgiving, Nov. 26, 2026, Tops said most locations would be open 7 a.m. to 4 p.m.; for Christmas it lists every store as closed."
   - "Tops lists 146 stores, 5 Xpress stores and 55 pharmacies in New York, Pennsylvania and Vermont."
@@ -56,7 +54,7 @@ faq:
   - q: "Is Tops open on Christmas Day 2026?"
     a: "No. Tops Markets says all stores remain closed on Friday, Dec. 25 and reopen regular hours on Saturday, Dec. 26."
   - q: "What time does Tops close on Christmas Eve 2026?"
-    a: "7 p.m. on Thursday, Dec. 24, according to the notice on topsmarkets.com. Tops has not posted an opening time for that day."
+    a: "Tops Markets said all stores close at 7 p.m. on Thursday, Dec. 24, according to the notice on topsmarkets.com. Tops had not posted an opening time for that day."
   - q: "Are Tops pharmacies open on Christmas?"
     a: "Tops has not posted pharmacy holiday hours for Dec. 24 to 26. Call your store's pharmacy."
   - q: "Is Tops open on New Year's Day 2027?"
@@ -92,7 +90,7 @@ downloads:
 draft: false
 ---
 
-**Tops Markets says all of its stores close at 7 p.m. on Thursday, Dec. 24, 2026, stay closed on Friday, Dec. 25 and reopen on Saturday, Dec. 26, according to the notice on topsmarkets.com read Dec. 20.**
+**Tops Markets says all of its stores stay closed on Friday, Dec. 25, 2026 and reopen on Saturday, Dec. 26; the notice on topsmarkets.com, read Dec. 20, also said stores close at 7 p.m. on Thursday, Dec. 24.**
 
 ## Tops hours for Dec. 24, 25 and 26
 
@@ -112,7 +110,7 @@ Thanksgiving was different. Tops' [Thanksgiving page](https://www.topsmarkets.co
 
 ## What time does Tops open on Christmas Eve?
 
-Tops has not said. Only the 7 p.m. close is posted. Look up your store's regular hours in the store locator on topsmarkets.com and plan to be done well before 7 p.m.
+Tops did not say. Only the 7 p.m. close was posted. The store locator on topsmarkets.com has each store's regular hours.
 
 ## Are Tops pharmacies and fuel stations open on Christmas?
 
@@ -126,12 +124,11 @@ Not announced. The notice stops at Dec. 26. New Year's Eve is Thursday, Dec. 31,
 
 On its [About Us page](https://www.topsmarkets.com/AboutUs/), Tops says it is headquartered in Williamsville, New York, and operates 146 stores, 5 Xpress stores and 55 pharmacies across New York, Pennsylvania and Vermont, including one franchise location.
 
-## Plan your Tops shopping before Dec. 24
+## Plan your Tops shopping for Dec. 25 and 26
 
-1. Find your store in the Tops store locator and note its regular hours.
-2. Finish shopping before the 7 p.m. close on Dec. 24.
-3. Skip Dec. 25; every store is closed.
-4. Call the pharmacy if you need a prescription that week.
+1. Skip Dec. 25; every store is closed.
+2. Find your store in the Tops store locator and note its regular hours for Saturday, Dec. 26.
+3. Call the pharmacy if you need a prescription; Tops had not posted pharmacy holiday hours as of Dec. 20.
 
 ## Print the Tops Christmas planner
 

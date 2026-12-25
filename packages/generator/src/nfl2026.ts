@@ -26,7 +26,7 @@ const DIVISION: Record<string, string> = {
   ATL: "NFC South", CAR: "NFC South", NO: "NFC South", TB: "NFC South", ARI: "NFC West", LAR: "NFC West", SF: "NFC West", SEA: "NFC West",
 };
 /** English-language US networks; the Spanish simulcasts stay in the CSV. */
-const TV: Record<string, string> = { FOX: "FOX", CBS: "CBS", NBC: "NBC", ESPN: "ESPN", ESPN2: "ESPN2", ABC: "ABC", "Prime Video": "Prime Video", NETFLIX: "Netflix", "NFL NETWORK": "NFL Network" };
+const TV: Record<string, string> = { FOX: "FOX", CBS: "CBS", NBC: "NBC", ESPN: "ESPN", ESPN2: "ESPN2", ABC: "ABC", "Prime Video": "Prime Video", NETFLIX: "Netflix", "NFL NETWORK": "NFL Network", PEACOCK: "Peacock" };
 
 const MON = ["Jan.", "Feb.", "March", "April", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec."];
 const WD = ["Sun.", "Mon.", "Tue.", "Wed.", "Thu.", "Fri.", "Sat."];

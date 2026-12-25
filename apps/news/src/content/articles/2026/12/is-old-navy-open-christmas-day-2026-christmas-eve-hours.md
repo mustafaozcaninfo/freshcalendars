@@ -1,9 +1,9 @@
 ---
-title: "Is Old Navy Open on Christmas Day 2026? Not Posted; 2025 Closed"
-description: "Old Navy has not posted 2026 Christmas hours. Stores were closed Dec. 25, 2025, and holiday returns run through Jan. 15, 2027. Table and printable card."
+title: "Is Old Navy Open on Christmas Day 2026? Not Posted Dec. 5; 2025 Closed"
+description: "Old Navy had not posted 2026 Christmas hours by Dec. 5. Stores were closed Dec. 25, 2025; holiday returns run to Jan. 15, 2027. Table and card."
 type: news
 publishedAt: "2026-12-05T06:10:00-05:00"
-updatedAt: "2026-12-05T06:10:00-05:00"
+updatedAt: "2026-12-25T03:45:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["is old navy open on christmas day 2026", "old navy christmas eve hours 2026", "old navy holiday return policy 2026", "is old navy open dec 26"]
@@ -29,10 +29,10 @@ assets:
         - { key: y2026, label: "2026" }
         - { key: mine, label: "My store" }
       rows:
-        - cells: { day: "Christmas Eve, Thu., Dec. 24, 2026", y2025: "Gap Inc. says open, hours vary by store; no national 2025 time confirmed", y2026: "Not yet announced", mine: "________" }
+        - cells: { day: "Christmas Eve, Thu., Dec. 24, 2026", y2025: "Gap Inc. says open, hours vary by store; no national 2025 time confirmed", y2026: "Not announced as of Dec. 5", mine: "________" }
           src: 3
           quote: "We are open on Christmas Eve, December 24, but store hours vary by location."
-        - cells: { day: "Christmas Day, Fri., Dec. 25, 2026", y2025: "Thu., Dec. 25, 2025: closed (ABC7, CBS 8)", y2026: "Not yet announced", mine: "________" }
+        - cells: { day: "Christmas Day, Fri., Dec. 25, 2026", y2025: "Thu., Dec. 25, 2025: closed (ABC7, CBS 8)", y2026: "Not announced as of Dec. 5", mine: "________" }
           src: 3
           quote: "our stores will be closed on Christmas, December 25."
         - cells: { day: "Return deadline, Fri., Jan. 15, 2027", y2025: "Purchases Oct. 15 to Dec. 24 may be returned through Jan. 15", y2026: "Dates read for this season", mine: "________" }
@@ -40,8 +40,8 @@ assets:
           quote: "Items purchased online or in stores between October 15 and December 24 may be returned through January 15 the following year"
       note: "Write your store's hours in the last column once it posts them. Check the store locator on oldnavy.gap.com."
       unconfirmed:
-        - { label: "Sat., Dec. 26, 2026 hours", why: "Not yet announced" }
-        - { label: "Christmas Eve 2026 closing time", why: "Not yet announced" }
+        - { label: "Sat., Dec. 26, 2026 hours", why: "Not announced as of Dec. 5" }
+        - { label: "Christmas Eve 2026 closing time", why: "Not announced as of Dec. 5" }
 hero:
   src: ../../../../assets/news/is-old-navy-open-christmas-day-2026-christmas-eve-hours/is-old-navy-open-christmas-day-2026-christmas-eve-hours.webp
   alt: "An Old Navy store at Montrose Crossing in North Bethesda, Maryland, a file photo for is Old Navy open on Christmas Day 2026"
@@ -60,11 +60,11 @@ summary:
   - "Gap's return policy page says purchases from Oct. 15 to Dec. 24 may be returned through Jan. 15 the following year, which reads as Fri., Jan. 15, 2027 for this season."
 faq:
   - q: "Is Old Navy open on Christmas Day 2026?"
-    a: "Not yet announced. ABC7 and CBS 8 listed Old Navy as closed on Christmas Day 2025."
+    a: "Not announced as of Dec. 5, 2026. ABC7 and CBS 8 listed Old Navy as closed on Christmas Day 2025."
   - q: "What time does Old Navy close on Christmas Eve 2026?"
-    a: "Not yet announced. Gap Inc. said in 2020 that store hours vary by location on Dec. 24."
+    a: "Not announced as of Dec. 5, 2026. Gap Inc. said in 2020 that store hours vary by location on Dec. 24."
   - q: "Is Old Navy open on Dec. 26?"
-    a: "Not yet announced. No 2025 hours for Dec. 26 are confirmed either."
+    a: "Not announced as of Dec. 5, 2026. No 2025 hours for Dec. 26 are confirmed either."
   - q: "What is Old Navy's holiday return deadline?"
     a: "Gap's return policy page says purchases from Oct. 15 to Dec. 24 may be returned through Jan. 15 the following year. For this season that is Fri., Jan. 15, 2027."
 sources:
@@ -115,24 +115,24 @@ The middle column is last year's report and Gap Inc.'s standing policy, not a 20
 
 | Date | What was reported (2025 and earlier) | 2026 status | Source |
 |---|---|---|---|
-| Thu., Dec. 24, 2026, Christmas Eve | Gap Inc. said in 2020 its stores are open on Dec. 24, with hours that vary by location. No national 2025 closing time is confirmed | Not yet announced | Gap Inc., Oct. 27, 2020 |
-| Fri., Dec. 25, 2026, Christmas Day | Closed on Thu., Dec. 25, 2025 (ABC7, CBS 8). Gap Inc. said in 2020 its stores close on Dec. 25 | Not yet announced | ABC7, CBS 8, Gap Inc. |
-| Sat., Dec. 26, 2026 | Not confirmed | Not yet announced | None |
+| Thu., Dec. 24, 2026, Christmas Eve | Gap Inc. said in 2020 its stores are open on Dec. 24, with hours that vary by location. No national 2025 closing time is confirmed | Not announced as of Dec. 5 | Gap Inc., Oct. 27, 2020 |
+| Fri., Dec. 25, 2026, Christmas Day | Closed on Thu., Dec. 25, 2025 (ABC7, CBS 8). Gap Inc. said in 2020 its stores close on Dec. 25 | Not announced as of Dec. 5 | ABC7, CBS 8, Gap Inc. |
+| Sat., Dec. 26, 2026 | Not confirmed | Not announced as of Dec. 5 | None |
 | Fri., Jan. 15, 2027, holiday return deadline | Purchases from Oct. 15 to Dec. 24 may be returned through Jan. 15 the following year | Dates read for this season | Gap return policy page |
 
 ## Is Old Navy open on Christmas Day 2026?
 
-Not yet announced. For Thursday, Dec. 25, 2025, ABC7 (KGO-TV) listed Old Navy and Gap under "Stores that will be closed on Christmas Day 2025" in a story dated Dec. 23, 2025. CBS 8 in San Diego listed both under "Stores closed on Christmas Day" on Dec. 22, 2025. Two separate newsrooms agree on last year.
+Not announced as of Dec. 5, 2026. For Thursday, Dec. 25, 2025, ABC7 (KGO-TV) listed Old Navy and Gap under "Stores that will be closed on Christmas Day 2025" in a story dated Dec. 23, 2025. CBS 8 in San Diego listed both under "Stores closed on Christmas Day" on Dec. 22, 2025. Two separate newsrooms agree on last year.
 
-Gap Inc. has also put the policy in writing. Its holiday shopping guide of Oct. 27, 2020 says: "our stores will be closed on Christmas, December 25." That guide is six years old, so it shows the company's pattern and does not confirm [Christmas Day 2026](/when-is/christmas-day/). The first hours notice for this year will appear on oldnavy.gap.com or in the Gap Inc. newsroom.
+Gap Inc. has also put the policy in writing. Its holiday shopping guide of Oct. 27, 2020 says: "our stores will be closed on Christmas, December 25." That guide is six years old, so it shows the company's pattern and does not confirm [Christmas Day 2026](/when-is/christmas-day/). No hours notice for this year had appeared on oldnavy.gap.com or in the Gap Inc. newsroom as of Dec. 5, 2026.
 
 ## What are Old Navy's Christmas Eve hours in 2026?
 
-Not yet announced. The same 2020 guide says: "We are open on Christmas Eve, December 24, but store hours vary by location." No two newsrooms confirmed a national closing time for Christmas Eve 2025, so none is printed here. A [Christmas Eve](/when-is/christmas-eve/) 2026 visit needs a check of the individual store's page.
+Not announced as of Dec. 5, 2026. The same 2020 guide says: "We are open on Christmas Eve, December 24, but store hours vary by location." No two newsrooms confirmed a national closing time for Christmas Eve 2025, so none is printed here. For [Christmas Eve](/when-is/christmas-eve/) 2026, the individual store's page was the place to check.
 
 ## Is Old Navy open on Dec. 26, 2026?
 
-Not yet announced, and no 2025 hours for the day after Christmas are confirmed. Dec. 26, 2026 is a Saturday.
+Not announced as of Dec. 5, 2026, and no 2025 hours for the day after Christmas are confirmed. Dec. 26, 2026 is a Saturday.
 
 ## How long do Old Navy holiday returns last in 2026?
 
@@ -144,7 +144,7 @@ Outside that window, the page says returns are accepted within "30 days from del
 
 Gap Inc.'s third-quarter fiscal 2026 results, filed as Exhibit 99.1 to a Form 8-K with the U.S. Securities and Exchange Commission (SEC) and dated Nov. 19, 2026, list Old Navy North America at 1,244 company-operated stores at the end of the quarter on Oct. 31, 2026. Gap Inc. had 2,482 company-operated stores in total. Hours vary by location.
 
-## Old Navy Christmas details not yet announced
+## Old Navy Christmas details not announced as of Dec. 5
 
 - Hours for Dec. 24, 25 and 26, 2026
 - The Christmas Eve 2026 closing time

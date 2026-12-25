@@ -1,9 +1,9 @@
 ---
-title: "Is Safeway Open on Christmas Day 2026? Hours Not Yet Posted"
-description: "Safeway has not posted Dec. 24-26, 2026 hours. In 2025 most stores closed on Dec. 25 and some opened. A table by day, the meal lead time and an hours card."
+title: "Is Safeway Open on Christmas Day 2026? Hours Vary by Store"
+description: "Safeway itself has not posted 2026 hours; ABC News and FOX 29 report Christmas Day status varies by store. A table by day, 2025 reports and an hours card."
 type: news
 publishedAt: "2026-12-01T08:40:00-05:00"
-updatedAt: "2026-12-01T08:40:00-05:00"
+updatedAt: "2026-12-25T03:30:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["is safeway open on christmas day 2026", "safeway christmas eve hours 2026", "safeway christmas dinner order 2026", "safeway hours dec 26 2026"]
@@ -11,21 +11,27 @@ assets:
   overlay: true
   kicker: "Safeway, Christmas 2026"
   date: "2026-12-25"
-  card: { top: "Safeway on Christmas Day, 2025", big: "Varied", bottom: "2026 hours not yet announced" }
+  card: { top: "Safeway on Christmas Day, 2025", big: "Varies", bottom: "Per news reports; Safeway has not posted" }
   printable:
     kit: fact-table
     slug: safeway-christmas-hours-2026
     group: safeway-hours-2026
-    title: "Safeway Christmas Hours 2026: What Was Reported for 2025"
-    subtitle: "Safeway had not posted 2026 hours as of Dec. 1, 2026; last year's reports and a line for your store"
-    note: "Source: Associated Press via Fortune, Dec. 22, 2025; Parade via AOL, Dec. 23, 2025; KTVU FOX 2, Dec. 25, 2025; Safeway Thanksgiving dinner help page, 2026. Reports are from 2025; Safeway 2026 hours were not posted as of Dec. 1, 2026."
-    description: "One-page Safeway Christmas card: what newsrooms reported for Christmas Eve and Christmas Day in 2025, with 2026 hours not yet announced."
-    alt: "Printable Safeway Christmas hours card listing 2025 reports for Christmas Eve and Christmas Day, with 2026 hours not yet announced"
+    title: "Safeway Christmas Hours 2026: News Reports for 2026 and 2025"
+    subtitle: "News reports for 2026 and 2025; Safeway had not posted 2026 hours as of Dec. 1, 2026"
+    note: "Source: ABC News and FOX 29, Dec. 21, 2026; Associated Press via Fortune, Dec. 22, 2025; Parade via AOL, Dec. 23, 2025; KTVU FOX 2, Dec. 25, 2025; Safeway Thanksgiving dinner help page, 2026. 2026 status is from news reports; Safeway 2026 hours were not posted as of Dec. 1, 2026."
+    description: "One-page Safeway Christmas card: what newsrooms reported for Christmas Eve and Christmas Day in 2026 and 2025; Safeway has not posted 2026 hours."
+    alt: "Printable Safeway Christmas hours card listing 2025 reports for Christmas Eve and Christmas Day, with 2026 status from news reports"
     data:
       columns:
         - { key: item, label: "Item" }
         - { key: hours, label: "Reported" }
       rows:
+        - cells: { item: "Stores, Christmas Eve, Dec. 24, 2026 (FOX 29)", hours: "Open, reduced hours, by store" }
+          src: 9
+          quote: "Stores will be open on Christmas Eve at reduced hours."
+        - cells: { item: "Stores, Christmas Day, Dec. 25, 2026 (ABC News)", hours: "Select stores open, reduced hours" }
+          src: 8
+          quote: "Select locations open with reduced hours and vary by store."
         - cells: { item: "Stores, Christmas Eve, Dec. 24, 2025 (Parade)", hours: "Most open, hours vary by store" }
           src: 2
           quote: "Most Safeways will remain open on Christmas Eve, though hours may vary by location."
@@ -40,7 +46,7 @@ assets:
           quote: "Each option requires 72 hours to prepare, and are available on our holiday meals page."
       note: "Write your store's hours for Thu., Dec. 24, Fri., Dec. 25 and Sat., Dec. 26, 2026, and its pharmacy hours, here."
       unconfirmed:
-        - { label: "Safeway Dec. 24, 25 and 26, 2026 hours", why: "Safeway's holiday hours page showed no hours on Dec. 1, 2026" }
+        - { label: "Safeway Dec. 24, 25 and 26, 2026 hours", why: "Safeway has not posted them; its holiday hours page showed none on Dec. 1, 2026" }
         - { label: "Christmas meal order deadline", why: "Safeway's Christmas meals page posted no deadline on Dec. 1, 2026" }
         - { label: "Pharmacy, Drive Up & Go and delivery cut-offs", why: "No confirmed times" }
 hero:
@@ -54,9 +60,9 @@ hero:
     source: "https://commons.wikimedia.org/wiki/File:Exterior_of_Safeway_Grocery_Store.jpg"
     author: "Brightside119"
 summary:
-  - "Safeway has not posted 2026 hours for Christmas Eve, Christmas Day or Dec. 26: its holiday hours page showed no hours on Dec. 1, 2026."
+  - "ABC News and FOX 29 (both Dec. 21, 2026) report that Safeway's Christmas Day status varies by store: select locations open with reduced hours, and Christmas Eve stores open at reduced hours."
+  - "Safeway itself has not posted 2026 hours for Christmas Eve, Christmas Day or Dec. 26: its holiday hours page showed no hours on Dec. 1, 2026."
   - "In 2025, the Associated Press and Parade said most stores were closed on Christmas Day, while KTVU FOX 2 listed Safeway among stores open that day."
-  - "Parade reported most Safeways stayed open on Christmas Eve 2025 with hours that varied by store; no closing time is confirmed."
   - "Safeway's Thanksgiving 2026 help page says holiday meals need 72 hours to prepare; no Christmas order deadline is posted."
 faq:
   - q: "Does Safeway have a Christmas dinner order deadline for 2026?"
@@ -91,6 +97,14 @@ sources:
   - title: "Safeway store locator"
     url: "https://local.safeway.com/search.html"
     publisher: "Safeway"
+  - title: "Grocery store holiday hours: Which retailers are open and closed this Christmas"
+    url: "https://abcnews.com/GMA/Food/Grocery-stores-open-Christmas-2026/story?id=139013162"
+    publisher: "ABC News (Good Morning America)"
+    date: "2026-12-21"
+  - title: "Christmas 2026: Here's what's open and closed"
+    url: "https://fox29.com/news/christmas-2026-whats-open-closed"
+    publisher: "FOX 29 (Fox Television Stations)"
+    date: "2026-12-21"
 internalLinks:
   - href: "/when-is/christmas-eve/"
     label: "When is Christmas Eve?"
@@ -101,37 +115,37 @@ internalLinks:
 related: [christmas-eve-christmas-day-2026-store-hours, safeway-christmas-dinner-2026-order-by-dates-holiday-meals, is-safeway-open-new-years-day-2027-new-years-eve-hours]
 downloads:
   - group: "Safeway Christmas Hours 2026 printables"
-    title: "Safeway Christmas Hours 2026: What Was Reported for 2025"
-    description: "One-page Safeway Christmas card: what newsrooms reported for Christmas Eve and Christmas Day in 2025, with 2026 hours not yet announced."
+    title: "Safeway Christmas Hours 2026: News Reports for 2026 and 2025"
+    description: "One-page Safeway Christmas card: what newsrooms reported for Christmas Eve and Christmas Day in 2026 and 2025; Safeway has not posted 2026 hours."
     preview: ../../../../assets/news/safeway-hours-2026/safeway-christmas-hours-2026.png
-    alt: "Printable Safeway Christmas hours card listing 2025 reports for Christmas Eve and Christmas Day, with 2026 hours not yet announced"
+    alt: "Printable Safeway Christmas hours card listing 2025 reports for Christmas Eve and Christmas Day, with 2026 status from news reports"
     pdf: "/news/downloads/safeway-hours-2026/safeway-christmas-hours-2026.pdf"
     png: "/news/downloads/safeway-hours-2026/safeway-christmas-hours-2026.png"
     pages: 1
 draft: false
 ---
 
-**Safeway has not posted its Christmas 2026 hours: its [holiday hours page](https://www.safeway.com/help/holiday-hours.html) showed no hours on Dec. 1, 2026, so Dec. 24, 25 and 26 are not yet announced.** In 2025, the Associated Press and Parade reported that most Safeway stores were closed on Christmas Day, and the Bay Area station FOX 2 (KTVU) listed Safeway among stores open that day. Treat that as last year's picture, not a 2026 promise.
+**Safeway's Christmas Day 2026 status varies by store, according to ABC News (Dec. 21, 2026): select locations open with reduced hours.** FOX 29 (Dec. 21, 2026) says Safeway stores open on Christmas Eve at reduced hours and many are closed on Christmas Day. These are news reports, not a Safeway statement: Safeway itself has not posted 2026 hours, and its [holiday hours page](https://www.safeway.com/help/holiday-hours.html) showed none on Dec. 1, 2026. In 2025, the Associated Press and Parade reported that most Safeway stores were closed on Christmas Day, and the Bay Area station FOX 2 (KTVU) listed Safeway among stores open that day. Treat that as last year's picture, not a 2026 promise.
 
 ## Safeway Christmas hours by day, 2026 and 2025
 
 | Date | Safeway 2026 | Safeway 2025 (last year) |
 |---|---|---|
-| Thu., Dec. 24, Christmas Eve | Not yet announced | Most stores open, hours varied by location ([Parade](https://www.aol.com/articles/safeways-hours-christmas-day-2025-105500813.html)); no closing time confirmed |
-| Fri., Dec. 25, Christmas Day | Not yet announced | Reports differed: the majority closed ([Parade](https://www.aol.com/articles/safeways-hours-christmas-day-2025-105500813.html)); some open with adjusted hours ([AP via Fortune](https://fortune.com/2025/12/22/stores-open-and-closed-christmas-day-2025/)); listed as open ([KTVU FOX 2](https://www.ktvu.com/news/what-stores-open-closed-christmas-2025)) |
-| Sat., Dec. 26 | Not yet announced | No report in our sources |
+| Thu., Dec. 24, Christmas Eve | Open at reduced hours, varies by location (FOX 29, ABC News); Safeway has not posted hours | Most stores open, hours varied by location ([Parade](https://www.aol.com/articles/safeways-hours-christmas-day-2025-105500813.html)); no closing time confirmed |
+| Fri., Dec. 25, Christmas Day | Varies by store: select locations open with reduced hours (ABC News); many closed (FOX 29); not confirmed by Safeway | Reports differed: the majority closed ([Parade](https://www.aol.com/articles/safeways-hours-christmas-day-2025-105500813.html)); some open with adjusted hours ([AP via Fortune](https://fortune.com/2025/12/22/stores-open-and-closed-christmas-day-2025/)); listed as open ([KTVU FOX 2](https://www.ktvu.com/news/what-stores-open-closed-christmas-2025)) |
+| Sat., Dec. 26 | No hours posted by Safeway | No report in our sources |
 
 The weekdays are computed. The date pages cover [Christmas Eve](/when-is/christmas-eve/) and [Christmas Day](/when-is/christmas-day/).
 
 ## Is Safeway open on Christmas Day 2026?
 
-Safeway has not said. Last year Parade wrote that "The majority of Safeway locations will be closed on Christmas Day," and that "some Safeways will remain open on Christmas Day in 2025, though this will vary per location." The Associated Press wrote: "Many stores are closed, but there will also be some locations open with adjusted hours." KTVU FOX 2 put Safeway under "Stores open on Christmas Day" in its Bay Area list and added: "It's best to contact your local store to confirm."
+Safeway has not posted hours, and news reports say it depends on the store. ABC News wrote that select locations open with reduced hours and vary by store; FOX 29 said many Safeway stores closed on Christmas Day. Last year Parade wrote that "The majority of Safeway locations will be closed on Christmas Day," and that "some Safeways will remain open on Christmas Day in 2025, though this will vary per location." The Associated Press wrote: "Many stores are closed, but there will also be some locations open with adjusted hours." KTVU FOX 2 put Safeway under "Stores open on Christmas Day" in its Bay Area list and added: "It's best to contact your local store to confirm."
 
-So the 2025 answer was "it depends on the store." Parade said that an open store should be expected to run reduced hours.
+So the 2025 answer was also "it depends on the store." Parade said that an open store should be expected to run reduced hours.
 
 ## Safeway Christmas Eve hours: what 2025 reports said
 
-Parade wrote in 2025: "Most Safeways will remain open on Christmas Eve, though hours may vary by location." No closing time is given here. Roundups of 2025 hours quoted different closing times, and Safeway's own page has not posted 2026 hours, so a store's page is the only reliable source for Thu., Dec. 24.
+Parade wrote in 2025: "Most Safeways will remain open on Christmas Eve, though hours may vary by location." No closing time is given here. FOX 29 wrote in 2026: "Stores will be open on Christmas Eve at reduced hours." Safeway's own page has not posted 2026 hours, so a store's page is the reliable source for Thu., Dec. 24.
 
 ## Safeway hours on Dec. 26, 2026
 
@@ -145,7 +159,7 @@ Safeway's [Christmas meals page](https://www.safeway.com/lp/winter/christmas-hol
 
 No holiday hours are confirmed for the pharmacy, Drive Up & Go or delivery cut-offs in 2026. In 2025 the Associated Press wrote in its Albertsons section: "Select pharmacies may also be closed or have different hours." Check the pharmacy line on the page of the exact store.
 
-## How to check one Safeway store before Dec. 24
+## How to check one Safeway store's hours
 
 1. Open the [Safeway store locator](https://local.safeway.com/search.html) and search your ZIP code.
 2. Read the hours for Thu., Dec. 24, Fri., Dec. 25 and Sat., Dec. 26 once Safeway posts them.
@@ -153,7 +167,7 @@ No holiday hours are confirmed for the pharmacy, Drive Up & Go or delivery cut-o
 4. Ask the store for its holiday meal order cutoff.
 5. Write the result on the printable card below.
 
-## Safeway hours not yet posted for Christmas 2026
+## Safeway hours not posted for Christmas 2026
 
 - Christmas Eve closing time
 - Christmas Day status, by store
@@ -163,4 +177,4 @@ No holiday hours are confirmed for the pharmacy, Drive Up & Go or delivery cut-o
 
 ## Print the Safeway Christmas hours card
 
-The free printable puts last year's reports for Christmas Eve and Christmas Day on one US Letter page, with a line for your store's 2026 hours. The [December 2026 printable calendar](/december-calendars.html) has room to mark the dates. Other chains are in [Christmas store hours 2026](/news/christmas-eve-christmas-day-2026-store-hours/), [the Kroger Christmas hours story](/news/is-kroger-open-christmas-day-2026-christmas-eve-hours/) and [the Trader Joe's Christmas hours story](/news/is-trader-joes-open-christmas-day-2026-christmas-eve-hours/).
+The free printable puts the 2026 news reports and last year's reports for Christmas Eve and Christmas Day on one US Letter page, with a line for your store's 2026 hours. The [December 2026 printable calendar](/december-calendars.html) has room to mark the dates. Other chains are in [Christmas store hours 2026](/news/christmas-eve-christmas-day-2026-store-hours/), [the Kroger Christmas hours story](/news/is-kroger-open-christmas-day-2026-christmas-eve-hours/) and [the Trader Joe's Christmas hours story](/news/is-trader-joes-open-christmas-day-2026-christmas-eve-hours/).

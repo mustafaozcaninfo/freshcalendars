@@ -1,8 +1,8 @@
 ---
 title: "Minimum Wage 2027 by State: Jan. 1 Rates, Michigan to $15.00"
-description: "Minimum wage 2027 rises Jan. 1 in 16 states, Seattle and Denver. Michigan goes to $15.00 and Seattle to $22.14, with a table of rates and percent change."
+description: "Minimum wage 2027 rises Jan. 1 in 11 states, Seattle and Denver; five more states have 2027 rates set. Michigan goes to $15.00. Table of rates and changes."
 type: news
-updatedAt: "2026-11-14T17:01:00-05:00"
+updatedAt: "2026-12-25T02:59:00-05:00"
 publishedAt: "2026-10-30T15:49:00-04:00"
 authors: [aaron-kessler]
 category: money-benefits

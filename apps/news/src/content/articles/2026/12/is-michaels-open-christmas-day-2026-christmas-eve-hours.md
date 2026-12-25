@@ -1,9 +1,9 @@
 ---
-title: "Is Michaels Open on Christmas Eve 2026? 7 a.m.-6 p.m. in 2024"
-description: "Michaels has not posted 2026 hours. Its own releases show Christmas Eve 7 a.m. to 6 p.m. in 2024 and Christmas Day closed 2022-2024, plus a printable."
+title: "Is Michaels Open on Christmas Day 2026? Closed in 2022-2024"
+description: "Michaels had not posted 2026 hours as of Dec. 9. Its releases show Christmas Day closed 2022-2024 and Christmas Eve 7 a.m. to 6 p.m. in 2024."
 type: news
 publishedAt: "2026-12-03T06:20:00-05:00"
-updatedAt: "2026-12-09T07:20:00-05:00"
+updatedAt: "2026-12-25T03:45:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["is michaels open on christmas day 2026", "michaels christmas eve hours 2026", "michaels holiday hours 2026", "michaels new year's day hours"]
@@ -60,9 +60,9 @@ summary:
   - "In 2025, CBS News and ABC7 Los Angeles listed Michaels as closed on Christmas Day."
 faq:
   - q: "Is Michaels open on Christmas Day 2026?"
-    a: "Michaels has not said. It was closed on Christmas Day in 2022, 2023 and 2024 per its releases, and CBS News and ABC7 listed it as closed in 2025."
+    a: "Michaels had not said as of Dec. 9, 2026. It was closed on Christmas Day in 2022, 2023 and 2024 per its releases, and CBS News and ABC7 listed it as closed in 2025."
   - q: "What time does Michaels close on Christmas Eve?"
-    a: "The 2026 time is not posted. Michaels closed at 6 p.m. on Christmas Eve in both 2024 and 2023."
+    a: "The 2026 time was not posted as of Dec. 9, 2026. Michaels closed at 6 p.m. on Christmas Eve in both 2024 and 2023."
   - q: "Is Michaels open on New Year's Day?"
     a: "The 2027 hours are not posted. In 2024 stores were open 9 a.m. to 7 p.m. on Jan. 1, and in 2023 from 10 a.m. to 7 p.m."
   - q: "Where will Michaels post its 2026 holiday hours?"
@@ -163,7 +163,7 @@ Each year the stores closed an hour later on New Year's Day than on New Year's E
 - Hours for Dec. 26 in any of its holiday-hours releases
 - Whether the 2025 schedule matches 2024, since its 2025 releases list none
 
-Until Michaels posts a schedule, the hours above show how it has handled these four days, not what 2026 will bring. Call your store or use the store page before you drive. For other chains, the [Christmas store hours 2026 roundup](/news/christmas-eve-christmas-day-2026-store-hours/) is the next stop, and the [Hobby Lobby story](/news/is-hobby-lobby-open-christmas-day-2026-christmas-eve-hours/) covers the other big craft chain.
+Michaels had not posted a schedule as of Dec. 9, 2026, so the hours above show how it has handled these four days, not what 2026 brought. Call your store or use the store page. For other chains, the [Christmas store hours 2026 roundup](/news/christmas-eve-christmas-day-2026-store-hours/) is the next stop, and the [Hobby Lobby story](/news/is-hobby-lobby-open-christmas-day-2026-christmas-eve-hours/) covers the other big craft chain.
 
 ## Michaels sale dates last year
 

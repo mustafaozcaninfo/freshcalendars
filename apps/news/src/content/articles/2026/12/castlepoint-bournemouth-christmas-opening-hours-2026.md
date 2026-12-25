@@ -1,9 +1,9 @@
 ---
-title: "Castlepoint Christmas Opening Hours 2026: Christmas Eve to 8pm"
-description: "Castlepoint in Bournemouth is open 9am to 8pm on Christmas Eve, closed Dec. 25 and open 9am to 7pm Boxing Day. Day-by-day table and a printable."
+title: "Castlepoint Christmas Opening Hours 2026: Boxing Day 9am to 7pm"
+description: "Castlepoint in Bournemouth is closed Dec. 25 and open 9am to 7pm Boxing Day; Christmas Eve was 9am to 8pm. Day-by-day table and a printable."
 type: news
 publishedAt: "2026-12-09T12:50:00-05:00"
-updatedAt: "2026-12-09T12:50:00-05:00"
+updatedAt: "2026-12-25T04:12:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["castlepoint christmas opening hours 2026", "castlepoint boxing day opening hours", "is castlepoint open christmas eve", "castlepoint free parking christmas"]
@@ -12,7 +12,7 @@ assets:
   overlay: true
   kicker: "Castlepoint, Christmas 2026"
   date: "2026-12-24"
-  card: { top: "Christmas Eve, Thu. Dec. 24", big: "9am-8pm", bottom: "Closed Christmas Day" }
+  card: { top: "Boxing Day, Sat. Dec. 26", big: "9am-7pm", bottom: "Closed Christmas Day" }
   printable:
     kit: fact-table
     slug: castlepoint-christmas-hours-2026-2027
@@ -62,10 +62,10 @@ hero:
     author: "Jonathan Hutchins"
     authorUrl: "https://www.geograph.org.uk/profile/35615"
 summary:
-  - "Castlepoint in Bournemouth is open 9am to 8pm on Christmas Eve, Thursday, Dec. 24, 2026, and closed on Christmas Day, the centre says."
+  - "Castlepoint in Bournemouth is closed on Christmas Day, Friday, Dec. 25, 2026, and was open 9am to 8pm on Christmas Eve, Thursday, Dec. 24, the centre says."
   - "Boxing Day, Saturday, Dec. 26, is 9am to 7pm; Monday, Dec. 28 (bank holiday) and Friday, Jan. 1 are 10:30am to 4:30pm."
   - "The four-hour parking limit is lifted from Nov. 23, 2026 to Jan. 3, 2027 and returns on Monday, Jan. 4."
-  - "The Gingerbread Grotto Santa experience has dates left on Dec. 12-13 and Dec. 19-23."
+  - "The Gingerbread Grotto Santa experience ran on Dec. 12-13 and Dec. 19-23."
 faq:
   - q: "Is Castlepoint open on Christmas Eve 2026?"
     a: "Yes, 9am to 8pm on Thursday, Dec. 24, according to the centre's Christmas 2026 page."
@@ -113,7 +113,7 @@ downloads:
 draft: false
 ---
 
-**Castlepoint in Bournemouth is open 9am to 8pm on Christmas Eve, Thursday, Dec. 24, 2026, closed on Christmas Day and open 9am to 7pm on Boxing Day, Saturday, Dec. 26, according to the centre's Christmas 2026 page.** The four-hour parking limit is also lifted until Jan. 3.
+**Castlepoint in Bournemouth is closed on Christmas Day, Friday, Dec. 25, 2026, and open 9am to 7pm on Boxing Day, Saturday, Dec. 26; Christmas Eve, Thursday, Dec. 24, was 9am to 8pm, according to the centre's Christmas 2026 page.** The four-hour parking limit is also lifted until Jan. 3.
 
 ## Castlepoint hours, Dec. 24 to Jan. 3
 
@@ -156,7 +156,7 @@ Castlepoint says it is lifting its maximum four-hour parking restriction for a l
 
 ## Gingerbread Grotto dates at Castlepoint
 
-Castlepoint's new Santa experience, the Gingerbread Grotto, runs on 28 and 29 November, 5 and 6, 12 and 13, and 19 to 23 December 2026. As of Dec. 9 the dates still to come are Dec. 12 and 13 and Dec. 19 to 23. The page lists no times for the grotto, so check the centre before you go.
+Castlepoint's new Santa experience, the Gingerbread Grotto, runs on 28 and 29 November, 5 and 6, 12 and 13, and 19 to 23 December 2026. As of Dec. 9 the dates still to come were Dec. 12 and 13 and Dec. 19 to 23. The page lists no times for the grotto, so check the centre before you go.
 
 ## Individual stores and the printable
 

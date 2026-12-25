@@ -1,9 +1,9 @@
 ---
-title: "Election Day 2026 Weather: Mississippi Valley Storms, 19 Moved Polls"
-description: "Election Day 2026 weather: the National Weather Service expected storms across the Mississippi Valley on Nov. 3. Forecasts for 15 cities, 19 moved sites."
+title: "Election Day 2026 Weather: Mississippi Valley Storms, 19 Precincts Moved"
+description: "Election Day 2026 weather: the National Weather Service expected storms across the Mississippi Valley on Nov. 3. Forecasts for 15 cities, 19 moved precincts."
 type: news
 publishedAt: "2026-11-03T08:30:00-05:00"
-updatedAt: "2026-11-14T17:08:00-05:00"
+updatedAt: "2026-12-25T02:59:00-05:00"
 authors: [christina-gerland]
 category: elections
 keywords: ["election day weather 2026", "election day forecast", "polling place changes 2026", "miami-dade polling place changes"]

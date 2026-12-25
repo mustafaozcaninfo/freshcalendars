@@ -1,9 +1,9 @@
 ---
-title: "Is H-E-B Open on Christmas Eve 2026? Hours and Last Year's Times"
-description: "H-E-B has not posted Christmas Eve or Christmas Day 2026 hours yet. Last year's Dec. 24 and Dec. 25 hours, Thanksgiving 2026 hours by metro, a printable."
+title: "Is H-E-B Open on Christmas Eve 2026? Stores 6 a.m. to 8 p.m."
+description: "H-E-B stores were open 6 a.m. to 8 p.m. on Dec. 24, 2026 and are closed Fri., Dec. 25, per ABC and CBS Texas. Thanksgiving hours by metro, printable."
 type: news
 publishedAt: "2026-11-21T20:37:00-05:00"
-updatedAt: "2026-12-01T07:27:00-05:00"
+updatedAt: "2026-12-25T03:26:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["heb christmas eve hours 2026", "is heb open on christmas day", "is heb open on thanksgiving 2026", "heb thanksgiving hours 2026", "heb pharmacy thanksgiving"]
@@ -19,7 +19,7 @@ assets:
     group: heb-hours-2026
     title: "H-E-B Thanksgiving Hours 2026 and Christmas Eve 2025"
     subtitle: "Central Time hours as local newsrooms reported them, with last year's Christmas hours"
-    note: "Source: Fox 7 Austin, Fox 4 Dallas-Fort Worth, Fox 26 Houston and Austinot (Nov. 19-20, 2026); Spectrum News (Dec. 23, 2025). H-E-B had not posted Christmas 2026 hours as of Dec. 1, 2026."
+    note: "Source: Fox 7 Austin, Fox 4 Dallas-Fort Worth, Fox 26 Houston and Austinot (Nov. 19-20, 2026); Spectrum News (Dec. 23, 2025). ABC News (Dec. 21, 2026) and CBS News Texas (Dec. 24, 2026) for Christmas 2026."
     description: "One-page H-E-B Thanksgiving hours 2026 card: stores, pharmacy, curbside, delivery and Central Market in Central Time, plus the 2025 Christmas hours."
     alt: "Printable H-E-B Thanksgiving hours 2026 card listing store, pharmacy, curbside and Central Market hours in Texas"
     data:
@@ -51,6 +51,12 @@ assets:
         - cells: { item: "Central Market North Lamar and Westgate, Austin, 2026", hours: "8 a.m. to 2 p.m. (Austinot)" }
           src: 2
           quote: "open from 8:00 AM to 2:00 PM"
+        - cells: { item: "Christmas Eve 2026, stores", hours: "6 a.m. to 8 p.m. (ABC News, CBS Texas)" }
+          src: 10
+          quote: "Christmas Eve (Dec. 24): 6 a.m. – 8 p.m."
+        - cells: { item: "Christmas Day 2026, stores", hours: "Closed (ABC News, CBS Texas)" }
+          src: 10
+          quote: "Christmas Day (Dec. 25): Closed."
         - cells: { item: "Christmas Eve 2025 (last year)", hours: "Stores 6 a.m. to 8 p.m.; pharmacy closed at 5 p.m. (Spectrum News)" }
           src: 7
           quote: "6 a.m.-8 p.m. on Christmas Eve with pharmacy closing at 5 p.m."
@@ -60,9 +66,9 @@ assets:
         - cells: { item: "Central Market, Christmas Eve 2025 (last year)", hours: "Closed at 8 p.m.; opening not given (Fox 4)" }
           src: 8
           quote: "Central Market - Closes at 8 p.m."
-      note: "Write your store's Thanksgiving and Christmas Eve hours here once H-E-B posts them."
+      note: "Write your store's Thanksgiving and Christmas Eve hours here."
       unconfirmed:
-        - { label: "Christmas Eve 2026 and Christmas Day 2026 hours", why: "Not announced as of Dec. 1, 2026" }
+        - { label: "Central Market and Joe V's Smart Shop Christmas 2026 hours", why: "One source only (CBS Texas)" }
         - { label: "Black Friday, Nov. 27, 2026 hours", why: "No source we found posted them" }
         - { label: "Houston opening time and San Antonio hours", why: "Not given in the sources we found" }
 hero:
@@ -77,16 +83,16 @@ hero:
     author: "WhisperToMe"
     authorUrl: "https://commons.wikimedia.org/wiki/User:WhisperToMe"
 summary:
-  - "H-E-B had not posted Christmas Eve (Thursday, Dec. 24) or Christmas Day (Friday, Dec. 25) 2026 hours as of Dec. 1, 2026."
-  - "In 2025, Spectrum News reported H-E-B stores open 6 a.m. to 8 p.m. on Christmas Eve, pharmacy closing at 5 p.m., and closed on Christmas Day."
+  - "H-E-B stores were open 6 a.m. to 8 p.m. on Christmas Eve (Thursday, Dec. 24, 2026) and are closed on Christmas Day (Friday, Dec. 25), per ABC News and CBS News Texas."
+  - "CBS Texas reported the H-E-B pharmacy closed at 5 p.m. on Christmas Eve 2026; in 2025, Spectrum News reported the same 5 p.m. pharmacy close."
   - "On Thanksgiving, Nov. 26, 2026, most H-E-B stores opened at 6 a.m. and closed at noon Central Time, with pharmacy counters closed, per Fox 7 Austin, Austinot and Fox 4."
 faq:
   - q: "What are H-E-B Christmas Eve hours in 2026?"
-    a: "Not announced as of Dec. 1, 2026. Christmas Eve is Thursday, Dec. 24. In 2025, Spectrum News reported 6 a.m. to 8 p.m. with the pharmacy closing at 5 p.m."
+    a: "H-E-B stores were open 6 a.m. to 8 p.m. on Thursday, Dec. 24, 2026, per ABC News (Dec. 21) and CBS News Texas (Dec. 24). CBS Texas said the pharmacy closed at 5 p.m. In 2025, Spectrum News reported the same store and pharmacy hours."
   - q: "Is H-E-B open on Christmas Day?"
-    a: "The 2026 answer is not announced. In 2025, Spectrum News, Fox 4 and Fox 26 Houston reported H-E-B was closed on Christmas Day. Christmas 2026 is Friday, Dec. 25."
+    a: "No. ABC News and CBS News Texas report H-E-B stores are closed on Friday, Dec. 25, 2026. In 2025, Spectrum News, Fox 4 and Fox 26 Houston also reported H-E-B closed on Christmas Day."
   - q: "Is Central Market open on Christmas Eve?"
-    a: "Not announced for 2026. In 2025, Fox 4 reported Central Market closed at 8 p.m. on Christmas Eve and listed it as closed on Christmas Day."
+    a: "CBS News Texas reported that Central Market and Joe V's Smart Shop locations are closed on Fri., Dec. 25, 2026; it is the only source, and no Central Market Christmas Eve 2026 hours were found. In 2025, Fox 4 reported Central Market closed at 8 p.m. on Christmas Eve and listed it as closed on Christmas Day."
   - q: "Was H-E-B open on Thanksgiving 2026?"
     a: "Yes, for a short day. Fox 7 Austin, Austinot and Fox 4 reported most stores opened at 6 a.m. and closed at noon Central Time on Thursday, Nov. 26."
   - q: "Was the H-E-B pharmacy open on Thanksgiving?"
@@ -130,6 +136,14 @@ sources:
     url: "https://www.fox26houston.com/news/stores-open-closed-houston-christmas-2025"
     publisher: "Fox 26 Houston"
     date: "2025-12-23"
+  - title: "Grocery store holiday hours: Which retailers are open and closed this Christmas"
+    url: "https://abcnews.com/GMA/Food/Grocery-stores-open-Christmas-2026/story?id=139013162"
+    publisher: "ABC News (GMA)"
+    date: "2026-12-21"
+  - title: "Need to handle last-minute Christmas shopping? What's open and closed in North Texas."
+    url: "https://www.cbsnews.com/texas/news/last-minute-christmas-shopping-north-texas-stores-12-23-2026/"
+    publisher: "CBS News Texas"
+    date: "2026-12-24"
 internalLinks:
   - href: "/when-is/thanksgiving/"
     label: "When is Thanksgiving?"
@@ -150,21 +164,21 @@ downloads:
 draft: false
 ---
 
-**H-E-B had not posted Christmas Eve or Christmas Day 2026 hours as of Dec. 1, 2026; in 2025, Spectrum News reported stores open 6 a.m. to 8 p.m. on Christmas Eve and closed on Christmas Day.** The Thanksgiving 2026 hours below are from Fox 7 Austin, Austinot and Fox 4 Dallas-Fort Worth (DFW), not from the company.
+**H-E-B stores were open 6 a.m. to 8 p.m. on Christmas Eve, Thursday, Dec. 24, 2026, and are closed on Christmas Day, Friday, Dec. 25, according to ABC News and CBS News Texas.** The Thanksgiving 2026 hours below are from Fox 7 Austin, Austinot and Fox 4 Dallas-Fort Worth (DFW), not from the company.
 
 ## H-E-B Christmas Eve and Christmas Day hours
 
-H-E-B has not posted Christmas Eve (Thursday, Dec. 24) or Christmas Day (Friday, Dec. 25) 2026 hours that we could find as of Dec. 1, 2026. The 2025 values come from Spectrum News (South Texas and El Paso), published Dec. 23, 2025, and from [Fox 4 Dallas-Fort Worth](https://www.fox4news.com/news/whats-open-closed-christmas-day-2025) and [Fox 26 Houston](https://www.fox26houston.com/news/stores-open-closed-houston-christmas-2025), published Dec. 22 and 23, 2025.
+[ABC News](https://abcnews.com/GMA/Food/Grocery-stores-open-Christmas-2026/story?id=139013162) (Dec. 21, 2026) and [CBS News Texas](https://www.cbsnews.com/texas/news/last-minute-christmas-shopping-north-texas-stores-12-23-2026/) (Dec. 24, 2026) agree on H-E-B's Christmas 2026 store hours; CBS Texas cites the company website. Newsweek also lists them, but its page shows no date. The 2025 values come from Spectrum News (South Texas and El Paso), published Dec. 23, 2025, and from [Fox 4 Dallas-Fort Worth](https://www.fox4news.com/news/whats-open-closed-christmas-day-2025) and [Fox 26 Houston](https://www.fox26houston.com/news/stores-open-closed-houston-christmas-2025), published Dec. 22 and 23, 2025.
 
 | Day | 2026 status | 2025 hours |
 |---|---|---|
-| Thu., Dec. 24, Christmas Eve, H-E-B stores | Not yet announced | 6 a.m. to 8 p.m. (Spectrum News); closes at 8 p.m. (Fox 4) |
-| Thu., Dec. 24, Christmas Eve, pharmacy | Not yet announced | Closing at 5 p.m. (Spectrum News) |
-| Thu., Dec. 24, Christmas Eve, Central Market | Not yet announced | Closes at 8 p.m.; opening time not given (Fox 4) |
-| Fri., Dec. 25, Christmas Day, H-E-B stores | Not yet announced | Closed (Spectrum News, Fox 4, Fox 26 Houston) |
-| Fri., Dec. 25, Christmas Day, Central Market | Not yet announced | Closed (Fox 4, Fox 26 Houston) |
+| Thu., Dec. 24, Christmas Eve, H-E-B stores | 6 a.m. to 8 p.m. (ABC News, CBS Texas) | 6 a.m. to 8 p.m. (Spectrum News); closes at 8 p.m. (Fox 4) |
+| Thu., Dec. 24, Christmas Eve, pharmacy | Closed at 5 p.m. (CBS Texas) | Closing at 5 p.m. (Spectrum News) |
+| Thu., Dec. 24, Christmas Eve, Central Market | No 2026 hours found | Closes at 8 p.m.; opening time not given (Fox 4) |
+| Fri., Dec. 25, Christmas Day, H-E-B stores | Closed (ABC News, CBS Texas) | Closed (Spectrum News, Fox 4, Fox 26 Houston) |
+| Fri., Dec. 25, Christmas Day, Central Market | Closed (CBS Texas) | Closed (Fox 4, Fox 26 Houston) |
 
-Weekdays are computed. The 2025 Christmas hours are last year's and are not a promise for 2026. The 6 a.m. opening and the 5 p.m. pharmacy close are from Spectrum News alone. The [December 2026 printable calendar](/december-calendars.html) has room to mark the day once H-E-B posts hours, and the date is on the [Christmas page](/when-is/christmas/).
+Weekdays are computed. The 2025 Christmas hours are last year's. The 2026 pharmacy close and the Central Market and Joe V's Smart Shop closures are from CBS Texas alone, so they need a second dated source. The [December 2026 printable calendar](/december-calendars.html) has room to mark the day, and the date is on the [Christmas page](/when-is/christmas/).
 
 ## H-E-B Thanksgiving 2026 hours by service and Texas metro
 
@@ -201,12 +215,13 @@ Fox 4 reported curbside pickup in DFW from 7 to 11 a.m. and home delivery from 7
 
 Fox 4 reported Central Market stores in DFW opened 8 a.m. to 2 p.m., "according to the company's published Thanksgiving schedule." Austinot listed the North Lamar and Westgate stores in Austin at the same 8 a.m. to 2 p.m. In 2025, Fox 4 reported the same 8 a.m. to 2 p.m. for Central Market and 6 a.m. to noon for Mi Tienda. No Mi Tienda hours for 2026 were announced in the sources we found.
 
-## Not yet announced
+## Not confirmed
 
-- H-E-B Christmas Eve and Christmas Day 2026 hours
+- H-E-B Christmas Eve 2026 curbside (7 p.m.) and home delivery (6:30 p.m.) times: Newsweek alone, on an undated page
+- Central Market Christmas Eve 2026 hours
 - Black Friday, Nov. 27, 2026 hours
 - Houston opening time and San Antonio hours for Thanksgiving 2026
-- Mi Tienda and Joe V's Smart Shop hours for Christmas 2026
+- Mi Tienda Christmas 2026 hours
 
 ## Print the H-E-B hours card
 

@@ -1,9 +1,9 @@
 ---
 title: "Target Holiday Deals Dec. 13-24, 2026: Up to 50% Off Tech, Toys"
-description: "Target runs dated sales Dec. 13-24, 2026: 30% off kids' sweaters, up to 50% off tech and toys. Sale table, Dec. 24 cutoffs and a printable."
+description: "Target ran dated sales Dec. 13-24, 2026: 30% off kids' sweaters, up to 50% off tech and toys. Sale table, Dec. 24 cutoffs and a printable."
 type: news
 publishedAt: "2026-12-11T15:50:00-05:00"
-updatedAt: "2026-12-11T15:50:00-05:00"
+updatedAt: "2026-12-25T03:53:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["target holiday deals december 2026", "target last minute deals 2026", "target sale december 13 2026", "target deal of the day december 2026"]
@@ -65,8 +65,8 @@ hero:
     authorUrl: "https://www.flickr.com/people/14730981@N08"
 summary:
   - "Target's holiday fact sheet lists four dated sales: 30% off kids' and baby clothes Dec. 13-19, up to 50% off tech, kitchen appliances and floorcare Dec. 13-24, up to 50% off select toys Dec. 17-24, and buy one, get one 50% off beauty gift sets Dec. 20-24."
-  - "A new Deal of the Day is available every day through Dec. 24, and shoppers can preview the next day's deal one day early."
-  - "On Dec. 24, Same-Day Delivery orders close at 3 p.m. local time, Order Pickup and Drive Up orders at 6 p.m., and all stores close by 8 p.m."
+  - "A new Deal of the Day was available every day through Dec. 24, and shoppers could preview the next day's deal one day early."
+  - "On Dec. 24, Same-Day Delivery orders closed at 3 p.m. local time, Order Pickup and Drive Up orders at 6 p.m., and all stores closed by 8 p.m."
   - "Target stores are closed Dec. 25. The return window for holiday purchases begins Dec. 26, 2026."
 faq:
   - q: "Do Target's holiday sales apply in stores, online or both?"
@@ -106,7 +106,7 @@ related: [is-target-open-christmas-day-2026-christmas-eve-hours, target-holiday-
 draft: false
 ---
 
-**From Sunday, Dec. 13, 2026, Target runs dated holiday sales through Dec. 24: 30% off kids' and baby sweaters, and up to 50% off tech, kitchen appliances and floorcare.** The dates come from Target's holiday shopping fact sheet, updated Dec. 10, 2026, and its "Last-Minute Holiday Shopping at Target" page, also updated Dec. 10.
+**From Sunday, Dec. 13, 2026, Target ran dated holiday sales through Dec. 24: 30% off kids' and baby sweaters, and up to 50% off tech, kitchen appliances and floorcare.** The dates come from Target's holiday shopping fact sheet, updated Dec. 10, 2026, and its "Last-Minute Holiday Shopping at Target" page, also updated Dec. 10.
 
 ## Target holiday sale dates, Dec. 13-24, 2026
 
@@ -121,13 +121,13 @@ Target's page prints the tech line as "up to 50% of"; the missing word is read h
 
 ## How the sales overlap
 
-Sunday, Dec. 13 starts two sales at once: kids' and baby clothes, and tech, kitchen appliances and floorcare. The clothes sale ends Saturday, Dec. 19. Toys begin Thursday, Dec. 17, so Dec. 17-19 has three sales running together. Beauty gift sets join on Sunday, Dec. 20, and from then until Thursday, Dec. 24 three sales run: tech, toys and beauty. The tech and toy sales both end on Dec. 24.
+Sunday, Dec. 13 started two sales at once: kids' and baby clothes, and tech, kitchen appliances and floorcare. The clothes sale ended Saturday, Dec. 19. Toys began Thursday, Dec. 17, so Dec. 17-19 had three sales running together. Beauty gift sets joined on Sunday, Dec. 20, and from then until Thursday, Dec. 24 three sales ran: tech, toys and beauty. The tech and toy sales both ended on Dec. 24.
 
 ## Target Deal of the Day through Dec. 24
 
-Target's fact sheet says "A new daily deal will be available every day through Dec. 24." It describes Deal of the Day as "a limited-time, one-day-only deal" on popular products. New this year, shoppers can preview the next day's deal one day early. The fact sheet also lists limited-time offers most Thursdays through Saturdays throughout the holiday season. Start times and the daily items are not announced, so check the Target app or site each day.
+Target's fact sheet said "A new daily deal will be available every day through Dec. 24." It described Deal of the Day as "a limited-time, one-day-only deal" on popular products. New this year, shoppers could preview the next day's deal one day early. The fact sheet also listed limited-time offers most Thursdays through Saturdays throughout the holiday season. Start times and the daily items were not announced.
 
-The Holiday Price Match Guarantee also runs "now through Dec. 24," matching Target's own prices if they go lower later in the season.
+The Holiday Price Match Guarantee also ran "now through Dec. 24," matching Target's own prices if they went lower later in the season.
 
 ## Last moments to shop at Target on Dec. 23-26
 
