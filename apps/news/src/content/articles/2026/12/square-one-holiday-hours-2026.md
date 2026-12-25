@@ -3,6 +3,7 @@ title: "Square One Holiday Hours 2026: Open New Year's Day 11 a.m. to 6 p.m."
 description: "Square One in Mississauga opens 8 a.m. to 9 p.m. on Boxing Day, Dec. 26, 2026, and closes Dec. 25. Day-by-day hours against regular hours and a printable."
 type: news
 publishedAt: "2026-12-06T19:30:00-05:00"
+updatedAt: "2026-12-24T21:25:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["square one holiday hours 2026", "square one boxing day hours", "is square one open on new year's day", "square one christmas eve hours"]
@@ -56,8 +57,8 @@ hero:
 summary:
   - "Square One Shopping Centre in Mississauga is open 8 a.m. to 9 p.m. on Boxing Day, Saturday, Dec. 26, 2026, and closed on Christmas Day, Friday, Dec. 25."
   - "Christmas Eve hours are 9:30 a.m. to 5 p.m., New Year's Eve 10 a.m. to 6 p.m. and New Year's Day, Friday, Jan. 1, 2027, 11 a.m. to 6 p.m."
-  - "Extended holiday hours began Nov. 28, 2026, at 9:30 a.m. to 9:30 p.m.; the page does not give an end date."
-  - "Sunday, Dec. 27 is not listed; the regular Sunday hours are 10 a.m. to 7 p.m."
+  - "Extended holiday hours ran Nov. 28 to Dec. 23, 2026: Monday to Saturday 9:30 a.m. to 9:30 p.m. and Sunday 10 a.m. to 7 p.m."
+  - "Sunday, Dec. 27 is not listed; the regular Sunday hours are 11 a.m. to 7 p.m."
 faq:
   - q: "Is Square One open on New Year's Day 2027?"
     a: "Yes, from 11 a.m. to 6 p.m. on Friday, Jan. 1, 2027, according to the centre's holiday list."
@@ -68,12 +69,16 @@ faq:
   - q: "Is Square One open on Christmas Day 2026?"
     a: "No. The centre lists Christmas Day, Dec. 25, 2026, among its closed holidays."
   - q: "What are Square One's hours on Sunday, Dec. 27?"
-    a: "The holiday list does not include Dec. 27. The regular Sunday hours are 10 a.m. to 7 p.m., so check before you go."
+    a: "The holiday list does not include Dec. 27. The regular Sunday hours are 11 a.m. to 7 p.m., so check before you go."
 sources:
   - title: "Plan your visit"
     url: "https://sq1district.com/plan-your-visit"
     publisher: "Square One (Oxford Properties)"
-    date: "2026-12-06"
+    date: "2026-12-24"
+  - title: "Holidays at Square One"
+    url: "https://sq1district.com/holidays-at-square-one"
+    publisher: "Square One (Oxford Properties)"
+    date: "2026-12-24"
 internalLinks:
   - href: "/when-is/new-years-day/"
     label: "When is New Year's Day?"
@@ -106,14 +111,14 @@ draft: false
 
 ## Square One hours from Christmas Eve to New Year's Day
 
-The centre's holiday list gives four open days and one closed day. The regular hours on the same page are Monday to Saturday 9:30 a.m. to 9:30 p.m. and Sunday 10 a.m. to 7 p.m. Weekdays and the comparison column are computed.
+The centre's holiday list gives four open days and one closed day. The regular hours on the same page are Monday to Saturday 9:30 a.m. to 9:30 p.m. and Sunday 11 a.m. to 7 p.m. Weekdays and the comparison column are computed.
 
 | Date | Holiday hours | Regular hours that day | Difference |
 |---|---|---|---|
 | Thu., Dec. 24, Christmas Eve | 9:30 a.m. to 5 p.m. | 9:30 a.m. to 9:30 p.m. | Same opening, closes 4.5 hours earlier |
 | Fri., Dec. 25, Christmas Day | Closed | 9:30 a.m. to 9:30 p.m. | Closed all day |
 | Sat., Dec. 26, Boxing Day | 8 a.m. to 9 p.m. | 9:30 a.m. to 9:30 p.m. | Opens 90 minutes earlier, closes 30 minutes earlier |
-| Sun., Dec. 27 | Not listed | 10 a.m. to 7 p.m. | Check first |
+| Sun., Dec. 27 | Not listed | 11 a.m. to 7 p.m. | Check first |
 | Thu., Dec. 31, New Year's Eve | 10 a.m. to 6 p.m. | 9:30 a.m. to 9:30 p.m. | Opens 30 minutes later, closes 3.5 hours earlier |
 | Fri., Jan. 1, 2027, New Year's Day | 11 a.m. to 6 p.m. | 9:30 a.m. to 9:30 p.m. | Opens 90 minutes later, closes 3.5 hours earlier |
 
@@ -131,11 +136,11 @@ Christmas Eve, Thursday, Dec. 24, runs 9:30 a.m. to 5 p.m. Christmas Day, Friday
 
 ## Square One extended hours from Nov. 28
 
-The page lists "Extended Holiday Hours Begin on November 28th" at 9:30 a.m. to 9:30 p.m. on Nov. 28, 2026. It does not say when the extended hours end, and the regular Monday to Saturday hours are also 9:30 a.m. to 9:30 p.m.
+Square One's holidays page lists "Extended holiday hours | November 28 – December 23": Monday to Saturday 9:30 a.m. to 9:30 p.m. and Sunday 10 a.m. to 7 p.m. Those Monday to Saturday hours match the regular ones; the extended Sunday opened an hour earlier than the regular 11 a.m.
 
 ## Square One hours on Sunday, Dec. 27 and in individual stores
 
-Dec. 27 is not in the holiday list. The regular Sunday hours are 10 a.m. to 7 p.m., so check the centre before you go. The page also says individual store and restaurant hours may vary. For pharmacy hours on the same days, see the [Shoppers Drug Mart story](/news/shoppers-drug-mart-holiday-hours-2026-christmas-boxing-day/).
+Dec. 27 is not in the holiday list. The regular Sunday hours are 11 a.m. to 7 p.m., so check the centre before you go. The page also says individual store and restaurant hours may vary. For pharmacy hours on the same days, see the [Shoppers Drug Mart story](/news/shoppers-drug-mart-holiday-hours-2026-christmas-boxing-day/).
 
 ## Print the Square One holiday hours card
 
