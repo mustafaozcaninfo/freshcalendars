@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T09:15:45.002Z",
+ "generatedAt": "2026-12-25T16:33:31.025Z",
  "site": "sc-domain:freshcalendars.com",
  "windows": [
   {
@@ -135,7 +135,7 @@
  "gate": [
   {
    "rule": "At least 60% of /news/ URLs published 7 to 21 days ago are indexed",
-   "value": "89% (57 of 64 sampled)",
+   "value": "83% (53 of 64 sampled)",
    "pass": true
   },
   {
@@ -2493,54 +2493,78 @@
  "indexed": {
   "checked": 64,
   "sampled": 90,
-  "indexed": 57,
+  "indexed": 53,
   "notIndexed": [
    {
-    "url": "https://freshcalendars.com/news/contexto-answer-hints-december-6-2026-1540/",
+    "url": "https://freshcalendars.com/news/nyt-strands-hints-answers-december-6-2026-1008/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 20
    },
    {
-    "url": "https://freshcalendars.com/news/wordle-hint-answer-today-december-7-2026-1997/",
+    "url": "https://freshcalendars.com/news/nyt-letter-boxed-answer-hints-december-7-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 19
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-pips-hints-answers-december-9-2026/",
+    "url": "https://freshcalendars.com/news/nyt-connections-hints-answers-december-8-2026-1276/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 18
+   },
+   {
+    "url": "https://freshcalendars.com/news/waffle-answer-hints-today-december-7-2026-1781/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 18
+   },
+   {
+    "url": "https://freshcalendars.com/news/contexto-answer-hints-december-9-2026-1543/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 17
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-spelling-bee-hints-answers-december-10-2026/",
+    "url": "https://freshcalendars.com/news/nyt-connections-hints-answers-december-10-2026-1278/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 16
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-midi-crossword-answers-december-10-2026/",
+    "url": "https://freshcalendars.com/news/nyt-spelling-bee-hints-answers-december-11-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 15
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-letter-boxed-answer-hints-december-13-2026/",
+    "url": "https://freshcalendars.com/news/nyt-strands-hints-answers-december-12-2026-1014/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 14
+   },
+   {
+    "url": "https://freshcalendars.com/news/contexto-answer-hints-december-13-2026-1547/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 13
    },
    {
-    "url": "https://freshcalendars.com/news/blossom-word-game-answers-december-12-2026/",
+    "url": "https://freshcalendars.com/news/nyt-letter-boxed-answer-hints-december-14-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
-    "age": 13
+    "age": 12
+   },
+   {
+    "url": "https://freshcalendars.com/news/nyt-connections-sports-edition-hints-answers-december-13-2026-811/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 12
    }
   ],
   "states": {
-   "Submitted and indexed": 83,
-   "Excluded by ‘noindex’ tag": 7
+   "Submitted and indexed": 79,
+   "Excluded by ‘noindex’ tag": 11
   },
   "unknown": 0
  },
@@ -2563,8 +2587,8 @@
    "path": "https://freshcalendars.com/news/news-sitemap.xml",
    "errors": 0,
    "warnings": 0,
-   "lastDownloaded": "2026-12-24T17:18:54.867Z",
-   "submitted": 96
+   "lastDownloaded": "2026-12-25T16:29:53.033Z",
+   "submitted": 108
   },
   {
    "path": "https://freshcalendars.com/news/sitemap.xml",
@@ -2575,43 +2599,6 @@
   }
  ],
  "experiments": [
-  {
-   "slug": "ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium",
-   "changedAt": "2026-12-08",
-   "kind": "ux",
-   "what": "Matchup column with all eight finals from GHSA's championship page (Bowdon vs Johnson County ... Buford vs Carrollton) and each class linked to its GHSA bracket page; lede and summary now say GHSA lists all eight matchups; playoff section says semifinals were played Dec. 4 (no scores: GHSA ...",
-   "before": {
-    "clicks": 0,
-    "impressions": 14,
-    "ctr": 0,
-    "position": 7.4
-   },
-   "after": {
-    "clicks": 0,
-    "impressions": 8,
-    "ctr": 0,
-    "position": 15.6
-   },
-   "daysAfter": 14
-  },
-  {
-   "slug": "printable-nfl-schedule-2026-2027-pdf",
-   "changedAt": "2026-12-08",
-   "what": "title: \"Printable NFL Schedule 2026-2027: All 272 Games, Free PDFs\" → unchanged; description to the brief text; NFL sync applied: final scores of 42 more games and a new Final column in every week table (generator nfl2026.ts), Week 14 Chiefs at Bengals moved to 1 p.m. ET per the Dec. 1 NFL ...",
-   "before": {
-    "clicks": 9,
-    "impressions": 341,
-    "ctr": 2.64,
-    "position": 28.9
-   },
-   "after": {
-    "clicks": 9,
-    "impressions": 506,
-    "ctr": 1.78,
-    "position": 17.8
-   },
-   "daysAfter": 14
-  },
   {
    "slug": "is-michaels-open-christmas-day-2026-christmas-eve-hours",
    "changedAt": "2026-12-09",

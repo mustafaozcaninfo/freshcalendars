@@ -48,7 +48,7 @@ internalLinks:
     label: "Printable school-year calendar 2026-27"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [palm-beach-county-school-calendar-2026-27, marion-county-public-schools-calendar-2026-27, winter-break-2026-school-districts-dates]
+related: [palm-beach-county-school-calendar-2026-27, marion-county-public-schools-calendar-2026-27, st-lucie-public-schools-calendar-2027-28-first-day-august-10]
 assets:
   overlay: true
   kicker: "St. Lucie Schools · 2026-27"
