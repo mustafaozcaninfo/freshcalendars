@@ -1,0 +1,68 @@
+{
+ "slug": "business-planners",
+ "id": 36,
+ "category": "Business and Work Planners",
+ "products": [
+  3299,
+  3269,
+  3268,
+  3267,
+  2555,
+  2553,
+  2550,
+  2549,
+  2205,
+  2203,
+  2168,
+  2152,
+  1522,
+  1521
+ ],
+ "answer": "Choose by what fills your workday: timed appointments need hourly slots, and repeated meetings need a meeting notebook. Clever Fox Planner PRO Hourly, Undated, Amber Yellow, 8.5 x 11 lists slots from 6 AM to 9 PM. Hardcover Meeting Notebook, 100+ Meetings, Two-Page Spreads, Lamare gives each meeting two pages. If you want a week across two pages without printed dates, FranklinCovey Undated Weekly Planner, Wire-Bound, 7 x 8.5 in lists that layout and lies flat.",
+ "rows": [
+  {
+   "need": "hourly time slots for appointments",
+   "id": 3269,
+   "why": "The listing states time slots from 6 AM to 9 PM."
+  },
+  {
+   "need": "room for many meetings",
+   "id": 1521,
+   "why": "The listing states 100+ meeting pages with a two-page spread per meeting."
+  },
+  {
+   "need": "pages you can wipe and reuse",
+   "id": 2205,
+   "why": "The maker lists 7 page templates on reusable paper that wipes clean with a damp cloth."
+  },
+  {
+   "need": "a small zip binder to carry",
+   "id": 2555,
+   "why": "The listing states pocket page sizes of 3.5 x 6 inches and a zipper closure."
+  },
+  {
+   "need": "tracking sales leads for one quarter",
+   "id": 2168,
+   "why": "The listing states a 90-day undated layout with daily pages for calls and leads."
+  },
+  {
+   "need": "a full week on two pages",
+   "id": 2549,
+   "why": "The listing states each week sits on a two-page spread and the book lies flat."
+  }
+ ],
+ "questions": [
+  {
+   "q": "Should a work planner be dated or undated?",
+   "a": "Undated suits you if you start mid-year or skip weeks. Nine of the 14 listings read here state an undated layout. The Moleskine Classic Weekly planner lists 12 unnamed month dividers, and FranklinCovey 31-Day Undated Planner, Classic, Two Pages a Day lets you begin on any day of any month."
+  },
+  {
+   "q": "What size work planner should I get for a desk or a bag?",
+   "a": "For a bag, look at pages around 5 to 6 inches wide: the Moleskine lists 5 x 8.25 inches and the Panda Planner 5.75 x 8.25 inches. For desk writing with more room, FranklinCovey 31-Day Undated Planner, Monarch, Ring-Bound and the Clever Fox PRO models list 8.5 x 11 inches."
+  },
+  {
+   "q": "Do planner refills fit any ring binder?",
+   "a": "Not always, so check the size and holes first. FranklinCovey says its binders are made for its own ring-bound refills and are not standard sizes for other products. Its Monarch 31-day refill has 7 pre-punched holes and is listed for any binder you choose, sold separately. The Classic 31-day version is a wire-bound booklet instead, with its cover sold separately."
+  }
+ ]
+}

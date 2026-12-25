@@ -1,563 +1,651 @@
 {
  "2027-2028-two-year-planners": {
   "prose": {
-   "subtitle": "12 planners that fit both 2027 and 2028 in one book, compared by size, layout, cover and price.",
-   "meta_title": "2027-2028 Two-Year Planners Compared: 12 Books",
-   "meta_description": "Compare 12 two-year planners that fit 2027 and 2028 in one book, by size, layout and cover. Five sit below list price. Checked Nov. 17 to Nov. 20, 2026.",
-   "intro": "Twelve planners in the shop fit both 2027 and 2028 into one book, so you track 24 months without a second purchase. Every one lists a monthly layout, and the AT-A-GLANCE 2027-2028 Pocket adds daily pages too. The lowest-priced here is the Taja 2027-2028 Pocket Calendar and the highest is the 2027-2028 2-Year Monthly Planner. Seven of the twelve carry a Fresh Calendars Score and five sit below their list price. Use the table to line them up by size, layout, cover and price before you decide.",
+   "subtitle": "Planners listed for 2027-2028, compared by size, layout, cover and price.",
+   "meta_title": "2027-2028 Two-Year Planners Compared",
+   "meta_description": "Two-year planners for 2027 and 2028 compared by size, layout, cover and price, from {price_low} to {price_high}. Checked {checked}.",
+   "intro": "Each listing title here includes the 2027-2028 range, so one purchase is meant to cover both years, and some run longer. Planners that fit the rule: {count}, priced from {price_low} to {price_high} with a median of {median_price}. The table runs upward by price, starting with {lowest}. If the planner has to travel in a bag, go by the Size column. If you write appointments by the hour, check Layout first. For a particular cover material, Cover is the column to read.",
    "qa": [
     {
-     "q": "What sizes do 2027-2028 two-year planners come in?",
-     "a": "They span a wide range. The smallest stated dimensions are on the Taja 2027-2028 Pocket Calendar at 6.5 by 3.5 in, and larger desk books reach 9 by 11 in, as on the 2027-2028 Black Planner, 9 x 11. Two of the twelve list a pocket size and the rest are larger."
+     "q": "How big is a pocket two-year planner compared with a desk one?",
+     "a": "A common pocket size is about 3.5 by 6.5 inches. For desk editions, look for 8.5 by 11 or 9 by 11 inches, and A5, at about 5.8 by 8.3 inches, sits between the two. Where the Size column says only Pocket, open the product page for exact dimensions before counting on it to fit a particular bag."
     },
     {
-     "q": "Are any of these two-year planners hardcover?",
-     "a": "Few listings state a cover. Of the twelve, only two name a material: the Butterfly 2027-2028 Planner 9x11 lists a hardcover and the AT-A-GLANCE 2027-2028 Pocket lists leather. The other ten give no cover, so the table marks them not stated. Open a product page if a particular cover matters to you."
+     "q": "Does a 2027-2028 planner always start in January 2027?",
+     "a": "Not necessarily. A book can qualify with a title that names 2027-2028 and still begin earlier or continue later than those two calendar years. Read the first and last month on the product page, especially if you need pages from a set starting date."
     },
     {
-     "q": "Do 2027-2028 two-year planners have a Fresh Calendars Score?",
-     "a": "Seven of the twelve do, each rated between 4.1 and 4.4. Five score 4.4, including the 2027-2028 24-Month Planner 9x11 and the 2027-2028 2-Year Monthly Planner, and two score 4.1, the 2027-2028 Planner, 8.3 x 11 and the 2027-2028 Spiral Planner, 8.5 x 11. The remaining five are not yet rated, so weigh them on stated facts such as size, the monthly layout, and whether the listing names a cover material."
+     "q": "What does Not stated mean in the cover or layout column?",
+     "a": "It means we found no such detail in the maker's listing: no layout, or no leather, hardcover or softcover wording for the cover. A plastic or other cover may still be described there. If the answer matters to you, read the product description and photos, or choose a row that spells it out."
+    },
+    {
+     "q": "Why do some planners have no Fresh Calendars Score?",
+     "a": "A blank Score cell means the product has not been rated, which is different from a low rating. Products on the full list that do have a score: {scored}. For an unrated planner, compare the stated size, layout and cover against the rows around it."
     }
    ],
    "cards_title": "2027-2028 two-year planners",
    "printable": "Mapping out two years at a glance? Print a free <a href=\"https://freshcalendars.com/printable-yearly-calendar.html\">yearly calendar</a> to sketch 2027 and 2028 before your planner ships."
   },
   "page_id": 22,
-  "count": 12,
+  "count": null,
   "live_count": 16,
-  "updated": "2026-11-28"
+  "updated": "2026-11-28",
+  "dynamic": true
  },
  "2027-2031-five-year-planners": {
   "prose": {
-   "subtitle": "11 planners that hold all five years, 2027 to 2031, in one book, compared by size, cover, tabs and price",
-   "meta_title": "2027-2031 Five-Year Monthly Planners: 11 Compared",
-   "meta_description": "Eleven 2027-2031 five-year planners, all five years in one book, compared by size, cover and tabs. Table checked Nov. 16 to Nov. 20, 2026.",
-   "intro": "Eleven planners in the shop carry all five years, from 2027 to 2031, in one book. None of the eleven listings states a cover material, so that detail is not something you can sort on here. Every one lists month tabs and marked holidays, and nine of the eleven also note an inner pocket; the two without are the 5-Year Spiral Planner 9x11 and the 5-Year Monthly Planner 8.5 x 11. Sizes split between A5 and larger desk formats, with seven listed at 9 by 11 inches. Eight of the eleven carry a Fresh Calendars Score, and ten of the eleven sit below their list price.",
+   "subtitle": "Monthly planners titled 2027-2031, compared by page size, cover and price.",
+   "meta_title": "2027-2031 Five-Year Monthly Planners Compared",
+   "meta_description": "Five-year monthly planners titled 2027-2031, compared by page size, cover and price, with a median of {median_price}. Checked {checked}.",
+   "intro": "What these books have in common is the range 2027-2031 in the title, which puts a long run of monthly pages in a single volume. Number on this page: {count}. Prices go from {price_low} to {price_high}, and {lowest} opens the table at the low end. Size is the column for writing room: larger pages give each date box more room, while smaller books are easier to carry. Look to Cover if the planner will be handled daily for years.",
    "qa": [
     {
-     "q": "What sizes do 2027-2031 five-year planners come in?",
-     "a": "Across the eleven planners, one is A5, two are A4 books, seven are listed at 9 by 11 inches, and one at 8.5 by 11 inches. That makes the 9 by 11 inch desk format the most common size on this page. The 2027-2031 5-Year Monthly Planner is the single A5 option."
+     "q": "Which page size should I pick for a five-year planner?",
+     "a": "A desk book of 8.5 by 11 or 9 by 11 inches gives roomy date boxes for handwritten entries. A5 measures about 5.8 by 8.3 inches and takes less room in a bag. Some books fall between those sizes. Check the Size column, then confirm exact dimensions on the product page."
     },
     {
-     "q": "Do five-year monthly planners have month tabs?",
-     "a": "Every one of the eleven listings states month tabs and marked holidays. Nine of the eleven also note an inner pocket; the exceptions are the 5-Year Spiral Planner 9x11 and the 5-Year Monthly Planner 8.5 x 11. Three of the eleven are listed with lined writing space, and the other eight do not state a ruling."
+     "q": "Do all 2027-2031 planners run through December 2031?",
+     "a": "Check before you buy. A place on this list depends on the 2027-2031 range in the title, and a book can stop partway through its last year. The product page usually names the opening and closing months, so confirm both."
     },
     {
-     "q": "How many years does a 2027-2031 planner cover?",
-     "a": "Each of the eleven books spans five years, 2027 through 2031, in a single volume, which works out to 60 months (five years times 12). Eight of the eleven carry a Fresh Calendars Score, and ten are currently below their list price. None of the listings states a cover material."
+     "q": "What kind of cover does a five-year planner have?",
+     "a": "It varies, so read the Cover column. It shows leather, hardcover or softcover when a listing uses those words. Not stated means we found none of them, though the listing may describe something else, such as a plastic cover. Check the description and photos if wear over several years matters to you."
+    },
+    {
+     "q": "Are any of these five-year planners priced under list?",
+     "a": "Planners on the full list priced below their list price: {below_list}. The Price column shows what each cost on {checked}, and retailer prices move, so confirm the figure on the product page."
     }
    ],
    "cards_title": "2027-2031 five-year monthly planners",
-   "printable": "Mapping out several years at once? Print a free <a href=\"https://freshcalendars.com/printable-yearly-calendar.html\">yearly calendar</a> to sketch your 2027 plans before the planner arrives."
+   "printable": "Thinking several years ahead? Print a free <a href=\"https://freshcalendars.com/printable-yearly-calendar.html\">yearly calendar</a> to rough out your 2027 plans before the planner arrives."
   },
   "page_id": 23,
-  "count": 11,
+  "count": null,
   "live_count": 11,
-  "updated": "2026-11-28"
+  "updated": "2026-11-28",
+  "dynamic": true
  },
  "2027-appointment-books-15-minute": {
   "prose": {
-   "subtitle": "18 appointment books dated 2027 with 15-minute rows, compared by cover, page size and price.",
-   "meta_title": "2027 Appointment Books With 15-Minute Slots: 18 Compared",
-   "meta_description": "Compare 18 dated 2027 appointment books with 15-minute rows by cover, size and price. Eight state a leather cover; table checked Nov. 17 to Nov. 20, 2026.",
-   "intro": "Eighteen appointment books in the shop are dated for 2027 and state 15-minute, quarter-hour rows. Covers vary: eight listings name leather, four name softcover, one names hardcover, and five do not state a cover. Nine are a standard letter size, and the other nine give other dimensions such as 9 by 11 inches. Eight carry a Fresh Calendars Score, among them the SUNEE 2027 15-Minute Book and the Strive Zen 18-Month Book. The lowest-priced book is the 2027 Appointment Book, Black, and seven titles sit below their list price.",
+   "subtitle": "Books dated 2027 that state quarter-hour rows, compared by page size, paper, cover and price.",
+   "meta_title": "2027 Appointment Books With 15-Minute Slots Compared",
+   "meta_description": "Dated 2027 appointment books with 15-minute rows, compared by size, paper weight, cover and price, starting at {price_low}. Checked {checked}.",
+   "intro": "Each book in this group is dated for 2027 and states 15-minute or quarter-hour rows, which suits a diary where bookings start at :15 or :45. Books meeting that rule: {count}, at {price_low} to {price_high}. The first row is {lowest}. Pick by Size when column width for names matters, by Paper if you write in ink and want a stated weight, and by Cover when the book will live on a front counter.",
    "qa": [
     {
-     "q": "What sizes do 2027 appointment books with 15-minute slots come in?",
-     "a": "Sizes range from the 8 by 5 inch Brownline 2027 Daily, 15-Minute to 9 by 11 inch books such as the 2027 53-Week 9 x 11 Book and The Sun 2027 Appointment Book. Nine are a standard letter size, and two AT-A-GLANCE books measure 8.25 by 11 inches. Most of the group clusters around letter size."
+     "q": "How large are 2027 quarter-hour appointment books?",
+     "a": "A common desk choice is letter size, 8.5 by 11 inches, with variations such as 8.5 by 10.5 or 9 by 11 inches. Smaller formats include A5, about 5.8 by 8.3 inches. A listing may also give 11 by 9 inches, so compare the order of the two numbers and check the page orientation in the photos."
     },
     {
-     "q": "Do these 2027 appointment books include monthly tabs?",
-     "a": "Eight of the eighteen do. The 2027 Appointment Book, Purple, the 2027 Weekly Book, Brown, the 2027 Green 15-Minute Book, the 2027 Appointment Book 9x11, the 2027 Appointment Book 8.5x11, the SUNEE 2027 15-Minute Book, the Blue Sky 2027 Appointment Planner and the AT-A-GLANCE 2027 Planner, Gray each list tabs. The other ten books do not mention them."
+     "q": "Which planners count as 15-minute appointment books?",
+     "a": "Here, a book has to be dated for 2027 and state 15-minute or quarter-hour intervals in its listing. One that only says hourly or daily is left off, even if its pages might be divided further. The first and last hour of each day can differ, so check them on the product page."
     },
     {
-     "q": "Are 15-minute 2027 appointment books available with a leather cover?",
-     "a": "Yes. Eight of the eighteen listings name a leather cover, among them the 2027 Appointment Book, Black, the 2027 Weekly Book, Brown, and the 2027 Appointment Book, Turquoise. Four state a softcover, one states a hardcover on the Strive Zen 18-Month Book, and five do not state a cover material."
+     "q": "What paper weight do these appointment books use?",
+     "a": "The Paper column gives it in gsm, grams per square meter, when the listing does; a higher number means heavier paper. Books on the full list with a stated weight: {gsm_stated}. The highest weight stated is {gsm_max} gsm. Not stated tells you nothing either way about how thick the sheets are."
+    },
+    {
+     "q": "Is a Leather cover in the table genuine leather?",
+     "a": "The column shows Leather when the listing uses that word, and it does not separate genuine from synthetic. Read the product description if that difference matters to you. Not stated means we found no leather, hardcover or softcover wording; the listing may still describe another material."
     }
    ],
    "cards_title": "2027 appointment books with 15-minute slots",
    "printable": "Sketching out your week first? Print a free <a href=\"https://freshcalendars.com/printable-weekly-calendar.html\">weekly calendar</a> to map your 15-minute blocks before the book arrives."
   },
   "page_id": 24,
-  "count": 18,
+  "count": null,
   "live_count": 18,
-  "updated": "2026-11-28"
+  "updated": "2026-11-28",
+  "dynamic": true
  },
  "2027-appointment-books-30-minute": {
   "prose": {
-   "subtitle": "18 appointment books dated for 2027 with half-hour rows, compared by size, cover, paper and price.",
-   "meta_title": "2027 Appointment Books, 30-Minute Slots: 18 Books",
-   "meta_description": "Compare 18 appointment books dated for 2027 that list 30-minute rows, by size, cover and paper. Six are letter size. Checked Nov. 16 to Nov. 20, 2026.",
-   "intro": "Eighteen appointment books in the shop pair 2027 dates with 30-minute, half-hour rows, so each day breaks into slots from morning to evening. Six list letter-size pages at 8.5 by 11 in, while the rest give their own dimensions, from the compact 2027 Daily Planner, Black at 5.7 by 8.3 in up to 9 by 11 and 11 by 8.5 in formats. Nine of the eighteen carry a Fresh Calendars Score, and five sit below their list price. The lowest-priced book is the 2027 Teal Planner, 9 x 11 and the highest is the Brownline 2027 Daily, 11x8.5.",
+   "subtitle": "Half-hour appointment books for 2027, lined up by size, paper, cover and price.",
+   "meta_title": "2027 Appointment Books, 30-Minute Slots",
+   "meta_description": "Appointment books for 2027 with half-hour rows, compared by size, paper, cover and price. Median price {median_price}. Checked {checked}.",
+   "intro": "Half-hour rows and 2027 dates are what these books share, a fit for calls, lessons or visits booked on the hour and half hour. The full list of them totals {count}, with a median price of {median_price} inside a range of {price_low} to {price_high}, and {lowest} is the lowest in price. Compare Size to judge writing room and portability. Read Paper if you want a known sheet weight, and Cover if the outside of the book matters.",
    "qa": [
     {
-     "q": "Do 30-minute appointment books list a paper weight?",
-     "a": "Mostly no. Of the eighteen, only the 2027 Appointment Book, Green states a paper weight, 100 gsm. The other seventeen listings give no weight, so you cannot line them up on paper. For those, the specs that help are page size, cover material and whether the book adds monthly tabs."
+     "q": "Is a 30-minute layout or a 15-minute layout better for me?",
+     "a": "Go by how your bookings start. If they begin on the hour or half hour, 30-minute rows use half as many lines per hour as quarter-hour rows. If you often book at :15 or :45, a 15-minute book gives those times their own line. A single listing may state both intervals."
     },
     {
-     "q": "Which 2027 appointment books add monthly tabs?",
-     "a": "Nine of the eighteen list monthly tabs, among them the 2027 Teal Planner, 9 x 11, the 2027 Tabbed Appointment Book and the 2027 Hourly Book, 30-Minute. Tabs let you turn straight to a month instead of paging through. The nine without tabs rely on the dated sequence alone."
+     "q": "What page sizes do half-hour appointment books come in?",
+     "a": "Stated sizes include 8.5 by 11 and 9 by 11 inches for desk use, about 6.5 by 9 inches for a mid-size book, and 5 by 8 inches or A5 for a compact one. An entry marked Not stated in the Size column has no dimension we could confirm from its listing."
     },
     {
-     "q": "What covers do 2027 appointment books list?",
-     "a": "Eleven of the eighteen do not state a cover material. Two name leather, the 2027 Appointment Book, Black and the Brownline 2027 Executive Daily; three name a soft cover, the Soft Cover 2027 Hourly Book, the Inamio 2027 6.5 x 8.5 and the Brownline 2027 Daily, 11x8.5; and two name a hardcover, the Brownline 2027 Daily/Monthly 8x5 and the Brownline 2027 CoilPro Daily. If a firmer cover matters, those are the ones that say so."
+     "q": "What does Not stated mean for an appointment book?",
+     "a": "It means we found no paper weight, or no leather, hardcover or softcover wording, in the listing. That is no evidence of thin sheets or a flimsy front. Compare what both rows do give, such as size and price, then check the description and photos for the rest."
+    },
+    {
+     "q": "Do these appointment books have a Fresh Calendars Score?",
+     "a": "The Score column shows it where a book has been rated. An empty cell is not a zero. Rated books on the full list: {scored}. Weigh the score alongside the slot times and page size you need."
     }
    ],
    "cards_title": "2027 appointment books with 30-minute slots",
    "printable": "Blocking out your week before the book arrives? Print a free <a href=\"https://freshcalendars.com/printable-weekly-calendar.html\">weekly calendar</a> and try your time slots on paper first."
   },
   "page_id": 25,
-  "count": 18,
+  "count": null,
   "live_count": 18,
-  "updated": "2026-11-28"
+  "updated": "2026-11-28",
+  "dynamic": true
  },
  "2027-daily-planners-one-page-per-day": {
   "prose": {
-   "subtitle": "18 2027 planners that give each day its own page, compared by size, cover, page count and price",
-   "meta_title": "2027 Daily Planners, One Page per Day: 18 Compared",
-   "meta_description": "Eighteen 2027 planners give each day its own page, compared by size, cover and page count. Checked Nov. 10 to Nov. 20, 2026.",
-   "intro": "Eighteen planners in the shop give each day of 2027 its own page. Nine of the eighteen state a leather cover and the other nine do not list a cover material. Ten are A5 and one is A4, while seven listings do not state a standard size. Three name a page count, each at 400 pages: the 2027 Daily Planner, A5, the 2027 A5 Planner, 400 Pages and the 2027 Daily Planner, Maroon Leather. The other fifteen do not give a page total. Four of the eighteen carry a Fresh Calendars Score, and three sit below list price.",
+   "subtitle": "Dated 2027 planners with a page for every day ({count} listed): compare size, pages, paper, cover and price",
+   "meta_title": "2027 Daily Planners, One Page per Day: Compared",
+   "meta_description": "Compare 2027 planners with one page per day on size, pages, paper and cover, from {price_low} to {price_high}. Checked {checked}.",
+   "intro": "Each planner here is dated for 2027 and gives every day a page of its own. The full list holds {count} products, and the table starts at the lowest price, with a median of {median_price} across the list. For a book that travels, start with the Size column. For long notes, favor a larger page such as A4. Cover matters if the planner rides in a bag, while Pages and Paper help only where a listing fills them in. The lowest-priced match is {lowest}.",
    "qa": [
     {
-     "q": "How many pages does a one-page-per-day 2027 planner have?",
-     "a": "Only three of the eighteen listings state a page count, and each gives 400 pages: the 2027 Daily Planner, A5, the 2027 A5 Planner, 400 Pages and the 2027 Daily Planner, Maroon Leather. The other fifteen do not give a page total, so page count is not something you can compare across most of this group. By pages against price, the 2027 Daily Planner, A5 shows the lowest cost per 100 pages here."
+     "q": "How many pages should a page-a-day planner for 2027 have?",
+     "a": "The year 2027 has 365 days, so a full page for each date takes at least that many, before any month views or note sheets. A page total is stated by {pages_stated} of the {count} listings, and the highest stated total is {pages_max} pages. Check the sample spreads to see whether Saturday and Sunday each get a full page."
     },
     {
-     "q": "What size are 2027 daily planners with a page for each day?",
-     "a": "Ten of the eighteen are A5 and one is A4; the remaining seven do not state a standard size. Among those seven, three are listed at roughly 5.8 x 8.4 inches and three at 5.7 x 8.3 inches, close to A5. The FranklinCovey Original Classic 2027 does not state its size at all."
+     "q": "Is A5 or A4 better for a daily planner?",
+     "a": "A5 measures about 5.8 x 8.3 inches and A4 about 8.3 x 11.7 inches. A5 is easier to carry, and A4 gives each date roughly twice the writing area, which suits a book that stays on a desk. Listings that give inches instead of a letter code show those inches in the table."
     },
     {
-     "q": "Which 2027 daily planners have leather covers?",
-     "a": "Nine of the eighteen state a leather cover, including the 2027 A5 Planner, 400 Pages, the 2027 Hourly Planner, Brown, the 2027 Daily Planner, Green and the 2027 Daily Planner, Maroon Leather. The other nine listings do not state a cover material. Several of the eighteen also note a ribbon marker and marked holidays."
+     "q": "What does Not stated mean in the planner table?",
+     "a": "The product title and bullet points give no value for that column. It does not mean the planner lacks a cover or uses thin paper. If paper weight decides your choice, pick a row that shows a gsm figure or confirm it with the seller first. A Leather entry repeats listing wording and can refer to faux leather."
     }
    ],
-   "cards_title": "2027 daily planners with one page per day",
+   "cards_title": "Page-a-day planners dated 2027",
    "printable": "Need dates before the diary ships? Print a free <a href=\"https://freshcalendars.com/printable-weekly-calendar.html\">weekly calendar</a> to block out a few 2027 days first."
   },
   "page_id": 26,
-  "count": 18,
+  "count": null,
   "live_count": 17,
-  "updated": "2026-11-28"
+  "updated": "2026-11-28",
+  "dynamic": true
  },
  "2027-desk-calendars-with-stand": {
   "prose": {
-   "subtitle": "19 standing 2027 desk calendars, compared by size, binding and price.",
-   "meta_title": "2027 Desk Calendars With a Stand: 19 Compared",
-   "meta_description": "Compare 19 standing 2027 desk calendars by size, binding and price. 17 of the 19 use a spiral or wire binding; table checked Nov. 16 to Nov. 20, 2026.",
-   "intro": "Nineteen desk calendars in the shop are dated for 2027 and stand on their own with a built-in easel or flip stand. Seventeen state a spiral or wire binding; the HBlorecer Mini Desk Calendar and the Mead Cambridge Desk Pad, Navy are the two that do not. Sizes range from a 4 by 3 inch mini up to a 21.75 by 17 inch desk pad, with several near 9.8 by 8.3 or 10 by 8.3 inches. Three listings state a paper weight, running from 200 to 250 gsm. Twelve carry a Fresh Calendars Score and ten sit below their list price.",
+   "subtitle": "Stand-up 2027 calendars for a desk ({count} listed): compare size, binding, price and score",
+   "meta_title": "2027 Desk Calendars With a Stand: Compared",
+   "meta_description": "See 2027 desk calendars with a stand, easel or flip design, with size and binding side by side, from {price_low}. Checked {checked}.",
+   "intro": "A desk calendar makes this list when its title shows 2027 and its listing names a stand, easel or flip design. The list holds {count} calendars, priced from {price_low} to {price_high}, and the median is {median_price}. Choose by the Size column if desk room is tight or you want to read dates from your chair. Choose by Binding if pages need to turn over the top. A published score, where present, helps separate rows that look alike.",
    "qa": [
     {
-     "q": "How are 2027 desk calendars with a stand bound?",
-     "a": "Almost all use a spiral or wire binding at the top edge, which lets the pages flip over the stand. Seventeen of the nineteen listings state a spiral or wire binding. The two exceptions are the HBlorecer Mini Desk Calendar and the Mead Cambridge Desk Pad, Navy, whose listings do not state a binding at all."
+     "q": "How much desk space does a standing calendar need?",
+     "a": "Start with the Size column, which gives measurements in inches where the listing states them. A 4 x 3 inch mini fits beside a keyboard, while a 10 x 8 inch face is a little smaller than a letter sheet turned sideways. Sellers do not all list width first, so confirm the orientation in the product photos. The table does not show how deep the base is."
     },
     {
-     "q": "What size is a standing 2027 desk calendar?",
-     "a": "They range widely. The smallest stated is the Mini Desk Calendar 2-Pack at 4 by 3 inches, and the largest is the Mead Cambridge Desk Pad, Navy at 21.75 by 17 inches. Several sit near 9.8 by 8.3 or 10 by 8.3 inches. Two of the minis do not state a size."
+     "q": "Is a spiral-bound flip calendar different from a tent calendar?",
+     "a": "A flip calendar usually turns its pages on a spiral or wire loop over a stiff base. A tent calendar is a folded stand that holds pages or cards in front. Where the Binding column reads Spiral or wire, the listing names that hardware. Not stated means the listing gives no binding, so the photos are the place to check."
     },
     {
-     "q": "Do 2027 standing desk calendars mark holidays?",
-     "a": "Many list United States holidays. Thirteen of the nineteen note holidays, including the 2027 A-Frame Desk, Memo Pages, the Small Flip Desk 10x8.3 and the 18-Month Flip Desk 11x8.5. Two of the minis add stickers instead. The rest do not mention either one."
+     "q": "Which months does a 2027 desk calendar cover?",
+     "a": "A calendar year edition runs January through December 2027. Longer editions can start before 2027 or continue into 2028, and product names often show the span. The table has no month column, so read the start and end months on the listing before you buy."
     }
    ],
-   "cards_title": "2027 desk calendars with a stand",
+   "cards_title": "Stand-up desk calendars for 2027",
    "printable": "Want the whole year in view while you plan? Print a free <a href=\"https://freshcalendars.com/printable-yearly-calendar.html\">yearly calendar</a> to pin beside the desk calendar."
   },
   "page_id": 27,
-  "count": 19,
+  "count": null,
   "live_count": 19,
-  "updated": "2026-11-28"
+  "updated": "2026-11-28",
+  "dynamic": true
  },
  "2027-hardcover-planners": {
   "prose": {
-   "subtitle": "32 planners dated for 2027 with a hard cover named in the title, compared by size, paper, layout and price.",
-   "meta_title": "2027 Hardcover Planners Compared: 32 Dated Books",
-   "meta_description": "Compare 32 hardcover planners dated for 2027 by size, paper and layout. Stated paper runs 70 to 120 gsm; 14 sit below list. Checked Nov. 17 to Nov. 20, 2026.",
-   "intro": "Thirty-two planners here pair 2027 dates with a hard cover named in the title, so every one is hardcover. Fifteen of the 32 state a paper weight, from 70 to 120 gsm, while the rest give none. Layouts range from weekly-and-monthly spreads to daily and hourly books, such as the KESOTE 2027 A5 Daily Planner. The lowest-priced is the 2027 A5 Black Planner, 6.4 x 8.5 and the highest is the AT-A-GLANCE 2027 Diary, Red. Fourteen of the 32 sit below their list price.",
+   "subtitle": "Dated 2027 planners with stiff covers ({count} listed): compare page size, layout, paper weight and price",
+   "meta_title": "2027 Hardcover Planners Compared: Dated Books",
+   "meta_description": "Hardcover planners dated 2027, compared on size, layout and paper weight, from {price_low} to {price_high}. Checked {checked}.",
+   "intro": "Every title on this page names both 2027 and a hard cover. The group holds {count} planners, priced from {price_low} to {price_high}, with a midpoint of {median_price}. Because the cover is settled, compare the inside. Layout decides how much room each day gets, Size decides whether the book fits your bag, and Paper matters for pen users. The heaviest stated paper, {gsm_max} gsm, appears on {heaviest}.",
    "qa": [
     {
-     "q": "What size are most 2027 hardcover planners?",
-     "a": "A5 is the most common, on 15 of the 32. Nine more list letter-size pages at 8.5 by 11 in, such as the 2027 Black Planner, 8.5 x 11, and the rest are pocket or do not map to a standard size. So an A5 book that fits a bag is the default, with a larger desk format the main alternative."
+     "q": "What is the difference between weekly and daily layouts in a hardcover planner?",
+     "a": "A weekly layout shows seven days across one or two pages. A daily layout gives a date much more room, often a whole page, and Hourly points to time slots or appointment rows. The Layout column lists each view the product title names, so a book marked Weekly, Monthly has both kinds of spread."
     },
     {
-     "q": "Which 2027 hardcover planner has the most pages?",
-     "a": "Only three listings give a page count. Of those, the Leuchtturm1917 A5 Daily Dotted lists the most at 464 pages and also the lowest cost per 100 pages in this group. Most hardcover planners here describe their layout rather than a page total, so a stated page count is the exception."
+     "q": "What size is an A5 hardback planner in inches?",
+     "a": "A5 pages measure about 5.8 x 8.3 inches, and the outer boards can be slightly larger. Letter size is 8.5 x 11 inches. Where a seller gives measurements that may include the cover or the spiral, compare them with the space in your bag instead of relying on the size name."
     },
     {
-     "q": "Is any 2027 hardcover planner rated?",
-     "a": "Yes. Eighteen of the 32 carry a Fresh Calendars Score, the highest on the Strive Zen 18-Month Book at 5.0. The other 14 are not yet rated, so compare them on stated facts: A5 or letter size, paper weight where the listing gives one, and whether the layout is weekly, daily or hourly."
+     "q": "What paper weight do 2027 hardcover planners use?",
+     "a": "A weight is stated for {gsm_stated} of the {count} listings, with figures from {gsm_min} to {gsm_max} gsm, or grams per square meter. Heavier sheets tend to show less ink on the reverse. Not stated in the Paper column means only that the seller gave no weight."
     }
    ],
-   "cards_title": "2027 hardcover planners",
+   "cards_title": "Hard cover planners for 2027",
    "printable": "Roughing out your 2027 before the planner lands? Print a free <a href=\"https://freshcalendars.com/monthly-calendars/\">monthly calendar</a> to block the months first."
   },
   "page_id": 28,
-  "count": 32,
+  "count": null,
   "live_count": 35,
-  "updated": "2026-11-28"
+  "updated": "2026-11-28",
+  "dynamic": true
  },
  "2027-planners-100gsm-paper": {
   "prose": {
-   "subtitle": "28 2027 planners that state 100 gsm paper or heavier, compared by size, cover, pen loop and price",
-   "meta_title": "2027 Planners With 100 gsm Paper: 28 Compared",
-   "meta_description": "Compare 28 2027 planners that state 100 gsm paper or heavier, by size, cover and pen loop. Table checked Nov. 17 to Nov. 20, 2026.",
-   "intro": "Twenty-eight 2027 planners in the shop state a paper weight of 100 gsm or more. Most, nineteen of the twenty-eight, state exactly 100 gsm, while six state 110 gsm and three state 120 gsm, with the Clever Fox 2027 Hourly Planner the heaviest at 120. Thirteen are A5 and seven are letter size, while eight listings do not state a size. Covers split twelve hardcover, seven softcover and four leather, with five not stated. Nine of the twenty-eight note a pen loop, and most also list a pocket, tabs or marked holidays. Thirteen carry a Fresh Calendars Score, and twenty sit below their list price.",
+   "subtitle": "Dated 2027 planners and refills with heavier sheets ({count} listed): compare paper, size, layout, cover and price",
+   "meta_title": "2027 Planners With 100 gsm Paper: Compared",
+   "meta_description": "Find 2027 planners and refills listing paper of 100 gsm or heavier, with size, layout, cover and price from {price_low}. Checked {checked}.",
+   "intro": "The shared trait here is a stated paper weight of at least 100 gsm on a product dated for 2027. Qualifying items number {count} and run from {price_low} to {price_high}, with {median_price} as the median. Use the Paper column if you want more than the minimum: the top stated figure is {gsm_max} gsm, found on {heaviest}. After weight, sort your choice by Size and Layout, then by Cover if the book will ride in a bag.",
    "qa": [
     {
-     "q": "How heavy is the paper in these 2027 planners?",
-     "a": "The group meets a floor of 100 gsm and runs up to 120 gsm. Nineteen of the twenty-eight state exactly 100 gsm, six state 110 gsm, and three state 120 gsm, the heaviest being the Clever Fox 2027 Hourly Planner. Because paper separates only part of the group, size and cover matter too: thirteen are A5 and seven are letter size."
+     "q": "Is 100 gsm paper good for fountain pens?",
+     "a": "It can be, but the weight alone does not settle it. The figure gsm means grams per square meter, and 100 gsm is heavier than common 80 gsm office paper. Ghosting and feathering also depend on the pen, the ink and the paper coating, so try one corner before writing a full page."
     },
     {
-     "q": "Do 2027 planners with 100 gsm paper have a pen loop?",
-     "a": "Nine of the twenty-eight state a pen loop: the 2027 A5 Soft Cover Planner, A5 2027 Tree of Life Planner, Pink A5 Softcover 2027 Planner, &And Per Se 2027 A5 Planner, MINPPEN 2027 Spiral Planner, Clever Fox 2027 Hourly Planner, Clever Fox 2027 Weekly, Amber, BEZEND 2027 Family Organizer and the 2027 Six Steps Business Planner. The other nineteen do not list one."
+     "q": "Do A5 planner refills fit every binder?",
+     "a": "No. A5 pages are about 5.8 x 8.3 inches, but hole count and ring spacing differ between binder brands. A name containing Refill or Insert usually means you supply the binder, so match the holes and page dimensions to your cover before ordering."
     },
     {
-     "q": "What cover types do 100 gsm 2027 planners use?",
-     "a": "Twelve of the twenty-eight state a hardcover, seven a softcover and four a leather cover; five listings do not state a cover material. Sizes run thirteen A5 and seven letter, with eight not stated. Layouts vary across the group, with several combining weekly, monthly and daily pages in one book."
+     "q": "What should I compare in planners besides paper weight?",
+     "a": "Read across the row. Layout names the views in the product title, such as Weekly, Monthly or Hourly, and Size gives the page format. Not stated under Cover means the listing names no material. A blank Score means none is published for that item, which is not a low mark."
     }
    ],
-   "cards_title": "2027 planners with 100 gsm paper or heavier",
-   "printable": "Testing pens on heavier paper? Print a free <a href=\"https://freshcalendars.com/monthly-calendars/\">monthly calendar</a> and try your ink before the planner arrives."
+   "cards_title": "Heavier-paper planners dated 2027",
+   "printable": "Want month pages on paper you pick yourself? Print a free <a href=\"https://freshcalendars.com/monthly-calendars/\">monthly calendar</a> to keep next to your planner."
   },
   "page_id": 29,
-  "count": 28,
+  "count": null,
   "live_count": 31,
-  "updated": "2026-11-28"
+  "updated": "2026-11-28",
+  "dynamic": true
  },
  "2027-planners-8-5-x-11": {
   "prose": {
-   "subtitle": "46 planners dated 2027 at 8.5 by 11 inches, compared by layout, cover and price.",
-   "meta_title": "2027 Planners, 8.5 x 11 Inches: 46 Compared",
-   "meta_description": "Compare 46 planners dated 2027 at 8.5 by 11 inches by layout, cover and price. Checked Nov. 17 to Nov. 20, 2026.",
-   "intro": "Forty-six planners in the shop are dated for 2027 and listed at the 8.5 by 11 inch Letter size. Layouts split between weekly-and-monthly books and daily, hourly appointment styles, with a few monthly-only and five-year formats. Covers are mostly unstated: twenty-eight listings give no cover material, eleven state a hardcover, four name leather and three name softcover. Paper weight is rarely listed; seven books state it, from 100 to 110 gsm, with the bloom 2027 Pocket Planner the heaviest at 110 gsm. Fourteen titles currently sit below their list price, and twenty-five carry a Fresh Calendars Score. The lowest-priced book is the 2027 Appointment Book, Pocket and the highest is the AT-A-GLANCE 24-Hour Daily 2027.",
+   "subtitle": "Compare {count} planners dated 2027 in Letter size by layout, paper, cover and price.",
+   "meta_title": "2027 Planners, 8.5 x 11 Inches: Compared",
+   "meta_description": "Letter-size planners dated 2027, from {price_low} to {price_high}, with layout, paper weight and cover side by side. Checked {checked}.",
+   "intro": "Each listing here gives a 2027 date and mentions 8.5 by 11 inches, the size of US Letter paper. A name can show another size, so check which option you are buying. The first row is {lowest}, at {price_low}, and the median price across the full list is {median_price}. If you book appointments by the hour, read Layout first. If ink bleed worries you, go to Paper. Cover matters most for a book that travels between desks, and Price settles the choice between otherwise similar listings.",
    "qa": [
     {
-     "q": "What layouts do 2027 8.5 x 11 planners use?",
-     "a": "Most pair a weekly spread with a monthly overview. Others run a daily, hourly appointment format, such as the 2027 Spiral 30-Minute Book and the 2027 Hourly Book, 30-Minute. A handful are monthly only, including the AT-A-GLANCE DayMinder 2027, Gray and the 5-Year Monthly Planner 8.5 x 11, which spans five years in one book."
+     "q": "How big is an 8.5 x 11 planner?",
+     "a": "The page measures 8.5 by 11 inches, or about 216 by 279 mm, the same as a sheet of US Letter paper. The outer book can be somewhat larger once a cover or wire binding is added, so check the product page for overall dimensions if it has to fit a particular bag or shelf."
     },
     {
-     "q": "Which 2027 planners at this size have a hardcover?",
-     "a": "Eleven of the forty-six state a hardcover. They include the Taja 2027 Wildflowers Planner, the Forvencer 2027 Planner, Pink, the 2027 Black Planner, 8.5 x 11, the Tree of Life 2027 Planner, Teal and the 2027 Planner 8.5 x 11 Twin-Wire. Four others name leather and three name softcover, while the remaining twenty-eight do not state a cover."
+     "q": "What does a listing need to say to appear in this Letter-size table?",
+     "a": "It has to give a 2027 date and the 8.5 by 11 inch size. Books that run more than one year can qualify. A listing may mention several sizes or show a different figure in its name, so confirm the size option selected on the retailer page before you order."
     },
     {
-     "q": "Do 2027 8.5 x 11 planners include a pocket or tabs?",
-     "a": "Many do. Several list monthly tabs and an inside pocket, among them the 2027 Appointment Book, Pocket, the Blue Sky 2027 Enterprise Planner and the 2027 Black Planner, 8.5 x 11. The Tree of Life 2027 Planner, Teal adds a pen loop and an elastic closure. Plain books like the 2027 Vertical Weekly Planner, Red list none of these."
+     "q": "What is the difference between weekly and hourly planner layouts?",
+     "a": "A weekly layout plans by the week, and an hourly one divides days into timed slots. In the Layout column, Hourly means the product title says hourly or appointment, or names a minute interval. Monthly, Weekly and Daily come from the title too, and a book can carry several."
+    },
+    {
+     "q": "What if the Paper or Cover column says Not stated?",
+     "a": "It means the listing title and bullets give no value. It does not mean the paper is thin or the cover is soft. If gsm or binding material decides your purchase, look for it in the retailer's full description, or choose a row that states it."
     }
    ],
    "cards_title": "2027 planners, 8.5 x 11 inches",
    "printable": "Mapping the year before you commit? Print a free <a href=\"https://freshcalendars.com/monthly-calendars/\">monthly calendar</a> to test a layout before the planner arrives."
   },
   "page_id": 30,
-  "count": 46,
+  "count": null,
   "live_count": 47,
-  "updated": "2026-11-28"
+  "updated": "2026-11-28",
+  "dynamic": true
  },
  "2027-planners-a5": {
   "prose": {
-   "subtitle": "36 planners dated for 2027 in A5 size, compared by cover, page count, layout and price.",
-   "meta_title": "2027 Planners in A5: 36 Dated and Compared",
-   "meta_description": "Compare 36 A5 planners dated for 2027 by cover, pages and layout. 13 list a paper weight; 16 sit below list. Checked Nov. 10 to Nov. 20, 2026.",
-   "intro": "Thirty-six planners in the shop are dated for 2027 and sized A5. Thirteen of the 36 list a paper weight, from 100 up to 120 gsm, while the other 23 give no weight. The lowest-priced is the 2027 A5 Black Planner, 6.4 x 8.5 and the highest is the 2027 A5 Leather Binder Planner. Sixteen of the 36 sit below their list price, and 20 carry a Fresh Calendars Score. The table lets you compare cover, page count, layout and price side by side.",
+   "subtitle": "A5 planners for 2027, {count} listed, with pages, paper, cover and price.",
+   "meta_title": "2027 Planners in A5: Dated and Compared",
+   "meta_description": "A5 planners for 2027 compared by layout, page count, paper, cover and price, starting at {price_low}. Checked {checked}.",
+   "intro": "These listings share two things: a 2027 date and the A5 size. Prices across the full list run from {price_low} to {price_high}, and the table starts at the low end. Use Pages if you want one book with plenty of room, Paper if you write with wet ink, and Cover if the planner will ride loose in a backpack. Layout separates week-at-a-glance books from daily and hourly ones. The highest page count stated on the full list is {pages_max}, for {most_pages}.",
    "qa": [
     {
-     "q": "Are 2027 A5 planners hard, soft or leather bound?",
-     "a": "All three appear. Of the 36, fifteen list a hard cover, twelve list leather and four a soft cover; the remaining five do not state a material. Options run from the 2027 A5 Soft Cover Planner to the 2027 A5 Leather Binder Planner, so the cover column is where this group varies most."
+     "q": "What are the dimensions of A5 in inches?",
+     "a": "A5 paper is 148 by 210 mm, which is about 5.8 by 8.3 inches, or half of an A4 sheet. A planner sold as A5 may have a cover a little larger than its pages."
     },
     {
-     "q": "Do 2027 A5 planners list a page count?",
-     "a": "Only six of the 36 do. The Leuchtturm1917 A5 Daily Dotted lists 464 pages, the most here, while the 2027 Daily Planner, A5 and the 2027 A5 Planner, 400 Pages each list 400. By pages against price, the 2027 Daily Planner, A5 shows the lowest cost per 100 pages in the group. The other 30 describe their layout rather than giving a page total."
+     "q": "Are A5 planner refills and inserts included?",
+     "a": "No. Loose refills and inserts are left out of this list, so every row is a planner you can use on its own. If you already own a binder, look for refills instead and compare the ring count and hole spacing with it."
     },
     {
-     "q": "What planner layouts come in A5 for 2027?",
-     "a": "Layouts mix daily, weekly, monthly and hourly pages. Some pair weekly and monthly, like the 2027 A5 Weekly Monthly Hardcover, while others add daily or hourly spreads, such as the KESOTE 2027 A5 Daily Planner and the 2027 Hourly Planner, Brown. A5 covers both a quick week view and a detailed day book."
+     "q": "How heavy is the paper in 2027 A5 planners?",
+     "a": "Among listings that give a figure, the lightest paper is {gsm_min} gsm and the heaviest is {gsm_max} gsm. Listings on the full list with a stated weight: {gsm_stated}. A higher number means more grams per square meter, which usually means a thicker sheet."
+    },
+    {
+     "q": "Why do some rows show no page total or cover?",
+     "a": "Not stated marks a detail that is missing from the listing title and bullets. Treat it as unknown when you compare: a blank page total is no sign of a thin book. The retailer's description or photos may fill the gap."
     }
    ],
    "cards_title": "2027 planners in A5",
    "printable": "Mapping your months before it ships? Print a free <a href=\"https://freshcalendars.com/monthly-calendars/\">monthly calendar</a> to rough out 2027 first."
   },
   "page_id": 31,
-  "count": 36,
+  "count": null,
   "live_count": 36,
-  "updated": "2026-11-28"
+  "updated": "2026-11-28",
+  "dynamic": true
  },
  "2027-planners-pen-loop-and-pocket": {
   "prose": {
-   "subtitle": "15 planners dated for 2027 that list both a pen loop and a pocket, compared by size, cover, paper and price",
-   "meta_title": "2027 Planners With Pen Loop and Pocket: 15 Compared",
-   "meta_description": "15 planners dated for 2027 list both a pen loop and a pocket, compared by size, cover and paper. Table checked Nov. 17 to Nov. 20, 2026.",
-   "intro": "Fifteen 2027 planners in the shop list both a pen loop and a pocket, the two features that put them on this page. Nine state a leather cover, three a softcover and two a hardcover, with one cover not stated. Eight are A5, one is Letter, and six listings do not state a size. Seven of the fifteen also give a paper weight, all at 100 gsm. Thirteen carry a Fresh Calendars Score and ten sit below their list price. The most pages stated here is 400, on the 2027 Daily Planner, A5.",
+   "subtitle": "Planners for 2027 that name a pen loop and a pocket: {count} listed, compared by size and price.",
+   "meta_title": "2027 Planners With Pen Loop and Pocket: Compared",
+   "meta_description": "These 2027 planners list both a pen loop and a pocket. See size, layout, paper, cover and price from {price_low}. Checked {checked}.",
+   "intro": "What unites this group is hardware: each listing names a pen loop or holder, plus an inner or back pocket, on a book dated for 2027. Sizes are mixed, so Size is the column to check first for a purse, tote or desk. Layout decides how much writing room each day gets, Paper helps if you use gel or fountain pens, and Cover tells you the outer material. The lowest-priced entry is {lowest}, at {price_low}.",
    "qa": [
     {
-     "q": "Which 2027 planners have both a pen loop and a pocket?",
-     "a": "All fifteen on this page do, because that pairing is the rule for the list. Beyond those two, most also note an elastic closure and marked holidays, and several add a ribbon marker and a sticker sheet. The MINPPEN 2027 Spiral Planner and 2027 Six Steps Business Planner both add a lay-flat binding."
+     "q": "What sizes do planners with a pen loop and pocket come in?",
+     "a": "Common size names are A5, about 5.8 by 8.3 inches; B5, about 6.9 by 9.8 inches; A4, about 8.3 by 11.7 inches; and Letter, 8.5 by 11 inches. The Size column shows a size name or the measurements a listing gives, and Not stated when it has neither."
     },
     {
-     "q": "Do pen-loop 2027 planners state a paper weight?",
-     "a": "Seven of the fifteen give a paper weight, each at 100 gsm; the other eight do not state one, so paper is only comparable across about half the group. Covers lean leather here, with nine of the fifteen stating leather, three softcover and two hardcover, and one cover not stated."
+     "q": "Does a back pocket count, or only an inside one?",
+     "a": "Either counts. The listing has to mention an inner, inside, back, expandable or storage-style pocket, and also a pen loop or pen holder. A product that may have these features but does not say so in its title or bullets is left off."
     },
     {
-     "q": "What page layout do these 2027 planners use?",
-     "a": "Layouts vary: several combine weekly and monthly spreads, and a few add daily or hourly pages, such as the 2027 A5 Soft Cover Planner and MINPPEN 2027 Spiral Planner. Three listings state a page count, the most being 400 pages on the 2027 Daily Planner, A5. A5 is the most common size, on eight of the fifteen."
+     "q": "Will my pen fit the loop?",
+     "a": "The table does not record loop width, and a listing may not give it. Thick multi-color or fountain pens are the ones to check: look at the retailer photos and description, and compare the barrel of your pen before ordering."
+    },
+    {
+     "q": "What should I check in a planner I carry every day?",
+     "a": "Start with Size, since it sets the bulk, then Cover for wear. A monthly layout tends to suit a slimmer book, while daily or hourly pages need more sheets. Where a cell reads Not stated, the listing gave no value for it."
     }
    ],
    "cards_title": "2027 planners with a pen loop and a pocket",
    "printable": "Want to plan a week before it arrives? Print a free <a href=\"https://freshcalendars.com/printable-weekly-calendar.html\">weekly calendar</a> and test your pen and layout first."
   },
   "page_id": 32,
-  "count": 15,
+  "count": null,
   "live_count": 15,
-  "updated": "2026-11-28"
+  "updated": "2026-11-28",
+  "dynamic": true
  },
  "2027-pocket-planners": {
   "prose": {
-   "subtitle": "19 pocket-size planners and calendars dated 2027, compared by layout, cover and price.",
-   "meta_title": "2027 Pocket Planners and Calendars: 19 Compared",
-   "meta_description": "Compare 19 pocket planners and calendars dated 2027 by layout, cover and price. Six name a leather cover; table checked Nov. 17 to Nov. 20, 2026.",
-   "intro": "Nineteen pocket planners and calendars in the shop are dated for 2027 and sized to slip into a bag or purse. Six are monthly-only calendars, while others add a weekly or daily spread; the 2027 A6 Pocket 3.8 x 7 runs daily, weekly, monthly and hourly. Six listings name a leather cover, three are hardcover and one softcover, and the other nine do not state a cover material. Eight state a paper weight, from 70 to 100 gsm. Ten of the 19 note holidays, and six titles sit below their list price.",
+   "subtitle": "Small 2027 planners and calendars, {count} listed, with layout, cover and price.",
+   "meta_title": "2027 Pocket Planners and Calendars: Compared",
+   "meta_description": "Pocket planners and calendars for 2027, priced {price_low} to {price_high}. Compare layout, cover and Score before choosing. Checked {checked}.",
+   "intro": "Small format and a 2027 date are what these planners and calendars have in common. The middle price on the full list is {median_price}. Layout is the deciding column: monthly grids suit someone who only logs dates, while weekly, daily or hourly pages leave room for tasks. Choose by Cover if the book will share a bag with keys. Scores are published for {scored} of the products, and a blank cell means none is available.",
    "qa": [
     {
-     "q": "What sizes are 2027 pocket planners?",
-     "a": "They are small by design. Five listings use the A6 label, eight are tagged pocket size, and six give their own dimensions, such as 6.8 by 4 inches on the 2027 Butterfly Pocket 6.8 x 4 and 3 by 6 inches on the AT-A-GLANCE 2027 Pocket 3 x 6."
+     "q": "How small is a pocket planner?",
+     "a": "No single standard exists. A6 is about 4.1 by 5.8 inches, and slim styles are narrower than that, closer to the shape of a checkbook. Measure the pocket or bag you have in mind, then compare it with the dimensions on the product page."
     },
     {
-     "q": "Which 2027 pocket planner lists the most features?",
-     "a": "Four tie at the top with six features each: the 2027 Pocket Planner, Tabs, the 2027 Pocket Planner, Leather, the 2027 A6 Pocket 3.8 x 7 and the 2027 Pocket Planner, Pen Loop each list a pen loop, an inside pocket, month tabs, a ribbon marker, an elastic closure and holidays. The 2027 Oil Painting Pocket is next, with a pen loop, ribbon marker, elastic closure and stickers."
+     "q": "Do pocket calendars for 2027 cover more than one year?",
+     "a": "Some can. A book qualifies for this list when its title names 2027, even if it also runs into another year. The product name usually gives the span of years, and the product page shows the first and last month."
     },
     {
-     "q": "Do 2027 pocket calendars cover two years?",
-     "a": "Three name both 2027 and 2028 in their titles: the Taja 2027-2028 Pocket Calendar, the 2027-2028 Pocket, 24 Months and the AT-A-GLANCE 2027-2028 Pocket, and the 2027-2028 Pocket is described as a 24-month book. The others, such as the 2027 Wildflower Pocket A6, center on the 2027 year."
+     "q": "Should I get monthly or weekly pages in a pocket size?",
+     "a": "Monthly pages keep a book thin and show appointments at a glance, with little room in each square. Weekly or daily pages hold more writing but add bulk. The Layout column shows which views each listing names."
+    },
+    {
+     "q": "What does a blank Score or a Not stated cover tell me?",
+     "a": "A blank Score means no Fresh Calendars Score is published for that item, which is different from a low one. Not stated under Cover means the listing title and bullets never name the material, so check the retailer page if it matters."
     }
    ],
    "cards_title": "2027 pocket planners and calendars",
    "printable": "Want the year at a glance on the wall? Print a free <a href=\"https://freshcalendars.com/printable-yearly-calendar.html\">yearly calendar</a> to sit alongside the pocket book."
   },
   "page_id": 33,
-  "count": 19,
+  "count": null,
   "live_count": 32,
-  "updated": "2026-11-28"
+  "updated": "2026-11-28",
+  "dynamic": true
  },
  "2027-wall-calendars-with-holidays": {
   "prose": {
-   "subtitle": "52 wall calendars dated for 2027 with printed holidays, compared by size, format and price.",
-   "meta_title": "2027 Wall Calendars With Holidays: 52 Compared",
-   "meta_description": "Compare 52 wall calendars for 2027 that print holidays, by size, format and price. Four run 2026-2027 and 48 are dated 2027. Checked Nov. 16 to Nov. 20, 2026.",
-   "intro": "Fifty-two wall calendars in the shop print holidays and carry 2027 dates. The lowest-priced here is the 2026-2027 Hard Cover Calendar and the highest is the GuassLee 18-Month Wall Calendar. Among the lowest-priced shown, sizes range from the 6 by 9 inch Mini Wall Calendar 2027, 6x9 to the 33.1 by 23.4 inch PACKLIST 33x23 Academic Poster, so a small kitchen page and a wall-filling poster both appear. Sixteen of the lowest-priced shown hang on a spiral or wire binding. Twenty-six of the 52 carry a Fresh Calendars Score, and twenty sit below their list price.",
+   "subtitle": "{count} wall calendars for 2027 whose listings state printed holidays, compared by size, binding and price.",
+   "meta_title": "2027 Wall Calendars With Holidays: Size and Price",
+   "meta_description": "Compare 2027 wall calendars with printed holidays by size, binding and score. Prices run {price_low} to {price_high}. Checked {checked}.",
+   "intro": "Every calendar on this list is a 2027 wall calendar whose listing says holidays are printed on it. The table starts at the lowest price. Read Size first if you have a particular patch of wall to fill or want room to write in the date boxes. Read Binding if you care how the pages are held and turned. Score, where one is shown, helps separate two calendars with similar specs. Across the full list, prices run from {price_low} to {price_high}, with a median of {median_price}.",
    "qa": [
     {
-     "q": "How thick is the paper on 2027 wall calendars?",
-     "a": "Only five of the 52 list a paper weight, from 120 to 300 gsm, and the heaviest stated is the ACOTAR 2027 Wall Calendar. The other 47 give no weight, which is common for wall calendars, so compare those on page size, binding and whether the grid leaves room to write."
+     "q": "What size should a 2027 wall calendar be?",
+     "a": "Measure the wall first. A size such as 11 x 8.75 in takes up little wall beside a desk, while 12 x 24 in needs a tall clear strip. Listings do not all measure the same way, so check whether the figure means the closed cover or the calendar hanging open, and look at a picture of the date grid before counting on it for notes."
     },
     {
-     "q": "Do these 2027 wall calendars also cover 2026?",
-     "a": "Four of the 52 carry 2026-2027 dates, such as the 2026-2027 Hard Cover Calendar, so they open in 2026 and run into 2027. The other 48 are dated 2027 only. An 18-month book that starts in 2026 is useful if you want to begin before January."
+     "q": "Which holidays are printed on the calendar?",
+     "a": "That differs from one maker to another. A calendar is listed here when its listing states that holidays are printed, but the statement may not name each one. If you need state, religious, Canadian or UK dates, look for them by name in the listing or on a sample page before you choose."
     },
     {
-     "q": "Which 2027 holiday wall calendars are rated?",
-     "a": "Twenty-six of the 52 carry a Fresh Calendars Score. Among the lowest-priced shown, the Mom's Family Magnetic Calendar and the 2027 Floral Ruled-Block Calendar rate 5.0, the 2026-2027 Hard Cover Calendar rates 4.7, and the Boho 24x36 Academic Wall Calendar rates 4.3. The rest are not yet rated, so compare them on size, binding and dates."
+     "q": "Can a 2027 wall calendar start in 2026?",
+     "a": "Yes. Academic calendars and some multi-month editions open in 2026, so their first pages fall before January 2027. The table has no dates column, so read the product name and the listing for the first and last month."
+    },
+    {
+     "q": "What does Not stated mean in the size or binding column?",
+     "a": "It means the maker listing we read did not give that detail. It does not mean the calendar has no binding or an unusual size. If the detail matters, check the product photos and description on the retailer page."
     }
    ],
    "cards_title": "2027 wall calendars with holidays printed",
    "printable": "Want the holiday dates before the calendar ships? See the full <a href=\"https://freshcalendars.com/holidays/\">holiday dates</a> for the year."
   },
   "page_id": 34,
-  "count": 52,
+  "count": null,
   "live_count": 52,
-  "updated": "2026-11-28"
+  "updated": "2026-11-28",
+  "dynamic": true
  },
  "a5-dotted-journals-numbered-pages": {
   "prose": {
-   "subtitle": "28 A5 dotted journals with numbered pages, compared by page count, paper weight, cover and price",
-   "meta_title": "A5 Dotted Journals With Numbered Pages: 28 Listed",
-   "meta_description": "28 A5 dotted journals with numbered pages, compared by pages and cover. Paper runs 80 to 160 gsm; table checked Nov. 6 to Nov. 20, 2026.",
-   "intro": "Twenty-eight journals in the shop state all three traits: A5 size, a dot grid and numbered pages. Twenty-seven of the twenty-eight give a paper weight, running from 80 to 160 gsm, with the A5 Dotted 160gsm, Moonlit Balcony tagged as the heaviest. Twenty-one state a page count, topping out at 366 pages in the A5 Dotted 366 Pages, Blush. Covers split fourteen hardcover and twelve leather, plus one softcover and one not stated. Fifteen of the twenty-eight carry a Fresh Calendars Score, and six sit below their list price.",
+   "subtitle": "{count} A5 dot grid journals with numbered pages, compared by page count, paper weight, cover and price",
+   "meta_title": "A5 Dotted Journals With Numbered Pages Compared",
+   "meta_description": "A5 dot grid journals with numbered pages, compared by paper from {gsm_min} to {gsm_max} gsm, page count, cover and price. Checked {checked}.",
+   "intro": "These journals share three things stated in their listings: A5 size, dot grid ruling and page numbers. Pages matters if you keep an index and want one book to last; {most_pages} states {pages_max} pages, as high as any here. Paper gives the weight in gsm, the figure to read if you draw or write with wet pens, and it reaches {gsm_max} gsm on this list. Cover tells hardcover from leather or softcover styles, Price orders the table from the lowest up, and Score appears where a product has one.",
    "qa": [
     {
-     "q": "How many pages do A5 dotted journals with numbered pages have?",
-     "a": "Twenty-one of the twenty-eight state a page count, and the range is wide, reaching 366 pages in the A5 Dotted 366 Pages, Blush. Several cluster at 160 pages, including the HUSTLE Co. A5 Dotted Hardcover and RETTACY A5 Dotted 2-Pack. Seven listings, such as the Scribbles That Matter Iconic, do not state a page total."
+     "q": "How big is an A5 dot grid journal in inches?",
+     "a": "A5 measures about 5.8 x 8.3 in, or 148 x 210 mm. Makers sometimes round the figure or trim the book slightly differently, so if it has to slip into a certain sleeve or cover, compare the exact dimensions in the listing. If a product name also mentions another size, such as B5 or A4, check which one you are ordering."
     },
     {
-     "q": "What paper weight do numbered A5 dot grid journals use?",
-     "a": "Twenty-seven of the twenty-eight give a paper weight, from 80 gsm up to 160 gsm; one does not state one. The heaviest at 160 gsm include the A5 Dotted 160gsm, Moonlit Balcony, SeQeS A5 Dotted, Coffee and VIVID SCRIBBLES A5 Dotted 160GSM. Several Leuchtturm1917 entries sit at 80 gsm, the lighter end of the group."
+     "q": "Is 160 gsm paper heavier than 80 gsm?",
+     "a": "Yes. The figure is grams per square meter, so a 160 gsm sheet weighs twice as much as an 80 gsm sheet of the same size. Heavier paper is usually thicker, which can make a book bulkier for the same number of pages. Coating and finish also affect how ink behaves, and gsm does not describe those."
     },
     {
-     "q": "Do numbered A5 dotted journals include a pen loop?",
-     "a": "Some do: entries such as the A5 Dotted 366 Pages, Blush, HUSTLE Co. A5 Dotted Hardcover and VIVID SCRIBBLES A5 Dotted 160GSM list a pen loop, while others like the Leuchtturm1917 A5 Dotted do not. Every one of the twenty-eight states numbered pages, and most also note a ribbon marker, an elastic band or an inner pocket."
+     "q": "Why do numbered pages matter in a bullet journal?",
+     "a": "Page numbers let you write an index at the front and point to any spread by number, without numbering the book by hand. Listings do not always say whether index pages are printed as well, so look for that wording if you want them ready-made."
+    },
+    {
+     "q": "How should I read Not stated under Pages or Paper?",
+     "a": "The listing gave no figure we could use for that column. The journal still has pages and paper, but you cannot compare them from this table, so check the maker description or pick an entry with both numbers filled in."
+    },
+    {
+     "q": "Does a Leather label mean genuine leather?",
+     "a": "Not necessarily. Many covers sold with a leather look are made from synthetic material. Read the listing for words such as genuine, PU, faux or vegan before you decide."
     }
    ],
    "cards_title": "A5 dotted journals with numbered pages",
-   "printable": "Planning a spread first? Print a free <a href=\"https://freshcalendars.com/monthly-calendars/\">monthly calendar</a> and test your pens on it before the journal arrives."
+   "printable": "Sketching a monthly spread? Print a free <a href=\"https://freshcalendars.com/monthly-calendars/\">monthly calendar</a> to use as a layout reference."
   },
   "page_id": 35,
-  "count": 28,
+  "count": null,
   "live_count": 28,
-  "updated": "2026-11-28"
+  "updated": "2026-11-28",
+  "dynamic": true
  },
  "a5-lined-hardcover-journals": {
   "prose": {
-   "subtitle": "14 A5 lined journals with hard covers, compared by page count, paper weight and price.",
-   "meta_title": "A5 Lined Hardcover Journals: 14 Compared by Pages",
-   "meta_description": "Compare 14 A5 lined hardcover journals by page count, paper weight and price. Page counts run from 120 to 316. Checked Nov. 13 to Nov. 20, 2026.",
-   "intro": "Fourteen journals in the shop state all three traits: A5 size, lined pages and a hard cover. Every listing gives a page count, running from 120 up to 316 on the TIEFOSSI A5 316-Page Journal. Ten state a paper weight, from 80 gsm on the Leuchtturm1917 A5 Ruled to 120 gsm on the Leuchtturm 120G A5 Ruled. By pages against price, the lowest cost per 100 pages belongs to the And Per Se Lined Notebook. Six titles sit below their list price, and prices reach a wide spread at the top of the table.",
+   "subtitle": "{count} hard-cover A5 journals with ruled pages, set side by side by length, paper and price.",
+   "meta_title": "A5 Lined Hardcover Journals: Compared by Pages",
+   "meta_description": "A5 lined hardcover journals side by side: page counts up to {pages_max}, stated paper weight and price from {price_low}. Checked {checked}.",
+   "intro": "Each book here is listed as A5, lined and hard-backed, so the choice comes down to what is inside and what it costs. Go to Pages if you want to change notebooks less often: the longest stated is {most_pages}, at {pages_max} pages. Go to Paper if you write with a fountain pen or marker and want a heavier sheet. Price sorts the table from {price_low} upward, and Score shows a Fresh Calendars Score where one has been given.",
    "qa": [
     {
-     "q": "How many pages does an A5 lined hardcover journal have?",
-     "a": "Page counts vary a lot across the fourteen. The slimmest state 120 pages, such as the A5 Cat in Grass Spiral Notebook and the Lckgdozns Cherries Spiral Notebook, while the TIEFOSSI A5 316-Page Journal holds 316. Mid-range options include the &And Per Se A5 Lined, Apricot at 160 and the MGGAO Floral A5 Journal at 192."
+     "q": "What are the measurements of an A5 hardcover journal?",
+     "a": "The A5 paper size is 148 x 210 mm, roughly 5.8 x 8.3 in. A hard cover can extend a little past the paper, so the outside of the book may be larger. Check the stated product dimensions if it must fit a particular bag pocket."
     },
     {
-     "q": "What paper weight do A5 lined hardcover journals use?",
-     "a": "Ten of the fourteen list a weight. Most state 100 gsm, including the And Per Se Lined Notebook and the TIEFOSSI A5 316-Page Journal. The Leuchtturm1917 A5 Ruled states 80 gsm, and the Leuchtturm 120G A5 Ruled states 120 gsm, the heaviest here. The other four listings do not state a weight."
+     "q": "What has to be in the listing for a journal to appear here?",
+     "a": "Three details: A5 size, lined ruling and a hard cover. Features such as page numbers, a ribbon marker, an elastic strap or a pocket are not required, so confirm any of those on the retailer page."
     },
     {
-     "q": "Which A5 lined hardcover journals have numbered pages?",
-     "a": "Five of the fourteen list numbered pages: the TIEFOSSI A5 316-Page Journal and four Leuchtturm books. Several others add a ribbon marker or lay-flat binding instead; the &And Per Se A5 Lined, Apricot, for example, lists an inside pocket, a ribbon marker and lay-flat pages. The rest do not mention numbering."
+     "q": "Are 100 pages the same as 100 sheets?",
+     "a": "No. A sheet has two sides, so 100 sheets make 200 pages. When you compare two books, make sure both figures count the same thing, because a book counted in sheets has twice as many pages as the number shows."
+    },
+    {
+     "q": "What if a journal's paper weight says Not stated?",
+     "a": "The maker did not publish a gsm figure in the listing we checked. Treat the weight as unknown instead of assuming it is thin or thick. If ink show-through is a concern, choose a book that gives the number."
     }
    ],
    "cards_title": "A5 lined hardcover journals",
-   "printable": "Breaking in a new journal? Print a free <a href=\"https://freshcalendars.com/monthly-calendars/\">monthly calendar</a> and test your pens on it before the first page."
+   "printable": "Want dates beside your notes? Print a free <a href=\"https://freshcalendars.com/monthly-calendars/\">monthly calendar</a> and tuck it inside the cover, folded to fit."
   },
   "page_id": 36,
-  "count": 14,
+  "count": null,
   "live_count": 13,
-  "updated": "2026-11-28"
+  "updated": "2026-11-28",
+  "dynamic": true
  },
  "a6-pocket-notebooks": {
   "prose": {
-   "subtitle": "49 notebooks in A6 or pocket size, compared by ruling, pages, paper weight and price.",
-   "meta_title": "A6 and Pocket Size Notebooks: 49 Compared",
-   "meta_description": "Compare 49 A6 and pocket notebooks by ruling, pages and paper. Stated paper runs 70 to 190 gsm; page counts reach 720. Checked Nov. 16 to Nov. 20, 2026.",
-   "intro": "Forty-nine notebooks in the shop state an A6 or pocket size, 3.5 by 5.5 in; 26 are A6 and 23 are pocket size. Twenty-eight of the 49 list a paper weight, from 70 to 190 gsm, so paper is one of the better-stated specs in this group. The lowest-priced is the Mini A6 2-Pack, Perforated and the highest is the Monogram A6 Leather Journal. Sixteen of the 49 sit below their list price. Sort the table by ruling, pages, paper and price.",
+   "subtitle": "{count} small notebooks listed as A6 or pocket size, with ruling, pages, paper weight and price.",
+   "meta_title": "A6 and Pocket Size Notebooks Compared",
+   "meta_description": "A6 and 3.5 x 5.5 in pocket notebooks compared by ruling, pages, paper and price, from {price_low} to {price_high}. Checked {checked}.",
+   "intro": "What these listings have in common is small size: each states either A6 or a 3.5 x 5.5 in pocket format. Start with Size, because the two are not identical. Ruling is the column for anyone who knows they want lines, dots or blank paper. Pages helps if you fill books quickly; {most_pages} states {pages_max} pages, as high as any here. Paper shows weight in gsm for pen users. A name with cover or case in it may mean a holder, so check that paper is included. Prices start at {price_low} and top out at {price_high}.",
    "qa": [
     {
-     "q": "Do A6 and pocket notebooks come in multi-packs?",
-     "a": "Many do. Packs include the Field Notes Kraft 3-Pack, the Mead Spiral Memo 8-Pack, the TWONE 6-Pack Mini Notebooks and the A6 3-Pack Notebooks with Pens, which bundle several small books in one listing. Single leather journals, like the Monogram A6 Leather Journal, sit at the other end of the group."
+     "q": "Is A6 the same as pocket size?",
+     "a": "Not quite. A6 is about 4.1 x 5.8 in (105 x 148 mm), while the pocket format used here is 3.5 x 5.5 in. A6 is a bit wider and taller, which matters if the notebook has to fit a tight jeans pocket or a cover made for the other size."
     },
     {
-     "q": "What ruling do A6 and pocket notebooks use?",
-     "a": "Lined leads, on 22 of the 49. Dotted appears on seven, such as the MicroSpark A6 Pocket, 2-Pack, graph on one, and blank on five, including the DreamDove A6 Blank Notebook. Fourteen listings do not state a ruling. So lined and blank cover most, with dotted and graph for layout and grid work."
+     "q": "Can I put any A6 notebook in an A6 leather cover?",
+     "a": "Check before buying. Refillable covers differ in how they hold inserts, with elastic bands or sleeves, and in how thick a book they accept. A listing may be for the cover alone or include inserts, so read what comes in the package."
     },
     {
-     "q": "How many pages do pocket notebooks hold?",
-     "a": "Thirty-seven of the 49 state a page count. The DreamDove A6 Blank Notebook lists the most at 720 pages and the lowest cost per 100 pages. At the other end, pocket packs like the Field Notes Kraft 3-Pack list 48 pages. The remaining twelve give no page count."
+     "q": "Does the price cover one notebook or a pack?",
+     "a": "The Price column shows the price of the listing, which may be a single book or a multi-pack. Look for words such as pack or set in the name and listing, then divide by the number of books to compare fairly. For a pack, also check whether the page count is per book or for the whole set."
+    },
+    {
+     "q": "What does Not stated mean for ruling or page count?",
+     "a": "It means the maker listing does not give that detail. You may find the answer in the product photos, but if you need a certain ruling, an entry that names it is the safer pick."
     }
    ],
    "cards_title": "A6 and pocket size notebooks",
    "printable": "Jotting plans before the notebook arrives? Print a free <a href=\"https://freshcalendars.com/printable-weekly-calendar.html\">weekly calendar</a> to map your week in the meantime."
   },
   "page_id": 37,
-  "count": 49,
+  "count": null,
   "live_count": 47,
-  "updated": "2026-11-28"
+  "updated": "2026-11-28",
+  "dynamic": true
  },
  "academic-planners-2026-2027-8-5-x-11": {
   "prose": {
-   "subtitle": "17 academic planners for the 2026-2027 school year at 8.5 x 11 inches, compared by dates, tabs, pages and price",
-   "meta_title": "2026-2027 Academic Planners, 8.5 x 11: 17 Compared",
-   "meta_description": "Compare 17 academic planners for 2026-2027 at 8.5 x 11 inches, by dates, tabs and pages. Thirteen are dated, four undated. Checked Nov. 16 to Nov. 20, 2026.",
-   "intro": "Seventeen planners in the shop are listed for the 2026-2027 school year at 8.5 x 11 inches. Thirteen are dated to the 2026-2027 academic year and four are undated. Two state a hardcover, the Pink Hardcover Daily Planner 8.5x11 and the Undated Daily Planner 26-27; the other 15 do not list a cover material. Four give a paper weight, each at 100 gsm. Two state a page count, up to 288 pages in the Undated Homeschool Planner, One Kid. Four carry a Fresh Calendars Score, and five sit below their list price.",
+   "subtitle": "Letter size planners for school use, {count} listed, compared by layout, paper, cover and price",
+   "meta_title": "2026-2027 Academic Planners, 8.5 x 11: Compared",
+   "meta_description": "Compare 2026-2027 academic planners at 8.5 x 11 inches by layout, paper weight, cover and price, from {price_low} to {price_high}. Checked {checked}.",
+   "intro": "These planners are grouped as 8.5 x 11 inch books for the 2026-2027 school year, but a name can carry other dates, so confirm the first and last month. In the table, go to Layout first if you need daily or hourly space, to Paper if you write in ink, and to Cover if the book rides in a backpack. Price settles close calls: the range starts with {lowest} at {price_low} and ends with {highest} at {price_high}. The middle price is {median_price}.",
    "qa": [
     {
-     "q": "Are 2026-2027 academic planners dated or undated?",
-     "a": "Of the 17, 13 are listed for the 2026-2027 school year and four are undated. All 17 share the 8.5 x 11 inch Letter size, so for this group the main split is between dated and undated books, and between teacher, homeschool and student planners. The undated ones can start in any month."
+     "q": "How big is an 8.5 x 11 planner?",
+     "a": "It is US Letter size, 8.5 inches wide and 11 inches tall, or about 216 x 279 mm, the same as standard printer paper. Covers and wire binding can make the outside of a planner larger than its page, so check the listed product dimensions before you choose a bag or sleeve."
     },
     {
-     "q": "Do 8.5 x 11 academic planners come with tabs?",
-     "a": "Six do: the 2026-27 Floral Planner, Blue Sky Roosevelt Pink Planner, Blue Sky Enterprise 2026-2027, Blue Sky Dots Planner and Blue Sky Analeis 8.5 x 11 among them list monthly tabs, while books like the School Mate Middle School Planner do not. Eight of the 17 note marked holidays, and eight also list an inner pocket."
+     "q": "Does every school-year planner here start in July?",
+     "a": "Not necessarily. A planner can follow the school year or a calendar year, cover a later school year, or be left undated for you to fill in. Open the product page and read the first and last month before you order."
     },
     {
-     "q": "What is the longest 2026-2027 academic planner by page count?",
-     "a": "Only two of the 17 state a page count. The higher of the two is the Undated Homeschool Planner, One Kid at 288 pages. Just four listings give a paper weight, all at 100 gsm, with the 54-Week Weekly Planner Notepad tagged as the heaviest at that weight. The rest do not state paper or pages."
+     "q": "Which layout should a student or teacher look for?",
+     "a": "Monthly pages show due dates and events at a glance. Weekly pages give each day a block for assignments or lesson notes. Daily or hourly pages suit timed schedules, such as class periods and appointments. The Layout column lists what each maker states, and one book can combine several."
+    },
+    {
+     "q": "What does Not stated mean in the paper or cover column?",
+     "a": "\"Not stated\" means the listing title and bullets gave no value. It does not tell you the paper is thin or the cover is soft. If that detail matters to you, look through the retailer photos and full description, or choose a row where the maker prints it."
     }
    ],
    "cards_title": "2026-2027 academic planners, 8.5 x 11 inches",
    "printable": "Setting up the school year? Print a free <a href=\"https://freshcalendars.com/printable-school-calendar.html\">school year calendar</a> before the planner arrives."
   },
   "page_id": 38,
-  "count": 17,
+  "count": null,
   "live_count": 16,
-  "updated": "2026-11-28"
+  "updated": "2026-11-28",
+  "dynamic": true
  },
  "academic-planners-2026-2027-a5": {
   "prose": {
-   "subtitle": "10 A5 academic planners for the 2026-2027 school year, compared by layout, cover and price.",
-   "meta_title": "2026-2027 Academic Planners in A5: 10 Compared",
-   "meta_description": "Compare 10 A5 academic planners for the 2026-2027 school year by layout, cover and price. Checked Nov. 14 to Nov. 20, 2026.",
-   "intro": "Ten planners in the shop are built for the 2026-2027 school year and listed in A5. Seven carry 2026-2027 academic dates; the other three are undated A5 planners filed here, such as the CHOOXIAO A5 Undated Planner. Leather leads the covers at six of the ten, with two hardcover and two not stated. Five state a paper weight, each at 100 gsm. Five planners carry a Fresh Calendars Score, among them the Rose Gold Planner Jul 2026-Jun 2027 and the 2026-27 A5 PVC Planner, both at 4.7. Two titles sit below their list price, and the lowest-priced is the Pink Flowers Academic Planner.",
+   "subtitle": "A5 books for the 2026-2027 school year ({count} listed), set side by side by layout, paper and cover",
+   "meta_title": "2026-2027 Academic Planners in A5: Compared",
+   "meta_description": "A5 academic planners for 2026-2027 in one table: layout, paper weight, cover and price from {price_low} to {price_high}. Checked {checked}.",
+   "intro": "These A5 listings are grouped for the 2026-2027 school year, though a name can show other dates, so confirm the months covered. Layout is the column to read for how much room each week or day gets. Paper matters for pen users, and Cover for a book that travels. For the lowest outlay, see {lowest} at {price_low}; the top of the range is {highest} at {price_high}. Rows carrying a Fresh Calendars Score: {scored}.",
    "qa": [
     {
-     "q": "What date range do 2026-2027 academic planners cover?",
-     "a": "Most run from July 2026 through June 2027, the standard school year, like the Rose Gold Planner Jul 2026-Jun 2027 and the Brown 2026-2027 Daily Planner. Seven of the ten carry those fixed 2026-2027 dates. The other three are undated, including the CHOOXIAO A5 Undated Planner, so you fill the dates in yourself."
+     "q": "What size is A5 in inches?",
+     "a": "A5 measures 5.8 x 8.3 inches (148 x 210 mm), half of an A4 sheet. It is narrower and shorter than US Letter. Some makers round or stretch the figure, and the cover is often a little bigger than the paper inside."
     },
     {
-     "q": "Do 2026-2027 A5 academic planners come with tabs?",
-     "a": "Five of the ten list monthly tabs: the Pink Flowers Academic Planner, the A5 2027 Tabbed Planner, Purple, the 2026-27 A5 PVC Planner, the 2027 Academic Planner, A5 and the Brown 2026-2027 Daily Planner. The A5 2027 Tabbed Planner, Purple also adds a pen loop, pocket, ribbon and elastic band."
+     "q": "Are A5 planner inserts the same as an A5 planner?",
+     "a": "No. Inserts, also called refills, are loose pages that go into a binder or cover you supply, while a bound planner is ready to use on its own. Before ordering inserts, match the number and spacing of the punched holes to your binder."
     },
     {
-     "q": "What layouts do A5 academic planners use?",
-     "a": "The common format pairs a weekly spread with a monthly overview, as on the A5 2027 Tabbed Planner, Purple and the 2027 Academic Planner, A5. Some add a daily page, such as the Pink Flowers Academic Planner and the Smart Academic Planner A5 Pink. Two are daily and hourly, the Brown 2026-2027 Daily Planner and the Panda Planner Classic A5."
+     "q": "How do I compare paper weight between A5 planners?",
+     "a": "Paper weight is given in grams per square meter, written gsm. A higher number means a heavier sheet, which usually shows less ink from the other side; ink type matters too. \"Not stated\" in the Paper column means the listing gave no figure, so the sheet could be light or heavy."
+    },
+    {
+     "q": "Can I use an academic planner after the school year has started?",
+     "a": "Yes, though dated pages for months already past will stay empty. An undated book avoids that, since you write the months in yourself. The dates covered appear on the product page, so compare them with the months you still need."
     }
    ],
    "cards_title": "2026-2027 academic planners in A5",
    "printable": "Lining up the school year first? Print a free <a href=\"https://freshcalendars.com/printable-school-calendar.html\">school year calendar</a> before you date the planner."
   },
   "page_id": 39,
-  "count": 10,
+  "count": null,
   "live_count": 9,
-  "updated": "2026-11-28"
+  "updated": "2026-11-28",
+  "dynamic": true
  },
  "advent-books-for-couples-and-families": {
   "prose": {
-   "subtitle": "12 advent activity books for couples and families, compared by audience and price.",
-   "meta_title": "Advent Activity Books for Couples and Families: 12 Compared",
-   "meta_description": "12 advent activity books for two players, couples or families, from date-night prompts to family game books. Table checked Nov. 17 to Nov. 19, 2026.",
-   "intro": "Twelve advent activity books on this page are written for two players, couples or a family. None of the listings states a page size, so the table compares them by audience and price. The lowest-priced is the Couples Advent Prompt Book and the highest is the America 250th Advent Book. They span date-night prompt books such as the Couples Advent Book 2026, pen-and-paper game books like the Advent Game Book for Two, and whole-family titles including the Family Advent Game Book and Kids vs Grown-Ups Advent Book. Two books are priced below their list price, and none carries a Fresh Calendars Score yet.",
+   "subtitle": "Countdown activity books for two players, couples or families, {count} in the table",
+   "meta_title": "Advent Activity Books for Couples and Families: Compared",
+   "meta_description": "Advent activity books for two players, couples or families, listed lowest price first, from {price_low} to {price_high}. Checked {checked}.",
+   "intro": "This list gathers advent countdowns built around activities for two players, couples or a family. The table shows size, price and any Fresh Calendars Score; Not stated under Size means the listing gives no measurements. Decide first who will play, using the title and product page, then compare prices, which run from {price_low} for {lowest} to {price_high} for {highest}. A very low price may belong to a digital edition, so check the format.",
    "qa": [
     {
-     "q": "Which advent activity books are made for couples?",
-     "a": "Several titles are written for two players or couples, including the Couples Advent Prompt Book, Couples Advent Game Book, Couples Advent Book 2026 and the Advent Game Book for Two. The Beat Me Before Christmas Book also sets up pen-and-paper duels for two. These sit alongside the family titles on the page, and the table lists all twelve by price, since none states a size or a Fresh Calendars Score."
+     "q": "What is an advent activity book?",
+     "a": "It is a countdown to Christmas in book form, with a game, prompt, puzzle or challenge for each day in place of a door with a treat behind it. The number of days and the kind of activity differ from title to title, and some listings may be card sets instead of bound books."
     },
     {
-     "q": "Which advent activity books work for the whole family?",
-     "a": "Family titles on this page include the Family Advent Game Book, the Kids vs Grown-Ups Advent Book and Kids vs Grown-Ups Challenges, the Grandma and Me Advent Book, and the America 250th Advent Book, a family countdown. Two mystery titles, the Escape Room Advent Book, Adults and Camper Van Escape Advent Book, suit families and teens. None of the books states a page size in the listing."
+     "q": "How do I tell a couples book from a family one?",
+     "a": "Read the title and the description. Wording such as \"for two\" or \"for couples\" points to face-to-face play or shared prompts. A family title usually expects a group and may mix ages. Check the stated age range if children will join."
     },
     {
-     "q": "How much do advent activity books for couples and families cost?",
-     "a": "Prices run from the Couples Advent Prompt Book at the low end to the America 250th Advent Book at the high end, with the median book near the middle of the list. Two of the twelve books are priced below their list price. None of the listings states a page size, and none carries a Fresh Calendars Score yet, so the table ranks the books by price alone."
+     "q": "When do you start an advent activity book?",
+     "a": "Countdown books commonly begin on Dec. 1 and finish on Dec. 24. The church season of Advent starts on the fourth Sunday before Christmas, which falls between Nov. 27 and Dec. 3, so read the first page to see which count a title follows."
+    },
+    {
+     "q": "Can two people or a group share one copy?",
+     "a": "That depends on how the pages are built. Read-aloud prompts and group challenges can work from a single book. Write-in duels, scorecards and hidden-answer games may be designed to be used once. The retailer preview pages, where offered, show which kind you are looking at."
     }
    ],
    "cards_title": "Advent activity books for couples and families",
    "printable": "Plan your December evenings with a free <a href=\"https://freshcalendars.com/december-calendars.html\">December calendar</a>."
   },
   "page_id": 58,
-  "count": 12,
+  "count": null,
   "live_count": 14,
-  "updated": "2026-11-28"
+  "updated": "2026-11-28",
+  "dynamic": true
  },
  "b5-notebooks": {
   "prose": {
-   "subtitle": "20 notebooks and journals in B5 size, compared by ruling, pages, paper weight and price.",
-   "meta_title": "B5 Notebooks and Journals Compared: 20 Books",
-   "meta_description": "Compare 20 B5 notebooks and journals by ruling, pages and paper. Paper runs 80 to 150 gsm; page counts reach 360. Checked Nov. 16 to Nov. 20, 2026.",
-   "intro": "Twenty notebooks and journals in the shop state a B5 size. Paper is well documented here: 16 of the 20 list a weight, from 80 up to 150 gsm. Six of the twenty carry a Fresh Calendars Score, and three sit below their list price. The lowest-priced is the Forvencer B5 Lined Spiral and the highest is the Scribbles That Matter Pro B5. The table lines them up by ruling, page count, paper weight and price.",
+   "subtitle": "Notebooks and journals that state B5, {count} of them, lined up by ruling, pages and paper",
+   "meta_title": "B5 Notebooks and Journals Compared",
+   "meta_description": "B5 notebooks and journals compared by ruling, page count, paper weight, cover and price, from {price_low} to {price_high}. Checked {checked}.",
+   "intro": "A stated B5 size is what these notebooks and journals have in common. Pick by the column that fits your use: Ruling for writing versus drawing, Pages for how long a book lasts, Paper for wet ink, and Cover for wear. The heaviest stated sheet belongs to {heaviest}, at {gsm_max} gsm. The highest stated page count, {pages_max}, belongs to {most_pages}. Prices span {price_low} to {price_high}.",
    "qa": [
     {
-     "q": "Are B5 notebooks dotted or lined?",
-     "a": "Dotted is the most common, on ten of the 20, which suits layout and grid work. Lined appears on seven, graph on two, such as the B5 Graph Notebook, 312 Pages, and one listing does not state a ruling. So a dotted grid is the default here, with lined the main alternative and a pair of graph options."
+     "q": "How big is a B5 notebook?",
+     "a": "ISO B5 is 6.9 x 9.8 inches (176 x 250 mm). Japanese JIS B5 is slightly larger at 7.2 x 10.1 inches (182 x 257 mm), and both are sold as B5. Either falls between A5 and US Letter. If you already own a B5 cover, measure it against the dimensions in the product details."
     },
     {
-     "q": "What page counts do B5 notebooks run?",
-     "a": "Fourteen of the 20 state a page count. The B5 Dotted Journal, 360 Pages lists the most at 360, while the Forvencer B5 Lined Spiral has the lowest cost per 100 pages in the group. Smaller books like the AHGXG B5 Dotted Journal list 96 pages. The other six give no page total."
+     "q": "Should I choose dotted, lined or graph pages?",
+     "a": "Lines keep long stretches of handwriting level. A dot grid guides boxes, lists and sketches while staying faint behind them. Graph squares help with charts, math and scale drawings. The Ruling column shows what the maker states for each book."
     },
     {
-     "q": "Are B5 journals leather or hardcover?",
-     "a": "Covers split several ways. Nine of the 20 list leather, six list a hard cover, one a soft cover, and four do not state a material. The EMSHOI B5 Dotted Softcover and B5 Dotted Journal, 360 Pages list leather, while the Forvencer B5 Lined Spiral and POPRUN B5 Dotted Spiral list hardcover. The Kokuyo Campus Smart Ring B5 names neither."
+     "q": "Do page counts compare directly between brands?",
+     "a": "Not always. One maker may count pages, meaning each side, while another counts sheets, which have two sides. When a figure looks unusually low or high, read the full description to see which was meant. That difference can change which book holds more."
+    },
+    {
+     "q": "What does Not stated tell me about a B5 journal?",
+     "a": "Only that the title and feature bullets leave that item out. The book may still have the ruling, paper or cover you want. Retailer photos of the label or back cover may show it; if nothing does, pick a row that spells it out."
     }
    ],
    "cards_title": "B5 notebooks and journals",
    "printable": "Sketching a spread before the journal arrives? Print a free <a href=\"https://freshcalendars.com/printable-weekly-calendar.html\">weekly calendar</a> to try your dot-grid layout on paper."
   },
   "page_id": 40,
-  "count": 20,
+  "count": null,
   "live_count": 19,
-  "updated": "2026-11-28"
+  "updated": "2026-11-28",
+  "dynamic": true
  },
  "black-friday-journal-deals": {
   "prose": {
@@ -617,507 +705,589 @@
  },
  "budget-planners-with-pockets": {
   "prose": {
-   "subtitle": "23 budget planners that list a pocket, compared by size, paper weight, page count and price",
-   "meta_title": "Budget Planners With Pockets: 23 Compared",
-   "meta_description": "23 budget planners that list a pocket, compared by size, pages and features. Paper runs 100 to 120 gsm; table checked Nov. 17 to Nov. 20, 2026.",
-   "intro": "Twenty-three budget planners in the shop list a pocket in their description. Nineteen are undated and four do not state a date, so none is tied to a calendar year. Seventeen give a paper weight, running from 100 to 120 gsm, with the Clever Fox Budget, Light Pink tagged as the heaviest. Nine are A5, one is A6 and one is B5, while twelve listings do not state a size. Three state a page count, up to 150 pages in the Taja Undated Budget Book Blue. Nine carry a Fresh Calendars Score, and twelve sit below their list price.",
+   "subtitle": "{count} budget planners that list a pocket, compared by size, page count, paper weight and price",
+   "meta_title": "Budget Planners With Pockets: Compared by Size",
+   "meta_description": "Budget planners that list a pocket, side by side: size, pages, paper weight and price from {price_low} to {price_high}. Checked {checked}.",
+   "intro": "Each of these {count} budget planners has a pocket stated in its listing. Prices run from {price_low} to {price_high}, with a median of {median_price}; the table shows up to 30, lowest price first. For a bag, start with the Size column. For heavier paper, read Paper, where stated weights go from {gsm_min} to {gsm_max} gsm. For room to write, check Pages, although a listing may leave it out. The lowest price belongs to {lowest}, and {heaviest} is listed at {gsm_max} gsm.",
    "qa": [
     {
-     "q": "How many budget planners with pockets are undated?",
-     "a": "Nineteen of the twenty-three are undated and the other four do not state a date, so every one is reusable from any month rather than fixed to a year. Several pair the pocket with envelope or divider sections, as their names show, such as the ENOMY A6 Envelope Binder, A5 Budget Planner, 8 Envelopes and SOLIGT Budget Planner, 12 Pockets."
+     "q": "How big is an A5 budget planner in inches?",
+     "a": "A5 measures about 5.8 x 8.3 inches, roughly half of a US Letter sheet. A6 is about 4.1 x 5.8 inches and B5 about 6.9 x 9.8 inches. Some listings give inches instead of a letter size, so compare the two figures in the Size column with these."
     },
     {
-     "q": "What size are budget planners with pockets?",
-     "a": "Nine of the twenty-three are A5, one is A6 and one is B5; the other twelve listings do not state a standard size. Among the stated sizes, several sit close to A5 at around 5.8 by 8.3 inches, such as the Account Tracker Ledger, Black and Clever Fox Budget Book Mint. The Budget Book Bill Organizer, Black is listed at 6.1 by 8.25 inches."
+     "q": "Can a budget planner pocket hold cash envelopes?",
+     "a": "It depends on the planner. A stated pocket is what puts a planner on this page, but that wording does not always say how many pockets there are, how big they are or whether envelopes are included. If you plan to keep cash, receipts or bills inside, check the product page and its photos."
     },
     {
-     "q": "What paper weight do budget planners with pockets state?",
-     "a": "Seventeen of the twenty-three give a paper weight, between 100 and 120 gsm; six do not state one. The 120 gsm entries include the Clever Fox Budget Book Mint, Clever Fox Biweekly Budget, Cypress and Clever Fox Budget Planner, A5. Three listings state a page count, the highest being the Taja Undated Budget Book Blue at 150 pages."
+     "q": "What does \"Not stated\" mean in the planner table?",
+     "a": "It means the listing we checked gave no figure for that column. The planner may still have thick paper or many pages, but you cannot confirm it from the listing. If the figure decides your choice, pick a row that prints it."
+    },
+    {
+     "q": "Which column should I read first?",
+     "a": "Read Size if the planner travels with you, Paper if you write with wet ink, and Price if you have a set limit. The paper column is in grams per square meter (gsm), and a higher number means a heavier sheet. A blank Score cell means no Fresh Calendars Score has been given."
     }
    ],
    "cards_title": "Budget planners with pockets",
    "printable": "Mapping your bills by month? Print a free <a href=\"https://freshcalendars.com/monthly-calendars/\">monthly calendar</a> to lay out due dates before the planner arrives."
   },
   "page_id": 41,
-  "count": 23,
+  "count": null,
   "live_count": 23,
-  "updated": "2026-11-28"
+  "updated": "2026-11-28",
+  "dynamic": true
  },
  "christmas-cards-24-pack": {
   "prose": {
-   "subtitle": "12 boxed sets of 24 Christmas cards, compared by card size and price.",
-   "meta_title": "Christmas Cards in 24 Packs: 12 Boxed Sets Compared",
-   "meta_description": "12 boxed sets of 24 Christmas cards compared by card size and price. Sizes run from 4 x 6 to 5 x 7 in; table checked Nov. 18 to Nov. 19, 2026.",
-   "intro": "Twelve boxed card sets on this page hold 24 Christmas cards each. Nine of them state a card size, from 4 x 6 in on the BGTCARDS Christmas Cards, 24 Pack up to 5 x 7 in on the Image Arts Religious Cards, 24 Pack and GEEORY Christmas Cards, 24 Pack. Three listings, the Red and White Cards, 24 Pack, JBH Nativity Christmas Cards, 24 and Hallmark Kinkade Cards, 24 Pack, do not state a size. One set, the Blank Christmas Cards 2026, 24, lists blank insides, and two sets are priced below their list price. None carries a Fresh Calendars Score yet.",
+   "subtitle": "{count} boxed sets of 24 Christmas cards, compared by card size and price",
+   "meta_title": "Christmas Cards in 24 Packs: Boxed Sets Compared",
+   "meta_description": "Boxed sets of 24 Christmas cards, compared by card size and price, from {price_low} to {price_high} a set. Checked {checked}.",
+   "intro": "Every boxed set on this page holds 24 Christmas cards, so the card total is equal and the differences lie in size, design and price. The full list counts {count}, with prices from {price_low} to {price_high} and a median of {median_price}; up to 30 appear in the table, cheapest first. If you write long notes, go by the Size column. If cost leads, go by Price. The range starts with {lowest} and ends with {highest}.",
    "qa": [
     {
-     "q": "How many cards are in these 24-pack Christmas card boxes?",
-     "a": "Every set on this page holds 24 Christmas cards, which is the rule for the page. The listings differ in card size and price rather than count. Sizes run from 4 x 6 in to 5 x 7 in across the nine sets that state one, and prices range from the BGTCARDS Christmas Cards, 24 Pack up to the GEEORY Christmas Cards, 24 Pack."
+     "q": "What size is a standard Christmas card?",
+     "a": "There is no single standard. Sizes such as 4 x 6 and 5 x 7 inches are common, and the larger one has 35 square inches of front against 24, which leaves more room for a handwritten message. Match any envelope liners or photo inserts to the card size you choose."
     },
     {
-     "q": "What size are the cards in these 24-pack Christmas card sets?",
-     "a": "Nine of the twelve sets state a card size. Most measure 4 x 6 in, including the BGTCARDS Christmas Cards, 24 Pack and both vintage sets. The Christmas Cards 2026, 24 Pack is 4.69 x 6.81 in, the Hallmark Shoebox Funny Cards, 24 is 4.8 x 7 in, and the Image Arts Religious Cards, 24 Pack and GEEORY Christmas Cards, 24 Pack reach 5 x 7 in."
+     "q": "Are boxed Christmas cards blank inside?",
+     "a": "Some are and others carry a printed greeting. Look for the words blank inside, or for the greeting text, in the product title and description. The table has no column for the inside, so confirm it on the product page if you want to write the whole message yourself."
     },
     {
-     "q": "Do any of these 24-pack Christmas cards have blank insides?",
-     "a": "One listing states blank insides: the Blank Christmas Cards 2026, 24. The other eleven sets do not state an inside-printing style in their facts, so the table marks their ruling as not stated. Several, such as the Vintage Christmas Cards 2026 and Vintage Christmas Cards, 24 Pack, note printed messages in their titles, but only the one set states blank insides in the data we tabulate."
+     "q": "What if a card set shows no size in the table?",
+     "a": "A \"Not stated\" entry means the listing we checked did not give card dimensions. It does not tell you the cards are small or large. When you need a certain size, for a photo insert or a particular envelope, choose a set that prints its measurements."
+    },
+    {
+     "q": "How do I compare the price per card?",
+     "a": "Since every box here holds 24 cards, divide the box price by 24. A lower box price therefore always means a lower price per card, though card size, paper and finish can differ between sets. Shipping charges are not part of the table."
     }
    ],
    "cards_title": "Christmas cards in 24 packs",
-   "printable": "Plan your mailing week on a set of free <a href=\"https://freshcalendars.com/monthly-calendars/\">monthly calendars</a>."
+   "printable": "Noting a mailing week for next season? Use our free <a href=\"https://freshcalendars.com/monthly-calendars/\">monthly calendars</a>."
   },
   "page_id": 55,
-  "count": 12,
+  "count": null,
   "live_count": 11,
-  "updated": "2026-11-28"
+  "updated": "2026-11-28",
+  "dynamic": true
  },
  "christmas-envelope-seals-gold-foil": {
   "prose": {
-   "subtitle": "16 gold foil Christmas envelope seal packs, compared by piece count and price.",
-   "meta_title": "Gold Foil Christmas Envelope Seals: 16 Packs Compared",
-   "meta_description": "16 gold foil Christmas envelope seal packs compared by piece count. Counts run from 48 to 1,000 seals; table checked Nov. 18 to Nov. 19, 2026.",
-   "intro": "Sixteen seal and sticker packs on this page state gold foil in the listing, which is the page's rule. Every pack gives a piece count, from 48 seals in the Gold Pine Tree Seals, 48 and Red Snowflake Foil Seals, 48 up to 1,000 in the Gold Snowflake Stickers, 1000 and Merry Christmas Foil Stickers. Six of the sixteen state a seal size, which run from 1 inch to 2 inches, including the Happy Holidays Seals, 90 at 1.4 x 1.4 in. One listing sits below its list price, and none carries a Fresh Calendars Score yet.",
+   "subtitle": "{count} packs of gold foil Christmas seals and stickers, compared by piece count, seal size and price",
+   "meta_title": "Gold Foil Christmas Envelope Seals: Packs Compared",
+   "meta_description": "Gold foil Christmas envelope seals compared by piece count, seal size and price, with packs from {price_low} to {price_high}. Checked {checked}.",
+   "intro": "The seal and sticker packs listed here, {count} in all, have gold foil wording in their listings. The table shows up to 30, lowest price first, with piece count, size and price; prices on the full list run from {price_low} to {price_high}. A long mailing list makes Count the deciding column. For small envelopes, read Size, though a listing may not state it. The lowest price belongs to {lowest}, and the median pack costs {median_price}.",
    "qa": [
     {
-     "q": "How many seals come in these gold foil Christmas envelope seal packs?",
-     "a": "Every pack states a piece count. The smallest are the Gold Pine Tree Seals, 48 and Red Snowflake Foil Seals, 48 at 48 seals each. Counts rise through packs such as the Happy Holidays Seals, 90 and Gold Merry Christmas Seals, 100 to the largest, the Gold Snowflake Stickers, 1000 and Merry Christmas Foil Stickers at 1,000 seals each. The sixteen packs span 48 to 1,000 seals."
+     "q": "How many envelope seals do I need for my card list?",
+     "a": "Plan on one seal for each envelope, then add spares for misplaced or torn stickers. Allow a second one per card if you also decorate the front or a gift tag. Compare that total with the Count column. Leftover seals can be kept for a later year if stored dry and away from heat."
     },
     {
-     "q": "What size are these gold foil Christmas envelope seals?",
-     "a": "Six of the sixteen packs state a seal size, from 1 inch up to 2 inches. The Happy Holidays Seals, 90 is listed at 1.4 x 1.4 in, the Gold Foil Christmas Seals, 480 at 1.38 in and the Alynta Happy Holidays Seals at 2 in. The other ten packs, including the Gold Foil Christmas Seals, 300 and Clear Snowflake Stickers, 500, do not state a seal size, so the table marks those as not stated and compares the packs by piece count and price instead."
+     "q": "How large is a 1 inch envelope seal?",
+     "a": "A 1 inch round seal is slightly wider than a US quarter, which measures just under an inch. It closes the point of an envelope flap without covering much of the paper. A 2 inch seal has four times the area and reads as a feature on the back of the card."
     },
     {
-     "q": "Which gold foil Christmas envelope seals hold the most pieces?",
-     "a": "Two packs hold 1,000 seals, the most on the page: the Gold Snowflake Stickers, 1000 and the Merry Christmas Foil Stickers. Close behind are the Gold Foil Snowflake Stickers, 600 and Clear Snowflake Stickers, 500. At the other end, the Gold Pine Tree Seals, 48 and Red Snowflake Foil Seals, 48 hold 48 each. One of the packs is marked below its list price."
+     "q": "Are foil-look stickers the same as gold foil?",
+     "a": "Not necessarily. Words such as gold, metallic or shiny can describe printed color, so this page looks for foil in the listing wording as well as gold. A listing may not say how much of the design is foil or whether it is raised. Read the product page and its photos if the finish matters to you."
+    },
+    {
+     "q": "How do I work out the price per envelope seal?",
+     "a": "Divide the pack price by the number in the Count column. A pack with a higher shelf price can still cost less per seal. Designs and seal sizes differ between packs, so also check that the larger quantity is one you would use."
     }
    ],
    "cards_title": "Gold foil Christmas envelope seals",
-   "printable": "Line up your mailing days with our <a href=\"https://freshcalendars.com/holidays/\">holiday dates</a>."
+   "printable": "Keeping next season's mailing days in view? See our <a href=\"https://freshcalendars.com/holidays/\">holiday dates</a>."
   },
   "page_id": 59,
-  "count": 16,
+  "count": null,
   "live_count": 16,
-  "updated": "2026-11-28"
+  "updated": "2026-11-28",
+  "dynamic": true
  },
  "diy-journal-advent-calendars": {
   "prose": {
-   "subtitle": "17 journal and stationery advent calendars, compared by price and what each opening holds.",
-   "meta_title": "DIY Journal Advent Calendars: 17 Kits Compared",
-   "meta_description": "17 journal and stationery advent calendars compared by price and contents, from sticker sets to a 131-piece kit. Checked Nov. 17 to Nov. 20, 2026.",
-   "intro": "Sixteen advent calendars on this page fill their daily openings with journal or stationery supplies. The lowest-priced is the DIY Journal Kit, Girls 6-14 and the highest is the Scrap't Advent Calendar 2026. Only one listing states a piece count, the Unicorn 131-Pc Journal Kit at 131 pieces; the rest, including the 1000+ Piece Journal Kit and Sticker Advent, 24 Sheets, do not state a count in their facts. Eight of the sixteen are priced below their list price, and one listing states a leather cover. None carries a Fresh Calendars Score yet.",
+   "subtitle": "{count} countdown calendars that name journals, stationery or scrapbook supplies, compared by price and stated count",
+   "meta_title": "DIY Journal Advent Calendars: Kits Compared",
+   "meta_description": "Journal, stationery and scrapbook advent calendars compared by price and stated count, with a median price of {median_price}. Checked {checked}.",
+   "intro": "The countdown calendars here name a journal, stationery, washi tape or scrapbook supplies in the title, and the products still differ: a kit to build one journal over the month, a box of licensed stationery, or a book with doors. The full list counts {count}, priced from {price_low} to {price_high} with a median of {median_price}; the table shows up to 30, lowest first. Price decides for a set budget. Read the name to learn what you get.",
    "qa": [
     {
-     "q": "What comes in a DIY journal advent calendar?",
-     "a": "Each calendar on this page holds journal or stationery supplies behind its daily openings, which is the page's rule. Many listings carry a stickers feature, and several describe notebooks, pens and craft supplies. Only one set states a piece count, the Unicorn 131-Pc Journal Kit at 131 pieces. The others, such as the 1000+ Piece Journal Kit and OKAMZIK Journal Advent 2026, name their contents in the title but do not state a count in the tabulated facts."
+     "q": "What is the difference between a filled and a fillable advent calendar?",
+     "a": "A filled calendar arrives with something already behind each opening. A fillable one is a set of boxes, bags or pockets that you stock yourself, so the price of the contents is extra. A name that says fillable, empty or to fill is the clue to check."
     },
     {
-     "q": "How much do DIY journal advent calendars cost?",
-     "a": "Prices span a wide range on this page. The DIY Journal Kit, Girls 6-14 is the lowest-priced kit and the Scrap't Advent Calendar 2026 is the highest, with the median kit near the middle of the list. Eight of the sixteen kits are priced below their list price. None carries a Fresh Calendars Score yet, so the table sorts the kits by price and shows the facts each listing states."
+     "q": "How many pieces are in a journal advent calendar kit?",
+     "a": "It varies, and a listing may not say. The Count column gives the number stated for the pack, which may be total pieces in a kit or the number of boxes, bags or days. Those are not comparable, so read the product name alongside the figure. \"Not stated\" means no number was given in the facts we checked."
     },
     {
-     "q": "Who are DIY journal advent calendars made for?",
-     "a": "Most listings on this page name girls, tweens or teens as the audience, such as the DIY Journal Kit, Girls 6-14 and Pastel Journal Kit, Girls 6+. A few widen to book lovers or licensed characters, including the ONEHAUS Book Lovers Advent and Disney Pixar Advent 2026. The page's rule covers any advent calendar whose daily openings hold journal or stationery supplies, so the sixteen kits vary in theme and price."
+     "q": "How many days does an advent countdown usually cover?",
+     "a": "A Christmas advent calendar usually has 24 openings, for December 1 through 24. Countdown posters and bags made for other occasions, such as Ramadan, can have 30. Confirm the number on the product page, especially if you are filling the containers and need one item for each day."
+    },
+    {
+     "q": "Can you reuse a DIY advent calendar?",
+     "a": "Empty boxes, bags and pockets can usually be refilled in another season if they stay in good shape. Write-in books are used up once completed, and so are sticker scenes unless the listing says the stickers are reusable. A printed year on the packaging or artwork will date a set."
     }
    ],
    "cards_title": "DIY journal advent calendars",
-   "printable": "Count down to Christmas on a free <a href=\"https://freshcalendars.com/december-calendars.html\">December calendar</a>."
+   "printable": "Sketching out next December's countdown? Start with a free <a href=\"https://freshcalendars.com/december-calendars.html\">December calendar</a>."
   },
   "page_id": 57,
-  "count": 17,
+  "count": null,
   "live_count": 17,
-  "updated": "2026-11-28"
+  "updated": "2026-11-28",
+  "dynamic": true
  },
  "dotted-journals-120gsm": {
   "prose": {
-   "subtitle": "22 dot grid journals with 120 gsm paper, compared by size, page count and price.",
-   "meta_title": "Dotted Journals With 120 gsm Paper: 22 Compared",
-   "meta_description": "Compare 22 dotted journals with 120 gsm paper by size, page count and price. Page counts reach 320. Checked Nov. 16 to Nov. 20, 2026.",
-   "intro": "Twenty-two dot grid journals in the shop state a paper weight of at least 120 gsm, with 20 at 120 gsm and two at 150. Seventeen are A5 and five are B5. Seventeen listings give a page count, topping out at 320 on the AHGXG A5 Dotted Journal, 2-Pack, which also shows the lowest cost per 100 pages in the group. Eleven name leather and ten a hardcover, with one cover not stated. Ten carry a Fresh Calendars Score, and nine sit below their list price.",
+   "subtitle": "Dot grid books with a stated 120 to 159 gsm sheet, side by side. Listed now: {count}.",
+   "meta_title": "Dotted Journals With 120 gsm Paper: Compared",
+   "meta_description": "Dot grid journals with paper from 120 to 159 gsm, compared by size, pages and cover, priced {price_low} to {price_high}. Checked {checked}.",
+   "intro": "Every journal here has dot grid ruling and a listed paper weight from 120 gsm up to, but not including, 160 gsm. Prices start at {price_low} and reach {price_high}, with a median of {median_price}. For long projects, read the Pages column; across all matches the highest stated figure is {pages_max}, reached by {most_pages}. For carrying, Size matters more. If the thicker sheet is the point, go by the Paper column: the top weight listed is {gsm_max} gsm, and {heaviest} is listed at that weight.",
    "qa": [
     {
-     "q": "How many pages do 120 gsm dotted journals have?",
-     "a": "Seventeen of the twenty-two list a page count. The AHGXG B5 Dotted Journal is the slimmest at 96 pages, while the AHGXG A5 Dotted Journal, 2-Pack reaches 320 across its two books. Common counts land at 160 pages, on titles like the HUSTLE Co. A5 Dotted Hardcover and the RETTACY A5 Dotted 2-Pack. Five listings do not state a count."
+     "q": "How big is an A5 or B5 dot grid journal in inches?",
+     "a": "A5 is about 5.8 x 8.3 in and B5 is about 6.9 x 9.8 in. A5 takes less room in a bag, while B5 gives wider spreads for trackers and diagrams. Some makers list their own measurements in inches, so compare the Size column as written."
     },
     {
-     "q": "What sizes do 120 gsm dotted journals come in?",
-     "a": "Two sizes appear. Seventeen are A5, the common choice for bullet journaling, and five are B5, which is larger. The B5 titles are the AHGXG B5 Dotted Journal, the POPRUN B5 Dotted Spiral, the Notsu Pitch Black B5, the B5 Spiral Dotted, 2-Pack and the Scribbles That Matter Pro B5. A5 options run from the Dotted A5 Journal 2-Pack up to the Leuchtturm Bullet Journal Ed. 2."
+     "q": "What does 120 gsm mean for dot grid paper?",
+     "a": "The abbreviation gsm stands for grams per square meter, the weight of one square meter of the sheet. A weight of 120 gsm is about 81 lb text paper. A higher number means a heavier sheet, but the figure alone does not tell you how a certain ink will behave, since coating matters too."
     },
     {
-     "q": "Do 120 gsm dotted journals have numbered pages or a pen loop?",
-     "a": "Many add extras. Nine list numbered pages, including the HUSTLE Co. A5 Dotted Hardcover, the RETTACY A5 Dotted 2-Pack and the LEUCHTTURM1917 120G A5 Dotted. A pen loop shows up on titles such as the HUSTLE Co. A5 Dotted Hardcover and the POPRUN B5 Dotted Spiral. Several also include a ribbon marker and an elastic closure."
+     "q": "What does Not stated mean for a journal's page count?",
+     "a": "It means the maker listing gave no figure we could read, so the table leaves it open instead of estimating. If you need a set number of spreads, pick a row that shows one, or open the product page and check the retailer description. Watch multipacks as well, where a listing may count pages across all books or per book."
     }
    ],
-   "cards_title": "Dotted journals with 120 gsm paper",
+   "cards_title": "Dot grid journals on heavier paper",
    "printable": "Mapping spreads before you start? Print a free <a href=\"https://freshcalendars.com/printable-weekly-calendar.html\">weekly calendar</a> to rough out a layout before you open the journal."
   },
   "page_id": 42,
-  "count": 22,
+  "count": null,
   "live_count": 21,
-  "updated": "2026-11-28"
+  "updated": "2026-11-28",
+  "dynamic": true
  },
  "gold-foil-christmas-cards": {
   "prose": {
-   "subtitle": "10 boxed gold foil Christmas card sets, compared by card count, size and price.",
-   "meta_title": "Gold Foil Christmas Cards in Boxed Sets: 10 Compared",
-   "meta_description": "Ten boxed gold foil Christmas card sets compared by card count and size. Stated counts run from 14 to 40 cards; table checked Nov. 18, 2026.",
-   "intro": "Ten boxed Christmas card sets on this page state gold foil in the listing. Four of them give a card size: the Christmas Cards 2026, 24 Pack at 4.69 x 6.81 in, the Image Arts Religious Cards, 24 Pack and Hallmark Christian Cards, 16 Pack both at 5 x 7 in, and the Solpla Christmas Cards, 24 Pack at 7 in. Eight sets state a card count, from 14 in the Papyrus Foil Cards, 14 Count to 40 in the Hallmark Snowflake Cards, 40 Pack. None of the sets is marked below its list price yet, and none carries a Fresh Calendars Score.",
+   "subtitle": "Boxed sets whose listings name gold foil. Sets in the table: {count}.",
+   "meta_title": "Gold Foil Christmas Cards in Boxed Sets: Compared",
+   "meta_description": "Boxed Christmas cards with gold foil, compared by card count and size, with prices from {price_low} to {price_high}. Checked {checked}.",
+   "intro": "What these boxed Christmas card sets have in common is gold foil named in the listing. They run from {price_low} to {price_high}, and the middle price is {median_price}. If your address list is long, start with the Count column and work out how many boxes it takes. If you plan to tuck photos inside, Size decides. On a tight budget, the Price column leads to {lowest}.",
    "qa": [
     {
-     "q": "How many gold foil Christmas card sets list a card count?",
-     "a": "Eight of the ten sets state a card count. They run from 14 cards in the Papyrus Foil Cards, 14 Count and Papyrus Christmas Trees, 14 Count to 40 cards in the Hallmark Church Cards, 40 Pack and Hallmark Snowflake Cards, 40 Pack. Two listings, the Gold Foil Christmas Cards, 24 Pack and Solpla Christmas Cards, 24 Pack, do not state a count in their facts."
+     "q": "What size photo fits in a 5 x 7 Christmas card?",
+     "a": "A 4 x 6 in print fits inside a card listed at 5 x 7 in, a figure usually quoted for the closed card. A smaller card may not take that print. Check the envelope details too, and confirm current postage rules with the Postal Service for square or unusually thick cards."
     },
     {
-     "q": "What sizes do these gold foil Christmas cards come in?",
-     "a": "Four listings state a card size. The Christmas Cards 2026, 24 Pack measures 4.69 x 6.81 in, while the Image Arts Religious Cards, 24 Pack and Hallmark Christian Cards, 16 Pack are both 5 x 7 in, and the Solpla Christmas Cards, 24 Pack lists a 7 in size. The other six sets, including the Gold Foil Christmas Cards, 20 Pack and both Papyrus sets, do not state a size in the listing."
+     "q": "What has to be on the listing for a card set to appear here?",
+     "a": "The maker must describe a boxed Christmas card set and state gold foil. Metallic-looking artwork in a product photo is not enough. The wording does not tell you how much of the design is foiled, so look at the retailer images if that matters to you."
     },
     {
-     "q": "Which gold foil Christmas card set is the lowest priced?",
-     "a": "The Gold Foil Christmas Cards, 20 Pack is the lowest-priced set on the page, and the Hallmark Snowflake Cards, 40 Pack is the highest. None of the ten sets is marked below its list price, and none carries a Fresh Calendars Score yet, so the table sorts them by price and shows the facts each listing states."
+     "q": "How do I compare boxed cards when the count or size is Not stated?",
+     "a": "Treat it as unknown, not as small. It means the listing gave no figure in a form we could read. For a mailing with a fixed number of households, choose a row with a printed count, or confirm it on the product page. Dividing the price by the card count gives a fair comparison between boxes of different sizes."
     }
    ],
-   "cards_title": "Gold foil Christmas cards in boxed sets",
+   "cards_title": "Boxed Christmas cards with gold foil",
    "printable": "Mark your card-mailing day on a free <a href=\"https://freshcalendars.com/december-calendars.html\">December calendar</a>."
   },
   "page_id": 54,
-  "count": 10,
+  "count": null,
   "live_count": 10,
-  "updated": "2026-11-28"
+  "updated": "2026-11-28",
+  "dynamic": true
  },
  "journals-in-a-gift-box": {
   "prose": {
-   "subtitle": "18 journals that ship in a gift box, compared by size, page count, paper weight and price.",
-   "meta_title": "Journals That Come in a Gift Box: 18 Books",
-   "meta_description": "Compare 18 journals that ship in a gift box, by size, pages and paper. A5 leads with 12; stated paper runs 70 to 160 gsm. Checked Nov. 17 to Nov. 22, 2026.",
-   "intro": "Eighteen journals in the shop state a gift box in the listing, so each arrives boxed and ready to give. A5 is the dominant size, on 12 of them, with one A6 and five that do not state a standard size. Every cover is hardcover or leather, nine hard and nine leather. The lowest-priced is the A6 3-Pack Notebooks with Pens and the highest is the Rustic Ridge Legacy 9 x 12. Eight of the 18 sit below their list price.",
+   "subtitle": "Journals whose listings mention a gift box. Current selection: {count}.",
+   "meta_title": "Journals That Come in a Gift Box: Books Compared",
+   "meta_description": "Journals with a gift box named in the listing, compared by size, pages and paper, from {price_low} to {price_high}. Checked {checked}.",
+   "intro": "A gift box stated by the maker is the one thing these journals share; size, paper and extras differ. Prices span {price_low} to {price_high}, around a median of {median_price}. Shopping for someone who writes daily? Weigh the Pages column, where the largest listed figure among all matches is {pages_max}. For a fountain pen user, look at Paper first; stated weights go from {gsm_min} to {gsm_max} gsm. For a bag or coat pocket, let Size settle it.",
    "qa": [
     {
-     "q": "How heavy is the paper in boxed journals?",
-     "a": "Thirteen of the 18 state a weight, from 70 to 160 gsm, a wide spread for one category. The BUKE A5 Dotted, Bamboo Paper, both SeQeS A5 Dotted journals and both Vivid Scribbles journals list 160 gsm, while the Moonster A5 Leather Journal lists 70 gsm. The other five give no weight at all."
+     "q": "Does a boxed journal come with a pen?",
+     "a": "Not always. Some sets include a pen, and a pen loop is not the same as a pen. The table compares size, pages, paper and price, so open the product page and read the list of contents before counting on a pen, stickers, refills or a bookmark."
     },
     {
-     "q": "Which boxed journal is the longest?",
-     "a": "Fourteen of the 18 state a page count. The Rustic Ridge Legacy 9 x 12 lists the most at 380 pages, while the CAGIE A5 Journal Set, Black has the lowest cost per 100 pages in the group. Mid-range books like the Moonster A5 Leather Journal list 320 pages. Only four listings give no page total."
+     "q": "Which size journal works best as a present?",
+     "a": "A5 is a safe default: at about 5.8 x 8.3 in, it suits desk writing and still fits most tote bags. A6, about 4.1 x 5.8 in, can ride in a coat pocket. B6 sits between them at about 4.9 x 6.9 in. A listing with its own inch measurements may differ slightly from these standards."
     },
     {
-     "q": "What comes with a journal gift set?",
-     "a": "Most are dotted journals, on seven of the 18, with three lined and one blank; seven do not state a ruling. Several add extras such as a pen loop, elastic band or sticker sheet, like the Y&I A5 Dotted Journal Kit, and a few include a pen. The box itself makes each one ready to wrap."
+     "q": "How do I read paper weight on a gift journal?",
+     "a": "Weight is given in gsm, or grams per square meter. Larger numbers mean heavier sheets, which generally feel more substantial in the hand. Not stated means the listing gave no weight, so you cannot compare that book on paper; it does not mean the sheets are thin."
+    },
+    {
+     "q": "Is the gift box the same as gift wrap?",
+     "a": "No. The listing says a box is included, which is packaging from the maker. It may be a printed carton or a rigid presentation box, and retailer photos are the place to see which. Plan on your own paper or ribbon if you want it wrapped."
     }
    ],
-   "cards_title": "Journals that come in a gift box",
+   "cards_title": "Boxed journals for giving",
    "printable": "Giving one and keeping a plan? Print a free <a href=\"https://freshcalendars.com/monthly-calendars/\">monthly calendar</a> to map your own month while you wrap."
   },
   "page_id": 43,
-  "count": 18,
+  "count": null,
   "live_count": 18,
-  "updated": "2026-11-28"
+  "updated": "2026-11-28",
+  "dynamic": true
  },
  "lined-journals-100gsm-paper": {
   "prose": {
-   "subtitle": "44 lined journals that state 100 gsm paper or heavier, compared by size, page count, cover and price",
-   "meta_title": "Lined Journals With 100 gsm Paper: 44 Compared",
-   "meta_description": "44 lined journals that state 100 gsm paper or heavier, compared by size and pages. Paper runs 100 to 125 gsm; table checked Nov. 13 to Nov. 20, 2026.",
-   "intro": "Forty-four lined journals in the shop state a paper weight of 100 gsm or more. Paper runs from 100 up to 125 gsm, with the Compass Leather Journal, 240 Pages tagged as the heaviest. Twenty-three state a leather cover and eighteen a hardcover, with one softcover and two not stated. A5 is the common size at twenty-three of the forty-four, ahead of five B5, four pocket books and three A6, while nine do not state a size. Page counts reach 366 in the 366-Page Gold Wheat Pocket Journal. Four carry a Fresh Calendars Score, and ten sit below their list price.",
+   "subtitle": "Ruled notebooks on heavier stock, lined up by spec. Matches found: {count}.",
+   "meta_title": "Lined Journals With 100 gsm Paper: Compared",
+   "meta_description": "Lined journals on 100 gsm or heavier paper, compared by size, pages and cover, starting at {price_low}. Table checked {checked}.",
+   "intro": "Ruled pages and a listed paper weight of 100 gsm or more put a journal on this page. The table opens with the lowest price, {price_low}; across all matches the median is {median_price} and the top is {price_high}. Note takers who fill books fast should scan Pages; the highest figure among all matches is {pages_max}. Commuters will care about Size. Anyone choosing for feel can compare Paper, where the heaviest sheet among all matches is listed at {gsm_max} gsm, and Cover.",
    "qa": [
     {
-     "q": "What is the highest page count in a 100 gsm lined journal?",
-     "a": "The highest stated page count is 366, in the 366-Page Gold Wheat Pocket Journal. Among the lowest-priced shown, several reach the low 300s, including the CAGIE Floral A5 320 Pages, the Lined A5 Journal, 320 Pages and the AHGXG A5 Green 320-Page Journal at 320 pages, with the OFFIGIFT A5 College Ruled and College Ruled A5 Notebook at 312. Compare page count alongside size, since a pocket book holds fewer pages than an A5 or B5."
+     "q": "Is college ruled or wide ruled better for a lined journal?",
+     "a": "Neither is better for everyone. In US school paper, college ruling spaces lines 9/32 in apart and wide ruling 11/32 in. Narrower spacing fits more text on a page; wider spacing suits large handwriting. Journal makers do not all follow those standards, so look for the spacing on the product page."
     },
     {
-     "q": "Are these lined journals A5 or another size?",
-     "a": "Twenty-three of the forty-four are A5, the most common size here. The rest spread across five B5, such as the Forvencer B5 Lined Spiral and PAPERAGE Spiral B5, Blush, four pocket notebooks, three A6, and nine that do not state a size. So most are A5, but B5 and pocket options exist if you want a larger or smaller page."
+     "q": "How large is a pocket notebook next to an A5 journal?",
+     "a": "A common pocket size is 3.5 x 5.5 in. A6 is about 4.1 x 5.8 in, A5 about 5.8 x 8.3 in and B5 about 6.9 x 9.8 in. Where the Size column shows inches, that is the measurement the maker gave."
     },
     {
-     "q": "Do 100 gsm lined journals have numbered pages?",
-     "a": "Some do. Journals such as the Lined A5 Numbered Journal, RETTACY Lined A5, Dark Green, CAGIE Floral A5 320 Pages, AHGXG A5 Green 320-Page Journal and OFFIGIFT A5 College Ruled list numbered pages, while many others do not. Twenty-three of the forty-four state a leather cover, and most note extras like a pocket, an elastic band or a ribbon marker."
+     "q": "Is 100 gsm paper thick for writing?",
+     "a": "It is heavier than the 75 gsm of ordinary US copy paper (20 lb bond). Here gsm is short for grams per square meter. Heavier stock tends to reduce show-through, though ink type and paper coating also play a part."
+    },
+    {
+     "q": "How do I know if a lined journal has 100 gsm paper?",
+     "a": "Look for a gsm figure in the maker listing. A book joins this table only if its listing states both lined ruling and a weight of at least 100 gsm, so one that says nothing about weight is left off, even if its sheets may be heavy. In the other columns, Not stated marks a detail the maker left out. When matches exceed what the table holds, it shows the lowest-priced ones."
     }
    ],
-   "cards_title": "Lined journals with 100 gsm paper or heavier",
-   "printable": "Breaking in a new journal? Print a free <a href=\"https://freshcalendars.com/printable-weekly-calendar.html\">weekly calendar</a> and test your pens on it before it arrives."
+   "cards_title": "Lined journals on 100 gsm or heavier paper",
+   "printable": "Starting a new journal? Print a free <a href=\"https://freshcalendars.com/printable-weekly-calendar.html\">weekly calendar</a> to choose your writing days."
   },
   "page_id": 44,
-  "count": 44,
+  "count": null,
   "live_count": 44,
-  "updated": "2026-11-28"
+  "updated": "2026-11-28",
+  "dynamic": true
  },
  "lined-leather-journals": {
   "prose": {
-   "subtitle": "45 lined journals with a leather cover, compared by size, page count and price.",
-   "meta_title": "Lined Leather Journals: 45 Compared by Size",
-   "meta_description": "Compare 45 lined journals with a leather cover by size, page count and price. Page counts reach 384; checked Nov. 14 to Nov. 20, 2026.",
-   "intro": "Forty-five lined journals in the shop name a leather cover in their title. Sizes lean toward A5, which covers twenty-eight listings, with six in A6, two in B5, one in A4 and one tagged pocket; seven give only their own dimensions. Thirty-eight listings state a page count, topping out at 384 pages on the A6 Leather Notebook, 3 Pack. Twenty-eight state a paper weight, ranging from 70 to 125 gsm. Measured by pages against price, the 366-Page Gold Wheat Pocket Journal shows the lowest cost per 100 pages. Five titles carry a Fresh Calendars Score, among them the OFFIGIFT A5 College Ruled, and nine sit below their list price.",
+   "subtitle": "{count} lined journals with a leather cover, compared by size, page count, paper and price.",
+   "meta_title": "Lined Leather Journals: Compared by Size",
+   "meta_description": "Lined journals with a leather cover, compared by size, pages, paper weight and price, starting at {price_low}. Checked {checked}.",
+   "intro": "Every journal on this list has lined pages and names a leather cover in its title. The table runs from the lowest price up and holds no more than thirty rows. For a bag or coat pocket, start with Size. For a book that lasts through long entries, read Pages; the highest count stated by any matching journal is {pages_max}. If your pen leaves heavy marks, compare Paper; the heaviest weight any matching journal states is {gsm_max} gsm. The list opens at {price_low} with the {lowest}.",
    "qa": [
     {
-     "q": "What size are lined leather journals?",
-     "a": "A5 is the most common, on twenty-eight of the forty-five. Smaller A6 books account for six, such as the Biuwory A6 Pocket Notebook and the 366-Page Gold Wheat Pocket Journal. Two are the larger B5, one is A4, and one is simply tagged pocket. Seven listings give only their own dimensions, like the Pooh Bear Leather Notebook."
+     "q": "How big is an A5 or A6 leather journal in inches?",
+     "a": "A5 measures about 5.8 x 8.3 in (148 x 210 mm), close to a large paperback when closed. A6 is about 4.1 x 5.8 in (105 x 148 mm) and suits a pocket. B5 is about 6.9 x 9.8 in, and A4 about 8.3 x 11.7 in. Cover dimensions can run a little larger than the paper."
     },
     {
-     "q": "How many pages do lined leather journals have?",
-     "a": "Page counts span a wide range, and thirty-eight of the listings state one. The fullest is the A6 Leather Notebook, 3 Pack at 384 across three books, while the 366-Page Gold Wheat Pocket Journal fits 366 pages into an A6 pocket size. Many A5 options land between 160 and 320, including the Lined A5 Numbered Journal and the CAGIE Floral A5 320 Pages."
+     "q": "Does a leather cover here mean genuine leather?",
+     "a": "Not necessarily. A journal qualifies when its title names a leather cover, and that wording includes faux, vegan and PU leather, none of which is animal hide. If real hide matters to you, look for the words genuine leather in the title or on the product page before ordering."
     },
     {
-     "q": "Which lined leather journals have refillable binder covers?",
-     "a": "Several use a six-ring binder you can refill. They include the VANRA A5 Ring Binder, Black, which also lists a magnetic closure, and the A5 6-Ring Leather Binder. The A5 Refillable Journal with Pen adds a magnetic closure too. Most other journals in the table are bound books rather than binders."
+     "q": "What does Not stated mean in the journal table?",
+     "a": "It means the maker listing we read did not give that value. The journal may still have a definite size, page count or paper weight. When that figure decides your choice, open the product page and look through the photos and description, or pick a row that prints it."
+    },
+    {
+     "q": "How do I compare page counts between lined journals?",
+     "a": "Read Pages as the figure the maker gives, and check whether the listing counts pages or sheets, since a sheet has two sides. On multipacks, confirm whether the number covers one book or the whole set. Then weigh it against Size, because a small page holds fewer lines."
     }
    ],
    "cards_title": "Lined leather journals",
    "printable": "Planning the year before the first entry? Print a free <a href=\"https://freshcalendars.com/printable-yearly-calendar.html\">yearly calendar</a> to keep beside the journal."
   },
   "page_id": 45,
-  "count": 45,
+  "count": null,
   "live_count": 45,
-  "updated": "2026-11-28"
+  "updated": "2026-11-28",
+  "dynamic": true
  },
  "magnetic-fridge-calendars": {
   "prose": {
-   "subtitle": "28 magnetic fridge calendars and boards, compared by size, dated or undated, and price.",
-   "meta_title": "Magnetic Fridge Calendars: 28 Boards Compared",
-   "meta_description": "Compare 28 magnetic fridge calendars and boards by size and dates. Sizes reach 48 by 36 in; eight sit below list. Checked Nov. 16 to Nov. 20, 2026.",
-   "intro": "Twenty-eight calendars and boards in the shop state a magnet or magnetic back, so they hold to a fridge or steel door. Most are reusable boards you rewrite rather than printed-date calendars. One carries a Fresh Calendars Score, and eight of the 28 sit below their list price. The lowest-priced is the 21-Month Magnetic Calendar and the highest is the Quartet 48 x 36 Glass Board. Compare them in the table by size, format and whether a year is printed.",
+   "subtitle": "{count} magnetic calendars that name a fridge or refrigerator in the title, compared by size, dates and price.",
+   "meta_title": "Magnetic Fridge Calendars: Boards Compared",
+   "meta_description": "Magnetic fridge calendars and boards compared by size in inches, printed dates and price, starting at {price_low}. Checked {checked}.",
+   "intro": "Each calendar here is listed as magnetic and names a fridge or refrigerator in its title. How it holds on, by a full magnetic back or by separate magnets, is on the product page. Rows go from the lowest price upward, thirty at the most. Size decides whether a board fits your refrigerator door, so measure the flat area before reading anything else. Dates separates printed-year calendars from ones you fill in yourself: choose a year to skip writing numbers, or an undated board to reuse. Prices on the full list start at {price_low}, with a median of {median_price}.",
    "qa": [
     {
-     "q": "Are magnetic fridge calendars dated?",
-     "a": "Mostly no. Of the 28, three list 2027 dates: the 21-Month Magnetic Calendar, the Mom's Family Magnetic Calendar and the Brownline Desk Pad with Magnet. Two are marked undated and the rest leave the year open, built as reusable dry-erase, glass or acrylic boards you rewrite each month. That design means one board works across years, with no new calendar to buy."
+     "q": "What size magnetic calendar fits on a refrigerator door?",
+     "a": "Measure the flat part of the door, leaving out handles, dispensers and curved edges. A board around 14 x 11 in takes a modest share of it, and 17 x 12 in needs more width. Sizes such as 36 x 24 in or 48 x 36 in are wall boards in scale and will overhang a typical door."
     },
     {
-     "q": "How big do magnetic fridge calendars get?",
-     "a": "They range widely. Compact fridge calendars like the 17x12 Monday-Start Fridge Calendar and the 13x17 Magnetic Meal Planner suit a door, while large glass and acrylic boards reach the Starry Sky Purple 48 x 36 at 48 by 36 in and the 35x47 Black Glass Yearly Calendar at 35 by 47 in. Measure the space first."
+     "q": "Will a magnetic calendar stick to a stainless steel fridge?",
+     "a": "It depends on the door. Many stainless finishes do not attract magnets. Test the spot with an ordinary fridge magnet first. Also read the product page to see which part is magnetic, because a listing may use the word for the markers or eraser, or may describe a board as non-magnetic."
     },
     {
-     "q": "What else do magnetic calendar boards include?",
-     "a": "Several pair the calendar grid with a meal planner, note list or whiteboard, like the 13x17 Magnetic Meal Planner and the ALEZEL Weekly + 2 List Boards. A few add date stickers or dry-erase markers, such as the Magnetic Meal Planner, 5 Markers. Compare them on size, format and whether a year is printed."
+     "q": "What is the difference between a dated and an undated fridge calendar?",
+     "a": "A dated one prints a year or a run of months, shown in the Dates column, and is finished when those months end. An undated one has blank squares for you to number, and a dry-erase one can be wiped and used again in any month or year."
+    },
+    {
+     "q": "Why do some calendar boards show no size or dates?",
+     "a": "The entry Not stated marks a detail the listing did not give in a form we could record. It is not a sign that the board lacks a size or is undated. Check the product photos for measurements and a printed year before you choose."
     }
    ],
    "cards_title": "Magnetic fridge calendars",
    "printable": "Need this month's grid on paper too? Print a free <a href=\"https://freshcalendars.com/monthly-calendars/\">monthly calendar</a> to post beside the board."
   },
   "page_id": 46,
-  "count": 28,
+  "count": null,
   "live_count": 28,
-  "updated": "2026-11-28"
+  "updated": "2026-11-28",
+  "dynamic": true
  },
  "magnetic-meal-planners": {
   "prose": {
-   "subtitle": "34 magnetic meal planners and grocery pads, compared by size, pack count, paper and price",
-   "meta_title": "Magnetic Meal Planners and Grocery Pads: 34 Listed",
-   "meta_description": "34 magnetic meal planners and grocery pads, compared by size and pack count. Table checked Nov. 16 to Nov. 20, 2026.",
-   "intro": "Thirty-one magnetic meal planners and grocery pads in the shop stick to the fridge. Several are small tear-off pads and a few are larger boards, such as the 13x17 Magnetic Meal Planner and Quick Canary Menu Board 12x16. Four listings state a standard size category, two Letter and two A5, while the rest give their size in inches or do not state one. Just four note a paper weight, from 100 up to 250 gsm, and only one gives a page count, the Joyberg Fruit Pads, 4 Pack at 50 pages. None carries a Fresh Calendars Score yet, and five sit below their list price.",
+   "subtitle": "{count} magnetic meal planners and grocery list pads, compared by size and price.",
+   "meta_title": "Magnetic Meal Planners and Grocery Pads: Compared",
+   "meta_description": "Magnetic meal planners and grocery list pads compared by size and price, starting at {price_low}, with a median of {median_price}. Checked {checked}.",
+   "intro": "A meal, menu or grocery planner with a magnetic back earns a place here, whether it is a paper pad or a wipe-clean board. The table lists up to thirty, cheapest first. Go by Size: a narrow pad leaves door space for other things, and a wide board gives each day more writing room. Price covers the listing as sold, which may be one piece or a set. The list opens with the {lowest} at {price_low}.",
    "qa": [
     {
-     "q": "How big are magnetic meal planner pads?",
-     "a": "Sizes are given mostly in inches rather than A or Letter formats. The smaller pads run around 6 by 9 inches, like the 14-Category Grocery Pad, 6x9 and Visual Grocery Pad, 6x9, while the larger boards reach 16 by 12 and 13 by 17 inches, such as the Yes4Quality Fridge Calendar and 13x17 Magnetic Meal Planner. Four listings use A5 or Letter."
+     "q": "Should I get a tear-off meal planner pad or a dry-erase board?",
+     "a": "A pad gives you a paper sheet to pull off and carry to the store, and it runs out after its last sheet. A dry-erase board is wiped and rewritten, so the shopping list has to be copied or photographed. The product name usually says pad, board or set."
     },
     {
-     "q": "Do magnetic meal planners come in multipacks?",
-     "a": "Several do. The 4-Pack Magnetic Fridge Notepads, MATICAN Floral Magnet Pads, 6-Pack and ZICOTO Fruit Pads, 6 Set come in multipacks, and the Joyberg Fruit Pads, 4 Pack and Flipped Fridge Pads, 6 Pack ship four and six to a box. Single boards like the Quick Canary Menu Board 12x16 are sold on their own."
+     "q": "How many inches is a typical grocery list pad or menu board?",
+     "a": "Stated sizes differ a lot. A 6 x 9 in pad is narrow, 8.5 x 11 in matches a US Letter sheet, and A5 is about 5.8 x 8.3 in. Boards near 13 x 17 in take up far more of the door, so measure the free space first. A row that shows Not stated under Size has no measurement recorded from its listing."
     },
     {
-     "q": "Which magnetic meal planners include markers or a pen?",
-     "a": "A couple note writing tools: the Magnetic Meal Planner, 5 Markers lists markers in its name, and the Shopping Pads and Pen Clip notes a pen loop and clip. Most of the thirty-one are magnetic-backed pads or boards without stated accessories, so the table leans on size and pack count to tell them apart."
+     "q": "Do magnetic meal planners come with a marker or pen?",
+     "a": "Some sets include one and others are sold without. A pen or marker is not needed to be on this page, so look for it in the product name, the photos or the list of contents before you count on it."
+    },
+    {
+     "q": "How many sheets are in a magnetic meal planner pad?",
+     "a": "It varies by pad, and the table does not show it, so read the product page. At one sheet a week, 52 sheets last a year. For a multipack, check whether the sheet number covers one pad or the whole set."
     }
    ],
    "cards_title": "Magnetic meal planners and grocery list pads",
-   "printable": "Planning meals by the week? Print a free <a href=\"https://freshcalendars.com/printable-weekly-calendar.html\">weekly calendar</a> to map a menu before the pad arrives."
+   "printable": "Planning meals by the week? Print a free <a href=\"https://freshcalendars.com/printable-weekly-calendar.html\">weekly calendar</a> to map out the menu first."
   },
   "page_id": 47,
-  "count": 34,
+  "count": null,
   "live_count": 34,
-  "updated": "2026-11-28"
+  "updated": "2026-11-28",
+  "dynamic": true
  },
  "notebooks-160gsm-paper": {
   "prose": {
-   "subtitle": "19 notebooks and journals with 160 gsm or heavier paper, compared by ruling, pages and price.",
-   "meta_title": "Notebooks and Journals With 160 gsm Paper: 19 Compared",
-   "meta_description": "Compare 19 notebooks and journals that state 160 gsm paper by ruling, pages and price. Paper runs 160 to 300 gsm; checked Nov. 16 to Nov. 20, 2026.",
-   "intro": "Nineteen notebooks and journals in the shop state a paper weight of 160 gsm or more. The paper runs from 160 gsm up to 300 gsm on the Beechmore A5 300 GSM Sketchbook. Eleven are dot grid journals; the other eight are mixed-media or watercolor books where the listing does not state a ruling. Thirteen are A5, and six give other sizes, such as 9 by 12 inches. Seven listings state a page count, up to 200 on the VIVID SCRIBBLES A5 Dotted 160GSM. Eight carry a Fresh Calendars Score, the highest on the VIVID SCRIBBLES A5 Dotted 160GSM at 4.9.",
+   "subtitle": "{count} notebooks and journals with paper of 160 gsm or more, compared by ruling, pages and size.",
+   "meta_title": "Notebooks and Journals With 160 gsm Paper: Compared",
+   "meta_description": "Notebooks and journals stating 160 gsm paper or heavier, up to {gsm_max} gsm, compared by ruling, pages and price. Checked {checked}.",
+   "intro": "What unites these books is a stated paper weight of 160 gsm or more, in any size or ruling. For wet media such as watercolor, begin with Paper; stated weights here reach {gsm_max} gsm, as on the {heaviest}. For dot-grid layouts, filter by eye on Ruling. Pages shows how much room a book offers, and Score gives the Fresh Calendars Score where there is one. Rows are ordered by price, up to thirty of them, and the list starts at {price_low}.",
    "qa": [
     {
-     "q": "What is the heaviest paper in these 160 gsm notebooks?",
-     "a": "The weights start at 160 gsm and climb from there, with most of the 19 sitting at 160 gsm. Two books state 300 gsm, the Beechmore A5 300 GSM Sketchbook and the A5 Pink Rainbow Watercolor Book; the Stillman & Birn Beta Sketchbook states 270 gsm, and the ARTEZA 9x12 Mixed Media 2-Pack 180 gsm. The heavier sheets sit on the watercolor and mixed-media books."
+     "q": "How thick is 160 gsm paper compared with printer paper?",
+     "a": "The abbreviation gsm means grams per square meter, so it measures weight, which usually tracks thickness. Ordinary US copy paper is 20 lb bond, about 75 gsm, making a 160 gsm sheet a little more than twice as heavy. Texture and coating also affect how ink behaves."
     },
     {
-     "q": "Are 160 gsm notebooks mostly dotted or blank?",
-     "a": "Both appear. Eleven of the 19 are dot grid journals, including the BUKE A5 Dotted, Bamboo Paper and the SeQeS A5 Dotted 160 gsm. The other eight are mixed-media or watercolor books whose listings do not state a ruling, such as the 9x12 Mixed Media Sketchbook 2-Pack and the A5 Pink Rainbow Watercolor Book."
+     "q": "Is 160 gsm paper enough for watercolor?",
+     "a": "It depends on how much water you use. Light washes and ink are a different job from soaking a page, and heavier sheets such as 300 gsm resist buckling better. Read the listing for the media the maker names, such as markers, mixed media or watercolor."
     },
     {
-     "q": "What size are 160 gsm notebooks and journals?",
-     "a": "Most are A5. Thirteen of the 19 use that size, among them the Beechmore A5 300 GSM Sketchbook and the TIEFOSSI A5 Dotted, 192 Pages. The larger sketchbooks measure 9 by 12 inches, such as the 9x12 Mixed Media Sketchbook 2-Pack and the ARTEZA 9x12 Mixed Media 2-Pack. One 4-pack does not state a size."
+     "q": "How big is an A5 notebook in inches?",
+     "a": "An A5 book is about 5.8 x 8.3 in (148 x 210 mm), and A6 is about 4.1 x 5.8 in. Sketchbooks sold in inches, such as 9 x 12 in, give a much larger working area. Thick paper also makes any size heavier to carry than a thin-paper book with equal pages."
+    },
+    {
+     "q": "What does Not stated mean for notebook ruling or pages?",
+     "a": "Those words show a gap in the maker listing, which may be a book with blank pages or one whose seller skipped the detail. Do not assume either. Check the interior photos, and note whether any number given counts sheets or pages, since one sheet makes two pages."
     }
    ],
    "cards_title": "Notebooks and journals with 160 gsm paper",
-   "printable": "Testing how the paper takes ink? Print a free <a href=\"https://freshcalendars.com/monthly-calendars/\">monthly calendar</a> and swatch your pens on it first."
+   "printable": "Planning a month before you draw it in the notebook? Print a free <a href=\"https://freshcalendars.com/monthly-calendars/\">monthly calendar</a> and sketch the layout on it first."
   },
   "page_id": 48,
-  "count": 19,
+  "count": null,
   "live_count": 19,
-  "updated": "2026-11-28"
+  "updated": "2026-11-28",
+  "dynamic": true
  },
  "teacher-planners-2026-2027": {
   "prose": {
-   "subtitle": "14 teacher and lesson planners for the 2026-2027 school year, compared by size, dates and price.",
-   "meta_title": "2026-2027 Teacher Planners Compared: 14 Books",
-   "meta_description": "Compare 14 teacher and lesson planners for 2026-2027 by size, dates and layout. 11 are dated and 3 undated. Checked Nov. 16 to Nov. 19, 2026.",
-   "intro": "Fourteen teacher and lesson planners in the shop cover the 2026-2027 school year. Four list letter-size pages at 8.5 by 11 in; the other ten give other dimensions or do not state a size. Four carry a Fresh Calendars Score, among them the Floral Teacher Planner 8.3 x 11 and the bloom 7-Period Teacher Planner, and four sit below their list price. The lowest-priced is the 2026-2027 Teacher Planner, Blue and the highest is the bloom 7-Period Teacher Planner. Sort the table by size, dates and price.",
+   "subtitle": "Teacher and lesson planners for the 2026-2027 school year, {count} in all, compared by size, paper and price.",
+   "meta_title": "2026-2027 Teacher Planners Compared by Size and Price",
+   "meta_description": "Teacher and lesson planners for 2026-2027, compared by page size, paper, cover and price from {price_low} to {price_high}. Checked {checked}.",
+   "intro": "This list gathers teacher and lesson planners for the 2026-2027 school year, {count} in total. Compare the size column if the planner has to fit a particular bag or desk, paper if you write in ink, cover if it travels between rooms, and price if the budget is fixed. Dates have no column, so read the title and listing to see which months a book prints. Prices run from {price_low} for the {lowest} to {price_high} for the {highest}, with a middle price of {median_price}.",
    "qa": [
     {
-     "q": "Are 2026-2027 teacher planners dated or undated?",
-     "a": "Eleven of the fourteen print 2026-2027 dates, while three are undated, including the Undated Academic Plan Book and the Undated Homeschool Planner, One Kid. A dated book saves setup, and an undated one lets a teacher start any week and skip the school breaks. The choice depends on when in the year you begin."
+     "q": "Is a dated or undated teacher planner better for starting midyear?",
+     "a": "An undated planner lets you write in the first month yourself, so no earlier pages are left blank. A dated one saves that setup, but check the months in the listing: school-year books often run from July or August to June or July, while some follow January to December."
     },
     {
-     "q": "Which of these suit homeschooling?",
-     "a": "Several are built for home use. The Homeschool Planner, Multiple Kids and Homeschool Planner Aug-Jul track more than one child, while the Undated Homeschool Planner, One Kid and Homeschool Mama Planner 2026-27 focus on a single student or the parent. There is also a Sub Teacher Emergency Binder for substitute days."
+     "q": "How big is a letter-size teacher planner?",
+     "a": "Letter size is 8.5 x 11 inches, the same as a standard sheet of US printer paper. Listings also use nearby trims such as 8.7 x 10.8 inches or 9 x 11 inches, so measure the pocket of your school bag against the exact figures in the size column."
     },
     {
-     "q": "Do teacher planners list paper weight or a page count?",
-     "a": "Both are rare in this group. Only two of the fourteen name a paper weight, both 100 gsm, and only one gives a page count, the Undated Homeschool Planner, One Kid at 288 pages, which also has the lowest cost per 100 pages. For the rest, the useful specs are the dates and the stated size."
+     "q": "What does \"Not stated\" mean in the teacher planner table?",
+     "a": "It means the maker listing did not give that detail in the title or feature bullets we read. It does not mean the planner lacks a cover or uses thin paper. If paper weight or cover material decides your choice, open the product page and look for it before ordering."
+    },
+    {
+     "q": "Can homeschool parents use these lesson planners?",
+     "a": "They can if the layout fits home teaching, and a title that says homeschool is written for that use. Before choosing, check how many students it has room for and how many class periods or subjects a day it lays out, since a classroom book may be ruled around a school timetable."
     }
    ],
    "cards_title": "2026-2027 teacher planners",
    "printable": "Mapping the school year first? Print a free <a href=\"https://freshcalendars.com/printable-school-calendar.html\">school year calendar</a> to block terms and breaks before the planner arrives."
   },
   "page_id": 49,
-  "count": 14,
+  "count": null,
   "live_count": 14,
-  "updated": "2026-11-28"
+  "updated": "2026-11-28",
+  "dynamic": true
  },
  "thank-you-cards-bulk-packs": {
   "prose": {
-   "subtitle": "12 thank you card packs of 48 cards or more, compared by card count and size.",
-   "meta_title": "Thank You Cards in Packs of 48 or More: 12 Compared",
-   "meta_description": "12 thank you card packs of 48 cards or more compared by count and size. Counts run from 48 to 240 cards; table checked Nov. 17 to Nov. 20, 2026.",
-   "intro": "Twelve thank you card packs on this page hold 48 cards or more, the page's rule. Every pack states its count, which runs from 48 in sets such as the Amazon Basics Thank You Cards and Hallmark Painted Florals Cards up to 240 in the Holographic Thank You Cards. Eight of the twelve give a card size, from 2 x 3.5 in on the Holographic Thank You Cards to 4 x 6 in on the XXINMOH Navy Thank You Cards. None of the packs is priced below its list price, and none carries a Fresh Calendars Score yet.",
+   "subtitle": "Thank you card packs holding 48 cards or more, {count} listed, compared by card count, card size and price.",
+   "meta_title": "Thank You Cards in Packs of 48 or More, Compared",
+   "meta_description": "Bulk thank you card packs of 48 or more, compared by cards per pack, card size and price from {price_low} to {price_high}. Checked {checked}.",
+   "intro": "A pack makes this page only when its listing states at least 48 cards. Matching packs: {count}. Read the count column against your recipient list, with a few spares for mistakes. Use the size column to judge writing room: a larger card takes a longer note, a smaller one suits a tuck-in with an order or favor. Price covers the whole pack, so divide it by the card count to compare cost per card. The range is {price_low} to {price_high}, the low end being the {lowest}.",
    "qa": [
     {
-     "q": "Which thank you card packs have the most cards?",
-     "a": "The Holographic Thank You Cards hold 240 cards, the largest count on the page. The XXINMOH Floral Thank You Cards hold 102, and the XXINMOH Navy Thank You Cards and Hallmark Gold Foil Cards hold 100 each. Four packs sit at the page's minimum of 48 cards, including the Amazon Basics Thank You Cards and Hallmark Primary Colors Cards. Counts run from 48 to 240."
+     "q": "How many thank you cards do I need for a wedding or party?",
+     "a": "Count one card for each household or person who gave a gift or helped, not one for every guest, then add a few extras for misaddressed envelopes and late arrivals. The count column shows the number of cards in each pack, so you can tell whether one pack covers the list."
     },
     {
-     "q": "What sizes do these bulk thank you cards come in?",
-     "a": "Eight of the twelve packs state a card size. The Holographic Thank You Cards are the smallest at 2 x 3.5 in, and several packs reach 4 x 6 in, including the Amazon Basics Thank You Cards and both XXINMOH sets. The Thank You Cards, 50 Pack, Hallmark Primary Colors Cards, Bible Verse Thank You Cards and Hallmark Gold Foil Cards do not state a size in the listing."
+     "q": "What size is a standard thank you card?",
+     "a": "A common US note card size is A2, which measures 4.25 x 5.5 inches folded. Bulk packs also come as 4 x 6 inch and 3.5 x 5 inch cards. Match the figure in the size column to your envelopes if you plan to supply your own."
     },
     {
-     "q": "Are any of these bulk thank you cards blank inside?",
-     "a": "Four packs list blank insides and one lists a graph or lined style in the data we tabulate, while seven do not state an inside style. The listings cover uses such as weddings, baby showers and small-business notes, but only the stated ruling is counted here. None of the twelve packs is marked below its list price, and none carries a Fresh Calendars Score yet."
+     "q": "Do bulk thank you card packs include envelopes and stickers?",
+     "a": "Contents differ from pack to pack: envelopes, seals and stickers count only if the seller names them. The table does not have a column for extras, so read the what-is-in-the-box lines on the product page, including whether the envelope number matches the card number."
+    },
+    {
+     "q": "What does \"Not stated\" mean for card size?",
+     "a": "It means the seller gave no card dimensions in the title or bullet points, so do not assume a standard size. Check the product photos and description, or pick a pack with printed measurements if the cards must fit envelopes you already own."
     }
    ],
    "cards_title": "Thank you cards in packs of 48 or more",
    "printable": "Keep track of your thank-you notes on a set of free <a href=\"https://freshcalendars.com/monthly-calendars/\">monthly calendars</a>."
   },
   "page_id": 56,
-  "count": 12,
+  "count": null,
   "live_count": 12,
-  "updated": "2026-11-28"
+  "updated": "2026-11-28",
+  "dynamic": true
  },
  "undated-daily-planners-with-schedule": {
   "prose": {
-   "subtitle": "34 undated daily planners with hourly rows, compared by size, cover, paper and price",
-   "meta_title": "Undated Daily Planners With a Schedule: 34 Listed",
-   "meta_description": "34 undated daily planners with hourly rows, compared by size and cover. Paper runs 80 to 120 gsm. Checked Nov. 16 to Nov. 20, 2026.",
-   "intro": "Thirty-four planners in the shop are undated and lay out each day with hourly or timed rows. All thirty-four skip printed dates, so you can start on any day. Twenty-one give a paper weight, from 80 up to 120 gsm, with the Legend Hourly Planner, A5 tagged as the heaviest. Sizes split nine A5, five Letter and eight A4, while twelve listings do not state a standard size. Twelve state a page count, reaching 300 pages in the Teal Flowers Undated Planner. Covers run twelve hardcover and eleven leather, with eleven not stated. Six carry a Fresh Calendars Score, and fourteen sit below their list price.",
+   "subtitle": "Daily planners with no printed dates and timed rows, {count} listed, compared by size, pages, paper and price",
+   "meta_title": "Undated Daily Planners With a Schedule, Compared",
+   "meta_description": "Undated daily planners with hourly or timed rows, compared by size, page count, paper and price from {price_low}. Checked {checked}.",
+   "intro": "These planners share three things: no printed dates, a daily layout and rows marked by time. Matches found: {count}. The table holds no more than 30, lowest price first. Choose by size for desk or bag, by pages for how many days a book can hold, and by paper in gsm for heavier pens. Across every match, prices go from {price_low} to {price_high}, and the middle price is {median_price}. The highest page count any match states is {pages_max}.",
    "qa": [
     {
-     "q": "Do undated daily planners have hourly time slots?",
-     "a": "Yes, the timed layout is the rule for every one of the thirty-four. Some cover a standard workday and others a full 24 hours, as names like the Undated 24-Hour Planner, 120 Pages and Undated 24 Hour Planner 8.5 x 11 show. Several are salon or appointment books, such as the Salon Appointment Book 6 x 11.5, built around back-to-back time columns."
+     "q": "Are the time slots hourly, half hourly or 15 minutes?",
+     "a": "It depends on the book. A general day planner often uses one row per hour, while salon and appointment books may split the hour into quarters or halves and add a column per person. Look for the slot length and the first and last hour in the listing."
     },
     {
-     "q": "What sizes do undated daily planners with a schedule come in?",
-     "a": "Nine of the thirty-four are A5, five are Letter and eight are A4; twelve listings do not state a standard size, often giving inches instead. Larger desk options include the A4 Hourly Daily Planner and Clever Fox Hourly PRO, Red, while A5 picks include the Asten A5 Hourly Daily Planner and Panda Planner Classic A5."
+     "q": "How many days does an undated daily planner cover?",
+     "a": "Work it out from the page count and the layout. With one page per day, 200 pages give 200 days; with two pages per day, the same book gives 100. A listing may count sheets instead, and each sheet has two sides if both are printed."
     },
     {
-     "q": "What paper weight do undated daily planners state?",
-     "a": "Twenty-one of the thirty-four give a paper weight, between 80 and 120 gsm; the other thirteen do not state one. The 120 gsm entries include the Legend Hourly Planner, A5, Clever Fox Mystic Blue Planner, Clever Fox Planner PRO, Aquamarine and Clever Fox Hourly PRO, Red. Page counts, where stated, reach 300 in the Teal Flowers Undated Planner."
+     "q": "What are the inch measurements of A5 and A4 planners?",
+     "a": "A5 is about 5.8 x 8.3 inches and A4 is about 8.3 x 11.7 inches. US letter, at 8.5 x 11 inches, is a little wider and shorter than A4, which matters if you slip printed sheets inside the cover."
+    },
+    {
+     "q": "What does \"Not stated\" mean for page count or paper?",
+     "a": "\"Not stated\" records a gap in the seller's title or bullets, not a measurement of zero or a poor result. An empty score cell means the product has no Fresh Calendars Score. Confirm any missing detail on the product page if it affects your choice."
     }
    ],
    "cards_title": "Undated daily planners with a timed schedule",
    "printable": "Mapping your week before it arrives? Print a free <a href=\"https://freshcalendars.com/monthly-calendars/\">monthly calendar</a> to rough out your schedule first."
   },
   "page_id": 50,
-  "count": 34,
+  "count": null,
   "live_count": 34,
-  "updated": "2026-11-28"
+  "updated": "2026-11-28",
+  "dynamic": true
  },
  "undated-planners-120gsm-paper": {
   "prose": {
-   "subtitle": "31 undated planners with 120 gsm paper, compared by size, layout and price.",
-   "meta_title": "Undated Planners With 120 gsm Paper: 31 Compared",
-   "meta_description": "Compare 31 undated planners that state 120 gsm paper by size, layout and price. Checked Nov. 16 to Nov. 20, 2026.",
-   "intro": "Thirty-one undated planners in the shop state 120 gsm paper, and none carries printed dates, so you write in the days yourself. Every listing states 120 gsm. Sizes range from a pocket book up to A4: eight are A5, seven are A4, one is pocket, six are Letter, and nine give their own dimensions. Layouts move from weekly-only up to full daily, weekly, monthly and hourly spreads, as on the Clever Fox Hourly PRO, Red. Twenty-two name a leather cover, four a hardcover, and five do not state one. Ten carry a Fresh Calendars Score, among them the GoGirl Planner PRO, Purple at 4.4 and the RICCO BELLO Weekly, Brown at 4.3, and four titles sit below their list price.",
+   "subtitle": "Undated planners with paper stated at 120 gsm or heavier, {count} listed, by size, layout and price.",
+   "meta_title": "Undated Planners With 120 gsm Paper, Compared",
+   "meta_description": "Undated planners whose listings state 120 gsm paper or more, compared by size, layout, pages and price from {price_low}. Checked {checked}.",
+   "intro": "To appear here, a planner has to be undated and its listing has to give a paper weight of at least 120 gsm. That leaves {count} matches, with up to 30 of the lowest-priced in the table. Since the paper threshold is shared, start with layout: daily suits detailed task lists, weekly or monthly suits longer plans, hourly suits fixed appointments. Then use size for portability and pages for capacity. The full set runs from {price_low} to {price_high}, with {median_price} in the middle. Matches carrying a Fresh Calendars Score: {scored}.",
    "qa": [
     {
-     "q": "What sizes do undated 120 gsm planners come in?",
-     "a": "They span pocket to A4. Eight are A5, including the Legend Hourly Planner, A5 and the Legend Undated Planner A5 Teal. Seven are A4, such as the Clever Fox Planner PRO, Aquamarine and the Clever Fox Hourly PRO, Red. One is pocket size, the Legend Pocket Planner, Rose Gold, six are Letter, and nine give their own dimensions, such as 7 by 10 inches on the Legend Planner PRO 7 x 10."
+     "q": "How thick is 120 gsm paper compared with printer paper?",
+     "a": "The figure means grams per square meter. Ordinary copy paper is usually 75 to 80 gsm, so a 120 gsm sheet carries about half again as much weight for the same area. It is close to what US paper sellers call 32 lb bond."
     },
     {
-     "q": "Which undated 120 gsm planners add an hourly layout?",
-     "a": "Among the 30 lowest-priced, eight add an hourly spread alongside daily, weekly and monthly pages, including the Legend Hourly Planner, A5, the Clever Fox Mystic Blue Planner, the Clever Fox Planner PRO, Aquamarine and the Clever Fox Hourly PRO, Red. Others stop at daily, weekly and monthly, and the RICCO BELLO Weekly, Brown keeps to a weekly layout only."
+     "q": "Will 120 gsm planner paper stop fountain pen ink from showing through?",
+     "a": "Weight alone does not settle it, because coating and fiber also change how ink behaves. A heavier sheet is a reasonable starting point. If you use wet nibs or broad markers, try a stroke on a back page before writing on both sides."
     },
     {
-     "q": "Do undated 120 gsm planners come with a pen loop or stickers?",
-     "a": "Most add accessories. Of the 30 lowest-priced, 27 list stickers and 16 list a pen loop. The Legend Hourly Planner, A5 and the Legend Undated Planner A5 Teal pair a pen loop with an elastic closure, while the Clever Fox Mystic Blue Planner adds a gift box. The RICCO BELLO Weekly, Brown is one of the few without stickers."
+     "q": "Which undated planner layout should I pick?",
+     "a": "Match it to how you plan. The layout column names the layouts a listing states, such as daily, weekly, monthly or hourly. Refill inserts and desk pads can appear beside bound books, so check the product name and confirm that refills fit your rings or discs."
+    },
+    {
+     "q": "What if a 120 gsm planner lists no page count or size?",
+     "a": "The cell reads \"Not stated\" when the seller's title and bullets leave the figure out. The paper weight is still given, or the planner would not be listed. Before buying, look through the description and photos for dimensions and the number of sheets or pages."
     }
    ],
    "cards_title": "Undated planners with 120 gsm paper",
    "printable": "Roughing out your week before you fill it in? Print a free <a href=\"https://freshcalendars.com/printable-weekly-calendar.html\">weekly calendar</a> to try a layout first."
   },
   "page_id": 51,
-  "count": 31,
+  "count": null,
   "live_count": 31,
-  "updated": "2026-11-28"
+  "updated": "2026-11-28",
+  "dynamic": true
  },
  "undated-planners-with-stickers": {
   "prose": {
-   "subtitle": "47 undated planners that include a sticker sheet, compared by size, layout, paper weight and price.",
-   "meta_title": "Undated Planners With Stickers: 47 Compared",
-   "meta_description": "Compare 47 undated planners that include stickers, by size, layout and paper. Paper runs 100 to 120 gsm; 10 are A5. Checked Nov. 10 to Nov. 20, 2026.",
-   "intro": "Forty-seven planners in the shop have no printed dates and include a sticker sheet, so you set the start date yourself and mark the pages as you like. Thirty-six of the 47 list a paper weight, all between 100 and 120 gsm. Twelve carry a Fresh Calendars Score and 13 sit below their list price. The lowest-priced is the Thboxes A5 Weekly, Pink and the highest is the Clever Fox PRO Budget, Amber. The table compares them by size, layout, paper weight and price.",
+   "subtitle": "Undated planners whose listings mention stickers: {count} in all, with size, layout, paper weight and price side by side.",
+   "meta_title": "Undated Planners With Stickers: Compared by Price",
+   "meta_description": "Undated planners that include stickers, {count} in all, compared by size, layout and paper, from {price_low} to {price_high}. Checked {checked}.",
+   "intro": "Each planner here leaves the dates blank and names stickers in its listing. The full group numbers {count}, priced from {price_low} to {price_high} with a median of {median_price}, and the table starts at the low end. Go by the Layout column if you schedule by the day or hour, by Size if the book travels in a bag, and by Paper if you write with markers or fountain pens.",
    "qa": [
     {
-     "q": "Which day formats do undated sticker planners use?",
-     "a": "They range from a single weekly page to full planners. The Thboxes A5 Weekly, Pink and the Undated Teacher Planner 8.5x11 are weekly only, while the Legend Hourly Planner, A5 adds daily and hourly timelines. Because they carry no dates, any of these layouts can start on the week you choose."
+     "q": "What sizes do undated sticker planners come in?",
+     "a": "A5 is about 5.8 x 8.3 inches, A4 about 8.3 x 11.7 inches and US letter 8.5 x 11 inches. The Size column shows A5, A4 and Pocket by name, gives letter and other sizes in inches, and reads \"Not stated\" when the listing has no size it can use. Check the inches against your bag or desk before you choose."
     },
     {
-     "q": "Which sizes are common for undated sticker planners?",
-     "a": "Ten of the 47 are A5 and seven are A4. Eleven are letter size, one is a pocket planner, the Legend Pocket Planner, Rose Gold, and 18 more do not state a standard size. That makes letter the most common named size, just ahead of A5."
+     "q": "How thick is the paper in these planners?",
+     "a": "Paper weight is given in grams per square meter (gsm), and a higher figure means a heavier sheet. Listings on this page that state one: {gsm_stated}, with figures from {gsm_min} to {gsm_max} gsm. {heaviest} is listed at the top of that range. A planner marked \"Not stated\" may use any weight, so ask the seller if ink bleed matters to you."
     },
     {
-     "q": "What extras come with undated sticker planners?",
-     "a": "Every one includes a sticker sheet by definition. Beyond that, many add a pen loop, elastic closure or inner pocket, like the RETTACY A5 Undated Planner and the GoGirl Planner PRO, Purple. A few ship in a gift box, such as the Clever Fox Large Undated 7x10, which helps if you are buying one as a present."
+     "q": "Do the stickers include dates and month labels?",
+     "a": "The rule for this page only requires that the listing mention stickers. It does not say what is printed on them, how many sheets there are or whether they cover months and dates. Read the product photos and bullets for that detail, especially if you plan to label every page from the sticker sheets."
+    },
+    {
+     "q": "How do I read the Score column?",
+     "a": "It is the Fresh Calendars Score out of 5, worked out from published details. A blank cell means no score has been published for that planner, not a low one. Scored planners in this group: {scored}."
     }
    ],
-   "cards_title": "Undated planners that include stickers",
+   "cards_title": "Undated sticker planners to compare",
    "printable": "Planning your week before you date the planner? Print a free <a href=\"https://freshcalendars.com/printable-weekly-calendar.html\">weekly calendar</a> to try your routine first."
   },
   "page_id": 52,
-  "count": 47,
+  "count": null,
   "live_count": 47,
-  "updated": "2026-11-28"
+  "updated": "2026-11-28",
+  "dynamic": true
  },
  "undated-weekly-planners-a5": {
   "prose": {
-   "subtitle": "26 A5 undated weekly planners, compared by cover, paper weight, features and price",
-   "meta_title": "Undated Weekly Planners in A5: 26 Compared",
-   "meta_description": "26 A5 undated weekly planners, compared by cover, paper and features. Table checked Nov. 17 to Nov. 20, 2026.",
-   "intro": "Twenty-six planners in the shop pair an A5 page with an undated weekly layout. Every one is A5 and undated, so the choice comes down to cover, paper and features. Nine state a hardcover and eight a leather cover, with nine not stated. Twenty give a paper weight, from 100 up to 120 gsm, with the Legend Hourly Planner, A5 tagged as the heaviest. Two list a page count, the And Per Se A5 Undated Planner and the CHOOXIAO A5 Undated Planner, both at 160 pages. Seven carry a Fresh Calendars Score, and five sit below their list price.",
+   "subtitle": "A5 books listed as undated with a weekly layout, {count} in all, compared by pages, paper, cover and price",
+   "meta_title": "Undated Weekly Planners in A5: Paper and Cover",
+   "meta_description": "A5 undated weekly planners compared by page count, paper weight, cover and price: {count} listed, median {median_price}. Checked {checked}.",
+   "intro": "The listings here share three things: they use the word undated, name A5 and put a weekly layout in the title. That leaves Pages, Paper, Cover and Price to compare. Read Cover first if the book will be carried around, Paper if your pen tends to show through, and Pages if you write long notes. There are {count} entries, from {price_low} to {price_high}; {lowest} is the lowest priced.",
    "qa": [
     {
-     "q": "Are A5 undated weekly planners reusable year to year?",
-     "a": "All twenty-six are undated, with no printed dates, so you can start in any week and reuse the same book across years. Because every one is A5, the choice comes down to cover and extras rather than size or year. Seven of the twenty-six carry a Fresh Calendars Score, and five are currently below their list price."
+     "q": "How big is an A5 weekly planner in inches?",
+     "a": "The A5 sheet measures about 5.8 x 8.3 inches. The outside of a bound book or binder is often larger than its pages, and inserts need holes or a sleeve that match your cover. If you are buying refills, compare the ring count and spacing in the listing with the binder you own."
     },
     {
-     "q": "Do A5 undated weekly planners include a pen loop?",
-     "a": "Several do: the Mr. Pen A5 Weekly Planner, RETTACY A5 Undated Planner, Smart Planner Pro A5 Undated, Forvencer A5 Undated, Black, Legend Hourly Planner, A5, Legend Undated Planner A5 Teal and Clever Fox Mystic Blue Planner list a pen loop, while the others do not. Many also note an elastic closure or an inner pocket."
+     "q": "What has to be in a listing for a planner to appear here?",
+     "a": "Three things: the listing must use the word undated and name A5, and the title must say weekly. A planner that gives only inch measurements without naming A5 is not included. One listing can cover several editions, so if a product name carries a year, check which version you are ordering."
     },
     {
-     "q": "What covers do A5 undated weekly planners use?",
-     "a": "Nine of the twenty-six state a hardcover and eight a leather cover; nine listings do not state a cover material. The paper weight, given on twenty of the twenty-six, runs from 100 to 120 gsm, with seven at 120 gsm, including the Legend Hourly Planner, A5 and Legend Undated Planner A5 Teal. Two books, the And Per Se A5 Undated Planner and the CHOOXIAO A5 Undated Planner, state a page count of 160."
+     "q": "What does \"Not stated\" mean in the pages, paper or cover columns?",
+     "a": "The listing title and bullets give no value for that column. It does not mean the planner is thin, lightweight or soft covered. Listings here with a paper weight: {gsm_stated}, running from {gsm_min} to {gsm_max} gsm. Listings with a page count: {pages_stated}. For anything missing, check the maker's photos or ask the seller."
+    },
+    {
+     "q": "Is a sheet the same as a page?",
+     "a": "No. A sheet is one leaf of paper with a front and a back, so it holds two pages. When you compare refill packs, check whether the figure in a title counts sheets or pages, then work out the weeks you get from the layout shown in the photos."
     }
    ],
-   "cards_title": "Undated weekly planners in A5",
-   "printable": "Want to try a week first? Print a free <a href=\"https://freshcalendars.com/printable-weekly-calendar.html\">weekly calendar</a> and test your layout before the planner arrives."
+   "cards_title": "A5 weekly planners without dates",
+   "printable": "Want to sketch a week on paper first? Print a free <a href=\"https://freshcalendars.com/printable-weekly-calendar.html\">weekly calendar</a> and see how much room each day needs."
   },
   "page_id": 53,
-  "count": 26,
+  "count": null,
   "live_count": 26,
-  "updated": "2026-11-28"
+  "updated": "2026-11-28",
+  "dynamic": true
  },
  "black-friday-advent-calendar-deals": {
   "prose": {
@@ -1149,59 +1319,69 @@
  },
  "advent-calendars-under-25": {
   "prose": {
-   "subtitle": "Every advent calendar in the shop priced under $25, lowest price first, with its kind and number of days",
-   "meta_title": "Advent Calendars Under $25: Sorted by Price",
-   "meta_description": "Advent calendars priced under $25, lowest price first, with the kind and number of days for each. Retailer prices on the check date in the table.",
-   "intro": "This page lists the advent calendars in the shop priced under $25 on the check date under the table, lowest price first. The Kind column says what a day holds (toys, beauty, chocolate, tea, socks, wooden drawers to fill) and the Days column shows 12, 24 or 25 when the title states it. Prices change daily, so the table is rebuilt from retailer data; a calendar that moves out of the band leaves the page.",
+   "subtitle": "The lower price band of advent calendars in the shop, {count} in all, listed by kind and number of days",
+   "meta_title": "Advent Calendars Under 25 Dollars: Sorted by Price",
+   "meta_description": "Advent calendars under 25 dollars, {count} listed, from {price_low} to {price_high}, with the kind and day count for each. Checked {checked}.",
+   "intro": "The calendars here share a price band: under 25 dollars in retailer data on the check date. The band holds {count} listings, with a median of {median_price}, and the table begins with the lowest. Use Kind to pick what comes out each day, from paper pictures to candy or fillable bags, and Days to match the length of countdown you want. Kind also marks countdowns made for other occasions, such as Ramadan.",
    "qa": [
     {
-     "q": "What kind of advent calendar can you get under $25?",
-     "a": "Most are chocolate and candy calendars, crystal and jewelry sets, nativity and paper picture calendars and small beauty sets. Paper picture calendars with 24 doors sit at the low end of the table. The Kind column shows which is which."
+     "q": "How many days does an inexpensive advent calendar cover?",
+     "a": "The Days column shows 12, 13, 24 or 25 when the product title gives that many days, doors, drawers or boxes. A 24-day advent calendar runs from December 1 to Christmas Eve, a 25-day one adds Christmas Day, and a 12-day set covers a shorter stretch. \"Not stated\" means the title does not put it in those words, so open the listing to find the count."
     },
     {
-     "q": "Is a cheaper advent calendar worse value?",
-     "a": "Price alone does not say. Divide the price by the number of days: a calendar with 24 doors costs half as much per day as a 12-day one at the same price. What a day holds matters more than the total, and the product page of each calendar lists that from the maker listing."
+     "q": "Do fillable advent calendars come with anything inside?",
+     "a": "A fillable calendar is usually a set of bags, boxes or drawers that you stock yourself, so add the cost of the fillers to the price in the table. Sizes vary a lot. Check the inside measurements in the listing against the items you plan to use."
     },
     {
-     "q": "Which advent calendars are below their list price right now?",
-     "a": "Those are on a separate page that is rebuilt through Cyber Monday: <a href=\"/black-friday-advent-calendar-deals\">Black Friday advent calendar deals</a>. This page ignores discounts and sorts only by the price you pay today."
+     "q": "How can I compare cost per day?",
+     "a": "Divide the price by the number in the Days column. At the same price, a 24-day calendar costs half as much per day as a 12-day one. The sum says nothing about what is behind each door, so weigh it alongside the Kind column and the contents list."
+    },
+    {
+     "q": "Are there advent calendars without chocolate?",
+     "a": "Yes. The Kind column names each calendar's type, such as paper, nativity or fillable, alongside chocolate and candy. A character or toy calendar can still include sweets, so read the contents list and the ingredients before you rely on the Kind column alone."
     }
    ],
-   "cards_title": "Lowest-priced advent calendars under $25",
-   "printable": "Print a free <a href=\"https://freshcalendars.com/december-calendars.html\">December calendar</a> to mark December 1 to 24, and see the <a href=\"/article-category/advent-calendar-guides\">advent calendar guides</a> for cost per day by kind."
+   "cards_title": "Low-priced advent calendars by price",
+   "printable": "For next season's countdown, print a free <a href=\"https://freshcalendars.com/december-calendars.html\">December calendar</a> and note what goes on each day, or read the <a href=\"/article-category/advent-calendar-guides\">advent calendar guides</a>."
   },
   "page_id": 60,
-  "count": 858,
+  "count": null,
   "live_count": 858,
-  "updated": "2026-11-28"
+  "updated": "2026-11-28",
+  "dynamic": true
  },
  "advent-calendars-25-to-50": {
   "prose": {
-   "subtitle": "Every advent calendar in the shop priced from $25 to $50, lowest price first, with its kind and number of days",
-   "meta_title": "Advent Calendars From $25 to $50: Sorted by Price",
-   "meta_description": "Advent calendars priced from $25 to $50, lowest price first, with the kind and number of days for each. Retailer prices on the check date in the table.",
-   "intro": "This page lists the advent calendars in the shop priced from $25 to $50 on the check date under the table, lowest price first. The Kind column says what a day holds (toys, beauty, chocolate, tea, socks, wooden drawers to fill) and the Days column shows 12, 24 or 25 when the title states it. Prices change daily, so the table is rebuilt from retailer data; a calendar that moves out of the band leaves the page.",
+   "subtitle": "Mid-priced advent calendars from the shop, shown with what each one holds and how many days it runs",
+   "meta_title": "Advent Calendars From 25 to 50 Dollars, by Price",
+   "meta_description": "Advent calendars from 25 to 50 dollars, {count} listed, median price {median_price}, with the kind and day count of each. Checked {checked}.",
+   "intro": "Every entry here is an advent calendar whose retailer price fell between the two limits in the heading when checked. Qualifying calendars: {count}, running from {price_low} to {price_high}. The Kind column matters most when you are choosing for a particular hobby or character, while Days shows how long the countdown lasts where the title says so.",
    "qa": [
     {
-     "q": "What kind of advent calendar can you get from $25 to $50?",
-     "a": "This band holds most beauty sets, wooden calendars with drawers, licensed character calendars, sock sets, building-block sets and tea and coffee boxes. The Kind column shows which is which."
+     "q": "What should I check before buying an advent calendar?",
+     "a": "Read the contents list for how many separate items there are, since some calendars put several small pieces behind one door and others include parts of a single build. Then look for the age grading on toy sets, the ingredients on food and beauty sets, and the box dimensions in inches if shelf space is tight."
     },
     {
-     "q": "Is a cheaper advent calendar worse value?",
-     "a": "Price alone does not say. Divide the price by the number of days: a calendar with 24 doors costs half as much per day as a 12-day one at the same price. What a day holds matters more than the total, and the product page of each calendar lists that from the maker listing."
+     "q": "Do all advent calendars have 24 days?",
+     "a": "No, some run 12 days and others 25 or another length. The Days column is filled only when the title gives 12, 13, 24 or 25 days, doors, drawers or boxes. \"Not stated\" means the title does not put it that way, even if it names a number of pieces, so check the listing. The Kind column shows the shop category, such as beauty, building block or wooden."
     },
     {
-     "q": "Which advent calendars are below their list price right now?",
-     "a": "Those are on a separate page that is rebuilt through Cyber Monday: <a href=\"/black-friday-advent-calendar-deals\">Black Friday advent calendar deals</a>. This page ignores discounts and sorts only by the price you pay today."
+     "q": "Can a wooden or fabric advent calendar be used again?",
+     "a": "Frames with drawers and fabric hangings with pockets can generally be refilled in later years if they arrive empty or once the first contents are gone. Confirm in the listing whether fillers are included and how large each pocket or drawer is, measured in inches."
+    },
+    {
+     "q": "Are these advent calendars rated?",
+     "a": "Some products in the shop carry a Fresh Calendars Score out of 5, shown in the Score column. A blank cell means no score has been published, not a low one. Calendars in this band with a score at the last check: {scored}. Compare the rest on contents, days and price."
     }
    ],
-   "cards_title": "Lowest-priced advent calendars in this band",
-   "printable": "Print a free <a href=\"https://freshcalendars.com/december-calendars.html\">December calendar</a> to mark December 1 to 24, and see the <a href=\"/article-category/advent-calendar-guides\">advent calendar guides</a> for cost per day by kind."
+   "cards_title": "Mid-range advent calendars by price",
+   "printable": "Keeping a note for next year? A free <a href=\"https://freshcalendars.com/december-calendars.html\">December calendar</a> has room to record each door, and the <a href=\"/article-category/advent-calendar-guides\">advent calendar guides</a> compare the kinds."
   },
   "page_id": 61,
-  "count": 602,
+  "count": null,
   "live_count": 602,
-  "updated": "2026-11-28"
+  "updated": "2026-11-28",
+  "dynamic": true
  },
  "_hub": {
   "page_id": 20

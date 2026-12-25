@@ -6,9 +6,11 @@
 
 An edit: {"kind": "article|category|brand|page|product", "id": 1, "slug": "...", "field": "content", "old": "text that occurs
 exactly once in the field", "new": "...", "class": "fact|link|stock|price|dated|language|clarity", "reason": "..."}.
-Edits of one field are applied in order. Titles, slugs and meta titles are never edited here (the owner's order of Dec. 22, 2026).
+Edits of one field are applied in order. Titles are not edited (the owner's order of Dec. 22, 2026), except with --titles, which
+lets an edit of class "fact" correct a title, link_title or meta_title that states a wrong date or number. Slugs never change.
+--scores does the same for the verdict, pros and cons of a score; the score itself is computed by the ratings scripts only.
 The texts it checks against are in .cache/shop/depot/ (text.json, products.json, categories.json, listings.json, shop-prices.json)."""
-import collections, datetime as dt, json, os, re, sys, time
+import collections, datetime as dt, gzip, json, os, re, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from fs import ROOT, WORK, call  # noqa: E402
 import article_check as ac  # noqa: E402
@@ -17,12 +19,15 @@ FIELDS = {'article': {'content', 'subtitle', 'meta_description'}, 'category': {'
           'brand': {'content', 'content_bottom', 'subtitle', 'meta_description'}, 'page': {'content', 'subtitle', 'meta_description'},
           'product': {'content', 'summary', 'subtitle', 'meta_description', 'highlights'}}
 PATHS = {'article': 'articles', 'category': 'categories', 'brand': 'brands', 'page': 'pages', 'product': 'products'}
-LEN = {('product', 'summary'): (150, 340), ('product', 'subtitle'): (60, 170), ('product', 'meta_description'): (110, 160)}
+SCORES = {'author_verdict', 'author_pros', 'author_cons'} if '--scores' in sys.argv else set()   # facts in a score text; the number is never edited here
+TITLES = '--titles' in sys.argv      # a wrong date or number in a title, corrected to the listing (class "fact" only)
+LEN = {('product', 'title'): (30, 75), ('product', 'link_title'): (8, 60), ('product', 'meta_title'): (20, 65), ('product', 'summary'): (150, 340), ('product', 'subtitle'): (60, 170), ('product', 'meta_description'): (110, 160)}
 
 
 def load():
-    X = json.load(open(L / 'text.json')); D = {k: {x['id']: x for x in v} for k, v in (('article', X['articles']), ('brand', X['brands']), ('page', X['pages']),
-        ('category', json.load(open(L / 'categories.json'))), ('product', json.load(open(L / 'products.json'))))}
+    z = '-after' if '--after' in sys.argv else ''      # --after: against the texts as the first round left them
+    X = json.load(open(L / f'text{z}.json')); D = {k: {x['id']: x for x in v} for k, v in (('article', X['articles']), ('brand', X['brands']), ('page', X['pages']),
+        ('category', json.load(open(L / f'categories{z}.json'))), ('product', json.load(open(L / f'products{z}.json'))))}
     return D
 
 
@@ -43,7 +48,7 @@ def check(files, D=None):
         for x in E:
             e = []; k, i, fl = x.get('kind'), x.get('id'), x.get('field'); o = D.get(k, {}).get(i)
             if not o: e.append('no such page')
-            elif fl in NOTITLE or fl not in FIELDS[k]: e.append(f'field {fl} is not editable')
+            elif fl in NOTITLE and not (TITLES and fl != 'slug' and x.get('class') == 'fact') or fl not in FIELDS[k] | NOTITLE | (SCORES if k == 'product' and x.get('class') == 'fact' else set()): e.append(f'field {fl} is not editable')
             else:
                 raw = now.get((k, i, fl), o.get(fl)); cur = json.dumps(raw, ensure_ascii=False) if isinstance(raw, list) else (raw or '')
                 if not x.get('old') or cur.count(x['old']) != 1: e.append(f"old text occurs {cur.count(x.get('old') or '~')} times")
@@ -61,6 +66,8 @@ def check(files, D=None):
                     if fl == 'meta_description' and k != 'product' and not 100 <= len(new) <= 160: e.append(f'meta_description {len(new)} characters')
                     lo, hi = LEN.get((k, fl), (0, 1e9))
                     if not lo <= len(new) <= hi: e.append(f'{fl} {len(new)} characters ({lo}-{hi})')
+                    if fl == 'author_verdict' and (len(new) > 600 or 'we did not test it by hand' not in new): e.append('verdict: 600 characters and the closing note')
+                    if fl in ('author_pros', 'author_cons') and (any(len(z) > 160 for z in json.loads(new)) or not json.loads(new)): e.append(f'{fl}: 1 or more items of 160 characters')
                     if len(cur) > 600 and len(new) < .6 * len(cur): e.append('removes over 40% of the text')
                     if not e: now[(k, i, fl)] = json.loads(new) if isinstance(raw, list) else new
             if e: bad += 1; print('FAIL', os.path.basename(f), k, i, fl, e, '|', (x.get('old') or '')[:70])
@@ -86,34 +93,49 @@ def api(m, p, b=None):
     return s, r
 
 
+def fresh(kind, ids):
+    """The live records of one kind, 100 a request, read right before they are written; products are read one by one."""
+    out, n = {}, 1
+    while kind != 'product':
+        s, r = api('GET', f'{PATHS[kind]}?per_page=100&page={n}')
+        out.update({x['id']: x for x in r['data'] if x['id'] in ids})
+        if n >= ((r.get('meta') or {}).get('last_page') or 1) or len(out) == len(ids): break
+        n += 1
+    return out
+
+
 def apply(files, write):
     G = collections.OrderedDict(); rec, done, skip = [], 0, 0
     for f in files:
         E = json.load(open(f))
         for x in (E['edits'] if isinstance(E, dict) else E): G.setdefault((x['kind'], x['id']), []).append(x)
-    name = ROOT / 'shop/data/state' / f"text-edits-{dt.datetime.now(dt.timezone.utc):%Y-%m-%d-%H%M%S}.json"
-    for (k, i), E in G.items():
-        s, r = api('GET', f'{PATHS[k]}/{i}'); o = r.get('data') or {}
-        if s != 200: print('skip', k, i, s); skip += len(E); continue
+    name = ROOT / 'shop/data/state' / f"text-edits-{dt.datetime.now(dt.timezone.utc):%Y-%m-%d-%H%M%S}.json.gz"
+    def keep(): name.write_bytes(gzip.compress((json.dumps(rec, indent=0, ensure_ascii=False) + '\n').encode()))
+    keys = sorted(G, key=lambda z: ['product', 'article', 'category', 'brand', 'page'].index(z[0])); live = {}
+    for n, (k, i) in enumerate(keys):
+        E = G[(k, i)]
+        if k != 'product' and (k, i) not in live and not any(z[0] == k for z in live): live.update({(k, a): o for a, o in fresh(k, {z[1] for z in keys if z[0] == k}).items()})
+        o = live.get((k, i))
+        if o is None or any(x['field'] not in o for x in E): s, r = api('GET', f'{PATHS[k]}/{i}'); o = (r.get('data') or {}) if s == 200 else None
+        if not o: print('skip: not readable', k, i, flush=True); skip += len(E); continue
         body, used = {}, []
         for x in E:
             raw = body.get(x['field'], o.get(x['field'])); cur = json.dumps(raw, ensure_ascii=False) if isinstance(raw, list) else (raw or '')
-            if cur.count(x['old']) != 1: print('skip: text changed since the read', k, i, x['field'], x['old'][:60]); skip += 1; continue
+            if cur.count(x['old']) != 1: print('skip: text changed since the read', k, i, x['field'], x['old'][:60].replace('\n', ' '), flush=True); skip += 1; continue
             v = cur.replace(x['old'], x['new']); body[x['field']] = json.loads(v) if isinstance(raw, list) else v; used.append({q: x.get(q) for q in ('field', 'old', 'new', 'class', 'reason')})
         if not body: continue
         if write:
             s, r = api('PATCH', f'{PATHS[k]}/{i}', body)
-            if s != 200: print('FAILED', k, i, s, json.dumps(r)[:200]); skip += len(used); continue
+            if s != 200: print('FAILED', k, i, s, json.dumps(r)[:200], flush=True); skip += len(used); continue
             rec.append({'kind': k, 'id': i, 'slug': o.get('slug'), 'edits': used})
-            if len(rec) % 20 == 0: name.write_text(json.dumps(rec, indent=0, ensure_ascii=False) + '\n'); print('written', len(rec), flush=True)
+            if len(rec) % 20 == 0: keep(); print(k, len(rec), 'of', len(keys), 'pages written', flush=True)
         done += len(used)
-    if write:
-        name.write_text(json.dumps(rec, indent=0, ensure_ascii=False) + '\n'); print('cache', call('POST', 'store/clear-cache')[0], '| record', name.relative_to(ROOT))
+    if write: keep(); print('cache', call('POST', 'store/clear-cache')[0], '| record', name.relative_to(ROOT))
     print(f'{len(G)} pages, {done} edits', 'written' if write else 'would be written', f'| skipped {skip}')
 
 
 def undo(f):
-    for r in reversed(json.load(open(f))):
+    for r in reversed(json.loads(gzip.open(f).read() if f.endswith('.gz') else open(f).read())):
         s, j = api('GET', f"{PATHS[r['kind']]}/{r['id']}"); o = j.get('data') or {}; body = {}
         for x in reversed(r['edits']):
             raw = body.get(x['field'], o.get(x['field'])); cur = json.dumps(raw, ensure_ascii=False) if isinstance(raw, list) else (raw or '')

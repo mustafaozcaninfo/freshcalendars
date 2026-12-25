@@ -14,6 +14,8 @@ except `release` writes to the shop. `release` refuses while shop/depot/STATUS.j
                                                              hidden); then `batch.py fetch <folder>`
   python3 shop/tools/depot.py fill <folder>                  after the fetch: the stored texts as outNN.json, ready for
                                                              product_apply.py and `batch.py post` (ROUTINES.md, "The depot")
+  python3 shop/tools/depot.py cats <slug> [...]              stored category tops (shop/depot/categories/) with the stock of
+                                                             today, ready for `cat_top.py check` and `apply --apply`
 
 Stored products sit in shop/depot/products/<category>.json, one object per ASIN in the format of briefs/product-page.md
 with "asin" in place of "id". Their listing text stays in .cache/ and is read again from Amazon by `stage`.
@@ -204,6 +206,19 @@ def fill(folder):
     json.dump(out, open(folder + 'out00.json', 'w'), indent=1); print('out00.json', len(out), 'of', len(ids), '| next: batch.py precheck, cats, product_apply.py, batch.py post')
 
 
+def cats(slugs):
+    if held(): sys.exit('The depot is on hold: the owner has not released it (shop/depot/STATUS.json).')
+    import cat_top
+    for s in slugs:
+        o = json.loads((DEPOT / 'categories' / f'{s}.json').read_text()); rows = []
+        for i in o['products']:
+            r, j = cat_top.get(f'products/{i}?include=offers'); d = j.get('data') or {}; f = (d.get('offers') or [{}])[0]
+            if r == 200 and d.get('enabled') and f.get('stock_available'): rows.append({'id': i, 'name': d['title'], 'slug': d['slug'], 'listing_title': f.get('title'), 'features': f.get('features') or []})
+        json.dump({'category': o['category'], 'slug': s, 'id': o['id'], 'content_top_now': '', 'products_in_category': len(rows), 'products': rows}, open(cat_top.C + s + '.facts.json', 'w'), indent=1)
+        json.dump({k: o[k] for k in ('answer', 'rows', 'questions')}, open(cat_top.C + s + '.out.json', 'w'), indent=1); print(s, len(rows), 'of', len(o['products']), 'in stock')
+    print('next: python3 shop/tools/cat_top.py check', ' '.join(slugs), '(a sold-out pick fails here: choose another), then apply --apply')
+
+
 if __name__ == '__main__':
     a = sys.argv[1:]
     if not a: sys.exit(__doc__)
@@ -213,6 +228,7 @@ if __name__ == '__main__':
     elif a[0] == 'pcheck': pcheck(a[1:])
     elif a[0] == 'stage': stage(a[1], a[2])
     elif a[0] == 'fill': fill(a[1])
+    elif a[0] == 'cats': cats(a[1:])
     elif a[0] == 'render':
         r, bad = render(json.loads((G / f'{a[1]}.json').read_text()), '--live' in a); OUT.mkdir(parents=True, exist_ok=True); (OUT / f'{a[1]}.json').write_text(json.dumps(r)); print(OUT / f'{a[1]}.json', bad or 'ready')
     elif a[0] == 'list':

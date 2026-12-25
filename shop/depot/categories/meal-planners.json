@@ -1,0 +1,68 @@
+{
+ "slug": "meal-planners",
+ "id": 34,
+ "category": "Meal Planners and Recipe Books",
+ "products": [
+  3285,
+  3283,
+  2548,
+  2546,
+  2516,
+  1215,
+  1213,
+  1211,
+  993,
+  991,
+  973,
+  971,
+  968,
+  965
+ ],
+ "answer": "Start with what you will write: a weekly menu calls for a pad, and recipes call for a binder or blank book. On the fridge, Bloom Horizontal Weekly Magnetic Meal Pad, 8.5 x 11 in gives you 60 sheets and a perforated grocery list, while Magnetic Weekly Meal Planner, A5, 52 Sheets, Tear-Off List takes less door space. For printed clippings, a binder with sleeves fits better than a bound book. For handwritten family dishes, compare how many recipes each book holds and whether it lies flat.",
+ "rows": [
+  {
+   "need": "a large grid on the fridge",
+   "id": 3285,
+   "why": "The listing states an 11 by 8.5 inch pad with 2 magnets and 60 tear-off sheets."
+  },
+  {
+   "need": "A5 size for a small fridge door",
+   "id": 2516,
+   "why": "The maker lists A5 pages, 52 sheets, a magnetic backing and a tear-off shopping list."
+  },
+  {
+   "need": "sheets that stick without magnets",
+   "id": 3283,
+   "why": "The listing states 40 sticky sheets, each 9.75 by 7 inches."
+  },
+  {
+   "need": "a planner for your bag",
+   "id": 1215,
+   "why": "The listing states a 5.5 by 8.5 inch spiral notebook with 52 undated weeks and a tear-off grocery list."
+  },
+  {
+   "need": "sleeves for printed recipes",
+   "id": 993,
+   "why": "The listing states a 3-ring binder with 50 page protectors and 12 divider tabs."
+  },
+  {
+   "need": "room to write many recipes",
+   "id": 973,
+   "why": "The listing states 140 loose-leaf sheets, 7 by 10 inches, with 8 dividers."
+  }
+ ],
+ "questions": [
+  {
+   "q": "How many sheets should a weekly meal planner pad have?",
+   "a": "A pad with 52 sheets covers one year at a sheet a week. Of the 14 listings read here, the A5 magnetic planner and the 7 by 10 inch magnetic notepad list 52 sheets, the Bloom pad and the 6.5 by 9.5 inch notepad list 60, and the Knock Knock sticky pad lists 40, so that one runs out before a full year."
+  },
+  {
+   "q": "Which meal planners come with a grocery list?",
+   "a": "Six of the 14 listings read here mention a grocery or shopping list: the Bloom magnetic pad, the Knock Knock sticky pad, the A5 magnetic planner, the spiral meal prep planner, the 7 by 10 inch magnetic notepad and the 6.5 by 9.5 inch notepad. Most describe a tear-off section you can carry to the store. The other listings are recipe books, binders and dividers."
+  },
+  {
+   "q": "Is a recipe binder or a blank recipe book better for family recipes?",
+   "a": "A binder suits recipes you already have on paper, since pages move and sleeves hold printouts. The Better Kitchen Products binder lists 50 page protectors and the SUPMIND binder lists 30. A blank book suits handwriting, with room for 60 recipes in the Kikaze notebook, 53 in the fabric hardcover and 120 in the spiral book. The loose-leaf Midnight book lets you remove pages."
+  }
+ ]
+}
