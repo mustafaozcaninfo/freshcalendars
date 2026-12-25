@@ -32,7 +32,10 @@ const MAX_REFRESH = 2;       // times main is merged into one red desk pull requ
 // Lines both sides add to these files belong together (docs/DESK.md "Writer rules").
 const UNION = ["docs/desk/*.md"];
 
-const run = (cmd, args) => execFileSync(cmd, args, { encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }).trim();
+// Node stops a child at 1 MiB of output by default (ENOBUFS). docs/desk/w1.md passed that on
+// Dec. 25, 2026 and every run failed at `git show`; the queue files only grow.
+const MAX_BUFFER = 256 * 1024 * 1024;
+const run = (cmd, args) => execFileSync(cmd, args, { encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], maxBuffer: MAX_BUFFER }).trim();
 const git = (...a) => run("git", a);
 // GitHub answers a call with a server error now and then ("Something went wrong while executing
 // your query", Dec. 16, 2026: the run failed and mailed the owner). Such a call is tried three
@@ -197,7 +200,7 @@ function mergeMain(pr, tag, why = "conflicted with main in queue lines only", ms
     git("worktree", "add", "-q", "-f", "--detach", dir, `origin/${b}`);
     const attrs = path.join(tmpdir(), "desk-watchdog.attributes");
     writeFileSync(attrs, UNION.map((p) => `${p} merge=union\n`).join(""));
-    const wt = (...a) => execFileSync("git", ["-C", dir, ...a], { encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }).trim();
+    const wt = (...a) => execFileSync("git", ["-C", dir, ...a], { encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], maxBuffer: MAX_BUFFER }).trim();
     wt("-c", `core.attributesFile=${attrs}`, "-c", "user.name=github-actions[bot]",
       "-c", "user.email=41898282+github-actions[bot]@users.noreply.github.com", "merge", "--no-edit", "-m", msg, "origin/main");
     act(`${tag}: ${why}; merged main, kept both sides of the queue files, starting CI`, () => {
