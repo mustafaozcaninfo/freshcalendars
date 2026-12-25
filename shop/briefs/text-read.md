@@ -29,3 +29,14 @@ Facts only from the listing or the page. "The listing states" for claims. No hea
 Keep `old` as short as it can be while occurring exactly once (a whole table row or paragraph is fine). Edits of one field are applied in order.
 
 Check: `python3 shop/tools/text_edits.py check .cache/shop/depot/edits/<batch name>.json` until it reports 0 problems. Do not call the shop API, Amazon, the web or git. Edit no other file.
+
+## What three full reads still missed (blind audit of Dec. 25, 2026: 272 pages, a wrong fact on about one page in sixteen)
+
+Go through a product page row by row and sentence by sentence and find the words in the listing for each; reading for the general sense is what let these through.
+
+- **"Not stated" that is stated.** The listing's `fields` (dims, weight, size, pack, color) and its title count as the listing. The usual ones: weight, dimensions, material ("wood", "fleece", "hardcover"), resolution, power ("just plug in"), a pocket named only in the title, ages. A figure that cannot be true (a box 0.04 inches deep) is quoted as listed and named as no usable measure.
+- **A quantity with the wrong unit.** 60 monthly pages for 2 pages a month over 60 months; 24 socks for 24 pairs; six stickers for six sheets; the display size given as the size of the device; numbers in a sentence that do not add up to its total.
+- **Words the listing never uses, given as the listing's.** licensed, official, reusable, leather-look, portable, numbered, dimmable, plug-in, "ages 3 and up" for "age 3", a wall or a desk the listing does not name, a contrast with another product the maker does not draw.
+- **Comparisons across products** in guides and categories: "the largest", "the only", "starts earlier than the others", "both", "the other one in this category". Check each against every other listing on the page.
+- **A repeat inside one answer**: the same gap or the same figure stated twice in two sentences. Keep one.
+- **"The listing says" followed by a bare noun** ("The listing says extra thick paper"): "names", "lists" or "states".
