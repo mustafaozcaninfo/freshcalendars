@@ -1120,6 +1120,11 @@ export const PUZZLE_HEROES: [string, string, string, string, string, string, str
   ["contexto-answer-hints-december-30-2026-1564", "contexto", "#1f0f2a", "#fde68a", "Contexto #1564 · Wed., Dec. 30, 2026", "Contexto hints", "Close words and hints first, the secret word only at the end.", "contexto-december-30-a"],
   ["nyt-letter-boxed-answer-hints-december-31-2026", "letterboxed", "#3d1f1a", "#86efac", "Letter Boxed · Thu., Dec. 31, 2026", "Letter Boxed hints", "Par 6 on New Year's Eve: first letters and lengths, the route at the end.", "nyt-letter-boxed-december-31-a"],
   ["contexto-answer-hints-december-31-2026-1565", "contexto", "#1f0f2a", "#c4b5fd", "Contexto #1565 · Thu., Dec. 31, 2026", "Contexto hints", "Close words and hints first, the secret word only at the end.", "contexto-december-31-a"],
+  ["wordle-hint-answer-today-january-6-2027-2027", "wordle", "#121213", "#a5f3fc", "Wordle #2027 · Wed., Jan. 6, 2027", "Wordle hints today", "Clues from gentle to strong, the answer only at the end.", "wordle-january-6-a"],
+  ["nyt-connections-hints-answers-january-6-2027-1305", "connections", "#1e1a3a", "#a5f3fc", "Connections #1305 · Wed., Jan. 6, 2027", "Connections hints", "Two hints for every group first, answers only at the end.", "nyt-connections-january-6-k"],
+  ["nyt-strands-hints-answers-january-6-2027-1039", "strands", "#0f2f3a", "#fca5a5", "Strands #1039 · Wed., Jan. 6, 2027", "Strands hints today", "Spangram and theme-word hints first, answers at the end.", "nyt-strands-january-6-a"],
+  ["nyt-pips-hints-answers-january-6-2027", "pips", "#1e293b", "#fde68a", "Pips · Wed., Jan. 6, 2027", "Pips hints today", "Hints for Easy, Medium and Hard, placements at the end.", "nyt-pips-january-6-a"],
+  ["nyt-spelling-bee-hints-answers-january-6-2027", "bee", "#1c1917", "#c4b5fd", "Spelling Bee · Wed., Jan. 6, 2027", "Spelling Bee hints", "Hint grid and two-letter list first, the word list at the end.", "nyt-bee-january-6-a"],
 ];
 
 export async function buildHeroes5(only?: string): Promise<void> {
