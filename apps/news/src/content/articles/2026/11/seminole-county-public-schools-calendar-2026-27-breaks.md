@@ -54,7 +54,7 @@ internalLinks:
     label: "Printable school-year calendar 2026-27"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [winter-break-2026-school-districts-dates, spring-break-2027-dates-school-districts, orange-county-public-schools-calendar-2026-27-breaks-holidays]
+related: [winter-break-2026-school-districts-dates, spring-break-2027-dates-school-districts, seminole-county-schools-calendar-2027-28-first-day-august-10]
 assets:
   overlay: true
   kicker: "Seminole County schools · 2026-27"

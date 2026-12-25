@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:0f7ef467-0194-4d6f-888e-58baf76674a0",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "File:Ft. Pierce, FL, Courthouse, St. Lucie County, 08-07-2010 (8).JPG",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=14688630",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Ft._Pierce%2C_FL%2C_Courthouse%2C_St._Lucie_County%2C_08-07-2010_%288%29.JPG",
+  "width": 3888,
+  "height": 2592,
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "thumb": "https://api.openverse.org/v1/images/0f7ef467-0194-4d6f-888e-58baf76674a0/thumb/",
+  "author": "Georgia Guercio",
+  "authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Georgia_Guercio&action=edit&redlink=1",
+  "ok": true,
+  "slug": "st-lucie-public-schools-calendar-2027-28-first-day-august-10",
+  "fetchedAt": "2026-12-25T13:56:40.516Z",
+  "original": "3888×2592",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: Georgia Guercio / wikimedia, cropped, edited",
+  "overlay": true
+}

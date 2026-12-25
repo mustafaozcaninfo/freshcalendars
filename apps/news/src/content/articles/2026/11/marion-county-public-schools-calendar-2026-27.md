@@ -49,7 +49,7 @@ internalLinks:
     label: "Printable school-year calendar 2026-27"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [volusia-county-schools-calendar-2026-27-breaks, polk-county-public-schools-calendar-2026-27-breaks, winter-break-2026-school-districts-dates]
+related: [volusia-county-schools-calendar-2026-27-breaks, polk-county-public-schools-calendar-2026-27-breaks, marion-county-schools-calendar-2027-28-first-day-august-10]
 assets:
   overlay: true
   kicker: "Marion County Schools · 2026-27"
