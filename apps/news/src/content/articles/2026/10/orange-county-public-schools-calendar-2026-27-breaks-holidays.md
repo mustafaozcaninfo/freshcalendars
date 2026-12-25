@@ -46,7 +46,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/when-is/thanksgiving/"
     label: "When is Thanksgiving?"
-related: [polk-county-public-schools-calendar-2026-27-breaks, osceola-county-schools-calendar-2026-27-breaks, volusia-county-schools-calendar-2026-27-breaks]
+related: [polk-county-public-schools-calendar-2026-27-breaks, osceola-county-schools-calendar-2026-27-breaks, ocps-calendar-2027-28-first-day-august-10]
 draft: false
 downloads:
   - group: "OCPS School Calendar 2026-27 printables"
