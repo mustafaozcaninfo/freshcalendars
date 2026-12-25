@@ -316,51 +316,53 @@
   "slug": "best-calendar-year-planners",
   "id": 8,
   "title": "Best 2027 Planners: 9 Picks by Date Range, Size and Paper",
-  "type": "legacy",
-  "primary_query": "best 2027 planners: 9 picks by date range, size and paper",
+  "type": "best",
+  "primary_query": "best 2027 planners",
   "cluster": "best-calendar-year-planners",
   "products": [
    118,
    191,
-   196,
    203,
-   212,
-   234,
-   249,
-   281,
-   282
+   2883,
+   10097,
+   10196,
+   10222,
+   10555,
+   12522
   ],
   "h2": [
-   "How the nine 2027 planners were compared",
-   "Best for 100 gsm paper: Traceform A5 weekly",
-   "Highest score: Amoroud 6.4 x 8.5 in weekly and monthly planner",
-   "Best for 15-minute appointments: Poluma 8.26 x 11.4 in appointment book",
-   "Best for big monthly pages: Artfan 9 x 11 in monthly planner",
-   "Best for two years on one cover: Urneeds 2027-2028 monthly planner",
-   "Best for five years: Goiunlt 2027-2031 A5 monthly planner",
-   "Best for running into 2028: Leuchtturm1917 B5 planner, Nov 2026 to Feb 2028",
-   "Best for reusing the cover: Fan&Ran A5 leather binder",
-   "Best for one day per page: At-A-Glance 7.75 x 12 in daily planner",
-   "Which 2027 planners state a paper weight?",
-   "Which planners start in January 2027?"
+   "How these nine 2027 planners were compared",
+   "2027 planner specs side by side: dates, size, layout and paper",
+   "What do these 2027 planners cost per month?",
+   "Which date range should your 2027 planner cover?",
+   "Nine 2027 planners, one at a time",
+   "Which 2027 planner listings state a paper weight?",
+   "Weekly, monthly or daily: which 2027 planner layout fits?",
+   "Do 2027 planners start before January?",
+   "What size 2027 planner will fit your bag or desk?",
+   "Can a printable calendar stand in for a 2027 planner?"
   ],
-  "related": [],
+  "related": [
+   "best-weekly-planners",
+   "planner-dates-and-holidays",
+   "15-month-planners-under-20"
+  ],
   "image": "https://images.pexels.com/photos/3983719/pexels-photo-3983719.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   "published_at": "2026-11-09T11:50:00.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
-  "refresh_by": null,
+  "price_checked": "2026-12-25",
+  "refresh_by": "2027-01-21",
   "prices": {
    "118": 33.5,
-   "191": 59.99,
-   "196": 12.99,
-   "203": 13.49,
-   "212": 6.99,
-   "234": 12.99,
-   "249": 13.99,
-   "281": 40.99,
-   "282": 5.49
+   "191": 41.99,
+   "203": 12.99,
+   "2883": 12.99,
+   "10097": 9.99,
+   "10196": 12.99,
+   "10222": 14.4,
+   "10555": 6.99,
+   "12522": 19.99
   }
  },
  {
@@ -612,7 +614,7 @@
    "What this list compares",
    "Pocket notebooks for the traveler who writes on the move",
    "Refillable travelers notebooks as a gift set",
-   "Keepsake and reading journals for slower trips",
+   "A reading journal for slower trips",
    "A travel journal for 2027",
    "Related buying guides"
   ],
@@ -1826,7 +1828,7 @@
    "How the seven meal planners were sorted",
    "Lowest cost per sheet: the undated 6.5 x 9.5 in notepad",
    "For the fridge door: the 7 x 10 in magnetic pad",
-   "The same pad under another listing: ZERONECENTRE 7 x 10 in",
+   "The Sunday-start version: ZERONECENTRE 7 x 10 in",
    "One book for menus, lists and recipes: Life & Apples A5 spiral",
    "For a stored recipe collection: the 7 x 10 in hardcover with 120 recipe pages",
    "Cheapest recipe slot: the 5.8 x 8.3 in spiral recipe book",
@@ -3292,12 +3294,12 @@
   "h2": [
    "How the nine graph notebooks were compared",
    "Thickest paper: Ursunshine, 120 gsm at 5.3 x 8.26 inches",
-   "Most pages on a 5 mm grid: CAGIE A5, 320 pages",
+   "320 pages on a 5 mm grid: CAGIE A5",
    "For numbered pages and an index: Offigift B5",
    "Lowest listed price: Mr. Pen A5 with a pen included",
    "Spiral for flat pages: RETTACY A5 3-pack",
    "Class sets: Manaloom spiral 12-pack, quad ruled",
-   "Three more A5-size hardcovers",
+   "Three more hardcovers",
    "Is 100 gsm graph paper enough?",
    "What does 5 squares per inch mean?",
    "Free printables for the same jobs"
@@ -3464,7 +3466,7 @@
   "primary_query": "best prayer journals: 6 compared by length and price per week",
   "cluster": "best-prayer-journals",
   "id": 82,
-  "title": "Best Prayer Journals: 6 Compared by Length and Price per Week",
+  "title": "Best Prayer Journals: 5 Compared by Length and Price per Page",
   "enabled": true,
   "published_at": "2026-11-24T10:15:00.000000Z",
   "products": [
@@ -3478,7 +3480,7 @@
    "What the five listings give you to compare",
    "A year of guided prayer pages: Coffee and Bible Time",
    "Six months of daily entries: Christian Prayer and Gratitude Journal",
-   "Sermon notes with a prayer line: the Steadfast and Sustained pair",
+   "Sermon notes with reflection prompts: the Steadfast and Sustained pair",
    "A church notes journal that comes with a pen",
    "Choosing between guided length and open pages"
   ]
@@ -4268,7 +4270,7 @@
    473,
    478,
    657,
-   769,
+   727,
    774,
    902,
    1187,
@@ -4293,7 +4295,7 @@
    "Which stuffers sit below their list price?",
    "Three stockings, each with a total",
    "Five small pairs for one stocking, with totals",
-   "Shopping dates before Christmas 2026",
+   "The months on the two dated picks",
    "Pens and fineliners for a stocking toe",
    "Highlighters for color-coding a planner",
    "Washi tape sets to decorate spreads",
@@ -4595,14 +4597,14 @@
    1068,
    1070,
    1083,
-   1685,
+   1117,
    2420
   ],
   "h2": [
    "How these leather journals for women were chosen",
    "Best value: CAGIE Floral Lined Journal, 320 pages of 100 gsm paper",
    "Plain and roomy: Lined A5 Black Journal, 320 pages with 6 index pages",
-   "Loose-leaf option: VANRA A5 6-Ring Binder, refillable college-ruled pages",
+   "Loose-leaf option: WONDERPOOL A5 6-Ring Journal, refillable lined pages",
    "Largest page: Lined Hardcover Journal, 192 pages at 8.5 by 11 inches",
    "Ready to give: Luxury Notebook and Pen Gift Set, A5 with spare refill",
    "Heaviest paper: ThoughtSpace Leather Journal, 115 gsm lined pages",
@@ -4686,13 +4688,13 @@
   "cluster": "reading-journal",
   "products": [
    108,
-   172,
    243,
    250,
    256,
    1069,
    1151,
-   2369
+   2369,
+   3463
   ],
   "h2": [
    "How we picked these reading journals for book lovers",
@@ -4703,7 +4705,7 @@
    "CAGIE boxed set with pen: wrapped and ready to give",
    "Floral spiral notebook: a lay-flat cover for a reader who likes decoration",
    "Beige A6 pocket weekly: a carry-along for your to-be-read list",
-   "Alphabet and number stickers: the add-on that personalizes a cover",
+   "PAGEMORE alphabet stickers: the add-on that personalizes a cover",
    "What should a reading journal for book lovers include?",
    "Is a linen hardcover or a dot grid notebook the better gift?",
    "Which reading journal suits a teen or a brand-new reader?",
@@ -4844,7 +4846,7 @@
    "How we picked these graph notebooks",
    "OFFIGIFT B5: 312 numbered pages for heavy coursework",
    "Graph Grid Journal: thick 120 gsm paper, pocket price",
-   "Mr. Pen A5: the lowest cost per 100 pages",
+   "Mr. Pen A5: the lowest cost per 100 pages among single books",
    "Quad 5x5 Workbook: a plain 8.5 by 11 for class",
    "1/5 Inch Grid: a classic composition layout",
    "Wildflowers Quad: a 4x4 grid with a printed cover",
@@ -4895,8 +4897,8 @@
    "newestor Pocket Cover: a small leather wrap that reloads",
    "Wanderings A5 Inserts: the heaviest refill paper here",
    "Wanderings Regular Inserts: lined booklets for a standard cover",
-   "newestor Standard Inserts: the lowest cost per 100 pages",
-   "Pocket Weekly Refills: three thin booklets for passports",
+   "newestor Standard Inserts: weekly layouts for a standard cover",
+   "Pocket Weekly Refills: the lowest cost per 100 pages",
    "A5 6-Ring Binder: loose-leaf pages you can reorder",
    "Morning Glory A5 Binder: a lighter six-ring option",
    "Cover, kit or a pack of inserts: which should you buy?",
@@ -5760,7 +5762,7 @@
    "How much is a stamp for a Christmas card?",
    "Do square cards need extra postage?",
    "When should cards go to military addresses?",
-   "Cards and supplies for a 2026 Christmas card mailing",
+   "Cards and supplies for a Christmas card mailing",
    "How we built this 2026 mailing timeline, and the sources"
   ],
   "related": [
@@ -5932,7 +5934,7 @@
    "How much does a stationery advent calendar cost per day?",
    "What is inside a stationery advent calendar?",
    "Are these stationery advent calendars dated for 2026 and reusable?",
-   "When does a 24-door advent calendar start and finish in 2026?"
+   "When did a 24-door advent calendar start and finish in 2026?"
   ],
   "related": [
    "christmas-gifts-for-planner-lovers",
@@ -6497,7 +6499,7 @@
    "A character-figure block calendar",
    "Is there a LEGO advent calendar with minifigures in this list?",
    "Which building-block advent calendar costs the least per piece?",
-   "When does a 24-door building-block advent calendar open in 2026?"
+   "When did 24-door building-block advent calendars open in 2026?"
   ],
   "related": [
    "stationery-advent-calendars",
@@ -6551,7 +6553,7 @@
    "How many days does a beauty advent calendar run?",
    "What is inside the Sephora advent calendars in this list?",
    "Which beauty advent calendar gives the most for under a hundred dollars?",
-   "When does a 24-door beauty calendar open in 2026?"
+   "When did 24-door beauty calendars open in 2026?"
   ],
   "related": [
    "stationery-advent-calendars",
@@ -6689,7 +6691,7 @@
  {
   "slug": "chocolate-advent-calendars",
   "id": 153,
-  "title": "Best Chocolate Advent Calendars: 9 Ranked by Cost per Day",
+  "title": "Best Chocolate Advent Calendars: 9 Compared by Cost per Day",
   "type": "best",
   "primary_query": "best chocolate advent calendar",
   "cluster": "chocolate-advent",
@@ -7380,7 +7382,7 @@
  {
   "slug": "hot-sauce-and-snack-advent-calendars",
   "id": 166,
-  "title": "Food Advent Calendars: 10 Snack and Jam Boxes by Cost per Day",
+  "title": "Food Advent Calendars: 8 Snack Boxes by Cost per Day",
   "type": "best",
   "primary_query": "food advent calendar",
   "cluster": "food-advent",
@@ -7638,12 +7640,11 @@
  {
   "slug": "cat-advent-calendars",
   "id": 171,
-  "title": "Cat Advent Calendar: 6 Treat, Toy and Fillable Picks by Cost per Day",
+  "title": "Cat Advent Calendar: 5 Treat, Toy and Fillable Picks by Cost per Day",
   "type": "best",
   "primary_query": "cat advent calendar",
   "cluster": "cat-advent",
   "products": [
-   5038,
    5044,
    5058,
    5069,
@@ -9090,7 +9091,7 @@
  {
   "slug": "large-digital-wall-clocks",
   "id": 200,
-  "title": "Large Digital Wall Clocks: 8 Picks From 7.8 to 16 Inches",
+  "title": "Large Digital Wall Clocks: 8 Picks From 7.8 to 16.5 Inches",
   "type": "best",
   "primary_query": "large digital wall clock",
   "cluster": "large-digital-wall-clock",
@@ -9433,9 +9434,9 @@
   "products": [
    3746,
    3758,
+   3997,
    4014,
-   4036,
-   4060,
+   4041,
    4179,
    4491,
    4719,
@@ -9446,13 +9447,13 @@
    "How we chose these advent calendars for girls",
    "Lowest cost per day: Haobxistem Bead Painting",
    "Build two bracelets: 24-Charm Bracelet Kit",
-   "Fixed bracelet days: Istooll Charm Bracelet",
+   "Friendship-theme charms: MOREDOTS Bracelet Kit",
    "Pretend play for ages 3 to 8: Ludmila Princess Dolls",
    "Makeup and nails together: De'lanci 24-Day Kit",
    "A keepsake she wears: Harry Potter Jewelry",
    "Water-based nail polish: Namonppy Set",
    "Bath and body spa: Body and Earth",
-   "Frozen theme for ages 4 to 12: Istooll Princess",
+   "A full jewelry set: OuMuaMua 24 Days",
    "Rocks and gems: Gem Dig Kit",
    "What age is an advent calendar for girls meant for?",
    "Jewelry or makeup: which advent calendar suits a girl better?",
@@ -9544,13 +9545,12 @@
  {
   "slug": "book-lover-advent-calendars",
   "id": 209,
-  "title": "Book Lover Advent Calendars: 8 Ranked by Cost per Day",
+  "title": "Book Lover Advent Calendars: 7 Ranked by Cost per Day",
   "type": "best",
   "primary_query": "book lover advent calendar",
   "cluster": "book-lover-advent",
   "products": [
    5732,
-   5733,
    5740,
    5741,
    5745,
@@ -9561,7 +9561,6 @@
   "h2": [
    "How we picked these book lover advent calendars",
    "Complete short stories: Engfa 24 Mini Books",
-   "Readable pocket classics: Uiseba 24 Classics",
    "Double-door surprise: Tinrbip 24 Books",
    "Cheapest per door: Ubbtwj 24 Readable Ornaments",
    "Twenty-five days of classics: Hardwind Vol. II",
@@ -9664,7 +9663,7 @@
    "What separates one composition notebook from the next",
    "How we chose these composition notebooks",
    "Mead Black Marble: the single college-ruled pick",
-   "Roaring Spring four-pack: the lowest cost per sheet",
+   "Roaring Spring four-pack: the hardcover bulk pick",
    "Staples four-pack: the wide-ruled bulk match",
    "Oxford Hard Cover: the single hardcover pick",
    "Enday Marble two-pack: the middle-ground value",
@@ -9702,7 +9701,7 @@
  {
   "slug": "best-mileage-and-vehicle-log-books",
   "id": 212,
-  "title": "Mileage Log Book: 8 Vehicle Record Books by Size and Job",
+  "title": "Mileage Log Book: 7 Vehicle Record Books by Size and Job",
   "type": "best",
   "primary_query": "mileage log book",
   "cluster": "mileage-log",
@@ -10102,10 +10101,10 @@
   "cluster": "diamond-painting-advent",
   "products": [
    4181,
-   5804,
    5807,
    5808,
    5816,
+   5817,
    5819,
    5822,
    5833
@@ -10479,13 +10478,13 @@
    5076,
    5077,
    5086,
-   5097,
    5099,
    6081,
    9666,
    9941,
    9959,
-   9989
+   9989,
+   15082
   ],
   "h2": [
    "How we chose these 10 inch digital calendars",
@@ -10538,7 +10537,7 @@
   ],
   "h2": [
    "How we picked these 2027 quarter-hour appointment books",
-   "Two different page shapes: Forvencer and the Artfan column layout",
+   "Forvencer and the Artfan column layout",
    "Spiral flexible-cover books: Twig and Petal and the blue 8.5 by 10.5 in",
    "A4 room to write: the EMSHOI 8.5 by 11.2 in",
    "One column per day: the offwhite 8.5 by 11 in book",
@@ -11161,7 +11160,8 @@
    11378
   ],
   "h2": [
-   "What the Cozyla Calendar offers, from its listing, before you choose a Cozyla Calendar alternative",
+   "What does Cozyla offer, from its own site and its 32 inch listings?",
+   "Does a Cozyla Calendar work without the membership?",
    "How these ten Cozyla Calendar alternatives were picked",
    "Ten Cozyla Calendar alternatives compared on screen, resolution, storage and subscription terms",
    "What do the ten Cozyla Calendar alternatives cost per inch of screen?",
@@ -11170,6 +11170,7 @@
    "Does any Cozyla Calendar alternative list a voice assistant?",
    "Do Cozyla Calendar alternatives list a chore chart and meal planner?",
    "Is a 21.5 or 27 inch Cozyla Calendar alternative big enough?",
+   "When is a Cozyla Calendar still the better buy?",
    "Ten Cozyla Calendar alternatives, one at a time"
   ],
   "related": [
@@ -11181,18 +11182,18 @@
   "published_at": "2026-12-05T10:31:16.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-21",
+  "price_checked": "2026-12-25",
   "refresh_by": "2027-01-21",
   "prices": {
    "6070": 199.99,
    "9663": 299.99,
    "9669": 219.99,
-   "9983": 449.99,
+   "9983": 549.99,
    "9985": 449.99,
    "10052": 197.99,
-   "10086": 359.99,
-   "10334": 319.99,
-   "10354": 469.99,
+   "10086": 399.99,
+   "10334": 299.99,
+   "10354": 422.99,
    "11378": 399.99
   }
  },
@@ -11660,7 +11661,7 @@
  {
   "slug": "christmas-gifts-under-50",
   "id": 254,
-  "title": "Christmas Gifts Under $50: 10 Picks in the $25 to $50 Range",
+  "title": "Christmas Gifts Under $50: 10 Picks in the $20 to $50 Range",
   "type": "price",
   "primary_query": "christmas gifts under 50 dollars",
   "cluster": "gifts-under-50",
@@ -12013,11 +12014,11 @@
   "products": [
    518,
    1063,
+   1659,
    2116,
    9889,
    9913,
    9929,
-   9950,
    10131,
    10188,
    10268,
@@ -12323,7 +12324,7 @@
    "Is there a 2027-2028 pocket planner under $10?",
    "What do you give up in a 2027-2028 monthly planner under $10?",
    "Can a free printable fill the gaps in a 2-year monthly planner?",
-   "2027-2028 Monthly Planner, 11 x 9 in: lowest cost per month",
+   "2027-2028 Monthly Planner, 11 x 9 in: unruled daily blocks",
    "Mr. Pen pocket planner: 6.5 x 3.5 in with a floral cover",
    "2027-2028 Monthly Planner, 9x11: 24 month tabs and quotes",
    "Taja pocket planner: clear sleeve, 7 note pages",
@@ -12570,7 +12571,7 @@
    "What does each planner cost per page?",
    "How many copies would 365 days of daily pages take?",
    "Bound daily planners under $10",
-   "Tear-off pads under $10",
+   "Notepads under $10",
    "Can I start an undated daily planner in the middle of the year?",
    "Which of these have an hourly schedule?",
    "Is a pad or a bound planner cheaper per page?",
@@ -12811,7 +12812,7 @@
  {
   "slug": "21-inch-digital-calendars-under-200",
   "id": 274,
-  "title": "21 Inch Digital Calendar Under $200: 9 of 35 Screens Fit",
+  "title": "21 Inch Digital Calendar Under $200: 9 Screens Compared",
   "type": "price",
   "primary_query": "21 inch digital calendar under $200",
   "cluster": "digital-calendar-21-inch-under-200",
@@ -12944,7 +12945,7 @@
  {
   "slug": "brave-elk-daily-planner-review",
   "id": 277,
-  "title": "BRAVE ELK 2027 Daily Planner Review: Score 4.7, Size Not Stated",
+  "title": "BRAVE ELK 2027 Daily Planner Review: Score 4.7, 6.3 x 8.5 in",
   "type": "review",
   "primary_query": "brave elk 2027 daily planner review",
   "cluster": "brave-elk-daily-planner-review",
@@ -13334,7 +13335,7 @@
    "MCQATB 15.6 in: Full HD with chore rewards, for wall or desk",
    "BSIMB 15.6 in: stars and rewards, with one paid feature named",
    "Robtomp 15.6 in: no subscription and a 1-year warranty",
-   "Serify 15.6 in: a drawing board and recipes in a wood frame",
+   "Serify 15.6 in: a drawing board and recipes",
    "Canupdog 15.6 in: Full HD in a distressed wood finish",
    "Buruifon 15.6 in: IPS screen with a published Score of 4.1",
    "Dragon Touch TM15 15.6 in: Magic Import marked as paid",
@@ -13685,7 +13686,7 @@
   ],
   "h2": [
    "How we picked these eight 27 inch calendars",
-   "Herncptar 27 in IPS touchscreen: tied for least per inch",
+   "Herncptar 27 in IPS touchscreen: anti-glare and auto-rotating",
    "Bsimb 27 in: five services, a return window and a paid-feature note",
    "Herncptar 27 in wood grain frame: the decor option",
    "Cypid 27 in: Full HD with two-way sync",
@@ -13869,7 +13870,7 @@
  {
   "slug": "15-inch-digital-calendars-under-100",
   "id": 295,
-  "title": "15 Inch Digital Calendars Under $100: Five at 5.77 to 6.41 per Inch",
+  "title": "15 Inch Digital Calendars Under $100: Five at 5.48 to 6.41 per Inch",
   "type": "price",
   "primary_query": "15 inch digital calendar under 100",
   "cluster": "digital-calendar-15-inch-under-100",
@@ -14121,10 +14122,10 @@
   "cluster": "hardcover-planners-under-20",
   "products": [
    13495,
+   13497,
    13499,
    13500,
    13505,
-   13514,
    13516,
    13518,
    13521,
@@ -14726,15 +14727,15 @@
    5075,
    5079,
    5104,
+   5110,
    5117,
    9676,
    9688,
    10053,
-   10060,
    10337,
    10353,
    10366,
-   11372
+   11373
   ],
   "h2": [
    "How were these 15 inch digital calendars under $150 chosen?",
@@ -15748,6 +15749,61 @@
    "11390": 199.95,
    "14459": 72.99,
    "15075": 56.99
+  }
+ },
+ {
+  "slug": "digital-calendars-with-photo-frame-mode",
+  "id": 330,
+  "title": "Digital Calendar and Photo Frame: 10 Compared by Photo Storage",
+  "type": "best",
+  "primary_query": "digital calendar and photo frame",
+  "cluster": "digital-calendars-with-photo-frame-mode",
+  "products": [
+   5078,
+   5102,
+   6080,
+   9667,
+   10060,
+   15070,
+   15073,
+   15074,
+   15076,
+   15114
+  ],
+  "h2": [
+   "How these calendar frames were chosen and compared",
+   "Digital calendar and photo frame comparison table",
+   "Calendar frame prices and price per inch of screen",
+   "Which calendar frame listings state a storage number?",
+   "How do photos get onto a digital calendar frame?",
+   "Can family members send pictures to the calendar from far away?",
+   "Do these calendar photo frames play video, and in which file types?",
+   "What does the screen do when nobody is using the calendar?",
+   "Do calendar photo frames need a subscription for photos?",
+   "Ten calendar frames, listing by listing",
+   "Should you pick a 10.1 inch or a larger calendar frame?"
+  ],
+  "related": [
+   "digital-calendars-without-subscription",
+   "10-inch-digital-calendars-no-subscription"
+  ],
+  "image": "https://images.pexels.com/photos/9241392/pexels-photo-9241392.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "published_at": "2026-12-25T13:14:28.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-25",
+  "refresh_by": "2027-01-21",
+  "prices": {
+   "5078": 229.99,
+   "5102": 43.6,
+   "6080": 159.99,
+   "9667": 49.99,
+   "10060": 179.99,
+   "15070": 69.99,
+   "15073": 69.99,
+   "15074": 86.99,
+   "15076": 64.99,
+   "15114": 449.99
   }
  }
 ]

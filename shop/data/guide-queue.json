@@ -270,14 +270,14 @@
    "type": "best",
    "query": "24 inch digital calendar",
    "lane": "digital",
-   "done": false
+   "done": "thin"
   },
   {
    "slug": "digital-calendars-with-photo-frame-mode",
    "type": "best",
    "query": "digital calendar and photo frame",
    "lane": "digital",
-   "done": false
+   "done": "2026-12-25"
   },
   {
    "slug": "digital-calendars-with-wood-frame",
