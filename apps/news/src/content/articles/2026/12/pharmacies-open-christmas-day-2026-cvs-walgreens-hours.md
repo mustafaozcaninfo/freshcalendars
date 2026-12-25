@@ -1,9 +1,9 @@
 ---
 title: "Pharmacies Open on Christmas Day 2026: Walgreens 9 a.m. to 5 p.m."
-description: "About 5,300 Walgreens pharmacies open 9 a.m.-5 p.m. Fri., Dec. 25; Walmart, Publix, Costco closed. Chain table with each value's year, plus a printable."
+description: "CVS pharmacies are open Christmas Day, Dec. 25, though hours may be reduced. About 5,300 Walgreens pharmacies open 9 a.m.-5 p.m. Kroger is closed."
 type: news
 publishedAt: "2026-12-18T14:45:00-05:00"
-updatedAt: "2026-12-18T14:45:00-05:00"
+updatedAt: "2026-12-25T11:27:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["pharmacies open christmas day 2026", "is walgreens pharmacy open on christmas 2026", "pharmacy hours christmas eve 2026", "is cvs pharmacy open christmas day 2026"]
@@ -18,47 +18,48 @@ assets:
     slug: pharmacies-open-christmas-day-2026-checklist
     group: pharmacies-christmas-2026
     title: "Pharmacies Open Christmas Day 2026: Hours by Chain"
-    subtitle: "Christmas Eve, Thu., Dec. 24, and Christmas Day, Fri., Dec. 25, with the year of each value"
-    note: "Source: Walgreens Holiday Hub, Walmart, Publix, Costco and Safeway company pages (2026); Sam's Club posted hours; USA Today, Parade, The Associated Press via Fortune and ABC7 (2025); ABC7 on Rite Aid (2025). Values marked 2025 are last year's; confirm your pharmacy's hours before you go."
-    description: "One-page checklist of pharmacy chain hours for Christmas Eve, Dec. 24, and Christmas Day, Dec. 25, 2026, with the year of every value."
-    alt: "Printable table of pharmacies open on Christmas Day 2026 with each chain's Christmas Eve and Christmas Day status and the year of the value"
+    subtitle: "Christmas Day, Fri., Dec. 25, and Christmas Eve, Thu., Dec. 24, 2026"
+    note: "Source: Walgreens Holiday Hub, Walmart, Publix, Costco, Sam's Club, Today.com, ABC News and Newsweek (2026); ABC7 on Rite Aid (2025). Call your pharmacy before you go."
+    description: "One-page table of pharmacy chain hours for Christmas Day, Dec. 25, and Christmas Eve, Dec. 24, 2026, with a line for your pharmacy."
+    alt: "Printable table of pharmacies open on Christmas Day 2026 with each chain's Christmas Day and Christmas Eve status"
     data:
       columns:
         - { key: chain, label: "Chain" }
-        - { key: eve, label: "Christmas Eve, Dec. 24" }
         - { key: day, label: "Christmas Day, Dec. 25" }
-        - { key: year, label: "Year" }
+        - { key: eve, label: "Christmas Eve, Dec. 24" }
       rows:
-        - cells: { chain: "Walgreens", eve: "Stores open regular hours", day: "All stores open; about 5,300 pharmacies 9 a.m.-5 p.m.", year: "2026" }
+        - cells: { chain: "CVS", day: "Pharmacies open; hours may be reduced", eve: "Pharmacies open; hours may be reduced" }
+          src: 6
+          quote: "CVS Pharmacy locations will be open on Christmas Day, although some stores and/or pharmacies may have reduced hours."
+        - cells: { chain: "Walgreens", day: "All stores open; about 5,300 pharmacies 9 a.m.-5 p.m.", eve: "Stores open regular hours; many pharmacies open, hours vary" }
           src: 1
           quote: "About 5,300 pharmacies will also be open from 9 a.m.–5 p.m."
-        - cells: { chain: "CVS", eve: "Open; some pharmacies reduced hours", day: "Open, hours vary", year: "2025" }
-          src: 8
-          quote: "CVS pharmacies will be open on Christmas Eve, although some stores and pharmacies may have reduced hours."
-        - cells: { chain: "Walmart", eve: "Stores close 6 p.m.", day: "Stores closed", year: "2026" }
+        - cells: { chain: "Walmart", day: "Stores closed", eve: "Stores close 6 p.m." }
           src: 2
           quote: "Thursday, December 24, 2026 – Christmas Eve: Stores close at 6 p.m."
-        - cells: { chain: "Publix", eve: "Stores close 7 p.m.", day: "Stores closed", year: "2026" }
-          src: 3
-          quote: "All stores will close at 7 p.m. on Christmas Eve and will be closed on Christmas Day, December 25."
-        - cells: { chain: "Costco", eve: "Hours vary by warehouse", day: "Warehouses closed", year: "2026" }
+        - cells: { chain: "Publix", day: "Stores closed", eve: "Stores close 7 p.m." }
+          src: 9
+          quote: "Closes at 7 p.m."
+        - cells: { chain: "Costco", day: "Warehouses closed", eve: "Hours vary by warehouse" }
           src: 4
-        - cells: { chain: "Sam's Club", eve: "Clubs close 6 p.m.", day: "Clubs closed", year: "Posted hours" }
+        - cells: { chain: "Sam's Club", day: "Clubs closed", eve: "Plus 8 a.m.-6 p.m.; Club 9 a.m.-6 p.m." }
           src: 5
           quote: "Christmas Eve: 8:00 a.m. - 6:00 p.m. (Plus members) 9:00 a.m. - 6:00 p.m. (Club members)"
-        - cells: { chain: "Safeway", eve: "Varies by store", day: "Varies by store", year: "2026" }
-          src: 6
-          quote: "our pharmacy keeps its own hours."
-        - cells: { chain: "Kroger", eve: "Reports differed", day: "Stores closed", year: "2025" }
-          src: 9
-          quote: "Kroger stores are closed on Christmas Day and will resume regular hours on Dec. 26."
-        - cells: { chain: "Rite Aid", eve: "No stores", day: "No stores", year: "2025" }
+        - cells: { chain: "Safeway, Albertsons, Acme, Vons", day: "Select stores open, reduced hours; pharmacies closed", eve: "Stores and pharmacies open, reduced hours" }
           src: 7
+          quote: "Select locations may be open with reduced hours. Pharmacies are closed."
+        - cells: { chain: "Kroger", day: "Stores closed", eve: "Reports differed" }
+          src: 10
+          quote: "Kroger stores will be closed on Christmas Day and will resume normal hours on Saturday, December 26."
+        - cells: { chain: "H-E-B", day: "Stores and pharmacies closed", eve: "Stores 6 a.m.-8 p.m." }
+          src: 10
+          quote: "All stores, pharmacies, curbside pickup and home delivery services will be closed on Christmas Day."
+        - cells: { chain: "Wegmans", day: "Stores closed", eve: "Stores close 6 p.m." }
+          src: 9
+        - cells: { chain: "Rite Aid", day: "No stores", eve: "No stores" }
+          src: 11
           quote: "All Rite Aid stores have now closed."
-      note: "Write your pharmacy's Dec. 24 and Dec. 25 hours here after you call or check its page."
-      unconfirmed:
-        - { label: "CVS 2026 Christmas hours", why: "CVS had not posted them as of Dec. 18, 2026; the sheet shows 2025 reports" }
-        - { label: "Kroger Christmas Eve 2026 closing time", why: "Not announced; the sheet shows 2025 reports, which differed" }
+      note: ["Hy-Vee, Meijer, Giant Eagle and Amazon Pharmacy hours are not confirmed."]
 hero:
   src: ../../../../assets/news/pharmacies-open-christmas-day-2026-cvs-walgreens-hours/pharmacies-open-christmas-day-2026-cvs-walgreens-hours.webp
   alt: "Rows of boxed generic medicines on pharmacy shelves, for pharmacies open Christmas Day 2026"
@@ -70,19 +71,19 @@ hero:
     source: "https://commons.wikimedia.org/wiki/File:Generic_medicines_with_the_yellow_G_stripe_on_pharmacy_shelves,_S%C3%A3o_Paulo.jpg"
     author: "Wilfredo Rodríguez (Wilfredor)"
 summary:
-  - "Walgreens says all its stores are open on Christmas Day, Friday, Dec. 25, 2026, and about 5,300 pharmacies are open from 9 a.m. to 5 p.m."
-  - "Walmart and Publix stores are closed on Dec. 25, and Costco lists Christmas Day as a closure; Walmart closes at 6 p.m. and Publix at 7 p.m. on Christmas Eve."
-  - "CVS had not posted 2026 hours; in 2025 its pharmacies were open on Christmas Eve, some with reduced hours."
-  - "Rite Aid closed its last stores in 2025, so it has no pharmacy hours to list."
+  - "CVS says its pharmacy locations are open on Christmas Day, Friday, Dec. 25, 2026, though hours may be reduced; call before you go."
+  - "Walgreens says all its stores are open and about 5,300 pharmacies are open from 9 a.m. to 5 p.m."
+  - "Walmart, Publix, Costco, Sam's Club, Kroger, H-E-B and Wegmans are closed on Dec. 25."
+  - "Safeway and Albertsons pharmacies are closed, although select stores are open with reduced hours."
 faq:
   - q: "Are 24-hour Walgreens stores open on Christmas?"
     a: "Walgreens says 24-hour stores and select other stores keep their regular hours on Christmas Day. The company's page does not say whether the pharmacy counter at a 24-hour store stays open, so call that store."
   - q: "Is the pharmacy inside Walmart open on Christmas Day?"
-    a: "Walmart says its stores are closed on Dec. 25, 2026, so the pharmacies inside them are closed too. On Christmas Eve, Walmart stores close at 6 p.m.; its page gives no separate pharmacy time."
+    a: "Walmart says its stores are closed on Dec. 25, 2026, so the pharmacies inside them are closed too. Its page listed a 6 p.m. store close for Christmas Eve and no separate pharmacy time."
   - q: "Is a CVS inside Target open on Christmas?"
-    a: "Target stores are closed on Christmas Day, so a CVS counter inside one is closed too. CVS has not posted its own 2026 holiday hours."
+    a: "Target stores are closed on Christmas Day, so a CVS counter inside one is closed too. Check the CVS store locator for a location outside Target."
   - q: "Is Kroger's pharmacy open on Christmas Day 2026?"
-    a: "Kroger had not posted 2026 hours that we could read. The Associated Press (AP) reported its stores closed on Christmas Day 2025, and Good Morning America reported the same."
+    a: "No. Kroger stores are closed on Christmas Day, ABC News and Newsweek report. Newsweek, citing a Kroger spokesperson, says normal hours resume Saturday, Dec. 26."
 sources:
   - title: "Walgreens Holiday Hub 2026"
     url: "https://corporate.walgreens.com/holiday-hub/"
@@ -103,32 +104,30 @@ sources:
     url: "https://help.samsclub.com/app/answers/detail/a_id/171"
     publisher: "Sam's Club"
     date: "2026-11-15"
-  - title: "How to order Christmas dinner at Safeway"
-    url: "https://www.safeway.com/shopping-guides/services-and-information/safeway/how-to-order-christmas-dinner-at-safeway-6hy8la"
-    publisher: "Safeway"
-    date: "2026-12-08"
+  - title: "Is CVS Open on Christmas Day 2026? Plus Holiday Hours"
+    url: "https://www.today.com/life/holidays/cvs-christmas-open-holiday-hours-2026-closed-rcna615176"
+    publisher: "Today.com"
+    date: "2026-12-25"
+  - title: "Stores Open on Christmas 2026: Walgreens, CVS, 7-Eleven and More"
+    url: "https://www.today.com/life/holidays/stores-open-christmas-2026-rcna615006"
+    publisher: "Today.com"
+    date: "2026-12-24"
+  - title: "What's open, closed on Christmas Day 2026? What to know about pharmacies, grocery stores and more"
+    url: "https://abc7.com/post/whats-open-christmas-day-2026-closed-what-know-pharmacies-grocery-stores-more/20166355/"
+    publisher: "ABC7 Los Angeles"
+    date: "2026-12-24"
+  - title: "Grocery store holiday hours: Which retailers are open and closed this Christmas"
+    url: "https://abcnews.com/GMA/Food/Grocery-stores-open-Christmas-2026/story?id=139013162"
+    publisher: "ABC News"
+    date: "2026-12-21"
+  - title: "What Grocery Stores Are Open on Christmas Eve and Christmas Day?"
+    url: "https://www.newsweek.com/grocery-stores-open-christmas-2026-12831436"
+    publisher: "Newsweek"
+    date: "2026-12-24"
   - title: "Rite Aid closes all remaining stores after 63 years in business"
     url: "https://www.abc7.com/post/rite-aid-closes-remaining-stores-more-60-years-business/17937848/"
     publisher: "ABC7"
     date: "2025-10-06"
-  - title: "Are CVS, Walgreens open Christmas Eve 2025? Details on pharmacies"
-    url: "https://www.yahoo.com/news/articles/cvs-walgreens-open-christmas-eve-200146331.html"
-    publisher: "USA Today via Yahoo"
-    date: "2025-12-22"
-  - title: "Here's what's open (and closed) on Christmas Day 2025"
-    url: "https://fortune.com/2025/12/22/stores-open-and-closed-christmas-day-2025/"
-    publisher: "The Associated Press via Fortune"
-    date: "2025-12-22"
-  - title: "Here's What to Know About CVS' 2025 Christmas Hours"
-    url: "https://www.aol.com/articles/heres-know-cvs-2025-christmas-075500700.html"
-    publisher: "Parade via AOL"
-    date: "2025-12-23"
-  - title: "Stores open on Christmas Day: grocery store, post office, CVS hours"
-    url: "https://abc7news.com/stores-open-on-christmas-day-grocery-store-post-office-cvs-hours/12611806/"
-    publisher: "ABC7 News"
-  - title: "Holiday grocery store hours: what's open on Christmas and New Year's"
-    url: "https://goodmorningamerica.com/food/story/holiday-grocery-store-hours-retailers-open-christmas-new-128616559"
-    publisher: "Good Morning America"
   - title: "2026 Holiday Shopping at Target: Answers to Guests' Most Frequently Asked Questions"
     url: "https://corporate.target.com/press/fact-sheet/2026/11/holiday-shopping-information"
     publisher: "Target"
@@ -142,51 +141,55 @@ related: [is-walgreens-open-christmas-day-2026-christmas-eve-hours, is-cvs-open-
 downloads:
   - group: "Pharmacies Open Christmas Day 2026 printables"
     title: "Pharmacies Open Christmas Day 2026: Hours by Chain"
-    description: "One-page checklist of pharmacy chain hours for Christmas Eve, Dec. 24, and Christmas Day, Dec. 25, 2026, with the year of every value."
+    description: "One-page table of pharmacy chain hours for Christmas Day, Dec. 25, and Christmas Eve, Dec. 24, 2026, with a line for your pharmacy."
     preview: ../../../../assets/news/pharmacies-christmas-2026/pharmacies-open-christmas-day-2026-checklist.png
-    alt: "Printable table of pharmacies open on Christmas Day 2026 with each chain's Christmas Eve and Christmas Day status and the year of the value"
+    alt: "Printable table of pharmacies open on Christmas Day 2026 with each chain's Christmas Day and Christmas Eve status"
     pdf: "/news/downloads/pharmacies-christmas-2026/pharmacies-open-christmas-day-2026-checklist.pdf"
     png: "/news/downloads/pharmacies-christmas-2026/pharmacies-open-christmas-day-2026-checklist.png"
     pages: 1
 draft: false
 ---
 
-**Walgreens says about 5,300 of its pharmacies will be open 9 a.m. to 5 p.m. on Christmas Day, Friday, Dec. 25, 2026, and that all its stores will open.** Walmart, Publix and Costco are closed that day, and CVS had not posted 2026 hours as of Dec. 18. Values from last year are marked 2025.
+**CVS pharmacy locations are open today, Christmas Day, Friday, Dec. 25, 2026, though hours may be reduced, and Walgreens says about 5,300 of its pharmacies are open from 9 a.m. to 5 p.m.** A CVS spokesperson told Today.com: "CVS Pharmacy locations will be open on Christmas Day, although some stores and/or pharmacies may have reduced hours." Call before you go.
 
-## Pharmacy hours on Christmas Eve and Christmas Day by chain
+## Pharmacy hours on Christmas Day and Christmas Eve by chain
 
-Each chain name links to the page behind its row.
+Each chain name links to a source for its row.
 
-| Chain | Christmas Eve, Thu., Dec. 24 | Christmas Day, Fri., Dec. 25 | Source and year |
+| Chain | Christmas Day, Fri., Dec. 25 | Christmas Eve, Thu., Dec. 24 | Source and year |
 |---|---|---|---|
-| [Walgreens](https://corporate.walgreens.com/holiday-hub/) | Stores open regular hours; no pharmacy hours given | All stores open; about 5,300 pharmacies 9 a.m.-5 p.m. | Walgreens Holiday Hub, 2026 |
-| [CVS](https://www.yahoo.com/news/articles/cvs-walgreens-open-christmas-eve-200146331.html) | Not yet announced; open, some pharmacies reduced hours (2025) | Not yet announced; open, hours vary (2025) | USA Today, Parade, 2025 |
-| [Walmart](https://corporate.walmart.com/askwalmart/what-are-walmarts-holiday-2026-store-hours) | Stores close 6 p.m. | Stores closed | Walmart holiday hours page, 2026 |
-| [Publix](https://www.publix.com/pages/holiday-store-hours) | Stores close 7 p.m. | Stores closed | Publix holiday hours page, 2026 |
-| [Costco](https://customerservice.costco.com/app/answers/detail/a_id/701/~/what-are-costcos-holiday-closures) | Hours vary by warehouse | Warehouses closed | Costco closure list, 2026 |
-| [Sam's Club](https://help.samsclub.com/app/answers/detail/a_id/171) | 8 a.m.-6 p.m. Plus, 9 a.m.-6 p.m. Club | Clubs closed | Sam's Club posted hours, no year named |
-| [Safeway](https://www.safeway.com/shopping-guides/services-and-information/safeway/how-to-order-christmas-dinner-at-safeway-6hy8la) | Varies by store; pharmacy keeps its own hours | Varies by store; pharmacy keeps its own hours | Safeway shopping guide, 2026 |
-| [Kroger](https://fortune.com/2025/12/22/stores-open-and-closed-christmas-day-2025/) | Not yet announced; 2025 reports differed | Not yet announced; stores closed (2025) | The Associated Press, Good Morning America, 2025 |
+| [CVS](https://www.today.com/life/holidays/cvs-christmas-open-holiday-hours-2026-closed-rcna615176) | Pharmacy locations open; hours may be reduced | Pharmacy locations open; hours may be reduced | CVS statements to Today.com, 2026 |
+| [Walgreens](https://corporate.walgreens.com/holiday-hub/) | All stores open; about 5,300 pharmacies 9 a.m.-5 p.m. | Stores open regular hours; many pharmacies open, hours vary | Walgreens Holiday Hub, 2026 |
+| [Walmart](https://corporate.walmart.com/askwalmart/what-are-walmarts-holiday-2026-store-hours) | Stores closed | Stores close 6 p.m. | Walmart, 2026 |
+| [Publix](https://www.publix.com/pages/holiday-store-hours) | Stores closed | Stores close 7 p.m. | Publix (Dec. 25); ABC News, Newsweek (Dec. 24), 2026 |
+| [Costco](https://customerservice.costco.com/app/answers/detail/a_id/701/~/what-are-costcos-holiday-closures) | Warehouses closed | Hours vary by warehouse | Costco closure list, 2026 |
+| [Sam's Club](https://help.samsclub.com/app/answers/detail/a_id/171) | Clubs closed | 8 a.m.-6 p.m. Plus, 9 a.m.-6 p.m. Club | Sam's Club; ABC News, Newsweek, 2026 |
+| [Safeway, Albertsons, Acme, Vons](https://www.today.com/life/holidays/stores-open-christmas-2026-rcna615006) | Select stores open, reduced hours; pharmacies closed | Stores and pharmacies open, reduced hours | Today.com, Newsweek, 2026 |
+| [Kroger](https://www.newsweek.com/grocery-stores-open-christmas-2026-12831436) | Stores closed | Reports differed | Newsweek, ABC News, 2026 |
+| [H-E-B](https://www.newsweek.com/grocery-stores-open-christmas-2026-12831436) | Stores and pharmacies closed | Stores 6 a.m.-8 p.m. | Newsweek, ABC News, 2026 |
+| [Wegmans](https://abcnews.com/GMA/Food/Grocery-stores-open-Christmas-2026/story?id=139013162) | Stores closed | Stores close 6 p.m. | ABC News, Newsweek, 2026 |
 | [Rite Aid](https://www.abc7.com/post/rite-aid-closes-remaining-stores-more-60-years-business/17937848/) | No stores | No stores | ABC7, 2025 |
 
-Walgreens' page says "All Walgreens stores will be open regular hours" on Dec. 24 and gives no separate pharmacy time, so confirm the pharmacy line for your store. Walmart's and Publix's pages give store times, not pharmacy times. Costco's closure list names Christmas Day, and Costco warehouse pages show it as closed. A San Francisco warehouse page shows 10 a.m. to 5 p.m. on Dec. 24 as one example, and other warehouses vary. Sam's Club's page names no year. H-E-B, Hy-Vee, Wegmans, Meijer, Giant Eagle, Albertsons and Amazon Pharmacy have not announced Christmas 2026 pharmacy hours that we could confirm.
-
-## Is Walgreens pharmacy open on Christmas Day 2026?
-
-Yes, at about 5,300 locations. Walgreens' Holiday Hub says: "All Walgreens stores will be open." It adds that 24-hour stores and select other stores keep regular hours, that all other stores are open 8 a.m. to 6 p.m., and that "about 5,300 pharmacies will also be open from 9 a.m.-5 p.m." That means many open stores will have a closed pharmacy counter. Our [Walgreens Christmas hours story](/news/is-walgreens-open-christmas-day-2026-christmas-eve-hours/) has more on the store hours.
+For Christmas Eve at Kroger, ABC News reported that stores close at 6 p.m. and pharmacies at 5 p.m., while Newsweek quoted a Kroger spokesperson saying stores "will operate during regular hours on Christmas Eve, with few exceptions." We have not confirmed Christmas 2026 pharmacy hours for Hy-Vee, Meijer, Giant Eagle or Amazon Pharmacy.
 
 ## Is CVS pharmacy open on Christmas Day 2026?
 
-CVS has not announced. In 2025, Parade reported "CVS is open on Christmas," and ABC7 in San Francisco reported CVS open with varying hours. USA Today reported that CVS pharmacies were open on Christmas Eve 2025, though some stores and pharmacies had reduced hours. Target is closed on Christmas Day, so a CVS counter inside a Target store is closed too. The [CVS Christmas hours story](/news/is-cvs-open-christmas-day-2026-christmas-eve-hours/) tracks any 2026 notice.
+Yes. CVS says its pharmacy locations are open, with possible reduced hours, and it has published no clock times for the day. The spokesperson recommends calling the store or checking the CVS store locator. ABC7 Los Angeles also advises: "Store hours vary by location. Call for pharmacy hours." On Christmas Eve, Today.com reported the same CVS position: "Pharmacy locations will be open on Christmas Eve and Christmas Day, although some stores and/or pharmacies may have reduced hours." Target is closed on Christmas Day, so a CVS counter inside a Target store is closed too. See also [CVS Christmas hours](/news/is-cvs-open-christmas-day-2026-christmas-eve-hours/).
+
+## Is Walgreens pharmacy open on Christmas Day 2026?
+
+Yes, at about 5,300 locations. Walgreens' Holiday Hub says: "All Walgreens stores will be open." It adds: "24-hour stores and select other stores will maintain regular hours. All other stores will be open 8 a.m.–6 p.m. About 5,300 pharmacies will also be open from 9 a.m.–5 p.m." A question-and-answer section on the same page gives 5,500 for Christmas Day and New Year's Day. An open store does not guarantee an open pharmacy counter, so call first. Our [Walgreens Christmas hours story](/news/is-walgreens-open-christmas-day-2026-christmas-eve-hours/) has more on the store hours.
 
 ## Which pharmacies are closed on Christmas Day 2026?
 
-Walmart says its stores are closed on Friday, Dec. 25, so its in-store pharmacies are closed. Publix says its stores are closed that day, and Costco lists Christmas Day as a closure. Sam's Club's posted schedule shows clubs closed. Kroger's stores were closed on Christmas Day 2025, per the AP and Good Morning America, and it has not posted 2026 hours. Rite Aid closed its last stores in 2025, according to ABC7 and the company's website. The same closures apply to groceries; see [grocery stores open on Christmas Day 2026](/news/grocery-stores-open-christmas-day-2026-by-chain/).
+Walmart says its stores are closed, so its in-store pharmacies are closed. Publix says: "All stores will be closed on Christmas Day, December 25." Costco lists Christmas Day as a closure, and Sam's Club clubs are closed, according to ABC News and Newsweek. Kroger stores are closed and resume normal hours Saturday, Dec. 26, Newsweek reports. Newsweek also reports that all H-E-B stores and pharmacies are closed, and Wegmans is closed too.
+
+Safeway, Albertsons, Acme and Vons pharmacies are closed, though select stores are open with reduced hours, according to Today.com. Albertsons Companies told Newsweek that the same applies to Pavilions. Rite Aid closed its last stores in 2025, according to ABC7. For food shopping, see [grocery stores open on Christmas Day 2026](/news/grocery-stores-open-christmas-day-2026-by-chain/).
 
 ## What to do if you need a prescription on Christmas Day
 
-Call your pharmacy before Thursday, Dec. 24 and ask whether its counter is open on Dec. 24 and Dec. 25 and until what time. If it is closed, ask whether another location nearby is open. Walgreens publishes a store locator, and the Holiday Hub says 24-hour stores keep regular hours, so ask a 24-hour store whether its pharmacy is staffed. Safeway says its pharmacy keeps its own hours. For anything urgent, talk to your doctor or pharmacist.
+Call your pharmacy before you go and ask whether its counter is open today and until what time. If it is closed, ask whether another location nearby is open. CVS and Walgreens have store locators. For anything urgent, talk to your doctor or pharmacist.
 
 ## Free printable: pharmacy hours by chain for Christmas 2026
 
-The printable lists nine chains with Dec. 24 and Dec. 25 hours and the year of each value, on one US Letter page, with a line to write your pharmacy's hours. Mark Christmas Day, [Friday, Dec. 25](/when-is/christmas-day/), on the [December 2026 printable calendar](/december-calendars.html).
+The printable lists Dec. 25 and Dec. 24 status by chain on one US Letter page, with room to write your pharmacy's hours. Mark Christmas Day, [Friday, Dec. 25](/when-is/christmas-day/), on the [December 2026 printable calendar](/december-calendars.html).
