@@ -7,7 +7,8 @@ Why: the platform re-reads prices in a paced job that takes about five days for 
 today's price when the page opens, but the page a crawler reads, the product cards and the ChatGPT feed show the stored one.
 Every price written here was read from Amazon in the same run. `price_checked_at` cannot be set through the API, so the page keeps
 the older check date until the platform's own job comes by. Differences under 2% are left to that job.
-About 3 minutes of reading (150 list calls and 1 Amazon call per 10 differing products), then 1 write a second."""
+Run it after stock_pass.py: that pass has just read every price (audit/amazon-now.json), so only the differing ones are asked
+again. 150 list calls, then one write a second."""
 import json, os, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from fs import ROOT, WORK, call  # noqa: E402
@@ -18,7 +19,6 @@ def api(m, p, b=None):
     for _ in range(8):
         try: s, r = call(m, p, b)
         except Exception: time.sleep(8); continue
-        time.sleep(1.02)
         if s != 429: return s, r
         time.sleep(20)
     return s, r
@@ -26,7 +26,9 @@ def api(m, p, b=None):
 
 def main():
     m = json.load(open(ROOT / 'shop/data/state/asin-map.json')); live = {v['asin'] for v in m.values() if v.get('asin')}
-    seen = json.load(open(WORK / 'depot' / 'listings.json')) if (WORK / 'depot' / 'listings.json').exists() else {}
+    day = WORK / 'audit' / 'amazon-now.json'; old = WORK / 'depot' / 'listings.json'      # today's stock pass, or an earlier full read
+    seen = json.load(open(day)) if day.exists() else {}
+    seen = seen['prices'] if seen.get('day') == time.strftime('%Y-%m-%d', time.gmtime()) else json.load(open(old)) if old.exists() else {}
     offers, n = {}, 1
     while True:
         s, r = api('GET', f'offers?per_page=100&page={n}&merchant=amazon')
@@ -35,6 +37,7 @@ def main():
             if a in live and o.get('enabled') and o.get('price') and not o.get('price_hidden'): offers[a] = (o['id'], float(o['price']), float(o['price_full'] or 0), (o.get('price_checked_at') or '')[:10])
         if n >= r['meta']['last_page']: break
         n += 1
+    (WORK / 'offers-now.json').write_text(json.dumps(offers))   # what the shop stored, with the day the platform checked it
     gap = lambda a, p: abs(offers[a][1] - p) / p
     # an earlier read picks the candidates; without one every offer is asked again
     ask = [a for a in offers if not seen.get(a) or (seen[a].get('price') and gap(a, float(seen[a]['price'])) >= .02)]

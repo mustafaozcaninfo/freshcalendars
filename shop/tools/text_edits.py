@@ -62,7 +62,7 @@ def check(files, D=None):
                     if '\u2014' in t or '!' in t: e.append('em dash or exclamation mark')
                     dl = set(links_ok(x.get('new') or '', D)); e += [f'dead link {u}' for u in dl]
                     for tag in ('p', 'table', 'tr', 'td', 'div', 'h2', 'h3', 'ul', 'li', 'a', 'tbody'):
-                        if len(re.findall(f'<{tag}\\b', new)) - len(re.findall(f'</{tag}>', new)) != len(re.findall(f'<{tag}\\b', cur)) - len(re.findall(f'</{tag}>', cur)): e.append(f'<{tag}> no longer balanced')
+                        if len(re.findall(f'<{tag}\\b', new)) - len(re.findall(f'</{tag}>', new)) not in (0, len(re.findall(f'<{tag}\\b', cur)) - len(re.findall(f'</{tag}>', cur))): e.append(f'<{tag}> no longer balanced')
                     if fl == 'meta_description' and k != 'product' and not 100 <= len(new) <= 160: e.append(f'meta_description {len(new)} characters')
                     lo, hi = LEN.get((k, fl), (0, 1e9))
                     if not lo <= len(new) <= hi: e.append(f'{fl} {len(new)} characters ({lo}-{hi})')
@@ -87,36 +87,40 @@ def api(m, p, b=None):
     for _ in range(8):
         try: s, r = call(m, p, b)
         except Exception: time.sleep(8); continue
-        time.sleep(1.05)
         if s != 429: return s, r
         time.sleep(20)
     return s, r
 
 
-def fresh(kind, ids):
-    """The live records of one kind, 100 a request, read right before they are written; products are read one by one."""
-    out, n = {}, 1
-    while kind != 'product':
-        s, r = api('GET', f'{PATHS[kind]}?per_page=100&page={n}')
-        out.update({x['id']: x for x in r['data'] if x['id'] in ids})
-        if n >= ((r.get('meta') or {}).get('last_page') or 1) or len(out) == len(ids): break
-        n += 1
-    return out
+def reads(G):
+    """The live pages to be written, read just before their turn: a page of the shop's list (100 records) at a time, so that a
+    record is at most two minutes old when it is written and costs one request, not two. A few pages are read one by one."""
+    for kind in ('product', 'article', 'category', 'brand', 'page'):
+        want = [i for k, i in G if k == kind]
+        if len(want) < 12:
+            for i in want:
+                s, r = api('GET', f'{PATHS[kind]}/{i}'); yield kind, i, (r.get('data') or None) if s == 200 else None
+            continue
+        left, n = set(want), 1
+        while left:
+            s, r = api('GET', f'{PATHS[kind]}?per_page=100&page={n}')
+            for o in r.get('data') or []:
+                if o['id'] in left: left.discard(o['id']); yield kind, o['id'], o
+            if n >= ((r.get('meta') or {}).get('last_page') or 1): break
+            n += 1
+        for i in left: s, r = api('GET', f'{PATHS[kind]}/{i}'); yield kind, i, (r.get('data') or None) if s == 200 else None
 
 
 def apply(files, write):
-    G = collections.OrderedDict(); rec, done, skip = [], 0, 0
+    G = collections.OrderedDict(); rec, done, skip, seen = [], 0, 0, 0
     for f in files:
         E = json.load(open(f))
         for x in (E['edits'] if isinstance(E, dict) else E): G.setdefault((x['kind'], x['id']), []).append(x)
     name = ROOT / 'shop/data/state' / f"text-edits-{dt.datetime.now(dt.timezone.utc):%Y-%m-%d-%H%M%S}.json.gz"
     def keep(): name.write_bytes(gzip.compress((json.dumps(rec, indent=0, ensure_ascii=False) + '\n').encode()))
-    keys = sorted(G, key=lambda z: ['product', 'article', 'category', 'brand', 'page'].index(z[0])); live = {}
-    for n, (k, i) in enumerate(keys):
-        E = G[(k, i)]
-        if k != 'product' and (k, i) not in live and not any(z[0] == k for z in live): live.update({(k, a): o for a, o in fresh(k, {z[1] for z in keys if z[0] == k}).items()})
-        o = live.get((k, i))
-        if o is None or any(x['field'] not in o for x in E): s, r = api('GET', f'{PATHS[k]}/{i}'); o = (r.get('data') or {}) if s == 200 else None
+    for k, i, o in reads(G):
+        E = G[(k, i)]; seen += 1
+        if o and any(x['field'] not in o for x in E): s, r = api('GET', f'{PATHS[k]}/{i}'); o = (r.get('data') or None) if s == 200 else None
         if not o: print('skip: not readable', k, i, flush=True); skip += len(E); continue
         body, used = {}, []
         for x in E:
@@ -128,7 +132,8 @@ def apply(files, write):
             s, r = api('PATCH', f'{PATHS[k]}/{i}', body)
             if s != 200: print('FAILED', k, i, s, json.dumps(r)[:200], flush=True); skip += len(used); continue
             rec.append({'kind': k, 'id': i, 'slug': o.get('slug'), 'edits': used})
-            if len(rec) % 20 == 0: keep(); print(k, len(rec), 'of', len(keys), 'pages written', flush=True)
+            if len(rec) % 25 == 0: keep()
+            if len(rec) % 100 == 0: print(k, len(rec), 'of', len(G), 'pages written', flush=True)
         done += len(used)
     if write: keep(); print('cache', call('POST', 'store/clear-cache')[0], '| record', name.relative_to(ROOT))
     print(f'{len(G)} pages, {done} edits', 'written' if write else 'would be written', f'| skipped {skip}')

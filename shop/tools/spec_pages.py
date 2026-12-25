@@ -38,7 +38,9 @@ def spec(p):
             m = re.search(rx, src)
             if m and lo <= int(m.group(1)) <= hi: return int(m.group(1))
     s['gsm'] = num(r'(\d{2,3})\s?(?:gsm|g/m2|g/m²|g/㎡|g/sm)', 50, 400)
-    s['pages'] = num(r'(\d{2,4})\s*(?:numbered |lined |dotted |thick |blank |ruled )?pages', 20, 1500)
+    pg = r'(\d{2,4})\s*(?:numbered |lined |dotted |thick |blank |ruled )?pages'
+    m = re.search(pg, t) or next((x for x in re.finditer(pg, l) if int(x.group(1)) >= 60 or not re.search(r'lined|dotted|blank|ruled|numbered', x.group(0))), None)
+    s['pages'] = int(m.group(1)) if m and 20 <= int(m.group(1)) <= 1500 else None   # "24 lined pages" in a planner are its notes pages, not the book
     s['pack'] = num(r'(\d{2,4})\s*(?:-\s*)?(?:pack|count|pcs|pieces|cards|ct)\b', 6, 5000) or num(r'(?:set|pack|box) of (\d{2,4})', 6, 5000)
     SZ = {'a5': r'\ba5\b', 'a6': r'\ba6\b', 'a4': r'\ba4\b', 'b5': r'\bb5\b', 'b6': r'\bb6\b', 'letter': r'8\.5\s?["”″\'’]*\s?[x×]\s?11(?![.\d])', 'pocket': r'\bpocket[- ]size|3\.5\s?["”″]?\s?x\s?5\.5'}
     # The title decides. The bullets count only when they name one size and the title states no other measure:

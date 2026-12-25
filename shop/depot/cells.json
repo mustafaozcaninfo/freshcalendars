@@ -86,6 +86,11 @@
    "belongs": "what the category name \"Beach and Ocean Calendars for 2027\" says",
    "order": 1
   },
+  "bird-calendars": {
+   "cid": 296,
+   "belongs": "what the category name \"Bird Calendars for 2027\" says",
+   "order": 1
+  },
   "budget-planners": {
    "cid": 23,
    "belongs": "what the category name \"Budget Planners\" says",
@@ -99,6 +104,11 @@
   "calendars-by-theme": {
    "cid": 334,
    "belongs": "what the category name \"2027 Calendars by Theme\" says",
+   "order": 1
+  },
+  "car-and-truck-calendars": {
+   "cid": 149,
+   "belongs": "what the category name \"Car and Truck Calendars\" says",
    "order": 1
   },
   "clocks-and-digital-calendars": {
@@ -172,6 +182,11 @@
   "farm-and-tractor-calendars": {
    "cid": 298,
    "belongs": "what the category name \"Farm and Tractor Calendars for 2027\" says",
+   "order": 1
+  },
+  "five-year-monthly-planners": {
+   "cid": 276,
+   "belongs": "what the category name \"Five-Year Monthly Planners\" says",
    "order": 1
   },
   "gardening-calendars": {

@@ -42,7 +42,7 @@ def main(depot):
         # until Dec. 2026 a dated planner also sat in "2027 Planners"; since the splits its title says so
         if re.search('planner|appointment', ' '.join(own)) and re.search(r'2027', l['title'] or '') and 'dated-planners' not in own: own.append('dated-planners')
         out.append({'id': p['id'], 'slug': p['slug'], 'title': p['title'], 'link_title': p.get('link_title'), 'author_rating': float(p['author_rating']) if p.get('author_rating') else None, 'categories': [{'slug': s} for s in own],
-                    'offers': [{'enabled': 1, 'title': l['title'] or '', 'features': l['features'], 'price': l['price'], 'price_full': l.get('was'), 'stock_available': l['stock'] in ('IN_STOCK', 'IN_STOCK_SCARCE'), 'price_checked_at': day}]})
+                    'offers': [{'enabled': 1, 'currency': 'USD', 'title': l['title'] or '', 'features': l['features'], 'price': l['price'], 'price_full': l.get('was'), 'stock_available': l['stock'] in ('IN_STOCK', 'IN_STOCK_SCARCE'), 'price_checked_at': day}]})
     (WORK / 'audit').mkdir(exist_ok=True); json.dump(out, open(WORK / 'audit/products-now.json', 'w')); print(len(out), 'of', len(P), 'products with a listing')
 
 
