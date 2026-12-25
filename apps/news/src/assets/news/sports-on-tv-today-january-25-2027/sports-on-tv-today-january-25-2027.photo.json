@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:3637b200-b87a-4e64-9f74-8ca41c40e3f3",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "NBA Finals @ TD Garden - HDR 2 of Exterior (4697677236)",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=93960671",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/8/81/NBA_Finals_%40_TD_Garden_-_HDR_2_of_Exterior_%284697677236%29.jpg",
+  "width": 4317,
+  "height": 2744,
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "thumb": "https://api.openverse.org/v1/images/3637b200-b87a-4e64-9f74-8ca41c40e3f3/thumb/",
+  "author": "Eric Kilby from Somerville, MA, USA",
+  "authorUrl": "https://www.flickr.com/people/8749778@N06",
+  "ok": true,
+  "slug": "sports-on-tv-today-january-25-2027",
+  "fetchedAt": "2026-12-25T03:40:40.206Z",
+  "original": "4317×2744",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: Eric Kilby from Somerville, MA, USA / wikimedia, cropped, edited",
+  "overlay": true
+}

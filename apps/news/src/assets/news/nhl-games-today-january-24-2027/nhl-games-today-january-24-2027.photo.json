@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:f2e828e3-f538-423f-bccd-375e639fb1a5",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Prudential Center - Newark Skyline (55183937688)",
+  "page": "https://commons.wikimedia.org/wiki/Special:Redirect/page/187911504",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Prudential_Center_-_Newark_Skyline_%2855183937688%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "width": 9504,
+  "height": 5346,
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "thumb": "https://api.openverse.org/v1/images/f2e828e3-f538-423f-bccd-375e639fb1a5/thumb/",
+  "author": "ajay_suresh",
+  "authorUrl": "https://www.flickr.com/people/83136374@N05",
+  "ok": true,
+  "slug": "nhl-games-today-january-24-2027",
+  "fetchedAt": "2026-12-25T03:40:30.667Z",
+  "original": "9504×5346",
+  "output": "2400×1350",
+  "cropped": false,
+  "credit": "Photo: ajay_suresh / wikimedia, edited",
+  "overlay": true
+}
