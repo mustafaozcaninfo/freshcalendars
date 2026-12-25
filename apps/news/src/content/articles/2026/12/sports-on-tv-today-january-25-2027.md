@@ -120,7 +120,7 @@ The NHL schedule feed, read Dec. 24, 2026, gives Carolina at Ottawa at 7:30 p.m.
 
 Two games start at 7 p.m. ET. Pittsburgh at Detroit shows DSN for the Red Wings and SN-PIT for the Penguins. Seattle at New York shows MSG for the Rangers; the Kraken side has Prime Video, KING and KONG, so that Prime Video listing is a market one.
 
-Minnesota at Utah closes the hockey at 9 p.m. ET. The feed gives Mammoth+ and Utah16 on the home side, Wild+ and MINNHL for the visitors, and TVAS in Canada. Outside the teams' areas, check local listings for the three games without a U.S. national channel.
+Minnesota at Utah closes the hockey at 9 p.m. ET. The feed gives Mammoth+ and Utah16 on the home side, Wild+ and MINNHL for the visitors, and TVAS in Canada. Outside the teams' areas, check local listings for the three games without a U.S. national channel. All four puck drops are also listed in [NHL games on Jan. 25](/news/nhl-games-today-january-25-2027/).
 
 ## Australian Open match times for U.S. TV are not posted
 
