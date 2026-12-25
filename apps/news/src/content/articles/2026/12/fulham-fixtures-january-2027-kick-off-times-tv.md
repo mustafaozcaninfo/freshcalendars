@@ -80,7 +80,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "printable weekly calendar"
-related: [brighton-fixtures-january-2027-kick-off-times-tv, newcastle-fixtures-january-2027-kick-off-times-tv, premier-league-fixtures-january-16-18-2027-kickoff-times-tv]
+related: [brighton-fixtures-january-2027-kick-off-times-tv, fulham-fixtures-february-2027-kick-off-times-tv, premier-league-fixtures-january-16-18-2027-kickoff-times-tv]
 downloads:
   - group: "Fulham Fixtures printables"
     title: "Fulham Fixtures, January 2027"

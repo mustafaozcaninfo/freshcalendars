@@ -93,7 +93,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "printable weekly calendar"
-related: [newcastle-fixtures-january-2027-kick-off-times-tv, chelsea-fixtures-january-2027-kick-off-times-tv, premier-league-fixtures-january-23-25-2027-kickoff-times-tv]
+related: [newcastle-fixtures-january-2027-kick-off-times-tv, sunderland-fixtures-february-2027-kick-off-times-tv, premier-league-fixtures-january-23-25-2027-kickoff-times-tv]
 downloads:
   - group: "Sunderland Fixtures printables"
     title: "Sunderland Fixtures, January 2027"
