@@ -87,7 +87,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "printable weekly calendar"
-related: [brighton-fixtures-january-2027-kick-off-times-tv, everton-fixtures-january-2027-kick-off-times-tv, crystal-palace-fixtures-january-2027-kick-off-times-tv]
+related: [brighton-fixtures-january-2027-kick-off-times-tv, brentford-fixtures-february-2027-kick-off-times-tv, crystal-palace-fixtures-january-2027-kick-off-times-tv]
 downloads:
   - group: "Brentford Fixtures printables"
     title: "Brentford Fixtures, January 2027"
