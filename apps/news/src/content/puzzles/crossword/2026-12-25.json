@@ -1,0 +1,1104 @@
+{
+ "editor": "Will Shortz",
+ "publicationDate": "2026-12-25",
+ "constructors": [
+  "Peter Gorman"
+ ],
+ "width": 15,
+ "height": 15,
+ "cells": [
+  "N",
+  "I",
+  "C",
+  "E",
+  "T",
+  "O",
+  "H",
+  "A",
+  "V",
+  "E",
+  null,
+  "U",
+  "P",
+  "C",
+  "S",
+  "A",
+  "S",
+  "T",
+  "R",
+  "O",
+  "N",
+  "O",
+  "M",
+  "E",
+  "R",
+  null,
+  "S",
+  "H",
+  "O",
+  "O",
+  "T",
+  "E",
+  "R",
+  "M",
+  "L",
+  "I",
+  "M",
+  "I",
+  "T",
+  "S",
+  null,
+  "M",
+  "O",
+  "L",
+  "T",
+  "E",
+  "E",
+  "L",
+  null,
+  "L",
+  "O",
+  "E",
+  "S",
+  "S",
+  null,
+  "C",
+  "A",
+  "N",
+  "D",
+  "O",
+  null,
+  null,
+  null,
+  "M",
+  "E",
+  "N",
+  "D",
+  null,
+  null,
+  "C",
+  "A",
+  "D",
+  "E",
+  "T",
+  "S",
+  null,
+  "S",
+  "A",
+  "I",
+  "D",
+  "Y",
+  "E",
+  "S",
+  null,
+  "O",
+  "N",
+  "E",
+  "C",
+  "U",
+  "P",
+  "S",
+  "T",
+  "E",
+  "T",
+  null,
+  null,
+  "P",
+  "A",
+  "R",
+  "M",
+  "A",
+  null,
+  "A",
+  "R",
+  "E",
+  "N",
+  "O",
+  "R",
+  "T",
+  "H",
+  "P",
+  "O",
+  "L",
+  "E",
+  "A",
+  "L",
+  "A",
+  "S",
+  "K",
+  "A",
+  "O",
+  "N",
+  "O",
+  null,
+  "E",
+  "A",
+  "T",
+  "U",
+  "P",
+  null,
+  null,
+  "P",
+  "E",
+  "E",
+  "K",
+  "W",
+  "E",
+  "S",
+  "L",
+  "E",
+  "Y",
+  null,
+  "D",
+  "E",
+  "B",
+  "U",
+  "S",
+  "S",
+  "Y",
+  null,
+  "S",
+  "H",
+  "O",
+  "A",
+  "L",
+  "S",
+  null,
+  null,
+  "L",
+  "O",
+  "N",
+  "E",
+  null,
+  null,
+  null,
+  "H",
+  "E",
+  "L",
+  "M",
+  "S",
+  null,
+  "A",
+  "T",
+  "L",
+  "A",
+  "S",
+  null,
+  "L",
+  "O",
+  "A",
+  "O",
+  "N",
+  "C",
+  "E",
+  null,
+  "F",
+  "R",
+  "E",
+  "E",
+  "R",
+  "E",
+  "F",
+  "I",
+  "L",
+  "L",
+  "E",
+  "G",
+  "A",
+  "N",
+  null,
+  "A",
+  "G",
+  "E",
+  "N",
+  "D",
+  "A",
+  "I",
+  "T",
+  "E",
+  "M",
+  "D",
+  "E",
+  "N",
+  "T",
+  null,
+  "D",
+  "O",
+  "N",
+  "T",
+  "S",
+  "T",
+  "R",
+  "E",
+  "S",
+  "S"
+ ],
+ "clues": [
+  {
+   "direction": "Across",
+   "label": "1",
+   "text": "Unnecessary, perhaps, but still …",
+   "cells": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "11",
+   "text": "They come in bars, for short",
+   "cells": [
+    11,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "15",
+   "text": "Star-struck sort?",
+   "cells": [
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "16",
+   "text": "\"Out!\"",
+   "cells": [
+    26,
+    27,
+    28,
+    29
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "17",
+   "text": "Running obstacles?",
+   "cells": [
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "18",
+   "text": "What lobsters do multiple times as they grow",
+   "cells": [
+    41,
+    42,
+    43,
+    44
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "19",
+   "text": "Manet's \"___ and Red Mullet\" (1864)",
+   "cells": [
+    45,
+    46,
+    47
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "20",
+   "text": "Fertile sediment",
+   "cells": [
+    49,
+    50,
+    51,
+    52,
+    53
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "21",
+   "text": "\"Sure thing!\"",
+   "cells": [
+    55,
+    56,
+    57,
+    58,
+    59
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "22",
+   "text": "Fix",
+   "cells": [
+    63,
+    64,
+    65,
+    66
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "23",
+   "text": "Norwich University athletes",
+   "cells": [
+    69,
+    70,
+    71,
+    72,
+    73,
+    74
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "24",
+   "text": "Became affianced, say",
+   "cells": [
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "27",
+   "text": "Equivalent of two sticks of butter",
+   "cells": [
+    84,
+    85,
+    86,
+    87,
+    88,
+    89
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "28",
+   "text": "\"Leave it\"",
+   "cells": [
+    90,
+    91,
+    92,
+    93
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "29",
+   "text": "Italian city known for its prosciutto",
+   "cells": [
+    96,
+    97,
+    98,
+    99,
+    100
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "31",
+   "text": "What might come after y'all?",
+   "cells": [
+    102,
+    103,
+    104
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "32",
+   "text": "American town whose post office receives more than 400,000 pieces of mail every Christmas",
+   "cells": [
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "36",
+   "text": "\"Delicious,\" in Hawaii",
+   "cells": [
+    120,
+    121,
+    122
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "37",
+   "text": "Absolutely love",
+   "cells": [
+    124,
+    125,
+    126,
+    127,
+    128
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "38",
+   "text": "Little look",
+   "cells": [
+    131,
+    132,
+    133,
+    134
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "39",
+   "text": "Pulitzer-winning film critic ___ Morris",
+   "cells": [
+    135,
+    136,
+    137,
+    138,
+    139,
+    140
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "41",
+   "text": "\"La Mer\" composer",
+   "cells": [
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "44",
+   "text": "Sandbanks",
+   "cells": [
+    150,
+    151,
+    152,
+    153,
+    154,
+    155
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "45",
+   "text": "Having no equal",
+   "cells": [
+    158,
+    159,
+    160,
+    161
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "46",
+   "text": "Steers",
+   "cells": [
+    165,
+    166,
+    167,
+    168,
+    169
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "47",
+   "text": "Greek personification of endurance",
+   "cells": [
+    171,
+    172,
+    173,
+    174,
+    175
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "49",
+   "text": "Mauna ___",
+   "cells": [
+    177,
+    178,
+    179
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "52",
+   "text": "In days gone by",
+   "cells": [
+    180,
+    181,
+    182,
+    183
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "53",
+   "text": "If you run out of juice, it carries no charge",
+   "cells": [
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "55",
+   "text": "Jennifer who wrote \"A Visit From the Goon Squad\"",
+   "cells": [
+    195,
+    196,
+    197,
+    198
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "56",
+   "text": "A matter of minutes?",
+   "cells": [
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "57",
+   "text": "Small effect, figuratively",
+   "cells": [
+    210,
+    211,
+    212,
+    213
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "58",
+   "text": "\"No need to worry\"",
+   "cells": [
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "1",
+   "text": "___ the Great, detective of children's stories",
+   "cells": [
+    0,
+    15,
+    30,
+    45
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "2",
+   "text": "\"Interesting ...\"",
+   "cells": [
+    1,
+    16,
+    31,
+    46
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "3",
+   "text": "2017 multi-platinum SZA album named for a computer key",
+   "cells": [
+    2,
+    17,
+    32,
+    47
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "4",
+   "text": "\"Uhh ...\"",
+   "cells": [
+    3,
+    18,
+    33
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "5",
+   "text": "Rung",
+   "cells": [
+    4,
+    19,
+    34,
+    49,
+    64,
+    79
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "6",
+   "text": "Like the German dish Zwiebelkuchen",
+   "cells": [
+    5,
+    20,
+    35,
+    50,
+    65,
+    80
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "7",
+   "text": "Drill site?",
+   "cells": [
+    6,
+    21,
+    36,
+    51,
+    66,
+    81,
+    96,
+    111,
+    126
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "8",
+   "text": "Novelist Kingsley who said \"If you can't annoy somebody with what you write, …there's little point in writing\" ",
+   "cells": [
+    7,
+    22,
+    37,
+    52
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "9",
+   "text": "Checks out",
+   "cells": [
+    8,
+    23,
+    38,
+    53
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "10",
+   "text": "Places where waiters get treated, for short",
+   "cells": [
+    9,
+    24,
+    39
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "11",
+   "text": "Domestic",
+   "cells": [
+    11,
+    26,
+    41,
+    56,
+    71,
+    86
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "12",
+   "text": "Cellular \"armor\"",
+   "cells": [
+    12,
+    27,
+    42,
+    57,
+    72,
+    87,
+    102,
+    117,
+    132,
+    147
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "13",
+   "text": "In a clean break",
+   "cells": [
+    13,
+    28,
+    43,
+    58,
+    73,
+    88,
+    103,
+    118,
+    133,
+    148
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "14",
+   "text": "\"... if you will\"",
+   "cells": [
+    14,
+    29,
+    44,
+    59,
+    74,
+    89,
+    104,
+    119,
+    134
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "21",
+   "text": "Landmark on the New York State quarter",
+   "cells": [
+    55,
+    70,
+    85,
+    100,
+    115
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "22",
+   "text": "Catcher's catcher",
+   "cells": [
+    63,
+    78,
+    93,
+    108
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "23",
+   "text": "Major down time",
+   "cells": [
+    69,
+    84,
+    99,
+    114
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "24",
+   "text": "Locale for tens of thousands of visitors every June 20-21",
+   "cells": [
+    76,
+    91,
+    106,
+    121,
+    136,
+    151,
+    166,
+    181,
+    196,
+    211
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "25",
+   "text": "Hairspray holder",
+   "cells": [
+    77,
+    92,
+    107,
+    122,
+    137,
+    152,
+    167,
+    182,
+    197,
+    212
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "26",
+   "text": "Spanish \"Cheers!\"",
+   "cells": [
+    82,
+    97,
+    112,
+    127,
+    142
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "28",
+   "text": "Ran a drift?",
+   "cells": [
+    90,
+    105,
+    120,
+    135,
+    150,
+    165,
+    180,
+    195,
+    210
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "30",
+   "text": "Bug spray",
+   "cells": [
+    98,
+    113,
+    128,
+    143,
+    158,
+    173,
+    188,
+    203,
+    218
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "33",
+   "text": "They give you a lift",
+   "cells": [
+    109,
+    124,
+    139,
+    154,
+    169
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "34",
+   "text": "Settles",
+   "cells": [
+    110,
+    125,
+    140,
+    155
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "35",
+   "text": "Recess indoors",
+   "cells": [
+    116,
+    131,
+    146,
+    161
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "40",
+   "text": "Monteverdi's \"___ of Ariadne\"",
+   "cells": [
+    138,
+    153,
+    168,
+    183,
+    198,
+    213
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "42",
+   "text": "Doctor's challenge",
+   "cells": [
+    144,
+    159,
+    174,
+    189,
+    204,
+    219
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "43",
+   "text": "Boot",
+   "cells": [
+    145,
+    160,
+    175,
+    190,
+    205,
+    220
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "47",
+   "text": "Best Picture winner between \"The Artist\" and \"12 Years a Slave\"",
+   "cells": [
+    171,
+    186,
+    201,
+    216
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "48",
+   "text": "Minor, maybe",
+   "cells": [
+    172,
+    187,
+    202,
+    217
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "49",
+   "text": "Nintendo Switch ____",
+   "cells": [
+    177,
+    192,
+    207,
+    222
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "50",
+   "text": "Spanish cheers",
+   "cells": [
+    178,
+    193,
+    208,
+    223
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "51",
+   "text": "That's a relief!",
+   "cells": [
+    179,
+    194,
+    209,
+    224
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "53",
+   "text": "Non-fungible tokens, at one time",
+   "cells": [
+    185,
+    200,
+    215
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "54",
+   "text": "Fragrant holiday décor",
+   "cells": [
+    191,
+    206,
+    221
+   ]
+  }
+ ]
+}
