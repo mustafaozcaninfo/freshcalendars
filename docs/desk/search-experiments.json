@@ -1,17 +1,6 @@
 {
   "experiments": [
     {
-      "slug": "ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium",
-      "changedAt": "2026-12-08",
-      "kind": "ux",
-      "what": "Matchup column with all eight finals from GHSA's championship page (Bowdon vs Johnson County ... Buford vs Carrollton) and each class linked to its GHSA bracket page; lede and summary now say GHSA lists all eight matchups; playoff section says semifinals were played Dec. 4 (no scores: GHSA ..."
-    },
-    {
-      "slug": "printable-nfl-schedule-2026-2027-pdf",
-      "changedAt": "2026-12-08",
-      "what": "title: \"Printable NFL Schedule 2026-2027: All 272 Games, Free PDFs\" → unchanged; description to the brief text; NFL sync applied: final scores of 42 more games and a new Final column in every week table (generator nfl2026.ts), Week 14 Chiefs at Bengals moved to 1 p.m. ET per the Dec. 1 NFL ..."
-    },
-    {
       "slug": "is-michaels-open-christmas-day-2026-christmas-eve-hours",
       "changedAt": "2026-12-09",
       "what": "title: \"Is Michaels Open on Christmas Day 2026? Closed Every Year 2022-2025\" → \"Is Michaels Open on Christmas Eve 2026? 7 a.m.-6 p.m. in 2024\"; description and first sentence per brief, Christmas Eve H2 moved under the table, hero alt ends Christmas Eve 2026; no 2026 hours on the Michaels press ..."
