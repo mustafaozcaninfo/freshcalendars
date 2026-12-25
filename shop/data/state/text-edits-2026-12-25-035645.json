@@ -1,0 +1,268 @@
+[
+{
+"kind": "article",
+"id": 43,
+"slug": "best-desk-calendars",
+"edits": [
+{
+"field": "content",
+"old": "<td>$26.99</td><td>12</td><td>$2.25</td>",
+"new": "<td>$25.99</td><td>12</td><td>$2.17</td>",
+"class": "price",
+"reason": "shop price of Dec. 25, 2026"
+},
+{
+"field": "content",
+"old": "Prices checked Dec. 24, 2026",
+"new": "Prices checked Dec. 25, 2026",
+"class": "price",
+"reason": "shop price of Dec. 25, 2026"
+}
+]
+},
+{
+"kind": "article",
+"id": 122,
+"slug": "family-wall-calendars",
+"edits": [
+{
+"field": "content",
+"old": "<td>13</td><td>$11.49</td>",
+"new": "<td>13</td><td>$11.99</td>",
+"class": "price",
+"reason": "shop price of Dec. 25, 2026"
+},
+{
+"field": "content",
+"old": "Price checked Dec. 24, 2026",
+"new": "Price checked Dec. 25, 2026",
+"class": "price",
+"reason": "shop price of Dec. 25, 2026"
+}
+]
+},
+{
+"kind": "article",
+"id": 132,
+"slug": "tear-off-desk-calendars",
+"edits": [
+{
+"field": "content",
+"old": "<td>Not stated</td><td>$14.97</td>",
+"new": "<td>Not stated</td><td>$14.49</td>",
+"class": "price",
+"reason": "shop price of Dec. 25, 2026"
+},
+{
+"field": "content",
+"old": "<td>12</td><td>$14.97</td><td>$1.25</td>",
+"new": "<td>12</td><td>$14.49</td><td>$1.21</td>",
+"class": "price",
+"reason": "shop price of Dec. 25, 2026"
+}
+]
+},
+{
+"kind": "article",
+"id": 183,
+"slug": "visual-timers-for-kids",
+"edits": [
+{
+"field": "content",
+"old": "<td>$16.99</td>",
+"new": "<td>$15.99</td>",
+"class": "price",
+"reason": "shop price of Dec. 25, 2026"
+},
+{
+"field": "content",
+"old": "Prices checked Dec. 24, 2026",
+"new": "Prices checked Dec. 25, 2026",
+"class": "price",
+"reason": "shop price of Dec. 25, 2026"
+}
+]
+},
+{
+"kind": "article",
+"id": 184,
+"slug": "cube-timers",
+"edits": [
+{
+"field": "content",
+"old": "USB-C, 500mAh</td><td>$29.99</td>",
+"new": "USB-C, 500mAh</td><td>$39.99</td>",
+"class": "price",
+"reason": "shop price of Dec. 25, 2026"
+},
+{
+"field": "content",
+"old": "<td>$19.12</td>",
+"new": "<td>$23.90</td>",
+"class": "price",
+"reason": "shop price of Dec. 25, 2026"
+},
+{
+"field": "content",
+"old": "Prices checked Dec. 24, 2026",
+"new": "Prices checked Dec. 25, 2026",
+"class": "price",
+"reason": "shop price of Dec. 25, 2026"
+}
+]
+},
+{
+"kind": "article",
+"id": 190,
+"slug": "april-calendar",
+"edits": [
+{
+"field": "content",
+"old": "<td>$11.81</td><td>9</td><td>$1.31</td>",
+"new": "<td>$12.84</td><td>9</td><td>$1.43</td>",
+"class": "price",
+"reason": "shop price of Dec. 25, 2026"
+},
+{
+"field": "content",
+"old": "Prices checked Dec. 24, 2026",
+"new": "Prices checked Dec. 25, 2026",
+"class": "price",
+"reason": "shop price of Dec. 25, 2026"
+}
+]
+},
+{
+"kind": "article",
+"id": 192,
+"slug": "june-calendar",
+"edits": [
+{
+"field": "content",
+"old": "<td>$17.99</td><td>7</td><td>$2.57</td>",
+"new": "<td>$17.79</td><td>7</td><td>$2.54</td>",
+"class": "price",
+"reason": "shop price of Dec. 25, 2026"
+},
+{
+"field": "content",
+"old": "Prices checked Dec. 24, 2026",
+"new": "Prices checked Dec. 25, 2026",
+"class": "price",
+"reason": "shop price of Dec. 25, 2026"
+}
+]
+},
+{
+"kind": "article",
+"id": 256,
+"slug": "15-inch-digital-calendars-no-subscription",
+"edits": [
+{
+"field": "content",
+"old": "<td>$119.99</td><td>$7.69</td>",
+"new": "<td>$119.96</td><td>$7.69</td>",
+"class": "price",
+"reason": "shop price of Dec. 25, 2026"
+},
+{
+"field": "content",
+"old": "Prices checked Dec. 24, 2026",
+"new": "Prices checked Dec. 25, 2026",
+"class": "price",
+"reason": "shop price of Dec. 25, 2026"
+}
+]
+},
+{
+"kind": "article",
+"id": 31,
+"slug": "wall-calendars-under-15",
+"edits": [
+{
+"field": "content",
+"old": "<td>$11.49</td><td>13 (Jan 2027 to Jan 2028)</td><td>$0.88</td>",
+"new": "<td>$11.99</td><td>13 (Jan 2027 to Jan 2028)</td><td>$0.92</td>",
+"class": "price",
+"reason": "shop price of Dec. 25, 2026"
+},
+{
+"field": "content",
+"old": "<td>12 of 13</td><td>$11.49</td><td>$0.96</td>",
+"new": "<td>12 of 13</td><td>$11.99</td><td>$1.00</td>",
+"class": "price",
+"reason": "shop price of Dec. 25, 2026"
+}
+]
+},
+{
+"kind": "article",
+"id": 235,
+"slug": "day-designer-alternatives",
+"edits": [
+{
+"field": "content",
+"old": "<tr><td>A larger leather hardcover</td><td><a href=\"/products/yoment-2027-planner-13-months-8-5-x-11-in-dec-2026-to-dec-2027\">Yoment 2027 Planner</a></td><td>8.5 x 11 in leather hardcover, December 2026 to December 2027</td></tr>",
+"new": "<tr><td>A larger book with a leather cover</td><td><a href=\"/products/artfan-2027-weekly-planner-8-5-x-11-in-leather-brown\">Artfan 2027 Weekly Planner</a></td><td>8.5 x 11 in with a soft leather cover, January to December 2027</td></tr>",
+"class": "price",
+"reason": "Yoment 10204 sold out at Amazon, Dec. 25, 2026; Artfan 10208 in stock"
+},
+{
+"field": "content",
+"old": "<caption>Source: maker listings read Dec. 5, 2026.</caption>",
+"new": "<caption>Source: maker listings read Dec. 5, 2026; the Artfan read Dec. 25, 2026.</caption>",
+"class": "price",
+"reason": "Yoment 10204 sold out at Amazon, Dec. 25, 2026; Artfan 10208 in stock"
+},
+{
+"field": "content",
+"old": "<tr><td>Yoment 2027 Planner</td><td>8.5 x 11 in</td><td>Weekly and monthly</td><td>Dec 2026 to Dec 2027</td><td>Leather hardcover</td><td>$30.99</td></tr>",
+"new": "<tr><td>Artfan 2027 Weekly</td><td>8.5 x 11 in</td><td>Weekly and monthly</td><td>Jan 2027 to Dec 2027</td><td>Soft leather cover</td><td>$30.49</td></tr>",
+"class": "price",
+"reason": "Yoment 10204 sold out at Amazon, Dec. 25, 2026; Artfan 10208 in stock"
+},
+{
+"field": "content",
+"old": "<h3>Yoment 2027 Planner: a larger leather hardcover</h3>\n<p>Yoment lists an 8.5 by 11 inch leather hardcover planner running December 2026 through December 2027, with monthly tabs and dividers, a magnetic closure, a double-sided inner pocket and two sticker sheets. It suits a reader who wants a firm hardcover on a page larger than the Day Designer books. Worth knowing: the listing does not state a paper weight.</p>\n[product id=\"10204\"]",
+"new": "<h3>Artfan 2027 Weekly Planner: a larger book with a soft leather cover</h3>\n<p>Artfan lists an 8.5 by 11 inch planner for January through December 2027, with ruled weekly layouts, unruled monthly pages, holidays, calendar stickers, two bookmarks, an elastic closure, a pen loop and an inner pocket. It holds a Fresh Calendars Score of 5.0. It suits a reader who wants a page larger than the Day Designer books and a soft cover. Worth knowing: the listing calls the paper thicker and off-white but states no weight, and it does not mention monthly tabs.</p>\n[product id=\"10208\"]",
+"class": "price",
+"reason": "Yoment 10204 sold out at Amazon, Dec. 25, 2026; Artfan 10208 in stock"
+},
+{
+"field": "content",
+"old": "the SUNEE, CAGIE and Yoment list 8.5 by 11 inch pages",
+"new": "the SUNEE, CAGIE and Artfan list 8.5 by 11 inch pages",
+"class": "price",
+"reason": "Yoment 10204 sold out at Amazon, Dec. 25, 2026; Artfan 10208 in stock"
+},
+{
+"field": "content",
+"old": "The SUNEE, MaaIbok, HwxBen and Yoment list monthly tabs",
+"new": "The SUNEE, MaaIbok and HwxBen list monthly tabs",
+"class": "price",
+"reason": "Yoment 10204 sold out at Amazon, Dec. 25, 2026; Artfan 10208 in stock"
+}
+]
+},
+{
+"kind": "article",
+"id": 195,
+"slug": "september-calendar",
+"edits": [
+{
+"field": "content",
+"old": "Prices checked Dec. 24, 2026, except the sarcastic desk calendar, checked Dec. 10, 2026; they change daily.",
+"new": "Prices checked Dec. 24, 2026, the sarcastic desk calendar on Dec. 25; they change daily.",
+"class": "price",
+"reason": "Amazon price of Dec. 25, 2026"
+},
+{
+"field": "content",
+"old": "<td>$27.89</td><td>$0.229</td>",
+"new": "<td>$29.99</td><td>$0.246</td>",
+"class": "price",
+"reason": "Amazon price of Dec. 25, 2026"
+}
+]
+}
+]

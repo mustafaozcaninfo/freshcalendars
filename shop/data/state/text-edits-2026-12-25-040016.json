@@ -1,0 +1,93 @@
+[
+{
+"kind": "article",
+"id": 43,
+"slug": "best-desk-calendars",
+"edits": [
+{
+"field": "content",
+"old": "<td>GuassLee 18-month</td><td>$12.99</td><td>18</td><td>$0.72</td>",
+"new": "<td>GuassLee 18-month</td><td>$11.99</td><td>18</td><td>$0.67</td>",
+"class": "price",
+"reason": "shop price of Dec. 25, 2026"
+},
+{
+"field": "content",
+"old": "for example 12.99 / 18 = 0.72",
+"new": "for example 11.99 / 18 = 0.67",
+"class": "price",
+"reason": "shop price of Dec. 25, 2026"
+},
+{
+"field": "content",
+"old": "In the price table only the A-frame standing flip costs less per month.",
+"new": "In the price table it shares the lowest price per month, rounded to the cent, with the A-frame standing flip.",
+"class": "price",
+"reason": "shop price of Dec. 25, 2026"
+}
+]
+},
+{
+"kind": "article",
+"id": 192,
+"slug": "june-calendar",
+"edits": [
+{
+"field": "content",
+"old": "<td>$19.99</td><td>7</td><td>$2.86</td>",
+"new": "<td>$17.99</td><td>7</td><td>$2.57</td>",
+"class": "price",
+"reason": "shop price of Dec. 25, 2026"
+},
+{
+"field": "content",
+"old": "<td>$23.75</td><td>7</td><td>$3.39</td>",
+"new": "<td>$19.99</td><td>7</td><td>$2.86</td>",
+"class": "price",
+"reason": "shop price of Dec. 25, 2026"
+}
+]
+},
+{
+"kind": "article",
+"id": 193,
+"slug": "july-calendar",
+"edits": [
+{
+"field": "content",
+"old": "Hardcover, sticker sheets</td><td>6</td><td>$15.99</td><td>$2.67</td>",
+"new": "Hardcover, sticker sheets</td><td>6</td><td>$14.99</td><td>$2.50</td>",
+"class": "price",
+"reason": "shop price of Dec. 25, 2026"
+},
+{
+"field": "content",
+"old": "Prices checked Dec. 24, 2026",
+"new": "Prices checked Dec. 25, 2026",
+"class": "price",
+"reason": "shop price of Dec. 25, 2026"
+}
+]
+},
+{
+"kind": "article",
+"id": 261,
+"slug": "moleskine-daily-planner-alternatives",
+"edits": [
+{
+"field": "content",
+"old": "Prices checked Dec. 19, 2026; they change daily.</caption>",
+"new": "Prices checked Dec. 25, 2026; they change daily.</caption>",
+"class": "price",
+"reason": "shop price of Dec. 25, 2026"
+},
+{
+"field": "content",
+"old": "Prices checked Dec. 19, 2026; they change daily. Per 100 pages",
+"new": "Prices checked Dec. 25, 2026; they change daily. Per 100 pages",
+"class": "price",
+"reason": "shop price of Dec. 25, 2026"
+}
+]
+}
+]
