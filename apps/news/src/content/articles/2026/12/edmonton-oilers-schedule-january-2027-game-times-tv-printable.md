@@ -92,7 +92,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [edmonton-oilers-schedule-december-2026-game-times-tv-printable, colorado-avalanche-schedule-january-2027-game-times-tv-printable]
+related: [edmonton-oilers-schedule-december-2026-game-times-tv-printable, colorado-avalanche-schedule-january-2027-game-times-tv-printable, nhl-games-today-january-28-2027]
 draft: false
 ---
 
