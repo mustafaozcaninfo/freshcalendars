@@ -82,7 +82,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [premier-league-fixtures-february-5-7-2027-kickoff-times-tv, premier-league-fixtures-february-20-22-2027-kickoff-times-tv, tottenham-fixtures-february-2027-kick-off-times-tv]
+related: [premier-league-fixtures-february-5-7-2027-kickoff-times-tv, aston-villa-fixtures-february-2027-kick-off-times-tv, tottenham-fixtures-february-2027-kick-off-times-tv]
 downloads:
   - group: "Premier League Fixtures printables"
     title: "Premier League Fixtures, Feb. 9-11, 2027"
