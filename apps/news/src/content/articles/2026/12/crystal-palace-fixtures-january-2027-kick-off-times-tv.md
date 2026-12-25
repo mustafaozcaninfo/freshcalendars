@@ -99,7 +99,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "printable weekly calendar"
-related: [chelsea-fixtures-january-2027-kick-off-times-tv, liverpool-fixtures-january-2027-kick-off-times-tv, premier-league-fixtures-january-23-25-2027-kickoff-times-tv]
+related: [chelsea-fixtures-january-2027-kick-off-times-tv, liverpool-fixtures-january-2027-kick-off-times-tv, crystal-palace-fixtures-february-2027-kick-off-times-tv]
 downloads:
   - group: "Crystal Palace Fixtures printables"
     title: "Crystal Palace Fixtures, January 2027"
