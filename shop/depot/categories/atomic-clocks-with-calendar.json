@@ -1,0 +1,63 @@
+{
+ "slug": "atomic-clocks-with-calendar",
+ "new": true,
+ "category": "Atomic Clocks with a Calendar",
+ "products": [
+  "B00MUOIQ8W",
+  "B0BJLBV78Y",
+  "B0CDKV97Z5",
+  "B0H3NC9GYN",
+  "B0CS6R7BSD",
+  "B0H9Y1LS98",
+  "B0BT25RJ9J",
+  "B0HJW8GTL2",
+  "B0DGFTRRZZ"
+ ],
+ "answer": "First check whether the radio signal sets the date or only the time. For a battery clock with indoor temperature only, Atomic Digital Wall Clock, 13 Inch, Calendar and Indoor Temp lists self-setting time, date and weekday. For a dark room, Atomic Weather Station With Calendar, 300 ft Range, La Crosse lists a self-set calendar and an adjustable backlight that needs its 5V adapter to stay on. For an analog face, Atomic Wall Clock, 12 in Analog With LCD Calendar, Foxtop syncs its hands by radio, but you set the date yourself.",
+ "rows": [
+  {
+   "need": "the weekday in Spanish or French",
+   "id": "B0H9Y1LS98",
+   "why": "The listing states self-setting time and date, with the day of the week in English, Spanish or French."
+  },
+  {
+   "need": "the largest digits",
+   "id": "B0DGFTRRZZ",
+   "why": "The listing title states 6 inch numbers, and the maker lists a backlight that comes on when the room darkens."
+  },
+  {
+   "need": "a weather forecast on a large screen",
+   "id": "B0HJW8GTL2",
+   "why": "The listing states a 14.6 inch LCD with 4.05 inch digits and a 12-hour forecast, with no backlight."
+  },
+  {
+   "need": "an analog face with a date screen",
+   "id": "B0H3NC9GYN",
+   "why": "The listing states a 12-inch clock whose hands sync by radio, while the LCD date needs manual setup."
+  },
+  {
+   "need": "charging a phone from the clock",
+   "id": "B0CS6R7BSD",
+   "why": "The listing states 2 USB ports for phones and tablets, with the included AC adapter as the main power."
+  },
+  {
+   "need": "moon phase and outdoor temperature",
+   "id": "B0BT25RJ9J",
+   "why": "The maker lists a moon phase display and a wireless outdoor sensor with a range over 330 ft."
+  }
+ ],
+ "questions": [
+  {
+   "q": "Do atomic clocks set the date automatically?",
+   "a": "Many do, but check the listing. Of the 9 listings read here, five state that the radio signal sets or corrects the date: all three La Crosse models, the 13 inch digital wall clock and the 14.6 inch wall clock. On the Foxtop analog clock you set the month, date and weekday yourself. The 8.8 inch, 6 inch and 18.44 inch clocks show a date, but their listings do not say the signal sets it."
+  },
+  {
+   "q": "Do battery operated atomic clocks light up at night?",
+   "a": "Most here do not. Of the 9 listings read here, two state no backlight (the 14.6 inch wall clock and the La Crosse clock with full calendar) and three mention none. The 8.8 inch wall clock and the La Crosse weather station light only briefly on batteries, and the 6 inch clock stays lit when plugged in. The 18.44 inch clock lights itself in a dark room and lists 6+ months of cordless use per charge."
+  },
+  {
+   "q": "Do atomic clocks work in all US time zones?",
+   "a": "Only if the clock has a setting for yours. Of the 9 listings read here, one states 8 time zones, four state 7 and three give no count. The 14.6 inch wall clock offers four: Pacific, Mountain, Central and Eastern. For Alaska or Hawaii, the 6 inch USB clock and the two La Crosse clocks with 7 zones list settings that run to Hawaii. Where the signal does not reach, the 13 inch clock can be set by hand."
+  }
+ ]
+}

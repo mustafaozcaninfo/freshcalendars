@@ -211,6 +211,11 @@ def cats(slugs):
     import cat_top
     for s in slugs:
         o = json.loads((DEPOT / 'categories' / f'{s}.json').read_text()); rows = []
+        if o.get('new'):   # written before its products had a page: Amazon numbers stand where the ids belong
+            ids = {v['asin']: int(i) for i, v in json.load(open(ROOT / 'shop/data/state/asin-map.json')).items()}
+            o['products'] = [ids[a] for a in o['products'] if a in ids]; o['rows'] = [{**r, 'id': ids.get(r['id'], r['id'])} for r in o['rows']]
+            o['id'] = o.get('id') or next((c['id'] for n in (1, 2, 3, 4) for c in cat_top.get(f'categories?per_page=100&page={n}')[1].get('data') or [] if c['slug'] == s), None)
+            if not o['id']: print(s, 'has no category yet: put its products live first (Routine 2)'); continue
         for i in o['products']:
             r, j = cat_top.get(f'products/{i}?include=offers'); d = j.get('data') or {}; f = (d.get('offers') or [{}])[0]
             if r == 200 and d.get('enabled') and f.get('stock_available'): rows.append({'id': i, 'name': d['title'], 'slug': d['slug'], 'listing_title': f.get('title'), 'features': f.get('features') or []})
