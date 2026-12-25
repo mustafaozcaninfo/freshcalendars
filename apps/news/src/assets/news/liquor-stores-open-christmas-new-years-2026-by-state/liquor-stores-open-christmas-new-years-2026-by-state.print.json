@@ -1,13 +1,11 @@
 {
   "v": 3,
   "kit": "holiday-planner",
-  "hash": "171884f5182a6691",
+  "hash": "0b289a06d8cc5d89",
   "files": [
     "/news/downloads/christmas-2026/liquor-stores-christmas-new-years-2026-state-sheet.pdf"
   ],
   "computed": [
-    "December 11",
-    "December 18",
     "December 24",
     "December 25"
   ]
