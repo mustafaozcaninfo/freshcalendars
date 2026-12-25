@@ -75,7 +75,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [nhl-games-today-january-23-2027, nhl-games-today-january-22-2027, new-jersey-devils-schedule-january-2027-game-times-tv-printable]
+related: [nhl-games-today-january-23-2027, nhl-games-today-january-25-2027, new-jersey-devils-schedule-january-2027-game-times-tv-printable]
 draft: false
 ---
 

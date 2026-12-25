@@ -116,7 +116,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [toronto-maple-leafs-schedule-january-2027-game-times-tv-printable, ottawa-senators-schedule-january-2027-game-times-tv-printable, edmonton-oilers-schedule-january-2027-game-times-tv-printable]
+related: [toronto-maple-leafs-schedule-january-2027-game-times-tv-printable, ottawa-senators-schedule-january-2027-game-times-tv-printable, nhl-games-today-january-30-2027]
 downloads:
   - group: "Saturday Night Hockey printables"
     title: "Saturday Night Hockey, January 2027"

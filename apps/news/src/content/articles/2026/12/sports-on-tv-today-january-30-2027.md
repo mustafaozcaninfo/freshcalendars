@@ -154,6 +154,8 @@ Six games start at 7 p.m. ET, including Toronto at Boston and Montreal at Edmont
 
 Canadian viewers get Toronto at Boston on SN, the Rangers at Ottawa on SN1 and TVAS2, and Montreal at Edmonton on SN and TVAS.
 
+Arenas, market-by-market channels and all four time zones for the 14 games are in [NHL games today, Jan. 30](/news/nhl-games-today-january-30-2027/).
+
 ## Premier League matches on Saturday morning
 
 The league's Nov. 19, 2026 list puts Liverpool v Everton at 12:30 UK time, which is 7:30 a.m. ET. Aston Villa v Ipswich Town and Newcastle v Brighton start at 10 a.m. ET, and Chelsea v Nottingham Forest at 12:30 p.m. ET. Sky Sports has Chelsea's game in the UK; the U.S. channel is not yet announced. Kickoffs for the whole round are in our [Jan. 30 to Feb. 1 Premier League fixtures](/news/premier-league-fixtures-january-30-february-1-2027-kickoff-times-tv/).

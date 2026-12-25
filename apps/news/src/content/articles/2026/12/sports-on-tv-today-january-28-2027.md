@@ -143,7 +143,7 @@ Two more games have national U.S. listings on ESPN+, Hulu and Disney+. Los Angel
 
 The other eight games have no national U.S. listing in the feed. Canucks at Stars carries a Prime Video listing for the Dallas market, and Kraken at Wild has one for the Seattle market. Montreal at Calgary shows only Canadian channels: SNW, TSN2 and RDS.
 
-Winnipeg at Columbus and Boston at Ottawa start at 7 p.m. ET. Colorado at St. Louis joins the 8 p.m. group, while Buffalo at Vegas and Nashville at San Jose are 10 p.m. ET starts.
+Winnipeg at Columbus and Boston at Ottawa start at 7 p.m. ET. Colorado at St. Louis joins the 8 p.m. group, while Buffalo at Vegas and Nashville at San Jose are 10 p.m. ET starts. Arenas and team-market channels for each matchup are in [NHL games on Jan. 28](/news/nhl-games-today-january-28-2027/).
 
 ## Print the Thursday TV sheet for Jan. 28
 

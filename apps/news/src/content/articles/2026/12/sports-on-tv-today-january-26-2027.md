@@ -136,7 +136,7 @@ Each team's month is laid out in our January 2027 schedules for the [Rockets](/n
 
 The NHL schedule feed, read Dec. 24, 2026, has one game with a national U.S. listing: Chicago at St. Louis, 8 p.m. ET at Enterprise Center, on ESPN+, Hulu and Disney+. SN+ is the national listing in Canada.
 
-The other 11 games carry team-market or Canadian listings. Seven of the 12 start at 7 p.m. ET, four at 8 and one at 9. Edmonton at Colorado is the last, with SN1 and TVAS in Canada and ALT and KTVD on the Avalanche side.
+The other 11 games carry team-market or Canadian listings; the [Jan. 26 NHL games list](/news/nhl-games-today-january-26-2027/) splits them by country. Seven of the 12 start at 7 p.m. ET, four at 8 and one at 9. Edmonton at Colorado is the last, with SN1 and TVAS in Canada and ALT and KTVD on the Avalanche side.
 
 ## Canadian listings from Toronto to Vancouver
 
