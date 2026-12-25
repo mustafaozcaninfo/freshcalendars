@@ -66,9 +66,9 @@ A holiday solve with family looking over your shoulder is safe here until you ta
 
 Dome and Speedway both sound like places to watch an event. A venue theme is tempting, so count how many tiles really name a building or a track before committing.
 
-Mariners and Seahawks look like natural partners, two nicknames with salt water in them. The board keeps them apart.
+Mariners and Seahawks look like natural partners, two nicknames with salt water in them that a solver in a hurry would happily drop into one group before reading the rest of the grid. Not here.
 
-Spain is the lone country in the grid. Do not set it aside as an international outlier; ask what it could have in common with a nickname.
+Spain is the lone country. Do not set it aside as an international outlier; ask what it could have in common with a nickname.
 
 ## Answers for #823, Dec. 25, 2026 (spoilers)
 
