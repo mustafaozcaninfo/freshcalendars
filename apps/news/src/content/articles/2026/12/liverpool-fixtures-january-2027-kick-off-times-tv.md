@@ -118,7 +118,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "printable weekly calendar"
-related: [carabao-cup-semi-finals-2027-everton-man-city-liverpool-palace, premier-league-fixtures-january-23-25-2027-kickoff-times-tv, fa-cup-third-round-2027-date-draw-fixtures]
+related: [carabao-cup-semi-finals-2027-everton-man-city-liverpool-palace, premier-league-fixtures-january-23-25-2027-kickoff-times-tv, liverpool-fixtures-february-2027-kick-off-times-tv]
 draft: false
 ---
 
