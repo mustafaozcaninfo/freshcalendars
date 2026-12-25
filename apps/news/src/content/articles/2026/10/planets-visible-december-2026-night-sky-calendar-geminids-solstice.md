@@ -1,9 +1,9 @@
 ---
-title: "Planets in December 2026: Geminids Dec. 13-14, Solstice Dec. 21"
-description: "Planets visible in December 2026: Venus rises about 3:24 a.m. EST in New York on Dec. 15; Jupiter and Mars rise before midnight. Day-by-day sky table."
+title: "Planets in December 2026: Moon Near Jupiter Dec. 27, Mars Dec. 28"
+description: "Planets visible in December 2026: the Moon is 1.4° from Jupiter on Dec. 27 and 4.7° from Mars on Dec. 28. Venus rises first. Day-by-day sky table in EST."
 type: explainer
 publishedAt: "2026-10-31T10:30:00-04:00"
-updatedAt: "2026-12-05T19:20:00-05:00"
+updatedAt: "2026-12-25T03:45:00-05:00"
 authors: [jessica-hartwell]
 category: sky-events
 keywords: ["planets visible December 2026", "night sky December 2026", "December 2026 sky calendar", "Geminids 2026", "Moon and Jupiter December 2026"]
@@ -50,7 +50,7 @@ assets:
 summary:
   - "Venus rises about 3:24 a.m. Eastern Standard Time (EST) in New York on Dec. 15, 2026, and Jupiter and Mars rise before midnight."
   - "The waning gibbous Moon passes about 1.4° from Jupiter on Sunday, Dec. 27, and about 4.7° from Mars on Monday, Dec. 28."
-  - "The Geminids peak the night of Dec. 13-14, and the December solstice is Monday, Dec. 21, at 3:50 p.m. EST."
+  - "The Geminids peaked the night of Dec. 13-14, and the December solstice was Monday, Dec. 21, at 3:50 p.m. EST."
   - "NASA's Dec. 1 \"What's Up\" guide gives the Geminid peak night, Jupiter and Mars low in the east, the solstice and a Dec. 23 supermoon; our planet times are computed from NASA Jet Propulsion Laboratory (JPL) Horizons data."
 faq:
   - q: "Which planets can I see in December 2026?"
@@ -58,8 +58,8 @@ faq:
   - q: "When is the Moon closest to Jupiter in December 2026?"
     a: "At about 11:30 a.m. Eastern Standard Time on Sunday, Dec. 27, when the waning gibbous Moon is about 1.4° from Jupiter, according to our calculation. At 5 a.m. that morning the gap is still about 4.1°."
   - q: "When do the Geminids peak in 2026?"
-    a: "The night of Sunday, Dec. 13 into Monday, Dec. 14, 2026, according to the American Meteor Society. It calls the Geminids usually the strongest meteor shower of the year, with good activity before midnight, and the Moon is a thin 15% waxing crescent that night."
-  - q: "What time is the December solstice in 2026?"
+    a: "The night of Sunday, Dec. 13 into Monday, Dec. 14, 2026, according to the American Meteor Society. It calls the Geminids usually the strongest meteor shower of the year, with good activity before midnight, and the Moon was a thin 15% waxing crescent that night."
+  - q: "What time was the December solstice in 2026?"
     a: "Monday, Dec. 21, 2026, at 3:50 p.m. Eastern Standard Time (20:50 Universal Time), according to the U.S. Naval Observatory."
   - q: "Why can other sources show different times?"
     a: "Our separations are measured from Earth's center. From a given city the Moon's apparent position differs by up to about 1°, so treat each separation as approximate."
@@ -111,7 +111,7 @@ downloads:
 draft: false
 ---
 
-**The Moon passes about 1.4° from Jupiter on Sunday, Dec. 27, 2026, the Geminid meteor shower peaks the night of Dec. 13-14 and the December solstice arrives on Monday, Dec. 21 at 3:50 p.m. Eastern Standard Time (EST)**, according to the U.S. Naval Observatory (USNO) and our night sky calendar computed from NASA Jet Propulsion Laboratory (JPL) Horizons data. NASA's Dec. 1 "What's Up" guide gives the Geminid peak night as Dec. 13-14, Jupiter and Mars stacked low in the east, the solstice on Dec. 21 and a supermoon on Dec. 23. It gives no times, so we calculated the planet events ourselves and took the Moon phases and the solstice from the USNO.
+**The Moon passes about 1.4° from Jupiter on Sunday, Dec. 27, 2026, and about 4.7° from Mars on Monday, Dec. 28; earlier, the Geminid meteor shower peaked the night of Dec. 13-14 and the December solstice arrived on Monday, Dec. 21 at 3:50 p.m. Eastern Standard Time (EST)**, according to the U.S. Naval Observatory (USNO) and our night sky calendar computed from NASA Jet Propulsion Laboratory (JPL) Horizons data. NASA's Dec. 1 "What's Up" guide gives the Geminid peak night as Dec. 13-14, Jupiter and Mars stacked low in the east, the solstice on Dec. 21 and a supermoon on Dec. 23. It gives no times, so we calculated the planet events ourselves and took the Moon phases and the solstice from the USNO.
 
 All times are Eastern Standard Time. Print the same dates on one page with the [December 2026 night sky calendar printable](#downloads).
 
@@ -159,15 +159,15 @@ Uranus (magnitude 5.6) and Neptune (magnitude 7.9) are evening planets. Uranus i
 
 ## How good are the Geminids in 2026?
 
-The Geminid meteor shower is active from Dec. 4 to Dec. 17 and peaks the night of Sunday, Dec. 13 into Monday, Dec. 14, 2026, according to the American Meteor Society (AMS). The AMS says the Geminids are usually the strongest meteor shower of the year and the one major shower with good activity before midnight. The Moon is a thin waxing crescent, 15% illuminated, that night, five days after the Dec. 8 new moon in the U.S. Naval Observatory table.
+The Geminid meteor shower was active from Dec. 4 to Dec. 17 and peaked the night of Sunday, Dec. 13 into Monday, Dec. 14, 2026, according to the American Meteor Society (AMS). The AMS says the Geminids are usually the strongest meteor shower of the year and the one major shower with good activity before midnight. The Moon was a thin waxing crescent, 15% illuminated, that night, five days after the Dec. 8 new moon in the U.S. Naval Observatory table.
 
-The AMS says the constellation Gemini is well placed from about 10 p.m. local time, so that is when to start watching. NASA suggests looking east around 11:30 p.m. on Dec. 13 to see Geminids radiating from Gemini, and says the crescent Moon sets early in the evening, leaving dark skies. Our [Cold Moon, Geminids and solstice guide](/news/supermoon-2026-beaver-moon-cold-moon-geminids-solstice/) has the viewing tips and the full list of December sky events.
+The AMS says the constellation Gemini is well placed from about 10 p.m. local time. NASA suggested looking east around 11:30 p.m. on Dec. 13 to see Geminids radiating from Gemini, and said the crescent Moon would set early in the evening, leaving dark skies. Our [Cold Moon, Geminids and solstice guide](/news/supermoon-2026-beaver-moon-cold-moon-geminids-solstice/) has the viewing tips and the full list of December sky events.
 
-The Ursid meteor shower is active from Dec. 17 to Dec. 26 and peaks the night of Dec. 21-22, the AMS says. Observers normally see 5 to 10 Ursids per hour in the hours before dawn, with occasional outbursts above 25 per hour. The Moon is 89% illuminated that night, so the AMS expects significant interference while it is above the horizon.
+The Ursid meteor shower is active from Dec. 17 to Dec. 26 and peaked the night of Dec. 21-22, the AMS says. Observers normally see 5 to 10 Ursids per hour in the hours before dawn, with occasional outbursts above 25 per hour. The Moon was 89% illuminated that night, so the AMS expected significant interference while it was above the horizon.
 
 ## What time is the December 2026 solstice?
 
-The December solstice falls on Monday, Dec. 21, 2026, at 3:50 p.m. EST (20:50 UT), the USNO says. For sunset times and the length of the day, see our [winter solstice guide](/news/winter-solstice-2026-december-21-shortest-day-sunset-times/). The Cold Moon is full two days later, at 8:28 p.m. EST on Wednesday, Dec. 23, by the same USNO table. NASA calls that full Moon a supermoon, meaning a full Moon near the closest part of its orbit, and says to look east around sunset.
+The December solstice fell on Monday, Dec. 21, 2026, at 3:50 p.m. EST (20:50 UT), the USNO says. For sunset times and the length of the day, see our [winter solstice guide](/news/winter-solstice-2026-december-21-shortest-day-sunset-times/). The Cold Moon was full two days later, at 8:28 p.m. EST on Wednesday, Dec. 23, by the same USNO table. NASA called that full Moon a supermoon, meaning a full Moon near the closest part of its orbit.
 
 ## Where do these times come from?
 

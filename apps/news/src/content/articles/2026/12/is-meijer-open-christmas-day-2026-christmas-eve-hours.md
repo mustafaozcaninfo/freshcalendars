@@ -3,7 +3,7 @@ title: "Is Meijer Open on Christmas Day 2026? Not Announced; Closed in 2025"
 description: "Meijer has not posted Dec. 24-26, 2026 hours. In 2025 stores were closed Dec. 25. A table by day, the 6 p.m. vs 7 p.m. Eve close and a free hours card."
 type: news
 publishedAt: "2026-12-01T08:40:00-05:00"
-updatedAt: "2026-12-01T08:40:00-05:00"
+updatedAt: "2026-12-25T03:45:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["is meijer open on christmas day 2026", "meijer christmas eve hours 2026", "what time does meijer close on christmas eve", "meijer hours dec 26 2026"]
@@ -41,7 +41,7 @@ assets:
         - cells: { item: "Stores, Dec. 26, 2025 (Parade)", hours: "Open for groceries" }
           src: 4
           quote: "you can still grab all your grocery essentials right after the holiday on Dec. 26."
-      note: "Write your store's hours for Thu., Dec. 24, Fri., Dec. 25 and Sat., Dec. 26, 2026, and its pharmacy and gas station hours, here."
+      note: "Write your store's hours for Fri., Dec. 25 and Sat., Dec. 26, 2026, and its pharmacy and gas station hours, here."
       unconfirmed:
         - { label: "Meijer Dec. 24, 25 and 26, 2026 hours", why: "Meijer's newsroom had not posted them as of Dec. 1, 2026" }
         - { label: "Pharmacy and gas station hours on Dec. 24", why: "No confirmed hours" }
@@ -58,7 +58,7 @@ hero:
     author: "42-BRT"
     authorUrl: "https://commons.wikimedia.org/wiki/User:42-BRT"
 summary:
-  - "Meijer had not posted its 2026 Christmas hours as of Dec. 1, 2026, so Dec. 24, 25 and 26 are not yet announced."
+  - "Meijer had not posted its 2026 Christmas hours as of Dec. 1, 2026, so its Dec. 24, 25 and 26 hours were not announced as of that date."
   - "In 2025, the Associated Press, Patch, the Detroit Free Press and Parade reported Meijer stores were closed on Christmas Day."
   - "Christmas Eve 2025 closing times varied by store: the Detroit Free Press listed 6 a.m.-7 p.m. for Detroit-area stores and 7 a.m.-6 p.m. for small-format markets."
   - "Pharmacy and gas station hours on Dec. 24 have no confirmed times, and no exact Dec. 26 opening time is confirmed."
@@ -142,16 +142,16 @@ Dec. 26, 2026 is a Saturday, and Meijer has not posted hours for it. In 2025 Par
 
 ## Meijer pharmacy and gas station hours on Dec. 24
 
-No confirmed hours exist for the pharmacy or the gas stations on Christmas Eve, in 2025 or 2026. Check those lines on the page of the exact store on meijer.com before you plan a prescription pickup.
+No confirmed hours exist for the pharmacy or the gas stations on Christmas Eve, in 2025 or 2026. For a prescription pickup on Dec. 26, check those lines on the page of the exact store on meijer.com.
 
-## How to check one Meijer store before Dec. 24
+## How to check one Meijer store for Dec. 25 and 26
 
 1. Open the store page on meijer.com for your location.
-2. Read the hours for Thu., Dec. 24, Fri., Dec. 25 and Sat., Dec. 26 once Meijer posts them.
+2. Read the hours for Fri., Dec. 25 and Sat., Dec. 26 once Meijer posts them.
 3. Check the pharmacy and gas station lines on the same page.
 4. Write the result on the printable card below.
 
-## Meijer hours not yet posted for Christmas 2026
+## Meijer hours not posted as of Dec. 1 for Christmas 2026
 
 - Christmas Eve closing time
 - Christmas Day status

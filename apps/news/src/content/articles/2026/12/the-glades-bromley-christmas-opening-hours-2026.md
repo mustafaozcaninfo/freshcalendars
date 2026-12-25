@@ -1,9 +1,9 @@
 ---
-title: "The Glades Christmas Opening Hours 2026: Open to 8pm From Dec. 18"
-description: "The Glades in Bromley is open 9am to 8pm Dec. 18 to 23, shut Dec. 25 and open 10am to 5pm Dec. 26 and Jan. 1. Daily hours, car park times and a printable."
+title: "The Glades Christmas Opening Hours 2026: Boxing Day 10am to 5pm"
+description: "The Glades in Bromley is shut Dec. 25, open 10am to 5pm Dec. 26 and Jan. 1; late nights ran to 8pm Dec. 18 to 23. Daily hours, car park, printable."
 type: news
 publishedAt: "2026-12-09T06:40:00-05:00"
-updatedAt: "2026-12-09T06:40:00-05:00"
+updatedAt: "2026-12-25T04:12:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["the glades christmas opening hours 2026", "glades bromley boxing day opening hours", "is the glades open new year's day", "glades bromley late night shopping"]
@@ -12,7 +12,7 @@ assets:
   overlay: true
   kicker: "The Glades, Christmas 2026"
   date: "2026-12-24"
-  card: { top: "Late nights, Dec. 18 to 23", big: "Until 8pm", bottom: "Closed Christmas Day" }
+  card: { top: "Boxing Day, Sat. Dec. 26", big: "10am-5pm", bottom: "Closed Christmas Day" }
   printable:
     kit: fact-table
     slug: the-glades-christmas-hours-2026-2027
@@ -84,14 +84,14 @@ hero:
     authorUrl: "https://www.flickr.com/people/36989019@N08"
 summary:
   - "The Glades in Bromley is closed on Christmas Day, Friday, Dec. 25, 2026, and open 10am to 5pm on Boxing Day, Saturday, Dec. 26, the centre says."
-  - "Opening hours run 9am to 8pm on Friday, Dec. 18 and Saturday, Dec. 19, and from Monday, Dec. 21 to Wednesday, Dec. 23."
-  - "Christmas Eve and New Year's Eve, both Thursdays, close at 5pm; New Year's Day, Friday, Jan. 1, 2027, is 10am to 5pm."
+  - "Opening hours ran 9am to 8pm on Friday, Dec. 18 and Saturday, Dec. 19, and from Monday, Dec. 21 to Wednesday, Dec. 23."
+  - "Christmas Eve closed at 5pm and New Year's Eve, Thursday, Dec. 31, closes at 5pm; New Year's Day, Friday, Jan. 1, 2027, is 10am to 5pm."
   - "Monday, Dec. 28 is the Boxing Day substitute bank holiday on the GOV.UK list, and the centre lists it as 10am to 5pm."
 faq:
   - q: "Is The Glades open on New Year's Day 2027?"
     a: "Yes, 10am to 5pm on Friday, Jan. 1, 2027, according to the centre's opening hours page."
   - q: "Is The Glades open late for Christmas shopping?"
-    a: "Yes. The centre lists 9am to 8pm on Friday, Dec. 18 and Saturday, Dec. 19, and from Monday, Dec. 21 to Wednesday, Dec. 23. Sunday, Dec. 20 is 11am to 5pm."
+    a: "Yes. The centre listed 9am to 8pm on Friday, Dec. 18 and Saturday, Dec. 19, and from Monday, Dec. 21 to Wednesday, Dec. 23. Sunday, Dec. 20 is 11am to 5pm."
   - q: "What time does The Glades open on Boxing Day 2026?"
     a: "10am on Saturday, Dec. 26, closing at 5pm."
   - q: "Are all the stores at The Glades open the same hours?"
@@ -134,7 +134,7 @@ downloads:
 draft: false
 ---
 
-**The Glades in Bromley is closed on Christmas Day, Friday, Dec. 25, 2026, and open 10am to 5pm on Boxing Day, Saturday, Dec. 26, according to the centre's opening hours page.** The page, read on Dec. 9, 2026, lists extended Christmas shopping hours of 9am to 8pm on Friday, Dec. 18 and Saturday, Dec. 19, and again from Monday, Dec. 21 to Wednesday, Dec. 23.
+**The Glades in Bromley is closed on Christmas Day, Friday, Dec. 25, 2026, and open 10am to 5pm on Boxing Day, Saturday, Dec. 26, according to the centre's opening hours page.** The page, read on Dec. 9, 2026, listed extended Christmas shopping hours of 9am to 8pm on Friday, Dec. 18 and Saturday, Dec. 19, and again from Monday, Dec. 21 to Wednesday, Dec. 23.
 
 ## The Glades hours, Dec. 14 to Jan. 3
 
@@ -159,7 +159,7 @@ Weekdays are computed from the dates the centre prints. Bank holiday flags follo
 
 ## Late-night shopping at The Glades
 
-The centre calls them "Extended Christmas Shopping Hours": 9am to 8pm on Friday, Dec. 18 and Saturday, Dec. 19, then Monday, Dec. 21 to Wednesday, Dec. 23. That is five days with an 8pm close. Sunday, Dec. 20 is 11am to 5pm, and Dec. 14 to 17 stay at the standard 9am to 7pm.
+The centre called them "Extended Christmas Shopping Hours": 9am to 8pm on Friday, Dec. 18 and Saturday, Dec. 19, then Monday, Dec. 21 to Wednesday, Dec. 23. That is five days with an 8pm close. Sunday, Dec. 20 is 11am to 5pm, and Dec. 14 to 17 stay at the standard 9am to 7pm.
 
 ## The Glades on Christmas Eve and Christmas Day
 

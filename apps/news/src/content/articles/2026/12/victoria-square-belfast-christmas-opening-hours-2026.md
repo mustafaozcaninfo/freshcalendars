@@ -3,7 +3,7 @@ title: "Victoria Square Christmas Opening Hours 2026: Boxing Day 9am-6pm"
 description: "Victoria Square in Belfast is closed Christmas Day 2026 and open 9am to 6pm on Boxing Day, Dec. 26. Day-by-day hours to Jan. 1 and a printable."
 type: news
 publishedAt: "2026-12-08T06:50:00-05:00"
-updatedAt: "2026-12-08T06:50:00-05:00"
+updatedAt: "2026-12-25T03:08:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["victoria square christmas opening hours 2026", "victoria square belfast boxing day opening hours", "victoria square late night shopping christmas", "victoria square new year's day opening hours"]
@@ -19,7 +19,7 @@ assets:
     group: victoria-square-christmas-hours-2026
     title: "Victoria Square Belfast Christmas Hours 2026-27"
     subtitle: "Opening hours for each day, Dec. 7 to Jan. 1"
-    note: "Source: Victoria Square, Christmas Opening Hours (checked Dec. 8, 2026); GOV.UK bank holidays. Individual stores can set their own hours. Weekdays are computed."
+    note: "Source: Victoria Square, Christmas Opening Hours (checked Dec. 8 and Dec. 25, 2026); GOV.UK bank holidays. Individual stores can set their own hours. Weekdays are computed."
     description: "One-page Victoria Square Belfast Christmas hours card for 2026-27: late nights, Christmas Eve, Boxing Day and New Year's Day times."
     alt: "Printable Victoria Square Belfast Christmas hours 2026-27 table from Dec. 7 to Jan. 1"
     data:
@@ -58,9 +58,12 @@ assets:
         - cells: { date: "Sat., Dec. 26, Boxing Day", hours: "9am - 6pm", note: "Open" }
           src: 1
           quote: "Saturday 26th December - Boxing Day 9am - 6pm"
-        - cells: { date: "Sun., Dec. 27 to Wed., Dec. 30", hours: "9:30am - 6pm", note: "Usual hours as printed" }
+        - cells: { date: "Sun., Dec. 27", hours: "1pm - 6pm", note: "Usual opening hours" }
           src: 1
-          quote: "Sunday 27th - Wednesday 30th Usual opening hours (9:30am - 6pm)"
+          quote: "Sunday 27th - Wednesday 30th Usual opening hours"
+        - cells: { date: "Mon., Dec. 28 to Wed., Dec. 30", hours: "9:30am - 6pm", note: "Usual opening hours" }
+          src: 1
+          quote: "Sunday 27th - Wednesday 30th Usual opening hours"
         - cells: { date: "Thu., Dec. 31, New Year's Eve", hours: "9:30am - 5pm", note: "Closes early" }
           src: 1
           quote: "Thursday 31st December - New Years Eve 9:30am - 5pm"
@@ -83,21 +86,21 @@ summary:
   - "Victoria Square in Belfast is closed on Christmas Day, Friday, Dec. 25, 2026, and open 9am to 6pm on Boxing Day, Saturday, Dec. 26, the centre says."
   - "Christmas Eve, Thursday, Dec. 24, is 8am to 5pm, New Year's Eve is 9:30am to 5pm and New Year's Day, Friday, Jan. 1, 2027, is 1pm to 6pm."
   - "Late nights run to 9pm on weekdays from Monday, Dec. 7 to Friday, Dec. 11, Monday, Dec. 14 to Friday, Dec. 18 and Monday, Dec. 21 to Wednesday, Dec. 23."
-  - "Northern Ireland limits large shops to 1pm to 6pm on Sundays, Belfast City Council says, so check Sunday, Dec. 27 before you go."
+  - "Northern Ireland limits large shops to 1pm to 6pm on Sundays, Belfast City Council says, so Sunday, Dec. 27 follows the usual 1pm to 6pm."
 faq:
   - q: "Is Victoria Square open on Boxing Day 2026?"
     a: "Yes. The centre lists Saturday, Dec. 26 as 9am to 6pm."
   - q: "Is Victoria Square open on New Year's Day 2027?"
     a: "Yes, from 1pm to 6pm on Friday, Jan. 1, 2027. The centre's page labels that row New Years Eve, but Jan. 1 is New Year's Day."
   - q: "Is Victoria Square open on Sunday, Dec. 27, 2026?"
-    a: "The centre prints Sunday, Dec. 27 to Wednesday, Dec. 30 as usual opening hours, 9:30am to 6pm. Its regular Sunday hours are 1pm to 6pm, so check before you travel."
+    a: "The centre lists Sunday, Dec. 27 to Wednesday, Dec. 30 as usual opening hours. Its regular Sunday hours are 1pm to 6pm, so Sunday, Dec. 27 is 1pm to 6pm."
   - q: "What time does Victoria Square open on Christmas Eve?"
     a: "At 8am on Thursday, Dec. 24, and it closes at 5pm."
 sources:
   - title: "Christmas Opening Hours | Victoria Square"
     url: "https://victoriasquare.com/christmas-opening-hours"
     publisher: "Victoria Square"
-    date: "2026-12-08"
+    date: "2026-12-25"
   - title: "Christmas at Victoria Square"
     url: "https://victoriasquare.com/christmas"
     publisher: "Victoria Square"
@@ -134,7 +137,7 @@ downloads:
 draft: false
 ---
 
-**Victoria Square in Belfast is closed on Christmas Day, Friday, Dec. 25, 2026, and open 9am to 6pm on Boxing Day, Saturday, Dec. 26, according to the centre's Christmas opening-hours page.** The page, published by Victoria Square and checked on Dec. 8, 2026, lists every day from Nov. 23 to Jan. 1, 2027.
+**Victoria Square in Belfast is closed on Christmas Day, Friday, Dec. 25, 2026, and open 9am to 6pm on Boxing Day, Saturday, Dec. 26, according to the centre's Christmas opening-hours page.** The page, published by Victoria Square and checked on Dec. 8 and Dec. 25, 2026, lists every day from Nov. 23 to Jan. 1, 2027.
 
 ## Victoria Square opening hours, Nov. 23 to Jan. 1
 
@@ -156,7 +159,8 @@ Weekdays are computed. The centre's page lists Monday to Wednesday and Saturday 
 | Thu., Dec. 24, Christmas Eve | 8am to 5pm | Closes early |
 | Fri., Dec. 25, Christmas Day | Closed | Bank holiday |
 | Sat., Dec. 26, Boxing Day | 9am to 6pm | Open |
-| Sun., Dec. 27 to Wed., Dec. 30 | Usual opening hours (9:30am to 6pm) | As printed; see the Sunday note below |
+| Sun., Dec. 27 | Usual opening hours: 1pm to 6pm | Regular Sunday hours |
+| Mon., Dec. 28 to Wed., Dec. 30 | Usual opening hours: 9:30am to 6pm | Regular Monday to Wednesday hours |
 | Thu., Dec. 31, New Year's Eve | 9:30am to 5pm | Closes early |
 | Fri., Jan. 1, 2027, New Year's Day | 1pm to 6pm | Bank holiday |
 
@@ -172,15 +176,15 @@ Thursday, Dec. 24 opens at 8am and closes at 5pm. Christmas Day, Friday, Dec. 25
 
 ## Victoria Square on Boxing Day and the days after
 
-The centre is open 9am to 6pm on Saturday, Dec. 26. For Sunday, Dec. 27 to Wednesday, Dec. 30 the page prints "Usual opening hours (9:30am - 6pm)". Monday, Dec. 28 is the Boxing Day substitute bank holiday in Northern Ireland on the [GOV.UK bank holiday list](https://www.gov.uk/bank-holidays), and the centre does not give it a separate row. Our [UK bank holiday story](/news/uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28/) explains the substitute day.
+The centre is open 9am to 6pm on Saturday, Dec. 26. For Sunday, Dec. 27 to Wednesday, Dec. 30 the page prints "Usual opening hours", which are 1pm to 6pm on Sunday and 9:30am to 6pm on Monday to Wednesday. Monday, Dec. 28 is the Boxing Day substitute bank holiday in Northern Ireland on the [GOV.UK bank holiday list](https://www.gov.uk/bank-holidays), and the centre does not give it a separate row. Our [UK bank holiday story](/news/uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28/) explains the substitute day.
 
 ## Is Victoria Square open on Sunday, Dec. 27?
 
-The page groups Sunday, Dec. 27 with the weekdays that follow and prints 9:30am to 6pm. The centre's regular Sunday hours are 1pm to 6pm, and Belfast City Council says "Shops with a floor space of more than 280 square metres can sell goods on Sunday from 1pm to 6pm." The page does not explain the difference, so check the centre or the store before you travel that day.
+The page groups Sunday, Dec. 27 with the weekdays that follow and prints only "Usual opening hours". The centre's regular Sunday hours are 1pm to 6pm, which matches Belfast City Council's rule: "Shops with a floor space of more than 280 square metres can sell goods on Sunday from 1pm to 6pm." The page does not print a time for that row, so the 1pm to 6pm figure is the usual Sunday hours.
 
 ## Victoria Square on New Year's Eve and New Year's Day
 
-New Year's Eve, Thursday, Dec. 31, is 9:30am to 5pm. The page labels Friday, Jan. 1 as "New Years Eve", but Jan. 1, 2027 is New Year's Day, a bank holiday on the GOV.UK list, and the row reads 1pm to 6pm. The centre's regular hours are 9:30am to 6pm on Monday to Wednesday, 9:30am to 9pm on Thursday and Friday, 9am to 6pm on Saturday and 1pm to 6pm on Sunday, according to its Christmas page.
+New Year's Eve, Thursday, Dec. 31, is 9:30am to 5pm. The page labels Friday, Jan. 1 as "New Years Eve", but Jan. 1, 2027 is New Year's Day, a bank holiday on the GOV.UK list, and the row reads 1pm to 6pm. The centre's regular hours are 9:30am to 6pm on Monday to Wednesday, 9:30am to 9pm on Thursday and Friday, 9:30am to 6pm on Saturday and 1pm to 6pm on Sunday, according to its Christmas page.
 
 ## Do store hours match Victoria Square's hours?
 

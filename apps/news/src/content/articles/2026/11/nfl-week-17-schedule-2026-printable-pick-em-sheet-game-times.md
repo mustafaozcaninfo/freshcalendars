@@ -1,9 +1,9 @@
 ---
 title: "NFL Week 17 Schedule 2026: New Year's Eve Game on Dec. 31"
-description: "NFL Week 17 schedule 2026: Ravens at Bengals opens on New Year's Eve, 8:15 p.m. ET. Four games have no date yet; the free pick'em sheet leaves lines blank."
+description: "NFL Week 17 schedule 2026: Ravens at Bengals opens on New Year's Eve, 8:15 p.m. ET. All 16 games have dates and times; the free pick'em sheet lists each one."
 type: news
 publishedAt: "2026-11-02T17:13:00-05:00"
-updatedAt: "2026-12-11T05:30:00-05:00"
+updatedAt: "2026-12-25T03:06:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["NFL Week 17 schedule 2026", "NFL Saturday games January 2 2027", "NFL Week 17 pick em sheet printable", "NFL New Year's Eve game 2026"]
@@ -11,36 +11,36 @@ assets:
   overlay: true
   kicker: "NFL Week 17"
   date: "2027-01-02"
-  card: { top: "Saturday doubleheader", big: "Sat., Jan. 2", bottom: "4:30 p.m. ET NBC, 8 p.m. ET Peacock" }
+  card: { top: "Saturday doubleheader", big: "Sat., Jan. 2", bottom: "Commanders at Jaguars 4:30 ET, Chiefs at Chargers 8 ET" }
   printable:
     slug: nfl-week-17-pick-em-sheet-2026
     group: nfl-week-17-2026
     title: "NFL Week 17 Pick'em Sheet 2026"
-    subtitle: "16 games, Dec. 31 to Jan. 4. All times Eastern (EST). Four games have a date and time still to be determined (TBD)."
+    subtitle: "16 games, Dec. 31 to Jan. 4. All times Eastern (EST)."
     columns: ["Kickoff (ET)", "Game and network · Pick · Score"]
     layout: list
+    noKit: "pick-em sheet rows are kept as written; this silent update only removes the ink-saver copy"
     rows:
       - ["Thu., Dec. 31 · 8:15 p.m.", "Ravens at Bengals (Prime Video)  Pick: ______  Score: ______"]
-      - ["Sun., Jan. 3, 2027 · 1:00 p.m.", "Bills at Dolphins (CBS)  Pick: ______  Score: ______"]
-      - ["Sun., Jan. 3, 2027 · 1:00 p.m.", "Colts at Browns (FOX)  Pick: ______  Score: ______"]
-      - ["Sun., Jan. 3, 2027 · 1:00 p.m.", "Vikings at Jets (CBS)  Pick: ______  Score: ______"]
+      - ["Sat., Jan. 2, 2027 · 4:30 p.m.", "Commanders at Jaguars (NBC)  Pick: ______  Score: ______"]
+      - ["Sat., Jan. 2, 2027 · 8:00 p.m.", "Chiefs at Chargers (Peacock)  Pick: ______  Score: ______"]
+      - ["Sun., Jan. 3, 2027 · 1:00 p.m.", "Rams at Buccaneers (FOX)  Pick: ______  Score: ______"]
       - ["Sun., Jan. 3, 2027 · 1:00 p.m.", "Saints at Falcons (FOX)  Pick: ______  Score: ______"]
+      - ["Sun., Jan. 3, 2027 · 1:00 p.m.", "Colts at Browns (FOX)  Pick: ______  Score: ______"]
       - ["Sun., Jan. 3, 2027 · 1:00 p.m.", "Giants at Cowboys (FOX)  Pick: ______  Score: ______"]
+      - ["Sun., Jan. 3, 2027 · 1:00 p.m.", "Seahawks at Panthers (CBS)  Pick: ______  Score: ______"]
+      - ["Sun., Jan. 3, 2027 · 1:00 p.m.", "Bills at Dolphins (CBS)  Pick: ______  Score: ______"]
+      - ["Sun., Jan. 3, 2027 · 1:00 p.m.", "Vikings at Jets (CBS)  Pick: ______  Score: ______"]
       - ["Sun., Jan. 3, 2027 · 1:00 p.m.", "Steelers at Titans (CBS)  Pick: ______  Score: ______"]
-      - ["Sun., Jan. 3, 2027 · 1:00 p.m.", "Seahawks at Panthers (FOX)  Pick: ______  Score: ______"]
       - ["Sun., Jan. 3, 2027 · 4:05 p.m.", "Raiders at Cardinals (CBS)  Pick: ______  Score: ______"]
       - ["Sun., Jan. 3, 2027 · 4:25 p.m.", "Lions at Bears (FOX)  Pick: ______  Score: ______"]
-      - ["Sun., Jan. 3, 2027 · 8:20 p.m.", "Eagles at 49ers (NBC)  Pick: ______  Score: ______"]
+      - ["Sun., Jan. 3, 2027 · 4:25 p.m.", "Eagles at 49ers (FOX)  Pick: ______  Score: ______"]
+      - ["Sun., Jan. 3, 2027 · 8:20 p.m.", "Broncos at Patriots (NBC)  Pick: ______  Score: ______"]
       - ["Mon., Jan. 4, 2027 · 8:15 p.m.", "Texans at Packers (ESPN)  Pick: ______  Score: ______"]
-      - ["Date/time TBD: ______", "Broncos at Patriots  Pick: ______  Score: ______"]
-      - ["Date/time TBD: ______", "Chiefs at Chargers  Pick: ______  Score: ______"]
-      - ["Date/time TBD: ______", "Rams at Buccaneers  Pick: ______  Score: ______"]
-      - ["Date/time TBD: ______", "Commanders at Jaguars  Pick: ______  Score: ______"]
       - ["Tiebreaker · Mon., Jan. 4, 2027", "Total points, Texans at Packers: ______"]
-    note: "Source: NFL.com Week 17 schedule; times ET. Two of the four TBD games play Sat., Jan. 2 (4:30 p.m. ET NBC, 8:00 p.m. ET Peacock). Flex can still move games: Sunday night by Dec. 28, Monday night by Dec. 23. No byes."
-    inkSaver: true
-    description: "A one-page NFL Week 17 2026 pick'em sheet with all 16 games, Eastern Time kickoffs, blanks for the four undated games, picks, scores and a tiebreaker line."
-    alt: "Printable NFL Week 17 2026 pick'em sheet with 16 games, blanks for picks and scores, and four undated games"
+    note: "Source: NFL.com Week 17 schedule; times ET. Two games play Sat., Jan. 2 (4:30 p.m. ET NBC, 8:00 p.m. ET Peacock). No byes."
+    description: "A one-page NFL Week 17 2026 pick'em sheet with all 16 games, Eastern Time kickoffs, networks, blanks for picks and scores and a tiebreaker line."
+    alt: "Printable NFL Week 17 2026 pick'em sheet with 16 games, and blanks for picks and scores"
 hero:
   src: ../../../../assets/news/nfl-week-17-schedule-2026-printable-pick-em-sheet-game-times/nfl-week-17-schedule-2026-printable-pick-em-sheet-game-times.webp
   alt: "Panorama of Levi's Stadium in Santa Clara, host of Eagles at 49ers in NFL Week 17 2026, file photo"
@@ -55,44 +55,36 @@ hero:
     authorUrl: "https://commons.wikimedia.org/wiki/User:Dvortygirl"
 summary:
   - "NFL.com lists 16 Week 17 games for Thu., Dec. 31, 2026 to Mon., Jan. 4, 2027, with no bye teams, so all 32 teams play."
-  - "The week opens on New Year's Eve with Ravens at Bengals at 8:15 p.m. ET on Prime Video; Sunday, Jan. 3, has 10 games and Monday, Jan. 4, has Texans at Packers at 8:15 p.m. ET on ESPN."
-  - "Four games have no date or time yet; NFL.com says two of them play Saturday, Jan. 2, at 4:30 p.m. ET on NBC and 8:00 p.m. ET on Peacock, and which two is not announced."
-  - "A free pick'em sheet lists all 16 games, with a blank kickoff line for each undated one and the Dec. 23 and Dec. 28 flex deadlines on it."
+  - "The week opens on New Year's Eve with Ravens at Bengals at 8:15 p.m. ET on Prime Video; Sunday, Jan. 3, has 12 games and Monday, Jan. 4, has Texans at Packers at 8:15 p.m. ET on ESPN."
+  - "Commanders at Jaguars plays Sat., Jan. 2, at 4:30 p.m. ET on NBC, and Chiefs at Chargers at 8:00 p.m. ET on Peacock."
+  - "Broncos at Patriots is the Sunday night game on NBC, and Eagles at 49ers moved to 4:25 p.m. ET on FOX; a free pick'em sheet lists all 16 games."
 faq:
   - q: "Is there an NFL game on New Year's Eve 2026?"
     a: "Yes. NFL.com lists Ravens at Bengals on Thu., Dec. 31, 2026, at 8:15 p.m. ET on Prime Video."
   - q: "Are there NFL games on Saturday, Jan. 2, 2027?"
-    a: "Yes, two. NFL.com says two of four designated matchups will be played Saturday at 4:30 p.m. ET on NBC and 8:00 p.m. ET on Peacock. The matchups are not yet announced."
+    a: "Yes, two. NFL.com lists Commanders at Jaguars at 4:30 p.m. ET on NBC and Chiefs at Chargers at 8:00 p.m. ET on Peacock on Sat., Jan. 2, 2027."
   - q: "What is the NFL Monday night game in Week 17, 2026?"
-    a: "NFL.com lists Texans at Packers on Mon., Jan. 4, 2027, at 8:15 p.m. ET on ESPN. A game with a date still to be determined could also land on Monday night."
+    a: "NFL.com lists Texans at Packers on Mon., Jan. 4, 2027, at 8:15 p.m. ET on ESPN."
   - q: "Which teams have a bye in NFL Week 17 2026?"
     a: "None. NFL.com lists 16 games, so all 32 teams play."
-  - q: "Which Week 17 games do not have a date yet?"
-    a: "Broncos at Patriots, Chiefs at Chargers, Rams at Buccaneers and Commanders at Jaguars. NFL.com says dates and times will be announced no later than immediately after Week 15."
+  - q: "What is the Sunday Night Football game in Week 17, 2026?"
+    a: "Broncos at Patriots on Sun., Jan. 3, 2027, at 8:20 p.m. ET on NBC, per NFL.com. Eagles at 49ers moved from that slot to 4:25 p.m. ET on FOX."
   - q: "When is NFL Week 18 in 2026?"
     a: "The NFL's schedule release puts Week 18 on Sat., Jan. 9, and Sun., Jan. 10, 2027."
 downloads:
   - group: "NFL Week 17 Pick'em Sheet 2026 printables"
     title: "NFL Week 17 Pick'em Sheet 2026"
-    description: "A one-page NFL Week 17 2026 pick'em sheet with all 16 games, Eastern Time kickoffs, blanks for the four undated games, picks, scores and a tiebreaker line."
+    description: "A one-page NFL Week 17 2026 pick'em sheet with all 16 games, Eastern Time kickoffs, networks, blanks for picks and scores and a tiebreaker line."
     preview: ../../../../assets/news/nfl-week-17-2026/nfl-week-17-pick-em-sheet-2026.png
-    alt: "Printable NFL Week 17 2026 pick'em sheet with 16 games, blanks for picks and scores, and four undated games"
+    alt: "Printable NFL Week 17 2026 pick'em sheet with 16 games, and blanks for picks and scores"
     pdf: "/news/downloads/nfl-week-17-2026/nfl-week-17-pick-em-sheet-2026.pdf"
     png: "/news/downloads/nfl-week-17-2026/nfl-week-17-pick-em-sheet-2026.png"
     pages: 1
-  - group: "NFL Week 17 Pick'em Sheet 2026 printables"
-    title: "NFL Week 17 Pick'em Sheet 2026 (ink saver)"
-    description: "A one-page NFL Week 17 2026 pick'em sheet with all 16 games, Eastern Time kickoffs, blanks for the four undated games, picks, scores and a tiebreaker line. Ink-saver version."
-    preview: ../../../../assets/news/nfl-week-17-2026/nfl-week-17-pick-em-sheet-2026-ink.png
-    alt: "Printable NFL Week 17 2026 pick'em sheet with 16 games, blanks for picks and scores, and four undated games, ink-saver version"
-    pdf: "/news/downloads/nfl-week-17-2026/nfl-week-17-pick-em-sheet-2026-ink.pdf"
-    png: "/news/downloads/nfl-week-17-2026/nfl-week-17-pick-em-sheet-2026-ink.png"
-    pages: 1
 sources:
   - title: "NFL Week 17 Schedule 2026"
-    url: "https://www.nfl.com/schedules/2026/by-week/week-17"
+    url: "https://www.nfl.com/schedules/2026/by-week/reg-17"
     publisher: "National Football League"
-    date: "2026-11-14"
+    date: "2026-12-25"
   - title: "NFL 2026 Schedule Announced"
     url: "https://media.nfl.com/football-information/2026/news/2026-nfl-schedule-announced"
     publisher: "National Football League"
@@ -113,56 +105,54 @@ related: [thursday-night-football-tonight-ravens-bengals-tnf-december-31-2026, n
 draft: false
 ---
 
-**The National Football League (NFL) lists 16 Week 17 games from Thursday, Dec. 31, 2026 to Monday, Jan. 4, 2027, with a New Year's Eve opener and no team on bye.** NFL.com is the source for every game below. Four matchups still have no date or time, and two of them will play Saturday, Jan. 2, so the one-page pick'em sheet leaves a blank kickoff line for each. Times are Eastern Time (ET).
+**The National Football League (NFL) lists 16 Week 17 games from Thursday, Dec. 31, 2026 to Monday, Jan. 4, 2027, with a New Year's Eve opener and no team on bye.** NFL.com is the source for every game below. Two games play Saturday, Jan. 2, and the one-page pick'em sheet lists all 16 with a blank for each pick and score. Times are Eastern Time (ET).
 
 ## Which NFL games are scheduled for Week 17 in 2026?
 
-Week 17 follows [Week 16](/news/nfl-week-16-schedule-2026-printable-pick-em-sheet-game-times/) and the earlier [Week 15 games](/news/nfl-week-15-schedule-2026-printable-pick-em-sheet-game-times/). NFL.com lists these dates and times, all ET, and the four games at the bottom have none yet.
+Week 17 follows [Week 16](/news/nfl-week-16-schedule-2026-printable-pick-em-sheet-game-times/) and the earlier [Week 15 games](/news/nfl-week-15-schedule-2026-printable-pick-em-sheet-game-times/). NFL.com lists these dates and times, all ET.
 
 | Day | Kickoff (ET) | Game | TV |
 |---|---|---|---|
 | Thu., Dec. 31 | 8:15 p.m. | Ravens at Bengals | Prime Video |
-| Sun., Jan. 3 | 1:00 p.m. | Bills at Dolphins | CBS |
-| Sun., Jan. 3 | 1:00 p.m. | Colts at Browns | FOX |
-| Sun., Jan. 3 | 1:00 p.m. | Vikings at Jets | CBS |
+| Sat., Jan. 2 | 4:30 p.m. | Commanders at Jaguars | NBC |
+| Sat., Jan. 2 | 8:00 p.m. | Chiefs at Chargers | Peacock |
+| Sun., Jan. 3 | 1:00 p.m. | Rams at Buccaneers | FOX |
 | Sun., Jan. 3 | 1:00 p.m. | Saints at Falcons | FOX |
+| Sun., Jan. 3 | 1:00 p.m. | Colts at Browns | FOX |
 | Sun., Jan. 3 | 1:00 p.m. | Giants at Cowboys | FOX |
+| Sun., Jan. 3 | 1:00 p.m. | Seahawks at Panthers | CBS |
+| Sun., Jan. 3 | 1:00 p.m. | Bills at Dolphins | CBS |
+| Sun., Jan. 3 | 1:00 p.m. | Vikings at Jets | CBS |
 | Sun., Jan. 3 | 1:00 p.m. | Steelers at Titans | CBS |
-| Sun., Jan. 3 | 1:00 p.m. | Seahawks at Panthers | FOX |
 | Sun., Jan. 3 | 4:05 p.m. | Raiders at Cardinals | CBS |
 | Sun., Jan. 3 | 4:25 p.m. | Lions at Bears | FOX |
-| Sun., Jan. 3 | 8:20 p.m. | Eagles at 49ers | NBC |
+| Sun., Jan. 3 | 4:25 p.m. | Eagles at 49ers | FOX |
+| Sun., Jan. 3 | 8:20 p.m. | Broncos at Patriots | NBC |
 | Mon., Jan. 4 | 8:15 p.m. | Texans at Packers | ESPN |
-| To be determined | To be determined | Broncos at Patriots | Not listed |
-| To be determined | To be determined | Chiefs at Chargers | Not listed |
-| To be determined | To be determined | Rams at Buccaneers | Not listed |
-| To be determined | To be determined | Commanders at Jaguars | Not listed |
 
 NFL.com lists 16 games, so all 32 teams play and no team has a bye. [Week 18](/news/nfl-week-18-schedule-2026-printable-pick-em-sheet-game-times/) follows on Saturday, Jan. 9, and Sunday, Jan. 10, 2027, according to the NFL's [2026 schedule release](https://media.nfl.com/football-information/2026/news/2026-nfl-schedule-announced) of May 14, 2026.
 
 ## Is there an NFL game on New Year's Eve 2026?
 
-Yes. Ravens at Bengals kicks off Thursday, Dec. 31, at 8:15 p.m. ET on Prime Video, per NFL.com. It is the only Thursday game NFL.com lists so far; two of the four undated games play Saturday, Jan. 2.
+Yes. Ravens at Bengals kicks off Thursday, Dec. 31, at 8:15 p.m. ET on Prime Video, per NFL.com. It is the only Thursday game NFL.com lists; two games play Saturday, Jan. 2.
 
 ## What NFL games are on Saturday, Jan. 2, 2027?
 
-Two, but NFL.com has not said which. Its Week 17 page says: "In Week 17, two of the four designated matchups will be played on Saturday at 4:30 PM ET on NBC and 8:00 PM ET on Peacock, with the remainder to be played either on Thursday night (8:15 PM ET), Sunday afternoon (1:00 PM ET and 4:25 PM ET), Sunday night (8:20 PM ET), or Monday night (8:15 PM ET)." Saturday is Jan. 2, 2027. NBC Insider describes the 4:30 p.m. ET slot as the "NFL Holiday Special" on NBC and Peacock and the 8 p.m. ET slot as a "Peacock NFL Exclusive."
-
-The Saturday matchups are not yet announced; NFL.com says the dates and start times of the designated Week 17 games "will be determined and announced at a later date during the season, no later than immediately after Week 15." Week 15 ends with the Monday night game on Dec. 21, 2026 (NFL.com schedule), so the announcement is due by then. As of Dec. 11, 2026, the Week 17 page still shows all four as to be determined.
+Two. NFL.com lists Commanders at Jaguars on Saturday, Jan. 2, 2027, at 4:30 p.m. ET on NBC and Chiefs at Chargers at 8:00 p.m. ET on Peacock. NBC Insider described the 4:30 p.m. ET slot as the "NFL Holiday Special" on NBC and Peacock and the 8 p.m. ET slot as a "Peacock NFL Exclusive." Our [Saturday games guide](/news/nfl-saturday-games-january-2-2027-times-tv/) has the time-zone conversions.
 
 | Saturday, Jan. 2, 2027 | Kickoff (ET) | TV |
 |---|---|---|
-| First designated game | 4:30 p.m. | NBC and Peacock |
-| Second designated game | 8:00 p.m. | Peacock |
+| Commanders at Jaguars | 4:30 p.m. | NBC |
+| Chiefs at Chargers | 8:00 p.m. | Peacock |
 
-## Which four NFL Week 17 games still have no date?
+## What changed on NFL Week 17 Sunday, Jan. 3, 2027?
 
-The four designated matchups are Broncos at Patriots, Chiefs at Chargers, Rams at Buccaneers and Commanders at Jaguars. Two play Saturday. The other two land in one of the slots NFL.com names: Thursday night, Sunday afternoon, Sunday night or Monday night. Because a Monday slot is among them, Texans at Packers may not be the only game that night. NFL.com lists no network for any of the four, so write the date and time in by hand on the sheet once the league announces them.
+Broncos at Patriots is the new Sunday Night Football game, at 8:20 p.m. ET on NBC. Eagles at 49ers moved from that 8:20 p.m. NBC slot to 4:25 p.m. ET on FOX, alongside Lions at Bears. Seahawks at Panthers is on CBS, no longer FOX. NFL.com lists 12 games on Sunday, Jan. 3. Week 18 has no dates or times yet.
 
-## Can the Week 17 Sunday and Monday night games change?
+## When was the Week 17 Monday night game set?
 
-Yes. The league's [2026 Flexible Scheduling Procedures](https://www.nfl.com/legal/flexible-scheduling-procedures) say Sunday Night Football flex decisions for Weeks 14 to 17 "will generally be made no later than 6 days prior to the game." For Sunday, Jan. 3, that means by Monday, Dec. 28, 2026 (our count). Monday Night Football flex may be used in Weeks 12 to 17 and is announced "no later than 12 days in advance," which puts the Jan. 4 deadline at Wednesday, Dec. 23, 2026 (our count). The procedures add, on games still to be determined (TBD): "Only Sunday afternoon games (or those listed as TBD) are eligible to be moved to Sunday night." Treat Eagles at 49ers and Texans at Packers as still possible to change until those dates, and check NFL.com before you plan around the kickoffs.
+The league's [2026 Flexible Scheduling Procedures](https://www.nfl.com/legal/flexible-scheduling-procedures) say Monday Night Football flex may be used in Weeks 12 to 17 and is announced "no later than 12 days in advance," which put the Jan. 4 deadline at Wednesday, Dec. 23, 2026 (our count). NFL.com lists Texans at Packers on Mon., Jan. 4, at 8:15 p.m. ET on ESPN.
 
 ## How do you use the NFL Week 17 pick'em sheet?
 
-The one-page sheet lists all 16 games in kickoff order with the network, a blank for your pick and a blank for the final score. The four undated games sit at the bottom with a "Date/time TBD" line to fill in once the league announces them, and the note at the foot of the sheet gives the Saturday slots and the two flex deadlines. The tiebreaker is total points in Monday's Texans at Packers game. The first pick is due before 8:15 p.m. ET on Thursday, Dec. 31, when Ravens at Bengals kicks off. Pin it beside the [December 2026 printable calendar](/december-calendars.html) or a [printable weekly calendar](/printable-weekly-calendar.html). For other weeks, see our [printable NFL pick'em sheets](/news/printable-nfl-pickem-sheets-2026/).
+The one-page sheet lists all 16 games in kickoff order with the network, a blank for your pick and a blank for the final score. The note at the foot of the sheet gives the Saturday slots. The tiebreaker is total points in Monday's Texans at Packers game. The first pick is due before 8:15 p.m. ET on Thursday, Dec. 31, when Ravens at Bengals kicks off. Pin it beside the [December 2026 printable calendar](/december-calendars.html) or a [printable weekly calendar](/printable-weekly-calendar.html). For other weeks, see our [printable NFL pick'em sheets](/news/printable-nfl-pickem-sheets-2026/).

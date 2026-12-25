@@ -1,9 +1,9 @@
 ---
 title: "Ulta Big Holiday Beauty Sale 2026: Dec. 6-12 Deals, Ends Dec. 24"
-description: "Ulta's Big Holiday Beauty Sale ends Dec. 24, 2026. All 24 deals live Dec. 6-12 with end dates, the three weekly windows and a printable checklist."
+description: "Ulta's Big Holiday Beauty Sale ended Dec. 24, 2026. All 24 deals live Dec. 6-12 with end dates, the three weekly windows and a printable checklist."
 type: news
 publishedAt: "2026-12-06T02:42:00-05:00"
-updatedAt: "2026-12-06T02:42:00-05:00"
+updatedAt: "2026-12-25T03:53:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["ulta big holiday beauty sale 2026", "ulta holiday sale 2026", "ulta weekly deals december 2026", "ulta sale ends december 24"]
@@ -12,7 +12,7 @@ assets:
   overlay: true
   kicker: "Ulta Big Holiday Beauty Sale, to Dec. 24"
   date: "2026-12-12"
-  card: { top: "This week's deals end", big: "Sat., Dec. 12", bottom: "Sale runs through Dec. 24" }
+  card: { top: "Dec. 6-12 deals ended", big: "Sat., Dec. 12", bottom: "Sale ran through Dec. 24" }
   printable:
     kit: fact-table
     slug: ulta-big-holiday-beauty-sale-2026-checklist
@@ -28,7 +28,7 @@ assets:
         - { key: deal, label: "Deal" }
         - { key: ends, label: "Ends" }
       rows:
-        - cells: { item: "Sale ends, Thu., Dec. 24", deal: "In store and online", ends: "Thu., Dec. 24" }
+        - cells: { item: "Sale end date, Thu., Dec. 24", deal: "In store and online", ends: "Thu., Dec. 24" }
           src: 1
           quote: "In store & online | Ends Dec 24"
         - cells: { item: "K-Beauty", deal: "Up to 40% off, medicube, SKIN1004 and more", ends: "Sat., Dec. 12" }
@@ -107,7 +107,7 @@ assets:
 hero:
   src: ../../../../assets/news/ulta-big-holiday-beauty-sale-2026-december-6-12-deals/ulta-big-holiday-beauty-sale-2026-december-6-12-deals.webp
   alt: "Ulta Big Holiday Beauty Sale 2026: makeup flat lay with an eyeshadow palette, lipsticks, brushes and mascara"
-  caption: "File photo of makeup products, illustrating the sale. It is not Ulta merchandise. The sale runs through Dec. 24, 2026."
+  caption: "File photo of makeup products, illustrating the sale. It is not Ulta merchandise. The sale ran through Dec. 24, 2026."
   credit: "Photo: Beauty and Fashion / stocksnap, edited"
   license:
     name: "CC0 1.0"
@@ -116,13 +116,13 @@ hero:
     author: "Beauty and Fashion"
     authorUrl: "https://stocksnap.io"
 summary:
-  - "Ulta Beauty's Big Holiday Beauty Sale is in stores and online through Dec. 24, 2026, with new deals each week from Nov. 29."
+  - "Ulta Beauty's Big Holiday Beauty Sale ran in stores and online through Dec. 24, 2026, with new deals each week from Nov. 29."
   - "The Dec. 6-12 window lists up to 40% off K-beauty, skin care, sun care and body care, 20% off select Clinique makeup, 40% off Peach & Lily kits and 50% off select Lancôme."
-  - "Of the 24 deal tiles on Dec. 6, 13 end Saturday, Dec. 12 and 11 end Thursday, Dec. 24."
-  - "The final window, Dec. 13-24, previews 11 offers, including 30% off ColourPop palettes and 50% off Urban Decay palettes."
+  - "Of the 24 deal tiles on Dec. 6, 13 ended Saturday, Dec. 12 and 11 ended Thursday, Dec. 24."
+  - "The final window, Dec. 13-24, previewed 11 offers, including 30% off ColourPop palettes and 50% off Urban Decay palettes."
 faq:
-  - q: "When does Ulta's Big Holiday Beauty Sale end?"
-    a: "Ulta's page reads \"Ends Dec 24\" and says the sale runs \"through December 24, 2026\". It also says individual weekly deals \"may end earlier\"."
+  - q: "When did Ulta's Big Holiday Beauty Sale end?"
+    a: "Ulta's page read \"Ends Dec 24\" and said the sale ran \"through December 24, 2026\". It also says individual weekly deals \"may end earlier\"."
   - q: "How much can you save at Ulta's holiday sale?"
     a: "The page title and banner say up to 40% off. Its answer on savings says \"up to 50% off select beauty products\", and tiles such as Lancôme and Miko show 50% off."
   - q: "Do Ulta Beauty Rewards members earn points during the sale?"
@@ -152,7 +152,7 @@ related: [is-ulta-open-christmas-day-2026-christmas-eve-hours, ulta-black-friday
 draft: false
 ---
 
-**Ulta Beauty's Big Holiday Beauty Sale runs in stores and online through Thursday, Dec. 24, 2026, and 13 of the 24 deals on its page on Dec. 6 end Saturday, Dec. 12, according to Ulta Beauty.** The page reads "Up to 40% off with new deals each week." The other 11 deals last to Dec. 24. Every tile is in the table with its end date.
+**Ulta Beauty's Big Holiday Beauty Sale ran in stores and online through Thursday, Dec. 24, 2026, and 13 of the 24 deals on its page on Dec. 6 ended Saturday, Dec. 12, according to Ulta Beauty.** The page reads "Up to 40% off with new deals each week." The other 11 deals lasted to Dec. 24. Every tile is in the table with its end date.
 
 ## Ulta deals live Dec. 6-12, 2026, with end dates
 
@@ -201,7 +201,7 @@ Some tiles show end dates that differ from the window text. JoyBright 40% off is
 
 ## Which Ulta deals start Dec. 13?
 
-Under "Check out upcoming deals Dec 13-24", Ulta previews 11 offers. Buy one, get one (BOGO) and buy two, get one (B2G1) free are the page's own terms.
+Under "Check out upcoming deals Dec 13-24", Ulta previewed 11 offers. Buy one, get one (BOGO) and buy two, get one (B2G1) free are the page's own terms.
 
 | Preview offer | Terms on the tile |
 |---|---|
@@ -217,7 +217,7 @@ Under "Check out upcoming deals Dec 13-24", Ulta previews 11 offers. Buy one, ge
 | ColourPop palettes | 30% off |
 | Urban Decay Cosmetics palettes | 50% off |
 
-The final window starts Sunday, Dec. 13, so Dec. 12 is the last day of the Dec. 6-12 tiles. From Dec. 6 through Dec. 24 is 19 days counting both ends, shown on the [December 2026 calendar](/december-calendars.html).
+The final window started Sunday, Dec. 13, so Dec. 12 was the last day of the Dec. 6-12 tiles. From Dec. 6 through Dec. 24 is 19 days counting both ends, shown on the [December 2026 calendar](/december-calendars.html).
 
 ## How big are Ulta's holiday sale discounts?
 
@@ -229,7 +229,7 @@ The page says "Members earn points on qualifying purchases" during the sale and 
 
 ## Is Ulta open on Christmas Eve 2026?
 
-The sale page does not give Christmas Eve or Christmas Day hours. Our [Ulta Christmas Day and Christmas Eve hours story](/news/is-ulta-open-christmas-day-2026-christmas-eve-hours/) covers hours and returns, and the [Ulta Black Friday story](/news/ulta-black-friday-2026-store-hours-thanksgiving-cyber-monday/) has the earlier sale. Dec. 25 falls on a Friday; see [when is Christmas](/when-is/christmas/). Another chain's event, [Costco's Holiday Savings](/news/costco-holiday-savings-event-2026-december-5-24/), also ends Dec. 24 in warehouses.
+The sale page gave no Christmas Eve or Christmas Day hours. Our [Ulta Christmas Day and Christmas Eve hours story](/news/is-ulta-open-christmas-day-2026-christmas-eve-hours/) covers hours and returns, and the [Ulta Black Friday story](/news/ulta-black-friday-2026-store-hours-thanksgiving-cyber-monday/) has the earlier sale. Dec. 25 falls on a Friday; see [when is Christmas](/when-is/christmas/). Another chain's event, [Costco's Holiday Savings](/news/costco-holiday-savings-event-2026-december-5-24/), also ended Dec. 24 in warehouses.
 
 ## Print the Ulta Big Holiday Beauty Sale checklist
 

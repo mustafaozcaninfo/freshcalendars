@@ -3,7 +3,7 @@ title: "Raptors Schedule December 2026: 14 Games, Two Added Dec. 7 and 10"
 description: "The Raptors play 14 games in December 2026: the NBA added Dec. 7 and 10 and moved Dec. 3 to Dec. 2. Results so far, ET times and a printable."
 type: news
 publishedAt: "2026-11-10T17:15:00-05:00"
-updatedAt: "2026-12-14T01:30:00-05:00"
+updatedAt: "2026-12-25T02:59:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["raptors schedule december 2026", "toronto raptors games december", "next raptors game", "raptors december 2026"]
@@ -66,7 +66,7 @@ downloads:
     pages: 1
 summary:
   - "The Toronto Raptors play 14 games in December 2026, six at home and eight on the road, per NBA.com pages read Dec. 14, 2026."
-  - "The NBA's updated schedule added home games against Charlotte on Dec. 7 and at Milwaukee on Dec. 10 and moved the San Antonio game from Thu., Dec. 3, to Wed., Dec. 2."
+  - "The NBA's updated schedule added a home game against Charlotte on Dec. 7 and a road game at Milwaukee on Dec. 10 and moved the San Antonio game from Thu., Dec. 3, to Wed., Dec. 2."
   - "Results so far: Dec. 1 Rockets 119, Raptors 114; Dec. 2 Spurs 120, Raptors 109; Dec. 7 Raptors 117, Hornets 111; Dec. 13 Thunder 116, Raptors 110. Next: Mon., Dec. 14, at Charlotte, 7 p.m. ET."
   - "No national U.S. TV network is listed for any December game, and Toronto has no game on Christmas Day."
 faq:

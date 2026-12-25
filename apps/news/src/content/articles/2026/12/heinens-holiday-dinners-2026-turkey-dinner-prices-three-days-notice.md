@@ -3,6 +3,7 @@ title: "Heinen's Holiday Dinners 2026: Turkey Dinners From $89.99"
 description: "Heinen's complete turkey dinners cost $89.99 to $169.99 and need three days' notice. Price per person, roast portion math and order-by dates inside."
 type: news
 publishedAt: "2026-12-19T08:58:00-05:00"
+updatedAt: "2026-12-25T04:00:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["heinen's christmas dinner 2026", "heinens holiday dinners", "heinen's turkey dinner price", "heinen's rib roast pre order"]
@@ -51,7 +52,7 @@ assets:
         - cells: { item: "Butcher shop pickup window ends Dec. 29", serves: "-", price: "-", per: "-" }
           src: 2
           quote: "The pickup window is from December 16 through December 29."
-      note: "For a Thu., Dec. 24 pickup: turkey dinner order by Mon., Dec. 21; rib roast or ham order by Tue., Dec. 22. Write your pickup date and time here."
+      note: "For a Thu., Dec. 24 pickup, turkey dinners were due Mon., Dec. 21 and rib roast or ham Tue., Dec. 22. Butcher shop pre-orders are open until Dec. 27."
       unconfirmed:
         - { label: "Christmas Eve and Christmas Day store hours", why: "Not posted on the Heinen's pages read Dec. 19, 2026" }
 hero:
@@ -128,7 +129,7 @@ The two large dinners cost less per person than the dinner for 5, by $1.00 to $2
 
 Each of the three dinners carries the line "Three days advance notice required. Please order early to ensure availability." The page says to place an order in store or over the phone with your preferred location, or to schedule an order for curbside pickup, delivery or in-store pickup. It adds: "turkey dinner orders placed in-store or over the phone are not eligible for curbside pickup or delivery." The page posts no pickup times.
 
-Heinen's does not post a Christmas order-by date. Counting back three days from a pickup on Thursday, Dec. 24, the order falls on Monday, Dec. 21, by our count. The page does not say whether the three days count from the time of pickup, so an earlier order is safer.
+Heinen's does not post a Christmas order-by date. Counting back three days from a pickup on Thursday, Dec. 24, the order fell on Monday, Dec. 21, by our count. The page does not say whether the three days count from the time of pickup, so an earlier order is safer.
 
 ## Heinen's rib roast, tenderloin and ham pre-orders
 
@@ -140,7 +141,7 @@ Heinen's Holiday Butcher Shop Selections page says: "Pre-orders for Heinen's But
 | Rib roast, tenderloin, strip roast, spiral ham | 48 hours | Mon., Dec. 21 | Tue., Dec. 22 |
 | Pork crown roast (call or visit a store) | 120 hours | Fri., Dec. 18, passed | Sat., Dec. 19 |
 
-Heinen's says "most pre-orders require at least 48 hours advance notice," and that the pork crown roast "requires 120 hours advance notice for preparation" and can be pre-ordered only by calling or visiting a store. Pre-orders for the other cuts open online, by phone or in store, and custom cuts must be requested by calling or visiting a store. The dates in the last two columns count back from the notice at the same time of day; the 120 hours for a Dec. 24 pickup land on today, Dec. 19.
+Heinen's says "most pre-orders require at least 48 hours advance notice," and that the pork crown roast "requires 120 hours advance notice for preparation" and can be pre-ordered only by calling or visiting a store. Pre-orders for the other cuts open online, by phone or in store, and custom cuts must be requested by calling or visiting a store. The dates in the last two columns count back from the notice at the same time of day; the 120 hours for a Dec. 24 pickup landed on Saturday, Dec. 19.
 
 ## How much roast or ham does Heinen's say to buy?
 
@@ -158,7 +159,7 @@ For rib roasts, the page adds that each bone is approximately 2 to 2.5 pounds. P
 
 ## Are Heinen's stores open on Christmas Eve and Christmas Day 2026?
 
-Christmas Eve and Christmas Day hours were not posted on the Heinen's pages read on Dec. 19, 2026. They are not yet announced there. The store pages carry the line "Hours may vary on some holidays," so check your store's page before a pickup trip on Dec. 24. Heinen's catering page, which covers separate catering orders, says they "require 48 – 72 hours for preparation," and that curbside pickup and delivery are not offered at the Chagrin Falls or Hudson locations.
+Christmas Eve and Christmas Day hours were not posted on the Heinen's pages read on Dec. 19, 2026. They are not yet announced there. The store pages carry the line "Hours may vary on some holidays," so check your store's page before a trip. Heinen's catering page, which covers separate catering orders, says they "require 48 – 72 hours for preparation," and that curbside pickup and delivery are not offered at the Chagrin Falls or Hudson locations.
 
 ## How Heinen's compares with other grocers' Christmas meals
 

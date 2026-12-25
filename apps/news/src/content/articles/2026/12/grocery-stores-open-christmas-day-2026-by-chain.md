@@ -3,7 +3,7 @@ title: "Are Grocery Stores Open on Christmas Day 2026? 27 Chains Checked"
 description: "Grocery stores open Christmas Day 2026? Walmart, Target, Costco and Sam's Club are closed Fri., Dec. 25. Eve closing times for 27 chains, plus a printable."
 type: news
 publishedAt: "2026-12-02T20:44:00-05:00"
-updatedAt: "2026-12-10T16:48:00-05:00"
+updatedAt: "2026-12-25T03:28:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["grocery stores open christmas day 2026", "are grocery stores open on christmas 2026", "what grocery stores are open christmas eve 2026", "is kroger open christmas day 2026"]
@@ -12,7 +12,7 @@ assets:
   overlay: true
   kicker: "Christmas Day, Fri., Dec. 25, 2026"
   date: "2026-12-25"
-  card: { top: "Walmart, Target, Costco, Sam's Club", big: "Closed", bottom: "Walmart closes 6 p.m. Christmas Eve" }
+  card: { top: "Walmart, Target, Costco, Sam's Club", big: "Closed", bottom: "Walmart closed 6 p.m. Christmas Eve" }
   printable:
     kit: fact-table
     slug: grocery-stores-open-christmas-day-2026-checklist
@@ -40,9 +40,9 @@ assets:
         - cells: { chain: "Sam's Club", day: "Closed", eve: "6 p.m.", year: "Posted hours" }
           src: 4
           quote: "Christmas Eve: 8:00 a.m. - 6:00 p.m. (Plus members) 9:00 a.m. - 6:00 p.m. (Club members)"
-        - cells: { chain: "Publix", day: "Closed", eve: "Early close, time posted in stores", year: "2026" }
-          src: 6
-          quote: "We also close early on Christmas Eve, New Year's Eve and New Year's Day; the times are posted in our stores prior to the holidays."
+        - cells: { chain: "Publix", day: "Closed", eve: "7 p.m.", year: "2026" }
+          src: 20
+          quote: "Christmas Eve (Dec. 24): Closes at 7 p.m."
         - cells: { chain: "Sprouts", day: "Closed", eve: "7 p.m.", year: "Page names no year" }
           src: 5
           quote: "Christmas Eve: 7am–7pm"
@@ -97,14 +97,14 @@ hero:
     author: "Alabama Extension"
 summary:
   - "Walmart, Target and Costco say their stores are closed on Christmas Day, Friday, Dec. 25, 2026, and Publix says it closes on Christmas."
-  - "Walmart closes at 6 p.m. and Target by 8 p.m. local time on Christmas Eve, Thursday, Dec. 24, 2026; Sam's Club's posted hours say 6 p.m."
+  - "Walmart closed at 6 p.m., Publix at 7 p.m. and Target by 8 p.m. local time on Christmas Eve, Thursday, Dec. 24, 2026; Sam's Club's posted hours say 6 p.m."
   - "Of 27 chains in the table, 24 are closed on Dec. 25; Albertsons and Safeway had some stores open in 2025, and most 7-Eleven stores stayed open."
   - "Chains that have not posted 2026 hours show their 2025 times, marked 2025."
 faq:
   - q: "Is Costco open on Christmas Eve 2026?"
     a: "Costco's closure list does not include Dec. 24, so warehouses open with local hours. USA Today reported 10 a.m. to 5 p.m. for Dec. 24, 2025, so check your warehouse page before you go."
   - q: "Is Publix open on Christmas Eve 2026?"
-    a: "Yes, with an early close. Publix says it posts the times in its stores before the holiday; the 2026 closing time is not yet announced. USA Today reported a 7 p.m. close for Dec. 24, 2025."
+    a: "Yes, with an early close. Publix stores closed at 7 p.m. on Thursday, Dec. 24, 2026, according to ABC News (Dec. 21, 2026) and Newsweek; Publix's own page says it posts the times in its stores. USA Today reported a 7 p.m. close for Dec. 24, 2025."
   - q: "Are Aldi stores open on Christmas Day?"
     a: "Aldi stores were closed on Christmas Day 2025, according to CBS News and USA Today. CBS News said Aldi stores close generally at 4 p.m. on Christmas Eve. Aldi's 2026 hours could not be confirmed."
   - q: "Is Whole Foods open on Christmas Day 2026?"
@@ -185,6 +185,13 @@ sources:
     url: "https://www.yahoo.com/news/articles/cvs-walgreens-open-christmas-eve-200146331.html"
     publisher: "USA Today via Yahoo"
     date: "2025-12-22"
+  - title: "Grocery store holiday hours: Which retailers are open and closed this Christmas"
+    url: "https://abcnews.com/GMA/Food/Grocery-stores-open-Christmas-2026/story?id=139013162"
+    publisher: "ABC News"
+    date: "2026-12-21"
+  - title: "grocery stores open christmas 2026"
+    url: "https://newsweek.com/grocery-stores-open-christmas-2026-12831436"
+    publisher: "Newsweek"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -203,7 +210,7 @@ downloads:
 draft: false
 ---
 
-**Most major grocery chains are closed on Christmas Day, Friday, Dec. 25, 2026: Walmart, Target and Costco say so on their own 2026 pages, and Publix's newsroom says its stores close on Christmas.** Walmart closes at 6 p.m. and Target by 8 p.m. local time on Christmas Eve, Thursday, Dec. 24. Chains without a confirmed 2026 hour show 2025 values, marked 2025.
+**Most major grocery chains are closed on Christmas Day, Friday, Dec. 25, 2026: Walmart, Target and Costco say so on their own 2026 pages, and Publix's newsroom says its stores close on Christmas.** Walmart closed at 6 p.m., Publix at 7 p.m. and Target by 8 p.m. local time on Christmas Eve, Thursday, Dec. 24. Chains without a confirmed 2026 hour show 2025 values, marked 2025.
 
 ## Grocery store hours on Christmas Eve and Christmas Day by chain
 
@@ -217,7 +224,7 @@ Each chain name links to the page behind its row.
 | [Sam's Club](https://help.samsclub.com/app/answers/detail/a_id/171) | Closed | 8 a.m.-6 p.m. Plus, 9 a.m.-6 p.m. Club | Sam's Club posted hours, no year named |
 | [BJ's](https://newsroom.bjs.com/press-releases/news-details/2025/Tis-the-Season-of-Savings-BJs-Wholesale-Club-Black-Friday-Deals-Begin-November-17/default.aspx) | Closed (2025) | 8 a.m.-6 p.m. (2025) | BJ's release, 2025 |
 | [Kroger](https://www.yahoo.com/news/articles/whats-open-closed-christmas-eve-050132293.html) | Closed (2025) | Most stores 6-8 p.m. (2025) | USA Today and Associated Press (AP), 2025 |
-| [Publix](https://corporate.publix.com/Newsroom/q-and-a) | Closed | Early close, time posted in stores; 7 p.m. in 2025 | Publix newsroom Q&A, 2026; USA Today, 2025 |
+| [Publix](https://corporate.publix.com/Newsroom/q-and-a) | Closed | 7 p.m. | ABC News and Newsweek, 2026; Publix newsroom Q&A, 2026 |
 | [Aldi](https://www.cbsnews.com/news/open-christmas-eve-2025) | Closed (2025) | About 4 p.m. (2025) | CBS News, 2025 |
 | [Trader Joe's](https://www.cbsnews.com/news/open-christmas-eve-2025) | Closed (2025) | 5 p.m. (2025) | CBS News, 2025 |
 | [Whole Foods](https://www.yahoo.com/news/articles/whats-open-closed-christmas-eve-050132293.html) | Closed (2025) | 7 p.m. (2025) | USA Today, 2025 |
@@ -242,7 +249,7 @@ The Walmart, Target and Costco rows come from each company's own page. Costco's 
 
 ## Which grocery stores close first on Christmas Eve?
 
-Among the times in the table, Aldi (about 4 p.m. in 2025, per CBS News) and some Hy-Vee stores (as early as 4 p.m. in 2025, per The Takeout) close first. Trader Joe's and Giant Eagle followed at 5 p.m. in 2025. Walmart (6 p.m.), Sam's Club (6 p.m.), Sprouts (7 p.m.) and Target (by 8 p.m.) are the only posted 2026 times. Winn-Dixie's 9 p.m. in 2025, per USA Today, is the latest time in the table.
+Among the times in the table, Aldi (about 4 p.m. in 2025, per CBS News) and some Hy-Vee stores (as early as 4 p.m. in 2025, per The Takeout) close first. Trader Joe's and Giant Eagle followed at 5 p.m. in 2025. Walmart (6 p.m.), Sam's Club (6 p.m.), Publix (7 p.m., per ABC News and Newsweek), Sprouts (7 p.m.) and Target (by 8 p.m.) are the only 2026 times in it. Winn-Dixie's 9 p.m. in 2025, per USA Today, is the latest time in the table.
 
 ## Is Kroger open on Christmas Day 2026?
 
@@ -262,7 +269,7 @@ Dec. 26, 2026 is a Saturday. Kroger resumed regular hours on Dec. 26 in 2025, pe
 
 ## How to check your grocery store before Dec. 24
 
-Walmart's page says hours may vary by location, and Sam's Club says the same for its clubs. Publix posts its Christmas Eve closing time in its stores. Use the chain's store locator for the Thursday, Dec. 24 and Friday, Dec. 25 hours of the store you plan to visit. Costco lists its [holiday closures](/news/costco-holiday-hours-closures-2026-2027/), and [Christmas Eve and Christmas Day store hours](/news/christmas-eve-christmas-day-2026-store-hours/) covers home improvement and other retailers.
+Walmart's page says hours may vary by location, and Sam's Club says the same for its clubs. Publix posts its store times in the stores; ABC News and Newsweek reported a 7 p.m. close on Dec. 24. Use the chain's store locator for the Thursday, Dec. 24 and Friday, Dec. 25 hours of the store you plan to visit. Costco lists its [holiday closures](/news/costco-holiday-hours-closures-2026-2027/), and [Christmas Eve and Christmas Day store hours](/news/christmas-eve-christmas-day-2026-store-hours/) covers home improvement and other retailers.
 
 Christmas Day is [Friday, Dec. 25](/when-is/christmas-day/); mark the closing on the [December 2026 printable calendar](/december-calendars.html).
 

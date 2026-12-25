@@ -3,7 +3,7 @@ title: "NBA Games Today: Sunday, Nov. 1, 2026, 4 Games From 3:30 p.m. ET"
 description: "NBA games Sunday, Nov. 1, 2026: 4 games, first tip-off 3:30 p.m. ET, all on NBA League Pass. A time-zone table for every game and a printable sheet."
 type: news
 publishedAt: "2026-10-30T01:58:00-04:00"
-updatedAt: "2026-11-14T17:05:00-05:00"
+updatedAt: "2026-12-25T02:59:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["NBA games today November 1 2026", "NBA schedule November 1 2026", "NBA games Sunday", "NBA games after clocks fall back", "printable NBA schedule"]
@@ -43,7 +43,7 @@ hero:
     authorUrl: "https://www.flickr.com/people/66897286@N00"
 summary:
   - "Four National Basketball Association (NBA) games were scheduled for Sunday, Nov. 1, 2026, per NBA.com, from 3:30 p.m. to 9:00 p.m. Eastern Time (ET)."
-  - "Clocks fell back at 2 a.m. on Nov. 1, so every tip-off was on standard time, and Arizona and Hawaii were one hour farther from Eastern Time than on Saturday."
+  - "Clocks fell back at 2 a.m. on Nov. 1, so every tip-off was on standard time, and Arizona and Hawaii were one hour closer to Eastern Time than on Saturday."
   - "NBA.com listed no national TV for any of the four games; all four were on NBA League Pass."
   - "A time-zone table for every game, from Eastern to Hawaii, and a printable score sheet stay here as a record."
 faq:

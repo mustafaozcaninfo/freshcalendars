@@ -3,6 +3,7 @@ title: "Monday Night Football: Texans at Packers, Jan. 4, 8:15 p.m. ET"
 description: "Texans at Packers kicks off Mon., Jan. 4, 2027, at 8:15 p.m. ET on ESPN. It is the season's last Monday game. Kickoff in four zones and a free printable."
 type: news
 publishedAt: "2026-12-21T22:40:00-05:00"
+updatedAt: "2026-12-25T03:05:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["monday night football tonight", "texans vs packers monday night football", "texans packers january 4 2027 time channel", "mnf week 17 2026"]
@@ -116,9 +117,10 @@ Yes. The league's [flexible scheduling procedures](https://www.nfl.com/legal/fle
 | Date | Kickoff (ET) | Game | Where to watch |
 |---|---|---|---|
 | Thu., Dec. 31 | 8:15 p.m. | Ravens at Bengals | Prime Video |
-| Sat., Jan. 2 | 4:30 p.m. | Matchup not yet announced | NBC, Peacock |
-| Sat., Jan. 2 | 8 p.m. | Matchup not yet announced | Peacock |
-| Sun., Jan. 3 | 8:20 p.m. | Eagles at 49ers | NBC |
+| Sat., Jan. 2 | 4:30 p.m. | Commanders at Jaguars | NBC |
+| Sat., Jan. 2 | 8 p.m. | Chiefs at Chargers | Peacock |
+| Sun., Jan. 3 | 4:25 p.m. | Eagles at 49ers | FOX |
+| Sun., Jan. 3 | 8:20 p.m. | Broncos at Patriots | NBC |
 | Mon., Jan. 4 | 8:15 p.m. | Texans at Packers | ESPN |
 
 These are the night and Saturday games; our [NFL Week 17 schedule and pick'em sheet](/news/nfl-week-17-schedule-2026-printable-pick-em-sheet-game-times/) has the wider slate. Other Jan. 4 games are in [sports on TV today](/news/sports-on-tv-today-january-4-2027/). A week before the Green Bay game, the Monday matchup is [Giants at Lions on Dec. 28](/news/monday-night-football-tonight-giants-lions-mnf-december-28-2026/).

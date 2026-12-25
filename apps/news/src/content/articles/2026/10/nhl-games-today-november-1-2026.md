@@ -3,7 +3,7 @@ title: "NHL Games Today, Nov. 1, 2026: 5 Games, 1:00 to 8:00 p.m. ET"
 description: "NHL games on Sunday, Nov. 1, 2026: 5 games from 1:00 to 8:00 p.m. ET, with final scores. Time-zone table for every game, Canadian TV channels, printable."
 type: news
 publishedAt: "2026-10-30T01:58:00-04:00"
-updatedAt: "2026-11-14T17:18:00-05:00"
+updatedAt: "2026-12-25T02:59:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["NHL games today November 1 2026", "NHL schedule November 1 2026", "NHL games Sunday", "NHL TV schedule today", "printable NHL schedule"]
@@ -43,7 +43,7 @@ hero:
     authorUrl: "https://www.flickr.com/people/9751269@N07"
 summary:
   - "The National Hockey League (NHL) played 5 games on Sunday, Nov. 1, 2026, from 1:00 p.m. to 8:00 p.m. Eastern Time (ET); the Hurricanes beat the Jets 7-0 in the first."
-  - "Clocks fell back at 2 a.m. on Nov. 1, so every start was on standard time, and Arizona and Hawaii were one hour farther from Eastern Time than they were on Saturday."
+  - "Clocks fell back at 2 a.m. on Nov. 1, so every start was on standard time, and Arizona and Hawaii were one hour closer to Eastern Time than they were on Saturday."
   - "NHL Network was the U.S. national channel for Jets at Hurricanes (1:00 p.m. ET) and Oilers at Rangers (6:00 p.m. ET); ESPN+ had the other three U.S. games."
   - "A table gives the final score of every game, with a time-zone table from Eastern to Hawaii, a TV table with Canadian channels and a printable sheet."
 faq:

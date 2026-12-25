@@ -1,13 +1,11 @@
 {
   "v": 3,
   "kit": "holiday-planner",
-  "hash": "ff49c6521c4d074f",
+  "hash": "ebe27cf09ad98e04",
   "files": [
     "/news/downloads/tops-christmas-2026/tops-christmas-2026-holiday-planner.pdf"
   ],
   "computed": [
-    "December 21",
-    "December 24",
     "December 25"
   ]
 }

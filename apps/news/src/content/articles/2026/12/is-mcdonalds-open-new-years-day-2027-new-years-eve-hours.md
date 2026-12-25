@@ -3,7 +3,7 @@ title: "Is McDonald's Open on New Year's Day 2027? Not Yet Announced"
 description: "McDonald's has not announced New Year's Day 2027 hours; it was open Jan. 1, 2026, with hours varying by location. Last year's Eve and Day plus a printable."
 type: news
 publishedAt: "2026-12-14T06:10:00-05:00"
-updatedAt: "2026-12-14T06:10:00-05:00"
+updatedAt: "2026-12-25T02:59:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["is mcdonald's open on new years day 2027", "mcdonald's new years eve hours 2026", "mcdonalds hours jan 1 2027"]
@@ -58,7 +58,7 @@ hero:
     authorUrl: "https://commons.wikimedia.org/wiki/User:BanjoZebra"
 summary:
   - "McDonald's has not announced hours for New Year's Eve, Dec. 31, 2026, or New Year's Day, Jan. 1, 2027, as of Dec. 14, 2026."
-  - "In 2026, a company spokesperson confirmed to USA Today that McDonald's would be open on Jan. 1, and said hours vary by location."
+  - "Last year, a company spokesperson confirmed to USA Today that McDonald's would be open on Jan. 1, 2026, and said hours vary by location."
   - "CBS News reported last year that most McDonald's locations stayed open on New Year's Eve and welcomed customers on New Year's Day."
   - "About 95% of McDonald's 45,356 restaurants were franchised at year-end 2025, per its annual report."
 faq:

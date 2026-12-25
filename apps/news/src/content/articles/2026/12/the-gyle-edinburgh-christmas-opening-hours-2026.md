@@ -3,7 +3,7 @@ title: "Gyle Christmas Opening Hours 2026: Boxing Day 10am to 6pm"
 description: "The Gyle in Edinburgh is closed Dec. 25 and Jan. 1, open 10am to 6pm Boxing Day. Hours for the centre, four stores and a printable card."
 type: news
 publishedAt: "2026-12-09T19:40:00-05:00"
-updatedAt: "2026-12-09T19:40:00-05:00"
+updatedAt: "2026-12-25T04:06:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["gyle christmas opening hours 2026", "gyle shopping centre boxing day opening hours", "gyle new years day opening hours", "is morrisons gyle open on new year's day"]
@@ -98,16 +98,16 @@ summary:
   - "Gyle Shopping Centre in Edinburgh is closed on Christmas Day, Friday, Dec. 25, 2026, and on New Year's Day, Friday, Jan. 1, 2027."
   - "On Boxing Day, Saturday, Dec. 26, the centre is open 10am to 6pm, while Marks & Spencer (M&S) and Next are closed."
   - "Morrisons is the only one of the five listed businesses open on Jan. 1, from 9am to 6pm."
-  - "The centre is open until 9pm on Dec. 21, 22 and 23, and Scotland's bank holidays fall on Monday, Dec. 28 and Monday, Jan. 4."
+  - "The centre was open until 9pm on Dec. 21, 22 and 23; Scotland's bank holidays fall on Monday, Dec. 28 and Monday, Jan. 4."
 faq:
   - q: "Is the Gyle open on Boxing Day 2026?"
     a: "Yes, 10am to 6pm on Saturday, Dec. 26, according to the centre's festive poster. M&S and Next are closed that day; Boots is open 10am to 6pm and Morrisons 9am to 6pm."
   - q: "Is Morrisons at the Gyle open on New Year's Day 2027?"
     a: "Yes, 9am to 6pm on Friday, Jan. 1, 2027. The centre, M&S, Boots and Next are closed."
   - q: "What time does the Gyle close on Christmas Eve 2026?"
-    a: "6pm on Thursday, Dec. 24. The centre opens at 8am, and M&S and Morrisons open at 6am."
+    a: "6pm on Thursday, Dec. 24. The centre opened at 8am, and M&S and Morrisons opened at 6am."
   - q: "Is the Gyle open late before Christmas?"
-    a: "The centre is open until 9pm on Monday, Dec. 21, Tuesday, Dec. 22 and Wednesday, Dec. 23, and until 8pm from Monday, Dec. 14 to Friday, Dec. 18."
+    a: "The centre was open until 9pm on Monday, Dec. 21, Tuesday, Dec. 22 and Wednesday, Dec. 23, and until 8pm from Monday, Dec. 14 to Friday, Dec. 18."
 sources:
   - title: "Festive Opening Hours 2026 | Gyle Shopping Centre"
     url: "https://www.gyleshopping.com/news-events/festive-opening-hours-2026/"
@@ -182,9 +182,9 @@ On Friday, Jan. 1, 2027 the centre, M&S, Boots and Next are closed. Morrisons is
 
 ## Which Gyle shops open earliest and close latest?
 
-- **Late nights:** the centre is open until 9pm on Monday, Dec. 21, Tuesday, Dec. 22 and Wednesday, Dec. 23, and Next matches that. Morrisons closes at 11pm on those three days.
-- **Early starts:** M&S opens at 6am from Sunday, Dec. 20 to Thursday, Dec. 24. Morrisons opens at 6am from Monday, Dec. 21 to Thursday, Dec. 24.
-- **Christmas Eve:** all five close at 6pm on Thursday, Dec. 24.
+- **Late nights:** the centre was open until 9pm on Monday, Dec. 21, Tuesday, Dec. 22 and Wednesday, Dec. 23, and Next matched that. Morrisons closed at 11pm on those three days.
+- **Early starts:** M&S opened at 6am from Sunday, Dec. 20 to Thursday, Dec. 24. Morrisons opened at 6am from Monday, Dec. 21 to Thursday, Dec. 24.
+- **Christmas Eve:** all five closed at 6pm on Thursday, Dec. 24.
 - **New Year's Eve:** the centre closes at 5pm on Thursday, Dec. 31, and so does Next. Morrisons closes at 7pm.
 
 ## How do the festive hours compare with normal hours?

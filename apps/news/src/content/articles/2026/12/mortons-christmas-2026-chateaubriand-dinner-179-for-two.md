@@ -1,35 +1,35 @@
 ---
 title: "Morton's Christmas 2026: Chateaubriand Dinner for Two at $179"
-description: "Morton's Chateaubriand Dinner for Two is $179 for two on Dec. 24-31, 2026, and most locations are open Christmas Day. Free printable with dates and hours."
+description: "Morton's Chateaubriand Dinner for Two is $179 for two from Dec. 24 to Jan. 3; most locations are open Christmas Day. Printable with dates and hours."
 type: news
 publishedAt: "2026-12-17T14:45:00-05:00"
-updatedAt: "2026-12-17T14:45:00-05:00"
+updatedAt: "2026-12-25T03:06:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["mortons christmas 2026", "morton's chateaubriand dinner for two", "is morton's open on christmas day 2026", "morton's new year's eve 2026"]
 assets:
   overlay: true
-  kicker: "Morton's, Dec. 24-31, 2026"
+  kicker: "Morton's, Dec. 24 to Jan. 3"
   date: "2026-12-25"
-  card: { top: "Chateaubriand Dinner for Two", big: "$179", bottom: "Dec. 24-31, participating U.S. locations" }
+  card: { top: "Chateaubriand Dinner for Two", big: "$179", bottom: "Dec. 24 to Jan. 3, participating U.S. locations" }
   printable:
     kit: fact-table
     slug: mortons-christmas-2026-holiday-dinner-dates-hours
     group: mortons-christmas-2026
     title: "Morton's Christmas 2026: Holiday Dinner Dates and Hours"
     subtitle: "Chateaubriand Dinner for Two, Christmas Day and New Year's Eve, in Morton's words"
-    note: "Source: Morton's The Steakhouse Chateaubriand Holiday Dinner page and Troy, Michigan location page, read Dec. 17, 2026. Troy rows are one location; hours at other locations vary."
-    description: "One-page Morton's Christmas 2026 sheet: Chateaubriand Dinner for Two at $179, Dec. 24-31, Christmas Day and New Year's Eve notes, and Troy, Michigan hours."
+    note: "Source: Morton's The Steakhouse Chateaubriand Holiday Dinner page and Troy, Michigan location page; Chateaubriand page read Dec. 25, 2026, Troy page read Dec. 17, 2026. Troy rows are one location; hours at other locations vary."
+    description: "One-page Morton's Christmas 2026 sheet: Chateaubriand Dinner for Two at $179, Dec. 24 to Jan. 3, Christmas Day and New Year's Eve notes, and Troy, Michigan hours."
     alt: "Printable table of Morton's Christmas 2026 dates: Chateaubriand Dinner for Two at $179, Christmas Day and New Year's Eve openings, and Troy hours"
     data:
       columns:
         - { key: date, label: "Date or rule" }
         - { key: what, label: "What Morton's says" }
       rows:
-        - { cells: { date: "Wed., Dec. 23, 2026", what: "Landry's Select Club members may have the Chateaubriand Dinner for Two early" }, src: 1, quote: "members may enjoy the Chateaubriand Dinner for Two early on Wednesday, December 23." }
-        - { cells: { date: "Thu., Dec. 24 to Thu., Dec. 31, 2026", what: "Chateaubriand Dinner for Two available" }, src: 1, quote: "Available December 24-31" }
+        - { cells: { date: "Wed., Dec. 23, 2026", what: "Landry's Select Club members could have the Chateaubriand Dinner for Two early (past)" }, src: 1, quote: "members may enjoy the Chateaubriand Dinner for Two early on Wednesday, December 23." }
+        - { cells: { date: "Thu., Dec. 24, 2026 to Sun., Jan. 3, 2027", what: "Chateaubriand Dinner for Two available (page header)" }, src: 1, quote: "Available December 24 - January 3" }
         - { cells: { date: "Price", what: "$179 for two guests at participating U.S. locations; sales tax and gratuity not included" }, src: 1, quote: "is $179 for two guests at participating U.S. Morton's locations" }
-        - { cells: { date: "Price in Toronto", what: "$255 for two" }, src: 1, quote: "*Toronto price is $255 for two." }
+        - { cells: { date: "Price in Toronto", what: "$255 in Canadian dollars (CAD) for two" }, src: 1, quote: "$255 CAD for two guests at Morton's Toronto." }
         - { cells: { date: "Fri., Dec. 25, 2026", what: "Most locations open; Toronto closed" }, src: 1, quote: "Most Morton's The Steakhouse locations are open on Christmas Day" }
         - { cells: { date: "Thu., Dec. 31, 2026", what: "All locations open on New Year's Eve" }, src: 1, quote: "Yes. All Morton's locations are open on New Year's Eve" }
         - { cells: { date: "Troy, MI: Thu., Dec. 24, 2026", what: "4 p.m. to 9 p.m. (one location)" }, src: 2, quote: "Thu, Dec 24, 2026: 4:00 PM - 9:00 PM" }
@@ -42,7 +42,7 @@ assets:
 hero:
   src: ../../../../assets/news/mortons-christmas-2026-chateaubriand-dinner-179-for-two/mortons-christmas-2026-chateaubriand-dinner-179-for-two.webp
   alt: "Sliced chateaubriand beef tenderloin with broccoli on a plate, for Morton's Christmas 2026 Chateaubriand dinner"
-  caption: "File photo of a sliced chateaubriand roast by Mark Miller (not Morton's dish). Morton's serves its Chateaubriand Dinner for Two Dec. 24-31, 2026."
+  caption: "File photo of a sliced chateaubriand roast by Mark Miller (not Morton's dish). Morton's serves its Chateaubriand Dinner for Two from Dec. 24 to Jan. 3."
   credit: "Photo: Mark Miller / Wikimedia Commons, cropped, edited"
   license:
     name: "CC BY-SA 4.0"
@@ -51,8 +51,8 @@ hero:
     author: "Mark Miller"
     authorUrl: "https://commons.wikimedia.org/wiki/User:Mark_Miller"
 summary:
-  - "Morton's The Steakhouse offers its Chateaubriand Dinner for Two Dec. 24-31, 2026, at $179 for two guests at participating U.S. locations; sales tax and gratuity are not included."
-  - "Landry's Select Club members may have the dinner early, on Wednesday, Dec. 23."
+  - "Morton's The Steakhouse offers its Chateaubriand Dinner for Two from Dec. 24 to Jan. 3, at $179 for two guests at participating U.S. locations; sales tax and gratuity are not included."
+  - "Landry's Select Club members could have the dinner early, on Wednesday, Dec. 23."
   - "Most Morton's locations are open on Christmas Day and all are open on New Year's Eve; Morton's Toronto is closed on Dec. 25."
   - "Morton's has not posted chain-wide holiday hours, a New Year's Eve menu or a holiday gift card bonus on the pages read Dec. 17."
 faq:
@@ -68,7 +68,7 @@ sources:
   - title: "Chateaubriand Holiday Dinner | Morton's The Steakhouse"
     url: "https://www.mortons.com/event/chateaubriand"
     publisher: "Morton's The Steakhouse (Landry's, Inc.)"
-    date: "2026-12-17"
+    date: "2026-12-25"
   - title: "Troy, MI (Detroit) | Hours + Location | Morton's The Steakhouse"
     url: "https://www.mortons.com/troy"
     publisher: "Morton's The Steakhouse (Landry's, Inc.)"
@@ -90,7 +90,7 @@ related: [mortons-thanksgiving-2026-menu-72-per-person-sides-to-go, pf-changs-op
 downloads:
   - group: "Morton's Christmas 2026 printables"
     title: "Morton's Christmas 2026: Holiday Dinner Dates and Hours"
-    description: "One-page Morton's Christmas 2026 sheet: Chateaubriand Dinner for Two at $179, Dec. 24-31, Christmas Day and New Year's Eve notes, and Troy, Michigan hours."
+    description: "One-page Morton's Christmas 2026 sheet: Chateaubriand Dinner for Two at $179, Dec. 24 to Jan. 3, Christmas Day and New Year's Eve notes, and Troy, Michigan hours."
     preview: ../../../../assets/news/mortons-christmas-2026/mortons-christmas-2026-holiday-dinner-dates-hours.png
     alt: "Printable table of Morton's Christmas 2026 dates: Chateaubriand Dinner for Two at $179, Christmas Day and New Year's Eve openings, and Troy hours"
     pdf: "/news/downloads/mortons-christmas-2026/mortons-christmas-2026-holiday-dinner-dates-hours.pdf"
@@ -99,18 +99,18 @@ downloads:
 draft: false
 ---
 
-**Morton's The Steakhouse serves its Chateaubriand Dinner for Two Dec. 24-31, 2026, at $179 for two guests at participating U.S. locations, and says most locations are open on Christmas Day, Friday, Dec. 25.** The details come from Morton's Chateaubriand Holiday Dinner page, read Dec. 17, 2026.
+**Morton's The Steakhouse serves its Chateaubriand Dinner for Two from Dec. 24 to Jan. 3, at $179 for two guests at participating U.S. locations, and says most locations are open on Christmas Day, Friday, Dec. 25.** The details come from Morton's Chateaubriand Holiday Dinner page, read Dec. 25, 2026. The page header says "Available December 24 - January 3", while its question-and-answer section says the dinner runs from Christmas Eve through New Year's Eve, so the end date differs by three days between the two. The page prints no year.
 
 | Date | What Morton's offers | Detail |
 |---|---|---|
-| Wed., Dec. 23 | Early access for Landry's Select Club members | "may enjoy the Chateaubriand Dinner for Two early" |
-| Thu., Dec. 24 to Thu., Dec. 31 | Chateaubriand Dinner for Two | "Available December 24-31"; $179 for two |
+| Wed., Dec. 23 | Early access for Landry's Select Club members (past) | "may enjoy the Chateaubriand Dinner for Two early" |
+| Thu., Dec. 24 to Sun., Jan. 3 | Chateaubriand Dinner for Two | "Available December 24 - January 3"; $179 for two |
 | Fri., Dec. 25 | Most locations open | Morton's Toronto is closed |
 | Thu., Dec. 31 | All locations open | New Year's Eve |
 
 ## How much is the Morton's Chateaubriand Dinner for Two?
 
-The page prices it at "$179 for two guests at participating U.S. Morton's locations," with "Sales tax & gratuity not included." Toronto's price is $255 for two, per Morton's, with no currency given. At $179 for two, the dinner works out to $89.50 a person before tax and tip. That is our arithmetic.
+The page prices it at "$179 for two guests at participating U.S. Morton's locations," with "Sales tax & gratuity not included." Toronto's price is $255 in Canadian dollars (CAD) for two guests, per Morton's. At $179 for two, the dinner works out to $89.50 a person before tax and tip. That is our arithmetic.
 
 Morton's says reservations are "strongly recommended for holiday dining due to increased demand." The page used for this story does not say what the dinner includes beyond its name, and no courses are listed here.
 
@@ -126,15 +126,15 @@ Hours sit on each location's page. As one example, the Troy, Michigan (Detroit) 
 | Fri., Dec. 25, 2026 | 12:00 PM - 9:00 PM |
 | Thu., Dec. 31, 2026 | 4:00 PM - 11:00 PM |
 
-That is one location. Hours at others vary, so check the page for the Morton's you plan to visit. The Troy page also lists "$179 for Two. Available December 24 - 31, 2026," which confirms the 2026 dates; the Chateaubriand page itself prints no year.
+That is one location. Hours at others vary, so check the page for the Morton's you plan to visit. The Troy page also lists "$179 for Two. Available December 24 - 31, 2026," which gives the year 2026 but ends on Dec. 31, not Jan. 3 as the Chateaubriand page header does; the Chateaubriand page itself prints no year.
 
 ## Is Morton's open on New Year's Eve 2026?
 
-Yes, per Morton's: "All Morton's locations are open on New Year's Eve," Thursday, Dec. 31, which is also the last day of the Chateaubriand Dinner. Morton's had not posted a New Year's Eve menu or price on the pages read. The Chateaubriand Dinner is the only holiday offer listed with a price.
+Yes, per Morton's: "All Morton's locations are open on New Year's Eve," Thursday, Dec. 31, which falls inside the Chateaubriand Dinner window on the page header (the page's question-and-answer section names New Year's Eve as the end). Morton's had not posted a New Year's Eve menu or price on the pages read. The Chateaubriand Dinner is the only holiday offer listed with a price.
 
 ## What do Landry's Select Club members get?
 
-Members of Landry's Select Club "may enjoy the Chateaubriand Dinner for Two early on Wednesday, December 23." The holiday private dining page says members earn points. On gift cards, Morton's says "Select Club points are not earned when a gift card is redeemed."
+Members of Landry's Select Club could have the dinner early: the page says they "may enjoy the Chateaubriand Dinner for Two early on Wednesday, December 23." The holiday private dining page says members earn points. On gift cards, Morton's says "Select Club points are not earned when a gift card is redeemed."
 
 ## Does Morton's have a Christmas gift card bonus in 2026?
 
@@ -146,4 +146,4 @@ For Morton's November holiday, see the [Morton's Thanksgiving 2026 menu](/news/m
 
 ## Print the Morton's Christmas 2026 dates and hours
 
-The free one-page printable, "Morton's Christmas 2026: Holiday Dinner Dates and Hours," lists the Dec. 23 early access, the Dec. 24-31 dinner and price, Christmas Day and New Year's Eve openings, and the Troy hours, each with Morton's own wording. The Troy rows are labeled as one location.
+The free one-page printable, "Morton's Christmas 2026: Holiday Dinner Dates and Hours," lists the Dec. 23 early access, the Dec. 24 to Jan. 3 dinner and price, Christmas Day and New Year's Eve openings, and the Troy hours, each with Morton's own wording. The Troy rows are labeled as one location.

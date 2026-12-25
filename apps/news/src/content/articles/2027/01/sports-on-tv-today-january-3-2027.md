@@ -1,9 +1,9 @@
 ---
-title: "Sports on TV Today, Jan. 3, 2027: NFL Week 17, Eagles at 49ers on SNF"
-description: "Jan. 3, 2027: NFL on FOX and CBS, Eagles at 49ers 8:20 p.m. ET, World Darts Championship final 3 p.m. ET. Four time zones and a printable."
+title: "Sports on TV Today, Jan. 3, 2027: 12 NFL Games, Broncos at Patriots"
+description: "Jan. 3, 2027: 12 NFL games on FOX, CBS and NBC, Broncos at Patriots 8:20 p.m. ET, World Darts final 3 p.m. ET. Four time zones and a printable."
 type: news
 publishedAt: "2026-12-21T17:11:00-05:00"
-updatedAt: "2026-12-21T17:11:00-05:00"
+updatedAt: "2026-12-25T03:06:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["sports on TV today", "NFL games today January 3 2027", "sports on TV Sunday January 3 2027", "what NFL games are on TV today", "printable sports TV schedule"]
@@ -11,38 +11,39 @@ assets:
   overlay: true
   kicker: "Sports on TV, Sun., Jan. 3, 2027"
   date: "2027-01-03"
-  card: { top: "Eagles at 49ers, NBC and Peacock", big: "8:20 p.m. ET", bottom: "Seven NFL games at 1 p.m. ET" }
+  card: { top: "Broncos at Patriots, NBC", big: "8:20 p.m. ET", bottom: "Eight NFL games at 1 p.m. ET" }
   printable:
     kit: watch-guide
     slug: sports-on-tv-sunday-january-3-2027
     group: sports-tv-2027
     title: "Sports on TV Sunday, Jan. 3, 2027"
     subtitle: "NFL Week 17 and the World Darts final in ET, CT, MT and PT"
-    note: "Source: NFL.com Week 17 schedule; NBC Sports Pressbox (May 11, 2026); Alexandra Palace (Nov. 18, 2026). Time-zone conversions are ours. Sunday games can move under the NFL's flexible scheduling."
-    description: "A sports on TV sheet for Sunday, Jan. 3, 2027: ten NFL Week 17 games and the World Darts final with ET, CT, MT and PT times, channels and a pick column."
-    alt: "Printable sports on TV sheet for Sunday, Jan. 3, 2027, listing ten NFL games and the darts final with times in four zones and channels"
+    note: "Source: NFL.com Week 17 schedule (Dec. 25, 2026); Alexandra Palace (Nov. 18, 2026). Time-zone conversions are ours. Sunday games can move under the NFL's flexible scheduling."
+    description: "A sports on TV sheet for Sunday, Jan. 3, 2027: twelve NFL Week 17 games and the World Darts final with ET, CT, MT and PT times, channels and a pick column."
+    alt: "Printable sports on TV sheet for Sunday, Jan. 3, 2027, listing twelve NFL games and the darts final with times in four zones and channels"
     data:
       pick: "My pick"
       events:
+        - { start: "2027-01-03T13:00-05:00", title: "NFL: Rams at Buccaneers", detail: "Raymond James Stadium", channel: "FOX", airing: live, src: 1, quote: "Rams at Buccaneers, Sunday, January 3rd, 1:00 PM, FOX" }
         - { start: "2027-01-03T13:00-05:00", title: "NFL: Saints at Falcons", detail: "Mercedes-Benz Stadium", channel: "FOX", airing: live, src: 1, quote: "Saints at Falcons, Sunday, January 3rd, 1:00 PM, FOX" }
-        - { start: "2027-01-03T13:00-05:00", title: "NFL: Seahawks at Panthers", detail: "Bank of America Stadium", channel: "FOX", airing: live, src: 1, quote: "Seahawks at Panthers, Sunday, January 3rd, 1:00 PM, FOX" }
         - { start: "2027-01-03T13:00-05:00", title: "NFL: Colts at Browns", detail: "Huntington Bank Field", channel: "FOX", airing: live, src: 1, quote: "Colts at Browns, Sunday, January 3rd, 1:00 PM, FOX" }
         - { start: "2027-01-03T13:00-05:00", title: "NFL: Giants at Cowboys", detail: "AT&T Stadium", channel: "FOX", airing: live, src: 1, quote: "Giants at Cowboys, Sunday, January 3rd, 1:00 PM, FOX" }
+        - { start: "2027-01-03T13:00-05:00", title: "NFL: Seahawks at Panthers", detail: "Bank of America Stadium", channel: "CBS", airing: live, src: 1, quote: "Seahawks at Panthers, Sunday, January 3rd, 1:00 PM, CBS" }
         - { start: "2027-01-03T13:00-05:00", title: "NFL: Bills at Dolphins", detail: "Hard Rock Stadium", channel: "CBS", airing: live, src: 1, quote: "Bills at Dolphins, Sunday, January 3rd, 1:00 PM, CBS" }
         - { start: "2027-01-03T13:00-05:00", title: "NFL: Vikings at Jets", detail: "MetLife Stadium", channel: "CBS", airing: live, src: 1, quote: "Vikings at Jets, Sunday, January 3rd, 1:00 PM, CBS" }
         - { start: "2027-01-03T13:00-05:00", title: "NFL: Steelers at Titans", detail: "Nissan Stadium", channel: "CBS", airing: live, src: 1, quote: "Steelers at Titans, Sunday, January 3rd, 1:00 PM, CBS" }
         - { start: "2027-01-03T20:00+00:00", tz: "Europe/London", title: "World Darts Championship final", detail: "Alexandra Palace, London", channel: "Sky Sports (UK)", airing: live, src: 11, quote: "Sunday 3 January 2027  8pm  Final" }
         - { start: "2027-01-03T16:05-05:00", title: "NFL: Raiders at Cardinals", detail: "State Farm Stadium", channel: "CBS", airing: live, src: 1, quote: "Raiders at Cardinals, Sunday, January 3rd, 4:05 PM, CBS" }
         - { start: "2027-01-03T16:25-05:00", title: "NFL: Lions at Bears", detail: "Soldier Field", channel: "FOX", airing: live, src: 1, quote: "Lions at Bears, Sunday, January 3rd, 4:25 PM, FOX" }
-        - { start: "2027-01-03T20:20-05:00", title: "NFL: Eagles at 49ers, Sunday Night Football", detail: "Levi's Stadium", channel: "NBC, Peacock", airing: live, src: 2, quote: "Sun., Jan. 3, 2027 (8:20pm ET) \u2013 Sunday Night Football (NBC, Peacock)" }
+        - { start: "2027-01-03T16:25-05:00", title: "NFL: Eagles at 49ers", detail: "Levi's Stadium", channel: "FOX", airing: live, src: 1, quote: "Eagles at 49ers, Sunday, January 3rd, 4:25 PM, FOX" }
+        - { start: "2027-01-03T20:20-05:00", title: "NFL: Broncos at Patriots, Sunday Night Football", detail: "Gillette Stadium", channel: "NBC", airing: live, src: 1, quote: "Broncos at Patriots, Sunday, January 3rd, 8:20 PM, NBC" }
       unconfirmed:
-        - { label: "Two more NFL games on Sunday", why: "Kickoff times for the two designated games are not yet announced" }
         - { label: "Premier League: Chelsea v Newcastle, Man City v Spurs", why: "U.S. TV not yet posted" }
         - { label: "U.S. TV for the World Darts final", why: "Not confirmed; UK TV is Sky Sports" }
 hero:
   src: ../../../../assets/news/sports-on-tv-today-january-3-2027/sports-on-tv-today-january-3-2027.webp
   alt: "Levi's Stadium beside San Tomas Aquino Creek in Santa Clara, where Eagles at 49ers is on TV today, Sunday, Jan. 3, 2027"
-  caption: "File photo of Levi's Stadium in Santa Clara, Calif., where the Eagles play the 49ers on Sunday Night Football at 8:20 p.m. ET on Jan. 3, 2027."
+  caption: "File photo of Levi's Stadium in Santa Clara, Calif., where the Eagles play the 49ers at 4:25 p.m. ET on FOX on Jan. 3, 2027."
   credit: "Photo: Thomson M / Wikimedia Commons, cropped, edited"
   license:
     name: "CC BY 3.0"
@@ -51,15 +52,15 @@ hero:
     author: "Thomson M"
     authorUrl: "https://web.archive.org/web/20161031055205/http://www.panoramio.com/user/7725758?with_photo_id=121406877"
 summary:
-  - "NFL.com lists 10 Week 17 games with kickoff times on Sunday, Jan. 3, 2027: seven at 1 p.m. Eastern Time (ET), then 4:05 p.m., 4:25 p.m. and 8:20 p.m."
-  - "Eagles at 49ers is Sunday Night Football on NBC and Peacock, and the NFL's flexible scheduling rule means it could still change."
-  - "Two designated NFL games also move to Sunday; their kickoff times are not yet announced."
+  - "NFL.com lists 12 Week 17 games on Sunday, Jan. 3, 2027: eight at 1 p.m. Eastern Time (ET), one at 4:05 p.m., two at 4:25 p.m. and one at 8:20 p.m."
+  - "Broncos at Patriots is the Sunday Night Football game on NBC; Eagles at 49ers moved to 4:25 p.m. ET on FOX."
+  - "Rams at Buccaneers is a 1 p.m. ET game on FOX, and Seahawks at Panthers is now on CBS."
   - "The World Darts Championship final at Alexandra Palace in London is at 8 p.m. UK time (3 p.m. ET), and the Premier League has Chelsea v Newcastle and Man City v Spurs."
 faq:
   - q: "What time is the Sunday night game on Jan. 3?"
-    a: "Eagles at 49ers is at 8:20 p.m. ET (7:20 p.m. CT, 6:20 p.m. MT, 5:20 p.m. PT) at Levi's Stadium."
+    a: "Broncos at Patriots is at 8:20 p.m. ET (7:20 p.m. CT, 6:20 p.m. MT, 5:20 p.m. PT) on NBC, per NFL.com."
   - q: "Which NFL games are on CBS on Jan. 3?"
-    a: "Bills at Dolphins, Vikings at Jets and Steelers at Titans at 1 p.m. ET, and Raiders at Cardinals at 4:05 p.m. ET."
+    a: "Seahawks at Panthers, Bills at Dolphins, Vikings at Jets and Steelers at Titans at 1 p.m. ET, and Raiders at Cardinals at 4:05 p.m. ET."
   - q: "Is there college football on TV today?"
     a: "No bowl game. ESPN Press Room says bowl season runs through Saturday, Jan. 2."
   - q: "Are the World Juniors playing on Jan. 3?"
@@ -68,6 +69,7 @@ sources:
   - title: "NFL Week 17 Schedule 2026"
     url: "https://www.nfl.com/schedules/2026/by-week/reg-17"
     publisher: "NFL.com"
+    date: "2026-12-25"
   - title: "NBC Sports acquires extra NFL Week 17 regular-season game to be played Saturday, Jan. 2, 2027"
     url: "https://www.nbcsports.com/pressbox/press-releases/nbc-sports-acquires-extra-nfl-week-17-regular-season-game-to-be-played-saturday-jan-2-2027-at-4-30-pm-et-on-nbc-and-peacock"
     publisher: "NBC Sports Pressbox"
@@ -116,31 +118,31 @@ draft: false
 downloads:
   - group: "Sports on TV Sunday printables"
     title: "Sports on TV Sunday, Jan. 3, 2027"
-    description: "A sports on TV sheet for Sunday, Jan. 3, 2027: ten NFL Week 17 games and the World Darts final with ET, CT, MT and PT times, channels and a pick column."
+    description: "A sports on TV sheet for Sunday, Jan. 3, 2027: twelve NFL Week 17 games and the World Darts final with ET, CT, MT and PT times, channels and a pick column."
     preview: ../../../../assets/news/sports-tv-2027/sports-on-tv-sunday-january-3-2027.png
-    alt: "Printable sports on TV sheet for Sunday, Jan. 3, 2027, listing ten NFL games and the darts final with times in four zones and channels"
+    alt: "Printable sports on TV sheet for Sunday, Jan. 3, 2027, listing twelve NFL games and the darts final with times in four zones and channels"
     pdf: "/news/downloads/sports-tv-2027/sports-on-tv-sunday-january-3-2027.pdf"
     png: "/news/downloads/sports-tv-2027/sports-on-tv-sunday-january-3-2027.png"
-    pages: 1
+    pages: 2
 ---
 
-**Sunday, Jan. 3, 2027 has 10 National Football League (NFL) games with set kickoff times on FOX, CBS and NBC, seven of them at 1 p.m. ET, per NFL.com's Week 17 schedule.** Eagles at 49ers closes the night at 8:20 p.m. ET on NBC and Peacock, and the World Darts Championship final in London starts at 3 p.m. ET.
+**Sunday, Jan. 3, 2027 has 12 National Football League (NFL) games on FOX, CBS and NBC, eight of them at 1 p.m. ET, per NFL.com's Week 17 schedule.** Broncos at Patriots closes the night at 8:20 p.m. ET on NBC, and the World Darts Championship final in London starts at 3 p.m. ET.
 
 | ET | CT | MT | PT | Event | TV |
 |---|---|---|---|---|---|
 | 9:00 a.m. | 8:00 a.m. | 7:00 a.m. | 6:00 a.m. | [Premier League: Chelsea v Newcastle](https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season) | Sky Sports (UK); U.S. TV not yet posted |
 | 11:30 a.m. | 10:30 a.m. | 9:30 a.m. | 8:30 a.m. | [Premier League: Man City v Spurs](https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season) | Sky Sports (UK); U.S. TV not yet posted |
-| 1:00 p.m. | noon | 11:00 a.m. | 10:00 a.m. | [NFL: Saints at Falcons, Seahawks at Panthers, Colts at Browns, Giants at Cowboys](https://www.nfl.com/schedules/2026/by-week/reg-17) | FOX |
-| 1:00 p.m. | noon | 11:00 a.m. | 10:00 a.m. | [NFL: Bills at Dolphins, Vikings at Jets, Steelers at Titans](https://www.nfl.com/schedules/2026/by-week/reg-17) | CBS |
+| 1:00 p.m. | noon | 11:00 a.m. | 10:00 a.m. | [NFL: Rams at Buccaneers, Saints at Falcons, Colts at Browns, Giants at Cowboys](https://www.nfl.com/schedules/2026/by-week/reg-17) | FOX |
+| 1:00 p.m. | noon | 11:00 a.m. | 10:00 a.m. | [NFL: Seahawks at Panthers, Bills at Dolphins, Vikings at Jets, Steelers at Titans](https://www.nfl.com/schedules/2026/by-week/reg-17) | CBS |
 | 3:00 p.m. | 2:00 p.m. | 1:00 p.m. | noon | [NHL: Oilers at Penguins](https://api-web.nhle.com/v1/schedule/2027-01-03) | No U.S. national TV |
 | 3:00 p.m. | 2:00 p.m. | 1:00 p.m. | noon | [World Darts Championship final, Alexandra Palace, London](https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/) | Sky Sports (UK); U.S. TV not confirmed |
 | 4:05 p.m. | 3:05 p.m. | 2:05 p.m. | 1:05 p.m. | [NFL: Raiders at Cardinals](https://www.nfl.com/schedules/2026/by-week/reg-17) | CBS |
-| 4:25 p.m. | 3:25 p.m. | 2:25 p.m. | 1:25 p.m. | [NFL: Lions at Bears](https://www.nfl.com/schedules/2026/by-week/reg-17) | FOX |
+| 4:25 p.m. | 3:25 p.m. | 2:25 p.m. | 1:25 p.m. | [NFL: Lions at Bears, Eagles at 49ers](https://www.nfl.com/schedules/2026/by-week/reg-17) | FOX |
 | 6:00 p.m. | 5:00 p.m. | 4:00 p.m. | 3:00 p.m. | [NHL: Blue Jackets at Rangers](https://api-web.nhle.com/v1/schedule/2027-01-03) | No U.S. national TV |
 | 7:00 p.m. | 6:00 p.m. | 5:00 p.m. | 4:00 p.m. | [NHL: Flames at Blues](https://api-web.nhle.com/v1/schedule/2027-01-03) | No U.S. national TV |
 | 8:00 p.m. | 7:00 p.m. | 6:00 p.m. | 5:00 p.m. | [NHL: Flyers at Ducks](https://api-web.nhle.com/v1/schedule/2027-01-03) | No U.S. national TV |
 | 8:00 p.m. | 7:00 p.m. | 6:00 p.m. | 5:00 p.m. | [NHL: Canucks at Kraken](https://api-web.nhle.com/v1/schedule/2027-01-03) | No U.S. national TV |
-| 8:20 p.m. | 7:20 p.m. | 6:20 p.m. | 5:20 p.m. | [NFL: Eagles at 49ers, Sunday Night Football](https://www.nfl.com/schedules/2026/by-week/reg-17) | NBC, Peacock |
+| 8:20 p.m. | 7:20 p.m. | 6:20 p.m. | 5:20 p.m. | [NFL: Broncos at Patriots, Sunday Night Football](https://www.nfl.com/schedules/2026/by-week/reg-17) | NBC |
 
 Central Time (CT) is one hour behind ET, Mountain Time (MT) two hours and Pacific Time (PT) three hours. We worked out those columns from the start times in the linked sources. Times can change.
 
@@ -148,24 +150,26 @@ Central Time (CT) is one hour behind ET, Mountain Time (MT) two hours and Pacifi
 
 | Kickoff (ET) | Game | Stadium | TV |
 |---|---|---|---|
+| 1:00 p.m. | Rams at Buccaneers | Raymond James Stadium | FOX |
 | 1:00 p.m. | Saints at Falcons | Mercedes-Benz Stadium | FOX |
-| 1:00 p.m. | Seahawks at Panthers | Bank of America Stadium | FOX |
 | 1:00 p.m. | Colts at Browns | Huntington Bank Field | FOX |
 | 1:00 p.m. | Giants at Cowboys | AT&T Stadium | FOX |
+| 1:00 p.m. | Seahawks at Panthers | Bank of America Stadium | CBS |
 | 1:00 p.m. | Bills at Dolphins | Hard Rock Stadium | CBS |
 | 1:00 p.m. | Vikings at Jets | MetLife Stadium | CBS |
 | 1:00 p.m. | Steelers at Titans | Nissan Stadium | CBS |
 | 4:05 p.m. | Raiders at Cardinals | State Farm Stadium | CBS |
 | 4:25 p.m. | Lions at Bears | Soldier Field | FOX |
-| 8:20 p.m. | Eagles at 49ers | Levi's Stadium | NBC, Peacock |
+| 4:25 p.m. | Eagles at 49ers | Levi's Stadium | FOX |
+| 8:20 p.m. | Broncos at Patriots | Gillette Stadium | NBC |
 
-Two more games belong to the day. NFL.com's four designated matchups are Commanders at Jaguars, Chiefs at Chargers, Broncos at Patriots and Rams at Buccaneers: two play Saturday, Jan. 2, at 4:30 p.m. ET on NBC and Peacock and 8 p.m. ET on Peacock, and the other two play Sunday. Which pair lands on Sunday, and at what time, is not yet announced. NFL.com says "Specific dates and start times for the designated Week 17 matchups will be determined and announced at a later date." The whole week is in [NFL Week 17 schedule and pick'em sheet](/news/nfl-week-17-schedule-2026-printable-pick-em-sheet-game-times/).
+NFL.com's Week 17 page, read Dec. 25, 2026, lists these 12 games. Seahawks at Panthers is on CBS, where an earlier listing had FOX, and Eagles at 49ers is at 4:25 p.m. ET on FOX instead of 8:20 p.m. on NBC. The Saturday games, Commanders at Jaguars and Chiefs at Chargers, are in [sports on TV for Jan. 2](/news/sports-on-tv-today-january-2-2027/). The whole week is in [NFL Week 17 schedule and pick'em sheet](/news/nfl-week-17-schedule-2026-printable-pick-em-sheet-game-times/).
 
 The Monday game, Texans at Packers, is at 8:15 p.m. ET on ESPN on Jan. 4, the same day as the World Juniors semifinals in [sports on TV for Jan. 4](/news/sports-on-tv-today-january-4-2027/).
 
-## Eagles at 49ers: can Sunday Night Football still be flexed?
+## Broncos at Patriots: the Sunday Night Football game on Jan. 3
 
-Yes. NBC Sports' May 11, 2026 release lists "Sun., Jan. 3, 2027 (8:20pm ET) – Sunday Night Football (NBC, Peacock)". The NFL's [flexible scheduling procedures](https://www.nfl.com/legal/flexible-scheduling-procedures) let Sunday games in Weeks 14-17 change "at least 6 days in advance," which for Jan. 3 means by Monday, Dec. 28. Check NFL.com for the final Sunday Night Football (SNF) matchup. More on the kickoff and the flex date is in the [Eagles at 49ers Sunday night guide](/news/sunday-night-football-tonight-eagles-49ers-snf-january-3-2027/).
+NFL.com lists Broncos at Patriots at 8:20 p.m. ET on NBC at Gillette Stadium as the Sunday Night Football (SNF) game. The NFL's [flexible scheduling procedures](https://www.nfl.com/legal/flexible-scheduling-procedures) let Sunday games in Weeks 14-17 change "at least 6 days in advance," which for Jan. 3 means by Monday, Dec. 28. Check NFL.com for the final SNF matchup. Eagles at 49ers, the Sunday night game in an earlier listing, is now at 4:25 p.m. ET on FOX; an [earlier guide](/news/sunday-night-football-tonight-eagles-49ers-snf-january-3-2027/) covers that matchup.
 
 ## World Darts Championship final at Alexandra Palace
 
@@ -183,4 +187,4 @@ The World Juniors have no game on Jan. 3. NHL.com's Sept. 22, 2026 release puts 
 
 ## Printable sports on TV sheet for Jan. 3
 
-The printable lists the 10 NFL games and the darts final with ET, CT, MT and PT times, channels and a pick column. Keep it beside the [January 2027 printable calendar](/january-calendars.html) or the [printable weekly calendar](/printable-weekly-calendar.html).
+The printable lists the 12 NFL games and the darts final with ET, CT, MT and PT times, channels and a pick column. Keep it beside the [January 2027 printable calendar](/january-calendars.html) or the [printable weekly calendar](/printable-weekly-calendar.html).

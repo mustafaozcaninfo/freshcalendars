@@ -1,8 +1,9 @@
 ---
 title: "Daley Plaza Menorah Lighting 2026: Tuesday, Dec. 8 at 5:30 p.m."
-description: "Daley Plaza's Grand Menorah lighting is Tue., Dec. 8 at 5:30 p.m. Central. Five more Chicago-area lightings with times and places, plus a printable."
+description: "Daley Plaza's Grand Menorah lighting is Tue., Dec. 8 at 5:30 p.m. Central. Three more Chicago-area lightings with times and places, plus a printable."
 type: news
 publishedAt: "2026-12-03T06:10:00-05:00"
+updatedAt: "2026-12-25T02:59:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["daley plaza menorah lighting 2026", "chicago menorah lighting 2026", "menorah lighting chicago", "hanukkah events chicago 2026"]

@@ -1,9 +1,9 @@
 ---
 title: "Is Golden Corral Open on Christmas Day 2026? Hours Vary by Location"
-description: "Golden Corral has not posted 2026 Christmas hours, but Christmas Eve meal orders close Dec. 21, 72 hours ahead. Dec. 24-26 table and printable."
+description: "Golden Corral posted no 2026 Christmas hours, and Christmas Eve meal orders closed Dec. 21, 72 hours ahead. Dec. 24-26 table and printable."
 type: news
 publishedAt: "2026-12-01T06:40:00-05:00"
-updatedAt: "2026-12-16T23:25:00-05:00"
+updatedAt: "2026-12-25T04:03:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["is golden corral open on christmas day 2026", "golden corral christmas eve hours", "golden corral christmas buffet 2026", "golden corral holiday meals to go order deadline"]
@@ -25,11 +25,9 @@ assets:
       holiday: { date: "2026-12-25", name: "Christmas Day", src: 3, quote: "Friday, December 25" }
       status:
         - { name: "Christmas Eve and Day, 2025 release", status: limited, detail: "Hours vary by location", src: 1, quote: "Christmas Eve and Christmas Day hours vary by location." }
-        - { name: "Christmas Eve meals, 2026 release", status: limited, detail: "Last day to order: Mon., Dec. 21, 2026, 72 hours ahead", src: 7, quote: "the last day to order Christmas Eve meals is Dec. 21." }
+        - { name: "Christmas Eve meals, 2026 release", status: limited, detail: "Last day to order was Mon., Dec. 21, 2026, 72 hours ahead", src: 7, quote: "the last day to order Christmas Eve meals is Dec. 21." }
       tasks:
-        - { daysBefore: 7, task: "Dec. 18: look up your restaurant's hours on GoldenCorral.com" }
-        - { daysBefore: 4, task: "Dec. 21: last day to order Christmas Eve Meals To Go (72 hours ahead)" }
-        - { daysBefore: 1, task: "Dec. 24: confirm the dining room hours by phone" }
+        - { daysBefore: 0, task: "Dec. 25: look up your restaurant's hours on GoldenCorral.com or call before you go" }
       fill: ["Restaurant address", "Hours Dec. 24", "Hours Dec. 25", "Hours Dec. 26"]
       unconfirmed:
         - { label: "2026 Christmas Eve and Day hours", why: "Golden Corral says only to check local restaurant hours; none posted as of Dec. 17, 2026" }
@@ -45,14 +43,14 @@ hero:
     author: "inazakira"
 summary:
   - "Golden Corral had not posted Christmas Eve or Christmas Day 2026 hours as of Dec. 17; those days are Thursday, Dec. 24 and Friday, Dec. 25."
-  - "Its Nov. 19, 2026 release says the last day to order Christmas Eve meals is Monday, Dec. 21, with orders placed at least 72 hours in advance."
+  - "Its Nov. 19, 2026 release said the last day to order Christmas Eve meals was Monday, Dec. 21, with orders placed at least 72 hours in advance."
   - "The release points guests to GoldenCorral.com for local restaurant hours; its Nov. 4, 2025 release said Christmas hours vary by location."
   - "The 2026 Holiday Buffet runs after 4 p.m. Monday-Friday for a limited time; weekend hours, items and availability may vary."
 faq:
   - q: "What are Golden Corral's Christmas Eve hours in 2026?"
     a: "Not announced as of Dec. 17, 2026. The Nov. 19, 2026 release says to visit GoldenCorral.com for local restaurant hours, and the 2025 release said Christmas Eve and Christmas Day hours vary by location."
   - q: "How far ahead must Golden Corral holiday meals be ordered?"
-    a: "At least 72 hours in advance, according to Golden Corral's Nov. 19, 2026 release. The last day to order Christmas Eve meals is Dec. 21, and the meals are not available through third-party delivery apps."
+    a: "At least 72 hours in advance, according to Golden Corral's Nov. 19, 2026 release. The last day to order Christmas Eve meals was Dec. 21, and the meals are not available through third-party delivery apps."
   - q: "When does the Golden Corral Holiday Buffet run?"
     a: "The Nov. 19, 2026 release says it is available for a limited time, after 4 p.m. Monday-Friday, and that weekend hours, items and availability may vary. It gives no end date."
   - q: "Did Golden Corral open on Christmas in 2025?"
@@ -107,7 +105,7 @@ downloads:
 draft: false
 ---
 
-**Golden Corral had not posted Christmas Eve or Christmas Day 2026 hours as of Dec. 17, 2026, but its Nov. 19, 2026 release says the last day to order Christmas Eve meals is Dec. 21.** The release says only "For more information or to check out local restaurant hours, visit GoldenCorral.com." Its 2025 release said those hours "vary by location."
+**Golden Corral had not posted Christmas Eve or Christmas Day 2026 hours as of Dec. 17, 2026, but its Nov. 19, 2026 release said the last day to order Christmas Eve meals was Dec. 21.** The release says only "For more information or to check out local restaurant hours, visit GoldenCorral.com." Its 2025 release said those hours "vary by location."
 
 ## Golden Corral hours for Dec. 24, 25 and 26, 2026
 
@@ -135,7 +133,7 @@ Monday, Dec. 21, 2026. Golden Corral's Nov. 19, 2026 release, published on Franc
 | 2025 | Dec. 21 | "All orders must be placed 72 hours in advance." | Golden Corral release, Nov. 4, 2025 |
 | 2026 | Dec. 21 (last day to order Christmas Eve meals) | "Orders must be placed at least 72 hours in advance." | Golden Corral release, Nov. 19, 2026 |
 
-Dec. 21 fell on the same date in all three years. In 2026 it is a Monday, three days before Thursday, Dec. 24. Meals To Go prices are not published, and the release says pricing and availability may vary by location. Golden Corral's promotion page says "Pre-order Holiday Meals To Go for a complete holiday feast."
+Dec. 21 fell on the same date in all three years. In 2026 it was a Monday, three days before Thursday, Dec. 24. Meals To Go prices are not published, and the release says pricing and availability may vary by location. Golden Corral's promotion page says "Pre-order Holiday Meals To Go for a complete holiday feast."
 
 ## What does the Golden Corral Holiday Buffet include?
 
@@ -144,11 +142,11 @@ The 2026 release, which adds 5-Cheese White Mac & Cheese and Cookie Butter Chees
 ## How to check your Golden Corral's Christmas hours
 
 1. Find your restaurant on GoldenCorral.com, where the company says hours are posted.
-2. Note the hours for Thursday, Dec. 24, and Friday, Dec. 25, and whether they match regular hours.
+2. Note the hours for Friday, Dec. 25, and Saturday, Dec. 26, and whether they match regular hours.
 3. Call the restaurant if the listing has no holiday hours, and ask whether the Holiday Buffet runs that day.
-4. For Holiday Meals To Go, ask for the pickup deadline and order by Monday, Dec. 21, at least 72 hours ahead.
+4. For Holiday Meals To Go, the Christmas Eve order deadline was Monday, Dec. 21, at least 72 hours ahead; ask the restaurant about later pickups.
 
-Steps 2 to 4 are our advice; the Dec. 21 deadline and 72-hour rule come from the company. If you were planning a visit for a veteran in your family, the [Military Appreciation Night story](/news/golden-corral-military-appreciation-night-2026/) covers the Nov. 11 offer, which has passed.
+Steps 1 to 4 are our advice; the Dec. 21 deadline and 72-hour rule come from the company. If you were planning a visit for a veteran in your family, the [Military Appreciation Night story](/news/golden-corral-military-appreciation-night-2026/) covers the Nov. 11 offer, which has passed.
 
 ## What has Golden Corral not announced for Christmas 2026?
 

@@ -3,7 +3,7 @@ title: "Costco December 2026 Savings Book: Valid Nov. 16 to Dec. 20"
 description: "Costco's warehouse savings book ran Nov. 16 to Dec. 20, 2026; the next runs Dec. 21 to Jan. 18. Item savings and limits from Dec. 20, plus a checklist."
 type: news
 publishedAt: "2026-11-30T08:38:00-05:00"
-updatedAt: "2026-12-21T11:30:00-05:00"
+updatedAt: "2026-12-25T03:53:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["costco december 2026 savings book", "costco december 2026 coupon book", "costco warehouse savings december 2026", "costco savings book end date"]
@@ -121,12 +121,12 @@ hero:
     authorUrl: "https://commons.wikimedia.org/wiki/User:ArnoldReinhold"
 summary:
   - "Costco's Nov. 16 savings book ended Sunday, Dec. 20, 2026. The Warehouse Savings page now reads \"Valid 12/21/26 - 1/18/27\": Monday, Dec. 21, 2026, through Monday, Jan. 18, 2027."
-  - "Costco's separate Holiday Savings Event continues through Dec. 24 in warehouses and Dec. 25 online."
+  - "Costco's separate Holiday Savings Event ran through Dec. 24 in warehouses and runs through Dec. 25 online."
   - "On the Dec. 20 page, where Costco showed a purchase limit it was 2, 3, 5, 6 or 10 depending on the item; Costco gives no start or end hour."
   - "Costco has not posted Christmas Eve hours."
 faq:
   - q: "When does the next Costco savings book start after Dec. 20?"
-    a: "The next book runs Monday, Dec. 21, 2026, through Monday, Jan. 18, 2027. Costco's Member-Only Warehouse Savings page reads \"Valid 12/21/26 - 1/18/27\" and shows the new offers."
+    a: "The next book started Monday, Dec. 21, 2026, and runs through Monday, Jan. 18, 2027. Costco's Member-Only Warehouse Savings page reads \"Valid 12/21/26 - 1/18/27\" and shows the new offers."
   - q: "Are Costco's online prices the same as warehouse prices?"
     a: "Not always. The page says \"Pricing shown is warehouse pricing\" and that items \"May be available online for a delivered price.\" Compare the listing on Costco.com before you order."
   - q: "Is Costco open on Christmas Eve 2026?"
@@ -168,7 +168,7 @@ related: [costco-savings-book-december-21-january-18-2027, costco-holiday-saving
 draft: false
 ---
 
-**Costco's Member-Only Warehouse Savings book ran Monday, Nov. 16, through Sunday, Dec. 20, 2026, according to Costco Wholesale.** The page then read "Valid 11/16/26 - 12/20/26". On Dec. 21, 2026, it reads "Valid 12/21/26 - 1/18/27", so the next book runs Monday, Dec. 21, through Monday, Jan. 18, 2027. The items below are as listed on Dec. 20, 2026, with the limit where Costco showed one; Costco's page shows the new book's offers. The Holiday Savings Event continues through Dec. 24 in warehouses and Dec. 25 online. A printable checklist follows.
+**Costco's Member-Only Warehouse Savings book ran Monday, Nov. 16, through Sunday, Dec. 20, 2026, according to Costco Wholesale.** The page then read "Valid 11/16/26 - 12/20/26". On Dec. 21, 2026, it reads "Valid 12/21/26 - 1/18/27", so the next book started Monday, Dec. 21, and runs through Monday, Jan. 18, 2027. The items below are as listed on Dec. 20, 2026, with the limit where Costco showed one; Costco's page shows the new book's offers. The Holiday Savings Event ran through Dec. 24 in warehouses and runs through Dec. 25 online. A printable checklist follows.
 
 ## Costco December 2026 savings by department
 
@@ -210,7 +210,7 @@ These 23 rows are a selection from the page as of Dec. 20, not the full book. Th
 | Dec. 20, 2026 | Sunday | 0 | Last day of the book; date of the check behind the item table |
 | Dec. 21, 2026 | Monday | n/a | Next book starts: "Valid 12/21/26 - 1/18/27" |
 
-Costco's earlier Holiday Savings window, Oct. 30 to Nov. 30, 2026, has ended, along with the Pre-Thanksgiving, Black Friday and Cyber Monday offers. The Holiday Savings page, titled "Holiday Savings Event", now reads "Valid 12/5/26 - 12/24/26 In-Warehouse | Valid 12/5/26 - 12/25/26 Online". That event runs Dec. 5 to Dec. 24 in warehouses and Dec. 5 to Dec. 25 online, so it overlapped the savings book through Sunday, Dec. 20. Our [Costco Holiday Savings Event story](/news/costco-holiday-savings-event-2026-december-5-24/) has its details. Our [Costco Cyber Monday story](/news/costco-cyber-monday-2026-november-30-online-only/) covers the online-only offers and the [Costco Black Friday story](/news/costco-black-friday-2026-dates-november-27-30-pre-thanksgiving-savings-november-16/) the earlier window. The [December 2026 calendar](/december-calendars.html) shows the weeks of the book.
+Costco's earlier Holiday Savings window, Oct. 30 to Nov. 30, 2026, has ended, along with the Pre-Thanksgiving, Black Friday and Cyber Monday offers. The Holiday Savings page, titled "Holiday Savings Event", now reads "Valid 12/5/26 - 12/24/26 In-Warehouse | Valid 12/5/26 - 12/25/26 Online". That event ran Dec. 5 to Dec. 24 in warehouses and runs Dec. 5 to Dec. 25 online, so it overlapped the savings book through Sunday, Dec. 20. Our [Costco Holiday Savings Event story](/news/costco-holiday-savings-event-2026-december-5-24/) has its details. Our [Costco Cyber Monday story](/news/costco-cyber-monday-2026-november-30-online-only/) covers the online-only offers and the [Costco Black Friday story](/news/costco-black-friday-2026-dates-november-27-30-pre-thanksgiving-savings-november-16/) the earlier window. The [December 2026 calendar](/december-calendars.html) shows the weeks of the book.
 
 ## Does Costco limit how many savings items you can buy?
 

@@ -1,8 +1,9 @@
 ---
 title: "Dry January 2027: Free 31-Day Tracker, Starting Friday, Jan. 1"
-description: "Dry January 2027 runs 31 days, Fri., Jan. 1 to Sun., Jan. 31. Alcohol Change UK has not posted its 2027 page yet; our one-page tracker is ready to print."
+description: "Dry January 2027 runs 31 days, Fri., Jan. 1 to Sun., Jan. 31. Alcohol Change UK now refers to its 2027 challenge; our one-page tracker is ready to print."
 type: explainer
 publishedAt: "2026-12-01T06:00:00-05:00"
+updatedAt: "2026-12-25T03:43:00-05:00"
 authors: [jessica-hartwell]
 category: calendar-guides
 keywords: ["dry january 2027", "dry january tracker printable", "dry january 2027 start date", "dry january challenge"]
@@ -26,12 +27,12 @@ hero:
     authorUrl: "https://www.flickr.com/people/87296837@N00"
 summary:
   - "Dry January 2027 covers 31 days, from Friday, Jan. 1 to Sunday, Jan. 31, with five Fridays, five Saturdays and five Sundays."
-  - "Alcohol Change UK runs the challenge and has not posted a 2027 page yet; its pages still describe the 2026 challenge."
+  - "Alcohol Change UK runs the challenge; its Dry January page now refers to the 2027 challenge, gives the start as 1 January and the length as 31 days, and uses no year for the dates."
   - "The charity says the Try Dry app and its daily emails are free, and that it began in 2013 with 4,000 people."
   - "Our free one-page tracker has a box for each of the 31 days, a weekly check-in and an optional money-saved line."
 faq:
   - q: "When does Dry January 2027 start and end?"
-    a: "It covers January 2027: Friday, Jan. 1 to Sunday, Jan. 31, which is 31 days. Alcohol Change UK had not announced its 2027 challenge when we checked on Nov. 4, 2026."
+    a: "It covers January 2027: Friday, Jan. 1 to Sunday, Jan. 31, which is 31 days. Alcohol Change UK's Dry January page now refers to its 2027 challenge but gives no year for the January dates."
   - q: "Is Dry January free?"
     a: "Alcohol Change UK says you can get the Try Dry app for free and sign up for free daily motivational emails."
   - q: "How big is one standard drink in the United States?"
@@ -110,7 +111,7 @@ The five weekends are Jan. 2-3, 9-10, 16-17, 23-24 and 30-31.
 
 Alcohol Change UK states that "The Dry January® challenge is brought to you by Alcohol Change UK." It describes itself as the operating name of Alcohol Research UK, a registered charity. The charity's page says you can "Get the Try Dry® app for free and track your journey" and "Sign up for free daily motivational emails." The app lets you set goals and gives personalised progress monitoring, tips, inspiration and support throughout January, and it can track money saved.
 
-We found no US version or US partner on the charity's pages, and no 2027 page yet. Check the [charity's Dry January page](https://alcoholchange.org.uk/help-and-support/managing-your-drinking/dry-january) for the 2027 details once they are posted.
+We found no US version or US partner on the charity's pages, and its page gives no US details. Its [Dry January page](https://alcoholchange.org.uk/help-and-support/managing-your-drinking/dry-january) now mentions the Dry January challenge 2027 in an offers card and says the challenge starts on 1 January and runs for 31 days in January.
 
 ## How many people have signed up for Dry January?
 

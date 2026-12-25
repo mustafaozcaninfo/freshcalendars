@@ -3,7 +3,7 @@ title: "Best Buy Canada Boxing Day 2026: No In-Store Returns Dec. 26"
 description: "Best Buy Canada stores take no in-store returns on Boxing Day, Sat. Dec. 26 (Dec. 27 in Atlantic Canada). Dates to Jan. 10 in one table and a free PDF."
 type: news
 publishedAt: "2026-12-16T06:10:00-05:00"
-updatedAt: "2026-12-16T06:10:00-05:00"
+updatedAt: "2026-12-25T04:10:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 dateline: "Toronto"
@@ -62,10 +62,10 @@ summary:
   - "Best Buy stores in Canada will not accept in-store returns or exchanges on Saturday, Dec. 26, 2026, Boxing Day, per Best Buy Canada's returns guide of Dec. 3, 2026."
   - "In the Atlantic provinces and Sault Ste. Marie, Ont., the pause falls on Sunday, Dec. 27."
   - "Returnable products bought between Nov. 2 and Dec. 31, 2026 can be returned or exchanged until Sunday, Jan. 10, 2027."
-  - "The 2026 Boxing Day sale start and the holiday store hours are not yet announced; in 2025 Best Buy Canada said Boxing Day kicked off on Dec. 24 at 3:00 PST."
+  - "The 2026 Boxing Day sale start and the holiday store hours were not announced in the sources read Dec. 16, 2026; in 2025 Best Buy Canada said Boxing Day kicked off on Dec. 24 at 3:00 PST."
 faq:
   - q: "When does the Best Buy Canada Boxing Day 2026 sale start?"
-    a: "Not yet announced. In 2025, Best Buy Canada's release said Boxing Day kicked off on Dec. 24 at 3:00 PST. The 2026 start may differ, so wait for the company's own notice."
+    a: "Not announced in the sources read Dec. 16, 2026. In 2025, Best Buy Canada's release said Boxing Day kicked off on Dec. 24 at 3:00 PST. The 2026 start may differ, so check the company's own notice."
   - q: "Can I return something to Best Buy Canada on Boxing Day?"
     a: "Not in a store. Best Buy Canada says stores will not accept in-store returns or exchanges on Dec. 26, 2026, and the same pause falls on Dec. 27 in the Atlantic provinces and Sault Ste. Marie, Ont."
   - q: "What is the Best Buy Canada holiday return deadline for 2026?"
@@ -118,7 +118,7 @@ downloads:
 draft: false
 ---
 
-**Best Buy Canada stores will not accept in-store returns or exchanges on Boxing Day, Saturday, Dec. 26, 2026, according to the company's returns guide published Dec. 3, 2026, and the 2026 Boxing Day sale start has not been announced.** Last year Best Buy Canada's release said Boxing Day "kicks off on December 24 at 3:00 PST" (2025). Holiday purchases can still go back until Sunday, Jan. 10, 2027.
+**Best Buy Canada stores will not accept in-store returns or exchanges on Boxing Day, Saturday, Dec. 26, 2026, according to the company's returns guide published Dec. 3, 2026, and the 2026 Boxing Day sale start was not announced in the sources read Dec. 16, 2026.** Last year Best Buy Canada's release said Boxing Day "kicks off on December 24 at 3:00 PST" (2025). Holiday purchases can still go back until Sunday, Jan. 10, 2027.
 
 ## Best Buy Canada Boxing Day 2026 dates
 
@@ -131,14 +131,14 @@ The table keeps confirmed 2026 dates, last year's start and the items still miss
 | Sun., Dec. 27, 2026 | Same pause in the Atlantic provinces and Sault Ste. Marie, Ont. | Confirmed |
 | Sun., Jan. 10, 2027 | Last day to return holiday purchases | Confirmed |
 | Wed., Dec. 24, 2025 | Boxing Day kick-off, 3:00 PST | Last year only |
-| Boxing Day 2026 sale start and end | Online and in store | Not yet announced |
-| Store hours, Dec. 24, 25, 26 and 31, Jan. 1 | All stores | Not yet announced |
+| Boxing Day 2026 sale start and end | Online and in store | Not announced as of Dec. 16, 2026 |
+| Store hours, Dec. 24, 25, 26 and 31, Jan. 1 | All stores | Not announced as of Dec. 16, 2026 |
 
 A [free printable](#print-the-best-buy-canada-boxing-day-sheet) carries these rows. The [December 2026 printable calendar](/december-calendars.html) shows how the days fall, and [when is Boxing Day](/when-is/boxing-day/) covers the date itself.
 
 ## When does the Best Buy Canada Boxing Day sale start in 2026?
 
-Not yet announced. The campaign on the blog now is "24 Days of More," a new deal every day from Dec. 1 to 24, 2026, and the Dec. 1 post does not call it the Boxing Day sale.
+Not announced as of Dec. 16, 2026. The campaign on the blog was "24 Days of More," a new deal every day from Dec. 1 to 24, 2026, and the Dec. 1 post does not call it the Boxing Day sale.
 
 For comparison, the company's release of Nov. 3, 2025, said "Boxing Day kicks off on December 24 at 3:00 PST!" PST is Pacific Standard Time, so 3 p.m. on the West Coast. That is last year's schedule, and nothing in the 2026 posts says it repeats. The release gave no discount percentages, and none appear here.
 
@@ -158,9 +158,9 @@ The guide lists exclusions: cellular and wireless devices, devices or services f
 
 ## What are Best Buy Canada's store hours on Dec. 24, 25 and 26?
 
-Not yet announced. No official holiday hours page for 2026 or 2025 turned up, and bestbuy.ca blocked automated access when the sources were read on Dec. 16, 2026. Store-locator pages show regular hours only. Look up your own store at stores.bestbuy.ca before you go, and do not assume that a store open on Dec. 26 will take returns that day.
+Not announced as of Dec. 16, 2026. No official holiday hours page for 2026 or 2025 turned up, and bestbuy.ca blocked automated access when the sources were read on Dec. 16, 2026. Store-locator pages show regular hours only. Look up your own store at stores.bestbuy.ca before you go, and do not assume that a store open on Dec. 26 will take returns that day.
 
-Shipping and pickup cut-off dates before Christmas are also not yet announced. For another big retailer, see [Costco Canada's holiday hours for 2026](/news/costco-canada-holiday-hours-2026-boxing-day-december-26/), where the Business Centre page does list Dec. 25 and Dec. 26.
+Shipping and pickup cut-off dates before Christmas were also not announced as of Dec. 16, 2026. For another big retailer, see [Costco Canada's holiday hours for 2026](/news/costco-canada-holiday-hours-2026-boxing-day-december-26/), where the Business Centre page does list Dec. 25 and Dec. 26.
 
 ## Print the Best Buy Canada Boxing Day sheet
 

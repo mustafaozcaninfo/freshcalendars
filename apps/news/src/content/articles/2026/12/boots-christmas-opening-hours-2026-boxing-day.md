@@ -1,9 +1,9 @@
 ---
-title: "Boots Christmas Opening Hours 2026: 750+ Open, Order by Dec. 17"
-description: "Over 750 Boots pharmacies open on festive bank holidays in 2026, trade press reports; order repeat prescriptions by Dec. 17. Dec. 24 to Jan. 4 table."
+title: "Boots Christmas Opening Hours 2026: 750+ Open, Boxing Day Dec. 26"
+description: "Over 750 Boots pharmacies open on festive bank holidays in 2026, trade press reports; the repeat prescription deadline was Dec. 17. Dec. 24-Jan. 4 table."
 type: news
 publishedAt: "2026-12-03T18:38:00-05:00"
-updatedAt: "2026-12-24T17:25:00-05:00"
+updatedAt: "2026-12-25T04:50:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["boots christmas opening times 2026", "boots boxing day opening hours", "is boots open on christmas day", "pharmacies open christmas day 2026 uk"]
@@ -12,7 +12,7 @@ assets:
   overlay: true
   kicker: "Boots, Christmas Day, Fri., Dec. 25"
   date: "2026-12-25"
-  card: { top: "Boots pharmacies open over Christmas 2026", big: "750+", bottom: "Order repeat prescriptions by Dec. 17" }
+  card: { top: "Boots pharmacies open over Christmas 2026", big: "750+", bottom: "Repeat prescription deadline was Dec. 17" }
   printable:
     kit: fact-table
     slug: boots-christmas-hours-2026-2027
@@ -28,7 +28,7 @@ assets:
         - { key: status, label: "2026 status" }
         - { key: last, label: "What Boots said for 2025" }
       rows:
-        - cells: { date: "Thu., Dec. 17, repeat prescriptions", status: "Order before this date (Boots, per Retail Times)", last: "Order before Dec. 17 (Boots advice for 2025)" }
+        - cells: { date: "Thu., Dec. 17, repeat prescriptions", status: "Deadline was before this date (Boots, per Retail Times)", last: "Order before Dec. 17 (Boots advice for 2025)" }
           src: 6
           quote: "make sure you get your order in before 17 December"
         - cells: { date: "Thu., Dec. 24, Christmas Eve", status: "Store hours not announced; selected stores open (reported)", last: "On-demand delivery until Christmas Eve" }
@@ -68,7 +68,7 @@ hero:
     author: "Dorsetdude"
 summary:
   - "Retail Times (Dec. 9, 2026) and The Pharmacist (Dec. 14, 2026) report that over 750 Boots pharmacies stay open over the 2026 festive bank holidays, on one or more of the days."
-  - "Boots asks patients to order repeat prescriptions before Thursday, Dec. 17, 2026; Retail Times also reports Boots Opticians closed on Christmas Day only."
+  - "Boots asked patients to order repeat prescriptions before Thursday, Dec. 17, 2026; Retail Times also reports Boots Opticians closed on Christmas Day only."
   - "Boots has published no chain-wide list of 2026 hours for Dec. 24 to Jan. 4; in 2025 it said hours \"may be limited\". Christmas Day 2026 is Friday, Dec. 25; Boxing Day is Saturday, Dec. 26, so the bank holiday moves to Monday, Dec. 28, per GOV.UK. Boots set its 2025 Click & Collect cut-off at Dec. 22 and next-day home delivery at Dec. 23; no 2026 cut-offs are out."
 faq:
   - q: "Is Boots open on Christmas Day 2026?"
@@ -80,7 +80,7 @@ faq:
   - q: "Can I still order Boots gifts for Christmas 2026?"
     a: "Boots has not announced 2026 cut-offs. In 2025 it took Click & Collect orders until Monday, Dec. 22 and next-day home delivery orders until Dec. 23."
   - q: "When must I order Boots repeat prescriptions for Christmas 2026?"
-    a: "Before Thursday, Dec. 17, 2026. Retail Times quotes Boots: \"make sure you get your order in before 17 December.\" Claire Nevinson, superintendent pharmacist at Boots, told The Pharmacist: \"If you are on repeat prescriptions, it's important to have ordered your medication before the Christmas break.\""
+    a: "The deadline was before Thursday, Dec. 17, 2026. Retail Times quoted Boots: \"make sure you get your order in before 17 December.\" Claire Nevinson, superintendent pharmacist at Boots, told The Pharmacist: \"If you are on repeat prescriptions, it's important to have ordered your medication before the Christmas break.\""
   - q: "How do I find a pharmacy that is open on a bank holiday?"
     a: "Use the National Health Service (NHS) Find a pharmacy service, or NHS 111 online if you need help and cannot tell where to go."
 sources:
@@ -159,15 +159,15 @@ downloads:
 draft: false
 ---
 
-**Over 750 Boots pharmacies will stay open over the 2026 festive bank holidays, Retail Times reported on Dec. 9, 2026, and Boots wants repeat prescriptions ordered before Thursday, Dec. 17.** The Pharmacist (Dec. 14, 2026) agrees. Boots has not published chain-wide hours for Dec. 24 to Jan. 4, so every chain-wide hour in the first table is marked not yet announced. National Health Service (NHS) England's regional rotas do list some branches: the [Isle of Wight, Portsmouth and Southampton tables](#boots-bank-holiday-hours-in-the-isle-of-wight-portsmouth-and-southampton) below list 16 Boots stores, all closed on Christmas Day; three other Hampshire branches open for a few hours that day. Boots' newsroom had posted no 2026 festive hours release that we could find as of Dec. 21, so the chain-wide figures come from the two trade titles.
+**Over 750 Boots pharmacies stay open over the 2026 festive bank holidays, Retail Times reported on Dec. 9, 2026; Boxing Day is Saturday, Dec. 26 and the bank holiday is Monday, Dec. 28.** Boots had asked patients to order repeat prescriptions before Thursday, Dec. 17. The Pharmacist (Dec. 14, 2026) agrees. Boots has not published chain-wide hours for Dec. 24 to Jan. 4, so every chain-wide hour in the first table is marked not yet announced. National Health Service (NHS) England's regional rotas do list some branches: the [Isle of Wight, Portsmouth and Southampton tables](#boots-bank-holiday-hours-in-the-isle-of-wight-portsmouth-and-southampton) below list 16 Boots stores, all closed on Christmas Day; three other Hampshire branches open for a few hours that day. Boots' newsroom had posted no 2026 festive hours release that we could find as of Dec. 21, so the chain-wide figures come from the two trade titles.
 
 ## Boots pharmacy dates from Christmas Eve 2026 to Jan. 4
 
-On Christmas Eve, Retail Times reports: "Selected stores will be open on Christmas Eve, Boxing Day and New Year's Day." Weekdays and bank holidays come from the [GOV.UK bank holiday list](https://www.gov.uk/bank-holidays). The 2026 column carries what Retail Times and The Pharmacist report; the 2025 column is what Boots said last year, not a 2026 promise.
+On Christmas Eve, Retail Times reported: "Selected stores will be open on Christmas Eve, Boxing Day and New Year's Day." Weekdays and bank holidays come from the [GOV.UK bank holiday list](https://www.gov.uk/bank-holidays). The 2026 column carries what Retail Times and The Pharmacist report; the 2025 column is what Boots said last year, not a 2026 promise.
 
 | Date | Bank holiday | What Boots said for 2025 | 2026 status |
 |---|---|---|---|
-| Thu., Dec. 17 | No | Order repeat prescriptions before Dec. 17 | Order before this date (Retail Times) |
+| Thu., Dec. 17 | No | Order repeat prescriptions before Dec. 17 | Deadline was before this date (Retail Times) |
 | Thu., Dec. 24, Christmas Eve | No | On-demand delivery available until Christmas Eve | Pharmacy hours not announced; Retail Times: selected stores open |
 | Fri., Dec. 25, Christmas Day | Yes | Over 750 pharmacies open over the festive bank holidays; Boots Online Doctor not available | Hours not announced; Retail Times: opticians and Online Doctor closed |
 | Sat., Dec. 26, Boxing Day | No, moves to Dec. 28 | Included in the festive opening | Pharmacy hours not announced; Retail Times: selected stores open |
@@ -240,7 +240,7 @@ Retail Times reports: "Selected stores will be open on Christmas Eve, Boxing Day
 
 ## When do Boots repeat prescriptions need ordering for Christmas 2026?
 
-Before Thursday, Dec. 17, 2026. Retail Times quotes Boots: "make sure you get your order in before 17 December." The Pharmacist quotes Claire Nevinson, superintendent pharmacist at Boots: "If you are on repeat prescriptions, it's important to have ordered your medication before the Christmas break."
+The deadline was before Thursday, Dec. 17, 2026. Retail Times quoted Boots: "make sure you get your order in before 17 December." The Pharmacist quotes Claire Nevinson, superintendent pharmacist at Boots: "If you are on repeat prescriptions, it's important to have ordered your medication before the Christmas break."
 
 ## What were Boots' 2025 gift order cut-offs?
 
@@ -250,7 +250,7 @@ Boots' Dec. 15, 2025 release said: "Customers can order up until Monday 22 Decem
 
 A short checklist:
 
-- Order repeat prescriptions before Thursday, Dec. 17 and ask when they will be ready.
+- Repeat prescriptions had to be ordered before Thursday, Dec. 17; if yours is not collected yet, ask the store when it will be ready.
 - Check your own store's hours on boots.com or in store, and look for your area's NHS England bank holiday pharmacy rota; Boots said in 2025 that hours "may be limited."
 - Use the NHS [Find a pharmacy](https://www.nhs.uk/service-search/pharmacy/find-a-pharmacy) service to see which pharmacies near you are open.
 - If you need help and are unsure where to go, [NHS 111](https://111.nhs.uk/) online can say what to do next.

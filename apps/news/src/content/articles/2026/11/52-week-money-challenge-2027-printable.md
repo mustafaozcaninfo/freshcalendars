@@ -3,7 +3,7 @@ title: "52-Week Money Challenge 2027: Free Printable, $1,378 by Dec. 27"
 description: "Save $1 to $52 a week in 2027 and reach $1,378 by Dec. 27, starting Mon., Jan. 4. A dated tracker for all 52 weeks, plus reverse and half versions."
 type: explainer
 publishedAt: "2026-11-09T09:19:00-05:00"
-updatedAt: "2026-11-09T09:19:00-05:00"
+updatedAt: "2026-12-25T03:34:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["52 week money challenge 2027", "52 week savings challenge printable 2027", "52 week challenge chart 2027", "reverse 52 week challenge"]
@@ -49,7 +49,7 @@ summary:
   - "Saving $1 in week 1, $2 in week 2 and so on to $52 in week 52 totals $1,378 (Fresh Calendars sum of 1 to 52)."
   - "Week 1 of 2027 is the week of Mon., Jan. 4 and week 52 is the week of Mon., Dec. 27, because 2027 has 52 Mondays."
   - "The reverse challenge starts at $52 and ends at $1: $598 by March 29 against $91 for the classic order, and the same $1,378 on Dec. 27."
-  - "The Federal Deposit Insurance Corporation (FDIC) listed a 0.38% national average savings rate in October 2026, so the interest on these deposits is a few dollars at most."
+  - "The Federal Deposit Insurance Corporation (FDIC) listed a 0.43% national average savings rate in December 2026, so the interest on these deposits is a few dollars at most."
 faq:
   - q: "What if you start the 52-week challenge a week late?"
     a: "Week 1 moves to Mon., Jan. 11, 2027 and week 52 to Mon., Jan. 3, 2028. The amounts stay the same, so the last $52 lands in the new year."
@@ -60,10 +60,10 @@ faq:
   - q: "Is a savings account the only place to keep the money?"
     a: "No. Interest checking, money market accounts and certificates of deposit appear in the FDIC's national rate table, and TreasuryDirect lists I bond rates. The challenge itself does not say where the money goes."
 sources:
-  - title: "National Rates and Rate Caps - October 2026"
+  - title: "National Rates and Rate Caps – December 2026"
     url: "https://www.fdic.gov/resources/bankers/national-rates/index.html"
     publisher: "Federal Deposit Insurance Corporation"
-    date: "2026-10-19"
+    date: "2026-12-21"
   - title: "Understanding Deposit Insurance"
     url: "https://www.fdic.gov/deposit/deposits/insured/basics.html"
     publisher: "Federal Deposit Insurance Corporation"
@@ -180,18 +180,18 @@ The reverse challenge puts $52 in the week of Jan. 4, $51 in the week of Jan. 11
 
 ## How much interest would the money earn?
 
-The Federal Deposit Insurance Corporation (FDIC) publishes national average deposit rates. Its October 2026 table, last updated Oct. 19, 2026, lists these:
+The Federal Deposit Insurance Corporation (FDIC) publishes national average deposit rates. Its December 2026 table, last updated Dec. 21, 2026, lists these:
 
-| Account type | National rate, October 2026 |
+| Account type | National rate, December 2026 |
 |---|---|
-| Savings | 0.38% |
+| Savings | 0.43% |
 | Interest checking | 0.07% |
-| Money market | 0.63% |
-| 12-month certificate of deposit (CD) | 1.76% |
+| Money market | 0.64% |
+| 12-month certificate of deposit (CD) | 1.84% |
 
 The FDIC says the money market rate represents an average of the $10,000 and $100,000 product tiers. These are national averages, and no bank is shown to pay them.
 
-As a simple-interest illustration at 0.38%, with each deposit made on its Monday and held to Dec. 31, 2027, the classic order earns about $1.78 and the reverse order about $3.49. The reverse order earns more because its large deposits are held longer. Real accounts differ in rate, compounding and fees, so treat these as estimates.
+As a simple-interest illustration at 0.43%, with each deposit made on its Monday and held to Dec. 31, 2027, the classic order earns about $2.01 and the reverse order about $3.95. The reverse order earns more because its large deposits are held longer. Real accounts differ in rate, compounding and fees, so treat these as estimates.
 
 ## Is the money insured?
 

@@ -3,7 +3,7 @@ title: "Bonefish Grill Gift Card Deal 2026: Two $10 Bonus Cards to Dec. 27"
 description: "Bonefish Grill gives two $10 bonus cards with $50 in gift cards bought Dec. 13 to 27, 2026. Both redeem windows, the gap week and a free printable."
 type: news
 publishedAt: "2026-12-15T20:39:00-05:00"
-updatedAt: "2026-12-15T20:39:00-05:00"
+updatedAt: "2026-12-25T03:43:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["bonefish grill gift card deal 2026", "bonefish grill bonus card", "bonefish gift card promotion december 2026"]
@@ -108,7 +108,7 @@ Day counts include both end dates and are our arithmetic from the page's dates.
 
 The page says to purchase $50 in gift cards on 12/13/2026 – 12/27/2026 and receive two $10 bonus cards "with valid dates that will vary." That is $20 in bonus value for $50 spent, split across two cards that cannot be used at the same time. The offer is a limited-time deal "while supplies last," so the Dec. 27 date is the latest, not a guaranteed, end.
 
-From Tuesday, Dec. 15 to Sunday, Dec. 27 is 12 days. Mark it on the [December 2026 calendar](/december-calendars.html).
+From Tuesday, Dec. 15 to Sunday, Dec. 27 is 13 days, counting both end dates. Mark it on the [December 2026 calendar](/december-calendars.html).
 
 The page does not say whether each extra $50 earns another pair of cards, so a larger purchase is not covered by the wording we have.
 

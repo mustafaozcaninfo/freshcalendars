@@ -3,7 +3,7 @@ title: "Carabao Cup Semi-Finals 2027: Everton v Man City, Liverpool v Palace"
 description: "Carabao Cup semi-finals: Everton host Man City, Liverpool host Crystal Palace, first legs Jan. 12-13 per Sky Sports. Both legs, the final, free printable."
 type: news
 publishedAt: "2026-12-18T19:57:00-05:00"
-updatedAt: "2026-12-18T19:57:00-05:00"
+updatedAt: "2026-12-25T03:06:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["carabao cup semi final 2027", "carabao cup semi final draw", "carabao cup semi final dates", "everton vs man city carabao cup", "liverpool vs crystal palace carabao cup"]
@@ -28,8 +28,8 @@ assets:
       events:
         - { date: "2027-01-12", time: TBA, title: "First leg: Everton v Manchester City", detail: "Hill Dickinson Stadium. Jan. 12 or 13, day not announced", channel: "Sky Sports", src: 1, quote: ["Everton will host holders Manchester City at the Hill Dickinson Stadium in the early January first leg.", "The first legs will be played in the midweek of January 12-13"] }
         - { date: "2027-01-12", time: TBA, title: "First leg: Liverpool v Crystal Palace", detail: "Anfield. Jan. 12 or 13, day not announced", channel: "Sky Sports", src: 1, quote: ["Liverpool will host Crystal Palace at Anfield first up", "The first legs will be played in the midweek of January 12-13"] }
-        - { date: "2027-02-02", time: TBA, title: "Second leg: Manchester City v Everton", detail: "Etihad Stadium. Feb. 2 or 3, day not announced", channel: "Sky Sports", src: 1, quote: ["The first legs will be played in the midweek of January 12-13 with the second legs on February 2-3."] }
-        - { date: "2027-02-02", time: TBA, title: "Second leg: Crystal Palace v Liverpool", detail: "Selhurst Park. Feb. 2 or 3, day not announced", channel: "Sky Sports", src: 1, quote: ["before playing the second leg in Selhurst Park", "with the second legs on February 2-3."] }
+        - { date: "2027-02-03", time: TBA, title: "Second leg: Manchester City v Everton", detail: "Etihad Stadium. Feb. 3 or 4, day not announced", channel: "Sky Sports", src: 1, quote: ["The first legs will be played in the midweek of January 12-13 with the second legs on February 3-4."] }
+        - { date: "2027-02-03", time: TBA, title: "Second leg: Crystal Palace v Liverpool", detail: "Selhurst Park. Feb. 3 or 4, day not announced", channel: "Sky Sports", src: 1, quote: ["before playing the second leg in Selhurst Park", "with the second legs on February 3-4."] }
         - { date: "2027-03-21", time: TBA, title: "Carabao Cup final", detail: "Wembley Stadium (Paramount+ listing)", src: 1, quote: ["Final: March 21"] }
       fill: { title: "My notes", labels: ["Aggregate score", "Finalist"] }
 hero:
@@ -45,12 +45,12 @@ hero:
     authorUrl: "https://commons.wikimedia.org/wiki/User:Tomsk_Toffee"
 summary:
   - "The Carabao Cup semi-finals are Everton v Manchester City and Liverpool v Crystal Palace, drawn live on Sky Sports on Thu., Dec. 17, 2026."
-  - "First legs are played in the midweek of Jan. 12-13, 2027 at Everton's Hill Dickinson Stadium and Liverpool's Anfield; second legs are on Feb. 2-3 at the Etihad Stadium and Selhurst Park, according to Sky Sports."
+  - "First legs are played in the midweek of Jan. 12-13, 2027 at Everton's Hill Dickinson Stadium and Liverpool's Anfield; second legs are on Feb. 3-4 at the Etihad Stadium and Selhurst Park, according to Sky Sports."
   - "Kick-off times and the exact day of each leg are not yet announced; every semi-final is live on Sky Sports in the UK and streams on Paramount+ in the U.S."
   - "The final is Sun., Mar. 21, 2027, which Paramount+ lists at Wembley Stadium."
 faq:
   - q: "When are the Carabao Cup semi-finals in 2027?"
-    a: "Sky Sports says the first legs are in the midweek of Jan. 12-13, 2027 and the second legs on Feb. 2-3. Liverpool FC puts them in the weeks commencing Jan. 11 and Feb. 1. The exact day of each tie is not yet announced."
+    a: "Sky Sports says the first legs are in the midweek of Jan. 12-13, 2027 and the second legs on Feb. 3-4. Liverpool FC puts them in the weeks commencing Jan. 11 and Feb. 1. The exact day of each tie is not yet announced."
   - q: "Who plays whom in the Carabao Cup semi-finals?"
     a: "Everton play Manchester City and Liverpool play Crystal Palace. Everton host Manchester City in the first leg at the Hill Dickinson Stadium, and Liverpool host Crystal Palace at Anfield first, then play the second leg at Selhurst Park, according to Sky Sports."
   - q: "What time are the Carabao Cup semi-finals?"
@@ -116,7 +116,7 @@ downloads:
 draft: false
 ---
 
-**Everton host Manchester City and Liverpool host Crystal Palace in the Carabao Cup semi-final first legs, played in the midweek of Jan. 12-13, 2027, Sky Sports reported on Dec. 18, 2026.** The second legs are on Feb. 2-3 and the final is on Sunday, Mar. 21, 2027. Kick-off times are not yet announced.
+**Everton host Manchester City and Liverpool host Crystal Palace in the Carabao Cup semi-final first legs, played in the midweek of Jan. 12-13, 2027, Sky Sports reported on Dec. 18, 2026.** The second legs are on Feb. 3-4 and the final is on Sunday, Mar. 21, 2027. Kick-off times are not yet announced.
 
 The draw was made live on Sky Sports on Thursday, Dec. 17, after Fleetwood Town v Everton, Yahoo Sports reported. Manchester City are the holders, according to Sky Sports. The table has each leg and who shows it; a printable with blank kick-off, score and aggregate columns is further down. Everton's other January games are in the [Everton fixtures guide](/news/everton-fixtures-january-2027-kick-off-times-tv/).
 
@@ -124,16 +124,16 @@ The draw was made live on Sky Sports on Thursday, Dec. 17, after Fleetwood Town 
 
 Sky Sports says "Everton will host holders Manchester City at the Hill Dickinson Stadium in the early January first leg." For the other tie it says "Liverpool will host Crystal Palace at Anfield first up, before playing the second leg in Selhurst Park." Manchester City host the second leg against Everton, so it is at their home ground, the Etihad Stadium. Home side is named first.
 
-| Tie | First leg (Jan. 12-13) | Second leg (Feb. 2-3) | UK broadcaster | U.S. stream |
+| Tie | First leg (Jan. 12-13) | Second leg (Feb. 3-4) | UK broadcaster | U.S. stream |
 |---|---|---|---|---|
 | Everton v Manchester City | Hill Dickinson Stadium, kick-off not yet announced | Etihad Stadium, Manchester City v Everton, kick-off not yet announced | Sky Sports | Paramount+ |
 | Liverpool v Crystal Palace | Anfield, kick-off not yet announced | Selhurst Park, Crystal Palace v Liverpool, kick-off not yet announced | Sky Sports | Paramount+ |
 
-Sky Sports lists kick-offs as to be confirmed (TBC) and says "The first legs will be played in the midweek of January 12-13 with the second legs on February 2-3", and "all the Carabao Cup semi-final matches will be shown live on Sky Sports." Its listings read "kick-off TBC". Liverpool FC gives the same windows as weeks: "The first leg will be played at Anfield in the week commencing January 11" and "the second leg at Selhurst Park in the week commencing February 1."
+Sky Sports lists kick-offs as to be confirmed (TBC) and says "The first legs will be played in the midweek of January 12-13 with the second legs on February 3-4", and "all the Carabao Cup semi-final matches will be shown live on Sky Sports." Its listings read "kick-off TBC". Liverpool FC gives the same windows as weeks: "The first leg will be played at Anfield in the week commencing January 11" and "the second leg at Selhurst Park in the week commencing February 1."
 
 ## Which semi-final kick-off times are still to come?
 
-The day of each tie within Jan. 12-13 and Feb. 2-3, every kick-off time and the kick-off of the final are not yet announced. Jan. 12 is a Tuesday and Jan. 13 a Wednesday; Feb. 2 is a Tuesday and Feb. 3 a Wednesday. Check the [January 2027 printable calendar](/january-calendars.html) and the [February 2027 printable calendar](/february-calendars.html) once the clubs confirm the days. Rules for extra time and tie-breaks were not checked against the English Football League (EFL) rules page for this story.
+The day of each tie within Jan. 12-13 and Feb. 3-4, every kick-off time and the kick-off of the final are not yet announced. Jan. 12 is a Tuesday and Jan. 13 a Wednesday; Feb. 3 is a Wednesday and Feb. 4 a Thursday. Check the [January 2027 printable calendar](/january-calendars.html) and the [February 2027 printable calendar](/february-calendars.html) once the clubs confirm the days. Rules for extra time and tie-breaks were not checked against the English Football League (EFL) rules page for this story.
 
 ## How can you watch the semi-finals in the US?
 

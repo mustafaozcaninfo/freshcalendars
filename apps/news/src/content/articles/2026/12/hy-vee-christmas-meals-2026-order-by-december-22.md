@@ -1,9 +1,9 @@
 ---
 title: "Hy-Vee Christmas Meals 2026: Order by Dec. 22, Pickup by 4 p.m."
-description: "Hy-Vee's premade Christmas meal ordering closed at 11:59 p.m. Dec. 22. Pickup runs to 4 p.m. Dec. 24, the last day of the $35 Holiday Meal Deal."
+description: "Hy-Vee's premade Christmas meal ordering closed at 11:59 p.m. Dec. 22. Pickup ended 4 p.m. Dec. 24, the last day of the $35 Holiday Meal Deal."
 type: news
 publishedAt: "2026-12-14T06:00:00-05:00"
-updatedAt: "2026-12-23T13:35:00-05:00"
+updatedAt: "2026-12-25T03:58:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["hy-vee christmas dinner 2026", "hy-vee holiday meals christmas", "hy-vee christmas meal order deadline", "is hy-vee open christmas day 2026"]
@@ -61,9 +61,9 @@ hero:
     author: "Runner1928"
     authorUrl: "https://commons.wikimedia.org/wiki/User:Runner1928"
 summary:
-  - "Ordering for Hy-Vee's premade Christmas meals closed at 11:59 p.m. on Tuesday, Dec. 22, 2026; meals already ordered can be picked up until 4 p.m. on Thursday, Dec. 24."
+  - "Ordering for Hy-Vee's premade Christmas meals closed at 11:59 p.m. on Tuesday, Dec. 22, 2026; meals already ordered could be picked up until 4 p.m. on Thursday, Dec. 24."
   - "The premade meals are for parties of 2 to 12 and include a choice of protein with prepared sides that only need reheating."
-  - "The Holiday Meal Deal feeds 10 for under $35 and runs in-store and online through Dec. 24; the Gluten-Free version costs $50 or less."
+  - "The Holiday Meal Deal feeds 10 for under $35 and ran in-store and online through Dec. 24; the Gluten-Free version costs $50 or less."
   - "All Hy-Vee stores are closed on Christmas Day, Friday, Dec. 25. The Christmas Eve closing time is not announced."
 faq:
   - q: "Can you still order a Hy-Vee premade Christmas meal for 2026?"
@@ -71,7 +71,7 @@ faq:
   - q: "Is Hy-Vee open on Christmas Day 2026?"
     a: "No. Hy-Vee says all of its stores will be closed on Thanksgiving Day and Christmas Day. Christmas Day 2026 is Friday, Dec. 25."
   - q: "Does the $35 Holiday Meal Deal cover Christmas?"
-    a: "It runs in-store and online from Nov. 2 through Dec. 24, 2026, so Dec. 24 is its last day. Hy-Vee's release does not call it a Christmas product."
+    a: "It ran in-store and online from Nov. 2 through Dec. 24, 2026, so Dec. 24 is its last day. Hy-Vee's release does not call it a Christmas product."
   - q: "Is there a gluten-free Hy-Vee holiday meal?"
     a: "Yes. Hy-Vee offers a Gluten-Free Holiday Meal Deal option for $50 or less."
 sources:
@@ -108,11 +108,11 @@ downloads:
 draft: false
 ---
 
-**Ordering for Hy-Vee's premade Christmas meals closed at 11:59 p.m. on Tuesday, Dec. 22, 2026, the deadline set in the company's Oct. 29 newsroom release.** Meals already ordered can be picked up until 4 p.m. on Christmas Eve, Thursday, Dec. 24. Hy-Vee has announced no extension, and all of its stores will be closed on Christmas Day, Friday, Dec. 25.
+**Ordering for Hy-Vee's premade Christmas meals closed at 11:59 p.m. on Tuesday, Dec. 22, 2026, the deadline set in the company's Oct. 29 newsroom release.** Meals already ordered could be picked up until 4 p.m. on Christmas Eve, Thursday, Dec. 24. Hy-Vee has announced no extension, and all of its stores will be closed on Christmas Day, Friday, Dec. 25.
 
-## What can you still get at Hy-Vee before Christmas?
+## What did Hy-Vee offer through Christmas Eve?
 
-The $35 Holiday Meal Deal runs in-store and online through Thursday, Dec. 24. The 12 Deals of Christmas also end that day, with a pizza offer for Dec. 24 only.
+The $35 Holiday Meal Deal ran in-store and online through Thursday, Dec. 24. The 12 Deals of Christmas also ended that day, with a pizza offer for Dec. 24 only.
 
 ## Hy-Vee Christmas week dates
 

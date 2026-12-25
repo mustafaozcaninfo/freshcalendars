@@ -1,9 +1,9 @@
 ---
 title: "Derbion Christmas Opening Hours 2026: Open to 8pm Until Dec. 23"
-description: "Derbion in Derby is open 9am to 8pm Monday to Saturday until Dec. 23, 2026 and closed Dec. 25. Day-by-day table, car park hours and a free printable."
+description: "Derbion in Derby was open 9am to 8pm Monday to Saturday until Dec. 23, 2026 and is closed Dec. 25. Day-by-day table, car park hours, a free printable."
 type: news
 publishedAt: "2026-12-09T06:10:00-05:00"
-updatedAt: "2026-12-09T06:10:00-05:00"
+updatedAt: "2026-12-25T03:05:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["derbion christmas opening hours 2026", "derbion late night shopping 2026", "derbion christmas eve opening times", "is derbion open on christmas day"]
@@ -18,10 +18,10 @@ assets:
     slug: derbion-christmas-hours-2026
     group: derbion-christmas-hours-2026
     title: "Derbion Christmas Hours 2026"
-    subtitle: "Late night shopping and festive hours posted by Derbion, Dec. 7 to 25"
-    note: "Source: Derbion, Late Night Shopping Hours (checked Dec. 9, 2026); GOV.UK bank holidays. Individual stores may vary. Weekdays are computed."
+    subtitle: "Late night shopping and festive hours posted by Derbion, Dec. 7 to Jan. 1"
+    note: "Source: Derbion, Late Night Shopping Hours (checked Dec. 25, 2026); GOV.UK bank holidays. Individual stores may vary. Weekdays are computed."
     description: "One-page Derbion Christmas hours card for 2026: late nights to Dec. 23, Sundays, Christmas Eve and Christmas Day, with room for your own store's hours."
-    alt: "Printable Derbion Christmas hours 2026 table from Dec. 7 to Dec. 25"
+    alt: "Printable Derbion Christmas hours 2026 table from Dec. 7 to Jan. 1"
     data:
       columns:
         - { key: date, label: "Date" }
@@ -46,9 +46,22 @@ assets:
         - cells: { date: "Fri., Dec. 25, Christmas Day", hours: "Closed", note: "Bank holiday in England" }
           src: 1
           quote: "Friday 25th December Closed"
+        - cells: { date: "Sat., Dec. 26, Boxing Day", hours: "9am - 6pm", note: "Boxing Day" }
+          src: 1
+          quote: "Saturday 26th December: 9am to 6pm"
+        - cells: { date: "Sun., Dec. 27", hours: "10:30am - 4:30pm", note: "Sunday hours" }
+          src: 1
+          quote: "Sunday 27th December: 10:30am to 4:30pm"
+        - cells: { date: "Mon., Dec. 28", hours: "9am - 6pm", note: "Substitute bank holiday" }
+          src: 1
+          quote: "Monday 28th December: 9am to 6pm"
+        - cells: { date: "Thu., Dec. 31", hours: "9am - 6pm", note: "New Year's Eve" }
+          src: 1
+          quote: "Thursday 31st December: 9am to 6pm"
+        - cells: { date: "Fri., Jan. 1, 2027", hours: "10am - 5pm", note: "New Year's Day" }
+          src: 1
+          quote: "Friday 1st January: 10am to 5pm"
       note: "Mon. to Sat., Dec. 7 to 23 are 9am to 8pm except the two Sundays. Write the hours of the store you plan to visit here."
-      unconfirmed:
-        - { label: "Boxing Day, Sat. Dec. 26, to Fri. Jan. 1, 2027", why: "Derbion had not posted these hours as of Dec. 9, 2026" }
 hero:
   src: ../../../../assets/news/derbion-christmas-opening-hours-2026/derbion-christmas-opening-hours-2026.webp
   alt: "Exterior of the Derbion shopping centre in Derby, a May 2025 file photo for Derbion Christmas opening hours 2026"
@@ -61,9 +74,9 @@ hero:
     author: "Aethonatic"
     authorUrl: "https://commons.wikimedia.org/wiki/User:Aethonatic"
 summary:
-  - "Derbion in Derby is open 9am to 8pm Monday to Saturday until Wednesday, Dec. 23, 2026, according to its late night shopping page."
+  - "Derbion in Derby was open 9am to 8pm Monday to Saturday until Wednesday, Dec. 23, 2026, according to its late night shopping page."
   - "Sundays, Dec. 13 and 20, are 10:30am to 4:30pm, Christmas Eve is 9am to 5pm and Christmas Day, Friday, Dec. 25, is closed."
-  - "Derbion had not posted hours for Boxing Day through Friday, Jan. 1, 2027 when checked on Dec. 9, 2026."
+  - "Derbion lists Boxing Day, Sat. Dec. 26, as 9am to 6pm, and Fri. Jan. 1, 2027 as 10am to 5pm; Sat. Jan. 2 is listed as normal hours resuming."
   - "The Basement and Centre car parks are open until 1:30am Monday to Thursday and Sunday, and Bradshaw Way is open 24 hours a day."
 faq:
   - q: "Is Derbion open on Christmas Day 2026?"
@@ -73,12 +86,12 @@ faq:
   - q: "When is Derbion's last late night in 2026?"
     a: "Wednesday, Dec. 23, 9am to 8pm. Derbion's page says it is open until 8pm Monday to Saturday up to that date."
   - q: "Is Derbion open on Boxing Day 2026?"
-    a: "Not yet announced. Derbion had not posted hours for Saturday, Dec. 26 when checked on Dec. 9, 2026."
+    a: "Yes. Derbion lists Saturday, Dec. 26, 2026 as 9am to 6pm, according to its late night shopping page read on Dec. 25, 2026."
 sources:
   - title: "Late Night Shopping Hours - Derbion"
     url: "https://www.derbion.com/festive-late-night-shopping"
     publisher: "Derbion"
-    date: "2026-12-09"
+    date: "2026-12-25"
   - title: "Sort your parking spot in Derby - Derbion"
     url: "https://www.derbion.com/parking"
     publisher: "Derbion"
@@ -101,7 +114,7 @@ downloads:
     title: "Derbion Christmas Hours 2026"
     description: "One-page Derbion Christmas hours card for 2026: late nights to Dec. 23, Sundays, Christmas Eve and Christmas Day, with room for your own store's hours."
     preview: ../../../../assets/news/derbion-christmas-hours-2026/derbion-christmas-hours-2026.png
-    alt: "Printable Derbion Christmas hours 2026 table from Dec. 7 to Dec. 25"
+    alt: "Printable Derbion Christmas hours 2026 table from Dec. 7 to Jan. 1"
     pdf: "/news/downloads/derbion-christmas-hours-2026/derbion-christmas-hours-2026.pdf"
     png: "/news/downloads/derbion-christmas-hours-2026/derbion-christmas-hours-2026.png"
     pages: 1
@@ -109,14 +122,14 @@ downloads:
     title: "Derbion Christmas Hours 2026 (A4)"
     description: "One-page Derbion Christmas hours card for 2026: late nights to Dec. 23, Sundays, Christmas Eve and Christmas Day, with room for your own store's hours. A4 paper."
     preview: ../../../../assets/news/derbion-christmas-hours-2026/derbion-christmas-hours-2026-a4.png
-    alt: "Printable Derbion Christmas hours 2026 table from Dec. 7 to Dec. 25, A4"
+    alt: "Printable Derbion Christmas hours 2026 table from Dec. 7 to Jan. 1, A4"
     pdf: "/news/downloads/derbion-christmas-hours-2026/derbion-christmas-hours-2026-a4.pdf"
     png: "/news/downloads/derbion-christmas-hours-2026/derbion-christmas-hours-2026-a4.png"
     pages: 1
 draft: false
 ---
 
-**Derbion in Derby is open 9am to 8pm Monday to Saturday from Dec. 7 to Wednesday, Dec. 23, 2026, and closed on Christmas Day, Friday, Dec. 25, according to the centre's late night shopping page.** The page, read on Dec. 9, 2026, also lists Christmas Eve and two Sundays, but nothing yet for Boxing Day or the days after it.
+**Derbion in Derby was open 9am to 8pm Monday to Saturday from Dec. 7 to Wednesday, Dec. 23, 2026, and is closed on Christmas Day, Friday, Dec. 25, according to the centre's late night shopping page.** The page, read on Dec. 25, 2026, also lists Christmas Eve, two Sundays and the days from Boxing Day to Friday, Jan. 1, 2027.
 
 ## Derbion hours, Dec. 7 to Jan. 1
 
@@ -131,12 +144,12 @@ Weekdays are computed. Bank holiday flags follow the [GOV.UK bank holiday list](
 | Mon., Dec. 21 to Wed., Dec. 23 | 9am to 8pm | No |
 | Thu., Dec. 24 (Christmas Eve) | 9am to 5pm | No |
 | Fri., Dec. 25 (Christmas Day) | Closed | Yes |
-| Sat., Dec. 26 (Boxing Day) | Not yet announced | No |
-| Sun., Dec. 27 | Not yet announced | No |
-| Mon., Dec. 28 | Not yet announced | Yes, Boxing Day substitute |
-| Tue., Dec. 29 and Wed., Dec. 30 | Not yet announced | No |
-| Thu., Dec. 31 | Not yet announced | No |
-| Fri., Jan. 1, 2027 | Not yet announced | Yes |
+| Sat., Dec. 26 (Boxing Day) | 9am to 6pm | No |
+| Sun., Dec. 27 | 10:30am to 4:30pm | No |
+| Mon., Dec. 28 | 9am to 6pm | Yes, Boxing Day substitute |
+| Tue., Dec. 29 and Wed., Dec. 30 | 9am to 6pm | No |
+| Thu., Dec. 31 | 9am to 6pm | No |
+| Fri., Jan. 1, 2027 | 10am to 5pm | Yes |
 
 The page's intro says Derbion is open until 8pm Monday to Saturday up to Dec. 23. Individual stores, restaurants and the cinema may set their own hours, so check the business before a trip.
 
@@ -161,8 +174,8 @@ The car parks stay open well past the 8pm late night close. Because no Christmas
 
 ## Derbion Boxing Day and New Year hours
 
-Boxing Day is Saturday, Dec. 26, and GOV.UK lists Monday, Dec. 28 as the substitute bank holiday in England, with Friday, Jan. 1, 2027 as New Year's Day. Derbion had not posted hours for any day from Dec. 26 to Jan. 1 when checked, so those rows stay "not yet announced". For other centres' festive hours, see the [Victoria Centre Nottingham story](/news/victoria-centre-nottingham-christmas-opening-hours-2026/), the [Meadowhall Boxing Day story](/news/meadowhall-christmas-opening-hours-2026-boxing-day/) or the [Bullring story](/news/bullring-christmas-opening-hours-2026/).
+Boxing Day is Saturday, Dec. 26, and GOV.UK lists Monday, Dec. 28 as the substitute bank holiday in England, with Friday, Jan. 1, 2027 as New Year's Day. Derbion lists Saturday, Dec. 26 as 9am to 6pm, Sunday, Dec. 27 as 10:30am to 4:30pm, Monday, Dec. 28 to Thursday, Dec. 31 as 9am to 6pm and Friday, Jan. 1 as 10am to 5pm, and says normal hours resume on Saturday, Jan. 2. For other centres' festive hours, see the [Victoria Centre Nottingham story](/news/victoria-centre-nottingham-christmas-opening-hours-2026/), the [Meadowhall Boxing Day story](/news/meadowhall-christmas-opening-hours-2026-boxing-day/) or the [Bullring story](/news/bullring-christmas-opening-hours-2026/).
 
 ## Print the Derbion Christmas hours card
 
-The printable lists the hours Derbion posted for Dec. 7 to Dec. 25, with a line for your own store's hours. Print the [December 2026 calendar](/december-calendars.html) or the [January 2027 calendar](/january-calendars.html) beside it.
+The printable lists the hours Derbion posted for Dec. 7 to Jan. 1, with a line for your own store's hours. Print the [December 2026 calendar](/december-calendars.html) or the [January 2027 calendar](/january-calendars.html) beside it.

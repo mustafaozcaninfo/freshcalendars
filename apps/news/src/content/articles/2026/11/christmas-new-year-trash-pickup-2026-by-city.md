@@ -3,7 +3,7 @@ title: "Christmas Trash Pickup 2026: Friday Routes Move to Dec. 26, 20 Cities"
 description: "Christmas and New Year's Day both fall on a Friday, so Phoenix, Oklahoma City and San Antonio collect Saturday, Dec. 26 and Jan. 2. 20 cities checked."
 type: explainer
 publishedAt: "2026-11-03T18:42:00-05:00"
-updatedAt: "2026-12-01T05:36:00-05:00"
+updatedAt: "2026-12-25T02:59:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["christmas trash pickup 2026", "new year's day trash pickup 2027", "is trash picked up on christmas", "garbage pickup christmas week 2026"]
@@ -19,7 +19,7 @@ hero:
     author: "Victorgrigas at English Wikipedia"
     authorUrl: "https://en.wikipedia.org/wiki/User:Victorgrigas"
 summary:
-  - "Christmas Day (Fri., Dec. 25, 2026) and New Year's Day (Fri., Jan. 1, 2027) both fall on a Friday, so Phoenix, Oklahoma City, Charlotte, Fort Worth and San Antonio move Friday pickups to Saturday, Dec. 26."
+  - "Christmas Day (Fri., Dec. 25, 2026) and New Year's Day (Fri., Jan. 1, 2027) both fall on a Friday, so Phoenix, Oklahoma City, Jacksonville, Charlotte, Fort Worth and San Antonio move Friday pickups to Saturday, Dec. 26."
   - "Phoenix, Oklahoma City and San Antonio have also posted New Year's Day 2027: Friday pickups move to Saturday, Jan. 2."
   - "Jacksonville, San Diego and Denver have posted Christmas rules; San Francisco lists Christmas as to be determined and Houston lists it as a city holiday with no collection text yet."
   - "Six of the 20 cities, including New York City, Los Angeles and Chicago, have not posted a schedule on the pages we checked."

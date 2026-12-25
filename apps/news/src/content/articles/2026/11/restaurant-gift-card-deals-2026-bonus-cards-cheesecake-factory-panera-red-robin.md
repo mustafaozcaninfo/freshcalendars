@@ -3,7 +3,7 @@ title: "Restaurant Gift Card Deals 2026: Bonus Cards at 7 Chains"
 description: "Seven chains give a $10 to $25 bonus card on 2026 gift cards. One table shows each buy window and spend-by date, plus a printable expiry tracker."
 type: news
 publishedAt: "2026-11-14T20:38:00-05:00"
-updatedAt: "2026-11-25T16:51:00-05:00"
+updatedAt: "2026-12-25T03:33:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["restaurant gift card deals 2026", "gift card bonus offers 2026", "black friday gift card deals restaurants", "cheesecake factory bonus card 2026"]
@@ -39,12 +39,12 @@ assets:
         - cells: { chain: "Cheesecake Factory", bonus: "$15 per $50", buy: "Online Nov. 12; restaurant Nov. 27; to Dec. 31, 2026", spend: "Jan. 1 to Feb. 28, 2027", limit: "No tips" }
           src: 1
           quote: "For every $50 you spend on gift cards online through 12/31, you'll receive a $15 Bonus eCard. 'Promotion Period' means online, 11/12/2026 through 12/31/2026; and, in restaurant, 11/27/2026 through 12/31/2026. Bonus Cards may be used beginning 01/01/2027 and EXPIRE 02/28/2027"
-        - cells: { chain: "Outback Steakhouse", bonus: "2 x $10 per $50", buy: "Nov. 25 to 30, 2026", spend: "Jan. 1 to Feb. 7; Feb. 15 to March 28, 2027", limit: "1 card per visit, per table" }
+        - cells: { chain: "Outback Steakhouse", bonus: "2 x $10 per $50", buy: "Dec. 13 to 27, 2026", spend: "Jan. 1 to Feb. 7; Feb. 15 to March 28, 2027", limit: "1 card per visit, per table" }
           src: 3
-          quote: "Purchase $50 in gift cards on 11/25/2026 – 11/30/2026 and receive TWO $10 bonus cards ... FROM 1/1/2027 – 2/7/2027 ONLY. The second Bonus card is valid for redemption at participating Outback Steakhouse locations FROM 2/15/2027 – 3/28/2027 ONLY."
-        - cells: { chain: "Carrabba's Italian Grill", bonus: "2 x $10 per $50", buy: "Nov. 25 to 29, 2026", spend: "Jan. 1 to Feb. 7; Feb. 15 to March 28, 2027", limit: "1 card per visit, per table" }
+          quote: "Purchase $50 in gift cards on 12/13/2026 – 12/27/2026 and receive TWO $10 bonus cards ... FROM 1/1/2027 – 2/7/2027 ONLY. The second Bonus card is valid for redemption at participating Outback Steakhouse locations FROM 2/15/2027 – 3/28/2027 ONLY."
+        - cells: { chain: "Carrabba's Italian Grill", bonus: "2 x $10 per $50", buy: "Dec. 12 to 27, 2026", spend: "Jan. 1 to Feb. 7; Feb. 15 to March 28, 2027", limit: "1 card per visit, per table" }
           src: 4
-          quote: "Purchase $50 in gift cards on 11/25/2026 – 11/29/2026 and receive TWO $10 bonus card ... FROM 01/01/2027 – 02/07/2027 ONLY. The second Bonus card is valid for redemption at participating Carrabba's Italian Grill locations FROM 02/15/2027 – 03/28/2027 ONLY."
+          quote: "Purchase $50 in gift cards on 12/12/2026 – 12/27/2026 and receive TWO $10 bonus card ... FROM 01/01/2027 – 02/07/2027 ONLY. The second Bonus card is valid for redemption at participating Carrabba's Italian Grill locations FROM 02/15/2027 – 03/28/2027 ONLY."
         - cells: { chain: "Lettuce Entertain You", bonus: "$25 per $100", buy: "To Dec. 30, 2026", spend: "Jan. 2 to April 15 (no year printed)", limit: "Not Saturdays after 3 p.m." }
           src: 6
           quote: "Now through December 30, 2026, you'll receive a $25 Holiday Bonus for every $100 in Lettuce Gift Cards you purchase. Holiday Bonus valid January 2 – April 15 for one time use."
@@ -69,7 +69,7 @@ hero:
     authorUrl: "https://commons.wikimedia.org/wiki/User:Basile_Morin"
 summary:
   - "Seven chains advertise a bonus card on holiday 2026 gift cards: Cheesecake Factory ($15 per $50), Panera, Red Robin and Buffalo Wild Wings ($10 per $50), Outback and Carrabba's (two $10 cards per $50), and Lettuce Entertain You ($25 per $100)."
-  - "Most buy windows end Dec. 31, 2026; Lettuce Entertain You's ends Dec. 30, Outback's Nov. 30 and Carrabba's Nov. 29."
+  - "Most buy windows end Dec. 31, 2026; Lettuce Entertain You's ends Dec. 30, Outback's and Carrabba's Dec. 27."
   - "Panera's and Buffalo Wild Wings' bonus cards expire first, Jan. 31, 2027; Cheesecake Factory's lasts to Feb. 28, 2027, a 59-day spend window."
   - "Red Robin prints the expiry on each Bonus Buck instead of stating it online, and Lettuce Entertain You's page gives no year for its Jan. 2 to April 15 window."
 faq:
@@ -93,11 +93,11 @@ sources:
   - title: "Outback Steakhouse gift cards"
     url: "https://www.outback.com/gift-cards"
     publisher: "Outback Steakhouse"
-    date: "2026-11-25"
+    date: "2026-12-25"
   - title: "Carrabba's Italian Grill gift cards"
     url: "https://www.carrabbas.com/gift-cards"
     publisher: "Carrabba's Italian Grill"
-    date: "2026-11-25"
+    date: "2026-12-25"
   - title: "Red Robin gift cards"
     url: "https://www.redrobin.com/gift-cards"
     publisher: "Red Robin"
@@ -128,7 +128,7 @@ downloads:
 draft: false
 ---
 
-**Seven restaurant groups run a bonus-card offer on holiday 2026 gift cards, and each chain's own gift card page, read Nov. 14 to 25, 2026, gives a different buy window and spend-by date.** The Cheesecake Factory pays a $15 bonus eCard for every $50 spent online through Dec. 31; Panera Bread, Red Robin and Buffalo Wild Wings pay $10 per $50; Outback Steakhouse and Carrabba's Italian Grill pay two $10 cards per $50, but only for cards bought by Nov. 30 and Nov. 29; Lettuce Entertain You pays $25 per $100. Panera's and Buffalo Wild Wings' bonus cards run out first, on Jan. 31, 2027.
+**Seven restaurant groups run a bonus-card offer on holiday 2026 gift cards, and each chain's own gift card page, read Nov. 14 to Dec. 25, 2026, gives a different buy window and spend-by date.** The Cheesecake Factory pays a $15 bonus eCard for every $50 spent online through Dec. 31; Panera Bread, Red Robin and Buffalo Wild Wings pay $10 per $50; Outback Steakhouse and Carrabba's Italian Grill pay two $10 cards per $50, but only for cards bought by Dec. 27; Lettuce Entertain You pays $25 per $100. Panera's and Buffalo Wild Wings' bonus cards run out first, on Jan. 31, 2027.
 
 ## Restaurant gift card bonus dates by chain
 
@@ -139,12 +139,12 @@ The table is sorted by the day the bonus stops working, earliest first. Each cha
 | [Panera Bread](https://www.panerabread.com/en-us/gift-cards.html) | $10 per $50 | In cafe or online | Nov. 4 to Dec. 31, 2026 | Jan. 1 to Jan. 31, 2027 | 31 | One transaction; participating US cafes |
 | [Buffalo Wild Wings](https://www.buffalowildwings.com/en/gift-cards/) | $10 per $50 | In restaurant or online | Nov. 10 to Dec. 31, 2026 | Nov. 27, 2026 to Jan. 31, 2027 | 66 | Four per person |
 | [The Cheesecake Factory](https://www.thecheesecakefactory.com/gift-cards/) | $15 per $50 | Online, or in restaurant | Online Nov. 12; in restaurant Nov. 27; both to Dec. 31, 2026 | Jan. 1 to Feb. 28, 2027 | 59 | Not for tips |
-| [Outback Steakhouse](https://www.outback.com/gift-cards) | Two $10 cards per $50 | See the page | Nov. 25 to 30, 2026 | Jan. 1 to Feb. 7 and Feb. 15 to March 28, 2027 | 38 and 42 | One card per visit, per table; no gratuity, taxes or alcohol |
-| [Carrabba's Italian Grill](https://www.carrabbas.com/gift-cards) | Two $10 cards per $50 | In restaurant or by phone | Nov. 25 to 29, 2026 | Jan. 1 to Feb. 7 and Feb. 15 to March 28, 2027 | 38 and 42 | One card per visit, per table |
+| [Outback Steakhouse](https://www.outback.com/gift-cards) | Two $10 cards per $50 | See the page | Dec. 13 to 27, 2026 | Jan. 1 to Feb. 7 and Feb. 15 to March 28, 2027 | 38 and 42 | One card per visit, per table; no gratuity, taxes or alcohol |
+| [Carrabba's Italian Grill](https://www.carrabbas.com/gift-cards) | Two $10 cards per $50 | In restaurant or by phone | Dec. 12 to 27, 2026 | Jan. 1 to Feb. 7 and Feb. 15 to March 28, 2027 | 38 and 42 | One card per visit, per table |
 | [Lettuce Entertain You](https://www.lettuce.com/?p=14244) | $25 per $100 | See the page | Through Dec. 30, 2026 | Jan. 2 to April 15; the page gives no year | 104 if 2027 | Not valid Saturdays after 3 p.m. |
 | [Red Robin](https://www.redrobin.com/gift-cards) | $10 per $50 | Online only | Nov. 2 to Dec. 31, 2026 | Date printed on each Bonus Buck | Not given online | Use in one visit |
 
-Buffalo Wild Wings is the one chain whose terms let the bonus work before the new year: "It is redeemable November 27, 2026-January 31, 2027." The same page also shows an older label with January 1 to February 28, 2026 dates, so read the date printed on the bonus card you receive. Outback's page headline still says "Now through 11/8", while its terms give the purchase dates as 11/25/2026 to 11/30/2026; the table follows the terms. Lettuce Entertain You's page says "Holiday Bonus valid January 2 - April 15 for one time use" and prints no year; the 104-day count assumes the January and April that follow the Dec. 30, 2026 purchase deadline.
+Buffalo Wild Wings is the one chain whose terms let the bonus work before the new year: "It is redeemable November 27, 2026-January 31, 2027." The same page also shows an older label with January 1 to February 28, 2026 dates, so read the date printed on the bonus card you receive. Outback's page headline reads "Now through 12/27", and its terms give the purchase dates as 12/13/2026 to 12/27/2026; Carrabba's page gives 12/12/2026 to 12/27/2026. Lettuce Entertain You's page says "Holiday Bonus valid January 2 - April 15 for one time use" and prints no year; the 104-day count assumes the January and April that follow the Dec. 30, 2026 purchase deadline.
 
 ## Which bonus cards expire first
 
