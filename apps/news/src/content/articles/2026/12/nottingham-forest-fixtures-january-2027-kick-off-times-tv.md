@@ -99,7 +99,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "printable weekly calendar"
-related: [liverpool-fixtures-january-2027-kick-off-times-tv, chelsea-fixtures-january-2027-kick-off-times-tv, premier-league-fixtures-january-30-february-1-2027-kickoff-times-tv]
+related: [liverpool-fixtures-january-2027-kick-off-times-tv, nottingham-forest-fixtures-february-2027-kick-off-times-tv, premier-league-fixtures-january-30-february-1-2027-kickoff-times-tv]
 downloads:
   - group: "Nottingham Forest Fixtures printables"
     title: "Nottingham Forest Fixtures, January 2027"
