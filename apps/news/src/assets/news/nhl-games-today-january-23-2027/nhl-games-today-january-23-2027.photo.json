@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:817b3e5a-cad0-4c4c-b2ec-5cc672cb6601",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Detroit December 2018 09 (Little Caesars Arena)",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=76146673",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Detroit_December_2018_09_%28Little_Caesars_Arena%29.jpg",
+  "width": 6000,
+  "height": 4000,
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "thumb": "https://api.openverse.org/v1/images/817b3e5a-cad0-4c4c-b2ec-5cc672cb6601/thumb/",
+  "author": "Michael Barera",
+  "authorUrl": "https://commons.wikimedia.org/wiki/User:Michael_Barera",
+  "ok": true,
+  "slug": "nhl-games-today-january-23-2027",
+  "fetchedAt": "2026-12-25T03:40:17.611Z",
+  "original": "6000×4000",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: Michael Barera / wikimedia, cropped, edited",
+  "overlay": true
+}

@@ -81,7 +81,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [sports-on-tv-today-january-15-2027, dallas-mavericks-schedule-january-2027-game-times-tv-printable, nhl-games-today-january-19-2027]
+related: [sports-on-tv-today-january-15-2027, dallas-mavericks-schedule-january-2027-game-times-tv-printable, sports-on-tv-today-january-26-2027]
 draft: false
 downloads:
   - group: "Sports on TV Tuesday printables"
