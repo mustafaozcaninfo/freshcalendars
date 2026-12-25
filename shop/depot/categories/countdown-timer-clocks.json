@@ -1,0 +1,83 @@
+{
+ "slug": "countdown-timer-clocks",
+ "new": true,
+ "category": "Countdown Timer Clocks",
+ "products": [
+  "B0DS29ZFMW",
+  "B01N00IC5R",
+  "B0F7LRLHDF",
+  "B01INBLYSY",
+  "B0HM6JTF7X",
+  "B019BYTHBI",
+  "B0HGRJ5LTH",
+  "B0DMSND2KP",
+  "B0G4JZ7NSG",
+  "B09PV9WCNR",
+  "B0FRMVX6RM",
+  "B08X4V9S8T",
+  "B0DSQ3RB4X",
+  "B09J7YKK43",
+  "B08RBQY1XZ",
+  "B07KK8V67V",
+  "B0H29MG5ZR",
+  "B09SH5FCPR",
+  "B0H6MPWCHZ",
+  "B0GSZR8M45",
+  "B0FQP9M376",
+  "B0F9KL4BGG",
+  "B004S0SO9M",
+  "B0HPTDZYKK",
+  "B09NXNHK6H",
+  "B0HF7JR8ZM",
+  "B07PNGBHCZ",
+  "B0DCBXZ17X",
+  "B0F89VHGQP"
+ ],
+ "answer": "Start with how far ahead you need to count. For a date months or years away, pick a clock that counts in days: the 10000-Day Countdown Clock, 10 Digits, 1.8 in Red LED lists 10000 days, while four others list 999. For several dishes, the 4-Channel Digital Kitchen Timer, Magnetic, Loud or Silent shows four timers on one screen. For set intervals, flip a cube: the Weewooday Cube Timers, 2 Pack, 1 to 60 Minute Presets, 2.6 in have eight presets across two cubes. Then check the power source and whether the alarm mutes.",
+ "rows": [
+  {
+   "need": "Count down to a date more than 999 days away",
+   "id": "B01INBLYSY",
+   "why": "The listing states a maximum capacity of 10000 days, including hours, minutes and seconds."
+  },
+  {
+   "need": "Track three dates on one clock",
+   "id": "B0HGRJ5LTH",
+   "why": "The listing states it monitors three target dates at once, with a maximum setting of 999 days."
+  },
+  {
+   "need": "The tallest numbers, to read from across a room",
+   "id": "B01N00IC5R",
+   "why": "The listing states 6-inch red LED numbers and a countdown of up to 364 days."
+  },
+  {
+   "need": "Time several dishes at once",
+   "id": "B0G4JZ7NSG",
+   "why": "The listing states four independent timers on one screen, each counting for up to 99 hours 59 minutes 59 seconds."
+  },
+  {
+   "need": "A kitchen timer that recharges by USB",
+   "id": "B0DSQ3RB4X",
+   "why": "The listing states an 800mAh battery with Type-C charging and at least a month of use per charge."
+  },
+  {
+   "need": "A set of timers for a whole class",
+   "id": "B0F89VHGQP",
+   "why": "The listing states a pack of 24 timers, each needing 1 AAA battery that is not included."
+  }
+ ],
+ "questions": [
+  {
+   "q": "How many days can a countdown clock count?",
+   "a": "It depends on the model. Seven of the 29 listings read here count in days: four list 999 days, two list 10000 days, and the Countdown Wall Clock With 6 in Red LED Numbers, 364 Days stops at 364. For a retirement date more than 999 days away, that leaves the two 10000-day clocks. The other listings are timers for minutes or hours, so they will not show the days left until a birthday or Christmas."
+  },
+  {
+   "q": "Do countdown clocks run on batteries or plug in?",
+   "a": "Both kinds are sold. Of the seven clocks that count days, four list a power adapter or cord and three state no power source. The Countdown Wall Clock With 6 in Red LED Numbers, 364 Days accepts a coin cell, which only keeps the time while unplugged. Of the minute and hour timers, seventeen use batteries and three recharge over USB. The packs of 6, 12 and 24 timers all come without batteries."
+  },
+  {
+   "q": "Is there a countdown timer with a silent alarm?",
+   "a": "Yes. Of the 29 listings read here, fourteen kitchen and desk timers have a mute or silent setting. The 4-Channel Digital Kitchen Timer, Magnetic, Loud or Silent switches to a flashing light, and the Flip Timer Cube With 5/10/25/50 Presets, USB-C, Vibration can vibrate silently. Among the clocks that count days, the Countdown Clock up to 999 Days, 1 in Red LED Digits, With Remote has a buzzer you can turn off with the remote."
+  }
+ ]
+}

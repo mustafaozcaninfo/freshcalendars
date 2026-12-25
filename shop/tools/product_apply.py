@@ -14,12 +14,13 @@ product was moved to another category). A product already in apply-log.json is n
 import datetime as dt, glob, html, json, os, re, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from fs import WORK, call  # noqa: E402
+from more_links import lower_title  # noqa: E402
 
 BAN = re.compile(r"\b(perfect|ultimate|best|must-have|luxury|luxurious|amazing|stunning|elevate[sd]?|journey|effortless(ly)?|game-changer|high-quality|top-notch|ideal|seamless(ly)?|robust|vibrant|boasts?|showcases?|delve|crucial|moreover|furthermore|whether you're|look no further|festive cheer|magic of|we tested|we tried|hands-on)\b", re.I)
 LIMITS = {'title': (35, 70), 'link_title': (12, 42), 'subtitle': (70, 165), 'meta_title': (28, 62), 'meta_description': (115, 158), 'summary': (160, 330)}
 # The printable that fits each category: (url, sentence with {a} where the link goes)
 PRINT = {
-    'default': ('https://freshcalendars.com/holidays/', 'The dates themselves are on our {a}holiday dates page</a>.'),
+    'default': ('https://freshcalendars.com/holidays/', 'For holiday dates, see our {a}holiday dates page</a>.'),
     'advent-calendars': ('https://freshcalendars.com/december-calendars.html', 'Print a free {a}December calendar</a> to mark December 1 to 24 beside it.'),
     'christmas-countdown-calendars': ('https://freshcalendars.com/december-calendars.html', 'A free {a}December calendar</a> shows the same countdown on paper.'),
     'christmas-planners-and-organizers': ('https://freshcalendars.com/december-calendars.html', 'Pair it with a free {a}December calendar</a> for the dates that cannot move.'),
@@ -78,6 +79,10 @@ def check(d, p):
     if len(hl) != 5: e.append(f'{len(hl)} highlights')
     if not 5 <= len(specs) <= 9 or any(len(r) != 2 for r in specs): e.append('specs rows')
     elif specs[-1][0].lower() != 'not stated': e.append('last spec row must be "Not stated"')
+    if specs and specs[-1][0].lower() == 'not stated':   # the audit of Dec. 25, 2026: a detail called missing that the listing's own lines give
+        gap = text(specs[-1][1]).lower()
+        if re.search(r'(?<!paper )(?<!page )\bweight\b', gap) and re.search(r'\bweight: ?\d', listing): e.append('"Not stated" names the weight; the listing gives it')
+        if re.search(r'^(?:exact |overall |any )?(?:dimensions|size)\b', gap) and re.search(r'\b(?:length|width): ?\d', listing): e.append('"Not stated" names the size; the listing gives dimensions')
     if len(secs) != 3: e.append(f'{len(secs)} sections')
     elif not text(secs[2].get('h')).endswith('?'): e.append('third heading must be a question')
     # Optional: up to two more reader questions, shown after the three sections (question test, Dec. 5, 2026).
@@ -112,7 +117,7 @@ def body(d, p, cat_slug, cat_title, read_on):
     url, sent = PRINT.get(cat_slug) or PRINT['advent-calendars' if cat_slug.endswith('advent-calendars') else 'default']
     out = (f'<h3>{html.escape(kind)}: what the listing states</h3>\n<div class="fc-table fc-spec"><table>\n<thead><tr><th>Detail</th><th>What the listing states</th></tr></thead>\n<tbody>\n{rows}\n</tbody>\n'
            f'<caption>Source: the retailer listing, read {read_on}.</caption>\n</table></div>\n')
-    out += f'<h3>{html.escape(text(s[0]["h"]))}</h3>\n<p>{html.escape(text(s[0]["p"]))} More options sit in the <a href="https://shop.freshcalendars.com/categories/{cat_slug}">{html.escape(cat_title.lower())} category</a>.</p>\n'
+    out += f'<h3>{html.escape(text(s[0]["h"]))}</h3>\n<p>{html.escape(text(s[0]["p"]))} More options sit in the <a href="https://shop.freshcalendars.com/categories/{cat_slug}">{html.escape(lower_title(cat_title))} category</a>.</p>\n'
     out += f'<h3>{html.escape(text(s[1]["h"]))}</h3>\n<p>{html.escape(text(s[1]["p"]))}</p>\n'
     out += f'<h3>{html.escape(text(s[2]["h"]))}</h3>\n<p>{html.escape(text(s[2]["p"]))} {sent.format(a=f"<a href={chr(34)}{url}{chr(34)}>")}</p>\n'
     for q in d.get('questions') or []:

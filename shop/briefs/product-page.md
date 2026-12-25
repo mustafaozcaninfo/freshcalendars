@@ -46,6 +46,9 @@ Rules a script will check:
 - Every number you write must appear in the listing (title or bullets). Do not convert units and do not compute. Write sizes as the listing does; inches first when both are given.
 - Facts only. Say "the listing states", "the maker calls it", "according to the listing" for claims such as waterproof, premium, durable, safe, non-toxic. Never state them as fact. No claims about how it feels, performs or lasts. No health, faith or money outcomes. Never write that anyone tested, tried or used it.
 - When the listing does not state something, write "the listing does not state"; never write that the product lacks it.
+- Before you write "not stated", search the title, every bullet and the Dimensions, Weight, Size, Pack and Color lines for it. The audit of Dec. 25, 2026 found this wrong on one page in fourteen: weight, dimensions, material, power, resolution, a pocket named only in the title.
+- Keep the unit of a count: 24 pairs are not 24 socks, 6 sheets are not 6 stickers, 2 pages a month over 60 months are not 60 pages. Words the listing does not use are not given as the listing's (licensed, numbered, reusable, leather-look, "ages 3 and up" for "age 3").
+- Say a fact or a gap once in an answer. "The listing says" needs a clause after it; before a bare noun write "names", "lists" or "states".
 - No price and no dollar amount anywhere.
 - Banned words: perfect, ultimate, best, must-have, premium (unless inside a quoted maker claim), luxury, luxurious, amazing, stunning, elevate, journey, effortless, game-changer, high-quality, top-notch, ideal, seamless, robust, vibrant, boasts, showcase, delve, crucial, moreover, furthermore, whether you're, look no further, festive cheer, magic of. No em dashes, no exclamation marks. US spelling.
 - Vary the wording between products: do not open two summaries or two sections the same way.

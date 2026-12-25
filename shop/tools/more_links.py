@@ -21,10 +21,19 @@ MARK = re.compile(r'\s*<!--fc-more-->.*?<!--/fc-more-->', re.S)
 HOST = 'https://shop.freshcalendars.com'
 
 
+KEEP = re.compile(r"\b(january|february|april|june|july|august|september|october|november|december|christmas|halloween|hanukkah|thanksgiving|easter|kwanzaa|chinese|japanese|korean|english|spanish|french|german|italian|bible|christian|catholic|jewish|hebrew|islamic|pokemon|hobonichi|wi-?fi|usb|led|a[3-7]|b[5-7])\b", re.I)
+CAPS = {'wifi': 'WiFi', 'wi-fi': 'Wi-Fi', 'usb': 'USB', 'led': 'LED'}
+
+
+def lower_title(t):
+    """A category title inside a sentence: lower case, except names, months, holidays and paper sizes ("2027 Chinese calendars")."""
+    return KEEP.sub(lambda m: CAPS.get(m[0].lower(), m[0].upper() if m[0][-1].isdigit() else m[0].capitalize()), t.lower())
+
+
 def block(cat_slug, cat_title, sibs):
     li = ''.join(f'<li><a href="{HOST}/products/{s["slug"]}">{html.escape(s["name"])}</a></li>' for s in sibs)
-    return (f'\n<!--fc-more--><div class="fc-more"><h3>More {html.escape(cat_title.lower())}</h3><ul>{li}</ul>'
-            f'<p><a href="{HOST}/categories/{cat_slug}">See all {html.escape(cat_title.lower())}</a></p></div><!--/fc-more-->')
+    return (f'\n<!--fc-more--><div class="fc-more"><h3>More {html.escape(lower_title(cat_title))}</h3><ul>{li}</ul>'
+            f'<p><a href="{HOST}/categories/{cat_slug}">See all {html.escape(lower_title(cat_title))}</a></p></div><!--/fc-more-->')
 
 
 def ring(items, n):

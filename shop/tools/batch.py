@@ -20,6 +20,7 @@ drafts against the listings, `product_apply.py <folder>` and then `--apply`. Onl
 import collections, datetime as dt, glob, json, os, re, sys, time, urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from fs import call  # noqa: E402
+from more_links import lower_title  # noqa: E402
 
 STATE = 'shop/data/state/'      # ids, ASINs and slugs only: kept in git so a fresh machine starts where the last one stopped
 BAD = re.compile(r"wine|whiskey|whisky|bourbon|beer|cocktail|vodka|tequila|shot glass|flask|cbd|hemp|vape|cigar|ash ?tray|knife|knives|blade|tactical|supplement|vitamin|massag|heating pad|pain relief|weight loss|\badult\b|sexy|naughty|fart|poop|penis|boob|f\*|sh\*t|bitch|renewed|refurbished|\bused\b|lottery|adhd|autis|dementia|alzheimer|anxiety|insomnia|christian|bible|prayer|scripture|\bgod\b|jesus", re.I)
@@ -245,7 +246,7 @@ def move(D, apply):
             if not apply: print('would move', i, p['title'][:80], '->', c['cat']); continue
             old, new = T[c['from']], T[c['cat']]
             body = re.sub(r'\s*<!--fc-more-->.*?<!--/fc-more-->', '', p.get('content') or '', flags=re.S)
-            body = body.replace(f'/categories/{old["slug"]}">{old["title"].lower()} category</a>', f'/categories/{new["slug"]}">{new["title"].lower()} category</a>')
+            body = body.replace(f'/categories/{old["slug"]}">{lower_title(old["title"])} category</a>', f'/categories/{new["slug"]}">{lower_title(new["title"])} category</a>')
             s1, _ = w('PATCH', f'products/{i}', {'content': body}); s2, _ = w('POST', f'products/{i}/categories', {'category_ids': [c['cid']]})
             if s1 == 200 and s2 in (200, 201): m[i]['cat'] = c['cat']; moved[i] = c['cat']
         print(c['from'], '->', c['cat'], n, 'moved' if apply else 'would move')

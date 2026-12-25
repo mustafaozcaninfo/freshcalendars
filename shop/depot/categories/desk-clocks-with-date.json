@@ -1,0 +1,60 @@
+{
+ "slug": "desk-clocks-with-date",
+ "new": true,
+ "category": "Desk Clocks with a Date Display",
+ "products": [
+  "B0C4STR14C",
+  "B0HC89QH7Z",
+  "B078HJ2GKQ",
+  "B0FKGP9NXD",
+  "B0FR4P9XF1",
+  "B0HJ4KD9Y1"
+ ],
+ "answer": "Check how the clock is powered, whether it has an alarm, and whether it shows the weekday as well as the date. For a shelf with no outlet, the 10 Inch Wooden Digital Clock with Date, Day and Temperature runs on 2 AA batteries. For a bedside, the Haimiage Wood Alarm Clock, 8.8 Inch Display with Date and Day lists two alarms and needs its adapter for full function. If you want no alarm, the Baldr 7 Inch Digital Clock with Date, Bluetooth Sync, No Alarm takes the time from your smart device, though its listing mentions no weekday.",
+ "rows": [
+  {
+   "need": "Runs on batteries, no outlet needed",
+   "id": "B0HJ4KD9Y1",
+   "why": "The listing states it requires 2 AA batteries (not included) and needs no cords or adapters."
+  },
+  {
+   "need": "Two alarms, with date and day on screen",
+   "id": "B0FKGP9NXD",
+   "why": "The maker lists two separate alarms, each with a weekday/weekend mode."
+  },
+  {
+   "need": "Sets its time over Bluetooth, no alarm",
+   "id": "B0HC89QH7Z",
+   "why": "The listing states Bluetooth time sync from a smart device, 4 brightness levels and no alarm function."
+  },
+  {
+   "need": "Charges two phones at once",
+   "id": "B078HJ2GKQ",
+   "why": "The listing states 2 USB output ports on the back (5V, 1A) for charging phones at the same time."
+  },
+  {
+   "need": "Retro glow tubes that show the date",
+   "id": "B0FR4P9XF1",
+   "why": "The listing names IN-12 tubes, a time and date display and a remote control."
+  },
+  {
+   "need": "A sunrise alarm, on a wall or a desk",
+   "id": "B0C4STR14C",
+   "why": "The listing states a sunrise mode of 10, 20 or 30 minutes, a hanging hole on the back and an included wood stand."
+  }
+ ],
+ "questions": [
+  {
+   "q": "Is there a battery-operated desk clock with the date?",
+   "a": "Yes. Of the 6 listings read here, one runs on batteries alone: the 10 Inch Wooden Digital Clock with Date, Day and Temperature, which takes 2 AA batteries (not included). The Haimiage and Baldr clocks run from an included adapter and use batteries only as a memory backup. The mooas clock is powered by adapter only. The OCT17 clock comes with an AC adapter, and the Nixie tube clock lists a USB Type-C connection."
+  },
+  {
+   "q": "Which digital desk clocks show the date and the day of the week?",
+   "a": "Of the 6 listings read here, three state both: the Haimiage clock, the mooas clock and the 10 Inch Wooden Digital Clock. The Haimiage and the 10 Inch clock also show the room temperature on the same screen. The OCT17 listing names date, month and year with no weekday, and the Baldr and Nixie tube listings mention a date with no weekday."
+  },
+  {
+   "q": "Which desk clocks with a date have an alarm?",
+   "a": "Three of the 6 listings read here describe an alarm. The Haimiage lists two alarms, a 110dB buzzer with 5 volume levels and a 9-minute snooze button. The OCT17 lists one that any button snoozes. The mooas lists weekday alarms, adjustable alarm volume and a sunrise mode. The Baldr listing states no alarm function, and the listings for the 10 Inch Wooden Digital Clock and the Nixie tube clock mention none."
+  }
+ ]
+}
