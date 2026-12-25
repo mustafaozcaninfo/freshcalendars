@@ -46,7 +46,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [orange-county-public-schools-calendar-2026-27-breaks-holidays, polk-county-public-schools-calendar-2026-27-breaks, pasco-county-schools-calendar-2026-27-breaks]
+related: [orange-county-public-schools-calendar-2026-27-breaks-holidays, polk-county-public-schools-calendar-2026-27-breaks, hillsborough-county-schools-calendar-2027-28-first-day-august-10]
 draft: false
 downloads:
   - group: "HCPS No-School Days 2026-27 printables"
