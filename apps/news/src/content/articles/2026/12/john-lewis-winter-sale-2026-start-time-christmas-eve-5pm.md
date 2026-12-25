@@ -1,9 +1,9 @@
 ---
-title: "John Lewis Sale 2026: Starts Online 5pm Christmas Eve"
-description: "John Lewis opens its winter sale online at 5pm Thu., Dec. 24, 2026. Day-by-day online and shop starts, the Jan. 31 end date and a free printable."
+title: "John Lewis Sale 2026: Shops Start Boxing Day, Online Since Dec. 24"
+description: "John Lewis opened its winter sale online at 8am Thu., Dec. 24, 2026. Day-by-day online and shop starts, the Jan. 31 end date and a free printable."
 type: news
 publishedAt: "2026-12-18T06:10:00-05:00"
-updatedAt: "2026-12-18T06:10:00-05:00"
+updatedAt: "2026-12-25T03:05:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["john lewis sale 2026", "john lewis winter sale start time", "john lewis boxing day sale 2026", "john lewis clearance sale december 2026"]
@@ -12,7 +12,7 @@ assets:
   overlay: true
   kicker: "John Lewis Winter Sale, Thu., Dec. 24, 2026"
   date: "2026-12-24"
-  card: { top: "Sale opens online", big: "5pm", bottom: "Shops: Trafford and Stratford City Dec. 26" }
+  card: { top: "Sale opened online", big: "8am", bottom: "Shops: Trafford and Stratford City Dec. 26" }
   printable:
     kit: deadline-matrix
     slug: john-lewis-winter-sale-dates-2026-27
@@ -20,16 +20,16 @@ assets:
     title: "John Lewis Winter Sale 2026-27: Start and End Dates"
     subtitle: "Online start, Boxing Day shops, other shops and the Jan. 31 end"
     note: "Source: John Lewis, The John Lewis Winter Sale Guide 2026 (page dated Dec. 14, 2026). Weekdays and day counts are computed. Discount levels not announced."
-    description: "One-page John Lewis winter sale 2026-27 planner: online start at 5pm on Dec. 24, Boxing Day shops, other shops on Dec. 27 and the Jan. 31, 2027 end date."
+    description: "One-page John Lewis winter sale 2026-27 planner: online start at 8am on Dec. 24, Boxing Day shops, other shops on Dec. 27 and the Jan. 31, 2027 end date."
     alt: "Printable John Lewis winter sale 2026-27 dates: online Dec. 24, shops Dec. 26 and 27, sale ends Jan. 31, 2027"
     data:
       target: { date: "2027-01-31", label: "Sale ends" }
       columns: ["Online", "In shops"]
       rows:
         - date: "2026-12-24"
-          cells: { Online: "Sale opens at 5pm", In shops: "No sale start" }
+          cells: { Online: "Sale opened at 8am", In shops: "No sale start" }
           src: 1
-          quote: "The sale begins online at 5pm on Thursday 24 December, with big savings across our website."
+          quote: "The sale begins online at 8am on Thursday 24 December, with big savings across our website."
         - date: "2026-12-26"
           cells: { Online: "Sale on", In shops: "Trafford and Stratford City open the sale" }
           src: 1
@@ -56,19 +56,19 @@ hero:
     author: "Bob Harvey"
     authorUrl: "https://www.geograph.org.uk/profile/8272"
 summary:
-  - "John Lewis says its winter sale begins online at 5pm on Thursday, Dec. 24, 2026, which is 12 p.m. ET."
+  - "John Lewis says its winter sale began online at 8am on Thursday, Dec. 24, 2026, which is 3 a.m. ET."
   - "In shops the sale begins on Boxing Day, Saturday, Dec. 26, at Trafford and Stratford City; all other shops reopen on Sunday, Dec. 27."
   - "The sale ends online and in shops on Sunday, Jan. 31, 2027, 38 days after the online start."
   - "John Lewis's guide, dated Dec. 14, 2026, does not state discount levels."
 faq:
   - q: "What time does the John Lewis sale start online?"
-    a: "5pm UK time on Thursday, Dec. 24, 2026, per John Lewis's winter sale guide. For readers in the United States, that is 12 p.m. ET."
+    a: "8am UK time on Thursday, Dec. 24, 2026, per John Lewis's winter sale guide, which is 3 a.m. ET. The sale has started online."
   - q: "Does the John Lewis sale start at midnight?"
-    a: "The official guide gives 5pm on Dec. 24 for the online start and names no midnight start. Some third-party sites say otherwise; this page follows John Lewis."
+    a: "The official guide gives 8am on Dec. 24 for the online start and names no midnight start. Some third-party sites say otherwise; this page follows John Lewis."
   - q: "Is John Lewis open on Boxing Day 2026?"
     a: "Two shops, Trafford and Stratford City, open the sale on Saturday, Dec. 26. John Lewis says all its other shops reopen on Sunday, Dec. 27."
   - q: "How much is off in the John Lewis winter sale 2026?"
-    a: "John Lewis had not stated discount levels in its Dec. 14 guide, so no percentage is given here."
+    a: "John Lewis did not state discount levels in its guide, dated Dec. 14, so no percentage is given here."
   - q: "How long does the John Lewis winter sale last?"
     a: "Until Sunday, Jan. 31, 2027, online and in shops."
 sources:
@@ -87,7 +87,7 @@ related: [john-lewis-christmas-opening-hours-2026, trafford-centre-christmas-ope
 downloads:
   - group: "John Lewis Winter Sale 2026-27 printables"
     title: "John Lewis Winter Sale 2026-27: Start and End Dates"
-    description: "One-page John Lewis winter sale 2026-27 planner: online start at 5pm on Dec. 24, Boxing Day shops, other shops on Dec. 27 and the Jan. 31, 2027 end date."
+    description: "One-page John Lewis winter sale 2026-27 planner: online start at 8am on Dec. 24, Boxing Day shops, other shops on Dec. 27 and the Jan. 31, 2027 end date."
     preview: ../../../../assets/news/john-lewis-winter-sale-2026/john-lewis-winter-sale-dates-2026-27.png
     alt: "Printable John Lewis winter sale 2026-27 dates: online Dec. 24, shops Dec. 26 and 27, sale ends Jan. 31, 2027"
     pdf: "/news/downloads/john-lewis-winter-sale-2026/john-lewis-winter-sale-dates-2026-27.pdf"
@@ -95,7 +95,7 @@ downloads:
     pages: 1
   - group: "John Lewis Winter Sale 2026-27 printables"
     title: "John Lewis Winter Sale 2026-27: Start and End Dates (A4)"
-    description: "One-page John Lewis winter sale 2026-27 planner: online start at 5pm on Dec. 24, Boxing Day shops, other shops on Dec. 27 and the Jan. 31, 2027 end date. A4 paper."
+    description: "One-page John Lewis winter sale 2026-27 planner: online start at 8am on Dec. 24, Boxing Day shops, other shops on Dec. 27 and the Jan. 31, 2027 end date. A4 paper."
     preview: ../../../../assets/news/john-lewis-winter-sale-2026/john-lewis-winter-sale-dates-2026-27-a4.png
     alt: "Printable John Lewis winter sale 2026-27 dates: online Dec. 24, shops Dec. 26 and 27, sale ends Jan. 31, 2027, A4"
     pdf: "/news/downloads/john-lewis-winter-sale-2026/john-lewis-winter-sale-dates-2026-27-a4.pdf"
@@ -104,19 +104,19 @@ downloads:
 draft: false
 ---
 
-**John Lewis opens its winter sale online at 5pm on Thursday, Dec. 24, 2026, according to the retailer's own [Winter Sale Guide 2026](https://www.johnlewis.com/content/lifestyle/guide-to-winter-sale), dated Dec. 14.** That is 12 p.m. ET. The sale reaches shops on Boxing Day and ends on Sunday, Jan. 31, 2027.
+**John Lewis opened its winter sale online at 8am on Thursday, Dec. 24, 2026, according to the retailer's own [Winter Sale Guide 2026](https://www.johnlewis.com/content/lifestyle/guide-to-winter-sale), dated Dec. 14.** That is 3 a.m. ET. The sale reaches shops on Boxing Day, Saturday, Dec. 26, and ends on Sunday, Jan. 31, 2027.
 
 ## John Lewis winter sale dates, day by day
 
 | Date | Online | In shops |
 |---|---|---|
-| Thu., Dec. 24 | Sale opens at 5pm | Not a sale start |
+| Thu., Dec. 24 | Sale opened at 8am | Not a sale start |
 | Fri., Dec. 25 | Not covered by the guide | Not covered by the guide |
 | Sat., Dec. 26 | Sale on | Sale opens at Trafford and Stratford City |
 | Sun., Dec. 27 | Sale on | All other shops reopen |
 | Sun., Jan. 31, 2027 | Sale ends | Sale ends |
 
-The guide says "the sale begins online at 5pm on Thursday 24 December, with big savings across our website." It gives nothing for Christmas Day, so the table leaves that row open.
+The guide says "the sale begins online at 8am on Thursday 24 December, with big savings across our website." It gives nothing for Christmas Day, so the table leaves that row open.
 
 ## When does the John Lewis sale start in shops?
 
@@ -132,11 +132,11 @@ The January 2027 dates fit on the [January 2027 calendar](/january-calendars.htm
 
 ## What John Lewis has not said about the 2026 sale
 
-The guide does not state discount levels, so none are given here. It also does not give Christmas Day or Christmas Eve shop hours. Some third-party sites describe a midnight online start; the official guide says 5pm on Dec. 24.
+The guide does not state discount levels, so none are given here. It also does not give Christmas Day or Christmas Eve shop hours. Some third-party sites describe a midnight online start; the official guide says 8am on Dec. 24.
 
 ## John Lewis sale start time for readers in the US
 
-5pm in the UK is 12 p.m. ET on Thursday, Dec. 24. The conversion is ours; John Lewis gives the time in UK terms only.
+8am in the UK is 3 a.m. ET on Thursday, Dec. 24. The conversion is ours; John Lewis gives the time in UK terms only.
 
 ## Print the John Lewis winter sale dates
 

@@ -3,6 +3,7 @@ title: "Is Panera Open on Christmas Day 2026? Closed in 2025, 2026 Not Posted"
 description: "Panera has not posted 2026 Christmas hours; in 2025 it was closed on Dec. 25 and open Dec. 24. A Dec. 24-26 table and a printable checklist."
 type: news
 publishedAt: "2026-12-01T12:40:00-05:00"
+updatedAt: "2026-12-25T04:50:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["is panera open on christmas day 2026", "panera christmas eve hours 2026", "panera bread hours christmas"]
@@ -53,7 +54,7 @@ faq:
   - q: "Can you still order Panera on Christmas Day?"
     a: "Panera has not said. Because the 2025 newsroom lists had the chain closed on Dec. 25, check the app for your cafe before counting on pickup or delivery."
   - q: "How many Panera cafes are there?"
-    a: "Panera's Mar. 3, 2026 press release counted 2,249 bakery-cafes as of that date, so hours can differ across a large number of locations."
+    a: "Panera's Mar. 13, 2026 press release counted 2,249 bakery-cafes as of Mar. 3, 2026, so hours can differ across a large number of locations."
 sources:
   - title: "What's open and closed on Christmas Day 2025?"
     url: "https://www.yahoo.com/news/articles/whats-open-closed-christmas-day-050144434.html"
@@ -70,7 +71,7 @@ sources:
   - title: "Panera Bread names Patrick Coelho chief development officer"
     url: "https://www.panerabread.com/en-us/press/press-room/panera-bread-names-patrick-coelho-chief-developement-officer.html"
     publisher: "Panera Bread"
-    date: "2026-03-03"
+    date: "2026-03-13"
   - title: "Federal Holidays"
     url: "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/"
     publisher: "U.S. Office of Personnel Management"

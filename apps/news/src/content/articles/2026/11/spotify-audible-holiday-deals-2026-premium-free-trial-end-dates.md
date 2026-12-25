@@ -1,9 +1,9 @@
 ---
 title: "Spotify Premium Deal 2026: 3 Months Free Through Dec. 31"
-description: "Spotify Premium is $0 for 3 months through Dec. 31, 2026; Audible is $0.99 a month through Dec. 28. First-year cost of six offers and a printable."
+description: "Spotify Premium is $0 for 3 months through Dec. 31, 2026; Audible is $0.99 a month through Jan. 3, 2027. First-year cost of six offers and a printable."
 type: news
 publishedAt: "2026-11-21T14:44:00-05:00"
-updatedAt: "2026-12-05T23:25:00-05:00"
+updatedAt: "2026-12-25T03:06:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["spotify premium deal", "spotify 3 months free 2026", "audible deal 99 cents", "audible holiday deal 2026", "music streaming deals"]
@@ -17,8 +17,8 @@ assets:
     slug: spotify-audible-streaming-deals-2026-end-dates
     group: spotify-audible-holiday-deals-2026
     title: "Spotify, Audible and Music Streaming Deals 2026: End Dates"
-    subtitle: "Offer end dates and the price after the deal, read Dec. 5, 2026"
-    note: "Source: Spotify Premium page, Audible home page, Apple Music and Deezer pages, read Dec. 5, 2026; SiriusXM plans page, read Nov. 21, 2026. Before tax; billing dates are set by each service."
+    subtitle: "Offer end dates and the price after the deal, read Dec. 5 and Dec. 25, 2026"
+    note: "Source: Spotify Premium page, Apple Music and Deezer pages, read Dec. 5, 2026; Audible home page, read Dec. 25, 2026; SiriusXM plans page, read Nov. 21, 2026. Before tax; billing dates are set by each service."
     description: "One-page sheet of the Spotify and Audible 2026 offer end dates and the price after the deal, with Apple Music, Deezer and SiriusXM."
     alt: "Printable table of Spotify, Audible, Apple Music, Deezer and SiriusXM 2026 offers with end dates and prices after the deal"
     data:
@@ -27,7 +27,7 @@ assets:
         - { key: ends, label: "Offer ends" }
         - { key: after, label: "Price after", align: right }
       rows:
-        - { cells: { service: "Audible, $0.99 a month for 4 months", ends: "Dec. 28, 2026", after: "$8.99/mo" }, src: "https://www.audible.com/", quote: "$0.99/mo for 4 months + $20 Audible bonus. $8.99/mo thereafter—terms apply. Offer ends December 28, 2026." }
+        - { cells: { service: "Audible, $0.99 a month for 4 months", ends: "Jan. 3, 2027", after: "$8.99/mo" }, src: "https://www.audible.com/", quote: "$0.99/mo for 4 months + $20 Audible bonus. $8.99/mo thereafter—terms apply. Offer ends January 3, 2027." }
         - { cells: { service: "Spotify Premium Individual, 3 months $0", ends: "Dec. 31, 2026", after: "$12.99/mo" }, src: "https://www.spotify.com/us/premium/", quote: "$0 for 3 months, then $12.99 per month after. Offer ends December 31, 2026." }
         - { cells: { service: "Spotify Premium Student, 1 month $0", ends: "No end date posted", after: "$6.99/mo" }, src: "https://www.spotify.com/us/premium/", quote: "$0 for 1 month, then $6.99 per month after." }
         - { cells: { service: "Apple Music Individual, 1 month free", ends: "No end date posted", after: "$11.99/mo" }, src: "https://www.apple.com/apple-music/", quote: "$11.99/month" }
@@ -39,7 +39,7 @@ assets:
 hero:
   src: ../../../../assets/news/spotify-audible-holiday-deals-2026-premium-free-trial-end-dates/spotify-audible-holiday-deals-2026-premium-free-trial-end-dates.webp
   alt: "Headphones and a smartphone on a table, for the Spotify Premium deal 2026 and Audible offer end dates"
-  caption: "File photo of headphones and a smartphone. Spotify says its 3 months for $0 Premium offer ends Dec. 31, 2026; Audible's $0.99 offer ends Dec. 28."
+  caption: "File photo of headphones and a smartphone. Spotify says its 3 months for $0 Premium offer ends Dec. 31, 2026; Audible's $0.99 offer ends Jan. 3, 2027."
   credit: "Photo: wu yi takeshi2 / Wikimedia Commons, cropped, edited"
   license:
     name: "CC0"
@@ -49,7 +49,7 @@ hero:
     authorUrl: "https://unsplash.com/@takeshi2"
 summary:
   - "Spotify's Premium page offers Individual at $0 for 3 months, then $12.99 a month, only if you have not tried Premium before; the offer ends Dec. 31, 2026."
-  - "Audible's home page offers $0.99 a month for 4 months plus a $20 Audible bonus, then $8.99 a month; that offer ends Dec. 28, 2026."
+  - "Audible's home page offers $0.99 a month for 4 months plus a $20 Audible bonus, then $8.99 a month; that offer ends Jan. 3, 2027."
   - "At list prices, the first 12 months cost $116.91 on Spotify Individual with the offer and $75.88 on Audible's $0.99 offer, before tax and without subtracting the $20 bonus."
   - "Apple Music, Deezer and SiriusXM show trials or intro prices on their pages but no end date."
 faq:
@@ -69,7 +69,7 @@ sources:
   - title: "Audible | Listen to Audiobooks, Podcasts, & Originals"
     url: "https://www.audible.com/"
     publisher: "Audible"
-    date: "2026-12-05"
+    date: "2026-12-25"
   - title: "Membership Plans & Pricing | Audible"
     url: "https://www.audible.com/membership"
     publisher: "Audible"
@@ -104,7 +104,7 @@ downloads:
 draft: false
 ---
 
-**Spotify's Premium page offers Individual at "$0 for 3 months, then $12.99 per month after," with the offer ending Dec. 31, 2026, and Audible's home page offers "$0.99/mo for 4 months + $20 Audible bonus" through Dec. 28.** Both pages were read on Dec. 5, 2026, and neither shows a time of day for the end. SiriusXM's plans page returned an error on Dec. 5, so its row rests on the Nov. 21, 2026 reading. Spotify's offer is only for people who have not tried Premium before.
+**Spotify's Premium page offers Individual at "$0 for 3 months, then $12.99 per month after," with the offer ending Dec. 31, 2026, and Audible's home page offers "$0.99/mo for 4 months + $20 Audible bonus" through Jan. 3, 2027.** Spotify's page was read on Dec. 5, 2026 and Audible's on Dec. 25, 2026, and neither shows a time of day for the end. SiriusXM's plans page returned an error on Dec. 5, so its row rests on the Nov. 21, 2026 reading. Spotify's offer is only for people who have not tried Premium before.
 
 ## Spotify and Audible offers and end dates
 
@@ -112,7 +112,7 @@ Spotify's page does not use the words "Black Friday."
 
 | Service | Offer on its page | After the offer | Ends |
 |---|---|---|---|
-| [Audible](https://www.audible.com/) | $0.99 a month for 4 months + $20 Audible bonus | $8.99 a month, "terms apply" | Dec. 28, 2026 |
+| [Audible](https://www.audible.com/) | $0.99 a month for 4 months + $20 Audible bonus | $8.99 a month, "terms apply" | Jan. 3, 2027 |
 | [Spotify Premium Individual](https://www.spotify.com/us/premium/) | $0 for 3 months | $12.99 a month | Dec. 31, 2026 |
 | [Spotify Premium Student](https://www.spotify.com/us/premium/) | $0 for 1 month | $6.99 a month | No end date shown |
 | [Audible Premium, a year](https://www.audible.com/) | $99 for a year, "like $8.25/mo" | Renewal not shown | No end date shown |
@@ -141,7 +141,7 @@ The Audible $99 year saves $50.50 against the $149.50 annual list price and $65.
 
 | Service | End date on its page |
 |---|---|
-| Audible, $0.99 for 4 months | Dec. 28, 2026 |
+| Audible, $0.99 for 4 months | Jan. 3, 2027 |
 | Spotify Premium Individual | Dec. 31, 2026 |
 | Spotify Premium Student | No end date shown |
 | Apple Music, 1 month free | No end date shown |
@@ -158,8 +158,8 @@ Billing dates are set by each service, so these are about dates, counted three m
 | Start date | Spotify, first $12.99 charge | Audible, first $8.99 charge |
 |---|---|---|
 | Sat., Dec. 5, 2026 | About Mar. 5, 2027 | About Apr. 5, 2027 |
-| Mon., Dec. 28, 2026 (last Audible day) | About Mar. 28, 2027 | About Apr. 28, 2027 |
-| Thu., Dec. 31, 2026 (last Spotify day) | About Mar. 31, 2027 | Offer over |
+| Thu., Dec. 31, 2026 (last Spotify day) | About Mar. 31, 2027 | About Apr. 30, 2027 |
+| Sun., Jan. 3, 2027 (last Audible day) | Offer over | About May 3, 2027 |
 
 A start on Dec. 31 pays the first $12.99 around March 31, 2027. Set a reminder a few days before so you can cancel in time; the [December 2026 calendar](/december-calendars.html) and the [January 2027 calendar](/january-calendars.html) have room to mark the dates.
 

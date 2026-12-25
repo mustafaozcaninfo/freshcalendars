@@ -3,7 +3,7 @@ title: "How Many Weeks in 2027? 52 Weeks and 1 Day, 261 Weekdays"
 description: "2027 has 52 weeks and 1 day, 261 weekdays and 250 federal workdays. Week numbers and weekday counts for every month, plus a free printable year sheet."
 type: explainer
 publishedAt: "2026-11-17T16:50:00-05:00"
-updatedAt: "2026-11-17T16:50:00-05:00"
+updatedAt: "2026-12-25T03:43:00-05:00"
 authors: [jessica-hartwell]
 category: calendar-guides
 keywords: ["how many weeks in 2027", "weeks in 2027", "how many work weeks in 2027", "how many weekdays in 2027", "53 fridays 2027"]
@@ -43,7 +43,7 @@ sources:
   - title: "Leave Year Beginning and Ending Dates"
     url: "https://www.opm.gov/policy-data-oversight/pay-leave/leave-administration/fact-sheets/leave-year-beginning-and-ending-dates"
     publisher: "U.S. Office of Personnel Management"
-  - title: "Publication 15-T, Federal Income Tax Withholding Methods (2026)"
+  - title: "Publication 15-T, Federal Income Tax Withholding Methods (2027)"
     url: "https://www.irs.gov/publications/p15t"
     publisher: "Internal Revenue Service"
 downloads:
@@ -147,7 +147,7 @@ OPM's federal holiday list for 2027 has 11 days. Three are observed on a differe
 
 ## What 53 Fridays mean for paydays
 
-Pay schedules count in 52-week and 26-week units, but 2027 has 365 days. The Internal Revenue Service (IRS) lists the pay periods per year in Table 3 of Publication 15-T (2026 edition): weekly 52, biweekly 26, semimonthly 24, monthly 12 and daily 260.
+Pay schedules count in 52-week and 26-week units, but 2027 has 365 days. The Internal Revenue Service (IRS) lists the pay periods per year in Table 3 of Publication 15-T (2027 edition): weekly 52, biweekly 26, semimonthly 24, monthly 12 and daily 260.
 
 A year with 53 Fridays pushes some paydays past those totals. A weekly Friday payday pays 53 times in 2027. A biweekly Friday schedule that starts Friday, Jan. 1 pays 27 times, because Jan. 1 plus 26 two-week steps lands on Dec. 31; the months with three paychecks are in our [biweekly payday calendar for 2027](/news/three-paycheck-months-2027-biweekly-payday-calendar/). A schedule that starts Friday, Jan. 8 stays at 26.
 

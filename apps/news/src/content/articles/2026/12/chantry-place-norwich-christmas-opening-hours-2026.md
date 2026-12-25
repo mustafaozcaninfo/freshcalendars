@@ -1,9 +1,9 @@
 ---
-title: "Chantry Place Christmas Opening Hours 2026: Late Nights to 8pm"
-description: "Chantry Place in Norwich is open until 8pm Dec. 10 and 17, 9am to 5pm Christmas Eve and closed Dec. 25, 2026. Day-by-day table and a printable."
+title: "Chantry Place Christmas Opening Hours 2026: Boxing Day 10am to 5pm"
+description: "Chantry Place in Norwich is closed Dec. 25 and open 10am to 5pm Dec. 26, 2026; late nights ran to 8pm Dec. 10 and 17. Day-by-day table, printable."
 type: news
 publishedAt: "2026-12-09T06:40:00-05:00"
-updatedAt: "2026-12-09T06:40:00-05:00"
+updatedAt: "2026-12-25T04:04:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["chantry place christmas opening hours 2026", "chantry place late night shopping", "chantry place boxing day opening hours", "is chantry place open christmas eve"]
@@ -12,7 +12,7 @@ assets:
   overlay: true
   kicker: "Chantry Place, Christmas 2026"
   date: "2026-12-24"
-  card: { top: "Late nights, Thu. Dec. 10 and 17", big: "Until 8pm", bottom: "Closed Christmas Day" }
+  card: { top: "Boxing Day, Sat. Dec. 26", big: "10am-5pm", bottom: "Closed Christmas Day" }
   printable:
     kit: fact-table
     slug: chantry-place-christmas-hours-2026-2027
@@ -57,14 +57,14 @@ hero:
     authorUrl: "https://www.geograph.org.uk/profile/15400"
 summary:
   - "Chantry Place in Norwich is closed on Christmas Day, Friday, Dec. 25, 2026, and open 10am to 5pm on Boxing Day, Saturday, Dec. 26, the centre says."
-  - "All stores open until 8pm on Thursday, Dec. 10 and Thursday, Dec. 17 for late night shopping, and until 7pm from Monday, Dec. 21 to Wednesday, Dec. 23."
-  - "Christmas Eve, Thursday, Dec. 24, is 9am to 5pm."
+  - "All stores opened until 8pm on Thursday, Dec. 10 and Thursday, Dec. 17 for late night shopping, and until 7pm from Monday, Dec. 21 to Wednesday, Dec. 23."
+  - "Christmas Eve, Thursday, Dec. 24, was 9am to 5pm."
   - "New Year's Eve and New Year's Day hours for 2026-27 are not announced; in 2025 they were 9am to 5pm and 10.30am to 4.30pm."
 faq:
   - q: "Is Chantry Place open on Christmas Eve 2026?"
     a: "Yes, 9am to 5pm on Thursday, Dec. 24, according to the centre's opening times page."
   - q: "What are the Chantry Place late night shopping dates?"
-    a: "Thursday, Dec. 10 and Thursday, Dec. 17, with all stores open until 8pm. From Monday, Dec. 21 to Wednesday, Dec. 23 all stores open until 7pm."
+    a: "Thursday, Dec. 10 and Thursday, Dec. 17, with all stores open until 8pm. From Monday, Dec. 21 to Wednesday, Dec. 23 all stores opened until 7pm."
   - q: "What time does Chantry Place open on Boxing Day 2026?"
     a: "10am on Saturday, Dec. 26, closing at 5pm."
   - q: "Are all stores at Chantry Place open the same hours as the centre?"
@@ -111,7 +111,7 @@ downloads:
 draft: false
 ---
 
-**Chantry Place in Norwich is closed on Christmas Day, Friday, Dec. 25, 2026, and open 10am to 5pm on Boxing Day, Saturday, Dec. 26, according to the centre's opening times page.** All stores stay open until 8pm on Thursday, Dec. 10 and Thursday, Dec. 17.
+**Chantry Place in Norwich is closed on Christmas Day, Friday, Dec. 25, 2026, and open 10am to 5pm on Boxing Day, Saturday, Dec. 26, according to the centre's opening times page.** All stores opened until 8pm on Thursday, Dec. 10 and Thursday, Dec. 17.
 
 ## Chantry Place hours, Dec. 10 to Jan. 3
 
@@ -142,11 +142,11 @@ Dec. 11 to 16, Dec. 18 to 20, Dec. 27 and Dec. 29 to 30 have no festive line, so
 
 ## Late night shopping at Chantry Place
 
-The page says all stores are open until 8pm for its late night shopping events on the 10th and 17th, which are Thursdays in December 2026. The 8pm close is an hour later than the 7pm close the page lists from Monday, Dec. 21 to Wednesday, Dec. 23, and three hours later than the regular 6pm close. Earlier in the season the page listed selected stores open until 7pm for the Norwich city lights switch on (the 19th) and for Black Friday (the 27th and 28th), both now past.
+The page said all stores were open until 8pm for its late night shopping events on the 10th and 17th, which are Thursdays in December 2026. The 8pm close is an hour later than the 7pm close the page lists from Monday, Dec. 21 to Wednesday, Dec. 23, and three hours later than the regular 6pm close. Earlier in the season the page listed selected stores open until 7pm for the Norwich city lights switch on (the 19th) and for Black Friday (the 27th and 28th), both now past.
 
 ## Chantry Place on Christmas Eve and Boxing Day
 
-Thursday, Dec. 24 is 9am to 5pm, two hours earlier than the 7pm close on Wednesday, Dec. 23. Friday, Dec. 25 is listed as closed. On Saturday, Dec. 26 the centre opens at 10am, an hour later than the regular Saturday opening, and closes at 5pm.
+Thursday, Dec. 24 was 9am to 5pm, two hours earlier than the 7pm close on Wednesday, Dec. 23. Friday, Dec. 25 is listed as closed. On Saturday, Dec. 26 the centre opens at 10am, an hour later than the regular Saturday opening, and closes at 5pm.
 
 ## Bank holiday Monday and New Year at Chantry Place
 

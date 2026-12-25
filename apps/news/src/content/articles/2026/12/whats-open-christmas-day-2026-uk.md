@@ -3,7 +3,7 @@ title: "What's Open on Christmas Day 2026 UK: Big Shops Shut, No Trains"
 description: "Christmas Day is Fri., Dec. 25, 2026: large shops in England, Wales and Scotland must close and no National Rail trains run. One table, free printable PDF."
 type: news
 publishedAt: "2026-12-22T08:25:00-05:00"
-updatedAt: "2026-12-22T08:25:00-05:00"
+updatedAt: "2026-12-25T03:32:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["what's open on christmas day uk", "what's open christmas day 2026 uk", "are shops open on christmas day 2026", "are trains running christmas day 2026"]
@@ -21,15 +21,15 @@ hero:
     authorUrl: "https://www.geograph.org.uk/profile/6358"
 summary:
   - "Christmas Day is Friday, Dec. 25, 2026; the law shuts large shops in England, Wales and Scotland, and Scotland's Act allows exemptions."
-  - "National Rail says it runs no services on Dec. 25, and most train operators have none on Saturday, Dec. 26."
+  - "National Rail says it runs no services on Dec. 25, and a limited train service runs on some routes only on Saturday, Dec. 26."
   - "Aldi UK and Co-op list Christmas Day as closed; the Post Office says most of its branches are likely to be closed."
 faq:
   - q: "Are trains running on Boxing Day 2026?"
-    a: "Mostly not. National Rail says most train operators will have no service on Saturday, Dec. 26."
+    a: "Only a limited service. National Rail says a limited train service runs on some routes only on Saturday, Dec. 26, by Chiltern Railways, Merseyrail, London Overground, ScotRail, Southern and Stansted Express."
   - q: "Is Monday, Dec. 28, 2026 a bank holiday?"
-    a: "Yes. GOV.UK lists it as the Boxing Day substitute day. Heathrow Express shows no service that day because of engineering works."
+    a: "Yes. GOV.UK lists it as the Boxing Day substitute day."
   - q: "What time is the King's Christmas message in 2026?"
-    a: "The time is not yet announced. Last year's message aired at 3 p.m. UK time on Dec. 25, 2025."
+    a: "The 2026 message airs at 3 p.m. GMT on Fri., Dec. 25 on BBC, Independent Television (ITV) and Sky, according to Leading Britain's Conversation (LBC) (Dec. 22, 2026). The 2025 message aired at 3 p.m. UK time on Dec. 25, 2025."
 sources:
   - title: "UK bank holidays"
     url: "https://www.gov.uk/bank-holidays"
@@ -47,10 +47,14 @@ sources:
   - title: "Christmas and New Year 2026/27"
     url: "https://www.nationalrail.co.uk/christmas"
     publisher: "National Rail"
-    date: "2026-12-22"
+    date: "2026-12-25"
   - title: "Bank holiday information: Heathrow Express"
     url: "https://www.nationalrail.co.uk/travel-information/bank-holiday-information-heathrow-express/"
     publisher: "National Rail"
+    date: "2026-12-25"
+  - title: "When is the King's Christmas speech? Palace launches message of kindness"
+    url: "https://www.lbc.co.uk/article/when-king-speech-christmas-2026-5Hjdpnx_2/"
+    publisher: "LBC"
     date: "2026-12-22"
   - title: "ALDI TO GIVE STORE COLLEAGUES BOXING DAY OFF THIS CHRISTMAS"
     url: "https://www.aldipresscentre.co.uk/?p=19269"
@@ -241,10 +245,10 @@ The Post Office says "most Post Office branches are likely to be closed" on Chri
 
 ## Trains and Heathrow rail on Dec. 25 and after
 
-National Rail says "Saturday 26 December – most train operators will have no service," and notes that the Boxing Day bank holiday falls on Monday, Dec. 28, this year. Heathrow Express shows no service on Dec. 25, and none on Dec. 28 because of engineering works. Transport for London (TfL) has its own Christmas page, which could not be read for this table, so check TfL; our [Tube and bus story](/news/london-tube-bus-christmas-2026-no-service-december-25/) names what other sources reported. For what opens later in the weekend, see [Boxing Day 2026 in the UK](/news/whats-open-boxing-day-2026-uk-bank-holiday-monday-december-28/).
+On Saturday, Dec. 26, National Rail says "a limited train service will be operated by the following train operators on some routes only": Chiltern Railways, Merseyrail, London Overground, ScotRail, Southern and Stansted Express. The Boxing Day bank holiday falls on Monday, Dec. 28, this year. Heathrow Express shows no service on Dec. 25. It also runs no trains on Saturday, Dec. 26 or Sunday, Dec. 27: "Due to major engineering work closing the line between London Paddington and Heathrow Airport, no Heathrow Express trains will run on Saturday 26 December." The page gives no engineering reason for Dec. 25. Transport for London (TfL) has its own Christmas page, which could not be read for this table, so check TfL; our [Tube and bus story](/news/london-tube-bus-christmas-2026-no-service-december-25/) names what other sources reported. For what opens later in the weekend, see [Boxing Day 2026 in the UK](/news/whats-open-boxing-day-2026-uk-bank-holiday-monday-december-28/).
 
 ## Which chains have no confirmed Christmas Day statement here?
 
 No chain-wide statement is confirmed here for Tesco, Sainsbury's, Waitrose, Iceland, Lidl, John Lewis or Primark, nor for McDonald's UK, Greggs, Costa, Starbucks, Wetherspoon or petrol stations. Royal Mail and Eurostar pages could not be read either. Large shops among these chains still fall under the closing laws where they apply.
 
-The [King's Christmas message](/news/kings-christmas-message-2026-time-uk-us-canada-australia/) has no announced 2026 time; the 2025 message aired at 3 p.m. UK time, per the [Royal Family site](https://www.royal.uk/the-christmas-broadcast). Mark the date on the [December 2026 printable calendar](/december-calendars.html), and see [when Christmas Day falls](/when-is/christmas-day/) and [when Boxing Day falls](/when-is/uk-boxing-day/).
+The [King's Christmas message](/news/kings-christmas-message-2026-time-uk-us-canada-australia/) airs at 3 p.m. GMT on Dec. 25, 2026, per [Leading Britain's Conversation (LBC)](https://www.lbc.co.uk/article/when-king-speech-christmas-2026-5Hjdpnx_2/); the 2025 message aired at 3 p.m. UK time, per the [Royal Family site](https://www.royal.uk/the-christmas-broadcast). Mark the date on the [December 2026 printable calendar](/december-calendars.html), and see [when Christmas Day falls](/when-is/christmas-day/) and [when Boxing Day falls](/when-is/uk-boxing-day/).

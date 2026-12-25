@@ -1,9 +1,9 @@
 ---
 title: "Times Square Ball Drop 2026: 11:59 p.m. ET, Time in Every Zone"
-description: "The Times Square ball drop 2026 begins at 11:59 p.m. ET on Thursday, Dec. 31. It is 11 p.m. Central, 10 p.m. Mountain, 9 p.m. Pacific, plus ABC times."
+description: "The Times Square ball drop 2026 begins at 11:59 p.m. ET on Thursday, Dec. 31. Midnight in New York is 11 p.m. Central and 9 p.m. Pacific. ABC times too."
 type: news
 publishedAt: "2026-10-30T15:48:00-04:00"
-updatedAt: "2026-12-06T13:20:00-05:00"
+updatedAt: "2026-12-25T02:59:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["ball drop 2026 time", "what time does the ball drop", "new year's rockin eve 2027 time", "times square new year's eve 2026", "how to watch ball drop"]

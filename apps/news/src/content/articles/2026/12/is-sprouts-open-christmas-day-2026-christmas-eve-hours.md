@@ -3,7 +3,7 @@ title: "Is Sprouts Open on Christmas Day 2026? Closed; Eve 7 a.m. to 7 p.m."
 description: "Sprouts posts Christmas Day closed and Christmas Eve 7 a.m. to 7 p.m., but its catering page says 2 p.m. A day table and a printable hours card."
 type: news
 publishedAt: "2026-12-01T20:42:00-05:00"
-updatedAt: "2026-12-01T20:42:00-05:00"
+updatedAt: "2026-12-25T03:45:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["is sprouts open on christmas day 2026", "sprouts christmas eve hours 2026", "what time does sprouts close on christmas eve", "sprouts holiday hours"]
@@ -41,7 +41,7 @@ assets:
         - cells: { item: "New Year's Day", hours: "7 a.m. to 10 p.m. (regular store hours)" }
           src: 1
           quote: "New Year's Day: 7am–10pm (Regular store hours)"
-      note: "Write your store's hours for Thu., Dec. 24, Fri., Dec. 25 and Sat., Dec. 26, 2026 here."
+      note: "Write your store's hours for Fri., Dec. 25 and Sat., Dec. 26, 2026 here."
       unconfirmed:
         - { label: "Year of the posted hours", why: "Both Sprouts pages are undated" }
         - { label: "Dec. 26 hours", why: "Not posted for 2025 or 2026" }
@@ -146,16 +146,16 @@ The same FAQ lists New Year's Eve as 7am–8pm and New Year's Day as "7am–10pm
 
 ## Does Sprouts deliver or offer pickup on Christmas Eve?
 
-Sprouts says on its FAQ archive: "Delivery windows start as early as 9am and are subject to store operating hours, including holidays." It also says: "Pickup windows can be scheduled for the same day or up to several days in advance." Sprouts publishes no Christmas Eve cut-off time, so book early and look at the windows offered for Dec. 24 in the order screen.
+Sprouts says on its FAQ archive: "Delivery windows start as early as 9am and are subject to store operating hours, including holidays." It also says: "Pickup windows can be scheduled for the same day or up to several days in advance." Sprouts publishes no Christmas Eve cut-off time; for Dec. 26, look at the windows offered in the order screen.
 
 ## How many Sprouts stores are there?
 
 In its second-quarter 2026 results on July 29, 2026, Sprouts reported it "Opened 7 new stores, resulting in 490 stores in 25 states as of June 28, 2026." Hours on the posted FAQ are not tied to a state, so a local store can differ.
 
-## How to check your Sprouts store before Dec. 24
+## How to check your Sprouts store for Dec. 25 and 26
 
 1. Open the [Sprouts holiday hours FAQ](https://www.sprouts.com/faqs/sprouts-holiday-store-hours/).
-2. Look up your store on Sprouts' site or app for Thu., Dec. 24, Fri., Dec. 25 and Sat., Dec. 26.
+2. Look up your store on Sprouts' site or app for Fri., Dec. 25 and Sat., Dec. 26.
 3. If you plan catering, read the [catering holiday FAQ](https://catering.sprouts.com/page/holiday-faqs) too.
 4. Write the result on the printable card below.
 

@@ -1,9 +1,9 @@
 ---
 title: "What Time Do UK Shops Close on Christmas Eve 2026? 14 Chains"
-description: "Christmas Eve is Thu., Dec. 24, 2026, not a bank holiday. Closing times for 14 UK chains, 2026 where posted, last trains from London and a free printable."
+description: "Christmas Eve was Thu., Dec. 24, 2026, not a bank holiday. Closing times for 14 UK chains, 2026 where posted, last trains from London and a free printable."
 type: news
 publishedAt: "2026-12-19T06:20:00-05:00"
-updatedAt: "2026-12-24T09:22:00-05:00"
+updatedAt: "2026-12-25T03:32:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["what time do shops close christmas eve 2026 uk", "what's open christmas eve 2026 uk", "supermarket opening times christmas eve 2026", "last trains christmas eve 2026"]
@@ -20,10 +20,10 @@ hero:
     author: "David Smith"
     authorUrl: "https://www.geograph.org.uk/profile/708"
 summary:
-  - "Christmas Eve 2026 is Thursday, Dec. 24; GOV.UK lists bank holidays on Friday, Dec. 25 and Monday, Dec. 28, so each chain sets its own Christmas Eve hours."
-  - "Co-op's Dec. 15, 2026 release gives convenience stores until 9 p.m. on Dec. 24; HuffPost UK and the Manchester Evening News report a 7 p.m. close for most Sainsbury's supermarkets and Asda stores and 6 p.m. for Lidl GB; Tesco, Waitrose and Iceland have no confirmed 2026 chain time."
-  - "Aldi UK says all stores close on Christmas Day and Boxing Day and reopen on Sunday, Dec. 27; its own page says Christmas Eve hours may be reduced and vary by store."
-  - "National Rail lists last direct trains from London on Dec. 24, from 14:38 to Edinburgh to 23:25 to Heathrow, with none direct to Leeds, York, Newcastle or Aberdeen."
+  - "Christmas Eve 2026 was Thursday, Dec. 24; GOV.UK lists bank holidays on Friday, Dec. 25 and Monday, Dec. 28, so each chain set its own Christmas Eve hours."
+  - "Co-op's Dec. 15, 2026 release gave convenience stores until 9 p.m. on Dec. 24; HuffPost UK and the Manchester Evening News reported a 7 p.m. close for most Sainsbury's supermarkets and Asda stores and 6 p.m. for Lidl GB; Tesco, Waitrose and Iceland had no confirmed 2026 chain time."
+  - "Aldi UK says all stores close on Christmas Day and Boxing Day and reopen on Sunday, Dec. 27; its own page said Christmas Eve hours may be reduced and vary by store."
+  - "National Rail listed last direct trains from London on Dec. 24, from 14:38 to Edinburgh to 23:25 to Heathrow, with none direct to Leeds, York, Newcastle or Aberdeen."
 faq:
   - q: "Can large shops open on Christmas Day 2026?"
     a: "In England and Wales they cannot. The Christmas Day (Trading) Act 2004 says: \"A large shop must not be open on Christmas Day for the serving of retail customers.\" Christmas Day 2026 is Friday, Dec. 25."
@@ -32,7 +32,7 @@ faq:
   - q: "Is Aldi open on Boxing Day 2026?"
     a: "No. Aldi UK's Sept. 2, 2026 press release says all its stores close on Christmas Day and Boxing Day and reopen on Sunday, Dec. 27."
   - q: "Do trains run late on Christmas Eve 2026?"
-    a: "Some do. National Rail's list shows the last direct train to Manchester Piccadilly leaving Euston at 18:33 and the last Heathrow Express at 23:25, and it warns that times can change at short notice."
+    a: "Some did. National Rail's list showed the last direct train to Manchester Piccadilly leaving Euston at 18:33 and the last Heathrow Express at 23:25, and it warned that times can change at short notice."
 sources:
   - title: "UK bank holidays"
     url: "https://www.gov.uk/bank-holidays"
@@ -228,7 +228,7 @@ assets:
         - { label: "Tesco, Waitrose and Iceland 2026 Christmas Eve hours", why: "No chain-wide 2026 time confirmed; 2025 hours shown" }
 ---
 
-**Christmas Eve 2026 is Thursday, Dec. 24, and GOV.UK does not list it as a bank holiday, so closing times are set chain by chain: Co-op's Dec. 15 release gives convenience stores until 9 p.m., while HuffPost UK and the Manchester Evening News report a 7 p.m. close for most Sainsbury's supermarkets and Asda stores and 6 p.m. for Lidl GB.** In 2025, the times Hello! and Leading Britain's Conversation (LBC) gave for nine supermarket chains ran from 4 p.m. at Waitrose to 9 p.m. at Co-op. The table below covers 14 national chains, with 2026 hours where the chain or a newsroom has posted them and 2025 hours, labeled as last year's, where not. Last trains from London and a free printable checklist follow. Pair it with the [December 2026 printable calendar](/december-calendars.html), and see [when Christmas Eve falls each year](/when-is/christmas-eve/).
+**Christmas Eve 2026 was Thursday, Dec. 24, and GOV.UK does not list it as a bank holiday, so closing times were set chain by chain: Co-op's Dec. 15 release gave convenience stores until 9 p.m., while HuffPost UK and the Manchester Evening News reported a 7 p.m. close for most Sainsbury's supermarkets and Asda stores and 6 p.m. for Lidl GB.** In 2025, the times Hello! and Leading Britain's Conversation (LBC) gave for nine supermarket chains ran from 4 p.m. at Waitrose to 9 p.m. at Co-op. The table below covered 14 national chains, with 2026 hours where the chain or a newsroom has posted them and 2025 hours, labeled as last year's, where not. Last trains from London and a free printable checklist follow. Pair it with the [December 2026 printable calendar](/december-calendars.html), and see [when Christmas Eve falls each year](/when-is/christmas-eve/).
 
 ## Christmas Eve 2026 closing times for 14 UK chains
 
@@ -251,7 +251,7 @@ assets:
 | [IKEA UK](https://www.ikea.com/gb/en/customer-service/stores/) | 18 of 26 store pages list Dec. 24 as closed; the other 8 list nothing (read Dec. 6, 2026) | No 2025 figure read | [IKEA hours](/news/ikea-uk-christmas-opening-hours-2026-boxing-day/) |
 | John Lewis | Oxford Street 10 a.m. to 6 p.m. ([Oxford Street district](https://www.oxfordstreet.co.uk/whats-happening/festive-opening-hours/)); Stratford City 10 a.m. to 5 p.m. ([Westfield](https://www.westfield.com/en/united-kingdom/stratfordcity/news/extended-trading-hours-at-john-lewis/140311)); no chain-wide time | Cheadle 9 a.m. to 5 p.m., per [Marketing Stockport](https://marketingstockport.co.uk/news/john-lewis-cheadle-confirms-extended-christmas-opening-times/) (Dec. 15, 2025) | [John Lewis hours](/news/john-lewis-christmas-opening-hours-2026/) |
 
-Aldi UK's page says "Hours on Christmas Eve and New Year's Eve may be reduced and can vary by store." Co-op says hours may vary locally, and M&S's four store pages differ from one another, so check your own store before a late trip.
+Aldi UK's page said "Hours on Christmas Eve and New Year's Eve may be reduced and can vary by store." Co-op said hours may vary locally, and M&S's four store pages differed from one another.
 
 ## What have chains confirmed for Christmas Eve 2026, and what is last year's?
 

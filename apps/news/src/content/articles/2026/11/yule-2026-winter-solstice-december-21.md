@@ -1,8 +1,9 @@
 ---
 title: "Yule 2026: Monday, Dec. 21, Solstice at 3:50 p.m. ET"
-description: "Yule 2026 is tied to the Dec. 21 winter solstice, 3:50 p.m. ET. Solstice time in every U.S. zone and the UK, dates to 2030 and a printable sheet."
+description: "Yule 2026 began with the Dec. 21 solstice, 3:50 p.m. ET, and runs to Jan. 1, per the Pagan Federation. Zone times, dates to 2030 and a printable sheet."
 type: explainer
 publishedAt: "2026-11-19T12:41:00-05:00"
+updatedAt: "2026-12-25T03:45:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["yule 2026", "when is yule 2026", "yule 2026 date", "winter solstice yule 2026"]
@@ -58,12 +59,12 @@ assets:
 hero:
   src: ../../../../assets/news/yule-2026-winter-solstice-december-21/yule-2026-winter-solstice-december-21.webp
   alt: "Log fire burning in a fireplace, a file photo for Yule 2026 and the winter solstice"
-  caption: "A log fire in a fireplace, the image behind the Yule log custom (file photo from Rostov-on-Don, Russia). Yule 2026 is tied to the Dec. 21 winter solstice."
+  caption: "A log fire in a fireplace, the image behind the Yule log custom (file photo from Rostov-on-Don, Russia). Yule 2026 was tied to the Dec. 21 winter solstice."
   credit: "Photo: Vyacheslav Argenberg / Wikimedia Commons, cropped, edited"
   license: { name: "CC BY 4.0", url: "https://creativecommons.org/licenses/by/4.0", source: "https://commons.wikimedia.org/wiki/File:Fire,_Fireplace,_Rostov-on-Don,_Russia.jpg", author: "Vyacheslav Argenberg", authorUrl: "https://commons.wikimedia.org/wiki/User:Argenberg" }
 summary:
-  - "The winter solstice, the date the Pagan Federation gives for the start of Yule, falls at 20:50 UT on Monday, Dec. 21, 2026, per the U.S. Naval Observatory (USNO): 3:50 p.m. ET."
-  - "The Pagan Federation, a UK Pagan organization, describes Yule as running from Dec. 21 to Jan. 1."
+  - "The Pagan Federation, a UK Pagan organization, describes Yule as running from Dec. 21 to Jan. 1, so the window runs through Fri., Jan. 1, 2027."
+  - "The winter solstice, the date the Pagan Federation gives for the start of Yule, fell at 20:50 UT on Monday, Dec. 21, 2026, per the U.S. Naval Observatory (USNO): 3:50 p.m. ET."
   - "In 2027 the solstice is Tuesday, Dec. 21 at 9:42 p.m. ET in the U.S. but Wednesday, Dec. 22 in the UK."
   - "Yule is not a federal, UK or Canadian public holiday; Christmas Day is."
 faq:
@@ -74,7 +75,7 @@ faq:
   - q: "Do all Pagans follow the Wheel of the Year?"
     a: "No. The Pagan Federation says Heathen festivals do not follow the Eight-Fold Wheel of the Year based on solstices and equinoxes."
   - q: "Where can I watch the solstice sunrise in 2026?"
-    a: "English Heritage opens Stonehenge free on Tuesday, Dec. 22, with sunrise at about 8:09am."
+    a: "English Heritage opened Stonehenge free on Tuesday, Dec. 22, with sunrise at about 8:09am."
 sources:
   - title: "Earth's Seasons, 2026 (Universal Time)"
     url: "https://aa.usno.navy.mil/api/seasons?year=2026&tz=0"
@@ -166,7 +167,7 @@ downloads:
 draft: false
 ---
 
-**Yule 2026 is tied to the winter solstice on Monday, Dec. 21, which the U.S. Naval Observatory (USNO) puts at 20:50 Universal Time (UT): 3:50 p.m. ET in the United States and 8:50 p.m. in the UK.** The Pagan Federation, a UK Pagan organization, says Pagans celebrate Yule from Dec. 21 to Jan. 1. Solstice times for every U.S. zone and the UK, the dates through 2030, day lengths in four cities and a printable activity sheet follow.
+**Yule 2026 was tied to the winter solstice on Monday, Dec. 21, which the U.S. Naval Observatory (USNO) put at 20:50 Universal Time (UT): 3:50 p.m. ET in the United States and 8:50 p.m. in the UK.** The Pagan Federation, a UK Pagan organization, says Pagans celebrate Yule from Dec. 21 to Jan. 1, so the window runs through Fri., Jan. 1, 2027. Solstice times for every U.S. zone and the UK, the dates through 2030, day lengths in four cities and a printable activity sheet follow.
 
 ## What time is the Yule 2026 solstice in each U.S. zone and the UK?
 
@@ -234,7 +235,7 @@ No. The Office of Personnel Management (OPM) lists "Friday, December 25 | Christ
 
 ## Can you watch the solstice at Stonehenge in 2026?
 
-English Heritage gives free access to Stonehenge on Tuesday 22nd December, and says "Sunrise will take place at 8:09am on Tuesday 22nd December (approximate timings)." As of Nov. 19, its page says "Parking is now sold out." Details are in our [Stonehenge winter solstice story](/news/stonehenge-winter-solstice-2026-december-22-free-access/).
+English Heritage gave free access to Stonehenge on Tuesday 22nd December, and said "Sunrise will take place at 8:09am on Tuesday 22nd December (approximate timings)." As of Nov. 19, its page said "Parking is now sold out." Details are in our [Stonehenge winter solstice story](/news/stonehenge-winter-solstice-2026-december-22-free-access/).
 
 ## Print the Yule 2026 activity sheet
 

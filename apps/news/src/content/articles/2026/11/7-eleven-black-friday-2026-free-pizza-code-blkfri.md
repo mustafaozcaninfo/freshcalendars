@@ -1,9 +1,9 @@
 ---
 title: "7-Eleven Black Friday 2026: Free Large Pizza on $30 Orders, Nov. 27"
-description: "7-Eleven's Black Friday code (BLKFRI) gets a free large pizza on $30+ delivery; Thanksgiving's (THANKFUL) is $20 off $30. Each deal to Jan. 5, printable."
+description: "7-Eleven's Black Friday code (BLKFRI) gets a free large pizza on $30+ delivery; Thanksgiving's (THANKFUL) is $20 off $30. Snack deals to Jan. 5."
 type: news
 publishedAt: "2026-11-25T06:00:00-05:00"
-updatedAt: "2026-11-25T16:48:00-05:00"
+updatedAt: "2026-12-25T02:59:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["7-eleven black friday 2026", "7-eleven thanksgiving deal 2026", "7-eleven cyber monday code", "7now promo code", "7-eleven free pizza code"]

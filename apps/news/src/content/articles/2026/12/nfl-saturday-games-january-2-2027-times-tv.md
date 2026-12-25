@@ -3,7 +3,7 @@ title: "NFL Saturday Games Jan. 2, 2027: Jaguars 4:30, Chargers 8 p.m. ET"
 description: "Commanders at Jaguars is on NBC and Chiefs at Chargers on Peacock on Saturday, Jan. 2, 2027. Kickoffs in four time zones and a free printable watch sheet."
 type: news
 publishedAt: "2026-12-22T16:41:00-05:00"
-updatedAt: "2026-12-22T16:41:00-05:00"
+updatedAt: "2026-12-25T03:06:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["nfl saturday games january 2 2027", "nfl games saturday jan 2", "commanders jaguars time", "chiefs chargers peacock"]
@@ -79,7 +79,7 @@ sources:
   - title: "NFL Week 17 Schedule 2026"
     url: "https://www.nfl.com/schedules/2026/by-week/reg-17"
     publisher: "National Football League"
-    date: "2026-12-22"
+    date: "2026-12-25"
   - title: "Week 17 NFL Schedule Confirmed - New Years Weekend Games on NBC & Peacock"
     url: "https://www.nbc.com/nbc-insider/nfl-nbc-peacock-new-years-weekend-week-17-schedule"
     publisher: "NBC Insider"

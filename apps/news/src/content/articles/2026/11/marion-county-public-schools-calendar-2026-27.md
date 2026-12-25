@@ -3,6 +3,7 @@ title: "Marion County School Calendar 2026-27: Winter Break Dec. 19-Jan. 5"
 description: "Marion County, Fla. (Ocala) schools: no school Nov. 23-27, Dec. 19-Jan. 5 and March 12-21. Last day is May 26, 2027. Every no-school day with weekdays."
 type: explainer
 publishedAt: "2026-11-12T08:50:00-05:00"
+updatedAt: "2026-12-25T02:59:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["marion county school calendar 2026-27", "mcps winter break 2026 ocala", "marion county schools spring break 2027", "marion county schools thanksgiving break 2026", "marion county last day of school 2027"]
@@ -21,7 +22,7 @@ hero:
 summary:
   - "Marion County Public Schools (MCPS) in Ocala, Fla. lists Thanksgiving break as Nov. 21-29, 2026, so students are out Nov. 23-27 and back Monday, Nov. 30 by our count."
   - "Winter break is Dec. 19, 2026 to Jan. 3, 2027, followed by a teacher work day on Jan. 4 and a Professional Learning Day on Jan. 5. Students return Wednesday, Jan. 6."
-  - "Spring break is March 13-21, 2027, and Friday, March 12 is a teacher work day, so students are out nine days in a row."
+  - "Spring break is March 13-21, 2027, and Friday, March 12 is a teacher work day, so students are out 10 days in a row, March 12-21."
   - "The weather make-up plan names the January Professional Learning Day first, so Jan. 5 is the first day to go if storms close schools."
 faq:
   - q: "When is Marion County schools' Thanksgiving break in 2026?"

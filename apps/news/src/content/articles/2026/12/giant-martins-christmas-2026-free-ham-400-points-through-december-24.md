@@ -1,9 +1,9 @@
 ---
 title: "Giant Free Ham 2026: 400 Choice Points Through Dec. 24"
-description: "Giant and Martin's card holders can redeem 400 Choice points for a free ham through Dec. 24. Christmas and New Year's hours in one table, plus a printable."
+description: "Giant and Martin's card holders could redeem 400 Choice points for a free ham through Dec. 24. Christmas and New Year's hours in one table, a printable."
 type: news
 publishedAt: "2026-12-18T20:50:00-05:00"
-updatedAt: "2026-12-23T09:45:00-05:00"
+updatedAt: "2026-12-25T03:59:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["giant free ham 2026", "giant christmas eve hours 2026", "martin's free ham", "giant choice points free ham"]
@@ -59,8 +59,8 @@ hero:
     author: "Dough4872"
     authorUrl: "https://commons.wikimedia.org/wiki/User:Dough4872"
 summary:
-  - "The Shelby Report and Mass Market Retailers (both Dec. 14, 2026) report that Giant and Martin's card holders can redeem 400 Choice points for a free ham; The Shelby Report gives the end date, Dec. 24."
-  - "Stores close at 6 p.m. on Christmas Eve, are closed on Christmas Day, close at 8 p.m. on New Year's Eve and keep regular hours on New Year's Day."
+  - "The Shelby Report and Mass Market Retailers (both Dec. 14, 2026) reported that Giant and Martin's card holders could redeem 400 Choice points for a free ham; The Shelby Report gives the end date, Dec. 24."
+  - "Stores closed at 6 p.m. on Christmas Eve, are closed on Christmas Day, Fri., Dec. 25, close at 8 p.m. on New Year's Eve and keep regular hours on New Year's Day."
   - "Pharmacies are open 9 a.m. to 4 p.m. on Christmas Eve and New Year's Eve and closed on Christmas Day and New Year's Day."
   - "The ham size, brand and any limit per card are not given. This is The Giant Company of Carlisle, Pa., not Giant Food of Landover, Md."
 faq:
@@ -103,7 +103,7 @@ downloads:
 draft: false
 ---
 
-**The Giant Company's Giant and Martin's card holders can redeem 400 Choice points for a free ham through Dec. 24, 2026, The Shelby Report and Mass Market Retailers reported on Dec. 14.** The company's own site blocks automated readers, so the offer rests on those two trade newsrooms, which agree on the 400 points. Only The Shelby Report gives the Dec. 24 end date.
+**The Giant Company's Giant and Martin's card holders could redeem 400 Choice points for a free ham through Dec. 24, 2026, The Shelby Report and Mass Market Retailers reported on Dec. 14.** The company's own site blocks automated readers, so the offer rests on those two trade newsrooms, which agree on the 400 points. Only The Shelby Report gives the Dec. 24 end date.
 
 This is The Giant Company, based in Carlisle, Pa., which runs Giant and Martin's stores. It is not Giant Food of Landover, Md., a separate chain. Giant Food (Landover) has not posted the same terms in any source we could read. Christmas Day is Friday, Dec. 25 ([when is Christmas](/when-is/christmas/)).
 
@@ -126,7 +126,7 @@ Both reports give the same hours. Mass Market Retailers adds the weekdays.
 | New Year's Eve, Thu., Dec. 31 | Open until 8 p.m. | 9 a.m. to 4 p.m. |
 | New Year's Day, Fri., Jan. 1 | Regular hours | Closed |
 
-The hours are chain-wide as reported. They do not say whether any single store differs, so check yours. The free ham offer and the Christmas Eve closing time fall on the same day: redeem the points by Thursday, Dec. 24, and before the 6 p.m. store close.
+The hours are chain-wide as reported. They do not say whether any single store differs, so check yours. The free ham offer and the Christmas Eve closing time fell on the same day: the points could be redeemed through Thursday, Dec. 24, and before the 6 p.m. store close.
 
 ## Can you still order from Giant Entertaining for Christmas Eve?
 

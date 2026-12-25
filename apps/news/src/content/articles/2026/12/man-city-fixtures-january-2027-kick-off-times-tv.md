@@ -3,6 +3,7 @@ title: "Man City Fixtures January 2027: 9 Games, Arsenal at Home Jan. 31"
 description: "Man City play nine games in January 2027, ending with Arsenal at home on Jan. 31. Every kick-off in UK time and ET, UK TV and a free printable PDF."
 type: news
 publishedAt: "2026-12-19T07:05:00-05:00"
+updatedAt: "2026-12-25T04:50:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["man city fixtures january 2027", "manchester city fixtures january 2027", "man city games january", "man city tv schedule january 2027"]
@@ -143,7 +144,7 @@ The FA's third-round draw on Dec. 7, 2026 made it tie 23, Exeter City v Manchest
 
 ## When is Everton v Man City in the Carabao Cup?
 
-Man City visit Everton at Hill Dickinson Stadium for the first leg of the semi-final. Sky Sports wrote on Dec. 18 that "the first legs will be played in the midweek of January 12-13 with the second legs on February 2-3", and that all semi-finals are live on Sky Sports. Listings still show the kick-off as to be confirmed, and Liverpool FC's page gives "week commencing January 11" for the first legs, so the exact day is not yet announced. The [Carabao Cup semi-finals guide](/news/carabao-cup-semi-finals-2027-everton-man-city-liverpool-palace/) has both ties.
+Man City visit Everton at Hill Dickinson Stadium for the first leg of the semi-final. Sky Sports wrote on Dec. 18 that "the first legs will be played in the midweek of January 12-13 with the second legs on February 3-4", and that all semi-finals are live on Sky Sports. Listings still show the kick-off as to be confirmed, and Liverpool FC's page gives "week commencing January 11" for the first legs, so the exact day is not yet announced. The [Carabao Cup semi-finals guide](/news/carabao-cup-semi-finals-2027-everton-man-city-liverpool-palace/) has both ties.
 
 ## Where can Man City's Champions League games be watched?
 

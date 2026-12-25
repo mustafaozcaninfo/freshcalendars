@@ -1,9 +1,9 @@
 ---
 title: "Finals Week Fall 2026: Exam Dates at 12 Universities, Dec. 3-22"
-description: "Fall 2026 finals run Dec. 3 to Dec. 22 at 12 universities. A side-by-side table counts days off before spring classes; a printable planner follows."
+description: "Fall 2026 finals ran Dec. 3 to 22 at 12 universities. A table counts days off before spring classes start Jan. 4 to 19, plus a printable planner."
 type: news
 publishedAt: "2026-11-09T14:41:00-05:00"
-updatedAt: "2026-11-09T14:41:00-05:00"
+updatedAt: "2026-12-25T03:45:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["finals week fall 2026", "when does winter break start college 2026", "college winter break 2026 dates", "when are finals 2026"]
@@ -19,15 +19,15 @@ hero:
     author: "University of Illinois Library"
     authorUrl: "https://www.flickr.com/people/45214447@N07"
 summary:
-  - "Fall 2026 final exams start earliest at the University of Georgia (UGA) on Dec. 3 and end latest at Rutgers-New Brunswick on Dec. 22, per each registrar."
-  - "Penn State, the University of Michigan, Michigan State and Indiana University Bloomington all hold finals Monday, Dec. 14 through Friday, Dec. 18."
-  - "Counted from the day after the last exam to the day before spring classes, the break runs 23 days at Penn State and the University of California, Los Angeles (UCLA) and 32 days at UGA and Wisconsin-Madison."
+  - "Counted from the day after the last exam to the day before spring classes, the break counts 23 days at Penn State and the University of California, Los Angeles (UCLA) and 32 days at UGA and Wisconsin-Madison; spring classes start from Jan. 4 to Jan. 19, 2027."
+  - "Fall 2026 final exams started earliest at the University of Georgia (UGA) on Dec. 3 and ended latest at Rutgers-New Brunswick on Dec. 22, per each registrar."
+  - "Penn State, the University of Michigan, Michigan State and Indiana University Bloomington all held finals Monday, Dec. 14 through Friday, Dec. 18."
   - "A printable planner puts five schools' dates from the last class day to spring on one landscape sheet."
 faq:
   - q: "Which of these schools gets the shortest break?"
-    a: "Penn State and UCLA, at 23 days each. Penn State's last exam is Friday, Dec. 18 and classes resume Monday, Jan. 11. UCLA's last exam is Friday, Dec. 11 and winter quarter instruction begins Monday, Jan. 4."
+    a: "Penn State and UCLA, at 23 days each. Penn State's last exam was Friday, Dec. 18 and classes resume Monday, Jan. 11. UCLA's last exam was Friday, Dec. 11 and winter quarter instruction begins Monday, Jan. 4."
   - q: "Do any of these schools have reading or study days before exams?"
-    a: "Yes. Penn State and Michigan list study days on Saturday and Sunday, Dec. 12-13. UT Austin lists Dec. 8-9, UGA lists Dec. 2, and Rutgers lists Dec. 11 and Dec. 14 as reading days."
+    a: "Yes. Penn State and Michigan listed study days on Saturday and Sunday, Dec. 12-13. UT Austin listed Dec. 8-9, UGA listed Dec. 2, and Rutgers listed Dec. 11 and Dec. 14 as reading days."
   - q: "Does Ohio State list a grade deadline?"
     a: "The Ohio State calendar row read lists no grades date, so none is printed here. Check the registrar page or your syllabus."
   - q: "Is a finals schedule the same for every course?"
@@ -99,7 +99,7 @@ assets:
   overlay: true
   kicker: "College finals · Fall 2026"
   date: "2026-12-14"
-  card: { top: "Finals at Penn State, Michigan, MSU, IU", big: "Dec. 14-18", bottom: "Rutgers runs to Dec. 22" }
+  card: { top: "Finals at Penn State, Michigan, MSU, IU", big: "Dec. 14-18", bottom: "Rutgers ran to Dec. 22" }
   printable:
     kit: deadline-matrix
     slug: college-finals-to-spring-planner-2026
@@ -139,7 +139,7 @@ downloads:
     pages: 1
 ---
 
-Fall 2026 final exams run from Dec. 3 at the University of Georgia (UGA) to Dec. 22 at Rutgers-New Brunswick, according to each university's registrar. The next section sorts 12 schools by last exam day and counts the days off before spring classes begin. A [printable planner](#planner) covers five of them.
+Fall 2026 final exams ran from Dec. 3 at the University of Georgia (UGA) to Dec. 22 at Rutgers-New Brunswick, according to each university's registrar. Spring classes begin from Monday, Jan. 4 at the University of California, Los Angeles (UCLA) to Tuesday, Jan. 19 at Michigan State, UW-Madison and Rutgers. The next section sorts 12 schools by last exam day and counts the days off before spring classes begin. A [printable planner](#planner) covers five of them.
 
 ## College finals dates fall 2026 by school
 
@@ -164,21 +164,21 @@ Sources: the 12 registrar pages in the source list, read Nov. 9, 2026. Spring da
 
 ## Which schools finish first?
 
-UGA is out first. Classes end Tuesday, Dec. 1, a reading day follows on Dec. 2 and exams run Thursday, Dec. 3 through Wednesday, Dec. 9. The UGA registrar also lists grades due at noon on Monday, Dec. 14.
+UGA was out first. Classes ended Tuesday, Dec. 1, a reading day followed on Dec. 2 and exams ran Thursday, Dec. 3 through Wednesday, Dec. 9. The UGA registrar also lists grades due at noon on Monday, Dec. 14.
 
-UCLA and UF both finish on Dec. 11. UCLA lists common final exams on Saturday and Sunday, Dec. 5-6, ahead of its Monday-to-Friday finals. UF's exam period runs Saturday, Dec. 5 through Friday, Dec. 11. Arizona State University (ASU) lists exams for Dec. 7-12, and UT Austin runs Dec. 10-12 and 14 after study days on Dec. 8-9.
+UCLA and UF both finished on Dec. 11. UCLA listed common final exams on Saturday and Sunday, Dec. 5-6, ahead of its Monday-to-Friday finals. UF's exam period ran Saturday, Dec. 5 through Friday, Dec. 11. Arizona State University (ASU) listed exams for Dec. 7-12, and UT Austin ran Dec. 10-12 and 14 after study days on Dec. 8-9.
 
 ## Finals week at Penn State, Michigan, Michigan State and IU
 
-Four campuses share the same window: Monday, Dec. 14 through Friday, Dec. 18. Penn State and Michigan both end classes Friday, Dec. 11 and list Saturday-Sunday study days on Dec. 12-13. Michigan's registrar also lists commencement on Sunday, Dec. 20.
+Four campuses shared the same window: Monday, Dec. 14 through Friday, Dec. 18. Penn State and Michigan both ended classes Friday, Dec. 11 and listed Saturday-Sunday study days on Dec. 12-13. Michigan's registrar also lists commencement on Sunday, Dec. 20.
 
-Michigan State's last class day is a Sunday, Dec. 13, so students there get no weekend between the end of classes and the first exam. IU Bloomington's last day of classes is Saturday, Dec. 12.
+Michigan State's last class day was a Sunday, Dec. 13, so students there got no weekend between the end of classes and the first exam. IU Bloomington's last day of classes was Saturday, Dec. 12.
 
 ## Why Rutgers runs latest
 
-Rutgers-New Brunswick ends regular classes Thursday, Dec. 10, lists reading days on Friday, Dec. 11 and Monday, Dec. 14, then holds exams from Tuesday, Dec. 15 to Tuesday, Dec. 22. That is four days after the Dec. 18 finish at Penn State, Michigan, Michigan State and IU. Spring starts Tuesday, Jan. 19, 2027, so the break still counts 27 days.
+Rutgers-New Brunswick ended regular classes Thursday, Dec. 10, listed reading days on Friday, Dec. 11 and Monday, Dec. 14, then held exams from Tuesday, Dec. 15 to Tuesday, Dec. 22. That was four days after the Dec. 18 finish at Penn State, Michigan, Michigan State and IU. Spring starts Tuesday, Jan. 19, 2027, so the break still counts 27 days.
 
-Wisconsin-Madison and Ohio State both hold exams Dec. 11-17, the registrars say. Ohio State's spring term starts Jan. 11, while UW-Madison's instruction begins Jan. 19, which is why the two schools' breaks differ by eight days.
+Wisconsin-Madison and Ohio State both held exams Dec. 11-17, the registrars say. Ohio State's spring term starts Jan. 11, while UW-Madison's instruction begins Jan. 19, which is why the two schools' breaks differ by eight days.
 
 ## How long is winter break after finals?
 

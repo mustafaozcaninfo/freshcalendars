@@ -1,9 +1,9 @@
 ---
 title: "Christmas Day Store Hours 2026: Home Depot, Lowe's Closed Dec. 25"
-description: "Christmas Eve is Thursday, Dec. 24, 2026, and Christmas Day is Friday, Dec. 25. Home Depot closes at 5 p.m. Banks, mail and markets, plus a printable."
+description: "Christmas Eve was Thursday, Dec. 24, 2026, and Christmas Day is Friday, Dec. 25. Home Depot closed at 5 p.m. Plus New Year hours, banks, mail and a printable."
 type: update
 publishedAt: "2026-10-21T00:32:00-04:00"
-updatedAt: "2026-12-10T16:48:00-05:00"
+updatedAt: "2026-12-25T03:26:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["Christmas Eve store hours 2026", "what's open on Christmas Day 2026", "Walmart Christmas Eve hours", "stores open Christmas Day", "is the post office open Christmas Eve"]
@@ -12,25 +12,25 @@ hero:
   src: ../../../../assets/news/christmas-eve-christmas-day-2026-store-hours/christmas-eve-christmas-day-2026-store-hours.jpg
   alt: "Christmas Eve 2026 store hours: a gift box and a calendar page for Thursday, Dec. 24, beside a clock at 5 o'clock"
   title: "Christmas Eve and Christmas Day 2026 store hours"
-  caption: "Christmas Eve falls on Thursday, Dec. 24, 2026, and Christmas Day on Friday, Dec. 25. Most stores close early Thursday and stay closed Friday."
+  caption: "Christmas Eve fell on Thursday, Dec. 24, 2026, and Christmas Day is Friday, Dec. 25. Most stores closed early Thursday and stay closed Friday."
 summary:
-  - "Christmas Eve is Thursday, Dec. 24, 2026, and Christmas Day is Friday, Dec. 25, so stores close early on a weekday and reopen on Saturday, Dec. 26."
-  - "Home Depot has posted its 2026 hours: closing at 5 p.m. on Christmas Eve and closed on Christmas Day. Walmart says stores close at 6 p.m. on Christmas Eve and are closed on Christmas Day. Target says all stores close by 8 p.m. local time on Christmas Eve and are closed on Christmas Day. Lowe's says its stores will close on Christmas Day. Tractor Supply closes at 6 p.m. and Hobby Lobby at 5:30 p.m. on Christmas Eve."
+  - "Christmas Eve was Thursday, Dec. 24, 2026, and Christmas Day is Friday, Dec. 25, so stores closed early on a weekday and reopen on Saturday, Dec. 26."
+  - "Home Depot posted its 2026 hours: closing at 5 p.m. on Christmas Eve and closed on Christmas Day. Walmart said stores close at 6 p.m. on Christmas Eve and are closed on Christmas Day. Target said all stores close by 8 p.m. local time on Christmas Eve and are closed on Christmas Day. Lowe's said its stores will close on Christmas Day. Tractor Supply closed at 6 p.m. on Christmas Eve and is closed on Christmas Day; Hobby Lobby closed at 5:30 p.m. on Christmas Eve."
   - "Last year Costco closed at 5 p.m. on Christmas Eve and Trader Joe's at 5 p.m.; nearly every big chain closed on Christmas Day."
-  - "The stock market closes at 1 p.m. Eastern Time (ET) on Dec. 24; banks, post offices and markets are closed on Dec. 25."
+  - "The stock market closed at 1 p.m. Eastern Time (ET) on Dec. 24; banks, post offices and markets are closed on Dec. 25."
 faq:
-  - q: "What time does Walmart close on Christmas Eve 2026?"
-    a: "Walmart stores close at 6 p.m. on Thursday, Dec. 24, 2026, and are closed on Friday, Dec. 25, according to Walmart's holiday 2026 store hours page. The page gives no opening time for Christmas Eve."
+  - q: "What time did Walmart close on Christmas Eve 2026?"
+    a: "Walmart stores closed at 6 p.m. on Thursday, Dec. 24, 2026, and are closed on Friday, Dec. 25, according to Walmart's holiday 2026 store hours page. The page gives no opening time for Christmas Eve."
   - q: "What stores are open on Christmas Day 2026?"
     a: "Most big retailers and grocery chains close on Christmas Day. Many CVS and Walgreens stores, 7-Eleven and some McDonald's and Starbucks locations open, often with shorter hours and pharmacies closed or limited. Check your local store."
   - q: "Is the post office open on Christmas Eve?"
-    a: "Yes. Thursday, Dec. 24, is a normal U.S. Postal Service day with mail delivery. Post offices are closed and there is no regular delivery on Christmas Day, a federal holiday."
-  - q: "Is the stock market open on Christmas Eve 2026?"
-    a: "Yes, until 1 p.m. ET. The New York Stock Exchange closes early on Thursday, Dec. 24, 2026, and is closed on Friday, Dec. 25."
-  - q: "Are banks open on Christmas Eve?"
-    a: "Yes. Dec. 24 is not a Federal Reserve holiday, so banks are open, though some branches close early. Banks are closed on Christmas Day."
-  - q: "Is Christmas Eve a federal holiday in 2026?"
-    a: "No. Christmas Day is a federal holiday by law. In 2024 and 2025, presidents gave federal workers Christmas Eve off by executive order, but each order covered only that year, and none has been issued for 2026."
+    a: "Yes. Thursday, Dec. 24, was a normal U.S. Postal Service day with mail delivery. Post offices are closed and there is no regular delivery on Christmas Day, a federal holiday."
+  - q: "Was the stock market open on Christmas Eve 2026?"
+    a: "Yes, until 1 p.m. ET. The New York Stock Exchange closed early on Thursday, Dec. 24, 2026, and is closed on Friday, Dec. 25."
+  - q: "Were banks open on Christmas Eve?"
+    a: "Yes. Dec. 24 is not a Federal Reserve holiday, so banks were open, though some branches closed early. Banks are closed on Christmas Day."
+  - q: "Was Christmas Eve a federal holiday in 2026?"
+    a: "No. Christmas Day is a federal holiday by law. In 2024 and 2025, presidents gave federal workers Christmas Eve off by executive order, but each order covered only that year, and the sources here show none issued for 2026."
 sources:
   - title: "What are Walmart's holiday 2026 store hours?"
     url: "https://corporate.walmart.com/askwalmart/what-are-walmarts-holiday-2026-store-hours"
@@ -112,31 +112,31 @@ downloads:
 draft: false
 ---
 
-Walmart's stores close at 6 p.m. on Christmas Eve and are closed on Christmas Day. Home Depot, Target and Lowe's have published their 2026 Christmas plans.
+Walmart's stores closed at 6 p.m. on Christmas Eve and are closed on Christmas Day. Home Depot, Target and Lowe's have published their 2026 Christmas plans.
 
-**Christmas Eve falls on Thursday, Dec. 24, 2026, and Christmas Day on Friday, Dec. 25, so most stores will close early on a weekday and stay shut on Friday.** Home Depot has already posted its 2026 hours: open until 5 p.m. on Christmas Eve and closed on Christmas Day. Target's fact sheet, updated Dec. 10, 2026, says all stores close by 8 p.m. local time on Dec. 24 and are closed on Dec. 25. Lowe's says its stores will be closed on Christmas Day. For other chains, last year's hours are the best guide until each one confirms. Below: Christmas Eve closing times, what is open on Christmas Day, banks, mail and the stock market, and a free checklist in three styles.
+**Christmas Eve fell on Thursday, Dec. 24, 2026, and Christmas Day is Friday, Dec. 25, so most stores closed early on a weekday and stay shut on Friday.** Home Depot posted its 2026 hours: open until 5 p.m. on Christmas Eve and closed on Christmas Day. Target's fact sheet, updated Dec. 10, 2026, says all stores close by 8 p.m. local time on Dec. 24 and are closed on Dec. 25. Lowe's said its stores will be closed on Christmas Day. For other chains, last year's hours are the guide where a chain has not confirmed. Below: Christmas Eve closing times, what is open on Christmas Day, New Year's Eve and New Year's Day hours, banks, mail and the stock market, and a free checklist in three styles.
 
 ## Christmas Eve 2026 closing times
 
 | Store | Christmas Eve, Dec. 24 | Christmas Day, Dec. 25 | Status |
 |---|---|---|---|
-| Home Depot | Closes 5 p.m. | Closed | 2026 confirmed |
+| Home Depot | Closed at 5 p.m. | Closed | 2026 confirmed |
 | Lowe's | Not yet announced | Closed | Christmas Day closure confirmed for 2026 |
-| Walmart | Closes 6 p.m. | Closed | 2026 confirmed |
+| Walmart | Closed at 6 p.m. | Closed | 2026 confirmed |
 | Sam's Club | 8 a.m. (Plus) or 9 a.m. to 6 p.m. in 2025 | Closed in 2025 | 2026 not announced |
 | Costco | 10 a.m. to 5 p.m. in 2025 | Closed in 2025 | 2026 not announced |
 | H-E-B | 6 a.m. to 8 p.m. in 2025; pharmacy to 5 p.m. | Closed in 2025 | 2026 not announced |
 | Trader Joe's | 8 a.m. to 5 p.m. in 2025 | Closed in 2025 | 2026 not announced |
-| Target | Closes by 8 p.m. local time | Closed | 2026 confirmed |
-| Tractor Supply | 7 a.m. to 6 p.m. | Not in its release | 2026 Christmas Eve confirmed |
+| Target | Closed by 8 p.m. local time | Closed | 2026 confirmed |
+| Tractor Supply | 7 a.m. to 6 p.m. | Closed | 2026 confirmed |
 | Hobby Lobby | 9 a.m. to 5:30 p.m. | Closed | 2026 confirmed |
 | Whole Foods | Hours varied by store in 2025 | Closed in 2025 | 2026 not announced |
 
-The 2025 hours come from Spectrum News's holiday list of Dec. 23, 2025; Home Depot's, Walmart's, Target's, Tractor Supply's and Hobby Lobby's 2026 hours come from the chains' own pages: Tractor Supply's release of Nov. 19, 2026 and Hobby Lobby's holiday hours page of Nov. 2, 2026. Target also extends hours from Nov. 29 through Dec. 23, varying by location. Christmas Eve hours often differ by location and inside malls.
+The 2025 hours come from Spectrum News's holiday list of Dec. 23, 2025; Home Depot's, Walmart's, Target's, Tractor Supply's and Hobby Lobby's 2026 hours come from the chains' own pages: Tractor Supply's release of Nov. 19, 2026 and Hobby Lobby's holiday hours page of Nov. 2, 2026. Target also extends hours from Nov. 29 through Dec. 23, varying by location. Christmas Eve hours can differ by location and inside malls.
 
 ## What is closed on Christmas Day
 
-Last year Aldi, Costco, Harris Teeter, Home Depot, IKEA, Jewel-Osco, Kroger, Lowe's, Macy's, Meijer, Publix, Sam's Club, Sprouts, Target, Trader Joe's, Walmart and Whole Foods all closed on Christmas Day, Scripps News reported. Walmart and Target have confirmed they will close again on Christmas Day 2026; expect the rest of the list to repeat: the stores reopen on Saturday, Dec. 26, which also starts the busy week of returns and gift-card shopping.
+Last year Aldi, Costco, Harris Teeter, Home Depot, IKEA, Jewel-Osco, Kroger, Lowe's, Macy's, Meijer, Publix, Sam's Club, Sprouts, Target, Trader Joe's, Walmart and Whole Foods all closed on Christmas Day, Scripps News reported. Walmart and Target confirmed they will close again on Christmas Day 2026; the 2026 pages of Home Depot, Lowe's, Tractor Supply and Hobby Lobby also list Dec. 25 as closed. Stores reopen on Saturday, Dec. 26, which also starts the busy week of returns and gift-card shopping.
 
 ## What is usually open on Christmas Day
 
@@ -146,13 +146,25 @@ CVS and Walgreens keep a share of their stores open on Christmas Day, though pha
 
 | Service | Thursday, Dec. 24 | Friday, Dec. 25 |
 |---|---|---|
-| Stock market (NYSE, Nasdaq) | Open, closes early at 1 p.m. ET (1:15 p.m. for eligible options) | Closed |
-| Banks | Open; branches may close early | Closed (federal holiday) |
+| Stock market (NYSE, Nasdaq) | Open, closed early at 1 p.m. ET (1:15 p.m. for eligible options) | Closed |
+| Banks | Open; some branches closed early | Closed (federal holiday) |
 | U.S. Postal Service | Open, normal delivery | Closed, no regular delivery |
 | UPS and FedEx | Operating | No regular pickup or delivery |
-| Federal offices | Open unless a new executive order closes them | Closed |
+| Federal offices | Open | Closed |
 
-Christmas Day is a federal holiday by law. Christmas Eve is not; in 2024 and 2025, presidents gave federal workers the day off by executive order, but each order covered only that year. The New York Stock Exchange's 2026 calendar sets the 1 p.m. close on Dec. 24, or 1:15 p.m. for eligible options.
+Christmas Day is a federal holiday by law. Christmas Eve is not; in 2024 and 2025, presidents gave federal workers the day off by executive order, but each order covered only that year. The New York Stock Exchange's 2026 calendar set the 1 p.m. close on Dec. 24, or 1:15 p.m. for eligible options.
+
+## New Year's Eve and New Year's Day 2026-27 hours
+
+| Store | New Year's Eve, Thu., Dec. 31 | New Year's Day, Fri., Jan. 1, 2027 |
+|---|---|---|
+| Home Depot | Closes 6 p.m. | 9 a.m. to 8 p.m. |
+| Walmart | Regular hours | Regular hours |
+| Target | All stores open | Hours vary by location |
+| Hobby Lobby | 9 a.m. to 5:30 p.m. | 9 a.m. to 5:30 p.m. |
+| Tractor Supply | 8 a.m. to 6 p.m. | 9 a.m. to 6 p.m. |
+
+Home Depot says hours can vary by location, and Walmart says hours may vary by location. Target's fact sheet gives no hours for Dec. 26 to 30. Hobby Lobby's page lists weekday holidays rather than calendar dates, so Dec. 31 and Jan. 1 are our mapping of its New Year's Eve and New Year's Day lines.
 
 ## Plan the last week
 

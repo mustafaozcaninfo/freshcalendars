@@ -1,9 +1,9 @@
 ---
-title: "Christmas Tree Recycling 2027: 2026-27 Dates Out in 4 of 10 Cities"
-description: "San Diego, Philadelphia, Austin and San Francisco posted 2026-27 Christmas tree dates, from Dec. 26 to Jan. 16, 2027. Rules for 10 cities in a table."
+title: "Christmas Tree Recycling 2027: 2026-27 Dates Out in 5 of 10 Cities"
+description: "San Diego, Philadelphia, Austin, San Francisco and Washington, D.C. posted 2026-27 Christmas tree dates, Dec. 26 to March 6, 2027. Rules for 10 cities."
 type: explainer
 publishedAt: "2026-11-04T06:00:00-05:00"
-updatedAt: "2026-12-03T13:30:00-05:00"
+updatedAt: "2026-12-25T03:34:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["christmas tree recycling 2027", "christmas tree pickup 2027", "when is christmas tree pickup", "how to recycle christmas tree"]
@@ -18,13 +18,13 @@ hero:
     source: "https://commons.wikimedia.org/wiki/File:Discarded_Christmas_trees_Stuyvesant_Town,_New_York.jpg"
     author: "Marianne O'Leary"
 summary:
-  - "San Diego, Philadelphia, Austin and San Francisco had posted 2026-27 Christmas tree dates when we checked on Dec. 3, 2026; the other six cities in our table had not."
-  - "San Diego drop-off runs Dec. 26, 2026 to Jan. 16, 2027, Philadelphia's Jan. 4 to Jan. 16, 2027, and San Francisco curbside trees go out between Jan. 4 and Jan. 15, 2027."
+  - "San Diego, Philadelphia, Austin and San Francisco had posted 2026-27 Christmas tree dates on Dec. 3, 2026, and Washington, D.C. had by Dec. 25, 2026; the other five cities in our table had not."
+  - "San Diego drop-off runs Dec. 26, 2026 to Jan. 16, 2027, Philadelphia's Jan. 4 to Jan. 16, 2027, San Francisco curbside trees go out between Jan. 4 and Jan. 15, 2027, and Washington, D.C. collects from Jan. 2 through March 6, 2027."
   - "Austin curbside recycling starts Dec. 26, and its Zilker Park drop-off is Sunday, Jan. 3, 10 a.m. to 4 p.m."
   - "Rules on lights, stands, tinsel, bags, flocking and cut length differ by city, so check your city's page before you set a tree out."
 faq:
   - q: "When is Christmas tree pickup in 2027?"
-    a: "On Dec. 3, 2026, San Diego (Dec. 26, 2026 to Jan. 16, 2027), Philadelphia (Jan. 4 to Jan. 16, 2027), Austin (curbside from Dec. 26, Zilker Park drop-off Jan. 3) and San Francisco (Jan. 4 to Jan. 15, 2027) had posted dates. For the other six cities the table shows last season's window, labeled 2025-26; it does not predict this year's."
+    a: "On Dec. 3, 2026, San Diego (Dec. 26, 2026 to Jan. 16, 2027), Philadelphia (Jan. 4 to Jan. 16, 2027), Austin (curbside from Dec. 26, Zilker Park drop-off Jan. 3) and San Francisco (Jan. 4 to Jan. 15, 2027) had posted dates on Dec. 3, 2026, and Washington, D.C.'s page lists Jan. 2 through March 6, 2027. For the other five cities the table shows last season's window, labeled 2025-26; it does not predict this year's."
   - q: "Can I put my Christmas tree out with the regular trash?"
     a: "Not everywhere. Philadelphia says trees placed curbside are taken as trash instead of being composted. New York City, Charlotte, Austin and San Francisco take trees on a composting or yard waste day, and each asks for a bare tree."
   - q: "How do I recycle a Christmas tree?"
@@ -34,7 +34,7 @@ faq:
 downloads:
   - group: "Christmas Tree Recycling 2026-27 printables"
     title: "Christmas Tree Recycling 2026-27: Dates by City"
-    description: "One-page list of 2026-27 Christmas tree recycling dates in San Diego, Philadelphia, Austin and San Francisco, plus last season's (2025-26) windows for Phoenix, Seattle and Washington, D.C."
+    description: "One-page list of 2026-27 Christmas tree recycling dates in San Diego, Philadelphia, Austin, San Francisco and Washington, D.C., plus last season's (2025-26) windows for Phoenix and Seattle."
     preview: ../../../../assets/news/christmas-tree-recycling-2026-27/christmas-tree-recycling-2026-27-last-season-dates.png
     alt: "Printable table of 2026-27 and 2025-26 Christmas tree recycling start and end dates by city, with Done boxes."
     pdf: "/news/downloads/christmas-tree-recycling-2026-27/christmas-tree-recycling-2026-27-last-season-dates.pdf"
@@ -84,7 +84,7 @@ sources:
   - title: "Holiday Trees and Greenery Collection"
     url: "https://dpw.dc.gov/page/holiday-trees-greenery-collection"
     publisher: "District of Columbia Department of Public Works"
-    date: "2026-11-04"
+    date: "2026-12-25"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -96,15 +96,15 @@ assets:
   overlay: true
   kicker: "Christmas Tree Recycling · 2026-27"
   date: "2026-12-26"
-  card: { top: "San Diego drop-off begins", big: "Dec. 26", bottom: "2026-27 dates out in 4 cities" }
+  card: { top: "San Diego drop-off begins", big: "Dec. 26", bottom: "2026-27 dates out in 5 cities" }
   printable:
     kit: deadline-matrix
     slug: christmas-tree-recycling-2026-27-last-season-dates
     group: christmas-tree-recycling-2026-27
     title: "Christmas Tree Recycling 2026-27: Dates by City"
-    subtitle: "2026-27 dates for 4 cities; last season's (2025-26) for 3 more"
-    note: "Source: city pages for San Diego, Philadelphia, Austin, San Francisco, Phoenix, Seattle and Washington, D.C., read Dec. 3, 2026. Cells marked 2025-26 are last season's dates, not 2026-27."
-    description: "One-page list of 2026-27 Christmas tree recycling dates in San Diego, Philadelphia, Austin and San Francisco, plus last season's (2025-26) windows for Phoenix, Seattle and Washington, D.C."
+    subtitle: "2026-27 dates for 5 cities; last season's (2025-26) for 2 more"
+    note: "Source: city pages for San Diego, Philadelphia, Austin, San Francisco, Phoenix and Seattle, read Dec. 3, 2026, and Washington, D.C., read Dec. 25, 2026. Cells marked 2025-26 are last season's dates, not 2026-27."
+    description: "One-page list of 2026-27 Christmas tree recycling dates in San Diego, Philadelphia, Austin, San Francisco and Washington, D.C., plus last season's (2025-26) windows for Phoenix and Seattle."
     alt: "Printable table of 2026-27 and 2025-26 Christmas tree recycling start and end dates by city, with Done boxes."
     data:
       columns: ["Starts", "Ends"]
@@ -114,11 +114,6 @@ assets:
             "Starts": { text: "2025-26 drop-off: Phoenix", src: 4 }
           src: 4
           quote: "from December 26, 2025 through January 9, 2026"
-        - date: "2026-01-02"
-          cells:
-            "Starts": { text: "2025-26 curbside: Washington, D.C.", src: 11 }
-          src: 11
-          quote: "from January 2 through February 28, 2026."
         - date: "2026-01-09"
           cells:
             "Ends": { text: "2025-26 drop-off: Phoenix", src: 4 }
@@ -129,16 +124,16 @@ assets:
             "Ends": { text: "2025-26 free composting: Seattle", src: 10 }
           src: 10
           quote: "compost their trees and other holiday greens for free through January 31."
-        - date: "2026-02-28"
-          cells:
-            "Ends": { text: "2025-26 curbside: Washington, D.C.", src: 11 }
-          src: 11
-          quote: "from January 2 through February 28, 2026."
         - date: "2026-12-26"
           cells:
             "Starts": { text: "2026-27 drop-off: San Diego. Curbside: Austin", src: 6 }
           src: 6
           quote: "begins the day after Christmas, Dec. 26, 2026 and runs through Jan. 16, 2027"
+        - date: "2027-01-02"
+          cells:
+            "Starts": { text: "2026-27 curbside: Washington, D.C.", src: 11 }
+          src: 11
+          quote: "will begin holiday tree collection from January 2 through March 6, 2027."
         - date: "2027-01-03"
           cells:
             "Starts": { text: "2026-27 drop-off at Zilker Park, 10 a.m. to 4 p.m.: Austin", src: 7 }
@@ -159,18 +154,23 @@ assets:
             "Ends": { text: "2026-27 drop-off: San Diego, Philadelphia", src: 6 }
           src: 6
           quote: "runs through Jan. 16, 2027"
+        - date: "2027-03-06"
+          cells:
+            "Ends": { text: "2026-27 curbside: Washington, D.C.", src: 11 }
+          src: 11
+          quote: "will begin holiday tree collection from January 2 through March 6, 2027."
       unconfirmed:
-        - { label: "2026-27 dates: Houston, Phoenix, Seattle, Washington, D.C., Charlotte, New York City", why: "Not posted when we checked on Dec. 3, 2026" }
+        - { label: "2026-27 dates: Houston, Phoenix, Seattle, Charlotte, New York City", why: "Not posted when we checked on Dec. 3, 2026" }
         - { label: "Los Angeles, Chicago, San Jose, Indianapolis", why: "City page not reachable when we checked" }
 ---
 
-**San Diego, Philadelphia, Austin and San Francisco had posted 2026-27 Christmas tree recycling dates on Dec. 3, 2026**, according to each city's own page; the other six cities in our table had not.
+**San Diego, Philadelphia, Austin and San Francisco had posted 2026-27 Christmas tree recycling dates on Dec. 3, 2026, and Washington, D.C. had posted its own by Dec. 25, 2026**, according to each city's own page; the other five cities in our table had not.
 
 New York City's Department of Sanitation (DSNY) said in a Dec. 24, 2025 press release that residents may place naked trees at the curb on their "regular composting and recycling day." San Diego's drop-off program "begins the day after Christmas, Dec. 26, 2026 and runs through Jan. 16, 2027." Christmas 2026 is Friday, Dec. 25, and Dec. 26 is a Saturday; see the [December 2026 printable calendar](/december-calendars.html) for the week. For trash and recycling changes on the holiday itself, see our [Christmas and New Year trash pickup guide](/news/christmas-new-year-trash-pickup-2026-by-city/).
 
 ## Christmas tree pickup and drop-off by city
 
-"2025-26" is last season's window, taken from each city's page. It does not predict 2026-27. The 2026-27 column shows the dates four cities posted, and "Not yet posted" for the rest.
+"2025-26" is last season's window, taken from each city's page. It does not predict 2026-27. The 2026-27 column shows the dates five cities posted, and "Not yet posted" for the rest.
 
 | City | How a tree is taken | 2025-26 season | 2026-27 | Source |
 |---|---|---|---|---|
@@ -183,7 +183,7 @@ New York City's Department of Sanitation (DSNY) said in a Dec. 24, 2025 press re
 | Charlotte | Natural trees at the curb for yard waste collection on the regular collection day | No start date on the page | Not yet posted | [City of Charlotte](https://www.charlottenc.gov/Services/Trash-and-Recycling/2026-Holiday-Collection-Schedule) |
 | San Francisco | Curbside next to the green composting bin on your regular composting day | Jan. 2 to Jan. 16, 2026 | Jan. 4 to Jan. 15, 2027, the night before your collection day | [SF Environment](https://www.sfenvironment.org/how-recycle-your-christmas-tree) |
 | Seattle | Curbside up to 2 undecorated trees or bundled greens; drop-off up to 3 trees per vehicle | Free through Jan. 31, 2026; extra yard waste fees from Feb. 1 | Not yet posted | [Seattle Public Utilities](https://atyourservice.seattle.gov/2025/12/15/give-your-christmas-tree-a-second-life-compost-it-for-free-this-january/) |
-| Washington, D.C. | Curbside at the front of the residence; Department of Public Works (DPW) homes only | Jan. 2 to Feb. 28, 2026, then the normal point of collection | Page now says "January 2 through February 28" with no year | [DC DPW](https://dpw.dc.gov/page/holiday-trees-greenery-collection) |
+| Washington, D.C. | Curbside at the front of the residence; Department of Public Works (DPW) homes only | Jan. 2 to Feb. 28, 2026, then the normal point of collection | Jan. 2 to March 6, 2027 (the page's opening says Jan. 4; its frequently asked questions say Jan. 2) | [DC DPW](https://dpw.dc.gov/page/holiday-trees-greenery-collection) |
 
 Los Angeles, Chicago, San Jose and Indianapolis are not in the table because their pages were not reachable when we checked. San Antonio, Fort Worth and Columbus had no current official rule that we could find. Check the city's own site for those.
 
@@ -216,6 +216,6 @@ Houston's season ran from Friday, Dec. 26, 2025 through Friday, Jan. 23, 2026 at
 
 ## What did San Francisco, Seattle and Washington, D.C. say about their dates?
 
-San Francisco's page now says trees go out "between January 4 and January 15, 2027," the night before the scheduled collection day. Last season it listed "between January 2 and January 16, 2026." Washington, D.C.'s DPW page says it "will begin holiday tree collection from January 2 through February 28" and gives no year, so the table keeps its 2025-26 window. Seattle Public Utilities said last season that residents could compost trees and other holiday greens for free through Jan. 31, with extra yard waste fees from Feb. 1; it had not posted 2026-27 dates when we checked on Dec. 3, 2026.
+San Francisco's page now says trees go out "between January 4 and January 15, 2027," the night before the scheduled collection day. Last season it listed "between January 2 and January 16, 2026." Washington, D.C.'s Department of Public Works page, read Dec. 25, 2026, now says it "will begin holiday tree collection from January 2 through March 6, 2027." The page gives two start dates: "from January 4 through March 6" in its opening and "from January 2 through March 6, 2027" in its frequently asked questions, so check the start date with DPW. Its 2025-26 window was Jan. 2 to Feb. 28, 2026. Seattle Public Utilities said last season that residents could compost trees and other holiday greens for free through Jan. 31, with extra yard waste fees from Feb. 1; it had not posted 2026-27 dates when we checked on Dec. 3, 2026.
 
 Check your city's page again after Christmas before you set out a tree.

@@ -3,7 +3,7 @@ title: "Spurs Schedule December 2026: Christmas at Knicks, 13 Games"
 description: "The Spurs play at the Knicks on Christmas, 11 a.m. CT (noon ET), on ABC and ESPN. All 13 December 2026 games in CT and ET, with TV and a printable."
 type: news
 publishedAt: "2026-11-10T10:35:00-05:00"
-updatedAt: "2026-12-01T23:35:00-05:00"
+updatedAt: "2026-12-25T03:45:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["spurs schedule december 2026", "spurs christmas game 2026", "san antonio spurs games december", "next spurs game"]
@@ -65,11 +65,11 @@ downloads:
 summary:
   - "The San Antonio Spurs play 13 games in December 2026, five at home and eight on the road, per the NBA's schedule dated Aug. 13, 2026 and the team's schedule for the Dec. 4 Emirates NBA Cup game."
   - "Christmas Day is at the New York Knicks on Fri., Dec. 25: 11 a.m. CT (noon ET) on ABC and ESPN, the first game on the NBA's Christmas slate."
-  - "Three of the 13 games have a national TV network listed: Dec. 4 at Dallas (Prime Video), Dec. 15 at Cleveland and Dec. 25 at New York."
-  - "On Fri., Dec. 4 the Spurs play the Emirates NBA Cup West Quarterfinal at the Dallas Mavericks, 8:30 p.m. CT (9:30 p.m. ET). A win means a Dec. 8 semifinal; a loss means a regular-season game on Dec. 7, 9 or 10. The next listed game is Sun., Dec. 13, against the LA Clippers."
+  - "Three of the 13 games had a national TV network listed: Dec. 4 at Dallas (Prime Video), Dec. 15 at Cleveland and Dec. 25 at New York."
+  - "After Christmas the Spurs host Atlanta on Sun., Dec. 27, 6 p.m. CT (7 p.m. ET), play at Memphis on Tue., Dec. 29, 7 p.m. CT (8 p.m. ET), and at Charlotte on Thu., Dec. 31, noon CT (1 p.m. ET)."
 faq:
-  - q: "When is the next Spurs game in December 2026?"
-    a: "The first December game is Thu., Dec. 3, 2026, against Toronto at home, 7 p.m. CT (8 p.m. ET). Next is the Emirates NBA Cup West Quarterfinal at Dallas on Fri., Dec. 4, 8:30 p.m. CT (9:30 p.m. ET), on Prime Video and a local channel, per nba.com/spurs."
+  - q: "Which Spurs games come after Christmas Day 2026?"
+    a: "Sun., Dec. 27, against Atlanta at home, 6 p.m. CT (7 p.m. ET); Tue., Dec. 29, at Memphis, 7 p.m. CT (8 p.m. ET); and Thu., Dec. 31, at Charlotte, noon CT (1 p.m. ET), per the NBA's schedule. The month opened with Toronto at home on Thu., Dec. 3, 2026, and the Emirates NBA Cup West Quarterfinal at Dallas on Fri., Dec. 4."
   - q: "What time do the Spurs play on Christmas Day 2026?"
     a: "Fri., Dec. 25, at the Knicks in New York, noon ET, which is 11 a.m. CT in San Antonio, on ABC and ESPN, according to the NBA's schedule."
   - q: "Which Spurs games are on national TV in December 2026?"
@@ -77,7 +77,7 @@ faq:
   - q: "Do the Spurs play on back-to-back nights in December 2026?"
     a: "Three times: Thu., Dec. 3, against Toronto at home and Fri., Dec. 4, at Dallas; Tue., Dec. 15, at Cleveland and Wed., Dec. 16, at Toronto; then Sun., Dec. 20, at New Orleans and Mon., Dec. 21, against Milwaukee at home."
   - q: "Do the Spurs play on Dec. 4 in the NBA Cup?"
-    a: "Yes. The Spurs play the Emirates NBA Cup West Quarterfinal at the Dallas Mavericks on Fri., Dec. 4, 8:30 p.m. CT (9:30 p.m. ET), per nba.com/spurs. A win sends them to a semifinal on Dec. 8, time to be announced; a loss means a regular-season game against another West quarterfinal loser on Dec. 7, 9 or 10, date not yet set."
+    a: "Yes. The Spurs played the Emirates NBA Cup West Quarterfinal at the Dallas Mavericks on Fri., Dec. 4, 8:30 p.m. CT (9:30 p.m. ET), per nba.com/spurs. A win meant a semifinal on Dec. 8, time to be announced; a loss meant a regular-season game against another West quarterfinal loser on Dec. 7, 9 or 10, date not set in the sources read."
   - q: "How many Spurs home games are in December 2026?"
     a: "Five: Dec. 3, 13, 18, 21 and 27. The other eight, counting the Dec. 4 Cup quarterfinal at Dallas, are on the road."
 sources:
@@ -112,7 +112,7 @@ related: [san-antonio-spurs-schedule-november-2026-game-times-tv-nba-cup-printab
 draft: false
 ---
 
-**The San Antonio Spurs play at the New York Knicks on Christmas Day, Friday, Dec. 25, at noon Eastern Time (ET), which is 11 a.m. Central Time (CT) in San Antonio, on ABC and ESPN, according to the National Basketball Association (NBA) schedule.** The Spurs have 13 games in December 2026, five at home and eight on the road, counting the Emirates NBA Cup quarterfinal at Dallas on Friday, Dec. 4, and open the month at home against Toronto on Thursday, Dec. 3.
+**The San Antonio Spurs play at the New York Knicks on Christmas Day, Friday, Dec. 25, at noon Eastern Time (ET), which is 11 a.m. Central Time (CT) in San Antonio, on ABC and ESPN, according to the National Basketball Association (NBA) schedule.** The Spurs have 13 games in December 2026, five at home and eight on the road, counting the Emirates NBA Cup quarterfinal at Dallas on Friday, Dec. 4, and opened the month at home against Toronto on Thursday, Dec. 3.
 
 The NBA's 2026-27 regular season schedule PDF, dated Aug. 13, 2026 and marked "subject to change," prints each game in ET and in the home team's local time. The Dec. 4 Cup game is not in that PDF; it comes from the team's schedule at nba.com/spurs, which lists it in CT. The table converts every ET time to CT (ET minus 1 hour). A printable of the same rows is further down.
 
@@ -152,22 +152,22 @@ NBA.com's Aug. 11, 2026 announcement of the Christmas slate puts the opener at M
 
 The Knicks' side of the game is in our [Knicks December schedule](/news/knicks-schedule-december-2026-game-times-tv-christmas-printable/), and the full holiday lineup is in the [Christmas Day 2026 games guide](/news/christmas-day-2026-games-nba-nfl-schedule-times-tv/). The date itself is on our [guide to when Christmas falls](/when-is/christmas/).
 
-The game is the end of a New York trip: the Spurs play at Brooklyn on Wednesday, Dec. 23, then at the Knicks on Dec. 25.
+The game is the end of a New York trip: the Spurs played at Brooklyn on Wednesday, Dec. 23, then are at the Knicks on Dec. 25.
 
 ## Spurs at Mavericks in the NBA Cup quarterfinal on Dec. 4, then Dec. 13 against the Clippers
 
-On Friday, Dec. 4, the Spurs play an Emirates NBA Cup West Quarterfinal at the Dallas Mavericks, 8:30 p.m. CT (9:30 p.m. ET), on Prime Video and a local channel, according to nba.com/spurs. Dallas hosts. NBA.com's Cup key dates page, updated Dec. 1, 2026, lists the game as "San Antonio Spurs vs. Dallas Mavericks (9:30 p.m. ET, Prime Video)." The count of 13 December games includes this quarterfinal.
+On Friday, Dec. 4, the Spurs played an Emirates NBA Cup West Quarterfinal at the Dallas Mavericks, 8:30 p.m. CT (9:30 p.m. ET), on Prime Video and a local channel, according to nba.com/spurs. Dallas hosted. NBA.com's Cup key dates page, updated Dec. 1, 2026, listed the game as "San Antonio Spurs vs. Dallas Mavericks (9:30 p.m. ET, Prime Video)." The count of 13 December games includes this quarterfinal.
 
-What follows depends on the result, per NBA.com's Emirates NBA Cup 101 page (updated Nov. 28, 2026):
+What followed depended on the result, per NBA.com's Emirates NBA Cup 101 page (updated Nov. 28, 2026):
 
 | Result on Dec. 4 | What comes next |
 |---|---|
 | Win | A semifinal on Tuesday, Dec. 8 and/or Wednesday, Dec. 9 at the home arena of the higher-seeded team in the conference. NBA.com's key dates page lists both semifinals on Dec. 8, time to be announced, on Prime Video. |
-| Loss | A regular-season game against another West quarterfinal loser on Dec. 7, 9 or 10. The date is not yet set. |
+| Loss | A regular-season game against another West quarterfinal loser on Dec. 7, 9 or 10. The date was not set in the sources read. |
 
-A Spurs semifinal win would lead to the championship on Friday, Dec. 11 at Hinkle Fieldhouse in Indianapolis, 8 p.m. ET (7 p.m. CT), on Prime Video. The championship does not count in regular-season records, per the Cup 101 page.
+A Spurs semifinal win would have led to the championship on Friday, Dec. 11 at Hinkle Fieldhouse in Indianapolis, 8 p.m. ET (7 p.m. CT), on Prime Video. The championship does not count in regular-season records, per the Cup 101 page.
 
-Whatever happens, the team's schedule has the Spurs back home on Sunday, Dec. 13, 6 p.m. CT (7 p.m. ET), against the LA Clippers. Our [NBA Cup 2026 schedule](/news/nba-cup-2026-schedule-dates-group-play-knockouts-final-indianapolis/) has every round, and the [Spurs November schedule](/news/san-antonio-spurs-schedule-november-2026-game-times-tv-nba-cup-printable/) covers the group games.
+Whatever happened, the team's schedule had the Spurs back home on Sunday, Dec. 13, 6 p.m. CT (7 p.m. ET), against the LA Clippers. Our [NBA Cup 2026 schedule](/news/nba-cup-2026-schedule-dates-group-play-knockouts-final-indianapolis/) has every round, and the [Spurs November schedule](/news/san-antonio-spurs-schedule-november-2026-game-times-tv-nba-cup-printable/) covers the group games.
 
 ## Back-to-backs and repeat opponents in the Spurs' December
 

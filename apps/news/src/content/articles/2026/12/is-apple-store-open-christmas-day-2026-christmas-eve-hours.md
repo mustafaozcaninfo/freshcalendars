@@ -1,9 +1,9 @@
 ---
 title: "Is the Apple Store Open on Christmas Day 2026? Closed, Eve to 6 p.m."
-description: "Apple Stores are closed Dec. 25, 2026, and most close at 6 p.m. Dec. 24, per Apple's store pages. Dec. 23-27 hours for 13 stores and a printable card."
+description: "Apple Stores are closed Fri., Dec. 25, 2026; most closed at 6 p.m. Dec. 24, per Apple's store pages. Hours for 13 stores, Dec. 31 too, and a printable."
 type: news
 publishedAt: "2026-12-22T08:39:00-05:00"
-updatedAt: "2026-12-22T08:39:00-05:00"
+updatedAt: "2026-12-25T03:26:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["is apple store open on christmas day 2026", "apple store christmas eve hours 2026", "apple store hours december 26 2026", "apple store holiday hours 2026"]
@@ -82,8 +82,8 @@ hero:
     authorUrl: "https://commons.wikimedia.org/wiki/User:Sikander"
 summary:
   - "Apple's pages for 13 stores show each one closed on Friday, Dec. 25, 2026."
-  - "On Thursday, Dec. 24, 10 of those 13 close at 6 p.m.; the others close at 4 p.m., 5 p.m. and 7 p.m. local time."
-  - "All 13 are open again on Saturday, Dec. 26."
+  - "On Thursday, Dec. 24, 10 of those 13 closed at 6 p.m.; the others closed at 4 p.m., 5 p.m. and 7 p.m. local time."
+  - "All 13 show open hours again on Saturday, Dec. 26."
   - "Apple's Fifth Avenue page in New York reads Always Open and lists no holiday hours."
 faq:
   - q: "Can I still get an Apple order delivered by Christmas Eve?"
@@ -91,50 +91,64 @@ faq:
   - q: "When can I return an Apple gift?"
     a: "Apple says products received between Nov. 6 and Dec. 25, 2026 can be returned until Jan. 8, 2027."
   - q: "Are Apple Store hours for New Year's posted?"
-    a: "Not yet. The 13 store pages listed no Dec. 31, 2026 or Jan. 1, 2027 hours when read on Dec. 22."
+    a: "Partly. On Dec. 25, 2026, all 13 store pages listed special hours for Thursday, Dec. 31: 10 a.m. to 6 p.m. at 10 stores, 10 a.m. to 7 p.m. at Aventura and Scottsdale Fashion Square, and 10 a.m. to 5 p.m. at Syracuse (Destiny USA). No page showed Jan. 1, 2027."
 sources:
   - title: "The Grove - Apple Store - Apple"
     url: "https://www.apple.com/retail/thegrove/"
     publisher: "Apple"
+    date: "2026-12-25"
   - title: "Michigan Avenue - Apple Store - Apple"
     url: "https://www.apple.com/retail/michiganavenue/"
     publisher: "Apple"
+    date: "2026-12-25"
   - title: "Union Square - Apple Store - Apple"
     url: "https://www.apple.com/retail/unionsquare/"
     publisher: "Apple"
+    date: "2026-12-25"
   - title: "South Coast Plaza - Apple Store - Apple"
     url: "https://www.apple.com/retail/southcoastplaza/"
     publisher: "Apple"
+    date: "2026-12-25"
   - title: "Lenox Square - Apple Store - Apple"
     url: "https://www.apple.com/retail/lenoxsquare/"
     publisher: "Apple"
+    date: "2026-12-25"
   - title: "Syracuse - Apple Store - Apple"
     url: "https://www.apple.com/retail/syracuse/"
     publisher: "Apple"
+    date: "2026-12-25"
   - title: "Georgetown - Apple Store - Apple"
     url: "https://www.apple.com/retail/georgetown/"
     publisher: "Apple"
+    date: "2026-12-25"
   - title: "Aventura - Apple Store - Apple"
     url: "https://www.apple.com/retail/aventura/"
     publisher: "Apple"
+    date: "2026-12-25"
   - title: "Houston Galleria - Apple Store - Apple"
     url: "https://www.apple.com/retail/houstongalleria/"
     publisher: "Apple"
+    date: "2026-12-25"
   - title: "Scottsdale Fashion Square - Apple Store - Apple"
     url: "https://www.apple.com/retail/scottsdalefashionsquare/"
     publisher: "Apple"
+    date: "2026-12-25"
   - title: "Pioneer Place - Apple Store - Apple"
     url: "https://www.apple.com/retail/pioneerplace/"
     publisher: "Apple"
+    date: "2026-12-25"
   - title: "Bellevue Square - Apple Store - Apple"
     url: "https://www.apple.com/retail/bellevuesquare/"
     publisher: "Apple"
+    date: "2026-12-25"
   - title: "King of Prussia - Apple Store - Apple"
     url: "https://www.apple.com/retail/kingofprussia/"
     publisher: "Apple"
+    date: "2026-12-25"
   - title: "Fifth Avenue - Apple Store - Apple"
     url: "https://www.apple.com/retail/fifthavenue/"
     publisher: "Apple"
+    date: "2026-12-25"
   - title: "Delivery and Pickup - Apple"
     url: "https://www.apple.com/us/shop/shipping-pickup"
     publisher: "Apple"
@@ -166,11 +180,11 @@ downloads:
 draft: false
 ---
 
-**Apple Stores are closed on Christmas Day, Friday, Dec. 25, 2026, and most close at 6 p.m. on Christmas Eve, per Apple's own store pages.** Of 13 stores with posted holiday hours, 10 close at 6 p.m. on Thursday, Dec. 24. Look up your own store before you drive: times differ.
+**Apple Stores are closed on Christmas Day, Friday, Dec. 25, 2026, and most close at 6 p.m. on Christmas Eve, per Apple's own store pages.** Of 13 stores with posted holiday hours, 10 closed at 6 p.m. on Thursday, Dec. 24. Look up your own store before you drive: times differ.
 
 ## Apple Store hours Dec. 23 to 27, 2026, by store
 
-Times are local, read from Apple's store pages on Dec. 22, 2026. Apple marks special-hours rows with an asterisk and the note "Special store hours." Each name opens that store's page.
+Times are local, read from Apple's store pages on Dec. 22, 2026 (Dec. 31 hours below were read on Dec. 25). Apple marks special-hours rows with an asterisk and the note "Special store hours." Each name opens that store's page.
 
 | Apple Store | Wed., Dec. 23 | Thu., Dec. 24 | Fri., Dec. 25 | Sat., Dec. 26 | Sun., Dec. 27 |
 |---|---|---|---|---|---|
@@ -196,19 +210,19 @@ The hours above are posted store by store. If your branch is not in the table, o
 
 ## Apple Store Christmas Eve hours 2026
 
-Ten of the 13 stores close at 6 p.m. on Thursday, Dec. 24. The three exceptions:
+Ten of the 13 stores closed at 6 p.m. on Thursday, Dec. 24. The three exceptions:
 
-- South Coast Plaza in Costa Mesa closes earliest, at 4 p.m.
-- The Syracuse store at Destiny USA closes at 5 p.m.
-- Aventura stays open latest, until 7 p.m.
+- South Coast Plaza in Costa Mesa closed earliest, at 4 p.m.
+- The Syracuse store at Destiny USA closed at 5 p.m.
+- Aventura stayed open latest, until 7 p.m.
 
-Opening times run from 8 a.m. to 10 a.m. Yahoo Shopping writes that "most locations will close by 6 p.m.," and [Syracuse.com's Dec. 20 list](https://shopping.yahoo.com/gift-ideas/articles/christmas-eve-2026-store-hours-120333426.html) gives "8 a.m. - 6 p.m.; varies by store."
+Opening times run from 8 a.m. to 10 a.m. Yahoo Shopping wrote that "most locations will close by 6 p.m.," and [Syracuse.com's Dec. 20 list](https://shopping.yahoo.com/gift-ideas/articles/christmas-eve-2026-store-hours-120333426.html) gives "8 a.m. - 6 p.m.; varies by store."
 
 For a pickup on [Christmas Eve](/when-is/christmas-eve/), check the time on your order and your store's closing time. A national Dec. 24 cutoff for in-store pickup and Genius Bar availability that day are not confirmed.
 
 ## Apple Store hours on Dec. 26, 2026
 
-All 13 stores are open on Saturday, Dec. 26. They open at 9 a.m. or 10 a.m. and close between 7 p.m. (Pioneer Place) and 10 p.m. (The Grove). On Sunday, Dec. 27, opening times run from 10 a.m. to noon and closing times from 6 p.m. to 10 p.m.
+All 13 stores show open hours on Saturday, Dec. 26. They open at 9 a.m. or 10 a.m. and close between 7 p.m. (Pioneer Place) and 10 p.m. (The Grove). On Sunday, Dec. 27, opening times run from 10 a.m. to noon and closing times from 6 p.m. to 10 p.m.
 
 ## Apple Fifth Avenue over Christmas
 
@@ -220,9 +234,17 @@ Apple's [Delivery and Pickup page](https://www.apple.com/us/shop/shipping-pickup
 
 The same page says products received between Nov. 6 and Dec. 25, 2026 can be returned until Jan. 8, 2027. The [Apple holiday return policy story](/news/apple-holiday-return-policy-2026-january-8/) covers the terms.
 
-## Apple Store New Year's hours, not yet posted
+## Apple Store New Year's Eve hours 2026
 
-None of the 13 pages listed hours for Thursday, Dec. 31, 2026 or Friday, Jan. 1, 2027 on Dec. 22. Both are not yet posted.
+On Dec. 25, 2026, all 13 store pages listed special hours for Thursday, Dec. 31, marked "Special store hours." No page showed hours for Friday, Jan. 1, 2027. Times are local.
+
+| Hours on Thu., Dec. 31 | Apple Stores |
+|---|---|
+| 10 a.m.-6 p.m. | Bellevue Square, Georgetown, King of Prussia, Houston Galleria, Michigan Avenue, Lenox Square, South Coast Plaza, Pioneer Place, The Grove, Union Square |
+| 10 a.m.-7 p.m. | Aventura, Scottsdale Fashion Square |
+| 10 a.m.-5 p.m. | Syracuse (Destiny USA) |
+
+The Fifth Avenue page showed no Dec. 31 special hours.
 
 ## Print the Apple Store Christmas hours card
 
