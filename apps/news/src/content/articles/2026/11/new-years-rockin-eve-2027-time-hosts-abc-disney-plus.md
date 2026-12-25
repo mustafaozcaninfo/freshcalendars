@@ -3,7 +3,7 @@ title: "New Year's Rockin' Eve 2027: 8 p.m. ET Start on ABC and Disney+"
 description: "Lainey Wilson headlines New Year's Rockin' Eve 2027, Thu., Dec. 31 from 8 p.m. ET on ABC and Disney+. Full performer list, hosts by city and a printable."
 type: news
 publishedAt: "2026-11-14T16:45:00-05:00"
-updatedAt: "2026-12-02T01:20:00-05:00"
+updatedAt: "2026-12-25T03:25:56-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["new years rockin eve 2027", "what time does new year's rockin eve start", "who is hosting new year's rockin eve 2027", "rockin eve disney plus"]
@@ -22,7 +22,7 @@ summary:
   - "ABC says \"Dick Clark's New Year's Rockin' Eve with Ryan Seacrest 2027\" airs live on Thursday, Dec. 31, 2026, beginning at 8/7c on ABC and, for the first time, Disney+."
   - "ABC's Oct. 27 schedule lists the block from 8:00 p.m. to 4:00 a.m. ET, into Fri., Jan. 1, 2027."
   - "Ryan Seacrest hosts, with Rita Ora in New York, Druski in Chicago, and Julianne Hough and Rob Gronkowski in Las Vegas."
-  - "ABC named the 2027 performers on Dec. 1, 2026: Lainey Wilson headlines Times Square just before midnight, with other acts including Journey, Train and The Smashing Pumpkins."
+  - "ABC named the 2027 performers on Dec. 1, 2026: Lainey Wilson headlines Times Square just before midnight, with other acts including Journey, Train and The Smashing Pumpkins. The show's website also lists Carly Rae Jepsen, Luke Bryan and The Womack Sisters."
 assets:
   overlay: true
   kicker: "New Year's Rockin' Eve · Thu., Dec. 31"
@@ -82,6 +82,7 @@ sources:
   - title: "Dick Clark's New Year's Rockin' Eve with Ryan Seacrest"
     url: "https://www.newyearsrockineve.com/"
     publisher: "Dick Clark's New Year's Rockin' Eve"
+    date: "2026-12-25"
 internalLinks:
   - href: "/when-is/new-years-day/"
     label: "When is New Year's Day?"
@@ -94,14 +95,14 @@ faq:
   - q: "Who hosts New Year's Rockin' Eve 2027?"
     a: "Ryan Seacrest hosts. Rita Ora co-hosts from New York, Druski from Chicago, and Julianne Hough and Rob Gronkowski from Las Vegas, per ABC."
   - q: "Who performs on New Year's Rockin' Eve 2027?"
-    a: "ABC named the lineup on Dec. 1, 2026. Lainey Wilson headlines the Times Square celebration in New York, performing just before midnight. The table above lists the other acts."
+    a: "ABC named the lineup on Dec. 1, 2026. Lainey Wilson headlines the Times Square celebration in New York, performing just before midnight. The show's website also lists Carly Rae Jepsen, Luke Bryan and The Womack Sisters, who are not in that release. The table above has the full list."
 ---
 
 **ABC says "Dick Clark's New Year's Rockin' Eve with Ryan Seacrest 2027" airs live on Thursday, Dec. 31, 2026, beginning at 8/7c on ABC and Disney+, which is 8 p.m. ET and 7 p.m. CT.** The show simulcasts on Disney+ "alongside the live broadcast on ABC, for the first time in the history of the iconic franchise," per ABC's Oct. 7, 2026 release. ABC's Oct. 27 schedule puts the block at 8:00 p.m. to 4:00 a.m. ET. ABC named the performers on Dec. 1, 2026, and hosts for three cities.
 
 ## Who performs on New Year's Rockin' Eve 2027?
 
-ABC's Dec. 1, 2026 release names Lainey Wilson as the headliner of the Times Square celebration in New York, performing just before midnight. The Smashing Pumpkins perform in Chicago at Navy Pier. The release gives no city for the other acts.
+ABC's Dec. 1, 2026 release names Lainey Wilson as the headliner of the Times Square celebration in New York, performing just before midnight. The Smashing Pumpkins perform in Chicago at Navy Pier. The release gives no city for the other acts. Carly Rae Jepsen, Luke Bryan and The Womack Sisters come from the show's official website and are not in ABC's Dec. 1 release; the website gives no date or city for them.
 
 | Performer | Where |
 |---|---|
@@ -111,6 +112,7 @@ ABC's Dec. 1, 2026 release names Lainey Wilson as the headliner of the Times Squ
 | Becky G | Not given by ABC |
 | Boyz II Men | Not given by ABC |
 | Brooks & Dunn | Not given by ABC |
+| Carly Rae Jepsen | Not given |
 | Chaka Khan | Not given by ABC |
 | Charlie Puth | Not given by ABC |
 | DJ Cassidy's "Pass The Mic Live!" with Ashanti, Nelly and Ne-Yo | Not given by ABC |
@@ -119,6 +121,7 @@ ABC's Dec. 1, 2026 release names Lainey Wilson as the headliner of the Times Squ
 | Hilary Duff | Not given by ABC |
 | Jade | Not given by ABC |
 | Journey | Not given by ABC |
+| Luke Bryan | Not given |
 | Megan Moroney | Not given by ABC |
 | Natasha Bedingfield | Not given by ABC |
 | Raye, joined by her sisters Amma and Absolutely for one performance | Not given by ABC |
@@ -127,9 +130,9 @@ ABC's Dec. 1, 2026 release names Lainey Wilson as the headliner of the Times Squ
 | Stella Lefty, joined by Vincent Mason for one performance | Not given by ABC |
 | Teddy Swims | Not given by ABC |
 | The Beaches | Not given by ABC |
+| The Womack Sisters | Not given |
 | Third Eye Blind | Not given by ABC |
 | Train | Not given by ABC |
-| Vincent Mason | Not given by ABC |
 
 ## When does New Year's Rockin' Eve 2027 start in each time zone?
 
@@ -142,7 +145,7 @@ ABC lists the show at "8/7c," so Eastern and Central are the network's own times
 | Mountain | Not listed | Not listed | ABC gives no Mountain time; check your local ABC station |
 | Pacific | 8 p.m. | 4 a.m. | ABC Oct. 27 schedule, "Eastern/Pacific" times |
 
-On the West Coast, ABC's schedule puts the broadcast at the same clock time as the East, 8 p.m. to 4 a.m. Pacific. ABC has not said whether Disney+ viewers in the West see the live East Coast feed, which would begin at 5 p.m. Pacific, so check the Disney+ listing in December. Last year, in 2025, the show aired on Wed., Dec. 31 at 8/7c, 8:00 p.m.-4:00 a.m. EST, and the next day on Hulu, per ABC7 New York.
+On the West Coast, ABC's schedule puts the broadcast at the same clock time as the East, 8 p.m. to 4 a.m. Pacific. ABC has not said whether Disney+ viewers in the West see the live East Coast feed, which would begin at 5 p.m. Pacific, so check the Disney+ listing before the show on Dec. 31. Last year, in 2025, the show aired on Wed., Dec. 31 at 8/7c, 8:00 p.m.-4:00 a.m. EST, and the next day on Hulu, per ABC7 New York.
 
 ## Who hosts New Year's Rockin' Eve 2027 in each city?
 
