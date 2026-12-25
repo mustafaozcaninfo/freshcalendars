@@ -34,7 +34,7 @@ assets:
         - { start: "2027-01-02T16:30-05:00", title: "NFL Week 17: Commanders at Jaguars", detail: "EverBank Stadium, Jacksonville", channel: "NBC, Peacock", airing: live, src: 1, quote: "will be an afternoon matchup on NBC and Peacock at 4:30 p.m. ET on Jan. 2" }
         - { start: "2027-01-02T18:00-05:00", title: "World Juniors: quarterfinal 3", detail: "Marchant Crane Centrium, Red Deer", channel: "NHL Network", airing: live, src: 8, quote: ["Jan. 2", "6 p.m. ET"] }
         - { start: "2027-01-02T19:30-05:00", title: "AutoZone Liberty Bowl: LSU vs. Iowa State", detail: "Simmons Bank Liberty Stadium, Memphis", channel: "ABC", airing: live, src: 3, quote: ["LSU will face Iowa State in the AutoZone Liberty Bowl on Jan. 2", "7:30 p.m."] }
-        - { start: "2027-01-02T20:00-05:00", title: "NFL Week 17: Chiefs at Chargers", detail: "SoFi Stadium, Inglewood, Calif.; Peacock NFL Exclusive", channel: "Peacock", airing: live, src: 1, quote: ["on Jan. 2", "will be followed by the Peacock NFL Exclusive at 8 p.m. ET"] }
+        - { start: "2027-01-02T20:00-05:00", title: "NFL Week 17: Chiefs at Chargers", detail: "SoFi Stadium; Peacock NFL Exclusive", channel: "Peacock", airing: live, src: 1, quote: ["on Jan. 2", "will be followed by the Peacock NFL Exclusive at 8 p.m. ET"] }
         - { start: "2027-01-02T20:30-05:00", title: "World Juniors: quarterfinal 4", detail: "Rogers Place, Edmonton", channel: "NHL Network", airing: live, src: 8, quote: ["Jan. 2", "8:30 p.m. ET"] }
       unconfirmed:
         - { label: "U.S. TV for the Premier League", why: "Not yet posted" }
