@@ -80,7 +80,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [sports-on-tv-today-january-25-2027, knicks-schedule-january-2027-game-times-tv-printable, nhl-games-today-january-22-2027]
+related: [sports-on-tv-today-january-29-2027, knicks-schedule-january-2027-game-times-tv-printable, nhl-games-today-january-22-2027]
 draft: false
 downloads:
   - group: "Sports on TV Friday printables"
