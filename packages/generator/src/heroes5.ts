@@ -1113,6 +1113,13 @@ export const PUZZLE_HEROES: [string, string, string, string, string, string, str
   ["nyt-letter-boxed-answer-hints-december-28-2026", "letterboxed", "#3d1f1a", "#fde68a", "Letter Boxed · Mon., Dec. 28, 2026", "Letter Boxed hints", "First letters and lengths first, the Times' route at the end.", "nyt-letter-boxed-december-28-a"],
   ["nyt-letter-boxed-answer-hints-december-29-2026", "letterboxed", "#3d1f1a", "#a5f3fc", "Letter Boxed · Tue., Dec. 29, 2026", "Letter Boxed hints", "First letters and lengths first, the Times' route at the end.", "nyt-letter-boxed-december-29-a"],
   ["contexto-answer-hints-december-29-2026-1563", "contexto", "#1f0f2a", "#86efac", "Contexto #1563 · Tue., Dec. 29, 2026", "Contexto hints", "Close words and hints first, the secret word only at the end.", "contexto-december-29-a"],
+  ["nyt-mini-crossword-answers-december-25-2026", "mini", "#2a1630", "#a5f3fc", "NYT Mini · Fri., Dec. 25, 2026", "NYT Mini answers", "Christmas Day Mini: a hint for every clue, the filled grid at the end.", "nyt-mini-december-25-a"],
+  ["nyt-midi-crossword-answers-december-25-2026", "midi", "#13261f", "#fca5a5", "NYT Midi · Fri., Dec. 25, 2026", "NYT Midi answers", "Earn Your Stripes: clue hints and the theme explained, then the grid.", "nyt-midi-december-25-a"],
+  ["nyt-crossword-answers-december-25-2026", "crossword", "#141c2e", "#fde68a", "NYT Crossword · Fri., Dec. 25, 2026", "NYT Crossword answers", "Christmas Day's Friday grid: a hint for every clue, then the grid.", "nyt-crossword-december-25-a"],
+  ["nyt-letter-boxed-answer-hints-december-30-2026", "letterboxed", "#3d1f1a", "#fca5a5", "Letter Boxed · Wed., Dec. 30, 2026", "Letter Boxed hints", "Par 4: first letters and lengths first, the Times' route at the end.", "nyt-letter-boxed-december-30-a"],
+  ["contexto-answer-hints-december-30-2026-1564", "contexto", "#1f0f2a", "#fde68a", "Contexto #1564 · Wed., Dec. 30, 2026", "Contexto hints", "Close words and hints first, the secret word only at the end.", "contexto-december-30-a"],
+  ["nyt-letter-boxed-answer-hints-december-31-2026", "letterboxed", "#3d1f1a", "#86efac", "Letter Boxed · Thu., Dec. 31, 2026", "Letter Boxed hints", "Par 6 on New Year's Eve: first letters and lengths, the route at the end.", "nyt-letter-boxed-december-31-a"],
+  ["contexto-answer-hints-december-31-2026-1565", "contexto", "#1f0f2a", "#c4b5fd", "Contexto #1565 · Thu., Dec. 31, 2026", "Contexto hints", "Close words and hints first, the secret word only at the end.", "contexto-december-31-a"],
 ];
 
 export async function buildHeroes5(only?: string): Promise<void> {
