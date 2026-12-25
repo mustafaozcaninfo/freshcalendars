@@ -1,12 +1,11 @@
 # Bing Webmaster Tools, shop (generated, do not edit)
 
-Read 2026-12-24 16:29 UTC for https://shop.freshcalendars.com/. "In index" is the number of the shop's pages Bing holds; ChatGPT search takes its sources from Bing. Bing's data lags a few days. Source: `scripts/news-bing.mjs`, daily.
+Read 2026-12-25 09:16 UTC for https://shop.freshcalendars.com/. "In index" is the number of the shop's pages Bing holds; ChatGPT search takes its sources from Bing. Bing's data lags a few days. Source: `scripts/news-bing.mjs`, daily.
 
 ## Pages in Bing's index and crawl, last 14 days
 
 | Day | In index | Crawled | 2xx | 301 | 4xx | 5xx | Blocked by robots.txt |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| 2026-12-10 | 2029 | 663 | 2058 | 109 | 2 | 0 | 0 |
 | 2026-12-11 | 2459 | 674 | 2490 | 155 | 3 | 0 | 0 |
 | 2026-12-12 | 3383 | 1617 | 3417 | 204 | 5 | 0 | 0 |
 | 2026-12-13 | 4152 | 1294 | 4185 | 257 | 3 | 0 | 0 |
@@ -20,12 +19,12 @@ Read 2026-12-24 16:29 UTC for https://shop.freshcalendars.com/. "In index" is th
 | 2026-12-21 | 7428 | 1035 | 7487 | 734 | 1 | 0 | 0 |
 | 2026-12-22 | 7704 | 829 | 7763 | 797 | 0 | 0 | 0 |
 | 2026-12-23 | 7850 | 738 | 7910 | 851 | 0 | 0 | 0 |
+| 2026-12-24 | 8022 | 741 | 8086 | 899 | 0 | 0 | 0 |
 
 ## Clicks and impressions, last 14 days
 
 | Day | Clicks | Impressions |
 |---|---:|---:|
-| 2026-12-09 | 3 | 232 |
 | 2026-12-10 | 7 | 444 |
 | 2026-12-11 | 35 | 797 |
 | 2026-12-12 | 9 | 1393 |
@@ -39,6 +38,7 @@ Read 2026-12-24 16:29 UTC for https://shop.freshcalendars.com/. "In index" is th
 | 2026-12-20 | 8 | 908 |
 | 2026-12-21 | 7 | 1144 |
 | 2026-12-22 | 12 | 1105 |
+| 2026-12-23 | 8 | 842 |
 
 ## Top pages, last 28 days
 
@@ -110,22 +110,22 @@ Read 2026-12-24 16:29 UTC for https://shop.freshcalendars.com/. "In index" is th
 | hyperi clock gift for dad | 0 | 6 | 7 |
 | empty advent calendars to fill | 0 | 5 | 8.8 |
 | hotel chocolat hot chocolate advent calendar | 0 | 5 | 9 |
+| golden retriever 2027 calendar | 0 | 5 | 8 |
 | plantable seed calendar 2027 | 0 | 5 | 9 |
 | pocket calendar 2027 | 0 | 5 | 7 |
-| golden retriever 2027 calendar | 0 | 5 | 8 |
 | oxford weekly planner | 2 | 4 | 3.3 |
 | blackfridayadventcalendars | 0 | 4 | 4 |
 | 2027 wall calendar with holidays | 0 | 4 | 6 |
-| freshcalenders.com | 0 | 4 | 3 |
 | freshcalendars weekly | 0 | 4 | 4 |
+| freshcalenders.com | 0 | 4 | 3 |
 | https://shop.freshcalendars.com/products/ensight-2027-appointment-book-15-minute-slots-8-5-x-11-in-floral | 2 | 4 | 2 |
+| fresh calendar shops | 0 | 4 | 2 |
 | advent calendar journal set | 0 | 4 | 5 |
 | harry potter hogwarts 24 day premium advent calendar | 0 | 4 | 10 |
-| fresh calendar shops | 0 | 4 | 2 |
 | https://shop.freshcalendars.com/categories/calendars | 2 | 4 | 2 |
-| https://shop.freshcalendars.com/articles/digital-calendars-with-google-calendar-sync | 1 | 4 | 2 |
 | https://shop.freshcalendars.com/products/2027-mini-hawaii-wall-calendar-7-x-7-rick-sharp-art | 1 | 4 | 2 |
+| https://shop.freshcalendars.com/articles/digital-calendars-with-google-calendar-sync | 1 | 4 | 2 |
 | lemome+floral+2027+ | 0 | 4 | 3 |
 | pocket calendar for 2027 only | 0 | 4 | 7 |
 | zicoto planner 2027-2028 | 3 | 3 | 5 |
-| candle craft calander | 0 | 3 | 7 |
+| advent calendar 2026 black friday | 0 | 3 | 1 |
