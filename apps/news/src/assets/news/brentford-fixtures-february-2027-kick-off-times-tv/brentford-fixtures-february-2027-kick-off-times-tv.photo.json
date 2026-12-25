@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:d6268641-7dc7-4084-817c-e3e1fdce2a54",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Brentford Community Stadium from Lionel Road South",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=132754336",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Brentford_Community_Stadium_from_Lionel_Road_South.jpg",
+  "width": 3000,
+  "height": 1917,
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "thumb": "https://api.openverse.org/v1/images/d6268641-7dc7-4084-817c-e3e1fdce2a54/thumb/",
+  "author": "AndyScott",
+  "authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:AndyScott&action=edit&redlink=1",
+  "ok": true,
+  "slug": "brentford-fixtures-february-2027-kick-off-times-tv",
+  "fetchedAt": "2026-12-25T17:41:15.333Z",
+  "original": "3000×1917",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: AndyScott / wikimedia, cropped, edited",
+  "overlay": true
+}
