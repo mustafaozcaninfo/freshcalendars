@@ -4641,7 +4641,7 @@
   {
    "cat": "two-year-monthly-planners",
    "cid": 275,
-   "status": "open",
+   "status": "live",
    "want": 13,
    "min_price": 8,
    "per_brand": 3,
@@ -4655,12 +4655,16 @@
     "24 month planner 2027-2028"
    ],
    "note": "Queued Dec. 26, 2026 by the managing session on the owner's order (\"add new products to the queue, do not let it run empty, researched\"). Live category: 40 live, 14 clicks in Dec. 12 to 25, 18 per 100 live a week (the planners family: 10.1). Full dry pick of Dec. 26 (three queries, titles read): 13 pass that no earlier open cell takes, 13 brands, 13 of them under sales rank 50,000. Top-up: no mkcat, no move, no floor; publish what passes, stop at 60 live, the depot's pages for this category counted.",
-   "added": "2026-12-26"
+   "added": "2026-12-26",
+   "live": "2026-12-26",
+   "products": 45,
+   "new_products": 4,
+   "result": "22 candidates in two picks, the rest copies of live pages or of each other, taken out before the import"
   },
   {
    "cat": "five-year-monthly-planners",
    "cid": 276,
-   "status": "open",
+   "status": "live",
    "want": 13,
    "min_price": 8,
    "per_brand": 4,
@@ -4674,12 +4678,16 @@
     "five year planner 2027"
    ],
    "note": "Queued Dec. 26, 2026 by the managing session on the owner's order (\"add new products to the queue, do not let it run empty, researched\"). Live category: 38 live, 12 clicks in Dec. 12 to 25, 16 per 100 live a week (the planners family: 10.1). Full dry pick of Dec. 26 (three queries, titles read): 13 pass that no earlier open cell takes, 8 brands, 11 of them under sales rank 50,000. Top-up: no mkcat, no move, no floor; publish what passes, stop at 60 live, the depot's pages for this category counted.",
-   "added": "2026-12-26"
+   "added": "2026-12-26",
+   "live": "2026-12-26",
+   "products": 42,
+   "new_products": 4,
+   "result": "20 candidates in two picks (one a five-year daily book, left out as not monthly), the rest copies of live pages or of each other, taken out before the import"
   },
   {
    "cat": "three-year-monthly-planners",
    "cid": 403,
-   "status": "open",
+   "status": "live",
    "want": 11,
    "min_price": 8,
    "per_brand": 3,
@@ -4693,12 +4701,16 @@
     "3 year planner 2027 to 2029 large"
    ],
    "note": "Queued Dec. 26, 2026 by the managing session on the owner's order (\"add new products to the queue, do not let it run empty, researched\"). Live category: 44 live, 14 clicks in Dec. 12 to 25, 16 per 100 live a week (the planners family: 10.1). Full dry pick of Dec. 26 (three queries, titles read): 11 pass that no earlier open cell takes, 8 brands, 11 of them under sales rank 50,000. Top-up: no mkcat, no move, no floor; publish what passes, stop at 60 live, the depot's pages for this category counted.",
-   "added": "2026-12-26"
+   "added": "2026-12-26",
+   "live": "2026-12-26",
+   "products": 49,
+   "new_products": 4,
+   "result": "17 candidates in two picks, the rest copies of live pages or of each other, taken out before the import"
   },
   {
    "cat": "fishing-and-hunting-calendars",
    "cid": 318,
-   "status": "open",
+   "status": "live",
    "want": 12,
    "min_price": 10,
    "per_brand": 3,
@@ -4712,6 +4724,114 @@
     "2027 deer wall calendar"
    ],
    "note": "Queued Dec. 26, 2026 by the 17:31 products run (step 11, fewer than six cells open). Live category: 28 live, 6 clicks in Dec. 19 to 25, 21 per 100 live a week (the calendars family: 6.8). Full dry pick of Dec. 26 (three queries, titles read): 10 pass, 8 left after an aquarium and a pinup calendar are out (B0HBRMTJKX, B0GMTZ4JDH, B0HJ31H1WT, B0HFM6VWL9, B0HF9C4676, B0HFDS8QT6, 1549259342, 1525617567). copy_check.py flags six of the eight, because a maker uses the same bullets for every calendar; the titles name different subjects. Pictures not compared yet: do that before fetch. Top-up: no mkcat, no move, no floor; stop at 60 live.",
+   "added": "2026-12-26",
+   "live": "2026-12-26",
+   "products": 38,
+   "new_products": 10,
+   "result": "15 candidates in two picks (one an aquarium fish), the rest copies of live pages or of each other, taken out before the import"
+  },
+  {
+   "cat": "18-month-planners-2027-2028",
+   "status": "open",
+   "want": 30,
+   "from": "academic-planners",
+   "move_max": 10,
+   "move_title": "jan[a-z]* 2027.*jun[a-z]* 2028",
+   "min_price": 10,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "planners that run 18 months, January 2027 to June 2028, weekly or monthly; the title names the 18 months or both end dates",
+   "must": "(?s)2027.*2028",
+   "must_title": "^(?!.*(wall|academic year|jul[a-z.]* ?2027))(?=.*2027)(?=.*(18.?month|jun[a-z.]* ?2028))(?=.*plan)",
+   "queries": [
+    "18 month planner january 2027 june 2028",
+    "2027-2028 18 month weekly planner",
+    "18 month planner 2027"
+   ],
+   "new": {
+    "title": "18-Month Planners, January 2027 to June 2028",
+    "link_title": "18-Month Planners 2027-2028",
+    "parent_id": 1,
+    "subtitle": "Planners that cover 18 months, from January 2027 to June 2028, compared by layout, page size and binding.",
+    "meta_title": "18-Month Planners, January 2027 to June 2028"
+   },
+   "note": "Queued Dec. 26, 2026 by the 21:07 products run (step 11, no cell left open). New category. Demand: the 13 live planners of this span took 12 clicks in Dec. 12 to 25, about 46 per 100 a week (the planners family: 10.1). Dry pick (three queries, four pages, titles read): 18 kept, about 10 left after copy_check.py and a wall calendar (B0H4VCWGTW, B0HCNSPDMS, B0HML1P6NK, B0HJ4NNQF7, B0HK5J4YWZ, B0GVD8TFMQ, B0CDBMHNZ8, B0HLCQGD93, B0DDMQCN53, B0FYWQ4DTP). Moves: six from academic-planners by the tool (14110, 14112 to 14116); by hand if the floor needs them: 11423, 9891 (letter-size-weekly-planners), 11569 (a5-weekly-planners), 12098 (planners-with-stickers), 13477 (9-x-11-monthly-planners), 13550 (monthly-planners), 14869 (softcover-planners). Count the floor of 15 after the copy check, before mkcat. Not the depot's academic-planners-2027-2028, which starts in mid 2027.",
+   "added": "2026-12-26"
+  },
+  {
+   "cat": "wildlife-calendars",
+   "cid": 300,
+   "status": "open",
+   "want": 20,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 5,
+   "belongs": "2027 wall calendars with wild animals: wolves, bears, owls, foxes, safari, polar bears",
+   "must": "calendar",
+   "must_title": "^(?!.*(husk|cat|kitten|dog|taxidermy))(?=.*2027)(?=.*(wolf|wolves|bear|owl|fox|elk|safari|wild|bunn|animal))(?=.*calendar)",
+   "queries": [
+    "2027 wildlife wall calendar",
+    "2027 wolf calendar",
+    "2027 bear fox owl animal wall calendar"
+   ],
+   "note": "Queued Dec. 26, 2026 by the 21:07 products run (step 11, no cell left open). Live category: 26 live, 9 clicks in Dec. 12 to 25, 17 per 100 a week (the calendars family: 6.8). Dry pick (three queries, four pages, titles and pictures read): 29 kept, about 18 left after huskies, kittens and other kinds are out. Several share a subject with a live page of another maker (owls, wolves, polar bears). copy_check.py flags these because a maker uses the same bullets for every subject: go by title and picture. Top-up: no mkcat, no move, no floor; publish what passes, stop at 60 live.",
+   "added": "2026-12-26"
+  },
+  {
+   "cat": "movie-and-tv-calendars",
+   "cid": 312,
+   "status": "open",
+   "want": 12,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 5,
+   "belongs": "2027 wall calendars of films, television series and their characters",
+   "must": "calendar",
+   "must_title": "^(?!.*(planner|government|desk|fat cats|holiday))(?=.*2027)(?=.*calendar)",
+   "queries": [
+    "2027 movie wall calendar official",
+    "2027 tv show calendar",
+    "2027 film calendar"
+   ],
+   "note": "Queued Dec. 26, 2026 by the 21:07 products run (step 11, no cell left open). Live category: 18 live, 12 clicks in Dec. 12 to 25, 33 per 100 a week. Dry pick (three queries, four pages, titles and pictures read): 21 kept, 9 real (B0H728KJPF, B0H2K1GTPR, B09M1DF9W1, B0GV4MTMK5, B0GV4Y6PJ2, B0GV4YK1LC, B0HH1RW8YZ, 154926530X, B0HF48V1GC); the title rule cannot tell a film calendar, so read the list. copy_check.py flags these because a maker uses the same bullets for every subject: go by title and picture. Top-up: no mkcat, no move, no floor; publish what passes, stop at 60 live.",
+   "added": "2026-12-26"
+  },
+  {
+   "cat": "flower-and-botanical-calendars",
+   "cid": 329,
+   "status": "open",
+   "want": 12,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 5,
+   "belongs": "2027 calendars with flowers, wildflowers or botanical art",
+   "must": "calendar",
+   "must_title": "^(?!.*planner)(?=.*2027)(?=.*(flower|floral|botanical|bouquet|butterfl|plants|bloom))(?=.*calendar)",
+   "queries": [
+    "2027 flower wall calendar",
+    "2027 botanical garden calendar",
+    "2027 wildflower calendar"
+   ],
+   "note": "Queued Dec. 26, 2026 by the 21:07 products run (step 11, no cell left open). Live category: 37 live, 9 clicks in Dec. 12 to 25, 12 per 100 a week. Dry pick (three queries, four pages, titles read against the live ones): 11 kept, 9 left after two planners. Pictures not compared yet: do that before fetch (B0GVGGJ4Q2 and B0GC7RX5BG are near live 12681 and 12690). copy_check.py flags these because a maker uses the same bullets for every subject: go by title and picture. Top-up: no mkcat, no move, no floor; publish what passes, stop at 60 live.",
+   "added": "2026-12-26"
+  },
+  {
+   "cat": "quote-calendars",
+   "cid": 314,
+   "status": "open",
+   "want": 12,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 5,
+   "belongs": "2027 calendars with a printed quote for each month or day; the page describes the quotes and promises nothing",
+   "must": "calendar",
+   "must_title": "(?=.*2027)(?=.*(quote|inspir|motivat|affirm|good vibes))(?=.*calendar)",
+   "queries": [
+    "2027 inspirational quotes wall calendar",
+    "2027 motivational calendar quotes",
+    "2027 affirmations calendar"
+   ],
+   "note": "Queued Dec. 26, 2026 by the 21:07 products run (step 11, no cell left open). Live category: 32 live, 8 clicks in Dec. 12 to 25, 12 per 100 a week. Dry pick (three queries, four pages, titles read against the live ones): 13 kept, about 8 left after color and year copies. Reject a listing that is sold on a mood or success promise. Pictures not compared yet. copy_check.py flags these because a maker uses the same bullets for every subject: go by title and picture. Top-up: no mkcat, no move, no floor; publish what passes, stop at 60 live.",
    "added": "2026-12-26"
   }
  ],
