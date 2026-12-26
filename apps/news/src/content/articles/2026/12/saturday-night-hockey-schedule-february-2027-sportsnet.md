@@ -101,7 +101,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [saturday-night-hockey-schedule-january-2027-sportsnet, toronto-maple-leafs-schedule-january-2027-game-times-tv-printable, nhl-stadium-series-2027-stars-golden-knights-att-stadium-february-20]
+related: [saturday-night-hockey-schedule-january-2027-sportsnet, saturday-night-hockey-schedule-march-2027-sportsnet, nhl-stadium-series-2027-stars-golden-knights-att-stadium-february-20]
 downloads:
   - group: "Saturday Night Hockey printables"
     title: "Saturday Night Hockey, February 2027"
