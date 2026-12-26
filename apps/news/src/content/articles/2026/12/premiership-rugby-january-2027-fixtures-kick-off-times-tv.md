@@ -68,7 +68,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [premiership-rugby-christmas-2026-fixtures-big-game-18-kick-off-times, champions-cup-round-3-2027-fixtures-kick-off-times-uk-us, six-nations-2027-fixtures-kick-off-times-uk-us-canada]
+related: [premiership-rugby-christmas-2026-fixtures-big-game-18-kick-off-times, super-league-2027-round-1-fixtures-kick-off-times-tv, six-nations-2027-fixtures-kick-off-times-uk-us-canada]
 assets:
   overlay: true
   kicker: "Premiership Rugby, January 2027"
