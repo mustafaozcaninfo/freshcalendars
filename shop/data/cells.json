@@ -4340,7 +4340,7 @@
   },
   {
    "cat": "weekly-pocket-planners",
-   "status": "open",
+   "status": "live",
    "want": 35,
    "from": "pocket-planners",
    "move_max": 20,
@@ -4364,12 +4364,17 @@
     "parent_id": 1,
     "subtitle": "2027 weekly planners in pocket and purse size, compared by size in inches, layout and months covered from each listing.",
     "meta_title": "2027 Weekly Pocket Planners"
-   }
+   },
+   "cid": 413,
+   "live": "2026-12-26",
+   "products": 36,
+   "new_products": 16,
+   "result": "20 moved from pocket-planners; 35 picked, 16 written; 15 copies, 2 refills, a 5 x 8 and a 2026-2027 planner taken out before the import"
   },
   {
    "cat": "letter-size-hourly-planners",
    "cid": 279,
-   "status": "open",
+   "status": "live",
    "want": 15,
    "min_price": 12,
    "per_brand": 3,
@@ -4383,12 +4388,16 @@
     "2027 weekly hourly planner letter size"
    ],
    "note": "Queued Dec. 26, 2026 by the managing session on the owner's order (\"add new products to the queue, do not let it run empty, researched\"). Live category: 22 live, 18 clicks in Dec. 12 to 25, 41 per 100 live a week (the planners family: 10.1). Full dry pick of Dec. 26 (three queries, titles read): 9 pass that no earlier open cell takes, 7 brands, 8 of them under sales rank 50,000. Top-up: no mkcat, no move, no floor; publish what passes, stop at 60 live, the depot's pages for this category counted.",
-   "added": "2026-12-26"
+   "added": "2026-12-26",
+   "live": "2026-12-26",
+   "products": 23,
+   "new_products": 1,
+   "result": "8 picked, 7 copies of live pages taken out before the import"
   },
   {
    "cat": "hourly-planners",
    "cid": 32,
-   "status": "open",
+   "status": "live",
    "want": 14,
    "min_price": 10,
    "per_brand": 3,
@@ -4402,12 +4411,16 @@
     "2027 weekly hourly planner vertical"
    ],
    "note": "Queued Dec. 26, 2026 by the managing session on the owner's order (\"add new products to the queue, do not let it run empty, researched\"). Live category: 35 live, 28 clicks in Dec. 12 to 25, 40 per 100 live a week (the planners family: 10.1). Full dry pick of Dec. 26 (three queries, titles read): 14 pass that no earlier open cell takes, 11 brands, 13 of them under sales rank 50,000. Top-up: no mkcat, no move, no floor; publish what passes, stop at 60 live, the depot's pages for this category counted.",
-   "added": "2026-12-26"
+   "added": "2026-12-26",
+   "live": "2026-12-26",
+   "products": 39,
+   "new_products": 4,
+   "result": "14 picked, 10 copies of live pages taken out before the import"
   },
   {
    "cat": "one-page-per-day-planners",
    "cid": 262,
-   "status": "open",
+   "status": "live",
    "want": 15,
    "min_price": 12,
    "per_brand": 3,
@@ -4421,7 +4434,11 @@
     "2027 daily planner hourly full page hardcover"
    ],
    "note": "Queued Dec. 26, 2026 by the managing session on the owner's order (\"add new products to the queue, do not let it run empty, researched\"). Live category: 45 live, 33 clicks in Dec. 12 to 25, 37 per 100 live a week (the planners family: 10.1). Full dry pick of Dec. 26 (three queries, titles read): 9 pass that no earlier open cell takes, 7 brands, 8 of them under sales rank 50,000. Top-up: no mkcat, no move, no floor; publish what passes, stop at 60 live, the depot's pages for this category counted.",
-   "added": "2026-12-26"
+   "added": "2026-12-26",
+   "live": "2026-12-26",
+   "products": 47,
+   "new_products": 2,
+   "result": "7 picked, 5 copies of live pages taken out before the import"
   },
   {
    "cat": "10-inch-digital-calendars-no-subscription",
