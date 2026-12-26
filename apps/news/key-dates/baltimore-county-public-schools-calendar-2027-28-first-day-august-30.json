@@ -1,0 +1,7 @@
+[
+  { "date": "2027-08-30", "label": "BCPS first day, grades 1-5, 6 and 9, 2027-28" },
+  { "date": "2027-11-25", "label": "BCPS Thanksgiving break (Nov. 25-26)" },
+  { "date": "2027-12-24", "label": "BCPS winter break (Dec. 24-31)" },
+  { "date": "2028-04-10", "label": "BCPS spring break (April 10-17)" },
+  { "date": "2028-06-12", "label": "BCPS last day of school if no emergency closures" }
+]
