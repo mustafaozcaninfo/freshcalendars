@@ -1,9 +1,9 @@
 ---
 title: "Publix Party Platters for New Year's Eve: Order 24 Hours Ahead"
-description: "Publix platters need 24 hours or more. Some ordered before noon Dec. 30 can be picked up any time Dec. 31. Order-by dates to Jan. 2 and a free PDF."
+description: "Publix platters need 24 hours or more. Some ordered before noon Dec. 30 can be picked up Dec. 31; stores close at 9 p.m. Order-by dates and free PDF."
 type: news
 publishedAt: "2026-12-24T14:50:00-05:00"
-updatedAt: "2026-12-24T14:50:00-05:00"
+updatedAt: "2026-12-26T13:23:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["publix party platters new years eve", "publix platters order ahead", "publix deli platter how far in advance", "publix new years eve 2026"]
@@ -18,7 +18,7 @@ assets:
     group: publix-new-years-eve-2026
     title: "Publix Party Platter Order-By Dates, New Year's 2026"
     subtitle: "The day to order and the day to cancel, for pickups Dec. 26 to Jan. 2"
-    note: "Source: Publix Super Markets, In-Store Pickup Platters FAQs, In-Store Pickup FAQ and Publix Store Status (updated Nov. 22, 2026), read Dec. 24, 2026. Dates are computed from Publix's rules. A date here does not confirm that pickup is offered that day."
+    note: "Source: Publix Super Markets, In-Store Pickup Platters FAQs, In-Store Pickup FAQ and Publix Store Status, read Dec. 26, 2026. Dates are computed from Publix's rules. A date here does not confirm that pickup is offered that day."
     description: "One-page table of the day to order a Publix platter and the day to cancel it, for pickup days Dec. 26, 2026, to Jan. 2, 2027."
     alt: "Printable table of Publix party platter order and cancel days for New Year's 2026 pickups from Dec. 26 to Jan. 2"
     data:
@@ -55,11 +55,12 @@ assets:
         - "Order before noon: some platters can be picked up any time the next day."
         - "Order after noon: the earliest pickup is after noon the next day."
         - "Some items may need more than 24 hours. Check the item description."
+        - "Stores close at 9 p.m. on New Year's Eve, Dec. 31."
         - "My store and pickup time: ______"
       unconfirmed:
-        - { label: "Platter prices and per-platter servings", why: "Not announced on the Publix pages read Dec. 24, 2026" }
-        - { label: "A New Year's Eve order cutoff from Publix", why: "Not announced on the Publix pages read Dec. 24, 2026" }
-        - { label: "Store hours on Dec. 31 and Jan. 1", why: "Not announced on the Publix pages read Dec. 24, 2026" }
+        - { label: "Platter prices and per-platter servings", why: "Not announced on the Publix pages read Dec. 26, 2026" }
+        - { label: "A New Year's Eve order cutoff from Publix", why: "Not announced on the Publix pages read Dec. 26, 2026" }
+        - { label: "New Year's Day store hours", why: "Not announced on the Publix pages read Dec. 26, 2026" }
 hero:
   src: ../../../../assets/news/publix-new-years-eve-2026-party-platters-order-24-hours-ahead/publix-new-years-eve-2026-party-platters-order-24-hours-ahead.webp
   alt: "Toasted club sandwich wedges on a wooden platter, a file photo for Publix party platters on New Year's Eve"
@@ -74,13 +75,13 @@ hero:
 summary:
   - "Publix says some orders, platters included, require notice of 24 hours or more, and tells shoppers to check the item description."
   - "Some platters ordered before noon can be picked up any time the next day; an order placed after noon can be picked up after noon the following day at the earliest."
-  - "Counted from that rule, the order day for any-time pickup of some platters on Thursday, Dec. 31 is Wednesday, Dec. 30, before noon."
+  - "Counted from that rule, the order day for any-time pickup of some platters on Thursday, Dec. 31 is Wednesday, Dec. 30, before noon. Stores close at 9 p.m. on Dec. 31 and have adjusted hours on Jan. 1, 2027 (times not announced)."
   - "Platters and cakes can be canceled up to 24 hours before the scheduled pickup time."
 faq:
   - q: "Is a Publix platter ordered on the afternoon of Dec. 30 too late for New Year's Eve?"
     a: "Not under the noon rule: the earliest pickup is after noon on Thursday, Dec. 31. An item whose description asks for more notice than 24 hours is a different case."
-  - q: "Are Publix stores open on Christmas Day for a platter order?"
-    a: "No. Publix says all stores close at 7 p.m. on Christmas Eve and are closed on Dec. 25. Its pages do not say whether an online order can be placed that day."
+  - q: "What time does Publix close on New Year's Eve?"
+    a: "All stores close at 9 p.m. on Thursday, Dec. 31, according to the Publix Store Status page. Publix does not give a latest platter pickup time, so choose one before the close."
   - q: "Can Publix cater a whole New Year's party?"
     a: "Publix points to catering consultants at select store locations for full-service catering. Ask whether your store is one of them."
 sources:
@@ -99,7 +100,6 @@ sources:
   - title: "Publix Store Status"
     url: "https://www.publix.com/status"
     publisher: "Publix Super Markets"
-    date: "2026-11-22"
 internalLinks:
   - href: "/when-is/new-years-eve/"
     label: "When is New Year's Eve?"
@@ -120,7 +120,7 @@ downloads:
 draft: false
 ---
 
-**Publix Super Markets says platters require notice of 24 hours or more, and some ordered before noon can be picked up any time the next day, which makes noon on Wednesday, Dec. 30 the mark for any-time pickup on Thursday, Dec. 31.** An order placed after noon that day can be collected after noon on New Year's Eve at the earliest. The Publix pages read Dec. 24, 2026, announce no New Year's order cutoff; the dates here are counted from its pickup rules.
+**Publix Super Markets says platters require notice of 24 hours or more, and some ordered before noon can be picked up any time the next day, which makes noon on Wednesday, Dec. 30 the mark for any-time pickup on Thursday, Dec. 31.** An order placed after noon that day can be collected after noon on New Year's Eve at the earliest. Stores close at 9 p.m. that night and have adjusted hours on Friday, Jan. 1, 2027, with times not announced. The Publix pages read Dec. 26, 2026, announce no New Year's order cutoff; the dates here are counted from its pickup rules.
 
 ## Publix platter order-by dates, Dec. 26 to Jan. 2
 
@@ -137,7 +137,7 @@ The latest order day is the day before pickup: order before noon if you want any
 | Fri., Jan. 1, 2027 | Thu., Dec. 31 | Thu., Dec. 31 |
 | Sat., Jan. 2, 2027 | Fri., Jan. 1 | Fri., Jan. 1 |
 
-A date in this grid does not confirm that your store offers pickup then. For Saturday, Dec. 26, the day before is Christmas, when stores are closed, and the Publix pages do not say whether an order can be placed or picked up around that day. A free one-page PDF has the same dates.
+A date in this grid does not confirm that your store offers pickup then. For Saturday, Dec. 26, the day before was Christmas, when stores were closed, and the Publix pages do not say whether an order could be placed that day. A free one-page PDF has the same dates.
 
 ## The noon rule for next-day platter pickup
 
@@ -158,7 +158,7 @@ If plans change, Publix says platters and cakes can be canceled up to 24 hours b
 
 ## Party platters Publix names on its holiday pages
 
-Publix's Holiday Shop and deli platter order pages, read Dec. 24, name these:
+Publix's Holiday Shop and deli platter order pages, read Dec. 26, name these:
 
 - **Seafood:** Seafood Claw Platter and Shrimp & Surimi Platter.
 - **Cheese and charcuterie:** Boar's Head Cheese Taster Platter, Jeweled Brie Platter, Mix and Mingle Charcuterie Box, and deli meat and cheese platters.
@@ -182,14 +182,15 @@ It is not a serving count for each named platter. Check the item you are orderin
 
 ## What Publix has not announced for New Year's Eve
 
-The Publix pages read Dec. 24, 2026, do not announce:
+The Publix pages read Dec. 26, 2026, do not announce:
 
 - platter prices
 - servings for each platter
 - a New Year's Eve order cutoff
-- store hours on Dec. 31 and Jan. 1
+- opening or closing times on New Year's Day, Friday, Jan. 1, 2027
+- a latest platter pickup time
 
-The [Publix Store Status page](https://www.publix.com/status), updated Nov. 22, covers Christmas only: "All stores will close at 7 p.m. on Christmas Eve and will be closed on Christmas Day, December 25." Confirm your store's holiday hours before you set a pickup time, and see our [Publix New Year's hours](/news/is-publix-open-new-years-day-2027-new-years-eve-hours/) story.
+The [Publix Store Status page](https://www.publix.com/status) says: "All stores will close at 9 p.m. on New Year's Eve and will have adjusted hours on New Year's Day." Publix does not give a latest platter pickup time, so choose a pickup time before the 9 p.m. close on Thursday, Dec. 31. For Jan. 1, confirm your store's hours, and see our [Publix New Year's hours](/news/is-publix-open-new-years-day-2027-new-years-eve-hours/) story.
 
 Christmas dinners follow their own lead time, covered in the [Publix Christmas dinner order-by dates](/news/publix-christmas-dinner-2026-holiday-meals-48-hours/). If you shop at another chain too, [Safeway's New Year's Eve tray deadlines](/news/safeway-new-years-eve-2026-order-by-dates-party-trays/) differ.
 
