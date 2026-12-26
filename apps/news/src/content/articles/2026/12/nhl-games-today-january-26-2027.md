@@ -87,7 +87,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [nhl-games-today-january-25-2027, sports-on-tv-today-january-26-2027, st-louis-blues-schedule-january-2027-game-times-tv-printable]
+related: [nhl-games-today-january-25-2027, sports-on-tv-today-january-26-2027, nhl-games-today-january-27-2027]
 draft: false
 ---
 

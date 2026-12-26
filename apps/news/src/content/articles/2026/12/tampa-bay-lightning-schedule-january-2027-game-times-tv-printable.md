@@ -82,7 +82,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [florida-panthers-schedule-january-2027-game-times-tv-printable, new-jersey-devils-schedule-january-2027-game-times-tv-printable, boston-bruins-schedule-january-2027-game-times-tv-printable]
+related: [florida-panthers-schedule-january-2027-game-times-tv-printable, new-jersey-devils-schedule-january-2027-game-times-tv-printable, nhl-games-today-february-3-2027]
 draft: false
 ---
 
