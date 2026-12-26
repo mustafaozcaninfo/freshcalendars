@@ -1130,6 +1130,9 @@ export const PUZZLE_HEROES: [string, string, string, string, string, string, str
   ["nyt-strands-hints-answers-january-6-2027-1039", "strands", "#0f2f3a", "#fca5a5", "Strands #1039 · Wed., Jan. 6, 2027", "Strands hints today", "Spangram and theme-word hints first, answers at the end.", "nyt-strands-january-6-a"],
   ["nyt-pips-hints-answers-january-6-2027", "pips", "#1e293b", "#fde68a", "Pips · Wed., Jan. 6, 2027", "Pips hints today", "Hints for Easy, Medium and Hard, placements at the end.", "nyt-pips-january-6-a"],
   ["nyt-spelling-bee-hints-answers-january-6-2027", "bee", "#1c1917", "#c4b5fd", "Spelling Bee · Wed., Jan. 6, 2027", "Spelling Bee hints", "Hint grid and two-letter list first, the word list at the end.", "nyt-bee-january-6-a"],
+  ["nyt-mini-crossword-answers-december-26-2026", "mini", "#2a1630", "#86efac", "NYT Mini · Sat., Dec. 26, 2026", "NYT Mini answers", "Saturday's 7-by-7 Mini: a hint for every clue, the filled grid at the end.", "nyt-mini-december-26-a"],
+  ["nyt-midi-crossword-answers-december-26-2026", "midi", "#13261f", "#c4b5fd", "NYT Midi · Sat., Dec. 26, 2026", "NYT Midi answers", "Sounds Good: clue hints and the theme explained, then the grid.", "nyt-midi-december-26-a"],
+  ["nyt-crossword-answers-december-26-2026", "crossword", "#141c2e", "#fca5a5", "NYT Crossword · Sat., Dec. 26, 2026", "NYT Crossword answers", "Boxing Day's Saturday grid: a hint for every clue, then the grid.", "nyt-crossword-december-26-a"],
 ];
 
 export async function buildHeroes5(only?: string): Promise<void> {

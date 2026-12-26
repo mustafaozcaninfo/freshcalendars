@@ -1,0 +1,1064 @@
+{
+ "editor": "Will Shortz",
+ "publicationDate": "2026-12-26",
+ "constructors": [
+  "Adam Aaronson"
+ ],
+ "width": 15,
+ "height": 15,
+ "cells": [
+  "S",
+  "K",
+  "I",
+  "C",
+  "A",
+  "P",
+  null,
+  null,
+  null,
+  "S",
+  "T",
+  "A",
+  "L",
+  "E",
+  "D",
+  "H",
+  "A",
+  "S",
+  "A",
+  "C",
+  "O",
+  "W",
+  null,
+  null,
+  "C",
+  "I",
+  "C",
+  "E",
+  "R",
+  "O",
+  "A",
+  "R",
+  "T",
+  "T",
+  "H",
+  "I",
+  "E",
+  "F",
+  null,
+  "O",
+  "L",
+  "D",
+  "G",
+  "A",
+  "G",
+  "S",
+  "M",
+  "I",
+  "T",
+  "E",
+  null,
+  "S",
+  "I",
+  "M",
+  "U",
+  "L",
+  "C",
+  "A",
+  "S",
+  "T",
+  "T",
+  "I",
+  "N",
+  "Y",
+  null,
+  "V",
+  "A",
+  "L",
+  "O",
+  "R",
+  null,
+  null,
+  "L",
+  "E",
+  "O",
+  "A",
+  "C",
+  "K",
+  null,
+  "M",
+  "E",
+  "N",
+  "L",
+  "O",
+  null,
+  "S",
+  "C",
+  "A",
+  "R",
+  "Y",
+  null,
+  null,
+  null,
+  "G",
+  "A",
+  "R",
+  "D",
+  "E",
+  "N",
+  "S",
+  "L",
+  "U",
+  "G",
+  "S",
+  null,
+  null,
+  null,
+  "B",
+  "O",
+  "R",
+  "D",
+  "E",
+  "R",
+  "S",
+  "T",
+  "A",
+  "T",
+  "E",
+  null,
+  null,
+  null,
+  "W",
+  "A",
+  "L",
+  "T",
+  "E",
+  "R",
+  "W",
+  "H",
+  "I",
+  "T",
+  "E",
+  null,
+  null,
+  null,
+  "B",
+  "A",
+  "R",
+  "D",
+  "S",
+  null,
+  "S",
+  "O",
+  "I",
+  "L",
+  "S",
+  null,
+  "A",
+  "S",
+  "S",
+  "E",
+  "S",
+  "C",
+  null,
+  null,
+  "B",
+  "O",
+  "R",
+  "N",
+  "E",
+  null,
+  "S",
+  "M",
+  "U",
+  "T",
+  "R",
+  "I",
+  "O",
+  "G",
+  "R",
+  "A",
+  "N",
+  "D",
+  "E",
+  null,
+  "S",
+  "H",
+  "A",
+  "K",
+  "E",
+  "E",
+  "N",
+  "D",
+  "P",
+  "I",
+  "N",
+  null,
+  "S",
+  "R",
+  "I",
+  "L",
+  "A",
+  "N",
+  "K",
+  "A",
+  "A",
+  "T",
+  "E",
+  "A",
+  "S",
+  "E",
+  null,
+  null,
+  "S",
+  "T",
+  "A",
+  "N",
+  "D",
+  "O",
+  "M",
+  "L",
+  "O",
+  "S",
+  "S",
+  "E",
+  "S",
+  null,
+  null,
+  null,
+  "S",
+  "W",
+  "E",
+  "A",
+  "T",
+  "Y"
+ ],
+ "clues": [
+  {
+   "direction": "Across",
+   "label": "1",
+   "text": "Snow cover?",
+   "cells": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "7",
+   "text": "Became tiresome",
+   "cells": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "13",
+   "text": "Goes ape",
+   "cells": [
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "15",
+   "text": "Illinois city named for a Roman orator",
+   "cells": [
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "16",
+   "text": "Criminal whose target might be framed?",
+   "cells": [
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "18",
+   "text": "Whoopee cushion, e.g.",
+   "cells": [
+    39,
+    40,
+    41,
+    42,
+    43,
+    44
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "19",
+   "text": "Deal a finishing blow",
+   "cells": [
+    45,
+    46,
+    47,
+    48,
+    49
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "20",
+   "text": "Double play?",
+   "cells": [
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "22",
+   "text": "Babylike",
+   "cells": [
+    60,
+    61,
+    62,
+    63
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "23",
+   "text": "Bravery against adversity",
+   "cells": [
+    65,
+    66,
+    67,
+    68,
+    69
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "24",
+   "text": "___ Castelli, pioneering New York gallery owner",
+   "cells": [
+    72,
+    73,
+    74
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "25",
+   "text": "\"Gadzooks!\"",
+   "cells": [
+    75,
+    76,
+    77
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "26",
+   "text": "Irish village that lent its name to a Silicon Valley city",
+   "cells": [
+    79,
+    80,
+    81,
+    82,
+    83
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "27",
+   "text": "Alarming",
+   "cells": [
+    85,
+    86,
+    87,
+    88,
+    89
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "29",
+   "text": "Creepy-crawlies found in beds",
+   "cells": [
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "31",
+   "text": "North Dakota, but not South Dakota",
+   "cells": [
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "32",
+   "text": "TV character who transforms \"from Mr. Chips into Scarface,\" per his creator",
+   "cells": [
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "33",
+   "text": "Some ancient lyrists",
+   "cells": [
+    135,
+    136,
+    137,
+    138,
+    139
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "34",
+   "text": "Mucks up",
+   "cells": [
+    141,
+    142,
+    143,
+    144,
+    145
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "35",
+   "text": "Chucklehead",
+   "cells": [
+    147,
+    148,
+    149
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "38",
+   "text": "Button that might pause play",
+   "cells": [
+    150,
+    151,
+    152
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "39",
+   "text": "Carried, as a pathogen",
+   "cells": [
+    155,
+    156,
+    157,
+    158,
+    159
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "40",
+   "text": "Blue lit",
+   "cells": [
+    161,
+    162,
+    163,
+    164
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "41",
+   "text": "What bends at Big Bend National Park",
+   "cells": [
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "44",
+   "text": "Come to an agreement, in a way",
+   "cells": [
+    175,
+    176,
+    177,
+    178,
+    179
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "45",
+   "text": "Double bass part that touches the floor",
+   "cells": [
+    180,
+    181,
+    182,
+    183,
+    184,
+    185
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "46",
+   "text": "Big exporter of tea",
+   "cells": [
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "48",
+   "text": "Chill",
+   "cells": [
+    195,
+    196,
+    197,
+    198,
+    199,
+    200
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "49",
+   "text": "Superfans, collectively",
+   "cells": [
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "50",
+   "text": "Red number",
+   "cells": [
+    210,
+    211,
+    212,
+    213,
+    214,
+    215
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "51",
+   "text": "Covered with beads",
+   "cells": [
+    219,
+    220,
+    221,
+    222,
+    223,
+    224
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "1",
+   "text": "California's tallest volcanic peak",
+   "cells": [
+    0,
+    15,
+    30,
+    45,
+    60,
+    75
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "2",
+   "text": "Like a well-deserved fate",
+   "cells": [
+    1,
+    16,
+    31,
+    46,
+    61,
+    76
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "3",
+   "text": "Cry of self-deprecation",
+   "cells": [
+    2,
+    17,
+    32,
+    47,
+    62,
+    77
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "4",
+   "text": "Characterized by snark",
+   "cells": [
+    3,
+    18,
+    33,
+    48,
+    63
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "5",
+   "text": "Bleed (for)",
+   "cells": [
+    4,
+    19,
+    34,
+    49
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "6",
+   "text": "Dish mashed with a pohaku ku'i 'ai",
+   "cells": [
+    5,
+    20,
+    35
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "7",
+   "text": "Rummage through",
+   "cells": [
+    9,
+    24,
+    39,
+    54,
+    69
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "8",
+   "text": "Bill collector",
+   "cells": [
+    10,
+    25,
+    40,
+    55
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "9",
+   "text": "Band with the 2020 #1 album \"Power Up\"",
+   "cells": [
+    11,
+    26,
+    41,
+    56
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "10",
+   "text": "Mandatory minimum",
+   "cells": [
+    12,
+    27,
+    42,
+    57,
+    72,
+    87,
+    102,
+    117
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "11",
+   "text": "Giant novelty ones might read \"for really big mistakes\"",
+   "cells": [
+    13,
+    28,
+    43,
+    58,
+    73,
+    88,
+    103
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "12",
+   "text": "Plastic bone, e.g.",
+   "cells": [
+    14,
+    29,
+    44,
+    59,
+    74,
+    89
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "14",
+   "text": "\"The Grand Budapest Hotel\" director",
+   "cells": [
+    21,
+    36,
+    51,
+    66,
+    81,
+    96,
+    111,
+    126,
+    141,
+    156,
+    171
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "17",
+   "text": "\"Like\" and, like, the like",
+   "cells": [
+    37,
+    52,
+    67,
+    82,
+    97,
+    112,
+    127,
+    142,
+    157,
+    172,
+    187
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "21",
+   "text": "Conjurers of night spirits?",
+   "cells": [
+    53,
+    68,
+    83,
+    98,
+    113,
+    128,
+    143,
+    158,
+    173,
+    188,
+    203
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "23",
+   "text": "Color en la bandera de México",
+   "cells": [
+    65,
+    80,
+    95,
+    110,
+    125
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "26",
+   "text": "Poké ___ (shops in Pokémon games)",
+   "cells": [
+    79,
+    94,
+    109,
+    124,
+    139
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "27",
+   "text": "Defining features of shutter-shade sunglasses",
+   "cells": [
+    85,
+    100,
+    115,
+    130,
+    145
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "28",
+   "text": "Babylike",
+   "cells": [
+    86,
+    101,
+    116,
+    131
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "29",
+   "text": "Go for it!",
+   "cells": [
+    93,
+    108,
+    123,
+    138
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "30",
+   "text": "Gate designed for selective access",
+   "cells": [
+    99,
+    114,
+    129,
+    144,
+    159
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "31",
+   "text": "Lines for readers",
+   "cells": [
+    107,
+    122,
+    137,
+    152,
+    167,
+    182,
+    197,
+    212
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "32",
+   "text": "Dug",
+   "cells": [
+    121,
+    136,
+    151,
+    166,
+    181,
+    196,
+    211
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "33",
+   "text": "Not fake it",
+   "cells": [
+    135,
+    150,
+    165,
+    180,
+    195,
+    210
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "35",
+   "text": "Gorman who was the first National Youth Poet Laureate",
+   "cells": [
+    147,
+    162,
+    177,
+    192,
+    207,
+    222
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "36",
+   "text": "Jewish harvest festival",
+   "cells": [
+    148,
+    163,
+    178,
+    193,
+    208,
+    223
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "37",
+   "text": "Hot, in more ways than one",
+   "cells": [
+    149,
+    164,
+    179,
+    194,
+    209,
+    224
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "39",
+   "text": "Nemeses",
+   "cells": [
+    155,
+    170,
+    185,
+    200,
+    215
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "40",
+   "text": "Jake Lacy's role on \"The White Lotus\"",
+   "cells": [
+    161,
+    176,
+    191,
+    206,
+    221
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "42",
+   "text": "Weighted or unweighted figs.",
+   "cells": [
+    168,
+    183,
+    198,
+    213
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "43",
+   "text": "\"All ___\"",
+   "cells": [
+    169,
+    184,
+    199,
+    214
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "44",
+   "text": "Topping on a Carolina-style burger",
+   "cells": [
+    175,
+    190,
+    205,
+    220
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "47",
+   "text": "Ronnie Milsap's \"___ Christmas\"",
+   "cells": [
+    189,
+    204,
+    219
+   ]
+  }
+ ]
+}
