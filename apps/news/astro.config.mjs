@@ -12,6 +12,9 @@ import { minifyHtmlDir } from "./src/lib/minify-html.mjs";
 import { stampPdfs } from "./src/lib/pdf-meta.mjs";
 import { buildSearchIndex } from "./src/lib/search-index.mjs";
 
+/** A check build writes placeholder pictures (src/lib/image-service.mjs). */
+const SKIP_IMAGES = process.env.NEWS_SKIP_IMAGES === "1";
+
 /** When this build started. The news sitemap's 48-hour window is cut at about this moment, so the
  *  audit measures "stories due" against it, not against its own (later) clock (09-NEWS-SITEMAP). */
 const BUILD_STARTED = new Date().toISOString();
@@ -34,6 +37,9 @@ const cleanBuildLeftovers = {
       // go live; cloudflare/deploy.sh refuses a build that carries this file.
       if (process.env.NEWS_INCLUDE_FUTURE === "1") await writeFile(path.join(data, "includes-future"), "scheduled stories included; never deploy\n");
       else await rm(path.join(data, "includes-future"), { force: true });
+      // Same for a check build without real pictures (NEWS_SKIP_IMAGES, src/lib/image-service.mjs).
+      if (SKIP_IMAGES) await writeFile(path.join(data, "images-skipped"), "placeholder images; never deploy\n");
+      else await rm(path.join(data, "images-skipped"), { force: true });
       for (const f of await readdir(out)) {
         if (f.endsWith(".mjs") || f === "chunks" || f === "collections") {
           await rm(path.join(out, f), { recursive: true, force: true });
@@ -133,6 +139,9 @@ export default defineConfig({
   output: "static",
   image: { service: { entrypoint: "./src/lib/image-service.mjs" } },
   outDir: "../../dist/news",
+  // Astro keeps every transformed image in the cache folder and reuses it. A check build's
+  // placeholders get their own folder, so a real build never picks one up.
+  ...(SKIP_IMAGES ? { cacheDir: "./node_modules/.astro-check" } : {}),
   compressHTML: true,
   build: {
     format: "directory",

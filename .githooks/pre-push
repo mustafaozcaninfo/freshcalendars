@@ -17,6 +17,10 @@ if [ "${FC_SKIP_AUDIT:-0}" != "1" ] && command -v pnpm >/dev/null; then
   if [ -n "$base" ] && [ -n "$(git diff --name-only "$base" HEAD -- apps/news packages/generator scripts | head -1)" ]; then
     echo "pre-push: building /news/ and running the audit (FC_SKIP_AUDIT=1 to skip)..."
     log=$(mktemp)
+    # No image cache here (a cloud session, a fresh clone): a real build would optimize every
+    # picture of the site and not finish, so the build writes placeholder pictures instead
+    # (NEWS_SKIP_IMAGES, apps/news/src/lib/image-service.mjs). The checks read no picture bytes.
+    if [ "$(find apps/news/node_modules/.astro/assets -type f 2>/dev/null | head -1000 | wc -l)" -lt 1000 ]; then export NEWS_SKIP_IMAGES=1; fi
     if ! { NEWS_INCLUDE_FUTURE=1 pnpm -s news:build && pnpm -s news:verify && pnpm -s news:seo-audit; } >"$log" 2>&1; then
       echo "pre-push: the audit failed, push stopped. Fix these, then push again:" >&2
       grep -E '^(FAIL|\s+· )|problem|rror' "$log" | grep -v '^PASS' | head -25 >&2

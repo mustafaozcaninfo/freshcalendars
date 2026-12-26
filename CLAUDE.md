@@ -28,6 +28,7 @@ A branch and pull request are still welcome for large or risky changes (shared c
 pnpm install                 # once per clone
 pnpm test                    # unit tests
 pnpm news:build              # builds dist/news; schema errors in frontmatter fail here
+pnpm news:check              # build + verify + seo-audit with placeholder pictures and scheduled stories: the desks' check, minutes on a cold image cache; never deployed, and news:serve shows no pictures after it (run news:build for those)
 pnpm news:verify             # links, H1, orphans, build leftovers
 pnpm news:seo-audit          # SEO and writing rules (all checks must PASS)
 pnpm news:abbrev             # 1-second check of changed stories, no build: abbreviations and the audit's writing rules (banned words, superlatives, em dashes, "not X but Y"); also the first step of the pre-push hook
