@@ -81,13 +81,13 @@
    "2560 x 1600 touchscreen, given as 17.35 inches in the bullets",
    "Listed as a subscription-free smart calendar",
    "ARZOPA App merges Google, iCloud, Outlook and Cozi calendars",
-   "AI inputs create events and meal plans from a fridge photo",
+   "AI inputs create events and tasks, and a meal plan from a fridge photo",
    "Light sensor auto-brightness, sleep mode and auto rotation"
   ],
   "specs": [
    [
     "Type",
-    "Touchscreen family planner, model C1 PRO"
+    "Touchscreen family planner, model C1 PRO, 16.1 x 10.6 in"
    ],
    [
     "Screen",
@@ -115,7 +115,7 @@
    ],
    [
     "Not stated",
-    "Storage, power adapter details, dimensions"
+    "Storage, power adapter details"
    ]
   ],
   "sections": [
@@ -125,11 +125,11 @@
    },
    {
     "h": "Who should skip the C1 PRO",
-    "p": "It does not state storage size or outer dimensions, and beyond saying to plug in it gives no power details. Yahoo is not named among its calendar sources. People who dislike app-based features should note that linking calendars and AI input run through the ARZOPA App."
+    "p": "The listing does not state storage size, and beyond saying to plug in it gives no power details. Yahoo is not named among its calendar sources. People who dislike app-based features should note that linking calendars and AI input run through the ARZOPA App."
    },
    {
     "h": "Is the ARZOPA calendar 17.3 or 17.35 inches?",
-    "p": "The title gives 17.3 inches and one bullet gives 17.35 inches for the same touchscreen, at 2560 x 1600. The listing does not state the size of the frame around it, so it cannot tell you the space it needs."
+    "p": "The title gives 17.3 inches and one bullet gives 17.35 inches for the same touchscreen, at 2560 x 1600. The size field lists the calendar at 16.1 in wide by 10.6 in high, and those are the figures to measure your wall or desk against."
    }
   ],
   "questions": [
@@ -139,7 +139,7 @@
    },
    {
     "h": "What does the ARZOPA calendar's light sensor do?",
-    "p": "The listing states a light sensor for auto-brightness on the 17.35 inch touchscreen, alongside a smart sleep mode and auto rotation for portrait and landscape. It gives no brightness range or sleep schedule. Wall-mounted and desktop placement use included accessories, which are not itemized."
+    "p": "The listing states a light sensor for auto-brightness on the 17.35 inch touchscreen, alongside a smart sleep mode and auto rotation for portrait and landscape. It gives no brightness range or sleep schedule. Wall-mounted and desktop placement use included accessories, and the title names a desk stand."
    }
   ]
  },
@@ -231,7 +231,7 @@
   "specs": [
    [
     "Type",
-    "E-paper meeting room scheduler"
+    "E-paper meeting room scheduler, 5.63 x 4.1 x 0.44 in"
    ],
    [
     "Screen",
@@ -259,7 +259,7 @@
    ],
    [
     "Not stated",
-    "Subscription terms, charging cable, Wi-Fi requirements, dimensions"
+    "Subscription terms, charging cable, Wi-Fi requirements"
    ]
   ],
   "sections": [
@@ -364,7 +364,7 @@
   "subtitle": "A retro split-flap desk clock with a cat card that flips every second, a pause button for it, and USB-C power.",
   "meta_title": "Cat Flip Clock With Seconds Panel, USB-C Power",
   "meta_description": "Cat flip clock with a card that flips each second, a pause mode, USB-C power and up to 3H time memory. Spec table from the listing's facts.",
-  "summary": "With USB-C power and up to 3H time memory, this retro clock flips a cat card once a second in its seconds panel. The SECONDS button pauses the cat while hours and minutes keep going. The listing gives no dimensions.",
+  "summary": "With USB-C power and up to 3H time memory, this retro clock flips a cat card once a second in its seconds panel. The SECONDS button pauses the cat while hours and minutes keep going. The listed dimensions are 8 x 3.5 x 1.5 in; the hour format is not stated.",
   "highlights": [
    "A cat flip card moves once every second in its panel",
    "SECONDS button pauses the cat while the time stays on",
@@ -375,7 +375,7 @@
   "specs": [
    [
     "Type",
-    "Split-flap desk clock"
+    "Split-flap desk clock, 8 x 3.5 x 1.5 in"
    ],
    [
     "Seconds",
@@ -395,7 +395,7 @@
    ],
    [
     "Not stated",
-    "Dimensions, adapter included, hour format, alarm"
+    "Adapter included, hour format, alarm"
    ]
   ],
   "sections": [
@@ -405,11 +405,11 @@
    },
    {
     "h": "Think twice about the cat panel if",
-    "p": "A card flipping every second is constant motion; the listing offers a quiet mode but no sound figure. It also needs a USB-C power source, and the listing does not state that an adapter comes with it. Dimensions are missing too."
+    "p": "A card flipping every second is constant motion; the listing offers a quiet mode but no sound figure. It also needs a USB-C power source, and the listing does not state that an adapter comes with it. The hour format is missing too."
    },
    {
     "h": "Can the flipping cat on this clock be stopped?",
-    "p": "Yes, pressing the SECONDS button pauses the cat card while the hour and minute panels keep displaying the time. The maker calls this quiet mode in the title. You can restart the cat display when you want it. The hours and minutes are unaffected."
+    "p": "Yes, pressing the SECONDS button pauses the cat card while the hour and minute panels keep displaying the time. The maker calls this quiet mode in the title. You can restart the cat display when you want it. The listing does not say whether the pause stays set after a power cut."
    }
   ],
   "questions": [
@@ -430,7 +430,7 @@
   "subtitle": "A black mechanical flip tabletop clock from La Crosse Technology with quartz timekeeping, a 5-hour timer and seconds switch.",
   "meta_title": "La Crosse 536-526B Rollins Mechanical Flip Clock",
   "meta_description": "La Crosse Rollins 536-526B black flip clock: quartz, 5-hour timer, seconds off switch, 3-hour power backup. Spec table from the listing.",
-  "summary": "The La Crosse Rollins 536-526B is a black mechanical flip clock that adds a 5-hour timer and a switch to turn the seconds off. It lists a 3-hour backup for power blips. The listing does not give its size or say how it is powered day to day.",
+  "summary": "The La Crosse Rollins 536-526B is a black mechanical flip clock that adds a 5-hour timer and a switch to turn the seconds off. It lists a 3-hour backup for power blips. It is listed at 6.77 x 3.13 x 1.5 in, and the listing does not say how it is powered day to day.",
   "highlights": [
    "Model 536-526B, a mechanical flip analog quartz tabletop clock",
    "5-hour timer that the maker suggests for tasks",
@@ -441,7 +441,7 @@
   "specs": [
    [
     "Type",
-    "Mechanical flip tabletop clock"
+    "Mechanical flip tabletop clock, 6.77 x 3.13 x 1.5 in"
    ],
    [
     "Model",
@@ -465,7 +465,7 @@
    ],
    [
     "Not stated",
-    "Dimensions, power source, AM/PM format"
+    "Power source, AM/PM format"
    ]
   ],
   "sections": [
@@ -475,7 +475,7 @@
    },
    {
     "h": "Gaps in the Rollins listing",
-    "p": "No measurements are given, which makes it hard to plan shelf space. The listing speaks of power blips but never states whether the clock plugs in or uses batteries. Nor is the time format mentioned, so check the product images for AM/PM markings."
+    "p": "The bullets give no measurements; the dimension fields put the clock at 6.77 inches long, 3.13 inches high and 1.5 inches wide. The listing speaks of power blips but never states whether the clock plugs in or uses batteries. Nor is the time format mentioned, so check the product images for AM/PM markings."
    },
    {
     "h": "Does the La Crosse Rollins have a timer?",
@@ -545,7 +545,7 @@
    },
    {
     "h": "Battery rule for the Qryselen clock",
-    "p": "The listing is specific here: use a carbon-zinc battery only, as other batteries may cause irregular flipping or damage the mechanism. If your drawer holds alkaline D cells, read the manual before fitting one. An alarm is not mentioned in the listing."
+    "p": "The listing is specific here: use a carbon-zinc battery only, as other batteries may cause irregular flipping or damage the mechanism. If your drawer holds only alkaline D cells, plan to buy a carbon-zinc one. An alarm is not mentioned in the listing."
    },
    {
     "h": "How do you set the time on the Qryselen flip clock?",
@@ -559,7 +559,7 @@
    },
    {
     "h": "Will the Qryselen clock fit a narrow shelf?",
-    "p": "The base is listed at 5.91 x 3.15 in and the clock at 8.07 in wide by 5.51 in high, so the body is wider than the base. Measure for the 8.07 in width, and check the shelf depth against the 3.15 in base figure. An overall depth for the clock is not stated."
+    "p": "The base is listed at 5.91 x 3.15 in and the clock at 8.07 in wide by 5.51 in high, so the body is wider than the base. Measure for the 8.07 in width, and check the shelf depth against the 3.15 in base figure. The dimension fields list 3.1 x 1.5 x 5.5 inches without saying which figure is the depth."
    }
   ]
  },
@@ -605,7 +605,7 @@
    ],
    [
     "Not stated",
-    "Alarm, weight, color"
+    "Alarm, wall hardware, battery life"
    ]
   ],
   "sections": [
@@ -615,11 +615,11 @@
    },
    {
     "h": "Setting quirk on the Betus clock",
-    "p": "The listing advises setting the time one minute ahead to compensate for the clock's mechanism. Anyone who wants to set the exact minute and forget it should know that. No color is named in the listing. Weight is missing as well."
+    "p": "The listing advises setting the time one minute ahead to compensate for the clock's mechanism. Anyone who wants to set the exact minute and forget it should know that. The listed color is black and the listed weight is 1.75 pounds."
    },
    {
     "h": "Can the Betus flip clock hang on a wall?",
-    "p": "Yes, the listing states there is a hole in the back for wall mounting. It does not say a hook or screw is supplied, and it gives no weight, so choose wall hardware with care. A shelf works too, according to the title."
+    "p": "Yes, the listing states there is a hole in the back for wall mounting. It does not say a hook or screw is supplied, and it lists the weight as 1.75 pounds, so choose wall hardware to match. A shelf works too, according to the title."
    }
   ],
   "questions": [

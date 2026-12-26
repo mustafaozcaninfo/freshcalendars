@@ -6,7 +6,7 @@
   "subtitle": "A La Crosse weather station with a color LCD, atomic self-set time and calendar, alarm and a wireless outdoor sensor.",
   "meta_title": "La Crosse Atomic Weather Station With Color LCD",
   "meta_description": "La Crosse color weather station with atomic time and calendar, outdoor sensor and 10 minute snooze. Spec table from the listing and its gaps.",
-  "summary": "This La Crosse atomic clock weather station lists a 300 ft transmission range in its title, though its bullets give the included sensor 330 ft without obstructions. It self-sets time and calendar and shows indoor and outdoor readings on a color LCD. Screen size is not stated.",
+  "summary": "This La Crosse atomic clock weather station lists a 300 ft transmission range in its title, though its bullets give the included sensor 330 ft without obstructions. It self-sets time and calendar and shows indoor and outdoor readings on a color LCD. No usable screen size is stated.",
   "highlights": [
    "Atomic self-set time and calendar with daylight saving time reset",
    "Color forecast icons with tendency indicators",
@@ -41,17 +41,17 @@
    ],
    [
     "Not stated",
-    "Screen size, whether batteries are included, unit dimensions"
+    "Usable screen size, whether batteries are included, sensor power"
    ]
   ],
   "sections": [
    {
     "h": "Who the La Crosse color station suits",
-    "p": "It is for someone who wants the date and time set by radio signal along with weather readings in one unit. The listing states color forecast icons, indoor and outdoor temperature in Fahrenheit or Celsius with humidity, MIN and MAX records, customizable alerts and an alarm. A weather-resistant outdoor sensor is included, and the adapter gives the full feature display."
+    "p": "It is for someone who wants an atomic clock that sets its own time and calendar, along with weather readings in one unit. The listing states color forecast icons, indoor and outdoor temperature in Fahrenheit or Celsius with humidity, MIN and MAX records, customizable alerts and an alarm. A weather-resistant outdoor sensor is included, and the adapter gives the full feature display."
    },
    {
     "h": "What to weigh before choosing the weather station",
-    "p": "The listing calls for a 5V power adapter for the full feature display, so plan on an outlet. On battery power alone, the backlight comes on only temporarily, on demand. The range figure differs between the title, 300 feet, and the bullet, 330 ft without obstructions. No range through walls and no screen size are stated."
+    "p": "The listing calls for a 5V power adapter for the full feature display, so plan on an outlet. On battery power alone, the backlight comes on only temporarily, on demand. The range figure differs between the title, 300 feet, and the bullet, 330 ft without obstructions. The fields list the unit at 8.34 x 5.48 x 1.03 inches and a size of 34 Inch, which cannot be its screen, so no usable screen size is stated."
    },
    {
     "h": "Does the La Crosse station need to be plugged in?",
@@ -61,7 +61,7 @@
   "questions": [
    {
     "h": "How far can the outdoor sensor be from the La Crosse display?",
-    "p": "The bullet for the included weather-resistant sensor says 330 ft with no obstructions, while the product title says 300 feet. Both figures come from the listing, the higher one is stated for a clear path, and no range through walls is given."
+    "p": "The bullet for the included weather-resistant sensor says 330 ft with no obstructions, while the product title says 300 feet. The listing does not explain the difference, gives no range through walls and does not say how the sensor is powered."
    },
    {
     "h": "Does this atomic weather station show the date?",
@@ -76,7 +76,7 @@
   "subtitle": "A battery La Crosse atomic clock with day, month and weekday, a forecast and outdoor temperature from a wireless sensor.",
   "meta_title": "La Crosse 512-65937 Atomic Clock With Calendar",
   "meta_description": "La Crosse 512-65937 atomic clock: full calendar, 7 US time zones, 12 hour forecast, no backlight. Spec table from the listing and its gaps.",
-  "summary": "The La Crosse 512-65937 is an atomic clock with a full calendar and 7 US time zones, plus a 12 hour forecast and outdoor temperature. It runs on batteries that are not included and has no backlight, so the listing advises viewing in natural room light. Its dimensions are not stated.",
+  "summary": "The La Crosse 512-65937 is an atomic clock with a full calendar and 7 US time zones, plus a 12 hour forecast and outdoor temperature. It runs on batteries that are not included and has no backlight, so the listing advises viewing in natural room light. It is listed at 11 x 8.54 x 1.5 in.",
   "highlights": [
    "Full calendar showing day, month and weekday",
    "Atomic self-set time with daylight saving resets you can switch off",
@@ -115,7 +115,7 @@
    ],
    [
     "Not stated",
-    "Clock dimensions, screen size, mounting method"
+    "Screen size, digit height, mounting method"
    ]
   ],
   "sections": [
@@ -125,7 +125,7 @@
    },
    {
     "h": "Who should skip this unlit atomic clock",
-    "p": "A bedroom user who wants to read the time in the dark should look elsewhere, because the listing states there is no backlight. The batteries, two AA for the clock and two for the sensor, are not included. The maker also notes the forecast says to allow 7-10 days of calibration for accuracy."
+    "p": "A bedroom user who wants to read the time in the dark should look elsewhere, because the listing states there is no backlight. The batteries, two AA for the clock and two for the sensor, are not included. The maker also says to allow 7-10 days for the forecast to calibrate."
    },
    {
     "h": "How long before the forecast on this clock settles in?",
@@ -150,7 +150,7 @@
   "subtitle": "A Geevon atomic clock with date, weekday, moon phase, indoor and outdoor temperature and a wireless sensor.",
   "meta_title": "Geevon 8.8 in Atomic Clock With Calendar",
   "meta_description": "Geevon 8.8 in atomic clock: WWVB setting, 8 time zones, 200 ft sensor, adapter plus battery backup. Spec table from the listing and gaps.",
-  "summary": "Geevon's 8.8 inch atomic clock shows the date, weekday, moon phase and indoor and outdoor temperature on an LCD with 1.77 inch digits. It sets itself from the WWVB signal across 8 time zones. Its AAA batteries are not included, and the case depth is not stated.",
+  "summary": "Geevon's 8.8 inch atomic clock shows the date, weekday, moon phase and indoor and outdoor temperature on an LCD with 1.77 inch digits. It sets itself from the WWVB signal across 8 time zones. Its AAA batteries are not included, and the case is listed at 7.87 x 7.75 x 1.77 in.",
   "highlights": [
    "Receives WWVB signals daily and handles daylight saving time",
    "8.8 inch LCD with 1.77 inch digits and 3 backlight levels",
@@ -185,7 +185,7 @@
    ],
    [
     "Not stated",
-    "Case dimensions, weight"
+    "Sensor temperature limits, sensor weather resistance, backup battery life"
    ]
   ],
   "sections": [
@@ -195,7 +195,7 @@
    },
    {
     "h": "What to know before buying the Geevon clock",
-    "p": "A permanent backlight works only with the included AC adapter; on batteries it lights briefly. Batteries for the main unit and sensor are not included. The sensor range of 200 ft applies to open areas, and the listing does not give the clock's depth or weight."
+    "p": "A permanent backlight works only with the included AC adapter; on batteries it lights briefly. Batteries for the main unit and sensor are not included. The sensor range of 200 ft applies to open areas, and the clock is listed at 1.77 inches deep."
    },
    {
     "h": "Can the backlight stay on all night on this clock?",
@@ -255,7 +255,7 @@
    ],
    [
     "Not stated",
-    "Time zones covered, depth, weight"
+    "Time zones covered, battery life, weight"
    ]
   ],
   "sections": [
@@ -290,7 +290,7 @@
   "subtitle": "A Geevon color VA display atomic clock with date, indoor temperature and humidity, moon phase and two USB ports.",
   "meta_title": "Geevon 6 in Atomic Clock With 2 USB Ports",
   "meta_description": "Geevon 6 in atomic clock: 7 time zones, calendar, humidity, moon phase, 2 USB charging ports, AC adapter. Spec table from the listing.",
-  "summary": "Two USB ports set this Geevon atomic clock apart, along with a 6-inch color VA display showing time, date, day, indoor temperature, humidity and moon phase. It covers 7 time zones and runs from an included AC adapter. The listing does not state outer dimensions.",
+  "summary": "Two USB ports set this Geevon atomic clock apart, along with a 6-inch color VA display showing time, date, day, indoor temperature, humidity and moon phase. It covers 7 time zones and runs from an included AC adapter. The clock itself is listed at 6.3 x 4.7 x 1.5 in.",
   "highlights": [
    "Syncs overnight with the WWVB function on and follows daylight saving",
    "7 time zones from AST to HST",
@@ -325,7 +325,7 @@
    ],
    [
     "Not stated",
-    "Outer dimensions, USB output rating, whether batteries are included"
+    "USB output rating, digit height, whether batteries are included"
    ]
   ],
   "sections": [
@@ -409,7 +409,7 @@
    },
    {
     "h": "Details to confirm on the TIMETEK",
-    "p": "The listing says battery-operated but does not give the number or size of batteries or say whether they are included. Digit height and a backlight are not mentioned. Atomic sync depends on reception conditions, in the maker's own wording. A contact email is listed for questions."
+    "p": "The listing says battery-operated but does not give the number or size of batteries or say whether they are included. Digit height and a backlight are not mentioned. The clock is listed at 10.68 x 7.52 x 1.5 in, so the 13 inch in the title is not its width. Atomic sync depends on reception conditions, in the maker's own wording. A contact email is listed for questions."
    },
    {
     "h": "Does the TIMETEK atomic clock need a phone or app?",
@@ -434,7 +434,7 @@
   "subtitle": "A La Crosse Technology curved atomic clock (BBB86118-INT) with calendar, moon phase, indoor and wireless outdoor temperature.",
   "meta_title": "La Crosse Curved Atomic Clock With Moon Phase",
   "meta_description": "La Crosse BBB86118-INT: curved atomic clock, calendar, moon phase, 7 time zones, outdoor sensor, wall or easel. Specs from the listing.",
-  "summary": "With 7 time zones, atomic time and date and a moon phase display, the La Crosse Technology BBB86118-INT is a gunmetal black curved clock that hangs or stands on an easel. It reads indoor and outdoor temperature. The listing does not state its size.",
+  "summary": "With 7 time zones, atomic time and date and a moon phase display, the La Crosse Technology BBB86118-INT is a gunmetal black curved clock that hangs or stands on an easel. It reads indoor and outdoor temperature. The listing gives 12.19 x 11.8 in as its size but no digit height.",
   "highlights": [
    "Atomic time and date, with DST on or off option",
    "Calendar showing day, month and date (weekday)",
@@ -473,7 +473,7 @@
    ],
    [
     "Not stated",
-    "Overall size, digit height, backlight"
+    "Digit height, backlight, sensor water resistance"
    ]
   ],
   "sections": [
@@ -483,7 +483,7 @@
    },
    {
     "h": "Batteries and format on the BBB86118",
-    "p": "The clock needs 3 AA alkaline batteries and the sensor 2 more, none included. The listing gives a 12 hour time mode and names no other time format. It does not state the size of the clock or its digits."
+    "p": "The clock needs 3 AA alkaline batteries and the sensor 2 more, none included. The listing gives a 12 hour time mode and names no other time format. The clock is listed at 12.19 x 11.8 x 1.5 in, and the digit height is not stated."
    },
    {
     "h": "Does the La Crosse clock work in Alaska or Hawaii time?",
@@ -547,7 +547,7 @@
    ],
    [
     "Not stated",
-    "Depth, temperature range, weight"
+    "Temperature range, weight"
    ]
   ],
   "sections": [
@@ -581,7 +581,7 @@
   "link_title": "KMMKGG 18.44 Inch Atomic Clock",
   "subtitle": "An 18.44 inch rechargeable atomic clock with USB-C charging, automatic backlight, date, indoor temperature, alarms and a timer.",
   "meta_title": "18.44 Inch Rechargeable Atomic Wall Clock",
-  "meta_description": "KMMKGG 18.44 inch atomic clock: USB-C recharge, auto backlight, 3 alarms, timer, date and temperature. Specs and a digit-size mismatch noted.",
+  "meta_description": "KMMKGG 18.44 inch atomic clock: USB-C recharge, auto backlight, 3 alarm settings, timer, date and temperature. Specs and a digit-size mismatch noted.",
   "summary": "KMMKGG's 18.44 inch atomic clock charges by the included USB-C cable and lights its screen when the room darkens. It adds date, indoor temperature, 3 alarm settings and a timer. The listing gives the digits as 6 inches in one place and 7 in another.",
   "highlights": [
    "Sets itself from NIST's Colorado atomic signal",
@@ -621,7 +621,7 @@
    ],
    [
     "Not stated",
-    "Time zones, adapter, weight, depth"
+    "Time zones, wall adapter, weight"
    ]
   ],
   "sections": [
@@ -631,11 +631,11 @@
    },
    {
     "h": "Check these points on the KMMKGG listing",
-    "p": "The digit height does not agree: the title says 6 inch numbers, while a bullet says 7-inch tall digits. The listing names no time zones and does not say whether a wall adapter is included with the USB-C cable. Charge life is the maker's figure."
+    "p": "The digit height does not agree: the title says 6 inch numbers, while a bullet says 7-inch tall digits. The listing names no time zones and does not say whether a wall adapter is included with the USB-C cable. The clock is listed at 16.93 x 7.09 x 1.5 in, so the 18.44 inch in the title is not its width. Charge life is the maker's figure."
    },
    {
     "h": "Does the KMMKGG clock light up at night?",
-    "p": "The listing says the LCD activates a soft backlight automatically when the room darkens. It does not say whether that can be switched off, how bright it is, or how it affects the stated charge life. Full accuracy is the maker's claim, with no figure given."
+    "p": "The listing says the LCD activates a soft backlight automatically when the room darkens. It does not say whether that can be switched off, how bright it is, or how it affects the stated charge life. The maker claims 100% accurate time."
    }
   ],
   "questions": [

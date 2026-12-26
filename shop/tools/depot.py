@@ -170,12 +170,12 @@ def held(): return ac.load(STATUS, {}).get('state') != 'released'
 
 def pcheck(files):
     """product_apply.py's check, with the listing taken from the local pick instead of the shop."""
-    import product_apply as pa
-    X = {d['asin']: d for d in json.load(open(LOCAL / 'picks.json'))}; bad = n = rej = 0; seen = {}
+    import batch, product_apply as pa
+    X = {d['asin']: d for d in json.load(open(LOCAL / 'picks.json'))}; now = ac.load(LOCAL / 'depot-now.json', {}); bad = n = rej = 0; seen = {}
     for f in files:
         for d in json.load(open(f)):
             if d.get('reject'): rej += 1; continue
-            x = X.get(d.get('asin')); o = {'title': x['title'], 'features': x['bullets']} if x else None
+            x = X.get(d.get('asin')); o = {'title': x['title'], 'features': x['bullets'] + [batch.facts(now.get(x['asin']) or {}) or '']} if x else None   # the field line batch.py adds at release
             e = pa.check(d, {'offers': [o]}) if x else ['unknown asin']
             if len(d.get('questions') or []) != 2: e.append('needs exactly 2 questions')
             t = (d.get('title') or '').lower()

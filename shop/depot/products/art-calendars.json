@@ -209,7 +209,7 @@
   "questions": [
    {
     "h": "How much wall space does the British Library 2027 calendar need?",
-    "p": "Open, it measures 12 x 24 in according to the listing, so plan for a clear spot of that size. Closed, it is a 12 x 12 in square. The listing calls this a prominent wall display size, and it does not state the thickness or how the calendar is meant to be hung."
+    "p": "Open, it measures 12 x 24 in according to the listing, so plan for a clear spot of that size. Closed, it is a 12 x 12 in square. The listing calls this a prominent wall display size, and its dimensions field gives a thickness of 0.2 inches. It does not state how the calendar is meant to be hung."
    },
    {
     "h": "Is this manuscripts calendar made from certified paper?",
@@ -627,7 +627,7 @@
    },
    {
     "h": "What the Art Deco calendar listing does not cover",
-    "p": "Holidays, paper type and paper weight are not mentioned. The listing also gives only the 29 x 29 cm size and does not say how tall the calendar is once opened on the wall, or how big each day box is for writing."
+    "p": "Holidays, paper type and paper weight are not mentioned. The listing also gives only one size, 29 x 29 cm or 11.4 x 11.4 inches, and does not say how tall the calendar is once opened on the wall, or how big each day box is for writing."
    },
    {
     "h": "How does the Claire Coxon calendar hang and flip?",
@@ -637,7 +637,7 @@
   "questions": [
    {
     "h": "How big is the Claire Coxon Art Deco calendar when opened?",
-    "p": "The listing does not state the open size. It gives 29cm x 29cm and calls this a large square format with generous space to note appointments, birthdays and reminders. No inch measurement is given, so compare the metric figure with your wall spot."
+    "p": "The listing does not state the open size. It gives 29cm x 29cm and calls this a large square format with generous space to note appointments, birthdays and reminders. The size field puts the same square at 11.4 x 11.4 inches, so compare that with your wall spot."
    },
    {
     "h": "Is the Claire Coxon artwork original?",
@@ -915,11 +915,11 @@
   "sections": [
    {
     "h": "Who the Grupo Erik desk calendar is for",
-    "p": "It fits a desk, shelf or worktop where a wall calendar will not go. The listing states 12 Van Gogh masterpieces, a month-to-view layout with two calendar grids, room for appointments, birthdays and deadlines, and wire-o binding that the maker says stands firmly and flips easily. Six languages and a matching card box make it a gift option the maker mentions for Christmas or birthdays."
+    "p": "It fits a desk, shelf or worktop where a wall calendar will not go. The listing states 12 Van Gogh masterpieces, a month-to-view layout with two calendar grids, room for appointments, birthdays and deadlines, and wire-o binding that the maker says stands firmly and flips easily. Six languages and a graphic card box make it a gift option the maker mentions for Christmas or birthdays."
    },
    {
     "h": "Limits of the desk-size Van Gogh calendar",
-    "p": "At 7.7 x 6.5 in, the grid is compact, and the listing does not say how big each date is. The paper is gloss, and the listing does not say which pens write on it. No holidays and no painting titles are mentioned."
+    "p": "At 7.7 x 6.5 in, the calendar is compact, and the listing does not say how big each date is. The paper is gloss, and the listing does not say which pens write on it. No holidays and no painting titles are mentioned."
    },
    {
     "h": "What does the Grupo Erik calendar box look like?",
@@ -993,7 +993,7 @@
    },
    {
     "h": "Does the Country Blessings calendar start weeks on Sunday?",
-    "p": "Yes, the listing states a Sunday start on the wall grid. The calendar covers twelve months beginning 1/1/2027, and no months from the year before are mentioned. The listing calls it a standard twelve-month calendar. The maker calls the grid layout spacious and meant for easy date tracking."
+    "p": "Yes, the listing states a Sunday start on the wall grid. The calendar covers twelve months beginning 1/1/2027, and no months from the year before are mentioned. The maker calls the grid layout spacious and meant for easy date tracking."
    }
   ],
   "questions": [
@@ -1133,7 +1133,7 @@
    },
    {
     "h": "How big are the daily boxes on the Coconut Tree calendar?",
-    "p": "The listing gives 1.6 x 2 inches for the unruled daily blocks. The blocks are unruled, so you choose how many lines to write in each. The maker says they keep track of tasks and appointments."
+    "p": "The listing gives 1.6 x 2 inches for the daily blocks. They are unruled, so you choose how many lines to write in each. The maker says they help keep track of important tasks and appointments, and that the bright white paper makes a clean writing space."
    }
   ],
   "questions": [
