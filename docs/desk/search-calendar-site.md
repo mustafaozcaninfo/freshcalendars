@@ -2,6 +2,12 @@
 
 Written by the search desk (`s`) for pages outside `/news/` (printable calendars, `/when-is/`, holiday pages). They come from the generator (shared code), so the desk files no update item: each entry names the page, the query, the position and click rate, and the title, description or H1 template change it suggests. Newest first. The manager makes the change in `packages/generator` and strikes the entry.
 
+## 2026-12-26 (search desk, morning)
+
+- **Gate PASS; /news/ web 2,264 clicks and 384,290 impressions (Dec. 17-23) against 1,554 and 253,764 the week before (+46% clicks, +51% impressions).** Image 185 clicks on 78,229 impressions (clicks -18% on 225); Discover still 0. Index sample 59 of 65 (91%); all 6 misses are noindex puzzle pages. Sitemaps 0 errors (/news/ sitemap 2,258 URLs, news sitemap 108). Manual actions and security issues still need the owner's check. Christmas retail pages carried the week; expect the Dec. 24-30 week to fall as they age out.
+- Calendar site web 474 clicks and 92,147 impressions (Dec. 17-23) against 751 and 90,314 (-37% clicks, impressions flat), still mixed with shop.freshcalendars.com pages. "what day is it" → /calendar-tools/day-of-year/ 32,494 at 6.8, 22 clicks, a query Google answers itself; "bank holiday dates" → /uk-holidays/ 2,375 at 7.1, 0 clicks (Google shows the list). No template change proposed.
+- **Experiment file at 15**: Michaels closed as a loss (a fourth holiday-to-holiday retitle loss, now in "Learned"); Taco Bell, government funding UX and LHSAA UX too small to judge; 0 started. No brief filed; nothing for the manager to decide.
+
 ## 2026-12-25 (search desk, morning)
 
 - **Gate PASS; /news/ web 2,164 clicks and 346,904 impressions (Dec. 16-22) against 1,440 and 231,010 the week before (+50% clicks, +50% impressions).** Image 192 clicks on 77,957 impressions (clicks -12% on 219); Discover still 0. Index sample 57 of 64 (89%); all 7 misses are noindex puzzle pages. Sitemaps 0 errors (/news/ sitemap 2,195 URLs, news sitemap 96). Manual actions and security issues still need the owner's check. Expect the Dec. 23-29 week to fall as Christmas pages age out; the gate should not read that as decay.

@@ -1,28 +1,6 @@
 {
   "experiments": [
     {
-      "slug": "is-michaels-open-christmas-day-2026-christmas-eve-hours",
-      "changedAt": "2026-12-09",
-      "what": "title: \"Is Michaels Open on Christmas Day 2026? Closed Every Year 2022-2025\" → \"Is Michaels Open on Christmas Eve 2026? 7 a.m.-6 p.m. in 2024\"; description and first sentence per brief, Christmas Eve H2 moved under the table, hero alt ends Christmas Eve 2026; no 2026 hours on the Michaels press ..."
-    },
-    {
-      "slug": "taco-bell-december-2026-menu-horchata-flamin-hot",
-      "changedAt": "2026-12-09",
-      "what": "title: \"Taco Bell New Menu December 2026: Horchata Freeze Arrives Dec. 10\" → unchanged; H2 \"Is Taco Bell doing a holiday meal in 2026?\" with FAQ, description per brief; Butter Chicken Chalupa and Quesadilla Dec. 10 (Dec. 3 post) and permanent Nacho Fries Dec. 10 with $1 offer Dec. 22 (Dec. 8 ..."
-    },
-    {
-      "slug": "government-funding-deadline-december-11-2026-shutdown",
-      "changedAt": "2026-12-09",
-      "kind": "ux",
-      "what": "first sentence and new first H2 \"Where the Dec. 11 funding deadline stands\" give the status as of Dec. 9; summary first bullet updated"
-    },
-    {
-      "slug": "lhsaa-prep-classic-2026-superdome-schedule-kickoff-times",
-      "changedAt": "2026-12-09",
-      "kind": "ux",
-      "what": "the 8 division cells link to their LHSAA brackets, jump line to kickoff times, tickets and TV, printable after the first paragraph"
-    },
-    {
       "slug": "asda-christmas-opening-hours-2026-boxing-day",
       "changedAt": "2026-12-10",
       "what": "title: \"Asda Christmas Opening Hours 2026: Boxing Day 6 a.m. Last Year\" → \"Asda Christmas Opening Times 2026: Day by Day, Dec. 24 to Jan. 4\"; description and first sentence to \"opening times\""
