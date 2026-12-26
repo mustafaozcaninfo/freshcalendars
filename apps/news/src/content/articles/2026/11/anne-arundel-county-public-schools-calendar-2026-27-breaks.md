@@ -57,7 +57,7 @@ internalLinks:
     label: "Printable school-year calendar 2026-27"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [baltimore-county-public-schools-calendar-2026-27-breaks, montgomery-county-public-schools-calendar-2026-27-breaks, howard-county-public-schools-calendar-2026-27-breaks]
+related: [baltimore-county-public-schools-calendar-2026-27-breaks, montgomery-county-public-schools-calendar-2026-27-breaks, anne-arundel-county-public-schools-calendar-2027-28-first-day-august-30]
 assets:
   overlay: true
   kicker: "Anne Arundel County Schools · 2026-27"

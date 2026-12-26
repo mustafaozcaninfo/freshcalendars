@@ -53,7 +53,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/february-calendars.html"
     label: "February 2027 printable calendar"
-related: [san-diego-unified-calendar-2026-27-breaks, capistrano-unified-calendar-2026-27, riverside-unified-calendar-2026-27]
+related: [san-diego-unified-calendar-2026-27-breaks, capistrano-unified-calendar-2026-27, poway-unified-calendar-2027-28-first-day-august-19]
 assets:
   overlay: true
   kicker: "Poway Unified · 2026-27"

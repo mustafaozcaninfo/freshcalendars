@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:41fd0681-e00a-4dba-8604-5fa03f002f96",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Lake Poway June 2020",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=91746030",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/2/25/Lake_Poway_June_2020.jpg",
+  "width": 4032,
+  "height": 3024,
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "thumb": "https://api.openverse.org/v1/images/41fd0681-e00a-4dba-8604-5fa03f002f96/thumb/",
+  "author": "Alan Islas",
+  "authorUrl": "https://commons.wikimedia.org/wiki/User:Alan_Islas",
+  "ok": true,
+  "slug": "poway-unified-calendar-2027-28-first-day-august-19",
+  "fetchedAt": "2026-12-26T13:47:28.429Z",
+  "original": "4032×3024",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: Alan Islas / wikimedia, cropped, edited",
+  "overlay": true
+}

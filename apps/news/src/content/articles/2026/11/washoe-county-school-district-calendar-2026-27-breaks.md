@@ -62,7 +62,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [clark-county-school-district-calendar-2026-27-breaks, nevada-day-2026-friday-october-30-whats-closed-early-voting, spring-break-2027-dates-school-districts]
+related: [clark-county-school-district-calendar-2026-27-breaks, washoe-county-school-district-calendar-2027-28-first-day-august-9, spring-break-2027-dates-school-districts]
 downloads:
   - group: "Washoe County School District Calendar 2026-27 printables"
     title: "Washoe County School District Calendar 2026-27"
