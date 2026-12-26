@@ -2,8 +2,8 @@
 title: "Sports on TV Today, Feb. 8, 2027: Louisville at North Carolina on ESPN"
 description: "Louisville at North Carolina is 7 p.m. ET on ESPN on Feb. 8, 2027. All five college, NBA and NHL games with times, plus a free four-zone printable."
 type: news
-publishedAt: "2026-12-26T10:42:00-05:00"
-updatedAt: "2026-12-26T10:42:00-05:00"
+publishedAt: "2026-12-26T11:29:00-05:00"
+updatedAt: "2026-12-26T11:29:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 dateline: "New York"

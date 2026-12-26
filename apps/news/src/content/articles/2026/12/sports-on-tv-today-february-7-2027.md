@@ -2,8 +2,8 @@
 title: "Sports on TV Today, Feb. 7, 2027: Celtics at 76ers on NBC"
 description: "Sports on TV Feb. 7, 2027: Celtics at 76ers is 7 p.m. ET on NBC. Knicks, Pebble Beach golf and three soccer times, plus a free four-zone printable."
 type: news
-publishedAt: "2026-12-26T10:51:00-05:00"
-updatedAt: "2026-12-26T10:51:00-05:00"
+publishedAt: "2026-12-26T11:28:00-05:00"
+updatedAt: "2026-12-26T11:28:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 dateline: "New York"
@@ -26,7 +26,7 @@ assets:
       pick: "My pick"
       events:
         - { start: "2027-02-07T14:00+00:00", title: "Soccer: Everton v Newcastle", detail: "Premier League", channel: "U.S. channel not yet announced", airing: live, src: 3, quote: ["Sunday 7 February", "14:00 Everton v Newcastle (Sky Sports)*"] }
-        - { start: "2027-02-07T14:00+00:00", title: "Soccer: Fulham v Man City", detail: "Premier League", channel: "U.S. channel not yet announced", airing: live, src: 3, quote: ["Sunday 7 February", "14:00 Fulham v Man City (Sky Sports)"] }
+        - { start: "2027-02-07T14:00+00:00", title: "Soccer: Fulham v Manchester City", detail: "Premier League", channel: "U.S. channel not yet announced", airing: live, src: 3, quote: ["Sunday 7 February", "14:00 Fulham v Man City (Sky Sports)"] }
         - { start: "2027-02-07T16:30+00:00", title: "Soccer: Arsenal v Liverpool", detail: "Premier League", channel: "U.S. channel not yet announced", airing: live, src: 3, quote: ["Sunday 7 February", "16:30 Arsenal v Liverpool (Sky Sports)"] }
         - { start: "2027-02-07T10:00-08:00", title: "Golf: Pebble Beach Pro-Am, final round", detail: "until 3 p.m. ET", channel: "Golf Channel", airing: live, src: 2, quote: "Sunday, February 7 | 10:00 AM – 12:00 PM | Golf Channel" }
         - { start: "2027-02-07T12:00-08:00", title: "Golf: Pebble Beach Pro-Am, final round", detail: "until 6:30 p.m. ET", channel: "CBS", airing: live, src: 2, quote: "Sunday, February 7 | 12:00 PM – 3:30 PM | CBS" }

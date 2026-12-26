@@ -2,8 +2,8 @@
 title: "Sports on TV Today, Feb. 6, 2027: NHL All-Star Game on ABC"
 description: "NHL All-Star Game is 2:30 p.m. ET on ABC Feb. 6, 2027. Lakers vs. Spurs, Man Utd and rugby times too, plus a free four-zone printable."
 type: news
-publishedAt: "2026-12-26T10:42:00-05:00"
-updatedAt: "2026-12-26T10:42:00-05:00"
+publishedAt: "2026-12-26T11:27:00-05:00"
+updatedAt: "2026-12-26T11:27:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 dateline: "New York"

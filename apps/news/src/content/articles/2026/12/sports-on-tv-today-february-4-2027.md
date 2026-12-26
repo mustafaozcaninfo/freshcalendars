@@ -2,8 +2,8 @@
 title: "Sports on TV Today, Feb. 4, 2027: Boston vs. Charlotte on Prime Video"
 description: "Sports on TV Feb. 4, 2027: Boston vs. Charlotte is 7:30 p.m. ET on Prime Video. Dallas vs. Denver and Pebble Beach golf times, plus a free printable."
 type: news
-publishedAt: "2026-12-26T10:47:00-05:00"
-updatedAt: "2026-12-26T10:47:00-05:00"
+publishedAt: "2026-12-26T11:26:00-05:00"
+updatedAt: "2026-12-26T11:26:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 dateline: "New York"
@@ -12,7 +12,7 @@ assets:
   overlay: true
   kicker: "Sports on TV, Thu., Feb. 4, 2027"
   date: "2027-02-04"
-  card: { top: "NBA on Prime Video", big: "7:30 p.m. ET", bottom: "Pebble Beach Pro-Am, round 1" }
+  card: { top: "NBA on Prime Video", big: "7:30 p.m. ET", bottom: "Pebble Beach Pro-Am, first round" }
   printable:
     kit: watch-guide
     slug: sports-on-tv-thursday-february-4-2027
@@ -25,7 +25,7 @@ assets:
     data:
       pick: "My pick"
       events:
-        - { start: "2027-02-04T12:00-08:00", title: "Golf: Pebble Beach Pro-Am, round 1", detail: "until 7 p.m. ET", channel: "Golf Channel", airing: live, src: 4, quote: "Thursday, February 4 | 12:00 PM – 4:00 PM | Golf Channel" }
+        - { start: "2027-02-04T12:00-08:00", title: "Golf: Pebble Beach Pro-Am, first round", detail: "until 7 p.m. ET", channel: "Golf Channel", airing: live, src: 4, quote: "Thursday, February 4 | 12:00 PM – 4:00 PM | Golf Channel" }
         - { start: "2027-02-04T19:30-05:00", title: "NBA: Boston vs. Charlotte", channel: "Prime Video", airing: live, src: 1, quote: "Feb. 4: Boston vs. Charlotte — 7:30 p.m. ET" }
         - { start: "2027-02-04T22:00-05:00", title: "NBA: Dallas vs. Denver", channel: "Prime Video", airing: live, src: 1, quote: "Feb. 4: Dallas vs. Denver — 10 p.m. ET" }
       unconfirmed:
