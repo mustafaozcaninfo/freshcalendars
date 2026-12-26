@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:b956d8d2-0830-43a4-8211-c074cb72e7eb",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Dean Smith Center (49111801383)",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=84568010",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Dean_Smith_Center_%2849111801383%29.jpg",
+  "width": 4480,
+  "height": 2987,
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "thumb": "https://api.openverse.org/v1/images/b956d8d2-0830-43a4-8211-c074cb72e7eb/thumb/",
+  "author": "chaddavis.photography from United States",
+  "authorUrl": "https://www.flickr.com/people/146321178@N05",
+  "ok": true,
+  "slug": "sports-on-tv-today-february-8-2027",
+  "fetchedAt": "2026-12-26T15:43:08.034Z",
+  "original": "4480×2987",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: chaddavis.photography from United States / wikimedia, cropped, edited",
+  "overlay": true
+}

@@ -95,7 +95,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [sports-on-tv-today-february-3-2027, six-nations-2027-fixtures-kick-off-times-uk-us-canada, premier-league-fixtures-february-5-7-2027-kickoff-times-tv]
+related: [sports-on-tv-today-february-6-2027, six-nations-2027-fixtures-kick-off-times-uk-us-canada, premier-league-fixtures-february-5-7-2027-kickoff-times-tv]
 draft: false
 downloads:
   - group: "Sports on TV Friday printables"

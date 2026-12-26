@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:54e0ca64-1172-475c-b5f4-fc8b05228f12",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Spyglass Hill Golf Course",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=119490940",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Spyglass_Hill_Golf_Course.jpg",
+  "width": 3902,
+  "height": 2371,
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "thumb": "https://api.openverse.org/v1/images/54e0ca64-1172-475c-b5f4-fc8b05228f12/thumb/",
+  "author": "Gregory Ford Henderson",
+  "authorUrl": "https://www.wikidata.org/wiki/Q95689885",
+  "ok": true,
+  "slug": "sports-on-tv-today-february-4-2027",
+  "fetchedAt": "2026-12-26T15:43:31.433Z",
+  "original": "3902×2371",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: Gregory Ford Henderson / wikimedia, cropped, edited",
+  "overlay": true
+}

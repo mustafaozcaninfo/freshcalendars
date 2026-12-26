@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:cfcd1e0e-3c2d-490a-9990-17c9d4f61cbf",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Pebble Beach Golf Links 04",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=6095187",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/3/36/Pebble_Beach_Golf_Links_04.jpg",
+  "width": 2587,
+  "height": 1752,
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "thumb": "https://api.openverse.org/v1/images/cfcd1e0e-3c2d-490a-9990-17c9d4f61cbf/thumb/",
+  "author": "Bernard Gagnon",
+  "authorUrl": "https://commons.wikimedia.org/wiki/User:Bgag",
+  "ok": true,
+  "slug": "sports-on-tv-today-february-7-2027",
+  "fetchedAt": "2026-12-26T15:43:15.665Z",
+  "original": "2587×1752",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: Bernard Gagnon / wikimedia, cropped, edited",
+  "overlay": true
+}
