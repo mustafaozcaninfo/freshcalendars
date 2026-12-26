@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:6a8da141-a255-4942-9f88-28b69ccdd0d1",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Aviva Stadium, Dublin (507031) (30310728773)",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=68852708",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Aviva_Stadium%2C_Dublin_%28507031%29_%2830310728773%29.jpg",
+  "width": 5347,
+  "height": 3013,
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "thumb": "https://api.openverse.org/v1/images/6a8da141-a255-4942-9f88-28b69ccdd0d1/thumb/",
+  "author": "Robert Linsdell from St. Andrews, Canada",
+  "authorUrl": "https://www.flickr.com/people/92487715@N03",
+  "ok": true,
+  "slug": "sports-on-tv-today-february-5-2027",
+  "fetchedAt": "2026-12-26T09:44:05.324Z",
+  "original": "5347×3013",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: Robert Linsdell from St. Andrews, Canada / wikimedia, cropped, edited",
+  "overlay": true
+}

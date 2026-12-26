@@ -84,7 +84,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [nhl-games-today-february-3-2027, nhl-games-today-february-1-2027, washington-capitals-schedule-january-2027-game-times-tv-printable]
+related: [nhl-games-today-february-3-2027, nhl-games-today-february-1-2027, sports-on-tv-today-february-2-2027]
 draft: false
 ---
 

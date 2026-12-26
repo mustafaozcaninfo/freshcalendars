@@ -89,7 +89,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [nations-championship-rugby-november-2026-fixtures-kick-off-times-uk-us, womens-six-nations-2027-fixtures-kick-off-times, champions-cup-round-3-2027-fixtures-kick-off-times-uk-us]
+related: [sports-on-tv-today-february-5-2027, womens-six-nations-2027-fixtures-kick-off-times, champions-cup-round-3-2027-fixtures-kick-off-times-uk-us]
 assets:
   overlay: true
   kicker: "Six Nations 2027 · Fri., Feb. 5"

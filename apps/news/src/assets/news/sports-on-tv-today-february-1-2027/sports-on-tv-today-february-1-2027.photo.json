@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:1e0b1aab-e0b1-40c0-994a-73d332c527b3",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Cameron Indoor Stadium (4232336481)",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=129093531",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Cameron_Indoor_Stadium_%284232336481%29.jpg",
+  "width": 3852,
+  "height": 1357,
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "thumb": "https://api.openverse.org/v1/images/1e0b1aab-e0b1-40c0-994a-73d332c527b3/thumb/",
+  "author": "James DiBianco from Albany, NY",
+  "authorUrl": "https://www.flickr.com/people/31355653@N07",
+  "ok": true,
+  "slug": "sports-on-tv-today-february-1-2027",
+  "fetchedAt": "2026-12-26T09:43:11.753Z",
+  "original": "3852×1357",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: James DiBianco from Albany, NY / wikimedia, cropped, edited",
+  "overlay": true
+}
