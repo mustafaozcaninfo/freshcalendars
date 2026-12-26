@@ -1,0 +1,22 @@
+{
+  "ref": "openverse:dfceea23-397b-4a15-a419-fe82834affe5",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "RBC Center red",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=1245283",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/d/d9/RBC_Center_red.jpg",
+  "width": 2098,
+  "height": 1728,
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "thumb": "https://api.openverse.org/v1/images/dfceea23-397b-4a15-a419-fe82834affe5/thumb/",
+  "author": "jay cuthrell",
+  "ok": true,
+  "slug": "sports-on-tv-today-february-11-2027",
+  "fetchedAt": "2026-12-26T21:53:31.665Z",
+  "original": "2098×1728",
+  "output": "2098×1180",
+  "cropped": true,
+  "credit": "Photo: jay cuthrell / wikimedia, cropped, edited",
+  "overlay": true
+}

@@ -82,7 +82,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [sports-on-tv-today-february-5-2027, premier-league-fixtures-february-9-11-2027-kickoff-times-tv, super-bowl-lxi-2027-date-sofi-stadium-channel-halftime]
+related: [sports-on-tv-today-february-9-2027, premier-league-fixtures-february-9-11-2027-kickoff-times-tv, super-bowl-lxi-2027-date-sofi-stadium-channel-halftime]
 downloads:
   - group: "Sports on TV Monday printables"
     title: "Sports on TV Monday, Feb. 8, 2027"
