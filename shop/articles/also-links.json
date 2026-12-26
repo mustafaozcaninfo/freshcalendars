@@ -140,5 +140,6 @@
  "apolosign-digital-calendar-alternatives": {"say": "If an Apolosign screen was on your list, see [nine Apolosign alternatives in its three sizes].", "from": ["cozyla-calendar-alternatives", "27-inch-digital-calendars-no-subscription"]},
  "hearth-display-alternatives-no-subscription": {"say": "For screens whose listings word a no-subscription line, see [Hearth Display alternatives with no subscription].", "from": ["hearth-display-alternatives", "skylight-calendar-vs-hearth-display"]},
  "digital-calendars-with-reward-charts-for-kids": {"say": "To compare what kids collect on each screen, see [digital calendars with a reward chart, stars or points].", "from": ["digital-calendars-with-chore-chart", "15-inch-digital-calendars-with-chore-chart"]},
- "digital-calendars-with-photo-frame-mode": {"say": "If family photos matter as much as the schedule, see [digital calendars that are also a photo frame, by photo storage].", "from": ["digital-calendar-gifts-for-grandparents", "10-inch-digital-calendars-no-subscription"]}
+ "digital-calendars-with-photo-frame-mode": {"say": "If family photos matter as much as the schedule, see [digital calendars that are also a photo frame, by photo storage].", "from": ["digital-calendar-gifts-for-grandparents", "10-inch-digital-calendars-no-subscription"]},
+ "digital-calendars-with-wood-frame": {"say": "If the frame has to match the furniture, see [digital calendars with a wood frame, by what each listing says about the finish].", "from": ["digital-calendars-with-photo-frame-mode", "21-inch-digital-calendars"]}
 }

@@ -1014,9 +1014,9 @@
   "h2": [
    "How the seven fineliner sets were chosen",
    "Fine lines for small boxes: Sakura Pigma Micron, 6 sizes plus brush",
-   "The widest nib spread: Winsor & Newton, 5 black fineliners",
+   "The widest spread of fineliner tips: Winsor & Newton, 5 black pens",
    "Color in a fine tip: Sakura Pigma Micron 005, 8 colors",
-   "Lowest cost per pen: the 10-color 0.38 mm fiber-nib set",
+   "Lowest cost per pen among the pen sets: the 10-color 0.38 mm fiber-nib set",
    "One width, five black pens: Staedtler Pigment Liner 0.3 mm",
    "A fineliner and a brush in one marker: Ohuhu 60-color dual tip",
    "One black pen at 0.5 mm: Faber-Castell PITT Artist Pen",
@@ -1065,7 +1065,7 @@
    "A tube of 72: Yagol soft core colored pencils",
    "A tube of 120: KALOUR soft core colored pencils",
    "Paper in the box: HIFORNY 80-piece set",
-   "The largest case: the 136-piece kit with 120 oil-based pencils",
+   "The most pieces: the 136-piece kit with 120 oil-based pencils",
    "Seventy-two with a zipper case: H & B soft core set",
    "Soft core or not: what the listings say about the pencil lead",
    "Are colored pencils good for planners and journals?"
@@ -1133,7 +1133,7 @@
   ],
   "h2": [
    "What a journaling fountain pen setup needs",
-   "LAMY abc: the everyday pen with an ink cartridge included",
+   "LAMY abc: the learn-to-write pen with an ink cartridge included",
    "Manuscript Dodec: three italic nib widths for headings and lettering",
    "Ink choices: a single black bottle or three colors",
    "Schmidt converter: bottled ink for pens that take one",
@@ -1901,8 +1901,8 @@
    "How the ten desk calendars were compared",
    "Score 4.7: the 22 x 17 in desk pad with 12 monthly themes",
    "For a stylish navy pad: the Mead Cambridge 21-3/4 x 17 in desk pad",
-   "For a desk that doubles as a wall: the 22 x 17 in pad with a woven backboard",
-   "Largest daily block: the AT-A-GLANCE 2027 ruled pad, January to December",
+   "For desk or wall: the 22 x 17 in pad with a woven backboard",
+   "Largest stated daily block: the AT-A-GLANCE 2027 ruled pad, January to December",
    "Pages to June 2028 on a mat: the 18-month desktop calendar",
    "18 months on 120 gsm paper: GuassLee, January 2027 to June 2028",
    "Small desk, scored: the 9.8 x 8.3 in floral standing flip",
@@ -2039,50 +2039,55 @@
  },
  {
   "slug": "best-planners-for-work-and-small-business",
-  "type": "legacy",
-  "primary_query": "best planners for work and small business: 9 picks by layout",
-  "cluster": "best-planners-for-work-and-small-business",
   "id": 46,
   "title": "Best Planners for Work and Small Business: 9 Picks by Layout",
-  "enabled": true,
-  "published_at": "2026-11-19T07:00:00.000000Z",
+  "type": "best",
+  "primary_query": "best planners for work and small business",
+  "cluster": "best-planners-for-work-and-small-business",
   "products": [
-   589,
-   1052,
-   1063,
-   1064,
-   1476,
+   592,
+   1446,
    1521,
    1522,
-   1652,
-   1659
+   2168,
+   2205,
+   10116,
+   10420,
+   11395
   ],
   "h2": [
-   "How these nine work planners were chosen",
-   "For quarterly goals and revenue tracking: the A5 linen Quarterly Business Planner",
-   "For week-to-view planning with business trackers: Perfect Planner Company 2027",
-   "For back-to-back appointments: four 2027 planners with printed time slots",
-   "For meeting notes and action items: Taja and Lamare notebooks",
-   "For a fresh daily plan with no dates: the Time Blocks notepad",
-   "How many hours a day do the four 2027 time-slot planners cover?",
-   "Which work planner lets you start in any month?",
-   "Which planner has the smallest appointment slots?",
-   "Do any of these work planners state the paper weight?",
-   "Does a Friday start change how a 2027 work planner works?"
+   "How we chose these nine",
+   "What does each planner give you on the page?",
+   "How much does each one cost, and how long does it last?",
+   "Which planner fits a day booked by the quarter hour or half hour?",
+   "What works for keeping track of meetings?",
+   "Which planner helps a small business look past this week?",
+   "Can you reuse a work planner instead of buying a new one?",
+   "When should a 90-day or six-month planner start in 2027?",
+   "Do you need a paper planner for the whole business?"
   ],
+  "related": [
+   "small-business-budget-planners",
+   "appointment-books-15-minute-slots",
+   "weekly-planners-with-hourly-time-slots"
+  ],
+  "image": "existing",
+  "published_at": "2026-11-19T07:00:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-26",
+  "refresh_by": "2027-01-22",
   "prices": {
-   "589": 26.95,
-   "1052": 9.99,
-   "1063": 9.99,
-   "1064": 17.09,
-   "1476": 49.95,
+   "592": 27.99,
+   "1446": 9.99,
    "1521": 15.95,
    "1522": 9.99,
-   "1652": 9.98,
-   "1659": 7.99
-  },
-  "price_checked": "2026-12-26",
-  "refresh_by": "2027-01-22"
+   "2168": 29.99,
+   "2205": 34.99,
+   "10116": 14.95,
+   "10420": 17.09,
+   "11395": 19.99
+  }
  },
  {
   "slug": "best-five-year-journals",
@@ -3478,7 +3483,7 @@
    "Pages and a pen for a first fill: WONDERPOOL A5",
    "Genuine leather, pages and card slots: A5 binder with 80 sheets",
    "Lined and blank pages together: Coffee Sun A5",
-   "Smallest included stack: Blue Morning Glory A5",
+   "90 lined pages and stainless steel rings: Blue Morning Glory A5",
    "Covers for pages you already own",
    "How many sheets fit in a 6-ring A5 binder?",
    "What does a refillable journal cost over time?"
@@ -3505,7 +3510,7 @@
   "h2": [
    "How the nine notebooks were sorted",
    "Spiral notebook or composition book: what the listings say",
-   "Fewest dollars per page: Taja Green Hardcover Spiral",
+   "Fewest dollars per page in a single notebook: Taja Green Hardcover Spiral",
    "Most pages in one cover: the 300-page 5-Subject A5",
    "Five sections with pockets: the purple 5 Subject A5",
    "A 160-page A5 with a back pocket: the floral hardcover",
@@ -3811,7 +3816,7 @@
    "One big weekly layout: CRASPIRE clear stamp sheet",
    "Calendar layout stamps: CRASPIRE months, weeks and numbers",
    "Fifteen colors: PMLAND washable craft ink pads",
-   "Lowest price per year of dates: refillable self-inking date stamp",
+   "Ten years of dates in black: refillable self-inking date stamp",
    "Name-brand office stamp: Amazon Basics self-inking date stamp",
    "Choose your size and ink: custom self-inking date stamp",
    "Which ink pad goes with clear planner stamps?",
@@ -4790,7 +4795,7 @@
   "h2": [
    "How we compared these gratitude journals for men",
    "Shortest to start: Gratitude Journal for Men, a 5-minute daily reflection",
-   "Most prompts a day: Legend Daily Gratitude Journal, 13 weeks",
+   "New prompts every day: Legend Daily Gratitude Journal, 13 weeks",
    "Best cost per week: Gratitude Journal for Men, fabric hardcover, 6 months",
    "Goal-focused: Self-Mastery Journal for Men, 13-week undated",
    "All-in-one: Life and Apples Wellness Journal, food, fitness and gratitude",
@@ -5043,7 +5048,7 @@
    "newestor Standard Inserts: weekly layouts for a standard cover",
    "Pocket Weekly Refills: the lowest cost per 100 pages",
    "A5 6-Ring Binder: loose-leaf pages you can reorder",
-   "Morning Glory A5 Binder: a lighter six-ring option",
+   "Morning Glory A5 Binder: a six-ring option with 90 lined pages",
    "Cover, kit or a pack of inserts: which should you buy?",
    "Do the inserts fit any travelers notebook?",
    "How many pages does a refillable journal hold?",
@@ -5250,7 +5255,7 @@
   ],
   "h2": [
    "How we picked these large-print wall calendars",
-   "Jumbo Print Wall Calendar 2027: the biggest type, 14.7 by 23.2 inches open",
+   "Jumbo Print Wall Calendar 2027: 2 by 3.5 inch blocks, 14.7 by 23.2 inches open",
    "Wall Calendar 140gsm: ruled blocks and a notes column, 11.5 by 14.5 inches",
    "AT-A-GLANCE 2027 Desk Pad: ruled monthly blocks at 21.75 by 17 inches",
    "Dry Erase Wall Calendar 2027: a reusable 48 by 24 inch surface",
@@ -5485,7 +5490,7 @@
    "How these fitness journals for women were compared",
    "Cheapest workout log: NewMe Fitness Journal, 140 spiral pages",
    "All-in-one A5 log: And Per Se Food and Workout Journal, 160 pages",
-   "Lowest cost per month: Six-Month Food Journal, undated",
+   "Lowest cost per month at a fixed length: Six-Month Food Journal, undated",
    "Pocket size: Clever Fox Fitness and Food Journal, 4.2 by 5.7 inches",
    "Lay-flat combo: 90-Day Food and Workout Log",
    "Long-run workouts: Nextnoid Hardcover Fitness Journal, A5",
@@ -6396,7 +6401,7 @@
    "For a boxed set of 14 with linen finish: Peter Pauper",
    "For a gold-border gift box of 16: Papyrus",
    "For 10 flat artist cards: Minted powder blue",
-   "Two sets listed below their list prices",
+   "Three sets listed below their list prices",
    "What size is a thank you card?",
    "How many thank you cards come in a box?",
    "Are boxed thank you cards blank inside or printed?",
@@ -9323,7 +9328,7 @@
    "How we picked these day-and-date wall clocks",
    "If you want a certain feature, start here",
    "Atomic wall clocks that add the weekday and date",
-   "Plug-in clocks with larger screens",
+   "Plug-in clocks with 8-inch to 15-inch screens",
    "Do day-and-date wall clocks set the weekday themselves?",
    "Which day-and-date wall clock has the largest display?",
    "Can a day-and-date wall clock sit on a desk instead?"
@@ -10051,7 +10056,7 @@
    "TUL Junior Starter Kit: the build-your-own pick",
    "TUL Junior Leather Notebook: the mid-range cover",
    "Levenger Circa Foldover: the leather-for-life pick",
-   "Happy Planner Classic refills: the lowest cost per sheet",
+   "Yaridar refills for Happy Planner Classic: the lowest cost per sheet",
    "BetterNote This Week inserts: the weekly layout add-on",
    "Are disc bound planner pages interchangeable between brands?",
    "How many sheets does a disc bound planner hold?",
@@ -10849,13 +10854,13 @@
   "h2": [
    "How we sorted these Ramadan countdown calendars",
    "Wall posters with reusable star stickers",
-   "Fill-your-own fabric pockets for small gifts",
+   "Fill-your-own hanging pockets for small gifts",
    "Paper bags to fill and number yourself",
    "Wooden calendars for a table",
    "An acrylic stand with swappable numbers",
    "Do any of these Ramadan calendars arrive filled?",
    "Which Ramadan calendars have lights?",
-   "How big are the fabric pockets?"
+   "How big are the pockets?"
   ],
   "related": [
    "fillable-advent-calendars",
@@ -10935,27 +10940,30 @@
   "primary_query": "day designer alternatives",
   "cluster": "day-designer-alternatives",
   "products": [
-   1732,
-   2490,
+   2598,
    2618,
-   10194,
-   10196,
-   10208,
-   10219,
-   10248,
-   10255
+   9901,
+   10518,
+   14741,
+   14748,
+   15112,
+   15118
   ],
   "h2": [
-   "What do the two Day Designer planners include?",
-   "Which Day Designer alternative here costs the least?",
-   "Which Day Designer alternatives have a bigger page?",
-   "Which Day Designer alternatives are undated?",
-   "Do any Day Designer alternatives cover two years?"
+   "What does a Day Designer daily page give you?",
+   "How did we choose the planners to set against it?",
+   "Which layout features carry over?",
+   "How many hours and pages do you get by comparison?",
+   "Is there a smaller or lighter option than the Original?",
+   "What does each alternative cost next to Day Designer?",
+   "Which planner competes most directly with Day Designer?",
+   "When is Day Designer still the one to buy?",
+   "What should you check before switching planners?"
   ],
   "related": [
-   "happy-planner-alternatives",
-   "erin-condren-planner-alternatives",
-   "passion-planner-alternatives"
+   "one-page-per-day-planners",
+   "a5-one-page-per-day-planners",
+   "leuchtturm1917-daily-planner-alternatives"
   ],
   "image": "https://images.pexels.com/photos/35699680/pexels-photo-35699680.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   "published_at": "2026-12-05T10:27:46.000000Z",
@@ -10964,15 +10972,14 @@
   "price_checked": "2026-12-26",
   "refresh_by": "2027-01-22",
   "prices": {
-   "1732": 24.99,
-   "2490": 53.0,
+   "2598": 24.99,
    "2618": 53.0,
-   "10194": 24.48,
-   "10196": 12.99,
-   "10219": 14.99,
-   "10248": 9.99,
-   "10255": 5.39,
-   "10208": 30.99
+   "9901": 13.59,
+   "10518": 27.99,
+   "14741": 43.0,
+   "14748": 19.99,
+   "15112": 32.5,
+   "15118": 25.99
   }
  },
  {
@@ -11565,13 +11572,6 @@
    10590
   ],
   "h2": [
-   "12 in Silent Non-Ticking: the quiet basic",
-   "bakbrand 12 in: a gold stereoscopic dial",
-   "jomparis 12 in: bold 3D numerals",
-   "Marvik Forge 11 in: temperature, humidity and a remote",
-   "CandyHome 11 in: dual alarms on a plug-in display",
-   "eMylo 15 in: the largest readout here",
-   "Soobest 8.5 in: a digital clock that runs on batteries",
    "What does the cheapest third under $25 get you?",
    "What do the digital clocks in the middle add?",
    "What do the largest and smallest digital clocks here offer?",
@@ -12379,7 +12379,7 @@
    "How many time rows does each day page print?",
    "Moleskine: a hardcover page per day with a pocket",
    "Kesote: A5 hourly pages at the lowest listed price",
-   "Traceform and the unbranded A5: two listings, one text",
+   "Traceform A5: two listings, one text",
    "AT-A-GLANCE: ruled days and a 3-year reference calendar",
    "Benkaim: the widest printed hours",
    "Bezend two-column: two columns on every day",
@@ -13006,7 +13006,7 @@
   "h2": [
    "Which 21 inch digital calendar should you pick?",
    "How did we find the screens in this band?",
-   "What does each of the nine cost on Dec. 24, 2026?",
+   "What does each of the nine cost on Dec. 26, 2026?",
    "Which listings state a subscription and which stay silent?",
    "Which calendars will these screens sync with?",
    "Do 21.5 inch digital calendars have the same screen quality?",
@@ -14066,7 +14066,7 @@
    "Is 15.6 inches big enough next to a 10 inch calendar?",
    "Which of these calendars sync with Google, iCloud and Outlook?",
    "What each under-cap listing says, one by one",
-   "What is the next step if one of these is too small?"
+   "What is the next step if none of these five fits?"
   ],
   "related": [
    "digital-calendars-under-100",
@@ -14529,17 +14529,6 @@
    "What does each pocket planner under $10 cover, and how big is it?",
    "How much does a pocket planner under $10 cost per month?",
    "The eleven pocket planners, one by one",
-   "Taja: 24 months, monthly only, 6.5 x 3.5 in",
-   "Goiunlt: 36 months, 6.2 x 3.6 in",
-   "Lemome: 6.8 x 4.1 in, twin-wire, two pockets",
-   "TF Publishing: 24 months with Susan Branch watercolor art",
-   "Graphique: 29 months in 3.75 x 6 in",
-   "Planrage: 6.3 x 3.8 in with a pen loop",
-   "molekaus: 24 months, 3.5 x 6.5 in, PVC cover",
-   "Current: monthly pages and a 30-sheet memo pad",
-   "In-Luxpro: 6.5 x 3.75 in with month tabs",
-   "POPRUN hardcover: 3.5 x 6.5 in, weekly and monthly, 80 gsm",
-   "POPRUN spiral: hourly 8am to 6pm",
    "Which pocket planners under $10 are monthly only?",
    "Is a 24-month or 36-month pocket planner a better deal than a 12-month one?",
    "Will a pocket planner under $10 state its paper weight?",
@@ -15993,6 +15982,59 @@
    "15074": 86.99,
    "15076": 64.99,
    "15114": 449.99
+  }
+ },
+ {
+  "slug": "digital-calendars-with-wood-frame",
+  "id": 331,
+  "title": "Digital Calendar With Wood Frame: 10 Compared by Finish Wording",
+  "type": "best",
+  "primary_query": "digital calendar with wood frame",
+  "cluster": "digital-calendars-with-wood-frame",
+  "products": [
+   5090,
+   5418,
+   6072,
+   9663,
+   9685,
+   10052,
+   10054,
+   10348,
+   14456,
+   15106
+  ],
+  "h2": [
+   "How we chose these wood-look calendars",
+   "What does each listing actually say about the wood?",
+   "Is any of these calendars made of solid wood?",
+   "What do wood grain, wood finish and wood color mean here?",
+   "What do the wood-finish calendars cost per inch of screen?",
+   "Do wood-frame digital calendars need a subscription?",
+   "Which size suits the wall or counter you have?",
+   "Ten wood-look calendars, one at a time",
+   "Will a wood-look calendar also work as a photo frame?"
+  ],
+  "related": [
+   "digital-calendars-with-photo-frame-mode",
+   "21-inch-digital-calendars"
+  ],
+  "image": "https://images.pexels.com/photos/12954880/pexels-photo-12954880.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "published_at": "2026-12-26T09:23:17.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-26",
+  "refresh_by": "2027-01-22",
+  "prices": {
+   "5090": 67.99,
+   "5418": 699.99,
+   "6072": 129.57,
+   "9663": 299.99,
+   "9685": 219.99,
+   "10052": 197.99,
+   "10054": 349.99,
+   "10348": 289.99,
+   "14456": 53.99,
+   "15106": 299.99
   }
  }
 ]
