@@ -53,7 +53,7 @@ internalLinks:
     label: "Printable school-year calendar 2026-27"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [hillsborough-county-public-schools-calendar-2026-27-breaks, polk-county-public-schools-calendar-2026-27-breaks, spring-break-2027-dates-school-districts]
+related: [hillsborough-county-public-schools-calendar-2026-27-breaks, pasco-county-schools-calendar-2027-28-first-day-august-12, spring-break-2027-dates-school-districts]
 assets:
   overlay: true
   kicker: "Pasco County schools · 2026-27"

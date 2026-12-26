@@ -55,7 +55,7 @@ internalLinks:
     label: "Printable school-year calendar 2026-27"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [orange-county-public-schools-calendar-2026-27-breaks-holidays, polk-county-public-schools-calendar-2026-27-breaks, spring-break-2027-dates-school-districts]
+related: [orange-county-public-schools-calendar-2026-27-breaks-holidays, osceola-county-schools-calendar-2027-28-first-day-august-10, spring-break-2027-dates-school-districts]
 assets:
   overlay: true
   kicker: "Osceola County Schools · 2026-27"
