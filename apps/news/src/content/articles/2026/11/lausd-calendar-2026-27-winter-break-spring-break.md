@@ -58,7 +58,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [san-diego-unified-calendar-2026-27-breaks, long-beach-unified-calendar-2026-27, winter-break-2026-school-districts-dates]
+related: [lausd-calendar-2027-28-first-day-august-12, long-beach-unified-calendar-2026-27, winter-break-2026-school-districts-dates]
 assets:
   overlay: true
   kicker: "LAUSD 2026-27"

@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:915cf3f4-c5f5-40db-8ad6-65413f75fb91",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Barnes & Noble Bookstore in Troy",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=59899661",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/6/64/Barnes_%26_Noble_Bookstore_in_Troy.jpg",
+  "width": 4000,
+  "height": 2992,
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "thumb": "https://api.openverse.org/v1/images/915cf3f4-c5f5-40db-8ad6-65413f75fb91/thumb/",
+  "author": "Kreeder13",
+  "authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Kreeder13&action=edit&redlink=1",
+  "ok": true,
+  "slug": "barnes-and-noble-after-christmas-sale-2026-50-off-hardcovers-december-27",
+  "fetchedAt": "2026-12-26T19:44:09.690Z",
+  "original": "4000×2992",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: Kreeder13 / wikimedia, cropped, edited",
+  "overlay": true
+}
