@@ -3,7 +3,7 @@ title: "When to Take Down Christmas Decorations: Twelfth Night Is Tue., Jan. 5"
 description: "Twelfth Night 2027 is Tue., Jan. 5, Epiphany is Wed., Jan. 6. Each tradition's date side by side, Jan. 3 to Candlemas Feb. 2, with a printable."
 type: explainer
 publishedAt: "2026-11-20T07:16:00-05:00"
-updatedAt: "2026-11-20T07:16:00-05:00"
+updatedAt: "2026-12-26T15:26:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["when to take down christmas decorations 2027", "when to take down christmas tree", "is it bad luck to leave christmas decorations up", "candlemas 2027"]
@@ -21,7 +21,7 @@ summary:
   - "Twelfth Night is Tuesday, Jan. 5, 2027, the eve of Epiphany, and the National Trust describes Christmas as lasting 12 days, ending on the 5th of January."
   - "Epiphany is Wednesday, Jan. 6 in English Heritage's account; the U.S. Conference of Catholic Bishops (USCCB) moves the U.S. Epiphany to Sunday, Jan. 3 and lists the Baptism of the Lord on Sunday, Jan. 10."
   - "English Heritage says the idea that it is bad luck to keep decorations up after Twelfth Night is a modern invention, and that Candlemas on Tuesday, Feb. 2 was the medieval end of Christmas."
-  - "New York City's Department of Sanitation (DSNY) no longer limits real tree collection to a special schedule; 2026-27 Mulchfest dates are not yet announced."
+  - "NYC Mulchfest runs Dec. 26, 2026 through Jan. 10, 2027; Houston takes undecorated trees through Jan. 30, and Philadelphia's city-run drop-off is Jan. 4-16."
 sources:
   - title: "Liturgical Calendar for the Dioceses of the United States of America 2027"
     url: "https://www.usccb.org/resources/2027cal.pdf"
@@ -40,6 +40,20 @@ sources:
     url: "https://www.nyc.gov/site/dsny/news/25-045/special-christmas-tree-collection-is-no-longer-special"
     publisher: "NYC Department of Sanitation"
     date: "2025-12-24"
+  - title: "NYC Mulchfest 2026–27: Recycle Your Christmas Tree"
+    url: "https://thecitylife.org/2026/12/24/nyc-mulchfest-2026-27-recycle-your-christmas-tree/"
+    publisher: "The City Life"
+    date: "2026-12-24"
+  - title: "To Those Who 'Chip' in, We Wish You a Merry Mulchfest!"
+    url: "https://chelseacommunitynews.com/2026/12/25/to-those-who-chip-in-we-wish-you-a-merry-mulchfest/"
+    publisher: "Chelsea Community News"
+    date: "2026-12-25"
+  - title: "Holiday Tree Recycling"
+    url: "https://www.houstontx.gov/solidwaste/holidaytree"
+    publisher: "City of Houston"
+  - title: "Dispose of Christmas trees"
+    url: "https://www.phila.gov/services/trash-recycling-city-upkeep/residential-trash-and-recycling/dispose-of-christmas-trees/"
+    publisher: "City of Philadelphia"
 internalLinks:
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
@@ -54,7 +68,7 @@ faq:
   - q: "Can I leave decorations up until February?"
     a: "English Heritage recommends it: its Dr Michael Carter says the Christmas season continues through to Candlemas on 2 February, so Tuesday, Feb. 2, 2027 fits that custom."
   - q: "Do city tree pickups follow Twelfth Night?"
-    a: "Not by any source here. DSNY says New York City residents no longer follow a limited schedule for real trees, and other cities' 2026-27 dates are not yet announced."
+    a: "Their windows differ from it. NYC Mulchfest ends Sunday, Jan. 10, 2027, Philadelphia's city-run drop-off runs Jan. 4-16 and Houston's locations accept trees through Saturday, Jan. 30."
 assets:
   kicker: "Twelfth Night, Tue., Jan. 5, 2027"
   overlay: true
@@ -66,7 +80,7 @@ assets:
     group: christmas-decorations-2027
     title: "When to Take Down Christmas Decorations 2027"
     subtitle: "Twelfth Night, Epiphany and Candlemas dates by tradition"
-    note: "Source: National Trust, Twelfth Night traditions; English Heritage, Christmas decorations. U.S. Catholic dates, U.S. Conference of Catholic Bishops 2027 calendar: Epiphany Sun., Jan. 3; Baptism of the Lord Sun., Jan. 10."
+    note: "Source: National Trust, Twelfth Night traditions; English Heritage, Christmas decorations. U.S. Catholic dates, U.S. Conference of Catholic Bishops 2027 calendar: Epiphany Sun., Jan. 3; Baptism of the Lord Sun., Jan. 10. NYC Mulchfest, per The City Life and Chelsea Community News: Dec. 26, 2026 to Jan. 10, 2027."
     description: "One-page list of 2027 dates to take down Christmas decorations: Twelfth Night, Epiphany and Candlemas, with days left before Candlemas and Done boxes."
     alt: "Printable list of Christmas decoration dates for 2027: Twelfth Night Jan. 5, Epiphany Jan. 6 and Candlemas Feb. 2, with days before Candlemas and Done boxes"
     data:
@@ -76,8 +90,6 @@ assets:
         - { date: "2027-01-05", cells: { Tradition: "Twelfth Night", "What it marks": "Last of the 12 days, eve of Epiphany" }, src: 2, quote: "Christmas would then last 12 days, ending with feasting and revels on the 5th of January" }
         - { date: "2027-01-06", cells: { Tradition: "Epiphany", "What it marks": "English Heritage date" }, src: 3, quote: "continued until the Epiphany on 6 January." }
         - { date: "2027-02-02", cells: { Tradition: "Candlemas", "What it marks": "Medieval end of Christmas" }, src: 3, quote: "keep your Christmas decorations up until 2 February" }
-      unconfirmed:
-        - { label: "2026-27 tree collection dates", why: "Cities other than New York City had not posted them" }
 downloads:
   - group: "When to Take Down Christmas Decorations 2027 printables"
     title: "When to Take Down Christmas Decorations 2027"
@@ -122,8 +134,16 @@ English Heritage says Candlemas "was observed as the official end of Christmas i
 
 ## What to do with a real Christmas tree
 
-The New York City Department of Sanitation (DSNY) said on Dec. 24, 2025 that "city residents no longer must follow a limited schedule to get rid of their real Christmas trees," and the New York City curbside answer is the regular collection day. Last season's Mulchfest ran from Dec. 26, 2025 through Jan. 11, 2026; the 2026-27 Mulchfest dates are not yet announced. For other cities, no 2026-27 tree dates appear in the sources used here, so check your city's sanitation page. Our [Christmas tree recycling story](/news/christmas-tree-recycling-2027-by-city/) lists rules for 10 cities and last season's windows, and the [Christmas and New Year trash pickup story](/news/christmas-new-year-trash-pickup-2026-by-city/) covers holiday-week collection changes.
+City tree programs for the 2026-27 season run on their own dates:
+
+| City | 2026-27 tree drop-off | Details |
+|---|---|---|
+| New York City | Sat., Dec. 26, 2026 to Sun., Jan. 10, 2027 | NYC Mulchfest: 76 NYC Parks drop-off sites, during park hours |
+| Houston | Dec. 26, 2026 through Jan. 30, 2027 | Natural, undecorated trees at 16 participating locations in Houston and surrounding communities ([City of Houston](https://www.houstontx.gov/solidwaste/holidaytree)) |
+| Philadelphia | Mon., Jan. 4 through Sat., Jan. 16, 2027 | City-run drop-off ([City of Philadelphia](https://www.phila.gov/services/trash-recycling-city-upkeep/residential-trash-and-recycling/dispose-of-christmas-trees/)) |
+
+The City Life and Chelsea Community News report the NYC Mulchfest dates, with Chipping Weekend on Saturday and Sunday, Jan. 9-10, from 10 a.m. to 2 p.m. Take lights, ornaments and netting off the tree first. For curbside pickup, the New York City Department of Sanitation (DSNY) said on Dec. 24, 2025 that "city residents no longer must follow a limited schedule to get rid of their real Christmas trees." Our [Christmas tree recycling story](/news/christmas-tree-recycling-2027-by-city/) covers more cities, and the [Christmas and New Year trash pickup story](/news/christmas-new-year-trash-pickup-2026-by-city/) covers holiday-week collection changes.
 
 ## Free Christmas decoration dates 2027 sheet to print
 
-The printable lists Twelfth Night on Jan. 5, Epiphany on Jan. 6 and Candlemas on Feb. 2, 2027, with the days left before Candlemas computed for each and a Done box beside every row. The U.S. Catholic dates, Jan. 3 and Jan. 10, are in its source note. Tree collection dates are marked as not yet confirmed for cities other than New York.
+The printable lists Twelfth Night on Jan. 5, Epiphany on Jan. 6 and Candlemas on Feb. 2, 2027, with the days left before Candlemas computed for each and a Done box beside every row. The U.S. Catholic dates, Jan. 3 and Jan. 10, are in its source note. The source note also gives the NYC Mulchfest dates, Dec. 26, 2026 to Jan. 10, 2027.
