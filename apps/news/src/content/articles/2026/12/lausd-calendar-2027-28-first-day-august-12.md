@@ -83,7 +83,7 @@ assets:
         - { from: "2028-06-19", kind: holiday, label: "Juneteenth Holiday", src: 1, quote: "Juneteenth Holiday 06/19/28 (2028-06-19)" }
       unconfirmed:
         - { label: "Unassigned days", why: "Sept. 21, Oct. 11, Nov. 22-24 and April 24 are orange in the grid and not named; confirm with your school" }
-        - { label: "Final calendar", why: "Tentative until union work-year negotiations are settled" }
+        - { label: "Union work-year agreement", why: "Tentative until union work-year negotiations are settled" }
       family:
         - "Conferences"
         - "Back-to-school night"
