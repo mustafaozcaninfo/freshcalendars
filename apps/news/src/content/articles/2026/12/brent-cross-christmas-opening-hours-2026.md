@@ -3,7 +3,7 @@ title: "Brent Cross Christmas Opening Hours 2026: Boxing Day 10am-8pm"
 description: "Brent Cross is closed on Christmas Day 2026 and open 10am to 8pm on Boxing Day, Dec. 26. Day-by-day hours to Jan. 3, late nights and a printable."
 type: news
 publishedAt: "2026-12-08T06:20:00-05:00"
-updatedAt: "2026-12-08T06:20:00-05:00"
+updatedAt: "2026-12-25T19:23:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["brent cross christmas opening hours 2026", "brent cross boxing day opening hours", "brent cross new year's day opening hours", "brent cross late night shopping christmas"]
@@ -77,7 +77,7 @@ hero:
     author: "David Howard"
     authorUrl: "https://www.geograph.org.uk/profile/6358"
 summary:
-  - "Brent Cross is closed on Christmas Day, Friday, Dec. 25, 2026, and open 10am to 8pm on Boxing Day, Saturday, Dec. 26, the centre says."
+  - "Brent Cross is closed on Christmas Day, Friday, Dec. 25, 2026, and open 10am to 8pm on Boxing Day, Saturday, Dec. 26, the centre says; its John Lewis reopens Dec. 27."
   - "Christmas Eve and New Year's Eve are 10am to 6pm, and New Year's Day, Friday, Jan. 1, 2027, is 12pm to 6pm."
   - "Late nights run to 9pm from Monday, Dec. 14 to Saturday, Dec. 19 and Monday, Dec. 21 to Wednesday, Dec. 23."
   - "Usual hours resume on Monday, Jan. 4, 2027: Monday to Saturday 10am to 8pm, Sunday 11am to 6pm."
@@ -88,16 +88,25 @@ faq:
     a: "The centre says restaurants stay open until 9pm Monday to Saturday and 7pm on Sunday, and close at 6pm on Christmas Eve, New Year's Eve and New Year's Day."
   - q: "Is Brent Cross open on Monday, Dec. 28, 2026?"
     a: "Yes, 10am to 8pm, although GOV.UK lists Dec. 28 as the Boxing Day substitute bank holiday in England."
+  - q: "Is John Lewis Brent Cross open on Boxing Day 2026?"
+    a: "No. John Lewis says only Trafford and Stratford City open on Boxing Day and all its other shops, which include Brent Cross, reopen Sunday, Dec. 27."
   - q: "When do normal Brent Cross hours return?"
     a: "From Monday, Jan. 4, 2027, according to the centre's opening-hours page."
 sources:
   - title: "Brent Cross Opening Hours | Open 7/7"
     url: "https://brentcross.co.uk/opening-hours"
     publisher: "Brent Cross"
-    date: "2026-12-08"
+    date: "2026-12-25"
   - title: "Bank holidays"
     url: "https://www.gov.uk/bank-holidays"
     publisher: "GOV.UK"
+  - title: "The John Lewis Winter Sale Guide 2026"
+    url: "https://www.johnlewis.com/content/lifestyle/guide-to-winter-sale"
+    publisher: "John Lewis"
+    date: "2026-12-14"
+  - title: "John Lewis Brent Cross"
+    url: "https://www.johnlewis.com/our-shops/brent-cross"
+    publisher: "John Lewis"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -124,7 +133,7 @@ downloads:
 draft: false
 ---
 
-**Brent Cross in north London is closed on Christmas Day, Friday, Dec. 25, 2026, and open 10am to 8pm on Boxing Day, Saturday, Dec. 26, according to the centre's opening-hours page.** The page, published by Brent Cross and checked on Dec. 8, 2026, headlines the run with "Late nights are back" and lists every day to Jan. 3, 2027.
+**Brent Cross in north London is closed on Christmas Day, Friday, Dec. 25, 2026, and open 10am to 8pm on Boxing Day, Saturday, Dec. 26, according to the centre's opening-hours page.** The page, published by Brent Cross and checked on Dec. 25, 2026, headlines the run with "Late nights are back" and lists every day to Jan. 3, 2027. The John Lewis shop at the centre does not open on Boxing Day.
 
 ## Brent Cross hours, Dec. 14 to Jan. 3
 
@@ -153,6 +162,8 @@ The page lists 10am to 9pm from Monday, Dec. 14 to Saturday, Dec. 19, and again 
 
 Boxing Day falls on Saturday, Dec. 26, and Brent Cross is open 10am to 8pm. Sunday, Dec. 27 is 11am to 6pm. Monday, Dec. 28 is the Boxing Day substitute bank holiday in England on the GOV.UK list, and the centre gives it 10am to 8pm, the same as Tuesday and Wednesday. The page's general bank-holiday line also says 10am to 8pm, but its dated rows govern, and they show Christmas Day as closed. Our [bank holiday story](/news/uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28/) explains the substitute day.
 
+[John Lewis says](https://www.johnlewis.com/content/lifestyle/guide-to-winter-sale) only Trafford and Stratford City open on Boxing Day and all its other shops, which include Brent Cross, reopen Sunday, Dec. 27. Our [John Lewis Christmas hours story](/news/john-lewis-christmas-opening-hours-2026/) covers the chain.
+
 ## Brent Cross on New Year's Eve and New Year's Day
 
 New Year's Eve, Thursday, Dec. 31, is 10am to 6pm. New Year's Day, Friday, Jan. 1, 2027, is a bank holiday on the GOV.UK list and Brent Cross opens from 12pm to 6pm, later than its usual 10am start. Saturday, Jan. 2 is 10am to 8pm and Sunday, Jan. 3 is 12pm to 6pm. From Monday, Jan. 4 the usual hours resume.
@@ -165,4 +176,4 @@ For other London centres, see the [Westfield London hours story](/news/westfield
 
 ## Print the Brent Cross Christmas hours card
 
-The printable lists Dec. 14 to Jan. 3 with the bank holidays marked and a line to write your own store's hours. Print the [December 2026 calendar](/december-calendars.html) or the [January 2027 calendar](/january-calendars.html) beside it.
+The printable lists Dec. 14 to Jan. 3 (hours first checked Dec. 8, 2026, and unchanged since) with the bank holidays marked and a line to write your own store's hours. Print the [December 2026 calendar](/december-calendars.html) or the [January 2027 calendar](/january-calendars.html) beside it.
