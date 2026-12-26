@@ -19,6 +19,7 @@
     "smoke:lighthouse": "node scripts/smoke-lighthouse.mjs",
     "news:dev": "pnpm --filter @freshcalendars/news dev",
     "news:build": "pnpm --filter @freshcalendars/news build",
+    "news:check": "NEWS_SKIP_IMAGES=1 NEWS_INCLUDE_FUTURE=1 pnpm -s news:build && pnpm -s news:verify && pnpm -s news:seo-audit",
     "news:trending": "node scripts/news-trending.mjs",
     "news:update-list": "node scripts/news-update-list.mjs",
     "news:downloads": "node scripts/news-downloads.mjs",
