@@ -1,9 +1,9 @@
 ---
 title: "Supermarket Christmas Opening Hours 2026: 10 UK Chains, Day by Day"
-description: "Co-op, Aldi and M&S confirm Dec. 25 closures; Co-op opens 9am to 7pm on Boxing Day, Aldi is shut. 10 chains, Dec. 24 to Jan. 1, and a printable."
+description: "Tesco, Sainsbury's and Morrisons open 9am to 6pm on Boxing Day 2026; Aldi, M&S and Waitrose are closed. 10 chains to Jan. 1, with a printable."
 type: news
 publishedAt: "2026-12-18T06:39:00-05:00"
-updatedAt: "2026-12-18T06:39:00-05:00"
+updatedAt: "2026-12-25T23:32:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 dateline: "London"
@@ -11,16 +11,16 @@ keywords: ["supermarket opening hours christmas 2026", "supermarket christmas op
 assets:
   overlay: true
   kicker: "Supermarket hours, Christmas 2026"
-  date: "2026-12-24"
-  card: { top: "UK supermarkets, Christmas Day 2026", big: "Closed Dec. 25", bottom: "Boxing Day hours differ by chain" }
+  date: "2026-12-26"
+  card: { top: "Tesco, Sainsbury's, Morrisons", big: "9 a.m.-6 p.m.", bottom: "Boxing Day, Sat., Dec. 26" }
   printable:
     kit: fact-table
     slug: uk-supermarket-christmas-hours-2026-2027
     group: uk-supermarket-christmas-hours-2026
     title: "UK Supermarket Christmas Hours 2026-27: 10 Chains"
-    subtitle: "Dec. 24 to Jan. 1: 2026 hours where announced, 2025 hours where not"
-    note: "Source: Co-op news release (Dec. 15, 2026); Aldi UK press centre (Sept. 2, 2026); Marks & Spencer store pages; Hello! and LBC (Dec. 2025); GOV.UK. Hours vary by store."
-    description: "One-page UK supermarket Christmas hours 2026-27 sheet: 10 chains from Dec. 24 to Jan. 1, with 2026 hours where announced and 2025 hours where not."
+    subtitle: "Dec. 24 to Jan. 1: 2026 hours; Iceland shows 2025 where reported"
+    note: "Source: Surrey Extra (updated Dec. 22, 2026); HuffPost UK (Dec. 18); Heart (Dec. 23); Manchester Evening News (Dec. 25); The Independent (Dec. 14); Express (Nov. 15); Co-op (Dec. 15); Aldi UK (Sept. 2); Marks & Spencer store pages; LBC (Dec. 2025); GOV.UK."
+    description: "One-page UK supermarket Christmas hours 2026-27 sheet: 10 chains from Dec. 24 to Jan. 1, with 2026 hours as reported and Iceland's 2025 Boxing Day hours."
     alt: "Printable table of UK supermarket Christmas and New Year opening hours 2026-27 for 10 chains from Dec. 24 to Jan. 1"
     landscape: true
     data:
@@ -32,40 +32,43 @@ assets:
         - { key: dec31, label: "Thu., Dec. 31" }
         - { key: jan1, label: "Fri., Jan. 1" }
       rows:
-        - cells: { chain: "Tesco", dec24: "2025: 6 a.m.-7 p.m.", dec25: "2025: closed", dec26: "2025: 9 a.m.-6 p.m.", dec31: "2025: not confirmed", jan1: "2025: 10 a.m.-5 p.m." }
-          src: 3
-          quote: "Christmas Eve: 6 am – 7 pm (Express stores 7 am to 10 pm) | Tesco is shut up and down the UK on Christmas Day. | Boxing Day: 9 am – 6 pm. Open in Scotland 10 am to 6 pm"
-        - cells: { chain: "Sainsbury's", dec24: "2025: 6 a.m.-7 p.m.", dec25: "2025: closed", dec26: "2025: 8 a.m.-8 p.m.", dec31: "2025: not confirmed", jan1: "2025: 10 a.m.-5 p.m." }
-          src: 3
-          quote: "Boxing Day: 8am - 8pm"
-        - cells: { chain: "Asda", dec24: "2025: 6 a.m.-7 p.m.", dec25: "2025: closed", dec26: "2025: 6 a.m.-7 p.m.", dec31: "2025: 6 a.m.-7 p.m.", jan1: "2025: 10 a.m.-5 p.m." }
-          src: 3
-        - cells: { chain: "Morrisons", dec24: "2025: 6 a.m.-6 p.m.", dec25: "2025: closed", dec26: "2025: 9 a.m.-6 p.m.", dec31: "2025: 7 a.m.-6 p.m.", jan1: "2025: 10 a.m.-5 p.m." }
-          src: 3
-        - cells: { chain: "Waitrose", dec24: "2025: 7 a.m.-4 p.m.", dec25: "2025: closed", dec26: "2025: closed (England, Wales)", dec31: "2025: 8 a.m.-6 p.m.", jan1: "2025: not confirmed" }
-          src: 3
-          quote: "Christmas Eve: 7 am to 4 pm | New Year's Eve: 8 am to 6 pm"
-        - cells: { chain: "Lidl", dec24: "2025: 7 a.m.-6 p.m.", dec25: "2025: closed", dec26: "2025: closed (England, Wales)", dec31: "2025: 8 a.m.-6 p.m.", jan1: "2025: closed (England, Wales)" }
-          src: 4
-          quote: "Christmas Eve: 7 am to 6 pm | New Year's Eve: 8 am to 6 pm | New Year's Day: Closed in England and Wales. Open in Scotland from 9am to 6pm"
-        - cells: { chain: "Co-op", dec24: "2026: morning until 9 p.m.", dec25: "2026: closed", dec26: "2026: 9 a.m.-7 p.m.", dec31: "2026: morning until 9 p.m.", jan1: "2026: 9 a.m.-8 p.m." }
+        - cells: { chain: "Tesco", dec24: "6 a.m.-7 p.m.", dec25: "Closed", dec26: "9 a.m.-6 p.m.", dec31: "6 a.m.-7 p.m.", jan1: "9 a.m.-6 p.m." }
+          src: 6
+          quote: "Christmas Eve: Extra stores and Superstores 6am to 7pm. | Boxing Day: Extra stores and Superstores 9am to 6pm. | New Year’s Eve: Extra stores 6am to 7pm. | New Year’s Day: Extra stores 9am to 6pm."
+        - cells: { chain: "Sainsbury's", dec24: "6 a.m.-7 p.m.", dec25: "Closed", dec26: "9 a.m.-6 p.m.", dec31: "Varies; Redhill 7 a.m.-7 p.m.", jan1: "Varies; Redhill 9 a.m.-8 p.m." }
+          src: 6
+          quote: "Christmas Eve: 6am to 7pm. Christmas Day: closed. | Boxing Day: 9am to 6pm. Sunday 27 December: 10am to 4pm. | New Year’s Eve: 7am to 7pm. New Year’s Day: 9am to 8pm."
+        - cells: { chain: "Asda", dec24: "Closes 7 p.m.", dec25: "Closed", dec26: "9 a.m. to 6 or 7 p.m.", dec31: "Closes 7 or 8 p.m.", jan1: "9 a.m. to 6 or 7 p.m." }
+          src: 6
+          quote: "Christmas Eve: most large stores close at 7pm. Christmas Day: closed. | Boxing Day: 9am to 6pm or 7pm. | New Year’s Eve: most large stores close at 8pm. New Year’s Day: 9am to 7pm."
+        - cells: { chain: "Morrisons", dec24: "6 a.m.-6 p.m.", dec25: "Closed", dec26: "9 a.m.-6 p.m.", dec31: "7 a.m.-7 p.m.", jan1: "9 a.m.-6 p.m." }
+          src: 6
+          quote: "Christmas Eve, Thursday 24 December: 6am to 6pm. | Boxing Day, Saturday 26 December: 9am to 6pm. | New Year’s Eve: 7am to 7pm. New Year’s Day: 9am to 6pm."
+        - cells: { chain: "Waitrose", dec24: "Varies by store", dec25: "Closed", dec26: "Closed, bar a few motorway shops", dec31: "Varies by store", jan1: "Most shops open, per Surrey Extra; HuffPost UK says closed" }
+          src: 6
+          quote: "Waitrose closes on Christmas Day and Boxing Day, apart from a few shops at motorway service stations. | On New Year’s Day, Waitrose says most of its shops will be open"
+        - cells: { chain: "Lidl (England)", dec24: "7 a.m.-6 p.m.; inside M25 7 a.m.-7 p.m.", dec25: "Closed", dec26: "Closed; inside M25 10 a.m.-6 p.m.", dec31: "8 a.m.-6 p.m.; inside M25 8 a.m.-7 p.m.", jan1: "Closed; inside M25 10 a.m.-6 p.m." }
+          src: 6
+          quote: "Lidl, inside the M25 7am to 7pm Closed 10am to 6pm | Lidl, outside the M25 7am to 6pm Closed Closed | Lidl, inside the M25 8am to 7pm 10am to 6pm | Lidl, outside the M25 8am to 6pm Closed"
+        - cells: { chain: "Co-op", dec24: "Morning until 9 p.m.", dec25: "Closed", dec26: "9 a.m.-7 p.m.", dec31: "Morning until 9 p.m.", jan1: "9 a.m.-8 p.m." }
           src: 1
           quote: "Thursday 24 December (Christmas Eve): Co-op convenience stores open as usual in the morning until 9pm | Friday 25 December (Christmas Day): Closed | Saturday 26 December (Boxing Day): 9am - 7pm | Sunday 27 December: Open as usual, typically 7am - 10pm | Thursday 31 December (New Year's Eve): Open as usual in the morning until 9pm | Friday 1 January (New Year's Day): 9am - 8pm"
-        - cells: { chain: "Aldi", dec24: "Not announced", dec25: "2026: closed", dec26: "2026: closed", dec31: "Not announced", jan1: "2026: closed" }
+        - cells: { chain: "Aldi", dec24: "Closes 6 p.m.", dec25: "Closed", dec26: "Closed", dec31: "8 a.m.-6 p.m.", jan1: "Closed" }
           src: 2
           quote: "will close on Christmas Day and Boxing Day, before welcoming customers back on Sunday 27th December 2026. | Stores will also close on New Year's Day"
-        - cells: { chain: "M&S", dec24: "2026: closes 6 p.m.", dec25: "2026: closed", dec26: "2026: closed", dec31: "2026: 8 a.m.-6 p.m.", jan1: "2026: closed" }
-          src: 9
+        - cells: { chain: "M&S", dec24: "Closes 6 p.m.", dec25: "Closed", dec26: "Closed", dec31: "8 a.m.-6 p.m.", jan1: "Closed" }
+          src: 12
           quote: "08:00 - 18:00 | Closed"
         - cells: { chain: "Iceland", dec24: "Not announced", dec25: "Not announced", dec26: "2025: closed (England, Wales, Northern Ireland)", dec31: "Not announced", jan1: "Not announced" }
-          src: 4
+          src: 7
           quote: "Boxing Day: Closed in England, Wales and Northern Ireland. Open in Scotland 9am to 6pm"
       note:
-        - "2025 means last year's hours, not a forecast. Hours vary by store."
+        - "Hours vary by store. Tesco's Dec. 24 opening is 7 a.m. in Heart's list."
         - "Sun., Dec. 27: large shops in England and Wales may open six hours between 10 a.m. and 6 p.m.; Co-op typically 7 a.m.-10 p.m."
-        - "Write your store's posted hours for Dec. 24, 26 and Jan. 1 here."
+        - "Write your store's posted hours for Dec. 26, 31 and Jan. 1 here."
       unconfirmed:
-        - { label: "2026 hours for Tesco, Sainsbury's, Asda, Morrisons, Waitrose, Lidl and Iceland", why: "Not announced by the chains as of Dec. 18, 2026" }
+        - { label: "Iceland 2026 hours", why: "Not announced" }
+        - { label: "Waitrose on New Year's Day", why: "Surrey Extra and HuffPost UK differ" }
 hero:
   src: ../../../../assets/news/uk-supermarket-christmas-opening-hours-2026/uk-supermarket-christmas-opening-hours-2026.webp
   alt: "Fresh produce shelves in a supermarket, a file photo for supermarket Christmas opening hours 2026"
@@ -77,15 +80,15 @@ hero:
     source: "https://commons.wikimedia.org/wiki/File:Fresh_produce_shelves_in_L_Intermarche_supermarket_in_Quebec_City.jpg"
     author: "Wilfredo Rodríguez (Wilfredor)"
 summary:
-  - "Co-op's Dec. 15, 2026 release lists Christmas Day closed and Boxing Day, Saturday, Dec. 26, 9 a.m. to 7 p.m.; Aldi UK says its stores close on Christmas Day, Boxing Day and New Year's Day."
-  - "Three Marks & Spencer (M&S) store pages list Dec. 25 and Dec. 26 closed and Christmas Eve to 6 p.m."
-  - "Tesco, Sainsbury's, Asda, Morrisons, Waitrose, Lidl and Iceland had not announced 2026 hours by Dec. 18, so the table shows their 2025 hours, labeled 2025."
+  - "On Boxing Day, Sat., Dec. 26, 2026, newsrooms list Tesco, Sainsbury's and Morrisons at 9 a.m. to 6 p.m. and Asda from 9 a.m., closing 6 or 7 p.m. by store."
+  - "Aldi, Marks & Spencer (M&S) and Waitrose are closed; in England, Lidl opens only inside the M25, from 10 a.m. to 6 p.m."
+  - "Co-op's Dec. 15, 2026 release lists 9 a.m. to 7 p.m. on Boxing Day and 9 a.m. to 8 p.m. on New Year's Day; Iceland has announced no 2026 hours."
   - "Sunday, Dec. 27 brings the six-hour limit for large shops in England and Wales, and GOV.UK puts the Boxing Day bank holiday on Monday, Dec. 28."
 faq:
   - q: "Which supermarkets are open on Boxing Day 2026?"
-    a: "Co-op lists 9 a.m. to 7 p.m. on Saturday, Dec. 26. Aldi UK and three checked M&S stores are closed. The other seven chains had not announced 2026 hours; in 2025 Tesco opened 9 a.m. to 6 p.m. and Morrisons 9 a.m. to 6 p.m."
+    a: "Tesco, Sainsbury's and Morrisons (9 a.m. to 6 p.m.), Asda (from 9 a.m.), Co-op (9 a.m. to 7 p.m.) and Lidl inside the M25 in England (10 a.m. to 6 p.m.). Aldi, M&S and Waitrose are closed, apart from a few Waitrose motorway service shops."
   - q: "Are supermarkets open on New Year's Day 2027?"
-    a: "Co-op lists 9 a.m. to 8 p.m. on Friday, Jan. 1. Aldi UK and three checked M&S stores are closed. For the other chains the table shows 2025 hours, such as 10 a.m. to 5 p.m. at Tesco, Sainsbury's and Asda."
+    a: "Tesco and Morrisons are listed at 9 a.m. to 6 p.m. and Co-op at 9 a.m. to 8 p.m. Asda opens at 9 a.m. and closes at 6 or 7 p.m. Aldi and M&S are closed. Reports differ on Waitrose, and Lidl in England opens only inside the M25."
   - q: "Can large supermarkets open on Christmas Day 2026?"
     a: "In England and Wales, no. The Christmas Day (Trading) Act 2004 says a large shop must not be open on Christmas Day for serving retail customers. A large shop is over 280 square metres."
   - q: "Why are some supermarkets open fewer hours on Sunday, Dec. 27?"
@@ -99,10 +102,22 @@ sources:
     url: "https://www.aldipresscentre.co.uk/?p=19269"
     publisher: "Aldi UK press centre"
     date: "2026-09-02"
-  - title: "Christmas supermarket opening times: When Asda, Sainsbury's, Tesco and more are open during the festive period"
-    url: "https://www.hellomagazine.com/cuisine/873409/christmas-supermarket-opening-times-2025"
-    publisher: "Hello!"
-    date: "2025-12-17"
+  - title: "Supermarket Christmas Opening Hours – All The Dates And Times To Know"
+    url: "https://www.huffingtonpost.co.uk/entry/tesco-asda-lidl-sainsburys-morrisons-christmas-opening-hours-2026_uk_6b240bc0e4b0be1abaf19ae5"
+    publisher: "HuffPost UK"
+    date: "2026-12-18"
+  - title: "Supermarket opening times - when Tesco, Asda, Sainsbury's and more are open over Christmas"
+    url: "https://www.heart.co.uk/lifestyle/supermarket-christmas-opening-times-tesco-asda-sainsburys-aldi/"
+    publisher: "Heart"
+    date: "2026-12-23"
+  - title: "Boxing Day 2026 supermarket opening and closing times for Tesco, Lidl, Aldi, Asda and more"
+    url: "https://uk.news.yahoo.com/supermarket-opening-times-christmas-eve-165019175.html"
+    publisher: "Manchester Evening News (via Yahoo News UK)"
+    date: "2026-12-25"
+  - title: "Supermarket Christmas opening times 2026: Tesco, Sainsbury's, Asda, Morrisons, Aldi, Lidl, M&S and Waitrose"
+    url: "https://www.surreyextra.uk/uk/supermarket-christmas-opening-hours-2026/"
+    publisher: "Surrey Extra"
+    date: "2026-12-22"
   - title: "UK supermarket opening hours Christmas 2025"
     url: "https://www.lbc.co.uk/article/uk-supermarket-opening-hours-christmas-2025-5HjdPJW_2/"
     publisher: "LBC"
@@ -131,6 +146,14 @@ sources:
     url: "https://www.marksandspencer.com/stores/glasgow-silverburn-9137"
     publisher: "Marks & Spencer"
     date: "2026-12-15"
+  - title: "Aldi confirms Christmas opening hours"
+    url: "https://www.aol.co.uk/articles/aldi-confirms-christmas-opening-hours-141700000.html"
+    publisher: "Express (via AOL)"
+    date: "2026-11-15"
+  - title: "Aldi opening hours for Christmas and New Year's 2026"
+    url: "https://www.independent.co.uk/bulletin/lifestyle/aldi-christmas-opening-hours-2026-new-years-b3100230.html"
+    publisher: "The Independent"
+    date: "2026-12-14"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -142,7 +165,7 @@ related: [co-op-christmas-opening-hours-2026-boxing-day, whats-open-boxing-day-2
 downloads:
   - group: "UK Supermarket Christmas Hours 2026-27 printables"
     title: "UK Supermarket Christmas Hours 2026-27: 10 Chains"
-    description: "One-page UK supermarket Christmas hours 2026-27 sheet: 10 chains from Dec. 24 to Jan. 1, with 2026 hours where announced and 2025 hours where not."
+    description: "One-page UK supermarket Christmas hours 2026-27 sheet: 10 chains from Dec. 24 to Jan. 1, with 2026 hours as reported and Iceland's 2025 Boxing Day hours."
     preview: ../../../../assets/news/uk-supermarket-christmas-hours-2026/uk-supermarket-christmas-hours-2026-2027.png
     alt: "Printable table of UK supermarket Christmas and New Year opening hours 2026-27 for 10 chains from Dec. 24 to Jan. 1"
     pdf: "/news/downloads/uk-supermarket-christmas-hours-2026/uk-supermarket-christmas-hours-2026-2027.pdf"
@@ -150,7 +173,7 @@ downloads:
     pages: 1
   - group: "UK Supermarket Christmas Hours 2026-27 printables"
     title: "UK Supermarket Christmas Hours 2026-27: 10 Chains (A4)"
-    description: "One-page UK supermarket Christmas hours 2026-27 sheet: 10 chains from Dec. 24 to Jan. 1, with 2026 hours where announced and 2025 hours where not. A4 paper."
+    description: "One-page UK supermarket Christmas hours 2026-27 sheet: 10 chains from Dec. 24 to Jan. 1, with 2026 hours as reported and Iceland's 2025 Boxing Day hours. A4 paper."
     preview: ../../../../assets/news/uk-supermarket-christmas-hours-2026/uk-supermarket-christmas-hours-2026-2027-a4.png
     alt: "Printable table of UK supermarket Christmas and New Year opening hours 2026-27 for 10 chains from Dec. 24 to Jan. 1, A4"
     pdf: "/news/downloads/uk-supermarket-christmas-hours-2026/uk-supermarket-christmas-hours-2026-2027-a4.pdf"
@@ -159,40 +182,42 @@ downloads:
 draft: false
 ---
 
-**Co-op's Dec. 15, 2026 release lists its stores as closed on Christmas Day and open 9 a.m. to 7 p.m. on Boxing Day, Saturday, Dec. 26, while Aldi UK's Sept. 2, 2026 press release says its stores close on Christmas Day, Boxing Day and New Year's Day.** Seven of the 10 big chains, Tesco, Sainsbury's, Asda, Morrisons, Waitrose, Lidl and Iceland, had not announced 2026 hours by Dec. 18, so their cells show 2025 hours, labeled as last year's.
+**On Boxing Day, Saturday, Dec. 26, 2026, large Tesco, Sainsbury's and Morrisons stores open 9 a.m. to 6 p.m. and Asda opens from 9 a.m., according to HuffPost UK, Heart, Manchester Evening News and Surrey Extra.** Aldi, Marks & Spencer (M&S) and Waitrose are closed, apart from a few Waitrose shops at motorway services. In England, Lidl opens only inside the M25, from 10 a.m. to 6 p.m.
 
 ## Supermarket hours, Dec. 24 to Jan. 1, for 10 UK chains
 
-Each cell says which year it is from. "2026" is the chain's own release or a store page; "2025" is what Hello! and Leading Britain's Conversation (LBC) reported last year, not a forecast. "Not confirmed" means the 2025 sources differ. Hours vary by store.
+Hours are for 2026 and vary by store; a place name means that branch's listing. They come from those four newsrooms, Co-op's Dec. 15 release, Aldi UK's Sept. 2 release and M&S store pages. Iceland has announced nothing for 2026, so its one figure is from 2025, as reported by Leading Britain's Conversation (LBC).
 
 | Chain | Thu., Dec. 24 | Fri., Dec. 25 | Sat., Dec. 26 | Sun., Dec. 27 | Thu., Dec. 31 | Fri., Jan. 1 |
 |---|---|---|---|---|---|---|
-| [Tesco](/news/tesco-christmas-opening-hours-2026-boxing-day/) | 2025: 6 a.m.-7 p.m. | 2025: closed | 2025: 9 a.m.-6 p.m. | Not announced | 2025: not confirmed | 2025: 10 a.m.-5 p.m. |
-| [Sainsbury's](/news/sainsburys-christmas-opening-hours-2026-boxing-day/) | 2025: 6 a.m.-7 p.m. | 2025: closed | 2025: 8 a.m.-8 p.m. | Not announced | 2025: not confirmed | 2025: 10 a.m.-5 p.m. |
-| [Asda](/news/asda-christmas-opening-hours-2026-boxing-day/) | 2025: 6 a.m.-7 p.m. | 2025: closed | 2025: 6 a.m.-7 p.m. | Not announced | 2025: 6 a.m.-7 p.m. | 2025: 10 a.m.-5 p.m. |
-| [Morrisons](/news/morrisons-christmas-opening-hours-2026-boxing-day/) | 2025: 6 a.m.-6 p.m. | 2025: closed | 2025: 9 a.m.-6 p.m. | Not announced | 2025: 7 a.m.-6 p.m. | 2025: 10 a.m.-5 p.m. |
-| [Waitrose](/news/waitrose-christmas-opening-hours-2026-boxing-day/) | 2025: 7 a.m.-4 p.m. | 2025: closed | 2025: closed (England and Wales) | Not announced | 2025: 8 a.m.-6 p.m. | 2025: not confirmed |
-| [Lidl](/news/lidl-christmas-opening-hours-2026-boxing-day/) | 2025: 7 a.m.-6 p.m. | 2025: closed | 2025: closed (England and Wales) | Not announced | 2025: 8 a.m.-6 p.m. | 2025: closed (England and Wales) |
-| [Co-op](https://www.co-operative.coop/media/news-releases/co-op-confirms-store-opening-hours-for-the-festive-season-helping-keep-christmas-conveniently-on-track-close-to-home-for-customers) | 2026: open as usual in the morning until 9 p.m. | 2026: closed | 2026: 9 a.m.-7 p.m. | 2026: open as usual, typically 7 a.m.-10 p.m. | 2026: open as usual in the morning until 9 p.m. | 2026: 9 a.m.-8 p.m. |
-| [Aldi UK](https://www.aldipresscentre.co.uk/?p=19269) | Not announced | 2026: closed | 2026: closed | 2026: stores reopen | Not announced | 2026: closed |
-| [Marks & Spencer (M&S)](https://www.marksandspencer.com/stores/york-246) | 2026: closes 6 p.m. | 2026: closed | 2026: closed | 2026: varies by store | 2026: 8 a.m.-6 p.m. | 2026: closed |
+| [Tesco](/news/tesco-christmas-opening-hours-2026-boxing-day/) | 6 a.m.-7 p.m. (Heart: from 7 a.m.) | Closed | 9 a.m.-6 p.m. | Varies: 11 a.m.-5 p.m. Stretford; 10 a.m.-4 p.m. Rochdale, Horley | 6 a.m.-7 p.m. | 9 a.m.-6 p.m. |
+| [Sainsbury's](/news/sainsburys-christmas-opening-hours-2026-boxing-day/) | 6 a.m.-7 p.m. | Closed | 9 a.m.-6 p.m. | Varies: 10 a.m.-4 p.m. Redhill | Varies: 7 a.m.-7 p.m. Heaton Park, Redhill | Varies: 9 a.m.-8 p.m. Redhill |
+| [Asda](/news/asda-christmas-opening-hours-2026-boxing-day/) | Closes 7 p.m.; opening varies | Closed | From 9 a.m.; closes 6 or 7 p.m. | Varies: 11 a.m.-5 p.m. Eastlands, Levenshulme; 10 a.m.-4 p.m. Burgh Heath | Closes 7 or 8 p.m. | 9 a.m. to 6 or 7 p.m. |
+| [Morrisons](/news/morrisons-christmas-opening-hours-2026-boxing-day/) | 6 a.m.-6 p.m. | Closed | 9 a.m.-6 p.m. | 10 a.m.-4 p.m. Leigh, Swinton, Woking | 7 a.m.-7 p.m. | 9 a.m.-6 p.m. |
+| [Waitrose](/news/waitrose-christmas-opening-hours-2026-boxing-day/) | Varies by store | Closed | Closed, apart from a few motorway service shops | 10 a.m.-4 p.m. Horley; check others | Varies by store | Most shops open, per Surrey Extra; HuffPost UK says closed |
+| [Lidl](/news/lidl-christmas-opening-hours-2026-boxing-day/) | England: 7 a.m.-6 p.m.; inside M25 7 a.m.-7 p.m. | Closed | England: closed, but 10 a.m.-6 p.m. inside M25 | Normal Sunday hours | England: 8 a.m.-6 p.m.; inside M25 8 a.m.-7 p.m. | England: closed, but 10 a.m.-6 p.m. inside M25 |
+| [Co-op](https://www.co-operative.coop/media/news-releases/co-op-confirms-store-opening-hours-for-the-festive-season-helping-keep-christmas-conveniently-on-track-close-to-home-for-customers) | Open as usual in the morning until 9 p.m. | Closed | 9 a.m.-7 p.m. | Open as usual, typically 7 a.m.-10 p.m. | Open as usual in the morning until 9 p.m. | 9 a.m.-8 p.m. |
+| [Aldi UK](https://www.aldipresscentre.co.uk/?p=19269) | Closes 6 p.m.; opening varies | Closed | Closed | Reopens | 8 a.m.-6 p.m. | Closed |
+| [Marks & Spencer (M&S)](https://www.marksandspencer.com/stores/york-246) | Closes 6 p.m. | Closed | Closed | Varies by store | 8 a.m.-6 p.m. | Closed |
 | [Iceland](/news/iceland-christmas-opening-hours-2026-boxing-day/) | Not announced | Not announced | 2025: closed (England, Wales, Northern Ireland) | Not announced | Not announced | Not announced |
 
-The Co-op rows are for its convenience stores, and it says larger formats may vary. Aldi says opening times "will vary locally in the days before Christmas" and gave no Dec. 24 or Dec. 31 hours. The M&S rows come from three store pages, York, Longbridge and Glasgow Silverburn, not a national schedule. A [free printable](#print-the-supermarket-hours-sheet) carries the same table.
+Tesco Express: many open until 10 p.m. on Dec. 24, 9 a.m. to 7 p.m. on Dec. 26, until 10 p.m. on Dec. 31 and 8 a.m. to 10 p.m. on Jan. 1. The Co-op row is for its convenience stores; larger formats may vary. Aldi's New Year's Eve hours are as reported by the Express and The Independent. The M&S row comes from the York, Longbridge and Glasgow Silverburn store pages. A [free printable](#print-the-supermarket-hours-sheet) covers the same chains.
 
 Full hours by chain: [Tesco](/news/tesco-christmas-opening-hours-2026-boxing-day/), [Sainsbury's](/news/sainsburys-christmas-opening-hours-2026-boxing-day/), [Asda](/news/asda-christmas-opening-hours-2026-boxing-day/), [Morrisons](/news/morrisons-christmas-opening-hours-2026-boxing-day/), [Waitrose](/news/waitrose-christmas-opening-hours-2026-boxing-day/), [Lidl](/news/lidl-christmas-opening-hours-2026-boxing-day/), [Co-op](/news/co-op-christmas-opening-hours-2026-boxing-day/), [Aldi UK](/news/aldi-uk-christmas-opening-hours-2026-boxing-day/), [M&S](/news/mands-christmas-opening-hours-2026-boxing-day/) and [Iceland](/news/iceland-christmas-opening-hours-2026-boxing-day/).
 
-## Which chains confirm Boxing Day 2026 hours?
+## Boxing Day 2026 hours, chain by chain
 
-Co-op lists "Saturday 26 December (Boxing Day): 9am - 7pm". Aldi UK's release says stores "will close on Christmas Day and Boxing Day" and welcome customers back on Sunday, Dec. 27, 2026. Three M&S store pages show Dec. 26 closed.
+- Tesco and Morrisons: 9 a.m. to 6 p.m. in all four newsroom lists.
+- Sainsbury's: supermarkets 9 a.m. to 6 p.m. in all four; Manchester Evening News gives convenience stores 9 a.m. to 9 p.m.
+- Asda: from 9 a.m. Heart lists a 6 p.m. close, HuffPost UK and Manchester Evening News 7 p.m., and Surrey Extra either, by store.
+- Lidl: Manchester Evening News reports stores in Wales closed and stores in Scotland open; Heart gives Scotland 11 a.m. to 5 p.m.
+- Aldi: its release says stores "will close on Christmas Day and Boxing Day" and reopen Sunday, Dec. 27.
 
-For Tesco, Sainsbury's, Asda, Morrisons, Waitrose, Lidl and Iceland, nothing is announced for 2026. In 2025, Hello! and LBC agreed that Waitrose and Lidl were closed on Boxing Day in England and Wales, while Tesco and Morrisons opened 9 a.m. to 6 p.m. and Asda 6 a.m. to 7 p.m.
+## Sunday, Dec. 27 and the Dec. 28 bank holiday
 
-## Why Sunday, Dec. 27 and Monday, Dec. 28 matter this year
+GOV.UK lists "28 December | Monday | Boxing Day (substitute day)". On Sunday, a large shop in England and Wales may open only "during any continuous period of six hours on a Sunday beginning no earlier than 10 am and ending no later than 6 pm", under the Sunday Trading Act 1994.
 
-Dec. 26, 2026 is a Saturday, so GOV.UK lists "28 December | Monday | Boxing Day (substitute day)". Sunday, Dec. 27 sits between the two. The Sunday Trading Act 1994 lets a large shop in England and Wales open only "during any continuous period of six hours on a Sunday beginning no earlier than 10 am and ending no later than 6 pm". Co-op's convenience stores are small shops and list Sunday as open as usual, typically 7 a.m. to 10 p.m.
-
-Co-op's release lists Monday, Dec. 28 as "Open as usual, typically 7am - 10pm". The chains' other Dec. 28 hours were not found. See [when is Boxing Day in the UK](/when-is/uk-boxing-day/) and our story on [what is open on Boxing Day and the Dec. 28 bank holiday](/news/whats-open-boxing-day-2026-uk-bank-holiday-monday-december-28/).
+For Monday, newsrooms list Tesco at 6 a.m. to midnight in Stretford and Rochdale and 8 a.m. to 8 p.m. in Horley; Sainsbury's 8 a.m. to 8 p.m. at Heaton Park and Redhill; Morrisons 7 a.m. to 10 p.m. in Leigh and Swinton and 7 a.m. to 11 p.m. in Woking; and Lidl in England 8 a.m. to 8 p.m. Co-op lists "Open as usual, typically 7am - 10pm". See [when is Boxing Day in the UK](/when-is/uk-boxing-day/) and [what is open on Boxing Day and Dec. 28](/news/whats-open-boxing-day-2026-uk-bank-holiday-monday-december-28/).
 
 ## Why large supermarkets close on Christmas Day
 
@@ -202,8 +227,8 @@ New Year's Day is different in Scotland: a closure there needs a ministerial ord
 
 ## How to check your store
 
-Chains say hours vary by store. Look up your branch on the chain's store finder, write its Dec. 24, Dec. 26 and Jan. 1 hours on the printable and plan the week on the [December 2026 calendar](/december-calendars.html).
+Look up your branch on the chain's store finder, write its Dec. 26, Dec. 31 and Jan. 1 hours on the printable and plan the week on the [December 2026 calendar](/december-calendars.html).
 
 ## Print the supermarket hours sheet
 
-The free one-page printable, in Letter and A4 sizes, lists the 10 chains from Dec. 24 to Jan. 1, marks each cell 2026 or 2025 and leaves a line for your store's posted hours.
+The free one-page printable, in Letter and A4 sizes, lists the 10 chains from Dec. 24 to Jan. 1 and leaves a line for your store's posted hours.
