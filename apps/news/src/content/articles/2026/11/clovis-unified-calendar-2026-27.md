@@ -53,7 +53,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [fresno-unified-calendar-2026-27-breaks, capistrano-unified-calendar-2026-27, spring-break-2027-dates-school-districts]
+related: [fresno-unified-calendar-2026-27-breaks, capistrano-unified-calendar-2026-27, clovis-unified-calendar-2027-28-first-day-august-16]
 assets:
   overlay: true
   kicker: "Clovis Unified · 2026-27"

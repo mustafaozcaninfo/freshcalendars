@@ -49,7 +49,7 @@ internalLinks:
     label: "Printable school-year calendar 2026-27"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [san-jose-unified-calendar-2026-27, winter-break-2026-school-districts-dates, oakland-unified-calendar-2026-27]
+related: [san-jose-unified-calendar-2026-27, winter-break-2026-school-districts-dates, san-francisco-unified-calendar-2027-28-first-day-august-16]
 assets:
   overlay: true
   kicker: "SFUSD · 2026-27"
