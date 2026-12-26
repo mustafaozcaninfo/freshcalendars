@@ -39,14 +39,24 @@ const run = (cmd, args) => execFileSync(cmd, args, { encoding: "utf8", stdio: ["
 const git = (...a) => run("git", a);
 // GitHub answers a call with a server error now and then ("Something went wrong while executing
 // your query", Dec. 16, 2026: the run failed and mailed the owner). Such a call is tried three
-// times, 20 s apart; any other error is thrown at once.
+// times, 20 s apart; any other error is thrown at once. When GitHub stays out of reach past the
+// third try (Dec. 26, 2026: api.github.com timed out for 4.5 minutes), the run ends green with a
+// warning: the watchdog runs again within minutes and does the same work, so a red run and a mail
+// tell the owner nothing. Set DESK_WATCHDOG_FAKE_OUTAGE=1 to try this path.
 const TRANSIENT = /Something went wrong|HTTP 50[0234]|timeout|timed out|connection reset|Could not resolve|error connecting/i;
 const gh = (...a) => {
   for (let n = 1; ; n++) {
-    try { return run("gh", a); }
-    catch (e) {
-      if (n === 3 || !TRANSIENT.test(`${e.stderr ?? ""} ${e.message}`)) throw e;
-      spawnSync("sleep", ["20"]);
+    try {
+      if (process.env.DESK_WATCHDOG_FAKE_OUTAGE) throw Object.assign(new Error("fake outage"), { stderr: "dial tcp: i/o timeout" });
+      return run("gh", a);
+    } catch (e) {
+      const text = `${e.stderr ?? ""} ${e.message}`;
+      if (!TRANSIENT.test(text)) throw e;
+      if (n === 3) {
+        console.log(`::warning::GitHub did not answer after three tries (${String(e.stderr ?? e.message).trim().split("\n").pop()}); this run stops here and the next one takes over.`);
+        process.exit(0);
+      }
+      spawnSync("sleep", [process.env.DESK_WATCHDOG_FAKE_OUTAGE ? "0" : "20"]);
     }
   }
 };
