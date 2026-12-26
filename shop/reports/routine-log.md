@@ -1214,3 +1214,9 @@ Tools: `batch.py pick` tests `must_title` against the listing's own title, `move
 - Relink 81 and 30 pages, all 200. `ui_shot.mjs` at 390 and 1440 px of the five categories and eight products: status 200, one H1, no overflow, no console errors. The other 15 new pages were not opened in a browser. No score published, nothing deleted.
 - Open points: (1) The dry-pick counts in the queue's notes ignore copies: 23 pages came from the 64 picked. The eight cells left will likely give about a third of their counts, and top-ups of one or two pages barely repay a run; the review of Dec. 28 may want to weigh that. (2) 12470 (live): the title says 2027-2028, one bullet of its listing says Jan 2026 to Dec 2027; check the page. (3) New ids are in `shop/batches/log/2026-12-26-c.json` and `-d.json`, moved ones in `-c-moved.json`.
 - Next run first (Dec. 26, 21:07): `10-inch-digital-calendars-no-subscription` (new category, moves first; count the floor of 15 after the copy check), `gardening-calendars`, `a5-daily-planners`, `planners-with-pockets` (new category, no moves: likely to fall under 15 after the copy check, so run the pick and the check before `mkcat`).
+
+## 2026-12-26 open points of the day closed (managing session, about 17:00 UTC)
+
+- Guide 319 (`15-inch-digital-calendars-with-chore-chart`): Skylight Calendar 2 $299.99 to $349.99, $23.33 an inch. Guide 293 (`digital-calendars-with-google-calendar-sync`): Ankra 15.6 in $179.99 to $129.57, 8.31 an inch, its row moved to third place and the sentence that named it corrected. Bodies read back identical, prices recorded.
+- Products 10346 and 12470: the pages already state the contradiction in the listing (15.6 against 21.5 inch; Jan 2026 to Dec 2027 against 2027-2028). Nothing to change.
+- The refill rule now counts only what is left after `copy_check.py`. The products run was started again at 16:45 UTC for the next four cells.
