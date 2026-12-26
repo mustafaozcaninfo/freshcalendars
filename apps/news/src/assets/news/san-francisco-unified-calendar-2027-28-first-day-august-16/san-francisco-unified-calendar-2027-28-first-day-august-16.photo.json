@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:1c500fa3-d62d-48dc-a362-8b60c4d298e1",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Galileo High School - San Francisco, CA - DSC04075",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=50294502",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/8/86/Galileo_High_School_-_San_Francisco%2C_CA_-_DSC04075.jpg",
+  "width": 5472,
+  "height": 3648,
+  "license": "CC0 1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+  "thumb": "https://api.openverse.org/v1/images/1c500fa3-d62d-48dc-a362-8b60c4d298e1/thumb/",
+  "author": "Daderot",
+  "authorUrl": "https://commons.wikimedia.org/wiki/User:Daderot",
+  "ok": true,
+  "slug": "san-francisco-unified-calendar-2027-28-first-day-august-16",
+  "fetchedAt": "2026-12-26T07:42:25.963Z",
+  "original": "5472×3648",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: Daderot / wikimedia, cropped, edited",
+  "overlay": true
+}

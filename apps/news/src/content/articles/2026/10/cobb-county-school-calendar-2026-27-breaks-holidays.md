@@ -54,7 +54,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/april-calendars.html"
     label: "April 2027 printable calendar"
-related: [gwinnett-county-schools-calendar-2026-27-breaks, fulton-county-schools-calendar-2026-27-breaks, henry-county-schools-calendar-2026-27]
+related: [gwinnett-county-schools-calendar-2026-27-breaks, fulton-county-schools-calendar-2026-27-breaks, cobb-county-school-calendar-2027-28-first-day-august-2]
 assets:
   overlay: true
   kicker: "Cobb schools 2026-27"

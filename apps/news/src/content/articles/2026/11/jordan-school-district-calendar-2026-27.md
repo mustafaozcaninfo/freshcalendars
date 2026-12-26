@@ -52,7 +52,7 @@ internalLinks:
     label: "Printable school-year calendar 2026-27"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [denver-public-schools-calendar-2026-27-breaks, winter-break-2026-school-districts-dates, spring-break-2027-dates-school-districts]
+related: [denver-public-schools-calendar-2026-27-breaks, winter-break-2026-school-districts-dates, jordan-school-district-calendar-2027-28-first-day-august-17]
 assets:
   overlay: true
   kicker: "Jordan School District · 2026-27"

@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:3cc22746-9bab-4657-825f-343a7992e069",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "File:Riverton High School (Utah).JPG",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=39493375",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/5/54/Riverton_High_School_%28Utah%29.JPG",
+  "width": 5152,
+  "height": 3864,
+  "license": "CC0 1.0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "thumb": "https://api.openverse.org/v1/images/3cc22746-9bab-4657-825f-343a7992e069/thumb/",
+  "author": "Tjag51",
+  "authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Tjag51&action=edit&redlink=1",
+  "ok": true,
+  "slug": "jordan-school-district-calendar-2027-28-first-day-august-17",
+  "fetchedAt": "2026-12-26T07:42:15.782Z",
+  "original": "5152×3864",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: Tjag51 / wikimedia, cropped, edited",
+  "overlay": true
+}
