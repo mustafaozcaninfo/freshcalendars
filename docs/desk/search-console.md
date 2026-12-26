@@ -1,10 +1,10 @@
 # Search Console (generated, do not edit)
 
-Read 2026-12-26T09:14 UTC for sc-domain:freshcalendars.com. Windows end 3 days before the read (Search Console data is late). Source: `scripts/news-gsc.mjs`, daily. Web, image and Discover results are separate: each section says which.
+Read 2026-12-26T15:42 UTC for sc-domain:freshcalendars.com. Windows end 3 days before the read (Search Console data is late). Source: `scripts/news-gsc.mjs`, daily. Web, image and Discover results are separate: each section says which.
 
 ## Gate for the phase decision (docs/DESK.md)
 
-- PASS: At least 60% of /news/ URLs published 7 to 21 days ago are indexed — 91% (59 of 65 sampled)
+- PASS: At least 60% of /news/ URLs published 7 to 21 days ago are indexed — 85% (55 of 65 sampled)
 - PASS: /news/ clicks and impressions did not fall two weeks in a row — no
 - CHECK: No manual action and no security issue — not in the API: check Search Console > Security & Manual Actions
 
@@ -291,28 +291,28 @@ Ranking in web results but absent from image results (hero alt text, caption, fi
 
 ## Indexing
 
-Sample of 90 stories published 2 to 21 days ago (the gate counts the 65 that are 7 to 21 days old): 84 Submitted and indexed, 6 Excluded by ‘noindex’ tag.
+Sample of 90 stories published 2 to 21 days ago (the gate counts the 65 that are 7 to 21 days old): 80 Submitted and indexed, 10 Excluded by ‘noindex’ tag.
 
-- not indexed: /news/nyt-midi-crossword-answers-december-7-2026/ (Excluded by ‘noindex’ tag), 19 days old
-- not indexed: /news/nyt-connections-sports-edition-hints-answers-december-9-2026-807/ (Excluded by ‘noindex’ tag), 17 days old
-- not indexed: /news/nyt-letter-boxed-answer-hints-december-11-2026/ (Excluded by ‘noindex’ tag), 16 days old
-- not indexed: /news/nyt-pips-hints-answers-december-12-2026/ (Excluded by ‘noindex’ tag), 15 days old
-- not indexed: /news/nyt-midi-crossword-answers-december-12-2026/ (Excluded by ‘noindex’ tag), 14 days old
-- not indexed: /news/contexto-answer-hints-december-14-2026-1548/ (Excluded by ‘noindex’ tag), 13 days old
+- not indexed: /news/nyt-pips-hints-answers-december-7-2026/ (Excluded by ‘noindex’ tag), 20 days old
+- not indexed: /news/nyt-letter-boxed-answer-hints-december-8-2026/ (Excluded by ‘noindex’ tag), 19 days old
+- not indexed: /news/quordle-hints-answers-december-7-2026-1778/ (Excluded by ‘noindex’ tag), 19 days old
+- not indexed: /news/nyt-connections-hints-answers-december-9-2026-1277/ (Excluded by ‘noindex’ tag), 18 days old
+- not indexed: /news/quordle-hints-answers-december-8-2026-1779/ (Excluded by ‘noindex’ tag), 18 days old
+- not indexed: /news/nyt-crossword-answers-december-10-2026/ (Excluded by ‘noindex’ tag), 16 days old
+- not indexed: /news/wordle-hint-answer-today-december-11-2026-2001/ (Excluded by ‘noindex’ tag), 16 days old
+- not indexed: /news/blossom-word-game-answers-december-11-2026/ (Excluded by ‘noindex’ tag), 15 days old
+- not indexed: /news/nyt-pips-hints-answers-december-13-2026/ (Excluded by ‘noindex’ tag), 14 days old
+- not indexed: /news/nyt-strands-hints-answers-december-15-2026-1017/ (Excluded by ‘noindex’ tag), 12 days old
 
 ## Sitemaps
 
-- /sitemap.xml: 0 errors, 0 warnings, 9,611 URLs submitted, last read 2026-12-26
+- /sitemap.xml: 0 errors, 0 warnings, 9,612 URLs submitted, last read 2026-12-26
 - /sitemap.xml: 0 errors, 0 warnings, 201 URLs submitted, last read 2026-12-19
 - /news/news-sitemap.xml: 0 errors, 0 warnings, 108 URLs submitted, last read 2026-12-25
-- /news/sitemap.xml: 0 errors, 0 warnings, 2,258 URLs submitted, last read 2026-12-25
+- /news/sitemap.xml: 0 errors, 0 warnings, 2,296 URLs submitted, last read 2026-12-25
 
 ## Experiments (title and snippet changes of the search desk, 14 days before against 14 days after)
 
-- is-michaels-open-christmas-day-2026-christmas-eve-hours (changed 2026-12-09): before 3 clicks, 1,247 impressions, CTR 0.24%, position 4.8; after 0 clicks, 642 impressions, CTR 0%, position 7.6
-- taco-bell-december-2026-menu-horchata-flamin-hot (changed 2026-12-09): before 6 clicks, 473 impressions, CTR 1.27%, position 8; after 0 clicks, 97 impressions, CTR 0%, position 7.7
-- government-funding-deadline-december-11-2026-shutdown (changed 2026-12-09): before 0 clicks, 28 impressions, CTR 0%, position 20.9; after 0 clicks, 45 impressions, CTR 0%, position 17.6
-- lhsaa-prep-classic-2026-superdome-schedule-kickoff-times (changed 2026-12-09): before 14 clicks, 925 impressions, CTR 1.51%, position 5.6; after 1 clicks, 58 impressions, CTR 1.72%, position 8.1
 - asda-christmas-opening-hours-2026-boxing-day (changed 2026-12-10): before 12 clicks, 2,071 impressions, CTR 0.58%, position 11.2; after: not yet (13 of 15 days)
 - high-school-football-state-championships-2026-dates-by-state (changed 2026-12-10): before 0 clicks, 92 impressions, CTR 0%, position 25.6; after: not yet (13 of 15 days)
 - dcps-calendar-2026-27-dc-public-schools-breaks (changed 2026-12-11): before 0 clicks, 317 impressions, CTR 0%, position 23; after: not yet (12 of 15 days)

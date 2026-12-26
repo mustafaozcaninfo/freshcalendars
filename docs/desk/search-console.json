@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T09:14:23.575Z",
+ "generatedAt": "2026-12-26T15:42:47.972Z",
  "site": "sc-domain:freshcalendars.com",
  "windows": [
   {
@@ -135,7 +135,7 @@
  "gate": [
   {
    "rule": "At least 60% of /news/ URLs published 7 to 21 days ago are indexed",
-   "value": "91% (59 of 65 sampled)",
+   "value": "85% (55 of 65 sampled)",
    "pass": true
   },
   {
@@ -2481,48 +2481,72 @@
  "indexed": {
   "checked": 65,
   "sampled": 90,
-  "indexed": 59,
+  "indexed": 55,
   "notIndexed": [
    {
-    "url": "https://freshcalendars.com/news/nyt-midi-crossword-answers-december-7-2026/",
+    "url": "https://freshcalendars.com/news/nyt-pips-hints-answers-december-7-2026/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 20
+   },
+   {
+    "url": "https://freshcalendars.com/news/nyt-letter-boxed-answer-hints-december-8-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 19
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-connections-sports-edition-hints-answers-december-9-2026-807/",
+    "url": "https://freshcalendars.com/news/quordle-hints-answers-december-7-2026-1778/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
-    "age": 17
+    "age": 19
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-letter-boxed-answer-hints-december-11-2026/",
+    "url": "https://freshcalendars.com/news/nyt-connections-hints-answers-december-9-2026-1277/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 18
+   },
+   {
+    "url": "https://freshcalendars.com/news/quordle-hints-answers-december-8-2026-1779/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 18
+   },
+   {
+    "url": "https://freshcalendars.com/news/nyt-crossword-answers-december-10-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 16
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-pips-hints-answers-december-12-2026/",
+    "url": "https://freshcalendars.com/news/wordle-hint-answer-today-december-11-2026-2001/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 16
+   },
+   {
+    "url": "https://freshcalendars.com/news/blossom-word-game-answers-december-11-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 15
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-midi-crossword-answers-december-12-2026/",
+    "url": "https://freshcalendars.com/news/nyt-pips-hints-answers-december-13-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 14
    },
    {
-    "url": "https://freshcalendars.com/news/contexto-answer-hints-december-14-2026-1548/",
+    "url": "https://freshcalendars.com/news/nyt-strands-hints-answers-december-15-2026-1017/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
-    "age": 13
+    "age": 12
    }
   ],
   "states": {
-   "Submitted and indexed": 84,
-   "Excluded by ‘noindex’ tag": 6
+   "Submitted and indexed": 80,
+   "Excluded by ‘noindex’ tag": 10
   },
   "unknown": 0
  },
@@ -2532,7 +2556,7 @@
    "errors": 0,
    "warnings": 0,
    "lastDownloaded": "2026-12-26T04:46:17.843Z",
-   "submitted": 9611
+   "submitted": 9612
   },
   {
    "path": "https://freshcalendars.com/sitemap.xml",
@@ -2553,84 +2577,10 @@
    "errors": 0,
    "warnings": 0,
    "lastDownloaded": "2026-12-25T19:58:05.636Z",
-   "submitted": 2258
+   "submitted": 2296
   }
  ],
  "experiments": [
-  {
-   "slug": "is-michaels-open-christmas-day-2026-christmas-eve-hours",
-   "changedAt": "2026-12-09",
-   "what": "title: \"Is Michaels Open on Christmas Day 2026? Closed Every Year 2022-2025\" → \"Is Michaels Open on Christmas Eve 2026? 7 a.m.-6 p.m. in 2024\"; description and first sentence per brief, Christmas Eve H2 moved under the table, hero alt ends Christmas Eve 2026; no 2026 hours on the Michaels press ...",
-   "before": {
-    "clicks": 3,
-    "impressions": 1247,
-    "ctr": 0.24,
-    "position": 4.8
-   },
-   "after": {
-    "clicks": 0,
-    "impressions": 642,
-    "ctr": 0,
-    "position": 7.6
-   },
-   "daysAfter": 14
-  },
-  {
-   "slug": "taco-bell-december-2026-menu-horchata-flamin-hot",
-   "changedAt": "2026-12-09",
-   "what": "title: \"Taco Bell New Menu December 2026: Horchata Freeze Arrives Dec. 10\" → unchanged; H2 \"Is Taco Bell doing a holiday meal in 2026?\" with FAQ, description per brief; Butter Chicken Chalupa and Quesadilla Dec. 10 (Dec. 3 post) and permanent Nacho Fries Dec. 10 with $1 offer Dec. 22 (Dec. 8 ...",
-   "before": {
-    "clicks": 6,
-    "impressions": 473,
-    "ctr": 1.27,
-    "position": 8
-   },
-   "after": {
-    "clicks": 0,
-    "impressions": 97,
-    "ctr": 0,
-    "position": 7.7
-   },
-   "daysAfter": 14
-  },
-  {
-   "slug": "government-funding-deadline-december-11-2026-shutdown",
-   "changedAt": "2026-12-09",
-   "kind": "ux",
-   "what": "first sentence and new first H2 \"Where the Dec. 11 funding deadline stands\" give the status as of Dec. 9; summary first bullet updated",
-   "before": {
-    "clicks": 0,
-    "impressions": 28,
-    "ctr": 0,
-    "position": 20.9
-   },
-   "after": {
-    "clicks": 0,
-    "impressions": 45,
-    "ctr": 0,
-    "position": 17.6
-   },
-   "daysAfter": 14
-  },
-  {
-   "slug": "lhsaa-prep-classic-2026-superdome-schedule-kickoff-times",
-   "changedAt": "2026-12-09",
-   "kind": "ux",
-   "what": "the 8 division cells link to their LHSAA brackets, jump line to kickoff times, tickets and TV, printable after the first paragraph",
-   "before": {
-    "clicks": 14,
-    "impressions": 925,
-    "ctr": 1.51,
-    "position": 5.6
-   },
-   "after": {
-    "clicks": 1,
-    "impressions": 58,
-    "ctr": 1.72,
-    "position": 8.1
-   },
-   "daysAfter": 14
-  },
   {
    "slug": "asda-christmas-opening-hours-2026-boxing-day",
    "changedAt": "2026-12-10",
