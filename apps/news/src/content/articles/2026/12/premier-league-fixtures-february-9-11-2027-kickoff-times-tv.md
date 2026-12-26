@@ -82,7 +82,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [premier-league-fixtures-february-5-7-2027-kickoff-times-tv, aston-villa-fixtures-february-2027-kick-off-times-tv, tottenham-fixtures-february-2027-kick-off-times-tv]
+related: [premier-league-fixtures-february-5-7-2027-kickoff-times-tv, sports-on-tv-today-february-11-2027, tottenham-fixtures-february-2027-kick-off-times-tv]
 downloads:
   - group: "Premier League Fixtures printables"
     title: "Premier League Fixtures, Feb. 9-11, 2027"
@@ -116,7 +116,7 @@ UK time in February is Greenwich Mean Time (GMT), five hours ahead of Eastern Ti
 
 ## Spurs v Man City kickoff time on Feb. 10
 
-Wednesday's late game starts at 20:15 UK time, which is 3:15 p.m. ET and 12:15 p.m. PT. The other four games that day kick off at 19:30 (2:30 p.m. ET): Coventry City v Liverpool, Everton v Leeds United, Fulham v Nottingham Forest and Newcastle United v Chelsea.
+Wednesday's late game starts at 20:15 UK time, which is 3:15 p.m. ET and 12:15 p.m. PT. The other four games that day kick off at 19:30 (2:30 p.m. ET): Coventry City v Liverpool, Everton v Leeds United, Fulham v Nottingham Forest and Newcastle United v Chelsea. The same day's NBA and NHL games are in [sports on TV Feb. 10](/news/sports-on-tv-today-february-10-2027/).
 
 ## Tuesday's four games on Feb. 9
 
