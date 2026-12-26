@@ -4249,7 +4249,7 @@
   {
    "cat": "21-inch-digital-calendars-no-subscription",
    "cid": 294,
-   "status": "open",
+   "status": "live",
    "want": 10,
    "min_price": 100,
    "per_brand": 2,
@@ -4263,12 +4263,16 @@
     "21.5 digital calendar chore chart family"
    ],
    "note": "Queued Dec. 26, 2026 by the managing session on the owner's order (\"add new products to the queue, do not let it run empty, researched\"). Live category: 27 live, 50 clicks in Dec. 12 to 25, 93 per 100 live a week (the planners family: 10.1). Full dry pick of Dec. 26 (three queries, titles read): 4 pass that no earlier open cell takes, 4 brands, 4 of them under sales rank 50,000. Top-up: no mkcat, no move, no floor; publish what passes, stop at 60 live, the depot's pages for this category counted.",
-   "added": "2026-12-26"
+   "added": "2026-12-26",
+   "live": "2026-12-26",
+   "products": 28,
+   "new_products": 1,
+   "result": "4 picked, 3 left hidden as color copies of live pages"
   },
   {
    "cat": "15-inch-digital-calendars-no-subscription",
    "cid": 259,
-   "status": "open",
+   "status": "live",
    "want": 9,
    "min_price": 60,
    "per_brand": 2,
@@ -4282,12 +4286,16 @@
     "15.6 smart family calendar touchscreen no monthly fee"
    ],
    "note": "Queued Dec. 26, 2026 by the managing session on the owner's order (\"add new products to the queue, do not let it run empty, researched\"). Live category: 44 live, 42 clicks in Dec. 12 to 25, 48 per 100 live a week (the planners family: 10.1). Full dry pick of Dec. 26 (three queries, titles read): 9 pass that no earlier open cell takes, 9 brands, 3 of them under sales rank 50,000. Top-up: no mkcat, no move, no floor; publish what passes, stop at 60 live, the depot's pages for this category counted.",
-   "added": "2026-12-26"
+   "added": "2026-12-26",
+   "live": "2026-12-26",
+   "products": 50,
+   "new_products": 7,
+   "result": "9 picked, 2 left hidden as color copies of live pages"
   },
   {
    "cat": "chinese-calendars-2027",
    "cid": 287,
-   "status": "open",
+   "status": "live",
    "want": 14,
    "min_price": 8,
    "per_brand": 4,
@@ -4301,12 +4309,16 @@
     "lich bloc 2027 tear off vietnamese"
    ],
    "note": "Queued Dec. 26, 2026 by the managing session on the owner's order (\"add new products to the queue, do not let it run empty, researched\"). Live category: 31 live, 31 clicks in Dec. 12 to 25, 50 per 100 live a week (the planners family: 10.1). Full dry pick of Dec. 26 (three queries, titles read): 14 pass that no earlier open cell takes, 7 brands, 3 of them under sales rank 50,000. Top-up: no mkcat, no move, no floor; publish what passes, stop at 60 live, the depot's pages for this category counted.",
-   "added": "2026-12-26"
+   "added": "2026-12-26",
+   "live": "2026-12-26",
+   "products": 47,
+   "new_products": 13,
+   "result": "Vietnamese: 14 picked, 1 copy taken out before the import"
   },
   {
    "cat": "chinese-calendars-2027",
    "cid": 287,
-   "status": "open",
+   "status": "live",
    "want": 15,
    "min_price": 8,
    "per_brand": 4,
@@ -4320,7 +4332,11 @@
     "2027 chinese tear off calendar daily"
    ],
    "note": "Queued Dec. 26, 2026 by the managing session on the owner's order (\"add new products to the queue, do not let it run empty, researched\"). Live category: 31 live, 31 clicks in Dec. 12 to 25, 50 per 100 live a week (the planners family: 10.1). Full dry pick of Dec. 26 (three queries, titles read): 15 pass that no earlier open cell takes, 5 brands, 9 of them under sales rank 50,000. Top-up: no mkcat, no move, no floor; publish what passes, stop at 60 live, the depot's pages for this category counted.",
-   "added": "2026-12-26"
+   "added": "2026-12-26",
+   "live": "2026-12-26",
+   "products": 47,
+   "new_products": 3,
+   "result": "Chinese: 15 picked, 12 taken out before the import as copies of live pages or of each other"
   },
   {
    "cat": "weekly-pocket-planners",
