@@ -23305,7 +23305,7 @@
 },
 "14456": {
 "asin": "B0HHRVZSHX",
-"cat": "10-inch-digital-calendars",
+"cat": "10-inch-digital-calendars-no-subscription",
 "other": false,
 "slug": "livingpai-10-1-in-digital-calendar-wood-no-subscription-32gb"
 },
@@ -23323,7 +23323,7 @@
 },
 "14459": {
 "asin": "B0GZZ46M5N",
-"cat": "10-inch-digital-calendars",
+"cat": "10-inch-digital-calendars-no-subscription",
 "other": false,
 "slug": "vejld-10-1-in-digital-calendar-no-subscription-32gb-touchscreen"
 },
@@ -26917,19 +26917,19 @@
 },
 "15070": {
 "asin": "B0HJGQDHPR",
-"cat": "10-inch-digital-calendars",
+"cat": "10-inch-digital-calendars-no-subscription",
 "other": false,
 "slug": "herncptar-10-1-in-digital-calendar-no-subscription-wall-or-desk"
 },
 "15071": {
 "asin": "B0HN7K3NC8",
-"cat": "10-inch-digital-calendars",
+"cat": "10-inch-digital-calendars-no-subscription",
 "other": false,
 "slug": "jaokpo-p216-10-1-in-digital-calendar-1080p-no-subscription"
 },
 "15072": {
 "asin": "B0HHS1LPN2",
-"cat": "10-inch-digital-calendars",
+"cat": "10-inch-digital-calendars-no-subscription",
 "other": false,
 "slug": "livingpai-10-1-in-digital-calendar-no-subscription-chore-chart"
 },
@@ -26953,7 +26953,7 @@
 },
 "15076": {
 "asin": "B0GY3FYHGF",
-"cat": "10-inch-digital-calendars",
+"cat": "10-inch-digital-calendars-no-subscription",
 "other": false,
 "slug": "cotoala-dc101-10-1-in-digital-calendar-no-subscription-32-gb"
 },
@@ -26965,13 +26965,13 @@
 },
 "15078": {
 "asin": "B0H6MQNVNT",
-"cat": "10-inch-digital-calendars",
+"cat": "10-inch-digital-calendars-no-subscription",
 "other": false,
 "slug": "fullja-10-1-in-digital-calendar-no-subscription-meal-planner"
 },
 "15079": {
 "asin": "B0HB49ZF8B",
-"cat": "10-inch-digital-calendars",
+"cat": "10-inch-digital-calendars-no-subscription",
 "other": false,
 "slug": "yinoche-mac-dp101-10-1-in-digital-calendar-no-subscription"
 },
@@ -26983,13 +26983,13 @@
 },
 "15080": {
 "asin": "B0HPJQHF5M",
-"cat": "10-inch-digital-calendars",
+"cat": "10-inch-digital-calendars-no-subscription",
 "other": false,
 "slug": "kevzezy-10-1-in-digital-calendar-no-subscription-wall-or-desk"
 },
 "15081": {
 "asin": "B0HCY4PSR4",
-"cat": "10-inch-digital-calendars",
+"cat": "10-inch-digital-calendars-no-subscription",
 "other": false,
 "slug": "american-lifetime-al-dcal-10-10-1-in-calendar-no-subscription"
 },
@@ -27001,7 +27001,7 @@
 },
 "15083": {
 "asin": "B0HF4T9GJJ",
-"cat": "10-inch-digital-calendars",
+"cat": "10-inch-digital-calendars-no-subscription",
 "other": false,
 "slug": "kiekie-ge005-10-1-in-cordless-digital-calendar-no-subscription"
 },
@@ -28096,6 +28096,54 @@
 "cat": "one-page-per-day-planners",
 "other": false,
 "slug": "2027-daily-planner-7-x-10-one-page-per-day-hourly-7am-to-9pm"
+},
+"15266": {
+"asin": "B0FS1MNWJD",
+"cat": "10-inch-digital-calendars-no-subscription",
+"other": false,
+"slug": "dxmart-10-1-inch-digital-calendar-no-subscription-fees-black"
+},
+"15267": {
+"asin": "B0HQN244YQ",
+"cat": "gardening-calendars",
+"other": false,
+"slug": "2027-plantable-wildflower-seed-desk-calendar-12-months-with-stand"
+},
+"15268": {
+"asin": "B0HJ19Y63C",
+"cat": "a5-daily-planners",
+"other": false,
+"slug": "asten-a5-undated-daily-planner-hourly-6-am-to-7-pm-pink"
+},
+"15269": {
+"asin": "B0HPS38PL2",
+"cat": "10-inch-digital-calendars-no-subscription",
+"other": false,
+"slug": "garvee-10-1-in-digital-calendar-no-subscription-wall-or-desk-hd"
+},
+"15270": {
+"asin": "B0HG1D4ZV9",
+"cat": "gardening-calendars",
+"other": false,
+"slug": "2027-plantable-seed-paper-desk-calendar-with-stand-5-w-x-4-2-h"
+},
+"15271": {
+"asin": "B0H1HMD8LP",
+"cat": "10-inch-digital-calendars-no-subscription",
+"other": false,
+"slug": "alolg-10-1-inch-digital-calendar-no-subscription-32gb-photo-frame"
+},
+"15272": {
+"asin": "B0HNPNLZXK",
+"cat": "gardening-calendars",
+"other": false,
+"slug": "2027-plantable-seed-desk-calendar-wooden-stand-5-9-w-x-4-7-h"
+},
+"15273": {
+"asin": "B0FGCPDLYY",
+"cat": "10-inch-digital-calendars-no-subscription",
+"other": false,
+"slug": "novarhome-10-1-in-digital-calendar-no-subscription-wall-or-desk"
 },
 "153": {
 "asin": "B0956XX9HR",
@@ -42091,7 +42139,7 @@
 },
 "5077": {
 "asin": "B0H69Z6NYM",
-"cat": "10-inch-digital-calendars",
+"cat": "10-inch-digital-calendars-no-subscription",
 "other": false,
 "slug": "10-1-in-smart-family-calendar-no-subscription"
 },
@@ -42139,7 +42187,7 @@
 },
 "5086": {
 "asin": "B0HDZBNC9J",
-"cat": "10-inch-digital-calendars",
+"cat": "10-inch-digital-calendars-no-subscription",
 "other": false,
 "slug": "forc-10-1-in-digital-calendar-no-subscription"
 },
@@ -42223,7 +42271,7 @@
 },
 "5100": {
 "asin": "B0GT9KVJMS",
-"cat": "10-inch-digital-calendars",
+"cat": "10-inch-digital-calendars-no-subscription",
 "other": false,
 "slug": "digital-wall-calendar-10-1-inch-touch-screen-no-subscription"
 },
@@ -42277,7 +42325,7 @@
 },
 "5109": {
 "asin": "B0HCBPS31S",
-"cat": "10-inch-digital-calendars",
+"cat": "10-inch-digital-calendars-no-subscription",
 "other": false,
 "slug": "digital-wall-calendar-10-1-inch-hd-ips-touch-no-subscription"
 },
@@ -42325,7 +42373,7 @@
 },
 "5116": {
 "asin": "B0GXFR4YR2",
-"cat": "10-inch-digital-calendars",
+"cat": "10-inch-digital-calendars-no-subscription",
 "other": false,
 "slug": "airzeen-10-1-in-digital-calendar-no-subscription-1080p-display"
 },
@@ -46375,7 +46423,7 @@
 },
 "6081": {
 "asin": "B0HFRTN685",
-"cat": "10-inch-digital-calendars",
+"cat": "10-inch-digital-calendars-no-subscription",
 "other": false,
 "slug": "10-1-in-digital-wall-calendar-for-2026-2027-no-subscription"
 },
@@ -59629,7 +59677,7 @@
 },
 "9666": {
 "asin": "B0FQCGFT95",
-"cat": "10-inch-digital-calendars",
+"cat": "10-inch-digital-calendars-no-subscription",
 "other": false,
 "slug": "10-1-in-digital-wall-calendar-20-users-no-subscription"
 },
@@ -61273,7 +61321,7 @@
 },
 "9941": {
 "asin": "B0HHHDT66D",
-"cat": "10-inch-digital-calendars",
+"cat": "10-inch-digital-calendars-no-subscription",
 "other": false,
 "slug": "10-1-in-digital-calendar-no-subscription-ai-import"
 },
@@ -61387,7 +61435,7 @@
 },
 "9959": {
 "asin": "B0FCYJVCWR",
-"cat": "10-inch-digital-calendars",
+"cat": "10-inch-digital-calendars-no-subscription",
 "other": false,
 "slug": "10-in-digital-calendar-no-subscription-1080-touchscreen"
 },
@@ -61447,7 +61495,7 @@
 },
 "9969": {
 "asin": "B0HKVYSFGK",
-"cat": "10-inch-digital-calendars",
+"cat": "10-inch-digital-calendars-no-subscription",
 "other": false,
 "slug": "10-1-in-digital-wall-calendar-no-subscription-chore-chart"
 },
