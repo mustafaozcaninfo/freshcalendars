@@ -1,0 +1,509 @@
+{
+ "title": "Sounds Good",
+ "editor": "Ian Livengood",
+ "publicationDate": "2026-12-26",
+ "constructors": [
+  "Olivia Mitra Framke"
+ ],
+ "width": 11,
+ "height": 11,
+ "cells": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  "H",
+  "A",
+  "V",
+  "A",
+  "R",
+  "T",
+  "I",
+  null,
+  null,
+  null,
+  "R",
+  "E",
+  "C",
+  "O",
+  "R",
+  "D",
+  "I",
+  "N",
+  "G",
+  null,
+  null,
+  "E",
+  "A",
+  "R",
+  "N",
+  "E",
+  "S",
+  "T",
+  "L",
+  "Y",
+  null,
+  null,
+  "A",
+  "D",
+  "O",
+  null,
+  null,
+  null,
+  "L",
+  "A",
+  "M",
+  null,
+  null,
+  "L",
+  "P",
+  "S",
+  null,
+  null,
+  null,
+  "E",
+  "L",
+  "S",
+  null,
+  null,
+  null,
+  "H",
+  "T",
+  "S",
+  null,
+  "E",
+  "R",
+  "A",
+  null,
+  null,
+  null,
+  null,
+  "O",
+  "I",
+  "L",
+  null,
+  "A",
+  "O",
+  "L",
+  null,
+  null,
+  "C",
+  "I",
+  "N",
+  "C",
+  "O",
+  null,
+  "C",
+  "L",
+  "A",
+  "I",
+  "M",
+  "G",
+  "U",
+  "E",
+  "S",
+  "T",
+  null,
+  "H",
+  "E",
+  "N",
+  "R",
+  "I",
+  "I",
+  "D",
+  "S",
+  null,
+  null,
+  null,
+  null,
+  null,
+  "D",
+  "E",
+  "C"
+ ],
+ "clues": [
+  {
+   "direction": "Across",
+   "label": "1",
+   "text": "Semisoft Danish cheese",
+   "cells": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "8",
+   "text": "What a streamer and podcaster using the images in this puzzle may be doing",
+   "cells": [
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "10",
+   "text": "With complete sincerity",
+   "cells": [
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "11",
+   "text": "\"Without further ___ ...\"",
+   "cells": [
+    45,
+    46,
+    47
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "12",
+   "text": "On the ___ (escaping capture)",
+   "cells": [
+    51,
+    52,
+    53
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "13",
+   "text": "Vinyl records",
+   "cells": [
+    56,
+    57,
+    58
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "14",
+   "text": "L L L",
+   "cells": [
+    62,
+    63,
+    64
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "15",
+   "text": "Abbr. after Crown or Dyker, in Brooklyn neighborhood names ",
+   "cells": [
+    68,
+    69,
+    70
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "17",
+   "text": "Span of time",
+   "cells": [
+    72,
+    73,
+    74
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "18",
+   "text": "Massage therapist's need",
+   "cells": [
+    79,
+    80,
+    81
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "19",
+   "text": "Early tech co. featured in the film \"You've Got Mail\"",
+   "cells": [
+    83,
+    84,
+    85
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "20",
+   "text": "___ de Mayo",
+   "cells": [
+    88,
+    89,
+    90,
+    91,
+    92
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "22",
+   "text": "Insurance submission",
+   "cells": [
+    94,
+    95,
+    96,
+    97,
+    98
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "25",
+   "text": "Airbnb user",
+   "cells": [
+    99,
+    100,
+    101,
+    102,
+    103
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "26",
+   "text": "\"The Snail\" artist Matisse",
+   "cells": [
+    105,
+    106,
+    107,
+    108,
+    109
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "27",
+   "text": "Bouncer's checks?",
+   "cells": [
+    110,
+    111,
+    112
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "28",
+   "text": "Boxing Day mo.",
+   "cells": [
+    118,
+    119,
+    120
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "1",
+   "text": "Gear for streamers and podcasters that's represented in this puzzle",
+   "cells": [
+    13,
+    24,
+    35,
+    46,
+    57,
+    68,
+    79,
+    90,
+    101,
+    112
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "2",
+   "text": "Certain puzzles or poems",
+   "cells": [
+    14,
+    25,
+    36,
+    47,
+    58,
+    69,
+    80,
+    91,
+    102
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "3",
+   "text": "Designer Diane ___ Furstenberg",
+   "cells": [
+    15,
+    26,
+    37
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "4",
+   "text": "\"___ we there yet?\"",
+   "cells": [
+    16,
+    27,
+    38
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "5",
+   "text": "Street crossers: Abbr.",
+   "cells": [
+    17,
+    28,
+    39
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "6",
+   "text": "Frida Kahlo in \"Frida,\" e.g.",
+   "cells": [
+    18,
+    29,
+    40,
+    51,
+    62,
+    73,
+    84,
+    95,
+    106
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "7",
+   "text": "Totally out to lunch",
+   "cells": [
+    19,
+    30,
+    41,
+    52,
+    63,
+    74,
+    85,
+    96,
+    107,
+    118
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "8",
+   "text": "Genuine",
+   "cells": [
+    23,
+    34,
+    45,
+    56
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "9",
+   "text": "Workout spots",
+   "cells": [
+    31,
+    42,
+    53,
+    64
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "16",
+   "text": "Word after \"coin\" or \"time\"",
+   "cells": [
+    70,
+    81,
+    92,
+    103
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "17",
+   "text": "Per person",
+   "cells": [
+    72,
+    83,
+    94,
+    105
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "20",
+   "text": "Technology used to create scenes of the lava planet Mustafar in \"Star Wars,\" in brief",
+   "cells": [
+    88,
+    99,
+    110
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "21",
+   "text": "Birth control option, for short",
+   "cells": [
+    89,
+    100,
+    111
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "23",
+   "text": "Rage",
+   "cells": [
+    97,
+    108,
+    119
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "24",
+   "text": "Gear for streamers and podcasters that's represented in this puzzle",
+   "cells": [
+    98,
+    109,
+    120
+   ]
+  }
+ ]
+}

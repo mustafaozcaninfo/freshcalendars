@@ -1,0 +1,269 @@
+{
+ "publicationDate": "2026-12-26",
+ "constructors": [
+  "Joel Fagliano"
+ ],
+ "width": 7,
+ "height": 7,
+ "cells": [
+  "L",
+  "I",
+  "S",
+  "T",
+  null,
+  null,
+  null,
+  "O",
+  "C",
+  "T",
+  "A",
+  "D",
+  "S",
+  null,
+  "T",
+  "U",
+  "R",
+  "N",
+  "R",
+  "E",
+  "D",
+  null,
+  null,
+  "I",
+  "G",
+  "A",
+  "V",
+  "E",
+  "R",
+  "I",
+  "P",
+  "O",
+  "P",
+  "E",
+  "N",
+  "E",
+  "V",
+  "E",
+  null,
+  "E",
+  "R",
+  "S",
+  "F",
+  "E",
+  "D",
+  null,
+  "S",
+  "E",
+  "E"
+ ],
+ "clues": [
+  {
+   "direction": "Across",
+   "label": "1",
+   "text": "\"Naughty\" or \"Nice\"",
+   "cells": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "5",
+   "text": "Groups of eight, like Santa's reindeer",
+   "cells": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "8",
+   "text": "What Santa's cheeks do in the wintertime",
+   "cells": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "10",
+   "text": "\"___ it my best shot!\"",
+   "cells": [
+    23,
+    24,
+    25,
+    26,
+    27
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "11",
+   "text": "Unwrap eagerly, as a Christmas present",
+   "cells": [
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "13",
+   "text": "Christmas ___",
+   "cells": [
+    35,
+    36,
+    37
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "14",
+   "text": "Sounds of verbal hesitation",
+   "cells": [
+    39,
+    40,
+    41
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "15",
+   "text": "U.S. central bank, with \"the\"",
+   "cells": [
+    42,
+    43,
+    44
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "16",
+   "text": "\"Do you ___ what I ___?\" (repeated question in a popular Christmas song)",
+   "cells": [
+    46,
+    47,
+    48
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "1",
+   "text": "Place to park",
+   "cells": [
+    0,
+    7,
+    14
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "2",
+   "text": "Hospital area, for short",
+   "cells": [
+    1,
+    8,
+    15
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "3",
+   "text": "Like candy canes",
+   "cells": [
+    2,
+    9,
+    16,
+    23,
+    30,
+    37,
+    44
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "4",
+   "text": "Expressive dance from Argentina",
+   "cells": [
+    3,
+    10,
+    17,
+    24,
+    31
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "6",
+   "text": "Window coverings",
+   "cells": [
+    11,
+    18,
+    25,
+    32,
+    39,
+    46
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "7",
+   "text": "Dangerous, as a thunderstorm",
+   "cells": [
+    12,
+    19,
+    26,
+    33,
+    40,
+    47
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "9",
+   "text": "Opposite of airy, for a cake",
+   "cells": [
+    20,
+    27,
+    34,
+    41,
+    48
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "11",
+   "text": "Football official",
+   "cells": [
+    28,
+    35,
+    42
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "12",
+   "text": "\"To All the Boys ___ Loved Before\" (2018 rom-com)",
+   "cells": [
+    29,
+    36,
+    43
+   ]
+  }
+ ]
+}
