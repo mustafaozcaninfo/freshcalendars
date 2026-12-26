@@ -4547,6 +4547,63 @@
    "fallback": "weekly-planners"
   },
   {
+   "cat": "27-inch-digital-calendars",
+   "cid": 242,
+   "status": "open",
+   "want": 10,
+   "min_price": 100,
+   "per_brand": 3,
+   "pages": 5,
+   "belongs": "digital calendars with a 27 inch screen",
+   "must": "calendar",
+   "must_title": "27\\W{0,3}(in|\"|”)",
+   "queries": [
+    "27 inch digital calendar touchscreen",
+    "27 inch digital wall calendar no subscription",
+    "large smart family calendar 27 inch"
+   ],
+   "note": "Queued Dec. 26, 2026 by the managing session (owner's order: keep the queue full), on the 16:45 run's own pick and copy check: 6 real new listings (B0HHS487KN, B0HJ5B7FVM, B0HNS4RCTZ, B0HJWTWCH3, B0HJGSG3TF, B0FRFWCRH2); 57 clicks per 100 in Dec. 19 to 25. Top-up: no mkcat, no move, no floor; stop at 60 live, the depot's pages counted.",
+   "added": "2026-12-26"
+  },
+  {
+   "cat": "15-inch-digital-calendars-with-chore-charts",
+   "cid": 359,
+   "status": "open",
+   "want": 13,
+   "min_price": 60,
+   "per_brand": 2,
+   "pages": 5,
+   "belongs": "15.6 to 16 inch digital calendars whose listing names a chore chart",
+   "must": "(?s)(?=.*calendar)(?=.*chore)",
+   "must_title": "1[5-8](\\.\\d)?.?(in|\"|”|’|')",
+   "queries": [
+    "15.6 inch digital calendar chore chart",
+    "15.6 inch digital chore chart for kids",
+    "16 inch digital calendar chore chart touchscreen"
+   ],
+   "note": "Queued Dec. 26, 2026 by the 16:45 products run (step 11, fewer than six cells open). Live category: 32 live, 8 clicks in Dec. 19 to 25, 25 per 100 live a week; its sibling 15-inch-digital-calendars-no-subscription 58 per 100 in Dec. 12 to 18 and 29 in Dec. 19 to 25. Full dry pick of Dec. 26 (three queries, titles read): 17 pass; copy_check.py against the live digital categories leaves 11 (one maker each, none with a live 15.6 inch page; out: YPI, Dragon Touch twice, VEJLD, Skyzoo, flyEVfish). Pictures not compared yet. Top-up: no mkcat, no move, no floor; stop at 60 live.",
+   "added": "2026-12-26"
+  },
+  {
+   "cat": "21-inch-digital-calendars",
+   "cid": 241,
+   "status": "open",
+   "want": 8,
+   "min_price": 100,
+   "per_brand": 3,
+   "pages": 5,
+   "belongs": "digital calendars with a 21 to 22 inch screen",
+   "must": "calendar",
+   "must_title": "(21\\.5|21.?in|22.?in)",
+   "queries": [
+    "21.5 inch digital calendar touchscreen",
+    "21.5 inch digital wall calendar chore chart",
+    "22 inch smart digital calendar family"
+   ],
+   "note": "Queued Dec. 26, 2026 by the managing session (owner's order: keep the queue full), on the 16:45 run's own pick and copy check: 4 real new listings (B0HL7ZWB73, B0HGLKD6MP, B0H1H5V3J8, B0GTLJKKZG); 55 clicks per 100 a week over Dec. 12 to 25. Top-up: no mkcat, no move, no floor; stop at 60 live, the depot's pages counted.",
+   "added": "2026-12-26"
+  },
+  {
    "cat": "leather-cover-planners",
    "cid": 311,
    "status": "open",
@@ -4620,25 +4677,6 @@
     "3 year planner 2027 to 2029 large"
    ],
    "note": "Queued Dec. 26, 2026 by the managing session on the owner's order (\"add new products to the queue, do not let it run empty, researched\"). Live category: 44 live, 14 clicks in Dec. 12 to 25, 16 per 100 live a week (the planners family: 10.1). Full dry pick of Dec. 26 (three queries, titles read): 11 pass that no earlier open cell takes, 8 brands, 11 of them under sales rank 50,000. Top-up: no mkcat, no move, no floor; publish what passes, stop at 60 live, the depot's pages for this category counted.",
-   "added": "2026-12-26"
-  },
-  {
-   "cat": "15-inch-digital-calendars-with-chore-charts",
-   "cid": 359,
-   "status": "open",
-   "want": 13,
-   "min_price": 60,
-   "per_brand": 2,
-   "pages": 5,
-   "belongs": "15.6 to 16 inch digital calendars whose listing names a chore chart",
-   "must": "(?s)(?=.*calendar)(?=.*chore)",
-   "must_title": "1[5-8](\\.\\d)?.?(in|\"|”|’|')",
-   "queries": [
-    "15.6 inch digital calendar chore chart",
-    "15.6 inch digital chore chart for kids",
-    "16 inch digital calendar chore chart touchscreen"
-   ],
-   "note": "Queued Dec. 26, 2026 by the 16:45 products run (step 11, fewer than six cells open). Live category: 32 live, 8 clicks in Dec. 19 to 25, 25 per 100 live a week; its sibling 15-inch-digital-calendars-no-subscription 58 per 100 in Dec. 12 to 18 and 29 in Dec. 19 to 25. Full dry pick of Dec. 26 (three queries, titles read): 17 pass; copy_check.py against the live digital categories leaves 11 (one maker each, none with a live 15.6 inch page; out: YPI, Dragon Touch twice, VEJLD, Skyzoo, flyEVfish). Pictures not compared yet. Top-up: no mkcat, no move, no floor; stop at 60 live.",
    "added": "2026-12-26"
   }
  ],
