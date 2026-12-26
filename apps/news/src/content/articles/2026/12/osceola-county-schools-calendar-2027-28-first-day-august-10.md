@@ -81,7 +81,7 @@ assets:
         - { from: "2027-11-22", to: "2027-11-26", kind: break, label: "Thanksgiving week", src: 1, quote: "Nov. 22 - Nov. 26: student holidays" }
         - { from: "2027-12-20", to: "2027-12-31", kind: break, label: "Winter break", src: 1, quote: "Dec. 20 - Dec. 31: Winter break" }
         - { from: "2028-01-14", kind: holiday, label: "Teacher workday (or make-up day)", src: 1, quote: "Jan. 14: Teacher Workday/Student Holiday or Emergency Make-Up Day" }
-        - { from: "2028-01-17", kind: holiday, label: "Martin Luther King Jr. Day", src: 1, quote: "Jan. 17: Dr. Martin L. King Jr. Day" }
+        - { from: "2028-01-17", kind: holiday, label: "Dr. Martin L. King Jr. Day", src: 1, quote: "Jan. 17: Dr. Martin L. King Jr. Day" }
         - { from: "2028-02-18", kind: holiday, label: "Rodeo Day", src: 1, quote: "Feb. 18: Rodeo Day, teacher non-workday/student holiday" }
         - { from: "2028-03-13", to: "2028-03-17", kind: break, label: "Spring break", src: 1, quote: "Mar. 13 - Mar. 17: Spring break" }
         - { from: "2028-03-24", kind: holiday, label: "Teacher workday (or make-up day)", src: 1, quote: "Mar. 24: Teacher Workday/Student Holiday or Emergency Make-Up Day" }

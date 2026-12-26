@@ -75,7 +75,7 @@ assets:
         - { from: "2027-11-22", to: "2027-11-26", kind: break, label: "Thanksgiving Break", src: 1, quote: "Nov. 22-26 No School - Thanksgiving Break" }
         - { from: "2027-12-20", to: "2027-12-31", kind: break, label: "Winter Break", src: 1, quote: "Dec. 20-31 No School - Winter Break" }
         - { from: "2028-01-03", kind: holiday, label: "Teacher planning day, no school for students", src: 1, quote: "Jan. 3 Teacher Planning Day - No School for Students" }
-        - { from: "2028-01-17", kind: holiday, label: "M. L. King Jr. Day", src: 1, quote: "Jan. 17 No School - M. L. King Jr. Day" }
+        - { from: "2028-01-17", kind: holiday, label: "Martin Luther King Jr. Day", src: 1, quote: "Jan. 17 No School - M. L. King Jr. Day" }
         - { from: "2028-01-26", kind: early, label: "Early release day", src: 1, quote: "Jan. 26 Early Release Day" }
         - { from: "2028-02-21", kind: holiday, label: "Presidents' Day", src: 1, quote: "Feb. 21 No School - Presidents' Day" }
         - { from: "2028-03-20", to: "2028-03-24", kind: break, label: "Spring Break", src: 1, quote: "Mar. 20-24 Spring Break" }
