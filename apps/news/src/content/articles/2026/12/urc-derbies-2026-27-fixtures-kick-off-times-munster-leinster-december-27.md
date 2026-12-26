@@ -67,7 +67,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/when-is/uk-boxing-day/"
     label: "When is Boxing Day in the UK?"
-related: [premiership-rugby-christmas-2026-fixtures-big-game-18-kick-off-times, champions-cup-round-2-2026-fixtures-kick-off-times-uk-us, six-nations-2027-fixtures-kick-off-times-uk-us-canada]
+related: [premiership-rugby-christmas-2026-fixtures-big-game-18-kick-off-times, urc-january-2027-fixtures-kick-off-times-tv, six-nations-2027-fixtures-kick-off-times-uk-us-canada]
 assets:
   overlay: true
   kicker: "URC derbies, Dec. 19-Jan. 3"
