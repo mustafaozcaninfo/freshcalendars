@@ -86,7 +86,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
-related: [is-barnes-and-noble-open-christmas-day-2026-christmas-eve-hours, amazon-holiday-return-policy-2026-january-31, holiday-return-policies-2026-return-deadlines-by-store]
+related: [is-barnes-and-noble-open-christmas-day-2026-christmas-eve-hours, barnes-and-noble-after-christmas-sale-2026-50-off-hardcovers-december-27, holiday-return-policies-2026-return-deadlines-by-store]
 downloads:
   - group: "Barnes & Noble Holiday Return Card 2026 printables"
     title: "Barnes & Noble Holiday Return Card 2026"
