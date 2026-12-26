@@ -85,7 +85,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [sports-on-tv-today-january-27-2027, sports-on-tv-today-january-30-2027, nhl-games-today-february-3-2027]
+related: [sports-on-tv-today-february-2-2027, sports-on-tv-today-january-30-2027, nhl-games-today-february-3-2027]
 draft: false
 downloads:
   - group: "Sports on TV Wednesday printables"

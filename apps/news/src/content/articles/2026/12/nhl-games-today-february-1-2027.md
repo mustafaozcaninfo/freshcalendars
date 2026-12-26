@@ -80,7 +80,7 @@ internalLinks:
     label: "February 2027 printable calendars"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [nhl-games-today-january-31-2027, nhl-games-today-february-2-2027, florida-panthers-schedule-january-2027-game-times-tv-printable]
+related: [nhl-games-today-january-31-2027, nhl-games-today-february-2-2027, sports-on-tv-today-february-1-2027]
 draft: false
 ---
 
