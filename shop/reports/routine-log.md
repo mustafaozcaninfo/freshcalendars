@@ -1165,3 +1165,12 @@ Read: 22 digital calendar guides take 1.86 ChatGPT sessions a guide in seven sam
 - Start steps passed: `main` current (19406f38), state pulled, shop API 200 with 8,824 live. The Creators API was not called: no step needed it. The depot reads `hold`.
 - Cells opened 0, products moved 0, picked 0, written 0, rejected 0, live 0. Nothing in the shop was changed; the state files were pulled and, being unchanged, not pushed back.
 - Next run first (Dec. 26, 13:07 and 21:07): read `"pace"` and the open cells again; with none open, log one line and stop.
+
+## 2026-12-26 text read, closing run (by hand, 04:25 to 05:25 UTC)
+
+- **Every page that earns clicks was read row by row against its listing and each correction refuted by a second reader; all are live.** Guides and categories: 1,302 edits on 241 pages. Clicked products: 1,778 edits on 722 of 1,031 pages. Shop-wide sentence and capitals fix finished (4,370 pages).
+- **Prices of Dec. 26 in 109 guides** (466 edits, derived figures recomputed twice), registry prices, check date and `refresh_by` set. The two band guides of this morning's open point (1) and two more got a new pick: 267 (10069 to 11372), 284 (13445 to 11357), 304 (14134 to 10541), 248 (9761 to 10590). Open point (2) is closed by the same run.
+- Category picker blocks of 149 categories read against the listings: 158 edits on 82 pages.
+- **Links to eight hidden guides replaced** (764 link edits, old guide titles in link lists included). A scan of all enabled pages afterwards found four more, fixed; no guide or category links a hidden product.
+- Depot: 1,049 corrections, 76 guides and 700 product pages pass `check --all` and `pcheck` (which now reads the listing's size and weight fields). **Still on hold until the owner releases it.**
+- Open: guide 27 (`best-fountain-pens-for-journaling`) has both pens out of stock and no other fountain pen in the shop; 133 lists The Knot binder at $35.35 in a budget guide; safes 13718 and 13742 state a capacity in the title that their listed inside measures do not reach.
