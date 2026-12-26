@@ -72,7 +72,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "printable weekly calendar"
-related: [champions-cup-round-4-2027-fixtures-kick-off-times-uk-us, six-nations-2027-fixtures-kick-off-times-uk-us-canada, urc-derbies-2026-27-fixtures-kick-off-times-munster-leinster-december-27]
+related: [champions-cup-round-4-2027-fixtures-kick-off-times-uk-us, six-nations-2027-fixtures-kick-off-times-uk-us-canada, premiership-rugby-january-2027-fixtures-kick-off-times-tv]
 assets:
   overlay: true
   kicker: "Champions Cup Round 3, Jan. 8-10"
