@@ -3,7 +3,7 @@ title: "Are Banks Open New Year's Day 2027? Closed Fri., Jan. 1"
 description: "New Year's Day 2027 is Friday, Jan. 1, a federal holiday. A table of mail, banks, markets and stores for Dec. 31 and Jan. 1."
 type: news
 publishedAt: "2026-10-30T15:49:00-04:00"
-updatedAt: "2026-12-24T15:29:00-05:00"
+updatedAt: "2026-12-26T11:23:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["what's closed on new year's day 2027", "is mail delivered on new year's day", "stock market new year's eve 2026", "new year's eve 2026 closures"]
@@ -37,7 +37,7 @@ faq:
   - q: "Is the stock market open on New Year's Day 2027?"
     a: "No. The NYSE is closed Friday, Jan. 1, 2027."
   - q: "Is mail delivered on New Year's Day 2027?"
-    a: "The U.S. Postal Service (USPS) lists New Year's Day, Friday, Jan. 1, 2027, as a postal holiday, so there is no regular mail delivery. USPS lists no changes for Dec. 31."
+    a: "The U.S. Postal Service (USPS) lists New Year's Day, Friday, Jan. 1, 2027, as a postal holiday, so there is no regular mail delivery. USPS says services and hours may vary by location on Thursday, Dec. 31, and regular mail delivery and retail services resume Saturday, Jan. 2."
   - q: "Are banks open on New Year's Eve 2026?"
     a: "December 31 is not on the Federal Reserve holiday list, so it is not a Federal Reserve holiday. Individual banks set their own branch hours."
   - q: "Is Dec. 31 a federal holiday?"
@@ -53,6 +53,10 @@ sources:
   - title: "Postal Service holidays and events"
     url: "https://about.usps.com/newsroom/events/"
     publisher: "U.S. Postal Service"
+  - title: "U.S. Postal Service Announces Holiday Operating Schedule"
+    url: "https://about.usps.com/newsroom/national-releases/2026/1216-usps-announces-holiday-operating-schedule.htm"
+    publisher: "U.S. Postal Service"
+    date: "2026-12-16"
   - title: "Holiday Schedule (K.8)"
     url: "https://www.federalreserve.gov/aboutthefed/k8.htm"
     publisher: "Federal Reserve Board"
@@ -95,7 +99,7 @@ assets:
     subtitle: "Thu., Dec. 31, 2026 and Fri., Jan. 1, 2027"
     rows:
       - ["Federal offices", "Dec. 31: not a federal holiday. Jan. 1: closed (federal holiday)."]
-      - ["USPS", "Dec. 31: no changes listed. Jan. 1: listed as a postal holiday."]
+      - ["USPS", "Dec. 31: hours may vary by location. Jan. 1: closed. Regular mail and retail services resume Sat., Jan. 2."]
       - ["Federal Reserve and banks that follow its schedule", "Dec. 31: not on the Federal Reserve holiday list. Jan. 1: closed."]
       - ["NYSE stock market", "Dec. 31: full trading day. Jan. 1: closed."]
       - ["Bond market (industry recommendation)", "Dec. 31: early close 2:00 p.m. ET recommended. Jan. 1: closed."]
@@ -128,7 +132,7 @@ downloads:
 | Service | Thu., Dec. 31, 2026 | Fri., Jan. 1, 2027 |
 |---|---|---|
 | Federal offices (OPM) | Not a federal holiday | Closed: New Year's Day |
-| U.S. Postal Service | No changes listed | Listed as a postal holiday; no regular mail delivery |
+| [U.S. Postal Service](https://about.usps.com/newsroom/national-releases/2026/1216-usps-announces-holiday-operating-schedule.htm) | Hours may vary by location | Listed as a postal holiday; no regular mail delivery |
 | Federal Reserve Banks | Not on the holiday list | Closed |
 | Banks that follow the Federal Reserve holiday schedule | Dec. 31 is not on the Federal Reserve holiday list; branch hours vary by bank | Closed |
 | NYSE stock market | Full trading day, no early close | Closed |
@@ -152,7 +156,7 @@ Bonds differ. The Securities Industry and Financial Markets Association (SIFMA) 
 
 ## Is mail delivered on New Year's Day 2027?
 
-The U.S. Postal Service (USPS) lists New Year's Day, Friday, Jan. 1, 2027, among its 2027 holidays, so there is no regular mail delivery that day. USPS lists no changes for Dec. 31. For shipping cutoffs before the holidays, see our [USPS holiday shipping deadlines for 2026](/news/usps-holiday-shipping-deadlines-2026/).
+The U.S. Postal Service (USPS) lists New Year's Day, Friday, Jan. 1, 2027, among its 2027 holidays, so there is no regular mail delivery that day. Post offices are closed, and regular mail delivery and retail services resume Saturday, Jan. 2. Services and hours of operation may vary by location on Thursday, Dec. 31, according to USPS. For shipping cutoffs before the holidays, see our [USPS holiday shipping deadlines for 2026](/news/usps-holiday-shipping-deadlines-2026/).
 
 ## Are banks open on New Year's Day and New Year's Eve?
 

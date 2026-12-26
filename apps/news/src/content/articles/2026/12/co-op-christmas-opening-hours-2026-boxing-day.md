@@ -3,7 +3,7 @@ title: "Co-op Christmas Opening Hours 2026: Boxing Day 9 a.m. to 7 p.m."
 description: "Co-op is closed Dec. 25 and open 9 a.m. to 7 p.m. on Boxing Day 2026, its Dec. 15 release says. Day-by-day table to Jan. 2 and a printable."
 type: news
 publishedAt: "2026-12-02T07:05:00-05:00"
-updatedAt: "2026-12-16T17:30:00-05:00"
+updatedAt: "2026-12-26T11:23:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 dateline: "London"
@@ -83,7 +83,7 @@ faq:
   - q: "What time does Co-op open on New Year's Day 2027?"
     a: "9 a.m. to 8 p.m., according to Co-op's Dec. 15, 2026 release. Hello! magazine and LBC reported 9 a.m. to 9 p.m. for Jan. 1, 2026."
   - q: "Why do some Co-op stores keep different hours?"
-    a: "Co-op says opening hours may vary locally and in larger store formats. Independent societies such as Southern Co-op set their own hours."
+    a: "Co-op says opening hours may vary locally and in larger store formats. Use the Co-op store finder to look up your branch."
 sources:
   - title: "Co-op confirms store opening hours for the festive season - helping keep Christmas conveniently on track close to home for customers"
     url: "https://www.co-operative.coop/media/news-releases/co-op-confirms-store-opening-hours-for-the-festive-season-helping-keep-christmas-conveniently-on-track-close-to-home-for-customers"
@@ -119,6 +119,14 @@ sources:
   - title: "Christmas Day (Trading) Act 2004, section 1"
     url: "https://www.legislation.gov.uk/ukpga/2004/26/section/1"
     publisher: "legislation.gov.uk"
+  - title: "Co-op Group and Southern Co-op reach major transaction milestone"
+    url: "https://southern.coop/news"
+    publisher: "Southern Co-op"
+    date: "2026-07-27"
+  - title: "Co-op Group and Southern Co-op given green light to join forces"
+    url: "https://southern.coop/news/co-op-group-and-southern-co-op-given-green-light-to-join-forces"
+    publisher: "Southern Co-op"
+    date: "2026-11-05"
 internalLinks:
   - href: "/when-is/uk-boxing-day/"
     label: "When is Boxing Day in the UK?"
@@ -168,7 +176,7 @@ The 2026 column is Co-op's own release. The 2025 column is last year's, not a fo
 
 ## What Co-op says about 2026 store hours
 
-Co-op's release, dated Dec. 15, 2026, gives the hours above. It labels the Christmas Eve and New Year's Eve lines as "Co-op convenience stores", with Christmas Eve "open as usual in the morning until 9pm". It also says: "Opening hours may vary locally, and in larger store formats." and "Shoppers are encouraged to check opening hours locally, or online".
+Co-op's release, dated Dec. 15, 2026, gives the hours above. The Christmas Eve line reads "Co-op convenience stores open as usual in the morning until 9pm", while the New Year's Eve line reads "Open as usual in the morning until 9pm". It also says: "Opening hours may vary locally, and in larger store formats." and "Shoppers are encouraged to check opening hours locally, or online".
 
 The release has no line for Monday, Jan. 4, 2027, the day Scotland takes its 2nd January substitute bank holiday, so that day stays not announced.
 
@@ -182,7 +190,9 @@ Those are 2025 hours. For 2026, Boxing Day opens an hour later and closes two ho
 
 ## Why one Co-op store differs from another
 
-The Co-op Group is not the only "Co-op" on the high street. Southern Co-op is a separate society; in 2025 it said selected stores would open on Christmas Day from 10 a.m. to 2 p.m. Its 2025 page is the one on file, with no 2026 hours. A store with the Co-op name can therefore follow a different plan from the Group's stores, and the store finder is the place to confirm which one yours is.
+Co-op says hours may vary locally and in larger store formats, so the store finder is the place to check your branch.
+
+Southern Co-op joined the Co-op Group in 2026. On July 27, the Group announced that the transfer of Southern Co-op into it was complete, and on Nov. 5 the two said the Competition and Markets Authority had approved them joining forces. Southern Co-op's site still has no 2026 Christmas or New Year hours. Last year, in 2025, it said selected stores would open on Christmas Day from 10 a.m. to 2 p.m.
 
 The Christmas Day (Trading) Act 2004, which applies in England and Wales, says: "A large shop must not be open on Christmas Day for the serving of retail customers."
 
