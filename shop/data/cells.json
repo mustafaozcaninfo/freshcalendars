@@ -4549,7 +4549,7 @@
   {
    "cat": "27-inch-digital-calendars",
    "cid": 242,
-   "status": "open",
+   "status": "live",
    "want": 10,
    "min_price": 100,
    "per_brand": 3,
@@ -4563,12 +4563,16 @@
     "large smart family calendar 27 inch"
    ],
    "note": "Queued Dec. 26, 2026 by the managing session (owner's order: keep the queue full), on the 16:45 run's own pick and copy check: 6 real new listings (B0HHS487KN, B0HJ5B7FVM, B0HNS4RCTZ, B0HJWTWCH3, B0HJGSG3TF, B0FRFWCRH2); 57 clicks per 100 in Dec. 19 to 25. Top-up: no mkcat, no move, no floor; stop at 60 live, the depot's pages counted.",
-   "added": "2026-12-26"
+   "added": "2026-12-26",
+   "live": "2026-12-26",
+   "products": 45,
+   "new_products": 4,
+   "result": "12 candidates, 8 taken out before the import: 7 copies of live pages or picks and a portable TV"
   },
   {
    "cat": "15-inch-digital-calendars-with-chore-charts",
    "cid": 359,
-   "status": "open",
+   "status": "live",
    "want": 13,
    "min_price": 60,
    "per_brand": 2,
@@ -4582,12 +4586,16 @@
     "16 inch digital calendar chore chart touchscreen"
    ],
    "note": "Queued Dec. 26, 2026 by the 16:45 products run (step 11, fewer than six cells open). Live category: 32 live, 8 clicks in Dec. 19 to 25, 25 per 100 live a week; its sibling 15-inch-digital-calendars-no-subscription 58 per 100 in Dec. 12 to 18 and 29 in Dec. 19 to 25. Full dry pick of Dec. 26 (three queries, titles read): 17 pass; copy_check.py against the live digital categories leaves 11 (one maker each, none with a live 15.6 inch page; out: YPI, Dragon Touch twice, VEJLD, Skyzoo, flyEVfish). Pictures not compared yet. Top-up: no mkcat, no move, no floor; stop at 60 live.",
-   "added": "2026-12-26"
+   "added": "2026-12-26",
+   "live": "2026-12-26",
+   "products": 46,
+   "new_products": 13,
+   "result": "18 candidates, 5 copies of live pages taken out before the import"
   },
   {
    "cat": "21-inch-digital-calendars",
    "cid": 241,
-   "status": "open",
+   "status": "live",
    "want": 8,
    "min_price": 100,
    "per_brand": 3,
@@ -4601,12 +4609,16 @@
     "22 inch smart digital calendar family"
    ],
    "note": "Queued Dec. 26, 2026 by the managing session (owner's order: keep the queue full), on the 16:45 run's own pick and copy check: 4 real new listings (B0HL7ZWB73, B0HGLKD6MP, B0H1H5V3J8, B0GTLJKKZG); 55 clicks per 100 a week over Dec. 12 to 25. Top-up: no mkcat, no move, no floor; stop at 60 live, the depot's pages counted.",
-   "added": "2026-12-26"
+   "added": "2026-12-26",
+   "live": "2026-12-26",
+   "products": 36,
+   "new_products": 4,
+   "result": "6 candidates, 1 copy of a live page and 1 photo frame taken out before the import"
   },
   {
    "cat": "leather-cover-planners",
    "cid": 311,
-   "status": "open",
+   "status": "live",
    "want": 16,
    "min_price": 15,
    "per_brand": 3,
@@ -4620,7 +4632,11 @@
     "2027 vegan leather daily planner"
    ],
    "note": "Queued Dec. 26, 2026 by the managing session on the owner's order (\"add new products to the queue, do not let it run empty, researched\"). Live category: 42 live, 16 clicks in Dec. 12 to 25, 19 per 100 live a week (the planners family: 10.1). Full dry pick of Dec. 26 (three queries, titles read): 9 pass that no earlier open cell takes, 7 brands, 8 of them under sales rank 50,000. Top-up: no mkcat, no move, no floor; publish what passes, stop at 60 live, the depot's pages for this category counted.",
-   "added": "2026-12-26"
+   "added": "2026-12-26",
+   "live": "2026-12-26",
+   "products": 53,
+   "new_products": 5,
+   "result": "12 candidates, 7 copies of live pages or of each other taken out before the import"
   },
   {
    "cat": "two-year-monthly-planners",
@@ -4677,6 +4693,25 @@
     "3 year planner 2027 to 2029 large"
    ],
    "note": "Queued Dec. 26, 2026 by the managing session on the owner's order (\"add new products to the queue, do not let it run empty, researched\"). Live category: 44 live, 14 clicks in Dec. 12 to 25, 16 per 100 live a week (the planners family: 10.1). Full dry pick of Dec. 26 (three queries, titles read): 11 pass that no earlier open cell takes, 8 brands, 11 of them under sales rank 50,000. Top-up: no mkcat, no move, no floor; publish what passes, stop at 60 live, the depot's pages for this category counted.",
+   "added": "2026-12-26"
+  },
+  {
+   "cat": "fishing-and-hunting-calendars",
+   "cid": 318,
+   "status": "open",
+   "want": 12,
+   "min_price": 10,
+   "per_brand": 3,
+   "pages": 5,
+   "belongs": "2027 wall calendars with fishing, hunting or game animal pictures",
+   "must": "calendar",
+   "must_title": "^(?!.*(aquarium|girls|pinup))(?=.*2027)(?=.*(fish|hunt|deer|bass|trout|duck))(?=.*calendar)",
+   "queries": [
+    "2027 fishing calendar",
+    "2027 hunting calendar",
+    "2027 deer wall calendar"
+   ],
+   "note": "Queued Dec. 26, 2026 by the 17:31 products run (step 11, fewer than six cells open). Live category: 28 live, 6 clicks in Dec. 19 to 25, 21 per 100 live a week (the calendars family: 6.8). Full dry pick of Dec. 26 (three queries, titles read): 10 pass, 8 left after an aquarium and a pinup calendar are out (B0HBRMTJKX, B0GMTZ4JDH, B0HJ31H1WT, B0HFM6VWL9, B0HF9C4676, B0HFDS8QT6, 1549259342, 1525617567). copy_check.py flags six of the eight, because a maker uses the same bullets for every calendar; the titles name different subjects. Pictures not compared yet: do that before fetch. Top-up: no mkcat, no move, no floor; stop at 60 live.",
    "added": "2026-12-26"
   }
  ],
