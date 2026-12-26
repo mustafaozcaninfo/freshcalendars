@@ -1,9 +1,9 @@
 ---
 title: "Is Shoppers Drug Mart Open on Christmas Day 2026? Store Hours"
-description: "Most Toronto Shoppers Drug Mart stores are open Christmas Day 2026, Narcity says. Four Ontario store pages range from closed to open 24 hours."
+description: "Narcity reported most Toronto Shoppers Drug Mart stores would open Christmas Day 2026. See New Year's Day hours at four Ontario stores."
 type: news
 publishedAt: "2026-12-02T12:52:00-05:00"
-updatedAt: "2026-12-25T15:32:00-05:00"
+updatedAt: "2026-12-26T07:24:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 dateline: "Toronto"
@@ -20,8 +20,8 @@ assets:
     title: "Shoppers Drug Mart Christmas Hours 2026: Dates to Check"
     subtitle: "Holiday hours at four Ontario stores, from the company's store pages"
     landscape: true
-    note: "Source: Shoppers Drug Mart store pages for Shoppers World and Yonge & Carlton (Toronto), Westgate (Ottawa) and store 1030 (Blenheim), read Dec. 25, 2026; the Dec. 24 hours were listed on Dec. 23."
-    description: "One-page Shoppers Drug Mart Christmas hours 2026 sheet: four Ontario stores on Christmas, Boxing Day and New Year's Eve, and a line for your store."
+    note: "Source: Shoppers Drug Mart store pages for Shoppers World and Yonge & Carlton (Toronto), Westgate (Ottawa) and store 1030 (Blenheim), read Dec. 26, 2026; the Dec. 25 hours were read Dec. 25 and the Dec. 24 hours were listed on Dec. 23."
+    description: "One-page Shoppers Drug Mart Christmas hours 2026 sheet: four Ontario stores on Christmas, Boxing Day, New Year's Eve and New Year's Day, and a line for your store."
     alt: "Printable Shoppers Drug Mart Christmas hours 2026 table for four Ontario stores with space for your store's hours"
     data:
       columns:
@@ -44,11 +44,12 @@ assets:
         - cells: { date: "Thu., Dec. 31, New Year's Eve", world: "8 a.m. to midnight", yonge: "8 a.m. to midnight", westgate: "24 hours", blenheim: "8 a.m. to 8 p.m.", mine: "________" }
           src: "https://www.shoppersdrugmart.ca/en/stores/862-shoppers-drug-mart-shoppers-world/"
           quote: "Thursday (New Year's Eve): 8:00 AM - midnight"
-        - cells: { date: "Fri., Jan. 1, 2027", world: "Not yet announced", yonge: "Not yet announced", westgate: "Not yet announced", blenheim: "Not yet announced", mine: "________" }
+        - cells: { date: "Fri., Jan. 1, 2027, New Year's Day", world: "10 a.m. to midnight", yonge: "8 a.m. to midnight", westgate: "24 hours", blenheim: "10 a.m. to 6 p.m.", mine: "________" }
           src: "https://www.shoppersdrugmart.ca/en/stores/862-shoppers-drug-mart-shoppers-world/"
+          quote: "Friday (New Year's Day): 10:00 AM - midnight"
       note: ["Hours are for these four stores only. Check yours on shoppersdrugmart.ca.", "Pharmacy counter hours may differ from store hours."]
       unconfirmed:
-        - { label: "Chain-wide 2026 Shoppers Drug Mart holiday hours", why: "Not announced by Shoppers Drug Mart, Pharmaprix or Loblaw Companies as of Dec. 25, 2026" }
+        - { label: "Chain-wide 2026 Shoppers Drug Mart holiday hours", why: "Not announced by Shoppers Drug Mart, Pharmaprix or Loblaw Companies as of Dec. 26, 2026" }
 hero:
   src: ../../../../assets/news/shoppers-drug-mart-holiday-hours-2026-christmas-boxing-day/shoppers-drug-mart-holiday-hours-2026-christmas-boxing-day.webp
   alt: "A Shoppers Drug Mart on Queen Street East in Toronto, for Shoppers Drug Mart Christmas hours 2026"
@@ -60,17 +61,17 @@ hero:
     source: "https://commons.wikimedia.org/wiki/File:Shoppers_Drug_Mart,_Toronto,_351_Queen_Street_East,_2023_09_25_(53224299901).jpg"
     author: "Geo Swan from Toronto, Canada"
 summary:
-  - "Narcity reported that most Shoppers Drug Mart locations in Toronto are open on Christmas Day 2026."
-  - "On Dec. 25, store pages show 10 a.m. to 6 p.m. at Shoppers World, 8 a.m. to midnight at Yonge & Carlton, 24 hours at Westgate in Ottawa and closed in Blenheim, Ontario."
-  - "On Boxing Day and New Year's Eve, all four of those stores list opening hours."
-  - "Chain-wide 2026 holiday hours and Jan. 1, 2027 hours at the four stores were not announced as of Dec. 25, 2026."
+  - "Narcity reported that most Shoppers Drug Mart locations in Toronto would be open on Christmas Day 2026."
+  - "For Christmas Day, store pages showed 10 a.m. to 6 p.m. at Shoppers World, 8 a.m. to midnight at Yonge & Carlton, 24 hours at Westgate in Ottawa and closed in Blenheim, Ontario."
+  - "On New Year's Day, Jan. 1, 2027, those stores list 10 a.m. to midnight at Shoppers World, 8 a.m. to midnight at Yonge & Carlton, 24 hours at Westgate and 10 a.m. to 6 p.m. in Blenheim."
+  - "All four also list Boxing Day and New Year's Eve hours. Chain-wide 2026 holiday hours were not announced as of Dec. 26, 2026."
 faq:
   - q: "Is Shoppers Drug Mart open on Christmas Day 2026?"
-    a: "Narcity reported that most Toronto locations are open, but check your own store. The Blenheim, Ontario store lists Christmas Day as closed, while the Westgate store in Ottawa lists 24 hours."
+    a: "Narcity reported that most Toronto locations would be open on Friday, Dec. 25. The Blenheim, Ontario store listed Christmas Day as closed, while the Westgate store in Ottawa listed 24 hours."
   - q: "What are Shoppers Drug Mart's Boxing Day hours in 2026?"
     a: "On Saturday, Dec. 26, Shoppers World and Yonge & Carlton in Toronto list 8 a.m. to midnight, Westgate in Ottawa lists 24 hours and Blenheim lists 10 a.m. to 6 p.m."
-  - q: "What are Shoppers Drug Mart's New Year's Eve hours?"
-    a: "On Thursday, Dec. 31, Shoppers World and Yonge & Carlton list 8 a.m. to midnight, Westgate lists 24 hours and Blenheim lists 8 a.m. to 8 p.m. New Year's Day hours were not announced for these stores as of Dec. 25."
+  - q: "What are Shoppers Drug Mart's New Year's Eve and New Year's Day hours?"
+    a: "On Thursday, Dec. 31, Shoppers World and Yonge & Carlton list 8 a.m. to midnight, Westgate lists 24 hours and Blenheim lists 8 a.m. to 8 p.m. On Friday, Jan. 1, 2027, Shoppers World lists 10 a.m. to midnight, Yonge & Carlton 8 a.m. to midnight, Westgate 24 hours and Blenheim 10 a.m. to 6 p.m."
   - q: "Are Pharmaprix stores open on Christmas Day in Quebec?"
     a: "Quebec's government says pharmacies may open all day, 24 hours, including on statutory holidays. Pharmaprix had not announced its 2026 holiday hours as of Dec. 25, 2026."
 sources:
@@ -115,7 +116,7 @@ related: [costco-canada-holiday-hours-2026-boxing-day-december-26, boxing-day-20
 downloads:
   - group: "Shoppers Drug Mart Christmas Hours 2026 printables"
     title: "Shoppers Drug Mart Christmas Hours 2026: Dates to Check"
-    description: "One-page Shoppers Drug Mart Christmas hours 2026 sheet: four Ontario stores on Christmas, Boxing Day and New Year's Eve, and a line for your store."
+    description: "One-page Shoppers Drug Mart Christmas hours 2026 sheet: four Ontario stores on Christmas, Boxing Day, New Year's Eve and New Year's Day, and a line for your store."
     preview: ../../../../assets/news/shoppers-drug-mart-holiday-hours-2026/shoppers-drug-mart-holiday-hours-2026-checklist.png
     alt: "Printable Shoppers Drug Mart Christmas hours 2026 table for four Ontario stores with space for your store's hours"
     pdf: "/news/downloads/shoppers-drug-mart-holiday-hours-2026/shoppers-drug-mart-holiday-hours-2026-checklist.pdf"
@@ -123,7 +124,7 @@ downloads:
     pages: 1
   - group: "Shoppers Drug Mart Christmas Hours 2026 printables"
     title: "Shoppers Drug Mart Christmas Hours 2026: Dates to Check (A4)"
-    description: "One-page Shoppers Drug Mart Christmas hours 2026 sheet: four Ontario stores on Christmas, Boxing Day and New Year's Eve, and a line for your store. A4 paper."
+    description: "One-page Shoppers Drug Mart Christmas hours 2026 sheet: four Ontario stores on Christmas, Boxing Day, New Year's Eve and New Year's Day, and a line for your store. A4 paper."
     preview: ../../../../assets/news/shoppers-drug-mart-holiday-hours-2026/shoppers-drug-mart-holiday-hours-2026-checklist-a4.png
     alt: "Printable Shoppers Drug Mart Christmas hours 2026 table for four Ontario stores with space for your store's hours, A4"
     pdf: "/news/downloads/shoppers-drug-mart-holiday-hours-2026/shoppers-drug-mart-holiday-hours-2026-checklist-a4.pdf"
@@ -132,11 +133,11 @@ downloads:
 draft: false
 ---
 
-**Most Shoppers Drug Mart locations in Toronto are open on Christmas Day, Friday, Dec. 25, 2026, [Narcity reported](https://www.narcity.com/toronto/closed-open-toronto-christmas-day-2026), but hours differ by store and not every Ontario store is open.** The company's store pages show 10 a.m. to 6 p.m. at [Shoppers World](https://www.shoppersdrugmart.ca/en/stores/862-shoppers-drug-mart-shoppers-world/) in Toronto, 8 a.m. to midnight at [Yonge & Carlton](https://www.shoppersdrugmart.ca/en/stores/943-shoppers-drug-mart-yonge-&-carlton), 24 hours at [Westgate Shopping Centre](https://www.shoppersdrugmart.ca/en/stores/628-shoppers-drug-mart-westgate-shopping-centre) in Ottawa and closed at the [Blenheim, Ontario store](https://www.shoppersdrugmart.ca/en/stores/1030-shoppers-drug-mart-christmas/), which the company names "Shoppers Drug Mart Christmas."
+**Most Shoppers Drug Mart locations in Toronto were set to be open on Christmas Day, Friday, Dec. 25, 2026, [Narcity reported](https://www.narcity.com/toronto/closed-open-toronto-christmas-day-2026), but hours differed by store and not every Ontario store was open.** The company's store pages showed 10 a.m. to 6 p.m. at [Shoppers World](https://www.shoppersdrugmart.ca/en/stores/862-shoppers-drug-mart-shoppers-world/) in Toronto, 8 a.m. to midnight at [Yonge & Carlton](https://www.shoppersdrugmart.ca/en/stores/943-shoppers-drug-mart-yonge-&-carlton), 24 hours at [Westgate Shopping Centre](https://www.shoppersdrugmart.ca/en/stores/628-shoppers-drug-mart-westgate-shopping-centre) in Ottawa and closed at the [Blenheim, Ontario store](https://www.shoppersdrugmart.ca/en/stores/1030-shoppers-drug-mart-christmas/), which the company names "Shoppers Drug Mart Christmas." For New Year's Day, Friday, Jan. 1, 2027, the same four pages list 10 a.m. to midnight, 8 a.m. to midnight, 24 hours and 10 a.m. to 6 p.m., in that order.
 
 ## Shoppers Drug Mart holiday hours at four Ontario stores
 
-These hours are from each store's page, read Dec. 25, 2026, except Dec. 24, which Shoppers World listed on Dec. 23 and the pages no longer show. They do not cover the rest of the chain.
+These hours are from each store's page, read Dec. 26, 2026, except two days the pages no longer show: Christmas Day, as read Dec. 25, and Dec. 24, which Shoppers World listed on Dec. 23. They do not cover the rest of the chain.
 
 | Date | Shoppers World, Toronto | Yonge & Carlton, Toronto | Westgate, Ottawa | Blenheim, Ont. |
 |---|---|---|---|---|
@@ -144,13 +145,13 @@ These hours are from each store's page, read Dec. 25, 2026, except Dec. 24, whic
 | Fri., Dec. 25, Christmas Day | 10 a.m. to 6 p.m. | 8 a.m. to midnight | 24 hours | Closed |
 | Sat., Dec. 26, Boxing Day | 8 a.m. to midnight | 8 a.m. to midnight | 24 hours | 10 a.m. to 6 p.m. |
 | Thu., Dec. 31, New Year's Eve | 8 a.m. to midnight | 8 a.m. to midnight | 24 hours | 8 a.m. to 8 p.m. |
-| Fri., Jan. 1, 2027 | Not yet announced | Not yet announced | Not yet announced | Not yet announced |
+| Fri., Jan. 1, 2027, New Year's Day | 10 a.m. to midnight | 8 a.m. to midnight | 24 hours | 10 a.m. to 6 p.m. |
 
-Shoppers Drug Mart, its Quebec banner Pharmaprix and parent Loblaw Companies had not announced chain-wide 2026 holiday hours as of Dec. 25. The company says pharmacy counter hours may differ from store hours, so call ahead or check your store's page on shoppersdrugmart.ca before picking up a prescription. A [free printable](#print-the-shoppers-drug-mart-hours-checklist) has the same dates with a column for your store, and the [December 2026 printable calendar](/december-calendars.html) shows how the days fall.
+Shoppers Drug Mart, its Quebec banner Pharmaprix and parent Loblaw Companies had not announced chain-wide 2026 holiday hours as of Dec. 26. The company says pharmacy counter hours may differ from store hours, so call ahead or check your store's page on shoppersdrugmart.ca before picking up a prescription. A [free printable](#print-the-shoppers-drug-mart-hours-checklist) has the same dates with a column for your store, and the [December 2026 printable calendar](/december-calendars.html) shows how the days fall.
 
 ## Which Shoppers Drug Mart stores were open 24 hours on Christmas 2025?
 
-Last year, [Narcity listed](https://www.narcity.com/toronto/whats-open-christmas-day-eve-boxing-day-2025-toronto) eight Toronto stores as open 24 hours on Christmas Day 2025: Yonge & Carlton, Avenue & Lawrence, Woodbine & O'Connor, Lawrence & Dufferin, The Donway West, Yonge & Finch, Six Points Plaza and Rexdale Plaza. That list no longer holds for Yonge & Carlton, which shows 8 a.m. to midnight this Christmas. Storeys reported in 2025 that the chain was open Dec. 24 and 26, with "select locations open on Dec 25."
+Last year, [Narcity listed](https://www.narcity.com/toronto/whats-open-christmas-day-eve-boxing-day-2025-toronto) eight Toronto stores as open 24 hours on Christmas Day 2025: Yonge & Carlton, Avenue & Lawrence, Woodbine & O'Connor, Lawrence & Dufferin, The Donway West, Yonge & Finch, Six Points Plaza and Rexdale Plaza. That list no longer holds for Yonge & Carlton, which listed 8 a.m. to midnight for Christmas Day 2026. Storeys reported in 2025 that the chain was open Dec. 24 and 26, with "select locations open on Dec 25."
 
 ## Why can pharmacies open on Christmas Day?
 

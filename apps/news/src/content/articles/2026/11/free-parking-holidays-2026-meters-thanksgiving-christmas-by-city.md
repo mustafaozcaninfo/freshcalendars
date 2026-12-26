@@ -1,16 +1,16 @@
 ---
 title: "Free Parking on Holidays 2026: Meter Rules in 12 Cities"
-description: "Parking meters are free on Christmas Day, Dec. 25, and New Year's Day in all 12 cities checked. Rules for 4 holidays by city and a printable."
+description: "Parking meters are free New Year's Day, Jan. 1, 2027, in all 12 cities checked, and on King Day, Jan. 18, in six. City table and free printable."
 type: explainer
 publishedAt: "2026-11-09T06:10:00-05:00"
-updatedAt: "2026-11-25T14:27:00-05:00"
+updatedAt: "2026-12-26T07:24:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["free parking on holidays", "are parking meters free on thanksgiving", "is parking free on christmas day", "parking meters veterans day"]
 hero:
   src: ../../../../assets/news/free-parking-holidays-2026-meters-thanksgiving-christmas-by-city/free-parking-holidays-2026-meters-thanksgiving-christmas-by-city.webp
   alt: "Free parking on holidays 2026: a parking meter on a city street"
-  caption: "File photo of a street parking meter in the United States, not a specific city. Each city's 2026 holiday rule in this story comes from its own parking page."
+  caption: "File photo of a street parking meter in the United States, not a specific city. Each city's holiday rule in this story comes from its own parking page."
   credit: "Photo: Kurt Kaiser / Wikimedia Commons, cropped, edited"
   license:
     name: "CC0"
@@ -18,27 +18,27 @@ hero:
     source: "https://commons.wikimedia.org/wiki/File:Parking_meter_2.jpg"
     author: "Kurt Kaiser"
 summary:
-  - "Christmas Day, Friday, Dec. 25, 2026, and New Year's Day, Friday, Jan. 1, 2027, are free-meter days in all 12 cities whose official pages we read; Boston posted its 2027 entry on Nov. 10, 2026."
-  - "A free-meter holiday covers meters only: San Diego says all other parking regulations remain enforced."
+  - "New Year's Day, Friday, Jan. 1, 2027, is a free-meter day in all 12 cities whose official pages we read; Christmas Day, Friday, Dec. 25, 2026, was too."
+  - "Martin Luther King Jr. Day, Monday, Jan. 18, 2027, is listed as a meter holiday by Boston, Minneapolis, Denver, San Diego, Philadelphia and Portland."
   - "Thanksgiving, Thursday, Nov. 26, 2026, was a free-meter day in all 12 cities; the day after split two, with Minneapolis free and San Francisco enforced."
   - "On Veterans Day, Wednesday, Nov. 11, meters were free in seven cities (Boston, D.C., Denver, Minneapolis, Portland, San Diego and Seattle), enforced in San Francisco, and not on the meter-holiday list in New York City, Philadelphia, Austin and Baltimore."
 faq:
-  - q: "Is parking free the day after Thanksgiving, Nov. 27, 2026?"
-    a: "It depends on the city. Minneapolis lists the day after Thanksgiving as a City holiday with free meters, and San Francisco's SFMTA says meters are enforced on Friday, Nov. 27. We did not confirm the day after for the other cities."
+  - q: "Was parking free the day after Thanksgiving, Nov. 27, 2026?"
+    a: "It depended on the city. Minneapolis lists the day after Thanksgiving as a City holiday with free meters, and San Francisco's SFMTA marked Friday, Nov. 27, as enforced. We did not confirm the day after for the other cities."
   - q: "Can I park anywhere for free on a meter holiday?"
     a: "No. The holiday covers meters. San Diego says parking enforcement holidays are limited to meters, yellow commercial zones, short-term green zones and one-to-two-hour time zones, and that all other regulations remain enforced."
   - q: "Do university, park or hospital meters follow the city's holiday?"
     a: "Not always. Minneapolis says park, University of Minnesota and hospital meters may differ, Portland excludes meters at city parks, and Austin does not regulate the University of Texas campus or the Capitol Complex."
-  - q: "Is garage parking free on Small Business Saturday, Nov. 28, 2026?"
-    a: "In Portland, yes at the city's public garages. The Portland Bureau of Transportation says parking is free at all SmartPark locations on Saturday, Nov. 28, in celebration of Small Business Saturday. That covers garages only; its page does not mention street meters."
+  - q: "Was garage parking free on Small Business Saturday, Nov. 28, 2026?"
+    a: "In Portland, yes, at the city's public garages. The Portland Bureau of Transportation said parking was free at all SmartPark locations on Saturday, Nov. 28, in celebration of Small Business Saturday. That covered garages only; its page did not mention street meters."
   - q: "Why are Chicago and Los Angeles not in the table?"
-    a: "Chicago's meter frequently asked questions document could not be read on Nov. 9, 2026, and the Los Angeles transportation pages were unreachable. A rule is left out when its official page was not readable."
+    a: "Pages for both cities returned errors on Nov. 9 and again on Dec. 26, 2026. A rule is left out when its official page was not readable."
 downloads:
   - group: "Free Parking Holidays 2026 printables"
     title: "Free Parking Holidays 2026: Meter Rules by City"
-    description: "One page showing which of 12 U.S. cities leave parking meters free on Thanksgiving, the day after, Christmas and New Year's Day 2026-27."
+    description: "One page showing which of 12 U.S. cities leave parking meters free from Thanksgiving 2026 through Martin Luther King Jr. Day 2027."
     preview: ../../../../assets/news/free-parking-holidays-2026/free-parking-holidays-meter-rules-2026.png
-    alt: "Printable grid of 12 cities' parking meter rules for Thanksgiving, the day after, Christmas and New Year's Day 2026-27."
+    alt: "Printable grid of 12 cities' parking meter rules from Thanksgiving 2026 through Martin Luther King Jr. Day 2027."
     pdf: "/news/downloads/free-parking-holidays-2026/free-parking-holidays-meter-rules-2026.pdf"
     png: "/news/downloads/free-parking-holidays-2026/free-parking-holidays-meter-rules-2026.png"
     pages: 1
@@ -62,7 +62,7 @@ sources:
   - title: "City of Boston Holidays"
     url: "https://www.boston.gov/departments/311/city-boston-holidays"
     publisher: "City of Boston"
-    date: "2026-11-25"
+    date: "2026-12-03"
   - title: "Street Parking"
     url: "https://www.denvergov.org/Vehicles-Parking/Parking/Street-Parking"
     publisher: "City and County of Denver"
@@ -94,11 +94,11 @@ sources:
   - title: "Parking Meters"
     url: "https://www.minneapolismn.gov/getting-around/parking-driving/street-parking-meters/parking-meters/"
     publisher: "City of Minneapolis"
-    date: "2026-09-04"
+    date: "2026-12-15"
   - title: "City Holidays"
     url: "https://www.minneapolismn.gov/contact-us/building-locations/city-holidays/"
     publisher: "City of Minneapolis"
-    date: "2026-11-25"
+    date: "2026-12-23"
 internalLinks:
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
@@ -118,27 +118,26 @@ assets:
     slug: free-parking-holidays-meter-rules-2026
     group: free-parking-holidays-2026
     title: "Free Parking Holidays 2026: Meter Rules by City"
-    subtitle: "Which of 12 cities leave meters free on Thanksgiving, Christmas and New Year's Day"
-    note: "Source: city and agency parking pages for San Francisco (SFMTA), Washington, D.C. (DDOT), Philadelphia (PPA), New York City (DOT), Boston, Denver, Seattle (SDOT), Austin, Baltimore, Portland (PBOT), San Diego and Minneapolis, read Nov. 9 to 13, 2026."
-    description: "One page showing which of 12 U.S. cities leave parking meters free on Thanksgiving, the day after, Christmas and New Year's Day 2026-27."
-    alt: "Printable grid of 12 cities' parking meter rules for Thanksgiving, the day after, Christmas and New Year's Day 2026-27."
+    subtitle: "Which of 12 cities leave meters free, Thanksgiving 2026 to King Day 2027"
+    note: "Source: city and agency parking pages for San Francisco (SFMTA), Washington, D.C. (DDOT), Philadelphia (PPA), New York City (DOT), Boston, Denver, Seattle (SDOT), Austin, Baltimore, Portland (PBOT), San Diego and Minneapolis, read Nov. 9 to 13 and Dec. 26, 2026 (Seattle: Nov. 13)."
+    description: "One page showing which of 12 U.S. cities leave parking meters free from Thanksgiving 2026 through Martin Luther King Jr. Day 2027."
+    alt: "Printable grid of 12 cities' parking meter rules from Thanksgiving 2026 through Martin Luther King Jr. Day 2027."
     data:
-      target: { date: "2027-01-01", label: "New Year's Day" }
       columns: ["Meters free", "Meters enforced", "Not on list or not posted"]
       rows:
         - date: "2026-11-26"
-          src: 13
+          src: 14
           quote: "Thursday, November 26, 2026"
           cells:
             "Meters free": "All 12 cities"
         - date: "2026-11-27"
-          src: 13
+          src: 14
           quote: "Friday, November 27, 2026"
           cells:
-            "Meters free": { text: "Minneapolis", src: 12 }
+            "Meters free": { text: "Minneapolis", src: 13 }
             "Meters enforced": { text: "San Francisco", src: 1 }
         - date: "2026-12-25"
-          src: 13
+          src: 14
           quote: "Friday, December 25, 2026"
           cells:
             "Meters free": "All 12 cities"
@@ -147,48 +146,67 @@ assets:
           quote: "New Years Day - January 1"
           cells:
             "Meters free": "All 12 cities"
+        - date: "2027-01-18"
+          src: 5
+          quote: "Monday, January 18, 2027 - Martin Luther King, Jr. Day"
+          cells:
+            "Meters free": { text: "Boston, Minneapolis, Denver, San Diego, Philadelphia, Portland", src: 5 }
+            "Not on list or not posted": { text: "San Francisco, Austin, Baltimore", src: 1 }
       unconfirmed:
-        - { label: "Chicago and Los Angeles meter holidays", why: "Chicago's meter frequently asked questions document could not be read and the Los Angeles transportation pages were unreachable on Nov. 9, 2026" }
+        - { label: "Jan. 18 in Washington, D.C., New York City and Seattle", why: "we did not confirm King Day for these three" }
+        - { label: "Chicago and Los Angeles meter holidays", why: "pages for both cities returned errors on Nov. 9 and Dec. 26, 2026" }
 ---
 
-**Parking meters are free on Christmas Day, Friday, Dec. 25, 2026, and New Year's Day, Friday, Jan. 1, 2027, in all 12 U.S. cities whose official parking pages we read.** The table gives each city's rule for four holidays, and the [free parking holidays 2026 printable](#downloads) keeps it on one page.
+**Parking meters are free on New Year's Day, Friday, Jan. 1, 2027, in all 12 U.S. cities whose official parking pages we read, and six of them also list Martin Luther King Jr. Day, Monday, Jan. 18, 2027.** Christmas Day, Dec. 25, was free in all 12. The [free parking holidays 2026 printable](#downloads) puts the city rules on one page.
 
-Boston posted its 2027 entry on Nov. 10, 2026. None of the four dates falls on a Sunday, so no city's Sunday-shift rule comes into play.
+We checked the pages again on Dec. 26, 2026, and the New Year's Day rule was unchanged on the 11 we could read. Seattle's could not be read that day, so its row is as read on Nov. 13. None of the holidays here falls on a Sunday, so no city's Sunday-shift rule comes into play.
 
-## Which cities have free parking meters on each 2026 holiday?
+## Which cities have free parking meters on New Year's Day and King Day 2027?
 
-"Free" means the city's page says meters are free or not enforced on that holiday. "Not on list" means the holiday is missing from the page's list of meter holidays; it does not say meters are enforced. Where the page names no 2026 date, the row follows the holiday name.
+"Free" means the city's page says meters are free or not enforced on that holiday. "Not on list" means the holiday is missing from the page's list of meter holidays; it does not say meters are enforced. "Not posted" means the city has not posted the 2027 date, and "Not confirmed" means we did not confirm the rule. Where a page names no date, the row follows the holiday name.
 
-| City | Christmas Day (Fri., Dec. 25) | New Year's Day (Fri., Jan. 1, 2027) | Thanksgiving (Thu., Nov. 26) | Veterans Day (Wed., Nov. 11) | Source |
+| City | New Year's Day (Fri., Jan. 1, 2027) | Martin Luther King Jr. Day (Mon., Jan. 18, 2027) | Christmas Day (Fri., Dec. 25) | Thanksgiving (Thu., Nov. 26) | Source |
 |---|---|---|---|---|---|
-| San Francisco | Free | Free | Free | Enforced | [San Francisco Municipal Transportation Agency (SFMTA)](https://www.sfmta.com/node/654) |
-| Washington, D.C. | Free | Free | Free | Free | [District Department of Transportation (DDOT)](https://ddot.dc.gov/page/parking-meters) |
-| Philadelphia | Free | Free | Free | Not on list | [Philadelphia Parking Authority (PPA)](https://philapark.org/holiday-parking/) |
-| New York City | Free | Free | Free | Not on list | [New York City Department of Transportation (DOT)](https://www.nyc.gov/html/dot/html/motorist/parking-rates.shtml) |
+| San Francisco | Free | Not posted | Free | Free | [San Francisco Municipal Transportation Agency (SFMTA)](https://www.sfmta.com/node/654) |
+| Washington, D.C. | Free | Not confirmed | Free | Free | [District Department of Transportation (DDOT)](https://ddot.dc.gov/page/parking-meters) |
+| Philadelphia | Free | Free | Free | Free | [Philadelphia Parking Authority (PPA)](https://philapark.org/holiday-parking/) |
+| New York City | Free | Not confirmed | Free | Free | [New York City Department of Transportation (DOT)](https://www.nyc.gov/html/dot/html/motorist/parking-rates.shtml) |
 | Boston | Free | Free | Free | Free | [City of Boston](https://www.boston.gov/departments/311/city-boston-holidays) |
 | Denver | Free | Free | Free | Free | [City and County of Denver](https://www.denvergov.org/Vehicles-Parking/Parking/Street-Parking) |
-| Seattle | Free | Free | Free | Free | [Seattle Department of Transportation (SDOT)](https://www.seattle.gov/transportation/projects-and-programs/programs/parking-program/paid-parking-information/free-parking-days) |
-| Austin | Free | Free | Free | Not on list | [Austin Transportation and Public Works](https://www.austintexas.gov/transportation-public-works/paid-parking) |
-| Baltimore | Free | Free | Free | Not on list | [City of Baltimore](https://www.baltimorecity.gov/parking/parking-meters) |
+| Seattle | Free | Not confirmed | Free | Free | [Seattle Department of Transportation (SDOT)](https://www.seattle.gov/transportation/projects-and-programs/programs/parking-program/paid-parking-information/free-parking-days) |
+| Austin | Free | Not on list | Free | Free | [Austin Transportation and Public Works](https://www.austintexas.gov/transportation-public-works/paid-parking) |
+| Baltimore | Free | Not on list | Free | Free | [City of Baltimore](https://www.baltimorecity.gov/parking/parking-meters) |
 | Portland | Free | Free | Free | Free | [Portland Bureau of Transportation (PBOT)](https://www.portland.gov/transportation/parking/parking-guide) |
 | San Diego | Free | Free | Free | Free | [City of San Diego](https://www.sandiego.gov/parking/enforcement/holidays) |
 | Minneapolis | Free | Free | Free | Free | [City of Minneapolis](https://www.minneapolismn.gov/getting-around/parking-driving/street-parking-meters/parking-meters/) |
 
-The count by holiday: Christmas Day and New Year's Day are free in 12 of 12 cities, Thanksgiving was free in 12 of 12, and Veterans Day was free in 7 of 12.
+New Year's Day, Christmas Day and Thanksgiving each count 12 of 12 cities. King Day is listed by six.
 
-## Is parking free the day after Thanksgiving and on New Year's Day 2027?
+## Is parking free on New Year's Day 2027?
 
-The day after Thanksgiving, Friday, Nov. 27, split two cities. Minneapolis lists the "Day after Thanksgiving" among its City holidays with free metered spaces, and its City holidays page shows Friday, Nov. 27, 2026. San Francisco's SFMTA schedule marks the day after Thanksgiving as enforced. We did not confirm Nov. 27 for the other cities.
+Yes, in all 12 cities' rules. San Francisco's schedule says "Not Enforced" for Jan. 1, 2027, and the other pages list New Year's Day among their holidays. Boston's holidays page lists Friday, Jan. 1, 2027, with "Parking meters are free with no time limit."
 
-New Year's Day, Jan. 1, 2027, is free in all 12 cities' rules: San Francisco's schedule says "Not Enforced" for that date, and the other pages list New Year's Day among their holidays. Boston's holidays page lists Friday, Jan. 1, 2027, with "Parking meters are free with no time limit."
+## Is parking free on Martin Luther King Jr. Day, Jan. 18, 2027?
 
-## Is parking free on Thanksgiving and Christmas Day 2026?
+It is in Boston, Minneapolis, Denver, San Diego, Philadelphia and Portland. The holiday is the third Monday in January.
 
-Yes, on all 12 pages: Thanksgiving was free and Christmas Day is. Philadelphia's page says "No meters or residential parking time limits are enforced on the holidays listed below," and lists Thanksgiving, Christmas Day and New Year's Day. New York's Department of Transportation says "Metered regulations are not in effect on Sundays nor major legal holidays," and names Thanksgiving Day and Christmas Day among them. Baltimore says "You do not have to pay the parking meters on these holidays" and lists the same two.
+- **Boston:** the holidays page lists Monday, Jan. 18, 2027, with "Parking meters are free with no time limit."
+- **Minneapolis:** the meters page says "Metered spaces are free on City holidays" and names the day; the City Holidays page gives Monday, Jan. 18, 2027.
+- **Denver and San Diego:** both name the holiday, Denver among its free City holidays.
+- **Philadelphia:** "Martin Luther King Day" is on the holiday list.
+- **Portland:** it is one of ten calendar holidays with free meters, city parks excepted.
+
+San Francisco's SFMTA had not posted a 2027 King Day line on Dec. 26; only the Jan. 19, 2026, date was shown. Austin and Baltimore do not list the day. For Washington, D.C., New York City and Seattle, we did not confirm King Day.
+
+## Was parking free on Christmas Day and Thanksgiving 2026?
+
+Yes, on all 12 pages. Philadelphia's page says "No meters or residential parking time limits are enforced on the holidays listed below," and lists Thanksgiving, Christmas Day and New Year's Day. New York's Department of Transportation says "Metered regulations are not in effect on Sundays nor major legal holidays," and names Thanksgiving Day and Christmas Day among them. Baltimore says "You do not have to pay the parking meters on these holidays" and lists the same two.
 
 Seattle's page lists the "4th Thursday of the month" for November and "December 25" for December, and adds that if a listed date falls on a Sunday, the Monday that follows is a free parking day. Neither date was a Sunday in 2026. For the date itself, see [when is Thanksgiving](/when-is/thanksgiving/); the [November 2026 printable calendar](/november-calendars.html) and the [December 2026 printable calendar](/december-calendars.html) show the days in a month grid.
 
-The grocery side of Thanksgiving is in our [Thanksgiving 2026 store guide](/news/whats-open-thanksgiving-2026-grocery-stores-walmart-costco/).
+The day after Thanksgiving, Friday, Nov. 27, split two cities. Minneapolis lists the "Day after Thanksgiving" among its City holidays with free metered spaces, and its City Holidays page shows Friday, Nov. 27, 2026. San Francisco's SFMTA schedule marked the day as enforced. We did not confirm Nov. 27 for the other cities.
+
+The grocery side of the holiday is in our [Thanksgiving 2026 store guide](/news/whats-open-thanksgiving-2026-grocery-stores-walmart-costco/).
 
 ## Did parking meters run on Veterans Day, Nov. 11, 2026?
 
@@ -211,6 +229,6 @@ Some meters sit outside the city rule:
 
 ## Why are Chicago and Los Angeles missing?
 
-Chicago's official meter frequently asked questions document could not be read on Nov. 9, 2026, and the Los Angeles transportation pages were unreachable, so we state no rule for either city. Look at the posted sign on the meter or the pay box before you rely on a free day. For snow and winter rules that start later in the season, see the [winter parking bans by city](/news/winter-parking-bans-2026-27-by-city/).
+Pages for Chicago and Los Angeles returned errors on Nov. 9 and again on Dec. 26, 2026, so we state no rule for either city. Look at the posted sign on the meter or the pay box before you rely on a free day. For snow and winter rules that start later in the season, see the [winter parking bans by city](/news/winter-parking-bans-2026-27-by-city/).
 
 Rules change, so confirm on your city's page in the Source column before you park.
