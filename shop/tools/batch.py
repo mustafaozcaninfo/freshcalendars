@@ -43,6 +43,11 @@ def known():
     return have
 
 
+def depot_asins():
+    """ASINs of the finished pages that wait in the depot (ROUTINES.md, "The depot"): a second page for one would compete with it."""
+    return {x['asin'] for f in glob.glob('shop/depot/products/*.json') for x in json.load(open(f)) if x.get('asin') and not x.get('reject')}
+
+
 def w(method, path, body=None):
     for _ in range(6):
         try: s, r = call(method, path, body)
@@ -55,7 +60,9 @@ def w(method, path, body=None):
 
 def pick(D):
     import amazon_creators as ac
-    plan = json.load(open(D + 'plan.json')); have = known(); print('known asins', len(have), flush=True)
+    plan = json.load(open(D + 'plan.json')); have = known()
+    have |= depot_asins()
+    print('known asins', len(have), flush=True)
     year = dt.date.today().year; keep, parents = [], set()
     for c in plan:
         raw = {}
@@ -64,6 +71,7 @@ def pick(D):
             print(c['cat'], '|', q, '|', len(got), 'of', total, flush=True)
             for d in got: raw.setdefault(d['asin'], d)
         must = re.compile(c['must'], re.I) if c.get('must') else None
+        name = re.compile(c['must_title'], re.I) if c.get('must_title') else None  # the fact has to stand in the listing's own title
         drop, brands, n = collections.Counter(), collections.Counter(), 0
         for d in sorted(raw.values(), key=lambda d: d['rank'] or 9e9):
             t = d['title'] or ''; txt = t + ' ' + ' '.join(d['features']); par = d['parent'] or d['asin']
@@ -77,6 +85,7 @@ def pick(D):
             elif (BAD_NO_FAITH if c.get('allow_faith') else BAD).search(txt): drop['off limits'] += 1
             elif OLD.search(t) and str(year + 1) not in t and str(year) not in t: drop['past year'] += 1
             elif must and not must.search(txt): drop['not this kind'] += 1
+            elif name and not name.search(t): drop['not in the title'] += 1
             elif par in parents: drop['same parent'] += 1
             elif brands[b] >= c.get('per_brand', 2): drop['third of a brand'] += 1
             elif n >= c['want']: drop['over quota'] += 1
@@ -229,7 +238,7 @@ def mkcat(D):
 
 def move(D, apply):
     """Split an oversized category (PLAYBOOK 3.1): live products of the cell's "from" category whose own title matches the
-    cell's "must" move into the cell. The page's category link is rewritten and its sibling block dropped (relink.py
+    cell's "move_title" (or "must_title", or "must") move into the cell. The page's category link is rewritten and its sibling block dropped (relink.py
     rebuilds it); the stored map follows. At most "move_max" (default 40) a cell."""
     plan = json.load(open(D + 'plan.json')); mp = STATE + 'asin-map.json'; m = json.load(open(mp))
     s, r = w('GET', 'categories?per_page=100&page=1'); cats = r.get('data') or []; page = 1
@@ -237,7 +246,7 @@ def move(D, apply):
     T = {c['slug']: c for c in cats}; moved = {}
     for c in plan:
         if not (c.get('from') and c.get('must') and c.get('cid')): continue
-        must = re.compile(c.get('must_title') or c['must'], re.I); n = 0
+        must = re.compile(c.get('move_title') or c.get('must_title') or c['must'], re.I); n = 0
         for i in sorted((i for i, v in m.items() if v.get('cat') == c['from']), key=int, reverse=True):
             if n >= c.get('move_max', 40): break
             s, r = w('GET', f'products/{i}'); p = r.get('data') or {}

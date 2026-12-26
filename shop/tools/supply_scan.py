@@ -18,7 +18,7 @@ def main():
     a = sys.argv[1:]
     if not a: raise SystemExit(__doc__)
     pages = int(a[a.index('--pages') + 1]) if '--pages' in a else 4
-    have, out = batch.known(), {}
+    have, out = batch.known() | batch.depot_asins(), {}
     for k, (q, must, floor) in json.load(open(a[0])).items():
         got = []
         for _ in range(3):

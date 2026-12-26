@@ -1174,3 +1174,10 @@ Read: 22 digital calendar guides take 1.86 ChatGPT sessions a guide in seven sam
 - **Links to eight hidden guides replaced** (764 link edits, old guide titles in link lists included). A scan of all enabled pages afterwards found four more, fixed; no guide or category links a hidden product.
 - Depot: 1,049 corrections, 76 guides and 700 product pages pass `check --all` and `pcheck` (which now reads the listing's size and weight fields). **Still on hold until the owner releases it.**
 - Open: guide 27 (`best-fountain-pens-for-journaling`) has both pens out of stock and no other fountain pen in the shop; 133 lists The Knot binder at $35.35 in a budget guide; safes 13718 and 13742 state a capacity in the title that their listed inside measures do not reach.
+
+## 2026-12-26 product queue refilled (managing session, the owner's order)
+
+Read first: 14 days of retailer clicks by category, 57 Google completion seeds, Bing's queries, the reasons of every dropped cell. Then 45 candidate kinds were searched on Amazon (three queries each), the titles of what was left were read, and 17 cells went through the queue's own pick as a dry run: 16 kept, about 215 products, in `data/cells.json`. Vertical weekly planners fell to 5 new and were left out. Pace `full` until the review of Dec. 28; the refill of Routine 2 is open again with stricter evidence (ROUTINES.md, "This week").
+
+Tools: `batch.py pick` tests `must_title` against the listing's own title, `move` takes `move_title`, and both pick and `supply_scan.py` leave out the 700 products that wait in the depot (before, the same listing could have been published twice).
+

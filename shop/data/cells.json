@@ -1,6 +1,6 @@
 {
  "note": "The queue of attribute cells (shop/ROUTINES.md, routine 2). status: open, live (date), dropped (why). Add cells at the end; the routine takes open cells from the top.",
- "pace": "half",
+ "pace": "full",
  "cells": [
   {
    "cat": "15-inch-digital-calendars-no-subscription",
@@ -4245,9 +4245,338 @@
    "live": "2026-12-24",
    "products": 39,
    "new_products": 14
+  },
+  {
+   "cat": "21-inch-digital-calendars-no-subscription",
+   "cid": 294,
+   "status": "open",
+   "want": 10,
+   "min_price": 100,
+   "per_brand": 2,
+   "pages": 5,
+   "belongs": "21.5 inch digital calendars whose listing states no subscription",
+   "must": "(?s)(?=.*calendar)(?=.*(no[- ](monthly |ongoing |hidden )?(subscription|fee)|subscription[- ]free|without (a )?subscription|zero subscription))",
+   "must_title": "(21\\.5|21.?in|22.?in)",
+   "queries": [
+    "21.5 inch digital calendar no subscription",
+    "22 inch smart digital wall calendar no subscription fee",
+    "21.5 digital calendar chore chart family"
+   ],
+   "note": "Queued Dec. 26, 2026 by the managing session on the owner's order (\"add new products to the queue, do not let it run empty, researched\"). Live category: 27 live, 50 clicks in Dec. 12 to 25, 93 per 100 live a week (the planners family: 10.1). Full dry pick of Dec. 26 (three queries, titles read): 4 pass that no earlier open cell takes, 4 brands, 4 of them under sales rank 50,000. Top-up: no mkcat, no move, no floor; publish what passes, stop at 60 live, the depot's pages for this category counted.",
+   "added": "2026-12-26"
+  },
+  {
+   "cat": "15-inch-digital-calendars-no-subscription",
+   "cid": 259,
+   "status": "open",
+   "want": 9,
+   "min_price": 60,
+   "per_brand": 2,
+   "pages": 5,
+   "belongs": "15.6 inch digital calendars whose listing states no subscription",
+   "must": "(?s)(?=.*calendar)(?=.*(no[- ](monthly |ongoing |hidden )?(subscription|fee)|subscription[- ]free|without (a )?subscription|zero subscription))",
+   "must_title": "15\\.6",
+   "queries": [
+    "15.6 inch digital calendar no subscription",
+    "15.6 inch digital calendar magnetic fridge",
+    "15.6 smart family calendar touchscreen no monthly fee"
+   ],
+   "note": "Queued Dec. 26, 2026 by the managing session on the owner's order (\"add new products to the queue, do not let it run empty, researched\"). Live category: 44 live, 42 clicks in Dec. 12 to 25, 48 per 100 live a week (the planners family: 10.1). Full dry pick of Dec. 26 (three queries, titles read): 9 pass that no earlier open cell takes, 9 brands, 3 of them under sales rank 50,000. Top-up: no mkcat, no move, no floor; publish what passes, stop at 60 live, the depot's pages for this category counted.",
+   "added": "2026-12-26"
+  },
+  {
+   "cat": "chinese-calendars-2027",
+   "cid": 287,
+   "status": "open",
+   "want": 14,
+   "min_price": 8,
+   "per_brand": 4,
+   "pages": 5,
+   "belongs": "2027 Vietnamese calendars (lich): wall, monthly or daily tear-off; the title says Vietnamese",
+   "must": "2027",
+   "must_title": "(viet|l[iị]ch )",
+   "queries": [
+    "lich 2027 viet nam",
+    "2027 vietnamese calendar wall lunar",
+    "lich bloc 2027 tear off vietnamese"
+   ],
+   "note": "Queued Dec. 26, 2026 by the managing session on the owner's order (\"add new products to the queue, do not let it run empty, researched\"). Live category: 31 live, 31 clicks in Dec. 12 to 25, 50 per 100 live a week (the planners family: 10.1). Full dry pick of Dec. 26 (three queries, titles read): 14 pass that no earlier open cell takes, 7 brands, 3 of them under sales rank 50,000. Top-up: no mkcat, no move, no floor; publish what passes, stop at 60 live, the depot's pages for this category counted.",
+   "added": "2026-12-26"
+  },
+  {
+   "cat": "chinese-calendars-2027",
+   "cid": 287,
+   "status": "open",
+   "want": 15,
+   "min_price": 8,
+   "per_brand": 4,
+   "pages": 5,
+   "belongs": "2027 Chinese lunar calendars: wall, monthly or daily tear-off",
+   "must": "2027",
+   "must_title": "^(?!.*viet)(?=.*(chinese|lunar))",
+   "queries": [
+    "2027 chinese lunar wall calendar",
+    "2027 chinese new year calendar year of the goat",
+    "2027 chinese tear off calendar daily"
+   ],
+   "note": "Queued Dec. 26, 2026 by the managing session on the owner's order (\"add new products to the queue, do not let it run empty, researched\"). Live category: 31 live, 31 clicks in Dec. 12 to 25, 50 per 100 live a week (the planners family: 10.1). Full dry pick of Dec. 26 (three queries, titles read): 15 pass that no earlier open cell takes, 5 brands, 9 of them under sales rank 50,000. Top-up: no mkcat, no move, no floor; publish what passes, stop at 60 live, the depot's pages for this category counted.",
+   "added": "2026-12-26"
+  },
+  {
+   "cat": "weekly-pocket-planners",
+   "status": "open",
+   "want": 35,
+   "from": "pocket-planners",
+   "move_max": 20,
+   "move_title": "^(?!.*(academic|a5))(?=.*week)(?=.*2027)",
+   "min_price": 6,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "2027 weekly planners in pocket or purse size (about 3.5 x 6 to 4 x 6.8 in); the title names weekly, the page size and the year",
+   "must": "(?s)(?=.*2027)(?=.*week)",
+   "must_title": "^(?!.*(academic|refill|a5|5\\.[5-9]|8\\.[0-9]))(?=.*(pocket|purse|mini|3\\.\\d))(?=.*2027)",
+   "queries": [
+    "2027 pocket planner weekly",
+    "2027 small weekly planner purse",
+    "2027 pocket diary week to view"
+   ],
+   "note": "Queued Dec. 26, 2026 by the managing session on the owner's order (\"add new products to the queue, do not let it run empty, researched\"). Google completes \"2027 pocket planner\" with \"weekly\" and \"2027 pocket diary\" with \"week to view\" (Dec. 26); Bing shows the shop for \"pocket calendar 2027\". 23 live titles of pocket-planners match move_title. Full dry pick of Dec. 26 (three queries, titles read): 35 pass that no earlier open cell takes, 26 brands, 23 of them under sales rank 50,000. New category; floor of 15 with the moved ones; stop at 60 live.",
+   "added": "2026-12-26",
+   "new": {
+    "title": "2027 Weekly Pocket Planners",
+    "link_title": "Weekly Pocket Planners",
+    "parent_id": 1,
+    "subtitle": "2027 weekly planners in pocket and purse size, compared by size in inches, layout and months covered from each listing.",
+    "meta_title": "2027 Weekly Pocket Planners"
+   }
+  },
+  {
+   "cat": "letter-size-hourly-planners",
+   "cid": 279,
+   "status": "open",
+   "want": 15,
+   "min_price": 12,
+   "per_brand": 3,
+   "pages": 5,
+   "belongs": "2027 planners and appointment books of 8.5 x 11 in with printed hours",
+   "must": "(?s)(?=.*2027)(?=.*(hourly|time ?slot|15.min|30.min|half.hour))",
+   "must_title": "^(?!.*(2026|2028|academic|refill))(?=.*(8\\.5.{0,6}1[01]|\\ba4\\b))",
+   "queries": [
+    "2027 hourly planner 8.5 x 11",
+    "2027 appointment book large hourly weekly",
+    "2027 weekly hourly planner letter size"
+   ],
+   "note": "Queued Dec. 26, 2026 by the managing session on the owner's order (\"add new products to the queue, do not let it run empty, researched\"). Live category: 22 live, 18 clicks in Dec. 12 to 25, 41 per 100 live a week (the planners family: 10.1). Full dry pick of Dec. 26 (three queries, titles read): 9 pass that no earlier open cell takes, 7 brands, 8 of them under sales rank 50,000. Top-up: no mkcat, no move, no floor; publish what passes, stop at 60 live, the depot's pages for this category counted.",
+   "added": "2026-12-26"
+  },
+  {
+   "cat": "hourly-planners",
+   "cid": 32,
+   "status": "open",
+   "want": 14,
+   "min_price": 10,
+   "per_brand": 3,
+   "pages": 5,
+   "belongs": "2027 planners with printed hours in page sizes other than 8.5 x 11 in",
+   "must": "(?s)(?=.*2027)(?=.*(hourly|time ?slot|15.min|30.min|half.hour))",
+   "must_title": "^(?!.*(2026|2028|academic|refill|8\\.5.{0,6}11|\\ba4\\b))(?=.*(planner|appointment))",
+   "queries": [
+    "2027 hourly planner",
+    "2027 planner with time slots",
+    "2027 weekly hourly planner vertical"
+   ],
+   "note": "Queued Dec. 26, 2026 by the managing session on the owner's order (\"add new products to the queue, do not let it run empty, researched\"). Live category: 35 live, 28 clicks in Dec. 12 to 25, 40 per 100 live a week (the planners family: 10.1). Full dry pick of Dec. 26 (three queries, titles read): 14 pass that no earlier open cell takes, 11 brands, 13 of them under sales rank 50,000. Top-up: no mkcat, no move, no floor; publish what passes, stop at 60 live, the depot's pages for this category counted.",
+   "added": "2026-12-26"
+  },
+  {
+   "cat": "one-page-per-day-planners",
+   "cid": 262,
+   "status": "open",
+   "want": 15,
+   "min_price": 12,
+   "per_brand": 3,
+   "pages": 5,
+   "belongs": "2027 planners that give each day its own page",
+   "must": "2027",
+   "must_title": "^(?!.*(2026|refill|week to view))(?=.*((one|full|1) (page|day)[ -]?(per|a) |page.a.day|day per page|page per day))",
+   "queries": [
+    "2027 daily planner one page per day",
+    "2027 page a day diary a5",
+    "2027 daily planner hourly full page hardcover"
+   ],
+   "note": "Queued Dec. 26, 2026 by the managing session on the owner's order (\"add new products to the queue, do not let it run empty, researched\"). Live category: 45 live, 33 clicks in Dec. 12 to 25, 37 per 100 live a week (the planners family: 10.1). Full dry pick of Dec. 26 (three queries, titles read): 9 pass that no earlier open cell takes, 7 brands, 8 of them under sales rank 50,000. Top-up: no mkcat, no move, no floor; publish what passes, stop at 60 live, the depot's pages for this category counted.",
+   "added": "2026-12-26"
+  },
+  {
+   "cat": "10-inch-digital-calendars-no-subscription",
+   "status": "open",
+   "want": 25,
+   "from": "10-inch-digital-calendars",
+   "move_max": 24,
+   "move_title": "no (monthly|subscription)|subscription[- ]free",
+   "min_price": 40,
+   "per_brand": 2,
+   "pages": 6,
+   "belongs": "10.1 inch digital calendars whose listing states no subscription; the title says No Subscription",
+   "must": "(?s)(?=.*calendar)(?=.*(no[- ](monthly |ongoing |hidden )?(subscription|fee)|subscription[- ]free|without (a )?subscription|zero subscription))",
+   "must_title": "^(?!.*(12.?in|13\\.|15\\.6|21\\.5|32.?in))(?=.*(10\\.1|\\b10.?in))",
+   "queries": [
+    "10.1 inch digital calendar no subscription",
+    "10 inch smart digital calendar wifi",
+    "10.1 digital calendar chore chart kids"
+   ],
+   "note": "Queued Dec. 26, 2026 by the managing session on the owner's order (\"add new products to the queue, do not let it run empty, researched\"). The same split at 21 inch draws 94 clicks per 100 live a week and at 15 inch 49, the parent size 25; the parent stands at 59 of 60, so the split also makes room. 21 live titles of 10-inch-digital-calendars match move_title. Full dry pick of Dec. 26 (three queries, titles read): 9 pass that no earlier open cell takes, 9 brands, 5 of them under sales rank 50,000. New category; floor of 15 with the moved ones; stop at 60 live.",
+   "added": "2026-12-26",
+   "new": {
+    "title": "10 Inch Digital Calendars With No Subscription",
+    "link_title": "10 Inch Digital Calendars With No Subscription",
+    "parent_id": 129,
+    "subtitle": "Digital calendars with a 10 to 10.1 inch screen whose listings state no subscription, compared by sync, storage and mount.",
+    "meta_title": "10 Inch Digital Calendars With No Subscription"
+   }
+  },
+  {
+   "cat": "gardening-calendars",
+   "cid": 283,
+   "status": "open",
+   "want": 16,
+   "min_price": 10,
+   "per_brand": 4,
+   "pages": 5,
+   "belongs": "2027 calendars on plantable seed paper",
+   "must": "2027",
+   "must_title": "(plantable|seed)",
+   "queries": [
+    "plantable calendar 2027 seed paper",
+    "2027 seed calendar desk plantable",
+    "2027 grow calendar wildflower seeds"
+   ],
+   "note": "Queued Dec. 26, 2026 by the managing session on the owner's order (\"add new products to the queue, do not let it run empty, researched\"). Live category: 21 live, 12 clicks in Dec. 12 to 25, 29 per 100 live a week (the planners family: 10.1). Full dry pick of Dec. 26 (three queries, titles read): 15 pass that no earlier open cell takes, 12 brands, 10 of them under sales rank 50,000. Top-up: no mkcat, no move, no floor; publish what passes, stop at 60 live, the depot's pages for this category counted.",
+   "added": "2026-12-26"
+  },
+  {
+   "cat": "a5-daily-planners",
+   "cid": 291,
+   "status": "open",
+   "want": 14,
+   "min_price": 10,
+   "per_brand": 3,
+   "pages": 5,
+   "belongs": "A5 daily planners, dated 2027 or undated",
+   "must": "(?s)(?=.*(2027|undated))(?=.*(a5|5\\.[78]|5\\.5 ?x ?8))",
+   "must_title": "^(?!.*(week|refill|insert|2026))(?=.*(daily|day planner|page per day|diary))",
+   "queries": [
+    "2027 a5 daily planner",
+    "a5 undated daily planner hourly",
+    "2027 diary a5 page a day"
+   ],
+   "note": "Queued Dec. 26, 2026 by the managing session on the owner's order (\"add new products to the queue, do not let it run empty, researched\"). Live category: 34 live, 22 clicks in Dec. 12 to 25, 32 per 100 live a week (the planners family: 10.1). Full dry pick of Dec. 26 (three queries, titles read): 8 pass that no earlier open cell takes, 8 brands, 6 of them under sales rank 50,000. Top-up: no mkcat, no move, no floor; publish what passes, stop at 60 live, the depot's pages for this category counted.",
+   "added": "2026-12-26"
+  },
+  {
+   "cat": "planners-with-pockets",
+   "status": "open",
+   "want": 35,
+   "min_price": 10,
+   "per_brand": 3,
+   "pages": 6,
+   "belongs": "2027 weekly or monthly planners whose listing states a storage pocket (inner, back or double); the title names the pocket, the layout and the page size",
+   "must": "(?s)(?=.*2027)(?=.*(inner|storage|back|double|interior|file|paper|expandable|folder|accordion).{0,20}pocket)",
+   "must_title": "^(?!.*(2026|2028|2029|203\\d|academic|refill|insert))(?!.*(purse|pocket (calendar|planner)|budget))(?=.*2027)(?=.*planner)",
+   "queries": [
+    "2027 planner with pockets",
+    "2027 weekly monthly planner inner pocket",
+    "2027 large planner with pocket folder tabs"
+   ],
+   "note": "Queued Dec. 26, 2026 by the managing session on the owner's order (\"add new products to the queue, do not let it run empty, researched\"). Google completes \"2027 planner with\" to \"2027 planner with pockets\" (Dec. 26); no category names the pocket. Full dry pick of Dec. 26 (three queries, titles read): 28 pass that no earlier open cell takes, 18 brands, 28 of them under sales rank 50,000. New category; floor of 15 with the moved ones; stop at 60 live.",
+   "added": "2026-12-26",
+   "new": {
+    "title": "2027 Planners With Pockets",
+    "link_title": "Planners With Pockets",
+    "parent_id": 1,
+    "subtitle": "2027 weekly and monthly planners with an inner, back or double pocket, compared by layout, page size, cover and binding from each listing.",
+    "meta_title": "2027 Planners With Pockets"
+   },
+   "fallback": "weekly-planners"
+  },
+  {
+   "cat": "leather-cover-planners",
+   "cid": 311,
+   "status": "open",
+   "want": 16,
+   "min_price": 15,
+   "per_brand": 3,
+   "pages": 5,
+   "belongs": "2027 planners with a leather or faux leather cover",
+   "must": "(?s)(?=.*2027)(?=.*leather)",
+   "must_title": "^(?!.*(2026|refill|journal|insert|pocket))(?=.*leather)",
+   "queries": [
+    "2027 leather planner",
+    "2027 leather cover weekly planner",
+    "2027 vegan leather daily planner"
+   ],
+   "note": "Queued Dec. 26, 2026 by the managing session on the owner's order (\"add new products to the queue, do not let it run empty, researched\"). Live category: 42 live, 16 clicks in Dec. 12 to 25, 19 per 100 live a week (the planners family: 10.1). Full dry pick of Dec. 26 (three queries, titles read): 9 pass that no earlier open cell takes, 7 brands, 8 of them under sales rank 50,000. Top-up: no mkcat, no move, no floor; publish what passes, stop at 60 live, the depot's pages for this category counted.",
+   "added": "2026-12-26"
+  },
+  {
+   "cat": "two-year-monthly-planners",
+   "cid": 275,
+   "status": "open",
+   "want": 13,
+   "min_price": 8,
+   "per_brand": 3,
+   "pages": 5,
+   "belongs": "monthly planners from January 2027 to December 2028",
+   "must": "month",
+   "must_title": "^(?!.*(2029|wall|jul|18.month|academic|14.month))(?=.*2027)(?=.*2028)",
+   "queries": [
+    "2027-2028 two year planner",
+    "january 2027 december 2028 planner",
+    "24 month planner 2027-2028"
+   ],
+   "note": "Queued Dec. 26, 2026 by the managing session on the owner's order (\"add new products to the queue, do not let it run empty, researched\"). Live category: 40 live, 14 clicks in Dec. 12 to 25, 18 per 100 live a week (the planners family: 10.1). Full dry pick of Dec. 26 (three queries, titles read): 13 pass that no earlier open cell takes, 13 brands, 13 of them under sales rank 50,000. Top-up: no mkcat, no move, no floor; publish what passes, stop at 60 live, the depot's pages for this category counted.",
+   "added": "2026-12-26"
+  },
+  {
+   "cat": "five-year-monthly-planners",
+   "cid": 276,
+   "status": "open",
+   "want": 13,
+   "min_price": 8,
+   "per_brand": 4,
+   "pages": 5,
+   "belongs": "monthly planners from January 2027 to December 2031",
+   "must": "2031",
+   "must_title": "^(?!.*(journal|2032))(?=.*2027)(?=.*2031)",
+   "queries": [
+    "5 year monthly planner 2027-2031",
+    "2027 to 2031 planner 60 months",
+    "five year planner 2027"
+   ],
+   "note": "Queued Dec. 26, 2026 by the managing session on the owner's order (\"add new products to the queue, do not let it run empty, researched\"). Live category: 38 live, 12 clicks in Dec. 12 to 25, 16 per 100 live a week (the planners family: 10.1). Full dry pick of Dec. 26 (three queries, titles read): 13 pass that no earlier open cell takes, 8 brands, 11 of them under sales rank 50,000. Top-up: no mkcat, no move, no floor; publish what passes, stop at 60 live, the depot's pages for this category counted.",
+   "added": "2026-12-26"
+  },
+  {
+   "cat": "three-year-monthly-planners",
+   "cid": 403,
+   "status": "open",
+   "want": 11,
+   "min_price": 8,
+   "per_brand": 3,
+   "pages": 5,
+   "belongs": "monthly planners from January 2027 to December 2029",
+   "must": "month",
+   "must_title": "^(?!.*(2030|jul|2.year))(?=.*2027)(?=.*2029)",
+   "queries": [
+    "3 year monthly planner 2027-2029",
+    "2027-2029 planner 36 months",
+    "3 year planner 2027 to 2029 large"
+   ],
+   "note": "Queued Dec. 26, 2026 by the managing session on the owner's order (\"add new products to the queue, do not let it run empty, researched\"). Live category: 44 live, 14 clicks in Dec. 12 to 25, 16 per 100 live a week (the planners family: 10.1). Full dry pick of Dec. 26 (three queries, titles read): 11 pass that no earlier open cell takes, 8 brands, 11 of them under sales rank 50,000. Top-up: no mkcat, no move, no floor; publish what passes, stop at 60 live, the depot's pages for this category counted.",
+   "added": "2026-12-26"
   }
  ],
  "push": "Christmas push Dec. 8 to 25, 2026: four cells a day (shop/ROUTINES.md)",
  "tests": "Test wave 1 (Dec. 8, 2026): cells with \"test\": \"wave-1\" open one small category each in a product shape not yet tried. Judged by Routine 5 seven days after going live (shop/ROUTINES.md, Tests). Test wave 2 (Dec. 9, 2026): eleven cells with \"test\": \"wave-2\", all in shapes the shop does not hold (a supply scan on Dec. 9 found 0 to 4 of the first 20 listings in the shop for each). Test wave 4 (Dec. 10, 2026, the owner's order): eight cells with \"test\": \"wave-4\" outside the calendar subject, in the shape that sells digital calendars (a measured fact plus the subscription or connection term shoppers ask assistants about). Supply scan of Dec. 10: 22 to 43 listings pass the filters in five pages for each. Wave 5 (Dec. 13, 2026): 14 cells of $80 and over outside the calendar subject (ROUTINES.md, \"Test wave 5\"). Closed Dec. 17, 2026 (the owner's order): waves 4, 5 and 6 get no new cells; their open cells are dropped and the live ones are judged on Dec. 21 by the rule above (ROUTINES.md, \"Back to the subject\"). Wave 8 (Dec. 19, 2026, the owner's order after the supply in digital calendars and planners ran out): four cells with \"test\": \"wave-8\" inside the subject (dry erase calendars 24 x 18 and 36 x 24 in, chalkboard calendars, Japanese calendars), read seven days after each goes live; they are taken first and do not count toward the four test cells a day.",
- "review": "Dec. 21, 2026 (shop/reports/weekly.md): gate red, pace half. No open cell. Planners in Harvest, digital calendars Grow with no supply, paper calendars Hold: no run adds a cell or scans before the review of Dec. 28 unless the owner sets pace back to full. Dec. 23, 2026: the owner ordered products into the queue; nine top-ups added, pace stays half (05:07 and 21:07 runs, four cells each)."
+ "review": "Dec. 21, 2026 (shop/reports/weekly.md): gate red, pace half. No open cell. Planners in Harvest, digital calendars Grow with no supply, paper calendars Hold: no run adds a cell or scans before the review of Dec. 28 unless the owner sets pace back to full. Dec. 23, 2026: the owner ordered products into the queue; nine top-ups added, pace stays half (05:07 and 21:07 runs, four cells each). Dec. 26, 2026: the owner ordered researched products into the queue and that it never runs empty; 16 cells added, pace full until the review of Dec. 28 sets it again, and the refill of Routine 2 is open (ROUTINES.md, 'This week')."
 }
