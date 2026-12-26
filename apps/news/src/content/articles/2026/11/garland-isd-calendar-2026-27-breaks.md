@@ -57,7 +57,7 @@ internalLinks:
     label: "Printable school-year calendar 2026-27"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [dallas-isd-calendar-2026-27-holidays-breaks, plano-isd-calendar-2026-27-breaks, spring-break-2027-dates-school-districts]
+related: [dallas-isd-calendar-2026-27-holidays-breaks, plano-isd-calendar-2026-27-breaks, garland-isd-calendar-2027-28-first-day-august-9]
 assets:
   overlay: true
   kicker: "Garland ISD · 2026-27"
