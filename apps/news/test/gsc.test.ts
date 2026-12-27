@@ -199,4 +199,7 @@ it("pageTable keeps every /news/ story with web, image, Discover, halves and top
   assert.deepEqual(t.a.queries.map((q) => q.query), ["q2", "q1"]);
   assert.equal(t.b.discover.impressions, 40);
   assert.equal(t.c.web.impressions, 0);
+  const p = pageTable({ web: [r([u("a")], 3, 100), r(["https://freshcalendars.com/news/downloads/a-2027/a-card.pdf"], 7, 90), r(["https://freshcalendars.com/news/downloads/a-2027/a-card-a4.pdf"], 2, 10), r(["https://freshcalendars.com/news/downloads/other/x.pdf"], 5, 5)] }, { groups: { "a-2027": "a" } });
+  assert.deepEqual(p.a.pdf, { clicks: 9, impressions: 100 });
+  assert.equal(Object.keys(p).length, 1);
 });

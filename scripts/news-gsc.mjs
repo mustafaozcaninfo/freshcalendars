@@ -133,8 +133,11 @@ export function canonicalRows(rows) {
  * The desk decides merges and removals from this table, so it carries web, image and Discover for
  * 28 days, the two 14-day halves and the page's top queries (from the query-page pairs, which the
  * API caps at 5,000 rows, so a page's long tail can be missing).
+ * `groups` maps a printable's folder under /news/downloads/ to the story that owns it: Google often
+ * ranks the PDF itself (a third of /news/ clicks in Nov. and Dec. 2026), and those clicks belong to
+ * the story's score (`pdf`), or a printable that wins looks like a story nobody reads.
  */
-export function pageTable({ web = [], image = [], discover = [], cur = [], prev = [], pairs = [] }, { queriesPerPage = 12 } = {}) {
+export function pageTable({ web = [], image = [], discover = [], cur = [], prev = [], pairs = [] }, { queriesPerPage = 12, groups = {} } = {}) {
   const slugOf = (url) => (section(url) === "news" ? (url.replace(/[?#].*$/, "").match(/\/news\/([^/]+)\/?$/) ?? [])[1] : undefined);
   const out = {};
   const row = (slug) => (out[slug] ??= { web: { clicks: 0, impressions: 0, position: null }, image: { clicks: 0, impressions: 0 }, discover: { clicks: 0, impressions: 0 }, web14: { clicks: 0, impressions: 0 }, webPrev14: { clicks: 0, impressions: 0 }, queries: [] });
@@ -148,6 +151,12 @@ export function pageTable({ web = [], image = [], discover = [], cur = [], prev 
     }
   };
   add(web, "web", true); add(image, "image"); add(discover, "discover"); add(cur, "web14"); add(prev, "webPrev14");
+  for (const r of web) {
+    const slug = groups[(r.keys[0].match(/\/news\/downloads\/([^/]+)\/[^/]+\.pdf(?:[?#].*)?$/) ?? [])[1]];
+    if (!slug) continue;
+    const t = (row(slug).pdf ??= { clicks: 0, impressions: 0 });
+    t.clicks += r.clicks; t.impressions += r.impressions;
+  }
   for (const r of [...pairs].sort((a, b) => b.impressions - a.impressions)) {
     const slug = slugOf(r.keys[1]);
     if (!slug || !out[slug] || out[slug].queries.length >= queriesPerPage) continue;
@@ -282,6 +291,23 @@ async function pool(items, size, fn) {
   return out;
 }
 
+/** Printable folder under /news/downloads/ → the story that lists it in `downloads:` (the first story wins a shared folder). */
+function downloadGroups() {
+  const dir = path.join(ROOT, "apps/news/src/content/articles");
+  const out = {};
+  (function walk(d) {
+    for (const f of readdirSync(d, { withFileTypes: true }).sort((a, b) => a.name.localeCompare(b.name))) {
+      const p = path.join(d, f.name);
+      if (f.isDirectory()) walk(p);
+      else if (f.name.endsWith(".md")) {
+        const head = readFileSync(p, "utf8").split("\n---", 1)[0];
+        for (const m of head.matchAll(/\/news\/downloads\/([^/"\s]+)\//g)) out[m[1]] ??= f.name.replace(/\.md$/, "");
+      }
+    }
+  })(dir);
+  return out;
+}
+
 /** Stories published 2 to 21 days ago, read from the article files (slug, age in days). */
 function recentStories(now = new Date()) {
   const dir = path.join(ROOT, "apps/news/src/content/articles");
@@ -370,6 +396,10 @@ export function report(d) {
     "## Discover (28 days)",
     "",
     ...(d.discover?.pages?.length ? d.discover.pages.slice(0, 15).map(pageLine) : ["- no Discover data"]),
+    "",
+    "## Printables Google ranks by themselves (/news/, web, 28 days): PDF clicks belong to the story",
+    "",
+    ...(d.printables?.length ? d.printables.map((p) => `- ${p.slug}: ${n(p.pdfClicks)} clicks on its PDF (${n(p.pdfImpressions)} impressions), ${n(p.pageClicks)} on the story page`) : ["- none"]),
     "",
     "## Top /news/ pages, web, last 28 days",
     "",
@@ -465,8 +495,11 @@ async function main() {
     };
     writeFileSync(OUT_JSON, `${JSON.stringify(data, null, 1)}\n`);
     writeFileSync(OUT_MD, report(data));
-    const pageRows = pageTable({ web: pages, image: imagePages, discover: discoverPages, cur: pagesCur, prev: pagesPrev, pairs });
-    writeFileSync(OUT_PAGES, `${JSON.stringify({ generatedAt: data.generatedAt, window: q28, halves: { web14: cur14, webPrev14: prev14 }, note: "Every /news/ page with web, image or Discover impressions in the 28 days; a story not listed had none. Up to 12 queries a page, from the 50,000 largest query-page rows.", pages: pageRows }, null, 1)}\n`);
+    const pageRows = pageTable({ web: pages, image: imagePages, discover: discoverPages, cur: pagesCur, prev: pagesPrev, pairs }, { groups: downloadGroups() });
+    data.printables = Object.entries(pageRows).filter(([, p]) => p.pdf?.clicks).map(([slug, p]) => ({ slug, pdfClicks: p.pdf.clicks, pdfImpressions: p.pdf.impressions, pageClicks: p.web.clicks })).sort((a, b) => b.pdfClicks - a.pdfClicks).slice(0, 40);
+    writeFileSync(OUT_JSON, `${JSON.stringify(data, null, 1)}\n`);
+    writeFileSync(OUT_MD, report(data));
+    writeFileSync(OUT_PAGES, `${JSON.stringify({ generatedAt: data.generatedAt, window: q28, halves: { web14: cur14, webPrev14: prev14 }, note: "Every /news/ page with web, image or Discover impressions in the 28 days; a story not listed had none. `pdf` is the clicks on the story's printables, which Google lists as their own pages. Up to 12 queries a page, from the 50,000 largest query-page rows.", pages: pageRows }, null, 1)}\n`);
     console.log(`search console: ${bySection.news.length} /news/ pages, ${data.opportunities.length} opportunities, ${data.image.pages.length} image pages, ${data.discover.pages.length} Discover pages, ${indexed.indexed}/${indexed.checked} indexed in the gate sample (${indexed.unknown} unknown), ${data.experiments.length} experiments`);
   } catch (e) {
     console.log(`::warning::search console: ${e.message}; files left as they are`);
