@@ -59,7 +59,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/february-calendars.html"
     label: "February 2027 printable calendar"
-related: [uil-football-state-championships-2026-schedule-att-stadium, march-madness-2027-printable-bracket, college-basketball-2026-27-key-dates-season-start-march-madness-printable]
+related: [uil-football-state-championships-2026-schedule-att-stadium, college-basketball-2026-27-key-dates-season-start-march-madness-printable]
 assets:
   overlay: true
   kicker: "UIL basketball, March 4-13, 2027"
@@ -179,4 +179,4 @@ No 2027 webcast or television plan has been announced. In 2026, a [UIL release d
 
 ## Is there a printable UIL basketball state tournament 2027 schedule?
 
-The free PDF lists all 24 finals by day, with tip times and a column to write in each winner. For more Texas title games, see the [UIL football state championship schedule](/news/uil-football-state-championships-2026-schedule-att-stadium/); the college tournament has its own [March Madness 2027 printable bracket](/news/march-madness-2027-printable-bracket/).
+The free PDF lists all 24 finals by day, with tip times and a column to write in each winner. For more Texas title games, see the [UIL football state championship schedule](/news/uil-football-state-championships-2026-schedule-att-stadium/); the [college basketball 2026-27 key dates](/news/college-basketball-2026-27-key-dates-season-start-march-madness-printable/) run through the national tournament.

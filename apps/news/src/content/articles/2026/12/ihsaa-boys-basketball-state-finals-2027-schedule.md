@@ -47,7 +47,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/february-calendars.html"
     label: "February 2027 printable calendar"
-related: [ihsaa-football-tournament-2026-schedule-sectionals-regionals-state-finals, march-madness-2027-printable-bracket, college-basketball-2026-27-key-dates-season-start-march-madness-printable]
+related: [ihsaa-football-tournament-2026-schedule-sectionals-regionals-state-finals, college-basketball-2026-27-key-dates-season-start-march-madness-printable]
 assets:
   overlay: true
   kicker: "IHSAA boys state finals, March 27, 2027"
