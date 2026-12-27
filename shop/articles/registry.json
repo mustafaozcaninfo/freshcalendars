@@ -527,7 +527,7 @@
   "related": [],
   "image": null,
   "published_at": "2026-11-10T06:55:00.000000Z",
-  "enabled": true,
+  "enabled": false,
   "pillar": false,
   "price_checked": "2026-12-10",
   "refresh_by": null,
@@ -542,7 +542,9 @@
    "1121": 26.26,
    "1122": 10.99,
    "1270": 14.59
-  }
+  },
+  "retired": "2026-12-27",
+  "redirect": "/articles/best-journal-gift-sets"
  },
  {
   "slug": "gifts-for-artists-who-sketch",
@@ -1047,7 +1049,7 @@
   "cluster": "best-colored-pencils-for-journaling",
   "id": 25,
   "title": "Best Colored Pencils for Journaling: 7 Sets by Cost per Pencil",
-  "enabled": true,
+  "enabled": false,
   "published_at": "2026-11-14T14:30:00.000000Z",
   "products": [
    730,
@@ -1080,7 +1082,9 @@
    "1713": 15.99
   },
   "price_checked": "2026-12-26",
-  "refresh_by": "2027-01-22"
+  "refresh_by": "2027-01-22",
+  "retired": "2026-12-27",
+  "redirect": "/categories/colored-pencils"
  },
  {
   "slug": "best-planner-stickers",
@@ -2474,7 +2478,7 @@
   "cluster": "week-numbers",
   "id": 56,
   "title": "2027 Week Numbers: ISO Week 1 Starts Monday, January 4",
-  "enabled": true,
+  "enabled": false,
   "published_at": "2026-11-21T09:30:00.000000Z",
   "products": [
    196,
@@ -2498,7 +2502,9 @@
    "279": 19.99,
    "290": 31.99,
    "299": 24.99
-  }
+  },
+  "retired": "2026-12-27",
+  "redirect": "/articles/best-weekly-planners"
  },
  {
   "slug": "biweekly-pay-periods",
@@ -2534,7 +2540,7 @@
   "cluster": "how-to-set-up-a-planner",
   "id": 58,
   "title": "How to Set Up a 2027 Planner: 6 Steps and the 2027 Dates to Pre-Fill",
-  "enabled": true,
+  "enabled": false,
   "published_at": "2026-11-21T14:30:00.000000Z",
   "products": [
    126,
@@ -2558,7 +2564,9 @@
    "657": 10.89,
    "1195": 13.22,
    "2918": 12.16
-  }
+  },
+  "retired": "2026-12-27",
+  "redirect": "/articles/best-weekly-planners"
  },
  {
   "slug": "how-to-start-a-bullet-journal",
@@ -2587,7 +2595,7 @@
   "related": [],
   "image": null,
   "published_at": "2026-11-21T17:00:00.000000Z",
-  "enabled": true,
+  "enabled": false,
   "pillar": false,
   "price_checked": "2026-12-10",
   "refresh_by": null,
@@ -2596,7 +2604,9 @@
    "983": 17.99,
    "1113": 25.99,
    "1194": 14.99
-  }
+  },
+  "retired": "2026-12-27",
+  "redirect": "/articles/best-dotted-journals"
  },
  {
   "slug": "how-to-make-a-habit-tracker",
@@ -2621,7 +2631,7 @@
   "related": [],
   "image": "https://images.pexels.com/photos/10999621/pexels-photo-10999621.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   "published_at": "2026-11-22T09:30:00.000000Z",
-  "enabled": true,
+  "enabled": false,
   "pillar": false,
   "price_checked": "2026-12-10",
   "refresh_by": null,
@@ -2630,7 +2640,9 @@
    "1113": 25.99,
    "1194": 14.99,
    "1252": 24.99
-  }
+  },
+  "retired": "2026-12-27",
+  "redirect": "/articles/monthly-habit-tracker-journals"
  },
  {
   "slug": "how-to-meal-plan-for-the-week",
@@ -2639,7 +2651,7 @@
   "cluster": "how-to-meal-plan-for-the-week",
   "id": 61,
   "title": "How to Meal Plan for the Week: 6 Steps and the Right Pad",
-  "enabled": true,
+  "enabled": false,
   "published_at": "2026-11-22T12:00:00.000000Z",
   "products": [
    968,
@@ -2655,7 +2667,9 @@
    "Magnetic planning pads for the fridge door",
    "Recipe books that hold the plan's recipes",
    "Where the plan and the list sit together"
-  ]
+  ],
+  "retired": "2026-12-27",
+  "redirect": "/articles/best-meal-planners"
  },
  {
   "slug": "how-to-use-a-budget-planner",
@@ -2687,7 +2701,7 @@
   "related": [],
   "image": "https://images.unsplash.com/photo-1591078357185-baad397d3127?ixid=M3w5NTExMTl8MHwxfHNlYXJjaHwzfHxleGlzdGluZ3xlbnwxfDB8fHwxNzk2OTI5NzYxfDA&ixlib=rb-4.1.0&w=2400&fit=max&q=85&fm=jpg",
   "published_at": "2026-11-22T14:30:00.000000Z",
-  "enabled": true,
+  "enabled": false,
   "pillar": false,
   "price_checked": "2026-12-18",
   "refresh_by": null,
@@ -2697,7 +2711,9 @@
    "711": 5.99,
    "712": 9.99,
    "1602": 9.99
-  }
+  },
+  "retired": "2026-12-27",
+  "redirect": "/articles/best-budget-planners"
  },
  {
   "slug": "how-to-organize-a-family-calendar",
@@ -2885,7 +2901,7 @@
   "related": [],
   "image": null,
   "published_at": "2026-11-10T07:45:00.000000Z",
-  "enabled": true,
+  "enabled": false,
   "pillar": false,
   "price_checked": "2026-12-10",
   "refresh_by": null,
@@ -2899,7 +2915,9 @@
    "301": 14.99,
    "983": 17.99,
    "1141": 24.95
-  }
+  },
+  "retired": "2026-12-27",
+  "redirect": "/articles/best-journal-gift-sets"
  },
  {
   "slug": "planner-gifts-for-moms",
@@ -3039,7 +3057,7 @@
   "cluster": "best-washi-tape-sets",
   "id": 70,
   "title": "Best Washi Tape Sets: 8 Sets by Width and Tape per Dollar",
-  "enabled": true,
+  "enabled": false,
   "published_at": "2026-11-15T07:00:00.000000Z",
   "products": [
    84,
@@ -3070,7 +3088,9 @@
    "1323": 8.99
   },
   "price_checked": "2026-12-26",
-  "refresh_by": "2027-01-22"
+  "refresh_by": "2027-01-22",
+  "retired": "2026-12-27",
+  "redirect": "/categories/washi-tape"
  },
  {
   "slug": "erin-condren-planner-alternatives",
@@ -3538,7 +3558,7 @@
   "related": [],
   "image": "https://images.pexels.com/photos/5120070/pexels-photo-5120070.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   "published_at": "2026-11-24T09:00:00.000000Z",
-  "enabled": true,
+  "enabled": false,
   "pillar": false,
   "price_checked": "2026-12-26",
   "refresh_by": "2027-01-22",
@@ -3552,7 +3572,9 @@
    "1417": 9.99,
    "1424": 9.99,
    "4899": 9.99
-  }
+  },
+  "retired": "2026-12-27",
+  "redirect": "/categories/spiral-and-composition-notebooks"
  },
  {
   "slug": "best-prayer-journals",
@@ -3586,7 +3608,7 @@
   "cluster": "best-baby-memory-books",
   "id": 83,
   "title": "Best Baby Memory Books: 7 Compared by Span, Pages and Paper",
-  "enabled": true,
+  "enabled": false,
   "published_at": "2026-11-24T11:30:00.000000Z",
   "products": [
    369,
@@ -3617,7 +3639,9 @@
    "421": 24.95
   },
   "price_checked": "2026-12-26",
-  "refresh_by": "2027-01-22"
+  "refresh_by": "2027-01-22",
+  "retired": "2026-12-27",
+  "redirect": "/articles/baby-memory-book-gifts-for-new-parents"
  },
  {
   "slug": "best-journals-with-numbered-pages",
@@ -3904,7 +3928,7 @@
   "cluster": "dotted-vs-grid-notebook",
   "id": 90,
   "title": "Dotted vs Grid Notebook: 5 mm Spacing, 3 Notebooks Compared",
-  "enabled": true,
+  "enabled": false,
   "published_at": "2026-11-25T09:00:00.000000Z",
   "products": [
    224,
@@ -3926,7 +3950,9 @@
    "224": 19.97,
    "1110": 39.97,
    "1113": 25.99
-  }
+  },
+  "retired": "2026-12-27",
+  "redirect": "/articles/best-dotted-journals"
  },
  {
   "slug": "spiral-vs-bound-planner",
@@ -3935,7 +3961,7 @@
   "cluster": "spiral-vs-bound-planner",
   "id": 91,
   "title": "Spiral vs Bound Planner: 4 Compared by Binding and Cost per Month",
-  "enabled": true,
+  "enabled": false,
   "published_at": "2026-11-25T10:15:00.000000Z",
   "products": [
    196,
@@ -3959,7 +3985,9 @@
    "10900": 25.99
   },
   "price_checked": "2026-12-26",
-  "refresh_by": "2027-01-22"
+  "refresh_by": "2027-01-22",
+  "retired": "2026-12-27",
+  "redirect": "/articles/planner-binding-types-explained"
  },
  {
   "slug": "academic-planner-vs-calendar-year-planner",
@@ -4011,7 +4039,7 @@
   "cluster": "sakura-pigma-micron-review",
   "id": 93,
   "title": "Sakura Pigma Micron Review: 6 Sizes From 0.20 to 0.50 mm",
-  "enabled": true,
+  "enabled": false,
   "published_at": "2026-11-25T15:15:00.000000Z",
   "products": [
    69,
@@ -4035,7 +4063,9 @@
    "262": 11.99
   },
   "price_checked": "2026-12-26",
-  "refresh_by": "2027-01-22"
+  "refresh_by": "2027-01-22",
+  "retired": "2026-12-27",
+  "redirect": "/categories/fineliners-and-markers"
  },
  {
   "slug": "day-designer-academic-planner-review",
@@ -4083,7 +4113,7 @@
   "cluster": "vivid-scribbles-dotted-journal-review",
   "id": 95,
   "title": "Vivid Scribbles Dotted Journal Review: 160 GSM, 200 Pages",
-  "enabled": true,
+  "enabled": false,
   "published_at": "2026-11-25T17:45:00.000000Z",
   "products": [
    142,
@@ -4097,7 +4127,9 @@
    "Limits the listing shows",
    "Cost per 100 pages, set against the other three",
    "Three alternatives by what you want to change"
-  ]
+  ],
+  "retired": "2026-12-27",
+  "redirect": "/articles/best-dotted-journals"
  },
  {
   "slug": "clever-fox-fitness-and-food-journal-review",
@@ -4106,7 +4138,7 @@
   "cluster": "clever-fox-fitness-and-food-journal-review",
   "id": 96,
   "title": "Clever Fox Fitness and Food Journal Review: 3-Month A5 Log",
-  "enabled": true,
+  "enabled": false,
   "published_at": "2026-11-26T06:30:00.000000Z",
   "products": [
    257,
@@ -4118,7 +4150,9 @@
    "The 90-day date math",
    "Limits to weigh before buying",
    "Two other logs, and where they differ"
-  ]
+  ],
+  "retired": "2026-12-27",
+  "redirect": "/categories/fitness-and-wellness-journals"
  },
  {
   "slug": "sunee-budget-planner-review",
@@ -4191,7 +4225,7 @@
   "cluster": "how-to-use-washi-tape-in-a-planner",
   "id": 99,
   "title": "How to Use Washi Tape in a Planner: 6 Steps and Strip Math",
-  "enabled": true,
+  "enabled": false,
   "published_at": "2026-11-26T11:30:00.000000Z",
   "products": [
    88,
@@ -4204,7 +4238,9 @@
    "How far a roll goes: strips and price per meter",
    "Three sets and what each is for",
    "Does washi tape come off planner paper?"
-  ]
+  ],
+  "retired": "2026-12-27",
+  "redirect": "/categories/washi-tape"
  },
  {
   "slug": "planner-sizes-guide",
@@ -4301,7 +4337,7 @@
   "cluster": "what-is-gsm-paper",
   "id": 102,
   "title": "What Is GSM Paper? How 100, 120 and 160 gsm Compare in A5 Journals",
-  "enabled": true,
+  "enabled": false,
   "published_at": "2026-11-26T15:15:00.000000Z",
   "products": [
    214,
@@ -4325,7 +4361,9 @@
    "1194": 11.99,
    "1314": 29.99,
    "1319": 15.97
-  }
+  },
+  "retired": "2026-12-27",
+  "redirect": "/articles/best-bullet-journal-with-thick-paper"
  },
  {
   "slug": "planner-binding-types-explained",

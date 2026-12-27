@@ -51,7 +51,6 @@
  "christmas-gift-tags": {"say": "For the parcels, see [Christmas gift tags compared by cost per 100 tags].", "from": ["christmas-envelope-seals"]},
  "christmas-planner-books": {"say": "To plan the holiday itself, see [Christmas planner books by section and price].", "from": ["planner-gifts-for-moms"]},
  "christmas-scrapbook-paper": {"say": "For holiday pages, see [Christmas scrapbook paper: pads, kits and washi].", "from": ["best-scrapbook-paper-pads"]},
- "clever-fox-fitness-and-food-journal-review": {"say": "One log in detail: the [Clever Fox fitness and food journal review].", "from": ["monthly-habit-tracker-journals"]},
  "clever-fox-planner-alternatives": {"say": "For goal planners at other sizes, see [Clever Fox planner alternatives by size and paper]."},
  "crystal-advent-calendars": {"say": "For stones and minerals, see [crystal advent calendars ranked by cost per day].", "from": ["advent-calendars-for-girls"]},
  "day-designer-alternatives": {"say": "For a daily page at a lower price, see [Day Designer alternatives by size and layout]."},
