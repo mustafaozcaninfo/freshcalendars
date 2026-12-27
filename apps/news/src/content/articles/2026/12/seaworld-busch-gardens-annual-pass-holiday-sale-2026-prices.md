@@ -118,7 +118,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable calendar on one page"
-related: [seaworld-black-friday-2026-annual-pass-prices-busch-gardens, legoland-annual-pass-holiday-sale-ends-january-3-2027, six-flags-free-gold-pass-upgrade-ends-december-27-2026]
+related: [disneyland-socal-resident-ticket-2027-249-three-day-park-hopper, legoland-annual-pass-holiday-sale-ends-january-3-2027, six-flags-free-gold-pass-upgrade-ends-december-27-2026]
 downloads:
   - group: "SeaWorld and Busch Gardens Holiday Sale 2026 Price Sheet printables"
     title: "SeaWorld and Busch Gardens Holiday Sale 2026 Price Sheet"
