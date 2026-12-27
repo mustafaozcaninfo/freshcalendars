@@ -70,7 +70,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [nhl-winter-classic-2027-date-time-avalanche-mammoth-salt-lake-city, nhl-hometown-remix-jerseys-2026-27-unveil-date-game-schedule, nhl-global-series-2026-helsinki-dusseldorf-dates-start-times]
+related: [nhl-winter-classic-2027-date-time-avalanche-mammoth-salt-lake-city, nhl-hometown-remix-jerseys-2026-27-unveil-date-game-schedule, sports-on-tv-today-february-20-2027]
 assets:
   overlay: true
   kicker: "NHL Stadium Series · Sat., Feb. 20, 2027"
