@@ -1,12 +1,11 @@
 # Bing Webmaster Tools, shop (generated, do not edit)
 
-Read 2026-12-26 15:43 UTC for https://shop.freshcalendars.com/. "In index" is the number of the shop's pages Bing holds; ChatGPT search takes its sources from Bing. Bing's data lags a few days. Source: `scripts/news-bing.mjs`, daily.
+Read 2026-12-27 09:15 UTC for https://shop.freshcalendars.com/. "In index" is the number of the shop's pages Bing holds; ChatGPT search takes its sources from Bing. Bing's data lags a few days. Source: `scripts/news-bing.mjs`, daily.
 
 ## Pages in Bing's index and crawl, last 14 days
 
 | Day | In index | Crawled | 2xx | 301 | 4xx | 5xx | Blocked by robots.txt |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| 2026-12-12 | 3383 | 1617 | 3417 | 204 | 5 | 0 | 0 |
 | 2026-12-13 | 4152 | 1294 | 4185 | 257 | 3 | 0 | 0 |
 | 2026-12-14 | 4897 | 1977 | 4932 | 314 | 0 | 0 | 0 |
 | 2026-12-15 | 5381 | 1483 | 5422 | 364 | 0 | 0 | 0 |
@@ -20,12 +19,12 @@ Read 2026-12-26 15:43 UTC for https://shop.freshcalendars.com/. "In index" is th
 | 2026-12-23 | 7850 | 738 | 7910 | 851 | 0 | 0 | 0 |
 | 2026-12-24 | 8022 | 741 | 8086 | 899 | 0 | 0 | 0 |
 | 2026-12-25 | 8195 | 919 | 8265 | 954 | 0 | 0 | 0 |
+| 2026-12-26 | 8453 | 734 | 8526 | 1012 | 1 | 0 | 0 |
 
 ## Clicks and impressions, last 14 days
 
 | Day | Clicks | Impressions |
 |---|---:|---:|
-| 2026-12-11 | 35 | 797 |
 | 2026-12-12 | 9 | 1393 |
 | 2026-12-13 | 19 | 2074 |
 | 2026-12-14 | 22 | 4849 |
@@ -39,6 +38,7 @@ Read 2026-12-26 15:43 UTC for https://shop.freshcalendars.com/. "In index" is th
 | 2026-12-22 | 12 | 1105 |
 | 2026-12-23 | 8 | 842 |
 | 2026-12-24 | 3 | 599 |
+| 2026-12-25 | 2 | 626 |
 
 ## Top pages, last 28 days
 
@@ -113,19 +113,19 @@ Read 2026-12-26 15:43 UTC for https://shop.freshcalendars.com/. "In index" is th
 | 2027 starry night national park calendar | 0 | 7 | 9 |
 | pageaday.com 2027 calendar | 0 | 6 | 8 |
 | hyperi clock gift for dad | 0 | 6 | 7 |
-| grinch advent calendar 2026 what is in it | 0 | 6 | 2 |
 | grinch slime advent calendar | 0 | 6 | 6 |
+| grinch advent calendar 2026 what is in it | 0 | 6 | 2 |
 | hotel chocolat hot chocolate advent calendar | 0 | 5 | 9 |
-| pocket calendar 2027 | 0 | 5 | 7 |
 | golden retriever 2027 calendar | 0 | 5 | 8 |
+| pocket calendar 2027 | 0 | 5 | 7 |
 | category calendar pages squirrel.com | 0 | 5 | 9 |
-| 2027 french language wall calendar | 0 | 5 | 81 |
 | lang puppy 2027 | 0 | 5 | 9 |
 | wall calendar lang calendars 2027 | 0 | 5 | 9 |
-| 2027 wall calendar with holidays | 0 | 4 | 6 |
+| 2027 french language wall calendar | 0 | 5 | 81 |
 | freshcalenders.com | 0 | 4 | 3 |
 | freshcalendars weekly | 0 | 4 | 4 |
+| 2027 wall calendar with holidays | 0 | 4 | 6 |
 | https://shop.freshcalendars.com/products/ensight-2027-appointment-book-15-minute-slots-8-5-x-11-in-floral | 2 | 4 | 2 |
-| advent calendar journal set | 0 | 4 | 5 |
 | harry potter hogwarts 24 day premium advent calendar | 0 | 4 | 10 |
+| advent calendar journal set | 0 | 4 | 5 |
 | fresh calendar shops | 0 | 4 | 2 |
