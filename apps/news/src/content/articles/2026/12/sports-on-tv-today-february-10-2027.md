@@ -91,7 +91,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [sports-on-tv-today-february-9-2027, sports-on-tv-today-february-11-2027, premier-league-fixtures-february-9-11-2027-kickoff-times-tv]
+related: [sports-on-tv-today-february-9-2027, sports-on-tv-today-february-11-2027, sports-on-tv-today-february-17-2027]
 downloads:
   - group: "Sports on TV Wednesday printables"
     title: "Sports on TV Wednesday, Feb. 10, 2027"

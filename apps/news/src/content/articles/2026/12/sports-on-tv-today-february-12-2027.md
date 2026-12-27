@@ -88,7 +88,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [sports-on-tv-today-february-11-2027, nba-all-star-2027-date-phoenix-rising-stars-schedule, super-bowl-lxi-2027-date-sofi-stadium-channel-halftime]
+related: [sports-on-tv-today-february-11-2027, nba-all-star-2027-date-phoenix-rising-stars-schedule, sports-on-tv-today-february-13-2027]
 downloads:
   - group: "Sports on TV Friday printables"
     title: "Sports on TV Friday, Feb. 12, 2027"
