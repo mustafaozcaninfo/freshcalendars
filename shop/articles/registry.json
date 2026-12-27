@@ -2176,6 +2176,7 @@
    "Which planners stand in for the Hobonichi Techo Cousin A5?",
    "Which planners stand in for Hobonichi Weeks?",
    "Do these planners start on the right date for 2027?",
+   "Which thin-paper planners come closest to Hobonichi, outside this shop?",
    "When is the Hobonichi Techo Cousin still the right buy?",
    "More hardcover choices on the shop"
   ],
@@ -16035,6 +16036,105 @@
    "10348": 289.99,
    "14456": 53.99,
    "15106": 299.99
+  }
+ },
+ {
+  "slug": "10-inch-digital-calendars-under-80",
+  "id": 332,
+  "title": "10 Inch Digital Calendars Under $80: Only 7 of 33 Say No Fee",
+  "type": "price",
+  "primary_query": "10 inch digital calendar under 80",
+  "cluster": "digital-calendar-10-inch-under-80",
+  "products": [
+   5090,
+   5097,
+   5099,
+   5102,
+   9667,
+   14455,
+   15075,
+   15085
+  ],
+  "h2": [
+   "Eight 10 inch digital calendars under $80, side by side",
+   "How we narrowed 33 small screens to eight",
+   "Start here: Sheeplany THGC101, fees and sync both spelled out",
+   "Lowest price: the unbranded 10.1 inch Wi-Fi model",
+   "Google and Outlook both ways: Linkdaze",
+   "Most services named: Sucetiho",
+   "Wood look with a score of 4.3: the wood grain model",
+   "Three more for a narrower need",
+   "Is a 10 inch screen big enough for a family wall?",
+   "What if the power or the Wi-Fi goes out?"
+  ],
+  "related": [
+   "digital-calendars-under-100",
+   "10-inch-digital-calendars"
+  ],
+  "image": "https://images.unsplash.com/photo-1606787364410-947e10173148?ixid=M3w5NTExMTl8MHwxfHNlYXJjaHwxfHxmYW1pbHklMjBraXRjaGVuJTIwY291bnRlciUyMHRhYmxldHxlbnwxfDB8fHwxNzk4MzUwNTU4fDA&ixlib=rb-4.1.0&w=2400&fit=max&q=85&fm=jpg",
+  "published_at": "2026-12-27T05:49:16.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-27",
+  "refresh_by": "2027-01-27",
+  "prices": {
+   "5090": 67.99,
+   "5097": 59.99,
+   "5099": 49.99,
+   "5102": 43.6,
+   "9667": 49.99,
+   "14455": 47.99,
+   "15075": 56.99,
+   "15085": 59.99
+  }
+ },
+ {
+  "slug": "27-inch-digital-calendars-under-400",
+  "id": 333,
+  "title": "27 Inch Digital Calendars Under $400: 7 Picks by Sync and Fee",
+  "type": "price",
+  "primary_query": "27 inch digital calendar under 400",
+  "cluster": "digital-calendar-27-inch-under-400",
+  "products": [
+   9664,
+   11361,
+   11362,
+   11366,
+   15274,
+   15276,
+   15281
+  ],
+  "h2": [
+   "Seven large screens under $400 compared by sync, fee and storage",
+   "What we counted, and what we set aside",
+   "Best documented: Cotoala in walnut",
+   "Lowest price at this size: Canupdog",
+   "Read the fee line twice: VEJLD",
+   "Which 27 inch calendar works with iCloud?",
+   "Notes by finger: the FULLJA whiteboard",
+   "Google or Yahoo only: Dragon Touch",
+   "Weather by event: flyEVfish",
+   "What does paying more than $300 change under $400?",
+   "How much wall does a 27 inch calendar cover?"
+  ],
+  "related": [
+   "27-inch-digital-calendars",
+   "27-inch-digital-calendars-no-subscription"
+  ],
+  "image": "https://images.pexels.com/photos/28272329/pexels-photo-28272329.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "published_at": "2026-12-27T05:51:29.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-27",
+  "refresh_by": "2027-01-27",
+  "prices": {
+   "9664": 299.99,
+   "11361": 299.99,
+   "11362": 399.99,
+   "11366": 369.99,
+   "15274": 269.99,
+   "15276": 339.99,
+   "15281": 329.99
   }
  }
 ]
