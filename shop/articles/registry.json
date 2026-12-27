@@ -2695,7 +2695,7 @@
    274,
    290,
    361,
-   1451,
+   1450,
    10048
   ],
   "h2": [
@@ -2717,13 +2717,13 @@
   "published_at": "2026-11-22T17:00:00.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-26",
-  "refresh_by": "2027-01-22",
+  "price_checked": "2026-12-27",
+  "refresh_by": "2027-01-23",
   "prices": {
    "274": 13.99,
    "290": 31.99,
    "361": 24.69,
-   "1451": 52.99,
+   "1450": 52.99,
    "10048": 19.99
   }
  },
@@ -3204,7 +3204,7 @@
   "products": [
    126,
    706,
-   742,
+   743,
    893,
    1371,
    1507,
@@ -3222,7 +3222,7 @@
    "A page per day with timed slots: the POPRUN daily planner",
    "August start with science, English and math pages: the blue 9 x 11",
    "Waterproof PVC cover, A5 spiral: the 6.4 x 8.3 planner",
-   "For classroom planning: green teacher planner with nine class periods",
+   "For classroom planning: black teacher planner with nine class periods",
    "How big a planner can a backpack carry?",
    "Which academic planners start in July 2026?",
    "Do any of these academic planners have a waterproof cover?",
@@ -3234,12 +3234,12 @@
   "published_at": "2026-11-23T11:30:00.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-26",
-  "refresh_by": "2027-01-22",
+  "price_checked": "2026-12-27",
+  "refresh_by": "2027-01-23",
   "prices": {
    "126": 9.99,
    "706": 21.99,
-   "742": 5.99,
+   "743": 5.99,
    "893": 10.99,
    "1371": 8.99,
    "1507": 19.99,
@@ -5428,13 +5428,13 @@
    969,
    971,
    972,
-   973,
    991,
    992,
    993,
    1211,
    1212,
-   1213
+   1213,
+   2947
   ],
   "h2": [
    "How we chose these recipe books",
@@ -5452,19 +5452,19 @@
   "published_at": "2026-12-04T17:00:00.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-12",
-  "refresh_by": null,
+  "price_checked": "2026-12-27",
+  "refresh_by": "2027-01-23",
   "prices": {
-   "969": 7.99,
-   "971": 7.95,
+   "969": 5.99,
+   "971": 6.95,
    "972": 17.99,
-   "973": 17.99,
-   "991": 22.99,
-   "992": 25.99,
+   "991": 23.99,
+   "992": 26.99,
    "993": 23.19,
    "1211": 15.99,
    "1212": 16.99,
-   "1213": 22.47
+   "1213": 23.47,
+   "2947": 18.99
   }
  },
  {
@@ -5537,7 +5537,7 @@
    129,
    200,
    706,
-   742,
+   743,
    893,
    1869,
    2676,
@@ -5551,7 +5551,7 @@
    "Weekly subject rows: the Five Star 8.5 by 11 planner",
    "Start any time of year: the undated Smart Academic planner",
    "Month at a glance: the Sugar Paper hardcover planner",
-   "Built for class periods: the green teacher planner",
+   "Built for class periods: the black teacher planner",
    "A later start month: the Sweetzer and Orange planner",
    "A cover a reluctant planner will carry: the gaming student planner",
    "Large ruled blocks: the Blue Student Planner",
@@ -5569,18 +5569,18 @@
   "published_at": "2026-11-29T07:00:00.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-26",
-  "refresh_by": "2027-01-22",
+  "price_checked": "2026-12-27",
+  "refresh_by": "2027-01-23",
   "prices": {
    "129": 9.99,
    "200": 9.99,
-   "742": 5.99,
+   "706": 21.99,
+   "743": 5.99,
+   "893": 10.99,
    "1869": 7.99,
    "2676": 14.0,
    "3071": 20.49,
-   "3101": 14.99,
-   "706": 21.99,
-   "893": 10.99
+   "3101": 14.99
   }
  },
  {
