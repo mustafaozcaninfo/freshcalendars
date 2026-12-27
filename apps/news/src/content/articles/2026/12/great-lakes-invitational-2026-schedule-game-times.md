@@ -71,7 +71,7 @@ assets:
       fill: { title: "Final results", labels: ["GLI champion", "Third place"] }
       unconfirmed:
         - { label: "TV and streaming", why: "not announced on the arena page or Michigan Tech's schedule" }
-        - { label: "Ticket prices", why: "the arena page says the price varies" }
+        - { label: "Seat prices", why: "the arena page says the price varies" }
 downloads:
   - group: "Great Lakes Invitational 2026 Hockey Schedule printables"
     title: "Great Lakes Invitational 2026 Hockey Schedule"

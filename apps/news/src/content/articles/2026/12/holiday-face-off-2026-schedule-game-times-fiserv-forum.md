@@ -61,7 +61,7 @@ assets:
     group: holiday-face-off-2026
     title: "Holiday Face-Off 2026 Schedule, Dec. 29-30"
     subtitle: "Four games at Fiserv Forum in Milwaukee, with a score box for each"
-    note: "Source: Fiserv Forum, Kwik Trip Holiday Face-Off page, read Dec. 27, 2026; Sun Devil Athletics and Northern Michigan University Athletics, Aug. 14, 2026. Other time zones are computed by Fresh Calendars."
+    note: "Source: Fiserv Forum, Kwik Trip Holiday Face-Off page; Sun Devil Athletics and Northern Michigan University Athletics, Aug. 14, 2026. Other time zones are computed by Fresh Calendars."
     description: "Printable Holiday Face-Off 2026 schedule: four games Dec. 29-30 at Fiserv Forum, with times in four U.S. time zones and a score box for each game."
     alt: "Printable Holiday Face-Off 2026 schedule with the four games at Fiserv Forum on Dec. 29 and 30 and a score box for each"
     data:
