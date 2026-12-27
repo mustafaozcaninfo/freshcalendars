@@ -97,7 +97,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [nba-all-star-2027-date-phoenix-rising-stars-schedule, nascar-cup-schedule-2027-daytona-500-february-21-full-race-list, six-nations-2027-fixtures-kick-off-times-uk-us-canada]
+related: [nba-all-star-2027-date-phoenix-rising-stars-schedule, nascar-cup-schedule-2027-daytona-500-february-21-full-race-list, sports-on-tv-today-february-22-2027]
 downloads:
   - group: "Sports on TV Sunday printables"
     title: "Sports on TV Sunday, Feb. 21, 2027"

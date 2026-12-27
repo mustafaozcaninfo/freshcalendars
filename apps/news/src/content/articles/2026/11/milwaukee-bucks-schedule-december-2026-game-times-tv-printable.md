@@ -89,7 +89,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "printable weekly calendar"
-related: [milwaukee-bucks-schedule-january-2027-game-times-tv-printable, milwaukee-bucks-schedule-november-2026-game-times-tv-nba-cup-printable, nba-cup-2026-schedule-dates-group-play-knockouts-final-indianapolis]
+related: [milwaukee-bucks-schedule-january-2027-game-times-tv-printable, milwaukee-bucks-schedule-november-2026-game-times-tv-nba-cup-printable, holiday-face-off-2026-schedule-game-times-fiserv-forum]
 draft: false
 ---
 
