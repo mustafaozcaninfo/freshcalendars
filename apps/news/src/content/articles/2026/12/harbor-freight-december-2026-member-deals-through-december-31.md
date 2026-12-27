@@ -3,7 +3,7 @@ title: "Harbor Freight December 2026 Sale: Member Deals Through Dec. 31"
 description: "Harbor Freight lists 199 Inside Track Club member deals Dec. 4-31, 2026. Deal prices, Dec. 14, 16 and 20 shipping cutoffs, holiday hours and a free PDF."
 type: news
 publishedAt: "2026-12-12T14:39:00-05:00"
-updatedAt: "2026-12-12T14:39:00-05:00"
+updatedAt: "2026-12-26T21:23:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["harbor freight december 2026 sale", "harbor freight member deals december 2026", "harbor freight inside track club deals", "harbor freight christmas shipping deadline 2026"]
@@ -18,7 +18,7 @@ assets:
     group: harbor-freight-december-2026
     title: "Harbor Freight December 2026 Sale Calendar PDF"
     subtitle: "Member deals window, shipping cutoffs and holiday store hours"
-    note: "Source: Harbor Freight Inside Track Club member deals page, Holiday Gift Guide and newsroom release of Nov. 19, 2026 (harborfreight.com)."
+    note: "Source: Harbor Freight Inside Track Club member deals page, Holiday Gift Guide and newsroom release of Dec. 10, 2026 (harborfreight.com)."
     description: "One-page Harbor Freight December 2026 card: the Dec. 4-31 member deals window, the Dec. 14, 16 and 20 shipping cutoffs and holiday store hours."
     alt: "Printable Harbor Freight December 2026 deals and deadlines card with member deal dates, shipping cutoffs and holiday hours"
     data:
@@ -65,8 +65,8 @@ hero:
     authorUrl: "https://commons.wikimedia.org/wiki/User:Kae"
 summary:
   - "Harbor Freight's Inside Track Club member deals page lists 199 items for Dec. 4-31, 2026, each marked \"Member Deal Expires 12/31\"."
-  - "The Holiday Gift Guide gives last days to receive orders by Dec. 24: truck shipping Dec. 14, flat rate shipping Dec. 16 and express shipping Dec. 20."
-  - "Stores are open 8 a.m. to 5 p.m. on Dec. 24, closed Dec. 25, and open 8 a.m. to 5 p.m. on Dec. 31 and Jan. 1, per Harbor Freight's Nov. 19 release."
+  - "The Holiday Gift Guide listed last days to receive orders by Dec. 24: truck shipping Dec. 14, flat rate shipping Dec. 16 and express shipping Dec. 20."
+  - "Stores are open 8 a.m. to 5 p.m. on Dec. 31 and Jan. 1, per Harbor Freight's Dec. 10 release, which also listed 8 a.m. to 5 p.m. on Dec. 24 and closed Dec. 25."
   - "On 12 listed items, member prices are 17% to 36% below the regular price, computed from the listed prices."
 faq:
   - q: "Do Harbor Freight member deals apply to purchases already made?"
@@ -76,7 +76,7 @@ faq:
   - q: "Is there a Harbor Freight sale after Christmas?"
     a: "Not announced. Harbor Freight's pages in our sources show member deals through Dec. 31 and name no after-Christmas or New Year's sale."
   - q: "Are Harbor Freight stores open on Dec. 26, 2026?"
-    a: "Not announced. The Nov. 19 release gives hours for Dec. 24, 25, 31 and Jan. 1 only."
+    a: "The release gives no hours for Dec. 26. Dated Dec. 10, it names Dec. 24, 25, 31 and Jan. 1 only."
 downloads:
   - group: "Harbor Freight December 2026 Sale Calendar PDF printables"
     title: "Harbor Freight December 2026 Sale Calendar PDF"
@@ -90,19 +90,19 @@ sources:
   - title: "Harbor Freight Inside Track Club member deals"
     url: "https://www.harborfreight.com/collections/inside-track-club-deals.html"
     publisher: "Harbor Freight Tools"
-    date: "2026-12-12"
+    date: "2026-12-26"
   - title: "Holiday Gift Guide - Find the Perfect Gift at Harbor Freight Tools"
     url: "https://www.harborfreight.com/holiday-gift-guide"
     publisher: "Harbor Freight Tools"
     date: "2026-12-12"
   - title: "Harbor Freight Announces Upcoming Holiday Store Hours"
-    url: "https://newsroom.harborfreight.com/corporate/2026/11/harbor-freight-announces-upcoming-holiday-store-hours/"
+    url: "https://newsroom.harborfreight.com/corporate/2026/12/harbor-freight-announces-upcoming-holiday-store-hours/"
     publisher: "Harbor Freight Tools"
-    date: "2026-11-19"
+    date: "2026-12-10"
   - title: "Harbor Freight Tools homepage"
     url: "https://www.harborfreight.com/"
     publisher: "Harbor Freight Tools"
-    date: "2026-12-12"
+    date: "2026-12-26"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -112,26 +112,26 @@ related: [is-harbor-freight-open-christmas-day-2026-christmas-eve-hours, harbor-
 draft: false
 ---
 
-**Harbor Freight's [Inside Track Club member deals page](https://www.harborfreight.com/collections/inside-track-club-deals.html) lists 199 items on sale from December 4, 2026 through December 31, 2026, and its Holiday Gift Guide sets the last shipping days at Dec. 14, 16 and 20.** The dates below come from Harbor Freight's own pages, read Dec. 12, 2026.
+**Harbor Freight's [Inside Track Club member deals page](https://www.harborfreight.com/collections/inside-track-club-deals.html) lists 199 items on sale from December 4, 2026 through December 31, 2026, and its Holiday Gift Guide set the last shipping days at Dec. 14, 16 and 20.** The dates below come from Harbor Freight's own pages: the member deals page and homepage read Dec. 26, 2026, the gift guide read Dec. 12.
 
 ## Harbor Freight dates and deadlines, Dec. 4-31, 2026
 
 | Date | What happens | Source |
 |---|---|---|
 | Fri., Dec. 4 to Thu., Dec. 31 | Inside Track Club member deals window (199 items) | Member deals page |
-| Mon., Dec. 14 | Last day for truck shipping | Holiday Gift Guide |
-| Wed., Dec. 16 | Last day for flat rate shipping | Holiday Gift Guide |
-| Sun., Dec. 20 | Last day for express shipping | Holiday Gift Guide |
-| Thu., Dec. 24 | Stores open 8 a.m. to 5 p.m. (Christmas Eve) | Nov. 19 newsroom release |
-| Fri., Dec. 25 | Stores closed (Christmas) | Nov. 19 newsroom release |
+| Mon., Dec. 14 | Was the last day for truck shipping | Holiday Gift Guide |
+| Wed., Dec. 16 | Was the last day for flat rate shipping | Holiday Gift Guide |
+| Sun., Dec. 20 | Was the last day for express shipping | Holiday Gift Guide |
+| Thu., Dec. 24 | Stores listed as open 8 a.m. to 5 p.m. (Christmas Eve) | Dec. 10 newsroom release |
+| Fri., Dec. 25 | Stores listed as closed (Christmas) | Dec. 10 newsroom release |
 | Thu., Dec. 31 | Member deals expire; stores open 8 a.m. to 5 p.m. | Member deals page; newsroom release |
-| Fri., Jan. 1 | Stores open 8 a.m. to 5 p.m. (New Year's Day) | Nov. 19 newsroom release |
+| Fri., Jan. 1 | Stores open 8 a.m. to 5 p.m. (New Year's Day) | Dec. 10 newsroom release |
 
-The gift guide labels the three shipping dates as the "last days to receive orders by Dec. 24." The homepage repeats "Deals good thru 12/31" on its member deals block. The member deals page says "No adjustments on Prior Purchases," so a deal does not refund an earlier purchase.
+The gift guide labeled the three shipping dates as the "last days to receive orders by Dec. 24." The homepage repeats "Deals good thru 12/31" on its member deals block. The member deals page says "No adjustments on Prior Purchases," so a deal does not refund an earlier purchase.
 
-## Harbor Freight member deal prices on Dec. 12
+## Harbor Freight member deal prices on Dec. 26
 
-The member deals page runs "Page 1 of 6" and each listing reads "Member Deal Expires 12/31." Twelve items, as listed on Dec. 12, 2026, with savings computed from the listed regular and member prices. Prices can change.
+The member deals page runs "Page 1 of 6" and each listing reads "Member Deal Expires 12/31." Twelve items, as listed on Dec. 26, 2026, with savings computed from the listed regular and member prices. Prices can change.
 
 | Item | Regular price | Member price | Savings |
 |---|---|---|---|
@@ -152,16 +152,16 @@ Rows are sorted by percent saved, and brand names are shown in title case. The l
 
 ## Harbor Freight Christmas shipping cutoffs
 
-Harbor Freight sorts its Holiday Gift Guide by recipient: The Tool Expert, The Car Enthusiast, The Do-It-Yourselfer, The Outdoorsman, The Yard Warrior, The Organizer, The Off-Roader, The Crafter and The Hobbyist. Truck shipping closes first, on Monday, Dec. 14, flat rate shipping on Wednesday, Dec. 16 and express shipping on Sunday, Dec. 20. For other carriers, see the [FedEx and UPS holiday shipping deadlines](/news/fedex-ups-holiday-shipping-deadlines-2026-christmas/).
+Harbor Freight sorts its Holiday Gift Guide by recipient: The Tool Expert, The Car Enthusiast, The Do-It-Yourselfer, The Outdoorsman, The Yard Warrior, The Organizer, The Off-Roader, The Crafter and The Hobbyist. Truck shipping closed first, on Monday, Dec. 14, then flat rate shipping on Wednesday, Dec. 16 and express shipping on Sunday, Dec. 20. For other carriers, see the [FedEx and UPS holiday shipping deadlines](/news/fedex-ups-holiday-shipping-deadlines-2026-christmas/).
 
 ## Harbor Freight holiday store hours
 
-The newsroom release of Nov. 19, 2026 lists Christmas Eve, Thursday, Dec. 24, at 8 a.m. to 5 p.m., Christmas, Friday, Dec. 25, closed, New Year's Eve, Thursday, Dec. 31, at 8 a.m. to 5 p.m. and New Year's Day, Friday, Jan. 1, at 8 a.m. to 5 p.m. The gift guide adds: "Store hours can vary by location, so check with your local store regarding its specific holiday hours." Hours for Dec. 26 are not announced. The [Harbor Freight Christmas Day hours](/news/is-harbor-freight-open-christmas-day-2026-christmas-eve-hours/) story covers the closure in more detail, and [When is Christmas?](/when-is/christmas/) has the date.
+The newsroom release of Dec. 10, 2026 lists New Year's Eve, Thursday, Dec. 31, at 8 a.m. to 5 p.m. and New Year's Day, Friday, Jan. 1, at 8 a.m. to 5 p.m. For Christmas Eve, Thursday, Dec. 24, it listed 8 a.m. to 5 p.m., and for Christmas, Friday, Dec. 25, closed. The gift guide adds: "Store hours can vary by location, so check with your local store regarding its specific holiday hours." The release gives no hours for Dec. 26. The [Harbor Freight Christmas Day hours](/news/is-harbor-freight-open-christmas-day-2026-christmas-eve-hours/) story covered the closure in more detail, and [When is Christmas?](/when-is/christmas/) has the date.
 
 ## Other Harbor Freight offers in December
 
-The homepage also shows a 0% financing offer "Valid 11/23 - 12/31" on purchases of $149 or more. It is financing, not a coupon, and its terms are on the homepage. Harbor Freight's pages in our sources name no after-Christmas or New Year's sale and give no expiry dates for coupons. For the club's earlier sale, see [Harbor Freight Black Friday 2026 member early access](/news/harbor-freight-black-friday-2026-member-early-access-november-23/).
+The homepage also shows a 0% interest offer, "Valid 11/23 - 12/31": "0% interest on your purchase amount of $149 or more with equal monthly payments." It is financing, not a coupon, and its terms are on the homepage. Harbor Freight's pages in our sources name no after-Christmas or New Year's sale and give no expiry dates for coupons. For the club's earlier sale, see [Harbor Freight Black Friday 2026 member early access](/news/harbor-freight-black-friday-2026-member-early-access-november-23/).
 
 ## Print the Harbor Freight December 2026 calendar
 
-The free one-page PDF lists the Dec. 4-31 member deals window, the three shipping cutoffs and the holiday store hours, each with the source's own wording. Mark the dates on the [December 2026 printable calendar](/december-calendars.html) too.
+The free one-page PDF lists the Dec. 4-31 member deals window, the three past shipping cutoffs and the holiday store hours, each with the source's own wording. Mark the dates on the [December 2026 printable calendar](/december-calendars.html) too.
