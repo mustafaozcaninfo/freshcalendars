@@ -67,7 +67,7 @@ assets:
       pick: "Winner"
       events:
         - { date: "2027-02-21", time: TBA, title: "Sectional pairings show", stream: "IHSAAtv.org", src: 1, quote: "Feb 21, 2027" }
-        - { date: "2027-03-20", time: TBA, title: "Semi-states", detail: "Winners reach the state finals", src: 1, quote: "Mar 20, 2027" }
+        - { date: "2027-03-20", time: TBA, title: "Semi-states", src: 1, quote: "Mar 20, 2027" }
         - { start: "2027-03-27T10:30-04:00", title: "Class 1A State Championship", detail: "Session 1", stream: "IHSAAtv.org pay-per-view", src: 1, quote: ["Mar 27, 2027", "10:30 am ET | Class 1A State Championship"] }
         - { start: "2027-03-27T12:45-04:00", title: "Class 2A State Championship", detail: "Session 1, approximate start", stream: "IHSAAtv.org pay-per-view", src: 1, quote: ["Mar 27, 2027", "Approx. 12:45 pm ET | Class 2A State Championship"] }
         - { start: "2027-03-27T18:00-04:00", title: "Class 3A State Championship", detail: "Session 2", stream: "IHSAAtv.org pay-per-view", src: 1, quote: ["Mar 27, 2027", "6 pm ET | Class 3A State Championship"] }
