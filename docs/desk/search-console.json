@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T09:14:41.216Z",
+ "generatedAt": "2026-12-27T16:07:09.211Z",
  "site": "sc-domain:freshcalendars.com",
  "windows": [
   {
@@ -135,7 +135,7 @@
  "gate": [
   {
    "rule": "At least 60% of /news/ URLs published 7 to 21 days ago are indexed",
-   "value": "88% (58 of 66 sampled)",
+   "value": "85% (56 of 66 sampled)",
    "pass": true
   },
   {
@@ -2475,34 +2475,34 @@
  "indexed": {
   "checked": 66,
   "sampled": 90,
-  "indexed": 58,
+  "indexed": 56,
   "notIndexed": [
    {
-    "url": "https://freshcalendars.com/news/nyt-mini-crossword-answers-december-8-2026/",
+    "url": "https://freshcalendars.com/news/nyt-mini-crossword-answers-december-9-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 19
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-connections-hints-answers-december-10-2026-1278/",
-    "status": "not indexed",
-    "state": "Excluded by ‘noindex’ tag",
-    "age": 18
-   },
-   {
-    "url": "https://freshcalendars.com/news/nyt-crossword-answers-december-10-2026/",
+    "url": "https://freshcalendars.com/news/nyt-strands-hints-answers-december-11-2026-1013/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 17
    },
    {
-    "url": "https://freshcalendars.com/news/wordle-hint-answer-today-december-11-2026-2001/",
+    "url": "https://freshcalendars.com/news/waffle-answer-hints-today-december-10-2026-1784/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 17
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-mini-crossword-answers-december-11-2026/",
+    "url": "https://freshcalendars.com/news/nyt-midi-crossword-answers-december-11-2026/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 17
+   },
+   {
+    "url": "https://freshcalendars.com/news/blossom-word-game-answers-december-11-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 16
@@ -2514,21 +2514,34 @@
     "age": 15
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-midi-crossword-answers-december-13-2026/",
+    "url": "https://freshcalendars.com/news/waffle-answer-hints-today-december-12-2026-1786/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 15
+   },
+   {
+    "url": "https://freshcalendars.com/news/nyt-mini-crossword-answers-december-13-2026/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 15
+   },
+   {
+    "url": "https://freshcalendars.com/news/waffle-answer-hints-today-december-13-2026-1787/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 14
    },
    {
-    "url": "https://freshcalendars.com/news/quordle-hints-answers-december-13-2026-1784/",
+    "url": "https://freshcalendars.com/news/sports-on-tv-today-december-19-2026/",
     "status": "not indexed",
-    "state": "Excluded by ‘noindex’ tag",
-    "age": 14
+    "state": "Crawled - currently not indexed",
+    "age": 10
    }
   ],
   "states": {
-   "Submitted and indexed": 82,
-   "Excluded by ‘noindex’ tag": 8
+   "Submitted and indexed": 80,
+   "Excluded by ‘noindex’ tag": 9,
+   "Crawled - currently not indexed": 1
   },
   "unknown": 0
  },
@@ -2537,8 +2550,8 @@
    "path": "https://shop.freshcalendars.com/sitemap.xml",
    "errors": 0,
    "warnings": 0,
-   "lastDownloaded": "2026-12-27T05:09:44.643Z",
-   "submitted": 9607
+   "lastDownloaded": "2026-12-27T14:23:33.279Z",
+   "submitted": 8814
   },
   {
    "path": "https://freshcalendars.com/sitemap.xml",
@@ -2563,43 +2576,6 @@
   }
  ],
  "experiments": [
-  {
-   "slug": "asda-christmas-opening-hours-2026-boxing-day",
-   "changedAt": "2026-12-10",
-   "what": "title: \"Asda Christmas Opening Hours 2026: Boxing Day 6 a.m. Last Year\" → \"Asda Christmas Opening Times 2026: Day by Day, Dec. 24 to Jan. 4\"; description and first sentence to \"opening times\"",
-   "before": {
-    "clicks": 12,
-    "impressions": 2071,
-    "ctr": 0.58,
-    "position": 11.2
-   },
-   "after": {
-    "clicks": 0,
-    "impressions": 53,
-    "ctr": 0,
-    "position": 9.4
-   },
-   "daysAfter": 14
-  },
-  {
-   "slug": "high-school-football-state-championships-2026-dates-by-state",
-   "changedAt": "2026-12-10",
-   "kind": "ux",
-   "what": "\"Still to play\" jump line under the lede, the six finals still ahead first in the table, played rows marked \"(played)\", Georgia, Michigan, Minnesota and Tennessee linked to their own stories",
-   "before": {
-    "clicks": 0,
-    "impressions": 92,
-    "ctr": 0,
-    "position": 25.6
-   },
-   "after": {
-    "clicks": 0,
-    "impressions": 27,
-    "ctr": 0,
-    "position": 26
-   },
-   "daysAfter": 14
-  },
   {
    "slug": "dcps-calendar-2026-27-dc-public-schools-breaks",
    "changedAt": "2026-12-11",

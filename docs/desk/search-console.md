@@ -1,10 +1,10 @@
 # Search Console (generated, do not edit)
 
-Read 2026-12-27T09:14 UTC for sc-domain:freshcalendars.com. Windows end 3 days before the read (Search Console data is late). Source: `scripts/news-gsc.mjs`, daily. Web, image and Discover results are separate: each section says which.
+Read 2026-12-27T16:07 UTC for sc-domain:freshcalendars.com. Windows end 3 days before the read (Search Console data is late). Source: `scripts/news-gsc.mjs`, daily. Web, image and Discover results are separate: each section says which.
 
 ## Gate for the phase decision (docs/DESK.md)
 
-- PASS: At least 60% of /news/ URLs published 7 to 21 days ago are indexed — 88% (58 of 66 sampled)
+- PASS: At least 60% of /news/ URLs published 7 to 21 days ago are indexed — 85% (56 of 66 sampled)
 - PASS: /news/ clicks and impressions did not fall two weeks in a row — no
 - CHECK: No manual action and no security issue — not in the API: check Search Console > Security & Manual Actions
 
@@ -287,28 +287,28 @@ Ranking in web results but absent from image results (hero alt text, caption, fi
 
 ## Indexing
 
-Sample of 90 stories published 2 to 21 days ago (the gate counts the 66 that are 7 to 21 days old): 82 Submitted and indexed, 8 Excluded by ‘noindex’ tag.
+Sample of 90 stories published 2 to 21 days ago (the gate counts the 66 that are 7 to 21 days old): 80 Submitted and indexed, 9 Excluded by ‘noindex’ tag, 1 Crawled - currently not indexed.
 
-- not indexed: /news/nyt-mini-crossword-answers-december-8-2026/ (Excluded by ‘noindex’ tag), 19 days old
-- not indexed: /news/nyt-connections-hints-answers-december-10-2026-1278/ (Excluded by ‘noindex’ tag), 18 days old
-- not indexed: /news/nyt-crossword-answers-december-10-2026/ (Excluded by ‘noindex’ tag), 17 days old
-- not indexed: /news/wordle-hint-answer-today-december-11-2026-2001/ (Excluded by ‘noindex’ tag), 17 days old
-- not indexed: /news/nyt-mini-crossword-answers-december-11-2026/ (Excluded by ‘noindex’ tag), 16 days old
+- not indexed: /news/nyt-mini-crossword-answers-december-9-2026/ (Excluded by ‘noindex’ tag), 19 days old
+- not indexed: /news/nyt-strands-hints-answers-december-11-2026-1013/ (Excluded by ‘noindex’ tag), 17 days old
+- not indexed: /news/waffle-answer-hints-today-december-10-2026-1784/ (Excluded by ‘noindex’ tag), 17 days old
+- not indexed: /news/nyt-midi-crossword-answers-december-11-2026/ (Excluded by ‘noindex’ tag), 17 days old
+- not indexed: /news/blossom-word-game-answers-december-11-2026/ (Excluded by ‘noindex’ tag), 16 days old
 - not indexed: /news/nyt-strands-hints-answers-december-13-2026-1015/ (Excluded by ‘noindex’ tag), 15 days old
-- not indexed: /news/nyt-midi-crossword-answers-december-13-2026/ (Excluded by ‘noindex’ tag), 14 days old
-- not indexed: /news/quordle-hints-answers-december-13-2026-1784/ (Excluded by ‘noindex’ tag), 14 days old
+- not indexed: /news/waffle-answer-hints-today-december-12-2026-1786/ (Excluded by ‘noindex’ tag), 15 days old
+- not indexed: /news/nyt-mini-crossword-answers-december-13-2026/ (Excluded by ‘noindex’ tag), 15 days old
+- not indexed: /news/waffle-answer-hints-today-december-13-2026-1787/ (Excluded by ‘noindex’ tag), 14 days old
+- not indexed: /news/sports-on-tv-today-december-19-2026/ (Crawled - currently not indexed), 10 days old
 
 ## Sitemaps
 
-- /sitemap.xml: 0 errors, 0 warnings, 9,607 URLs submitted, last read 2026-12-27
+- /sitemap.xml: 0 errors, 0 warnings, 8,814 URLs submitted, last read 2026-12-27
 - /sitemap.xml: 0 errors, 0 warnings, 201 URLs submitted, last read 2026-12-19
 - /news/news-sitemap.xml: 0 errors, 0 warnings, 113 URLs submitted, last read 2026-12-26
 - /news/sitemap.xml: 0 errors, 0 warnings, 2,301 URLs submitted, last read 2026-12-26
 
 ## Experiments (title and snippet changes of the search desk, 14 days before against 14 days after)
 
-- asda-christmas-opening-hours-2026-boxing-day (changed 2026-12-10): before 12 clicks, 2,071 impressions, CTR 0.58%, position 11.2; after 0 clicks, 53 impressions, CTR 0%, position 9.4
-- high-school-football-state-championships-2026-dates-by-state (changed 2026-12-10): before 0 clicks, 92 impressions, CTR 0%, position 25.6; after 0 clicks, 27 impressions, CTR 0%, position 26
 - dcps-calendar-2026-27-dc-public-schools-breaks (changed 2026-12-11): before 0 clicks, 317 impressions, CTR 0%, position 23; after: not yet (13 of 15 days)
 - week-numbers-2027-calendar-printable (changed 2026-12-11): before 9 clicks, 624 impressions, CTR 1.44%, position 6.7; after: not yet (13 of 15 days)
 - federal-pay-period-calendar-2027-pay-dates-nfc-gsa-printable (changed 2026-12-12): before 5 clicks, 1,598 impressions, CTR 0.31%, position 8.4; after: not yet (12 of 15 days)
