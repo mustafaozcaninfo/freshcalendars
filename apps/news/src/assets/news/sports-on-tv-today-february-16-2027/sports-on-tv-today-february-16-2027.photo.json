@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:cb3b0513-0a72-476f-934d-e09868785b24",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "2013.01.26.110133 Philips Arena Atlanta Georgia",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=25802148",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/9/92/2013.01.26.110133_Philips_Arena_Atlanta_Georgia.jpg",
+  "width": 1920,
+  "height": 1280,
+  "license": "CC0 1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "thumb": "https://api.openverse.org/v1/images/cb3b0513-0a72-476f-934d-e09868785b24/thumb/",
+  "author": "Hermann Luyken",
+  "authorUrl": "https://commons.wikimedia.org/wiki/User:Hermann_Luyken",
+  "ok": true,
+  "slug": "sports-on-tv-today-february-16-2027",
+  "fetchedAt": "2026-12-27T03:44:13.176Z",
+  "original": "1920×1280",
+  "output": "1920×1080",
+  "cropped": true,
+  "credit": "Photo: Hermann Luyken / wikimedia, cropped, edited",
+  "overlay": true
+}
