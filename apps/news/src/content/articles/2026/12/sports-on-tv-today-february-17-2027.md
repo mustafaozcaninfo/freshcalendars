@@ -92,7 +92,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [sports-on-tv-today-february-16-2027, nba-all-star-2027-date-phoenix-rising-stars-schedule, sports-on-tv-today-february-10-2027]
+related: [sports-on-tv-today-february-16-2027, nba-all-star-2027-date-phoenix-rising-stars-schedule, sports-on-tv-today-february-18-2027]
 downloads:
   - group: "Sports on TV Wednesday printables"
     title: "Sports on TV Wednesday, Feb. 17, 2027"
