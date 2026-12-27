@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:3716dc22-b599-4161-ae59-e9dcfaf3eb55",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "File:Bankers Life Fieldhouse.JPG",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=29441251",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/2/20/Bankers_Life_Fieldhouse.JPG",
+  "width": 3124,
+  "height": 2343,
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "thumb": "https://api.openverse.org/v1/images/3716dc22-b599-4161-ae59-e9dcfaf3eb55/thumb/",
+  "author": "Christophe95",
+  "authorUrl": "https://commons.wikimedia.org/wiki/User:Christophe95",
+  "ok": true,
+  "slug": "ihsaa-boys-basketball-state-finals-2027-schedule",
+  "fetchedAt": "2026-12-27T21:42:26.207Z",
+  "original": "3124×2343",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: Christophe95 / wikimedia, cropped, edited",
+  "overlay": true
+}

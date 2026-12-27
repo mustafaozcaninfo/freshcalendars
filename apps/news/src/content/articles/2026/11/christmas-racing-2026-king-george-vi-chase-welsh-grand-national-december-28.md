@@ -73,7 +73,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/uk-boxing-day/"
     label: "When is Boxing Day in the UK?"
-related: [pdc-world-darts-championship-2026-27-schedule-dates-alexandra-palace, kentucky-derby-2027-may-1-post-time-triple-crown-dates, december-2026-calendar-printable]
+related: [pdc-world-darts-championship-2026-27-schedule-dates-alexandra-palace, kentucky-derby-2027-may-1-post-time-triple-crown-dates, cheltenham-festival-2027-race-times-each-day]
 assets:
   overlay: true
   kicker: "Christmas racing · Dec. 26-29, 2026"

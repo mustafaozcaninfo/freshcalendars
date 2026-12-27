@@ -56,7 +56,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/june-calendars.html"
     label: "June 2027 printable calendar"
-related: [mothers-day-2027-may-9-memorial-day-2027-may-31-long-weekend, christmas-racing-2026-king-george-vi-chase-welsh-grand-national-december-28, womens-world-cup-2027-schedule-brazil-us-uk-canada-times]
+related: [cheltenham-festival-2027-race-times-each-day, christmas-racing-2026-king-george-vi-chase-welsh-grand-national-december-28, womens-world-cup-2027-schedule-brazil-us-uk-canada-times]
 downloads:
   - group: "Triple Crown 2027 Calendar printables"
     title: "Triple Crown 2027 Calendar: Derby, Preakness, Belmont"

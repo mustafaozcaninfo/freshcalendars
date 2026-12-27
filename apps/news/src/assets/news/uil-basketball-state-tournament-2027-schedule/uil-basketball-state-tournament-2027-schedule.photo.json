@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:8507fcf2-0bb7-49dc-9385-666c6e3983d6",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Alamodome, San Antonio",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=2720298",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/4/49/Alamodome%2C_San_Antonio.jpg",
+  "width": 1908,
+  "height": 1107,
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "thumb": "https://api.openverse.org/v1/images/8507fcf2-0bb7-49dc-9385-666c6e3983d6/thumb/",
+  "author": "User Greverod on sv.wikipedia",
+  "authorUrl": "https://sv.wikipedia.org/wiki/User:Greverod",
+  "ok": true,
+  "slug": "uil-basketball-state-tournament-2027-schedule",
+  "fetchedAt": "2026-12-27T21:43:19.878Z",
+  "original": "1908×1107",
+  "output": "1908×1073",
+  "cropped": true,
+  "credit": "Photo: User Greverod on sv.wikipedia / wikimedia, cropped, edited",
+  "overlay": true
+}
