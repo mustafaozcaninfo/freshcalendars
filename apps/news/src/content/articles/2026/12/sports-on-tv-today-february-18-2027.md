@@ -25,16 +25,16 @@ assets:
     data:
       pick: "My pick"
       events:
-        - { start: "2027-02-19T00:00+00:00", title: "NHL: Hurricanes at Sabres", detail: "KeyBank Center", channel: "HHN, MSG-B, CARNHL (local); SN (Canada)", airing: live, src: 2, quote: "CAR @ BUF startTimeUTC 2027-02-19 00:00:00Z SN; HHN; MSG-B; CARNHL" }
-        - { start: "2027-02-19T00:00+00:00", title: "NHL: Canadiens at Red Wings", detail: "Little Caesars Arena", channel: "DSN (local); TSN2, RDS (Canada)", airing: live, src: 2, quote: "MTL @ DET startTimeUTC 2027-02-19 00:00:00Z TSN2; RDS; DSN" }
-        - { start: "2027-02-19T00:00+00:00", title: "NHL: Ducks at Lightning", detail: "Benchmark International Arena", channel: "Prime Video, FOXLA+, The Spot (U.S. markets)", airing: live, src: 2, quote: "ANA @ TBL startTimeUTC 2027-02-19 00:00:00Z FOXLA+; The Spot; Prime Video" }
-        - { start: "2027-02-19T00:00+00:00", title: "NHL: Devils at Panthers", detail: "Amerant Bank Arena", channel: "MSGSN, SCRIPPS (local)", airing: live, src: 2, quote: "NJD @ FLA startTimeUTC 2027-02-19 00:00:00Z MSGSN; SCRIPPS" }
-        - { start: "2027-02-19T00:00+00:00", title: "NHL: Rangers at Islanders", detail: "UBS Arena", channel: "MSGSN2, MSG (local)", airing: live, src: 2, quote: "NYR @ NYI startTimeUTC 2027-02-19 00:00:00Z MSGSN2; MSG" }
+        - { start: "2027-02-19T00:00+00:00", title: "NHL: Hurricanes at Sabres", channel: "HHN, MSG-B, CARNHL (local); SN (Canada)", airing: live, src: 2, quote: "CAR @ BUF startTimeUTC 2027-02-19 00:00:00Z SN; HHN; MSG-B; CARNHL" }
+        - { start: "2027-02-19T00:00+00:00", title: "NHL: Canadiens at Red Wings", channel: "DSN (local); TSN2, RDS (Canada)", airing: live, src: 2, quote: "MTL @ DET startTimeUTC 2027-02-19 00:00:00Z TSN2; RDS; DSN" }
+        - { start: "2027-02-19T00:00+00:00", title: "NHL: Ducks at Lightning", channel: "Prime Video, The Spot (U.S. markets)", airing: live, src: 2, quote: "ANA @ TBL startTimeUTC 2027-02-19 00:00:00Z The Spot; Prime Video" }
+        - { start: "2027-02-19T00:00+00:00", title: "NHL: Devils at Panthers", channel: "MSGSN, SCRIPPS (local)", airing: live, src: 2, quote: "NJD @ FLA startTimeUTC 2027-02-19 00:00:00Z MSGSN; SCRIPPS" }
+        - { start: "2027-02-19T00:00+00:00", title: "NHL: Rangers at Islanders", channel: "MSGSN2, MSG (local)", airing: live, src: 2, quote: "NYR @ NYI startTimeUTC 2027-02-19 00:00:00Z MSGSN2; MSG" }
         - { start: "2027-02-18T19:30-05:00", title: "NBA: Spurs at Timberwolves", channel: "Prime Video", airing: live, src: 1, quote: "Feb. 18: San Antonio vs. Minnesota — 7:30 p.m. ET" }
-        - { start: "2027-02-19T01:00+00:00", title: "NHL: Maple Leafs at Predators", detail: "Bridgestone Arena", channel: "SCRIPPS (local); TSN4 (Canada)", airing: live, src: 2, quote: "TOR @ NSH startTimeUTC 2027-02-19 01:00:00Z TSN4; SCRIPPS" }
-        - { start: "2027-02-19T01:00+00:00", title: "NHL: Kings at Wild", detail: "Grand Casino Arena", channel: "ABTV, Wild+, MINNHL (local)", airing: live, src: 2, quote: "LAK @ MIN startTimeUTC 2027-02-19 01:00:00Z ABTV; Wild+; MINNHL" }
+        - { start: "2027-02-19T01:00+00:00", title: "NHL: Maple Leafs at Predators", channel: "SCRIPPS (local); TSN4 (Canada)", airing: live, src: 2, quote: "TOR @ NSH startTimeUTC 2027-02-19 01:00:00Z TSN4; SCRIPPS" }
+        - { start: "2027-02-19T01:00+00:00", title: "NHL: Kings at Wild", channel: "ABTV, Wild+, MINNHL (local)", airing: live, src: 2, quote: "LAK @ MIN startTimeUTC 2027-02-19 01:00:00Z ABTV; Wild+; MINNHL" }
         - { start: "2027-02-19T02:00+00:00", title: "NHL: Flyers at Stars", detail: "American Airlines Center", channel: "ESPN; SN+ (Canada)", airing: live, src: 2, quote: "PHI @ DAL startTimeUTC 2027-02-19 02:00:00Z ESPN; SN+" }
-        - { start: "2027-02-19T02:00+00:00", title: "NHL: Senators at Canucks", detail: "Rogers Arena", channel: "SNP, TSN5, RDS2 (Canada)", airing: live, src: 2, quote: "OTT @ VAN startTimeUTC 2027-02-19 02:00:00Z SNP; TSN5; RDS2" }
+        - { start: "2027-02-19T02:00+00:00", title: "NHL: Senators at Canucks", channel: "SNP, TSN5, RDS2 (Canada)", airing: live, src: 2, quote: "OTT @ VAN startTimeUTC 2027-02-19 02:00:00Z SNP; TSN5; RDS2" }
         - { start: "2027-02-19T03:00+00:00", title: "NHL: Blue Jackets at Golden Knights", detail: "T-Mobile Arena", channel: "CBJHN, CBJNHL, SCRIPPS (local); SN (Canada)", airing: live, src: 2, quote: "CBJ @ VGK startTimeUTC 2027-02-19 03:00:00Z SN; CBJHN; CBJNHL; SCRIPPS" }
         - { start: "2027-02-18T22:00-05:00", title: "NBA: Rockets at Lakers", channel: "Prime Video", airing: live, src: 1, quote: "Feb. 18: Houston vs. Los Angeles — 10 p.m. ET" }
 hero:
