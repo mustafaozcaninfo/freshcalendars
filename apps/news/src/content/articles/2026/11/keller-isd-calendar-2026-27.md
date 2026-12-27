@@ -49,7 +49,7 @@ internalLinks:
     label: "Printable school-year calendar 2026-27"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [fort-worth-isd-calendar-2026-27-breaks, arlington-isd-calendar-2026-27-breaks, northwest-isd-calendar-2026-27]
+related: [fort-worth-isd-calendar-2026-27-breaks, northwest-isd-calendar-2026-27, keller-isd-calendar-2027-28-first-day-august-18]
 assets:
   overlay: true
   kicker: "Keller ISD · 2026-27"

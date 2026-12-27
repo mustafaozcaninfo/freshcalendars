@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:1a9844b7-8439-405c-8767-5700ebec5317",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Keller Texas City Hall lakeside 2015-07-11",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=41554533",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/7/77/Keller_Texas_City_Hall_lakeside_2015-07-11.jpg",
+  "width": 2581,
+  "height": 1681,
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "thumb": "https://api.openverse.org/v1/images/1a9844b7-8439-405c-8767-5700ebec5317/thumb/",
+  "author": "1958publius",
+  "authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:1958publius&action=edit&redlink=1",
+  "ok": true,
+  "slug": "keller-isd-calendar-2027-28-first-day-august-18",
+  "fetchedAt": "2026-12-27T07:44:26.860Z",
+  "original": "2581×1681",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: 1958publius / wikimedia, cropped, edited",
+  "overlay": true
+}

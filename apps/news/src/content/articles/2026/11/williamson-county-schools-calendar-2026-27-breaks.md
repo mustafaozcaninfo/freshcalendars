@@ -52,7 +52,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [metro-nashville-public-schools-calendar-2026-27-breaks, knox-county-schools-calendar-2026-27-breaks, spring-break-2027-dates-school-districts]
+related: [metro-nashville-public-schools-calendar-2026-27-breaks, knox-county-schools-calendar-2026-27-breaks, williamson-county-schools-calendar-2027-28-first-day-august-9]
 assets:
   overlay: true
   kicker: "Williamson County Schools · 2026-27"
