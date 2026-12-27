@@ -2000,42 +2000,56 @@
  },
  {
   "slug": "best-a5-planner-inserts-and-refills",
-  "type": "legacy",
-  "primary_query": "best a5 planner inserts and refills: 6 packs, 5.43 to 5.8 in wide",
-  "cluster": "best-a5-planner-inserts-and-refills",
   "id": 45,
-  "title": "Best A5 Planner Inserts and Refills: 6 Packs, 5.43 to 5.8 In Wide",
-  "enabled": true,
-  "published_at": "2026-11-18T17:00:00.000000Z",
+  "title": "Best A5 Planner Inserts and Refills: 10 Packs by Size and Paper",
+  "type": "best",
+  "primary_query": "best a5 planner inserts and refills",
+  "cluster": "best-a5-planner-inserts-and-refills",
   "products": [
-   1123,
-   1124,
    1126,
-   1127,
-   1430,
-   1492
+   1492,
+   10277,
+   14101,
+   14104,
+   14321,
+   14322,
+   14323,
+   14326,
+   14328
   ],
   "h2": [
-   "How the six A5 refills were picked",
-   "Dated 2027 refill with weeks and months: the 5.75 x 8.25 in pack",
-   "Dated daily pages for all of 2027: the 176-sheet refill",
-   "Weekly pages without dates: Harphia 45-sheet weekly refill",
-   "Month grids without dates: Harphia 45-sheet monthly refill",
-   "Blank paper with a print-and-go promise: the 90-sheet pack",
-   "Lined notes in five colors: the 100-sheet filler pack",
-   "Why does an A5 refill not always fit an A5 binder?",
-   "Dated or undated for 2027?"
+   "How we chose these ten A5 refills",
+   "Ten A5 refill packs compared by layout and paper",
+   "The ten packs, one job at a time",
+   "Do all A5 inserts fit all A5 binders?",
+   "Should I get dated or undated A5 pages for 2027?",
+   "How many A5 sheets does a full year take?",
+   "Which A5 refill paper is the thickest?",
+   "Which of these A5 refills are for notes only?"
   ],
+  "related": [
+   "a5-dated-planner-refills-6-ring",
+   "planner-sizes-guide",
+   "best-a5-planners"
+  ],
+  "image": "existing",
+  "published_at": "2026-11-18T17:00:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-27",
+  "refresh_by": "2027-01-23",
   "prices": {
-   "1123": 6.88,
-   "1124": 6.99,
    "1126": 5.99,
-   "1127": 12.49,
-   "1430": 6.73,
-   "1492": 5.99
-  },
-  "price_checked": "2026-12-26",
-  "refresh_by": "2027-01-22"
+   "1492": 5.99,
+   "10277": 12.99,
+   "14101": 14.98,
+   "14104": 8.99,
+   "14321": 29.99,
+   "14322": 11.95,
+   "14323": 10.99,
+   "14326": 8.99,
+   "14328": 8.2
+  }
  },
  {
   "slug": "best-planners-for-work-and-small-business",
@@ -10991,45 +11005,51 @@
   "primary_query": "clever fox planner alternatives",
   "cluster": "clever-fox-planner-alternatives",
   "products": [
-   576,
+   1247,
+   1733,
+   1920,
+   2346,
+   3048,
    3124,
-   3146,
    3228,
-   3268,
-   10126,
-   10212,
-   10215,
-   10260
+   10402,
+   11610,
+   11801
   ],
   "h2": [
-   "How we picked these Clever Fox Planner alternatives",
-   "Which Clever Fox Planner alternatives use 120 gsm paper?",
-   "Are there undated Clever Fox Planner alternatives?",
-   "Which Clever Fox Planner alternatives come with printed 2027 dates?",
-   "What is the most compact Clever Fox Planner alternative?",
-   "Do any Clever Fox Planner alternatives include a pen loop?"
+   "How we chose these seven",
+   "Clever Fox and seven alternatives side by side",
+   "What each planned week costs",
+   "The three Clever Fox books used as reference",
+   "Seven picks, from closest match to shortest",
+   "Which Clever Fox alternative has 120 gsm paper?",
+   "Which Clever Fox Planner alternative costs least?",
+   "Which alternative has printed 2027 dates?",
+   "Which planner here has hourly time slots?",
+   "When is a Clever Fox still the better buy?"
   ],
   "related": [
-   "happy-planner-alternatives",
-   "erin-condren-planner-alternatives",
-   "passion-planner-alternatives"
+   "panda-planner-alternatives",
+   "full-focus-planner-alternatives",
+   "best-undated-planners"
   ],
   "image": "https://images.unsplash.com/photo-1651761409007-0395097c269d?ixid=M3w5NTExMTl8MHwxfHNlYXJjaHwxfHx1bmRhdGVkJTIwcGxhbm5lciUyMG5vdGVib29rfGVufDF8MHx8fDE3OTY0NjY0OTR8MA&ixlib=rb-4.1.0&w=2400&fit=max&q=85&fm=jpg",
   "published_at": "2026-12-05T10:28:11.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-16",
-  "refresh_by": "2027-01-07",
+  "price_checked": "2026-12-27",
+  "refresh_by": "2027-01-23",
   "prices": {
-   "576": 9.99,
+   "1247": 9.99,
+   "1733": 29.99,
+   "1920": 25.65,
+   "2346": 39.99,
+   "3048": 25.3,
    "3124": 24.99,
-   "3146": 24.99,
    "3228": 24.99,
-   "3268": 35.99,
-   "10126": 40.99,
-   "10212": 9.99,
-   "10215": 14.99,
-   "10260": 8.99
+   "10402": 19.95,
+   "11610": 19.99,
+   "11801": 24.98
   }
  },
  {
@@ -16135,6 +16155,60 @@
    "15274": 269.99,
    "15276": 339.99,
    "15281": 329.99
+  }
+ },
+ {
+  "slug": "digital-calendars-with-32gb-storage",
+  "id": 334,
+  "title": "Digital Calendar 32GB: 11 Screens Compared, Plus 64 GB Prices",
+  "type": "best",
+  "primary_query": "digital calendar 32gb",
+  "cluster": "digital-calendars-with-32gb-storage",
+  "products": [
+   5083,
+   10335,
+   10360,
+   14456,
+   15217,
+   15220,
+   15227,
+   15271,
+   15275,
+   15286,
+   15293
+  ],
+  "h2": [
+   "How we chose these 11 screens",
+   "Storage, subscription wording and price side by side",
+   "The 32 GB screens, one by one",
+   "Is 32 GB enough for a family photo collection?",
+   "Can you add storage to a 32GB digital calendar?",
+   "What does \"2+32GB\" mean on a calendar listing?",
+   "32 GB or 64 GB: what does the extra space cost?",
+   "Where to look next before you order"
+  ],
+  "related": [
+   "digital-calendars-with-photo-frame-mode",
+   "digital-calendars-without-subscription"
+  ],
+  "image": "https://images.pexels.com/photos/10117716/pexels-photo-10117716.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "published_at": "2026-12-27T09:22:40.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-27",
+  "refresh_by": "2027-01-23",
+  "prices": {
+   "5083": 169.99,
+   "10335": 159.99,
+   "10360": 499.99,
+   "14456": 53.99,
+   "15217": 259.99,
+   "15220": 139.99,
+   "15227": 129.99,
+   "15271": 99.99,
+   "15275": 399.99,
+   "15286": 109.99,
+   "15293": 209.99
   }
  }
 ]
