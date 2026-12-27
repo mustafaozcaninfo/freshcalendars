@@ -3,7 +3,7 @@ title: "Galeries d'Anjou Holiday Hours 2026: Closed Dec. 25 and Jan. 1"
 description: "Galeries d'Anjou is closed Dec. 25 and Jan. 1, open 10 a.m. to 5 p.m. Dec. 24 and 31 and 10 a.m. to 6 p.m. Dec. 26. Day-by-day table and free printable."
 type: news
 publishedAt: "2026-12-11T06:00:00-05:00"
-updatedAt: "2026-12-11T06:00:00-05:00"
+updatedAt: "2026-12-27T13:23:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["galeries d'anjou holiday hours 2026", "galeries d'anjou heures des fêtes 2026", "galeries d'anjou boxing day hours", "galeries d'anjou christmas eve hours", "galeries d'anjou horaire 26 décembre"]
@@ -17,11 +17,11 @@ assets:
     kit: fact-table
     slug: galeries-danjou-holiday-hours-2026
     group: galeries-danjou-holiday-hours-2026
-    title: "Galeries d'Anjou Holiday Hours 2026: Dec. 24 to Jan. 1"
-    subtitle: "Posted mall hours for Christmas, the day after and New Year's"
-    note: "Source: Galeries d'Anjou, holiday hours pages (read Dec. 10, 2026). Individual store hours may vary. Weekdays are computed."
-    description: "One-page Galeries d'Anjou holiday hours card for 2026: Dec. 24, 25, 26 and 31 and Jan. 1 times, regular hours and space for your store's hours."
-    alt: "Printable Galeries d'Anjou holiday hours 2026 table: Dec. 24, Christmas Day closed, Dec. 26, Dec. 31 and New Year's Day closed"
+    title: "Galeries d'Anjou Holiday Hours 2026: Dec. 24 to Jan. 3"
+    subtitle: "Posted mall hours from Christmas Eve to Jan. 3, 2027"
+    note: "Source: Galeries d'Anjou, holiday hours pages (read Dec. 27, 2026). Individual store hours may vary. Weekdays are computed."
+    description: "One-page Galeries d'Anjou holiday hours card for 2026: Dec. 24 to Jan. 3 times, regular hours and space for your store's hours."
+    alt: "Printable Galeries d'Anjou holiday hours 2026 table from Dec. 24 to Jan. 3, with Christmas Day and New Year's Day closed"
     data:
       columns:
         - { key: date, label: "Date" }
@@ -29,21 +29,39 @@ assets:
         - { key: note, label: "Regular hours that day" }
       rows:
         - cells: { date: "Thu., Dec. 24, Christmas Eve", hours: "10 a.m. to 5 p.m.", note: "10 a.m. to 9 p.m." }
-          src: 1
-          quote: "24 décembre 2026: 10h00 - 17h00"
+          src: 2
+          quote: "Semaine du 21 - 27 décembre : jeudi 10h00 - 17h00"
         - cells: { date: "Fri., Dec. 25, Christmas Day", hours: "Closed", note: "10 a.m. to 9 p.m." }
-          src: 1
-          quote: "25 décembre 2026: Fermé"
+          src: 2
+          quote: "Semaine du 21 - 27 décembre : vendredi fermé"
         - cells: { date: "Sat., Dec. 26, day after Christmas", hours: "10 a.m. to 6 p.m.", note: "9 a.m. to 6 p.m." }
-          src: 1
-          quote: "26 décembre 2026: 10h00 - 18h00"
+          src: 2
+          quote: "Semaine du 21 - 27 décembre : samedi 10h00 - 18h00"
+        - cells: { date: "Sun., Dec. 27", hours: "10 a.m. to 6 p.m.", note: "10 a.m. to 6 p.m." }
+          src: 2
+          quote: "Semaine du 21 - 27 décembre : dimanche 10h00 - 18h00"
+        - cells: { date: "Mon., Dec. 28", hours: "10 a.m. to 9 p.m.", note: "10 a.m. to 7 p.m." }
+          src: 2
+          quote: "Semaine du 28 décembre - 3 janvier : lundi, mardi, mercredi 10h00 - 21h00"
+        - cells: { date: "Tue., Dec. 29", hours: "10 a.m. to 9 p.m.", note: "10 a.m. to 7 p.m." }
+          src: 2
+          quote: "Semaine du 28 décembre - 3 janvier : lundi, mardi, mercredi 10h00 - 21h00"
+        - cells: { date: "Wed., Dec. 30", hours: "10 a.m. to 9 p.m.", note: "10 a.m. to 7 p.m." }
+          src: 2
+          quote: "Semaine du 28 décembre - 3 janvier : lundi, mardi, mercredi 10h00 - 21h00"
         - cells: { date: "Thu., Dec. 31, New Year's Eve", hours: "10 a.m. to 5 p.m.", note: "10 a.m. to 9 p.m." }
           src: 1
           quote: "31 décembre 2026: 10h00 - 17h00"
         - cells: { date: "Fri., Jan. 1, 2027, New Year's Day", hours: "Closed", note: "10 a.m. to 9 p.m." }
           src: 1
           quote: "1er janvier 2027: Fermé"
-      note: "Regular hours: Monday to Friday 10 a.m. to 9 p.m., Saturday 9 a.m. to 6 p.m., Sunday 10 a.m. to 6 p.m. Write your store's hours here."
+        - cells: { date: "Sat., Jan. 2, 2027", hours: "9 a.m. to 6 p.m.", note: "9 a.m. to 6 p.m." }
+          src: 2
+          quote: "Semaine du 28 décembre - 3 janvier : samedi 9h00 - 18h00"
+        - cells: { date: "Sun., Jan. 3, 2027", hours: "10 a.m. to 6 p.m.", note: "10 a.m. to 6 p.m." }
+          src: 2
+          quote: "Semaine du 28 décembre - 3 janvier : dimanche 10h00 - 18h00"
+      note: "Regular hours from Jan. 4: Mon. to Wed. 10 a.m. to 7 p.m., Thu. and Fri. 10 a.m. to 9 p.m., Sat. 9 a.m. to 6 p.m., Sun. 10 a.m. to 6 p.m. Write your store's hours here."
 hero:
   src: ../../../../assets/news/galeries-danjou-holiday-hours-2026/galeries-danjou-holiday-hours-2026.webp
   alt: "Aerial view of Galeries d'Anjou mall in east Montreal beside the Highway 25 and 40 interchange, for Galeries d'Anjou holiday hours 2026"
@@ -59,7 +77,7 @@ summary:
   - "Galeries d'Anjou in Montreal is closed on Christmas Day, Dec. 25, 2026, and on New Year's Day, Jan. 1, 2027, the mall's pages say."
   - "Dec. 24 and Dec. 31 run 10 a.m. to 5 p.m., and Saturday, Dec. 26, runs 10 a.m. to 6 p.m."
   - "A regular Thursday or Friday at the mall runs 10 a.m. to 9 p.m., so Dec. 24 and Dec. 31 close four hours early."
-  - "The mall's holiday page lists Saturday, Jan. 2, 2027, as 9 a.m. to 6 p.m., and the week of Jan. 4 opens Monday to Wednesday 10 a.m. to 7 p.m."
+  - "Dec. 28 to 30 run 10 a.m. to 9 p.m.; from Jan. 4, Monday to Wednesday hours are 10 a.m. to 7 p.m."
 faq:
   - q: "Is Galeries d'Anjou open on New Year's Day 2027?"
     a: "No. The mall lists Jan. 1, 2027, as closed (fermé)."
@@ -71,15 +89,15 @@ sources:
   - title: "Visit | Galeries d'Anjou (hours)"
     url: "https://www.galeriesdanjou.com/visit/?lang=fr"
     publisher: "Galeries d'Anjou"
-    date: "2026-12-10"
+    date: "2026-12-27"
   - title: "Holiday | Galeries d'Anjou"
     url: "https://www.galeriesdanjou.com/holiday/?lang=fr"
     publisher: "Galeries d'Anjou"
-    date: "2026-12-10"
+    date: "2026-12-27"
   - title: "Heures d'ouverture des commerces lors des jours fériés"
     url: "https://www.quebec.ca/entreprises-et-travailleurs-autonomes/commerce/ouverture-commerces/jours-feries"
     publisher: "Gouvernement du Québec"
-    date: "2026-11-23"
+    date: "2026-12-15"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -88,38 +106,43 @@ internalLinks:
 related: [laurier-quebec-holiday-hours-2026, place-versailles-holiday-hours-2026, carrefour-angrignon-holiday-hours-2026]
 downloads:
   - group: "Galeries d'Anjou Holiday Hours 2026 printables"
-    title: "Galeries d'Anjou Holiday Hours 2026: Dec. 24 to Jan. 1"
-    description: "One-page Galeries d'Anjou holiday hours card for 2026: Dec. 24, 25, 26 and 31 and Jan. 1 times, regular hours and space for your store's hours."
+    title: "Galeries d'Anjou Holiday Hours 2026: Dec. 24 to Jan. 3"
+    description: "One-page Galeries d'Anjou holiday hours card for 2026: Dec. 24 to Jan. 3 times, regular hours and space for your store's hours."
     preview: ../../../../assets/news/galeries-danjou-holiday-hours-2026/galeries-danjou-holiday-hours-2026.png
-    alt: "Printable Galeries d'Anjou holiday hours 2026 table: Dec. 24, Christmas Day closed, Dec. 26, Dec. 31 and New Year's Day closed"
+    alt: "Printable Galeries d'Anjou holiday hours 2026 table from Dec. 24 to Jan. 3, with Christmas Day and New Year's Day closed"
     pdf: "/news/downloads/galeries-danjou-holiday-hours-2026/galeries-danjou-holiday-hours-2026.pdf"
     png: "/news/downloads/galeries-danjou-holiday-hours-2026/galeries-danjou-holiday-hours-2026.png"
     pages: 1
   - group: "Galeries d'Anjou Holiday Hours 2026 printables"
-    title: "Galeries d'Anjou Holiday Hours 2026: Dec. 24 to Jan. 1 (A4)"
-    description: "One-page Galeries d'Anjou holiday hours card for 2026: Dec. 24, 25, 26 and 31 and Jan. 1 times, regular hours and space for your store's hours. A4 paper."
+    title: "Galeries d'Anjou Holiday Hours 2026: Dec. 24 to Jan. 3 (A4)"
+    description: "One-page Galeries d'Anjou holiday hours card for 2026: Dec. 24 to Jan. 3 times, regular hours and space for your store's hours. A4 paper."
     preview: ../../../../assets/news/galeries-danjou-holiday-hours-2026/galeries-danjou-holiday-hours-2026-a4.png
-    alt: "Printable Galeries d'Anjou holiday hours 2026 table: Dec. 24, Christmas Day closed, Dec. 26, Dec. 31 and New Year's Day closed, A4"
+    alt: "Printable Galeries d'Anjou holiday hours 2026 table from Dec. 24 to Jan. 3, with Christmas Day and New Year's Day closed, A4"
     pdf: "/news/downloads/galeries-danjou-holiday-hours-2026/galeries-danjou-holiday-hours-2026-a4.pdf"
     png: "/news/downloads/galeries-danjou-holiday-hours-2026/galeries-danjou-holiday-hours-2026-a4.png"
     pages: 1
 draft: false
 ---
 
-**Galeries d'Anjou in Montreal is closed on Christmas Day, Dec. 25, 2026, and on New Year's Day, Jan. 1, 2027, according to the mall's own hours pages.** Dec. 24 and Dec. 31 run 10 a.m. to 5 p.m., and Saturday, Dec. 26, runs 10 a.m. to 6 p.m. The pages were read on Dec. 10, 2026, and print the year on each holiday row.
+**Galeries d'Anjou in Montreal is closed on Christmas Day, Dec. 25, 2026, and on New Year's Day, Jan. 1, 2027, according to the mall's own hours pages.** Dec. 24 and Dec. 31 run 10 a.m. to 5 p.m., and Saturday, Dec. 26, runs 10 a.m. to 6 p.m.
 
-## Galeries d'Anjou hours from Dec. 24 to Jan. 2
+## Galeries d'Anjou hours from Dec. 24 to Jan. 3
 
-The mall's regular hours are Monday to Friday 10 a.m. to 9 p.m., Saturday 9 a.m. to 6 p.m. and Sunday 10 a.m. to 6 p.m. Its holiday list adds five days, and a separate holiday page adds Jan. 2. Weekdays are computed. The last column is what the Government of Quebec's page, last updated Nov. 23, 2026, says about general stores.
+From the week of Jan. 4, 2027, the mall's regular hours are Monday to Wednesday 10 a.m. to 7 p.m., Thursday and Friday 10 a.m. to 9 p.m., Saturday 9 a.m. to 6 p.m. and Sunday 10 a.m. to 6 p.m. Its holiday page posts the weeks before that one by one, with a 9 p.m. close on Monday to Wednesday, Dec. 28 to 30. Weekdays are computed. The last column is what the Government of Quebec's page, last updated Dec. 15, 2026, says about general stores.
 
 | Date | Mall hours | Regular hours that day | Quebec rule for general stores |
 |---|---|---|---|
 | Thu., Dec. 24, Christmas Eve | 10 a.m. to 5 p.m. | 10 a.m. to 9 p.m. | Pilot project: open 6 a.m. to 9 p.m. allowed |
 | Fri., Dec. 25, Christmas Day | Closed | 10 a.m. to 9 p.m. | Closed |
 | Sat., Dec. 26 | 10 a.m. to 6 p.m. | 9 a.m. to 6 p.m. | Pilot project: open 6 a.m. to 9 p.m. allowed |
+| Sun., Dec. 27 | 10 a.m. to 6 p.m. | 10 a.m. to 6 p.m. | Not listed |
+| Mon., Dec. 28 | 10 a.m. to 9 p.m. | 10 a.m. to 7 p.m. | Not listed |
+| Tue., Dec. 29 | 10 a.m. to 9 p.m. | 10 a.m. to 7 p.m. | Not listed |
+| Wed., Dec. 30 | 10 a.m. to 9 p.m. | 10 a.m. to 7 p.m. | Not listed |
 | Thu., Dec. 31, New Year's Eve | 10 a.m. to 5 p.m. | 10 a.m. to 9 p.m. | Pilot project: open 6 a.m. to 9 p.m. allowed |
 | Fri., Jan. 1, 2027, New Year's Day | Closed | 10 a.m. to 9 p.m. | Closed |
-| Sat., Jan. 2, 2027 | 9 a.m. to 6 p.m. | 9 a.m. to 6 p.m. | Not listed |
+| Sat., Jan. 2, 2027 | 9 a.m. to 6 p.m. | 9 a.m. to 6 p.m. | Normal opening hours |
+| Sun., Jan. 3, 2027 | 10 a.m. to 6 p.m. | 10 a.m. to 6 p.m. | Not listed |
 
 ## Is Galeries d'Anjou open on Christmas Day?
 
@@ -135,7 +158,7 @@ For Dec. 24, Dec. 26 and Dec. 31, the Government of Quebec describes a "projet p
 
 ## Galeries d'Anjou on New Year's Eve, New Year's Day and Jan. 2
 
-Thursday, Dec. 31, runs 10 a.m. to 5 p.m., against 9 p.m. on a regular Thursday. The mall lists Friday, Jan. 1, 2027, as closed. The holiday page lists Saturday, Jan. 2, as 9 a.m. to 6 p.m. For the week of Jan. 4 to 10, 2027, the mall posts Monday to Wednesday as 10 a.m. to 7 p.m. Print the [January 2027 calendar](/january-calendars.html) to mark the closure.
+Thursday, Dec. 31, runs 10 a.m. to 5 p.m., against 9 p.m. on a regular Thursday. The mall lists Friday, Jan. 1, 2027, as closed. The holiday page lists Saturday, Jan. 2, as 9 a.m. to 6 p.m. and Sunday, Jan. 3, as 10 a.m. to 6 p.m. From the week of Jan. 4, Monday to Wednesday hours are 10 a.m. to 7 p.m. Print the [January 2027 calendar](/january-calendars.html) to mark the closure.
 
 ## Santa photos and the mall's address
 
@@ -147,4 +170,4 @@ The mall's pages list its own hours, and individual store hours may vary. Check 
 
 ## Print the Galeries d'Anjou holiday hours card
 
-The printable lists Dec. 24, 25, 26 and 31 and Jan. 1 with the mall's posted hours, the regular hours for each day and a line to write your store's hours.
+The printable lists each day from Dec. 24 to Jan. 3 with the mall's posted hours, the regular hours for each day and a line to write your store's hours.
