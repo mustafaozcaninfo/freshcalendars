@@ -3,7 +3,7 @@ title: "Scarborough Town Centre Holiday Hours 2026: Boxing Day 8am-9pm"
 description: "Scarborough Town Centre opens 8 a.m. to 9 p.m. on Boxing Day, Dec. 26, 2026, and closes Dec. 25 and Jan. 1. Each day against regular hours and a printable."
 type: news
 publishedAt: "2026-12-08T06:10:00-05:00"
-updatedAt: "2026-12-08T06:10:00-05:00"
+updatedAt: "2026-12-27T15:27:11-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["scarborough town centre holiday hours 2026", "scarborough town centre boxing day hours", "scarborough town centre christmas eve hours", "is scarborough town centre open on new years day"]
@@ -61,7 +61,7 @@ summary:
   - "Boxing Day opens 90 minutes before a regular Saturday at 9:30 a.m.; Christmas Eve closes 4.5 hours before the regular 9:30 p.m."
 faq:
   - q: "Is Scarborough Town Centre open on Sunday, Dec. 27, 2026?"
-    a: "The centre lists only Dec. 24, 25, 26 and 31 and Jan. 1 as special days. Its posted regular Sunday hours are 10 a.m. to 7 p.m., so confirm before you go."
+    a: "Yes. It is open 11 a.m. to 7 p.m., the regular Sunday hours the centre's site shows for that day. The centre lists no holiday row for Dec. 27."
   - q: "Can Toronto stores open on Christmas Day?"
     a: "The City of Toronto says retail businesses must close on Christmas Day and New Year's Day. Boxing Day is not a closing day in its rules."
   - q: "Are store and cinema hours the same as the centre's?"
@@ -70,6 +70,7 @@ sources:
   - title: "Holiday Operating Hours 2026 | Scarborough Town Centre"
     url: "https://www.scarboroughtowncentre.com/tourism/"
     publisher: "Scarborough Town Centre"
+    date: "2026-12-27"
   - title: "Holidays at Scarborough Town Centre"
     url: "https://www.scarboroughtowncentre.com/holidays-at-stc"
     publisher: "Scarborough Town Centre"
@@ -109,17 +110,21 @@ draft: false
 
 ## Scarborough Town Centre hours from Christmas Eve to New Year's Day
 
-The centre's page lists three open days and two closures for the holidays. Its regular hours are Monday to Saturday 9:30 a.m. to 9:30 p.m. and Sunday 10 a.m. to 7 p.m. The last column compares each day with the regular hours for that weekday; weekdays and differences are computed.
+The centre's page lists three open days and two closures for the holidays. Its regular hours are Monday to Saturday 9:30 a.m. to 9:30 p.m. and Sunday 11 a.m. to 7 p.m. The last column compares each day with the regular hours for that weekday; weekdays and differences are computed.
 
 | Date | Centre hours | Against regular hours |
 |---|---|---|
 | Thu., Dec. 24, Christmas Eve | 9:30 a.m. to 5 p.m. | Same opening, closes 4.5 hours early |
 | Fri., Dec. 25, Christmas Day | Closed | Closed |
 | Sat., Dec. 26, Boxing Day | 8 a.m. to 9 p.m. | Opens 90 minutes early, closes 30 minutes early |
+| Sun., Dec. 27 | 11 a.m. to 7 p.m. | Regular Sunday hours; no holiday row |
+| Mon., Dec. 28 to Wed., Dec. 30 | 9:30 a.m. to 9:30 p.m. | Regular hours; no holiday row |
 | Thu., Dec. 31, New Year's Eve | 10 a.m. to 6 p.m. | Opens 30 minutes late, closes 3.5 hours early |
 | Fri., Jan. 1, 2027, New Year's Day | Closed | Closed |
+| Sat., Jan. 2 | 9:30 a.m. to 9:30 p.m. | Regular Saturday hours; no holiday row |
+| Sun., Jan. 3 | 11 a.m. to 7 p.m. | Regular Sunday hours; no holiday row |
 
-The centre lists only those days as special. For Sunday, Dec. 27 to Wednesday, Dec. 30, and Saturday, Jan. 2, the page gives no separate hours, so the posted regular hours are the ones to check against. Its holidays page says the extended holiday hours from Nov. 28 to Dec. 23 match the standard hours.
+The centre lists only five special days: Dec. 24, 25, 26 and 31 and Jan. 1. Hours for Dec. 27 to 30 and Jan. 2 and 3 are its posted regular hours. Its holidays page says the extended holiday hours from Nov. 28 to Dec. 23 match the standard hours.
 
 ## Scarborough Town Centre Boxing Day hours
 
