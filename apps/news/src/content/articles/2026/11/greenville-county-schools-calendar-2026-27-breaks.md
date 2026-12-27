@@ -53,7 +53,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [thanksgiving-break-2026-school-districts-dates, winter-break-2026-school-districts-dates, charlotte-mecklenburg-schools-calendar-2026-27-breaks]
+related: [thanksgiving-break-2026-school-districts-dates, winter-break-2026-school-districts-dates, greenville-county-schools-calendar-2027-28-first-day-august-11]
 draft: false
 downloads:
   - group: "Greenville County Schools Calendar 2026-27 printables"
