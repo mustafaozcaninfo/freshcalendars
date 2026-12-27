@@ -1,8 +1,9 @@
 ---
 title: "Metrocentre Christmas Opening Hours 2026: Boxing Day 9am to 8pm"
-description: "Metrocentre in Gateshead opens 9am to 8pm on Boxing Day, Dec. 26, 2026, and shuts Dec. 25. Day-by-day table with bank holidays, Jan. 1 closure, printable."
+description: "Metrocentre in Gateshead: 10 restaurants and 5 leisure venues list Jan. 1 hours while retail is closed. Boxing Day hours were 9am to 8pm."
 type: news
 publishedAt: "2026-12-07T13:42:00-05:00"
+updatedAt: "2026-12-27T11:20:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["metrocentre christmas opening hours 2026", "metrocentre boxing day opening times", "metrocentre new year's day opening", "metrocentre gateshead opening times"]
@@ -70,23 +71,23 @@ hero:
     author: "Eirian Evans"
     authorUrl: "https://www.geograph.org.uk/profile/4582"
 summary:
-  - "Metrocentre in Gateshead is open 9am to 8pm on Boxing Day, Saturday, Dec. 26, 2026, and closed on Christmas Day, Friday, Dec. 25, the centre says."
-  - "Christmas Eve is 9am to 5pm, New Year's Eve 9am to 5pm and Monday, Dec. 28, the bank holiday, 9am to 8pm."
-  - "On New Year's Day, Friday, Jan. 1, 2027, retail is closed, but some restaurants and leisure venues open."
+  - "Metrocentre in Gateshead listed 9am to 8pm for Boxing Day, Saturday, Dec. 26, 2026, and closed for Christmas Day, Friday, Dec. 25."
+  - "Monday, Dec. 28, the bank holiday, is 9am to 8pm, and New Year's Eve, Thursday, Dec. 31, is 9am to 5pm."
+  - "On New Year's Day, Friday, Jan. 1, 2027, retail is closed; 10 restaurants and 5 leisure venues list hours, including McDonald's and Namco Funscape, both 11am to 7pm."
 faq:
   - q: "Is Metrocentre open on Boxing Day 2026?"
-    a: "Yes. The centre lists Saturday, Dec. 26 as 9am to 8pm. Restaurants and leisure venues are open even later, so check them before you set off."
+    a: "Yes. The centre listed Saturday, Dec. 26 as 9am to 8pm, and said restaurants and leisure venues were open even later."
   - q: "Is Metrocentre open on Christmas Day 2026?"
-    a: "No. The centre lists Friday, Dec. 25 as closed."
+    a: "No. The centre listed Friday, Dec. 25 as closed."
   - q: "Is Metrocentre open on New Year's Day 2027?"
-    a: "Retail is closed on Friday, Jan. 1. Some restaurants and leisure venues are open, according to the centre."
+    a: "Retail is closed on Friday, Jan. 1, but the centre lists hours for 10 restaurants and 5 leisure venues. Greggs is 10am to 4:30pm and Clip n Climb 10am to 8pm."
   - q: "What time does Metrocentre close on Christmas Eve?"
-    a: "5pm on Thursday, Dec. 24, 2026. It opens at 9am."
+    a: "The listed closing time for Thursday, Dec. 24, 2026, was 5pm, with opening at 9am."
 sources:
   - title: "Opening Times | Metrocentre"
     url: "https://themetrocentre.co.uk/centre-information/metrocentre-opening-times"
     publisher: "Metrocentre"
-    date: "2026-12-07"
+    date: "2026-12-27"
   - title: "The Metrocentre Guide to Christmas Shopping | Metrocentre"
     url: "https://themetrocentre.co.uk/news/the-metrocentre-guide-to-christmas-shopping"
     publisher: "Metrocentre"
@@ -126,11 +127,11 @@ downloads:
 draft: false
 ---
 
-**Metrocentre in Gateshead opens 9am to 8pm on Boxing Day, Saturday, Dec. 26, 2026, and is closed on Christmas Day, according to the centre's own opening times page.** The page lists Christmas Eve as 9am to 5pm and says retail is closed on New Year's Day while some restaurants and leisure venues open.
+**Metrocentre in Gateshead opens 9am to 8pm on Monday, Dec. 28, 2026, and 9am to 5pm on New Year's Eve, according to the centre's own opening times page.** On Jan. 1, 2027, retail is closed, while 10 restaurants and 5 leisure venues list opening hours. Boxing Day, Dec. 26, was listed as 9am to 8pm, and Christmas Day as closed.
 
 ## Metrocentre hours from Christmas Eve to Jan. 2
 
-The centre's opening times page lists Dec. 24, 25, 26, 28 and 31 and Jan. 1. The other days follow the weekly hours Metrocentre gives for the festive season, so they are its regular festive hours, not a special listing. The bank holiday column comes from the [GOV.UK bank holiday list](https://www.gov.uk/bank-holidays); weekdays are computed.
+The centre's opening times page gives its own entries for Dec. 24, 25, 26, 28 and 31 and Jan. 1. The other days follow the weekly hours Metrocentre gives for the festive season, so they are its regular festive hours, not a special listing. The bank holiday column comes from the [GOV.UK bank holiday list](https://www.gov.uk/bank-holidays); weekdays are computed.
 
 | Date | Metrocentre hours | UK bank holiday |
 |---|---|---|
@@ -147,13 +148,33 @@ The centre's opening times page lists Dec. 24, 25, 26, 28 and 31 and Jan. 1. The
 
 ## Metrocentre Boxing Day opening times
 
-Boxing Day 2026 is a Saturday, and the centre lists it as 9am to 8pm. Metrocentre's general hours give the same 9am to 8pm for Saturdays. See the [UK Boxing Day page](/when-is/uk-boxing-day/) for the date.
+Boxing Day 2026 was a Saturday, and the centre listed it as 9am to 8pm. Metrocentre's general hours give the same 9am to 8pm for Saturdays. See the [UK Boxing Day page](/when-is/uk-boxing-day/) for the date.
 
 GOV.UK puts the Boxing Day substitute bank holiday on Monday, Dec. 28, and Metrocentre lists that day as "Bank Holiday", 9am to 8pm. Our [bank holiday story](/news/uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28/) explains who gets the day off.
 
 ## Is Metrocentre open on New Year's Day?
 
-Not for shopping. For Friday, Jan. 1, 2027, the centre says "Retail closed but some restaurants and leisure open." It does not say which restaurants or leisure venues open, so check with the one you plan to visit. New Year's Eve, Thursday, Dec. 31, is 9am to 5pm. For the date itself, see [When is New Year's Day?](/when-is/new-years-day/).
+Not for shopping. For Friday, Jan. 1, 2027, the centre says "Retail closed but some restaurants and leisure open." Its page lists hours for 10 restaurants and 5 leisure venues:
+
+| Venue | Type | Jan. 1, 2027 hours |
+|---|---|---|
+| Greggs | Restaurant | 10am to 4:30pm |
+| Street Taste | Restaurant | 12pm to 5pm |
+| Pizza Express | Restaurant | 11:30am to 6pm |
+| Wagamama | Restaurant | 11am to 6pm |
+| Chopstix | Restaurant | 11am to 6pm |
+| Maki & Ramen | Restaurant | 11:30am to 10pm |
+| Zizzi | Restaurant | 12pm to 8pm |
+| Dave's Hot Chicken | Restaurant | 10am to 10pm |
+| TGI Friday's | Restaurant | 11am to 9pm |
+| McDonald's | Restaurant | 11am to 7pm |
+| Namco Funscape | Leisure | 11am to 7pm |
+| Clip n Climb | Leisure | 10am to 8pm |
+| The Escapologist | Leisure | 10am to 6pm |
+| Upside Down House | Leisure | 11am to 5pm |
+| Everlast Gyms | Leisure | 8am to 4pm |
+
+New Year's Eve, Thursday, Dec. 31, is 9am to 5pm. For the date itself, see [When is New Year's Day?](/when-is/new-years-day/).
 
 ## Metrocentre regular and festive hours
 
@@ -171,7 +192,7 @@ The guide says: "This festive season we are open from 9am - 9pm Monday - Friday,
 
 The centre's page says: "Our restaurants and leisure venues are open even later, so please check with individual retailers before you set off." The hours above are the centre's own, so a shop, restaurant or leisure venue may differ. Write your store's hours on the free printable card and print the [December 2026 calendar](/december-calendars.html).
 
-Metrocentre does not list its Santa grotto dates for 2026 on the pages checked, nor hours for its cinema, retail park or bus station, so none are given here. For another centre on the same days, see [Meadowhall's Christmas hours](/news/meadowhall-christmas-opening-hours-2026-boxing-day/).
+The opening times page also lists Oak Furnitureland 9am to 8pm, Dreams 10am to 6pm and Sofa Club 10am to 4pm under a Metro Retail Park heading without repeating a date, so check with the store. It gives no cinema or bus station hours and no Santa grotto dates. For another centre on the same days, see [Meadowhall's Christmas hours](/news/meadowhall-christmas-opening-hours-2026-boxing-day/).
 
 ## Print the Metrocentre Christmas hours card
 
