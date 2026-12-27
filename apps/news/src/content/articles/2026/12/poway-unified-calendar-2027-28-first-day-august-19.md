@@ -53,7 +53,7 @@ internalLinks:
     label: "August printable calendar"
   - href: "/april-calendars.html"
     label: "April printable calendar"
-related: [poway-unified-calendar-2026-27, school-calendar-2027-28-approval-tracker, san-francisco-unified-calendar-2027-28-first-day-august-16]
+related: [poway-unified-calendar-2026-27, school-calendar-2027-28-approval-tracker, san-diego-unified-calendar-2027-28-first-day-august-9]
 assets:
   overlay: true
   kicker: "Poway Unified 2027-28"
