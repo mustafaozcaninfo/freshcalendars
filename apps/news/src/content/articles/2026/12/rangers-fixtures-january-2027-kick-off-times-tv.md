@@ -19,7 +19,7 @@ assets:
     group: scottish-football-2026-27
     title: "Rangers Fixtures, January 2027"
     subtitle: "Six timed games in UK (GMT) and U.S. time zones, with a score box"
-    note: "Source: Scottish Professional Football League (SPFL), St Johnstone, Scottish Football Association (Scottish FA) and Rangers FC, read Dec. 27, 2026. U.S. zones are computed from UK times. Games can move for TV."
+    note: "Source: Scottish Professional Football League (SPFL), St Johnstone, Scottish Football Association (Scottish FA) and Rangers FC. U.S. zones are computed from UK times. Games can move for TV."
     description: "Printable Rangers fixtures for January 2027: kick-off times in the UK and four U.S. time zones, UK TV where announced and a score box."
     alt: "Printable Rangers fixtures sheet for January 2027 with UK and U.S. kick-off times, UK TV channels and a score box"
     data:
