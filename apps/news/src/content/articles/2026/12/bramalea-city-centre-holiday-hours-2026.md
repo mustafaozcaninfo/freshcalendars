@@ -3,7 +3,7 @@ title: "Bramalea City Centre Holiday Hours 2026: Boxing Day 8 a.m. to 9 p.m."
 description: "Bramalea City Centre is open Boxing Day 8 a.m. to 9 p.m. and New Year's Day 11 a.m. to 6 p.m.; closed Dec. 25. Day-by-day table and a free printable."
 type: news
 publishedAt: "2026-12-12T12:35:00-05:00"
-updatedAt: "2026-12-12T12:35:00-05:00"
+updatedAt: "2026-12-27T15:27:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["bramalea city centre holiday hours 2026", "bramalea city centre boxing day hours", "bramalea city centre christmas eve hours", "is bramalea city centre open new year's day"]
@@ -19,7 +19,7 @@ assets:
     group: bramalea-city-centre-holiday-hours-2026
     title: "Bramalea City Centre Holiday Hours 2026: Dec. 20 to Jan. 3"
     subtitle: "Posted holiday hours plus the regular hours that apply on the other days"
-    note: "Source: Bramalea City Centre, Shopping Hours page (read Dec. 12, 2026). Individual stores may vary. Weekdays are computed."
+    note: "Source: Bramalea City Centre, Shopping Hours page (read Dec. 12 and 27, 2026). Individual stores may vary. Weekdays are computed."
     description: "One-page Bramalea City Centre holiday hours card for 2026: Dec. 20 to Jan. 3 with Christmas Eve, Boxing Day and New Year's times and space for your store."
     alt: "Printable Bramalea City Centre holiday hours 2026 table: Christmas Eve, closed Dec. 25, Boxing Day Dec. 26, New Year's Eve, New Year's Day Jan. 1"
     data:
@@ -28,16 +28,16 @@ assets:
         - { key: hours, label: "Mall hours" }
         - { key: tag, label: "Posted label" }
       rows:
-        - cells: { date: "Sun., Dec. 20", hours: "10 a.m. to 8 p.m.", tag: "Regular hours" }
+        - cells: { date: "Sun., Dec. 20", hours: "10 a.m. to 8 p.m.", tag: "Weekly hours read Dec. 12" }
           src: 1
           quote: "Sunday: 10:00AM - 8:00PM"
-        - cells: { date: "Mon., Dec. 21", hours: "9:30 a.m. to 9:30 p.m.", tag: "Regular hours" }
+        - cells: { date: "Mon., Dec. 21", hours: "9:30 a.m. to 9:30 p.m.", tag: "Weekly hours read Dec. 12" }
           src: 1
           quote: "Monday to Friday: 9:30AM - 9:30PM"
-        - cells: { date: "Tue., Dec. 22", hours: "9:30 a.m. to 9:30 p.m.", tag: "Regular hours" }
+        - cells: { date: "Tue., Dec. 22", hours: "9:30 a.m. to 9:30 p.m.", tag: "Weekly hours read Dec. 12" }
           src: 1
           quote: "Monday to Friday: 9:30AM - 9:30PM"
-        - cells: { date: "Wed., Dec. 23", hours: "9:30 a.m. to 9:30 p.m.", tag: "Regular hours" }
+        - cells: { date: "Wed., Dec. 23", hours: "9:30 a.m. to 9:30 p.m.", tag: "Weekly hours read Dec. 12" }
           src: 1
           quote: "Monday to Friday: 9:30AM - 9:30PM"
         - cells: { date: "Thu., Dec. 24", hours: "9 a.m. to 5 p.m.", tag: "Christmas Eve" }
@@ -49,30 +49,30 @@ assets:
         - cells: { date: "Sat., Dec. 26", hours: "8 a.m. to 9 p.m.", tag: "Boxing Day" }
           src: 1
           quote: "BOXING DAY | DECEMBER 26 2026 8AM - 9PM"
-        - cells: { date: "Sun., Dec. 27", hours: "10 a.m. to 8 p.m.", tag: "Regular hours" }
+        - cells: { date: "Sun., Dec. 27", hours: "11 a.m. to 8 p.m.", tag: "Regular hours" }
           src: 1
-          quote: "Sunday: 10:00AM - 8:00PM"
-        - cells: { date: "Mon., Dec. 28", hours: "9:30 a.m. to 9:30 p.m.", tag: "Regular hours" }
+          quote: "Sunday: 11:00AM - 8:00PM"
+        - cells: { date: "Mon., Dec. 28", hours: "10 a.m. to 9 p.m.", tag: "Regular hours" }
           src: 1
-          quote: "Monday to Friday: 9:30AM - 9:30PM"
-        - cells: { date: "Tue., Dec. 29", hours: "9:30 a.m. to 9:30 p.m.", tag: "Regular hours" }
+          quote: "Monday to Friday: 10:00AM - 9:00PM"
+        - cells: { date: "Tue., Dec. 29", hours: "10 a.m. to 9 p.m.", tag: "Regular hours" }
           src: 1
-          quote: "Monday to Friday: 9:30AM - 9:30PM"
-        - cells: { date: "Wed., Dec. 30", hours: "9:30 a.m. to 9:30 p.m.", tag: "Regular hours" }
+          quote: "Monday to Friday: 10:00AM - 9:00PM"
+        - cells: { date: "Wed., Dec. 30", hours: "10 a.m. to 9 p.m.", tag: "Regular hours" }
           src: 1
-          quote: "Monday to Friday: 9:30AM - 9:30PM"
+          quote: "Monday to Friday: 10:00AM - 9:00PM"
         - cells: { date: "Thu., Dec. 31", hours: "10 a.m. to 5 p.m.", tag: "New Year's Eve" }
           src: 1
           quote: "NEW YEARS EVE | DECEMBER 31 2026 10AM - 5PM"
         - cells: { date: "Fri., Jan. 1, 2027", hours: "11 a.m. to 6 p.m.", tag: "New Year's Day" }
           src: 1
           quote: "NEW YEARS DAY | JANUARY 1 2027 11AM - 6PM"
-        - cells: { date: "Sat., Jan. 2", hours: "9:30 a.m. to 9:30 p.m.", tag: "Regular hours" }
+        - cells: { date: "Sat., Jan. 2", hours: "10 a.m. to 9 p.m.", tag: "Regular hours" }
           src: 1
-          quote: "Saturday: 9:30AM - 9:30PM"
-        - cells: { date: "Sun., Jan. 3", hours: "10 a.m. to 8 p.m.", tag: "Regular hours" }
+          quote: "Saturday: 10:00AM - 9:00PM"
+        - cells: { date: "Sun., Jan. 3", hours: "11 a.m. to 8 p.m.", tag: "Regular hours" }
           src: 1
-          quote: "Sunday: 10:00AM - 8:00PM"
+          quote: "Sunday: 11:00AM - 8:00PM"
       note: "Regular-hours rows are the mall's weekly schedule; the mall posts no special hours for them. Write your store's hours here."
 hero:
   src: ../../../../assets/news/bramalea-city-centre-holiday-hours-2026/bramalea-city-centre-holiday-hours-2026.webp
@@ -87,7 +87,7 @@ hero:
     authorUrl: "https://commons.wikimedia.org/w/index.php?title=User:Canmenwalker&amp;action=edit&amp;redlink=1"
 summary:
   - "Bramalea City Centre in Brampton, Ont., is closed Friday, Dec. 25, 2026, the mall says."
-  - "Boxing Day, Saturday, Dec. 26, runs 8 a.m. to 9 p.m., 90 minutes earlier than the 9:30 a.m. regular Saturday opening."
+  - "Boxing Day, Saturday, Dec. 26, runs 8 a.m. to 9 p.m., two hours before the regular 10 a.m. Saturday opening, and closes at the regular time."
   - "New Year's Day, Friday, Jan. 1, 2027, is listed as open from 11 a.m. to 6 p.m."
   - "Christmas Eve runs 9 a.m. to 5 p.m. and New Year's Eve 10 a.m. to 5 p.m."
 faq:
@@ -98,12 +98,12 @@ faq:
   - q: "Is Bramalea City Centre open on New Year's Day 2027?"
     a: "Yes. The mall lists Friday, Jan. 1, 2027, from 11 a.m. to 6 p.m. It adds that store openings on statutory holidays are voluntary."
   - q: "What are Bramalea City Centre's regular hours?"
-    a: "Monday to Saturday 9:30 a.m. to 9:30 p.m. and Sunday 10 a.m. to 8 p.m., according to the mall's Shopping Hours page."
+    a: "Monday to Saturday 10 a.m. to 9 p.m. and Sunday 11 a.m. to 8 p.m., according to the mall's Shopping Hours page."
 sources:
   - title: "Shopping Hours - Bramalea City Centre"
     url: "https://www.bramaleacitycentre.ca/hours"
     publisher: "Bramalea City Centre"
-    date: "2026-12-12"
+    date: "2026-12-27"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -130,41 +130,41 @@ downloads:
 draft: false
 ---
 
-**Bramalea City Centre in Brampton, Ont., is open on Boxing Day, Saturday, Dec. 26, 2026, from 8 a.m. to 9 p.m., and closed on Friday, Dec. 25, according to the mall's Shopping Hours page.** It is also open on New Year's Day, Friday, Jan. 1, 2027, from 11 a.m. to 6 p.m. Christmas Eve runs 9 a.m. to 5 p.m. and New Year's Eve 10 a.m. to 5 p.m. The page was read on Dec. 12, 2026.
+**Bramalea City Centre in Brampton, Ont., is open on Boxing Day, Saturday, Dec. 26, 2026, from 8 a.m. to 9 p.m., and closed on Friday, Dec. 25, according to the mall's Shopping Hours page.** It is also open on New Year's Day, Friday, Jan. 1, 2027, from 11 a.m. to 6 p.m. Christmas Eve runs 9 a.m. to 5 p.m. and New Year's Eve 10 a.m. to 5 p.m. The page was read on Dec. 27, 2026; the Christmas Eve to Boxing Day hours were read on Dec. 12.
 
 ## Bramalea City Centre hours from Dec. 20 to Jan. 3
 
-The mall lists five holiday days. The other rows use its regular weekly hours: Monday to Saturday 9:30 a.m. to 9:30 p.m. and Sunday 10 a.m. to 8 p.m. The mall posts no special hours for those days. Weekdays are computed.
+Five days have holiday hours. The rows for Dec. 27 to 30, Jan. 2 and Jan. 3 use the regular weekly hours: Monday to Saturday 10 a.m. to 9 p.m. and Sunday 11 a.m. to 8 p.m. The Dec. 20 to 23 rows are the weekly hours the page showed on Dec. 12. The mall posts no special hours for those days. Weekdays are computed.
 
 | Date | Mall hours | Label |
 |---|---|---|
-| Sun., Dec. 20 | 10 a.m. to 8 p.m. | Regular hours |
-| Mon., Dec. 21 | 9:30 a.m. to 9:30 p.m. | Regular hours |
-| Tue., Dec. 22 | 9:30 a.m. to 9:30 p.m. | Regular hours |
-| Wed., Dec. 23 | 9:30 a.m. to 9:30 p.m. | Regular hours |
+| Sun., Dec. 20 | 10 a.m. to 8 p.m. | Weekly hours read Dec. 12 |
+| Mon., Dec. 21 | 9:30 a.m. to 9:30 p.m. | Weekly hours read Dec. 12 |
+| Tue., Dec. 22 | 9:30 a.m. to 9:30 p.m. | Weekly hours read Dec. 12 |
+| Wed., Dec. 23 | 9:30 a.m. to 9:30 p.m. | Weekly hours read Dec. 12 |
 | Thu., Dec. 24 | 9 a.m. to 5 p.m. | Christmas Eve |
 | Fri., Dec. 25 | Closed | Christmas Day |
 | Sat., Dec. 26 | 8 a.m. to 9 p.m. | Boxing Day |
-| Sun., Dec. 27 | 10 a.m. to 8 p.m. | Regular hours |
-| Mon., Dec. 28 | 9:30 a.m. to 9:30 p.m. | Regular hours |
-| Tue., Dec. 29 | 9:30 a.m. to 9:30 p.m. | Regular hours |
-| Wed., Dec. 30 | 9:30 a.m. to 9:30 p.m. | Regular hours |
+| Sun., Dec. 27 | 11 a.m. to 8 p.m. | Regular hours |
+| Mon., Dec. 28 | 10 a.m. to 9 p.m. | Regular hours |
+| Tue., Dec. 29 | 10 a.m. to 9 p.m. | Regular hours |
+| Wed., Dec. 30 | 10 a.m. to 9 p.m. | Regular hours |
 | Thu., Dec. 31 | 10 a.m. to 5 p.m. | New Year's Eve |
 | Fri., Jan. 1, 2027 | 11 a.m. to 6 p.m. | New Year's Day |
-| Sat., Jan. 2 | 9:30 a.m. to 9:30 p.m. | Regular hours |
-| Sun., Jan. 3 | 10 a.m. to 8 p.m. | Regular hours |
+| Sat., Jan. 2 | 10 a.m. to 9 p.m. | Regular hours |
+| Sun., Jan. 3 | 11 a.m. to 8 p.m. | Regular hours |
 
 ## Is Bramalea City Centre open on Boxing Day 2026?
 
-Yes. The mall lists Boxing Day, Saturday, Dec. 26, as open from 8 a.m. to 9 p.m. A regular Saturday is 9:30 a.m. to 9:30 p.m., so the mall opens 90 minutes earlier and closes 30 minutes earlier. Mark the day on the [December 2026 calendar](/december-calendars.html).
+Yes. The mall lists Boxing Day, Saturday, Dec. 26, as open from 8 a.m. to 9 p.m. A regular Saturday is 10 a.m. to 9 p.m., so the mall opens two hours earlier and closes at the regular time. Mark the day on the [December 2026 calendar](/december-calendars.html).
 
 ## Bramalea City Centre Christmas Eve and New Year's Eve hours
 
-Thursday, Dec. 24, runs 9 a.m. to 5 p.m. Thursday, Dec. 31, runs 10 a.m. to 5 p.m. A regular Thursday runs 9:30 a.m. to 9:30 p.m., so Christmas Eve opens 30 minutes earlier than usual and both days close four and a half hours early.
+Thursday, Dec. 24, runs 9 a.m. to 5 p.m. Thursday, Dec. 31, runs 10 a.m. to 5 p.m. A regular Thursday runs 10 a.m. to 9 p.m., so Christmas Eve opens one hour earlier, New Year's Eve opens at the usual time and both days close four hours early.
 
 ## Is Bramalea City Centre open on New Year's Day 2027?
 
-Yes. The mall lists Friday, Jan. 1, 2027, from 11 a.m. to 6 p.m., while Christmas Day is closed. The mall's page also says store openings on statutory holidays and Sundays are voluntary and asks shoppers to check with individual retailers, so some stores may stay closed. Saturday, Jan. 2, and Sunday, Jan. 3, carry no holiday row, so the regular hours apply: 9:30 a.m. to 9:30 p.m. and 10 a.m. to 8 p.m. Mark the dates on the [January 2027 calendar](/january-calendars.html).
+Yes. The mall lists Friday, Jan. 1, 2027, from 11 a.m. to 6 p.m., while Christmas Day is closed. The mall's page also says store openings on statutory holidays and Sundays are voluntary and asks shoppers to check with individual retailers, so some stores may stay closed. Saturday, Jan. 2, and Sunday, Jan. 3, carry no holiday row, so the regular hours apply: 10 a.m. to 9 p.m. and 11 a.m. to 8 p.m. Mark the dates on the [January 2027 calendar](/january-calendars.html).
 
 ## Before you go to Bramalea City Centre
 

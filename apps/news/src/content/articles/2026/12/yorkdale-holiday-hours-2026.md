@@ -3,6 +3,7 @@ title: "Yorkdale Holiday Hours 2026: Boxing Day 8 a.m. to 9 p.m."
 description: "Yorkdale opens 8 a.m. to 9 p.m. on Boxing Day, Dec. 26, 2026, and closes Dec. 25 and Jan. 1. Hours against a regular day, Santa times and a free printable."
 type: news
 publishedAt: "2026-12-06T19:25:00-05:00"
+updatedAt: "2026-12-27T15:27:02-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["yorkdale holiday hours 2026", "yorkdale boxing day hours", "is yorkdale open on new year's day", "yorkdale christmas eve hours"]
@@ -60,7 +61,7 @@ summary:
   - "Journey to the North Pole, the Santa visit, runs to 3 p.m. on Dec. 24."
 faq:
   - q: "Is Yorkdale open on Sunday, Dec. 27, 2026?"
-    a: "Yorkdale does not list Dec. 27 among its holiday hours. Its regular Sunday hours are 10 a.m. to 7 p.m., so check before going."
+    a: "Yes. It is open 11 a.m. to 7 p.m., the regular Sunday hours the mall's site shows for that day. No holiday row is listed for Dec. 27."
   - q: "Can Toronto stores open on Christmas Day?"
     a: "The City of Toronto says retail businesses must close on Christmas Day and New Year's Day unless exempt. Boxing Day is not on its list. Yorkdale is not among the named tourist areas."
   - q: "What does parking cost for the Santa visit?"
@@ -71,6 +72,7 @@ sources:
   - title: "Plan Your Visit | Yorkdale Shopping Centre"
     url: "https://yorkdale.com/plan-your-visit/"
     publisher: "Yorkdale Shopping Centre"
+    date: "2026-12-27"
   - title: "Journey to the North Pole | Visit Santa at Yorkdale"
     url: "https://yorkdale.com/store/journey-to-the-north-pole"
     publisher: "Yorkdale Shopping Centre"
@@ -114,18 +116,20 @@ draft: false
 
 ## Yorkdale hours from Christmas Eve to New Year's Day
 
-Yorkdale's page says it is open on three 2026 holidays and closed on two. Regular hours on the same page are Monday to Saturday 9:30 a.m. to 9:30 p.m. and Sunday 10 a.m. to 7 p.m. The last column compares each day with the regular hours for that weekday; weekdays and differences are computed.
+Yorkdale's page says it is open on three 2026 holidays and closed on two. Regular hours on the same page are Monday to Saturday 9:30 a.m. to 9:30 p.m. and Sunday 11 a.m. to 7 p.m. The last column compares each day with the regular hours for that weekday; weekdays and differences are computed.
 
 | Date | Yorkdale hours | Against regular hours |
 |---|---|---|
 | Thu., Dec. 24, Christmas Eve | 9:30 a.m. to 5 p.m. | Same opening, closes 4.5 hours early |
 | Fri., Dec. 25, Christmas Day | Closed | Closed |
 | Sat., Dec. 26, Boxing Day | 8 a.m. to 9 p.m. | Opens 90 minutes early, closes 30 minutes early |
-| Sun., Dec. 27 | Not listed | Regular Sunday hours are 10 a.m. to 7 p.m. |
+| Sun., Dec. 27 | 11 a.m. to 7 p.m. | Regular Sunday hours; no holiday row |
 | Thu., Dec. 31, New Year's Eve | 10 a.m. to 6 p.m. | Opens 30 minutes late, closes 3.5 hours early |
 | Fri., Jan. 1, 2027, New Year's Day | Closed | Closed |
+| Sat., Jan. 2, 2027 | 9:30 a.m. to 9:30 p.m. | Regular Saturday hours; no holiday row |
+| Sun., Jan. 3, 2027 | 11 a.m. to 7 p.m. | Regular Sunday hours; no holiday row |
 
-Yorkdale does not list Dec. 27 as a holiday date, so check the mall before going. Its holidays page mentions "extended holiday hours" without dates, and none are given here.
+Dec. 27, Jan. 2 and Jan. 3 have no holiday row, so the regular hours for Saturday or Sunday apply. Yorkdale's holidays page mentions "extended holiday hours" without dates, and none are given here.
 
 ## Yorkdale Boxing Day hours
 
