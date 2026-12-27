@@ -154,7 +154,7 @@ Hannaford's store pages say the company "operates 189 stores in the Northeast, m
 
 ## Is Hannaford open on Christmas Day 2026?
 
-No, at the nine stores checked. Each page showed "Dec 25, 2026 Closed" when read on Dec. 3. That includes stores in Maine, New Hampshire, New York, Vermont and Massachusetts. Christmas Day 2026 is a Friday.
+No, at the nine stores checked. Each page showed "Dec 25, 2026 Closed" when read on Dec. 3. That includes stores in Maine, New Hampshire, New York, Vermont and Massachusetts. Christmas Day 2026 was a Friday. The pages posted no special hours for Saturday, Dec. 26.
 
 Hannaford's store locator at stores.hannaford.com lists each store's holiday hours.
 
