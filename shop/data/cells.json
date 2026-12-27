@@ -1,6 +1,6 @@
 {
  "note": "The queue of attribute cells (shop/ROUTINES.md, routine 2). status: open, live (date), dropped (why). Add cells at the end; the routine takes open cells from the top.",
- "pace": "full",
+ "pace": "stopped",
  "cells": [
   {
    "cat": "15-inch-digital-calendars-no-subscription",
@@ -4732,7 +4732,7 @@
   },
   {
    "cat": "18-month-planners-2027-2028",
-   "status": "open",
+   "status": "held: the owner's yes of Dec. 27, 2026, no new products until the reading of Jan. 10, 2027 (ROUTINES.md, This week)",
    "want": 30,
    "from": "academic-planners",
    "move_max": 10,
@@ -4761,7 +4761,7 @@
   {
    "cat": "wildlife-calendars",
    "cid": 300,
-   "status": "open",
+   "status": "held: the owner's yes of Dec. 27, 2026, no new products until the reading of Jan. 10, 2027 (ROUTINES.md, This week)",
    "want": 20,
    "min_price": 10,
    "per_brand": 4,
@@ -4780,7 +4780,7 @@
   {
    "cat": "movie-and-tv-calendars",
    "cid": 312,
-   "status": "open",
+   "status": "held: the owner's yes of Dec. 27, 2026, no new products until the reading of Jan. 10, 2027 (ROUTINES.md, This week)",
    "want": 12,
    "min_price": 10,
    "per_brand": 4,
@@ -4799,7 +4799,7 @@
   {
    "cat": "flower-and-botanical-calendars",
    "cid": 329,
-   "status": "open",
+   "status": "held: the owner's yes of Dec. 27, 2026, no new products until the reading of Jan. 10, 2027 (ROUTINES.md, This week)",
    "want": 12,
    "min_price": 10,
    "per_brand": 4,
@@ -4818,7 +4818,7 @@
   {
    "cat": "quote-calendars",
    "cid": 314,
-   "status": "open",
+   "status": "held: the owner's yes of Dec. 27, 2026, no new products until the reading of Jan. 10, 2027 (ROUTINES.md, This week)",
    "want": 12,
    "min_price": 10,
    "per_brand": 4,
