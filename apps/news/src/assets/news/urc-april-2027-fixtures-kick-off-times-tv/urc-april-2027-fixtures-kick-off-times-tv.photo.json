@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:58b34b0f-1644-4fd4-a3a4-53e22c1989ce",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Rodney Parade Newport 2020",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=86414875",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Rodney_Parade_Newport_2020.jpg",
+  "width": 4032,
+  "height": 3024,
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "thumb": "https://api.openverse.org/v1/images/58b34b0f-1644-4fd4-a3a4-53e22c1989ce/thumb/",
+  "author": "COYB01",
+  "authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:COYB01&action=edit&redlink=1",
+  "ok": true,
+  "slug": "urc-april-2027-fixtures-kick-off-times-tv",
+  "fetchedAt": "2026-12-27T05:48:10.487Z",
+  "original": "4032×3024",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: COYB01 / wikimedia, cropped, edited",
+  "overlay": true
+}
