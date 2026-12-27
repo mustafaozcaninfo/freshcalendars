@@ -104,7 +104,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/may-calendars.html"
     label: "May 2027 printable calendar"
-related: [pdc-world-darts-championship-2026-27-schedule-dates-alexandra-palace, grand-slam-of-darts-2026-dates-november-14-22-format-prize-money-how-to-watch]
+related: [pdc-world-darts-championship-2026-27-schedule-dates-alexandra-palace, grand-slam-of-darts-2026-dates-november-14-22-format-prize-money-how-to-watch, england-cricket-fixtures-2027-ashes-dates]
 downloads:
   - group: "Premier League Darts 2027 Schedule printables"
     title: "Premier League Darts 2027 Schedule"

@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:6dd82874-5a9f-48ec-9ce1-819021d7d382",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Trent Bridge Cricket Ground, view from the old Parr Stand, 1998 - geograph.org.uk - 2273926",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=107205065",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Trent_Bridge_Cricket_Ground%2C_view_from_the_old_Parr_Stand%2C_1998_-_geograph.org.uk_-_2273926.jpg",
+  "width": 1600,
+  "height": 1089,
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "thumb": "https://api.openverse.org/v1/images/6dd82874-5a9f-48ec-9ce1-819021d7d382/thumb/",
+  "author": "John Sutton",
+  "authorUrl": "https://www.geograph.org.uk/profile/38492",
+  "ok": true,
+  "slug": "england-cricket-fixtures-2027-ashes-dates",
+  "fetchedAt": "2026-12-27T21:44:49.340Z",
+  "original": "1600×1089",
+  "output": "1600×900",
+  "cropped": true,
+  "credit": "Photo: John Sutton / wikimedia, cropped, edited",
+  "overlay": true
+}
