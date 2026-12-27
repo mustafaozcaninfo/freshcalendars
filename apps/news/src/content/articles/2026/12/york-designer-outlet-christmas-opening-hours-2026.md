@@ -1,9 +1,9 @@
 ---
 title: "York Designer Outlet Christmas Opening Hours 2026: Boxing Day 9am-9pm"
-description: "York Designer Outlet is closed Dec. 25, open 9am-9pm Boxing Day and 9:30am-5pm Jan. 1. Day-by-day table, the eight stores on Sunday hours and a printable."
+description: "York Designer Outlet is open 9:30am-5pm on Dec. 31 and Jan. 1, after closing Dec. 25. Day-by-day table, winter sale dates to Jan. 31 and a printable."
 type: news
 publishedAt: "2026-12-09T19:40:00-05:00"
-updatedAt: "2026-12-09T19:40:00-05:00"
+updatedAt: "2026-12-27T07:21:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["york designer outlet christmas opening hours 2026", "york designer outlet boxing day opening hours", "york designer outlet new years day opening times", "mcarthurglen york christmas eve hours"]
@@ -83,19 +83,21 @@ hero:
     author: "Gordon Hatton"
     authorUrl: "https://www.geograph.org.uk/profile/4820"
 summary:
-  - "York Designer Outlet is closed on Christmas Day, Friday, Dec. 25, 2026, and open 9am - 9pm on Boxing Day, Saturday, Dec. 26, according to McArthurGlen."
-  - "Christmas Eve and New Year's Eve both close at 5pm, and New Year's Day, Friday, Jan. 1, 2027, is 9:30am - 5pm."
+  - "York Designer Outlet is open 9:30am - 5pm on New Year's Eve, Thursday, Dec. 31, 2026, and New Year's Day, Friday, Jan. 1, 2027, according to McArthurGlen."
+  - "It was closed on Christmas Day, Friday, Dec. 25, and listed 9am - 9pm for Boxing Day, Saturday, Dec. 26."
   - "Sunday, Dec. 27 runs 9.30am - 6.30pm, but eight larger stores keep 11am - 5pm Sunday hours under the Sunday Trading Laws."
-  - "Monday, Dec. 28 is the Boxing Day substitute bank holiday in England; the outlet lists 9.30am - 9pm."
+  - "The Winter Sale runs from Dec. 11, 2026 to Jan. 31, 2027 at York Designer Outlet."
 faq:
   - q: "What are York Designer Outlet Boxing Day opening hours?"
-    a: "9am - 9pm on Saturday, Dec. 26, 2026, according to the outlet's Christmas Hours page."
-  - q: "Is York Designer Outlet open on Christmas Eve 2026?"
-    a: "Yes, 9:30am - 5pm on Thursday, Dec. 24. It is closed all day on Christmas Day."
+    a: "The outlet's Christmas Hours page listed 9am - 9pm for Saturday, Dec. 26, 2026."
+  - q: "Was York Designer Outlet open on Christmas Eve 2026?"
+    a: "Yes, the listed hours for Thursday, Dec. 24 were 9:30am - 5pm. It was closed all day on Christmas Day."
   - q: "What are York Designer Outlet New Year's Day opening times?"
     a: "9:30am - 5pm on Friday, Jan. 1, 2027. New Year's Eve also closes at 5pm."
   - q: "Which stores at York Designer Outlet close earlier on Sundays?"
     a: "Adidas, Clarks, M&S, Nike, Next, Polo Ralph Lauren, Skechers and Under Armour open 11am - 5pm on Sundays under the Sunday Trading Laws, says the outlet."
+  - q: "When does the York Designer Outlet winter sale end?"
+    a: "On Sunday, Jan. 31, 2027, at 8pm, according to McArthurGlen's Winter Sale page. It began on Friday, Dec. 11, 2026."
 sources:
   - title: "Christmas Hours"
     url: "https://www.mcarthurglen.com/en/outlets/uk/designer-outlet-york/whats-on/extended-hours/"
@@ -105,6 +107,14 @@ sources:
     url: "https://www.gov.uk/bank-holidays"
     publisher: "GOV.UK"
     date: "2026-12-09"
+  - title: "Winter Sale | McArthurGlen Designer Outlet York"
+    url: "https://www.mcarthurglen.com/en/outlets/uk/designer-outlet-york/whats-on/winter-sale/"
+    publisher: "McArthurGlen York Designer Outlet"
+    date: "2026-12-27"
+  - title: "Yorkshire's Winter Wonderland"
+    url: "https://www.mcarthurglen.com/en/outlets/uk/designer-outlet-york/whats-on/YorkshiresWinterWonderland/"
+    publisher: "McArthurGlen York Designer Outlet"
+    date: "2026-12-27"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -131,7 +141,7 @@ downloads:
 draft: false
 ---
 
-**York Designer Outlet is closed on Christmas Day, Friday, Dec. 25, 2026, open 9am - 9pm on Boxing Day, Saturday, Dec. 26, and open 9:30am - 5pm on New Year's Day, Friday, Jan. 1, 2027, according to the outlet's Christmas Hours page on McArthurGlen's site.** Christmas Eve and New Year's Eve both close at 5pm.
+**York Designer Outlet is open 9:30am - 5pm on New Year's Eve, Thursday, Dec. 31, 2026, and on New Year's Day, Friday, Jan. 1, 2027, according to the outlet's Christmas Hours page on McArthurGlen's site.** It was closed on Christmas Day, Friday, Dec. 25. The page listed 9am - 9pm for Boxing Day, Saturday, Dec. 26, and 9:30am - 5pm for Christmas Eve.
 
 ## York Designer Outlet hours, Dec. 21 to Jan. 3
 
@@ -164,12 +174,14 @@ Sunday, Dec. 27 is listed at 9.30am - 6.30pm, longer than the 10am - 6pm of a st
 
 ## York Designer Outlet on Boxing Day and the bank holiday
 
-Boxing Day falls on a Saturday in 2026. The [GOV.UK bank holiday list](https://www.gov.uk/bank-holidays) for England and Wales gives Friday, Dec. 25 as Christmas Day and Monday, Dec. 28 as the Boxing Day substitute day. The outlet lists Saturday, Dec. 26 as 9am - 9pm and Monday, Dec. 28 as 9:30am - 9pm.
+Boxing Day fell on a Saturday in 2026. The [GOV.UK bank holiday list](https://www.gov.uk/bank-holidays) for England and Wales gives Friday, Dec. 25 as Christmas Day and Monday, Dec. 28 as the Boxing Day substitute day. The outlet listed Saturday, Dec. 26 as 9am - 9pm, and it lists Monday, Dec. 28 as 9:30am - 9pm.
 
-New Year's Day, Friday, Jan. 1, 2027, is a bank holiday on the same list. The outlet's hours that day are 9:30am - 5pm, the same close as Christmas Eve and New Year's Eve.
+New Year's Day, Friday, Jan. 1, 2027, is a bank holiday on the same list. The outlet's hours that day are 9:30am - 5pm, the same as on New Year's Eve.
 
-## Winter Wonderland and other York Designer Outlet details
+## York Designer Outlet winter sale and Winter Wonderland
 
-The same page promotes Yorkshire's Winter Wonderland, running Nov. 13, 2026 to Jan. 3, 2027. An outlet article dated Nov. 2, 2026 describes "up to 60% off our outlet prices at over 100 designer brands" and "over 15 cafés and restaurants". The page gives no store-by-store Boxing Day sale details or parking charges, so none are listed here.
+The Winter Sale at York Designer Outlet runs from Friday, Dec. 11, 2026 (from 9pm) to Sunday, Jan. 31, 2027 (until 8pm), according to McArthurGlen's [Winter Sale page](https://www.mcarthurglen.com/en/outlets/uk/designer-outlet-york/whats-on/winter-sale/). No separate Boxing Day sale or store-by-store discounts are posted, and no parking charges are given.
+
+Yorkshire's Winter Wonderland runs Nov. 13, 2026 to Jan. 3, 2027. The ice rink's last session is at 6:15pm on New Year's Eve and 7:15pm on New Year's Day, the [Winter Wonderland page](https://www.mcarthurglen.com/en/outlets/uk/designer-outlet-york/whats-on/YorkshiresWinterWonderland/) says. An outlet article dated Nov. 2, 2026 describes "up to 60% off our outlet prices at over 100 designer brands" and "over 15 cafés and restaurants".
 
 For other UK shopping dates, see the [Bicester Village hours story](/news/bicester-village-christmas-opening-hours-2026/), the [White Rose Leeds hours story](/news/white-rose-leeds-christmas-opening-hours-2026/) and the [Meadowhall hours story](/news/meadowhall-christmas-opening-hours-2026-boxing-day/). Print the [December 2026 calendar](/december-calendars.html) or the [January 2027 calendar](/january-calendars.html) beside the hours card.
