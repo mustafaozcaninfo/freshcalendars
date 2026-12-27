@@ -923,3 +923,18 @@ The owner's order: nothing about advent or gifts on the homepage, more of what s
 - **Do not give category 129 a new parent:** `prune_now.py`, `tidy_hidden.py` and `catalog_fast.py` know a family by its root category (128).
 - Backup of the state before: `.cache/shop/backup/home-and-menu-2026-12-27-before.json` in the main checkout (not in git).
 - **Reading it:** this change falls inside the test of the two question types (readings Jan. 3 and 10), so a rise or fall on the whole site cannot be credited to either one alone.
+
+## Cleanup: outside the subject and dead pages (Dec. 27, 2026, the owner's order)
+
+8,995 to 7,309 live products. 1,686 hidden with a 301, nothing deleted; together they had 3.5% of all product visits and 0.7% of all retailer clicks.
+
+- **Home and office devices, office furniture:** 699 products, all 26 live categories of the two families, plus `employee-time-clocks` and `wifi-weather-stations`. Eight stayed and moved: five photo frames with a calendar (`digital-photo-frames-with-calendar`), one frame with a click (`digital-photo-frames`), two glass calendar boards (`glass-dry-erase-calendars`).
+- **Gifts outside the subject:** 472 products, 17 categories under Christmas gifts (toys, skates, pilates, blankets, mugs, perfume and so on).
+- **Season over, no visit and no click:** 165 products (advent 20, the rest gifts and cards). Ramadan countdown calendars and New Year supplies were left out on purpose: their season is still ahead or running.
+- **Inside the subject, 21 days or older, no visit and no click:** 350 products. Products in a guide, with our score or seen in search data were left alone.
+- **41 of the hidden products had a click** (48 in all). The owner said yes to hiding them too.
+- **Waiting:** 989 calendars, planners and clocks 14 to 20 days old with no visit. Read them on Jan. 10; most were added right before the fall of Dec. 17.
+- **Text that named hidden products** was cut from 16 category pages and the Christmas gifts text was rewritten. Not a single guide or page linked a hidden product or category.
+- **Undo:** each product is in `data/state/pruned.json` with the reason; `PATCH products/{id} {"enabled": true}`, then delete its redirect. The 45 categories are listed in `data/state/closed-categories-2026-12-27.json`. Full backup: `.cache/shop/backup/cleanup-2026-12-27-before/` in the main checkout.
+- **Routine 4 of Dec. 27:** this run did the work of `prune_now.py --apply` for those families. Do not hide more in the subject before Jan. 10.
+- **Why:** 600 and more pages outside the subject went in on Dec. 11 to 16 and every channel fell from midday on Dec. 17. That is a candidate cause, not a proven one. The readings of Jan. 3 and 10 also carry the guides and the new homepage, so no single change can take the credit.
