@@ -3,7 +3,7 @@ title: "Devonshire Mall Holiday Hours 2026: Boxing Day 7 a.m. to 7 p.m."
 description: "Devonshire Mall in Windsor is closed Dec. 25 and Jan. 1 and opens at 7 a.m. on Boxing Day. Day-by-day table, Dec. 20 to Jan. 3, and a free printable."
 type: news
 publishedAt: "2026-12-11T12:51:00-05:00"
-updatedAt: "2026-12-11T12:51:00-05:00"
+updatedAt: "2026-12-27T17:25:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["devonshire mall holiday hours 2026", "devonshire mall boxing day hours", "devonshire mall christmas eve hours", "devonshire mall hours new years"]
@@ -18,8 +18,8 @@ assets:
     slug: devonshire-mall-holiday-hours-2026
     group: devonshire-mall-holiday-hours-2026
     title: "Devonshire Mall Holiday Hours 2026: Dec. 20 to Jan. 3"
-    subtitle: "Posted holiday hours plus the regular hours that apply on the other days"
-    note: "Source: Devonshire Mall, Hours page (read Dec. 11, 2026). Some tenants may operate different hours. Weekdays are computed."
+    subtitle: "Extended, holiday and regular mall hours, day by day"
+    note: "Source: Devonshire Mall, Hours page and Holiday Hours 2026 sheet (read Dec. 11 and 27, 2026). Some tenants may operate different hours. Weekdays are computed."
     description: "One-page Devonshire Mall holiday hours card for 2026: Dec. 20 to Jan. 3 with Christmas Eve, Boxing Day and New Year's times and space for your store."
     alt: "Printable Devonshire Mall holiday hours 2026 table: Christmas Eve, closed Dec. 25, Boxing Day Dec. 26, New Year's Eve, closed Jan. 1"
     data:
@@ -29,17 +29,17 @@ assets:
         - { key: tag, label: "Posted label" }
       rows:
         - cells: { date: "Sun., Dec. 20", hours: "11 a.m. to 8 p.m.", tag: "Extended hours" }
-          src: 1
-          quote: "Extended Hours Sunday, December 20, 2026 Open: 11 AM - 8 PM"
-        - cells: { date: "Mon., Dec. 21", hours: "10 a.m. to 9 p.m.", tag: "Regular hours" }
-          src: 1
-          quote: "Monday 10 AM - 9 PM"
-        - cells: { date: "Tue., Dec. 22", hours: "10 a.m. to 9 p.m.", tag: "Regular hours" }
-          src: 1
-          quote: "Tuesday 10 AM - 9 PM"
-        - cells: { date: "Wed., Dec. 23", hours: "10 a.m. to 9 p.m.", tag: "Regular hours" }
-          src: 1
-          quote: "Wednesday 10 AM - 9 PM"
+          src: 2
+          quote: "11 a.m. - 8 p.m."
+        - cells: { date: "Mon., Dec. 21", hours: "10 a.m. to 9 p.m.", tag: "Extended hours" }
+          src: 2
+          quote: "10 a.m. - 9 p.m."
+        - cells: { date: "Tue., Dec. 22", hours: "10 a.m. to 9 p.m.", tag: "Extended hours" }
+          src: 2
+          quote: "10 a.m. - 9 p.m."
+        - cells: { date: "Wed., Dec. 23", hours: "10 a.m. to 9 p.m.", tag: "Extended hours" }
+          src: 2
+          quote: "10 a.m. - 9 p.m."
         - cells: { date: "Thu., Dec. 24", hours: "10 a.m. to 5 p.m.", tag: "Christmas Eve" }
           src: 1
           quote: "Christmas Eve Thursday, December 24, 2026 Open: 10 AM - 5 PM"
@@ -49,31 +49,31 @@ assets:
         - cells: { date: "Sat., Dec. 26", hours: "7 a.m. to 7 p.m.", tag: "Boxing Day" }
           src: 1
           quote: "Boxing Day Saturday, December 26, 2026 Open: 7 AM - 7 PM"
-        - cells: { date: "Sun., Dec. 27", hours: "11 a.m. to 6 p.m.", tag: "Regular hours" }
-          src: 1
-          quote: "Sunday 11 AM - 6 PM"
-        - cells: { date: "Mon., Dec. 28", hours: "10 a.m. to 9 p.m.", tag: "Regular hours" }
-          src: 1
-          quote: "Monday 10 AM - 9 PM"
-        - cells: { date: "Tue., Dec. 29", hours: "10 a.m. to 9 p.m.", tag: "Regular hours" }
-          src: 1
-          quote: "Tuesday 10 AM - 9 PM"
-        - cells: { date: "Wed., Dec. 30", hours: "10 a.m. to 9 p.m.", tag: "Regular hours" }
-          src: 1
-          quote: "Wednesday 10 AM - 9 PM"
+        - cells: { date: "Sun., Dec. 27", hours: "11 a.m. to 5 p.m.", tag: "Regular hours" }
+          src: 2
+          quote: "11 a.m. - 5 p.m."
+        - cells: { date: "Mon., Dec. 28", hours: "10 a.m. to 8 p.m.", tag: "Regular hours" }
+          src: 2
+          quote: "10 a.m. - 8 p.m."
+        - cells: { date: "Tue., Dec. 29", hours: "10 a.m. to 8 p.m.", tag: "Regular hours" }
+          src: 2
+          quote: "10 a.m. - 8 p.m."
+        - cells: { date: "Wed., Dec. 30", hours: "10 a.m. to 8 p.m.", tag: "Regular hours" }
+          src: 2
+          quote: "10 a.m. - 8 p.m."
         - cells: { date: "Thu., Dec. 31", hours: "10 a.m. to 5 p.m.", tag: "New Year's Eve" }
           src: 1
           quote: "New Year's Eve Thursday, December 31, 2026 Open: 10 AM - 5 PM"
         - cells: { date: "Fri., Jan. 1, 2027", hours: "Closed", tag: "New Year's Day" }
           src: 1
           quote: "New Year's Day Friday, January 01, 2027 Closed"
-        - cells: { date: "Sat., Jan. 2", hours: "10 a.m. to 8 p.m.", tag: "Regular hours" }
+        - cells: { date: "Sat., Jan. 2", hours: "10 a.m. to 7 p.m.", tag: "Regular hours" }
           src: 1
-          quote: "Saturday 10 AM - 8 PM"
-        - cells: { date: "Sun., Jan. 3", hours: "11 a.m. to 6 p.m.", tag: "Regular hours" }
+          quote: "Saturday 10 AM - 7 PM"
+        - cells: { date: "Sun., Jan. 3", hours: "11 a.m. to 5 p.m.", tag: "Regular hours" }
           src: 1
-          quote: "Sunday 11 AM - 6 PM"
-      note: "Regular-hours rows are the mall's weekly schedule; the mall lists no special hours for them. Write your store's hours here."
+          quote: "Sunday 11 AM - 5 PM"
+      note: "Dec. 20 to Jan. 1 are on the mall's holiday hours sheet; Jan. 2 and 3 are the weekly hours on its Hours page. Write your store's hours here."
 hero:
   src: ../../../../assets/news/devonshire-mall-holiday-hours-2026/devonshire-mall-holiday-hours-2026.webp
   alt: "The downtown Windsor, Ontario, skyline across the Detroit River, a file photo for Devonshire Mall holiday hours 2026"
@@ -92,16 +92,20 @@ summary:
   - "Sunday, Dec. 20, has extended hours of 11 a.m. to 8 p.m."
 faq:
   - q: "What are Devonshire Mall's regular hours?"
-    a: "Monday to Friday 10 a.m. to 9 p.m., Saturday 10 a.m. to 8 p.m. and Sunday 11 a.m. to 6 p.m., according to the mall's Hours page."
+    a: "Monday to Friday 10 a.m. to 8 p.m., Saturday 10 a.m. to 7 p.m. and Sunday 11 a.m. to 5 p.m., according to the mall's Hours page."
   - q: "Is Devonshire Mall open on Sunday, Dec. 27?"
-    a: "The mall lists no special hours for Dec. 27, so its regular Sunday hours of 11 a.m. to 6 p.m. apply."
+    a: "Yes. The mall's holiday hours sheet lists Sunday, Dec. 27, as 11 a.m. to 5 p.m."
   - q: "Do stores at Devonshire Mall keep the mall's hours?"
     a: "Not always. Tenants set their own schedules, so check the store before you go."
 sources:
   - title: "Devonshire Mall Hours"
     url: "https://www.devonshiremall.com/hours"
     publisher: "Devonshire Mall"
-    date: "2026-12-11"
+    date: "2026-12-27"
+  - title: "Holiday Hours 2026"
+    url: "https://mallmaverick.imgix.net/web/property_managers/27/properties/266/all/20261007161552/Holiday_Hours_2026-8.5x11.pdf"
+    publisher: "Devonshire Mall"
+    date: "2026-12-27"
   - title: "Retail Business Holidays Act"
     url: "https://www.citywindsor.ca/business/Retail-Business-Holidays-Act"
     publisher: "City of Windsor"
@@ -136,41 +140,41 @@ downloads:
 draft: false
 ---
 
-**Devonshire Mall in Windsor, Ontario (Ont.), is open Boxing Day, Saturday, Dec. 26, 2026, from 7 a.m. to 7 p.m., and closed on Friday, Dec. 25 and Friday, Jan. 1, 2027, according to the mall's Hours page.** Christmas Eve and New Year's Eve run 10 a.m. to 5 p.m. The page was read on Dec. 11, 2026.
+**Devonshire Mall in Windsor, Ontario (Ont.), is open Boxing Day, Saturday, Dec. 26, 2026, from 7 a.m. to 7 p.m., and closed on Friday, Dec. 25 and Friday, Jan. 1, 2027, according to the mall's Hours page.** Christmas Eve and New Year's Eve run 10 a.m. to 5 p.m. The Hours page and the holiday hours sheet linked from it were read on Dec. 27, 2026.
 
 ## Devonshire Mall hours from Dec. 20 to Jan. 3
 
-The mall lists six holiday days. The other rows use its regular weekly hours: Monday to Friday 10 a.m. to 9 p.m., Saturday 10 a.m. to 8 p.m. and Sunday 11 a.m. to 6 p.m. The mall lists no special hours for those days. Weekdays are computed.
+The mall's holiday hours sheet lists each day through Jan. 1, with extended hours starting Saturday, Nov. 28. Jan. 2 and 3 use the regular weekly hours on the Hours page: Monday to Friday 10 a.m. to 8 p.m., Saturday 10 a.m. to 7 p.m. and Sunday 11 a.m. to 5 p.m. Weekdays are computed.
 
 | Date | Mall hours | Label |
 |---|---|---|
 | Sun., Dec. 20 | 11 a.m. to 8 p.m. | Extended hours |
-| Mon., Dec. 21 | 10 a.m. to 9 p.m. | Regular hours |
-| Tue., Dec. 22 | 10 a.m. to 9 p.m. | Regular hours |
-| Wed., Dec. 23 | 10 a.m. to 9 p.m. | Regular hours |
+| Mon., Dec. 21 | 10 a.m. to 9 p.m. | Extended hours |
+| Tue., Dec. 22 | 10 a.m. to 9 p.m. | Extended hours |
+| Wed., Dec. 23 | 10 a.m. to 9 p.m. | Extended hours |
 | Thu., Dec. 24 | 10 a.m. to 5 p.m. | Christmas Eve |
 | Fri., Dec. 25 | Closed | Christmas Day |
 | Sat., Dec. 26 | 7 a.m. to 7 p.m. | Boxing Day |
-| Sun., Dec. 27 | 11 a.m. to 6 p.m. | Regular hours |
-| Mon., Dec. 28 | 10 a.m. to 9 p.m. | Regular hours |
-| Tue., Dec. 29 | 10 a.m. to 9 p.m. | Regular hours |
-| Wed., Dec. 30 | 10 a.m. to 9 p.m. | Regular hours |
+| Sun., Dec. 27 | 11 a.m. to 5 p.m. | Regular hours |
+| Mon., Dec. 28 | 10 a.m. to 8 p.m. | Regular hours |
+| Tue., Dec. 29 | 10 a.m. to 8 p.m. | Regular hours |
+| Wed., Dec. 30 | 10 a.m. to 8 p.m. | Regular hours |
 | Thu., Dec. 31 | 10 a.m. to 5 p.m. | New Year's Eve |
 | Fri., Jan. 1, 2027 | Closed | New Year's Day |
-| Sat., Jan. 2 | 10 a.m. to 8 p.m. | Regular hours |
-| Sun., Jan. 3 | 11 a.m. to 6 p.m. | Regular hours |
+| Sat., Jan. 2 | 10 a.m. to 7 p.m. | Regular hours |
+| Sun., Jan. 3 | 11 a.m. to 5 p.m. | Regular hours |
 
 ## Is Devonshire Mall open on Boxing Day 2026?
 
-Yes. The mall lists Boxing Day, Saturday, Dec. 26, as open from 7 a.m. to 7 p.m., the earliest opening in its holiday list. A regular Saturday at the mall is 10 a.m. to 8 p.m., so doors open three hours earlier and close one hour earlier than usual that day. In 2024, Sarnia News Today reported the same 7 a.m. to 7 p.m. Boxing Day hours for the mall. Mark the early start on the [December 2026 calendar](/december-calendars.html).
+Yes. The mall lists Boxing Day, Saturday, Dec. 26, as open from 7 a.m. to 7 p.m., the earliest opening in its holiday list. A regular Saturday at the mall is 10 a.m. to 7 p.m., so doors open three hours earlier and close at the regular time. In 2024, Sarnia News Today reported the same 7 a.m. to 7 p.m. Boxing Day hours for the mall. Mark the early start on the [December 2026 calendar](/december-calendars.html).
 
 ## Devonshire Mall Christmas Eve and New Year's Eve hours
 
-Thursday, Dec. 24, runs 10 a.m. to 5 p.m. Thursday, Dec. 31, has the same hours. A regular Thursday runs 10 a.m. to 9 p.m., so both close four hours earlier. Sunday, Dec. 20, is listed as extended hours, 11 a.m. to 8 p.m., two hours past the regular Sunday close of 6 p.m.
+Thursday, Dec. 24, runs 10 a.m. to 5 p.m. Thursday, Dec. 31, has the same hours. A regular Thursday runs 10 a.m. to 8 p.m., so both close three hours earlier. Sunday, Dec. 20, had extended hours, 11 a.m. to 8 p.m., two hours past the 6 p.m. close that the holiday sheet lists for Dec. 6 and 13.
 
 ## Is Devonshire Mall open on New Year's Day 2027?
 
-No. The mall lists Friday, Jan. 1, 2027, as closed. Saturday, Jan. 2, and Sunday, Jan. 3, are not listed as holidays, so the regular hours apply: 10 a.m. to 8 p.m. on Saturday and 11 a.m. to 6 p.m. on Sunday. Mark the dates on the [January 2027 calendar](/january-calendars.html).
+No. The mall lists Friday, Jan. 1, 2027, as closed. The holiday sheet ends at Jan. 1. The regular hours on the Hours page are 10 a.m. to 7 p.m. for Saturday, Jan. 2, and 11 a.m. to 5 p.m. for Sunday, Jan. 3. Mark the dates on the [January 2027 calendar](/january-calendars.html).
 
 ## Why Windsor stores can open on Boxing Day
 
