@@ -3,7 +3,7 @@ title: "Aldi Christmas Opening Hours 2026: Closed Boxing Day, Jan. 1"
 description: "Aldi UK stores close Dec. 25, Dec. 26 and Jan. 1, per Aldi's Sept. 2 release. Reported hours for Dec. 24, 27, 28 and 31, plus a printable."
 type: news
 publishedAt: "2026-11-30T18:38:00-05:00"
-updatedAt: "2026-12-25T21:27:00-05:00"
+updatedAt: "2026-12-27T05:23:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 dateline: "London"
@@ -37,15 +37,15 @@ assets:
         - cells: { date: "Sat., Dec. 26, Boxing Day", status: "Closed", last: "Closed" }
           src: 1
           quote: "Aldi has confirmed that all of its UK stores will close on Boxing Day this year"
-        - cells: { date: "Sun., Dec. 27", status: "9:30 a.m. to 4 p.m. per Express; Scotland 8 a.m. to 8 p.m. per Brit Brief", last: "Reopened Sat., Dec. 27, 2025" }
-          src: 7
-          quote: "Sunday, December 27: 9.30am-4pm"
+        - cells: { date: "Sun., Dec. 27", status: "England, Wales: browse 9:30, shop 10 a.m. to 4 p.m.; Scotland 8 to 8; per Brit Brief", last: "Reopened Sat., Dec. 27, 2025" }
+          src: 15
+          quote: "On Sunday, December 27, they open from 9.30am for browsing and 10am to 4pm for shopping."
         - cells: { date: "Mon., Dec. 28, bank holiday", status: "Bank holiday; 8 a.m. to 8 p.m. per Express; Scotland the same per Brit Brief", last: "No 2025 match" }
           src: 7
           quote: "Monday, December 28: 8am-8pm"
-        - cells: { date: "Tue.-Wed., Dec. 29-30", status: "Scotland 8 a.m. to 8 p.m. per East Renfrewshire News, Brit Brief", last: "Not listed" }
-          src: 13
-          quote: "Between Sunday, December 27 and Wednesday, December 30, stores will open from 8am to 8pm daily"
+        - cells: { date: "Tue.-Wed., Dec. 29-30", status: "8 a.m. to 8 p.m. per Express, Times and Star; Scotland the same per Brit Brief", last: "Not listed" }
+          src: 7
+          quote: "Tuesday, December 29: 8am-8pm Wednesday, December 30: 8am-8pm"
         - cells: { date: "Thu., Dec. 31, New Year's Eve", status: "8 a.m. to 6 p.m. per Express, The Independent; Scotland the same per Brit Brief", last: "8 a.m. to 6 p.m." }
           src: 10
           quote: "New Year's Eve: 8am to 6pm."
@@ -77,12 +77,12 @@ summary:
   - "Aldi UK said on Sept. 2, 2026 that all its stores close on Christmas Day, Boxing Day (Sat., Dec. 26) and New Year's Day (Fri., Jan. 1, 2027)."
   - "Stores reopen Sunday, Dec. 27, 2026 and Saturday, Jan. 2, 2027, per Aldi; opening times in the days before Christmas vary by store."
   - "Large shops in England and Wales may open only six hours on Sunday, Dec. 27, within 10 a.m. to 6 p.m., under the Sunday Trading Act 1994."
-  - "Aldi's press release gives no times. The Express and Times and Star report 9:30 a.m. to 4 p.m. on Dec. 27 (Scotland: 8 a.m. to 8 p.m., per East Renfrewshire News and Brit Brief), 8 a.m. to 8 p.m. on Dec. 28, 7 a.m. to 6 p.m. on Dec. 24 (8 a.m. in Scotland) and 8 a.m. to 6 p.m. on Dec. 31."
+  - "Aldi's press release gives no times. The Express and Times and Star report 9:30 a.m. to 4 p.m. on Dec. 27 (Brit Brief: shopping from 10 a.m. in England and Wales; Scotland 8 a.m. to 8 p.m., per East Renfrewshire News and Brit Brief), 8 a.m. to 8 p.m. on Dec. 28 to 30, 7 a.m. to 6 p.m. on Dec. 24 (8 a.m. in Scotland) and 8 a.m. to 6 p.m. on Dec. 31."
 faq:
   - q: "What time does Aldi close on Christmas Eve 2026?"
     a: "Aldi's press release gives no time and says opening times vary locally. The Express, Times and Star and The Independent report 7 a.m. to 6 p.m. on Thursday, Dec. 24; the Express and Times and Star give 8 a.m. to 6 p.m. in Scotland, and Grocery Gazette also reports the 6 p.m. close. Check your store in the Aldi Store Finder."
   - q: "Is Aldi open on Sunday, Dec. 27, 2026?"
-    a: "Yes, Aldi says stores welcome customers back that day. In Scotland, East Renfrewshire News and Brit Brief report 8 a.m. to 8 p.m. The Express and Times and Star report 9:30 a.m. to 4 p.m. without naming a nation. A large shop in England or Wales can trade only six continuous hours between 10 a.m. and 6 p.m.; check the Store Finder."
+    a: "Yes, Aldi says stores welcome customers back that day. In Scotland, East Renfrewshire News and Brit Brief report 8 a.m. to 8 p.m. The Express and Times and Star report 9:30 a.m. to 4 p.m. without naming a nation; for England and Wales, Brit Brief gives browsing from 9:30 a.m. and shopping 10 a.m. to 4 p.m. A large shop in England or Wales can trade only six continuous hours between 10 a.m. and 6 p.m.; check the Store Finder."
   - q: "Will Aldi be open on Monday, Dec. 28?"
     a: "The Express and Times and Star report 8 a.m. to 8 p.m. on Monday, Dec. 28, the Boxing Day substitute bank holiday, and East Renfrewshire News and Brit Brief report the same hours for Scotland. Aldi's release gives no hours for it, and times vary by store, so check the Store Finder."
   - q: "Does Aldi close on New Year's Eve?"
@@ -142,6 +142,10 @@ sources:
     url: "https://britbrief.co.uk/business/retail/aldi-scotland-christmas-and-new-year-opening-hours-confirmed.html"
     publisher: "Brit Brief"
     date: "2026-12-24"
+  - title: "Supermarket Christmas 2026 opening times for Aldi, Tesco, Asda, Morrisons, Lidl and more"
+    url: "https://britbrief.co.uk/business/retail/supermarket-christmas-2026-opening-times-full-list-for-uk-stores.html"
+    publisher: "Brit Brief"
+    date: "2026-12-24"
 internalLinks:
   - href: "/when-is/uk-boxing-day/"
     label: "When is Boxing Day in the UK?"
@@ -170,7 +174,7 @@ downloads:
 draft: false
 ---
 
-**Aldi UK will close all its stores on Christmas Day, Boxing Day (Saturday, Dec. 26) and New Year's Day (Friday, Jan. 1, 2027), according to a press release from the Aldi UK press centre dated Sept. 2, 2026.** Stores reopen on Sunday, Dec. 27, 2026 and on Saturday, Jan. 2, 2027. The release gives no hours for the days stores are open. In Scotland, East Renfrewshire News and Brit Brief report 8 a.m. to 8 p.m. on Sunday, Dec. 27; the Express and Times and Star report 9:30 a.m. to 4 p.m. that day, naming no nation, and 8 a.m. to 8 p.m. on Monday, Dec. 28. For Christmas Eve they report 7 a.m. to 6 p.m. in England and Wales (8 a.m. to 6 p.m. in Scotland), and for New Year's Eve 8 a.m. to 6 p.m.
+**Aldi UK will close all its stores on Christmas Day, Boxing Day (Saturday, Dec. 26) and New Year's Day (Friday, Jan. 1, 2027), according to a press release from the Aldi UK press centre dated Sept. 2, 2026.** Stores reopen on Sunday, Dec. 27, 2026 and on Saturday, Jan. 2, 2027. The release gives no hours for the days stores are open. In Scotland, East Renfrewshire News and Brit Brief report 8 a.m. to 8 p.m. on Sunday, Dec. 27; the Express and Times and Star report 9:30 a.m. to 4 p.m. that day, naming no nation, and 8 a.m. to 8 p.m. on Dec. 28, 29 and 30. Brit Brief puts shopping in England and Wales at 10 a.m. to 4 p.m. on Dec. 27, after browsing from 9:30 a.m. For Christmas Eve the Express and Times and Star report 7 a.m. to 6 p.m. in England and Wales (8 a.m. to 6 p.m. in Scotland), and for New Year's Eve 8 a.m. to 6 p.m.
 
 ## Aldi UK Christmas and New Year hours, Dec. 24 to Jan. 4
 
@@ -181,9 +185,9 @@ The table sets Aldi's confirmed closures beside the bank holiday shift and the S
 | Thu., Dec. 24, Christmas Eve | 7 a.m. to 6 p.m. in England and Wales per Express, Times and Star and The Independent, 8 a.m. to 6 p.m. in Scotland per Express and Times and Star; Aldi's release gave no time, hours vary by store | Closed at 6 p.m. |
 | Fri., Dec. 25, Christmas Day | Closed | Closed |
 | Sat., Dec. 26, Boxing Day | Closed | Closed |
-| Sun., Dec. 27 | Reopens; 9:30 a.m. to 4 p.m. per Express and Times and Star (no nation named); Scotland 8 a.m. to 8 p.m. per East Renfrewshire News and Brit Brief; large stores in England and Wales limited to six hours of trading | Reopened Sat., Dec. 27, 2025 |
+| Sun., Dec. 27 | Reopens; 9:30 a.m. to 4 p.m. per Express and Times and Star (no nation named); in England and Wales, browsing from 9:30 a.m. and shopping 10 a.m. to 4 p.m. per Brit Brief (six-hour limit for large stores); Scotland 8 a.m. to 8 p.m. per East Renfrewshire News and Brit Brief | Reopened Sat., Dec. 27, 2025 |
 | Mon., Dec. 28 | Bank holiday (Boxing Day substitute); 8 a.m. to 8 p.m. per Express and Times and Star; Scotland the same per East Renfrewshire News and Brit Brief | No 2025 match |
-| Tue.-Wed., Dec. 29-30 | Scotland 8 a.m. to 8 p.m. per East Renfrewshire News and Brit Brief | Not listed |
+| Tue.-Wed., Dec. 29-30 | 8 a.m. to 8 p.m. per Express and Times and Star; Scotland the same per East Renfrewshire News and Brit Brief | Not listed |
 | Thu., Dec. 31, New Year's Eve | 8 a.m. to 6 p.m. per Express, Times and Star and The Independent; Scotland the same per East Renfrewshire News and Brit Brief; Aldi's release gave no time, hours vary by store | 8 a.m. to 6 p.m. |
 | Fri., Jan. 1, 2027, New Year's Day | Closed | Closed |
 | Sat., Jan. 2, 2027 | Reopens; normal hours resume per Express and Times and Star; Scotland 8 a.m. to 10 p.m. per East Renfrewshire News and Brit Brief | Reopened Fri., Jan. 2, 2026 |
@@ -215,7 +219,7 @@ For New Year's Eve, Thursday, Dec. 31, 2026, the Express, Times and Star and The
 
 ## Sunday, Dec. 27: Aldi reopens under the six-hour rule
 
-The Sunday Trading Act 1994 lets a large shop in England and Wales open "during any continuous period of six hours on a Sunday beginning no earlier than 10 am and ending no later than 6 pm." A large shop is one with a floor area above 280 square metres. A large Aldi there cannot trade all day on Sunday, Dec. 27. The Express and Times and Star report 9:30 a.m. to 4 p.m. for Aldi that day, naming no nation. Aldi's press release gives no time, and hours vary by store.
+The Sunday Trading Act 1994 lets a large shop in England and Wales open "during any continuous period of six hours on a Sunday beginning no earlier than 10 am and ending no later than 6 pm." A large shop is one with a floor area above 280 square metres. A large Aldi there cannot trade all day on Sunday, Dec. 27. The Express and Times and Star report 9:30 a.m. to 4 p.m. for Aldi that day, naming no nation. In England and Wales, Brit Brief says, the 9:30 a.m. opening is for browsing, and shopping runs from 10 a.m. to 4 p.m., which is six hours. Aldi's press release gives no time, and hours vary by store.
 
 The six-hour limit does not apply in Scotland. East Renfrewshire News and Brit Brief report 8 a.m. to 8 p.m. there on Dec. 27, and Brit Brief says Aldi shared its Scottish holiday schedule on its official Instagram account.
 
