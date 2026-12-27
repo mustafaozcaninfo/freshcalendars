@@ -1,9 +1,9 @@
 ---
-title: "Lansdowne Place Holiday Hours 2026: Boxing Day 9 a.m. to 6 p.m."
-description: "Lansdowne Place in Peterborough is closed Dec. 25 and Jan. 1 and open 9 a.m. to 6 p.m. on Boxing Day. Day-by-day table and a free printable."
+title: "Lansdowne Place Holiday Hours 2026: Boxing Day 8 a.m. to 6 p.m."
+description: "Lansdowne Place in Peterborough is closed Dec. 25 and Jan. 1 and open 8 a.m. to 6 p.m. on Boxing Day. Day-by-day table and a free printable."
 type: news
 publishedAt: "2026-12-12T06:10:00-05:00"
-updatedAt: "2026-12-12T06:10:00-05:00"
+updatedAt: "2026-12-27T17:24:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["lansdowne place holiday hours 2026", "lansdowne place boxing day hours", "lansdowne place peterborough christmas hours", "lansdowne place new year's hours"]
@@ -12,16 +12,16 @@ assets:
   overlay: true
   kicker: "Lansdowne Place, holidays 2026"
   date: "2026-12-26"
-  card: { top: "Boxing Day, Sat. Dec. 26", big: "9am-6pm", bottom: "Closed Dec. 25 and Jan. 1" }
+  card: { top: "Boxing Day, Sat. Dec. 26", big: "8am-6pm", bottom: "Closed Dec. 25 and Jan. 1" }
   printable:
     kit: fact-table
     slug: lansdowne-place-holiday-hours-2026
     group: lansdowne-place-holiday-hours-2026
     title: "Lansdowne Place Holiday Hours 2026: Dec. 20 to Jan. 3"
     subtitle: "Posted holiday hours plus the weekday hours the mall lists for the other days"
-    note: "Source: Lansdowne Place, Centre Hours page (read Dec. 12, 2026). Stores may keep their own hours. Weekdays are computed."
-    description: "One-page Lansdowne Place holiday hours card for 2026: Dec. 20 to Jan. 3 with Boxing Day and New Year's times and space for your store."
-    alt: "Printable Lansdowne Place holiday hours 2026 table: closed Dec. 25, Boxing Day Dec. 26, New Year's Eve, closed Jan. 1"
+    note: "Source: Lansdowne Place, Centre Hours page (read Dec. 27, 2026). Stores may keep their own hours. Weekdays are computed."
+    description: "One-page Lansdowne Place holiday hours card for 2026: Dec. 20 to Jan. 3 with Christmas Eve, Boxing Day and New Year's times and space for your store."
+    alt: "Printable Lansdowne Place holiday hours 2026 table: Christmas Eve Dec. 24, closed Dec. 25, Boxing Day Dec. 26, New Year's Eve, closed Jan. 1"
     data:
       columns:
         - { key: date, label: "Date" }
@@ -31,36 +31,36 @@ assets:
         - cells: { date: "Sun., Dec. 20", hours: "10 a.m. to 5 p.m.", tag: "Weekday listing" }
           src: 1
           quote: "Sunday 10 AM - 5 PM"
-        - cells: { date: "Mon., Dec. 21", hours: "10 a.m. to 8 p.m.", tag: "Weekday listing" }
+        - cells: { date: "Mon., Dec. 21", hours: "10 a.m. to 9 p.m.", tag: "Weekday listing" }
           src: 1
-          quote: "Monday 10 AM - 8 PM"
-        - cells: { date: "Tue., Dec. 22", hours: "10 a.m. to 8 p.m.", tag: "Weekday listing" }
+          quote: "Monday 10 AM - 9 PM"
+        - cells: { date: "Tue., Dec. 22", hours: "10 a.m. to 9 p.m.", tag: "Weekday listing" }
           src: 1
-          quote: "Tuesday 10 AM - 8 PM"
-        - cells: { date: "Wed., Dec. 23", hours: "10 a.m. to 8 p.m.", tag: "Weekday listing" }
+          quote: "Tuesday 10 AM - 9 PM"
+        - cells: { date: "Wed., Dec. 23", hours: "10 a.m. to 9 p.m.", tag: "Weekday listing" }
           src: 1
-          quote: "Wednesday 10 AM - 8 PM"
-        - cells: { date: "Thu., Dec. 24", hours: "Not yet announced (Thursday listing: 10 a.m. to 8 p.m.)", tag: "Christmas Eve" }
+          quote: "Wednesday 10 AM - 9 PM"
+        - cells: { date: "Thu., Dec. 24", hours: "9 a.m. to 5 p.m.", tag: "Christmas Eve" }
           src: 1
-          quote: "Thursday 10 AM - 8 PM"
+          quote: "Christmas Eve Thursday, December 24, 2026 Open: 9 AM - 5 PM"
         - cells: { date: "Fri., Dec. 25", hours: "Closed", tag: "Christmas Day" }
           src: 1
           quote: "Christmas Day Friday, December 25, 2026 Closed"
-        - cells: { date: "Sat., Dec. 26", hours: "9 a.m. to 6 p.m.", tag: "Boxing Day" }
+        - cells: { date: "Sat., Dec. 26", hours: "8 a.m. to 6 p.m.", tag: "Boxing Day" }
           src: 1
-          quote: "Boxing Day Saturday, December 26, 2026 Open: 9 AM - 6 PM"
+          quote: "Boxing Day Saturday, December 26, 2026 Open: 8 AM - 6 PM"
         - cells: { date: "Sun., Dec. 27", hours: "10 a.m. to 5 p.m.", tag: "Weekday listing" }
           src: 1
           quote: "Sunday 10 AM - 5 PM"
-        - cells: { date: "Mon., Dec. 28", hours: "10 a.m. to 8 p.m.", tag: "Weekday listing" }
+        - cells: { date: "Mon., Dec. 28", hours: "10 a.m. to 9 p.m.", tag: "Weekday listing" }
           src: 1
-          quote: "Monday 10 AM - 8 PM"
-        - cells: { date: "Tue., Dec. 29", hours: "10 a.m. to 8 p.m.", tag: "Weekday listing" }
+          quote: "Monday 10 AM - 9 PM"
+        - cells: { date: "Tue., Dec. 29", hours: "10 a.m. to 9 p.m.", tag: "Weekday listing" }
           src: 1
-          quote: "Tuesday 10 AM - 8 PM"
-        - cells: { date: "Wed., Dec. 30", hours: "10 a.m. to 8 p.m.", tag: "Weekday listing" }
+          quote: "Tuesday 10 AM - 9 PM"
+        - cells: { date: "Wed., Dec. 30", hours: "10 a.m. to 9 p.m.", tag: "Weekday listing" }
           src: 1
-          quote: "Wednesday 10 AM - 8 PM"
+          quote: "Wednesday 10 AM - 9 PM"
         - cells: { date: "Thu., Dec. 31", hours: "10 a.m. to 5 p.m.", tag: "New Year's Eve" }
           src: 1
           quote: "New Year's Eve Thursday, December 31, 2026 Open: 10 AM - 5 PM"
@@ -87,14 +87,14 @@ hero:
     authorUrl: "https://commons.wikimedia.org/wiki/User:Canmenwalker"
 summary:
   - "Lansdowne Place in Peterborough is closed Friday, Dec. 25, 2026, and Friday, Jan. 1, 2027, the mall says."
-  - "Boxing Day, Saturday, Dec. 26, runs 9 a.m. to 6 p.m."
+  - "Boxing Day, Saturday, Dec. 26, runs 8 a.m. to 6 p.m."
   - "New Year's Eve, Thursday, Dec. 31, runs 10 a.m. to 5 p.m."
-  - "The mall has not posted special Christmas Eve hours; its Thursday listing is 10 a.m. to 8 p.m."
+  - "Christmas Eve, Thursday, Dec. 24, runs 9 a.m. to 5 p.m."
 faq:
   - q: "Is Lansdowne Place open on Boxing Day 2026?"
-    a: "Yes. The mall lists Saturday, Dec. 26, 2026, as open from 9 a.m. to 6 p.m."
+    a: "Yes. The mall lists Saturday, Dec. 26, 2026, as open from 8 a.m. to 6 p.m."
   - q: "What are Lansdowne Place's Christmas Eve hours in 2026?"
-    a: "Not yet announced. The mall's page has no Christmas Eve row; its Thursday hours are 10 a.m. to 8 p.m., so check before you go."
+    a: "The mall lists Thursday, Dec. 24, 2026, as open from 9 a.m. to 5 p.m. It is closed on Christmas Day, Friday, Dec. 25."
   - q: "What time does Lansdowne Place close on New Year's Eve?"
     a: "At 5 p.m. The mall lists Thursday, Dec. 31, from 10 a.m. to 5 p.m., then closed on Friday, Jan. 1, 2027."
   - q: "Is Lansdowne Place open on Family Day 2027?"
@@ -103,7 +103,7 @@ sources:
   - title: "Lansdowne Place Centre Hours"
     url: "https://www.lansdowneplace.com/hours"
     publisher: "Lansdowne Place"
-    date: "2026-12-12"
+    date: "2026-12-27"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -113,42 +113,42 @@ related: [georgian-mall-holiday-hours-2026, lambton-mall-holiday-hours-2026, map
 downloads:
   - group: "Lansdowne Place Holiday Hours 2026 printables"
     title: "Lansdowne Place Holiday Hours 2026: Dec. 20 to Jan. 3"
-    description: "One-page Lansdowne Place holiday hours card for 2026: Dec. 20 to Jan. 3 with Boxing Day and New Year's times and space for your store."
+    description: "One-page Lansdowne Place holiday hours card for 2026: Dec. 20 to Jan. 3 with Christmas Eve, Boxing Day and New Year's times and space for your store."
     preview: ../../../../assets/news/lansdowne-place-holiday-hours-2026/lansdowne-place-holiday-hours-2026.png
-    alt: "Printable Lansdowne Place holiday hours 2026 table: closed Dec. 25, Boxing Day Dec. 26, New Year's Eve, closed Jan. 1"
+    alt: "Printable Lansdowne Place holiday hours 2026 table: Christmas Eve Dec. 24, closed Dec. 25, Boxing Day Dec. 26, New Year's Eve, closed Jan. 1"
     pdf: "/news/downloads/lansdowne-place-holiday-hours-2026/lansdowne-place-holiday-hours-2026.pdf"
     png: "/news/downloads/lansdowne-place-holiday-hours-2026/lansdowne-place-holiday-hours-2026.png"
     pages: 1
   - group: "Lansdowne Place Holiday Hours 2026 printables"
     title: "Lansdowne Place Holiday Hours 2026: Dec. 20 to Jan. 3 (A4)"
-    description: "One-page Lansdowne Place holiday hours card for 2026: Dec. 20 to Jan. 3 with Boxing Day and New Year's times and space for your store. A4 paper."
+    description: "One-page Lansdowne Place holiday hours card for 2026: Dec. 20 to Jan. 3 with Christmas Eve, Boxing Day and New Year's times and space for your store. A4 paper."
     preview: ../../../../assets/news/lansdowne-place-holiday-hours-2026/lansdowne-place-holiday-hours-2026-a4.png
-    alt: "Printable Lansdowne Place holiday hours 2026 table: closed Dec. 25, Boxing Day Dec. 26, New Year's Eve, closed Jan. 1, A4"
+    alt: "Printable Lansdowne Place holiday hours 2026 table: Christmas Eve Dec. 24, closed Dec. 25, Boxing Day Dec. 26, New Year's Eve, closed Jan. 1, A4"
     pdf: "/news/downloads/lansdowne-place-holiday-hours-2026/lansdowne-place-holiday-hours-2026-a4.pdf"
     png: "/news/downloads/lansdowne-place-holiday-hours-2026/lansdowne-place-holiday-hours-2026-a4.png"
     pages: 1
 draft: false
 ---
 
-**Lansdowne Place in Peterborough, Ontario (Ont.), is open Boxing Day, Saturday, Dec. 26, 2026, from 9 a.m. to 6 p.m., and closed on Friday, Dec. 25 and Friday, Jan. 1, 2027, according to its Centre Hours page.** New Year's Eve runs 10 a.m. to 5 p.m. The page was read on Dec. 12, 2026.
+**Lansdowne Place in Peterborough, Ontario (Ont.), is open Boxing Day, Saturday, Dec. 26, 2026, from 8 a.m. to 6 p.m., and closed on Friday, Dec. 25 and Friday, Jan. 1, 2027, according to its Centre Hours page.** New Year's Eve runs 10 a.m. to 5 p.m. The page was read on Dec. 27, 2026.
 
 ## Lansdowne Place hours from Dec. 20 to Jan. 3
 
-The mall posts four holiday rows: Christmas Day, Boxing Day, New Year's Eve and New Year's Day. Its weekly listing is 10 a.m. to 8 p.m. Monday to Friday, 10 a.m. to 7 p.m. on Saturday and 10 a.m. to 5 p.m. on Sunday, and a note says extended holiday hours begin Dec. 5. The page does not say when the listing ends, so the rows marked "Weekday listing" apply that schedule to each day and are not holiday announcements. Weekdays are computed.
+The mall posts five holiday rows for the season: Christmas Eve, Christmas Day, Boxing Day, New Year's Eve and New Year's Day. Its weekly listing is 10 a.m. to 9 p.m. Monday to Friday, 10 a.m. to 7 p.m. on Saturday and 10 a.m. to 5 p.m. on Sunday, and a note says extended holiday hours begin Dec. 5. The page does not say when the listing ends, so the rows marked "Weekday listing" apply that schedule to each day and are not holiday announcements. Weekdays are computed.
 
 | Date | Mall hours | Label |
 |---|---|---|
 | Sun., Dec. 20 | 10 a.m. to 5 p.m. | Weekday listing |
-| Mon., Dec. 21 | 10 a.m. to 8 p.m. | Weekday listing |
-| Tue., Dec. 22 | 10 a.m. to 8 p.m. | Weekday listing |
-| Wed., Dec. 23 | 10 a.m. to 8 p.m. | Weekday listing |
-| Thu., Dec. 24 | Not yet announced (Thursday listing: 10 a.m. to 8 p.m.) | Christmas Eve |
+| Mon., Dec. 21 | 10 a.m. to 9 p.m. | Weekday listing |
+| Tue., Dec. 22 | 10 a.m. to 9 p.m. | Weekday listing |
+| Wed., Dec. 23 | 10 a.m. to 9 p.m. | Weekday listing |
+| Thu., Dec. 24 | 9 a.m. to 5 p.m. | Christmas Eve |
 | Fri., Dec. 25 | Closed | Christmas Day |
-| Sat., Dec. 26 | 9 a.m. to 6 p.m. | Boxing Day |
+| Sat., Dec. 26 | 8 a.m. to 6 p.m. | Boxing Day |
 | Sun., Dec. 27 | 10 a.m. to 5 p.m. | Weekday listing |
-| Mon., Dec. 28 | 10 a.m. to 8 p.m. | Weekday listing |
-| Tue., Dec. 29 | 10 a.m. to 8 p.m. | Weekday listing |
-| Wed., Dec. 30 | 10 a.m. to 8 p.m. | Weekday listing |
+| Mon., Dec. 28 | 10 a.m. to 9 p.m. | Weekday listing |
+| Tue., Dec. 29 | 10 a.m. to 9 p.m. | Weekday listing |
+| Wed., Dec. 30 | 10 a.m. to 9 p.m. | Weekday listing |
 | Thu., Dec. 31 | 10 a.m. to 5 p.m. | New Year's Eve |
 | Fri., Jan. 1, 2027 | Closed | New Year's Day |
 | Sat., Jan. 2 | 10 a.m. to 7 p.m. | Weekday listing |
@@ -156,15 +156,15 @@ The mall posts four holiday rows: Christmas Day, Boxing Day, New Year's Eve and 
 
 ## Is Lansdowne Place open on Boxing Day 2026?
 
-Yes. The mall lists Saturday, Dec. 26, as open from 9 a.m. to 6 p.m. Its Saturday weekday listing is 10 a.m. to 7 p.m., so Boxing Day opens an hour earlier and closes an hour earlier. Mark it on the [December 2026 calendar](/december-calendars.html).
+Yes. The mall lists Saturday, Dec. 26, as open from 8 a.m. to 6 p.m. Its Saturday weekday listing is 10 a.m. to 7 p.m., so Boxing Day opens two hours earlier and closes one hour earlier. Mark it on the [December 2026 calendar](/december-calendars.html).
 
 ## Lansdowne Place Christmas Eve hours
 
-Not yet announced. The page has no row for Thursday, Dec. 24. Its Thursday listing is 10 a.m. to 8 p.m., but the mall does not say that applies on Christmas Eve, so check the mall's Centre Hours page or call before you go. Christmas Day, Friday, Dec. 25, is listed as closed.
+The mall lists Thursday, Dec. 24, as open from 9 a.m. to 5 p.m. That is one hour earlier to open and four hours earlier to close than the Thursday listing of 10 a.m. to 9 p.m. Christmas Day, Friday, Dec. 25, is listed as closed.
 
 ## Lansdowne Place New Year's Eve and New Year's Day hours
 
-New Year's Eve, Thursday, Dec. 31, is listed from 10 a.m. to 5 p.m., three hours earlier than the Thursday listing of 8 p.m. New Year's Day, Friday, Jan. 1, 2027, is listed as closed. Mark both on the [January 2027 calendar](/january-calendars.html). Further ahead, the page lists Family Day, Monday, Feb. 15, 2027, as open from 11 a.m. to 5 p.m.
+New Year's Eve, Thursday, Dec. 31, is listed from 10 a.m. to 5 p.m., closing four hours earlier than the Thursday listing of 9 p.m. New Year's Day, Friday, Jan. 1, 2027, is listed as closed. Mark both on the [January 2027 calendar](/january-calendars.html). Further ahead, the page lists Family Day, Monday, Feb. 15, 2027, as open from 11 a.m. to 5 p.m.
 
 ## Do stores at Lansdowne Place keep the mall's hours?
 
