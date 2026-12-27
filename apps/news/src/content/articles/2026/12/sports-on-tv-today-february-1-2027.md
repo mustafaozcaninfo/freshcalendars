@@ -87,7 +87,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [nhl-games-today-february-1-2027, sports-on-tv-today-february-3-2027, sports-on-tv-today-february-8-2027]
+related: [nhl-games-today-february-1-2027, beanpot-2027-schedule-game-times-td-garden, sports-on-tv-today-february-8-2027]
 downloads:
   - group: "Sports on TV Monday printables"
     title: "Sports on TV Monday, Feb. 1, 2027"

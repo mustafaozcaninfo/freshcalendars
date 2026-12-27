@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:3d149064-a6cf-4f61-b047-9ea6a958b50c",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Van Andel Arena 2021",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=108740426",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/6/63/Van_Andel_Arena_2021.jpg",
+  "width": 3696,
+  "height": 2207,
+  "license": "CC0 1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "thumb": "https://api.openverse.org/v1/images/3d149064-a6cf-4f61-b047-9ea6a958b50c/thumb/",
+  "author": "WMrapids",
+  "authorUrl": "https://commons.wikimedia.org/wiki/User:WMrapids",
+  "ok": true,
+  "slug": "great-lakes-invitational-2026-schedule-game-times",
+  "fetchedAt": "2026-12-27T15:40:21.809Z",
+  "original": "3696×2207",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: WMrapids / wikimedia, cropped, edited",
+  "overlay": true
+}
