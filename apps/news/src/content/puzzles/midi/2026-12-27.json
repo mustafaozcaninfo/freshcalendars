@@ -1,0 +1,379 @@
+{
+ "title": "Confusing Directions",
+ "editor": "Ian Livengood",
+ "publicationDate": "2026-12-27",
+ "constructors": [
+  "Adam Aaronson"
+ ],
+ "width": 9,
+ "height": 9,
+ "cells": [
+  null,
+  null,
+  "T",
+  "H",
+  "O",
+  "R",
+  "N",
+  null,
+  null,
+  null,
+  null,
+  "H",
+  "O",
+  "W",
+  "I",
+  "E",
+  null,
+  null,
+  "S",
+  "T",
+  "A",
+  "T",
+  "E",
+  "R",
+  "E",
+  "P",
+  "S",
+  "T",
+  "I",
+  "N",
+  "S",
+  null,
+  "I",
+  "D",
+  "L",
+  "E",
+  "E",
+  "L",
+  "K",
+  null,
+  null,
+  null,
+  "S",
+  "E",
+  "A",
+  "W",
+  "E",
+  "L",
+  "P",
+  null,
+  "D",
+  "R",
+  "A",
+  "T",
+  null,
+  "D",
+  "E",
+  "A",
+  "R",
+  "I",
+  "E",
+  "S",
+  null,
+  null,
+  null,
+  "S",
+  "T",
+  "I",
+  "E",
+  "S",
+  null,
+  null,
+  null,
+  null,
+  "S",
+  "H",
+  "O",
+  "U",
+  "T",
+  null,
+  null
+ ],
+ "clues": [
+  {
+   "direction": "Across",
+   "label": "1",
+   "text": "Rosebush pricker ... and an anagram of NORTH",
+   "cells": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "6",
+   "text": "Mandel of \"America's Got Talent\"",
+   "cells": [
+    11,
+    12,
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "7",
+   "text": "Lawmakers working in St. Paul or Santa Fe, informally",
+   "cells": [
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "11",
+   "text": "Containers for sardines",
+   "cells": [
+    27,
+    28,
+    29,
+    30
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "12",
+   "text": "Not up to anything",
+   "cells": [
+    32,
+    33,
+    34,
+    35
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "13",
+   "text": "Antlered animal in Alberta",
+   "cells": [
+    36,
+    37,
+    38
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "14",
+   "text": "Caspian ___ (world's largest lake, confusingly)",
+   "cells": [
+    42,
+    43,
+    44
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "15",
+   "text": "\"So much for that idea\"",
+   "cells": [
+    45,
+    46,
+    47,
+    48
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "17",
+   "text": "\"Dagnabbit!\"",
+   "cells": [
+    50,
+    51,
+    52,
+    53
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "18",
+   "text": "Sweethearts",
+   "cells": [
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "20",
+   "text": "Rooms that are a total mess",
+   "cells": [
+    65,
+    66,
+    67,
+    68,
+    69
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "21",
+   "text": "Yell ... and an anagram of SOUTH",
+   "cells": [
+    74,
+    75,
+    76,
+    77,
+    78
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "1",
+   "text": "Way underappreciated",
+   "cells": [
+    2,
+    11,
+    20,
+    29,
+    38,
+    47,
+    56,
+    65,
+    74
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "2",
+   "text": "Red ___ (cinnamon candies)",
+   "cells": [
+    3,
+    12,
+    21,
+    30
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "3",
+   "text": "Need to pay",
+   "cells": [
+    4,
+    13,
+    22
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "4",
+   "text": "Reduplicative nickname for Rihanna",
+   "cells": [
+    5,
+    14,
+    23,
+    32
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "5",
+   "text": "Is fatigued",
+   "cells": [
+    6,
+    15,
+    24,
+    33,
+    42,
+    51,
+    60,
+    69,
+    78
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "7",
+   "text": "Worry ... and an anagram of WEST",
+   "cells": [
+    18,
+    27,
+    36,
+    45
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "8",
+   "text": "Like some bathroom walls",
+   "cells": [
+    19,
+    28,
+    37,
+    46,
+    55
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "9",
+   "text": "Solemn requests",
+   "cells": [
+    25,
+    34,
+    43,
+    52,
+    61
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "10",
+   "text": "Plane ticket assignment ... and an anagram of EAST",
+   "cells": [
+    26,
+    35,
+    44,
+    53
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "16",
+   "text": "___ of least resistance",
+   "cells": [
+    48,
+    57,
+    66,
+    75
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "17",
+   "text": "\"Mon ___!\" (French \"OMG!\")",
+   "cells": [
+    50,
+    59,
+    68,
+    77
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "19",
+   "text": "City that's home to the world's largest urban rainforest, informally",
+   "cells": [
+    58,
+    67,
+    76
+   ]
+  }
+ ]
+}
