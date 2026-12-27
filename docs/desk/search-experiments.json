@@ -1,17 +1,6 @@
 {
   "experiments": [
     {
-      "slug": "asda-christmas-opening-hours-2026-boxing-day",
-      "changedAt": "2026-12-10",
-      "what": "title: \"Asda Christmas Opening Hours 2026: Boxing Day 6 a.m. Last Year\" → \"Asda Christmas Opening Times 2026: Day by Day, Dec. 24 to Jan. 4\"; description and first sentence to \"opening times\""
-    },
-    {
-      "slug": "high-school-football-state-championships-2026-dates-by-state",
-      "changedAt": "2026-12-10",
-      "kind": "ux",
-      "what": "\"Still to play\" jump line under the lede, the six finals still ahead first in the table, played rows marked \"(played)\", Georgia, Michigan, Minnesota and Tennessee linked to their own stories"
-    },
-    {
       "slug": "dcps-calendar-2026-27-dc-public-schools-breaks",
       "changedAt": "2026-12-11",
       "what": "description to the printable PDF (\"District of Columbia Public Schools (DCPS) calendar 2026-27: winter break Dec. 21 to Jan. 1; ...\"), stale \"as of Nov. 23\" sentence out, title kept"

@@ -2,6 +2,12 @@
 
 Written by the search desk (`s`) for pages outside `/news/` (printable calendars, `/when-is/`, holiday pages). They come from the generator (shared code), so the desk files no update item: each entry names the page, the query, the position and click rate, and the title, description or H1 template change it suggests. Newest first. The manager makes the change in `packages/generator` and strikes the entry.
 
+## 2026-12-27 (search desk, morning)
+
+- **Gate PASS; /news/ web 2,425 clicks and 456,058 impressions (Dec. 18-24) against 1,629 and 263,972 the week before (+49% clicks, +73% impressions).** Image 169 clicks on 77,347 impressions (clicks -24% on 222, impressions flat); Discover still 0. Index sample 58 of 66 (88%); all 8 misses are noindex puzzle pages. Sitemaps 0 errors (/news/ sitemap 2,301 URLs). Manual actions and security issues still need the owner's check in Search Console.
+- Calendar site web 476 clicks and 83,666 impressions (Dec. 18-24) against 726 and 96,651 (-34% clicks, -13% impressions), still mixed with shop.freshcalendars.com pages. "what day is it" → /calendar-tools/day-of-year/ 32,492 at 6.8, 22 clicks, a query Google answers itself; no new template change to propose.
+- **Experiment file at 13**: Asda retitle and high school football UX closed, both too small to judge (53 and 27 impressions after); 0 started. No brief filed and no open update item in any queue; nothing for the manager to decide.
+
 ## 2026-12-26 (search desk, morning)
 
 - **Gate PASS; /news/ web 2,264 clicks and 384,290 impressions (Dec. 17-23) against 1,554 and 253,764 the week before (+46% clicks, +51% impressions).** Image 185 clicks on 78,229 impressions (clicks -18% on 225); Discover still 0. Index sample 59 of 65 (91%); all 6 misses are noindex puzzle pages. Sitemaps 0 errors (/news/ sitemap 2,258 URLs, news sitemap 108). Manual actions and security issues still need the owner's check. Christmas retail pages carried the week; expect the Dec. 24-30 week to fall as they age out.
