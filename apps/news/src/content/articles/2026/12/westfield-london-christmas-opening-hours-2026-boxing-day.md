@@ -3,6 +3,7 @@ title: "Westfield London Christmas Opening Hours 2026: Boxing Day From 8am"
 description: "Westfield London opens 8am to 10pm on Boxing Day, Sat., Dec. 26, 2026 and shuts Dec. 25. Day-by-day table to Jan. 1, Stratford's John Lewis, printable."
 type: news
 publishedAt: "2026-12-06T12:48:00-05:00"
+updatedAt: "2026-12-27T13:23:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["westfield london christmas opening hours 2026", "westfield boxing day opening times 2026", "westfield london new year's day opening hours", "westfield stratford christmas opening hours"]
@@ -29,40 +30,40 @@ assets:
       rows:
         - cells: { date: "Mon., Dec. 21", hours: "10am to 9pm", bh: "No" }
           src: 1
-          quote: "We're open from 10am to 9pm on Monday 21, Tuesday 22 and Wednesday 23 December."
+          quote: "Monday 21 December: 10am – 9pm"
         - cells: { date: "Tue., Dec. 22", hours: "10am to 9pm", bh: "No" }
           src: 1
-          quote: "We're open from 10am to 9pm on Monday 21, Tuesday 22 and Wednesday 23 December."
+          quote: "Tuesday 22 December: 10am – 9pm"
         - cells: { date: "Wed., Dec. 23", hours: "10am to 9pm", bh: "No" }
           src: 1
-          quote: "We're open from 10am to 9pm on Monday 21, Tuesday 22 and Wednesday 23 December."
+          quote: "Wednesday 23 December: 10am – 9pm"
         - cells: { date: "Thu., Dec. 24, Christmas Eve", hours: "10am to 6pm", bh: "No" }
           src: 1
-          quote: "On Christmas Eve, Thursday 24 December, we'll be open from 10am to 6pm,"
+          quote: "Christmas Eve, Thursday 24 December: 10am – 6pm"
         - cells: { date: "Fri., Dec. 25, Christmas Day", hours: "Closed", bh: "Yes, Christmas Day" }
           src: 1
-          quote: "and we'll be closed on Christmas Day, Friday 25 December."
+          quote: "Christmas Day, Friday 25 December: CLOSED"
         - cells: { date: "Sat., Dec. 26, Boxing Day", hours: "8am to 10pm", bh: "No (substitute day is Dec. 28)" }
           src: 1
-          quote: "On Boxing Day, Saturday 26 December, we'll be open from 8am to 10pm, followed by 12pm to 6pm on Sunday 27 December."
+          quote: "Boxing Day, Saturday 26 December: 8am – 10pm"
         - cells: { date: "Sun., Dec. 27", hours: "12pm to 6pm", bh: "No" }
           src: 1
-          quote: "On Boxing Day, Saturday 26 December, we'll be open from 8am to 10pm, followed by 12pm to 6pm on Sunday 27 December."
+          quote: "Sunday 27 December: 12pm – 6pm"
         - cells: { date: "Mon., Dec. 28", hours: "10am to 9pm", bh: "Yes, Boxing Day (substitute day)" }
           src: 1
-          quote: "Normal hours resume from Monday 28 to Wednesday 30 December, when we'll be open from 10am to 9pm."
+          quote: "Monday 28 – Wednesday 30 December: 10am – 9pm"
         - cells: { date: "Tue., Dec. 29", hours: "10am to 9pm", bh: "No" }
           src: 1
-          quote: "Normal hours resume from Monday 28 to Wednesday 30 December, when we'll be open from 10am to 9pm."
+          quote: "Monday 28 – Wednesday 30 December: 10am – 9pm"
         - cells: { date: "Wed., Dec. 30", hours: "10am to 9pm", bh: "No" }
           src: 1
-          quote: "Normal hours resume from Monday 28 to Wednesday 30 December, when we'll be open from 10am to 9pm."
+          quote: "Monday 28 – Wednesday 30 December: 10am – 9pm"
         - cells: { date: "Thu., Dec. 31, New Year's Eve", hours: "10am to 6pm", bh: "No" }
           src: 1
-          quote: "On New Year's Eve, Thursday 31 December, we'll be open from 10am to 6pm."
+          quote: "New Year's Eve, Thursday 31 December: 10am – 6pm"
         - cells: { date: "Fri., Jan. 1, 2027, New Year's Day", hours: "12pm to 9pm", bh: "Yes, New Year's Day" }
           src: 1
-          quote: "On New Year's Day, Friday 1 January, we'll be open from 12pm to 9pm."
+          quote: "New Year's Day, Friday 1 January: 12pm – 9pm"
       note: "Write your shop's or restaurant's own hours here once you have checked them."
 hero:
   src: ../../../../assets/news/westfield-london-christmas-opening-hours-2026-boxing-day/westfield-london-christmas-opening-hours-2026-boxing-day.webp
@@ -79,7 +80,7 @@ summary:
   - "Westfield London is open 8am to 10pm on Boxing Day, Saturday, Dec. 26, 2026, and closed on Christmas Day, Friday, Dec. 25, its own Christmas page says."
   - "Christmas Eve, Thursday, Dec. 24, runs 10am to 6pm, and New Year's Eve, Thursday, Dec. 31, also runs 10am to 6pm."
   - "On New Year's Day, Friday, Jan. 1, 2027, the centre opens at 12pm and closes at 9pm."
-  - "Westfield Stratford City's centre hours were not shown on Dec. 6, 2026; its John Lewis store posted its own Christmas hours."
+  - "Westfield Stratford City posts 10am to 6pm for New Year's Eve, Dec. 31, and 12pm to 9pm for New Year's Day, Jan. 1, 2027."
 faq:
   - q: "Is Westfield London open on Christmas Day 2026?"
     a: "No. Westfield London says it will be closed on Christmas Day, Friday, Dec. 25, 2026."
@@ -88,7 +89,7 @@ faq:
   - q: "Is Westfield London open on New Year's Day 2027?"
     a: "Yes. On Friday, Jan. 1, 2027 the centre is open from 12pm to 9pm, and on New Year's Eve, Thursday, Dec. 31, from 10am to 6pm."
   - q: "What are Westfield Stratford City's Christmas hours?"
-    a: "The centre's Christmas hours table did not load on Westfield's Stratford City opening hours page on Dec. 6, 2026. The John Lewis store there posted 10am to 5pm on Christmas Eve and 10am to 7pm on Boxing Day."
+    a: "Westfield Stratford City posts 12pm to 6pm for Sunday, Dec. 27, 10am to 9pm for Dec. 28 to 30, 10am to 6pm for Dec. 31 and 12pm to 9pm for Jan. 1, 2027. The John Lewis store there posted 10am to 5pm on Christmas Eve and 10am to 7pm on Boxing Day."
   - q: "Do the shops inside Westfield London keep the centre's hours?"
     a: "Not necessarily. Westfield says individual retailers, restaurants and venues may have different opening hours, so check directly before visiting."
 sources:
@@ -100,6 +101,9 @@ sources:
     publisher: "GOV.UK"
   - title: "Extended Trading Hours at John Lewis | Westfield Stratford City"
     url: "https://www.westfield.com/en/united-kingdom/stratfordcity/news/extended-trading-hours-at-john-lewis/140311"
+    publisher: "Westfield Stratford City"
+  - title: "Opening hours | Westfield Stratford City"
+    url: "https://www.westfield.com/en/united-kingdom/stratfordcity/opening-hours"
     publisher: "Westfield Stratford City"
   - title: "Discover the Magic of Christmas | Westfield London"
     url: "https://www.westfield.com/en/united-kingdom/london/christmas-2026"
@@ -136,7 +140,7 @@ draft: false
 
 ## Westfield London opening hours, Dec. 21 to Jan. 1
 
-Westfield says "our normal trading hours apply on all dates not listed below." The page lists the dates in the table, and it does not state the normal hours, so none are given here for Dec. 1 to 20 or for Jan. 2.
+Westfield says: "Our normal trading hours apply on all dates not listed below." The page lists the dates in the table, and it does not state the normal hours, so none are given here for Dec. 1 to 20 or for Jan. 2 and 3.
 
 | Date | Centre hours | Bank holiday (GOV.UK) |
 |---|---|---|
@@ -157,23 +161,32 @@ Westfield also warns: "Individual retailers, restaurants and venues may have dif
 
 ## Is Westfield London open on Boxing Day 2026?
 
-Yes. Westfield London says: "On Boxing Day, Saturday 26 December, we'll be open from 8am to 10pm, followed by 12pm to 6pm on Sunday 27 December." The 8am start is the earliest opening in the table, and the Sunday hours are shorter.
+Yes. Westfield London lists "Boxing Day, Saturday 26 December: 8am – 10pm" and "Sunday 27 December: 12pm – 6pm". The 8am start is the earliest opening in the table, and the Sunday hours are shorter.
 
-The bank holiday for Boxing Day moves in 2026 because Dec. 26 is a Saturday. GOV.UK lists Monday, Dec. 28 as "Boxing Day (substitute day)". Westfield London keeps its 10am to 9pm hours that Monday: "Normal hours resume from Monday 28 to Wednesday 30 December." Read the [UK bank holidays story](/news/uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28/) for the rules and the [Boxing Day page](/when-is/uk-boxing-day/) for the date.
+The bank holiday for Boxing Day moves in 2026 because Dec. 26 is a Saturday. GOV.UK lists Monday, Dec. 28 as "Boxing Day (substitute day)". Westfield London is open 10am to 9pm that Monday, and the same hours run through Wednesday, Dec. 30. Read the [UK bank holidays story](/news/uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28/) for the rules and the [Boxing Day page](/when-is/uk-boxing-day/) for the date.
 
 ## Westfield London hours on Christmas Eve and Christmas Day
 
-"On Christmas Eve, Thursday 24 December, we'll be open from 10am to 6pm," Westfield says, "and we'll be closed on Christmas Day, Friday 25 December." Monday, Dec. 21 to Wednesday, Dec. 23 run 10am to 9pm. See [when Christmas Eve falls](/when-is/christmas-eve/) for the calendar view.
+Westfield lists "Christmas Eve, Thursday 24 December: 10am – 6pm" and shows Christmas Day, Friday, Dec. 25, as closed. Monday, Dec. 21 to Wednesday, Dec. 23 run 10am to 9pm. See [when Christmas Eve falls](/when-is/christmas-eve/) for the calendar view.
 
 The centre's Christmas page lists its own events. "Meet Santa (The Aurora Line)" runs Dec. 5 to 24 on Level 0, in The Atrium. The Christmas Gift Wrap Station is open from Nov. 30 to Dec. 24, Monday to Saturday 11am to 8pm and Sunday 12pm to 6pm. "Christmas Comes Alive" is listed for Dec. 12, 13, 19 and 20.
 
 ## Westfield London New Year's Eve and New Year's Day hours
 
-On New Year's Eve, Thursday, Dec. 31, the centre is open from 10am to 6pm. On New Year's Day, Friday, Jan. 1, it opens later, at 12pm, and closes at 9pm. GOV.UK lists Friday, Jan. 1, 2027 as the New Year's Day bank holiday. Westfield's page lists nothing for Jan. 2.
+On New Year's Eve, Thursday, Dec. 31, the centre is open from 10am to 6pm. On New Year's Day, Friday, Jan. 1, it opens later, at 12pm, and closes at 9pm. GOV.UK lists Friday, Jan. 1, 2027 as the New Year's Day bank holiday. Westfield London's page lists nothing for Jan. 2 or 3.
 
 ## Westfield Stratford City Christmas hours
 
-Westfield Stratford City's centre Christmas hours did not appear on its [opening hours page](https://www.westfield.com/en/united-kingdom/stratfordcity/opening-hours) on Dec. 6, 2026, because the table there did not load, so no centre hours are given here. Check that page before you travel.
+Westfield Stratford City's [opening hours page](https://www.westfield.com/en/united-kingdom/stratfordcity/opening-hours) posts 10am to 6pm for New Year's Eve and 12pm to 9pm for New Year's Day. Its weekly table gives the other days below; Jan. 2 and 3 are the usual weekly hours.
+
+| Westfield Stratford City | Centre hours |
+|---|---|
+| Sun., Dec. 27 | 12pm to 6pm |
+| Mon., Dec. 28 to Wed., Dec. 30 | 10am to 9pm |
+| Thu., Dec. 31, New Year's Eve | 10am to 6pm |
+| Fri., Jan. 1, 2027, New Year's Day | 12pm to 9pm |
+| Sat., Jan. 2 (usual hours) | 9am to 9pm |
+| Sun., Jan. 3 (usual hours) | 12pm to 6pm |
 
 The John Lewis store at Stratford posted its own hours on a Westfield Stratford City page. These are store hours, not centre hours.
 
