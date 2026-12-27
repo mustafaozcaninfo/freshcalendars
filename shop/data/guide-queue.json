@@ -291,7 +291,7 @@
    "type": "price",
    "query": "10 inch digital calendar under 80",
    "lane": "digital",
-   "done": false
+   "done": true
   },
   {
    "slug": "digital-calendars-with-32gb-storage",
