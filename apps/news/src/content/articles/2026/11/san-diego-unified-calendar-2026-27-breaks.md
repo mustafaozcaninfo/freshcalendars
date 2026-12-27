@@ -50,7 +50,7 @@ internalLinks:
     label: "Printable school-year calendar 2026-27"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [lausd-calendar-2026-27-winter-break-spring-break, riverside-unified-calendar-2026-27, poway-unified-calendar-2026-27]
+related: [lausd-calendar-2026-27-winter-break-spring-break, san-diego-unified-calendar-2027-28-first-day-august-9, poway-unified-calendar-2026-27]
 assets:
   overlay: true
   kicker: "San Diego Unified · 2026-27"

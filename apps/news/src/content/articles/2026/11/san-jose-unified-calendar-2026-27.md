@@ -51,7 +51,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/february-calendars.html"
     label: "February 2027 printable calendar"
-related: [oakland-unified-calendar-2026-27, san-francisco-unified-calendar-2026-27, winter-break-2026-school-districts-dates]
+related: [oakland-unified-calendar-2026-27, san-francisco-unified-calendar-2026-27, san-jose-unified-calendar-2027-28-first-day-august-5]
 assets:
   overlay: true
   kicker: "SJUSD · 2026-27"

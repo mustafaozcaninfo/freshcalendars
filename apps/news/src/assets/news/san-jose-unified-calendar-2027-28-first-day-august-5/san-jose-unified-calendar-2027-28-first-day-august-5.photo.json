@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:db0ae278-5c18-4f3a-a1c9-381aafb4d1cc",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "2012-07-15 San Jose 021 Downtown, Cathedral Basilica of St. Joseph",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=29947407",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/1/1a/2012-07-15_San_Jose_021_Downtown%2C_Cathedral_Basilica_of_St._Joseph.jpg",
+  "width": 6000,
+  "height": 4000,
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "thumb": "https://api.openverse.org/v1/images/db0ae278-5c18-4f3a-a1c9-381aafb4d1cc/thumb/",
+  "author": "Allie_Caulfield",
+  "authorUrl": "https://www.flickr.com/people/28577026@N02",
+  "ok": true,
+  "slug": "san-jose-unified-calendar-2027-28-first-day-august-5",
+  "fetchedAt": "2026-12-27T01:43:59.428Z",
+  "original": "6000×4000",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: Allie_Caulfield / wikimedia, cropped, edited",
+  "overlay": true
+}
