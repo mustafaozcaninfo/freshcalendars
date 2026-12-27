@@ -112,7 +112,7 @@ internalLinks:
     label: "When is daylight saving time?"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [saturday-night-hockey-schedule-february-2027-sportsnet, saturday-night-hockey-schedule-january-2027-sportsnet]
+related: [saturday-night-hockey-schedule-february-2027-sportsnet, saturday-night-hockey-schedule-january-2027-sportsnet, saturday-night-hockey-schedule-april-2027-sportsnet]
 draft: false
 ---
 
