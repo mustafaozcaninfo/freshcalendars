@@ -3,7 +3,7 @@ title: "Pizza Hut Triple Treat Box 2026: $21.99 Through Dec. 28"
 description: "Pizza Hut's Triple Treat Box is $21.99 from Nov. 16 to Dec. 28, 2026. See what is in the box, the 2025 comparison, cost per person and a printable."
 type: news
 publishedAt: "2026-11-21T09:38:00-05:00"
-updatedAt: "2026-11-21T09:38:00-05:00"
+updatedAt: "2026-12-26T23:20:56-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["pizza hut triple treat box 2026", "pizza hut holiday box price", "triple treat box how long", "pizza hut triple treat box price"]
@@ -57,14 +57,14 @@ faq:
   - q: "What comes in the Pizza Hut Triple Treat Box?"
     a: "Two medium, one-topping pizzas, breadsticks and cinnamon sticks in a festive box, per Nation's Restaurant News."
   - q: "Can you get the Triple Treat Box for delivery or in the app?"
-    a: "The reports do not say. Neither names carryout, delivery or app terms, delivery fees or Hut Rewards points."
+    a: "Yes, in the app. WhatNow says customers can order through Pizza Hut's website, mobile app or participating restaurants. Neither report says whether delivery is offered, or gives delivery fees or Hut Rewards points."
 sources:
   - title: "Pizza Hut's Triple Treat Box returns for the holidays"
     url: "https://www.nrn.com/quick-service/pizza-hut-s-triple-treat-box-returns-for-the-holidays"
     publisher: "Nation's Restaurant News"
     date: "2026-11-17"
   - title: "Pizza Hut Is Bringing Back Its $21.99 Holiday Box for a Limited Time"
-    url: "https://whatnow.com/?p=456785"
+    url: "https://whatnow.com/news/trending/pizza-hut-is-bringing-back-its-21-99-holiday-box-for-a-limited-time/"
     publisher: "WhatNow"
     date: "2026-11-17"
   - title: "Pizza Hut Helps You Holiday Harder with the Return of the Iconic Triple Treat Box"
@@ -125,7 +125,7 @@ From Nov. 16 through Dec. 28 is 43 days with both ends counted. The box is still
 
 ## What the reports do not say about the Triple Treat Box
 
-Neither NRN nor WhatNow states whether the box is carryout only or also delivery or app orders. Neither gives delivery fees, Hut Rewards points or online-only terms. Pizza Hut's 2025 release said the box was available "for a limited time only at participating Pizza Hut locations nationwide," and gave no end date that year.
+WhatNow says: "Customers can order through Pizza Hut's website, mobile app, or participating restaurants." Neither NRN nor WhatNow says whether delivery is offered, or gives delivery fees, Hut Rewards points or online-only terms. Pizza Hut's 2025 release said the box was available "for a limited time only at participating Pizza Hut locations nationwide," and gave no end date that year.
 
 ## Print the Triple Treat Box dates
 
