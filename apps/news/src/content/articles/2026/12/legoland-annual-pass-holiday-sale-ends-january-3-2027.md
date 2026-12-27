@@ -103,7 +103,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable 2027 yearly calendar"
-related: [legoland-black-friday-2026-annual-pass-sale-ends-november-29, seaworld-black-friday-2026-annual-pass-prices-busch-gardens, seaworld-busch-gardens-annual-pass-holiday-sale-2026-prices]
+related: [legoland-black-friday-2026-annual-pass-sale-ends-november-29, disneyland-socal-resident-ticket-2027-249-three-day-park-hopper, seaworld-busch-gardens-annual-pass-holiday-sale-2026-prices]
 downloads:
   - group: "Legoland Annual Pass Holiday Sale Prices 2027 printables"
     title: "Legoland Annual Pass Holiday Sale Prices 2027"
