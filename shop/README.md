@@ -910,3 +910,16 @@ The owner's order after the read of Dec. 17 (products created Dec. 9 to 16, `ana
 - Row 216 is now "Most Clicked Digital Calendars in Stock, Dec. 10 to 23", from the click report; a sold-out product with 22 clicks was left out. Row 219 lost "New This Week" and shows the most clicked in-stock wall calendar of each theme. Row 22 is the most clicked 2027 planners in stock.
 - The card "Top score for 2027" sat on a planner scored 4.7 while others score 5.0: the badge now states a fact of the listing. "Highest Fresh Calendars Scores" shows eight 5.0 products that are in stock; one shown before was sold out.
 - "Shop by Type" holds six kinds of the subject. The settings as they were: `data/state/home-sections-2026-12-24.json`.
+
+## Homepage and menu rebuilt around what sells (Dec. 27, 2026)
+
+The owner's order: nothing about advent or gifts on the homepage, more of what sells, guides in view.
+
+- **Order of the rows:** boxes, hero, most clicked digital calendars (216), digital calendars by screen size (193), digital calendar guides (217), most clicked 2027 planners (22), planner guides (6), most clicked 2027 calendars (219), types (5), calendar themes (220), "Trending Across the Shop" (196, now a custom row; the suggestion card needs this exact heading), scores (3), finder links (167, 26), "Free Printable Calendars" (4), "New in the Shop for 2027" (25). Off, not deleted: 23, 7, 215, 192, 221, 194, 195, 24, 218, 8.
+- **Click rows** come from the click report of Dec. 13 to 26, in stock only, no product twice. When they are refreshed, change the dates in the headings too.
+- **The offer box picks its own products** (block `offer-box`, section 7): the largest discounts in the shop, with no setting to choose them. On Dec. 27 it showed three advent books at $0.53, "97% off". Do not switch it on again; section 4 (text) and row 25 (chosen products) replace it.
+- **Header menu:** advent calendars, Christmas gifts, notebooks and journals, journaling supplies, guided journals, patriotic, and holiday cards are out (`show_in_menu` false; the pages stay live). One custom link, "Digital Calendars"; five links wrapped over three lines at 1,211 px, so the screen sizes sit in the quick row.
+- **Style of a custom header link:** the theme draws it as `a`, the menus as `button`, and the design only styled `button`. The rule that makes them equal is in the `<style>` of `HTML_HOOK_AFTER_HEADER`, because the custom CSS field is full. The same `<style>` hides the advent and journal columns that the theme puts into the Brands and Guides menus and the footer by itself. For the advent season, remove those selectors and set `show_in_menu` back.
+- **Do not give category 129 a new parent:** `prune_now.py`, `tidy_hidden.py` and `catalog_fast.py` know a family by its root category (128).
+- Backup of the state before: `.cache/shop/backup/home-and-menu-2026-12-27-before.json` in the main checkout (not in git).
+- **Reading it:** this change falls inside the test of the two question types (readings Jan. 3 and 10), so a rise or fall on the whole site cannot be credited to either one alone.

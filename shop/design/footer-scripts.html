@@ -2,7 +2,7 @@
 /* Fresh Calendars Shop UI fixes: placeholders the template leaves empty, a label for the contact question, and a collapsible filter panel on phones. */
 (function(){
   function run(){
-    document.querySelectorAll('form[action$="/search"] input[name="q"]').forEach(function(i){ if(!i.placeholder) i.placeholder='Search planners, journals, pens…'; });
+    document.querySelectorAll('form[action$="/search"] input[name="q"]').forEach(function(i){ if(!i.placeholder) i.placeholder='Search planners, calendars…'; });
     document.querySelectorAll('footer input[type="email"]').forEach(function(i){ if(!i.placeholder) i.placeholder='Enter your email address'; });
     var bc=document.querySelector('nav[aria-label="Breadcrumb"] ol>li:last-child');
     if(bc && !bc.querySelector('a')) bc.setAttribute('aria-current','page');
