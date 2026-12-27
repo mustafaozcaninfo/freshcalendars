@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:53f4bf88-62e0-4550-bd45-c5a2dbb0c505",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Ibrox Stadium (2023-09-27) 12",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=139737758",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Ibrox_Stadium_%282023-09-27%29_12.jpg",
+  "width": 4032,
+  "height": 3024,
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "thumb": "https://api.openverse.org/v1/images/53f4bf88-62e0-4550-bd45-c5a2dbb0c505/thumb/",
+  "author": "DaHuzyBru",
+  "authorUrl": "https://commons.wikimedia.org/wiki/User:DaHuzyBru",
+  "ok": true,
+  "slug": "rangers-fixtures-january-2027-kick-off-times-tv",
+  "fetchedAt": "2026-12-26T23:44:28.596Z",
+  "original": "4032×3024",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: DaHuzyBru / wikimedia, cropped, edited",
+  "overlay": true
+}
