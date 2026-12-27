@@ -3,7 +3,7 @@ title: "Costco Canada Holiday Hours 2026: Closed Dec. 25, Open Boxing Day"
 description: "Costco Business Centres in Canada close Dec. 25 and Jan. 1 and open Boxing Day. Business Centre and warehouse hours side by side; Quebec opens at 9 a.m."
 type: news
 publishedAt: "2026-12-02T06:10:00-05:00"
-updatedAt: "2026-12-21T15:20:00-05:00"
+updatedAt: "2026-12-27T05:20:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 dateline: "Toronto"
@@ -63,7 +63,7 @@ summary:
   - "Costco Business Centres in Canada are closed Friday, Dec. 25, 2026, and Friday, Jan. 1, 2027, with no deliveries, per Costco Business Centre's holiday page."
   - "On Boxing Day, Saturday, Dec. 26, Business Centres open 7 a.m. to 7 p.m., or 9 a.m. to 7 p.m. in Quebec, with no deliveries."
   - "The Woodbridge, Ont. warehouse page lists Christmas Eve at 8 a.m. to 5 p.m., Christmas Day and Jan. 1 closed; it has no Boxing Day row."
-  - "Boxing Day differs by warehouse: Montreal 9 a.m. to 7 p.m., Halifax closed, Woodbridge not listed. Check your own warehouse page on costco.ca."
+  - "Boxing Day differs by warehouse: Montreal 9 a.m. to 7 p.m., Halifax closed, Woodbridge not listed. All three close at 5 p.m. Dec. 31 and are closed Jan. 1. Check your own warehouse page on costco.ca."
 faq:
   - q: "Do Costco Canada gas stations close on Christmas Day?"
     a: "At the Woodbridge, Ont. warehouse, yes: its page lists the gas station as closed on Christmas Day and New Year's Day. Gas hours on other days there run 6 a.m. to 9:30 p.m. Monday to Friday and 6 a.m. to 8:30 p.m. on weekends. Other locations may differ."
@@ -75,22 +75,22 @@ sources:
   - title: "Hours and Holiday Closures"
     url: "https://www.costcobusinesscentre.ca/hours-and-holiday-closures.html"
     publisher: "Costco Business Centre"
-    date: "2026-12-21"
+    date: "2026-12-27"
   - title: "Costco Woodbridge, Ontario warehouse"
     url: "https://www.costco.ca/w/-/on/woodbridge/547"
     publisher: "Costco Wholesale Canada"
-    date: "2026-12-21"
+    date: "2026-12-27"
   - title: "Form 10-K for the fiscal year ended Aug. 30, 2026"
     url: "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm"
     publisher: "U.S. Securities and Exchange Commission"
   - title: "Montreal, QC Warehouse"
     url: "https://www.costco.ca/w/-/qc/montreal/515"
     publisher: "Costco Wholesale Canada"
-    date: "2026-12-21"
+    date: "2026-12-27"
   - title: "Halifax, NS Warehouse"
     url: "https://www.costco.ca/w/-/ns/halifax/519"
     publisher: "Costco Wholesale Canada"
-    date: "2026-12-21"
+    date: "2026-12-27"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -144,19 +144,21 @@ The regular Business Centre week is Monday to Saturday, 7:00 a.m. to 7:00 p.m., 
 
 The Woodbridge, Ont. warehouse page shows Christmas Eve and New Year's Eve at 8:00 a.m. to 5:00 p.m., and Christmas Day and New Year's Day closed. The holiday rows print no year; the page was read on Dec. 21, 2026. Its regular warehouse hours are Monday to Friday, 9:00 a.m. to 8:30 p.m., and Saturday and Sunday, 9:00 a.m. to 7:00 p.m.
 
-The Woodbridge page has no row for Boxing Day, so those hours are not yet announced there. Other warehouses do list the day, and they differ (all read Dec. 21, 2026):
+The Woodbridge page has no row for Boxing Day, so those hours are not yet announced there. Other warehouse pages listed the day, and they differed. Boxing Day hours below were read on Dec. 21, 2026; New Year's Eve and New Year's Day hours were read on Dec. 27.
 
-| Warehouse page | Boxing Day, Dec. 26 | New Year's Day, Jan. 1 |
-|---|---|---|
-| Montreal, QC | 9:00 a.m. to 7:00 p.m. | Closed |
-| Halifax, NS | Closed | Closed |
-| Woodbridge, Ont. | Not listed | Closed |
+| Warehouse page | Boxing Day, Dec. 26 | New Year's Eve, Dec. 31 | New Year's Day, Jan. 1 |
+|---|---|---|---|
+| Montreal, QC | 9:00 a.m. to 7:00 p.m. | 8:00 a.m. to 5:00 p.m. | Closed |
+| Halifax, NS | Closed | 8:00 a.m. to 5:00 p.m. | Closed |
+| Woodbridge, Ont. | Not listed | 8:00 a.m. to 5:00 p.m. | Closed |
+
+All three pages list a 5:00 p.m. close on Thursday, Dec. 31, and show the warehouse closed on Friday, Jan. 1.
 
 No Canada-wide notice gives one Boxing Day time for every warehouse. Costco's annual report for fiscal 2026 counts 115 warehouses in Canada, and each has its own page, so hours vary by location. Look up yours on costco.ca before driving over. The [U.S. warehouse closures](/news/costco-holiday-hours-closures-2026-2027/) follow a separate list.
 
 ## Are Costco Canada gas stations open at Christmas?
 
-The Woodbridge, Ont. page lists its gas station as closed on Christmas Day and on New Year's Day, Jan. 1. Its regular gas hours are 6:00 a.m. to 9:30 p.m. Monday to Friday and 6:00 a.m. to 8:30 p.m. on Saturday and Sunday. Gas hours for Christmas Eve, Boxing Day and New Year's Eve are not listed there, and other locations may differ.
+The Woodbridge, Ont. page lists its gas station as closed on Christmas Day and on New Year's Day, Jan. 1. The Montreal warehouse page also lists its gas station as closed on New Year's Day. Woodbridge's regular gas hours are 6:00 a.m. to 9:30 p.m. Monday to Friday and 6:00 a.m. to 8:30 p.m. on Saturday and Sunday. Gas hours for Christmas Eve, Boxing Day and New Year's Eve are not listed there, and other locations may differ.
 
 ## When does Costco Business Centre reopen after New Year's Day?
 
