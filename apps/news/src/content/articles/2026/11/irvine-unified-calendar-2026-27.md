@@ -59,7 +59,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [santa-ana-unified-calendar-2026-27, capistrano-unified-calendar-2026-27, garden-grove-unified-calendar-2026-27]
+related: [santa-ana-unified-calendar-2026-27, capistrano-unified-calendar-2026-27, irvine-unified-calendar-2027-28-first-day-august-18]
 assets:
   overlay: true
   kicker: "Irvine Unified · 2026-27"

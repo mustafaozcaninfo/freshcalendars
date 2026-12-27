@@ -50,7 +50,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [northside-isd-calendar-2026-27-breaks, north-east-isd-calendar-2026-27-breaks, austin-isd-calendar-2026-27-holidays-breaks]
+related: [northside-isd-calendar-2026-27-breaks, north-east-isd-calendar-2026-27-breaks, comal-isd-calendar-2027-28-first-day-august-24]
 assets:
   overlay: true
   kicker: "Comal ISD · 2026-27 calendar"
