@@ -3,6 +3,7 @@ title: "Celtic Fixtures January 2027: 8 Games, Old Firm Jan. 3 at Noon"
 description: "Celtic play 8 games in January 2027, starting at Rangers on Jan. 3. UK, ET and PT kick-offs for all eight, UK TV and a free printable PDF."
 type: news
 publishedAt: "2026-12-26T19:00:00-05:00"
+updatedAt: "2026-12-27T09:23:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["celtic fixtures january 2027", "celtic fixtures", "celtic kick off times january", "celtic europa league january 2027 kick off"]
@@ -18,7 +19,7 @@ assets:
     group: scottish-football-2026-27
     title: "Celtic Fixtures, January 2027"
     subtitle: "Eight games in UK (GMT) and U.S. time zones, with a score box"
-    note: "Source: Scottish Professional Football League (SPFL) fixtures; Scottish Football Association (Scottish FA) TV selections; tntsports.co.uk match pages; Union of European Football Associations (UEFA). Fixtures are subject to change."
+    note: "Source: Scottish Professional Football League (SPFL) fixtures and TV selections; Scottish Football Association (Scottish FA) TV selections; tntsports.co.uk match pages; Union of European Football Associations (UEFA). Fixtures are subject to change."
     description: "Printable Celtic fixtures for January 2027: eight games with UK and U.S. kick-off times, TV picks and a score box."
     alt: "Printable Celtic fixtures sheet for January 2027 with UK and U.S. kick-off times, TV picks and a score box"
     data:
@@ -29,11 +30,11 @@ assets:
         - { start: "2027-01-13T19:45+00:00", tz: "Europe/London", title: "Celtic v Hibernian", detail: "Premiership, Celtic Park", src: 5, quote: "The match starts at 19:45 on 13 January 2027." }
         - { start: "2027-01-17T16:00+00:00", tz: "Europe/London", title: "Motherwell v Celtic", detail: "Scottish Cup, Fir Park", channel: "Premier Sports", src: 7, quote: "Sunday, 17 January 2027 (Kick-off 4pm) - Motherwell v Celtic, Fir Park | Live on Premier Sports" }
         - { start: "2027-01-21T21:00+01:00", title: "Celtic v Marseille", detail: "Europa League, Celtic Park", src: 12, quote: ["Matchday 7", "Thursday 21 January 2027", "Kick-offs are 21:00 unless stated; all times CET."] }
-        - { start: "2027-01-24T15:00+00:00", tz: "Europe/London", title: "St Mirren v Celtic", detail: "Premiership, St Mirren Park", src: 10, quote: "The match starts at 15:00 on 24 January 2027." }
+        - { start: "2027-01-24T15:00+00:00", tz: "Europe/London", title: "St Mirren v Celtic", detail: "Premiership, St Mirren Park", channel: "Sky Sports", src: 10, quote: "The match starts at 15:00 on 24 January 2027." }
         - { start: "2027-01-28T21:00+01:00", title: "Union SG v Celtic", detail: "Europa League, Den Dreef, Leuven", src: 12, quote: ["Matchday 8", "Thursday 28 January 2027", "Kick-offs are 21:00 unless stated; all times CET."] }
         - { start: "2027-01-31T15:00+00:00", tz: "Europe/London", title: "Celtic v Falkirk", detail: "Premiership, Celtic Park", src: 11, quote: "The match starts at 15:00 on 31 January 2027." }
       unconfirmed:
-        - { label: "TV for six of the eight games", why: "not yet announced" }
+        - { label: "TV for five of the eight games", why: "not yet announced" }
 hero:
   src: ../../../../assets/news/celtic-fixtures-january-2027-kick-off-times-tv/celtic-fixtures-january-2027-kick-off-times-tv.webp
   alt: "Celtic fixtures January 2027: Celtic Park seen from Whitevale across the East End of Glasgow"
@@ -96,6 +97,10 @@ sources:
     url: "https://www.uefa.com/uefaeuropaleague/news/02a8-2174cafa5bb6-82bbc20c9b92-1000--2026-27-europa-league-all-the-league-phase-fixtures/"
     publisher: "Union of European Football Associations (UEFA)"
     date: "2026-12-10"
+  - title: "Latest live TV selections"
+    url: "https://spfl.co.uk/news/latest-live-tv-selections-51541"
+    publisher: "Scottish Professional Football League (SPFL)"
+    date: "2026-11-27"
 internalLinks:
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
@@ -125,7 +130,7 @@ draft: false
 | Wed., Jan. 13 | Premiership | Celtic v Hibernian | Celtic Park | 19:45 | 2:45 p.m. | 11:45 a.m. | Not yet announced |
 | Sun., Jan. 17 | Scottish Cup, round 4 | Motherwell v Celtic | Fir Park | 16:00 | 11 a.m. | 8 a.m. | Premier Sports |
 | Thu., Jan. 21 | Europa League, matchday 7 | Celtic v Marseille | Celtic Park | 20:00 | 3 p.m. | 12 noon | Not yet announced |
-| Sun., Jan. 24 | Premiership | St Mirren v Celtic | St Mirren Park | 15:00 | 10 a.m. | 7 a.m. | Not yet announced |
+| Sun., Jan. 24 | Premiership | St Mirren v Celtic | St Mirren Park | 15:00 | 10 a.m. | 7 a.m. | Sky Sports |
 | Thu., Jan. 28 | Europa League, matchday 8 | Union SG v Celtic | Den Dreef, Leuven | 20:00 | 3 p.m. | 12 noon | Not yet announced |
 | Sun., Jan. 31 | Premiership | Celtic v Falkirk | Celtic Park | 15:00 | 10 a.m. | 7 a.m. | Not yet announced |
 
@@ -137,9 +142,9 @@ Rangers host Celtic at Ibrox on Sunday, Jan. 3 at 12 noon UK time. Rangers' June
 
 ## Celtic's other Premiership games in January
 
-Dundee visit Celtic Park on Saturday, Jan. 9 at 15:00. Hibernian follow on Wednesday, Jan. 13 at 19:45, a time the SPFL set in its Nov. 3, 2026 fixture update. Falkirk are the visitors on Sunday, Jan. 31 at 15:00. The one away league game after the derby is at St Mirren on Sunday, Jan. 24, also at 15:00.
+Dundee visit Celtic Park on Saturday, Jan. 9 at 15:00. Hibernian follow on Wednesday, Jan. 13 at 19:45, a time the SPFL set in its Nov. 3, 2026 fixture update. Falkirk are the visitors on Sunday, Jan. 31 at 15:00. The one away league game after the derby is at St Mirren on Sunday, Jan. 24, also at 15:00, live on Sky Sports per the SPFL's TV selections of Nov. 27, 2026.
 
-The times for Jan. 13, 24 and 31 come from match pages on tntsports.co.uk. A TV channel for those three games is not yet announced, and neither is one for the Dundee game.
+The times for Jan. 13 and 31 come from match pages on tntsports.co.uk. A TV channel for the Hibernian, Falkirk and Dundee games is not yet announced.
 
 ## Motherwell v Celtic in the Scottish Cup
 
@@ -151,4 +156,4 @@ Marseille come to Celtic Park on Thursday, Jan. 21, and Celtic visit Union SG at
 
 ## Celtic January 2027 fixtures printable PDF
 
-The free sheet lists all eight games with UK, ET, Central, Mountain and Pacific times, the two TV picks and a score box. Before January, Celtic play at Dundee United on Wednesday, Dec. 30 at 19:45 (2:45 p.m. ET); the [festive Premiership fixtures](/news/scottish-premiership-festive-fixtures-2026-kick-off-times-tv/) cover that round. Across town, see [Rangers' January 2027 fixtures](/news/rangers-fixtures-january-2027-kick-off-times-tv/). Keep the sheet with the [January 2027 printable calendar](/january-calendars.html) or note the dates on a [printable yearly calendar](/printable-yearly-calendar.html).
+The free sheet lists all eight games with UK, ET, Central, Mountain and Pacific times, the three TV picks and a score box. Before January, Celtic play at Dundee United on Wednesday, Dec. 30 at 19:45 (2:45 p.m. ET); the [festive Premiership fixtures](/news/scottish-premiership-festive-fixtures-2026-kick-off-times-tv/) cover that round. Across town, see [Rangers' January 2027 fixtures](/news/rangers-fixtures-january-2027-kick-off-times-tv/). Keep the sheet with the [January 2027 printable calendar](/january-calendars.html) or note the dates on a [printable yearly calendar](/printable-yearly-calendar.html).

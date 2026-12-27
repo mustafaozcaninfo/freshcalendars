@@ -1,9 +1,9 @@
 ---
 title: "Cheshire Oaks Christmas Opening Hours 2026: Boxing Day 8am-10pm"
-description: "Cheshire Oaks opens 8am-10pm on Boxing Day, Dec. 26, and closes Dec. 25. Day-by-day hours Dec. 21 to Jan. 3, with a free printable."
+description: "Cheshire Oaks is open 9am-6pm on New Year's Eve and New Year's Day; Lindt, M&S and Clogau Gold close Jan. 1. Boxing Day hours were 8am-10pm."
 type: news
 publishedAt: "2026-12-12T07:29:00-05:00"
-updatedAt: "2026-12-12T07:29:00-05:00"
+updatedAt: "2026-12-27T09:24:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["cheshire oaks christmas opening hours 2026", "cheshire oaks boxing day opening times", "cheshire oaks new year's day opening hours", "is cheshire oaks open on boxing day"]
@@ -43,9 +43,9 @@ assets:
         - cells: { date: "Fri., Dec. 25, Christmas Day", hours: "Closed", note: "Closed" }
           src: 1
           quote: "Friday 25 December (Christmas Day) | Closed"
-        - cells: { date: "Sat., Dec. 26, Boxing Day", hours: "8am - 10pm", note: "14 hours; longest day on the list" }
+        - cells: { date: "Sat., Dec. 26, Boxing Day", hours: "8am - 10pm", note: "Next, Mowgli's and Clogau Gold closed" }
           src: 1
-          quote: "Saturday 26 December (Boxing Day) | 8am - 10pm"
+          quote: "Saturday 26 December (Boxing Day) | 8am - 10pm | ** Please note: Next, Mowgli's & Clogau Gold will be closed on Boxing Day. M&S will be open from 9am to 9pm & Whitewall Atelier will be open from 9am to 6pm."
         - cells: { date: "Sun., Dec. 27", hours: "9am - 7pm", note: "Larger stores 11am - 5pm under Sunday Trading Laws" }
           src: 1
           quote: "Sunday 27 December | 9am - 7pm*"
@@ -61,9 +61,9 @@ assets:
         - cells: { date: "Thu., Dec. 31, New Year's Eve", hours: "9am - 6pm", note: "9 hours" }
           src: 1
           quote: "Thursday 31 December (News Year Eve) | 9am - 6pm"
-        - cells: { date: "Fri., Jan. 1, 2027, New Year's Day", hours: "9am - 6pm", note: "9 hours" }
+        - cells: { date: "Fri., Jan. 1, 2027, New Year's Day", hours: "9am - 6pm", note: "Lindt, M&S and Clogau Gold closed" }
           src: 1
-          quote: "Friday 1 January | 9am - 6pm"
+          quote: "Friday 1 January | 9am - 6pm | *** Please note: Lindt, M&S & Clogau Gold will be closed on New Years Day"
         - cells: { date: "Sat., Jan. 2", hours: "9am - 9pm", note: "12 hours" }
           src: 1
           quote: "Saturday 2 January | 9am - 9pm"
@@ -83,22 +83,25 @@ hero:
     author: "Photograph by Mike Peel (www.mikepeel.net)."
     authorUrl: "https://commons.wikimedia.org/wiki/User:Mike_Peel"
 summary:
-  - "Cheshire Oaks Designer Outlet in Ellesmere Port is open 8am-10pm on Boxing Day, Saturday, Dec. 26, 2026, according to McArthurGlen's Christmas Hours page."
-  - "Christmas Eve, Thursday, Dec. 24, is 9am-5pm, and the page lists Christmas Day, Friday, Dec. 25, as closed."
-  - "New Year's Eve, Dec. 31, and New Year's Day, Jan. 1, 2027, are both 9am-6pm."
+  - "Cheshire Oaks Designer Outlet in Ellesmere Port is open 9am-6pm on New Year's Eve, Dec. 31, and New Year's Day, Jan. 1, 2027, according to McArthurGlen; Lindt, M&S and Clogau Gold close on Jan. 1."
+  - "Boxing Day, Saturday, Dec. 26, was listed at 8am-10pm, with Next, Mowgli's and Clogau Gold closed."
+  - "Christmas Eve, Dec. 24, was listed at 9am-5pm and Christmas Day, Dec. 25, as closed."
   - "On Sundays, larger stores open 11am-5pm in line with Sunday Trading Laws, the page says."
 faq:
-  - q: "Is Cheshire Oaks open on Boxing Day 2026?"
-    a: "Yes. McArthurGlen lists 8am-10pm for Saturday, Dec. 26, 2026."
-  - q: "Is Cheshire Oaks open on Christmas Day 2026?"
+  - q: "Was Cheshire Oaks open on Boxing Day 2026?"
+    a: "McArthurGlen listed 8am-10pm for Saturday, Dec. 26, 2026. M&S was listed at 9am to 9pm and Whitewall Atelier at 9am to 6pm."
+  - q: "Was Cheshire Oaks open on Christmas Day 2026?"
     a: "No. The Christmas Hours page shows Friday, Dec. 25, as closed."
   - q: "What are Cheshire Oaks New Year's Day opening hours?"
-    a: "9am-6pm on Friday, Jan. 1, 2027, according to McArthurGlen."
+    a: "9am-6pm on Friday, Jan. 1, 2027, according to McArthurGlen. Lindt, M&S and Clogau Gold will be closed that day."
 sources:
   - title: "Christmas Hours, Cheshire Oaks Designer Outlet"
     url: "https://www.mcarthurglen.com/en/outlets/uk/designer-outlet-cheshire-oaks/whats-on/extended-hours/"
     publisher: "McArthurGlen"
     date: "2026-10-18"
+  - title: "Winter Sale, Cheshire Oaks Designer Outlet"
+    url: "https://www.mcarthurglen.com/en/outlets/uk/designer-outlet-cheshire-oaks/whats-on/winter-sale/"
+    publisher: "McArthurGlen"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -125,7 +128,7 @@ downloads:
 draft: false
 ---
 
-**Cheshire Oaks Designer Outlet in Ellesmere Port is open 8am-10pm on Boxing Day, Saturday, Dec. 26, 2026, and 9am-5pm on Christmas Eve, Thursday, Dec. 24, according to McArthurGlen's Christmas Hours page.** The same page lists Christmas Day, Friday, Dec. 25, as closed.
+**Cheshire Oaks Designer Outlet in Ellesmere Port is open 9am-6pm on New Year's Eve, Thursday, Dec. 31, and New Year's Day, Friday, Jan. 1, 2027, with Lindt, M&S and Clogau Gold closed on Jan. 1, according to McArthurGlen's Christmas Hours page.** For Boxing Day, Saturday, Dec. 26, the page listed 8am-10pm. Christmas Eve was 9am-5pm and Christmas Day closed.
 
 ## Cheshire Oaks hours, Dec. 21 to Jan. 3
 
@@ -138,25 +141,25 @@ The page, dated 18/10/26, lists every day from Monday, Dec. 21, 2026 to Sunday, 
 | Wed., Dec. 23 | 9am-9pm | 12 hours |
 | Thu., Dec. 24, Christmas Eve | 9am-5pm | 8 hours |
 | Fri., Dec. 25, Christmas Day | Closed | Closed |
-| **Sat., Dec. 26, Boxing Day** | **8am-10pm** | 14 hours; opens at 8am |
+| **Sat., Dec. 26, Boxing Day** | **8am-10pm** | Next, Mowgli's and Clogau Gold closed |
 | Sun., Dec. 27 | 9am-7pm | Larger stores 11am-5pm |
 | Mon., Dec. 28 | 9am-9pm | 12 hours |
 | Tue., Dec. 29 | 9am-9pm | 12 hours |
 | Wed., Dec. 30 | 9am-9pm | 12 hours |
 | Thu., Dec. 31, New Year's Eve | 9am-6pm | 9 hours |
-| Fri., Jan. 1, 2027, New Year's Day | 9am-6pm | 9 hours |
+| Fri., Jan. 1, 2027, New Year's Day | 9am-6pm | Lindt, M&S and Clogau Gold closed |
 | Sat., Jan. 2 | 9am-9pm | 12 hours |
 | Sun., Jan. 3 | 10am-7pm | Larger stores 11am-5pm |
 
-The page does not list hours for individual shops or restaurants. Check a store's own page before a trip, because its times may differ from the outlet's.
+The page names some store exceptions. For Boxing Day, it listed Next, Mowgli's and Clogau Gold as closed, M&S as open 9am to 9pm and Whitewall Atelier as open 9am to 6pm. Lindt, M&S and Clogau Gold will be closed on New Year's Day. Check a store's own page before a trip, because its times may differ from the outlet's.
 
-## Is Cheshire Oaks open on Boxing Day?
+## Was Cheshire Oaks open on Boxing Day?
 
-Yes. The page shows Saturday, Dec. 26, as 8am-10pm, the longest day on the list at 14 hours and the only day that starts at 8am. The page gives December hours of 9am-9pm on Saturdays, so Boxing Day opens an hour earlier and closes an hour later than a regular December Saturday. The page's own wording promotes "extened" hours, up to 60% less on gifts, over 18 cafes and restaurants, a winter village and a Ferris Wheel; it gives no times for the winter village or the Ferris Wheel.
+The page listed Saturday, Dec. 26, at 8am-10pm, the longest day on the list at 14 hours and the only day starting at 8am. That was an hour earlier and an hour later than the 9am-9pm it gives for December Saturdays. Next, Mowgli's and Clogau Gold were listed as closed, while M&S had 9am to 9pm and Whitewall Atelier 9am to 6pm.
 
-## Is Cheshire Oaks open on Christmas Day?
+## Was Cheshire Oaks open on Christmas Day?
 
-No. The page lists Friday, Dec. 25, as closed. It runs 9am-9pm on the Monday to Wednesday before, then drops to 9am-5pm on Christmas Eve. That is 4 hours earlier than the 9pm close the page gives for December weekdays.
+No. The page lists Friday, Dec. 25, as closed. Hours were 9am-9pm on the Monday to Wednesday before, then 9am-5pm on Christmas Eve, 4 hours earlier than the 9pm close the page gives for December weekdays.
 
 ## What are the Sunday hours and the Sunday Trading Laws note?
 
@@ -164,6 +167,10 @@ The outlet is listed at 9am-7pm on Sunday, Dec. 27, and 10am-7pm on Sunday, Jan.
 
 ## New Year's Eve and New Year's Day hours
 
-Thursday, Dec. 31, and Friday, Jan. 1, 2027, are both 9am-6pm, 3 hours shorter than the 9am-9pm of Dec. 28 to 30. Saturday, Jan. 2, returns to 9am-9pm. Print the [December 2026 calendar](/december-calendars.html) and the [January 2027 calendar](/january-calendars.html) next to the hours card to mark the days.
+Thursday, Dec. 31, and Friday, Jan. 1, 2027, are both 9am-6pm, 3 hours shorter than the 9am-9pm of Dec. 28 to 30. Lindt, M&S and Clogau Gold will be closed on Jan. 1. Saturday, Jan. 2, returns to 9am-9pm. Print the [December 2026 calendar](/december-calendars.html) and the [January 2027 calendar](/january-calendars.html) next to the hours card to mark the days.
+
+## Cheshire Oaks Winter Sale dates
+
+McArthurGlen's Winter Sale page runs the sale from Friday, Dec. 11, at 10am to Sunday, Jan. 31, at 8pm, with extra savings off outlet prices. It lists up to 50% off selected lines at Michael Kors and up to 50% off selected items at Adidas.
 
 For another outlet on the same dates, see the [London Designer Outlet hours story](/news/london-designer-outlet-christmas-opening-hours-2026/), the [Bicester Village story](/news/bicester-village-christmas-opening-hours-2026/) and the [Bridgend Designer Outlet story](/news/bridgend-designer-outlet-christmas-opening-hours-2026/).

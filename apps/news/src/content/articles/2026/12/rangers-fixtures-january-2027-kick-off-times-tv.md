@@ -1,8 +1,9 @@
 ---
 title: "Rangers Fixtures January 2027: 6 Games, Celtic at Ibrox Sun. Jan. 3"
-description: "Rangers play 6 games in January 2027, from Celtic on Jan. 3 to Aberdeen on Jan. 30. Kick-off times in UK, ET and PT, UK TV and a free printable PDF."
+description: "Rangers play 6 games in January 2027, from Celtic on Jan. 3 to Aberdeen on Jan. 29. Kick-off times in UK, ET and PT, UK TV and a free printable PDF."
 type: news
 publishedAt: "2026-12-26T19:02:00-05:00"
+updatedAt: "2026-12-27T09:23:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["rangers fixtures january 2027", "rangers fixtures", "rangers kick off times january", "rangers scottish cup ross county kick off"]
@@ -17,8 +18,8 @@ assets:
     slug: rangers-fixtures-january-2027
     group: scottish-football-2026-27
     title: "Rangers Fixtures, January 2027"
-    subtitle: "Five timed games in UK (GMT) and U.S. time zones, with a score box"
-    note: "Source: Scottish Professional Football League (SPFL), St Johnstone, Scottish Football Association (Scottish FA) and Sky Sports, read Dec. 26, 2026. U.S. zones are computed from UK times. Games can move for TV."
+    subtitle: "Six timed games in UK (GMT) and U.S. time zones, with a score box"
+    note: "Source: Scottish Professional Football League (SPFL), St Johnstone, Scottish Football Association (Scottish FA) and Rangers FC, read Dec. 27, 2026. U.S. zones are computed from UK times. Games can move for TV."
     description: "Printable Rangers fixtures for January 2027: kick-off times in the UK and four U.S. time zones, UK TV where announced and a score box."
     alt: "Printable Rangers fixtures sheet for January 2027 with UK and U.S. kick-off times, UK TV channels and a score box"
     data:
@@ -29,8 +30,8 @@ assets:
         - { start: "2027-01-13T20:00+00:00", tz: "Europe/London", title: "St Johnstone v Rangers", detail: "Premiership, McDiarmid Park", channel: "Sky Sports", src: 3, quote: "20:00, Wed 13 Jan 2027" }
         - { start: "2027-01-17T13:00+00:00", tz: "Europe/London", title: "Ross County v Rangers", detail: "Scottish Cup, Global Energy Stadium", channel: "Premier Sports", src: 5, quote: "Sunday, 17 January 2027 (Kick-off 1pm) - Ross County v Rangers, Global Energy Stadium | Live on Premier Sports" }
         - { start: "2027-01-23T15:00+00:00", tz: "Europe/London", title: "Rangers v St Johnstone", detail: "Premiership, Ibrox", src: 8, quote: "15:00, Sat 23 Jan 2027" }
+        - { start: "2027-01-29T20:00+00:00", tz: "Europe/London", title: "Aberdeen v Rangers", detail: "Premiership, Pittodrie", channel: "Sky Sports", src: 9, quote: ["Fri 29 Jan 2027", "20:00"] }
       unconfirmed:
-        - { label: "Sat., Jan. 30: Aberdeen v Rangers, Pittodrie", why: "SPFL has not yet confirmed the kick-off; TV picks for late January not yet announced" }
         - { label: "TV for Jan. 9 and Jan. 23", why: "not yet announced" }
 hero:
   src: ../../../../assets/news/rangers-fixtures-january-2027-kick-off-times-tv/rangers-fixtures-january-2027-kick-off-times-tv.webp
@@ -42,7 +43,7 @@ summary:
   - "Rangers have six games in January 2027: five in the Scottish Premiership and one in the Scottish Cup."
   - "Celtic visit Ibrox on Sunday, Jan. 3 at 12:00 UK time (7 a.m. ET), live on Sky Sports."
   - "The Scottish Cup fourth round tie at Ross County is Sunday, Jan. 17 at 1pm UK (8 a.m. ET) on Premier Sports."
-  - "Aberdeen v Rangers on Saturday, Jan. 30 has no confirmed kick-off, and the date could move for TV."
+  - "Aberdeen v Rangers at Pittodrie is Friday, Jan. 29 at 20:00 UK time (3 p.m. ET), live on Sky Sports."
 faq:
   - q: "Why is Rangers v Celtic on Jan. 3 and not Jan. 2?"
     a: "Rangers' June 18, 2026 fixture release had the match on Saturday, Jan. 2. The festive TV selections of the Scottish Professional Football League (SPFL) then moved it to Sunday, Jan. 3 for Sky Sports."
@@ -70,9 +71,10 @@ sources:
     url: "https://www.scottishfa.co.uk/en/news/scottish-gas-mens-scottish-cup-television-selections-confirmed-for-fourth-round-weekend"
     publisher: "Scottish Football Association (Scottish FA)"
     date: "2026-12-04"
-  - title: "Aberdeen Scottish Premiership 2026-27 fixtures and schedule"
-    url: "https://www.skysports.com/football/news/11789/13551057/aberdeen-scottish-premiership-2026-27-fixtures-and-schedule"
-    publisher: "Sky Sports"
+  - title: "Latest live TV selections"
+    url: "https://spfl.co.uk/news/latest-live-tv-selections-51541"
+    publisher: "Scottish Professional Football League (SPFL)"
+    date: "2026-11-27"
   - title: "Rangers Men's Scottish Premiership Fixtures Released For 2026/27"
     url: "https://www.rangers.co.uk/article/rangers-mens-scottish-premiership-fixtures-released-for-2026-27/2Dxpir6jl1hi1IYBbFU6kM"
     publisher: "Rangers FC"
@@ -80,6 +82,9 @@ sources:
   - title: "Rangers v St Johnstone match centre"
     url: "https://www.perthstjohnstonefc.co.uk/match/rangers-v-st-johnstone-2/"
     publisher: "St Johnstone FC"
+  - title: "Men Fixtures"
+    url: "https://www.rangers.co.uk/fixture/list/65"
+    publisher: "Rangers FC"
 internalLinks:
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
@@ -109,13 +114,13 @@ draft: false
 | Wed., Jan. 13 | St Johnstone v Rangers, McDiarmid Park | Premiership | 20:00 | 3 p.m. | 12 noon | Sky Sports |
 | Sun., Jan. 17 | Ross County v Rangers, Global Energy Stadium | Scottish Cup | 13:00 | 8 a.m. | 5 a.m. | Premier Sports |
 | Sat., Jan. 23 | Rangers v St Johnstone, Ibrox | Premiership | 15:00 | 10 a.m. | 7 a.m. | Not yet announced |
-| Sat., Jan. 30 | Aberdeen v Rangers, Pittodrie | Premiership | Not yet announced | Not yet announced | Not yet announced | Not yet announced |
+| Fri., Jan. 29 | Aberdeen v Rangers, Pittodrie | Premiership | 20:00 | 3 p.m. | 12 noon | Sky Sports |
 
 UK times are Greenwich Mean Time (GMT); ET is five hours behind and PT eight. All Scottish fixtures are subject to change for TV.
 
 ## Which Rangers games in January are on TV?
 
-Three have a UK broadcaster. Sky Sports shows Celtic at Ibrox on Jan. 3, a pick in the SPFL's festive TV selections, and St Johnstone v Rangers on Jan. 13, set out in the SPFL's Nov. 3, 2026 fixture update. Premier Sports has the cup tie on Jan. 17. No broadcaster has been announced for Jan. 9, Jan. 23 or Jan. 30.
+Four have a UK broadcaster. Sky Sports shows Celtic at Ibrox on Jan. 3, a pick in the SPFL's festive TV selections, and St Johnstone v Rangers on Jan. 13, set out in the SPFL's Nov. 3, 2026 fixture update. Premier Sports has the cup tie on Jan. 17, and Sky Sports has Aberdeen v Rangers on Jan. 29. No broadcaster has been announced for Jan. 9 or Jan. 23.
 
 The [Old Firm derby guide](/news/old-firm-derby-january-3-2027-rangers-celtic-kick-off-time-sky/) covers the Jan. 3 match, including its move from the Saturday.
 
@@ -125,8 +130,8 @@ The fourth round tie at the Global Energy Stadium in Dingwall kicks off at 1pm U
 
 ## When is Aberdeen v Rangers at Pittodrie?
 
-Sky Sports' Aberdeen fixture list for 2026-27 has Rangers at Pittodrie on Saturday, Jan. 30. The SPFL has not yet confirmed the kick-off, and TV picks for late January are not yet announced. The date could move for TV.
+Aberdeen v Rangers kicks off at 20:00 UK time (3 p.m. ET, 12 noon PT) on Friday, Jan. 29, live on Sky Sports, according to the SPFL's live TV selections dated Nov. 27, 2026. Rangers FC's fixture list has the same date and time.
 
 ## Rangers January 2027 fixtures PDF
 
-The free "Rangers Fixtures, January 2027" sheet has the five timed games with UK, ET, Central, Mountain and Pacific kick-offs, UK TV where announced and a score box. The Aberdeen game is noted as awaiting a kick-off time. Print it with the [January 2027 printable calendar](/january-calendars.html), or copy the dates into a [printable weekly calendar](/printable-weekly-calendar.html).
+The free "Rangers Fixtures, January 2027" sheet has all six games with UK, ET, Central, Mountain and Pacific kick-offs, UK TV where announced and a score box. Print it with the [January 2027 printable calendar](/january-calendars.html), or copy the dates into a [printable weekly calendar](/printable-weekly-calendar.html).
