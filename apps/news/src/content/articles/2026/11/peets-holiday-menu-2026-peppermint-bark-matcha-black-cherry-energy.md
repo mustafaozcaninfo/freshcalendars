@@ -4,8 +4,8 @@ description: "Peet's holiday menu began Nov. 4, 2026, two days earlier than in 2
 type: news
 publishedAt: "2026-11-23T08:40:00-05:00"
 updatedAt: "2026-11-23T08:40:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["peet's holiday menu 2026", "peet's holiday drinks 2026", "peet's peppermint mocha 2026", "peet's holiday blend 2026"]
 dateline: "Emeryville, Calif."
 assets:

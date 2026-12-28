@@ -5,8 +5,8 @@ type: news
 dateline: "London"
 publishedAt: "2026-11-21T18:37:00-05:00"
 updatedAt: "2026-11-21T18:37:00-05:00"
-authors: [christina-gerland]
-category: uk-canada
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["pizza express christmas menu 2026", "pizzaexpress christmas menu", "pizza express christmas 2 for 20", "pizza express christmas menu end date"]
 assets:
   overlay: true

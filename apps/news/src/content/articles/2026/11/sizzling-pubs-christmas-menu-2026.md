@@ -5,8 +5,8 @@ type: news
 dateline: "London"
 publishedAt: "2026-11-23T18:35:00-05:00"
 updatedAt: "2026-11-23T18:35:00-05:00"
-authors: [christina-gerland]
-category: uk-canada
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["sizzling pubs christmas menu 2026", "sizzling pubs christmas day menu", "sizzling pubs festive menu price", "sizzling pubs christmas deposit"]
 assets:
   overlay: true

@@ -4,8 +4,8 @@ description: "Dunkin' new menu starts Wednesday, Dec. 30, 2026, with Banana Milk
 type: news
 publishedAt: "2026-12-23T08:47:00-05:00"
 updatedAt: "2026-12-23T08:47:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["dunkin new menu december 30 2026", "dunkin banana menu", "dunkin winter menu 2027", "dunkin protein dairy"]
 assets:
   overlay: false

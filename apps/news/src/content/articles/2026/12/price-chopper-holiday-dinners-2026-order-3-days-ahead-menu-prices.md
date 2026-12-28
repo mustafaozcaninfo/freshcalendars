@@ -3,8 +3,8 @@ title: "Price Chopper Christmas Dinner 2026: 3 Days' Notice, Menu Prices"
 description: "Price Chopper holiday dinners need an online order 3 days ahead; menu items list $14.99 to $49.99. Order-by dates, price per person and a free printable."
 type: news
 publishedAt: "2026-12-19T14:42:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["price chopper christmas dinner 2026", "market 32 holiday dinner", "price chopper holiday dinner menu prices", "price chopper turkey dinner 2026"]
 assets:
   overlay: true

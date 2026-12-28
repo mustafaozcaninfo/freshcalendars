@@ -4,8 +4,8 @@ description: "Caribou Coffee's 2026 holiday menu began Nov. 2 with a new Cookie 
 type: news
 publishedAt: "2026-11-04T15:05:00-05:00"
 updatedAt: "2026-11-04T15:05:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["caribou holiday menu 2026", "caribou cookie butter white mocha", "caribou ho ho mint mocha 2026", "caribou coffee holiday drinks 2026"]
 dateline: "Minneapolis"
 assets:

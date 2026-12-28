@@ -4,8 +4,8 @@ description: "McDonald's Home Alone Meal starts Tue., Dec. 1 in the US, with 4 c
 type: news
 publishedAt: "2026-11-29T02:39:00-05:00"
 updatedAt: "2026-11-29T02:39:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["mcdonalds home alone meal", "mcdonalds home alone meal price", "mcdonalds home alone socks", "when does the home alone meal come out"]
 assets:
   overlay: true

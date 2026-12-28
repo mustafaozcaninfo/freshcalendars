@@ -65,7 +65,10 @@ check("01-ADS-CENTER", "One top ad under the breadcrumb (stories: plus one fixed
     const heads = [...main.matchAll(/<aside class="ad-slot ad-slot--head"[^>]*>/g)];
     if (heads.length > 1) return `${heads.length} headline units (max 1)`;
     if (heads.length && !isArticle(h)) return "headline unit outside a story";
-    if (heads.length && (!/aria-label="Advertisement"/.test(heads[0][0]) || !/<\/h1>\s*$/.test(main.slice(0, heads[0].index)))) return "headline unit unlabeled or not right under the H1";
+    // Answer-first stories (layout test of 2026-12-28, data-layout="b") carry it after the answer
+    // block instead: the lede and the body up to its first table come before any ad but the banner.
+    const underH1 = (i) => /<\/h1>\s*$/.test(main.slice(0, i)) || (/data-layout="b"/.test(main) && /<div class="prose-answer prose-news"[\s\S]*<\/div>\s*$/.test(main.slice(0, i)));
+    if (heads.length && (!/aria-label="Advertisement"/.test(heads[0][0]) || !underH1(heads[0].index))) return "headline unit unlabeled or not right under the H1 (or the answer block)";
     if (heads.length && /<meta name="robots" content="noindex/.test(h)) return "ads on a policy or noindex page";
     const ads = [...main.matchAll(/<aside class="ad-slot[^"]*"[^>]*>/g)].filter((m) => !/ad-slot--(banner|head)/.test(m[0]));
     const stray = (main.match(/<ins class="adsbygoogle/g) ?? []).length - ads.length - banners.length - heads.length;
@@ -93,7 +96,9 @@ check("01-ADS-CENTER", "One top ad under the breadcrumb (stories: plus one fixed
       // Centerpiece: H1, lede, hero, key points and the first two prose sections stay unbroken.
       const prose = main.indexOf('<div class="prose-news');
       if (prose < 0 || first < prose) return "ad before the story body";
-      const h2s = (main.slice(prose, first).match(/<h2[\s>]/g) ?? []).length;
+      // On an answer-first story the first sections sit in the answer block above the hero.
+      const answer = main.indexOf('<div class="prose-answer prose-news');
+      const h2s = (main.slice(answer >= 0 && answer < prose ? answer : prose, first).match(/<h2[\s>]/g) ?? []).length;
       if (first < main.indexOf("</div>", prose) && h2s < 2) return `in-article ad after only ${h2s} section(s)`;
     } else {
       // Listings: the H1, lede and the first content block come before any ad.
@@ -330,7 +335,7 @@ check("04-NO-ORPHANS", "Zero orphan pages; every page reachable from /news/ (§0
 check("04-TOPIC-FOCUS", "Articles stay inside the declared source context (calendar/holiday/date categories) (§04 l.1010-1015)", () =>
   each(articleUrls, (u, h) => {
     const sec = nodes(h).find((n) => /NewsArticle$/.test(n["@type"]))?.articleSection;
-    return ["Holidays", "Time Change", "School Calendars", "Retail Dates", "Sky Events", "UK & Canada", "Planning", /* owner decision 2026-10-20 */ "Puzzles", /* split out of Planning 2026-10-23 */ "Elections", "Calendar Guides", /* owner decision 2026-10-29 */ "Sports", /* owner decision 2026-10-30 */ "Entertainment", /* split out of Planning, Retail Dates and Entertainment 2026-11-01; owner approves by merging the PR */ "Money & Benefits", "Gaming & Tech"].includes(sec) ? null : `section=${sec}`;
+    return ["Holidays", "Time Change", "School Calendars", "Retail Dates", /* owner decision 2026-12-28 */ "Food & Menus", "Sky Events", "UK & Canada", "Planning", /* owner decision 2026-10-20 */ "Puzzles", /* split out of Planning 2026-10-23 */ "Elections", "Calendar Guides", /* owner decision 2026-10-29 */ "Sports", /* owner decision 2026-10-30 */ "Entertainment", /* split out of Planning, Retail Dates and Entertainment 2026-11-01; owner approves by merging the PR */ "Money & Benefits", "Gaming & Tech"].includes(sec) ? null : `section=${sec}`;
   }));
 
 // ── 05/08 Schema rules ─────────────────────────────────────────────────────
@@ -453,8 +458,7 @@ warn("03-VELOCITY", "Busy publishing week: more than 150 stories in a 7-day wind
   return worst <= 150 ? [] : [`${worst} stories in the busiest 7 days`];
 });
 /** The story body up to its own closing </div>; a lazy match stopped at the first nested div and skipped most of some stories. */
-const proseOf = (h) => {
-  const start = h.search(/<div class="prose-news[^>]*>/);
+const divAt = (h, start) => {
   if (start < 0) return "";
   const open = h.indexOf(">", start) + 1;
   let depth = 1;
@@ -464,6 +468,9 @@ const proseOf = (h) => {
   }
   return h.slice(open);
 };
+// The story body; on an answer-first story (data-layout="b") its first part sits above the hero in
+// its own block, so both blocks are read in page order.
+const proseOf = (h) => `${divAt(h, h.search(/<div class="prose-answer prose-news"[^>]*>/))} ${divAt(h, h.search(/<div class="prose-news[^>]*>/))}`.trim();
 const plain = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#39;|&apos;/g, "'").replace(/&amp;/g, "&").replace(/&[a-z#0-9]+;/g, " ").replace(/\s+/g, " ").trim();
 
 check("01-HEADING-ORDER", "Logical heading hierarchy, no skipped levels inside <main> (§01 l.315, §08 l.2601)", () =>

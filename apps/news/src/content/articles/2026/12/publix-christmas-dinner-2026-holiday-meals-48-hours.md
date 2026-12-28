@@ -4,8 +4,8 @@ description: "Publix said to order holiday dinners at least 48 hours ahead, so D
 type: news
 publishedAt: "2026-12-02T14:50:00-05:00"
 updatedAt: "2026-12-25T03:56:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["publix christmas dinner 2026", "publix holiday dinner order", "publix christmas dinner order deadline", "publix ham dinner feeds 8"]
 dateline: "New York"
 assets:

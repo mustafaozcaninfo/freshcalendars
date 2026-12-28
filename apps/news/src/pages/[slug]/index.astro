@@ -57,6 +57,22 @@ interface Props { article: Article; all: Article[] }
 const { article, all } = Astro.props;
 const d = article.data;
 const { Content, headings, remarkPluginFrontmatter } = await render(article);
+// Answer-first layout test (owner's decision, Dec. 28, 2026; docs/desk/site-review-2026-12-28.md).
+// On a phone the main table started on the seventh screen and readers scroll about four, so for
+// half of the stories (even character sum of the slug, a fixed half that the desk can compare with
+// the other in the beacon and in AdSense by URL) the body up to its first table follows the byline,
+// and the headline ad, hero and key points come after it. Stories without an early table, with
+// images or tools in the body, and puzzle pages keep the usual order.
+const bodyHtml = (article as { rendered?: { html?: string } }).rendered?.html ?? "";
+const answerFirst = ((): [string, string] | null => {
+  if ([...article.id].reduce((s, c) => s + c.charCodeAt(0), 0) % 2 !== 0 || d.category.id === "puzzles") return null;
+  if (!bodyHtml || /__ASTRO_IMAGE_|<script|tool-out|<img/.test(bodyHtml)) return null;
+  const open = bodyHtml.indexOf('<figure class="table-scroll"');
+  const end = open < 0 || open > 9000 ? -1 : bodyHtml.indexOf("</figure>", open);
+  // The mid-article ad the Markdown pipeline places is dropped when it falls inside the answer
+  // block: nothing but the banner comes before the answer, and the headline ad follows it at once.
+  return end < 0 ? null : [bodyHtml.slice(0, end + 9).replace(/<aside class="ad-slot[^"]*ad-slot--mid"[\s\S]*?<\/aside>/g, ""), bodyHtml.slice(end + 9)];
+})();
 // Daily puzzle pages: searchers come for a hint or the answer, so both are one tap from the top,
 // above the byline and hero (the same targets as the shortcut bar in the story body).
 const puzzleJump = puzzleOf(article.id) ? (() => {
@@ -178,7 +194,7 @@ const puzzleDay = pzThis ? {
   <NewsBar section={category.id} />
   {showAds && <AdSlot unit={7} variant="banner" />}
   <div class="article-layout" data-cat={category.id}>
-  <article class="news-wrap article">
+  <article class="news-wrap article" data-layout={answerFirst ? "b" : "a"}>
     <Breadcrumb items={[
       { name: "Home", href: "/" },
       { name: "News", href: "/news/" },
@@ -187,7 +203,7 @@ const puzzleDay = pzThis ? {
     ]} />
     <p class="kicker" data-cat={category.id}><a href={categoryPath(category.id)}>{category.data.name}</a></p>
     <h1 class={d.title.length > 80 ? "long" : undefined}>{d.title}</h1>
-    {showAds && <AdSlot unit={8} variant="head" />}
+    {showAds && !answerFirst && <AdSlot unit={8} variant="head" />}
     <p class="news-lede">{d.description}</p>
     {puzzleJump.length > 0 && (
       <nav class="pz-jump" aria-label="Jump to">
@@ -202,6 +218,8 @@ const puzzleDay = pzThis ? {
     />
     <ShareBar url={absNewsUrl(articlePath(article.id))} title={d.title} image={shareImage} compact />
     </div>
+    {answerFirst && <div class="prose-answer prose-news" set:html={answerFirst[0]} />}
+    {showAds && answerFirst && <AdSlot unit={8} variant="head" />}
     <Hero src={d.hero.src} alt={d.hero.alt} title={d.hero.title ?? d.title} caption={d.hero.caption} credit={d.hero.credit} license={d.hero.license} />
     {showAds && <AdSlot unit={6} variant="top" />}
     <KeyPoints points={d.summary} />
@@ -209,7 +227,7 @@ const puzzleDay = pzThis ? {
     <PrintableTeaser items={d.downloads} />
     <Toc headings={headings} />
     <div class="prose-news">
-      <Content />
+      {answerFirst ? <Fragment set:html={answerFirst[1]} /> : <Content />}
     </div>
     <ReadNext items={puzzleDay ? puzzleDay.links.slice(0, 4) : related.slice(0, 3)} label={puzzleDay ? "More puzzles for this date" : "Read next"} />
     <DownloadGrid items={d.downloads} pageUrl={absNewsUrl(articlePath(article.id))} />
@@ -247,7 +265,7 @@ const puzzleDay = pzThis ? {
       // Reading progress (transform only, no layout work), the current section in the sidebar and
       // the section bar. The bar shows once the first section heading passes under the header and
       // hides after the story body; the current section is the last heading above 30% of the screen.
-      const bar = document.querySelector(".progress span"), body = document.querySelector(".prose-news");
+      const bar = document.querySelector(".progress span"), body = document.querySelector(".prose-news:not(.prose-answer)");
       // "Read next" (ReadNext.astro) goes in front of the second section heading; a story with
       // fewer than three sections keeps it under the body.
       const rn = document.querySelector("[data-read-next]"), rh = document.querySelectorAll(".prose-news > h2");
@@ -382,7 +400,7 @@ const puzzleDay = pzThis ? {
       if (sf) {
         const sel = sf.querySelector("select"), out = sf.querySelector(".tool-out");
         for (const n of Object.values(AB).sort()) sel.add(new Option(n, n));
-        const body = document.querySelector(".prose-news");
+        const body = document.querySelector(".prose-news:not(.prose-answer)");
         const names = (text, st) => {
           const t = st === "Virginia" ? text.replace(/West Virginia/g, "") : text;
           return new RegExp("(^|[^A-Za-z])" + st + "(?![A-Za-z])").test(t);
@@ -466,7 +484,7 @@ const puzzleDay = pzThis ? {
       // the team's PDF from data-pdf and an .ics file of the dated games. "Not set" rows stay undated.
       const nt = document.querySelector("[data-nfl-team]");
       if (nt) {
-        const body = document.querySelector(".prose-news"), out = nt.querySelector(".tool-out"), sel = nt.querySelector("select");
+        const body = document.querySelector(".prose-news:not(.prose-answer)"), out = nt.querySelector(".tool-out"), sel = nt.querySelector("select");
         const year0 = +nt.dataset.year;
         const at = (day, time) => {
           const d = /([A-Z][a-z]+)\.? (\d{1,2})/.exec(day), t = /^(\d{1,2})(?::(\d\d))? ([ap])\.m\./.exec(time);
@@ -844,6 +862,7 @@ const puzzleDay = pzThis ? {
 .article{padding-top:28px}
 .article h1,.article h1.long{font-size:36px;line-height:1.14;letter-spacing:-.035em;max-width:26ch}
 .article .news-lede{font-size:21px;line-height:1.5;color:var(--ink)}
+.article .prose-answer{margin-bottom:1.4rem}
 .article .kicker{font-size:13px;margin-bottom:10px}
 .article :global(figure.hero){padding:0!important;background:transparent!important;border:0;margin-bottom:24px}
 .article :global(figure.hero img){border-radius:var(--r-xl);width:100%;height:auto}

@@ -4,8 +4,8 @@ description: "The Sonic holiday menu 2026 went nationwide Nov. 2 after an Oct. 2
 type: news
 publishedAt: "2026-11-05T16:35:00-05:00"
 updatedAt: "2026-11-05T16:35:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["sonic holiday menu 2026", "sonic santa slush float", "sonic christmas menu 2026", "sonic smoked gouda bacon smasher"]
 assets:
   overlay: true

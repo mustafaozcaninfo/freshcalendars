@@ -4,8 +4,8 @@ description: "Cracker Barrel's Thanksgiving Heat & Serve pickup runs Nov. 21 thr
 type: news
 publishedAt: "2026-11-04T15:08:00-05:00"
 updatedAt: "2026-11-04T15:08:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["cracker barrel holiday menu 2026", "cracker barrel thanksgiving dinner to go 2026", "cracker barrel heat and serve 2026", "cracker barrel christmas dinner to go"]
 assets:
   overlay: false

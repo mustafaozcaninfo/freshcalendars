@@ -5,8 +5,8 @@ type: news
 dateline: "London"
 publishedAt: "2026-11-04T14:57:00-05:00"
 updatedAt: "2026-11-17T09:25:00-05:00"
-authors: [christina-gerland]
-category: uk-canada
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["christmas menu 2026 uk", "festive menus 2026", "when do christmas menus start uk 2026", "burger king christmas menu uk 2026", "wetherspoons christmas menu 2026"]
 assets:
   overlay: true

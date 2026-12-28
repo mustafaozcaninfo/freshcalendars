@@ -4,8 +4,8 @@ description: "The Fresh Market's next-day rule puts a Dec. 31 pickup order at 2 
 type: news
 publishedAt: "2026-12-23T06:30:00-05:00"
 updatedAt: "2026-12-23T06:30:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["fresh market new years eve platters", "the fresh market little big meal december 26", "fresh market party platters prices", "fresh market catering order by 2 pm"]
 assets:
   overlay: true

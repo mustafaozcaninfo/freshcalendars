@@ -4,8 +4,8 @@ description: "Bob Evans says pre-order a Christmas Farmhouse Feast by Dec. 24. E
 type: news
 publishedAt: "2026-12-13T20:51:00-05:00"
 updatedAt: "2026-12-13T20:51:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["bob evans christmas dinner 2026", "bob evans farmhouse feast christmas", "bob evans christmas eve hours 2026", "bob evans open christmas day"]
 assets:
   overlay: true

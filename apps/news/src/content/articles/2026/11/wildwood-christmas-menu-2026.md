@@ -5,8 +5,8 @@ type: news
 dateline: "London"
 publishedAt: "2026-11-23T06:10:00-05:00"
 updatedAt: "2026-11-23T06:10:00-05:00"
-authors: [christina-gerland]
-category: uk-canada
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["wildwood christmas menu 2026", "wildwood festive menu", "wildwood christmas set menu price", "wildwood christmas booking deposit"]
 assets:
   overlay: true
