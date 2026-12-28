@@ -1,5 +1,6 @@
 [
   { "date": "2026-12-24", "label": "Cribbs Causeway mall closes at 5pm on Christmas Eve" },
   { "date": "2026-12-26", "label": "Cribbs Causeway mall open 10am to 6pm on Boxing Day" },
-  { "date": "2026-12-31", "label": "Cribbs Causeway mall closes at 5pm on New Year's Eve" }
+  { "date": "2026-12-31", "label": "Cribbs Causeway mall closes at 5pm on New Year's Eve" },
+  { "date": "2027-01-01", "label": "Cribbs Causeway mall closed on New Year's Day" }
 ]
