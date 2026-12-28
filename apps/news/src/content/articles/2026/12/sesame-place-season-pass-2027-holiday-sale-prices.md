@@ -3,7 +3,7 @@ title: "Sesame Place Season Pass 2027: Holiday Sale From $103.50"
 description: "Sesame Place 2027 season passes start at $103.50 in San Diego and $126 in Langhorne. See both parks' sale prices, monthly plans and a free printable sheet."
 type: news
 publishedAt: "2026-12-24T08:54:00-05:00"
-updatedAt: "2026-12-24T08:54:00-05:00"
+updatedAt: "2026-12-28T16:39:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["sesame place season pass 2027", "sesame place holiday sale", "sesame place season pass price", "sesame place san diego season pass"]
@@ -59,7 +59,7 @@ summary:
   - "Sesame Place Philadelphia in Langhorne lists five 2027 passes from $126 to $213 with a Holiday Sale label."
   - "Sesame Place San Diego lists the SoCal Pass at $103.50, Silver at $126, Gold at $153, Platinum at $234 and a 2-Park pass at $209.99."
   - "Neither park's season pass page, read Dec. 24, 2026, gives an end date for the sale."
-  - "The Philadelphia event page says the park is closed Thursday, Dec. 24, because of extreme weather."
+  - "The Philadelphia park was closed Thursday, Dec. 24, for extreme weather, and its event page says it is closed Monday, Dec. 28, because of a nor'easter."
 faq:
   - q: "When does the Sesame Place Holiday Sale end?"
     a: "Neither the Philadelphia nor the San Diego season pass page posted an end date when read on Dec. 24, 2026."
@@ -138,9 +138,9 @@ The [San Diego page](https://sesameplace.com/san-diego/season-pass) puts the sav
 
 Each monthly plan adds up to its sale price: six payments on the Langhorne tiers that offer one, nine on the San Diego Silver, Gold and Platinum passes. The Philadelphia page offers EZpay at a 0% annual percentage rate (APR) "for 5 mos.," with one payment due at purchase and five more after it.
 
-## A Very Furry Christmas dates and the Dec. 24 closure in Langhorne
+## A Very Furry Christmas dates and the weather closures in Langhorne
 
-The [Christmas event page](https://sesameplace.com/philadelphia/events/a-very-furry-christmas/) lists A Very Furry Christmas for "November 14 - January 3, Select Dates," which puts the last day on Sunday, Jan. 3, 2027. The same page says: "Due to extreme weather in area the park will be closed on Thursday, December 24th."
+The [Christmas event page](https://sesameplace.com/philadelphia/events/a-very-furry-christmas/) lists A Very Furry Christmas for "November 14 - January 3, Select Dates," which puts the last day on Sunday, Jan. 3, 2027. On Dec. 24 the same page said: "Due to extreme weather in area the park will be closed on Thursday, December 24th." Read again on Dec. 28, it said the park would be closed on Monday, Dec. 28, because of a nor'easter, so check the park's site before any visit through Jan. 3.
 
 Two other holiday dates are listed there:
 

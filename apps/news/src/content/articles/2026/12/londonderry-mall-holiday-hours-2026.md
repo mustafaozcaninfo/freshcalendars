@@ -3,7 +3,7 @@ title: "Londonderry Mall Holiday Hours 2026: Boxing Day 9 a.m. to 7 p.m."
 description: "Londonderry Mall in Edmonton is closed Dec. 25, open Boxing Day 9 a.m. to 7 p.m. and New Year's Day noon to 5. Day-by-day table and a free printable."
 type: news
 publishedAt: "2026-12-13T06:20:00-05:00"
-updatedAt: "2026-12-13T06:20:00-05:00"
+updatedAt: "2026-12-28T16:34:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["londonderry mall holiday hours 2026", "londonderry mall boxing day hours", "londonderry mall new year's day hours", "londonderry mall christmas eve hours"]
@@ -19,7 +19,7 @@ assets:
     group: londonderry-mall-holiday-hours-2026
     title: "Londonderry Mall Holiday Hours 2026: Dec. 20 to Jan. 3"
     subtitle: "Posted holiday hours plus the regular hours that apply on the other days"
-    note: "Source: Londonderry Mall, Contact & Directions and home page (read Dec. 13, 2026). Stores can have their own hours. Weekdays are computed; regular-hours rows are the weekly schedule."
+    note: "Source: Londonderry Mall, Contact & Directions and home page (read Dec. 28, 2026). Stores can have their own hours. Weekdays are computed; regular-hours rows are the weekly schedule."
     description: "One-page Londonderry Mall holiday hours card for 2026: Dec. 20 to Jan. 3 with Christmas Eve, Boxing Day and New Year's times and space for your store."
     alt: "Printable Londonderry Mall holiday hours 2026 table: Christmas Eve, closed Dec. 25, Boxing Day Dec. 26, New Year's Eve, New Year's Day"
     data:
@@ -61,9 +61,9 @@ assets:
         - cells: { date: "Wed., Dec. 30", hours: "10 a.m. to 9 p.m.", tag: "Regular hours" }
           src: 2
           quote: "Mon-Fri 10AM - 9PM"
-        - cells: { date: "Thu., Dec. 31", hours: "Closes 5 p.m. (posted opening time is a misprint)", tag: "New Year's Eve" }
+        - cells: { date: "Thu., Dec. 31", hours: "10 a.m. to 5 p.m.", tag: "New Year's Eve" }
           src: 1
-          quote: "New Years Eve THURSDAY, DEC 31 10:00PM - 5:00PM"
+          quote: "New Years Eve THURSDAY, DEC 31 10:00AM - 5:00PM"
         - cells: { date: "Fri., Jan. 1, 2027", hours: "12 p.m. to 5 p.m.", tag: "New Year's Day" }
           src: 1
           quote: "New Years Day FRIDAY, JAN 1 12:00PM - 5:00PM"
@@ -88,12 +88,12 @@ hero:
 summary:
   - "Londonderry Mall in Edmonton is closed Friday, Dec. 25, 2026, and open Saturday, Dec. 26, Boxing Day, from 9 a.m. to 7 p.m."
   - "New Year's Day, Friday, Jan. 1, 2027, runs noon to 5 p.m.; Christmas Eve, Thursday, Dec. 24, runs 10 a.m. to 5 p.m."
-  - "The mall's page lists New Year's Eve as closing at 5 p.m., but its opening time reads 10:00PM, a misprint, so check before going early."
+  - "New Year's Eve, Thursday, Dec. 31, runs 10 a.m. to 5 p.m., four hours short of a regular Thursday; stores can keep their own hours."
 faq:
   - q: "Is Londonderry Mall open on Boxing Day 2026?"
     a: "Yes. The mall lists Saturday, Dec. 26, as 9 a.m. to 7 p.m."
   - q: "What time does Londonderry Mall open on New Year's Eve?"
-    a: "The page does not give a usable opening time: it prints 10:00PM to 5:00PM for Thursday, Dec. 31, which is a misprint. Only the 5 p.m. closing is clear, so confirm the opening time with the mall."
+    a: "At 10 a.m. The mall lists Thursday, Dec. 31, as 10 a.m. to 5 p.m., the same hours as Christmas Eve."
   - q: "Do all stores at Londonderry Mall keep the mall's hours?"
     a: "The mall's hours are for the centre. Individual stores, restaurants, grocery and pharmacy tenants can keep their own hours, so check the store."
   - q: "What are Londonderry Mall's regular hours?"
@@ -102,11 +102,11 @@ sources:
   - title: "Contact & Directions - Londonderry Mall"
     url: "https://shopping.leyad.ca/londonderrymall/contact-directions"
     publisher: "Londonderry Mall (LEYAD)"
-    date: "2026-12-13"
+    date: "2026-12-28"
   - title: "Londonderry Mall home page"
     url: "https://shopping.leyad.ca/londonderrymall/home"
     publisher: "Londonderry Mall (LEYAD)"
-    date: "2026-12-13"
+    date: "2026-12-28"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -133,7 +133,7 @@ downloads:
 draft: false
 ---
 
-**[Londonderry Mall](https://shopping.leyad.ca/londonderrymall/contact-directions) in Edmonton, Alberta, is closed on Christmas Day, Friday, Dec. 25, 2026, and open Boxing Day, Saturday, Dec. 26, from 9 a.m. to 7 p.m., according to its Contact & Directions page (read Dec. 13, 2026).** New Year's Day, Friday, Jan. 1, 2027, runs noon to 5 p.m. Christmas Eve is 10 a.m. to 5 p.m., and New Year's Eve closes at 5 p.m.
+**[Londonderry Mall](https://shopping.leyad.ca/londonderrymall/contact-directions) in Edmonton, Alberta, is closed on Christmas Day, Friday, Dec. 25, 2026, and open Boxing Day, Saturday, Dec. 26, from 9 a.m. to 7 p.m., according to its Contact & Directions page (read Dec. 28, 2026).** New Year's Day, Friday, Jan. 1, 2027, runs noon to 5 p.m. Christmas Eve and New Year's Eve are both 10 a.m. to 5 p.m.
 
 ## Londonderry Mall hours from Dec. 20 to Jan. 3
 
@@ -152,7 +152,7 @@ The page lists extended holiday hours from Nov. 28 to Dec. 27: Monday to Friday 
 | Mon., Dec. 28 | 10 a.m. to 9 p.m. | Regular hours |
 | Tue., Dec. 29 | 10 a.m. to 9 p.m. | Regular hours |
 | Wed., Dec. 30 | 10 a.m. to 9 p.m. | Regular hours |
-| Thu., Dec. 31 | Closes 5 p.m. (posted opening time is a misprint) | New Year's Eve |
+| Thu., Dec. 31 | 10 a.m. to 5 p.m. | New Year's Eve |
 | Fri., Jan. 1, 2027 | 12 p.m. to 5 p.m. | New Year's Day |
 | Sat., Jan. 2 | 9:30 a.m. to 7 p.m. | Regular hours |
 | Sun., Jan. 3 | 11 a.m. to 6 p.m. | Regular hours |
@@ -167,7 +167,7 @@ Yes. Friday, Jan. 1, 2027, is listed as noon to 5 p.m. A regular Friday runs 10 
 
 ## What time does Londonderry Mall open on New Year's Eve?
 
-Closing time is clear: 5 p.m. on Thursday, Dec. 31. The opening time is not. The page prints "10:00PM - 5:00PM", an opening after the close, which is a misprint. Check with the mall before going early. Christmas Eve, Thursday, Dec. 24, runs 10 a.m. to 5 p.m., and the mall is closed on Friday, Dec. 25.
+At 10 a.m. Thursday, Dec. 31, is listed as 10 a.m. to 5 p.m. A regular Thursday runs 10 a.m. to 9 p.m., so the mall closes four hours early. Christmas Eve, Thursday, Dec. 24, had the same 10 a.m. to 5 p.m. hours, and the mall was closed on Friday, Dec. 25.
 
 ## Do stores at Londonderry Mall keep the mall's hours?
 

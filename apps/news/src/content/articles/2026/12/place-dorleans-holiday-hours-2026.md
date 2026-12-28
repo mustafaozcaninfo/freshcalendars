@@ -1,9 +1,9 @@
 ---
 title: "Place d'Orléans Holiday Hours 2026: Closed Dec. 25 and Jan. 1"
-description: "Place d'Orléans in Ottawa is closed Dec. 25 and Jan. 1 and open 9:30 a.m. to 5 p.m. on Dec. 24 and 31. Boxing Day is not yet announced. Free printable."
+description: "Place d'Orléans in Ottawa is closed Dec. 25 and Jan. 1 and open 9:30 a.m. to 5 p.m. on Dec. 24 and 31. No Boxing Day hours were listed. Free printable."
 type: news
 publishedAt: "2026-12-11T19:25:00-05:00"
-updatedAt: "2026-12-11T19:25:00-05:00"
+updatedAt: "2026-12-28T16:40:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["place d'orleans holiday hours 2026", "place d'orleans boxing day hours", "place d'orleans christmas eve hours", "place d'orleans new year's day"]
@@ -18,8 +18,8 @@ assets:
     slug: place-dorleans-holiday-hours-2026
     group: place-dorleans-holiday-hours-2026
     title: "Place d'Orléans Holiday Hours 2026: Dec. 20 to Jan. 3"
-    subtitle: "Posted holiday hours plus the extended weekly hours; Boxing Day not yet announced"
-    note: "Source: Place d'Orléans, Hours page (read Dec. 11, 2026). Some tenants may operate different hours. Boxing Day, Sat., Dec. 26, is not yet announced. Weekdays are computed."
+    subtitle: "Posted holiday hours plus the extended weekly hours; no Boxing Day hours were listed"
+    note: "Source: Place d'Orléans, Hours page (read Dec. 11 and Dec. 28, 2026). Some tenants may operate different hours. No hours were listed for Boxing Day, Sat., Dec. 26. Weekdays are computed."
     description: "One-page Place d'Orléans holiday hours card for 2026: Dec. 20 to Jan. 3 with Christmas Eve and New Year's times, Boxing Day status and space for your store."
     alt: "Printable Place d'Orléans holiday hours 2026 table: Christmas Eve, closed Dec. 25, New Year's Eve, closed Jan. 1"
     data:
@@ -70,7 +70,7 @@ assets:
         - cells: { date: "Sun., Jan. 3", hours: "11 a.m. to 5 p.m.", tag: "Extended hours (weekly schedule)" }
           src: 1
           quote: "Sunday: 11AM - 5PM"
-      note: "Extended-hours rows are the mall's weekly schedule; the mall lists no special hours for them. Boxing Day, Sat., Dec. 26, is not yet announced. Write your store's hours here."
+      note: "Extended-hours rows are the mall's weekly schedule; the mall lists no special hours for them. No hours were listed for Boxing Day, Sat., Dec. 26. Write your store's hours here."
       unconfirmed:
         - { label: "Boxing Day, Sat., Dec. 26, 2026 hours", why: "The mall's Hours page had no Boxing Day entry on Dec. 11, 2026" }
 hero:
@@ -87,20 +87,20 @@ hero:
 summary:
   - "Place d'Orléans in Ottawa is closed Friday, Dec. 25, 2026, and Friday, Jan. 1, 2027, the mall says."
   - "Christmas Eve and New Year's Eve, both Thursdays, run 9:30 a.m. to 5 p.m."
-  - "Boxing Day, Saturday, Dec. 26, has no entry on the mall's Hours page yet."
+  - "The mall's Hours page listed no entry for Boxing Day, Saturday, Dec. 26."
   - "Extended holiday hours since Nov. 30 are Monday to Saturday 9:30 a.m. to 8 p.m. and Sunday 11 a.m. to 5 p.m."
 faq:
   - q: "What are Place d'Orléans' extended holiday hours?"
     a: "Monday to Saturday 9:30 a.m. to 8 p.m. and Sunday 11 a.m. to 5 p.m., starting Monday, Nov. 30, according to the mall's Hours page. The page gives no end date."
   - q: "Is Place d'Orléans open on Boxing Day 2026?"
-    a: "Not yet announced. The Hours page has no Dec. 26 entry. Check the page again closer to the day."
+    a: "The Hours page listed no Dec. 26 entry when it was read on Dec. 11 and on Dec. 28, so the mall's Boxing Day hours are not confirmed here."
   - q: "Do stores at Place d'Orléans keep the mall's hours?"
     a: "Not always. Tenants may set their own schedules, so check the store before you go."
 sources:
   - title: "Place d'Orléans Hours"
     url: "https://www.placedorleans.com/hours"
     publisher: "Place d'Orléans"
-    date: "2026-12-11"
+    date: "2026-12-28"
   - title: "Place d'Orléans Contact Us"
     url: "https://www.placedorleans.com/contact-us"
     publisher: "Place d'Orléans"
@@ -131,11 +131,11 @@ downloads:
 draft: false
 ---
 
-**Place d'Orléans in Ottawa is closed on Friday, Dec. 25, 2026, and Friday, Jan. 1, 2027, and open 9:30 a.m. to 5 p.m. on Christmas Eve and New Year's Eve, according to the mall's Hours page.** Boxing Day, Saturday, Dec. 26, is not yet announced. The page was read on Dec. 11, 2026.
+**Place d'Orléans in Ottawa is closed on Friday, Dec. 25, 2026, and Friday, Jan. 1, 2027, and open 9:30 a.m. to 5 p.m. on Christmas Eve and New Year's Eve, according to the mall's Hours page.** The page listed no hours for Boxing Day, Saturday, Dec. 26. It was read on Dec. 11 and again on Dec. 28, 2026.
 
 ## Place d'Orléans hours from Dec. 20 to Jan. 3
 
-The mall lists four holiday days. The other rows use its extended holiday schedule: Monday to Saturday 9:30 a.m. to 8 p.m. and Sunday 11 a.m. to 5 p.m. The mall lists no special hours for those days. Weekdays are computed.
+The mall listed four holiday days. The other rows use its extended holiday schedule: Monday to Saturday 9:30 a.m. to 8 p.m. and Sunday 11 a.m. to 5 p.m. The mall lists no special hours for those days. Weekdays are computed.
 
 | Date | Mall hours | Label |
 |---|---|---|
@@ -145,7 +145,7 @@ The mall lists four holiday days. The other rows use its extended holiday schedu
 | Wed., Dec. 23 | 9:30 a.m. to 8 p.m. | Extended hours (weekly schedule) |
 | Thu., Dec. 24 | 9:30 a.m. to 5 p.m. | Christmas Eve |
 | Fri., Dec. 25 | Closed | Christmas Day |
-| Sat., Dec. 26 | Not yet announced | Boxing Day |
+| Sat., Dec. 26 | Not listed | Boxing Day |
 | Sun., Dec. 27 | 11 a.m. to 5 p.m. | Extended hours (weekly schedule) |
 | Mon., Dec. 28 | 9:30 a.m. to 8 p.m. | Extended hours (weekly schedule) |
 | Tue., Dec. 29 | 9:30 a.m. to 8 p.m. | Extended hours (weekly schedule) |
@@ -157,7 +157,7 @@ The mall lists four holiday days. The other rows use its extended holiday schedu
 
 ## Is Place d'Orléans open on Boxing Day 2026?
 
-Not yet announced. The Hours page has no entry for Saturday, Dec. 26. The extended schedule lists Saturdays as 9:30 a.m. to 8 p.m., but the page does not say whether that applies on Boxing Day, so those hours are not confirmed for the day. Check the Hours page again before you go, and mark the date on the [December 2026 calendar](/december-calendars.html).
+The mall's Hours page listed no entry for Saturday, Dec. 26, when it was read on Dec. 11 and on Dec. 28. The extended schedule lists Saturdays as 9:30 a.m. to 8 p.m., but the page did not say whether that applied on Boxing Day, so those hours are not confirmed for the day. The other dates are on the [December 2026 calendar](/december-calendars.html).
 
 ## Place d'Orléans Christmas Eve and New Year's Eve hours
 
@@ -177,4 +177,4 @@ Not always. The Hours page gives mall hours, and tenants may keep different sche
 
 ## Print the Place d'Orléans holiday hours card
 
-The printable lists the 14 dates above with the mall's hours, a note that Boxing Day is not yet announced and a line to write your store's hours.
+The printable lists the 14 dates above with the mall's hours, a note that no Boxing Day hours were listed and a line to write your store's hours.

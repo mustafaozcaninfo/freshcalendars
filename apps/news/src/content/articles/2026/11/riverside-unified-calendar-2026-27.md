@@ -135,7 +135,7 @@ The day count adds each weekday the calendar lists as a holiday or recess betwee
 | Mon.-Fri., March 29-April 2, 2027 | 5 | "Spring Recess" |
 | **Total, all grades** | **26** | |
 
-Labor Day and Veterans Day appear under "Legal & Local Holidays" on the calendar. Middle school and high school (MS/HS) students have one more day off. The calendar says "MS/HS Not in Session" on Friday, Dec. 18, 2026, the end of the first MS/HS semester. Elementary students attend that day. The next day off is Veterans Day, tomorrow, Wednesday, Nov. 11.
+Labor Day and Veterans Day appear under "Legal & Local Holidays" on the calendar. Middle school and high school (MS/HS) students have one more day off. The calendar says "MS/HS Not in Session" on Friday, Dec. 18, 2026, the end of the first MS/HS semester. Elementary students attend that day.
 
 ## When is RUSD winter break 2026?
 

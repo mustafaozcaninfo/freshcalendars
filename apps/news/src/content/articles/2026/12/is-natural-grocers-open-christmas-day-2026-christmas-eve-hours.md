@@ -3,6 +3,7 @@ title: "Is Natural Grocers Open on Christmas Day 2026? All Stores Closed"
 description: "Natural Grocers closes all stores on Christmas Day, Dec. 25, 2026; each store sets its Christmas Eve hours. Five-date table and printable card."
 type: news
 publishedAt: "2026-12-04T06:00:00-05:00"
+updatedAt: "2026-12-28T16:37:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["is natural grocers open on christmas day 2026", "natural grocers christmas eve hours 2026", "natural grocers holiday hours", "is natural grocers open new year's day"]
@@ -58,7 +59,7 @@ hero:
 summary:
   - "Natural Grocers lists Christmas Day, Fri., Dec. 25, 2026, and New Year's Day, Fri., Jan. 1, 2027, as days all of its stores are closed (holiday page checked Dec. 4, 2026)."
   - "Christmas Eve, Thu., Dec. 24, and New Year's Eve, Thu., Dec. 31, have special hours; the chain posts no time, so each store sets its own."
-  - "The chain also closes on Easter and Thanksgiving, four closure days a year in all."
+  - "The closed list also has Thanksgiving, Easter, Memorial Day, the Fourth of July and Labor Day; two Colorado stores open with early closing on the last two."
   - "The Holly Deals event runs Dec. 5 to 23, 2026, ending the day before Christmas Eve."
 faq:
   - q: "Is Natural Grocers open on New Year's Day 2027?"
@@ -66,14 +67,14 @@ faq:
   - q: "Is Natural Grocers open on Dec. 26, 2026?"
     a: "The holiday page lists no closure for Saturday, Dec. 26, so the store's regular hours apply. Check your store's page for its hours."
   - q: "Is Natural Grocers open on Easter?"
-    a: "No. Easter is on the same closure list as Christmas Day, New Year's Day and Thanksgiving."
+    a: "No. Easter is on the same closure list as Christmas Day, New Year's Day, Thanksgiving, Memorial Day, the Fourth of July and Labor Day."
   - q: "How many stores does Natural Grocers have?"
     a: "175 stores in 22 states at the end of the fourth quarter of fiscal 2026, according to the company's Nov. 19, 2026 results."
 sources:
   - title: "Holiday Hours and Severe Weather Closures"
     url: "https://www.naturalgrocers.com/holiday-hours-and-severe-weather-closures"
     publisher: "Natural Grocers"
-    date: "2026-12-04"
+    date: "2026-12-28"
   - title: "Natural Grocers by Vitamin Cottage Announces Fiscal 2026 Fourth Quarter and Full Year Results"
     url: "https://www.sec.gov/Archives/edgar/data/0001547459/000143774926037715/ex_1047600.htm"
     publisher: "Natural Grocers by Vitamin Cottage, via the U.S. Securities and Exchange Commission"
@@ -122,9 +123,9 @@ The weekdays are computed. The date pages cover [Christmas Eve](/when-is/christm
 
 ## Is Natural Grocers open on Christmas Day 2026?
 
-No. The company's holiday page says: "All of our stores are closed on the following holidays:" and lists Christmas Day, Easter, New Year's Day and Thanksgiving. The page has no update date and names no year, so it reads as a standing policy and not a 2026 announcement. Natural Grocers reported on Nov. 19, 2026, that it "ended the fourth quarter with 175 stores in 22 states," and the closure list covers all stores.
+No. The company's holiday page says: "All of our stores are closed on the following holidays:" and lists Thanksgiving, Christmas Day, New Year's Day, Easter, Memorial Day, the Fourth of July and Labor Day (list read Dec. 28, 2026). The page has no update date and names no year, so it reads as a standing policy and not a 2026 announcement. Natural Grocers reported on Nov. 19, 2026, that it "ended the fourth quarter with 175 stores in 22 states," and the closure list covers all stores.
 
-The same list closes stores on Easter and Thanksgiving, so the chain has four closure days a year, and Easter is the one a Christmas search does not show.
+The same list closes stores on Thanksgiving, Easter, Memorial Day, the Fourth of July and Labor Day. It names seven holidays, though the paragraph above it says "the 6 holidays listed below." A footnote on the Fourth of July and Labor Day says the Frisco and Steamboat Springs, Colo., stores "will be open with special holiday hours" and close early at 6:06 p.m.
 
 ## What time does Natural Grocers close on Christmas Eve 2026?
 

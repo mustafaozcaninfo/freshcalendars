@@ -3,7 +3,7 @@ title: "2027 Full Moon Dates and Names: Wolf Moon Jan. 22, Cold Moon Dec. 13"
 description: "2027 full moon dates run from the Wolf Moon on Jan. 22 to the Cold Moon on Dec. 13. U.S. times, new moons, eclipses and four free printables."
 type: explainer
 publishedAt: "2026-10-18T11:50:00-04:00"
-updatedAt: "2026-11-03T09:22:00-05:00"
+updatedAt: "2026-12-28T16:26:00-05:00"
 authors: [jessica-hartwell]
 category: sky-events
 keywords: ["moon phases 2027", "full moon calendar 2027", "full moon dates 2027", "moon calendar 2027", "Harvest Moon 2027"]
@@ -20,7 +20,7 @@ summary:
   - "Four free printables: a one-page moon phase calendar, a full moon list, 12 monthly moon calendars and a table of every phase."
 faq:
   - q: "When is the next full moon?"
-    a: "The next full moon is the Beaver Moon at 9:53 a.m. EST on Tuesday, Nov. 24, 2026. The last one was the Hunter's Moon at 12:12 a.m. EDT on Monday, Oct. 26. After November comes the Cold Moon on Wednesday, Dec. 23 (8:28 p.m. EST). The first full moon of 2027 is the Wolf Moon on Friday, Jan. 22."
+    a: "The next full moon is the Wolf Moon at 7:17 a.m. EST on Friday, Jan. 22, 2027, the first of the year. The last one was the Cold Moon at 8:28 p.m. EST on Wednesday, Dec. 23, 2026. After January comes the Snow Moon on Saturday, Feb. 20 (6:23 p.m. EST)."
   - q: "How many full moons are there in 2027?"
     a: "Twelve, one in every month. Because no month has two full moons, there is no blue moon in 2027."
   - q: "When is the Harvest Moon in 2027?"

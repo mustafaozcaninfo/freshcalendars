@@ -3,7 +3,7 @@ title: "Hillcrest Mall Holiday Hours 2026: Boxing Day 9 a.m. to 8 p.m."
 description: "Hillcrest Mall in Richmond Hill is open 9 a.m. to 8 p.m. on Boxing Day 2026 and closed Dec. 25. Day-by-day table to Jan. 3 and a free printable."
 type: news
 publishedAt: "2026-12-08T12:46:00-05:00"
-updatedAt: "2026-12-08T12:46:00-05:00"
+updatedAt: "2026-12-28T16:40:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["hillcrest mall holiday hours 2026", "hillcrest mall boxing day hours", "hillcrest mall christmas eve hours", "is hillcrest mall open new year's day"]
@@ -19,7 +19,7 @@ assets:
     group: hillcrest-mall-holiday-hours-2026
     title: "Hillcrest Mall Holiday Hours 2026: Dec. 24 to Jan. 1"
     subtitle: "Posted mall hours for Christmas, Boxing Day and New Year's"
-    note: "Source: Hillcrest Mall, Plan Your Visit page (read Dec. 8, 2026). Individual store hours may vary. Weekdays are computed."
+    note: "Source: Hillcrest Mall, Plan Your Visit page (read Dec. 28, 2026). Individual store hours may vary. Weekdays are computed."
     description: "One-page Hillcrest Mall holiday hours card for 2026: Dec. 24, 25, 26, 31 and Jan. 1 times, regular hours and space for your store's hours."
     alt: "Printable Hillcrest Mall holiday hours 2026 table: Christmas Eve, Christmas Day closed, Boxing Day, New Year's Eve and New Year's Day"
     data:
@@ -43,7 +43,7 @@ assets:
         - cells: { date: "Fri., Jan. 1, 2027, New Year's Day", hours: "10 a.m. to 5 p.m.", note: "10 a.m. to 9 p.m." }
           src: 1
           quote: "New Year's Day January 1, 2027 | 10:00 am – 5:00 pm"
-      note: "Other days follow the regular hours: Monday to Saturday 10 a.m. to 9 p.m., Sunday 10 a.m. to 7 p.m. Write your store's hours here."
+      note: "Mon., Dec. 28 runs 10 a.m. to 7 p.m. Other days follow the regular hours: Monday to Saturday 10 a.m. to 9 p.m., Sunday 10 a.m. to 7 p.m. Write your store's hours here."
 hero:
   src: ../../../../assets/news/hillcrest-mall-holiday-hours-2026/hillcrest-mall-holiday-hours-2026.webp
   alt: "A corridor inside Hillcrest Mall in Richmond Hill, Ontario, a 2023 file photo for Hillcrest Mall holiday hours 2026"
@@ -58,7 +58,7 @@ summary:
   - "Hillcrest Mall in Richmond Hill, Ontario, is open 9 a.m. to 8 p.m. on Boxing Day, Saturday, Dec. 26, 2026, and closed on Christmas Day, Dec. 25, the mall says."
   - "Christmas Eve runs 9 a.m. to 5 p.m., an hour earlier opening and four hours earlier closing than a regular Thursday."
   - "New Year's Eve and New Year's Day both run 10 a.m. to 5 p.m."
-  - "Every other day in the table follows the regular hours: Monday to Saturday 10 a.m. to 9 p.m. and Sunday 10 a.m. to 7 p.m."
+  - "Monday, Dec. 28, runs 10 a.m. to 7 p.m.; every other day in the table follows the regular hours, Monday to Saturday 10 a.m. to 9 p.m. and Sunday 10 a.m. to 7 p.m."
 faq:
   - q: "Is Hillcrest Mall open on New Year's Day 2027?"
     a: "Yes. The mall lists Friday, Jan. 1, 2027, from 10 a.m. to 5 p.m., the same opening as a regular Friday and a close four hours earlier."
@@ -70,7 +70,7 @@ sources:
   - title: "Plan Your Visit | Hillcrest Mall"
     url: "https://www.hillcrestmall.ca/plan-your-visit/"
     publisher: "Hillcrest Mall"
-    date: "2026-12-08"
+    date: "2026-12-28"
   - title: "Richmond Hill Shopping Centre | Hillcrest Mall"
     url: "https://www.hillcrestmall.ca/"
     publisher: "Hillcrest Mall"
@@ -101,11 +101,11 @@ downloads:
 draft: false
 ---
 
-**Hillcrest Mall in Richmond Hill, Ontario, is open 9 a.m. to 8 p.m. on Boxing Day, Saturday, Dec. 26, 2026, and closed on Christmas Day, according to the mall's Plan Your Visit page.** Christmas Eve runs 9 a.m. to 5 p.m., and New Year's Eve and New Year's Day run 10 a.m. to 5 p.m. The page was read on Dec. 8, 2026.
+**Hillcrest Mall in Richmond Hill, Ontario, is open 9 a.m. to 8 p.m. on Boxing Day, Saturday, Dec. 26, 2026, and closed on Christmas Day, according to the mall's Plan Your Visit page.** Christmas Eve runs 9 a.m. to 5 p.m., and New Year's Eve and New Year's Day run 10 a.m. to 5 p.m. The page was read on Dec. 28, 2026.
 
 ## Hillcrest Mall hours from Dec. 21 to Jan. 3
 
-The mall's regular hours are Monday to Saturday 10 a.m. to 9 p.m. and Sunday 10 a.m. to 7 p.m. Its holiday list adds five days. Weekdays are computed.
+The mall's regular hours are Monday to Saturday 10 a.m. to 9 p.m. and Sunday 10 a.m. to 7 p.m. Its holiday list adds five days, and its daily hours for the week of Dec. 28 show Monday, Dec. 28, closing at 7 p.m. Weekdays are computed.
 
 | Date | Mall hours | Against regular hours |
 |---|---|---|
@@ -116,13 +116,14 @@ The mall's regular hours are Monday to Saturday 10 a.m. to 9 p.m. and Sunday 10 
 | Fri., Dec. 25, Christmas Day | Closed | |
 | Sat., Dec. 26, Boxing Day | 9 a.m. to 8 p.m. | Opens 1 hour earlier, closes 1 hour early |
 | Sun., Dec. 27 | 10 a.m. to 7 p.m. | Regular |
-| Mon., Dec. 28 to Wed., Dec. 30 | 10 a.m. to 9 p.m. | Regular |
+| Mon., Dec. 28 | 10 a.m. to 7 p.m. | Same opening, closes 2 hours early |
+| Tue., Dec. 29 and Wed., Dec. 30 | 10 a.m. to 9 p.m. | Regular |
 | Thu., Dec. 31, New Year's Eve | 10 a.m. to 5 p.m. | Same opening, closes 4 hours early |
 | Fri., Jan. 1, 2027, New Year's Day | 10 a.m. to 5 p.m. | Same opening, closes 4 hours early |
 | Sat., Jan. 2 | 10 a.m. to 9 p.m. | Regular |
 | Sun., Jan. 3 | 10 a.m. to 7 p.m. | Regular |
 
-The mall posts no other special December hours, so the days marked regular follow its standard schedule.
+The days marked regular follow the mall's standard schedule.
 
 ## Is Hillcrest Mall open on Christmas Day?
 
@@ -142,7 +143,7 @@ Not necessarily. The mall's page says "Individual store hours may vary – pleas
 
 ## Planning a Hillcrest Mall trip around the holidays
 
-Finish Christmas Eve errands before 5 p.m. on Thursday, Dec. 24, since the mall is closed the next day. Between Dec. 28 and Dec. 30 the mall returns to its regular 9 p.m. closing. The [December 2026 printable calendar](/december-calendars.html) has room to add the visit.
+Finish Christmas Eve errands before 5 p.m. on Thursday, Dec. 24, since the mall is closed the next day. Monday, Dec. 28, closes at 7 p.m., and Dec. 29 and Dec. 30 return to the regular 9 p.m. closing. The [December 2026 printable calendar](/december-calendars.html) has room to add the visit.
 
 ## Print the Hillcrest Mall holiday hours card
 

@@ -3,7 +3,7 @@ title: "Place Versailles Holiday Hours 2026: Open to 9 p.m. on Boxing Day"
 description: "Place Versailles in Montreal is open 9 a.m. to 9 p.m. on Dec. 26 and closed Dec. 25 and Jan. 1. Day-by-day table, Quebec's rules and a free printable."
 type: news
 publishedAt: "2026-12-10T19:41:00-05:00"
-updatedAt: "2026-12-10T19:41:00-05:00"
+updatedAt: "2026-12-28T16:36:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["place versailles holiday hours 2026", "place versailles horaire des fêtes 2026", "place versailles boxing day hours", "place versailles 1er janvier"]
@@ -48,7 +48,7 @@ assets:
         - cells: { date: "Fri., Jan. 1, 2027, New Year's Day", hours: "Closed" }
           src: 1
           quote: "1er JANVIER 2027 FERMÉ"
-        - cells: { date: "Sat., Jan. 2, 2027", hours: "Regular hours (not printed on the page)" }
+        - cells: { date: "Sat., Jan. 2, 2027", hours: "Regular hours (Saturday: 9 a.m. to 9 p.m.)" }
           src: 1
           quote: "2 JANVIER 2027 HEURES RÉGULIÈRES"
       note: "Write your store's hours here."
@@ -66,7 +66,7 @@ summary:
   - "Place Versailles in Montreal is closed on Christmas Day, Dec. 25, 2026, and on New Year's Day, Jan. 1, 2027, the mall's home page says."
   - "Saturday, Dec. 26 runs 9 a.m. to 9 p.m. Dec. 24 and Dec. 31 close at 5 p.m."
   - "Quebec's pilot project lets general stores open 6 a.m. to 9 p.m. on Dec. 24, 26 and 31; the mall posts 9 a.m. to 5 p.m. on Dec. 24 and 31."
-  - "Photos with Santa cost $10 for one printed photo or $25 for a printed photo plus the digital version; the page gives no dates."
+  - "Photos with Santa cost $10 for one printed photo or $25 for a printed photo plus the digital version; the page gave no dates."
 faq:
   - q: "Is Place Versailles open on New Year's Day 2027?"
     a: "No. The mall lists Jan. 1, 2027, as closed (fermé)."
@@ -78,11 +78,11 @@ sources:
   - title: "Place Versailles, Horaire des fêtes 2026"
     url: "https://www.placeversailles.com/fr/"
     publisher: "Place Versailles"
-    date: "2026-12-10"
+    date: "2026-12-28"
   - title: "Heures d'ouverture des commerces lors des jours fériés"
     url: "https://www.quebec.ca/entreprises-et-travailleurs-autonomes/commerce/ouverture-commerces/jours-feries"
     publisher: "Gouvernement du Québec"
-    date: "2026-11-23"
+    date: "2026-12-15"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -113,7 +113,7 @@ draft: false
 
 ## Place Versailles hours from Dec. 24 to Jan. 2
 
-The page lists Monday to Saturday as 9 a.m. to 9 p.m. and Sunday as 10 a.m. to 9 p.m. in the holiday schedule, then adds the special days. It does not date the start of that schedule, so the table begins on Dec. 24. Weekdays are computed. The last column is what the Government of Quebec's page, last updated Nov. 23, 2026, says about general stores.
+The page lists Monday to Saturday as 9 a.m. to 9 p.m. and Sunday as 10 a.m. to 9 p.m. in the holiday schedule, then adds the special days. It does not date the start of that schedule, so the table begins on Dec. 24. Weekdays are computed. The last column is what the Government of Quebec's page, last updated Dec. 15, 2026, says about general stores.
 
 | Date | Place Versailles hours | Quebec rule for general stores |
 |---|---|---|
@@ -124,7 +124,7 @@ The page lists Monday to Saturday as 9 a.m. to 9 p.m. and Sunday as 10 a.m. to 9
 | Mon., Dec. 28 to Wed., Dec. 30 | 9 a.m. to 9 p.m. | Not listed |
 | Thu., Dec. 31, New Year's Eve | 9 a.m. to 5 p.m. | Pilot project: open 6 a.m. to 9 p.m. allowed |
 | Fri., Jan. 1, 2027, New Year's Day | Closed | Closed |
-| Sat., Jan. 2, 2027 | "Heures régulières" (regular hours) | Not listed |
+| Sat., Jan. 2, 2027 | "Heures régulières" (regular hours); the page footer lists Saturday as 9 a.m. to 9 p.m. | Regular opening hours |
 
 ## Is Place Versailles open on Christmas Day?
 
@@ -136,11 +136,11 @@ The mall lists "26 décembre", Saturday, Dec. 26, as 9 a.m. to 9 p.m. The page d
 
 ## Place Versailles on New Year's Eve and New Year's Day
 
-Thursday, Dec. 31, runs 9 a.m. to 5 p.m., four hours short of the 9 p.m. close on the other weekdays in the table. Quebec's page allows general stores to open 6 a.m. to 9 p.m. that day under the pilot project, but the mall posts the earlier close. The mall lists "1er janvier 2027" as closed. Saturday, Jan. 2, 2027, is "heures régulières"; the page does not print those hours, so call the mall at 514-352-1440 or check its page. Print the [January 2027 calendar](/january-calendars.html) to mark the closure.
+Thursday, Dec. 31, runs 9 a.m. to 5 p.m., four hours short of the 9 p.m. close on the other weekdays in the table. Quebec's page allows general stores to open 6 a.m. to 9 p.m. that day under the pilot project, but the mall posts the earlier close. The mall lists "1er janvier 2027" as closed. Saturday, Jan. 2, 2027, is "heures régulières" (regular hours). The page footer, read Dec. 28, 2026, lists the mall's opening hours as Monday to Friday 9:30 a.m. to 9 p.m., Saturday 9 a.m. to 9 p.m. and Sunday 10 a.m. to 9 p.m., so a regular Saturday runs 9 a.m. to 9 p.m. The mall's phone number is 514-352-1440. Print the [January 2027 calendar](/january-calendars.html) to mark the closure.
 
 ## What else is on at Place Versailles this season?
 
-The page invites visitors to "vivez la magie des fêtes" and to mark the mall's 63rd anniversary. Santa waits "dans son royaume", and the page also mentions a "Trio Musical" and a visit to Santa's reindeer. Photos with Santa cost $10 for one printed photo or $25 for one printed photo and the same photo in digital form. The page gives no dates for Santa, the music or the reindeer, so confirm them with the mall before a trip.
+The page read on Dec. 10, 2026, invited visitors to "vivez la magie des fêtes" and to mark the mall's 63rd anniversary. Santa waited "dans son royaume", and the page also mentioned a "Trio Musical" and a visit to Santa's reindeer. Photos with Santa cost $10 for one printed photo or $25 for one printed photo and the same photo in digital form. The page gave no dates for Santa, the music or the reindeer, and those notes were no longer on the page on Dec. 28.
 
 ## Do stores inside Place Versailles keep the mall hours?
 

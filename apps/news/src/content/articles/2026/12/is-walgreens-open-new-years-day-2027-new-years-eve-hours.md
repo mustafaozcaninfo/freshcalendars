@@ -3,7 +3,7 @@ title: "Is Walgreens Open on New Year's Day 2027? Yes, Regular Hours"
 description: "All Walgreens stores are open regular hours Dec. 31 and Jan. 1, 2027, per Walgreens. Day-by-day table, pharmacy counts and a 24-hour store search."
 type: news
 publishedAt: "2026-12-15T06:00:00-05:00"
-updatedAt: "2026-12-15T06:00:00-05:00"
+updatedAt: "2026-12-28T16:36:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["is walgreens open on new years day 2027", "walgreens new years eve hours", "walgreens pharmacy hours new years day", "walgreens hours jan 1 2027"]
@@ -105,7 +105,7 @@ draft: false
 
 | Date | Stores | Pharmacies |
 |---|---|---|
-| Thu., Dec. 24, Christmas Eve | Open regular hours | Not listed for this day |
+| Thu., Dec. 24, Christmas Eve | Open regular hours | Many open, hours vary |
 | Fri., Dec. 25, Christmas Day | 24-hour and select stores regular hours; all other stores 8 a.m.-6 p.m. | About 5,300 open 9 a.m.-5 p.m. |
 | Thu., Dec. 31, New Year's Eve | Open regular hours | Many open, hours vary |
 | Fri., Jan. 1, 2027, New Year's Day | Open regular hours | About 5,500 open, hours vary |

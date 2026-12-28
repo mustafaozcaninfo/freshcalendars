@@ -3,7 +3,7 @@ title: "FOMC Meeting Dates 2027: Jan. 27 to Nov. 17 Decision Days"
 description: "Federal Open Market Committee (FOMC) 2027 dates are tentative: Jan. 26-27 to Nov. 16-17. The Fed raised rates Dec. 9; next decision Jan. 27."
 type: news
 publishedAt: "2026-10-26T20:37:00-04:00"
-updatedAt: "2026-12-09T14:04:00-05:00"
+updatedAt: "2026-12-28T16:25:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["fomc meeting dates 2027", "fed meeting schedule 2027", "next fed meeting", "fomc december 2026", "when is the next fomc meeting"]
@@ -129,7 +129,7 @@ The Fed first published the 2027 schedule on Sept. 5, 2025, then revised it on N
 | Oct. 26-27 | None, strategy meeting | Not announced |
 | Nov. 16-17 | Wed., Nov. 17 | Wed., Dec. 8 |
 
-Source for meeting dates: Federal Reserve Board press release of Nov. 12, 2026 and FOMC meeting calendar. The revised schedule does not say which 2027 meetings go with a Summary of Economic Projections, and the Fed's calendar shows no asterisk on any 2027 meeting yet, so we give none. The printable at the end of the story lists the seven decision days on one page, and you can also mark them on a [2027 printable yearly calendar](/printable-yearly-calendar.html).
+Source for meeting dates: Federal Reserve Board press release of Nov. 12, 2026 and FOMC meeting calendar. The Fed's calendar marks four 2027 meetings with an asterisk, March 16-17, June 8-9, Sept. 14-15 and Nov. 16-17, and says they "are associated with a Summary of Economic Projections unless otherwise decided by the Committee." The printable at the end of the story lists the seven decision days on one page, and you can also mark them on a [2027 printable yearly calendar](/printable-yearly-calendar.html).
 
 ## When is the next FOMC meeting after December 2026?
 

@@ -3,7 +3,7 @@ title: "Regent Mall Holiday Hours 2026: Closed Boxing Day, Open Dec. 27"
 description: "Regent Mall is closed Dec. 25, Dec. 26 and Jan. 1 and open Dec. 27, 10 a.m. to 5 p.m. Day-by-day table, 2027 closed days and a free printable."
 type: news
 publishedAt: "2026-12-13T07:35:00-05:00"
-updatedAt: "2026-12-13T07:35:00-05:00"
+updatedAt: "2026-12-28T16:37:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["regent mall holiday hours 2026", "regent mall boxing day hours", "regent mall christmas hours fredericton", "regent mall new years hours"]
@@ -19,7 +19,7 @@ assets:
     group: regent-mall-holiday-hours-2026
     title: "Regent Mall Holiday Hours 2026: Dec. 20 to Jan. 3"
     subtitle: "Posted holiday hours plus the weekly hours that apply on the other days"
-    note: "Source: Regent Mall, Mall Hours and Special Holiday Hours (read Dec. 13, 2026). Stores may set their own hours. Weekdays are computed; the Sunday opening time is unclear on the mall's page."
+    note: "Source: Regent Mall, Mall Hours and Special Holiday Hours (read Dec. 13 and Dec. 28, 2026). Stores may set their own hours. Weekdays are computed; the Dec. 20 opening time was unclear on the mall's page."
     description: "One-page Regent Mall holiday hours card for 2026: Dec. 20 to Jan. 3 with Christmas Eve, the Dec. 27 Boxing Day sales day and New Year's times."
     alt: "Printable Regent Mall holiday hours 2026 table: Christmas Eve, closed Dec. 25 and 26, open Dec. 27, New Year's Eve, closed Jan. 1"
     data:
@@ -52,27 +52,27 @@ assets:
         - cells: { date: "Sun., Dec. 27", hours: "10 a.m. to 5 p.m.", tag: "Boxing Day sales" }
           src: 1
           quote: "Boxing Day Sales Sunday, December 27, 2026 Open: 10 AM - 5 PM"
-        - cells: { date: "Mon., Dec. 28", hours: "10 a.m. to 9 p.m.", tag: "Weekly hours" }
+        - cells: { date: "Mon., Dec. 28", hours: "10 a.m. to 8 p.m.", tag: "Weekly hours" }
           src: 1
-          quote: "Monday 10 AM - 9 PM"
-        - cells: { date: "Tue., Dec. 29", hours: "10 a.m. to 9 p.m.", tag: "Weekly hours" }
+          quote: "Monday 10 AM - 8 PM"
+        - cells: { date: "Tue., Dec. 29", hours: "10 a.m. to 8 p.m.", tag: "Weekly hours" }
           src: 1
-          quote: "Tuesday 10 AM - 9 PM"
-        - cells: { date: "Wed., Dec. 30", hours: "10 a.m. to 9 p.m.", tag: "Weekly hours" }
+          quote: "Tuesday 10 AM - 8 PM"
+        - cells: { date: "Wed., Dec. 30", hours: "10 a.m. to 8 p.m.", tag: "Weekly hours" }
           src: 1
-          quote: "Wednesday 10 AM - 9 PM"
+          quote: "Wednesday 10 AM - 8 PM"
         - cells: { date: "Thu., Dec. 31", hours: "10 a.m. to 5 p.m.", tag: "New Year's Eve" }
           src: 1
           quote: "New Year's Eve Thursday, December 31, 2026 Open: 10 AM - 5 PM"
         - cells: { date: "Fri., Jan. 1, 2027", hours: "Closed", tag: "New Year's Day" }
           src: 1
           quote: "New Year's Day Friday, January 01, 2027 Closed"
-        - cells: { date: "Sat., Jan. 2", hours: "10 a.m. to 9 p.m.", tag: "Weekly hours" }
+        - cells: { date: "Sat., Jan. 2", hours: "10 a.m. to 8 p.m.", tag: "Weekly hours" }
           src: 1
-          quote: "Saturday 10 AM - 9 PM"
-        - cells: { date: "Sun., Jan. 3", hours: "Closes 5 p.m. (opening time unclear)", tag: "Sunday" }
+          quote: "Saturday 10 AM - 8 PM"
+        - cells: { date: "Sun., Jan. 3", hours: "12 noon to 5 p.m.", tag: "Sunday" }
           src: 1
-          quote: "Sunday 10 PM - 5 PM"
+          quote: "Sunday 12 PM - 5 PM"
       note: "Write your store's hours here. Stores may set their own hours."
 hero:
   src: ../../../../assets/news/regent-mall-holiday-hours-2026/regent-mall-holiday-hours-2026.webp
@@ -88,21 +88,21 @@ hero:
 summary:
   - "Regent Mall in Fredericton, N.B., is closed Friday, Dec. 25, Saturday, Dec. 26 (Boxing Day) and Friday, Jan. 1, 2027, according to its posted holiday hours."
   - "Boxing Day sales move to Sunday, Dec. 27, 10 a.m. to 5 p.m.; Christmas Eve and New Year's Eve also run 10 a.m. to 5 p.m."
-  - "The mall lists Monday to Saturday as 10 a.m. to 9 p.m. and gives its 2027 closed days, from Family Day on Feb. 15 to Jan. 1, 2028."
+  - "From Monday, Dec. 28, the mall lists 10 a.m. to 8 p.m., with Sunday, Jan. 3, at 12 noon to 5 p.m.; its 2027 closed days run from Family Day on Feb. 15 to Jan. 1, 2028."
 faq:
   - q: "Is Regent Mall open on Boxing Day 2026?"
     a: "No. The mall lists Saturday, Dec. 26, as closed and posts its Boxing Day sales on Sunday, Dec. 27, from 10 a.m. to 5 p.m."
   - q: "Is Regent Mall open on New Year's Day 2027?"
     a: "No. Friday, Jan. 1, 2027, is listed as closed; New Year's Eve, Thursday, Dec. 31, is 10 a.m. to 5 p.m."
   - q: "What are Regent Mall's regular hours?"
-    a: "Monday to Saturday the page shows 10 a.m. to 9 p.m., labeled extended holiday hours for 2026. Sunday closes at 5 p.m.; the opening time is unclear on the page."
+    a: "For the week of Dec. 28, 2026, the page shows 10 a.m. to 8 p.m. on Monday, Tuesday, Wednesday and Saturday and 12 noon to 5 p.m. on Sunday. Before Christmas it showed 10 a.m. to 9 p.m."
   - q: "Do all stores at Regent Mall keep the mall's hours?"
     a: "The mall's page gives mall hours only and lists no store hours, so check the store before you go."
 sources:
   - title: "Mall Hours and Special Holiday Hours | Regent Mall"
     url: "https://www.regentmall.ca/hours/"
     publisher: "Regent Mall"
-    date: "2026-12-13"
+    date: "2026-12-28"
   - title: "D-4.2 - Days of Rest Act"
     url: "https://laws.gnb.ca/en/showdoc/cs/D-4.2"
     publisher: "Government of New Brunswick"
@@ -133,11 +133,11 @@ downloads:
 draft: false
 ---
 
-**[Regent Mall](https://www.regentmall.ca/hours/) in Fredericton, N.B., is closed on Christmas Day, Friday, Dec. 25, 2026, and on Boxing Day, Saturday, Dec. 26, and opens Sunday, Dec. 27, from 10 a.m. to 5 p.m. for its Boxing Day sales, according to its holiday hours page (read Dec. 13, 2026).** Christmas Eve and New Year's Eve both run 10 a.m. to 5 p.m., and the mall is closed again on Friday, Jan. 1, 2027.
+**[Regent Mall](https://www.regentmall.ca/hours/) in Fredericton, N.B., is closed on Christmas Day, Friday, Dec. 25, 2026, and on Boxing Day, Saturday, Dec. 26, and opens Sunday, Dec. 27, from 10 a.m. to 5 p.m. for its Boxing Day sales, according to its holiday hours page (read Dec. 13 and Dec. 28, 2026).** Christmas Eve and New Year's Eve both run 10 a.m. to 5 p.m., and the mall is closed again on Friday, Jan. 1, 2027.
 
 ## Regent Mall hours from Dec. 20 to Jan. 3
 
-The page shows Monday to Saturday as 10 a.m. to 9 p.m. and notes "Extended Holiday Hours 2026." Sunday is printed as "10 PM - 5 PM", which looks like a typo, so the Sunday opening time is unclear; the closing time is 5 p.m. Call the mall before a Sunday trip. Weekdays below are computed; rows marked "Weekly hours" come from the weekly schedule, not the holiday list.
+Before Christmas the page showed Monday to Saturday as 10 a.m. to 9 p.m. under the note "Extended Holiday Hours 2026." Sunday was printed as "10 PM - 5 PM", which looked like a typo, so the Dec. 20 opening time was unclear; the closing time was 5 p.m. For the week of Monday, Dec. 28, the page shows 10 a.m. to 8 p.m. on Monday, Tuesday, Wednesday and Saturday, and "12 PM - 5 PM" on Sunday, Jan. 3. Weekdays below are computed; rows marked "Weekly hours" come from the weekly schedule, not the holiday list.
 
 | Date | Mall hours | Label |
 |---|---|---|
@@ -149,13 +149,13 @@ The page shows Monday to Saturday as 10 a.m. to 9 p.m. and notes "Extended Holid
 | Fri., Dec. 25 | Closed | Christmas Day |
 | Sat., Dec. 26 | Closed | Boxing Day |
 | Sun., Dec. 27 | 10 a.m. to 5 p.m. | Boxing Day sales |
-| Mon., Dec. 28 | 10 a.m. to 9 p.m. | Weekly hours |
-| Tue., Dec. 29 | 10 a.m. to 9 p.m. | Weekly hours |
-| Wed., Dec. 30 | 10 a.m. to 9 p.m. | Weekly hours |
+| Mon., Dec. 28 | 10 a.m. to 8 p.m. | Weekly hours |
+| Tue., Dec. 29 | 10 a.m. to 8 p.m. | Weekly hours |
+| Wed., Dec. 30 | 10 a.m. to 8 p.m. | Weekly hours |
 | Thu., Dec. 31 | 10 a.m. to 5 p.m. | New Year's Eve |
 | Fri., Jan. 1, 2027 | Closed | New Year's Day |
-| Sat., Jan. 2 | 10 a.m. to 9 p.m. | Weekly hours |
-| Sun., Jan. 3 | Closes 5 p.m. (opening time unclear) | Sunday |
+| Sat., Jan. 2 | 10 a.m. to 8 p.m. | Weekly hours |
+| Sun., Jan. 3 | 12 noon to 5 p.m. | Sunday |
 
 ## When is Regent Mall open on Boxing Day weekend?
 
@@ -163,7 +163,7 @@ Not on Boxing Day itself. The holiday list shows "Boxing Day Saturday, December 
 
 ## What are Regent Mall's Christmas Eve and New Year's hours?
 
-Christmas Eve, Thursday, Dec. 24, is "Open: 10 AM - 5 PM", and so is New Year's Eve, Thursday, Dec. 31. On both days the mall closes four hours before the 9 p.m. weekday closing. New Year's Day, Friday, Jan. 1, 2027, is "Closed". The [January 2027 calendar](/january-calendars.html) shows the days around it.
+Christmas Eve, Thursday, Dec. 24, is "Open: 10 AM - 5 PM", and so is New Year's Eve, Thursday, Dec. 31. On New Year's Eve the mall closes three hours before the 8 p.m. closing it lists for the other weekdays that week. New Year's Day, Friday, Jan. 1, 2027, is "Closed". The [January 2027 calendar](/january-calendars.html) shows the days around it.
 
 ## Which days is Regent Mall closed in 2027?
 

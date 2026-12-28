@@ -3,7 +3,7 @@ title: "Station Mall Holiday Hours 2026: Closed Dec. 25, 26 and Jan. 1"
 description: "Station Mall is closed Dec. 25, Boxing Day and Jan. 1. Day-by-day hours table, Dec. 14 to Jan. 3, and a free printable card for the fridge."
 type: news
 publishedAt: "2026-12-13T07:35:00-05:00"
-updatedAt: "2026-12-13T07:35:00-05:00"
+updatedAt: "2026-12-28T16:26:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["station mall holiday hours 2026", "station mall sault ste marie christmas hours", "station mall boxing day hours", "station mall new years hours"]
@@ -19,7 +19,7 @@ assets:
     group: station-mall-holiday-hours-2026
     title: "Station Mall Holiday Hours 2026: Dec. 14 to Jan. 3"
     subtitle: "Posted holiday hours plus the regular hours that apply on the other days"
-    note: "Source: Station Mall, About page: Hours of Operation and Holiday Hours (read Dec. 13, 2026). Individual stores may set their own hours. Weekdays are computed; regular-hours rows are the weekly schedule."
+    note: "Source: Station Mall, About page: Hours of Operation and Holiday Hours (read Dec. 13 and Dec. 28, 2026). Individual stores may set their own hours. Weekdays are computed; regular-hours rows are the weekly schedule."
     description: "One-page Station Mall holiday hours card for 2026: Dec. 14 to Jan. 3 with Christmas Eve, Boxing Day and New Year's hours and space for your store."
     alt: "Printable Station Mall holiday hours 2026 table: Christmas Eve, closed Dec. 25, closed Boxing Day Dec. 26, New Year's Eve, closed Jan. 1"
     data:
@@ -70,15 +70,15 @@ assets:
         - cells: { date: "Sun., Dec. 27", hours: "noon to 5 p.m.", tag: "Regular hours" }
           src: 1
           quote: "Sunday 12PM - 5PM"
-        - cells: { date: "Mon., Dec. 28", hours: "10 a.m. to 9 p.m.", tag: "Regular hours" }
+        - cells: { date: "Mon., Dec. 28", hours: "10 a.m. to 8 p.m.", tag: "Regular hours" }
           src: 1
-          quote: "Monday 10AM - 9PM"
-        - cells: { date: "Tue., Dec. 29", hours: "10 a.m. to 9 p.m.", tag: "Regular hours" }
+          quote: "Monday 10AM - 8PM"
+        - cells: { date: "Tue., Dec. 29", hours: "10 a.m. to 8 p.m.", tag: "Regular hours" }
           src: 1
-          quote: "Tuesday to Friday 10AM - 9PM"
-        - cells: { date: "Wed., Dec. 30", hours: "10 a.m. to 9 p.m.", tag: "Regular hours" }
+          quote: "Tuesday 10AM - 8PM"
+        - cells: { date: "Wed., Dec. 30", hours: "10 a.m. to 8 p.m.", tag: "Regular hours" }
           src: 1
-          quote: "Tuesday to Friday 10AM - 9PM"
+          quote: "Wednesday 10AM - 8PM"
         - cells: { date: "Thu., Dec. 31", hours: "10 a.m. to 4 p.m.", tag: "New Year's Eve" }
           src: 1
           quote: "NEW YEAR'S EVE DEC 31, 2026 10:00AM - 4:00PM"
@@ -106,21 +106,21 @@ hero:
 summary:
   - "Station Mall in Sault Ste. Marie, Ont., is closed Friday, Dec. 25, Saturday, Dec. 26 (Boxing Day) and Friday, Jan. 1, 2027, according to its holiday hours."
   - "Christmas Eve, Thursday, Dec. 24, and New Year's Eve, Thursday, Dec. 31, both run 10 a.m. to 4 p.m."
-  - "Extended hours of 10 a.m. to 9 p.m. apply Dec. 14 to 18 and Dec. 21 to 23."
+  - "Extended hours of 10 a.m. to 9 p.m. applied Dec. 14 to 18 and Dec. 21 to 23."
 faq:
   - q: "Is Station Mall open on Boxing Day 2026?"
     a: "No. The mall lists Saturday, Dec. 26, 2026, as closed, along with Christmas Day."
   - q: "Is Station Mall open on New Year's Day 2027?"
     a: "No. Friday, Jan. 1, 2027, is listed as closed. New Year's Eve, Dec. 31, runs 10 a.m. to 4 p.m."
   - q: "What are Station Mall's regular hours?"
-    a: "Monday to Friday 10 a.m. to 9 p.m., Saturday 10 a.m. to 5:30 p.m. and Sunday noon to 5 p.m."
+    a: "Monday to Friday 10 a.m. to 8 p.m., Saturday 10 a.m. to 5:30 p.m. and Sunday noon to 5 p.m."
   - q: "Do all stores at Station Mall keep the mall's hours?"
     a: "Not necessarily. The mall's page lists the mall's own hours; individual stores may set their own, so check a store before you go."
 sources:
   - title: "About - Station Mall (Hours of Operation and Holiday Hours)"
     url: "https://thestationmall.com/about/#hours"
     publisher: "Station Mall"
-    date: "2026-12-13"
+    date: "2026-12-28"
   - title: "Service and facility changes during the holiday season"
     url: "https://saultstemarie.ca/?p=26760"
     publisher: "City of Sault Ste. Marie"
@@ -151,11 +151,11 @@ downloads:
 draft: false
 ---
 
-**[Station Mall](https://thestationmall.com/about/#hours) in Sault Ste. Marie, Ont., is closed on Christmas Day, Friday, Dec. 25, 2026, on Boxing Day, Saturday, Dec. 26, and on New Year's Day, Friday, Jan. 1, 2027, according to the hours on its website (read Dec. 13, 2026).** Christmas Eve and New Year's Eve both run 10 a.m. to 4 p.m.
+**[Station Mall](https://thestationmall.com/about/#hours) in Sault Ste. Marie, Ont., is closed on Christmas Day, Friday, Dec. 25, 2026, on Boxing Day, Saturday, Dec. 26, and on New Year's Day, Friday, Jan. 1, 2027, according to the hours on its website (read Dec. 13 and Dec. 28, 2026).** Christmas Eve and New Year's Eve both run 10 a.m. to 4 p.m.
 
 ## Station Mall hours from Dec. 14 to Jan. 3
 
-The mall posts extended holiday hours of 10 a.m. to 9 p.m. for Dec. 14 to 18 and Dec. 21 to 23. Rows marked "Regular hours" come from the weekly schedule, not from the holiday list. Weekdays are computed.
+The mall posted extended holiday hours of 10 a.m. to 9 p.m. for Dec. 14 to 18 and Dec. 21 to 23. Rows marked "Regular hours" come from the weekly schedule, not from the holiday list. Weekdays are computed.
 
 | Date | Mall hours | Label |
 |---|---|---|
@@ -173,9 +173,9 @@ The mall posts extended holiday hours of 10 a.m. to 9 p.m. for Dec. 14 to 18 and
 | Fri., Dec. 25 | Closed | Christmas Day |
 | Sat., Dec. 26 | Closed | Boxing Day |
 | Sun., Dec. 27 | noon to 5 p.m. | Regular hours |
-| Mon., Dec. 28 | 10 a.m. to 9 p.m. | Regular hours |
-| Tue., Dec. 29 | 10 a.m. to 9 p.m. | Regular hours |
-| Wed., Dec. 30 | 10 a.m. to 9 p.m. | Regular hours |
+| Mon., Dec. 28 | 10 a.m. to 8 p.m. | Regular hours |
+| Tue., Dec. 29 | 10 a.m. to 8 p.m. | Regular hours |
+| Wed., Dec. 30 | 10 a.m. to 8 p.m. | Regular hours |
 | Thu., Dec. 31 | 10 a.m. to 4 p.m. | New Year's Eve |
 | Fri., Jan. 1, 2027 | Closed | New Year's Day |
 | Sat., Jan. 2 | 10 a.m. to 5:30 p.m. | Regular hours |
@@ -187,11 +187,11 @@ No. The mall lists Saturday, Dec. 26, as closed. A regular Saturday runs 10 a.m.
 
 ## When does Station Mall reopen after Christmas?
 
-Sunday, Dec. 27, follows the regular Sunday schedule of noon to 5 p.m. Monday to Wednesday, Dec. 28 to 30, are regular weekdays at 10 a.m. to 9 p.m. The mall lists no special hours for those days.
+Sunday, Dec. 27, follows the regular Sunday schedule of noon to 5 p.m. Monday to Wednesday, Dec. 28 to 30, are regular weekdays at 10 a.m. to 8 p.m., the weekday hours on the mall's page on Dec. 28; the page showed a 9 p.m. weekday close when read Dec. 13. The mall lists no special hours for those days.
 
 ## Is Station Mall open on New Year's Eve and New Year's Day?
 
-On Thursday, Dec. 31, the mall closes at 4 p.m., five hours before the regular weekday closing of 9 p.m. It is closed Friday, Jan. 1, 2027. Saturday, Jan. 2, returns to the regular 10 a.m. to 5:30 p.m. The [January 2027 calendar](/january-calendars.html) shows the dates around it.
+On Thursday, Dec. 31, the mall closes at 4 p.m., four hours before the regular weekday closing of 8 p.m. It is closed Friday, Jan. 1, 2027. Saturday, Jan. 2, returns to the regular 10 a.m. to 5:30 p.m. The [January 2027 calendar](/january-calendars.html) shows the dates around it.
 
 ## Do stores at Station Mall keep the mall's hours?
 

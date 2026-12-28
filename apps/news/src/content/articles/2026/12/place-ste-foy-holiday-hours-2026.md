@@ -3,7 +3,7 @@ title: "Place Ste-Foy Holiday Hours 2026: Closed Dec. 25 and Jan. 1"
 description: "Place Ste-Foy in Quebec City is closed Dec. 25 and Jan. 1 and open 10 a.m. to 5 p.m. on Dec. 24, 26 and 31. Day-by-day table and a free printable."
 type: news
 publishedAt: "2026-12-10T06:30:00-05:00"
-updatedAt: "2026-12-10T06:30:00-05:00"
+updatedAt: "2026-12-28T16:25:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["place ste-foy holiday hours 2026", "place ste-foy boxing day hours", "place ste foy heures des fêtes 2026", "place ste-foy new years day"]
@@ -74,7 +74,7 @@ sources:
   - title: "Heures d'ouverture des commerces lors des jours fériés"
     url: "https://www.quebec.ca/entreprises-et-travailleurs-autonomes/commerce/ouverture-commerces/jours-feries"
     publisher: "Gouvernement du Québec"
-    date: "2026-11-23"
+    date: "2026-12-15"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -105,7 +105,7 @@ draft: false
 
 ## Place Ste-Foy hours from Dec. 24 to Jan. 2
 
-The mall's regular hours are Monday to Wednesday 10 a.m. to 6 p.m., Thursday and Friday 10 a.m. to 9 p.m., Saturday 9 a.m. to 5 p.m. and Sunday 10 a.m. to 5 p.m. Its holiday list adds five days. Weekdays are computed. The last column is what the Government of Quebec's page, last updated Nov. 23, 2026, says about general stores.
+The mall's regular hours are Monday to Wednesday 10 a.m. to 6 p.m., Thursday and Friday 10 a.m. to 9 p.m., Saturday 9 a.m. to 5 p.m. and Sunday 10 a.m. to 5 p.m. Its holiday list adds five days. Weekdays are computed. The last column is what the Government of Quebec's page, last updated Dec. 15, 2026, says about general stores.
 
 | Date | Mall hours | Regular hours that day | Quebec rule for general stores |
 |---|---|---|---|
