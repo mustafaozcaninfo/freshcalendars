@@ -9,15 +9,14 @@ category: food-menus
 keywords: ["mortons menu prices", "morton's steakhouse prices", "mortons ribeye price"]
 hero:
   src: ../../../../assets/news/mortons-steakhouse-menu-prices-2027/mortons-steakhouse-menu-prices-2027.webp
-  alt: "Entrance of a Morton's The Steakhouse restaurant with the sign above the door, for the Morton's Steakhouse menu prices 2027 price check"
-  caption: "Morton's The Steakhouse at King of Prussia Mall in Pennsylvania. The prices in this story were read from the chain's pages for Manhattan and Louisville, Kentucky."
-  credit: "Photo: Dough4872 / Wikimedia Commons, cropped, edited"
+  alt: "Entrance of a Morton's The Steakhouse restaurant in San Jose, California, with a red awning over the door, for the Morton's Steakhouse menu prices 2027 price check"
+  caption: "Morton's The Steakhouse in San Jose, California. The prices in this story were read from the chain's pages for Manhattan and Louisville, Kentucky."
+  credit: "Photo: Michael Gray / Wikimedia Commons, cropped, edited"
   license:
-    name: "CC BY-SA 4.0"
-    url: "https://creativecommons.org/licenses/by-sa/4.0"
-    source: "https://commons.wikimedia.org/wiki/File:Morton%27s_The_Steakhouse_at_King_of_Prussia_Mall.jpeg"
-    author: "Dough4872"
-    authorUrl: "https://commons.wikimedia.org/wiki/User:Dough4872"
+    name: "CC BY-SA 2.0"
+    url: "https://creativecommons.org/licenses/by-sa/2.0"
+    source: "https://commons.wikimedia.org/wiki/File:Mortons_Steak_House_Restaurant_San_Jose.jpg"
+    author: "Michael Gray"
 assets:
   overlay: true
   kicker: "Morton's menu prices, 2027"
