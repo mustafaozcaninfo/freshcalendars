@@ -179,4 +179,4 @@ The one-page sheet lists all 16 games in NFL.com's order, each with a blank "Day
 
 ## What comes after Week 18 in the NFL calendar?
 
-The NFL's important dates list Wild Card Weekend for Jan. 16-18, the Divisional round for Jan. 23-24, the Conference Championships on Jan. 31 and Super Bowl 61 (LXI) on Sunday, Feb. 14, 2027, at SoFi Stadium in Inglewood, California. Our [NFL playoff schedule](/news/nfl-playoff-schedule-2027-wild-card-divisional-championship-super-bowl-lxi/) story has the full dates.
+The NFL's important dates list Wild Card Weekend for Jan. 16-18, the Divisional round for Jan. 23-24, the Conference Championships on Jan. 31 and [Super Bowl 61 (LXI)](/news/super-bowl-lxi-2027-date-sofi-stadium-channel-halftime/) on Sunday, Feb. 14, 2027, at SoFi Stadium in Inglewood, California. Our [NFL playoff schedule](/news/nfl-playoff-schedule-2027-wild-card-divisional-championship-super-bowl-lxi/) story has the full dates.
