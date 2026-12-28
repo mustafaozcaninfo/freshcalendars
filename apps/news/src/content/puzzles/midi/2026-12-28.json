@@ -1,0 +1,437 @@
+{
+ "title": "Holy Smokes, Batman!",
+ "editor": "Ian Livengood",
+ "publicationDate": "2026-12-28",
+ "constructors": [
+  "Aaron Gee and Avery Gee Katz"
+ ],
+ "width": 9,
+ "height": 9,
+ "cells": [
+  null,
+  "G",
+  "A",
+  "S",
+  null,
+  "B",
+  "A",
+  "T",
+  "H",
+  "N",
+  "A",
+  "R",
+  "C",
+  null,
+  "O",
+  "W",
+  "I",
+  "E",
+  "O",
+  "V",
+  "E",
+  "R",
+  "P",
+  "O",
+  "W",
+  "E",
+  "R",
+  "V",
+  "E",
+  "N",
+  "U",
+  "E",
+  null,
+  null,
+  null,
+  null,
+  null,
+  "L",
+  "A",
+  "B",
+  "A",
+  "M",
+  "B",
+  "A",
+  null,
+  null,
+  null,
+  null,
+  null,
+  "S",
+  "A",
+  "S",
+  "H",
+  "A",
+  "P",
+  "I",
+  "Z",
+  "Z",
+  "A",
+  "P",
+  "I",
+  "E",
+  "S",
+  "O",
+  "N",
+  "I",
+  "O",
+  "N",
+  null,
+  "D",
+  "A",
+  "H",
+  "I",
+  "N",
+  "G",
+  "O",
+  "T",
+  null,
+  "E",
+  "D",
+  "Y"
+ ],
+ "clues": [
+  {
+   "direction": "Across",
+   "label": "1",
+   "text": "Utility bill often more expensive in the winter",
+   "cells": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "4",
+   "text": "Alternative to a shower",
+   "cells": [
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "8",
+   "text": "Drug cop, informally",
+   "cells": [
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "9",
+   "text": "Affliction that can be \"cured\" by a hug",
+   "cells": [
+    14,
+    15,
+    16,
+    17
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "10",
+   "text": "Defeat with superior force",
+   "cells": [
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "12",
+   "text": "First thing booked for a wedding, usually",
+   "cells": [
+    27,
+    28,
+    29,
+    30,
+    31
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "13",
+   "text": "Mexican folk song popularized in the U.S. by Ritchie Valens",
+   "cells": [
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "17",
+   "text": "___ Fierce (Beyoncé alter ego)",
+   "cells": [
+    49,
+    50,
+    51,
+    52,
+    53
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "19",
+   "text": "Favorite entrees of the Teenage Mutant Ninja Turtles",
+   "cells": [
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "23",
+   "text": "French ___ soup",
+   "cells": [
+    63,
+    64,
+    65,
+    66,
+    67
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "24",
+   "text": "\"Zip-a-Dee-Doo-___\"",
+   "cells": [
+    69,
+    70,
+    71
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "25",
+   "text": "Gold brick",
+   "cells": [
+    72,
+    73,
+    74,
+    75,
+    76
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "26",
+   "text": "Big name in ice cream",
+   "cells": [
+    78,
+    79,
+    80
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "1",
+   "text": "Auctioneer's mallet",
+   "cells": [
+    1,
+    10,
+    19,
+    28,
+    37
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "2",
+   "text": "Locale for a hockey game ",
+   "cells": [
+    2,
+    11,
+    20,
+    29,
+    38
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "3",
+   "text": "Work as a dishwasher, say",
+   "cells": [
+    3,
+    12,
+    21,
+    30,
+    39
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "4",
+   "text": "Dearie",
+   "cells": [
+    5,
+    14,
+    23
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "5",
+   "text": "\"Adorbs\"",
+   "cells": [
+    6,
+    15,
+    24
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "6",
+   "text": "Formal attire that might clip on",
+   "cells": [
+    7,
+    16,
+    25
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "7",
+   "text": "\"On ___ Majesty's Secret Service\" (Bond film)",
+   "cells": [
+    8,
+    17,
+    26
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "8",
+   "text": "Month to vote in person: Abbr.",
+   "cells": [
+    9,
+    18,
+    27
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "11",
+   "text": "Feudal farmer",
+   "cells": [
+    22,
+    31,
+    40,
+    49,
+    58,
+    67,
+    76
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "14",
+   "text": "Graphic in the Uber or Lyft app",
+   "cells": [
+    41,
+    50,
+    59
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "15",
+   "text": "Second half of a vinyl record",
+   "cells": [
+    42,
+    51,
+    60,
+    69,
+    78
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "16",
+   "text": "\"Go ___, make my day\"",
+   "cells": [
+    43,
+    52,
+    61,
+    70,
+    79
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "18",
+   "text": "In need of lotion, perhaps",
+   "cells": [
+    53,
+    62,
+    71,
+    80
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "19",
+   "text": "Hawaiian food made by pounding taro",
+   "cells": [
+    54,
+    63,
+    72
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "20",
+   "text": "Tavern",
+   "cells": [
+    55,
+    64,
+    73
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "21",
+   "text": "Counterpart of zag",
+   "cells": [
+    56,
+    65,
+    74
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "22",
+   "text": "Panda cam locale",
+   "cells": [
+    57,
+    66,
+    75
+   ]
+  }
+ ]
+}
