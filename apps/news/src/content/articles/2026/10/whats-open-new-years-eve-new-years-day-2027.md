@@ -1,10 +1,10 @@
 ---
 title: "Are Banks Open New Year's Day 2027? Closed Fri., Jan. 1"
-description: "New Year's Day 2027 is Friday, Jan. 1, a federal holiday. A table of mail, banks, markets and stores for Dec. 31 and Jan. 1."
+description: "New Year's Day 2027 is Friday, Jan. 1: Chase and Wells Fargo are closed. Bank of America, mail, markets and stores for Dec. 31 and Jan. 1."
 type: news
 publishedAt: "2026-10-30T15:49:00-04:00"
 featuredUntil: "2027-01-01T23:00:00-05:00"
-updatedAt: "2026-12-26T11:23:00-05:00"
+updatedAt: "2026-12-28T03:25:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["what's closed on new year's day 2027", "is mail delivered on new year's day", "stock market new year's eve 2026", "new year's eve 2026 closures"]
@@ -21,8 +21,8 @@ hero:
     authorUrl: "https://commons.wikimedia.org/wiki/User:AgnosticPreachersKid"
 summary:
   - "New Year's Day is Friday, Jan. 1, 2027, a federal holiday per the Office of Personnel Management (OPM); December 31 is not one."
-  - "The New York Stock Exchange (NYSE) trades a full day on Thursday, Dec. 31, 2026, and is closed Friday, Jan. 1, 2027."
-  - "The bond market is different: the Securities Industry and Financial Markets Association (SIFMA) recommends a 2:00 p.m. Eastern Time (ET) early close on Dec. 31."
+  - "The New York Stock Exchange (NYSE) trades a full day Dec. 31 and closes Jan. 1; the Securities Industry and Financial Markets Association (SIFMA) recommends a 2:00 p.m. Eastern Time (ET) early bond close Dec. 31."
+  - "Chase and Wells Fargo list New Year's Day as a closed holiday, and the Bank of America branches we checked in New York, Los Angeles and Phoenix are closed Jan. 1."
   - "Costco warehouses in the U.S. are closed on New Year's Day. Walmart lists regular hours both days, and Target says all stores are open Dec. 31 with hours that vary Jan. 1."
 internalLinks:
   - href: "/when-is/new-years-day/"
@@ -40,7 +40,9 @@ faq:
   - q: "Is mail delivered on New Year's Day 2027?"
     a: "The U.S. Postal Service (USPS) lists New Year's Day, Friday, Jan. 1, 2027, as a postal holiday, so there is no regular mail delivery. USPS says services and hours may vary by location on Thursday, Dec. 31, and regular mail delivery and retail services resume Saturday, Jan. 2."
   - q: "Are banks open on New Year's Eve 2026?"
-    a: "December 31 is not on the Federal Reserve holiday list, so it is not a Federal Reserve holiday. Individual banks set their own branch hours."
+    a: "December 31 is not a Federal Reserve holiday. Bank of America, U.S. Bank and TD Bank branches we checked show 9 a.m. to 5 p.m.; the Capital One branches we checked show 9 a.m. to 2 p.m. Hours differ by branch, so check yours."
+  - q: "Are Chase, Bank of America and Wells Fargo open on New Year's Day 2027?"
+    a: "Chase's holiday schedule says its U.S. offices are generally closed on Friday, Jan. 1. Wells Fargo lists New Year's Day among the holidays when its branches close. The three Bank of America branches we checked are closed that day."
   - q: "Is Dec. 31 a federal holiday?"
     a: "No. The Office of Personnel Management (OPM) lists only Friday, Jan. 1, 2027, as New Year's Day."
 sources:
@@ -58,6 +60,37 @@ sources:
     url: "https://about.usps.com/newsroom/national-releases/2026/1216-usps-announces-holiday-operating-schedule.htm"
     publisher: "U.S. Postal Service"
     date: "2026-12-16"
+  - title: "Holiday schedule"
+    url: "https://www.chase.com/content/dam/chase-ux/documents/commercial-banking/chase-connect/cco_la_holidays.pdf"
+    publisher: "JPMorgan Chase Bank"
+  - title: "Bank of America in New York with Walk-Up ATM"
+    url: "https://locators.bankofamerica.com/ny/newyork/financial-centers-new-york-15222.html"
+    publisher: "Bank of America"
+  - title: "Bank of America in Los Angeles branch page"
+    url: "https://locators.bankofamerica.com/ca/losangeles/financial-centers-los-angeles-11794.html"
+    publisher: "Bank of America"
+  - title: "Bank of America in Phoenix branch page"
+    url: "https://locators.bankofamerica.com/az/phoenix/financial-centers-phoenix-7518.html"
+    publisher: "Bank of America"
+  - title: "ATM and Branch Locator Help"
+    url: "https://www.wellsfargo.com/help/locations/"
+    publisher: "Wells Fargo"
+  - title: "How Do Bank Holidays Affect Direct Deposit and Other Transactions?"
+    url: "https://www.citi.com/banking/personal-banking-guide/basic-finance/how-bank-holidays-affect-direct-deposit"
+    publisher: "Citi"
+    date: "2026-11-18"
+  - title: "5100 Federal Blvd Bank Atm San Diego CA 92105"
+    url: "https://www.usbank.com/locations/california/san-diego/5100-federal-blvd-bank-atm/"
+    publisher: "U.S. Bank"
+  - title: "Capital One Branch, ATM & Café Location Finder"
+    url: "https://locations.capitalone.com/bank/ny/86th%20Street-Bensonhurst-branch-46676"
+    publisher: "Capital One"
+  - title: "TD Bank & ATM 85th & 3rd"
+    url: "https://locations.td.com/us/1504-3rd-avenue-85th-3rd"
+    publisher: "TD Bank"
+  - title: "2026 U.S. UPS Holiday Operations Schedule"
+    url: "https://assets.ups.com/adobe/assets/urn:aaid:aem:4756cbe3-c3b7-4bfb-a79e-1d285308dc2e/original/as/2026-holiday-operations-schedule-us-en.pdf"
+    publisher: "UPS"
   - title: "Holiday Schedule (K.8)"
     url: "https://www.federalreserve.gov/aboutthefed/k8.htm"
     publisher: "Federal Reserve Board"
@@ -102,6 +135,8 @@ assets:
       - ["Federal offices", "Dec. 31: not a federal holiday. Jan. 1: closed (federal holiday)."]
       - ["USPS", "Dec. 31: hours may vary by location. Jan. 1: closed. Regular mail and retail services resume Sat., Jan. 2."]
       - ["Federal Reserve and banks that follow its schedule", "Dec. 31: not on the Federal Reserve holiday list. Jan. 1: closed."]
+      - ["Large banks, Jan. 1", "Closed: Chase, Wells Fargo, Citi, Capital One, U.S. Bank; Bank of America and TD Bank branches we checked."]
+      - ["Large banks, Dec. 31", "Branches we checked: Bank of America, U.S. Bank, TD Bank 9 a.m. to 5 p.m.; Capital One 9 a.m. to 2 p.m. Others: check your branch."]
       - ["NYSE stock market", "Dec. 31: full trading day. Jan. 1: closed."]
       - ["Bond market (industry recommendation)", "Dec. 31: early close 2:00 p.m. ET recommended. Jan. 1: closed."]
       - ["Costco (U.S. warehouses)", "Jan. 1: closed. Dec. 31: not on the closure list."]
@@ -111,8 +146,10 @@ assets:
       - ["Walmart", "Both days: stores open and close at their regular hours."]
       - ["Kroger, CVS, Trader Joe's, Aldi", "Not yet announced; check the store locator."]
       - ["Home Depot", "Dec. 31: closes 6 p.m. Jan. 1: 9 a.m. to 8 p.m."]
-      - ["Lowe's, Starbucks, UPS, FedEx", "Not yet announced; check the store locator."]
-    note: "Source: Office of Personnel Management, U.S. Postal Service, Federal Reserve Board, NYSE, Securities Industry and Financial Markets Association, Costco, Whole Foods Market, Walgreens, Target, Walmart, The Home Depot."
+      - ["UPS", "Dec. 31: Air delivery only, no Ground. Jan. 1: Ground, Air, International closed. UPS Store: limited locations both days."]
+      - ["Lowe's, Starbucks", "Not yet announced; check the store locator."]
+      - ["FedEx", "Not confirmed; check fedex.com for both days."]
+    note: "Source: Office of Personnel Management, U.S. Postal Service, Federal Reserve Board, NYSE, Securities Industry and Financial Markets Association, Costco, Whole Foods Market, Walgreens, Target, Walmart, The Home Depot, JPMorgan Chase Bank, Bank of America, Wells Fargo, Citi, U.S. Bank, Capital One, TD Bank, UPS."
     description: "One-page checklist of what is open and closed on New Year's Eve, Dec. 31, 2026, and New Year's Day, Jan. 1, 2027."
     alt: "Printable checklist of New Year's Eve and New Year's Day 2027 closures"
 downloads:
@@ -136,6 +173,14 @@ downloads:
 | [U.S. Postal Service](https://about.usps.com/newsroom/national-releases/2026/1216-usps-announces-holiday-operating-schedule.htm) | Hours may vary by location | Listed as a postal holiday; no regular mail delivery |
 | Federal Reserve Banks | Not on the holiday list | Closed |
 | Banks that follow the Federal Reserve holiday schedule | Dec. 31 is not on the Federal Reserve holiday list; branch hours vary by bank | Closed |
+| [Chase](https://www.chase.com/content/dam/chase-ux/documents/commercial-banking/chase-connect/cco_la_holidays.pdf) | Not on the holiday schedule; check the branch locator | Closed (U.S. offices generally) |
+| [Bank of America](https://locators.bankofamerica.com/ny/newyork/financial-centers-new-york-15222.html) | Branches we checked: 9 a.m. to 5 p.m. | Branches we checked: closed |
+| [Wells Fargo](https://www.wellsfargo.com/help/locations/) | Not on the closure list; check the locator | Branches closed |
+| [Citi](https://www.citi.com/banking/personal-banking-guide/basic-finance/how-bank-holidays-affect-direct-deposit) | Not addressed; check your branch | Branches closed on banking holidays |
+| [U.S. Bank](https://www.usbank.com/locations/california/san-diego/5100-federal-blvd-bank-atm/) | Branches we checked: 9 a.m. to 5 p.m. | Closed |
+| [Capital One](https://locations.capitalone.com/bank/ny/86th%20Street-Bensonhurst-branch-46676) | Branches we checked: 9 a.m. to 2 p.m. | All branches closed |
+| [TD Bank](https://locations.td.com/us/1504-3rd-avenue-85th-3rd) | Stores we checked: 9 a.m. to 5 p.m. | Stores we checked: closed |
+| Pittsburgh-based bank holding company (PNC) | Not confirmed; check its branch locator | Not confirmed; check its branch locator |
 | NYSE stock market | Full trading day, no early close | Closed |
 | Bond market (industry association recommendation) | Early close, 2:00 p.m. ET | Closed |
 | Costco (U.S. warehouses) | Not on the closure list | Closed |
@@ -145,7 +190,9 @@ downloads:
 | Walmart | Regular hours | Regular hours |
 | Kroger, CVS, Trader Joe's, Aldi | Not yet announced; check the store locator | Not yet announced; check the store locator |
 | [Home Depot](/news/is-home-depot-open-new-years-day-2027-new-years-eve-hours/) | Closes 6 p.m. | Open 9 a.m. to 8 p.m. |
-| Lowe's, Starbucks, UPS, FedEx | Not yet announced; check the store locator | Not yet announced; check the store locator |
+| [UPS](https://assets.ups.com/adobe/assets/urn:aaid:aem:4756cbe3-c3b7-4bfb-a79e-1d285308dc2e/original/as/2026-holiday-operations-schedule-us-en.pdf) | Air and international Air delivery only; no Ground | Ground, Air and International closed |
+| Lowe's, Starbucks | Not yet announced; check the store locator | Not yet announced; check the store locator |
+| FedEx | Not confirmed; check fedex.com | Not confirmed; check fedex.com |
 
 A printable version of these rows, "New Year's Eve and Day 2027 closures," is in the downloads for this story.
 
@@ -161,12 +208,20 @@ The U.S. Postal Service (USPS) lists New Year's Day, Friday, Jan. 1, 2027, among
 
 ## Are banks open on New Year's Day and New Year's Eve?
 
-The Federal Reserve Board's holiday list for 2027 includes "New Year's Day, January 1," and Federal Reserve Banks are closed that day. Banks that follow the Federal Reserve holiday schedule are closed too. December 31 is not on the list. Branch hours on that Thursday are set by each bank, so check yours.
+Wells Fargo says its branches are closed on New Year's Day, and Chase's holiday schedule lists Jan. 1, 2027, under days its U.S. offices are generally closed. The Bank of America branches we checked in New York, Los Angeles and Phoenix are closed that Friday and show regular Thursday hours, 9 a.m. to 5 p.m., on Dec. 31. Neither Chase's schedule nor Wells Fargo's closure list includes Dec. 31, so use their branch locators for that day's hours.
+
+Citi lists New Year's Day among federal banking holidays and says local branches are not open on those days. U.S. Bank branch pages list it as a closed holiday; the San Diego and Denver branches we checked show 9 a.m. to 5 p.m. on New Year's Eve, and holiday hours may vary by branch. Capital One says all branches will be closed Jan. 1, and its Washington and Brooklyn branches we checked show 9 a.m. to 2 p.m. on Thursday. Three TD Bank stores we checked in Manhattan show 9 a.m. to 5 p.m. on Dec. 31, an hour earlier than their usual 6 p.m. close, and closed on Jan. 1. We could not confirm either day from PNC's own pages. For PNC and any bank not named here, check the branch locator.
+
+Federal Reserve Banks are closed Jan. 1: the Federal Reserve Board's 2027 holiday list includes "New Year's Day, January 1." Banks that follow that schedule are closed too. December 31 is not on the list.
+
+## Is UPS open on New Year's Eve and New Year's Day?
+
+UPS's 2026 holiday operations schedule shows delivery of UPS Air and international Air packages only on Thursday, Dec. 31, with no Ground service. Air pickup that day happens only if it was arranged by Monday, Dec. 28. On Friday, Jan. 1, UPS Domestic Ground, Air and International services are closed, while UPS Express Critical is available. The UPS Store has limited locations open on both days, so call yours first.
 
 ## Which stores are open on New Year's Day 2027?
 
 Costco's customer service page lists New Year's Day among the days its U.S. warehouses are closed; our [Costco holiday hours and closures](/news/costco-holiday-hours-closures-2026-2027/) story has the full list. Whole Foods Market says "many of our stores are open for modified hours on Thanksgiving, Christmas Eve, New Year's Eve and New Year's Day," so its hours depend on the store.
 
-[Walgreens](/news/is-walgreens-open-new-years-day-2027-new-years-eve-hours/) says in its 2026 Holiday Hub that stores are open regular hours on New Year's Eve and New Year's Day. Many pharmacies are open too, with hours that vary by location. Walmart's 2026 holiday hours page says its stores open and close at their regular hours on both Thursday, Dec. 31, 2026, and Friday, Jan. 1, 2027. Home Depot's 2026 holiday hours page lists New Year's Eve, Thursday, Dec. 31, with a 6 p.m. close and New Year's Day, Friday, Jan. 1, 2027, from 9 a.m. to 8 p.m.; it notes that times can vary by location. Target's 2026 holiday shopping fact sheet, updated Dec. 10, 2026, says all stores are open on New Year's Eve, Dec. 31, and that on New Year's Day, Jan. 1, store hours vary by location, with hours for any store in Target's Store Locator. Kroger, CVS, Trader Joe's, Aldi, Lowe's, Starbucks, UPS and FedEx have not announced 2026-27 hours, so use each store locator closer to the date. The same question for the previous holiday is answered in our [Christmas Eve and Christmas Day 2026 store hours](/news/christmas-eve-christmas-day-2026-store-hours/) story, and the federal calendar for the year is in [federal holidays 2027 and observed dates](/news/federal-holidays-2027-observed-dates-list/).
+[Walgreens](/news/is-walgreens-open-new-years-day-2027-new-years-eve-hours/) says in its 2026 Holiday Hub that stores are open regular hours on New Year's Eve and New Year's Day. Many pharmacies are open too, with hours that vary by location. Walmart's 2026 holiday hours page says its stores open and close at their regular hours on both Thursday, Dec. 31, 2026, and Friday, Jan. 1, 2027. Home Depot's 2026 holiday hours page lists New Year's Eve, Thursday, Dec. 31, with a 6 p.m. close and New Year's Day, Friday, Jan. 1, 2027, from 9 a.m. to 8 p.m.; it notes that times can vary by location. Target's 2026 holiday shopping fact sheet, updated Dec. 10, 2026, says all stores are open on New Year's Eve, Dec. 31, and that on New Year's Day, Jan. 1, store hours vary by location, with hours for any store in Target's Store Locator. Kroger, CVS, Trader Joe's, Aldi, Lowe's and Starbucks have not announced 2026-27 hours, so use each store locator closer to the date. We could not confirm FedEx's schedule for the two days, so check fedex.com. The same question for the previous holiday is answered in our [Christmas Eve and Christmas Day 2026 store hours](/news/christmas-eve-christmas-day-2026-store-hours/) story, and the federal calendar for the year is in [federal holidays 2027 and observed dates](/news/federal-holidays-2027-observed-dates-list/).
 
 Plan the first week of the year on our [January printable calendars](/january-calendars.html). For the New Year's Eve celebration itself, see our [Times Square ball drop](/news/times-square-ball-drop-2026-time-how-to-watch-time-zones/) guide, with the time and how to watch.
