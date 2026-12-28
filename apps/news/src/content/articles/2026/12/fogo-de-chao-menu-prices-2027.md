@@ -7,6 +7,16 @@ updatedAt: "2026-12-28T14:00:00-05:00"
 authors: [aaron-kessler]
 category: food-menus
 keywords: ["fogo de chao prices", "fogo de chao menu prices", "fogo de chao price per person", "fogo de chao lunch price"]
+hero:
+  src: ../../../../assets/news/fogo-de-chao-menu-prices-2027/fogo-de-chao-menu-prices-2027.webp
+  alt: "Street corner with a Fogo de Chão restaurant and its sign in Chicago, for the Fogo de Chão prices 2027 price check"
+  caption: "A Fogo de Chão restaurant in Chicago. The prices in this story were read from the chain's menu pages for New York and Addison, Texas."
+  credit: "Photo: Stephen Hogan / Wikimedia Commons, cropped, edited"
+  license:
+    name: "CC BY 2.0"
+    url: "https://creativecommons.org/licenses/by/2.0"
+    source: "https://commons.wikimedia.org/wiki/File:Site_of_the_Puralator_Heist.jpg"
+    author: "Stephen Hogan"
 assets:
   overlay: true
   kicker: "Fogo de Chão prices, 2027"
