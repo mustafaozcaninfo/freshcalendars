@@ -86,7 +86,7 @@ internalLinks:
     label: "When is Christmas Day 2026?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [restaurants-open-christmas-day-2026-hours-by-chain, red-lobster-christmas-day-2026-open-hours, chilis-christmas-day-2026-open-hours]
+related: [olive-garden-menu-prices-2027, restaurants-open-christmas-day-2026-hours-by-chain, red-lobster-christmas-day-2026-open-hours]
 downloads:
   - group: "Olive Garden Christmas 2026 Hours Checklist printables"
     title: "Olive Garden Christmas 2026 Hours Checklist"
