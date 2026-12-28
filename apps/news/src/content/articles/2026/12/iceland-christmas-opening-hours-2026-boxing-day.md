@@ -1,64 +1,64 @@
 ---
-title: "Iceland Christmas Opening Hours 2026: Shut Boxing Day Last Year"
-description: "Iceland has not announced 2026 Christmas hours; in 2025 it shut Boxing Day in England, Wales and Northern Ireland. Dec. 24 to Jan. 4 table and printable."
+title: "Iceland Christmas Opening Hours 2026: Selected Stores Open Jan. 1"
+description: "Selected Iceland stores open New Year's Day, Jan. 1, 2027, and most on Dec. 31, Examiner Live says. In 2025 it shut Jan. 1 in England and Wales."
 type: news
 publishedAt: "2026-12-03T18:40:00-05:00"
-updatedAt: "2026-12-03T18:40:00-05:00"
+updatedAt: "2026-12-27T23:53:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["iceland christmas opening times 2026", "is iceland open on boxing day", "iceland new year's eve opening hours", "iceland opening hours christmas eve"]
 dateline: "London"
 assets:
   overlay: true
-  kicker: "Iceland, Boxing Day, Sat., Dec. 26"
-  date: "2026-12-26"
-  card: { top: "Iceland on Boxing Day 2025 in England", big: "Closed", bottom: "2026 hours not yet announced" }
+  kicker: "Iceland, New Year's Day, Fri., Jan. 1, 2027"
+  date: "2027-01-01"
+  card: { top: "New Year's Day, Fri., Jan. 1", big: "Open", bottom: "Selected stores, says Examiner Live" }
   printable:
     kit: fact-table
     slug: iceland-christmas-hours-2026-2027
     group: iceland-christmas-hours-2026
     title: "Iceland Christmas Hours 2026-27: Dec. 24 to Jan. 4"
-    subtitle: "2026 hours not yet announced, what two newsrooms reported for 2025, and the bank holidays"
-    note: "Source: GOV.UK bank holidays; Sunday Trading Act 1994; LBC and TheManc (2025 hours). Iceland's own 2026 hours could not be read. Weekdays are computed."
-    description: "One-page Iceland Christmas hours card for 2026-27: Dec. 24 to Jan. 4 dates, what newsrooms reported for 2025, the Scotland differences, and a line for your store."
+    subtitle: "Selected stores open Jan. 1, most on Dec. 31; exact 2026-27 hours are not confirmed"
+    note: "Source: Examiner Live and The Manc (2026-27); LBC and The Manc (2025 hours); GOV.UK bank holidays; Sunday Trading Act 1994. Weekdays are computed."
+    description: "One-page Iceland Christmas hours card for 2026-27: Dec. 24 to Jan. 4 dates, which days newsrooms report as open, 2025 hours, and a line for your store."
     alt: "Printable Iceland Christmas hours 2026-27 table: Dec. 24, Christmas Day, Boxing Day, New Year's Eve and New Year's Day"
     data:
       columns:
         - { key: date, label: "Date" }
-        - { key: status, label: "2026 status" }
+        - { key: status, label: "2026-27 reports" }
         - { key: last, label: "Last year (2025)" }
       rows:
-        - cells: { date: "Thu., Dec. 24, Christmas Eve", status: "Not yet announced", last: "8 a.m. to 5 p.m." }
+        - cells: { date: "Thu., Dec. 24, Christmas Eve", status: "Hours not confirmed", last: "8 a.m. to 5 p.m." }
           src: 4
           quote: "Christmas Eve: 8am to 5pm"
-        - cells: { date: "Fri., Dec. 25, Christmas Day", status: "Not yet announced; bank holiday", last: "Closed" }
-          src: 1
-          quote: "25 December | Friday | Christmas Day"
-        - cells: { date: "Sat., Dec. 26, Boxing Day", status: "Not yet announced; bank holiday moves to Dec. 28", last: "Closed in England, Wales and Northern Ireland; Scotland 9 a.m. to 6 p.m. (LBC)" }
-          src: 4
-          quote: "Boxing Day: Closed in England, Wales and Northern Ireland. Open in Scotland 9am to 6pm"
-        - cells: { date: "Sun., Dec. 27", status: "Not yet announced; large stores in England and Wales open six hours at most", last: "8 a.m. to 8 p.m. (Dec. 27-30)" }
+        - cells: { date: "Fri., Dec. 25, Christmas Day", status: "Closed; bank holiday", last: "Closed" }
+          src: 9
+          quote: "Christmas Day: Closed."
+        - cells: { date: "Sat., Dec. 26, Boxing Day", status: "Selected stores open (Examiner Live); bank holiday moves to Dec. 28", last: "Closed in England, Wales and Northern Ireland; Scotland 9 a.m. to 6 p.m. (LBC)" }
+          src: 9
+          quote: "Boxing Day: Select stores open"
+        - cells: { date: "Sun., Dec. 27", status: "Not confirmed; six hours at most for large stores in England and Wales", last: "8 a.m. to 8 p.m. (Dec. 27-30)" }
           src: 3
           quote: "during any continuous period of six hours on a Sunday beginning no earlier than 10 am and ending no later than 6 pm"
-        - cells: { date: "Mon., Dec. 28, Boxing Day substitute day", status: "Not yet announced; bank holiday", last: "8 a.m. to 8 p.m. (Dec. 27-30)" }
+        - cells: { date: "Mon., Dec. 28, Boxing Day substitute day", status: "Hours not confirmed; bank holiday", last: "8 a.m. to 8 p.m. (Dec. 27-30)" }
           src: 1
           quote: "28 December | Monday | Boxing Day (substitute day)"
-        - cells: { date: "Tue., Dec. 29 and Wed., Dec. 30", status: "Not yet announced", last: "8 a.m. to 8 p.m." }
+        - cells: { date: "Tue., Dec. 29 and Wed., Dec. 30", status: "Hours not confirmed", last: "8 a.m. to 8 p.m." }
           src: 4
           quote: "December 27-30: 8am to 8pm"
-        - cells: { date: "Thu., Dec. 31, New Year's Eve", status: "Not yet announced", last: "8 a.m. to 6 p.m." }
-          src: 4
-          quote: "New Year's Eve: 8am to 6pm"
-        - cells: { date: "Fri., Jan. 1, 2027, New Year's Day", status: "Not yet announced; bank holiday", last: "Closed in England and Wales; Scotland 9 a.m. to 6 p.m. (LBC)" }
-          src: 4
-          quote: "New Year's Day: Closed in England and Wales. Open in Scotland from 9am to 6pm"
-        - cells: { date: "Mon., Jan. 4, 2027, Scotland only", status: "Not yet announced; Scottish bank holiday", last: "Not reported" }
+        - cells: { date: "Thu., Dec. 31, New Year's Eve", status: "Most stores open (Examiner Live); check your branch", last: "8 a.m. to 6 p.m." }
+          src: 9
+          quote: "New Year's Eve: Most stores open – check local branch."
+        - cells: { date: "Fri., Jan. 1, 2027, New Year's Day", status: "Selected stores open (Examiner Live); bank holiday", last: "Closed in England and Wales; Scotland 9 a.m. to 6 p.m. (LBC)" }
+          src: 9
+          quote: "New Year's Day: Select stores open – check local branch."
+        - cells: { date: "Mon., Jan. 4, 2027, Scotland only", status: "Not announced; Scottish bank holiday", last: "Not reported" }
           src: 1
           quote: "4 January | Monday | 2nd January (substitute day)"
-      note: "Write your Iceland store's hours for each day here once it posts them."
+      note: "Write your Iceland store's hours for each day here after checking the store locator."
       unconfirmed:
-        - { label: "All 2026-27 Iceland Christmas and New Year opening hours", why: "Not announced; iceland.co.uk could not be read on Dec. 3, 2026" }
-        - { label: "Iceland last delivery slot before Christmas 2026", why: "Not yet announced" }
+        - { label: "Exact 2026-27 opening and closing times", why: "The two 2026 reports do not both give clock times; check your store" }
+        - { label: "Scotland on Mon., Jan. 4, 2027", why: "Not announced" }
 hero:
   src: ../../../../assets/news/iceland-christmas-opening-hours-2026-boxing-day/iceland-christmas-opening-hours-2026-boxing-day.webp
   alt: "Iceland supermarket at Chesterfield, a file photo for Iceland Christmas opening hours 2026"
@@ -71,21 +71,21 @@ hero:
     author: "Aethonatic"
     authorUrl: "https://commons.wikimedia.org/wiki/User:Aethonatic"
 summary:
-  - "Iceland has not announced its 2026 Christmas and New Year opening hours; its website could not be read on Dec. 3, 2026."
-  - "In 2025, LBC reported Iceland closed on Boxing Day in England, Wales and Northern Ireland and open 9 a.m. to 6 p.m. in Scotland; TheManc listed Boxing Day as closed."
-  - "Boxing Day 2026 is Saturday, Dec. 26, and GOV.UK moves the bank holiday to Monday, Dec. 28; in 2025 Boxing Day was a Friday."
-  - "MoneySavingExpert reports Iceland opens Christmas delivery bookings 28 calendar days in advance."
+  - "Examiner Live reports selected Iceland stores open on New Year's Day, Fri., Jan. 1, 2027, and most open on New Year's Eve, Thu., Dec. 31; The Manc also lists both days as open."
+  - "Exact 2026-27 opening times are not confirmed, so check the branch on Iceland's online store locator."
+  - "In 2025, LBC reported Iceland closed on Boxing Day in England, Wales and Northern Ireland and on New Year's Day in England and Wales."
+  - "For 2026, both newsrooms reported Iceland closed on Christmas Day, and Examiner Live reported selected stores opening on Boxing Day."
 faq:
-  - q: "Is Iceland open on Boxing Day 2026?"
-    a: "Not announced for Saturday, Dec. 26. In 2025, LBC reported Iceland closed on Boxing Day in England, Wales and Northern Ireland, and TheManc also listed it as closed."
-  - q: "Is Iceland open on Christmas Day 2026?"
-    a: "Iceland has not said. LBC and TheManc both listed it closed on Christmas Day 2025. Christmas Day 2026 is Friday, Dec. 25."
-  - q: "What time does Iceland close on New Year's Eve?"
-    a: "Not announced for Thursday, Dec. 31, 2026. LBC and TheManc both listed 8 a.m. to 6 p.m. for New Year's Eve 2025."
   - q: "Is Iceland open on New Year's Day 2027?"
-    a: "Not announced for Friday, Jan. 1, 2027. In 2025, LBC reported Iceland closed on New Year's Day in England and Wales and open from 9 a.m. to 6 p.m. in Scotland."
+    a: "Some branches are. Examiner Live says select stores open on Friday, Jan. 1, and The Manc lists the day as open. A year earlier, LBC reported England and Wales stores closed."
+  - q: "What time does Iceland close on New Year's Eve?"
+    a: "A closing time for Thursday, Dec. 31, 2026 is not confirmed. Examiner Live says most stores open, so check your branch. In 2025, LBC and The Manc both listed 8 a.m. to 6 p.m."
+  - q: "Was Iceland open on Boxing Day 2026?"
+    a: "Examiner Live reported that selected stores would open on Saturday, Dec. 26, and The Manc listed the day as open."
+  - q: "Was Iceland open on Christmas Day 2026?"
+    a: "No store opening was reported: Examiner Live and The Manc both listed Iceland as closed on Friday, Dec. 25."
   - q: "How do I check my Iceland store's hours?"
-    a: "Use the store finder on iceland.co.uk for the branch. Hours for 2026 had not been posted when this was written."
+    a: "Look up the branch on Iceland's online store locator before travelling. Examiner Live says Iceland urged customers to do that."
 sources:
   - title: "Bank holidays"
     url: "https://www.gov.uk/bank-holidays"
@@ -102,7 +102,7 @@ sources:
     date: "2025-12-24"
   - title: "Full list of Christmas opening hours at all UK supermarkets 2025"
     url: "https://themanc.com/shopping/full-list-of-christmas-opening-hours-at-all-uk-supermarkets-2025"
-    publisher: "TheManc"
+    publisher: "The Manc"
     date: "2025-12-11"
   - title: "Christmas supermarket delivery bookings"
     url: "https://www.moneysavingexpert.com/news/2026/10/christmas-supermarket-delivery-bookings/"
@@ -115,6 +115,14 @@ sources:
   - title: "Our story"
     url: "https://about.iceland.co.uk/our-story/"
     publisher: "Iceland Foods"
+  - title: "All the Christmas opening times from Asda to Waitrose and Halfords to McDonald's - full list"
+    url: "https://www.examinerlive.co.uk/whats-on/shopping/christmas-opening-times-asda-waitrose-35089174"
+    publisher: "Examiner Live"
+    date: "2026-12-22"
+  - title: "Full list of Christmas opening hours at all UK supermarkets 2026"
+    url: "https://themanc.com/shopping/full-list-of-christmas-opening-hours-at-all-uk-supermarkets-2026/"
+    publisher: "The Manc"
+    date: "2026-12-23"
 internalLinks:
   - href: "/when-is/uk-boxing-day/"
     label: "When is Boxing Day in the UK?"
@@ -126,7 +134,7 @@ related: [sainsburys-christmas-opening-hours-2026-boxing-day, asda-christmas-ope
 downloads:
   - group: "Iceland Christmas Hours 2026-27 printables"
     title: "Iceland Christmas Hours 2026-27: Dec. 24 to Jan. 4"
-    description: "One-page Iceland Christmas hours card for 2026-27: Dec. 24 to Jan. 4 dates, what newsrooms reported for 2025, the Scotland differences, and a line for your store."
+    description: "One-page Iceland Christmas hours card for 2026-27: Dec. 24 to Jan. 4 dates, which days newsrooms report as open, 2025 hours, and a line for your store."
     preview: ../../../../assets/news/iceland-christmas-hours-2026/iceland-christmas-hours-2026-2027.png
     alt: "Printable Iceland Christmas hours 2026-27 table: Dec. 24, Christmas Day, Boxing Day, New Year's Eve and New Year's Day"
     pdf: "/news/downloads/iceland-christmas-hours-2026/iceland-christmas-hours-2026-2027.pdf"
@@ -134,7 +142,7 @@ downloads:
     pages: 1
   - group: "Iceland Christmas Hours 2026-27 printables"
     title: "Iceland Christmas Hours 2026-27: Dec. 24 to Jan. 4 (A4)"
-    description: "One-page Iceland Christmas hours card for 2026-27: Dec. 24 to Jan. 4 dates, what newsrooms reported for 2025, the Scotland differences, and a line for your store. A4 paper."
+    description: "One-page Iceland Christmas hours card for 2026-27: Dec. 24 to Jan. 4 dates, which days newsrooms report as open, 2025 hours, and a line for your store. A4 paper."
     preview: ../../../../assets/news/iceland-christmas-hours-2026/iceland-christmas-hours-2026-2027-a4.png
     alt: "Printable Iceland Christmas hours 2026-27 table: Dec. 24, Christmas Day, Boxing Day, New Year's Eve and New Year's Day, A4"
     pdf: "/news/downloads/iceland-christmas-hours-2026/iceland-christmas-hours-2026-2027-a4.pdf"
@@ -143,54 +151,61 @@ downloads:
 draft: false
 ---
 
-**Iceland has not announced its 2026 Christmas store hours, and last year the chain shut on Boxing Day in England, Wales and Northern Ireland, according to Leading Britain's Conversation (LBC).** Iceland's own website could not be read on Dec. 3, 2026, so every 2026 hour below is marked not yet announced.
+**Selected Iceland stores are due to open on New Year's Day, Friday, Jan. 1, 2027, and most on New Year's Eve, Thursday, Dec. 31, according to [Examiner Live](https://www.examinerlive.co.uk/whats-on/shopping/christmas-opening-times-asda-waitrose-35089174).** [The Manc](https://themanc.com/shopping/full-list-of-christmas-opening-hours-at-all-uk-supermarkets-2026/) also lists both days as open. The two do not both give clock times, so exact 2026-27 hours are not confirmed: check your branch on Iceland's online store locator before you go. No chain-wide list from Iceland itself could be read on Dec. 28.
 
-## Iceland hours from Christmas Eve 2026 to Jan. 4
+## Iceland hours from Dec. 28 to Jan. 4
 
-Weekdays are computed from the [GOV.UK bank holiday list](https://www.gov.uk/bank-holidays). The 2025 column is what LBC and TheManc reported for Iceland last year; it is not a 2026 promise.
-
-| Date | 2026 status | Iceland in 2025 | Scotland in 2025 (LBC) |
+| Date | Iceland in 2026-27 | Iceland in 2025 | Scotland in 2025, per Leading Britain's Conversation (LBC) |
 |---|---|---|---|
-| Thu., Dec. 24, Christmas Eve | Not yet announced | 8 a.m. to 5 p.m. | Same |
-| Fri., Dec. 25, Christmas Day | Not yet announced; bank holiday | Closed | Closed |
-| Sat., Dec. 26, Boxing Day | Not yet announced | Closed in England, Wales and Northern Ireland | 9 a.m. to 6 p.m. |
-| Sun., Dec. 27 | Not yet announced; six-hour limit for large stores in England and Wales | 8 a.m. to 8 p.m. (Dec. 27-30) | Not split out |
-| Mon., Dec. 28, Boxing Day substitute day | Not yet announced; bank holiday | 8 a.m. to 8 p.m. (Dec. 27-30) | Not split out |
-| Tue., Dec. 29 and Wed., Dec. 30 | Not yet announced | 8 a.m. to 8 p.m. | Not split out |
-| Thu., Dec. 31, New Year's Eve | Not yet announced | 8 a.m. to 6 p.m. | Not split out |
-| Fri., Jan. 1, 2027, New Year's Day | Not yet announced; bank holiday | Closed in England and Wales | 9 a.m. to 6 p.m. |
-| Mon., Jan. 4, 2027 | Not yet announced; Scottish bank holiday | Not reported | Not reported |
+| Mon., Dec. 28, Boxing Day substitute day | Hours not confirmed; bank holiday | 8 a.m. to 8 p.m. (Dec. 27-30) | Not split out |
+| Tue., Dec. 29 and Wed., Dec. 30 | Hours not confirmed | 8 a.m. to 8 p.m. | Not split out |
+| Thu., Dec. 31, New Year's Eve | Most stores open (Examiner Live) | 8 a.m. to 6 p.m. | Not split out |
+| Fri., Jan. 1, 2027, New Year's Day | Selected stores open (Examiner Live); bank holiday | Closed in England and Wales | 9 a.m. to 6 p.m. |
+| Mon., Jan. 4, 2027 | Not announced; Scottish bank holiday | Not reported | Not reported |
 
-## Is Iceland open on Boxing Day 2026?
+The 2025 columns are last year's hours from LBC and The Manc, and weekdays are computed from the [GOV.UK bank holiday list](https://www.gov.uk/bank-holidays).
 
-Iceland has not said. In 2025, LBC listed Iceland's Boxing Day as "Closed in England, Wales and Northern Ireland. Open in Scotland 9am to 6pm." TheManc, which does not split hours by nation, listed Boxing Day as closed.
+## Is Iceland open on New Year's Day 2027?
 
-Boxing Day 2025 was a Friday. In 2026 it is Saturday, Dec. 26, and GOV.UK puts the substitute bank holiday on Monday, Dec. 28, so whether Iceland again shuts on a Saturday Boxing Day is not announced. See the [UK Boxing Day page](/when-is/uk-boxing-day/) and the [bank holiday story](/news/uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28/).
+Yes, at selected stores, Examiner Live reports, and The Manc lists the day as open. That differs from 2025, when LBC reported Iceland closed on New Year's Day in England and Wales and open from 9 a.m. to 6 p.m. in Scotland. The Manc listed it closed that year.
 
-## What were Iceland's Christmas Eve and Christmas Day hours in 2025?
+## Iceland on New Year's Eve, Dec. 31
 
-LBC and TheManc agree on both days. Christmas Eve 2025 ran 8 a.m. to 5 p.m. and Christmas Day was closed. Christmas Day 2026 is Friday, Dec. 25, and the Christmas Day (Trading) Act 2004 says "A large shop must not be open on Christmas Day for the serving of retail customers" in England and Wales. The date is on the [Christmas Eve page](/when-is/christmas-eve/).
+Examiner Live's entry reads "Most stores open – check local branch," and The Manc lists the day as open. For comparison, both LBC and The Manc gave 8 a.m. to 6 p.m. for [New Year's Eve](/when-is/new-years-eve/) 2025.
 
-## Iceland's hours between Dec. 27 and New Year's Day
+## Christmas Eve to Dec. 27, 2026
 
-For Dec. 27 to 30, 2025, LBC and TheManc both listed 8 a.m. to 8 p.m. New Year's Eve 2025 was 8 a.m. to 6 p.m. in both. On New Year's Day, LBC reported Iceland closed in England and Wales and open from 9 a.m. to 6 p.m. in Scotland; TheManc listed it closed. New Year's Eve 2026 is Thursday, Dec. 31 ([New Year's Eve dates](/when-is/new-years-eve/)) and New Year's Day is Friday, Jan. 1, 2027.
+| Date | What was reported for 2026 | Iceland in 2025 | Scotland in 2025 (LBC) |
+|---|---|---|---|
+| Thu., Dec. 24, Christmas Eve | Hours not confirmed | 8 a.m. to 5 p.m. | Same |
+| Fri., Dec. 25, Christmas Day | Closed (Examiner Live and The Manc); bank holiday | Closed | Closed |
+| Sat., Dec. 26, Boxing Day | Selected stores open (Examiner Live); The Manc listed it open | Closed in England, Wales and Northern Ireland | 9 a.m. to 6 p.m. |
+| Sun., Dec. 27 | Hours not confirmed; six-hour limit for large stores in England and Wales | 8 a.m. to 8 p.m. (Dec. 27-30) | Not split out |
+
+[Christmas Eve](/when-is/christmas-eve/) 2025 ran 8 a.m. to 5 p.m., according to both LBC and The Manc. On Christmas Day, the Christmas Day (Trading) Act 2004 says "A large shop must not be open on Christmas Day for the serving of retail customers" in England and Wales.
+
+## Iceland's Boxing Day change from 2025
+
+In 2025, LBC listed Iceland's Boxing Day as "Closed in England, Wales and Northern Ireland. Open in Scotland 9am to 6pm." The Manc, which did not split hours by nation, also had it closed. For Saturday, Dec. 26, 2026, Examiner Live reported that select stores would open.
+
+GOV.UK puts the substitute bank holiday on Monday, Dec. 28. See the [UK Boxing Day page](/when-is/uk-boxing-day/) and the [bank holiday story](/news/uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28/).
 
 ## What differs in Scotland?
 
-LBC is the only one of the two newsrooms that split Iceland's 2025 hours by nation. It reported Scotland open 9 a.m. to 6 p.m. on Boxing Day and on New Year's Day, when England and Wales were closed. GOV.UK also lists Monday, Jan. 4, 2027 as the "2nd January (substitute day)" in Scotland only. Iceland has not announced Scottish hours for any 2026 date.
+LBC split Iceland's 2025 hours by nation and reported Scotland open 9 a.m. to 6 p.m. on Boxing Day and New Year's Day, when England and Wales were closed. GOV.UK lists Monday, Jan. 4, 2027 as the "2nd January (substitute day)" in Scotland only. Iceland hours for that day have not been announced.
 
-## What is the Sunday, Dec. 27 limit?
+## Sunday trading on Dec. 27
 
-Under the Sunday Trading Act 1994, a large shop has a floor area above 280 square metres and may open "during any continuous period of six hours on a Sunday beginning no earlier than 10 am and ending no later than 6 pm." That applies to large stores in England and Wales on Sunday, Dec. 27, 2026. Iceland has not said which six hours it will use.
+Under the Sunday Trading Act 1994, a large shop has a floor area above 280 square metres and may open "during any continuous period of six hours on a Sunday beginning no earlier than 10 am and ending no later than 6 pm." That limit covered large stores in England and Wales on Sunday, Dec. 27, 2026.
 
 ## Iceland's Christmas delivery in 2026
 
-MoneySavingExpert reported on Oct. 13, 2026 (edited Nov. 5) that "Iceland will open access to bookings over the Christmas period 28 calendar days in advance." Grocery Gazette reported on Oct. 7, 2026 that Iceland "plans to make it available from more than 200 stores before Christmas," referring to its rapid delivery service. The last delivery slot before Christmas 2026 has not been announced. Iceland's own site describes the chain as having "over 900 stores throughout the UK."
+MoneySavingExpert reported on Oct. 13, 2026 (edited Nov. 5) that "Iceland will open access to bookings over the Christmas period 28 calendar days in advance." Grocery Gazette reported on Oct. 7 that Iceland "plans to make it available from more than 200 stores before Christmas," referring to its rapid delivery service. Iceland's own site describes the chain as having "over 900 stores throughout the UK."
 
 ## How to check your Iceland store
 
-Use the store finder on iceland.co.uk for your branch, and write the posted hours on the free printable card. Compare other chains in the [Sainsbury's](/news/sainsburys-christmas-opening-hours-2026-boxing-day/), [Asda](/news/asda-christmas-opening-hours-2026-boxing-day/) and [Aldi UK](/news/aldi-uk-christmas-opening-hours-2026-boxing-day/) hours stories.
+Examiner Live says Iceland urged customers to check its online store locator for the most up-to-date information. The Manc describes the chain's holiday hours as "reduced opening hours." Compare other chains in the [Sainsbury's](/news/sainsburys-christmas-opening-hours-2026-boxing-day/), [Asda](/news/asda-christmas-opening-hours-2026-boxing-day/) and [Aldi UK](/news/aldi-uk-christmas-opening-hours-2026-boxing-day/) hours stories.
 
 ## Print the Iceland Christmas hours card
 
-The printable lists Dec. 24 to Jan. 4, the 2025 figures with their sources, the Sunday limit, and a line to write your store's hours.
+The free printable covers Dec. 24 to Jan. 4 with the 2025 figures, the Sunday limit and a line for your store's hours.

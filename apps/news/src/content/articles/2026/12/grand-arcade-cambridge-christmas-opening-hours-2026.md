@@ -1,9 +1,9 @@
 ---
-title: "Grand Arcade Christmas Opening Hours 2026: Boxing Day 10am-6pm"
-description: "Grand Arcade in Cambridge is closed Christmas Day 2026 and open 10am to 6pm on Boxing Day. Day-by-day hours, New Year's Day and a printable."
+title: "Grand Arcade Christmas Opening Hours 2026: Shops Shut New Year's Day"
+description: "Grand Arcade in Cambridge shuts its shops on New Year's Day, Jan. 1, 2027, with Everyman cinema only. New Year's Eve, Apple and parking hours."
 type: news
 publishedAt: "2026-12-08T06:42:00-05:00"
-updatedAt: "2026-12-08T06:42:00-05:00"
+updatedAt: "2026-12-27T23:27:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["grand arcade christmas opening hours 2026", "grand arcade cambridge boxing day opening hours", "grand arcade new year's day", "cambridge shops christmas opening hours"]
@@ -11,15 +11,15 @@ dateline: "Cambridge"
 assets:
   overlay: true
   kicker: "Grand Arcade Cambridge, Christmas 2026"
-  date: "2026-12-26"
-  card: { top: "Boxing Day, Sat. Dec. 26", big: "10am-6pm", bottom: "Closed Christmas Day" }
+  date: "2027-01-01"
+  card: { top: "New Year's Day, Fri., Jan. 1", big: "Closed", bottom: "Everyman cinema only" }
   printable:
     kit: fact-table
     slug: grand-arcade-cambridge-christmas-hours-2026-2027
     group: grand-arcade-cambridge-christmas-hours-2026
     title: "Grand Arcade Cambridge Christmas Hours 2026-27"
     subtitle: "Festive opening hours posted by the centre, Dec. 14 to Jan. 1"
-    note: "Source: Grand Arcade, Centre Opening Hours (checked Dec. 8, 2026); GOV.UK bank holidays. Individual stores may vary. Weekdays are computed."
+    note: "Source: Grand Arcade, Centre Opening Hours (checked Dec. 28, 2026); GOV.UK bank holidays. Individual stores may vary. Weekdays are computed."
     description: "One-page Grand Arcade Cambridge Christmas hours card for 2026-27: late opening, Christmas Eve, Boxing Day and New Year's Day, bank holidays marked."
     alt: "Printable Grand Arcade Cambridge Christmas hours 2026-27 table from Dec. 14 to Jan. 1"
     data:
@@ -62,27 +62,41 @@ hero:
     author: "Ardfern"
     authorUrl: "https://commons.wikimedia.org/wiki/User:Ardfern"
 summary:
-  - "Grand Arcade in Cambridge is closed on Christmas Day, Friday, Dec. 25, 2026, and open 10am to 6pm on Boxing Day, Saturday, Dec. 26, the centre says."
-  - "Christmas Eve, Thursday, Dec. 24, is 9am to 5pm, and the centre opens 9am to 7pm on Dec. 14-19 and Dec. 21-23."
-  - "On New Year's Day, Friday, Jan. 1, 2027, the centre lists Everyman only, so its shops are closed."
-  - "New Year's Eve has no festive row on the centre's page."
+  - "Grand Arcade's shops are closed on New Year's Day, Friday, Jan. 1, 2027; the centre lists it as open for Everyman only."
+  - "New Year's Eve, Thursday, Dec. 31, has no festive row, so the standard 9am to 6pm applies; Apple lists the same hours."
+  - "Monday, Dec. 28, 2026, is 10am to 6pm at the centre and at Apple."
+  - "The Grand Arcade car park is open 24 hours a day, according to Cambridge City Council."
 faq:
-  - q: "Is Grand Arcade open on New Year's Day 2027?"
-    a: "Only the Everyman cinema. The centre lists Friday, Jan. 1, 2027 as open for Everyman only and gives no shop hours."
-  - q: "Is Grand Arcade open on Monday, Dec. 28, 2026?"
-    a: "Yes, 10am to 6pm, on the day GOV.UK lists as the Boxing Day substitute bank holiday in England."
+  - q: "Is anything open at Grand Arcade on New Year's Day?"
+    a: "The centre lists the Everyman cinema only. Everyman's page has no New Year's Day notice, so check film times before you go. Apple lists its Grand Arcade shop as closed."
   - q: "What are Grand Arcade's hours on New Year's Eve?"
-    a: "The centre posts no festive row for Thursday, Dec. 31, so its standard Monday to Saturday hours of 9am to 6pm are the ones listed. Check the store you plan to visit."
+    a: "The centre posts no festive row for Thursday, Dec. 31, so its standard Monday to Saturday hours of 9am to 6pm are the ones listed. Apple lists 9am to 6pm too."
+  - q: "Is the Grand Arcade car park open over New Year?"
+    a: "Cambridge City Council says it is open Monday to Sunday, 24 hours a day, and its page lists no holiday change."
+  - q: "Why is Monday, Dec. 28 a bank holiday?"
+    a: "GOV.UK lists it as the Boxing Day substitute day in England, because Dec. 26 falls on a Saturday in 2026."
   - q: "What are Grand Arcade's standard hours?"
     a: "Monday to Saturday 9am to 6pm and Sunday 11am to 5pm, according to the centre."
 sources:
   - title: "Centre Opening Hours - Grand Arcade"
     url: "https://www.grandarcade.co.uk/opening-hours"
     publisher: "Grand Arcade"
-    date: "2026-12-08"
+    date: "2026-12-28"
   - title: "Bank holidays"
     url: "https://www.gov.uk/bank-holidays"
     publisher: "GOV.UK"
+  - title: "Grand Arcade - Apple Store - Apple (UK)"
+    url: "https://www.apple.com/uk/retail/grandarcade/"
+    publisher: "Apple"
+    date: "2026-12-28"
+  - title: "Everyman Cambridge"
+    url: "https://www.everymancinema.com/venues-list/g02am-everyman-cambridge"
+    publisher: "Everyman"
+    date: "2026-12-28"
+  - title: "Grand Arcade car park"
+    url: "https://www.cambridge.gov.uk/parking/grand-arcade-car-park"
+    publisher: "Cambridge City Council"
+    date: "2026-12-28"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -109,45 +123,38 @@ downloads:
 draft: false
 ---
 
-**Grand Arcade in Cambridge is closed on Christmas Day, Friday, Dec. 25, 2026, and open 10am to 6pm on Boxing Day, Saturday, Dec. 26, according to the centre's opening-hours page.** The page, published by Grand Arcade and read on Dec. 8, 2026, also lists late opening before Christmas and an Everyman-only New Year's Day.
+**Grand Arcade's shops in Cambridge are closed on New Year's Day, Friday, Jan. 1, 2027, when the centre's opening-hours page lists it as open for Everyman only.** New Year's Eve has no festive row, so the standard 9am to 6pm applies, and Apple lists the same hours for its shop there. Monday, Dec. 28, 2026, is 10am to 6pm. The centre's page was checked on Dec. 28.
 
-## Grand Arcade festive hours, Dec. 14 to Jan. 1
-
-Weekdays are computed, and bank holiday status comes from the [GOV.UK bank holiday list](https://www.gov.uk/bank-holidays) for England.
+## Grand Arcade hours, Dec. 28 to Jan. 3
 
 | Date | Grand Arcade | Row on the centre's page |
 |---|---|---|
-| Mon., Dec. 14 to Sat., Dec. 19 | 9am to 7pm | Festive row |
-| Sun., Dec. 20 | 11am to 5pm if standard | No festive row |
-| Mon., Dec. 21 to Wed., Dec. 23 | 9am to 7pm | Festive row |
-| Thu., Dec. 24, Christmas Eve | 9am to 5pm | Festive row |
-| Fri., Dec. 25, Christmas Day | Closed | Festive row |
-| Sat., Dec. 26, Boxing Day | 10am to 6pm | Festive row |
-| Sun., Dec. 27 | 11am to 5pm if standard | No festive row |
 | Mon., Dec. 28 (Boxing Day substitute bank holiday) | 10am to 6pm | Festive row |
-| Tue., Dec. 29 to Thu., Dec. 31, New Year's Eve | 9am to 6pm if standard | No festive row |
+| Tue., Dec. 29 and Wed., Dec. 30 | 9am to 6pm if standard | No festive row |
+| Thu., Dec. 31, New Year's Eve | 9am to 6pm if standard | No festive row |
 | Fri., Jan. 1, 2027, New Year's Day | Shops closed; Everyman only | Festive row |
 | Sat., Jan. 2 | 9am to 6pm if standard | No festive row |
 | Sun., Jan. 3 | 11am to 5pm if standard | No festive row |
 
-"If standard" marks days with no festive row. The centre's standard hours are Monday to Saturday 9am to 6pm and Sunday 11am to 5pm, and they would apply unless the centre posts otherwise.
+"If standard" marks days with no festive row. The centre's standard hours are Monday to Saturday 9am to 6pm and Sunday 11am to 5pm. They would apply unless the centre posts otherwise. Weekdays are computed. Dec. 28 is on the [GOV.UK bank holiday list](https://www.gov.uk/bank-holidays) for England, and our [bank holiday story](/news/uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28/) explains the substitute day.
 
-## Grand Arcade late opening before Christmas
+## Apple, Everyman and parking at Grand Arcade over New Year
 
-The page lists 9am to 7pm for Dec. 14-19 and Dec. 21-23. Against the standard 6pm close, that adds one hour in the evening on those days. Both ranges cover Monday to Saturday, so Sunday, Dec. 20 sits outside them and has no festive row. Christmas Eve, Thursday, Dec. 24, is 9am to 5pm.
+| Store | Mon., Dec. 28 | Thu., Dec. 31 | Fri., Jan. 1 |
+|---|---|---|---|
+| [Apple Grand Arcade](https://www.apple.com/uk/retail/grandarcade/) | 10am to 6pm | 9am to 6pm | Closed |
+| [Everyman Cambridge](https://www.everymancinema.com/venues-list/g02am-everyman-cambridge) | From 10am, or earlier for the first film | From 10am, or earlier for the first film | No holiday notice; check film times |
 
-## Grand Arcade on Boxing Day and the bank holiday Monday
+Apple closes on Jan. 1. It also lists 9am to 6pm on Dec. 29, Dec. 30 and Jan. 2, and 11am to 5pm on Sunday, Jan. 3, which are the same times as the centre's standard hours for those days. It marks Dec. 28 and Jan. 1 as special opening hours and says some services, such as Genius Bar, may not be available. Everyman says it opens at 10am daily, or half an hour before the first film of the day if that is earlier.
 
-Boxing Day falls on Saturday, Dec. 26, and the centre is open 10am to 6pm, an hour later start than its standard 9am. Monday, Dec. 28 is the Boxing Day substitute bank holiday in England on the GOV.UK list, and the centre gives it the same 10am to 6pm. Sunday, Dec. 27 has no festive row. Our [bank holiday story](/news/uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28/) explains the substitute day.
+Parking is simpler. The [Grand Arcade car park](https://www.cambridge.gov.uk/parking/grand-arcade-car-park) is open Monday to Sunday, 24 hours a day, according to Cambridge City Council, whose page lists no holiday change.
 
-## Grand Arcade on New Year's Eve and New Year's Day
+The centre says individual store opening hours may vary and recommends checking the page of the store you plan to visit. For another English centre, see the [Brent Cross hours story](/news/brent-cross-christmas-opening-hours-2026/), and for a retailer with its own schedule, the [John Lewis hours story](/news/john-lewis-christmas-opening-hours-2026/).
 
-Thursday, Dec. 31 has no festive row, so no early close is posted. If you plan a late errand, check the store page, as the centre advises. The centre's page lists Friday, Jan. 1, 2027 as open for Everyman only, so the centre's shops are closed and only the Everyman cinema opens. Everyman's own hours are not given on the page. Saturday, Jan. 2 and Sunday, Jan. 3 are not listed either.
+## Grand Arcade late nights, Christmas Eve and Boxing Day
 
-## Cambridge shop hours differ by store
-
-The centre says individual store opening hours may vary and recommends checking the store page you plan to visit. For another English centre, see the [Brent Cross hours story](/news/brent-cross-christmas-opening-hours-2026/), and for a retailer with its own schedule, the [John Lewis hours story](/news/john-lewis-christmas-opening-hours-2026/).
+The centre listed 9am to 7pm on Dec. 14-19 and Dec. 21-23, and 9am to 5pm on Christmas Eve, Thursday, Dec. 24. It was closed on Christmas Day, Friday, Dec. 25, and listed 10am to 6pm for Boxing Day, Saturday, Dec. 26.
 
 ## Print the Grand Arcade Christmas hours card
 
-The printable lists the posted rows from Dec. 14 to Jan. 1 with the bank holidays marked and a line to write the hours of your own store. Print the [December 2026 calendar](/december-calendars.html) or the [January 2027 calendar](/january-calendars.html) beside it.
+The printable lists the posted rows from Dec. 14 to Jan. 1 with the bank holidays marked and a line to write the hours of your own store. It fits one page. Print the [December 2026 calendar](/december-calendars.html) or the [January 2027 calendar](/january-calendars.html) beside it.
