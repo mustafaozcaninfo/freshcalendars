@@ -9,7 +9,7 @@ category: food-menus
 keywords: ["mortons menu prices", "morton's steakhouse prices", "mortons ribeye price"]
 hero:
   src: ../../../../assets/news/mortons-steakhouse-menu-prices-2027/mortons-steakhouse-menu-prices-2027.webp
-  alt: "Entrance of a Morton's The Steakhouse restaurant in San Jose, California, with a red awning over the door, for the Morton's Steakhouse menu prices 2027 price check"
+  alt: "Entrance of a Morton's The Steakhouse in San Jose, California, with a red awning, for the Morton's menu prices 2027 price check"
   caption: "Morton's The Steakhouse in San Jose, California. The prices in this story were read from the chain's pages for Manhattan and Louisville, Kentucky."
   credit: "Photo: Michael Gray / Wikimedia Commons, cropped, edited"
   license:
