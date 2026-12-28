@@ -69,3 +69,15 @@ Not: geçen haftaki "en çok görüntülenen" listesi (Shutterfly 57 bin vb.) Cl
 ## 4. Azaltılması önerilenler (karar site sahibinde)
 
 Okul takvimleri (157 haber, haber başına 1,4 tıklama), takımların aylık maç programları (154 haber, 0,6), aylar öncesinden yazılan "sports on TV today" sayfaları (71 haber, 1,2) ve teslimat son tarihi sayfaları (27 haber, 1,1).
+
+## 5. Ek (28 Aralık): zamanlama, okur niyeti ve önümüzdeki beş hafta
+
+**Tıklama etkinliğin dibinde gelir.** Etkinliği pencerede olan 668 haberde Google tıklamalarının %52'si etkinlikten iki gün önce ile bir gün sonrası arasında, %67'si son yedi günde geldi. Yayından etkinliğe kalan süreye göre haber başına tıklama: 0-1 gün 5,5; 2-3 gün 4,3; 4-7 gün 6,6; 8-14 gün 5,8; 15-30 gün 4,1; 31+ gün 4,3. Yeni haberlerin %98'i yayınlandığı gün veya ertesi gün Google'da gösterim aldı. Erken yazmak kazandırmıyor; `docs/DESK.md` "Near-term lane and closed templates".
+
+**Sayfa soruyu cevaplıyor mu?** 45 günde 40+ gösterimli her sorgu, düştüğü haberin metniyle karşılaştırıldı: gösterimlerin %95'inde sorgunun bütün kelimeleri sayfada var. Açık kalan üç tür: sayfanın adını anmadığı banka/zincir, okurun kendi kelimesi ("stores", "timetable", "flyer", "playoffs", kısaltmalar) ve zincirin Noel saatleri sayfasına düşen başka tatil sorguları. Asıl sorun kelime değil sıra: Google gösterimlerimizin %87'si 8. sıra ve altında (tıklama oranı %0,4); aynı sayfalar 3-5. sırada %1,7 alıyor.
+
+**Okur ilk ekranı okuyup çıkıyor.** Ortalama 42-70 saniye, sayfanın %15-29'u; görüntülemelerin yalnızca %2,6'sı site içinden geliyor. Cevap, ana tablo ve "sıradaki" bağlantı ilk ekranda olmalı.
+
+**Önümüzdeki beş hafta.** Altı araştırma oturumu 29 Aralık-31 Ocak için 207 tarihli konu topladı: `docs/desk/trend-leads-2026-12-28.jsonl` (her satırda tarih, sorgu, resmi kaynak ve `source_ok`; `false` olanlar yazılmadan önce doğrulanır, çoğunun haberi zaten var). İlk 19'u kuyruklarda ("near-term"). Araştırma masası listeyi yedi günlük şeride göre kullanır.
+
+**Kapanan beşinci kalıp:** yayın servislerinin aylık "new on" listeleri (14 haber, 45 günde toplam 5 tıklama).
