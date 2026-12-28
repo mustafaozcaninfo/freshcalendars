@@ -80,7 +80,7 @@ The owner asked whether the desk picks topics people search for. Measured on Nov
 **The rules that follow from it:**
 
 1. **No `Demand:` line, no story.** Every new item, the research desk's, the search desk's and a writer's own, carries one, and it must be one of these:
-   - **Our own data:** the query (or the same query for last year's event) with 100 or more impressions in 28 days in `search-console-pages.json` or `bing.json`.
+   - **Our own data:** the sibling story (or last year's story for the same event) drew 5 or more Google clicks in 28 days, its PDF included, or the query has 100 or more impressions in `bing.json` ("Near-term lane and closed templates", Dec. 28, 2026; before that date 100 Google impressions passed).
    - **A GROW template:** the template's name with its median and its share under 5 readers from the research desk's scoreboard, and the three closest sibling stories with their readers.
    - **The daily lane** (from Nov. 28, 2026, "Daily lane"): the event, sale, broadcast or deadline is today, tomorrow or the day after, with its fact on an official source now.
    - **A trial:** a template with fewer than 6 scored stories, with two large sites that rank for the query now. A trial template holds at most 3 open items and 6 stories until they are 10 days old and scored.
@@ -155,6 +155,28 @@ Two more numbers from the same read. Single shopping centres: 59 holiday-hours p
 **No new stories** in `school-calendars`, `elections`, `gaming-tech` and `time-change` (0.8 to 1.6 readers a story in the week to Dec. 13) unless the item has "our own data" at 200 impressions or more; the update desk keeps the existing stories current.
 
 **Not decided here:** the puzzle desk. Six of its fifteen games (Waffle, Letter Boxed, Quordle, Blossom, Connections Sports, LinkedIn) brought 57 readers on 42 pages in the week to Dec. 12, against 315 for Connections alone. Stopping them is the owner's decision and the routines are unchanged until it is made.
+
+## Near-term lane and closed templates (owner's decision, Dec. 28, 2026)
+
+The owner's instruction: use the desk's whole strength on what is searched today, tomorrow, this week and this month, and stop what earns nothing. Measured on the full Search Console export of Nov. 12 to Dec. 26, 2026 (`docs/desk/seo-opportunities-2026-12-27.md`), story pages and their PDFs together:
+
+- **Clicks come at the event.** For the 668 stories whose event fell inside the window, 52% of Google clicks came from two days before the event to the day after, 67% from seven days before to the day after, and 13% on each of the day before and the day itself.
+- **Writing early buys nothing.** Clicks a story by lead time from publication to event: 0 to 1 day 5.5 (69 stories), 2 to 3 days 4.3, 4 to 7 days 6.6, 8 to 14 days 5.8, 15 to 30 days 4.1, 31 or more 4.3.
+- **We are indexed at once.** 98% of new stories had their first Google impression on the day of publication or the next day.
+
+**What changes:**
+
+1. **The near-term lane replaces the daily lane and is seven days wide.** A dated story is written when its event is today or in the next seven days (Eastern Time): `Demand: near-term lane, <event date>`. The three conditions of the daily lane stay (the fact is on an official source now, no story on main answers the query, the page gives more than the one date a search engine shows). The research desk sweeps the seven days in every beat on every run and orders the queues by event date.
+2. **Nothing dated more than 14 days ahead is written**, except a year table people print ("A printable that ranks") and an item with "our own data". A writer whose queue holds only far-ahead items finds its own near-term items instead.
+3. **"Our own data" is counted in clicks.** The sibling story drew 5 or more Google clicks in 28 days, its PDF included (`web.clicks` plus `pdf.clicks` in `search-console-pages.json`), or 100 impressions in `bing.json`. Google impressions alone no longer pass: district calendars had 145,657 impressions and 213 clicks on 157 stories.
+4. **Closed templates.** No new story, self-found or queued:
+   - a school district's calendar (157 stories, 1.4 Google clicks and 0.5 readers a story); the "2027-28 school calendars" standing line is removed and its 38 open items are dropped;
+   - one team's month of games or fixtures (154 stories, 0.6 clicks a story); a league's complete fixture list and a tournament at one venue stay open;
+   - a "sports on TV today" page dated more than two days ahead (71 stories, 1.2 clicks a story); the page for today and tomorrow stays, in the near-term lane;
+   - a delivery or order deadline as the story's subject (27 stories, 1.1 clicks a story; 2,429 impressions and no click for "deadline" and "order by" queries). The deadline belongs in the chain's menu, sale or hours story.
+   The update desk leaves the existing stories of these templates as they are unless they pass the traffic bar.
+5. **Where the freed runs go, in order:** the near-term lane; priced menus and ready-made meals by chain; a UK chain's hours on a bank holiday; one broadcast's date, hour and channel; a tournament at one venue; year tables. A new category may be proposed by the manager when a template outgrows the 14 existing ones.
+6. **Scored on Jan. 11, 2027:** Google clicks (page and PDF) and readers a story for the stories of Dec. 29 to Jan. 4, against the table in the Dec. 27 report.
 
 ## What wins (manager, Nov. 28, 2026)
 
