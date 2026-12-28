@@ -25,7 +25,7 @@ assets:
       pick: "Watched"
       events:
         - { start: "2027-01-06T20:00-05:00", title: "The Masked Singer season 15 premiere", detail: "8 p.m. ET and PT", channel: "Fox", stream: "Hulu next day", airing: delayed, src: 1, quote: "returning for season 15 on Wednesday, January 6 at 8/7c on FOX and streams next day Hulu." }
-        - { start: "2027-01-06T21:00-05:00", title: "Baywatch", detail: "Follows The Masked Singer", channel: "Fox", airing: delayed, src: 3, quote: "Baywatch premieres Wednesday, January 6, at 9/8c" }
+        - { start: "2027-01-06T21:00-05:00", title: "Baywatch", detail: "9 p.m. ET, after it", channel: "Fox", airing: delayed, src: 3, quote: "Baywatch premieres Wednesday, January 6, at 9/8c" }
       fill:
         title: "Later Wednesdays (episodes not yet announced)"
         labels: ["Wed., Jan. 13", "Wed., Jan. 20", "Wed., Jan. 27", "Wed., Feb. 3"]
