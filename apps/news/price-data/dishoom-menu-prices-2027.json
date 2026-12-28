@@ -1,0 +1,1832 @@
+{
+ "chain": "Dishoom",
+ "currency": "GBP",
+ "readings": [
+  {
+   "date": "2026-12-28",
+   "restaurant": "Dishoom Covent Garden",
+   "address": "12 Upper St. Martin’s Lane, London, WC2H 9FB",
+   "phone": "020 7420 9320",
+   "source": "https://www.dishoom.com/menu/covent-garden-all-day/",
+   "sources": [
+    "https://www.dishoom.com/menu/covent-garden-all-day/",
+    "https://www.dishoom.com/menu/breakfast-covent-garden/",
+    "https://www.dishoom.com/menu/desserts-covent-garden/",
+    "https://www.dishoom.com/menu/children-covent-garden/"
+   ],
+   "items": [
+    {
+     "menu": "All day",
+     "section": "Café Specials",
+     "name": "Prawn Pathia",
+     "price": 25.9,
+     "description": "Most celebratory dish, befitting auspicious occasions. Succulent prawns are marinated overnight in ginger, garlic and lime juice, lightly charred by the grill then nestled in a fiery-sweet-tangy tomato masala. All is accompanied with an onion salad for freshness and Roomali Roti for mopping. Best when shared."
+    },
+    {
+     "menu": "All day",
+     "section": "Café Specials",
+     "name": "Butter Pepper Crab",
+     "price": 26.9,
+     "description": "A glorious Indo-Chinese sharing affair. Delicate white crab meat in salty-sweet oyster sauce. Strewn with chilli and coriander. Scoop from its shell and pat onto toasted pau."
+    },
+    {
+     "menu": "All day",
+     "section": "Snack",
+     "name": "Papad Basket",
+     "price": 5.5,
+     "description": "Poppadoms torn, then fried ’til crisp. Some green-chilli-flecked, others are not. Best dipped into home-made chutneys. Marries nicely with drinks. (Ve, V)"
+    },
+    {
+     "menu": "All day",
+     "section": "At Lunch, and Later",
+     "name": "Chole Puri Halwa",
+     "price": 15.9,
+     "description": "Where to start? Chole (chickpeas), halwa (sweet semolina), pickles (which are pickles) and one giant, crackled, puffy puri. Satisfying morning, noon or night. (V)"
+    },
+    {
+     "menu": "All day",
+     "section": "At Lunch, and Later",
+     "name": "Chilli Broccoli Salad",
+     "price": 15.7,
+     "description": "Toasted pistachios and shredded mint leaves with finest, greenest broccoli, fresh red chillies, pumpkin and sunflower seeds, dates and lime. (Ve, V)"
+    },
+    {
+     "menu": "All day",
+     "section": "At Lunch, and Later",
+     "name": "Keralan Chicken Salad",
+     "price": 15.7,
+     "description": "Spoonable freshness. Black pepper and curry leaf chicken, couscous, perky vegetables, curly kale, coconut masala and tarty tamarind dressing. Chopped and salli-crisp topped."
+    },
+    {
+     "menu": "All day",
+     "section": "At Lunch, and Later",
+     "name": "Pineapple Chaat Salad",
+     "price": 15.7,
+     "description": "Bright, juicy, soft chilli tingles! Pineapple jumbled with hearty sprouted beans and bulgur. Crisp leaves, veg and toasty pine nuts for crunch. Jazzed up with masala’d tamarind. (Ve, V)"
+    },
+    {
+     "menu": "All day",
+     "section": "At Lunch, and Later",
+     "name": "Vada Pau",
+     "price": 7.5,
+     "description": "Much-loved Bombay street staple, sized for sharing. Two hot potato vada, crunchy titbits and chutneys, tucked inside soft home-made buns. Sprinkle the red spicy masala to taste. (V, S)"
+    },
+    {
+     "menu": "All day",
+     "section": "At Lunch, and Later",
+     "name": "Paneer Roomali Roll",
+     "price": 12.9,
+     "description": "Delicate handkerchief roll crisped and filled with grilled paneer, onion, peppers and green leaves. Mint chutney on the side. (V)"
+    },
+    {
+     "menu": "All day",
+     "section": "At Lunch, and Later",
+     "name": "Chicken Kathi Roll",
+     "price": 12.9,
+     "description": "Flaky paratha with a fine omelette layer, wrapped all-about an abundance of chicken tikka, fresh kachumber and zingy green chutney. A most-popular street food in Kolkata. Pleasingly sating."
+    },
+    {
+     "menu": "All day",
+     "section": "Small Plates",
+     "name": "Keema Pau",
+     "price": 11.5,
+     "description": "Perked-up Irani café classic: earthy, aromatic minced lamb, studded with peas, distinguished with subtle dill and warming lindi pepper. Arrayed with slices of toasted, buttered pau. Buy this now and convince yourself. (S)"
+    },
+    {
+     "menu": "All day",
+     "section": "Small Plates",
+     "name": "Chilli Chicken",
+     "price": 11.5,
+     "description": "Some Irani cafés now aim to please with Indo-Chinese fare. A plate of crispy garlic-ginger-soy-chilli-chicken is a modern café staple. (S)"
+    },
+    {
+     "menu": "All day",
+     "section": "Small Plates",
+     "name": "Mixed Seafood Fry",
+     "price": 12.7,
+     "description": "Karnataka delight! Crispy golden morsels of soft-shell crab, squid, bream and prawns tossed in chilli-mustard masala. Squeeze lime with abandon."
+    },
+    {
+     "menu": "All day",
+     "section": "Small Plates",
+     "name": "Pau Bhaji",
+     "price": 8.7,
+     "description": "An old-time favourite with lovely qualities, pre-eminently nicer than any you have sampled before. Buttery-spicy, mashed vegetables and home-made buns on a Chowpatty tray. No food is more Bombay. (V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Small Plates",
+     "name": "Vegetable Samosas",
+     "price": 8.1,
+     "description": "Crunchy Punjabi-style shortcrust pastry, pea and potato filling warmly spiced with cinnamon. Chutneys to dip-dip. (Ve, V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Small Plates",
+     "name": "Lamb Samosas",
+     "price": 8.9,
+     "description": "Gujarati filo (not Punjabi shortcrust) stuffed with minced lamb, onions and spices. Dip corners into chutneys."
+    },
+    {
+     "menu": "All day",
+     "section": "Small Plates",
+     "name": "Okra Fries",
+     "price": 8.2,
+     "description": "Fine lady's fingers for the fingers. (Ve, V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Small Plates",
+     "name": "Chilli Cheese Toast",
+     "price": 7.7,
+     "description": "A nostalgia for Bombayites. Green chillies, capsicum and garlic in Cheddar melt on white sliced loaf. (V, S)"
+    },
+    {
+     "menu": "All day",
+     "section": "Small Plates",
+     "name": "Dishoom House Chaat",
+     "price": 11.1,
+     "description": "Warm-cold, sweet-tangy, moreish. Golden-fried sweet potato covered with cool yoghurt, pomegranate, beetroot, radish and carrot. Tamarind drizzle and green chutney lift it nicely. (V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Small Plates",
+     "name": "Bhel",
+     "price": 8.5,
+     "description": "Cold and crunchy, light and lovely. Puffed rice, peanuts and Bombay Mix tossed with fresh pomegranate, tomato, onion, lime, tamarind, mint. (Ve, V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Grills",
+     "name": "Murgh Malai",
+     "price": 15.5,
+     "description": "Chicken thigh meat is steeped overnight in garlic, ginger, coriander stems and a little cream. Slightly pink when fully cooked."
+    },
+    {
+     "menu": "All day",
+     "section": "Grills",
+     "name": "Charred Lamb Chops",
+     "price": 19.9,
+     "description": "Two chops of generous proportions lie overnight in raw papaya, yoghurt and humble spices. Blackened on the grill and finished with a thrilling Kashmiri chilli sauce. A speciality of new standing."
+    },
+    {
+     "menu": "All day",
+     "section": "Grills",
+     "name": "Dishoom Chicken Tikka",
+     "price": 15.5,
+     "description": "A family recipe, using a marinade of sweet vinegar, not yoghurt. Laced with ginger, turmeric, garlic and green chilli. Butter-glossed. (S)"
+    },
+    {
+     "menu": "All day",
+     "section": "Grills",
+     "name": "Masala Prawns",
+     "price": 18.9,
+     "description": "Skewered and charred slightly at the edges. Slip into green chutney. Succulent and simple, nothing to bamboozle."
+    },
+    {
+     "menu": "All day",
+     "section": "Grills",
+     "name": "Sheekh Kabab",
+     "price": 15.5,
+     "description": "Sorcery of softest smoky minced lamb, lively with black pepper and green chilli."
+    },
+    {
+     "menu": "All day",
+     "section": "Grills",
+     "name": "Makhmali Paneer",
+     "price": 14.9,
+     "description": "Pillows of paneer, marinated, charred and spiced gently. A flourish of fried cashews and pomegranate. Makhmali means velvety. (V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Grills",
+     "name": "Gunpowder Potatoes",
+     "price": 10.9,
+     "description": "The seduction is in the tumble. New potatoes are smoky-grilled, broken apart, tossed with butter, crushed aromatic seeds and green herbs. (V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Grills",
+     "name": "Saffron Cauliflower",
+     "price": 11.9,
+     "description": "Glowing golden, hot from the grill. Soft, buttery magnificence with warm masala tingles. (V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Ruby Murray",
+     "name": "Chicken Ruby",
+     "price": 18.9,
+     "description": "Tender chicken in a rich, silky makhani sauce. A good and proper curry redolent with spice and flavour."
+    },
+    {
+     "menu": "All day",
+     "section": "Ruby Murray",
+     "name": "Goan Monkfish Curry",
+     "price": 21,
+     "description": "Choicest monkfish simmered in creamy coconut, tamarind, tomato and kokum. Strewn with fragrant curry leaves. Most popular for its sublime balance of aromas. (Or vegan with tender veg.)"
+    },
+    {
+     "menu": "All day",
+     "section": "Ruby Murray",
+     "name": "Homestyle Lamb Curry",
+     "price": 20.9,
+     "description": "Resourceful comfort. Deeply spiced lamb lingers over a low, tickling flame. Potatoes drink up onion-rich gravy and quietly become glorious."
+    },
+    {
+     "menu": "All day",
+     "section": "Ruby Murray",
+     "name": "Mattar Paneer",
+     "price": 17.9,
+     "description": "A steadfast, humble and delicious vegetarian curry, beloved of Bombay families. (V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Ruby Murray",
+     "name": "House Black Daal",
+     "price": 11.7,
+     "description": "A Dishoom signature dish – dark, rich, deeply flavoured. It is cooked over 24 hours for extra harmony. (V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Biryani & Rice",
+     "name": "Lamb Biryani",
+     "price": 21.9,
+     "description": "Fall-apart leg of lamb bedded in a pot with buttery saffron rice, caramelised onions, rich stock and warming spices. Best with raita."
+    },
+    {
+     "menu": "All day",
+     "section": "Biryani & Rice",
+     "name": "Chicken Berry Britannia",
+     "price": 19.2,
+     "description": "Tempting and flavourful pot of chicken, ginger, garlic, mint, coriander and rice cooked together in the Kacchi style. An homage to Britannia’s Chicken Berry Pulao, with cranberries."
+    },
+    {
+     "menu": "All day",
+     "section": "Biryani & Rice",
+     "name": "Awadhi Jackfruit Biryani",
+     "price": 18.7,
+     "description": "Sturdy, savoury jackfruit and delicately flavoured rice, potted, sealed and cooked the traditional way. Adorned with barberries and sultanas. (V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Biryani & Rice",
+     "name": "Steamed Basmati Rice",
+     "price": 5.5,
+     "description": "It means “the fragrant one”. (Ve, V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Veg. Side Dishes",
+     "name": "Chilli Broccoli Salad (Half Portion)",
+     "price": 8.9,
+     "description": "Toasted pistachios and shredded mint leaves with finest, greenest broccoli, fresh red chillies, pumpkin and sunflower seeds, dates and lime. (Ve, V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Veg. Side Dishes",
+     "name": "Pineapple Chaat Salad (Half Portion)",
+     "price": 8.9,
+     "description": "Bright, juicy, soft chilli tingles! Pineapple jumbled with hearty sprouted beans and bulgur. Crisp leaves, veg and toasty pine nuts for crunch. Jazzed up with masala’d tamarind. (Ve, V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Veg. Side Dishes",
+     "name": "Grilled Greens",
+     "price": 7.9,
+     "description": "Grilled mangetout and Tenderstem broccoli with lively Bengali mustard dressing. Greens for choosing – not refusing! (Ve, V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Veg. Side Dishes",
+     "name": "All-New Chilli Butter-Bhutta",
+     "price": 6.7,
+     "description": "Corn ribs grilled over charcoal fire and slicked with Khatri Saab masala butter. Decadent monsoon snackery. (V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Veg. Side Dishes",
+     "name": "Kachumber",
+     "price": 6.7,
+     "description": "A messy to-do of cucumber, onion and tomato. A little lime lifts the whole affair. (V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Veg. Side Dishes",
+     "name": "Raita",
+     "price": 5.5,
+     "description": "Delicate minty yoghurt, cool as a cucumber. (V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Bread",
+     "name": "Plain Naan",
+     "price": 4.9,
+     "description": "Freshly baked in the tandoor. (V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Bread",
+     "name": "Garlic Naan",
+     "price": 5.6,
+     "description": "With minced garlic and coriander sprinkle. (V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Bread",
+     "name": "Cheese Naan",
+     "price": 6.7,
+     "description": "Cheddar is melted inside. (V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Bread",
+     "name": "Bread Basket",
+     "price": 11.5,
+     "description": "Ample breads for breaking. Plain and Garlic Naans with Roomali Roti. (V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Bread",
+     "name": "Roomali Roti",
+     "price": 4.9,
+     "description": "Soft handkerchief-thin bread, thrown, stretched and griddled to order on an upturned tawa. (Ve, V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Bread",
+     "name": "Masala Paratha",
+     "price": 5.9,
+     "description": "Wholewheat flaky-buttery bread. Fresh from the tandoor, with chaat masala and dried mint. (V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Festive Breakfast Naan Roll",
+     "name": "Bacon & Brie Naan Roll",
+     "price": 13.5,
+     "description": "Mornings turn Christmassy with Ramsay of Carluke’s smoked streaky bacon and buttery brie wrapped inside a fluffy cranberry naan. Sweet-tart Cranberry-Chilli Chutney and fresh coriander for extra zip."
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Cooked Breakfasts",
+     "name": "Benne Dosa",
+     "price": 9.9,
+     "description": "Distinctly buttery dosa, much-sought-after in Matunga. Crisp’d outsides, melty-cheesy-potato insides spiced with podi masala. Coconut and tomato chutney for deep satisfaction. (V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Cooked Breakfasts",
+     "name": "Keema Per Eedu",
+     "price": 17.9,
+     "description": "A Parsi power breakfast: spicy chicken keema studded with delicate morsels of chicken liver, topped with two runny-yolked fried eggs and salli crisp-chips. Served with home-made buns. (S)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Cooked Breakfasts",
+     "name": "Parsi Omelette",
+     "price": 11.9,
+     "description": "A crazy-paving three-egg omelette of chopped tomato, onion, coriander, green chilli and a little cheese. Served with grilled tomato and Fire Toast. (V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Cooked Breakfasts",
+     "name": "Akuri",
+     "price": 12.5,
+     "description": "An Irani café staple. Three eggs, spiced, scrambled and piled up richly alongside plump, home-made buns and served with grilled tomato. (V, S)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Cooked Breakfasts",
+     "name": "Kejriwal",
+     "price": 12.9,
+     "description": "Two fried eggs on chilli cheese toast. A modern favourite of the Willingdon Club in Tardeo, reputedly named for the member who kept asking for the dish, since he was not allowed eggs at home. (Not to be confused with Arvind Kejriwal, leader of India’s Aam Aadmi – common man’s – political party.) (V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Cooked Breakfasts",
+     "name": "Chole Puri Halwa",
+     "price": 15.9,
+     "description": "Where to start? Chef’s favourite breakfast: chole (chickpeas), halwa (sweet semolina), pickles (which are pickles) and one giant, crackled, puffy puri. Satisfying morning, noon or night. (V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Cooked Breakfasts",
+     "name": "The Big Bombay",
+     "price": 17.9,
+     "description": "Your plate will be laden with abundant akuri, char-striped smoked streaky bacon from Ramsay of Carluke, peppery Shropshire pork sausages, masala beans, grilled field mushrooms, grilled tomato and buttered, home-made buns. Too good."
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Cooked Breakfasts",
+     "name": "The Vegan Bombay",
+     "price": 17.9,
+     "description": "Bountiful vegan repast. Tofu akuri, crispy-smashed vegan sausages, vegan black pudding, grilled field mushrooms, masala beans, grilled tomato and home-made vegan buns. (Ve, V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Fruits, Grains & Breads",
+     "name": "Date & Banana Porridge",
+     "price": 9.5,
+     "description": "Organic porridge oats cooked with oat milk, banana and sweet Medjool dates. If you wish for more, you need only ask – this is a bottomless portion. (Ve, V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Fruits, Grains & Breads",
+     "name": "Cinnamon-Jaggery Pancakes",
+     "price": 13.2,
+     "description": "Most fluffy with toppings of soft vanilla cream, mixed berries and jaggery syrup spiced with chai-like warmth. Sticky, sweet, so good to eat. (V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Fruits, Grains & Breads",
+     "name": "Fruit & Yoghurt",
+     "price": 9.9,
+     "description": "Fresh seasonal fruits topped with creamy yoghurt infused with fresh vanilla pod. Choose from dairy yoghurt drizzled with starflower honey, or coconut yoghurt. (V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Fruits, Grains & Breads",
+     "name": "House Granola",
+     "price": 10.7,
+     "description": "A Dishoom recipe, handmade with toasted oats, seeds, cashews, almonds, pistachios and cinnamon. Served with fresh seasonal fruits and dairy vanilla yoghurt with starflower honey, or creamy coconut yoghurt. (V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Fruits, Grains & Breads",
+     "name": "Bun Maska Chai",
+     "price": 5.9,
+     "description": "The Irani café classic. Soft bun with butter inside, to be dipped happily into the hot chai. (V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Dishoom Naan Rolls",
+     "name": "Bacon Naan Roll",
+     "price": 11.7,
+     "description": "Ramsay of Carluke’s smoked streaky bacon is matured in the traditional Ayrshire way and then smoked over applewood and beechwood chips. A Dishoom signature dish, and deserving of all its accolades."
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Dishoom Naan Rolls",
+     "name": "Double Bacon Naan Roll",
+     "price": 13.9,
+     "description": "Twice the bacon. More power to you."
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Dishoom Naan Rolls",
+     "name": "Sausage Naan Roll",
+     "price": 12.7,
+     "description": "Shropshire pork sausages, warmly spiced with cracked black pepper. Each sausage is finished by hand in the old-fashioned way."
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Dishoom Naan Rolls",
+     "name": "New Veg. Sausage & Egg Naan Roll*",
+     "price": 13.9,
+     "description": "Cleverly fermented crispy-smashed veggie sausage with best umami spicing, developed with Chef Neil Rankin. Runny-yolked eggs, for good measure. *Vegan option available, cooked in the same tandoor as naans made with eggs and dairy (Ve, V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Dishoom Naan Rolls",
+     "name": "Egg Naan Roll",
+     "price": 10.9,
+     "description": "Two fried Cornish free-range eggs with saffron-orange, runny yolks. Warm and most gratifying. (V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Dishoom Naan Rolls",
+     "name": "Wrestler’s Naan Roll",
+     "price": 15.2,
+     "description": "Named for Koolar & Co.’s wrestler-sized portions. Smoked streaky bacon, peppery pork sausages and runny-yolked egg. Grapple with it."
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Dishoom Naan Rolls",
+     "name": "Bacon & Egg Naan Roll",
+     "price": 13.9
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Dishoom Naan Rolls",
+     "name": "Sausage & Egg Naan Roll",
+     "price": 14.5
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Side Orders",
+     "name": "Masala Beans (Ve, V)",
+     "price": 5.5
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Side Orders",
+     "name": "Grilled Mushrooms (Ve, V)",
+     "price": 5.5
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Side Orders",
+     "name": "Two Pork Sausages",
+     "price": 5.5
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Side Orders",
+     "name": "Two Crispy-Smashed Vegan Sausages (Ve, V)",
+     "price": 5.5
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Side Orders",
+     "name": "Four Rashers of Bacon",
+     "price": 5.5
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Side Orders",
+     "name": "Fire Toast, Butter and Jam (V)",
+     "price": 5.2
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Tipples",
+     "name": "Bella Storia: Spumante, NV, Veneto",
+     "price": 10.9,
+     "price2": 47.5,
+     "description": "Extra-dry, refreshing aperitivo akin to Prosecco. Organic Garganega grapes grown by old-established family co-operative. Insist on having a ‘beautiful history’ (bella storia)! 125ml / 750ml (Ve, V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Tipples",
+     "name": "Bloody-Gosh Mary (Tall)",
+     "price": 13.9,
+     "description": "Tomato juice, Finlandia Vodka, savoury makhani sauce, warming spices and array of comely edibles. Nothing cursory here. (V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Tipples",
+     "name": "Virgin Mary (Tall)",
+     "price": 9.9,
+     "description": "Feistiness abounds, but there is no swearing. (V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Tipples",
+     "name": "Dhoble (Rocks)",
+     "price": 13.3,
+     "description": "A discreet cocktail, named for the notorious Assistant Commissioner of Police of Bombay. Fresh orange and lemon juice conceal vodka, jaggery and a furtive dash of orange bitters, on ice. (V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Tipples",
+     "name": "Chai Caffe Martini",
+     "price": 12.9,
+     "description": "Sip Baba’s espresso, chai spices and banana-laced La Hechicera Rum through a silky cushion of crema. Revive revelries. (Ve, V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Tipples",
+     "name": "Teetotal Espresso Martini (Up)",
+     "price": 10.5,
+     "description": "An elegant glass of Baba’s espresso with complex black cardamom, cinnamon syrup and a warm, gingery kick. Enhances sobriety. (V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Fresh Juice, Shots & Lassi",
+     "name": "Freshly Squeezed Orange Juice (Ve, V)",
+     "price": 6.2
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Fresh Juice, Shots & Lassi",
+     "name": "Freshly Squeezed Ruby-Red Grapefruit Juice (Ve, V)",
+     "price": 6.8
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Fresh Juice, Shots & Lassi",
+     "name": "Ginger Shot",
+     "price": 4.4,
+     "description": "Fiery ginger-apple tonic. Put pep in your step. (Ve, V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Fresh Juice, Shots & Lassi",
+     "name": "Turmeric Shot",
+     "price": 4.4,
+     "description": "Harmonising, healing, mind and body pleasing blend of turmeric, ginger and apple. (Ve, V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Fresh Juice, Shots & Lassi",
+     "name": "Breakfast Lassi",
+     "price": 7.5,
+     "description": "A concoction of yoghurt, banana, mango and oats. Keep regular. (V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Chai",
+     "name": "House Chai",
+     "price": 4.9,
+     "description": "All things nice: warming comfort and satisfying spice. Made the traditional way, or with oat milk. All who have tried it, swear by it. (V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Chai",
+     "name": "Chocolate Chai",
+     "price": 5.4,
+     "description": "A charming couplet of dark chocolate and spicy chai. (Ve, V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Chai",
+     "name": "Breakfast Assam (Pot)",
+     "price": 4.4,
+     "description": "Assam is the most well-liked tea-leaf in India. Malty, brisk and bright. (Ve, V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Chai",
+     "name": "Darjeeling Green Tea (Pot)",
+     "price": 4.5,
+     "description": "The finest tea grown organically on the rolling hills of the Darjeeling region. Gentle in fragrance, unmatched in prestige. (Ve, V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Chai",
+     "name": "Fresh Mint Tea (Pot)",
+     "price": 4.4,
+     "description": "A spearmint steeper to cleanse the palate. (Ve, V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Chai",
+     "name": "Ginger, Lemon & Honey Tea (Pot)",
+     "price": 4.4,
+     "description": "Fresh vigour and increased joie-de-vivre. (V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Baba's Coffee",
+     "name": "Espresso: Single / Double (Ve, V)",
+     "price": 4,
+     "price2": 4.7
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Baba's Coffee",
+     "name": "Cappuccino, Caffelatte or Flat White",
+     "price": 4.8,
+     "description": "Kindly ask your server for oat milk if desired. (Ve, V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Baba's Coffee",
+     "name": "Guest Brew",
+     "price": 4.3,
+     "description": "Consult your server about our finest grade guest filter coffees – hot or iced. (Ve, V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Hot Doodh",
+     "name": "Haldi Doodh",
+     "price": 4.9,
+     "description": "Turmeric, black pepper and jaggery frothed milk. Nani’s golden remedy. (Ve, V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Puddings",
+     "name": "Basmati Kheer",
+     "price": 9.9,
+     "description": "Silky caramelised basmati rice pudding cooked nicely with vanilla-infused coconut milk, cardamom and cashews. Cooled and layered with blueberry compôte. (Ve, V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Puddings",
+     "name": "Chai-Misu",
+     "price": 13.5,
+     "description": "Soft vanilla sponge-fingers soaked in coffee-spiked chai syrup and layered with satin-smooth mascarpone. Your server will excavate and pour the chilled chai. Merriment enough for 2–3 persons. (V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Puddings",
+     "name": "Dishoom Chocolate Pudding",
+     "price": 10.9,
+     "description": "Melting-in-the-middle chocolate pudding served with a scoop of Kashmiri Chilli ice cream. You will not want to share. (V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Puddings",
+     "name": "Chocolate Mint Fudge",
+     "price": 2.5,
+     "price2": 7,
+     "description": "Demi-orb of finishing delight. Velvety fudge tingling with cool peppermint, cloaked in dark chocolate. One / Three"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Puddings",
+     "name": "Pistachio Cream Cake",
+     "price": 10.5,
+     "description": "Happy Parsi cake of light sponge and airiest pistachio cream, topped with a celebration of dried rose petals and chikki (nut brittle). Sweetest prosperity beckons."
+    },
+    {
+     "menu": "Puddings",
+     "section": "Puddings",
+     "name": "Mango Kulfi",
+     "price": 6.9,
+     "description": "Satin-smooth, sweet real mango. (V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Puddings",
+     "name": "Pistachio Kulfi",
+     "price": 6.9,
+     "description": "Creamy, proper pistachio. (V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Puddings",
+     "name": "Malai Kulfi",
+     "price": 6.9,
+     "description": "The original with a hint of caramel. (V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Puddings",
+     "name": "Kala Khatta with Nice Cream",
+     "price": 7.7,
+     "description": "On a bed of almond mascarpone cream: fluffy ice-flakes steeped in kokum and jamun fruit syrup, blueberries, chilli, lime and black salt. To the uninitiated, the first spoonful may surprise. The second is captivating. (V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Puddings",
+     "name": "A Bowl of Ice Cream",
+     "price": 7.9,
+     "description": "Cinnamon or Kashmiri Chilli. (V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Baba's Coffee",
+     "name": "Espresso: Single / Double (Ve, V)",
+     "price": 4,
+     "price2": 4.7
+    },
+    {
+     "menu": "Puddings",
+     "section": "Baba's Coffee",
+     "name": "Cappuccino, Caffelatte or Flat White",
+     "price": 4.8,
+     "description": "Kindly ask your server for oat milk if desired. (Ve, V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Baba's Coffee",
+     "name": "Guest Brew",
+     "price": 4.3,
+     "description": "Consult your server about our finest grade guest filter coffees – hot or iced. (Ve, V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Chai",
+     "name": "House Chai",
+     "price": 4.9,
+     "description": "All things nice: warming comfort and satisfying spice. Made the traditional way, or with oat milk. All who have tried it, swear by it. (V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Chai",
+     "name": "Chocolate Chai",
+     "price": 5.4,
+     "description": "A charming couplet of dark chocolate and spicy chai. (Ve, V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Chai",
+     "name": "Breakfast Assam (Pot)",
+     "price": 4.4,
+     "description": "Assam is the most well-liked tea-leaf in India. Malty, brisk and bright. (Ve, V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Chai",
+     "name": "Darjeeling Green Tea (Pot)",
+     "price": 4.5,
+     "description": "The finest tea grown organically on the rolling hills of the Darjeeling region. Gentle in fragrance, unmatched in prestige. (Ve, V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Chai",
+     "name": "Fresh Mint Tea (Pot)",
+     "price": 4.4,
+     "description": "A spearmint steeper to cleanse the palate. (Ve, V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Chai",
+     "name": "Ginger, Lemon & Honey Tea (Pot)",
+     "price": 4.4,
+     "description": "Fresh vigour and increased joie-de-vivre. (V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Hot Doodh",
+     "name": "Haldi Doodh",
+     "price": 4.9,
+     "description": "Turmeric, black pepper and jaggery frothed milk. Nani’s golden remedy. (Ve, V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Dessert Cocktails",
+     "name": "Chai Caffe Martini",
+     "price": 12.9,
+     "description": "Sip Baba’s espresso, chai spices and banana-laced La Hechicera Rum through a silky cushion of crema. Revive revelries. (Ve, V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Dessert Cocktails",
+     "name": "Naughty Chocolate Chai",
+     "price": 10.5,
+     "description": "The charming couplet goes a little madcap with Slane Irish Whiskey. (V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Dessert Cocktails",
+     "name": "Permit Room Old-Fashioned (Peg)",
+     "price": 15.2,
+     "description": "With coconut-washed Woodford Reserve Bourbon, Pedro Ximénez Sherry and Medjool-date liqueur, this newly-fashioned old hat is light, strong and smooth. “High-class Bombay in a glass” – so they say. (V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Dessert Cocktails",
+     "name": "Pistachio Kulfi Cream (Tall)",
+     "price": 15.2,
+     "description": "Delicate green with oat cream, pistachio butter and aromatic gin from Stranger & Sons’ Third Eye Distillery in Goa. A comforting drink one can sink into, much like a pale sofa. (V)"
+    },
+    {
+     "menu": "Children",
+     "section": "Breakfast",
+     "name": "Porridge",
+     "price": 6.8,
+     "description": "With oat milk and bananas. (Ve, V)"
+    },
+    {
+     "menu": "Children",
+     "section": "Breakfast",
+     "name": "Granola",
+     "price": 7.1,
+     "description": "With cinnamon, nuts and fresh seasonal fruits. Choose from vanilla dairy yoghurt and honey, or coconut yoghurt. (Ve, V)"
+    },
+    {
+     "menu": "Children",
+     "section": "Breakfast",
+     "name": "Fruit & Yoghurt",
+     "price": 7.1,
+     "description": "Fresh seasonal fruits served with vanilla dairy yoghurt and honey, or coconut yoghurt. (Ve, V)"
+    },
+    {
+     "menu": "Children",
+     "section": "Breakfast",
+     "name": "Cinnamon Pancakes",
+     "price": 7.6,
+     "description": "Two fluffy pancakes topped with vanilla cream, fresh berries and spiced syrup. (V)"
+    },
+    {
+     "menu": "Children",
+     "section": "Breakfast",
+     "name": "Eggs & Beans On Toast",
+     "price": 7.8,
+     "description": "Scrambled eggs with toasted bread and baked beans. (V)"
+    },
+    {
+     "menu": "Children",
+     "section": "Puddings",
+     "name": "Cinnamon Ice Cream",
+     "price": 6.9,
+     "description": "Very nice sweet-spice. Two scoops in a bowl. (V)"
+    },
+    {
+     "menu": "Children",
+     "section": "Puddings",
+     "name": "Kulfi",
+     "price": 6.9,
+     "description": "A sweet frozen treat. Creamy Malai, proper Pistachio or sweet real Mango. (V)"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "restaurant": "Dishoom Glasgow",
+   "address": "6–11 Nelson Mandela Place, Glasgow, G2 1QY",
+   "phone": "0141 611 4411",
+   "source": "https://www.dishoom.com/menu/glasgow-all-day/",
+   "sources": [
+    "https://www.dishoom.com/menu/glasgow-all-day/",
+    "https://www.dishoom.com/menu/breakfast-glasgow/",
+    "https://www.dishoom.com/menu/desserts-glasgow/",
+    "https://www.dishoom.com/menu/children-glasgow/"
+   ],
+   "items": [
+    {
+     "menu": "All day",
+     "section": "Café Specials",
+     "name": "Nalli Nihari Biryani",
+     "price": 26.1,
+     "description": "Nihari – a famously hearty and robust dish – is synonymous with celebration. Made into a biryani, it is doubly so. Tender shank of lamb is layered with rice and caramelised onions then sealed beneath a pastry blanket. Enriched further with kaleji (chicken liver) raita and nihari gravy. Best when shared."
+    },
+    {
+     "menu": "All day",
+     "section": "Café Specials",
+     "name": "Butter Pepper Crab",
+     "price": 26.9,
+     "description": "A glorious Indo-Chinese sharing affair. Delicate white crab meat in salty-sweet oyster sauce. Strewn with chilli and coriander. Scoop from its shell and pat onto toasted pau."
+    },
+    {
+     "menu": "All day",
+     "section": "Snack",
+     "name": "Papad Basket",
+     "price": 4.9,
+     "description": "Poppadoms torn, then fried ’til crisp. Some green-chilli-flecked, others are not. Best dipped into home-made chutneys. Marries nicely with drinks. (Ve, V)"
+    },
+    {
+     "menu": "All day",
+     "section": "At Lunch, and Later",
+     "name": "Chole Puri Halwa",
+     "price": 15.5,
+     "description": "Where to start? Chole (chickpeas), halwa (sweet semolina), pickles (which are pickles) and one giant, crackled, puffy puri. Satisfying morning, noon or night. (V)"
+    },
+    {
+     "menu": "All day",
+     "section": "At Lunch, and Later",
+     "name": "Chilli Broccoli Salad",
+     "price": 13.9,
+     "description": "Toasted pistachios and shredded mint leaves with finest, greenest broccoli, fresh red chillies, pumpkin and sunflower seeds, dates and lime. (Ve, V)"
+    },
+    {
+     "menu": "All day",
+     "section": "At Lunch, and Later",
+     "name": "Keralan Chicken Salad",
+     "price": 13.9,
+     "description": "Spoonable freshness. Black pepper and curry leaf chicken, couscous, perky vegetables, curly kale, coconut masala and tarty tamarind dressing. Chopped and salli-crisp topped."
+    },
+    {
+     "menu": "All day",
+     "section": "At Lunch, and Later",
+     "name": "Pineapple Chaat Salad",
+     "price": 13.9,
+     "description": "Bright, juicy, soft chilli tingles! Pineapple jumbled with hearty sprouted beans and bulgur. Crisp leaves, veg and toasty pine nuts for crunch. Jazzed up with masala’d tamarind. (Ve, V)"
+    },
+    {
+     "menu": "All day",
+     "section": "At Lunch, and Later",
+     "name": "Vada Pau",
+     "price": 7.5,
+     "description": "Much-loved Bombay street staple, sized for sharing. Two hot potato vada, crunchy titbits and chutneys, tucked inside soft home-made buns. Sprinkle the red spicy masala to taste. (V, S)"
+    },
+    {
+     "menu": "All day",
+     "section": "At Lunch, and Later",
+     "name": "Paneer Roomali Roll",
+     "price": 12.5,
+     "description": "Delicate handkerchief roll crisped and filled with grilled paneer, onion, peppers and green leaves. Mint chutney on the side. (V)"
+    },
+    {
+     "menu": "All day",
+     "section": "At Lunch, and Later",
+     "name": "Chicken Kathi Roll",
+     "price": 12.5,
+     "description": "Flaky paratha with a fine omelette layer, wrapped all-about an abundance of chicken tikka, fresh kachumber and zingy green chutney. A most-popular street food in Kolkata. Pleasingly sating."
+    },
+    {
+     "menu": "All day",
+     "section": "Small Plates",
+     "name": "Keema Pau",
+     "price": 10.5,
+     "description": "Perked-up Irani café classic: earthy, aromatic minced lamb, studded with peas, distinguished with subtle dill and warming lindi pepper. Arrayed with slices of toasted, buttered pau. Buy this now and convince yourself. (S)"
+    },
+    {
+     "menu": "All day",
+     "section": "Small Plates",
+     "name": "Chilli Chicken",
+     "price": 10.5,
+     "description": "Some Irani cafés now aim to please with Indo-Chinese fare. A plate of crispy garlic-ginger-soy-chilli-chicken is a modern café staple. (S)"
+    },
+    {
+     "menu": "All day",
+     "section": "Small Plates",
+     "name": "Mixed Seafood Fry",
+     "price": 11.2,
+     "description": "Karnataka delight! Crispy golden morsels of soft-shell crab, squid, bream and prawns tossed in chilli-mustard masala. Squeeze lime with abandon."
+    },
+    {
+     "menu": "All day",
+     "section": "Small Plates",
+     "name": "Pau Bhaji",
+     "price": 7.5,
+     "description": "An old-time favourite with lovely qualities, pre-eminently nicer than any you have sampled before. Buttery-spicy, mashed vegetables and home-made buns on a Chowpatty tray. No food is more Bombay. (V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Small Plates",
+     "name": "Vegetable Samosas",
+     "price": 6.5,
+     "description": "Crunchy Punjabi-style shortcrust pastry, pea and potato filling warmly spiced with cinnamon. Chutneys to dip-dip. (Ve, V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Small Plates",
+     "name": "Lamb Samosas",
+     "price": 6.9,
+     "description": "Gujarati filo (not Punjabi shortcrust) stuffed with minced lamb, onions and spices. Dip corners into chutneys."
+    },
+    {
+     "menu": "All day",
+     "section": "Small Plates",
+     "name": "Okra Fries",
+     "price": 7.5,
+     "description": "Fine lady's fingers for the fingers. (Ve, V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Small Plates",
+     "name": "Chilli Cheese Toast",
+     "price": 6.9,
+     "description": "A nostalgia for Bombayites. Green chillies, capsicum and garlic in Cheddar melt on white sliced loaf. (V, S)"
+    },
+    {
+     "menu": "All day",
+     "section": "Small Plates",
+     "name": "Dishoom House Chaat",
+     "price": 9.5,
+     "description": "Warm-cold, sweet-tangy, moreish. Golden-fried sweet potato covered with cool yoghurt, pomegranate, beetroot, radish and carrot. Tamarind drizzle and green chutney lift it nicely. (V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Small Plates",
+     "name": "Bhel",
+     "price": 7.9,
+     "description": "Cold and crunchy, light and lovely. Puffed rice, peanuts and Bombay Mix tossed with fresh pomegranate, tomato, onion, lime, tamarind, mint. (Ve, V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Grills",
+     "name": "Murgh Malai",
+     "price": 13.9,
+     "description": "Chicken thigh meat is steeped overnight in garlic, ginger, coriander stems and a little cream. Slightly pink when fully cooked."
+    },
+    {
+     "menu": "All day",
+     "section": "Grills",
+     "name": "Charred Lamb Chops",
+     "price": 18.5,
+     "description": "Two chops of generous proportions lie overnight in raw papaya, yoghurt and humble spices. Blackened on the grill and finished with a thrilling Kashmiri chilli sauce. A speciality of new standing."
+    },
+    {
+     "menu": "All day",
+     "section": "Grills",
+     "name": "Dishoom Chicken Tikka",
+     "price": 13.9,
+     "description": "A family recipe, using a marinade of sweet vinegar, not yoghurt. Laced with ginger, turmeric, garlic and green chilli. Butter-glossed. (S)"
+    },
+    {
+     "menu": "All day",
+     "section": "Grills",
+     "name": "Masala Prawns",
+     "price": 17.9,
+     "description": "Skewered and charred slightly at the edges. Slip into green chutney. Succulent and simple, nothing to bamboozle."
+    },
+    {
+     "menu": "All day",
+     "section": "Grills",
+     "name": "Sheekh Kabab",
+     "price": 13.9,
+     "description": "Sorcery of softest smoky minced lamb, lively with black pepper and green chilli."
+    },
+    {
+     "menu": "All day",
+     "section": "Grills",
+     "name": "Makhmali Paneer",
+     "price": 13.5,
+     "description": "Pillows of paneer, marinated, charred and spiced gently. A flourish of fried cashews and pomegranate. Makhmali means velvety. (V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Grills",
+     "name": "Gunpowder Potatoes",
+     "price": 9.7,
+     "description": "The seduction is in the tumble. New potatoes are smoky-grilled, broken apart, tossed with butter, crushed aromatic seeds and green herbs. (V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Grills",
+     "name": "Saffron Cauliflower",
+     "price": 9.9,
+     "description": "Glowing golden, hot from the grill. Soft, buttery magnificence with warm masala tingles. (V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Ruby Murray",
+     "name": "Chicken Ruby",
+     "price": 18.2,
+     "description": "Tender chicken in a rich, silky makhani sauce. A good and proper curry redolent with spice and flavour."
+    },
+    {
+     "menu": "All day",
+     "section": "Ruby Murray",
+     "name": "Goan Monkfish Curry",
+     "price": 19.2,
+     "description": "Choicest monkfish simmered in creamy coconut, tamarind, tomato and kokum. Strewn with fragrant curry leaves. Most popular for its sublime balance of aromas. (Or vegan with tender veg.)"
+    },
+    {
+     "menu": "All day",
+     "section": "Ruby Murray",
+     "name": "Homestyle Lamb Curry",
+     "price": 19.5,
+     "description": "Resourceful comfort. Deeply spiced lamb lingers over a low, tickling flame. Potatoes drink up onion-rich gravy and quietly become glorious."
+    },
+    {
+     "menu": "All day",
+     "section": "Ruby Murray",
+     "name": "Mattar Paneer",
+     "price": 17.2,
+     "description": "A steadfast, humble and delicious vegetarian curry, beloved of Bombay families. (V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Ruby Murray",
+     "name": "House Black Daal",
+     "price": 9.9,
+     "description": "A Dishoom signature dish – dark, rich, deeply flavoured. It is cooked over 24 hours for extra harmony. (V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Biryani & Rice",
+     "name": "Chicken Berry Britannia",
+     "price": 18.5,
+     "description": "Tempting and flavourful pot of chicken, ginger, garlic, mint, coriander and rice cooked together in the Kacchi style. An homage to Britannia’s Chicken Berry Pulao, with cranberries."
+    },
+    {
+     "menu": "All day",
+     "section": "Biryani & Rice",
+     "name": "Awadhi Jackfruit Biryani",
+     "price": 17.9,
+     "description": "Sturdy, savoury jackfruit and delicately flavoured rice, potted, sealed and cooked the traditional way. Adorned with barberries and sultanas. (V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Biryani & Rice",
+     "name": "Steamed Basmati Rice",
+     "price": 4.5,
+     "description": "It means “the fragrant one”. (Ve, V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Veg. Side Dishes",
+     "name": "Chilli Broccoli Salad (Half Portion)",
+     "price": 8.5,
+     "description": "Toasted pistachios and shredded mint leaves with finest, greenest broccoli, fresh red chillies, pumpkin and sunflower seeds, dates and lime. (Ve, V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Veg. Side Dishes",
+     "name": "Pineapple Chaat Salad (Half Portion)",
+     "price": 8.5,
+     "description": "Bright, juicy, soft chilli tingles! Pineapple jumbled with hearty sprouted beans and bulgur. Crisp leaves, veg and toasty pine nuts for crunch. Jazzed up with masala’d tamarind. (Ve, V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Veg. Side Dishes",
+     "name": "Grilled Greens",
+     "price": 6.2,
+     "description": "Grilled mangetout and Tenderstem broccoli with lively Bengali mustard dressing. Greens for choosing – not refusing! (Ve, V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Veg. Side Dishes",
+     "name": "All-New Chilli Butter-Bhutta",
+     "price": 5.5,
+     "description": "Corn ribs grilled over charcoal fire and slicked with Khatri Saab masala butter. Decadent monsoon snackery. (V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Veg. Side Dishes",
+     "name": "Kachumber",
+     "price": 5.5,
+     "description": "A messy to-do of cucumber, onion and tomato. A little lime lifts the whole affair. (V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Veg. Side Dishes",
+     "name": "Raita",
+     "price": 4.5,
+     "description": "Delicate minty yoghurt, cool as a cucumber. (V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Bread",
+     "name": "Plain Naan",
+     "price": 4.2,
+     "description": "Freshly baked in the tandoor. (V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Bread",
+     "name": "Garlic Naan",
+     "price": 4.7,
+     "description": "With minced garlic and coriander sprinkle. (V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Bread",
+     "name": "Cheese Naan",
+     "price": 5.9,
+     "description": "Cheddar is melted inside. (V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Bread",
+     "name": "Bread Basket",
+     "price": 10.9,
+     "description": "Ample breads for breaking. Plain and Garlic Naans with Roomali Roti. (V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Bread",
+     "name": "Roomali Roti",
+     "price": 4.5,
+     "description": "Soft handkerchief-thin bread, thrown, stretched and griddled to order on an upturned tawa. (Ve, V)"
+    },
+    {
+     "menu": "All day",
+     "section": "Bread",
+     "name": "Masala Paratha",
+     "price": 4.9,
+     "description": "Wholewheat flaky-buttery bread. Fresh from the tandoor, with chaat masala and dried mint. (V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Festive Breakfast Naan Roll",
+     "name": "Bacon & Brie Naan Roll",
+     "price": 11.9,
+     "description": "Mornings turn Christmassy with Ramsay of Carluke’s smoked streaky bacon and buttery brie wrapped inside a fluffy cranberry naan. Sweet-tart Cranberry-Chilli Chutney and fresh coriander for extra zip."
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Chef's Breakfast Special",
+     "name": "Haggis Pau",
+     "price": 12.3,
+     "description": "A glorious sight. Richly spiced specially-made Dishoom pork haggis atop hot, buttered buns. Served with a couple of fried eggs, crisp Carluke’s bacon rashers, honeyed chilli chutney, cream cheese and fresh coriander leaves. Much intercontinental fulfilment."
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Cooked Breakfasts",
+     "name": "Benne Dosa",
+     "price": 9.9,
+     "description": "Distinctly buttery dosa, much-sought-after in Matunga. Crisp’d outsides, melty-cheesy-potato insides spiced with podi masala. Coconut and tomato chutney for deep satisfaction. (V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Cooked Breakfasts",
+     "name": "Keema Per Eedu",
+     "price": 17.5,
+     "description": "A Parsi power breakfast: spicy chicken keema studded with delicate morsels of chicken liver, topped with two runny-yolked fried eggs and salli crisp-chips. Served with home-made buns. (S)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Cooked Breakfasts",
+     "name": "Parsi Omelette",
+     "price": 10.9,
+     "description": "A crazy-paving three-egg omelette of chopped tomato, onion, coriander, green chilli and a little cheese. Served with grilled tomato and Fire Toast. (V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Cooked Breakfasts",
+     "name": "Akuri",
+     "price": 10.9,
+     "description": "An Irani café staple. Three eggs, spiced, scrambled and piled up richly alongside plump, home-made buns and served with grilled tomato. (V, S)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Cooked Breakfasts",
+     "name": "Kejriwal",
+     "price": 11.7,
+     "description": "Two fried eggs on chilli cheese toast. A modern favourite of the Willingdon Club in Tardeo, reputedly named for the member who kept asking for the dish, since he was not allowed eggs at home. (Not to be confused with Arvind Kejriwal, leader of India’s Aam Aadmi – common man’s – political party.) (V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Cooked Breakfasts",
+     "name": "Chole Puri Halwa",
+     "price": 15.5,
+     "description": "Where to start? Chef’s favourite breakfast: chole (chickpeas), halwa (sweet semolina), pickles (which are pickles) and one giant, crackled, puffy puri. Satisfying morning, noon or night. (V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Cooked Breakfasts",
+     "name": "The Big Bombay",
+     "price": 16.5,
+     "description": "Your plate will be laden with abundant akuri, char-striped smoked streaky bacon from Ramsay of Carluke, peppery Shropshire pork sausages, masala beans, grilled field mushrooms, grilled tomato and buttered, home-made buns. Too good."
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Cooked Breakfasts",
+     "name": "The Vegan Bombay",
+     "price": 16.5,
+     "description": "Bountiful vegan repast. Tofu akuri, crispy-smashed vegan sausages, vegan black pudding, grilled field mushrooms, masala beans, grilled tomato and home-made vegan buns. (Ve, V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Fruits, Grains & Breads",
+     "name": "Date & Banana Porridge",
+     "price": 7.9,
+     "description": "Organic porridge oats cooked with oat milk, banana and sweet Medjool dates. If you wish for more, you need only ask – this is a bottomless portion. (Ve, V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Fruits, Grains & Breads",
+     "name": "Cinnamon-Jaggery Pancakes",
+     "price": 12.5,
+     "description": "Most fluffy with toppings of soft vanilla cream, mixed berries and jaggery syrup spiced with chai-like warmth. Sticky, sweet, so good to eat. (V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Fruits, Grains & Breads",
+     "name": "Fruit & Yoghurt",
+     "price": 8.9,
+     "description": "Fresh seasonal fruits topped with creamy yoghurt infused with fresh vanilla pod. Choose from dairy yoghurt drizzled with starflower honey, or coconut yoghurt. (V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Fruits, Grains & Breads",
+     "name": "House Granola",
+     "price": 9.5,
+     "description": "A Dishoom recipe, handmade with toasted oats, seeds, cashews, almonds, pistachios and cinnamon. Served with fresh seasonal fruits and dairy vanilla yoghurt with starflower honey, or creamy coconut yoghurt. (V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Fruits, Grains & Breads",
+     "name": "Bun Maska Chai",
+     "price": 4.9,
+     "description": "The Irani café classic. Soft bun with butter inside, to be dipped happily into the hot chai. (V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Dishoom Naan Rolls",
+     "name": "Bacon Naan Roll",
+     "price": 10.5,
+     "description": "Ramsay of Carluke’s smoked streaky bacon is matured in the traditional Ayrshire way and then smoked over applewood and beechwood chips. A Dishoom signature dish, and deserving of all its accolades."
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Dishoom Naan Rolls",
+     "name": "Double Bacon Naan Roll",
+     "price": 12.9,
+     "description": "Twice the bacon. More power to you."
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Dishoom Naan Rolls",
+     "name": "Sausage Naan Roll",
+     "price": 11.2,
+     "description": "Shropshire pork sausages, warmly spiced with cracked black pepper. Each sausage is finished by hand in the old-fashioned way."
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Dishoom Naan Rolls",
+     "name": "New Veg. Sausage & Egg Naan Roll*",
+     "price": 12.9,
+     "description": "Cleverly fermented crispy-smashed veggie sausage with best umami spicing, developed with Chef Neil Rankin. Runny-yolked eggs, for good measure. *Vegan option available, cooked in the same tandoor as naans made with eggs and dairy (Ve, V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Dishoom Naan Rolls",
+     "name": "Egg Naan Roll",
+     "price": 9.5,
+     "description": "Two fried Cornish free-range eggs with saffron-orange, runny yolks. Warm and most gratifying. (V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Dishoom Naan Rolls",
+     "name": "Wrestler’s Naan Roll",
+     "price": 13.9,
+     "description": "Named for Koolar & Co.’s wrestler-sized portions. Smoked streaky bacon, peppery pork sausages and runny-yolked egg. Grapple with it."
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Dishoom Naan Rolls",
+     "name": "Bacon & Egg Naan Roll",
+     "price": 11.9
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Dishoom Naan Rolls",
+     "name": "Sausage & Egg Naan Roll",
+     "price": 12.2
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Side Orders",
+     "name": "Masala Beans (Ve, V)",
+     "price": 3.9
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Side Orders",
+     "name": "Grilled Mushrooms (Ve, V)",
+     "price": 3.9
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Side Orders",
+     "name": "Two Pork Sausages",
+     "price": 4.5
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Side Orders",
+     "name": "Two Crispy-Smashed Vegan Sausages (Ve, V)",
+     "price": 4.5
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Side Orders",
+     "name": "Four Rashers of Bacon",
+     "price": 4.5
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Side Orders",
+     "name": "Haggis",
+     "price": 3.3
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Side Orders",
+     "name": "Fire Toast, Butter and Jam (V)",
+     "price": 3.9
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Tipples",
+     "name": "Bella Storia: Spumante, NV, Veneto",
+     "price": 10.9,
+     "price2": 47.5,
+     "description": "Extra-dry, refreshing aperitivo akin to Prosecco. Organic Garganega grapes grown by old-established family co-operative. Insist on having a ‘beautiful history’ (bella storia)! 125ml / 750ml (Ve, V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Tipples",
+     "name": "Bloody-Gosh Mary (Tall)",
+     "price": 10.9,
+     "description": "Tomato juice, Finlandia Vodka, savoury makhani sauce, warming spices and array of comely edibles. Nothing cursory here. (V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Tipples",
+     "name": "Virgin Mary (Tall)",
+     "price": 7.5,
+     "description": "Feistiness abounds, but there is no swearing. (V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Tipples",
+     "name": "Dhoble (Rocks)",
+     "price": 11.9,
+     "description": "A discreet cocktail, named for the notorious Assistant Commissioner of Police of Bombay. Fresh orange and lemon juice conceal vodka, jaggery and a furtive dash of orange bitters, on ice. (V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Tipples",
+     "name": "Chai Caffe Martini",
+     "price": 12.2,
+     "description": "Sip Baba’s espresso, chai spices and banana-laced La Hechicera Rum through a silky cushion of crema. Revive revelries. (Ve, V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Tipples",
+     "name": "Teetotal Espresso Martini (Up)",
+     "price": 9.5,
+     "description": "An elegant glass of Baba’s espresso with complex black cardamom, cinnamon syrup and a warm, gingery kick. Enhances sobriety. (V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Fresh Juice, Shots & Lassi",
+     "name": "Freshly Squeezed Orange Juice (Ve, V)",
+     "price": 4.9
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Fresh Juice, Shots & Lassi",
+     "name": "Freshly Squeezed Ruby-Red Grapefruit Juice (Ve, V)",
+     "price": 5.2
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Fresh Juice, Shots & Lassi",
+     "name": "Ginger Shot",
+     "price": 3.9,
+     "description": "Fiery ginger-apple tonic. Put pep in your step. (Ve, V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Fresh Juice, Shots & Lassi",
+     "name": "Turmeric Shot",
+     "price": 3.9,
+     "description": "Harmonising, healing, mind and body pleasing blend of turmeric, ginger and apple. (Ve, V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Fresh Juice, Shots & Lassi",
+     "name": "Breakfast Lassi",
+     "price": 6.5,
+     "description": "A concoction of yoghurt, banana, mango and oats. Keep regular. (V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Chai",
+     "name": "House Chai",
+     "price": 4.5,
+     "description": "All things nice: warming comfort and satisfying spice. Made the traditional way, or with oat milk. All who have tried it, swear by it. (V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Chai",
+     "name": "Chocolate Chai",
+     "price": 5.2,
+     "description": "A charming couplet of dark chocolate and spicy chai. (Ve, V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Chai",
+     "name": "Breakfast Assam (Pot)",
+     "price": 3.9,
+     "description": "Assam is the most well-liked tea-leaf in India. Malty, brisk and bright. (Ve, V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Chai",
+     "name": "Darjeeling Green Tea (Pot)",
+     "price": 3.9,
+     "description": "The finest tea grown organically on the rolling hills of the Darjeeling region. Gentle in fragrance, unmatched in prestige. (Ve, V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Chai",
+     "name": "Fresh Mint Tea (Pot)",
+     "price": 3.9,
+     "description": "A spearmint steeper to cleanse the palate. (Ve, V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Chai",
+     "name": "Ginger, Lemon & Honey Tea (Pot)",
+     "price": 3.9,
+     "description": "Fresh vigour and increased joie-de-vivre. (V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Baba's Coffee",
+     "name": "Espresso: Single / Double (Ve, V)",
+     "price": 3.5,
+     "price2": 4.5
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Baba's Coffee",
+     "name": "Cappuccino, Caffelatte or Flat White",
+     "price": 4.5,
+     "description": "Kindly ask your server for oat milk if desired. (Ve, V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Baba's Coffee",
+     "name": "Guest Brew",
+     "price": 4.2,
+     "description": "Consult your server about our finest grade guest filter coffees – hot or iced. (Ve, V)"
+    },
+    {
+     "menu": "Breakfast",
+     "section": "Hot Doodh",
+     "name": "Haldi Doodh",
+     "price": 4.8,
+     "description": "Turmeric, black pepper and jaggery frothed milk. Nani’s golden remedy. (Ve, V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Puddings",
+     "name": "Basmati Kheer",
+     "price": 7.9,
+     "description": "Silky caramelised basmati rice pudding cooked nicely with vanilla-infused coconut milk, cardamom and cashews. Cooled and layered with blueberry compôte. (Ve, V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Puddings",
+     "name": "Chai-Misu",
+     "price": 12.8,
+     "description": "Soft vanilla sponge-fingers soaked in coffee-spiked chai syrup and layered with satin-smooth mascarpone. Your server will excavate and pour the chilled chai. Merriment enough for 2–3 persons. (V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Puddings",
+     "name": "Dishoom Chocolate Pudding",
+     "price": 8.9,
+     "description": "Melting-in-the-middle chocolate pudding served with a scoop of Kashmiri Chilli ice cream. You will not want to share. (V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Puddings",
+     "name": "Chocolate Mint Fudge",
+     "price": 2.5,
+     "price2": 7,
+     "description": "Demi-orb of finishing delight. Velvety fudge tingling with cool peppermint, cloaked in dark chocolate. One / Three"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Puddings",
+     "name": "Pistachio Cream Cake",
+     "price": 8.2,
+     "description": "Happy Parsi cake of light sponge and airiest pistachio cream, topped with a celebration of dried rose petals and chikki (nut brittle). Sweetest prosperity beckons."
+    },
+    {
+     "menu": "Puddings",
+     "section": "Puddings",
+     "name": "Mango Kulfi",
+     "price": 5.9,
+     "description": "Satin-smooth, sweet real mango. (V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Puddings",
+     "name": "Pistachio Kulfi",
+     "price": 5.9,
+     "description": "Creamy, proper pistachio. (V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Puddings",
+     "name": "Malai Kulfi",
+     "price": 5.9,
+     "description": "The original with a hint of caramel. (V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Puddings",
+     "name": "Kala Khatta with Nice Cream",
+     "price": 6.5,
+     "description": "On a bed of almond mascarpone cream: fluffy ice-flakes steeped in kokum and jamun fruit syrup, blueberries, chilli, lime and black salt. To the uninitiated, the first spoonful may surprise. The second is captivating. (V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Puddings",
+     "name": "A Bowl of Ice Cream",
+     "price": 6.5,
+     "description": "Cinnamon or Kashmiri Chilli. (V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Baba's Coffee",
+     "name": "Espresso: Single / Double (Ve, V)",
+     "price": 3.5,
+     "price2": 4.5
+    },
+    {
+     "menu": "Puddings",
+     "section": "Baba's Coffee",
+     "name": "Cappuccino, Caffelatte or Flat White",
+     "price": 4.5,
+     "description": "Kindly ask your server for oat milk if desired. (Ve, V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Baba's Coffee",
+     "name": "Guest Brew",
+     "price": 4.2,
+     "description": "Consult your server about our finest grade guest filter coffees – hot or iced. (Ve, V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Chai",
+     "name": "House Chai",
+     "price": 4.5,
+     "description": "All things nice: warming comfort and satisfying spice. Made the traditional way, or with oat milk. All who have tried it, swear by it. (V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Chai",
+     "name": "Chocolate Chai",
+     "price": 5.2,
+     "description": "A charming couplet of dark chocolate and spicy chai. (Ve, V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Chai",
+     "name": "Breakfast Assam (Pot)",
+     "price": 3.9,
+     "description": "Assam is the most well-liked tea-leaf in India. Malty, brisk and bright. (Ve, V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Chai",
+     "name": "Darjeeling Green Tea (Pot)",
+     "price": 3.9,
+     "description": "The finest tea grown organically on the rolling hills of the Darjeeling region. Gentle in fragrance, unmatched in prestige. (Ve, V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Chai",
+     "name": "Fresh Mint Tea (Pot)",
+     "price": 3.9,
+     "description": "A spearmint steeper to cleanse the palate. (Ve, V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Chai",
+     "name": "Ginger, Lemon & Honey Tea (Pot)",
+     "price": 3.9,
+     "description": "Fresh vigour and increased joie-de-vivre. (V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Hot Doodh",
+     "name": "Haldi Doodh",
+     "price": 4.8,
+     "description": "Turmeric, black pepper and jaggery frothed milk. Nani’s golden remedy. (Ve, V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Dessert Cocktails",
+     "name": "Chai Caffe Martini",
+     "price": 12.2,
+     "description": "Sip Baba’s espresso, chai spices and banana-laced La Hechicera Rum through a silky cushion of crema. Revive revelries. (Ve, V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Dessert Cocktails",
+     "name": "Naughty Chocolate Chai",
+     "price": 9.7,
+     "description": "The charming couplet goes a little madcap with Slane Irish Whiskey. (V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Dessert Cocktails",
+     "name": "Permit Room Old-Fashioned (Peg)",
+     "price": 13.9,
+     "description": "With coconut-washed Woodford Reserve Bourbon, Pedro Ximénez Sherry and Medjool-date liqueur, this newly-fashioned old hat is light, strong and smooth. “High-class Bombay in a glass” – so they say. (V)"
+    },
+    {
+     "menu": "Puddings",
+     "section": "Dessert Cocktails",
+     "name": "Pistachio Kulfi Cream (Tall)",
+     "price": 13.9,
+     "description": "Delicate green with oat cream, pistachio butter and aromatic gin from Stranger & Sons’ Third Eye Distillery in Goa. A comforting drink one can sink into, much like a pale sofa. (V)"
+    },
+    {
+     "menu": "Children",
+     "section": "Breakfast",
+     "name": "Porridge",
+     "price": 6.2,
+     "description": "With oat milk and bananas. (Ve, V)"
+    },
+    {
+     "menu": "Children",
+     "section": "Breakfast",
+     "name": "Granola",
+     "price": 6.6,
+     "description": "With cinnamon, nuts and fresh seasonal fruits. Choose from vanilla dairy yoghurt and honey, or coconut yoghurt. (Ve, V)"
+    },
+    {
+     "menu": "Children",
+     "section": "Breakfast",
+     "name": "Fruit & Yoghurt",
+     "price": 6.6,
+     "description": "Fresh seasonal fruits served with vanilla dairy yoghurt and honey, or coconut yoghurt. (Ve, V)"
+    },
+    {
+     "menu": "Children",
+     "section": "Breakfast",
+     "name": "Cinnamon Pancakes",
+     "price": 5.9,
+     "description": "Two fluffy pancakes topped with vanilla cream, fresh berries and spiced syrup. (V)"
+    },
+    {
+     "menu": "Children",
+     "section": "Breakfast",
+     "name": "Eggs & Beans On Toast",
+     "price": 7.1,
+     "description": "Scrambled eggs with toasted bread and baked beans. (V)"
+    },
+    {
+     "menu": "Children",
+     "section": "Puddings",
+     "name": "Cinnamon Ice Cream",
+     "price": 6.4,
+     "description": "Very nice sweet-spice. Two scoops in a bowl. (V)"
+    },
+    {
+     "menu": "Children",
+     "section": "Puddings",
+     "name": "Kulfi",
+     "price": 5.9,
+     "description": "A sweet frozen treat. Creamy Malai, proper Pistachio or sweet real Mango. (V)"
+    }
+   ]
+  }
+ ]
+}

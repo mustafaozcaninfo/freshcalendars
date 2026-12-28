@@ -177,7 +177,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [veterans-day-free-meals-discounts, holiday-menus-2026-every-chain-tracker, cracker-barrel-holiday-menu-2026-thanksgiving-heat-and-serve]
+related: [mortons-steakhouse-menu-prices-2027, holiday-menus-2026-every-chain-tracker, cracker-barrel-holiday-menu-2026-thanksgiving-heat-and-serve]
 downloads:
   - group: "Outback Closures and Out West Case 2026 printables"
     title: "Outback Closures and Out West Case 2026: Key Dates"
