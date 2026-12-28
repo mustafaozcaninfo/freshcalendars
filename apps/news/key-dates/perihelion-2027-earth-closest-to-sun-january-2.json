@@ -1,0 +1,11 @@
+[
+  {
+    "date": "2027-01-02",
+    "label": "Perihelion: Earth closest to the Sun, 9:33 p.m. EST"
+  },
+  {
+    "date": "2027-07-05",
+    "label": "Aphelion: Earth farthest from the Sun, 1:06 a.m. EDT",
+    "weight": -10
+  }
+]

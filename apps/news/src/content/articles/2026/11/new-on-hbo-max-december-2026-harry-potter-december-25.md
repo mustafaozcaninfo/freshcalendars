@@ -96,7 +96,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
-related: [new-on-netflix-december-2026-release-dates, new-on-hulu-december-2026-release-dates, new-on-hbo-max-november-2026-release-dates-city-of-god-tony]
+related: [new-on-netflix-december-2026-release-dates, new-on-hulu-december-2026-release-dates, harry-potter-hbo-series-episode-schedule-sundays-8pm-et]
 draft: false
 ---
 
@@ -152,6 +152,8 @@ HBO's own page, read Nov. 29, 2026, gave three times, all on HBO and all now pas
 ## How much does HBO Max cost in December 2026?
 
 HBO Max's home page on Nov. 29, 2026 listed Basic With Ads at $10.99 a month, Standard at $18.49 and Premium at $22.99. A Black Friday offer of $5.49 a month for 12 months on Basic With Ads ends Nov. 30, 2026. The Disney+, Hulu and HBO Max bundle was $21.99 a month with ads and $34.99 without.
+
+For the weekly episodes after Dec. 25, see the [Harry Potter release schedule](/news/harry-potter-hbo-series-episode-schedule-sundays-8pm-et/).
 
 ## Print the HBO Max December 2026 release calendar
 
