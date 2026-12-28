@@ -3,6 +3,7 @@ title: "Is GO Transit Free on New Year's Eve 2026? Yes, 7 p.m. to 8 a.m."
 description: "GO Transit is free from 7 p.m. Dec. 31 to 8 a.m. Jan. 1, 2027. The last train from Union Station on all 7 lines, plus a printable sheet."
 type: news
 publishedAt: "2026-12-05T19:40:00-05:00"
+updatedAt: "2026-12-28T12:58:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 dateline: "Toronto"
@@ -65,7 +66,7 @@ summary:
   - "GO Transit service is free after 7 p.m. on Dec. 31, 2026 until 8 a.m. on Jan. 1, 2027, per GO Transit's New Year's Eve page."
   - "GO lists extra late-night trains on every line; the last Union Station departures run from 1:15 a.m. (Richmond Hill) to 7:50 a.m. (Lakeshore East) on Jan. 1."
   - "Riders who pay with the electronic fare card (PRESTO) should tap on and off as usual; GO buses run a modified schedule on Dec. 31."
-  - "The Toronto Transit Commission (TTC) has not announced New Year's Eve 2026 service; UP Express free service is not announced either."
+  - "The Toronto Transit Commission (TTC) is free from 7 p.m. on Dec. 31 to 8 a.m. on Jan. 1; UP Express free service is not announced."
 faq:
   - q: "Do I still tap PRESTO on GO Transit on New Year's Eve?"
     a: "Yes. GO asks PRESTO riders to tap on and off as usual. The fare shows $0, and the taps help GO plan service."
@@ -88,6 +89,10 @@ sources:
     url: "https://www.ttc.ca/riding-the-ttc/Updates/Holiday-service"
     publisher: "Toronto Transit Commission"
     date: "2026-12-05"
+  - title: "New Year's Eve"
+    url: "https://www.ttc.ca/nye"
+    publisher: "Toronto Transit Commission"
+    date: "2026-12-28"
   - title: "Celebrate New Year's festivities with free TTC and extended service"
     url: "https://www.ttc.ca/news/2025/December/Celebrate-New-Years-festivities-with-free-TTC-and-extended-service"
     publisher: "Toronto Transit Commission"
@@ -163,9 +168,9 @@ The [December 2026 printable calendar](/december-calendars.html) shows how the d
 
 ## Is the Toronto Transit Commission (TTC) free on New Year's Eve 2026?
 
-Not announced. The TTC 2026 holiday service page lists Sunday service on Friday, Dec. 25, 2026, holiday service on Saturday, Dec. 26, and Sunday service on Friday, Jan. 1, 2027. It says nothing about New Year's Eve.
+Yes. The TTC's New Year's Eve page says: "Free service from 7 p.m. on December 31 until 8 a.m. on January 1." Its 2026 holiday service page lists Sunday service on Friday, Jan. 1, 2027.
 
-In 2025, the TTC offered free service from 7 p.m. on Dec. 31, 2025, to 8 a.m. on Jan. 1, 2026. That is last year's offer, and the TTC has not repeated it for 2026. Check ttc.ca before relying on it.
+That matches last year's hours, 7 p.m. on Dec. 31, 2025, to 8 a.m. on Jan. 1, 2026. Other free rides that night are in [our list by city](/news/free-rides-new-years-eve-2026-transit-by-city/).
 
 ## Is transit free on New Year's Eve in British Columbia?
 

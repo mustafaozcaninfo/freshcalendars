@@ -115,7 +115,7 @@ downloads:
     pdf: "/news/downloads/new-years-2026/new-years-eve-fireworks-2026-times-by-city.pdf"
     png: "/news/downloads/new-years-2026/new-years-eve-fireworks-2026-times-by-city.png"
     pages: 1
-related: [new-years-eve-tv-2026-specials-schedule, times-square-ball-drop-2026-time-how-to-watch-time-zones, new-years-countdown-2027-midnight-every-time-zone]
+related: [new-years-eve-tv-2026-specials-schedule, times-square-ball-drop-2026-time-how-to-watch-time-zones, free-rides-new-years-eve-2026-transit-by-city]
 draft: false
 ---
 
