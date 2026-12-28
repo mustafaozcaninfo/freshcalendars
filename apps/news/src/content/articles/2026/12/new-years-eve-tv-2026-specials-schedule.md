@@ -1,9 +1,9 @@
 ---
-title: "New Year's Eve TV 2026: 12 Specials, Times and Channels"
-description: "New Year's Eve TV 2026 on Thu., Dec. 31: Fox News starts at 5 p.m. ET, ahead of 8 p.m. ET shows on ABC, NBC and CBS. 12 specials and a printable."
+title: "New Year's Eve TV 2026: 13 Specials, Times and Channels"
+description: "New Year's Eve TV 2026 on Thu., Dec. 31: CNN starts at 7 a.m. ET, Fox News at 5 p.m., and ABC, NBC and CBS at 8. 13 specials and a printable."
 type: news
 publishedAt: "2026-12-13T10:38:00-05:00"
-updatedAt: "2026-12-26T09:28:14-05:00"
+updatedAt: "2026-12-27T21:40:49-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["new years eve tv specials 2026", "new year's eve tv schedule 2026", "what channel is new year's eve on", "new year's eve countdown shows 2026"]
@@ -18,7 +18,7 @@ assets:
     slug: new-years-eve-tv-2026-viewing-schedule
     group: new-years-eve-tv-2026
     title: "New Year's Eve TV 2026 Viewing Schedule, Dec. 31"
-    subtitle: "ABC, NBC, CBS, Telemundo and Fox News shows in Eastern Time. Not in this table: Univision's ¡Feliz 2027! and CNN's 8 p.m. ET show."
+    subtitle: "ABC, NBC, CBS, Telemundo and Fox News shows in Eastern Time. Not in this table: Univision's ¡Feliz 2027! and CNN's shows from 7 a.m. and 8 p.m. ET."
     note: "Source: ABC press releases of Oct. 7 and Oct. 27, 2026; NBCUniversal, Nov. 18, 2026; CBS Paramount Press Express; Telemundo 51, Nov. 23 and Dec. 17, 2026; CNN International via PR Newswire, Dec. 23, 2026; Fox News Media, Dec. 21, 2026; Times Square Alliance. Other zones: check local listings."
     description: "A one-page New Year's Eve TV 2026 viewing schedule: ABC, NBC, CBS, Telemundo and Fox News start times in Eastern Time, streaming, and what is not announced."
     alt: "Printable New Year's Eve TV 2026 viewing schedule with ABC, NBC, CBS, Telemundo and Fox News start times on Dec. 31 in Eastern Time"
@@ -38,7 +38,7 @@ assets:
         - { start: "2026-12-31T22:30-05:00", title: "New Year's Eve Live: Nashville's Big Bash, late show (to 1:05 a.m.)", channel: "CBS", stream: "Paramount+", airing: eastern, src: 10, quote: ["Thursday, Dec. 31 on CBS", "(8:00-10:00 PM, ET/PT; 10:30 PM-1:05 AM, ET/PT) on the CBS Television Network"] }
         - { start: "2026-12-31T23:00:00-05:00", title: "All-American New Year's Bash (one hour)", channel: "Fox News", stream: "FOX One", airing: eastern, src: 8, quote: ["On December 31, FOX News Channel (FNC) will present five one-hour specials", "At 11 PM/ET, FNC host Jimmy Failla will cap off the evening with All-American New Year’s Bash"] }
       unconfirmed:
-        - { label: "PBS and FOX broadcast", why: "No official announcement found as of Dec. 26, 2026" }
+        - { label: "PBS and FOX broadcast", why: "No official announcement found as of Dec. 27, 2026" }
 hero:
   src: ../../../../assets/news/new-years-eve-tv-2026-specials-schedule/new-years-eve-tv-2026-specials-schedule.webp
   alt: "Stage lights and falling balloons at a New Year's Eve concert at the Ryman Auditorium in Nashville, for New Year's Eve TV specials 2026"
@@ -51,16 +51,16 @@ hero:
     author: "Artaxerxes"
     authorUrl: "https://commons.wikimedia.org/wiki/User:Artaxerxes"
 summary:
-  - "Fox News' The Five special starts first on TV, at 5 p.m. ET on Thursday, Dec. 31, 2026; Univision starts at 7 p.m. ET, and ABC, NBC, CBS, CNN, Telemundo and Fox News have 8 p.m. ET starts."
-  - "12 confirmed specials: ¡Feliz 2027! (Univision and ViX), Rockin' Eve (ABC and Disney+), NBC100: The Countdown, A Toast to 2026! (both NBC), New Year's Eve Live: Nashville's Big Bash (CBS and Paramount+), Bienvenido 2027 (Telemundo), CNN's New Year's Eve Live with Anderson Cooper and Andy Cohen, and five one-hour Fox News shows."
+  - "CNN's New Year's Eve Live: Around the World starts first, at 7 a.m. ET on Thursday, Dec. 31, 2026; The Five on Fox News opens the evening at 5 p.m. ET, and ABC, NBC, CBS, CNN, Telemundo and Fox News have 8 p.m. ET starts."
+  - "13 confirmed specials: ¡Feliz 2027! (Univision and ViX), Rockin' Eve (ABC and Disney+), NBC100: The Countdown, A Toast to 2026! (both NBC), New Year's Eve Live: Nashville's Big Bash (CBS and Paramount+), Bienvenido 2027 (Telemundo), CNN's Around the World and New Year's Eve Live with Anderson Cooper and Andy Cohen, and five one-hour Fox News shows."
   - "A free one-page printable lists the ABC, NBC, CBS, Telemundo and Fox News start times with a pick box."
 faq:
   - q: "Which network has the first New Year's Eve countdown show on Dec. 31, 2026?"
-    a: "Fox News is first on TV: The Five's live special starts at 5 p.m. ET, an hour before the free Times Square Alliance webcast. Univision's special, Fox News' Ruthless: New Year's Special and Telemundo's Al Rojo Vivo lead-in are listed for 7 p.m. ET."
+    a: "CNN is first: New Year's Eve Live: Around the World starts at 7 a.m. ET from Hong Kong. Among the U.S. evening specials listed here, The Five's live show on Fox News comes first, at 5 p.m. ET, an hour before the free Times Square Alliance webcast. Univision's special, Fox News' Ruthless: New Year's Special and Telemundo's Al Rojo Vivo lead-in are listed for 7 p.m. ET."
   - q: "Is New Year's Eve 2026 on TV in the Pacific time zone at the same hour?"
     a: "NBC and CBS list their times as ET/PT, and ABC lists Eastern/Pacific times, so the clock reads the same on the West Coast. ABC, NBC and CBS do not say whether that feed is live. Fox News' release gives Eastern times only."
   - q: "Can I stream a New Year's Eve show without cable?"
-    a: "ABC says Rockin' Eve streams on Disney+ and the next day on Hulu, Fox News says its channel can be live streamed on FOX One, and CBS says its show streams on Paramount+. NBC's release names no streaming service, Telemundo's listing names none, and Univision says its show is on ViX. CNN says its show streams to subscribers at CNN.com/AllAccess and on its apps, and pay TV subscribers can log in with their pay TV credentials."
+    a: "ABC says Rockin' Eve streams on Disney+ and the next day on Hulu, Fox News says its channel can be live streamed on FOX One, and CBS says its show streams on Paramount+. NBC's release names no streaming service, Telemundo's listing names none, and Univision says its show is on ViX. CNN says its New Year's Eve programming streams to subscribers at CNN.com/AllAccess and on its apps, and pay TV subscribers can log in with their pay TV credentials."
 sources:
   - title: "'Dick Clark's New Year's Rockin' Eve with Ryan Seacrest 2027' to simulcast live on ABC and Disney+ for the first time ever"
     url: "https://www.detpress.com/abc/pressrelease/dick-clarks-new-years-rockin-eve-with-ryan-seacrest-2027-to-simulcast-live-on-abc-and-disney-for-the-first-time-ever/"
@@ -135,22 +135,23 @@ downloads:
 draft: false
 ---
 
-**Fox News starts New Year's Eve TV on Thursday, Dec. 31, 2026, with a live special from The Five at 5 p.m. ET, according to Fox News Media.** Univision follows at 7 p.m. ET, and ABC, NBC, CBS, CNN, Telemundo and Fox News each have an 8 p.m. ET start. There are 12 confirmed specials, five of them on Fox News, and a free printable viewing schedule covers ABC, NBC, CBS, Telemundo and Fox News.
+**CNN starts New Year's Eve TV at 7 a.m. ET on Thursday, Dec. 31, 2026, with New Year's Eve Live: Around the World from Hong Kong, according to CNN International.** The evening's first special among the U.S. shows listed here is The Five on Fox News at 5 p.m. ET. Univision follows at 7 p.m. ET, and ABC, NBC, CBS, CNN, Telemundo and Fox News each have an 8 p.m. ET start. There are 13 confirmed specials, five of them on Fox News, and a free printable viewing schedule covers ABC, NBC, CBS, Telemundo and Fox News.
 
 ## What is on TV on New Year's Eve 2026?
 
 | Show | Network | Start-end (ET) | Pacific and other zones | Streaming | Hosts |
 |---|---|---|---|---|---|
+| CNN's New Year's Eve Live: Around the World | CNN | 7 a.m.-12:30 p.m. | 8 p.m.-1:30 a.m. in Hong Kong | CNN.com/AllAccess and CNN apps (subscription) | Kristie Lu Stout and Victor Blackwell (Hong Kong's Victoria Harbor) |
 | ¡Feliz 2027! | Univision | 7 p.m.; end not announced | 6 p.m. Central Time (CT) | ViX | Alejandra Espinoza and Raúl de Molina (Times Square) |
 | Dick Clark's New Year's Rockin' Eve with Ryan Seacrest 2027 | ABC | 8 p.m.-4 a.m. | 7 p.m. CT; ABC lists Eastern/Pacific times for the block | Disney+ (simulcast); Hulu next day | Ryan Seacrest; Rita Ora (New York), Druski (Chicago), Julianne Hough and Rob Gronkowski (Las Vegas) |
 | NBC100: The Countdown | NBC | 8-10 p.m. | 8-10 p.m. PT | None named by NBC | Savannah Guthrie and Craig Melvin |
 | New Year's Eve Live: Nashville's Big Bash | CBS | 8-10 p.m. and 10:30 p.m.-1:05 a.m. | Same clock times in PT | Paramount+ (Premium) live and next day | Little Big Town; Carly Pearce and Haley Baylee (Times Square); performers include Blake Shelton, Keith Urban, Miranda Lambert, Brad Paisley, Darius Rucker, Ella Langley, Hardy and Jordan Davis |
-| CNN's New Year's Eve Live with Anderson Cooper and Andy Cohen | CNN | 8 p.m.; end not announced | Not listed | CNN.com/AllAccess and CNN apps (subscription) | Anderson Cooper and Andy Cohen (New York City) |
+| CNN's New Year's Eve Live with Anderson Cooper and Andy Cohen | CNN | 8 p.m.; end not announced | Not listed | CNN.com/AllAccess and CNN apps (subscription) | Anderson Cooper and Andy Cohen (New York City); performers include Ashe (Times Square), Ricky Martin, Tim McGraw and Matchbox Twenty |
 | A Toast to 2026! | NBC | 10:30 p.m.-12:30 a.m. | 10:30 p.m.-12:30 a.m. PT | None named by NBC | Hoda Kotb and Jenna Bush Hager |
 | Five one-hour specials ([schedule below](#what-time-are-the-fox-news-new-years-eve-specials)) | Fox News | 5, 7, 8, 9 and 11 p.m. | Not listed | FOX One (live) | Jimmy Failla, Kat Timpf, Tyrus, Trace Gallagher and others |
 | Bienvenido 2027 | Telemundo | 8 p.m.-1:30 a.m. | 7 p.m. CT | None named | Lourdes Stephen, Chef Yisus and Chiky Bombom (Times Square); also Queens, Mexico City, Puerto Rico and Miami |
 
-Times are as the networks list them: ABC "8/7c," NBC "both ET/PT," CBS "ET/PT," Telemundo "8pm/7c," CNN "8:00 PM ET," Fox News "5 PM/ET" and Univision "7P/6C." NBC and CBS show the same clock time for Eastern and Pacific, so the West Coast hour matches the East. ABC, NBC and CBS do not say whether the Pacific feed is live or on tape, so check your local station. Dec. 31, 2026 is a Thursday.
+Times are as the networks list them: ABC "8/7c," NBC "both ET/PT," CBS "ET/PT," Telemundo "8pm/7c," CNN "7:00 AM ET" and "8:00 PM ET," Fox News "5 PM/ET" and Univision "7P/6C." NBC and CBS show the same clock time for Eastern and Pacific, so the West Coast hour matches the East. ABC, NBC and CBS do not say whether the Pacific feed is live or on tape, so check your local station. Dec. 31, 2026 is a Thursday.
 
 ## What time are the Fox News New Year's Eve specials?
 
@@ -162,7 +163,7 @@ Times are as the networks list them: ABC "8/7c," NBC "both ET/PT," CBS "ET/PT," 
 | 9 p.m. | A New Year with Kat & Tyrus | Kat Timpf and Tyrus |
 | 11 p.m. | All-American New Year's Bash | Jimmy Failla |
 
-Each special runs one hour, per Fox News Media's Dec. 21, 2026 release. Kevin Corke anchors the channel's live Times Square ball drop coverage, with Nate Foy reporting from Times Square. Fox News can be live streamed on FOX One. PBS and the FOX broadcast network are not yet announced: neither had a Dec. 31 special on its official pages as of Dec. 26, 2026.
+Each special runs one hour, per Fox News Media's Dec. 21, 2026 release. Kevin Corke anchors the channel's live Times Square ball drop coverage, with Nate Foy reporting from Times Square. Fox News can be live streamed on FOX One. PBS and the FOX broadcast network are not yet announced: neither had a Dec. 31 special on its official pages as of Dec. 27, 2026.
 
 ## When does Dick Clark's New Year's Rockin' Eve start on ABC?
 
@@ -180,7 +181,11 @@ CBS's "New Year's Eve Live: Nashville's Big Bash" airs "(8:00-10:00 PM, ET/PT; 1
 
 Telemundo's "Bienvenido 2027" starts "a partir de las 8pm/7c" and runs until "1:30am/12:30c," according to Telemundo 51, a Telemundo station, in a listing published Nov. 23, 2026. The listing names Olga Tañón, Ozuna and Gente de Zona among the performers. A Dec. 17 Telemundo 51 page adds a lead-in, "Al Rojo Vivo Edición Especial: Adiós 2026," at 7 p.m. ET (6 p.m. CT) with Jessica Carrillo and Lourdes Stephen, and names Lourdes Stephen, Chef Yisus and Chiky Bombom as the Times Square hosts.
 
-CNN's Dec. 23, 2026 release says "CNN's New Year's Eve Live with Anderson Cooper and Andy Cohen begins at 8:00 PM ET," with the two co-hosting for the tenth consecutive year. No end time is given. The programming streams exclusively on CNN's new streaming subscription platform, available to subscribers at CNN.com/AllAccess and on CNN's mobile app and connected TV apps. Pay TV subscribers can access the stream by logging in with their pay TV credentials.
+CNN's Dec. 23, 2026 release puts "CNN's New Year's Eve Live: Around the World" first, from 7 a.m. to 12:30 p.m. ET (8 p.m. to 1:30 a.m. in Hong Kong), with Kristie Lu Stout and Victor Blackwell anchoring live from Victoria Harbor. It has performances by Stray Kids and i-dle and correspondents in Sydney, Bangkok, Tokyo, Seoul and Harbin.
+
+The same release says "CNN's New Year's Eve Live with Anderson Cooper and Andy Cohen begins at 8:00 PM ET," with the two co-hosting for the tenth consecutive year. No end time is given. Guests include Colman Domingo, Khloé Kardashian, Drew Carey, Cheri Oteri, Amy Sedaris, Kristen Kish, Patti LaBelle and Benson Boone. Ashe performs live from Times Square, Ricky Martin from Hard Rock Live at Seminole Hard Rock Hotel & Casino in Hollywood, Florida, and Tim McGraw from the Colosseum at Caesars Palace in Las Vegas, and Matchbox Twenty, celebrating their 30th anniversary, are also in the lineup.
+
+CNN's New Year's Eve programming streams exclusively on CNN's new streaming subscription platform, available to subscribers at CNN.com/AllAccess and on CNN's mobile app and connected TV apps. Pay TV subscribers can access the stream by logging in with their pay TV credentials.
 
 ## Where can I watch New Year's Eve online for free before 8 p.m.?
 

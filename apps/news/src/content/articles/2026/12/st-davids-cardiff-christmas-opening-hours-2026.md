@@ -1,8 +1,9 @@
 ---
-title: "St David's Cardiff Christmas Opening Hours 2026: Christmas Eve 9am-5pm"
-description: "St David's Cardiff opens 9am to 5pm on Christmas Eve 2026 and closes Christmas Day. Day-by-day hours Dec. 19 to Jan. 3 and a printable."
+title: "St David's Cardiff Christmas Opening Hours 2026: Jan. 1 9:30am-6pm"
+description: "St David's Cardiff opens 9:30am-6pm on Dec. 28 and Jan. 1, and to 5pm on Dec. 31. With Apple and LEGO store hours and a day-by-day printable."
 type: news
 publishedAt: "2026-12-07T18:41:00-05:00"
+updatedAt: "2026-12-27T21:26:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["st davids cardiff christmas opening hours 2026", "st davids boxing day opening times", "st davids cardiff christmas eve hours", "st davids new years day opening hours"]
@@ -10,15 +11,15 @@ dateline: "Cardiff"
 assets:
   overlay: true
   kicker: "St David's Cardiff, Christmas 2026"
-  date: "2026-12-24"
-  card: { top: "Christmas Eve, Thu., Dec. 24", big: "9am-5pm", bottom: "Closed Christmas Day" }
+  date: "2027-01-01"
+  card: { top: "New Year's Day, Fri., Jan. 1", big: "9:30am-6pm", bottom: "New Year's Eve 9:30am-5pm" }
   printable:
     kit: fact-table
     slug: st-davids-cardiff-christmas-hours-2026-2027
     group: st-davids-cardiff-christmas-hours-2026
     title: "St David's Cardiff Christmas Hours 2026-27"
     subtitle: "Opening hours for each day, Dec. 19 to Jan. 3"
-    note: "Source: St David's Cardiff, Opening Hours (checked Dec. 7, 2026); GOV.UK bank holidays. Individual shops, restaurants and leisure venues can differ. Weekdays are computed."
+    note: "Source: St David's Cardiff, Opening Hours (checked Dec. 27, 2026); GOV.UK bank holidays. Individual shops, restaurants and leisure venues can differ. Weekdays are computed."
     description: "One-page St David's Cardiff Christmas hours card for 2026-27: Christmas Eve, Boxing Day, New Year's Eve and New Year's Day times."
     alt: "Printable St David's Cardiff Christmas hours 2026-27 table from Dec. 19 to Jan. 3"
     data:
@@ -87,33 +88,41 @@ hero:
     author: "Jonathan Hutchins"
     authorUrl: "https://www.geograph.org.uk/profile/35615"
 summary:
-  - "St David's Cardiff is open 9am to 5pm on Christmas Eve, Thursday, Dec. 24, 2026, and closed on Christmas Day, the centre's opening-hours page says."
-  - "Christmas Eve opens at 9am, half an hour before the 9:30am start on most other days from Dec. 19 to Jan. 3."
-  - "Boxing Day, Saturday, Dec. 26, is 9:30am to 6pm; the Boxing Day bank holiday substitute, Monday, Dec. 28, is also 9:30am to 6pm."
-  - "New Year's Eve is 9:30am to 5pm and New Year's Day, Friday, Jan. 1, 2027, is 9:30am to 6pm."
+  - "St David's Cardiff is open 9:30am to 6pm on Monday, Dec. 28, 2026, a bank holiday, the centre's opening-hours page says."
+  - "New Year's Eve, Thursday, Dec. 31, is 9:30am to 5pm and New Year's Day, Friday, Jan. 1, 2027, is 9:30am to 6pm."
+  - "The Apple and LEGO stores list the same hours as the centre on Dec. 28, Dec. 31 and Jan. 1."
+  - "For Christmas, the centre listed 9am to 5pm on Dec. 24, a closure on Dec. 25 and 9:30am to 6pm on Dec. 26."
 faq:
-  - q: "Is St David's Cardiff open on Boxing Day 2026?"
-    a: "Yes, from 9:30am to 6pm on Saturday, Dec. 26. It is open again on Monday, Dec. 28, the bank holiday that replaces Boxing Day, at the same hours."
-  - q: "Is St David's Cardiff open on Christmas Day 2026?"
-    a: "No. The centre lists Friday, Dec. 25 as closed."
+  - q: "Why is Monday, Dec. 28 a bank holiday in Cardiff?"
+    a: "GOV.UK lists it as the Boxing Day substitute day in England and Wales, because Dec. 26 falls on a Saturday in 2026."
+  - q: "Was St David's Cardiff open on Christmas Day 2026?"
+    a: "No. The centre listed Friday, Dec. 25 as closed."
   - q: "Are all the shops in St David's open for the listed hours?"
     a: "Not always. The centre lists core hours only and says times for a given store or restaurant may vary; many restaurants, bars and leisure facilities stay open later."
-  - q: "What time does St David's Cardiff open on New Year's Day 2027?"
-    a: "9:30am on Friday, Jan. 1, and it closes at 6pm."
-  - q: "What are the usual St David's hours before Christmas week?"
-    a: "From Nov. 16 to Dec. 18, 2026 the centre lists Monday to Friday 9:30am to 8pm, Saturday 9:30am to 7pm and Sunday 11am to 5pm."
+  - q: "What are the St David's Cardiff hours on Jan. 2 and Jan. 3, 2027?"
+    a: "9:30am to 7pm on Saturday, Jan. 2 and 11am to 5pm on Sunday, Jan. 3."
+  - q: "Is the Genius Bar at Apple Cardiff available over New Year?"
+    a: "It may not be. Apple marks Dec. 28, Dec. 31 and Jan. 1 as special opening hours and says some services, such as Genius Bar, may not be available."
 sources:
   - title: "St David's Cardiff Opening Hours | St David's Shopping Centre"
     url: "https://www.stdavidscardiff.com/en/plan-my-visit/opening-hours"
     publisher: "St David's Cardiff"
-    date: "2026-12-07"
+    date: "2026-12-27"
   - title: "Christmas In St David's Cardiff | Dining, Events & Shopping"
     url: "https://www.stdavidscardiff.com/en/christmas-at-st-davids-cardiff"
     publisher: "St David's Cardiff"
-    date: "2026-12-07"
+    date: "2026-12-27"
   - title: "Bank holidays"
     url: "https://www.gov.uk/bank-holidays"
     publisher: "GOV.UK"
+  - title: "Cardiff - Apple Store - Apple (UK)"
+    url: "https://www.apple.com/uk/retail/stdavids2/"
+    publisher: "Apple"
+    date: "2026-12-27"
+  - title: "Store Details - LEGO® Store Cardiff"
+    url: "https://www.lego.com/en-gb/stores/store/cardiff"
+    publisher: "LEGO"
+    date: "2026-12-27"
 internalLinks:
   - href: "/when-is/uk-boxing-day/"
     label: "When is Boxing Day in the UK?"
@@ -142,7 +151,7 @@ downloads:
 draft: false
 ---
 
-**St David's Cardiff is open 9am to 5pm on Christmas Eve, Thursday, Dec. 24, 2026, and closed on Christmas Day, according to the centre's opening-hours page.** The page, checked on Dec. 7, 2026, lists every day from Dec. 19 to Jan. 3; the full run is below.
+**St David's Cardiff is open 9:30am to 6pm on Monday, Dec. 28, 2026, a bank holiday, 9:30am to 5pm on New Year's Eve and 9:30am to 6pm on New Year's Day, Friday, Jan. 1, 2027, according to the centre's opening-hours page.** The page, checked on Dec. 27, 2026, lists no regular hours for Jan. 4 onward.
 
 ## St David's Cardiff hours, Dec. 19 to Jan. 3
 
@@ -167,27 +176,30 @@ draft: false
 
 Weekdays are computed and bank holiday status comes from the [GOV.UK bank holiday list](https://www.gov.uk/bank-holidays). The centre lists core hours only.
 
-## When does St David's open on Christmas Eve?
+## St David's on the Dec. 28 bank holiday
 
-At 9am on Thursday, Dec. 24, and it closes at 5pm. That is half an hour earlier than the 9:30am start listed for the other weekdays and Saturdays from Dec. 19 to Jan. 3. Only the Sundays, Dec. 20, Dec. 27 and Jan. 3, open later, at 11am. Friday, Dec. 25 is listed as closed.
-
-## St David's Boxing Day opening times
-
-The centre lists two Boxing Day dates. Saturday, Dec. 26 is labeled "Boxing Day" and runs 9:30am to 6pm. Monday, Dec. 28 is labeled "Bank Holiday" and has the same hours. GOV.UK lists Monday, Dec. 28 as the Boxing Day substitute in England and Wales, because Dec. 26 falls on a Saturday. Our [bank holiday story](/news/uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28/) explains who gets the day off, and the [UK Boxing Day page](/when-is/uk-boxing-day/) has the date. Sunday, Dec. 27 is 11am to 5pm.
+Monday, Dec. 28 is labeled "Bank Holiday" on the centre's page and runs 9:30am to 6pm. GOV.UK lists it as the Boxing Day substitute in England and Wales, because Dec. 26 falls on a Saturday. Our [bank holiday story](/news/uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28/) explains who gets the day off, and the [UK Boxing Day page](/when-is/uk-boxing-day/) has the date. Tuesday, Dec. 29 and Wednesday, Dec. 30 are 9:30am to 8pm.
 
 ## St David's on New Year's Eve and New Year's Day
 
-New Year's Eve, Thursday, Dec. 31, is 9:30am to 5pm, an hour earlier than the 6pm close on Boxing Day. On New Year's Day, Friday, Jan. 1, 2027, the centre is open 9:30am to 6pm. The next days are 9:30am to 7pm on Saturday, Jan. 2 and 11am to 5pm on Sunday, Jan. 3. For the date itself, see [When is New Year's Eve?](/when-is/new-years-eve/).
-
-## Late nights before Christmas in Cardiff
-
-The days from Monday, Dec. 21 to Wednesday, Dec. 23 close at 9pm, the latest closing on the page for Dec. 19 to Jan. 3. Saturday, Dec. 19 and Tuesday, Dec. 29 to Wednesday, Dec. 30 close at 8pm. Before that, the centre lists standard hours for Nov. 16 to Dec. 18, 2026: Monday to Friday 9:30am to 8pm, Saturday 9:30am to 7pm and Sunday 11am to 5pm.
-
-The centre's Christmas page lists Santa's tea party, hosted by John Lewis, on "19th - 23rd December" and tells visitors to "Check our Christmas trading hours before you visit." For Cardiff's markets, see our [UK Christmas markets story](/news/uk-christmas-markets-2026-york-bath-cardiff-lincoln-belfast/).
+New Year's Eve, Thursday, Dec. 31, is 9:30am to 5pm. On New Year's Day, Friday, Jan. 1, 2027, the centre is open 9:30am to 6pm. The next days are 9:30am to 7pm on Saturday, Jan. 2 and 11am to 5pm on Sunday, Jan. 3. For the date itself, see [When is New Year's Eve?](/when-is/new-years-eve/).
 
 ## How to check your St David's shop or restaurant
 
-The opening-hours page says the times are core hours and that "many restaurants, bars, and leisure facilities stay open later, and times for a given store or restaurant may vary." The centre describes itself as home to more than 150 brands. The page lists no car park or individual store hours, so check the store you plan to visit. For another large centre on the same dates, see the [Bullring hours in Birmingham](/news/bullring-christmas-opening-hours-2026/).
+The opening-hours page says the times are core hours and that "many restaurants, bars, and leisure facilities stay open later, and times for a given store or restaurant may vary." The centre describes itself as home to more than 150 brands. Its page lists no car park or individual store hours, but some stores publish their own:
+
+| Store | Mon., Dec. 28 | Thu., Dec. 31 | Fri., Jan. 1 |
+|---|---|---|---|
+| [Apple Cardiff](https://www.apple.com/uk/retail/stdavids2/), 63-66 Grand Arcade | 9:30am to 6pm | 9:30am to 5pm | 9:30am to 6pm |
+| [LEGO Store Cardiff](https://www.lego.com/en-gb/stores/store/cardiff) | 9:30am to 6pm | 9:30am to 5pm | 9:30am to 6pm |
+
+Apple says some services, such as Genius Bar, may not be available during these special hours. Other tenants may differ, so check the store you plan to visit. For another large centre over the same holidays, see the [Bullring hours in Birmingham](/news/bullring-christmas-opening-hours-2026/).
+
+## Christmas Eve to Boxing Day and the late nights
+
+The centre listed 9am to 5pm on Christmas Eve, Thursday, Dec. 24, a closure on Christmas Day and 9:30am to 6pm on Boxing Day, Saturday, Dec. 26. The latest closing from Dec. 19 to Jan. 3 was 9pm, on Dec. 21 to Dec. 23.
+
+The centre's Christmas page says: "Check our Christmas trading hours before you visit, as opening times may vary over the festive period." For Cardiff's markets, see our [UK Christmas markets story](/news/uk-christmas-markets-2026-york-bath-cardiff-lincoln-belfast/).
 
 ## Print the St David's Cardiff Christmas hours card
 

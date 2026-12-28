@@ -1,9 +1,9 @@
 ---
-title: "Intercity Mall Holiday Hours 2026: Christmas Eve Closes at 4 p.m."
-description: "Intercity Shopping Centre in Thunder Bay closes at 4 p.m. on Dec. 24 and Dec. 31 and is shut Dec. 25 and Jan. 1. Day-by-day table and a free printable."
+title: "Intercity Mall Holiday Hours 2026: New Year's Eve Closes at 4 p.m."
+description: "Intercity Shopping Centre in Thunder Bay opens 10 a.m. to 8 p.m. Dec. 28-30, closes 4 p.m. Dec. 31 and is shut Jan. 1. Table and free printable."
 type: news
 publishedAt: "2026-12-12T06:30:00-05:00"
-updatedAt: "2026-12-12T06:30:00-05:00"
+updatedAt: "2026-12-27T21:30:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["intercity mall holiday hours 2026", "intercity shopping centre boxing day hours", "intercity mall thunder bay christmas eve hours", "intercity mall new year's hours"]
@@ -11,15 +11,15 @@ dateline: "Thunder Bay, Ont."
 assets:
   overlay: true
   kicker: "Intercity Mall Thunder Bay, holidays 2026"
-  date: "2026-12-24"
-  card: { top: "Christmas Eve, Thu. Dec. 24", big: "10am-4pm", bottom: "Closed Dec. 25 and Jan. 1" }
+  date: "2026-12-31"
+  card: { top: "New Year's Eve, Thu. Dec. 31", big: "10am-4pm", bottom: "Closed New Year's Day, Jan. 1" }
   printable:
     kit: fact-table
     slug: intercity-shopping-centre-holiday-hours-2026
     group: intercity-shopping-centre-holiday-hours-2026
     title: "Intercity Mall Holiday Hours 2026: Dec. 19 to Jan. 3"
     subtitle: "Posted holiday hours plus the regular hours that apply on the other days"
-    note: "Source: Intercity Shopping Centre, Contact & Directions page (read Dec. 12, 2026). Some tenants may operate different hours. Weekdays are computed."
+    note: "Source: Intercity Shopping Centre, Contact & Directions, home and store directory pages (read Dec. 27, 2026). Sunday close: the directory says 6 p.m., the other two 5 p.m.; finish by 5 p.m. on Jan. 3. Some tenants may operate different hours. Weekdays are computed."
     description: "One-page Intercity Mall holiday hours card for 2026: Dec. 19 to Jan. 3 with Christmas Eve, Boxing Day and New Year's times and space for your store."
     alt: "Printable Intercity Mall holiday hours 2026 table: Christmas Eve, closed Dec. 25, Boxing Day Dec. 26, New Year's Eve, closed Jan. 1"
     data:
@@ -60,10 +60,10 @@ assets:
           quote: "Monday 10:00AM - 8:00PM"
         - cells: { date: "Tue., Dec. 29", hours: "10 a.m. to 8 p.m.", tag: "Regular hours" }
           src: 1
-          quote: "Monday 10:00AM - 8:00PM"
+          quote: "Tuesday 10:00AM - 8:00PM"
         - cells: { date: "Wed., Dec. 30", hours: "10 a.m. to 8 p.m.", tag: "Regular hours" }
           src: 1
-          quote: "Monday 10:00AM - 8:00PM"
+          quote: "Wednesday 10:00AM - 8:00PM"
         - cells: { date: "Thu., Dec. 31", hours: "10 a.m. to 4 p.m.", tag: "New Year's Eve" }
           src: 1
           quote: "New Year's Eve Thursday, december 31 10:00AM-4:00PM"
@@ -89,21 +89,29 @@ hero:
     author: "P199"
     authorUrl: "https://commons.wikimedia.org/wiki/User:P199"
 summary:
-  - "Intercity Shopping Centre in Thunder Bay is closed Friday, Dec. 25, 2026, and Friday, Jan. 1, 2027, the centre says."
-  - "Christmas Eve and New Year's Eve, both Thursdays, run 10 a.m. to 4 p.m.; Boxing Day, Saturday, Dec. 26, runs 10 a.m. to 6 p.m."
-  - "The extended holiday schedule runs Nov. 28 to Dec. 27; regular hours apply from Dec. 28."
+  - "Intercity Shopping Centre in Thunder Bay runs 10 a.m. to 8 p.m. Monday to Wednesday, Dec. 28-30, 2026."
+  - "New Year's Eve, Thursday, Dec. 31, runs 10 a.m. to 4 p.m., and the centre is closed Friday, Jan. 1, 2027."
+  - "Regular hours apply Saturday, Jan. 2 (10 a.m. to 6 p.m.) and Sunday, Jan. 3 (11 a.m. to 5 p.m.)."
 faq:
+  - q: "Is Intercity Mall open on Saturday, Jan. 2, 2027?"
+    a: "Yes, from 10 a.m. to 6 p.m. The centre's page lists no holiday row for Jan. 2, so regular Saturday hours apply."
   - q: "What are Intercity Shopping Centre's regular hours?"
-    a: "Monday to Friday 10 a.m. to 8 p.m., Saturday 10 a.m. to 6 p.m. and Sunday 11 a.m. to 5 p.m., according to the centre's Contact & Directions page."
-  - q: "Is Intercity Mall open on Sunday, Dec. 27?"
-    a: "Yes. Dec. 27 is the last day of the extended holiday schedule, which lists Sunday as 10 a.m. to 6 p.m."
+    a: "Monday to Friday 10 a.m. to 8 p.m., Saturday 10 a.m. to 6 p.m. and Sunday 11 a.m. to 5 p.m., per the Contact & Directions and home pages. The store directory page says Sunday closes at 6 p.m., so plan to finish by 5 p.m."
   - q: "Do stores at Intercity Mall keep the centre's hours?"
     a: "Not always. Tenants can set their own schedules, so check the store before you go."
 sources:
   - title: "Intercity Shopping Centre: Contact & Directions"
     url: "https://shopping.leyad.ca/intercity-shopping-centre/contact-directions"
     publisher: "Intercity Shopping Centre (Leyad)"
-    date: "2026-12-12"
+    date: "2026-12-27"
+  - title: "Intercity Stores"
+    url: "https://shopping.leyad.ca/intercity-shopping-centre/stores"
+    publisher: "Intercity Shopping Centre (Leyad)"
+    date: "2026-12-27"
+  - title: "Intercity Shopping Centre: home page"
+    url: "https://shopping.leyad.ca/intercity-shopping-centre/home"
+    publisher: "Intercity Shopping Centre (Leyad)"
+    date: "2026-12-27"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -130,11 +138,13 @@ downloads:
 draft: false
 ---
 
-**Intercity Shopping Centre in Thunder Bay, Ontario, closes at 4 p.m. on Christmas Eve, Thursday, Dec. 24, 2026, and is closed on Friday, Dec. 25 and Friday, Jan. 1, 2027, according to the centre's Contact & Directions page.** Boxing Day, Saturday, Dec. 26, runs 10 a.m. to 6 p.m. and New Year's Eve 10 a.m. to 4 p.m. The page was read on Dec. 12, 2026.
+**Intercity Shopping Centre in Thunder Bay, Ontario, is open 10 a.m. to 8 p.m. Monday to Wednesday, Dec. 28 to 30, 2026, and 10 a.m. to 4 p.m. on New Year's Eve, Thursday, Dec. 31, according to the centre's Contact & Directions page.** It is closed Friday, Jan. 1, 2027. Saturday, Jan. 2, runs 10 a.m. to 6 p.m. and Sunday, Jan. 3, 11 a.m. to 5 p.m. The page was read on Dec. 27, 2026.
 
 ## Intercity Mall hours from Dec. 19 to Jan. 3
 
-The centre posts five holiday days and an extended schedule that runs Nov. 28 to Dec. 27: Monday to Friday 10 a.m. to 8 p.m., Saturday 10 a.m. to 7 p.m. and Sunday 10 a.m. to 6 p.m. The holiday rows take over on Dec. 24 to 26. From Monday, Dec. 28, the regular weekly hours apply: Monday to Friday 10 a.m. to 8 p.m., Saturday 10 a.m. to 6 p.m. and Sunday 11 a.m. to 5 p.m. Weekdays are computed.
+The centre posted five holiday days and an extended schedule that ran Nov. 28 to Dec. 27: Monday to Friday 10 a.m. to 8 p.m., Saturday 10 a.m. to 7 p.m. and Sunday 10 a.m. to 6 p.m. The holiday rows took over on Dec. 24 to 26. From Monday, Dec. 28, the regular weekly hours apply: Monday to Friday 10 a.m. to 8 p.m., Saturday 10 a.m. to 6 p.m. and Sunday 11 a.m. to 5 p.m.
+
+The centre's own pages disagree on the Sunday close. Contact & Directions and the [home page](https://shopping.leyad.ca/intercity-shopping-centre/home) say 5 p.m., while the [store directory](https://shopping.leyad.ca/intercity-shopping-centre/stores) says 6 p.m. For Jan. 3, plan to finish by 5 p.m. Weekdays are computed.
 
 | Date | Mall hours | Label |
 |---|---|---|
@@ -155,17 +165,13 @@ The centre posts five holiday days and an extended schedule that runs Nov. 28 to
 | Sat., Jan. 2 | 10 a.m. to 6 p.m. | Regular hours |
 | Sun., Jan. 3 | 11 a.m. to 5 p.m. | Regular hours |
 
-## Is Intercity Mall open on Boxing Day 2026?
+## Intercity Mall New Year's Eve and New Year's Day hours
 
-Yes. The centre lists Boxing Day, Saturday, Dec. 26, as open from 10 a.m. to 6 p.m. Mark it on the [December 2026 calendar](/december-calendars.html).
+New Year's Eve, Thursday, Dec. 31, runs 10 a.m. to 4 p.m., four hours earlier than a regular Thursday close of 8 p.m. The centre lists Friday, Jan. 1, 2027, as closed. Saturday, Jan. 2, and Sunday, Jan. 3, are not listed as holidays, so the regular hours apply. Mark the dates on the [January 2027 calendar](/january-calendars.html).
 
-## When does the extended holiday schedule end?
+## Christmas Eve and Boxing Day hours at Intercity Mall
 
-The extended schedule covers Nov. 28 to Dec. 27, so Sunday, Dec. 27, is the last day it applies, at 10 a.m. to 6 p.m. On Monday, Dec. 28, the regular hours return, and a regular Sunday, Jan. 3, runs 11 a.m. to 5 p.m. instead of 10 a.m. to 6 p.m.
-
-## Intercity Mall Christmas Eve and New Year's hours
-
-Thursday, Dec. 24, and Thursday, Dec. 31, both run 10 a.m. to 4 p.m., four hours earlier than a regular Thursday close of 8 p.m. The centre lists Friday, Jan. 1, 2027, as closed. Saturday, Jan. 2, and Sunday, Jan. 3, are not listed as holidays, so the regular hours apply. Mark the dates on the [January 2027 calendar](/january-calendars.html).
+The centre listed Christmas Eve, Thursday, Dec. 24, as 10 a.m. to 4 p.m., Christmas Day as closed and Boxing Day, Saturday, Dec. 26, as 10 a.m. to 6 p.m. Sunday, Dec. 27, was the last day of the extended schedule, at 10 a.m. to 6 p.m. These dates are on the [December 2026 calendar](/december-calendars.html).
 
 ## Do stores at Intercity Mall keep the centre's hours?
 
