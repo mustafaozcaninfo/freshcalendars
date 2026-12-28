@@ -208,4 +208,4 @@ Print the [Christmas 2026 transit planner](#downloads) to keep the eight agencie
 
 ## Where else does the holiday week change?
 
-Store hours are in our [Christmas Eve and Christmas Day 2026 store hours](/news/christmas-eve-christmas-day-2026-store-hours/) guide, and the [New Year's Eve and New Year's Day 2027 list](/news/whats-open-new-years-eve-new-years-day-2027/) covers what is open on the other end of the week. For the Thanksgiving version of this table, see [Thanksgiving 2026 transit schedules](/news/thanksgiving-2026-transit-schedules-subway-bus-by-city/).
+Store hours are in our [Christmas Eve and Christmas Day 2026 store hours](/news/christmas-eve-christmas-day-2026-store-hours/) guide, and the [New Year's Eve and New Year's Day 2027 list](/news/whats-open-new-years-eve-new-years-day-2027/) covers what is open on the other end of the week. In Philadelphia, New Year's Day also brings the [Mummers Parade 2027 closures and bus detours](/news/mummers-parade-2027-start-time-route-tv/). For the Thanksgiving version of this table, see [Thanksgiving 2026 transit schedules](/news/thanksgiving-2026-transit-schedules-subway-bus-by-city/).

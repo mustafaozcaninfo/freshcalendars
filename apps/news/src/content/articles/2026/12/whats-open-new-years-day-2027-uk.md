@@ -224,7 +224,7 @@ assets:
         - { label: "Royal Mail, Post Office, bank branch and Transport for London service", why: "Not confirmed as of Dec. 22, 2026" }
 ---
 
-**New Year's Day 2027 falls on Friday, Jan. 1, and GOV.UK lists it as a bank holiday in England and Wales, Scotland and Northern Ireland.** Scotland gets a second one: a substitute day for 2nd January on Monday, Jan. 4. Aldi says its stores close on Jan. 1, while Co-op gives 9 a.m. to 8 p.m. Hours below come from chains, branch pages and local listings or reports, and a free printable carries the main rows.
+**New Year's Day 2027 falls on Friday, Jan. 1, and GOV.UK lists it as a bank holiday in England and Wales, Scotland and Northern Ireland.** Scotland gets a second one: a substitute day for 2nd January on Monday, Jan. 4. Aldi says its stores close on Jan. 1, while Co-op gives 9 a.m. to 8 p.m. Hours below come from chains, branch pages and local listings or reports, and a free printable carries the main rows. Branch rows for one chain are in [M&S New Year opening times 2027](/news/mands-new-year-opening-hours-2027/).
 
 ## What is open on New Year's Day 2027 in the UK?
 

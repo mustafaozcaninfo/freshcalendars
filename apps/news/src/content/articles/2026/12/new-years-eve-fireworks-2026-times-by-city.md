@@ -1,0 +1,167 @@
+---
+title: "New Year's Eve Fireworks 2026: Times in the 25 Largest U.S. Cities"
+description: "New Year's Eve fireworks 2026: most posted shows start at midnight, Denver adds one at 9 p.m. See all 25 largest U.S. cities and a free printable."
+type: news
+publishedAt: "2026-12-28T06:50:00-05:00"
+authors: [christina-gerland]
+category: holidays
+keywords: ["new years eve fireworks 2026 times", "what time are new years eve fireworks 2026", "new years eve fireworks near me 2026", "9 pm fireworks new years eve 2026"]
+assets:
+  overlay: true
+  kicker: "New Year's fireworks, Thu., Dec. 31, 2026"
+  date: "2026-12-31"
+  card: { top: "Most big-city shows start at 12", big: "Midnight", bottom: "Denver adds a 9 p.m. show" }
+  printable:
+    kit: holiday-planner
+    slug: new-years-eve-fireworks-2026-times-by-city
+    group: new-years-2026
+    title: "New Year's Eve Fireworks 2026: Times by City"
+    subtitle: "Official shows in the 25 largest U.S. cities, local start times"
+    note: "Source: Times Square Alliance, Choose Chicago, City of San Antonio, Visit Dallas, City of Jacksonville, Space Needle, Visit Denver, Scissortail Park Foundation and Visit Houston, read Dec. 28, 2026; U.S. Census Bureau city estimates."
+    description: "A one-page list of New Year's Eve 2026 shows in the largest U.S. cities, with local start times, places and cities with no official time posted."
+    alt: "Printable list of New Year's Eve fireworks 2026 start times in large U.S. cities"
+    data:
+      holiday:
+        date: "2026-12-31"
+        name: "New Year's Eve fireworks"
+        src: "https://www.timessquarenyc.org/nye/nye-live"
+        quote: "DEC 31, 2026"
+      status:
+        - { name: "New York", status: open, detail: "Midnight: Times Square ball drop with pyrotechnics", src: "https://www.timessquarenyc.org/nye/nye-live", quote: "At the stroke of Midnight, the lights on the New Year's Eve Ball are turned off" }
+        - { name: "Chicago", status: open, detail: "Midnight: Chicago River (free) and Navy Pier", src: "https://www.choosechicago.com/nye2027", quote: "Midnight fireworks" }
+        - { name: "Houston", status: open, detail: "Countdown to zero: Post rooftop party, ticketed", src: "https://www.visithoustontexas.com/events/new-years-eve-in-houston/", quote: "As the countdown hits zero" }
+        - { name: "San Antonio", status: open, detail: "Midnight: Celebrate SA party, free", src: "https://www.sa.gov/Directory/Departments/DTOPS/Downtown-Thursday/Events/Celebrate-SA-New-Years-Eve-Party-Countdown", quote: "Spectacular midnight fireworks show" }
+        - { name: "Dallas", status: open, detail: "11:59 p.m.: Lone Star at Reunion Tower", src: "https://www.visitdallas.com/events/lone-star-nye-2026-at-reunion-tower/", quote: "will light up the Dallas sky starting at 11:59 p.m. CSDT on Thursday, Dec. 31, 2026." }
+        - { name: "Jacksonville", status: open, detail: "Midnight: barge on the St. Johns River", src: "https://events.jacksonville.gov/special-events/new-year-s-eve", quote: "Fireworks will begin exactly at midnight." }
+        - { name: "Seattle", status: open, detail: "Midnight: Space Needle pyrotechnic and light show", src: "https://www.spaceneedle.com/newyear", quote: "At midnight, a pyrotechnic and light show will launch from the Space Needle." }
+        - { name: "Denver", status: open, detail: "9 p.m. and midnight: two rooftop shows, free", src: "https://visitdenver.com/milehighholidays/holiday-weekends/new-years-eve/", quote: "There will be two free shows, 9 p.m. and midnight, from two rooftop locations." }
+        - { name: "Oklahoma City", status: open, detail: "Midnight: drone show at Scissortail Park, free", src: "https://www.scissortailpark.org/events/nye-party-in-the-park/", quote: "Midnight | NYE Countdown and drone show presented by Tinker Federal Credit Union." }
+      tasks:
+        - { daysBefore: 1, task: "Check the organizer's page for changes and entry rules" }
+        - { daysBefore: 0, task: "Times are local: convert before you stream a show in another zone" }
+      unconfirmed:
+        - { label: "Las Vegas and Boston", why: "Shows reported by one newsroom each; no official page with a time" }
+        - { label: "Nashville", why: "No official show time posted as of Dec. 28, 2026" }
+        - { label: "Los Angeles, Phoenix, Philadelphia, San Diego, Fort Worth, Austin", why: "No official 2026 show found as of Dec. 28" }
+        - { label: "San Jose, Charlotte, Columbus, Indianapolis, San Francisco", why: "No official 2026 show found as of Dec. 28" }
+        - { label: "Washington, D.C. and El Paso", why: "No official 2026 show found as of Dec. 28" }
+hero:
+  src: ../../../../assets/news/new-years-eve-fireworks-2026-times-by-city/new-years-eve-fireworks-2026-times-by-city.webp
+  alt: "Fireworks over the Denver City and County Building with a crowd, for New Year's Eve fireworks 2026 times"
+  caption: "File photo by Carol M. Highsmith of fireworks over the Denver City and County Building. Visit Denver lists free 9 p.m. and midnight shows for Dec. 31, 2026."
+  credit: "Photo: Carol M Highsmith / rawpixel, edited"
+  license:
+    name: "CC0 1.0"
+    url: "https://creativecommons.org/publicdomain/zero/1.0/"
+    source: "https://www.rawpixel.com/image/582487/carol-highsmiths-colorado-photograph"
+    author: "Carol M Highsmith"
+summary:
+  - "Nine of the 25 largest U.S. cities had an official 2026 New Year's Eve show posted when their pages were read Dec. 28, from Times Square's ball drop to Oklahoma City's drone show."
+  - "Seven of the nine list midnight local time; Dallas lists 11:59 p.m. and Houston says its fireworks come as the countdown hits zero."
+  - "Denver is the one city here with an earlier official show: free rooftop fireworks at 9 p.m. and again at midnight."
+  - "A free one-page printable lists the official shows and the cities with none posted."
+faq:
+  - q: "Are there 9 p.m. fireworks on New Year's Eve 2026?"
+    a: "Denver has them: Visit Denver lists two free rooftop shows, at 9 p.m. and midnight, with best viewing on 16th Street. No other official page among these 25 cities lists an earlier evening show."
+  - q: "Which of these New Year's Eve shows is not fireworks?"
+    a: "Oklahoma City's midnight show at Scissortail Park is a drone show. New York's page describes pyrotechnic effects at the ball drop and lists no separate fireworks show."
+  - q: "Can I watch the Seattle show on TV?"
+    a: "The Space Needle says KING 5 broadcasts from 11:30 p.m. Pacific, ahead of the midnight launch."
+sources:
+  - title: "NYE Live"
+    url: "https://www.timessquarenyc.org/nye/nye-live"
+    publisher: "Times Square Alliance"
+  - title: "New Year's Eve in Chicago"
+    url: "https://www.choosechicago.com/nye2027"
+    publisher: "Choose Chicago"
+  - title: "Celebrate SA New Year's Eve Party Countdown"
+    url: "https://www.sa.gov/Directory/Departments/DTOPS/Downtown-Thursday/Events/Celebrate-SA-New-Years-Eve-Party-Countdown"
+    publisher: "City of San Antonio"
+  - title: "Lone Star NYE 2026 at Reunion Tower"
+    url: "https://www.visitdallas.com/events/lone-star-nye-2026-at-reunion-tower/"
+    publisher: "Visit Dallas"
+  - title: "New Year's Eve"
+    url: "https://events.jacksonville.gov/special-events/new-year-s-eve"
+    publisher: "City of Jacksonville"
+  - title: "New Year's at the Needle"
+    url: "https://www.spaceneedle.com/newyear"
+    publisher: "Space Needle"
+  - title: "New Year's Eve"
+    url: "https://visitdenver.com/milehighholidays/holiday-weekends/new-years-eve/"
+    publisher: "Visit Denver"
+  - title: "NYE Party in the Park"
+    url: "https://www.scissortailpark.org/events/nye-party-in-the-park/"
+    publisher: "Scissortail Park Foundation"
+  - title: "New Year's Eve in Houston"
+    url: "https://www.visithoustontexas.com/events/new-years-eve-in-houston/"
+    publisher: "Visit Houston"
+  - title: "Vintage 2025 City and Town Population Estimates"
+    url: "https://www.census.gov/newsroom/press-releases/2026/vintage-2025-city-town-pop-estimates.html"
+    publisher: "U.S. Census Bureau"
+    date: "2026-05-14"
+internalLinks:
+  - href: "/when-is/new-years-eve/"
+    label: "When is New Year's Eve?"
+  - href: "/when-is/new-years-day/"
+    label: "When is New Year's Day?"
+  - href: "/january-calendars.html"
+    label: "January 2027 printable calendar"
+downloads:
+  - group: "New Year's Eve Fireworks 2026 printables"
+    title: "New Year's Eve Fireworks 2026: Times by City"
+    description: "A one-page list of New Year's Eve 2026 shows in the largest U.S. cities, with local start times, places and cities with no official time posted."
+    preview: ../../../../assets/news/new-years-2026/new-years-eve-fireworks-2026-times-by-city.png
+    alt: "Printable list of New Year's Eve fireworks 2026 start times in large U.S. cities"
+    pdf: "/news/downloads/new-years-2026/new-years-eve-fireworks-2026-times-by-city.pdf"
+    png: "/news/downloads/new-years-2026/new-years-eve-fireworks-2026-times-by-city.png"
+    pages: 1
+related: [new-years-eve-tv-2026-specials-schedule, times-square-ball-drop-2026-time-how-to-watch-time-zones, new-years-countdown-2027-midnight-every-time-zone]
+draft: false
+---
+
+**Most official New Year's Eve 2026 shows posted in the 25 largest U.S. cities start at midnight local time on Thursday, Dec. 31, and [Visit Denver](https://visitdenver.com/milehighholidays/holiday-weekends/new-years-eve/) adds a free 9 p.m. show.** City, tourism and organizer pages read Dec. 28 give a show for nine of the cities, ranked by the [U.S. Census Bureau's July 1, 2025 estimates](https://www.census.gov/newsroom/press-releases/2026/vintage-2025-city-town-pop-estimates.html).
+
+## New Year's Eve 2026 fireworks times in the 25 largest cities
+
+Eastern Time (ET) below is converted from each city's local time.
+
+| City (size rank) | Show and place | Local time | ET | Cost | Source |
+|---|---|---|---|---|---|
+| 1. New York | Times Square ball drop with pyrotechnics | Midnight | Midnight | Not listed | [Times Square Alliance](https://www.timessquarenyc.org/nye/nye-live) |
+| 2. Los Angeles | No official show posted as of Dec. 28 | - | - | - | None found |
+| 3. Chicago | Fireworks along the Chicago River and at Navy Pier | Midnight | 1 a.m. | River: free, no tickets | [Choose Chicago](https://www.choosechicago.com/nye2027) |
+| 4. Houston | Fireworks at the Post rooftop party | Countdown to zero (no minute posted) | - | Ticketed | [Visit Houston](https://www.visithoustontexas.com/events/new-years-eve-in-houston/) |
+| 5. Phoenix | City page lists no show, only fireworks rules | - | - | - | None found |
+| 6. Philadelphia | No official 2026 page found | - | - | - | None found |
+| 7. San Antonio | Celebrate SA New Year's Eve party | Midnight | 1 a.m. | Free | [City of San Antonio](https://www.sa.gov/Directory/Departments/DTOPS/Downtown-Thursday/Events/Celebrate-SA-New-Years-Eve-Party-Countdown) |
+| 8. San Diego | No official show posted as of Dec. 28 | - | - | - | None found |
+| 9. Dallas | Lone Star New Year's Eve (NYE) at Reunion Tower | 11:59 p.m. | 12:59 a.m. | Not listed | [Visit Dallas](https://www.visitdallas.com/events/lone-star-nye-2026-at-reunion-tower/) |
+| 10. Fort Worth | No official show found; city page returned an error | - | - | - | None found |
+| 11. Jacksonville | Barge on the St. Johns River, between the Acosta and Main Street bridges | Midnight | Midnight | Not listed | [City of Jacksonville](https://events.jacksonville.gov/special-events/new-year-s-eve) |
+| 12. Austin | Only a 2025 release found | - | - | - | None found |
+| 13. San Jose | No show found; city says consumer fireworks are illegal | - | - | - | None found |
+| 14. Charlotte | Official page has no New Year's Eve content | - | - | - | None found |
+| 15. Columbus | No official show posted as of Dec. 28 | - | - | - | None found |
+| 16. Indianapolis | No official show posted as of Dec. 28 | - | - | - | None found |
+| 17. San Francisco | No official show posted as of Dec. 28 | - | - | - | None found |
+| 18. Seattle | Pyrotechnic and light show from the Space Needle | Midnight | 3 a.m. | Not listed | [Space Needle](https://www.spaceneedle.com/newyear) |
+| 19. Denver | Two rooftop fireworks shows; best viewing on 16th Street | 9 p.m. and midnight | 11 p.m. and 2 a.m. | Free | [Visit Denver](https://visitdenver.com/milehighholidays/holiday-weekends/new-years-eve/) |
+| 20. Nashville | No official show time posted as of Dec. 28 | - | - | - | None found |
+| 21. Oklahoma City | Drone show (no fireworks listed) at Scissortail Park | Midnight | 1 a.m. | Free | [Scissortail Park Foundation](https://www.scissortailpark.org/events/nye-party-in-the-park/) |
+| 22. Washington, D.C. | No official show posted as of Dec. 28 | - | - | - | None found |
+| 23. El Paso | No show found; fireworks are illegal in city limits | - | - | - | None found |
+| 24. Las Vegas | No official show time posted as of Dec. 28 | - | - | - | None found |
+| 25. Boston | No official show time posted as of Dec. 28 | - | - | - | None found |
+
+Times after midnight in the Eastern column fall early Friday, Jan. 1, 2027. A dash means there is no posted time to convert.
+
+## Which official shows have details beyond the start time?
+
+- **San Antonio:** the [city's listing](https://www.sa.gov/Directory/Departments/DTOPS/Downtown-Thursday/Events/Celebrate-SA-New-Years-Eve-Party-Countdown) runs the party from 6 p.m. to 11:59 p.m. and promises a "Spectacular midnight fireworks show", with free admission.
+- **New York:** the [Times Square Alliance page](https://www.timessquarenyc.org/nye/nye-live) covers 6 p.m. to 12:15 a.m. and has no ticket information.
+
+## What the cities without a posted show said
+
+El Paso's release of June 26, 2026 says fireworks are illegal within city limits, and San Jose says consumer fireworks are illegal there. A city marked "none found" may still post a show before Thursday, so check its own pages.
+
+For the other side of the night, see the [New Year's Eve TV specials](/news/new-years-eve-tv-2026-specials-schedule/), the [Times Square ball drop times by zone](/news/times-square-ball-drop-2026-time-how-to-watch-time-zones/) and [when midnight arrives in every time zone](/news/new-years-countdown-2027-midnight-every-time-zone/). The [date of New Year's Eve](/when-is/new-years-eve/), [New Year's Day](/when-is/new-years-day/) and the [January 2027 printable calendar](/january-calendars.html) cover the days around it. Philadelphia has no show listed here, but its [Mummers Parade is on New Year's Day](/news/mummers-parade-2027-start-time-route-tv/).
