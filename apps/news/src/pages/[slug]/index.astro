@@ -65,11 +65,13 @@ const { Content, headings, remarkPluginFrontmatter } = await render(article);
 // images or tools in the body, and puzzle pages keep the usual order.
 const bodyHtml = (article as { rendered?: { html?: string } }).rendered?.html ?? "";
 const answerFirst = ((): [string, string] | null => {
-  if ([...article.id].reduce((s, c) => s + c.charCodeAt(0), 0) % 2 !== 0 || puzzleOf(article.id)) return null;
+  if ([...article.id].reduce((s, c) => s + c.charCodeAt(0), 0) % 2 !== 0 || d.category.id === "puzzles") return null;
   if (!bodyHtml || /__ASTRO_IMAGE_|<script|tool-out|<img/.test(bodyHtml)) return null;
   const open = bodyHtml.indexOf('<figure class="table-scroll"');
   const end = open < 0 || open > 9000 ? -1 : bodyHtml.indexOf("</figure>", open);
-  return end < 0 ? null : [bodyHtml.slice(0, end + 9), bodyHtml.slice(end + 9)];
+  // The mid-article ad the Markdown pipeline places is dropped when it falls inside the answer
+  // block: nothing but the banner comes before the answer, and the headline ad follows it at once.
+  return end < 0 ? null : [bodyHtml.slice(0, end + 9).replace(/<aside class="ad-slot[^"]*ad-slot--mid"[\s\S]*?<\/aside>/g, ""), bodyHtml.slice(end + 9)];
 })();
 // Daily puzzle pages: searchers come for a hint or the answer, so both are one tap from the top,
 // above the byline and hero (the same targets as the shortcut bar in the story body).

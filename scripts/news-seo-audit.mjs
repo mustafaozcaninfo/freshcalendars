@@ -96,7 +96,9 @@ check("01-ADS-CENTER", "One top ad under the breadcrumb (stories: plus one fixed
       // Centerpiece: H1, lede, hero, key points and the first two prose sections stay unbroken.
       const prose = main.indexOf('<div class="prose-news');
       if (prose < 0 || first < prose) return "ad before the story body";
-      const h2s = (main.slice(prose, first).match(/<h2[\s>]/g) ?? []).length;
+      // On an answer-first story the first sections sit in the answer block above the hero.
+      const answer = main.indexOf('<div class="prose-answer prose-news');
+      const h2s = (main.slice(answer >= 0 && answer < prose ? answer : prose, first).match(/<h2[\s>]/g) ?? []).length;
       if (first < main.indexOf("</div>", prose) && h2s < 2) return `in-article ad after only ${h2s} section(s)`;
     } else {
       // Listings: the H1, lede and the first content block come before any ad.
@@ -333,7 +335,7 @@ check("04-NO-ORPHANS", "Zero orphan pages; every page reachable from /news/ (§0
 check("04-TOPIC-FOCUS", "Articles stay inside the declared source context (calendar/holiday/date categories) (§04 l.1010-1015)", () =>
   each(articleUrls, (u, h) => {
     const sec = nodes(h).find((n) => /NewsArticle$/.test(n["@type"]))?.articleSection;
-    return ["Holidays", "Time Change", "School Calendars", "Retail Dates", "Sky Events", "UK & Canada", "Planning", /* owner decision 2026-10-20 */ "Puzzles", /* split out of Planning 2026-10-23 */ "Elections", "Calendar Guides", /* owner decision 2026-10-29 */ "Sports", /* owner decision 2026-10-30 */ "Entertainment", /* split out of Planning, Retail Dates and Entertainment 2026-11-01; owner approves by merging the PR */ "Money & Benefits", "Gaming & Tech"].includes(sec) ? null : `section=${sec}`;
+    return ["Holidays", "Time Change", "School Calendars", "Retail Dates", /* owner decision 2026-12-28 */ "Food & Menus", "Sky Events", "UK & Canada", "Planning", /* owner decision 2026-10-20 */ "Puzzles", /* split out of Planning 2026-10-23 */ "Elections", "Calendar Guides", /* owner decision 2026-10-29 */ "Sports", /* owner decision 2026-10-30 */ "Entertainment", /* split out of Planning, Retail Dates and Entertainment 2026-11-01; owner approves by merging the PR */ "Money & Benefits", "Gaming & Tech"].includes(sec) ? null : `section=${sec}`;
   }));
 
 // ── 05/08 Schema rules ─────────────────────────────────────────────────────
