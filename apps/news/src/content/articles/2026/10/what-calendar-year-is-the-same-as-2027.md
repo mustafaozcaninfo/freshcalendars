@@ -3,9 +3,10 @@ title: "Years With the Same Calendar as 2027: 2021 and 2010, Next 2038"
 description: "2021 and 2010 share the 2027 calendar; 2038 is next. Reusing a 2021 calendar? Easter moves to March 28 and Juneteenth may be missing. Printable list."
 type: explainer
 publishedAt: "2026-10-23T14:09:00-04:00"
+updatedAt: "2026-12-28T15:02:00-05:00"
 authors: [jessica-hartwell]
 category: calendar-guides
-keywords: ["what calendar year is the same as 2027", "same calendar as 2027", "can I reuse a 2021 calendar in 2027", "is 2027 a leap year", "what day does 2027 start on"]
+keywords: ["what calendar year is the same as 2027", "same calendar as 2027", "can I reuse a 2021 calendar in 2027", "is 2027 a leap year", "is the 2027 calendar the same as 2021"]
 dateline: "New York"
 hero:
   src: ../../../../assets/news/what-calendar-year-is-the-same-as-2027/what-calendar-year-is-the-same-as-2027.jpg
@@ -103,6 +104,53 @@ draft: false
 **2021 has the same calendar as 2027, and so does 2010; the next matching year is 2038.** All three of 2010, 2021 and 2027 are common years of 365 days that begin on Friday, Jan. 1, so every date in 2027 falls on the same day of the week as it did in 2021 and in 2010.
 
 That makes an old 2021 wall calendar usable as a weekday grid for 2027. The holidays printed on it are another matter, and a few of them are wrong for 2027 (see below).
+
+## Is the 2027 calendar the same as 2021?
+
+Yes. Both years have 365 days and both begin on a Friday, so all 12 months line up. We compared the two years month by month:
+
+| Month | Days | Starts on, 2021 | Starts on, 2027 |
+|---|---|---|---|
+| January | 31 | Friday | Friday |
+| February | 28 | Monday | Monday |
+| March | 31 | Monday | Monday |
+| April | 30 | Thursday | Thursday |
+| May | 31 | Saturday | Saturday |
+| June | 30 | Tuesday | Tuesday |
+| July | 31 | Thursday | Thursday |
+| August | 31 | Sunday | Sunday |
+| September | 30 | Wednesday | Wednesday |
+| October | 31 | Friday | Friday |
+| November | 30 | Monday | Monday |
+| December | 31 | Wednesday | Wednesday |
+
+The dates printed on a 2021 calendar are a different question. Holidays set by a fixed date or by a weekday rule land on the same date in both years. Easter and the days counted from it move a week earlier. This table is our computation from those rules:
+
+| Day | 2021 | 2027 | Same date? |
+|---|---|---|---|
+| New Year's Day | Friday, Jan. 1 | Friday, Jan. 1 | Yes |
+| Martin Luther King Jr. Day | Monday, Jan. 18 | Monday, Jan. 18 | Yes |
+| Valentine's Day | Sunday, Feb. 14 | Sunday, Feb. 14 | Yes |
+| Presidents Day | Monday, Feb. 15 | Monday, Feb. 15 | Yes |
+| Mardi Gras | Tuesday, Feb. 16 | Tuesday, Feb. 9 | No |
+| Ash Wednesday | Wednesday, Feb. 17 | Wednesday, Feb. 10 | No |
+| St. Patrick's Day | Wednesday, March 17 | Wednesday, March 17 | Yes |
+| Palm Sunday | Sunday, March 28 | Sunday, March 21 | No |
+| Good Friday | Friday, April 2 | Friday, March 26 | No |
+| Easter Sunday | Sunday, April 4 | Sunday, March 28 | No |
+| Mother's Day | Sunday, May 9 | Sunday, May 9 | Yes |
+| Memorial Day | Monday, May 31 | Monday, May 31 | Yes |
+| Juneteenth | Saturday, June 19 | Saturday, June 19 | Yes |
+| Father's Day | Sunday, June 20 | Sunday, June 20 | Yes |
+| Independence Day | Sunday, July 4 | Sunday, July 4 | Yes |
+| Labor Day | Monday, Sept. 6 | Monday, Sept. 6 | Yes |
+| Columbus Day | Monday, Oct. 11 | Monday, Oct. 11 | Yes |
+| Halloween | Sunday, Oct. 31 | Sunday, Oct. 31 | Yes |
+| Veterans Day | Thursday, Nov. 11 | Thursday, Nov. 11 | Yes |
+| Thanksgiving | Thursday, Nov. 25 | Thursday, Nov. 25 | Yes |
+| Christmas Day | Saturday, Dec. 25 | Saturday, Dec. 25 | Yes |
+
+Of the 21 days in the table, 16 keep their date and five move, all of them tied to Easter.
 
 ## Which years have the same calendar as 2027?
 
