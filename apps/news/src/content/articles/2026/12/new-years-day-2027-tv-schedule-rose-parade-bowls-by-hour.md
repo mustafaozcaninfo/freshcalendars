@@ -108,7 +108,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/when-is/new-years-day/"
     label: "When is New Year's Day?"
-related: [college-football-playoff-quarterfinals-2026-27-fiesta-cotton-peach-rose, rose-parade-2027-date-start-time-by-time-zone-route-floatfest, new-years-day-tv-2027-uk-bbc-one-bbc-two-times]
+related: [college-football-playoff-quarterfinals-2026-27-fiesta-cotton-peach-rose, rose-parade-2027-date-start-time-by-time-zone-route-floatfest, twilight-zone-marathon-2026-2027-h-and-i-schedule]
 downloads:
   - group: "New Year's Day 2027 TV Viewing Sheet printables"
     title: "New Year's Day 2027 TV Viewing Sheet"

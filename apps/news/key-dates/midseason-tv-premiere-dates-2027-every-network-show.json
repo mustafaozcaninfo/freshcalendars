@@ -1,0 +1,28 @@
+[
+  {
+    "date": "2027-01-02",
+    "label": "The Rockford Files premieres on NBC after the NFL game, 8 p.m. ET"
+  },
+  {
+    "date": "2027-01-05",
+    "label": "Will Trent, High Potential, Best Medicine and Doc return",
+    "weight": 3
+  },
+  {
+    "date": "2027-01-06",
+    "label": "Baywatch and The Rookie: North reach their Wednesday slots"
+  },
+  {
+    "date": "2027-01-12",
+    "label": "NCIS winter premieres on CBS"
+  },
+  {
+    "date": "2027-02-08",
+    "label": "American Idol Season 25 premieres on ABC, 8 p.m. ET",
+    "weight": 2
+  },
+  {
+    "date": "2027-02-24",
+    "label": "Survivor Season 52 premieres on CBS"
+  }
+]

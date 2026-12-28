@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:178fa622-0436-491b-aea3-f35885d8265c",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "RCA 630-TS Television",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=22419876",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/c/c5/RCA_630-TS_Television.jpg",
+  "width": 2480,
+  "height": 1546,
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "thumb": "https://api.openverse.org/v1/images/178fa622-0436-491b-aea3-f35885d8265c/thumb/",
+  "author": "Fletcher6",
+  "authorUrl": "https://commons.wikimedia.org/wiki/User:Fletcher6",
+  "ok": true,
+  "slug": "twilight-zone-marathon-2026-2027-h-and-i-schedule",
+  "fetchedAt": "2026-12-28T15:48:16.485Z",
+  "original": "2480×1546",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: Fletcher6 / wikimedia, cropped, edited",
+  "overlay": true
+}
