@@ -1,9 +1,9 @@
 ---
-title: "AP Exam Schedule 2027: May 3-14, $40 Late Order Fee From Nov. 14"
-description: "The Advanced Placement (AP) exam order deadline passed Nov. 13, 2026, says College Board. A $40 late fee applies to Mar. 12; exams run May 3-14."
+title: "AP Exam Schedule 2027: May 3-14, Day by Day With Start Times"
+description: "The 2027 Advanced Placement (AP) Exams run May 3-7 and May 10-14 at 8 a.m. and 12 p.m. local time, says College Board. Day-by-day grid and a printable PDF."
 type: explainer
 publishedAt: "2026-10-25T12:30:00-04:00"
-updatedAt: "2026-11-14T17:02:00-05:00"
+updatedAt: "2026-12-28T07:21:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["AP exam schedule 2027", "AP exam dates 2027", "AP exam registration deadline", "when are AP exams 2027"]
@@ -21,22 +21,22 @@ hero:
     authorUrl: "https://commons.wikimedia.org/wiki/User:Narek75"
 summary:
   - "The 2027 AP Exams run May 3-7 and May 10-14, according to College Board."
-  - "Schools had to order exams by Friday, Nov. 13, 2026, for full-year and first-semester courses; a late order fee of $40 per exam applies from Nov. 14 to March 12, 2027."
   - "Each exam costs $99 in the U.S. and $129 outside the U.S. Payment is due by June 15, 2027."
   - "Spanish, Chinese, French, German, Italian and Japanese language exams, Spanish Literature and Statistics are fully digital from May 2027."
+  - "Schools had to order exams by Friday, Nov. 13, 2026, for full-year and first-semester courses; a late order fee of $40 per exam applies from Nov. 14 to March 12, 2027."
 faq:
   - q: "When are AP exams in 2027?"
     a: "May 3-7 and May 10-14, 2027, according to College Board. Morning exams start at 8 a.m. and afternoon exams at 12 p.m. local time for most schools."
   - q: "What is the AP exam registration deadline for 2027?"
     a: "Schools had to order exams by Nov. 13, 2026, for full-year and first-semester courses and exam-only sections. Courses that start after Nov. 13 can be ordered by March 12, 2027."
   - q: "How much does an AP exam cost in 2027?"
-    a: "College Board lists $99 per exam in the U.S. and $129 outside the U.S. Orders placed Nov. 14, 2026 to March 12, 2027 add a $40 per exam late fee, and an unused or canceled exam also carries a $40 per exam fee."
+    a: "College Board lists $99 per exam in the U.S. and $129 outside the U.S. Orders placed Nov. 14, 2026 to March 12, 2027 add a $40 per exam late fee, and an unused or canceled exam also carries a $40 per exam fee, waived in 2026-27 for AP Business with Personal Finance and AP Cybersecurity."
   - q: "When are the AP portfolio deadlines in 2027?"
     a: "Digital portfolios are due at 11:59 p.m. Eastern Time (ET) on April 30, 2027, for Computer Science Principles (CSP), Seminar, Research and World Languages and Cultures, and on May 7, 2027, for Art and Design."
   - q: "When are 2027 AP scores released?"
     a: "AP scores come out in July 2027; College Board has not yet announced the exact day."
   - q: "What if I cannot test in the first two weeks of May?"
-    a: "College Board offers late testing for students who cannot test during the first two weeks of May. College Board lists 2027 late testing for Monday, May 17 through Friday, May 21, 2027, with two sessions a day. It gives no clock times, so ask your AP coordinator when you are scheduled."
+    a: "College Board offers late testing for students who cannot test during the first two weeks of May. College Board lists 2027 late testing for Monday, May 17 through Friday, May 21, 2027, with two sessions a day. For most schools, including all in the lower 48 states, Hawaii and Washington, D.C., exams still begin at 8 a.m. and 12 p.m. local time."
 sources:
   - title: "2027 AP Exam Dates - AP Students"
     url: "https://apstudents.collegeboard.org/exam-dates"
@@ -101,7 +101,7 @@ downloads:
 draft: false
 ---
 
-**The 2027 Advanced Placement (AP) Exams run May 3-7 and May 10-14, and schools had to order them by Friday, Nov. 13, 2026**, according to College Board. Orders placed from Saturday, Nov. 14, through March 12, 2027, carry a $40 per exam late fee. Exams start at 8 a.m. and 12 p.m. local time for most schools. Below is the full day-by-day grid, the deadlines that come before it, and the subjects that go fully digital in 2027.
+**The 2027 Advanced Placement (AP) Exams run May 3-7 and May 10-14, starting at 8 a.m. and 12 p.m. local time for most schools**, according to College Board. Late testing follows from May 17 to May 21.
 
 ## What is the 2027 AP exam schedule?
 
@@ -140,7 +140,9 @@ The first date has passed, and the late fee now applies to exams ordered after i
 
 ## How much does an AP exam cost?
 
-College Board lists $99 per exam in the U.S. and $129 per exam outside the U.S. Orders placed from Nov. 14, 2026 to March 12, 2027 add $40 per exam. An exam that is ordered and then unused or canceled also carries a $40 per exam fee.
+College Board lists $99 per exam in the U.S. and $129 per exam outside the U.S. Orders placed from Nov. 14, 2026 to March 12, 2027 add $40 per exam. The $40 late order fee does not apply to exams for courses that start after the Nov. 13 ordering deadline.
+
+An exam that is ordered and then unused or canceled also carries a $40 per exam fee. College Board waives that fee in 2026-27 for AP Business with Personal Finance and AP Cybersecurity.
 
 ## Which AP exams are digital in 2027?
 
@@ -161,6 +163,14 @@ College Board's exam pages do not say which other subjects are fully digital, so
 
 ## What about scores and late testing?
 
-AP scores come out in July 2027, according to College Board's AP Calendar; it has not yet announced the exact day. College Board offers late testing for students who cannot test during the first two weeks of May. The 2027 late-testing dates are Monday, May 17 through Friday, May 21, 2027, with two sessions a day (Session 1 and Session 2). College Board gives no clock times for them, so ask your AP coordinator when you are scheduled.
+AP scores come out in July 2027, according to College Board's AP Calendar; it has not yet announced the exact day. College Board offers late testing for students who cannot test during the first two weeks of May. The 2027 late-testing dates are Monday, May 17 through Friday, May 21, 2027, with two sessions a day. For most schools, including all in the lower 48 states, Hawaii and Washington, D.C., "exams still begin at 8 a.m. local time and 12 p.m. local time," College Board says. Session 1 is typically the morning and Session 2 the afternoon.
+
+| Day | Session 1 | Session 2 |
+|---|---|---|
+| Mon., May 17 | English Literature and Composition; European History; Networking (2026-27 pilot schools only) | Business with Personal Finance; French Language and Culture; Human Geography |
+| Tue., May 18 | Art History; Italian Language and Culture; Seminar; United States Government and Politics | Cybersecurity; Japanese Language and Culture; United States History; World History: Modern |
+| Wed., May 19 | African American Studies; Biology; Microeconomics; Music Theory; Physics 1: Algebra-Based | Spanish Language and Culture; Spanish Literature and Culture |
+| Thu., May 20 | Chemistry; Computer Science A; Environmental Science; Latin; Physics C: Electricity and Magnetism; Precalculus | Calculus AB; Calculus BC; Comparative Government and Politics; German Language and Culture; Physics C: Mechanics |
+| Fri., May 21 | Chinese Language and Culture; English Language and Composition; Macroeconomics; Psychology; Statistics | Computer Science Principles; Physics 2: Algebra-Based |
 
 Heading toward other tests this school year? See the [SAT and ACT dates for 2026-27](/news/sat-act-test-dates-2026-27-registration-deadlines/), the [Law School Admission Test (LSAT) dates and deadlines](/news/lsat-test-dates-2026-27-registration-deadlines/) and the [Medical College Admission Test (MCAT) 2027 schedule](/news/mcat-2027-test-dates-registration-opens-october-20/).

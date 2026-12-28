@@ -27,7 +27,7 @@ summary:
   - "Super Bowl LXI (61) is on Sunday, Feb. 14, 2027, at SoFi Stadium in Inglewood, California, according to National Football League (NFL) Football Operations."
   - "A squares grid has 100 squares; the last digit of each team's score after a quarter picks the winning square."
   - "A field goal adds 3 to a team's last digit, a safety 2, a touchdown 6, and a touchdown with the extra point or two-point try 7 or 8, per the NFL's 2026 playing rules."
-  - "The teams are set when the conference championship games finish on Jan. 31, 2027; the kickoff time is not yet announced."
+  - "The teams are set when the conference championship games finish on Jan. 31, 2027; kickoff is at 6 p.m. ET, according to ESPN."
 faq:
   - q: "How do Super Bowl squares work?"
     a: "Fill a 10x10 grid with names, draw the digits 0 to 9 at random for each row and column, then at the end of each quarter the square that matches the last digit of each team's score wins that quarter."
@@ -36,7 +36,7 @@ faq:
   - q: "Does overtime count in the final square?"
     a: "That is a house rule, not an NFL rule. The NFL plays 15-minute overtime periods until a winner is decided, so agree before kickoff whether the final square uses the score after overtime."
   - q: "What time is Super Bowl LXI?"
-    a: "The NFL has not announced the kickoff time. Last year, NBC Sports said Super Bowl LX had a 6:30 p.m. Eastern Time (ET) game time."
+    a: "ESPN says Super Bowl LXI kicks off at 6 p.m. Eastern Time (ET) on Sunday, Feb. 14, 2027, from SoFi Stadium. That is 3 p.m. Pacific Time at the stadium."
   - q: "Is it legal to run a squares pool?"
     a: "Rules on pools differ by place, so check your local laws. Squares can also be played for fun, such as for bragging rights or a snack prize."
 sources:
@@ -50,10 +50,10 @@ sources:
     url: "https://espnpressroom.com/press-release/disney-to-stream-super-bowl-lxi-joining-espn-and-abc-to-give-fans-more-ways-to-watch/"
     publisher: "ESPN Press Room"
     date: "2026-10-07"
-  - title: "Super Bowl LX on NBC, Peacock, Telemundo and Universo by the numbers"
-    url: "https://www.nbcsports.com/pressbox/press-releases/super-bowl-lx-on-nbc-peacock-telemundo-universo-by-the-numbers"
-    publisher: "NBC Sports Pressbox"
-    date: "2026-02-04"
+  - title: "ESPN Announces Super Bowl Sunday Plans Headlined by Super Bowl LXI Countdown Pregame Show Featuring Star-Studded Roster from ESPN Beach and SoFi Stadium"
+    url: "https://www.espnpressroom.com/press-release/espn-announces-super-bowl-sunday-plans-headlined-by-super-bowl-lxi-countdown-pregame-show-featuring-star-studded-roster-from-espn-beach-and-sofi-stadium/"
+    publisher: "ESPN Press Room"
+    date: "2026-12-01"
   - title: "Univision to air Super Bowl LXI in Spanish"
     url: "https://corporate.televisaunivision.com/?p=83528"
     publisher: "TelevisaUnivision"
@@ -136,6 +136,6 @@ You can have people pick their squares before Jan. 31 and write the team names i
 
 ## What time and channel is Super Bowl LXI?
 
-The NFL has not announced the kickoff time. Last year, NBC Sports said that "Super Bowl LX game time is 6:30 p.m. ET on NBC, Peacock, Telemundo, and Universo"; that game was Feb. 8, 2026, at Levi's Stadium.
+Super Bowl LXI kicks off at 6 p.m. ET, which is 3 p.m. Pacific Time at SoFi Stadium, according to a Dec. 1, 2026, ESPN Press Room release. The same release says the five-hour pregame show, Super Bowl LXI Countdown, begins at 1 p.m. ET on ESPN, ABC, ESPN2 and NFL Network.
 
-For this year's game, an Oct. 7, 2026, ESPN Press Room release says Disney+ will livestream Super Bowl LXI on Sunday, Feb. 14, 2027, and that "All Disney+ subscribers in the United States can stream the traditional game presentation airing on ESPN and ABC." ESPN Deportes carries a Spanish-language telecast, and TelevisaUnivision said Univision will air a Spanish-language telecast too. The American Broadcasting Company (ABC) is one of the English-language networks. For the date, stadium and halftime details, see our [Super Bowl LXI date and channel guide](/news/super-bowl-lxi-2027-date-sofi-stadium-channel-halftime/), and for the weeks before it our [NFL Week 18 pick'em sheet](/news/nfl-week-18-schedule-2026-printable-pick-em-sheet-game-times/).
+An Oct. 7, 2026, ESPN Press Room release says Disney+ will livestream Super Bowl LXI on Sunday, Feb. 14, 2027, and that "All Disney+ subscribers in the United States can stream the traditional game presentation airing on ESPN and ABC." ESPN Deportes carries a Spanish-language telecast, and TelevisaUnivision said Univision will air a Spanish-language telecast too. The American Broadcasting Company (ABC) is one of the English-language networks. For the date, stadium and halftime details, see our [Super Bowl LXI date and channel guide](/news/super-bowl-lxi-2027-date-sofi-stadium-channel-halftime/), and for the weeks before it our [NFL Week 18 pick'em sheet](/news/nfl-week-18-schedule-2026-printable-pick-em-sheet-game-times/).
