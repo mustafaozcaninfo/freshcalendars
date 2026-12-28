@@ -197,7 +197,7 @@ It is in Boston, Minneapolis, Denver, San Diego, Philadelphia, Portland and Wash
 - **Portland:** it is one of ten calendar holidays with free meters, city parks excepted.
 - **Washington, D.C.:** the District Department of Transportation says the District "does not require that meter fees be paid on District holidays" and lists "Martin Luther King Jr. Day - Third Monday in January." The page prints no 2027 date.
 
-San Francisco's SFMTA had not posted a 2027 King Day line on Dec. 28; only the Jan. 19, 2026, date was shown. Austin, Baltimore and New York City do not list the day, which is silence, not a rule that meters run. For Seattle, we did not confirm King Day.
+San Francisco's SFMTA had not posted a 2027 King Day line on Dec. 28; only the Jan. 19, 2026, date was shown. Austin, Baltimore and New York City do not list the day, which is silence, not a rule that meters run; New York names six major legal holidays, and King Day is not among them. For Seattle, we did not confirm King Day.
 
 ## Was parking free on Christmas Day and Thanksgiving 2026?
 

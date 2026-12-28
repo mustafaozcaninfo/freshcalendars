@@ -3,7 +3,7 @@ title: "Laurier Québec Holiday Hours 2026: Closed Dec. 25 and Jan. 1"
 description: "Laurier Québec is closed Dec. 25 and Jan. 1 and open 10 a.m. to 5 p.m. on Dec. 24, 26 and 31. Day-by-day table, Santa hours and a free printable."
 type: news
 publishedAt: "2026-12-10T19:41:00-05:00"
-updatedAt: "2026-12-10T19:41:00-05:00"
+updatedAt: "2026-12-28T16:30:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["laurier québec holiday hours 2026", "laurier québec heures des fêtes 2026", "laurier quebec boxing day hours", "laurier quebec 26 décembre"]
@@ -58,14 +58,14 @@ summary:
   - "Laurier Québec in Quebec City is closed on Christmas Day, Dec. 25, 2026, and on New Year's Day, Jan. 1, 2027, the mall says."
   - "Dec. 24, Dec. 26 and Dec. 31 each run 10 a.m. to 5 p.m., while a regular Thursday runs 10 a.m. to 9 p.m."
   - "Quebec's pilot project lets general stores open 6 a.m. to 9 p.m. on Dec. 24, 26 and 31, but the mall posts 10 a.m. to 5 p.m."
-  - "Santa is on the third floor near the food court until Dec. 24, and the mall posts no special hours for Jan. 2."
+  - "Santa was on the third floor near the food court until Dec. 24, and the mall posts regular hours, 9 a.m. to 5 p.m., for Jan. 2."
 faq:
   - q: "Is Laurier Québec open on New Year's Day 2027?"
     a: "No. The mall lists Jan. 1, 2027, as closed (fermé)."
   - q: "What are Laurier Québec's hours on Boxing Day?"
     a: "The mall lists Saturday, Dec. 26, 2026, as 10 a.m. to 5 p.m. under the name \"L'après Noël\" (the day after Christmas)."
   - q: "When can children see Santa at Laurier Québec?"
-    a: "Saturdays and Sundays from 10 a.m. to 1 p.m. and 2 to 5 p.m., and Dec. 24 from 10 a.m. to 2 p.m., on the third floor near the food court. Weekday Santa hours are not posted."
+    a: "Santa's visits ended on Dec. 24. He was on the third floor near the food court from Nov. 21, on Saturdays and Sundays from 10 a.m. to 1 p.m. and 2 to 5 p.m., and on Dec. 24 from 10 a.m. to 2 p.m."
 sources:
   - title: "Fêtes | Laurier Québec"
     url: "https://www.laurierquebec.com/holiday/?lang=fr"
@@ -74,7 +74,7 @@ sources:
   - title: "Heures d'ouverture des commerces lors des jours fériés"
     url: "https://www.quebec.ca/entreprises-et-travailleurs-autonomes/commerce/ouverture-commerces/jours-feries"
     publisher: "Gouvernement du Québec"
-    date: "2026-11-23"
+    date: "2026-12-15"
   - title: "Rencontre du père Noël | Laurier Québec"
     url: "https://www.laurierquebec.com/events/rencontre-du-pere-noel-2"
     publisher: "Laurier Québec"
@@ -109,7 +109,7 @@ draft: false
 
 ## Laurier Québec hours from Dec. 24 to Jan. 2
 
-The weekly hours the mall showed for the week of Dec. 7 are Monday to Friday 10 a.m. to 9 p.m., Saturday 9 a.m. to 5 p.m. and Sunday 10 a.m. to 5 p.m. Its holiday list adds five days. Weekdays are computed. The last column is what the Government of Quebec's page, last updated Nov. 23, 2026, says about general stores.
+The weekly hours the mall showed for the week of Dec. 7 are Monday to Friday 10 a.m. to 9 p.m., Saturday 9 a.m. to 5 p.m. and Sunday 10 a.m. to 5 p.m. Its holiday list adds five days. Weekdays are computed. The last column is what the Government of Quebec's page, last updated Dec. 15, 2026, says about general stores.
 
 | Date | Mall hours | Regular hours that day | Quebec rule for general stores |
 |---|---|---|---|
@@ -118,7 +118,7 @@ The weekly hours the mall showed for the week of Dec. 7 are Monday to Friday 10 
 | Sat., Dec. 26 | 10 a.m. to 5 p.m. | 9 a.m. to 5 p.m. | Pilot project: open 6 a.m. to 9 p.m. |
 | Thu., Dec. 31, New Year's Eve | 10 a.m. to 5 p.m. | 10 a.m. to 9 p.m. | Pilot project: open 6 a.m. to 9 p.m. allowed |
 | Fri., Jan. 1, 2027, New Year's Day | Closed | 10 a.m. to 9 p.m. | Closed |
-| Sat., Jan. 2 | No special hours posted; regular hours are 9 a.m. to 5 p.m. | 9 a.m. to 5 p.m. | Not listed |
+| Sat., Jan. 2 | 9 a.m. to 5 p.m. | 9 a.m. to 5 p.m. | Normal opening hours |
 
 ## Is Laurier Québec open on Christmas Day?
 
@@ -134,11 +134,11 @@ For Dec. 24, Dec. 26 and Dec. 31, the Government of Quebec describes a "projet p
 
 ## Laurier Québec on New Year's Eve and New Year's Day
 
-Thursday, Dec. 31, runs 10 a.m. to 5 p.m., against 9 p.m. on a regular Thursday. The mall lists "Nouvel an" (New Year's Day), Friday, Jan. 1, 2027, as closed. Saturday, Jan. 2, has no special row, so no special hours are posted and the regular Saturday, 9 a.m. to 5 p.m., applies. Print the [January 2027 calendar](/january-calendars.html) to mark the closure.
+Thursday, Dec. 31, runs 10 a.m. to 5 p.m., against 9 p.m. on a regular Thursday. The mall lists "Nouvel an" (New Year's Day), Friday, Jan. 1, 2027, as closed. Saturday, Jan. 2, has no special row; the mall's hours for that week show the regular Saturday, 9 a.m. to 5 p.m., and Quebec's page says normal opening hours apply. Print the [January 2027 calendar](/january-calendars.html) to mark the closure.
 
 ## When is Santa at Laurier Québec?
 
-The mall's "Rencontre du père Noël" (meet Santa) page lists Saturday, Nov. 21, to Thursday, Dec. 24, on the third floor near the food court. Santa is there Saturdays and Sundays from 10 a.m. to 1 p.m. and 2 to 5 p.m., and on Dec. 24 from 10 a.m. to 2 p.m. Weekday Santa hours are not posted. These are Santa's hours, not store hours.
+Santa's visits ended on Dec. 24. The mall's "Rencontre du père Noël" (meet Santa) page lists Saturday, Nov. 21, to Thursday, Dec. 24, on the third floor near the food court. Santa was there Saturdays and Sundays from 10 a.m. to 1 p.m. and 2 to 5 p.m., and on Dec. 24 from 10 a.m. to 2 p.m. These were Santa's hours, not store hours.
 
 ## Do stores inside Laurier Québec keep the mall hours?
 

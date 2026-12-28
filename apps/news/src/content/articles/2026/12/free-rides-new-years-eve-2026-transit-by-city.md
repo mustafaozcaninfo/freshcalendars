@@ -1,8 +1,9 @@
 ---
-title: "Free Rides on New Year's Eve 2026: Transit Hours in 13 Cities"
-description: "Free rides on New Year's Eve 2026 in 13 cities, Dallas to Toronto: hours by transit agency, what is covered and a free printable sheet."
+title: "Free Rides on New Year's Eve 2026: Transit Hours in 14 Cities"
+description: "Free rides on New Year's Eve 2026 in 14 cities, Dallas to Toronto: hours by transit agency, what is covered and a free printable sheet."
 type: news
 publishedAt: "2026-12-28T12:54:00-05:00"
+updatedAt: "2026-12-28T16:39:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["free rides new years eve 2026", "free transit new years eve 2026", "is public transit free on new years eve", "free bus rides new years eve near me"]
@@ -10,15 +11,15 @@ assets:
   overlay: true
   kicker: "Free transit, Thu., Dec. 31, 2026"
   date: "2026-12-31"
-  card: { top: "Free rides on New Year's Eve", big: "13 cities", bottom: "TTC free until 8 a.m. Jan. 1" }
+  card: { top: "Free rides on New Year's Eve", big: "14 cities", bottom: "TTC free until 8 a.m. Jan. 1" }
   printable:
     kit: holiday-planner
     slug: free-rides-new-years-eve-2026-transit-by-city
     group: new-years-2026
     title: "Free Rides on New Year's Eve 2026: Transit Hours"
     subtitle: "Agency-confirmed free service on Dec. 31, local times"
-    note: "Source: DART, MTS, King County Metro, MBTA, TriMet, RTD, WMATA, MCTS, VTA, CapMetro, SacRT, TTC and TransLink pages, read Dec. 28, 2026."
-    description: "A one-page table of free New Year's Eve 2026 transit in 13 cities, with local start and end times."
+    note: "Source: DART, MTS, King County Metro, MBTA, TriMet, RTD, WMATA, MCTS, VTA, CapMetro, SacRT, TTC, TransLink and CTA pages, read Dec. 28, 2026."
+    description: "A one-page table of free New Year's Eve 2026 transit in 14 cities, with local start and end times."
     alt: "Printable table of free rides on New Year's Eve 2026 by city and transit agency"
     data:
       holiday:
@@ -37,14 +38,15 @@ assets:
         - { name: "Toronto (TTC)", status: open, detail: "7 p.m. to 8 a.m.", src: "https://www.ttc.ca/nye", quote: "Free service from 7 p.m. on December 31 until 8 a.m. on January 1." }
         - { name: "Boston (MBTA)", status: open, detail: "From 8 p.m.; subway, ferry, bus, The Ride; no end time listed", src: "https://www.mbta.com/holidays", quote: "Starting at 8 PM on December 31, subway, ferry, bus, and The RIDE will be fare-free." }
         - { name: "Portland (TriMet)", status: open, detail: "After 8 p.m.; bus, light rail, Portland Streetcar; no end time listed", src: "https://trimet.org/nye/", quote: "Hop on any TriMet bus, MAX or Portland Streetcar after 8 p.m." }
-        - { name: "Washington, D.C. (WMATA)", status: open, detail: "8 p.m. to 2 a.m.", src: "https://www.wmata.com/news/holiday-service-information-for-christmas-and-new-year-s-eve--fa.html", quote: "free fares from 8 p.m. until 2 a.m. in partnership with Molson Coors." }
+        - { name: "Washington, D.C. (WMATA)", status: open, detail: "8 p.m. to 2 a.m.; Metrobus and Metrorail", src: "https://www.wmata.com/news/holiday-service-information-for-christmas-and-new-year-s-eve--fa.html", quote: "free fares from 8 p.m. until 2 a.m. in partnership with Molson Coors." }
         - { name: "Milwaukee (MCTS)", status: open, detail: "8 p.m. to end of service, all routes; some run to 4 a.m.", src: "https://www.ridemcts.com/millerlitefreerides", quote: "From 8 p.m. on Thursday, Dec. 31, 2026, through end of service on all routes." }
         - { name: "San Jose and Santa Clara County (VTA)", status: open, detail: "8 p.m. to 5 a.m.; all VTA buses and light rail", src: "https://www.vta.org/", quote: "Free rides on all VTA buses and light rail from 8 p.m. on December 31, 2026, through 5 a.m. on January 1, 2027." }
+        - { name: "Chicago (CTA)", status: open, detail: "10 p.m. to 4 a.m.; trains and buses", src: "https://www.transitchicago.com/ring-in-the-new-year-safely-and-let-cta-carry-you-into-2027-/", quote: "Free rides will be available on CTA trains and buses from 10 p.m. Thursday (12/31) until 4 a.m. Friday (1/1)" }
       tasks:
         - { daysBefore: 0, task: "Check the agency's page for your route before you leave" }
         - { daysBefore: 0, task: "Note when free service ends and plan the ride home" }
       unconfirmed:
-        - { label: "Chicago, Los Angeles, Nashville", why: "No agency page confirming free rides as of Dec. 28" }
+        - { label: "Los Angeles, Nashville", why: "No dated agency notice confirming 2026 free rides as of Dec. 28" }
 hero:
   src: ../../../../assets/news/free-rides-new-years-eve-2026-transit-by-city/free-rides-new-years-eve-2026-transit-by-city.webp
   alt: "TriMet MAX train crossing Tilikum Crossing bridge in Portland at night, for free rides on New Year's Eve 2026"
@@ -52,13 +54,13 @@ hero:
   credit: "Photo: TriMet / Wikimedia Commons, cropped, edited"
   license: { name: "CC BY 4.0", url: "https://creativecommons.org/licenses/by/4.0", source: "https://commons.wikimedia.org/wiki/File:Tilikum_Crossing_at_night,_Aug._2017.jpg", author: "TriMet", authorUrl: "https://en.wikipedia.org/wiki/TriMet" }
 summary:
-  - "Transit agency pages read Dec. 28 confirm free rides on Thursday, Dec. 31, 2026, in 13 cities and regions in the U.S. and Canada."
-  - "Seattle-area free service starts in the morning, at 3 a.m. on King County Metro and Sound Transit; the other 12 areas start at 5 p.m. or later."
+  - "Transit agency pages read Dec. 28 confirm free rides on Thursday, Dec. 31, 2026, in 14 cities and regions in the U.S. and Canada."
+  - "Seattle-area free service starts in the morning, at 3 a.m. on King County Metro and Sound Transit; the other 13 areas start at 5 p.m. or later, the last at 10 p.m. in Chicago."
   - "The latest stated end is 8 a.m. on Jan. 1 in Toronto, followed by 7 a.m. in Denver; Sacramento's flyer expires at 11 p.m. on Dec. 31."
   - "Calgary Transit charges its regular fare, and NJ Transit's holiday release offers no free fare."
 faq:
   - q: "Are there free bus rides near me on New Year's Eve 2026?"
-    a: "Look for your city in the table. Bus service is named for Boston, Portland, Denver and San Jose, and Milwaukee covers all routes. If your agency is missing, check its own page before counting on a free ride."
+    a: "Look for your city in the table. Bus service is named for Boston, Portland, Denver, Washington, Chicago and San Jose, and Milwaukee covers all routes. If your agency is missing, check its own page before counting on a free ride."
   - q: "Is there a code for free rides in Dallas or San Diego?"
     a: "DART's page gives the GoPass app code NYE2027. In San Diego County, the North County Transit District (NCTD) lists a promo code, NYEFREE, for its NCTD+ rides from 6 to 9 p.m. Neither is a code for a car ride service."
   - q: "Does free transit mean trains run all night?"
@@ -109,6 +111,13 @@ sources:
     url: "https://www.translink.ca/news/2026/december/translink%20offers%20free%20transit%20and%20extra%20service%20this%20new%20years%20eve"
     publisher: "TransLink"
     date: "2026-12-17"
+  - title: "Ring in the New Year Safely and Let CTA Carry You Into 2027"
+    url: "https://www.transitchicago.com/ring-in-the-new-year-safely-and-let-cta-carry-you-into-2027-/"
+    publisher: "Chicago Transit Authority"
+    date: "2026-12-28"
+  - title: "New Year's Eve 2026"
+    url: "https://www.wmata.com/events/new-year-s-eve-2026.html"
+    publisher: "Washington Metropolitan Area Transit Authority"
   - title: "New Year's Eve"
     url: "https://www.calgary.ca/events/new-years-eve.html"
     publisher: "The City of Calgary"
@@ -119,7 +128,7 @@ sources:
 downloads:
   - group: "Free Rides on New Year's Eve 2026 printables"
     title: "Free Rides on New Year's Eve 2026: Transit Hours"
-    description: "A one-page table of free New Year's Eve 2026 transit in 13 cities, with local start and end times."
+    description: "A one-page table of free New Year's Eve 2026 transit in 14 cities, with local start and end times."
     preview: ../../../../assets/news/new-years-2026/free-rides-new-years-eve-2026-transit-by-city.png
     alt: "Printable table of free rides on New Year's Eve 2026 by city and transit agency"
     pdf: "/news/downloads/new-years-2026/free-rides-new-years-eve-2026-transit-by-city.pdf"
@@ -136,7 +145,7 @@ related: [new-years-eve-fireworks-2026-times-by-city, is-go-transit-free-new-yea
 draft: false
 ---
 
-**Public transit is free for part or all of Thursday, Dec. 31, 2026, in 13 U.S. and Canadian cities and regions, according to agency pages read Dec. 28.** Start times run from 3 a.m. in the Seattle area to 8 p.m. in cities such as Boston and Washington.
+**Public transit is free for part or all of Thursday, Dec. 31, 2026, in 14 U.S. and Canadian cities and regions, according to agency pages read Dec. 28.** Start times run from 3 a.m. in the Seattle area to 10 p.m. in Chicago.
 
 ## Free rides on New Year's Eve 2026 by city and start time
 
@@ -154,9 +163,10 @@ Times are local. End times after midnight fall on Friday, Jan. 1, 2027.
 | Toronto: [Toronto Transit Commission (TTC)](https://www.ttc.ca/nye) | 7 p.m. | 8 a.m. | TTC service | None named |
 | Boston: [Massachusetts Bay Transportation Authority (MBTA)](https://www.mbta.com/holidays) | 8 p.m. | Not given | Subway, ferry, bus, The Ride | - |
 | Portland: [TriMet](https://trimet.org/nye/) | After 8 p.m. | Not given | Bus, light rail, Portland Streetcar | Oregonians Credit Union |
-| Washington: [Washington Metropolitan Area Transit Authority (WMATA)](https://www.wmata.com/news/holiday-service-information-for-christmas-and-new-year-s-eve--fa.html) | 8 p.m. | 2 a.m. | Fares | Molson Coors |
+| Washington: [Washington Metropolitan Area Transit Authority (WMATA)](https://www.wmata.com/news/holiday-service-information-for-christmas-and-new-year-s-eve--fa.html) | 8 p.m. | 2 a.m. | [Metrobus and Metrorail](https://www.wmata.com/events/new-year-s-eve-2026.html) fares | Molson Coors |
 | Milwaukee: [Milwaukee County Transit System (MCTS)](https://www.ridemcts.com/millerlitefreerides) | 8 p.m. | End of service | All routes | Molson Coors (Miller Lite Free Rides) |
 | San Jose and Santa Clara County: [Santa Clara Valley Transportation Authority (VTA)](https://www.vta.org/) | 8 p.m. | 5 a.m. | All buses and light rail | - |
+| Chicago: [Chicago Transit Authority (CTA)](https://www.transitchicago.com/ring-in-the-new-year-safely-and-let-cta-carry-you-into-2027-/) | 10 p.m. | 4 a.m. | Trains and buses | Molson Coors |
 
 A dash means no sponsor is listed here.
 
@@ -167,6 +177,7 @@ A dash means no sponsor is listed here.
 | 8 a.m. Jan. 1 | Toronto |
 | 7 a.m. Jan. 1 | Denver |
 | 5 a.m. Jan. 1 | Metro Vancouver, San Jose and Santa Clara County |
+| 4 a.m. Jan. 1 | Chicago |
 | 3 a.m. Jan. 1 | Seattle area (King County Metro, Sound Transit) |
 | 2 a.m. Jan. 1 | Washington |
 | 11 p.m. Dec. 31 | Sacramento |
@@ -194,8 +205,8 @@ In Sacramento, show the flyer from the [SacRT page](https://www.sacrt.com/NYE/),
 | New Orleans, St. Louis, Kansas City, San Antonio, Atlanta | No free ride announced on the agency's site |
 | Las Vegas, Phoenix, Miami-Dade, Ottawa, Edmonton, Winnipeg, Halifax | Agency information could not be read |
 
-Chicago, Los Angeles and Nashville are not in the count: news reports of free rides there had not been matched by an agency page confirming them.
+Los Angeles and Nashville are not in the count: news reports of free rides there had not been matched by a dated agency notice for Dec. 31, 2026. Chicago joined the list on Dec. 28, when the CTA announced free rides from 10 p.m. to 4 a.m.
 
 ## Print the New Year's Eve free transit sheet
 
-A one-page printable lists the 13 areas with their times, so you can save the ride-home cutoff before going out. For the rest of the night, see [New Year's Eve fireworks times by city](/news/new-years-eve-fireworks-2026-times-by-city/). Toronto-area riders can check [free GO Transit hours and last trains](/news/is-go-transit-free-new-years-eve-2026-last-trains-union-station/), and the [Canada holiday transit schedules](/news/canada-holiday-transit-schedules-2026-by-city/) cover more cities. See also [when New Year's Eve falls](/when-is/new-years-eve/), [New Year's Day](/when-is/new-years-day/) and the [January 2027 printable calendar](/january-calendars.html).
+A one-page printable lists the 14 areas with their times, so you can save the ride-home cutoff before going out. For the rest of the night, see [New Year's Eve fireworks times by city](/news/new-years-eve-fireworks-2026-times-by-city/). Toronto-area riders can check [free GO Transit hours and last trains](/news/is-go-transit-free-new-years-eve-2026-last-trains-union-station/), and the [Canada holiday transit schedules](/news/canada-holiday-transit-schedules-2026-by-city/) cover more cities. See also [when New Year's Eve falls](/when-is/new-years-eve/), [New Year's Day](/when-is/new-years-day/) and the [January 2027 printable calendar](/january-calendars.html).

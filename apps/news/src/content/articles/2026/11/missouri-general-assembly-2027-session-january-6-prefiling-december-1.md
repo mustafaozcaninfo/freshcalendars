@@ -3,7 +3,7 @@ title: "Missouri Legislative Session 2027: Bills Prefile Dec. 1, Opens Jan. 6"
 description: "Missouri's 2027 session opens Wed., Jan. 6; bills prefile from Dec. 1. Every 2027 constitutional deadline dated, plus a printable tracker."
 type: explainer
 publishedAt: "2026-11-12T06:40:00-05:00"
-updatedAt: "2026-11-12T06:40:00-05:00"
+updatedAt: "2026-12-28T16:39:00-05:00"
 authors: [christina-gerland]
 category: elections
 keywords: ["missouri legislative session 2027", "missouri bill prefiling 2026", "when does missouri legislature start 2027", "missouri session end date 2027"]
@@ -15,7 +15,7 @@ hero:
   credit: "Photo: KTrimble at English Wikipedia / Wikimedia Commons, cropped, edited"
   license: { name: "CC0", url: "http://creativecommons.org/publicdomain/zero/1.0/deed.en", source: "https://commons.wikimedia.org/wiki/File:AP_of_Missouri_State_Capitol_Building.jpg", author: "KTrimble at English Wikipedia", authorUrl: "https://en.wikipedia.org/wiki/User:KTrimble" }
 summary:
-  - "By our count of the Missouri Constitution, the General Assembly convenes Wednesday, Jan. 6, 2027, the first Wednesday after the first Monday in January."
+  - "By our count of the Missouri Constitution, the General Assembly convenes Wednesday, Jan. 6, 2027, the first Wednesday after the first Monday in January. The Missouri Senate's posted schedule lists the same day."
   - "Bills can be prefiled from Tuesday, Dec. 1, 2026 through Tuesday, Jan. 5, 2027, and members-elect may file them."
   - "The constitution sets Friday, May 14, 2027 at 6 p.m. as the cutoff for bills on the calendar and midnight on May 30 as adjournment."
   - "The 2027 spring break, session calendar and first-day schedule are not yet announced."
@@ -25,7 +25,7 @@ faq:
   - q: "Does Missouri's session always end on May 30?"
     a: "The constitution says the General Assembly adjourns at midnight on May 30. In 2027 that date is a Sunday, and the stretch after the second Friday cutoff is set aside for enrolling and signing bills already passed."
   - q: "What time does the Missouri legislature convene on Jan. 6, 2027?"
-    a: "Not announced. The constitution sets the day, not the hour, and the first-day schedule had not been posted as of Nov. 12, 2026."
+    a: "Not announced. The constitution sets the day, not the hour. The Missouri Senate's posted schedule lists Jan. 6, 2027 as the first day of session and gives no hour, as read Dec. 28, 2026."
   - q: "Is the Missouri session the same length every year?"
     a: "The constitution fixes the same two ends: the first Wednesday after the first Monday in January and May 30. In 2026 the session was set to start Jan. 7, the Missouri Senate said in a Dec. 12, 2025 release."
 sources:
@@ -65,6 +65,10 @@ sources:
     url: "https://www.senate.mo.gov/Media/NewsDetails?id=2008"
     publisher: "Missouri Senate"
     date: "2025-12-12"
+  - title: "Session Schedule (majority floor leader memo, Sept. 1, 2026)"
+    url: "https://www.senate.mo.gov/webPDFs/SessionSchedule.pdf"
+    publisher: "Missouri Senate"
+    date: "2026-09-01"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -116,7 +120,9 @@ draft: false
 
 **Missouri's General Assembly convenes Wednesday, Jan. 6, 2027, and bills can be prefiled from Tuesday, Dec. 1, 2026, by our count of the rules on the Missouri Revisor of Statutes site.** Article III, Section 20 of the Missouri Constitution sets the opening day as the first Wednesday after the first Monday in January, read Nov. 12, 2026. Every date on this page is worked out from those rules, and a free printable tracker lists them in order.
 
-The 2027 spring break, the session calendar, the first-day schedule and hour, and the number of bills prefiled are not yet announced. The constitution sets days, not hours, so no convening time is given here.
+The Missouri Senate's posted [session schedule](https://www.senate.mo.gov/webPDFs/SessionSchedule.pdf), a Sept. 1, 2026 memo from the majority floor leader, confirms the day: it lists Wednesday, January 6, 2027 as the "First day of legislative session" and notes that all dates and times are subject to change.
+
+The 2027 spring break, the full session calendar, the first-day hour, and the number of bills prefiled are not yet announced. The constitution sets days, not hours, and the Senate memo gives no hour, so no convening time is given here.
 
 ## Missouri legislative session 2027 dates, rule by rule
 

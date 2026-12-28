@@ -3,7 +3,7 @@ title: "MNPS Calendar 2026-27: Winter Break Dec. 21 to Jan. 4, Last Day May 25"
 description: "Metro Nashville Public Schools (MNPS) 2026-27: winter break Dec. 21 to Jan. 4, spring break Mar. 22-26, last day May 25. Every no-school day in one table."
 type: news
 publishedAt: "2026-11-04T08:45:00-05:00"
-updatedAt: "2026-11-22T07:25:00-05:00"
+updatedAt: "2026-12-28T16:36:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["mnps calendar 2026-27", "metro nashville public schools calendar 2026-27", "mnps spring break 2027", "mnps winter break 2026"]
@@ -30,7 +30,7 @@ faq:
   - q: "When is MNPS winter break in 2026-27?"
     a: "Dec. 21-31, 2026 is the winter break holiday, with the district closed Dec. 23-25. Jan. 1 is a district-closed holiday and Jan. 4 is a stockpiled PD day. Students return Tue., Jan. 5, 2027."
   - q: "When is MNPS spring break in 2027?"
-    a: "Mon., Mar. 22 to Wed., Mar. 25, 2027 is Spring Break, and Fri., Mar. 26 is a Spring Holiday when the district is closed. Students are out Mon., Mar. 22 to Fri., Mar. 26."
+    a: "Mon., Mar. 22 to Thu., Mar. 25, 2027 is Spring Break, and Fri., Mar. 26 is a Spring Holiday when the district is closed. Students are out Mon., Mar. 22 to Fri., Mar. 26."
   - q: "When is the last day of school for MNPS in 2027?"
     a: "Tuesday, May 25, 2027, a half day for all students, with exams for grades 9-12 and report cards for elementary and middle schools. May 26 is the last day for teachers."
   - q: "Is Presidents Day a school holiday for MNPS in 2027?"

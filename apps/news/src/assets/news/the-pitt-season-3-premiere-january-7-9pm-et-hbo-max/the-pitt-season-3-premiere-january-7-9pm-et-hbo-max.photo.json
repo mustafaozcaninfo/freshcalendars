@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:b1d492fa-3226-479c-8f23-948c6746c990",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "A hospital emergency department entrance in the United States",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=202045104",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/a/a1/A_hospital_emergency_department_entrance_in_the_United_States.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "width": 3888,
+  "height": 2916,
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "thumb": "https://api.openverse.org/v1/images/b1d492fa-3226-479c-8f23-948c6746c990/thumb/",
+  "author": "Harrison Keely",
+  "authorUrl": "https://commons.wikimedia.org/wiki/User:Hkeely",
+  "ok": true,
+  "slug": "the-pitt-season-3-premiere-january-7-9pm-et-hbo-max",
+  "fetchedAt": "2026-12-28T21:41:18.709Z",
+  "original": "3888×2916",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: Harrison Keely / wikimedia, cropped, edited",
+  "overlay": true
+}

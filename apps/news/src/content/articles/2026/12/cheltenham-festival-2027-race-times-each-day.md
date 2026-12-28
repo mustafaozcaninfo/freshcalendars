@@ -52,7 +52,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/february-calendars.html"
     label: "February 2027 printable calendar"
-related: [christmas-racing-2026-king-george-vi-chase-welsh-grand-national-december-28, kentucky-derby-2027-may-1-post-time-triple-crown-dates, six-nations-2027-fixtures-kick-off-times-uk-us-canada]
+related: [christmas-racing-2026-king-george-vi-chase-welsh-grand-national-december-28, kentucky-derby-2027-may-1-post-time-triple-crown-dates, grand-national-2027-race-times-all-three-days-aintree]
 assets:
   overlay: true
   kicker: "Cheltenham Festival, March 16-19, 2027"

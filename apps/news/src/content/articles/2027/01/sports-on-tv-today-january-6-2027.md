@@ -3,7 +3,7 @@ title: "Sports on TV Today, Jan. 6, 2027: NBA on ESPN, Bruins on TNT"
 description: "Sports on TV Jan. 6, 2027: Oklahoma City vs. Philadelphia at 7:30 p.m. ET on ESPN, Bruins at Canadiens at 7:30 too. Free printable PDF, four time zones."
 type: news
 publishedAt: "2026-12-22T10:52:00-05:00"
-updatedAt: "2026-12-22T10:52:00-05:00"
+updatedAt: "2026-12-28T16:37:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 dateline: "New York"
@@ -54,7 +54,7 @@ faq:
   - q: "Is the World Juniors on TV on Jan. 6?"
     a: "No. The tournament ends Tuesday, Jan. 5."
   - q: "What time are the Premier League matches?"
-    a: "Kickoff times and U.S. channels for the midweek Matchweek 20 are not yet announced."
+    a: "Crystal Palace v Chelsea, Fulham v Tottenham Hotspur and Ipswich Town v Coventry City start at 19:30 UK time (2:30 p.m. ET), and Leeds United v Manchester City at 20:15 (3:15 p.m. ET), per the Premier League's fixture list. U.S. channels are not yet announced."
 sources:
   - title: "Every NBA game on ABC and ESPN in 2026-27"
     url: "https://www.nba.com/news/every-nba-game-on-abc-espn-in-2026-27"
@@ -72,6 +72,10 @@ sources:
     url: "https://www.nbcsports.com/pressbox/press-releases/the-2026-27-premier-league-season-kicks-off-in-one-month-across-platforms-of-nbcuniversal-with-nbc-sports-studio-team-on-site-in-u-k"
     publisher: "NBC Sports Pressbox"
     date: "2026-07-21"
+  - title: "All 380 fixtures for 2026/27 Premier League season"
+    url: "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+    publisher: "Premier League"
+    date: "2026-10-19"
   - title: "2027 World Junior Championship schedule announced"
     url: "https://www.nhl.com/news/2027-world-junior-championship-schedule-announced"
     publisher: "NHL.com"
@@ -121,7 +125,7 @@ Ottawa plays at Colorado at 9:30 p.m. ET. Washington at Los Angeles and Dallas a
 
 ## Soccer, college hoops and the World Juniors on Wednesday
 
-The Premier League plays its midweek Matchweek 20 on Jan. 6, but kickoff times and U.S. channels are not yet announced; NBC says its 2026-27 coverage runs across NBC, Peacock and USA Network. National college basketball games for the night are not yet announced either. The International Ice Hockey Federation (IIHF) World Junior Championship ends Jan. 5, so the [Jan. 5 TV schedule](/news/sports-on-tv-today-january-5-2027/) has the medal games.
+The Premier League plays four midweek Matchweek 20 games on Jan. 6. Its fixture list has Crystal Palace v Chelsea, Fulham v Tottenham Hotspur and Ipswich Town v Coventry City at 19:30 UK time, which is 2:30 p.m. ET, and Leeds United v Manchester City at 20:15, which is 3:15 p.m. ET. The ET times are our conversion. U.S. channels for the four games are not yet announced; NBC says its 2026-27 coverage runs across NBC, Peacock and USA Network. National college basketball games for the night are not yet announced either. The International Ice Hockey Federation (IIHF) World Junior Championship ends Jan. 5, so the [Jan. 5 TV schedule](/news/sports-on-tv-today-january-5-2027/) has the medal games.
 
 ## Free Wednesday TV sports sheet to print
 

@@ -3,6 +3,7 @@ title: "House of Commons Sitting Calendar 2027: MPs Return Jan. 25"
 description: "The House of Commons returns Monday, Jan. 25, 2027 for 128 sitting days. Days counted by month, every break week dated, and a printable calendar."
 type: explainer
 publishedAt: "2026-11-11T06:10:00-05:00"
+updatedAt: "2026-12-28T16:24:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["house of commons sitting calendar 2027", "when does parliament return 2027 canada", "house of commons calendar 2027", "parliament sitting days 2027 canada"]
@@ -16,7 +17,7 @@ hero:
 summary:
   - "The House of Commons sitting calendar for 2027 lists 128 sitting days, from Monday, Jan. 25 to Friday, Dec. 17."
   - "The last sitting before summer is Tuesday, June 22, and the House returns on Monday, Sept. 20; July and August have no sittings."
-  - "April has the most sitting days (22) and July and August have none; the 2026 calendar has 112 sitting days."
+  - "April has the most sitting days (22) and July and August have none; the 2026 calendar has 110 sitting days."
   - "Standing Order 28(2)(a) fixes the return dates after the Christmas, Thanksgiving, Remembrance Day and summer breaks, and the 2027 dates match its arithmetic."
 faq:
   - q: "Does the House of Commons sit in July and August 2027?"
@@ -24,9 +25,9 @@ faq:
   - q: "Does the Senate sit on the same days?"
     a: "The Senate of Canada publishes its own 2027 annual calendar, which marks fixed sitting days in a dark color and possible sitting days in a light one. It is subject to change, and this page gives no Senate dates."
   - q: "How many more days does the House sit in 2027 than in 2026?"
-    a: "The 2026 calendar has 112 sitting days and the 2027 calendar has 128, which is 16 more."
-  - q: "What are the remaining House sittings in 2026?"
-    a: "The 2026 calendar lists Nov. 16-20, Nov. 23-27 and Nov. 30, then Dec. 1-4 and Dec. 7-11. Under Standing Order 28(2)(a) the Christmas break starts after the second Friday before Christmas Day, which is Dec. 11, 2026."
+    a: "The 2026 calendar has 110 sitting days and the 2027 calendar has 128, which is 18 more."
+  - q: "What were the last House sittings of 2026?"
+    a: "The 2026 calendar lists Nov. 16-20, Nov. 23-27 and Nov. 30, then Dec. 1-4 and Dec. 7-9. The last sitting day it marks is Wednesday, Dec. 9, two days before the Friday, Dec. 11 that Standing Order 28(2)(a) names for the start of the Christmas break."
 sources:
   - title: "House of Commons Sitting Calendar - 2027"
     url: "https://www.ourcommons.ca/en/sitting-calendar/2027"
@@ -39,7 +40,7 @@ sources:
   - title: "House of Commons Sitting Calendar - 2026"
     url: "https://www.ourcommons.ca/en/sitting-calendar/2026"
     publisher: "House of Commons of Canada"
-    date: "2026-11-11"
+    date: "2026-12-28"
   - title: "Senate of Canada calendar, with the 2027 annual calendar (PDF)"
     url: "https://sencanada.ca/en/calendar/"
     publisher: "Senate of Canada"
@@ -135,7 +136,7 @@ Each gap below is a run of weekdays with no sitting days on the calendar. Statut
 
 | No sittings | First and last weekday | Date in the gap |
 |---|---|---|
-| After Fri., Dec. 11, 2026 to Jan. 22, 2027 | Holiday adjournment under the Standing Orders | Return Mon., Jan. 25 |
+| After Wed., Dec. 9, 2026 to Jan. 22, 2027 | Holiday adjournment under the Standing Orders | Return Mon., Jan. 25 |
 | Feb. 15-19 | Mon. to Fri. | Week of Monday, Feb. 15 |
 | March 1-5 | Mon. to Fri. | |
 | March 15-30 | Mon., March 15 to Tue., March 30 | Good Friday, March 26; Easter Monday, March 29 |
@@ -160,13 +161,13 @@ SO 28(2)(a) in Chapter 3 of the Standing Orders, consolidated April 27, 2026, pa
 | Summer adjournment returns "The second Monday following Labour Day" | Labour Day is Monday, Sept. 6 | Monday, Sept. 20 |
 | "The second Friday preceding Christmas Day" returns "The last Monday in January" | Christmas Day is a Saturday, so the second Friday before is Dec. 17, 2027 | Last Monday in January 2028 |
 
-The same rule sets this year's break. Christmas Day 2026 is a Friday, so the second Friday before it is Dec. 11, 2026, and the last Monday in January 2027 is Jan. 25. The 2026 calendar lists sittings on Nov. 16-20, Nov. 23-27 and Nov. 30, then Dec. 1-4 and Dec. 7-11.
+The same rule sets the break now under way. Christmas Day 2026 is a Friday, so the second Friday before it is Dec. 11, 2026, and the last Monday in January 2027 is Jan. 25. The 2026 calendar marks sittings on Nov. 16-20, Nov. 23-27 and Nov. 30, then Dec. 1-4 and Dec. 7-9, so its last sitting day is Wednesday, Dec. 9, two days ahead of the date in the rule.
 
 SO 28(2)(b) tells the Speaker to table a calendar by Sept. 30 each year for the following year, after consulting the House leaders. It sets out the "sitting and non-sitting weeks between the last Monday in January" and "the Monday following Easter Monday." The calendar page says its dates are subject to change.
 
 ## How does 2027 compare with 2026?
 
-The House of Commons 2026 calendar has 112 sitting days, and the 2027 calendar has 128, which is 16 more. The 2027 total is a count of the days on the calendar page, not a forecast of how many days the House will sit.
+The House of Commons 2026 calendar has 110 sitting days, and the 2027 calendar has 128, which is 18 more. The 2027 total is a count of the days on the calendar page, not a forecast of how many days the House will sit.
 
 ## Does the Senate sit on the same days?
 
