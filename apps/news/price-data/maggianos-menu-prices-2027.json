@@ -1,0 +1,729 @@
+{
+ "chain": "Maggiano's Little Italy",
+ "currency": "USD",
+ "readings": [
+  {
+   "date": "2026-12-28",
+   "restaurant": "Chicago, 516 N. Clark St.",
+   "source": "https://www.maggianos.com/menus/516-n-clark-st.",
+   "items": [
+    {
+     "name": "Italian Meatballs",
+     "price": 17.5,
+     "kcal": 1500
+    },
+    {
+     "name": "Calamari Fritté",
+     "price": 20,
+     "kcal": 880
+    },
+    {
+     "name": "Parmesan Stuffed Mushrooms",
+     "price": 17,
+     "kcal": 690
+    },
+    {
+     "name": "Crab Cakes",
+     "price": 23,
+     "kcal": 760
+    },
+    {
+     "name": "Zucchini Fritté",
+     "price": 18.5,
+     "kcal": 1730
+    },
+    {
+     "name": "Truffle Garlic Bread",
+     "price": 17,
+     "kcal": 930
+    },
+    {
+     "name": "Crispy Mozzarella",
+     "price": 16,
+     "kcal": 1640
+    },
+    {
+     "name": "Tomato Bruschetta",
+     "price": 15,
+     "kcal": 770
+    },
+    {
+     "name": "Margherita Flatbread",
+     "price": 16,
+     "kcal": 930
+    },
+    {
+     "name": "Italian Sausage Flatbread",
+     "price": 18,
+     "kcal": 1100
+    },
+    {
+     "name": "Chef's Signature Caesar, side",
+     "price": 11,
+     "kcal": 490
+    },
+    {
+     "name": "Chef's Signature Caesar, entrée",
+     "price": 20,
+     "kcal": 970
+    },
+    {
+     "name": "Italian Chopped Salad, side",
+     "price": 10.5,
+     "kcal": 430
+    },
+    {
+     "name": "Italian Chopped Salad, entrée",
+     "price": 18.5,
+     "kcal": 870
+    },
+    {
+     "name": "Maggiano's Salad, side",
+     "price": 10.5,
+     "kcal": 470
+    },
+    {
+     "name": "Maggiano's Salad, entrée",
+     "price": 18.5,
+     "kcal": 930
+    },
+    {
+     "name": "Chicken Fettuccine Alfredo",
+     "price": 30,
+     "kcal": 2920
+    },
+    {
+     "name": "Shrimp Fettuccine Alfredo",
+     "price": 31.5,
+     "kcal": 2760
+    },
+    {
+     "name": "Mom's Lasagna",
+     "price": 27,
+     "kcal": 1100
+    },
+    {
+     "name": "Jumbo Stuffed Shells",
+     "price": 31.5,
+     "kcal": 1240
+    },
+    {
+     "name": "Fettuccine Bolognese",
+     "price": 28.5,
+     "kcal": 1640
+    },
+    {
+     "name": "Rigatoni alla Vodka with Italian Sausage",
+     "price": 29.5,
+     "kcal": 2250
+    },
+    {
+     "name": "Rigatoni alla Vodka with Shrimp",
+     "price": 30.5,
+     "kcal": 2130
+    },
+    {
+     "name": "Baked Ziti",
+     "price": 27.5,
+     "kcal": 1750
+    },
+    {
+     "name": "Our Famous Rigatoni \"D\"",
+     "price": 29,
+     "kcal": 2360
+    },
+    {
+     "name": "Spaghetti & Meatballs",
+     "price": 26.5,
+     "kcal": "1760, 1930"
+    },
+    {
+     "name": "Spaghetti",
+     "price": 23,
+     "kcal": "1000, 1160"
+    },
+    {
+     "name": "Mushroom Ravioli",
+     "price": 26.5,
+     "kcal": 1100
+    },
+    {
+     "name": "Four-Cheese Ravioli",
+     "price": 24.5,
+     "kcal": 1010
+    },
+    {
+     "name": "Eggplant Parmesan",
+     "price": 25.5,
+     "kcal": 1920
+    },
+    {
+     "name": "Blackened Salmon with Crispy Calabrian Shrimp",
+     "price": 35.5,
+     "kcal": 1430
+    },
+    {
+     "name": "Grilled Salmon",
+     "price": 32,
+     "kcal": 810
+    },
+    {
+     "name": "Branzino Crab Imperial",
+     "price": 34.5,
+     "kcal": 1060
+    },
+    {
+     "name": "Shrimp Scampi",
+     "price": 31,
+     "kcal": 2350
+    },
+    {
+     "name": "Shrimp Fra Diavolo",
+     "price": 31,
+     "kcal": 1470
+    },
+    {
+     "name": "Chef KB's Lobster Carbonara",
+     "price": 40,
+     "kcal": 1810
+    },
+    {
+     "name": "Linguine di Mare",
+     "price": 36.5,
+     "kcal": 1460
+    },
+    {
+     "name": "Linguine alle Vongole",
+     "price": 29.5,
+     "kcal": 1500
+    },
+    {
+     "name": "Twin Cold Water Lobster Tails",
+     "price": 49,
+     "kcal": 1290
+    },
+    {
+     "name": "Chicken Parmesan",
+     "price": 28.5,
+     "kcal": 1570
+    },
+    {
+     "name": "Chicken Piccata",
+     "price": 28.5,
+     "kcal": 1820
+    },
+    {
+     "name": "Chicken Francese",
+     "price": 28.5,
+     "kcal": 1440
+    },
+    {
+     "name": "Chicken Marsala",
+     "price": 29.5,
+     "kcal": 1730
+    },
+    {
+     "name": "Center-Cut Filet Mignon",
+     "price": 46,
+     "kcal": 670
+    },
+    {
+     "name": "Bone-In Ribeye",
+     "price": 51,
+     "kcal": 1950
+    },
+    {
+     "name": "Beef Tenderloin 11 oz. Medallions",
+     "price": 44,
+     "kcal": 1000
+    },
+    {
+     "name": "Beef Tenderloin 5 oz. Medallions",
+     "price": 35,
+     "kcal": 810
+    },
+    {
+     "name": "Surf & Turf",
+     "price": 54.5,
+     "kcal": 1250
+    },
+    {
+     "name": "New York Strip",
+     "price": 56,
+     "kcal": 1230
+    },
+    {
+     "name": "Garlic Mashed Potatoes",
+     "price": 10.5,
+     "kcal": 520
+    },
+    {
+     "name": "Fresh Grilled Asparagus",
+     "price": 11,
+     "kcal": 70
+    },
+    {
+     "name": "Spaghetti Marinara",
+     "price": 11,
+     "kcal": 530
+    },
+    {
+     "name": "Roasted Garlic Broccoli",
+     "price": 10.5,
+     "kcal": 200
+    },
+    {
+     "name": "Crispy Vesuvio Potatoes",
+     "price": 11,
+     "kcal": 520
+    },
+    {
+     "name": "Spaghetti Aglio Olio",
+     "price": 11,
+     "kcal": 850
+    },
+    {
+     "name": "Chicken Parmesan (lunch)",
+     "price": 26.5,
+     "kcal": 1570
+    },
+    {
+     "name": "Chicken Francese (lunch)",
+     "price": 26.5,
+     "kcal": 1440
+    },
+    {
+     "name": "Chicken Marsala (lunch)",
+     "price": 27.5,
+     "kcal": 1730
+    },
+    {
+     "name": "Tiramisu",
+     "price": 13.5,
+     "kcal": 810
+    },
+    {
+     "name": "New York Style Cheesecake",
+     "price": 13.5,
+     "kcal": 920
+    },
+    {
+     "name": "Crème Brûlée",
+     "price": 13,
+     "kcal": 740
+    },
+    {
+     "name": "Chocolate Layered Cake",
+     "price": 13.5,
+     "kcal": 1310
+    },
+    {
+     "name": "Warm Apple Crostada",
+     "price": 13,
+     "kcal": 980
+    },
+    {
+     "name": "Vera's Lemon Cookies (6)",
+     "price": 8,
+     "kcal": 410
+    },
+    {
+     "name": "Gigi's Butter Cake",
+     "price": 13,
+     "kcal": 1210
+    },
+    {
+     "name": "Cheese Flatbread Pizza",
+     "price": 11.5,
+     "kcal": 680
+    },
+    {
+     "name": "Cheese Ravioli",
+     "price": 11.5,
+     "kcal": 340
+    },
+    {
+     "name": "Pasta",
+     "price": 10,
+     "kcal": 710
+    },
+    {
+     "name": "Lasagna",
+     "price": 11.5,
+     "kcal": 410
+    },
+    {
+     "name": "Spaghetti & Giant Meatball",
+     "price": 12.5,
+     "kcal": 740
+    },
+    {
+     "name": "Chicken Breast",
+     "price": 12.5,
+     "kcal": 450
+    },
+    {
+     "name": "Mac 'n Cheese à la Maggiano's",
+     "price": 11.5,
+     "kcal": 820
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "restaurant": "San Antonio, 17603 I-10",
+   "source": "https://www.maggianos.com/menus/17603-i-10",
+   "items": [
+    {
+     "name": "Italian Meatballs",
+     "price": 16,
+     "kcal": 1500
+    },
+    {
+     "name": "Calamari Fritté",
+     "price": 18,
+     "kcal": 880
+    },
+    {
+     "name": "Parmesan Stuffed Mushrooms",
+     "price": 15.5,
+     "kcal": 690
+    },
+    {
+     "name": "Crab Cakes",
+     "price": 21,
+     "kcal": 760
+    },
+    {
+     "name": "Zucchini Fritté",
+     "price": 16.5,
+     "kcal": 1730
+    },
+    {
+     "name": "Truffle Garlic Bread",
+     "price": 15,
+     "kcal": 930
+    },
+    {
+     "name": "Crispy Mozzarella",
+     "price": 14,
+     "kcal": 1640
+    },
+    {
+     "name": "Tomato Bruschetta",
+     "price": 12.5,
+     "kcal": 770
+    },
+    {
+     "name": "Margherita Flatbread",
+     "price": 15,
+     "kcal": 930
+    },
+    {
+     "name": "Italian Sausage Flatbread",
+     "price": 17,
+     "kcal": 1100
+    },
+    {
+     "name": "Chef's Signature Caesar, side",
+     "price": 9,
+     "kcal": 490
+    },
+    {
+     "name": "Chef's Signature Caesar, entrée",
+     "price": 18.5,
+     "kcal": 970
+    },
+    {
+     "name": "Italian Chopped Salad, side",
+     "price": 8.5,
+     "kcal": 430
+    },
+    {
+     "name": "Italian Chopped Salad, entrée",
+     "price": 17,
+     "kcal": 870
+    },
+    {
+     "name": "Maggiano's Salad, side",
+     "price": 8.5,
+     "kcal": 470
+    },
+    {
+     "name": "Maggiano's Salad, entrée",
+     "price": 16.5,
+     "kcal": 930
+    },
+    {
+     "name": "Chicken Fettuccine Alfredo",
+     "price": 26.5,
+     "kcal": 2920
+    },
+    {
+     "name": "Shrimp Fettuccine Alfredo",
+     "price": 28.5,
+     "kcal": 2760
+    },
+    {
+     "name": "Mom's Lasagna",
+     "price": 24,
+     "kcal": 1100
+    },
+    {
+     "name": "Jumbo Stuffed Shells",
+     "price": 28.5,
+     "kcal": 1240
+    },
+    {
+     "name": "Fettuccine Bolognese",
+     "price": 25,
+     "kcal": 1640
+    },
+    {
+     "name": "Rigatoni alla Vodka with Italian Sausage",
+     "price": 27,
+     "kcal": 2250
+    },
+    {
+     "name": "Rigatoni alla Vodka with Shrimp",
+     "price": 28,
+     "kcal": 2130
+    },
+    {
+     "name": "Baked Ziti",
+     "price": 24.5,
+     "kcal": 1750
+    },
+    {
+     "name": "Our Famous Rigatoni \"D\"",
+     "price": 25.5,
+     "kcal": 2360
+    },
+    {
+     "name": "Spaghetti & Meatballs",
+     "price": 24,
+     "kcal": "1760, 1930"
+    },
+    {
+     "name": "Spaghetti",
+     "price": 21,
+     "kcal": "1000, 1160"
+    },
+    {
+     "name": "Mushroom Ravioli",
+     "price": 24,
+     "kcal": 1100
+    },
+    {
+     "name": "Four-Cheese Ravioli",
+     "price": 23,
+     "kcal": 1010
+    },
+    {
+     "name": "Eggplant Parmesan",
+     "price": 23,
+     "kcal": 1920
+    },
+    {
+     "name": "Blackened Salmon with Crispy Calabrian Shrimp",
+     "price": 32.5,
+     "kcal": 1430
+    },
+    {
+     "name": "Grilled Salmon",
+     "price": 30,
+     "kcal": 810
+    },
+    {
+     "name": "Branzino Crab Imperial",
+     "price": 33.5,
+     "kcal": 1060
+    },
+    {
+     "name": "Shrimp Scampi",
+     "price": 28.5,
+     "kcal": 2350
+    },
+    {
+     "name": "Shrimp Fra Diavolo",
+     "price": 28.5,
+     "kcal": 1470
+    },
+    {
+     "name": "Chef KB's Lobster Carbonara",
+     "price": 38,
+     "kcal": 1810
+    },
+    {
+     "name": "Linguine di Mare",
+     "price": 35,
+     "kcal": 1460
+    },
+    {
+     "name": "Linguine alle Vongole",
+     "price": 26,
+     "kcal": 1500
+    },
+    {
+     "name": "Chicken Parmesan",
+     "price": 26,
+     "kcal": 1570
+    },
+    {
+     "name": "Chicken Piccata",
+     "price": 26,
+     "kcal": 1820
+    },
+    {
+     "name": "Chicken Francese",
+     "price": 26,
+     "kcal": 1440
+    },
+    {
+     "name": "Chicken Marsala",
+     "price": 27,
+     "kcal": 1730
+    },
+    {
+     "name": "Center-Cut Filet Mignon",
+     "price": 42.5,
+     "kcal": 670
+    },
+    {
+     "name": "Bone-In Ribeye",
+     "price": 48.5,
+     "kcal": 1950
+    },
+    {
+     "name": "Beef Tenderloin 11 oz. Medallions",
+     "price": 40.5,
+     "kcal": 1000
+    },
+    {
+     "name": "Beef Tenderloin 5 oz. Medallions",
+     "price": 31.5,
+     "kcal": 810
+    },
+    {
+     "name": "Garlic Mashed Potatoes",
+     "price": 9,
+     "kcal": 520
+    },
+    {
+     "name": "Fresh Grilled Asparagus",
+     "price": 9.5,
+     "kcal": 70
+    },
+    {
+     "name": "Spaghetti Marinara",
+     "price": 9.5,
+     "kcal": 530
+    },
+    {
+     "name": "Roasted Garlic Broccoli",
+     "price": 9,
+     "kcal": 200
+    },
+    {
+     "name": "Crispy Vesuvio Potatoes",
+     "price": 9.5,
+     "kcal": 520
+    },
+    {
+     "name": "Spaghetti Aglio Olio",
+     "price": 9.5,
+     "kcal": 850
+    },
+    {
+     "name": "Chicken Parmesan (lunch)",
+     "price": 24,
+     "kcal": 1570
+    },
+    {
+     "name": "Chicken Francese (lunch)",
+     "price": 24,
+     "kcal": 1440
+    },
+    {
+     "name": "Chicken Marsala (lunch)",
+     "price": 25,
+     "kcal": 1730
+    },
+    {
+     "name": "Gigi's Butter Cake",
+     "price": 11.5,
+     "kcal": 1210
+    },
+    {
+     "name": "Tiramisu",
+     "price": 12,
+     "kcal": 810
+    },
+    {
+     "name": "New York Style Cheesecake",
+     "price": 12,
+     "kcal": 920
+    },
+    {
+     "name": "Crème Brûlée",
+     "price": 11.5,
+     "kcal": 740
+    },
+    {
+     "name": "Chocolate Layered Cake",
+     "price": 12,
+     "kcal": 1310
+    },
+    {
+     "name": "Warm Apple Crostada",
+     "price": 11.5,
+     "kcal": 980
+    },
+    {
+     "name": "Vera's Lemon Cookies (6)",
+     "price": 6.5,
+     "kcal": 410
+    },
+    {
+     "name": "Cheese Flatbread Pizza",
+     "price": 10,
+     "kcal": 680
+    },
+    {
+     "name": "Cheese Ravioli with Marinara",
+     "price": 10,
+     "kcal": 340
+    },
+    {
+     "name": "Pasta",
+     "price": 9,
+     "kcal": 710
+    },
+    {
+     "name": "Lasagna with Marinara",
+     "price": 10,
+     "kcal": 410
+    },
+    {
+     "name": "Spaghetti & Giant Meatball",
+     "price": 11,
+     "kcal": 740
+    },
+    {
+     "name": "Chicken Breast",
+     "price": 11,
+     "kcal": 450
+    },
+    {
+     "name": "Mac 'n Cheese à la Maggiano's",
+     "price": 10,
+     "kcal": 820
+    },
+    {
+     "name": "Marco's Meal for Two",
+     "price": 59
+    }
+   ]
+  }
+ ]
+}
