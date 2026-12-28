@@ -4,8 +4,8 @@ description: "Pret's Christmas menu 2026 runs to the end of December: all 16 ite
 type: news
 publishedAt: "2026-11-05T06:10:00-05:00"
 updatedAt: "2026-11-29T07:24:00-05:00"
-authors: [christina-gerland]
-category: uk-canada
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["pret christmas sandwich 2026", "pret christmas menu 2026", "pret christmas baguette", "pret gingerbread latte"]
 assets:
   overlay: true

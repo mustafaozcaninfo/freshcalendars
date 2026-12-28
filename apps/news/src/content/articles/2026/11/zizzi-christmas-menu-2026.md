@@ -5,8 +5,8 @@ type: news
 dateline: "London"
 publishedAt: "2026-11-22T06:10:00-05:00"
 updatedAt: "2026-11-22T06:10:00-05:00"
-authors: [christina-gerland]
-category: uk-canada
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["zizzi christmas menu 2026", "zizzi festive menu price", "zizzi christmas set menu", "is zizzi open christmas day"]
 assets:
   overlay: true

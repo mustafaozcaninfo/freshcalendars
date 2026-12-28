@@ -4,8 +4,8 @@ description: "Denny's Thanksgiving turkey bundle orders close Nov. 25; Christmas
 type: news
 publishedAt: "2026-11-24T21:34:00-05:00"
 updatedAt: "2026-11-24T21:34:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["denny's holiday menu 2026", "dennys holiday menu", "denny's cinnamon apple crisp pancakes", "denny's turkey bundle 2026", "denny's triple play menu"]
 dateline: "Spartanburg, S.C."
 assets:

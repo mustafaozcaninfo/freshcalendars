@@ -4,8 +4,8 @@ description: "Whataburger's 2026 holiday menu has four items from $3.69 to $9.99
 type: news
 publishedAt: "2026-12-14T20:55:00-05:00"
 updatedAt: "2026-12-25T02:59:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["whataburger holiday menu 2026", "whataburger white chocolate raspberry shake", "whataburger sleigh berry whatafresher", "whataburger bacon blaze chicken price"]
 assets:
   overlay: true

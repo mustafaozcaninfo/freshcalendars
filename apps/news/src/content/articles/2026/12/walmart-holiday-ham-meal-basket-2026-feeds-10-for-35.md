@@ -4,8 +4,8 @@ description: "Walmart's Holiday Ham Meal Basket feeds 10 for $35 through Dec. 24
 type: news
 publishedAt: "2026-12-14T06:20:00-05:00"
 updatedAt: "2026-12-14T06:20:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["walmart christmas dinner 2026", "walmart holiday ham meal basket", "walmart $35 meal basket christmas", "walmart ham meal basket items"]
 dateline: "New York"
 assets:

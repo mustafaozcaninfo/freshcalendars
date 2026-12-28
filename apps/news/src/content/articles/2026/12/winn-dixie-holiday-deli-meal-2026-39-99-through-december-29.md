@@ -4,8 +4,8 @@ description: "Winn-Dixie's $39.99 heat-and-serve deli meal serves three to five 
 type: news
 publishedAt: "2026-12-19T14:41:00-05:00"
 updatedAt: "2026-12-27T03:34:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["winn dixie christmas dinner 2026", "winn dixie holiday meal 2026", "winn dixie $39.99 holiday meal", "winn dixie heat and serve meal"]
 assets:
   overlay: true

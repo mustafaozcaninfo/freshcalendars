@@ -4,8 +4,8 @@ description: "Costa Christmas menu 2026 launched 22 October in the UK and Irelan
 type: news
 publishedAt: "2026-11-04T14:56:00-05:00"
 updatedAt: "2026-11-14T17:08:00-05:00"
-authors: [christina-gerland]
-category: uk-canada
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["costa christmas menu 2026", "costa golden hazel latte", "costa ferrero rocher latte", "costa christmas drinks 2026"]
 assets:
   overlay: true

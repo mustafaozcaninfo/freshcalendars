@@ -4,8 +4,8 @@ description: "Safeway says dinners need 72 hours: order by Dec. 19 for Dec. 22 p
 type: news
 publishedAt: "2026-12-13T20:51:00-05:00"
 updatedAt: "2026-12-13T20:51:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["safeway christmas dinner 2026", "safeway holiday meals order deadline", "safeway christmas dinner order by", "tom thumb christmas dinner 2026"]
 assets:
   overlay: true

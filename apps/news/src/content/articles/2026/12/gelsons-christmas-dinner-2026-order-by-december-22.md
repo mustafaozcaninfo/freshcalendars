@@ -3,8 +3,8 @@ title: "Gelson's Christmas Dinner 2026: Order by Dec. 22, From $65"
 description: "Gelson's Christmas page says order by Dec. 22 for pickup Dec. 21-24. Dinners for 2 to 12 run $65 to $299, with price per person and a printable."
 type: news
 publishedAt: "2026-12-19T08:55:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["gelson's christmas dinner 2026", "gelsons holiday meals 2026", "gelson's prime rib dinner", "gelson's christmas order deadline"]
 assets:
   overlay: true

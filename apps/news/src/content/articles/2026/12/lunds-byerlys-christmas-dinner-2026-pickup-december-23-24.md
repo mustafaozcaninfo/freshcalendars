@@ -3,8 +3,8 @@ title: "Lunds & Byerlys Christmas Dinner 2026: $239.99, Pickup Dec. 23-24"
 description: "Lunds & Byerlys lists a Turkey Dinner for 8-10 at $239.99 with pickup Dec. 23 or 24 and no cancellations after Dec. 21. Per-person math and a printable."
 type: news
 publishedAt: "2026-12-19T14:40:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["lunds and byerlys christmas dinner 2026", "lunds byerlys holiday dinner", "lunds & byerlys turkey dinner price"]
 assets:
   overlay: true

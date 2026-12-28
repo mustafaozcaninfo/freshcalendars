@@ -4,8 +4,8 @@ description: "Aldi's Thanksgiving meal for 10 is under $39 in 2026. Compare Aldi
 type: news
 publishedAt: "2026-10-28T01:47:00-04:00"
 updatedAt: "2026-11-14T17:10:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["Thanksgiving meal deals 2026", "Aldi Thanksgiving meal 2026", "Target $30 Thanksgiving meal", "Lidl Thanksgiving basket 2026", "Sam's Club Thanksgiving meal 2026"]
 dateline: "New York"
 hero:

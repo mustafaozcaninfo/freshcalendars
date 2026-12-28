@@ -3,8 +3,8 @@ title: "Kowalski's Christmas Dinner 2026: Pickup by Noon Dec. 24"
 description: "Kowalski's holiday pickup is Dec. 23-24, 2026, with the last pickup at noon Dec. 24. Seven oven-ready mains by serving size, cutoffs and a printable."
 type: news
 publishedAt: "2026-12-19T20:41:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["kowalski's christmas dinner 2026", "kowalskis holiday menu 2026", "kowalski's christmas eve hours", "kowalski's holiday catering"]
 assets:
   overlay: true

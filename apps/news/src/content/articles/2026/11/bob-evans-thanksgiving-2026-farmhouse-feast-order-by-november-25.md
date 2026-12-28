@@ -3,8 +3,8 @@ title: "Bob Evans Thanksgiving 2026: Order Farmhouse Feast by Nov. 25"
 description: "Bob Evans Thanksgiving 2026: pre-order the Farmhouse Feast by Wed., Nov. 25; dining rooms open 8 a.m.-7 p.m. Size chooser, heat timeline, printable."
 type: news
 publishedAt: "2026-11-18T21:27:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["bob evans thanksgiving 2026", "bob evans farmhouse feast 2026", "is bob evans open on thanksgiving 2026", "bob evans thanksgiving dinner to go"]
 dateline: "New Albany, Ohio"
 assets:

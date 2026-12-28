@@ -4,8 +4,8 @@ description: "Greggs said its 2026 Christmas menu was in shop from Thursday, 22 
 type: news
 publishedAt: "2026-11-04T14:57:00-05:00"
 updatedAt: "2026-11-14T17:06:00-05:00"
-authors: [christina-gerland]
-category: uk-canada
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["greggs christmas menu 2026", "greggs festive bake 2026", "when is the greggs festive bake back", "greggs pigs under blankets toastie"]
 dateline: "London"
 assets:

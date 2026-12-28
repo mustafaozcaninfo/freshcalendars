@@ -5,8 +5,8 @@ type: news
 dateline: "London"
 publishedAt: "2026-11-23T18:37:00-05:00"
 updatedAt: "2026-11-23T18:37:00-05:00"
-authors: [christina-gerland]
-category: uk-canada
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["ember inns christmas menu 2026", "ember inns christmas day menu", "ember inns boxing day menu", "ember inns breakfast with santa"]
 assets:
   overlay: true

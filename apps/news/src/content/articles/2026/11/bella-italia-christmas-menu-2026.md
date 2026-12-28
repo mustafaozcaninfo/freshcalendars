@@ -5,8 +5,8 @@ type: news
 dateline: "London"
 publishedAt: "2026-11-22T07:19:00-05:00"
 updatedAt: "2026-11-22T07:19:00-05:00"
-authors: [christina-gerland]
-category: uk-canada
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["bella italia christmas menu 2026", "bella italia christmas day 2026", "bella italia bottomless carbonara", "bella italia christmas menu price"]
 assets:
   overlay: true

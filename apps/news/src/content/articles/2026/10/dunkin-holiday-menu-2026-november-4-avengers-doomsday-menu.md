@@ -4,8 +4,8 @@ description: "Dunkin' holiday menu 2026 started Wednesday, Nov. 4, with the Aven
 type: news
 publishedAt: "2026-10-29T15:52:00-04:00"
 updatedAt: "2026-12-09T03:20:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["Dunkin holiday menu 2026", "Dunkin Avengers Doomsday menu", "Dunkin November 4 2026", "when does Dunkin holiday menu come out"]
 dateline: "Boston"
 assets:
