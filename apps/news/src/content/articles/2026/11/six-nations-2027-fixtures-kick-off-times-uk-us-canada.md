@@ -1,9 +1,9 @@
 ---
 title: "Six Nations 2027 Fixtures: Opens Feb. 5, Kick-Offs in ET"
-description: "Six Nations 2027 opens Fri., Feb. 5 with Ireland v England at 3:10 p.m. ET. All 15 matches with kick-off times in UK, ET and PT time, plus a printable."
+description: "Six Nations 2027 opens Fri., Feb. 5 with Ireland v England at 3:10 p.m. ET. Fixtures timetable for all 15 matches in UK, ET and PT, plus a free PDF."
 type: news
 publishedAt: "2026-11-02T06:00:00-05:00"
-updatedAt: "2026-12-10T11:25:00-05:00"
+updatedAt: "2026-12-28T03:25:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["six nations 2027 fixtures", "six nations 2027 schedule", "six nations 2027 kick off times", "six nations 2027 dates"]
@@ -36,7 +36,7 @@ faq:
   - q: "Is the French home venue confirmed?"
     a: "Yes. The Stade de France's own ticket pages list both France v Wales on Sat., Feb. 6, 2027 and France v Scotland on Sun., Feb. 21, 2027 at the Stade de France. The pages give no kick-off times."
   - q: "When is the 2027 Women's Six Nations?"
-    a: "It starts Sat., Apr. 10, 2027 with Scotland v Ireland at Murrayfield and ends Sat., May 15, 2027, Planet Rugby reported."
+    a: "It runs from Sat., Apr. 10 to Sat., May 15, 2027, Planet Rugby reported. Italy v France at 12:30 p.m. UK time (7:30 a.m. ET) is the first of three matches on Apr. 10."
 sources:
   - title: "2027 Guinness Men's Six Nations"
     url: "https://scottishrugby.org/2027-guinness-mens-six-nations/"
@@ -84,6 +84,13 @@ sources:
   - title: "Scotland v Ireland, 2027 Guinness Women's Six Nations"
     url: "https://scottishrugby.org/matches/internationals/2027-guinness-womens-six-nations/2026-27/scotland-v-ireland-6/"
     publisher: "Scottish Rugby"
+  - title: "Five Rounds Of 'Super Saturdays' Confirmed For 2027 Guinness Women's Six Nations"
+    url: "https://www.irishrugby.ie/2026/05/13/five-rounds-of-super-saturdays-confirmed-for-2027-guinness-womens-six-nations/"
+    publisher: "Irish Rugby Football Union (IRFU)"
+    date: "2026-05-13"
+  - title: "2027 Guinness Women's Six Nations"
+    url: "https://scottishrugby.org/2027-guinness-womens-six-nations/"
+    publisher: "Scottish Rugby"
 internalLinks:
   - href: "/february-calendars.html"
     label: "February 2027 printable calendar"
@@ -98,7 +105,8 @@ assets:
   printable:
     slug: six-nations-2027-fixtures-kick-off-times
     group: six-nations-2027
-    title: "Six Nations 2027 Fixtures and Kick-Off Times"
+    noKit: "List sheet first published Nov. 2, before kits; retitled only, since kit data needs source quotes not on file for this update"
+    title: "Six Nations 2027 Fixtures Timetable"
     subtitle: "All 15 men's matches, Feb. 5 to Mar. 13, 2027, in UK time (GMT) and Eastern Time (ET)"
     columns: ["Date and match", "UK time / ET"]
     layout: list
@@ -123,8 +131,8 @@ assets:
     description: "A one-page list of all 15 Six Nations 2027 men's matches with UK and Eastern Time kick-offs and space for your predictions."
     alt: "Six Nations 2027 fixture list with 15 matches in UK time and Eastern Time and a predictions area"
 downloads:
-  - group: "Six Nations 2027 Fixtures and Kick-Off Times printables"
-    title: "Six Nations 2027 Fixtures and Kick-Off Times"
+  - group: "Six Nations 2027 Fixtures Timetable printables"
+    title: "Six Nations 2027 Fixtures Timetable"
     description: "A one-page list of all 15 Six Nations 2027 men's matches with UK and Eastern Time kick-offs and space for your predictions."
     preview: ../../../../assets/news/six-nations-2027/six-nations-2027-fixtures-kick-off-times.png
     alt: "Six Nations 2027 fixture list with 15 matches in UK time and Eastern Time and a predictions area"
@@ -204,8 +212,8 @@ The 2027 broadcasters in the United States and Canada are not yet announced in t
 
 ## When is the 2027 Women's Six Nations?
 
-Planet Rugby reported on May 13, 2026 that the women's championship starts on Sat., Apr. 10, 2027 and ends on Sat., May 15, 2027. Scottish Rugby lists the opening match as Scotland v Ireland at Murrayfield. The round dates are Apr. 10, Apr. 17, Apr. 24, May 8 and May 15, with each round's three matches on the same Saturday. We have no kick-off times for the women's matches.
+Planet Rugby reported on May 13, 2026 that the women's championship starts on Sat., Apr. 10, 2027 and ends on Sat., May 15, 2027. The round dates are Apr. 10, Apr. 17, Apr. 24, May 8 and May 15, with each round's three matches on the same Saturday. Italy v France comes first on Apr. 10 at 12:30 p.m. UK time (7:30 a.m. ET, our conversion), and Scotland v Ireland at Murrayfield is at 5:00 p.m. the same day. All 15 kick-offs are in our [Women's Six Nations 2027 fixtures](/news/womens-six-nations-2027-fixtures-kick-off-times/) story.
 
-## Free Six Nations 2027 fixture list to print
+## Free Six Nations 2027 fixtures timetable to print
 
-Our printable lists all 15 men's matches with UK and Eastern Time kick-offs and a lined area for your predictions. For more rugby dates, see our [Nations Championship November 2026 fixtures](/news/nations-championship-rugby-november-2026-fixtures-kick-off-times-uk-us/) story, and for other winter sport on North American clocks, the [World Juniors 2027 game times](/news/world-juniors-2027-schedule-canada-usa-game-times-printable/). Key dates for the month are in our [February 2027 calendar with holidays and key dates](/news/february-2027-calendar-printable/).
+The printable Six Nations 2027 Fixtures Timetable is a free PDF of all 15 men's matches with UK and Eastern Time kick-offs and a lined area for your predictions. For more rugby dates, see our [Nations Championship November 2026 fixtures](/news/nations-championship-rugby-november-2026-fixtures-kick-off-times-uk-us/) story, and for other winter sport on North American clocks, the [World Juniors 2027 game times](/news/world-juniors-2027-schedule-canada-usa-game-times-printable/). Key dates for the month are in our [February 2027 calendar with holidays and key dates](/news/february-2027-calendar-printable/).
