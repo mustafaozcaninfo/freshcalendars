@@ -223,4 +223,4 @@ For other holiday parades, see our [Macy's Thanksgiving Day Parade TV schedule](
 
 ## Free Rose Parade week 2027 printable
 
-The one-page PDF covers Bandfest show times, the street closures, the parade, Floatfest hours and the Texas vs. Wake Forest kickoff, with sources noted. Mark them on your [December 2026 printable calendar](/december-calendars.html) and [January 2027 printable calendar](/january-calendars.html).
+The one-page PDF covers Bandfest show times, the street closures, the parade, Floatfest hours and the Texas vs. Wake Forest kickoff, checked against its sources on Dec. 28, 2026. Mark the dates on your [December 2026 printable calendar](/december-calendars.html) and [January 2027 printable calendar](/january-calendars.html).
