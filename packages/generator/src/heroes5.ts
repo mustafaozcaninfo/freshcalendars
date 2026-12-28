@@ -1160,6 +1160,12 @@ export const PUZZLE_HEROES: [string, string, string, string, string, string, str
   ["nyt-pips-hints-answers-january-8-2027", "pips", "#1e293b", "#c4b5fd", "Pips · Fri., Jan. 8, 2027", "Pips hints today", "Hints for Easy, Medium and Hard, placements at the end.", "nyt-pips-january-8-a"],
   ["nyt-spelling-bee-hints-answers-january-8-2027", "bee", "#1c1917", "#86efac", "Spelling Bee · Fri., Jan. 8, 2027", "Spelling Bee hints", "Hint grid and two-letter list first, the word list at the end.", "nyt-bee-january-8-a"],
   ["contexto-answer-hints-january-1-2027-1566", "contexto", "#1f0f2a", "#fde68a", "Contexto #1566 · Fri., Jan. 1, 2027", "Contexto hints", "Close words and hints first, the secret word only at the end.", "contexto-january-1-a"],
+  ["wordle-hint-answer-today-january-9-2027-2030", "wordle", "#121213", "#a5f3fc", "Wordle #2030 · Sat., Jan. 9, 2027", "Wordle hints today", "Clues from gentle to strong, the answer only at the end.", "wordle-january-9-a"],
+  ["nyt-connections-hints-answers-january-9-2027-1308", "connections", "#1e1a3a", "#fdba74", "Connections #1308 · Sat., Jan. 9, 2027", "Connections hints", "Two hints for every group first, answers only at the end.", "nyt-connections-january-9-a"],
+  ["nyt-strands-hints-answers-january-9-2027-1042", "strands", "#0f2f3a", "#86efac", "Strands #1042 · Sat., Jan. 9, 2027", "Strands hints today", "Spangram and theme-word hints first, answers at the end.", "nyt-strands-january-9-a"],
+  ["nyt-pips-hints-answers-january-9-2027", "pips", "#1e293b", "#fca5a5", "Pips · Sat., Jan. 9, 2027", "Pips hints today", "Hints for Easy, Medium and Hard, placements at the end.", "nyt-pips-january-9-a"],
+  ["nyt-spelling-bee-hints-answers-january-9-2027", "bee", "#1c1917", "#fde68a", "Spelling Bee · Sat., Jan. 9, 2027", "Spelling Bee hints", "Hint grid and two-letter list first, the word list at the end.", "nyt-bee-january-9-a"],
+  ["contexto-answer-hints-january-2-2027-1567", "contexto", "#1f0f2a", "#a5f3fc", "Contexto #1567 · Sat., Jan. 2, 2027", "Contexto hints", "Close words and hints first, the secret word only at the end.", "contexto-january-2-a"],
 ];
 
 export async function buildHeroes5(only?: string): Promise<void> {
