@@ -1,6 +1,6 @@
 # Microsoft Clarity (generated, do not edit)
 
-Read 2026-12-27T09:16 UTC from the Clarity Data Export API, last 24 hours (UTC). Sessions are Clarity's; bot sessions are counted apart. Heatmaps and recordings are in the Clarity dashboard. Source: `scripts/news-clarity.mjs`, daily.
+Read 2026-12-28T09:15 UTC from the Clarity Data Export API, last 24 hours (UTC). Sessions are Clarity's; bot sessions are counted apart. Heatmaps and recordings are in the Clarity dashboard. Source: `scripts/news-clarity.mjs`, daily.
 
 ## By page
 
@@ -8,271 +8,271 @@ Read 2026-12-27T09:16 UTC from the Clarity Data Export API, last 24 hours (UTC).
 
 | Url | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| /news/asda-christmas-opening-hours-2026-boxing-day/ | 133 | 4.51 | 95.49 | 6 | 6 |
-| /news/sports-on-tv-today-december-26-2026/ | 117 | 5.98 | 94.02 | 7 | 7 |
-| /news/barnes-and-noble-after-christmas-sale-2026-50-off-hardcovers-december-27/ | 117 | 4.27 | 95.73 | 5 | 7 |
-| /news/boots-christmas-opening-hours-2026-boxing-day/ | 103 | 1.94 | 98.06 | 2 | 2 |
-| /news/mands-christmas-opening-hours-2026-boxing-day/ | 92 | 4.35 | 95.65 | 4 | 4 |
-| /news/hobby-lobby-christmas-clearance-2026/ | 62 | 4.84 | 95.16 | 3 | 4 |
-| /news/costco-canada-holiday-hours-2026-boxing-day-december-26/ | 38 | 2.63 | 97.37 | 1 | 1 |
-| /news/spengler-cup-2026-schedule-game-times-davos/ | 34 | 8.82 | 91.18 | 3 | 3 |
-| /news/john-lewis-christmas-opening-hours-2026/ | 29 | 3.45 | 96.55 | 1 | 1 |
-| / | 23 | 4.35 | 95.65 | 1 | 1 |
-| /news/nyt-connections-hints-answers-december-27-2026-1295/ | 22 | 4.55 | 95.45 | 1 | 2 |
-| /news/iceland-christmas-opening-hours-2026-boxing-day/ | 21 | 0 | 100 | 0 | 0 |
-| /news/co-op-christmas-opening-hours-2026-boxing-day/ | 14 | 0 | 100 | 0 | 0 |
-| /news/costco-savings-book-december-21-january-18-2027/?utm_source=chatgpt.com | 13 | 7.69 | 92.31 | 1 | 1 |
-| /news/ikea-uk-christmas-opening-hours-2026-boxing-day/ | 13 | 0 | 100 | 0 | 0 |
-| /news/nyt-strands-hints-answers-december-27-2026-1029/ | 12 | 0 | 100 | 0 | 0 |
-| /news/kwanzaa-2026-dates-seven-principles-calendar-printable/ | 11 | 18.18 | 81.82 | 2 | 4 |
-| /news/home-alone-on-tv-2026-freeform-abc-schedule/ | 11 | 9.09 | 90.91 | 1 | 1 |
-| https://shop.freshcalendars.com/ | 11 | 9.09 | 90.91 | 1 | 1 |
-| /news/nyt-crossword-answers-december-26-2026/ | 10 | 10 | 90 | 1 | 1 |
-| /news/ikea-canada-holiday-hours-2026/ | 10 | 0 | 100 | 0 | 0 |
-| /news/the-gyle-edinburgh-christmas-opening-hours-2026/ | 10 | 0 | 100 | 0 | 0 |
-| /january-calendars.html | 10 | 0 | 100 | 0 | 0 |
-| /printable-yearly-calendar.html | 10 | 0 | 100 | 0 | 0 |
-| https://shop.freshcalendars.com/brands/eva-s-gift-universe | 9 | 0 | 100 | 0 | 0 |
+| /news/barnes-and-noble-after-christmas-sale-2026-50-off-hardcovers-december-27/ | 91 | 2.20 | 97.80 | 2 | 2 |
+| /news/asda-christmas-opening-hours-2026-boxing-day/ | 78 | 8.97 | 91.03 | 7 | 14 |
+| /news/mands-christmas-opening-hours-2026-boxing-day/ | 56 | 7.14 | 92.86 | 4 | 5 |
+| /news/boots-christmas-opening-hours-2026-boxing-day/ | 49 | 8.16 | 91.84 | 4 | 4 |
+| /news/hobby-lobby-christmas-clearance-2026/ | 49 | 18.37 | 81.63 | 9 | 9 |
+| / | 35 | 0 | 100 | 0 | 0 |
+| /january-calendars.html | 28 | 14.29 | 85.71 | 4 | 4 |
+| /news/john-lewis-christmas-opening-hours-2026/ | 28 | 0 | 100 | 0 | 0 |
+| /news/nyt-connections-hints-answers-december-28-2026-1296/ | 26 | 3.85 | 96.15 | 1 | 1 |
+| /news/nyt-crossword-answers-december-27-2026/ | 19 | 10.53 | 89.47 | 2 | 2 |
+| https://shop.freshcalendars.com/categories | 17 | 0 | 100 | 0 | 0 |
+| /news/chino-valley-unified-calendar-2027-28-first-day-august-9/ | 17 | 0 | 100 | 0 | 0 |
+| https://shop.freshcalendars.com/ | 13 | 7.69 | 92.31 | 1 | 1 |
+| /news/new-years-eve-tv-2026-specials-schedule/ | 12 | 33.33 | 66.67 | 4 | 5 |
+| /news/ikea-uk-christmas-opening-hours-2026-boxing-day/ | 12 | 0 | 100 | 0 | 0 |
+| /news/first-day-hikes-2027-state-parks/ | 11 | 0 | 100 | 0 | 0 |
+| /printable-yearly-calendar.html | 11 | 0 | 100 | 0 | 0 |
+| /news/planets-visible-december-2026-night-sky-calendar-geminids-solstice/ | 11 | 9.09 | 90.91 | 1 | 1 |
+| /news/spengler-cup-2026-schedule-game-times-davos/ | 11 | 0 | 100 | 0 | 0 |
+| /news/sports-on-tv-today-december-27-2026/ | 10 | 10 | 90 | 1 | 1 |
+| /january-calendars.html?year=2027&style=color-modern&paper=letter&start=sunday | 10 | 0 | 100 | 0 | 0 |
+| /news/nyt-pips-hints-answers-december-28-2026/ | 10 | 0 | 100 | 0 | 0 |
+| /news/costco-savings-book-december-21-january-18-2027/ | 9 | 0 | 100 | 0 | 0 |
+| https://shop.freshcalendars.com/brands/zicoto | 9 | 0 | 100 | 0 | 0 |
+| /news/ | 8 | 0 | 100 | 0 | 0 |
 
 #### ExcessiveScroll
 
 | Url | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| /news/asda-christmas-opening-hours-2026-boxing-day/ | 133 | 0 | 100 | 0 | 0 |
-| /news/sports-on-tv-today-december-26-2026/ | 117 | 0 | 100 | 0 | 0 |
-| /news/barnes-and-noble-after-christmas-sale-2026-50-off-hardcovers-december-27/ | 117 | 0 | 100 | 0 | 0 |
-| /news/boots-christmas-opening-hours-2026-boxing-day/ | 103 | 0 | 100 | 0 | 0 |
-| /news/mands-christmas-opening-hours-2026-boxing-day/ | 92 | 0 | 100 | 0 | 0 |
-| /news/hobby-lobby-christmas-clearance-2026/ | 62 | 0 | 100 | 0 | 0 |
-| /news/costco-canada-holiday-hours-2026-boxing-day-december-26/ | 38 | 0 | 100 | 0 | 0 |
-| /news/spengler-cup-2026-schedule-game-times-davos/ | 34 | 0 | 100 | 0 | 0 |
-| /news/john-lewis-christmas-opening-hours-2026/ | 29 | 0 | 100 | 0 | 0 |
-| / | 23 | 0 | 100 | 0 | 0 |
-| /news/nyt-connections-hints-answers-december-27-2026-1295/ | 22 | 0 | 100 | 0 | 0 |
-| /news/iceland-christmas-opening-hours-2026-boxing-day/ | 21 | 0 | 100 | 0 | 0 |
-| /news/co-op-christmas-opening-hours-2026-boxing-day/ | 14 | 0 | 100 | 0 | 0 |
-| /news/costco-savings-book-december-21-january-18-2027/?utm_source=chatgpt.com | 13 | 0 | 100 | 0 | 0 |
-| /news/ikea-uk-christmas-opening-hours-2026-boxing-day/ | 13 | 0 | 100 | 0 | 0 |
-| /news/nyt-strands-hints-answers-december-27-2026-1029/ | 12 | 0 | 100 | 0 | 0 |
-| /news/kwanzaa-2026-dates-seven-principles-calendar-printable/ | 11 | 0 | 100 | 0 | 0 |
-| /news/home-alone-on-tv-2026-freeform-abc-schedule/ | 11 | 0 | 100 | 0 | 0 |
-| https://shop.freshcalendars.com/ | 11 | 0 | 100 | 0 | 0 |
-| /news/nyt-crossword-answers-december-26-2026/ | 10 | 0 | 100 | 0 | 0 |
-| /news/ikea-canada-holiday-hours-2026/ | 10 | 0 | 100 | 0 | 0 |
-| /news/the-gyle-edinburgh-christmas-opening-hours-2026/ | 10 | 0 | 100 | 0 | 0 |
-| /january-calendars.html | 10 | 0 | 100 | 0 | 0 |
-| /printable-yearly-calendar.html | 10 | 0 | 100 | 0 | 0 |
-| https://shop.freshcalendars.com/brands/eva-s-gift-universe | 9 | 0 | 100 | 0 | 0 |
+| /news/barnes-and-noble-after-christmas-sale-2026-50-off-hardcovers-december-27/ | 91 | 0 | 100 | 0 | 0 |
+| /news/asda-christmas-opening-hours-2026-boxing-day/ | 78 | 0 | 100 | 0 | 0 |
+| /news/mands-christmas-opening-hours-2026-boxing-day/ | 56 | 0 | 100 | 0 | 0 |
+| /news/boots-christmas-opening-hours-2026-boxing-day/ | 49 | 0 | 100 | 0 | 0 |
+| /news/hobby-lobby-christmas-clearance-2026/ | 49 | 0 | 100 | 0 | 0 |
+| / | 35 | 0 | 100 | 0 | 0 |
+| /january-calendars.html | 28 | 0 | 100 | 0 | 0 |
+| /news/john-lewis-christmas-opening-hours-2026/ | 28 | 0 | 100 | 0 | 0 |
+| /news/nyt-connections-hints-answers-december-28-2026-1296/ | 26 | 0 | 100 | 0 | 0 |
+| /news/nyt-crossword-answers-december-27-2026/ | 19 | 0 | 100 | 0 | 0 |
+| https://shop.freshcalendars.com/categories | 17 | 0 | 100 | 0 | 0 |
+| /news/chino-valley-unified-calendar-2027-28-first-day-august-9/ | 17 | 0 | 100 | 0 | 0 |
+| https://shop.freshcalendars.com/ | 13 | 0 | 100 | 0 | 0 |
+| /news/new-years-eve-tv-2026-specials-schedule/ | 12 | 0 | 100 | 0 | 0 |
+| /news/ikea-uk-christmas-opening-hours-2026-boxing-day/ | 12 | 0 | 100 | 0 | 0 |
+| /news/first-day-hikes-2027-state-parks/ | 11 | 0 | 100 | 0 | 0 |
+| /printable-yearly-calendar.html | 11 | 0 | 100 | 0 | 0 |
+| /news/planets-visible-december-2026-night-sky-calendar-geminids-solstice/ | 11 | 0 | 100 | 0 | 0 |
+| /news/spengler-cup-2026-schedule-game-times-davos/ | 11 | 0 | 100 | 0 | 0 |
+| /news/sports-on-tv-today-december-27-2026/ | 10 | 0 | 100 | 0 | 0 |
+| /january-calendars.html?year=2027&style=color-modern&paper=letter&start=sunday | 10 | 0 | 100 | 0 | 0 |
+| /news/nyt-pips-hints-answers-december-28-2026/ | 10 | 0 | 100 | 0 | 0 |
+| /news/costco-savings-book-december-21-january-18-2027/ | 9 | 0 | 100 | 0 | 0 |
+| https://shop.freshcalendars.com/brands/zicoto | 9 | 0 | 100 | 0 | 0 |
+| /news/ | 8 | 0 | 100 | 0 | 0 |
 
 #### RageClickCount
 
 | Url | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| /news/asda-christmas-opening-hours-2026-boxing-day/ | 133 | 0 | 100 | 0 | 0 |
-| /news/sports-on-tv-today-december-26-2026/ | 117 | 0 | 100 | 0 | 0 |
-| /news/barnes-and-noble-after-christmas-sale-2026-50-off-hardcovers-december-27/ | 117 | 0 | 100 | 0 | 0 |
-| /news/boots-christmas-opening-hours-2026-boxing-day/ | 103 | 0 | 100 | 0 | 0 |
-| /news/mands-christmas-opening-hours-2026-boxing-day/ | 92 | 0 | 100 | 0 | 0 |
-| /news/hobby-lobby-christmas-clearance-2026/ | 62 | 0 | 100 | 0 | 0 |
-| /news/costco-canada-holiday-hours-2026-boxing-day-december-26/ | 38 | 0 | 100 | 0 | 0 |
-| /news/spengler-cup-2026-schedule-game-times-davos/ | 34 | 0 | 100 | 0 | 0 |
-| /news/john-lewis-christmas-opening-hours-2026/ | 29 | 0 | 100 | 0 | 0 |
-| / | 23 | 0 | 100 | 0 | 0 |
-| /news/nyt-connections-hints-answers-december-27-2026-1295/ | 22 | 0 | 100 | 0 | 0 |
-| /news/iceland-christmas-opening-hours-2026-boxing-day/ | 21 | 0 | 100 | 0 | 0 |
-| /news/co-op-christmas-opening-hours-2026-boxing-day/ | 14 | 0 | 100 | 0 | 0 |
-| /news/costco-savings-book-december-21-january-18-2027/?utm_source=chatgpt.com | 13 | 0 | 100 | 0 | 0 |
-| /news/ikea-uk-christmas-opening-hours-2026-boxing-day/ | 13 | 0 | 100 | 0 | 0 |
-| /news/nyt-strands-hints-answers-december-27-2026-1029/ | 12 | 0 | 100 | 0 | 0 |
-| /news/kwanzaa-2026-dates-seven-principles-calendar-printable/ | 11 | 0 | 100 | 0 | 0 |
-| /news/home-alone-on-tv-2026-freeform-abc-schedule/ | 11 | 0 | 100 | 0 | 0 |
-| https://shop.freshcalendars.com/ | 11 | 0 | 100 | 0 | 0 |
-| /news/nyt-crossword-answers-december-26-2026/ | 10 | 0 | 100 | 0 | 0 |
-| /news/ikea-canada-holiday-hours-2026/ | 10 | 0 | 100 | 0 | 0 |
-| /news/the-gyle-edinburgh-christmas-opening-hours-2026/ | 10 | 0 | 100 | 0 | 0 |
-| /january-calendars.html | 10 | 0 | 100 | 0 | 0 |
-| /printable-yearly-calendar.html | 10 | 0 | 100 | 0 | 0 |
-| https://shop.freshcalendars.com/brands/eva-s-gift-universe | 9 | 0 | 100 | 0 | 0 |
+| /news/barnes-and-noble-after-christmas-sale-2026-50-off-hardcovers-december-27/ | 91 | 0 | 100 | 0 | 0 |
+| /news/asda-christmas-opening-hours-2026-boxing-day/ | 78 | 0 | 100 | 0 | 0 |
+| /news/mands-christmas-opening-hours-2026-boxing-day/ | 56 | 0 | 100 | 0 | 0 |
+| /news/boots-christmas-opening-hours-2026-boxing-day/ | 49 | 0 | 100 | 0 | 0 |
+| /news/hobby-lobby-christmas-clearance-2026/ | 49 | 0 | 100 | 0 | 0 |
+| / | 35 | 0 | 100 | 0 | 0 |
+| /january-calendars.html | 28 | 0 | 100 | 0 | 0 |
+| /news/john-lewis-christmas-opening-hours-2026/ | 28 | 0 | 100 | 0 | 0 |
+| /news/nyt-connections-hints-answers-december-28-2026-1296/ | 26 | 0 | 100 | 0 | 0 |
+| /news/nyt-crossword-answers-december-27-2026/ | 19 | 0 | 100 | 0 | 0 |
+| https://shop.freshcalendars.com/categories | 17 | 0 | 100 | 0 | 0 |
+| /news/chino-valley-unified-calendar-2027-28-first-day-august-9/ | 17 | 0 | 100 | 0 | 0 |
+| https://shop.freshcalendars.com/ | 13 | 0 | 100 | 0 | 0 |
+| /news/new-years-eve-tv-2026-specials-schedule/ | 12 | 0 | 100 | 0 | 0 |
+| /news/ikea-uk-christmas-opening-hours-2026-boxing-day/ | 12 | 0 | 100 | 0 | 0 |
+| /news/first-day-hikes-2027-state-parks/ | 11 | 0 | 100 | 0 | 0 |
+| /printable-yearly-calendar.html | 11 | 0 | 100 | 0 | 0 |
+| /news/planets-visible-december-2026-night-sky-calendar-geminids-solstice/ | 11 | 0 | 100 | 0 | 0 |
+| /news/spengler-cup-2026-schedule-game-times-davos/ | 11 | 0 | 100 | 0 | 0 |
+| /news/sports-on-tv-today-december-27-2026/ | 10 | 0 | 100 | 0 | 0 |
+| /january-calendars.html?year=2027&style=color-modern&paper=letter&start=sunday | 10 | 0 | 100 | 0 | 0 |
+| /news/nyt-pips-hints-answers-december-28-2026/ | 10 | 0 | 100 | 0 | 0 |
+| /news/costco-savings-book-december-21-january-18-2027/ | 9 | 0 | 100 | 0 | 0 |
+| https://shop.freshcalendars.com/brands/zicoto | 9 | 0 | 100 | 0 | 0 |
+| /news/ | 8 | 0 | 100 | 0 | 0 |
 
 #### QuickbackClick
 
 | Url | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| /news/asda-christmas-opening-hours-2026-boxing-day/ | 133 | 0 | 100 | 0 | 0 |
-| /news/sports-on-tv-today-december-26-2026/ | 117 | 0 | 100 | 0 | 0 |
-| /news/barnes-and-noble-after-christmas-sale-2026-50-off-hardcovers-december-27/ | 117 | 0.85 | 99.15 | 1 | 1 |
-| /news/boots-christmas-opening-hours-2026-boxing-day/ | 103 | 0 | 100 | 0 | 0 |
-| /news/mands-christmas-opening-hours-2026-boxing-day/ | 92 | 0 | 100 | 0 | 0 |
-| /news/hobby-lobby-christmas-clearance-2026/ | 62 | 0 | 100 | 0 | 0 |
-| /news/costco-canada-holiday-hours-2026-boxing-day-december-26/ | 38 | 0 | 100 | 0 | 0 |
-| /news/spengler-cup-2026-schedule-game-times-davos/ | 34 | 2.94 | 97.06 | 1 | 1 |
-| /news/john-lewis-christmas-opening-hours-2026/ | 29 | 0 | 100 | 0 | 0 |
-| / | 23 | 4.35 | 95.65 | 1 | 1 |
-| /news/nyt-connections-hints-answers-december-27-2026-1295/ | 22 | 4.55 | 95.45 | 1 | 1 |
-| /news/iceland-christmas-opening-hours-2026-boxing-day/ | 21 | 0 | 100 | 0 | 0 |
-| /news/co-op-christmas-opening-hours-2026-boxing-day/ | 14 | 0 | 100 | 0 | 0 |
-| /news/costco-savings-book-december-21-january-18-2027/?utm_source=chatgpt.com | 13 | 0 | 100 | 0 | 0 |
-| /news/ikea-uk-christmas-opening-hours-2026-boxing-day/ | 13 | 0 | 100 | 0 | 0 |
-| /news/nyt-strands-hints-answers-december-27-2026-1029/ | 12 | 0 | 100 | 0 | 0 |
-| /news/kwanzaa-2026-dates-seven-principles-calendar-printable/ | 11 | 9.09 | 90.91 | 2 | 2 |
-| /news/home-alone-on-tv-2026-freeform-abc-schedule/ | 11 | 0 | 100 | 0 | 0 |
-| https://shop.freshcalendars.com/ | 11 | 9.09 | 90.91 | 1 | 1 |
-| /news/nyt-crossword-answers-december-26-2026/ | 10 | 0 | 100 | 0 | 0 |
-| /news/ikea-canada-holiday-hours-2026/ | 10 | 20 | 80 | 2 | 2 |
-| /news/the-gyle-edinburgh-christmas-opening-hours-2026/ | 10 | 0 | 100 | 0 | 0 |
-| /january-calendars.html | 10 | 0 | 100 | 0 | 0 |
-| /printable-yearly-calendar.html | 10 | 0 | 100 | 0 | 0 |
-| https://shop.freshcalendars.com/brands/eva-s-gift-universe | 9 | 0 | 100 | 0 | 0 |
+| /news/barnes-and-noble-after-christmas-sale-2026-50-off-hardcovers-december-27/ | 91 | 0 | 100 | 0 | 0 |
+| /news/asda-christmas-opening-hours-2026-boxing-day/ | 78 | 0 | 100 | 0 | 0 |
+| /news/mands-christmas-opening-hours-2026-boxing-day/ | 56 | 0 | 100 | 0 | 0 |
+| /news/boots-christmas-opening-hours-2026-boxing-day/ | 49 | 0 | 100 | 0 | 0 |
+| /news/hobby-lobby-christmas-clearance-2026/ | 49 | 0 | 100 | 0 | 0 |
+| / | 35 | 11.43 | 88.57 | 4 | 4 |
+| /january-calendars.html | 28 | 0 | 100 | 0 | 0 |
+| /news/john-lewis-christmas-opening-hours-2026/ | 28 | 0 | 100 | 0 | 0 |
+| /news/nyt-connections-hints-answers-december-28-2026-1296/ | 26 | 15.38 | 84.62 | 5 | 5 |
+| /news/nyt-crossword-answers-december-27-2026/ | 19 | 5.26 | 94.74 | 1 | 1 |
+| https://shop.freshcalendars.com/categories | 17 | 5.88 | 94.12 | 1 | 1 |
+| /news/chino-valley-unified-calendar-2027-28-first-day-august-9/ | 17 | 0 | 100 | 0 | 0 |
+| https://shop.freshcalendars.com/ | 13 | 30.77 | 69.23 | 4 | 4 |
+| /news/new-years-eve-tv-2026-specials-schedule/ | 12 | 0 | 100 | 0 | 0 |
+| /news/ikea-uk-christmas-opening-hours-2026-boxing-day/ | 12 | 0 | 100 | 0 | 0 |
+| /news/first-day-hikes-2027-state-parks/ | 11 | 9.09 | 90.91 | 1 | 1 |
+| /printable-yearly-calendar.html | 11 | 18.18 | 81.82 | 3 | 3 |
+| /news/planets-visible-december-2026-night-sky-calendar-geminids-solstice/ | 11 | 0 | 100 | 0 | 0 |
+| /news/spengler-cup-2026-schedule-game-times-davos/ | 11 | 0 | 100 | 0 | 0 |
+| /news/sports-on-tv-today-december-27-2026/ | 10 | 0 | 100 | 0 | 0 |
+| /january-calendars.html?year=2027&style=color-modern&paper=letter&start=sunday | 10 | 0 | 100 | 0 | 0 |
+| /news/nyt-pips-hints-answers-december-28-2026/ | 10 | 0 | 100 | 0 | 0 |
+| /news/costco-savings-book-december-21-january-18-2027/ | 9 | 0 | 100 | 0 | 0 |
+| https://shop.freshcalendars.com/brands/zicoto | 9 | 0 | 100 | 0 | 0 |
+| /news/ | 8 | 0 | 100 | 0 | 0 |
 
 #### ScriptErrorCount
 
 | Url | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| /news/asda-christmas-opening-hours-2026-boxing-day/ | 133 | 0 | 100 | 0 | 0 |
-| /news/sports-on-tv-today-december-26-2026/ | 117 | 0 | 100 | 0 | 0 |
-| /news/barnes-and-noble-after-christmas-sale-2026-50-off-hardcovers-december-27/ | 117 | 0 | 100 | 0 | 0 |
-| /news/boots-christmas-opening-hours-2026-boxing-day/ | 103 | 0 | 100 | 0 | 0 |
-| /news/mands-christmas-opening-hours-2026-boxing-day/ | 92 | 0 | 100 | 0 | 0 |
-| /news/hobby-lobby-christmas-clearance-2026/ | 62 | 1.61 | 98.39 | 1 | 2 |
-| /news/costco-canada-holiday-hours-2026-boxing-day-december-26/ | 38 | 0 | 100 | 0 | 0 |
-| /news/spengler-cup-2026-schedule-game-times-davos/ | 34 | 0 | 100 | 0 | 0 |
-| /news/john-lewis-christmas-opening-hours-2026/ | 29 | 0 | 100 | 0 | 0 |
-| / | 23 | 0 | 100 | 0 | 0 |
-| /news/nyt-connections-hints-answers-december-27-2026-1295/ | 22 | 0 | 100 | 0 | 0 |
-| /news/iceland-christmas-opening-hours-2026-boxing-day/ | 21 | 0 | 100 | 0 | 0 |
-| /news/co-op-christmas-opening-hours-2026-boxing-day/ | 14 | 0 | 100 | 0 | 0 |
-| /news/costco-savings-book-december-21-january-18-2027/?utm_source=chatgpt.com | 13 | 0 | 100 | 0 | 0 |
-| /news/ikea-uk-christmas-opening-hours-2026-boxing-day/ | 13 | 0 | 100 | 0 | 0 |
-| /news/nyt-strands-hints-answers-december-27-2026-1029/ | 12 | 0 | 100 | 0 | 0 |
-| /news/kwanzaa-2026-dates-seven-principles-calendar-printable/ | 11 | 0 | 100 | 0 | 0 |
-| /news/home-alone-on-tv-2026-freeform-abc-schedule/ | 11 | 0 | 100 | 0 | 0 |
-| https://shop.freshcalendars.com/ | 11 | 0 | 100 | 0 | 0 |
-| /news/nyt-crossword-answers-december-26-2026/ | 10 | 0 | 100 | 0 | 0 |
-| /news/ikea-canada-holiday-hours-2026/ | 10 | 0 | 100 | 0 | 0 |
-| /news/the-gyle-edinburgh-christmas-opening-hours-2026/ | 10 | 0 | 100 | 0 | 0 |
-| /january-calendars.html | 10 | 0 | 100 | 0 | 0 |
-| /printable-yearly-calendar.html | 10 | 0 | 100 | 0 | 0 |
-| https://shop.freshcalendars.com/brands/eva-s-gift-universe | 9 | 0 | 100 | 0 | 0 |
+| /news/barnes-and-noble-after-christmas-sale-2026-50-off-hardcovers-december-27/ | 91 | 2.20 | 97.80 | 2 | 6 |
+| /news/asda-christmas-opening-hours-2026-boxing-day/ | 78 | 0 | 100 | 0 | 0 |
+| /news/mands-christmas-opening-hours-2026-boxing-day/ | 56 | 1.79 | 98.21 | 1 | 2 |
+| /news/boots-christmas-opening-hours-2026-boxing-day/ | 49 | 0 | 100 | 0 | 0 |
+| /news/hobby-lobby-christmas-clearance-2026/ | 49 | 4.08 | 95.92 | 2 | 9 |
+| / | 35 | 0 | 100 | 0 | 0 |
+| /january-calendars.html | 28 | 0 | 100 | 0 | 0 |
+| /news/john-lewis-christmas-opening-hours-2026/ | 28 | 0 | 100 | 0 | 0 |
+| /news/nyt-connections-hints-answers-december-28-2026-1296/ | 26 | 0 | 100 | 0 | 0 |
+| /news/nyt-crossword-answers-december-27-2026/ | 19 | 0 | 100 | 0 | 0 |
+| https://shop.freshcalendars.com/categories | 17 | 0 | 100 | 0 | 0 |
+| /news/chino-valley-unified-calendar-2027-28-first-day-august-9/ | 17 | 0 | 100 | 0 | 0 |
+| https://shop.freshcalendars.com/ | 13 | 0 | 100 | 0 | 0 |
+| /news/new-years-eve-tv-2026-specials-schedule/ | 12 | 0 | 100 | 0 | 0 |
+| /news/ikea-uk-christmas-opening-hours-2026-boxing-day/ | 12 | 0 | 100 | 0 | 0 |
+| /news/first-day-hikes-2027-state-parks/ | 11 | 0 | 100 | 0 | 0 |
+| /printable-yearly-calendar.html | 11 | 0 | 100 | 0 | 0 |
+| /news/planets-visible-december-2026-night-sky-calendar-geminids-solstice/ | 11 | 0 | 100 | 0 | 0 |
+| /news/spengler-cup-2026-schedule-game-times-davos/ | 11 | 0 | 100 | 0 | 0 |
+| /news/sports-on-tv-today-december-27-2026/ | 10 | 0 | 100 | 0 | 0 |
+| /january-calendars.html?year=2027&style=color-modern&paper=letter&start=sunday | 10 | 0 | 100 | 0 | 0 |
+| /news/nyt-pips-hints-answers-december-28-2026/ | 10 | 0 | 100 | 0 | 0 |
+| /news/costco-savings-book-december-21-january-18-2027/ | 9 | 0 | 100 | 0 | 0 |
+| https://shop.freshcalendars.com/brands/zicoto | 9 | 0 | 100 | 0 | 0 |
+| /news/ | 8 | 0 | 100 | 0 | 0 |
 
 #### ErrorClickCount
 
 | Url | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| /news/asda-christmas-opening-hours-2026-boxing-day/ | 133 | 0 | 100 | 0 | 0 |
-| /news/sports-on-tv-today-december-26-2026/ | 117 | 0 | 100 | 0 | 0 |
-| /news/barnes-and-noble-after-christmas-sale-2026-50-off-hardcovers-december-27/ | 117 | 0 | 100 | 0 | 0 |
-| /news/boots-christmas-opening-hours-2026-boxing-day/ | 103 | 0 | 100 | 0 | 0 |
-| /news/mands-christmas-opening-hours-2026-boxing-day/ | 92 | 0 | 100 | 0 | 0 |
-| /news/hobby-lobby-christmas-clearance-2026/ | 62 | 0 | 100 | 0 | 0 |
-| /news/costco-canada-holiday-hours-2026-boxing-day-december-26/ | 38 | 0 | 100 | 0 | 0 |
-| /news/spengler-cup-2026-schedule-game-times-davos/ | 34 | 0 | 100 | 0 | 0 |
-| /news/john-lewis-christmas-opening-hours-2026/ | 29 | 0 | 100 | 0 | 0 |
-| / | 23 | 0 | 100 | 0 | 0 |
-| /news/nyt-connections-hints-answers-december-27-2026-1295/ | 22 | 0 | 100 | 0 | 0 |
-| /news/iceland-christmas-opening-hours-2026-boxing-day/ | 21 | 0 | 100 | 0 | 0 |
-| /news/co-op-christmas-opening-hours-2026-boxing-day/ | 14 | 0 | 100 | 0 | 0 |
-| /news/costco-savings-book-december-21-january-18-2027/?utm_source=chatgpt.com | 13 | 0 | 100 | 0 | 0 |
-| /news/ikea-uk-christmas-opening-hours-2026-boxing-day/ | 13 | 0 | 100 | 0 | 0 |
-| /news/nyt-strands-hints-answers-december-27-2026-1029/ | 12 | 0 | 100 | 0 | 0 |
-| /news/kwanzaa-2026-dates-seven-principles-calendar-printable/ | 11 | 0 | 100 | 0 | 0 |
-| /news/home-alone-on-tv-2026-freeform-abc-schedule/ | 11 | 0 | 100 | 0 | 0 |
-| https://shop.freshcalendars.com/ | 11 | 0 | 100 | 0 | 0 |
-| /news/nyt-crossword-answers-december-26-2026/ | 10 | 0 | 100 | 0 | 0 |
-| /news/ikea-canada-holiday-hours-2026/ | 10 | 0 | 100 | 0 | 0 |
-| /news/the-gyle-edinburgh-christmas-opening-hours-2026/ | 10 | 0 | 100 | 0 | 0 |
-| /january-calendars.html | 10 | 0 | 100 | 0 | 0 |
-| /printable-yearly-calendar.html | 10 | 0 | 100 | 0 | 0 |
-| https://shop.freshcalendars.com/brands/eva-s-gift-universe | 9 | 0 | 100 | 0 | 0 |
+| /news/barnes-and-noble-after-christmas-sale-2026-50-off-hardcovers-december-27/ | 91 | 0 | 100 | 0 | 0 |
+| /news/asda-christmas-opening-hours-2026-boxing-day/ | 78 | 0 | 100 | 0 | 0 |
+| /news/mands-christmas-opening-hours-2026-boxing-day/ | 56 | 0 | 100 | 0 | 0 |
+| /news/boots-christmas-opening-hours-2026-boxing-day/ | 49 | 0 | 100 | 0 | 0 |
+| /news/hobby-lobby-christmas-clearance-2026/ | 49 | 0 | 100 | 0 | 0 |
+| / | 35 | 0 | 100 | 0 | 0 |
+| /january-calendars.html | 28 | 0 | 100 | 0 | 0 |
+| /news/john-lewis-christmas-opening-hours-2026/ | 28 | 0 | 100 | 0 | 0 |
+| /news/nyt-connections-hints-answers-december-28-2026-1296/ | 26 | 0 | 100 | 0 | 0 |
+| /news/nyt-crossword-answers-december-27-2026/ | 19 | 0 | 100 | 0 | 0 |
+| https://shop.freshcalendars.com/categories | 17 | 0 | 100 | 0 | 0 |
+| /news/chino-valley-unified-calendar-2027-28-first-day-august-9/ | 17 | 0 | 100 | 0 | 0 |
+| https://shop.freshcalendars.com/ | 13 | 0 | 100 | 0 | 0 |
+| /news/new-years-eve-tv-2026-specials-schedule/ | 12 | 0 | 100 | 0 | 0 |
+| /news/ikea-uk-christmas-opening-hours-2026-boxing-day/ | 12 | 0 | 100 | 0 | 0 |
+| /news/first-day-hikes-2027-state-parks/ | 11 | 0 | 100 | 0 | 0 |
+| /printable-yearly-calendar.html | 11 | 0 | 100 | 0 | 0 |
+| /news/planets-visible-december-2026-night-sky-calendar-geminids-solstice/ | 11 | 0 | 100 | 0 | 0 |
+| /news/spengler-cup-2026-schedule-game-times-davos/ | 11 | 0 | 100 | 0 | 0 |
+| /news/sports-on-tv-today-december-27-2026/ | 10 | 0 | 100 | 0 | 0 |
+| /january-calendars.html?year=2027&style=color-modern&paper=letter&start=sunday | 10 | 0 | 100 | 0 | 0 |
+| /news/nyt-pips-hints-answers-december-28-2026/ | 10 | 0 | 100 | 0 | 0 |
+| /news/costco-savings-book-december-21-january-18-2027/ | 9 | 0 | 100 | 0 | 0 |
+| https://shop.freshcalendars.com/brands/zicoto | 9 | 0 | 100 | 0 | 0 |
+| /news/ | 8 | 0 | 100 | 0 | 0 |
 
 #### ScrollDepth
 
 | Url | averageScrollDepth |
 |---|---:|
-| /news/cpkc-holiday-train-2026-schedule-stops-times/#downloads | 100 |
-| https://shop.freshcalendars.com/products/sonicore-carbon-fiber-pickleball-set-of-2-16mm-4- | 100 |
-| /news/verizon-black-friday-2026-deals-iphone-18-pro-galaxy-s26/ | 99 |
-| /news/noon-years-eve-2026-kids-countdown-printable-events/ | 99 |
-| /news/working-days-2027-business-days-by-month-federal-nyse/ | 97 |
-| /when-is/new-years-eve/ | 97 |
-| https://shop.freshcalendars.com/articles/franklincovey-planner-alternatives | 94 |
-| /news/new-years-rockin-eve-2027-time-hosts-abc-disney-plus/#google_vignette | 93 |
-| https://shop.freshcalendars.com/products/sthyton-55-inch-farmhouse-desk-file-drawer-for-a4 | 92 |
-| https://shop.freshcalendars.com/contact | 92 |
-| /news/cabot-circus-christmas-opening-hours-2026/?googsrc=ai-uk | 90 |
-| /news/cpkc-holiday-train-2026-schedule-stops-times/#google_vignette | 89 |
-| /news/new-years-rockin-eve-2027-time-hosts-abc-disney-plus/ | 88.50 |
-| /news/cherokee-county-school-district-calendar-2026-27-breaks/ | 86 |
-| /news/ramadan-2027-calendar-dates-timetable/ | 84.50 |
-| /news/bicester-village-christmas-opening-hours-2026/?googsrc=ai-uk#downloads | 84 |
-| /printable-monday-start-calendar.html?year=2027&style=classic-bw&paper=letter&start=monday | 81 |
-| /news/seasons-2027-equinox-solstice-dates-times/#google_vignette | 81 |
-| https://shop.freshcalendars.com/products/guasslee-extra-large-wall-calendar-2027-2028-wate | 81 |
-| https://shop.freshcalendars.com/products/penstar-enote-mini-7-8-in-e-ink-tablet-64gb-6500m | 79 |
-| /news/52-week-money-challenge-2027-printable/#52-week-challenge-chart-2027-with-dates | 79 |
-| https://shop.freshcalendars.com/categories/christian-planners | 77 |
-| /news/nyt-crossword-answers-december-24-2026/ | 77 |
-| /news/nyt-pips-hints-answers-december-26-2026/?googsrc=ai-uk#pz-answer | 77 |
-| https://shop.freshcalendars.com/categories/weekly-planners | 76 |
+| /page/terms-of-use/ | 100 |
+| https://shop.freshcalendars.com/products/lord-of-the-rings-2027-wall-calendar-12x12-in-sun | 100 |
+| /calendar-tools/ | 100 |
+| /page/advertising/ | 100 |
+| /news/target-holiday-deals-december-13-24-2026/ | 100 |
+| https://shop.freshcalendars.com/products/2027-2028-wall-calendar-18-months-jan-2027-jun-20 | 100 |
+| /news/ncaa-division-ii-iii-football-playoffs-second-round-november-28-2026/ | 99 |
+| /news/christmas-movie-bingo-2026-printable-cards/#google_vignette | 97.50 |
+| /news/anytime-fitness-1-enrollment-fee-deal-through-january-31-2027/#downloads | 94 |
+| https://shop.freshcalendars.com/products/family-games-advent-calendar-2026-24-games-ages-6 | 92 |
+| /news/new-years-rockin-eve-2027-time-hosts-abc-disney-plus/#google_vignette | 91 |
+| https://shop.freshcalendars.com/products/2027-planner-8-5-x-11-weekly-monthly-calendar-boo | 90 |
+| /news/whataburger-holiday-menu-2026-bacon-blaze-sleigh-berry-prices/ | 90 |
+| https://shop.freshcalendars.com/products/opalee-7-in-senior-day-clock-remote-weekday-and-d | 86.33 |
+| https://shop.freshcalendars.com/products/2027-weekly-and-monthly-planner-a5-6-3-x-8-4-in | 85 |
+| /news/noon-years-eve-2026-kids-countdown-printable-events/ | 84 |
+| /news/nyt-crossword-answers-december-20-2026/#pz-answer | 82.50 |
+| /news/iceland-christmas-opening-hours-2026-boxing-day/#google_vignette | 82 |
+| /news/cpkc-holiday-train-2026-schedule-stops-times/ | 76 |
+| https://shop.freshcalendars.com/products/viewzio-32-in-digital-calendar-fhd-touchscreen-ch | 74 |
+| https://shop.freshcalendars.com/categories/mini-wall-calendars?sort=title | 72 |
+| /news/nyt-pips-hints-answers-december-28-2026/#pz-answer | 72 |
+| /news/guildford-town-centre-holiday-hours-2026/ | 72 |
+| /news/contexto-answer-hints-december-28-2026-1562/ | 71 |
+| /news/lunar-new-year-2027-year-of-the-goat/ | 70.67 |
 
 #### Traffic
 
 | Url | totalSessionCount | totalBotSessionCount | distinctUserCount | pagesPerSessionPercentage |
 |---|---:|---:|---:|---:|
-| /news/asda-christmas-opening-hours-2026-boxing-day/ | 133 | 13 | 133 | 1 |
-| /news/sports-on-tv-today-december-26-2026/ | 117 | 9 | 111 | 1.14 |
-| /news/barnes-and-noble-after-christmas-sale-2026-50-off-hardcovers-december-27/ | 117 | 1 | 110 | 1.11 |
-| /news/boots-christmas-opening-hours-2026-boxing-day/ | 103 | 10 | 103 | 1 |
-| /news/mands-christmas-opening-hours-2026-boxing-day/ | 92 | 4 | 92 | 1 |
-| /news/hobby-lobby-christmas-clearance-2026/ | 62 | 5 | 59 | 1.03 |
-| /news/costco-canada-holiday-hours-2026-boxing-day-december-26/ | 38 | 0 | 36 | 1.03 |
-| /news/spengler-cup-2026-schedule-game-times-davos/ | 34 | 0 | 30 | 1.15 |
-| /news/john-lewis-christmas-opening-hours-2026/ | 29 | 0 | 29 | 1 |
-| /news/iceland-christmas-opening-hours-2026-boxing-day/ | 21 | 1 | 21 | 1 |
-| /news/costco-savings-book-december-21-january-18-2027/?utm_source=chatgpt.com | 13 | 0 | 13 | 1.15 |
-| /news/ikea-uk-christmas-opening-hours-2026-boxing-day/ | 13 | 0 | 13 | 1 |
-| /news/nyt-strands-hints-answers-december-27-2026-1029/ | 12 | 1 | 12 | 1.17 |
-| /news/kwanzaa-2026-dates-seven-principles-calendar-printable/ | 11 | 0 | 10 | 1.55 |
-| https://shop.freshcalendars.com/ | 11 | 16 | 11 | 2.91 |
-| /news/home-alone-on-tv-2026-freeform-abc-schedule/ | 11 | 0 | 11 | 1 |
-| /news/ikea-canada-holiday-hours-2026/ | 10 | 0 | 9 | 1.40 |
-| /news/nyt-crossword-answers-december-26-2026/ | 10 | 1 | 9 | 1.10 |
-| /news/the-gyle-edinburgh-christmas-opening-hours-2026/ | 10 | 0 | 10 | 1 |
-| /january-calendars.html | 10 | 4 | 10 | 2.60 |
-| /printable-yearly-calendar.html | 10 | 5 | 10 | 1.70 |
-| https://shop.freshcalendars.com/brands/eva-s-gift-universe | 9 | 0 | 9 | 1 |
-| /news/planets-visible-december-2026-night-sky-calendar-geminids-solstice/ | 9 | 0 | 9 | 1.11 |
-| /news/primark-christmas-opening-hours-2026-boxing-day/ | 8 | 4 | 8 | 1 |
-| /news/brent-cross-christmas-opening-hours-2026/ | 8 | 0 | 8 | 1 |
+| /news/barnes-and-noble-after-christmas-sale-2026-50-off-hardcovers-december-27/ | 91 | 2 | 86 | 1.11 |
+| /news/asda-christmas-opening-hours-2026-boxing-day/ | 78 | 9 | 78 | 1 |
+| /news/mands-christmas-opening-hours-2026-boxing-day/ | 56 | 13 | 56 | 1.02 |
+| /news/boots-christmas-opening-hours-2026-boxing-day/ | 49 | 8 | 49 | 1 |
+| /news/hobby-lobby-christmas-clearance-2026/ | 49 | 1 | 47 | 1.20 |
+| /news/john-lewis-christmas-opening-hours-2026/ | 28 | 0 | 28 | 1 |
+| /january-calendars.html | 28 | 5 | 28 | 4.46 |
+| /news/nyt-connections-hints-answers-december-28-2026-1296/ | 26 | 3 | 25 | 1.85 |
+| /news/nyt-crossword-answers-december-27-2026/ | 19 | 0 | 18 | 1.32 |
+| https://shop.freshcalendars.com/categories | 17 | 0 | 17 | 1.12 |
+| /news/chino-valley-unified-calendar-2027-28-first-day-august-9/ | 17 | 3 | 17 | 1 |
+| https://shop.freshcalendars.com/ | 13 | 1 | 12 | 4.38 |
+| /news/new-years-eve-tv-2026-specials-schedule/ | 12 | 1 | 12 | 1.17 |
+| /news/ikea-uk-christmas-opening-hours-2026-boxing-day/ | 12 | 0 | 12 | 1 |
+| /news/first-day-hikes-2027-state-parks/ | 11 | 0 | 11 | 1.55 |
+| /printable-yearly-calendar.html | 11 | 4 | 11 | 3.45 |
+| /news/planets-visible-december-2026-night-sky-calendar-geminids-solstice/ | 11 | 0 | 11 | 1.09 |
+| /news/spengler-cup-2026-schedule-game-times-davos/ | 11 | 1 | 11 | 1.18 |
+| /news/nyt-pips-hints-answers-december-28-2026/ | 10 | 0 | 10 | 1.20 |
+| /news/sports-on-tv-today-december-27-2026/ | 10 | 0 | 8 | 1.10 |
+| /january-calendars.html?year=2027&style=color-modern&paper=letter&start=sunday | 10 | 4 | 10 | 8.40 |
+| /news/costco-savings-book-december-21-january-18-2027/ | 9 | 0 | 9 | 2.11 |
+| https://shop.freshcalendars.com/brands/zicoto | 9 | 0 | 9 | 1 |
+| /news/primark-christmas-opening-hours-2026-boxing-day/ | 8 | 2 | 8 | 1 |
+| https://shop.freshcalendars.com/categories/digital-wall-calendars | 8 | 0 | 7 | 4.25 |
 
 #### EngagementTime
 
 | Url | totalTime | activeTime |
 |---|---:|---:|
-| /news/nyt-midi-crossword-answers-december-25-2026/ | 87,071 | 76 |
-| https://shop.freshcalendars.com/products/outdoor-digital-wall-clock-20-inch-ip65-led-time- | 1,840 | 15 |
-| /news/uk-rail-engineering-works-march-6-7-2027-euston/?googsrc=ai-uk#google_vignette | 1,641 | 21 |
-| /news/old-navy-christmas-delivery-2026-priority-order-by-december-22/ | 1,577 | 0 |
-| /news/nyt-strands-hints-answers-december-22-2026-1024/ | 1,513 | 37 |
-| /news/nyt-midi-crossword-answers-december-24-2026/ | 1,272 | 69 |
-| https://shop.freshcalendars.com/products/poprun-2027-daily-planner-one-page-per-day-5-75-x | 1,252 | 7 |
-| /news/brewers-world-series-parade-2026-friday-october-30-time-route-rally/ | 1,181 | 44 |
-| /news/dufferin-mall-holiday-hours-2026/ | 1,086 | 32 |
-| /news/calendar-quarters-2027-q1-q4-dates-days/ | 1,059 | 13 |
-| https://shop.freshcalendars.com/articles/best-pocket-calendars | 990 | 8 |
-| /news/nfl-week-16-schedule-2026-printable-pick-em-sheet-game-times/ | 890 | 5 |
-| /news/kwanzaa-2026-dates-seven-principles-calendar-printable/#google_vignette | 845 | 1 |
-| https://shop.freshcalendars.com/categories | 816 | 209 |
-| /news/tgl-2027-schedule-dates-times-december-27-opener/ | 801 | 801 |
-| /news/world-juniors-2027-schedule-canada-usa-game-times-printable/#free-world-juniors-2027 | 786 | 168 |
-| /news/liverpool-fixtures-january-2027-kick-off-times-tv/ | 786 | 43 |
-| https://shop.freshcalendars.com/products/blue-sky-rachel-parcell-peony-2027-daily-and-mont | 650 | 0 |
-| /news/flemings-gift-card-deal-2026-20-bonus-card-through-december-31/ | 648 | 74 |
-| /news/liquor-mart-holiday-hours-2026/ | 634 | 73 |
-| /news/wegmans-christmas-dinner-2026-ham-dinner-for-12-under-60/ | 627 | 625 |
-| /news/buffalo-wild-wings-gift-card-deal-2026-10-bonus-through-december-31/ | 619 | 95 |
-| /news/is-cvs-open-christmas-day-2026-christmas-eve-hours/ | 613 | 25 |
-| https://shop.freshcalendars.com/products/bezend-2027-weekly-monthly-planner-a5-dot-grid-12 | 578 | 2 |
-| /news/chantry-place-norwich-christmas-opening-hours-2026/#google_vignette | 567 | 167 |
+| /news/cinemark-gift-card-deal-2026-5-bonus-with-40-through-december-31/ | 2,036 | 52 |
+| /news/printables/ | 1,092 | 16 |
+| /news/2027-habit-tracker-printable/ | 1,032 | 165 |
+| /news/glasgow-fort-christmas-opening-hours-2026/ | 958 | 104 |
+| /news/premiership-rugby-january-2027-fixtures-kick-off-times-tv/ | 922 | 26 |
+| https://shop.freshcalendars.com/products/alolg-10-1-inch-digital-calendar-no-subscription- | 868 | 23 |
+| /news/panera-holiday-menu-2026-peppermint-pistachio-white-mocha-snowman-cup/ | 835 | 81 |
+| /news/nyt-pips-hints-answers-december-27-2026/ | 829 | 285 |
+| /news/nyt-crossword-answers-december-17-2026/ | 793 | 570 |
+| https://shop.freshcalendars.com/products/hoocen-15-6-inch-magnetic-digital-calendar-no-sub | 787 | 16 |
+| /news/st-davids-cardiff-christmas-opening-hours-2026/ | 782 | 40 |
+| https://shop.freshcalendars.com/products/notsu-undated-daily-planner-notebook-8-5-x-11-in- | 769 | 10 |
+| /news/celebration-in-the-oaks-2026-hours-tickets-closed-nights/ | 693 | 65 |
+| https://shop.freshcalendars.com/products/2027-daily-planner-a5-one-page-per-day-8am-8pm-ha | 588 | 5 |
+| https://shop.freshcalendars.com/products/2027-lined-hourly-vertical-planner-jan-to-dec-spi | 560 | 67 |
+| https://shop.freshcalendars.com/products/2027-daily-planner-one-page-per-day-a5-8-5-x-6-in | 560 | 27 |
+| /news/nfl-playoff-schedule-2027-wild-card-divisional-championship-super-bowl-lxi/ | 558 | 119 |
+| https://shop.freshcalendars.com/products/2027-weekly-planner-pen-holder-large-8-5-x-12-in- | 550 | 317 |
+| /news/nyt-crossword-answers-december-20-2026/#pz-answer | 535 | 535 |
+| https://shop.freshcalendars.com/products/bloom-daily-planners-2027-hourly-planner-8-5-x-11 | 502 | 203 |
+| https://shop.freshcalendars.com/articles/best-desk-calendars | 481 | 36 |
+| https://shop.freshcalendars.com/products/topps-match-attax-26-27-card-advent-calendar-96-c | 464 | 10 |
+| https://shop.freshcalendars.com/categories/vertical-weekly-planners?utm_source=chatgpt.com | 452 | 16 |
+| /news/halifax-shopping-centre-holiday-hours-2026/ | 441 | 142 |
+| https://shop.freshcalendars.com/products/2027-planner-8-5-x-11-weekly-monthly-calendar-boo | 423 | 423 |
 
 ## By channel
 
@@ -280,91 +280,91 @@ Read 2026-12-27T09:16 UTC from the Clarity Data Export API, last 24 hours (UTC).
 
 | Channel | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| OrganicSearch | 1,109 | 4.96 | 95.04 | 55 | 71 |
-| Other | 569 | 3.34 | 96.66 | 19 | 24 |
-| Referral | 289 | 3.11 | 96.89 | 9 | 16 |
-| AiPlatform | 156 | 3.21 | 96.79 | 5 | 8 |
-| Direct | 97 | 1.03 | 98.97 | 1 | 1 |
+| OrganicSearch | 768 | 6.51 | 93.49 | 50 | 66 |
+| Other | 665 | 2.26 | 97.74 | 15 | 18 |
+| AiPlatform | 169 | 0 | 100 | 0 | 0 |
+| Referral | 155 | 5.16 | 94.84 | 8 | 8 |
+| Direct | 113 | 1.77 | 98.23 | 3 | 3 |
 
 #### ExcessiveScroll
 
 | Channel | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| OrganicSearch | 1,109 | 0 | 100 | 0 | 0 |
-| Other | 569 | 0 | 100 | 0 | 0 |
-| Referral | 289 | 0 | 100 | 0 | 0 |
-| AiPlatform | 156 | 0 | 100 | 0 | 0 |
-| Direct | 97 | 0 | 100 | 0 | 0 |
+| OrganicSearch | 768 | 0 | 100 | 0 | 0 |
+| Other | 665 | 0 | 100 | 0 | 0 |
+| AiPlatform | 169 | 0 | 100 | 0 | 0 |
+| Referral | 155 | 0 | 100 | 0 | 0 |
+| Direct | 113 | 0 | 100 | 0 | 0 |
 
 #### RageClickCount
 
 | Channel | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| OrganicSearch | 1,109 | 0 | 100 | 0 | 0 |
-| Other | 569 | 0 | 100 | 0 | 0 |
-| Referral | 289 | 0 | 100 | 0 | 0 |
-| AiPlatform | 156 | 0 | 100 | 0 | 0 |
-| Direct | 97 | 0 | 100 | 0 | 0 |
+| OrganicSearch | 768 | 0 | 100 | 0 | 0 |
+| Other | 665 | 0 | 100 | 0 | 0 |
+| AiPlatform | 169 | 0 | 100 | 0 | 0 |
+| Referral | 155 | 0 | 100 | 0 | 0 |
+| Direct | 113 | 0 | 100 | 0 | 0 |
 
 #### QuickbackClick
 
 | Channel | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| OrganicSearch | 1,109 | 2.34 | 97.66 | 30 | 30 |
-| Other | 569 | 1.23 | 98.77 | 7 | 7 |
-| Referral | 289 | 1.38 | 98.62 | 4 | 4 |
-| AiPlatform | 156 | 8.33 | 91.67 | 19 | 19 |
-| Direct | 97 | 6.19 | 93.81 | 6 | 6 |
+| OrganicSearch | 768 | 3.91 | 96.09 | 32 | 32 |
+| Other | 665 | 3.01 | 96.99 | 21 | 21 |
+| AiPlatform | 169 | 8.28 | 91.72 | 15 | 15 |
+| Referral | 155 | 1.29 | 98.71 | 2 | 2 |
+| Direct | 113 | 16.81 | 83.19 | 31 | 31 |
 
 #### ScriptErrorCount
 
 | Channel | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| OrganicSearch | 1,109 | 0.36 | 99.64 | 4 | 8 |
-| Other | 569 | 0 | 100 | 0 | 0 |
-| Referral | 289 | 0.35 | 99.65 | 1 | 1 |
-| AiPlatform | 156 | 0 | 100 | 0 | 0 |
-| Direct | 97 | 0 | 100 | 0 | 0 |
+| OrganicSearch | 768 | 0.65 | 99.35 | 6 | 16 |
+| Other | 665 | 0.15 | 99.85 | 1 | 4 |
+| AiPlatform | 169 | 0 | 100 | 0 | 0 |
+| Referral | 155 | 0.65 | 99.35 | 1 | 5 |
+| Direct | 113 | 0 | 100 | 0 | 0 |
 
 #### ErrorClickCount
 
 | Channel | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| OrganicSearch | 1,109 | 0 | 100 | 0 | 0 |
-| Other | 569 | 0 | 100 | 0 | 0 |
-| Referral | 289 | 0 | 100 | 0 | 0 |
-| AiPlatform | 156 | 0 | 100 | 0 | 0 |
-| Direct | 97 | 0 | 100 | 0 | 0 |
+| OrganicSearch | 768 | 0 | 100 | 0 | 0 |
+| Other | 665 | 0 | 100 | 0 | 0 |
+| AiPlatform | 169 | 0 | 100 | 0 | 0 |
+| Referral | 155 | 0 | 100 | 0 | 0 |
+| Direct | 113 | 0 | 100 | 0 | 0 |
 
 #### ScrollDepth
 
 | Channel | averageScrollDepth |
 |---|---:|
-| OrganicSearch | 25.22 |
-| Referral | 20.57 |
-| Direct | 17.10 |
-| Other | 15.22 |
-| AiPlatform | 14.43 |
+| OrganicSearch | 27.04 |
+| Referral | 23.57 |
+| Direct | 17.57 |
+| Other | 15.18 |
+| AiPlatform | 14.27 |
 
 #### Traffic
 
 | Channel | totalSessionCount | totalBotSessionCount | distinctUserCount | pagesPerSessionPercentage |
 |---|---:|---:|---:|---:|
-| OrganicSearch | 1,109 | 56 | 1,072 | 1.16 |
-| Other | 569 | 540 | 550 | 1.09 |
-| Referral | 289 | 3 | 271 | 1.08 |
-| AiPlatform | 156 | 1 | 150 | 1.47 |
-| Direct | 97 | 9 | 94 | 2.66 |
+| OrganicSearch | 768 | 44 | 739 | 1.36 |
+| Other | 665 | 241 | 640 | 1.30 |
+| AiPlatform | 169 | 0 | 165 | 1.47 |
+| Referral | 155 | 5 | 148 | 1.13 |
+| Direct | 113 | 0 | 102 | 3.99 |
 
 #### EngagementTime
 
 | Channel | totalTime | activeTime |
 |---|---:|---:|
-| Other | 223 | 27 |
-| OrganicSearch | 98 | 49 |
-| Direct | 83 | 27 |
-| Referral | 71 | 41 |
-| AiPlatform | 68 | 25 |
+| Direct | 151 | 35 |
+| OrganicSearch | 93 | 52 |
+| AiPlatform | 85 | 29 |
+| Referral | 65 | 37 |
+| Other | 56 | 21 |
 
 ## By device
 
@@ -372,72 +372,80 @@ Read 2026-12-27T09:16 UTC from the Clarity Data Export API, last 24 hours (UTC).
 
 | Device | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| Mobile | 1,279 | 3.99 | 96.01 | 52 | 73 |
-| PC | 708 | 3.53 | 96.47 | 25 | 34 |
-| Tablet | 165 | 7.27 | 92.73 | 12 | 13 |
+| Mobile | 951 | 3.26 | 96.74 | 31 | 38 |
+| PC | 695 | 5.18 | 94.82 | 37 | 48 |
+| Tablet | 124 | 6.45 | 93.55 | 8 | 9 |
+| Other | 6 | 0 | 100 | 0 | 0 |
 
 #### ExcessiveScroll
 
 | Device | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| Mobile | 1,279 | 0 | 100 | 0 | 0 |
-| PC | 708 | 0 | 100 | 0 | 0 |
-| Tablet | 165 | 0 | 100 | 0 | 0 |
+| Mobile | 951 | 0 | 100 | 0 | 0 |
+| PC | 695 | 0 | 100 | 0 | 0 |
+| Tablet | 124 | 0 | 100 | 0 | 0 |
+| Other | 6 | 0 | 100 | 0 | 0 |
 
 #### RageClickCount
 
 | Device | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| Mobile | 1,279 | 0 | 100 | 0 | 0 |
-| PC | 708 | 0 | 100 | 0 | 0 |
-| Tablet | 165 | 0 | 100 | 0 | 0 |
+| Mobile | 951 | 0 | 100 | 0 | 0 |
+| PC | 695 | 0 | 100 | 0 | 0 |
+| Tablet | 124 | 0 | 100 | 0 | 0 |
+| Other | 6 | 0 | 100 | 0 | 0 |
 
 #### QuickbackClick
 
 | Device | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| Mobile | 1,279 | 3.21 | 96.79 | 50 | 50 |
-| PC | 708 | 1.27 | 98.73 | 11 | 11 |
-| Tablet | 165 | 2.42 | 97.58 | 5 | 5 |
+| Mobile | 951 | 4.52 | 95.48 | 55 | 55 |
+| PC | 695 | 3.45 | 96.55 | 41 | 41 |
+| Tablet | 124 | 4.03 | 95.97 | 5 | 5 |
+| Other | 6 | 0 | 100 | 0 | 0 |
 
 #### ScriptErrorCount
 
 | Device | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| Mobile | 1,279 | 0.23 | 99.77 | 3 | 5 |
-| PC | 708 | 0.28 | 99.72 | 2 | 4 |
-| Tablet | 165 | 0 | 100 | 0 | 0 |
+| Mobile | 951 | 0.21 | 99.79 | 2 | 8 |
+| PC | 695 | 0.72 | 99.28 | 6 | 17 |
+| Tablet | 124 | 0 | 100 | 0 | 0 |
+| Other | 6 | 0 | 100 | 0 | 0 |
 
 #### ErrorClickCount
 
 | Device | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| Mobile | 1,279 | 0 | 100 | 0 | 0 |
-| PC | 708 | 0 | 100 | 0 | 0 |
-| Tablet | 165 | 0 | 100 | 0 | 0 |
+| Mobile | 951 | 0 | 100 | 0 | 0 |
+| PC | 695 | 0 | 100 | 0 | 0 |
+| Tablet | 124 | 0 | 100 | 0 | 0 |
+| Other | 6 | 0 | 100 | 0 | 0 |
 
 #### ScrollDepth
 
 | Device | averageScrollDepth |
 |---|---:|
-| Tablet | 27.53 |
-| PC | 23.93 |
-| Mobile | 18.21 |
+| Tablet | 30.25 |
+| PC | 21.76 |
+| Mobile | 18.39 |
+| Other | 8.67 |
 
 #### Traffic
 
 | Device | totalSessionCount | totalBotSessionCount | distinctUserCount | pagesPerSessionPercentage |
 |---|---:|---:|---:|---:|
-| Mobile | 1,279 | 216 | 1,226 | 1.16 |
-| PC | 708 | 152 | 687 | 1.11 |
-| Tablet | 165 | 53 | 154 | 1.22 |
-| Other | 0 | 180 | 0 |  |
+| Mobile | 951 | 81 | 896 | 1.33 |
+| PC | 695 | 63 | 674 | 1.32 |
+| Tablet | 124 | 34 | 116 | 1.31 |
+| Other | 6 | 113 | 6 | 1 |
 
 #### EngagementTime
 
 | Device | totalTime | activeTime |
 |---|---:|---:|
-| Mobile | 140 | 31 |
-| PC | 112 | 53 |
-| Tablet | 98 | 63 |
+| PC | 93 | 36 |
+| Tablet | 83 | 67 |
+| Mobile | 79 | 36 |
+| Other | 19 | 19 |
 
