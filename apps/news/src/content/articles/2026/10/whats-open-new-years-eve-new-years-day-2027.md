@@ -218,6 +218,10 @@ Federal Reserve Banks are closed Jan. 1: the Federal Reserve Board's 2027 holida
 
 UPS's 2026 holiday operations schedule shows delivery of UPS Air and international Air packages only on Thursday, Dec. 31, with no Ground service. Air pickup that day happens only if it was arranged by Monday, Dec. 28. On Friday, Jan. 1, UPS Domestic Ground, Air and International services are closed, while UPS Express Critical is available. The UPS Store has limited locations open on both days, so call yours first.
 
+## Which city streets close on New Year's Day 2027?
+
+Philadelphia closes Broad Street and detours buses for the [Mummers Parade 2027](/news/mummers-parade-2027-start-time-route-tv/) on Fri., Jan. 1.
+
 ## Which stores are open on New Year's Day 2027?
 
 Costco's customer service page lists New Year's Day among the days its U.S. warehouses are closed; our [Costco holiday hours and closures](/news/costco-holiday-hours-closures-2026-2027/) story has the full list. Whole Foods Market says "many of our stores are open for modified hours on Thanksgiving, Christmas Eve, New Year's Eve and New Year's Day," so its hours depend on the store.

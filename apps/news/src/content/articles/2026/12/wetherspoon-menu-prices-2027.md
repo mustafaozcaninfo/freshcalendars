@@ -180,7 +180,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [wetherspoon-christmas-menu-2026, toby-carvery-christmas-menu-2026, uk-christmas-menus-2026-greggs-costa-starbucks-kfc]
+related: [wetherspoon-christmas-menu-2026, toby-carvery-christmas-menu-2026, wetherspoon-january-sale-2027-prices]
 downloads:
   - group: "Wetherspoon Menu Prices 2027 PDF printables"
     title: "Wetherspoon Menu Prices 2027 PDF"
@@ -341,7 +341,7 @@ No single price list covers them. Each pub has its own menu page with its own PD
 
 ## Will Wetherspoon prices change in January 2027?
 
-Wetherspoon has not yet announced a January 2027 menu change or price rise. The company's Christmas menu runs from Thursday 12 November to Thursday 31 December 2026, excluding Christmas Day; its dishes are in our [Wetherspoon Christmas menu guide](/news/wetherspoon-christmas-menu-2026/). For planning visits, use the [December 2026 printable calendar](/december-calendars.html) or the [January 2027 printable calendar](/january-calendars.html).
+Wetherspoon has not yet announced a January 2027 menu change or price rise. It has announced a [January sale from 4 to 14 January 2027](/news/wetherspoon-january-sale-2027-prices/) (from 5 January in Scotland). The company's Christmas menu runs from Thursday 12 November to Thursday 31 December 2026, excluding Christmas Day; its dishes are in our [Wetherspoon Christmas menu guide](/news/wetherspoon-christmas-menu-2026/). For planning visits, use the [December 2026 printable calendar](/december-calendars.html) or the [January 2027 printable calendar](/january-calendars.html).
 
 ## Wetherspoon menu prices 2027 PDF
 
