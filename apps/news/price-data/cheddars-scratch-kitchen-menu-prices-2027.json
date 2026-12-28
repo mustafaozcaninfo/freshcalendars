@@ -1,0 +1,1992 @@
+{
+ "chain": "Cheddar's Scratch Kitchen",
+ "currency": "USD",
+ "readings": [
+  {
+   "date": "2026-12-28",
+   "restaurant": "Dallas, Texas",
+   "phone": "(214) 234-1009",
+   "source": "https://www.cheddars.com/menu?setRestaurant=2223",
+   "items": [
+    {
+     "section": "FAMILY BUNDLES",
+     "name": "CHICKEN TENDER BUNDLE",
+     "price": 29.99
+    },
+    {
+     "section": "FAMILY BUNDLES",
+     "name": "HOUSE-SMOKED BABY BACK RIBS BUNDLE",
+     "price": 51.99
+    },
+    {
+     "section": "FAMILY BUNDLES",
+     "name": "GRILLED SALMON* BUNDLE",
+     "price": 42.99
+    },
+    {
+     "section": "FAMILY BUNDLES",
+     "name": "GRILLED SALMON* & CHICKEN TENDERS BUNDLE",
+     "price": 40.99
+    },
+    {
+     "section": "FAMILY BUNDLES",
+     "name": "HOUSE-SMOKED BABY BACK RIBS & CHICKEN TENDERS BUNDLE",
+     "price": 44.99
+    },
+    {
+     "section": "FAMILY BUNDLES",
+     "name": "FAMILY HOUSE SALAD",
+     "price": 9.99,
+     "cal": "1,050 cal - 1,840 cal"
+    },
+    {
+     "section": "FAMILY BUNDLES",
+     "name": "GALLON ICED TEA",
+     "price": 5.79,
+     "from": true,
+     "cal": "1,470 cal - 1,890 cal"
+    },
+    {
+     "section": "FAMILY BUNDLES",
+     "name": "GALLON LEMONADE",
+     "price": 5.79,
+     "from": true,
+     "cal": "1,320 cal - 1,690 cal"
+    },
+    {
+     "section": "LARGE PARTY PANS",
+     "name": "HONEY BUTTER CROISSANTS",
+     "price": 10.49,
+     "cal": "2,620 cal"
+    },
+    {
+     "section": "LARGE PARTY PANS",
+     "name": "SANTA FE SPINACH DIP",
+     "price": 39.99,
+     "cal": "5,830 cal"
+    },
+    {
+     "section": "LARGE PARTY PANS",
+     "name": "BROCCOLI CHEESE CASSEROLE",
+     "price": 16.99,
+     "cal": "2,680 cal"
+    },
+    {
+     "section": "LARGE PARTY PANS",
+     "name": "IDAHO MASHED POTATOES",
+     "price": 16.99,
+     "cal": "2,620 cal"
+    },
+    {
+     "section": "LARGE PARTY PANS",
+     "name": "RED BEANS & RICE**",
+     "price": 16.99,
+     "cal": "1,850 cal"
+    },
+    {
+     "section": "LARGE PARTY PANS",
+     "name": "SWEET BABY CARROTS",
+     "price": 16.99,
+     "cal": "760 cal"
+    },
+    {
+     "section": "LARGE PARTY PANS",
+     "name": "FRESH STEAMED BROCCOLI",
+     "price": 16.99,
+     "cal": "630 cal"
+    },
+    {
+     "section": "LARGE PARTY PANS",
+     "name": "SOUTHERN GREEN BEANS**",
+     "price": 16.99,
+     "cal": "740 cal"
+    },
+    {
+     "section": "LARGE PARTY PANS",
+     "name": "BUTTERED OFF-THE-COB CORN",
+     "price": 16.99,
+     "cal": "1,310 cal"
+    },
+    {
+     "section": "LARGE PARTY PANS",
+     "name": "FRESHLY MADE COLESLAW",
+     "price": 16.99,
+     "cal": "2,060 cal"
+    },
+    {
+     "section": "LARGE PARTY PANS",
+     "name": "SEASONED RICE",
+     "price": 16.99,
+     "cal": "1,850 cal"
+    },
+    {
+     "section": "DESSERTS",
+     "name": "CARROT CAKE",
+     "price": 33.99,
+     "from": true,
+     "cal": "10,370 cal"
+    },
+    {
+     "section": "DESSERTS",
+     "name": "CLASSIC CHEESECAKE",
+     "price": 28.99,
+     "from": true,
+     "cal": "9,230 cal"
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "CHEDDAR’S TRIO SAMPLER",
+     "price": 13.29
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "HOMEMADE ONION RINGS",
+     "price": 8.49,
+     "cal": "Onion Rings 1,140 cal, ranch dressing 220 cal, cajun sauce 280 cal"
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "BUFFALO BEER-BATTERED SHRIMP",
+     "price": 10.29,
+     "cal": "810 cal"
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "CHIPS & HOMEMADE QUESO",
+     "price": 7.79,
+     "from": true,
+     "cal": "1,030 cal | 1,080 cal"
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "HONEY BUTTER CROISSANTS",
+     "price": 1.99,
+     "from": true,
+     "cal": "440 cal | 2,620 cal"
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "CHEDDAR’S QUESO FRIES",
+     "price": 10.99,
+     "cal": "2,250 cal"
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "SANTA FE SPINACH DIP",
+     "price": 9.79,
+     "cal": "1,230 cal"
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "WISCONSIN CHEESE BITES",
+     "price": 9.29,
+     "cal": "1,200 cal,ranch dressing 250 cal"
+    },
+    {
+     "section": "SALADS & SOUP",
+     "name": "CRISPY CHICKEN TENDER SALAD",
+     "price": 12.99,
+     "from": true,
+     "cal": "750 cal,honey mustard dressing 370 cal"
+    },
+    {
+     "section": "SALADS & SOUP",
+     "name": "GRILLED CHICKEN PECAN SALAD",
+     "price": 13.79,
+     "from": true,
+     "cal": "640 cal,Chicken Pecan Salad 370 cal"
+    },
+    {
+     "section": "SALADS & SOUP",
+     "name": "GRILLED CHICKEN CAESAR SALAD",
+     "price": 10.79,
+     "from": true,
+     "cal": "700 cal | 770 cal"
+    },
+    {
+     "section": "SALADS & SOUP",
+     "name": "SIDE HOUSE SALAD",
+     "price": 3.99,
+     "cal": "250 cal - 420 cal"
+    },
+    {
+     "section": "SALADS & SOUP",
+     "name": "SIDE CAESAR SALAD",
+     "price": 3.99,
+     "cal": "290 cal"
+    },
+    {
+     "section": "SALADS & SOUP",
+     "name": "BAKED POTATO SOUP",
+     "price": 4.29,
+     "from": true,
+     "cal": "570 cal | 330 cal"
+    },
+    {
+     "section": "WEEKDAY LUNCH",
+     "name": "VEGGIE PHILLY",
+     "price": 8.79,
+     "cal": "610 cal"
+    },
+    {
+     "section": "WEEKDAY LUNCH",
+     "name": "WEEKDAY LUNCH SPECIAL: CLASSIC CHEESEBURGER* (MON-FRI, OPEN-3PM)",
+     "price": 8.79,
+     "from": true,
+     "cal": "830 cal"
+    },
+    {
+     "section": "WEEKDAY LUNCH",
+     "name": "CLASSIC CHICKEN SANDWICH",
+     "price": 8.79,
+     "cal": "970 cal"
+    },
+    {
+     "section": "WEEKDAY LUNCH",
+     "name": "FISH AND CHIPS",
+     "price": 9.99,
+     "cal": "680 cal"
+    },
+    {
+     "section": "WEEKDAY LUNCH",
+     "name": "CAJUN CHICKEN BOWL",
+     "price": 9.99,
+     "cal": "580 cal"
+    },
+    {
+     "section": "WEEKDAY LUNCH",
+     "name": "WEEKDAY LUNCH SPECIAL: HOMEMADE CHICKEN POT PIE (MON-FRI, OPEN-3PM)",
+     "price": 9.99,
+     "cal": "940 cal, 140 cal"
+    },
+    {
+     "section": "WEEKDAY LUNCH",
+     "name": "PHILLY CHEESESTEAK",
+     "price": 10.99,
+     "cal": "960 cal"
+    },
+    {
+     "section": "WEEKDAY LUNCH",
+     "name": "GRILLED WHITE FISH",
+     "price": 10.99,
+     "cal": "340 cal - 350 cal"
+    },
+    {
+     "section": "CHICKEN",
+     "name": "DIJON CHICKEN & MUSHROOMS",
+     "price": 16.49,
+     "cal": "1,090 cal"
+    },
+    {
+     "section": "CHICKEN",
+     "name": "KEY WEST CHICKEN & SHRIMP",
+     "price": 15.79,
+     "cal": "570 cal"
+    },
+    {
+     "section": "CHICKEN",
+     "name": "CLASSIC HAND-BREADED TENDERS",
+     "price": 12.99,
+     "cal": "1,680 cal - 1,810 cal"
+    },
+    {
+     "section": "CHICKEN",
+     "name": "COUNTRY FRIED CHICKEN",
+     "price": 14.49,
+     "from": true,
+     "cal": "830 cal - 1,250 cal"
+    },
+    {
+     "section": "CHICKEN",
+     "name": "GRILLED CHICKEN ALFREDO",
+     "price": 15.49,
+     "cal": "1,550 cal"
+    },
+    {
+     "section": "CHICKEN",
+     "name": "GARLIC HERB CHICKEN",
+     "price": 13.99,
+     "cal": "730 cal"
+    },
+    {
+     "section": "STEAKS & RIBS",
+     "name": "TOP SIRLOIN STEAK*",
+     "price": 14.79,
+     "from": true,
+     "cal": "250 cal | 330 cal"
+    },
+    {
+     "section": "STEAKS & RIBS",
+     "name": "14 OZ. RIBEYE STEAK*",
+     "price": 24.49,
+     "cal": "890 cal"
+    },
+    {
+     "section": "STEAKS & RIBS",
+     "name": "BABY BACK RIBS",
+     "price": 17.49,
+     "from": true,
+     "cal": "810 cal | 1,630 cal"
+    },
+    {
+     "section": "STEAKS & RIBS",
+     "name": "COUNTRY FRIED STEAK",
+     "price": 15.79,
+     "cal": "60 cal, 60 cal, 60 cal"
+    },
+    {
+     "section": "STEAKS & RIBS",
+     "name": "16 OZ. BONE-IN RIBEYE*",
+     "price": 25.99,
+     "cal": "920 cal"
+    },
+    {
+     "section": "SEAFOOD",
+     "name": "BOURBON-GLAZED SALMON & SHRIMP",
+     "price": 17.99,
+     "from": true,
+     "cal": "600 cal | 750 cal"
+    },
+    {
+     "section": "SEAFOOD",
+     "name": "BEER-BATTERED FISH & SHRIMP PLATTER",
+     "price": 15.29,
+     "cal": "1,450 cal"
+    },
+    {
+     "section": "SEAFOOD",
+     "name": "WEEKDAY LUNCH SPECIAL: BEER-BATTERED FISH & SHRIMP PLATTER (MON-FRI, OPEN-3PM)",
+     "price": 12.99,
+     "cal": "1,100 cal"
+    },
+    {
+     "section": "SEAFOOD",
+     "name": "GRILLED SHRIMP ALFREDO",
+     "price": 16.99,
+     "cal": "1,600 cal"
+    },
+    {
+     "section": "SEAFOOD",
+     "name": "GRILLED SALMON*",
+     "price": 15.79,
+     "from": true,
+     "cal": "440 cal - 750 cal | 590 cal - 750 cal"
+    },
+    {
+     "section": "SEAFOOD",
+     "name": "GRILLED WHITE FISH",
+     "price": 14.79,
+     "cal": "490 cal - 510 cal"
+    },
+    {
+     "section": "SEAFOOD",
+     "name": "BEER-BATTERED SHRIMP PLATTER",
+     "price": 16.29,
+     "cal": "790 cal"
+    },
+    {
+     "section": "SEAFOOD",
+     "name": "FISH & CHIPS",
+     "price": 14.79,
+     "cal": "1,030 cal"
+    },
+    {
+     "section": "COMBINATIONS",
+     "name": "HAND-BREADED TENDERS & SHRIMP",
+     "price": 17.29,
+     "from": true,
+     "cal": "1,240 cal | 1,460 cal"
+    },
+    {
+     "section": "COMBINATIONS",
+     "name": "HALF RACK OF RIBS & HAND-BREADED TENDERS",
+     "price": 20.99,
+     "cal": "1,540 cal"
+    },
+    {
+     "section": "COMBINATIONS",
+     "name": "HALF RACK OF RIBS & SHRIMP",
+     "price": 21.49,
+     "from": true,
+     "cal": "1,120 cal | 1,230 cal"
+    },
+    {
+     "section": "COMBINATIONS",
+     "name": "TOP SIRLOIN STEAK* & HAND-BREADED TENDERS",
+     "price": 18.99,
+     "cal": "980 cal"
+    },
+    {
+     "section": "COMBINATIONS",
+     "name": "TOP SIRLOIN STEAK* & RIBS",
+     "price": 24.99,
+     "cal": "1,070 cal"
+    },
+    {
+     "section": "COMBINATIONS",
+     "name": "TOP SIRLOIN STEAK* & SHRIMP",
+     "price": 18.99,
+     "from": true,
+     "cal": "560 cal | 670 cal"
+    },
+    {
+     "section": "SANDWICHES & HALF-POUND BURGERS",
+     "name": "BUFFALO CHICKEN WRAPPER",
+     "price": 13.79,
+     "from": true,
+     "cal": "1,980 cal - 2,290 cal"
+    },
+    {
+     "section": "SANDWICHES & HALF-POUND BURGERS",
+     "name": "MONTE CRISTO",
+     "price": 12.99,
+     "cal": "460 cal, 460 cal"
+    },
+    {
+     "section": "SANDWICHES & HALF-POUND BURGERS",
+     "name": "BACON CHEESEBURGER*",
+     "price": 12.99,
+     "cal": "1,100 cal,fries 460 cal"
+    },
+    {
+     "section": "SANDWICHES & HALF-POUND BURGERS",
+     "name": "CLASSIC CHEESEBURGER*",
+     "price": 10.99,
+     "from": true,
+     "cal": "1,160 cal - 1,240 cal"
+    },
+    {
+     "section": "SANDWICHES & HALF-POUND BURGERS",
+     "name": "WEEKDAY LUNCH SPECIAL: CLASSIC CHEESEBURGER* (MON-FRI, OPEN-3PM)",
+     "price": 8.79,
+     "from": true,
+     "cal": "830 cal"
+    },
+    {
+     "section": "SANDWICHES & HALF-POUND BURGERS",
+     "name": "SMOKEHOUSE BURGER*",
+     "price": 12.49,
+     "cal": "1,040 cal,fries 460 cal"
+    },
+    {
+     "section": "COMFORT FOOD",
+     "name": "STEAK TIPS*",
+     "price": 15.49,
+     "cal": "810 cal"
+    },
+    {
+     "section": "COMFORT FOOD",
+     "name": "SPASAGNA",
+     "price": 11.79,
+     "cal": "1,540 cal"
+    },
+    {
+     "section": "COMFORT FOOD",
+     "name": "NEW ORLEANS PASTA",
+     "price": 16.29,
+     "cal": "1,910 cal"
+    },
+    {
+     "section": "COMFORT FOOD",
+     "name": "VEGETABLE PLATE",
+     "price": 11.29,
+     "cal": "560 cal - 1,960 cal"
+    },
+    {
+     "section": "COMFORT FOOD",
+     "name": "HOMEMADE CHICKEN POT PIE",
+     "price": 12.29,
+     "cal": "940 cal,house salad 140 cal, 1,190 cal - 1,360 cal"
+    },
+    {
+     "section": "COMFORT FOOD",
+     "name": "WEEKDAY LUNCH SPECIAL: HOMEMADE CHICKEN POT PIE (MON-FRI, OPEN-3PM)",
+     "price": 9.99,
+     "cal": "940 cal, 140 cal"
+    },
+    {
+     "section": "COMFORT FOOD",
+     "name": "COUNTRY FRIED CHICKEN",
+     "price": 14.49,
+     "from": true,
+     "cal": "830 cal - 1,250 cal"
+    },
+    {
+     "section": "COMFORT FOOD",
+     "name": "COUNTRY FRIED STEAK",
+     "price": 15.79,
+     "cal": "60 cal, 60 cal, 60 cal"
+    },
+    {
+     "section": "COMFORT FOOD",
+     "name": "HOMESTYLE MEATLOAF",
+     "price": 14.99,
+     "cal": "620 cal"
+    },
+    {
+     "section": "COMFORT FOOD",
+     "name": "GRILLED PORK CHOPS",
+     "price": 15.29,
+     "cal": "650 cal"
+    },
+    {
+     "section": "HOMESTYLE SIDES",
+     "name": "SIDE HOUSE SALAD",
+     "price": 3.99,
+     "cal": "250 cal - 420 cal"
+    },
+    {
+     "section": "HOMESTYLE SIDES",
+     "name": "SIDE CAESAR SALAD",
+     "price": 3.99,
+     "cal": "290 cal"
+    },
+    {
+     "section": "HOMESTYLE SIDES",
+     "name": "BROCCOLI CHEESE CASSEROLE",
+     "price": 2.99,
+     "cal": "220 cal"
+    },
+    {
+     "section": "HOMESTYLE SIDES",
+     "name": "IDAHO MASHED POTATOES",
+     "price": 2.99,
+     "cal": "160 cal"
+    },
+    {
+     "section": "HOMESTYLE SIDES",
+     "name": "CHEESE & BACON MASHED POTATOES",
+     "price": 4.48,
+     "cal": "350 cal"
+    },
+    {
+     "section": "HOMESTYLE SIDES",
+     "name": "LOADED BAKED POTATO",
+     "price": 2.99,
+     "cal": "430 cal"
+    },
+    {
+     "section": "HOMESTYLE SIDES",
+     "name": "LOADED BAKED POTATO WITH BACON",
+     "price": 3.98,
+     "cal": "540 cal"
+    },
+    {
+     "section": "HOMESTYLE SIDES",
+     "name": "FRENCH FRIES",
+     "price": 2.99,
+     "cal": "460 cal"
+    },
+    {
+     "section": "HOMESTYLE SIDES",
+     "name": "HOMEMADE QUESO & BACON FRENCH FRIES",
+     "price": 4.48,
+     "cal": "650 cal"
+    },
+    {
+     "section": "HOMESTYLE SIDES",
+     "name": "SOUTHERN GREEN BEANS",
+     "price": 2.99,
+     "cal": "60 cal"
+    },
+    {
+     "section": "HOMESTYLE SIDES",
+     "name": "BUTTERED OFF-THE-COB CORN",
+     "price": 2.99,
+     "cal": "110 cal"
+    },
+    {
+     "section": "HOMESTYLE SIDES",
+     "name": "FRESH STEAMED BROCCOLI",
+     "price": 2.99,
+     "cal": "100 cal"
+    },
+    {
+     "section": "HOMESTYLE SIDES",
+     "name": "SWEET BABY CARROTS",
+     "price": 2.99,
+     "cal": "35 cal"
+    },
+    {
+     "section": "HOMESTYLE SIDES",
+     "name": "SEASONED RICE",
+     "price": 2.99,
+     "cal": "150 cal"
+    },
+    {
+     "section": "HOMESTYLE SIDES",
+     "name": "FRESHLY MADE COLESLAW",
+     "price": 2.99,
+     "cal": "170 cal"
+    },
+    {
+     "section": "HOMESTYLE SIDES",
+     "name": "RED BEANS & RICE",
+     "price": 2.99,
+     "cal": "230 cal"
+    },
+    {
+     "section": "KIDS",
+     "name": "CLASSIC HAND-BREADED TENDERS",
+     "price": 7.29,
+     "cal": "630 cal"
+    },
+    {
+     "section": "KIDS",
+     "name": "JUNIOR BURGER",
+     "price": 7.29,
+     "from": true,
+     "cal": "450 cal"
+    },
+    {
+     "section": "KIDS",
+     "name": "GRILLED CHICKEN",
+     "price": 7.29,
+     "from": true,
+     "cal": "280 cal - 390 cal | 400 cal"
+    },
+    {
+     "section": "KIDS",
+     "name": "GRILLED CHEESE",
+     "price": 6.29,
+     "cal": "420 cal"
+    },
+    {
+     "section": "KIDS",
+     "name": "GRILLED CHICKEN ALFREDO",
+     "price": 7.29,
+     "cal": "870 cal"
+    },
+    {
+     "section": "KIDS",
+     "name": "FRIED SHRIMP",
+     "price": 7.29,
+     "cal": "410 cal"
+    },
+    {
+     "section": "KIDS",
+     "name": "PENNE PASTA",
+     "price": 6.29,
+     "from": true,
+     "cal": "700 cal | 490 cal | 430 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "GRILLED CHICKEN PECAN SALAD",
+     "price": 13.79,
+     "cal": "640 cal,Chicken Pecan Salad 370 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "GRILLED CHICKEN CAESAR SALAD",
+     "price": 12.99,
+     "cal": "650 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "SALMON CAESAR SALAD*",
+     "price": 15.48,
+     "cal": "720 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "KEY WEST CHICKEN AND SHRIMP",
+     "price": 15.79,
+     "cal": "450 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "DIJON CHICKEN & MUSHROOMS",
+     "price": 16.49,
+     "cal": "1,090 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "BACON CHEESEBURGER*",
+     "price": 12.99,
+     "cal": "710 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "SMOKEHOUSE BURGER*",
+     "price": 12.49,
+     "cal": "650 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "CLASSIC BURGER*",
+     "price": 10.99,
+     "from": true,
+     "cal": "350 cal | 440 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "FIRE GRILLED SIRLOIN*",
+     "price": 14.79,
+     "from": true,
+     "cal": "330 cal | 250 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "14 OZ. RIBEYE*",
+     "price": 24.49,
+     "cal": "890 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "16 OZ. BONE-IN RIBEYE*",
+     "price": 25.99,
+     "cal": "920 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "BABY BACK RIBS",
+     "price": 17.49,
+     "from": true,
+     "cal": "1,630 cal | 3,260 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "RIBS & SHRIMP",
+     "price": 21.49,
+     "cal": "1,010 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "TOP SIRLOIN STEAK* & SHRIMP",
+     "price": 18.99,
+     "cal": "450 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "TOP SIRLOIN STEAK* & RIBS",
+     "price": 24.99,
+     "cal": "1,070 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "GRILLED SALMON*",
+     "price": 15.79,
+     "from": true,
+     "cal": "590 cal - 600 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "GRILLED WHITE FISH",
+     "price": 14.79,
+     "cal": "490 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "IDAHO MASHED POTATOES",
+     "price": 2.99,
+     "cal": "160 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "SOUTHERN GREEN BEANS",
+     "price": 2.99,
+     "cal": "60 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "BUTTERED OFF-THE-COB CORN",
+     "price": 2.99,
+     "cal": "110 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "SWEET BABY CARROTS",
+     "price": 2.99,
+     "cal": "35 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "SEASONED RICE",
+     "price": 2.99,
+     "cal": "150 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "FRESHLY MADE COLESLAW",
+     "price": 2.99,
+     "cal": "170 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "FRESH STEAMED BROCCOLI",
+     "price": 2.99,
+     "cal": "100 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "CHEESE & BACON MASHED POTATO",
+     "price": 4.48,
+     "cal": "350 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "LOADED BAKED POTATO",
+     "price": 2.99,
+     "cal": "430 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "RED BEANS & RICE",
+     "price": 2.99,
+     "cal": "230 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "STEAK TIPS*",
+     "price": 15.49
+    },
+    {
+     "section": "DESSERTS",
+     "name": "FRIED APPLE PIE",
+     "price": 7.29,
+     "cal": "1,080 cal"
+    },
+    {
+     "section": "DESSERTS",
+     "name": "CHEDDAR’S LEGENDARY MONSTER COOKIE",
+     "price": 8.49,
+     "cal": "1,550 cal"
+    },
+    {
+     "section": "DESSERTS",
+     "name": "HOT FUDGE CAKE SUNDAE",
+     "price": 8.99,
+     "cal": "2,510 cal"
+    },
+    {
+     "section": "TEAS, LEMONADES, SOFT DRINKS",
+     "name": "FRESH-BREWED ICED TEAS",
+     "price": 2.99,
+     "from": true,
+     "cal": "140 cal - 200 cal"
+    },
+    {
+     "section": "TEAS, LEMONADES, SOFT DRINKS",
+     "name": "HAND-CRAFTED LEMONADES",
+     "price": 2.99,
+     "from": true,
+     "cal": "120 cal - 180 cal"
+    },
+    {
+     "section": "TEAS, LEMONADES, SOFT DRINKS",
+     "name": "SOFT DRINKS",
+     "price": 2.99,
+     "cal": "0 cal - 160 cal"
+    },
+    {
+     "section": "TEAS, LEMONADES, SOFT DRINKS",
+     "name": "GALLON ICED TEA",
+     "price": 5.79,
+     "from": true,
+     "cal": "1,470 cal - 1,890 cal"
+    },
+    {
+     "section": "TEAS, LEMONADES, SOFT DRINKS",
+     "name": "GALLON LEMONADE",
+     "price": 5.79,
+     "from": true,
+     "cal": "1,320 cal - 1,690 cal"
+    },
+    {
+     "section": "COCKTAILS",
+     "name": "TEXAS FROZEN SWIRL MANGO",
+     "price": 6.99,
+     "cal": "410 cal"
+    },
+    {
+     "section": "COCKTAILS",
+     "name": "TEXAS FROZEN SWIRL RASPBERRY",
+     "price": 6.99,
+     "cal": "420 cal"
+    },
+    {
+     "section": "COCKTAILS",
+     "name": "TEXAS FROZEN SWIRL PEACH",
+     "price": 6.99,
+     "cal": "420 cal"
+    },
+    {
+     "section": "COCKTAILS",
+     "name": "TEXAS FROZEN SWIRL STRAWBERRY",
+     "price": 6.99,
+     "cal": "420 cal"
+    },
+    {
+     "section": "COCKTAILS",
+     "name": "CLASSIC MULE",
+     "price": 7.99,
+     "cal": "130 cal"
+    },
+    {
+     "section": "COCKTAILS",
+     "name": "COCONUT PINEAPPLE MULE",
+     "price": 7.99,
+     "cal": "160 cal"
+    },
+    {
+     "section": "COCKTAILS",
+     "name": "TEXAS MARGARITA",
+     "price": 6.99,
+     "cal": "340 cal"
+    },
+    {
+     "section": "COCKTAILS",
+     "name": "GRANDE TOP SHELF MARGARITA",
+     "price": 9.99,
+     "cal": "470 cal"
+    },
+    {
+     "section": "COCKTAILS",
+     "name": "EL PATRÓN MARGARITA",
+     "price": 10.99,
+     "cal": "230 cal"
+    },
+    {
+     "section": "COCKTAILS",
+     "name": "MAUI MARGARITA",
+     "price": 7.99,
+     "cal": "470 cal"
+    },
+    {
+     "section": "COCKTAILS",
+     "name": "TEXAS SWEET TEA",
+     "price": 6.99,
+     "cal": "230 cal"
+    },
+    {
+     "section": "COCKTAILS",
+     "name": "ISLAND TIKI",
+     "price": 8.99,
+     "cal": "230 cal"
+    },
+    {
+     "section": "COCKTAILS",
+     "name": "PRESIDENTE SANGRIA",
+     "price": 7.99,
+     "cal": "170 cal"
+    },
+    {
+     "section": "COCKTAILS",
+     "name": "CHEDDAR’S PAINKILLER",
+     "price": 8.99,
+     "cal": "350 cal"
+    },
+    {
+     "section": "COCKTAILS",
+     "name": "BOTTLED BEER",
+     "price": 4.49,
+     "from": true,
+     "cal": "210 cal | 100 cal - 290 cal | 100 cal"
+    },
+    {
+     "section": "COCKTAILS",
+     "name": "CHEDDAR'S PAINKILLER",
+     "price": 6.99,
+     "cal": "350 cal"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "restaurant": "Christiana - Center Pointe Plaza, Delaware",
+   "phone": "(302) 861-4300",
+   "source": "https://www.cheddars.com/menu?setRestaurant=2217",
+   "items": [
+    {
+     "section": "FAMILY BUNDLES",
+     "name": "CHICKEN TENDER BUNDLE",
+     "price": 29.99
+    },
+    {
+     "section": "FAMILY BUNDLES",
+     "name": "HOUSE-SMOKED BABY BACK RIBS BUNDLE",
+     "price": 52.99
+    },
+    {
+     "section": "FAMILY BUNDLES",
+     "name": "GRILLED SALMON* BUNDLE",
+     "price": 43.99
+    },
+    {
+     "section": "FAMILY BUNDLES",
+     "name": "GRILLED SALMON* & CHICKEN TENDERS BUNDLE",
+     "price": 41.99
+    },
+    {
+     "section": "FAMILY BUNDLES",
+     "name": "HOUSE-SMOKED BABY BACK RIBS & CHICKEN TENDERS BUNDLE",
+     "price": 45.99
+    },
+    {
+     "section": "FAMILY BUNDLES",
+     "name": "FAMILY HOUSE SALAD",
+     "price": 10.29,
+     "cal": "1,050 cal - 1,840 cal"
+    },
+    {
+     "section": "FAMILY BUNDLES",
+     "name": "GALLON ICED TEA",
+     "price": 5.79,
+     "from": true,
+     "cal": "1,470 cal - 1,890 cal"
+    },
+    {
+     "section": "FAMILY BUNDLES",
+     "name": "GALLON LEMONADE",
+     "price": 5.79,
+     "from": true,
+     "cal": "1,320 cal - 1,690 cal"
+    },
+    {
+     "section": "LARGE PARTY PANS",
+     "name": "HONEY BUTTER CROISSANTS",
+     "price": 10.49,
+     "cal": "2,620 cal"
+    },
+    {
+     "section": "LARGE PARTY PANS",
+     "name": "SANTA FE SPINACH DIP",
+     "price": 41.49,
+     "cal": "5,830 cal"
+    },
+    {
+     "section": "LARGE PARTY PANS",
+     "name": "BROCCOLI CHEESE CASSEROLE",
+     "price": 16.99,
+     "cal": "2,680 cal"
+    },
+    {
+     "section": "LARGE PARTY PANS",
+     "name": "IDAHO MASHED POTATOES",
+     "price": 16.99,
+     "cal": "2,620 cal"
+    },
+    {
+     "section": "LARGE PARTY PANS",
+     "name": "RED BEANS & RICE**",
+     "price": 16.99,
+     "cal": "1,850 cal"
+    },
+    {
+     "section": "LARGE PARTY PANS",
+     "name": "SWEET BABY CARROTS",
+     "price": 16.99,
+     "cal": "760 cal"
+    },
+    {
+     "section": "LARGE PARTY PANS",
+     "name": "FRESH STEAMED BROCCOLI",
+     "price": 16.99,
+     "cal": "630 cal"
+    },
+    {
+     "section": "LARGE PARTY PANS",
+     "name": "SOUTHERN GREEN BEANS**",
+     "price": 16.99,
+     "cal": "740 cal"
+    },
+    {
+     "section": "LARGE PARTY PANS",
+     "name": "BUTTERED OFF-THE-COB CORN",
+     "price": 16.99,
+     "cal": "1,310 cal"
+    },
+    {
+     "section": "LARGE PARTY PANS",
+     "name": "FRESHLY MADE COLESLAW",
+     "price": 16.99,
+     "cal": "2,060 cal"
+    },
+    {
+     "section": "LARGE PARTY PANS",
+     "name": "SEASONED RICE",
+     "price": 16.99,
+     "cal": "1,850 cal"
+    },
+    {
+     "section": "DESSERTS",
+     "name": "CARROT CAKE",
+     "price": 34.99,
+     "from": true,
+     "cal": "10,370 cal"
+    },
+    {
+     "section": "DESSERTS",
+     "name": "CLASSIC CHEESECAKE",
+     "price": 29.99,
+     "from": true,
+     "cal": "9,230 cal"
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "CHEDDAR’S TRIO SAMPLER",
+     "price": 13.49
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "HOMEMADE ONION RINGS",
+     "price": 8.79,
+     "cal": "Onion Rings 1,140 cal, ranch dressing 220 cal, cajun sauce 280 cal"
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "BUFFALO BEER-BATTERED SHRIMP",
+     "price": 10.49,
+     "cal": "810 cal"
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "CHIPS & HOMEMADE QUESO",
+     "price": 7.99,
+     "from": true,
+     "cal": "1,030 cal | 1,080 cal"
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "HONEY BUTTER CROISSANTS",
+     "price": 1.99,
+     "from": true,
+     "cal": "440 cal | 2,620 cal"
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "CHEDDAR’S QUESO FRIES",
+     "price": 11.29,
+     "cal": "2,250 cal"
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "SANTA FE SPINACH DIP",
+     "price": 9.99,
+     "cal": "1,230 cal"
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "WISCONSIN CHEESE BITES",
+     "price": 9.49,
+     "cal": "1,200 cal,ranch dressing 250 cal"
+    },
+    {
+     "section": "SALADS & SOUP",
+     "name": "CRISPY CHICKEN TENDER SALAD",
+     "price": 13.49,
+     "from": true,
+     "cal": "750 cal,honey mustard dressing 370 cal"
+    },
+    {
+     "section": "SALADS & SOUP",
+     "name": "GRILLED CHICKEN PECAN SALAD",
+     "price": 14.29,
+     "from": true,
+     "cal": "640 cal,Chicken Pecan Salad 370 cal"
+    },
+    {
+     "section": "SALADS & SOUP",
+     "name": "GRILLED CHICKEN CAESAR SALAD",
+     "price": 11.29,
+     "from": true,
+     "cal": "700 cal | 770 cal"
+    },
+    {
+     "section": "SALADS & SOUP",
+     "name": "SIDE HOUSE SALAD",
+     "price": 3.99,
+     "cal": "250 cal - 420 cal"
+    },
+    {
+     "section": "SALADS & SOUP",
+     "name": "SIDE CAESAR SALAD",
+     "price": 3.99,
+     "cal": "290 cal"
+    },
+    {
+     "section": "SALADS & SOUP",
+     "name": "BAKED POTATO SOUP",
+     "price": 4.49,
+     "from": true,
+     "cal": "570 cal | 330 cal"
+    },
+    {
+     "section": "WEEKDAY LUNCH",
+     "name": "VEGGIE PHILLY",
+     "price": 8.79,
+     "cal": "610 cal"
+    },
+    {
+     "section": "WEEKDAY LUNCH",
+     "name": "WEEKDAY LUNCH SPECIAL: CLASSIC CHEESEBURGER* (MON-FRI, OPEN-3PM)",
+     "price": 8.79,
+     "from": true,
+     "cal": "830 cal"
+    },
+    {
+     "section": "WEEKDAY LUNCH",
+     "name": "CLASSIC CHICKEN SANDWICH",
+     "price": 8.79,
+     "cal": "970 cal"
+    },
+    {
+     "section": "WEEKDAY LUNCH",
+     "name": "FISH AND CHIPS",
+     "price": 9.99,
+     "cal": "680 cal"
+    },
+    {
+     "section": "WEEKDAY LUNCH",
+     "name": "CAJUN CHICKEN BOWL",
+     "price": 9.99,
+     "cal": "580 cal"
+    },
+    {
+     "section": "WEEKDAY LUNCH",
+     "name": "WEEKDAY LUNCH SPECIAL: HOMEMADE CHICKEN POT PIE (MON-FRI, OPEN-3PM)",
+     "price": 9.99,
+     "cal": "940 cal, 140 cal"
+    },
+    {
+     "section": "WEEKDAY LUNCH",
+     "name": "PHILLY CHEESESTEAK",
+     "price": 10.99,
+     "cal": "960 cal"
+    },
+    {
+     "section": "WEEKDAY LUNCH",
+     "name": "GRILLED WHITE FISH",
+     "price": 10.99,
+     "cal": "340 cal - 350 cal"
+    },
+    {
+     "section": "CHICKEN",
+     "name": "DIJON CHICKEN & MUSHROOMS",
+     "price": 16.99,
+     "cal": "1,090 cal"
+    },
+    {
+     "section": "CHICKEN",
+     "name": "KEY WEST CHICKEN & SHRIMP",
+     "price": 16.29,
+     "cal": "570 cal"
+    },
+    {
+     "section": "CHICKEN",
+     "name": "CLASSIC HAND-BREADED TENDERS",
+     "price": 12.99,
+     "cal": "1,680 cal - 1,810 cal"
+    },
+    {
+     "section": "CHICKEN",
+     "name": "COUNTRY FRIED CHICKEN",
+     "price": 14.99,
+     "from": true,
+     "cal": "830 cal - 1,250 cal"
+    },
+    {
+     "section": "CHICKEN",
+     "name": "GRILLED CHICKEN ALFREDO",
+     "price": 15.99,
+     "cal": "1,550 cal"
+    },
+    {
+     "section": "CHICKEN",
+     "name": "GARLIC HERB CHICKEN",
+     "price": 14.49,
+     "cal": "730 cal"
+    },
+    {
+     "section": "STEAKS & RIBS",
+     "name": "TOP SIRLOIN STEAK*",
+     "price": 15.29,
+     "from": true,
+     "cal": "250 cal | 330 cal"
+    },
+    {
+     "section": "STEAKS & RIBS",
+     "name": "14 OZ. RIBEYE STEAK*",
+     "price": 24.99,
+     "cal": "890 cal"
+    },
+    {
+     "section": "STEAKS & RIBS",
+     "name": "BABY BACK RIBS",
+     "price": 17.99,
+     "from": true,
+     "cal": "810 cal | 1,630 cal"
+    },
+    {
+     "section": "STEAKS & RIBS",
+     "name": "COUNTRY FRIED STEAK",
+     "price": 16.29,
+     "cal": "60 cal, 60 cal, 60 cal"
+    },
+    {
+     "section": "STEAKS & RIBS",
+     "name": "16 OZ. BONE-IN RIBEYE*",
+     "price": 26.49,
+     "cal": "920 cal"
+    },
+    {
+     "section": "SEAFOOD",
+     "name": "BOURBON-GLAZED SALMON & SHRIMP",
+     "price": 18.49,
+     "from": true,
+     "cal": "600 cal | 750 cal"
+    },
+    {
+     "section": "SEAFOOD",
+     "name": "BEER-BATTERED FISH & SHRIMP PLATTER",
+     "price": 15.79,
+     "cal": "1,450 cal"
+    },
+    {
+     "section": "SEAFOOD",
+     "name": "WEEKDAY LUNCH SPECIAL: BEER-BATTERED FISH & SHRIMP PLATTER (MON-FRI, OPEN-3PM)",
+     "price": 13.49,
+     "cal": "1,100 cal"
+    },
+    {
+     "section": "SEAFOOD",
+     "name": "GRILLED SHRIMP ALFREDO",
+     "price": 17.49,
+     "cal": "1,600 cal"
+    },
+    {
+     "section": "SEAFOOD",
+     "name": "GRILLED SALMON*",
+     "price": 16.29,
+     "from": true,
+     "cal": "440 cal - 750 cal | 590 cal - 750 cal"
+    },
+    {
+     "section": "SEAFOOD",
+     "name": "GRILLED WHITE FISH",
+     "price": 15.29,
+     "cal": "490 cal - 510 cal"
+    },
+    {
+     "section": "SEAFOOD",
+     "name": "BEER-BATTERED SHRIMP PLATTER",
+     "price": 16.79,
+     "cal": "790 cal"
+    },
+    {
+     "section": "SEAFOOD",
+     "name": "FISH & CHIPS",
+     "price": 15.29,
+     "cal": "1,030 cal"
+    },
+    {
+     "section": "COMBINATIONS",
+     "name": "HAND-BREADED TENDERS & SHRIMP",
+     "price": 17.79,
+     "from": true,
+     "cal": "1,240 cal | 1,460 cal"
+    },
+    {
+     "section": "COMBINATIONS",
+     "name": "HALF RACK OF RIBS & HAND-BREADED TENDERS",
+     "price": 21.49,
+     "cal": "1,540 cal"
+    },
+    {
+     "section": "COMBINATIONS",
+     "name": "HALF RACK OF RIBS & SHRIMP",
+     "price": 21.99,
+     "from": true,
+     "cal": "1,120 cal | 1,230 cal"
+    },
+    {
+     "section": "COMBINATIONS",
+     "name": "TOP SIRLOIN STEAK* & HAND-BREADED TENDERS",
+     "price": 19.49,
+     "cal": "980 cal"
+    },
+    {
+     "section": "COMBINATIONS",
+     "name": "TOP SIRLOIN STEAK* & RIBS",
+     "price": 25.49,
+     "cal": "1,070 cal"
+    },
+    {
+     "section": "COMBINATIONS",
+     "name": "TOP SIRLOIN STEAK* & SHRIMP",
+     "price": 19.49,
+     "from": true,
+     "cal": "560 cal | 670 cal"
+    },
+    {
+     "section": "SANDWICHES & HALF-POUND BURGERS",
+     "name": "BUFFALO CHICKEN WRAPPER",
+     "price": 14.29,
+     "from": true,
+     "cal": "1,980 cal - 2,290 cal"
+    },
+    {
+     "section": "SANDWICHES & HALF-POUND BURGERS",
+     "name": "MONTE CRISTO",
+     "price": 13.49,
+     "cal": "460 cal, 460 cal"
+    },
+    {
+     "section": "SANDWICHES & HALF-POUND BURGERS",
+     "name": "BACON CHEESEBURGER*",
+     "price": 13.49,
+     "cal": "1,100 cal,fries 460 cal"
+    },
+    {
+     "section": "SANDWICHES & HALF-POUND BURGERS",
+     "name": "CLASSIC CHEESEBURGER*",
+     "price": 11.49,
+     "from": true,
+     "cal": "1,160 cal - 1,240 cal"
+    },
+    {
+     "section": "SANDWICHES & HALF-POUND BURGERS",
+     "name": "WEEKDAY LUNCH SPECIAL: CLASSIC CHEESEBURGER* (MON-FRI, OPEN-3PM)",
+     "price": 8.79,
+     "from": true,
+     "cal": "830 cal"
+    },
+    {
+     "section": "SANDWICHES & HALF-POUND BURGERS",
+     "name": "SMOKEHOUSE BURGER*",
+     "price": 12.99,
+     "cal": "1,040 cal,fries 460 cal"
+    },
+    {
+     "section": "COMFORT FOOD",
+     "name": "STEAK TIPS*",
+     "price": 15.99,
+     "cal": "810 cal"
+    },
+    {
+     "section": "COMFORT FOOD",
+     "name": "SPASAGNA",
+     "price": 12.29,
+     "cal": "1,540 cal"
+    },
+    {
+     "section": "COMFORT FOOD",
+     "name": "NEW ORLEANS PASTA",
+     "price": 16.79,
+     "cal": "1,910 cal"
+    },
+    {
+     "section": "COMFORT FOOD",
+     "name": "VEGETABLE PLATE",
+     "price": 11.79,
+     "cal": "560 cal - 1,960 cal"
+    },
+    {
+     "section": "COMFORT FOOD",
+     "name": "HOMEMADE CHICKEN POT PIE",
+     "price": 12.79,
+     "cal": "940 cal,house salad 140 cal, 1,190 cal - 1,360 cal"
+    },
+    {
+     "section": "COMFORT FOOD",
+     "name": "WEEKDAY LUNCH SPECIAL: HOMEMADE CHICKEN POT PIE (MON-FRI, OPEN-3PM)",
+     "price": 9.99,
+     "cal": "940 cal, 140 cal"
+    },
+    {
+     "section": "COMFORT FOOD",
+     "name": "COUNTRY FRIED CHICKEN",
+     "price": 14.99,
+     "from": true,
+     "cal": "830 cal - 1,250 cal"
+    },
+    {
+     "section": "COMFORT FOOD",
+     "name": "COUNTRY FRIED STEAK",
+     "price": 16.29,
+     "cal": "60 cal, 60 cal, 60 cal"
+    },
+    {
+     "section": "COMFORT FOOD",
+     "name": "HOMESTYLE MEATLOAF",
+     "price": 15.49,
+     "cal": "620 cal"
+    },
+    {
+     "section": "COMFORT FOOD",
+     "name": "GRILLED PORK CHOPS",
+     "price": 15.79,
+     "cal": "650 cal"
+    },
+    {
+     "section": "HOMESTYLE SIDES",
+     "name": "SIDE HOUSE SALAD",
+     "price": 3.99,
+     "cal": "250 cal - 420 cal"
+    },
+    {
+     "section": "HOMESTYLE SIDES",
+     "name": "SIDE CAESAR SALAD",
+     "price": 3.99,
+     "cal": "290 cal"
+    },
+    {
+     "section": "HOMESTYLE SIDES",
+     "name": "BROCCOLI CHEESE CASSEROLE",
+     "price": 2.99,
+     "cal": "220 cal"
+    },
+    {
+     "section": "HOMESTYLE SIDES",
+     "name": "IDAHO MASHED POTATOES",
+     "price": 2.99,
+     "cal": "160 cal"
+    },
+    {
+     "section": "HOMESTYLE SIDES",
+     "name": "CHEESE & BACON MASHED POTATOES",
+     "price": 4.48,
+     "cal": "350 cal"
+    },
+    {
+     "section": "HOMESTYLE SIDES",
+     "name": "LOADED BAKED POTATO",
+     "price": 2.99,
+     "cal": "430 cal"
+    },
+    {
+     "section": "HOMESTYLE SIDES",
+     "name": "LOADED BAKED POTATO WITH BACON",
+     "price": 3.98,
+     "cal": "540 cal"
+    },
+    {
+     "section": "HOMESTYLE SIDES",
+     "name": "FRENCH FRIES",
+     "price": 2.99,
+     "cal": "460 cal"
+    },
+    {
+     "section": "HOMESTYLE SIDES",
+     "name": "HOMEMADE QUESO & BACON FRENCH FRIES",
+     "price": 4.48,
+     "cal": "650 cal"
+    },
+    {
+     "section": "HOMESTYLE SIDES",
+     "name": "SOUTHERN GREEN BEANS",
+     "price": 2.99,
+     "cal": "60 cal"
+    },
+    {
+     "section": "HOMESTYLE SIDES",
+     "name": "BUTTERED OFF-THE-COB CORN",
+     "price": 2.99,
+     "cal": "110 cal"
+    },
+    {
+     "section": "HOMESTYLE SIDES",
+     "name": "FRESH STEAMED BROCCOLI",
+     "price": 2.99,
+     "cal": "100 cal"
+    },
+    {
+     "section": "HOMESTYLE SIDES",
+     "name": "SWEET BABY CARROTS",
+     "price": 2.99,
+     "cal": "35 cal"
+    },
+    {
+     "section": "HOMESTYLE SIDES",
+     "name": "SEASONED RICE",
+     "price": 2.99,
+     "cal": "150 cal"
+    },
+    {
+     "section": "HOMESTYLE SIDES",
+     "name": "FRESHLY MADE COLESLAW",
+     "price": 2.99,
+     "cal": "170 cal"
+    },
+    {
+     "section": "HOMESTYLE SIDES",
+     "name": "RED BEANS & RICE",
+     "price": 2.99,
+     "cal": "230 cal"
+    },
+    {
+     "section": "KIDS",
+     "name": "CLASSIC HAND-BREADED TENDERS",
+     "price": 7.29,
+     "cal": "630 cal"
+    },
+    {
+     "section": "KIDS",
+     "name": "JUNIOR BURGER",
+     "price": 7.29,
+     "from": true,
+     "cal": "450 cal"
+    },
+    {
+     "section": "KIDS",
+     "name": "GRILLED CHICKEN",
+     "price": 7.29,
+     "from": true,
+     "cal": "280 cal - 390 cal | 400 cal"
+    },
+    {
+     "section": "KIDS",
+     "name": "GRILLED CHEESE",
+     "price": 6.29,
+     "cal": "420 cal"
+    },
+    {
+     "section": "KIDS",
+     "name": "GRILLED CHICKEN ALFREDO",
+     "price": 7.29,
+     "cal": "870 cal"
+    },
+    {
+     "section": "KIDS",
+     "name": "FRIED SHRIMP",
+     "price": 7.29,
+     "cal": "410 cal"
+    },
+    {
+     "section": "KIDS",
+     "name": "PENNE PASTA",
+     "price": 6.29,
+     "from": true,
+     "cal": "700 cal | 490 cal | 430 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "GRILLED CHICKEN PECAN SALAD",
+     "price": 14.29,
+     "cal": "640 cal,Chicken Pecan Salad 370 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "GRILLED CHICKEN CAESAR SALAD",
+     "price": 13.49,
+     "cal": "650 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "SALMON CAESAR SALAD*",
+     "price": 15.98,
+     "cal": "720 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "KEY WEST CHICKEN AND SHRIMP",
+     "price": 16.29,
+     "cal": "450 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "DIJON CHICKEN & MUSHROOMS",
+     "price": 16.99,
+     "cal": "1,090 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "BACON CHEESEBURGER*",
+     "price": 13.49,
+     "cal": "710 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "SMOKEHOUSE BURGER*",
+     "price": 12.99,
+     "cal": "650 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "CLASSIC BURGER*",
+     "price": 11.49,
+     "from": true,
+     "cal": "350 cal | 440 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "FIRE GRILLED SIRLOIN*",
+     "price": 15.29,
+     "from": true,
+     "cal": "330 cal | 250 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "14 OZ. RIBEYE*",
+     "price": 24.99,
+     "cal": "890 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "16 OZ. BONE-IN RIBEYE*",
+     "price": 26.49,
+     "cal": "920 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "BABY BACK RIBS",
+     "price": 17.99,
+     "from": true,
+     "cal": "1,630 cal | 3,260 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "RIBS & SHRIMP",
+     "price": 21.99,
+     "cal": "1,010 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "TOP SIRLOIN STEAK* & SHRIMP",
+     "price": 19.49,
+     "cal": "450 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "TOP SIRLOIN STEAK* & RIBS",
+     "price": 25.49,
+     "cal": "1,070 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "GRILLED SALMON*",
+     "price": 16.29,
+     "from": true,
+     "cal": "590 cal - 600 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "GRILLED WHITE FISH",
+     "price": 15.29,
+     "cal": "490 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "IDAHO MASHED POTATOES",
+     "price": 2.99,
+     "cal": "160 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "SOUTHERN GREEN BEANS",
+     "price": 2.99,
+     "cal": "60 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "BUTTERED OFF-THE-COB CORN",
+     "price": 2.99,
+     "cal": "110 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "SWEET BABY CARROTS",
+     "price": 2.99,
+     "cal": "35 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "SEASONED RICE",
+     "price": 2.99,
+     "cal": "150 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "FRESHLY MADE COLESLAW",
+     "price": 2.99,
+     "cal": "170 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "FRESH STEAMED BROCCOLI",
+     "price": 2.99,
+     "cal": "100 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "CHEESE & BACON MASHED POTATO",
+     "price": 4.48,
+     "cal": "350 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "LOADED BAKED POTATO",
+     "price": 2.99,
+     "cal": "430 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "RED BEANS & RICE",
+     "price": 2.99,
+     "cal": "230 cal"
+    },
+    {
+     "section": "GLUTEN SENSITIVE",
+     "name": "STEAK TIPS*",
+     "price": 15.99
+    },
+    {
+     "section": "DESSERTS",
+     "name": "FRIED APPLE PIE",
+     "price": 7.49,
+     "cal": "1,080 cal"
+    },
+    {
+     "section": "DESSERTS",
+     "name": "CHEDDAR’S LEGENDARY MONSTER COOKIE",
+     "price": 8.79,
+     "cal": "1,550 cal"
+    },
+    {
+     "section": "DESSERTS",
+     "name": "HOT FUDGE CAKE SUNDAE",
+     "price": 9.29,
+     "cal": "2,510 cal"
+    },
+    {
+     "section": "TEAS, LEMONADES, SOFT DRINKS",
+     "name": "FRESH-BREWED ICED TEAS",
+     "price": 2.99,
+     "from": true,
+     "cal": "140 cal - 200 cal"
+    },
+    {
+     "section": "TEAS, LEMONADES, SOFT DRINKS",
+     "name": "HAND-CRAFTED LEMONADES",
+     "price": 2.99,
+     "from": true,
+     "cal": "120 cal - 180 cal"
+    },
+    {
+     "section": "TEAS, LEMONADES, SOFT DRINKS",
+     "name": "SOFT DRINKS",
+     "price": 2.99,
+     "cal": "0 cal - 160 cal"
+    },
+    {
+     "section": "TEAS, LEMONADES, SOFT DRINKS",
+     "name": "GALLON ICED TEA",
+     "price": 5.79,
+     "from": true,
+     "cal": "1,470 cal - 1,890 cal"
+    },
+    {
+     "section": "TEAS, LEMONADES, SOFT DRINKS",
+     "name": "GALLON LEMONADE",
+     "price": 5.79,
+     "from": true,
+     "cal": "1,320 cal - 1,690 cal"
+    },
+    {
+     "section": "COCKTAILS",
+     "name": "TEXAS FROZEN SWIRL MANGO",
+     "price": 6.99,
+     "cal": "410 cal"
+    },
+    {
+     "section": "COCKTAILS",
+     "name": "TEXAS FROZEN SWIRL RASPBERRY",
+     "price": 6.99,
+     "cal": "420 cal"
+    },
+    {
+     "section": "COCKTAILS",
+     "name": "TEXAS FROZEN SWIRL PEACH",
+     "price": 6.99,
+     "cal": "420 cal"
+    },
+    {
+     "section": "COCKTAILS",
+     "name": "TEXAS FROZEN SWIRL STRAWBERRY",
+     "price": 6.99,
+     "cal": "420 cal"
+    },
+    {
+     "section": "COCKTAILS",
+     "name": "CLASSIC MULE",
+     "price": 7.99,
+     "cal": "130 cal"
+    },
+    {
+     "section": "COCKTAILS",
+     "name": "COCONUT PINEAPPLE MULE",
+     "price": 7.99,
+     "cal": "160 cal"
+    },
+    {
+     "section": "COCKTAILS",
+     "name": "TEXAS MARGARITA",
+     "price": 6.99,
+     "cal": "340 cal"
+    },
+    {
+     "section": "COCKTAILS",
+     "name": "GRANDE TOP SHELF MARGARITA",
+     "price": 9.99,
+     "cal": "470 cal"
+    },
+    {
+     "section": "COCKTAILS",
+     "name": "EL PATRÓN MARGARITA",
+     "price": 10.99,
+     "cal": "230 cal"
+    },
+    {
+     "section": "COCKTAILS",
+     "name": "MAUI MARGARITA",
+     "price": 7.99,
+     "cal": "470 cal"
+    },
+    {
+     "section": "COCKTAILS",
+     "name": "CHEDDAR’S LONG ISLAND ICED TEA",
+     "price": 6.99,
+     "cal": "230 cal"
+    },
+    {
+     "section": "COCKTAILS",
+     "name": "TEXAS SWEET TEA",
+     "price": 6.99,
+     "cal": "230 cal"
+    },
+    {
+     "section": "COCKTAILS",
+     "name": "ISLAND TIKI",
+     "price": 8.99,
+     "cal": "230 cal"
+    },
+    {
+     "section": "COCKTAILS",
+     "name": "PRESIDENTE SANGRIA",
+     "price": 7.99,
+     "cal": "170 cal"
+    },
+    {
+     "section": "COCKTAILS",
+     "name": "CHEDDAR’S PAINKILLER",
+     "price": 8.99,
+     "cal": "350 cal"
+    },
+    {
+     "section": "COCKTAILS",
+     "name": "BOTTLED BEER",
+     "price": 4.99,
+     "from": true,
+     "cal": "210 cal | 100 cal - 290 cal | 100 cal"
+    },
+    {
+     "section": "COCKTAILS",
+     "name": "CHEDDAR'S PAINKILLER",
+     "price": 7.49,
+     "cal": "350 cal"
+    }
+   ]
+  }
+ ]
+}

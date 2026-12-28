@@ -158,7 +158,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [olive-garden-menu-prices-2027, wetherspoon-menu-prices-2027, taco-bell-new-menu-january-2027-luxe-value-prices]
+related: [olive-garden-menu-prices-2027, wetherspoon-menu-prices-2027, cheddars-scratch-kitchen-menu-prices-2027]
 downloads:
   - group: "LongHorn Steakhouse Menu Prices 2027 PDF printables"
     title: "LongHorn Steakhouse Menu Prices 2027 PDF"
