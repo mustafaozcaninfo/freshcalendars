@@ -327,14 +327,15 @@
    "type": "price",
    "query": "digital calendar under 250",
    "lane": "digital",
-   "done": false
+   "done": "thin",
+   "note": "Dec. 28: not written, digital-calendars-under-200, 21-inch-digital-calendars-under-250 and digital-calendars-under-300 already answer it (no page where the guide for the next price step does)"
   },
   {
    "slug": "digital-calendars-with-android-and-google-play",
    "type": "best",
    "query": "android digital calendar with google play",
    "lane": "digital",
-   "done": false
+   "done": "2026-12-28"
   },
   {
    "slug": "21-inch-digital-calendars-under-150",

@@ -1799,39 +1799,53 @@
  },
  {
   "slug": "best-family-planners",
-  "type": "legacy",
-  "primary_query": "best family planners: columns, dates and size compared for 6",
-  "cluster": "best-family-planners",
   "id": 41,
-  "title": "Best Family Planners: Columns, Dates and Size Compared for 5",
-  "enabled": true,
-  "published_at": "2026-11-18T07:00:00.000000Z",
+  "title": "Best Family Planner 2027: 9 Compared by Columns, Dates and Size",
+  "type": "best",
+  "primary_query": "best family planner",
+  "cluster": "best-family-planners",
   "products": [
-   1133,
    1134,
-   1553,
-   10041,
-   10048
+   1814,
+   2100,
+   2101,
+   5900,
+   5918,
+   5929,
+   10048,
+   10515
   ],
   "h2": [
-   "How the five family planners were compared",
-   "Six columns and a grocery list: BEZEND 7 x 9 in organizer",
-   "Six people on one weekly page: tiddler A4 undated planner",
-   "For the refrigerator door: the More Time Moms 13.5 x 16 in calendar",
-   "The same idea in a book: the 8.5 x 11 in family organizer",
-   "Chores, not appointments: the home cleaning planner",
-   "Planner or wall calendar for a family?",
-   "Which family planner starts when you do?",
-   "How many people can a family planner fit on one page?",
-   "Which family planners include meal planning and a grocery list?",
-   "Do any of these family planners come undated?"
+   "How we sorted the nine family planners",
+   "Does each person need a column of their own?",
+   "Which book runs the whole household?",
+   "Would a big week page serve better than a book?",
+   "Is a 17-month planner still useful at New Year?",
+   "What does a family planner cost per month or per week?",
+   "When should the first week start?",
+   "Where do meals and grocery lists go?"
   ],
+  "related": [
+   "family-wall-calendars",
+   "family-planners-under-20",
+   "dated-vs-undated-planner"
+  ],
+  "image": "existing",
+  "published_at": "2026-11-18T07:00:00.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-28",
+  "refresh_by": "2027-01-24",
   "prices": {
-   "1133": 24.95,
    "1134": 12.99,
-   "1552": 25.99,
-   "1553": 5.99,
-   "1599": 15.0
+   "1814": 15.83,
+   "2100": 17.35,
+   "2101": 16.99,
+   "5900": 40.99,
+   "5918": 35.98,
+   "5929": 46.5,
+   "10048": 19.99,
+   "10515": 27.95
   }
  },
  {
@@ -11096,44 +11110,48 @@
   "primary_query": "blue sky planner alternatives",
   "cluster": "blue-sky-planner-alternatives",
   "products": [
+   794,
+   9876,
    10089,
    10097,
-   10098,
-   10114,
-   10133,
-   10201,
    10205,
-   10210,
-   10216
+   10216,
+   13452,
+   13487,
+   14898
   ],
   "h2": [
-   "What size are Blue Sky planners, and which alternatives match?",
-   "Do these Blue Sky alternatives cover the same 2027 dates?",
-   "Which Blue Sky alternative has the heaviest paper?",
-   "Are any of these planners a hardcover like a bound book?",
-   "Where can I compare more weekly planners and print a backup?"
+   "How did we choose these seven?",
+   "What separates them on size, cover, months and price?",
+   "Why would someone pass over a Blue Sky?",
+   "What does Blue Sky charge on its own store?",
+   "The seven alternatives, one by one",
+   "Do the extra months still count at the end of December?",
+   "Which of these publish a paper weight?",
+   "When is a Blue Sky still the better buy?",
+   "Where can I print a backup page or see more weekly planners?"
   ],
   "related": [
    "happy-planner-alternatives",
    "erin-condren-planner-alternatives",
-   "passion-planner-alternatives"
+   "at-a-glance-vs-blue-sky-planners"
   ],
   "image": "https://images.pexels.com/photos/8251161/pexels-photo-8251161.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   "published_at": "2026-12-05T10:28:38.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-26",
-  "refresh_by": "2027-01-22",
+  "price_checked": "2026-12-28",
+  "refresh_by": "2027-01-24",
   "prices": {
+   "794": 14.99,
+   "9876": 12.99,
    "10089": 19.95,
    "10097": 9.99,
-   "10098": 14.99,
-   "10114": 16.95,
-   "10133": 9.99,
-   "10201": 14.99,
    "10205": 6.99,
    "10216": 22.99,
-   "10210": 9.99
+   "13452": 19.95,
+   "13487": 11.99,
+   "14898": 11.89
   }
  },
  {
@@ -16245,6 +16263,61 @@
    "15275": 399.99,
    "15286": 109.99,
    "15293": 209.99
+  }
+ },
+ {
+  "slug": "digital-calendars-with-android-and-google-play",
+  "id": 335,
+  "title": "Digital Calendar With Google Play: 11 Screens by Listing Wording",
+  "type": "best",
+  "primary_query": "digital calendar with google play",
+  "cluster": "digital-calendars-with-android-and-google-play",
+  "products": [
+   5416,
+   5434,
+   9982,
+   9983,
+   10055,
+   10061,
+   10078,
+   10350,
+   11365,
+   11370,
+   15290
+  ],
+  "h2": [
+   "How we picked these eleven listings",
+   "Price, size and Android wording for each screen",
+   "The screens, from 15.6 to 32 inches",
+   "How can you tell whether a listing means Google Play on the screen?",
+   "Is Google Play the same thing as Google Calendar sync?",
+   "Which outside apps do these listings actually name?",
+   "How common is a Play Store on digital calendar listings?",
+   "Will an Android calendar ask for a monthly fee?",
+   "What should you settle before ordering a screen this size?"
+  ],
+  "related": [
+   "digital-calendars-with-google-calendar-sync",
+   "digital-calendars-with-32gb-storage"
+  ],
+  "image": "https://images.pexels.com/photos/16423104/pexels-photo-16423104.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "published_at": "2026-12-28T09:25:24.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-28",
+  "refresh_by": "2027-01-24",
+  "prices": {
+   "5416": 749.99,
+   "5434": 229.99,
+   "9982": 719.99,
+   "9983": 549.99,
+   "10055": 329.99,
+   "10061": 399.99,
+   "10078": 169.0,
+   "10350": 99.99,
+   "11365": 569.99,
+   "11370": 579.0,
+   "15290": 249.99
   }
  }
 ]

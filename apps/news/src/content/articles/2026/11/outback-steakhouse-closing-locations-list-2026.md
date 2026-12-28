@@ -1,9 +1,9 @@
 ---
 title: "Outback Steakhouse Closing Locations 2026: Five Named Closures"
-description: "Outback Steakhouse closing locations in 2026: five closures named by newsrooms, Bloomin' Brands' count of 657 U.S. restaurants and the Out West bankruptcy."
+description: "Outback Steakhouse closing stores: 657 U.S. restaurants counted Sept. 27, 2026, five closures named by newsrooms and the Out West court dates."
 type: news
 publishedAt: "2026-11-05T02:10:00-05:00"
-updatedAt: "2026-11-14T17:18:00-05:00"
+updatedAt: "2026-12-28T03:28:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["outback steakhouse closing locations 2026", "outback steakhouse closures list", "is outback steakhouse closing", "outback steakhouse bankruptcy", "out west restaurant group bankruptcy"]
@@ -17,10 +17,10 @@ assets:
     slug: outback-closures-out-west-key-dates-2026
     group: outback-closures-2026
     title: "Outback Closures and Out West Case 2026: Key Dates"
-    subtitle: "Bloomin' Brands results day and the Out West sale deadlines"
-    note: "Sources: Bloomin' Brands notice of Oct. 16, 2026 (Business Wire); Form 8-K signed Nov. 2, 2026. The court sets the sale schedule; check the case page for changes."
-    description: "One page with three dates: Bloomin' Brands' Nov. 6 results, Out West's Jan. 4 cash limit and the Jan. 31 outside closing date."
-    alt: "Printable grid of Outback and Out West key dates: Nov. 6, 2026 results, Jan. 4, 2027 cash limit and Jan. 31, 2027 outside closing date"
+    subtitle: "Bloomin' Brands results day, the Out West sale hearing and deadlines"
+    note: "Sources: Bloomin' Brands notice of Oct. 16, 2026 (Business Wire); Form 8-K signed Nov. 2, 2026; Stretto sale hearing page. The court sets the sale schedule; check the case page for changes."
+    description: "One page with four dates: Nov. 6 results, the Dec. 17 sale hearing, Out West's Jan. 4 cash limit and the Jan. 31 outside closing date."
+    alt: "Printable grid of Outback and Out West key dates: Nov. 6 results, Dec. 17, 2026 sale hearing, Jan. 4, 2027 cash limit and Jan. 31 closing date"
     data:
       target: { date: "2027-01-31", label: "Outside closing date" }
       columns: ["Bloomin' Brands", "Out West case"]
@@ -28,8 +28,13 @@ assets:
         - date: "2026-11-06"
           cells:
             "Bloomin' Brands": "Third-quarter results released about 6:30 a.m. Eastern Time"
-          src: 9
+          src: 10
           quote: "Friday, November 6, 2026, at approximately 6:30 AM ET"
+        - date: "2026-12-17"
+          cells:
+            "Out West case": "Sale hearing scheduled for 9:30 a.m. Eastern Time"
+          src: 23
+          quote: "The Sale Hearing remains scheduled for December 17, 2026, at 9:30 a.m. (prevailing Eastern Time)."
         - date: "2027-01-04"
           cells:
             "Out West case": "Out West's permitted use of its own cash ends"
@@ -42,7 +47,7 @@ assets:
           quote: "The outside closing date under the Asset Purchase Agreement is January 31, 2027,"
       unconfirmed:
         - { label: "Names of the 10 Out West restaurants closed before the filing", why: "No second newsroom, filing or court document names them" }
-        - { label: "Dates for competing bids, an auction and the sale hearing", why: "Proposed only; the court takes up bidding procedures Nov. 23" }
+        - { label: "Outcome of the Dec. 17 sale hearing", why: "No sale order or closing found on the claims agent's page as of Dec. 28, 2026" }
 hero:
   src: ../../../../assets/news/outback-steakhouse-closing-locations-list-2026/outback-steakhouse-closing-locations-list-2026.webp
   alt: "A hanging Sorry We're Closed sign on a restaurant window, a file photo for the Outback Steakhouse closing locations 2026 list"
@@ -56,24 +61,24 @@ hero:
     authorUrl: "https://commons.wikimedia.org/wiki/User:Artaxerxes"
 summary:
   - "Bloomin' Brands has not published a list of closed Outback Steakhouse restaurants. Its Nov. 6 release counts 657 U.S. Outback restaurants on Sept. 27, 2026, after 4 closures and 2 openings in the quarter, down from 666 on Dec. 28, 2025."
-  - "Out West Restaurant Group, an independent franchisee, filed for Chapter 11 on Nov. 2, 2026 with 61 Outback restaurants after closing 13 this year. Bloomin' Brands has agreed to buy its assets for $26.3 million, subject to court approval and higher bids."
-  - "Named 2026 closures include Washington, Pa. (June 22), East Setauket, N.Y., Staten Island, Evansville, Wyo. and a planned closing in Baltimore. The 10 Out West restaurants closed just before the filing have not been named by a second newsroom."
-  - "Bloomin' Brands reported third-quarter results on Friday, Nov. 6, 2026 at about 6:30 a.m. Eastern Time (ET), and the court hears the sale bidding procedures on Nov. 23."
+  - "Out West Restaurant Group, an independent franchisee, filed for Chapter 11 on Nov. 2, 2026 with 61 Outback restaurants after closing 13 this year. Bloomin' Brands agreed to buy its assets for $26.3 million, subject to court approval and higher bids."
+  - "Named 2026 closures include Washington, Pa. (June 22), East Setauket, N.Y., Staten Island, Evansville, Wyo. and a planned closing in Baltimore. The 10 Out West restaurants closed Oct. 11 to 25, per Gray News, have not been named by a second newsroom."
+  - "The Dec. 11 sale auction was canceled and the sale hearing was scheduled for Dec. 17, 2026. We have not confirmed its outcome, a sale order or a closing; the next listed hearing is Jan. 13, 2027."
 faq:
   - q: "Is Outback Steakhouse closing all its restaurants?"
     a: "No. Bloomin' Brands reported 657 U.S. Outback restaurants on Sept. 27, 2026 (544 company-owned and 113 franchised). The bankruptcy filing is by Out West Restaurant Group, an independent franchisee, not by Bloomin' Brands. The company's Nov. 2 filing says the case has no immediate impact on Out West or company-owned Outback guests."
   - q: "Which Outback Steakhouse locations are closing in 2026?"
     a: "There is no official list. Newsrooms have reported closures in Washington, Pa. (June 22), East Setauket, N.Y., New Springville on Staten Island, Evansville, Wyo. and a planned closing at 2400 Boston St. in Baltimore. Out West Restaurant Group closed 13 restaurants in 2026, 10 of them before its Nov. 2 filing, but a second newsroom has not named them."
   - q: "How many Outback restaurants closed in 2026?"
-    a: "Bloomin' Brands counted 13 U.S. Outback closures in the first three quarters of 2026: five in the quarter ended Mar. 29, four in the quarter ended June 28 and four in the quarter ended Sept. 27, per its Nov. 6 release. Out West's 10 closures before the Nov. 2 filing are reported by newsrooms and are not in a Bloomin' Brands count yet."
+    a: "Bloomin' Brands counted 13 U.S. Outback closures in the first three quarters of 2026: five in the quarter ended Mar. 29, four in the quarter ended June 28 and four in the quarter ended Sept. 27, per its Nov. 6 release. Out West's 10 closures came between Oct. 11 and 25, Gray News reported, after the Sept. 27 end of the newest company count."
   - q: "Did Outback Steakhouse file for bankruptcy?"
-    a: "No. Cerca Trova Restaurant Group Holdings, Inc., doing business as Out West Restaurant Group, filed Chapter 11 in the U.S. Bankruptcy Court for the District of Delaware on Nov. 2, 2026 (case 26-11749). Bloomin' Brands, which owns Outback, agreed on Nov. 1 to buy substantially all of its assets for $26.3 million, subject to court approval and higher bids."
+    a: "No. Cerca Trova Restaurant Group Holdings, Inc., doing business as Out West Restaurant Group, filed Chapter 11 in the U.S. Bankruptcy Court for the District of Delaware on Nov. 2, 2026 (case 26-11749). Bloomin' Brands, which owns Outback, agreed on Nov. 1 to buy substantially all of its assets for $26.3 million, subject to court approval and higher bids. The sale hearing was scheduled for Dec. 17."
   - q: "Do Outback gift cards still work at Out West restaurants?"
-    a: "Bloomin' Brands' Nov. 2 filing lists unredeemed gift cards among the liabilities it would assume in the purchase, which is a deal term and not a customer notice. We found no statement from Outback or Out West about gift cards at the closed restaurants, so ask the restaurant or Outback guest services before you rely on one."
+    a: "Bloomin' Brands' Nov. 2 filing lists unredeemed gift cards among the liabilities it would assume in the purchase, which is a deal term and not a customer notice, and we have not confirmed that the sale was approved. We found no statement from Outback or Out West about gift cards at the closed restaurants, so ask the restaurant or Outback guest services before you rely on one."
   - q: "How do I find out if my Outback is closing?"
     a: "Bloomin' Brands does not publish a closure list, so call the restaurant, check local news and look at the location's own page. A page that is still online is not proof the restaurant is open. If it is in Arizona, California, Colorado, Nevada or New Mexico, it may be an Out West restaurant."
-  - q: "When did Bloomin' Brands report third-quarter results?"
-    a: "On Friday, Nov. 6, 2026 at about 6:30 a.m. Eastern Time, with a call at 8 a.m. Eastern Time the same day, according to the company's Oct. 16 notice. The release includes a table of U.S. Outback openings and closures: 657 restaurants on Sept. 27 after 2 openings and 4 closures."
+  - q: "Has the Out West sale to Bloomin' Brands been approved?"
+    a: "We have not confirmed it. The auction set for Dec. 11 at 10 a.m. Pacific Time was canceled, and the sale hearing was scheduled for Dec. 17, 2026 at 9:30 a.m. Eastern Time. We found no sale order on the claims agent's page as of Dec. 28, and do not know whether the sale closed."
 sources:
   - title: "Form 8-K: Cerca Trova Restaurant Group Holdings, Inc. (Out West) Chapter 11 and asset purchase agreement"
     url: "https://www.sec.gov/Archives/edgar/data/0001546417/000154641726000039/blmn-20261101.htm"
@@ -106,8 +111,8 @@ sources:
     url: "https://www.sec.gov/Archives/edgar/data/1546417/000154641726000009/blmn-20251228.htm"
     publisher: "Bloomin' Brands, Inc. (U.S. Securities and Exchange Commission)"
   - title: "Bloomin' Brands Announces 2026 Q3 Financial Results"
-    url: "https://finance.yahoo.com/markets/stocks/articles/bloomin-brands-announces-2026-q3-113000372.html"
-    publisher: "Bloomin' Brands, Inc. (Business Wire release, copy on Yahoo Finance)"
+    url: "https://www.sec.gov/Archives/edgar/data/1546417/000154641726000043/ex991-earningsq326pressrel.htm"
+    publisher: "Bloomin' Brands, Inc. (U.S. Securities and Exchange Commission)"
     date: "2026-11-06"
   - title: "Bloomin' Brands, Inc. to Host Fiscal 2026 Third Quarter Earnings Conference Call at 8:00 AM ET on November 6, 2026"
     url: "https://finviz.com/news/403605/bloomin-brands-inc-to-host-fiscal-2026-third-quarter-earnings-conference-call-at-8-00-am-et-on-november-6-2026"
@@ -156,6 +161,17 @@ sources:
     url: "https://greaterlongisland.com/after-three-decades-outback-steakhouse-in-merrick-calls-it-a-day/"
     publisher: "Greater Long Island"
     date: "2025-10-27"
+  - title: "Notice of sale, bidding procedures, auction and sale hearing (Case 26-11749, Docket 157)"
+    url: "https://cases.stretto.com/f/AXY1pa8Qavo-N-6gVP2YNWHTtr2qNWURQk8AVAuj1A0Pbxu3zN4n1aRhxZlNr_mteiGkms5f4aqs7WC5-MCyctIgZ6SHmqieHt-OVBcwILFnfS4.pdf"
+    publisher: "Stretto, claims agent, U.S. Bankruptcy Court for the District of Delaware"
+    date: "2026-11-23"
+  - title: "Out West case: sale hearing notice and canceled auction"
+    url: "https://cases.stretto.com/outwest/contentcard/12206-sale-hearing"
+    publisher: "Stretto, claims agent, U.S. Bankruptcy Court for the District of Delaware"
+  - title: "Gray News report on the Out West bankruptcy and closures"
+    url: "https://www.atlantanewsfirst.com/2026/11/08/60-outback-steakhouse-locations-close-after-franchisee-files-bankruptcy-heres-where/"
+    publisher: "Atlanta News First (Gray News)"
+    date: "2026-11-08"
 internalLinks:
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
@@ -165,18 +181,18 @@ related: [veterans-day-free-meals-discounts, holiday-menus-2026-every-chain-trac
 downloads:
   - group: "Outback Closures and Out West Case 2026 printables"
     title: "Outback Closures and Out West Case 2026: Key Dates"
-    description: "One page with three dates: Bloomin' Brands' Nov. 6 results, Out West's Jan. 4 cash limit and the Jan. 31 outside closing date."
+    description: "One page with four dates: Nov. 6 results, the Dec. 17 sale hearing, Out West's Jan. 4 cash limit and the Jan. 31 outside closing date."
     preview: ../../../../assets/news/outback-closures-2026/outback-closures-out-west-key-dates-2026.png
-    alt: "Printable grid of Outback and Out West key dates: Nov. 6, 2026 results, Jan. 4, 2027 cash limit and Jan. 31, 2027 outside closing date"
+    alt: "Printable grid of Outback and Out West key dates: Nov. 6 results, Dec. 17, 2026 sale hearing, Jan. 4, 2027 cash limit and Jan. 31 closing date"
     pdf: "/news/downloads/outback-closures-2026/outback-closures-out-west-key-dates-2026.pdf"
     png: "/news/downloads/outback-closures-2026/outback-closures-out-west-key-dates-2026.png"
     pages: 1
 draft: false
 ---
 
-**Bloomin' Brands, the parent of Outback Steakhouse, has not published a list of the restaurants it has closed, so no complete list exists.** Its filings with the Securities and Exchange Commission (SEC) count 659 U.S. Outback restaurants on June 28, 2026, down from 666 on Dec. 28, 2025, and 657 on Sept. 27, per its Nov. 6 third-quarter release. On Nov. 2, Out West Restaurant Group, an independent Outback franchisee, filed for Chapter 11 with 61 restaurants left after closing 13 this year. Below are the closures that a named newsroom or the company has reported, the official counts, and the dates still ahead.
+**Bloomin' Brands, the parent of Outback Steakhouse, counted 657 U.S. Outback restaurants on Sept. 27, 2026, and has not published a list of the ones it has closed, so no complete list exists.** That count, down from 666 on Dec. 28, 2025, is from its Nov. 6 third-quarter release, filed with the Securities and Exchange Commission (SEC), and is the newest official figure we found. On Nov. 2, Out West Restaurant Group, an independent Outback franchisee, filed for Chapter 11 with 61 restaurants left after closing 13 this year. A hearing on the sale of its restaurants to Bloomin' Brands was scheduled for Dec. 17, and we have not confirmed the outcome. Below are the closures that a named newsroom or the company has reported, the official counts and the court dates.
 
-## Outback Steakhouse locations reported closed in 2026
+## Outback Steakhouse stores reported closed in 2026
 
 Five closures have a named source and enough detail to list. Only the Washington, Pa. closing is backed by a company statement; each of the others rests on one newsroom, and the table says which.
 
@@ -209,9 +225,9 @@ The third-quarter table in the Nov. 6 release covers July through Sept. 27, the 
 
 ## Out West Restaurant Group: 13 closures and 61 restaurants left
 
-Out West Restaurant Group is the trade name of Cerca Trova Restaurant Group Holdings, Inc., an independent franchisee based in San Diego. Bloomin' Brands' Nov. 2 Form 8-K says the company and its subsidiaries filed voluntary Chapter 11 petitions that day in the U.S. Bankruptcy Court for the District of Delaware, and that Out West is "operating 61 Outback Steakhouse restaurants in the western United States." The court's claims agent, Stretto, lists the case as 26-11749 (CTG) and shows hearings on Nov. 23 at 2 p.m. ET on the sale bidding procedures, a lease rejection motion and final first-day requests.
+Out West Restaurant Group is the trade name of Cerca Trova Restaurant Group Holdings, Inc., an independent franchisee based in San Diego. Bloomin' Brands' Nov. 2 Form 8-K says the company and its subsidiaries filed voluntary Chapter 11 petitions that day in the U.S. Bankruptcy Court for the District of Delaware, and that Out West is "operating 61 Outback Steakhouse restaurants in the western United States." The court's claims agent, Stretto, lists the case as 26-11749 (CTG) and listed hearings for Nov. 23 at 2 p.m. ET on the sale bidding procedures, a lease rejection motion and final first-day requests.
 
-Restaurant Business reported on Nov. 2 that Out West "has also closed restaurants, including three earlier this year and 10 leading up to the bankruptcy filing." SanDiegoVille, also on Nov. 2, put the total at 13 closed earlier in 2026. Bloomin' Brands' own filings give the same total by arithmetic:
+Restaurant Business reported on Nov. 2 that Out West "has also closed restaurants, including three earlier this year and 10 leading up to the bankruptcy filing." SanDiegoVille, also on Nov. 2, put the total at 13 closed earlier in 2026. Gray News, in a Nov. 8 report on Atlanta News First, put the 10 closures between Oct. 11 and 25. Bloomin' Brands' own filings give the same total of 13 by arithmetic:
 
 | Where Out West's count is given | Out West restaurants | Change |
 |---|---|---|
@@ -226,21 +242,21 @@ From 74 to 61 is 13 fewer. The three closures through June 28 fit the quarterly 
 
 ### What the sale means for open restaurants
 
-Bloomin' Brands signed a purchase agreement on Nov. 1 to buy substantially all of Out West's assets. The price is $26.3 million, reduced by amounts owed under the debtor-in-possession loan Bloomin' Brands is providing, and it can rise dollar for dollar if specified vendor liabilities fall below $6.1 million. Bloomin' Brands also agreed to lend up to $5.5 million, interest free. The deal needs court approval and can be topped by a higher offer. The 8-K says the filing "has no immediate impact on any Out West or Company-owned Outback Steakhouse guests," and that Out West asked the court to let it keep operating in the ordinary course of business.
+Bloomin' Brands signed a purchase agreement on Nov. 1 to buy substantially all of Out West's assets. The price is $26.3 million, reduced by amounts owed under the debtor-in-possession loan Bloomin' Brands is providing, and it can rise dollar for dollar if specified vendor liabilities fall below $6.1 million. Bloomin' Brands also agreed to lend up to $5.5 million, interest free. The agreement made the deal subject to court approval and higher offers. The court entered its Bidding Procedures Order on Nov. 23, according to the sale notice filed that day (Docket 157). The auction was later canceled. The 8-K says the filing "has no immediate impact on any Out West or Company-owned Outback Steakhouse guests," and that Out West asked the court to let it keep operating in the ordinary course of business.
 
 SanDiegoVille, citing the declaration of Out West's chief executive officer, reported that all 61 remaining restaurants are expected to keep operating during the case. It named six San Diego County restaurants among them: Clairemont, Mission Valley, Poway, National City, El Cajon and San Marcos.
 
 ## Is Outback Steakhouse closing nationwide?
 
-No. The bankruptcy belongs to a franchisee, and Bloomin' Brands is bidding to buy its restaurants. The company still counted 657 U.S. Outback restaurants on Sept. 27, 2026. Its closures are real but gradual: 13 in the first three quarters of 2026 after 24 in 2025. If a nearby Outback has a Veterans Day offer on your list, our [Veterans Day free meals story](/news/veterans-day-free-meals-discounts/) shows Outback's Nov. 10 and 11 deal; call the restaurant first if it sits in the five Out West states.
+No. The bankruptcy belongs to a franchisee, and Bloomin' Brands agreed to buy its restaurants. The company still counted 657 U.S. Outback restaurants on Sept. 27, 2026, after 13 closures in the first three quarters of 2026 and 24 in 2025.
 
 ## What happens to gift cards at Out West restaurants?
 
-The Form 8-K lists "unredeemed gift cards and specified vendor liabilities" among the liabilities Bloomin' Brands would assume in the purchase. That is a term of a proposed deal, and the court has not approved it. We found no statement from Outback or Out West about gift cards at the closed restaurants. Use a card only at a restaurant that is open, and ask the restaurant or Outback guest services before you plan around one.
+The Form 8-K lists "unredeemed gift cards and specified vendor liabilities" among the liabilities Bloomin' Brands would assume in the purchase. That is a term of the purchase agreement, and we have not confirmed that the court approved the sale. We found no statement from Outback or Out West about gift cards at the closed restaurants. Use a card only at a restaurant that is open, and ask the restaurant or Outback guest services before you plan around one.
 
 ## Last year's wave: 11 Outback locations named in October 2025
 
-A year ago, newsrooms named a set of Outback closures that are not part of the 2026 list above. The Independent reported on Oct. 30, 2025 that Bloomin' Brands had confirmed to USA Today on Oct. 29 that it closed restaurants as part of its turnaround plan. A spokesperson said, "These are business decisions that are part of our ongoing turnaround plan." The Independent named 11 Outback locations:
+In October 2025, newsrooms named a set of Outback closures that are not part of the 2026 list above. The Independent reported on Oct. 30, 2025 that Bloomin' Brands had confirmed to USA Today on Oct. 29 that it closed restaurants as part of its turnaround plan. A spokesperson said, "These are business decisions that are part of our ongoing turnaround plan." The Independent named 11 Outback locations:
 
 | City | Address |
 |---|---|
@@ -258,23 +274,26 @@ A year ago, newsrooms named a set of Outback closures that are not part of the 2
 
 Greater Long Island separately reported that the Merrick restaurant served its final meals on Sunday, Oct. 26, 2025. The Independent said staff at closed restaurants were offered jobs at nearby locations where possible. These 2025 closures are not part of the Out West case.
 
-## Dates to watch after the Outback closures
+## Out West sale dates and the next court hearing
 
-| Date | What happens | Source |
+| Date | What happened or is listed | Source |
 |---|---|---|
 | Fri., Nov. 6, 2026 | Bloomin' Brands reported third-quarter results about 6:30 a.m. ET and held a call at 8 a.m. ET | Company notice of Oct. 16; release of Nov. 6 |
 | Mon., Nov. 16, 2026 | Objection deadline for final approval of first-day relief, 4 p.m. ET | Stretto case page |
-| Mon., Nov. 23, 2026 | Court hearings, 2 p.m. ET, on bidding procedures, lease rejection and final first-day requests | Stretto case page |
-| December 2026 (proposed) | Competing bids, an auction and a sale hearing, in a proposed schedule SanDiegoVille reported | SanDiegoVille, Nov. 2 |
+| Mon., Nov. 23, 2026 | The court entered the Bidding Procedures Order | Sale notice, Docket 157 |
+| Tue., Dec. 8, 2026 | Bid deadline at 12 p.m. ET; sale objections due at 4 p.m. ET | Sale notice, Docket 157 |
+| Fri., Dec. 11, 2026 | Auction set for 10 a.m. Pacific Time was canceled | Stretto sale hearing page |
+| Thu., Dec. 17, 2026 | Sale hearing scheduled for 9:30 a.m. ET; outcome not confirmed | Stretto sale hearing page |
 | Mon., Jan. 4, 2027 | Out West may use its cash from operations only until this date, and the loan from Bloomin' Brands ends unless a sale has closed or lenders extend | Form 8-K |
+| Wed., Jan. 13, 2027 | Omnibus hearing, 10 a.m. ET | Stretto case page |
 | Sun., Jan. 31, 2027 | Outside closing date of the purchase agreement | Form 8-K |
 
-The lease rejection motion on the Nov. 23 docket is the filing to watch for restaurant addresses. We could not open the docket's documents. Pencil the dates onto a [November 2026 calendar](/november-calendars.html) and a [December 2026 calendar](/december-calendars.html), or print the one-page sheet below.
+We found no sale order on the claims agent's page as of Dec. 28. Whether the court entered one and whether the sale closed are not confirmed. The Nov. 23 hearing list included a lease rejection motion; we have no restaurant addresses from it. The fall dates are on the [November 2026 calendar](/november-calendars.html) and the [December 2026 calendar](/december-calendars.html), and the one-page sheet below covers four key dates.
 
 ## How to check whether your Outback has closed
 
 1. Call the restaurant and ask whether it is open and whether it is changing hands. A page that is still online is not proof that a restaurant is open.
-2. Search the town's name with "Outback" in local news. Most closures in the list surfaced first in local papers or stations.
+2. Search the town's name with "Outback" in local news. Four of the five closures listed above were reported by local outlets.
 3. If you hold a gift card or a reward, ask Outback guest services about the location you use.
 4. Read the Nov. 6 results table. It shows 4 U.S. Outback closures from July through Sept. 27, though not which ones.
 
@@ -282,8 +301,8 @@ Bloomin' Brands' other chains are outside this case: the Out West filing covers 
 
 ## Print the Outback closures key dates
 
-The free one-page sheet lists the three dates the company's own filings set: Bloomin' Brands' Nov. 6 results, Out West's Jan. 4, 2027 cash limit and the Jan. 31, 2027 outside closing date, with a Done box for each. It uses no Outback or Bloomin' Brands logos or art. For restaurant deals that run into the holidays, see our [holiday menus 2026 tracker](/news/holiday-menus-2026-every-chain-tracker/) and the [Cracker Barrel holiday menu story](/news/cracker-barrel-holiday-menu-2026-thanksgiving-heat-and-serve/).
+The free one-page sheet lists four dates: the Nov. 6 results, the Dec. 17, 2026 sale hearing, Out West's Jan. 4, 2027 cash limit and the Jan. 31, 2027 outside closing date, with a Done box for each. It uses no Outback or Bloomin' Brands logos or art. For restaurant deals over the holidays, see our [holiday menus 2026 tracker](/news/holiday-menus-2026-every-chain-tracker/) and the [Cracker Barrel holiday menu story](/news/cracker-barrel-holiday-menu-2026-thanksgiving-heat-and-serve/).
 
 ## Sources and what we left out
 
-The counts, the Out West case, the purchase terms and the key dates come from Bloomin' Brands' SEC filings, its Oct. 16 results notice and the claims agent's case page. Named closures come from the newsrooms linked in each row. We left out any closure that only an aggregator site or a blocked page reported, including the names of the 10 Out West restaurants. Bloomin' Brands' investor site and Business Wire refused automated access, so we did not use them directly; the results notice is read from a copy on Finviz and the Nov. 6 results release from a copy on Yahoo Finance.
+The counts, the Out West case, the purchase terms and the key dates come from Bloomin' Brands' SEC filings, its Oct. 16 results notice and the claims agent's case pages and sale notice. Named closures come from the newsrooms linked in each row. We left out any closure that only an aggregator site or a blocked page reported, including the names of the 10 Out West restaurants. Bloomin' Brands' investor site and Business Wire refused automated access, so we did not use them directly; the results notice is read from a copy on Finviz.
