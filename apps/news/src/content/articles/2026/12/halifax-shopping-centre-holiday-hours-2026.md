@@ -3,7 +3,7 @@ title: "Halifax Shopping Centre Holiday Hours 2026: Boxing Day Sale Dec. 27"
 description: "Halifax Shopping Centre is closed Dec. 25 and 26 and open 8 a.m. to 9 p.m. Sun. Dec. 27. Day-by-day table, Dec. 20 to Jan. 3, and a free printable."
 type: news
 publishedAt: "2026-12-12T18:40:00-05:00"
-updatedAt: "2026-12-12T18:40:00-05:00"
+updatedAt: "2026-12-27T19:21:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["halifax shopping centre holiday hours 2026", "halifax shopping centre boxing day hours", "halifax shopping centre christmas eve hours", "halifax shopping centre boxing day sale dec 27"]
@@ -19,7 +19,7 @@ assets:
     group: halifax-shopping-centre-holiday-hours-2026
     title: "Halifax Shopping Centre Holiday Hours 2026: Dec. 20 to Jan. 3"
     subtitle: "Posted holiday hours plus the regular hours that apply on the other days"
-    note: "Source: Halifax Shopping Centre, Hours page (read Dec. 12, 2026); Nova Scotia Retail Business Designated Day Closing Act. The mall posts no New Year's Day row. Weekdays are computed."
+    note: "Source: Halifax Shopping Centre, Hours page (read Dec. 12 and 27, 2026); Nova Scotia Retail Business Designated Day Closing Act. The mall posts no New Year's Day row. Weekdays are computed."
     description: "One-page Halifax Shopping Centre holiday hours card for 2026: Dec. 20 to Jan. 3 with Christmas Eve, the Dec. 27 Boxing Day Sale and New Year's times."
     alt: "Printable Halifax Shopping Centre holiday hours 2026 table: Christmas Eve, closed Dec. 25 and 26, Boxing Day Sale Dec. 27, New Year's Eve"
     data:
@@ -70,9 +70,9 @@ assets:
         - cells: { date: "Sat., Jan. 2", hours: "9:30 a.m. to 9 p.m.", tag: "Regular hours" }
           src: 1
           quote: "Saturday 9:30 AM - 9 PM"
-        - cells: { date: "Sun., Jan. 3", hours: "10 a.m. to 6 p.m.", tag: "Regular hours" }
+        - cells: { date: "Sun., Jan. 3", hours: "noon to 5 p.m.", tag: "Regular hours" }
           src: 1
-          quote: "Sunday 10 AM - 6 PM"
+          quote: "Sunday 12 PM - 5 PM"
       note: "Regular-hours rows are the mall's weekly schedule; the mall posts no special hours for them. Write your store's hours here."
 hero:
   src: ../../../../assets/news/halifax-shopping-centre-holiday-hours-2026/halifax-shopping-centre-holiday-hours-2026.webp
@@ -87,7 +87,7 @@ hero:
     authorUrl: "https://commons.wikimedia.org/wiki/User:Ben_MacLeod"
 summary:
   - "Halifax Shopping Centre is closed Friday, Dec. 25, and Saturday, Dec. 26, 2026, the mall's Hours page says."
-  - "The mall lists a Boxing Day Sale on Sunday, Dec. 27, from 8 a.m. to 9 p.m., two hours earlier than the 10 a.m. regular Sunday opening."
+  - "The mall lists a Boxing Day Sale on Sunday, Dec. 27, from 8 a.m. to 9 p.m., four hours earlier than the noon regular Sunday opening."
   - "Christmas Eve and New Year's Eve, both Thursdays, run 9:30 a.m. to 5 p.m."
   - "The mall posts no New Year's Day row; New Year's Day is a designated retail closing day under Nova Scotia law."
 faq:
@@ -98,12 +98,12 @@ faq:
   - q: "Is Halifax Shopping Centre open on New Year's Day 2027?"
     a: "The mall has not posted hours for Friday, Jan. 1, 2027. New Year's Day is a designated retail closing day in Nova Scotia, so retail sales are barred that day except for the businesses the law exempts. Call the mall before you go."
   - q: "What are Halifax Shopping Centre's regular hours?"
-    a: "Monday to Saturday 9:30 a.m. to 9 p.m. and Sunday 10 a.m. to 6 p.m., according to the mall's Hours page."
+    a: "Monday to Saturday 9:30 a.m. to 9 p.m. and Sunday noon to 5 p.m., according to the mall's Hours page."
 sources:
   - title: "Hours - Halifax Shopping Centre"
     url: "https://www.halifaxshoppingcentre.com/hours"
     publisher: "Halifax Shopping Centre"
-    date: "2026-12-12"
+    date: "2026-12-27"
   - title: "Contact Us - Halifax Shopping Centre"
     url: "https://www.halifaxshoppingcentre.com/contact-us"
     publisher: "Halifax Shopping Centre"
@@ -137,11 +137,11 @@ downloads:
 draft: false
 ---
 
-**Halifax Shopping Centre is closed on Friday, Dec. 25, and Saturday, Dec. 26, 2026, and open 8 a.m. to 9 p.m. for its Boxing Day Sale on Sunday, Dec. 27, according to the mall's Hours page.** Christmas Eve and New Year's Eve both run 9:30 a.m. to 5 p.m. The page was read on Dec. 12, 2026.
+**Halifax Shopping Centre is closed on Friday, Dec. 25, and Saturday, Dec. 26, 2026, and open 8 a.m. to 9 p.m. for its Boxing Day Sale on Sunday, Dec. 27, according to the mall's Hours page.** Christmas Eve and New Year's Eve both run 9:30 a.m. to 5 p.m. The page was read on Dec. 12 and Dec. 27, 2026.
 
 ## Halifax Shopping Centre hours from Dec. 20 to Jan. 3
 
-The mall lists six holiday dates after Dec. 13: Dec. 20, Dec. 24, Dec. 25, Dec. 26, Dec. 27 and Dec. 31. The other rows use its regular weekly hours: Monday to Saturday 9:30 a.m. to 9 p.m. and Sunday 10 a.m. to 6 p.m. The mall posts no special hours for those days. Weekdays are computed.
+The mall lists six holiday dates after Dec. 13: Dec. 20, Dec. 24, Dec. 25, Dec. 26, Dec. 27 and Dec. 31. The other rows use its regular weekly hours: Monday to Saturday 9:30 a.m. to 9 p.m. and Sunday noon to 5 p.m. The mall posts no special hours for those days. Weekdays are computed.
 
 | Date | Mall hours | Label |
 |---|---|---|
@@ -159,11 +159,11 @@ The mall lists six holiday dates after Dec. 13: Dec. 20, Dec. 24, Dec. 25, Dec. 
 | Thu., Dec. 31 | 9:30 a.m. to 5 p.m. | New Year's Eve |
 | Fri., Jan. 1, 2027 | Not posted (retail closing day) | New Year's Day |
 | Sat., Jan. 2 | 9:30 a.m. to 9 p.m. | Regular hours |
-| Sun., Jan. 3 | 10 a.m. to 6 p.m. | Regular hours |
+| Sun., Jan. 3 | noon to 5 p.m. | Regular hours |
 
 ## Is Halifax Shopping Centre open on Boxing Day 2026?
 
-No. The mall lists Boxing Day, Saturday, Dec. 26, as closed. It holds its Boxing Day Sale a day later, on Sunday, Dec. 27, from 8 a.m. to 9 p.m. A regular Sunday is 10 a.m. to 6 p.m., so the mall opens two hours earlier and closes three hours later than usual. Mark both days on the [December 2026 calendar](/december-calendars.html).
+No. The mall lists Boxing Day, Saturday, Dec. 26, as closed. It holds its Boxing Day Sale a day later, on Sunday, Dec. 27, from 8 a.m. to 9 p.m. A regular Sunday is noon to 5 p.m., so the sale day opens four hours earlier and closes four hours later. Mark both days on the [December 2026 calendar](/december-calendars.html).
 
 Nova Scotia also lists Boxing Day as a designated retail closing day; the province-by-province rules are in [what is open on Christmas and Boxing Day by province](/news/whats-open-christmas-boxing-day-2026-canada-by-province/).
 
@@ -173,11 +173,11 @@ Thursday, Dec. 24, runs 9:30 a.m. to 5 p.m. Thursday, Dec. 31, runs the same hou
 
 ## Extended Sunday hours on Dec. 13 and Dec. 20
 
-The mall labels Sunday, Dec. 13, and Sunday, Dec. 20, as extended hours, open 10 a.m. to 6 p.m. Those are the same hours as a regular Sunday on the mall's weekly schedule.
+The mall labels Sunday, Dec. 13, and Sunday, Dec. 20, as extended hours, open 10 a.m. to 6 p.m. A regular Sunday on the mall's weekly schedule is noon to 5 p.m., so those days open two hours earlier and close one hour later.
 
 ## Is Halifax Shopping Centre open on New Year's Day 2027?
 
-The mall has not posted a New Year's Day row for Friday, Jan. 1, 2027. New Year's Day is a designated day under Nova Scotia's Retail Business Designated Day Closing Act, which says "no person shall, on a designated day, ... sell, offer for sale or purchase any goods or services by retail." The Act exempts some businesses, so check with the mall or a store before you go. Saturday, Jan. 2, and Sunday, Jan. 3, carry no holiday row, so the regular hours apply: 9:30 a.m. to 9 p.m. and 10 a.m. to 6 p.m. Mark the dates on the [January 2027 calendar](/january-calendars.html).
+The mall has not posted a New Year's Day row for Friday, Jan. 1, 2027. New Year's Day is a designated day under Nova Scotia's Retail Business Designated Day Closing Act, which says "no person shall, on a designated day, ... sell, offer for sale or purchase any goods or services by retail." The Act exempts some businesses, so check with the mall or a store before you go. Saturday, Jan. 2, and Sunday, Jan. 3, carry no holiday row, so the regular hours apply: 9:30 a.m. to 9 p.m. on Saturday and noon to 5 p.m. on Sunday. Mark the dates on the [January 2027 calendar](/january-calendars.html).
 
 ## Where Halifax Shopping Centre is and who to call
 
