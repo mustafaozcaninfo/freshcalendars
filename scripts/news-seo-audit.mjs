@@ -65,7 +65,10 @@ check("01-ADS-CENTER", "One top ad under the breadcrumb (stories: plus one fixed
     const heads = [...main.matchAll(/<aside class="ad-slot ad-slot--head"[^>]*>/g)];
     if (heads.length > 1) return `${heads.length} headline units (max 1)`;
     if (heads.length && !isArticle(h)) return "headline unit outside a story";
-    if (heads.length && (!/aria-label="Advertisement"/.test(heads[0][0]) || !/<\/h1>\s*$/.test(main.slice(0, heads[0].index)))) return "headline unit unlabeled or not right under the H1";
+    // Answer-first stories (layout test of 2026-12-28, data-layout="b") carry it after the answer
+    // block instead: the lede and the body up to its first table come before any ad but the banner.
+    const underH1 = (i) => /<\/h1>\s*$/.test(main.slice(0, i)) || (/data-layout="b"/.test(main) && /<div class="prose-answer prose-news"[\s\S]*<\/div>\s*$/.test(main.slice(0, i)));
+    if (heads.length && (!/aria-label="Advertisement"/.test(heads[0][0]) || !underH1(heads[0].index))) return "headline unit unlabeled or not right under the H1 (or the answer block)";
     if (heads.length && /<meta name="robots" content="noindex/.test(h)) return "ads on a policy or noindex page";
     const ads = [...main.matchAll(/<aside class="ad-slot[^"]*"[^>]*>/g)].filter((m) => !/ad-slot--(banner|head)/.test(m[0]));
     const stray = (main.match(/<ins class="adsbygoogle/g) ?? []).length - ads.length - banners.length - heads.length;
@@ -453,8 +456,7 @@ warn("03-VELOCITY", "Busy publishing week: more than 150 stories in a 7-day wind
   return worst <= 150 ? [] : [`${worst} stories in the busiest 7 days`];
 });
 /** The story body up to its own closing </div>; a lazy match stopped at the first nested div and skipped most of some stories. */
-const proseOf = (h) => {
-  const start = h.search(/<div class="prose-news[^>]*>/);
+const divAt = (h, start) => {
   if (start < 0) return "";
   const open = h.indexOf(">", start) + 1;
   let depth = 1;
@@ -464,6 +466,9 @@ const proseOf = (h) => {
   }
   return h.slice(open);
 };
+// The story body; on an answer-first story (data-layout="b") its first part sits above the hero in
+// its own block, so both blocks are read in page order.
+const proseOf = (h) => `${divAt(h, h.search(/<div class="prose-answer prose-news"[^>]*>/))} ${divAt(h, h.search(/<div class="prose-news[^>]*>/))}`.trim();
 const plain = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#39;|&apos;/g, "'").replace(/&amp;/g, "&").replace(/&[a-z#0-9]+;/g, " ").replace(/\s+/g, " ").trim();
 
 check("01-HEADING-ORDER", "Logical heading hierarchy, no skipped levels inside <main> (§01 l.315, §08 l.2601)", () =>
