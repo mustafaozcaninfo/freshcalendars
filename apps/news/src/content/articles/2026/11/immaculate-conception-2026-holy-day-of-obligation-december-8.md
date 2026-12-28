@@ -101,6 +101,7 @@ assets:
         - { date: "2027-08-15", src: 1, quote: "August 15, the solemnity of the Assumption of the Blessed Virgin Mary" }
         - { date: "2027-11-01", src: 1, quote: "November 1, the solemnity of All Saints" }
         - { date: "2027-12-08", src: 1, quote: "December 8, the solemnity of the Immaculate Conception" }
+noindex: true
 ---
 
 The solemnity of the Immaculate Conception falls on **Tuesday, Dec. 8, 2026**, and the United States Conference of Catholic Bishops (USCCB) lists "December 8, the solemnity of the Immaculate Conception" among the holy days of obligation in the United States, so Mass is required. The USCCB's rule that lifts the duty on a Saturday or a Monday does not name Dec. 8. This story gives the Dec. 8 weekday through 2031 and every U.S. holy day from Advent 2026 to December 2027.

@@ -116,6 +116,7 @@ downloads:
     png: "/news/downloads/elf-day-2026/elf-day-2026-planner-a4.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Alzheimer's Society's Elf Day 2026 is Wednesday 2 December,** according to the charity's Elf Day page (read Nov. 14, 2026), and registrations opened on 1 September 2026. Below are the sign-up facts, a countdown with suggested dates, the next four Elf Day dates and a one-page printable planner.

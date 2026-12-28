@@ -151,6 +151,7 @@ internalLinks:
     label: "December 2026 printable calendar"
 related: [ncaa-mens-college-cup-2026-bracket-schedule-cary, ncaa-volleyball-tournament-2026-bracket-schedule-final-four-san-antonio]
 draft: false
+noindex: true
 ---
 
 **The third round of the 2026 National Collegiate Athletic Association (NCAA) women's soccer tournament was Monday, Nov. 30, with eight games from 4 p.m. to 8 p.m. ET; the quarterfinals were Saturday, Dec. 5, and the Women's College Cup is today, Thursday, Dec. 10 (semifinals) and Sunday, Dec. 13 (final) at First Horizon Stadium at WakeMed Soccer Park in Cary, North Carolina.** The final kicks off at 7 p.m. ET on ESPN2, according to the NCAA's printable bracket. Below: the third-round games in four U.S. time zones, the second-round results, the first-round kickoffs, the dates of each round with weekdays and a printable watch guide.

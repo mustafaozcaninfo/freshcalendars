@@ -91,6 +91,7 @@ downloads:
     png: "/news/downloads/dutch-bros-holiday-2026/dutch-bros-holiday-menu-2026-checklist.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Dutch Bros announced its 2026 holiday drink lineup on Nov. 1, 2026, with new Merry Magic and Sprinkle Cookie drinks on the menu at all 1,225+ locations while supplies last, according to the company's release.** Hazelnut Truffle and Candy Cane return, and a Holiday Sugar Cookie Cake Pop joins the food case. Below is every item with the forms Dutch Bros lists for it, a 2025 comparison and a printable table.

@@ -107,6 +107,7 @@ downloads:
     png: "/news/downloads/thunder-schedule-2026/thunder-schedule-november-2026-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The Oklahoma City Thunder are 4-3 in November 2026 and play next at Sacramento on Sunday, Nov. 15, at 8 p.m. Central Time (CT), which is 9 p.m. Eastern Time (ET), according to the National Basketball Association (NBA).** The NBA lists 15 Thunder games in November, and a one-page printable of all of them is further down.

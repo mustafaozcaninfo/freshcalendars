@@ -102,6 +102,7 @@ internalLinks:
     label: "Printable weekly calendar"
 related: [golden-state-warriors-schedule-december-2026-game-times-tv-christmas-printable, nba-cup-2026-schedule-dates-group-play-knockouts-final-indianapolis, denver-nuggets-schedule-november-2026-game-times-tv-mexico-city-printable]
 draft: false
+noindex: true
 ---
 
 **The Golden State Warriors' next game is Monday, Nov. 16, 2026, at New Orleans, at 5 p.m. Pacific Time (PT), which is 8 p.m. Eastern Time (ET), according to the National Basketball Association (NBA) official schedule.** The NBA lists no national TV for that game. The Warriors' five home games from Nov. 1 to Nov. 9 and their Nov. 11 game at Houston and Nov. 13 Cup game at San Antonio have been played; the NBA's schedule PDF does not carry scores.

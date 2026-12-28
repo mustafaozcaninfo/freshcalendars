@@ -104,6 +104,7 @@ downloads:
     png: "/news/downloads/world-aids-day-2026/world-aids-day-2026-checklist.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **World AIDS Day is held on Dec. 1, a Tuesday in 2026, and the 2026 theme is "Ending AIDS starts with access" (checked Nov. 20, 2026).** The federal human immunodeficiency virus (HIV) information site HIV.gov says the day is held on "December 1" and that "the first World AIDS Day took place in 1988." The Joint United Nations Programme on HIV/AIDS (UNAIDS) lists the theme as access and says, "The theme of this year's World AIDS Day is access," and describes it as "Access to services, rights, resources and political leadership."

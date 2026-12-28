@@ -94,6 +94,7 @@ internalLinks:
     label: "December 2026 printable calendar"
 related: [sports-on-tv-today-november-29-2026, nba-games-today-november-2-2026, nba-cup-2026-schedule-dates-group-play-knockouts-final-indianapolis]
 draft: false
+noindex: true
 ---
 
 **There are 10 National Basketball Association (NBA) games on Sunday, Nov. 29, 2026, from 3:30 p.m. to 9:00 p.m. Eastern Time (ET), and Boston Celtics at San Antonio Spurs at 4:00 p.m. ET is the one on national TV, NBA TV, per the ESPN and CBS Sports schedules.** The two schedules agree on every matchup, tip-off time and arena. The other nine games are on local team broadcasts and NBA League Pass.

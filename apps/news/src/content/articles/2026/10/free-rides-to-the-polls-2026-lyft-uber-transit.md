@@ -222,6 +222,7 @@ downloads:
     png: "/news/downloads/free-rides-to-the-polls-2026/free-rides-to-the-polls-2026-codes-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 These 2026 Election Day ride offers have ended: Lyft's VOTE26 code and the transit agencies' free fares ran only through Election Day, Tuesday, Nov. 3, 2026, and Lime's HEADCOUNT code ran Oct. 24 to Nov. 3, so for what came next see [when we will know the 2026 results](/news/when-will-we-know-election-results-2026-midterms/).

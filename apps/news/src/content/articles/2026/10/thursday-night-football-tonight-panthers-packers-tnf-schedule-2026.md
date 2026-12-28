@@ -110,6 +110,7 @@ downloads:
     png: "/news/downloads/tnf-2026/tnf-schedule-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The Green Bay Packers beat the Carolina Panthers 27-19 on Thursday Night Football (TNF) on Thursday, Oct. 29, 2026, at Lambeau Field, per the ESPN Week 8 scoreboard.** Kickoff was at 8:15 p.m. Eastern Time (ET) on Prime Video, per the National Football League (NFL) and Amazon. It was Week 8 of the NFL season. The next Thursday game is Colts at Texans on Nov. 19 (see the schedule below).

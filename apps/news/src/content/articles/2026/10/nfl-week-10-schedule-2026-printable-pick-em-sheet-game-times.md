@@ -92,6 +92,7 @@ internalLinks:
     label: "Printable weekly calendar"
 related: [nfl-week-11-schedule-2026-printable-pick-em-sheet-game-times, nfl-trade-deadline-2026-november-10-time-et, printable-nfl-pickem-sheets-2026]
 draft: false
+noindex: true
 ---
 
 **The National Football League (NFL) plays 14 Week 10 games from Thursday, Nov. 12 to Monday, Nov. 16, 2026, including Patriots at Lions in Munich at 9:30 a.m. Eastern Time (ET) on Sunday, according to NFL.com.** The Washington Commanders beat the New York Giants 24-21 in the Thursday opener, NFL.com shows. The sections below cover the 14-game table, a time-zone grid that includes Munich, a rest-day table for teams on short or long breaks, and a printable pick'em sheet with a Monday total-points tiebreaker.

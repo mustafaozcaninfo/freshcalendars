@@ -81,6 +81,7 @@ internalLinks:
     label: "2026 holidays list"
 related: [hanukkah-2026-dates-calendar, national-menorah-lighting-2026-ellipse-december-6, dallas-menorah-lighting-2026-klyde-warren-park-december-6]
 draft: false
+noindex: true
 ---
 
 **The Chanukah at Riverwalk menorah lighting is Sunday, Dec. 6, 2026, from 4 to 6 p.m. Central Time at Spanish Plaza, 500 Port of New Orleans Pl., according to the events page of The Outlet Collection at Riverwalk.** The event is held with Chabad of Louisiana, and the night before, a menorah car parade leaves Uptown at 7:30 p.m.

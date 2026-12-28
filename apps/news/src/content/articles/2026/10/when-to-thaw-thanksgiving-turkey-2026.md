@@ -78,6 +78,7 @@ internalLinks:
     label: "Printable weekly calendar"
 related: [thanksgiving-leftovers-how-long-turkey-and-sides-last-2026, turkey-hotlines-2026-butterball-talk-line-usda-hours, christmas-dinner-2026-planner-cooking-timeline-printable]
 draft: false
+noindex: true
 ---
 
 **Thanksgiving Day in the United States is Thursday, Nov. 26, 2026, and a 16 to 20 pound frozen turkey should go into the refrigerator around Nov. 21 or 22.** The U.S. Department of Agriculture (USDA) says to allow about 24 hours of thawing for every 4 to 5 pounds in a refrigerator set at 40°F (4°C) or below. The Centers for Disease Control and Prevention (CDC) gives the same rule of thumb.

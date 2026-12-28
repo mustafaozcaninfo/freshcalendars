@@ -110,6 +110,7 @@ internalLinks:
     label: "2026 holidays list"
 related: [hanukkah-2026-dates-calendar, houston-menorah-lighting-2026-city-hall-december-6, new-orleans-menorah-lighting-2026-riverwalk-spanish-plaza-december-6]
 draft: false
+noindex: true
 ---
 
 **Intown Chabad lists its Chanukah menorah lighting at Klyde Warren Park, 2012 Woodall Rodgers Fwy, Dallas, on Sunday, Dec. 6, 2026 at 6 p.m. Central Time (CT).** Galleria Dallas, Frisco and Richardson light at 5 p.m. the same day, and Plano follows on Monday, Dec. 7. Chabad.org gives Hanukkah 2026 as starting at sundown on Friday, Dec. 4, with the eighth candle on Friday, Dec. 11.

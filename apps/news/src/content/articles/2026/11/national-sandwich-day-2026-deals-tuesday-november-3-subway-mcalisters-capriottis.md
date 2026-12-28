@@ -87,6 +87,7 @@ downloads:
     pdf: "/news/downloads/sandwich-day-2026/national-sandwich-day-2026-deals-checklist.pdf"
     png: "/news/downloads/sandwich-day-2026/national-sandwich-day-2026-deals-checklist.png"
     pages: 1
+noindex: true
 ---
 
 National Sandwich Day 2026 was Tuesday, Nov. 3, and three chains confirmed deals on their own pages: Subway's Footlong offer (Oct. 27 through Nov. 8, per its Oct. 21 newsroom release), McAlister's Deli's $5 sandwich (Oct. 30 through Nov. 3, per its home page) and Capriotti's Sandwich Shop's buy one, get one (BOGO) 50% off all subs on Nov. 3 only, per its deals page. All three were for rewards members. We checked each page on Nov. 1, 2026, and all three offers have now ended.

@@ -97,6 +97,7 @@ downloads:
     png: "/news/downloads/election-2026/maine-ranked-choice-ballot-guide-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Maine voters on Tuesday, Nov. 3, 2026 will rank candidates in the U.S. Senate race under Public Law 2025, chapter 539, and requests for an absentee ballot were due Thursday, Oct. 29 (now passed).** The Maine Secretary of State's election pages could not be read for this story, so the facts below come from the law itself, Spectrum News, the Portland Press Herald and the U.S. Election Assistance Commission (EAC). Confirm anything personal with your town clerk.

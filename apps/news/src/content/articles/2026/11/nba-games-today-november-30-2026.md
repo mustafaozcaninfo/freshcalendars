@@ -88,6 +88,7 @@ internalLinks:
     label: "December 2026 printable calendar"
 related: [nba-games-today-december-1-2026, monday-night-football-tonight-panthers-buccaneers-mnf-november-30-2026, nba-cup-2026-schedule-dates-group-play-knockouts-final-indianapolis]
 draft: false
+noindex: true
 ---
 
 **Seven National Basketball Association (NBA) games are scheduled for Monday, Nov. 30, 2026, with the first tip-off at 7:00 p.m. Eastern Time (ET) and Lakers at Rockets, the only game with a national TV listing, at 7:30 p.m. ET on NBC Sports Network (NBCSN), per ESPN and CBS Sports.** The last game, Pelicans at Kings, starts at 10:00 p.m. ET.

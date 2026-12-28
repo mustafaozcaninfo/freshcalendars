@@ -117,6 +117,7 @@ downloads:
     png: "/news/downloads/acc-championship-game-2026/acc-championship-game-2026-game-day-card.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The 2026 Atlantic Coast Conference (ACC) Football Championship Game is Saturday, Dec. 5, 2026, at Bank of America Stadium in Charlotte, North Carolina, with kickoff at noon ET on ABC, according to the ACC.** The conference's announcement is titled "2026 ACC Football Championship Game to kick off at noon ET on ABC" (Jan. 26, 2026), and Fox Sports confirms the date, site, time and network in its 2026 ACC schedule, updated Aug. 19, 2026.

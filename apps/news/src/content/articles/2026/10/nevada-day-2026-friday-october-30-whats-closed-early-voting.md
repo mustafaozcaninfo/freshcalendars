@@ -108,6 +108,7 @@ downloads:
     pdf: "/news/downloads/nevada-day-2026/nevada-day-weekend-holidays-2026-ink.pdf"
     png: "/news/downloads/nevada-day-2026/nevada-day-weekend-holidays-2026-ink.png"
     pages: 1
+noindex: true
 ---
 
 Nevada Day was observed **Friday, Oct. 30, 2026**, a state legal holiday under Nevada Revised Statutes (NRS) 236.015, which sets it on the last Friday in October. The statute reads: "Nevada Day is October 31 but is to be observed on the last Friday in October." State, county and city offices, courts, public schools and the Nevada System of Higher Education closed, and in-person early voting for the Nov. 3 general election still ran that day.

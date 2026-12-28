@@ -133,6 +133,7 @@ downloads:
     png: "/news/downloads/trader-joes-hours-2026/trader-joes-holiday-hours-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Trader Joe's is closed on Thanksgiving Day, Thursday, Nov. 26, 2026, according to Yahoo Shopping, FOX 4 Dallas-Fort Worth and Voz.** The site traderjoes.com blocked automated access, so no Trader Joe's page was read for this story, and the company has not announced hours for the other holidays.

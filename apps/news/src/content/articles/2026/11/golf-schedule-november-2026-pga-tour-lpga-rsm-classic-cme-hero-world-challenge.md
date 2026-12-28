@@ -96,6 +96,7 @@ downloads:
     png: "/news/downloads/pro-golf-2026/pro-golf-schedule-november-december-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Pro golf's current week finishes Sunday, Nov. 15, 2026, with the Professional Golfers' Association (PGA) Tour's Austin Championship presented by Compliance Solutions in Austin, Texas, and the Ladies Professional Golf Association (LPGA) Tour's The ANNIKA driven by Gainbridge at Pelican in Belleair, Florida, according to the tours' schedules.** The RSM Classic and the CME Group Tour Championship follow Nov. 19-22. The tables below put the two tours side by side through mid-December, and a one-page printable follows.

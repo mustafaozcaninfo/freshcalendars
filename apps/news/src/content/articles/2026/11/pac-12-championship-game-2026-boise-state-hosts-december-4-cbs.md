@@ -114,6 +114,7 @@ downloads:
     png: "/news/downloads/pac-12-championship-game-2026/pac-12-championship-game-2026-watch-guide.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **San Diego State plays at Boise State in the 2026 Pac-12 Championship Game on Friday, Dec. 4, 2026, at 5 p.m. PT (8 p.m. ET) on CBS and Paramount+ at Albertsons Stadium in Boise, Idaho, the Pac-12 Conference said.** The Pac-12's broadcast release says the game "will air on CBS and be streamed live on Paramount+ with a kick-off at 5 p.m. PT."

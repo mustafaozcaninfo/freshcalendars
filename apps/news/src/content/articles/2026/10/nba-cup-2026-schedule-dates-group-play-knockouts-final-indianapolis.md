@@ -115,6 +115,7 @@ downloads:
     png: "/news/downloads/nba-cup-2026/nba-cup-2026-schedule.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The Emirates NBA Cup 2026 Championship is Boston Celtics vs. San Antonio Spurs on Fri., Dec. 11 at 8 p.m. Eastern Time (ET), which is 7 p.m. CT, 6 p.m. MT and 5 p.m. PT, on Prime Video at Hinkle Fieldhouse in Indianapolis, according to NBA.com.** The competition began on Fri., Oct. 30. NBA.com says the competition "begins on Oct. 30 and concludes Dec. 11 with the Emirates NBA Cup 2026 Championship." Opening night was a Prime Video doubleheader: the New York Knicks at the Philadelphia 76ers at 7:30 p.m. ET and the Los Angeles Lakers at the Golden State Warriors at 10 p.m. ET.

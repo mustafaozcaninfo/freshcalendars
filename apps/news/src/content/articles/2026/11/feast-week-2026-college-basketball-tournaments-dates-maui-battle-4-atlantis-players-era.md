@@ -140,6 +140,7 @@ internalLinks:
     label: "When is Thanksgiving?"
 related: [college-basketball-opening-night-2026-top-25-games-times-tv-champions-classic, thanksgiving-football-schedule-2026-nfl-college-games, les-schwab-invitational-2026-schedule-game-times]
 draft: false
+noindex: true
 ---
 
 **The 2026 Southwest Maui Invitational runs Nov. 23-25 at Lahaina Civic Center, Battle 4 Atlantis runs Nov. 25-27 in the Bahamas and Players Era 16 runs Nov. 24-28 in Las Vegas, according to the tournaments' own announcements.** Below: a day-by-day Feast Week calendar from Friday, Nov. 20 to Saturday, Nov. 28, every confirmed field and a one-page printable.

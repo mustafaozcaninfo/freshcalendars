@@ -123,6 +123,7 @@ downloads:
     png: "/news/downloads/big-ten-championship-game-2026/big-ten-championship-game-2026-game-day-card.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The 2026 Discover Big Ten Football Championship Game is Saturday, Dec. 5, 2026, at Lucas Oil Stadium in Indianapolis, with an 8 p.m. ET kickoff on FOX, according to the Big Ten.** No. 1 Indiana plays No. 2 University of California, Los Angeles (UCLA), the top two teams in the conference standings, in what the Big Ten calls the 16th and final championship game. The conference's game page says tickets are "on sale now on Ticketmaster" and lists no prices.

@@ -139,6 +139,7 @@ downloads:
     png: "/news/downloads/violence-against-women-day-2026/16-days-of-activism-2026-calendar-nov-25-dec-10.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The International Day for the Elimination of Violence against Women is Wednesday, Nov. 25, 2026,** according to the United Nations (UN) observance page, and the 16 Days of Activism that start that day run to Dec. 10. Below are all 16 days on a calendar with the UN days inside the span, the 2026 theme as UN Women gives it, and a free printable.

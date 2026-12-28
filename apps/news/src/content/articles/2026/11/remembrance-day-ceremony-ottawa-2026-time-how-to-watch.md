@@ -128,6 +128,7 @@ assets:
       unconfirmed:
         - { label: "Broadcast and livestream channels", why: "No 2026 listing was posted when checked on Nov. 9, 2026" }
         - { label: "Road closures and transit detours", why: "No 2026 notice from the City of Ottawa was posted when checked" }
+noindex: true
 ---
 
 **The National Remembrance Day Ceremony at the National War Memorial in Ottawa was on Wednesday, Nov. 11, 2026, and was set to start at approximately 10:45 a.m. Eastern Time (ET) with the arrival of dignitaries, according to Ottawa Tourism.** Virginia Hicks, the 2026 National Silver Cross Mother, was to place a wreath. Below are the day in order, the times for other Canadian time zones and a printable timeline.

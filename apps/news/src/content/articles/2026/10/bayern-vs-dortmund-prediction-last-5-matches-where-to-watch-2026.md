@@ -119,6 +119,7 @@ internalLinks:
     label: "When does daylight saving time end?"
 related: [soccer-on-tv-this-weekend-october-30-november-2-2026-us-channels, champions-league-november-2026-schedule-kickoff-times-et-matchday-4-5, premier-league-fixtures-this-weekend-october-31-november-2-2026-kickoff-times-tv]
 draft: false
+noindex: true
 ---
 
 **Bayern Munich and Borussia Dortmund drew 2-2 in Der Klassiker at the Allianz Arena on Saturday, Oct. 31, 2026, leaving the two clubs level on 18 points.** Konrad Laimer put Bayern ahead, Serhou Guirassy equalized, Dayot Upamecano restored Bayern's lead and Fábio Silva leveled it again late on, according to the Bundesliga match centre, which also recorded a missed Harry Kane penalty. Kickoff had been 6:30 p.m. in Munich, 1:30 p.m. Eastern Time (ET), 17:30 Coordinated Universal Time (UTC).

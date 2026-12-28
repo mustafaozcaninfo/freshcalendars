@@ -114,6 +114,7 @@ downloads:
     png: "/news/downloads/shake-shack-holiday-2026/shake-shack-holiday-shakes-2026-list.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Shake Shack's Hazelnut Chocolate Shake, made with Ferrero Rocher chocolate, launched Tuesday, Nov. 17, 2026, and costs around $10, Nation's Restaurant News and Foodbeast reported.** It is one of three holiday shakes. Shake Shack's own site blocked our automated read, so every 2026 fact here comes from news reports that agree, and each is named below. Nobody we read gives an end date.

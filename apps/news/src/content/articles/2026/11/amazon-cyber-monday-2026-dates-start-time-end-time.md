@@ -92,6 +92,7 @@ assets:
         - { date: "2026-11-30", cells: { "What Amazon announced": "Cyber Monday: deals drop at midnight and 8 a.m. PT; events run through this day" }, src: 2, quote: ["deals will drop twice on both Black Friday and Cyber Monday at midnight and 8 a.m. PT", "Cyber Monday 2026 falls on November 30."] }
       unconfirmed:
         - { label: "Event end hour on Nov. 30", why: "Amazon says the events run through November 30 and gave no closing time as of Nov. 25, 2026" }
+noindex: true
 ---
 
 **Amazon's Cyber Monday 2026 is Monday, Nov. 30, and deals drop at midnight and 8 a.m. PT that day, Amazon's press release says, which is 3 a.m. and 11 a.m. ET by our conversion.** Amazon's Cyber Monday guide adds that its Black Friday Week and Cyber Monday deal events "kick off at 12:01 a.m. PST on November 19 and run through November 30." The event is already under way, and Cyber Monday is its last day.

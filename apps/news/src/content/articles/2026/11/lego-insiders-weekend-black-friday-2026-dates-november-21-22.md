@@ -101,6 +101,7 @@ downloads:
     png: "/news/downloads/lego-black-friday-2026/lego-black-friday-2026-insiders-weekend-checklist.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **LEGO Insiders Weekend took place Saturday, Nov. 21, and Sunday, Nov. 22, 2026, and LEGO's Black Friday event runs from Friday, Nov. 27, to Cyber Monday, Nov. 30, according to LEGO's official shop pages read Nov. 16.** Insiders Weekend is for members, and joining is free. LEGO's pages named no deals when read on Nov. 16. The dated table, steps to join and a printable checklist follow.

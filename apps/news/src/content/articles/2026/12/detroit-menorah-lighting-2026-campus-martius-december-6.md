@@ -115,6 +115,7 @@ internalLinks:
     label: "2026 holidays list"
 related: [hanukkah-2026-dates-calendar, chicago-menorah-lighting-2026-daley-plaza-december-8, how-to-play-dreidel-rules-printable-hanukkah-2026]
 draft: false
+noindex: true
 ---
 
 **Menorah in the D lights the 26-foot Detroit Menorah on Sunday, Dec. 6, 2026, with the lighting ceremony at 4:45 p.m. Eastern Time (ET) at 60 Cadillac Square, according to the event's own website.** The event begins at 3:30 p.m. The site lists free hot soup, snacks and drinks and kids' activities, and the lighting honors eight community lamplighters. Chabad.org gives Hanukkah as beginning Friday evening, Dec. 4, 2026, through Saturday, Dec. 12.

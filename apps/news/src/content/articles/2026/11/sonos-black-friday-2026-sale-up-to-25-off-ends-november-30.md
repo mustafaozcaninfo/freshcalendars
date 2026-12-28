@@ -134,6 +134,7 @@ downloads:
     png: "/news/downloads/sonos-black-friday-2026/sonos-black-friday-2026-prices.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Sonos's homepage, read Nov. 25, 2026, advertises "Up to 25% off" for Black Friday, with the offer "valid on select products through 11/30."** The Era 100 speaker is $179, down from $219. The table below lists the 10 discounted prices on sonos.com with the dollars saved and the percent off we computed.

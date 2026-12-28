@@ -71,6 +71,7 @@ downloads:
     png: "/news/downloads/election-2026/ohio-ballot-checklist-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Ohio voters found their Nov. 3, 2026 sample ballot through their county board of elections, linked from the Secretary of State's Sample Ballot Directory.** Every Ohio ballot had the race for governor, four other statewide offices, two Supreme Court seats, a U.S. Senate special election and Issue 3, a proposed amendment on voter photo ID. House, legislative and local races depended on where the voter lived. The Secretary of State publishes the official results.

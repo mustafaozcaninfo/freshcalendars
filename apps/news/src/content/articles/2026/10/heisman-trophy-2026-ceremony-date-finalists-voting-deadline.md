@@ -121,6 +121,7 @@ downloads:
     pdf: "/news/downloads/heisman-2026/heisman-trophy-2026-timeline-watch-guide.pdf"
     png: "/news/downloads/heisman-2026/heisman-trophy-2026-timeline-watch-guide.png"
     pages: 1
+noindex: true
 ---
 
 The 2026 Heisman Trophy winner is announced Saturday, Dec. 12, 2026, at 7 p.m. Eastern Time (ET) on ABC, according to ESPN's Dec. 10 release, Yahoo Sports, Sports Illustrated (SI) and Atlanta's Channel 2 Action News. A special SportsCenter leads in at 6 p.m. ET. The four finalists were announced Monday, Dec. 7, after ballots closed at 5 p.m. ET. The Heisman Trophy Trust lists the dates on heisman.com. A free printable timeline with all the dates is below.

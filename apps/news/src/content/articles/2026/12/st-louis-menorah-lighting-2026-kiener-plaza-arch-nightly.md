@@ -96,6 +96,7 @@ internalLinks:
     label: "2026 holidays list"
 related: [hanukkah-2026-dates-calendar, chicago-menorah-lighting-2026-daley-plaza-december-8, how-to-play-dreidel-rules-printable-hanukkah-2026]
 draft: false
+noindex: true
 ---
 
 **Chabad of Greater St. Louis lists a menorah lighting every night from Friday, Dec. 4 to Friday, Dec. 11, 2026 at Kiener Plaza, 500 Chestnut St., with the main celebration on Thursday, Dec. 10 at 5:30 p.m. Central Time (CT).** Its page, "Chanukah (Hanukkah) @ The Arch," says tickets are free.

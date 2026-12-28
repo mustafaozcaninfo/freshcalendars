@@ -127,6 +127,7 @@ downloads:
     png: "/news/downloads/small-business-saturday-uk-2026/small-business-saturday-uk-shop-checklist-2026-a4.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Small Business Saturday UK 2026 is Saturday 5 December, according to the organiser, Small Business Saturday UK.** The day takes place on the first Saturday in December, the organiser says, and its About page lists the next event as "December 5th, 2026". That is one week after the United States day on Saturday, Nov. 28, and the United Kingdom (UK) campaign has its own pack, its own accounts and, this year, no business finder.

@@ -119,6 +119,7 @@ downloads:
     pages: 1
 draft: false
 related: [veterans-day-2026-wednesday-november-11, national-days-this-week-december-7-13-2026, december-2026-calendar-printable]
+noindex: true
 ---
 
 **National Pearl Harbor Remembrance Day 2026 is Monday, Dec. 7, the 85th anniversary of the 1941 attack, and federal law asks that the U.S. flag fly at half-staff that day.** The law, 36 U.S. Code § 129 (Cornell Legal Information Institute), says "December 7 is National Pearl Harbor Remembrance Day." It is not a federal holiday. The 2026 presidential proclamation is dated Dec. 4, 2026.

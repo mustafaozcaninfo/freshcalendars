@@ -115,6 +115,7 @@ assets:
     description: "A one-page Paris Masters 2026 daily schedule with each session in Paris time and U.S. Eastern Time, from the tournament's provisional programme."
     alt: "Paris Masters 2026 daily schedule listing sessions from Oct. 31 to Nov. 8 in Paris and Eastern time"
 draft: false
+noindex: true
 ---
 
 The tournament published its full schedule on Oct. 29. The singles draw ceremony was set for Friday, Oct. 30 from 6:30 p.m. Paris time, which was 5:30 p.m. Greenwich Mean Time (GMT), 1:30 p.m. Eastern Daylight Time (EDT) and 10:30 a.m. Pacific Daylight Time (PDT). The singles final was set for 3 p.m. Paris time on Sunday, Nov. 8, after the doubles final at 12:30 p.m. This page does not cover the draw itself.

@@ -97,6 +97,7 @@ internalLinks:
     label: "November 2026 printable calendar"
 related: [when-to-thaw-thanksgiving-turkey-2026, thanksgiving-2026-planner-countdown-checklist, turkey-hotlines-2026-butterball-talk-line-usda-hours]
 draft: false
+noindex: true
 ---
 
 **Cooked turkey from Thanksgiving dinner on Thursday, Nov. 26, 2026 is good in the refrigerator through Sunday, Nov. 29 or Monday, Nov. 30, if it was chilled within 2 hours.** That follows the Centers for Disease Control and Prevention (CDC), which says in [Preparing Your Holiday Turkey Safely](https://www.cdc.gov/food-safety/foods/holiday-turkey.html) to eat cooked turkey and dishes made with it within 3 to 4 days. This story turns that window into calendar dates, adds a shorter limit for gravy and ends with a printable tracker.

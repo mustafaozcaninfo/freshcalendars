@@ -94,6 +94,7 @@ downloads:
     png: "/news/downloads/nhl-2026-27/nhl-games-today-december-3-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The National Hockey League (NHL) has 12 games on Thursday, Dec. 3, 2026, the first five at 7:00 p.m. Eastern Time (ET), according to the NHL's schedule data.** The last three start at 10:00 p.m. ET, which is 7:00 p.m. Pacific Time (PT).

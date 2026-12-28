@@ -99,6 +99,7 @@ downloads:
     pdf: "/news/downloads/letters-to-santa-2026/letters-to-santa-dates-2026.pdf"
     png: "/news/downloads/letters-to-santa-2026/letters-to-santa-dates-2026.png"
     pages: 1
+noindex: true
 ---
 
 **United States Postal Service (USPS) Operation Santa says letters to Santa must be postmarked by Saturday, Dec. 5, 2026, and Canada Post asks for its Santa letters no later than Wednesday, Dec. 9.** Both dates come from the programs' own pages, which we re-read on Nov. 13, 2026. The table below puts every 2026 date for letter writers, adopters and Canadian children in one list.

@@ -151,6 +151,7 @@ assets:
       unconfirmed:
         - { label: "TfL Tube and Elizabeth line", why: "TfL status was not checked for this story" }
         - { label: "CrossCountry, Chiltern and Thameslink midweek works", why: "Not confirmed; no page opened" }
+noindex: true
 ---
 
 **c2c runs no trains to or from London Fenchurch Street after 20:45 from Monday, Dec. 7 to Thursday, Dec. 10, 2026**, according to National Rail's engineering works pages read on Dec. 5. That is 20:45 UK time (GMT), or 3:45 p.m. ET. Trains are diverted to London Liverpool Street instead.

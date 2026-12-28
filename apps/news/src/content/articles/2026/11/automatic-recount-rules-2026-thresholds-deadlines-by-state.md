@@ -140,6 +140,7 @@ downloads:
     pdf: "/news/downloads/automatic-recount-rules-2026-thresholds-deadlines-by-state/recount-rules-by-state-2026.pdf"
     png: "/news/downloads/automatic-recount-rules-2026-thresholds-deadlines-by-state/recount-rules-by-state-2026.png"
     pages: 1
+noindex: true
 ---
 
 **A recount is automatic at a margin of one-half of one percent (0.5%) or less of the votes cast in Arizona and Florida, according to Arizona Revised Statutes (A.R.S.) 16-661 and Florida Statutes 102.141, and Florida's results from the Nov. 3, 2026 election were due by 3 p.m. on Thu., Nov. 12.** Ohio's automatic line is less than 0.5% for county and local contests and less than 0.25% statewide. Georgia, Michigan and North Carolina wait for a request. The table below compares six states; the rules come from each state's statute or official page, read on Nov. 4, 2026.

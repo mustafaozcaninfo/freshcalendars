@@ -110,6 +110,7 @@ downloads:
     png: "/news/downloads/marine-corps-marathon-2026/marine-corps-marathon-2026-race-day-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 The 51st Marine Corps Marathon was on Sunday, Oct. 25, 2026, and all runners started at 7:20 a.m. Eastern Daylight Time (EDT), according to the Marine Corps Marathon race-day page. Wheels started at 7:05 a.m. and Duos at 7:07 a.m. Every participant had to pass 14th and D Streets by 1:15 p.m., the "Beat the Bridge" time, and Arlington County listed road closures from about 3:00 a.m.

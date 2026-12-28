@@ -122,6 +122,7 @@ downloads:
     png: "/news/downloads/international-mens-day-2026/international-mens-day-2026-checklist-schools-workplaces.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **International Men's Day is on November 19, a Thursday in 2026,** according to the global organiser's official site and the United Kingdom (UK) organiser's site. The two organisers publish different 2026 themes: "The Future is Everyone" globally and "Supporting Men and Boys" in the UK. This story sets them side by side, computes the weekday for the next five years and includes a free one-page checklist for schools and workplaces.

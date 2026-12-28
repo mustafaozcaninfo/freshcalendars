@@ -104,6 +104,7 @@ downloads:
     png: "/news/downloads/election-2026/election-night-2026-watch-guide.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **NBC News started its election night coverage at 5 p.m. Eastern Time (ET) on Tuesday, Nov. 3, 2026, and Fox News Channel followed at 6 p.m. ET, according to the networks' own announcements.** Both ran through the night: NBC until 6 a.m. Wednesday, and Fox Business simulcast Fox News until the same hour. Cable News Network (CNN) was first, at 4 p.m. ET, and CBS News started its main coverage at 7 p.m. ET, according to their releases. The Cable-Satellite Public Affairs Network (C-SPAN) planned to go on the air at 4 p.m. ET, the trade site The Desk reported. The American Broadcasting Company (ABC) and the Public Broadcasting Service (PBS) had not published their schedules on their press sites as of Saturday, Oct. 31. Below: each network's start time, anchors and free streams, then an hour-by-hour record that lines up the coverage with poll closings.

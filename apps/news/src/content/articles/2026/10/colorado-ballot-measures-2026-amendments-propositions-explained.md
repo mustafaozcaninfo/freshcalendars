@@ -116,6 +116,7 @@ assets:
     description: "All 14 Colorado statewide measures for Nov. 3, 2026 with tick boxes, plus how to return your ballot by 7 p.m. Mountain Time."
     alt: "Colorado ballot measures checklist 2026 listing Amendments 81 to 87, Proposition NN and Propositions 132 to 137"
 draft: false
+noindex: true
 ---
 
 **Colorado voters will decide 14 statewide ballot measures on Tuesday, Nov. 3, 2026, according to the Colorado Legislative Council's 2026 State Ballot Information Booklet, known as the Blue Book (Research Publication No. 842, Sept. 10, 2026).** Six are constitutional amendments, seven are statutes and one, Amendment 87, changes both the constitution and state law. The table below puts all 14 in one place, followed by the rules for returning a ballot, which are tight this weekend.

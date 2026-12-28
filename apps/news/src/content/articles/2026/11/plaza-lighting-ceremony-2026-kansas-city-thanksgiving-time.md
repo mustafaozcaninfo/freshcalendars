@@ -120,6 +120,7 @@ assets:
           airing: live
           src: 1
           quote: "The Mayor's Christmas Tree lighting event at Crown Center will take place at 6:00 pm on Friday, November 27th"
+noindex: true
 ---
 
 **The Country Club Plaza lighting ceremony in Kansas City, Mo., is Thursday, Nov. 26, 2026, from 5 p.m. to 7:30 p.m. Central Time (CT)**, according to the KC Streetcar Authority. Kansas City television station (KSHB) 41 reports the switch is flipped at approximately 6:25 p.m. CT, which is 7:25 p.m. Eastern Time (ET), and that the event is free.

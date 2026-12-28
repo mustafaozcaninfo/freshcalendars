@@ -123,6 +123,7 @@ downloads:
     png: "/news/downloads/election-2026/minnesota-ballot-checklist-2026-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Minnesota holds its general election on Tuesday, Nov. 3, 2026, with polls open from 7:00 a.m. to 8:00 p.m., and early absentee voting at local elections offices ends today, Monday, Nov. 2, according to the Minnesota Secretary of State (SOS) and state law.** The ballot has a U.S. Senate seat, the governor's race and one statewide constitutional amendment, "Increasing funding to school districts." The SOS candidate pages could not be read for this story, so the names below come from news reports and are credited to them. Check your own ballot with the SOS "What's on my ballot" tool.

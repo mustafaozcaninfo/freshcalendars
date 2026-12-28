@@ -93,6 +93,7 @@ internalLinks:
     label: "2026 holidays list"
 related: [hanukkah-2026-dates-calendar, how-to-play-dreidel-rules-printable-hanukkah-2026, cleveland-menorah-lighting-2026-public-square-december-7]
 draft: false
+noindex: true
 ---
 
 **Union Square's Bill Graham Menorah is lit on eight nights, Dec. 4 to Dec. 11, 2026, starting Friday, Dec. 4 at 2:30 p.m. Pacific Time (PT), according to the Chabad of San Francisco schedule.** That is 5:30 p.m. Eastern. Nights four to seven are at 5 p.m. PT, and the Grand Finale on Dec. 11 returns to 2:30 p.m.

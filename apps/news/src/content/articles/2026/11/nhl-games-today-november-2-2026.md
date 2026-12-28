@@ -92,6 +92,7 @@ downloads:
     png: "/news/downloads/nhl-2026-27/nhl-games-today-november-2-2026-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Monday, Nov. 2, 2026 had 4 National Hockey League (NHL) games, the first faceoff at 7:00 p.m. Eastern Time (ET) and the last at 9:00 p.m. ET, per the NHL's official schedule data.** The Vegas Golden Knights visited the Boston Bruins and the Detroit Red Wings visited the Florida Panthers at 7:00 p.m. ET. The Colorado Avalanche were at the Chicago Blackhawks at 8:00 p.m. ET, and the Calgary Flames were at the San Jose Sharks at 9:00 p.m. ET. Final scores are in the table below.

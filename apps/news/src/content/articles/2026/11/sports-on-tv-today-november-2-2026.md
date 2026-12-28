@@ -113,6 +113,7 @@ downloads:
     png: "/news/downloads/sports-tv-2026/sports-on-tv-monday-november-2-2026-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Monday, Nov. 2, 2026 had 22 sports events on our list, from the Rolex Paris Masters day session at 5 a.m. Eastern Time (ET) to three National Basketball Association (NBA) games at 10 p.m. ET, with Monday Night Football (MNF), Chicago Bears at Seattle Seahawks, at 8:15 p.m. ET on ESPN, according to the National Football League (NFL).** The rest of the list was 15 NBA games, 4 National Hockey League (NHL) games and Newcastle United v Everton in the Premier League. The table below keeps them in time order with the channel.

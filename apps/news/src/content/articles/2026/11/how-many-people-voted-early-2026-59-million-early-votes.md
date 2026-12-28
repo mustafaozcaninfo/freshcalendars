@@ -101,6 +101,7 @@ assets:
         - { cells: { state: "South Carolina", votes: "1,084,542", share: "63.1%" }, src: 1 }
         - { cells: { state: "Pennsylvania", votes: "1,062,313", share: "19.6%" }, src: 1 }
         - { cells: { state: "Maryland", votes: "993,206", share: "48.9%" }, src: 1 }
+noindex: true
 ---
 
 The University of Florida (UF) Election Lab tracker counted 59,014,258 early votes as of 8:21 a.m. Eastern Time (ET) on Tuesday, Nov. 3, 2026, split between 31,900,671 cast in person and 27,113,587 mail ballots returned. The tracker covers 48 states and the District of Columbia (D.C.); Alabama and New Hampshire have no early vote data in its file. The figures below are a preliminary snapshot, not final turnout, and they do not show how anyone voted.

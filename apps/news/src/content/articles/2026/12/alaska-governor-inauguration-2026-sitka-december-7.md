@@ -122,6 +122,7 @@ internalLinks:
     label: "January 2027 printable calendar"
 related: [when-do-2026-election-winners-take-office-congress-governors, runoff-elections-2026-dates-georgia-december-1-louisiana-december-12, when-will-we-know-election-results-2026-midterms]
 draft: false
+noindex: true
 ---
 
 **Alaska's governor is sworn in on Monday, Dec. 7, 2026 at 11:30 a.m. Alaska Standard Time (AKST), or 3:30 p.m. ET, at Harrigan Centennial Hall in Sitka, according to the Gov.-elect's transition inauguration page.** The ceremony is set for 11:30 a.m. to 12:15 p.m. AKST, and Gavel Alaska will broadcast it, Alaska Public Media reported on Dec. 3.

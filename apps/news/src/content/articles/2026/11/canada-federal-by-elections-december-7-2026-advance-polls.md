@@ -96,6 +96,7 @@ downloads:
     png: "/news/downloads/canada-by-elections-2026/canada-by-elections-december-7-2026-voting-calendar.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Six Canadian federal by-elections are held on Monday, Dec. 7, 2026, and advance polls run from Friday, Nov. 27 to Monday, Nov. 30, from 9 a.m. to 9 p.m. local time, according to Elections Canada and the Canada Elections Act.** The ridings are in Ontario, Quebec and Saskatchewan. On election day all six vote in the same 12 hours in Eastern Time (ET). The advance poll dates are computed from the Act's rule, because Elections Canada's page we read lists the ridings and the mail deadline rather than the advance poll days. This story names no candidates.

@@ -92,6 +92,7 @@ downloads:
     png: "/news/downloads/oct24/world-series-2026-schedule-tracker-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 The Brewers beat the Rays 4-1 in Game 5 at Tropicana Field on Wednesday, Oct. 28, and won the World Series four games to one. Jacob Misiorowski got the win; Drew Rasmussen took the loss. Games 6 and 7 were not played. Source: Major League Baseball (MLB) official game data.

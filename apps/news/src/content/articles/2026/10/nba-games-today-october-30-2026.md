@@ -108,6 +108,7 @@ downloads:
     png: "/news/downloads/nba-2026-27/nba-games-today-october-30-2026-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **There were 10 National Basketball Association (NBA) games on Friday, Oct. 30, 2026, with the first tip-off at 7:00 p.m. Eastern Time (ET), per the CBS Sports schedule and NBA.com.** It was opening night of Emirates NBA Cup group play, and NBA.com labels all 10 games as group-stage games. Prime Video carried a doubleheader: New York Knicks at Philadelphia 76ers and Los Angeles Lakers at Golden State Warriors. NBA.com lists all ten as final.

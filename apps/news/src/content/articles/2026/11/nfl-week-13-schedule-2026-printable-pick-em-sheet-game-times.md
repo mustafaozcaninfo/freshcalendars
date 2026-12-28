@@ -89,6 +89,7 @@ internalLinks:
     label: "Printable weekly calendar"
 related: [thursday-night-football-tonight-chiefs-rams-tnf-december-3-2026, sunday-night-football-tonight-texans-steelers-snf-december-6-2026, monday-night-football-tonight-cowboys-seahawks-mnf-december-7-2026]
 draft: false
+noindex: true
 ---
 
 **The National Football League (NFL) plays 14 Week 13 games from Thursday, Dec. 3 to Monday, Dec. 7, 2026, with four teams on bye and Chiefs at Rams opening the week at 8:15 p.m. Eastern Time (ET), according to NFL.com.** Below are the 14 games with networks, kickoffs converted to Central Time (CT), Mountain Time (MT) and Pacific Time (PT), the four bye teams, the days of rest after Thanksgiving week, and a printable pick'em sheet with a Monday tiebreaker.

@@ -75,6 +75,7 @@ internalLinks:
     label: "2026 holidays list"
 related: [hanukkah-2026-dates-calendar, national-menorah-lighting-2026-ellipse-december-6, houston-menorah-lighting-2026-city-hall-december-6]
 draft: false
+noindex: true
 ---
 
 **The Metro Nashville menorah lighting with Mayor Freddie O'Connell is Monday, Dec. 7, 2026, with the program at 5:30 p.m. Central Time (CT) at Public Square Park, according to the Jewish Federation of Greater Nashville and Middle Tennessee.** The page says no reservation is required. For viewers on the East Coast, 5:30 p.m. Central is 6:30 p.m. Eastern Time (ET).

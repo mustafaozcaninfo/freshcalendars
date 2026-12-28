@@ -80,6 +80,7 @@ downloads:
     png: "/news/downloads/marine-corps-birthday-2026/marine-corps-birthday-2026-activity-sheet.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 The Marine Corps celebrated its 251st birthday on Tuesday, Nov. 10, 2026, according to a Nov. 6 news release from the Defense Commissary Agency (DeCA). DeCA wrote that the Corps marked "its 251st birthday Nov. 10." Nov. 10 is not on the federal holiday list of the Office of Personnel Management (OPM), and Veterans Day followed one day later, on Wednesday, Nov. 11.

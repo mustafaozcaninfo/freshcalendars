@@ -102,6 +102,7 @@ downloads:
     png: "/news/downloads/cavaliers-schedule-2026/cleveland-cavaliers-schedule-november-2026-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The Cleveland Cavaliers host Dallas on Saturday, Nov. 14, 2026, at 7:30 p.m. Eastern Time (ET), according to the National Basketball Association (NBA) schedule, with no national TV listed.** The NBA lists 14 Cavaliers games in November, seven of them before that date, and a one-page printable of all of them is further down.

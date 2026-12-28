@@ -97,6 +97,7 @@ internalLinks:
     label: "printable weekly calendar"
 related: [ski-resort-opening-dates-2026-27-vail-breckenridge-park-city-whistler-aspen, killington-cup-2026-world-cup-ski-race-times-tv, epic-ikon-pass-2026-27-deadline-prices]
 draft: false
+noindex: true
 ---
 
 **Birds of Prey 2026 at Beaver Creek, Colorado has seven World Cup races from Thursday, Dec. 3 to Sunday, Dec. 13, with the first men's downhill at 11 a.m. local Mountain Time (MT) on Dec. 3, according to the organizer's schedule of events.** That is 1 p.m. Eastern Time (ET), noon Central Time (CT), 10 a.m. Pacific Time (PT) and 7 p.m. Central European Time (CET). All races are at John and Karen Arnold Red Tail Stadium.

@@ -127,6 +127,7 @@ assets:
     description: "A one-page WTA Finals 2026 tracker with the eight qualified singles players, race points, blank result lines and a Pacific to Eastern, GMT and CET time strip."
     alt: "WTA Finals 2026 tracker listing the eight qualified players with race points and a time-zone strip"
 draft: false
+noindex: true
 ---
 
 **The Women's Tennis Association (WTA) says the 2026 WTA Finals run Nov. 8-15 at the Indian Wells Tennis Garden in Indian Wells, California, with the semifinals on Saturday, Nov. 14 and the championships on Sunday, Nov. 15.** The round robin ended Nov. 13. On the WTA's draws page, Linda Noskova and Jessica Pegula (Group 1) and Mirra Andreeva (Group 2) are in the singles semifinals, and Aryna Sabalenka or Elina Svitolina takes the last spot. The WTA lists the first singles match at 12 p.m. Pacific, which is 3 p.m. Eastern.

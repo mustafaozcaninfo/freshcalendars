@@ -108,6 +108,7 @@ downloads:
     png: "/news/downloads/berlin-wall-anniversary-2026/berlin-wall-fall-anniversary-2026-fact-sheet.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Monday, Nov. 9, 2026 marked the 37th anniversary of the fall of the Berlin Wall, according to the Berlin city government's Nov. 9 events page on Berlin.de.** Berlin Freedom Week runs from Nov. 7 to 14, so Saturday, Nov. 14 is its last day. Several districts scheduled Nov. 9 commemorations with listed start times. The foundation homepage showed no main Berlin Wall Memorial programme for the day.

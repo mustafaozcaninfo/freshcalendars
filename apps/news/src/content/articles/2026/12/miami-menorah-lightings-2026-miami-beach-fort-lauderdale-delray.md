@@ -100,6 +100,7 @@ internalLinks:
     label: "2026 holidays list"
 related: [hanukkah-2026-dates-calendar, phoenix-menorah-lightings-2026-scottsdale-mesa-biltmore, houston-menorah-lighting-2026-city-hall-december-6]
 draft: false
+noindex: true
 ---
 
 **The City of Miami Beach lights its menorah on Tuesday, Dec. 8, 2026 at 4:30 p.m. outside City Hall, 1700 Convention Center Drive, according to the city.** Four more public lightings in Broward, Miami-Dade and Palm Beach counties fall two days earlier, on Sunday, Dec. 6. Hanukkah 2026 "runs from sundown on Friday, Dec. 4 through sundown on Saturday, Dec. 12," the city says.

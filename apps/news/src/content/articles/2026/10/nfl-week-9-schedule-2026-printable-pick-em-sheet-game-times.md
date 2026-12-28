@@ -107,6 +107,7 @@ downloads:
     png: "/news/downloads/nfl-week-9-2026/nfl-week-9-pick-em-sheet-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The National Football League (NFL) played 15 Week 9 games from Thursday, Nov. 5 to Monday, Nov. 9, 2026, including Bengals vs. Falcons in Madrid at 9:30 a.m. Eastern Time (ET) on Sunday, according to NFL.com.** Below are the 15-game table with networks and final scores, kickoff conversions for the U.S. and the United Kingdom, a rest-day table for teams on short turnarounds and after their byes, and a printable sheet with every score.

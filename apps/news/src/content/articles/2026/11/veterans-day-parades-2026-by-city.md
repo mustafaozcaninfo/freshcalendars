@@ -190,6 +190,7 @@ assets:
         - { label: "TV or stream for each parade", why: "None of the nine official pages checked on Nov. 4, 2026 posts one; not checked for Washington, D.C." }
         - { label: "Washington, D.C., 5K start point", why: "the organizer's main page says Constitution and 6th St; its Facebook post says near 7th St" }
         - { label: "Washington, D.C., parade route", why: "the Park Police gives no route; the organizer and Stars and Stripes describe it differently" }
+noindex: true
 ---
 
 **Birmingham, Ala., held the 79th National Veterans Day Parade on Wednesday, Nov. 11, 2026, beginning at 1:00 p.m. Central Time (CT), which is 2:00 p.m. Eastern Time (ET), according to the National Veterans Day Foundation.** The City of Houston said its American Heroes Parade began at 11:30 a.m. CT, and the United States Ship (USS) Midway Museum listed San Diego's parade from 10:00 a.m. to 11:30 a.m. Pacific Time (PT). Ten cities' official times, ET conversions and routes stay here as a record, and a printable watch guide keeps them on one sheet.

@@ -125,6 +125,7 @@ downloads:
     png: "/news/downloads/melbourne-cup-2026/melbourne-cup-carnival-2026-race-day-planner-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The Lexus Melbourne Cup was on Tuesday, Nov. 3 in Melbourne, which was Monday night, Nov. 2 in the United States, with Cup Day's first race at 10:45 a.m. in Melbourne, 6:45 p.m. Eastern Time (ET), according to the Victoria Racing Club (VRC).** Point of Law won the 166th running for trainer Ciaron Maher and jockey Ethan Brown. Howden Victoria Derby Day, the carnival's opening day, was run on Saturday, Oct. 31, where Stormy Marco won the Group 1 Victoria Derby for trainer Chris Waller. The VRC listed four race days for the carnival. The table below keeps each one in Melbourne, Eastern, Pacific and London time as a record.

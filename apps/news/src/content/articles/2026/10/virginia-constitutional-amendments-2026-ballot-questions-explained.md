@@ -105,6 +105,7 @@ downloads:
     png: "/news/downloads/election-2026/virginia-ballot-questions-checklist-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Virginia voters will decide three proposed constitutional amendments on Tuesday, Nov. 3, 2026, according to the Virginia Department of Elections.** Question 1 deals with reproductive freedom, Question 2 with marriage and Question 3 with the right to vote. This guide quotes each question as it will appear, lays out what a yes vote would change, and lists the voting rules and deadlines from Nov. 3 to Nov. 6.

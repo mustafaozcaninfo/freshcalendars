@@ -106,6 +106,7 @@ internalLinks:
     label: "November 2026 printable calendar"
 related: [mac-championship-game-2026-date-kickoff-time-ford-field, college-football-conference-championship-games-2026-schedule-times-tv, college-football-bowl-schedule-2026-27-dates-times-tv-cfp]
 draft: false
+noindex: true
 ---
 
 **The 2026 Sun Belt Football Championship Game is Friday, Dec. 4, at 7:00 p.m. ET (6:00 p.m. CT) on ESPN, according to the Sun Belt Conference.** Its May 27, 2026 release says the game "will be played at the site of the divisional winner with the best overall conference record" and "will feature the champions of the conference's East and West Divisions."

@@ -95,6 +95,7 @@ internalLinks:
     label: "November 2026 printable calendar"
 related: [pac-12-championship-game-2026-boise-state-hosts-december-4-cbs, big-12-championship-game-2026-friday-december-4-kickoff-time-abc, mac-championship-game-2026-date-kickoff-time-ford-field]
 draft: false
+noindex: true
 ---
 
 **North Dakota State plays at New Mexico in the 2026 Mountain West (MW) Football Championship Game on Friday, Dec. 4, at 7 p.m. MT, which is 9 p.m. ET, on FOX, according to the MW.** New Mexico (10-2, 7-1 MW) hosts North Dakota State (10-2, 6-2 MW) at University Stadium in Albuquerque, New Mexico, per the MW's Nov. 29 announcement. Both teams make their first appearance in the MW Football Championship.

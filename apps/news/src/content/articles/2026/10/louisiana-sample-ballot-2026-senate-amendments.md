@@ -81,6 +81,7 @@ downloads:
     png: "/news/downloads/election-2026/louisiana-ballot-checklist-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Louisiana voters could see their exact Nov. 3, 2026 ballot by name or address in the Louisiana Voter Portal or the GeauxVote app.** The statewide ballot had the U.S. Senate general election, open primaries for all six U.S. House seats and 10 proposed constitutional amendments, and parish and local races varied by precinct. Republican Julia Letlow won the Senate race over Democrat Jamie Davis, according to New Orleans Public Radio (WWNO) and Baton Rouge television station (WAFB); official results are on the Secretary of State's results site, GeauxVote.com.

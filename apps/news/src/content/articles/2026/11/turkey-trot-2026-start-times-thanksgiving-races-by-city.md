@@ -143,6 +143,7 @@ assets:
     note: "Source: the official race pages of the Buffalo, Atlanta, Denver, San Diego and Cincinnati races. Safety pins and layers are generic reminders, not race rules."
     description: "A one-page race-week checklist with 2026 turkey trot price changes, packet pickup dates and race-morning items, with tick boxes."
     alt: "Printable turkey trot 2026 race-week checklist with price changes, packet pickup dates and race-morning items."
+noindex: true
 ---
 
 **The Buffalo Turkey Trot starts at 9:00 a.m. Eastern Time (ET) on Thursday, Nov. 26, 2026**, according to the race page of the Young Men's Christian Association (YMCA) Buffalo Niagara, and the Manchester Road Race in Connecticut starts at 10:00 a.m. ET, according to its Race Roster page. The tables below cover 10 Thanksgiving Day races, read on their official pages on Nov. 25, 2026: start times in local time and in ET, fees, the next price change and packet pickup. The Atlanta Track Club page says the mile and dash reached capacity on Nov. 13, the 5K on Nov. 15 and the half marathon on Nov. 18. A one-page printable checklist collects the deadlines and pickup dates.

@@ -137,6 +137,7 @@ downloads:
     png: "/news/downloads/hotel-cyber-week-sales-2026/hotel-cyber-week-sales-2026-book-by-dates.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **IHG Hotels & Resorts' Cyber Sale takes bookings through Thursday, Dec. 3, 2026, Wyndham Rewards' sale through Friday, Dec. 4, and Marriott Bonvoy's sale ends Tuesday, Dec. 1, according to each company's own release or sale page.** IHG and Wyndham offer up to 30% off. The table lists each chain's discount, book-by date, stay-by date and promo code, and a printable carries the same rows.

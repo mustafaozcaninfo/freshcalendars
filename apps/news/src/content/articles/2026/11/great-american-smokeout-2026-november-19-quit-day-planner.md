@@ -112,6 +112,7 @@ downloads:
     png: "/news/downloads/great-american-smokeout-2026/great-american-smokeout-quit-day-planner-2026-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The Great American Smokeout is Thursday, Nov. 19, 2026, the third Thursday in November, held by the American Cancer Society (ACS).** The ACS invites smokers to make it the day they "start your journey toward a smoke-free life." We built a one-page quit-day planner to go with it: the quit date, five quit-day steps, three free help lines and a milestone calendar. It is below, with the dates and sources behind it.

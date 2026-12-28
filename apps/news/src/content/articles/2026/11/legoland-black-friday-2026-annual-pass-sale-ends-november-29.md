@@ -104,6 +104,7 @@ downloads:
     png: "/news/downloads/legoland-black-friday-2026/legoland-black-friday-2026-deals-by-park.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Legoland Florida and Legoland California list their Black Friday 2026 offers as ending Nov. 29, and Legoland New York lists Dec. 2, on their official sale pages read Nov. 25, 2026.** Florida passes start at $99, California passes run $139 to $229, and New York passes start at $79. None of the pages gives an end time or time zone. Black Friday is Fri., Nov. 27, so Sun., Nov. 29 falls two days later.

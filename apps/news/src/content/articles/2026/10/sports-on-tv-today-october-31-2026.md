@@ -146,6 +146,7 @@ internalLinks:
     label: "When does daylight saving time end?"
 related: [college-football-week-10-schedule-2026-halloween-top-25-game-times-tv, breeders-cup-2026-post-times-tv-schedule-keeneland, canelo-vs-mbilli-fight-time-ring-walk-by-time-zone-dazn-ppv]
 draft: false
+noindex: true
 ---
 
 **There were 54 sports events on the schedule for Saturday, Oct. 31, 2026, from the first Breeders' Cup race at 11:15 a.m. Eastern Time (ET) to Oregon State at Fresno State at 11 p.m. ET, according to the National Collegiate Athletic Association (NCAA), the Breeders' Cup, Formula 1 (F1), the National Basketball Association (NBA), the National Hockey League (NHL) and the Ultimate Fighting Championship (UFC).** That was 33 college football games on national TV or Peacock, 7 NBA games, 10 NHL games, the Breeders' Cup card at Keeneland, F1 practice and qualifying in Mexico City and a UFC Fight Night. The table below puts them in one time-ordered list with the channel. Sovereignty won the Breeders' Cup Classic, according to NBC Sports and USA Today.

@@ -139,6 +139,7 @@ downloads:
     png: "/news/downloads/nyc-holidays-2026/nyc-holiday-calendar-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The Rockefeller Center Christmas Tree arrived on Saturday, Nov. 7, 2026, and will be lit on Wednesday, Dec. 2.** Those two dates anchor a New York holiday season that starts earlier than many visitors expect: Bryant Park's Winter Village opened on Oct. 28, and the 100th Macy's Thanksgiving Day Parade, moved from Nov. 26, steps off on Saturday, Nov. 28.

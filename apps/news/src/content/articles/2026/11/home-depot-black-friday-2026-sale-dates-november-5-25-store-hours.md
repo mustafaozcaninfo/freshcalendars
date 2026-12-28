@@ -93,6 +93,7 @@ downloads:
     png: "/news/downloads/black-friday-2026/home-depot-holiday-2026-dates-and-hours.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Home Depot stores open at 6 a.m. on Friday, Nov. 27, 2026, and are closed Thanksgiving, Nov. 26, according to the company's holiday hours page.** The Black Friday Savings Event runs through Wednesday, Nov. 25, in stores and online, per the Oct. 29 announcement, and the Nov. 23 gift guide says "the savings continue on November 30, with Cyber Monday deals." The table below puts the sale dates and store hours in one place, and there is a one-page printable.

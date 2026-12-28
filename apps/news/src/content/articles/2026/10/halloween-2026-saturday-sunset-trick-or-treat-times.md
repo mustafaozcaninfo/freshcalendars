@@ -65,6 +65,7 @@ downloads:
     png: "/news/downloads/halloween-2026/halloween-2026-trick-or-treat-times.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Halloween 2026 fell on Saturday, Oct. 31**, the first Saturday Halloween since 2020, and the clocks fell back a few hours later. Trick-or-treaters headed out under a moonless sky: the Moon did not rise until about 11 p.m. in most U.S. cities. Then, at 2 a.m. on Sunday, Nov. 1, daylight saving time ended and the clocks went back to 1 a.m., handing most of the country an extra hour after the parties.

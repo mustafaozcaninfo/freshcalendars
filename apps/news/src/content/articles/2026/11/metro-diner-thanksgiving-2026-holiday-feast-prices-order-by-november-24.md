@@ -80,6 +80,7 @@ downloads:
     png: "/news/downloads/metro-diner-thanksgiving-2026/metro-diner-holiday-feast-thanksgiving-2026-planner.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Metro Diner's deadline to order its pre-cooked Holiday At Home Feast for Thanksgiving dinner on Thursday, Nov. 26, 2026, was Tuesday, Nov. 24, and its diners are open until 2:30 p.m. that day.** The Thanksgiving page reads "Thanksgiving Day: Order by Tuesday, November 24th," and describes "Metro Diner's heat-and-serve Holiday At Home Feast" of "Roasted Turkey or Baked Ham plus all your favorite traditional holiday sides."

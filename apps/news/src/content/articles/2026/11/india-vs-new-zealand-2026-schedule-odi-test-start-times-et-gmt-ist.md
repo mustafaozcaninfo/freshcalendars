@@ -113,6 +113,7 @@ assets:
     description: "A one-page India vs New Zealand 2026 schedule with the fifth ODI and both Tests, the venue, and start times in New Zealand time and Eastern Time."
     alt: "India vs New Zealand 2026 schedule with the fifth ODI and two Tests, venues and start times in New Zealand time and ET"
 draft: false
+noindex: true
 ---
 
 **India lead New Zealand 2-1 in the five-match One Day International (ODI) series, and the fifth ODI is Sunday, Nov. 15 at Bay Oval, Mount Maunganui, with a 3 p.m. New Zealand start, which is 9 p.m. Eastern Time (ET) on Saturday, Nov. 14, 2 a.m. Greenwich Mean Time (GMT) and 7:30 a.m. India Standard Time (IST) on Nov. 15, according to the International Cricket Council (ICC) and New Zealand Cricket (NZC) schedules.** The first Test starts Wednesday, Nov. 18 at 5 p.m. ET, which is Thursday, Nov. 19 at 11 a.m. in Wellington.

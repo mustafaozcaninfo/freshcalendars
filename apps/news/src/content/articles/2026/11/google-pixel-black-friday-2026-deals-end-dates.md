@@ -103,6 +103,7 @@ downloads:
     png: "/news/downloads/google-pixel-black-friday-2026/google-pixel-black-friday-2026-end-dates.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Google's Black Friday deals on unlocked Pixel phones end Dec. 5, 2026 at 11:59 p.m. Pacific Standard Time (PST), according to the footnotes on the Google Store's US Black Friday page, which we read on Nov. 22.** The Pixel Watch 5 and Pixel Buds end sooner, on Dec. 1, and Fitbit and Nest deals end Dec. 2. The page's headline line says promotions run through Dec. 1, so the footnotes are the dates to use. The table below gives each product's own deadline.

@@ -123,6 +123,7 @@ corrections:
   - date: "2026-10-25T17:35:00-04:00"
     text: "An earlier version listed \"Hot Latin Song\" and \"Colaboración Vocal del Año\" as two awards for Peso Pluma and Tito Double P, and listed Rosalía's album award as \"Top Latin Pop del Año.\" Telemundo lists one award, \"Hot Latin Song\" Colaboración Vocal del Año, for \"daño,\" and Rosalía's award as Álbum \"Top Latin Pop\" del Año for LUX."
 draft: false
+noindex: true
 ---
 
 

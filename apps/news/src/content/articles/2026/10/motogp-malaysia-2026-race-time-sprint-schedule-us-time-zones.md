@@ -120,6 +120,7 @@ downloads:
     png: "/news/downloads/motogp-2026/motogp-malaysia-2026-schedule-time-zones.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Marc Marquez won the Malaysian Grand Prix (GP) at Sepang on Sunday, Nov. 1, 2026, by 4.1 seconds from Pedro Acosta, with polesitter Alex Marquez third, MotoGP reports.** It was Marc Marquez's seventh win of 2026. The race started at 2 a.m. Eastern Standard Time (EST), 15:00 local time in Malaysia, Coordinated Universal Time (UTC) plus 8 hours (UTC+8). Below: the results, the championship gap, and every session of the weekend in U.S. time zones.

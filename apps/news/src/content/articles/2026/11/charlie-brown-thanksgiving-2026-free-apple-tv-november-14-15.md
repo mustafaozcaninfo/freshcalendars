@@ -94,6 +94,7 @@ downloads:
     png: "/news/downloads/charlie-brown-thanksgiving-2026/peanuts-holiday-specials-2026-free-streaming-calendar.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 Apple TV Press said A Charlie Brown Thanksgiving would "stream for free Saturday, November 14 to Sunday, November 15," 2026, in its Sept. 24 release "There's no place like Apple TV for the holidays." That window is over. The special is still on Apple TV for subscribers, including on Thursday, Nov. 26, and the free printable viewing calendar lists every free day of the three-special run.

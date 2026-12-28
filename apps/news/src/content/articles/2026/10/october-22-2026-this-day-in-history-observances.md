@@ -76,6 +76,7 @@ downloads:
     png: "/news/downloads/oct22/october-22-this-day-in-history-timeline.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Thursday, Oct. 22, 2026, was the 295th day of the year, and the date has a long list of firsts: the first recorded parachute jump, the first xerographic copy and the first photograph from the surface of another planet.** It is also the day Sam Houston became president of the Republic of Texas and the day John F. Kennedy told Americans about Soviet missiles in Cuba. Below: what happened on Oct. 22 through the years, the day's observance, and what was on the calendar that week.

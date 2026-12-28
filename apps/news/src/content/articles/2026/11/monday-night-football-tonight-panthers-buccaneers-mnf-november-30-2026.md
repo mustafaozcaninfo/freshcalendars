@@ -117,6 +117,7 @@ internalLinks:
     label: "December 2026 printable calendar"
 related: [nfl-week-12-schedule-2026-printable-pick-em-sheet-game-times, monday-night-football-tonight-cowboys-seahawks-mnf-december-7-2026, nba-games-today-november-30-2026]
 draft: false
+noindex: true
 ---
 
 **The Carolina Panthers play the Tampa Bay Buccaneers on Monday Night Football (MNF), Monday, Nov. 30, 2026, at 8:15 p.m. Eastern Time (ET) on ESPN, according to the National Football League (NFL) Week 12 schedule on NFL.com.** The Buccaneers' schedule lists the same time as "8:15 PM EST", and their game center puts the game at Raymond James Stadium in Tampa. It is a National Football Conference (NFC) South game.

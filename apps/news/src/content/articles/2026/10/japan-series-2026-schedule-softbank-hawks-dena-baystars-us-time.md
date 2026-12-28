@@ -81,6 +81,7 @@ downloads:
     png: "/news/downloads/japan-series-2026/japan-series-2026-results-softbank-dena.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 SoftBank won Game 4, 4-2, and swept the series 4-0. Games 5 to 7 were not played. The schedule and times below are kept as a record.

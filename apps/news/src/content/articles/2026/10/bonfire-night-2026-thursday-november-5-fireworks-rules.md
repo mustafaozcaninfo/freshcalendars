@@ -87,6 +87,7 @@ assets:
     note: "Source: GOV.UK, Fireworks: the law; Royal Museums Greenwich; GOV.UK bank holidays."
     description: "A one-page timeline of Bonfire Night 2026 in the UK: the Oct. 15 to Nov. 10 buying period, clock change and fireworks cut-off times."
     alt: "Printable Bonfire Night 2026 timeline with fireworks buying dates and cut-off times."
+noindex: true
 ---
 
 **Bonfire Night was Thursday, Nov. 5, 2026, and fireworks could be set off until midnight**, according to GOV.UK's "Fireworks: the law" guidance. On other nights, the page says, you must not set off fireworks between 11 p.m. and 7 a.m. The autumn buying period ended on Tuesday, Nov. 10.

@@ -91,6 +91,7 @@ internalLinks:
     label: "2026 holidays list"
 related: [hanukkah-2026-dates-calendar, cleveland-menorah-lighting-2026-public-square-december-7, how-to-play-dreidel-rules-printable-hanukkah-2026]
 draft: false
+noindex: true
 ---
 
 **Easton Town Center lists its menorah lighting, with Chabad of Columbus, on Monday, Dec. 7, 2026 at 7:30 p.m. in the Town Square.** ABC6 (WSYX) reported the same date and time on Nov. 11. Dec. 7 is the fourth night of Hanukkah. Times are Eastern and were checked Dec. 4, 2026.

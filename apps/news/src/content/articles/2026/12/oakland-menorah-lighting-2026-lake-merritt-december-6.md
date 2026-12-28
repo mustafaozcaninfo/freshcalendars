@@ -82,6 +82,7 @@ internalLinks:
     label: "2026 holidays list"
 related: [hanukkah-2026-dates-calendar, san-diego-menorah-lightings-2026-liberty-station-coronado, portland-menorah-lighting-2026-pioneer-courthouse-square-december-6]
 draft: false
+noindex: true
 ---
 
 **The Chabad Jewish Center of Oakland holds its 21st annual Grand Chanukah Celebration at the Lake Merritt Amphitheater on Sunday, Dec. 6, 2026 at 4:30 p.m., free of charge, per the center's event page.** Dec. 6 is the third night of Hanukkah, which begins at sundown Friday, Dec. 4 and ends at nightfall Saturday, Dec. 12. All times are Pacific Time (PT) and were checked Dec. 5, 2026.

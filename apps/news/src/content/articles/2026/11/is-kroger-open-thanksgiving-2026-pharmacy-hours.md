@@ -124,6 +124,7 @@ downloads:
     png: "/news/downloads/kroger-hours-2026/kroger-thanksgiving-hours-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Kroger stores are open on Thanksgiving Day, Thursday, Nov. 26, 2026, with reduced hours and closed pharmacies, according to FOX 4 Dallas-Fort Worth, ABC7 Los Angeles and New Tang Dynasty Television (NTD).** Kroger's own hours page (kroger.com/i/holiday) could not be read, so every time here is attributed to a newsroom. The newsrooms disagree on closing time: 4 p.m. or 5 p.m.

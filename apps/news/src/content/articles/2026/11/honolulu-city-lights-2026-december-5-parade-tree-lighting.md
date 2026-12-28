@@ -113,6 +113,7 @@ assets:
       unconfirmed:
         - { label: "TheBus detours and Honolulu Police Department advisory", why: "Not announced as of Nov. 26, 2026" }
         - { label: "Last day of the displays", why: "The FAQ says only through December" }
+noindex: true
 ---
 
 **Honolulu City Lights Opening Night is Saturday, Dec. 5, 2026: the ceremony begins at 5:30 p.m. Hawaii-Aleutian Standard Time (HST) and the lights go on at about 6 p.m.**, the official Honolulu City Lights Frequently Asked Questions (FAQ) page says. In Eastern Time (ET) that is 10:30 p.m. and about 11 p.m. HST is ET minus five hours in December.

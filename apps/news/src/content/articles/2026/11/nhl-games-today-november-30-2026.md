@@ -88,6 +88,7 @@ downloads:
     png: "/news/downloads/nhl-2026-27/nhl-games-today-november-30-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The National Hockey League (NHL) has 6 games on Monday, Nov. 30, 2026, from 1:00 p.m. to 9:30 p.m. Eastern Time (ET), according to NHL.com's schedule.** The first is Ottawa Senators at Nashville Predators at 1:00 p.m. ET, an afternoon weekday start, and NHL.com lists NHL Network for it in the U.S.

@@ -101,6 +101,7 @@ downloads:
     png: "/news/downloads/mississippi-mhsaa-football-championships-2026/mississippi-mhsaa-football-championships-2026-watch-guide.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The Mississippi High School Activities Association (MHSAA) lists its 2026 football championships for Thursday through Saturday, Dec. 3-5, at Davis Wade Stadium on the Mississippi State University campus in Starkville.** Seven games are scheduled, one per classification, and the MHSAA page says "All times are Central." The table converts each kickoff to Eastern Time, and the teams are not announced yet.

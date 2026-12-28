@@ -110,6 +110,7 @@ internalLinks:
     label: "Printable weekly calendar"
 related: [premier-league-fixtures-november-6-8-2026-gameweek-10-kickoff-times-tv, champions-league-november-2026-schedule-kickoff-times-et-matchday-4-5, euro-2028-qualifying-draw-date-time-belfast]
 draft: false
+noindex: true
 ---
 
 **The 2026/27 Union of European Football Associations (UEFA) Nations League league phase ends with Matchday 5 (Nov. 12-14, 2026) and Matchday 6 (Nov. 15-17), and England's next game is Spain v England on Sunday, Nov. 15 at 7.45pm UK time (2:45 p.m. Eastern Time, ET).** The Scottish FA gives the matchday windows, and UEFA lists the fixtures in Central European Time (CET). Spain v England is at 20:45 CET, and England Football lists it at the Riyadh Air Metropolitano. England beat Croatia 2-1 at Wembley on Thursday, Nov. 12, and Scotland beat North Macedonia 2-1 at Hampden on Friday, Nov. 13.

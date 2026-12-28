@@ -110,6 +110,7 @@ assets:
     description: "A one-page Skate Canada International 2026 schedule in Eastern Time with Kelowna time, plus the Grand Prix dates after Nov. 13 to the Dec. 10-13 Final."
     alt: "Printable Skate Canada International 2026 schedule and Grand Prix 2026-27 dates"
 draft: false
+noindex: true
 ---
 
 **Mao Shimada of Japan won the women's title and Lilah Fear and Lewis Gibson of Great Britain won ice dance on Sunday, Nov. 1, closing Skate Canada International 2026 in Kelowna, British Columbia, according to the International Skating Union (ISU) results.** Kevin Aymoz of France won the men's event and Lia Pereira and Trennt Michaud of Canada won pairs on Saturday. The final session, the free dance, started at 3:15 p.m. Pacific Time (PT), 5:15 p.m. Eastern Time (ET).

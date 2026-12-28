@@ -106,6 +106,7 @@ assets:
     note: "Source: The Santa Claus Parade (thesantaclausparade.com); Help Santa Toy Parade (toyparade.ca), Nov. 14, 2026."
     description: "A one-page planner for the Santa Claus Parades in Ottawa on Nov. 21 and Toronto on Nov. 22, 2026, with the start times and items still to be announced."
     alt: "Printable Santa Claus Parade 2026 planner for Toronto and Ottawa."
+noindex: true
 ---
 
 **The 122nd Santa Claus Parade in Toronto is tomorrow, Sunday, Nov. 22, 2026**, according to the parade's official website, thesantaclausparade.com. The parade follows a new route this year. Ottawa's Help Santa Toy Parade was a day earlier, on Saturday, Nov. 21, at 11 a.m. Eastern Time (ET), according to toyparade.ca; see our [Ottawa Santa Claus Parade story](/news/ottawa-santa-claus-parade-2026-november-21-route-time/) for its route. Toronto and Ottawa are both on ET, which is Eastern Standard Time after Nov. 1.

@@ -165,6 +165,7 @@ downloads:
     png: "/news/downloads/national-days-nov-30-dec-6-2026/national-days-this-week-nov-30-dec-6-2026-planner.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Sixteen observances fall between Monday, Nov. 30 and Sunday, Dec. 6, 2026, and Hanukkah begins at sundown on Friday, Dec. 4.** Each is set by a United Nations (UN) resolution, a law, an organizer or a church calendar, read from that body's own page on Nov. 13, 2026. A planner for the week follows the table.

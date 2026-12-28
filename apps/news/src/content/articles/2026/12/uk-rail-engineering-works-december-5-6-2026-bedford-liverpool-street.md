@@ -161,6 +161,7 @@ assets:
         - { date: "2026-12-07", cells: { Where: "Bedford to Mill Hill Broadway", What: "Thameslink trains resume at 05:30" }, src: 1, quote: "No trains between London St Pancras International / Mill Hill Broadway and Bedford from Saturday 5 to 05:30 on Monday 7 December" }
       unconfirmed:
         - { label: "TfL Underground and DLR closures", why: "The TfL website did not open for us on Dec. 3" }
+noindex: true
 ---
 
 **No trains run between Mill Hill Broadway and Bedford from Saturday, Dec. 5, 2026 until 05:30 on Monday, Dec. 7**, according to National Rail's engineering works pages read on Dec. 3. That is 05:30 UK time (GMT), or 12:30 a.m. ET. Govia Thameslink Railway (GTR) announced the Bedford work on Nov. 18, and Network Rail listed it on its media centre on Dec. 2.

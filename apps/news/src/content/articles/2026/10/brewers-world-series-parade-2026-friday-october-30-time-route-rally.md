@@ -163,6 +163,7 @@ downloads:
     png: "/news/downloads/brewers-parade-2026/brewers-parade-day-plan-2026-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 

@@ -154,6 +154,7 @@ downloads:
     png: "/news/downloads/cfp-2026/cfp-2026-27-rankings-playoff-schedule.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The College Football Playoff (CFP) selection committee's final 2026 rankings, released Dec. 6 after games through Dec. 5, put Georgia (12-1) No. 1, with Utah (13-0), Notre Dame (11-1) and Wake Forest (12-1) next and a 12-team field set**, according to collegefootballplayoff.com. The first round is Friday, Dec. 18, when No. 9 Indiana visits No. 8 Brigham Young University (BYU), and Saturday, Dec. 19, 2026. The first rankings came out Tuesday, Nov. 3 with Miami No. 1, per the National Collegiate Athletic Association (NCAA) and its NCAA.com. The clock below counts down to three key dates.

@@ -101,6 +101,7 @@ internalLinks:
     label: "When is Thanksgiving?"
 related: [nfl-week-12-schedule-2026-printable-pick-em-sheet-game-times, printable-nfl-pickem-sheets-2026, houston-texans-schedule-2026-printable-remaining-games]
 draft: false
+noindex: true
 ---
 
 **The National Football League (NFL) has 13 Week 11 games from Thursday, Nov. 19 (played) to Monday, Nov. 23, 2026, including Vikings at 49ers in Mexico City at 8:20 p.m. Eastern Time (ET) on Sunday, Nov. 22, according to NFL.com.** The page lists all 13 games with networks and kickoffs in ET and Pacific Time (PT), converts the Mexico City game for nine time zones, compares rest days across the week, and links a printable pick'em sheet that ends in a Monday tiebreaker.

@@ -97,6 +97,7 @@ downloads:
     png: "/news/downloads/statue-of-liberty-2026/statue-of-liberty-timeline-1885-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The Statue of Liberty turned 140 on Wednesday, Oct. 28, 2026, marking 140 years since it was dedicated on Oct. 28, 1886, per the National Park Service (NPS).** The ceremony took place on Bedloe's Island, now Liberty Island. Below: the timeline with weekdays, 2026 ticket prices, and how to reach the island.

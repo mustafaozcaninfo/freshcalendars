@@ -113,6 +113,7 @@ downloads:
     png: "/news/downloads/schsl-football-state-championships-2026/schsl-football-state-championships-2026-game-schedule.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The South Carolina High School League (SCHSL) plays six football state finals on Friday and Saturday, Dec. 4-5, 2026, at Oliver C. Dawson Stadium at South Carolina State University in Orangeburg: Lamar vs. Cross, Southside Christian vs. Marlboro County and Clover vs. Hilton Head on Friday, then Bamberg-Ehrhardt vs. Fairfield Central, Oceanside vs. Daniel and Dutch Fork vs. Ridge View on Saturday, according to its 2026 Football State Championships Hub (updated Nov. 28).** Class 1A Division II kicks off the series at noon ET on Dec. 4 and Class 5A closes it at 8 p.m. ET on Dec. 5.

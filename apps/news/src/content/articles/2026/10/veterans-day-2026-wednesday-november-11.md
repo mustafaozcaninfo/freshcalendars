@@ -176,6 +176,7 @@ internalLinks:
     label: "When is Memorial Day?"
 draft: false
 related: [veterans-day-parades-2026-by-city, veterans-day-2026-national-ceremony-arlington-time, marine-corps-birthday-2026-november-10-251st]
+noindex: true
 ---
 
 Veterans Day 2026 fell on **Wednesday, Nov. 11**, a federal holiday on the Office of Personnel Management (OPM) list. The U.S. Postal Service (USPS) said all Post Office locations closed that day, and the Federal Reserve and the bond market closed too. The New York Stock Exchange (NYSE) and Nasdaq traded as usual. In 2027 the holiday falls on Thursday, Nov. 11, according to OPM's 2027 schedule.

@@ -92,6 +92,7 @@ internalLinks:
     label: "2026 holidays list"
 related: [hanukkah-2026-dates-calendar, national-menorah-lighting-2026-ellipse-december-6, columbus-menorah-lighting-2026-easton-town-square-december-7]
 draft: false
+noindex: true
 ---
 
 **Chabad of Downtown Cleveland lists its Chanukah menorah lighting at Public Square on Monday, Dec. 7, 2026 at 6 p.m., the fourth night of Hanukkah.** The night before, Legacy Village in Lyndhurst holds the Cleveland Menorah Parade, beginning at 5 p.m. Chabad.org gives the holiday as beginning Friday evening, Dec. 4 and running through Saturday, Dec. 12. Times are Eastern and were checked Dec. 4, 2026.

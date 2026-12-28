@@ -93,6 +93,7 @@ assets:
     note: "Source: United War Veterans Council (uwvc.org), checked Nov. 14, 2026; route from NYC DOT construction embargoes; times as reported by ABC7 New York, Oct. 24, 2026; National Veterans Day Foundation (Birmingham)."
     description: "A one-page day plan for the NYC Veterans Day Parade on Wednesday, Nov. 11, 2026, with the reported wreath-laying and step-off times and the route."
     alt: "Printable NYC Veterans Day Parade 2026 day plan with times for Nov. 11."
+noindex: true
 ---
 
 **The 107th New York City Veterans Day Parade marched up Fifth Avenue on Wednesday, Nov. 11, 2026, with National Aeronautics and Space Administration (NASA) astronaut and U.S. Navy veteran Sunita "Suni" Williams as Grand Marshal**, according to the United War Veterans Council (UWVC), the parade's organizer. ABC7 New York reported on Oct. 24 that it would step off at 12:30 p.m. Eastern Time (ET) at Fifth Avenue and 26th Street. UWVC calls it "the largest Veterans Day parade in the country."

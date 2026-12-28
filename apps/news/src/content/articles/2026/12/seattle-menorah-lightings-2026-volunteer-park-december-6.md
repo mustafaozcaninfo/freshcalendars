@@ -90,6 +90,7 @@ internalLinks:
     label: "2026 holidays list"
 related: [hanukkah-2026-dates-calendar, national-menorah-lighting-2026-ellipse-december-6, oakland-menorah-lighting-2026-lake-merritt-december-6]
 draft: false
+noindex: true
 ---
 
 **Chabad of Capitol Hill lights the menorah at Volunteer Park in Seattle on Sunday, Dec. 6, 2026, from 4:30 to 5:30 p.m., according to ParentMap and Seattle's Child.** Both family-events guides list nine public lightings in the area between Dec. 6 and Dec. 10; times are Pacific and were checked Dec. 4, 2026. Chabad.org gives Hanukkah as beginning Friday evening, Dec. 4 and ending Saturday, Dec. 12.

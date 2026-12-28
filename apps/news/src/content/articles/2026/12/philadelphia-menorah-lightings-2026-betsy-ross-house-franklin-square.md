@@ -93,6 +93,7 @@ internalLinks:
     label: "2026 holidays list"
 related: [hanukkah-2026-dates-calendar, national-menorah-lighting-2026-ellipse-december-6, pittsburgh-menorah-lighting-2026-city-county-building-december-8]
 draft: false
+noindex: true
 ---
 
 **Historic Philadelphia, Inc. holds the Betsy Ross House community menorah lighting on Sunday, Dec. 6, 2026 at 4:30 p.m., at 239 Arch St. in Old City.** Visit Philadelphia lists the same date and time. Chabad.org gives Hanukkah as starting Friday evening, Dec. 4 and running through Saturday, Dec. 12. The ten lightings below, from Philadelphia to South Jersey, come from Visit Philadelphia, Historic Philadelphia, Inc. and PhillyVoice, all checked Dec. 4, 2026. Times are Eastern.

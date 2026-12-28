@@ -138,6 +138,7 @@ downloads:
     png: "/news/downloads/national-days-dec-7-13-2026/national-days-this-week-dec-7-13-2026-planner.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Fifteen official observances fall between Monday, Dec. 7 and Sunday, Dec. 13, 2026, and Thursday, Dec. 10 holds two of them: Human Rights Day and, in the UK, Christmas Jumper Day.** Each comes from the United Nations (UN) observances list, U.S. law, a church calendar or an organizer's own page. Below the table is the planner for Dec. 7 to 13.

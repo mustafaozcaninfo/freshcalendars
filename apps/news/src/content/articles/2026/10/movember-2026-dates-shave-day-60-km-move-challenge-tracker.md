@@ -103,6 +103,7 @@ downloads:
     png: "/news/downloads/movember-2026/movember-2026-30-day-tracker-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Movember 2026 runs Sunday, Nov. 1 to Monday, Nov. 30, and Movember's Frequently Asked Questions (FAQ) page says all participants should start completely clean shaven on Nov. 1.** It also says "Movember is for one month only and head starts are not allowed." The Move challenge asks for 60 kilometers (km) on Movember's international pages, but the U.S. page says 60 miles. Our free tracker at the end of this story covers both.

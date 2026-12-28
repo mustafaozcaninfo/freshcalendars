@@ -99,6 +99,7 @@ internalLinks:
     label: "December 2026 printable calendar"
 related: [nfl-week-13-schedule-2026-printable-pick-em-sheet-game-times, monday-night-football-tonight-steelers-jaguars-mnf-december-14-2026, monday-night-football-tonight-panthers-buccaneers-mnf-november-30-2026]
 draft: false
+noindex: true
 ---
 
 **The Dallas Cowboys play the Seattle Seahawks on Monday Night Football (MNF), Monday, Dec. 7, 2026, at 8:15 p.m. Eastern Time (ET) on ESPN, according to the National Football League (NFL) Week 13 schedule on NFL.com.** The Seahawks list the game at Lumen Field in Seattle as "5:15 PM PST", and the Cowboys list it as "7:15 PM CST".
