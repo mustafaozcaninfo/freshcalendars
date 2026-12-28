@@ -18,7 +18,7 @@ assets:
     group: disneyland-after-dark-2027
     title: "Disneyland After Dark 2027 Dates"
     subtitle: "18 nights across four events; park entry 6 p.m., party 9 p.m. to 1 a.m. PT"
-    note: "Source: Disney Parks Blog, Nov. 18 and Dec. 1, 2026 (updated Dec. 7); Disneyland Resort press release, Dec. 1, 2026."
+    note: "Source: Disney Parks Blog, Nov. 18 and Dec. 1, 2026; Disneyland Resort press release, Dec. 1, 2026."
     description: "All 18 Disneyland After Dark 2027 nights by date and weekday, with a box to tick your night and the entry and party times."
     alt: "Printable list of Disneyland After Dark 2027 dates, including 10 Sweethearts' Nite evenings, with a box to tick your night"
     data:
@@ -134,7 +134,7 @@ Sweethearts' Nite is one of four After Dark events Disneyland has dated for 2027
 | Event | Dates in 2027 | Nights | Ticket sales |
 |---|---|---|---|
 | Sweethearts' Nite | Jan. 24 to Feb. 16, select nights | 10 | Public sale set for Dec. 10, 2026 |
-| Disneylandia Nite | April 11, 13 and 15 (Sunday, Tuesday, Thursday) | 3 | To be announced |
+| Disneylandia Nite | Sun., April 11, Tue., April 13 and Thu., April 15 | 3 | To be announced |
 | Star Wars Nite | April 27 and 29, May 4 and 6 (Tuesdays and Thursdays) | 4 | To be announced |
 | Pride Nite | June 17 (Thursday) | 1 | To be announced |
 

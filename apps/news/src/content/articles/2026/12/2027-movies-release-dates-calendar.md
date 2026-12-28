@@ -221,7 +221,7 @@ No January 2027 film with a confirmed date turned up.
 | March 26 | Friday | Godzilla x Kong: Supernova | Variety, Dec. 9, 2026 | |
 | April 30 | Friday | The Legend of Zelda | Video Games Chronicle, May 14, 2026 | Moved up from May 7 |
 | June 18 | Friday | Spider-Man: Beyond the Spider-Verse | Variety, Sept. 25, 2025, as relayed by other outlets | |
-| June 25 | Friday | Untitled Ocean's prequel | Variety, April 15, 2026 | |
+| June 25 | Friday | Ocean's prequel (no title yet) | Variety, April 15, 2026 | |
 | July 30 | Friday | A Quiet Place Part III | Deadline, Oct. 3, 2025, as relayed by other outlets | Moved from July 9 |
 | Sept. 10 | Friday | The Conjuring: First Communion | TheWrap, Jan. 16, 2026 | |
 | Oct. 1 | Friday | The Great Beyond | TheWrap, July 15, 2026 | Moved from Nov. 13, 2026 |

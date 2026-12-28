@@ -145,7 +145,7 @@ CalMatters reported these steps on Dec. 18, 2026, and AP and Los Angeles Magazin
 4. The lap belt sits low on the hips and touches the thighs.
 5. The child can stay seated this way for the whole trip.
 
-The free checklist, California Booster Seat 5-Step Test 2027, puts the five steps on one page with lines for the child's name and the date.
+All five must be met. The free checklist, California Booster Seat 5-Step Test 2027, puts the five steps on one page with lines for the child's name and the date. Print one per child.
 
 CHP also says children should use belt-positioning booster seats until they are at least 4 feet 9 inches and between 8 and 12 years old. Parents can contact a local CHP Area Office and ask for a child passenger safety technician.
 
@@ -167,6 +167,6 @@ A ban on children under 13 riding in the front seat and a booster requirement fo
 
 ## What is still unconfirmed about the new rule?
 
-The chapter number, the exact statute wording and any exemptions are not confirmed. Neither is whether a child under 16 who is 4 feet 9 inches tall can still skip the test.
+Several points remain open. The chapter number, the exact statute wording and any exemptions are not confirmed. Neither is whether a child under 16 who is 4 feet 9 inches tall can still skip the test.
 
 Other rules with the same start date are in [new laws taking effect Jan. 1, 2027](/news/new-laws-january-1-2027-by-state/). To mark the start date, use a [January printable calendar](/january-calendars.html) or a [printable yearly calendar](/printable-yearly-calendar.html).
