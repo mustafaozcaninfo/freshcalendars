@@ -51,7 +51,7 @@ internalLinks:
     label: "October 2026 printable calendar"
   - href: "/when-is/thanksgiving/"
     label: "When is Thanksgiving?"
-related: [ohsaa-football-playoffs-2026-schedule-regional-dates-state-finals-canton, thanksgiving-football-schedule-2026-nfl-college-games, high-school-football-state-championships-2026-dates-by-state]
+related: [ohsaa-football-playoffs-2026-schedule-regional-dates-state-finals-canton, ihsaa-boys-basketball-state-finals-2027-schedule, high-school-football-state-championships-2026-dates-by-state]
 assets:
   overlay: true
   kicker: "IHSAA football · Nov. 27-28"
