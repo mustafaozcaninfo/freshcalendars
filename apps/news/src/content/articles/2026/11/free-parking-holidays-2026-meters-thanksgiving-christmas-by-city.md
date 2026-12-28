@@ -1,9 +1,9 @@
 ---
 title: "Free Parking on Holidays 2026: Meter Rules in 12 Cities"
-description: "Parking meters are free New Year's Day, Jan. 1, 2027, in all 12 cities checked, and on King Day, Jan. 18, in six. City table and free printable."
+description: "Parking meters are free New Year's Day, Jan. 1, 2027, in all 12 cities checked, and on King Day, Jan. 18, in seven. City table and free printable."
 type: explainer
 publishedAt: "2026-11-09T06:10:00-05:00"
-updatedAt: "2026-12-26T07:24:00-05:00"
+updatedAt: "2026-12-28T16:24:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["free parking on holidays", "are parking meters free on thanksgiving", "is parking free on christmas day", "parking meters veterans day"]
@@ -19,7 +19,7 @@ hero:
     author: "Kurt Kaiser"
 summary:
   - "New Year's Day, Friday, Jan. 1, 2027, is a free-meter day in all 12 cities whose official pages we read; Christmas Day, Friday, Dec. 25, 2026, was too."
-  - "Martin Luther King Jr. Day, Monday, Jan. 18, 2027, is listed as a meter holiday by Boston, Minneapolis, Denver, San Diego, Philadelphia and Portland."
+  - "Martin Luther King Jr. Day, Monday, Jan. 18, 2027, is listed as a meter holiday by Boston, Washington, D.C., Minneapolis, Denver, San Diego, Philadelphia and Portland."
   - "Thanksgiving, Thursday, Nov. 26, 2026, was a free-meter day in all 12 cities; the day after split two, with Minneapolis free and San Francisco enforced."
   - "On Veterans Day, Wednesday, Nov. 11, meters were free in seven cities (Boston, D.C., Denver, Minneapolis, Portland, San Diego and Seattle), enforced in San Francisco, and not on the meter-holiday list in New York City, Philadelphia, Austin and Baltimore."
 faq:
@@ -50,7 +50,7 @@ sources:
   - title: "Parking Meters"
     url: "https://ddot.dc.gov/page/parking-meters"
     publisher: "District Department of Transportation"
-    date: "2026-11-09"
+    date: "2026-12-28"
   - title: "Holiday Parking"
     url: "https://philapark.org/holiday-parking/"
     publisher: "Philadelphia Parking Authority"
@@ -58,7 +58,7 @@ sources:
   - title: "Parking Meters"
     url: "https://www.nyc.gov/html/dot/html/motorist/parking-rates.shtml"
     publisher: "New York City Department of Transportation"
-    date: "2026-11-09"
+    date: "2026-12-28"
   - title: "City of Boston Holidays"
     url: "https://www.boston.gov/departments/311/city-boston-holidays"
     publisher: "City of Boston"
@@ -119,7 +119,7 @@ assets:
     group: free-parking-holidays-2026
     title: "Free Parking Holidays 2026: Meter Rules by City"
     subtitle: "Which of 12 cities leave meters free, Thanksgiving 2026 to King Day 2027"
-    note: "Source: city and agency parking pages for San Francisco (SFMTA), Washington, D.C. (DDOT), Philadelphia (PPA), New York City (DOT), Boston, Denver, Seattle (SDOT), Austin, Baltimore, Portland (PBOT), San Diego and Minneapolis, read Nov. 9 to 13 and Dec. 26, 2026 (Seattle: Nov. 13)."
+    note: "Source: city and agency parking pages for San Francisco (SFMTA), Washington, D.C. (DDOT), Philadelphia (PPA), New York City (DOT), Boston, Denver, Seattle (SDOT), Austin, Baltimore, Portland (PBOT), San Diego and Minneapolis, read Nov. 9 to 13 and Dec. 26 to 28, 2026 (Seattle: Nov. 13)."
     description: "One page showing which of 12 U.S. cities leave parking meters free from Thanksgiving 2026 through Martin Luther King Jr. Day 2027."
     alt: "Printable grid of 12 cities' parking meter rules from Thanksgiving 2026 through Martin Luther King Jr. Day 2027."
     data:
@@ -150,14 +150,14 @@ assets:
           src: 5
           quote: "Monday, January 18, 2027 - Martin Luther King, Jr. Day"
           cells:
-            "Meters free": { text: "Boston, Minneapolis, Denver, San Diego, Philadelphia, Portland", src: 5 }
-            "Not on list or not posted": { text: "San Francisco, Austin, Baltimore", src: 1 }
+            "Meters free": { text: "Boston, Washington, D.C., Minneapolis, Denver, San Diego, Philadelphia, Portland", src: 5 }
+            "Not on list or not posted": { text: "San Francisco, New York City, Austin, Baltimore", src: 1 }
       unconfirmed:
-        - { label: "Jan. 18 in Washington, D.C., New York City and Seattle", why: "we did not confirm King Day for these three" }
+        - { label: "Jan. 18 in Seattle", why: "we did not confirm King Day for Seattle" }
         - { label: "Chicago and Los Angeles meter holidays", why: "pages for both cities returned errors on Nov. 9 and Dec. 26, 2026" }
 ---
 
-**Parking meters are free on New Year's Day, Friday, Jan. 1, 2027, in all 12 U.S. cities whose official parking pages we read, and six of them also list Martin Luther King Jr. Day, Monday, Jan. 18, 2027.** Christmas Day, Dec. 25, was free in all 12. The [free parking holidays 2026 printable](#downloads) puts the city rules on one page.
+**Parking meters are free on New Year's Day, Friday, Jan. 1, 2027, in all 12 U.S. cities whose official parking pages we read, and seven of them also list Martin Luther King Jr. Day, Monday, Jan. 18, 2027.** Christmas Day, Dec. 25, was free in all 12. The [free parking holidays 2026 printable](#downloads) puts the city rules on one page.
 
 We checked the pages again on Dec. 26, 2026, and the New Year's Day rule was unchanged on the 11 we could read. Seattle's could not be read that day, so its row is as read on Nov. 13. None of the holidays here falls on a Sunday, so no city's Sunday-shift rule comes into play.
 
@@ -168,9 +168,9 @@ We checked the pages again on Dec. 26, 2026, and the New Year's Day rule was unc
 | City | New Year's Day (Fri., Jan. 1, 2027) | Martin Luther King Jr. Day (Mon., Jan. 18, 2027) | Christmas Day (Fri., Dec. 25) | Thanksgiving (Thu., Nov. 26) | Source |
 |---|---|---|---|---|---|
 | San Francisco | Free | Not posted | Free | Free | [San Francisco Municipal Transportation Agency (SFMTA)](https://www.sfmta.com/node/654) |
-| Washington, D.C. | Free | Not confirmed | Free | Free | [District Department of Transportation (DDOT)](https://ddot.dc.gov/page/parking-meters) |
+| Washington, D.C. | Free | Free | Free | Free | [District Department of Transportation (DDOT)](https://ddot.dc.gov/page/parking-meters) |
 | Philadelphia | Free | Free | Free | Free | [Philadelphia Parking Authority (PPA)](https://philapark.org/holiday-parking/) |
-| New York City | Free | Not confirmed | Free | Free | [New York City Department of Transportation (DOT)](https://www.nyc.gov/html/dot/html/motorist/parking-rates.shtml) |
+| New York City | Free | Not on list | Free | Free | [New York City Department of Transportation (DOT)](https://www.nyc.gov/html/dot/html/motorist/parking-rates.shtml) |
 | Boston | Free | Free | Free | Free | [City of Boston](https://www.boston.gov/departments/311/city-boston-holidays) |
 | Denver | Free | Free | Free | Free | [City and County of Denver](https://www.denvergov.org/Vehicles-Parking/Parking/Street-Parking) |
 | Seattle | Free | Not confirmed | Free | Free | [Seattle Department of Transportation (SDOT)](https://www.seattle.gov/transportation/projects-and-programs/programs/parking-program/paid-parking-information/free-parking-days) |
@@ -180,7 +180,7 @@ We checked the pages again on Dec. 26, 2026, and the New Year's Day rule was unc
 | San Diego | Free | Free | Free | Free | [City of San Diego](https://www.sandiego.gov/parking/enforcement/holidays) |
 | Minneapolis | Free | Free | Free | Free | [City of Minneapolis](https://www.minneapolismn.gov/getting-around/parking-driving/street-parking-meters/parking-meters/) |
 
-New Year's Day, Christmas Day and Thanksgiving each count 12 of 12 cities. King Day is listed by six.
+New Year's Day, Christmas Day and Thanksgiving each count 12 of 12 cities. King Day is listed by seven.
 
 ## Is parking free on New Year's Day 2027?
 
@@ -188,15 +188,16 @@ Yes, in all 12 cities' rules. San Francisco's schedule says "Not Enforced" for J
 
 ## Is parking free on Martin Luther King Jr. Day, Jan. 18, 2027?
 
-It is in Boston, Minneapolis, Denver, San Diego, Philadelphia and Portland. The holiday is the third Monday in January.
+It is in Boston, Washington, D.C., Minneapolis, Denver, San Diego, Philadelphia and Portland. The holiday is the third Monday in January.
 
 - **Boston:** the holidays page lists Monday, Jan. 18, 2027, with "Parking meters are free with no time limit."
+- **Washington, D.C.:** DDOT does not require meter fees on District holidays, and its list includes "Martin Luther King Jr. Day - Third Monday in January," which is Jan. 18 in 2027.
 - **Minneapolis:** the meters page says "Metered spaces are free on City holidays" and names the day; the City Holidays page gives Monday, Jan. 18, 2027.
 - **Denver and San Diego:** both name the holiday, Denver among its free City holidays.
 - **Philadelphia:** "Martin Luther King Day" is on the holiday list.
 - **Portland:** it is one of ten calendar holidays with free meters, city parks excepted.
 
-San Francisco's SFMTA had not posted a 2027 King Day line on Dec. 26; only the Jan. 19, 2026, date was shown. Austin and Baltimore do not list the day. For Washington, D.C., New York City and Seattle, we did not confirm King Day.
+San Francisco's SFMTA had not posted a 2027 King Day line on Dec. 26; only the Jan. 19, 2026, date was shown. Austin, Baltimore and New York City do not list the day; New York names six major legal holidays, and King Day is not among them. For Seattle, we did not confirm King Day.
 
 ## Was parking free on Christmas Day and Thanksgiving 2026?
 

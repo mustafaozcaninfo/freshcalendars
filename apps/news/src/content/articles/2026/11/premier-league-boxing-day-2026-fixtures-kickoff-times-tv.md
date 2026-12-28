@@ -3,6 +3,7 @@ title: "Premier League Boxing Day 2026: 7 Matches, Kick-Off Times in ET"
 description: "Seven Premier League matches on Sat., Dec. 26, first Aston Villa v Leeds at 7:30 a.m. ET. All 40 festive games to Jan. 7 in US times, with a printable."
 type: news
 publishedAt: "2026-11-12T23:15:00-05:00"
+updatedAt: "2026-12-28T16:36:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["premier league boxing day fixtures 2026", "boxing day football 2026 kick off times", "premier league fixtures christmas 2026", "premier league new year's day fixtures 2027"]
@@ -79,7 +80,7 @@ summary:
   - "Seven Premier League matches are set for Saturday, Dec. 26, 2026, led by Aston Villa v Leeds at 12:30pm Greenwich Mean Time (GMT), 7:30 a.m. Eastern Time (ET) and 4:30 a.m. Pacific Time (PT), on Turner Network Television (TNT) Sports in the UK."
   - "The league lists 40 matches from Dec. 26 to Jan. 7, 2027 in four blocks of 10: Dec. 26-27, Dec. 29-30, Jan. 1-3 and Jan. 5-7."
   - "Hull City v Liverpool (5:30pm UK, 12:30 p.m. ET) and Newcastle United v Manchester City (8pm UK, 3 p.m. ET) are the Sky Sports matches on Boxing Day."
-  - "The US channel for each festive match is not yet announced; NBC Sports says coverage runs across NBC, Peacock and USA Network in 2026-27."
+  - "NBC Sports lists a US channel for the 30 matches through Jan. 3: 11 on USA Network, four on NBC and Peacock and 15 on Peacock. Channels for Jan. 5-7 are not yet announced."
 faq:
   - q: "What time is the first Premier League match on Boxing Day 2026?"
     a: "Aston Villa v Leeds United kicks off at 12:30pm UK time on Saturday, Dec. 26, 2026, on TNT Sports, per the Premier League. That is 7:30 a.m. ET and 4:30 a.m. PT by our conversion."
@@ -89,8 +90,8 @@ faq:
     a: "One. Leeds United v Everton is listed for Friday, Jan. 1, 2027 at 8pm UK time, which is 3 p.m. ET, on Sky Sports."
   - q: "What time is Newcastle v Manchester City on Boxing Day?"
     a: "Saturday, Dec. 26, 2026 at 8pm UK time on Sky Sports, per the Premier League. That is 3 p.m. ET and 12 p.m. PT."
-  - q: "Which US channel shows the Boxing Day matches?"
-    a: "Not yet announced. NBC Sports says Premier League coverage in 2026-27 is across NBC, Peacock and USA Network, but it has not named a channel for any festive match."
+  - q: "Which US channel showed the Boxing Day matches?"
+    a: "Per NBC Sports, USA Network had Aston Villa v Leeds and Everton v Sunderland, NBC and Peacock had Hull City v Liverpool and Newcastle United v Manchester City, and the other three 10 a.m. ET matches were on Peacock."
 sources:
   - title: "SEVEN Boxing Day matches confirmed as festive fixtures are released"
     url: "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
@@ -107,6 +108,14 @@ sources:
     url: "https://www.nbcsports.com/pressbox/press-releases/the-2026-27-premier-league-season-kicks-off-in-one-month-across-platforms-of-nbcuniversal-with-nbc-sports-studio-team-on-site-in-u-k"
     publisher: "NBC Sports Pressbox"
     date: "2026-07-21"
+  - title: "Premier League \"Festive Fixtures\" continue this weekend with seven matches on Boxing Day (Sat., Dec. 26) and record three weekend matches on NBC"
+    url: "https://www.nbcsports.com/pressbox/press-releases/premier-league-festive-fixtures-continue-this-weekend-with-seven-matches-on-boxing-day-sat-dec-26-and-record-three-weekend-matches-on-nbc"
+    publisher: "NBC Sports Pressbox"
+    date: "2026-12-23"
+  - title: "Premier League Festive Fixtures: How to watch, dates, details as holiday season arrives"
+    url: "https://www.nbcsports.com/soccer/news/premier-league-festive-fixtures-how-to-watch-dates-details-as-holiday-season-arrives"
+    publisher: "NBC Sports"
+    date: "2026-12-26"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -224,7 +233,40 @@ All 20 clubs have four listed matches between Dec. 26 and Jan. 7, which makes 80
 
 ## Which US channel shows the festive matches?
 
-Not yet announced. In its release of 21 July 2026, NBC Sports said that "throughout the 2026-27 season, Premier League coverage will be featured across NBC, Peacock and USA Network." The US channel for each festive match has not been named, so the table shows only the UK broadcaster.
+NBC Sports has named a US channel for the 30 matches through Sunday, Jan. 3. Its release of Dec. 23 covers Dec. 26 and 27, and its viewing guide of Dec. 26 lists the matches to Jan. 3. Eleven are on USA Network, four on NBC and Peacock, and 15 on Peacock, one of those also on NBC Sports Network (NBCSN). The guide lists no matches for Jan. 5 to 7, so the US channels for those 10 are not yet announced.
+
+| Day | Match | ET | US channel |
+|---|---|---|---|
+| Sat., Dec. 26 | Aston Villa v Leeds United | 7:30 a.m. | USA Network |
+| Sat., Dec. 26 | Everton v Sunderland | 10 a.m. | USA Network |
+| Sat., Dec. 26 | Fulham v Brighton | 10 a.m. | Peacock |
+| Sat., Dec. 26 | Ipswich Town v Brentford | 10 a.m. | Peacock |
+| Sat., Dec. 26 | Tottenham Hotspur v Bournemouth | 10 a.m. | Peacock, NBCSN |
+| Sat., Dec. 26 | Hull City v Liverpool | 12:30 p.m. | NBC, Peacock |
+| Sat., Dec. 26 | Newcastle United v Manchester City | 3 p.m. | NBC, Peacock |
+| Sun., Dec. 27 | Coventry City v Chelsea | 9 a.m. | USA Network |
+| Sun., Dec. 27 | Manchester United v Nottingham Forest | 11:30 a.m. | USA Network |
+| Sun., Dec. 27 | Crystal Palace v Arsenal | 2 p.m. | NBC, Peacock |
+| Tue., Dec. 29 | Hull City v Leeds United | 2:30 p.m. | Peacock |
+| Tue., Dec. 29 | Tottenham Hotspur v Brighton | 2:30 p.m. | Peacock |
+| Tue., Dec. 29 | Everton v Manchester City | 3:15 p.m. | USA Network |
+| Wed., Dec. 30 | Coventry City v Brentford | 2:30 p.m. | Peacock |
+| Wed., Dec. 30 | Crystal Palace v Bournemouth | 2:30 p.m. | Peacock |
+| Wed., Dec. 30 | Fulham v Arsenal | 2:30 p.m. | Peacock |
+| Wed., Dec. 30 | Manchester United v Sunderland | 2:30 p.m. | Peacock |
+| Wed., Dec. 30 | Newcastle United v Nottingham Forest | 2:30 p.m. | Peacock |
+| Wed., Dec. 30 | Aston Villa v Liverpool | 3:15 p.m. | USA Network |
+| Wed., Dec. 30 | Ipswich Town v Chelsea | 3:15 p.m. | Peacock |
+| Fri., Jan. 1 | Leeds United v Everton | 3 p.m. | USA Network |
+| Sat., Jan. 2 | Brighton v Manchester United | 7:30 a.m. | USA Network |
+| Sat., Jan. 2 | Arsenal v Ipswich Town | 10 a.m. | Peacock |
+| Sat., Jan. 2 | Brentford v Crystal Palace | 10 a.m. | Peacock |
+| Sat., Jan. 2 | Liverpool v Coventry City | 10 a.m. | USA Network |
+| Sat., Jan. 2 | Nottingham Forest v Fulham | 10 a.m. | Peacock |
+| Sat., Jan. 2 | Sunderland v Hull City | 10 a.m. | Peacock |
+| Sat., Jan. 2 | Bournemouth v Aston Villa | 12:30 p.m. | NBC, Peacock |
+| Sun., Jan. 3 | Chelsea v Newcastle United | 9 a.m. | USA Network |
+| Sun., Jan. 3 | Manchester City v Tottenham Hotspur | 11:30 a.m. | USA Network |
 
 ## What time is Newcastle v Manchester City on Boxing Day?
 
@@ -232,4 +274,4 @@ Newcastle United host Manchester City on Saturday, Dec. 26 at 8pm UK time on Sky
 
 ## Premier League festive fixtures printable
 
-The one-file sheet lists all 40 matches with UK, ET, Central, Mountain and PT columns, the UK channel and a score box. Put it beside the [December 2026 printable calendar](/december-calendars.html) or the [January printable calendar](/january-calendars.html). The league's page lists no US channel yet, so none is printed. For the earlier run of fixtures, see our [Matchweeks 11 and 12 guide](/news/premier-league-fixtures-november-21-29-2026-kickoff-times-tv/), and for the winter window, the [January transfer window dates](/news/january-transfer-window-2027-dates-premier-league-deadline-day/). Fantasy managers can check the [Fantasy Premier League deadline times](/news/fpl-deadlines-2026-27-every-gameweek-deadline-time-uk-us-chip-dates/).
+The one-file sheet lists all 40 matches with UK, ET, Central, Mountain and PT columns, the UK channel and a score box. Put it beside the [December 2026 printable calendar](/december-calendars.html) or the [January printable calendar](/january-calendars.html). The league's page lists no US channel, so none is printed. For the earlier run of fixtures, see our [Matchweeks 11 and 12 guide](/news/premier-league-fixtures-november-21-29-2026-kickoff-times-tv/), and for the winter window, the [January transfer window dates](/news/january-transfer-window-2027-dates-premier-league-deadline-day/). Fantasy managers can check the [Fantasy Premier League deadline times](/news/fpl-deadlines-2026-27-every-gameweek-deadline-time-uk-us-chip-dates/).

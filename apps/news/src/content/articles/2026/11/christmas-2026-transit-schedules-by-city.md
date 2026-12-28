@@ -1,9 +1,9 @@
 ---
 title: "Christmas 2026 Transit Schedules: Sunday Service, Free NYE Rides"
-description: "Christmas 2026 transit: Boston, Portland, Atlanta, Seattle and Austin run Sunday service Dec. 25. A four-holiday table and 3 free New Year's Eve rides."
+description: "Christmas 2026 transit: Boston, Portland, Atlanta, Seattle and Austin ran Sunday service Dec. 25. A four-holiday table and 4 free New Year's Eve rides."
 type: news
 publishedAt: "2026-11-23T12:41:00-05:00"
-updatedAt: "2026-12-25T03:40:00-05:00"
+updatedAt: "2026-12-28T16:28:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["christmas day 2026 transit schedule", "is public transit running on christmas day 2026", "free transit new years eve 2026", "new year's day 2027 bus schedule"]
@@ -19,15 +19,15 @@ hero:
     author: "Metropolitan Transportation Authority of the State of New York"
     authorUrl: "https://www.flickr.com/people/61135621@N03"
 summary:
-  - "On Friday, Dec. 25, 2026, the Massachusetts Bay Transportation Authority (MBTA), TriMet, the Metropolitan Atlanta Rapid Transit Authority (MARTA), Sound Transit and Capital Metro all run Sunday-type service."
+  - "On Friday, Dec. 25, 2026, the Massachusetts Bay Transportation Authority (MBTA), TriMet, the Metropolitan Atlanta Rapid Transit Authority (MARTA), Sound Transit and Capital Metro all ran Sunday-type service."
   - "MARTA lists Sunday service on Thursday, Dec. 24 as well, while the MBTA, TriMet and Capital Metro run regular service that day."
-  - "The MBTA is fare-free from 8 p.m. on Dec. 31, TriMet is free after 8 p.m. and Capital Metro offers free rides after 5 p.m."
+  - "The MBTA is fare-free from 8 p.m. on Dec. 31, TriMet is free after 8 p.m., Capital Metro offers free rides after 5 p.m. and Washington's Metrobus and Metrorail are free from 8 p.m. to 2 a.m."
   - "The Metropolitan Transit Authority of Harris County (METRO) in Houston and San Francisco Muni also list Sunday or weekend service on Dec. 25, and Washington Metrorail lists 6 a.m. to midnight; Chicago, Philadelphia, Los Angeles, New York and others had not posted Christmas 2026 service when we checked on Dec. 5, 2026."
 faq:
   - q: "Is public transit running on Christmas Day 2026?"
     a: "Yes, at the agencies with posted 2026 service. Boston, Portland, Atlanta, Seattle, Austin, Houston and San Francisco list Sunday or weekend timetables, and Washington Metrorail runs 6 a.m. to midnight. Rail is off in Austin, Sounder commuter rail in the Seattle area has no service, and the MBTA has no ferry service."
   - q: "Is public transit free on New Year's Eve 2026?"
-    a: "At three agencies we checked, from the evening. The MBTA is fare-free from 8 p.m. on Dec. 31, TriMet is free after 8 p.m. and Capital Metro offers free rides after 5 p.m. Houston METRO names no free rides, and Washington has not posted New Year's Eve service."
+    a: "At four agencies we checked, from the evening. The MBTA is fare-free from 8 p.m. on Dec. 31, TriMet is free after 8 p.m., Capital Metro offers free rides after 5 p.m. and Washington's Metrobus and Metrorail are free from 8 p.m. to 2 a.m. Houston METRO names no free rides."
   - q: "What does Sunday schedule mean on a holiday?"
     a: "The agency runs its Sunday timetable instead of the weekday one. The pages give the schedule type, not every departure, so look up your own route's timetable."
   - q: "What does MARTA mean by Modified Sunday?"
@@ -90,6 +90,22 @@ sources:
     url: "https://www.wmata.com/events/christmas-day-2026.html"
     publisher: "Washington Metropolitan Area Transit Authority"
     date: "2026-12-25"
+  - title: "New Year's Eve 2026"
+    url: "https://www.wmata.com/events/new-year-s-eve-2026.html"
+    publisher: "Washington Metropolitan Area Transit Authority"
+    date: "2026-12-28"
+  - title: "New Year's Day 2027"
+    url: "https://www.wmata.com/events/new-years-day-2027.html"
+    publisher: "Washington Metropolitan Area Transit Authority"
+    date: "2026-12-28"
+  - title: "Christmas Eve 2026"
+    url: "https://www.wmata.com/events/christmas-eve-2026.html"
+    publisher: "Washington Metropolitan Area Transit Authority"
+    date: "2026-12-28"
+  - title: "Holiday Schedule"
+    url: "https://www.bart.gov/guide/holidays"
+    publisher: "Bay Area Rapid Transit"
+    date: "2026-12-28"
   - title: "Metro plans single tracking in two areas of D.C. during winter"
     url: "https://www.wmata.com/news/metro-plans-single-tracking-in-two-areas-of-d-c--during-winter-c.html"
     publisher: "Washington Metropolitan Area Transit Authority"
@@ -140,9 +156,9 @@ assets:
         - { label: "New York City subway and buses", why: "Christmas 2026 service not yet posted" }
 ---
 
-**On Friday, Dec. 25, 2026, the Massachusetts Bay Transportation Authority (MBTA), TriMet, the Metropolitan Atlanta Rapid Transit Authority (MARTA), Sound Transit and Capital Metro run Sunday-type service**, according to each agency's own holiday page. Three of them also offer free rides on New Year's Eve, Thursday, Dec. 31: the MBTA, TriMet and Capital Metro.
+**On Friday, Dec. 25, 2026, the Massachusetts Bay Transportation Authority (MBTA), TriMet, the Metropolitan Atlanta Rapid Transit Authority (MARTA), Sound Transit and Capital Metro ran Sunday-type service**, according to each agency's own holiday page. Three of them also offer free rides on New Year's Eve, Thursday, Dec. 31: the MBTA, TriMet and Capital Metro. Washington's Metrobus and Metrorail are free that night too.
 
-Christmas Eve is Thursday, Dec. 24, and New Year's Day is Friday, Jan. 1, 2027. We read the pages on Nov. 23, 2026, and the Houston, San Francisco and Washington pages on Dec. 5, 2026; agencies can still change them, so confirm on the agency's page the day before you travel.
+Christmas Eve is Thursday, Dec. 24, and New Year's Day is Friday, Jan. 1, 2027. We read the pages on Nov. 23, 2026, and the Houston, San Francisco and Washington pages on Dec. 5, 2026, and we read the New Year's rows again on Dec. 28, 2026; agencies can still change them, so confirm on the agency's page the day before you travel.
 
 ## Christmas Eve to New Year's Day transit service by agency
 
@@ -156,9 +172,9 @@ Entries are the agencies' own wording or a close paraphrase. Sound Transit's col
 | [Sound Transit (Seattle area)](https://www.soundtransit.org/Rider-Guide/holiday-service) | ST Express weekday; Sounder reduced weekday; T Line reduced weekday; Link weekday | ST Express, T Line and Link Sunday; Sounder no service | ST Express and Link weekday*; Sounder reduced weekday; T Line weekday | ST Express, T Line and Link Sunday; Sounder no service |
 | [Capital Metro (Austin)](https://www.capmetro.org/alerts/2026-holiday-service-schedule) | Regular service | Reduced Sunday service; no rail, UT Service, Night Owl or Express service; Transit Store closed | Regular bus service; rail extended until 2:30 a.m.; free rides after 5 p.m. | Sunday-level service; no rail, UT Service, Night Owl or Express service; Transit Store closed |
 | [Metro Transit (Minneapolis-St. Paul)](https://metrotransit.org/holiday-fares) | Not listed | Listed as a holiday service day | Not listed | Listed as a holiday service day |
-| [Houston: Metropolitan Transit Authority of Harris County (METRO)](https://www.ridemetro.org/alerts/holiday-schedules) | Local Bus, Park & Ride and METRORail on a regular schedule | Local Bus and METRORail on a Sunday schedule; Park & Ride does not operate, except the 500 Downtown Direct on a Sunday schedule | Local Bus, Park & Ride and METRORail on a regular schedule | Not checked |
-| [Muni (San Francisco)](https://www.sfmta.com/getting-around/muni/routes-stops/muni-holiday-schedules) | No holiday schedule listed | Weekend Schedule | No holiday schedule listed | Not checked |
-| [Washington Metropolitan Area Transit Authority (WMATA)](https://www.wmata.com/events/christmas-day-2026.html) | Not yet posted | Metrorail 6 a.m. to midnight; Metrobus on a Sunday service schedule | Not yet posted | Not checked |
+| [Houston: Metropolitan Transit Authority of Harris County (METRO)](https://www.ridemetro.org/alerts/holiday-schedules) | Local Bus, Park & Ride and METRORail on a regular schedule | Local Bus and METRORail on a Sunday schedule; Park & Ride does not operate, except the 500 Downtown Direct on a Sunday schedule | Local Bus, Park & Ride and METRORail on a regular schedule | Same as Christmas Day |
+| [Muni (San Francisco)](https://www.sfmta.com/getting-around/muni/routes-stops/muni-holiday-schedules) | No holiday schedule listed | Weekend Schedule | No holiday schedule listed | Weekend Schedule |
+| [Washington Metropolitan Area Transit Authority (WMATA)](https://www.wmata.com/events/christmas-day-2026.html) | Metrorail 5 a.m. to midnight, "Weekday - advisory"; Metrobus regular weekday service | Metrorail 6 a.m. to midnight; Metrobus on a Sunday service schedule | Metrorail on a regular weekday schedule, 5 a.m. to 2 a.m.; Metrobus weekday service; free fares on Metrobus and Metrorail from 8 p.m. to 2 a.m. | Metrorail 6 a.m. to midnight, "Modified holiday service"; Metrobus Sunday service |
 
 *Sound Transit: "Additional service may be provided on ST Express and Link if resources allow."
 
@@ -170,15 +186,16 @@ On New Year's Eve and New Year's Day, MARTA keeps Sunday service on bus and stre
 
 ## Which transit agencies are free on New Year's Eve 2026?
 
-Three of the agencies we checked name free rides, each with a start time. Late-night service also differs.
+Four of the agencies we checked name free rides, each with a start time. Late-night service also differs.
 
 | Agency | Free from | Late-night service on Dec. 31 |
 |---|---|---|
 | MBTA (Boston) | 8 p.m. on subway, ferry, bus and The Ride | Subway service increases after 3 p.m. and runs later than usual |
 | TriMet (Portland) | After 8 p.m., all service | MAX light rail about every 30-35 minutes until about 3 a.m. |
 | Capital Metro (Austin) | After 5 p.m. | Rail extended until 2:30 a.m. |
+| WMATA (Washington) | 8 p.m. to 2 a.m. on Metrobus and Metrorail | Metrorail open until 2 a.m. |
 
-The MBTA adds that Commuter Rail is free on trains that arrive at or leave North Station or South Station from 8 p.m. through the end of service. We found no free New Year's Eve rides on the MARTA, Sound Transit or Metro Transit pages.
+The MBTA adds that Commuter Rail is free on trains that arrive at or leave North Station or South Station from 8 p.m. through the end of service. WMATA says its free fares are "courtesy of Molson Coors" and that parking at Metro-owned garages and lots is free from 8 p.m. on Dec. 31 through New Year's Day. We found no free New Year's Eve rides on the MARTA, Sound Transit or Metro Transit pages.
 
 ## What changes in Portland and Austin on Christmas Day?
 
@@ -188,13 +205,15 @@ TriMet says bus lines that normally do not run on Sundays are not in service on 
 
 WMATA lists Metrorail hours of 6 a.m. to midnight on Dec. 25, with the Red Line every 10 minutes and the Yellow, Green, Orange, Silver and Blue lines every 15 to 16 minutes. Metrobus is listed as "Sunday service", and WMATA says "Regular fares are in effect on holidays." WMATA's single-tracking notice, updated Dec. 4, 2026, says Yellow Line trains run every 8 minutes every day from Dec. 18 to 30 except Christmas Day, when they "will run every 16 minutes."
 
-Houston METRO runs Local Bus and METRORail on a Sunday schedule on Dec. 25. Park & Ride does not operate, except the 500 Downtown Direct, which runs on a Sunday schedule. All three services run on a regular schedule on Dec. 24 and Dec. 31.
+On New Year's Eve, Metrorail runs a regular weekday schedule from 5 a.m. to 2 a.m. and Metrobus runs weekday service. On New Year's Day, Friday, Jan. 1, 2027, Metrorail is open 6 a.m. to midnight on "Modified holiday service": the Red Line every 10 minutes and the other lines every 15 minutes, with 30 minutes between trains on the Silver Line branches and on the Yellow Line north of Mt Vernon Sq. Metrobus runs Sunday service.
 
-San Francisco Muni lists a weekend schedule for Christmas Day, Dec. 25, 2026. Its page lists no holiday schedule for Dec. 24 or Dec. 31, and does not state what service runs on those days.
+Houston METRO runs Local Bus and METRORail on a Sunday schedule on Dec. 25. Park & Ride does not operate, except the 500 Downtown Direct, which runs on a Sunday schedule. All three services run on a regular schedule on Dec. 24 and Dec. 31, and New Year's Day repeats the Christmas Day schedule.
+
+San Francisco Muni lists a weekend schedule for Christmas Day, Dec. 25, 2026, and for New Year's Day, Jan. 1, 2027. Its page lists no holiday schedule for Dec. 24 or Dec. 31, and does not state what service runs on those days.
 
 ## Which systems have not posted Christmas 2026 service?
 
-On Dec. 5, 2026, we found no 2026 Christmas or New Year's service for the Chicago Transit Authority (CTA), Southeastern Pennsylvania Transportation Authority (SEPTA), NJ Transit, LA Metro, the Metropolitan Transportation Authority (MTA) in New York or Bay Area Rapid Transit (BART). Dallas Area Rapid Transit's (DART) holiday page blocked our check. On Nov. 23, 2026, we found none for King County Metro or Miami-Dade. Washington has not posted Dec. 24 or Dec. 31 service. None of these 2026 values are listed here.
+On Dec. 5, 2026, we found no 2026 Christmas or New Year's service for the Chicago Transit Authority (CTA), Southeastern Pennsylvania Transportation Authority (SEPTA), NJ Transit, LA Metro, the Metropolitan Transportation Authority (MTA) in New York or Bay Area Rapid Transit (BART). Dallas Area Rapid Transit's (DART) holiday page blocked our check. On Nov. 23, 2026, we found none for King County Metro or Miami-Dade. None of these 2026 values are listed here. On Dec. 28, 2026, BART's holiday page listed Sunday service, 8 a.m. to midnight, for New Year's Day, Friday, Jan. 1, 2027; it lists no New Year's Eve service.
 
 Last year's notices show what these agencies posted, not what they will do in 2026:
 

@@ -3,7 +3,7 @@ title: "Mapleview Centre Holiday Hours 2026: Boxing Day 8am to 8pm"
 description: "Mapleview Centre in Burlington opens 8 a.m. to 8 p.m. on Boxing Day 2026 and is closed Dec. 25 and Jan. 1. Day-by-day table to Jan. 3 and a printable."
 type: news
 publishedAt: "2026-12-08T18:51:00-05:00"
-updatedAt: "2026-12-08T18:51:00-05:00"
+updatedAt: "2026-12-28T16:35:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["mapleview centre holiday hours 2026", "mapleview mall boxing day hours", "is mapleview open christmas eve", "mapleview centre hours new year's day"]
@@ -57,7 +57,7 @@ summary:
   - "Mapleview Centre in Burlington, Ontario, is open 8 a.m. to 8 p.m. on Boxing Day, Saturday, Dec. 26, 2026, and closed on Christmas Day, Dec. 25, the mall says."
   - "Christmas Eve runs 9 a.m. to 5 p.m. and New Year's Eve 10 a.m. to 5 p.m."
   - "The mall is closed on New Year's Day, Friday, Jan. 1, 2027."
-  - "Boxing Day opens at 8 a.m., an hour before the 9 a.m. opening its weekly table shows for Saturdays."
+  - "Boxing Day opens at 8 a.m., an hour before the 9 a.m. opening its weekly table showed for Saturdays before Christmas."
 faq:
   - q: "Is Mapleview Centre open on Christmas Eve 2026?"
     a: "Yes. The mall lists Thursday, Dec. 24, 2026, from 9 a.m. to 5 p.m."
@@ -69,7 +69,7 @@ sources:
   - title: "Holiday | Mapleview Centre"
     url: "https://www.mapleviewcentre.com/holiday/"
     publisher: "Mapleview Centre"
-    date: "2026-12-08"
+    date: "2026-12-28"
   - title: "Visit | Mapleview Centre"
     url: "https://www.mapleviewcentre.com/visit/"
     publisher: "Mapleview Centre"
@@ -100,11 +100,11 @@ downloads:
 draft: false
 ---
 
-**Mapleview Centre in Burlington, Ontario, is open 8 a.m. to 8 p.m. on Boxing Day, Saturday, Dec. 26, 2026, and closed on Christmas Day and New Year's Day, according to the mall's Holiday page.** Christmas Eve runs 9 a.m. to 5 p.m. and New Year's Eve 10 a.m. to 5 p.m. The page was read on Dec. 8, 2026.
+**Mapleview Centre in Burlington, Ontario, is open 8 a.m. to 8 p.m. on Boxing Day, Saturday, Dec. 26, 2026, and closed on Christmas Day and New Year's Day, according to the mall's Holiday page.** Christmas Eve runs 9 a.m. to 5 p.m. and New Year's Eve 10 a.m. to 5 p.m. The page was first read on Dec. 8, 2026, and the weekly table again on Dec. 28.
 
 ## Mapleview Centre hours from Dec. 14 to Jan. 3
 
-The mall's weekly hours table shows Monday to Saturday 9 a.m. to 9 p.m. and Sunday 10 a.m. to 6 p.m. for the weeks of Dec. 7 to 13 and Dec. 14 to 20. Weekdays below are computed.
+The mall's weekly hours table shows Monday to Saturday 9 a.m. to 9 p.m. and Sunday 10 a.m. to 6 p.m. for the weeks of Dec. 7 to 13 and Dec. 14 to 20. For the week of Dec. 28 to Jan. 3 it shows shorter days: Monday to Wednesday 10 a.m. to 9 p.m., Saturday 9:30 a.m. to 6 p.m. and Sunday 11 a.m. to 6 p.m. Weekdays below are computed.
 
 | Date | Mall hours | Source |
 |---|---|---|
@@ -115,11 +115,11 @@ The mall's weekly hours table shows Monday to Saturday 9 a.m. to 9 p.m. and Sund
 | Fri., Dec. 25, Christmas Day | Closed | Holiday list |
 | Sat., Dec. 26, Boxing Day | 8 a.m. to 8 p.m. | Holiday list |
 | Sun., Dec. 27 | 10 a.m. to 6 p.m. | Weekly hours table |
-| Mon., Dec. 28 to Wed., Dec. 30 | 9 a.m. to 9 p.m. | Weekly hours table |
+| Mon., Dec. 28 to Wed., Dec. 30 | 10 a.m. to 9 p.m. | Weekly hours table |
 | Thu., Dec. 31, New Year's Eve | 10 a.m. to 5 p.m. | Holiday list |
 | Fri., Jan. 1, 2027, New Year's Day | Closed | Holiday list |
-| Sat., Jan. 2 | 9 a.m. to 9 p.m. | Weekly hours table |
-| Sun., Jan. 3 | 10 a.m. to 6 p.m. | Weekly hours table |
+| Sat., Jan. 2 | 9:30 a.m. to 6 p.m. | Weekly hours table |
+| Sun., Jan. 3 | 11 a.m. to 6 p.m. | Weekly hours table |
 
 The mall's Visit page lists the same five holiday dates and hours as the Holiday page.
 
@@ -129,7 +129,7 @@ No. The Holiday page lists Friday, Dec. 25, 2026, as "Closed." The mall is also 
 
 ## What are Mapleview Centre's Boxing Day hours?
 
-Saturday, Dec. 26, opens at 8 a.m. and closes at 8 p.m. In the mall's weekly table, Saturdays run 9 a.m. to 9 p.m., so Boxing Day starts an hour earlier and ends an hour earlier. The day is 12 hours long, the same length as a Saturday in that table.
+Saturday, Dec. 26, opens at 8 a.m. and closes at 8 p.m. In the mall's weekly table for the weeks before Christmas, Saturdays ran 9 a.m. to 9 p.m., so Boxing Day started an hour earlier and ended an hour earlier. The day is 12 hours long, the same length as a Saturday in that table.
 
 ## Mapleview Centre Christmas Eve and New Year's Eve hours
 
@@ -141,7 +141,7 @@ Individual store hours were not announced on the pages read on Dec. 8, 2026, and
 
 ## Planning a Mapleview Centre trip around the holidays
 
-Finish Christmas Eve errands before 5 p.m. on Thursday, Dec. 24, because the mall is closed the next day. The mall's weekly table shows a 9 a.m. to 9 p.m. schedule again from Monday, Dec. 28. The [December 2026 printable calendar](/december-calendars.html) has room to add the visit.
+Finish Christmas Eve errands before 5 p.m. on Thursday, Dec. 24, because the mall is closed the next day. From Monday, Dec. 28, to Wednesday, Dec. 30, the mall's weekly table shows 10 a.m. to 9 p.m., and Saturday, Jan. 2, closes at 6 p.m. The [December 2026 printable calendar](/december-calendars.html) has room to add the visit.
 
 ## Print the Mapleview Centre holiday hours card
 

@@ -3,7 +3,7 @@ title: "Place Rosemère Holiday Hours 2026: Boxing Day 9 a.m. to 7 p.m."
 description: "Place Rosemère in Rosemère, Quebec, is open 9 a.m. to 7 p.m. on Boxing Day, Dec. 26, and closed Dec. 25 and Jan. 1. Day-by-day table and free printable."
 type: news
 publishedAt: "2026-12-10T19:41:00-05:00"
-updatedAt: "2026-12-10T19:41:00-05:00"
+updatedAt: "2026-12-28T16:36:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["place rosemère holiday hours 2026", "place rosemère heures des fêtes 2026", "place rosemere boxing day hours", "place rosemere new years day"]
@@ -74,7 +74,7 @@ sources:
   - title: "Heures d'ouverture des commerces lors des jours fériés"
     url: "https://www.quebec.ca/entreprises-et-travailleurs-autonomes/commerce/ouverture-commerces/jours-feries"
     publisher: "Gouvernement du Québec"
-    date: "2026-11-23"
+    date: "2026-12-15"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -105,7 +105,7 @@ draft: false
 
 ## Place Rosemère hours from Dec. 24 to Jan. 2
 
-The mall's regular hours are Monday to Friday 10 a.m. to 9 p.m., Saturday 9 a.m. to 7 p.m. and Sunday 10 a.m. to 6 p.m. Its holiday list adds five days. Weekdays are computed. The last column is what the Government of Quebec's page, last updated Nov. 23, 2026, says about opening hours.
+The mall's regular hours are Monday to Friday 10 a.m. to 9 p.m., Saturday 9 a.m. to 7 p.m. and Sunday 10 a.m. to 6 p.m. Its holiday list adds five days. Weekdays are computed. The last column is what the Government of Quebec's page, last updated Dec. 15, 2026, says about opening hours.
 
 | Date | Mall hours | Regular hours that day | Quebec rule |
 |---|---|---|---|
@@ -114,7 +114,7 @@ The mall's regular hours are Monday to Friday 10 a.m. to 9 p.m., Saturday 9 a.m.
 | Sat., Dec. 26, Boxing Day | 9 a.m. to 7 p.m. | 9 a.m. to 7 p.m. | Pilot project: open 6 a.m. to 9 p.m. |
 | Thu., Dec. 31, New Year's Eve | 10 a.m. to 5 p.m. | 10 a.m. to 9 p.m. | Pilot project: open 6 a.m. to 9 p.m. allowed |
 | Fri., Jan. 1, 2027, New Year's Day | Closed | 10 a.m. to 9 p.m. | Closed |
-| Sat., Jan. 2 | Not listed as a holiday, regular Saturday hours | 9 a.m. to 7 p.m. | Not listed |
+| Sat., Jan. 2 | Not listed as a holiday, regular Saturday hours | 9 a.m. to 7 p.m. | Regular opening hours |
 
 ## Is Place Rosemère open on Christmas Day?
 

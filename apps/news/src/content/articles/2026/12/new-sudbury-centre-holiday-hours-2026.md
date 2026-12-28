@@ -3,7 +3,7 @@ title: "New Sudbury Centre Holiday Hours 2026: Boxing Day 10 a.m.-6 p.m."
 description: "New Sudbury Centre is closed Dec. 25 and Jan. 1 and shuts at 4 p.m. on Dec. 24 and 31. Day-by-day table to Jan. 3 and a free printable."
 type: news
 publishedAt: "2026-12-12T07:29:00-05:00"
-updatedAt: "2026-12-12T07:29:00-05:00"
+updatedAt: "2026-12-28T16:28:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["new sudbury centre holiday hours 2026", "new sudbury centre boxing day hours", "new sudbury centre christmas eve hours", "is new sudbury centre open new year's day"]
@@ -19,7 +19,7 @@ assets:
     group: new-sudbury-centre-holiday-hours-2026
     title: "New Sudbury Centre Holiday Hours 2026: Dec. 19 to Jan. 3"
     subtitle: "Posted holiday hours plus the weekly hours that apply on the other days"
-    note: "Source: New Sudbury Centre, Hours page (read Dec. 12, 2026). Individual stores may vary. Weekdays are computed."
+    note: "Source: New Sudbury Centre, Hours page (read Dec. 12 and Dec. 28, 2026). Individual stores may vary. Weekdays are computed."
     description: "One-page New Sudbury Centre holiday hours card for 2026: Dec. 19 to Jan. 3 with Christmas Eve, Boxing Day and New Year's times and space for your store."
     alt: "Printable New Sudbury Centre holiday hours 2026 table: Christmas Eve, closed Dec. 25, Boxing Day Dec. 26, New Year's Eve, closed Jan. 1"
     data:
@@ -70,9 +70,9 @@ assets:
         - cells: { date: "Fri., Jan. 1, 2027", hours: "Closed", tag: "New Year's Day" }
           src: 1
           quote: "New Years Day Friday, January 01, 2027 Closed"
-        - cells: { date: "Sat., Jan. 2", hours: "10 a.m. to 8 p.m.", tag: "Regular hours" }
+        - cells: { date: "Sat., Jan. 2", hours: "10 a.m. to 6 p.m.", tag: "Regular hours" }
           src: 1
-          quote: "Saturday 10 AM - 8 PM"
+          quote: "Saturday 10 AM - 6 PM"
         - cells: { date: "Sun., Jan. 3", hours: "11 a.m. to 5 p.m.", tag: "Regular hours" }
           src: 1
           quote: "Sunday 11 AM - 5 PM"
@@ -90,11 +90,11 @@ hero:
     authorUrl: "https://commons.wikimedia.org/wiki/User:Motorbicycle"
 summary:
   - "New Sudbury Centre is closed Friday, Dec. 25, 2026, and Friday, Jan. 1, 2027, the mall says."
-  - "Boxing Day, Saturday, Dec. 26, runs 10 a.m. to 6 p.m., two hours before the regular Saturday close."
+  - "Boxing Day, Saturday, Dec. 26, runs 10 a.m. to 6 p.m., the same hours the mall lists for Saturday, Jan. 2."
   - "Christmas Eve and New Year's Eve, both Thursdays, run 10 a.m. to 4 p.m."
 faq:
   - q: "What are New Sudbury Centre's regular hours?"
-    a: "Monday to Saturday 10 a.m. to 8 p.m. and Sunday 11 a.m. to 5 p.m., according to the mall's Hours page."
+    a: "Monday to Friday 10 a.m. to 8 p.m., Saturday 10 a.m. to 6 p.m. and Sunday 11 a.m. to 5 p.m., according to the mall's Hours page. The Saturday hours are from the page as read on Dec. 28, 2026."
   - q: "Is New Sudbury Centre open on Sunday, Dec. 27?"
     a: "The mall lists no special hours for Dec. 27, so its regular Sunday hours of 11 a.m. to 5 p.m. apply."
   - q: "Do stores at New Sudbury Centre keep the mall's hours?"
@@ -103,7 +103,7 @@ sources:
   - title: "New Sudbury Centre Hours"
     url: "https://www.newsudburycentre.com/hours/"
     publisher: "New Sudbury Centre"
-    date: "2026-12-12"
+    date: "2026-12-28"
   - title: "Contact Us"
     url: "https://www.newsudburycentre.com/contact-us/"
     publisher: "New Sudbury Centre"
@@ -134,11 +134,11 @@ downloads:
 draft: false
 ---
 
-**New Sudbury Centre in Sudbury, Ontario (Ont.), is open Boxing Day, Saturday, Dec. 26, 2026, from 10 a.m. to 6 p.m., and closed on Friday, Dec. 25 and Friday, Jan. 1, 2027, according to the mall's Hours page.** Christmas Eve and New Year's Eve close at 4 p.m. The page was read on Dec. 12, 2026.
+**New Sudbury Centre in Sudbury, Ontario (Ont.), is open Boxing Day, Saturday, Dec. 26, 2026, from 10 a.m. to 6 p.m., and closed on Friday, Dec. 25 and Friday, Jan. 1, 2027, according to the mall's Hours page.** Christmas Eve and New Year's Eve close at 4 p.m. The page was read on Dec. 12, 2026, and again on Dec. 28.
 
 ## New Sudbury Centre hours from Dec. 19 to Jan. 3
 
-The mall lists seven holiday rows: two extended Saturdays (Dec. 12 and Dec. 19), Christmas Eve, Christmas Day, Boxing Day, New Year's Eve and New Year's Day. The other rows use its weekly hours: Monday to Saturday 10 a.m. to 8 p.m. and Sunday 11 a.m. to 5 p.m. The mall lists no special hours for those days. Weekdays are computed.
+The mall lists seven holiday rows: two extended Saturdays (Dec. 12 and Dec. 19), Christmas Eve, Christmas Day, Boxing Day, New Year's Eve and New Year's Day. The other rows use its weekly hours: Monday to Friday 10 a.m. to 8 p.m. and Sunday 11 a.m. to 5 p.m., and for Saturday, Jan. 2, the 10 a.m. to 6 p.m. the page listed on Dec. 28. The mall lists no special hours for those days. Weekdays are computed.
 
 | Date | Mall hours | Label |
 |---|---|---|
@@ -156,12 +156,12 @@ The mall lists seven holiday rows: two extended Saturdays (Dec. 12 and Dec. 19),
 | Wed., Dec. 30 | 10 a.m. to 8 p.m. | Regular hours |
 | Thu., Dec. 31 | 10 a.m. to 4 p.m. | New Year's Eve |
 | Fri., Jan. 1, 2027 | Closed | New Year's Day |
-| Sat., Jan. 2 | 10 a.m. to 8 p.m. | Regular hours |
+| Sat., Jan. 2 | 10 a.m. to 6 p.m. | Regular hours |
 | Sun., Jan. 3 | 11 a.m. to 5 p.m. | Regular hours |
 
 ## Is New Sudbury Centre open on Boxing Day 2026?
 
-Yes. The mall lists Boxing Day, Saturday, Dec. 26, as open from 10 a.m. to 6 p.m. A regular Saturday at the mall is 10 a.m. to 8 p.m., so doors open at the usual time and close two hours earlier. Mark the day on the [December 2026 calendar](/december-calendars.html).
+Yes. The mall lists Boxing Day, Saturday, Dec. 26, as open from 10 a.m. to 6 p.m. The mall's weekly hours, read on Dec. 28, list Saturday as 10 a.m. to 6 p.m., so Boxing Day kept the usual Saturday hours. Mark the day on the [December 2026 calendar](/december-calendars.html).
 
 ## New Sudbury Centre Christmas Eve and New Year's Eve hours
 
@@ -169,11 +169,11 @@ Thursday, Dec. 24, runs 10 a.m. to 4 p.m. Thursday, Dec. 31, has the same hours.
 
 ## Is New Sudbury Centre open on New Year's Day 2027?
 
-No. The mall lists Friday, Jan. 1, 2027, as closed. Saturday, Jan. 2, and Sunday, Jan. 3, are not listed as holidays, so the weekly hours apply: 10 a.m. to 8 p.m. on Saturday and 11 a.m. to 5 p.m. on Sunday. Mark the dates on the [January 2027 calendar](/january-calendars.html).
+No. The mall lists Friday, Jan. 1, 2027, as closed. Saturday, Jan. 2, and Sunday, Jan. 3, are not listed as holidays, so the weekly hours apply: 10 a.m. to 6 p.m. on Saturday and 11 a.m. to 5 p.m. on Sunday. Mark the dates on the [January 2027 calendar](/january-calendars.html).
 
 ## Extended Saturday hours at New Sudbury Centre
 
-The mall labels Saturday, Dec. 12, and Saturday, Dec. 19, as extended Saturdays, both 10 a.m. to 8 p.m. That matches its weekly Saturday hours, so the label does not add time on those two days.
+The mall labels Saturday, Dec. 12, and Saturday, Dec. 19, as extended Saturdays, both 10 a.m. to 8 p.m. The weekly hours read on Dec. 28 list Saturday as 10 a.m. to 6 p.m., so the two extended Saturdays ran two hours later than a usual Saturday.
 
 ## Do stores at New Sudbury Centre keep the mall's hours?
 

@@ -1,0 +1,147 @@
+---
+title: "PS Plus January 2027: Games Not Announced Yet, December's End Jan. 4"
+description: "PS Plus January 2027 games were unannounced as of Dec. 28. December's three end Jan. 4; see past post dates, Extra exits and a free printable."
+type: news
+publishedAt: "2026-12-28T16:27:00-05:00"
+authors: [jessica-hartwell]
+category: gaming-tech
+keywords: ["ps plus january 2027", "playstation plus january 2027 games", "ps plus january 2027 announcement date", "when do ps plus january games come out"]
+assets:
+  overlay: true
+  kicker: "PS Plus, January 2027"
+  date: "2027-01-04"
+  card: { top: "December's Monthly Games end", big: "Mon., Jan. 4", bottom: "January's not announced as of Dec. 28" }
+  printable:
+    noKit: "A claim-by and removal date sheet: gaming-tech kits cover game releases with preorder boxes, or timed broadcasts."
+    slug: ps-plus-january-2027-claim-by-dates
+    group: ps-plus-2027
+    title: "PS Plus January 2027 Dates: Claim-By and Removals"
+    subtitle: "Dated PlayStation Plus items as of Dec. 28, 2026"
+    rows:
+      - ["Mon., Jan. 4", "Last day of the December Monthly Games window: Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2, Amnesia: The Bunker"]
+      - ["Tue., Jan. 19", "Reported by Push Square: six games leave PS Plus Extra, including Resident Evil Village"]
+      - ["Thu., Jan. 21", "Claim the Hogwarts Legacy: Dark Arts Pack at no extra cost until this date"]
+    note: "Source: PlayStation Blog, Nov. 25, 2026; PlayStation What's new on PS Plus page; Push Square, Dec. 15, 2026. January 2027 Monthly Games not announced as of Dec. 28, 2026."
+    description: "One-page PS Plus January 2027 date sheet: the Jan. 4 end of December's games, the reported Jan. 19 Extra removals and the Jan. 21 Dark Arts Pack date."
+    alt: "Printable PS Plus January 2027 calendar marking Jan. 4, Jan. 19 and Jan. 21"
+hero:
+  src: ../../../../assets/news/playstation-plus-january-2027-games-announcement-date/playstation-plus-january-2027-games-announcement-date.webp
+  alt: "Every PlayStation console from the original to the PlayStation 5 in a row, a file photo for PS Plus January 2027"
+  caption: "PlayStation consoles from the first model to the PlayStation 5. File photo; Sony had not announced January 2027 monthly games as of Dec. 28, 2026."
+  credit: "Photo: JDC808 / Wikimedia Commons, cropped, edited"
+  license:
+    name: "CC BY-SA 4.0"
+    url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:All_PlayStations_(1-5,_PSP,_%26_Vita).jpg"
+    author: "JDC808"
+    authorUrl: "https://commons.wikimedia.org/w/index.php?title=User:JDC808&amp;action=edit&amp;redlink=1"
+downloads:
+  - group: "PS Plus January 2027 Dates printables"
+    title: "PS Plus January 2027 Dates: Claim-By and Removals"
+    description: "One-page PS Plus January 2027 date sheet: the Jan. 4 end of December's games, the reported Jan. 19 Extra removals and the Jan. 21 Dark Arts Pack date."
+    preview: ../../../../assets/news/ps-plus-2027/ps-plus-january-2027-claim-by-dates.png
+    alt: "Printable PS Plus January 2027 calendar marking Jan. 4, Jan. 19 and Jan. 21"
+    pdf: "/news/downloads/ps-plus-2027/ps-plus-january-2027-claim-by-dates.pdf"
+    png: "/news/downloads/ps-plus-2027/ps-plus-january-2027-claim-by-dates.png"
+    pages: 1
+summary:
+  - "As of Monday, Dec. 28, 2026, PlayStation had not announced the January 2027 PlayStation Plus Monthly Games."
+  - "December's games, Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2 and Amnesia: The Bunker, are available through Monday, Jan. 4, 2027."
+  - "By the pattern of recent PlayStation Blog posts, the announcement would come around Wed., Dec. 30 and the games on Tue., Jan. 5; neither date is confirmed."
+  - "Push Square reported on Dec. 15 that six games leave PS Plus Extra on Tue., Jan. 19, 2027."
+faq:
+  - q: "When did last year's January PS Plus announcement come out?"
+    a: "The PlayStation Blog posted the January 2026 lineup on Wednesday, Dec. 31, 2025."
+  - q: "Is there anything else to claim in January with PS Plus?"
+    a: "Yes. PlayStation's What's new page says members can claim the Hogwarts Legacy: Dark Arts Pack at no extra cost until January 21, 2027."
+sources:
+  - title: "PlayStation Plus Monthly Games for December: Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2, Amnesia: The Bunker"
+    url: "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker/"
+    publisher: "PlayStation Blog (Sony Interactive Entertainment)"
+    date: "2026-11-25"
+  - title: "PlayStation Plus Monthly Games for November"
+    url: "https://blog.playstation.com/2026/10/28/playstation-plus-monthly-games-for-november-dead-island-2-tomb-raider-iv-vi-remastered-monster-train-2/"
+    publisher: "PlayStation Blog (Sony Interactive Entertainment)"
+    date: "2026-10-28"
+  - title: "PlayStation Plus Monthly Games for October"
+    url: "https://blog.playstation.com/2026/09/30/playstation-plus-monthly-games-for-october-f1-25-hunt-showdown-1896-earth-defense-force-world-brothers-2/"
+    publisher: "PlayStation Blog (Sony Interactive Entertainment)"
+    date: "2026-09-30"
+  - title: "PlayStation Plus Monthly Games for September"
+    url: "https://blog.playstation.com/2026/08/26/playstation-plus-monthly-games-for-september-sniper-elite-resistance-mlb-the-show-26-wobbly-life-chained-echoes/"
+    publisher: "PlayStation Blog (Sony Interactive Entertainment)"
+    date: "2026-08-26"
+  - title: "PlayStation Plus Monthly Games for July"
+    url: "https://blog.playstation.com/2026/07/01/playstation-plus-monthly-games-for-july-call-of-duty-modern-warfare-iii-for-the-king-ii-crosscode/"
+    publisher: "PlayStation Blog (Sony Interactive Entertainment)"
+    date: "2026-07-01"
+  - title: "PlayStation Plus Monthly Games for January"
+    url: "https://blog.playstation.com/2025/12/31/playstation-plus-monthly-games-for-january-need-for-speed-unbound-disney-epic-mickey-rebrushed-core-keeper/"
+    publisher: "PlayStation Blog (Sony Interactive Entertainment)"
+    date: "2025-12-31"
+  - title: "What's new on PS Plus"
+    url: "https://www.playstation.com/en-us/ps-plus/whats-new/"
+    publisher: "Sony Interactive Entertainment"
+  - title: "PlayStation Plus"
+    url: "https://www.playstation.com/en-us/ps-plus/"
+    publisher: "Sony Interactive Entertainment"
+  - title: "6 PS Plus Extra Game Removals for January 2027 Confirmed"
+    url: "https://www.pushsquare.com/news/2026/12/6-ps-plus-extra-game-removals-for-january-2027-confirmed"
+    publisher: "Push Square"
+    date: "2026-12-15"
+internalLinks:
+  - href: "/january-calendars.html"
+    label: "January 2027 printable calendar"
+  - href: "/december-calendars.html"
+    label: "December 2026 printable calendar"
+related: [playstation-plus-december-2026-games-tony-hawk-dragon-ball-amnesia, video-game-release-dates-january-2027, video-game-release-dates-2027-calendar]
+draft: false
+---
+
+**As of Monday, Dec. 28, 2026, PlayStation has not announced the January 2027 PlayStation Plus Monthly Games, and December's three games are available through Monday, Jan. 4, 2027.** Those three are Tony Hawk's Pro Skater 3+4 Cross-Gen Edition (PS5, PS4), Dragon Ball Xenoverse 2 (PS5, PS4) and Amnesia: The Bunker (PS4). The [PlayStation Blog post of Nov. 25](https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker/) says they "will be available to all PlayStation Plus members" from Tuesday, December 1 to Monday January 4. Our [PS Plus December 2026 games story](/news/playstation-plus-december-2026-games-tony-hawk-dragon-ball-amnesia/) covers each one.
+
+## When could PlayStation announce the January 2027 games?
+
+PlayStation has not confirmed a date. Its recent posts do show a rhythm. We counted the days from each post to the day its games opened.
+
+| Lineup | Blog post | Games available | Days from post to opening |
+|---|---|---|---|
+| July 2026 | Wed., July 1 | Tue., July 7 to Mon., Aug. 3 | 6 |
+| August 2026 | Tue., July 28 | Tue., Aug. 4 to Mon., Aug. 31 | 7 |
+| September 2026 | Wed., Aug. 26 | Tue., Sept. 1 to Mon., Oct. 5 | 6 |
+| October 2026 | Wed., Sept. 30 | Tue., Oct. 6 to Mon., Nov. 2 | 6 |
+| November 2026 | Wed., Oct. 28 | Tue., Nov. 3 to Mon., Nov. 30 | 6 |
+| December 2026 | Wed., Nov. 25 | Tue., Dec. 1 to Mon., Jan. 4 | 6 |
+
+All six windows opened on a Tuesday. From August on, each began the day after the one before it closed. Five posts landed on a Wednesday, six days ahead, and August's came on a Tuesday, seven days ahead.
+
+If that holds, the January post would arrive around Wednesday, Dec. 30, with the games opening Tuesday, Jan. 5, 2027. That is our projection from past posts. It is not a PlayStation schedule. Last year, the January 2026 lineup was posted on Wednesday, Dec. 31, 2025.
+
+No January game has been named. January's Game Catalog additions are unannounced too.
+
+## Which games are leaving PS Plus Extra in January 2027?
+
+[Push Square reported on Dec. 15](https://www.pushsquare.com/news/2026/12/6-ps-plus-extra-game-removals-for-january-2027-confirmed) that six titles leave PS Plus Extra on Tuesday, Jan. 19, 2027:
+
+- Resident Evil Village
+- Like a Dragon: Infinite Wealth
+- Tin Hearts
+- No More Heroes 3
+- Tails Noir
+- Omega Quintet
+
+That list is Push Square's report; it does not come from a PlayStation Blog post. Separately, PlayStation's [What's new on PS Plus page](https://www.playstation.com/en-us/ps-plus/whats-new/) says members "can also claim the Hogwarts Legacy: Dark Arts Pack at no extra cost until January 21 2027." Jan. 21 is a Thursday.
+
+## How much does PS Plus cost in the US?
+
+These prices were listed on [PlayStation's PS Plus page](https://www.playstation.com/en-us/ps-plus/) when checked Dec. 28, 2026.
+
+| Tier | 1 month | 3 months | 12 months |
+|---|---|---|---|
+| Essential | $10.99 | $27.99 | $79.99 |
+| Extra | $16.99 | $43.99 | $134.99 |
+| Premium | $19.99 | $54.99 | $159.99 |
+
+## PS Plus January 2027 dates to print
+
+The free one-page sheet marks Jan. 4, the reported Jan. 19 removals and the Jan. 21 pack deadline. For the rest of the month, use a [January 2027 printable calendar](/january-calendars.html); the [December 2026 calendar](/december-calendars.html) shows Dec. 30. Other launches are listed in our [video game release dates for January 2027](/news/video-game-release-dates-january-2027/).

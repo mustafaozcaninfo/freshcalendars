@@ -3,7 +3,7 @@ title: "Silverburn Christmas Opening Hours 2026: Boxing Day 9am-7pm"
 description: "Silverburn is open 9am to 7pm on Boxing Day, Dec. 26, and closed Dec. 25 and Jan. 1. Day-by-day hours Dec. 14 to Jan. 3 and a free printable."
 type: news
 publishedAt: "2026-12-08T06:00:00-05:00"
-updatedAt: "2026-12-08T06:00:00-05:00"
+updatedAt: "2026-12-28T16:25:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["silverburn christmas opening hours 2026", "silverburn boxing day opening hours", "silverburn new year opening hours 2026", "silverburn christmas eve opening times"]
@@ -79,7 +79,7 @@ hero:
 summary:
   - "Silverburn in Glasgow is open 9am to 7pm on Boxing Day, Saturday, Dec. 26, 2026, and closed on Christmas Day and New Year's Day, Jan. 1, 2027, the centre says."
   - "Christmas Eve, Thursday, Dec. 24, is 8am to 5pm, and Hogmanay, Thursday, Dec. 31, is 9am to 5pm."
-  - "Monday, Dec. 28 and Monday, Jan. 4, 2027 are Scottish bank holidays; Silverburn lists 9am to 9pm for Dec. 28 and gives no hours for Jan. 4."
+  - "Monday, Dec. 28 and Monday, Jan. 4, 2027 are Scottish bank holidays; Silverburn lists 9am to 9pm for Dec. 28 and 10am to 9pm for Jan. 4."
   - "Parking at Silverburn is free."
 faq:
   - q: "What time does Silverburn open on Christmas Eve 2026?"
@@ -89,12 +89,12 @@ faq:
   - q: "Does Silverburn charge for parking over Christmas?"
     a: "The centre's parking page says parking is free."
   - q: "Is Silverburn open on Jan. 4, 2027?"
-    a: "The festive hours page gives no hours for Monday, Jan. 4, 2027, which is a Scottish bank holiday. Check the centre's opening hours page nearer the date."
+    a: "Yes. The festive hours page ends with a Monday row of 10am to 9pm after Sunday, Jan. 3, which is Monday, Jan. 4, 2027, a Scottish bank holiday. The row carries no date, so check the store you plan to visit."
 sources:
   - title: "Festive Opening Hours | Silverburn"
     url: "https://www.shopsilverburn.com/festive-opening-hours"
     publisher: "Silverburn"
-    date: "2026-12-07"
+    date: "2026-12-28"
   - title: "Parking | Silverburn"
     url: "https://www.shopsilverburn.com/parking"
     publisher: "Silverburn"
@@ -165,7 +165,7 @@ Because Dec. 26 is a Saturday, Monday, Dec. 28 is the substitute bank holiday in
 
 Thursday, Dec. 31 is 9am to 5pm. The centre is closed on Friday, Jan. 1, 2027, then reopens on Saturday, Jan. 2 from 9am to 7pm and Sunday, Jan. 3 from 10am to 7pm.
 
-Scotland also has a substitute bank holiday on Monday, Jan. 4, 2027, for Jan. 2, per GOV.UK. The festive hours page does not list Jan. 4, so no hours are given here for that day or after it. Print the [January 2027 calendar](/january-calendars.html) and mark the day until the centre posts them.
+Scotland also has a substitute bank holiday on Monday, Jan. 4, 2027, for Jan. 2, per GOV.UK. The festive hours page now ends its week of Dec. 28 with a second Monday row, 10am to 9pm, placed after Sunday, Jan. 3. The row carries no date; by the page's order it is Monday, Jan. 4. The page lists nothing after it. Print the [January 2027 calendar](/january-calendars.html) and mark the day.
 
 ## Silverburn parking
 

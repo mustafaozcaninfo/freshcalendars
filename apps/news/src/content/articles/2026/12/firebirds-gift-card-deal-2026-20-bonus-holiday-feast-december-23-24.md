@@ -3,7 +3,7 @@ title: "Firebirds Gift Card Deal 2026: $20 Bonus per $100 Through Dec. 31"
 description: "Firebirds gives a $20 bonus with $100 in gift cards through Dec. 31, 2026. Table of the Holiday Feast pickup prices and a free printable."
 type: news
 publishedAt: "2026-12-16T06:20:00-05:00"
-updatedAt: "2026-12-16T06:20:00-05:00"
+updatedAt: "2026-12-28T16:38:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["firebirds gift card deal 2026", "firebirds bonus card 2026", "firebirds holiday feast 2026", "firebirds wood fired grill gift card promotion"]
@@ -50,8 +50,8 @@ hero:
     authorUrl: "https://www.flickr.com/photos/wordridden/"
 summary:
   - "Firebirds Wood Fired Grill gives a $20 bonus when you buy $100 in gift cards, through Dec. 31, 2026."
-  - "The Holiday Feast is a pre-order for pickup on Dec. 23 or 24: Prime Rib Feast $199.95 and Turkey Feast $169.95, each serving 6."
-  - "Firebirds does not post the offer start date, the bonus card's redemption window or the feast order-by deadline."
+  - "The Holiday Feast was a pre-order for pickup on Dec. 23 or 24: Prime Rib Feast $199.95 and Turkey Feast $169.95, each serving 6."
+  - "Firebirds does not post the offer start date or the bonus card's redemption window, and it posted no feast order-by deadline."
   - "Firebirds eGift Cards and plastic gift cards have no expiration date."
 faq:
   - q: "Do you get one $20 card or several?"
@@ -59,7 +59,7 @@ faq:
   - q: "What does the Firebirds Holiday Feast cost per person?"
     a: "Dividing the posted prices by the 6 servings gives $33.33 a person for the Prime Rib Feast and $28.33 for the Turkey Feast. That is our arithmetic, before any tax or fees."
   - q: "When do you have to order the Holiday Feast?"
-    a: "Firebirds does not post an order-by date. The homepage says \"Limited Availability!\" so ordering early is the safe step."
+    a: "Firebirds posted no order-by date. Its homepage said \"Limited Availability!\" and pickup was Dec. 23 or 24. The feast was no longer on the homepage or the menu page on Dec. 28, 2026."
   - q: "Do Firebirds gift cards expire?"
     a: "No. The gift cards page says there is no expiration date on an eGift Card or a plastic gift card. The page does not say how the bonus card is treated."
 sources:
@@ -95,12 +95,12 @@ downloads:
 draft: false
 ---
 
-**Firebirds Wood Fired Grill gives a $20 bonus when you buy $100 in gift cards, through Dec. 31, 2026, according to the restaurant's homepage.** The same page offers a Holiday Feast for pickup on Dec. 23 or 24. Both come from Firebirds' own pages, read Dec. 16, 2026.
+**Firebirds Wood Fired Grill gives a $20 bonus when you buy $100 in gift cards, through Dec. 31, 2026, according to the restaurant's homepage.** The same page offered a Holiday Feast for pickup on Dec. 23 or 24. Both come from Firebirds' own pages, read Dec. 16, 2026; the bonus line was still on the homepage on Dec. 28.
 
 | What | Detail | Source |
 |---|---|---|
 | [Gift card bonus](https://firebirdsrestaurants.com/) | Buy $100 in gift cards, get a $20 bonus, through Thursday, Dec. 31, 2026 | Homepage |
-| [Holiday Feast pickup](https://firebirdsrestaurants.com/menu/holiday-feast) | Pre-order for Wednesday, Dec. 23 or Thursday, Dec. 24 | Holiday Feast menu |
+| [Holiday Feast pickup](https://firebirdsrestaurants.com/menu/holiday-feast) | Pre-order for Wednesday, Dec. 23 or Thursday, Dec. 24 (now past) | Holiday Feast menu |
 | [Prime Rib Feast](https://firebirdsrestaurants.com/menu/holiday-feast) | Serves 6, $199.95, about $33.33 a person | Holiday Feast menu |
 | [Turkey Feast](https://firebirdsrestaurants.com/menu/holiday-feast) | Serves 6, $169.95, about $28.33 a person | Holiday Feast menu |
 
@@ -118,16 +118,16 @@ Firebirds has not posted a redemption window or any exclusions on the pages read
 
 Regular Firebirds gift cards are different. The gift cards page says: "There is no expiration date on your eGift Card or Plastic Gift Card." It does not say how the bonus card is treated.
 
-## What is in the Firebirds Holiday Feast for Dec. 23-24?
+## What was in the Firebirds Holiday Feast for Dec. 23-24?
 
-The homepage says: "Pre-Order Your Holiday Feast for pickup on December 23 or 24. Limited Availability!" The menu page says "pickup on December 23-24." Dec. 23 is a Wednesday and Dec. 24 a Thursday.
+The homepage said: "Pre-Order Your Holiday Feast for pickup on December 23 or 24. Limited Availability!" The menu page said "pickup on December 23-24." Dec. 23 was a Wednesday and Dec. 24 a Thursday. Both pickup days have passed, and the feast no longer appeared on either page on Dec. 28.
 
-Two feasts are listed, each serving 6:
+Two feasts were listed, each serving 6:
 
 - Prime Rib Feast, $199.95.
 - Turkey Feast, $169.95.
 
-The turkey feast costs $30.00 less than the prime rib feast. Firebirds does not post an order-by deadline, so "limited availability" is the only guidance. Holiday hours for Christmas Eve, Christmas Day and New Year's were not posted when we read the site.
+The turkey feast cost $30.00 less than the prime rib feast. Firebirds posted no order-by deadline, so "limited availability" was the only guidance. Holiday hours for Christmas Eve, Christmas Day and New Year's were not posted when we read the site.
 
 ## How does the Firebirds offer compare with other restaurant bonus cards?
 

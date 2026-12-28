@@ -85,7 +85,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [playstation-plus-november-2026-games-dead-island-2-tomb-raider-monster-train-2, video-game-release-dates-december-2026, playstation-black-friday-2026-ps-store-deals-november-4-30]
+related: [playstation-plus-november-2026-games-dead-island-2-tomb-raider-monster-train-2, video-game-release-dates-december-2026, playstation-plus-january-2027-games-announcement-date]
 draft: false
 ---
 

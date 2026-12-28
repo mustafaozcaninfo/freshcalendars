@@ -1,9 +1,9 @@
 ---
 title: "Bonefish Grill Gift Card Deal 2026: Two $10 Bonus Cards to Dec. 27"
-description: "Bonefish Grill gives two $10 bonus cards with $50 in gift cards bought Dec. 13 to 27, 2026. Both redeem windows, the gap week and a free printable."
+description: "Bonefish Grill gave two $10 bonus cards with $50 in gift cards bought Dec. 13 to 27, 2026. Both redeem windows, the gap week and a free printable."
 type: news
 publishedAt: "2026-12-15T20:39:00-05:00"
-updatedAt: "2026-12-25T03:43:00-05:00"
+updatedAt: "2026-12-28T16:36:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["bonefish grill gift card deal 2026", "bonefish grill bonus card", "bonefish gift card promotion december 2026"]
@@ -45,7 +45,7 @@ hero:
     author: "Harrison Keely"
     authorUrl: "https://commons.wikimedia.org/wiki/User:Hkeely"
 summary:
-  - "Bonefish Grill gives two $10 bonus cards with $50 in gift cards bought Dec. 13 to Dec. 27, 2026."
+  - "Bonefish Grill gave two $10 bonus cards with $50 in gift cards bought Dec. 13 to Dec. 27, 2026. Its page now lists one $10 bonus card for $50 in gift cards bought by Dec. 31."
   - "The first card is valid Jan. 1 to Feb. 7, 2027 at participating Bloomin' Brands restaurants; the second is valid Feb. 15 to Mar. 28, 2027 at participating Bonefish Grill locations only."
   - "Bonus cards cannot be combined, with a limit of one card per visit, per table."
   - "Bonefish Grill has not posted 2026 holiday hours, and its page does not say whether bonus cards work online."
@@ -57,12 +57,12 @@ faq:
   - q: "Do bonus cards work online?"
     a: "The page says they are redeemable only in the restaurant or by phone at your local store. Online use is not part of the bonus terms."
   - q: "Do you get more bonus cards for spending more than $50?"
-    a: "The page describes two $10 bonus cards for $50 in gift cards. It does not say whether each additional $50 earns more."
+    a: "The page described two $10 bonus cards for $50 in gift cards. It did not say whether each additional $50 earns more."
 sources:
   - title: "E-Gift Cards | Bonefish Grill"
     url: "https://www.bonefishgrill.com/gift-cards"
     publisher: "Bonefish Grill (Bloomin' Brands)"
-    date: "2026-12-16"
+    date: "2026-12-28"
   - title: "Gift Cards Terms & Conditions | Bonefish Grill"
     url: "https://www.bonefishgrill.com/privacy-rights/gift-cards-terms"
     publisher: "Bonefish Grill (Bloomin' Brands)"
@@ -70,7 +70,7 @@ sources:
   - title: "Gift Cards | Carrabba's Italian Grill"
     url: "https://www.carrabbas.com/gift-cards"
     publisher: "Carrabba's Italian Grill (Bloomin' Brands)"
-    date: "2026-12-16"
+    date: "2026-12-28"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -93,7 +93,7 @@ downloads:
 draft: false
 ---
 
-**Bonefish Grill gives two $10 bonus cards when you buy $50 in gift cards from Sunday, Dec. 13 to Sunday, Dec. 27, 2026, per its E-Gift Cards page.** The first card works Jan. 1 to Feb. 7, 2027 and the second Feb. 15 to Mar. 28, 2027. The page was read Dec. 16, 2026.
+**Bonefish Grill gave two $10 bonus cards when you bought $50 in gift cards from Sunday, Dec. 13 to Sunday, Dec. 27, 2026, per its E-Gift Cards page.** The first card works Jan. 1 to Feb. 7, 2027 and the second Feb. 15 to Mar. 28, 2027. The page was read Dec. 16, 2026. That offer has ended: read again on Dec. 28, the page lists one $10 bonus card with $50 in gift cards bought through Thursday, Dec. 31, 2026, valid Jan. 1 to Feb. 7, 2027.
 
 | Step | Dates | Days | Where used |
 |---|---|---|---|
@@ -106,11 +106,13 @@ Day counts include both end dates and are our arithmetic from the page's dates.
 
 ## What do you get for $50 at Bonefish Grill?
 
-The page says to purchase $50 in gift cards on 12/13/2026 – 12/27/2026 and receive two $10 bonus cards "with valid dates that will vary." That is $20 in bonus value for $50 spent, split across two cards that cannot be used at the same time. The offer is a limited-time deal "while supplies last," so the Dec. 27 date is the latest, not a guaranteed, end.
+The page said to purchase $50 in gift cards on 12/13/2026 – 12/27/2026 and receive two $10 bonus cards "with valid dates that will vary." That was $20 in bonus value for $50 spent, split across two cards that cannot be used at the same time. The offer was a limited-time deal "while supplies last."
+
+On Dec. 28, 2026, the page carries a different line: "Purchase $50 in gift cards 11/9/2026 – 12/31/2026 and receive a $10 bonus card," valid only from 01/01/2027 to 02/07/2027. That is one card, valid at any Bloomin' Brands restaurant location in the United States, with a limit of one card per visit, per table.
 
 From Tuesday, Dec. 15 to Sunday, Dec. 27 is 13 days, counting both end dates. Mark it on the [December 2026 calendar](/december-calendars.html).
 
-The page does not say whether each extra $50 earns another pair of cards, so a larger purchase is not covered by the wording we have.
+The page did not say whether each extra $50 earned another pair of cards, so a larger purchase is not covered by the wording we have.
 
 ## Where and when does each Bonefish bonus card work?
 
@@ -134,7 +136,7 @@ The bonus terms also say the cards do not apply with other discounts or offers, 
 
 ## Does Carrabba's have the same offer?
 
-Yes, with an earlier start. [Carrabba's gift cards page](https://www.carrabbas.com/gift-cards) lists the same promotion from Dec. 12, one day before Bonefish Grill's Dec. 13. Both chains belong to Bloomin' Brands. We did not read a company release; a Bloomin' Brands investor page was blocked to our reader.
+It did, with an earlier start. [Carrabba's gift cards page](https://www.carrabbas.com/gift-cards) listed the same promotion from Dec. 12, one day before Bonefish Grill's Dec. 13. On Dec. 28 it lists one $10 bonus card for $50 in gift cards bought 11/10/2026 to 12/31/2026, valid Jan. 1 to Feb. 7, 2027. Both chains belong to Bloomin' Brands. We did not read a company release; a Bloomin' Brands investor page was blocked to our reader.
 
 ## What is still not confirmed?
 
@@ -144,4 +146,4 @@ For other chains, the [restaurant gift card deals roundup](/news/restaurant-gift
 
 ## Print the Bonefish Grill bonus card dates
 
-The free one-page PDF, "Bonefish Grill Gift Card Deal 2026: Bonus Card Dates," lists the Dec. 13 to Dec. 27 buy window and both redeem windows with the wording from Bonefish Grill. It marks holiday hours and extra cards for larger purchases as not confirmed.
+The free one-page PDF, "Bonefish Grill Gift Card Deal 2026: Bonus Card Dates," lists the Dec. 13 to Dec. 27 buy window, now closed, and both redeem windows with the wording from Bonefish Grill. It marks holiday hours and extra cards for larger purchases as not confirmed.

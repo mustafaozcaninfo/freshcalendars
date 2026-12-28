@@ -3,7 +3,7 @@ title: "Georgian Mall Holiday Hours 2026: Boxing Day 8 a.m. to 8 p.m."
 description: "Georgian Mall in Barrie is closed Dec. 25 and Jan. 1 and open 8 a.m. to 8 p.m. on Boxing Day. Day-by-day table to Jan. 4 and a free printable."
 type: news
 publishedAt: "2026-12-11T12:51:00-05:00"
-updatedAt: "2026-12-11T12:51:00-05:00"
+updatedAt: "2026-12-28T16:30:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["georgian mall holiday hours 2026", "georgian mall boxing day hours", "georgian mall christmas eve hours", "georgian mall hours new years"]
@@ -167,7 +167,7 @@ The mall's January hours differ from December's. Saturdays run 10 a.m. to 7 p.m.
 
 ## Santa photos, toy drive and music at Georgian Mall
 
-The mall's events page lists three seasonal events with month and day only, and no times. Santa Photos in Shoppers Court run Nov. 20 to Dec. 24. The Barrie & District Christmas Cheer Toy Drive runs Nov. 20 to Dec. 21. Holiday Music from the Fireside in Fireplace Court runs Nov. 26 to Dec. 20. Check the events page before you go, as the listing does not show times.
+On Dec. 11 the mall's events page listed three seasonal events with month and day only, and no times. Santa Photos in Shoppers Court ran Nov. 20 to Dec. 24. The Barrie & District Christmas Cheer Toy Drive ran Nov. 20 to Dec. 21. Holiday Music from the Fireside in Fireplace Court ran Nov. 26 to Dec. 20. All three have ended and are no longer on the events page.
 
 ## Do stores at Georgian Mall keep the mall's hours?
 

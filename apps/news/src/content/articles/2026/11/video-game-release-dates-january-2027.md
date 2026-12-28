@@ -113,7 +113,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [video-game-release-dates-december-2026, video-game-release-dates-2027-calendar, video-game-release-dates-november-2026-gta-6-ocarina-of-time]
+related: [video-game-release-dates-december-2026, video-game-release-dates-2027-calendar, xbox-game-pass-january-2027-games-reported-leaving-december-31]
 downloads:
   - group: "Video Game Release Calendar printables"
     title: "Video Game Release Calendar, January 2027"

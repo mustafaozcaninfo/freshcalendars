@@ -1,5 +1,6 @@
 [
-  { "date": "2026-12-24", "label": "Christmas Eve: LCBO closing hour not yet announced (6 p.m. in 2025)" },
-  { "date": "2026-12-25", "label": "Christmas Day: LCBO 2026 hours not yet announced (closed in 2025)" },
-  { "date": "2027-01-01", "label": "New Year's Day: LCBO 2027 hours not yet announced" }
+  { "date": "2026-12-24", "label": "Christmas Eve: all LCBO stores close at 5 p.m." },
+  { "date": "2026-12-25", "label": "Christmas Day: all LCBO stores closed" },
+  { "date": "2026-12-31", "label": "New Year's Eve: LCBO stores close at 6 p.m., select stores at 8 p.m." },
+  { "date": "2027-01-01", "label": "New Year's Day: all LCBO stores closed" }
 ]
