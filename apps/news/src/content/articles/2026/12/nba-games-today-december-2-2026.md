@@ -93,6 +93,7 @@ internalLinks:
     label: "Printable weekly calendar"
 related: [nba-games-today-december-1-2026, nhl-games-today-december-2-2026, sports-on-tv-today-december-2-2026]
 draft: false
+noindex: true
 ---
 
 **Wednesday, Dec. 2, 2026 has 11 National Basketball Association (NBA) games, with the first tip-offs at 7 p.m. Eastern Time (ET), per NBA.com and CBS Sports.** Nuggets at 76ers (7 p.m. ET) and Timberwolves at Clippers (10:30 p.m. ET) are on NBA TV.

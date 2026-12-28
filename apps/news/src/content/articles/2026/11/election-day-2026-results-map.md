@@ -165,6 +165,7 @@ downloads:
     png: "/news/downloads/election-2026/house-seats-by-state-tally-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 **Polls on Tuesday, Nov. 3, 2026 began closing at 6 p.m. Eastern Time (ET) in most of Indiana and Kentucky, and this live blog followed the U.S. Senate, governor and U.S. House results from the first returns to the last polls at 1 a.m. ET.** It opens with a scoreboard and the newest updates, then gives a results map, an hour-by-hour closing guide and a table for every state. Each entry carries a time and its sources. A race is marked called here only when two named, independent news organizations have called it or the state election office has declared the winner, and the official counts come from state and county election offices, which we link for every state.
 

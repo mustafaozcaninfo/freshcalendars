@@ -95,6 +95,7 @@ downloads:
     png: "/news/downloads/nhl-2026-27/nhl-games-today-december-1-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The National Hockey League (NHL) has 9 games on Tuesday, Dec. 1, 2026, from 7:00 p.m. to 10:00 p.m. Eastern Time (ET), according to the NHL's schedule data.** The national TV game is Colorado Avalanche at Boston Bruins at 8:00 p.m. ET at TD Garden, carried on TNT, truTV and HBO Max in the U.S.

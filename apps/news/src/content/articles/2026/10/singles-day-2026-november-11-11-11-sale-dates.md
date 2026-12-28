@@ -94,6 +94,7 @@ downloads:
     png: "/news/downloads/singles-day-2026/november-2026-sale-calendar-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Singles Day 2026 fell on Wednesday, Nov. 11, and Alibaba Group's official news site Alizila said on Oct. 15, 2026 that the 11.11 sale would begin at 8 p.m. on Oct. 20 in China.** The event is also called 11.11 and Double 11, after the month and day. It fell on the same day as Veterans Day, a federal holiday in the U.S. according to the U.S. Office of Personnel Management (OPM); see our [Veterans Day 2026 story](/news/veterans-day-2026-wednesday-november-11/).

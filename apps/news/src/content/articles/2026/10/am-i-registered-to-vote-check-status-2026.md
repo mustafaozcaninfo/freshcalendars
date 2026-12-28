@@ -103,6 +103,7 @@ downloads:
     pdf: "/news/downloads/election-day-2026/election-day-2026-voter-checklist-ink.pdf"
     png: "/news/downloads/election-day-2026/election-day-2026-voter-checklist-ink.png"
     pages: 1
+noindex: true
 ---
 
 **Election Day was Tuesday, Nov. 3, 2026, according to the Federal Election Commission (FEC), and USAGov says you can confirm your voter registration status in a few steps through Can I Vote.** The FEC lists "General Election Date 11/03/2026" in its 2026 dates document (data as of May 18, 2026). You can still use the steps below to confirm your registration before the next election.

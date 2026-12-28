@@ -82,6 +82,7 @@ downloads:
     png: "/news/downloads/ufc-saudi-arabia-2026/ufc-saudi-arabia-fight-night-card-dec-5-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **UFC Fight Night: Adesanya vs Magomedov, also billed as UFC Saudi Arabia, is Saturday, Dec. 5, 2026, with the main card at 1 p.m. Eastern Time (ET) and the prelims at 10 a.m. ET, according to the UFC event page.** The card is at The Venue in Riyadh, Saudi Arabia, and UFC lists Paramount+ as the US stream. We read the page on Dec. 3; below are the times in nine zones and all 14 bouts listed.

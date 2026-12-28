@@ -137,6 +137,7 @@ assets:
       unconfirmed:
         - { label: "Tram resumes and returns attendees", why: "ANC says it resumes immediately after the ceremony and gives no clock time" }
         - { label: "Wreath-laying time and speakers", why: "The Oct. 8, 2026 notice gives no time for the wreath-laying and names no speakers" }
+noindex: true
 ---
 
 **The 73rd National Veterans Day Observance was Wednesday, Nov. 11, 2026 at 11 a.m. Eastern Time (ET) in the Memorial Amphitheater at Arlington National Cemetery (ANC), which said the event was free and open to the public.** Anyone attending had to ride the tram from the Welcome Center, and ANC asked people to be at the tram by 9:45 a.m. Below are the day's times, the security rules and the bag list as ANC set them out in its notice of Oct. 8, 2026, with a printable timeline. Veterans Day 2027 falls on Thursday, Nov. 11, according to the Office of Personnel Management (OPM).

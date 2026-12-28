@@ -95,6 +95,7 @@ internalLinks:
     label: "When is Thanksgiving?"
 related: [boston-bruins-schedule-december-2026-game-times-tv-printable, toronto-maple-leafs-schedule-november-2026-game-times-tv-printable, nhl-winter-classic-2027-date-time-avalanche-mammoth-salt-lake-city]
 draft: false
+noindex: true
 ---
 
 **The Boston Bruins play 11 games in November 2026 and are 3-1 after the first four, with the next one on Saturday, Nov. 14, at 7 p.m. Eastern Time (ET) against Minnesota at TD Garden, according to the National Hockey League (NHL).** The full month with start times and TV is below, and a one-page printable is further down.

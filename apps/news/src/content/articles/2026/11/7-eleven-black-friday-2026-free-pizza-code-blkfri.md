@@ -98,6 +98,7 @@ downloads:
     png: "/news/downloads/7-eleven-black-friday-2026/7-eleven-black-friday-2026-code-card.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **7-Eleven's code BLKFRI gives a free large pizza on delivery orders of $30 or more on Friday, Nov. 27, 2026, 7-Eleven, Inc. said in a Nov. 17 release distributed by PR Newswire.** The same release, datelined Irving, Texas, adds a Thanksgiving code (THANKFUL) and a Cyber Monday code (LOADUP). The codes are for 7NOW delivery, and THANKFUL also covers pickup. The brands named are 7-Eleven, Speedway and Stripes.

@@ -81,6 +81,7 @@ downloads:
     png: "/news/downloads/election-2026/new-jersey-ballot-checklist-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **New Jersey voters got their Nov. 3, 2026 sample ballot from their county clerk, who mails it to active registered voters before each election.** The ballot had a U.S. Senate race, all 12 House seats and county and local offices. The sample ballot also showed the voter's polling place. Official results are on the Division of Elections' [2026 election page](https://www.nj.gov/state/elections/election-information-2026.shtml); the Division does not post running results on Election Night, and we do not report totals here.

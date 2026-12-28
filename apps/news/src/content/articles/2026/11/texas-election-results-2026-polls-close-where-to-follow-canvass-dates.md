@@ -122,6 +122,7 @@ downloads:
     pdf: "/news/downloads/texas-election-results-2026-polls-close-where-to-follow-canvass-dates/texas-election-night-and-canvass-dates-2026.pdf"
     png: "/news/downloads/texas-election-results-2026-polls-close-where-to-follow-canvass-dates/texas-election-night-and-canvass-dates-2026.png"
     pages: 1
+noindex: true
 ---
 
 **Texas polls closed at 7 p.m. local time on Tuesday, Nov. 3, 2026, which was 8 p.m. Eastern Time (ET) for most of the state, and a voter inside the polling place or waiting to enter at 7 p.m. was still entitled to vote.** The numbers reported that night are unofficial. Counties canvass the votes by Tue., Nov. 17, and the state canvass can begin no earlier than Sat., Nov. 21, under the Texas Election Code and the Texas Secretary of State's election calendar.

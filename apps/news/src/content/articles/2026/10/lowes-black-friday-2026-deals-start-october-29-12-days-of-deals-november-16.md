@@ -95,6 +95,7 @@ downloads:
     png: "/news/downloads/black-friday-2026/lowes-black-friday-2026-deal-calendar.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Lowe's Black Friday deals began Thursday, Oct. 29, 2026, four weeks before Black Friday (Friday, Nov. 27), according to Lowe's holiday announcement of Oct. 8.** The Lowe's Companies, Inc. release says the retailer "is kicking off Black Friday deals Oct. 29, four weeks before Black Friday." This year its annual 10 Days of Deals grew to 12 Days of Deals, starting Monday, Nov. 16. Every phase is in the table below and on a one-page printable.

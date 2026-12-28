@@ -98,6 +98,7 @@ assets:
     inkSaver: true
     description: "Remembrance weekend 2026 timetable: Festival of Remembrance 7 November, Cenotaph service 8 November, Armistice Day 11 November."
     alt: "Printable Remembrance weekend 2026 timetable with Festival of Remembrance and Cenotaph service times."
+noindex: true
 ---
 
 **The National Service of Remembrance took place on Sunday 8 November 2026 at the Cenotaph on Whitehall, London, starting at 11am with the national two-minute silence**, according to GOV.UK guidance from the Department for Culture, Media and Sport (DCMS), published 8 October 2026. Times here are UK time, Greenwich Mean Time (GMT), since UK clocks went back on 25 October. US clocks fell back on Sunday 1 November, so US Eastern Time (ET) was 5 hours behind: 11am GMT on Sunday 8 November was 6am ET.

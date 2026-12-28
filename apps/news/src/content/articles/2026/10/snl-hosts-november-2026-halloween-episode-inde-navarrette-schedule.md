@@ -99,6 +99,7 @@ downloads:
     png: "/news/downloads/snl-season-52-2026/snl-season-52-host-tracker-fall-2026-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **John Mulaney hosts Saturday Night Live (SNL) on Saturday, Nov. 14, 2026, at 11:30 p.m. Eastern Time (ET) on NBC, with Phoebe Bridgers as musical guest, according to NBC Insider; Druski hosted on Nov. 7 with The Strokes, and Inde Navarrette hosted the Halloween episode on Oct. 31 with Gracie Abrams.** The tables below list every season 52 host announced so far, with weekday dates, and a free printable tracker follows them. NBC has not yet announced the hosts or musical guests for Nov. 21 and Nov. 28.

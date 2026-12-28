@@ -106,6 +106,7 @@ downloads:
     png: "/news/downloads/nwsl-playoffs-2026/nwsl-playoffs-2026-schedule.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The National Women's Soccer League (NWSL) semifinals were played Saturday, Nov. 14, 2026, with Utah Royals FC at Washington Spirit at noon Eastern Time (ET) on CBS, and Sunday, Nov. 15, with Kansas City Current at Gotham FC at 3 p.m. ET on ABC. The NWSL Championship is Saturday, Nov. 21, at Audi Field in Washington, D.C., at 8 p.m. ET on CBS.** The regular season ended on Decision Day, Sunday, Nov. 1, with all eight matches at 5 p.m. ET. The dates come from the league's 2026 playoffs page, Utah Royals FC and an ESPN press release dated Oct. 26, 2026.

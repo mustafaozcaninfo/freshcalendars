@@ -114,6 +114,7 @@ internalLinks:
     label: "January 2027 printable calendar"
 related: [sun-belt-championship-game-2026-date-kickoff-time-espn, college-football-conference-championship-games-2026-schedule-times-tv, american-conference-championship-game-2026-date-kickoff-time-abc]
 draft: false
+noindex: true
 ---
 
 **Toledo plays Buffalo in the 2026 Mid-American Conference (MAC) Football Championship Game on Saturday, Dec. 5, 2026, at noon ET on ESPN at Ford Field in Detroit, according to the MAC.** The conference's schedule release of Mar. 24, 2026 says "the 2026 season will culminate with the 30th MAC Football Championship Game on Saturday, December 5 at Noon ET (ESPN)," and its kickoff-attendees release puts the game at Ford Field in Detroit.

@@ -138,6 +138,7 @@ downloads:
     png: "/news/downloads/verizon-black-friday-2026/verizon-black-friday-2026-deals-sheet.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Verizon says Black Friday was Friday, Nov. 27, 2026 and Cyber Monday is Monday, Nov. 30, 2026, on its holiday deals page, which we read on Nov. 25.** A Verizon newsroom post dated Nov. 5 says the savings run throughout the holiday season. The top bundle is the iPhone 18 Pro with an Apple Watch Series 12 and an iPad (A16) free. The tables below list every offer on the page with its condition and monthly price.

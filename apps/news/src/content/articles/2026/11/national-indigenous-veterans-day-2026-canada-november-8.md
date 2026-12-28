@@ -107,6 +107,7 @@ assets:
       unconfirmed:
         - { label: "Office and school closures on Nov. 8", why: "no official source read" }
         - { label: "Ottawa ceremony program", why: "no program text found" }
+noindex: true
 ---
 
 **National Indigenous Veterans Day ceremonies were listed for Sunday, Nov. 8, 2026, in Ottawa, Toronto and Vancouver, according to Veterans Affairs Canada, the City of Toronto and Métis Nation British Columbia (MNBC).** Start times run from 10:00 a.m. in Ottawa to 2 p.m. in Toronto and 10:45 a.m. in Vancouver, and the zones mattered: the Vancouver ceremony ran on British Columbia time, two hours behind Eastern Time (ET).

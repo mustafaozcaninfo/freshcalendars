@@ -128,6 +128,7 @@ downloads:
     png: "/news/downloads/sports-personality-of-the-year-2026/sports-personality-of-the-year-2026-watch-guide.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The 2026 BBC Sports Personality of the Year show is on Sunday, 13 December, live on BBC One from 17:45 GMT, which is 12:45 p.m. Eastern Time (ET), according to the BBC's own announcement, reported by Yahoo Sports, The Telegraph and Stylist.** The Sports Personality of the Year (SPOTY) programme takes place at MediaCity in Salford. The table below converts the start and end time for the U.S., Canada, Ireland, Europe and Australia, and a printable watch guide carries the same times.

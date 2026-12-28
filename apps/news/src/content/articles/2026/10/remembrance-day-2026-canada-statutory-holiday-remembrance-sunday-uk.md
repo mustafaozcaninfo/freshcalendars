@@ -114,6 +114,7 @@ assets:
     note: "Source: Canada.ca public holidays; British Columbia, Ontario, Manitoba and New Brunswick employment standards pages; GOV.UK National Service of Remembrance 2026."
     description: "A one-page list of Remembrance Day on Nov. 11, 2026 for Canada, four provinces and the UK, with the two-minute silence at 11 a.m."
     alt: "Printable list of Remembrance Day 2026 rules by province and territory, with UK Remembrance Sunday on Nov. 8."
+noindex: true
 ---
 
 **Remembrance Day fell on Wednesday, Nov. 11, 2026, and whether it was a day off depended on the province**, according to Canada.ca, which lists the date and notes that provinces and territories have their own holidays. In the United Kingdom (UK), Remembrance Sunday was Sunday, Nov. 8, 2026.

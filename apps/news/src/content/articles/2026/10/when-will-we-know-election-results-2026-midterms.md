@@ -160,6 +160,7 @@ downloads:
     png: "/news/downloads/election-2026/election-night-tracker-2026.png"
     pages: 2
 draft: false
+noindex: true
 ---
 
 **The first results arrived minutes after polls closed on Tuesday, Nov. 3, 2026, but they are unofficial, and in some states the count runs for days.** Election-night totals keep changing as officials add mail, provisional and overseas ballots, the U.S. Election Assistance Commission says. News organizations project winners when the trailing candidate can no longer catch up; states make results official later, through the canvass and certification. How fast each state reports depends mostly on its mail-ballot rules, which are laid out below for 17 states.

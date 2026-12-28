@@ -94,6 +94,7 @@ internalLinks:
     label: "Printable weekly calendar"
 related: [nfl-week-13-schedule-2026-printable-pick-em-sheet-game-times, detroit-lions-schedule-2026-printable-remaining-games, thanksgiving-football-schedule-2026-nfl-college-games]
 draft: false
+noindex: true
 ---
 
 **The National Football League (NFL) plays 16 Week 12 games from Wednesday, Nov. 25 to Monday, Nov. 30, 2026, with all 32 teams in action and Thanksgiving Day kickoffs at 1, 4:30 and 8:20 p.m. Eastern Time (ET), according to NFL.com.** The NFL flexed three Sunday games on Nov. 17: Titans at Jaguars is at 1 p.m. ET on FOX, Patriots at Chargers at 4:05 p.m. ET on CBS and Raiders at Browns on Sunday Night Football at 8:20 p.m. ET on NBC. The full 16-game list follows, with networks, kickoffs converted into Central Time (CT), Mountain Time (MT) and Pacific Time (PT), a table of how many days each team had since its last game, and a printable pick'em sheet with a Monday tiebreaker.

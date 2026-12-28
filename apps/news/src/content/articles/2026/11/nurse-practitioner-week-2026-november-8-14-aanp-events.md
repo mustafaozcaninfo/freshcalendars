@@ -88,6 +88,7 @@ downloads:
     png: "/news/downloads/np-week-2026/national-np-week-2026-dates-ideas.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 National Nurse Practitioner (NP) Week 2026 runs Nov. 8-14, according to the American Association of Nurse Practitioners (AANP), which says the week is "held annually to celebrate these exceptional health care providers." That is Sunday through Saturday. AANP's Aug. 4, 2026 announcement named two dated events: a Today Show gathering in New York City on Tuesday, Nov. 10, and NP Spirit Day on Thursday, Nov. 12, both now past. This page lays out the week day by day and includes a free printable sheet.

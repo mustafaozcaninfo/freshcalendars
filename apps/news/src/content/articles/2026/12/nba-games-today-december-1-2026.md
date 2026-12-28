@@ -94,6 +94,7 @@ internalLinks:
     label: "Printable weekly calendar"
 related: [nba-games-today-december-2-2026, nba-cup-2026-schedule-dates-group-play-knockouts-final-indianapolis, sports-on-tv-today-december-1-2026]
 draft: false
+noindex: true
 ---
 
 **Eight National Basketball Association (NBA) games are scheduled for Tuesday, Dec. 1, 2026, led by the New York Knicks at the Chicago Bulls at 8 p.m. Eastern Time (ET) on NBC and Peacock, per CBS Sports and ESPN.** The Minnesota Timberwolves at the Portland Trail Blazers, at 11 p.m. ET, is the other NBC game.

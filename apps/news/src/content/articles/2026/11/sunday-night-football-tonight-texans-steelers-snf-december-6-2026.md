@@ -108,6 +108,7 @@ internalLinks:
     label: "December 2026 printable calendar"
 related: [nfl-week-13-schedule-2026-printable-pick-em-sheet-game-times, black-friday-nfl-game-2026-broncos-steelers-time-prime-video, sunday-night-football-tonight-raiders-browns-snf-november-29-2026]
 draft: false
+noindex: true
 ---
 
 **The Houston Texans play the Pittsburgh Steelers on Sunday Night Football (SNF), Sunday, Dec. 6, 2026, at 8:20 p.m. Eastern Time (ET) on NBC, according to the National Football League (NFL).** The game is at Acrisure Stadium in Pittsburgh. The NFL.com Week 13 schedule, the Steelers and the Texans all list that time.

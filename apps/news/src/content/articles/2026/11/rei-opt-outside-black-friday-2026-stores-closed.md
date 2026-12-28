@@ -87,6 +87,7 @@ internalLinks:
     label: "November 2026 printable calendar"
 related: [black-friday-2026-store-hours-walmart-target-best-buy, whats-open-thanksgiving-2026-grocery-stores-walmart-costco, bass-pro-santas-wonderland-2026-free-photos-dates]
 draft: false
+noindex: true
 ---
 
 **REI Co-op says all REI stores, distribution centers, call centers and headquarters will be closed on Friday, Nov. 27, 2026, Black Friday, according to its press release dated Nov. 2, 2026.** Customers can keep browsing and placing orders online, with order processing and fulfillment resuming Saturday, Nov. 28. The table below sets out each day of Thanksgiving week, and a one-page printable marks the closure.

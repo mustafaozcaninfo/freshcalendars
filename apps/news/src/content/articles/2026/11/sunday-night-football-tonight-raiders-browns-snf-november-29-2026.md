@@ -114,6 +114,7 @@ internalLinks:
     label: "December 2026 printable calendar"
 related: [nfl-week-12-schedule-2026-printable-pick-em-sheet-game-times, sports-on-tv-today-november-29-2026, sunday-night-football-tonight-texans-steelers-snf-december-6-2026]
 draft: false
+noindex: true
 ---
 
 **The Las Vegas Raiders play the Cleveland Browns on Sunday Night Football (SNF), Sunday, Nov. 29, 2026, at 8:20 p.m. Eastern Time (ET) on NBC, according to the National Football League (NFL).** The game is at Huntington Bank Field in Cleveland. It was first set for 1 p.m. ET on FOX; the NFL moved it on Nov. 17.

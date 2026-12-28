@@ -98,6 +98,7 @@ assets:
     note: "Source: Ulta Beauty. Central Time converted to Eastern Time by Fresh Calendars. Sephora Savings Event ended Nov. 9."
     description: "One-page beauty sale calendar for November 2026 with Ulta early deals, Black Friday and Cyber Monday dates in Eastern Time."
     alt: "Printable beauty sale calendar for November 2026 with Ulta early deals, Black Friday and Cyber Monday dates"
+noindex: true
 ---
 
 **Sephora's fall Savings Event ended Monday, Nov. 9, 2026. Rouge members had 20% off from Friday, Oct. 30, and Very Important Beauty Insider (VIB) and Insider members had their tiers from Tuesday, Nov. 3, NBC News Select and The Daily Beast reported.** With Black Friday on Nov. 27, the dated beauty sale to watch is Ulta Beauty's: its Black Friday sale started online on Nov. 21 and runs through Saturday, Nov. 28, with new deals on Nov. 26 and 27. This story lines those dates up, with Central Time (CT) converted to Eastern Time (ET), in a [free one-page beauty sale calendar](#downloads).

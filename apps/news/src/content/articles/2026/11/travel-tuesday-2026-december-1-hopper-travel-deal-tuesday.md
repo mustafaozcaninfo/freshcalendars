@@ -122,6 +122,7 @@ downloads:
     png: "/news/downloads/travel-tuesday-2026/travel-tuesday-2026-deadline-sheet.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Travel Tuesday 2026 is Tuesday, Dec. 1, and Hopper says its Travel Deal Tuesday offers up to 50% off hotels in top domestic and international destinations that day, according to its Nov. 11, 2026 release.** Marriott Bonvoy and eDreams have also posted their own booking windows. The table lists each brand's dates, and a printable deadline sheet carries the same rows.

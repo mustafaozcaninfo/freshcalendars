@@ -88,6 +88,7 @@ internalLinks:
     label: "2026 holidays list"
 related: [hanukkah-2026-dates-calendar, chicago-menorah-lighting-2026-daley-plaza-december-8, st-louis-menorah-lighting-2026-kiener-plaza-arch-nightly]
 draft: false
+noindex: true
 ---
 
 **Chabad-Lubavitch of Wisconsin's Chanukah Festival & Gelt Drop, with a giant menorah lighting, is Sunday, Dec. 6, 2026, 4:30 to 6:30 p.m. at The Argo Theater, 344 E. Silver Spring Dr., Whitefish Bay.** Entry is free and pre-registration is encouraged at MKEChanukah.com. All times are Central Time (CT) and were checked Dec. 5, 2026.

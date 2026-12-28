@@ -144,6 +144,7 @@ downloads:
     png: "/news/downloads/cruise-black-friday-2026/cruise-black-friday-2026-sale-tracker.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Princess Cruises and Cunard both take Black Friday cruise bookings through Monday, Dec. 7, 2026, while Virgin Voyages' Black Friday Sale ends Thursday, Dec. 3, according to each line's own sale page or release.** Royal Caribbean, Celebrity and Norwegian Cruise Line show Black Friday offers without a booking window. The table lists each line's window, offer and promo code, and a printable carries the same rows.

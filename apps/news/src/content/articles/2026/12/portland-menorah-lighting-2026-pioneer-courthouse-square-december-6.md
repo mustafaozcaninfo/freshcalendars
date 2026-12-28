@@ -92,6 +92,7 @@ internalLinks:
     label: "2026 holidays list"
 related: [hanukkah-2026-dates-calendar, seattle-menorah-lightings-2026-volunteer-park-december-6, how-to-play-dreidel-rules-printable-hanukkah-2026]
 draft: false
+noindex: true
 ---
 
 **Chabad of Oregon lights the menorah at Pioneer Courthouse Square on Sunday, Dec. 6, 2026 at 5 p.m., during a 4 to 6 p.m. celebration, per The Square's December 2026 events calendar.** Chabad of Oregon says Chanukah begins Friday evening, Dec. 4, 2026 and continues through Saturday, Dec. 12, so Dec. 6 is the third night. All times are Pacific Time (PT) and were checked Dec. 5, 2026.

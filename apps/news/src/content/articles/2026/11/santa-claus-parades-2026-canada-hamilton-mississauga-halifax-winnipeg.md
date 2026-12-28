@@ -171,6 +171,7 @@ assets:
           quote: "November 22, 2026 In Person @ 12:30PM EST"
       unconfirmed:
         - { label: "Winnipeg start time", why: "Nov. 14; the site lists 5:00PM by the date but does not call it the start" }
+noindex: true
 ---
 
 **Hamilton's Santa Claus Parade was on Saturday, Nov. 14, 2026 at 2 p.m., and Mississauga's follows on Saturday, Nov. 21 at 6 p.m.**, according to the organizer's site, hamiltonsantaparade.com, and the City of Mississauga. Hamilton's parade and Winnipeg's (Nov. 14) have already taken place. Halifax's is Nov. 21 at 6 p.m., Edmonton's is Nov. 21 at 5:30 p.m. and Montreal's is Nov. 21 at 11 a.m. ET, each on its organizer's page. Toronto's and Ottawa's have their own stories.

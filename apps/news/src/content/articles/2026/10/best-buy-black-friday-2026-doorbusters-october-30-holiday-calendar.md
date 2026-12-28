@@ -103,6 +103,7 @@ downloads:
     png: "/news/downloads/best-buy-holiday-2026/best-buy-holiday-deals-calendar-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Best Buy's Black Friday 2026 hours were 6 a.m. to 10 p.m. on Friday, Nov. 27, and stores were closed Thursday, Nov. 26, according to its Nov. 17 announcement.** Its 10 days of Black Friday doorbusters and deals began Thursday, Nov. 19. DoorBOOsters began Friday, Oct. 30, and Early Black Friday Deals and Doorbusters began Nov. 6. Best Buy Corporate News says new Doorbusters drop every week and that shoppers get major savings events through December, including Cyber Week Deals on Dec. 1-6. Extended store hours started Sunday, Nov. 1. Best Buy's Nov. 17 announcement lists a sneak peek of sale prices (quoted in the prices section), and the rest of this story covers dates, hours and rules. Every date from Oct. 30 to Jan. 31, 2027 is in the table below, and a one-page printable lists those from Nov. 1.

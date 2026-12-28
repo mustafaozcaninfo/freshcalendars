@@ -109,6 +109,7 @@ downloads:
     png: "/news/downloads/bose-black-friday-2026/bose-black-friday-2026-prices.png"
     pages: 2
 draft: false
+noindex: true
 ---
 
 **Bose's Black Friday Week sale lists the QuietComfort Headphones (2nd Gen) at $199, down from $359, on the company's Black Friday page, which we read on Nov. 25, 2026.** The banner says "Black Friday Week starts now. Get up to 50% off." Bose gives no end date. The table below puts all 33 deals in one place with dollars saved and the percent off we computed.

@@ -126,6 +126,7 @@ assets:
   date: "2026-11-08"
   card: { top: "Lakshmi Puja in New York", big: "4:44 p.m.", bottom: "to 7:08 p.m. EST, from sunset" }
 draft: false
+noindex: true
 ---
 
 **Diwali 2026 in the United States (USA) was Sunday, Nov. 8, the same night as in India.** Lakshmi Puja, the central prayer of the festival, was done that evening in the Pradosh Kaal window that opens at local sunset, so the exact time depended on the U.S. time zone: it ran about 4:44 to 7:08 p.m. Eastern Time (ET) in New York and 4:54 to 7:18 p.m. Pacific Time (PT) in Los Angeles, with six cities listed next. The night was the Amavasya (new moon) of the Hindu month of Kartik. The five days of celebration began with Dhanteras on Friday, Nov. 6 and Choti Diwali on Saturday, Nov. 7; Govardhan Puja followed on Monday, Nov. 9 and Bhai Dooj on Tuesday, Nov. 10. Diwali 2027 is expected on Friday, Oct. 29. California's Diwali holiday law was ruled against in court this year, according to Fresnoland and the Eenadu Television (ETV) group news service ETV Bharat.

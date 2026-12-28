@@ -115,6 +115,7 @@ downloads:
     png: "/news/downloads/international-volunteer-day-2026/international-volunteer-day-2026-volunteer-activity-sheet.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **International Volunteer Day (IVD) is Saturday, Dec. 5, 2026,** according to the United Nations (UN), which says the day "is celebrated on 5 December every year." In 2026 it also lands at the close of the UN's International Year of Volunteers for Sustainable Development. Below are the U.S. volunteering figures, the Internal Revenue Service (IRS) rules on volunteer expenses, where to find a role and a free one-page planning sheet.

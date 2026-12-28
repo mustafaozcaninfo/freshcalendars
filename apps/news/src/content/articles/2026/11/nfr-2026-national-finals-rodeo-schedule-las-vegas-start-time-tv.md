@@ -119,6 +119,7 @@ downloads:
     png: "/news/downloads/nfr-2026/nfr-2026-schedule.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The 2026 Wrangler National Finals Rodeo (NFR) runs Thursday, Dec. 3, to Saturday, Dec. 12, at the Thomas & Mack Center in Las Vegas, and every one of the ten performances starts at 5:45 p.m. local time, according to The Official NFR Experience.** Performances 1-7 (Dec. 3-9) have been held; the eighth is tonight, Thu., Dec. 10, and the finals night is Saturday, Dec. 12. Las Vegas is on Pacific Time (PT) in December, so by our conversion the start is 6:45 p.m. Mountain Time (MT), 7:45 p.m. Central Time (CT) and 8:45 p.m. Eastern Time (ET). The grid below adds each night's theme and opening act.

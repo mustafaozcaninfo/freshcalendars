@@ -124,6 +124,7 @@ downloads:
     png: "/news/downloads/motogp-2026/motogp-2026-final-rounds-race-times.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Qatar (round 20) is over, and two rounds remain in the 2026 MotoGP season, according to MotoGP's official calendar: Portugal on Nov. 20-22 and the Valencia finale on Nov. 27-29.** Marc Marquez leads the championship by 60 points with 74 left, so the title is not yet decided. The table below converts the Portugal and Valencia sessions to Eastern Time (ET), Pacific Time (PT) and UK time. Our [MotoGP Malaysia 2026 race time story](/news/motogp-malaysia-2026-race-time-sprint-schedule-us-time-zones/) has the full Sepang schedule.

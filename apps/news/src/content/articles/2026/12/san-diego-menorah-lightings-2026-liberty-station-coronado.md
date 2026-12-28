@@ -72,6 +72,7 @@ internalLinks:
     label: "2026 holidays list"
 related: [hanukkah-2026-dates-calendar, portland-menorah-lighting-2026-pioneer-courthouse-square-december-6, oakland-menorah-lighting-2026-lake-merritt-december-6]
 draft: false
+noindex: true
 ---
 
 **Liberty Station lights its menorah on Sunday, Dec. 6, 2026, from 5 to 8 p.m. Pacific Time (PT) at the Central Promenade next to the Rady Children's Ice Rink, according to the Liberty Station events page.** Hotel del Coronado lists a nightly lighting from Dec. 4 to Dec. 11, at 4:30 p.m. except 5:30 p.m. on Saturday, Dec. 5. Times below are Pacific Time.

@@ -106,6 +106,7 @@ downloads:
     png: "/news/downloads/world-kindness-day-2026/world-kindness-day-2026-week-planner-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **World Kindness Day was Friday, Nov. 13, 2026,** according to the Random Acts of Kindness (RAK) Foundation, which lists "World Kindness Day: Nov. 13, 2026" on its home page (checked Oct. 30, 2026). Below are the next kindness dates of the school year, taken from official sites, and the free one-page planner for the week of Nov. 9 to 13 with actions for school, home and the neighborhood.

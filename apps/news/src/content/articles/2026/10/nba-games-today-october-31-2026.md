@@ -92,6 +92,7 @@ downloads:
     png: "/news/downloads/nba-2026-27/nba-games-today-october-31-2026-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **There were 7 National Basketball Association (NBA) games on Saturday, Oct. 31, 2026 (Halloween), with the first tip-off at 3:00 p.m. Eastern Time (ET) and the last at 8:30 p.m. ET, per the NBA.com games page.** NBA.com listed all seven as regular-season games, and none of them was an NBA Cup game. NBA TV had two of them: 76ers at Hornets and Thunder at Rockets.

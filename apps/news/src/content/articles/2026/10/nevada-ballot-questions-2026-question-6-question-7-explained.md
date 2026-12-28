@@ -104,6 +104,7 @@ downloads:
     png: "/news/downloads/election-2026/nevada-ballot-questions-checklist-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Nevada voters decided two statewide ballot questions on Tuesday, Nov. 3, 2026: Question 6, on a constitutional right to abortion, and Question 7, on voter identification, according to the Clark County Election Department's 2026 General Election Guide.** Both passed, the Nevada Independent and the Las Vegas Review-Journal reported; final figures come from the state's certified results. News 3 Las Vegas (KSNV) reported on July 6, 2026 that they were the only two statewide measures to qualify. Both are constitutional initiatives that voters approved in 2024, so this was the second vote on each.

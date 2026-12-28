@@ -76,6 +76,7 @@ downloads:
     png: "/news/downloads/nhl-2026-27/nhl-games-today-december-2-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Wednesday, Dec. 2, 2026 has three National Hockey League (NHL) games, starting with Tampa Bay Lightning at Montreal Canadiens at 7:30 p.m. Eastern Time (ET) on Turner Network Television (TNT), according to the NHL's schedule feed.** It is the only game with a U.S. national TV listing.

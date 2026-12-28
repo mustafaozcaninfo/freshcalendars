@@ -110,6 +110,7 @@ internalLinks:
     label: "2026 holidays list"
 related: [hanukkah-2026-dates-calendar, houston-menorah-lighting-2026-city-hall-december-6, charlotte-menorah-lighting-2026-truist-center-plaza-december-6]
 draft: false
+noindex: true
 ---
 
 **Atlanta's public menorah lightings in 2026 start with Decatur Square on Sunday, Dec. 6 at 4:30 p.m., organized by Chabad Intown, and run through Kennesaw on Wednesday, Dec. 9.** Chabad.org gives the holiday as beginning Friday evening, Dec. 4 and continuing through Saturday, Dec. 12. The nine lightings below come from the organizers' own pages, the City of Marietta and local news calendars, all checked Dec. 4, 2026. Times are Eastern.

@@ -110,6 +110,7 @@ downloads:
     png: "/news/downloads/election-2026/illinois-election-2026-voter-calendar-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Election Day in Illinois was Tuesday, Nov. 3, 2026, and polling places were open from 6 a.m. to 7 p.m.** Early voting began statewide on Sept. 24 and in-person early voting ended on Monday, Nov. 2. The State Board of Elections lists Tuesday, Nov. 17 as the last day to count vote-by-mail and provisional ballots, and the next election, a consolidated primary, for Tuesday, Feb. 23, 2027. The dates below come from the board and county and city election authorities.

@@ -77,6 +77,7 @@ downloads:
     png: "/news/downloads/black-friday-2026/before-you-shop-sales-tax-checklist-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **There is no general state sales tax holiday on Black Friday, Nov. 27, or Cyber Monday, Nov. 30, 2026, in the list kept by the Institute on Taxation and Economic Policy (ITEP).** Shoppers pay normal state and local sales tax on those days.

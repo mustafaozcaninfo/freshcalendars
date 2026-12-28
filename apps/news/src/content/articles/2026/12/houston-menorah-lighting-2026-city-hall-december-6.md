@@ -97,6 +97,7 @@ internalLinks:
     label: "2026 holidays list"
 related: [hanukkah-2026-dates-calendar, national-menorah-lighting-2026-ellipse-december-6, nashville-menorah-lighting-2026-public-square-december-7]
 draft: false
+noindex: true
 ---
 
 **The Houston Chanukah Fest menorah lighting is Sunday, Dec. 6, 2026 at 6 p.m. Central Time (CT) at Houston City Hall, 901 Bagby St., after a festival that starts at 3 p.m., according to the event's organizer, Chabad Outreach of Houston.** Admission is free. For viewers on the East Coast, 6 p.m. Central is 7 p.m. Eastern Time (ET). The next evening, Chabad Outreach runs a menorah parade.

@@ -152,6 +152,7 @@ internalLinks:
     label: "December 2026 printable calendar"
 related: [nations-championship-rugby-november-2026-fixtures-kick-off-times-uk-us, champions-cup-round-2-2026-fixtures-kick-off-times-uk-us, super-league-2027-round-1-fixtures-kick-off-times-tv]
 draft: false
+noindex: true
 ---
 
 **Australia and New Zealand meet in the Rugby League World Cup 2026 men's final on Sunday, Nov. 15, at Suncorp Stadium in Brisbane, kicking off at 8:35am Greenwich Mean Time (GMT), according to the tournament's official site, rlwc2026.com, and Sky Sports.** That is 3:35 a.m. Eastern Time (ET), 12:35 a.m. Pacific Time (PT) and 6:35pm Australian Eastern Standard Time (AEST) in Brisbane. The women's final is also Australia v New Zealand, at 5:10am GMT, per the International Rugby League (IRL) fixture list.

@@ -101,6 +101,7 @@ downloads:
     png: "/news/downloads/roku-black-friday-2026/roku-black-friday-2026-prices.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Roku's Black Friday sale runs Nov. 19-30, 2026, with the Streaming Stick at $19.99, down from a manufacturer's suggested retail price (MSRP) of $39.99, according to Roku's Nov. 9 press release on Business Wire.** The last day is Cyber Monday, Nov. 30. The table below lists every price Roku named, with the dollars saved computed from the release and the percent off as Roku printed it.

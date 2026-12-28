@@ -104,6 +104,7 @@ assets:
     note: "Source: Channel 4 programme page for The Great British Bake Off, read 17 November 2026; Channel 4 press releases, 21 October and 4 November 2026. Week 10 and the final are not yet announced."
     description: "A one-page tracker of Great British Bake Off 2026 episodes: the eight known Channel 4 weeks from 22 September and two blank lines for weeks 9 and 10."
     alt: "Printable Bake Off 2026 viewing tracker listing weeks 1 to 8 with Channel 4 dates and weeks 9 and 10 to be announced."
+noindex: true
 ---
 
 **Free-From Party Week, Episode 7 of Series 17 of The Great British Bake Off, was first shown on Channel 4 on Tuesday 3 November 2026, and Channel 4's press office says Gabe was named Star Baker and Gary was the seventh baker to leave.** Channel 4's programme page lists the episode "from Tue 3 Nov". Episode 8, Caramel Week, was first shown on Tuesday 10 November, and the page shows a new episode from Tuesday 17 November, which is Episode 9 and airs today. Channel 4 has not announced the theme of Episode 9 or 10, or the date of the final.

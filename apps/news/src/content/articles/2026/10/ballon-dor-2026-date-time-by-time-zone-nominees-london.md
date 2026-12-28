@@ -105,6 +105,7 @@ downloads:
     png: "/news/downloads/ballon-dor-2026/ballon-dor-2026-winners.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 Harry Kane and Alexia Putellas won the 2026 Ballon d'Or at the ceremony in London on Monday, Oct. 26.

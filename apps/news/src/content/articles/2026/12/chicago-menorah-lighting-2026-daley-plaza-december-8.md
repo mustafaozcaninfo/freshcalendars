@@ -108,6 +108,7 @@ internalLinks:
     label: "2026 holidays list"
 related: [hanukkah-2026-dates-calendar, national-menorah-lighting-2026-ellipse-december-6, milwaukee-menorah-lighting-2026-argo-whitefish-bay-december-6]
 draft: false
+noindex: true
 ---
 
 **The Grand Menorah Lighting at Daley Plaza in downtown Chicago is Tuesday, Dec. 8, 2026 at 5:30 p.m. Central Time (CT), according to the Chabad Center for Jewish Life.** Admission is free, and the center's page lists live music and donuts. Three other public lightings in the Chicago area have their own 2026 pages; they are in the table below.

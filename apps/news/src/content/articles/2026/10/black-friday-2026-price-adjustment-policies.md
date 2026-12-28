@@ -94,6 +94,7 @@ downloads:
     png: "/news/downloads/price-adjustment-2026/holiday-price-adjustment-dates-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Target's 2026 holiday price adjustment window opened Sunday, Nov. 1, and covers those purchases if Target's own price drops on or before Thursday, Dec. 24, according to Target's Price Match Guarantee page.** Best Buy says it matches its own lower price during the return and exchange period, and Walmart's policy says Walmart.com does not refund later drops on Walmart.com purchases. Policies were read on each retailer's own page on Oct. 30, 2026. Target's and Walmart's pages were read again on Nov. 25 with the same terms, and Best Buy's page could not be loaded that day, so its terms are as read Oct. 30.

@@ -114,6 +114,7 @@ downloads:
     png: "/news/downloads/nascar-2026/nascar-championship-weekend-2026-watch-schedule-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The National Association for Stock Car Auto Racing (NASCAR) Cup Series championship race was Sunday, Nov. 8, 2026, at 3 p.m. Eastern Time (ET) on NBC at Homestead-Miami Speedway, according to the start times NASCAR announced.** Kyle Larson clinched his third Cup title during Stage 1, and Ryan Blaney won the race, NASCAR reported. The Truck and O'Reilly Auto Parts Series finales ran on the two days before, at the same track.

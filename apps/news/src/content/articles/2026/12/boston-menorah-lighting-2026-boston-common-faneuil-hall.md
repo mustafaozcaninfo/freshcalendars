@@ -90,6 +90,7 @@ internalLinks:
     label: "2026 holidays list"
 related: [hanukkah-2026-dates-calendar, detroit-menorah-lighting-2026-campus-martius-december-6, chicago-menorah-lighting-2026-daley-plaza-december-8]
 draft: false
+noindex: true
 ---
 
 **Boston's public menorah lighting on Boston Common is Sunday, Dec. 6, 2026 at 4 p.m., the third night of Hanukkah, according to Chabad of Downtown Boston.** It is the 43rd annual lighting, at Brewer Fountain near the Park Street T stop, opposite the State House. Meet Boston, the city's convention and visitors bureau, lists the same date and time, and a Nov. 20 holiday-lights map from a Boston news outlet lists Dec. 6.

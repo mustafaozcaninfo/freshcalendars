@@ -131,6 +131,7 @@ downloads:
     png: "/news/downloads/christ-the-king-sunday-2026/christ-the-king-sunday-2026-activity-sheet.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Christ the King Sunday 2026 is Sunday, Nov. 22**, listed by the United States Conference of Catholic Bishops (USCCB) as "The Solemnity of Our Lord Jesus Christ, King of the Universe." The Church of England calls the same day "Christ the King" and "The Sunday next before Advent." The First Sunday of Advent follows a week later, on Nov. 29.

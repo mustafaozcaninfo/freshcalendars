@@ -144,6 +144,7 @@ downloads:
     pages: 1
 related: [college-football-playoff-rankings-2026-schedule-dates-times, college-football-conference-championship-games-2026-schedule-times-tv, college-football-week-11-schedule-2026-miami-notre-dame-game-times-tv]
 draft: false
+noindex: true
 ---
 
 **USC beat No. 2 Ohio State 30-18 on Saturday, Oct. 31, 2026, and No. 1 Miami survived at North Carolina 38-35, according to the final scores on Fox Sports and theScore.** No. 3 Georgia beat No. 17 Florida 27-8 in Atlanta. The scores we could confirm in two places are below, followed by the full Halloween schedule with kickoff times and channels.

@@ -91,6 +91,7 @@ downloads:
     png: "/news/downloads/samsung-black-friday-2026/samsung-black-friday-2026-sale-planner.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Samsung Black Friday 2026 runs from Nov. 2 to Nov. 30, 2026 on Samsung.com, according to Samsung Electronics America's Black Friday page, which we read on Nov. 28.** That is 29 days, from a Monday to Cyber Monday. The page lists seven savings lines and no prices, and it does not mention a separate Cyber Monday sale. The tables below count the days left and group the savings by product.

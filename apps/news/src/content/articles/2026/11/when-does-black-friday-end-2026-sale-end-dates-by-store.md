@@ -172,6 +172,7 @@ downloads:
     png: "/news/downloads/black-friday-2026-end-dates/black-friday-2026-sale-end-dates-last-chance-calendar.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Nine of the 15 stores checked end their Black Friday 2026 sale on Monday, Nov. 30, and Apple's event ends at 11:59 p.m. Pacific Time (PT) that day, Apple's terms say.** That is 2:59 a.m. ET on Dec. 1. The earliest end is Home Depot on Wednesday, Nov. 25; Target and Walmart's Black Friday deals end Sunday, Nov. 29; Xbox runs to Dec. 2. Black Friday itself is Friday, Nov. 27. Below are each store's end date, the end time converted to Eastern Time (ET) where the store states one, and a free last-chance calendar. The shopping date itself is on [when is Cyber Monday](/when-is/cyber-monday/).

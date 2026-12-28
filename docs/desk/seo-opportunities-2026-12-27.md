@@ -81,3 +81,19 @@ Okul takvimleri (157 haber, haber başına 1,4 tıklama), takımların aylık ma
 **Önümüzdeki beş hafta.** Altı araştırma oturumu 29 Aralık-31 Ocak için 207 tarihli konu topladı: `docs/desk/trend-leads-2026-12-28.jsonl` (her satırda tarih, sorgu, resmi kaynak ve `source_ok`; `false` olanlar yazılmadan önce doğrulanır, çoğunun haberi zaten var). İlk 19'u kuyruklarda ("near-term"). Araştırma masası listeyi yedi günlük şeride göre kullanır.
 
 **Kapanan beşinci kalıp:** yayın servislerinin aylık "new on" listeleri (14 haber, 45 günde toplam 5 tıklama).
+
+## 6. Ek (28 Aralık): "8. sıradan ilk 5'e nasıl çıkılır?"
+
+**Kendi verimiz.** Ortalama sıra yanıltıcı: 1-3. sırada bile "open/hours" sorguları %0,32, "when is" sorguları %0,61 tıklanıyor (cevabı sonuç sayfası veriyor). Aynı sıralarda "menu/prices" %11,4, "pdf/printable" %2,7-3,3, "schedule/on TV" %1,5-2,4. Sıra, yalnızca okurun sayfayı açmak zorunda olduğu sorgularda para ediyor.
+
+| 258 haberde ölçülen | Tıklama oranı |
+|---|---:|
+| Sorgu başlıkta aynen geçiyor / geçmiyor | %0,82 / %0,17 |
+| Habere 8-15 iç bağlantı / 0-1 iç bağlantı | %1,16 / %0,16 |
+| Aynı sorguda tek sayfamız / iki sayfamız (ortanca sıra) | 7,7 / 8,8 |
+
+Başlık eşleşmesi, uzunluk ve tablo sırayı değiştirmiyor (hepsinde ortanca 8); tıklamayı değiştiriyor.
+
+**Üsttekiler ne yapıyor** (`serp-study-2026-12-28.md`, 14 sorgu): başlıkta sorgu + yıl, cevap ilk paragrafta, güncel tarih, resmi kaynağa bağlantı. Girilebilir sonuç sayfaları: zincir menü fiyatları, ABD'de tek tatilde zincir saatleri, takvim hesabı, tek filmin tüm yayınları. Kapalı olanlar: sınav kurumu, federal kurum, markanın kendi satışı.
+
+**Arama motorlarının söylediği** (`ranking-levers-2026-12-28.md`): 8'den 5'e çıkaran bir reçete yok; kanıtı güçlü kaldıraçlar özgün değer, doğru zamanda güncellik, tek güçlü adres, iç bağlantı ve itibar. Google News ve Discover'da yokuz (45 günde 69 ve 114 gösterim); başvuru yok, uygunluk otomatik. Günde 40 haberde asıl risk "ölçekli içerik" ve "kapı sayfası" politikaları: yalnızca zincir veya bölge adı değişen sayfalar.

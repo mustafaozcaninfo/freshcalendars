@@ -328,6 +328,7 @@ downloads:
     png: "/news/downloads/mail-ballot-drop-off-2026/mail-ballot-drop-off-checklist-2026-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **On Tuesday, Nov. 3, 2026, a voter could still hand in a completed mail ballot in most states, until a cutoff that was 7 or 8 p.m. local time in most of the states in the table below, but not in Alabama, Louisiana, Oklahoma, Tennessee or West Virginia, according to each state's election office or Secretary of State.** Where a ballot could be handed in varied by state: a drop box, the county or town election office, or a polling place. Mailing late was risky, because the U.S. Postal Service (USPS) said a postmark date may not match the day a carrier collected the mail.

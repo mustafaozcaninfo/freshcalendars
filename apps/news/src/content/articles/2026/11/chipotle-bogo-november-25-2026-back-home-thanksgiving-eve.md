@@ -99,6 +99,7 @@ internalLinks:
     label: "December 2026 printable calendar"
 related: [moes-welcome-to-moes-day-december-9-2026, 7-eleven-black-friday-2026-free-pizza-code-blkfri, chipotle-christmas-day-2026-open-hours]
 draft: false
+noindex: true
 ---
 
 **Chipotle's Back Home BOGO gives Chipotle Rewards members a second entrée free from 5 to 9 p.m. local time on Wednesday, Nov. 25, 2026, in the restaurant only, according to a Chipotle release dated Nov. 20, 2026.** Members must scan their Rewards card at checkout. Chipotle says the offer is limited to five free entrées per check, and each free entrée needs a purchased entrée of equal or greater value. The terms table, a 2025 comparison and the Cyber Weekend offers that follow are on this page, with a printable card for all three.

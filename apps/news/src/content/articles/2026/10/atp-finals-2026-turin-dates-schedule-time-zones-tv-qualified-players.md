@@ -199,6 +199,7 @@ assets:
     description: "A one-page ATP Finals 2026 viewing planner with the Nov. 15-22 dates, the TV channel for the U.S., U.K., Canada and Italy, and blank lines for match times."
     alt: "ATP Finals 2026 viewing planner with dates, TV channels by country and blank time lines"
 draft: false
+noindex: true
 ---
 
 **The Nitto ATP Finals will take place from Nov. 15 to 22, 2026 at the Inalpi Arena in Turin, Italy, according to the event's official site, and its TV page, checked Nov. 13, 2026, lists Tennis Channel for the United States.** Nov. 15 and Nov. 22 are both Sundays. The event's 2026 tournament schedule puts the first singles match of each round-robin day not before 2 p.m. in Turin, 8 a.m. Eastern Time (ET). The draw was made on Thursday, Nov. 12, and Sunday opened with world No. 1 Alexander Zverev against Rafael Jodar. As of Thursday, Nov. 19, Zverev and Carlos Alcaraz have qualified for the semifinals. The Association of Tennis Professionals (ATP) runs the tour.

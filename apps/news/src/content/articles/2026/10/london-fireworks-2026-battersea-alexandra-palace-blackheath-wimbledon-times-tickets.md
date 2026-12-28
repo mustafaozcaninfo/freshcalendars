@@ -111,6 +111,7 @@ assets:
     note: "Source: Merton Council; Lewisham Council; Battersea Park Fireworks (Enable LC); Alexandra Palace. Checked 29 Oct. 2026; times can change."
     description: "A one-page planner of the London Bonfire Night displays from 5 to 8 November 2026 with gates, fireworks times and ticket notes for each."
     alt: "Printable London fireworks planner for 5 to 8 November 2026 listing each display with gates and fireworks times."
+noindex: true
 ---
 
 **London's main organised Bonfire Night displays ran from Thursday 5 to Sunday 8 November 2026, and the first, at Wimbledon Park on Thursday 5 November, opened its gates and funfair at 5.15pm with the first fireworks show at 6.45pm**, according to Merton Council. The table below keeps every display from the organisers' own pages side by side as a record, and a one-page printable follows.

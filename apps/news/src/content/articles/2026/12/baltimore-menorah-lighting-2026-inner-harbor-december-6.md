@@ -88,6 +88,7 @@ internalLinks:
     label: "2026 holidays list"
 related: [hanukkah-2026-dates-calendar, national-menorah-lighting-2026-ellipse-december-6, philadelphia-menorah-lightings-2026-betsy-ross-house-franklin-square]
 draft: false
+noindex: true
 ---
 
 **The City of Baltimore lists the 16th Annual Inner Harbor Menorah Lighting for Sunday, Dec. 6, 2026, from 5 p.m. to 7 p.m. Eastern Time (ET) at McKeldin Plaza, 100 E. Pratt St.** The Mayor's Office of Community Affairs hosts it with Chabad of South Baltimore, and registration is on the city's event page.

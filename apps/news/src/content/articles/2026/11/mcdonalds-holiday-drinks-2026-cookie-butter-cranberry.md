@@ -111,6 +111,7 @@ downloads:
     png: "/news/downloads/mcdonalds-holiday-drinks-2026/mcdonalds-holiday-drinks-2026-fact-sheet.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **McDonald's holiday drinks for 2026 were set to arrive at participating U.S. restaurants on Tuesday, Nov. 3, according to Nation's Restaurant News and Dexerto.** The limited-time line has five drinks: a Cookie Butter Frappé, Latte and Iced Coffee, plus a Frosted Cranberry Splash made with Sprite and a Red Bull Frosted Cranberry Energizer. McDonald's had not posted the lineup on a page we could read, so every fact here comes from the newsrooms named in the text.

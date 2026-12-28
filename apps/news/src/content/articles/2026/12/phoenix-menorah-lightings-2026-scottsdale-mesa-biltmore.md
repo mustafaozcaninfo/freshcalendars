@@ -95,6 +95,7 @@ internalLinks:
     label: "2026 holidays list"
 related: [hanukkah-2026-dates-calendar, seattle-menorah-lightings-2026-volunteer-park-december-6, san-diego-menorah-lightings-2026-liberty-station-coronado]
 draft: false
+noindex: true
 ---
 
 **Scottsdale Quarter lists its Grand Menorah Lighting for Sunday, Dec. 6, 2026 from 5 to 7 p.m., and four more Phoenix-area lightings follow through Wednesday, Dec. 9, according to the hosts' own pages.** All times are Arizona time (Mountain Standard Time, MST), which does not change for daylight saving.

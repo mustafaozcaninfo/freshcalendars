@@ -85,6 +85,7 @@ internalLinks:
     label: "2026 holidays list"
 related: [hanukkah-2026-dates-calendar, philadelphia-menorah-lightings-2026-betsy-ross-house-franklin-square, how-to-play-dreidel-rules-printable-hanukkah-2026]
 draft: false
+noindex: true
 ---
 
 **The City of Pittsburgh lists a menorah lighting at the City-County Building on Tuesday, Dec. 8, 2026 at 5 p.m. Eastern Time (ET).** The City's page says Mayor Corey O'Connor and community leaders will light "the giant 12-foot Menorah." The night before, Chabad of Greenfield holds a public lighting and festival in Squirrel Hill.

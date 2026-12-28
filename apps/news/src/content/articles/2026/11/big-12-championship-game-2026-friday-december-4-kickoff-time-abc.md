@@ -116,6 +116,7 @@ downloads:
     png: "/news/downloads/big-12-championship-game-2026/big-12-championship-game-2026-watch-guide.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Texas Tech plays Utah in the 2026 Big 12 Championship Game on Friday, Dec. 4, 2026, kicking off at 7 p.m. CT (8 p.m. ET) on ABC from AT&T Stadium in Arlington, Texas, the Big 12 Conference said on Nov. 9, 2026, and both schools announced the matchup on Nov. 30.** ESPN's college football broadcast release of May 27, 2026 lists the same night: "The Big 12 gets the ABC action started on Friday, Dec. 4, at 8 p.m., live from AT&T Stadium in Arlington."

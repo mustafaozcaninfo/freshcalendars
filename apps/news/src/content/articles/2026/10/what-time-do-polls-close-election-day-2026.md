@@ -58,6 +58,7 @@ downloads:
     png: "/news/downloads/election-2026/poll-closing-times-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Polls closed on Tuesday, Nov. 3, 2026 between 6 p.m. and 1 a.m. Eastern Time, depending on the state.** Most of Indiana and Kentucky closed first, at 6 p.m. Eastern, and the Aleutian Islands of Alaska closed last. Because clocks fell back on Sunday, Nov. 1, the whole country was on standard time on Election Day.

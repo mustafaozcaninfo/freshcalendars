@@ -133,6 +133,7 @@ downloads:
     pdf: "/news/downloads/california-election-results-2026-polls-close-8-p-m-pt-when-the-count-ends/california-election-results-timeline-2026-ink.pdf"
     png: "/news/downloads/california-election-results-2026-polls-close-8-p-m-pt-when-the-count-ends/california-election-results-timeline-2026-ink.png"
     pages: 1
+noindex: true
 ---
 
 **California polls closed at 8 p.m. Pacific Time (PT) on Tuesday, Nov. 3, 2026, which is 11 p.m. Eastern Time (ET), and the California Secretary of State's Election Results website began posting results after that.** The count did not end that night. Counties have until Thu., Dec. 3 to complete the canvass, and the Secretary of State must certify the statewide vote by Fri., Dec. 11, according to the state's official election calendar.

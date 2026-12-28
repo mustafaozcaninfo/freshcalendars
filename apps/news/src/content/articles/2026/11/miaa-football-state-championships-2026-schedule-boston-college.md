@@ -96,6 +96,7 @@ downloads:
     png: "/news/downloads/miaa-football-championships-2026/miaa-football-championships-2026-game-schedule.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The Massachusetts Interscholastic Athletic Association (MIAA) will play its eight 2026 football championships from Friday, Dec. 4, to Sunday, Dec. 6, and Boston College's Alumni Stadium hosts four of them.** The MIAA posted the schedule on Nov. 23, 2026. Games are Division 1 to Division 8, every kickoff is Eastern Time (ET), and all eight are streamed live on the National Federation of State High School Associations (NFHS) Network. The table gives each game by day, time, matchup and stadium.

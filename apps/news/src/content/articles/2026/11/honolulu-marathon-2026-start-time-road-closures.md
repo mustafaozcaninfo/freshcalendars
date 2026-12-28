@@ -127,6 +127,7 @@ downloads:
     png: "/news/downloads/honolulu-marathon-2026/honolulu-marathon-2026-weekend-guide.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 The Honolulu Marathon starts at 5:00 a.m. Hawaii-Aleutian Standard Time (HST) on Sunday, Dec. 13, 2026, which is 10 a.m. ET, and the Honolulu Marathon Association says all start groups go at 5:00 a.m. The start is on Ala Moana Boulevard at the Queen Street Extension and the finish is in Kapiolani Park. There is no cut-off time.

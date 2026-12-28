@@ -94,6 +94,7 @@ downloads:
     png: "/news/downloads/nba-2026-27/nba-games-today-november-1-2026-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **There were 4 National Basketball Association (NBA) games on Sunday, Nov. 1, 2026, with the first tip-off at 3:30 p.m. Eastern Time (ET) and the last at 9:00 p.m. ET, per the NBA.com games page.** They were the first NBA games after U.S. clocks fell back. NBA.com listed no national TV for any of them; all four were on NBA League Pass.

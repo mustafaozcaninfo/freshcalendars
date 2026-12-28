@@ -104,6 +104,7 @@ downloads:
     png: "/news/downloads/fa-cup-second-round-2026/fa-cup-second-round-draw-dates-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 The Football Association (The FA) made the Emirates FA Cup second round proper draw on Monday, Nov. 9, 2026, and 20 ties were drawn for the weekend of Saturday, Dec. 5. Eight of them are live on Turner Network Television (TNT) Sports and HBO Max, two also on BBC Two. The third round draw follows on Monday, Dec. 7, before the Guiseley v Notts County tie.

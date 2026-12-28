@@ -112,6 +112,7 @@ downloads:
     png: "/news/downloads/native-american-heritage-2026/native-american-heritage-month-2026-learning-checklist-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The Native American Heritage Month 2026 theme is "250 Years and Beyond: Building a culture of service in Indian Country," set by the Bureau of Indian Affairs (BIA), and the month runs from Sunday, Nov. 1 to Monday, Nov. 30.** Below: the events the federal Native American Heritage Month website lists, nine books from NYC Public Schools, classroom and library ideas, and a free printable checklist.

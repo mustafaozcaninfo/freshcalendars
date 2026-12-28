@@ -104,6 +104,7 @@ internalLinks:
     label: "November 2026 printable calendar"
 related: [black-friday-2026-ad-tracker-walmart-target-best-buy, black-friday-2026-price-adjustment-policies, black-friday-2026-store-hours-walmart-target-best-buy]
 draft: false
+noindex: true
 ---
 
 Of Target, Walmart and Best Buy, only Best Buy matches a competitor's price, and its [Price Match Guarantee](https://www.bestbuy.com/site/help-topics/price-match-guarantee/pcmcat290300050002.c?id=pcmcat290300050002), effective Oct. 30, 2026, excludes Black Friday pricing and competitor prices from the Thursday before Thanksgiving through the Monday after. Walmart and Target match only their own prices. We read the Best Buy policy on the retailer's own site on Oct. 30, 2026, and the Walmart, Target and Amazon pages again on Nov. 14, 2026. Amazon says it does not offer price matching compensation.

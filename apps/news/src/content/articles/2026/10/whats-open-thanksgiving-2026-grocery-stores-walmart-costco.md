@@ -181,6 +181,7 @@ downloads:
     png: "/news/downloads/thanksgiving-2026/thanksgiving-2026-open-closed-stores.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Big-box and warehouse chains that have posted 2026 hours are closed on Thanksgiving, Thursday, Nov. 26, 2026, while Walgreens, Kroger and many Whole Foods stores open.** Walmart, Costco, Target, Best Buy, Home Depot and Lowe's have confirmed closed doors. Walgreens says all of its nearly 8,000 stores open, and Whole Foods Market says many of its stores open with modified hours. Kroger stores open too, most with an early close. This page covers Thanksgiving Day itself; for the morning after, see our [Black Friday 2026 store hours](/news/black-friday-2026-store-hours-walmart-target-best-buy/).

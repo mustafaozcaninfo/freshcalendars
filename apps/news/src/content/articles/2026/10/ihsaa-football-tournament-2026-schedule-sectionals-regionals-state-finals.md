@@ -99,6 +99,7 @@ downloads:
     png: "/news/downloads/ihsaa-football-2026/ihsaa-football-tournament-2026-tracker-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The Indiana High School Athletic Association (IHSAA) played its football regionals on Friday, Nov. 13, 2026; semi-states are next, on Friday, Nov. 20, with a 7 p.m. local-time kickoff unless the host school sets another time, and the state finals are Nov. 27-28 at Lucas Oil Stadium in Indianapolis.** The IHSAA's 2026-27 State Tournament Series page lists every round from Oct. 23 to Nov. 28. Below: the round-by-round dates, state final kickoff times in Eastern and Central Time, ticket prices and where to stream.

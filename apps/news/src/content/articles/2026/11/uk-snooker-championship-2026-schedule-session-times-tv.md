@@ -104,6 +104,7 @@ assets:
     description: "A one-page UK Snooker Championship 2026 session sheet for Nov. 28 to Dec. 6 with GMT, ET, CT and PT times and a line for your picks each day."
     alt: "UK Snooker Championship 2026 session sheet with two sessions a day in four time zones and a picks line"
 draft: false
+noindex: true
 ---
 
 **The UK Championship snooker runs from Saturday, Nov. 28 to Sunday, Dec. 6, 2026 at the York Barbican in York, England, with a 13:00 and a 19:00 session each day, according to the venue's event page.** The event started today, Saturday, Nov. 28. York is on Greenwich Mean Time (GMT) then, so the opening session is 8 a.m. Eastern Time (ET) and the evening session is 2 p.m. ET. The table below converts all 18 sessions for four U.S. time zones. The venue page says the event is shown on BBC, Turner Network Television (TNT) Sports and World Snooker Tour (WST) Play; the venue lists the Round 1 matches for Nov. 28 to Dec. 1, with each of the top 16 facing a qualifier; the rounds after that, prize money and the channel for each session are not yet announced.

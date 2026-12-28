@@ -94,6 +94,7 @@ assets:
     note: "Source: Orthodox Church in America; United States Conference of Catholic Bishops; Omroep Brabant; St. Nicholas Center. Weekdays computed."
     description: "A one-page St. Nicholas 2026 checklist with the Nov. 14 Sinterklaas arrival, the Dec. 5 eve, the Dec. 6 feast and a shoe-night list."
     alt: "St. Nicholas 2026 checklist with tick boxes for Nov. 14, Dec. 5, Dec. 6 and a shoe-night list"
+noindex: true
 ---
 
 **St. Nicholas Day 2026 is Sunday, Dec. 6, and the eve is Saturday, Dec. 5.** The Orthodox Church in America (OCA) gives the calendar date for Saint Nicholas the Wonderworker as Sunday, December 6, 2026. The same day is the Second Sunday of Advent, which changes how the U.S. Catholic calendar treats it. The national Sinterklaas arrival in the Netherlands took place on Saturday, Nov. 14, which starts the Sinterklaas season ahead of the eve.

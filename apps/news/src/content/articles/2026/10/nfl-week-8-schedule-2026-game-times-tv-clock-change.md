@@ -101,6 +101,7 @@ downloads:
     png: "/news/downloads/nfl-week-8-2026/nfl-week-8-schedule-2026-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The National Football League (NFL) played 14 Week 8 games from Thursday, Oct. 29 to Monday, Nov. 2, 2026, with Sunday kickoffs from 1:00 p.m. Eastern Time (ET), and all 14 were final, according to NFL.com.** Thursday's game came before the U.S. clock change and the Sunday and Monday games came after it, so the same Eastern kickoff landed at different local times. Below: the final scores, every game in seven time zones, the networks and a one-page printable. Week 9 followed: see our [NFL Week 9 schedule and pick'em sheet](/news/nfl-week-9-schedule-2026-printable-pick-em-sheet-game-times/).

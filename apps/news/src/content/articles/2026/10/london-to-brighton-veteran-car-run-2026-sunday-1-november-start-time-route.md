@@ -120,6 +120,7 @@ assets:
     inkSaver: true
     description: "A one-page weekend timetable for the London to Brighton Veteran Car Run: Pall Mall on 31 Oct 2026, the Hyde Park start and the Brighton finish on 1 Nov."
     alt: "Printable timetable for the London to Brighton Veteran Car Run weekend, 31 October and 1 November 2026."
+noindex: true
 ---
 
 **The RM Sotheby's London to Brighton Veteran Car Run set off from Hyde Park at 6.53am on Sunday 1 November 2026, and of 396 pre-1905 vehicles flagged away, 349 completed the 60-mile run to Madeira Drive in Brighton, the Royal Automobile Club said.** All times here are Greenwich Mean Time (GMT), the UK time since clocks went back on 25 October 2026.

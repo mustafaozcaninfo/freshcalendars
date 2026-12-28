@@ -111,6 +111,7 @@ assets:
     description: "A one-page 2026 Gold Glove winners sheet by league and position, with the Platinum Glove and November MLB awards winners and the Silver Slugger date."
     alt: "Printable 2026 Gold Glove winners by league and position with the Platinum Glove and November MLB awards winners"
 draft: false
+noindex: true
 ---
 
 The 2026 Rawlings Gold Glove Award winners were announced Sunday, Nov. 1, 2026, on ESPN, according to MLB.com. Each league has 10 winners, one at each position. Below are the full list by league and position, how the winners are chosen, the Platinum Glove winners and the other Major League Baseball (MLB) awards winners of November.

@@ -116,6 +116,7 @@ internalLinks:
     label: "Printable weekly calendar"
 related: [thanksgiving-printables-2026-place-cards-kids-table-activities, thanksgiving-dinner-cost-2026-farm-bureau-survey-turkey-price, christmas-dinner-2026-planner-cooking-timeline-printable]
 draft: false
+noindex: true
 ---
 
 **Thanksgiving Day in the United States is Thursday, Nov. 26, 2026, and the simplest rule for buying the bird is about one pound of turkey per guest.** That figure comes from the U.S. Department of Agriculture (USDA) Food Safety and Inspection Service (FSIS). The plan below counts backward from dinner so each step lands on a real date, from the guest list to the last of the leftovers on Monday, Nov. 30.

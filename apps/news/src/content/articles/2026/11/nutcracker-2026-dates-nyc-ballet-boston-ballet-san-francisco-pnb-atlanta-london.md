@@ -111,6 +111,7 @@ assets:
     note: "Source: each company's official website, read in early November 2026. Check the company's site for performance times."
     description: "A one-page list of the 2026 Nutcracker opening and closing dates for seven ballet companies in the United States and London, ordered by opening date."
     alt: "Printable list of 2026 Nutcracker opening dates for seven ballet companies, ordered by opening date."
+noindex: true
 ---
 
 **New York City Ballet, Boston Ballet and Pacific Northwest Ballet (PNB) all open The Nutcracker on Friday, Nov. 27, 2026, the day after Thanksgiving**, according to each company's own website, read on Nov. 1 and again on Nov. 14, 2026. San Francisco Ballet opens Friday, Dec. 4, Atlanta Ballet opens Saturday, Dec. 5, and two London companies list December starts. The table below puts all seven side by side, and a one-page printable lists them by opening date.

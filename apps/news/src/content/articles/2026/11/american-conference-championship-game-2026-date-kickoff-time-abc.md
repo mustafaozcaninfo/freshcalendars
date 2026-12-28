@@ -98,6 +98,7 @@ internalLinks:
     label: "November 2026 printable calendar"
 related: [mac-championship-game-2026-date-kickoff-time-ford-field, college-football-conference-championship-games-2026-schedule-times-tv, college-football-playoff-rankings-2026-schedule-dates-times]
 draft: false
+noindex: true
 ---
 
 **North Texas plays at the University of Texas at San Antonio (UTSA) in the American Conference Football Championship Game on Saturday, Dec. 5, 2026, at 8 p.m. ET on ABC, according to the conference.** Its release says the game is "on Saturday, Dec. 5 at 7 p.m. CT/8 p.m. ET on ABC at the Alamodome." UTSA confirms: "UTSA will host North Texas" in the title game "on Saturday, Dec. 5, at the Alamodome," with kickoff at 7 p.m. on ABC. Searchers may know the league as the American Athletic Conference (AAC); the conference now publishes as the American Conference.

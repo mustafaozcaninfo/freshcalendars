@@ -86,6 +86,7 @@ assets:
         - { start: "2026-12-03T17:00-05:00", title: "Event begins", detail: "Stage acts from 5:20 p.m. to 7:30 p.m.", airing: live, src: 1, quote: "December 3, 2026, 5-8pm" }
         - { start: "2026-12-03T20:00-05:00", title: "Fireworks", airing: live, src: 1, quote: ["December 3, 2026, 5-8pm", "fireworks will go off at 8pm"] }
         - { start: "2026-12-03T20:15-05:00", title: "Last call at bars", airing: live, src: 1, quote: ["December 3, 2026, 5-8pm", "*Last call at bars will be 8:15pm"] }
+noindex: true
 ---
 
 **Baltimore's Monument Lighting is Thursday, Dec. 3, 2026, from 5 p.m. to 8 p.m. ET at Mount Vernon Place, with fireworks at 8 p.m.**, according to the Mount Vernon Place Conservancy. The Conservancy says the event is in its 55th year and calls it the unofficial opening of the holiday season in Baltimore. Mark it on the [December 2026 printable calendar](/december-calendars.html), and see the [November 2026 printable calendar](/november-calendars.html) for the weeks before.

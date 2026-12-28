@@ -79,6 +79,7 @@ internalLinks:
     label: "2026 holidays list"
 related: [hanukkah-2026-dates-calendar, national-menorah-lighting-2026-ellipse-december-6, atlanta-menorah-lightings-2026-decatur-marietta-kennesaw-acworth]
 draft: false
+noindex: true
 ---
 
 **The Charlotte menorah lighting is Sunday, Dec. 6, 2026 at 5 p.m. Eastern Time (ET) at Truist Center Plaza, free, according to the Chanukah Festival page of Chabad of North Carolina, the organizer.** The date is the third night of Chanukah. A second lighting is listed at Birkdale Village in Huntersville at 4:30 p.m. the same day.

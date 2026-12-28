@@ -95,6 +95,7 @@ downloads:
     pages: 1
 related: [college-basketball-opening-night-2026-top-25-games-times-tv-champions-classic, feast-week-2026-college-basketball-tournaments-dates-maui-battle-4-atlantis-players-era, acc-sec-challenge-2026-schedule-times-tv]
 draft: false
+noindex: true
 ---
 
 **The Jimmy V Classic 2026 is Tuesday, Dec. 8 at Madison Square Garden in New York, with Alabama vs. Houston at 6:30 p.m. Eastern Time (ET) and Georgia vs. Duke at 9 p.m. ET, both on ESPN, according to ESPN Events.** Below: both games in ET, Central, Mountain and Pacific time, what the ranks mean, the 2025 results and a one-page viewing card.

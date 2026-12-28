@@ -114,6 +114,7 @@ downloads:
     png: "/news/downloads/canada-half-mast-days-2026-27/canada-half-mast-days-2026-27-a4.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Flags on federal buildings in Canada, including the Peace Tower, are half-masted from sunrise to sunset on Sunday, Dec. 6, 2026, for the National Day of Remembrance and Action on Violence Against Women.** Canadian Heritage lists the day among its Special Days in "Rules for half-masting the National Flag of Canada". Its half-masting notices page now carries the Dec. 6, 2026 notice, "Notice of half-masting: National Day of Remembrance and Action on Violence Against Women", for "All Government of Canada buildings and establishments across the country, including the Peace Tower in Ottawa", with the masting period "From sunrise to sunset on December 6, 2026" (read Nov. 30, 2026).

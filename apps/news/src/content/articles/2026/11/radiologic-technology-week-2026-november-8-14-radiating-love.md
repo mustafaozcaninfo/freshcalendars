@@ -92,6 +92,7 @@ downloads:
     png: "/news/downloads/radiologic-technology-week-2026/radiologic-technology-week-2026-planner.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **National Radiologic Technology Week (NRTW) 2026 runs Nov. 8-14,** with the theme "Radiating Love," according to the American Society of Radiologic Technologists (ASRT). Below are what the theme honors, the anniversary the week marks, a day-by-day planner with our own suggestions and a free one-page sheet.

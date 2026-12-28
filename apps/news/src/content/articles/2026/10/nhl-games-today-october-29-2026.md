@@ -86,6 +86,7 @@ downloads:
     png: "/news/downloads/nhl-2026-27/nhl-games-today-october-29-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **There were 11 National Hockey League (NHL) games on Thursday, Oct. 29, 2026, with the first puck drops at 7:00 p.m. Eastern Time (ET) and the last three at 10:00 p.m. ET, per the NHL's own schedule data.** Two of them streamed nationally on ESPN+, Hulu and Disney+: the Chicago Blackhawks at the Detroit Red Wings and the Buffalo Sabres at the Anaheim Ducks.

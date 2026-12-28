@@ -105,6 +105,7 @@ internalLinks:
     label: "When is Halloween?"
 related: [halloween-2026-what-day-trick-or-treating-start, halloween-2026-saturday-sunset-trick-or-treat-times, day-of-the-dead-2026-dia-de-los-muertos-dates]
 draft: false
+noindex: true
 ---
 
 **A nonalcoholic witches' brew punch that makes about 13 cups, or 10 to 12 servings, takes 10 minutes to mix, and Halloween 2026 fell on Saturday, Oct. 31.** Halloween 2027 is Sunday, Oct. 31. The color comes from cranberry juice, berries and citrus, and the fizz from soda or sparkling water. Pour it into a black cauldron-style bowl, add gummy worms or frozen berry "eyeballs," and light the outside of the bowl for the bubbling look.

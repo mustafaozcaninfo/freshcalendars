@@ -112,6 +112,7 @@ downloads:
     png: "/news/downloads/breeders-cup-2026/breeders-cup-2026-race-tracker.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Sovereignty won the 2026 Longines Breeders' Cup Classic at Keeneland Race Course in Lexington, Ky., on Saturday, Oct. 31, beating The Puma by 1 3/4 lengths under jockey Junior Alvarado for trainer Bill Mott, LEX18 and NBC Sports reported.** The $7 million race closed two days and 14 Championship races. All 14 winners are below, followed by the post times and TV windows the races ran to and the printable race tracker.

@@ -129,6 +129,7 @@ downloads:
     png: "/news/downloads/dallas-marathon-2026/dallas-marathon-2026-weekend-guide.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 The Dallas Marathon starts at 8:00 a.m. Central on Sunday, Dec. 13, 2026, which is 9 a.m. ET, according to the race's own site, dallasmarathon.com. The Full (26.2 miles), Half Marathon (13.1), Half Marathon Walk and 50K Ultra Marathon (31 miles) all start at Dallas City Hall Plaza, and the relay start is also 8:00 a.m.

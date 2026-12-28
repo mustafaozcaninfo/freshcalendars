@@ -192,6 +192,7 @@ downloads:
     png: "/news/downloads/election-2026/voting-plan-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 <p class="callout"><b>Voting has ended. Election Day was Tuesday, Nov. 3, 2026, and Texas early voting ran Oct. 19 to Oct. 30.</b> This guide now covers where each state posts official results, when counties and states certify the count, which states hold a runoff, and how to look up your sample ballot for your records or a runoff.</p>

@@ -127,6 +127,7 @@ downloads:
     pdf: "/news/downloads/sports-tv-2026/sports-on-tv-sunday-november-29-2026.pdf"
     png: "/news/downloads/sports-tv-2026/sports-on-tv-sunday-november-29-2026.png"
     pages: 2
+noindex: true
 ---
 
 **Sunday, Nov. 29, 2026 has 30 sports events on our list, from Everton v Liverpool at 7 a.m. Eastern Time (ET) to Timberwolves at Kings at 9 p.m. ET, with Sunday Night Football, Raiders at Browns, at 8:20 p.m. ET on NBC, according to NFL.com.** The rest of the list is nine more NFL games, nine more National Basketball Association (NBA) games, two National Hockey League (NHL) games, five more Premier League matches, the Formula 1 Qatar Grand Prix and the Davis Cup Final. The table below puts them in time order with the channel.

@@ -99,6 +99,7 @@ downloads:
     png: "/news/downloads/chicken-sandwich-day-2026/chicken-sandwich-day-2026-jollibee-offer-facts.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **National Fried Chicken Sandwich Day, also called National Chicken Sandwich Day, falls on November 9 every year, according to Jollibee USA, and on Monday, Nov. 9, 2026, Jollibee Rewards members got a Buy One, Get One (BOGO) chicken sandwich, Original or Spicy.** The company's own page calls it a "one-day-only perk" that is "valid online and in-store." It gave no hours.

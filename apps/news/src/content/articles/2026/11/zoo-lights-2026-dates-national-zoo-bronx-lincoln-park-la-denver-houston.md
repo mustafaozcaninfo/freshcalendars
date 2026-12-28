@@ -143,6 +143,7 @@ assets:
     note: "Source: each venue's official website, checked Oct. 31, 2026."
     description: "A one-page list of the 2026 opening and closing dates for 12 zoo and garden holiday light shows, with a Done column."
     alt: "Printable list of 2026 zoo lights opening and closing dates for 12 holiday light shows in the United States."
+noindex: true
 ---
 
 **The first holiday light show on our list opens Saturday, Nov. 14, 2026, at Atlanta Botanical Garden, which is a garden, not a zoo, and most of the zoo shows open Nov. 19-21 and run to Sunday, Jan. 3, 2027**, according to each venue's own website, checked Oct. 31, 2026. The table below covers 12 shows with opening and closing dates, closed nights, hours and the prices the venues publish. A one-page printable lists every opening and closing date.

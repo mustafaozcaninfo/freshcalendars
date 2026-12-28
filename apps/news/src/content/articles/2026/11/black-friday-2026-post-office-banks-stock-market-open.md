@@ -115,6 +115,7 @@ downloads:
     png: "/news/downloads/black-friday-2026/thanksgiving-week-open-or-closed-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Black Friday, Friday, Nov. 27, 2026, is not on the U.S. Postal Service (USPS) list of 2026 postal holidays, and the New York Stock Exchange (NYSE) and Nasdaq both close early at 1:00 p.m. Eastern Time (ET).** The USPS list names Thursday, Nov. 26, Thanksgiving Day, as the holiday with no mail service. This story covers the Friday after: mail, federal offices, banks, stocks and bonds, side by side with Thanksgiving Day. For store hours, see [Black Friday 2026 store hours](/news/black-friday-2026-store-hours-walmart-target-best-buy/).

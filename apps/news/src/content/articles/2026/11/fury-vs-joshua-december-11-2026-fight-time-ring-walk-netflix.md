@@ -120,6 +120,7 @@ downloads:
     png: "/news/downloads/fury-vs-joshua-2026/fury-vs-joshua-watch-guide-ring-walk-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Netflix says the Fury vs Joshua prelims start at 3 p.m. Eastern Time (ET) and the main card begins at 6 p.m. ET on Friday, Dec. 11, 2026, at Principality Stadium in Cardiff, Wales, with the main card only on Netflix.** Netflix Tudum, updated Dec. 10, 2026, gives the same times as 12 p.m. and 3 p.m. Pacific Time (PT), and 8 p.m. and 11 p.m. in the UK. Netflix has not announced a ring-walk time. The Press Association (PA), in a report carried by ESPN on Oct. 7, said the ring walk is planned for around 1 a.m. in Cardiff, about 8 p.m. ET on Friday by our conversion. That is a reported plan, not a Netflix time.

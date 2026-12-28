@@ -3,6 +3,7 @@ title: "Are Banks Open New Year's Day 2027? Closed Fri., Jan. 1"
 description: "New Year's Day 2027 is Friday, Jan. 1, a federal holiday. A table of mail, banks, markets and stores for Dec. 31 and Jan. 1."
 type: news
 publishedAt: "2026-10-30T15:49:00-04:00"
+featuredUntil: "2027-01-01T23:00:00-05:00"
 updatedAt: "2026-12-26T11:23:00-05:00"
 authors: [christina-gerland]
 category: holidays

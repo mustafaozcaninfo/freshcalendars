@@ -102,6 +102,7 @@ assets:
     description: "A one-page Tokyo 2026 Toray Pan Pacific Open results sheet: the quarterfinals, semifinals and final, with the semifinal start time in Japan and U.S. Eastern Time."
     alt: "Tokyo 2026 Toray Pan Pacific Open results sheet with the quarterfinal, semifinal and final scores"
 draft: false
+noindex: true
 ---
 
 **Diana Shnaider won the Toray Pan Pacific Open in Tokyo, beating Leylah Fernandez 6-4, 5-7, 6-2 in the final on Sunday, Nov. 1, 2026, according to the Women's Tennis Association (WTA).** It was the seed 3's sixth career title and her first of the 2026 season. Fernandez reached the final with a 7-5, 6-3 win over lucky loser Kamilla Rakhimova, and Shnaider beat wild card Mia Pohankova 6-4, 7-6(9) in the Saturday, Oct. 31 semifinals. The WTA 500 tournament ran Oct. 26 to Nov. 1 on outdoor hard courts at Ariake Coliseum. Times on the WTA order of play were Japan Standard Time (JST), which was 14 hours ahead of Eastern Time (ET) after U.S. clocks fell back on Nov. 1.

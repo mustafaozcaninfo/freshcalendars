@@ -91,6 +91,7 @@ downloads:
     png: "/news/downloads/mexico-city-day-of-the-dead-2026/mexico-city-day-of-the-dead-2026-schedule.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The Mexico City Day of the Dead parade was Saturday, Oct. 31, 2026, at 2 p.m. Mexico City time (4 p.m. Eastern Time (ET)), and it ran along Avenida Paseo de la Reforma to the Zócalo, according to the Mexico City government's tourism site.** The page calls it the Gran Desfile de Día de Muertos. It gave no end time. The Mexico City government reported 1.6 million attendees, according to Infobae and Quadratín México. Below: the time in U.S. and U.K. zones, the route, the other events through Nov. 2 and what was not announced. The Zócalo ofrenda and the San Andrés Mixquic nights ran through Monday, Nov. 2.

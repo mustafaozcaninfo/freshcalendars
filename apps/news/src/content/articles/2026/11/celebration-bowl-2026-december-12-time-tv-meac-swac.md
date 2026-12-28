@@ -151,6 +151,7 @@ internalLinks:
     label: "printable weekly calendar"
 related: [swac-championship-game-2026-date-kickoff-time-tv, college-football-bowl-schedule-2026-27-dates-times-tv-cfp, college-football-conference-championship-games-2026-schedule-times-tv]
 draft: false
+noindex: true
 ---
 
 **Prairie View A&M plays South Carolina State in the 2026 Cricket Celebration Bowl on Saturday, Dec. 12, at noon ET on ABC at Mercedes-Benz Stadium in Atlanta, South Carolina State Athletics said Dec. 6, 2026.** It is the 11th edition of the game between historically Black colleges and universities (HBCU). Below: kickoff in every U.S. time zone, the dates that lead to it, all 10 results since 2015 and a one-page game-day sheet.

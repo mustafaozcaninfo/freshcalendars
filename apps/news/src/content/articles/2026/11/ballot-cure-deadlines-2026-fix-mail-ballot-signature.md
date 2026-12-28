@@ -116,6 +116,7 @@ downloads:
     pdf: "/news/downloads/ballot-cure-deadlines-2026-fix-mail-ballot-signature/ballot-cure-deadlines-2026.pdf"
     png: "/news/downloads/ballot-cure-deadlines-2026-fix-mail-ballot-signature/ballot-cure-deadlines-2026.png"
     pages: 1
+noindex: true
 ---
 
 **If your mail ballot has a signature problem, some states give you days after Election Day on Nov. 3, 2026 to fix it: Florida's window ran until 5 p.m. Thu., Nov. 5 and Oregon's runs until Tue., Nov. 24, according to each state's statute or Secretary of State.** This is called curing. The table below turns each state's written rule into a 2026 calendar date, with the weekday checked. Other states are not confirmed here; check your county election office.

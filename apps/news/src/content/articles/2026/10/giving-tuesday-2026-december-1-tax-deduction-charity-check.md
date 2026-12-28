@@ -122,6 +122,7 @@ assets:
             - "Watch for spoofed caller ID on calls asking for money"
             - "Pay by credit card or check"
             - "Keep your receipts and ask a tax professional what you need"
+noindex: true
 ---
 
 GivingTuesday 2026 falls on **Tuesday, Dec. 1**, according to GivingTuesday, and a new rule from the Internal Revenue Service (IRS) applies to it: beginning with tax year 2026, people who do not itemize may deduct up to $1,000 of cash gifts to eligible charities. From Saturday, Nov. 28, 2026, the day is 3 days away. The Federal Trade Commission (FTC) steps for checking a charity and a one-page printable checklist follow.

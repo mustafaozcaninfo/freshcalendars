@@ -126,6 +126,7 @@ downloads:
     png: "/news/downloads/mnf-2026/mnf-schedule-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The Chicago Bears beat the Seattle Seahawks 34-17 on Monday Night Football (MNF) on Mon., Nov. 2, 2026, at Lumen Field in Seattle, per the National Football League (NFL) schedule and the Bears' game recap.** Kickoff was at 8:15 p.m. Eastern Time (ET) on ESPN. The win moved the Bears to 6-2 and the Seahawks to 4-4, per NFL.com standings.

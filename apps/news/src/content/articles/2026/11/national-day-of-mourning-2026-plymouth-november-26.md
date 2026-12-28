@@ -94,6 +94,7 @@ downloads:
     png: "/news/downloads/national-day-of-mourning-2026/national-day-of-mourning-2026-watch-guide.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The National Day of Mourning 2026 is Thursday, Nov. 26, Thanksgiving Day, at 12:00 noon Eastern Time (ET) on Cole's Hill in Plymouth, Massachusetts, according to the organizer, United American Indians of New England (UAINE).** UAINE says the event will be livestreamed from Plymouth. Our free one-page printable, the National Day of Mourning 2026 Watch Guide, is further down this page.

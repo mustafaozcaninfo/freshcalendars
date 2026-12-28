@@ -129,6 +129,7 @@ downloads:
     pdf: "/news/downloads/sports-tv-2026/sports-on-tv-wednesday-december-2-2026.pdf"
     png: "/news/downloads/sports-tv-2026/sports-on-tv-wednesday-december-2-2026.png"
     pages: 2
+noindex: true
 ---
 
 **Wednesday, Dec. 2, 2026 has 33 events on our list, led by night two of the Southeastern Conference (SEC) and Atlantic Coast Conference (ACC) Men's Challenge on ESPN networks: Kentucky at Virginia, 7:15 p.m. ET, ESPN, per ESPN Press Room.**

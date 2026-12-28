@@ -101,6 +101,7 @@ assets:
       - ["Tue., Dec. 15", "Book for Tue., Dec. 22"]
       - ["Wed., Dec. 16", "Book for Wed., Dec. 23"]
       - ["Thu., Dec. 17", "Book for Thu., Dec. 24"]
+noindex: true
 ---
 
 **Macy's says free Santaland reservations at Herald Square became available beginning Friday, Nov. 20, 2026**, and are "released seven days before each visit date on a rolling basis," according to the Macy's, Inc. release of Oct. 22, 2026. By our arithmetic from that rule, the first bookable visit date was Friday, Nov. 27, and the calendar below lists when each date opens through Dec. 24. A printable keeps it on one page.
