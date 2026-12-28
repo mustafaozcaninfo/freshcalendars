@@ -97,7 +97,7 @@ internalLinks:
     label: "When is Christmas?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [cracker-barrel-holiday-menu-2026-thanksgiving-heat-and-serve, whole-foods-christmas-dinner-2026-order-by-december-22, christmas-dinner-2026-planner-cooking-timeline-printable]
+related: [cracker-barrel-holiday-menu-2026-thanksgiving-heat-and-serve, cracker-barrel-new-years-2027-pancakes-black-eyed-peas-hours, christmas-dinner-2026-planner-cooking-timeline-printable]
 downloads:
   - group: "Cracker Barrel Christmas 2026 Heat & Serve Pickup Calendar printables"
     title: "Cracker Barrel Christmas 2026 Heat & Serve Pickup Calendar"
