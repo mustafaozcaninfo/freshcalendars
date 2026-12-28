@@ -5,8 +5,8 @@ type: news
 dateline: "London"
 publishedAt: "2026-12-27T19:03:00-05:00"
 updatedAt: "2026-12-27T19:03:00-05:00"
-authors: [christina-gerland]
-category: uk-canada
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["wetherspoons menu 2027 prices pdf", "wetherspoon menu prices", "wetherspoons breakfast price", "wetherspoon menu pdf"]
 assets:
   overlay: true

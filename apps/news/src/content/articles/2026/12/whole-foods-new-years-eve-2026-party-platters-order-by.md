@@ -4,8 +4,8 @@ description: "Order Whole Foods platters 48 hours ahead: Tue., Dec. 29 for a Dec
 type: news
 publishedAt: "2026-12-23T06:00:00-05:00"
 updatedAt: "2026-12-23T06:00:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["whole foods party platters new years eve", "whole foods catering new years eve 2026", "whole foods shrimp platter price", "whole foods catering order deadline"]
 assets:
   overlay: true

@@ -229,6 +229,7 @@ html.news[data-theme=dark] [data-cat="sky-events"]{--cat:#aaa5e7}
 html.news[data-theme=dark] [data-cat="puzzles"]{--cat:#bd9eee}
 html.news[data-theme=dark] [data-cat="entertainment"]{--cat:#d599db}
 html.news[data-theme=dark] [data-cat="retail-dates"]{--cat:#e297b6}
+html.news[data-theme=dark] [data-cat="food-menus"]{--cat:#e8b27a}
 html.news[data-theme=dark] [data-cat="gaming-tech"]{--cat:#acb2bc}
 html.news[data-theme=dark] [data-cat=uk-canada]{--cat:#d9b3c6}
 html[data-theme=dark] .ad-unit{background:var(--surface-soft)}

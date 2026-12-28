@@ -4,8 +4,8 @@ description: "Red Robin's holiday drinks run through Jan. 3, 2027, per its Nov. 
 type: news
 publishedAt: "2026-11-19T06:10:00-05:00"
 updatedAt: "2026-11-19T06:10:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["red robin holiday menu 2026", "red robin oreo candy cane milkshake 2026", "red robin peppermint espresso martini", "red robin gift card bonus 2026"]
 dateline: "Englewood, Colo."
 assets:

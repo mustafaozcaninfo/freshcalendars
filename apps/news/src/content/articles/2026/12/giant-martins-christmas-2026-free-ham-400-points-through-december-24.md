@@ -4,8 +4,8 @@ description: "Giant and Martin's card holders could redeem 400 Choice points for
 type: news
 publishedAt: "2026-12-18T20:50:00-05:00"
 updatedAt: "2026-12-25T03:59:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["giant free ham 2026", "giant christmas eve hours 2026", "martin's free ham", "giant choice points free ham"]
 assets:
   overlay: true

@@ -4,8 +4,8 @@ description: "Panera's 2026 holiday menu arrived the week of Nov. 5 with Pepperm
 type: news
 publishedAt: "2026-11-05T23:30:00-05:00"
 updatedAt: "2026-11-14T01:15:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["panera holiday menu 2026", "panera peppermint white mocha", "panera snowman cup 2026", "peet's holiday menu 2026"]
 dateline: "Boston"
 assets:

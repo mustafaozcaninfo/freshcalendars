@@ -5,8 +5,8 @@ type: news
 dateline: "London"
 publishedAt: "2026-11-22T06:00:00-05:00"
 updatedAt: "2026-11-22T06:00:00-05:00"
-authors: [christina-gerland]
-category: uk-canada
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["harvester christmas menu 2026", "harvester christmas day 2026 price", "harvester christmas day menu", "harvester festive menu 2026", "harvester christmas deposit"]
 assets:
   overlay: true

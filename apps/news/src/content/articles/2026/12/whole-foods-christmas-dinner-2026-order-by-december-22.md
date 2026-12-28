@@ -4,8 +4,8 @@ description: "The Dec. 22 order-by date for Whole Foods Christmas catering has p
 type: news
 publishedAt: "2026-12-02T14:40:00-05:00"
 updatedAt: "2026-12-23T05:30:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["whole foods christmas dinner 2026", "whole foods christmas catering order deadline", "whole foods prime rib meal price", "whole foods holiday meals 2026"]
 assets:
   overlay: true

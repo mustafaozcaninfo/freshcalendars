@@ -4,8 +4,8 @@ description: "Hy-Vee's premade Christmas meal ordering closed at 11:59 p.m. Dec.
 type: news
 publishedAt: "2026-12-14T06:00:00-05:00"
 updatedAt: "2026-12-25T03:58:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["hy-vee christmas dinner 2026", "hy-vee holiday meals christmas", "hy-vee christmas meal order deadline", "is hy-vee open christmas day 2026"]
 dateline: "New York"
 assets:

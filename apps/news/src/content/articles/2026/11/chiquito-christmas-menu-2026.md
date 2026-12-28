@@ -5,8 +5,8 @@ type: news
 dateline: "London"
 publishedAt: "2026-11-22T13:30:00-05:00"
 updatedAt: "2026-11-22T13:30:00-05:00"
-authors: [christina-gerland]
-category: uk-canada
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["chiquito christmas menu 2026", "chiquito christmas menu price", "is chiquito open christmas day", "chiquito celebration menu"]
 assets:
   overlay: true

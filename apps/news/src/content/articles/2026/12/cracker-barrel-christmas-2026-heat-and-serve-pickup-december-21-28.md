@@ -4,8 +4,8 @@ description: "Cracker Barrel's Christmas Heat & Serve pickup runs Dec. 21-28, 20
 type: news
 publishedAt: "2026-12-13T20:51:00-05:00"
 updatedAt: "2026-12-25T03:43:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["cracker barrel christmas dinner 2026", "cracker barrel heat n serve christmas", "is cracker barrel open christmas day 2026", "cracker barrel christmas pickup"]
 assets:
   overlay: true

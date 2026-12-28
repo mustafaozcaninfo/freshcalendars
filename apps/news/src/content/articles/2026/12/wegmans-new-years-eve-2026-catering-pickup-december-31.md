@@ -4,8 +4,8 @@ description: "Wegmans lists Dec. 31 catering pickup from 10 a.m. to 6 p.m.; orde
 type: news
 publishedAt: "2026-12-23T06:10:00-05:00"
 updatedAt: "2026-12-23T06:10:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["wegmans catering new years eve", "wegmans meals 2go new years eve hours", "wegmans holiday pickup hours", "wegmans catering order deadline"]
 assets:
   overlay: true

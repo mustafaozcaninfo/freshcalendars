@@ -4,8 +4,8 @@ description: "Friendly's Snow Days menu runs through the holiday season: a free 
 type: news
 publishedAt: "2026-11-19T06:20:00-05:00"
 updatedAt: "2026-11-19T06:20:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["friendly's snow days menu", "friendly's holiday menu 2026", "friendly's jubilee cake 2026", "friendly's $11.99 lunch deal", "friendly's free sundae"]
 assets:
   overlay: true

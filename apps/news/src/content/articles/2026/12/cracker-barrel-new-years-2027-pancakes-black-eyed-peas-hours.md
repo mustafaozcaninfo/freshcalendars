@@ -4,8 +4,8 @@ description: "Cracker Barrel's dine-in black-eyed peas come free with a purchase
 type: news
 publishedAt: "2026-12-28T02:45:00-05:00"
 updatedAt: "2026-12-28T02:45:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["cracker barrel new years day black eyed peas", "cracker barrel $5 pancakes new years eve", "cracker barrel new years eve 2026", "cracker barrel kids eat free december 2026"]
 assets:
   overlay: true

@@ -4,8 +4,8 @@ description: "McDonald's Pokémon Happy Meal 2026 started Nov. 10 with 15 toys a
 type: news
 publishedAt: "2026-10-31T17:20:00-04:00"
 updatedAt: "2026-11-14T17:00:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["mcdonald's pokémon happy meal 2026", "pokémon happy meal release date", "mcdonald's pokémon cards 2026", "pokémon happy meal toys"]
 assets:
   overlay: true

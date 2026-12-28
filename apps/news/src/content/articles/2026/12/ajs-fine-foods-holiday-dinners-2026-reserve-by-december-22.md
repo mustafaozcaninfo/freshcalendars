@@ -3,8 +3,8 @@ title: "AJ's Fine Foods Holiday Dinners 2026: Reserve by Dec. 22, From $220"
 description: "AJ's Fine Foods says to reserve holiday dinners by 12/22. Six dinners for 6-8 run $220 to $420, with cost per person, Bashas' 12 Days dates, a printable."
 type: news
 publishedAt: "2026-12-19T20:50:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["aj's fine foods holiday dinner 2026", "aj's christmas dinner 2026", "bashas christmas dinner 2026", "bashas 12 days of christmas"]
 assets:
   overlay: true

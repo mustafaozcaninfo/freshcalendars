@@ -3,8 +3,8 @@ title: "Black Angus Thanksgiving 2026: Turkey Dinner $29.99, Open 11-9"
 description: "Black Angus Thanksgiving 2026: the $29.99 turkey dinner is served Nov. 26, 11 a.m.-9 p.m.; to-go dinner for 4 is $89.99. Cost-per-person math and planner."
 type: news
 publishedAt: "2026-11-23T14:38:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["black angus thanksgiving 2026", "black angus thanksgiving dinner", "is black angus open on thanksgiving", "black angus thanksgiving to go"]
 assets:
   overlay: true

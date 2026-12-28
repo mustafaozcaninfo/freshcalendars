@@ -4,8 +4,8 @@ description: "Kentucky Fried Chicken (KFC) Christmas menu 2026: Gravymas Burger 
 type: news
 publishedAt: "2026-11-04T14:55:00-05:00"
 updatedAt: "2026-11-24T07:20:00-05:00"
-authors: [christina-gerland]
-category: uk-canada
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["kfc christmas menu 2026", "kfc gravy burger 2026", "kfc gravymas burger", "kfc festive bucket 2026"]
 dateline: "London"
 assets:

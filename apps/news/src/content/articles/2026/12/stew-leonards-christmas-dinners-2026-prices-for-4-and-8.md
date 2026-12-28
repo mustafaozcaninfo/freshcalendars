@@ -3,8 +3,8 @@ title: "Stew Leonard's Christmas Dinner 2026: Dinners for 4 From $99"
 description: "Stew Leonard's catering lists Christmas dinners for 4 from $99 and for 8 from $189, served cold, with price per person across both menus and a printable."
 type: news
 publishedAt: "2026-12-19T14:50:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["stew leonard's christmas dinner 2026", "stew leonards holiday dinner for 8", "stew leonard's catering christmas menu prices"]
 assets:
   overlay: true

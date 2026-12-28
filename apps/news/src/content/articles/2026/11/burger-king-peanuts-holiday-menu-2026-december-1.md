@@ -4,8 +4,8 @@ description: "Burger King's Peanuts holiday menu starts Tue., Dec. 1 at U.S. res
 type: news
 publishedAt: "2026-11-21T09:38:00-05:00"
 updatedAt: "2026-11-21T09:38:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["burger king peanuts menu", "burger king snoopy meal", "burger king peanuts holiday menu release date", "burger king snoopy beanie"]
 assets:
   overlay: true
