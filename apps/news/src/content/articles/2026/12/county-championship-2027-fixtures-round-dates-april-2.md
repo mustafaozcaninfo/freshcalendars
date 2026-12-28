@@ -148,7 +148,7 @@ draft: false
 | Round 13 | Mon., Sept. 13 to Thu., Sept. 16 | 9 |
 | Round 14 | Tue., Sept. 21 to Fri., Sept. 24 | 9 |
 
-The ECB lists two blocks as Round 7, so May and June are added to tell them apart. The [full fixture list](https://www.ecb.co.uk/news/4616620) comes to 126 matches, 14 for each of the 18 counties. Every one is below with its ground, home county first, and the same list is in the free PDF.
+Fourteen numbered rounds. The ECB's list, though, prints two separate blocks under the Round 7 heading, one in mid-May and one in early June, so the month is added to each of them here to keep the two apart. The [full fixture list](https://www.ecb.co.uk/news/4616620) comes to 126 matches, 14 for each of the 18 counties. Every one is below with its ground, home county first, and the same list is in the free PDF.
 
 ## County Championship fixtures in April 2027
 
