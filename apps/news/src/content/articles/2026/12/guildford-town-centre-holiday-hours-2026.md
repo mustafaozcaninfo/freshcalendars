@@ -3,7 +3,7 @@ title: "Guildford Town Centre Holiday Hours 2026: Boxing Day 8 a.m. to 9 p.m."
 description: "Guildford Town Centre in Surrey, B.C., opens 8 a.m. to 9 p.m. on Boxing Day 2026 and closes Dec. 25. Day-by-day table to Jan. 3 and a free printable."
 type: news
 publishedAt: "2026-12-08T12:46:00-05:00"
-updatedAt: "2026-12-08T12:46:00-05:00"
+updatedAt: "2026-12-28T01:26:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["guildford town centre holiday hours 2026", "guildford mall boxing day hours", "is guildford mall open new year's day", "guildford town centre christmas eve hours"]
@@ -19,7 +19,7 @@ assets:
     group: guildford-town-centre-holiday-hours-2026
     title: "Guildford Town Centre Holiday Hours 2026: Dec. 20 to Jan. 1"
     subtitle: "Posted mall hours for Christmas, Boxing Day and New Year's"
-    note: "Source: Guildford Town Centre, Visit page (read Dec. 8, 2026). Individual store hours may vary. Weekdays are computed."
+    note: "Source: Guildford Town Centre, Visit page (read Dec. 28, 2026). Individual store hours may vary. Weekdays are computed."
     description: "One-page Guildford Town Centre holiday hours card for 2026: Dec. 20, 24, 25, 26, 27, 31 and Jan. 1 times, regular hours and space for your store."
     alt: "Printable Guildford Town Centre holiday hours 2026 table: extended Sundays, Christmas Eve, Boxing Day, New Year's Eve and New Year's Day"
     data:
@@ -78,7 +78,11 @@ sources:
   - title: "Must-Visit Mall in Surrey | Guildford Town Centre"
     url: "https://www.guildfordtowncentre.com/visit/"
     publisher: "Guildford Town Centre"
-    date: "2026-12-08"
+    date: "2026-12-28"
+  - title: "Store Details - LEGO Store Guildford Town Centre"
+    url: "https://www.lego.com/en-ca/stores/store/guildford-town-centre"
+    publisher: "LEGO"
+    date: "2026-12-28"
   - title: "Statutory holidays - Province of British Columbia"
     url: "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/statutory-holidays"
     publisher: "Government of British Columbia"
@@ -108,7 +112,7 @@ downloads:
 draft: false
 ---
 
-**Guildford Town Centre in Surrey, British Columbia, is open 8 a.m. to 9 p.m. on Boxing Day, Saturday, Dec. 26, 2026, and closed on Christmas Day, according to the mall's Visit page.** This is the mall at 10355 152 Street in Surrey, B.C., Canada, not the town of Guildford in England. Christmas Eve and New Year's Eve run 10 a.m. to 5 p.m., and New Year's Day runs 11 a.m. to 7 p.m. The page was read on Dec. 8, 2026.
+**Guildford Town Centre in Surrey, British Columbia, is open 8 a.m. to 9 p.m. on Boxing Day, Saturday, Dec. 26, 2026, and closed on Christmas Day, according to the mall's Visit page.** This is the mall at 10355 152 Street in Surrey, B.C., Canada, not the town of Guildford in England. Christmas Eve and New Year's Eve run 10 a.m. to 5 p.m., and New Year's Day runs 11 a.m. to 7 p.m. The page was read on Dec. 28, 2026.
 
 ## Guildford Town Centre hours from Dec. 20 to Jan. 3
 
@@ -148,7 +152,7 @@ New Year's Eve, Thursday, Dec. 31, matches Christmas Eve: 10 a.m. to 5 p.m. New 
 
 ## Do stores in Guildford Town Centre keep the mall's hours?
 
-The hours above are the mall's own; the mall's page does not say whether each store follows them. Its online directory has 235 listings, so check a store's own page or phone the mall at (604) 585-1565 before a trip.
+The hours above are the mall's own; the mall's page does not say whether each store follows them. One that does is the LEGO Store (Unit 1036): its own page lists 10 a.m. to 5 p.m. on Dec. 31, 2026, and 11 a.m. to 7 p.m. on Jan. 1, 2027, the same as the mall. The mall's online directory has 235 listings, so check a store's own page or phone the mall at (604) 585-1565 before a trip.
 
 ## Plan a Guildford Town Centre trip this season
 
