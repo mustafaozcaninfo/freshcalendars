@@ -63,7 +63,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/may-calendars.html"
     label: "May 2027 printable calendar"
-related: [rugby-league-world-cup-2026-semi-finals-final-schedule-kick-off-times-uk-us, premiership-rugby-january-2027-fixtures-kick-off-times-tv, six-nations-2027-fixtures-kick-off-times-uk-us-canada]
+related: [nrl-draw-2027-every-round-las-vegas-february-28, premiership-rugby-january-2027-fixtures-kick-off-times-tv, six-nations-2027-fixtures-kick-off-times-uk-us-canada]
 assets:
   overlay: true
   kicker: "Super League 2027, Round 1"
