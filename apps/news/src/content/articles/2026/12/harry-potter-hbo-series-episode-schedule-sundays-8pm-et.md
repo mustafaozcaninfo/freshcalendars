@@ -85,7 +85,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/february-calendars.html"
     label: "February 2027 printable calendar"
-related: [new-on-hbo-max-december-2026-harry-potter-december-25, narnia-the-magicians-nephew-release-date-imax-february-12-2027-netflix-april-2]
+related: [new-on-hbo-max-december-2026-harry-potter-december-25, narnia-the-magicians-nephew-release-date-imax-february-12-2027-netflix-april-2, midseason-tv-premiere-dates-2027-every-network-show]
 downloads:
   - group: "Harry Potter Release Schedule 2026-27 Watch Sheet printables"
     title: "Harry Potter Release Schedule 2026-27 Watch Sheet"

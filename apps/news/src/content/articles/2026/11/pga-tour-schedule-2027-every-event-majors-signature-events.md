@@ -118,7 +118,7 @@ internalLinks:
     label: "April printable calendar"
   - href: "/june-calendars.html"
     label: "June printable calendar"
-related: [golf-schedule-december-2026-hero-world-challenge-grant-thornton-pnc, golf-schedule-november-2026-pga-tour-lpga-rsm-classic-cme-hero-world-challenge, tgl-2027-schedule-dates-times-december-27-opener]
+related: [golf-schedule-december-2026-hero-world-challenge-grant-thornton-pnc, lpga-schedule-2027-33-events-five-majors, tgl-2027-schedule-dates-times-december-27-opener]
 draft: false
 downloads:
   - group: "PGA Tour Schedule 2027 printables"
