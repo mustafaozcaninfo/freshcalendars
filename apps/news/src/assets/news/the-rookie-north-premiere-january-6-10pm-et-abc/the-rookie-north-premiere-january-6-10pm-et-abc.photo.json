@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:bbb56fb0-2145-4e29-96d8-1b939c229f56",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Tacoma Narrows Bridge(s)",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=12062089",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Tacoma_Narrows_Bridge%28s%29.jpg",
+  "width": 2353,
+  "height": 1569,
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "thumb": "https://api.openverse.org/v1/images/bbb56fb0-2145-4e29-96d8-1b939c229f56/thumb/",
+  "author": "Kevin Madden from Det, USA",
+  "authorUrl": "https://www.flickr.com/photos/27895185@N00",
+  "ok": true,
+  "slug": "the-rookie-north-premiere-january-6-10pm-et-abc",
+  "fetchedAt": "2026-12-28T21:41:42.485Z",
+  "original": "2353×1569",
+  "output": "2353×1324",
+  "cropped": true,
+  "credit": "Photo: Kevin Madden from Det, USA / wikimedia, cropped, edited",
+  "overlay": true
+}

@@ -79,7 +79,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [rockford-files-nbc-premiere-january-2-8pm-et-then-thursdays, midseason-tv-premiere-dates-2027-every-network-show]
+related: [rockford-files-nbc-premiere-january-2-8pm-et-then-thursdays, midseason-tv-premiere-dates-2027-every-network-show, the-masked-singer-season-15-premiere-january-6-8pm-et-fox]
 downloads:
   - group: "Baywatch 2027 Watch Schedule printables"
     title: "Baywatch 2027 Watch Schedule"

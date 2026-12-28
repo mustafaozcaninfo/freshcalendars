@@ -209,7 +209,7 @@ Broadcast times are Eastern. Network listings use the 8/7c convention, so Centra
 
 ## ABC winter 2027 premieres
 
-ABC has 12 shows on the list. Tuesday, Jan. 5 opens with Will Trent (Season 5), High Potential (Season 3) and the new Surviving a Scandal. Wednesday, Jan. 6 has Shifting Gears (Season 3), The Rookie (Season 9) and the new spin-off The Rookie: North. 9-1-1, 9-1-1: Nashville and Grey's Anatomy return Thursday, Jan. 7, and Abbott Elementary follows at 8:31 p.m. on Jan. 13.
+ABC has 12 shows on the list. Tuesday, Jan. 5 opens with Will Trent (Season 5), High Potential (Season 3) and the new Surviving a Scandal. Wednesday, Jan. 6 has Shifting Gears (Season 3), The Rookie (Season 9) and the new spin-off The Rookie: North ([premiere times and Hulu date](/news/the-rookie-north-premiere-january-6-10pm-et-abc/)). 9-1-1, 9-1-1: Nashville and Grey's Anatomy return Thursday, Jan. 7, and Abbott Elementary follows at 8:31 p.m. on Jan. 13.
 
 Monday, Feb. 8 is the other ABC date to mark: American Idol starts Season 25 at 8 p.m., and Shark Tank moves to Mondays at 10 p.m. These dates come from TVLine and ABC7, an ABC-owned station.
 
@@ -235,7 +235,7 @@ The Rockford Files premieres at 8 p.m. ET on Saturday, Jan. 2, after NBC's NFL g
 
 ## The Pitt Season 3 on HBO Max
 
-The one streaming entry: The Pitt returns on HBO Max on Thursday, Jan. 7, at 9 p.m. ET, according to TVLine and Complex.
+The one streaming entry: The Pitt returns on HBO Max on Thursday, Jan. 7, at 9 p.m. ET, according to TVLine and Complex. Our [season 3 episode schedule](/news/the-pitt-season-3-premiere-january-7-9pm-et-hbo-max/) lists all 15 Thursdays to the April 15 finale.
 
 ## Printable 2027 TV premiere calendar PDF
 
