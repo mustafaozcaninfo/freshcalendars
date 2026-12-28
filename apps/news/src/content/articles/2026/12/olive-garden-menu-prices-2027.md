@@ -162,7 +162,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [longhorn-steakhouse-menu-prices-2027, maggianos-thanksgiving-2026-carryout-bundle-210-dine-in-menu, cracker-barrel-holiday-menu-2026-thanksgiving-heat-and-serve]
+related: [longhorn-steakhouse-menu-prices-2027, maggianos-thanksgiving-2026-carryout-bundle-210-dine-in-menu, cheddars-scratch-kitchen-menu-prices-2027]
 downloads:
   - group: "Olive Garden Menu Prices 2027 PDF printables"
     title: "Olive Garden Menu Prices 2027 PDF"

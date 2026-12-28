@@ -82,7 +82,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [costco-savings-book-december-21-january-18-2027, costco-holiday-hours-closures-2026-2027, costco-return-policy-christmas-2026-90-day-electronics]
+related: [costco-savings-book-december-21-january-18-2027, costco-holiday-hours-closures-2026-2027, costco-anywhere-visa-reward-certificate-2027-expiration-date]
 draft: false
 ---
 

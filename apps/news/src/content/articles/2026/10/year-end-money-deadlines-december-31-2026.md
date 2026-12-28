@@ -78,7 +78,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [2027-tax-brackets-401k-hsa-limits-irs, i-bond-rate-november-2026-5-51-percent-fixed-rate-1-40, 1099-k-threshold-2026-20000-200-transactions]
+related: [2027-tax-brackets-401k-hsa-limits-irs, i-bond-rate-november-2026-5-51-percent-fixed-rate-1-40, costco-anywhere-visa-reward-certificate-2027-expiration-date]
 assets:
   overlay: true
   kicker: "Year-end deadlines"
