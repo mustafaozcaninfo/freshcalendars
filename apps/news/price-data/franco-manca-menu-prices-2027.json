@@ -1,0 +1,1181 @@
+{
+ "chain": "Franco Manca",
+ "currency": "GBP",
+ "note": "Each reading is one of the three distinct price lists found in the menu PDFs that the chain's 45 restaurant pages linked on the reading date. Calories are the figures printed on the Soho menu PDF; the 12 pizza figures match francomanca.co.uk/menu.",
+ "readings": [
+  {
+   "date": "2026-12-28",
+   "restaurant": "Lowest list (27 restaurants)",
+   "restaurants": [
+    {
+     "name": "balham",
+     "address": "53 Bedford Hill, London, SW12 9EZ",
+     "page": "https://www.francomanca.co.uk/restaurants/balham/"
+    },
+    {
+     "name": "bath",
+     "address": "12 Brunel Square, Bath, BA1 1SX",
+     "page": "https://www.francomanca.co.uk/restaurants/bath/"
+    },
+    {
+     "name": "bermondsey",
+     "address": "124 Bermondsey Street, London, SE1 3TX",
+     "page": "https://www.francomanca.co.uk/restaurants/bermondsey/"
+    },
+    {
+     "name": "birmingham",
+     "address": "19 Bennetts Hill, Birmingham, B2 5QJ",
+     "page": "https://www.francomanca.co.uk/restaurants/birmingham/"
+    },
+    {
+     "name": "blackheath-village",
+     "address": "Blackheath, London, SE3 0BN",
+     "page": "https://www.francomanca.co.uk/restaurants/blackheath-village/"
+    },
+    {
+     "name": "brighton",
+     "address": "1-2 Regent Street, Brighton, BN1 1UL",
+     "page": "https://www.francomanca.co.uk/restaurants/brighton/"
+    },
+    {
+     "name": "bristol",
+     "address": "16-20 Clare Street, Bristol, BS1 1YG",
+     "page": "https://www.francomanca.co.uk/restaurants/bristol/"
+    },
+    {
+     "name": "cambridge",
+     "address": "15 Market Hill, Cambridge, CB2 3NP",
+     "page": "https://www.francomanca.co.uk/restaurants/cambridge/"
+    },
+    {
+     "name": "canterbury",
+     "address": "11 High St, Canterbury, CT1 2JQ",
+     "page": "https://www.francomanca.co.uk/restaurants/canterbury/"
+    },
+    {
+     "name": "cardiff",
+     "address": "11-12 Church Street, Cardiff, CF10 1BG",
+     "page": "https://www.francomanca.co.uk/restaurants/cardiff/"
+    },
+    {
+     "name": "earls-court",
+     "address": "151 Earls Court Road, London, SW5 9RQ",
+     "page": "https://www.francomanca.co.uk/restaurants/earls-court/"
+    },
+    {
+     "name": "east-dulwich",
+     "address": "21 Lordship Lane, London, SE22 8EW",
+     "page": "https://www.francomanca.co.uk/restaurants/east-dulwich/"
+    },
+    {
+     "name": "exeter",
+     "address": "Guildhall Shopping Centre, Exeter, EX4 3EB",
+     "page": "https://www.francomanca.co.uk/restaurants/exeter/"
+    },
+    {
+     "name": "greenwich",
+     "address": "29-31 Greenwich Church Street, London, SE10 9BJ",
+     "page": "https://www.francomanca.co.uk/restaurants/greenwich/"
+    },
+    {
+     "name": "guildford",
+     "address": "Friary Street, Guildford, GU1 4EH",
+     "page": "https://www.francomanca.co.uk/restaurants/guildford/"
+    },
+    {
+     "name": "kentish-town",
+     "address": "337 Kentish Town Road, London, NW5 2TJ",
+     "page": "https://www.francomanca.co.uk/restaurants/kentish-town/"
+    },
+    {
+     "name": "kingston",
+     "address": "55 Clarence Street, Kingston upon Thames, KT1 1RB",
+     "page": "https://www.francomanca.co.uk/restaurants/kingston/"
+    },
+    {
+     "name": "liverpool",
+     "address": "61-63 Bold Street, Liverpool, L1 4EZ",
+     "page": "https://www.francomanca.co.uk/restaurants/liverpool/"
+    },
+    {
+     "name": "manchester-piccadilly-gardens",
+     "address": "12-16 Mosley Street, Manchester, M2 3AQ",
+     "page": "https://www.francomanca.co.uk/restaurants/manchester-piccadilly-gardens/"
+    },
+    {
+     "name": "oxford",
+     "address": "12 George Street, Oxford, OX1 2AF",
+     "page": "https://www.francomanca.co.uk/restaurants/oxford/"
+    },
+    {
+     "name": "putney",
+     "address": "28 Putney High Street, London, SW15 1SQ",
+     "page": "https://www.francomanca.co.uk/restaurants/putney/"
+    },
+    {
+     "name": "richmond",
+     "address": "8 Red Lion Street, Richmond, TW9 1RW",
+     "page": "https://www.francomanca.co.uk/restaurants/richmond/"
+    },
+    {
+     "name": "soho",
+     "address": "51 Berwick Street, London, W1F 8SJ",
+     "page": "https://www.francomanca.co.uk/restaurants/soho/"
+    },
+    {
+     "name": "south-kensington",
+     "address": "South Kensington, London, SW7 3LD",
+     "page": "https://www.francomanca.co.uk/restaurants/south-kensington/"
+    },
+    {
+     "name": "southampton",
+     "address": "West Quay Road, Southampton, SO15 1QF",
+     "page": "https://www.francomanca.co.uk/restaurants/southampton/"
+    },
+    {
+     "name": "southfields",
+     "address": "Southfields, London, SW19 6NW",
+     "page": "https://www.francomanca.co.uk/restaurants/southfields/"
+    },
+    {
+     "name": "wimbledon",
+     "address": "20 The Broadway, London, SW19 1RE",
+     "page": "https://www.francomanca.co.uk/restaurants/wimbledon/"
+    }
+   ],
+   "source": "https://www.francomanca.co.uk/wp-content/uploads/2026/09/FM-MENU-SEPT-26-W0926S-SOHO.pdf",
+   "sources": [
+    "https://www.francomanca.co.uk/wp-content/uploads/2026/09/FM-MENU-SEPT-26-L0926S.pdf",
+    "https://www.francomanca.co.uk/wp-content/uploads/2026/09/FM-MENU-SEPT-26-OL0926S.pdf",
+    "https://www.francomanca.co.uk/wp-content/uploads/2026/09/FM-MENU-SEPT-26-W0926S-SOHO.pdf"
+   ],
+   "serviceCharge": {
+    "L0926S": "12.5%",
+    "OL0926S": "10%",
+    "W0926S-SOHO": "12.5%"
+   },
+   "items": [
+    {
+     "section": "Aperitivo",
+     "name": "Aperol Spritz",
+     "price": 8.5
+    },
+    {
+     "section": "Nibbles",
+     "name": "Mixed olives",
+     "price": 3.0,
+     "kcal": 190
+    },
+    {
+     "section": "Nibbles",
+     "name": "Tarallini",
+     "price": 2.95,
+     "kcal": 219
+    },
+    {
+     "section": "Nibbles",
+     "name": "Smoked almonds",
+     "price": 3.5,
+     "kcal": 158
+    },
+    {
+     "section": "For sharing",
+     "name": "Nibbles Trio",
+     "price": 7.5,
+     "kcal": 567
+    },
+    {
+     "section": "For sharing",
+     "name": "Caprese Salad",
+     "price": 11.95,
+     "kcal": 739
+    },
+    {
+     "section": "For sharing",
+     "name": "Antipasti Platter",
+     "price": 12.95,
+     "kcal": 739
+    },
+    {
+     "section": "For sharing",
+     "name": "Charcuterie Platter",
+     "price": 17.0,
+     "kcal": 803
+    },
+    {
+     "section": "Breads & bites",
+     "name": "Pizza bread with rosemary & salt",
+     "price": 5.5,
+     "kcal": 374
+    },
+    {
+     "section": "Breads & bites",
+     "name": "Garlic bread with a light tomato base",
+     "price": 5.95,
+     "kcal": 384
+    },
+    {
+     "section": "Breads & bites",
+     "name": "Goat's cheese bread",
+     "price": 6.95,
+     "kcal": 649
+    },
+    {
+     "section": "Breads & bites",
+     "name": "Burrata & 'nduja on sourdough bread",
+     "price": 8.95,
+     "kcal": 563
+    },
+    {
+     "section": "Breads & bites",
+     "name": "Bruschetta Marinara",
+     "price": 5.95,
+     "kcal": 227
+    },
+    {
+     "section": "Breads & bites",
+     "name": "Bruschetta speck & whipped goat's cheese",
+     "price": 6.95,
+     "kcal": 353
+    },
+    {
+     "section": "Breads & bites",
+     "name": "Oven-baked Tuscan sausage",
+     "price": 7.5,
+     "kcal": 353
+    },
+    {
+     "section": "Breads & bites",
+     "name": "Four cheese fonduta",
+     "price": 6.95,
+     "kcal": 649
+    },
+    {
+     "section": "Sourdough pizza",
+     "name": "No. 1 Marinara",
+     "price": 7.95,
+     "kcal": 596
+    },
+    {
+     "section": "Sourdough pizza",
+     "name": "No. 2 Margherita",
+     "price": 9.95,
+     "kcal": 784
+    },
+    {
+     "section": "Sourdough pizza",
+     "name": "No. 3 Franco’s OG Margherita",
+     "price": 13.5,
+     "kcal": 1073
+    },
+    {
+     "section": "Sourdough pizza",
+     "name": "No. 4 Prosciutto & Funghi",
+     "price": 12.95,
+     "kcal": 864
+    },
+    {
+     "section": "Sourdough pizza",
+     "name": "No. 5 Napoli",
+     "price": 12.95,
+     "kcal": 852
+    },
+    {
+     "section": "Sourdough pizza",
+     "name": "No. 6 Chorizo",
+     "price": 12.95,
+     "kcal": 802
+    },
+    {
+     "section": "Sourdough pizza",
+     "name": "No. 7 Spicy Salami",
+     "price": 13.95,
+     "kcal": 1011
+    },
+    {
+     "section": "Sourdough pizza",
+     "name": "No. 8 Mezzaluna",
+     "price": 14.5,
+     "kcal": 1178
+    },
+    {
+     "section": "Sourdough pizza",
+     "name": "No. 9 Tre Porcellini",
+     "price": 14.5,
+     "kcal": 1358
+    },
+    {
+     "section": "Sourdough pizza",
+     "name": "No. 10 Truffle & Burrata",
+     "price": 14.25,
+     "kcal": 1041
+    },
+    {
+     "section": "Sourdough pizza",
+     "name": "No. 11 Potato & Gorgonzola",
+     "price": 13.95,
+     "kcal": 1017
+    },
+    {
+     "section": "Sourdough pizza",
+     "name": "No. 12 Ragù Genovese",
+     "price": 14.5,
+     "kcal": 1033
+    },
+    {
+     "section": "Salads",
+     "name": "Mediterranean salad with grilled artichoke",
+     "price": 13.25,
+     "kcal": 400
+    },
+    {
+     "section": "Salads",
+     "name": "Mediterranean salad with marinated chicken",
+     "price": 13.75,
+     "kcal": 550
+    },
+    {
+     "section": "Salads",
+     "name": "Yellowfin Tuna salad",
+     "price": 13.75,
+     "kcal": 377
+    },
+    {
+     "section": "Sides",
+     "name": "Baked Potatoes",
+     "price": 5.95,
+     "kcal": 317
+    },
+    {
+     "section": "Sides",
+     "name": "Franco's Salad",
+     "price": 5.25,
+     "kcal": 140
+    },
+    {
+     "section": "Sides",
+     "name": "Rocket Salad",
+     "price": 4.75,
+     "kcal": 133
+    },
+    {
+     "section": "Desserts",
+     "name": "Affogato",
+     "price": 4.95,
+     "kcal": 138
+    },
+    {
+     "section": "Desserts",
+     "name": "Cannolo",
+     "price": 5.75,
+     "kcal": 557
+    },
+    {
+     "section": "Desserts",
+     "name": "Baked cheesecake",
+     "price": 6.25,
+     "kcal": 546
+    },
+    {
+     "section": "Desserts",
+     "name": "Chocolate cake",
+     "price": 5.95,
+     "kcal": 521
+    },
+    {
+     "section": "Desserts",
+     "name": "Tiramisù",
+     "price": 6.25,
+     "kcal": 400
+    },
+    {
+     "section": "Desserts",
+     "name": "Gelato or sorbetto",
+     "price": 4.75
+    },
+    {
+     "section": "Coffee & tea",
+     "name": "Espresso",
+     "price": 2.75,
+     "kcal": 3
+    },
+    {
+     "section": "Coffee & tea",
+     "name": "Cappuccino",
+     "price": 3.75,
+     "kcal": 54
+    },
+    {
+     "section": "Coffee & tea",
+     "name": "Flat white",
+     "price": 3.75,
+     "kcal": 67
+    },
+    {
+     "section": "Coffee & tea",
+     "name": "Latte",
+     "price": 3.75,
+     "kcal": 67
+    },
+    {
+     "section": "Coffee & tea",
+     "name": "Americano",
+     "price": 3.25,
+     "kcal": 4
+    },
+    {
+     "section": "Drinks",
+     "name": "Birra Moretti Lager (330ml)",
+     "price": 5.5
+    },
+    {
+     "section": "Drinks",
+     "name": "Homemade lemonade (250ml)",
+     "price": 3.75,
+     "kcal": 56
+    },
+    {
+     "section": "Drinks",
+     "name": "Coke (330ml)",
+     "price": 3.6,
+     "kcal": 139
+    },
+    {
+     "section": "Drinks",
+     "name": "San Pellegrino Sparkling Water (500ml)",
+     "price": 3.65,
+     "kcal": 0
+    },
+    {
+     "section": "Drinks",
+     "name": "Grillo white wine (175ml)",
+     "price": 6.95
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "restaurant": "Middle list (13 restaurants)",
+   "restaurants": [
+    {
+     "name": "baker-street",
+     "address": "91-93 Baker Street, London, W1U 6QQ",
+     "page": "https://www.francomanca.co.uk/restaurants/baker-street/"
+    },
+    {
+     "name": "belsize-park",
+     "address": "216 Haverstock Hill, London, NW3 2AE",
+     "page": "https://www.francomanca.co.uk/restaurants/belsize-park/"
+    },
+    {
+     "name": "bishopsgate",
+     "address": "119-121 Middlesex Street, London, E1 7JF",
+     "page": "https://www.francomanca.co.uk/restaurants/bishopsgate/"
+    },
+    {
+     "name": "broadgate-circle",
+     "address": "Broadgate Circle, London, EC2M 2QS",
+     "page": "https://www.francomanca.co.uk/restaurants/broadgate-circle/"
+    },
+    {
+     "name": "edinburgh-st-andrew-st",
+     "address": "19-23 S St Andrew St, Edinburgh, EH2 2AU",
+     "page": "https://www.francomanca.co.uk/restaurants/edinburgh-st-andrew-st/"
+    },
+    {
+     "name": "kings-cross",
+     "address": "Kings Cross, London, N1 9AG",
+     "page": "https://www.francomanca.co.uk/restaurants/kings-cross/"
+    },
+    {
+     "name": "manchester-king-street",
+     "address": "37-43 King St, Manchester, M2 7AT",
+     "page": "https://www.francomanca.co.uk/restaurants/manchester-king-street/"
+    },
+    {
+     "name": "muswell-hill",
+     "address": "278-282 Muswell Hill, London, N10 2QR",
+     "page": "https://www.francomanca.co.uk/restaurants/muswell-hill/"
+    },
+    {
+     "name": "russell-square",
+     "address": "4 Bernard Street, London, WC1N 1LG",
+     "page": "https://www.francomanca.co.uk/restaurants/russell-square/"
+    },
+    {
+     "name": "victoria-nova",
+     "address": "Victoria Street, London, SW1E 5DJ",
+     "page": "https://www.francomanca.co.uk/restaurants/victoria-nova/"
+    },
+    {
+     "name": "waterloo",
+     "address": "79 The Cut, London, SE1 8LL",
+     "page": "https://www.francomanca.co.uk/restaurants/waterloo/"
+    },
+    {
+     "name": "westbourne-grove",
+     "address": "111 Westbourne Grove, London, W2 4UW",
+     "page": "https://www.francomanca.co.uk/restaurants/westbourne-grove/"
+    },
+    {
+     "name": "windsor",
+     "address": "135-136 Peascod Street, Windsor, SL4 1DS",
+     "page": "https://www.francomanca.co.uk/restaurants/windsor/"
+    }
+   ],
+   "source": "https://www.francomanca.co.uk/wp-content/uploads/2026/09/FM-MENU-SEPT-26-BR0926P.pdf",
+   "sources": [
+    "https://www.francomanca.co.uk/wp-content/uploads/2026/09/FM-MENU-SEPT-26-BR0926P.pdf",
+    "https://www.francomanca.co.uk/wp-content/uploads/2026/09/FM-MENU-SEPT-26-L0926P-1.pdf",
+    "https://www.francomanca.co.uk/wp-content/uploads/2026/09/FM-MENU-SEPT-26-OL0926P.pdf",
+    "https://www.francomanca.co.uk/wp-content/uploads/2026/09/FM-MENU-SEPT-26-SCOT0926P-1.pdf",
+    "https://www.francomanca.co.uk/wp-content/uploads/2026/09/FM-MENU-SEPT-26-WC0926P-1.pdf"
+   ],
+   "serviceCharge": {
+    "BR0926P": "12.5%",
+    "L0926P-1": "12.5%",
+    "OL0926P": "10%",
+    "SCOT0926P-1": "10%",
+    "WC0926P-1": "10%"
+   },
+   "items": [
+    {
+     "section": "Aperitivo",
+     "name": "Aperol Spritz",
+     "price": 8.5
+    },
+    {
+     "section": "Nibbles",
+     "name": "Mixed olives",
+     "price": 3.5,
+     "kcal": 190
+    },
+    {
+     "section": "Nibbles",
+     "name": "Tarallini",
+     "price": 3.0,
+     "kcal": 219
+    },
+    {
+     "section": "Nibbles",
+     "name": "Smoked almonds",
+     "price": 3.5,
+     "kcal": 158
+    },
+    {
+     "section": "For sharing",
+     "name": "Nibbles Trio",
+     "price": 7.5,
+     "kcal": 567
+    },
+    {
+     "section": "For sharing",
+     "name": "Caprese Salad",
+     "price": 11.95,
+     "kcal": 739
+    },
+    {
+     "section": "For sharing",
+     "name": "Antipasti Platter",
+     "price": 12.95,
+     "kcal": 739
+    },
+    {
+     "section": "For sharing",
+     "name": "Charcuterie Platter",
+     "price": 17.0,
+     "kcal": 803
+    },
+    {
+     "section": "Breads & bites",
+     "name": "Pizza bread with rosemary & salt",
+     "price": 5.5,
+     "kcal": 374
+    },
+    {
+     "section": "Breads & bites",
+     "name": "Garlic bread with a light tomato base",
+     "price": 5.95,
+     "kcal": 384
+    },
+    {
+     "section": "Breads & bites",
+     "name": "Goat's cheese bread",
+     "price": 6.95,
+     "kcal": 649
+    },
+    {
+     "section": "Breads & bites",
+     "name": "Burrata & 'nduja on sourdough bread",
+     "price": 8.95,
+     "kcal": 563
+    },
+    {
+     "section": "Breads & bites",
+     "name": "Bruschetta Marinara",
+     "price": 5.95,
+     "kcal": 227
+    },
+    {
+     "section": "Breads & bites",
+     "name": "Bruschetta speck & whipped goat's cheese",
+     "price": 6.95,
+     "kcal": 353
+    },
+    {
+     "section": "Breads & bites",
+     "name": "Oven-baked Tuscan sausage",
+     "price": 7.5,
+     "kcal": 353
+    },
+    {
+     "section": "Breads & bites",
+     "name": "Four cheese fonduta",
+     "price": 7.25,
+     "kcal": 649
+    },
+    {
+     "section": "Sourdough pizza",
+     "name": "No. 1 Marinara",
+     "price": 8.5,
+     "kcal": 596
+    },
+    {
+     "section": "Sourdough pizza",
+     "name": "No. 2 Margherita",
+     "price": 9.95,
+     "kcal": 784
+    },
+    {
+     "section": "Sourdough pizza",
+     "name": "No. 3 Franco’s OG Margherita",
+     "price": 13.95,
+     "kcal": 1073
+    },
+    {
+     "section": "Sourdough pizza",
+     "name": "No. 4 Prosciutto & Funghi",
+     "price": 13.5,
+     "kcal": 864
+    },
+    {
+     "section": "Sourdough pizza",
+     "name": "No. 5 Napoli",
+     "price": 13.5,
+     "kcal": 852
+    },
+    {
+     "section": "Sourdough pizza",
+     "name": "No. 6 Chorizo",
+     "price": 13.5,
+     "kcal": 802
+    },
+    {
+     "section": "Sourdough pizza",
+     "name": "No. 7 Spicy Salami",
+     "price": 14.25,
+     "kcal": 1011
+    },
+    {
+     "section": "Sourdough pizza",
+     "name": "No. 8 Mezzaluna",
+     "price": 14.95,
+     "kcal": 1178
+    },
+    {
+     "section": "Sourdough pizza",
+     "name": "No. 9 Tre Porcellini",
+     "price": 14.95,
+     "kcal": 1358
+    },
+    {
+     "section": "Sourdough pizza",
+     "name": "No. 10 Truffle & Burrata",
+     "price": 14.95,
+     "kcal": 1041
+    },
+    {
+     "section": "Sourdough pizza",
+     "name": "No. 11 Potato & Gorgonzola",
+     "price": 14.25,
+     "kcal": 1017
+    },
+    {
+     "section": "Sourdough pizza",
+     "name": "No. 12 Ragù Genovese",
+     "price": 14.95,
+     "kcal": 1033
+    },
+    {
+     "section": "Salads",
+     "name": "Mediterranean salad with grilled artichoke",
+     "price": 13.25,
+     "kcal": 400
+    },
+    {
+     "section": "Salads",
+     "name": "Mediterranean salad with marinated chicken",
+     "price": 13.75,
+     "kcal": 550
+    },
+    {
+     "section": "Salads",
+     "name": "Yellowfin Tuna salad",
+     "price": 13.75,
+     "kcal": 377
+    },
+    {
+     "section": "Sides",
+     "name": "Baked Potatoes",
+     "price": 5.95,
+     "kcal": 317
+    },
+    {
+     "section": "Sides",
+     "name": "Franco's Salad",
+     "price": 5.25,
+     "kcal": 140
+    },
+    {
+     "section": "Sides",
+     "name": "Rocket Salad",
+     "price": 4.75,
+     "kcal": 133
+    },
+    {
+     "section": "Desserts",
+     "name": "Affogato",
+     "price": 4.95,
+     "kcal": 138
+    },
+    {
+     "section": "Desserts",
+     "name": "Cannolo",
+     "price": 5.95,
+     "kcal": 557
+    },
+    {
+     "section": "Desserts",
+     "name": "Baked cheesecake",
+     "price": 6.25,
+     "kcal": 546
+    },
+    {
+     "section": "Desserts",
+     "name": "Chocolate cake",
+     "price": 5.95,
+     "kcal": 521
+    },
+    {
+     "section": "Desserts",
+     "name": "Tiramisù",
+     "price": 6.25,
+     "kcal": 400
+    },
+    {
+     "section": "Desserts",
+     "name": "Gelato or sorbetto",
+     "price": 4.75
+    },
+    {
+     "section": "Coffee & tea",
+     "name": "Espresso",
+     "price": 2.75,
+     "kcal": 3
+    },
+    {
+     "section": "Coffee & tea",
+     "name": "Cappuccino",
+     "price": 3.75,
+     "kcal": 54
+    },
+    {
+     "section": "Coffee & tea",
+     "name": "Flat white",
+     "price": 3.75,
+     "kcal": 67
+    },
+    {
+     "section": "Coffee & tea",
+     "name": "Latte",
+     "price": 3.75,
+     "kcal": 67
+    },
+    {
+     "section": "Coffee & tea",
+     "name": "Americano",
+     "price": 3.25,
+     "kcal": 4
+    },
+    {
+     "section": "Drinks",
+     "name": "Birra Moretti Lager (330ml)",
+     "price": 5.5
+    },
+    {
+     "section": "Drinks",
+     "name": "Homemade lemonade (250ml)",
+     "price": 3.75,
+     "kcal": 56
+    },
+    {
+     "section": "Drinks",
+     "name": "Coke (330ml)",
+     "price": 3.6,
+     "kcal": 139
+    },
+    {
+     "section": "Drinks",
+     "name": "San Pellegrino Sparkling Water (500ml)",
+     "price": 3.65,
+     "kcal": 0
+    },
+    {
+     "section": "Drinks",
+     "name": "Grillo white wine (175ml)",
+     "price": 6.95
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "restaurant": "Highest list (5 restaurants)",
+   "restaurants": [
+    {
+     "name": "aldwych",
+     "address": "1-5 Catherine Street, London, WC2B 5JZ",
+     "page": "https://www.francomanca.co.uk/restaurants/aldwych/"
+    },
+    {
+     "name": "covent-garden",
+     "address": "36-39 Maiden Lane, London, WC2E 7LJ",
+     "page": "https://www.francomanca.co.uk/restaurants/covent-garden/"
+    },
+    {
+     "name": "edinburgh-stockbridge",
+     "address": "1 Deanhaugh St, Edinburgh, EH4 1LU",
+     "page": "https://www.francomanca.co.uk/restaurants/edinburgh-stockbridge/"
+    },
+    {
+     "name": "london-bridge",
+     "address": "15 Winchester Walk, London, SE1 9AG",
+     "page": "https://www.francomanca.co.uk/restaurants/london-bridge/"
+    },
+    {
+     "name": "st-pauls",
+     "address": "2 St Pauls Churchyard, London, EC4M 8AY",
+     "page": "https://www.francomanca.co.uk/restaurants/st-pauls/"
+    }
+   ],
+   "source": "https://www.francomanca.co.uk/wp-content/uploads/2026/09/FM-MENU-SEPT-26-WC0926P.pdf",
+   "sources": [
+    "https://www.francomanca.co.uk/wp-content/uploads/2026/09/FM-MENU-SEPT-26-L0926P.pdf",
+    "https://www.francomanca.co.uk/wp-content/uploads/2026/09/FM-MENU-SEPT-26-SCOT0926P.pdf",
+    "https://www.francomanca.co.uk/wp-content/uploads/2026/09/FM-MENU-SEPT-26-WC0926P.pdf"
+   ],
+   "serviceCharge": {
+    "L0926P": "12.5%",
+    "SCOT0926P": "10%",
+    "WC0926P": "12.5%"
+   },
+   "items": [
+    {
+     "section": "Aperitivo",
+     "name": "Aperol Spritz",
+     "price": 9.0
+    },
+    {
+     "section": "Nibbles",
+     "name": "Mixed olives",
+     "price": 3.5,
+     "kcal": 190
+    },
+    {
+     "section": "Nibbles",
+     "name": "Tarallini",
+     "price": 3.0,
+     "kcal": 219
+    },
+    {
+     "section": "Nibbles",
+     "name": "Smoked almonds",
+     "price": 3.5,
+     "kcal": 158
+    },
+    {
+     "section": "For sharing",
+     "name": "Nibbles Trio",
+     "price": 7.5,
+     "kcal": 567
+    },
+    {
+     "section": "For sharing",
+     "name": "Caprese Salad",
+     "price": 12.45,
+     "kcal": 739
+    },
+    {
+     "section": "For sharing",
+     "name": "Antipasti Platter",
+     "price": 12.95,
+     "kcal": 739
+    },
+    {
+     "section": "For sharing",
+     "name": "Charcuterie Platter",
+     "price": 17.0,
+     "kcal": 803
+    },
+    {
+     "section": "Breads & bites",
+     "name": "Pizza bread with rosemary & salt",
+     "price": 5.5,
+     "kcal": 374
+    },
+    {
+     "section": "Breads & bites",
+     "name": "Garlic bread with a light tomato base",
+     "price": 5.95,
+     "kcal": 384
+    },
+    {
+     "section": "Breads & bites",
+     "name": "Goat's cheese bread",
+     "price": 6.95,
+     "kcal": 649
+    },
+    {
+     "section": "Breads & bites",
+     "name": "Burrata & 'nduja on sourdough bread",
+     "price": 8.95,
+     "kcal": 563
+    },
+    {
+     "section": "Breads & bites",
+     "name": "Bruschetta Marinara",
+     "price": 5.95,
+     "kcal": 227
+    },
+    {
+     "section": "Breads & bites",
+     "name": "Bruschetta speck & whipped goat's cheese",
+     "price": 6.95,
+     "kcal": 353
+    },
+    {
+     "section": "Breads & bites",
+     "name": "Oven-baked Tuscan sausage",
+     "price": 7.5,
+     "kcal": 353
+    },
+    {
+     "section": "Breads & bites",
+     "name": "Four cheese fonduta",
+     "price": 7.25,
+     "kcal": 649
+    },
+    {
+     "section": "Sourdough pizza",
+     "name": "No. 1 Marinara",
+     "price": 9.0,
+     "kcal": 596
+    },
+    {
+     "section": "Sourdough pizza",
+     "name": "No. 2 Margherita",
+     "price": 10.5,
+     "kcal": 784
+    },
+    {
+     "section": "Sourdough pizza",
+     "name": "No. 3 Franco’s OG Margherita",
+     "price": 14.25,
+     "kcal": 1073
+    },
+    {
+     "section": "Sourdough pizza",
+     "name": "No. 4 Prosciutto & Funghi",
+     "price": 13.95,
+     "kcal": 864
+    },
+    {
+     "section": "Sourdough pizza",
+     "name": "No. 5 Napoli",
+     "price": 13.95,
+     "kcal": 852
+    },
+    {
+     "section": "Sourdough pizza",
+     "name": "No. 6 Chorizo",
+     "price": 13.95,
+     "kcal": 802
+    },
+    {
+     "section": "Sourdough pizza",
+     "name": "No. 7 Spicy Salami",
+     "price": 14.5,
+     "kcal": 1011
+    },
+    {
+     "section": "Sourdough pizza",
+     "name": "No. 8 Mezzaluna",
+     "price": 15.5,
+     "kcal": 1178
+    },
+    {
+     "section": "Sourdough pizza",
+     "name": "No. 9 Tre Porcellini",
+     "price": 15.5,
+     "kcal": 1358
+    },
+    {
+     "section": "Sourdough pizza",
+     "name": "No. 10 Truffle & Burrata",
+     "price": 14.95,
+     "kcal": 1041
+    },
+    {
+     "section": "Sourdough pizza",
+     "name": "No. 11 Potato & Gorgonzola",
+     "price": 14.5,
+     "kcal": 1017
+    },
+    {
+     "section": "Sourdough pizza",
+     "name": "No. 12 Ragù Genovese",
+     "price": 15.5,
+     "kcal": 1033
+    },
+    {
+     "section": "Salads",
+     "name": "Mediterranean salad with grilled artichoke",
+     "price": 13.75,
+     "kcal": 400
+    },
+    {
+     "section": "Salads",
+     "name": "Mediterranean salad with marinated chicken",
+     "price": 14.25,
+     "kcal": 550
+    },
+    {
+     "section": "Salads",
+     "name": "Yellowfin Tuna salad",
+     "price": 14.25,
+     "kcal": 377
+    },
+    {
+     "section": "Sides",
+     "name": "Baked Potatoes",
+     "price": 5.95,
+     "kcal": 317
+    },
+    {
+     "section": "Sides",
+     "name": "Franco's Salad",
+     "price": 5.25,
+     "kcal": 140
+    },
+    {
+     "section": "Sides",
+     "name": "Rocket Salad",
+     "price": 4.75,
+     "kcal": 133
+    },
+    {
+     "section": "Desserts",
+     "name": "Affogato",
+     "price": 4.95,
+     "kcal": 138
+    },
+    {
+     "section": "Desserts",
+     "name": "Cannolo",
+     "price": 5.95,
+     "kcal": 557
+    },
+    {
+     "section": "Desserts",
+     "name": "Baked cheesecake",
+     "price": 6.5,
+     "kcal": 546
+    },
+    {
+     "section": "Desserts",
+     "name": "Chocolate cake",
+     "price": 5.95,
+     "kcal": 521
+    },
+    {
+     "section": "Desserts",
+     "name": "Tiramisù",
+     "price": 6.5,
+     "kcal": 400
+    },
+    {
+     "section": "Desserts",
+     "name": "Gelato or sorbetto",
+     "price": 4.75
+    },
+    {
+     "section": "Coffee & tea",
+     "name": "Espresso",
+     "price": 2.75,
+     "kcal": 3
+    },
+    {
+     "section": "Coffee & tea",
+     "name": "Cappuccino",
+     "price": 3.75,
+     "kcal": 54
+    },
+    {
+     "section": "Coffee & tea",
+     "name": "Flat white",
+     "price": 3.75,
+     "kcal": 67
+    },
+    {
+     "section": "Coffee & tea",
+     "name": "Latte",
+     "price": 3.75,
+     "kcal": 67
+    },
+    {
+     "section": "Coffee & tea",
+     "name": "Americano",
+     "price": 3.25,
+     "kcal": 4
+    },
+    {
+     "section": "Drinks",
+     "name": "Birra Moretti Lager (330ml)",
+     "price": 5.5
+    },
+    {
+     "section": "Drinks",
+     "name": "Homemade lemonade (250ml)",
+     "price": 3.75,
+     "kcal": 56
+    },
+    {
+     "section": "Drinks",
+     "name": "Coke (330ml)",
+     "price": 3.6,
+     "kcal": 139
+    },
+    {
+     "section": "Drinks",
+     "name": "San Pellegrino Sparkling Water (500ml)",
+     "price": 3.65,
+     "kcal": 0
+    },
+    {
+     "section": "Drinks",
+     "name": "Grillo white wine (175ml)",
+     "price": 6.95
+    }
+   ]
+  }
+ ]
+}

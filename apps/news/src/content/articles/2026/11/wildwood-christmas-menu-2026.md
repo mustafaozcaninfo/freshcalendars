@@ -103,7 +103,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
-related: [zizzi-christmas-menu-2026, ask-italian-christmas-menu-2026, pizza-express-christmas-menu-2026]
+related: [zizzi-christmas-menu-2026, ask-italian-christmas-menu-2026, franco-manca-menu-prices-2027]
 downloads:
   - group: "Wildwood Christmas Menu 2026 printables"
     title: "Wildwood Christmas Menu 2026: Booking and Prices Card"
