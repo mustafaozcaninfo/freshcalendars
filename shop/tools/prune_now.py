@@ -16,9 +16,11 @@ A = '.cache/shop/audit/'; MIN_AGE = 14
 FAMILIES = {'journaling-supplies', 'bullet-journals', 'guided-journals', 'holiday-cards-and-gift-wrap', 'patriotic-and-military', 'advent-calendars',
             # the test areas outside the subject, failed at the review of Dec. 21, 2026 (ROUTINES.md, "Back to the subject")
             'home-and-office-devices', 'home-office-furniture-and-storage'}
-# Failed test cells that sit inside a family that is not Clean (weekly.md of Dec. 21, 2026): cleaned by category.
+# Failed test cells that sit inside a family that is not Clean (weekly.md of Dec. 21 and 28, 2026): cleaned by category.
+# yearly-wall-planners failed on Dec. 21 but read 16 clicks per 100 in Dec. 21 to 27, so it left the list on Dec. 28.
 CATS = {'baby-milestone-cards-and-calendars', 'sand-timers', 'employee-time-clocks', 'wifi-weather-stations', 'wall-clocks-30-inch-and-larger',
-        'yearly-wall-planners'}
+        'meal-planner-boards', 'wall-clocks-24-inch', 'moving-gear-wall-clocks', 'dry-erase-calendars-36-x-24', 'chalkboard-calendars',
+        'japanese-calendars-2027', 'moon-phase-calendars', 'digital-photo-frames'}
 
 
 def w(method, path, body=None, wait=1.05):

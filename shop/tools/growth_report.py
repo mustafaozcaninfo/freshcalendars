@@ -3,7 +3,8 @@
   python3 shop/tools/growth_report.py [days]      default 21; writes shop/reports/daily.md and shop/reports/history.csv
 
 Reads GET analytics/clicks and analytics/visits back to the first day wanted (about 60 to 150 calls) and joins clicks
-to categories through .cache/shop/audit/asin-map.json (run state.py pull first). The platform still changes a day's
+to categories through .cache/shop/audit/asin-map.json (run state.py pull first). Live counts are the map without the
+products in pruned.json and stock-hidden.json (from Dec. 28, 2026; before, hidden products were counted as live). The platform still changes a day's
 count for two or three days, so history.csv is rewritten for the whole window on every run. The split that matters:
 advent is a season, everything else is the base the daily routines are judged on (README, "Dec. 7: where the clicks
 come from")."""
@@ -61,7 +62,12 @@ def main(days):
             c = day[d]; t = sum(c.values()); wr.writerow([d, t, t - c['advent']] + [c[x] for x in FAMS] + [src[d]['ai'], src[d]['ai_clicked'], src[d]['search'], src[d]['search_clicked']])
     base = lambda d: sum(day[d].values()) - day[d]['advent']
     w1, w0 = ds[-7:], ds[-14:-7]; b1, b0 = sum(map(base, w1)), sum(map(base, w0))
-    live = collections.Counter(v.get('cat') for v in m.values()); k7 = collections.Counter(); u7 = collections.defaultdict(set)
+    # the map keeps hidden products (their clicks still need a family); the live counts leave out the recorded hides
+    gone = set()
+    for n in ('pruned', 'stock-hidden'):
+        p = f'.cache/shop/audit/{n}.json'
+        if os.path.exists(p): gone |= set(json.load(open(p)))
+    live = collections.Counter(v.get('cat') for i, v in m.items() if i not in gone); k7 = collections.Counter(); u7 = collections.defaultdict(set)
     for c in C:
         if c['clicked_at'][:10] in w1: s = cat(c['product_id']) or ''; k7[s] += 1; u7[s].add(c['product_id'])
     # every category's clicks, not only the 25 printed: the morning check reads it for the BACK list (Routine 1 step 3)

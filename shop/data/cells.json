@@ -239,7 +239,7 @@
   {
    "cat": "large-print-wall-calendars",
    "status": "live",
-   "test": "wave-1",
+   "test": "hold",
    "want": 25,
    "min_price": 8,
    "belongs": "2027 wall calendars whose listing says large print, big grid or low vision",
@@ -258,7 +258,8 @@
    "live": "2026-12-08",
    "products": 24,
    "cid": 265,
-   "verdict": "Review of Dec. 21: 3 clicks on 26 live pages in 7 days after going live, 11.5 per 100 a week: one more week, read again on Dec. 28. No new cells."
+   "verdict": "Review of Dec. 21: 3 clicks on 26 live pages in 7 days after going live, 11.5 per 100 a week: one more week, read again on Dec. 28. No new cells. | Review of Dec. 28: second week 2 clicks on 25 pages (Dec. 21 to 27), 8 per 100: neither passed nor failed twice, so Hold like its family; test closed.",
+   "wave": "wave-1"
   },
   {
    "cat": "family-organizer-calendars",
@@ -420,7 +421,7 @@
   {
    "cat": "digital-photo-frames",
    "status": "live",
-   "test": "wave-1",
+   "test": "failed",
    "want": 30,
    "min_price": 35,
    "belongs": "Wi-Fi digital photo frames (a screen that shows photos sent from a phone); not digital calendars",
@@ -440,7 +441,8 @@
    "live": "2026-12-09",
    "products": 29,
    "cid": 270,
-   "verdict": "Review of Dec. 21: 2 clicks on 28 live pages in 7 days after going live, 7.1 per 100 a week: one more week, read again on Dec. 28. No new cells."
+   "verdict": "Review of Dec. 21: 2 clicks on 28 live pages in 7 days after going live, 7.1 per 100 a week: one more week, read again on Dec. 28. No new cells. | Review of Dec. 28: second week 1 click on 29 pages (Dec. 21 to 27), 3 per 100: failed.",
+   "wave": "wave-1"
   },
   {
    "cat": "kids-ok-to-wake-clocks",
@@ -717,7 +719,7 @@
   {
    "cat": "moon-phase-calendars",
    "status": "live",
-   "test": "wave-2",
+   "test": "failed",
    "want": 25,
    "min_price": 8,
    "belongs": "2027 calendars and posters that show the moon's phase for each day",
@@ -737,7 +739,8 @@
    "live": "2026-12-09",
    "products": 19,
    "note": "19 new (third run of Dec. 9), eight queries",
-   "verdict": "Review of Dec. 21: 2 clicks on 18 live pages in 7 days after going live, 11.1 per 100 a week: one more week, read again on Dec. 28. No new cells."
+   "verdict": "Review of Dec. 21: 2 clicks on 18 live pages in 7 days after going live, 11.1 per 100 a week: one more week, read again on Dec. 28. No new cells. | Review of Dec. 28: second week 0 clicks on 17 pages (Dec. 21 to 27), after 11 per 100 in its first: failed.",
+   "wave": "wave-2"
   },
   {
    "cat": "gardening-calendars",
@@ -1027,7 +1030,7 @@
   {
    "cat": "video-doorbells-no-subscription",
    "status": "live",
-   "test": "wave-4",
+   "test": "closed",
    "want": 28,
    "min_price": 25,
    "per_brand": 2,
@@ -1049,7 +1052,8 @@
    "cid": 343,
    "live": "2026-12-11",
    "products": 27,
-   "verdict": "Review of Dec. 21: 3 clicks on 27 live pages in 7 days after going live, 11.1 per 100 a week: one more week, read again on Dec. 28. No new cells."
+   "verdict": "Review of Dec. 21: 3 clicks on 27 live pages in 7 days after going live, 11.1 per 100 a week: one more week, read again on Dec. 28. No new cells. | Closed Dec. 27, 2026: the category was hidden with a 301 in the cleanup outside the subject (the owner's order).",
+   "wave": "wave-4"
   },
   {
    "cat": "baby-monitors-no-wifi",
@@ -1110,7 +1114,7 @@
   {
    "cat": "e-ink-writing-tablets",
    "status": "live",
-   "test": "wave-4",
+   "test": "closed",
    "want": 28,
    "min_price": 80,
    "per_brand": 2,
@@ -1132,7 +1136,8 @@
    "cid": 350,
    "live": "2026-12-11",
    "products": 16,
-   "verdict": "Review of Dec. 21: 1 clicks on 14 live pages in 7 days after going live, 7.1 per 100 a week: one more week, read again on Dec. 28. No new cells."
+   "verdict": "Review of Dec. 21: 1 clicks on 14 live pages in 7 days after going live, 7.1 per 100 a week: one more week, read again on Dec. 28. No new cells. | Closed Dec. 27, 2026: the category was hidden with a 301 in the cleanup outside the subject (the owner's order).",
+   "wave": "wave-4"
   },
   {
    "cat": "label-makers",
@@ -2390,7 +2395,7 @@
   {
    "cat": "outdoor-clocks-waterproof",
    "status": "live",
-   "test": "wave-6",
+   "test": "hold",
    "want": 40,
    "min_price": 50,
    "per_brand": 3,
@@ -2412,7 +2417,8 @@
    "live": "2026-12-15",
    "products": 31,
    "cid": 388,
-   "verdict": "Review of Dec. 21: 3 clicks on 29 live pages in 5 days after going live, 14.5 per 100 a week: one more week, read again on Dec. 28. No new cells."
+   "verdict": "Review of Dec. 21: 3 clicks on 29 live pages in 5 days after going live, 14.5 per 100 a week: one more week, read again on Dec. 28. No new cells. | Review of Dec. 28: second week 2 clicks on 30 pages (Dec. 21 to 27), 7 per 100: neither passed nor failed twice, so Hold; test closed.",
+   "wave": "wave-6"
   },
   {
    "cat": "world-time-zone-clocks",
@@ -2562,7 +2568,7 @@
   {
    "cat": "computer-desks-60-inch-and-wider",
    "status": "live",
-   "test": "wave-6",
+   "test": "closed",
    "want": 40,
    "min_price": 80,
    "per_brand": 3,
@@ -2584,7 +2590,8 @@
    "live": "2026-12-15",
    "cid": 391,
    "products": 28,
-   "verdict": "Review of Dec. 21: 1 clicks on 28 live pages in 5 days after going live, 5.0 per 100 a week: one more week, read again on Dec. 28. No new cells."
+   "verdict": "Review of Dec. 21: 1 clicks on 28 live pages in 5 days after going live, 5.0 per 100 a week: one more week, read again on Dec. 28. No new cells. | Closed Dec. 27, 2026: the category was hidden with a 301 in the cleanup outside the subject (the owner's order).",
+   "wave": "wave-6"
   },
   {
    "cat": "yearly-dry-erase-wall-planners",
@@ -2602,7 +2609,7 @@
    ],
    "note": "Queued Dec. 15 on the owner's order (the owner's own list of 14 ideas, each checked against the live categories and scanned through the Creators API: one query, four pages, 28 pass). Owner-ordered: does not count toward the four test cells a day. Scout the pick with a scratch plan (cid 0) and all three queries BEFORE mkcat; under 15 real products after the title read: drop, no category. Sizes and counts as the listing states; no outcome wording.",
    "added": "2026-12-15",
-   "test": "wave-7",
+   "test": "passed",
    "new": {
     "title": "2027 Dry Erase Yearly Wall Planners",
     "parent_id": 18,
@@ -2611,7 +2618,9 @@
    },
    "live": "2026-12-15",
    "products": 42,
-   "cid": 392
+   "cid": 392,
+   "wave": "wave-7",
+   "verdict": "Review of Dec. 28: 14 clicks on 42 pages in 7 days after going live, 33 per 100; 7 clicks in Dec. 21 to 27: passed."
   },
   {
    "cat": "yearly-wall-planners",
@@ -2649,7 +2658,7 @@
    ],
    "note": "Queued Dec. 15 on the owner's order (the owner's own list of 14 ideas, each checked against the live categories and scanned through the Creators API: one query, four pages, 21 pass). Owner-ordered: does not count toward the four test cells a day. Scout the pick with a scratch plan (cid 0) and all three queries BEFORE mkcat; under 15 real products after the title read: drop, no category. Sizes and counts as the listing states; no outcome wording.",
    "added": "2026-12-15",
-   "test": "wave-7",
+   "test": "passed",
    "new": {
     "title": "Glass Dry Erase Calendars",
     "parent_id": 18,
@@ -2658,7 +2667,9 @@
    },
    "live": "2026-12-15",
    "products": 22,
-   "cid": 393
+   "cid": 393,
+   "wave": "wave-7",
+   "verdict": "Review of Dec. 28: 4 clicks on 24 pages in 7 days after going live, 17 per 100: passed by the rule, but 0 clicks in Dec. 21 to 27, so nothing is built on it."
   },
   {
    "cat": "magnetic-weekly-planner-whiteboards",
@@ -2701,7 +2712,7 @@
    ],
    "note": "Queued Dec. 15 on the owner's order (the owner's own list of 14 ideas, each checked against the live categories and scanned through the Creators API: one query, four pages, 19 and 16 (two queries) pass). Owner-ordered: does not count toward the four test cells a day. Scout the pick with a scratch plan (cid 0) and all three queries BEFORE mkcat; under 15 real products after the title read: drop, no category. Sizes and counts as the listing states; no outcome wording. Live Dec. 15: 15 new pages and 5 live meal and menu boards moved in from dry-erase-calendars.",
    "added": "2026-12-15",
-   "test": "wave-7",
+   "test": "failed",
    "new": {
     "title": "Meal Planner Boards for the Wall",
     "parent_id": 18,
@@ -2710,7 +2721,9 @@
    },
    "live": "2026-12-15",
    "products": 20,
-   "cid": 395
+   "cid": 395,
+   "wave": "wave-7",
+   "verdict": "Review of Dec. 28: 0 clicks on 19 pages in 7 days after going live and 0 in Dec. 21 to 27: failed."
   },
   {
    "cat": "teacher-planners",
@@ -2759,7 +2772,8 @@
    "live": "2026-12-16",
    "products": 18,
    "cid": 396,
-   "run_note": "18 live; 7 ten-inch family calendar displays from the same queries went to 10-inch-digital-calendars (239)"
+   "run_note": "18 live; 7 ten-inch family calendar displays from the same queries went to 10-inch-digital-calendars (239)",
+   "verdict": "Review of Dec. 28: 1 click on 22 pages in 7 days after going live, 5 per 100, and 1 in Dec. 21 to 27: one more week."
   },
   {
    "cat": "kanban-and-project-boards",
@@ -3158,7 +3172,7 @@
   {
    "cat": "moving-gear-wall-clocks",
    "status": "live",
-   "test": "wave-6",
+   "test": "failed",
    "want": 40,
    "min_price": 40,
    "per_brand": 3,
@@ -3180,7 +3194,9 @@
    },
    "live": "2026-12-17",
    "products": 30,
-   "cid": 401
+   "cid": 401,
+   "wave": "wave-6",
+   "verdict": "Review of Dec. 28: 0 clicks on 27 pages in 7 days after going live, 1 later: failed."
   },
   {
    "cat": "conference-speakerphones",
@@ -3629,11 +3645,13 @@
     "subtitle": "Wall clocks 24 inches across, compared by diameter, material, movement and battery type from each listing.",
     "meta_title": "24 Inch Wall Clocks"
    },
-   "test": "wave-7",
+   "test": "failed",
    "cid": 405,
    "live": "2026-12-18",
    "products": 37,
-   "new_products": 37
+   "new_products": 37,
+   "wave": "wave-7",
+   "verdict": "Review of Dec. 28: 0 clicks on 37 pages in 7 days after going live, 1 later: failed."
   },
   {
    "cat": "large-display-stopwatch-timers",
@@ -3657,11 +3675,13 @@
     "subtitle": "Large display stopwatch and countdown timers for a wall or tripod, compared by digit height, size, power and remote from each listing.",
     "meta_title": "Large Display Stopwatch Timers"
    },
-   "test": "wave-7",
+   "test": "passed",
    "cid": 406,
    "live": "2026-12-18",
    "products": 21,
-   "new_products": 21
+   "new_products": 21,
+   "wave": "wave-7",
+   "verdict": "Review of Dec. 28: 4 clicks on 21 pages in 7 days after going live, 19 per 100: passed, on four clicks."
   },
   {
    "cat": "alarm-clocks-with-wireless-charging",
@@ -3859,12 +3879,13 @@
     "subtitle": "Dry erase calendar boards 24 x 18 inches, compared by frame, magnetic surface, cork section and grid (month or week) from each listing.",
     "meta_title": "24 x 18 Inch Dry Erase Calendars for the Wall"
    },
-   "must_title": "(24 ?(\\\"|in(ch(es)?)?\\.?|\\'\\')? ?x ?18|18 ?(\\\"|in(ch(es)?)?\\.?|\\'\\')? ?x ?24)"
+   "must_title": "(24 ?(\\\"|in(ch(es)?)?\\.?|\\'\\')? ?x ?18|18 ?(\\\"|in(ch(es)?)?\\.?|\\'\\')? ?x ?24)",
+   "verdict": "Review of Dec. 28: 2 clicks on 34 pages in 7 days after going live, 6 per 100: one more week."
   },
   {
    "cat": "dry-erase-calendars-36-x-24",
    "status": "live",
-   "test": "wave-8",
+   "test": "failed",
    "want": 40,
    "min_price": 15,
    "per_brand": 3,
@@ -3890,12 +3911,14 @@
     "subtitle": "Dry erase calendar boards and sheets 36 x 24 inches, compared by surface, frame, months shown and mounting from each listing.",
     "meta_title": "36 x 24 Inch Dry Erase Calendars for the Wall"
    },
-   "must_title": "(36 ?(\\\"|in(ch(es)?)?\\.?|\\'\\')? ?x ?24|24 ?(\\\"|in(ch(es)?)?\\.?|\\'\\')? ?x ?36)"
+   "must_title": "(36 ?(\\\"|in(ch(es)?)?\\.?|\\'\\')? ?x ?24|24 ?(\\\"|in(ch(es)?)?\\.?|\\'\\')? ?x ?36)",
+   "wave": "wave-8",
+   "verdict": "Review of Dec. 28: 0 clicks on 33 pages in 7 days after going live: failed."
   },
   {
    "cat": "chalkboard-calendars",
    "status": "live",
-   "test": "wave-8",
+   "test": "failed",
    "want": 40,
    "min_price": 15,
    "per_brand": 3,
@@ -3918,12 +3941,14 @@
     "parent_id": 18,
     "subtitle": "Chalkboard wall calendars with a monthly or weekly grid, compared by size in inches, magnetic surface and frame from each listing.",
     "meta_title": "Chalkboard Calendars for the Wall"
-   }
+   },
+   "wave": "wave-8",
+   "verdict": "Review of Dec. 28: 1 click on 23 pages in 7 days after going live, 4 per 100: failed."
   },
   {
    "cat": "japanese-calendars-2027",
    "status": "live",
-   "test": "wave-8",
+   "test": "failed",
    "want": 30,
    "min_price": 8,
    "per_brand": 3,
@@ -3946,11 +3971,13 @@
     "parent_id": 18,
     "subtitle": "2027 calendars made in or about Japan, compared by size in inches, format and the art or holidays each listing names.",
     "meta_title": "2027 Japanese Calendars"
-   }
+   },
+   "wave": "wave-8",
+   "verdict": "Review of Dec. 28: 0 clicks on 18 pages in 7 days after going live: failed."
   },
   {
    "cat": "wall-clocks-20-inch",
-   "status": "dropped: held by the review of Dec. 21, 2026, not scouted and no category created: the same shape as wall-clocks-24-inch (405, live Dec. 18, 0 clicks on 37 pages in its first two days) in a family at 6.4 clicks per 100. The review of Dec. 28 sets it back to open if the 24 inch cell reads 15 or more",
+   "status": "dropped: held by the review of Dec. 21, 2026, never scouted; its sibling wall-clocks-24-inch failed at the review of Dec. 28",
    "want": 40,
    "min_price": 40,
    "per_brand": 3,
@@ -4851,7 +4878,6 @@
    "new_products": 9
   }
  ],
- "push": "Christmas push Dec. 8 to 25, 2026: four cells a day (shop/ROUTINES.md)",
  "tests": "Test wave 1 (Dec. 8, 2026): cells with \"test\": \"wave-1\" open one small category each in a product shape not yet tried. Judged by Routine 5 seven days after going live (shop/ROUTINES.md, Tests). Test wave 2 (Dec. 9, 2026): eleven cells with \"test\": \"wave-2\", all in shapes the shop does not hold (a supply scan on Dec. 9 found 0 to 4 of the first 20 listings in the shop for each). Test wave 4 (Dec. 10, 2026, the owner's order): eight cells with \"test\": \"wave-4\" outside the calendar subject, in the shape that sells digital calendars (a measured fact plus the subscription or connection term shoppers ask assistants about). Supply scan of Dec. 10: 22 to 43 listings pass the filters in five pages for each. Wave 5 (Dec. 13, 2026): 14 cells of $80 and over outside the calendar subject (ROUTINES.md, \"Test wave 5\"). Closed Dec. 17, 2026 (the owner's order): waves 4, 5 and 6 get no new cells; their open cells are dropped and the live ones are judged on Dec. 21 by the rule above (ROUTINES.md, \"Back to the subject\"). Wave 8 (Dec. 19, 2026, the owner's order after the supply in digital calendars and planners ran out): four cells with \"test\": \"wave-8\" inside the subject (dry erase calendars 24 x 18 and 36 x 24 in, chalkboard calendars, Japanese calendars), read seven days after each goes live; they are taken first and do not count toward the four test cells a day.",
- "review": "Dec. 21, 2026 (shop/reports/weekly.md): gate red, pace half. No open cell. Planners in Harvest, digital calendars Grow with no supply, paper calendars Hold: no run adds a cell or scans before the review of Dec. 28 unless the owner sets pace back to full. Dec. 23, 2026: the owner ordered products into the queue; nine top-ups added, pace stays half (05:07 and 21:07 runs, four cells each). Dec. 26, 2026: the owner ordered researched products into the queue and that it never runs empty; 16 cells added, pace full until the review of Dec. 28 sets it again, and the refill of Routine 2 is open (ROUTINES.md, 'This week')."
+ "review": "Dec. 21, 2026 (shop/reports/weekly.md): gate red, pace half. No open cell. Planners in Harvest, digital calendars Grow with no supply, paper calendars Hold: no run adds a cell or scans before the review of Dec. 28 unless the owner sets pace back to full. Dec. 23, 2026: the owner ordered products into the queue; nine top-ups added, pace stays half (05:07 and 21:07 runs, four cells each). Dec. 26, 2026: the owner ordered researched products into the queue and that it never runs empty; 16 cells added, pace full until the review of Dec. 28 sets it again, and the refill of Routine 2 is open (ROUTINES.md, 'This week'). Dec. 28, 2026 (shop/reports/weekly.md): gate red, three of four. Pace stays \"stopped\" (the owner's yes of Dec. 27) until the reading of Jan. 10, 2027; the review changed no pace and opened no cell. Digital calendars Harvest (50, 38, 29 per 100 live), planners and calendars Hold, clocks, journals and gifts under 5. Waves 7 and 8 have their verdicts."
 }
