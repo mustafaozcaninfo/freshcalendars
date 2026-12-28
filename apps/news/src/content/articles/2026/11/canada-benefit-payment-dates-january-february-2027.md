@@ -99,7 +99,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/canada-holidays/"
     label: "Canada holidays calendar"
-related: [alberta-child-and-family-benefit-november-2026-payment-date, ontario-trillium-benefit-november-2026-payment-date-otb, gst-payment-dates-2027-cgeb-january-5]
+related: [canada-benefit-payment-dates-2027-cpp-oas-ccb, alberta-child-and-family-benefit-november-2026-payment-date, ontario-trillium-benefit-november-2026-payment-date-otb]
 downloads:
   - group: "Canada Benefit Payment Dates printables"
     title: "Canada Benefit Payment Dates, Jan. and Feb. 2027"
