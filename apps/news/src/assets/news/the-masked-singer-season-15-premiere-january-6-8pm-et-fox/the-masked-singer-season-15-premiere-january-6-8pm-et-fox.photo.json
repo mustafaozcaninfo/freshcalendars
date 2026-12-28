@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:7f238993-5eed-46fd-a331-959ebacd175c",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Mask-shop-Venice",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=144841407",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/4/46/Mask-shop-Venice.jpg",
+  "width": 4310,
+  "height": 2801,
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "thumb": "https://api.openverse.org/v1/images/7f238993-5eed-46fd-a331-959ebacd175c/thumb/",
+  "author": "GabrielleMerk",
+  "authorUrl": "https://commons.wikimedia.org/wiki/User:GabrielleMerk",
+  "ok": true,
+  "slug": "the-masked-singer-season-15-premiere-january-6-8pm-et-fox",
+  "fetchedAt": "2026-12-28T21:41:31.087Z",
+  "original": "4310×2801",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: GabrielleMerk / wikimedia, cropped, edited",
+  "overlay": true
+}

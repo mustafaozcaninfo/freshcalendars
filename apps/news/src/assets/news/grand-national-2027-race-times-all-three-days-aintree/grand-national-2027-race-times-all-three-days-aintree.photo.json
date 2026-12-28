@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:37f2d5e5-7d09-470f-8c11-f727c7c69472",
+  "source": "Openverse",
+  "provider": "rawpixel",
+  "title": "Liverpool National Steeplechase Aintree, 1843",
+  "page": "https://www.rawpixel.com/image/9202115/image-clouds-vintage-sky",
+  "file": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIzLTAxL3ljYmF0bXMxMjEzLWltYWdlLmpwZw.jpg",
+  "width": 4096,
+  "height": 1979,
+  "license": "CC0 1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "thumb": "https://api.openverse.org/v1/images/37f2d5e5-7d09-470f-8c11-f727c7c69472/thumb/",
+  "author": "Unknown author",
+  "ok": true,
+  "slug": "grand-national-2027-race-times-all-three-days-aintree",
+  "fetchedAt": "2026-12-28T21:41:02.580Z",
+  "original": "1024×495",
+  "output": "2400×1350",
+  "cropped": false,
+  "framed": true,
+  "credit": "Photo: Unknown author / rawpixel, edited",
+  "overlay": true
+}
