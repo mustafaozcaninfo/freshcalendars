@@ -1,9 +1,9 @@
 ---
 title: "U.S. Figure Skating Championships 2027: Jan. 7-10 Schedule in Utah"
-description: "U.S. Figure Skating Championships 2027: competition Jan. 7-10 in Utah, eight session times, NBC, Peacock, NBC Sports Network (NBCSN) and tickets."
+description: "U.S. Figure Skating Championships 2027: Jan. 7-10 in Utah, eight session times, Alysa Liu's Jan. 9 special performance, TV and tickets."
 type: news
 publishedAt: "2026-11-04T18:20:00-05:00"
-updatedAt: "2026-12-11T15:40:00-05:00"
+updatedAt: "2026-12-28T11:23:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["us figure skating championships 2027", "us nationals figure skating 2027", "figure skating championships 2027 tickets", "us figure skating championships 2027 tv"]
@@ -19,7 +19,7 @@ assets:
     group: us-figure-skating-championships-2027
     title: "U.S. Figure Skating Championships 2027 Viewing Card"
     subtitle: "Jan. 7-10 in Utah: session times, channels and what is not yet announced"
-    note: "Source: U.S. Figure Skating event page (Dec. 11, 2026) and releases; NBC Sports release of Sept. 17, 2026. Times are Mountain Time."
+    note: "Source: U.S. Figure Skating event page (Dec. 28, 2026) and releases; NBC Sports release of Sept. 17, 2026. Times are Mountain Time."
     description: "A viewing card for the 2027 U.S. Figure Skating Championships, Jan. 7-10 in Utah, with session times, NBC Sports channels and what is not yet announced."
     alt: "Viewing card for the 2027 U.S. Figure Skating Championships with dates, channels and open items"
     data:
@@ -33,13 +33,13 @@ assets:
         - { start: "2027-01-08T14:00-07:00", tz: "America/Denver", title: "Men's short (Group 1), women's free (Group 1)", detail: "Session 4", airing: live, src: 7, quote: ["Friday, Jan. 8", "Session 4 – 2 p.m. – Championship Men's Short Program (Group 1) & Championship Women's Free Skate (Group 1)"] }
         - { start: "2027-01-08T17:10-07:00", tz: "America/Denver", title: "Men's short, women's free (Groups 2 and 3)", detail: "Session 5, medal event", airing: live, src: 8, quote: ["Friday, Jan. 8", "Championship Men's Short Program (Groups 2 & 3) & Championship Women's Free Skate (Groups 2 & 3)/Awards: 5:10 p.m."] }
         - { start: "2027-01-09T13:25-07:00", tz: "America/Denver", title: "Championship free dance", detail: "Session 6, medal event", airing: live, src: 8, quote: ["Saturday, Jan. 9", "Championship Free Dance/Awards: 1:25 p.m."] }
-        - { start: "2027-01-09T18:30-07:00", tz: "America/Denver", title: "Championship pairs free skate", detail: "Session 7, medal event", airing: live, src: 8, quote: ["Saturday, Jan. 9", "Championship Pairs Free Skate/Awards: 6:30 p.m."] }
+        - { start: "2027-01-09T18:00-07:00", tz: "America/Denver", title: "Alysa Liu performance, championship pairs free skate", detail: "Session 7, medal event", airing: live, src: 8, quote: ["Saturday, Jan. 9", "Alysa Liu Special Performance/Championship Pairs Free Skate/Awards: 6 p.m."] }
         - { start: "2027-01-10T12:45-07:00", tz: "America/Denver", title: "Championship men's free skate", detail: "Session 8, medal event", airing: live, src: 7, quote: ["Sunday, Jan. 10", "Session 8 (Medal Event) – 12:45 p.m. – Championship Men's Free Skate"] }
         - { date: "2027-02-22", time: TBA, title: "2027 U.S. Synchronized Skating Championships, Henderson, Nevada", detail: "Feb. 22-27", src: 1, quote: "the 2027 U.S. Synchronized Skating Championships will travel to Henderson, Nevada, February 22-27, 2027." }
       fill: { title: "My skating week", labels: ["Where I watch", "with whom"] }
       unconfirmed:
         - { label: "Channel for each event", why: "NBC lists NBC, Peacock and NBCSN for Jan. 4-10 only" }
-        - { label: "Team selection for Worlds and Four Continents", why: "No official statement found as of Nov. 14, 2026" }
+        - { label: "Team selection for Worlds and Four Continents", why: "No official statement found as of Dec. 28, 2026" }
 hero:
   src: ../../../../assets/news/us-figure-skating-championships-2027-dates-utah/us-figure-skating-championships-2027-dates-utah.webp
   alt: "Exterior of the Maverik Center in the Salt Lake City area, host of the 2027 U.S. Figure Skating Championships"
@@ -54,13 +54,13 @@ hero:
 summary:
   - "U.S. Figure Skating lists the 2027 championships for Jan. 5-10 in Utah; championship practices are Jan. 6 and competition runs Jan. 7-10 at the Maverik Center."
   - "NBC Sports says it presents live coverage Jan. 4-10 on NBC, Peacock and NBCSN, with all times Eastern."
-  - "U.S. Figure Skating's event page lists eight championship sessions in Mountain Time, from 12:55 p.m. on Thu., Jan. 7 to 12:45 p.m. on Sun., Jan. 10."
+  - "U.S. Figure Skating's event page lists eight championship sessions in Mountain Time, from 12:55 p.m. on Thu., Jan. 7 to 12:45 p.m. on Sun., Jan. 10, with an Alysa Liu special performance in the Jan. 9 session at 6 p.m."
   - "All-session tickets went on sale March 26, 2026, from $300 to $1,500 including taxes and fees; single-session tickets went on sale Oct. 1."
 faq:
   - q: "When are the 2027 U.S. Figure Skating Championships?"
     a: "U.S. Figure Skating lists the event for Jan. 5-10, 2027. Championship official practices are Wednesday, Jan. 6, and championship competition runs Thursday, Jan. 7 to Sunday, Jan. 10."
   - q: "Where are the 2027 U.S. Figure Skating Championships?"
-    a: "In Utah. U.S. Figure Skating lists Salt Lake City, Utah, and says practices and competition are at the Maverik Center. It is the first return to Utah since 1999."
+    a: "In Utah. U.S. Figure Skating lists Salt Lake City, Utah, and says practices and competition are at the Maverik Center, which NBC Sports places in West Valley City, Utah. It is the first return to Utah since 1999."
   - q: "What TV channel shows the 2027 U.S. Figure Skating Championships?"
     a: "NBC Sports lists NBC, Peacock and NBCSN for Jan. 4-10, 2027. Which session is on which channel is not yet announced."
   - q: "What time do the 2027 U.S. Figure Skating Championships sessions start?"
@@ -99,7 +99,11 @@ sources:
   - title: "2027 Prevagen U.S. Figure Skating Championships"
     url: "https://usfigureskating.org/feature/2027USChamps"
     publisher: "U.S. Figure Skating"
-    date: "2026-12-11"
+    date: "2026-12-28"
+  - title: "U.S. Figure Skating to Host Fan Fest Presented by Utah Sports Commission"
+    url: "https://usfigureskating.org/news/2026/12/22/press-releases-us-figure-skating-to-host-fan-fest-presented-by-utah-sports-commission.aspx"
+    publisher: "U.S. Figure Skating"
+    date: "2026-12-22"
 downloads:
   - group: "U.S. Figure Skating Championships 2027 Viewing Card printables"
     title: "U.S. Figure Skating Championships 2027 Viewing Card"
@@ -118,16 +122,16 @@ related: [figure-skating-grand-prix-final-2026-schedule-times-chongqing, world-j
 draft: false
 ---
 
-**The 2027 U.S. Figure Skating Championships are listed for Tuesday, Jan. 5 to Sunday, Jan. 10, 2027 in Utah, with championship competition Thursday, Jan. 7 to Sunday, Jan. 10 at the Maverik Center, according to U.S. Figure Skating.** Championship official practices are Wednesday, Jan. 6. NBC Sports lists NBC, Peacock and NBCSN for live coverage on Jan. 4-10. Which session airs on which channel is not yet announced.
+**The 2027 U.S. Figure Skating Championships are listed for Tuesday, Jan. 5 to Sunday, Jan. 10, 2027 in Utah, with championship competition Thursday, Jan. 7 to Sunday, Jan. 10 at the Maverik Center, according to U.S. Figure Skating.** Championship official practices are Wednesday, Jan. 6. NBC Sports lists NBC, Peacock and NBC Sports Network (NBCSN) for live coverage on Jan. 4-10. Which session airs on which channel is not yet announced.
 
-U.S. Figure Skating's own watch schedule lists the event in "Salt Lake City, Utah". Its March 19, 2026 release says the championships "return to Utah for the first time since 1999" and are "held in partnership with the Utah Sports Commission".
+U.S. Figure Skating's own watch schedule lists the event in "Salt Lake City, Utah". Its March 19, 2026 release says the championships "return to Utah for the first time since 1999" and are "held in partnership with the Utah Sports Commission". NBC Sports' Sept. 17 release says the Maverik Center is "in West Valley City, Utah".
 
 ## What we know and what is not yet announced
 
-| Question | Answer as of Dec. 11, 2026 | Source |
+| Question | Answer as of Dec. 28, 2026 | Source |
 |---|---|---|
 | Dates | Tue., Jan. 5 to Sun., Jan. 10, 2027 on the watch schedule; competition Jan. 7-10 | U.S. Figure Skating |
-| Venue | Maverik Center, Utah (Salt Lake City, Utah per U.S. Figure Skating) | U.S. Figure Skating |
+| Venue | Maverik Center, West Valley City (the watch schedule says Salt Lake City, Utah) | NBC Sports, U.S. Figure Skating |
 | Championship session times | Eight sessions in Mountain Time, 12:55 p.m. Jan. 7 to 12:45 p.m. Jan. 10 | U.S. Figure Skating |
 | TV and streaming | NBC, Peacock, NBCSN, Jan. 4-10 | NBC Sports |
 | Channel for each session | Not yet announced | none posted |
@@ -138,7 +142,7 @@ NBC Sports adds "All times Eastern, check local listings, subject to change." It
 
 ## Session schedule: Jan. 6 to Jan. 10, 2027
 
-U.S. Figure Skating's event page lists these sessions and says "All times Mountain Time; Subject to change". The fourth column is our conversion to Eastern Time (ET), 2 hours ahead of Mountain Time.
+U.S. Figure Skating's event page lists these sessions and says "All times Mountain Time; Subject to change". The fourth column is our conversion to Eastern Time (ET), 2 hours ahead of Mountain Time. Session numbers follow U.S. Figure Skating's Oct. 1 release.
 
 | Date | Session | Time | In ET | Event |
 |---|---|---|---|---|
@@ -149,10 +153,10 @@ U.S. Figure Skating's event page lists these sessions and says "All times Mounta
 | Fri., Jan. 8 | 4 | 2 p.m. | 4:00 p.m. | Men's short program (Group 1) and women's free skate (Group 1) |
 | Fri., Jan. 8 | 5 (medal event) | 5:10 p.m. | 7:10 p.m. | Men's short program (Groups 2 and 3) and women's free skate (Groups 2 and 3) |
 | Sat., Jan. 9 | 6 (medal event) | 1:25 p.m. | 3:25 p.m. | Championship free dance |
-| Sat., Jan. 9 | 7 (medal event) | 6:30 p.m. | 8:30 p.m. | Championship pairs free skate |
+| Sat., Jan. 9 | 7 (medal event) | 6 p.m. | 8 p.m. | Alysa Liu special performance and championship pairs free skate |
 | Sun., Jan. 10 | 8 (medal event) | 12:45 p.m. | 2:45 p.m. | Championship men's free skate |
 
-Championship practice and competition are all at the Maverik Center. The event page lists no sessions for Jan. 4 or Jan. 5. Juvenile, intermediate, novice and junior events are at the Salt Lake City Sports Complex, and the page says the new U.S. Figure Skating Development Team Championships for juvenile, intermediate and novice skaters run Jan. 10-14, 2027 there. For comparison, the 2026 championships in St. Louis had junior and novice events on Jan. 5-6 at a separate rink and the championship events on Jan. 7-10 at Enterprise Center, per a U.S. Figure Skating release of Jan. 2, 2026.
+Championship practice and competition are all at the Maverik Center. The event page lists no sessions for Jan. 4 or Jan. 5. Juvenile, intermediate, novice and junior practices and competition are at the Salt Lake City Sports Complex, Jan. 10-14, 2027. The page also says the new U.S. Figure Skating Development Team Championships for juvenile, intermediate and novice skaters run Jan. 10-14, 2027 there. For comparison, the 2026 championships in St. Louis had junior and novice events on Jan. 5-6 at a separate rink and the championship events on Jan. 7-10 at Enterprise Center, per a U.S. Figure Skating release of Jan. 2, 2026.
 
 ## What time will it be in Utah, and what time on the East Coast?
 
@@ -173,7 +177,18 @@ U.S. Figure Skating put all-session tickets on sale at 12 p.m. ET on Thursday, M
 | P2 | $600 |
 | P3 | $300 |
 
-The event page says single-session, all-session and weekend tickets for championship-level competition are on sale. Single-session tickets went on sale Oct. 1, 2026, for the eight sessions above plus the Jan. 6 official practices. Prices vary by session and are on U.S. Figure Skating's ticket page, which we did not copy here. Tickets for junior through juvenile events are to go on sale in late November, according to the Oct. 1 release.
+The event page says single-session, all-session and weekend tickets for championship-level competition are on sale. Single-session tickets went on sale Oct. 1, 2026, for the eight sessions above plus the Jan. 6 official practices. Prices vary by session and are on U.S. Figure Skating's ticket page, which we did not copy here. For junior through juvenile events, the Oct. 1 release said tickets would go on sale in late November and the event page says "in the fall of 2026". No on-sale notice had turned up as of Dec. 28.
+
+## Fan Fest at the Gallivan Center, Jan. 9-10
+
+Fan Fest Presented by the Utah Sports Commission is "Free and open to the public" at the Gallivan Center in downtown Salt Lake City, according to U.S. Figure Skating's Dec. 22, 2026 release.
+
+| Date | Fan Fest hours | On the program |
+|---|---|---|
+| Sat., Jan. 9 | 10 a.m.-4 p.m. | Noon-1:30 p.m.: panel conversation with Olympic champion Alysa Liu, then an autograph session (free for the first 150 fans). 2-3 p.m.: on-ice performances by Olympians Mariah Bell and Ashley Cain. Public skating noon to midnight. |
+| Sun., Jan. 10 | 10 a.m.-7:30 p.m. | 5:30 p.m.: U.S. Championships Closing Party with the newly minted U.S. medalists. Public skating noon to 10 p.m. |
+
+The hours above are the release's. The event page lists shorter ones: 11:30 a.m.-4 p.m. Saturday and 3-7:30 p.m. Sunday.
 
 ## After Utah: the road to Worlds
 
@@ -181,4 +196,4 @@ The International Skating Union (ISU) says the 2027 World Championships are in T
 
 ## Dates to mark on a January 2027 calendar
 
-Mark Jan. 7 and Jan. 10 on the [January 2027 printable calendar](/january-calendars.html) or a [printable weekly calendar](/printable-weekly-calendar.html). The viewing card printable lists the dates, session times and channels, and what is still open. Other Utah and winter events: the [NHL Winter Classic in Salt Lake City](/news/nhl-winter-classic-2027-date-time-avalanche-mammoth-salt-lake-city/), the [World Juniors 2027 schedule](/news/world-juniors-2027-schedule-canada-usa-game-times-printable/) and last month's [Skate Canada International](/news/skate-canada-international-2026-schedule-kelowna-times-tv/).
+Mark Jan. 7 and Jan. 10 on the [January 2027 printable calendar](/january-calendars.html) or a [printable weekly calendar](/printable-weekly-calendar.html). The viewing card printable lists the dates, session times and channels, and what is still open. Other Utah and winter events: the [NHL Winter Classic in Salt Lake City](/news/nhl-winter-classic-2027-date-time-avalanche-mammoth-salt-lake-city/), the [World Juniors 2027 schedule](/news/world-juniors-2027-schedule-canada-usa-game-times-printable/) and [Skate Canada International in Kelowna](/news/skate-canada-international-2026-schedule-kelowna-times-tv/).
