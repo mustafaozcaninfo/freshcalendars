@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T09:14:25.463Z",
+ "generatedAt": "2026-12-28T20:01:06.170Z",
  "site": "sc-domain:freshcalendars.com",
  "windows": [
   {
@@ -2490,58 +2490,57 @@
   "indexed": 58,
   "notIndexed": [
    {
-    "url": "https://freshcalendars.com/news/nyt-connections-hints-answers-december-10-2026-1278/",
+    "url": "https://freshcalendars.com/news/nyt-connections-hints-answers-december-9-2026-1277/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 21
+   },
+   {
+    "url": "https://freshcalendars.com/news/waffle-answer-hints-today-december-8-2026-1782/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 20
+   },
+   {
+    "url": "https://freshcalendars.com/news/nyt-strands-hints-answers-december-10-2026-1012/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 20
+   },
+   {
+    "url": "https://freshcalendars.com/news/nyt-letter-boxed-answer-hints-december-11-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 19
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-midi-crossword-answers-december-10-2026/",
+    "url": "https://freshcalendars.com/news/wordle-hint-answer-today-december-12-2026-2002/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 18
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-connections-sports-edition-hints-answers-december-10-2026-808/",
-    "status": "not indexed",
-    "state": "Excluded by ‘noindex’ tag",
-    "age": 18
-   },
-   {
-    "url": "https://freshcalendars.com/news/nyt-connections-hints-answers-december-12-2026-1280/",
+    "url": "https://freshcalendars.com/news/waffle-answer-hints-today-december-11-2026-1785/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 17
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-mini-crossword-answers-december-12-2026/",
+    "url": "https://freshcalendars.com/news/nyt-spelling-bee-hints-answers-december-13-2026/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 17
+   },
+   {
+    "url": "https://freshcalendars.com/news/nyt-mini-crossword-answers-december-13-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 16
-   },
-   {
-    "url": "https://freshcalendars.com/news/nyt-pips-hints-answers-december-14-2026/",
-    "status": "not indexed",
-    "state": "Excluded by ‘noindex’ tag",
-    "age": 15
-   },
-   {
-    "url": "https://freshcalendars.com/news/wordle-hint-answer-today-december-15-2026-2005/",
-    "status": "not indexed",
-    "state": "Excluded by ‘noindex’ tag",
-    "age": 14
-   },
-   {
-    "url": "https://freshcalendars.com/news/nyt-crossword-answers-december-16-2026/",
-    "status": "not indexed",
-    "state": "Crawled - currently not indexed",
-    "age": 12
    }
   ],
   "states": {
    "Submitted and indexed": 82,
-   "Excluded by ‘noindex’ tag": 7,
-   "Crawled - currently not indexed": 1
+   "Excluded by ‘noindex’ tag": 8
   },
   "unknown": 0
  },
@@ -2550,7 +2549,7 @@
    "path": "https://shop.freshcalendars.com/sitemap.xml",
    "errors": 0,
    "warnings": 0,
-   "lastDownloaded": "2026-12-27T14:23:33.279Z",
+   "lastDownloaded": "2026-12-28T13:30:32.526Z",
    "submitted": 8041
   },
   {
@@ -2564,55 +2563,18 @@
    "path": "https://freshcalendars.com/news/news-sitemap.xml",
    "errors": 0,
    "warnings": 0,
-   "lastDownloaded": "2026-12-27T16:19:45.514Z",
-   "submitted": 113
+   "lastDownloaded": "2026-12-28T13:26:23.016Z",
+   "submitted": 95
   },
   {
    "path": "https://freshcalendars.com/news/sitemap.xml",
    "errors": 0,
    "warnings": 0,
    "lastDownloaded": "2026-12-28T02:03:55.494Z",
-   "submitted": 2348
+   "submitted": 2116
   }
  ],
  "experiments": [
-  {
-   "slug": "dcps-calendar-2026-27-dc-public-schools-breaks",
-   "changedAt": "2026-12-11",
-   "what": "description to the printable PDF (\"District of Columbia Public Schools (DCPS) calendar 2026-27: winter break Dec. 21 to Jan. 1; ...\"), stale \"as of Nov. 23\" sentence out, title kept",
-   "before": {
-    "clicks": 0,
-    "impressions": 317,
-    "ctr": 0,
-    "position": 23
-   },
-   "after": {
-    "clicks": 1,
-    "impressions": 241,
-    "ctr": 0.41,
-    "position": 13.6
-   },
-   "daysAfter": 14
-  },
-  {
-   "slug": "week-numbers-2027-calendar-printable",
-   "changedAt": "2026-12-11",
-   "kind": "ux",
-   "what": "\"What week is it today?\" rewritten for ISO weeks 51-53 and 2027 weeks 1-2, jump line to #what-week-is-it-today, #2027-week-numbers-by-month and #downloads, summary bullet and FAQ moved to weeks 51-53",
-   "before": {
-    "clicks": 9,
-    "impressions": 624,
-    "ctr": 1.44,
-    "position": 6.7
-   },
-   "after": {
-    "clicks": 14,
-    "impressions": 935,
-    "ctr": 1.5,
-    "position": 3.5
-   },
-   "daysAfter": 14
-  },
   {
    "slug": "federal-pay-period-calendar-2027-pay-dates-nfc-gsa-printable",
    "changedAt": "2026-12-12",
@@ -2755,6 +2717,45 @@
    },
    "after": null,
    "daysAfter": 4
+  },
+  {
+   "slug": "whats-open-new-years-eve-new-years-day-2027",
+   "changedAt": "2026-12-28",
+   "what": "owner's SEO brief, title unchanged (\"Are Banks Open New Year's Day 2027? Closed Fri., Jan. 1\"): rows for eight banks (Chase, Bank of America, Wells Fargo, Citi, U.S. Bank, PNC, Capital One, TD Bank) with Dec. 31 and Jan. 1 status, banks named in description, summary and FAQ; target \"is wells fargo / chase bank / bank of america open on new years day\"",
+   "before": {
+    "clicks": 0,
+    "impressions": 538,
+    "ctr": 0,
+    "position": 21.2
+   },
+   "after": null,
+   "daysAfter": 0
+  },
+  {
+   "slug": "outback-steakhouse-closing-locations-list-2026",
+   "changedAt": "2026-12-28",
+   "what": "owner's SEO brief, title unchanged (\"Outback Steakhouse Closing Locations 2026: Five Named Closures\"): \"stores\" in the description and first H2; target \"outback steakhouse closing stores\"",
+   "before": {
+    "clicks": 0,
+    "impressions": 157,
+    "ctr": 0,
+    "position": 19.4
+   },
+   "after": null,
+   "daysAfter": 0
+  },
+  {
+   "slug": "six-nations-2027-fixtures-kick-off-times-uk-us-canada",
+   "changedAt": "2026-12-28",
+   "what": "owner's SEO brief, title unchanged (\"Six Nations 2027 Fixtures: Opens Feb. 5, Kick-Offs in ET\"): \"timetable\" in the description, an H2 and the printable title (\"Six Nations 2027 Fixtures Timetable\"), printable redrawn at the same URL; measured on the PDF URL (\"six nations 2027 fixtures timetable pdf\")",
+   "before": {
+    "clicks": 0,
+    "impressions": 11,
+    "ctr": 0,
+    "position": 22.8
+   },
+   "after": null,
+   "daysAfter": 0
   }
  ],
  "printables": [
