@@ -69,7 +69,7 @@ internalLinks:
     label: "When is Thanksgiving 2026?"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [restaurants-open-thanksgiving-2026-hours-by-chain, bob-evans-thanksgiving-2026-farmhouse-feast-order-by-november-25, cracker-barrel-holiday-menu-2026-thanksgiving-heat-and-serve]
+related: [restaurants-open-thanksgiving-2026-hours-by-chain, bob-evans-thanksgiving-2026-farmhouse-feast-order-by-november-25, metro-diner-menu-prices-2027]
 downloads:
   - group: "Metro Diner Thanksgiving 2026 Holiday Feast Planner printables"
     title: "Metro Diner Thanksgiving 2026 Holiday Feast Planner"

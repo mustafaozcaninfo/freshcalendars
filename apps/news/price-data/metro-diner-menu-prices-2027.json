@@ -1,0 +1,538 @@
+{
+ "chain": "Metro Diner",
+ "currency": "USD",
+ "readings": [
+  {
+   "date": "2026-12-28",
+   "restaurant": "national menu, no restaurant selected",
+   "source": "https://metrodiner.com/menu/",
+   "items": [
+    {
+     "section": "Pancakes & Waffles",
+     "name": "Cinnamon Roll Pancakes",
+     "price": 10.49
+    },
+    {
+     "section": "Pancakes & Waffles",
+     "name": "Belgian Waffle",
+     "price": 8.49
+    },
+    {
+     "section": "Pancakes & Waffles",
+     "name": "Fruity Waffle",
+     "price": 9.99
+    },
+    {
+     "section": "Pancakes & Waffles",
+     "name": "Metro Pancakes",
+     "price": 8.29
+    },
+    {
+     "section": "Pancakes & Waffles",
+     "name": "Croissant French Toast",
+     "price": 11.49
+    },
+    {
+     "section": "Breakfast Favorites",
+     "name": "Fried Chicken & Waffle",
+     "price": 16.99
+    },
+    {
+     "section": "Breakfast Favorites",
+     "name": "Steak & Scramble Bowl",
+     "price": 15.69
+    },
+    {
+     "section": "Breakfast Favorites",
+     "name": "Bissell Breakfast",
+     "price": 12.49
+    },
+    {
+     "section": "Breakfast Favorites",
+     "name": "Biscuits & Sausage Gravy",
+     "price": 12.99
+    },
+    {
+     "section": "Breakfast Favorites",
+     "name": "Avocado Toast",
+     "price": 9.69
+    },
+    {
+     "section": "Breakfast Favorites",
+     "name": "Oatmeal Breakfast",
+     "price": 6.29
+    },
+    {
+     "section": "Breakfast Favorites",
+     "name": "Bacon Avocado Scramble Bowl",
+     "price": 12.69
+    },
+    {
+     "section": "Breakfast Favorites",
+     "name": "Southwest Scramble Bowl",
+     "price": 12.69
+    },
+    {
+     "section": "Breakfast Favorites",
+     "name": "Meat Lover’s Scramble Bowl",
+     "price": 12.69
+    },
+    {
+     "section": "Breakfast Favorites",
+     "name": "Huevos Rancheros",
+     "price": 13.49
+    },
+    {
+     "section": "Eggs & Omelets",
+     "name": "Three Egg Breakfast",
+     "price": 11.59
+    },
+    {
+     "section": "Eggs & Omelets",
+     "name": "Two Egg Breakfast",
+     "price": 11.29
+    },
+    {
+     "section": "Eggs & Omelets",
+     "name": "Protein Breakfast",
+     "price": 11.69
+    },
+    {
+     "section": "Eggs & Omelets",
+     "name": "Western Omelet",
+     "price": 12.79
+    },
+    {
+     "section": "Eggs & Omelets",
+     "name": "Veggie Omelet",
+     "price": 12.79
+    },
+    {
+     "section": "Eggs & Omelets",
+     "name": "Meat Lovers Omelet",
+     "price": 12.79
+    },
+    {
+     "section": "Eggs & Omelets",
+     "name": "French Toast Breakfast",
+     "price": 14.79
+    },
+    {
+     "section": "Eggs & Omelets",
+     "name": "Croissant French Toast Breakfast",
+     "price": 15.79
+    },
+    {
+     "section": "Eggs & Omelets",
+     "name": "Classic Eggs Benedict",
+     "price": 12.79
+    },
+    {
+     "section": "Eggs & Omelets",
+     "name": "San Francisco Benedict",
+     "price": 13.29
+    },
+    {
+     "section": "Eggs & Omelets",
+     "name": "Fried Chicken Benedict",
+     "price": 12.49
+    },
+    {
+     "section": "Burgers & Sandwiches",
+     "name": "Avocado Breakfast Sandwich",
+     "price": 11.89
+    },
+    {
+     "section": "Burgers & Sandwiches",
+     "name": "Bacon, Egg & Cheese Croissant",
+     "price": 9.99
+    },
+    {
+     "section": "Burgers & Sandwiches",
+     "name": "Bbq Bacon Burger",
+     "price": 14.29
+    },
+    {
+     "section": "Burgers & Sandwiches",
+     "name": "Breakfast Burger",
+     "price": 14.59
+    },
+    {
+     "section": "Burgers & Sandwiches",
+     "name": "Chicken Salad Croissant",
+     "price": 11.69
+    },
+    {
+     "section": "Burgers & Sandwiches",
+     "name": "Classic Burger",
+     "price": 12.69
+    },
+    {
+     "section": "Burgers & Sandwiches",
+     "name": "Double Decker Blt",
+     "price": 12.99
+    },
+    {
+     "section": "Burgers & Sandwiches",
+     "name": "Fried Chicken Sandwich",
+     "price": 12.69
+    },
+    {
+     "section": "Burgers & Sandwiches",
+     "name": "Grilled 3 Cheese",
+     "price": 8.29
+    },
+    {
+     "section": "Burgers & Sandwiches",
+     "name": "Loaded Burger Bowl",
+     "price": 12.69
+    },
+    {
+     "section": "Burgers & Sandwiches",
+     "name": "Metro Club",
+     "price": 15.29
+    },
+    {
+     "section": "Burgers & Sandwiches",
+     "name": "Philly Cheesesteak",
+     "price": 13.99
+    },
+    {
+     "section": "Burgers & Sandwiches",
+     "name": "Spicy Honey Chicken Biscuit",
+     "price": 8.29
+    },
+    {
+     "section": "Burgers & Sandwiches",
+     "name": "Spicy Honey Chicken Sandwich",
+     "price": 11.49
+    },
+    {
+     "section": "Lunch & Dinner Favorites",
+     "name": "Chicken Pot Pie",
+     "price": 13.29
+    },
+    {
+     "section": "Lunch & Dinner Favorites",
+     "name": "Chicken Tender Plate",
+     "price": 13.29
+    },
+    {
+     "section": "Lunch & Dinner Favorites",
+     "name": "Fish & Chips",
+     "price": 14.99
+    },
+    {
+     "section": "Lunch & Dinner Favorites",
+     "name": "Fried Chicken & Waffle",
+     "price": 16.99
+    },
+    {
+     "section": "Lunch & Dinner Favorites",
+     "name": "Fried Chicken Plate",
+     "price": 16.99
+    },
+    {
+     "section": "Lunch & Dinner Favorites",
+     "name": "Iron City Meatloaf",
+     "price": 14.29
+    },
+    {
+     "section": "Lunch & Dinner Favorites",
+     "name": "Ribs & Chicken Combo",
+     "price": 19.99
+    },
+    {
+     "section": "Lunch & Dinner Favorites",
+     "name": "Ribs 1/2 Rack",
+     "price": 16.99
+    },
+    {
+     "section": "Lunch & Dinner Favorites",
+     "name": "Ribs Full Rack",
+     "price": 20.99
+    },
+    {
+     "section": "Lunch & Dinner Favorites",
+     "name": "Roasted Turkey Plate",
+     "price": 14.49
+    },
+    {
+     "section": "Lunch & Dinner Favorites",
+     "name": "Shepherd's Pie",
+     "price": 13.29
+    },
+    {
+     "section": "Lunch & Dinner Favorites",
+     "name": "Steak Tips",
+     "price": 15.99
+    },
+    {
+     "section": "Lunch & Dinner Favorites",
+     "name": "Tangy Chicken Bowl",
+     "price": 11.69
+    },
+    {
+     "section": "Lunch & Dinner Favorites",
+     "name": "Teriyaki Salmon Plate",
+     "price": 16.99
+    },
+    {
+     "section": "Lunch & Dinner Favorites",
+     "name": "Teriyaki Salmon Bowl",
+     "price": 16.89
+    },
+    {
+     "section": "Lunch & Dinner Favorites",
+     "name": "Teriyaki Steak Bowl",
+     "price": 14.49
+    },
+    {
+     "section": "Starters",
+     "name": "Cheese Fries",
+     "price": 9.29
+    },
+    {
+     "section": "Starters",
+     "name": "Fried Cheese Curds",
+     "price": 9.99
+    },
+    {
+     "section": "Starters",
+     "name": "Huevos Rancheros",
+     "price": 13.49
+    },
+    {
+     "section": "Starters",
+     "name": "Onion Rings",
+     "price": 9.29
+    },
+    {
+     "section": "Starters",
+     "name": "Poutine",
+     "price": 9.99
+    },
+    {
+     "section": "Entrée Salads & Soups",
+     "name": "Chicken Tender Salad",
+     "price": 12.29
+    },
+    {
+     "section": "Entrée Salads & Soups",
+     "name": "Chicken Caesar Salad",
+     "price": 12.29
+    },
+    {
+     "section": "Entrée Salads & Soups",
+     "name": "Caesar Salad",
+     "price": 9.29
+    },
+    {
+     "section": "Entrée Salads & Soups",
+     "name": "House Salad",
+     "price": 9.29
+    },
+    {
+     "section": "Entrée Salads & Soups",
+     "name": "Chicken Noodle Soup",
+     "price": 3.99
+    },
+    {
+     "section": "Sides",
+     "name": "Mash Potatoes & Gravy",
+     "price": 3.99
+    },
+    {
+     "section": "Sides",
+     "name": "Macaroni And Cheese",
+     "price": 4.29
+    },
+    {
+     "section": "Sides",
+     "name": "Green Beans",
+     "price": 3.99
+    },
+    {
+     "section": "Sides",
+     "name": "Fruit",
+     "price": 4.29
+    },
+    {
+     "section": "Sides",
+     "name": "French Fries",
+     "price": 3.99
+    },
+    {
+     "section": "Sides",
+     "name": "Coleslaw",
+     "price": 3.99
+    },
+    {
+     "section": "Sides",
+     "name": "Broccoli",
+     "price": 3.99
+    },
+    {
+     "section": "Sides",
+     "name": "Turkey Links",
+     "price": 3.99
+    },
+    {
+     "section": "Sides",
+     "name": "Toast",
+     "price": 2.79
+    },
+    {
+     "section": "Sides",
+     "name": "Sausage Gravy",
+     "price": 3.29
+    },
+    {
+     "section": "Sides",
+     "name": "Biscuit & Gravy Side",
+     "price": 6.99
+    },
+    {
+     "section": "Sides",
+     "name": "Sausage Patties",
+     "price": 3.99
+    },
+    {
+     "section": "Sides",
+     "name": "Sausage Links",
+     "price": 3.99
+    },
+    {
+     "section": "Sides",
+     "name": "Home Fries",
+     "price": 3.99
+    },
+    {
+     "section": "Sides",
+     "name": "Hashbrowns",
+     "price": 3.99
+    },
+    {
+     "section": "Sides",
+     "name": "Grits",
+     "price": 2.99
+    },
+    {
+     "section": "Sides",
+     "name": "Cheese Grits",
+     "price": 3.49
+    },
+    {
+     "section": "Sides",
+     "name": "Canadian Bacon",
+     "price": 3.99
+    },
+    {
+     "section": "Sides",
+     "name": "Bacon",
+     "price": 3.99
+    },
+    {
+     "section": "Sides",
+     "name": "Egg",
+     "price": 1.5
+    },
+    {
+     "section": "Sides",
+     "name": "Biscuit",
+     "price": 1.89
+    },
+    {
+     "section": "Desserts",
+     "name": "Chocolate Cake",
+     "price": 5.99
+    },
+    {
+     "section": "Kid's Menu",
+     "name": "Kid's Bissell",
+     "price": 7.49
+    },
+    {
+     "section": "Kid's Menu",
+     "name": "Kid's Grilled Cheese",
+     "price": 5.99
+    },
+    {
+     "section": "Kid's Menu",
+     "name": "Kid's Chicken & Waffle",
+     "price": 8.79
+    },
+    {
+     "section": "Kid's Menu",
+     "name": "Kid's Mac & Cheese",
+     "price": 5.99
+    },
+    {
+     "section": "Kid's Menu",
+     "name": "Kid's Pancakes",
+     "price": 4.79
+    },
+    {
+     "section": "Kid's Menu",
+     "name": "Kid's Platter",
+     "price": 6.99
+    },
+    {
+     "section": "Kid's Menu",
+     "name": "Kid's Tenders",
+     "price": 6.99
+    },
+    {
+     "section": "Kid's Menu",
+     "name": "Kid's Waffle",
+     "price": 4.99
+    },
+    {
+     "section": "Family Meals",
+     "name": "Fried Chicken & Waffles For 4",
+     "price": 49.0
+    },
+    {
+     "section": "Family Meals",
+     "name": "Fried Chicken For 4",
+     "price": 49.0
+    },
+    {
+     "section": "Family Meals",
+     "name": "Iron City Meatloaf For 4",
+     "price": 56.0
+    },
+    {
+     "section": "Family Meals",
+     "name": "Chicken Tenders For 4",
+     "price": 49.0
+    },
+    {
+     "section": "Family Meals",
+     "name": "Roasted Turkey For 4",
+     "price": 56.0
+    },
+    {
+     "section": "Family Meals",
+     "name": "The Bissell Platter For 4",
+     "price": 45.0
+    },
+    {
+     "section": "Family Meals",
+     "name": "Chicken Biscuits For 4",
+     "price": 27.0
+    },
+    {
+     "section": "Family Meals",
+     "name": "House Salad For 4",
+     "price": 12.0
+    },
+    {
+     "section": "Family Meals",
+     "name": "Caesar Salad For 4",
+     "price": 12.0
+    }
+   ]
+  }
+ ]
+}
