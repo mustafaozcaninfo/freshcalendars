@@ -1,12 +1,12 @@
 ---
 title: "NFL Playoff Schedule 2027: Wild Card Jan. 16-18, Super Bowl Feb. 14"
-description: "NFL playoff schedule 2027: Wild Card Weekend is Jan. 16-18 and Super Bowl 61 (LXI) is Feb. 14. Dates by round, days between rounds and a printable bracket."
+description: "NFL playoff schedule 2027: Wild Card Jan. 16-18, Super Bowl 61 (LXI) Feb. 14. Teams that have clinched or are eliminated, plus a printable bracket."
 type: news
 publishedAt: "2026-10-30T23:59:00-04:00"
-updatedAt: "2026-12-24T21:25:00-05:00"
+updatedAt: "2026-12-28T05:25:00-05:00"
 authors: [jessica-hartwell]
 category: sports
-keywords: ["nfl playoff schedule 2027", "when do nfl playoffs start 2027", "wild card weekend 2027", "nfl divisional round 2027", "nfl championship games 2027"]
+keywords: ["nfl playoff schedule 2027", "when do nfl playoffs start 2027", "wild card weekend 2027", "nfl divisional round 2027", "nfl playoff picture"]
 hero:
   src: ../../../../assets/news/nfl-playoff-schedule-2027-wild-card-divisional-championship-super-bowl-lxi/nfl-playoff-schedule-2027-wild-card-divisional-championship-super-bowl-lxi.webp
   alt: "Aerial view of Vaught-Hemingway Stadium, a college football stadium, for the NFL playoff schedule 2027"
@@ -20,7 +20,7 @@ hero:
 summary:
   - "The NFL's 2026-27 important dates list Week 18 on Jan. 9-10, 2027 and Wild Card Weekend on Jan. 16-18, 2027."
   - "The Divisional Playoffs are Jan. 23-24, the American Football Conference (AFC) and National Football Conference (NFC) Championship Games are Sunday, Jan. 31, and Super Bowl LXI is Sunday, Feb. 14 at SoFi Stadium."
-  - "From the end of Week 18 on Jan. 10 to the Super Bowl is 35 days; from the Championship Games to the Super Bowl is 14 days."
+  - "After Sunday, Dec. 27, 2026, NFL.com showed seven teams with a playoff spot clinched and 14 eliminated; the Kansas City Chiefs, No. 5 in the AFC at 10-5, had not clinched."
   - "Super Bowl LXI kicks off at 6 p.m. ET. Matchups, kickoff times and TV for the Wild Card, Divisional and Championship rounds are not yet announced."
 faq:
   - q: "When do the NFL playoffs start in 2027?"
@@ -33,6 +33,8 @@ faq:
     a: "Super Bowl LXI kicks off at 6 p.m. ET on Feb. 14, ESPN says. Times for the Wild Card, Divisional and Championship rounds are not yet announced."
   - q: "Where and when is Super Bowl LXI?"
     a: "Sunday, Feb. 14, 2027, at 6 p.m. ET from SoFi Stadium in Inglewood, California, per ESPN. Disney says ESPN and ABC carry the traditional presentation and Disney+ livestreams it."
+  - q: "Are the Chiefs in the NFL playoffs?"
+    a: "Not yet, as of the morning of Monday, Dec. 28, 2026. Kansas City is 10-5 and No. 5 in the AFC order on NFL.com, still alive but without a clinched spot."
 sources:
   - title: "2026-27 National Football League important dates"
     url: "https://www.nfl.com/news/2026-27-national-football-league-important-dates"
@@ -64,6 +66,19 @@ sources:
     date: "2026-12-01"
   - title: "Super Bowl LXI - Event Info Overview"
     url: "https://www.nfl.com/news/super-bowl-lxi-event-info-overview"
+    publisher: "NFL.com"
+  - title: "NFL Playoff Picture 2026: Seeds & Clinching Scenarios"
+    url: "https://www.nfl.com/standings/playoff-picture"
+    publisher: "NFL.com"
+  - title: "NFL Week 16 playoff picture: Clinching scenarios for postseason spots, divisions"
+    url: "https://www.espn.com/nfl/story/_/id/50850102/nfl-playoff-picture-2026-clinching-scenarios-week-16"
+    publisher: "ESPN"
+  - title: "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16"
+    url: "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16"
+    publisher: "NBC Sports"
+    date: "2026-12-28"
+  - title: "2027 Pro Bowl Voting - Ballot Closed"
+    url: "https://www.nfl.com/pro-bowl/vote"
     publisher: "NFL.com"
 internalLinks:
   - href: "/january-calendars.html"
@@ -127,7 +142,39 @@ draft: false
 
 *Dates: NFL, 2026-27 National Football League important dates. Weekdays computed by Fresh Calendars.*
 
-The NFL's schedules page shows three time slots on Saturday, Jan. 9: 1:00 p.m. Eastern Time (ET) on Netflix, then 4:30 p.m. ET and 8:00 p.m. ET on ESPN and ABC. The games for each slot are announced after Week 17, when the league sets Week 18 matchups, dates and networks. Kickoff times and TV for the Wild Card, Divisional and Championship rounds are not yet announced; they are set after Week 18.
+The NFL's schedules page shows three time slots on Saturday, Jan. 9: 1:00 p.m. Eastern Time (ET) on Netflix, then 4:30 p.m. ET and 8:00 p.m. ET on ESPN and ABC. The games for each slot are announced after Week 17, when the league sets Week 18 matchups, dates and networks. Kickoff times and TV for the Wild Card, Divisional and Championship rounds are not yet announced; they are set after Week 18. Week 17 runs from Thursday, Dec. 31 to Monday, Jan. 4, and the Week 18 matchups are slotted after it.
+
+## Which teams have clinched an NFL playoff spot?
+
+Seven teams had clinched a playoff spot after the games of Sunday, Dec. 27, 2026, according to NFL.com's playoff picture, which left four spots open in the AFC and three in the NFC. Division titles below are as reported by ESPN and NBC Sports. Giants at Lions on Monday, Dec. 28, at 8:15 p.m. ET on ESPN is the last Week 16 game, and its result is not counted here.
+
+| Conference | Team | Record through Dec. 27 | Clinched |
+|---|---|---|---|
+| AFC | Buffalo Bills | 13-2 | AFC East title |
+| AFC | Denver Broncos | 11-4 | Playoff berth |
+| AFC | Jacksonville Jaguars | 11-4 | AFC South title |
+| NFC | San Francisco 49ers | 13-2 | NFC West title |
+| NFC | Chicago Bears | 12-3 | Playoff berth |
+| NFC | Carolina Panthers | 9-6 | NFC South title |
+| NFC | Detroit Lions | 11-3 | Playoff berth |
+
+## Which teams are eliminated from the 2027 NFL playoffs?
+
+NFL.com showed 14 teams eliminated after Sunday, Dec. 27:
+
+| Conference | Eliminated teams |
+|---|---|
+| AFC (8) | New York Jets, Las Vegas Raiders, Houston Texans, Baltimore Ravens, Indianapolis Colts, Los Angeles Chargers, Tennessee Titans, Miami Dolphins |
+| NFC (6) | Tampa Bay Buccaneers, New Orleans Saints, Dallas Cowboys, Atlanta Falcons, Arizona Cardinals, Philadelphia Eagles |
+
+Are the Chiefs in the playoffs? Not clinched yet: Kansas City was 10-5 and No. 5 in the AFC after Dec. 27. The 11 teams still alive without a clinched spot on that date:
+
+| Conference | Still alive, with record through Dec. 27 |
+|---|---|
+| AFC (5) | No. 4 Cincinnati Bengals 10-5, No. 5 Kansas City Chiefs 10-5, No. 6 Pittsburgh Steelers 8-6-1, No. 7 New England Patriots 8-7, No. 8 Cleveland Browns 8-7 |
+| NFC (6) | No. 3 New York Giants 8-5-1, No. 6 Minnesota Vikings 10-5, No. 7 Seattle Seahawks 10-5, Los Angeles Rams 8-7, Green Bay Packers 8-7, Washington Commanders 7-7-1 |
+
+Seed numbers follow NFL.com's order and can change until the regular season ends. To follow the field, fill in the printable bracket ([PDF](/news/downloads/nfl-2026/nfl-playoff-bracket-2027.pdf)) once the seeds are set.
 
 ## How many days are there between the playoff rounds?
 
@@ -144,11 +191,11 @@ Super Bowl LXI kicks off Sunday, Feb. 14, 2027, at 6 p.m. ET (3 p.m. Pacific Tim
 
 ## What about the Pro Bowl?
 
-The NFL says the 2027 Pro Bowl class will be honored during the traditional Pro Bowl weekend in Los Angeles, with the roster revealed in late December. No date for that weekend has been announced, so it is not on the schedule above.
+The NFL says the 2027 Pro Bowl class will be honored during the traditional Pro Bowl weekend in Los Angeles, and its fan ballot has closed. ABC airs the Pro Bowl Selection Show on Wednesday, Dec. 30, at 10 p.m. ET, per NFL.com. No date for that weekend has been announced, so it is not on the schedule above.
 
 ## Print the NFL playoff schedule for 2027
 
-The free printable, "NFL Playoffs 2027 Schedule", lists the five dates above with a blank line for each round's matchups, which the league sets after Week 18. Pair it with the [printable NFL schedule for 2026-2027](/news/printable-nfl-schedule-2026-2027-pdf/) for the regular season, or with the [Week 11 pick-em sheet](/news/nfl-week-11-schedule-2026-printable-pick-em-sheet-game-times/).
+The free printable, "NFL Playoffs 2027 Schedule", lists the five dates above with a blank line for each round's matchups, which the league sets after Week 18. Pair it with the [printable NFL schedule for 2026-2027](/news/printable-nfl-schedule-2026-2027-pdf/) for the regular season, or with the [Week 18 pick-em sheet](/news/nfl-week-18-schedule-2026-printable-pick-em-sheet-game-times/).
 
 ## NFL playoff bracket 2027 printable
 
