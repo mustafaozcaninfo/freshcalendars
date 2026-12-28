@@ -96,6 +96,10 @@ sources:
     url: "https://www.inquirer.com/eagles/eagles-schedule-week-17-nfl-flex-nbc-sunday-night-football-20261222.html"
     publisher: "The Philadelphia Inquirer"
     date: "2026-12-22"
+  - title: "'The Rockford Files' Reboot Premieres This January on NBC"
+    url: "https://www.thewrap.com/creative-content/tv-shows/the-rockford-files-reboot-premiere-date-nbc/"
+    publisher: "TheWrap"
+    date: "2026-11-05"
 internalLinks:
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
@@ -120,7 +124,7 @@ NFL.com and NBC give Eastern times; we converted the Central, Mountain and Pacif
 
 ## What time is Commanders at Jaguars on Jan. 2?
 
-The kickoff is 4:30 p.m. ET, which is 1:30 p.m. on the West Coast. NBC has the game, and [NBC Insider's Dec. 22 listing](https://www.nbc.com/nbc-insider/nfl-nbc-peacock-new-years-weekend-week-17-schedule) adds Peacock and Universo. The Jaguars are at home at EverBank Stadium.
+The kickoff is 4:30 p.m. ET, which is 1:30 p.m. on the West Coast. TheWrap reports that NBC follows its NFL game that day with [The Rockford Files premiere](/news/rockford-files-nbc-premiere-january-2-8pm-et-then-thursdays/) at 8 p.m. ET. NBC has the game, and [NBC Insider's Dec. 22 listing](https://www.nbc.com/nbc-insider/nfl-nbc-peacock-new-years-weekend-week-17-schedule) adds Peacock and Universo. The Jaguars are at home at EverBank Stadium.
 
 [CBS Sports reported](https://www.cbssports.com/nfl/news/nfl-flex-scheduling-week-17-two-saturday-games-announced/) the records on Dec. 22 as Commanders 6-7-1 and Jaguars 10-4.
 

@@ -1,0 +1,18 @@
+{
+  "ref": "nasa:GSFC_20171208_Archive_e001517",
+  "source": "NASA",
+  "title": "The Sun: One Year in One Image",
+  "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001517",
+  "file": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001517/GSFC_20171208_Archive_e001517~orig.jpg",
+  "license": "Public domain (NASA)",
+  "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "author": "NASA GSFC",
+  "ok": true,
+  "slug": "perihelion-2027-earth-closest-to-sun-january-2",
+  "fetchedAt": "2026-12-28T09:42:23.429Z",
+  "original": "4096×4096",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: NASA GSFC, cropped, edited",
+  "overlay": true
+}

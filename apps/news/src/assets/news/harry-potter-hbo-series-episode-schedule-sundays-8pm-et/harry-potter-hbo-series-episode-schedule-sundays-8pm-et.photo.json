@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:03454ee7-0bbe-4ec2-b482-d472c8009db9",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Glenfinnan Viaduct",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=1332938",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/1/17/Glenfinnan_Viaduct.jpg",
+  "width": 2304,
+  "height": 1728,
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+  "thumb": "https://api.openverse.org/v1/images/03454ee7-0bbe-4ec2-b482-d472c8009db9/thumb/",
+  "author": "de:Benutzer:Nicolas17",
+  "authorUrl": "https://de.wikipedia.org/wiki/Benutzer:Nicolas17",
+  "ok": true,
+  "slug": "harry-potter-hbo-series-episode-schedule-sundays-8pm-et",
+  "fetchedAt": "2026-12-28T09:56:16.560Z",
+  "original": "2304×1728",
+  "output": "2304×1296",
+  "cropped": true,
+  "credit": "Photo: de:Benutzer:Nicolas17 / wikimedia, cropped, edited",
+  "overlay": true
+}

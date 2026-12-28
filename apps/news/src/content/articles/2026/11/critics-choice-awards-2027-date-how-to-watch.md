@@ -103,7 +103,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [golden-globes-oscars-2027-dates-nominations-how-to-watch-awards-calendar, grammy-nominations-2027-date-69th-grammys-february-7]
+related: [golden-globes-oscars-2027-dates-nominations-how-to-watch-awards-calendar, grammy-nominations-2027-date-69th-grammys-february-7, rockford-files-nbc-premiere-january-2-8pm-et-then-thursdays]
 assets:
   overlay: true
   kicker: "Critics Choice Awards · Jan. 3, 2027"

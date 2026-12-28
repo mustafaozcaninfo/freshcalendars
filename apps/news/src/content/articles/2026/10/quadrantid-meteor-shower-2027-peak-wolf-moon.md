@@ -45,7 +45,7 @@ internalLinks:
     label: "January printable calendars"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [moon-phases-2027-full-moon-calendar, supermoon-2026-beaver-moon-cold-moon-geminids-solstice, planets-visible-january-2027-night-sky-calendar]
+related: [moon-phases-2027-full-moon-calendar, perihelion-2027-earth-closest-to-sun-january-2, planets-visible-january-2027-night-sky-calendar]
 assets:
   overlay: true
   kicker: "Quadrantids 2027"

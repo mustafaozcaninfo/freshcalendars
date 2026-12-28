@@ -154,6 +154,8 @@ The Miami game is at Hard Rock Stadium. The other three are on the higher seed's
 
 The Fiesta Bowl sells tickets through SeatGeek, with a ticket office at 480.350.0911. AT&T Stadium says Cotton Bowl tickets "will go on sale at a later date at SeatGeek.com." The Rose Bowl Game's release says the CFP named it a quarterfinal site for both 2026 and 2027. No Peach Bowl ticket outlet and no prices were in the sources reviewed on Dec. 13, so none are given here.
 
+Parades and other broadcasts around the Jan. 1 games are in the [New Year's Day TV schedule by hour](/news/new-years-day-2027-tv-schedule-rose-parade-bowls-by-hour/).
+
 ## What comes after the quarterfinals?
 
 The semifinals are Thursday, Jan. 14, 2027, at the Orange Bowl and Friday, Jan. 15 at the Sugar Bowl, both at 7:30 p.m. ET. Fox Sports and the Associated Press put the Orange Bowl on TNT and truTV, and ESPN's June 1 schedule has the Sugar Bowl on ABC and ESPN. The national championship is Monday, Jan. 25, 2027, at 7:30 p.m. ET on ABC and ESPN at Allegiant Stadium in Las Vegas, per ESPN Press Room.

@@ -217,4 +217,4 @@ Times for Independent Television (ITV) channel ITV1 and for Channel 5 are not co
 
 ## Print the New Year's Day TV 2027 viewing planner
 
-The free two-page sheet lists the main BBC One, BBC Two and Channel 4 starts for Jan. 1 in UK time and U.S. time zones, with a pick column. Pair it with our [January 2027 printable calendar](/january-calendars.html). For the date itself, see [when is New Year's Day](/when-is/new-years-day/).
+The free two-page sheet lists the main BBC One, BBC Two and Channel 4 starts for Jan. 1 in UK time and U.S. time zones, with a pick column. Pair it with our [January 2027 printable calendar](/january-calendars.html). For the date itself, see [when is New Year's Day](/when-is/new-years-day/). Readers in the U.S. can use the [New Year's Day 2027 TV schedule](/news/new-years-day-2027-tv-schedule-rose-parade-bowls-by-hour/).
