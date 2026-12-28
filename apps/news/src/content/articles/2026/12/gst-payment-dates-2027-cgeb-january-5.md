@@ -80,7 +80,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/canada-holidays/"
     label: "Canada holidays calendar"
-related: [canada-benefit-payment-dates-january-february-2027, rrsp-deadline-2027-march-1-canada-tax-season-dates, canada-budget-2026-date-november-5-what-to-know]
+related: [canada-benefit-payment-dates-january-february-2027, rrsp-deadline-2027-march-1-canada-tax-season-dates, canada-benefit-payment-dates-2027-cpp-oas-ccb]
 downloads:
   - group: "CGEB Payment Dates 2027 printables"
     title: "CGEB Payment Dates 2027: Jan. 5, April 5, July 5, Oct. 5"
