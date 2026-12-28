@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:d00bb5ca-8755-4dec-8956-67fa12153075",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Metro Diner, St. Augustine",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=72380950",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Metro_Diner%2C_St._Augustine.jpg",
+  "width": 5184,
+  "height": 3456,
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "thumb": "https://api.openverse.org/v1/images/d00bb5ca-8755-4dec-8956-67fa12153075/thumb/",
+  "author": "Michael Rivera",
+  "authorUrl": "https://commons.wikimedia.org/wiki/User:Mjrmtg",
+  "ok": true,
+  "slug": "metro-diner-menu-prices-2027",
+  "fetchedAt": "2026-12-28T19:42:28.503Z",
+  "original": "5184×3456",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: Michael Rivera / wikimedia, cropped, edited",
+  "overlay": true
+}

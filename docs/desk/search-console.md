@@ -1,6 +1,6 @@
 # Search Console (generated, do not edit)
 
-Read 2026-12-28T09:14 UTC for sc-domain:freshcalendars.com. Windows end 3 days before the read (Search Console data is late). Source: `scripts/news-gsc.mjs`, daily. Web, image and Discover results are separate: each section says which.
+Read 2026-12-28T20:01 UTC for sc-domain:freshcalendars.com. Windows end 3 days before the read (Search Console data is late). Source: `scripts/news-gsc.mjs`, daily. Web, image and Discover results are separate: each section says which.
 
 ## Gate for the phase decision (docs/DESK.md)
 
@@ -333,28 +333,26 @@ Ranking in web results but absent from image results (hero alt text, caption, fi
 
 ## Indexing
 
-Sample of 90 stories published 2 to 21 days ago (the gate counts the 66 that are 7 to 21 days old): 82 Submitted and indexed, 7 Excluded by ‘noindex’ tag, 1 Crawled - currently not indexed.
+Sample of 90 stories published 2 to 21 days ago (the gate counts the 66 that are 7 to 21 days old): 82 Submitted and indexed, 8 Excluded by ‘noindex’ tag.
 
-- not indexed: /news/nyt-connections-hints-answers-december-10-2026-1278/ (Excluded by ‘noindex’ tag), 19 days old
-- not indexed: /news/nyt-midi-crossword-answers-december-10-2026/ (Excluded by ‘noindex’ tag), 18 days old
-- not indexed: /news/nyt-connections-sports-edition-hints-answers-december-10-2026-808/ (Excluded by ‘noindex’ tag), 18 days old
-- not indexed: /news/nyt-connections-hints-answers-december-12-2026-1280/ (Excluded by ‘noindex’ tag), 17 days old
-- not indexed: /news/nyt-mini-crossword-answers-december-12-2026/ (Excluded by ‘noindex’ tag), 16 days old
-- not indexed: /news/nyt-pips-hints-answers-december-14-2026/ (Excluded by ‘noindex’ tag), 15 days old
-- not indexed: /news/wordle-hint-answer-today-december-15-2026-2005/ (Excluded by ‘noindex’ tag), 14 days old
-- not indexed: /news/nyt-crossword-answers-december-16-2026/ (Crawled - currently not indexed), 12 days old
+- not indexed: /news/nyt-connections-hints-answers-december-9-2026-1277/ (Excluded by ‘noindex’ tag), 21 days old
+- not indexed: /news/waffle-answer-hints-today-december-8-2026-1782/ (Excluded by ‘noindex’ tag), 20 days old
+- not indexed: /news/nyt-strands-hints-answers-december-10-2026-1012/ (Excluded by ‘noindex’ tag), 20 days old
+- not indexed: /news/nyt-letter-boxed-answer-hints-december-11-2026/ (Excluded by ‘noindex’ tag), 19 days old
+- not indexed: /news/wordle-hint-answer-today-december-12-2026-2002/ (Excluded by ‘noindex’ tag), 18 days old
+- not indexed: /news/waffle-answer-hints-today-december-11-2026-1785/ (Excluded by ‘noindex’ tag), 17 days old
+- not indexed: /news/nyt-spelling-bee-hints-answers-december-13-2026/ (Excluded by ‘noindex’ tag), 17 days old
+- not indexed: /news/nyt-mini-crossword-answers-december-13-2026/ (Excluded by ‘noindex’ tag), 16 days old
 
 ## Sitemaps
 
-- /sitemap.xml: 0 errors, 0 warnings, 8,041 URLs submitted, last read 2026-12-27
+- /sitemap.xml: 0 errors, 0 warnings, 8,041 URLs submitted, last read 2026-12-28
 - /sitemap.xml: 0 errors, 0 warnings, 201 URLs submitted, last read 2026-12-28
-- /news/news-sitemap.xml: 0 errors, 0 warnings, 113 URLs submitted, last read 2026-12-27
-- /news/sitemap.xml: 0 errors, 0 warnings, 2,348 URLs submitted, last read 2026-12-28
+- /news/news-sitemap.xml: 0 errors, 0 warnings, 95 URLs submitted, last read 2026-12-28
+- /news/sitemap.xml: 0 errors, 0 warnings, 2,116 URLs submitted, last read 2026-12-28
 
 ## Experiments (title and snippet changes of the search desk, 14 days before against 14 days after)
 
-- dcps-calendar-2026-27-dc-public-schools-breaks (changed 2026-12-11): before 0 clicks, 317 impressions, CTR 0%, position 23; after 1 clicks, 241 impressions, CTR 0.41%, position 13.6
-- week-numbers-2027-calendar-printable (changed 2026-12-11): before 9 clicks, 624 impressions, CTR 1.44%, position 6.7; after 14 clicks, 935 impressions, CTR 1.5%, position 3.5
 - federal-pay-period-calendar-2027-pay-dates-nfc-gsa-printable (changed 2026-12-12): before 5 clicks, 1,598 impressions, CTR 0.31%, position 8.4; after: not yet (13 of 15 days)
 - anchorage-school-district-calendar-2026-27 (changed 2026-12-12): before 0 clicks, 968 impressions, CTR 0%, position 10.2; after: not yet (13 of 15 days)
 - applebees-christmas-day-2026-open-hours (changed 2026-12-12): before 1 clicks, 104 impressions, CTR 0.96%, position 12.1; after: not yet (13 of 15 days)
@@ -366,3 +364,6 @@ Sample of 90 stories published 2 to 21 days ago (the gate counts the 66 that are
 - what-calendar-year-is-the-same-as-2027 (changed 2026-12-15): before 0 clicks, 1,119 impressions, CTR 0%, position 8.7; after: not yet (10 of 15 days)
 - college-spring-break-2027-dates-universities (changed 2026-12-16): before 3 clicks, 1,069 impressions, CTR 0.28%, position 19.9; after: not yet (9 of 15 days)
 - omaha-public-schools-calendar-2026-27-breaks (changed 2026-12-21): before 0 clicks, 171 impressions, CTR 0%, position 20.8; after: not yet (4 of 15 days)
+- whats-open-new-years-eve-new-years-day-2027 (changed 2026-12-28): before 0 clicks, 538 impressions, CTR 0%, position 21.2; after: not yet (0 of 15 days)
+- outback-steakhouse-closing-locations-list-2026 (changed 2026-12-28): before 0 clicks, 157 impressions, CTR 0%, position 19.4; after: not yet (0 of 15 days)
+- six-nations-2027-fixtures-kick-off-times-uk-us-canada (changed 2026-12-28): before 0 clicks, 11 impressions, CTR 0%, position 22.8; after: not yet (0 of 15 days)
