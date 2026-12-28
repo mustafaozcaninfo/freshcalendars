@@ -92,7 +92,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable calendar on one page"
-related: [legoland-annual-pass-holiday-sale-ends-january-3-2027, seaworld-busch-gardens-annual-pass-holiday-sale-2026-prices, disney-universal-christmas-2026-dates-epcot-disneyland-universal-holidays]
+related: [legoland-annual-pass-holiday-sale-ends-january-3-2027, disneyland-after-dark-2027-dates-sweethearts-nite, disney-universal-christmas-2026-dates-epcot-disneyland-universal-holidays]
 downloads:
   - group: "Disneyland SoCal Resident Ticket 2027 Planner printables"
     title: "Disneyland SoCal Resident Ticket 2027 Planner"
