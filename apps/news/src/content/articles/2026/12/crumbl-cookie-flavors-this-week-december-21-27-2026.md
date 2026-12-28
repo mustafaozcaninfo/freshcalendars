@@ -70,7 +70,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas/"
     label: "When is Christmas 2026?"
-related: [crumbl-cookie-flavors-this-week-december-14-20-2026, krispy-kreme-holiday-doughnuts-2026, nothing-bundt-cakes-peppermint-bark-2026-through-january-3]
+related: [crumbl-cookie-flavors-december-28-2026-january-3-2027, crumbl-cookie-flavors-this-week-december-14-20-2026, krispy-kreme-holiday-doughnuts-2026]
 downloads:
   - group: "Crumbl Week of Dec. 21-27 printables"
     title: "Crumbl Week of Dec. 21-27, 2026 Tasting Checklist"
