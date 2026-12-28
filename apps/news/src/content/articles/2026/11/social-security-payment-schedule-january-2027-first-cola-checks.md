@@ -56,7 +56,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [social-security-cola-2027-3-6-percent-payment-dates, social-security-payment-schedule-december-2026-ssi-december-31, snap-payment-schedule-january-2027-deposit-dates-by-state]
+related: [social-security-cola-2027-3-6-percent-payment-dates, social-security-payment-schedule-december-2026-ssi-december-31, social-security-payment-schedule-2027-every-date-pdf-chart]
 assets:
   kicker: "Social Security January 2027"
   date: "2027-01-13"
