@@ -1,0 +1,1134 @@
+{
+ "chain": "LongHorn Steakhouse",
+ "currency": "USD",
+ "readings": [
+  {
+   "date": "2026-12-28",
+   "restaurant": "Elmhurst, Queens, New York",
+   "address": "92-30 59th Ave, Elmhurst, NY 11373",
+   "source": "https://www.longhornsteakhouse.com/menu?setRestaurant=5453",
+   "items": [
+    {
+     "section": "LEGENDARY STEAKS & COMBOS",
+     "name": "14 oz. 7-Pepper Crusted New York Strip*",
+     "price": 34.29
+    },
+    {
+     "section": "LEGENDARY STEAKS & COMBOS",
+     "name": "Flo's Filet®*",
+     "price": 28.99,
+     "from": true
+    },
+    {
+     "section": "LEGENDARY STEAKS & COMBOS",
+     "name": "Outlaw Ribeye®*",
+     "price": 37.29
+    },
+    {
+     "section": "LEGENDARY STEAKS & COMBOS",
+     "name": "Renegade Sirloin*",
+     "price": 19.49,
+     "from": true
+    },
+    {
+     "section": "LEGENDARY STEAKS & COMBOS",
+     "name": "Ribeye*",
+     "price": 30.79
+    },
+    {
+     "section": "LEGENDARY STEAKS & COMBOS",
+     "name": "New York Strip*",
+     "price": 30.79
+    },
+    {
+     "section": "LEGENDARY STEAKS & COMBOS",
+     "name": "Fire-Grilled T-Bone*",
+     "price": 34.49
+    },
+    {
+     "section": "LEGENDARY STEAKS & COMBOS",
+     "name": "The LongHorn®* Porterhouse",
+     "price": 39.29
+    },
+    {
+     "section": "LEGENDARY STEAKS & COMBOS",
+     "name": "6 oz. Renegade Sirloin* with 8 ct. Redrock Grilled Shrimp",
+     "price": 27.29,
+     "from": true
+    },
+    {
+     "section": "LEGENDARY STEAKS & COMBOS",
+     "name": "7 oz. LongHorn Salmon with 8 ct. Redrock Grilled Shrimp",
+     "price": 28.99
+    },
+    {
+     "section": "LEGENDARY STEAKS & COMBOS",
+     "name": "9 oz. Parmesan Crusted Chicken with Half-Rack Baby Back Ribs",
+     "price": 28.79
+    },
+    {
+     "section": "LEGENDARY STEAKS & COMBOS",
+     "name": "6 oz. Flo’s Filet®* with 4 oz. Lobster Tail",
+     "price": 38.99,
+     "from": true
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "Parmesan Crusted Fries",
+     "price": 11.79
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "Parmesan Crusted Spinach Dip",
+     "price": 12.79
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "Wild West Shrimp®",
+     "price": 13.79
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "White Cheddar Stuffed Mushrooms",
+     "price": 12.29
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "Spicy Chicken Bites",
+     "price": 9.29
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "Texas Tonion®",
+     "price": 11.29
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "Firecracker Chicken Wraps",
+     "price": 12.79
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "Seasoned Steakhouse Wings",
+     "price": 14.49
+    },
+    {
+     "section": "CHICKEN, SEAFOOD & MORE",
+     "name": "Redrock Grilled Shrimp",
+     "price": 21.29,
+     "from": true
+    },
+    {
+     "section": "CHICKEN, SEAFOOD & MORE",
+     "name": "Parmesan Crusted Chicken",
+     "price": 19.99,
+     "from": true
+    },
+    {
+     "section": "CHICKEN, SEAFOOD & MORE",
+     "name": "LongHorn® Salmon*",
+     "price": 24.99,
+     "from": true
+    },
+    {
+     "section": "CHICKEN, SEAFOOD & MORE",
+     "name": "Hand-Breaded Chicken Tenders",
+     "price": 18.99,
+     "from": true
+    },
+    {
+     "section": "CHICKEN, SEAFOOD & MORE",
+     "name": "Chop Steak*",
+     "price": 16.79
+    },
+    {
+     "section": "CHICKEN, SEAFOOD & MORE",
+     "name": "Lemon Garlic Chicken",
+     "price": 19.99,
+     "from": true
+    },
+    {
+     "section": "CHICKEN, SEAFOOD & MORE",
+     "name": "Cowboy Pork Chops*",
+     "price": 23.29
+    },
+    {
+     "section": "CHICKEN, SEAFOOD & MORE",
+     "name": "Baby Back Ribs",
+     "price": 23.79,
+     "from": true
+    },
+    {
+     "section": "HANDHELDS",
+     "name": "Half-Pound Steakhouse Cheeseburger*",
+     "price": 15.49,
+     "from": true
+    },
+    {
+     "section": "HANDHELDS",
+     "name": "Crispy Buttermilk Chicken Sandwich",
+     "price": 15.49
+    },
+    {
+     "section": "PARMESAN CRUSTED FAVORITES",
+     "name": "Parmesan Crusted Spinach Dip",
+     "price": 12.79
+    },
+    {
+     "section": "PARMESAN CRUSTED FAVORITES",
+     "name": "White Cheddar Stuffed Mushrooms",
+     "price": 12.29
+    },
+    {
+     "section": "PARMESAN CRUSTED FAVORITES",
+     "name": "Parmesan Crusted Chicken",
+     "price": 19.99,
+     "from": true
+    },
+    {
+     "section": "ENTRÉE SALADS",
+     "name": "Grilled Chicken & Strawberry Salad",
+     "price": 19.99
+    },
+    {
+     "section": "ENTRÉE SALADS",
+     "name": "Farm Fresh Field Greens with Crispy Chicken Tenders",
+     "price": 18.49
+    },
+    {
+     "section": "ENTRÉE SALADS",
+     "name": "Farm Fresh Field Greens with Grilled Salmon*",
+     "price": 20.99
+    },
+    {
+     "section": "ENTRÉE SALADS",
+     "name": "7-Pepper Sirloin* Salad",
+     "price": 20.99
+    },
+    {
+     "section": "SIDES, SALADS & SOUPS",
+     "name": "Honey Glazed Carrots",
+     "price": 6.49
+    },
+    {
+     "section": "SIDES, SALADS & SOUPS",
+     "name": "Steakhouse Mac & Cheese",
+     "price": 6.49
+    },
+    {
+     "section": "SIDES, SALADS & SOUPS",
+     "name": "Crispy Brussels Sprouts",
+     "price": 6.49
+    },
+    {
+     "section": "SIDES, SALADS & SOUPS",
+     "name": "Fresh Steamed Asparagus",
+     "price": 6.49
+    },
+    {
+     "section": "SIDES, SALADS & SOUPS",
+     "name": "Loaded Baked Potato",
+     "price": 3.99
+    },
+    {
+     "section": "SIDES, SALADS & SOUPS",
+     "name": "Sweet Potato",
+     "price": 3.99
+    },
+    {
+     "section": "SIDES, SALADS & SOUPS",
+     "name": "Mashed Potatoes",
+     "price": 3.99
+    },
+    {
+     "section": "SIDES, SALADS & SOUPS",
+     "name": "Seasoned French Fries",
+     "price": 3.99
+    },
+    {
+     "section": "SIDES, SALADS & SOUPS",
+     "name": "Seasoned Rice Pilaf",
+     "price": 3.99
+    },
+    {
+     "section": "SIDES, SALADS & SOUPS",
+     "name": "Fresh Steamed Broccoli",
+     "price": 3.99
+    },
+    {
+     "section": "SIDES, SALADS & SOUPS",
+     "name": "Great Steak Additions",
+     "price": 3.49,
+     "from": true
+    },
+    {
+     "section": "SIDES, SALADS & SOUPS",
+     "name": "Strawberry & Pecan Salad",
+     "price": 6.49
+    },
+    {
+     "section": "SIDES, SALADS & SOUPS",
+     "name": "Mixed Greens Salad",
+     "price": 4.99
+    },
+    {
+     "section": "SIDES, SALADS & SOUPS",
+     "name": "Caesar Salad",
+     "price": 4.99
+    },
+    {
+     "section": "SIDES, SALADS & SOUPS",
+     "name": "French Onion Soup",
+     "price": 6.79
+    },
+    {
+     "section": "SIDES, SALADS & SOUPS",
+     "name": "Loaded Potato Soup",
+     "price": 6.79
+    },
+    {
+     "section": "SIDES, SALADS & SOUPS",
+     "name": "Shrimp & Lobster Chowder",
+     "price": 6.79
+    },
+    {
+     "section": "LUNCH",
+     "name": "Blackened Chicken Sandwich",
+     "price": 9.99
+    },
+    {
+     "section": "LUNCH",
+     "name": "Crispy Buttermilk Chicken Sandwich",
+     "price": 9.99
+    },
+    {
+     "section": "LUNCH",
+     "name": "Half-Pound Steakhouse Cheeseburger*",
+     "price": 10.99,
+     "from": true
+    },
+    {
+     "section": "LUNCH",
+     "name": "Grilled Chicken & Strawberry Lunch Salad",
+     "price": 10.99
+    },
+    {
+     "section": "LUNCH",
+     "name": "7-Pepper Sirloin* Lunch Salad",
+     "price": 11.99
+    },
+    {
+     "section": "LUNCH",
+     "name": "Pick Two: Soup & Salad",
+     "price": 9.49,
+     "from": true
+    },
+    {
+     "section": "LUNCH",
+     "name": "Parmesan Crusted Chicken",
+     "price": 16.99,
+     "from": true
+    },
+    {
+     "section": "LUNCH",
+     "name": "LongHorn® Salmon*",
+     "price": 21.99,
+     "from": true
+    },
+    {
+     "section": "LUNCH",
+     "name": "Hand-Breaded Chicken Tenders",
+     "price": 16.99,
+     "from": true
+    },
+    {
+     "section": "LUNCH",
+     "name": "Chop Steak*",
+     "price": 15.79
+    },
+    {
+     "section": "LUNCH",
+     "name": "Lemon Garlic Chicken",
+     "price": 16.99,
+     "from": true
+    },
+    {
+     "section": "LUNCH",
+     "name": "Redrock Grilled Shrimp",
+     "price": 19.49,
+     "from": true
+    },
+    {
+     "section": "LUNCH",
+     "name": "Cowboy Pork Chop",
+     "price": 17.79
+    },
+    {
+     "section": "LUNCH",
+     "name": "Baby Back Ribs",
+     "price": 20.79,
+     "from": true
+    },
+    {
+     "section": "LUNCH",
+     "name": "14 oz. 7-Pepper Crusted New York Strip*",
+     "price": 34.29
+    },
+    {
+     "section": "LUNCH",
+     "name": "Flo's Filet®*",
+     "price": 27.49,
+     "from": true
+    },
+    {
+     "section": "LUNCH",
+     "name": "Outlaw Ribeye®*",
+     "price": 35.79
+    },
+    {
+     "section": "LUNCH",
+     "name": "Renegade Sirloin*",
+     "price": 18.29,
+     "from": true
+    },
+    {
+     "section": "LUNCH",
+     "name": "Ribeye*",
+     "price": 28.99
+    },
+    {
+     "section": "LUNCH",
+     "name": "New York Strip*",
+     "price": 28.99
+    },
+    {
+     "section": "LUNCH",
+     "name": "Fire-Grilled T-Bone*",
+     "price": 32.29
+    },
+    {
+     "section": "LUNCH",
+     "name": "The LongHorn®* Porterhouse",
+     "price": 37.99
+    },
+    {
+     "section": "DESSERTS",
+     "name": "Chocolate Stampede®",
+     "price": 12.29
+    },
+    {
+     "section": "DESSERTS",
+     "name": "Strawberries & Cream Shortcake",
+     "price": 10.29
+    },
+    {
+     "section": "DESSERTS",
+     "name": "Molten Lava Cake",
+     "price": 10.29
+    },
+    {
+     "section": "DESSERTS",
+     "name": "THE Cheesecake",
+     "price": 11.29,
+     "from": true
+    },
+    {
+     "section": "KIDS MEALS - FOR CHILDREN UNDER 12",
+     "name": "Cheeseburger**",
+     "price": 8.49,
+     "from": true
+    },
+    {
+     "section": "KIDS MEALS - FOR CHILDREN UNDER 12",
+     "name": "Chicken Tenders",
+     "price": 8.49
+    },
+    {
+     "section": "KIDS MEALS - FOR CHILDREN UNDER 12",
+     "name": "Grilled Chicken Tenders",
+     "price": 8.49
+    },
+    {
+     "section": "KIDS MEALS - FOR CHILDREN UNDER 12",
+     "name": "Kid's Sirloin**",
+     "price": 10.99,
+     "from": true
+    },
+    {
+     "section": "KIDS MEALS - FOR CHILDREN UNDER 12",
+     "name": "Kraft Macaroni & Cheese",
+     "price": 6.99
+    },
+    {
+     "section": "DRINKS",
+     "name": "To Go Bottled Water",
+     "price": 3.59,
+     "from": true
+    },
+    {
+     "section": "DRINKS",
+     "name": "Soda, Tea, Lemonades & Other",
+     "price": 3.59,
+     "from": true
+    },
+    {
+     "section": "DRINKS",
+     "name": "Ice Cold Draft Beers",
+     "price": 6.49,
+     "from": true
+    },
+    {
+     "section": "DRINKS",
+     "name": "Bottled Beers",
+     "price": 6.49,
+     "from": true
+    },
+    {
+     "section": "DRINKS",
+     "name": "Cabernet Sauvignon",
+     "price": 9.49,
+     "from": true
+    },
+    {
+     "section": "DRINKS",
+     "name": "Pinot Noir",
+     "price": 9.29,
+     "from": true
+    },
+    {
+     "section": "DRINKS",
+     "name": "Merlot",
+     "price": 8.99,
+     "from": true
+    },
+    {
+     "section": "DRINKS",
+     "name": "Chardonnay",
+     "price": 8.79,
+     "from": true
+    },
+    {
+     "section": "DRINKS",
+     "name": "Riesling",
+     "price": 9.79,
+     "from": true
+    },
+    {
+     "section": "DRINKS",
+     "name": "Moscato",
+     "price": 10.29,
+     "from": true
+    },
+    {
+     "section": "DRINKS",
+     "name": "Pinot Grigio",
+     "price": 9.79,
+     "from": true
+    },
+    {
+     "section": "DRINKS",
+     "name": "Watermelon Margarita",
+     "price": 11.49
+    },
+    {
+     "section": "DRINKS",
+     "name": "Patrón Dragon Fruit Margarita",
+     "price": 13.99
+    },
+    {
+     "section": "DRINKS",
+     "name": "Texas",
+     "price": 6.49
+    },
+    {
+     "section": "DRINKS",
+     "name": "The Perfect",
+     "price": 11.49,
+     "from": true
+    },
+    {
+     "section": "DRINKS",
+     "name": "Strawberry",
+     "price": 11.49,
+     "from": true
+    },
+    {
+     "section": "DRINKS",
+     "name": "Mango",
+     "price": 11.49,
+     "from": true
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "restaurant": "Montgomery, Alabama",
+   "address": "4095 Eastern Blvd, Montgomery, AL 36116",
+   "source": "https://www.longhornsteakhouse.com/menu?setRestaurant=5065",
+   "items": [
+    {
+     "section": "LEGENDARY STEAKS & COMBOS",
+     "name": "14 oz. 7-Pepper Crusted New York Strip*",
+     "price": 30.99
+    },
+    {
+     "section": "LEGENDARY STEAKS & COMBOS",
+     "name": "Flo's Filet®*",
+     "price": 26.29,
+     "from": true
+    },
+    {
+     "section": "LEGENDARY STEAKS & COMBOS",
+     "name": "Outlaw Ribeye®*",
+     "price": 33.99
+    },
+    {
+     "section": "LEGENDARY STEAKS & COMBOS",
+     "name": "Renegade Sirloin*",
+     "price": 16.29,
+     "from": true
+    },
+    {
+     "section": "LEGENDARY STEAKS & COMBOS",
+     "name": "Ribeye*",
+     "price": 27.49
+    },
+    {
+     "section": "LEGENDARY STEAKS & COMBOS",
+     "name": "New York Strip*",
+     "price": 27.49,
+     "from": true
+    },
+    {
+     "section": "LEGENDARY STEAKS & COMBOS",
+     "name": "Fire-Grilled T-Bone*",
+     "price": 31.29
+    },
+    {
+     "section": "LEGENDARY STEAKS & COMBOS",
+     "name": "The LongHorn®* Porterhouse",
+     "price": 35.99
+    },
+    {
+     "section": "LEGENDARY STEAKS & COMBOS",
+     "name": "Renegade Sirloin* & Redrock Grilled Shrimp (IMPORTED, FARM RAISED)",
+     "price": 23.99,
+     "from": true
+    },
+    {
+     "section": "LEGENDARY STEAKS & COMBOS",
+     "name": "7 oz. LongHorn Salmon (IMPORTED, FARM RAISED) with 8 ct. Redrock Grilled Shrimp (IMPORTED, FARM RAISED)",
+     "price": 25.79
+    },
+    {
+     "section": "LEGENDARY STEAKS & COMBOS",
+     "name": "9 oz. Parmesan Crusted Chicken with Half-Rack Baby Back Ribs",
+     "price": 26.29
+    },
+    {
+     "section": "LEGENDARY STEAKS & COMBOS",
+     "name": "6 oz. Flo’s Filet®* with 4 oz. Lobster Tail (IMPORTED, FARM RAISED)",
+     "price": 36.79,
+     "from": true
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "Parmesan Crusted Fries",
+     "price": 10.79
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "Parmesan Crusted Spinach Dip",
+     "price": 11.79
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "Wild West Shrimp® (IMPORTED, FARM RAISED)",
+     "price": 12.79
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "White Cheddar Stuffed Mushrooms",
+     "price": 10.99
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "Spicy Chicken Bites",
+     "price": 8.29
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "Texas Tonion®",
+     "price": 10.29
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "Firecracker Chicken Wraps",
+     "price": 11.79
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "Seasoned Steakhouse Wings",
+     "price": 13.49
+    },
+    {
+     "section": "CHICKEN, SEAFOOD & MORE",
+     "name": "Redrock Grilled Shrimp (IMPORTED, FARM RAISED)",
+     "price": 17.99,
+     "from": true
+    },
+    {
+     "section": "CHICKEN, SEAFOOD & MORE",
+     "name": "Parmesan Crusted Chicken",
+     "price": 16.29,
+     "from": true
+    },
+    {
+     "section": "CHICKEN, SEAFOOD & MORE",
+     "name": "LongHorn® Salmon* (IMPORTED, FARM RAISED)",
+     "price": 21.79,
+     "from": true
+    },
+    {
+     "section": "CHICKEN, SEAFOOD & MORE",
+     "name": "Hand-Breaded Chicken Tenders",
+     "price": 15.29,
+     "from": true
+    },
+    {
+     "section": "CHICKEN, SEAFOOD & MORE",
+     "name": "Chop Steak*",
+     "price": 15.99
+    },
+    {
+     "section": "CHICKEN, SEAFOOD & MORE",
+     "name": "Lemon Garlic Chicken",
+     "price": 15.99,
+     "from": true
+    },
+    {
+     "section": "CHICKEN, SEAFOOD & MORE",
+     "name": "Cowboy Pork Chops*",
+     "price": 19.29
+    },
+    {
+     "section": "CHICKEN, SEAFOOD & MORE",
+     "name": "Baby Back Ribs",
+     "price": 20.99,
+     "from": true
+    },
+    {
+     "section": "HANDHELDS",
+     "name": "Half-Pound Steakhouse Cheeseburger*",
+     "price": 13.79,
+     "from": true
+    },
+    {
+     "section": "HANDHELDS",
+     "name": "Crispy Buttermilk Chicken Sandwich",
+     "price": 13.79
+    },
+    {
+     "section": "PARMESAN CRUSTED FAVORITES",
+     "name": "Parmesan Crusted Spinach Dip",
+     "price": 11.79
+    },
+    {
+     "section": "PARMESAN CRUSTED FAVORITES",
+     "name": "White Cheddar Stuffed Mushrooms",
+     "price": 10.99
+    },
+    {
+     "section": "PARMESAN CRUSTED FAVORITES",
+     "name": "Parmesan Crusted Chicken",
+     "price": 16.29,
+     "from": true
+    },
+    {
+     "section": "ENTRÉE SALADS",
+     "name": "Grilled Chicken & Strawberry Salad",
+     "price": 16.79
+    },
+    {
+     "section": "ENTRÉE SALADS",
+     "name": "Farm Fresh Field Greens with Crispy Chicken Tenders",
+     "price": 15.29
+    },
+    {
+     "section": "ENTRÉE SALADS",
+     "name": "Farm Fresh Field Greens with Grilled Salmon* (IMPORTED, FARM RAISED)",
+     "price": 17.79
+    },
+    {
+     "section": "ENTRÉE SALADS",
+     "name": "7-Pepper Sirloin* Salad",
+     "price": 17.79
+    },
+    {
+     "section": "SIDES, SALADS & SOUPS",
+     "name": "Honey Glazed Carrots",
+     "price": 5.99
+    },
+    {
+     "section": "SIDES, SALADS & SOUPS",
+     "name": "Fresh Steamed Green Beans",
+     "price": 3.49
+    },
+    {
+     "section": "SIDES, SALADS & SOUPS",
+     "name": "Steakhouse Mac & Cheese",
+     "price": 5.99
+    },
+    {
+     "section": "SIDES, SALADS & SOUPS",
+     "name": "Crispy Brussels Sprouts",
+     "price": 5.99
+    },
+    {
+     "section": "SIDES, SALADS & SOUPS",
+     "name": "Fresh Steamed Asparagus",
+     "price": 5.99
+    },
+    {
+     "section": "SIDES, SALADS & SOUPS",
+     "name": "Loaded Baked Potato",
+     "price": 3.49
+    },
+    {
+     "section": "SIDES, SALADS & SOUPS",
+     "name": "Sweet Potato",
+     "price": 3.49
+    },
+    {
+     "section": "SIDES, SALADS & SOUPS",
+     "name": "Mashed Potatoes",
+     "price": 3.49
+    },
+    {
+     "section": "SIDES, SALADS & SOUPS",
+     "name": "Seasoned French Fries",
+     "price": 3.49
+    },
+    {
+     "section": "SIDES, SALADS & SOUPS",
+     "name": "Seasoned Rice Pilaf",
+     "price": 3.49
+    },
+    {
+     "section": "SIDES, SALADS & SOUPS",
+     "name": "Fresh Steamed Broccoli",
+     "price": 3.49
+    },
+    {
+     "section": "SIDES, SALADS & SOUPS",
+     "name": "Great Steak Additions",
+     "price": 3.49,
+     "from": true
+    },
+    {
+     "section": "SIDES, SALADS & SOUPS",
+     "name": "Strawberry & Pecan Salad",
+     "price": 5.99
+    },
+    {
+     "section": "SIDES, SALADS & SOUPS",
+     "name": "Mixed Greens Salad",
+     "price": 4.99
+    },
+    {
+     "section": "SIDES, SALADS & SOUPS",
+     "name": "Caesar Salad",
+     "price": 4.99
+    },
+    {
+     "section": "SIDES, SALADS & SOUPS",
+     "name": "French Onion Soup",
+     "price": 6.49
+    },
+    {
+     "section": "SIDES, SALADS & SOUPS",
+     "name": "Loaded Potato Soup",
+     "price": 6.49
+    },
+    {
+     "section": "SIDES, SALADS & SOUPS",
+     "name": "Shrimp & Lobster Chowder",
+     "price": 6.49
+    },
+    {
+     "section": "LUNCH",
+     "name": "Blackened Chicken Sandwich",
+     "price": 9.99
+    },
+    {
+     "section": "LUNCH",
+     "name": "Grilled Chicken Caesar Lunch Salad",
+     "price": 9.99
+    },
+    {
+     "section": "LUNCH",
+     "name": "Crispy Buttermilk Chicken Sandwich",
+     "price": 9.99
+    },
+    {
+     "section": "LUNCH",
+     "name": "Half-Pound Steakhouse Cheeseburger*",
+     "price": 10.99,
+     "from": true
+    },
+    {
+     "section": "LUNCH",
+     "name": "Grilled Chicken & Strawberry Lunch Salad",
+     "price": 10.99
+    },
+    {
+     "section": "LUNCH",
+     "name": "7-Pepper Sirloin* Lunch Salad",
+     "price": 11.99
+    },
+    {
+     "section": "LUNCH",
+     "name": "Pick Two: Soup & Salad",
+     "price": 9.49,
+     "from": true
+    },
+    {
+     "section": "LUNCH",
+     "name": "Parmesan Crusted Chicken",
+     "price": 13.29,
+     "from": true
+    },
+    {
+     "section": "LUNCH",
+     "name": "LongHorn® Salmon* (IMPORTED, FARM RAISED)",
+     "price": 18.79,
+     "from": true
+    },
+    {
+     "section": "LUNCH",
+     "name": "Hand-Breaded Chicken Tenders",
+     "price": 13.29,
+     "from": true
+    },
+    {
+     "section": "LUNCH",
+     "name": "Chop Steak*",
+     "price": 14.99
+    },
+    {
+     "section": "LUNCH",
+     "name": "Lemon Garlic Chicken",
+     "price": 12.99,
+     "from": true
+    },
+    {
+     "section": "LUNCH",
+     "name": "Redrock Grilled Shrimp (IMPORTED, FARM RAISED)",
+     "price": 15.99,
+     "from": true
+    },
+    {
+     "section": "LUNCH",
+     "name": "Cowboy Pork Chop",
+     "price": 14.29
+    },
+    {
+     "section": "LUNCH",
+     "name": "Baby Back Ribs",
+     "price": 17.99,
+     "from": true
+    },
+    {
+     "section": "LUNCH",
+     "name": "14 oz. 7-Pepper Crusted New York Strip*",
+     "price": 30.99
+    },
+    {
+     "section": "LUNCH",
+     "name": "Flo's Filet®*",
+     "price": 24.49,
+     "from": true
+    },
+    {
+     "section": "LUNCH",
+     "name": "New York Strip*",
+     "price": 25.79,
+     "from": true
+    },
+    {
+     "section": "LUNCH",
+     "name": "Outlaw Ribeye®*",
+     "price": 32.29
+    },
+    {
+     "section": "LUNCH",
+     "name": "Renegade Sirloin*",
+     "price": 14.99,
+     "from": true
+    },
+    {
+     "section": "LUNCH",
+     "name": "Ribeye*",
+     "price": 25.79
+    },
+    {
+     "section": "LUNCH",
+     "name": "Fire-Grilled T-Bone*",
+     "price": 29.29
+    },
+    {
+     "section": "LUNCH",
+     "name": "The LongHorn®* Porterhouse",
+     "price": 34.49
+    },
+    {
+     "section": "DESSERTS",
+     "name": "Chocolate Stampede®",
+     "price": 11.49
+    },
+    {
+     "section": "DESSERTS",
+     "name": "Strawberries & Cream Shortcake",
+     "price": 9.49
+    },
+    {
+     "section": "DESSERTS",
+     "name": "Molten Lava Cake",
+     "price": 9.49
+    },
+    {
+     "section": "DESSERTS",
+     "name": "THE Cheesecake",
+     "price": 10.49,
+     "from": true
+    },
+    {
+     "section": "KIDS MEALS - FOR CHILDREN UNDER 12",
+     "name": "Cheeseburger**",
+     "price": 8.49,
+     "from": true
+    },
+    {
+     "section": "KIDS MEALS - FOR CHILDREN UNDER 12",
+     "name": "Chicken Tenders",
+     "price": 8.49
+    },
+    {
+     "section": "KIDS MEALS - FOR CHILDREN UNDER 12",
+     "name": "Grilled Chicken Tenders",
+     "price": 8.49
+    },
+    {
+     "section": "KIDS MEALS - FOR CHILDREN UNDER 12",
+     "name": "Kid's Sirloin**",
+     "price": 10.99,
+     "from": true
+    },
+    {
+     "section": "KIDS MEALS - FOR CHILDREN UNDER 12",
+     "name": "Kraft Macaroni & Cheese",
+     "price": 6.99
+    },
+    {
+     "section": "DRINKS",
+     "name": "To Go Bottled Water",
+     "price": 3.49,
+     "from": true
+    },
+    {
+     "section": "DRINKS",
+     "name": "Soda, Tea, Lemonades & Other",
+     "price": 3.49,
+     "from": true
+    },
+    {
+     "section": "DRINKS",
+     "name": "Ice Cold Draft Beers",
+     "price": 5.49,
+     "from": true
+    },
+    {
+     "section": "DRINKS",
+     "name": "Bottled Beers",
+     "price": 5.49,
+     "from": true
+    },
+    {
+     "section": "DRINKS",
+     "name": "Cabernet Sauvignon",
+     "price": 8.49,
+     "from": true
+    },
+    {
+     "section": "DRINKS",
+     "name": "Pinot Noir",
+     "price": 8.29,
+     "from": true
+    },
+    {
+     "section": "DRINKS",
+     "name": "Merlot",
+     "price": 7.99,
+     "from": true
+    },
+    {
+     "section": "DRINKS",
+     "name": "Chardonnay",
+     "price": 7.79,
+     "from": true
+    },
+    {
+     "section": "DRINKS",
+     "name": "Riesling",
+     "price": 8.79,
+     "from": true
+    },
+    {
+     "section": "DRINKS",
+     "name": "Moscato",
+     "price": 9.29,
+     "from": true
+    },
+    {
+     "section": "DRINKS",
+     "name": "Pinot Grigio",
+     "price": 8.79,
+     "from": true
+    },
+    {
+     "section": "DRINKS",
+     "name": "Watermelon Margarita",
+     "price": 10.49
+    },
+    {
+     "section": "DRINKS",
+     "name": "Patrón Dragon Fruit Margarita",
+     "price": 12.99
+    },
+    {
+     "section": "DRINKS",
+     "name": "Texas",
+     "price": 6.49
+    },
+    {
+     "section": "DRINKS",
+     "name": "The Perfect",
+     "price": 10.49,
+     "from": true
+    },
+    {
+     "section": "DRINKS",
+     "name": "Strawberry",
+     "price": 10.49,
+     "from": true
+    },
+    {
+     "section": "DRINKS",
+     "name": "Mango",
+     "price": 10.49,
+     "from": true
+    }
+   ]
+  }
+ ]
+}
