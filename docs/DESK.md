@@ -187,7 +187,8 @@ The owner's instruction: use the desk's whole strength on what is searched today
    - **Links from our own busy pages.** Stories with 8 to 15 internal links pointing at them earned 1.16% against 0.16% for those with none or one. The day's most-read stories (the UK hours pages, the daily sports page, the puzzle pages) link in their first screen to the two near-term stories of the same beat.
    - **Reputation is earned, not written.** Printables and tables others cite, corrections made at once, and readers who return. Nothing here is bought or exchanged.
    - **What risks the whole site** (Google's spam policies on scaled content and doorway pages): many near-identical pages that differ by a chain's or district's name. A page for one chain or district is written only with its own verified facts and its own demand; otherwise it is a row in a list story. The closed templates above are the first step, and the manager reviews the 170 U.S. "is X open" pages and the 157 district calendars after the season (merge into list stories, or leave).
-9. **Scored on Jan. 11, 2027:** Google clicks (page and PDF) and readers a story for the stories of Dec. 29 to Jan. 4, against the table in the Dec. 27 report.
+9. **The home lead is chosen, not left to the clock** (site review of Dec. 28, 2026, `docs/desk/site-review-2026-12-28.md`). The news home leads with the newest story unless one is pinned, and on Dec. 28 it led with a football fixture list for March. Each morning the update desk sets `featuredUntil` (to that event's end) on the most-read story whose date is today or in the next two days, and removes no other pin. The category bar follows the readers: the `order` of the category files was set by readers a story on Dec. 28.
+10. **Scored on Jan. 11, 2027:** Google clicks (page and PDF) and readers a story for the stories of Dec. 29 to Jan. 4, against the table in the Dec. 27 report.
 
 ## What wins (manager, Nov. 28, 2026)
 
