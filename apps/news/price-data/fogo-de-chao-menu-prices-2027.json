@@ -1,0 +1,1262 @@
+{
+ "chain": "Fogo de Chão",
+ "currency": "USD",
+ "readings": [
+  {
+   "date": "2026-12-28",
+   "restaurant": "New York, New York",
+   "address": "40 W 53rd St., New York, NY 10019",
+   "phone": "212-969-9980",
+   "source": "https://fogodechao.com/menu-detail/?location=108&type=menu-dinner&id=4645",
+   "sources": {
+    "lunch": "https://fogodechao.com/menu-detail/?location=108&type=menu-lunch&id=4646",
+    "dinner": "https://fogodechao.com/menu-detail/?location=108&type=menu-dinner&id=4645",
+    "brunch": "https://fogodechao.com/menu-detail/?location=108&type=menu-brunch&id=4643",
+    "dessert": "https://fogodechao.com/menu-detail/?location=108&type=menu-dessert&id=4836"
+   },
+   "locationPage": "https://fogodechao.com/location/new-york/",
+   "items": [
+    {
+     "menu": "dinner",
+     "section": "Starters",
+     "name": "JUMBO SHRIMP COCKTAIL",
+     "price": 30.5,
+     "cal": "230 cal"
+    },
+    {
+     "menu": "dinner",
+     "section": "Starters",
+     "name": "SEAFOOD TOWER",
+     "price": 112,
+     "cal": "440 cal"
+    },
+    {
+     "menu": "dinner",
+     "section": "Starters",
+     "name": "CHILLED LOBSTER & SHRIMP",
+     "price": 48,
+     "cal": "210 cal"
+    },
+    {
+     "menu": "dinner",
+     "section": "The Churrasco Experience",
+     "name": "FULL CHURRASCO",
+     "price": 83,
+     "per": "person"
+    },
+    {
+     "menu": "dinner",
+     "section": "The Churrasco Experience",
+     "name": "INDULGENT CHURRASCO",
+     "price": 105,
+     "per": "person"
+    },
+    {
+     "menu": "dinner",
+     "section": "Enhancements",
+     "name": "BUTTER-BATHED™ LOBSTER TAIL",
+     "price": 20,
+     "cal": "220 cal"
+    },
+    {
+     "menu": "dinner",
+     "section": "Enhancements",
+     "name": "BLACK TRUFFLE BUTTER",
+     "price": 10,
+     "cal": "220 cal"
+    },
+    {
+     "menu": "dinner",
+     "section": "Enhancements",
+     "name": "ALL JUMBO LUMP CRAB CAKE",
+     "price": 20,
+     "cal": "460 cal"
+    },
+    {
+     "menu": "dinner",
+     "section": "Enhancements",
+     "name": "ROASTED BONE MARROW",
+     "price": 18,
+     "cal": "635 cal"
+    },
+    {
+     "menu": "dinner",
+     "section": "Share an Indulgent Cut",
+     "name": "WAGYU NY STRIP",
+     "price": 190,
+     "cal": "1345 cal"
+    },
+    {
+     "menu": "dinner",
+     "section": "Share an Indulgent Cut",
+     "name": "WAGYU ANCHO (RIBEYE)",
+     "price": 200,
+     "cal": "1872 cal"
+    },
+    {
+     "menu": "dinner",
+     "section": "Share an Indulgent Cut",
+     "name": "DRY-AGED TOMAHAWK ANCHO (RIBEYE)",
+     "price": 150,
+     "cal": "1620 cal"
+    },
+    {
+     "menu": "dinner",
+     "section": "Entrées",
+     "name": "FIRE-ROASTED PROTEIN PLATE",
+     "price": 49,
+     "cal": "740 cal"
+    },
+    {
+     "menu": "dinner",
+     "section": "Entrées",
+     "name": "MARKET TABLE & FEIJOADA BAR",
+     "price": 43
+    },
+    {
+     "menu": "dinner",
+     "section": "Entrées",
+     "name": "BLISTERED BRANZINO",
+     "price": 63.5,
+     "cal": "730 cal"
+    },
+    {
+     "menu": "dinner",
+     "section": "Entrées",
+     "name": "PAN-SEARED SALMON",
+     "price": 55.5,
+     "cal": "570 cal"
+    },
+    {
+     "menu": "dinner",
+     "section": "Entrées",
+     "name": "CAULIFLOWER STEAK",
+     "price": 51.5,
+     "cal": "740 cal"
+    },
+    {
+     "menu": "dinner",
+     "section": "Entrées",
+     "name": "SEARED TOFU",
+     "price": 52.5,
+     "cal": "430 cal"
+    },
+    {
+     "menu": "dinner",
+     "section": "Shareable Sides",
+     "name": "LOBSTER MAC & CHEESE",
+     "price": 19,
+     "cal": "1280 cal"
+    },
+    {
+     "menu": "dinner",
+     "section": "Shareable Sides",
+     "name": "CHILES TOREADOS",
+     "price": 6,
+     "cal": "500 cal"
+    },
+    {
+     "menu": "dinner",
+     "section": "Shareable Sides",
+     "name": "CRISPY YUCA FRIES",
+     "price": 8,
+     "cal": "620 cal"
+    },
+    {
+     "menu": "dinner",
+     "section": "Shareable Sides",
+     "name": "POTATOES AU GRATIN",
+     "price": 10,
+     "cal": "1130 cal"
+    },
+    {
+     "menu": "dinner",
+     "section": "Shareable Sides",
+     "name": "HONEY-ROASTED RAINBOW CARROTS",
+     "price": 12,
+     "cal": "80 cal"
+    },
+    {
+     "menu": "dinner",
+     "section": "Shareable Sides",
+     "name": "BURRATA & ROASTED TOMATOES",
+     "price": 13.5,
+     "cal": "880 cal"
+    },
+    {
+     "menu": "lunch",
+     "section": "Starters",
+     "name": "JUMBO SHRIMP COCKTAIL",
+     "price": 30.5,
+     "cal": "230 cal"
+    },
+    {
+     "menu": "lunch",
+     "section": "Starters",
+     "name": "SEAFOOD TOWER",
+     "price": 112,
+     "cal": "440 cal"
+    },
+    {
+     "menu": "lunch",
+     "section": "Starters",
+     "name": "CHILLED LOBSTER & SHRIMP",
+     "price": 48,
+     "cal": "210 cal"
+    },
+    {
+     "menu": "lunch",
+     "section": "The Churrasco Experience",
+     "name": "FULL CHURRASCO",
+     "price": 62,
+     "per": "person"
+    },
+    {
+     "menu": "lunch",
+     "section": "The Churrasco Experience",
+     "name": "INDULGENT CHURRASCO",
+     "price": 84,
+     "per": "person"
+    },
+    {
+     "menu": "lunch",
+     "section": "Enhancements",
+     "name": "BUTTER-BATHED™ LOBSTER TAIL",
+     "price": 20,
+     "cal": "220 cal"
+    },
+    {
+     "menu": "lunch",
+     "section": "Enhancements",
+     "name": "BLACK TRUFFLE BUTTER",
+     "price": 10,
+     "cal": "220 cal"
+    },
+    {
+     "menu": "lunch",
+     "section": "Enhancements",
+     "name": "ALL JUMBO LUMP CRAB CAKE",
+     "price": 20,
+     "cal": "460 cal"
+    },
+    {
+     "menu": "lunch",
+     "section": "Enhancements",
+     "name": "ROASTED BONE MARROW",
+     "price": 18,
+     "cal": "635 cal"
+    },
+    {
+     "menu": "lunch",
+     "section": "Share an Indulgent Cut",
+     "name": "WAGYU NY STRIP",
+     "price": 190,
+     "cal": "1345 cal"
+    },
+    {
+     "menu": "lunch",
+     "section": "Share an Indulgent Cut",
+     "name": "WAGYU ANCHO (RIBEYE)",
+     "price": 200,
+     "cal": "1872 cal"
+    },
+    {
+     "menu": "lunch",
+     "section": "Share an Indulgent Cut",
+     "name": "DRY-AGED TOMAHAWK ANCHO (RIBEYE)",
+     "price": 150,
+     "cal": "1620 cal"
+    },
+    {
+     "menu": "lunch",
+     "section": "Entrées",
+     "name": "MARKET TABLE & FEIJOADA BAR",
+     "price": 22
+    },
+    {
+     "menu": "lunch",
+     "section": "Entrées",
+     "name": "Fire-Roasted Protein Plate (added to an entrée)",
+     "price": 20,
+     "add": true
+    },
+    {
+     "menu": "lunch",
+     "section": "Entrées",
+     "name": "BLISTERED BRANZINO",
+     "price": 42.5,
+     "cal": "730 cal"
+    },
+    {
+     "menu": "lunch",
+     "section": "Entrées",
+     "name": "PAN-SEARED SALMON",
+     "price": 33.5,
+     "cal": "570 cal"
+    },
+    {
+     "menu": "lunch",
+     "section": "Entrées",
+     "name": "CAULIFLOWER STEAK",
+     "price": 29.5,
+     "cal": "740 cal"
+    },
+    {
+     "menu": "lunch",
+     "section": "Entrées",
+     "name": "SEARED TOFU",
+     "price": 30.5,
+     "cal": "430 cal"
+    },
+    {
+     "menu": "lunch",
+     "section": "Shareable Sides",
+     "name": "LOBSTER MAC & CHEESE",
+     "price": 19,
+     "cal": "1280 cal"
+    },
+    {
+     "menu": "lunch",
+     "section": "Shareable Sides",
+     "name": "CHILES TOREADOS",
+     "price": 6,
+     "cal": "500 cal"
+    },
+    {
+     "menu": "lunch",
+     "section": "Shareable Sides",
+     "name": "CRISPY YUCA FRIES",
+     "price": 8,
+     "cal": "620 cal"
+    },
+    {
+     "menu": "lunch",
+     "section": "Shareable Sides",
+     "name": "POTATOES AU GRATIN",
+     "price": 10,
+     "cal": "1130 cal"
+    },
+    {
+     "menu": "lunch",
+     "section": "Shareable Sides",
+     "name": "HONEY-ROASTED RAINBOW CARROTS",
+     "price": 12,
+     "cal": "80 cal"
+    },
+    {
+     "menu": "lunch",
+     "section": "Shareable Sides",
+     "name": "BURRATA & ROASTED TOMATOES",
+     "price": 13.5,
+     "cal": "880 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Starters",
+     "name": "JUMBO SHRIMP COCKTAIL",
+     "price": 30.5,
+     "cal": "230 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Starters",
+     "name": "SEAFOOD TOWER",
+     "price": 112,
+     "cal": "440 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Starters",
+     "name": "CHILLED LOBSTER & SHRIMP",
+     "price": 48,
+     "cal": "210 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "The Brunch Churrasco Experience",
+     "name": "SIGNATURE BRUNCH CHURRASCO",
+     "price": 63,
+     "per": "person"
+    },
+    {
+     "menu": "brunch",
+     "section": "The Brunch Churrasco Experience",
+     "name": "INDULGENT CHURRASCO",
+     "price": 78,
+     "per": "person"
+    },
+    {
+     "menu": "brunch",
+     "section": "Enhancements",
+     "name": "BUTTER-BATHED™ LOBSTER TAIL",
+     "price": 20,
+     "cal": "220 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Enhancements",
+     "name": "BLACK TRUFFLE BUTTER",
+     "price": 10,
+     "cal": "220 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Enhancements",
+     "name": "ALL JUMBO LUMP CRAB CAKE",
+     "price": 20,
+     "cal": "460 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Enhancements",
+     "name": "ROASTED BONE MARROW",
+     "price": 18,
+     "cal": "635 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Enhancements",
+     "name": "BERRIES & CREAM CRÊPE",
+     "price": 12
+    },
+    {
+     "menu": "brunch",
+     "section": "Enhancements",
+     "name": "NUTELLA & BANANA CRÊPE",
+     "price": 12
+    },
+    {
+     "menu": "brunch",
+     "section": "Share an Indulgent Cut",
+     "name": "WAGYU NY STRIP",
+     "price": 190,
+     "cal": "1345 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Share an Indulgent Cut",
+     "name": "WAGYU ANCHO (RIBEYE)",
+     "price": 200,
+     "cal": "1872 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Share an Indulgent Cut",
+     "name": "DRY-AGED TOMAHAWK ANCHO (RIBEYE)",
+     "price": 150,
+     "cal": "1620 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Entrées",
+     "name": "FIRE-ROASTED PROTEIN PLATE",
+     "price": 45,
+     "cal": "740 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Entrées",
+     "name": "BRUNCH MARKET TABLE & FEIJOADA BAR",
+     "price": 42
+    },
+    {
+     "menu": "brunch",
+     "section": "Entrées",
+     "name": "BLISTERED BRANZINO",
+     "price": 61.5,
+     "cal": "730 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Entrées",
+     "name": "PAN-SEARED SALMON",
+     "price": 52.5,
+     "cal": "570 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Entrées",
+     "name": "CAULIFLOWER STEAK",
+     "price": 48.5,
+     "cal": "740 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Entrées",
+     "name": "SEARED TOFU",
+     "price": 52.5,
+     "cal": "430 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Shareable Sides",
+     "name": "MAC & CHEESE",
+     "price": 10.5,
+     "cal": "1160 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Shareable Sides",
+     "name": "CHILES TOREADOS",
+     "price": 6,
+     "cal": "500 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Shareable Sides",
+     "name": "CRISPY YUCA FRIES",
+     "price": 8,
+     "cal": "620 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Shareable Sides",
+     "name": "POTATOES AU GRATIN",
+     "price": 10,
+     "cal": "1130 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Shareable Sides",
+     "name": "HONEY-ROASTED RAINBOW CARROTS",
+     "price": 12,
+     "cal": "80 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Shareable Sides",
+     "name": "BURRATA & ROASTED TOMATOES",
+     "price": 13.5,
+     "cal": "880 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Brunch Cocktails",
+     "name": "PASSION FRUIT MIMOSA",
+     "price": 11.5,
+     "cal": "130 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Brunch Cocktails",
+     "name": "FOGO BLOODY MARY",
+     "price": 12.5,
+     "cal": "170 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Brunch Cocktails",
+     "name": "PROSECCO, LA MARCA",
+     "price": 15,
+     "cal": "130 cal"
+    },
+    {
+     "menu": "dessert",
+     "section": "Desserts",
+     "name": "CHEESECAKE BRÛLÉE",
+     "price": 14.75,
+     "cal": "1070 cal"
+    },
+    {
+     "menu": "dessert",
+     "section": "Desserts",
+     "name": "CHOCOLATE MOLTEN CAKE",
+     "price": 16.5,
+     "cal": "970 cal"
+    },
+    {
+     "menu": "dessert",
+     "section": "Desserts",
+     "name": "PAPAYA CREAM",
+     "price": 13.5,
+     "cal": "240 cal"
+    },
+    {
+     "menu": "dessert",
+     "section": "Desserts",
+     "name": "CRÈME BRÛLÉE",
+     "price": 14,
+     "cal": "590 cal"
+    },
+    {
+     "menu": "dessert",
+     "section": "Desserts",
+     "name": "TRES LECHES CAKE",
+     "price": 15,
+     "cal": "830 cal"
+    },
+    {
+     "menu": "dessert",
+     "section": "Desserts",
+     "name": "ICE CREAM",
+     "price": 12.75,
+     "cal": "350 cal"
+    },
+    {
+     "menu": "dessert",
+     "section": "Desserts",
+     "name": "KEY LIME PIE",
+     "price": 14.75,
+     "cal": "840 cal"
+    },
+    {
+     "menu": "dessert",
+     "section": "Desserts",
+     "name": "CHOCOLATE BRIGADEIRO",
+     "price": 15.25,
+     "cal": "1270 cal"
+    },
+    {
+     "menu": "dessert",
+     "section": "Café Cocktails",
+     "name": "CARAJILLO",
+     "price": 17.5,
+     "cal": "180 cal"
+    },
+    {
+     "menu": "dessert",
+     "section": "Café Cocktails",
+     "name": "IRISH COFFEE",
+     "price": 14.5,
+     "cal": "280 cal"
+    },
+    {
+     "menu": "dessert",
+     "section": "Café Cocktails",
+     "name": "ESPRESSO MARTINI",
+     "price": 15.5,
+     "cal": "280 cal"
+    },
+    {
+     "menu": "dessert",
+     "section": "Café Cocktails",
+     "name": "BAILEYS COFFEE",
+     "price": 15.5,
+     "cal": "340 cal"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "restaurant": "Addison, Texas",
+   "address": "4300 Belt Line Rd, Addison, TX 75001",
+   "phone": "972-503-7300",
+   "source": "https://fogodechao.com/menu-detail/?location=114&type=menu-dinner&id=4532",
+   "sources": {
+    "lunch": "https://fogodechao.com/menu-detail/?location=114&type=menu-lunch&id=4559",
+    "dinner": "https://fogodechao.com/menu-detail/?location=114&type=menu-dinner&id=4532",
+    "brunch": "https://fogodechao.com/menu-detail/?location=114&type=menu-brunch&id=4557",
+    "dessert": "https://fogodechao.com/menu-detail/?location=114&type=menu-dessert&id=4810"
+   },
+   "locationPage": "https://fogodechao.com/location/addison/",
+   "items": [
+    {
+     "menu": "dinner",
+     "section": "Starters",
+     "name": "JUMBO SHRIMP COCKTAIL",
+     "price": 29.5,
+     "cal": "230 cal"
+    },
+    {
+     "menu": "dinner",
+     "section": "Starters",
+     "name": "SEAFOOD TOWER",
+     "price": 112,
+     "cal": "440 cal"
+    },
+    {
+     "menu": "dinner",
+     "section": "Starters",
+     "name": "CHILLED LOBSTER & SHRIMP",
+     "price": 48,
+     "cal": "210 cal"
+    },
+    {
+     "menu": "dinner",
+     "section": "The Churrasco Experience",
+     "name": "FULL CHURRASCO",
+     "price": 70,
+     "per": "person"
+    },
+    {
+     "menu": "dinner",
+     "section": "The Churrasco Experience",
+     "name": "INDULGENT CHURRASCO",
+     "price": 92,
+     "per": "person"
+    },
+    {
+     "menu": "dinner",
+     "section": "Enhancements",
+     "name": "BUTTER-BATHED™ LOBSTER TAIL",
+     "price": 20,
+     "cal": "220 cal"
+    },
+    {
+     "menu": "dinner",
+     "section": "Enhancements",
+     "name": "BLACK TRUFFLE BUTTER",
+     "price": 10,
+     "cal": "220 cal"
+    },
+    {
+     "menu": "dinner",
+     "section": "Enhancements",
+     "name": "ALL JUMBO LUMP CRAB CAKE",
+     "price": 20,
+     "cal": "460 cal"
+    },
+    {
+     "menu": "dinner",
+     "section": "Enhancements",
+     "name": "ROASTED BONE MARROW",
+     "price": 18,
+     "cal": "635 cal"
+    },
+    {
+     "menu": "dinner",
+     "section": "Share an Indulgent Cut",
+     "name": "WAGYU NY STRIP",
+     "price": 175,
+     "cal": "1345 cal"
+    },
+    {
+     "menu": "dinner",
+     "section": "Share an Indulgent Cut",
+     "name": "WAGYU ANCHO (RIBEYE)",
+     "price": 185,
+     "cal": "1872 cal"
+    },
+    {
+     "menu": "dinner",
+     "section": "Share an Indulgent Cut",
+     "name": "DRY-AGED TOMAHAWK ANCHO (RIBEYE)",
+     "price": 140,
+     "cal": "1620 cal"
+    },
+    {
+     "menu": "dinner",
+     "section": "Entrées",
+     "name": "FIRE-ROASTED PROTEIN PLATE",
+     "price": 45,
+     "cal": "740 cal"
+    },
+    {
+     "menu": "dinner",
+     "section": "Entrées",
+     "name": "MARKET TABLE & FEIJOADA BAR",
+     "price": 39
+    },
+    {
+     "menu": "dinner",
+     "section": "Entrées",
+     "name": "BLISTERED BRANZINO",
+     "price": 59.5,
+     "cal": "730 cal"
+    },
+    {
+     "menu": "dinner",
+     "section": "Entrées",
+     "name": "PAN-SEARED SALMON",
+     "price": 49.5,
+     "cal": "570 cal"
+    },
+    {
+     "menu": "dinner",
+     "section": "Entrées",
+     "name": "CAULIFLOWER STEAK",
+     "price": 45.5,
+     "cal": "740 cal"
+    },
+    {
+     "menu": "dinner",
+     "section": "Entrées",
+     "name": "SEARED TOFU",
+     "price": 46.5,
+     "cal": "430 cal"
+    },
+    {
+     "menu": "dinner",
+     "section": "Shareable Sides",
+     "name": "LOBSTER MAC & CHEESE",
+     "price": 19,
+     "cal": "1280 cal"
+    },
+    {
+     "menu": "dinner",
+     "section": "Shareable Sides",
+     "name": "CHILES TOREADOS",
+     "price": 6,
+     "cal": "500 cal"
+    },
+    {
+     "menu": "dinner",
+     "section": "Shareable Sides",
+     "name": "CRISPY YUCA FRIES",
+     "price": 8,
+     "cal": "620 cal"
+    },
+    {
+     "menu": "dinner",
+     "section": "Shareable Sides",
+     "name": "POTATOES AU GRATIN",
+     "price": 9,
+     "cal": "1130 cal"
+    },
+    {
+     "menu": "dinner",
+     "section": "Shareable Sides",
+     "name": "HONEY-ROASTED RAINBOW CARROTS",
+     "price": 12,
+     "cal": "80 cal"
+    },
+    {
+     "menu": "dinner",
+     "section": "Shareable Sides",
+     "name": "BURRATA & ROASTED TOMATOES",
+     "price": 13.5,
+     "cal": "880 cal"
+    },
+    {
+     "menu": "lunch",
+     "section": "Starters",
+     "name": "JUMBO SHRIMP COCKTAIL",
+     "price": 29.5,
+     "cal": "230 cal"
+    },
+    {
+     "menu": "lunch",
+     "section": "Starters",
+     "name": "SEAFOOD TOWER",
+     "price": 112,
+     "cal": "440 cal"
+    },
+    {
+     "menu": "lunch",
+     "section": "Starters",
+     "name": "CHILLED LOBSTER & SHRIMP",
+     "price": 48,
+     "cal": "210 cal"
+    },
+    {
+     "menu": "lunch",
+     "section": "The Churrasco Experience",
+     "name": "FULL CHURRASCO",
+     "price": 52,
+     "per": "person"
+    },
+    {
+     "menu": "lunch",
+     "section": "The Churrasco Experience",
+     "name": "INDULGENT CHURRASCO",
+     "price": 74,
+     "per": "person"
+    },
+    {
+     "menu": "lunch",
+     "section": "Enhancements",
+     "name": "BUTTER-BATHED™ LOBSTER TAIL",
+     "price": 20,
+     "cal": "220 cal"
+    },
+    {
+     "menu": "lunch",
+     "section": "Enhancements",
+     "name": "BLACK TRUFFLE BUTTER",
+     "price": 10,
+     "cal": "220 cal"
+    },
+    {
+     "menu": "lunch",
+     "section": "Enhancements",
+     "name": "ALL JUMBO LUMP CRAB CAKE",
+     "price": 20,
+     "cal": "460 cal"
+    },
+    {
+     "menu": "lunch",
+     "section": "Enhancements",
+     "name": "ROASTED BONE MARROW",
+     "price": 18,
+     "cal": "635 cal"
+    },
+    {
+     "menu": "lunch",
+     "section": "Share an Indulgent Cut",
+     "name": "WAGYU NY STRIP",
+     "price": 175,
+     "cal": "1345 cal"
+    },
+    {
+     "menu": "lunch",
+     "section": "Share an Indulgent Cut",
+     "name": "WAGYU ANCHO (RIBEYE)",
+     "price": 185,
+     "cal": "1872 cal"
+    },
+    {
+     "menu": "lunch",
+     "section": "Share an Indulgent Cut",
+     "name": "DRY-AGED TOMAHAWK ANCHO (RIBEYE)",
+     "price": 140,
+     "cal": "1620 cal"
+    },
+    {
+     "menu": "lunch",
+     "section": "Entrées",
+     "name": "MARKET TABLE & FEIJOADA BAR",
+     "price": 19
+    },
+    {
+     "menu": "lunch",
+     "section": "Entrées",
+     "name": "Fire-Roasted Protein Plate (added to an entrée)",
+     "price": 17,
+     "add": true
+    },
+    {
+     "menu": "lunch",
+     "section": "Entrées",
+     "name": "BLISTERED BRANZINO",
+     "price": 39.5,
+     "cal": "730 cal"
+    },
+    {
+     "menu": "lunch",
+     "section": "Entrées",
+     "name": "PAN-SEARED SALMON",
+     "price": 29.5,
+     "cal": "570 cal"
+    },
+    {
+     "menu": "lunch",
+     "section": "Entrées",
+     "name": "CAULIFLOWER STEAK",
+     "price": 25.5,
+     "cal": "740 cal"
+    },
+    {
+     "menu": "lunch",
+     "section": "Entrées",
+     "name": "SEARED TOFU",
+     "price": 26.5,
+     "cal": "430 cal"
+    },
+    {
+     "menu": "lunch",
+     "section": "Shareable Sides",
+     "name": "LOBSTER MAC & CHEESE",
+     "price": 19,
+     "cal": "1280 cal"
+    },
+    {
+     "menu": "lunch",
+     "section": "Shareable Sides",
+     "name": "CHILES TOREADOS",
+     "price": 6,
+     "cal": "500 cal"
+    },
+    {
+     "menu": "lunch",
+     "section": "Shareable Sides",
+     "name": "CRISPY YUCA FRIES",
+     "price": 8,
+     "cal": "620 cal"
+    },
+    {
+     "menu": "lunch",
+     "section": "Shareable Sides",
+     "name": "POTATOES AU GRATIN",
+     "price": 9,
+     "cal": "1130 cal"
+    },
+    {
+     "menu": "lunch",
+     "section": "Shareable Sides",
+     "name": "HONEY-ROASTED RAINBOW CARROTS",
+     "price": 12,
+     "cal": "80 cal"
+    },
+    {
+     "menu": "lunch",
+     "section": "Shareable Sides",
+     "name": "BURRATA & ROASTED TOMATOES",
+     "price": 13.5,
+     "cal": "880 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Starters",
+     "name": "JUMBO SHRIMP COCKTAIL",
+     "price": 29.5,
+     "cal": "230 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Starters",
+     "name": "SEAFOOD TOWER",
+     "price": 112,
+     "cal": "440 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Starters",
+     "name": "CHILLED LOBSTER & SHRIMP",
+     "price": 48,
+     "cal": "210 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "The Churrasco Experience",
+     "name": "FULL CHURRASCO",
+     "price": 56,
+     "per": "person"
+    },
+    {
+     "menu": "brunch",
+     "section": "The Churrasco Experience",
+     "name": "INDULGENT CHURRASCO",
+     "price": 78,
+     "per": "person"
+    },
+    {
+     "menu": "brunch",
+     "section": "Enhancements",
+     "name": "BUTTER-BATHED™ LOBSTER TAIL",
+     "price": 20,
+     "cal": "220 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Enhancements",
+     "name": "BLACK TRUFFLE BUTTER",
+     "price": 10,
+     "cal": "220 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Enhancements",
+     "name": "ALL JUMBO LUMP CRAB CAKE",
+     "price": 20,
+     "cal": "460 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Enhancements",
+     "name": "ROASTED BONE MARROW",
+     "price": 18,
+     "cal": "635 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Share an Indulgent Cut",
+     "name": "WAGYU NY STRIP",
+     "price": 175,
+     "cal": "1345 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Share an Indulgent Cut",
+     "name": "WAGYU ANCHO (RIBEYE)",
+     "price": 185,
+     "cal": "1872 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Share an Indulgent Cut",
+     "name": "DRY-AGED TOMAHAWK ANCHO (RIBEYE)",
+     "price": 140,
+     "cal": "1620 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Entrées",
+     "name": "FIRE-ROASTED PROTEIN PLATE",
+     "price": 42,
+     "cal": "740 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Entrées",
+     "name": "BRUNCH MARKET TABLE & FEIJOADA BAR",
+     "price": 37
+    },
+    {
+     "menu": "brunch",
+     "section": "Entrées",
+     "name": "BLISTERED BRANZINO",
+     "price": 52.5,
+     "cal": "730 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Entrées",
+     "name": "PAN-SEARED SALMON",
+     "price": 48.5,
+     "cal": "570 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Entrées",
+     "name": "CAULIFLOWER STEAK",
+     "price": 43.5,
+     "cal": "740 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Entrées",
+     "name": "SEARED TOFU",
+     "price": 46.5,
+     "cal": "430 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Shareable Sides",
+     "name": "LOBSTER MAC & CHEESE",
+     "price": 19,
+     "cal": "1280 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Shareable Sides",
+     "name": "CHILES TOREADOS",
+     "price": 6,
+     "cal": "500 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Shareable Sides",
+     "name": "CRISPY YUCA FRIES",
+     "price": 8,
+     "cal": "620 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Shareable Sides",
+     "name": "POTATOES AU GRATIN",
+     "price": 9,
+     "cal": "1130 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Shareable Sides",
+     "name": "HONEY-ROASTED RAINBOW CARROTS",
+     "price": 12,
+     "cal": "80 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Shareable Sides",
+     "name": "BURRATA & ROASTED TOMATOES",
+     "price": 13.5,
+     "cal": "880 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Brunch Cocktails",
+     "name": "PASSION FRUIT MIMOSA",
+     "price": 11.5,
+     "cal": "130 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Brunch Cocktails",
+     "name": "FOGO BLOODY MARY",
+     "price": 12.5,
+     "cal": "170 cal"
+    },
+    {
+     "menu": "brunch",
+     "section": "Brunch Cocktails",
+     "name": "PROSECCO, LA MARCA",
+     "price": 13,
+     "cal": "130 cal"
+    },
+    {
+     "menu": "dessert",
+     "section": "Desserts",
+     "name": "CHEESECAKE BRÛLÉE",
+     "price": 13.25,
+     "cal": "1070 cal"
+    },
+    {
+     "menu": "dessert",
+     "section": "Desserts",
+     "name": "CHOCOLATE MOLTEN CAKE",
+     "price": 14.5,
+     "cal": "970 cal"
+    },
+    {
+     "menu": "dessert",
+     "section": "Desserts",
+     "name": "PAPAYA CREAM",
+     "price": 11.5,
+     "cal": "240 cal"
+    },
+    {
+     "menu": "dessert",
+     "section": "Desserts",
+     "name": "CRÈME BRÛLÉE",
+     "price": 14,
+     "cal": "590 cal"
+    },
+    {
+     "menu": "dessert",
+     "section": "Desserts",
+     "name": "TRES LECHES CAKE",
+     "price": 15,
+     "cal": "830 cal"
+    },
+    {
+     "menu": "dessert",
+     "section": "Desserts",
+     "name": "ICE CREAM",
+     "price": 11.75,
+     "cal": "350 cal"
+    },
+    {
+     "menu": "dessert",
+     "section": "Desserts",
+     "name": "KEY LIME PIE",
+     "price": 14,
+     "cal": "840 cal"
+    },
+    {
+     "menu": "dessert",
+     "section": "Desserts",
+     "name": "CHOCOLATE BRIGADEIRO",
+     "price": 14.5,
+     "cal": "1270 cal"
+    },
+    {
+     "menu": "dessert",
+     "section": "Café Cocktails",
+     "name": "CARAJILLO",
+     "price": 16.5,
+     "cal": "180 cal"
+    },
+    {
+     "menu": "dessert",
+     "section": "Café Cocktails",
+     "name": "IRISH COFFEE",
+     "price": 12.5,
+     "cal": "280 cal"
+    },
+    {
+     "menu": "dessert",
+     "section": "Café Cocktails",
+     "name": "ESPRESSO MARTINI",
+     "price": 14.5,
+     "cal": "280 cal"
+    },
+    {
+     "menu": "dessert",
+     "section": "Café Cocktails",
+     "name": "BAILEYS COFFEE",
+     "price": 14.5,
+     "cal": "340 cal"
+    }
+   ]
+  }
+ ]
+}

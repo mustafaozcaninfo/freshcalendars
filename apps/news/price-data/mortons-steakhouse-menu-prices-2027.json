@@ -1,0 +1,4033 @@
+{
+ "chain": "Morton's The Steakhouse",
+ "currency": "USD",
+ "readings": [
+  {
+   "date": "2026-12-28",
+   "restaurant": "New York (Manhattan), 5th Avenue",
+   "address": "551 5th Ave, New York, NY 10017",
+   "phone": "(212) 972-3315",
+   "source": "https://www.mortons.com/location/mortons-the-steakhouse-new-york-ny-manhattan/#menus",
+   "menus": [
+    "lunch-mtny",
+    "dinner-mtny",
+    "bar-12-21-after-dinner-mtny",
+    "power-hour-mtny"
+   ],
+   "items": [
+    {
+     "menu": "Lunch",
+     "section": "Chilled",
+     "name": "Jumbo Shrimp Cocktail",
+     "price": 25,
+     "cal": 410
+    },
+    {
+     "menu": "Lunch",
+     "section": "Chilled",
+     "name": "Seared Ahi Tuna",
+     "price": 22,
+     "cal": 340
+    },
+    {
+     "menu": "Lunch",
+     "section": "Hot",
+     "name": "Wagyu Beef Dumplings",
+     "price": 22,
+     "cal": 420
+    },
+    {
+     "menu": "Lunch",
+     "section": "Hot",
+     "name": "Jumbo Lump Crab Cake",
+     "variant": "Half",
+     "price": 27
+    },
+    {
+     "menu": "Lunch",
+     "section": "Hot",
+     "name": "Jumbo Lump Crab Cake",
+     "variant": "Full",
+     "price": 52
+    },
+    {
+     "menu": "Lunch",
+     "section": "Hot",
+     "name": "French Onion Meatball",
+     "price": 16,
+     "cal": 650
+    },
+    {
+     "menu": "Lunch",
+     "section": "Hot",
+     "name": "Braised Short Rib Steak Tacos",
+     "price": 15,
+     "cal": 710
+    },
+    {
+     "menu": "Lunch",
+     "section": "Soups & Salads",
+     "name": "Center-Cut Iceberg Wedge",
+     "price": 15,
+     "cal": 790
+    },
+    {
+     "menu": "Lunch",
+     "section": "Soups & Salads",
+     "name": "Classic Caesar",
+     "price": 15,
+     "cal": 480
+    },
+    {
+     "menu": "Lunch",
+     "section": "Soups & Salads",
+     "name": "Morton's Steakhouse Salad",
+     "price": 27,
+     "cal": 790
+    },
+    {
+     "menu": "Lunch",
+     "section": "Soups & Salads",
+     "name": "Jumbo Shrimp & Scallop Cobb Salad",
+     "price": 33,
+     "cal": 570
+    },
+    {
+     "menu": "Lunch",
+     "section": "Soups & Salads",
+     "name": "Grilled Ora King Salmon Salad",
+     "price": 26,
+     "cal": 640
+    },
+    {
+     "menu": "Lunch",
+     "section": "Soups & Salads",
+     "name": "French Onion Soup Gratinée",
+     "price": 13,
+     "cal": 530
+    },
+    {
+     "menu": "Lunch",
+     "section": "Soups & Salads",
+     "name": "Beefsteak Tomato Salad",
+     "price": 14
+    },
+    {
+     "menu": "Lunch",
+     "section": "Soups & Salads",
+     "name": "Lobster Bisque",
+     "price": 16,
+     "cal": 700
+    },
+    {
+     "menu": "Lunch",
+     "section": "Salad Additions",
+     "name": "Grilled Shrimp",
+     "price": 11,
+     "cal": 220
+    },
+    {
+     "menu": "Lunch",
+     "section": "Salad Additions",
+     "name": "Seared Ahi Tuna",
+     "price": 11,
+     "cal": 110
+    },
+    {
+     "menu": "Lunch",
+     "section": "Salad Additions",
+     "name": "Grilled Chicken",
+     "price": 7,
+     "cal": 270
+    },
+    {
+     "menu": "Lunch",
+     "section": "Salad Additions",
+     "name": "Ora King Salmon",
+     "price": 12,
+     "cal": 180
+    },
+    {
+     "menu": "Lunch",
+     "section": "Salad Additions",
+     "name": "Grilled Tenderloin",
+     "price": 14,
+     "cal": 630
+    },
+    {
+     "menu": "Lunch",
+     "section": "2-Course Prime Lunch 39",
+     "name": "Choice Of Soup Or Salad",
+     "price": null,
+     "note": "Lobster Bisque (420 cal.)"
+    },
+    {
+     "menu": "Lunch",
+     "section": "2-Course Prime Lunch 39",
+     "name": "Choice Of Soup Or Salad",
+     "price": null,
+     "note": "French Onion Soup Gratinée (340 cal.)"
+    },
+    {
+     "menu": "Lunch",
+     "section": "2-Course Prime Lunch 39",
+     "name": "Choice Of Soup Or Salad",
+     "price": null,
+     "note": "Center-Cut Iceberg Wedge (390 cal.)"
+    },
+    {
+     "menu": "Lunch",
+     "section": "2-Course Prime Lunch 39",
+     "name": "Choice Of Soup Or Salad",
+     "price": null,
+     "note": "Classic Caesar (380 cal.)"
+    },
+    {
+     "menu": "Lunch",
+     "section": "2-Course Prime Lunch 39",
+     "name": "Choice Of Entrée",
+     "price": null,
+     "note": "Maine Lobster Ravioli (750 cal.)"
+    },
+    {
+     "menu": "Lunch",
+     "section": "2-Course Prime Lunch 39",
+     "name": "Choice Of Entrée",
+     "price": null,
+     "note": "Grilled Salmon Fillet (730 cal.)"
+    },
+    {
+     "menu": "Lunch",
+     "section": "2-Course Prime Lunch 39",
+     "name": "Choice Of Entrée",
+     "price": null,
+     "note": "Chicken Christopher (1400 cal.)"
+    },
+    {
+     "menu": "Lunch",
+     "section": "2-Course Prime Lunch 39",
+     "name": "Choice Of Entrée",
+     "variant": "6 oz. Filet Mignon",
+     "price": 15,
+     "cal": 850
+    },
+    {
+     "menu": "Lunch",
+     "section": "Prime Steaks & Chops",
+     "name": "6 oz. Filet Mignon",
+     "price": 50,
+     "cal": 430
+    },
+    {
+     "menu": "Lunch",
+     "section": "Prime Steaks & Chops",
+     "name": "8 oz. Filet Mignon",
+     "price": 59,
+     "cal": 570
+    },
+    {
+     "menu": "Lunch",
+     "section": "Prime Steaks & Chops",
+     "name": "16 oz. Prime Cajun Ribeye*",
+     "price": 69,
+     "cal": 1310
+    },
+    {
+     "menu": "Lunch",
+     "section": "Prime Steaks & Chops",
+     "name": "16 oz. Heritage Duroc Pork Chop",
+     "price": 40,
+     "cal": 710
+    },
+    {
+     "menu": "Lunch",
+     "section": "Prime Steaks & Chops",
+     "name": "16 oz. Prime Ribeye",
+     "price": 69,
+     "cal": 1210
+    },
+    {
+     "menu": "Lunch",
+     "section": "Prime Steaks & Chops",
+     "name": "16 oz. Prime New York Strip",
+     "price": 67,
+     "cal": 1060
+    },
+    {
+     "menu": "Lunch",
+     "section": "Prime Steaks & Chops",
+     "name": "12 oz. Filet Mignon",
+     "price": 69,
+     "cal": 840
+    },
+    {
+     "menu": "Lunch",
+     "section": "Prime Steaks & Chops",
+     "name": "20 oz. Prime Bone-In Ribeye",
+     "price": 74,
+     "cal": 1240
+    },
+    {
+     "menu": "Lunch",
+     "section": "Enhancements",
+     "name": "Blue Cheese Butter",
+     "price": 6,
+     "cal": 270
+    },
+    {
+     "menu": "Lunch",
+     "section": "Enhancements",
+     "name": "Black Truffle Butter",
+     "price": 6,
+     "cal": 350
+    },
+    {
+     "menu": "Lunch",
+     "section": "Enhancements",
+     "name": "Rémy Martin Sauce Au Poivre",
+     "price": 6,
+     "cal": 110
+    },
+    {
+     "menu": "Lunch",
+     "section": "Enhancements",
+     "name": "\"Oscar Style\" Crab",
+     "price": 17,
+     "cal": 580
+    },
+    {
+     "menu": "Lunch",
+     "section": "Lunch Specialties",
+     "name": "Maine Lobster Ravioli",
+     "price": 35,
+     "cal": 750
+    },
+    {
+     "menu": "Lunch",
+     "section": "Lunch Specialties",
+     "name": "Miso Marinated Sea Bass",
+     "price": 48,
+     "cal": 420
+    },
+    {
+     "menu": "Lunch",
+     "section": "Lunch Specialties",
+     "name": "Filet Mignon Tenderloin Sandwich",
+     "price": 27,
+     "cal": 990
+    },
+    {
+     "menu": "Lunch",
+     "section": "Lunch Specialties",
+     "name": "Chicken Christopher",
+     "price": 32,
+     "cal": 1320
+    },
+    {
+     "menu": "Lunch",
+     "section": "Lunch Specialties",
+     "name": "Ora King Salmon",
+     "price": 39,
+     "cal": 740
+    },
+    {
+     "menu": "Lunch",
+     "section": "Lunch Specialties",
+     "name": "Morton's Wagyu Smash Burger",
+     "price": 25,
+     "cal": 1950
+    },
+    {
+     "menu": "Lunch",
+     "section": "Lunch Specialties",
+     "name": "Twin Petite Lobster Tails",
+     "price": 52,
+     "cal": 810
+    },
+    {
+     "menu": "Lunch",
+     "section": "Lunch Specialties",
+     "name": "Filet Mignon* & Lobster Tail",
+     "price": 64,
+     "cal": 1040
+    },
+    {
+     "menu": "Lunch",
+     "section": "Lunch Specialties",
+     "name": "Roasted Mushroom & Spinach Ravioli",
+     "price": 29,
+     "cal": 890
+    },
+    {
+     "menu": "Lunch",
+     "section": "Sides",
+     "name": "Sautéed Spinach & Button Mushrooms",
+     "price": 12,
+     "cal": 180
+    },
+    {
+     "menu": "Lunch",
+     "section": "Sides",
+     "name": "Creamed Spinach",
+     "price": 12,
+     "cal": 510
+    },
+    {
+     "menu": "Lunch",
+     "section": "Sides",
+     "name": "Sautéed Brussels Sprouts",
+     "price": 12,
+     "cal": 550
+    },
+    {
+     "menu": "Lunch",
+     "section": "Sides",
+     "name": "Charred Broccolini",
+     "price": 12,
+     "cal": 460
+    },
+    {
+     "menu": "Lunch",
+     "section": "Sides",
+     "name": "Grilled Asparagus",
+     "price": 12,
+     "cal": 160
+    },
+    {
+     "menu": "Lunch",
+     "section": "Sides",
+     "name": "Truffled Mashed Cauliflower",
+     "price": 12,
+     "cal": 690
+    },
+    {
+     "menu": "Lunch",
+     "section": "Sides",
+     "name": "Lobster Macaroni Shells & Cheese",
+     "price": 29,
+     "cal": 1360
+    },
+    {
+     "menu": "Lunch",
+     "section": "Sides",
+     "name": "Loaded Baked Potato",
+     "price": 12,
+     "cal": 1430
+    },
+    {
+     "menu": "Lunch",
+     "section": "Sides",
+     "name": "Matchstick Parmesan & Truffle Fries",
+     "price": 12,
+     "cal": 890
+    },
+    {
+     "menu": "Lunch",
+     "section": "Sides",
+     "name": "Smoked Gouda & Bacon Au Gratin Potatoes",
+     "price": 12,
+     "cal": 860
+    },
+    {
+     "menu": "Lunch",
+     "section": "Sides",
+     "name": "Sour Cream Mashed Potatoes",
+     "price": 12,
+     "cal": 840
+    },
+    {
+     "menu": "Lunch",
+     "section": "Sides",
+     "name": "Sour Cream Mashed Potatoes",
+     "variant": "Make it Loaded",
+     "price": 4
+    },
+    {
+     "menu": "Lunch",
+     "section": "Sides",
+     "name": "Thick Cut Onion Rings",
+     "price": 12,
+     "cal": 1070
+    },
+    {
+     "menu": "Dinner",
+     "section": "Chilled",
+     "name": "Jumbo Shrimp Cocktail",
+     "price": 26,
+     "cal": 410
+    },
+    {
+     "menu": "Dinner",
+     "section": "Chilled",
+     "name": "Chef's Selection of Fresh Oysters",
+     "price": 24,
+     "cal": 230
+    },
+    {
+     "menu": "Dinner",
+     "section": "Chilled",
+     "name": "King Crab Legs 1lb.",
+     "price": null,
+     "note": "per MP (580 cal.)"
+    },
+    {
+     "menu": "Dinner",
+     "section": "Chilled",
+     "name": "Seared Ahi Tuna",
+     "price": 23,
+     "cal": 340
+    },
+    {
+     "menu": "Dinner",
+     "section": "Chilled",
+     "name": "Lobster & Crab Cocktail",
+     "price": 34,
+     "cal": 520
+    },
+    {
+     "menu": "Dinner",
+     "section": "Hot",
+     "name": "Roasted Bacon Steak",
+     "price": 21,
+     "cal": 720
+    },
+    {
+     "menu": "Dinner",
+     "section": "Hot",
+     "name": "French Onion Meatballs",
+     "price": 21,
+     "cal": 1360
+    },
+    {
+     "menu": "Dinner",
+     "section": "Hot",
+     "name": "Seared Sea Scallops",
+     "price": 30,
+     "cal": 450
+    },
+    {
+     "menu": "Dinner",
+     "section": "Hot",
+     "name": "Wagyu Beef Dumplings",
+     "price": 23,
+     "cal": 420
+    },
+    {
+     "menu": "Dinner",
+     "section": "Hot",
+     "name": "Oysters Rockefeller",
+     "price": 24,
+     "cal": 600
+    },
+    {
+     "menu": "Dinner",
+     "section": "Hot",
+     "name": "Jumbo Lump Crab Cake",
+     "variant": "Half",
+     "price": 29
+    },
+    {
+     "menu": "Dinner",
+     "section": "Hot",
+     "name": "Jumbo Lump Crab Cake",
+     "variant": "Full",
+     "price": 55
+    },
+    {
+     "menu": "Dinner",
+     "section": "Hot",
+     "name": "Shrimp Calabria",
+     "price": 24,
+     "cal": 780
+    },
+    {
+     "menu": "Dinner",
+     "section": "Ocean Platter",
+     "name": "Ocean's Platter",
+     "variant": "Grand",
+     "price": 89,
+     "cal": 1720
+    },
+    {
+     "menu": "Dinner",
+     "section": "Ocean Platter",
+     "name": "Ocean's Platter",
+     "variant": "Epic",
+     "price": 167,
+     "cal": 2810
+    },
+    {
+     "menu": "Dinner",
+     "section": "Soups & Salads",
+     "name": "Steakhouse Wedge Salad",
+     "price": 16,
+     "cal": 790
+    },
+    {
+     "menu": "Dinner",
+     "section": "Soups & Salads",
+     "name": "Classic Caesar",
+     "price": 16,
+     "cal": 480
+    },
+    {
+     "menu": "Dinner",
+     "section": "Soups & Salads",
+     "name": "Chopped House Salad",
+     "price": 16,
+     "cal": 410
+    },
+    {
+     "menu": "Dinner",
+     "section": "Soups & Salads",
+     "name": "Lobster Bisque",
+     "price": 19,
+     "cal": 700
+    },
+    {
+     "menu": "Dinner",
+     "section": "Soups & Salads",
+     "name": "French Onion Soup Gratinée",
+     "price": 15,
+     "cal": 530
+    },
+    {
+     "menu": "Dinner",
+     "section": "Soups & Salads",
+     "name": "Beefsteak Tomato Salad",
+     "price": 16
+    },
+    {
+     "menu": "Dinner",
+     "section": "Midwest Beef",
+     "name": "8 oz. Filet Mignon",
+     "price": 63,
+     "cal": 570
+    },
+    {
+     "menu": "Dinner",
+     "section": "Midwest Beef",
+     "name": "12 oz. Filet Mignon",
+     "price": 74,
+     "cal": 840
+    },
+    {
+     "menu": "Dinner",
+     "section": "Midwest Beef",
+     "name": "16 oz. Ribeye",
+     "price": 74,
+     "cal": 1210
+    },
+    {
+     "menu": "Dinner",
+     "section": "Midwest Beef",
+     "name": "16 oz. New York Strip",
+     "price": 72,
+     "cal": 1060
+    },
+    {
+     "menu": "Dinner",
+     "section": "Midwest Beef",
+     "name": "20 oz. Bone-In Ribeye",
+     "price": 80,
+     "cal": 1240
+    },
+    {
+     "menu": "Dinner",
+     "section": "Butcher Cuts",
+     "name": "16 oz. Heritage Duroc Pork Chop",
+     "price": 45,
+     "cal": 710
+    },
+    {
+     "menu": "Dinner",
+     "section": "Butcher Cuts",
+     "name": "14 oz. Dry-Aged Ribeye*",
+     "price": 70,
+     "cal": 1060
+    },
+    {
+     "menu": "Dinner",
+     "section": "Butcher Cuts",
+     "name": "16 oz. \"Proprietary\" Prime Cajun Ribeye",
+     "price": 74,
+     "cal": 1310
+    },
+    {
+     "menu": "Dinner",
+     "section": "Wagyu Features",
+     "name": "10 oz. Filet Mignon",
+     "price": 111,
+     "cal": 700
+    },
+    {
+     "menu": "Dinner",
+     "section": "Wagyu Features",
+     "name": "14 oz. Ribeye",
+     "price": 129,
+     "cal": 1060
+    },
+    {
+     "menu": "Dinner",
+     "section": "For The Table",
+     "name": "36 oz. Tomahawk Ribeye",
+     "price": 149,
+     "cal": 2370
+    },
+    {
+     "menu": "Dinner",
+     "section": "For The Table",
+     "name": "36 oz. Dry-Aged Porterhouse",
+     "price": 145,
+     "cal": 2170
+    },
+    {
+     "menu": "Dinner",
+     "section": "Enhancements",
+     "name": "Blue Cheese Butter",
+     "price": 6,
+     "cal": 270
+    },
+    {
+     "menu": "Dinner",
+     "section": "Enhancements",
+     "name": "Garlic Butter",
+     "price": 6,
+     "cal": 350
+    },
+    {
+     "menu": "Dinner",
+     "section": "Enhancements",
+     "name": "Black Truffle Butter",
+     "price": 6,
+     "cal": 350
+    },
+    {
+     "menu": "Dinner",
+     "section": "Enhancements",
+     "name": "Caymus Butter",
+     "price": 8,
+     "cal": 230
+    },
+    {
+     "menu": "Dinner",
+     "section": "Enhancements",
+     "name": "Béarnaise Sauce",
+     "price": 4,
+     "cal": 520
+    },
+    {
+     "menu": "Dinner",
+     "section": "Enhancements",
+     "name": "Rémy Martin Sauce Au Poivre",
+     "price": 6,
+     "cal": 110
+    },
+    {
+     "menu": "Dinner",
+     "section": "Enhancements",
+     "name": "“Oscar Style” Crab",
+     "price": 19,
+     "cal": 580
+    },
+    {
+     "menu": "Dinner",
+     "section": "Enhancements",
+     "name": "Whipped Horseradish Cream",
+     "price": 6,
+     "cal": 160
+    },
+    {
+     "menu": "Dinner",
+     "section": "Enhancements",
+     "name": "Cold-Water Lobster Tail",
+     "price": 27,
+     "cal": 400
+    },
+    {
+     "menu": "Dinner",
+     "section": "Enhancements",
+     "name": "Jumbo Grilled Shrimp",
+     "price": 13,
+     "cal": 300
+    },
+    {
+     "menu": "Dinner",
+     "section": "Chef Selections",
+     "name": "Chicken Christopher",
+     "price": 36,
+     "cal": 1320
+    },
+    {
+     "menu": "Dinner",
+     "section": "Chef Selections",
+     "name": "Cold-Water Lobster Tail",
+     "variant": "8 oz. Single",
+     "price": 55
+    },
+    {
+     "menu": "Dinner",
+     "section": "Chef Selections",
+     "name": "Cold-Water Lobster Tail",
+     "variant": "Petite Twin Tails",
+     "price": 52
+    },
+    {
+     "menu": "Dinner",
+     "section": "Chef Selections",
+     "name": "Miso Glazed Sea Bass",
+     "price": 52,
+     "cal": 420
+    },
+    {
+     "menu": "Dinner",
+     "section": "Chef Selections",
+     "name": "Filet Mignon* & Lobster Tail",
+     "price": 70,
+     "cal": 1040
+    },
+    {
+     "menu": "Dinner",
+     "section": "Chef Selections",
+     "name": "Ora King Salmon",
+     "price": 45,
+     "cal": 740
+    },
+    {
+     "menu": "Dinner",
+     "section": "Chef Selections",
+     "name": "Maine Lobster Ravioli",
+     "variant": "Half",
+     "price": 24
+    },
+    {
+     "menu": "Dinner",
+     "section": "Chef Selections",
+     "name": "Maine Lobster Ravioli",
+     "variant": "Full",
+     "price": 42
+    },
+    {
+     "menu": "Dinner",
+     "section": "Chef Selections",
+     "name": "Rack of Lamb",
+     "price": 69,
+     "cal": 660
+    },
+    {
+     "menu": "Dinner",
+     "section": "Sides",
+     "name": "Lobster Macaroni Shells & Cheese",
+     "price": 30,
+     "cal": 1360
+    },
+    {
+     "menu": "Dinner",
+     "section": "Sides",
+     "name": "Parmesan & Truffle Matchstick Fries",
+     "price": 14,
+     "cal": 890
+    },
+    {
+     "menu": "Dinner",
+     "section": "Sides",
+     "name": "Sour Cream Mashed Potatoes",
+     "price": 15,
+     "cal": 840
+    },
+    {
+     "menu": "Dinner",
+     "section": "Sides",
+     "name": "Sour Cream Mashed Potatoes",
+     "variant": "Make it loaded",
+     "price": 4
+    },
+    {
+     "menu": "Dinner",
+     "section": "Sides",
+     "name": "Thick Cut Onion Rings",
+     "price": 14,
+     "cal": 1070
+    },
+    {
+     "menu": "Dinner",
+     "section": "Sides",
+     "name": "Loaded Baked Potato",
+     "price": 14,
+     "cal": 1430
+    },
+    {
+     "menu": "Dinner",
+     "section": "Sides",
+     "name": "Smoked Gouda & Bacon Au Gratin Potatoes",
+     "price": 17,
+     "cal": 860
+    },
+    {
+     "menu": "Dinner",
+     "section": "Sides",
+     "name": "Truffled Mashed Cauliflower",
+     "price": 15,
+     "cal": 690
+    },
+    {
+     "menu": "Dinner",
+     "section": "Sides",
+     "name": "Creamed Spinach",
+     "price": 14,
+     "cal": 510
+    },
+    {
+     "menu": "Dinner",
+     "section": "Sides",
+     "name": "Sautéed Spinach & Button Mushrooms",
+     "price": 14,
+     "cal": 180
+    },
+    {
+     "menu": "Dinner",
+     "section": "Sides",
+     "name": "Brussels Sprouts",
+     "price": 16,
+     "cal": 550
+    },
+    {
+     "menu": "Dinner",
+     "section": "Sides",
+     "name": "Charred Broccolini",
+     "price": 14,
+     "cal": 460
+    },
+    {
+     "menu": "Dinner",
+     "section": "Sides",
+     "name": "Roasted Jumbo Asparagus",
+     "price": 15,
+     "cal": 160
+    },
+    {
+     "menu": "Dinner",
+     "section": "Sides",
+     "name": "King Crab Whipped Potatoes",
+     "price": 39,
+     "cal": 1190
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Mortinis",
+     "name": "Try a Half Pour Mor-“Teeny”",
+     "price": 10
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Mortinis",
+     "name": "The Mortini",
+     "price": 19,
+     "cal": 160
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Mortinis",
+     "name": "Raspberry Apple Martini",
+     "price": 19,
+     "cal": 290
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Mortinis",
+     "name": "Lavender Cosmo",
+     "price": 18,
+     "cal": 210
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Mortinis",
+     "name": "Lychee Blossom Martini",
+     "price": 18,
+     "cal": 450
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Mortinis",
+     "name": "Lemon Drop",
+     "price": 19,
+     "cal": 210
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Cocktail Reserve",
+     "name": "The Penthouse",
+     "price": 35,
+     "cal": 315
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Cocktail Reserve",
+     "name": "2XOld Fashioned",
+     "price": 35,
+     "cal": 250
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Cocktail Reserve",
+     "name": "Margarita Millonaria",
+     "variant": "Reposado",
+     "price": 35
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Cocktail Reserve",
+     "name": "Margarita Millonaria",
+     "variant": "Añejo",
+     "price": 41
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Cocktail Reserve",
+     "name": "Margarita Millonaria",
+     "variant": "Mezcal",
+     "price": 20
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Morton's Mixology",
+     "name": "The State St.",
+     "price": 20,
+     "cal": 230
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Morton's Mixology",
+     "name": "Warhorse",
+     "price": 19,
+     "cal": 330
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Morton's Mixology",
+     "name": "Morton's Margarita",
+     "price": 20,
+     "cal": 230
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Morton's Mixology",
+     "name": "Summer House",
+     "price": 17,
+     "cal": 250
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Morton's Mixology",
+     "name": "Seasonal Sangria",
+     "price": 19,
+     "cal": 330
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Morton's Mixology",
+     "name": "Bourbon Old Fashioned",
+     "price": 20,
+     "cal": 250
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Spirited Flights",
+     "name": "The Horse Soldiers",
+     "variant": "Neat",
+     "price": 22
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Spirited Flights",
+     "name": "The Horse Soldiers",
+     "variant": "Old Fashioned",
+     "price": 24
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Spirited Flights",
+     "name": "World of Single Malts",
+     "variant": "Neat",
+     "price": 25
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bespoke Classics",
+     "name": "Gold Rush",
+     "variant": "Choice",
+     "price": 21.5
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bespoke Classics",
+     "name": "Gold Rush",
+     "variant": "Prime",
+     "price": 26
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bespoke Classics",
+     "name": "Manhattan",
+     "variant": "Choice",
+     "price": 21
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bespoke Classics",
+     "name": "Manhattan",
+     "variant": "Prime",
+     "price": 26
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bespoke Classics",
+     "name": "Paper Plane",
+     "variant": "Choice",
+     "price": 19
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bespoke Classics",
+     "name": "Paper Plane",
+     "variant": "Prime",
+     "price": 20
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bespoke Classics",
+     "name": "Mule",
+     "variant": "Choice",
+     "price": 20
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bespoke Classics",
+     "name": "Mule",
+     "variant": "Prime",
+     "price": 20
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bespoke Classics",
+     "name": "Negroni",
+     "variant": "Choice",
+     "price": 19
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bespoke Classics",
+     "name": "Negroni",
+     "variant": "Prime",
+     "price": 21.5
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bespoke Classics",
+     "name": "Mojito",
+     "variant": "Choice",
+     "price": 20
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bespoke Classics",
+     "name": "Mojito",
+     "variant": "Prime",
+     "price": 20
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bespoke Classics",
+     "name": "French 75 (76)",
+     "variant": "Choice",
+     "price": 20
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bespoke Classics",
+     "name": "French 75 (76)",
+     "variant": "Prime",
+     "price": 21.5
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bespoke Classics",
+     "name": "Espresso Martini",
+     "variant": "Choice",
+     "price": 19
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bespoke Classics",
+     "name": "Espresso Martini",
+     "variant": "Prime",
+     "price": 22
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bespoke Classics",
+     "name": "Sidecar",
+     "variant": "Choice",
+     "price": 19
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bespoke Classics",
+     "name": "Sidecar",
+     "variant": "Prime",
+     "price": 35
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bespoke Classics",
+     "name": "Sazerac",
+     "variant": "Choice",
+     "price": 18
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bespoke Classics",
+     "name": "Sazerac",
+     "variant": "Prime",
+     "price": 20
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Champagne & Sparkling Wines",
+     "name": "Cava",
+     "variant": "6oz",
+     "price": 13
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Champagne & Sparkling Wines",
+     "name": "Cava",
+     "variant": "9oz",
+     "price": 17
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Champagne & Sparkling Wines",
+     "name": "Champagne",
+     "variant": "6oz",
+     "price": 25
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Champagne & Sparkling Wines",
+     "name": "Champagne",
+     "variant": "9oz",
+     "price": 36
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Champagne & Sparkling Wines",
+     "name": "Champagne",
+     "variant": "6oz",
+     "price": 29
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Champagne & Sparkling Wines",
+     "name": "Prosecco",
+     "variant": "6oz",
+     "price": 14
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Champagne & Sparkling Wines",
+     "name": "Prosecco",
+     "variant": "9oz",
+     "price": 19
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Albariño",
+     "variant": "6oz",
+     "price": 13
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Albariño",
+     "variant": "9oz",
+     "price": 18
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Chardonnay",
+     "variant": "6oz",
+     "price": 14
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Chardonnay",
+     "variant": "9oz",
+     "price": 19
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Chardonnay",
+     "variant": "6oz",
+     "price": 17
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Chardonnay",
+     "variant": "9oz",
+     "price": 24
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Chardonnay",
+     "variant": "6oz",
+     "price": 24
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Chardonnay",
+     "variant": "9oz",
+     "price": 34
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Moscato",
+     "variant": "6oz",
+     "price": 14
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Moscato",
+     "variant": "9oz",
+     "price": 19
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Pinot Grigio",
+     "variant": "6oz",
+     "price": 19
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Pinot Grigio",
+     "variant": "9oz",
+     "price": 26
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Riesling",
+     "variant": "6oz",
+     "price": 14
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Riesling",
+     "variant": "9oz",
+     "price": 19
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Rosé",
+     "variant": "6oz",
+     "price": 13
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Rosé",
+     "variant": "9oz",
+     "price": 18
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Sauvignon Blanc",
+     "variant": "6oz",
+     "price": 14
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Sauvignon Blanc",
+     "variant": "9oz",
+     "price": 19
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Sauvignon Blanc",
+     "variant": "6oz",
+     "price": 17
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Sauvignon Blanc",
+     "variant": "9oz",
+     "price": 23
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Sauvignon Blanc",
+     "variant": "6oz",
+     "price": 15
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Sauvignon Blanc",
+     "variant": "9oz",
+     "price": 21
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Vermentino",
+     "variant": "6oz",
+     "price": 14
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Vermentino",
+     "variant": "9oz",
+     "price": 19
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Wine Flights",
+     "name": "Noble Estates",
+     "price": 23,
+     "cal": 200
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Wine Flights",
+     "name": "Cabs Of California",
+     "price": 32,
+     "cal": 220
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Bordeaux",
+     "variant": "6oz",
+     "price": 18
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Bordeaux",
+     "variant": "9oz",
+     "price": 25
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Cabernet Sauvignon",
+     "variant": "6oz",
+     "price": 40
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Cabernet Sauvignon",
+     "variant": "9oz",
+     "price": 58
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Cabernet Sauvignon",
+     "variant": "6oz",
+     "price": 15
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Cabernet Sauvignon",
+     "variant": "9oz",
+     "price": 21
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Cabernet Sauvignon",
+     "variant": "6oz",
+     "price": 25
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Cabernet Sauvignon",
+     "variant": "9oz",
+     "price": 35
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Cabernet Sauvignon",
+     "variant": "6oz",
+     "price": 21
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Cabernet Sauvignon",
+     "variant": "9oz",
+     "price": 29
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Malbec",
+     "variant": "6oz",
+     "price": 14
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Malbec",
+     "variant": "9oz",
+     "price": 19
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Merlot",
+     "variant": "6oz",
+     "price": 17
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Merlot",
+     "variant": "9oz",
+     "price": 24
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Pinot Noir",
+     "variant": "6oz",
+     "price": 22
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Pinot Noir",
+     "variant": "9oz",
+     "price": 31
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Pinot Noir",
+     "variant": "6oz",
+     "price": 20
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Pinot Noir",
+     "variant": "9oz",
+     "price": 28
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Pinot Noir",
+     "variant": "6oz",
+     "price": 14
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Pinot Noir",
+     "variant": "9oz",
+     "price": 19
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Red Blend",
+     "variant": "6oz",
+     "price": 14
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Red Blend",
+     "variant": "9oz",
+     "price": 19
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Red Blend",
+     "variant": "6oz",
+     "price": 22
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Red Blend",
+     "variant": "9oz",
+     "price": 31
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Super Tuscan",
+     "variant": "6oz",
+     "price": 15
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Super Tuscan",
+     "variant": "9oz",
+     "price": 20
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Tempranillo",
+     "variant": "6oz",
+     "price": 15
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Tempranillo",
+     "variant": "9oz",
+     "price": 20
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Legends of Napa Valley Red Wines",
+     "name": "Cabernet Sauvignon,",
+     "variant": "6oz",
+     "price": 33
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Legends of Napa Valley Red Wines",
+     "name": "Cabernet Sauvignon,",
+     "variant": "9oz",
+     "price": 48
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Legends of Napa Valley Red Wines",
+     "name": "Cabernet Sauvignon,",
+     "variant": "6oz",
+     "price": 43
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Legends of Napa Valley Red Wines",
+     "name": "Cabernet Sauvignon,",
+     "variant": "9oz",
+     "price": 63
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Legends of Napa Valley Red Wines",
+     "name": "Cabernet Sauvignon,",
+     "variant": "6oz",
+     "price": 28
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Legends of Napa Valley Red Wines",
+     "name": "Cabernet Sauvignon,",
+     "variant": "9oz",
+     "price": 40
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Legends of Napa Valley Red Wines",
+     "name": "Cabernet Sauvignon,",
+     "variant": "6oz",
+     "price": 35
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Legends of Napa Valley Red Wines",
+     "name": "Cabernet Sauvignon,",
+     "variant": "9oz",
+     "price": 51
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Legends of Napa Valley Red Wines",
+     "name": "Cabernet Sauvignon,",
+     "variant": "6oz",
+     "price": 42
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Legends of Napa Valley Red Wines",
+     "name": "Cabernet Sauvignon,",
+     "variant": "9oz",
+     "price": 61
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Legends of Napa Valley Red Wines",
+     "name": "Cabernet Sauvignon,",
+     "variant": "6oz",
+     "price": 34
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Legends of Napa Valley Red Wines",
+     "name": "Cabernet Sauvignon,",
+     "variant": "9oz",
+     "price": 49
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Legends of Napa Valley Red Wines",
+     "name": "Cabernet Sauvignon,",
+     "variant": "6oz",
+     "price": 40
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Legends of Napa Valley Red Wines",
+     "name": "Cabernet Sauvignon,",
+     "variant": "9oz",
+     "price": 58
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Legends of Napa Valley Red Wines",
+     "name": "Select Three Wines for a Legendary Napa Valley Flight",
+     "variant": "2oz",
+     "price": 39
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Legends of Napa Valley Red Wines",
+     "name": "Select Three Wines for a Legendary Napa Valley Flight",
+     "variant": "3oz",
+     "price": 57
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Alcohol-Free Cocktails",
+     "name": "Orchard Season",
+     "price": 10,
+     "cal": 190
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Alcohol-Free Cocktails",
+     "name": "Lavender Field",
+     "price": 10,
+     "cal": 190
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Alcohol-Free Cocktails For Those 21 & Older",
+     "name": "Sangria Zero",
+     "price": 15,
+     "cal": 330
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Alcohol-Free Cocktails For Those 21 & Older",
+     "name": "Pa-“No”-ma",
+     "price": 15,
+     "cal": 210
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Alcohol-Free Cocktails For Those 21 & Older",
+     "name": "Strawberry \"No\"-groni",
+     "price": 15,
+     "cal": 160
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Domestic",
+     "name": "Budweiser",
+     "price": 8.25
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Domestic",
+     "name": "Bud Light",
+     "price": 8.25
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Domestic",
+     "name": "Michelob Ultra",
+     "price": 9.25
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Domestic",
+     "name": "Miller Lite",
+     "price": 8.25
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Domestic",
+     "name": "New Belgium",
+     "price": 9.25
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Domestic",
+     "name": "Samuel Adams",
+     "price": 9.25
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Domestic",
+     "name": "Blue Moon",
+     "price": 9.25
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Domestic",
+     "name": "Lagunitas",
+     "price": 9.75
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Domestic",
+     "name": "Athletic Brewing Co.",
+     "price": 8.75
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Import",
+     "name": "Heineken",
+     "price": 9.25
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Import",
+     "name": "Guinness \"Draught\" Bottle",
+     "price": 9.75
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Import",
+     "name": "Dos Equis XX",
+     "price": 9.25
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Import",
+     "name": "Modelo Especial",
+     "price": 9.25
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Import",
+     "name": "Stella Artois",
+     "price": 9.75
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Import",
+     "name": "Duvel",
+     "price": 13.25
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Import",
+     "name": "Heineken 0.0",
+     "price": 9.25
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bar Bites",
+     "name": "Petite Filet Mignon Sandwiches",
+     "price": 16,
+     "cal": 850
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bar Bites",
+     "name": "Smash Burger Sliders",
+     "price": 15,
+     "cal": 1080
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bar Bites",
+     "name": "Shrimp Louie Wedge Bites",
+     "price": 17,
+     "cal": 760
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bar Bites",
+     "name": "Hand-Cut Potato Chips",
+     "price": 12,
+     "cal": 1710
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bar Bites",
+     "name": "Parmesan Truffle Matchstick Fries",
+     "price": 12,
+     "cal": 890
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bar Bites",
+     "name": "Mini Morton's Crab Cakes",
+     "price": 22,
+     "cal": 540
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bar Bites",
+     "name": "Morton's Wagyu Smash Burger",
+     "price": 25,
+     "cal": 1950
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bar Bites",
+     "name": "Thick-Cut Onion Rings",
+     "price": 13,
+     "cal": 1070
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bar Bites",
+     "name": "Short Rib Tacos",
+     "price": 14,
+     "cal": 710
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bar Bites",
+     "name": "Fried Chicken Sliders",
+     "price": 14,
+     "cal": 760
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Signature Desserts",
+     "name": "Fresh Raspberries or Mixed Berries",
+     "price": 12
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Signature Desserts",
+     "name": "NY-Style Cheesecake",
+     "price": 15,
+     "cal": 1320
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Signature Desserts",
+     "name": "Key Lime Pie",
+     "price": 14,
+     "cal": 1170
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Signature Desserts",
+     "name": "Sticky Toffee Bread Pudding",
+     "price": 16,
+     "cal": 1200
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Signature Desserts",
+     "name": "Espresso Pot De Crème",
+     "price": 15,
+     "cal": 680
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Signature Desserts",
+     "name": "Crème Brûlée",
+     "price": 14,
+     "cal": 670
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Signature Desserts",
+     "name": "Morton's Legendary Hot Chocolate Cake®",
+     "price": 17,
+     "cal": 1210
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Signature Desserts",
+     "name": "Morton's Legendary Hot Chocolate Cake®",
+     "variant": "Make it a Sundae",
+     "price": 4
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Dessert Drinks",
+     "name": "Affogato",
+     "price": 16,
+     "cal": 300
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Dessert Drinks",
+     "name": "Morton's Legendary Chocolate Cake Mortini",
+     "price": 16,
+     "cal": 320
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Dessert Drinks",
+     "name": "Morton's Coffee",
+     "price": 13,
+     "cal": 280
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Dessert Wines",
+     "name": "Jorge Ordóñez",
+     "price": 15,
+     "cal": 140
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Dessert Wines",
+     "name": "Warre's",
+     "price": 15,
+     "cal": 140
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Dessert Wines",
+     "name": "Taylor Fladgate",
+     "price": 20,
+     "cal": 140
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Available",
+     "name": "Sun - Fri",
+     "price": null,
+     "note": "no price printed"
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Available",
+     "name": "4:00PM - 6:30PM",
+     "price": null,
+     "note": "no price printed"
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Bar Bites",
+     "name": "Petite Filet Mignon Sandwiches",
+     "price": 12,
+     "cal": 850
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Bar Bites",
+     "name": "Smash Burger Sliders",
+     "price": 12,
+     "cal": 1080
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Bar Bites",
+     "name": "Shrimp Louie Wedge Bites",
+     "price": 12,
+     "cal": 760
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Bar Bites",
+     "name": "Hand-Cut Potato Chips",
+     "price": 8,
+     "cal": 1710
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Bar Bites",
+     "name": "Parmesan Truffle Matchstick Fries",
+     "price": 8,
+     "cal": 890
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Bar Bites",
+     "name": "Mini Morton's Crab Cakes",
+     "price": 18,
+     "cal": 540
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Bar Bites",
+     "name": "Morton's Wagyu Smash Burger",
+     "price": 19.78,
+     "cal": 1950
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Bar Bites",
+     "name": "Thick Cut Onion Rings",
+     "price": 8,
+     "cal": 1070
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Bar Bites",
+     "name": "Short Rib Tacos",
+     "price": 11,
+     "cal": 710
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Bar Bites",
+     "name": "Fried Chicken Sliders",
+     "price": 11,
+     "cal": 760
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Cocktails 10",
+     "name": "The Maxwell",
+     "price": null,
+     "note": "(250 cal.)"
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Cocktails 10",
+     "name": "Sunset Martini",
+     "price": null,
+     "note": "(260 cal.)"
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Cocktails 10",
+     "name": "Tito's & Red Bull",
+     "price": null,
+     "note": "no price printed"
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Cocktails 10",
+     "name": "Blackberry Margarita",
+     "price": null,
+     "note": "(260 cal.)"
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Wine 9/12 6oz/9oz",
+     "name": "State & Rush",
+     "price": null,
+     "note": "no price printed"
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Wine 9/12 6oz/9oz",
+     "name": "State & Rush",
+     "price": null,
+     "note": "no price printed"
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Wine 9/12 6oz/9oz",
+     "name": "State & Rush",
+     "price": null,
+     "note": "no price printed"
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Wine 9/12 6oz/9oz",
+     "name": "State & Rush",
+     "price": null,
+     "note": "no price printed"
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Wine 9/12 6oz/9oz",
+     "name": "Mount Fishtail, \"Zero,\"",
+     "price": null,
+     "note": "no price printed"
+    },
+    {
+     "menu": "Power Hour",
+     "section": "5.5",
+     "name": "Bud Light",
+     "price": null,
+     "note": "no price printed"
+    },
+    {
+     "menu": "Power Hour",
+     "section": "5.5",
+     "name": "Dos Equis",
+     "price": null,
+     "note": "no price printed"
+    },
+    {
+     "menu": "Power Hour",
+     "section": "5.5",
+     "name": "Heineken",
+     "price": null,
+     "note": "no price printed"
+    },
+    {
+     "menu": "Power Hour",
+     "section": "5.5",
+     "name": "Miller Lite",
+     "price": null,
+     "note": "no price printed"
+    },
+    {
+     "menu": "Power Hour",
+     "section": "5.5",
+     "name": "Heineken 0.0",
+     "price": null,
+     "note": "no price printed"
+    },
+    {
+     "menu": "Power Hour",
+     "section": "6.5",
+     "name": "Lagunitas IPA",
+     "price": null,
+     "note": "no price printed"
+    },
+    {
+     "menu": "Power Hour",
+     "section": "6.5",
+     "name": "Stella Artois",
+     "price": null,
+     "note": "no price printed"
+    },
+    {
+     "menu": "Power Hour",
+     "section": "6.5",
+     "name": "Guinness",
+     "price": null,
+     "note": "no price printed"
+    },
+    {
+     "menu": "Power Hour",
+     "section": "6.5",
+     "name": "Athletic Brewing Co.",
+     "price": null,
+     "note": "no price printed"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "restaurant": "Louisville, Kentucky",
+   "address": "626 W Main, Louisville, KY 40202",
+   "phone": "(502) 584-0421",
+   "source": "https://www.mortons.com/location/mortons-the-steakhouse-louisville-ky/#menus",
+   "menus": [
+    "dinner-mtlo",
+    "bar-12-21-after-dinner-mtlo",
+    "power-hour-mtlo"
+   ],
+   "items": [
+    {
+     "menu": "Dinner",
+     "section": "Chilled",
+     "name": "Jumbo Shrimp Cocktail",
+     "price": 25,
+     "cal": 410
+    },
+    {
+     "menu": "Dinner",
+     "section": "Chilled",
+     "name": "Chef's Selection of Fresh Oysters",
+     "price": 24,
+     "cal": 230
+    },
+    {
+     "menu": "Dinner",
+     "section": "Chilled",
+     "name": "Seared Ahi Tuna",
+     "price": 22,
+     "cal": 340
+    },
+    {
+     "menu": "Dinner",
+     "section": "Chilled",
+     "name": "Lobster & Crab Cocktail",
+     "price": 32,
+     "cal": 520
+    },
+    {
+     "menu": "Dinner",
+     "section": "Hot",
+     "name": "Roasted Bacon Steak",
+     "price": 20,
+     "cal": 720
+    },
+    {
+     "menu": "Dinner",
+     "section": "Hot",
+     "name": "French Onion Meatballs",
+     "price": 21,
+     "cal": 1360
+    },
+    {
+     "menu": "Dinner",
+     "section": "Hot",
+     "name": "Seared Sea Scallops",
+     "price": 30,
+     "cal": 450
+    },
+    {
+     "menu": "Dinner",
+     "section": "Hot",
+     "name": "Wagyu Beef Dumplings",
+     "price": 23,
+     "cal": 420
+    },
+    {
+     "menu": "Dinner",
+     "section": "Hot",
+     "name": "Oysters Rockefeller",
+     "price": 23,
+     "cal": 600
+    },
+    {
+     "menu": "Dinner",
+     "section": "Hot",
+     "name": "Jumbo Lump Crab Cake",
+     "variant": "Half",
+     "price": 28
+    },
+    {
+     "menu": "Dinner",
+     "section": "Hot",
+     "name": "Jumbo Lump Crab Cake",
+     "variant": "Full",
+     "price": 54
+    },
+    {
+     "menu": "Dinner",
+     "section": "Hot",
+     "name": "Shrimp Calabria",
+     "price": 24,
+     "cal": 780
+    },
+    {
+     "menu": "Dinner",
+     "section": "Ocean Platter",
+     "name": "Ocean Platter",
+     "variant": "Grand",
+     "price": 85,
+     "cal": 1720
+    },
+    {
+     "menu": "Dinner",
+     "section": "Ocean Platter",
+     "name": "Ocean Platter",
+     "variant": "Epic",
+     "price": 165,
+     "cal": 2810
+    },
+    {
+     "menu": "Dinner",
+     "section": "Soups & Salads",
+     "name": "Steakhouse Wedge Salad",
+     "price": 16,
+     "cal": 790
+    },
+    {
+     "menu": "Dinner",
+     "section": "Soups & Salads",
+     "name": "Classic Caesar",
+     "price": 16,
+     "cal": 480
+    },
+    {
+     "menu": "Dinner",
+     "section": "Soups & Salads",
+     "name": "Chopped House Salad",
+     "price": 16,
+     "cal": 410
+    },
+    {
+     "menu": "Dinner",
+     "section": "Soups & Salads",
+     "name": "Lobster Bisque",
+     "price": 18,
+     "cal": 700
+    },
+    {
+     "menu": "Dinner",
+     "section": "Soups & Salads",
+     "name": "French Onion Soup Gratinée",
+     "price": 14,
+     "cal": 530
+    },
+    {
+     "menu": "Dinner",
+     "section": "Soups & Salads",
+     "name": "Beefsteak Tomato Salad",
+     "price": 16
+    },
+    {
+     "menu": "Dinner",
+     "section": "Midwest Beef",
+     "name": "Petite Filet Mignon",
+     "price": 52,
+     "cal": 430
+    },
+    {
+     "menu": "Dinner",
+     "section": "Midwest Beef",
+     "name": "8 oz. Filet Mignon",
+     "price": 63,
+     "cal": 570
+    },
+    {
+     "menu": "Dinner",
+     "section": "Midwest Beef",
+     "name": "16 oz. Ribeye",
+     "price": 72,
+     "cal": 1210
+    },
+    {
+     "menu": "Dinner",
+     "section": "Midwest Beef",
+     "name": "16 oz. New York Strip",
+     "price": 70,
+     "cal": 1060
+    },
+    {
+     "menu": "Dinner",
+     "section": "Midwest Beef",
+     "name": "20 oz. Bone-In Ribeye",
+     "price": 79,
+     "cal": 1240
+    },
+    {
+     "menu": "Dinner",
+     "section": "Butcher Cuts",
+     "name": "16 oz. Heritage Duroc Pork Chop",
+     "price": 44,
+     "cal": 710
+    },
+    {
+     "menu": "Dinner",
+     "section": "Butcher Cuts",
+     "name": "14 oz. Dry-Aged Ribeye*",
+     "price": 69,
+     "cal": 1060
+    },
+    {
+     "menu": "Dinner",
+     "section": "Butcher Cuts",
+     "name": "12 oz. Center-Cut Filet Mignon",
+     "price": 72,
+     "cal": 840
+    },
+    {
+     "menu": "Dinner",
+     "section": "Butcher Cuts",
+     "name": "16 oz. \"Proprietary\" Prime Cajun Ribeye",
+     "price": 72,
+     "cal": 1310
+    },
+    {
+     "menu": "Dinner",
+     "section": "Wagyu Features",
+     "name": "7 oz. Filet Mignon",
+     "price": 76,
+     "cal": 500
+    },
+    {
+     "menu": "Dinner",
+     "section": "Wagyu Features",
+     "name": "10 oz. 'Baseball Cut' Top Sirloin",
+     "price": 65,
+     "cal": 760
+    },
+    {
+     "menu": "Dinner",
+     "section": "For The Table",
+     "name": "36 oz. Tomahawk Ribeye",
+     "price": 147,
+     "cal": 2370
+    },
+    {
+     "menu": "Dinner",
+     "section": "Enhancements",
+     "name": "Blue Cheese Butter",
+     "price": 6,
+     "cal": 270
+    },
+    {
+     "menu": "Dinner",
+     "section": "Enhancements",
+     "name": "Garlic Butter",
+     "price": 6,
+     "cal": 350
+    },
+    {
+     "menu": "Dinner",
+     "section": "Enhancements",
+     "name": "Black Truffle Butter",
+     "price": 6,
+     "cal": 350
+    },
+    {
+     "menu": "Dinner",
+     "section": "Enhancements",
+     "name": "Caymus Butter",
+     "price": 8,
+     "cal": 230
+    },
+    {
+     "menu": "Dinner",
+     "section": "Enhancements",
+     "name": "Béarnaise Sauce",
+     "price": 4,
+     "cal": 520
+    },
+    {
+     "menu": "Dinner",
+     "section": "Enhancements",
+     "name": "Rémy Martin Sauce Au Poivre",
+     "price": 6,
+     "cal": 110
+    },
+    {
+     "menu": "Dinner",
+     "section": "Enhancements",
+     "name": "“Oscar Style” Crab",
+     "price": 19,
+     "cal": 580
+    },
+    {
+     "menu": "Dinner",
+     "section": "Enhancements",
+     "name": "Whipped Horseradish Cream",
+     "price": 6,
+     "cal": 160
+    },
+    {
+     "menu": "Dinner",
+     "section": "Enhancements",
+     "name": "Cold-Water Lobster Tail",
+     "price": 27,
+     "cal": 400
+    },
+    {
+     "menu": "Dinner",
+     "section": "Enhancements",
+     "name": "Jumbo Grilled Shrimp",
+     "price": 13,
+     "cal": 300
+    },
+    {
+     "menu": "Dinner",
+     "section": "Chef Selections",
+     "name": "Chicken Christopher",
+     "price": 35,
+     "cal": 1320
+    },
+    {
+     "menu": "Dinner",
+     "section": "Chef Selections",
+     "name": "Cold-Water Lobster Tail",
+     "variant": "8 oz. Single",
+     "price": 54
+    },
+    {
+     "menu": "Dinner",
+     "section": "Chef Selections",
+     "name": "Cold-Water Lobster Tail",
+     "variant": "Petite Twin Tails",
+     "price": 52
+    },
+    {
+     "menu": "Dinner",
+     "section": "Chef Selections",
+     "name": "Miso Glazed Sea Bass",
+     "price": 52,
+     "cal": 420
+    },
+    {
+     "menu": "Dinner",
+     "section": "Chef Selections",
+     "name": "Filet Mignon* & Lobster Tail",
+     "price": 69,
+     "cal": 1040
+    },
+    {
+     "menu": "Dinner",
+     "section": "Chef Selections",
+     "name": "Ora King Salmon",
+     "price": 45,
+     "cal": 740
+    },
+    {
+     "menu": "Dinner",
+     "section": "Chef Selections",
+     "name": "Maine Lobster Ravioli",
+     "variant": "Half",
+     "price": 24
+    },
+    {
+     "menu": "Dinner",
+     "section": "Chef Selections",
+     "name": "Maine Lobster Ravioli",
+     "variant": "Full",
+     "price": 42
+    },
+    {
+     "menu": "Dinner",
+     "section": "Chef Selections",
+     "name": "Rack of Lamb",
+     "price": 67,
+     "cal": 660
+    },
+    {
+     "menu": "Dinner",
+     "section": "Sides",
+     "name": "Creamed Spinach",
+     "price": 14,
+     "cal": 510
+    },
+    {
+     "menu": "Dinner",
+     "section": "Sides",
+     "name": "Sautéed Spinach & Button Mushrooms",
+     "price": 13,
+     "cal": 180
+    },
+    {
+     "menu": "Dinner",
+     "section": "Sides",
+     "name": "Brussels Sprouts",
+     "price": 16,
+     "cal": 550
+    },
+    {
+     "menu": "Dinner",
+     "section": "Sides",
+     "name": "Thick Cut Onion Rings",
+     "price": 14,
+     "cal": 1070
+    },
+    {
+     "menu": "Dinner",
+     "section": "Sides",
+     "name": "Roasted Jumbo Asparagus",
+     "price": 15,
+     "cal": 160
+    },
+    {
+     "menu": "Dinner",
+     "section": "Sides",
+     "name": "Charred Broccolini",
+     "price": 14,
+     "cal": 460
+    },
+    {
+     "menu": "Dinner",
+     "section": "Sides",
+     "name": "Truffled Mashed Cauliflower",
+     "price": 14,
+     "cal": 690
+    },
+    {
+     "menu": "Dinner",
+     "section": "Sides",
+     "name": "Lobster Macaroni Shells & Cheese",
+     "price": 29,
+     "cal": 1360
+    },
+    {
+     "menu": "Dinner",
+     "section": "Sides",
+     "name": "Sour Cream Mashed Potatoes",
+     "price": 14,
+     "cal": 840
+    },
+    {
+     "menu": "Dinner",
+     "section": "Sides",
+     "name": "Sour Cream Mashed Potatoes",
+     "variant": "Make it loaded",
+     "price": 4
+    },
+    {
+     "menu": "Dinner",
+     "section": "Sides",
+     "name": "Loaded Baked Potato",
+     "price": 14,
+     "cal": 1430
+    },
+    {
+     "menu": "Dinner",
+     "section": "Sides",
+     "name": "Parmesan & Truffle Matchstick Fries",
+     "price": 13,
+     "cal": 890
+    },
+    {
+     "menu": "Dinner",
+     "section": "Sides",
+     "name": "Smoked Gouda & Bacon Au Gratin Potatoes",
+     "price": 17,
+     "cal": 860
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Mortinis",
+     "name": "Try a Half Pour Mor-“Teeny”",
+     "price": 10
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Mortinis",
+     "name": "The Mortini",
+     "price": 18,
+     "cal": 160
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Mortinis",
+     "name": "Raspberry Apple Martini",
+     "price": 18,
+     "cal": 290
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Mortinis",
+     "name": "Lavender Cosmo",
+     "price": 17,
+     "cal": 210
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Mortinis",
+     "name": "Lychee Blossom Martini",
+     "price": 17,
+     "cal": 450
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Mortinis",
+     "name": "Lemon Drop",
+     "price": 18,
+     "cal": 210
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Cocktail Reserve",
+     "name": "The Penthouse",
+     "price": 35,
+     "cal": 315
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Cocktail Reserve",
+     "name": "2XOld Fashioned",
+     "price": 35,
+     "cal": 250
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Cocktail Reserve",
+     "name": "Margarita Millonaria",
+     "variant": "Reposado",
+     "price": 32
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Cocktail Reserve",
+     "name": "Margarita Millonaria",
+     "variant": "Añejo",
+     "price": 38
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Cocktail Reserve",
+     "name": "Margarita Millonaria",
+     "variant": "Mezcal",
+     "price": 20
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Morton's Mixology",
+     "name": "The State St.",
+     "price": 19,
+     "cal": 230
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Morton's Mixology",
+     "name": "Warhorse",
+     "price": 18,
+     "cal": 330
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Morton's Mixology",
+     "name": "Morton's Margarita",
+     "price": 19,
+     "cal": 230
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Morton's Mixology",
+     "name": "Summer House",
+     "price": 17,
+     "cal": 250
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Morton's Mixology",
+     "name": "Seasonal Sangria",
+     "price": 18,
+     "cal": 330
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Morton's Mixology",
+     "name": "Bourbon Old Fashioned",
+     "price": 19,
+     "cal": 250
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Spirited Flights",
+     "name": "The Horse Soldiers",
+     "variant": "Neat",
+     "price": 22
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Spirited Flights",
+     "name": "The Horse Soldiers",
+     "variant": "Old Fashioned",
+     "price": 24
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Spirited Flights",
+     "name": "World of Single Malts",
+     "variant": "Neat",
+     "price": 25
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bespoke Classics",
+     "name": "Gold Rush",
+     "variant": "Choice",
+     "price": 17.5
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bespoke Classics",
+     "name": "Gold Rush",
+     "variant": "Prime",
+     "price": 24
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bespoke Classics",
+     "name": "Manhattan",
+     "variant": "Choice",
+     "price": 17.5
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bespoke Classics",
+     "name": "Manhattan",
+     "variant": "Prime",
+     "price": 25
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bespoke Classics",
+     "name": "Paper Plane",
+     "variant": "Choice",
+     "price": 15.5
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bespoke Classics",
+     "name": "Paper Plane",
+     "variant": "Prime",
+     "price": 18
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bespoke Classics",
+     "name": "Mule",
+     "variant": "Choice",
+     "price": 16.5
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bespoke Classics",
+     "name": "Mule",
+     "variant": "Prime",
+     "price": 19
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bespoke Classics",
+     "name": "Negroni",
+     "variant": "Choice",
+     "price": 15.5
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bespoke Classics",
+     "name": "Negroni",
+     "variant": "Prime",
+     "price": 17.5
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bespoke Classics",
+     "name": "Mojito",
+     "variant": "Choice",
+     "price": 16.5
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bespoke Classics",
+     "name": "Mojito",
+     "variant": "Prime",
+     "price": 18
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bespoke Classics",
+     "name": "French 75 (76)",
+     "variant": "Choice",
+     "price": 16.5
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bespoke Classics",
+     "name": "French 75 (76)",
+     "variant": "Prime",
+     "price": 17.5
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bespoke Classics",
+     "name": "Espresso Martini",
+     "variant": "Choice",
+     "price": 18
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bespoke Classics",
+     "name": "Espresso Martini",
+     "variant": "Prime",
+     "price": 21
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bespoke Classics",
+     "name": "Sidecar",
+     "variant": "Choice",
+     "price": 19
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bespoke Classics",
+     "name": "Sidecar",
+     "variant": "Prime",
+     "price": 35
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bespoke Classics",
+     "name": "Sazerac",
+     "variant": "Choice",
+     "price": 16
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bespoke Classics",
+     "name": "Sazerac",
+     "variant": "Prime",
+     "price": 19
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Champagne & Sparkling Wines",
+     "name": "Cava",
+     "variant": "6oz",
+     "price": 13
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Champagne & Sparkling Wines",
+     "name": "Cava",
+     "variant": "9oz",
+     "price": 17
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Champagne & Sparkling Wines",
+     "name": "Champagne",
+     "variant": "6oz",
+     "price": 25
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Champagne & Sparkling Wines",
+     "name": "Champagne",
+     "variant": "9oz",
+     "price": 36
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Champagne & Sparkling Wines",
+     "name": "Champagne",
+     "variant": "6oz",
+     "price": 29
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Champagne & Sparkling Wines",
+     "name": "Prosecco",
+     "variant": "6oz",
+     "price": 14
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Champagne & Sparkling Wines",
+     "name": "Prosecco",
+     "variant": "9oz",
+     "price": 19
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Albariño",
+     "variant": "6oz",
+     "price": 13
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Albariño",
+     "variant": "9oz",
+     "price": 18
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Chardonnay",
+     "variant": "6oz",
+     "price": 14
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Chardonnay",
+     "variant": "9oz",
+     "price": 19
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Chardonnay",
+     "variant": "6oz",
+     "price": 17
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Chardonnay",
+     "variant": "9oz",
+     "price": 24
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Chardonnay",
+     "variant": "6oz",
+     "price": 24
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Chardonnay",
+     "variant": "9oz",
+     "price": 34
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Moscato",
+     "variant": "6oz",
+     "price": 14
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Moscato",
+     "variant": "9oz",
+     "price": 19
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Pinot Grigio",
+     "variant": "6oz",
+     "price": 19
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Pinot Grigio",
+     "variant": "9oz",
+     "price": 26
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Riesling",
+     "variant": "6oz",
+     "price": 14
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Riesling",
+     "variant": "9oz",
+     "price": 19
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Rosé",
+     "variant": "6oz",
+     "price": 13
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Rosé",
+     "variant": "9oz",
+     "price": 18
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Sauvignon Blanc",
+     "variant": "6oz",
+     "price": 14
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Sauvignon Blanc",
+     "variant": "9oz",
+     "price": 19
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Sauvignon Blanc",
+     "variant": "6oz",
+     "price": 17
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Sauvignon Blanc",
+     "variant": "9oz",
+     "price": 23
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Sauvignon Blanc",
+     "variant": "6oz",
+     "price": 15
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Sauvignon Blanc",
+     "variant": "9oz",
+     "price": 21
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Vermentino",
+     "variant": "6oz",
+     "price": 14
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "White & Rosé Wines",
+     "name": "Vermentino",
+     "variant": "9oz",
+     "price": 19
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Wine Flights",
+     "name": "Noble Estates",
+     "price": 23,
+     "cal": 200
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Wine Flights",
+     "name": "Cabs Of California",
+     "price": 32,
+     "cal": 220
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Bordeaux",
+     "variant": "6oz",
+     "price": 18
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Bordeaux",
+     "variant": "9oz",
+     "price": 25
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Cabernet Sauvignon",
+     "variant": "6oz",
+     "price": 40
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Cabernet Sauvignon",
+     "variant": "9oz",
+     "price": 58
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Cabernet Sauvignon",
+     "variant": "6oz",
+     "price": 15
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Cabernet Sauvignon",
+     "variant": "9oz",
+     "price": 21
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Cabernet Sauvignon",
+     "variant": "6oz",
+     "price": 25
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Cabernet Sauvignon",
+     "variant": "9oz",
+     "price": 35
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Cabernet Sauvignon",
+     "variant": "6oz",
+     "price": 20
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Cabernet Sauvignon",
+     "variant": "9oz",
+     "price": 28
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Malbec",
+     "variant": "6oz",
+     "price": 14
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Malbec",
+     "variant": "9oz",
+     "price": 19
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Merlot",
+     "variant": "6oz",
+     "price": 17
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Merlot",
+     "variant": "9oz",
+     "price": 24
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Pinot Noir",
+     "variant": "6oz",
+     "price": 22
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Pinot Noir",
+     "variant": "9oz",
+     "price": 31
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Pinot Noir",
+     "variant": "6oz",
+     "price": 19
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Pinot Noir",
+     "variant": "9oz",
+     "price": 26
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Pinot Noir",
+     "variant": "6oz",
+     "price": 14
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Pinot Noir",
+     "variant": "9oz",
+     "price": 19
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Red Blend",
+     "variant": "6oz",
+     "price": 14
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Red Blend",
+     "variant": "9oz",
+     "price": 19
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Red Blend",
+     "variant": "6oz",
+     "price": 22
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Red Blend",
+     "variant": "9oz",
+     "price": 31
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Super Tuscan",
+     "variant": "6oz",
+     "price": 15
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Super Tuscan",
+     "variant": "9oz",
+     "price": 20
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Tempranillo",
+     "variant": "6oz",
+     "price": 15
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Red Wines",
+     "name": "Tempranillo",
+     "variant": "9oz",
+     "price": 20
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Legends of Napa Valley Red Wines",
+     "name": "Cabernet Sauvignon,",
+     "variant": "6oz",
+     "price": 33
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Legends of Napa Valley Red Wines",
+     "name": "Cabernet Sauvignon,",
+     "variant": "9oz",
+     "price": 48
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Legends of Napa Valley Red Wines",
+     "name": "Cabernet Sauvignon,",
+     "variant": "6oz",
+     "price": 43
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Legends of Napa Valley Red Wines",
+     "name": "Cabernet Sauvignon,",
+     "variant": "9oz",
+     "price": 63
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Legends of Napa Valley Red Wines",
+     "name": "Cabernet Sauvignon,",
+     "variant": "6oz",
+     "price": 28
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Legends of Napa Valley Red Wines",
+     "name": "Cabernet Sauvignon,",
+     "variant": "9oz",
+     "price": 40
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Legends of Napa Valley Red Wines",
+     "name": "Cabernet Sauvignon,",
+     "variant": "6oz",
+     "price": 35
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Legends of Napa Valley Red Wines",
+     "name": "Cabernet Sauvignon,",
+     "variant": "9oz",
+     "price": 51
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Legends of Napa Valley Red Wines",
+     "name": "Cabernet Sauvignon,",
+     "variant": "6oz",
+     "price": 42
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Legends of Napa Valley Red Wines",
+     "name": "Cabernet Sauvignon,",
+     "variant": "9oz",
+     "price": 61
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Legends of Napa Valley Red Wines",
+     "name": "Cabernet Sauvignon,",
+     "variant": "6oz",
+     "price": 40
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Legends of Napa Valley Red Wines",
+     "name": "Cabernet Sauvignon,",
+     "variant": "9oz",
+     "price": 58
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Legends of Napa Valley Red Wines",
+     "name": "Cabernet Sauvignon,",
+     "variant": "6oz",
+     "price": 40
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Legends of Napa Valley Red Wines",
+     "name": "Cabernet Sauvignon,",
+     "variant": "9oz",
+     "price": 58
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Legends of Napa Valley Red Wines",
+     "name": "Select Three Wines for a Legendary Napa Valley Flight",
+     "variant": "2oz",
+     "price": 39
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Legends of Napa Valley Red Wines",
+     "name": "Select Three Wines for a Legendary Napa Valley Flight",
+     "variant": "3oz",
+     "price": 57
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Alcohol-Free Cocktails",
+     "name": "Orchard Season",
+     "price": 10,
+     "cal": 190
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Alcohol-Free Cocktails",
+     "name": "Lavender Field",
+     "price": 10,
+     "cal": 190
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Alcohol-Free Cocktails For Those 21 & Older",
+     "name": "Sangria Zero",
+     "price": 15,
+     "cal": 330
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Alcohol-Free Cocktails For Those 21 & Older",
+     "name": "Pa-“No”-ma",
+     "price": 15,
+     "cal": 210
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Alcohol-Free Cocktails For Those 21 & Older",
+     "name": "Strawberry \"No\"-groni",
+     "price": 15,
+     "cal": 160
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Domestic",
+     "name": "Budweiser",
+     "price": 6.75
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Domestic",
+     "name": "Bud Light",
+     "price": 6.75
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Domestic",
+     "name": "Michelob Ultra",
+     "price": 7.75
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Domestic",
+     "name": "Miller Lite",
+     "price": 6.75
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Domestic",
+     "name": "New Belgium",
+     "price": 7.75
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Domestic",
+     "name": "Samuel Adams",
+     "price": 7.75
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Domestic",
+     "name": "Blue Moon",
+     "price": 7.75
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Domestic",
+     "name": "Lagunitas",
+     "price": 8.25
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Domestic",
+     "name": "Athletic Brewing Co.",
+     "price": 7.75
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Import",
+     "name": "Heineken",
+     "price": 7.75
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Import",
+     "name": "Guinness \"Draught\" Bottle",
+     "price": 8.25
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Import",
+     "name": "Dos Equis XX",
+     "price": 7.75
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Import",
+     "name": "Modelo Especial",
+     "price": 7.75
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Import",
+     "name": "Stella Artois",
+     "price": 8.25
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Import",
+     "name": "Duvel",
+     "price": 13.25
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Import",
+     "name": "Heineken 0.0",
+     "price": 7.75
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bar Bites",
+     "name": "Petite Filet Mignon Sandwiches",
+     "price": 16,
+     "cal": 850
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bar Bites",
+     "name": "Smash Burger Sliders",
+     "price": 15,
+     "cal": 1080
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bar Bites",
+     "name": "Shrimp Louie Wedge Bites",
+     "price": 17,
+     "cal": 760
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bar Bites",
+     "name": "Hand-Cut Potato Chips",
+     "price": 12,
+     "cal": 1710
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bar Bites",
+     "name": "Parmesan Truffle Matchstick Fries",
+     "price": 12,
+     "cal": 890
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bar Bites",
+     "name": "Mini Morton's Crab Cakes",
+     "price": 22,
+     "cal": 540
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bar Bites",
+     "name": "Morton's Wagyu Smash Burger",
+     "price": 25,
+     "cal": 1950
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bar Bites",
+     "name": "Thick-Cut Onion Rings",
+     "price": 13,
+     "cal": 1070
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bar Bites",
+     "name": "Short Rib Tacos",
+     "price": 14,
+     "cal": 710
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Bar Bites",
+     "name": "Fried Chicken Sliders",
+     "price": 14,
+     "cal": 760
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Signature Desserts",
+     "name": "Fresh Raspberries or Mixed Berries",
+     "price": 12
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Signature Desserts",
+     "name": "NY-Style Cheesecake",
+     "price": 15,
+     "cal": 1320
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Signature Desserts",
+     "name": "Key Lime Pie",
+     "price": 14,
+     "cal": 1170
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Signature Desserts",
+     "name": "Sticky Toffee Bread Pudding",
+     "price": 16,
+     "cal": 1200
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Signature Desserts",
+     "name": "Espresso Pot De Crème",
+     "price": 15,
+     "cal": 680
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Signature Desserts",
+     "name": "Crème Brûlée",
+     "price": 14,
+     "cal": 670
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Signature Desserts",
+     "name": "Morton's Legendary Hot Chocolate Cake®",
+     "price": 17,
+     "cal": 1210
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Signature Desserts",
+     "name": "Morton's Legendary Hot Chocolate Cake®",
+     "variant": "Make it a Sundae",
+     "price": 4
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Dessert Drinks",
+     "name": "Affogato",
+     "price": 16,
+     "cal": 300
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Dessert Drinks",
+     "name": "Morton's Legendary Chocolate Cake Mortini",
+     "price": 16,
+     "cal": 320
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Dessert Drinks",
+     "name": "Morton's Coffee",
+     "price": 13,
+     "cal": 280
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Dessert Wines",
+     "name": "Jorge Ordóñez",
+     "price": 15,
+     "cal": 140
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Dessert Wines",
+     "name": "Warre's",
+     "price": 15,
+     "cal": 140
+    },
+    {
+     "menu": "Bar 12-21 & After Dinner",
+     "section": "Dessert Wines",
+     "name": "Taylor Fladgate",
+     "price": 20,
+     "cal": 140
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Available",
+     "name": "Sun - Fri",
+     "price": null,
+     "note": "no price printed"
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Available",
+     "name": "OPEN - 6:30PM",
+     "price": null,
+     "note": "no price printed"
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Bar Bites",
+     "name": "Petite Filet Mignon Sandwiches",
+     "price": 12,
+     "cal": 850
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Bar Bites",
+     "name": "Smash Burger Sliders",
+     "price": 12,
+     "cal": 1080
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Bar Bites",
+     "name": "Shrimp Louie Wedge Bites",
+     "price": 12,
+     "cal": 760
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Bar Bites",
+     "name": "Hand-Cut Potato Chips",
+     "price": 8,
+     "cal": 1710
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Bar Bites",
+     "name": "Parmesan Truffle Matchstick Fries",
+     "price": 8,
+     "cal": 890
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Bar Bites",
+     "name": "Mini Morton's Crab Cakes",
+     "price": 18,
+     "cal": 540
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Bar Bites",
+     "name": "Morton's Wagyu Smash Burger",
+     "price": 19.78,
+     "cal": 1950
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Bar Bites",
+     "name": "Thick Cut Onion Rings",
+     "price": 8,
+     "cal": 1070
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Bar Bites",
+     "name": "Short Rib Tacos",
+     "price": 11,
+     "cal": 710
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Bar Bites",
+     "name": "Fried Chicken Sliders",
+     "price": 11,
+     "cal": 760
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Cocktails 10",
+     "name": "The Maxwell",
+     "price": null,
+     "note": "(250 cal.)"
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Cocktails 10",
+     "name": "Sunset Martini",
+     "price": null,
+     "note": "(260 cal.)"
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Cocktails 10",
+     "name": "Tito's & Red Bull",
+     "price": null,
+     "note": "no price printed"
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Cocktails 10",
+     "name": "Blackberry Margarita",
+     "price": null,
+     "note": "(260 cal.)"
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Wine 9/12 6oz/9oz",
+     "name": "State & Rush",
+     "price": null,
+     "note": "no price printed"
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Wine 9/12 6oz/9oz",
+     "name": "State & Rush",
+     "price": null,
+     "note": "no price printed"
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Wine 9/12 6oz/9oz",
+     "name": "State & Rush",
+     "price": null,
+     "note": "no price printed"
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Wine 9/12 6oz/9oz",
+     "name": "State & Rush",
+     "price": null,
+     "note": "no price printed"
+    },
+    {
+     "menu": "Power Hour",
+     "section": "Wine 9/12 6oz/9oz",
+     "name": "Mount Fishtail, \"Zero,\"",
+     "price": null,
+     "note": "no price printed"
+    },
+    {
+     "menu": "Power Hour",
+     "section": "5.5",
+     "name": "Bud Light",
+     "price": null,
+     "note": "no price printed"
+    },
+    {
+     "menu": "Power Hour",
+     "section": "5.5",
+     "name": "Dos Equis",
+     "price": null,
+     "note": "no price printed"
+    },
+    {
+     "menu": "Power Hour",
+     "section": "5.5",
+     "name": "Heineken",
+     "price": null,
+     "note": "no price printed"
+    },
+    {
+     "menu": "Power Hour",
+     "section": "5.5",
+     "name": "Miller Lite",
+     "price": null,
+     "note": "no price printed"
+    },
+    {
+     "menu": "Power Hour",
+     "section": "5.5",
+     "name": "Heineken 0.0",
+     "price": null,
+     "note": "no price printed"
+    },
+    {
+     "menu": "Power Hour",
+     "section": "6.5",
+     "name": "Lagunitas IPA",
+     "price": null,
+     "note": "no price printed"
+    },
+    {
+     "menu": "Power Hour",
+     "section": "6.5",
+     "name": "Stella Artois",
+     "price": null,
+     "note": "no price printed"
+    },
+    {
+     "menu": "Power Hour",
+     "section": "6.5",
+     "name": "Guinness",
+     "price": null,
+     "note": "no price printed"
+    },
+    {
+     "menu": "Power Hour",
+     "section": "6.5",
+     "name": "Athletic Brewing Co.",
+     "price": null,
+     "note": "no price printed"
+    }
+   ]
+  }
+ ]
+}
