@@ -139,7 +139,9 @@ draft: false
 
 | Date | Mall | John Lewis | M&S | Apple |
 |---|---|---|---|---|
-| Mon., Dec. 28 to Wed., Dec. 30 | 9:30am to 8pm | 10am to 8pm | 8:30am to 8pm | 9:30am to 8pm |
+| Mon., Dec. 28 (bank holiday) | 9:30am to 8pm | 10am to 8pm | 8:30am to 8pm | 9:30am to 8pm |
+| Tue., Dec. 29 | 9:30am to 8pm | 10am to 8pm | 8:30am to 8pm | 9:30am to 8pm |
+| Wed., Dec. 30 | 9:30am to 8pm | 10am to 8pm | 8:30am to 8pm | 9:30am to 8pm |
 | Thu., Dec. 31 (New Year's Eve) | 9am to 5pm | 10am to 5pm | 8:30am to 6pm | 9:30am to 5pm |
 | Fri., Jan. 1 (New Year's Day) | Closed | Closed | Closed | Closed |
 | Sat., Jan. 2 | 9am to 8pm (standard) | 9am to 7pm | 8am to 8pm | 9:30am to 8pm |
