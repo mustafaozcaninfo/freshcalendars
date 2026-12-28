@@ -5,8 +5,8 @@ type: news
 dateline: "London"
 publishedAt: "2026-11-22T19:35:00-05:00"
 updatedAt: "2026-11-22T19:35:00-05:00"
-authors: [christina-gerland]
-category: uk-canada
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["ask italian christmas menu 2026", "ask italian christmas menu", "is ask italian open on christmas day", "ask italian boxing day"]
 assets:
   overlay: true

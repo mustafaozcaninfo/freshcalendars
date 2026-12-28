@@ -4,8 +4,8 @@ description: "Scooter's Coffee's holiday menu has been in stores since Sun., Nov
 type: news
 publishedAt: "2026-11-19T08:48:00-05:00"
 updatedAt: "2026-11-19T08:48:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["scooter's coffee holiday menu 2026", "scooter's candy cane chaos mocha", "scooter's coffee christmas drinks", "scooter's santa's cookie latte"]
 dateline: "Omaha, Neb."
 assets:

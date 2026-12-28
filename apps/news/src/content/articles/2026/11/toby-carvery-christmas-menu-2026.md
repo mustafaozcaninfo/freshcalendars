@@ -5,8 +5,8 @@ type: news
 dateline: "London"
 publishedAt: "2026-11-21T18:38:00-05:00"
 updatedAt: "2026-11-21T18:38:00-05:00"
-authors: [christina-gerland]
-category: uk-canada
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["toby carvery christmas day 2026 price", "toby carvery christmas menu 2026", "toby carvery boxing day 2026", "toby carvery breakfast with santa 2026"]
 assets:
   overlay: true

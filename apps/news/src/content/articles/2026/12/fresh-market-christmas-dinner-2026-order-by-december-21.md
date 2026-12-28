@@ -4,8 +4,8 @@ description: "The Fresh Market holiday meal ordering closed Dec. 21 at 2 p.m.; p
 type: news
 publishedAt: "2026-12-14T14:44:00-05:00"
 updatedAt: "2026-12-25T03:57:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["fresh market christmas dinner 2026", "the fresh market holiday meals 2026", "fresh market christmas meal prices", "fresh market holiday meal order deadline"]
 dateline: "New York"
 assets:

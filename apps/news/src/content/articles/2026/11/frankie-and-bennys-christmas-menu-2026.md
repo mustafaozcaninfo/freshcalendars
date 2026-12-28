@@ -5,8 +5,8 @@ type: news
 dateline: "London"
 publishedAt: "2026-11-22T07:19:00-05:00"
 updatedAt: "2026-11-22T07:19:00-05:00"
-authors: [christina-gerland]
-category: uk-canada
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["frankie and bennys christmas menu 2026", "frankie and benny's christmas menu price", "frankie and bennys open christmas day", "frankie and bennys celebration menu"]
 assets:
   overlay: true

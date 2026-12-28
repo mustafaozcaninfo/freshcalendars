@@ -5,8 +5,8 @@ type: news
 dateline: "London"
 publishedAt: "2026-11-23T18:45:00-05:00"
 updatedAt: "2026-12-25T03:43:00-05:00"
-authors: [christina-gerland]
-category: uk-canada
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["farmhouse inns christmas menu 2026", "farmhouse inns christmas day", "farmhouse inns turkey and tinsel", "farmhouse inns breakfast with santa"]
 assets:
   overlay: true

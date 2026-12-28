@@ -4,8 +4,8 @@ description: "Tim Hortons holiday menu 2026 is the Elf lineup, out Nov. 12 in Ca
 type: news
 publishedAt: "2026-11-12T18:37:00-05:00"
 updatedAt: "2026-12-07T13:20:00-05:00"
-authors: [christina-gerland]
-category: uk-canada
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["tim hortons holiday menu 2026", "tim hortons elf menu", "tim hortons christmas menu 2026", "tim hortons holiday cheer day"]
 dateline: "Toronto"
 assets:

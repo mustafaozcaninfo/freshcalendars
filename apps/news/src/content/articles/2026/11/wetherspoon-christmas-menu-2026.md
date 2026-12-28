@@ -5,8 +5,8 @@ type: news
 dateline: "London"
 publishedAt: "2026-11-14T07:10:00-05:00"
 updatedAt: "2026-11-14T07:10:00-05:00"
-authors: [christina-gerland]
-category: uk-canada
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["wetherspoons christmas menu 2026", "wetherspoon christmas menu 2026 dates", "is wetherspoons open christmas day 2026", "wetherspoons christmas dinner 2026"]
 assets:
   overlay: true

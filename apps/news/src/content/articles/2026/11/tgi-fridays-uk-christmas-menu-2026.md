@@ -5,8 +5,8 @@ type: news
 dateline: "London"
 publishedAt: "2026-11-22T13:30:00-05:00"
 updatedAt: "2026-11-22T13:30:00-05:00"
-authors: [christina-gerland]
-category: uk-canada
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["tgi fridays christmas menu 2026", "tgi fridays christmas menu price uk", "tgi fridays festive menu", "tgi fridays christmas deposit"]
 assets:
   overlay: true

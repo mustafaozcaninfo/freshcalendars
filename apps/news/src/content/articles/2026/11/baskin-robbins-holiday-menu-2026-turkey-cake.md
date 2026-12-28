@@ -4,8 +4,8 @@ description: "Baskin-Robbins Rewards members save $5 on Turkey Cake orders place
 type: news
 publishedAt: "2026-11-19T08:50:00-05:00"
 updatedAt: "2026-11-25T15:01:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["baskin robbins turkey cake 2026", "baskin robbins holiday flavors 2026", "baskin robbins dessert table collection", "baskin robbins frosted sugar cookie ice cream"]
 assets:
   overlay: true

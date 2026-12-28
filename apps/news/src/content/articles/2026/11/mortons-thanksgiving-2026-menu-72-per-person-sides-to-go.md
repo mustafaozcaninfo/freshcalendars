@@ -4,8 +4,8 @@ description: "Morton's Thanksgiving 2026 dine-in Four-Course Feast is $72 a pers
 type: news
 publishedAt: "2026-11-23T14:38:00-05:00"
 updatedAt: "2026-11-25T15:01:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["morton's thanksgiving 2026", "morton's thanksgiving menu", "morton's steakhouse thanksgiving dinner price", "morton's thanksgiving sides to go"]
 assets:
   overlay: true

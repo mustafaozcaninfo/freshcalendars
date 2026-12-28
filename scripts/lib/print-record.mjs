@@ -29,6 +29,8 @@ export const KIT_FOR_CATEGORY = {
   sports: ["watch-guide", "fact-table"],
   entertainment: ["watch-guide", "release-tracker"],
   "retail-dates": ["deadline-matrix", "holiday-planner", "fact-table", "planner"],
+  // Food & Menus took its stories from Retail Dates and UK & Canada (Dec. 28, 2026) and keeps both lists.
+  "food-menus": ["deadline-matrix", "holiday-planner", "fact-table", "planner", "bank-holidays", "watch-guide", "activity-sheet"],
   "money-benefits": ["deadline-matrix", "fact-table", "planner"],
   elections: ["deadline-matrix", "fact-table"],
   planning: ["deadline-matrix", "holiday-planner", "planner"],

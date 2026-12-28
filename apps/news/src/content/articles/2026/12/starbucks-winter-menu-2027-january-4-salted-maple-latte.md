@@ -4,8 +4,8 @@ description: "Starbucks winter menu 2027 starts Jan. 4 with a Salted Maple Latte
 type: news
 publishedAt: "2026-12-23T08:45:00-05:00"
 updatedAt: "2026-12-23T08:45:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["starbucks winter menu 2027", "starbucks new menu january 2027", "starbucks salted maple latte", "starbucks blue cannon ball refresher"]
 assets:
   overlay: true

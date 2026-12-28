@@ -4,8 +4,8 @@ description: "Maggiano's Thanksgiving 2026 carryout bundles serve 4-5: $210 cold
 type: news
 publishedAt: "2026-11-23T14:38:00-05:00"
 updatedAt: "2026-11-25T15:01:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["maggiano's thanksgiving 2026", "maggiano's thanksgiving menu", "maggiano's thanksgiving carryout bundle", "is maggiano's open on thanksgiving"]
 assets:
   overlay: true

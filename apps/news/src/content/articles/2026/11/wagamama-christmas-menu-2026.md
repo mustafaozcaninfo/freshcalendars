@@ -5,8 +5,8 @@ type: news
 dateline: "London"
 publishedAt: "2026-11-21T18:38:00-05:00"
 updatedAt: "2026-12-06T07:25:00-05:00"
-authors: [christina-gerland]
-category: uk-canada
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["wagamama christmas menu 2026", "wagamama festive menu 2026", "wagamama roast dinner ramen", "wagamama festive set menu price"]
 assets:
   overlay: true

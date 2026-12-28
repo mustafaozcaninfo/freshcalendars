@@ -4,8 +4,8 @@ description: "Heinen's complete turkey dinners cost $89.99 to $169.99 and need t
 type: news
 publishedAt: "2026-12-19T08:58:00-05:00"
 updatedAt: "2026-12-25T04:00:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["heinen's christmas dinner 2026", "heinens holiday dinners", "heinen's turkey dinner price", "heinen's rib roast pre order"]
 assets:
   overlay: true

@@ -4,8 +4,8 @@ description: "Wegmans' ham dinner for 12 costs less than $60, trade outlets say.
 type: news
 publishedAt: "2026-12-13T20:51:00-05:00"
 updatedAt: "2026-12-13T20:51:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["wegmans christmas dinner 2026", "wegmans holiday ham dinner", "wegmans christmas catering", "wegmans ham reheating"]
 assets:
   overlay: true

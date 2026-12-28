@@ -4,8 +4,8 @@ description: "BJ's Restaurant & Brewhouse began its holiday menu Nov. 5 with a B
 type: news
 publishedAt: "2026-11-19T06:00:00-05:00"
 updatedAt: "2026-11-19T06:00:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["bj's holiday menu 2026", "bj's restaurant gift card deal 2026", "bj's biscoff pizookie", "bj's cyber weekend gift card"]
 dateline: "Huntington Beach, Calif."
 assets:

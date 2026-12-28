@@ -4,8 +4,8 @@ description: "Taco Bell's Horchata Freeze, permanent Nacho Fries, Birria Dipping
 type: news
 publishedAt: "2026-12-02T14:42:00-05:00"
 updatedAt: "2026-12-17T19:45:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["taco bell new menu december 2026", "taco bell horchata freeze release date", "taco bell spicy sidekicks plush", "taco bell make it flamin hot end date"]
 assets:
   overlay: true

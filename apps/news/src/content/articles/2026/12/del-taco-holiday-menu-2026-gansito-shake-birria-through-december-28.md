@@ -4,8 +4,8 @@ description: "Del Taco's Gansito Shake and Shredded Beef Birria run through Dec.
 type: news
 publishedAt: "2026-12-14T20:40:00-05:00"
 updatedAt: "2026-12-14T20:40:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["del taco holiday menu 2026", "del taco gansito shake", "del taco birria 2026", "del taco deals december 2026"]
 assets:
   overlay: true

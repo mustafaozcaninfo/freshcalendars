@@ -4,8 +4,8 @@ description: "Taco Bell adds a $1.79 Crunchwrap Dipper and two more Luxe Value i
 type: news
 publishedAt: "2026-12-23T08:52:00-05:00"
 updatedAt: "2026-12-23T08:52:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["taco bell new menu items january 2027", "taco bell luxe value menu 2027", "taco bell crunchwrap dipper", "taco bell crispy chicken rollup price"]
 assets:
   overlay: false

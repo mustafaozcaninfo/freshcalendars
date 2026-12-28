@@ -4,8 +4,8 @@ description: "H-E-B's True Texas BBQ Christmas meals start at $99 and need 72 ho
 type: news
 publishedAt: "2026-12-08T14:40:00-05:00"
 updatedAt: "2026-12-24T01:45:00-05:00"
-authors: [jessica-hartwell]
-category: retail-dates
+authors: [aaron-kessler]
+category: food-menus
 keywords: ["heb christmas meals 2026", "heb holiday meals 2026", "heb smoked turkey christmas 2026", "true texas bbq holiday menu"]
 dateline: "Austin, Texas"
 assets:
