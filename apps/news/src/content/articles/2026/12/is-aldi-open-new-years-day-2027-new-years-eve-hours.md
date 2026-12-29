@@ -93,7 +93,7 @@ internalLinks:
     label: "When is New Year's Day?"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [is-aldi-open-thanksgiving-2026-christmas-eve-hours, whats-open-new-years-eve-new-years-day-2027, costco-holiday-hours-closures-2026-2027]
+related: [is-aldi-open-thanksgiving-2026-christmas-eve-hours, whats-open-new-years-eve-new-years-day-2027, grocery-stores-open-new-years-day-2027-by-chain]
 downloads:
   - group: "Aldi New Year's Hours 2027 and Closed Days printables"
     title: "Aldi New Year's Hours 2027 and Closed Days"
