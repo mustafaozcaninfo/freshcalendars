@@ -125,7 +125,7 @@ The CES schedule lists a 60-minute slot, 7 p.m. to 8 p.m. on Monday, Jan. 4, in 
 | Date | What is listed |
 |---|---|
 | Mon., Jan. 4 | Press conference, 7 p.m. PST |
-| Through Thu., Jan. 7 | More Samsung events and exhibitions; hours not yet announced |
+| Through Thu., Jan. 7 | More Samsung events and exhibitions. Exhibition hours are not yet announced. |
 | Wed., Jan. 6 to Sat., Jan. 9 | CES 2027 in Las Vegas |
 
 Keynote times for the trade show itself are in our [CES 2027 dates and keynote schedule](/news/ces-2027-dates-keynotes-las-vegas/).
