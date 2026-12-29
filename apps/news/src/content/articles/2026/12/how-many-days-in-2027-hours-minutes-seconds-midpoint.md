@@ -43,7 +43,7 @@ assets:
 draft: false
 ---
 
-**2027 has 365 days**, which is 8,760 hours, 525,600 minutes or 31,536,000 seconds. It is not a leap year, since 2027 does not divide evenly by 4. The middle of the year falls at noon on Friday, July 2. The counts and weekdays here are our computation from the Gregorian calendar.
+**2027 has 365 days**, which is 8,760 hours, 525,600 minutes or 31,536,000 seconds. It is not a leap year, since 2027 does not divide evenly by 4. February has 28 days. The next Feb. 29 comes in 2028. The middle of the year falls at noon on Friday, July 2. The counts and weekdays here are our computation from the Gregorian calendar.
 
 ## Days, hours, minutes and seconds in 2027
 

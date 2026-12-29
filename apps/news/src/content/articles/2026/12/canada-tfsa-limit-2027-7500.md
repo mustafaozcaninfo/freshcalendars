@@ -93,7 +93,7 @@ draft: false
 
 ## TFSA limits from 2024 to 2027
 
-The amount stayed at $7,000 for three years before moving to $7,500.
+The amount stayed at $7,000 for three years before moving to $7,500. The rise is $500. It is the first since 2024.
 
 | Year | TFSA dollar limit | Change from the year before |
 |---|---|---|

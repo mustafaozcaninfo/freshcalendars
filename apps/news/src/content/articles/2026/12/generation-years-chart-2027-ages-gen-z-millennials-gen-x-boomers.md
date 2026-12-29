@@ -44,7 +44,7 @@ internalLinks:
     label: "2027 printable yearly calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [how-old-in-2027-age-chart-by-birth-year, calculate-age-in-days-weeks-months]
+related: [how-old-in-2027-age-chart-by-birth-year, calculate-age-in-days-weeks-months, class-of-2027-graduation-year-chart-grade-by-birth-year]
 draft: false
 assets:
   noKit: "A birth-year and generation lookup has no dated events, deadlines or steps for any calendar-guides kit."

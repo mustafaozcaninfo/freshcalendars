@@ -48,7 +48,7 @@ related: [how-many-mondays-fridays-weekends-in-2027, how-often-does-the-calendar
 draft: false
 ---
 
-**Months with five weekends in 2027 are January, May and October, and January and October also have five Fridays.** All three have five Saturdays and five Sundays. The dates and counts here are our computation from the Gregorian calendar. A full weekend means a Saturday and the Sunday after it, both in the same month.
+**Months with five weekends in 2027 are January, May and October, and January and October also have five Fridays.** All three have five Saturdays and five Sundays. That makes three months. The other nine have four full weekends each. The dates and counts here are our computation from the Gregorian calendar. A full weekend means a Saturday and the Sunday after it, both in the same month.
 
 ## How many of each weekday are in each month of 2027?
 

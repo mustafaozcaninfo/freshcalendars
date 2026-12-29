@@ -45,7 +45,7 @@ related: [federal-holidays-2027-observed-dates-list, july-4-2027-observed-monday
 draft: false
 ---
 
-**Christmas 2027 is on Saturday, Dec. 25, and Halloween 2027 is on Sunday, Oct. 31.** July 4 and Valentine's Day are Sundays too, and New Year's Eve is a Friday. The weekdays and dates here are our computation from the Gregorian calendar.
+**Christmas 2027 is on Saturday, Dec. 25, and Halloween 2027 is on Sunday, Oct. 31.** July 4 and Valentine's Day are Sundays too, and New Year's Eve is a Friday. That is four weekend dates. New Year's Day is a Friday as well. The weekdays and dates here are our computation from the Gregorian calendar.
 
 ## What day of the week is each fixed-date holiday in 2027?
 
