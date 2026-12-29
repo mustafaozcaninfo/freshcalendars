@@ -10907,14 +10907,14 @@
   "products": [
    9378,
    9394,
+   9399,
    9404,
    9419,
    9428,
    9429,
    9463,
    9945,
-   10040,
-   9399
+   10040
   ],
   "h2": [
    "How we sorted these Ramadan countdown calendars",
@@ -14587,10 +14587,10 @@
   "primary_query": "pocket planner under 10",
   "cluster": "pocket-planners-under-10",
   "products": [
+   5960,
    10541,
    10550,
    10551,
-   5960,
    14135,
    14137,
    14142,
@@ -15192,11 +15192,11 @@
   "products": [
    5085,
    5096,
-   9684,
    6075,
    9658,
    9660,
    9673,
+   9684,
    9939,
    9964,
    10080,
@@ -15314,8 +15314,8 @@
    1440,
    1442,
    2859,
-   10510,
    10125,
+   10510,
    11420
   ],
   "h2": [
@@ -16318,6 +16318,110 @@
    "11365": 569.99,
    "11370": 579.0,
    "15290": 249.99
+  }
+ },
+ {
+  "slug": "magnetic-fridge-calendars-2027",
+  "id": 336,
+  "title": "Magnetic Calendar for Fridge 2027: 9 Tear-Off Pads by Size",
+  "type": "best",
+  "primary_query": "magnetic calendar for fridge 2027",
+  "cluster": "magnetic-fridge-paper",
+  "products": [
+   12213,
+   12219,
+   12406,
+   12407,
+   12409,
+   12416,
+   12419,
+   13154,
+   13162
+  ],
+  "h2": [
+   "How these fridge pads were sorted and filtered",
+   "Sheet size, months and price per month",
+   "Match the sheet to your door space",
+   "The nine pads, from small to large",
+   "Will a magnetic calendar stick to a stainless steel fridge?",
+   "Which fridge calendar runs into 2028?",
+   "How big should a fridge calendar be for a family?",
+   "Do the monthly pages tear off cleanly?"
+  ],
+  "related": [
+   "family-wall-calendars",
+   "how-to-organize-a-family-calendar"
+  ],
+  "image": "https://images.unsplash.com/photo-1686644823210-c9daf5003d57?ixid=M3w5NTExMTl8MHwxfHNlYXJjaHwxfHxyZWZyaWdlcmF0b3IlMjBtYWduZXRzfGVufDF8MHx8fDE3OTg1MjgxMDl8MA&ixlib=rb-4.1.0&w=2400&fit=max&q=85&fm=jpg",
+  "published_at": "2026-12-29T07:04:52.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-29",
+  "refresh_by": "2027-01-28",
+  "prices": {
+   "12213": 9.99,
+   "12219": 14.99,
+   "12406": 16.99,
+   "12407": 11.99,
+   "12409": 14.98,
+   "12416": 13.49,
+   "12419": 13.99,
+   "13154": 14.99,
+   "13162": 13.0
+  }
+ },
+ {
+  "slug": "digital-calendars-for-seniors",
+  "id": 337,
+  "title": "Digital Calendar for Seniors: Text Wording for 11 Screens",
+  "type": "best",
+  "primary_query": "digital calendar for seniors",
+  "cluster": "digital-calendar-seniors",
+  "products": [
+   6073,
+   9688,
+   9977,
+   9978,
+   10073,
+   10359,
+   11367,
+   11391,
+   14454,
+   15076,
+   15110
+  ],
+  "h2": [
+   "How these eleven text claims were sorted",
+   "Three 10.1 inch screens for reading up close",
+   "Mid-size picks for a kitchen wall, 15.6 to 16 inches",
+   "Big panels from 21.5 to 32 inches",
+   "What screen size helps an older adult read the day from across a room?",
+   "Can grandchildren and children add appointments from another town?",
+   "Will there be a monthly bill after the screen is on the wall?",
+   "Should a paper calendar stay beside the screen?"
+  ],
+  "related": [
+   "digital-calendar-gifts-for-grandparents",
+   "day-clocks-for-seniors"
+  ],
+  "image": "https://images.pexels.com/photos/6248438/pexels-photo-6248438.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "published_at": "2026-12-29T07:05:28.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-29",
+  "refresh_by": "2027-01-28",
+  "prices": {
+   "6073": 169.99,
+   "9688": 131.99,
+   "9977": 199.99,
+   "9978": 43.69,
+   "10073": 139.99,
+   "10359": 169.0,
+   "11367": 399.99,
+   "11391": 205.99,
+   "14454": 69.99,
+   "15076": 64.99,
+   "15110": 479.99
   }
  }
 ]

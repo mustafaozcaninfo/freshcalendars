@@ -142,5 +142,7 @@
  "digital-calendars-with-photo-frame-mode": {"say": "If family photos matter as much as the schedule, see [digital calendars that are also a photo frame, by photo storage].", "from": ["digital-calendar-gifts-for-grandparents", "10-inch-digital-calendars-no-subscription"]},
  "digital-calendars-with-wood-frame": {"say": "If the frame has to match the furniture, see [digital calendars with a wood frame, by what each listing says about the finish].", "from": ["digital-calendars-with-photo-frame-mode", "21-inch-digital-calendars"]},
  "digital-calendars-with-32gb-storage": {"say": "If photo storage decides it, see [digital calendars with 32GB, and what 64 GB costs by screen size].", "from": ["digital-calendars-with-photo-frame-mode", "15-inch-digital-calendars-no-subscription"]},
- "digital-calendars-with-android-and-google-play": {"say": "If you want to add your own apps to the screen, see [digital calendars whose listings name Google Play, by brand and price].", "from": ["digital-calendars-with-32gb-storage", "echo-show-21-alternatives-for-a-family-calendar"]}
+ "digital-calendars-with-android-and-google-play": {"say": "If you want to add your own apps to the screen, see [digital calendars whose listings name Google Play, by brand and price].", "from": ["digital-calendars-with-32gb-storage", "echo-show-21-alternatives-for-a-family-calendar"]},
+ "magnetic-fridge-calendars-2027": {"say": "For a paper pad on the kitchen door, see [magnetic fridge calendars for 2027 by sheet size].", "from": ["family-wall-calendars", "best-wall-calendars"]},
+ "digital-calendars-for-seniors": {"say": "Buying for an older relative? See [what 11 digital calendars say about text size].", "from": ["day-clocks-for-seniors", "digital-calendar-gifts-for-grandparents"]}
 }

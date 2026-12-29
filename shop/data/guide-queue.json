@@ -3,6 +3,22 @@
  "read_on": "2026-12-28",
  "queue": [
   {
+   "slug": "digital-calendars-with-cozi",
+   "type": "best",
+   "query": "digital calendar that works with cozi",
+   "lane": "digital",
+   "done": false,
+   "note": "Owner's yes of Dec. 29, for Jan. 1. Google completes the query. 63 in-stock parent listings name Cozi (local data of Dec. 26). The fact to compare: two-way or one-way sync as each listing states it, through which app, fee wording, price per inch. No listing names TimeTree: say so in one line, promise nothing."
+  },
+  {
+   "slug": "best-2027-planners-for-men",
+   "type": "best",
+   "query": "best 2027 planner for men",
+   "lane": "selling",
+   "done": false,
+   "note": "Owner's yes of Dec. 29, for Jan. 1. Google completes the query. Only 7 parent listings mention men (local data of Dec. 26): read them first; six or more in stock and dated 2027, else widen by stated facts (black or brown cover, page size, layout, pen loop) and say how they were picked. No claims about what men like."
+  },
+  {
    "slug": "15-inch-digital-calendars-under-150",
    "type": "price",
    "query": "15 inch digital calendar under 150",

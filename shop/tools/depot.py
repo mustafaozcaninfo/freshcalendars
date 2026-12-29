@@ -151,7 +151,9 @@ def check(slugs):
 
 def release(slugs):
     st = json.loads(STATUS.read_text())
-    if st.get('state') != 'released': sys.exit('The depot is on hold: the owner has not released it (shop/depot/STATUS.json). Nothing was published.')
+    # "allowed": guides the owner released by name while the rest of the depot stays on hold
+    shut = [] if st.get('state') == 'released' else [x for x in slugs if x not in st.get('allowed', [])]
+    if shut: sys.exit(f'On hold, the owner has not released: {", ".join(shut)} (shop/depot/STATUS.json). Nothing was published.')
     import article_publish as ap
     for s in slugs:
         r, bad = render(json.loads((G / f'{s}.json').read_text()), live=True)

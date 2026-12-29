@@ -1,1 +1,18 @@
-{"state": "hold", "opened": "2026-12-24", "note": "The owner releases the depot; nothing here is published before that."}
+{
+ "state": "hold",
+ "opened": "2026-12-24",
+ "note": "The owner releases the depot; nothing here is published before that.",
+ "allowed": [
+  "magnetic-fridge-calendars-2027",
+  "digital-calendars-for-seniors",
+  "echo-show-15-alternatives",
+  "skylight-calendar-alternatives-no-subscription",
+  "digital-wall-calendars-for-office",
+  "magnetic-dry-erase-fridge-calendars"
+ ],
+ "allowed_note": "The owner released these six by name on Dec. 29, 2026, two a day. Everything else stays on hold.",
+ "guides_live": {
+  "magnetic-fridge-calendars-2027": "2026-12-29",
+  "digital-calendars-for-seniors": "2026-12-29"
+ }
+}
