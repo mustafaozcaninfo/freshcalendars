@@ -1,0 +1,1022 @@
+{
+ "chain": "Chuy's",
+ "currency": "USD",
+ "readings": [
+  {
+   "date": "2026-12-29",
+   "restaurant": "Austin, Texas (Barton Springs, 1728 Barton Springs Rd.)",
+   "phone": "(512) 474-4452",
+   "source": "https://www.chuys.com/menu (restaurant: https://www.chuys.com/locations/tx/austin/austin-tx-barton-springs/6001)",
+   "items": [
+    {
+     "section": "MEAL BUNDLES",
+     "name": "Fajita Kit",
+     "price": 77
+    },
+    {
+     "section": "MEAL BUNDLES",
+     "name": "Taco Kit",
+     "price": 29,
+     "from": true
+    },
+    {
+     "section": "MEAL BUNDLES",
+     "name": "Peace, Love and Enchilada Kit",
+     "price": 63
+    },
+    {
+     "section": "MEAL BUNDLES",
+     "name": "Kick it up a Nacho Kit",
+     "price": 45
+    },
+    {
+     "section": "MEAL BUNDLES",
+     "name": "Gallon Tea and Lemonade",
+     "price": 11.99,
+     "from": true
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "Queso",
+     "price": 10.48
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "Queso Compuesto",
+     "price": 12.6
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "Guacamole",
+     "price": 9.53
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "Fajita Quesadillas",
+     "price": 13.77,
+     "from": true
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "Cheese Quesadillas",
+     "price": 12.18
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "Panchos",
+     "price": 13.24,
+     "from": true
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "Appetizer Plate",
+     "price": 15.68
+    },
+    {
+     "section": "HOUSE SPECIALTIES",
+     "name": "Famous Steak Burrito",
+     "price": 17.8
+    },
+    {
+     "section": "HOUSE SPECIALTIES",
+     "name": "Chicka-Chicka Boom-Boom Enchiladas",
+     "price": 15.89
+    },
+    {
+     "section": "HOUSE SPECIALTIES",
+     "name": "Chicken Flautas",
+     "price": 13.56
+    },
+    {
+     "section": "HOUSE SPECIALTIES",
+     "name": "Chuychanga",
+     "price": 15.78
+    },
+    {
+     "section": "HOUSE SPECIALTIES",
+     "name": "The King's Memorial Combo",
+     "price": 16.21
+    },
+    {
+     "section": "HOUSE SPECIALTIES",
+     "name": "Comida Deluxe Combo",
+     "price": 16.21
+    },
+    {
+     "section": "HOUSE SPECIALTIES",
+     "name": "Taco & Enchilada Combo",
+     "price": 13.35
+    },
+    {
+     "section": "HOUSE SPECIALTIES",
+     "name": "Green Chile Fried Chicken",
+     "price": 15.78
+    },
+    {
+     "section": "HOUSE SPECIALTIES",
+     "name": "Relleno & Enchilada Combo",
+     "price": 15.78
+    },
+    {
+     "section": "HOUSE SPECIALTIES",
+     "name": "Chile Relleno Plate",
+     "price": 15.78
+    },
+    {
+     "section": "BURRITOS & BOWLS",
+     "name": "Famous Steak Burrito",
+     "price": 17.8
+    },
+    {
+     "section": "BURRITOS & BOWLS",
+     "name": "Tex-Mex Burrito Bowl",
+     "price": 15.78
+    },
+    {
+     "section": "BURRITOS & BOWLS",
+     "name": "Custom Burrito",
+     "price": 13.45,
+     "from": true
+    },
+    {
+     "section": "CHUY'S FAMOUS ENCHILADAS",
+     "name": "Chicka-Chicka Boom-Boom Enchiladas",
+     "price": 15.89
+    },
+    {
+     "section": "CHUY'S FAMOUS ENCHILADAS",
+     "name": "Custom Enchilada",
+     "price": 13.45,
+     "from": true
+    },
+    {
+     "section": "CHUY'S FAMOUS ENCHILADAS",
+     "name": "Deluxe Chicken Enchiladas",
+     "price": 14.51
+    },
+    {
+     "section": "CHUY'S FAMOUS ENCHILADAS",
+     "name": "Veggie Enchiladas",
+     "price": 13.45
+    },
+    {
+     "section": "CHUY'S FAMOUS ENCHILADAS",
+     "name": "Tex-Mex Enchiladas",
+     "price": 14.51
+    },
+    {
+     "section": "CHUY'S FAMOUS ENCHILADAS",
+     "name": "Creamy Green Chile Chicken Enchiladas",
+     "price": 15.89
+    },
+    {
+     "section": "TACOS",
+     "name": "Crispy Tacos",
+     "price": 12.71
+    },
+    {
+     "section": "TACOS",
+     "name": "Baja Shrimp Tacos",
+     "price": 15.47
+    },
+    {
+     "section": "TACOS",
+     "name": "Soft Tacos",
+     "price": 12.71,
+     "from": true
+    },
+    {
+     "section": "TACOS",
+     "name": "Tacos Al Carbon",
+     "price": 14.83,
+     "from": true
+    },
+    {
+     "section": "FRESH FIRE-GRILLED FAJITAS",
+     "name": "Steak and Chicken Fajitas",
+     "price": 22.14,
+     "from": true
+    },
+    {
+     "section": "FRESH FIRE-GRILLED FAJITAS",
+     "name": "Chicken Fajitas",
+     "price": 21.19,
+     "from": true
+    },
+    {
+     "section": "FRESH FIRE-GRILLED FAJITAS",
+     "name": "Steak Fajitas",
+     "price": 22.89,
+     "from": true
+    },
+    {
+     "section": "SOUP & SALADS",
+     "name": "Homemade Tortilla Soup",
+     "price": 7.3,
+     "from": true
+    },
+    {
+     "section": "SOUP & SALADS",
+     "name": "Taco Salad",
+     "price": 13.77
+    },
+    {
+     "section": "SOUP & SALADS",
+     "name": "Mexi-Cobb Salad",
+     "price": 14.3
+    },
+    {
+     "section": "SOUP & SALADS",
+     "name": "Tex-Mex Burrito Bowl",
+     "price": 15.78
+    },
+    {
+     "section": "SIDES & MORE",
+     "name": "Handmade Tortillas",
+     "price": 3.17,
+     "from": true
+    },
+    {
+     "section": "SIDES & MORE",
+     "name": "Mexican Rice",
+     "price": 2.75,
+     "from": true
+    },
+    {
+     "section": "SIDES & MORE",
+     "name": "Green Chile Rice",
+     "price": 2.75,
+     "from": true
+    },
+    {
+     "section": "SIDES & MORE",
+     "name": "Refried Beans",
+     "price": 2.75,
+     "from": true
+    },
+    {
+     "section": "SIDES & MORE",
+     "name": "À La Carte Taco",
+     "price": 4.87,
+     "from": true
+    },
+    {
+     "section": "SIDES & MORE",
+     "name": "À La Carte Enchilada",
+     "price": 5.95
+    },
+    {
+     "section": "SIDES & MORE",
+     "name": "À La Carte Relleno",
+     "price": 7.09
+    },
+    {
+     "section": "SIDES & MORE",
+     "name": "Scoop Sour Cream",
+     "price": 1.33
+    },
+    {
+     "section": "SIDES & MORE",
+     "name": "Side Pico de Gallo",
+     "price": 0.8
+    },
+    {
+     "section": "SIDES & MORE",
+     "name": "Scoop Guacamole",
+     "price": 2.54
+    },
+    {
+     "section": "SIDES & MORE",
+     "name": "Avocado Slices",
+     "price": 2.54
+    },
+    {
+     "section": "SIDES & MORE",
+     "name": "Side Mixed Cheese",
+     "price": 1.22
+    },
+    {
+     "section": "SIDES & MORE",
+     "name": "Boom-Boom Sauce",
+     "price": 7.41,
+     "from": true
+    },
+    {
+     "section": "SIDES & MORE",
+     "name": "Queso",
+     "price": 7.41,
+     "from": true
+    },
+    {
+     "section": "SIDES & MORE",
+     "name": "Creamy Jalapeño",
+     "price": 3.23,
+     "from": true
+    },
+    {
+     "section": "SIDES & MORE",
+     "name": "Salsa Fresca",
+     "price": 2.65,
+     "from": true
+    },
+    {
+     "section": "DESSERTS",
+     "name": "Homemade Tres Leches",
+     "price": 9.74
+    },
+    {
+     "section": "DESSERTS",
+     "name": "Churro Bites",
+     "price": 8.15
+    },
+    {
+     "section": "KIDS MEALS",
+     "name": "Mini Bean & Cheese Burrito",
+     "price": 7.94
+    },
+    {
+     "section": "KIDS MEALS",
+     "name": "Cheese Quesadillas",
+     "price": 7.94
+    },
+    {
+     "section": "KIDS MEALS",
+     "name": "Cheeseburger",
+     "price": 7.94
+    },
+    {
+     "section": "KIDS MEALS",
+     "name": "Chicken Fingers",
+     "price": 7.94
+    },
+    {
+     "section": "KIDS MEALS",
+     "name": "Cheese Enchilada",
+     "price": 7.94
+    },
+    {
+     "section": "KIDS MEALS",
+     "name": "Crispy Beef Tacos",
+     "price": 7.94
+    },
+    {
+     "section": "KIDS MEALS",
+     "name": "Soft Chicken Tacos",
+     "price": 7.94
+    },
+    {
+     "section": "KIDS MEALS",
+     "name": "Chicken Quesadilla",
+     "price": 7.94
+    },
+    {
+     "section": "KIDS MEALS",
+     "name": "Mac & Cheese",
+     "price": 7.94
+    },
+    {
+     "section": "TEAS, LEMONADES, SOFT DRINKS",
+     "name": "Gallon Tea and Lemonade",
+     "price": 11.99,
+     "from": true
+    },
+    {
+     "section": "TEAS, LEMONADES, SOFT DRINKS",
+     "name": "Iced Tea",
+     "price": 3.7,
+     "from": true
+    },
+    {
+     "section": "TEAS, LEMONADES, SOFT DRINKS",
+     "name": "Lemonade",
+     "price": 3.7
+    },
+    {
+     "section": "TEAS, LEMONADES, SOFT DRINKS",
+     "name": "Soft Drinks",
+     "price": 3.7,
+     "from": true
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "Chuy's Famous Frozen",
+     "price": 8.48,
+     "from": true
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "Chuy’s Famous Lime Rocks",
+     "price": 8.48,
+     "from": true
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "Flavored Rocks",
+     "price": 11.66
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "Gallon Frozen Margarita",
+     "price": 63.6
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "32oz Margarita Mix (Non-Alcoholic)",
+     "price": 5.3
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "Grand Ma's Rockin Rita",
+     "price": 12.99
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "The Strait Skinny",
+     "price": 12.99
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "Pineapple Jalapeño",
+     "price": 11.93
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "New Mexican Marg-tini",
+     "price": 12.99
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "The Perfect Texas Marg-tini",
+     "price": 15.37
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "House Texas Marg-tini",
+     "price": 12.19
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "Spicy Watermelon Marg-tini",
+     "price": 12.46
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "Wild Berry Mexican Mule",
+     "price": 12.99
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "Chuys Brew",
+     "price": 15.11
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "Titos Cherry Limeade",
+     "price": 11.66
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "The King's Punch",
+     "price": 11.93
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "Paloma",
+     "price": 12.99
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "Mojitos",
+     "price": 9.54,
+     "from": true
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "Domestic Beer",
+     "price": 5.57,
+     "from": true
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "Premium Beer",
+     "price": 6.63,
+     "from": true
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "Wine",
+     "price": 9.01,
+     "from": true
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "restaurant": "Lubbock, Texas (4805 South Loop 289)",
+   "phone": "(806) 698-6264",
+   "source": "https://www.chuys.com/menu (restaurant: https://www.chuys.com/locations/tx/lubbock/lubbock-tx/6037)",
+   "items": [
+    {
+     "section": "MEAL BUNDLES",
+     "name": "Fajita Kit",
+     "price": 71
+    },
+    {
+     "section": "MEAL BUNDLES",
+     "name": "Taco Kit",
+     "price": 26,
+     "from": true
+    },
+    {
+     "section": "MEAL BUNDLES",
+     "name": "Peace, Love and Enchilada Kit",
+     "price": 56
+    },
+    {
+     "section": "MEAL BUNDLES",
+     "name": "Kick it up a Nacho Kit",
+     "price": 41
+    },
+    {
+     "section": "MEAL BUNDLES",
+     "name": "Gallon Tea and Lemonade",
+     "price": 11.99,
+     "from": true
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "Queso",
+     "price": 9.53
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "Queso Compuesto",
+     "price": 11.65
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "Guacamole",
+     "price": 9
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "Fajita Quesadillas",
+     "price": 12.6,
+     "from": true
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "Cheese Quesadillas",
+     "price": 10.59
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "Panchos",
+     "price": 12.18,
+     "from": true
+    },
+    {
+     "section": "APPETIZERS",
+     "name": "Appetizer Plate",
+     "price": 14.62
+    },
+    {
+     "section": "HOUSE SPECIALTIES",
+     "name": "Famous Steak Burrito",
+     "price": 16.95
+    },
+    {
+     "section": "HOUSE SPECIALTIES",
+     "name": "Chicka-Chicka Boom-Boom Enchiladas",
+     "price": 14.83
+    },
+    {
+     "section": "HOUSE SPECIALTIES",
+     "name": "Chicken Flautas",
+     "price": 12.71
+    },
+    {
+     "section": "HOUSE SPECIALTIES",
+     "name": "Chuychanga",
+     "price": 14.83
+    },
+    {
+     "section": "HOUSE SPECIALTIES",
+     "name": "The King's Memorial Combo",
+     "price": 15.57
+    },
+    {
+     "section": "HOUSE SPECIALTIES",
+     "name": "Comida Deluxe Combo",
+     "price": 15.57
+    },
+    {
+     "section": "HOUSE SPECIALTIES",
+     "name": "Taco & Enchilada Combo",
+     "price": 12.6
+    },
+    {
+     "section": "HOUSE SPECIALTIES",
+     "name": "Green Chile Fried Chicken",
+     "price": 14.83
+    },
+    {
+     "section": "HOUSE SPECIALTIES",
+     "name": "Relleno & Enchilada Combo",
+     "price": 14.83
+    },
+    {
+     "section": "HOUSE SPECIALTIES",
+     "name": "Chile Relleno Plate",
+     "price": 15.04
+    },
+    {
+     "section": "BURRITOS & BOWLS",
+     "name": "Famous Steak Burrito",
+     "price": 16.95
+    },
+    {
+     "section": "BURRITOS & BOWLS",
+     "name": "Tex-Mex Burrito Bowl",
+     "price": 15.15
+    },
+    {
+     "section": "BURRITOS & BOWLS",
+     "name": "Custom Burrito",
+     "price": 12.71,
+     "from": true
+    },
+    {
+     "section": "CHUY'S FAMOUS ENCHILADAS",
+     "name": "Chicka-Chicka Boom-Boom Enchiladas",
+     "price": 14.83
+    },
+    {
+     "section": "CHUY'S FAMOUS ENCHILADAS",
+     "name": "Custom Enchilada",
+     "price": 12.5,
+     "from": true
+    },
+    {
+     "section": "CHUY'S FAMOUS ENCHILADAS",
+     "name": "Deluxe Chicken Enchiladas",
+     "price": 13.56
+    },
+    {
+     "section": "CHUY'S FAMOUS ENCHILADAS",
+     "name": "Veggie Enchiladas",
+     "price": 12.5
+    },
+    {
+     "section": "CHUY'S FAMOUS ENCHILADAS",
+     "name": "Tex-Mex Enchiladas",
+     "price": 13.56
+    },
+    {
+     "section": "CHUY'S FAMOUS ENCHILADAS",
+     "name": "Creamy Green Chile Chicken Enchiladas",
+     "price": 14.83
+    },
+    {
+     "section": "TACOS",
+     "name": "Crispy Tacos",
+     "price": 12.29
+    },
+    {
+     "section": "TACOS",
+     "name": "Baja Shrimp Tacos",
+     "price": 14.62
+    },
+    {
+     "section": "TACOS",
+     "name": "Soft Tacos",
+     "price": 12.29,
+     "from": true
+    },
+    {
+     "section": "TACOS",
+     "name": "Tacos Al Carbon",
+     "price": 14.41,
+     "from": true
+    },
+    {
+     "section": "FRESH FIRE-GRILLED FAJITAS",
+     "name": "Steak and Chicken Fajitas",
+     "price": 21.4,
+     "from": true
+    },
+    {
+     "section": "FRESH FIRE-GRILLED FAJITAS",
+     "name": "Chicken Fajitas",
+     "price": 20.66,
+     "from": true
+    },
+    {
+     "section": "FRESH FIRE-GRILLED FAJITAS",
+     "name": "Steak Fajitas",
+     "price": 22.14,
+     "from": true
+    },
+    {
+     "section": "SOUP & SALADS",
+     "name": "Homemade Tortilla Soup",
+     "price": 6.88,
+     "from": true
+    },
+    {
+     "section": "SOUP & SALADS",
+     "name": "Taco Salad",
+     "price": 12.71
+    },
+    {
+     "section": "SOUP & SALADS",
+     "name": "Mexi-Cobb Salad",
+     "price": 13.45
+    },
+    {
+     "section": "SOUP & SALADS",
+     "name": "Tex-Mex Burrito Bowl",
+     "price": 15.15
+    },
+    {
+     "section": "SIDES & MORE",
+     "name": "Handmade Tortillas",
+     "price": 2.96,
+     "from": true
+    },
+    {
+     "section": "SIDES & MORE",
+     "name": "Mexican Rice",
+     "price": 2.64,
+     "from": true
+    },
+    {
+     "section": "SIDES & MORE",
+     "name": "Green Chile Rice",
+     "price": 2.64,
+     "from": true
+    },
+    {
+     "section": "SIDES & MORE",
+     "name": "Refried Beans",
+     "price": 2.64,
+     "from": true
+    },
+    {
+     "section": "SIDES & MORE",
+     "name": "À La Carte Taco",
+     "price": 4.55,
+     "from": true
+    },
+    {
+     "section": "SIDES & MORE",
+     "name": "À La Carte Enchilada",
+     "price": 5.55
+    },
+    {
+     "section": "SIDES & MORE",
+     "name": "À La Carte Relleno",
+     "price": 6.68
+    },
+    {
+     "section": "SIDES & MORE",
+     "name": "Scoop Sour Cream",
+     "price": 1.22
+    },
+    {
+     "section": "SIDES & MORE",
+     "name": "Side Pico de Gallo",
+     "price": 0.8
+    },
+    {
+     "section": "SIDES & MORE",
+     "name": "Scoop Guacamole",
+     "price": 2.39
+    },
+    {
+     "section": "SIDES & MORE",
+     "name": "Avocado Slices",
+     "price": 2.39
+    },
+    {
+     "section": "SIDES & MORE",
+     "name": "Side Mixed Cheese",
+     "price": 1.22
+    },
+    {
+     "section": "SIDES & MORE",
+     "name": "Boom-Boom Sauce",
+     "price": 6.88,
+     "from": true
+    },
+    {
+     "section": "SIDES & MORE",
+     "name": "Queso",
+     "price": 6.88,
+     "from": true
+    },
+    {
+     "section": "SIDES & MORE",
+     "name": "Creamy Jalapeño",
+     "price": 3.13,
+     "from": true
+    },
+    {
+     "section": "SIDES & MORE",
+     "name": "Salsa Fresca",
+     "price": 2.54,
+     "from": true
+    },
+    {
+     "section": "DESSERTS",
+     "name": "Homemade Tres Leches",
+     "price": 9
+    },
+    {
+     "section": "DESSERTS",
+     "name": "Churro Bites",
+     "price": 7.62
+    },
+    {
+     "section": "KIDS MEALS",
+     "name": "Mini Bean & Cheese Burrito",
+     "price": 7.41
+    },
+    {
+     "section": "KIDS MEALS",
+     "name": "Cheese Quesadillas",
+     "price": 7.41
+    },
+    {
+     "section": "KIDS MEALS",
+     "name": "Cheeseburger",
+     "price": 7.41
+    },
+    {
+     "section": "KIDS MEALS",
+     "name": "Chicken Fingers",
+     "price": 7.41
+    },
+    {
+     "section": "KIDS MEALS",
+     "name": "Cheese Enchilada",
+     "price": 7.41
+    },
+    {
+     "section": "KIDS MEALS",
+     "name": "Crispy Beef Tacos",
+     "price": 7.41
+    },
+    {
+     "section": "KIDS MEALS",
+     "name": "Soft Chicken Tacos",
+     "price": 7.41
+    },
+    {
+     "section": "KIDS MEALS",
+     "name": "Chicken Quesadilla",
+     "price": 7.41
+    },
+    {
+     "section": "KIDS MEALS",
+     "name": "Mac & Cheese",
+     "price": 7.41
+    },
+    {
+     "section": "TEAS, LEMONADES, SOFT DRINKS",
+     "name": "Gallon Tea and Lemonade",
+     "price": 11.99,
+     "from": true
+    },
+    {
+     "section": "TEAS, LEMONADES, SOFT DRINKS",
+     "name": "Iced Tea",
+     "price": 3.49,
+     "from": true
+    },
+    {
+     "section": "TEAS, LEMONADES, SOFT DRINKS",
+     "name": "Lemonade",
+     "price": 3.49
+    },
+    {
+     "section": "TEAS, LEMONADES, SOFT DRINKS",
+     "name": "Soft Drinks",
+     "price": 3.49,
+     "from": true
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "Chuy's Famous Frozen",
+     "price": 7.69,
+     "from": true
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "Chuy’s Famous Lime Rocks",
+     "price": 7.69,
+     "from": true
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "Flavored Rocks",
+     "price": 10.87
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "Gallon Frozen Margarita",
+     "price": 58.3
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "32oz Margarita Mix (Non-Alcoholic)",
+     "price": 5.3
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "Grand Ma's Rockin Rita",
+     "price": 12.72
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "The Strait Skinny",
+     "price": 12.72
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "Pineapple Jalapeño",
+     "price": 11.66
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "New Mexican Marg-tini",
+     "price": 12.72
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "The Perfect Texas Marg-tini",
+     "price": 15.11
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "House Texas Marg-tini",
+     "price": 11.93
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "Spicy Watermelon Marg-tini",
+     "price": 12.19
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "Wild Berry Mexican Mule",
+     "price": 12.72
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "Chuys Brew",
+     "price": 14.31
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "Titos Cherry Limeade",
+     "price": 11.4
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "The King's Punch",
+     "price": 11.66
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "Paloma",
+     "price": 12.72
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "Mojitos",
+     "price": 9.28,
+     "from": true
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "Domestic Beer",
+     "price": 4.77,
+     "from": true
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "Premium Beer",
+     "price": 5.83,
+     "from": true
+    },
+    {
+     "section": "'RITAS & MORE",
+     "name": "Wine",
+     "price": 8.48,
+     "from": true
+    }
+   ]
+  }
+ ]
+}

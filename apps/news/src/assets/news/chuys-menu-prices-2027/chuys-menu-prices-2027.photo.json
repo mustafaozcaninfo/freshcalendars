@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:b5cc516c-069a-4ff0-87b5-9fd4faf5f01a",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Chicken enchilada with rice and beans - Massachusetts",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=132326152",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/0/00/Chicken_enchilada_with_rice_and_beans_-_Massachusetts.jpg",
+  "width": 3378,
+  "height": 2224,
+  "license": "CC0 1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+  "thumb": "https://api.openverse.org/v1/images/b5cc516c-069a-4ff0-87b5-9fd4faf5f01a/thumb/",
+  "author": "Daderot",
+  "authorUrl": "https://commons.wikimedia.org/wiki/User:Daderot",
+  "ok": true,
+  "slug": "chuys-menu-prices-2027",
+  "fetchedAt": "2026-12-29T13:51:08.296Z",
+  "original": "3378×2224",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: Daderot / wikimedia, cropped, edited",
+  "overlay": true
+}
