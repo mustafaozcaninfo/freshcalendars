@@ -68,7 +68,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/april-calendars.html"
     label: "April 2027 printable calendar"
-related: [south-carolina-property-tax-due-january-15-2027-penalty-dates, la-county-property-tax-due-dates-2026-27-december-10, alameda-county-property-tax-december-10-2026]
+related: [south-carolina-property-tax-due-january-15-2027-penalty-dates, la-county-property-tax-due-dates-2026-27-december-10, kentucky-motor-vehicle-fees-january-1-2027]
 downloads:
   - group: "Kentucky Property Tax 2026 printables"
     title: "Kentucky Property Tax 2026: Lexington and Louisville Dates"

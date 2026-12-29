@@ -61,7 +61,7 @@ internalLinks:
     label: "Printable school calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [sat-act-test-dates-2026-27-registration-deadlines, early-decision-release-dates-2026-stanford-mit-notre-dame, save-plan-deadline-2027-switch-repayment-plan-rap]
+related: [sat-act-test-dates-2026-27-registration-deadlines, early-decision-release-dates-2026-stanford-mit-notre-dame, cal-grant-deadline-march-2-2027]
 draft: false
 faq:
   - q: "When did the 2027-28 FAFSA open?"
