@@ -24,6 +24,10 @@ faq:
     a: "No. Each puts 13 weeks in every quarter, so only the period boundaries inside a quarter move."
   - q: "Can a company start its 2027 year on a different day?"
     a: "Yes, a company chooses its own start day and closing rule. These dates hold only for the Sunday-nearest-Jan. 1 rule, so check your company's own fiscal calendar."
+sources:
+  - title: "Leap Years"
+    url: "https://aa.usno.navy.mil/faq/leap_years"
+    publisher: "U.S. Naval Observatory"
 internalLinks:
   - href: "/guides/fiscal-year-calendar.html"
     label: "Fiscal year calendar guide"
@@ -97,7 +101,7 @@ The 4-5-4 dates above begin in January. The National Retail Federation (NRF) pub
 
 ## 2027 quarter end dates in each pattern
 
-Thirteen periods do not divide into four equal quarters. Each 13-week quarter end lands inside a four-week period.
+Thirteen periods do not divide into four equal quarters. The first three 13-week quarter ends land inside a four-week period, and only year end matches a period end.
 
 | Quarter end | Date (Sat.) | Week | 4-4-5, 4-5-4, 5-4-4 | 13-period version |
 |---|---|---|---|---|

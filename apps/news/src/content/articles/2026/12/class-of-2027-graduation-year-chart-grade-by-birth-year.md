@@ -23,6 +23,10 @@ faq:
     a: "2039. That child is in kindergarten during 2026-27 and has 12 more grades to complete."
   - q: "When does the Class of 2027 finish college?"
     a: "In 2031 for a four-year degree started in fall 2027 and finished on time."
+sources:
+  - title: "Leap Years"
+    url: "https://aa.usno.navy.mil/faq/leap_years"
+    publisher: "U.S. Naval Observatory"
 internalLinks:
   - href: "/printable-school-calendar.html"
     label: "Printable school calendar"

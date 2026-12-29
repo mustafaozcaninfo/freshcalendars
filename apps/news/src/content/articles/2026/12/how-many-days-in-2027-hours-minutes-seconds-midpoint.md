@@ -19,6 +19,10 @@ faq:
     a: "No. The hour skipped on March 14 comes back on Nov. 7, so a clock-time year in most of the US still totals 8,760 hours."
   - q: "When does the 2027 calendar repeat?"
     a: "In 2038, the next common year that starts on a Friday, by our computation."
+sources:
+  - title: "Leap Years"
+    url: "https://aa.usno.navy.mil/faq/leap_years"
+    publisher: "U.S. Naval Observatory"
 internalLinks:
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"

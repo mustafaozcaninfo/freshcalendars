@@ -63,7 +63,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [count-days-between-dates-excel-google-sheets, what-is-a-leap-year, how-old-in-2027-age-chart-by-birth-year]
+related: [count-days-between-dates-excel-google-sheets, generation-years-chart-2027-ages-gen-z-millennials-gen-x-boomers, how-old-in-2027-age-chart-by-birth-year]
 draft: false
 assets:
   overlay: true

@@ -26,6 +26,10 @@ faq:
     a: "12 minutes, because 0.2 times 60 is 12."
   - q: "What is 41.2 hours in hours and minutes?"
     a: "41 hours 12 minutes. Multiply 0.2 by 60 and keep the 41."
+sources:
+  - title: "SI Units - Time"
+    url: "https://www.nist.gov/pml/owm/si-units-time"
+    publisher: "National Institute of Standards and Technology"
 internalLinks:
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"

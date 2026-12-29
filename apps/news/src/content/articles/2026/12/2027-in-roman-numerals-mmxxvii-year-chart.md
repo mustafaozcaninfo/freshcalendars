@@ -26,6 +26,10 @@ faq:
     a: "XII.XXXI.MMXXVII with the month first, or XXXI.XII.MMXXVII with the day first."
   - q: "Does MMXXVII use any subtraction?"
     a: "No. Its letters never rise from left to right, so all seven are added."
+sources:
+  - title: "Leap Years"
+    url: "https://aa.usno.navy.mil/faq/leap_years"
+    publisher: "U.S. Naval Observatory"
 internalLinks:
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"

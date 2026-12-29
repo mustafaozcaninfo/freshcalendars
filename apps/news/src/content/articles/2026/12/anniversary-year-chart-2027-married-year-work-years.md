@@ -26,6 +26,10 @@ faq:
     a: "1977. The golden anniversary is the 50th."
   - q: "Will my anniversary fall on the same weekday as my wedding?"
     a: "It will for any date if you married in 1965, 1971, 1982, 1993, 1999, 2010 or 2021, because those years share the 2027 calendar."
+sources:
+  - title: "Leap Years"
+    url: "https://aa.usno.navy.mil/faq/leap_years"
+    publisher: "U.S. Naval Observatory"
 internalLinks:
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"

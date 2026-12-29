@@ -19,6 +19,10 @@ faq:
     a: "2027 is not a leap year, so it has no Feb. 29. Which day counts legally depends on the jurisdiction."
   - q: "Will my 2027 birthday be on a weekend?"
     a: "Take the weekday it had in 2026 and move one day forward. A Friday birthday in 2026 lands on Saturday in 2027, and a Saturday one lands on Sunday."
+sources:
+  - title: "Leap Years"
+    url: "https://aa.usno.navy.mil/faq/leap_years"
+    publisher: "U.S. Naval Observatory"
 internalLinks:
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"

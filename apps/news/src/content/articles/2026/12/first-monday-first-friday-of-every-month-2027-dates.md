@@ -25,6 +25,10 @@ faq:
     a: "No. The second occurrence of any weekday lands from the 8th through the 14th of the month."
   - q: "Is the last Friday the same as the fourth Friday?"
     a: "Only in months with four Fridays. In January, April, July, October and December 2027 the last Friday is the fifth one."
+sources:
+  - title: "Leap Years"
+    url: "https://aa.usno.navy.mil/faq/leap_years"
+    publisher: "U.S. Naval Observatory"
 internalLinks:
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"

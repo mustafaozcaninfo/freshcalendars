@@ -25,6 +25,10 @@ faq:
     a: "Saturday, June 19, 2027."
   - q: "When will the 2027 weekdays repeat?"
     a: "2038 is the next year with the same calendar as 2027, so every date lands on the same weekday again."
+sources:
+  - title: "Leap Years"
+    url: "https://aa.usno.navy.mil/faq/leap_years"
+    publisher: "U.S. Naval Observatory"
 internalLinks:
   - href: "/when-is/christmas-day/"
     label: "When is Christmas Day?"

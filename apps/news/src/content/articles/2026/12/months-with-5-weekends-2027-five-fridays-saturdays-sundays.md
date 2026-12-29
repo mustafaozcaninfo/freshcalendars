@@ -26,6 +26,10 @@ faq:
     a: "December 2028. It starts on Friday, Dec. 1."
   - q: "Can February have five weekends?"
     a: "No. A month needs at least 29 days for any weekday to occur five times, so February 2027, with 28 days, has four of each."
+sources:
+  - title: "Leap Years"
+    url: "https://aa.usno.navy.mil/faq/leap_years"
+    publisher: "U.S. Naval Observatory"
 internalLinks:
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
