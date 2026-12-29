@@ -4,7 +4,7 @@ description: "New Year's Day 2027 is Friday, Jan. 1: Chase and Wells Fargo are c
 type: news
 publishedAt: "2026-10-30T15:49:00-04:00"
 featuredUntil: "2027-01-01T23:00:00-05:00"
-updatedAt: "2026-12-28T03:25:00-05:00"
+updatedAt: "2026-12-29T13:29:27-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["what's closed on new year's day 2027", "is mail delivered on new year's day", "stock market new year's eve 2026", "new year's eve 2026 closures"]
@@ -23,7 +23,7 @@ summary:
   - "New Year's Day is Friday, Jan. 1, 2027, a federal holiday per the Office of Personnel Management (OPM); December 31 is not one."
   - "The New York Stock Exchange (NYSE) trades a full day Dec. 31 and closes Jan. 1; the Securities Industry and Financial Markets Association (SIFMA) recommends a 2:00 p.m. Eastern Time (ET) early bond close Dec. 31."
   - "Chase and Wells Fargo list New Year's Day as a closed holiday, and the Bank of America branches we checked in New York, Los Angeles and Phoenix are closed Jan. 1."
-  - "Costco warehouses in the U.S. are closed on New Year's Day. Walmart lists regular hours both days, and Target says all stores are open Dec. 31 with hours that vary Jan. 1."
+  - "Costco warehouses in the U.S. are closed on New Year's Day. Walmart lists regular hours both days, and Target says all stores are open Dec. 31 with hours that vary Jan. 1. Trader Joe's and Aldi stores we checked are closed Jan. 1."
 internalLinks:
   - href: "/when-is/new-years-day/"
     label: "When is New Year's Day?"
@@ -120,6 +120,37 @@ sources:
   - title: "Walgreens Holiday Hub 2026"
     url: "https://corporate.walgreens.com/holiday-hub/"
     publisher: "Walgreens"
+  - title: "72nd & Broadway (542)"
+    url: "https://locations.traderjoes.com/ny/new-york/542/"
+    publisher: "Trader Joe's"
+    date: "2026-12-29"
+  - title: "South Burlington (527)"
+    url: "https://locations.traderjoes.com/vt/south-burlington/527/"
+    publisher: "Trader Joe's"
+    date: "2026-12-29"
+  - title: "ALDI in Rensselaer"
+    url: "https://www.aldi.us/store/aldi/pages/locator/l/ny/rensselaer/500-n-greenbush-rd/fe83"
+    publisher: "Aldi"
+    date: "2026-12-29"
+  - title: "ALDI in South Plainfield"
+    url: "https://www.aldi.us/store/aldi/pages/locator/l/nj/south-plainfield/907-oak-tree-ave/f388"
+    publisher: "Aldi"
+    date: "2026-12-29"
+  - title: "ALDI in Tampa"
+    url: "https://www.aldi.us/store/aldi/pages/locator/l/fl/tampa/2100-w-swann-ave/fn41"
+    publisher: "Aldi"
+    date: "2026-12-29"
+  - title: "CVS Pharmacy store locator"
+    url: "https://www.cvs.com/store-locator/cvs-pharmacy-locations"
+    publisher: "CVS Pharmacy"
+  - title: "Bryant Park | Whole Foods Market store page"
+    url: "https://www.wholefoodsmarket.com/stores/bryantpark"
+    publisher: "Whole Foods Market"
+    date: "2026-12-29"
+  - title: "Columbus Circle | Whole Foods Market store page"
+    url: "https://www.wholefoodsmarket.com/stores/columbuscircle"
+    publisher: "Whole Foods Market"
+    date: "2026-12-29"
 assets:
   overlay: true
   kicker: "New Year's Day 2027"
@@ -140,16 +171,18 @@ assets:
       - ["NYSE stock market", "Dec. 31: full trading day. Jan. 1: closed."]
       - ["Bond market (industry recommendation)", "Dec. 31: early close 2:00 p.m. ET recommended. Jan. 1: closed."]
       - ["Costco (U.S. warehouses)", "Jan. 1: closed. Dec. 31: not on the closure list."]
-      - ["Whole Foods Market", "Many stores open modified hours both days; check your store."]
+      - ["Whole Foods (9 stores we checked)", "Dec. 31: eight close 9 p.m., Bryant Park 3 p.m. Jan. 1: 9 a.m. to 8 p.m."]
       - ["Walgreens", "Both days: stores open regular hours; many pharmacies open, hours vary by location."]
       - ["Target", "Dec. 31: all stores open. Jan. 1: hours vary by location; use the Store Locator."]
       - ["Walmart", "Both days: stores open and close at their regular hours."]
-      - ["Kroger, CVS, Trader Joe's, Aldi", "Not yet announced; check the store locator."]
+      - ["Trader Joe's (stores we checked)", "Dec. 31: open until 5 p.m. Jan. 1: closed."]
+      - ["Aldi (3 stores we checked)", "Dec. 31: two close 7 p.m., Tampa store closed. Jan. 1: closed."]
+      - ["CVS (13 stores we checked)", "Dec. 31: varies by store. Jan. 1: 12 open 8 a.m. to 9 p.m., one 24 hours."]
       - ["Home Depot", "Dec. 31: closes 6 p.m. Jan. 1: 9 a.m. to 8 p.m."]
       - ["UPS", "Dec. 31: Air delivery only, no Ground. Jan. 1: Ground, Air, International closed. UPS Store: limited locations both days."]
-      - ["Lowe's, Starbucks", "Not yet announced; check the store locator."]
+      - ["Kroger, Lowe's, Starbucks", "Not yet announced; check the store locator."]
       - ["FedEx", "Not confirmed; check fedex.com for both days."]
-    note: "Source: Office of Personnel Management, U.S. Postal Service, Federal Reserve Board, NYSE, Securities Industry and Financial Markets Association, Costco, Whole Foods Market, Walgreens, Target, Walmart, The Home Depot, JPMorgan Chase Bank, Bank of America, Wells Fargo, Citi, U.S. Bank, Capital One, TD Bank, UPS."
+    note: "Source: Office of Personnel Management, U.S. Postal Service, Federal Reserve Board, NYSE, Securities Industry and Financial Markets Association, Costco, Whole Foods Market, Walgreens, Target, Walmart, The Home Depot, JPMorgan Chase Bank, Bank of America, Wells Fargo, Citi, U.S. Bank, Capital One, TD Bank, UPS; Trader Joe's, Aldi and CVS store pages."
     description: "One-page checklist of what is open and closed on New Year's Eve, Dec. 31, 2026, and New Year's Day, Jan. 1, 2027."
     alt: "Printable checklist of New Year's Eve and New Year's Day 2027 closures"
 downloads:
@@ -184,14 +217,16 @@ downloads:
 | NYSE stock market | Full trading day, no early close | Closed |
 | Bond market (industry association recommendation) | Early close, 2:00 p.m. ET | Closed |
 | Costco (U.S. warehouses) | Not on the closure list | Closed |
-| Whole Foods Market | Many stores open modified hours | Many stores open modified hours |
+| [Whole Foods Market](/news/is-whole-foods-open-new-years-day-2027-new-years-eve-hours/) | Eight of nine store pages read: close 9 p.m.; Bryant Park, New York: 3 p.m. | Nine store pages read: 9 a.m. to 8 p.m. |
 | Walgreens | Stores open regular hours; many pharmacies open, hours vary by location | Stores open regular hours; many pharmacies open, hours vary by location |
 | Target | All stores open | Store hours vary by location; check Target's Store Locator |
 | Walmart | Regular hours | Regular hours |
-| Kroger, CVS, Trader Joe's, Aldi | Not yet announced; check the store locator | Not yet announced; check the store locator |
+| [Trader Joe's](https://locations.traderjoes.com/ny/new-york/542/) | Store pages we checked: open until 5 p.m. | Store pages we checked: closed |
+| [Aldi](https://www.aldi.us/store/aldi/pages/locator/l/ny/rensselaer/500-n-greenbush-rd/fe83) | Two store pages we checked close at 7 p.m.; a Tampa store is closed | Closed at the 3 stores we checked |
+| [CVS](/news/is-cvs-open-new-years-day-2027-new-years-eve-hours/) | Hours vary by store | 12 of 13 store pages read: 8 a.m. to 9 p.m.; one Orlando store open 24 hours |
 | [Home Depot](/news/is-home-depot-open-new-years-day-2027-new-years-eve-hours/) | Closes 6 p.m. | Open 9 a.m. to 8 p.m. |
 | [UPS](https://assets.ups.com/adobe/assets/urn:aaid:aem:4756cbe3-c3b7-4bfb-a79e-1d285308dc2e/original/as/2026-holiday-operations-schedule-us-en.pdf) | Air and international Air delivery only; no Ground | Ground, Air and International closed |
-| Lowe's, Starbucks | Not yet announced; check the store locator | Not yet announced; check the store locator |
+| Kroger, Lowe's, Starbucks | Not yet announced; check the store locator | Not yet announced; check the store locator |
 | FedEx | Not confirmed; check fedex.com | Not confirmed; check fedex.com |
 
 A printable version of these rows, "New Year's Eve and Day 2027 closures," is in the downloads for this story.
@@ -224,8 +259,10 @@ Philadelphia closes Broad Street and detours buses for the [Mummers Parade 2027]
 
 ## Which stores are open on New Year's Day 2027?
 
-Costco's customer service page lists New Year's Day among the days its U.S. warehouses are closed; our [Costco holiday hours and closures](/news/costco-holiday-hours-closures-2026-2027/) story has the full list. Whole Foods Market says "many of our stores are open for modified hours on Thanksgiving, Christmas Eve, New Year's Eve and New Year's Day," so its hours depend on the store.
+Costco's customer service page lists New Year's Day among the days its U.S. warehouses are closed; our [Costco holiday hours and closures](/news/costco-holiday-hours-closures-2026-2027/) story has the full list. Nine Whole Foods Market store pages we read on Dec. 29 list 9 a.m. to 8 p.m. on Jan. 1. On Dec. 31, eight of them close at 9 p.m. and the Bryant Park store in New York at 3 p.m.
 
-[Walgreens](/news/is-walgreens-open-new-years-day-2027-new-years-eve-hours/) says in its 2026 Holiday Hub that stores are open regular hours on New Year's Eve and New Year's Day. Many pharmacies are open too, with hours that vary by location. Walmart's 2026 holiday hours page says its stores open and close at their regular hours on both Thursday, Dec. 31, 2026, and Friday, Jan. 1, 2027. Home Depot's 2026 holiday hours page lists New Year's Eve, Thursday, Dec. 31, with a 6 p.m. close and New Year's Day, Friday, Jan. 1, 2027, from 9 a.m. to 8 p.m.; it notes that times can vary by location. Target's 2026 holiday shopping fact sheet, updated Dec. 10, 2026, says all stores are open on New Year's Eve, Dec. 31, and that on New Year's Day, Jan. 1, store hours vary by location, with hours for any store in Target's Store Locator. Kroger, CVS, Trader Joe's, Aldi, Lowe's and Starbucks have not announced 2026-27 hours, so use each store locator closer to the date. We could not confirm FedEx's schedule for the two days, so check fedex.com. The same question for the previous holiday is answered in our [Christmas Eve and Christmas Day 2026 store hours](/news/christmas-eve-christmas-day-2026-store-hours/) story, and the federal calendar for the year is in [federal holidays 2027 and observed dates](/news/federal-holidays-2027-observed-dates-list/).
+All 13 Trader Joe's store pages we checked, from [New York](https://locations.traderjoes.com/ny/new-york/542/) to Seattle, show Dec. 31 open until 5 p.m. and Jan. 1 closed. Aldi store pages we checked in [South Plainfield, N.J.](https://www.aldi.us/store/aldi/pages/locator/l/nj/south-plainfield/907-oak-tree-ave/f388), [Rensselaer, N.Y.](https://www.aldi.us/store/aldi/pages/locator/l/ny/rensselaer/500-n-greenbush-rd/fe83), and [Tampa, Fla.](https://www.aldi.us/store/aldi/pages/locator/l/fl/tampa/2100-w-swann-ave/fn41), show closed on Jan. 1; on Dec. 31 the New Jersey store lists 8:30 a.m. to 7 p.m., the New York store 9 a.m. to 7 p.m., and the Tampa store is closed. At CVS, 12 of 13 store pages read Dec. 29 list 8 a.m. to 9 p.m. on Jan. 1 and one Orlando store is open 24 hours; Dec. 31 hours vary by store. These are samples, so check your own store.
+
+[Walgreens](/news/is-walgreens-open-new-years-day-2027-new-years-eve-hours/) says in its 2026 Holiday Hub that stores are open regular hours on New Year's Eve and New Year's Day. Many pharmacies are open too, with hours that vary by location. Walmart's 2026 holiday hours page says its stores open and close at their regular hours on both Thursday, Dec. 31, 2026, and Friday, Jan. 1, 2027. Home Depot's 2026 holiday hours page lists New Year's Eve, Thursday, Dec. 31, with a 6 p.m. close and New Year's Day, Friday, Jan. 1, 2027, from 9 a.m. to 8 p.m.; it notes that times can vary by location. Target's 2026 holiday shopping fact sheet, updated Dec. 10, 2026, says all stores are open on New Year's Eve, Dec. 31, and that on New Year's Day, Jan. 1, store hours vary by location, with hours for any store in Target's Store Locator. Kroger, Lowe's and Starbucks have not announced 2026-27 hours, so use each store locator closer to the date. We could not confirm FedEx's schedule for the two days, so check fedex.com. The same question for the previous holiday is answered in our [Christmas Eve and Christmas Day 2026 store hours](/news/christmas-eve-christmas-day-2026-store-hours/) story, and the federal calendar for the year is in [federal holidays 2027 and observed dates](/news/federal-holidays-2027-observed-dates-list/).
 
 Plan the first week of the year on our [January printable calendars](/january-calendars.html). For the New Year's Eve celebration itself, see our [Times Square ball drop](/news/times-square-ball-drop-2026-time-how-to-watch-time-zones/) guide, with the time and how to watch.
