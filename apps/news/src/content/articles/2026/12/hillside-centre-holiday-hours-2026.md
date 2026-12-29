@@ -1,12 +1,12 @@
 ---
 title: "Hillside Centre Holiday Hours 2026: Open New Year's Day 11 to 5"
-description: "Hillside Centre in Victoria is closed Dec. 25, open Boxing Day 10 a.m. to 5 p.m. and New Year's Day 11 to 5. Day-by-day table and a free printable."
+description: "Hillside Centre in Victoria is open Jan. 1, 11 a.m. to 5 p.m., and Dec. 31, 10 a.m. to 5 p.m. Plus the 17 stores with their own hours to call."
 type: news
 publishedAt: "2026-12-12T06:20:00-05:00"
-updatedAt: "2026-12-12T06:20:00-05:00"
+updatedAt: "2026-12-29T01:27:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
-keywords: ["hillside centre holiday hours 2026", "hillside mall boxing day hours", "hillside centre victoria christmas hours", "hillside centre new year's day hours"]
+keywords: ["hillside centre holiday hours 2026", "hillside mall boxing day hours", "hillside centre victoria christmas hours", "hillside centre new year's day hours", "hillside mall hours"]
 dateline: "Victoria, B.C."
 assets:
   overlay: true
@@ -19,7 +19,7 @@ assets:
     group: hillside-centre-holiday-hours-2026
     title: "Hillside Centre Holiday Hours 2026: Dec. 20 to Jan. 3"
     subtitle: "Posted holiday hours plus the regular hours that apply on the other days"
-    note: "Source: Hillside Centre, Hours page (read Dec. 12, 2026). Retailers can have their own hours. Weekdays are computed; regular-hours rows are the weekly schedule."
+    note: "Source: Hillside Centre, Hours page (read Dec. 29, 2026). Retailers can have their own hours. Weekdays are computed; regular-hours rows are the weekly schedule."
     description: "One-page Hillside Centre holiday hours card for 2026: Dec. 20 to Jan. 3 with Christmas Eve, Boxing Day and New Year's times and space for your store."
     alt: "Printable Hillside Centre holiday hours 2026 table: Christmas Eve, closed Dec. 25, Boxing Day Dec. 26, New Year's Eve, New Year's Day"
     data:
@@ -33,13 +33,13 @@ assets:
           quote: "Sundays Dec. 13 & 20 10:00 AM – 5:00 PM"
         - cells: { date: "Mon., Dec. 21", hours: "10 a.m. to 9 p.m.", tag: "Holiday hours" }
           src: 1
-          quote: "Monday Dec. 21 – Thursday Dec. 23 10:00 AM – 9:00 PM"
+          quote: "Monday Dec. 21 – Wednesday Dec. 23 10:00 AM – 9:00 PM"
         - cells: { date: "Tue., Dec. 22", hours: "10 a.m. to 9 p.m.", tag: "Holiday hours" }
           src: 1
-          quote: "Monday Dec. 21 – Thursday Dec. 23 10:00 AM – 9:00 PM"
+          quote: "Monday Dec. 21 – Wednesday Dec. 23 10:00 AM – 9:00 PM"
         - cells: { date: "Wed., Dec. 23", hours: "10 a.m. to 9 p.m.", tag: "Holiday hours" }
           src: 1
-          quote: "Monday Dec. 21 – Thursday Dec. 23 10:00 AM – 9:00 PM"
+          quote: "Monday Dec. 21 – Wednesday Dec. 23 10:00 AM – 9:00 PM"
         - cells: { date: "Thu., Dec. 24", hours: "10 a.m. to 5 p.m.", tag: "Christmas Eve" }
           src: 1
           quote: "Thursday December 24 – Christmas Eve 10:00 AM – 5:00 PM"
@@ -86,27 +86,25 @@ hero:
     author: "DXR"
     authorUrl: "https://commons.wikimedia.org/wiki/User:DXR"
 summary:
-  - "Hillside Centre in Victoria, B.C., is closed Friday, Dec. 25, 2026, and open Saturday, Dec. 26, Boxing Day, from 10 a.m. to 5 p.m., with an optional 8 a.m. opening."
-  - "New Year's Day, Friday, Jan. 1, 2027, runs 11 a.m. to 5 p.m.; Christmas Eve and New Year's Eve both run 10 a.m. to 5 p.m."
-  - "From Monday, Dec. 7, holiday hours are 10 a.m. to 9 p.m. Monday to Saturday through Dec. 23, with Sundays Dec. 13 and 20 at 10 a.m. to 5 p.m."
+  - "New Year's Day, Friday, Jan. 1, 2027, runs 11 a.m. to 5 p.m. at Hillside Centre in Victoria, B.C.; New Year's Eve, Thursday, Dec. 31, runs 10 a.m. to 5 p.m."
+  - "Dec. 29 and 30 and Jan. 2 and 3 have no special rows, so the regular weekly schedule applies."
+  - "The Hours page names 17 retailer exceptions without giving their hours, so call a listed store before you go."
 faq:
-  - q: "Is Hillside Centre open on Boxing Day 2026?"
-    a: "Yes. The centre lists Saturday, Dec. 26, as 10 a.m. to 5 p.m., with an optional 8 a.m. opening."
-  - q: "What does the optional 8 a.m. opening mean at Hillside Centre?"
-    a: "The Hours page says only \"Optional 8:00 AM Opening\" for Boxing Day. It does not say which stores use it, so confirm with the store."
+  - q: "Is Hillside Centre open on New Year's Day 2027?"
+    a: "Yes. A regular Friday runs 10 a.m. to 9 p.m., so on Jan. 1 the centre opens an hour later and closes four hours earlier."
+  - q: "What time does Hillside Centre close on New Year's Eve 2026?"
+    a: "At 5 p.m. on Thursday, Dec. 31, four hours before the regular 9 p.m. Thursday closing."
   - q: "Do all stores at Hillside Centre keep the centre's hours?"
-    a: "No. The Hours page lists retailer exceptions to shopping centre hours, with each store's own hours and phone number."
+    a: "Not necessarily. The Hours page lists 17 retailer exceptions to shopping centre hours by store name and phone number, without their hours."
+  - q: "Does the Hillside food court have holiday hours?"
+    a: "The Hours page gives weekly food court hours and no separate holiday hours for it."
   - q: "What are Hillside Centre's regular hours?"
     a: "Monday to Wednesday 10 a.m. to 6 p.m., Thursday and Friday 10 a.m. to 9 p.m., Saturday 10 a.m. to 6 p.m., and Sunday and statutory holidays 11 a.m. to 5 p.m."
 sources:
   - title: "Hours - Hillside Centre | Victoria, BC"
     url: "https://hillsidecentre.com/hours"
     publisher: "Hillside Centre"
-    date: "2026-12-12"
-  - title: "Contact - Hillside Centre"
-    url: "https://hillsidecentre.com/contact"
-    publisher: "Hillside Centre"
-    date: "2026-12-12"
+    date: "2026-12-29"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -133,23 +131,12 @@ downloads:
 draft: false
 ---
 
-**Hillside Centre in Victoria, British Columbia (B.C.), is open Boxing Day, Saturday, Dec. 26, 2026, from 10 a.m. to 5 p.m. and on New Year's Day, Friday, Jan. 1, 2027, from 11 a.m. to 5 p.m., and closed only on Christmas Day, according to its Hours page (read Dec. 12, 2026).** Boxing Day has an optional 8 a.m. opening. Christmas Eve and New Year's Eve run 10 a.m. to 5 p.m.
+**Hillside Centre in Victoria, British Columbia (B.C.), is open New Year's Day, Friday, Jan. 1, 2027, from 11 a.m. to 5 p.m., and New Year's Eve, Thursday, Dec. 31, 2026, from 10 a.m. to 5 p.m., according to its Hours page (read Dec. 29, 2026).** The page also names 17 stores as exceptions to the centre's hours and gives a phone number for all but Walmart, whose printed number is incomplete.
 
-## Hillside Centre hours from Dec. 20 to Jan. 3
-
-Holiday hours started Monday, Dec. 7. The page gives 10 a.m. to 9 p.m. from Monday to Saturday through Dec. 23, and 10 a.m. to 5 p.m. on Sundays, Dec. 13 and 20. Rows marked "Regular hours" are not on the holiday list: they come from the weekly schedule (Monday to Wednesday 10 a.m. to 6 p.m., Thursday and Friday 10 a.m. to 9 p.m., Saturday 10 a.m. to 6 p.m., Sunday and statutory holidays 11 a.m. to 5 p.m.). Weekdays are computed.
+## Hillside Centre New Year hours, Dec. 29 to Jan. 3
 
 | Date | Centre hours | Label |
 |---|---|---|
-| Sun., Dec. 20 | 10 a.m. to 5 p.m. | Holiday hours |
-| Mon., Dec. 21 | 10 a.m. to 9 p.m. | Holiday hours |
-| Tue., Dec. 22 | 10 a.m. to 9 p.m. | Holiday hours |
-| Wed., Dec. 23 | 10 a.m. to 9 p.m. | Holiday hours |
-| Thu., Dec. 24 | 10 a.m. to 5 p.m. | Christmas Eve |
-| Fri., Dec. 25 | Closed | Christmas Day |
-| Sat., Dec. 26 | 10 a.m. to 5 p.m. (optional 8 a.m. opening) | Boxing Day |
-| Sun., Dec. 27 | 11 a.m. to 5 p.m. | Regular hours |
-| Mon., Dec. 28 | 10 a.m. to 6 p.m. | Regular hours |
 | Tue., Dec. 29 | 10 a.m. to 6 p.m. | Regular hours |
 | Wed., Dec. 30 | 10 a.m. to 6 p.m. | Regular hours |
 | Thu., Dec. 31 | 10 a.m. to 5 p.m. | New Year's Eve |
@@ -157,24 +144,52 @@ Holiday hours started Monday, Dec. 7. The page gives 10 a.m. to 9 p.m. from Mond
 | Sat., Jan. 2 | 10 a.m. to 6 p.m. | Regular hours |
 | Sun., Jan. 3 | 11 a.m. to 5 p.m. | Regular hours |
 
-## What are Hillside Centre's Boxing Day hours?
+Regular hours come from the weekly schedule: Monday to Wednesday 10 a.m. to 6 p.m., Thursday and Friday 10 a.m. to 9 p.m., Saturday 10 a.m. to 6 p.m., Sunday and statutory holidays 11 a.m. to 5 p.m. The [January 2027 calendar](/january-calendars.html) shows the dates after New Year's Day.
 
-The centre lists Saturday, Dec. 26, as 10 a.m. to 5 p.m. A regular Saturday is 10 a.m. to 6 p.m., so closing is an hour earlier. The page adds "Optional 8:00 AM Opening", which means some stores may open at 8 a.m.; it does not say all do. Mark the day on the [December 2026 calendar](/december-calendars.html).
+## Hillside Centre stores with their own hours
 
-## Is Hillside Centre open on New Year's Day?
+The Hours page heads a list "Retailer Exceptions to Shopping Centre Hours". It gives store names and phone numbers, with no hours, so call before you go on Dec. 31 or Jan. 1.
 
-Yes. Friday, Jan. 1, 2027, is listed as 11 a.m. to 5 p.m. A regular Friday runs 10 a.m. to 9 p.m., so the centre opens an hour later and closes four hours earlier. Saturday, Jan. 2, and Sunday, Jan. 3, have no special rows, so the regular hours apply. The [January 2027 calendar](/january-calendars.html) shows the dates around it.
+| Store | Phone |
+|---|---|
+| A&W | 250-595-5354 |
+| British Columbia Automobile Association (BCAA) | 250-414-8320 |
+| BC Liquor | 250-952-4033 |
+| Bella Moda | 250-595-0633 |
+| Bolen Books | 250-595-4232 |
+| Canadian Tire | 250-361-3152 |
+| Canadian Imperial Bank of Commerce (CIBC) | 250-356-4238 |
+| Dollarama | 250-592-7794 |
+| Hearing Life | 250-592-3469 |
+| Hillside Dental Centre | 250-592-8282 |
+| Marshalls | 250-595-5931 |
+| Scotiabank | 250-953-5560 |
+| Shoppers Drug Mart | 250-595-5111 |
+| Starbucks | 250-370-0776 |
+| Thrifty Foods | 250-370-9591 |
+| Tim Hortons | 250-595-8343 |
+| Walmart | Number on the page is incomplete |
 
-## Christmas Eve and New Year's Eve at Hillside Centre
+## Hillside food court hours
 
-Thursday, Dec. 24, and Thursday, Dec. 31, both run 10 a.m. to 5 p.m., four hours before the regular 9 p.m. Thursday closing. The centre is closed on Friday, Dec. 25.
+The food court is listed as Monday to Wednesday 10 a.m. to 6 p.m., Thursday and Friday 10 a.m. to 9 p.m., Saturday 10 a.m. to 6 p.m. and Sunday 11 a.m. to 5 p.m. The page gives no separate holiday hours for it.
 
-## Do stores at Hillside Centre keep the centre's hours?
+## Hillside Centre Christmas and Boxing Day hours, Dec. 20 to 28
 
-Not always. Below the schedule, the Hours page has a list headed "Retailer Exceptions to Shopping Centre Hours" with stores that set their own hours and give their own phone numbers. Check that list or call the store before you go. The centre's administration office is at 1644 Hillside Avenue #21, Victoria, British Columbia V8T 2C5, and the contact page says BentallGreenOak manages it.
+| Date | Centre hours |
+|---|---|
+| Sun., Dec. 20 | 10 a.m. to 5 p.m. |
+| Mon., Dec. 21, Tue., Dec. 22 and Wed., Dec. 23 | 10 a.m. to 9 p.m. |
+| Thu., Dec. 24 | 10 a.m. to 5 p.m. |
+| Fri., Dec. 25 | Closed |
+| Sat., Dec. 26 | 10 a.m. to 5 p.m. (optional 8 a.m. opening) |
+| Sun., Dec. 27 | 11 a.m. to 5 p.m. |
+| Mon., Dec. 28 | 10 a.m. to 6 p.m. |
+
+Christmas Day was the one closure on the holiday list. The Boxing Day row did not say which stores used the 8 a.m. opening. The [December 2026 calendar](/december-calendars.html) shows the month.
 
 For other British Columbia malls, see [Park Royal's holiday hours](/news/park-royal-holiday-hours-2026/), [Metropolis at Metrotown's holiday hours](/news/metropolis-at-metrotown-holiday-hours-2026/) and [Orchard Park's holiday hours](/news/orchard-park-holiday-hours-2026/) in Kelowna.
 
 ## Print the Hillside Centre holiday hours card
 
-The printable lists the 15 dates above with the centre's hours and a line to write your store's hours.
+The printable lists the 15 dates from Dec. 20 to Jan. 3 with the centre's hours and a line to write your store's hours.
