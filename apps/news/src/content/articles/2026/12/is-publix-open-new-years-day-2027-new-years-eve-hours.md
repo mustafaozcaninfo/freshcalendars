@@ -3,7 +3,7 @@ title: "Is Publix Open on New Year's Day 2027? New Year's Eve Close 9 p.m."
 description: "Publix stores close at 9 p.m. on Thu., Dec. 31, 2026, with adjusted hours on Jan. 1, 2027. Last year's Florida closing times and a free card."
 type: news
 publishedAt: "2026-12-14T06:20:00-05:00"
-updatedAt: "2026-12-26T11:23:00-05:00"
+updatedAt: "2026-12-29T13:29:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["is publix open on new years day 2027", "publix new years eve hours 2026", "what time does publix close on new years eve", "publix new years day hours"]
@@ -43,7 +43,7 @@ assets:
       unconfirmed:
         - { label: "New Year's Day 2027 closing time", why: "Publix says only that stores will have adjusted hours" }
         - { label: "Opening times on both days", why: "Not given in the Publix banner or Q&A" }
-        - { label: "Pharmacy, Publix Liquors and Instacart hours on those days", why: "Not on a Publix page or in the 2025 reports" }
+        - { label: "Pharmacy, Publix Liquors and Instacart hours on those days", why: "No 2026-27 hours posted. Last year, the Times-Union reported Florida liquor stores 10 a.m. to 9 p.m. on New Year's Eve" }
 hero:
   src: ../../../../assets/news/is-publix-open-new-years-day-2027-new-years-eve-hours/is-publix-open-new-years-day-2027-new-years-eve-hours.webp
   alt: "Publix supermarket in Palm Bay, Florida, seen across its parking lot, a file photo for is Publix open on New Year's Day 2027"
@@ -66,14 +66,14 @@ faq:
   - q: "Do Publix pharmacies keep their normal hours on New Year's Eve?"
     a: "Not confirmed. The Times-Union wrote in 2025 that Publix pharmacies usually are open from 9 a.m. to 9 p.m., but some sites may vary. No holiday pharmacy hours are posted for 2026-27."
   - q: "Is Publix Liquors open on New Year's Day 2027?"
-    a: "Publix has not said. The Q&A that lists the early closes does not mention Publix Liquors, so ask your store."
+    a: "No 2027 liquor store hours are posted. Last year, the Florida Times-Union reported Florida Publix Liquors stores open from 10 a.m. to 9 p.m. on New Year's Eve, and gave no separate New Year's Day liquor line. Ask your store."
   - q: "Will the 2026 closing times match last year's?"
     a: "On New Year's Eve, yes: Publix says all stores close at 9 p.m., the time reported for Florida stores in 2025. The New Year's Day 2027 closing time is not announced; the 7 p.m. close is a 2025 Florida report."
 sources:
   - title: "Publix Store Status | Publix Super Markets"
     url: "https://www.publix.com/status"
     publisher: "Publix Super Markets"
-    date: "2026-12-26"
+    date: "2026-12-29"
   - title: "Q&A - Newsroom | Publix Super Markets"
     url: "https://corporate.publix.com/Newsroom/q-and-a"
     publisher: "Publix Super Markets"
@@ -131,7 +131,11 @@ Both newsrooms agreed on 7 p.m. for New Year's Day 2026. FOX 35 wrote "Publix gr
 
 ## Publix pharmacy, Publix Liquors and delivery on New Year's
 
-Holiday pharmacy hours are not confirmed. The Times-Union wrote in 2025 that "Publix pharmacies usually are open from 9 a.m. to 9 p.m., but some sites may vary." That is a general line, not a holiday schedule. Publix Liquors and Instacart delivery hours on Dec. 31 and Jan. 1 are not on a Publix page or in the 2025 reports used here, so they are not confirmed.
+No 2026-27 holiday hours are posted for pharmacies or Publix Liquors. The Florida Times-Union wrote in 2025 that "Publix pharmacies usually are open from 9 a.m. to 9 p.m., but some sites may vary" and that they are also closed for Thanksgiving, Christmas and Easter. New Year's Day was not on last year's closed list, which is no promise for 2027.
+
+For last year's New Year's Eve, Wednesday, Dec. 31, 2025, the same article said Publix Liquors stores in Florida would open at 10 a.m. and close at 9 p.m. It gave no separate New Year's Day liquor line. Instacart delivery hours for Dec. 31 and Jan. 1 are not confirmed.
+
+To check with the company, the 2025 report gave Publix customer service as 800-242-1227, 9 a.m. to 6 p.m. ET Monday through Friday and 9 a.m. to noon Saturday.
 
 For other chains on the same two days, see [what is open on New Year's Eve and New Year's Day 2027](/news/whats-open-new-years-eve-new-years-day-2027/). Publix's holiday meal rule of ordering at least 48 hours ahead is in the [Publix Christmas dinner story](/news/publix-christmas-dinner-2026-holiday-meals-48-hours/).
 
