@@ -111,7 +111,7 @@ High Potential sits in the middle of a three-show night.
 
 | Show | Premiere type | Eastern and Pacific | Streaming |
 |---|---|---|---|
-| Will Trent | Season 5 premiere | 8 p.m. | Hulu, next day |
+| [Will Trent](/news/will-trent-season-5-premiere-january-5-2027-abc/) | Season 5 premiere | 8 p.m. | Hulu, next day |
 | High Potential | Season 3 premiere | 9 p.m. | Hulu, next day |
 | Surviving a Scandal | Series premiere | 10 p.m. | Disney+ and Hulu, next day |
 

@@ -127,7 +127,7 @@ Laughing Place lists these cast members:
 - Mya Lowe
 - Malik Watson
 
-ABC has not posted an episode count for the first season or a finale date. For the other winter debuts, including the rest of ABC's Wednesday, see the [midseason TV premiere dates for 2027](/news/midseason-tv-premiere-dates-2027-every-network-show/). NBC has its own early January launch with [The Rockford Files on Jan. 2](/news/rockford-files-nbc-premiere-january-2-8pm-et-then-thursdays/).
+ABC has not posted an episode count for the first season or a finale date. Earlier in the evening, at 8 p.m. ET, ABC has a [two-episode Shifting Gears season 3 premiere](/news/shifting-gears-season-3-premiere-january-6-2027-abc/). For the other winter debuts, including the rest of ABC's Wednesday, see the [midseason TV premiere dates for 2027](/news/midseason-tv-premiere-dates-2027-every-network-show/). NBC has its own early January launch with [The Rockford Files on Jan. 2](/news/rockford-files-nbc-premiere-january-2-8pm-et-then-thursdays/).
 
 ## Print The Rookie: North watch schedule
 
