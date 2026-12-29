@@ -1,0 +1,420 @@
+{
+ "chain": "Blacklock",
+ "currency": "GBP",
+ "readings": [
+  {
+   "date": "2026-12-29",
+   "restaurant": "Blacklock Soho",
+   "source": "https://theblacklock.com/wp-content/uploads/2021/10/SOHO_WEB_NOV_2026.pdf",
+   "items": [
+    {
+     "name": "Pre-chop bites (each)",
+     "price": 2,
+     "kcal": null
+    },
+    {
+     "name": "Mushrooms on Toast",
+     "price": 8,
+     "kcal": null
+    },
+    {
+     "name": "Pig's Head on Toast",
+     "price": 9,
+     "kcal": null
+    },
+    {
+     "name": "Crayfish Cocktail",
+     "price": 11,
+     "kcal": null
+    },
+    {
+     "name": "Chops (per chop)",
+     "price": 8,
+     "kcal": null
+    },
+    {
+     "name": "Rump Cap",
+     "price": 20,
+     "kcal": null
+    },
+    {
+     "name": "Sirloin",
+     "price": 22,
+     "kcal": null
+    },
+    {
+     "name": "Sixth Rib-eye",
+     "price": 24,
+     "kcal": null
+    },
+    {
+     "name": "Blacklock Fillet",
+     "price": 25,
+     "kcal": null
+    },
+    {
+     "name": "Bone in Sirloin (per 100g)",
+     "price": 10,
+     "kcal": null
+    },
+    {
+     "name": "Prime Rib (per 100g)",
+     "price": 11,
+     "kcal": null
+    },
+    {
+     "name": "Porterhouse (per 100g)",
+     "price": 11,
+     "kcal": null
+    },
+    {
+     "name": "All In (per person)",
+     "price": 28,
+     "kcal": null
+    },
+    {
+     "name": "Blacklock Burger",
+     "price": 14,
+     "kcal": null
+    },
+    {
+     "name": "Steak and Stout Pie",
+     "price": 14,
+     "kcal": null
+    },
+    {
+     "name": "Barbecued Cauliflower Chop",
+     "price": 14,
+     "kcal": null
+    },
+    {
+     "name": "The Caesar",
+     "price": 12,
+     "kcal": null
+    },
+    {
+     "name": "The Steak Caesar",
+     "price": 20,
+     "kcal": null
+    },
+    {
+     "name": "Steak Sarnie",
+     "price": 15,
+     "kcal": null
+    },
+    {
+     "name": "Sides (each)",
+     "price": 5,
+     "kcal": null
+    },
+    {
+     "name": "Chilli Hollandaise, Green Sauce or Bearnaise",
+     "price": 2,
+     "kcal": null
+    },
+    {
+     "name": "Blacklock Gravy or Chop Sauce",
+     "price": 3,
+     "kcal": null
+    },
+    {
+     "name": "Bread & Gravy",
+     "price": 4,
+     "kcal": null
+    },
+    {
+     "name": "Garlic Bone Marrow",
+     "price": 5,
+     "kcal": null
+    },
+    {
+     "name": "Chophouse Martini",
+     "price": 11,
+     "kcal": null
+    },
+    {
+     "name": "Christmas Chateau (per 100g)",
+     "price": 13,
+     "kcal": null
+    },
+    {
+     "name": "Pigs in Blankets",
+     "price": 8,
+     "kcal": null
+    },
+    {
+     "name": "Sunday: 55 Day Aged Beef Rump",
+     "price": 27,
+     "kcal": null
+    },
+    {
+     "name": "Sunday: 28 Day Aged Lamb Leg",
+     "price": 26,
+     "kcal": null
+    },
+    {
+     "name": "Sunday: 21 Day Aged Pork Loin",
+     "price": 25,
+     "kcal": null
+    },
+    {
+     "name": "Sunday: Barbecued Cauliflower Chop",
+     "price": 18,
+     "kcal": null
+    },
+    {
+     "name": "Sunday: All In (per person)",
+     "price": 28,
+     "kcal": null
+    },
+    {
+     "name": "Sunday: Pigs in Blankets",
+     "price": 8,
+     "kcal": null
+    },
+    {
+     "name": "Sunday: Cauliflower & Four Cheeses",
+     "price": 6,
+     "kcal": null
+    },
+    {
+     "name": "Sunday: Creamed Spinach",
+     "price": 5,
+     "kcal": null
+    },
+    {
+     "name": "Sunday: Extra Trimmings",
+     "price": 5,
+     "kcal": null
+    },
+    {
+     "name": "Denver",
+     "price": 16,
+     "kcal": null
+    },
+    {
+     "name": "Bavette",
+     "price": 18,
+     "kcal": null
+    },
+    {
+     "name": "Sunday: Sirloin Special (per person)",
+     "price": 33,
+     "kcal": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "restaurant": "Blacklock Birmingham",
+   "source": "https://theblacklock.com/wp-content/uploads/2026/04/BIRM_WEB_NOV_2026.pdf",
+   "items": [
+    {
+     "name": "Pre-chop bites (each)",
+     "price": 2,
+     "kcal": null
+    },
+    {
+     "name": "Mushrooms on Toast",
+     "price": 8,
+     "kcal": null
+    },
+    {
+     "name": "Pig's Head on Toast",
+     "price": 9,
+     "kcal": null
+    },
+    {
+     "name": "Crayfish Cocktail",
+     "price": 11,
+     "kcal": null
+    },
+    {
+     "name": "Chops (per chop)",
+     "price": 8,
+     "kcal": null
+    },
+    {
+     "name": "Rump Cap",
+     "price": 20,
+     "kcal": null
+    },
+    {
+     "name": "Sirloin",
+     "price": 22,
+     "kcal": null
+    },
+    {
+     "name": "Sixth Rib-eye",
+     "price": 24,
+     "kcal": null
+    },
+    {
+     "name": "Blacklock Fillet",
+     "price": 25,
+     "kcal": null
+    },
+    {
+     "name": "Bone in Sirloin (per 100g)",
+     "price": 10,
+     "kcal": null
+    },
+    {
+     "name": "Prime Rib (per 100g)",
+     "price": 11,
+     "kcal": null
+    },
+    {
+     "name": "Porterhouse (per 100g)",
+     "price": 11,
+     "kcal": null
+    },
+    {
+     "name": "All In (per person)",
+     "price": 28,
+     "kcal": null
+    },
+    {
+     "name": "Blacklock Burger",
+     "price": 14,
+     "kcal": null
+    },
+    {
+     "name": "Steak and Stout Pie",
+     "price": 14,
+     "kcal": null
+    },
+    {
+     "name": "Barbecued Cauliflower Chop",
+     "price": 14,
+     "kcal": null
+    },
+    {
+     "name": "The Caesar",
+     "price": 12,
+     "kcal": null
+    },
+    {
+     "name": "The Steak Caesar",
+     "price": 20,
+     "kcal": null
+    },
+    {
+     "name": "Steak Sarnie",
+     "price": 15,
+     "kcal": null
+    },
+    {
+     "name": "Sides (each)",
+     "price": 5,
+     "kcal": null
+    },
+    {
+     "name": "Chilli Hollandaise, Green Sauce or Bearnaise",
+     "price": 2,
+     "kcal": null
+    },
+    {
+     "name": "Blacklock Gravy or Chop Sauce",
+     "price": 3,
+     "kcal": null
+    },
+    {
+     "name": "Bread & Gravy",
+     "price": 4,
+     "kcal": null
+    },
+    {
+     "name": "Garlic Bone Marrow",
+     "price": 5,
+     "kcal": null
+    },
+    {
+     "name": "Chophouse Martini",
+     "price": 11,
+     "kcal": null
+    },
+    {
+     "name": "Christmas Chateau (per 100g)",
+     "price": 13,
+     "kcal": null
+    },
+    {
+     "name": "Pigs in Blankets",
+     "price": 8,
+     "kcal": null
+    },
+    {
+     "name": "Sunday: 55 Day Aged Beef Rump",
+     "price": 27,
+     "kcal": null
+    },
+    {
+     "name": "Sunday: 28 Day Aged Lamb Leg",
+     "price": 26,
+     "kcal": null
+    },
+    {
+     "name": "Sunday: 21 Day Aged Pork Loin",
+     "price": 25,
+     "kcal": null
+    },
+    {
+     "name": "Sunday: Barbecued Cauliflower Chop",
+     "price": 18,
+     "kcal": null
+    },
+    {
+     "name": "Sunday: All In (per person)",
+     "price": 28,
+     "kcal": null
+    },
+    {
+     "name": "Sunday: Pigs in Blankets",
+     "price": 8,
+     "kcal": null
+    },
+    {
+     "name": "Sunday: Cauliflower & Four Cheeses",
+     "price": 6,
+     "kcal": null
+    },
+    {
+     "name": "Sunday: Creamed Spinach",
+     "price": 5,
+     "kcal": null
+    },
+    {
+     "name": "Sunday: Extra Trimmings",
+     "price": 5,
+     "kcal": null
+    },
+    {
+     "name": "Denver",
+     "price": 17,
+     "kcal": null
+    },
+    {
+     "name": "Bavette",
+     "price": 15,
+     "kcal": null
+    },
+    {
+     "name": "Smoked Beef Ribs",
+     "price": 10,
+     "kcal": null
+    },
+    {
+     "name": "Lamb Rump (per 100g)",
+     "price": 9,
+     "kcal": null
+    },
+    {
+     "name": "Day Boat Cornish Monkfish",
+     "price": 24,
+     "kcal": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,728 @@
+{
+ "chain": "Hawksmoor",
+ "currency": "GBP",
+ "readings": [
+  {
+   "date": "2026-12-29",
+   "restaurant": "Hawksmoor Seven Dials",
+   "source": "https://thehawksmoor.com/locations/seven-dials/food/menu/",
+   "sources": [
+    "https://thehawksmoor.com/locations/seven-dials/food/menu/"
+   ],
+   "items": [
+    {
+     "section": "Oysters",
+     "name": "Jersey Rock oysters x3",
+     "price": 12.0,
+     "kcal": null
+    },
+    {
+     "section": "Oysters",
+     "name": "Jersey Rock oysters x6",
+     "price": 24.0,
+     "kcal": null
+    },
+    {
+     "section": "Oysters",
+     "name": "Jersey Rock oysters x12",
+     "price": 48.0,
+     "kcal": null
+    },
+    {
+     "section": "Oysters",
+     "name": "Scotch bonnet mignonette x3",
+     "price": 12.75,
+     "kcal": null
+    },
+    {
+     "section": "Oysters",
+     "name": "Scotch bonnet mignonette x6",
+     "price": 25.5,
+     "kcal": null
+    },
+    {
+     "section": "Oysters",
+     "name": "Scotch bonnet mignonette x12",
+     "price": 51.0,
+     "kcal": null
+    },
+    {
+     "section": "Starters",
+     "name": "Charcoal-roasted scallops",
+     "price": 21.5,
+     "kcal": null
+    },
+    {
+     "section": "Starters",
+     "name": "Hawksmoor smoked salmon",
+     "price": 16.0,
+     "kcal": null
+    },
+    {
+     "section": "Starters",
+     "name": "Dozen shell-on prawns",
+     "price": 14.0,
+     "kcal": null
+    },
+    {
+     "section": "Starters",
+     "name": "Devon crab on toast",
+     "price": 19.5,
+     "kcal": null
+    },
+    {
+     "section": "Starters",
+     "name": "Half native lobster (per 100g)",
+     "price": 10.7,
+     "kcal": null
+    },
+    {
+     "section": "Starters",
+     "name": "Potted beef & bacon",
+     "price": 12.0,
+     "kcal": null
+    },
+    {
+     "section": "Starters",
+     "name": "Fillet carpaccio",
+     "price": 16.0,
+     "kcal": null
+    },
+    {
+     "section": "Starters",
+     "name": "Old Spot belly ribs",
+     "price": 16.0,
+     "kcal": null
+    },
+    {
+     "section": "Starters",
+     "name": "Roasted bone marrow",
+     "price": 12.0,
+     "kcal": null
+    },
+    {
+     "section": "Starters",
+     "name": "Ash-baked beetroots",
+     "price": 9.5,
+     "kcal": null
+    },
+    {
+     "section": "Starters",
+     "name": "Hawksmoor Caesar salad (lower price)",
+     "price": 11.0,
+     "kcal": null
+    },
+    {
+     "section": "Starters",
+     "name": "Hawksmoor Caesar salad (higher price)",
+     "price": 14.5,
+     "kcal": null
+    },
+    {
+     "section": "Mains",
+     "name": "Monkfish (per 100g)",
+     "price": 14.7,
+     "kcal": null
+    },
+    {
+     "section": "Mains",
+     "name": "Charcoal-roasted hake",
+     "price": 21.0,
+     "kcal": null
+    },
+    {
+     "section": "Mains",
+     "name": "Cast-iron fillet steak",
+     "price": 39.0,
+     "kcal": null
+    },
+    {
+     "section": "Mains",
+     "name": "Whole native lobster (per 100g)",
+     "price": 10.7,
+     "kcal": null
+    },
+    {
+     "section": "Mains",
+     "name": "Charcoal chicken Ana Mari",
+     "price": 25.0,
+     "kcal": null
+    },
+    {
+     "section": "Mains",
+     "name": "Winslade Wellington",
+     "price": 26.0,
+     "kcal": null
+    },
+    {
+     "section": "Mains",
+     "name": "Charcoal-roasted cauliflower",
+     "price": 19.5,
+     "kcal": null
+    },
+    {
+     "section": "Longhorn Feast",
+     "name": "Longhorn Rib-eye (400g)",
+     "price": 56.0,
+     "kcal": null
+    },
+    {
+     "section": "Longhorn Feast",
+     "name": "Longhorn T-bone (per 100g)",
+     "price": 15.0,
+     "kcal": null
+    },
+    {
+     "section": "Longhorn Feast",
+     "name": "Longhorn Porterhouse (per 100g)",
+     "price": 16.0,
+     "kcal": null
+    },
+    {
+     "section": "Longhorn Feast",
+     "name": "Longhorn Prime Rib (per 100g)",
+     "price": 16.0,
+     "kcal": null
+    },
+    {
+     "section": "Large Cuts",
+     "name": "Chateaubriand (per 100g)",
+     "price": 16.5,
+     "kcal": null
+    },
+    {
+     "section": "Large Cuts",
+     "name": "Bone-in prime rib (per 100g)",
+     "price": 14.0,
+     "kcal": null
+    },
+    {
+     "section": "Large Cuts",
+     "name": "Porterhouse (per 100g)",
+     "price": 14.0,
+     "kcal": null
+    },
+    {
+     "section": "Large Cuts",
+     "name": "T-bone (per 100g)",
+     "price": 13.0,
+     "kcal": null
+    },
+    {
+     "section": "Steaks",
+     "name": "Fillet 275g",
+     "price": 46.0,
+     "kcal": null
+    },
+    {
+     "section": "Steaks",
+     "name": "Fillet 350g",
+     "price": 59.0,
+     "kcal": null
+    },
+    {
+     "section": "Steaks",
+     "name": "Rib-eye 350g",
+     "price": 45.0,
+     "kcal": null
+    },
+    {
+     "section": "Steaks",
+     "name": "Rib-eye 450g",
+     "price": 59.0,
+     "kcal": null
+    },
+    {
+     "section": "Steaks",
+     "name": "Sirloin (350g)",
+     "price": 44.0,
+     "kcal": null
+    },
+    {
+     "section": "Steaks",
+     "name": "Rump (275g)",
+     "price": 29.0,
+     "kcal": null
+    },
+    {
+     "section": "Steaks",
+     "name": "Chateaubriand for 2 (500g)",
+     "price": 80.0,
+     "kcal": null
+    },
+    {
+     "section": "Sauces",
+     "name": "Béarnaise, Peppercorn, Bone marrow gravy",
+     "price": 4.0,
+     "kcal": null
+    },
+    {
+     "section": "Sauces",
+     "name": "Anchovy hollandaise or Cornish Blue hollandaise",
+     "price": 4.0,
+     "kcal": null
+    },
+    {
+     "section": "Extras",
+     "name": "Grilled bone marrow",
+     "price": 6.5,
+     "kcal": null
+    },
+    {
+     "section": "Sides",
+     "name": "Beef dripping chips",
+     "price": 7.0,
+     "kcal": null
+    },
+    {
+     "section": "Sides",
+     "name": "Cows-in-blankets",
+     "price": 7.5,
+     "kcal": null
+    },
+    {
+     "section": "Sides",
+     "name": "Bone marrow stuffing",
+     "price": 8.0,
+     "kcal": null
+    },
+    {
+     "section": "Sides",
+     "name": "Buttered sprouts & chestnuts",
+     "price": 7.0,
+     "kcal": null
+    },
+    {
+     "section": "Sides",
+     "name": "Beef dripping fries",
+     "price": 7.0,
+     "kcal": null
+    },
+    {
+     "section": "Sides",
+     "name": "Buttered new potatoes",
+     "price": 6.5,
+     "kcal": null
+    },
+    {
+     "section": "Sides",
+     "name": "Mash & gravy",
+     "price": 6.5,
+     "kcal": null
+    },
+    {
+     "section": "Sides",
+     "name": "Tunworth mash",
+     "price": 8.0,
+     "kcal": null
+    },
+    {
+     "section": "Sides",
+     "name": "Baked sweet potato",
+     "price": 6.0,
+     "kcal": null
+    },
+    {
+     "section": "Sides",
+     "name": "Macaroni cheese",
+     "price": 8.0,
+     "kcal": null
+    },
+    {
+     "section": "Sides",
+     "name": "Garlic mushrooms",
+     "price": 6.5,
+     "kcal": null
+    },
+    {
+     "section": "Sides",
+     "name": "Creamed spinach",
+     "price": 7.5,
+     "kcal": null
+    },
+    {
+     "section": "Sides",
+     "name": "Spinach, lemon & garlic",
+     "price": 7.5,
+     "kcal": null
+    },
+    {
+     "section": "Sides",
+     "name": "Hawksmoor Caesar",
+     "price": 7.0,
+     "kcal": null
+    },
+    {
+     "section": "Sides",
+     "name": "English lettuce & herb salad",
+     "price": 6.0,
+     "kcal": null
+    },
+    {
+     "section": "Sides",
+     "name": "Toklas sourdough & butter",
+     "price": 5.0,
+     "kcal": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "restaurant": "Hawksmoor Liverpool",
+   "source": "https://thehawksmoor.com/locations/liverpool/food/menu/",
+   "sources": [
+    "https://thehawksmoor.com/locations/liverpool/food/menu/"
+   ],
+   "items": [
+    {
+     "section": "Oysters",
+     "name": "Jersey Rock oysters x3",
+     "price": 12.0,
+     "kcal": null
+    },
+    {
+     "section": "Oysters",
+     "name": "Jersey Rock oysters x6",
+     "price": 24.0,
+     "kcal": null
+    },
+    {
+     "section": "Oysters",
+     "name": "Jersey Rock oysters x12",
+     "price": 48.0,
+     "kcal": null
+    },
+    {
+     "section": "Oysters",
+     "name": "Vietnamese oysters x3",
+     "price": 12.75,
+     "kcal": null
+    },
+    {
+     "section": "Oysters",
+     "name": "Vietnamese oysters x6",
+     "price": 25.5,
+     "kcal": null
+    },
+    {
+     "section": "Oysters",
+     "name": "Vietnamese oysters x12",
+     "price": 51.0,
+     "kcal": null
+    },
+    {
+     "section": "Starters",
+     "name": "Charcoal-roasted scallops",
+     "price": 19.5,
+     "kcal": null
+    },
+    {
+     "section": "Starters",
+     "name": "Hawksmoor smoked salmon",
+     "price": 16.0,
+     "kcal": null
+    },
+    {
+     "section": "Starters",
+     "name": "Dozen shell-on prawns",
+     "price": 14.0,
+     "kcal": null
+    },
+    {
+     "section": "Starters",
+     "name": "Devon crab on toast",
+     "price": 17.0,
+     "kcal": null
+    },
+    {
+     "section": "Starters",
+     "name": "Potted beef & bacon",
+     "price": 11.0,
+     "kcal": null
+    },
+    {
+     "section": "Starters",
+     "name": "Fillet carpaccio",
+     "price": 15.0,
+     "kcal": null
+    },
+    {
+     "section": "Starters",
+     "name": "Roasted bone marrow",
+     "price": 12.0,
+     "kcal": null
+    },
+    {
+     "section": "Starters",
+     "name": "Old Spot belly ribs",
+     "price": 15.0,
+     "kcal": null
+    },
+    {
+     "section": "Starters",
+     "name": "Hawksmoor Caesar salad",
+     "price": 11.0,
+     "kcal": null
+    },
+    {
+     "section": "Starters",
+     "name": "Ash-baked beetroots",
+     "price": 9.0,
+     "kcal": null
+    },
+    {
+     "section": "Starters",
+     "name": "Half native lobster (per 100g)",
+     "price": 10.7,
+     "kcal": null
+    },
+    {
+     "section": "Longhorn Feast",
+     "name": "Longhorn Rib-eye (400g)",
+     "price": 56.0,
+     "kcal": null
+    },
+    {
+     "section": "Longhorn Feast",
+     "name": "Longhorn T-bone (per 100g)",
+     "price": 15.0,
+     "kcal": null
+    },
+    {
+     "section": "Longhorn Feast",
+     "name": "Longhorn Porterhouse (per 100g)",
+     "price": 16.0,
+     "kcal": null
+    },
+    {
+     "section": "Longhorn Feast",
+     "name": "Longhorn Prime Rib (per 100g)",
+     "price": 16.0,
+     "kcal": null
+    },
+    {
+     "section": "Large Cuts",
+     "name": "Chateaubriand (per 100g)",
+     "price": 16.5,
+     "kcal": null
+    },
+    {
+     "section": "Large Cuts",
+     "name": "Bone-in prime rib (per 100g)",
+     "price": 14.0,
+     "kcal": null
+    },
+    {
+     "section": "Large Cuts",
+     "name": "Porterhouse (per 100g)",
+     "price": 14.0,
+     "kcal": null
+    },
+    {
+     "section": "Large Cuts",
+     "name": "T-bone (per 100g)",
+     "price": 13.0,
+     "kcal": null
+    },
+    {
+     "section": "Steaks",
+     "name": "Fillet 275g",
+     "price": 42.0,
+     "kcal": null
+    },
+    {
+     "section": "Steaks",
+     "name": "Fillet 350g",
+     "price": 52.0,
+     "kcal": null
+    },
+    {
+     "section": "Steaks",
+     "name": "Rib-eye 350g",
+     "price": 41.0,
+     "kcal": null
+    },
+    {
+     "section": "Steaks",
+     "name": "Rib-eye 450g",
+     "price": 50.0,
+     "kcal": null
+    },
+    {
+     "section": "Steaks",
+     "name": "Sirloin (350g)",
+     "price": 38.0,
+     "kcal": null
+    },
+    {
+     "section": "Steaks",
+     "name": "Rump (275g)",
+     "price": 27.0,
+     "kcal": null
+    },
+    {
+     "section": "Sauces",
+     "name": "Béarnaise, Peppercorn, Bone marrow gravy",
+     "price": 4.0,
+     "kcal": null
+    },
+    {
+     "section": "Sauces",
+     "name": "Anchovy hollandaise or Cornish Blue hollandaise",
+     "price": 4.0,
+     "kcal": null
+    },
+    {
+     "section": "Mains",
+     "name": "Monkfish (per 100g)",
+     "price": 14.7,
+     "kcal": null
+    },
+    {
+     "section": "Mains",
+     "name": "Cast-iron fillet steak",
+     "price": 35.0,
+     "kcal": null
+    },
+    {
+     "section": "Mains",
+     "name": "Charcoal-roasted hake",
+     "price": 21.0,
+     "kcal": null
+    },
+    {
+     "section": "Mains",
+     "name": "Charcoal chicken Ana Mari",
+     "price": 23.0,
+     "kcal": null
+    },
+    {
+     "section": "Mains",
+     "name": "Whole native lobster (per 100g)",
+     "price": 10.7,
+     "kcal": null
+    },
+    {
+     "section": "Mains",
+     "name": "Winslade Wellington",
+     "price": 26.0,
+     "kcal": null
+    },
+    {
+     "section": "Mains",
+     "name": "Surf & Turf",
+     "price": 74.0,
+     "kcal": null
+    },
+    {
+     "section": "Mains",
+     "name": "Charcoal-roasted cauliflower",
+     "price": 19.5,
+     "kcal": null
+    },
+    {
+     "section": "Extras",
+     "name": "Grilled bone marrow",
+     "price": 6.5,
+     "kcal": null
+    },
+    {
+     "section": "Sides",
+     "name": "Beef dripping chips",
+     "price": 6.5,
+     "kcal": null
+    },
+    {
+     "section": "Sides",
+     "name": "Beef dripping fries",
+     "price": 6.5,
+     "kcal": null
+    },
+    {
+     "section": "Sides",
+     "name": "Cows-in-blankets",
+     "price": 7.5,
+     "kcal": null
+    },
+    {
+     "section": "Sides",
+     "name": "Bone marrow stuffing",
+     "price": 8.0,
+     "kcal": null
+    },
+    {
+     "section": "Sides",
+     "name": "Buttered sprouts & chestnuts",
+     "price": 7.0,
+     "kcal": null
+    },
+    {
+     "section": "Sides",
+     "name": "Buttered new potatoes",
+     "price": 6.5,
+     "kcal": null
+    },
+    {
+     "section": "Sides",
+     "name": "Mash & gravy",
+     "price": 6.5,
+     "kcal": null
+    },
+    {
+     "section": "Sides",
+     "name": "Garlic mushrooms",
+     "price": 6.5,
+     "kcal": null
+    },
+    {
+     "section": "Sides",
+     "name": "Tunworth mash",
+     "price": 7.0,
+     "kcal": null
+    },
+    {
+     "section": "Sides",
+     "name": "Baked sweet potato",
+     "price": 6.0,
+     "kcal": null
+    },
+    {
+     "section": "Sides",
+     "name": "Macaroni cheese",
+     "price": 7.5,
+     "kcal": null
+    },
+    {
+     "section": "Sides",
+     "name": "Spinach, lemon & garlic",
+     "price": 7.5,
+     "kcal": null
+    },
+    {
+     "section": "Sides",
+     "name": "Creamed spinach",
+     "price": 7.5,
+     "kcal": null
+    },
+    {
+     "section": "Sides",
+     "name": "Hawksmoor Caesar",
+     "price": 6.5,
+     "kcal": null
+    },
+    {
+     "section": "Sides",
+     "name": "English lettuce & herb salad",
+     "price": 5.5,
+     "kcal": null
+    },
+    {
+     "section": "Sides",
+     "name": "Platsville Bakehouse sourdough & butter",
+     "price": 4.0,
+     "kcal": null
+    }
+   ]
+  }
+ ]
+}

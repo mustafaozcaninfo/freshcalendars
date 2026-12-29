@@ -170,7 +170,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/uk-holidays/"
     label: "UK holidays calendar"
-related: [franco-manca-menu-prices-2027, wetherspoon-menu-prices-2027]
+related: [franco-manca-menu-prices-2027, wetherspoon-menu-prices-2027, hawksmoor-menu-prices-2027]
 downloads:
   - group: "Dishoom Menu Prices 2027 PDF printables"
     title: "Dishoom Menu Prices 2027 PDF"
