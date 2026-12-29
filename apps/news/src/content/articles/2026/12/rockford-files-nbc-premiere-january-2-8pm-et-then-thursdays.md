@@ -73,7 +73,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [nfl-saturday-games-january-2-2027-times-tv, golden-globes-oscars-2027-dates-nominations-how-to-watch-awards-calendar, critics-choice-awards-2027-date-how-to-watch]
+related: [nfl-saturday-games-january-2-2027-times-tv, golden-globes-oscars-2027-dates-nominations-how-to-watch-awards-calendar, one-chicago-winter-premiere-january-6-2027-nbc]
 downloads:
   - group: "The Rockford Files 2027 Watch Schedule printables"
     title: "The Rockford Files 2027 Watch Schedule"
