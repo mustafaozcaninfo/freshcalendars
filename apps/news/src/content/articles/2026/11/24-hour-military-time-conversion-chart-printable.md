@@ -46,7 +46,7 @@ internalLinks:
     label: "Printable weekly calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [is-12-noon-am-or-pm-midnight, what-is-iso-8601, new-years-countdown-2027-midnight-every-time-zone]
+related: [is-12-noon-am-or-pm-midnight, minutes-to-decimal-hours-conversion-chart-timesheet, new-years-countdown-2027-midnight-every-time-zone]
 downloads:
   - group: "24-Hour Time Conversion Chart printables"
     title: "24-Hour Time Conversion Chart, 2026"

@@ -42,6 +42,7 @@ import { buildNewYearsEvePrintablesDownloads } from "./newYearsEvePrintables.js"
 import { buildShoppingDownloads } from "./shopping2026.js";
 import { buildSkyDownloads } from "./sky2026.js";
 import { buildHeroes5 } from "./heroes5.js";
+import { buildGuideHeroes } from "./guideHeroes.js";
 import { buildNovemberHolidayDownloads } from "./november2026.js";
 import { buildOct24 } from "./oct24.js";
 import { buildPumpkinStencils } from "./pumpkins.js";
@@ -200,6 +201,8 @@ async function main(): Promise<void> {
       await buildSkyDownloads();
     } else if (cmd === "news-heroes5") {
       await buildHeroes5(argValue("--only"));
+    } else if (cmd === "news-guide-heroes") {
+      await buildGuideHeroes(argValue("--only"));
     } else if (cmd === "news-november-holidays") {
       await buildNovemberHolidayDownloads();
     } else if (cmd === "news-pumpkins") {
@@ -302,6 +305,7 @@ async function main(): Promise<void> {
   pnpm fc news-shopping                    # /news/ Black Friday planner + Christmas Eve checklist (3 themes each)
   pnpm fc news-sky                         # /news/ Orionid viewing times + checklist (night, ink)
   pnpm fc news-heroes5                     # /news/ spoiler-free heroes for daily puzzle stories
+  pnpm fc news-guide-heroes                # /news/ heroes for calendar-guide stories, each drawn from its own answer
   pnpm fc news-november-holidays           # /news/ November 2026 calendar with holidays (Sun, Mon, ink)
   pnpm fc news-pumpkins                    # /news/ pumpkin carving stencils: 18 designs checked for loose pieces, one PDF each + pack
   pnpm fc news-heroes3                     # /news/ hero illustrations for the Oct. 20, 2026 batch

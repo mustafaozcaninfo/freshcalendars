@@ -49,7 +49,7 @@ internalLinks:
     label: "2027 printable yearly calendar"
   - href: "/june-calendars.html"
     label: "June printable calendar"
-related: [federal-holidays-2027-observed-dates-list, stock-market-holidays-2027-nyse-closed-dates, working-days-2027-business-days-by-month-federal-nyse]
+related: [federal-holidays-2027-observed-dates-list, semi-monthly-pay-schedule-2027-15th-and-last-day-paydays, working-days-2027-business-days-by-month-federal-nyse]
 assets:
   overlay: true
   kicker: "Fed holidays · 2027"
