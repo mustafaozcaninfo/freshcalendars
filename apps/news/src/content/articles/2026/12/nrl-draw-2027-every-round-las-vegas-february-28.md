@@ -58,7 +58,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/september-calendars.html"
     label: "September 2027 printable calendar"
-related: [super-league-2027-round-1-fixtures-kick-off-times-tv, six-nations-2027-fixtures-kick-off-times-uk-us-canada, afl-fixture-2027-every-round-sydney-geelong-march-17]
+related: [super-rugby-pacific-2027-draw-all-80-games-february-12, six-nations-2027-fixtures-kick-off-times-uk-us-canada, afl-fixture-2027-every-round-sydney-geelong-march-17]
 assets:
   overlay: true
   kicker: "NRL draw 2027, Feb. 28 opener"

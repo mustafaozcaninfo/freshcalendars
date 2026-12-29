@@ -1,0 +1,20 @@
+[
+  {
+    "date": "2027-02-12",
+    "label": "Super Rugby Pacific 2027 opens",
+    "weight": 2
+  },
+  {
+    "date": "2027-04-02",
+    "label": "Super Rugby Pacific Super Round starts, Christchurch"
+  },
+  {
+    "date": "2027-04-24",
+    "label": "Anzac weekend: Queensland Reds v Blues"
+  },
+  {
+    "date": "2027-06-26",
+    "label": "Super Rugby Pacific Grand Final",
+    "weight": 2
+  }
+]

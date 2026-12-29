@@ -56,7 +56,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "printable weekly calendar"
-related: [urc-january-2027-fixtures-kick-off-times-tv, six-nations-2027-fixtures-kick-off-times-uk-us-canada, urc-march-2027-fixtures-kick-off-times-tv]
+related: [urc-january-2027-fixtures-kick-off-times-tv, super-rugby-pacific-2027-draw-all-80-games-february-12, urc-march-2027-fixtures-kick-off-times-tv]
 assets:
   overlay: true
   kicker: "URC, February 2027"
