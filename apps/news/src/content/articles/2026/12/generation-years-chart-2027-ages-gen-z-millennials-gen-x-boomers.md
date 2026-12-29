@@ -6,6 +6,11 @@ publishedAt: "2026-12-29T02:07:00-05:00"
 authors: [jessica-hartwell]
 category: calendar-guides
 keywords: ["generation years chart 2027", "how old is gen z in 2027", "millennial age range 2027", "what generation is 2010", "gen alpha years"]
+hero:
+  src: ../../../../assets/news/generation-years-chart-2027-ages-gen-z-millennials-gen-x-boomers/generation-years-chart-2027-ages-gen-z-millennials-gen-x-boomers.jpg
+  alt: "Illustration of a desk calendar on a table, for generation years chart 2027"
+  title: "Generation Years Chart 2027"
+  caption: "Pew Research Center birth years give these 2027 ages: Silent Generation 82 to 99, Baby Boomers 63 to 81, Generation X 47 to 62, Millennials 31 to 46."
 summary:
   - "Pew Research Center birth years give these 2027 ages: Silent Generation 82 to 99, Baby Boomers 63 to 81, Generation X 47 to 62, Millennials 31 to 46."
   - "Pew starts Generation Z in 1997 and gives no end year, so its oldest members turn 30 in 2027."

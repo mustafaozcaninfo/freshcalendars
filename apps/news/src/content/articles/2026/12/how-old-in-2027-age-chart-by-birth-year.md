@@ -6,6 +6,11 @@ publishedAt: "2026-12-29T02:04:00-05:00"
 authors: [jessica-hartwell]
 category: calendar-guides
 keywords: ["how old will i be in 2027", "born in 2000 how old in 2027", "age chart 2027 by birth year", "age in 2027"]
+hero:
+  src: ../../../../assets/news/how-old-in-2027-age-chart-by-birth-year/how-old-in-2027-age-chart-by-birth-year.jpg
+  alt: "Illustration of a desk calendar on a table, for how old will i be in 2027"
+  title: "How Old Will I Be in 2027"
+  caption: "In 2027 your age on your birthday is 2027 minus your birth year; until that day you are one year younger."
 summary:
   - "In 2027 your age on your birthday is 2027 minus your birth year; until that day you are one year younger."
   - "Born in 2009, you turn 18 in 2027; born in 2006, you turn 21; born in 1962, you turn 65; born in 1927, you turn 100."

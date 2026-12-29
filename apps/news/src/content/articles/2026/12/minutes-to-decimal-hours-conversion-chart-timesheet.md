@@ -12,6 +12,11 @@ assets:
   kicker: "Timesheet decimal hours"
   date: "2027-01-01"
   card: { top: "45 minutes is", big: "0.75", bottom: "of an hour on a timesheet" }
+hero:
+  src: ../../../../assets/news/minutes-to-decimal-hours-conversion-chart-timesheet/minutes-to-decimal-hours-conversion-chart-timesheet.jpg
+  alt: "Illustration of a desk calendar on a table, for minutes to decimal hours chart"
+  title: "Minutes to Decimal Hours Chart"
+  caption: "To turn minutes into decimal hours, divide by 60: 15 minutes is 0.25, 30 minutes is 0.50 and 45 minutes is 0.75."
 summary:
   - "To turn minutes into decimal hours, divide by 60: 15 minutes is 0.25, 30 minutes is 0.50 and 45 minutes is 0.75."
   - "7 hours 30 minutes is 7.50 hours, while 7.30 hours means 7 hours 18 minutes."

@@ -12,6 +12,11 @@ assets:
   kicker: "2027 weekday dates"
   date: "2027-01-01"
   card: { top: "First Friday of 2027", big: "Fri., Jan. 1", bottom: "First Monday is Jan. 4" }
+hero:
+  src: ../../../../assets/news/first-monday-first-friday-of-every-month-2027-dates/first-monday-first-friday-of-every-month-2027-dates.jpg
+  alt: "Illustration of a desk calendar on a table, for first friday of every month 2027"
+  title: "First Friday of Every Month 2027"
+  caption: "The first Fridays of 2027 are Jan. 1, Feb. 5, March 5, April 2, May 7, June 4, July 2, Aug. 6, Sept. 3, Oct. 1, Nov. 5 and Dec. 3."
 summary:
   - "The first Fridays of 2027 are Jan. 1, Feb. 5, March 5, April 2, May 7, June 4, July 2, Aug. 6, Sept. 3, Oct. 1, Nov. 5 and Dec. 3."
   - "The first Mondays of 2027 are Jan. 4, Feb. 1, March 1, April 5, May 3, June 7, July 5, Aug. 2, Sept. 6, Oct. 4, Nov. 1 and Dec. 6."

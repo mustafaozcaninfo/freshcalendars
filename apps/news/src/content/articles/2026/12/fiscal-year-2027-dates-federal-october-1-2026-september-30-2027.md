@@ -12,6 +12,11 @@ assets:
   kicker: "Federal fiscal year 2027"
   date: "2026-10-01"
   card: { top: "Fiscal year 2027 starts", big: "Oct. 1, 2026", bottom: "Ends Thu., Sept. 30, 2027" }
+hero:
+  src: ../../../../assets/news/fiscal-year-2027-dates-federal-october-1-2026-september-30-2027/fiscal-year-2027-dates-federal-october-1-2026-september-30-2027.jpg
+  alt: "Illustration of a desk calendar on a table, for fiscal year 2027 dates"
+  title: "Fiscal Year 2027 Dates"
+  caption: "The federal fiscal year that ends Sept. 30, 2027 began Thu., Oct. 1, 2026 and has 365 days."
 summary:
   - "The federal fiscal year that ends Sept. 30, 2027 began Thu., Oct. 1, 2026 and has 365 days."
   - "Its second quarter runs Fri., Jan. 1 to Wed., March 31, 2027, 90 days."

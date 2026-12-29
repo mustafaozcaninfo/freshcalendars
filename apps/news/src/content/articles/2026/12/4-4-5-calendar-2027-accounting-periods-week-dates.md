@@ -12,6 +12,11 @@ assets:
   kicker: "4-4-5 calendar, 2027"
   date: "2027-01-03"
   card: { top: "Week 1 starts", big: "Sun., Jan. 3", bottom: "52 weeks to Jan. 1, 2028" }
+hero:
+  src: ../../../../assets/news/4-4-5-calendar-2027-accounting-periods-week-dates/4-4-5-calendar-2027-accounting-periods-week-dates.jpg
+  alt: "Illustration of a desk calendar on a table, for 4-4-5 calendar 2027"
+  title: "4-4-5 Calendar 2027"
+  caption: "With Sunday-to-Saturday weeks and a start on the Sunday nearest Jan. 1, the 2027 year runs 52 weeks, from Jan. 3, 2027 to Jan. 1, 2028."
 summary:
   - "With Sunday-to-Saturday weeks and a start on the Sunday nearest Jan. 1, the 2027 year runs 52 weeks, from Jan. 3, 2027 to Jan. 1, 2028."
   - "The 4-4-5, 4-5-4 and 5-4-4 patterns share the same quarter ends: April 3, July 3, Oct. 2 and Jan. 1, 2028."

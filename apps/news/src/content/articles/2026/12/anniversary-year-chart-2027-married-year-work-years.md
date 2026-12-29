@@ -12,6 +12,11 @@ assets:
   date: "2027-01-01"
   card: { top: "Married in 2002", big: "25 years", bottom: "Anniversary reached in 2027" }
   noKit: "A lookup chart by start year, with no dated steps or tasks to mark or check off."
+hero:
+  src: ../../../../assets/news/anniversary-year-chart-2027-married-year-work-years/anniversary-year-chart-2027-married-year-work-years.jpg
+  alt: "Illustration of a desk calendar on a table, for anniversary year chart 2027"
+  title: "Anniversary Chart 2027"
+  caption: "A marriage or job that began in 2002 reaches its 25th anniversary in 2027: subtract the start year from 2027."
 summary:
   - "A marriage or job that began in 2002 reaches its 25th anniversary in 2027: subtract the start year from 2027."
   - "The 2027 milestones belong to start years 2022 (5th), 2017 (10th), 2002 (25th), 1997 (30th), 1977 (50th) and 1967 (60th)."
