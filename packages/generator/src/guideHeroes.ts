@@ -84,6 +84,9 @@ const GUIDES: Guide[] = [
   { slug: "pokemon-go-january-2027-events-calendar-every-date-and-time", bg: "#172554", accent: "#fde047", kicker: "January 2027 events", title: "Community Day is Jan. 16", dek: "Charcadet, 2 to 5 p.m. local time, plus the month's other dates.",
     alt: "A list card of four January 2027 game event dates, with Community Day on Jan. 16 highlighted",
     art: (a) => card(660, 110, 490, 460) + [["Jan. 2", "Community Day Classic"], ["Jan. 9", "Super Mega Raid Day"], ["Jan. 16", "Community Day"], ["Jan. 19", "Gone Fishing begins"]].map(([d, l], i) => `${i === 2 ? `<rect x="676" y="${150 + i * 100}" width="458" height="84" rx="16" fill="${a}"/>` : ""}<rect x="694" y="${162 + i * 100}" width="128" height="60" rx="14" fill="#1d4ed8"/>${txt(758, 202 + i * 100, d!, 26, "#fff")}${txt(842, 201 + i * 100, l!, 24, INK, 700, "start", "Manrope")}`).join("") },
+  { slug: "the-traitors-us-season-5-peacock-january-14-2027", bg: "#1a0b0b", accent: "#fca5a5", kicker: "Season 5 premiere", title: "The Traitors US: Jan. 14", dek: "Episodes 1 and 2 at 9 p.m. ET, 6 p.m. PT, on Peacock.",
+    alt: "A calendar page for Thursday, Jan. 14, 2027 beside two clock times, 9 p.m. ET and 6 p.m. PT",
+    art: (a) => card(690, 100, 430, 480, "#fff5f5") + `<rect x="690" y="100" width="430" height="92" rx="22" fill="#7f1d1d"/>` + txt(905, 160, "Thursday", 34, "#fff") + txt(905, 345, "14", 170, "#450a0a") + txt(905, 400, "January 2027", 30, MUTE, 700, "middle", "Manrope") + `<rect x="720" y="440" width="180" height="96" rx="16" fill="${a}"/><rect x="910" y="440" width="180" height="96" rx="16" fill="#fee2e2"/>` + txt(810, 500, "9 p.m. ET", 28) + txt(1000, 500, "6 p.m. PT", 28) },
 ];
 
 const page = (fonts: string, g: Guide) => {

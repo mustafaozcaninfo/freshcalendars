@@ -7,7 +7,7 @@ authors: [jessica-hartwell]
 category: entertainment
 keywords: ["the traitors season 5 release date", "the traitors us season 5 time", "the traitors peacock january 2027", "the traitors season 5 schedule"]
 assets:
-  overlay: true
+  overlay: false
   kicker: "The Traitors US, Thu., Jan. 14, 2027"
   date: "2027-01-14"
   card: { top: "Season 5 premieres on Peacock", big: "9 p.m. ET", bottom: "Thu., Jan. 14, two episodes" }
@@ -43,16 +43,10 @@ downloads:
     png: "/news/downloads/traitors-us-2027/the-traitors-us-season-5-watch-schedule-2027.png"
     pages: 1
 hero:
-  src: ../../../../assets/news/the-traitors-us-season-5-peacock-january-14-2027/the-traitors-us-season-5-peacock-january-14-2027.webp
-  alt: "Ardross Castle in the Scottish Highlands, a file photo for the traitors season 5 release date"
-  caption: "Ardross Castle in the Scottish Highlands. File photo. Episodes 1 and 2 stream back-to-back on Peacock on Thursday, Jan. 14, 2027, at 9 p.m. ET, which is 6 p.m. PT."
-  credit: "Photo: valenta / Wikimedia Commons, cropped, edited"
-  license:
-    name: "CC BY-SA 2.0"
-    url: "https://creativecommons.org/licenses/by-sa/2.0"
-    source: "https://commons.wikimedia.org/wiki/File:Ardross_Castle_(geograph_4770934).jpg"
-    author: "valenta"
-    authorUrl: "https://www.geograph.org.uk/profile/99468"
+  src: ../../../../assets/news/the-traitors-us-season-5-peacock-january-14-2027/the-traitors-us-season-5-peacock-january-14-2027.jpg
+  alt: "A calendar page for Thursday, Jan. 14, 2027 beside two clock times, 9 p.m. ET and 6 p.m. PT, for the traitors season 5 release date"
+  title: "The Traitors US Season 5"
+  caption: "Episodes 1 and 2 stream back-to-back on Peacock on Thursday, Jan. 14, 2027, at 9 p.m. ET, which is 6 p.m. PT."
 summary:
   - "Episodes 1 and 2 stream back-to-back on Peacock on Thursday, Jan. 14, 2027, at 9 p.m. ET, which is 6 p.m. PT."
   - "New episodes follow every Thursday at 9 p.m. ET, with Episodes 3 to 10 running from Jan. 21 to March 11."
