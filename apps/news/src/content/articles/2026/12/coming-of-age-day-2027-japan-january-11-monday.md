@@ -1,5 +1,5 @@
 ---
-title: "Coming of Age Day 2027 is Monday, January 11 in Japan"
+title: "Coming of Age Day 2027 Is Monday, January 11 in Japan"
 description: "Coming of Age Day 2027 is Monday, January 11 in Japan, per the Cabinet Office. See the three-day weekend, later holidays and a January calendar PDF."
 type: explainer
 publishedAt: "2026-12-29T01:15:00-05:00"

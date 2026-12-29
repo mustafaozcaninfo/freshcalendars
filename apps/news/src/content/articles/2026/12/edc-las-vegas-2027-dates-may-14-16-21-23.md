@@ -1,5 +1,5 @@
 ---
-title: "EDC Las Vegas 2027 dates: May 14-16 and May 21-23 at the Speedway"
+title: "EDC Las Vegas 2027 Dates: May 14-16 and May 21-23 at the Speedway"
 description: "Electric Daisy Carnival (EDC) Las Vegas 2027 is May 14-16 and May 21-23 at Las Vegas Motor Speedway. See each weekend by day, plus a printable PDF."
 type: news
 publishedAt: "2026-12-29T01:18:00-05:00"

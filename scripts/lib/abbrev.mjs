@@ -20,6 +20,8 @@ export const COMMON = new Set(["US", "AXS", "U.S.", "UK", "EU", "ET", "AM", "PM"
   // Country name and brand names written in capitals (USA Network, IMAX theaters).
   "USA", "IMAX",
   // Product brand names printed in capitals in a CPSC notice (immersion water heater stop-sale order, Dec. 2026).
+  // ASB Classic (the bank's name is ASB) and CSS Profile (the College Board's product name) are proper names.
+  "ASB", "CSS",
   "GYPNS", "HAIYEATBNB", "HAIYE", "LOYCEGUO", "FOREVER", "ODAUSI", "YIBEICO",
   // Words quoted as printed in capitals ("10-22-38 ASTORIA", the first xerographic copy).
   "ASTORIA",

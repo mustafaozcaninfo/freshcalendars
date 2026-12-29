@@ -1,5 +1,5 @@
 ---
-title: "Canada tax brackets 2027: lowest rate applies up to $60,044"
+title: "Canada Tax Brackets 2027: Lowest Rate Applies Up to $60,044"
 description: "Canada tax brackets 2027: the 14% rate applies to taxable income up to $60,044. See all five federal brackets, the 2026 lines and a printable chart."
 type: explainer
 publishedAt: "2026-12-29T01:15:00-05:00"

@@ -1,5 +1,5 @@
 ---
-title: "TFSA limit 2027: $7,500, up $500 from $7,000 in 2026"
+title: "TFSA Limit 2027: $7,500, Up $500 From $7,000 in 2026"
 description: "The Tax-Free Savings Account (TFSA) limit for 2027 is $7,500, up from $7,000. See 2024 to 2027 side by side, with a free one-page PDF."
 type: explainer
 publishedAt: "2026-12-29T01:15:00-05:00"
