@@ -79,7 +79,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [midseason-tv-premiere-dates-2027-every-network-show, the-rookie-north-premiere-january-6-10pm-et-abc, rockford-files-nbc-premiere-january-2-8pm-et-then-thursdays]
+related: [midseason-tv-premiere-dates-2027-every-network-show, the-rookie-north-premiere-january-6-10pm-et-abc, ncis-return-date-january-12-2027-cbs]
 downloads:
   - group: "Fire Country Season 5 Winter 2027 Watch Schedule printables"
     title: "Fire Country Season 5 Winter 2027 Watch Schedule"

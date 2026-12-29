@@ -53,7 +53,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/february-calendars.html"
     label: "February 2027 printable calendar"
-related: [planets-visible-march-2027-night-sky-calendar, moon-phases-2027-full-moon-calendar, eclipses-2027-dates-times-total-solar-eclipse-august-2]
+related: [planets-visible-march-2027-night-sky-calendar, moon-phases-2027-full-moon-calendar, venus-greatest-elongation-january-3-2027-morning-sky]
 assets:
   overlay: true
   kicker: "Planets 2027"
