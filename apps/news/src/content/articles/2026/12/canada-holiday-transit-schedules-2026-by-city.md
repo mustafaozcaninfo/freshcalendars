@@ -194,4 +194,4 @@ The free landscape sheet puts the six systems on one page; the free PDF is in th
 
 ## What else changes over the Canadian holiday week?
 
-Curbside pickup also moves; see [Christmas garbage collection in 13 Canadian cities](/news/canada-christmas-garbage-collection-2026-by-city/). For stores and services, the guide to [what is open on New Year's Day 2027 in Canada](/news/whats-open-new-years-day-2027-canada-by-province/) lists provinces.
+Curbside pickup also moves; see [Christmas garbage collection in 14 Canadian cities](/news/canada-christmas-garbage-collection-2026-by-city/). For stores and services, the guide to [what is open on New Year's Day 2027 in Canada](/news/whats-open-new-years-day-2027-canada-by-province/) lists provinces.
