@@ -1,6 +1,6 @@
 ---
 title: "Spring Semester 2027 Start Dates: 24 Universities, Jan. 6 to Jan. 27"
-description: "Spring semester 2027 starts Jan. 6 (Florida State) to Jan. 27 (Maryland) at 24 universities; 12 start Mon., Jan. 11. The table adds the add deadline."
+description: "First day of spring semester 2027: Jan. 6 (Florida State) to Jan. 27 (Maryland) at 24 universities; 12 start Mon., Jan. 11. Add deadlines in one table."
 type: news
 publishedAt: "2026-11-04T13:10:00-05:00"
 updatedAt: "2026-12-22T11:25:00-05:00"
