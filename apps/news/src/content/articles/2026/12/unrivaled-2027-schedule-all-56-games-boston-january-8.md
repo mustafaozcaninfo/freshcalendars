@@ -71,7 +71,7 @@ assets:
     group: unrivaled-2027
     title: "Unrivaled 2027 Schedule PDF: All 56 Games"
     subtitle: "Regular season, Jan. 8 to March 5, 2027, with a column for your picks"
-    note: "Source: Unrivaled, official schedule page, checked Dec. 29, 2026. Times converted between U.S. zones are our conversions."
+    note: "Source: Unrivaled, official schedule page (unrivaled.basketball/schedule). Times converted between U.S. zones are our conversions."
     description: "A printable Unrivaled 2027 schedule: all 56 games with ET times, TV network and a pick column."
     alt: "Unrivaled 2027 schedule printable listing all 56 games with ET times, TV network and a pick column"
     data:
