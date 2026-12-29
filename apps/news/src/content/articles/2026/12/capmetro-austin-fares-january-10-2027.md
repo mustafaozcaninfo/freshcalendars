@@ -16,10 +16,16 @@ downloads:
     png: "/news/downloads/capmetro-fares-2027/capmetro-ride-log-2027.png"
     pages: 1
 hero:
-  src: ../../../../assets/news/capmetro-austin-fares-january-10-2027/capmetro-austin-fares-january-10-2027.jpg
-  alt: "Fresh Calendars illustration with a date card, for capmetro fare increase 2027"
-  title: "CapMetro Fare Increase Jan. 10, 2027"
-  caption: "CapMetro's new fares start Sunday, Jan. 10, 2027, when a local single ride goes from $1.25 to $1.50."
+  src: ../../../../assets/news/capmetro-austin-fares-january-10-2027/capmetro-austin-fares-january-10-2027.webp
+  alt: "A CapMetro Rail train at Downtown Station in Austin, Texas, a file photo for capmetro fare increase 2027"
+  caption: "A CapMetro Rail train at Downtown Station in Austin, Texas. File photo. CapMetro's new fares start Sunday, Jan. 10, 2027, when a local single ride goes from $1.25 to $1.50."
+  credit: "Photo: CarmenEsparzaAmoux / Wikimedia Commons, cropped, edited"
+  license:
+    name: "CC BY-SA 4.0"
+    url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Austin_MetroRail_Downtown_Station.jpg"
+    author: "CarmenEsparzaAmoux"
+    authorUrl: "https://commons.wikimedia.org/wiki/User:CarmenEsparzaAmoux"
 summary:
   - "CapMetro's new fares start Sunday, Jan. 10, 2027, when a local single ride goes from $1.25 to $1.50."
   - "The local monthly amount rises from $41.25 to $49.50, and the commuter monthly amount goes from $96.25 to $110."
@@ -41,7 +47,7 @@ internalLinks:
 related: [toll-increases-january-2027-by-road, gas-tax-increase-january-1-2027-by-state, christmas-2026-transit-schedules-by-city]
 draft: false
 assets:
-  overlay: false
+  overlay: true
   kicker: "CapMetro fares, Sun., Jan. 10, 2027"
   date: "2027-01-10"
   card: { top: "Local single ride", big: "$1.50", bottom: "From Jan. 10, up from $1.25" }

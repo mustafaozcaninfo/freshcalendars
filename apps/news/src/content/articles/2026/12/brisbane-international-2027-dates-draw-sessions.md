@@ -16,10 +16,16 @@ downloads:
     png: "/news/downloads/brisbane-international-2027/brisbane-international-2027-date-sheet.png"
     pages: 1
 hero:
-  src: ../../../../assets/news/brisbane-international-2027-dates-draw-sessions/brisbane-international-2027-dates-draw-sessions.jpg
-  alt: "Fresh Calendars illustration with a date card, for brisbane international 2027 dates"
-  title: "Brisbane International 2027 Dates"
-  caption: "The Brisbane International 2027 runs Sunday, Jan. 3, through Sunday, Jan. 10, at the Queensland Tennis Centre, according to the Women's Tennis Association (WTA)."
+  src: ../../../../assets/news/brisbane-international-2027-dates-draw-sessions/brisbane-international-2027-dates-draw-sessions.webp
+  alt: "Pat Rafter Arena at the Queensland Tennis Centre in Brisbane, a file photo for brisbane international 2027 dates"
+  caption: "Pat Rafter Arena at the Queensland Tennis Centre in Brisbane. File photo. The Brisbane International 2027 runs Sunday, Jan. 3, through Sunday, Jan. 10, at the Queensland Tennis Centre, according to the Women's Tenni"
+  credit: "Photo: Kgbo / Wikimedia Commons, cropped, edited"
+  license:
+    name: "CC BY-SA 4.0"
+    url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Pat_Rafter_Arena,_Queensland_Tennis_Centre_02.jpg"
+    author: "Kgbo"
+    authorUrl: "https://commons.wikimedia.org/wiki/User:Kgbo"
 summary:
   - "The Brisbane International 2027 runs Sunday, Jan. 3, through Sunday, Jan. 10, at the Queensland Tennis Centre, according to the Women's Tennis Association (WTA)."
   - "The WTA lists a 48-player singles draw on outdoor hard courts and says World No. 1 Elena Rybakina will headline the field."
@@ -47,7 +53,7 @@ internalLinks:
     label: "printable weekly calendar"
 related: [asb-classic-auckland-2027-dates-draw, united-cup-2027-dates-schedule-time-zones, australian-open-2027-dates-schedule-us-uk-time-zones-tv]
 assets:
-  overlay: false
+  overlay: true
   kicker: "Brisbane International 2027"
   date: "2027-01-03"
   card: { top: "Queensland Tennis Centre", big: "Jan. 3-10", bottom: "48-player singles draw" }

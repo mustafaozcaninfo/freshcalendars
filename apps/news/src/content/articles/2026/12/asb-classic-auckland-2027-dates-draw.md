@@ -16,10 +16,16 @@ downloads:
     png: "/news/downloads/asb-classic-2027/asb-classic-2027-date-sheet.png"
     pages: 1
 hero:
-  src: ../../../../assets/news/asb-classic-auckland-2027-dates-draw/asb-classic-auckland-2027-dates-draw.jpg
-  alt: "Fresh Calendars illustration with a date card, for asb classic 2027 dates"
-  title: "ASB Classic 2027 Dates"
-  caption: "First-round play at the women's ASB Classic in Auckland begins Monday, Jan. 4, 2027, and the event runs through Sunday, Jan. 10, according to the Women's Tennis Association (WTA)."
+  src: ../../../../assets/news/asb-classic-auckland-2027-dates-draw/asb-classic-auckland-2027-dates-draw.webp
+  alt: "The ASB Tennis Centre in Auckland, New Zealand, a file photo for asb classic 2027 dates"
+  caption: "The ASB Tennis Centre in Auckland, New Zealand. File photo. First-round play at the women's ASB Classic in Auckland begins Monday, Jan. 4, 2027, and the event runs through Sunday, Jan. 10, according to the Women's T"
+  credit: "Photo: Two345 / Wikimedia Commons, cropped, edited"
+  license:
+    name: "CC BY 3.0"
+    url: "https://creativecommons.org/licenses/by/3.0"
+    source: "https://commons.wikimedia.org/wiki/File:ASB_Tennis_Centre.JPG"
+    author: "Two345"
+    authorUrl: "https://commons.wikimedia.org/w/index.php?title=User:Two345&amp;action=edit&amp;redlink=1"
 summary:
   - "First-round play at the women's ASB Classic in Auckland begins Monday, Jan. 4, 2027, and the event runs through Sunday, Jan. 10, according to the Women's Tennis Association (WTA)."
   - "The draw will be revealed on Saturday, Jan. 2."
@@ -49,7 +55,7 @@ internalLinks:
     label: "printable weekly calendar"
 related: [united-cup-2027-dates-schedule-time-zones, australian-open-2027-dates-schedule-us-uk-time-zones-tv, brisbane-international-2027-dates-draw-sessions]
 assets:
-  overlay: false
+  overlay: true
   kicker: "ASB Classic · Auckland"
   date: "2027-01-04"
   card: { top: "Women's event", big: "Jan. 4-10", bottom: "Draw on Jan. 2" }

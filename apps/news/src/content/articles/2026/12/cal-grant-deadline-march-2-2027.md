@@ -16,10 +16,16 @@ downloads:
     png: "/news/downloads/cal-grant-2027/cal-grant-dates-checklist-2027.png"
     pages: 1
 hero:
-  src: ../../../../assets/news/cal-grant-deadline-march-2-2027/cal-grant-deadline-march-2-2027.jpg
-  alt: "Fresh Calendars illustration with a date card, for Cal Grant deadline 2027"
-  title: "Cal Grant Deadline 2027"
-  caption: "The priority deadline for California state aid is Tuesday, March 2, 2027, according to the California Student Aid Commission."
+  src: ../../../../assets/news/cal-grant-deadline-march-2-2027/cal-grant-deadline-march-2-2027.webp
+  alt: "Sather Tower on the University of California, Berkeley campus, a file photo for Cal Grant deadline 2027"
+  caption: "Sather Tower on the University of California, Berkeley campus. File photo. The priority deadline for California state aid is Tuesday, March 2, 2027, according to the California Student Aid Commission."
+  credit: "Photo: Unknown (uploaded by User:Urban) / Wikimedia Commons, edited, edited"
+  license:
+    name: "CC BY-SA 3.0"
+    url: "http://creativecommons.org/licenses/by-sa/3.0/"
+    source: "https://commons.wikimedia.org/wiki/File:Berkeley_Campus_Sather_Tower.jpg"
+    author: "Unknown (uploaded by User:Urban)"
+    authorUrl: "https://commons.wikimedia.org/w/index.php?title=User:Urban&amp;action=edit&amp;redlink=1"
 summary:
   - "The priority deadline for California state aid is Tuesday, March 2, 2027, according to the California Student Aid Commission."
   - "Applications through the FAFSA or the California Dream Act Application opened on Thursday, Oct. 1, 2026."
@@ -49,7 +55,7 @@ internalLinks:
 related: [fafsa-2027-28-open-now-deadlines-tax-year, early-decision-deadlines-2026-november-1-sunday-college-list-uc-november-30, regular-decision-deadlines-2027-january-1-january-5-colleges]
 draft: false
 assets:
-  overlay: false
+  overlay: true
   kicker: "Cal Grant deadline, Tue., March 2, 2027"
   date: "2027-03-02"
   card: { top: "Priority deadline for state aid", big: "Tue., March 2", bottom: "File the FAFSA or CADAA" }
