@@ -65,7 +65,7 @@ draft: false
 | Christmas Day | Dec. 25 | Friday | **Saturday** | Monday |
 | New Year's Eve | Dec. 31 | Thursday | **Friday** | Sunday |
 
-Each of these dates moves forward one weekday from 2026 to 2027. The 2028 leap day splits the next jump: January and February dates move one weekday, and dates from March on move two.
+Each of these dates moves forward one weekday from 2026 to 2027. The reason is short. Because 2027 has 365 days, which is 52 weeks and one day, a date that fell on a Thursday in 2026 falls on a Friday in 2027, and the same one-day shift applies to every fixed-date holiday listed here. One day, every time. The 2028 leap day splits the next jump: January and February dates move one weekday, and dates from March on move two.
 
 For the Feb. 14 weekend, see [Valentine's Day 2027 dates](/news/valentines-day-2027-sunday-february-14-dates-printables/).
 
