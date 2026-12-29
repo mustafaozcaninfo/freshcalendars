@@ -128,7 +128,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [new-laws-january-1-2027-by-state, toll-increases-january-2027-by-road, paid-family-leave-2027-rates-new-york-california-washington-new-jersey]
+related: [new-laws-january-1-2027-by-state, exempt-salary-threshold-2027-by-state-california-washington, paid-family-leave-2027-rates-new-york-california-washington-new-jersey]
 assets:
   overlay: true
   kicker: "Minimum wage 2027"
