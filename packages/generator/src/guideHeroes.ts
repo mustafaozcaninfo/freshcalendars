@@ -1,5 +1,5 @@
 /**
- * Heroes for calendar-guide stories: each one draws the story's own answer (the numeral, the month
+ * Heroes for calendar-guide stories (and a few date stories with no usable licensed photo): each one draws the story's own answer (the numeral, the month
  * grid, the period bars), so no two guides share a picture and none needs a stock photo.
  * Every number and date in a drawing is in its story; month grids are computed here.
  */
@@ -72,6 +72,18 @@ const GUIDES: Guide[] = [
   { slug: "fiscal-year-2027-dates-federal-october-1-2026-september-30-2027", bg: "#0f172a", accent: "#93c5fd", kicker: "Federal fiscal year", title: "FY2027: Oct. 1 to Sept. 30", dek: "Four quarters from Oct. 1, 2026 to Sept. 30, 2027.",
     alt: "A timeline of four quarter blocks running from October 2026 to September 2027",
     art: (a) => card(655, 130, 500, 420) + [["Q1", "Oct. to Dec. 2026", "#1d4ed8"], ["Q2", "Jan. to March 2027", "#2563eb"], ["Q3", "April to June 2027", "#3b82f6"], ["Q4", "July to Sept. 2027", "#60a5fa"]].map(([q, d, c], i) => `<rect x="690" y="${170 + i * 90}" width="96" height="66" rx="14" fill="${c}"/>${txt(738, 215 + i * 90, q!, 30, "#fff")}${txt(806, 213 + i * 90, d!, 26, INK, 700, "start", "Manrope")}`).join("") + `<rect x="690" y="522" width="0" height="0" fill="${a}"/>` },
+  { slug: "nba-all-star-voting-2027-ends-january-19", bg: "#1c1917", accent: "#fdba74", kicker: "NBA All-Star 2027", title: "Fan voting ends Jan. 19", dek: "Voting opened Dec. 15, 2026. The game is Feb. 21 in Phoenix.",
+    alt: "A timeline card with three dates: voting opens Dec. 15, voting ends Jan. 19 and the All-Star Game on Feb. 21",
+    art: (a) => card(665, 120, 480, 440) + `<rect x="742" y="190" width="8" height="300" rx="4" fill="${a}"/>` + [["Dec. 15", "Fan voting opens", "#ea580c"], ["Jan. 19", "Fan voting ends", "#dc2626"], ["Feb. 21", "All-Star Game, Phoenix", "#1c1917"]].map(([d, l, c], i) => `<circle cx="746" cy="${200 + i * 140}" r="20" fill="${c}"/>${txt(790, 196 + i * 140, d!, 40, INK, 800, "start")}${txt(790, 232 + i * 140, l!, 22, MUTE, 700, "start", "Manrope")}`).join("") },
+  { slug: "medicare-advantage-open-enrollment-2027-january-1-march-31", bg: "#083344", accent: "#a5f3fc", kicker: "Medicare Advantage", title: "Open enrollment: Jan. 1 to March 31", dek: "For people already in a Medicare Advantage plan.",
+    alt: "Three month blocks for January, February and March 2027 joined by one bar that runs from Jan. 1 to March 31",
+    art: (a) => card(655, 150, 500, 380) + ["Jan.", "Feb.", "March"].map((m, i) => `<rect x="${690 + i * 148}" y="200" width="134" height="150" rx="16" fill="#ecfeff"/><rect x="${690 + i * 148}" y="200" width="134" height="44" rx="16" fill="#0e7490"/>${txt(757 + i * 148, 231, m, 24, "#fff")}${txt(757 + i * 148, 318, "2027", 34, "#155e75")}`).join("") + `<rect x="690" y="392" width="430" height="20" rx="10" fill="${a}"/><circle cx="700" cy="402" r="16" fill="#0e7490"/><circle cx="1110" cy="402" r="16" fill="#dc2626"/>` + txt(700, 470, "Jan. 1", 28, INK, 800, "start") + txt(1120, 470, "March 31", 28, INK, 800, "end") },
+  { slug: "coming-of-age-day-2027-japan-january-11-monday", bg: "#500724", accent: "#fbcfe8", kicker: "Japan national holiday", title: "Coming of Age Day: Jan. 11, 2027", dek: "The second Monday of January.",
+    alt: "A tear-off calendar page reading January 2027, 11, Monday, the date of Coming of Age Day in Japan",
+    art: (a) => card(720, 110, 370, 450, "#fff7fb") + `<rect x="720" y="110" width="370" height="96" rx="22" fill="#be123c"/>` + txt(905, 172, "January 2027", 34, "#fff") + txt(905, 400, "11", 190, "#881337") + txt(905, 490, "Monday", 44, INK) + `<rect x="800" y="515" width="210" height="6" rx="3" fill="${a}"/>` },
+  { slug: "pokemon-go-january-2027-events-calendar-every-date-and-time", bg: "#172554", accent: "#fde047", kicker: "January 2027 events", title: "Community Day is Jan. 16", dek: "Charcadet, 2 to 5 p.m. local time, plus the month's other dates.",
+    alt: "A list card of four January 2027 game event dates, with Community Day on Jan. 16 highlighted",
+    art: (a) => card(660, 110, 490, 460) + [["Jan. 2", "Community Day Classic"], ["Jan. 9", "Super Mega Raid Day"], ["Jan. 16", "Community Day"], ["Jan. 19", "Gone Fishing begins"]].map(([d, l], i) => `${i === 2 ? `<rect x="676" y="${150 + i * 100}" width="458" height="84" rx="16" fill="${a}"/>` : ""}<rect x="694" y="${162 + i * 100}" width="128" height="60" rx="14" fill="#1d4ed8"/>${txt(758, 202 + i * 100, d!, 26, "#fff")}${txt(842, 201 + i * 100, l!, 24, INK, 700, "start", "Manrope")}`).join("") },
 ];
 
 const page = (fonts: string, g: Guide) => {

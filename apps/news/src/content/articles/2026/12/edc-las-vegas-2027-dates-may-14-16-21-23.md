@@ -16,10 +16,16 @@ downloads:
     png: "/news/downloads/edc-las-vegas-2027/edc-las-vegas-2027-dates.png"
     pages: 1
 hero:
-  src: ../../../../assets/news/edc-las-vegas-2027-dates-may-14-16-21-23/edc-las-vegas-2027-dates-may-14-16-21-23.jpg
-  alt: "Fresh Calendars illustration with a date card, for EDC Las Vegas 2027 dates"
-  title: "EDC Las Vegas 2027 Dates"
-  caption: "EDC Las Vegas 2027 has two weekends at Las Vegas Motor Speedway: EDC Dusk on May 14-16 and EDC Dawn on May 21-23."
+  src: ../../../../assets/news/edc-las-vegas-2027-dates-may-14-16-21-23/edc-las-vegas-2027-dates-may-14-16-21-23.webp
+  alt: "Electric Daisy Carnival in Las Vegas in June 2013, a file photo for EDC Las Vegas 2027 dates"
+  caption: "Electric Daisy Carnival in Las Vegas in June 2013. File photo. EDC Las Vegas 2027 has two weekends at Las Vegas Motor Speedway: EDC Dusk on May 14-16 and EDC Dawn on May 21-23."
+  credit: "Photo: FASTILY / Wikimedia Commons, cropped, edited"
+  license:
+    name: "CC BY-SA 3.0"
+    url: "https://creativecommons.org/licenses/by-sa/3.0"
+    source: "https://commons.wikimedia.org/wiki/File:Electric_Daisy_Carnival_Las_Vegas_6_2013-06-23.jpg"
+    author: "FASTILY"
+    authorUrl: "https://commons.wikimedia.org/wiki/User_talk:Fastily"
 summary:
   - "EDC Las Vegas 2027 has two weekends at Las Vegas Motor Speedway: EDC Dusk on May 14-16 and EDC Dawn on May 21-23."
   - "Insomniac's press release describes a 12-day Dusk Till Dawn Experience running from May 13-24."
@@ -44,7 +50,7 @@ internalLinks:
 related: [ultra-music-festival-2027-miami-dates-march-26-28, coachella-stagecoach-2027-dates-lineup-indio, rolling-loud-2027-dates-orlando-california-tickets]
 draft: false
 assets:
-  overlay: false
+  overlay: true
   kicker: "EDC Las Vegas 2027"
   date: "2027-05-14"
   card: { top: "EDC Dusk, May 14-16", big: "Fri., May 14", bottom: "EDC Dawn: May 21-23" }

@@ -18,7 +18,7 @@ downloads:
     pages: 1
 hero:
   src: ../../../../assets/news/nba-all-star-voting-2027-ends-january-19/nba-all-star-voting-2027-ends-january-19.jpg
-  alt: "Fresh Calendars illustration with a date card, for nba all-star voting 2027 deadline"
+  alt: "A timeline card with three dates: voting opens Dec. 15, voting ends Jan. 19 and the All-Star Game on Feb. 21, for nba all-star voting 2027 deadline"
   title: "NBA All-Star Voting 2027"
   caption: "Fan voting for the 2027 NBA All-Star Game opened Tuesday, Dec. 15, 2026, at noon ET and runs through Tuesday, Jan. 19, 2027, according to NBA.com."
 summary:

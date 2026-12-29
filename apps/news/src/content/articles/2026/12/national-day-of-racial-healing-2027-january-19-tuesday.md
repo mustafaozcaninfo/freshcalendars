@@ -8,15 +8,21 @@ category: holidays
 keywords: ["national day of racial healing 2027", "national day of racial healing date", "when is the national day of racial healing"]
 assets:
   noKit: "One observance date and its rule; no sourced schedule, steps or activities to put on a sheet"
-  overlay: false
+  overlay: true
   kicker: "Racial Healing Day, Tue., Jan. 19, 2027"
   date: "2027-01-19"
   card: { top: "Tuesday after MLK Day", big: "Tue., Jan. 19", bottom: "MLK Day is Mon., Jan. 18" }
 hero:
-  src: ../../../../assets/news/national-day-of-racial-healing-2027-january-19-tuesday/national-day-of-racial-healing-2027-january-19-tuesday.jpg
-  alt: "Fresh Calendars illustration with a date card, for national day of racial healing 2027"
-  title: "National Day of Racial Healing 2027 Is Tuesday, January 19"
-  caption: "The National Day of Racial Healing 2027 falls on Tuesday, January 19."
+  src: ../../../../assets/news/national-day-of-racial-healing-2027-january-19-tuesday/national-day-of-racial-healing-2027-january-19-tuesday.webp
+  alt: "A National Park Service sign at the Martin Luther King Jr. Memorial in Washington, a file photo for national day of racial healing 2027"
+  caption: "A National Park Service sign at the Martin Luther King Jr. Memorial in Washington. File photo. The National Day of Racial Healing 2027 falls on Tuesday, January 19."
+  credit: "Photo: Genthelawlibrarian / Wikimedia Commons, cropped, edited"
+  license:
+    name: "CC BY-SA 4.0"
+    url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Martin_Luther_King,_Jr.%27s_Memorial_National_Park_Service_Sign.jpg"
+    author: "Genthelawlibrarian"
+    authorUrl: "https://commons.wikimedia.org/w/index.php?title=User:Genthelawlibrarian&amp;action=edit&amp;redlink=1"
 summary:
   - "The National Day of Racial Healing 2027 falls on Tuesday, January 19."
   - "The observance is held each year on the Tuesday following Martin Luther King, Jr. Day, according to its website, published by the W.K. Kellogg Foundation."

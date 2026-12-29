@@ -19,13 +19,13 @@ hero:
   src: ../../../../assets/news/cal-grant-deadline-march-2-2027/cal-grant-deadline-march-2-2027.webp
   alt: "Sather Tower on the University of California, Berkeley campus, a file photo for Cal Grant deadline 2027"
   caption: "Sather Tower on the University of California, Berkeley campus. File photo. The priority deadline for California state aid is Tuesday, March 2, 2027, according to the California Student Aid Commission."
-  credit: "Photo: Unknown (uploaded by User:Urban) / Wikimedia Commons, edited, edited"
+  credit: "Photo: Dirk Beyer / Wikimedia Commons, edited"
   license:
     name: "CC BY-SA 3.0"
     url: "http://creativecommons.org/licenses/by-sa/3.0/"
-    source: "https://commons.wikimedia.org/wiki/File:Berkeley_Campus_Sather_Tower.jpg"
-    author: "Unknown (uploaded by User:Urban)"
-    authorUrl: "https://commons.wikimedia.org/w/index.php?title=User:Urban&amp;action=edit&amp;redlink=1"
+    source: "https://commons.wikimedia.org/wiki/File:Berkeley_Sather_Tower_1638.jpg"
+    author: "Dirk Beyer"
+    authorUrl: "https://commons.wikimedia.org/wiki/User:Dirk_Beyer"
 summary:
   - "The priority deadline for California state aid is Tuesday, March 2, 2027, according to the California Student Aid Commission."
   - "Applications through the FAFSA or the California Dream Act Application opened on Thursday, Oct. 1, 2026."

@@ -16,10 +16,16 @@ downloads:
     png: "/news/downloads/louisiana-qr-sticker-2027/louisiana-qr-code-sticker-checklist-2027.png"
     pages: 1
 hero:
-  src: ../../../../assets/news/louisiana-inspection-sticker-qr-code-january-1-2027/louisiana-inspection-sticker-qr-code-january-1-2027.jpg
-  alt: "Fresh Calendars illustration with a date card, for louisiana inspection sticker 2027"
-  title: "Louisiana Inspection Sticker 2027"
-  caption: "Louisiana's QR code windshield sticker is required from Friday, Jan. 1, 2027, and costs $6 a year, WAFB and Red River Radio reported."
+  src: ../../../../assets/news/louisiana-inspection-sticker-qr-code-january-1-2027/louisiana-inspection-sticker-qr-code-january-1-2027.webp
+  alt: "Cars and a streetcar at Carrollton and Oak in New Orleans in January 2023, a file photo for louisiana inspection sticker 2027"
+  caption: "Cars and a streetcar at Carrollton and Oak in New Orleans in January 2023. File photo. Louisiana's QR code windshield sticker is required from Friday, Jan. 1, 2027, and costs $6 a year, WAFB and Red River Radio repo"
+  credit: "Photo: Infrogmation of New Orleans / Wikimedia Commons, cropped, edited"
+  license:
+    name: "CC BY-SA 4.0"
+    url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Carrollton_%26_Oak,_New_Orleans,_January_2023,_with_streetcar_961_and_turning_car.jpg"
+    author: "Infrogmation of New Orleans"
+    authorUrl: "https://commons.wikimedia.org/wiki/User:Infrogmation"
 summary:
   - "Louisiana's QR code windshield sticker is required from Friday, Jan. 1, 2027, and costs $6 a year, WAFB and Red River Radio reported."
   - "Drivers will not be penalized after Jan. 1 for lacking the QR sticker while their registration is unexpired, according to WAFB."
@@ -49,7 +55,7 @@ internalLinks:
 related: [new-laws-january-1-2027-by-state, studded-tires-legal-dates-2026-27-by-state, dmv-holiday-closures-2026-thanksgiving-christmas-eve-by-state]
 draft: false
 assets:
-  overlay: false
+  overlay: true
   kicker: "Louisiana inspection sticker, 2027"
   date: "2027-01-01"
   card: { top: "New QR code sticker", big: "Fri., Jan. 1, 2027", bottom: "$6, replaces inspection sticker" }

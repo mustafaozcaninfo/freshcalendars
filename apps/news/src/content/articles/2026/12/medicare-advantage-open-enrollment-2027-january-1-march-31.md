@@ -17,7 +17,7 @@ downloads:
     pages: 1
 hero:
   src: ../../../../assets/news/medicare-advantage-open-enrollment-2027-january-1-march-31/medicare-advantage-open-enrollment-2027-january-1-march-31.jpg
-  alt: "Fresh Calendars illustration with a date card, for medicare advantage open enrollment 2027 dates"
+  alt: "Three month blocks for January, February and March 2027 joined by one bar that runs from Jan. 1 to March 31, for medicare advantage open enrollment 2027 dates"
   title: "Medicare Advantage Open Enrollment"
   caption: "The Medicare Advantage Open Enrollment Period runs Jan. 1 to March 31, only for people already in a Medicare Advantage plan."
 summary:

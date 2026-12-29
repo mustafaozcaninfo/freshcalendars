@@ -16,10 +16,16 @@ downloads:
     png: "/news/downloads/kentucky-vehicle-fees-2027/kentucky-vehicle-fees-2027-fee-card.png"
     pages: 1
 hero:
-  src: ../../../../assets/news/kentucky-motor-vehicle-fees-january-1-2027/kentucky-motor-vehicle-fees-january-1-2027.jpg
-  alt: "Fresh Calendars illustration with a date card, for kentucky vehicle registration fee 2027"
-  title: "Kentucky Vehicle Registration Fees 2027"
-  caption: "Kentucky county clerk vehicle fees in an emergency Kentucky Administrative Regulations (KAR) rule, 601 KAR 45:001E, take effect on Friday, Jan. 1, 2027."
+  src: ../../../../assets/news/kentucky-motor-vehicle-fees-january-1-2027/kentucky-motor-vehicle-fees-january-1-2027.webp
+  alt: "The Kentucky State Capitol in Frankfort in January 2024, a file photo for kentucky vehicle registration fee 2027"
+  caption: "The Kentucky State Capitol in Frankfort in January 2024. File photo. Kentucky county clerk vehicle fees in an emergency Kentucky Administrative Regulations (KAR) rule, 601 KAR 45:001E, take effect on Friday, Jan. 1,"
+  credit: "Photo: TheLexingtonTimes / Wikimedia Commons, cropped, edited"
+  license:
+    name: "CC BY-SA 4.0"
+    url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Kentucky_State_Capitol,_January_2024.jpg"
+    author: "TheLexingtonTimes"
+    authorUrl: "https://commons.wikimedia.org/wiki/User:TheLexingtonTimes"
 summary:
   - "Kentucky county clerk vehicle fees in an emergency Kentucky Administrative Regulations (KAR) rule, 601 KAR 45:001E, take effect on Friday, Jan. 1, 2027."
   - "The regulation sets a $15 title application ($10 to the clerk, $5 to the state), a $10 replacement plate and a $10 junking fee."
@@ -46,7 +52,7 @@ internalLinks:
 related: [kentucky-property-tax-2026-face-amount-december-31-penalty-dates, kentucky-general-assembly-2027-session-january-5-sine-die-march-30, minimum-wage-increases-january-1-2027-by-state]
 draft: false
 assets:
-  overlay: false
+  overlay: true
   kicker: "Kentucky vehicle fees, Jan. 1, 2027"
   date: "2027-01-01"
   card: { top: "Kentucky title application", big: "$15", bottom: "New fee from Fri., Jan. 1, 2027" }

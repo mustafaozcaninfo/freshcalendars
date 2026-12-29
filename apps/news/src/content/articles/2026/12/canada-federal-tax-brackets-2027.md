@@ -16,10 +16,16 @@ downloads:
     png: "/news/downloads/canada-tax-brackets-2027/canada-federal-tax-brackets-chart-2027.png"
     pages: 1
 hero:
-  src: ../../../../assets/news/canada-federal-tax-brackets-2027/canada-federal-tax-brackets-2027.jpg
-  alt: "Fresh Calendars illustration with a date card, for canada tax brackets 2027"
-  title: "Canada Tax Brackets 2027"
-  caption: "The 2027 federal brackets run from 14% on taxable income up to $60,044 to 33% above $265,203, MoneySense reported."
+  src: ../../../../assets/news/canada-federal-tax-brackets-2027/canada-federal-tax-brackets-2027.webp
+  alt: "The Connaught Building in Ottawa, headquarters of the Canada Revenue Agency, a file photo for canada tax brackets 2027"
+  caption: "The Connaught Building in Ottawa, headquarters of the Canada Revenue Agency. File photo. The 2027 federal brackets run from 14% on taxable income up to $60,044 to 33% above $265,203, MoneySense reported."
+  credit: "Photo: Ken Lund from Reno, Nevada, USA / Wikimedia Commons, cropped, edited"
+  license:
+    name: "CC BY-SA 2.0"
+    url: "https://creativecommons.org/licenses/by-sa/2.0"
+    source: "https://commons.wikimedia.org/wiki/File:Connaught_Building,_National_Headquarters_of_Canada_Revenue_Agency,_Ottawa,_Ontario_(30068988555).jpg"
+    author: "Ken Lund from Reno, Nevada, USA"
+    authorUrl: "https://www.flickr.com/people/75683070@N00"
 summary:
   - "The 2027 federal brackets run from 14% on taxable income up to $60,044 to 33% above $265,203, MoneySense reported."
   - "The thresholds rise by the 2.6% indexation for 2027, reported by both MoneySense and Investment Executive."
@@ -51,7 +57,7 @@ internalLinks:
     label: "Printable yearly calendar"
 related: [cpp-2027-ympe-76700-maximum-pensionable-earnings-yampe, ei-premium-rate-2027-maximum-insurable-earnings-canada, rrsp-deadline-2027-march-1-canada-tax-season-dates]
 assets:
-  overlay: false
+  overlay: true
   kicker: "Canada tax brackets, tax year 2027"
   date: "2027-01-01"
   card: { top: "14% federal rate up to", big: "$60,044", bottom: "Taxable income, Canadian dollars" }

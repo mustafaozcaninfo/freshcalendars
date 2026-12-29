@@ -7,7 +7,7 @@ authors: [jessica-hartwell]
 category: entertainment
 keywords: ["rodeo houston 2027 lineup", "houston rodeo 2027 dates", "houston rodeo 2027 schedule", "houston rodeo 2027 genre calendar"]
 assets:
-  overlay: false
+  overlay: true
   kicker: "Rodeo Houston 2027, March 2-21"
   date: "2027-01-07"
   card: { top: "Entertainer lineup due", big: "Thu., Jan. 7", bottom: "Rodeo runs March 2-21" }
@@ -41,10 +41,15 @@ downloads:
     png: "/news/downloads/rodeo-houston-2027/rodeo-houston-2027-key-dates.png"
     pages: 1
 hero:
-  src: ../../../../assets/news/rodeo-houston-2027-lineup-reveal-january-7-march-2-21-dates/rodeo-houston-2027-lineup-reveal-january-7-march-2-21-dates.jpg
-  alt: "Fresh Calendars illustration with a date card, for rodeo houston 2027 lineup"
-  title: "Rodeo Houston 2027 Lineup Comes Jan. 7; Run Is March 2-21"
-  caption: "The full entertainer lineup for Rodeo Houston 2027 is due Thursday, Jan. 7, ABC13 Houston and FOX 26 Houston reported; neither gave a time of day."
+  src: ../../../../assets/news/rodeo-houston-2027-lineup-reveal-january-7-march-2-21-dates/rodeo-houston-2027-lineup-reveal-january-7-march-2-21-dates.webp
+  alt: "NRG Park in Houston during the 2026 Houston Livestock Show and Rodeo, a file photo for rodeo houston 2027 lineup"
+  caption: "NRG Park in Houston during the 2026 Houston Livestock Show and Rodeo. File photo. The full entertainer lineup for Rodeo Houston 2027 is due Thursday, Jan. 7, ABC13 Houston and FOX 26 Houston reported; neither gave a"
+  credit: "Photo: Alexis Doine / Wikimedia Commons, cropped, edited"
+  license:
+    name: "CC0"
+    url: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    source: "https://commons.wikimedia.org/wiki/File:NRG_Park_in_Houston,_Texas_(The_2026_Houston_Livestock_Show_and_Rodeo).jpg"
+    author: "Alexis Doine"
 summary:
   - "The full entertainer lineup for Rodeo Houston 2027 is due Thursday, Jan. 7, ABC13 Houston and FOX 26 Houston reported; neither gave a time of day."
   - "The rodeo's official site dates the 2027 event March 2-21, a run of 20 nights."

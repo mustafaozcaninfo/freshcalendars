@@ -16,10 +16,15 @@ downloads:
     png: "/news/downloads/css-profile-2027/css-profile-status-check-2027.png"
     pages: 1
 hero:
-  src: ../../../../assets/news/css-profile-2027-reopen-january-15/css-profile-2027-reopen-january-15.jpg
-  alt: "Fresh Calendars illustration with a date card, for CSS Profile 2027 deadline"
-  title: "CSS Profile Expected to Reopen Jan. 15, 2027 on a New Platfo"
-  caption: "College Board says it expects to reopen CSS Profile to students on a new platform on January 15, 2027, a Friday."
+  src: ../../../../assets/news/css-profile-2027-reopen-january-15/css-profile-2027-reopen-january-15.webp
+  alt: "A campus scene at Cornell University, a file photo for CSS Profile 2027 deadline"
+  caption: "A campus scene at Cornell University. File photo. College Board says it expects to reopen CSS Profile to students on a new platform on January 15, 2027, a Friday."
+  credit: "Photo: Published for the Student Supply Store, Ithaca by The Albertype Co., Brooklyn / Wikimedia Commons, edited, edited"
+  license:
+    name: "Public domain"
+    url: "https://creativecommons.org/publicdomain/mark/1.0/"
+    source: "https://commons.wikimedia.org/wiki/File:Cornell_University_-_Campus_scene.jpg"
+    author: "Published for the Student Supply Store, Ithaca by The Albertype Co., Brooklyn"
 summary:
   - "College Board says it expects to reopen CSS Profile to students on a new platform on January 15, 2027, a Friday."
   - "Students who started but did not submit on or before November 22, 2026, must complete a new application."
@@ -43,7 +48,7 @@ internalLinks:
     label: "Printable school calendar"
 related: [fafsa-2027-28-open-now-deadlines-tax-year, regular-decision-deadlines-2027-january-1-january-5-colleges, early-decision-deadlines-2026-november-1-sunday-college-list-uc-november-30]
 assets:
-  overlay: false
+  overlay: true
   kicker: "CSS Profile 2027, Fri., Jan. 15"
   date: "2027-01-15"
   card: { top: "Expected to reopen", big: "Fri., Jan. 15", bottom: "On a new platform" }

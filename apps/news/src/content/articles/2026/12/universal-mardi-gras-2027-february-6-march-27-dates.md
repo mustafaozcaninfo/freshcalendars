@@ -7,16 +7,21 @@ authors: [jessica-hartwell]
 category: entertainment
 keywords: ["universal mardi gras 2027 dates", "universal orlando mardi gras 2027", "universal studios florida mardi gras 2027"]
 assets:
-  overlay: false
+  overlay: true
   noKit: "Universal's page gives one event date range and admission terms, with no dated schedule or lineup to print yet."
   kicker: "Universal Mardi Gras 2027"
   date: "2027-02-06"
   card: { top: "Opening day, Orlando", big: "Sat., Feb. 6", bottom: "Runs through March 27" }
 hero:
-  src: ../../../../assets/news/universal-mardi-gras-2027-february-6-march-27-dates/universal-mardi-gras-2027-february-6-march-27-dates.jpg
-  alt: "Fresh Calendars illustration with a date card, for universal mardi gras 2027 dates"
-  title: "Universal Mardi Gras 2027 Dates"
-  caption: "Universal Orlando lists Mardi Gras 2027 for Feb. 6 to March 27 at Universal Studios Florida."
+  src: ../../../../assets/news/universal-mardi-gras-2027-february-6-march-27-dates/universal-mardi-gras-2027-february-6-march-27-dates.webp
+  alt: "The Universal Orlando gateway arch, a file photo for universal mardi gras 2027 dates"
+  caption: "The Universal Orlando gateway arch. File photo. Universal Orlando lists Mardi Gras 2027 for Feb. 6 to March 27 at Universal Studios Florida."
+  credit: "Photo: Bob Linsdell / Wikimedia Commons, edited, edited"
+  license:
+    name: "CC BY 3.0"
+    url: "https://creativecommons.org/licenses/by/3.0"
+    source: "https://commons.wikimedia.org/wiki/File:Universal_Orlando_Gateway_(cropped).jpg"
+    author: "Bob Linsdell"
 summary:
   - "Universal Orlando lists Mardi Gras 2027 for Feb. 6 to March 27 at Universal Studios Florida."
   - "The event is included with a theme park ticket or Annual Pass, and blockout dates apply."

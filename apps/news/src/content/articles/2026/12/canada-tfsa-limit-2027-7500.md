@@ -7,7 +7,7 @@ authors: [aaron-kessler]
 category: money-benefits
 keywords: ["tfsa limit 2027", "tfsa contribution limit 2027", "tfsa vs rrsp limit 2027"]
 assets:
-  overlay: false
+  overlay: true
   kicker: "Canada TFSA limit for 2027"
   date: "2027-01-01"
   card: { top: "TFSA dollar limit for 2027", big: "$7,500", bottom: "Up $500 from 2026" }
@@ -55,10 +55,16 @@ downloads:
     png: "/news/downloads/tfsa-2027/canada-tfsa-rrsp-limits-2027.png"
     pages: 1
 hero:
-  src: ../../../../assets/news/canada-tfsa-limit-2027-7500/canada-tfsa-limit-2027-7500.jpg
-  alt: "Fresh Calendars illustration with a date card, for tfsa limit 2027"
-  title: "TFSA Limit 2027"
-  caption: "The TFSA dollar limit for 2027 is $7,500, according to the Canada Revenue Agency (CRA)."
+  src: ../../../../assets/news/canada-tfsa-limit-2027-7500/canada-tfsa-limit-2027-7500.webp
+  alt: "Canadian 100 dollar bills, a file photo for tfsa limit 2027"
+  caption: "Canadian 100 dollar bills. File photo. The TFSA dollar limit for 2027 is $7,500, according to the Canada Revenue Agency (CRA)."
+  credit: "Photo: Sargoth / Wikimedia Commons, cropped, edited"
+  license:
+    name: "CC0"
+    url: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    source: "https://commons.wikimedia.org/wiki/File:Canadian_Currency_100_$_bills.JPG"
+    author: "Sargoth"
+    authorUrl: "https://commons.wikimedia.org/wiki/User:Sargoth"
 summary:
   - "The TFSA dollar limit for 2027 is $7,500, according to the Canada Revenue Agency (CRA)."
   - "That is $500, or 7.1%, more than the $7,000 limit for 2026, 2025 and 2024."

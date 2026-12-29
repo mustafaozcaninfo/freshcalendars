@@ -16,10 +16,16 @@ downloads:
     png: "/news/downloads/governor-inaugurations-january-2027/governor-inauguration-dates-january-2027.png"
     pages: 1
 hero:
-  src: ../../../../assets/news/governor-inaugurations-january-2027-connecticut-georgia-texas-dates/governor-inaugurations-january-2027-connecticut-georgia-texas-dates.jpg
-  alt: "Fresh Calendars illustration with a date card, for governor inauguration date january 2027"
-  title: "Governor Inauguration Dates January 2027"
-  caption: "Connecticut's ceremony is Wednesday, Jan. 6, 2027, in Hartford: doors open at 11:00 a.m. and the ceremony begins at 12:00 p.m., per CT.gov."
+  src: ../../../../assets/news/governor-inaugurations-january-2027-connecticut-georgia-texas-dates/governor-inaugurations-january-2027-connecticut-georgia-texas-dates.webp
+  alt: "The Connecticut State Capitol in Hartford, a file photo for governor inauguration date january 2027"
+  caption: "The Connecticut State Capitol in Hartford. File photo. Connecticut's ceremony is Wednesday, Jan. 6, 2027, in Hartford: doors open at 11:00 a.m. and the ceremony begins at 12:00 p.m., per CT.gov."
+  credit: "Photo: jglazer75 / Wikimedia Commons, edited, edited"
+  license:
+    name: "CC BY 2.0"
+    url: "https://creativecommons.org/licenses/by/2.0"
+    source: "https://commons.wikimedia.org/wiki/File:Connecticut_State_Capitol,_Hartford.jpg"
+    author: "jglazer75"
+    authorUrl: "https://www.flickr.com/people/82572253@N00"
 summary:
   - "Connecticut's ceremony is Wednesday, Jan. 6, 2027, in Hartford: doors open at 11:00 a.m. and the ceremony begins at 12:00 p.m., per CT.gov."
   - "Georgia.gov schedules Governor-elect Keisha Lance Bottoms' inauguration for Tuesday, Jan. 12, 2027, at 11 a.m. at State Farm Arena in Atlanta."
@@ -49,7 +55,7 @@ internalLinks:
     label: "Printable weekly calendar"
 related: [when-do-2026-election-winners-take-office-congress-governors, 2027-elections-calendar-governor-races-kentucky-louisiana-mississippi, federal-holidays-2027-observed-dates-list]
 assets:
-  overlay: false
+  overlay: true
   kicker: "Governor inaugurations, January 2027"
   date: "2027-01-06"
   card: { top: "Connecticut ceremony", big: "Wed., Jan. 6", bottom: "Georgia Jan. 12; Texas Jan. 19, reported" }

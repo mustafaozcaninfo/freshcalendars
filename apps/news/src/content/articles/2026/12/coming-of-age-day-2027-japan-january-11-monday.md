@@ -17,7 +17,7 @@ downloads:
     pages: 1
 hero:
   src: ../../../../assets/news/coming-of-age-day-2027-japan-january-11-monday/coming-of-age-day-2027-japan-january-11-monday.jpg
-  alt: "Fresh Calendars illustration with a date card, for coming of age day 2027"
+  alt: "A tear-off calendar page reading January 2027, 11, Monday, the date of Coming of Age Day in Japan, for coming of age day 2027"
   title: "Coming of Age Day 2027 Is Monday, January 11 in Japan"
   caption: "Japan's Coming of Age Day is a national holiday on Monday, Jan. 11, 2027, according to the Cabinet Office."
 summary:
