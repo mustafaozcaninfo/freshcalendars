@@ -91,7 +91,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [cpp-2027-ympe-76700-maximum-pensionable-earnings-yampe, minimum-wage-canada-2027-by-province-next-raise-dates, rrsp-deadline-2027-march-1-canada-tax-season-dates]
+related: [cpp-2027-ympe-76700-maximum-pensionable-earnings-yampe, minimum-wage-canada-2027-by-province-next-raise-dates, new-laws-canada-january-1-2027]
 draft: false
 downloads:
   - group: "EI Premiums and Benefit Rates printables"

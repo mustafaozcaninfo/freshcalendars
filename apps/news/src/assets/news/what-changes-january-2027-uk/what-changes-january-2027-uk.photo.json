@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:33fc461c-1e6e-4bc8-8c9d-c7230edc142d",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Houses of Parliament in 2022 (cropped)",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=122737498",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Houses_of_Parliament_in_2022_%28cropped%29.jpg",
+  "width": 5616,
+  "height": 2843,
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "thumb": "https://api.openverse.org/v1/images/33fc461c-1e6e-4bc8-8c9d-c7230edc142d/thumb/",
+  "author": "Terry Ott from Washington, DC Metro Area, United States of America",
+  "authorUrl": "https://www.flickr.com/people/146878425@N05",
+  "ok": true,
+  "slug": "what-changes-january-2027-uk",
+  "fetchedAt": "2026-12-29T05:49:40.303Z",
+  "original": "5616×2843",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: Terry Ott from Washington, DC Metro Area, United States of America / wikimedia, cropped, edited",
+  "overlay": true
+}
