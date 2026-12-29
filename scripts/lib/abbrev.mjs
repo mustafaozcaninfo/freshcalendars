@@ -19,6 +19,8 @@ export const COMMON = new Set(["US", "AXS", "U.S.", "UK", "EU", "ET", "AM", "PM"
   "TOTO", "ANNIKA", "RSM", "CME",
   // Country name and brand names written in capitals (USA Network, IMAX theaters).
   "USA", "IMAX",
+  // Product brand names printed in capitals in a CPSC notice (immersion water heater stop-sale order, Dec. 2026).
+  "GYPNS", "HAIYEATBNB", "HAIYE", "LOYCEGUO", "FOREVER", "ODAUSI", "YIBEICO",
   // Words quoted as printed in capitals ("10-22-38 ASTORIA", the first xerographic copy).
   "ASTORIA",
   // Phone mnemonics (1-800-MEDICARE, 1-800-QUIT-NOW).

@@ -109,7 +109,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
-related: [new-on-hulu-december-2026-release-dates, spotify-audible-holiday-deals-2026-premium-free-trial-end-dates, new-on-disney-plus-december-2026-release-dates]
+related: [new-on-hulu-december-2026-release-dates, new-on-netflix-january-2027-release-dates, new-on-disney-plus-december-2026-release-dates]
 draft: false
 ---
 

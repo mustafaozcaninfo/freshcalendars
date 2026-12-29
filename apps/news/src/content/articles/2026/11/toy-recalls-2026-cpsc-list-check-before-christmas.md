@@ -113,7 +113,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas-day/"
     label: "When is Christmas Day?"
-related: [christmas-gift-list-budget-planner-2026, toothpaste-recall-2026-brush-buddies-evo-aru-fda-class-ii, black-friday-2026-ad-tracker-walmart-target-best-buy]
+related: [christmas-gift-list-budget-planner-2026, toothpaste-recall-2026-brush-buddies-evo-aru-fda-class-ii, immersion-water-heater-cpsc-stop-sale-order-december-31-2026]
 downloads:
   - group: "Toy Recalls 2026 printables"
     title: "Toy Recalls 2026: Check Your Toy Box"
