@@ -1410,3 +1410,4 @@ The owner's order of the evening: full work on digital calendars, planners and a
 - **Wrong facts corrected on the way:** the refill named Asten in `undated-hourly-planners-under-15` (the card is Yaridar), Full HD claimed for the Mezed 21.5 in, Picoway (10132) recommended while out of stock.
 - **Not done:** the seasonal and journal guides kept their older prices (advent, Ramadan, journals); in 15 or so list-price cells no list price of the day was read.
 - Next: "This week" in `ROUTINES.md`. `11382` rose to $459.99: refill prices when the Skylight depot guide is released on Dec. 30.
+- **Shop prices:** `price_sync.py --apply` wrote 483 offers (195 were off by 10% or more). `guide_backlinks.py` wrote 51 product pages for the new guides and the two with a replaced pick.
