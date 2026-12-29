@@ -80,7 +80,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [chilis-gift-card-deal-2026-10-bonus-card-through-december-31, restaurant-gift-card-deals-2026-bonus-cards-cheesecake-factory-panera-red-robin, carvel-gift-card-deal-2026-5-reward-card-through-january-3]
+related: [chilis-gift-card-deal-2026-10-bonus-card-through-december-31, restaurant-gift-card-deals-2026-bonus-cards-cheesecake-factory-panera-red-robin, chuys-menu-prices-2027]
 downloads:
   - group: "Chuy's Gift Card Deal 2026 and Holiday Hours printables"
     title: "Chuy's Gift Card Deal 2026 and Holiday Hours"
