@@ -63,7 +63,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [nba-mlk-day-2027-games-times-tv, sports-on-tv-today-february-19-2027, nba-all-star-voting-2027-ends-january-19]
+related: [nba-mlk-day-2027-games-times-tv, sports-on-tv-today-february-19-2027, sports-on-tv-today-february-15-2027]
 assets:
   overlay: true
   scene: none

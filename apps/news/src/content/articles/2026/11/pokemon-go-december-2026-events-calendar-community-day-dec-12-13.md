@@ -147,7 +147,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [pokemon-go-november-2026-events-calendar-community-day-pawniard, mcdonalds-pokemon-happy-meal-2026-release-date-toys-cards, pokemon-go-january-2027-events-calendar-every-date-and-time]
+related: [pokemon-go-november-2026-events-calendar-community-day-pawniard, mcdonalds-pokemon-happy-meal-2026-release-date-toys-cards]
 draft: false
 ---
 

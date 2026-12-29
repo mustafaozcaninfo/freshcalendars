@@ -8,13 +8,12 @@ category: calendar-guides
 keywords: ["months with 5 weekends 2027", "months with 5 fridays 2027", "5 sundays in a month 2027", "5 fridays 5 saturdays 5 sundays month"]
 assets:
   noKit: "A lookup table of weekday counts by month and year, with no dates to act on or steps to tick off."
-  scene: calendar
   kicker: "2027 five-weekend months"
   date: "2027-01-01"
   card: { top: "Five weekends in 2027", big: "Jan, May, Oct", bottom: "January and October add 5 Fridays" }
 hero:
   src: ../../../../assets/news/months-with-5-weekends-2027-five-fridays-saturdays-sundays/months-with-5-weekends-2027-five-fridays-saturdays-sundays.jpg
-  alt: "Illustration of a desk calendar on a table, for months with 5 weekends 2027"
+  alt: "Three small calendar grids for January, May and October 2027 with every Saturday and Sunday shaded, for months with 5 weekends 2027"
   title: "Months With 5 Weekends in 2027"
   caption: "January, May and October 2027 each have five full Saturday-Sunday weekends."
 summary:

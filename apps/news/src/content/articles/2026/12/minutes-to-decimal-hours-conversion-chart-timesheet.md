@@ -8,13 +8,12 @@ category: calendar-guides
 keywords: ["minutes to decimal hours chart", "time clock conversion chart", "45 minutes in decimal", "7 hours 30 minutes in decimal", "timesheet decimal conversion"]
 assets:
   noKit: "A lookup table of minute-to-decimal values, with no dates, steps or items to check off."
-  scene: calendar
   kicker: "Timesheet decimal hours"
   date: "2027-01-01"
   card: { top: "45 minutes is", big: "0.75", bottom: "of an hour on a timesheet" }
 hero:
   src: ../../../../assets/news/minutes-to-decimal-hours-conversion-chart-timesheet/minutes-to-decimal-hours-conversion-chart-timesheet.jpg
-  alt: "Illustration of a desk calendar on a table, for minutes to decimal hours chart"
+  alt: "A clock face with a three-quarter wedge shaded for 45 minutes beside the decimal 0.75, for minutes to decimal hours chart"
   title: "Minutes to Decimal Hours Chart"
   caption: "To turn minutes into decimal hours, divide by 60: 15 minutes is 0.25, 30 minutes is 0.50 and 45 minutes is 0.75."
 summary:

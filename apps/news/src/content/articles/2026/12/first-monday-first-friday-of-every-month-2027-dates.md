@@ -8,13 +8,12 @@ category: calendar-guides
 keywords: ["first friday of every month 2027", "first monday of the month 2027", "second tuesday of each month 2027", "last friday of the month 2027", "third thursday 2027"]
 assets:
   noKit: "A reference table of seven weekdays by month, with no single set of dates or steps for one sheet"
-  scene: calendar
   kicker: "2027 weekday dates"
   date: "2027-01-01"
   card: { top: "First Friday of 2027", big: "Fri., Jan. 1", bottom: "First Monday is Jan. 4" }
 hero:
   src: ../../../../assets/news/first-monday-first-friday-of-every-month-2027-dates/first-monday-first-friday-of-every-month-2027-dates.jpg
-  alt: "Illustration of a desk calendar on a table, for first friday of every month 2027"
+  alt: "A January 2027 calendar grid with the first Friday, Jan. 1, and the first Monday, Jan. 4, circled, for first friday of every month 2027"
   title: "First Friday of Every Month 2027"
   caption: "The first Fridays of 2027 are Jan. 1, Feb. 5, March 5, April 2, May 7, June 4, July 2, Aug. 6, Sept. 3, Oct. 1, Nov. 5 and Dec. 3."
 summary:

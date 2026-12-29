@@ -8,13 +8,12 @@ category: calendar-guides
 keywords: ["what day of the week is christmas 2027", "what day is halloween 2027", "what day is valentine's day 2027", "what day is july 4 2027", "new year's eve 2027 day of week"]
 assets:
   noKit: "A weekday lookup for holidays has no deadlines or tasks to tick off, so no kit fits it."
-  scene: calendar
   kicker: "Holiday weekdays in 2027"
   date: "2027-12-25"
   card: { top: "Christmas Day 2027", big: "Saturday", bottom: "Halloween and July 4 are Sundays" }
 hero:
   src: ../../../../assets/news/what-day-of-the-week-holidays-2027-christmas-halloween-july-4/what-day-of-the-week-holidays-2027-christmas-halloween-july-4.jpg
-  alt: "Illustration of a desk calendar on a table, for what day of the week is christmas 2027"
+  alt: "A list card giving the 2027 weekday of five holidays: Valentine's Day Sunday, July 4 Sunday, Halloween Sunday, Thanksgiving Thursday and Christmas Saturday, for what day of the week is christmas 2027"
   title: "What Day Is Christmas 2027"
   caption: "Christmas 2027 is Saturday, Dec. 25, and New Year's Eve is Friday, Dec. 31."
 summary:

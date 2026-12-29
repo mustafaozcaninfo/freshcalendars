@@ -8,7 +8,7 @@ category: calendar-guides
 keywords: ["how many days in 2027", "how many hours in a year 2027", "is 2027 a leap year", "halfway point of 2027", "middle day of the year 2027"]
 hero:
   src: ../../../../assets/news/how-many-days-in-2027-hours-minutes-seconds-midpoint/how-many-days-in-2027-hours-minutes-seconds-midpoint.jpg
-  alt: "Illustration of a desk calendar on a table, for how many days in 2027"
+  alt: "A ring of twelve month segments around the number 365, with the midpoint marked at July 2, for how many days in 2027"
   title: "How Many Days in 2027"
   caption: "2027 has 365 days, or 8,760 hours, 525,600 minutes and 31,536,000 seconds, because it is not a leap year."
 summary:
@@ -36,7 +36,6 @@ internalLinks:
 related: [how-many-weeks-in-2027-52-weeks-1-day, how-many-days-left-in-the-year, what-is-a-leap-year]
 assets:
   noKit: "A reference table of year lengths; no dates to act on or tasks to check off."
-  scene: calendar
   kicker: "How many days in 2027"
   date: "2027-07-02"
   card: { top: "Days in 2027", big: "365", bottom: "Midpoint: Fri., July 2" }

@@ -8,13 +8,12 @@ category: calendar-guides
 keywords: ["what grade is class of 2031", "class of 2027 birth year", "graduation year calculator", "kindergarten 2027 graduation year", "graduation year chart"]
 assets:
   noKit: "A grade-by-birth-date lookup chart, with no dates, deadlines or tasks to mark."
-  scene: calendar
   kicker: "Graduation year chart"
   date: "2027-09-01"
   card: { top: "Class of 2031", big: "8th grade", bottom: "in the 2026-27 school year" }
 hero:
   src: ../../../../assets/news/class-of-2027-graduation-year-chart-grade-by-birth-year/class-of-2027-graduation-year-chart-grade-by-birth-year.jpg
-  alt: "Illustration of a desk calendar on a table, for what grade is class of 2031"
+  alt: "A chart card pairing grades with graduating classes, 12th grade with the Class of 2027 and 8th grade with the Class of 2031, for what grade is class of 2031"
   title: "What Grade Is Class of 2031"
   caption: "In the 2026-27 school year, the Class of 2027 is in 12th grade, the Class of 2031 is in 8th grade and kindergarteners are the Class of 2039."
 summary:

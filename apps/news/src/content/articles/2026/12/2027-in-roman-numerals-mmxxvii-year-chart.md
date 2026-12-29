@@ -8,13 +8,12 @@ category: calendar-guides
 keywords: ["2027 in roman numerals", "MMXXVII", "roman numerals for 2027 date", "roman numeral year chart", "birth year in roman numerals"]
 assets:
   noKit: "A numeral conversion reference has no dated tasks or events for a kit to hold."
-  scene: calendar
   kicker: "2027 in Roman numerals"
   date: "2027-01-01"
   card: { top: "2027 in Roman numerals", big: "MMXXVII", bottom: "Jan. 1 is I.I.MMXXVII" }
 hero:
   src: ../../../../assets/news/2027-in-roman-numerals-mmxxvii-year-chart/2027-in-roman-numerals-mmxxvii-year-chart.jpg
-  alt: "Illustration of a desk calendar on a table, for 2027 in roman numerals"
+  alt: "The Roman numeral MMXXVII carved on a stone tablet with the sum that makes 2027, for 2027 in roman numerals"
   title: "2027 in Roman Numerals Is MMXXVII"
   caption: "2027 is MMXXVII: M + M + X + X + V + I + I, or 1000 + 1000 + 10 + 10 + 5 + 1 + 1."
 summary:

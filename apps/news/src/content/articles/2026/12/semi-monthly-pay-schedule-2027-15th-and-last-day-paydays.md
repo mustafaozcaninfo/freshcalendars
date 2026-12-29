@@ -8,7 +8,7 @@ category: calendar-guides
 keywords: ["semi monthly pay schedule 2027", "15th and 30th paydays 2027", "1st and 15th pay dates 2027", "semi-monthly vs biweekly 2027"]
 hero:
   src: ../../../../assets/news/semi-monthly-pay-schedule-2027-15th-and-last-day-paydays/semi-monthly-pay-schedule-2027-15th-and-last-day-paydays.jpg
-  alt: "Illustration of a desk calendar on a table, for semi monthly pay schedule 2027"
+  alt: "A January 2027 calendar grid with the 15th and the 31st marked as paydays, for semi monthly pay schedule 2027"
   title: "Semi-Monthly Pay Schedule 2027"
   caption: "Paid on the 15th and the last day, 8 of 24 dates in 2027 fall on a weekend or a Federal Reserve holiday."
 summary:
@@ -35,7 +35,6 @@ internalLinks:
 related: [three-paycheck-months-2027-biweekly-payday-calendar, federal-reserve-holidays-2027-bank-closures, monthly-budget-planner-2027-printable]
 assets:
   noKit: "Computed reference story in this batch: both 24-date tables are read on the page, no sheet was requested."
-  scene: calendar
   kicker: "Semi-monthly paydays 2027"
   date: "2027-01-15"
   card: { top: "Semi-monthly paydays in 2027", big: "24", bottom: "Two a month, January to December" }

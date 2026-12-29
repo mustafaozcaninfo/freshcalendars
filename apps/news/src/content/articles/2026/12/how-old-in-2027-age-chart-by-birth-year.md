@@ -8,7 +8,7 @@ category: calendar-guides
 keywords: ["how old will i be in 2027", "born in 2000 how old in 2027", "age chart 2027 by birth year", "age in 2027"]
 hero:
   src: ../../../../assets/news/how-old-in-2027-age-chart-by-birth-year/how-old-in-2027-age-chart-by-birth-year.jpg
-  alt: "Illustration of a desk calendar on a table, for how old will i be in 2027"
+  alt: "A card showing the subtraction 2027 minus 2000 equals 27 above a row of birthday candles, for how old will i be in 2027"
   title: "How Old Will I Be in 2027"
   caption: "In 2027 your age on your birthday is 2027 minus your birth year; until that day you are one year younger."
 summary:
@@ -37,7 +37,6 @@ related: [calculate-age-in-days-weeks-months, find-day-of-week-for-any-date, ann
 draft: false
 assets:
   noKit: "An age lookup chart has no dated events, deadlines or steps for any calendar-guides kit."
-  scene: calendar
   kicker: "Age in 2027 by birth year"
   date: "2027-01-01"
   card: { top: "Born in 2000?", big: "27 in 2027", bottom: "From your birthday on" }

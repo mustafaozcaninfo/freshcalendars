@@ -49,7 +49,7 @@ internalLinks:
     label: "When is Easter"
   - href: "/when-is/good-friday/"
     label: "When is Good Friday"
-related: [rodeo-houston-2027-lineup-reveal-january-7-march-2-21-dates, lollapalooza-2027-dates-not-announced-when-to-expect-tickets-lineup, coachella-stagecoach-2027-dates-lineup-indio]
+related: [miami-dade-school-calendar-2026-27-breaks, lollapalooza-2027-dates-not-announced-when-to-expect-tickets-lineup, coachella-stagecoach-2027-dates-lineup-indio]
 draft: false
 ---
 

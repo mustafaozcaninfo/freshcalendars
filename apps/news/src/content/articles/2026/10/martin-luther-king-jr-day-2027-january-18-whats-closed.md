@@ -65,7 +65,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [federal-holidays-2027-observed-dates-list, black-history-month-2027-calendar, national-day-of-racial-healing-2027-january-19-tuesday]
+related: [federal-holidays-2027-observed-dates-list, black-history-month-2027-calendar, international-holocaust-remembrance-day-2027-wednesday-january-27]
 downloads:
   - group: "Martin Luther King Jr. Day 2027 Planner printables"
     title: "Martin Luther King Jr. Day 2027 Planner"

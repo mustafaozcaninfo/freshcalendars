@@ -8,13 +8,12 @@ category: calendar-guides
 keywords: ["4-4-5 calendar 2027", "445 calendar 2027", "13 period calendar 2027", "4-4-5 fiscal calendar weeks"]
 assets:
   noKit: "period tables for a company-chosen start day; no printable is part of this batch"
-  scene: calendar
   kicker: "4-4-5 calendar, 2027"
   date: "2027-01-03"
   card: { top: "Week 1 starts", big: "Sun., Jan. 3", bottom: "52 weeks to Jan. 1, 2028" }
 hero:
   src: ../../../../assets/news/4-4-5-calendar-2027-accounting-periods-week-dates/4-4-5-calendar-2027-accounting-periods-week-dates.jpg
-  alt: "Illustration of a desk calendar on a table, for 4-4-5 calendar 2027"
+  alt: "Four rows of week blocks grouped four, four and five, one row for each quarter of a 4-4-5 calendar, for 4-4-5 calendar 2027"
   title: "4-4-5 Calendar 2027"
   caption: "With Sunday-to-Saturday weeks and a start on the Sunday nearest Jan. 1, the 2027 year runs 52 weeks, from Jan. 3, 2027 to Jan. 1, 2028."
 summary:

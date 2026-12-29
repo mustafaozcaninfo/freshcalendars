@@ -63,7 +63,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [minimum-wage-increases-january-1-2027-by-state, capmetro-austin-fares-january-10-2027, gas-tax-increase-january-1-2027-by-state]
+related: [minimum-wage-increases-january-1-2027-by-state, paid-family-leave-2027-rates-new-york-california-washington-new-jersey, gas-tax-increase-january-1-2027-by-state]
 downloads:
   - group: "Toll Increases January 2027 printables"
     title: "Toll Increases January 2027: Turnpike Rate Card"

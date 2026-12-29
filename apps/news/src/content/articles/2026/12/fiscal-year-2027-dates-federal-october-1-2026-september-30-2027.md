@@ -8,13 +8,12 @@ category: calendar-guides
 keywords: ["fiscal year 2027 dates", "when does fiscal year 2027 start", "FY2027 quarters", "federal fiscal year 2027 Q2 dates", "FY27 start date"]
 assets:
   noKit: "a reference page of computed fiscal dates with nothing to act on or mark"
-  scene: calendar
   kicker: "Federal fiscal year 2027"
   date: "2026-10-01"
   card: { top: "Fiscal year 2027 starts", big: "Oct. 1, 2026", bottom: "Ends Thu., Sept. 30, 2027" }
 hero:
   src: ../../../../assets/news/fiscal-year-2027-dates-federal-october-1-2026-september-30-2027/fiscal-year-2027-dates-federal-october-1-2026-september-30-2027.jpg
-  alt: "Illustration of a desk calendar on a table, for fiscal year 2027 dates"
+  alt: "A timeline of four quarter blocks running from October 2026 to September 2027, for fiscal year 2027 dates"
   title: "Fiscal Year 2027 Dates"
   caption: "The federal fiscal year that ends Sept. 30, 2027 began Thu., Oct. 1, 2026 and has 365 days."
 summary:
