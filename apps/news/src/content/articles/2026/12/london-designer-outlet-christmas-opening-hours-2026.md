@@ -1,12 +1,12 @@
 ---
-title: "London Designer Outlet Christmas Hours 2026: Boxing Day 9am-9pm"
-description: "London Designer Outlet opens 9am-9pm on Boxing Day, Dec. 26, and is closed Dec. 25. Day-by-day hours Dec. 18 to Jan. 4, with a printable."
+title: "London Designer Outlet Christmas Hours 2026: Jan. 1 11am to 8pm"
+description: "London Designer Outlet opens 11am-8pm on Jan. 1 and 10am-5pm on Dec. 31; its Marks & Spencer is closed Jan. 1. Hours to Jan. 4, with a printable."
 type: news
 publishedAt: "2026-12-11T19:26:00-05:00"
-updatedAt: "2026-12-11T19:26:00-05:00"
+updatedAt: "2026-12-29T01:27:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
-keywords: ["london designer outlet christmas opening hours 2026", "london designer outlet boxing day", "london designer outlet new year's day opening times", "wembley designer outlet christmas hours"]
+keywords: ["london designer outlet christmas hours 2026", "london designer outlet new year's day opening times", "wembley designer outlet new year's eve", "london designer outlet christmas opening hours 2026"]
 dateline: "Wembley, London"
 assets:
   overlay: true
@@ -19,8 +19,8 @@ assets:
     group: london-designer-outlet-christmas-hours-2026
     title: "London Designer Outlet Christmas Hours 2026-27"
     subtitle: "Opening hours posted by the outlet, Dec. 18 to Jan. 4"
-    note: "Source: London Designer Outlet, Opening Times page, Festive Opening Times, read Dec. 11, 2026; GOV.UK bank holidays. Weekdays are computed. Store, cafe and restaurant hours may differ."
-    description: "One-page London Designer Outlet Christmas opening hours card for 2026-27, Dec. 18 to Jan. 4, with Boxing Day 9am-9pm and Christmas Day closed."
+    note: "Source: London Designer Outlet, Opening Times page, Festive Opening Times, read Dec. 29, 2026; Marks & Spencer, Wembley Outlet store page; GOV.UK bank holidays. Weekdays are computed. Store, cafe and restaurant hours may differ."
+    description: "One-page London Designer Outlet Christmas opening hours card for 2026-27, Dec. 18 to Jan. 4, with Jan. 1 11am-8pm and Dec. 31 10am-5pm."
     alt: "Printable London Designer Outlet Christmas opening hours 2026-27 table from Dec. 18 to Jan. 4"
     data:
       columns:
@@ -28,22 +28,22 @@ assets:
         - { key: hours, label: "Outlet hours" }
         - { key: note, label: "Note" }
       rows:
-        - cells: { date: "Fri., Dec. 18", hours: "10am - 9pm", note: "Open 11 hours; 1 hour later than Fri., Dec. 11 (8pm)" }
+        - cells: { date: "Fri., Dec. 18", hours: "10am - 9pm", note: "11 hours" }
           src: 1
           quote: "Fri 18 Dec 2026 10:00 am - 9:00 pm"
-        - cells: { date: "Sat., Dec. 19", hours: "10am - 9pm", note: "Open 11 hours; 1 hour later than Sat., Dec. 12 (8pm)" }
+        - cells: { date: "Sat., Dec. 19", hours: "10am - 9pm", note: "11 hours" }
           src: 1
           quote: "Sat 19 Dec 2026 10:00 am - 9:00 pm"
-        - cells: { date: "Sun., Dec. 20", hours: "10am - 7pm", note: "Opens 1 hour earlier than Sun., Dec. 13 (11am)" }
+        - cells: { date: "Sun., Dec. 20", hours: "10am - 7pm", note: "9 hours" }
           src: 1
           quote: "Sun 20 Dec 2026 10:00 am - 7:00 pm"
-        - cells: { date: "Mon., Dec. 21", hours: "10am - 9pm", note: "Closes 1 hour later than Mon., Dec. 14 (8pm)" }
+        - cells: { date: "Mon., Dec. 21", hours: "10am - 9pm", note: "11 hours" }
           src: 1
           quote: "Mon 21 Dec 2026 10:00 am - 9:00 pm"
-        - cells: { date: "Tue., Dec. 22", hours: "10am - 9pm", note: "Closes 1 hour later than Tue., Dec. 15 (8pm)" }
+        - cells: { date: "Tue., Dec. 22", hours: "10am - 9pm", note: "11 hours" }
           src: 1
           quote: "Tue 22 Dec 2026 10:00 am - 9:00 pm"
-        - cells: { date: "Wed., Dec. 23", hours: "10am - 9pm", note: "Closes 1 hour later than Wed., Dec. 16 (8pm)" }
+        - cells: { date: "Wed., Dec. 23", hours: "10am - 9pm", note: "11 hours" }
           src: 1
           quote: "Wed 23 Dec 2026 10:00 am - 9:00 pm"
         - cells: { date: "Thu., Dec. 24, Christmas Eve", hours: "10am - 4pm", note: "Shortest day on the list, 6 hours" }
@@ -52,13 +52,13 @@ assets:
         - cells: { date: "Fri., Dec. 25, Christmas Day", hours: "Closed", note: "Closed" }
           src: 1
           quote: "Fri 25 Dec 2026 CLOSED"
-        - cells: { date: "Sat., Dec. 26, Boxing Day", hours: "9am - 9pm", note: "Longest day on the list, 12 hours; opens at 9am" }
+        - cells: { date: "Sat., Dec. 26, Boxing Day", hours: "9am - 9pm", note: "Longest day on the list, 12 hours" }
           src: 1
           quote: "Sat 26 Dec 2026 9:00 am - 9:00 pm"
-        - cells: { date: "Sun., Dec. 27", hours: "10am - 7pm", note: "Sunday rule on the page applies to larger stores" }
+        - cells: { date: "Sun., Dec. 27", hours: "10am - 7pm", note: "9 hours" }
           src: 1
           quote: "Sun 27 Dec 2026 10:00 am - 7:00 pm"
-        - cells: { date: "Mon., Dec. 28, bank holiday", hours: "10am - 8pm", note: "Substitute Boxing Day bank holiday; normal hours" }
+        - cells: { date: "Mon., Dec. 28, bank holiday", hours: "10am - 8pm", note: "Substitute Boxing Day bank holiday" }
           src: 1
           quote: "Mon 28 Dec 2026 10:00 am - 8:00 pm"
         - cells: { date: "Tue., Dec. 29", hours: "10am - 8pm", note: "10 hours" }
@@ -70,13 +70,13 @@ assets:
         - cells: { date: "Thu., Dec. 31, New Year's Eve", hours: "10am - 5pm", note: "7 hours" }
           src: 1
           quote: "Thu 31 Dec 2026 10:00 am - 5:00 pm"
-        - cells: { date: "Fri., Jan. 1, 2027, New Year's Day", hours: "11am - 8pm", note: "Bank holiday; opens at 11am" }
+        - cells: { date: "Fri., Jan. 1, 2027, New Year's Day", hours: "11am - 8pm", note: "Bank holiday; M&S closed all day" }
           src: 1
           quote: "Fri 01 Jan 2027 11:00 am - 8:00 pm"
         - cells: { date: "Sat., Jan. 2", hours: "10am - 8pm", note: "10 hours" }
           src: 1
           quote: "Sat 02 Jan 2027 10:00 am - 8:00 pm"
-        - cells: { date: "Sun., Jan. 3", hours: "11am - 6pm", note: "Sunday rule on the page applies to larger stores" }
+        - cells: { date: "Sun., Jan. 3", hours: "11am - 6pm", note: "M&S 11am-5pm" }
           src: 1
           quote: "Sun 03 Jan 2027 11:00 am - 6:00 pm"
         - cells: { date: "Mon., Jan. 4", hours: "10am - 8pm", note: "10 hours" }
@@ -95,27 +95,32 @@ hero:
     author: "J Whatley"
     authorUrl: "https://www.geograph.org.uk/profile/25788"
 summary:
-  - "London Designer Outlet in Wembley opens 9am-9pm on Boxing Day, Saturday, Dec. 26, 2026, according to its Opening Times page."
-  - "Christmas Eve, Thursday, Dec. 24, is 10am-4pm, and the page lists Christmas Day, Friday, Dec. 25, as closed."
-  - "Dec. 28, the substitute Boxing Day bank holiday, runs 10am-8pm; New Year's Eve is 10am-5pm and New Year's Day, Jan. 1, 2027, is 11am-8pm."
+  - "London Designer Outlet in Wembley opens 11am-8pm on New Year's Day, Friday, Jan. 1, 2027, according to its Opening Times page."
+  - "New Year's Eve, Thursday, Dec. 31, 2026, is 10am-5pm at the outlet, and its Marks & Spencer store keeps the same hours."
+  - "The Marks & Spencer in the outlet is closed on Jan. 1, the retailer's Wembley Outlet store page shows."
 faq:
-  - q: "What are London Designer Outlet Boxing Day opening hours?"
-    a: "9am-9pm on Saturday, Dec. 26, 2026, according to the outlet's Festive Opening Times."
-  - q: "Is London Designer Outlet open on Christmas Day 2026?"
-    a: "No. The outlet's festive list shows Friday, Dec. 25, as closed."
   - q: "What are London Designer Outlet New Year's Day opening times?"
-    a: "11am-8pm on Friday, Jan. 1, 2027, according to the outlet's Festive Opening Times."
+    a: "The outlet lists 11am-8pm for Friday, Jan. 1, 2027, an hour later start than the 10am on Saturday, Jan. 2."
+  - q: "What time does Wembley designer outlet close on New Year's Eve?"
+    a: "At 5pm on Thursday, Dec. 31, 2026, after a 10am opening, according to the outlet's Festive Opening Times."
+  - q: "Is M&S at London Designer Outlet open on New Year's Day?"
+    a: "No. Marks & Spencer lists its Wembley Outlet store, Unit 27-35, as closed on Jan. 1 and open 10am-8pm on Jan. 2."
 sources:
   - title: "Opening Times"
     url: "https://www.londondesigneroutlet.com/opening-times/"
     publisher: "London Designer Outlet"
-    date: "2026-12-11"
+    date: "2026-12-29"
   - title: "UK bank holidays"
     url: "https://www.gov.uk/bank-holidays"
     publisher: "GOV.UK"
-  - title: "Christmas Day (Trading) Act 2004, section 1"
-    url: "https://www.legislation.gov.uk/ukpga/2004/26/section/1"
-    publisher: "legislation.gov.uk"
+  - title: "Wembley Outlet"
+    url: "https://www.marksandspencer.com/stores/wembley-outlet-5279"
+    publisher: "Marks & Spencer"
+    date: "2026-12-29"
+  - title: "Cineworld Complex"
+    url: "https://www.londondesigneroutlet.com/stores/cineworld-complex/"
+    publisher: "London Designer Outlet"
+    date: "2026-12-29"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -125,7 +130,7 @@ related: [west-midlands-designer-outlet-christmas-opening-hours-2026, brent-cros
 downloads:
   - group: "London Designer Outlet Christmas Hours 2026-27 printables"
     title: "London Designer Outlet Christmas Hours 2026-27"
-    description: "One-page London Designer Outlet Christmas opening hours card for 2026-27, Dec. 18 to Jan. 4, with Boxing Day 9am-9pm and Christmas Day closed."
+    description: "One-page London Designer Outlet Christmas opening hours card for 2026-27, Dec. 18 to Jan. 4, with Jan. 1 11am-8pm and Dec. 31 10am-5pm."
     preview: ../../../../assets/news/london-designer-outlet-christmas-hours-2026/london-designer-outlet-christmas-hours-2026-2027.png
     alt: "Printable London Designer Outlet Christmas opening hours 2026-27 table from Dec. 18 to Jan. 4"
     pdf: "/news/downloads/london-designer-outlet-christmas-hours-2026/london-designer-outlet-christmas-hours-2026-2027.pdf"
@@ -133,7 +138,7 @@ downloads:
     pages: 1
   - group: "London Designer Outlet Christmas Hours 2026-27 printables"
     title: "London Designer Outlet Christmas Hours 2026-27 (A4)"
-    description: "One-page London Designer Outlet Christmas opening hours card for 2026-27, Dec. 18 to Jan. 4, with Boxing Day 9am-9pm and Christmas Day closed. A4 paper."
+    description: "One-page London Designer Outlet Christmas opening hours card for 2026-27, Dec. 18 to Jan. 4, with Jan. 1 11am-8pm and Dec. 31 10am-5pm. A4 paper."
     preview: ../../../../assets/news/london-designer-outlet-christmas-hours-2026/london-designer-outlet-christmas-hours-2026-2027-a4.png
     alt: "Printable London Designer Outlet Christmas opening hours 2026-27 table from Dec. 18 to Jan. 4, A4"
     pdf: "/news/downloads/london-designer-outlet-christmas-hours-2026/london-designer-outlet-christmas-hours-2026-2027-a4.pdf"
@@ -142,51 +147,43 @@ downloads:
 draft: false
 ---
 
-**London Designer Outlet in Wembley opens 9am-9pm on Boxing Day, Saturday, Dec. 26, 2026, and 10am-4pm on Christmas Eve, Thursday, Dec. 24, according to the outlet's Opening Times page.** The same list shows Christmas Day, Friday, Dec. 25, as closed.
+**London Designer Outlet in Wembley opens 11am-8pm on New Year's Day, Friday, Jan. 1, 2027, and 10am-5pm on New Year's Eve, Thursday, Dec. 31, 2026, according to the outlet's Opening Times page.** The Marks & Spencer (M&S) store inside the outlet is closed on Jan. 1, its own store page shows.
 
-## London Designer Outlet hours, Dec. 18 to Jan. 4
+## New Year opening times, Dec. 29 to Jan. 4
 
-The "Festive Opening Times" list on the outlet's Opening Times page covers Dec. 18, 2026 to Jan. 4, 2027. The last column compares each day with the same weekday in the current week on that page (Dec. 11 to 17); weekdays and hour counts are computed.
-
-| Date | Hours | Note |
+| Date | Outlet | M&S store |
 |---|---|---|
-| Fri., Dec. 18 | 10am-9pm | 1 hour later than Fri., Dec. 11 (8pm) |
-| Sat., Dec. 19 | 10am-9pm | 1 hour later than Sat., Dec. 12 (8pm) |
-| Sun., Dec. 20 | 10am-7pm | Opens 1 hour earlier than Sun., Dec. 13 (11am) |
-| Mon., Dec. 21 | 10am-9pm | Closes 1 hour later than Mon., Dec. 14 (8pm) |
-| Tue., Dec. 22 | 10am-9pm | Closes 1 hour later than Tue., Dec. 15 (8pm) |
-| Wed., Dec. 23 | 10am-9pm | Closes 1 hour later than Wed., Dec. 16 (8pm) |
-| Thu., Dec. 24, Christmas Eve | 10am-4pm | Shortest day on the list, 6 hours |
-| Fri., Dec. 25, Christmas Day | Closed | Closed |
-| **Sat., Dec. 26, Boxing Day** | **9am-9pm** | Longest day on the list, 12 hours |
-| Sun., Dec. 27 | 10am-7pm | See the Sunday rule below |
-| Mon., Dec. 28, bank holiday | 10am-8pm | Substitute Boxing Day; normal hours |
-| Tue., Dec. 29 | 10am-8pm | 10 hours |
-| Wed., Dec. 30 | 10am-8pm | 10 hours |
-| Thu., Dec. 31, New Year's Eve | 10am-5pm | 7 hours |
-| Fri., Jan. 1, 2027, New Year's Day | 11am-8pm | Bank holiday; opens at 11am |
-| Sat., Jan. 2 | 10am-8pm | 10 hours |
-| Sun., Jan. 3 | 11am-6pm | See the Sunday rule below |
-| Mon., Jan. 4 | 10am-8pm | 10 hours |
+| Tue., Dec. 29 | 10am-8pm | 10am-8pm |
+| Wed., Dec. 30 | 10am-8pm | 10am-8pm |
+| Thu., Dec. 31, New Year's Eve | 10am-5pm | 10am-5pm |
+| **Fri., Jan. 1, New Year's Day** | **11am-8pm** | **Closed** |
+| Sat., Jan. 2 | 10am-8pm | 10am-8pm |
+| Sun., Jan. 3 | 11am-6pm | 11am-5pm (browsing from 10:45am) |
+| Mon., Jan. 4 | 10am-8pm | 10am-8pm |
 
-The page also says "Opening times may vary per store/café/restaurant, please visit individual store pages for details." The outlet's address is Wembley Park Boulevard, Wembley, London HA9 0FD.
+Outlet hours come from the "Festive Opening Times" list; M&S hours come from the Marks & Spencer page for Wembley Outlet, Unit 27-35. The outlet says "Opening times may vary per store/café/restaurant, please visit individual store pages for details." Its address is Wembley Park Boulevard, Wembley, London HA9 0FD. GOV.UK lists Jan. 1 as the New Year's Day bank holiday in England and Wales.
 
-## Which days at the Wembley outlet run until 9pm?
+## Larger stores and Cineworld at the Wembley outlet
 
-Six days close at 9pm: Dec. 18, 19, 21, 22 and 23, plus Boxing Day. Dec. 20, a Sunday, closes at 7pm. The current week, Dec. 11 to 17, closes at 8pm on every day except Sunday, Dec. 13, which closes at 7pm and opens at 11am. Boxing Day is the only day on the list that opens at 9am; every other open day starts at 10am or 11am.
+The outlet's general Sunday rule reads: "On Sundays, our larger stores are split into two separate opening hours, 11am-5pm or 12pm-6pm." Skechers, Next and M&S are listed at 11am-5pm. Nike, Adidas, Tommy Hilfiger, Calvin Klein and Guess are listed at 12pm-6pm. The rule is not dated for Jan. 3, so check a store's own page before going.
 
-## Is London Designer Outlet open on Christmas Day?
+The outlet's Cineworld page says the cinema opens 30 minutes before the start of the first film, and at 9.30am on Sundays. It gives no dated festive hours.
 
-The festive list shows Friday, Dec. 25, as closed. Under the Christmas Day (Trading) Act 2004, large shops of more than 280 square metres in England and Wales may not open on Christmas Day, according to legislation.gov.uk. The outlet's page does not say whether that law is the reason. For a shopping centre near the outlet, see the [Brent Cross hours story](/news/brent-cross-christmas-opening-hours-2026/).
+## Christmas hours from Dec. 18 to 28
 
-## Boxing Day and the Dec. 28 bank holiday
+These were the hours on the outlet's festive list for the days now past.
 
-GOV.UK lists Friday, Dec. 25, as Christmas Day and Monday, Dec. 28, as Boxing Day (substitute day) for England and Wales in 2026, and Friday, Jan. 1, 2027, as New Year's Day. Boxing Day itself, Saturday, Dec. 26, is a long day at the outlet, 9am-9pm. On the bank holiday Monday, Dec. 28, the page lists 10am-8pm, the same hours as the following Tuesday and Wednesday. Compare with another London centre in the [Westfield London Boxing Day hours story](/news/westfield-london-christmas-opening-hours-2026-boxing-day/).
+| Dates | Outlet hours listed |
+|---|---|
+| Fri., Dec. 18 and Sat., Dec. 19 | 10am-9pm |
+| Sun., Dec. 20 | 10am-7pm |
+| Mon., Dec. 21, Tue., Dec. 22 and Wed., Dec. 23 | 10am-9pm |
+| Thu., Dec. 24, Christmas Eve | 10am-4pm |
+| Fri., Dec. 25, Christmas Day | Closed |
+| Sat., Dec. 26, Boxing Day | 9am-9pm |
+| Sun., Dec. 27 | 10am-7pm |
+| Mon., Dec. 28, substitute Boxing Day bank holiday | 10am-8pm |
 
-## Sunday opening times for larger stores
+Boxing Day was the longest day on the list, at 12 hours, and Christmas Eve the shortest open day, at 6.
 
-The page states a general Sunday rule: "On Sundays, our larger stores are split into two separate opening hours, 11am-5pm or 12pm-6pm." Skechers, Next and M&S are listed at 11am-5pm. Nike, Adidas, Tommy Hilfiger, Calvin Klein and Guess are listed at 12pm-6pm. The page gives no separate store times for the festive Sundays, Dec. 20, Dec. 27 and Jan. 3, so check a store's own page.
-
-## New Year's Eve and New Year's Day hours
-
-Thursday, Dec. 31, is 10am-5pm, 3 hours shorter than the 10am-8pm of Dec. 29 and 30. New Year's Day, Friday, Jan. 1, 2027, runs 11am-8pm, an hour later start than the 10am of the days around it. The following Sunday, Jan. 3, is 11am-6pm. Print the [December 2026 calendar](/december-calendars.html) and the [January 2027 calendar](/january-calendars.html) next to the hours card. For another designer outlet, see the [West Midlands Designer Outlet hours story](/news/west-midlands-designer-outlet-christmas-opening-hours-2026/).
+The [December 2026 calendar](/december-calendars.html) and the [January 2027 calendar](/january-calendars.html) print alongside the hours card. Other centres have their own lists: [Brent Cross](/news/brent-cross-christmas-opening-hours-2026/), [Westfield London](/news/westfield-london-christmas-opening-hours-2026-boxing-day/) and [West Midlands Designer Outlet](/news/west-midlands-designer-outlet-christmas-opening-hours-2026/).

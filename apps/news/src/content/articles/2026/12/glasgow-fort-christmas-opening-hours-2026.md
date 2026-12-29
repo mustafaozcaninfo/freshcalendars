@@ -1,9 +1,9 @@
 ---
-title: "Glasgow Fort Christmas Opening Hours 2026: Open to Midnight Dec. 21-23"
-description: "Glasgow Fort is open until midnight Dec. 21-23, closed Dec. 25 and open until 7pm Dec. 26-27. Day-by-day table against usual hours, plus a printable."
+title: "Glasgow Fort Christmas Opening Hours 2026: New Year's Eve Until 5pm"
+description: "Glasgow Fort is open until 5pm on Thu., Dec. 31. On Jan. 1 only restaurants and cinema are listed, Marks & Spencer is closed, and Jan. 2 is normal."
 type: news
 publishedAt: "2026-12-10T06:00:00-05:00"
-updatedAt: "2026-12-10T06:00:00-05:00"
+updatedAt: "2026-12-29T01:27:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["glasgow fort christmas opening hours 2026", "glasgow fort boxing day opening hours", "glasgow fort late night shopping december 2026", "glasgow fort new years day"]
@@ -19,7 +19,7 @@ assets:
     group: glasgow-fort-christmas-hours-2026
     title: "Glasgow Fort Christmas Hours 2026-27"
     subtitle: "Centre hours against usual hours, Dec. 14 to Jan. 2"
-    note: "Source: Glasgow Fort, Christmas Opening Hours; Glasgow Fort, Opening Times; GOV.UK bank holidays. Usual close is the centre's standing weekday, Saturday or Sunday time. Stores may vary."
+    note: "Source: Glasgow Fort, Christmas Opening Hours; Glasgow Fort, Opening Times; Marks & Spencer, Glasgow Fort store page; GOV.UK bank holidays. Usual close is the centre's standing weekday, Saturday or Sunday time. Stores may vary."
     description: "One-page Glasgow Fort Christmas hours card for 2026-27: posted centre hours against usual closing times from Dec. 14 to Jan. 2."
     alt: "Printable Glasgow Fort Christmas hours 2026-27 table from Dec. 14 to Jan. 2"
     data:
@@ -53,16 +53,16 @@ assets:
         - cells: { date: "Mon., Dec. 28 to Wed., Dec. 30", posted: "Normal hours", usual: "10pm", note: "Dec. 28 is Scotland's Boxing Day substitute bank holiday" }
           src: 1
           quote: "28–30 December: Normal opening hours"
-        - cells: { date: "Thu., Dec. 31, New Year's Eve", posted: "Until 5pm", usual: "10pm", note: "-" }
+        - cells: { date: "Thu., Dec. 31, New Year's Eve", posted: "Until 5pm", usual: "10pm", note: "M&S 8am to 6pm" }
           src: 1
           quote: "31 December: Open until 5pm"
-        - cells: { date: "Fri., Jan. 1, New Year's Day", posted: "Restaurants and cinema open", usual: "10pm", note: "Bank holiday in Scotland; some stores closed" }
+        - cells: { date: "Fri., Jan. 1, New Year's Day", posted: "Restaurants and cinema open", usual: "10pm", note: "Bank holiday in Scotland; M&S and some stores closed" }
           src: 1
           quote: "1 January: Restaurants and cinema open"
-        - cells: { date: "Sat., Jan. 2", posted: "Normal hours resume", usual: "7pm", note: "-" }
+        - cells: { date: "Sat., Jan. 2", posted: "Normal hours resume", usual: "7pm", note: "M&S 9am to 7.30pm" }
           src: 1
           quote: "2 January: Normal opening hours resume"
-      note: "Some retailers may extend or reduce their hours, and some stores are closed on Boxing Day and New Year's Day. Check with the store before you travel."
+      note: "Some retailers may extend or reduce their hours, and some stores are closed on Boxing Day and New Year's Day. Check with the store before you travel. Marks & Spencer lists its Glasgow Fort store as 8am to 6pm on Dec. 31, closed Jan. 1 and 9am to 7.30pm on Jan. 2."
 hero:
   src: ../../../../assets/news/glasgow-fort-christmas-opening-hours-2026/glasgow-fort-christmas-opening-hours-2026.webp
   alt: "Deer sculptures and car park at Glasgow Fort shopping centre, a file photo for Glasgow Fort Christmas opening hours 2026"
@@ -75,18 +75,19 @@ hero:
     author: "Thomas Nugent"
     authorUrl: "https://www.geograph.org.uk/profile/4827"
 summary:
-  - "Glasgow Fort is open until midnight on Monday, Dec. 21, Tuesday, Dec. 22 and Wednesday, Dec. 23, 2026, and closed on Christmas Day, Friday, Dec. 25."
-  - "The centre is open until 5pm on Thursday, Dec. 24 and Thursday, Dec. 31, and until 7pm on Saturday, Dec. 26 and Sunday, Dec. 27."
-  - "On Friday, Jan. 1, 2027 only the restaurants and cinema are listed as open; normal trading hours resume on Saturday, Jan. 2."
+  - "Glasgow Fort is open until 5pm on New Year's Eve, Thursday, Dec. 31, 2026."
+  - "The centre lists only restaurants and cinema as open on Friday, Jan. 1, 2027, and Marks & Spencer lists its Glasgow Fort store as closed."
+  - "Normal centre opening hours resume on Saturday, Jan. 2."
+  - "Marks & Spencer lists 8am to 6pm on Dec. 31, an hour later than the centre's 5pm close."
 faq:
-  - q: "Is Glasgow Fort open on Boxing Day 2026?"
-    a: "Yes, until 7pm on Saturday, Dec. 26 and Sunday, Dec. 27. The centre notes that some stores are closed on Boxing Day, so check with the store."
+  - q: "What time does Glasgow Fort close on New Year's Eve 2026?"
+    a: "5pm on Thursday, Dec. 31. That is five hours earlier than the usual 10pm weekday close on the centre's opening times page."
   - q: "Is Glasgow Fort open on New Year's Day 2027?"
-    a: "The restaurants and cinema are open on Friday, Jan. 1, 2027. The centre does not list shop hours that day and says some stores are closed."
-  - q: "Is Glasgow Fort open until midnight before Christmas?"
-    a: "Yes, from Monday, Dec. 21 to Wednesday, Dec. 23, 2026. On Saturday, Dec. 19 and Sunday, Dec. 20 it is open until 8pm."
-  - q: "What time does Glasgow Fort close on Christmas Eve 2026?"
-    a: "5pm on Thursday, Dec. 24. The centre's page gives closing times only, not opening times."
+    a: "The restaurants and cinema are open on Friday, Jan. 1. The centre does not list shop hours for the day and says some stores are closed."
+  - q: "What are Glasgow Fort's hours on Jan. 3 and Jan. 4, 2027?"
+    a: "The Christmas page has no row for either day. The usual hours on the opening times page are 10am to 6pm on Sunday and 10am to 10pm on Monday."
+  - q: "Was Glasgow Fort open on Boxing Day 2026?"
+    a: "The centre listed closing at 7pm on Saturday, Dec. 26 and Sunday, Dec. 27, with a note that some stores were closed on Boxing Day."
 sources:
   - title: "Christmas Opening Hours - Glasgow Fort"
     url: "https://www.glasgowfort.com/news/christmas-opening-times"
@@ -98,6 +99,10 @@ sources:
   - title: "Bank holidays"
     url: "https://www.gov.uk/bank-holidays"
     publisher: "GOV.UK"
+  - title: "Glasgow Fort"
+    url: "https://www.marksandspencer.com/stores/glasgow-fort-1440"
+    publisher: "Marks & Spencer"
+    date: "2026-12-29"
 internalLinks:
   - href: "/when-is/uk-boxing-day/"
     label: "When is Boxing Day in the UK?"
@@ -127,44 +132,58 @@ downloads:
 draft: false
 ---
 
-**Glasgow Fort is open until midnight from Monday, Dec. 21 to Wednesday, Dec. 23, 2026, closed on Christmas Day, Friday, Dec. 25, and open until 7pm on Boxing Day, Saturday, Dec. 26, according to the centre's "Christmas Opening Hours" page.** The page, last updated Wednesday, Nov. 11, gives closing times only, so it lists no opening time for the festive days.
+**Glasgow Fort is open until 5pm on New Year's Eve, Thursday, Dec. 31, 2026, and lists only its restaurants and cinema as open on Friday, Jan. 1, 2027, according to the centre's "[Christmas Opening Hours](https://www.glasgowfort.com/news/christmas-opening-times)" page.** Marks & Spencer (M&S) lists its store there as closed on Jan. 1. Normal centre hours resume on Saturday, Jan. 2.
 
-## Glasgow Fort hours, Dec. 14 to Jan. 2
+## Glasgow Fort New Year hours, Dec. 29 to Jan. 4
 
-The centre's page lists its hours by date range. The "Usual close" column is the centre's standing closing time on its [opening times page](https://www.glasgowfort.com/opening-times): 10pm Monday to Friday, 7pm Saturday and 6pm Sunday. Weekdays and that comparison are computed. Where the Christmas page says "Normal opening hours", the usual times apply.
+The Christmas page, last updated Wednesday, Nov. 11, gives no opening times. The usual hours come from the centre's [opening times page](https://www.glasgowfort.com/opening-times): 10am to 10pm Monday to Friday, 9am to 7pm Saturday and 10am to 6pm Sunday.
 
-| Date | Centre hours posted | Usual close | Notes |
-|---|---|---|---|
-| Mon., Dec. 14 to Fri., Dec. 18 | Normal hours | 10pm | - |
-| Sat., Dec. 19 and Sun., Dec. 20 | Until 8pm | 7pm Sat., 6pm Sun. | - |
-| Mon., Dec. 21 to Wed., Dec. 23 | Until midnight | 10pm | - |
-| Thu., Dec. 24, Christmas Eve | Until 5pm | 10pm | - |
-| Fri., Dec. 25, Christmas Day | Closed | - | Bank holiday in Scotland |
-| Sat., Dec. 26, Boxing Day | Until 7pm | 7pm | Some stores closed |
-| Sun., Dec. 27 | Until 7pm | 6pm | - |
-| Mon., Dec. 28 to Wed., Dec. 30 | Normal hours | 10pm | Dec. 28 is Scotland's Boxing Day substitute bank holiday |
-| Thu., Dec. 31, New Year's Eve | Until 5pm | 10pm | - |
-| Fri., Jan. 1, New Year's Day | Restaurants and cinema open | 10pm | Bank holiday in Scotland; some stores closed |
-| Sat., Jan. 2 | Normal hours resume | 7pm | - |
+| Date | Christmas page | Usual hours |
+|---|---|---|
+| Tue., Dec. 29 and Wed., Dec. 30 | Normal opening hours | 10am to 10pm |
+| Thu., Dec. 31, New Year's Eve | Open until 5pm | 10am to 10pm |
+| Fri., Jan. 1, New Year's Day | Restaurants and cinema open | 10am to 10pm |
+| Sat., Jan. 2 | Normal opening hours resume | 9am to 7pm |
+| Sun., Jan. 3 | No row | Usual hours: 10am to 6pm |
+| Mon., Jan. 4 | No row | Usual hours: 10am to 10pm |
 
-The centre adds: "Some of our retailers may extend or reduce their opening hours for Christmas. We would always recommend checking with individual retailers directly before you travel, to avoid disappointment." It also notes: "Normal trading hours will resume 2nd January 2027."
+The centre says some retailers may extend or reduce their hours and recommends checking with individual stores before you travel.
 
-## Late nights at Glasgow Fort before Christmas
+## Marks & Spencer hours at Glasgow Fort over New Year
 
-Against the standing hours, three days run later. Saturday, Dec. 19 and Sunday, Dec. 20 close at 8pm, one hour and two hours after the usual 7pm and 6pm. Monday, Dec. 21 to Wednesday, Dec. 23 close at midnight, two hours after the usual 10pm. Thursday, Dec. 24 then closes at 5pm.
+The [M&S Glasgow Fort store page](https://www.marksandspencer.com/stores/glasgow-fort-1440) lists these hours. On Dec. 31 the store's 6pm close is an hour later than the 5pm the centre gives.
 
-## Is Glasgow Fort open on Boxing Day and New Year's Day?
+| Date | M&S Glasgow Fort |
+|---|---|
+| Tue., Dec. 29 | 8am to 10pm |
+| Wed., Dec. 30 | 8am to 10pm |
+| Thu., Dec. 31 | 8am to 6pm |
+| Fri., Jan. 1 | Closed |
+| Sat., Jan. 2 | 9am to 7.30pm |
+| Sun., Jan. 3 | 9am to 7pm |
+| Mon., Jan. 4 | 9am to 10pm |
 
-The centre is closed on Friday, Dec. 25. On Saturday, Dec. 26 and Sunday, Dec. 27 it is open until 7pm, which matches the usual Saturday close and is an hour past the usual 6pm on a Sunday. The page carries a note: "*Please note, some of our stores are closed on Boxing Day and New Year's Day- check directly with stores for details."
+## New Year bank holidays in Scotland
 
-For Friday, Jan. 1, 2027 the page says "Restaurants and cinema open" and gives no shop hours. Normal opening hours resume on Saturday, Jan. 2. The page does not list hours for Jan. 3.
+The [GOV.UK bank holiday list](https://www.gov.uk/bank-holidays) shows Friday, Jan. 1 (New Year's Day) and Monday, Jan. 4 (2nd January, substitute day) as bank holidays in Scotland. The centre's Christmas page also says some stores are closed on New Year's Day.
 
-## Glasgow Fort and Scotland's bank holidays
+## Glasgow Fort Christmas hours, Dec. 14 to 28
 
-The [GOV.UK bank holiday list](https://www.gov.uk/bank-holidays) gives Scotland 2026 bank holidays on Friday, Dec. 25 (Christmas Day) and Monday, Dec. 28 (Boxing Day, substitute day), and for 2027 on Friday, Jan. 1 (New Year's Day) and Monday, Jan. 4 (2nd January, substitute day). The centre lists Monday, Dec. 28 under "Normal opening hours", from Dec. 28 to Dec. 30.
+These were the hours the centre posted for the days before New Year. It listed midnight closing from Dec. 21 to 23, two hours past the usual 10pm.
 
-For other Scottish centres, see the [Silverburn hours story](/news/silverburn-christmas-opening-hours-2026/) and the [Fort Kinnaird hours story](/news/fort-kinnaird-christmas-opening-hours-2026/). The [Scottish bank holiday story](/news/uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28/) explains the Dec. 28 substitute day.
+| Date | Centre hours posted | Usual close |
+|---|---|---|
+| Mon., Dec. 14 to Fri., Dec. 18 | Normal hours | 10pm |
+| Sat., Dec. 19 and Sun., Dec. 20 | Until 8pm | 7pm Sat., 6pm Sun. |
+| Mon., Dec. 21 to Wed., Dec. 23 | Until midnight | 10pm |
+| Thu., Dec. 24, Christmas Eve | Until 5pm | 10pm |
+| Fri., Dec. 25, Christmas Day | Closed | - |
+| Sat., Dec. 26, Boxing Day | Until 7pm | 7pm |
+| Sun., Dec. 27 | Until 7pm | 6pm |
+| Mon., Dec. 28 | Normal hours | 10pm |
+
+Dec. 28 was Scotland's Boxing Day substitute bank holiday, explained in the [Scottish bank holiday story](/news/uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28/). See also [when Boxing Day falls in the UK](/when-is/uk-boxing-day/).
 
 ## Printable Glasgow Fort hours card
 
-The printable repeats every row of the table on one page, with a note to check your own store. Print the [December 2026 calendar](/december-calendars.html) or the [January 2027 calendar](/january-calendars.html) beside it, and see [when Boxing Day falls in the UK](/when-is/uk-boxing-day/).
+The one-page card covers the centre's posted hours from Dec. 14 to Jan. 2, with the M&S times for Dec. 31 to Jan. 2 in the Notes column. Keep the [December 2026 calendar](/december-calendars.html) or the [January 2027 calendar](/january-calendars.html) beside it. For other Scottish centres, see the [Silverburn hours story](/news/silverburn-christmas-opening-hours-2026/) and the [Fort Kinnaird hours story](/news/fort-kinnaird-christmas-opening-hours-2026/).
