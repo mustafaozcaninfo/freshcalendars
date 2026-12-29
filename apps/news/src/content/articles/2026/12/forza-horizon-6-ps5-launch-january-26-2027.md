@@ -75,6 +75,8 @@ draft: false
 
 **Forza Horizon 6 comes to PlayStation 5 (PS5) on Tuesday, Jan. 26, 2027, according to Gematsu and Tbreak.** Pre-ordering the Premium Edition moves the start up to Thursday, Jan. 21. From Tuesday, Dec. 29, 2026, the launch is 28 days away and early access is 23 days away.
 
+Two dates matter. The earlier one, Jan. 21, is for buyers of the Premium edition, and the later one, Jan. 26, is the day the game opens to everyone else on PlayStation 5, according to both reports. Five days apart.
+
 ## When does Forza Horizon 6 come out on PS5?
 
 Gematsu reported on Oct. 8, 2026, that the game "will launch for PlayStation 5 on January 26, 2027". Tbreak's report of Oct. 9, updated Dec. 23, gives the same day. Xbox's own [Forza Horizon 6 page](https://www.xbox.com/en-US/games/forza-horizon-6) showed no PS5 date when read on Dec. 29.

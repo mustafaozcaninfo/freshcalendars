@@ -99,7 +99,7 @@ internalLinks:
     label: "2027 printable yearly calendar"
   - href: "/march-calendars.html"
     label: "March printable calendar"
-related: [indycar-schedule-2027-17-races-indy-500-may-30, motogp-calendar-2027-22-races-buriram-march-7-valencia-november-28, f1-2027-pre-season-testing-bahrain-february-24-27-dates]
+related: [formula-e-calendar-2026-27-season-13-jeddah-december-18, motogp-calendar-2027-22-races-buriram-march-7-valencia-november-28, f1-2027-pre-season-testing-bahrain-february-24-27-dates]
 draft: false
 downloads:
   - group: "F1 Calendar 2027 printables"

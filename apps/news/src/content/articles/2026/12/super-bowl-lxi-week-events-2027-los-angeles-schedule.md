@@ -85,7 +85,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "printable weekly calendar"
-related: [super-bowl-lxi-2027-date-sofi-stadium-channel-halftime, super-bowl-lxi-squares-2027, nfl-playoff-schedule-2027-wild-card-divisional-championship-super-bowl-lxi]
+related: [super-bowl-lxi-2027-date-sofi-stadium-channel-halftime, nfl-playoff-schedule-2027-wild-card-divisional-championship-super-bowl-lxi]
 draft: false
 ---
 
