@@ -3,7 +3,7 @@ title: "SNAP Payment Schedule January 2027: Jan. 1 and Jan. 18 Flagged"
 description: "Supplemental Nutrition Assistance Program (SNAP) January 2027 deposits begin Friday, Jan. 1 in 5 places. Days by state; Martin Luther King Jr. Day flagged."
 type: news
 publishedAt: "2026-11-02T06:00:00-05:00"
-updatedAt: "2026-11-14T17:02:00-05:00"
+updatedAt: "2026-12-28T23:25:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["SNAP payment schedule January 2027", "when will SNAP be deposited January 2027", "food stamps January 2027 dates by state", "SNAP New Year's Day 2027"]
@@ -32,7 +32,7 @@ faq:
   - q: "What are Connecticut's SNAP dates now?"
     a: "Since March 1, 2026, the Connecticut Department of Social Services (DSS) issues SNAP over the first 8 days of the month, by the last two digits of the Client ID: 00-12 on the 1st, 13-24 on the 2nd, 25-37 on the 3rd, 38-49 on the 4th, 50-62 on the 5th, 63-74 on the 6th, 75-87 on the 7th and 88-99 on the 8th."
   - q: "Does SNAP come on a weekend in January 2027?"
-    a: "Several ranges include Saturdays and Sundays, such as Jan. 2 and 3. The FNS document gives no weekend shift rule for most states, so check your state's notice or EBT portal."
+    a: "Several ranges include Saturdays and Sundays, such as Jan. 2 and 3. The FNS document gives no weekend shift rule for most states, so check your state's notice or EBT portal. North Carolina's health department page does state a rule: benefits are available on the same day each month, even on a weekend or holiday."
   - q: "What is the most SNAP a household can get in January 2027?"
     a: "The USDA Food and Nutrition Service lists $306 a month for one person and $1,023 for four in the 48 states and DC for fiscal year 2027, which began Oct. 1, 2026. The amounts do not change in January."
 sources:
@@ -63,6 +63,13 @@ sources:
     url: "https://www.news4jax.com/news/local/2026/10/02/snap-benefits-increase-for-millions-of-americans/"
     publisher: "News4Jax"
     date: "2026-10-02"
+  - title: "Shapiro Administration Announces Increases to SNAP Benefit Amounts Following Annual Adjustment, Reminds Pennsylvanians of Federal Changes to SNAP Eligibility Process"
+    url: "https://www.pa.gov/agencies/dhs/newsroom/increases-to-snap-benefit-amounts-following-annual-adjustment"
+    publisher: "Pennsylvania Department of Human Services"
+    date: "2026-09-29"
+  - title: "Electronic Benefit Transfer"
+    url: "https://www.ncdhhs.gov/divisions/child-and-family-well-being/food-and-nutrition-services-food-stamps/electronic-benefit-transfer"
+    publisher: "North Carolina Department of Health and Human Services"
 internalLinks:
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
@@ -115,11 +122,11 @@ downloads:
 
 **Supplemental Nutrition Assistance Program (SNAP) benefits for January 2027 load on each state's standing monthly schedule, as published by the U.S. Department of Agriculture (USDA) Food and Nutrition Service (FNS): Alaska, North Dakota, Rhode Island, Vermont and the U.S. Virgin Islands issue to every household on Friday, Jan. 1, New Year's Day.** Nine more places have ranges that include both Jan. 1 and Martin Luther King Jr. Day, Monday, Jan. 18, so their rows are flagged below.
 
-The FNS schedule is the standing monthly schedule, and the state's own notice is final. The days below match the FNS schedule PDF, which we re-read on Nov. 14, 2026; its page shows a last-updated date of July 26, 2024, and the same schedule is behind our [December 2026 SNAP story](/news/snap-payment-schedule-december-2026-deposit-dates-by-state/) and [November 2026 SNAP story](/news/snap-payment-schedule-november-2026-deposit-dates-by-state/). We found no FNS announcement that affects January 2027 issuance. Your state agency's notice or Electronic Benefit Transfer (EBT) portal is the place to confirm your day.
+The FNS schedule is the standing monthly schedule, and the state's own notice is final. The days below match the FNS schedule PDF, which we re-read on Nov. 14, 2026; its page shows a last-updated date of July 26, 2024, and the same schedule is behind our [December 2026 SNAP story](/news/snap-payment-schedule-december-2026-deposit-dates-by-state/) and [November 2026 SNAP story](/news/snap-payment-schedule-november-2026-deposit-dates-by-state/). As of Dec. 28, 2026, we found no USDA or state notice of a January 2027 change. Your state agency's notice or Electronic Benefit Transfer (EBT) portal is the place to confirm your day.
 
 ## What are the SNAP deposit days in each state in January 2027?
 
-January 1, 2027 is a Friday, and Jan. 2 and 3 are a Saturday and Sunday. The table gives each place's days from the FNS schedule, with one change: Connecticut shows its new schedule. The first-day and last-day weekdays are computed for January 2027. The last column flags ranges that include Jan. 1 (New Year's Day) or Jan. 18 (Martin Luther King Jr. Day); your household's own day depends on the digit, letter or number your state uses, which is in the FNS PDF and your state's notice.
+January 1, 2027 is a Friday, and Jan. 2 and 3 are a Saturday and Sunday. The table gives each place's days from the FNS schedule, with one change: Connecticut shows its new schedule. The first-day and last-day weekdays are computed for January 2027. The last column flags ranges that include Jan. 1 (New Year's Day) or Jan. 18 (Martin Luther King Jr. Day), except where a state's own page shows no deposit on that date, as in North Carolina; your household's own day depends on the digit, letter or number your state uses, which is in the FNS PDF and your state's notice.
 
 | State or territory | Days benefits are made available | First day | Last day | Holiday flag |
 |---|---|---|---|---|
@@ -158,7 +165,7 @@ January 1, 2027 is a Friday, and Jan. 2 and 3 are a Saturday and Sunday. The tab
 | New Mexico | 1st to 20th | Fri., Jan. 1 | Wed., Jan. 20 | Jan. 1 and Jan. 18 |
 | New York (outside New York City) | 1st to 9th | Fri., Jan. 1 | Sat., Jan. 9 | Jan. 1 |
 | New York City | 13 days in the first two weeks | Weekdays not computed | Weekdays not computed | Check the city schedule |
-| North Carolina | 3rd to 21st | Sun., Jan. 3 | Thu., Jan. 21 | Jan. 18 |
+| North Carolina | 3rd to 21st | Sun., Jan. 3 | Thu., Jan. 21 | None: no deposit day on Jan. 18 |
 | North Dakota | 1st | Fri., Jan. 1 | Fri., Jan. 1 | Jan. 1 |
 | Ohio | 2nd to 20th | Sat., Jan. 2 | Wed., Jan. 20 | Jan. 18 |
 | Oklahoma | 1st, 5th or 10th | Fri., Jan. 1 | Sun., Jan. 10 | Jan. 1 |
@@ -187,22 +194,46 @@ Pennsylvania counts business days. Its first 10 business days run from Monday, J
 
 New Year's Day, Friday, Jan. 1, 2027, and Martin Luther King Jr. Day, Monday, Jan. 18, 2027, are federal holidays. Whether a state moves a deposit that falls on a holiday depends on the state, so check your state's notice or EBT portal. Connecticut's and Texas's pages state no weekend or holiday rule either, and we do not say any deposit moves.
 
+North Carolina's page does state one. The North Carolina Department of Health and Human Services (NCDHHS) says: "Your EBT benefits will be available on the same day each month according to the last digit of your social security number, even if that day is on weekend or holiday." Benefits are available after 6 a.m. None of the North Carolina days is Jan. 1 or Jan. 18, and the weekend dates, Jan. 3, 9 and 17, do not move.
+
+| Last digit of Social Security number | North Carolina deposit date, January 2027 |
+|---|---|
+| 1 | Sun., Jan. 3 |
+| 2 | Tue., Jan. 5 |
+| 3 | Thu., Jan. 7 |
+| 4 | Sat., Jan. 9 |
+| 5 | Mon., Jan. 11 |
+| 6 | Wed., Jan. 13 |
+| 7 | Fri., Jan. 15 |
+| 8 | Sun., Jan. 17 |
+| 9 | Tue., Jan. 19 |
+| 0 | Thu., Jan. 21 |
+
+Households with no Social Security number receive benefits on the 3rd.
+
 The FNS document names no New Year's shift for most states. It does say Pennsylvania's first 10 business days exclude weekends and holidays, and that New York City posts on days that are not Sundays or holidays. For Puerto Rico it says: "Usually for Holy Friday, Thanksgiving and New Year, benefits are available another day instead the holiday." That is a note about the usual practice in that document, not a January 2027 announcement. For another federal benefit that pays in January, see our [Social Security COLA 2027 payment dates](/news/social-security-cola-2027-3-6-percent-payment-dates/) story.
 
 ## How much SNAP can a household get in January 2027?
 
-The maximum monthly benefit rose on Oct. 1, 2026, for fiscal year 2027, which runs to Sept. 30, 2027, so it does not change in January. The FNS fiscal year 2027 allotment page lists these amounts for the 48 states and the District of Columbia (DC). Colorado Politics (Sept. 28, 2026) and News4Jax (Oct. 2, 2026) reported the same figures, and the two reports give the earlier amounts.
+The maximum monthly benefit rose on Oct. 1, 2026, for fiscal year 2027, which runs to Sept. 30, 2027, so it does not change in January. The amounts by household size come from a Sept. 29, 2026 release by the Pennsylvania Department of Human Services (DHS). Pennsylvania uses the same maximums as the 48 states and the District of Columbia (DC), and the USDA amounts for one and four people match.
 
-| Household size | Maximum monthly benefit from Oct. 1, 2026 | Before the increase |
-|---|---|---|
-| 1 person | $306 | $298 |
-| 4 people | $1,023 | $994 |
+| Household size | Maximum monthly benefit, Oct. 1, 2026 to Sept. 30, 2027 |
+|---|---|
+| 1 person | $306 |
+| 2 people | $562 |
+| 3 people | $808 |
+| 4 people | $1,023 |
+| 5 people | $1,217 |
+| 6 people | $1,463 |
+| 7 people | $1,616 |
+| 8 people | $1,841 |
+| Each additional member | +$225 |
 
-These are maximum monthly benefits for the 48 states and DC. The FNS page also lists other household sizes and separate amounts for Alaska, Hawaii, Guam and the Virgin Islands; we show two sizes here.
+According to Colorado Politics (Sept. 28, 2026), the maximum for one person rose from $298 to $306 and for four people from $994 to $1,023. News4Jax (Oct. 2, 2026) also reported the $1,023 four-person maximum. DHS says the minimum benefit rises from $24 to $25. The FNS allotment page lists separate amounts for Alaska, Hawaii, Guam and the Virgin Islands.
 
 ## Which weekend and holiday dates fall in January 2027?
 
-The weekend dates in January 2027 are Jan. 2 and 3, 9 and 10, 16 and 17, 23 and 24, and 30 and 31. A range in the table can include those days, and the FNS document gives no weekend shift rule for most states. Mark your day on the [January 2027 printable calendar](/january-calendars.html), look back at the [December 2026 calendar](/december-calendars.html) for the end of this year's schedule, or use a [printable yearly calendar](/printable-yearly-calendar.html) to see the whole year.
+The weekend dates in January 2027 are Jan. 2 and 3, 9 and 10, 16 and 17, 23 and 24, and 30 and 31. A range in the table can include those days, and the FNS document gives no weekend shift rule for most states. North Carolina's deposits stay on their dates, weekend or not. Mark your day on the [January 2027 printable calendar](/january-calendars.html), look back at the [December 2026 calendar](/december-calendars.html) for the end of this year's schedule, or use a [printable yearly calendar](/printable-yearly-calendar.html) to see the whole year.
 
 ## Print the January 2027 SNAP dates to mark
 
