@@ -3,7 +3,7 @@ title: "New Year's Rockin' Eve 2027: 8 p.m. ET Start on ABC and Disney+"
 description: "Lainey Wilson headlines New Year's Rockin' Eve 2027, Thu., Dec. 31 from 8 p.m. ET on ABC and Disney+. Full performer list, hosts by city and a printable."
 type: news
 publishedAt: "2026-11-14T16:45:00-05:00"
-updatedAt: "2026-12-25T03:25:56-05:00"
+updatedAt: "2026-12-28T21:27:07-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["new years rockin eve 2027", "what time does new year's rockin eve start", "who is hosting new year's rockin eve 2027", "rockin eve disney plus"]
@@ -34,13 +34,13 @@ assets:
     group: new-years-rockin-eve-2027
     title: "New Year's Rockin' Eve 2027 Watch Sheet, Dec. 30-31"
     subtitle: "ABC and Disney+ times in Eastern Time, with a pick box"
-    note: "Source: ABC press releases of Oct. 7, Oct. 27 and Dec. 1, 2026; Times Square Alliance for the ball drop. Other zones: check local listings."
+    note: "Source: ABC releases of Oct. 7, Oct. 27, Dec. 1 and Dec. 17, 2026; Times Square Alliance for the ball drop. Other zones: check local listings."
     description: "A one-page New Year's Rockin' Eve 2027 watch sheet: the ABC and Disney+ start time, the ball drop and what is not yet announced."
     alt: "Printable New Year's Rockin' Eve 2027 watch sheet with the Dec. 30 and Dec. 31 times in Eastern Time"
     data:
       pick: "My pick"
       events:
-        - { start: "2026-12-30T21:00-05:00", title: "The Year: 2026 with Robin Roberts", channel: "ABC", airing: eastern, src: 3, quote: ["Wed., Dec. 30", "9-11 p.m."] }
+        - { start: "2026-12-30T20:00-05:00", title: "The Year: 2026 with Robin Roberts", channel: "ABC", airing: eastern, src: 8, quote: ["Wednesday, Dec. 30", "8:00-10:00 p.m."] }
         - { start: "2026-12-31T20:00-05:00", title: "Rockin' Eve 2027 starts; ABC block ends 4 a.m. ET", channel: "ABC", stream: "Disney+", airing: eastern, src: 1, quote: ["Thursday, Dec. 31, Beginning at 8/7c on ABC and Disney+"] }
         - { start: "2026-12-31T23:59-05:00", title: "Times Square ball starts its 60-second descent", channel: "ABC", stream: "Disney+", airing: eastern, src: 5, quote: ["11:59 p.m.", "Dec. 31"] }
       unconfirmed:
@@ -82,7 +82,11 @@ sources:
   - title: "Dick Clark's New Year's Rockin' Eve with Ryan Seacrest"
     url: "https://www.newyearsrockineve.com/"
     publisher: "Dick Clark's New Year's Rockin' Eve"
-    date: "2026-12-25"
+    date: "2026-12-28"
+  - title: "\"THE YEAR: 2026\" Airs Wednesday, Dec. 30 on ABC and Streams Next Day on Disney+ & Hulu"
+    url: "https://abc.com/news/e9918ccf-c085-42b0-8313-ee1269edefee/category/1138628"
+    publisher: "ABC Updates"
+    date: "2026-12-17"
 internalLinks:
   - href: "/when-is/new-years-day/"
     label: "When is New Year's Day?"
@@ -163,7 +167,7 @@ ABC has not announced hosts for other cities. For the ball drop itself, see [the
 
 On ABC, tune in at 8 p.m. ET on Dec. 31. On Disney+, ABC says the simulcast runs alongside the live broadcast. ABC has not published which Disney+ plans include it. Its release called the streaming debut the follow-up to "a record-breaking 2026 edition." ABC says the show streams the next day on Hulu. iHeartRadio simulcasts it on about 150 iHeartRadio stations and the iHeartRadio app from 8 p.m. ET.
 
-The night before, ABC airs "The Year: 2026" with Robin Roberts on Wed., Dec. 30 from 9 to 11 p.m. ET, per its Oct. 27 schedule. The rest of the network's holiday lineup is in [ABC's Christmas schedule](/news/abc-christmas-schedule-2026-cma-country-christmas-disney-parade/). For the midnight moment around the world, see the [New Year's countdown by time zone](/news/new-years-countdown-2027-midnight-every-time-zone/).
+The night before, ABC airs "The Year: 2026" with Robin Roberts on Wed., Dec. 30 from 8 to 10 p.m. ET, per its Dec. 17 post, and it streams the next day on Disney+ and Hulu. The rest of the network's holiday lineup is in [ABC's Christmas schedule](/news/abc-christmas-schedule-2026-cma-country-christmas-disney-parade/). For the midnight moment around the world, see the [New Year's countdown by time zone](/news/new-years-countdown-2027-midnight-every-time-zone/).
 
 ## What ABC has not announced yet
 
