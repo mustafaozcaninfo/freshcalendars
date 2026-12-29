@@ -37,6 +37,8 @@ Working rules that bite on day one (full list in `README.md` > Rules):
 - Amazon US only. Never touch disabled merchants, the platform's review stars or "Curated products only". No permanent delete without the owner's yes: hide (`enabled: false`) with a 301 instead.
 - Never `wrangler deploy`, never force-push `main`.
 
+Also read the last section of `reports/learned.md` that is headed "From the /news/ desk": what the newsroom measured and how far it holds for the shop.
+
 ## 2. What is live (Dec. 6, 2026)
 
 - About 6,430 live products, about 196 categories, 196 guides. ChatGPT sends 350 to 400 visits a day; 38 to 43% click through to Amazon.
