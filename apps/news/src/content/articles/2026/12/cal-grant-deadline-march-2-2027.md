@@ -6,6 +6,15 @@ publishedAt: "2026-12-29T01:19:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["Cal Grant deadline 2027", "Cal Grant deadline March 2 2027", "Cal Grant priority deadline", "CADAA deadline 2027", "California state aid deadline"]
+downloads:
+  - group: "Cal Grant Dates and Checklist 2027 printables"
+    title: "Cal Grant Dates and Checklist 2027"
+    description: "One-page Cal Grant 2027 checklist with the March 2 priority deadline, the community college date of Sept. 2 and the steps after filing."
+    preview: ../../../../assets/news/cal-grant-2027/cal-grant-dates-checklist-2027.png
+    alt: "Printable Cal Grant dates and checklist 2027 with the March 2 priority deadline and Done boxes"
+    pdf: "/news/downloads/cal-grant-2027/cal-grant-dates-checklist-2027.pdf"
+    png: "/news/downloads/cal-grant-2027/cal-grant-dates-checklist-2027.png"
+    pages: 1
 summary:
   - "The priority deadline for California state aid is Tuesday, March 2, 2027, according to the California Student Aid Commission."
   - "Applications through the FAFSA or the California Dream Act Application opened on Thursday, Oct. 1, 2026."
@@ -35,7 +44,7 @@ internalLinks:
 related: [fafsa-2027-28-open-now-deadlines-tax-year, early-decision-deadlines-2026-november-1-sunday-college-list-uc-november-30, regular-decision-deadlines-2027-january-1-january-5-colleges]
 draft: false
 assets:
-  overlay: true
+  overlay: false
   kicker: "Cal Grant deadline, Tue., March 2, 2027"
   date: "2027-03-02"
   card: { top: "Priority deadline for state aid", big: "Tue., March 2", bottom: "File the FAFSA or CADAA" }

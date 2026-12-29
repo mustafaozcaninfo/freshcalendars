@@ -7,7 +7,7 @@ authors: [aaron-kessler]
 category: money-benefits
 keywords: ["tfsa limit 2027", "tfsa contribution limit 2027", "tfsa vs rrsp limit 2027"]
 assets:
-  overlay: true
+  overlay: false
   kicker: "Canada TFSA limit for 2027"
   date: "2027-01-01"
   card: { top: "TFSA dollar limit for 2027", big: "$7,500", bottom: "Up $500 from 2026" }
@@ -45,6 +45,15 @@ assets:
           quote: "The RRSP dollar limit for 2027 is $35,390, up from $33,810 in 2026."
       unconfirmed:
         - { label: "Total TFSA room of $116,500", why: "Investment Executive's figure for someone eligible since 2009 who never contributed; not confirmed on a CRA page" }
+downloads:
+  - group: "TFSA Limit 2027 printables"
+    title: "TFSA Limit 2027, With 2024 to 2026 and RRSP"
+    description: "One-page sheet of Canada's TFSA dollar limits for 2024 to 2027 and the RRSP dollar limits for 2026 and 2027."
+    preview: ../../../../assets/news/tfsa-2027/canada-tfsa-rrsp-limits-2027.png
+    alt: "Printable table of TFSA limits from 2024 to 2027 and RRSP limits for 2026 and 2027"
+    pdf: "/news/downloads/tfsa-2027/canada-tfsa-rrsp-limits-2027.pdf"
+    png: "/news/downloads/tfsa-2027/canada-tfsa-rrsp-limits-2027.png"
+    pages: 1
 summary:
   - "The TFSA dollar limit for 2027 is $7,500, according to the Canada Revenue Agency (CRA)."
   - "That is $500, or 7.1%, more than the $7,000 limit for 2026, 2025 and 2024."

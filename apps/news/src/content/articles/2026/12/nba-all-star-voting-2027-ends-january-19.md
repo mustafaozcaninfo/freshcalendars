@@ -28,7 +28,7 @@ internalLinks:
     label: "February 2027 printable calendar"
 related: [nba-all-star-2027-date-phoenix-rising-stars-schedule, nba-cup-2026-schedule-dates-group-play-knockouts-final-indianapolis, nba-mlk-day-2027-games-times-tv]
 assets:
-  overlay: true
+  overlay: false
   kicker: "NBA All-Star 2027 fan voting"
   date: "2027-01-19"
   card: { top: "Fan voting runs through", big: "Tue., Jan. 19", bottom: "All-Star Game Feb. 21 in Phoenix" }

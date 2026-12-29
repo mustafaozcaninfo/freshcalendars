@@ -7,7 +7,7 @@ authors: [jessica-hartwell]
 category: gaming-tech
 keywords: ["pokemon go events january 2027", "pokemon go community day january 2027", "pokemon go january 2027 community day charcadet", "pokemon go january 2027 calendar"]
 assets:
-  overlay: true
+  overlay: false
   kicker: "Pokémon GO, January 2027"
   date: "2027-01-16"
   card: { top: "Community Day: Charcadet", big: "Sat., Jan. 16", bottom: "2 to 5 p.m. local time" }
@@ -71,6 +71,15 @@ assets:
           note: "Jan. 30 at 12 a.m. to Jan. 31 at 11:59 p.m. local time"
           src: 3
           quote: "from Saturday, January 30, at 12:00 a.m. to Sunday, January 31, at 11:59 p.m. local time"
+downloads:
+  - group: "Pokémon GO Events Calendar printables"
+    title: "Pokémon GO Events Calendar, January 2027"
+    description: "Pokémon GO events calendar for January 2027: Community Day, Community Day Classic, Raid Day, Gone Fishing and GO Pass dates. Free to print."
+    preview: ../../../../assets/news/pokemon-go-2027/pokemon-go-events-calendar-january-2027.png
+    alt: "Printable Pokémon GO events calendar for January 2027 with Community Day, raid and GO Pass dates and tick boxes"
+    pdf: "/news/downloads/pokemon-go-2027/pokemon-go-events-calendar-january-2027.pdf"
+    png: "/news/downloads/pokemon-go-2027/pokemon-go-events-calendar-january-2027.png"
+    pages: 1
 summary:
   - "Pokémon GO's official site sets the January 2027 Community Day, featuring Charcadet, for Sat., Jan. 16, from 2 to 5 p.m. local time."
   - "Community Day Classic with Treecko is Sat., Jan. 2, and Froslass Super Mega Raid Day is Sat., Jan. 9, both 2 to 5 p.m. local time."

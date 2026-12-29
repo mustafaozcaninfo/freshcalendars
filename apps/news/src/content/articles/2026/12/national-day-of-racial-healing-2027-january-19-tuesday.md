@@ -8,7 +8,7 @@ category: holidays
 keywords: ["national day of racial healing 2027", "national day of racial healing date", "when is the national day of racial healing"]
 assets:
   noKit: "One observance date and its rule; no sourced schedule, steps or activities to put on a sheet"
-  overlay: true
+  overlay: false
   kicker: "Racial Healing Day, Tue., Jan. 19, 2027"
   date: "2027-01-19"
   card: { top: "Tuesday after MLK Day", big: "Tue., Jan. 19", bottom: "MLK Day is Mon., Jan. 18" }

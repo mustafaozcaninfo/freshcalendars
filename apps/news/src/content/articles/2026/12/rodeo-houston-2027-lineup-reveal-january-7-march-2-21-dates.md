@@ -7,7 +7,7 @@ authors: [jessica-hartwell]
 category: entertainment
 keywords: ["rodeo houston 2027 lineup", "houston rodeo 2027 dates", "houston rodeo 2027 schedule", "houston rodeo 2027 genre calendar"]
 assets:
-  overlay: true
+  overlay: false
   kicker: "Rodeo Houston 2027, March 2-21"
   date: "2027-01-07"
   card: { top: "Entertainer lineup due", big: "Thu., Jan. 7", bottom: "Rodeo runs March 2-21" }
@@ -31,6 +31,15 @@ assets:
       fill:
         title: "Once the lineup is out"
         labels: ["Performer we want", "Night", "Second choice", "Night"]
+downloads:
+  - group: "Rodeo Houston 2027 Key Dates printables"
+    title: "Rodeo Houston 2027 Key Dates: Lineup, Tickets, March 2-21"
+    description: "One-page Rodeo Houston 2027 date sheet: Jan. 7 lineup, Jan. 14 ticket sale, March 2 opening night, March 3 and March 21, with lines for your picks."
+    preview: ../../../../assets/news/rodeo-houston-2027/rodeo-houston-2027-key-dates.png
+    alt: "Printable Rodeo Houston 2027 key dates with the Jan. 7 lineup reveal and the March 2 to March 21 run"
+    pdf: "/news/downloads/rodeo-houston-2027/rodeo-houston-2027-key-dates.pdf"
+    png: "/news/downloads/rodeo-houston-2027/rodeo-houston-2027-key-dates.png"
+    pages: 1
 summary:
   - "The full entertainer lineup for Rodeo Houston 2027 is due Thursday, Jan. 7, ABC13 Houston and FOX 26 Houston reported; neither gave a time of day."
   - "The rodeo's official site dates the 2027 event March 2-21, a run of 20 nights."

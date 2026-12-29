@@ -6,6 +6,15 @@ publishedAt: "2026-12-29T01:18:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["governor inauguration date january 2027", "connecticut inauguration 2027", "georgia governor inauguration 2027", "texas inauguration 2027"]
+downloads:
+  - group: "Governor Inauguration Dates printables"
+    title: "Governor Inauguration Dates, January 2027"
+    description: "Printable governor inauguration dates for January 2027: Connecticut Jan. 6, Georgia Jan. 12 and the reported Texas Jan. 19, with start times."
+    preview: ../../../../assets/news/governor-inaugurations-january-2027/governor-inauguration-dates-january-2027.png
+    alt: "Printable schedule of the January 2027 inaugurations in Connecticut, Georgia and Texas"
+    pdf: "/news/downloads/governor-inaugurations-january-2027/governor-inauguration-dates-january-2027.pdf"
+    png: "/news/downloads/governor-inaugurations-january-2027/governor-inauguration-dates-january-2027.png"
+    pages: 1
 summary:
   - "Connecticut's ceremony is Wednesday, Jan. 6, 2027, in Hartford: doors open at 11:00 a.m. and the ceremony begins at 12:00 p.m., per CT.gov."
   - "Georgia.gov schedules Governor-elect Keisha Lance Bottoms' inauguration for Tuesday, Jan. 12, 2027, at 11 a.m. at State Farm Arena in Atlanta."
@@ -35,7 +44,7 @@ internalLinks:
     label: "Printable weekly calendar"
 related: [when-do-2026-election-winners-take-office-congress-governors, 2027-elections-calendar-governor-races-kentucky-louisiana-mississippi, federal-holidays-2027-observed-dates-list]
 assets:
-  overlay: true
+  overlay: false
   kicker: "Governor inaugurations, January 2027"
   date: "2027-01-06"
   card: { top: "Connecticut ceremony", big: "Wed., Jan. 6", bottom: "Georgia Jan. 12; Texas Jan. 19, reported" }

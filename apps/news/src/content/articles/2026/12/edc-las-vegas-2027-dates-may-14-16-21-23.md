@@ -6,6 +6,15 @@ publishedAt: "2026-12-29T01:18:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["EDC Las Vegas 2027 dates", "EDC Las Vegas 2027", "EDC 2027", "EDC Dusk and Dawn 2027"]
+downloads:
+  - group: "EDC Las Vegas 2027 Dates printables"
+    title: "EDC Las Vegas 2027 Dates: Dusk and Dawn Weekends"
+    description: "First and final days of EDC Dusk, May 14-16, and EDC Dawn, May 21-23, 2027, at Las Vegas Motor Speedway, with space for notes."
+    preview: ../../../../assets/news/edc-las-vegas-2027/edc-las-vegas-2027-dates.png
+    alt: "Printable EDC Las Vegas 2027 dates sheet with the Dusk and Dawn weekends in May"
+    pdf: "/news/downloads/edc-las-vegas-2027/edc-las-vegas-2027-dates.pdf"
+    png: "/news/downloads/edc-las-vegas-2027/edc-las-vegas-2027-dates.png"
+    pages: 1
 summary:
   - "EDC Las Vegas 2027 has two weekends at Las Vegas Motor Speedway: EDC Dusk on May 14-16 and EDC Dawn on May 21-23."
   - "Insomniac's press release describes a 12-day Dusk Till Dawn Experience running from May 13-24."
@@ -30,7 +39,7 @@ internalLinks:
 related: [ultra-music-festival-2027-miami-dates-march-26-28, coachella-stagecoach-2027-dates-lineup-indio, rolling-loud-2027-dates-orlando-california-tickets]
 draft: false
 assets:
-  overlay: true
+  overlay: false
   kicker: "EDC Las Vegas 2027"
   date: "2027-05-14"
   card: { top: "EDC Dusk, May 14-16", big: "Fri., May 14", bottom: "EDC Dawn: May 21-23" }

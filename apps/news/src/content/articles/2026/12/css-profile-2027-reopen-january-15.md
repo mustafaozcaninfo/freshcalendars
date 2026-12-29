@@ -6,6 +6,15 @@ publishedAt: "2026-12-29T01:15:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["CSS Profile 2027 deadline", "CSS Profile reopen date", "CSS Profile down when back", "CSS Profile January 15"]
+downloads:
+  - group: "CSS Profile 2027 Status Check printables"
+    title: "CSS Profile 2027 Status Check"
+    description: "One-page CSS Profile status check for 2027: the Nov. 22 cutoff, the expected Jan. 15 reopening and what to do in each case."
+    preview: ../../../../assets/news/css-profile-2027/css-profile-status-check-2027.png
+    alt: "CSS Profile 2027 status check listing Nov. 22, 2026 and Jan. 15, 2027 by application case"
+    pdf: "/news/downloads/css-profile-2027/css-profile-status-check-2027.pdf"
+    png: "/news/downloads/css-profile-2027/css-profile-status-check-2027.png"
+    pages: 1
 summary:
   - "College Board says it expects to reopen CSS Profile to students on a new platform on January 15, 2027, a Friday."
   - "Students who started but did not submit on or before November 22, 2026, must complete a new application."
@@ -29,7 +38,7 @@ internalLinks:
     label: "Printable school calendar"
 related: [fafsa-2027-28-open-now-deadlines-tax-year, regular-decision-deadlines-2027-january-1-january-5-colleges, early-decision-deadlines-2026-november-1-sunday-college-list-uc-november-30]
 assets:
-  overlay: true
+  overlay: false
   kicker: "CSS Profile 2027, Fri., Jan. 15"
   date: "2027-01-15"
   card: { top: "Expected to reopen", big: "Fri., Jan. 15", bottom: "On a new platform" }

@@ -6,6 +6,15 @@ publishedAt: "2026-12-29T01:15:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["canada tax brackets 2027", "2027 federal tax brackets canada", "canada tax brackets 2026 vs 2027"]
+downloads:
+  - group: "Canada Federal Tax Brackets printables"
+    title: "Canada Federal Tax Brackets, Tax Years 2027 and 2026"
+    description: "One-page chart of Canada's federal tax brackets for 2027, with the 2026 thresholds beside them, in Canadian dollars."
+    preview: ../../../../assets/news/canada-tax-brackets-2027/canada-federal-tax-brackets-chart-2027.png
+    alt: "Printable chart of Canada federal tax brackets for 2027 and 2026"
+    pdf: "/news/downloads/canada-tax-brackets-2027/canada-federal-tax-brackets-chart-2027.pdf"
+    png: "/news/downloads/canada-tax-brackets-2027/canada-federal-tax-brackets-chart-2027.png"
+    pages: 1
 summary:
   - "The 2027 federal brackets run from 14% on taxable income up to $60,044 to 33% above $265,203, MoneySense reported."
   - "The thresholds rise by the 2.6% indexation for 2027, reported by both MoneySense and Investment Executive."
@@ -37,7 +46,7 @@ internalLinks:
     label: "Printable yearly calendar"
 related: [cpp-2027-ympe-76700-maximum-pensionable-earnings-yampe, ei-premium-rate-2027-maximum-insurable-earnings-canada, rrsp-deadline-2027-march-1-canada-tax-season-dates]
 assets:
-  overlay: true
+  overlay: false
   kicker: "Canada tax brackets, tax year 2027"
   date: "2027-01-01"
   card: { top: "14% federal rate up to", big: "$60,044", bottom: "Taxable income, Canadian dollars" }

@@ -6,6 +6,15 @@ publishedAt: "2026-12-29T01:18:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["medicare advantage open enrollment 2027 dates", "can i switch medicare advantage plan in january", "medicare advantage open enrollment period"]
+downloads:
+  - group: "Medicare Advantage Switch or Stay Checklist 2027 printables"
+    title: "Medicare Advantage Switch or Stay Checklist 2027"
+    description: "One-page Medicare Advantage 2027 checklist: switch or stay choices for Jan. 1 to March 31 and coverage start dates by request month."
+    preview: ../../../../assets/news/medicare-advantage-2027/medicare-advantage-switch-or-stay-checklist-2027.png
+    alt: "Printable Medicare Advantage switch or stay checklist with 2027 coverage start dates and tick boxes"
+    pdf: "/news/downloads/medicare-advantage-2027/medicare-advantage-switch-or-stay-checklist-2027.pdf"
+    png: "/news/downloads/medicare-advantage-2027/medicare-advantage-switch-or-stay-checklist-2027.png"
+    pages: 1
 summary:
   - "The Medicare Advantage Open Enrollment Period runs Jan. 1 to March 31, only for people already in a Medicare Advantage plan."
   - "You can switch to another Medicare Advantage plan, or drop yours, return to Original Medicare and join a separate drug plan."
@@ -30,7 +39,7 @@ internalLinks:
     label: "2027 printable yearly calendar"
 related: [medicare-open-enrollment-2026-december-7-90-dollar-rebate, medicare-part-d-2027-deductible-700-out-of-pocket-cap-2400, medicare-part-b-premium-2027-projected-209-50-when-cms-announces]
 assets:
-  overlay: true
+  overlay: false
   kicker: "Medicare Advantage open enrollment 2027"
   date: "2027-01-01"
   card: { top: "Switch or drop your plan", big: "Jan. 1 to March 31", bottom: "2027, for current plan members" }

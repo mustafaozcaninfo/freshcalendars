@@ -6,6 +6,15 @@ publishedAt: "2026-12-29T01:14:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["uk benefit payment dates new year 2027", "universal credit paid early new year 2027", "when is state pension paid new year 2027"]
+downloads:
+  - group: "UK Benefit Payment Dates printables"
+    title: "UK Benefit Payment Dates, Christmas and New Year 2026-2027"
+    description: "One-page sheet of UK benefit payment dates for payments due from Dec. 24, 2026 to Jan. 4, 2027, for Universal Credit and other benefits."
+    preview: ../../../../assets/news/uk-benefit-payment-dates-2027/uk-benefit-payment-dates-new-year-2027.png
+    alt: "Printable table of UK benefit payment dates for Christmas and New Year 2027, with due dates and paid dates"
+    pdf: "/news/downloads/uk-benefit-payment-dates-2027/uk-benefit-payment-dates-new-year-2027.pdf"
+    png: "/news/downloads/uk-benefit-payment-dates-2027/uk-benefit-payment-dates-new-year-2027.png"
+    pages: 1
 summary:
   - "GOV.UK lists Universal Credit and other benefits due Fri., Jan. 1, 2027 as paid on Thu., Dec. 31, 2026."
   - "Due Mon., Jan. 4, 2027 (Scotland only): Universal Credit is paid that day, while other benefits are paid Thu., Dec. 31."
@@ -37,7 +46,7 @@ related:
   - cold-weather-payment-2026-27-dates-25-pounds-who-gets-it
 draft: false
 assets:
-  overlay: true
+  overlay: false
   kicker: "UK Benefits, New Year 2027"
   date: "2026-12-31"
   card: { top: "Due Fri., Jan. 1", big: "Thu., Dec. 31", bottom: "Universal Credit and other benefits" }

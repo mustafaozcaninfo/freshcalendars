@@ -6,6 +6,15 @@ publishedAt: "2026-12-29T01:15:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["capmetro fare increase 2027", "capmetro fares 2027", "austin bus fare increase", "capmetro monthly pass price"]
+downloads:
+  - group: "CapMetro 2027 Ride Log printables"
+    title: "CapMetro 2027 Ride Log: Local Fare Goes to $1.50"
+    description: "A one-page CapMetro ride log for 2027 with the new local single fare, the Jan. 10 start date and the January 2029 price."
+    preview: ../../../../assets/news/capmetro-fares-2027/capmetro-ride-log-2027.png
+    alt: "Printable CapMetro 2027 ride log with blank rows for dates, local rides and cost"
+    pdf: "/news/downloads/capmetro-fares-2027/capmetro-ride-log-2027.pdf"
+    png: "/news/downloads/capmetro-fares-2027/capmetro-ride-log-2027.png"
+    pages: 1
 summary:
   - "CapMetro's new fares start Sunday, Jan. 10, 2027, when a local single ride goes from $1.25 to $1.50."
   - "The local monthly amount rises from $41.25 to $49.50, and the commuter monthly amount goes from $96.25 to $110."
@@ -27,7 +36,7 @@ internalLinks:
 related: [toll-increases-january-2027-by-road, gas-tax-increase-january-1-2027-by-state, christmas-2026-transit-schedules-by-city]
 draft: false
 assets:
-  overlay: true
+  overlay: false
   kicker: "CapMetro fares, Sun., Jan. 10, 2027"
   date: "2027-01-10"
   card: { top: "Local single ride", big: "$1.50", bottom: "From Jan. 10, up from $1.25" }

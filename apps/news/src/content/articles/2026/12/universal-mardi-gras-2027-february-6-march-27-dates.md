@@ -7,7 +7,7 @@ authors: [jessica-hartwell]
 category: entertainment
 keywords: ["universal mardi gras 2027 dates", "universal orlando mardi gras 2027", "universal studios florida mardi gras 2027"]
 assets:
-  overlay: true
+  overlay: false
   noKit: "Universal's page gives one event date range and admission terms, with no dated schedule or lineup to print yet."
   kicker: "Universal Mardi Gras 2027"
   date: "2027-02-06"

@@ -6,6 +6,15 @@ publishedAt: "2026-12-29T01:20:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["brisbane international 2027 dates", "brisbane international 2027", "brisbane international 2027 draw", "brisbane international 2027 schedule"]
+downloads:
+  - group: "Brisbane International 2027 Dates printables"
+    title: "Brisbane International 2027 Dates"
+    description: "One-page Brisbane International 2027 date sheet with qualifying, the first and last days, and the listed quarterfinal, semifinal and final days."
+    preview: ../../../../assets/news/brisbane-international-2027/brisbane-international-2027-date-sheet.png
+    alt: "Printable Brisbane International 2027 date sheet with qualifying, event, quarterfinal, semifinal and final dates"
+    pdf: "/news/downloads/brisbane-international-2027/brisbane-international-2027-date-sheet.pdf"
+    png: "/news/downloads/brisbane-international-2027/brisbane-international-2027-date-sheet.png"
+    pages: 1
 summary:
   - "The Brisbane International 2027 runs Sunday, Jan. 3, through Sunday, Jan. 10, at the Queensland Tennis Centre, according to the Women's Tennis Association (WTA)."
   - "The WTA lists a 48-player singles draw on outdoor hard courts and says World No. 1 Elena Rybakina will headline the field."
@@ -33,7 +42,7 @@ internalLinks:
     label: "printable weekly calendar"
 related: [asb-classic-auckland-2027-dates-draw, united-cup-2027-dates-schedule-time-zones, australian-open-2027-dates-schedule-us-uk-time-zones-tv]
 assets:
-  overlay: true
+  overlay: false
   kicker: "Brisbane International 2027"
   date: "2027-01-03"
   card: { top: "Queensland Tennis Centre", big: "Jan. 3-10", bottom: "48-player singles draw" }

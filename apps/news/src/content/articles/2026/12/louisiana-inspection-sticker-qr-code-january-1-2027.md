@@ -6,6 +6,15 @@ publishedAt: "2026-12-29T01:15:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["louisiana inspection sticker 2027", "louisiana qr code sticker", "louisiana inspection sticker ending", "HB 1085"]
+downloads:
+  - group: "Louisiana QR Code Sticker Checklist 2027 printables"
+    title: "Louisiana QR Code Sticker Checklist 2027"
+    description: "One-page Louisiana QR code sticker checklist for 2027, with the $6 cost, grace rules and lines for the registration expiration date."
+    preview: ../../../../assets/news/louisiana-qr-sticker-2027/louisiana-qr-code-sticker-checklist-2027.png
+    alt: "Printable Louisiana QR code windshield sticker checklist for 2027 with tick boxes"
+    pdf: "/news/downloads/louisiana-qr-sticker-2027/louisiana-qr-code-sticker-checklist-2027.pdf"
+    png: "/news/downloads/louisiana-qr-sticker-2027/louisiana-qr-code-sticker-checklist-2027.png"
+    pages: 1
 summary:
   - "Louisiana's QR code windshield sticker is required from Friday, Jan. 1, 2027, and costs $6 a year, WAFB and Red River Radio reported."
   - "Drivers will not be penalized after Jan. 1 for lacking the QR sticker while their registration is unexpired, according to WAFB."
@@ -35,7 +44,7 @@ internalLinks:
 related: [new-laws-january-1-2027-by-state, studded-tires-legal-dates-2026-27-by-state, dmv-holiday-closures-2026-thanksgiving-christmas-eve-by-state]
 draft: false
 assets:
-  overlay: true
+  overlay: false
   kicker: "Louisiana inspection sticker, 2027"
   date: "2027-01-01"
   card: { top: "New QR code sticker", big: "Fri., Jan. 1, 2027", bottom: "$6, replaces inspection sticker" }
