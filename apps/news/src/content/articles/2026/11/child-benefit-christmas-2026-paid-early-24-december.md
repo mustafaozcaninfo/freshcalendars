@@ -66,7 +66,7 @@ internalLinks:
 related:
   - christmas-bonus-2026-10-pound-payment-date-qualifying-benefits
   - uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28
-  - winter-fuel-payment-2026-dates-amounts-35000-threshold
+  - uk-benefit-payment-dates-new-year-2027
 downloads:
   - group: "Child Benefit Christmas 2026 printables"
     title: "Child Benefit Christmas 2026: Payment and Bank Holiday Dates"

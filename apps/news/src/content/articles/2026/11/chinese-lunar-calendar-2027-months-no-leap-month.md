@@ -57,7 +57,7 @@ internalLinks:
     label: "2027 printable yearly calendar"
   - href: "/february-calendars.html"
     label: "February 2027 printable calendar"
-related: [lunar-new-year-2027-year-of-the-goat, moon-phases-2027-full-moon-calendar, ramadan-2027-calendar-dates-timetable]
+related: [lunar-new-year-2027-year-of-the-goat, moon-phases-2027-full-moon-calendar, coming-of-age-day-2027-japan-january-11-monday]
 assets:
   overlay: true
   kicker: "Chinese calendar 2027 · 12 months"
