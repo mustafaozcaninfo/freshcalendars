@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T09:14:01.512Z",
+ "generatedAt": "2026-12-29T17:13:47.289Z",
  "site": "sc-domain:freshcalendars.com",
  "windows": [
   {
@@ -135,7 +135,7 @@
  "gate": [
   {
    "rule": "At least 60% of /news/ URLs published 7 to 21 days ago are indexed",
-   "value": "91% (61 of 67 sampled)",
+   "value": "88% (59 of 67 sampled)",
    "pass": true
   },
   {
@@ -2475,48 +2475,60 @@
  "indexed": {
   "checked": 67,
   "sampled": 90,
-  "indexed": 61,
+  "indexed": 59,
   "notIndexed": [
    {
-    "url": "https://freshcalendars.com/news/nyt-mini-crossword-answers-december-10-2026/",
+    "url": "https://freshcalendars.com/news/wordle-hint-answer-today-december-10-2026-2000/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 21
+   },
+   {
+    "url": "https://freshcalendars.com/news/nyt-connections-sports-edition-hints-answers-december-9-2026-807/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 20
+   },
+   {
+    "url": "https://freshcalendars.com/news/nyt-spelling-bee-hints-answers-december-11-2026/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 20
+   },
+   {
+    "url": "https://freshcalendars.com/news/nyt-midi-crossword-answers-december-11-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 19
    },
    {
-    "url": "https://freshcalendars.com/news/quordle-hints-answers-december-10-2026-1781/",
-    "status": "not indexed",
-    "state": "Excluded by ‘noindex’ tag",
-    "age": 19
-   },
-   {
-    "url": "https://freshcalendars.com/news/nyt-spelling-bee-hints-answers-december-12-2026/",
+    "url": "https://freshcalendars.com/news/nyt-connections-sports-edition-hints-answers-december-11-2026-809/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 18
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-letter-boxed-answer-hints-december-13-2026/",
+    "url": "https://freshcalendars.com/news/nyt-crossword-answers-december-12-2026/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 18
+   },
+   {
+    "url": "https://freshcalendars.com/news/nyt-pips-hints-answers-december-14-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 17
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-crossword-answers-december-13-2026/",
-    "status": "not indexed",
-    "state": "Excluded by ‘noindex’ tag",
-    "age": 16
-   },
-   {
-    "url": "https://freshcalendars.com/news/waffle-answer-hints-today-december-13-2026-1787/",
+    "url": "https://freshcalendars.com/news/nyt-midi-crossword-answers-december-14-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 16
    }
   ],
   "states": {
-   "Submitted and indexed": 84,
-   "Excluded by ‘noindex’ tag": 6
+   "Submitted and indexed": 82,
+   "Excluded by ‘noindex’ tag": 8
   },
   "unknown": 0
  },
@@ -2525,7 +2537,7 @@
    "path": "https://shop.freshcalendars.com/sitemap.xml",
    "errors": 0,
    "warnings": 0,
-   "lastDownloaded": "2026-12-28T13:30:32.526Z",
+   "lastDownloaded": "2026-12-29T11:21:10.533Z",
    "submitted": 8017
   },
   {
@@ -2539,72 +2551,18 @@
    "path": "https://freshcalendars.com/news/news-sitemap.xml",
    "errors": 0,
    "warnings": 0,
-   "lastDownloaded": "2026-12-28T13:26:23.016Z",
-   "submitted": 95
+   "lastDownloaded": "2026-12-29T14:05:05.151Z",
+   "submitted": 143
   },
   {
    "path": "https://freshcalendars.com/news/sitemap.xml",
    "errors": 0,
    "warnings": 0,
    "lastDownloaded": "2026-12-29T01:14:44.054Z",
-   "submitted": 2117
+   "submitted": 2248
   }
  ],
  "experiments": [
-  {
-   "slug": "federal-pay-period-calendar-2027-pay-dates-nfc-gsa-printable",
-   "changedAt": "2026-12-12",
-   "what": "title: \"Federal Pay Period Calendar 2027: 26 NFC Pay Dates, Jan. 7-Dec. 23\" → \"Federal Pay Period Calendar 2027 Printable: 26 Pay Dates, Holidays\"; hero alt",
-   "before": {
-    "clicks": 5,
-    "impressions": 1598,
-    "ctr": 0.31,
-    "position": 8.4
-   },
-   "after": {
-    "clicks": 3,
-    "impressions": 1146,
-    "ctr": 0.26,
-    "position": 8.3
-   },
-   "daysAfter": 14
-  },
-  {
-   "slug": "anchorage-school-district-calendar-2026-27",
-   "changedAt": "2026-12-12",
-   "what": "title: \"ASD Calendar 2026-27: Winter Break Dec. 21-31, Last Day May 28\" → \"ASD Calendar 2026-27 (Anchorage): Winter Break Dec. 21-31, Printable\"; description names Anchorage and the PDF",
-   "before": {
-    "clicks": 0,
-    "impressions": 968,
-    "ctr": 0,
-    "position": 10.2
-   },
-   "after": {
-    "clicks": 0,
-    "impressions": 661,
-    "ctr": 0,
-    "position": 10.5
-   },
-   "daysAfter": 14
-  },
-  {
-   "slug": "applebees-christmas-day-2026-open-hours",
-   "changedAt": "2026-12-12",
-   "what": "indexing brief, title unchanged: \"why hours differ\" cut to two sentences, \"how to check\" merged into the checklist, description dated Dec. 12 (crawled, not indexed)",
-   "before": {
-    "clicks": 1,
-    "impressions": 104,
-    "ctr": 0.96,
-    "position": 12.1
-   },
-   "after": {
-    "clicks": 0,
-    "impressions": 56,
-    "ctr": 0,
-    "position": 7.9
-   },
-   "daysAfter": 14
-  },
   {
    "slug": "boulder-valley-school-district-calendar-2026-27",
    "changedAt": "2026-12-13",
@@ -2757,6 +2715,45 @@
     "impressions": 536,
     "ctr": 0,
     "position": 11.4
+   },
+   "after": null,
+   "daysAfter": 0
+  },
+  {
+   "slug": "super-bowl-lxi-2027-date-sofi-stadium-channel-halftime",
+   "changedAt": "2026-12-28",
+   "what": "owner's trend-list SEO brief, title: \"Super Bowl 2027: Feb. 14 at SoFi Stadium, Jay-Z Halftime\" → \"When Is Super Bowl 2027? Feb. 14 at 6 p.m. ET on ESPN and ABC\"; date, kickoff by time zone and channel in the first table; target \"when is the super bowl 2027\"",
+   "before": {
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 11
+   },
+   "after": null,
+   "daysAfter": 0
+  },
+  {
+   "slug": "nfl-playoff-schedule-2027-wild-card-divisional-championship-super-bowl-lxi",
+   "changedAt": "2026-12-28",
+   "what": "owner's trend-list SEO brief, title unchanged (\"NFL Playoff Schedule 2027: Wild Card Jan. 16-18, Super Bowl Feb. 14\"): clinched, eliminated and still-alive tables from NFL.com, bracket PDF linked beside them; refreshed again after Weeks 17 and 18, so the after window measures those too",
+   "before": {
+    "clicks": 0,
+    "impressions": 72,
+    "ctr": 0,
+    "position": 9.8
+   },
+   "after": null,
+   "daysAfter": 0
+  },
+  {
+   "slug": "world-juniors-2027-schedule-canada-usa-game-times-printable",
+   "changedAt": "2026-12-28",
+   "what": "owner's trend-list SEO brief, title unchanged (\"World Juniors 2027 Schedule: Canada, USA Times, Dec. 26-Jan. 5\"): results beside each played game, captains, key dates, printable redrawn; updated daily through the tournament, which ends Jan. 5 inside the after window",
+   "before": {
+    "clicks": 4,
+    "impressions": 111,
+    "ctr": 3.6,
+    "position": 16.6
    },
    "after": null,
    "daysAfter": 0
