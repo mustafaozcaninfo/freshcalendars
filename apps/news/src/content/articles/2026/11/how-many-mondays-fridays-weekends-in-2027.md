@@ -63,7 +63,7 @@ internalLinks:
     label: "2027 printable yearly calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [working-days-2027-business-days-by-month-federal-nyse, three-paycheck-months-2027-biweekly-payday-calendar, what-calendar-year-is-the-same-as-2027]
+related: [working-days-2027-business-days-by-month-federal-nyse, first-monday-first-friday-of-every-month-2027-dates, what-calendar-year-is-the-same-as-2027]
 downloads:
   - group: "2027 Weekday Count printables"
     title: "2027 Weekday Count: Fridays, Weekdays and Weekends"
