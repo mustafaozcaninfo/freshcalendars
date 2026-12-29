@@ -1173,6 +1173,15 @@ export const PUZZLE_HEROES: [string, string, string, string, string, string, str
   ["nyt-pips-hints-answers-january-9-2027", "pips", "#1e293b", "#fca5a5", "Pips · Sat., Jan. 9, 2027", "Pips hints today", "Hints for Easy, Medium and Hard, placements at the end.", "nyt-pips-january-9-a"],
   ["nyt-spelling-bee-hints-answers-january-9-2027", "bee", "#1c1917", "#fde68a", "Spelling Bee · Sat., Jan. 9, 2027", "Spelling Bee hints", "Hint grid and two-letter list first, the word list at the end.", "nyt-bee-january-9-a"],
   ["contexto-answer-hints-january-2-2027-1567", "contexto", "#1f0f2a", "#a5f3fc", "Contexto #1567 · Sat., Jan. 2, 2027", "Contexto hints", "Close words and hints first, the secret word only at the end.", "contexto-january-2-a"],
+  ["nyt-letter-boxed-answer-hints-january-1-2027", "letterboxed", "#3d1f1a", "#fde68a", "Letter Boxed · Fri., Jan. 1, 2027", "Letter Boxed hints", "Par 5 on New Year's Day: first letters and lengths, the route at the end.", "nyt-letter-boxed-january-1-a"],
+  ["nyt-letter-boxed-answer-hints-january-2-2027", "letterboxed", "#3d1f1a", "#f9a8d4", "Letter Boxed · Sat., Jan. 2, 2027", "Letter Boxed hints", "Par 4 today: first letters and lengths, the route at the end.", "nyt-letter-boxed-january-2-a"],
+  ["nyt-letter-boxed-answer-hints-january-3-2027", "letterboxed", "#3d1f1a", "#a5f3fc", "Letter Boxed · Sun., Jan. 3, 2027", "Letter Boxed hints", "Par 6 today: first letters and lengths, the route at the end.", "nyt-letter-boxed-january-3-a"],
+  ["contexto-answer-hints-january-3-2027-1568", "contexto", "#1f0f2a", "#fdba74", "Contexto #1568 · Sun., Jan. 3, 2027", "Contexto hints", "Close words and hints first, the secret word only at the end.", "contexto-january-3-a"],
+  ["wordle-hint-answer-today-january-10-2027-2031", "wordle", "#121213", "#fca5a5", "Wordle #2031 · Sun., Jan. 10, 2027", "Wordle hints today", "Clues from gentle to strong, the answer only at the end.", "wordle-january-10-a"],
+  ["nyt-connections-hints-answers-january-10-2027-1309", "connections", "#1e1a3a", "#86efac", "Connections #1309 · Sun., Jan. 10, 2027", "Connections hints", "Two hints for every group first, answers only at the end.", "nyt-connections-january-10-a"],
+  ["nyt-strands-hints-answers-january-10-2027-1043", "strands", "#0f2f3a", "#fdba74", "Strands #1043 · Sun., Jan. 10, 2027", "Strands hints today", "Spangram and theme-word hints first, answers at the end.", "nyt-strands-january-10-a"],
+  ["nyt-pips-hints-answers-january-10-2027", "pips", "#1e293b", "#a5f3fc", "Pips · Sun., Jan. 10, 2027", "Pips hints today", "Hints for Easy, Medium and Hard, placements at the end.", "nyt-pips-january-10-a"],
+  ["nyt-spelling-bee-hints-answers-january-10-2027", "bee", "#1c1917", "#c4b5fd", "Spelling Bee · Sun., Jan. 10, 2027", "Spelling Bee hints", "Hint grid and two-letter list first, the word list at the end.", "nyt-bee-january-10-a"],
 ];
 
 export async function buildHeroes5(only?: string): Promise<void> {
