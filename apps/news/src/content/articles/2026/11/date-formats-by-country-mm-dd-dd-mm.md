@@ -57,7 +57,7 @@ internalLinks:
     label: "January printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [what-is-iso-8601, iso-week-numbers-explained]
+related: [what-is-iso-8601, iso-week-numbers-explained, 2027-in-roman-numerals-mmxxvii-year-chart]
 downloads:
   - group: "Date Formats by Country Reference Card printables"
     title: "Date Formats by Country Reference Card, 2027"

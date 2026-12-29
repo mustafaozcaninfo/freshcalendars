@@ -48,10 +48,13 @@ export const COMMON = new Set(["US", "AXS", "U.S.", "UK", "EU", "ET", "AM", "PM"
 
 /** Capitalized abbreviations in `text` that are neither exempt nor written as "Full Name (ABBR)" at or before first use. */
 export function unexpandedAbbrevs(text) {
+  const romanText = /Roman numerals?/.test(text);
   const missing = [];
   const seen = new Set();
   for (const m of text.matchAll(/\b([A-Z][A-Z-]{1,}[A-Z])\b/g)) {
     const a = m[1]; if (seen.has(a) || COMMON.has(a)) continue; seen.add(a);
+    // In a text about Roman numerals, a valid numeral (MMXXVII, XIV) is a number and has no long form.
+    if (romanText && /^M{0,3}(CM|CD|D?C{0,3})(XC|XL|L?X{0,3})(IX|IV|V?I{0,3})$/.test(a)) continue;
     // Date-format patterns such as YYDDD or YYYY-DDD are not abbreviations.
     if (/^[YMD-]+$/.test(a)) continue;
     // A word spelled out letter by letter ("C-H-E-E-S-E", as quoted from a crossword clue) is not an abbreviation.

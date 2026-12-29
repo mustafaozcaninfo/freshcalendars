@@ -80,7 +80,7 @@ internalLinks:
     label: "US holiday list"
   - href: "/when-is/easter/"
     label: "When is Easter?"
-related: [how-often-does-the-calendar-repeat, federal-holidays-2027-observed-dates-list, calendar-act-1752-eleven-days-skipped]
+related: [how-often-does-the-calendar-repeat, what-day-of-the-week-holidays-2027-christmas-halloween-july-4, calendar-act-1752-eleven-days-skipped]
 downloads:
   - group: "Same calendar as 2027 printables"
     title: "Years With the Same Calendar as 2027"

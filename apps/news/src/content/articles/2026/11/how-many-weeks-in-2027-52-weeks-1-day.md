@@ -62,7 +62,7 @@ internalLinks:
     label: "Monday-start printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly planner"
-related: [week-numbers-2027-calendar-printable, three-paycheck-months-2027-biweekly-payday-calendar, why-some-years-have-53-weeks]
+related: [week-numbers-2027-calendar-printable, three-paycheck-months-2027-biweekly-payday-calendar, how-many-days-in-2027-hours-minutes-seconds-midpoint]
 assets:
   overlay: true
   kicker: "Weeks in 2027, Jan. 1 to Dec. 31"
