@@ -1,45 +1,78 @@
 ---
-title: "Is Safeway Open on New Year's Day 2027? Not Posted; Open in 2026"
-description: "Safeway has not posted New Year's 2027 hours; it was open with reduced hours last year. Each outlet's report side by side and a store-check card."
+title: "Is Safeway Open on New Year's Day 2027? Yes; 8 of 14 Pharmacies Closed"
+description: "Safeway is open on Jan. 1 at all 14 stores we checked, but 8 of their pharmacies are closed. Dec. 31 and Jan. 1 hours by city, plus a printable card."
 type: news
 publishedAt: "2026-12-14T06:40:00-05:00"
-updatedAt: "2026-12-14T06:40:00-05:00"
+updatedAt: "2026-12-29T11:26:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["is safeway open on new years day 2027", "safeway new years eve hours 2026", "safeway pharmacy hours new years day"]
 assets:
   overlay: true
-  kicker: "Safeway, New Year's 2027"
+  kicker: "Safeway, New Year's Day 2027"
   date: "2027-01-01"
-  card: { top: "Safeway, Fri., Jan. 1", big: "Not posted", bottom: "Open, reduced hours last year" }
+  card: { top: "Safeway on Jan. 1, 2027", big: "Open", bottom: "8 of 14 pharmacies we checked closed" }
   printable:
     kit: fact-table
     slug: safeway-new-years-hours-2027
     group: safeway-new-years-2027
     title: "Safeway New Year's Hours 2027"
-    subtitle: "Last year's New Year's Eve and Day reports, what is not posted, and lines for your store"
-    note: "Source: CBS News, Dec. 31, 2025; Parade via America Online, Dec. 31, 2025. Safeway had not posted 2026-27 New Year's hours as of Dec. 14, 2026."
-    description: "One-page Safeway New Year's card: what CBS News and Parade reported for 2025-26, the 2026-27 hours not yet posted and lines for your store's hours."
-    alt: "Printable Safeway New Year's 2027 card listing last year's New Year's Eve and New Year's Day reports and the 2026-27 hours not yet posted"
+    subtitle: "Thu., Dec. 31, 2026 and Fri., Jan. 1, 2027 at 14 stores we checked"
+    note: "Source: Safeway's store pages (local.safeway.com), Dec. 29, 2026."
+    description: "One-page Safeway New Year's 2027 card: Dec. 31, Jan. 1 and Jan. 1 pharmacy hours at 14 stores, from Safeway's store pages, Dec. 29, 2026."
+    alt: "Printable Safeway New Year's 2027 hours card with Dec. 31, Jan. 1 and Jan. 1 pharmacy hours for 14 Safeway stores and lines for your store"
+    landscape: true
     data:
       columns:
-        - { key: item, label: "Item" }
-        - { key: hours, label: "Time or status" }
+        - { key: store, label: "Store" }
+        - { key: eve, label: "Store, Dec. 31" }
+        - { key: day, label: "Store, Jan. 1" }
+        - { key: rx, label: "Pharmacy, Jan. 1" }
+      highlight: day
       rows:
-        - cells: { item: "New Year's Eve, Dec. 31, 2025 (CBS News)", hours: "Open, may have reduced hours" }
+        - cells: { store: "San Francisco, 15 Marina Blvd", eve: "5 a.m.-11 p.m.", day: "5 a.m.-midnight", rx: "Closed" }
+          src: 2
+          quote: "Store hours: Dec. 31 5 a.m.-11 p.m.; Jan. 1 5 a.m.-midnight. Pharmacy hours: Jan. 1 Closed."
+        - cells: { store: "San Jose, 1300 W San Carlos St", eve: "5 a.m.-11 p.m.", day: "5 a.m.-2 a.m.", rx: "Closed" }
           src: 1
-          quote: "Safeway locations will be open but may have reduced hours."
-        - cells: { item: "New Year's Day, Jan. 1, 2026 (Parade)", hours: "Open, reduced hours expected" }
-          src: 2
-          quote: "While Safeway locations will remain open on New Year's Day in 2026, you can expect reduced hours."
-        - cells: { item: "Closing time, many stores (Parade)", hours: "Early close for many stores" }
-          src: 2
-          quote: "For many Safeway stores, this will mean closing early."
-      note: "Write your Safeway's hours here. Store: ______ Pharmacy: ______ Fuel: ______ (check local.safeway.com)."
-      unconfirmed:
-        - { label: "Thu., Dec. 31, 2026 hours", why: "Safeway had not posted them as of Dec. 14, 2026" }
-        - { label: "Fri., Jan. 1, 2027 hours", why: "Safeway had not posted them as of Dec. 14, 2026" }
-        - { label: "Pharmacy hours", why: "No source gives them for either day" }
+          quote: "Store hours: Dec. 31 5 a.m.-11 p.m.; Jan. 1 5 a.m.-2 a.m.. Pharmacy hours: Jan. 1 Closed."
+        - cells: { store: "Sacramento, 1025 Alhambra Blvd", eve: "5 a.m.-11 p.m.", day: "5 a.m.-1 a.m.", rx: "Closed" }
+          src: 1
+          quote: "Store hours: Dec. 31 5 a.m.-11 p.m.; Jan. 1 5 a.m.-1 a.m.. Pharmacy hours: Jan. 1 Closed."
+        - cells: { store: "Seattle, 1410 E John St", eve: "5 a.m.-midnight", day: "5 a.m.-midnight", rx: "10 a.m.-1:30 p.m., 2-4 p.m." }
+          src: 3
+          quote: "Store hours: Dec. 31 5 a.m.-midnight; Jan. 1 5 a.m.-midnight. Pharmacy hours: Jan. 1 10 a.m.-1:30 p.m., 2-4 p.m.."
+        - cells: { store: "Spokane, 10100 N Newport Hwy", eve: "5 a.m.-1 a.m.", day: "5 a.m.-1 a.m.", rx: "10 a.m.-1:30 p.m., 2-4 p.m." }
+          src: 1
+          quote: "Store hours: Dec. 31 5 a.m.-1 a.m.; Jan. 1 5 a.m.-1 a.m.. Pharmacy hours: Jan. 1 10 a.m.-1:30 p.m., 2-4 p.m.."
+        - cells: { store: "Portland, 1030 SW Jefferson St", eve: "No holiday entry; check the store", day: "6 a.m.-10 p.m.", rx: "Closed" }
+          src: 4
+          quote: "Store hours: Dec. 31 no dated entry; Jan. 1 6 a.m.-10 p.m.. Pharmacy hours: Jan. 1 Closed."
+        - cells: { store: "Phoenix, 1334 E Chandler Blvd", eve: "6 a.m.-10 p.m.", day: "6 a.m.-10 p.m.", rx: "10 a.m.-2 p.m." }
+          src: 5
+          quote: "Store hours: Dec. 31 6 a.m.-10 p.m.; Jan. 1 6 a.m.-10 p.m.. Pharmacy hours: Jan. 1 10 a.m.-2 p.m.."
+        - cells: { store: "Tucson, 10380 E Broadway Blvd", eve: "6 a.m.-10 p.m.", day: "6 a.m.-10 p.m.", rx: "10 a.m.-2 p.m." }
+          src: 1
+          quote: "Store hours: Dec. 31 6 a.m.-10 p.m.; Jan. 1 6 a.m.-10 p.m.. Pharmacy hours: Jan. 1 10 a.m.-2 p.m.."
+        - cells: { store: "Denver, 200 Quebec St", eve: "6 a.m.-11 p.m.", day: "6 a.m.-11 p.m.", rx: "Closed" }
+          src: 6
+          quote: "Store hours: Dec. 31 6 a.m.-11 p.m.; Jan. 1 6 a.m.-11 p.m.. Pharmacy hours: Jan. 1 Closed."
+        - cells: { store: "Colorado Springs, 1121 N Circle Dr", eve: "6 a.m.-11 p.m.", day: "6 a.m.-11 p.m.", rx: "Closed" }
+          src: 1
+          quote: "Store hours: Dec. 31 6 a.m.-11 p.m.; Jan. 1 6 a.m.-11 p.m.. Pharmacy hours: Jan. 1 Closed."
+        - cells: { store: "Reno, 5150 Mae Anne Ave", eve: "midnight-11 p.m.", day: "5 a.m.-midnight", rx: "Closed" }
+          src: 1
+          quote: "Store hours: Dec. 31 midnight-11 p.m.; Jan. 1 5 a.m.-midnight. Pharmacy hours: Jan. 1 Closed."
+        - cells: { store: "Honolulu, 1234 S Beretania St", eve: "Open 24 hours", day: "Open 24 hours", rx: "Closed" }
+          src: 7
+          quote: "Store hours: Dec. 31 Open 24 hours; Jan. 1 Open 24 hours. Pharmacy hours: Jan. 1 Closed."
+        - cells: { store: "Baltimore, 2401 N Charles St", eve: "6 a.m.-10 p.m.", day: "6 a.m.-10 p.m.", rx: "10 a.m.-5 p.m." }
+          src: 1
+          quote: "Store hours: Dec. 31 6 a.m.-10 p.m.; Jan. 1 6 a.m.-10 p.m.. Pharmacy hours: Jan. 1 10 a.m.-5 p.m.."
+        - cells: { store: "Washington, D.C., 1100 4th St SW", eve: "6 a.m.-10 p.m.", day: "6 a.m.-10 p.m.", rx: "10 a.m.-5 p.m." }
+          src: 8
+          quote: "Store hours: Dec. 31 6 a.m.-10 p.m.; Jan. 1 6 a.m.-10 p.m.. Pharmacy hours: Jan. 1 10 a.m.-5 p.m.."
+      note: ["14 store pages, not a chain-wide schedule. Hours differ by store.", "Write your own store's hours. Dec. 31: ______ Jan. 1: ______ Pharmacy: ______"]
 hero:
   src: ../../../../assets/news/is-safeway-open-new-years-day-2027-new-years-eve-hours/is-safeway-open-new-years-day-2027-new-years-eve-hours.webp
   alt: "Parsley and other vegetables on a supermarket shelf in Clearwater, Florida, a file photo for is Safeway open on New Year's Day 2027"
@@ -52,34 +85,50 @@ hero:
     author: "MatthewHoobin"
     authorUrl: "https://commons.wikimedia.org/wiki/User:MatthewHoobin"
 summary:
-  - "Safeway had not posted hours for Thu., Dec. 31, 2026 or Fri., Jan. 1, 2027 as of Dec. 14, 2026; its holiday-hours page returned a 404 error."
-  - "CBS News reported on Dec. 31, 2025 that Safeway locations would be open but may have reduced hours."
-  - "Parade reported the same day that Safeway stores would stay open on Jan. 1, 2026 with reduced hours, and many would close early."
-  - "Safeway's store locator lists 914 Safeway locations in the United States; Albertsons Companies operated 2,244 stores under all its banners on Feb. 28, 2026."
+  - "All 14 Safeway store pages we read list the store open on Friday, Jan. 1, 2027."
+  - "The pharmacy is closed on Jan. 1 at 8 of those stores; the other 6 open for shorter hours than on Dec. 31."
+  - "13 pages carry Dec. 31 hours, all open, with closing times from 10 p.m. to 1 a.m. and one store open 24 hours."
+  - "Hours differ by store, and Safeway has not published a chain-wide holiday schedule."
 faq:
   - q: "What time does Safeway close on New Year's Eve 2026?"
-    a: "Safeway has not posted a time. Last year's CBS News and Parade reports said only that hours may be reduced and many stores would close early, so check your store."
+    a: "It depends on the store. Closing times at the stores with Dec. 31 hours run from 10 p.m. to 1 a.m., and the Honolulu store is open 24 hours."
   - q: "Is the Safeway pharmacy open on New Year's Day 2027?"
-    a: "No source found gives pharmacy hours for Jan. 1, 2027 or for last year. Check your store's page on local.safeway.com or call the pharmacy."
+    a: "At some stores. Six of the 14 pharmacies, in Seattle, Spokane, Phoenix, Tucson, Baltimore and Washington, D.C., list hours; the other eight are closed."
   - q: "Do all Safeway stores keep the same New Year's hours?"
-    a: "Not as reported. Parade said that for many Safeway stores reduced hours would mean closing early, and CBS News said hours may be reduced."
+    a: "No. On Jan. 1, for example, the Phoenix store lists 6 a.m. to 10 p.m. and the San Jose store 5 a.m. to 2 a.m."
 sources:
-  - title: "What's open and closed on New Year's Eve 2025"
-    url: "https://www.cbsnews.com/news/whats-open-closed-new-years-eve-2025"
-    publisher: "CBS News"
-    date: "2025-12-31"
-  - title: "What Are Safeway's 2026 New Year's Eve and New Year's Day Hours?"
-    url: "https://www.aol.com/articles/safeways-2026-years-eve-years-152044669.html"
-    publisher: "Parade via America Online"
-    date: "2025-12-31"
-  - title: "Albertsons Companies, Inc. Form 10-K, fiscal 2025"
-    url: "https://www.sec.gov/Archives/edgar/data/1646972/000164697226000032/R9.htm"
-    publisher: "Albertsons Companies (SEC filing)"
-    date: "2026-02-28"
   - title: "Safeway store locations"
     url: "https://local.safeway.com/"
     publisher: "Safeway"
-    date: "2026-12-14"
+    date: "2026-12-29"
+  - title: "Safeway, 15 Marina Blvd, San Francisco"
+    url: "https://local.safeway.com/safeway/ca/san-francisco/15-marina-blvd.html"
+    publisher: "Safeway"
+    date: "2026-12-29"
+  - title: "Safeway, 1410 E John St, Seattle"
+    url: "https://local.safeway.com/safeway/wa/seattle/1410-e-john-st.html"
+    publisher: "Safeway"
+    date: "2026-12-29"
+  - title: "Safeway, 1030 SW Jefferson St, Portland"
+    url: "https://local.safeway.com/safeway/or/portland/1030-sw-jefferson-st.html"
+    publisher: "Safeway"
+    date: "2026-12-29"
+  - title: "Safeway, 1334 E Chandler Blvd, Phoenix"
+    url: "https://local.safeway.com/safeway/az/phoenix/1334-e-chandler-blvd.html"
+    publisher: "Safeway"
+    date: "2026-12-29"
+  - title: "Safeway, 200 Quebec St, Denver"
+    url: "https://local.safeway.com/safeway/co/denver/200-quebec-st-400.html"
+    publisher: "Safeway"
+    date: "2026-12-29"
+  - title: "Safeway, 1234 S Beretania St, Honolulu"
+    url: "https://local.safeway.com/safeway/hi/honolulu/1234-s-beretania-st.html"
+    publisher: "Safeway"
+    date: "2026-12-29"
+  - title: "Safeway, 1100 4th St SW, Washington, D.C."
+    url: "https://local.safeway.com/safeway/dc/washington/1100-4th-st-sw.html"
+    publisher: "Safeway"
+    date: "2026-12-29"
 internalLinks:
   - href: "/when-is/new-years-eve/"
     label: "When is New Year's Eve?"
@@ -91,58 +140,78 @@ related: [is-safeway-open-christmas-day-2026-christmas-eve-hours, is-publix-open
 downloads:
   - group: "Safeway New Year's Hours 2027 printables"
     title: "Safeway New Year's Hours 2027"
-    description: "One-page Safeway New Year's card: what CBS News and Parade reported for 2025-26, the 2026-27 hours not yet posted and lines for your store's hours."
+    description: "One-page Safeway New Year's 2027 card: Dec. 31, Jan. 1 and Jan. 1 pharmacy hours at 14 stores, from Safeway's store pages, Dec. 29, 2026."
     preview: ../../../../assets/news/safeway-new-years-2027/safeway-new-years-hours-2027.png
-    alt: "Printable Safeway New Year's 2027 card listing last year's New Year's Eve and New Year's Day reports and the 2026-27 hours not yet posted"
+    alt: "Printable Safeway New Year's 2027 hours card with Dec. 31, Jan. 1 and Jan. 1 pharmacy hours for 14 Safeway stores and lines for your store"
     pdf: "/news/downloads/safeway-new-years-2027/safeway-new-years-hours-2027.pdf"
     png: "/news/downloads/safeway-new-years-2027/safeway-new-years-hours-2027.png"
     pages: 1
 draft: false
 ---
 
-**Safeway has not posted hours for New Year's Eve, Thursday, Dec. 31, 2026, or New Year's Day, Friday, Jan. 1, 2027, as of Dec. 14, 2026.** Last year two newsrooms reported the stores open with reduced hours on both days. That is last year's report, not a 2027 confirmation.
+**Safeway is open on New Year's Day, Friday, Jan. 1, 2027, at every one of the 14 stores we checked on Safeway's store pages, but the pharmacy is closed that day at 8 of them.** The other 6 pharmacies open for shorter hours than on Dec. 31. Safeway has not published a chain-wide holiday schedule.
 
-## Safeway on New Year's Eve and New Year's Day: last year and 2026-27
+| Safeway store | Store, Thu., Dec. 31 | Store, Fri., Jan. 1 | Pharmacy, Jan. 1 |
+|---|---|---|---|
+| San Francisco, [15 Marina Blvd](https://local.safeway.com/safeway/ca/san-francisco/15-marina-blvd.html) | 5 a.m.-11 p.m. | 5 a.m.-midnight | Closed |
+| San Jose, [1300 W San Carlos St](https://local.safeway.com/safeway/ca/san-jose/1300-w-san-carlos-st.html) | 5 a.m.-11 p.m. | 5 a.m.-2 a.m. | Closed |
+| Sacramento, [1025 Alhambra Blvd](https://local.safeway.com/safeway/ca/sacramento/1025-alhambra-blvd.html) | 5 a.m.-11 p.m. | 5 a.m.-1 a.m. | Closed |
+| Seattle, [1410 E John St](https://local.safeway.com/safeway/wa/seattle/1410-e-john-st.html) | 5 a.m.-midnight | 5 a.m.-midnight | 10 a.m.-1:30 p.m., 2-4 p.m. |
+| Spokane, [10100 N Newport Hwy](https://local.safeway.com/safeway/wa/spokane/10100-n-newport-hwy.html) | 5 a.m.-1 a.m. | 5 a.m.-1 a.m. | 10 a.m.-1:30 p.m., 2-4 p.m. |
+| Portland, [1030 SW Jefferson St](https://local.safeway.com/safeway/or/portland/1030-sw-jefferson-st.html) | No holiday entry; check the store | 6 a.m.-10 p.m. | Closed |
+| Phoenix, [1334 E Chandler Blvd](https://local.safeway.com/safeway/az/phoenix/1334-e-chandler-blvd.html) | 6 a.m.-10 p.m. | 6 a.m.-10 p.m. | 10 a.m.-2 p.m. |
+| Tucson, [10380 E Broadway Blvd](https://local.safeway.com/safeway/az/tucson/10380-e-broadway-blvd.html) | 6 a.m.-10 p.m. | 6 a.m.-10 p.m. | 10 a.m.-2 p.m. |
+| Denver, [200 Quebec St](https://local.safeway.com/safeway/co/denver/200-quebec-st-400.html) | 6 a.m.-11 p.m. | 6 a.m.-11 p.m. | Closed |
+| Colorado Springs, [1121 N Circle Dr](https://local.safeway.com/safeway/co/colorado-springs/1121-n-circle-dr.html) | 6 a.m.-11 p.m. | 6 a.m.-11 p.m. | Closed |
+| Reno, [5150 Mae Anne Ave](https://local.safeway.com/safeway/nv/reno/5150-mae-anne-ave.html) | midnight-11 p.m. | 5 a.m.-midnight | Closed |
+| Honolulu, [1234 S Beretania St](https://local.safeway.com/safeway/hi/honolulu/1234-s-beretania-st.html) | Open 24 hours | Open 24 hours | Closed |
+| Baltimore, [2401 N Charles St](https://local.safeway.com/safeway/md/baltimore/2401-n-charles-st.html) | 6 a.m.-10 p.m. | 6 a.m.-10 p.m. | 10 a.m.-5 p.m. |
+| Washington, D.C., [1100 4th St SW](https://local.safeway.com/safeway/dc/washington/1100-4th-st-sw.html) | 6 a.m.-10 p.m. | 6 a.m.-10 p.m. | 10 a.m.-5 p.m. |
 
-| Date | Safeway 2026-27 | Last year, as reported |
+Reno's Mae Anne Avenue store is usually open 24 hours, but closes at 11 p.m. on Dec. 31 and opens at 5 a.m. on Jan. 1.
+
+## Safeway New Year's Eve hours on Dec. 31, 2026
+
+Of the 14 store pages, 13 carry hours dated Dec. 31, and all 13 stores are open. Closing times run from 10 p.m. to 1 a.m., and the Honolulu store is open 24 hours. The Portland page has no holiday entry for that day, so check with the store. The date page covers [New Year's Eve](/when-is/new-years-eve/).
+
+## Safeway pharmacy hours on New Year's Day 2027
+
+The grocery store can be open while its pharmacy is closed. On [New Year's Day](/when-is/new-years-day/), the pharmacy is closed at the San Francisco, San Jose, Sacramento, Portland, Denver, Colorado Springs, Reno and Honolulu stores. Pick up any prescription you need for Jan. 1 before then. Six pharmacies are open:
+
+| Pharmacy open both days | Thu., Dec. 31 | Fri., Jan. 1 |
 |---|---|---|
-| Thu., Dec. 31, 2026, New Year's Eve | Not yet posted | Open, may have reduced hours (CBS News, Dec. 31, 2025) |
-| Fri., Jan. 1, 2027, New Year's Day | Not yet posted | Open, reduced hours, many stores closing early (Parade, Dec. 31, 2025) |
+| Seattle | 9 a.m.-1:30 p.m., 2-9 p.m. | 10 a.m.-1:30 p.m., 2-4 p.m. |
+| Spokane | 9 a.m.-1:30 p.m., 2-8 p.m. | 10 a.m.-1:30 p.m., 2-4 p.m. |
+| Phoenix | 9 a.m.-5 p.m. | 10 a.m.-2 p.m. |
+| Tucson | 9 a.m.-5 p.m. | 10 a.m.-2 p.m. |
+| Baltimore | 9 a.m.-1:30 p.m., 2-6 p.m. | 10 a.m.-5 p.m. |
+| Washington, D.C. | 9 a.m.-1:30 p.m., 2-6 p.m. | 10 a.m.-5 p.m. |
 
-The weekdays are computed. The date pages cover [New Year's Eve](/when-is/new-years-eve/) and [New Year's Day](/when-is/new-years-day/). The Safeway holiday-hours page on safeway.com returned a 404 error on Dec. 14, 2026, and no Safeway or Albertsons Companies release on New Year's hours turned up.
+The pharmacies that close on Jan. 1 list these hours for the day before:
 
-## Is Safeway open on New Year's Day 2027?
+| Pharmacy closed Jan. 1 | Thu., Dec. 31 |
+|---|---|
+| San Francisco | 9 a.m.-1 p.m., 1:45-5 p.m. |
+| San Jose | 9 a.m.-1 p.m., 1:45-5 p.m. |
+| Sacramento | 9 a.m.-1 p.m., 1:45-5 p.m. |
+| Portland | No holiday entry |
+| Denver | 9 a.m.-4 p.m. |
+| Colorado Springs | 8 a.m.-4 p.m. |
+| Reno | 9 a.m.-1 p.m., 1:45-5 p.m. |
+| Honolulu | 8 a.m.-12:15 p.m., 1-5 p.m. |
 
-Safeway has not said. What exists is last year's coverage. CBS News, in "What's open and closed on New Year's Eve 2025," updated Dec. 31, 2025, wrote: "Safeway locations will be open but may have reduced hours."
+## Safeway fuel station hours in Spokane and Colorado Springs
 
-Parade, republished by America Online (AOL), wrote on Dec. 31, 2025: "While Safeway locations will remain open on New Year's Day in 2026, you can expect reduced hours." It added: "For many Safeway stores, this will mean closing early." Neither report gives a closing time, and neither is a Safeway statement.
+The fuel stations at the Spokane and Colorado Springs stores list 7 a.m. to 10 p.m. on both Dec. 31 and Jan. 1.
 
-## What time does Safeway close on New Year's Eve 2026?
+## How to check your Safeway's holiday hours
 
-No time is posted for 2026. The two reports from last year carry no opening or closing hour, so no figure from 2025 can be carried over. The [Safeway Christmas story](/news/is-safeway-open-christmas-day-2026-christmas-eve-hours/) covers the chain's December holiday hours, and [Publix](/news/is-publix-open-new-years-day-2027-new-years-eve-hours/) and [Aldi](/news/is-aldi-open-new-years-day-2027-new-years-eve-hours/) have their own New Year's stories.
-
-## Safeway pharmacy and fuel hours on Jan. 1
-
-No source found gives pharmacy, fuel, DriveUp & Go or delivery hours for New Year's Eve or New Year's Day, last year or this year. Check each counter you need on your store's page at [local.safeway.com](https://local.safeway.com/) or call it.
-
-## How many Safeway stores keep their own hours?
-
-Safeway's store locator shows "914 Safeway Locations in The United States," undated, as read on Dec. 14, 2026. Albertsons Companies' annual report to the Securities and Exchange Commission (SEC) says it "operated 2,244 retail stores together with 405 associated fuel centers" as of Feb. 28, 2026; that count covers all its banners, not Safeway alone. Last year's reports describe reduced hours and early closing at "many" stores, so the store page is the one to trust.
-
-## How to check your Safeway before Dec. 31
-
-1. Search your city on local.safeway.com and open your store's page.
-2. Read the hours for Thu., Dec. 31 and Fri., Jan. 1.
-3. Check the pharmacy and fuel hours separately if you need them.
-4. If no holiday hours show, call the store.
+1. Search your city on [local.safeway.com](https://local.safeway.com/) and open your store's page.
+2. Find the hours list, which includes Dec. 31 and Jan. 1.
+3. Check the pharmacy and fuel hours separately.
+4. If a holiday entry is missing, call the store.
 5. Write the hours on the printable card.
-
-## Safeway hours not posted for New Year's 2027
-
-- New Year's Eve 2026 opening and closing times
-- New Year's Day 2027 status and hours
-- Pharmacy and fuel hours on both days
 
 ## Print the Safeway New Year's hours card
 
-The free printable puts last year's reports from CBS News and Parade, the two 2026-27 dates not yet posted and lines for your store, pharmacy and fuel hours on one US Letter page. The [January 2027 printable calendar](/january-calendars.html) has room to mark the dates.
+The free printable puts the 14-store list and lines for your own store on one US Letter page. The [January 2027 printable calendar](/january-calendars.html) has room to mark the dates. For December's holiday see the [Safeway Christmas story](/news/is-safeway-open-christmas-day-2026-christmas-eve-hours/); [Publix](/news/is-publix-open-new-years-day-2027-new-years-eve-hours/) and [Aldi](/news/is-aldi-open-new-years-day-2027-new-years-eve-hours/) have their own New Year's stories.
