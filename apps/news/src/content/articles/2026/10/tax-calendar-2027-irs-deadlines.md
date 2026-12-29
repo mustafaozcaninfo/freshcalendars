@@ -65,7 +65,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [estimated-tax-payment-january-15-2027-fourth-quarter, w2-1099-deadline-2027-february-1-irs-due-dates, irs-mileage-rate-2027-76-5-cents]
+related: [estimated-tax-payment-january-15-2027-fourth-quarter, w2-1099-deadline-2027-february-1-irs-due-dates, irs-employer-tax-deadlines-november-2026-form-941-payroll-tips]
 downloads:
   - group: "Tax calendar printable"
     title: "2027 Federal Tax Calendar"

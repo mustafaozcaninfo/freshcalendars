@@ -128,7 +128,7 @@ draft: false
 | [Michigan](https://news.bloombergtax.com/daily-tax-report/michigan-treasury-announces-2027-motor-fuel-tax-rate), as reported | 52.4¢ | 54.2¢ | +1.8¢ |
 | [Georgia](https://dor.georgia.gov/motor-fuel-rates) | 33.3¢ | 34.4¢ | +1.1¢ |
 | [Minnesota](https://www.revenue.state.mn.us/whats-new-petroleum-tax) | Not on the page | 32.8¢ | Increase |
-| [New Jersey](https://nj.gov/treasury/news/2026/12012026.shtml) | 49.1¢ | 48.1¢ | -1.0¢ |
+| [New Jersey](https://nj.gov/treasury/news/2026/12012026.shtml) | 49.1¢ | 48.1¢ | Down 1.0¢ |
 | [Pennsylvania](https://www.pa.gov/agencies/revenue/resources/tax-rates/motor-fuel-tax-rates), not one of the six | 57.6¢ | 57.6¢ | No change |
 
 Rates are cents per gallon of gasoline. New Jersey's 2026 figure is our addition of the announced 1.0-cent decrease to the 2027 total, and the changes in cents are our subtraction.
