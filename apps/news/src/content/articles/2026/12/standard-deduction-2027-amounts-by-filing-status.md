@@ -62,7 +62,7 @@ internalLinks:
     label: "2027 printable yearly calendar"
   - href: "/april-calendars.html"
     label: "April 2027 printable calendar"
-related: [2027-tax-brackets-401k-hsa-limits-irs, senior-deduction-2026-6000-age-65-phase-out, when-does-tax-season-start-2027-irs-filing-opening-date]
+related: [2027-tax-brackets-401k-hsa-limits-irs, senior-deduction-2026-6000-age-65-phase-out, irs-mileage-rate-2027-76-5-cents]
 assets:
   overlay: true
   kicker: "Standard deduction, tax year 2027"
