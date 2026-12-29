@@ -69,7 +69,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [midseason-tv-premiere-dates-2027-every-network-show, rockford-files-nbc-premiere-january-2-8pm-et-then-thursdays]
+related: [midseason-tv-premiere-dates-2027-every-network-show, rockford-files-nbc-premiere-january-2-8pm-et-then-thursdays, ghosts-season-6-premiere-january-21-2027-cbs]
 downloads:
   - group: "The Rookie: North 2027 Watch Schedule printables"
     title: "The Rookie: North 2027 Watch Schedule"

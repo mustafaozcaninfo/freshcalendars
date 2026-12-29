@@ -72,7 +72,7 @@ internalLinks:
     label: "When is New Year's Eve?"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [colorado-avalanche-schedule-december-2026-game-times-tv-printable, nhl-global-series-2026-helsinki-dusseldorf-dates-start-times, spengler-cup-2026-schedule-game-times-davos]
+related: [colorado-avalanche-schedule-december-2026-game-times-tv-printable, nhl-all-star-game-2027-date-ubs-arena-fan-vote-january-10, spengler-cup-2026-schedule-game-times-davos]
 assets:
   overlay: true
   kicker: "NHL Winter Classic · Thu., Dec. 31, 2026"
