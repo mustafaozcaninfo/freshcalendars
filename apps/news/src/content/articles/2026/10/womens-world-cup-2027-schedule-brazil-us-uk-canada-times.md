@@ -78,7 +78,7 @@ internalLinks:
     label: "June 2027 printable calendars"
   - href: "/july-calendars.html"
     label: "July 2027 printable calendars"
-related: [super-bowl-lxi-2027-date-sofi-stadium-channel-halftime, nfl-playoff-schedule-2027-wild-card-divisional-championship-super-bowl-lxi, kentucky-derby-2027-may-1-post-time-triple-crown-dates]
+related: [super-bowl-lxi-2027-date-sofi-stadium-channel-halftime, nfl-playoff-schedule-2027-wild-card-divisional-championship-super-bowl-lxi, wsl-fixtures-january-2027-kick-off-times-tv]
 assets:
   overlay: true
   kicker: "Women's World Cup 2027"

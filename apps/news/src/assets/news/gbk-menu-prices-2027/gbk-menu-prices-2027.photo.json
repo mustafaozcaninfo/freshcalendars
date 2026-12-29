@@ -1,0 +1,22 @@
+{
+  "ref": "openverse:9ac29182-d77e-423a-bba0-2a44eaeb3b88",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Burger and fries on a wooden plate",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=178063522",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Burger_and_fries_on_a_wooden_plate.jpg",
+  "width": 5568,
+  "height": 3712,
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "thumb": "https://api.openverse.org/v1/images/9ac29182-d77e-423a-bba0-2a44eaeb3b88/thumb/",
+  "author": "Pattaya Patrol",
+  "ok": true,
+  "slug": "gbk-menu-prices-2027",
+  "fetchedAt": "2026-12-29T17:56:48.986Z",
+  "original": "5568×3712",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: Pattaya Patrol / wikimedia, cropped, edited",
+  "overlay": true
+}

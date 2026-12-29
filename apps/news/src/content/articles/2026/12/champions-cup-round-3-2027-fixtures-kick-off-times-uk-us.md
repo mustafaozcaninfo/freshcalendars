@@ -124,7 +124,7 @@ EPCR's club fixture pages and Planet Rugby's pool list of July 10, 2026 agree on
 | Sun., Jan. 10 | [Union Bordeaux Bègles v Munster](https://www.planetrugby.com/news/investec-champions-cup-2026-27-pool-fixtures) | 3 | Stade Chaban-Delmas | 15:15 | 10:15 a.m. | 16:15 |
 | Sun., Jan. 10 | [Sale Sharks v Clermont Auvergne](https://www.planetrugby.com/news/investec-champions-cup-2026-27-pool-fixtures) | 1 | CorpAcq Stadium | 17:30 | 12:30 p.m. | - |
 
-By our count the round has 1 game on Friday, 7 on Saturday and 4 on Sunday. Saturday has four UK start times, 13:00, 15:15, 17:30 and 20:00, with two games in each of the last three slots. Sunday has three: one game at 13:00, two at 15:15 and one at 17:30. Our [January 2027 printable calendar](/january-calendars.html) has room to mark the weekend.
+By our count the round has 1 game on Friday, 7 on Saturday and 4 on Sunday. Saturday has four UK start times, 13:00, 15:15, 17:30 and 20:00, with two games in each of the last three slots. Sunday has three: one game at 13:00, two at 15:15 and one at 17:30. Our [January 2027 printable calendar](/january-calendars.html) has room to mark the weekend. The Challenge Cup plays that weekend too: see the [Challenge Cup fixtures for January 2027](/news/challenge-cup-rugby-january-2027-fixtures-kick-off-times/).
 
 ## What time is Leinster v Pau, Glasgow v Leicester and the Munster game?
 

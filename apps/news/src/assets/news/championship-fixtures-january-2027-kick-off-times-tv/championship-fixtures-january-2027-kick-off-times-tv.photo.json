@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:da54c174-7f00-4487-a847-c3f792456a57",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "TheDen2019",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=81039535",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/d/d2/TheDen2019.jpg",
+  "width": 13008,
+  "height": 3756,
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "thumb": "https://api.openverse.org/v1/images/da54c174-7f00-4487-a847-c3f792456a57/thumb/",
+  "author": "TheLostBoy",
+  "authorUrl": "https://commons.wikimedia.org/wiki/User:TheLostBoy",
+  "ok": true,
+  "slug": "championship-fixtures-january-2027-kick-off-times-tv",
+  "fetchedAt": "2026-12-29T17:56:21.117Z",
+  "original": "13008×3756",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: TheLostBoy / wikimedia, cropped, edited",
+  "overlay": true
+}

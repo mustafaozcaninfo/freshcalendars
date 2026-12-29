@@ -1,0 +1,1852 @@
+{
+ "chain": "Gourmet Burger Kitchen (GBK)",
+ "currency": "GBP",
+ "note": "Read in a browser (Playwright) from the menus GBK links on gbk.co.uk/menu under Choose Location. Belsize Park (London) and Norwich showed the same 131 dishes at the same prices, so the restaurant menu has one national price list; GBK Bath is a delivery-only kitchen with its own 42-dish menu. Calories are the figures the menu prints. A null price means the menu shows the dish without a price.",
+ "readings": [
+  {
+   "date": "2026-12-29",
+   "restaurant": "GBK Belsize Park (London), Main Menu",
+   "source": "https://menus.tenkites.com/brg/gbktrialsites?sitecode=GBK%20Belsize%20Park",
+   "items": [
+    {
+     "section": "SMASHED BURGERS",
+     "name": "Smashed Classic - 2 Patty",
+     "price": 10.5,
+     "kcal": 756
+    },
+    {
+     "section": "SMASHED BURGERS",
+     "name": "Smashed Classic - 3 Patty",
+     "price": 13,
+     "kcal": 996
+    },
+    {
+     "section": "SMASHED BURGERS",
+     "name": "Smashed Classic - 4 Patty",
+     "price": 15.5,
+     "kcal": 1237
+    },
+    {
+     "section": "SMASHED BURGERS",
+     "name": "Smashed Blue - 2 Patty",
+     "price": 11.5,
+     "kcal": 822
+    },
+    {
+     "section": "SMASHED BURGERS",
+     "name": "Smashed Blue - 3 Patty",
+     "price": 14,
+     "kcal": 1050
+    },
+    {
+     "section": "SMASHED BURGERS",
+     "name": "Smashed Blue - 4 Patty",
+     "price": 16.5,
+     "kcal": 1279
+    },
+    {
+     "section": "GOURMET BURGERS",
+     "name": "The Classic - Single",
+     "price": 10.5,
+     "kcal": 703
+    },
+    {
+     "section": "GOURMET BURGERS",
+     "name": "The Classic - Double",
+     "price": 14,
+     "kcal": 1100
+    },
+    {
+     "section": "GOURMET BURGERS",
+     "name": "Classic Cheese - Single - American Cheese",
+     "price": 11.5,
+     "kcal": 788
+    },
+    {
+     "section": "GOURMET BURGERS",
+     "name": "Classic Cheese - Double - American Cheese",
+     "price": 15,
+     "kcal": 1270
+    },
+    {
+     "section": "GOURMET BURGERS",
+     "name": "Classic Cheese - Single - Cheddar Cheese",
+     "price": 11.5,
+     "kcal": 786
+    },
+    {
+     "section": "GOURMET BURGERS",
+     "name": "Classic Cheese - Double - Cheddar Cheese",
+     "price": 15,
+     "kcal": 1266
+    },
+    {
+     "section": "GOURMET BURGERS",
+     "name": "The Taxidriver - Single",
+     "price": 12.5,
+     "kcal": 857
+    },
+    {
+     "section": "GOURMET BURGERS",
+     "name": "The Taxidriver - Double",
+     "price": 16,
+     "kcal": 1338
+    },
+    {
+     "section": "GOURMET BURGERS",
+     "name": "The Gravy Train - Single",
+     "price": 13,
+     "kcal": 892
+    },
+    {
+     "section": "GOURMET BURGERS",
+     "name": "The Gravy Train - Double",
+     "price": 16,
+     "kcal": 1375
+    },
+    {
+     "section": "GOURMET BURGERS",
+     "name": "Texan - Single",
+     "price": 13,
+     "kcal": 954
+    },
+    {
+     "section": "GOURMET BURGERS",
+     "name": "Texan - Double",
+     "price": 16.5,
+     "kcal": 1435
+    },
+    {
+     "section": "GOURMET BURGERS",
+     "name": "Rocketman - Single",
+     "price": 13,
+     "kcal": 855
+    },
+    {
+     "section": "GOURMET BURGERS",
+     "name": "Rocketman - Double",
+     "price": 16.5,
+     "kcal": 1335
+    },
+    {
+     "section": "GOURMET BURGERS",
+     "name": "Blue Cheese - Single",
+     "price": 11.5,
+     "kcal": 874
+    },
+    {
+     "section": "GOURMET BURGERS",
+     "name": "Blue Cheese - Double",
+     "price": 15,
+     "kcal": 1431
+    },
+    {
+     "section": "GOURMET BURGERS",
+     "name": "The Fat Santa",
+     "price": 13.45,
+     "kcal": 964
+    },
+    {
+     "section": "GOURMET BURGERS",
+     "name": "The Fat Santa and Skinny Fries",
+     "price": 17.45,
+     "kcal": 1205
+    },
+    {
+     "section": "GOURMET BURGERS",
+     "name": "The Fat Santa with Chunky Fries",
+     "price": 17.45,
+     "kcal": 1309
+    },
+    {
+     "section": "CHICKEN BURGERS",
+     "name": "Classic Chicken - Grilled Chicken",
+     "price": 11.5,
+     "kcal": 607
+    },
+    {
+     "section": "CHICKEN BURGERS",
+     "name": "Classic Chicken - Panko Chicken",
+     "price": 11.5,
+     "kcal": 721
+    },
+    {
+     "section": "CHICKEN BURGERS",
+     "name": "Satay Bomb - Grilled Chicken",
+     "price": 12.5,
+     "kcal": 754
+    },
+    {
+     "section": "CHICKEN BURGERS",
+     "name": "Satay Bomb - Panko Chicken",
+     "price": 12.5,
+     "kcal": 869
+    },
+    {
+     "section": "CHICKEN BURGERS",
+     "name": "K-Town - Panko Chicken",
+     "price": 12.5,
+     "kcal": 743
+    },
+    {
+     "section": "CHICKEN BURGERS",
+     "name": "K-Town - Grilled Chicken",
+     "price": 12.5,
+     "kcal": 629
+    },
+    {
+     "section": "CHICKEN BURGERS",
+     "name": "The Smokey Clucker - Grilled Chicken",
+     "price": 13,
+     "kcal": 975
+    },
+    {
+     "section": "CHICKEN BURGERS",
+     "name": "The Smokey Clucker - Panko Chicken",
+     "price": 13,
+     "kcal": 861
+    },
+    {
+     "section": "CHICKEN BURGERS",
+     "name": "Chicken Tender Burger",
+     "price": null,
+     "kcal": 483
+    },
+    {
+     "section": "BEAN OR BEYOND",
+     "name": "The Classic Veggie - Bean Patty",
+     "price": 12.5,
+     "kcal": 427
+    },
+    {
+     "section": "BEAN OR BEYOND",
+     "name": "The Classic Veggie - BEYOND MEAT® patty",
+     "price": 12.5,
+     "kcal": 524
+    },
+    {
+     "section": "BEAN OR BEYOND",
+     "name": "Californian - Bean Patty",
+     "price": 13.5,
+     "kcal": 645
+    },
+    {
+     "section": "BEAN OR BEYOND",
+     "name": "Californian - BEYOND MEAT® patty",
+     "price": 13.5,
+     "kcal": 742
+    },
+    {
+     "section": "GO NAKED",
+     "name": "The Classic - Single",
+     "price": 10.5,
+     "kcal": 773
+    },
+    {
+     "section": "GO NAKED",
+     "name": "The Classic - Double",
+     "price": 14,
+     "kcal": 1170
+    },
+    {
+     "section": "GO NAKED",
+     "name": "Classic Cheese - Single",
+     "price": 11.5,
+     "kcal": 858
+    },
+    {
+     "section": "GO NAKED",
+     "name": "Classic Cheese - Double",
+     "price": 15,
+     "kcal": 1339
+    },
+    {
+     "section": "GO NAKED",
+     "name": "The Taxi Driver - Single",
+     "price": 12.5,
+     "kcal": 927
+    },
+    {
+     "section": "GO NAKED",
+     "name": "The Taxi Driver - Double",
+     "price": 16,
+     "kcal": 1408
+    },
+    {
+     "section": "GO NAKED",
+     "name": "The Gravy Train - Single",
+     "price": 13,
+     "kcal": 973
+    },
+    {
+     "section": "GO NAKED",
+     "name": "The Gravy Train - Double",
+     "price": 16.5,
+     "kcal": 1455
+    },
+    {
+     "section": "GO NAKED",
+     "name": "Texan - Single",
+     "price": 13,
+     "kcal": 983
+    },
+    {
+     "section": "GO NAKED",
+     "name": "Texan - Double",
+     "price": 16.5,
+     "kcal": 1464
+    },
+    {
+     "section": "GO NAKED",
+     "name": "Rocket Man - Single",
+     "price": 13,
+     "kcal": 935
+    },
+    {
+     "section": "GO NAKED",
+     "name": "Rocket Man Burger - Double",
+     "price": 16.5,
+     "kcal": 1415
+    },
+    {
+     "section": "GO NAKED",
+     "name": "Blue Cheese - Single",
+     "price": 11.5,
+     "kcal": 944
+    },
+    {
+     "section": "GO NAKED",
+     "name": "Blue Cheese - Double",
+     "price": 15,
+     "kcal": 1501
+    },
+    {
+     "section": "GO NAKED",
+     "name": "Classic Chicken - Grilled Chicken",
+     "price": 11.5,
+     "kcal": 677
+    },
+    {
+     "section": "GO NAKED",
+     "name": "Classic Chicken - Panko Chicken",
+     "price": 11.5,
+     "kcal": 791
+    },
+    {
+     "section": "GO NAKED",
+     "name": "Satay Bomb - Grilled Chicken",
+     "price": 12.5,
+     "kcal": 833
+    },
+    {
+     "section": "GO NAKED",
+     "name": "Satay Bomb - Panko Chicken",
+     "price": 12.5,
+     "kcal": 948
+    },
+    {
+     "section": "GO NAKED",
+     "name": "K-Town - Grilled Chicken",
+     "price": 12.5,
+     "kcal": 824
+    },
+    {
+     "section": "GO NAKED",
+     "name": "K Town Panko",
+     "price": 12.5,
+     "kcal": 824
+    },
+    {
+     "section": "GO NAKED",
+     "name": "The Smokey Clucker - Grilled Chicken",
+     "price": 13,
+     "kcal": 941
+    },
+    {
+     "section": "GO NAKED",
+     "name": "The Smokey Clucker - Panko Chicken",
+     "price": 13,
+     "kcal": 1055
+    },
+    {
+     "section": "GO NAKED",
+     "name": "The Classic Veggie - BEYOND MEAT® patty",
+     "price": 12.5,
+     "kcal": 594
+    },
+    {
+     "section": "GO NAKED",
+     "name": "The Classic Veggie - Bean Patty",
+     "price": 12.5,
+     "kcal": 497
+    },
+    {
+     "section": "GO NAKED",
+     "name": "Californian - BEYOND MEAT® patty",
+     "price": 13.5,
+     "kcal": 812
+    },
+    {
+     "section": "GO NAKED",
+     "name": "Californian - Bean Patty",
+     "price": 13.5,
+     "kcal": 715
+    },
+    {
+     "section": "SMASHED, FRIES & DRINK",
+     "name": "Smashed Classic - Skinny Fries",
+     "price": 10.95,
+     "kcal": 997
+    },
+    {
+     "section": "SMASHED, FRIES & DRINK",
+     "name": "Smashed Classic - Chunky Fries",
+     "price": 10.95,
+     "kcal": 1101
+    },
+    {
+     "section": "SMASHED, FRIES & DRINK",
+     "name": "The Classic Bean - Skinny Fries",
+     "price": 10.95,
+     "kcal": 672
+    },
+    {
+     "section": "SMASHED, FRIES & DRINK",
+     "name": "The Classic Bean - Chunky Fries",
+     "price": 10.95,
+     "kcal": 776
+    },
+    {
+     "section": "GBK YOUR WAY",
+     "name": "Beef Patty",
+     "price": 3.5,
+     "kcal": 396
+    },
+    {
+     "section": "GBK YOUR WAY",
+     "name": "Extra Smash Patty",
+     "price": 3.5,
+     "kcal": 198
+    },
+    {
+     "section": "GBK YOUR WAY",
+     "name": "Grilled Chicken Patty",
+     "price": 3.5,
+     "kcal": 301
+    },
+    {
+     "section": "GBK YOUR WAY",
+     "name": "Panko Chicken Patty",
+     "price": 3.5,
+     "kcal": 415
+    },
+    {
+     "section": "GBK YOUR WAY",
+     "name": "Classic Bean Patty",
+     "price": 3.5,
+     "kcal": 176
+    },
+    {
+     "section": "GBK YOUR WAY",
+     "name": "Beyond® Patty",
+     "price": 3.5,
+     "kcal": 221
+    },
+    {
+     "section": "GBK YOUR WAY",
+     "name": "Jalapenos",
+     "price": 1.5,
+     "kcal": 3
+    },
+    {
+     "section": "GBK YOUR WAY",
+     "name": "Gherkin",
+     "price": 1.5,
+     "kcal": 8
+    },
+    {
+     "section": "GBK YOUR WAY",
+     "name": "Paprika Onions",
+     "price": 1.5,
+     "kcal": 170
+    },
+    {
+     "section": "GBK YOUR WAY",
+     "name": "Onion Ring",
+     "price": 1.5,
+     "kcal": 83
+    },
+    {
+     "section": "GBK YOUR WAY",
+     "name": "Crispy Bacon",
+     "price": 1.5,
+     "kcal": 91
+    },
+    {
+     "section": "GBK YOUR WAY",
+     "name": "Fried Egg",
+     "price": 1.5,
+     "kcal": 127
+    },
+    {
+     "section": "GBK YOUR WAY",
+     "name": "Smashed Avocado",
+     "price": 1.5,
+     "kcal": 80
+    },
+    {
+     "section": "GBK YOUR WAY",
+     "name": "Extra Blue Cheese",
+     "price": 1.5,
+     "kcal": 80
+    },
+    {
+     "section": "GBK YOUR WAY",
+     "name": "American Cheese",
+     "price": 1.5,
+     "kcal": 85
+    },
+    {
+     "section": "GBK YOUR WAY",
+     "name": "Cheddar Cheese",
+     "price": 1.5,
+     "kcal": 83
+    },
+    {
+     "section": "GBK YOUR WAY",
+     "name": "Vegan Cheese",
+     "price": 1.5,
+     "kcal": 90
+    },
+    {
+     "section": "HOUSE SAUCES",
+     "name": "GBK Relish",
+     "price": 1.5,
+     "kcal": 55
+    },
+    {
+     "section": "HOUSE SAUCES",
+     "name": "Habanero Jam",
+     "price": null,
+     "kcal": 42
+    },
+    {
+     "section": "HOUSE SAUCES",
+     "name": "Truffle Mayo",
+     "price": 1.5,
+     "kcal": 292
+    },
+    {
+     "section": "HOUSE SAUCES",
+     "name": "Peanut satay sauce",
+     "price": 1.5,
+     "kcal": 158
+    },
+    {
+     "section": "HOUSE SAUCES",
+     "name": "Hot Honey Butter",
+     "price": 1.5,
+     "kcal": 128
+    },
+    {
+     "section": "HOUSE SAUCES",
+     "name": "Baconnaise",
+     "price": 1.5,
+     "kcal": 267
+    },
+    {
+     "section": "HOUSE SAUCES",
+     "name": "Garlic Mayo",
+     "price": 1.5,
+     "kcal": 258
+    },
+    {
+     "section": "HOUSE SAUCES",
+     "name": "Chipotle Mayo",
+     "price": 1.5,
+     "kcal": 205
+    },
+    {
+     "section": "HOUSE SAUCES",
+     "name": "Blue Cheese Mayo",
+     "price": 1.5,
+     "kcal": 269
+    },
+    {
+     "section": "HOUSE SAUCES",
+     "name": "BBQ Sauce",
+     "price": 1.5,
+     "kcal": 101
+    },
+    {
+     "section": "HOUSE SAUCES",
+     "name": "Firey Red Root Relish",
+     "price": 1.5,
+     "kcal": 33
+    },
+    {
+     "section": "HOUSE SAUCES",
+     "name": "House Mayo",
+     "price": 1.5,
+     "kcal": 259
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "4 Crispy Wings",
+     "price": 6.5,
+     "kcal": 526
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "Truffle Mac",
+     "price": 6.5,
+     "kcal": 641
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "Loaded Fries - Chunky",
+     "price": 6.5,
+     "kcal": 552
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "Loaded Fries - Skinny",
+     "price": 6.5,
+     "kcal": 449
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "Chunky Fries",
+     "price": 4.5,
+     "kcal": 345
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "Skinny Fries",
+     "price": 4.5,
+     "kcal": 241
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "Onion Rings",
+     "price": 5.25,
+     "kcal": 583
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "Mixed Salad",
+     "price": 4,
+     "kcal": 80
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "GBK Homeslaw",
+     "price": 4.5,
+     "kcal": 185
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "Blue Cheese Slaw",
+     "price": 4.5,
+     "kcal": 257
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "Warm Cheese Sauce",
+     "price": 3.5,
+     "kcal": 208
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "Beef Jus",
+     "price": 3.5,
+     "kcal": 87
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "8 Crispy Wings",
+     "price": 11.5,
+     "kcal": 1051
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "Satay Chicken Salad",
+     "price": 9.5,
+     "kcal": 522
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "3 Chicken Tenders",
+     "price": 6.5,
+     "kcal": 264
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "6 Chicken Tenders",
+     "price": 9.5,
+     "kcal": 528
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "Hot Rub Onion Rings",
+     "price": 3,
+     "kcal": 339
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "Chipotle Slaw",
+     "price": 3,
+     "kcal": 203
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "Fiery Mac & Cheese",
+     "price": 3,
+     "kcal": 282
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "2 Hot Honey Tenders",
+     "price": 3,
+     "kcal": 270
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "2 BBQ Wings and Garlic Mayo",
+     "price": 3,
+     "kcal": 565
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "2 Buffalo Wings and Blue cheese",
+     "price": 3,
+     "kcal": 540
+    },
+    {
+     "section": "ICE CREAM",
+     "name": "Vanilla",
+     "price": 3.5,
+     "kcal": 206
+    },
+    {
+     "section": "ICE CREAM",
+     "name": "Add OREO®",
+     "price": 1,
+     "kcal": 238
+    },
+    {
+     "section": "CONDIMENTS",
+     "name": "Malt Vinegar",
+     "price": null,
+     "kcal": 55
+    },
+    {
+     "section": "CONDIMENTS",
+     "name": "Ketchup",
+     "price": null,
+     "kcal": 349
+    },
+    {
+     "section": "CONDIMENTS",
+     "name": "Mayonnaise",
+     "price": null,
+     "kcal": 93
+    },
+    {
+     "section": "CONDIMENTS",
+     "name": "French's Mustard",
+     "price": null,
+     "kcal": 145
+    },
+    {
+     "section": "CONDIMENTS",
+     "name": "Heinz Ketchup Dip Pot",
+     "price": null,
+     "kcal": 10
+    },
+    {
+     "section": "CONDIMENTS",
+     "name": "Heinz Mayo Dip Pot",
+     "price": null,
+     "kcal": 66
+    },
+    {
+     "section": "CONDIMENTS",
+     "name": "House Seasoning",
+     "price": null,
+     "kcal": 2
+    },
+    {
+     "section": "CONDIMENTS",
+     "name": "Chicken Salt",
+     "price": null,
+     "kcal": 2
+    },
+    {
+     "section": "CONDIMENTS",
+     "name": "Frank's Green Sauce",
+     "price": null,
+     "kcal": 35
+    },
+    {
+     "section": "CONDIMENTS",
+     "name": "Frank's Red Hot",
+     "price": null,
+     "kcal": 42
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "restaurant": "GBK Norwich, Main Menu",
+   "source": "https://menus.tenkites.com/brg/gbktrialsites?sitecode=GBK%20Norwich",
+   "items": [
+    {
+     "section": "SMASHED BURGERS",
+     "name": "Smashed Classic - 2 Patty",
+     "price": 10.5,
+     "kcal": 756
+    },
+    {
+     "section": "SMASHED BURGERS",
+     "name": "Smashed Classic - 3 Patty",
+     "price": 13,
+     "kcal": 996
+    },
+    {
+     "section": "SMASHED BURGERS",
+     "name": "Smashed Classic - 4 Patty",
+     "price": 15.5,
+     "kcal": 1237
+    },
+    {
+     "section": "SMASHED BURGERS",
+     "name": "Smashed Blue - 2 Patty",
+     "price": 11.5,
+     "kcal": 822
+    },
+    {
+     "section": "SMASHED BURGERS",
+     "name": "Smashed Blue - 3 Patty",
+     "price": 14,
+     "kcal": 1050
+    },
+    {
+     "section": "SMASHED BURGERS",
+     "name": "Smashed Blue - 4 Patty",
+     "price": 16.5,
+     "kcal": 1279
+    },
+    {
+     "section": "GOURMET BURGERS",
+     "name": "The Classic - Single",
+     "price": 10.5,
+     "kcal": 703
+    },
+    {
+     "section": "GOURMET BURGERS",
+     "name": "The Classic - Double",
+     "price": 14,
+     "kcal": 1100
+    },
+    {
+     "section": "GOURMET BURGERS",
+     "name": "Classic Cheese - Single - American Cheese",
+     "price": 11.5,
+     "kcal": 788
+    },
+    {
+     "section": "GOURMET BURGERS",
+     "name": "Classic Cheese - Double - American Cheese",
+     "price": 15,
+     "kcal": 1270
+    },
+    {
+     "section": "GOURMET BURGERS",
+     "name": "Classic Cheese - Single - Cheddar Cheese",
+     "price": 11.5,
+     "kcal": 786
+    },
+    {
+     "section": "GOURMET BURGERS",
+     "name": "Classic Cheese - Double - Cheddar Cheese",
+     "price": 15,
+     "kcal": 1266
+    },
+    {
+     "section": "GOURMET BURGERS",
+     "name": "The Taxidriver - Single",
+     "price": 12.5,
+     "kcal": 857
+    },
+    {
+     "section": "GOURMET BURGERS",
+     "name": "The Taxidriver - Double",
+     "price": 16,
+     "kcal": 1338
+    },
+    {
+     "section": "GOURMET BURGERS",
+     "name": "The Gravy Train - Single",
+     "price": 13,
+     "kcal": 892
+    },
+    {
+     "section": "GOURMET BURGERS",
+     "name": "The Gravy Train - Double",
+     "price": 16,
+     "kcal": 1375
+    },
+    {
+     "section": "GOURMET BURGERS",
+     "name": "Texan - Single",
+     "price": 13,
+     "kcal": 954
+    },
+    {
+     "section": "GOURMET BURGERS",
+     "name": "Texan - Double",
+     "price": 16.5,
+     "kcal": 1435
+    },
+    {
+     "section": "GOURMET BURGERS",
+     "name": "Rocketman - Single",
+     "price": 13,
+     "kcal": 855
+    },
+    {
+     "section": "GOURMET BURGERS",
+     "name": "Rocketman - Double",
+     "price": 16.5,
+     "kcal": 1335
+    },
+    {
+     "section": "GOURMET BURGERS",
+     "name": "Blue Cheese - Single",
+     "price": 11.5,
+     "kcal": 874
+    },
+    {
+     "section": "GOURMET BURGERS",
+     "name": "Blue Cheese - Double",
+     "price": 15,
+     "kcal": 1431
+    },
+    {
+     "section": "GOURMET BURGERS",
+     "name": "The Fat Santa",
+     "price": 13.45,
+     "kcal": 964
+    },
+    {
+     "section": "GOURMET BURGERS",
+     "name": "The Fat Santa and Skinny Fries",
+     "price": 17.45,
+     "kcal": 1205
+    },
+    {
+     "section": "GOURMET BURGERS",
+     "name": "The Fat Santa with Chunky Fries",
+     "price": 17.45,
+     "kcal": 1309
+    },
+    {
+     "section": "CHICKEN BURGERS",
+     "name": "Classic Chicken - Grilled Chicken",
+     "price": 11.5,
+     "kcal": 607
+    },
+    {
+     "section": "CHICKEN BURGERS",
+     "name": "Classic Chicken - Panko Chicken",
+     "price": 11.5,
+     "kcal": 721
+    },
+    {
+     "section": "CHICKEN BURGERS",
+     "name": "Satay Bomb - Grilled Chicken",
+     "price": 12.5,
+     "kcal": 754
+    },
+    {
+     "section": "CHICKEN BURGERS",
+     "name": "Satay Bomb - Panko Chicken",
+     "price": 12.5,
+     "kcal": 869
+    },
+    {
+     "section": "CHICKEN BURGERS",
+     "name": "K-Town - Panko Chicken",
+     "price": 12.5,
+     "kcal": 743
+    },
+    {
+     "section": "CHICKEN BURGERS",
+     "name": "K-Town - Grilled Chicken",
+     "price": 12.5,
+     "kcal": 629
+    },
+    {
+     "section": "CHICKEN BURGERS",
+     "name": "The Smokey Clucker - Grilled Chicken",
+     "price": 13,
+     "kcal": 975
+    },
+    {
+     "section": "CHICKEN BURGERS",
+     "name": "The Smokey Clucker - Panko Chicken",
+     "price": 13,
+     "kcal": 861
+    },
+    {
+     "section": "CHICKEN BURGERS",
+     "name": "Chicken Tender Burger",
+     "price": null,
+     "kcal": 483
+    },
+    {
+     "section": "BEAN OR BEYOND",
+     "name": "The Classic Veggie - Bean Patty",
+     "price": 12.5,
+     "kcal": 427
+    },
+    {
+     "section": "BEAN OR BEYOND",
+     "name": "The Classic Veggie - BEYOND MEAT® patty",
+     "price": 12.5,
+     "kcal": 524
+    },
+    {
+     "section": "BEAN OR BEYOND",
+     "name": "Californian - Bean Patty",
+     "price": 13.5,
+     "kcal": 645
+    },
+    {
+     "section": "BEAN OR BEYOND",
+     "name": "Californian - BEYOND MEAT® patty",
+     "price": 13.5,
+     "kcal": 742
+    },
+    {
+     "section": "GO NAKED",
+     "name": "The Classic - Single",
+     "price": 10.5,
+     "kcal": 773
+    },
+    {
+     "section": "GO NAKED",
+     "name": "The Classic - Double",
+     "price": 14,
+     "kcal": 1170
+    },
+    {
+     "section": "GO NAKED",
+     "name": "Classic Cheese - Single",
+     "price": 11.5,
+     "kcal": 858
+    },
+    {
+     "section": "GO NAKED",
+     "name": "Classic Cheese - Double",
+     "price": 15,
+     "kcal": 1339
+    },
+    {
+     "section": "GO NAKED",
+     "name": "The Taxi Driver - Single",
+     "price": 12.5,
+     "kcal": 927
+    },
+    {
+     "section": "GO NAKED",
+     "name": "The Taxi Driver - Double",
+     "price": 16,
+     "kcal": 1408
+    },
+    {
+     "section": "GO NAKED",
+     "name": "The Gravy Train - Single",
+     "price": 13,
+     "kcal": 973
+    },
+    {
+     "section": "GO NAKED",
+     "name": "The Gravy Train - Double",
+     "price": 16.5,
+     "kcal": 1455
+    },
+    {
+     "section": "GO NAKED",
+     "name": "Texan - Single",
+     "price": 13,
+     "kcal": 983
+    },
+    {
+     "section": "GO NAKED",
+     "name": "Texan - Double",
+     "price": 16.5,
+     "kcal": 1464
+    },
+    {
+     "section": "GO NAKED",
+     "name": "Rocket Man - Single",
+     "price": 13,
+     "kcal": 935
+    },
+    {
+     "section": "GO NAKED",
+     "name": "Rocket Man Burger - Double",
+     "price": 16.5,
+     "kcal": 1415
+    },
+    {
+     "section": "GO NAKED",
+     "name": "Blue Cheese - Single",
+     "price": 11.5,
+     "kcal": 944
+    },
+    {
+     "section": "GO NAKED",
+     "name": "Blue Cheese - Double",
+     "price": 15,
+     "kcal": 1501
+    },
+    {
+     "section": "GO NAKED",
+     "name": "Classic Chicken - Grilled Chicken",
+     "price": 11.5,
+     "kcal": 677
+    },
+    {
+     "section": "GO NAKED",
+     "name": "Classic Chicken - Panko Chicken",
+     "price": 11.5,
+     "kcal": 791
+    },
+    {
+     "section": "GO NAKED",
+     "name": "Satay Bomb - Grilled Chicken",
+     "price": 12.5,
+     "kcal": 833
+    },
+    {
+     "section": "GO NAKED",
+     "name": "Satay Bomb - Panko Chicken",
+     "price": 12.5,
+     "kcal": 948
+    },
+    {
+     "section": "GO NAKED",
+     "name": "K-Town - Grilled Chicken",
+     "price": 12.5,
+     "kcal": 824
+    },
+    {
+     "section": "GO NAKED",
+     "name": "K Town Panko",
+     "price": 12.5,
+     "kcal": 824
+    },
+    {
+     "section": "GO NAKED",
+     "name": "The Smokey Clucker - Grilled Chicken",
+     "price": 13,
+     "kcal": 941
+    },
+    {
+     "section": "GO NAKED",
+     "name": "The Smokey Clucker - Panko Chicken",
+     "price": 13,
+     "kcal": 1055
+    },
+    {
+     "section": "GO NAKED",
+     "name": "The Classic Veggie - BEYOND MEAT® patty",
+     "price": 12.5,
+     "kcal": 594
+    },
+    {
+     "section": "GO NAKED",
+     "name": "The Classic Veggie - Bean Patty",
+     "price": 12.5,
+     "kcal": 497
+    },
+    {
+     "section": "GO NAKED",
+     "name": "Californian - BEYOND MEAT® patty",
+     "price": 13.5,
+     "kcal": 812
+    },
+    {
+     "section": "GO NAKED",
+     "name": "Californian - Bean Patty",
+     "price": 13.5,
+     "kcal": 715
+    },
+    {
+     "section": "SMASHED, FRIES & DRINK",
+     "name": "Smashed Classic - Skinny Fries",
+     "price": 10.95,
+     "kcal": 997
+    },
+    {
+     "section": "SMASHED, FRIES & DRINK",
+     "name": "Smashed Classic - Chunky Fries",
+     "price": 10.95,
+     "kcal": 1101
+    },
+    {
+     "section": "SMASHED, FRIES & DRINK",
+     "name": "The Classic Bean - Skinny Fries",
+     "price": 10.95,
+     "kcal": 672
+    },
+    {
+     "section": "SMASHED, FRIES & DRINK",
+     "name": "The Classic Bean - Chunky Fries",
+     "price": 10.95,
+     "kcal": 776
+    },
+    {
+     "section": "GBK YOUR WAY",
+     "name": "Beef Patty",
+     "price": 3.5,
+     "kcal": 396
+    },
+    {
+     "section": "GBK YOUR WAY",
+     "name": "Extra Smash Patty",
+     "price": 3.5,
+     "kcal": 198
+    },
+    {
+     "section": "GBK YOUR WAY",
+     "name": "Grilled Chicken Patty",
+     "price": 3.5,
+     "kcal": 301
+    },
+    {
+     "section": "GBK YOUR WAY",
+     "name": "Panko Chicken Patty",
+     "price": 3.5,
+     "kcal": 415
+    },
+    {
+     "section": "GBK YOUR WAY",
+     "name": "Classic Bean Patty",
+     "price": 3.5,
+     "kcal": 176
+    },
+    {
+     "section": "GBK YOUR WAY",
+     "name": "Beyond® Patty",
+     "price": 3.5,
+     "kcal": 221
+    },
+    {
+     "section": "GBK YOUR WAY",
+     "name": "Jalapenos",
+     "price": 1.5,
+     "kcal": 3
+    },
+    {
+     "section": "GBK YOUR WAY",
+     "name": "Gherkin",
+     "price": 1.5,
+     "kcal": 8
+    },
+    {
+     "section": "GBK YOUR WAY",
+     "name": "Paprika Onions",
+     "price": 1.5,
+     "kcal": 170
+    },
+    {
+     "section": "GBK YOUR WAY",
+     "name": "Onion Ring",
+     "price": 1.5,
+     "kcal": 83
+    },
+    {
+     "section": "GBK YOUR WAY",
+     "name": "Crispy Bacon",
+     "price": 1.5,
+     "kcal": 91
+    },
+    {
+     "section": "GBK YOUR WAY",
+     "name": "Fried Egg",
+     "price": 1.5,
+     "kcal": 127
+    },
+    {
+     "section": "GBK YOUR WAY",
+     "name": "Smashed Avocado",
+     "price": 1.5,
+     "kcal": 80
+    },
+    {
+     "section": "GBK YOUR WAY",
+     "name": "Extra Blue Cheese",
+     "price": 1.5,
+     "kcal": 80
+    },
+    {
+     "section": "GBK YOUR WAY",
+     "name": "American Cheese",
+     "price": 1.5,
+     "kcal": 85
+    },
+    {
+     "section": "GBK YOUR WAY",
+     "name": "Cheddar Cheese",
+     "price": 1.5,
+     "kcal": 83
+    },
+    {
+     "section": "GBK YOUR WAY",
+     "name": "Vegan Cheese",
+     "price": 1.5,
+     "kcal": 90
+    },
+    {
+     "section": "HOUSE SAUCES",
+     "name": "GBK Relish",
+     "price": 1.5,
+     "kcal": 55
+    },
+    {
+     "section": "HOUSE SAUCES",
+     "name": "Habanero Jam",
+     "price": null,
+     "kcal": 42
+    },
+    {
+     "section": "HOUSE SAUCES",
+     "name": "Truffle Mayo",
+     "price": 1.5,
+     "kcal": 292
+    },
+    {
+     "section": "HOUSE SAUCES",
+     "name": "Peanut satay sauce",
+     "price": 1.5,
+     "kcal": 158
+    },
+    {
+     "section": "HOUSE SAUCES",
+     "name": "Hot Honey Butter",
+     "price": 1.5,
+     "kcal": 128
+    },
+    {
+     "section": "HOUSE SAUCES",
+     "name": "Baconnaise",
+     "price": 1.5,
+     "kcal": 267
+    },
+    {
+     "section": "HOUSE SAUCES",
+     "name": "Garlic Mayo",
+     "price": 1.5,
+     "kcal": 258
+    },
+    {
+     "section": "HOUSE SAUCES",
+     "name": "Chipotle Mayo",
+     "price": 1.5,
+     "kcal": 205
+    },
+    {
+     "section": "HOUSE SAUCES",
+     "name": "Blue Cheese Mayo",
+     "price": 1.5,
+     "kcal": 269
+    },
+    {
+     "section": "HOUSE SAUCES",
+     "name": "BBQ Sauce",
+     "price": 1.5,
+     "kcal": 101
+    },
+    {
+     "section": "HOUSE SAUCES",
+     "name": "Firey Red Root Relish",
+     "price": 1.5,
+     "kcal": 33
+    },
+    {
+     "section": "HOUSE SAUCES",
+     "name": "House Mayo",
+     "price": 1.5,
+     "kcal": 259
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "4 Crispy Wings",
+     "price": 6.5,
+     "kcal": 526
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "Truffle Mac",
+     "price": 6.5,
+     "kcal": 641
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "Loaded Fries - Chunky",
+     "price": 6.5,
+     "kcal": 552
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "Loaded Fries - Skinny",
+     "price": 6.5,
+     "kcal": 449
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "Chunky Fries",
+     "price": 4.5,
+     "kcal": 345
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "Skinny Fries",
+     "price": 4.5,
+     "kcal": 241
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "Onion Rings",
+     "price": 5.25,
+     "kcal": 583
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "Mixed Salad",
+     "price": 4,
+     "kcal": 80
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "GBK Homeslaw",
+     "price": 4.5,
+     "kcal": 185
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "Blue Cheese Slaw",
+     "price": 4.5,
+     "kcal": 257
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "Warm Cheese Sauce",
+     "price": 3.5,
+     "kcal": 208
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "Beef Jus",
+     "price": 3.5,
+     "kcal": 87
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "8 Crispy Wings",
+     "price": 11.5,
+     "kcal": 1051
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "Satay Chicken Salad",
+     "price": 9.5,
+     "kcal": 522
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "3 Chicken Tenders",
+     "price": 6.5,
+     "kcal": 264
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "6 Chicken Tenders",
+     "price": 9.5,
+     "kcal": 528
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "Hot Rub Onion Rings",
+     "price": 3,
+     "kcal": 339
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "Chipotle Slaw",
+     "price": 3,
+     "kcal": 203
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "Fiery Mac & Cheese",
+     "price": 3,
+     "kcal": 282
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "2 Hot Honey Tenders",
+     "price": 3,
+     "kcal": 270
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "2 BBQ Wings and Garlic Mayo",
+     "price": 3,
+     "kcal": 565
+    },
+    {
+     "section": "SHARERS & SIDES",
+     "name": "2 Buffalo Wings and Blue cheese",
+     "price": 3,
+     "kcal": 540
+    },
+    {
+     "section": "ICE CREAM",
+     "name": "Vanilla",
+     "price": 3.5,
+     "kcal": 206
+    },
+    {
+     "section": "ICE CREAM",
+     "name": "Add OREO®",
+     "price": 1,
+     "kcal": 238
+    },
+    {
+     "section": "CONDIMENTS",
+     "name": "Malt Vinegar",
+     "price": null,
+     "kcal": 55
+    },
+    {
+     "section": "CONDIMENTS",
+     "name": "Ketchup",
+     "price": null,
+     "kcal": 349
+    },
+    {
+     "section": "CONDIMENTS",
+     "name": "Mayonnaise",
+     "price": null,
+     "kcal": 93
+    },
+    {
+     "section": "CONDIMENTS",
+     "name": "French's Mustard",
+     "price": null,
+     "kcal": 145
+    },
+    {
+     "section": "CONDIMENTS",
+     "name": "Heinz Ketchup Dip Pot",
+     "price": null,
+     "kcal": 10
+    },
+    {
+     "section": "CONDIMENTS",
+     "name": "Heinz Mayo Dip Pot",
+     "price": null,
+     "kcal": 66
+    },
+    {
+     "section": "CONDIMENTS",
+     "name": "House Seasoning",
+     "price": null,
+     "kcal": 2
+    },
+    {
+     "section": "CONDIMENTS",
+     "name": "Chicken Salt",
+     "price": null,
+     "kcal": 2
+    },
+    {
+     "section": "CONDIMENTS",
+     "name": "Frank's Green Sauce",
+     "price": null,
+     "kcal": 35
+    },
+    {
+     "section": "CONDIMENTS",
+     "name": "Frank's Red Hot",
+     "price": null,
+     "kcal": 42
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "restaurant": "GBK Bath (delivery kitchen), Delivery Menu",
+   "source": "https://menus.tenkites.com/brg/gbkdarkkitchengrf?sitecode=GRFDKBATH",
+   "items": [
+    {
+     "section": "BURGERS",
+     "name": "Classic Beef",
+     "price": 10.45,
+     "kcal": 682
+    },
+    {
+     "section": "BURGERS",
+     "name": "Cheese Burger",
+     "price": 11.45,
+     "kcal": 767
+    },
+    {
+     "section": "BURGERS",
+     "name": "Cheese Burger",
+     "price": 11.45,
+     "kcal": 765
+    },
+    {
+     "section": "BURGERS",
+     "name": "Beef, Bacon and Avocado",
+     "price": 13.95,
+     "kcal": 840
+    },
+    {
+     "section": "SMASHED",
+     "name": "Smashed Classic 2 Patties",
+     "price": 10.45,
+     "kcal": 360
+    },
+    {
+     "section": "SMASHED",
+     "name": "Smashed Classic 3 Patties",
+     "price": 12.95,
+     "kcal": 403
+    },
+    {
+     "section": "SMASHED",
+     "name": "Smashed Classic 4 Patties",
+     "price": 15.45,
+     "kcal": 445
+    },
+    {
+     "section": "CHICKEN BURGERS",
+     "name": "Classic Chicken - Grilled",
+     "price": 11.45,
+     "kcal": 585
+    },
+    {
+     "section": "CHICKEN BURGERS",
+     "name": "Classic Chicken - Panko",
+     "price": 11.45,
+     "kcal": 700
+    },
+    {
+     "section": "CHICKEN BURGERS",
+     "name": "K Town - Grilled",
+     "price": 12.45,
+     "kcal": 629
+    },
+    {
+     "section": "CHICKEN BURGERS",
+     "name": "K Town - Panko",
+     "price": 12.45,
+     "kcal": 744
+    },
+    {
+     "section": "CHICKEN BURGERS",
+     "name": "Satay Bomb - Grilled",
+     "price": 12.45,
+     "kcal": 755
+    },
+    {
+     "section": "CHICKEN BURGERS",
+     "name": "Satay Bomb",
+     "price": 12.45,
+     "kcal": 870
+    },
+    {
+     "section": "BEYOND MEAT BURGERS",
+     "name": "The Classic Vegan",
+     "price": 12.45,
+     "kcal": 526
+    },
+    {
+     "section": "BEYOND MEAT BURGERS",
+     "name": "Californian",
+     "price": 13.45,
+     "kcal": 742
+    },
+    {
+     "section": "EXTRAS",
+     "name": "American Cheese",
+     "price": 1.5,
+     "kcal": 85
+    },
+    {
+     "section": "EXTRAS",
+     "name": "Cheddar Cheese",
+     "price": 1.5,
+     "kcal": 83
+    },
+    {
+     "section": "EXTRAS",
+     "name": "Crispy Bacon",
+     "price": 1.5,
+     "kcal": 91
+    },
+    {
+     "section": "EXTRAS",
+     "name": "Dill Pickle",
+     "price": 1.5,
+     "kcal": 8
+    },
+    {
+     "section": "EXTRAS",
+     "name": "Smashed Avocado",
+     "price": 2,
+     "kcal": 79
+    },
+    {
+     "section": "EXTRAS",
+     "name": "Chipotle Mayo",
+     "price": 1.5,
+     "kcal": 203
+    },
+    {
+     "section": "EXTRAS",
+     "name": "Satay",
+     "price": 1.5,
+     "kcal": 161
+    },
+    {
+     "section": "EXTRAS",
+     "name": "Truffle Mayo",
+     "price": 1.5,
+     "kcal": 292
+    },
+    {
+     "section": "EXTRAS",
+     "name": "GBK House Relish",
+     "price": 1.5,
+     "kcal": 55
+    },
+    {
+     "section": "EXTRAS",
+     "name": "Spicy BBQ",
+     "price": 1.5,
+     "kcal": 101
+    },
+    {
+     "section": "EXTRAS",
+     "name": "House Mayo",
+     "price": 1.5,
+     "kcal": 188
+    },
+    {
+     "section": "FRIES & SIDES",
+     "name": "3 Tenders",
+     "price": 6.95,
+     "kcal": 264
+    },
+    {
+     "section": "FRIES & SIDES",
+     "name": "5 Tenders",
+     "price": 9.95,
+     "kcal": 528
+    },
+    {
+     "section": "FRIES & SIDES",
+     "name": "Truffle Mac & Cheese",
+     "price": 6.45,
+     "kcal": 641
+    },
+    {
+     "section": "FRIES & SIDES",
+     "name": "Chunky Fries",
+     "price": 4,
+     "kcal": 345
+    },
+    {
+     "section": "FRIES & SIDES",
+     "name": "Skinny Fries",
+     "price": 4,
+     "kcal": 278
+    },
+    {
+     "section": "FRIES & SIDES",
+     "name": "Warm Cheese Sauce",
+     "price": 3,
+     "kcal": 208
+    },
+    {
+     "section": "FRIES & SIDES",
+     "name": "4 Crispy Chicken Wings",
+     "price": 6.45,
+     "kcal": 525
+    },
+    {
+     "section": "SHAKES",
+     "name": "Oreo Milkshake",
+     "price": 6.45,
+     "kcal": null
+    },
+    {
+     "section": "SHAKES",
+     "name": "Vanilla Milkshake",
+     "price": 5.95,
+     "kcal": 594
+    },
+    {
+     "section": "SHAKES",
+     "name": "Chocolate Milkshake",
+     "price": 5.95,
+     "kcal": 112
+    },
+    {
+     "section": "CANS",
+     "name": "Coca Cola",
+     "price": 2.5,
+     "kcal": 140
+    },
+    {
+     "section": "CANS",
+     "name": "Coke Zero",
+     "price": 2.3,
+     "kcal": 3
+    },
+    {
+     "section": "CANS",
+     "name": "Diet Coke",
+     "price": 2.3,
+     "kcal": 4
+    },
+    {
+     "section": "CANS",
+     "name": "Sprite Zero",
+     "price": 2.3,
+     "kcal": 5
+    },
+    {
+     "section": "CANS",
+     "name": "Still Water",
+     "price": 3.2,
+     "kcal": 2
+    },
+    {
+     "section": "CANS",
+     "name": "Sparkling Water",
+     "price": 3.2,
+     "kcal": 2
+    }
+   ]
+  }
+ ]
+}

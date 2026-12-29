@@ -217,7 +217,7 @@ Tue., Dec. 29 has Wrexham v Blackburn Rovers at 17:30 (12:30 p.m. ET), nine game
 
 ## What comes before and after the Championship festive rounds?
 
-The Premier League's festive rounds are in the [Boxing Day fixtures guide](/news/premier-league-boxing-day-2026-fixtures-kickoff-times-tv/) and the [Dec. 29-Jan. 3 fixtures guide](/news/premier-league-fixtures-december-29-january-3-2027-kickoff-times-tv/). UK television for the holiday is in the [Boxing Day TV guide](/news/boxing-day-tv-2026-uk-bbc-one-channel-4-times/).
+The Premier League's festive rounds are in the [Boxing Day fixtures guide](/news/premier-league-boxing-day-2026-fixtures-kickoff-times-tv/) and the [Dec. 29-Jan. 3 fixtures guide](/news/premier-league-fixtures-december-29-january-3-2027-kickoff-times-tv/). UK television for the holiday is in the [Boxing Day TV guide](/news/boxing-day-tv-2026-uk-bbc-one-channel-4-times/). The next month's games are in the [Championship fixtures for January 2027](/news/championship-fixtures-january-2027-kick-off-times-tv/).
 
 ## Championship festive fixtures printable
 

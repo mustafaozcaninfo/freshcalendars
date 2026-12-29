@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:ec78e8da-15cf-4391-8df5-d27173c45c0e",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Academy Stadium",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=38617844",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/2/22/Academy_Stadium.jpg",
+  "width": 4576,
+  "height": 3056,
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "thumb": "https://api.openverse.org/v1/images/ec78e8da-15cf-4391-8df5-d27173c45c0e/thumb/",
+  "author": "Espandero",
+  "authorUrl": "https://commons.wikimedia.org/wiki/User:Espandero",
+  "ok": true,
+  "slug": "wsl-fixtures-january-2027-kick-off-times-tv",
+  "fetchedAt": "2026-12-29T17:56:36.723Z",
+  "original": "4576×3056",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: Espandero / wikimedia, cropped, edited",
+  "overlay": true
+}
