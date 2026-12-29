@@ -7,16 +7,16 @@
    "type": "best",
    "query": "digital calendar that works with cozi",
    "lane": "digital",
-   "done": false,
-   "note": "Owner's yes of Dec. 29, for Jan. 1. Google completes the query. 63 in-stock parent listings name Cozi (local data of Dec. 26). The fact to compare: two-way or one-way sync as each listing states it, through which app, fee wording, price per inch. No listing names TimeTree: say so in one line, promise nothing."
+   "done": "2026-12-29",
+   "note": "Live as guide 339 (managing session)."
   },
   {
    "slug": "best-2027-planners-for-men",
    "type": "best",
    "query": "best 2027 planner for men",
    "lane": "selling",
-   "done": false,
-   "note": "Owner's yes of Dec. 29, for Jan. 1. Google completes the query. Only 7 parent listings mention men (local data of Dec. 26): read them first; six or more in stock and dated 2027, else widen by stated facts (black or brown cover, page size, layout, pen loop) and say how they were picked. No claims about what men like."
+   "done": "2026-12-29",
+   "note": "Live as guide 340 (managing session)."
   },
   {
    "slug": "15-inch-digital-calendars-under-150",
@@ -401,24 +401,24 @@
    "type": "alternatives",
    "query": "plum paper planner alternative",
    "lane": "selling",
-   "done": false,
-   "note": "proposed by the review of Dec. 21 (autocomplete returns the query; brand not sold on Amazon). Write only when five or more live, in-stock products qualify and the maker's own page was read for the brand's facts; otherwise mark thin Review of Dec. 28: waits. Planners are in Hold and an alternatives guide counts as adding; the owner is asked in weekly.md."
+   "done": "2026-12-29",
+   "note": "Live as guide 343 (managing session)."
   },
   {
    "slug": "golden-coil-planner-alternatives",
    "type": "alternatives",
    "query": "planners like golden coil",
    "lane": "selling",
-   "done": false,
-   "note": "proposed by the review of Dec. 21 (autocomplete returns the query; brand not sold on Amazon). Write only when five or more live, in-stock products qualify and the maker's own page was read for the brand's facts; otherwise mark thin Review of Dec. 28: waits. Planners are in Hold and an alternatives guide counts as adding; the owner is asked in weekly.md."
+   "done": "covered",
+   "note": "Dec. 29: covered by a section and a table in plum-paper-planner-alternatives (343); no page of its own."
   },
   {
    "slug": "laurel-denise-planner-alternatives",
    "type": "alternatives",
    "query": "laurel denise planner alternative",
    "lane": "selling",
-   "done": false,
-   "note": "proposed by the review of Dec. 21 (autocomplete returns the query; brand not sold on Amazon). Write only when five or more live, in-stock products qualify and the maker's own page was read for the brand's facts; otherwise mark thin Review of Dec. 28: waits. Planners are in Hold and an alternatives guide counts as adding; the owner is asked in weekly.md."
+   "done": "2026-12-29",
+   "note": "Live as guide 341 (managing session)."
   },
   {
    "slug": "best-gardening-calendars-2027",
@@ -506,15 +506,15 @@
    "query": "wonderland 222 alternative",
    "lane": "selling",
    "done": false,
-   "note": "Proposed by the review of Dec. 28: Google autocomplete returns the query, no guide and no depot guide covers Wonderland 222. Not checked yet: whether Amazon sells the brand, its price, and whether five live in-stock products qualify. Waits with the other planner alternatives rows for the owner's word on Hold."
+   "note": "Dec. 29: released by the owner's order. Weekly books with grid or dot pages; read the listings, five or more or thin."
   },
   {
    "slug": "stalogy-alternatives",
    "type": "alternatives",
    "query": "stalogy alternative",
    "lane": "selling",
-   "done": false,
-   "note": "Proposed by the review of Dec. 28: Google autocomplete returns the query, no guide and no depot guide covers Stalogy. Not checked yet: whether Amazon sells the brand, its price, and whether five live in-stock products qualify. Waits with the other planner alternatives rows for the owner's word on Hold."
+   "done": "thin",
+   "note": "Dec. 29: thin. About three in-stock books list a grid page and a year of days (local data)."
   },
   {
    "slug": "smythson-diary-alternatives",
@@ -522,7 +522,7 @@
    "query": "smythson diary dupe",
    "lane": "selling",
    "done": false,
-   "note": "Proposed by the review of Dec. 28: Google autocomplete returns the query, no guide and no depot guide covers Smythson. Not checked yet: whether Amazon sells the brand, its price, and whether five live in-stock products qualify. Waits with the other planner alternatives rows for the owner's word on Hold."
+   "note": "Dec. 29: released by the owner's order (alternatives guides). Slim dated leather pocket books are in stock (Letts 15244 and 15254, 15259, 10504). Brand facts from Smythson's own page."
   },
   {
    "slug": "take-a-note-planner-alternatives",
@@ -530,15 +530,15 @@
    "query": "take a note planner alternative",
    "lane": "selling",
    "done": false,
-   "note": "Proposed by the review of Dec. 28: Google autocomplete returns the query, no guide and no depot guide covers Take a Note. Not checked yet: whether Amazon sells the brand, its price, and whether five live in-stock products qualify. Waits with the other planner alternatives rows for the owner's word on Hold."
+   "note": "Dec. 29: released by the owner's order. Daily books with printed hours are in stock; check for grid pages by reading the listings, five or more or thin."
   },
   {
    "slug": "muji-planner-alternatives",
    "type": "alternatives",
    "query": "muji planner alternative",
    "lane": "selling",
-   "done": false,
-   "note": "Proposed by the review of Dec. 28: Google autocomplete returns the query, no guide and no depot guide covers Muji. Not checked yet: whether Amazon sells the brand, its price, and whether five live in-stock products qualify. Waits with the other planner alternatives rows for the owner's word on Hold."
+   "done": "2026-12-29",
+   "note": "Live as guide 342 (managing session)."
   }
  ],
  "pilot": {
