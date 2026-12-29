@@ -100,7 +100,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly planner"
-related: [netflix-christmas-movies-2026-release-dates-holiday-watch-list, christmas-movies-on-tv-2026-schedule-by-channel, christmas-movie-bingo-2026-printable-cards]
+related: [netflix-christmas-movies-2026-release-dates-holiday-watch-list, christmas-movies-on-tv-2026-schedule-by-channel, hallmark-winter-escape-2027-movies-schedule-saturdays-8pm-et]
 downloads:
   - group: "Hallmark Countdown to Christmas 2026 Movie Checklist printables"
     title: "Hallmark Countdown to Christmas 2026 Movie Checklist"

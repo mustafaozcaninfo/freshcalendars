@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:fda3a51d-281c-4460-94f2-7b663611aa4d",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "RSA vs AUS Day 3-Newlands Cricket Ground 01",
+  "page": "https://commons.wikimedia.org/wiki/Special:Redirect/page/203281484",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/4/4f/RSA_vs_AUS_Day_3-Newlands_Cricket_Ground_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "width": 5830,
+  "height": 3279,
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "thumb": "https://api.openverse.org/v1/images/fda3a51d-281c-4460-94f2-7b663611aa4d/thumb/",
+  "author": "EGilham",
+  "authorUrl": "https://commons.wikimedia.org/wiki/User:EGilham",
+  "ok": true,
+  "slug": "sa20-2027-schedule-all-34-matches-sast-uk-et-times",
+  "fetchedAt": "2026-12-29T21:44:05.090Z",
+  "original": "5830×3279",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: EGilham / wikimedia, cropped, edited",
+  "overlay": true
+}

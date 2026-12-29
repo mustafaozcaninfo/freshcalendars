@@ -103,7 +103,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [les-schwab-invitational-2026-schedule-game-times, march-madness-2027-printable-bracket, cbs-sports-classic-2026-kentucky-north-carolina-kansas-ohio-state-december-19]
+related: [les-schwab-invitational-2026-schedule-game-times, march-madness-2027-printable-bracket, unrivaled-2027-schedule-all-56-games-boston-january-8]
 downloads:
   - group: "College Basketball Key Dates 2026-27 printables"
     title: "College Basketball Key Dates 2026-27"
