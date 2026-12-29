@@ -2,6 +2,12 @@
 
 Written by the search desk (`s`) for pages outside `/news/` (printable calendars, `/when-is/`, holiday pages). They come from the generator (shared code), so the desk files no update item: each entry names the page, the query, the position and click rate, and the title, description or H1 template change it suggests. Newest first. The manager makes the change in `packages/generator` and strikes the entry.
 
+## 2026-12-29 (search desk, morning)
+
+- **Gate PASS; /news/ web 2,557 clicks and 545,370 impressions (Dec. 20-26) against 1,890 and 300,971 the week before (+35% clicks, +81% impressions).** Image 176 clicks on 77,652 impressions (clicks -17% on 211); Discover still 0. Index sample 61 of 67 (91%); all 6 misses are noindex puzzle pages. Sitemaps 0 errors (/news/ sitemap 2,117 URLs). Manual actions and security issues need the owner's check.
+- Calendar site web 482 clicks and 74,543 impressions (Dec. 20-26) against 679 and 101,135 (-29% clicks, -26% impressions), still mixed with shop.freshcalendars.com pages. "what day is it" → /calendar-tools/day-of-year/ 32,500 at 6.8, 22 clicks, and "bank holiday dates" → /uk-holidays/ 2,375 at 7.1, 0 clicks, both answered by Google itself; no new template change.
+- **Experiment file at 15**: federal pay period closed a loss on the rule (5 → 3 clicks), Anchorage flat, Applebee's too small; 3 started (the owner's Dec. 28 trend-list briefs). One brief filed (spring semester 2027 description); nothing for the manager to decide.
+
 ## 2026-12-28 (search desk, morning)
 
 - **Gate PASS; /news/ web 2,515 clicks and 511,021 impressions (Dec. 19-25) against 1,717 and 281,981 the week before (+46% clicks, +81% impressions).** Image 166 clicks on 77,043 impressions (clicks -24% on 218, impressions flat); Discover still 0 (eleventh week). Index sample 58 of 66 (88%). Sitemaps 0 errors. Manual actions and security issues need the owner's check. Phase recommendation (Weekly line): keep 3; read the post-Christmas week on Jan. 4.
