@@ -13,7 +13,7 @@ assets:
   card: { top: "Christmas Day 2027", big: "Saturday", bottom: "Halloween and July 4 are Sundays" }
 hero:
   src: ../../../../assets/news/what-day-of-the-week-holidays-2027-christmas-halloween-july-4/what-day-of-the-week-holidays-2027-christmas-halloween-july-4.jpg
-  alt: "A list card giving the 2027 weekday of five holidays: Valentine's Day Sunday, July 4 Sunday, Halloween Sunday, Thanksgiving Thursday and Christmas Saturday, for what day of the week is christmas 2027"
+  alt: "A list card with the 2027 weekday of six holidays, Christmas on Saturday and Halloween on Sunday, for what day of the week is christmas 2027"
   title: "What Day Is Christmas 2027"
   caption: "Christmas 2027 is Saturday, Dec. 25, and New Year's Eve is Friday, Dec. 31."
 summary:
