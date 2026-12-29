@@ -15,6 +15,11 @@ downloads:
     pdf: "/news/downloads/cal-grant-2027/cal-grant-dates-checklist-2027.pdf"
     png: "/news/downloads/cal-grant-2027/cal-grant-dates-checklist-2027.png"
     pages: 1
+hero:
+  src: ../../../../assets/news/cal-grant-deadline-march-2-2027/cal-grant-deadline-march-2-2027.jpg
+  alt: "Fresh Calendars illustration with a date card, for Cal Grant deadline 2027"
+  title: "Cal Grant Deadline 2027"
+  caption: "The priority deadline for California state aid is Tuesday, March 2, 2027, according to the California Student Aid Commission."
 summary:
   - "The priority deadline for California state aid is Tuesday, March 2, 2027, according to the California Student Aid Commission."
   - "Applications through the FAFSA or the California Dream Act Application opened on Thursday, Oct. 1, 2026."

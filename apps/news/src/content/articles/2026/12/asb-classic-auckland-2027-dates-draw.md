@@ -15,6 +15,11 @@ downloads:
     pdf: "/news/downloads/asb-classic-2027/asb-classic-2027-date-sheet.pdf"
     png: "/news/downloads/asb-classic-2027/asb-classic-2027-date-sheet.png"
     pages: 1
+hero:
+  src: ../../../../assets/news/asb-classic-auckland-2027-dates-draw/asb-classic-auckland-2027-dates-draw.jpg
+  alt: "Fresh Calendars illustration with a date card, for asb classic 2027 dates"
+  title: "ASB Classic 2027 Dates"
+  caption: "First-round play at the women's ASB Classic in Auckland begins Monday, Jan. 4, 2027, and the event runs through Sunday, Jan. 10, according to the Women's Tennis Association (WTA)."
 summary:
   - "First-round play at the women's ASB Classic in Auckland begins Monday, Jan. 4, 2027, and the event runs through Sunday, Jan. 10, according to the Women's Tennis Association (WTA)."
   - "The draw will be revealed on Saturday, Jan. 2."

@@ -15,6 +15,11 @@ downloads:
     pdf: "/news/downloads/canada-tax-brackets-2027/canada-federal-tax-brackets-chart-2027.pdf"
     png: "/news/downloads/canada-tax-brackets-2027/canada-federal-tax-brackets-chart-2027.png"
     pages: 1
+hero:
+  src: ../../../../assets/news/canada-federal-tax-brackets-2027/canada-federal-tax-brackets-2027.jpg
+  alt: "Fresh Calendars illustration with a date card, for canada tax brackets 2027"
+  title: "Canada Tax Brackets 2027"
+  caption: "The 2027 federal brackets run from 14% on taxable income up to $60,044 to 33% above $265,203, MoneySense reported."
 summary:
   - "The 2027 federal brackets run from 14% on taxable income up to $60,044 to 33% above $265,203, MoneySense reported."
   - "The thresholds rise by the 2.6% indexation for 2027, reported by both MoneySense and Investment Executive."

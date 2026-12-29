@@ -15,6 +15,11 @@ downloads:
     pdf: "/news/downloads/governor-inaugurations-january-2027/governor-inauguration-dates-january-2027.pdf"
     png: "/news/downloads/governor-inaugurations-january-2027/governor-inauguration-dates-january-2027.png"
     pages: 1
+hero:
+  src: ../../../../assets/news/governor-inaugurations-january-2027-connecticut-georgia-texas-dates/governor-inaugurations-january-2027-connecticut-georgia-texas-dates.jpg
+  alt: "Fresh Calendars illustration with a date card, for governor inauguration date january 2027"
+  title: "Governor Inauguration Dates January 2027"
+  caption: "Connecticut's ceremony is Wednesday, Jan. 6, 2027, in Hartford: doors open at 11:00 a.m. and the ceremony begins at 12:00 p.m., per CT.gov."
 summary:
   - "Connecticut's ceremony is Wednesday, Jan. 6, 2027, in Hartford: doors open at 11:00 a.m. and the ceremony begins at 12:00 p.m., per CT.gov."
   - "Georgia.gov schedules Governor-elect Keisha Lance Bottoms' inauguration for Tuesday, Jan. 12, 2027, at 11 a.m. at State Farm Arena in Atlanta."

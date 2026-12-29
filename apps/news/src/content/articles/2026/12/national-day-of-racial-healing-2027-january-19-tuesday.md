@@ -12,6 +12,11 @@ assets:
   kicker: "Racial Healing Day, Tue., Jan. 19, 2027"
   date: "2027-01-19"
   card: { top: "Tuesday after MLK Day", big: "Tue., Jan. 19", bottom: "MLK Day is Mon., Jan. 18" }
+hero:
+  src: ../../../../assets/news/national-day-of-racial-healing-2027-january-19-tuesday/national-day-of-racial-healing-2027-january-19-tuesday.jpg
+  alt: "Fresh Calendars illustration with a date card, for national day of racial healing 2027"
+  title: "National Day of Racial Healing 2027 Is Tuesday, January 19"
+  caption: "The National Day of Racial Healing 2027 falls on Tuesday, January 19."
 summary:
   - "The National Day of Racial Healing 2027 falls on Tuesday, January 19."
   - "The observance is held each year on the Tuesday following Martin Luther King, Jr. Day, according to its website, published by the W.K. Kellogg Foundation."

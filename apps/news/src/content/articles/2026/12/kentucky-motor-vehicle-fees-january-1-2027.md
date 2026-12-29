@@ -15,6 +15,11 @@ downloads:
     pdf: "/news/downloads/kentucky-vehicle-fees-2027/kentucky-vehicle-fees-2027-fee-card.pdf"
     png: "/news/downloads/kentucky-vehicle-fees-2027/kentucky-vehicle-fees-2027-fee-card.png"
     pages: 1
+hero:
+  src: ../../../../assets/news/kentucky-motor-vehicle-fees-january-1-2027/kentucky-motor-vehicle-fees-january-1-2027.jpg
+  alt: "Fresh Calendars illustration with a date card, for kentucky vehicle registration fee 2027"
+  title: "Kentucky Vehicle Registration Fees 2027"
+  caption: "Kentucky county clerk vehicle fees in an emergency Kentucky Administrative Regulations (KAR) rule, 601 KAR 45:001E, take effect on Friday, Jan. 1, 2027."
 summary:
   - "Kentucky county clerk vehicle fees in an emergency Kentucky Administrative Regulations (KAR) rule, 601 KAR 45:001E, take effect on Friday, Jan. 1, 2027."
   - "The regulation sets a $15 title application ($10 to the clerk, $5 to the state), a $10 replacement plate and a $10 junking fee."

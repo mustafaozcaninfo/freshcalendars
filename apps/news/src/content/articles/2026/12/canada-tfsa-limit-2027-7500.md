@@ -54,6 +54,11 @@ downloads:
     pdf: "/news/downloads/tfsa-2027/canada-tfsa-rrsp-limits-2027.pdf"
     png: "/news/downloads/tfsa-2027/canada-tfsa-rrsp-limits-2027.png"
     pages: 1
+hero:
+  src: ../../../../assets/news/canada-tfsa-limit-2027-7500/canada-tfsa-limit-2027-7500.jpg
+  alt: "Fresh Calendars illustration with a date card, for tfsa limit 2027"
+  title: "TFSA Limit 2027"
+  caption: "The TFSA dollar limit for 2027 is $7,500, according to the Canada Revenue Agency (CRA)."
 summary:
   - "The TFSA dollar limit for 2027 is $7,500, according to the Canada Revenue Agency (CRA)."
   - "That is $500, or 7.1%, more than the $7,000 limit for 2026, 2025 and 2024."

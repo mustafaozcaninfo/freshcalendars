@@ -7,6 +7,20 @@ authors: [jessica-hartwell]
 category: sports
 keywords: ["nba all-star voting 2027 deadline", "nba all-star voting 2027", "when does nba all-star voting end", "nba all-star starters 2027"]
 dateline: "Phoenix"
+downloads:
+  - group: "NBA All-Star 2027 Voting Calendar printables"
+    title: "NBA All-Star 2027 Voting Calendar"
+    description: "One-page calendar of NBA All-Star 2027 fan voting, from Dec. 15, 2026, through Jan. 19, 2027, and the Feb. 21 game in Phoenix with TV and tip-off time."
+    preview: ../../../../assets/news/nba-all-star-2027/nba-all-star-voting-2027-calendar.png
+    alt: "Printable NBA All-Star 2027 voting calendar with the Jan. 19 end of fan voting and the Feb. 21 game in Phoenix"
+    pdf: "/news/downloads/nba-all-star-2027/nba-all-star-voting-2027-calendar.pdf"
+    png: "/news/downloads/nba-all-star-2027/nba-all-star-voting-2027-calendar.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/nba-all-star-voting-2027-ends-january-19/nba-all-star-voting-2027-ends-january-19.jpg
+  alt: "Fresh Calendars illustration with a date card, for nba all-star voting 2027 deadline"
+  title: "NBA All-Star Voting 2027"
+  caption: "Fan voting for the 2027 NBA All-Star Game opened Tuesday, Dec. 15, 2026, at noon ET and runs through Tuesday, Jan. 19, 2027, according to NBA.com."
 summary:
   - "Fan voting for the 2027 NBA All-Star Game opened Tuesday, Dec. 15, 2026, at noon ET and runs through Tuesday, Jan. 19, 2027, according to NBA.com."
   - "NBA.com says the All-Star starters will be revealed once voting concludes. It has not given a date or time for that."
@@ -51,7 +65,7 @@ assets:
         - { cells: { date: "Tue., Dec. 15, 2026", what: "Fan voting opens", time: "Noon ET" }, src: 1, quote: "Fan voting for the NBA All-Star Game will tip-off Tuesday, Dec. 15 at 12 p.m. ET." }
         - { cells: { date: "Tue., Jan. 19, 2027", what: "Fan voting runs through this day" }, src: 1, quote: "The 2027 NBA All-Star Game will take place in Phoenix on February 21, with voting running through January 19." }
         - { cells: { date: "Not announced", what: "All-Star starters revealed after voting concludes" }, src: 1, quote: "The All-Star starters will be revealed once All-Star voting concludes. Please check back for specific timing." }
-        - { cells: { date: "Sun., Feb. 21, 2027", what: "All-Star Game, Phoenix", time: "Coverage 7 p.m. ET, tip-off 8 p.m. ET, NBC and Peacock" }, src: 1, quote: ["The 2027 NBA All-Star Game will take place on Sunday, Feb. 21, 2027.", "Coverage for the 2027 All-Star Game begins at 7 p.m. ET and tip-off at 8 p.m. ET on NBC and Peacock."] }
+        - { cells: { date: "Sun., Feb. 21, 2027", what: "All-Star Game, Phoenix", time: "Coverage 7 p.m. ET, tip-off 8 p.m. ET, NBC and Peacock" }, src: 1, quote: "The 2027 NBA All-Star Game will take place on Sunday, Feb. 21, 2027. Coverage for the 2027 All-Star Game begins at 7 p.m. ET and tip-off at 8 p.m. ET on NBC and Peacock." }
 draft: false
 ---
 

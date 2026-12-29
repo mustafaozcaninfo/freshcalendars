@@ -15,6 +15,11 @@ downloads:
     pdf: "/news/downloads/louisiana-qr-sticker-2027/louisiana-qr-code-sticker-checklist-2027.pdf"
     png: "/news/downloads/louisiana-qr-sticker-2027/louisiana-qr-code-sticker-checklist-2027.png"
     pages: 1
+hero:
+  src: ../../../../assets/news/louisiana-inspection-sticker-qr-code-january-1-2027/louisiana-inspection-sticker-qr-code-january-1-2027.jpg
+  alt: "Fresh Calendars illustration with a date card, for louisiana inspection sticker 2027"
+  title: "Louisiana Inspection Sticker 2027"
+  caption: "Louisiana's QR code windshield sticker is required from Friday, Jan. 1, 2027, and costs $6 a year, WAFB and Red River Radio reported."
 summary:
   - "Louisiana's QR code windshield sticker is required from Friday, Jan. 1, 2027, and costs $6 a year, WAFB and Red River Radio reported."
   - "Drivers will not be penalized after Jan. 1 for lacking the QR sticker while their registration is unexpired, according to WAFB."

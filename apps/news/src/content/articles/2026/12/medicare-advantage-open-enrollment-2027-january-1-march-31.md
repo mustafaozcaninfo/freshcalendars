@@ -15,6 +15,11 @@ downloads:
     pdf: "/news/downloads/medicare-advantage-2027/medicare-advantage-switch-or-stay-checklist-2027.pdf"
     png: "/news/downloads/medicare-advantage-2027/medicare-advantage-switch-or-stay-checklist-2027.png"
     pages: 1
+hero:
+  src: ../../../../assets/news/medicare-advantage-open-enrollment-2027-january-1-march-31/medicare-advantage-open-enrollment-2027-january-1-march-31.jpg
+  alt: "Fresh Calendars illustration with a date card, for medicare advantage open enrollment 2027 dates"
+  title: "Medicare Advantage Open Enrollment"
+  caption: "The Medicare Advantage Open Enrollment Period runs Jan. 1 to March 31, only for people already in a Medicare Advantage plan."
 summary:
   - "The Medicare Advantage Open Enrollment Period runs Jan. 1 to March 31, only for people already in a Medicare Advantage plan."
   - "You can switch to another Medicare Advantage plan, or drop yours, return to Original Medicare and join a separate drug plan."

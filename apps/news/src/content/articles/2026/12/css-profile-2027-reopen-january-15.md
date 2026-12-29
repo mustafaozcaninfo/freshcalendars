@@ -15,6 +15,11 @@ downloads:
     pdf: "/news/downloads/css-profile-2027/css-profile-status-check-2027.pdf"
     png: "/news/downloads/css-profile-2027/css-profile-status-check-2027.png"
     pages: 1
+hero:
+  src: ../../../../assets/news/css-profile-2027-reopen-january-15/css-profile-2027-reopen-january-15.jpg
+  alt: "Fresh Calendars illustration with a date card, for CSS Profile 2027 deadline"
+  title: "CSS Profile Expected to Reopen Jan. 15, 2027 on a New Platfo"
+  caption: "College Board says it expects to reopen CSS Profile to students on a new platform on January 15, 2027, a Friday."
 summary:
   - "College Board says it expects to reopen CSS Profile to students on a new platform on January 15, 2027, a Friday."
   - "Students who started but did not submit on or before November 22, 2026, must complete a new application."

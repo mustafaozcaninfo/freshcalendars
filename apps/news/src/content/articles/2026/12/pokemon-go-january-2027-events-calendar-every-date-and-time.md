@@ -80,6 +80,11 @@ downloads:
     pdf: "/news/downloads/pokemon-go-2027/pokemon-go-events-calendar-january-2027.pdf"
     png: "/news/downloads/pokemon-go-2027/pokemon-go-events-calendar-january-2027.png"
     pages: 1
+hero:
+  src: ../../../../assets/news/pokemon-go-january-2027-events-calendar-every-date-and-time/pokemon-go-january-2027-events-calendar-every-date-and-time.jpg
+  alt: "Fresh Calendars illustration with a date card, for pokemon go events january 2027"
+  title: "Pokémon GO January 2027 Events"
+  caption: "Pokémon GO's official site sets the January 2027 Community Day, featuring Charcadet, for Sat., Jan. 16, from 2 to 5 p.m. local time."
 summary:
   - "Pokémon GO's official site sets the January 2027 Community Day, featuring Charcadet, for Sat., Jan. 16, from 2 to 5 p.m. local time."
   - "Community Day Classic with Treecko is Sat., Jan. 2, and Froslass Super Mega Raid Day is Sat., Jan. 9, both 2 to 5 p.m. local time."

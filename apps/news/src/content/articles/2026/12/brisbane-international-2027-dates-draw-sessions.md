@@ -15,6 +15,11 @@ downloads:
     pdf: "/news/downloads/brisbane-international-2027/brisbane-international-2027-date-sheet.pdf"
     png: "/news/downloads/brisbane-international-2027/brisbane-international-2027-date-sheet.png"
     pages: 1
+hero:
+  src: ../../../../assets/news/brisbane-international-2027-dates-draw-sessions/brisbane-international-2027-dates-draw-sessions.jpg
+  alt: "Fresh Calendars illustration with a date card, for brisbane international 2027 dates"
+  title: "Brisbane International 2027 Dates"
+  caption: "The Brisbane International 2027 runs Sunday, Jan. 3, through Sunday, Jan. 10, at the Queensland Tennis Centre, according to the Women's Tennis Association (WTA)."
 summary:
   - "The Brisbane International 2027 runs Sunday, Jan. 3, through Sunday, Jan. 10, at the Queensland Tennis Centre, according to the Women's Tennis Association (WTA)."
   - "The WTA lists a 48-player singles draw on outdoor hard courts and says World No. 1 Elena Rybakina will headline the field."

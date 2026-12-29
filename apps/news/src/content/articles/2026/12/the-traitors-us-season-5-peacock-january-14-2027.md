@@ -42,6 +42,11 @@ downloads:
     pdf: "/news/downloads/traitors-us-2027/the-traitors-us-season-5-watch-schedule-2027.pdf"
     png: "/news/downloads/traitors-us-2027/the-traitors-us-season-5-watch-schedule-2027.png"
     pages: 1
+hero:
+  src: ../../../../assets/news/the-traitors-us-season-5-peacock-january-14-2027/the-traitors-us-season-5-peacock-january-14-2027.jpg
+  alt: "Fresh Calendars illustration with a date card, for the traitors season 5 release date"
+  title: "The Traitors US Season 5 Premieres Jan. 14, 2027 on Peacock"
+  caption: "Episodes 1 and 2 stream back-to-back on Peacock on Thursday, Jan. 14, 2027, at 9 p.m. ET, which is 6 p.m. PT."
 summary:
   - "Episodes 1 and 2 stream back-to-back on Peacock on Thursday, Jan. 14, 2027, at 9 p.m. ET, which is 6 p.m. PT."
   - "New episodes follow every Thursday at 9 p.m. ET, with Episodes 3 to 10 running from Jan. 21 to March 11."

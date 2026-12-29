@@ -15,6 +15,11 @@ downloads:
     pdf: "/news/downloads/capmetro-fares-2027/capmetro-ride-log-2027.pdf"
     png: "/news/downloads/capmetro-fares-2027/capmetro-ride-log-2027.png"
     pages: 1
+hero:
+  src: ../../../../assets/news/capmetro-austin-fares-january-10-2027/capmetro-austin-fares-january-10-2027.jpg
+  alt: "Fresh Calendars illustration with a date card, for capmetro fare increase 2027"
+  title: "CapMetro Fare Increase Jan. 10, 2027"
+  caption: "CapMetro's new fares start Sunday, Jan. 10, 2027, when a local single ride goes from $1.25 to $1.50."
 summary:
   - "CapMetro's new fares start Sunday, Jan. 10, 2027, when a local single ride goes from $1.25 to $1.50."
   - "The local monthly amount rises from $41.25 to $49.50, and the commuter monthly amount goes from $96.25 to $110."

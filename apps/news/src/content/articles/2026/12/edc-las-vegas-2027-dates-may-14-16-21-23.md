@@ -15,6 +15,11 @@ downloads:
     pdf: "/news/downloads/edc-las-vegas-2027/edc-las-vegas-2027-dates.pdf"
     png: "/news/downloads/edc-las-vegas-2027/edc-las-vegas-2027-dates.png"
     pages: 1
+hero:
+  src: ../../../../assets/news/edc-las-vegas-2027-dates-may-14-16-21-23/edc-las-vegas-2027-dates-may-14-16-21-23.jpg
+  alt: "Fresh Calendars illustration with a date card, for EDC Las Vegas 2027 dates"
+  title: "EDC Las Vegas 2027 Dates"
+  caption: "EDC Las Vegas 2027 has two weekends at Las Vegas Motor Speedway: EDC Dusk on May 14-16 and EDC Dawn on May 21-23."
 summary:
   - "EDC Las Vegas 2027 has two weekends at Las Vegas Motor Speedway: EDC Dusk on May 14-16 and EDC Dawn on May 21-23."
   - "Insomniac's press release describes a 12-day Dusk Till Dawn Experience running from May 13-24."
