@@ -169,7 +169,7 @@ draft: false
 | Tue., Jan. 5 | 8 p.m. | Best Medicine | Fox | Returning |
 | Tue., Jan. 5 | 8 p.m. | Will Trent | ABC | Returning |
 | Tue., Jan. 5 | 9 p.m. | Doc | Fox | Returning |
-| Tue., Jan. 5 | 9 p.m. | High Potential | ABC | Returning |
+| Tue., Jan. 5 | 9 p.m. | [High Potential](/news/high-potential-return-date-january-5-2027-abc/) | ABC | Returning |
 | Tue., Jan. 5 | 10 p.m. | Surviving a Scandal | ABC | New |
 | Wed., Jan. 6 | 8 p.m. | The Masked Singer | Fox | Returning |
 | Wed., Jan. 6 | 8 p.m. | Shifting Gears | ABC | Returning |
@@ -182,9 +182,9 @@ draft: false
 | Thu., Jan. 7 | 8 p.m. | 9-1-1 | ABC | Returning |
 | Thu., Jan. 7 | 9 p.m. | 9-1-1: Nashville | ABC | Returning |
 | Thu., Jan. 7 | 9 p.m. | The Pitt | HBO Max | Returning |
-| Thu., Jan. 7 | 10 p.m. | Grey's Anatomy | ABC | Returning |
+| Thu., Jan. 7 | 10 p.m. | [Grey's Anatomy](/news/greys-anatomy-return-date-january-7-2027-abc/) | ABC | Returning |
 | Fri., Jan. 8 | 8 p.m. | Sheriff Country | CBS | Returning |
-| Fri., Jan. 8 | 9 p.m. | Fire Country | CBS | Returning |
+| Fri., Jan. 8 | 9 p.m. | [Fire Country](/news/fire-country-return-date-january-8-2027-cbs/) | CBS | Returning |
 | Tue., Jan. 12 | 8 p.m. | Naval Criminal Investigative Service (NCIS) | CBS | Returning |
 | Tue., Jan. 12 | 9 p.m. | NCIS: New York | CBS | Returning |
 | Tue., Jan. 12 | 10 p.m. | NCIS: Origins | CBS | Returning |
