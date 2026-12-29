@@ -1371,3 +1371,18 @@ Tools: `batch.py pick` tests `must_title` against the listing's own title, `move
 - `depot.py release` now takes the slugs in `"allowed"` while the state is `hold`; any other slug is refused (tried).
 - Drafts repaired for the next days: `skylight-calendar-alternatives-no-subscription` (11385 out of stock, 11382 in its place), `magnetic-dry-erase-fridge-calendars` (10484, 10488 and 10496 were hidden on Dec. 27; cut, nine picks left). Both pass `article_check.py`. The other two rendered clean.
 - The plan for Dec. 30 to Jan. 1 is in ROUTINES.md, "This week". Not started: the two new guides.
+
+## 2026-12-25 owner session (internal links and new guide covers)
+
+- **98 internal-link suggestions approved** of 637 pending, each read first: 76 guides changed, only `<a data-fs-link>` tags added, titles and slugs unchanged, all 101 link targets answer 200. The other suggestions stay pending: many are off topic. Undo one with `POST internal-links/{id}/undo`.
+- **29 guides got a cover of their own** (25 pictures were repeated on 60 guides). 16 are AI covers: 310 309 308 305 284 272 265 261 260 239 126 121 119 115 39 35. 13 are stock photos: 302 301 295 290 288 282 274 271 266 252 243 229 123, because the AI drew wrong dates, hours or weekdays, a brand logo, a season or plain photo frames there.
+- A stock photo set as `hero` leaves the rejected AI picture as the share image: set `hero`, `listing` and `social` together, as `article_publish.py` does.
+- AI covers suit notebooks and closed planners. For screens and anything with a readable month or hour column, start with a stock photo. The small print on a few of the 16 is not readable text.
+- `registry.json` holds the new covers (`existing` for the AI ones), so a republish keeps them. Old covers: `.cache/shop/backup/`, `article-heroes-before-ai`.
+- Checked live: 29 of 29 answer 200 with one H1 and a new cover; two looked at by eye (375 and 1440 px, no overflow).
+
+## 2026-12-29 owner session (no-subscription calendar row and suggestion card)
+
+- New products row "Digital Calendars With No Subscription, Scored 4.3 or Higher" (10353, 5101, 11383, 5119): homepage 222, articles 223, categories 224, brand pages 225. The suggestion card reads it and sends `kind: no_subscription` to GA4 (was `trending`).
+- The "Trending" rows on articles, categories and brand pages keep click data; their link went to advent calendars and now goes to `/categories/digital-calendars`. Sold-out 13444 left homepage row 216.
+- Backups: `.cache/shop/backup/home-sections-before-epc.json`, `zone-*-before-epc.json`, `footer-scripts-before-epc.html`. Read the card's clicks by kind on Jan. 5, 2027.

@@ -96,14 +96,14 @@
     fetch('/',{credentials:'same-origin'}).then(function(r){ return r.ok?r.text():''; }).then(function(html){
       if(!html||shown) return;
       var doc=new DOMParser().parseFromString(html,'text/html'), sec=null;
-      doc.querySelectorAll('section h2').forEach(function(x){ if(!sec && /Trending Across the Shop/i.test(x.textContent)) sec=x.closest('section'); });
+      doc.querySelectorAll('section h2').forEach(function(x){ if(!sec && /Digital Calendars With No Subscription/i.test(x.textContent)) sec=x.closest('section'); });
       if(!sec) return;
       var items=[]; sec.querySelectorAll('.cr-card').forEach(function(c){
         var l=c.querySelector('h3 a[href^="/products/"]'), i=c.querySelector('img');
         if(l && i && items.length<(phone?2:3) && l.getAttribute('href')!==path) items.push('<li class="fc-promo__item"><a href="'+esc(l.getAttribute('href'))+'"><img src="'+esc(i.getAttribute('src'))+'" alt="" loading="lazy" width="56" height="56"><span>'+esc(l.textContent.replace(/\s+/g,' ').trim())+'</span></a></li>');
       });
       if(items.length<2) return;
-      mount('<p class="fc-promo__eyebrow">From the shop</p><p class="fc-promo__title">Trending this week</p><ul class="fc-promo__list">'+items.join('')+'</ul>','trending');
+      mount('<p class="fc-promo__eyebrow">From the shop</p><p class="fc-promo__title">Digital calendars with no subscription</p><ul class="fc-promo__list">'+items.join('')+'</ul>'+(path==='/articles/skylight-calendar-alternatives'?'':'<a class="fc-promo__more" href="/articles/skylight-calendar-alternatives">Compare no-subscription calendars</a>'),'no_subscription');
     }).catch(function(){});
   }
   function fire(){ if(shown) return; var a=document.activeElement; if(a && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)) return; (isProduct?forProduct:forList)(); }
