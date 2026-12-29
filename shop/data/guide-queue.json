@@ -433,7 +433,7 @@
    "type": "best",
    "query": "chinese calendar 2027",
    "lane": "selling",
-   "done": false,
+   "done": "2026-12-29",
    "note": "test cell passed at the review of Dec. 21 (Tests: a pass gets its guide); six or more in stock, else thin Review of Dec. 28: first in the queue, one a day; Chinese first (34 clicks per 100 in Dec. 21 to 27, up from 21; Lunar New Year is Feb. 6, 2027)."
   },
   {
