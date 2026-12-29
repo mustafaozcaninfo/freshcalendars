@@ -117,7 +117,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [disneyland-socal-resident-ticket-2027-249-three-day-park-hopper, disneyland-after-dark-2027-dates-sweethearts-nite]
+related: [disneyland-socal-resident-ticket-2027-249-three-day-park-hopper, disneyland-after-dark-2027-dates-sweethearts-nite, disneyland-crowd-calendar-2027-ticket-tiers-by-date]
 draft: false
 ---
 
