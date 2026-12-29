@@ -1399,3 +1399,14 @@ Tools: `batch.py pick` tests `must_title` against the listing's own title, `move
 - How it ran: three Sonnet writers from facts files, each draft read in full by the main session, six small edits. The three bodies read back identical. `ui_shot.mjs`: the three at 390 and 1440 px, the eight guides with a new link at 390 px: status 200, one H1, no overflow, no console errors, no broken images. The product pages and categories were not opened in a browser.
 - Open points: (1) listing contradictions stated on the pages: 11756 and 14931 (2026 in one bullet), 10134, 1052, 10299, 11614 (size), 1437 (columns). (2) Google autocomplete returns nothing for "at-a-glance planner alternative", so expect little from that refresh. (3) `best-gardening-calendars-2027` and `yearly-dry-erase-wall-planners-2027` wait: "This week" allowed one new guide today.
 - Next run first (Dec. 30): release `skylight-calendar-alternatives-no-subscription` and `echo-show-15-alternatives` from the depot by the steps in "This week", no other new guide; the next alternatives refresh by age is `panda-planner-alternatives`.
+
+## 2026-12-29 managing session (evening): five new guides, prices in 103 guides
+
+The owner's order of the evening: full work on digital calendars, planners and alternatives guides. No product was added.
+
+- **New, live:** `digital-calendars-with-cozi` (339), `best-2027-planners-for-men` (340), `laurel-denise-planner-alternatives` (341), `muji-planner-alternatives` (342), `plum-paper-planner-alternatives` (343, with a Golden Coil section). Each draft was read against its listings; brand facts are from the makers' own pages. Status 200, one H1, no overflow at 390 and 1440 px. Two inbound links each. The Cozi hero was replaced by hand (the first one showed no screen).
+- **Prices:** 103 guides brought to Amazon's prices of the day: cells, per-inch and per-month figures, and the sentences that rank by price. Live text was compared with the original before each write; none had changed in between. Undo record: `data/state/text-edits-2026-12-29-205740.json.gz`.
+- **Two picks replaced because they left their band:** 10053 by 5073 in `15-inch-digital-calendars-under-150`, 9918 by 10522 in `appointment-books-under-15`. `21-inch-digital-calendars-under-200` and `wall-clocks-under-25` keep one pick a little above the band and say so.
+- **Wrong facts corrected on the way:** the refill named Asten in `undated-hourly-planners-under-15` (the card is Yaridar), Full HD claimed for the Mezed 21.5 in, Picoway (10132) recommended while out of stock.
+- **Not done:** the seasonal and journal guides kept their older prices (advent, Ramadan, journals); in 15 or so list-price cells no list price of the day was read.
+- Next: "This week" in `ROUTINES.md`. `11382` rose to $459.99: refill prices when the Skylight depot guide is released on Dec. 30.
