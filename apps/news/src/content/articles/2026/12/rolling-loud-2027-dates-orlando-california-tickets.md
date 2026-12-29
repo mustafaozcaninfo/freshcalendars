@@ -55,7 +55,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/december-calendars.html"
     label: "December printable calendar"
-related: [coachella-stagecoach-2027-dates-lineup-indio, ultra-music-festival-2027-miami-dates-march-26-28]
+related: [coachella-stagecoach-2027-dates-lineup-indio, ultra-music-festival-2027-miami-dates-march-26-28, edc-las-vegas-2027-dates-may-14-16-21-23]
 draft: false
 assets:
   overlay: true

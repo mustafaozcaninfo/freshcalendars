@@ -101,7 +101,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [ei-premium-rate-2027-maximum-insurable-earnings-canada, rrsp-deadline-2027-march-1-canada-tax-season-dates, new-laws-canada-january-1-2027]
+related: [ei-premium-rate-2027-maximum-insurable-earnings-canada, rrsp-deadline-2027-march-1-canada-tax-season-dates, canada-federal-tax-brackets-2027]
 draft: false
 downloads:
   - group: "CPP and CPP2 Maximums 2025-2027 printables"

@@ -96,7 +96,7 @@ internalLinks:
     label: "January printable calendars"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [minimum-wage-increases-january-1-2027-by-state, california-booster-seat-law-2027-five-step-test, n-400-new-edition-january-19-2027-social-media-handles]
+related: [louisiana-inspection-sticker-qr-code-january-1-2027, california-booster-seat-law-2027-five-step-test, n-400-new-edition-january-19-2027-social-media-handles]
 downloads:
   - group: "New Laws January 1 printables"
     title: "New Laws January 1, 2027 by State"
