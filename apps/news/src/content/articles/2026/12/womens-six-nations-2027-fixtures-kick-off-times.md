@@ -58,7 +58,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/may-calendars.html"
     label: "May 2027 printable calendar"
-related: [six-nations-2027-fixtures-kick-off-times-uk-us-canada, nations-championship-rugby-november-2026-fixtures-kick-off-times-uk-us, champions-cup-round-3-2027-fixtures-kick-off-times-uk-us]
+related: [six-nations-2027-fixtures-kick-off-times-uk-us-canada, rugby-world-cup-2027-schedule-52-matches-et-uk-times, champions-cup-round-3-2027-fixtures-kick-off-times-uk-us]
 assets:
   overlay: true
   kicker: "Women's Six Nations, Apr. 10, 2027"
