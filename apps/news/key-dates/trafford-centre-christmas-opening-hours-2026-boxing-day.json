@@ -3,5 +3,6 @@
   { "date": "2026-12-24", "label": "Trafford Centre closes at 5pm on Christmas Eve" },
   { "date": "2026-12-25", "label": "Trafford Centre closed on Christmas Day" },
   { "date": "2026-12-26", "label": "Trafford Centre opens at 8am on Boxing Day" },
+  { "date": "2026-12-31", "label": "Trafford Centre closes at 5pm on New Year's Eve" },
   { "date": "2027-01-01", "label": "Trafford Centre opens at 12pm on New Year's Day" }
 ]
