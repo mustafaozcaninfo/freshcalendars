@@ -51,7 +51,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-monthly-calendar.html"
     label: "Printable monthly calendar"
-related: [video-game-release-dates-january-2027, xbox-game-pass-january-2027-games-reported-leaving-december-31, vindictus-defying-fate-open-beta-january-6-2027-start-time]
+related: [video-game-release-dates-january-2027, windows-server-2016-end-of-support-january-13-2027, vindictus-defying-fate-open-beta-january-6-2027-start-time]
 draft: false
 ---
 

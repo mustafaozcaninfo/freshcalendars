@@ -113,7 +113,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [aion-new-world-server-shutdown-dates-january-2027, video-game-release-dates-2027-calendar, xbox-game-pass-january-2027-games-reported-leaving-december-31]
+related: [forza-horizon-6-ps5-launch-january-26-2027, video-game-release-dates-2027-calendar, xbox-game-pass-january-2027-games-reported-leaving-december-31]
 downloads:
   - group: "Video Game Release Calendar printables"
     title: "Video Game Release Calendar, January 2027"

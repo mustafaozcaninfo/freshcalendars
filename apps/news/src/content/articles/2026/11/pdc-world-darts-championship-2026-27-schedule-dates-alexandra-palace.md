@@ -83,7 +83,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [grand-slam-of-darts-2026-dates-november-14-22-format-prize-money-how-to-watch, uk-snooker-championship-2026-schedule-session-times-tv, premier-league-darts-2027-schedule-nights-venues]
+related: [masters-snooker-2027-dates-alexandra-palace-january-10-17, uk-snooker-championship-2026-schedule-session-times-tv, premier-league-darts-2027-schedule-nights-venues]
 assets:
   overlay: true
   kicker: "World Darts · Alexandra Palace"

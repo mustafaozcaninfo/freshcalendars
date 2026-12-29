@@ -67,7 +67,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2026 printable yearly calendar"
-related: [new-laws-january-1-2027-by-state, minimum-wage-increases-january-1-2027-by-state, new-laws-december-1-2026-north-carolina-federal-rules]
+related: [new-laws-january-1-2027-by-state, virginia-driver-education-ages-18-20-january-1-2027, new-laws-december-1-2026-north-carolina-federal-rules]
 downloads:
   - group: "New Laws November 1 printables"
     title: "New Laws November 1, 2026"
