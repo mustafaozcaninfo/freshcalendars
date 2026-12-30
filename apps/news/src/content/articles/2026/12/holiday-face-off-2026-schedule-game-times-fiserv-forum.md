@@ -1,8 +1,9 @@
 ---
 title: "Holiday Face-Off 2026 at Fiserv Forum: Wisconsin Hockey, Dec. 29-30"
-description: "Holiday Face-Off 2026 opens Dec. 29 at 4 p.m. CT (5 p.m. ET); Wisconsin follows at 7:30 p.m. CT (8:30 ET). Both days' games and a free printable."
+description: "Holiday Face-Off 2026 final Dec. 30: Arizona State vs. Northern Michigan, 4 p.m. CT (5 p.m. ET), then Wisconsin vs. UMass at 7:30 p.m. CT. Free PDF."
 type: news
 publishedAt: "2026-12-27T10:47:00-05:00"
+updatedAt: "2026-12-29T23:12:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["holiday face-off 2026", "kwik trip holiday face-off schedule", "holiday face-off 2026 tickets", "wisconsin hockey fiserv forum december 29"]
@@ -19,19 +20,19 @@ hero:
     author: "SecretName101"
     authorUrl: "https://commons.wikimedia.org/wiki/User:SecretName101"
 summary:
-  - "The sixth annual Kwik Trip Holiday Face-Off presented by Toyota is Tuesday, Dec. 29, and Wednesday, Dec. 30, 2026, at Fiserv Forum in Milwaukee."
-  - "Dec. 29 semifinals: UMass vs. Arizona State at 4 p.m. CT, then Wisconsin vs. Northern Michigan at 7:30 p.m. CT, both streaming on Big Ten Network (BTN) Plus, or BTN+."
-  - "Wisconsin plays the second game on both days. The Dec. 30 doubleheader starts at 4 p.m. CT, and the second game's time is not posted."
-  - "Tickets are on sale in single-day and two-day packages, according to Fiserv Forum."
+  - "Arizona State plays Northern Michigan for the title on Wednesday, Dec. 30, 2026, at 4 p.m. CT (5 p.m. ET) at Fiserv Forum in Milwaukee."
+  - "Wisconsin meets UMass for third place in the second game, at 7:30 p.m. CT (8:30 p.m. ET)."
+  - "In the Dec. 29 semifinals, Arizona State beat UMass 4-3 in overtime and Northern Michigan beat Wisconsin 2-1."
+  - "Both Dec. 30 games stream on B1G+, the Big Ten Network's streaming service. No TV channel is confirmed."
 faq:
-  - q: "Which teams are in the 2026 Holiday Face-Off?"
-    a: "The University of Massachusetts (UMass), Arizona State, Wisconsin and Northern Michigan. The semifinal winners meet for the title and the other two teams play for third place."
+  - q: "Who plays in the 2026 Holiday Face-Off championship?"
+    a: "Arizona State and Northern Michigan, the two semifinal winners. Their game is the first of Wednesday's doubleheader."
   - q: "What time does Wisconsin play on Dec. 30?"
-    a: "The time is not yet posted. Wisconsin gets the second game of the doubleheader, which starts at 4 p.m. CT."
+    a: "7:30 p.m. CT (8:30 p.m. ET), against the University of Massachusetts (UMass) in the third-place game."
   - q: "Who won the Holiday Face-Off in 2025?"
     a: "Western Michigan, ranked No. 7, beat No. 2 Wisconsin 4-1 in the 2025 championship game, according to Fiserv Forum."
-  - q: "Is the Dec. 30 doubleheader on BTN+?"
-    a: "BTN+ is confirmed for the Dec. 29 games only. No stream or TV channel for Dec. 30 is confirmed."
+  - q: "Where can I stream the Dec. 30 games?"
+    a: "On B1G+. Northern Michigan Athletics and UMass Athletics list it for Wednesday; no TV channel is confirmed."
 sources:
   - title: "Kwik Trip Holiday Face-Off presented by Toyota"
     url: "https://www.fiservforum.com/hfo"
@@ -44,6 +45,26 @@ sources:
     url: "https://nmuwildcats.com/news/2026/8/14/hockey-matchups-are-set-for-the-2026-kwik-trip-holiday-face-off-presented-by-toyota.aspx"
     publisher: "Northern Michigan University Athletics"
     date: "2026-08-14"
+  - title: "Arizona State Past Skates Past Massachusetts Hockey In OT, 4-3"
+    url: "https://umassathletics.com/news/2026/12/29/arizona-state-past-skates-past-massachusetts-hockey-in-ot-4-3"
+    publisher: "UMass Athletics"
+    date: "2026-12-29"
+  - title: "College Hockey News schedules and scoreboard"
+    url: "https://www.collegehockeynews.com/schedules/"
+    publisher: "College Hockey News"
+    date: "2026-12-29"
+  - title: "Men's college hockey scoreboard, Dec. 29, 2026"
+    url: "https://www.espn.com/mens-college-hockey/scoreboard/_/date/20261229"
+    publisher: "ESPN"
+    date: "2026-12-29"
+  - title: "Minutemen Travel To Milwaukee For The Kwik Trip Holiday Face-Off"
+    url: "https://umassathletics.com/news/2026/12/27/hockey-minutemen-travel-to-milwaukee-for-the-kwik-trip-holiday-faceoff"
+    publisher: "UMass Athletics"
+    date: "2026-12-27"
+  - title: "Hockey Preview: Kwik Trip Holiday Faceoff"
+    url: "https://nmuwildcats.com/news/2026/12/28/hockey-preview-kwik-trip-holiday-faceoff.aspx"
+    publisher: "Northern Michigan University Athletics"
+    date: "2026-12-28"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -60,24 +81,23 @@ assets:
     slug: holiday-face-off-2026-schedule
     group: holiday-face-off-2026
     title: "Holiday Face-Off 2026 Schedule, Dec. 29-30"
-    subtitle: "Four games at Fiserv Forum in Milwaukee, with a score box for each"
-    note: "Source: Fiserv Forum, Kwik Trip Holiday Face-Off page; Sun Devil Athletics and Northern Michigan University Athletics, Aug. 14, 2026. Other time zones are computed by Fresh Calendars."
-    description: "Printable Holiday Face-Off 2026 schedule: four games Dec. 29-30 at Fiserv Forum, with times in four U.S. time zones and a score box for each game."
+    subtitle: "Dec. 29 results and Dec. 30 games at Fiserv Forum in Milwaukee, with score boxes"
+    note: "Source: Fiserv Forum, Kwik Trip Holiday Face-Off page; UMass Athletics, Dec. 27 and 29, 2026; Northern Michigan University Athletics, Dec. 28, 2026; ESPN; College Hockey News. Other time zones are computed by Fresh Calendars."
+    description: "Printable Holiday Face-Off 2026 schedule: Dec. 29 results and the Dec. 30 final and third-place game, with times in four U.S. time zones."
     alt: "Printable Holiday Face-Off 2026 schedule with the four games at Fiserv Forum on Dec. 29 and 30 and a score box for each"
     data:
       pick: "Score"
       events:
-        - { start: "2026-12-29T16:00-06:00", title: "UMass vs. Arizona State", detail: "Semifinal", stream: "BTN+", airing: live, src: 1, quote: ["Tuesday, December 29", "UMass vs Arizona State 4:00pm CT"] }
-        - { start: "2026-12-29T19:30-06:00", title: "Wisconsin vs. Northern Michigan", detail: "Semifinal", stream: "BTN+", airing: live, src: 1, quote: ["Tuesday, December 29", "Wisconsin vs Northern Michigan 7:30pm CT"] }
-        - { start: "2026-12-30T16:00-06:00", title: "First game: final or third place", detail: "Without Wisconsin", airing: live, src: 1, quote: "Wednesday, December 30 – 4:00pm CT" }
-        - { date: "2026-12-30", time: TBA, title: "Wisconsin's game: final or third place", detail: "Second game", airing: live, src: 1, quote: "Wednesday, December 30" }
+        - { start: "2026-12-29T16:00-06:00", title: "UMass vs. Arizona State", detail: "Semifinal: Arizona State won 4-3 (OT)", stream: "B1G+", airing: live, src: 1, quote: ["Tuesday, December 29", "UMass vs Arizona State 4:00pm CT"] }
+        - { start: "2026-12-29T19:30-06:00", title: "Wisconsin vs. Northern Michigan", detail: "Semifinal: Northern Michigan won 2-1", stream: "B1G+", airing: live, src: 1, quote: ["Tuesday, December 29", "Wisconsin vs Northern Michigan 7:30pm CT"] }
+        - { start: "2026-12-30T16:00-06:00", title: "Arizona State vs. Northern Michigan", detail: "Championship", stream: "B1G+", airing: live, src: 1, quote: "Wednesday, December 30 – 4:00pm CT" }
+        - { start: "2026-12-30T20:30-05:00", title: "UMass vs. Wisconsin", detail: "Third place", stream: "B1G+", airing: live, src: 7, quote: "Wednesday, December 30, 2026 | 5:00 p.m. OR 8:30 p.m. ET" }
       unconfirmed:
-        - { label: "Time of the second game on Dec. 30", why: "not yet posted" }
-        - { label: "Dec. 30 TV or stream", why: "not confirmed; BTN+ is listed for Dec. 29" }
+        - { label: "Dec. 30 TV channel", why: "none confirmed" }
 downloads:
   - group: "Holiday Face-Off 2026 Schedule printables"
     title: "Holiday Face-Off 2026 Schedule, Dec. 29-30"
-    description: "Printable Holiday Face-Off 2026 schedule: four games Dec. 29-30 at Fiserv Forum, with times in four U.S. time zones and a score box for each game."
+    description: "Printable Holiday Face-Off 2026 schedule: Dec. 29 results and the Dec. 30 final and third-place game, with times in four U.S. time zones."
     preview: ../../../../assets/news/holiday-face-off-2026/holiday-face-off-2026-schedule.png
     alt: "Printable Holiday Face-Off 2026 schedule with the four games at Fiserv Forum on Dec. 29 and 30 and a score box for each"
     pdf: "/news/downloads/holiday-face-off-2026/holiday-face-off-2026-schedule.pdf"
@@ -86,65 +106,46 @@ downloads:
 draft: false
 ---
 
-**The Holiday Face-Off 2026 starts Tuesday, Dec. 29, at 4 p.m. Central Time (CT), or 5 p.m. ET, at Fiserv Forum in Milwaukee, and Wisconsin plays at 7:30 p.m. CT (8:30 p.m. ET), according to the arena's event page.** Both Tuesday games stream on Big Ten Network (BTN) Plus, or BTN+, and the title and third-place games follow on Wednesday, Dec. 30.
+**Arizona State plays Northern Michigan for the Holiday Face-Off 2026 title on Wednesday, Dec. 30, at 4 p.m. Central Time (CT), or 5 p.m. ET, at Fiserv Forum in Milwaukee.** Wisconsin and the University of Massachusetts (UMass) follow in the third-place game at 7:30 p.m. CT (8:30 p.m. ET). Arizona State beat UMass 4-3 in overtime on Tuesday, UMass Athletics reported, and ESPN and College Hockey News both list Northern Michigan's 2-1 win over Wisconsin.
 
-## Kwik Trip Holiday Face-Off schedule with CT and ET times
+## Kwik Trip Holiday Face-Off schedule and results
 
-| Day | Game | CT | ET | Stream |
+| Day | Game | CT | ET | Result or stream |
 |---|---|---|---|---|
-| Tue., Dec. 29 | UMass vs. Arizona State (semifinal) | 4 p.m. | 5 p.m. | BTN+ |
-| Tue., Dec. 29 | Wisconsin vs. Northern Michigan (semifinal) | 7:30 p.m. | 8:30 p.m. | BTN+ |
-| Wed., Dec. 30 | First game: final or third place, without Wisconsin | 4 p.m. | 5 p.m. | Not confirmed |
-| Wed., Dec. 30 | Second game: Wisconsin, final or third place | Not yet posted | Not yet posted | Not confirmed |
-
-UMass is the University of Massachusetts. Sun Devil Athletics, the athletics site of Arizona State University (ASU), and Northern Michigan University (NMU) Athletics list the Dec. 29 games as streaming on BTN+. ET is computed here as CT plus one hour.
+| Tue., Dec. 29 | UMass vs. Arizona State (semifinal) | 4 p.m. | 5 p.m. | Arizona State 4, UMass 3 (overtime) |
+| Tue., Dec. 29 | Wisconsin vs. Northern Michigan (semifinal) | 7:30 p.m. | 8:30 p.m. | Northern Michigan 2, Wisconsin 1 |
+| Wed., Dec. 30 | Championship: Arizona State vs. Northern Michigan | 4 p.m. | 5 p.m. | B1G+ |
+| Wed., Dec. 30 | Third place: UMass vs. Wisconsin | 7:30 p.m. | 8:30 p.m. | B1G+ |
 
 ## Holiday Face-Off start times in your time zone
 
-Each posted start converts from CT as follows. Arizona stays on standard time all year, so in December it matches Mountain Time.
+Arizona stays on standard time all year, so in December it matches Mountain Time.
 
-| Start | ET | CT | Mountain and Arizona | Pacific |
+| Game | ET | CT | Mountain and Arizona | Pacific |
 |---|---|---|---|---|
-| Dec. 29, first semifinal | 5 p.m. | 4 p.m. | 3 p.m. | 2 p.m. |
-| Dec. 29, Wisconsin semifinal | 8:30 p.m. | 7:30 p.m. | 6:30 p.m. | 5:30 p.m. |
-| Dec. 30, doubleheader | 5 p.m. | 4 p.m. | 3 p.m. | 2 p.m. |
+| Dec. 29, UMass vs. Arizona State | 5 p.m. | 4 p.m. | 3 p.m. | 2 p.m. |
+| Dec. 29, Wisconsin vs. Northern Michigan | 8:30 p.m. | 7:30 p.m. | 6:30 p.m. | 5:30 p.m. |
+| Dec. 30, championship | 5 p.m. | 4 p.m. | 3 p.m. | 2 p.m. |
+| Dec. 30, third place | 8:30 p.m. | 7:30 p.m. | 6:30 p.m. | 5:30 p.m. |
 
-The 3 p.m. Arizona start for UMass matches the time on ASU's own schedule. Wisconsin's Dec. 30 puck drop has no row because it has not been posted in any zone.
+## Why Wisconsin plays the late game on Dec. 30
 
-## Why Wisconsin plays second on both days
-
-Fiserv Forum says Wisconsin will play in the second game on both days, no matter the results on Dec. 29. The order of the Dec. 30 games therefore depends on whether Wisconsin wins its semifinal.
-
-| Wisconsin's Dec. 29 result | Dec. 30, 4 p.m. CT | Dec. 30, later game (time not yet posted) |
-|---|---|---|
-| Wisconsin beats Northern Michigan | Third-place game: NMU vs. the UMass-ASU loser | Championship: Wisconsin vs. the UMass-ASU winner |
-| Northern Michigan beats Wisconsin | Championship: NMU vs. the UMass-ASU winner | Third-place game: Wisconsin vs. the UMass-ASU loser |
-
-So a Wisconsin loss moves the title game to the 4 p.m. CT slot.
-
-In both outcomes all four teams play once on each day, for two games apiece. Both semifinal winners are in the championship, so the 2026 title takes two wins in two days.
+Fiserv Forum says Wisconsin plays in the second game on both days, whatever the results. Wisconsin's semifinal loss therefore puts the third-place game in the later slot and the championship first, at 4 p.m. CT. The arena's page posts only that first start; UMass Athletics lists its Wednesday game at 5 p.m. or 8:30 p.m. ET, and the later time is the one for the second game.
 
 ## Holiday Face-Off 2026 tickets at Fiserv Forum
 
-Tickets are on sale, and Fiserv Forum says both single-day and two-day packages are available. The [event page](https://www.fiservforum.com/hfo) is the place to buy. Ticket prices and door times are not confirmed. The arena's ticket listing shows no time yet for Dec. 30 (it is marked to be announced), while its schedule gives 4 p.m. CT for the start of the doubleheader.
+Fiserv Forum offers single-day and two-day packages on its [event page](https://www.fiservforum.com/hfo). No door time is given for Dec. 30.
 
-## Where to watch the Holiday Face-Off
+## Where to watch the Holiday Face-Off on Dec. 30
 
-Both semifinals on Tuesday stream on BTN+. No stream or TV channel is confirmed for Wednesday, so check the arena and team sites again after the semifinals.
-
-## What is confirmed for Wednesday, Dec. 30
-
-- The day, the arena and the 4 p.m. CT start of the doubleheader are posted by Fiserv Forum.
-- The championship and third-place games both take place that day, as NMU Athletics also says.
-- Wisconsin's game is the second one.
-- The second game's start time, and any stream or TV channel for either game, are not confirmed.
+Both Wednesday games stream on B1G+, the Big Ten Network's streaming service. Northern Michigan University (NMU) Athletics and UMass Athletics list it. No TV channel is confirmed.
 
 ## Last year's Holiday Face-Off final
 
-This is the sixth year of the event. In the 2025 championship game, No. 7 Western Michigan defeated No. 2 Wisconsin 4-1, according to Fiserv Forum. Western Michigan is not among the four teams listed for 2026.
+This is the sixth year of the event. In the 2025 championship game, No. 7 Western Michigan defeated No. 2 Wisconsin 4-1, according to Fiserv Forum. Western Michigan is not among the four teams in the 2026 field.
 
 ## Free Holiday Face-Off 2026 printable schedule
 
-The one-page sheet lists all four games with start times in four U.S. time zones and a score box beside each. The unposted Wednesday time is marked as such, so you can write it in. Add both days to the [December 2026 printable calendar](/december-calendars.html), or block out the afternoon and evening on a [printable weekly calendar](/printable-weekly-calendar.html).
+The one-page PDF has the Dec. 29 results and both Dec. 30 games, with start times in four U.S. time zones and a score box beside each. Add Wednesday to the [December 2026 printable calendar](/december-calendars.html), or block out the afternoon and evening on a [printable weekly calendar](/printable-weekly-calendar.html).
 
 Another late-December tournament has its own schedule, the [Great Lakes Invitational 2026 schedule](/news/great-lakes-invitational-2026-schedule-game-times/). Milwaukee fans who also follow basketball can check the [Bucks schedule for December 2026](/news/milwaukee-bucks-schedule-december-2026-game-times-tv-printable/).
