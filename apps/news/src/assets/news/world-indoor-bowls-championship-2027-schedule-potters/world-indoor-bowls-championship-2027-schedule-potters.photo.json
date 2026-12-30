@@ -1,0 +1,22 @@
+{
+  "ref": "openverse:54c2c840-72d4-45e8-9a16-0434be37ce45",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "251122 1440 BowlsClassic PL303581",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=191147682",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/6/67/251122_1440_BowlsClassic_PL303581.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "width": 2964,
+  "height": 1769,
+  "license": "CC0 1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+  "thumb": "https://api.openverse.org/v1/images/54c2c840-72d4-45e8-9a16-0434be37ce45/thumb/",
+  "author": "Unknown author",
+  "ok": true,
+  "slug": "world-indoor-bowls-championship-2027-schedule-potters",
+  "fetchedAt": "2026-12-30T11:47:52.755Z",
+  "original": "2964×1769",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: Unknown author / wikimedia, cropped, edited",
+  "overlay": true
+}
