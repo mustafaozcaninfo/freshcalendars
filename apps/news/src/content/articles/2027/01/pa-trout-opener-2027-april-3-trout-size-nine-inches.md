@@ -120,3 +120,5 @@ The 2026 rulebook had a shorter run. Its regulations applied through Dec. 31, 20
 The opener falls inside the life jacket period. From Nov. 1, 2026 through April 30, 2027, life jackets are mandatory for everyone aboard boats less than 16 feet long, the commission says.
 
 Pennsylvania's 2026 firearms date for hunters is in our [2026 deer season dates](/news/deer-season-2026-opening-day-gun-season-dates-by-state/).
+
+The printable has two columns for each date, "What happens" and "Good to know".

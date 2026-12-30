@@ -131,3 +131,5 @@ A bonus or an uneven pay calendar changes the month. To track the running total,
 The Federal Register notice also sets a 3.6% cost-of-living increase in Social Security benefits, effective December 2026. The Journal of Accountancy reported that it appears in January 2027 benefit payments. Dates by birthday are in our [2027 cost-of-living adjustment story](/news/social-security-cola-2027-3-6-percent-payment-dates/), and the [January 2027 payment schedule](/news/social-security-payment-schedule-january-2027-first-cola-checks/) covers the first checks.
 
 Other figures for the year, including retirement plan limits, are in the [2027 IRS limits story](/news/2027-tax-brackets-401k-hsa-limits-irs/).
+
+The printable carries the same figures, with a row labeled "Whole year, 2027".

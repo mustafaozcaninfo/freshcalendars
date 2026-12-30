@@ -121,3 +121,5 @@ May 7 does double duty. It is the last day of the final exam window and also the
 ## The registrar's winter break before spring classes
 
 The Office of the University Registrar listed a winter break closure beginning at 4:30 p.m. ET on Wednesday, Dec. 23, 2026, with [reopening](https://registrar.psu.edu/academic-calendars/) at 8 a.m. ET on Monday, Jan. 4, 2027. That is one week before classes begin. A [printable school-year calendar](/printable-school-calendar.html) has room for the whole term and personal deadlines.
+
+On the printable, a "Span" column shows how long each entry runs.

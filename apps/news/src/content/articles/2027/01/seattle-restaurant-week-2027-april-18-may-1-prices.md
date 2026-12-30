@@ -131,3 +131,5 @@ One date is missing. The signup page says restaurant registration opens, but the
 ## Seattle dates sheet and another city
 
 A one-page PDF holds the two restaurant deadlines and the first and last day of the event, with the four menu prices. Diners planning a second city can compare the [NYC Restaurant Week 2027 dates](/news/nyc-restaurant-week-winter-2027-january-19-february-11-prices/), which fall in winter.
+
+The printable gives each date a "What happens" column and a "Details" column.

@@ -111,3 +111,5 @@ Supplemental bills are separate again. The county says "Supplemental Property Ta
 ## Property tax dates in other California counties
 
 The [California county-by-county December 10 list](/news/california-property-tax-december-10-2026-by-county/) covers the first installment. Separate dates are set out for [Los Angeles County](/news/la-county-property-tax-due-dates-2026-27-december-10/) and [Alameda County](/news/alameda-county-property-tax-december-10-2026/).
+
+The printable lists one item as not confirmed: "Weekend handling for April 10, 2027".

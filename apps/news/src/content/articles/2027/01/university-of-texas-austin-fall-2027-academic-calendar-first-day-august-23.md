@@ -122,3 +122,5 @@ The opening week sits on the [August printable calendars](/august-calendars.html
 ## College dates to compare with UT Austin's fall 2027 term
 
 For the months before August, see [spring 2027 semester start dates at other colleges](/news/spring-semester-2027-start-dates-colleges/) and [college spring break 2027 dates](/news/college-spring-break-2027-dates-universities/). An earlier exam season is covered in [fall 2026 finals week and winter break dates](/news/college-finals-week-fall-2026-winter-break-dates-universities/).
+
+On the printable, each date sits in a row with a "What happens" column beside it.

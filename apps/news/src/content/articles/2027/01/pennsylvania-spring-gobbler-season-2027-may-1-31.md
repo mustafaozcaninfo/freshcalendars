@@ -107,3 +107,5 @@ Legal hours start at the same point all season: one-half hour before sunrise. Th
 The preliminary notice says all 2026-27 season proposals include the Sundays that fall within the listed start and end dates. For the general season, that covers five Sundays: May 2, 9, 16, 23 and 30. The youth hunt's second day, April 25, is also a Sunday.
 
 A printable date sheet lists both hunts, their limits and the two sets of hours. Deer hunters can find Pennsylvania's firearms date in the [2026 deer season dates by state](/news/deer-season-2026-opening-day-gun-season-dates-by-state/).
+
+The printable has three columns, "Hunt", "Limit" and "Good to know".

@@ -17,7 +17,7 @@ downloads:
     pages: 1
 hero:
   src: ../../../../assets/news/philadelphia-restaurant-week-2027-january-24-february-6-prices/philadelphia-restaurant-week-2027-january-24-february-6-prices.jpg
-  alt: "Philly dinners $45 or $60: a list card with $45 or $60 Three-course dinner, $20 Two-course lunch, Jan. 24 First day, a Sunday, Feb. 6 Last day, a Saturday"
+  alt: "Philly dinners $45 or $60: a timeline card with $45 or $60 Three-course dinner, $20 Two-course lunch, Jan. 24 First day, a Sunday, Feb. 6 Last day, a Saturday"
   title: "Philadelphia Restaurant Week 2027"
   caption: "Jan. 24 to Feb. 6, 2027. Some spots serve a $20 lunch."
 summary:
@@ -52,7 +52,7 @@ assets:
   date: "2027-01-24"
   card: { top: "Menus start", big: "Sun., Jan. 24", bottom: "Runs through Feb. 6, 2027" }
   art:
-    kind: list
+    kind: timeline
     title: "Philly dinners $45 or $60"
     dek: "Jan. 24 to Feb. 6, 2027. Some spots serve a $20 lunch."
     items:

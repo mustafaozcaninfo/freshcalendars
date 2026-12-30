@@ -17,7 +17,7 @@ downloads:
     pages: 1
 hero:
   src: ../../../../assets/news/nsw-state-election-2027-key-dates-march-13/nsw-state-election-2027-key-dates-march-13.jpg
-  alt: "NSW votes Saturday, March 13: a timeline card with Jan. 12 Postal requests open, Feb. 24 Nominations close, March 6 Early voting opens, March 13 Election day"
+  alt: "NSW votes Saturday, March 13: a list card with Jan. 12 Postal requests open, Feb. 24 Nominations close, March 6 Early voting opens, March 13 Election day"
   title: "NSW State Election 2027"
   caption: "Polls 8 a.m. to 6 p.m.; postal vote applications open Jan. 12"
 summary:
@@ -54,7 +54,7 @@ assets:
   date: "2027-03-13"
   card: { top: "NSW state election day", big: "Sat., March 13", bottom: "Polls 8 a.m. to 6 p.m." }
   art:
-    kind: timeline
+    kind: list
     title: "NSW votes Saturday, March 13"
     dek: "Polls 8 a.m. to 6 p.m.; postal vote applications open Jan. 12"
     items:

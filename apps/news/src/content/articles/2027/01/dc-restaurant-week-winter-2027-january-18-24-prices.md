@@ -17,7 +17,7 @@ downloads:
     pages: 1
 hero:
   src: ../../../../assets/news/dc-restaurant-week-winter-2027-january-18-24-prices/dc-restaurant-week-winter-2027-january-18-24-prices.jpg
-  alt: "DC menus, Jan. 18-24: a list card with $25 or $35 Lunch and brunch, $40, $55, $65 Dinner, Jan. 18-24, 2027 Monday to Sunday"
+  alt: "DC menus, Jan. 18-24: a timeline card with $25 or $35 Lunch and brunch, $40, $55, $65 Dinner, Jan. 18-24, 2027 Monday to Sunday"
   title: "DC Winter Restaurant Week 2027"
   caption: "Lunch or brunch and dinner prices per person for winter 2027."
 summary:
@@ -50,7 +50,7 @@ assets:
   card: { top: "Winter Restaurant Week", big: "Jan. 18-24", bottom: "Dinner menus $40, $55 and $65" }
   art:
     palette: 3
-    kind: list
+    kind: timeline
     title: "DC menus, Jan. 18-24"
     dek: "Lunch or brunch and dinner prices per person for winter 2027."
     items:

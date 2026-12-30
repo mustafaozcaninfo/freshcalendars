@@ -129,3 +129,5 @@ Prices are another matter. The announcements cited here give none.
 ## Where the major sits on the 2027 golf calendar
 
 Frisco's week is one stop in a long season. The [PGA Tour schedule for 2027](/news/pga-tour-schedule-2027-every-event-majors-signature-events/) lists the other events and majors, and the [golf schedule for January 2027](/news/golf-schedule-january-2027-american-express-sentry-dubai-desert-classic/) covers the opening weeks. The women's season is in the [Ladies Professional Golf Association (LPGA) schedule for 2027](/news/lpga-schedule-2027-33-events-five-majors/).
+
+On the printable, the ticket registration row reads "Closed: ran through May 18, 2026".
