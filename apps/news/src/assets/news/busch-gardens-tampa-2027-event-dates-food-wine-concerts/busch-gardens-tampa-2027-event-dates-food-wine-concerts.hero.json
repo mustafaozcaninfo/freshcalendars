@@ -1,3 +1,5 @@
 {
-  "kind": "custom"
+  "kind": "scene",
+  "scene": "shopping",
+  "render": "3d"
 }
