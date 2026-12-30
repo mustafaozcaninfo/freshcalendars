@@ -1,25 +1,7 @@
 {
- "generatedAt": "2026-12-29T17:18:43.531Z",
+ "generatedAt": "2026-12-30T17:04:58.098Z",
  "site": "https://shop.freshcalendars.com/",
  "crawl": [
-  {
-   "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
-   "AllOtherCodes": 3,
-   "BlockedByRobotsTxt": 0,
-   "Code2xx": 565,
-   "Code301": 5,
-   "Code302": 0,
-   "Code4xx": 0,
-   "Code5xx": 0,
-   "ConnectionTimeout": 0,
-   "ContainsMalware": 0,
-   "CrawledPages": 92,
-   "CrawlErrors": 0,
-   "Date": "/Date(1795824000000)/",
-   "DnsFailures": 0,
-   "InIndex": 550,
-   "InLinks": 0
-  },
   {
    "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
    "AllOtherCodes": 9,
@@ -541,15 +523,27 @@
    "DnsFailures": 0,
    "InIndex": 8839,
    "InLinks": 3672
+  },
+  {
+   "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+   "AllOtherCodes": 146,
+   "BlockedByRobotsTxt": 0,
+   "Code2xx": 9138,
+   "Code301": 1210,
+   "Code302": 0,
+   "Code4xx": 1,
+   "Code5xx": 8,
+   "ConnectionTimeout": 0,
+   "ContainsMalware": 0,
+   "CrawledPages": 860,
+   "CrawlErrors": 14,
+   "Date": "/Date(1798502400000)/",
+   "DnsFailures": 0,
+   "InIndex": 9059,
+   "InLinks": 3920
   }
  ],
  "daily": [
-  {
-   "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
-   "Clicks": 1,
-   "Date": "/Date(1795824000000)/",
-   "Impressions": 84
-  },
   {
    "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
    "Clicks": 0,
@@ -723,6 +717,12 @@
    "Clicks": 9,
    "Date": "/Date(1798329600000)/",
    "Impressions": 988
+  },
+  {
+   "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+   "Clicks": 11,
+   "Date": "/Date(1798416000000)/",
+   "Impressions": 1344
   }
  ],
  "pages": [
@@ -833,9 +833,9 @@
   {
    "key": "https://shop.freshcalendars.com/articles/fillable-advent-calendars",
    "clicks": 0,
-   "impressions": 22,
-   "posW": 175,
-   "position": 7.954545454545454,
+   "impressions": 21,
+   "posW": 168,
+   "position": 8,
    "ctr": 0
   },
   {
@@ -1135,14 +1135,6 @@
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/products/leuchtturm1917-daily-planner-2027-a5-dotted-black",
-   "clicks": 0,
-   "impressions": 6,
-   "posW": 41,
-   "position": 6.833333333333333,
-   "ctr": 0
-  },
-  {
    "key": "https://shop.freshcalendars.com/articles/cube-timers",
    "clicks": 0,
    "impressions": 6,
@@ -1199,6 +1191,14 @@
    "ctr": 0.4
   },
   {
+   "key": "https://shop.freshcalendars.com/categories/horse-calendars",
+   "clicks": 0,
+   "impressions": 5,
+   "posW": 30,
+   "position": 6,
+   "ctr": 0
+  },
+  {
    "key": "https://shop.freshcalendars.com/products/happy-new-year-2027-glitter-glasses-12-pairs-black-gold-silver",
    "clicks": 0,
    "impressions": 5,
@@ -1207,7 +1207,7 @@
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/products/harry-potter-2027-wall-calendar-12-x-12-in-moon-phases",
+   "key": "https://shop.freshcalendars.com/products/leuchtturm1917-daily-planner-2027-a5-dotted-black",
    "clicks": 0,
    "impressions": 5,
    "posW": 35,
@@ -1215,11 +1215,11 @@
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/categories/horse-calendars",
+   "key": "https://shop.freshcalendars.com/products/harry-potter-2027-wall-calendar-12-x-12-in-moon-phases",
    "clicks": 0,
    "impressions": 5,
-   "posW": 30,
-   "position": 6,
+   "posW": 35,
+   "position": 7,
    "ctr": 0
   },
   {
@@ -1271,19 +1271,19 @@
    "ctr": 0.25
   },
   {
-   "key": "https://shop.freshcalendars.com/articles/appointment-books-15-minute-slots",
-   "clicks": 0,
-   "impressions": 4,
-   "posW": 28,
-   "position": 7,
-   "ctr": 0
-  },
-  {
    "key": "https://shop.freshcalendars.com/products/2027-diary-page-a-day-daily-planner-2027-one-page-per-day",
    "clicks": 0,
    "impressions": 4,
    "posW": 14,
    "position": 3.5,
+   "ctr": 0
+  },
+  {
+   "key": "https://shop.freshcalendars.com/articles/appointment-books-15-minute-slots",
+   "clicks": 0,
+   "impressions": 4,
+   "posW": 28,
+   "position": 7,
    "ctr": 0
   },
   {
@@ -1293,6 +1293,14 @@
    "posW": 16,
    "position": 4,
    "ctr": 0.25
+  },
+  {
+   "key": "https://shop.freshcalendars.com/products/2027-desk-calendar-with-julian-dates-12-x-17-in-12-months",
+   "clicks": 0,
+   "impressions": 4,
+   "posW": 28,
+   "position": 7,
+   "ctr": 0
   },
   {
    "key": "https://shop.freshcalendars.com/products/desk-goose-advent-calendar-2026-7-inch-goose-24-days",
@@ -1311,28 +1319,12 @@
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/products/2027-desk-calendar-with-julian-dates-12-x-17-in-12-months",
-   "clicks": 0,
-   "impressions": 4,
-   "posW": 28,
-   "position": 7,
-   "ctr": 0
-  },
-  {
    "key": "https://shop.freshcalendars.com/products/daryl-dixon-2027-wall-calendar-16-months-12-x-12-closed",
    "clicks": 2,
    "impressions": 4,
    "posW": 23,
    "position": 5.75,
    "ctr": 0.5
-  },
-  {
-   "key": "https://shop.freshcalendars.com/products/gioxtra-2027-planner-notebook-spiral-140-pages-8-sticker-sheets",
-   "clicks": 1,
-   "impressions": 4,
-   "posW": 20,
-   "position": 5,
-   "ctr": 0.25
   },
   {
    "key": "https://shop.freshcalendars.com/products/bqqjdd-10-1-in-digital-calendar-32gb-ips-touchscreen-chore-chart",
@@ -1343,7 +1335,23 @@
    "ctr": 0.25
   },
   {
-   "key": "https://shop.freshcalendars.com/articles/skylight-calendar-vs-dragon-touch",
+   "key": "https://shop.freshcalendars.com/products/gioxtra-2027-planner-notebook-spiral-140-pages-8-sticker-sheets",
+   "clicks": 1,
+   "impressions": 4,
+   "posW": 20,
+   "position": 5,
+   "ctr": 0.25
+  },
+  {
+   "key": "https://shop.freshcalendars.com/products/2027-16-month-wall-calendar-11-8-x-11-8-in-sept-2026-to-dec-2027",
+   "clicks": 0,
+   "impressions": 4,
+   "posW": 20,
+   "position": 5,
+   "ctr": 0
+  },
+  {
+   "key": "https://shop.freshcalendars.com/categories/desk-pad-calendars",
    "clicks": 0,
    "impressions": 4,
    "posW": 24,
@@ -1359,15 +1367,7 @@
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/categories/two-year-monthly-planners",
-   "clicks": 0,
-   "impressions": 4,
-   "posW": 28,
-   "position": 7,
-   "ctr": 0
-  },
-  {
-   "key": "https://shop.freshcalendars.com/categories/desk-pad-calendars",
+   "key": "https://shop.freshcalendars.com/articles/skylight-calendar-vs-dragon-touch",
    "clicks": 0,
    "impressions": 4,
    "posW": 24,
@@ -1375,19 +1375,11 @@
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/products/2027-16-month-wall-calendar-11-8-x-11-8-in-sept-2026-to-dec-2027",
+   "key": "https://shop.freshcalendars.com/categories/two-year-monthly-planners",
    "clicks": 0,
    "impressions": 4,
-   "posW": 20,
-   "position": 5,
-   "ctr": 0
-  },
-  {
-   "key": "https://shop.freshcalendars.com/products/at-a-glance-2027-to-2028-pocket-monthly-planner-3-5-x-6-in",
-   "clicks": 0,
-   "impressions": 3,
-   "posW": 22,
-   "position": 7.333333333333333,
+   "posW": 28,
+   "position": 7,
    "ctr": 0
   },
   {
@@ -1503,14 +1495,6 @@
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/products/cadbury-dairy-milk-advent-calendar-christmas-90g",
-   "clicks": 0,
-   "impressions": 3,
-   "posW": 21,
-   "position": 7,
-   "ctr": 0
-  },
-  {
    "key": "https://shop.freshcalendars.com/products/blonbar-sunrise-alarm-clock-moon-lamp-10-sounds",
    "clicks": 0,
    "impressions": 3,
@@ -1524,6 +1508,14 @@
    "impressions": 3,
    "posW": 27,
    "position": 9,
+   "ctr": 0
+  },
+  {
+   "key": "https://shop.freshcalendars.com/products/cadbury-dairy-milk-advent-calendar-christmas-90g",
+   "clicks": 0,
+   "impressions": 3,
+   "posW": 21,
+   "position": 7,
    "ctr": 0
   },
   {
@@ -1548,6 +1540,14 @@
    "impressions": 2,
    "posW": 10,
    "position": 5,
+   "ctr": 0
+  },
+  {
+   "key": "https://shop.freshcalendars.com/products/at-a-glance-2027-to-2028-pocket-monthly-planner-3-5-x-6-in",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 12,
+   "position": 6,
    "ctr": 0
   },
   {
@@ -1591,14 +1591,6 @@
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/articles/best-calendar-year-planners",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 16,
-   "position": 8,
-   "ctr": 0
-  },
-  {
    "key": "https://shop.freshcalendars.com/categories/stationery-advent-calendars",
    "clicks": 0,
    "impressions": 2,
@@ -1607,11 +1599,11 @@
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/products/cozyla-neo-24-in-digital-calendar-voice-agent-dual-way-sync",
+   "key": "https://shop.freshcalendars.com/articles/best-calendar-year-planners",
    "clicks": 0,
    "impressions": 2,
-   "posW": 17,
-   "position": 8.5,
+   "posW": 16,
+   "position": 8,
    "ctr": 0
   },
   {
@@ -1623,27 +1615,11 @@
    "ctr": 1
   },
   {
-   "key": "https://shop.freshcalendars.com/products/2027-boxed-daily-calendar-6-18-x-5-43-in-jan-1-dec-31-simon-s-cat",
-   "clicks": 1,
-   "impressions": 2,
-   "posW": 4,
-   "position": 2,
-   "ctr": 0.5
-  },
-  {
    "key": "https://shop.freshcalendars.com/products/2027-desk-calendar-with-julian-dates-12-x-17-in-ruled-blocks",
    "clicks": 1,
    "impressions": 2,
    "posW": 10,
    "position": 5,
-   "ctr": 0.5
-  },
-  {
-   "key": "https://shop.freshcalendars.com/categories/calendars",
-   "clicks": 1,
-   "impressions": 2,
-   "posW": 2,
-   "position": 1,
    "ctr": 0.5
   },
   {
@@ -1655,23 +1631,31 @@
    "ctr": 0.5
   },
   {
-   "key": "https://shop.freshcalendars.com/products/bleach-2027-wall-calendar-month-to-view-29-5-x-29-5-cm",
+   "key": "https://shop.freshcalendars.com/categories/calendars",
+   "clicks": 1,
+   "impressions": 2,
+   "posW": 2,
+   "position": 1,
+   "ctr": 0.5
+  },
+  {
+   "key": "https://shop.freshcalendars.com/products/2027-boxed-daily-calendar-6-18-x-5-43-in-jan-1-dec-31-simon-s-cat",
+   "clicks": 1,
+   "impressions": 2,
+   "posW": 4,
+   "position": 2,
+   "ctr": 0.5
+  },
+  {
+   "key": "https://shop.freshcalendars.com/products/doug-the-pug-2027-wall-calendar-12-x-12-in-opens-to-12-x-24-in",
    "clicks": 0,
    "impressions": 2,
-   "posW": 14,
-   "position": 7,
+   "posW": 16,
+   "position": 8,
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/products/2027-weekly-flip-desk-calendar-7-x-5-5-in-pages-jan-to-dec-2027",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 6,
-   "position": 3,
-   "ctr": 0
-  },
-  {
-   "key": "https://shop.freshcalendars.com/products/viwoods-aipaper-mini-8-2-in-e-ink-tablet-with-pen-128gb",
+   "key": "https://shop.freshcalendars.com/products/hatsune-miku-mini-wall-calendar-2027-7-x-7-in-closed",
    "clicks": 0,
    "impressions": 2,
    "posW": 20,
@@ -1679,11 +1663,27 @@
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/categories/farm-and-tractor-calendars",
+   "key": "https://shop.freshcalendars.com/products/michael-jackson-2027-wall-calendar-month-to-view-29-5-x-29-5-cm",
    "clicks": 0,
    "impressions": 2,
-   "posW": 52,
-   "position": 26,
+   "posW": 16,
+   "position": 8,
+   "ctr": 0
+  },
+  {
+   "key": "https://shop.freshcalendars.com/articles/12-day-advent-calendars",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 86,
+   "position": 43,
+   "ctr": 0
+  },
+  {
+   "key": "https://shop.freshcalendars.com/products/bleach-2027-wall-calendar-month-to-view-29-5-x-29-5-cm",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 14,
+   "position": 7,
    "ctr": 0
   },
   {
@@ -1703,11 +1703,19 @@
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/articles/12-day-advent-calendars",
+   "key": "https://shop.freshcalendars.com/brands/wanderings",
    "clicks": 0,
    "impressions": 2,
-   "posW": 86,
-   "position": 43,
+   "posW": 14,
+   "position": 7,
+   "ctr": 0
+  },
+  {
+   "key": "https://shop.freshcalendars.com/products/2027-weekly-flip-desk-calendar-7-x-5-5-in-pages-jan-to-dec-2027",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 6,
+   "position": 3,
    "ctr": 0
   },
   {
@@ -1719,27 +1727,11 @@
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/products/tikvito-10-1-inch-wooden-frameo-photo-frame-800-1280-ips-touch",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 20,
-   "position": 10,
-   "ctr": 0
-  },
-  {
    "key": "https://shop.freshcalendars.com/products/eiho-electric-coffee-mug-warmer-8-temperatures-12h-timer",
    "clicks": 0,
    "impressions": 2,
    "posW": 10,
    "position": 5,
-   "ctr": 0
-  },
-  {
-   "key": "https://shop.freshcalendars.com/products/lemome-home-2027-desk-pad-calendar-22-x-17-in-12-months-floral",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 8,
-   "position": 4,
    "ctr": 0
   },
   {
@@ -1751,23 +1743,7 @@
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/brands/wanderings",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 14,
-   "position": 7,
-   "ctr": 0
-  },
-  {
-   "key": "https://shop.freshcalendars.com/products/michael-jackson-2027-wall-calendar-month-to-view-29-5-x-29-5-cm",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 16,
-   "position": 8,
-   "ctr": 0
-  },
-  {
-   "key": "https://shop.freshcalendars.com/products/hatsune-miku-mini-wall-calendar-2027-7-x-7-in-closed",
+   "key": "https://shop.freshcalendars.com/products/viwoods-aipaper-mini-8-2-in-e-ink-tablet-with-pen-128gb",
    "clicks": 0,
    "impressions": 2,
    "posW": 20,
@@ -1775,11 +1751,27 @@
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/products/doug-the-pug-2027-wall-calendar-12-x-12-in-opens-to-12-x-24-in",
+   "key": "https://shop.freshcalendars.com/products/lemome-home-2027-desk-pad-calendar-22-x-17-in-12-months-floral",
    "clicks": 0,
    "impressions": 2,
-   "posW": 16,
-   "position": 8,
+   "posW": 8,
+   "position": 4,
+   "ctr": 0
+  },
+  {
+   "key": "https://shop.freshcalendars.com/categories/farm-and-tractor-calendars",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 52,
+   "position": 26,
+   "ctr": 0
+  },
+  {
+   "key": "https://shop.freshcalendars.com/products/tikvito-10-1-inch-wooden-frameo-photo-frame-800-1280-ips-touch",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 20,
+   "position": 10,
    "ctr": 0
   },
   {
@@ -1791,14 +1783,6 @@
    "ctr": 1
   },
   {
-   "key": "https://shop.freshcalendars.com/products/xerox-documate-6460-duplex-scanner-65-ppm-120-page-feeder-pc",
-   "clicks": 1,
-   "impressions": 2,
-   "posW": 8,
-   "position": 4,
-   "ctr": 0.5
-  },
-  {
    "key": "https://shop.freshcalendars.com/products/golf-advent-calendar-2026-24-blind-box-days-of-gear",
    "clicks": 1,
    "impressions": 2,
@@ -1807,19 +1791,27 @@
    "ctr": 0.5
   },
   {
-   "key": "https://shop.freshcalendars.com/articles/best-a5-planners",
-   "clicks": 1,
-   "impressions": 2,
-   "posW": 2,
-   "position": 1,
-   "ctr": 0.5
-  },
-  {
    "key": "https://shop.freshcalendars.com/products/rock-music-advent-calendar-2026-24-day-collectibles",
    "clicks": 1,
    "impressions": 2,
    "posW": 16,
    "position": 8,
+   "ctr": 0.5
+  },
+  {
+   "key": "https://shop.freshcalendars.com/products/xerox-documate-6460-duplex-scanner-65-ppm-120-page-feeder-pc",
+   "clicks": 1,
+   "impressions": 2,
+   "posW": 8,
+   "position": 4,
+   "ctr": 0.5
+  },
+  {
+   "key": "https://shop.freshcalendars.com/articles/best-a5-planners",
+   "clicks": 1,
+   "impressions": 2,
+   "posW": 2,
+   "position": 1,
    "ctr": 0.5
   },
   {
@@ -1839,51 +1831,11 @@
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/categories/chinese-calendars-2027",
+   "key": "https://shop.freshcalendars.com/products/2027-magnetic-fridge-calendar-8-5-x-11-in-jan-2027-to-jun-2028",
    "clicks": 0,
    "impressions": 2,
-   "posW": 12,
-   "position": 6,
-   "ctr": 0
-  },
-  {
-   "key": "https://shop.freshcalendars.com/products/nespresso-coffee-advent-calendar-2026-24-original-pods",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 40,
-   "position": 20,
-   "ctr": 0
-  },
-  {
-   "key": "https://shop.freshcalendars.com/products/blackview-10-1-in-digital-calendar-touchscreen-family-hub",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 10,
-   "position": 5,
-   "ctr": 0
-  },
-  {
-   "key": "https://shop.freshcalendars.com/products/mostrust-digital-countdown-clock-1999-days-magnetic-back",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 10,
-   "position": 5,
-   "ctr": 0
-  },
-  {
-   "key": "https://shop.freshcalendars.com/products/harry-potter-2026-beauty-advent-calendar-24-days",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 12,
-   "position": 6,
-   "ctr": 0
-  },
-  {
-   "key": "https://shop.freshcalendars.com/categories/desk-calendars",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 8,
-   "position": 4,
+   "posW": 14,
+   "position": 7,
    "ctr": 0
   },
   {
@@ -1895,11 +1847,35 @@
    "ctr": 0
   },
   {
+   "key": "https://shop.freshcalendars.com/products/nespresso-coffee-advent-calendar-2026-24-original-pods",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 40,
+   "position": 20,
+   "ctr": 0
+  },
+  {
+   "key": "https://shop.freshcalendars.com/all-products/327",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 20,
+   "position": 10,
+   "ctr": 0
+  },
+  {
    "key": "https://shop.freshcalendars.com/products/cozyla-32-in-digital-calendar-rolling-stand-no-subscription",
    "clicks": 0,
    "impressions": 2,
    "posW": 12,
    "position": 6,
+   "ctr": 0
+  },
+  {
+   "key": "https://shop.freshcalendars.com/products/svantto-st425-thermal-label-printer-4x6-bluetooth-4-0",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 10,
+   "position": 5,
    "ctr": 0
   },
   {
@@ -1927,14 +1903,6 @@
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/products/svantto-st425-thermal-label-printer-4x6-bluetooth-4-0",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 10,
-   "position": 5,
-   "ctr": 0
-  },
-  {
    "key": "https://shop.freshcalendars.com/categories/beach-and-ocean-calendars",
    "clicks": 0,
    "impressions": 2,
@@ -1943,11 +1911,27 @@
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/products/2027-daily-planner-a5-one-page-per-day-hourly-8am-8pm-poprun",
+   "key": "https://shop.freshcalendars.com/categories/fishing-and-hunting-calendars",
    "clicks": 0,
    "impressions": 2,
-   "posW": 16,
-   "position": 8,
+   "posW": 18,
+   "position": 9,
+   "ctr": 0
+  },
+  {
+   "key": "https://shop.freshcalendars.com/products/blackview-10-1-in-digital-calendar-touchscreen-family-hub",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 10,
+   "position": 5,
+   "ctr": 0
+  },
+  {
+   "key": "https://shop.freshcalendars.com/categories/chinese-calendars-2027",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 12,
+   "position": 6,
    "ctr": 0
   },
   {
@@ -1959,11 +1943,27 @@
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/all-products/327",
+   "key": "https://shop.freshcalendars.com/products/mostrust-digital-countdown-clock-1999-days-magnetic-back",
    "clicks": 0,
    "impressions": 2,
-   "posW": 20,
-   "position": 10,
+   "posW": 10,
+   "position": 5,
+   "ctr": 0
+  },
+  {
+   "key": "https://shop.freshcalendars.com/products/harry-potter-2026-beauty-advent-calendar-24-days",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 12,
+   "position": 6,
+   "ctr": 0
+  },
+  {
+   "key": "https://shop.freshcalendars.com/categories/desk-calendars",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 8,
+   "position": 4,
    "ctr": 0
   },
   {
@@ -1975,19 +1975,11 @@
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/products/2027-magnetic-fridge-calendar-8-5-x-11-in-jan-2027-to-jun-2028",
+   "key": "https://shop.freshcalendars.com/products/2027-daily-planner-a5-one-page-per-day-hourly-8am-8pm-poprun",
    "clicks": 0,
    "impressions": 2,
-   "posW": 14,
-   "position": 7,
-   "ctr": 0
-  },
-  {
-   "key": "https://shop.freshcalendars.com/categories/fishing-and-hunting-calendars",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 18,
-   "position": 9,
+   "posW": 16,
+   "position": 8,
    "ctr": 0
   },
   {
@@ -2007,11 +1999,11 @@
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/products/peanuts-snoopy-chocolate-advent-calendar-12-days",
+   "key": "https://shop.freshcalendars.com/products/appointment-book-2027-8-5-x-11-2027-appointment-book-2027-planner",
    "clicks": 1,
    "impressions": 1,
-   "posW": 4,
-   "position": 4,
+   "posW": 1,
+   "position": 1,
    "ctr": 1
   },
   {
@@ -2023,28 +2015,12 @@
    "ctr": 1
   },
   {
-   "key": "https://shop.freshcalendars.com/products/appointment-book-2027-8-5-x-11-2027-appointment-book-2027-planner",
+   "key": "https://shop.freshcalendars.com/products/peanuts-snoopy-chocolate-advent-calendar-12-days",
    "clicks": 1,
    "impressions": 1,
-   "posW": 1,
-   "position": 1,
+   "posW": 4,
+   "position": 4,
    "ctr": 1
-  },
-  {
-   "key": "https://shop.freshcalendars.com/articles/disney-advent-calendars",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 1,
-   "position": 1,
-   "ctr": 0
-  },
-  {
-   "key": "https://shop.freshcalendars.com/products/harry-potter-advent-calendar-2026-24-window-suitcase",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 3,
-   "position": 3,
-   "ctr": 0
   },
   {
    "key": "https://shop.freshcalendars.com/articles/stationery-advent-calendars",
@@ -2063,19 +2039,27 @@
    "ctr": 0
   },
   {
+   "key": "https://shop.freshcalendars.com/articles/disney-advent-calendars",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 1,
+   "position": 1,
+   "ctr": 0
+  },
+  {
+   "key": "https://shop.freshcalendars.com/products/2027-daily-affirmations-desk-calendar-tear-off-inspirational-calendar",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 8,
+   "position": 8,
+   "ctr": 0
+  },
+  {
    "key": "https://shop.freshcalendars.com/products/walkers-2026-shortbread-advent-calendar-24-count-10-4-oz",
    "clicks": 0,
    "impressions": 1,
    "posW": 10,
    "position": 10,
-   "ctr": 0
-  },
-  {
-   "key": "https://shop.freshcalendars.com/articles/wall-calendar-vs-desk-calendar",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 5,
-   "position": 5,
    "ctr": 0
   },
   {
@@ -2095,22 +2079,6 @@
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/products/zebra-wkt7-35c-highlighter-mildliner-35-color-set",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 8,
-   "position": 8,
-   "ctr": 0
-  },
-  {
-   "key": "https://shop.freshcalendars.com/products/malden-grandkids-make-life-grand-8-opening-collage-frame",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 7,
-   "position": 7,
-   "ctr": 0
-  },
-  {
    "key": "https://shop.freshcalendars.com/products/coppery-brain-teaser-advent-calendar-2026-24-puzzles",
    "clicks": 0,
    "impressions": 1,
@@ -2119,11 +2087,19 @@
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/products/vending-machine-advent-calendar-2026-24-egg-3d-animals",
+   "key": "https://shop.freshcalendars.com/articles/wall-calendar-vs-desk-calendar",
    "clicks": 0,
    "impressions": 1,
-   "posW": 9,
-   "position": 9,
+   "posW": 5,
+   "position": 5,
+   "ctr": 0
+  },
+  {
+   "key": "https://shop.freshcalendars.com/products/taja-budget-planner-undated-budget-book-with-expense-tracker-6-9-x-9-9",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 3,
+   "position": 3,
    "ctr": 0
   },
   {
@@ -2132,6 +2108,14 @@
    "impressions": 1,
    "posW": 5,
    "position": 5,
+   "ctr": 0
+  },
+  {
+   "key": "https://shop.freshcalendars.com/products/vending-machine-advent-calendar-2026-24-egg-3d-animals",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 9,
+   "position": 9,
    "ctr": 0
   },
   {
@@ -2151,19 +2135,19 @@
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/products/taja-budget-planner-undated-budget-book-with-expense-tracker-6-9-x-9-9",
+   "key": "https://shop.freshcalendars.com/products/malden-grandkids-make-life-grand-8-opening-collage-frame",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 7,
+   "position": 7,
+   "ctr": 0
+  },
+  {
+   "key": "https://shop.freshcalendars.com/products/harry-potter-advent-calendar-2026-24-window-suitcase",
    "clicks": 0,
    "impressions": 1,
    "posW": 3,
    "position": 3,
-   "ctr": 0
-  },
-  {
-   "key": "https://shop.freshcalendars.com/products/2027-daily-affirmations-desk-calendar-tear-off-inspirational-calendar",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 8,
-   "position": 8,
    "ctr": 0
   },
   {
@@ -2172,6 +2156,22 @@
    "impressions": 1,
    "posW": 6,
    "position": 6,
+   "ctr": 0
+  },
+  {
+   "key": "https://shop.freshcalendars.com/products/cozyla-neo-24-in-digital-calendar-voice-agent-dual-way-sync",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 10,
+   "position": 10,
+   "ctr": 0
+  },
+  {
+   "key": "https://shop.freshcalendars.com/products/zebra-wkt7-35c-highlighter-mildliner-35-color-set",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 8,
+   "position": 8,
    "ctr": 0
   },
   {
@@ -2207,6 +2207,22 @@
    "ctr": 1
   },
   {
+   "key": "https://shop.freshcalendars.com/categories/hardcover-planners",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 3,
+   "position": 3,
+   "ctr": 0
+  },
+  {
+   "key": "https://shop.freshcalendars.com/products/princess-advent-calendar-2026-24-dolls-24-days",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 8,
+   "position": 8,
+   "ctr": 0
+  },
+  {
    "key": "https://shop.freshcalendars.com/products/2027-2028-wall-calendar-18-months-jan-2027-jun-2028-14-5-x-11-4-in",
    "clicks": 0,
    "impressions": 1,
@@ -2215,11 +2231,35 @@
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/products/penstar-enote-2-10-3-in-e-ink-tablet-128gb-6500mah",
+   "key": "https://shop.freshcalendars.com/products/lonely-oak-2027-leather-planner-a4-10-54-x-7-9-in-12-months",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 6,
+   "position": 6,
+   "ctr": 0
+  },
+  {
+   "key": "https://shop.freshcalendars.com/products/ultra-white-glass-whiteboard-48-x-36-in-magnetic-frameless",
    "clicks": 0,
    "impressions": 1,
    "posW": 8,
    "position": 8,
+   "ctr": 0
+  },
+  {
+   "key": "https://shop.freshcalendars.com/products/blue-sky-2027-monthly-wall-calendar-11x8-75-lindley",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 6,
+   "position": 6,
+   "ctr": 0
+  },
+  {
+   "key": "https://shop.freshcalendars.com/products/apolosign-27-in-digital-calendar-teak-no-subscription-dual-mode",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 3,
+   "position": 3,
    "ctr": 0
   },
   {
@@ -2231,19 +2271,11 @@
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/articles/brave-elk-daily-planner-review",
+   "key": "https://shop.freshcalendars.com/articles/dragon-touch-digital-calendar-alternatives",
    "clicks": 0,
    "impressions": 1,
-   "posW": 8,
-   "position": 8,
-   "ctr": 0
-  },
-  {
-   "key": "https://shop.freshcalendars.com/products/2027-family-wall-calendar-5-columns-30-5-x-30-5-cm-pockets",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 7,
-   "position": 7,
+   "posW": 1,
+   "position": 1,
    "ctr": 0
   },
   {
@@ -2263,59 +2295,11 @@
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/products/acotar-velaris-2027-weekly-planner-9-x-7-in-hardcover",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 10,
-   "position": 10,
-   "ctr": 0
-  },
-  {
    "key": "https://shop.freshcalendars.com/products/the-police-2027-wall-calendar-12-months-12x18-paper-usa-made",
    "clicks": 0,
    "impressions": 1,
    "posW": 5,
    "position": 5,
-   "ctr": 0
-  },
-  {
-   "key": "https://shop.freshcalendars.com/products/cadbury-heroes-advent-calendar-chocolate-230-g",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 3,
-   "position": 3,
-   "ctr": 0
-  },
-  {
-   "key": "https://shop.freshcalendars.com/articles/how-to-use-a-daily-planner",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 5,
-   "position": 5,
-   "ctr": 0
-  },
-  {
-   "key": "https://shop.freshcalendars.com/products/michigan-lighthouses-2027-wall-calendar-13-months-12-x-12-in",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 8,
-   "position": 8,
-   "ctr": 0
-  },
-  {
-   "key": "https://shop.freshcalendars.com/products/2027-wall-calendar-ruled-blocks-14-8-x-11-4-in-twin-wire-floral",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 8,
-   "position": 8,
-   "ctr": 0
-  },
-  {
-   "key": "https://shop.freshcalendars.com/products/cranbury-8x6-standing-desk-calendar-2027-jan-dec-234-stickers",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 10,
-   "position": 10,
    "ctr": 0
   },
   {
@@ -2327,6 +2311,22 @@
    "ctr": 0
   },
   {
+   "key": "https://shop.freshcalendars.com/products/michigan-lighthouses-2027-wall-calendar-13-months-12-x-12-in",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 8,
+   "position": 8,
+   "ctr": 0
+  },
+  {
+   "key": "https://shop.freshcalendars.com/products/cars-advent-calendar-2026-24-days-of-alloy-vehicles",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 9,
+   "position": 9,
+   "ctr": 0
+  },
+  {
    "key": "https://shop.freshcalendars.com/products/mattel-jurassic-world-chaos-theory-advent-calendar-with-24-days",
    "clicks": 0,
    "impressions": 1,
@@ -2335,15 +2335,15 @@
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/products/2027-italia-easel-desk-calendar-6-x-6-5-in-jan-dec-cavallini",
+   "key": "https://shop.freshcalendars.com/products/nativity-advent-calendar-2026-poster-and-24-stickers",
    "clicks": 0,
    "impressions": 1,
-   "posW": 3,
-   "position": 3,
+   "posW": 5,
+   "position": 5,
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/products/princess-advent-calendar-2026-24-dolls-24-days",
+   "key": "https://shop.freshcalendars.com/products/2027-wall-calendar-ruled-blocks-14-8-x-11-4-in-twin-wire-floral",
    "clicks": 0,
    "impressions": 1,
    "posW": 8,
@@ -2351,7 +2351,23 @@
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/articles/dragon-touch-digital-calendar-alternatives",
+   "key": "https://shop.freshcalendars.com/products/cadbury-heroes-advent-calendar-chocolate-230-g",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 3,
+   "position": 3,
+   "ctr": 0
+  },
+  {
+   "key": "https://shop.freshcalendars.com/products/2027-desk-calendar-17-x-11-in-tear-off-pad-jan-2027-to-jan-2028",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 4,
+   "position": 4,
+   "ctr": 0
+  },
+  {
+   "key": "https://shop.freshcalendars.com/products/new-year-s-eve-2027-party-favor-kit-hats-horns-leis-16-glasses",
    "clicks": 0,
    "impressions": 1,
    "posW": 1,
@@ -2359,15 +2375,15 @@
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/articles/best-teacher-planners",
+   "key": "https://shop.freshcalendars.com/products/cavallini-2027-dogs-easel-desk-calendar-6-x-6-5-in-12-months",
    "clicks": 1,
    "impressions": 1,
-   "posW": 1,
-   "position": 1,
+   "posW": 2,
+   "position": 2,
    "ctr": 1
   },
   {
-   "key": "https://shop.freshcalendars.com/articles/10-inch-digital-calendars-no-subscription",
+   "key": "https://shop.freshcalendars.com/products/lehwey-21-5-inch-digital-calendar-no-subscription-64gb-frame",
    "clicks": 1,
    "impressions": 1,
    "posW": 3,
@@ -2383,23 +2399,23 @@
    "ctr": 1
   },
   {
-   "key": "https://shop.freshcalendars.com/products/willow-creek-press-knock-knock-2027-box-calendar-5-4-x-6-2-in",
+   "key": "https://shop.freshcalendars.com/articles/10-inch-digital-calendars-no-subscription",
    "clicks": 1,
    "impressions": 1,
-   "posW": 4,
-   "position": 4,
+   "posW": 3,
+   "position": 3,
    "ctr": 1
   },
   {
-   "key": "https://shop.freshcalendars.com/products/apolosign-21-5-in-digital-wall-calendar-dual-mode-no-subscription",
+   "key": "https://shop.freshcalendars.com/articles/best-teacher-planners",
    "clicks": 1,
    "impressions": 1,
-   "posW": 6,
-   "position": 6,
+   "posW": 1,
+   "position": 1,
    "ctr": 1
   },
   {
-   "key": "https://shop.freshcalendars.com/products/lehwey-21-5-inch-digital-calendar-no-subscription-64gb-frame",
+   "key": "https://shop.freshcalendars.com/products/catch-co-mystery-tackle-box-12-days-of-fishmas-2026-lures",
    "clicks": 1,
    "impressions": 1,
    "posW": 3,
@@ -2415,20 +2431,52 @@
    "ctr": 1
   },
   {
-   "key": "https://shop.freshcalendars.com/products/cavallini-2027-dogs-easel-desk-calendar-6-x-6-5-in-12-months",
+   "key": "https://shop.freshcalendars.com/products/apolosign-21-5-in-digital-wall-calendar-dual-mode-no-subscription",
    "clicks": 1,
    "impressions": 1,
-   "posW": 2,
-   "position": 2,
+   "posW": 6,
+   "position": 6,
    "ctr": 1
   },
   {
-   "key": "https://shop.freshcalendars.com/products/catch-co-mystery-tackle-box-12-days-of-fishmas-2026-lures",
+   "key": "https://shop.freshcalendars.com/products/willow-creek-press-knock-knock-2027-box-calendar-5-4-x-6-2-in",
    "clicks": 1,
    "impressions": 1,
-   "posW": 3,
-   "position": 3,
+   "posW": 4,
+   "position": 4,
    "ctr": 1
+  },
+  {
+   "key": "https://shop.freshcalendars.com/products/queen-2027-wall-calendar-16-months-29-5-x-29-5-cm-square",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 10,
+   "position": 10,
+   "ctr": 0
+  },
+  {
+   "key": "https://shop.freshcalendars.com/products/video-game-advent-calendar-2026-24-days-of-gaming-toys",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 9,
+   "position": 9,
+   "ctr": 0
+  },
+  {
+   "key": "https://shop.freshcalendars.com/products/sakura-pigma-micron-fineliner-pens-005-tip-assorted-colors-8-count",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 5,
+   "position": 5,
+   "ctr": 0
+  },
+  {
+   "key": "https://shop.freshcalendars.com/products/rubypop-christmas-train-advent-calendar-2026-770-pieces",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 4,
+   "position": 4,
+   "ctr": 0
   },
   {
    "key": "https://shop.freshcalendars.com/products/2027-2028-three-month-wall-calendar-jan-2027-to-dec-2028-artfan",
@@ -2447,7 +2495,23 @@
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/products/skyrhyme-15-6-inch-frameo-wifi-digital-picture-frame-32gb",
+   "key": "https://shop.freshcalendars.com/products/dan-da-dan-2027-wall-calendar-month-to-view-29-5-x-29-5-cm",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 7,
+   "position": 7,
+   "ctr": 0
+  },
+  {
+   "key": "https://shop.freshcalendars.com/products/national-parks-through-van-goghs-eyes-2027-calendar-16-month",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 7,
+   "position": 7,
+   "ctr": 0
+  },
+  {
+   "key": "https://shop.freshcalendars.com/products/sunee-magnetic-fridge-calendar-oct-2026-mar-2028-13-5-x-11-5-in",
    "clicks": 0,
    "impressions": 1,
    "posW": 4,
@@ -2455,27 +2519,11 @@
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/products/kate-spade-new-york-2027-enchanted-dot-desk-calendar-3-75-x-4-75-in",
+   "key": "https://shop.freshcalendars.com/products/beach-desk-calendar-2027-12-months-4-x-6-inch-cards-wood-stand",
    "clicks": 0,
    "impressions": 1,
    "posW": 10,
    "position": 10,
-   "ctr": 0
-  },
-  {
-   "key": "https://shop.freshcalendars.com/products/sakura-pigma-micron-fineliner-pens-005-tip-assorted-colors-8-count",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 5,
-   "position": 5,
-   "ctr": 0
-  },
-  {
-   "key": "https://shop.freshcalendars.com/categories/crystal-and-gemstone-advent-calendars",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 6,
-   "position": 6,
    "ctr": 0
   },
   {
@@ -2487,23 +2535,15 @@
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/products/queen-2027-wall-calendar-16-months-29-5-x-29-5-cm-square",
+   "key": "https://shop.freshcalendars.com/products/bullet-dotted-journal-dot-grid-notebook-bleedproof-120gsm-hardcover",
    "clicks": 0,
    "impressions": 1,
-   "posW": 10,
-   "position": 10,
+   "posW": 6,
+   "position": 6,
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/categories/pet-advent-calendars",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 8,
-   "position": 8,
-   "ctr": 0
-  },
-  {
-   "key": "https://shop.freshcalendars.com/products/tralt-mesh-office-chair-330-lbs-19-7-in-seat-flip-up-armrests",
+   "key": "https://shop.freshcalendars.com/articles/dotted-vs-grid-notebook",
    "clicks": 0,
    "impressions": 1,
    "posW": 5,
@@ -2511,7 +2551,7 @@
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/products/dan-da-dan-2027-wall-calendar-month-to-view-29-5-x-29-5-cm",
+   "key": "https://shop.freshcalendars.com/products/beach-2027-wall-calendar-12-months-12-x-24-in-open-coastal-photos",
    "clicks": 0,
    "impressions": 1,
    "posW": 7,
@@ -2519,7 +2559,7 @@
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/products/nomadcraftsco-vintage-leather-journal",
+   "key": "https://shop.freshcalendars.com/products/bluey-advent-calendar-2026-24-windows-3-figures-and-a-tree",
    "clicks": 0,
    "impressions": 1,
    "posW": 9,
@@ -2527,19 +2567,11 @@
    "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/articles/best-boxed-christmas-cards",
+   "key": "https://shop.freshcalendars.com/categories/crystal-and-gemstone-advent-calendars",
    "clicks": 0,
    "impressions": 1,
-   "posW": 8,
-   "position": 8,
-   "ctr": 0
-  },
-  {
-   "key": "https://shop.freshcalendars.com/products/apveelveer-ave-v5-15-6-in-frameo-wifi-frame-32gb-94-srgb",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 8,
-   "position": 8,
+   "posW": 6,
+   "position": 6,
    "ctr": 0
   }
  ],
@@ -2761,14 +2793,6 @@
    "ctr": 0
   },
   {
-   "key": "golden retriever 2027 calendar",
-   "clicks": 0,
-   "impressions": 5,
-   "posW": 40,
-   "position": 8,
-   "ctr": 0
-  },
-  {
    "key": "pocket calendar 2027",
    "clicks": 0,
    "impressions": 5,
@@ -2777,15 +2801,23 @@
    "ctr": 0
   },
   {
-   "key": "wall calendar lang calendars 2027",
+   "key": "golden retriever 2027 calendar",
    "clicks": 0,
    "impressions": 5,
-   "posW": 45,
-   "position": 9,
+   "posW": 40,
+   "position": 8,
    "ctr": 0
   },
   {
-   "key": "lang puppy 2027",
+   "key": "2027 french language wall calendar",
+   "clicks": 0,
+   "impressions": 5,
+   "posW": 405,
+   "position": 81,
+   "ctr": 0
+  },
+  {
+   "key": "wall calendar lang calendars 2027",
    "clicks": 0,
    "impressions": 5,
    "posW": 45,
@@ -2801,19 +2833,11 @@
    "ctr": 0
   },
   {
-   "key": "2027 french language wall calendar",
+   "key": "lang puppy 2027",
    "clicks": 0,
    "impressions": 5,
-   "posW": 405,
-   "position": 81,
-   "ctr": 0
-  },
-  {
-   "key": "freshcalendars weekly",
-   "clicks": 0,
-   "impressions": 4,
-   "posW": 16,
-   "position": 4,
+   "posW": 45,
+   "position": 9,
    "ctr": 0
   },
   {
@@ -2833,20 +2857,20 @@
    "ctr": 0
   },
   {
+   "key": "freshcalendars weekly",
+   "clicks": 0,
+   "impressions": 4,
+   "posW": 16,
+   "position": 4,
+   "ctr": 0
+  },
+  {
    "key": "https://shop.freshcalendars.com/products/ensight-2027-appointment-book-15-minute-slots-8-5-x-11-in-floral",
    "clicks": 2,
    "impressions": 4,
    "posW": 8,
    "position": 2,
    "ctr": 0.5
-  },
-  {
-   "key": "harry potter hogwarts 24 day premium advent calendar",
-   "clicks": 0,
-   "impressions": 4,
-   "posW": 40,
-   "position": 10,
-   "ctr": 0
   },
   {
    "key": "advent calendar journal set",
@@ -2865,6 +2889,14 @@
    "ctr": 0
   },
   {
+   "key": "harry potter hogwarts 24 day premium advent calendar",
+   "clicks": 0,
+   "impressions": 4,
+   "posW": 40,
+   "position": 10,
+   "ctr": 0
+  },
+  {
    "key": "https://shop.freshcalendars.com/categories/calendars",
    "clicks": 2,
    "impressions": 4,
@@ -2873,7 +2905,7 @@
    "ctr": 0.5
   },
   {
-   "key": "https://shop.freshcalendars.com/products/2027-mini-hawaii-wall-calendar-7-x-7-rick-sharp-art",
+   "key": "https://shop.freshcalendars.com/articles/digital-calendars-with-google-calendar-sync",
    "clicks": 1,
    "impressions": 4,
    "posW": 8,
@@ -2881,7 +2913,7 @@
    "ctr": 0.25
   },
   {
-   "key": "https://shop.freshcalendars.com/articles/digital-calendars-with-google-calendar-sync",
+   "key": "https://shop.freshcalendars.com/products/2027-mini-hawaii-wall-calendar-7-x-7-rick-sharp-art",
    "clicks": 1,
    "impressions": 4,
    "posW": 8,
@@ -2905,6 +2937,14 @@
    "ctr": 0
   },
   {
+   "key": "golf advent calendar 2026 24 days of golf explained in detail",
+   "clicks": 1,
+   "impressions": 4,
+   "posW": 16,
+   "position": 4,
+   "ctr": 0.25
+  },
+  {
    "key": "bqqjdd calendar sale 10\"",
    "clicks": 1,
    "impressions": 4,
@@ -2919,30 +2959,6 @@
    "posW": 8,
    "position": 2,
    "ctr": 0.25
-  },
-  {
-   "key": "golf advent calendar 2026 24 days of golf explained in detail",
-   "clicks": 1,
-   "impressions": 4,
-   "posW": 16,
-   "position": 4,
-   "ctr": 0.25
-  },
-  {
-   "key": "sodaboll calendar",
-   "clicks": 0,
-   "impressions": 4,
-   "posW": 24,
-   "position": 6,
-   "ctr": 0
-  },
-  {
-   "key": "advent calendar alpine village fire answers",
-   "clicks": 0,
-   "impressions": 4,
-   "posW": 8,
-   "position": 2,
-   "ctr": 0
   },
   {
    "key": "quotes calendar 2027",
@@ -2961,35 +2977,19 @@
    "ctr": 0
   },
   {
-   "key": "empty advent calendars to fill",
+   "key": "advent calendar alpine village fire answers",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 4,
+   "posW": 8,
+   "position": 2,
+   "ctr": 0
+  },
+  {
+   "key": "sodaboll calendar",
+   "clicks": 0,
+   "impressions": 4,
    "posW": 24,
-   "position": 8,
-   "ctr": 0
-  },
-  {
-   "key": "squishy advent calendar 2026",
-   "clicks": 0,
-   "impressions": 3,
-   "posW": 21,
-   "position": 7,
-   "ctr": 0
-  },
-  {
-   "key": "wall touch digital calendar",
-   "clicks": 0,
-   "impressions": 3,
-   "posW": 27,
-   "position": 9,
-   "ctr": 0
-  },
-  {
-   "key": "national geographic dig out calendar",
-   "clicks": 0,
-   "impressions": 3,
-   "posW": 12,
-   "position": 4,
+   "position": 6,
    "ctr": 0
   },
   {
@@ -3009,11 +3009,35 @@
    "ctr": 0
   },
   {
-   "key": "barkbox advent calendar 2026",
+   "key": "empty advent calendars to fill",
    "clicks": 0,
    "impressions": 3,
-   "posW": 16,
-   "position": 5.333333333333333,
+   "posW": 24,
+   "position": 8,
+   "ctr": 0
+  },
+  {
+   "key": "national geographic dig out calendar",
+   "clicks": 0,
+   "impressions": 3,
+   "posW": 12,
+   "position": 4,
+   "ctr": 0
+  },
+  {
+   "key": "wall touch digital calendar",
+   "clicks": 0,
+   "impressions": 3,
+   "posW": 27,
+   "position": 9,
+   "ctr": 0
+  },
+  {
+   "key": "squishy advent calendar 2026",
+   "clicks": 0,
+   "impressions": 3,
+   "posW": 21,
+   "position": 7,
    "ctr": 0
   },
   {
@@ -3025,15 +3049,15 @@
    "ctr": 0.3333333333333333
   },
   {
-   "key": "3d pronter drlagon aldvent calendar",
+   "key": "dragon touch digital calendar 27in",
    "clicks": 0,
    "impressions": 3,
-   "posW": 21,
-   "position": 7,
+   "posW": 24,
+   "position": 8,
    "ctr": 0
   },
   {
-   "key": "hongchi digital calendar model cr10",
+   "key": "3d pronter drlagon aldvent calendar",
    "clicks": 0,
    "impressions": 3,
    "posW": 21,
@@ -3049,11 +3073,11 @@
    "ctr": 0
   },
   {
-   "key": "dragon touch digital calendar 27in",
+   "key": "hongchi digital calendar model cr10",
    "clicks": 0,
    "impressions": 3,
-   "posW": 24,
-   "position": 8,
+   "posW": 21,
+   "position": 7,
    "ctr": 0
   },
   {
@@ -3065,6 +3089,14 @@
    "ctr": 0.3333333333333333
   },
   {
+   "key": "desk goose advent calendar",
+   "clicks": 0,
+   "impressions": 3,
+   "posW": 18,
+   "position": 6,
+   "ctr": 0
+  },
+  {
    "key": "amazon.com wall calendar 2027-2028",
    "clicks": 0,
    "impressions": 3,
@@ -3073,19 +3105,11 @@
    "ctr": 0
   },
   {
-   "key": "2027 new year's eve party supplies",
+   "key": "dodgy knock off micro lego advent calendars 2026",
    "clicks": 0,
    "impressions": 3,
-   "posW": 12,
-   "position": 4,
-   "ctr": 0
-  },
-  {
-   "key": "dandadan aesthetic calendar 2027",
-   "clicks": 0,
-   "impressions": 3,
-   "posW": 21,
-   "position": 7,
+   "posW": 6,
+   "position": 2,
    "ctr": 0
   },
   {
@@ -3094,6 +3118,14 @@
    "impressions": 3,
    "posW": 24,
    "position": 8,
+   "ctr": 0
+  },
+  {
+   "key": "dandadan aesthetic calendar 2027",
+   "clicks": 0,
+   "impressions": 3,
+   "posW": 21,
+   "position": 7,
    "ctr": 0
   },
   {
@@ -3113,19 +3145,11 @@
    "ctr": 0
   },
   {
-   "key": "dodgy knock off micro lego advent calendars 2026",
+   "key": "2027 new year's eve party supplies",
    "clicks": 0,
    "impressions": 3,
-   "posW": 6,
-   "position": 2,
-   "ctr": 0
-  },
-  {
-   "key": "desk goose advent calendar",
-   "clicks": 0,
-   "impressions": 3,
-   "posW": 18,
-   "position": 6,
+   "posW": 12,
+   "position": 4,
    "ctr": 0
   },
   {
@@ -3137,35 +3161,11 @@
    "ctr": 0.3333333333333333
   },
   {
-   "key": "advent calendar alpine village fire solution",
-   "clicks": 0,
-   "impressions": 3,
-   "posW": 15,
-   "position": 5,
-   "ctr": 0
-  },
-  {
-   "key": "dr.doom desk calendar",
-   "clicks": 0,
-   "impressions": 3,
-   "posW": 18,
-   "position": 6,
-   "ctr": 0
-  },
-  {
    "key": "potter collector advent calendar 2026",
    "clicks": 0,
    "impressions": 3,
    "posW": 27,
    "position": 9,
-   "ctr": 0
-  },
-  {
-   "key": "cloka dig pic frame",
-   "clicks": 0,
-   "impressions": 3,
-   "posW": 9,
-   "position": 3,
    "ctr": 0
   },
   {
@@ -3177,12 +3177,28 @@
    "ctr": 0
   },
   {
-   "key": "best daily only planners",
-   "clicks": 1,
-   "impressions": 2,
-   "posW": 6,
+   "key": "dr.doom desk calendar",
+   "clicks": 0,
+   "impressions": 3,
+   "posW": 18,
+   "position": 6,
+   "ctr": 0
+  },
+  {
+   "key": "cloka dig pic frame",
+   "clicks": 0,
+   "impressions": 3,
+   "posW": 9,
    "position": 3,
-   "ctr": 0.5
+   "ctr": 0
+  },
+  {
+   "key": "advent calendar alpine village fire solution",
+   "clicks": 0,
+   "impressions": 3,
+   "posW": 15,
+   "position": 5,
+   "ctr": 0
   },
   {
    "key": "shop fresh calendars",
@@ -3193,12 +3209,12 @@
    "ctr": 0.5
   },
   {
-   "key": "chapstick advent 2026",
-   "clicks": 0,
+   "key": "best daily only planners",
+   "clicks": 1,
    "impressions": 2,
-   "posW": 14,
-   "position": 7,
-   "ctr": 0
+   "posW": 6,
+   "position": 3,
+   "ctr": 0.5
   },
   {
    "key": "traditional advent calendar – no chocolate what pictures are behind the doors",
@@ -3206,62 +3222,6 @@
    "impressions": 2,
    "posW": 10,
    "position": 5,
-   "ctr": 0
-  },
-  {
-   "key": "fresh calandars",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 8,
-   "position": 4,
-   "ctr": 0
-  },
-  {
-   "key": "a5 diary 2027 one page per day",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 6,
-   "position": 3,
-   "ctr": 0
-  },
-  {
-   "key": "fresh calendars",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 6,
-   "position": 3,
-   "ctr": 0
-  },
-  {
-   "key": "pomodoro timer cube\" or \"gravity flip timer",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 10,
-   "position": 5,
-   "ctr": 0
-  },
-  {
-   "key": "funko pop bitty pop advent calendar",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 12,
-   "position": 6,
-   "ctr": 0
-  },
-  {
-   "key": "shakespeare advent calendar",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 20,
-   "position": 10,
-   "ctr": 0
-  },
-  {
-   "key": "disney jr advent calendar day 1",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 18,
-   "position": 9,
    "ctr": 0
   },
   {
@@ -3289,11 +3249,27 @@
    "ctr": 0
   },
   {
-   "key": "what is the best digital calendar ontario without a subscription",
+   "key": "fresh calandars",
    "clicks": 0,
    "impressions": 2,
-   "posW": 12,
-   "position": 6,
+   "posW": 8,
+   "position": 4,
+   "ctr": 0
+  },
+  {
+   "key": "a5 diary 2027 one page per day",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 6,
+   "position": 3,
+   "ctr": 0
+  },
+  {
+   "key": "shakespeare advent calendar",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 20,
+   "position": 10,
    "ctr": 0
   },
   {
@@ -3313,19 +3289,67 @@
    "ctr": 0
   },
   {
+   "key": "what is the best digital calendar ontario without a subscription",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 12,
+   "position": 6,
+   "ctr": 0
+  },
+  {
+   "key": "barkbox advent calendar 2026",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 12,
+   "position": 6,
+   "ctr": 0
+  },
+  {
+   "key": "disney jr advent calendar day 1",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 18,
+   "position": 9,
+   "ctr": 0
+  },
+  {
+   "key": "fresh calendars",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 6,
+   "position": 3,
+   "ctr": 0
+  },
+  {
+   "key": "pomodoro timer cube\" or \"gravity flip timer",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 10,
+   "position": 5,
+   "ctr": 0
+  },
+  {
+   "key": "funko pop bitty pop advent calendar",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 12,
+   "position": 6,
+   "ctr": 0
+  },
+  {
+   "key": "chapstick advent 2026",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 14,
+   "position": 7,
+   "ctr": 0
+  },
+  {
    "key": "https://shop.freshcalendars.com/products/carousel-jets-2027-deluxe-wall-calendar-14-x-24-in-open",
    "clicks": 1,
    "impressions": 2,
    "posW": 8,
    "position": 4,
-   "ctr": 0.5
-  },
-  {
-   "key": "best size for pocket calendar 2027",
-   "clicks": 1,
-   "impressions": 2,
-   "posW": 12,
-   "position": 6,
    "ctr": 0.5
   },
   {
@@ -3337,27 +3361,19 @@
    "ctr": 0.5
   },
   {
-   "key": "a5 2027 january diary page a day printable",
-   "clicks": 0,
+   "key": "best size for pocket calendar 2027",
+   "clicks": 1,
    "impressions": 2,
-   "posW": 8,
-   "position": 4,
-   "ctr": 0
+   "posW": 12,
+   "position": 6,
+   "ctr": 0.5
   },
   {
-   "key": "a5 journal bucksaw refill",
+   "key": "notbokpa",
    "clicks": 0,
    "impressions": 2,
-   "posW": 18,
-   "position": 9,
-   "ctr": 0
-  },
-  {
-   "key": "national deographic avent calendar",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 18,
-   "position": 9,
+   "posW": 12,
+   "position": 6,
    "ctr": 0
   },
   {
@@ -3369,7 +3385,23 @@
    "ctr": 0
   },
   {
-   "key": "bucksaw journal",
+   "key": "tik tok golf advent calendar 2026 item list",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 10,
+   "position": 5,
+   "ctr": 0
+  },
+  {
+   "key": "how many harry potter advent calendars are there",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 6,
+   "position": 3,
+   "ctr": 0
+  },
+  {
+   "key": "advent calendars stationary",
    "clicks": 0,
    "impressions": 2,
    "posW": 14,
@@ -3377,7 +3409,47 @@
    "ctr": 0
   },
   {
-   "key": "advent calendars stationary",
+   "key": "national deographic avent calendar",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 18,
+   "position": 9,
+   "ctr": 0
+  },
+  {
+   "key": "funko pops advent calendar list of characters",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 10,
+   "position": 5,
+   "ctr": 0
+  },
+  {
+   "key": "best wall calendars for home 2027",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 8,
+   "position": 4,
+   "ctr": 0
+  },
+  {
+   "key": "a5 2027 january diary page a day printable",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 8,
+   "position": 4,
+   "ctr": 0
+  },
+  {
+   "key": "fidget advent calender squishy",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 14,
+   "position": 7,
+   "ctr": 0
+  },
+  {
+   "key": "bucksaw journal",
    "clicks": 0,
    "impressions": 2,
    "posW": 14,
@@ -3390,46 +3462,6 @@
    "impressions": 2,
    "posW": 16,
    "position": 8,
-   "ctr": 0
-  },
-  {
-   "key": "notbokpa",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 12,
-   "position": 6,
-   "ctr": 0
-  },
-  {
-   "key": "how many harry potter advent calendars are there",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 6,
-   "position": 3,
-   "ctr": 0
-  },
-  {
-   "key": "tik tok golf advent calendar 2026 item list",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 10,
-   "position": 5,
-   "ctr": 0
-  },
-  {
-   "key": "fidget advent calender squishy",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 14,
-   "position": 7,
-   "ctr": 0
-  },
-  {
-   "key": "best wall calendars for home 2027",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 8,
-   "position": 4,
    "ctr": 0
   },
   {
@@ -3457,11 +3489,11 @@
    "ctr": 0
   },
   {
-   "key": "funko pops advent calendar list of characters",
+   "key": "a5 journal bucksaw refill",
    "clicks": 0,
    "impressions": 2,
-   "posW": 10,
-   "position": 5,
+   "posW": 18,
+   "position": 9,
    "ctr": 0
   },
   {
@@ -3481,11 +3513,35 @@
    "ctr": 1
   },
   {
+   "key": "https://shop.freshcalendars.com/products/newestor-travelers-notebook-inserts-lined-set-of-3",
+   "clicks": 1,
+   "impressions": 2,
+   "posW": 6,
+   "position": 3,
+   "ctr": 0.5
+  },
+  {
+   "key": "https://shop.freshcalendars.com/articles/15-inch-digital-calendars-under-100",
+   "clicks": 1,
+   "impressions": 2,
+   "posW": 4,
+   "position": 2,
+   "ctr": 0.5
+  },
+  {
    "key": "https://shop.freshcalendars.com/products/christmas-tree-block-advent-calendar-2026-888-pieces",
    "clicks": 1,
    "impressions": 2,
    "posW": 4,
    "position": 2,
+   "ctr": 0.5
+  },
+  {
+   "key": "comedy wildlife photography awards 2027 kalender",
+   "clicks": 1,
+   "impressions": 2,
+   "posW": 2,
+   "position": 1,
    "ctr": 0.5
   },
   {
@@ -3505,54 +3561,6 @@
    "ctr": 0.5
   },
   {
-   "key": "comedy wildlife photography awards 2027 kalender",
-   "clicks": 1,
-   "impressions": 2,
-   "posW": 2,
-   "position": 1,
-   "ctr": 0.5
-  },
-  {
-   "key": "https://shop.freshcalendars.com/products/worldbazaar-vase-shaped-flower-desk-calendar-2027-3-9-x-9-4-in",
-   "clicks": 1,
-   "impressions": 2,
-   "posW": 4,
-   "position": 2,
-   "ctr": 0.5
-  },
-  {
-   "key": "https://shop.freshcalendars.com/products/newestor-travelers-notebook-inserts-lined-set-of-3",
-   "clicks": 1,
-   "impressions": 2,
-   "posW": 6,
-   "position": 3,
-   "ctr": 0.5
-  },
-  {
-   "key": "gladstone mural calendar 2027",
-   "clicks": 1,
-   "impressions": 2,
-   "posW": 6,
-   "position": 3,
-   "ctr": 0.5
-  },
-  {
-   "key": "https://shop.freshcalendars.com/products/mseeker-16-in-digital-calendar-1920x1200-magnetic-mount",
-   "clicks": 1,
-   "impressions": 2,
-   "posW": 6,
-   "position": 3,
-   "ctr": 0.5
-  },
-  {
-   "key": "3 month wall calendar 2027",
-   "clicks": 1,
-   "impressions": 2,
-   "posW": 2,
-   "position": 1,
-   "ctr": 0.5
-  },
-  {
    "key": "https://shop.freshcalendars.com/articles/teacher-planners-under-20",
    "clicks": 1,
    "impressions": 2,
@@ -3561,7 +3569,15 @@
    "ctr": 0.5
   },
   {
-   "key": "https://shop.freshcalendars.com/articles/15-inch-digital-calendars-under-100",
+   "key": "https://shop.freshcalendars.com/products/1-000-places-to-see-before-you-die-page-a-day-calendar-2027-a-year-of-travel",
+   "clicks": 1,
+   "impressions": 2,
+   "posW": 12,
+   "position": 6,
+   "ctr": 0.5
+  },
+  {
+   "key": "https://shop.freshcalendars.com/products/worldbazaar-vase-shaped-flower-desk-calendar-2027-3-9-x-9-4-in",
    "clicks": 1,
    "impressions": 2,
    "posW": 4,
@@ -3577,11 +3593,27 @@
    "ctr": 0.5
   },
   {
-   "key": "https://shop.freshcalendars.com/products/1-000-places-to-see-before-you-die-page-a-day-calendar-2027-a-year-of-travel",
+   "key": "https://shop.freshcalendars.com/products/mseeker-16-in-digital-calendar-1920x1200-magnetic-mount",
    "clicks": 1,
    "impressions": 2,
-   "posW": 12,
-   "position": 6,
+   "posW": 6,
+   "position": 3,
+   "ctr": 0.5
+  },
+  {
+   "key": "gladstone mural calendar 2027",
+   "clicks": 1,
+   "impressions": 2,
+   "posW": 6,
+   "position": 3,
+   "ctr": 0.5
+  },
+  {
+   "key": "3 month wall calendar 2027",
+   "clicks": 1,
+   "impressions": 2,
+   "posW": 2,
+   "position": 1,
    "ctr": 0.5
   },
   {
@@ -3593,59 +3625,11 @@
    "ctr": 1
   },
   {
-   "key": "eiho coffee mug warmer",
+   "key": "bleach calendar 2027",
    "clicks": 0,
    "impressions": 2,
-   "posW": 10,
-   "position": 5,
-   "ctr": 0
-  },
-  {
-   "key": "2027 a3 calendar indeme",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 4,
-   "position": 2,
-   "ctr": 0
-  },
-  {
-   "key": "https://www.leuchtturm1917.us/products/weekly-planner-notebook-2027-12-months-ruled-english?utm_source=chatgpt.com",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 16,
-   "position": 8,
-   "ctr": 0
-  },
-  {
-   "key": "nb wildlife 2027 wall calendar",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 16,
-   "position": 8,
-   "ctr": 0
-  },
-  {
-   "key": "a year of lovely quotes 2027",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 18,
-   "position": 9,
-   "ctr": 0
-  },
-  {
-   "key": "sunee2027 family planner                                                                            calendar",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 20,
-   "position": 10,
-   "ctr": 0
-  },
-  {
-   "key": "nekmit desk calendar 2027",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 10,
-   "position": 5,
+   "posW": 8,
+   "position": 4,
    "ctr": 0
   },
   {
@@ -3657,11 +3641,11 @@
    "ctr": 0
   },
   {
-   "key": "dragon touch calendar \"google home\" app",
+   "key": "gannyfer 22x17 desk calendar 2027",
    "clicks": 0,
    "impressions": 2,
-   "posW": 18,
-   "position": 9,
+   "posW": 16,
+   "position": 8,
    "ctr": 0
   },
   {
@@ -3673,59 +3657,11 @@
    "ctr": 0
   },
   {
-   "key": "the grinch 12 day advent calendar",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 6,
-   "position": 3,
-   "ctr": 0
-  },
-  {
-   "key": "hatsune miki calendar 2027",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 20,
-   "position": 10,
-   "ctr": 0
-  },
-  {
-   "key": "38 professor charlie advent calendar",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 12,
-   "position": 6,
-   "ctr": 0
-  },
-  {
-   "key": "vertical calendars 7.75 inch",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 4,
-   "position": 2,
-   "ctr": 0
-  },
-  {
-   "key": "advent calendar bok=ok type",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 14,
-   "position": 7,
-   "ctr": 0
-  },
-  {
-   "key": "12 month desk calendar 2027",
+   "key": "how much is dxmart photo frame - 10.1",
    "clicks": 0,
    "impressions": 2,
    "posW": 16,
    "position": 8,
-   "ctr": 0
-  },
-  {
-   "key": "calendars 2027 by lang 7 x 15000",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 8,
-   "position": 4,
    "ctr": 0
   },
   {
@@ -3737,7 +3673,7 @@
    "ctr": 0
   },
   {
-   "key": "flip weekly calendar 2027",
+   "key": "the grinch 12 day advent calendar",
    "clicks": 0,
    "impressions": 2,
    "posW": 6,
@@ -3753,7 +3689,7 @@
    "ctr": 0
   },
   {
-   "key": "sephora collection advent calendar item 3019189",
+   "key": "dragon touch calendar \"google home\" app",
    "clicks": 0,
    "impressions": 2,
    "posW": 18,
@@ -3769,35 +3705,51 @@
    "ctr": 0
   },
   {
-   "key": "gannyfer 22x17 desk calendar 2027",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 16,
-   "position": 8,
-   "ctr": 0
-  },
-  {
-   "key": "how much is dxmart photo frame - 10.1",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 16,
-   "position": 8,
-   "ctr": 0
-  },
-  {
-   "key": "bleach calendar 2027",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 8,
-   "position": 4,
-   "ctr": 0
-  },
-  {
-   "key": "melissa and doug chore chart",
+   "key": "sunee2027 family planner                                                                            calendar",
    "clicks": 0,
    "impressions": 2,
    "posW": 20,
    "position": 10,
+   "ctr": 0
+  },
+  {
+   "key": "38 professor charlie advent calendar",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 12,
+   "position": 6,
+   "ctr": 0
+  },
+  {
+   "key": "nb wildlife 2027 wall calendar",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 16,
+   "position": 8,
+   "ctr": 0
+  },
+  {
+   "key": "sephora collection advent calendar item 3019189",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 18,
+   "position": 9,
+   "ctr": 0
+  },
+  {
+   "key": "2027 a3 calendar indeme",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 4,
+   "position": 2,
+   "ctr": 0
+  },
+  {
+   "key": "nekmit desk calendar 2027",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 10,
+   "position": 5,
    "ctr": 0
   },
   {
@@ -3841,11 +3793,91 @@
    "ctr": 0
   },
   {
+   "key": "advent calendar bok=ok type",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 14,
+   "position": 7,
+   "ctr": 0
+  },
+  {
+   "key": "12 month desk calendar 2027",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 16,
+   "position": 8,
+   "ctr": 0
+  },
+  {
+   "key": "https://www.leuchtturm1917.us/products/weekly-planner-notebook-2027-12-months-ruled-english?utm_source=chatgpt.com",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 16,
+   "position": 8,
+   "ctr": 0
+  },
+  {
+   "key": "calendars 2027 by lang 7 x 15000",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 8,
+   "position": 4,
+   "ctr": 0
+  },
+  {
+   "key": "melissa and doug chore chart",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 20,
+   "position": 10,
+   "ctr": 0
+  },
+  {
    "key": "bill tracker and budget book",
    "clicks": 0,
    "impressions": 2,
    "posW": 6,
    "position": 3,
+   "ctr": 0
+  },
+  {
+   "key": "hatsune miki calendar 2027",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 20,
+   "position": 10,
+   "ctr": 0
+  },
+  {
+   "key": "vertical calendars 7.75 inch",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 4,
+   "position": 2,
+   "ctr": 0
+  },
+  {
+   "key": "a year of lovely quotes 2027",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 18,
+   "position": 9,
+   "ctr": 0
+  },
+  {
+   "key": "flip weekly calendar 2027",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 6,
+   "position": 3,
+   "ctr": 0
+  },
+  {
+   "key": "eiho coffee mug warmer",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 10,
+   "position": 5,
    "ctr": 0
   },
   {
@@ -3857,11 +3889,19 @@
    "ctr": 1
   },
   {
-   "key": "array pixel 10 inch calendar",
+   "key": "shop.freshcalendars.com",
    "clicks": 1,
    "impressions": 2,
-   "posW": 8,
-   "position": 4,
+   "posW": 4,
+   "position": 2,
+   "ctr": 0.5
+  },
+  {
+   "key": "apolosign 21.5\" digital calendar",
+   "clicks": 1,
+   "impressions": 2,
+   "posW": 14,
+   "position": 7,
    "ctr": 0.5
   },
   {
@@ -3873,7 +3913,7 @@
    "ctr": 0.5
   },
   {
-   "key": "rock and roll advent calendar 2026 character list",
+   "key": "penstar enote mini",
    "clicks": 1,
    "impressions": 2,
    "posW": 16,
@@ -3889,15 +3929,7 @@
    "ctr": 0.5
   },
   {
-   "key": "shop.freshcalendars.com",
-   "clicks": 1,
-   "impressions": 2,
-   "posW": 4,
-   "position": 2,
-   "ctr": 0.5
-  },
-  {
-   "key": "penstar enote mini",
+   "key": "rock and roll advent calendar 2026 character list",
    "clicks": 1,
    "impressions": 2,
    "posW": 16,
@@ -3905,43 +3937,27 @@
    "ctr": 0.5
   },
   {
-   "key": "apolosign 21.5\" digital calendar",
+   "key": "array pixel 10 inch calendar",
    "clicks": 1,
-   "impressions": 2,
-   "posW": 14,
-   "position": 7,
-   "ctr": 0.5
-  },
-  {
-   "key": "0754138584761",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 20,
-   "position": 10,
-   "ctr": 0
-  },
-  {
-   "key": "willow creek press moon phase 2027",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 14,
-   "position": 7,
-   "ctr": 0
-  },
-  {
-   "key": "january calender 2027 for fridge",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 16,
-   "position": 8,
-   "ctr": 0
-  },
-  {
-   "key": "pocket calendar 2027 like bcnu",
-   "clicks": 0,
    "impressions": 2,
    "posW": 8,
    "position": 4,
+   "ctr": 0.5
+  },
+  {
+   "key": "jejego planner",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 12,
+   "position": 6,
+   "ctr": 0
+  },
+  {
+   "key": "unicorn academy advent calendar 2026",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 16,
+   "position": 8,
    "ctr": 0
   },
   {
@@ -3953,23 +3969,7 @@
    "ctr": 0
   },
   {
-   "key": "2027 recipes calendar",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 8,
-   "position": 4,
-   "ctr": 0
-  },
-  {
-   "key": "blackview digital calendar, 10.1\" smart chore chart, digital photo frame",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 10,
-   "position": 5,
-   "ctr": 0
-  },
-  {
-   "key": "jejego planner",
+   "key": "bestbuy.ca calendarin magnetic fridge calendar 2027 2028",
    "clicks": 0,
    "impressions": 2,
    "posW": 12,
@@ -3993,27 +3993,19 @@
    "ctr": 0
   },
   {
-   "key": "2027 daily planner one page per day etsy",
+   "key": "wooden perpetual calendar buy europe desk flip calendar shop",
    "clicks": 0,
    "impressions": 2,
-   "posW": 14,
-   "position": 7,
+   "posW": 12,
+   "position": 6,
    "ctr": 0
   },
   {
-   "key": "staples a4 2027 planner",
+   "key": "february#R##N##R##N#2027#R##N##R##N##R##N##R##N#m#R##N#t#R##N#w#R##N#t#R##N#f#R##N#s#R##N#s",
    "clicks": 0,
    "impressions": 2,
-   "posW": 18,
-   "position": 9,
-   "ctr": 0
-  },
-  {
-   "key": "3d printed egg advent calendar",
-   "clicks": 0,
-   "impressions": 2,
-   "posW": 14,
-   "position": 7,
+   "posW": 16,
+   "position": 8,
    "ctr": 0
   },
   {
@@ -4041,11 +4033,19 @@
    "ctr": 0
   },
   {
-   "key": "mr men & little miss calendar 2027",
+   "key": "2027 recipes calendar",
    "clicks": 0,
    "impressions": 2,
-   "posW": 18,
-   "position": 9,
+   "posW": 8,
+   "position": 4,
+   "ctr": 0
+  },
+  {
+   "key": "blackview digital calendar, 10.1\" smart chore chart, digital photo frame",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 10,
+   "position": 5,
    "ctr": 0
   },
   {
@@ -4057,35 +4057,51 @@
    "ctr": 0
   },
   {
-   "key": "bestbuy.ca calendarin magnetic fridge calendar 2027 2028",
+   "key": "pocket calendar 2027 like bcnu",
    "clicks": 0,
    "impressions": 2,
-   "posW": 12,
-   "position": 6,
+   "posW": 8,
+   "position": 4,
    "ctr": 0
   },
   {
-   "key": "unicorn academy advent calendar 2026",
+   "key": "3d printed egg advent calendar",
    "clicks": 0,
    "impressions": 2,
-   "posW": 16,
-   "position": 8,
+   "posW": 14,
+   "position": 7,
    "ctr": 0
   },
   {
-   "key": "february#R##N##R##N#2027#R##N##R##N##R##N##R##N#m#R##N#t#R##N#w#R##N#t#R##N#f#R##N#s#R##N#s",
+   "key": "willow creek press moon phase 2027",
    "clicks": 0,
    "impressions": 2,
-   "posW": 16,
-   "position": 8,
+   "posW": 14,
+   "position": 7,
    "ctr": 0
   },
   {
-   "key": "wooden perpetual calendar buy europe desk flip calendar shop",
+   "key": "0754138584761",
    "clicks": 0,
    "impressions": 2,
-   "posW": 12,
-   "position": 6,
+   "posW": 20,
+   "position": 10,
+   "ctr": 0
+  },
+  {
+   "key": "2027 daily planner one page per day etsy",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 14,
+   "position": 7,
+   "ctr": 0
+  },
+  {
+   "key": "staples a4 2027 planner",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 18,
+   "position": 9,
    "ctr": 0
   },
   {
@@ -4105,6 +4121,14 @@
    "ctr": 0
   },
   {
+   "key": "mr men & little miss calendar 2027",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 18,
+   "position": 9,
+   "ctr": 0
+  },
+  {
    "key": "18 advent squishy calendars",
    "clicks": 0,
    "impressions": 2,
@@ -4114,6 +4138,14 @@
   },
   {
    "key": "wanderings canada a5 6 ring planner binder cover cad",
+   "clicks": 0,
+   "impressions": 2,
+   "posW": 16,
+   "position": 8,
+   "ctr": 0
+  },
+  {
+   "key": "january calender 2027 for fridge",
    "clicks": 0,
    "impressions": 2,
    "posW": 16,
@@ -4137,14 +4169,6 @@
    "ctr": 1
   },
   {
-   "key": "best weekly unlined planner 2027",
-   "clicks": 1,
-   "impressions": 1,
-   "posW": 2,
-   "position": 2,
-   "ctr": 1
-  },
-  {
    "key": "desk calendars 2027 $10 or less",
    "clicks": 1,
    "impressions": 1,
@@ -4161,87 +4185,23 @@
    "ctr": 1
   },
   {
-   "key": "blackfridayadventcalendars",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 1,
-   "position": 1,
-   "ctr": 0
-  },
-  {
-   "key": "advent calendar wooden nativity figures",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 10,
-   "position": 10,
-   "ctr": 0
-  },
-  {
-   "key": "funko pop full size advent calendar",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 4,
-   "position": 4,
-   "ctr": 0
-  },
-  {
-   "key": "national geographic mega science advent calendar",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 10,
-   "position": 10,
-   "ctr": 0
-  },
-  {
-   "key": "page a day calendar jan 2027",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 4,
-   "position": 4,
-   "ctr": 0
-  },
-  {
-   "key": "advent calendar black friday",
-   "clicks": 0,
+   "key": "best weekly unlined planner 2027",
+   "clicks": 1,
    "impressions": 1,
    "posW": 2,
    "position": 2,
-   "ctr": 0
+   "ctr": 1
   },
   {
-   "key": "page a day calendar 2027a scarsdale ny",
+   "key": "advent calender fill.yourself",
    "clicks": 0,
    "impressions": 1,
-   "posW": 8,
-   "position": 8,
+   "posW": 10,
+   "position": 10,
    "ctr": 0
   },
   {
-   "key": "hotel chocolat advent calendar 2026 hot chocolate",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 3,
-   "position": 3,
-   "ctr": 0
-  },
-  {
-   "key": "sonic funko pop advent calendars",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 7,
-   "position": 7,
-   "ctr": 0
-  },
-  {
-   "key": "appointment books 2027",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 8,
-   "position": 8,
-   "ctr": 0
-  },
-  {
-   "key": "slime advent calendars",
+   "key": "difference between bitty pop and pocket pop",
    "clicks": 0,
    "impressions": 1,
    "posW": 9,
@@ -4249,7 +4209,79 @@
    "ctr": 0
   },
   {
-   "key": "cardboard refill advent calendar kit",
+   "key": "bluey funko pop advent calendar",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 8,
+   "position": 8,
+   "ctr": 0
+  },
+  {
+   "key": "american golf advent calendar 2026 contents",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 4,
+   "position": 4,
+   "ctr": 0
+  },
+  {
+   "key": "advent calendar no buy prompts for teens",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 6,
+   "position": 6,
+   "ctr": 0
+  },
+  {
+   "key": "cloud slime advent calendar",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 5,
+   "position": 5,
+   "ctr": 0
+  },
+  {
+   "key": "what is the box in the funko pop advent calendaf",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 8,
+   "position": 8,
+   "ctr": 0
+  },
+  {
+   "key": "funk pop advent calendars",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 6,
+   "position": 6,
+   "ctr": 0
+  },
+  {
+   "key": "national geographic amazing science advent calender",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 9,
+   "position": 9,
+   "ctr": 0
+  },
+  {
+   "key": "national geographic advent sciene calendar",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 6,
+   "position": 6,
+   "ctr": 0
+  },
+  {
+   "key": "wjat type.if.paper is best for advent windows",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 2,
+   "position": 2,
+   "ctr": 0
+  },
+  {
+   "key": "sonic funko pop advent calendars",
    "clicks": 0,
    "impressions": 1,
    "posW": 7,
@@ -4265,7 +4297,23 @@
    "ctr": 0
   },
   {
-   "key": "bucksaw refillable leather journal",
+   "key": "blackfridayadventcalendars",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 1,
+   "position": 1,
+   "ctr": 0
+  },
+  {
+   "key": "usa postal regulations for mailing christmas cards",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 5,
+   "position": 5,
+   "ctr": 0
+  },
+  {
+   "key": "page a day calendar 2027a scarsdale ny",
    "clicks": 0,
    "impressions": 1,
    "posW": 8,
@@ -4273,7 +4321,15 @@
    "ctr": 0
   },
   {
-   "key": "advent calender fill.yourself",
+   "key": "page a day calendar jan 2027",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 4,
+   "position": 4,
+   "ctr": 0
+  },
+  {
+   "key": "advent calendar wooden nativity figures",
    "clicks": 0,
    "impressions": 1,
    "posW": 10,
@@ -4281,7 +4337,7 @@
    "ctr": 0
   },
   {
-   "key": "what is the box in the funko pop advent calendaf",
+   "key": "omg facts desk calendar 2027",
    "clicks": 0,
    "impressions": 1,
    "posW": 8,
@@ -4289,19 +4345,19 @@
    "ctr": 0
   },
   {
-   "key": "wjat type.if.paper is best for advent windows",
+   "key": "national geographic mega science advent calendar",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 10,
+   "position": 10,
+   "ctr": 0
+  },
+  {
+   "key": "advent calendar black friday",
    "clicks": 0,
    "impressions": 1,
    "posW": 2,
    "position": 2,
-   "ctr": 0
-  },
-  {
-   "key": "national geographic amazing science advent calender",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 9,
-   "position": 9,
    "ctr": 0
   },
   {
@@ -4337,86 +4393,6 @@
    "ctr": 0
   },
   {
-   "key": "black friday advent calendar",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 7,
-   "position": 7,
-   "ctr": 0
-  },
-  {
-   "key": "advent calendar no buy prompts for teens",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 6,
-   "position": 6,
-   "ctr": 0
-  },
-  {
-   "key": "cloud slime advent calendar",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 5,
-   "position": 5,
-   "ctr": 0
-  },
-  {
-   "key": "omg facts desk calendar 2027",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 8,
-   "position": 8,
-   "ctr": 0
-  },
-  {
-   "key": "bluey funko pop advent calendar",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 8,
-   "position": 8,
-   "ctr": 0
-  },
-  {
-   "key": "national geographic advent sciene calendar",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 6,
-   "position": 6,
-   "ctr": 0
-  },
-  {
-   "key": "difference between bitty pop and pocket pop",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 9,
-   "position": 9,
-   "ctr": 0
-  },
-  {
-   "key": "american golf advent calendar 2026 contents",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 4,
-   "position": 4,
-   "ctr": 0
-  },
-  {
-   "key": "usa postal regulations for mailing christmas cards",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 5,
-   "position": 5,
-   "ctr": 0
-  },
-  {
-   "key": "funk pop advent calendars",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 6,
-   "position": 6,
-   "ctr": 0
-  },
-  {
    "key": "advent calendar black friady",
    "clicks": 0,
    "impressions": 1,
@@ -4433,44 +4409,60 @@
    "ctr": 0
   },
   {
-   "key": "snoopy advent chocohlsre cal",
-   "clicks": 1,
+   "key": "black friday advent calendar",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 7,
+   "position": 7,
+   "ctr": 0
+  },
+  {
+   "key": "funko pop full size advent calendar",
+   "clicks": 0,
    "impressions": 1,
    "posW": 4,
    "position": 4,
-   "ctr": 1
+   "ctr": 0
   },
   {
-   "key": "https://shop.freshcalendars.com/products/poprun-2027-pocket-planner-3-x-6-75-in-monthly-slim",
-   "clicks": 1,
+   "key": "appointment books 2027",
+   "clicks": 0,
    "impressions": 1,
-   "posW": 1,
-   "position": 1,
-   "ctr": 1
+   "posW": 8,
+   "position": 8,
+   "ctr": 0
   },
   {
-   "key": "what figures are in the funko broadway advent calendar",
-   "clicks": 1,
+   "key": "bucksaw refillable leather journal",
+   "clicks": 0,
    "impressions": 1,
-   "posW": 5,
-   "position": 5,
-   "ctr": 1
+   "posW": 8,
+   "position": 8,
+   "ctr": 0
   },
   {
-   "key": "generic lego blocks advent calendars",
-   "clicks": 1,
+   "key": "hotel chocolat advent calendar 2026 hot chocolate",
+   "clicks": 0,
    "impressions": 1,
-   "posW": 1,
-   "position": 1,
-   "ctr": 1
+   "posW": 3,
+   "position": 3,
+   "ctr": 0
   },
   {
-   "key": "chapstick lip balm competition 2026",
-   "clicks": 1,
+   "key": "slime advent calendars",
+   "clicks": 0,
    "impressions": 1,
-   "posW": 4,
-   "position": 4,
-   "ctr": 1
+   "posW": 9,
+   "position": 9,
+   "ctr": 0
+  },
+  {
+   "key": "cardboard refill advent calendar kit",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 7,
+   "position": 7,
+   "ctr": 0
   },
   {
    "key": "best desk calendar 2027 review",
@@ -4486,6 +4478,22 @@
    "impressions": 1,
    "posW": 1,
    "position": 1,
+   "ctr": 1
+  },
+  {
+   "key": "chapstick lip balm competition 2026",
+   "clicks": 1,
+   "impressions": 1,
+   "posW": 4,
+   "position": 4,
+   "ctr": 1
+  },
+  {
+   "key": "snoopy advent chocohlsre cal",
+   "clicks": 1,
+   "impressions": 1,
+   "posW": 4,
+   "position": 4,
    "ctr": 1
   },
   {
@@ -4513,43 +4521,43 @@
    "ctr": 1
   },
   {
-   "key": "barkbox dog advent calendar 2026 price amazon",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 3,
-   "position": 3,
-   "ctr": 0
-  },
-  {
-   "key": "hotek chocolate advent calendar 2026",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 7,
-   "position": 7,
-   "ctr": 0
-  },
-  {
-   "key": "table calendar vs desk calendar",
-   "clicks": 0,
+   "key": "what figures are in the funko broadway advent calendar",
+   "clicks": 1,
    "impressions": 1,
    "posW": 5,
    "position": 5,
+   "ctr": 1
+  },
+  {
+   "key": "generic lego blocks advent calendars",
+   "clicks": 1,
+   "impressions": 1,
+   "posW": 1,
+   "position": 1,
+   "ctr": 1
+  },
+  {
+   "key": "https://shop.freshcalendars.com/products/poprun-2027-pocket-planner-3-x-6-75-in-monthly-slim",
+   "clicks": 1,
+   "impressions": 1,
+   "posW": 1,
+   "position": 1,
+   "ctr": 1
+  },
+  {
+   "key": "icon d pull handle with mortice lock",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 2,
+   "position": 2,
    "ctr": 0
   },
   {
-   "key": "walkers shortbread advent calendar canada 2026",
+   "key": "golf advent calendar 2026 items list",
    "clicks": 0,
    "impressions": 1,
-   "posW": 10,
-   "position": 10,
-   "ctr": 0
-  },
-  {
-   "key": "undated planner, oxford",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 6,
-   "position": 6,
+   "posW": 1,
+   "position": 1,
    "ctr": 0
   },
   {
@@ -4561,131 +4569,11 @@
    "ctr": 0
   },
   {
-   "key": "icon d pull handle with mortice lock",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 2,
-   "position": 2,
-   "ctr": 0
-  },
-  {
    "key": "hotel chocolate advent hot choc",
    "clicks": 0,
    "impressions": 1,
    "posW": 4,
    "position": 4,
-   "ctr": 0
-  },
-  {
-   "key": "scribbles that matter notebook dotted 120 160 official",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 6,
-   "position": 6,
-   "ctr": 0
-  },
-  {
-   "key": "fuko pop advent calendars identical figures in doors reddit",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 5,
-   "position": 5,
-   "ctr": 0
-  },
-  {
-   "key": "12 day harry potter advent calendar",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 3,
-   "position": 3,
-   "ctr": 0
-  },
-  {
-   "key": "advent calender wood puzzle brain teaser",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 8,
-   "position": 8,
-   "ctr": 0
-  },
-  {
-   "key": "affordable one page per day planner 2027 timeline a5 hobonichi alternative",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 7,
-   "position": 7,
-   "ctr": 0
-  },
-  {
-   "key": "candle advent calendar 2026",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 10,
-   "position": 10,
-   "ctr": 0
-  },
-  {
-   "key": "cozyla neo 24 digital calender",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 10,
-   "position": 10,
-   "ctr": 0
-  },
-  {
-   "key": "page a day calendar chose kind 2027",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 4,
-   "position": 4,
-   "ctr": 0
-  },
-  {
-   "key": "bezend family planner",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 6,
-   "position": 6,
-   "ctr": 0
-  },
-  {
-   "key": "golf advent calendar 2026 24 days calendar",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 6,
-   "position": 6,
-   "ctr": 0
-  },
-  {
-   "key": "panda planner classic a5",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 8,
-   "position": 8,
-   "ctr": 0
-  },
-  {
-   "key": "date pop ad mini calender difference",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 2,
-   "position": 2,
-   "ctr": 0
-  },
-  {
-   "key": "no more fishing advent calendar",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 7,
-   "position": 7,
-   "ctr": 0
-  },
-  {
-   "key": "taja budget planner, undated budget book with expe",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 3,
-   "position": 3,
    "ctr": 0
   },
   {
@@ -4697,19 +4585,11 @@
    "ctr": 0
   },
   {
-   "key": "winova vs skylight calendar",
+   "key": "scribbles that matter notebook dotted 120 160 official",
    "clicks": 0,
    "impressions": 1,
-   "posW": 7,
-   "position": 7,
-   "ctr": 0
-  },
-  {
-   "key": "golf advent calendar 2026 items list",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 1,
-   "position": 1,
+   "posW": 6,
+   "position": 6,
    "ctr": 0
   },
   {
@@ -4737,6 +4617,38 @@
    "ctr": 0
   },
   {
+   "key": "fuko pop advent calendars identical figures in doors reddit",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 5,
+   "position": 5,
+   "ctr": 0
+  },
+  {
+   "key": "12 day harry potter advent calendar",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 3,
+   "position": 3,
+   "ctr": 0
+  },
+  {
+   "key": "\"b0h93rdyz7\" camtryzine",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 6,
+   "position": 6,
+   "ctr": 0
+  },
+  {
+   "key": "winova vs skylight calendar",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 7,
+   "position": 7,
+   "ctr": 0
+  },
+  {
    "key": "stationery advent calendar",
    "clicks": 0,
    "impressions": 1,
@@ -4745,7 +4657,55 @@
    "ctr": 0
   },
   {
-   "key": "\"b0h93rdyz7\" camtryzine",
+   "key": "barkbox dog advent calendar 2026 price amazon",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 3,
+   "position": 3,
+   "ctr": 0
+  },
+  {
+   "key": "what are some rlly good squishy advent calenders?/",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 10,
+   "position": 10,
+   "ctr": 0
+  },
+  {
+   "key": "no more fishing advent calendar",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 7,
+   "position": 7,
+   "ctr": 0
+  },
+  {
+   "key": "candle advent calendar 2026",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 10,
+   "position": 10,
+   "ctr": 0
+  },
+  {
+   "key": "february 4, 2027 — february 15, 2027",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 10,
+   "position": 10,
+   "ctr": 0
+  },
+  {
+   "key": "date pop ad mini calender difference",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 2,
+   "position": 2,
+   "ctr": 0
+  },
+  {
+   "key": "undated planner, oxford",
    "clicks": 0,
    "impressions": 1,
    "posW": 6,
@@ -4758,22 +4718,6 @@
    "impressions": 1,
    "posW": 5,
    "position": 5,
-   "ctr": 0
-  },
-  {
-   "key": "best wall calendar 2027",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 3,
-   "position": 3,
-   "ctr": 0
-  },
-  {
-   "key": "2027 daily affirmations desk calendar",
-   "clicks": 0,
-   "impressions": 1,
-   "posW": 8,
-   "position": 8,
    "ctr": 0
   },
   {
@@ -4809,11 +4753,19 @@
    "ctr": 0
   },
   {
-   "key": "malden \"9175-80\" family tree 8 opening 4x6 4x4",
+   "key": "zebra wkt7-35c highlighter, mildliner,",
    "clicks": 0,
    "impressions": 1,
-   "posW": 7,
-   "position": 7,
+   "posW": 8,
+   "position": 8,
+   "ctr": 0
+  },
+  {
+   "key": "best 2027 page to a day and organiser",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 4,
+   "position": 4,
    "ctr": 0
   },
   {
@@ -4849,23 +4801,23 @@
    "ctr": 0
   },
   {
-   "key": "what are some rlly good squishy advent calenders?/",
+   "key": "taja budget planner, undated budget book with expe",
    "clicks": 0,
    "impressions": 1,
-   "posW": 10,
-   "position": 10,
+   "posW": 3,
+   "position": 3,
    "ctr": 0
   },
   {
-   "key": "february 4, 2027 — february 15, 2027",
+   "key": "best wall calendar 2027",
    "clicks": 0,
    "impressions": 1,
-   "posW": 10,
-   "position": 10,
+   "posW": 3,
+   "position": 3,
    "ctr": 0
   },
   {
-   "key": "zebra wkt7-35c highlighter, mildliner,",
+   "key": "2027 daily affirmations desk calendar",
    "clicks": 0,
    "impressions": 1,
    "posW": 8,
@@ -4873,11 +4825,59 @@
    "ctr": 0
   },
   {
-   "key": "best 2027 page to a day and organiser",
+   "key": "hotek chocolate advent calendar 2026",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 7,
+   "position": 7,
+   "ctr": 0
+  },
+  {
+   "key": "malden \"9175-80\" family tree 8 opening 4x6 4x4",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 7,
+   "position": 7,
+   "ctr": 0
+  },
+  {
+   "key": "table calendar vs desk calendar",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 5,
+   "position": 5,
+   "ctr": 0
+  },
+  {
+   "key": "cozyla neo 24 digital calender",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 10,
+   "position": 10,
+   "ctr": 0
+  },
+  {
+   "key": "page a day calendar chose kind 2027",
    "clicks": 0,
    "impressions": 1,
    "posW": 4,
    "position": 4,
+   "ctr": 0
+  },
+  {
+   "key": "bezend family planner",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 6,
+   "position": 6,
+   "ctr": 0
+  },
+  {
+   "key": "golf advent calendar 2026 24 days calendar",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 6,
+   "position": 6,
    "ctr": 0
   },
   {
@@ -4889,6 +4889,38 @@
    "ctr": 0
   },
   {
+   "key": "advent calender wood puzzle brain teaser",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 8,
+   "position": 8,
+   "ctr": 0
+  },
+  {
+   "key": "affordable one page per day planner 2027 timeline a5 hobonichi alternative",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 7,
+   "position": 7,
+   "ctr": 0
+  },
+  {
+   "key": "panda planner classic a5",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 8,
+   "position": 8,
+   "ctr": 0
+  },
+  {
+   "key": "walkers shortbread advent calendar canada 2026",
+   "clicks": 0,
+   "impressions": 1,
+   "posW": 10,
+   "position": 10,
+   "ctr": 0
+  },
+  {
    "key": "holstein cow 2027 wall calendar",
    "clicks": 2,
    "impressions": 1,
@@ -4897,39 +4929,7 @@
    "ctr": 2
   },
   {
-   "key": "best selling budgeting planners",
-   "clicks": 1,
-   "impressions": 1,
-   "posW": 2,
-   "position": 2,
-   "ctr": 1
-  },
-  {
-   "key": "2027 one day per page planner calendar refills",
-   "clicks": 1,
-   "impressions": 1,
-   "posW": 5,
-   "position": 5,
-   "ctr": 1
-  },
-  {
-   "key": "blue sky life note it 2027 planners",
-   "clicks": 1,
-   "impressions": 1,
-   "posW": 7,
-   "position": 7,
-   "ctr": 1
-  },
-  {
-   "key": "mexican art 2027 calendar ausin, tx",
-   "clicks": 1,
-   "impressions": 1,
-   "posW": 8,
-   "position": 8,
-   "ctr": 1
-  },
-  {
-   "key": "2027 carry on film calendars",
+   "key": "jurassic park calendar 2027 with poster",
    "clicks": 1,
    "impressions": 1,
    "posW": 1,
@@ -4937,7 +4937,39 @@
    "ctr": 1
   },
   {
+   "key": "a4 daily planner 2027 one page a day",
+   "clicks": 1,
+   "impressions": 1,
+   "posW": 7,
+   "position": 7,
+   "ctr": 1
+  },
+  {
    "key": "2027 recipe calendars",
+   "clicks": 1,
+   "impressions": 1,
+   "posW": 1,
+   "position": 1,
+   "ctr": 1
+  },
+  {
+   "key": "highland cow calendar",
+   "clicks": 1,
+   "impressions": 1,
+   "posW": 4,
+   "position": 4,
+   "ctr": 1
+  },
+  {
+   "key": "9\"x6\" dated 2027 6 ring planner pages amazon",
+   "clicks": 1,
+   "impressions": 1,
+   "posW": 4,
+   "position": 4,
+   "ctr": 1
+  },
+  {
+   "key": "windreo 2027 tropical beaches wall calendar",
    "clicks": 1,
    "impressions": 1,
    "posW": 1,

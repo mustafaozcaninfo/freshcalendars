@@ -145,7 +145,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "printable yearly calendar"
-related: [championship-festive-fixtures-2026-boxing-day-kick-off-times-tv, premier-league-fixtures-january-16-18-2027-kickoff-times-tv, fa-cup-third-round-2027-date-draw-fixtures]
+related: [championship-festive-fixtures-2026-boxing-day-kick-off-times-tv, premier-league-fixtures-january-16-18-2027-kickoff-times-tv, league-one-league-two-fixtures-january-2027-kick-off-times-tv]
 downloads:
   - group: "Championship Fixtures printables"
     title: "Championship Fixtures, January 2027"

@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:ccb3de33-ecea-4461-9b11-d795ae0993c8",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Alberta Legislature Building, Edmonton, Alberta, 2026-09-27 14",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=200908982",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Alberta_Legislature_Building%2C_Edmonton%2C_Alberta%2C_2026-09-27_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "width": 5684,
+  "height": 3789,
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "thumb": "https://api.openverse.org/v1/images/ccb3de33-ecea-4461-9b11-d795ae0993c8/thumb/",
+  "author": "Chris Woodrich",
+  "authorUrl": "https://commons.wikimedia.org/wiki/User:Crisco_1492",
+  "ok": true,
+  "slug": "alberta-stat-holidays-2027",
+  "fetchedAt": "2026-12-30T17:59:32.970Z",
+  "original": "5684×3789",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: Chris Woodrich / wikimedia, cropped, edited",
+  "overlay": true
+}

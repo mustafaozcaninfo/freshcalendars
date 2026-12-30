@@ -122,7 +122,7 @@ Five federal holidays create three-day weekends: Good Friday (March 26-28), Vict
 
 ## Provinces set their own lists
 
-Statutory holidays for most employees are set by each province and territory, and the lists differ. Ontario, Alberta, British Columbia, Saskatchewan and New Brunswick observe Family Day on the third Monday of February, which is Feb. 15, 2027. Quebec observes National Holiday (Fête nationale) on June 24 and National Patriots' Day on the Monday before May 25. Remembrance Day is not a statutory holiday in Ontario or Quebec, and the National Day for Truth and Reconciliation is not one in every province. Check your provincial employment standards office before you plan around a date.
+Statutory holidays for most employees are set by each province and territory, and the lists differ. Ontario, Alberta, British Columbia, Saskatchewan and New Brunswick observe Family Day on the third Monday of February, which is Feb. 15, 2027. Quebec observes National Holiday (Fête nationale) on June 24 and National Patriots' Day on the Monday before May 25. Remembrance Day is not a statutory holiday in Ontario or Quebec, and the National Day for Truth and Reconciliation is not one in every province. Check your provincial employment standards office before you plan around a date. Alberta's own 2027 table, with its four optional days, is in our [Alberta stat holidays 2027](/news/alberta-stat-holidays-2027/) story.
 
 The federal list does not include Easter Monday, the civic holiday or Family Day.
 

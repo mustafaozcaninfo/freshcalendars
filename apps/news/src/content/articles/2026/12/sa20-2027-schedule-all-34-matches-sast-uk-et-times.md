@@ -57,7 +57,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/february-calendars.html"
     label: "February 2027 printable calendar"
-related: [england-cricket-fixtures-2027-ashes-dates, county-championship-2027-fixtures-round-dates-april-2, super-rugby-pacific-2027-draw-all-80-games-february-12]
+related: [england-cricket-fixtures-2027-ashes-dates, county-championship-2027-fixtures-round-dates-april-2, india-vs-zimbabwe-odi-series-2027-schedule-ist-uk-et-times]
 assets:
   overlay: true
   kicker: "SA20, Jan. 17 to Feb. 21, 2027"

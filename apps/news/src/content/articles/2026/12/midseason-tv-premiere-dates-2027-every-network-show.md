@@ -148,7 +148,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/february-calendars.html"
     label: "February 2027 printable calendar"
-related: [rockford-files-nbc-premiere-january-2-8pm-et-then-thursdays, baywatch-fox-premiere-january-3-2027-wednesdays-9pm-et, golden-globes-oscars-2027-dates-nominations-how-to-watch-awards-calendar]
+related: [rockford-files-nbc-premiere-january-2-8pm-et-then-thursdays, baywatch-fox-premiere-january-3-2027-wednesdays-9pm-et, rupauls-drag-race-season-19-premiere-january-8-8pm-et-mtv]
 downloads:
   - group: "2027 TV Premiere Dates printables"
     title: "2027 TV Premiere Dates: January and February"
@@ -188,7 +188,7 @@ draft: false
 | Tue., Jan. 12 | 8 p.m. | [Naval Criminal Investigative Service (NCIS)](/news/ncis-return-date-january-12-2027-cbs/) | CBS | Returning |
 | Tue., Jan. 12 | 9 p.m. | NCIS: New York | CBS | Returning |
 | Tue., Jan. 12 | 10 p.m. | NCIS: Origins | CBS | Returning |
-| Wed., Jan. 13 | 8:31 p.m. | Abbott Elementary | ABC | Returning |
+| Wed., Jan. 13 | 8:31 p.m. | [Abbott Elementary](/news/abbott-elementary-return-date-january-13-2027-abc/) | ABC | Returning |
 | Thu., Jan. 14 | 8 p.m. | Georgie & Mandy's First Marriage | CBS | Returning |
 | Fri., Jan. 15 | 10 p.m. | Boston Blue | CBS | Returning |
 | Thu., Jan. 21 | 10 p.m. | Matlock | CBS | Returning |

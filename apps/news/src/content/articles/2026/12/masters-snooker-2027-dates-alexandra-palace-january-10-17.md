@@ -45,7 +45,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [uk-snooker-championship-2026-schedule-session-times-tv, pdc-world-darts-championship-2026-27-schedule-dates-alexandra-palace]
+related: [uk-snooker-championship-2026-schedule-session-times-tv, pdc-world-darts-championship-2026-27-schedule-dates-alexandra-palace, world-indoor-bowls-championship-2027-schedule-potters]
 draft: false
 assets:
   overlay: false
