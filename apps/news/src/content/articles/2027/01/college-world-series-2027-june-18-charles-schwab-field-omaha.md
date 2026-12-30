@@ -44,7 +44,7 @@ internalLinks:
     label: "June 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [french-open-2027-dates-roland-garros-schedule-tickets, college-basketball-2026-27-key-dates-season-start-march-madness-printable, ncaa-volleyball-tournament-2026-bracket-schedule-final-four-san-antonio]
+related: [us-open-golf-2027, french-open-2027-dates-roland-garros-schedule-tickets, college-basketball-2026-27-key-dates-season-start-march-madness-printable]
 assets:
   overlay: false
   kicker: "College World Series, June 2027"

@@ -44,6 +44,15 @@ assets:
           quote: "Children (ages 12 & under): 'FREE'"
       note:
         - "Venue: Seattle Convention Center."
+downloads:
+  - group: "Northwest Flower & Garden Festival 2027 Tickets printables"
+    title: "Northwest Flower & Garden Festival 2027 Tickets"
+    description: "One-page sheet with the 2027 Northwest Flower & Garden Festival dates in Seattle and the general admission prices from the organizer."
+    preview: ../../../../assets/news/northwest-flower-garden-festival-2027/northwest-flower-garden-festival-2027-dates-ticket-prices.png
+    alt: "Printable table of Northwest Flower & Garden Festival 2027 dates and ticket prices"
+    pdf: "/news/downloads/northwest-flower-garden-festival-2027/northwest-flower-garden-festival-2027-dates-ticket-prices.pdf"
+    png: "/news/downloads/northwest-flower-garden-festival-2027/northwest-flower-garden-festival-2027-dates-ticket-prices.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/northwest-flower-garden-festival-2027-dates-tickets-seattle/northwest-flower-garden-festival-2027-dates-tickets-seattle.jpg
   alt: "Flower & Garden: Feb. 17-21: a list card with $25 Early bird adult, $30 During show days, Free Ages 12 and under"
@@ -70,7 +79,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [home-maintenance-calendar-2027-monthly-checklist, detroit-auto-show-2027-dates-hours-tickets]
+related: [shop-maryland-energy-weekend-2027-february-13-15-dates, home-maintenance-calendar-2027-monthly-checklist, detroit-auto-show-2027-dates-hours-tickets]
 draft: false
 ---
 

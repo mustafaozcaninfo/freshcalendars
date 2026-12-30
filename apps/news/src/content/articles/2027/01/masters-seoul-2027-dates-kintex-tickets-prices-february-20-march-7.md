@@ -73,7 +73,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [until-dawn-2-release-date-january-28-2027-ps5-price, lol-worlds-2026-schedule-tickets]
+related: [canada-3g-shutdown-march-1-2027-telus-devices, until-dawn-2-release-date-january-28-2027-ps5-price, lol-worlds-2026-schedule-tickets]
 draft: false
 ---
 

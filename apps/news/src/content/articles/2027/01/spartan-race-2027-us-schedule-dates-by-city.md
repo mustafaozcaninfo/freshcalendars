@@ -6,6 +6,15 @@ publishedAt: "2027-01-04T17:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["spartan race 2027 us schedule", "spartan race 2027 dates", "spartan race 2027 dates near me", "spartan race 2027 schedule"]
+downloads:
+  - group: "Spartan Race 2027 US printables"
+    title: "Spartan Race 2027 US: Key Event Dates"
+    description: "Printable Spartan Race 2027 sheet with 11 dated US weekends and events and two Stadion events still marked Date TBD."
+    preview: ../../../../assets/news/spartan-race-2027/spartan-race-2027-us-key-dates.png
+    alt: "Printable Spartan Race 2027 table of US event dates from Jan. 23 to Oct. 31"
+    pdf: "/news/downloads/spartan-race-2027/spartan-race-2027-us-key-dates.pdf"
+    png: "/news/downloads/spartan-race-2027/spartan-race-2027-us-key-dates.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/spartan-race-2027-us-schedule-dates-by-city/spartan-race-2027-us-schedule-dates-by-city.jpg
   alt: "63 US Events, First on Jan. 23: a list card with Jan. 23-24 SoCal, Golden Gate, March 13-14 Atlanta, March 20-21 Houston, May 8-9 Montana"
@@ -34,7 +43,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [indycar-schedule-2027-17-races-indy-500-may-30, nascar-cup-schedule-2027-daytona-500-february-21-full-race-list, f1-calendar-2027-race-dates-sprint-weekends-printable]
+related: [chicago-marathon-2027-lottery-results-december-8-pay-by-december-15, indycar-schedule-2027-17-races-indy-500-may-30, nascar-cup-schedule-2027-daytona-500-february-21-full-race-list]
 draft: false
 assets:
   overlay: false

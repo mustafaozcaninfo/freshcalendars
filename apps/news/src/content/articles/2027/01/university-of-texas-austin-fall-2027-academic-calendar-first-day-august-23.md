@@ -6,6 +6,15 @@ publishedAt: "2027-01-17T13:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["ut austin fall 2027 academic calendar", "ut austin first day of classes fall 2027", "ut austin finals fall 2027", "ut austin fall break 2027"]
+downloads:
+  - group: "UT Austin Fall 2027 Academic Calendar Dates printables"
+    title: "UT Austin Fall 2027 Academic Calendar Dates"
+    description: "UT Austin fall 2027 first day of classes, Labor Day, fall break, last class day and final exam dates."
+    preview: ../../../../assets/news/ut-austin-fall-2027/ut-austin-fall-2027-academic-calendar-dates.png
+    alt: "UT Austin fall 2027 academic calendar printable with first day of classes, fall break, last class day and finals"
+    pdf: "/news/downloads/ut-austin-fall-2027/ut-austin-fall-2027-academic-calendar-dates.pdf"
+    png: "/news/downloads/ut-austin-fall-2027/ut-austin-fall-2027-academic-calendar-dates.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/university-of-texas-austin-fall-2027-academic-calendar-first-day-august-23/university-of-texas-austin-fall-2027-academic-calendar-first-day-august-23.jpg
   alt: "UT classes start Aug. 23: a timeline card with Aug. 23 First day of classes, Nov. 22 to 27 Fall break, no classes, Dec. 6 Last class day"
@@ -31,7 +40,7 @@ internalLinks:
     label: "August printable calendars"
   - href: "/december-calendars.html"
     label: "December printable calendars"
-related: [spring-semester-2027-start-dates-colleges, college-finals-week-fall-2026-winter-break-dates-universities, college-spring-break-2027-dates-universities]
+related: [penn-state-fall-2027-academic-calendar-first-day-august-23, spring-semester-2027-start-dates-colleges, college-finals-week-fall-2026-winter-break-dates-universities]
 draft: false
 assets:
   overlay: false

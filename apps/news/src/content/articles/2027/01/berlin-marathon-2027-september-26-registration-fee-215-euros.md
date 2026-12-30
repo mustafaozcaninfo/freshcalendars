@@ -42,7 +42,7 @@ internalLinks:
     label: "September 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "printable yearly calendar"
-related: [invictus-games-birmingham-2027-dates-nec-venue, nyc-marathon-2026-start-times-road-closures-where-to-watch, honolulu-marathon-2026-start-time-road-closures]
+related: [fiba-basketball-world-cup-2027-doha-dates-92-games, invictus-games-birmingham-2027-dates-nec-venue, nyc-marathon-2026-start-times-road-closures-where-to-watch]
 assets:
   overlay: false
   kicker: "Berlin Marathon 2027"

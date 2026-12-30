@@ -32,7 +32,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/may-calendars.html"
     label: "May 2027 printable calendar"
-related: [sxsw-2027-dates-march-15-21-austin-festival-schedule, ultra-music-festival-2027-miami-dates-march-26-28, coachella-stagecoach-2027-dates-lineup-indio]
+related: [scorpions-tour-2027-dates-tickets-las-vegas-residency, sxsw-2027-dates-march-15-21-austin-festival-schedule, ultra-music-festival-2027-miami-dates-march-26-28]
 draft: false
 assets:
   noKit: "Only the first and last dates are confirmed, with no daily lineup or set times to fill a schedule sheet."

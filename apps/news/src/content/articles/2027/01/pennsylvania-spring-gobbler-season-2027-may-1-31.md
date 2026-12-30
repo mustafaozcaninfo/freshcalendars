@@ -6,6 +6,15 @@ publishedAt: "2027-01-13T07:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["pennsylvania spring turkey season 2027", "pa spring gobbler season 2027", "pa youth turkey season 2027", "pennsylvania turkey hunting hours 2027"]
+downloads:
+  - group: "Pennsylvania Spring Gobbler Season 2027 Date Sheet printables"
+    title: "Pennsylvania Spring Gobbler Season 2027 Date Sheet"
+    description: "One-page date sheet for Pennsylvania's 2027 spring gobbler season: April 24-25 youth hunt, May 1-31 general season, limits and hours."
+    preview: ../../../../assets/news/pennsylvania-spring-gobbler-2027/pennsylvania-spring-gobbler-season-dates-2027.png
+    alt: "Printable Pennsylvania spring turkey season 2027 date sheet"
+    pdf: "/news/downloads/pennsylvania-spring-gobbler-2027/pennsylvania-spring-gobbler-season-dates-2027.pdf"
+    png: "/news/downloads/pennsylvania-spring-gobbler-2027/pennsylvania-spring-gobbler-season-dates-2027.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/pennsylvania-spring-gobbler-season-2027-may-1-31/pennsylvania-spring-gobbler-season-2027-may-1-31.jpg
   alt: "Spring gobbler: May 1-31, 2027: a timeline card with April 24-25 Youth and mentored hunt, May 1 General season opens, May 17 Hours run past noon"
@@ -30,7 +39,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/may-calendars.html"
     label: "May 2027 printable calendar"
-related: [deer-season-2026-opening-day-gun-season-dates-by-state]
+related: [pa-trout-opener-2027-april-3-trout-size-nine-inches, deer-season-2026-opening-day-gun-season-dates-by-state]
 draft: false
 assets:
   overlay: false

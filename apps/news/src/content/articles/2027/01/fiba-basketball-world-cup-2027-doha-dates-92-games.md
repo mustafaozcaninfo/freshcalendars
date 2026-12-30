@@ -6,6 +6,15 @@ publishedAt: "2027-01-18T07:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["fiba basketball world cup 2027 dates", "fiba basketball world cup 2027", "basketball world cup 2027 qatar", "basketball world cup 2027 schedule"]
+downloads:
+  - group: "FIBA Basketball World Cup 2027 Dates printables"
+    title: "FIBA Basketball World Cup 2027 Dates"
+    description: "One-page FIBA Basketball World Cup 2027 date sheet with Doha dates, weekdays, team, game and venue counts."
+    preview: ../../../../assets/news/fiba-world-cup-2027/fiba-basketball-world-cup-2027-date-sheet.png
+    alt: "Printable FIBA Basketball World Cup 2027 date sheet with Doha dates, 32 teams, 92 games and 4 venues"
+    pdf: "/news/downloads/fiba-world-cup-2027/fiba-basketball-world-cup-2027-date-sheet.pdf"
+    png: "/news/downloads/fiba-world-cup-2027/fiba-basketball-world-cup-2027-date-sheet.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/fiba-basketball-world-cup-2027-doha-dates-92-games/fiba-basketball-world-cup-2027-doha-dates-92-games.jpg
   alt: "Doha 2027: Aug. 27 to Sept. 12: tiles reading Games 92, Teams 32, Venues 4, Opens Aug. 27"
@@ -29,7 +38,7 @@ internalLinks:
     label: "August printable calendar"
   - href: "/september-calendars.html"
     label: "September printable calendar"
-related: [rugby-world-cup-2027-schedule-52-matches-et-uk-times, womens-world-cup-2027-schedule-brazil-us-uk-canada-times, college-basketball-2026-27-key-dates-season-start-march-madness-printable]
+related: [netball-world-cup-2027-sydney-dates-venue-format, rugby-world-cup-2027-schedule-52-matches-et-uk-times, womens-world-cup-2027-schedule-brazil-us-uk-canada-times]
 draft: false
 assets:
   overlay: false

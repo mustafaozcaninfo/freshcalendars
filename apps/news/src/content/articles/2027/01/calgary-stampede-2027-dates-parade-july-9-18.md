@@ -49,7 +49,7 @@ internalLinks:
     label: "July 2027 printable calendar"
   - href: "/canada-holidays/"
     label: "Canada holidays calendar"
-related: [glastonbury-2027-dates-ticket-prices-sold-out, canada-long-weekends-2027-by-province-vacation-planner, canada-statutory-holidays-2027-federal-general-holidays]
+related: [edinburgh-fringe-and-tattoo-2027-dates-august-6-28, glastonbury-2027-dates-ticket-prices-sold-out, canada-long-weekends-2027-by-province-vacation-planner]
 assets:
   overlay: false
   kicker: "Calgary Stampede 2027"

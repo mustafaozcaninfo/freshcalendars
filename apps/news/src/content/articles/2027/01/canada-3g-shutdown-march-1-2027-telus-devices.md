@@ -36,7 +36,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [new-laws-canada-january-1-2027, canada-benefit-payment-dates-january-february-2027]
+related: [atelier-karia-release-date-february-25-2027-editions, new-laws-canada-january-1-2027, canada-benefit-payment-dates-january-february-2027]
 assets:
   noKit: "A phone shutdown notice is neither a game or device release list nor a schedule of shows to watch."
   overlay: false

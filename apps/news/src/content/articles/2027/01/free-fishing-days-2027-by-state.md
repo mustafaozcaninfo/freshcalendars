@@ -101,7 +101,7 @@ internalLinks:
     label: "July printable calendar"
   - href: "/september-calendars.html"
     label: "September printable calendar"
-related: [real-id-full-enforcement-may-5-2027-deadline, national-park-free-days-2027, first-day-hikes-2027-state-parks]
+related: [hurricane-names-2027-atlantic-list, real-id-full-enforcement-may-5-2027-deadline, national-park-free-days-2027]
 draft: false
 ---
 

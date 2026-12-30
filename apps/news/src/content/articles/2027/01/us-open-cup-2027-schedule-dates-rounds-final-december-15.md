@@ -6,6 +6,15 @@ publishedAt: "2027-01-12T07:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["us open cup 2027 schedule dates", "2027 us open cup", "us open cup 2027 final", "us open cup 2027 rounds"]
+downloads:
+  - group: "US Open Cup 2027 Schedule by Round printables"
+    title: "US Open Cup 2027 Schedule by Round"
+    description: "Lamar Hunt U.S. Open Cup 2027 dates by round, from the April First Round to the Dec. 15 Final, on one printable page."
+    preview: ../../../../assets/news/us-open-cup-2027/us-open-cup-2027-schedule-by-round.png
+    alt: "Printable US Open Cup 2027 schedule by round with dates and weekdays"
+    pdf: "/news/downloads/us-open-cup-2027/us-open-cup-2027-schedule-by-round.pdf"
+    png: "/news/downloads/us-open-cup-2027/us-open-cup-2027-schedule-by-round.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/us-open-cup-2027-schedule-dates-rounds-final-december-15/us-open-cup-2027-schedule-dates-rounds-final-december-15.jpg
   alt: "US Open Cup 2027 dates: a timeline card with April 13-14 First Round opens, July 8-11 Round of 64, Nov. 23-24 Quarterfinals, Dec. 15 Final"
@@ -36,7 +45,7 @@ internalLinks:
     label: "July 2027 printable calendar"
   - href: "/september-calendars.html"
     label: "September 2027 printable calendar"
-related: [mls-2027-sprint-season-schedule-february-19-opener, mls-cup-playoffs-2026-schedule-dates-mls-cup-december-18, fa-cup-third-round-2027-date-draw-fixtures]
+related: [wnba-draft-2027-april-12-season-start-may-7, mls-2027-sprint-season-schedule-february-19-opener, mls-cup-playoffs-2026-schedule-dates-mls-cup-december-18]
 assets:
   overlay: false
   kicker: "2027 US Open Cup"

@@ -39,7 +39,7 @@ internalLinks:
     label: "When does daylight saving time end?"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [sunrise-sunset-times-march-14-2027-clock-change-day-new-york-chicago-denver-los-angeles, us-australia-time-difference-after-daylight-saving-time-ends-november-1-2026, clock-changes-2027-when-does-daylight-saving-time-start-again-march-14]
+related: [chile-clock-change-2027-april-3-clocks-go-back, sunrise-sunset-times-march-14-2027-clock-change-day-new-york-chicago-denver-los-angeles, us-australia-time-difference-after-daylight-saving-time-ends-november-1-2026]
 draft: false
 assets:
   noKit: "The clock-change kit prints the U.S. 2 a.m. rule; Australian clocks go back from 3 a.m., so its wording would be wrong."

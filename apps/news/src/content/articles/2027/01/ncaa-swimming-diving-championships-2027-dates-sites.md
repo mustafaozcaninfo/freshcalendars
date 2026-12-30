@@ -6,6 +6,15 @@ publishedAt: "2027-01-08T16:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["ncaa swimming and diving championships 2027 dates", "ncaa swimming championships 2027", "ncaa diving championships 2027"]
+downloads:
+  - group: "NCAA Swimming and Diving Championships 2027 printables"
+    title: "NCAA Swimming and Diving Championships 2027: Dates and Sites"
+    description: "Printable 2027 NCAA swimming and diving championships sheet: dates, pools and cities for Divisions I, II and III, in date order."
+    preview: ../../../../assets/news/ncaa-swimming-diving-2027/ncaa-swimming-diving-championships-2027-dates.png
+    alt: "Printable NCAA swimming and diving championships 2027 table with dates, venues and cities for all three divisions"
+    pdf: "/news/downloads/ncaa-swimming-diving-2027/ncaa-swimming-diving-championships-2027-dates.pdf"
+    png: "/news/downloads/ncaa-swimming-diving-2027/ncaa-swimming-diving-championships-2027-dates.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/ncaa-swimming-diving-championships-2027-dates-sites/ncaa-swimming-diving-championships-2027-dates-sites.jpg
   alt: "NCAA swim and dive: March 9-27: a timeline card with March 9-13 Division II, March 17-20 Div. I women, Div. III, March 24-27 Division I men"
@@ -37,7 +46,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [march-madness-2027-printable-bracket, college-basketball-2026-27-key-dates-season-start-march-madness-printable]
+related: [mls-2027-sprint-season-schedule-february-19-opener, march-madness-2027-printable-bracket, college-basketball-2026-27-key-dates-season-start-march-madness-printable]
 assets:
   overlay: false
   kicker: "NCAA swimming and diving 2027"

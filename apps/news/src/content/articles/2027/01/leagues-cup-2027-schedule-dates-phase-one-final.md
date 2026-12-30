@@ -43,6 +43,15 @@ assets:
         - { cells: { stage: "Final", date: "Sun., Sept. 5", pick: "__________" }, src: 1, quote: "Final: September 5" }
       unconfirmed:
         - { label: "Kickoff times", why: "not listed on the MLSsoccer.com schedule page" }
+downloads:
+  - group: "Leagues Cup 2027 Schedule printables"
+    title: "Leagues Cup 2027 Schedule: Aug. 3 to Sept. 5"
+    description: "One-page printable Leagues Cup 2027 schedule with the dates and weekdays for Phase One, the knockout rounds, the third-place match and the final."
+    preview: ../../../../assets/news/leagues-cup-2027/leagues-cup-2027-schedule-printable.png
+    alt: "Printable Leagues Cup 2027 schedule table with stage dates from Aug. 3 to Sept. 5 and a notes column"
+    pdf: "/news/downloads/leagues-cup-2027/leagues-cup-2027-schedule-printable.pdf"
+    png: "/news/downloads/leagues-cup-2027/leagues-cup-2027-schedule-printable.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/leagues-cup-2027-schedule-dates-phase-one-final/leagues-cup-2027-schedule-dates-phase-one-final.jpg
   alt: "Leagues Cup: Aug. 3 to Sept. 5: a timeline card with Aug. 3 to 12 Phase One, Aug. 24 to 26 Quarterfinals, Aug. 31 to Sept. 1 Semifinals, Sept. 5 Final"
@@ -69,7 +78,7 @@ internalLinks:
     label: "August printable calendar"
   - href: "/september-calendars.html"
     label: "September printable calendar"
-related: [liga-mx-liguilla-apertura-2026-dates-quarterfinals-semifinals-final-schedule, mls-cup-playoffs-2026-schedule-dates-mls-cup-december-18, womens-world-cup-2027-schedule-brazil-us-uk-canada-times]
+related: [wimbledon-2027, liga-mx-liguilla-apertura-2026-dates-quarterfinals-semifinals-final-schedule, mls-cup-playoffs-2026-schedule-dates-mls-cup-december-18]
 draft: false
 ---
 

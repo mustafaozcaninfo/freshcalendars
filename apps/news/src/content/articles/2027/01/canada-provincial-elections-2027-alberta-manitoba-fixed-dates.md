@@ -40,6 +40,15 @@ assets:
         - { cells: { province: "Alberta", date: "Oct. 18, 2027", weekday: "Monday", rule: "Election Act: third Monday in October" }, src: 1, quote: "the next provincial general election is scheduled for October 18, 2027." }
       note:
         - "Manitoba advance voting runs for eight days. By our count: Sept. 25 to Oct. 2, 2027."
+downloads:
+  - group: "Alberta and Manitoba Election Dates 2027 printables"
+    title: "Alberta and Manitoba Election Dates 2027"
+    description: "A one-page sheet with the 2027 provincial election dates for Manitoba (Oct. 5) and Alberta (Oct. 18), weekdays and date rules."
+    preview: ../../../../assets/news/canada-provincial-elections-2027/canada-provincial-election-dates-2027-alberta-manitoba.png
+    alt: "Printable table of the 2027 Manitoba and Alberta provincial election dates, with weekdays and the rule behind each date"
+    pdf: "/news/downloads/canada-provincial-elections-2027/canada-provincial-election-dates-2027-alberta-manitoba.pdf"
+    png: "/news/downloads/canada-provincial-elections-2027/canada-provincial-election-dates-2027-alberta-manitoba.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/canada-provincial-elections-2027-alberta-manitoba-fixed-dates/canada-provincial-elections-2027-alberta-manitoba-fixed-dates.jpg
   alt: "Alberta votes Oct. 18, 2027: a timeline card with Sept. 25 Manitoba advance opens, Oct. 5 Manitoba election day, Oct. 18 Alberta election day"
@@ -68,7 +77,7 @@ internalLinks:
     label: "October 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [canada-house-of-commons-sitting-calendar-2027-returns-january-25, canada-statutory-holidays-2027-federal-general-holidays, winnipeg-election-2026-october-28-voting-hours-id-what-to-know]
+related: [houston-city-election-2027-mayor-filing-deadline-august-16, canada-house-of-commons-sitting-calendar-2027-returns-january-25, canada-statutory-holidays-2027-federal-general-holidays]
 draft: false
 ---
 

@@ -6,6 +6,15 @@ publishedAt: "2027-01-15T16:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["world aquatics championships 2027 dates", "budapest 2027 world aquatics schedule", "world swimming championships 2027 dates"]
+downloads:
+  - group: "World Aquatics Championships Budapest 2027 printables"
+    title: "World Aquatics Championships Budapest 2027: Dates"
+    description: "Printable Budapest 2027 aquatics sheet: championship dates and venues by discipline, plus the Masters Championships dates."
+    preview: ../../../../assets/news/world-aquatics-budapest-2027/world-aquatics-championships-budapest-2027-dates.png
+    alt: "Printable World Aquatics Championships Budapest 2027 table with dates by discipline, venues and Masters dates"
+    pdf: "/news/downloads/world-aquatics-budapest-2027/world-aquatics-championships-budapest-2027-dates.pdf"
+    png: "/news/downloads/world-aquatics-budapest-2027/world-aquatics-championships-budapest-2027-dates.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/world-aquatics-championships-budapest-2027-dates-by-discipline/world-aquatics-championships-budapest-2027-dates-by-discipline.jpg
   alt: "Budapest 2027: June 26 to July 18: a timeline card with June 26 Water polo and diving, July 3 Open water swimming, July 8 High diving"
@@ -32,7 +41,7 @@ internalLinks:
     label: "June 2027 printable calendar"
   - href: "/july-calendars.html"
     label: "July 2027 printable calendar"
-related: [womens-world-cup-2027-schedule-brazil-us-uk-canada-times, rugby-world-cup-2027-schedule-52-matches-et-uk-times]
+related: [college-world-series-2027-june-18-charles-schwab-field-omaha, womens-world-cup-2027-schedule-brazil-us-uk-canada-times, rugby-world-cup-2027-schedule-52-matches-et-uk-times]
 assets:
   overlay: false
   kicker: "World Aquatics Budapest 2027"

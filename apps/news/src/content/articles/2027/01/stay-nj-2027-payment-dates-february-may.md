@@ -49,6 +49,15 @@ assets:
         - "Maximum benefit presented on an annualized basis assuming no changes to the Stay NJ Program."
       unconfirmed:
         - { label: "Payment days in February and May 2027", why: "The Division of Taxation page gives the months only" }
+downloads:
+  - group: "Stay NJ 2027 Maximum Benefit by Income printables"
+    title: "Stay NJ 2027 Maximum Benefit by Income"
+    description: "One-page table of the 2027 Stay NJ maximum benefit for each income band, with the 2027 payment months."
+    preview: ../../../../assets/news/stay-nj-2027/stay-nj-2027-maximum-benefit-by-income.png
+    alt: "Printable table of the Stay NJ 2027 maximum benefit by income band"
+    pdf: "/news/downloads/stay-nj-2027/stay-nj-2027-maximum-benefit-by-income.pdf"
+    png: "/news/downloads/stay-nj-2027/stay-nj-2027-maximum-benefit-by-income.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/stay-nj-2027-payment-dates-february-may/stay-nj-2027-payment-dates-february-may.jpg
   alt: "Stay NJ: February and May 2027: tiles reading February 2027 2025 benefit, May 2027 2025 benefit"
@@ -79,7 +88,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/may-calendars.html"
     label: "May 2027 printable calendar"
-related: [pennsylvania-property-tax-rent-rebate-deadline-december-31-2026, paid-family-leave-2027-rates-new-york-california-washington-new-jersey]
+related: [orange-county-ca-property-tax-second-installment-2027-february-1, pennsylvania-property-tax-rent-rebate-deadline-december-31-2026, paid-family-leave-2027-rates-new-york-california-washington-new-jersey]
 draft: false
 ---
 

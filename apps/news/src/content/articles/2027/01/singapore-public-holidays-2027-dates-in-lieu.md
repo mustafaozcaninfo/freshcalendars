@@ -45,7 +45,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/when-is/good-friday/"
     label: "When is Good Friday?"
-related: [new-zealand-public-holidays-2027-matariki-anniversary-dates, long-weekends-2027-pto-planner-bridge-days, lunar-new-year-2027-year-of-the-goat]
+related: [south-africa-public-holidays-2027-dates, new-zealand-public-holidays-2027-matariki-anniversary-dates, long-weekends-2027-pto-planner-bridge-days]
 assets:
   overlay: false
   kicker: "Singapore holidays 2027"

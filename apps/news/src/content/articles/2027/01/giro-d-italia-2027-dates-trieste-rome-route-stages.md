@@ -80,7 +80,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [boston-marathon-2027-qualifying-standards-registration-dates-april-19, tour-de-france-2027-route-stages-dates-edinburgh-july-2, motogp-calendar-2027-22-races-buriram-march-7-valencia-november-28]
+related: [pga-championship-2027, boston-marathon-2027-qualifying-standards-registration-dates-april-19, tour-de-france-2027-route-stages-dates-edinburgh-july-2]
 draft: false
 ---
 

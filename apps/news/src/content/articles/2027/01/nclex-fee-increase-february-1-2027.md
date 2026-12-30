@@ -41,7 +41,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-school-calendar.html"
     label: "Printable school calendar"
-related: [uta-fall-2027-academic-calendar-first-day-august-23, cpa-exam-score-release-dates-2026-2027, lsat-test-dates-2026-27-registration-deadlines]
+related: [wisconsin-spring-2027-dates-recess-exams-commencement, uta-fall-2027-academic-calendar-first-day-august-23, cpa-exam-score-release-dates-2026-2027]
 draft: false
 assets:
   overlay: false

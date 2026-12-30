@@ -47,6 +47,15 @@ assets:
         - { text: "Sat., June 19, 2027 follows the Juneteenth holiday observed Friday, June 18.", src: 1, quote: "Friday, June 18 ** | Juneteenth National Independence Day" }
         - { text: "Sat., Sept. 4, 2027 comes before Labor Day, Monday, Sept. 6.", src: 1, quote: "Monday, September 06 | Labor Day" }
         - { text: "Sat., Oct. 9, 2027 comes before Columbus Day, Monday, Oct. 11.", src: 1, quote: "Monday, October 11 | Columbus Day" }
+downloads:
+  - group: "Wedding Saturdays 2027-2030 printables"
+    title: "Wedding Saturdays 2027-2030: June, September, October"
+    description: "Printable list of June, September and October Saturdays from 2027 to 2030, with 2027 holiday weekends and blank rows for venue replies."
+    preview: ../../../../assets/news/wedding-saturdays-2027/wedding-saturdays-2027-2030-planner.png
+    alt: "Printable wedding Saturdays 2027 to 2030 list for June, September and October with tick boxes and venue rows"
+    pdf: "/news/downloads/wedding-saturdays-2027/wedding-saturdays-2027-2030-planner.pdf"
+    png: "/news/downloads/wedding-saturdays-2027/wedding-saturdays-2027-2030-planner.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/wedding-saturdays-2027-2030-june-september-october-dates/wedding-saturdays-2027-2030-june-september-october-dates.jpg
   alt: "October 2027: five Saturdays: a list card with October 2, 9, 16, 23, 30, June 5, 12, 19, 26, September 4, 11, 18, 25"
@@ -77,7 +86,7 @@ internalLinks:
     label: "October 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [months-with-5-weekends-2027-five-fridays-saturdays-sundays, federal-holidays-2027-observed-dates-list, long-weekends-2027-pto-planner-bridge-days]
+related: [nyc-trash-pickup-new-years-day-2027-no-collection-friday-january-1, months-with-5-weekends-2027-five-fridays-saturdays-sundays, federal-holidays-2027-observed-dates-list]
 draft: false
 ---
 

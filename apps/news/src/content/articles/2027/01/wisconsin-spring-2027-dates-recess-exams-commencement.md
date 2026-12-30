@@ -6,6 +6,15 @@ publishedAt: "2027-01-04T11:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["uw madison spring 2027 spring break and exam dates", "uw madison spring break 2027", "uw madison spring 2027 exams", "uw madison commencement may 2027", "uw madison academic calendar spring 2027"]
+downloads:
+  - group: "UW-Madison Spring 2027 Dates printables"
+    title: "UW-Madison Spring 2027 Dates"
+    description: "UW-Madison spring 2027 first day, spring recess, last class day, exams and commencement dates."
+    preview: ../../../../assets/news/uw-madison-spring-2027/uw-madison-spring-2027-academic-calendar-dates.png
+    alt: "UW-Madison spring 2027 printable with first day, spring recess, exams and commencement dates"
+    pdf: "/news/downloads/uw-madison-spring-2027/uw-madison-spring-2027-academic-calendar-dates.pdf"
+    png: "/news/downloads/uw-madison-spring-2027/uw-madison-spring-2027-academic-calendar-dates.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/wisconsin-spring-2027-dates-recess-exams-commencement/wisconsin-spring-2027-dates-recess-exams-commencement.jpg
   alt: "UW-Madison recess March 20-28: a timeline card with Jan. 19 Instruction begins, March 20-28 Spring recess, May 2-7 Exams, May 8 Bachelor's and law"
@@ -31,7 +40,7 @@ internalLinks:
     label: "March printable calendars"
   - href: "/may-calendars.html"
     label: "May printable calendars"
-related: [college-spring-break-2027-dates-universities, spring-semester-2027-start-dates-colleges, college-finals-week-fall-2026-winter-break-dates-universities]
+related: [ucf-spring-2027-dates-spring-break-finals-commencement, college-spring-break-2027-dates-universities, spring-semester-2027-start-dates-colleges]
 draft: false
 assets:
   overlay: false

@@ -50,6 +50,15 @@ assets:
         - cells: { date: "Sun., Sept. 19, 2027", event: "Playoffs begin", source: "NBC Sports, not confirmed" }
           src: 2
           quote: "Playoffs will begin on September 19."
+downloads:
+  - group: "WNBA 2027 Key Dates printables"
+    title: "WNBA 2027 Key Dates: Draft, Season Start and Playoffs"
+    description: "One-page 2027 WNBA key dates: draft lottery, April 12 draft, and the reported free agency, season start and playoff dates."
+    preview: ../../../../assets/news/wnba-draft-2027/wnba-key-dates-2027-draft-season-playoffs.png
+    alt: "Printable 2027 WNBA date table with the draft lottery, April 12 draft, reported May 7 season start and playoffs"
+    pdf: "/news/downloads/wnba-draft-2027/wnba-key-dates-2027-draft-season-playoffs.pdf"
+    png: "/news/downloads/wnba-draft-2027/wnba-key-dates-2027-draft-season-playoffs.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/wnba-draft-2027-april-12-season-start-may-7/wnba-draft-2027-april-12-season-start-may-7.jpg
   alt: "WNBA Draft 2027: April 12: a timeline card with April 12 WNBA Draft, May 7 Season start, reported, Sept. 19 Playoffs, reported"
@@ -80,7 +89,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/may-calendars.html"
     label: "May 2027 printable calendar"
-related: [nfl-draft-2027-dates-location-washington, nba-all-star-2027-date-phoenix-rising-stars-schedule]
+related: [ncaa-wrestling-championships-2027-march-18-20-enterprise-center-st-louis, nfl-draft-2027-dates-location-washington, nba-all-star-2027-date-phoenix-rising-stars-schedule]
 draft: false
 ---
 

@@ -6,6 +6,15 @@ publishedAt: "2027-01-15T09:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["gold cup 2027 dates", "gold cup 2027 schedule", "concacaf gold cup 2027", "gold cup 2027 final"]
+downloads:
+  - group: "Gold Cup 2027 Schedule PDF printables"
+    title: "Gold Cup 2027 Schedule PDF: Stage Dates"
+    description: "A free Gold Cup 2027 schedule PDF with the draw date, each stage's dates and weekdays, and the July 11 final."
+    preview: ../../../../assets/news/gold-cup-2027/gold-cup-2027-schedule-dates.png
+    alt: "Gold Cup 2027 schedule PDF listing the draw, group stage, quarterfinals, semifinals and final"
+    pdf: "/news/downloads/gold-cup-2027/gold-cup-2027-schedule-dates.pdf"
+    png: "/news/downloads/gold-cup-2027/gold-cup-2027-schedule-dates.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/concacaf-gold-cup-2027-dates-host-venues-final-arlington/concacaf-gold-cup-2027-dates-host-venues-final-arlington.jpg
   alt: "Gold Cup final: July 11: a timeline card with April 8 Official draw, June 17 Tournament opens, July 11 Final in Arlington"
@@ -32,7 +41,7 @@ internalLinks:
     label: "June 2027 printable calendar"
   - href: "/july-calendars.html"
     label: "July 2027 printable calendar"
-related: [womens-world-cup-2027-schedule-brazil-us-uk-canada-times]
+related: [24-hours-of-le-mans-2027-dates-race-day-test-day, womens-world-cup-2027-schedule-brazil-us-uk-canada-times]
 draft: false
 assets:
   overlay: false

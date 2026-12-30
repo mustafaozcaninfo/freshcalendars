@@ -43,7 +43,7 @@ internalLinks:
     label: "October printable calendars"
   - href: "/printable-yearly-calendar.html"
     label: "printable yearly calendar"
-related: [cricket-world-cup-2027-dates-south-africa-zimbabwe-namibia-schedule, nyc-marathon-2026-start-times-road-closures-where-to-watch, marine-corps-marathon-2026-start-times-road-closures-cutoffs]
+related: [ryder-cup-2027, cricket-world-cup-2027-dates-south-africa-zimbabwe-namibia-schedule, nyc-marathon-2026-start-times-road-closures-where-to-watch]
 assets:
   overlay: false
   kicker: "Chicago Marathon 2027"

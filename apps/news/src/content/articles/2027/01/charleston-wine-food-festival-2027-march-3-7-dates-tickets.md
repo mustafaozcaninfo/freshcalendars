@@ -6,6 +6,15 @@ publishedAt: "2027-01-08T11:10:00-05:00"
 authors: [aaron-kessler]
 category: food-menus
 keywords: ["charleston wine and food festival 2027", "charleston wine and food festival 2027 dates", "charleston wine and food festival 2027 tickets", "culinary village 2027"]
+downloads:
+  - group: "Charleston Wine + Food Festival 2027 Dates printables"
+    title: "Charleston Wine + Food Festival 2027 Dates"
+    description: "Date sheet for the 2027 Charleston Wine + Food Festival with the waitlist return cutoff and the first and last festival days."
+    preview: ../../../../assets/news/charleston-wine-food-festival-2027/charleston-wine-food-festival-2027-dates.png
+    alt: "Printable Charleston Wine + Food Festival 2027 date sheet with the Feb. 15 waitlist cutoff and March 3 to 7 festival days"
+    pdf: "/news/downloads/charleston-wine-food-festival-2027/charleston-wine-food-festival-2027-dates.pdf"
+    png: "/news/downloads/charleston-wine-food-festival-2027/charleston-wine-food-festival-2027-dates.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/charleston-wine-food-festival-2027-march-3-7-dates-tickets/charleston-wine-food-festival-2027-march-3-7-dates-tickets.jpg
   alt: "Charleston Wine + Food: March 3-7: a timeline card with Feb. 15 Waitlist returns close, March 3 Festival begins, March 5-7 Culinary Village"
@@ -33,7 +42,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/february-calendars.html"
     label: "February 2027 printable calendar"
-related: [nyc-restaurant-week-winter-2027-january-19-february-11-prices, sundance-film-festival-2027-boulder-dates]
+related: [dine-out-boston-2027-february-20-march-7-prices, nyc-restaurant-week-winter-2027-january-19-february-11-prices, sundance-film-festival-2027-boulder-dates]
 assets:
   overlay: false
   kicker: "Charleston food festival"

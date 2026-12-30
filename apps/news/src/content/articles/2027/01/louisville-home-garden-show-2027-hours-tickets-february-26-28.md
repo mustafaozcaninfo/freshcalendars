@@ -82,7 +82,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [chicago-auto-show-2027-dates-hours-mccormick-place-tickets, home-maintenance-calendar-2027-monthly-checklist, detroit-auto-show-2027-dates-hours-tickets]
+related: [northwest-flower-garden-festival-2027-dates-tickets-seattle, chicago-auto-show-2027-dates-hours-mccormick-place-tickets, home-maintenance-calendar-2027-monthly-checklist]
 draft: false
 ---
 

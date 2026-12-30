@@ -6,6 +6,15 @@ publishedAt: "2027-01-15T15:10:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["Summerfest 2027 dates", "Summerfest 2027", "Summerfest Milwaukee 2027", "Summerfest 2027 headliners"]
+downloads:
+  - group: "Summerfest 2027 Dates printables"
+    title: "Summerfest 2027 Dates: Three Milwaukee Weekends"
+    description: "Summerfest 2027 weekend dates in Milwaukee and the July 1 amphitheater headliners, with a column for your plans."
+    preview: ../../../../assets/news/summerfest-2027/summerfest-2027-dates-milwaukee.png
+    alt: "Printable Summerfest 2027 dates sheet with three Milwaukee weekends from June 24 to July 10"
+    pdf: "/news/downloads/summerfest-2027/summerfest-2027-dates-milwaukee.pdf"
+    png: "/news/downloads/summerfest-2027/summerfest-2027-dates-milwaukee.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/summerfest-2027-dates-june-24-july-10-milwaukee/summerfest-2027-dates-june-24-july-10-milwaukee.jpg
   alt: "Summerfest: June 24-July 10: a list card with June 24-26 First weekend, July 1-3 Second weekend, July 8-10 Third weekend"
@@ -38,7 +47,7 @@ internalLinks:
     label: "June 2027 printable calendar"
   - href: "/july-calendars.html"
     label: "July 2027 printable calendar"
-related: [lollapalooza-2027-dates-not-announced-when-to-expect-tickets-lineup, coachella-stagecoach-2027-dates-lineup-indio, ultra-music-festival-2027-miami-dates-march-26-28]
+related: [creed-one-tour-2027-dates-cities-tickets, lollapalooza-2027-dates-not-announced-when-to-expect-tickets-lineup, coachella-stagecoach-2027-dates-lineup-indio]
 draft: false
 assets:
   overlay: false

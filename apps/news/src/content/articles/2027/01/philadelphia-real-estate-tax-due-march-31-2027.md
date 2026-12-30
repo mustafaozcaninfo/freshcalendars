@@ -6,6 +6,15 @@ publishedAt: "2027-01-10T17:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["philadelphia real estate tax due date 2027", "philadelphia property tax due date 2027", "philadelphia real estate tax installments", "philadelphia property tax rate"]
+downloads:
+  - group: "Philadelphia Real Estate Tax Due Date 2027 printables"
+    title: "Philadelphia Real Estate Tax Due Date 2027"
+    description: "Philadelphia Real Estate Tax due date for 2027 bills, March 31, on one printable page with a box to mark it done."
+    preview: ../../../../assets/news/philadelphia-real-estate-tax-2027/philadelphia-real-estate-tax-due-date-2027.png
+    alt: "Printable Philadelphia Real Estate Tax sheet showing the March 31, 2027 due date"
+    pdf: "/news/downloads/philadelphia-real-estate-tax-2027/philadelphia-real-estate-tax-due-date-2027.pdf"
+    png: "/news/downloads/philadelphia-real-estate-tax-2027/philadelphia-real-estate-tax-due-date-2027.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/philadelphia-real-estate-tax-due-march-31-2027/philadelphia-real-estate-tax-due-march-31-2027.jpg
   alt: "Philadelphia tax due March 31: a calendar page reading Wednesday 31, March 2027 2027 bills due"
@@ -36,7 +45,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [south-carolina-property-tax-due-january-15-2027-penalty-dates, deadline-falls-on-weekend-rules-irs-courts-agencies, pennsylvania-property-tax-rent-rebate-deadline-december-31-2026]
+related: [maricopa-county-property-tax-due-march-1-2027, south-carolina-property-tax-due-january-15-2027-penalty-dates, deadline-falls-on-weekend-rules-irs-courts-agencies]
 draft: false
 assets:
   overlay: false
@@ -60,7 +69,7 @@ assets:
     description: "Philadelphia Real Estate Tax due date for 2027 bills, March 31, on one printable page with a box to mark it done."
     alt: "Printable Philadelphia Real Estate Tax sheet showing the March 31, 2027 due date"
     data:
-      target: { date: "2027-03-31", label: "Real Estate Tax due date" }
+      target: { date: "2027-03-31", label: "Due" }
       columns: ["2027 Real Estate Tax bill"]
       rows:
         - { date: "2027-03-31", cells: { "2027 Real Estate Tax bill": "Payment due" }, src: 2, quote: "The 2027 bills are due March 31." }

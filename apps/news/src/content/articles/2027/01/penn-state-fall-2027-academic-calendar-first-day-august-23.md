@@ -6,6 +6,15 @@ publishedAt: "2027-01-17T11:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["penn state fall 2027 academic calendar", "penn state calendar 2027-28", "penn state first day of classes fall 2027", "penn state fall 2027 final exams"]
+downloads:
+  - group: "Penn State Fall 2027 Academic Calendar printables"
+    title: "Penn State Fall 2027 Academic Calendar"
+    description: "Penn State fall 2027 first day of classes, Labor Day, Thanksgiving Holiday, last day and final exam dates on one printable page."
+    preview: ../../../../assets/news/penn-state-fall-2027/penn-state-fall-2027-academic-calendar.png
+    alt: "Printable Penn State fall 2027 academic calendar table with class dates, holidays and final exams"
+    pdf: "/news/downloads/penn-state-fall-2027/penn-state-fall-2027-academic-calendar.pdf"
+    png: "/news/downloads/penn-state-fall-2027/penn-state-fall-2027-academic-calendar.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/penn-state-fall-2027-academic-calendar-first-day-august-23/penn-state-fall-2027-academic-calendar-first-day-august-23.jpg
   alt: "Penn State classes: Aug. 23: a timeline card with Aug. 23 Classes begin, Sept. 6 Labor Day, no classes, Dec. 10 Classes end, Dec. 13 Final exams start"
@@ -34,7 +43,7 @@ internalLinks:
     label: "August printable calendar"
   - href: "/december-calendars.html"
     label: "December printable calendar"
-related: [college-finals-week-fall-2026-winter-break-dates-universities, spring-semester-2027-start-dates-colleges, college-spring-break-2027-dates-universities]
+related: [asu-fall-2027-academic-calendar-first-day-august-19, college-finals-week-fall-2026-winter-break-dates-universities, spring-semester-2027-start-dates-colleges]
 assets:
   overlay: false
   kicker: "Penn State fall 2027 calendar"

@@ -48,7 +48,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [big-ten-mens-basketball-tournament-2027-gainbridge-fieldhouse-indianapolis, college-basketball-2026-27-key-dates-season-start-march-madness-printable, sec-championship-game-2026-date-kickoff-time-tv-atlanta]
+related: [ufl-kickoff-2027-march-26-louisville-lynn-family-field, big-ten-mens-basketball-tournament-2027-gainbridge-fieldhouse-indianapolis, college-basketball-2026-27-key-dates-season-start-march-madness-printable]
 assets:
   overlay: false
   kicker: "SEC Tournament 2027"

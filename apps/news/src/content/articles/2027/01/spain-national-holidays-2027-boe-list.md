@@ -36,7 +36,7 @@ internalLinks:
     label: "December 2027 printable calendar"
   - href: "/when-is/good-friday/"
     label: "When is Good Friday?"
-related: [uk-bank-holidays-2027-dates-england-scotland-northern-ireland, long-weekends-2027-pto-planner-bridge-days, easter-2027-march-28-good-friday-easter-monday-whats-open]
+related: [singapore-public-holidays-2027-dates-in-lieu, uk-bank-holidays-2027-dates-england-scotland-northern-ireland, long-weekends-2027-pto-planner-bridge-days]
 assets:
   noKit: "The official table entries we hold give day numbers without the month, so a kit cannot verify each date against a quote."
   overlay: false

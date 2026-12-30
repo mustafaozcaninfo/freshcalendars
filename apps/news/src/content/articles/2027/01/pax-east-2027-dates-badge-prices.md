@@ -6,6 +6,15 @@ publishedAt: "2027-01-12T15:10:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["pax east 2027 dates and badge prices", "pax east 2027", "pax east 2027 badges", "pax east 2027 tickets"]
+downloads:
+  - group: "PAX East 2027 Planner printables"
+    title: "PAX East 2027 Planner: April 22-25 and Badge Prices"
+    description: "A one-page PAX East 2027 planner with the April 22 and April 25 dates, badge prices and lines for your group."
+    preview: ../../../../assets/news/pax-east-2027/pax-east-2027-planner.png
+    alt: "PAX East 2027 planner showing April 22 and April 25 with badge prices and space for plans"
+    pdf: "/news/downloads/pax-east-2027/pax-east-2027-planner.pdf"
+    png: "/news/downloads/pax-east-2027/pax-east-2027-planner.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/pax-east-2027-dates-badge-prices/pax-east-2027-dates-badge-prices.jpg
   alt: "PAX East 2027: April 22-25: tiles reading Four-day badge $224.99, Thursday only $60, Saturday only $83, Kids, per day $25"
@@ -35,7 +44,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [video-game-release-dates-2027-calendar, the-game-awards-2026-tickets-october-29-date-december-10-nominations]
+related: [star-wars-celebration-2027-los-angeles-dates, video-game-release-dates-2027-calendar, the-game-awards-2026-tickets-october-29-date-december-10-nominations]
 draft: false
 assets:
   overlay: false

@@ -31,6 +31,15 @@ assets:
         - { date: "2027-11-24", title: "Frozen III", platforms: ["Theaters"], note: "The day before Thanksgiving", src: "https://movies.disney.com/frozen-3", quote: "Release Date: November 24, 2027" }
       unconfirmed:
         - { label: "Disney+ streaming date", why: "not yet announced" }
+downloads:
+  - group: "Frozen III 2027 Release Date Card printables"
+    title: "Frozen III 2027 Release Date Card"
+    description: "One-page 2027 date card for Frozen III, in theaters Wednesday, Nov. 24, with tick boxes. Free to print."
+    preview: ../../../../assets/news/frozen-3-2027/frozen-3-release-date-card-2027.png
+    alt: "Printable Frozen III release date card for Wednesday, Nov. 24, 2027, with tick boxes"
+    pdf: "/news/downloads/frozen-3-2027/frozen-3-release-date-card-2027.pdf"
+    png: "/news/downloads/frozen-3-2027/frozen-3-release-date-card-2027.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/frozen-3-release-date-november-24-2027-theaters/frozen-3-release-date-november-24-2027-theaters.jpg
   alt: "Frozen III Opens Nov. 24: a calendar page reading Wednesday 24, November 2027 In theaters"
@@ -63,7 +72,7 @@ internalLinks:
     label: "When is Thanksgiving?"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [2027-movies-release-dates-calendar, new-movies-in-theaters-november-2026-release-dates-hunger-games-hexed, narnia-the-magicians-nephew-release-date-imax-february-12-2027-netflix-april-2]
+related: [dragon-con-2027-dates-atlanta, 2027-movies-release-dates-calendar, new-movies-in-theaters-november-2026-release-dates-hunger-games-hexed]
 draft: false
 ---
 

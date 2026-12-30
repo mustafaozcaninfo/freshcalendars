@@ -6,6 +6,15 @@ publishedAt: "2027-01-15T07:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["24 hours of le mans 2027 dates", "24 hours of le mans 2027", "le mans 2027", "le mans test day 2027"]
+downloads:
+  - group: "24 Hours of Le Mans 2027 Dates printables"
+    title: "24 Hours of Le Mans 2027 Dates"
+    description: "One-page 24 Hours of Le Mans 2027 date sheet with Test Day, race week, the Sunday finish and Le Mans Classic."
+    preview: ../../../../assets/news/le-mans-2027/24-hours-of-le-mans-2027-date-sheet.png
+    alt: "Printable 24 Hours of Le Mans 2027 date sheet listing Test Day, race week, the finish and Le Mans Classic"
+    pdf: "/news/downloads/le-mans-2027/24-hours-of-le-mans-2027-date-sheet.pdf"
+    png: "/news/downloads/le-mans-2027/24-hours-of-le-mans-2027-date-sheet.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/24-hours-of-le-mans-2027-dates-race-day-test-day/24-hours-of-le-mans-2027-dates-race-day-test-day.jpg
   alt: "Le Mans 2027: June 9-13: a timeline card with June 6 Test Day, June 9 Race week opens, June 13 Finish, 4 p.m. local"
@@ -37,7 +46,7 @@ internalLinks:
     label: "June printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "printable weekly calendar"
-related: [rolex-24-2027-dates-daytona-nbc-tv-january-28-31, indycar-schedule-2027-17-races-indy-500-may-30, nascar-cup-schedule-2027-daytona-500-february-21-full-race-list]
+related: [french-open-2027-dates-roland-garros-schedule-tickets, rolex-24-2027-dates-daytona-nbc-tv-january-28-31, indycar-schedule-2027-17-races-indy-500-may-30]
 draft: false
 assets:
   overlay: false
@@ -76,9 +85,7 @@ assets:
           quote: "The Automobile Club de l'Ouest (ACO) has announced the 95th 24 Hours of Le Mans will take place on 9-13 June!"
         - cells: { date: "Sunday, June 13", what: "Chequered flag", detail: "4 p.m. local, 10 a.m. ET" }
           src: "https://www.24h-lemans.com/en/news/the-2027-24-hours-of-le-mans-a-unique-week-long-experience-61164"
-          quote:
-            - "Finally, at 16:00 on Sunday, the chequered flag signifies the end of the race."
-            - "95th 24 Hours of Le Mans (9-13 June 2027)"
+          quote: "Finally, at 16:00 on Sunday, the chequered flag signifies the end of the race. ... 95th 24 Hours of Le Mans (9-13 June 2027)"
         - cells: { date: "July 1 to 4", what: "Le Mans Classic", detail: "18 days after the finish" }
           src: "https://www.lemans.org/en"
           quote: "From 01 juil. 2027 to 04 juil. 2027"

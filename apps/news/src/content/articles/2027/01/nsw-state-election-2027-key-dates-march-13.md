@@ -6,6 +6,15 @@ publishedAt: "2027-01-09T09:10:00-05:00"
 authors: [christina-gerland]
 category: elections
 keywords: ["NSW state election 2027 key dates", "NSW election date 2027", "NSW early voting 2027", "NSW postal vote 2027"]
+downloads:
+  - group: "NSW State Election 2027 Key Dates and Deadlines printables"
+    title: "NSW State Election 2027 Key Dates and Deadlines"
+    description: "One page of 2027 NSW state election dates: postal voting, nominations, early voting and election day on March 13, with Done boxes."
+    preview: ../../../../assets/news/nsw-state-election-2027/nsw-state-election-2027-key-dates.png
+    alt: "Printable table of NSW State Election 2027 key dates for voters and candidates, ending with postal vote receipt on March 25"
+    pdf: "/news/downloads/nsw-state-election-2027/nsw-state-election-2027-key-dates.pdf"
+    png: "/news/downloads/nsw-state-election-2027/nsw-state-election-2027-key-dates.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/nsw-state-election-2027-key-dates-march-13/nsw-state-election-2027-key-dates-march-13.jpg
   alt: "NSW votes Saturday, March 13: a timeline card with Jan. 12 Postal requests open, Feb. 24 Nominations close, March 6 Early voting opens, March 13 Election day"
@@ -38,7 +47,7 @@ internalLinks:
     label: "January printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [afl-fixture-2027-every-round-sydney-geelong-march-17, australian-open-2027-dates-schedule-us-uk-time-zones-tv, us-australia-time-difference-after-daylight-saving-time-ends-november-1-2026]
+related: [virginia-house-of-delegates-2027-election-dates-november-2, afl-fixture-2027-every-round-sydney-geelong-march-17, australian-open-2027-dates-schedule-us-uk-time-zones-tv]
 assets:
   overlay: false
   kicker: "NSW State Election 2027"

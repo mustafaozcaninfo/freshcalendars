@@ -36,7 +36,7 @@ internalLinks:
     label: "April printable calendar"
   - href: "/when-is/daylight-savings/"
     label: "When does daylight saving time end?"
-related: [clock-changes-2027-when-does-daylight-saving-time-start-again-march-14, mexico-time-difference-after-november-1-2026-us-clocks-fall-back, daylight-saving-time-ends-november-1-2026]
+related: [sunrise-sunset-times-march-14-2027-clock-change-day-new-york-chicago-denver-los-angeles, clock-changes-2027-when-does-daylight-saving-time-start-again-march-14, mexico-time-difference-after-november-1-2026-us-clocks-fall-back]
 draft: false
 assets:
   noKit: "The clock-change kit prints the U.S. 2 a.m. rule and U.S. sunrise data; Chile changes at midnight."

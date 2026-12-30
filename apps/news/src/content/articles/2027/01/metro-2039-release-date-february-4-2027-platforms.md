@@ -35,6 +35,15 @@ assets:
       unconfirmed:
         - { label: "Price", why: "none in the Sept. 3, 2026 release" }
         - { label: "Launch hour", why: "none in the Sept. 3, 2026 release" }
+downloads:
+  - group: "Metro 2039 Release Date and Platforms printables"
+    title: "Metro 2039 Release Date and Platforms, 2027"
+    description: "A printable Metro 2039 sheet with the Feb. 4, 2027 launch date, the Feb. 5 territory date and platforms."
+    preview: ../../../../assets/news/video-games-2027/metro-2039-release-date-platforms-2027.png
+    alt: "A printable Metro 2039 release sheet showing Feb. 4 and Feb. 5, 2027 with PS5, Xbox Series X and PC"
+    pdf: "/news/downloads/video-games-2027/metro-2039-release-date-platforms-2027.pdf"
+    png: "/news/downloads/video-games-2027/metro-2039-release-date-platforms-2027.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/metro-2039-release-date-february-4-2027-platforms/metro-2039-release-date-february-4-2027-platforms.jpg
   alt: "Metro 2039 Lands Feb. 4: a calendar page reading Thursday 4, February 2027 PS5, Xbox and PC"
@@ -62,7 +71,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [video-game-release-dates-2027-calendar, forza-horizon-6-ps5-launch-january-26-2027]
+related: [trello-price-increase-february-1-2027, video-game-release-dates-2027-calendar, forza-horizon-6-ps5-launch-january-26-2027]
 draft: false
 ---
 

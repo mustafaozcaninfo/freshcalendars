@@ -90,7 +90,7 @@ internalLinks:
     label: "Printable school calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [louisville-home-garden-show-2027-hours-tickets-february-26-28, black-friday-cyber-monday-2026-sales-tax-holiday, school-calendar-2027-28-approval-tracker]
+related: [missouri-show-me-green-sales-tax-holiday-2027-april-19-25, louisville-home-garden-show-2027-hours-tickets-february-26-28, black-friday-cyber-monday-2026-sales-tax-holiday]
 draft: false
 ---
 

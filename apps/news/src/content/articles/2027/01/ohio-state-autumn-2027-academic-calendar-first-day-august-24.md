@@ -7,6 +7,15 @@ authors: [aaron-kessler]
 category: school-calendars
 keywords: ["ohio state fall 2027 academic calendar", "ohio state autumn 2027 calendar", "ohio state first day of classes 2027", "ohio state finals december 2027"]
 dateline: "Columbus, Ohio"
+downloads:
+  - group: "Ohio State Autumn 2027 Academic Calendar printables"
+    title: "Ohio State Autumn 2027 Academic Calendar"
+    description: "Ohio State Autumn 2027 first day of classes, Thanksgiving break, last class day and final exam dates on one printable page."
+    preview: ../../../../assets/news/ohio-state-autumn-2027/ohio-state-autumn-2027-academic-calendar.png
+    alt: "Ohio State Autumn 2027 printable calendar table with first day of classes, Thanksgiving break, last class day and finals"
+    pdf: "/news/downloads/ohio-state-autumn-2027/ohio-state-autumn-2027-academic-calendar.pdf"
+    png: "/news/downloads/ohio-state-autumn-2027/ohio-state-autumn-2027-academic-calendar.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/ohio-state-autumn-2027-academic-calendar-first-day-august-24/ohio-state-autumn-2027-academic-calendar-first-day-august-24.jpg
   alt: "Ohio State: Classes Aug. 24: a timeline card with Aug. 24 Classes begin, Nov. 24 Thanksgiving break, Dec. 8 Last day of classes, Dec. 10 Finals begin"
@@ -40,7 +49,7 @@ internalLinks:
     label: "August printable calendar"
   - href: "/december-calendars.html"
     label: "December printable calendar"
-related: [college-finals-week-fall-2026-winter-break-dates-universities, thanksgiving-break-2026-school-districts-dates, spring-semester-2027-start-dates-colleges]
+related: [university-of-texas-austin-fall-2027-academic-calendar-first-day-august-23, college-finals-week-fall-2026-winter-break-dates-universities, thanksgiving-break-2026-school-districts-dates]
 assets:
   overlay: false
   kicker: "Ohio State, Autumn 2027"

@@ -48,7 +48,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [cherry-blossom-festival-2027-centennial-dates-peak-bloom, deer-season-2026-opening-day-gun-season-dates-by-state, first-day-hikes-2027-state-parks]
+related: [missouri-spring-turkey-season-2027-april-19-may-9, cherry-blossom-festival-2027-centennial-dates-peak-bloom, deer-season-2026-opening-day-gun-season-dates-by-state]
 draft: false
 assets:
   overlay: false

@@ -6,6 +6,15 @@ publishedAt: "2027-01-03T13:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["ucf spring 2027", "ucf spring break 2027", "ucf finals spring 2027", "ucf spring 2027 academic calendar", "ucf commencement spring 2027"]
+downloads:
+  - group: "UCF Spring 2027 Dates printables"
+    title: "UCF Spring 2027 Dates"
+    description: "UCF spring 2027 classes, Spring Break, final exams, commencement and grade dates on one printable page."
+    preview: ../../../../assets/news/ucf-spring-2027/ucf-spring-2027-dates.png
+    alt: "UCF spring 2027 printable date sheet with Spring Break, finals and commencement"
+    pdf: "/news/downloads/ucf-spring-2027/ucf-spring-2027-dates.pdf"
+    png: "/news/downloads/ucf-spring-2027/ucf-spring-2027-dates.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/ucf-spring-2027-dates-spring-break-finals-commencement/ucf-spring-2027-dates-spring-break-finals-commencement.jpg
   alt: "UCF spring break: March 15-21: a timeline card with Jan. 11 Classes begin, March 15 Spring Break starts, April 28 Finals begin, May 6 Commencement begins"
@@ -34,7 +43,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/printable-school-calendar.html"
     label: "Printable school calendar"
-related: [college-spring-break-2027-dates-universities, spring-semester-2027-start-dates-colleges, college-finals-week-fall-2026-winter-break-dates-universities]
+related: [purdue-spring-2027-dates-spring-break-finals-commencement, college-spring-break-2027-dates-universities, spring-semester-2027-start-dates-colleges]
 draft: false
 assets:
   overlay: false

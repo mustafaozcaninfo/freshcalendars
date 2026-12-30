@@ -45,7 +45,7 @@ internalLinks:
     label: "November printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [houston-city-election-2027-mayor-filing-deadline-august-16, texas-election-calendar-2026-early-voting-dates-deadlines, 2027-elections-calendar-governor-races-kentucky-louisiana-mississippi]
+related: [nsw-state-election-2027-key-dates-march-13, houston-city-election-2027-mayor-filing-deadline-august-16, texas-election-calendar-2026-early-voting-dates-deadlines]
 draft: false
 assets:
   overlay: false

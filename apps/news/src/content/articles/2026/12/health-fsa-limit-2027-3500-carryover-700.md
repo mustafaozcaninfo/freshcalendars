@@ -92,7 +92,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [georgia-homestead-exemption-deadline-april-1-2027, fsa-2026-year-end-deadline-use-it-or-lose-it, dependent-care-fsa-limit-2026-2027-7500]
+related: [gsa-per-diem-rates-fiscal-2027-lodging-meals, georgia-homestead-exemption-deadline-april-1-2027, fsa-2026-year-end-deadline-use-it-or-lose-it]
 draft: false
 ---
 

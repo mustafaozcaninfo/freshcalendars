@@ -74,7 +74,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/may-calendars.html"
     label: "May 2027 printable calendar"
-related: [pa-trout-opener-2027-april-3-trout-size-nine-inches, tsa-confirmid-45-fee-no-real-id-holiday-travel-2026, christmas-travel-2026-busiest-days-to-fly-tsa-checkpoint-counts]
+related: [minnesota-fishing-opener-2027-may-15-governors-opener, pa-trout-opener-2027-april-3-trout-size-nine-inches, tsa-confirmid-45-fee-no-real-id-holiday-travel-2026]
 draft: false
 ---
 

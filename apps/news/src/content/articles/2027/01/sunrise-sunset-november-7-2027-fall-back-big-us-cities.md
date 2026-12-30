@@ -46,7 +46,7 @@ internalLinks:
     label: "When is daylight saving time?"
   - href: "/november-calendars.html"
     label: "November printable calendar"
-related: [sunrise-sunset-times-march-14-2027-clock-change-day-new-york-chicago-denver-los-angeles, latest-sunrise-2027-dates-by-city-when-mornings-get-lighter, sunset-times-after-daylight-saving-time-ends-2026]
+related: [new-zealand-daylight-saving-ends-april-4-2027-chatham-islands, sunrise-sunset-times-march-14-2027-clock-change-day-new-york-chicago-denver-los-angeles, latest-sunrise-2027-dates-by-city-when-mornings-get-lighter]
 draft: false
 assets:
   noKit: "The clock-change sheet compares sun times before and after the change, and this story has USNO data for Nov. 7 only."

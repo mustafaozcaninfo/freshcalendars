@@ -45,7 +45,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [ncaa-wrestling-championships-2027-march-18-20-enterprise-center-st-louis, saturday-night-hockey-schedule-march-2027-sportsnet, march-madness-2027-printable-bracket]
+related: [us-open-cup-2027-schedule-dates-rounds-final-december-15, ncaa-wrestling-championships-2027-march-18-20-enterprise-center-st-louis, saturday-night-hockey-schedule-march-2027-sportsnet]
 assets:
   overlay: false
   kicker: "Men's Frozen Four 2027"

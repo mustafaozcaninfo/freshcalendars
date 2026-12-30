@@ -6,6 +6,15 @@ publishedAt: "2027-01-16T13:10:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["Outside Lands 2027 dates", "Outside Lands 2027", "Outside Lands 2027 tickets", "Outside Lands presale 2027"]
+downloads:
+  - group: "Outside Lands 2027 Dates printables"
+    title: "Outside Lands 2027 Dates: Aug. 6-8"
+    description: "Outside Lands 2027 dates in Golden Gate Park, with space to note the general presale, the lineup, tickets and your plans."
+    preview: ../../../../assets/news/outside-lands-2027/outside-lands-2027-dates-golden-gate-park.png
+    alt: "Printable Outside Lands 2027 sheet with the Aug. 6-8 festival dates and a presale and lineup checklist"
+    pdf: "/news/downloads/outside-lands-2027/outside-lands-2027-dates-golden-gate-park.pdf"
+    png: "/news/downloads/outside-lands-2027/outside-lands-2027-dates-golden-gate-park.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/outside-lands-2027-dates-august-6-8-golden-gate-park/outside-lands-2027-dates-august-6-8-golden-gate-park.jpg
   alt: "Outside Lands: Aug. 6-8: a timeline card with Aug. 19, 2026 Eager Beaver presale, Early 2027 General presale, Aug. 6-8, 2027 Festival weekend"
@@ -33,7 +42,7 @@ internalLinks:
     label: "August 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [coachella-stagecoach-2027-dates-lineup-indio, ultra-music-festival-2027-miami-dates-march-26-28, edinburgh-fringe-and-tattoo-2027-dates-august-6-28]
+related: [summerfest-2027-dates-june-24-july-10-milwaukee, coachella-stagecoach-2027-dates-lineup-indio, ultra-music-festival-2027-miami-dates-march-26-28]
 draft: false
 assets:
   overlay: false

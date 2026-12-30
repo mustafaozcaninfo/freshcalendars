@@ -6,6 +6,15 @@ publishedAt: "2027-01-08T15:10:00-05:00"
 authors: [aaron-kessler]
 category: food-menus
 keywords: ["denver restaurant week 2027", "denver restaurant week 2027 dates", "denver restaurant week prices", "denver restaurant week march 2027"]
+downloads:
+  - group: "Denver Restaurant Week 2027 Menu Prices printables"
+    title: "Denver Restaurant Week 2027 Menu Prices"
+    description: "Denver Restaurant Week 2027 price sheet for March 5-14: the four menu prices per person, for two and for four."
+    preview: ../../../../assets/news/denver-restaurant-week-2027/denver-restaurant-week-2027-menu-prices.png
+    alt: "Printable Denver Restaurant Week 2027 price table for March 5-14 with menu costs for one, two and four people"
+    pdf: "/news/downloads/denver-restaurant-week-2027/denver-restaurant-week-2027-menu-prices.pdf"
+    png: "/news/downloads/denver-restaurant-week-2027/denver-restaurant-week-2027-menu-prices.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/denver-restaurant-week-2027-march-5-14-prices/denver-restaurant-week-2027-march-5-14-prices.jpg
   alt: "Denver menus, March 5-14: a list card with March 5-14, 2027 Friday to Sunday, $25 Per person, $35 and $45 Middle price points, $55 Top price point"
@@ -32,7 +41,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [nyc-restaurant-week-winter-2027-january-19-february-11-prices, sundance-film-festival-2027-boulder-dates]
+related: [charleston-wine-food-festival-2027-march-3-7-dates-tickets, nyc-restaurant-week-winter-2027-january-19-february-11-prices, sundance-film-festival-2027-boulder-dates]
 draft: false
 assets:
   overlay: false

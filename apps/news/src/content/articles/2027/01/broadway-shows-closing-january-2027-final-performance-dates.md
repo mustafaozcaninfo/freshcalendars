@@ -51,7 +51,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [gracie-abrams-australia-tour-2027-dates-tickets, golden-globes-oscars-2027-dates-nominations-how-to-watch-awards-calendar, sundance-film-festival-2027-boulder-dates]
+related: [frozen-3-release-date-november-24-2027-theaters, gracie-abrams-australia-tour-2027-dates-tickets, golden-globes-oscars-2027-dates-nominations-how-to-watch-awards-calendar]
 draft: false
 ---
 

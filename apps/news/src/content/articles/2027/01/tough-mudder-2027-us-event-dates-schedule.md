@@ -40,7 +40,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [mls-2027-sprint-season-schedule-february-19-opener, nyc-marathon-2026-start-times-road-closures-where-to-watch, honolulu-marathon-2026-start-time-road-closures]
+related: [ncaa-swimming-diving-championships-2027-dates-sites, mls-2027-sprint-season-schedule-february-19-opener, nyc-marathon-2026-start-times-road-closures-where-to-watch]
 draft: false
 assets:
   overlay: false

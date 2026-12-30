@@ -6,6 +6,15 @@ publishedAt: "2027-01-05T07:10:00-05:00"
 authors: [aaron-kessler]
 category: food-menus
 keywords: ["philadelphia restaurant week 2027", "philadelphia restaurant week 2027 dates", "philadelphia restaurant week 2027 prices", "center city restaurant week 2027"]
+downloads:
+  - group: "Philadelphia Restaurant Week 2027 Price Card printables"
+    title: "Philadelphia Restaurant Week 2027 Price Card"
+    description: "One-page Philadelphia Restaurant Week 2027 price card: $45 or $60 three-course dinners and $20 two-course lunches, with a box to tick."
+    preview: ../../../../assets/news/philadelphia-restaurant-week-2027/philadelphia-restaurant-week-2027-price-card.png
+    alt: "Printable Philadelphia Restaurant Week 2027 price card listing the $20 lunch and the $45 and $60 dinners with a tick box for each"
+    pdf: "/news/downloads/philadelphia-restaurant-week-2027/philadelphia-restaurant-week-2027-price-card.pdf"
+    png: "/news/downloads/philadelphia-restaurant-week-2027/philadelphia-restaurant-week-2027-price-card.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/philadelphia-restaurant-week-2027-january-24-february-6-prices/philadelphia-restaurant-week-2027-january-24-february-6-prices.jpg
   alt: "Philly dinners $45 or $60: a list card with $45 or $60 Three-course dinner, $20 Two-course lunch, Jan. 24 First day, a Sunday, Feb. 6 Last day, a Saturday"
@@ -35,7 +44,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/february-calendars.html"
     label: "February 2027 printable calendar"
-related: [nyc-restaurant-week-winter-2027-january-19-february-11-prices, restaurant-gift-card-deals-2026-bonus-cards-cheesecake-factory-panera-red-robin]
+related: [chicago-restaurant-week-2027-january-22-february-7-prices, nyc-restaurant-week-winter-2027-january-19-february-11-prices, restaurant-gift-card-deals-2026-bonus-cards-cheesecake-factory-panera-red-robin]
 draft: false
 assets:
   overlay: false

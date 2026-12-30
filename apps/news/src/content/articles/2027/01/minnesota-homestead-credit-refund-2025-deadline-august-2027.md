@@ -6,6 +6,15 @@ publishedAt: "2027-01-17T07:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["minnesota homestead credit refund deadline 2027", "minnesota homestead credit refund", "2025 homestead credit refund", "minnesota property tax refund deadline"]
+downloads:
+  - group: "Minnesota Homestead Credit Refund Deadline 2027 printables"
+    title: "Minnesota Homestead Credit Refund Deadline 2027"
+    description: "One-page sheet with the Aug. 16, 2027 deadline to file for the 2025 Minnesota Homestead Credit Refund."
+    preview: ../../../../assets/news/minnesota-homestead-credit-refund-2027/minnesota-homestead-credit-refund-deadline-2027.png
+    alt: "Printable Minnesota Homestead Credit Refund sheet with the August 16, 2027 filing deadline for 2025 claims"
+    pdf: "/news/downloads/minnesota-homestead-credit-refund-2027/minnesota-homestead-credit-refund-deadline-2027.pdf"
+    png: "/news/downloads/minnesota-homestead-credit-refund-2027/minnesota-homestead-credit-refund-deadline-2027.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/minnesota-homestead-credit-refund-2025-deadline-august-2027/minnesota-homestead-credit-refund-2025-deadline-august-2027.jpg
   alt: "2025 refund: file by Aug. 16, 2027: a calendar page reading Monday 16, August 2027 2025 refund deadline"
@@ -37,7 +46,7 @@ internalLinks:
     label: "August 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [tax-refund-schedule-2027-when-to-expect-your-refund, pennsylvania-property-tax-rent-rebate-deadline-december-31-2026]
+related: [georgia-homestead-exemption-deadline-april-1-2027, tax-refund-schedule-2027-when-to-expect-your-refund, pennsylvania-property-tax-rent-rebate-deadline-december-31-2026]
 draft: false
 assets:
   overlay: false
@@ -61,7 +70,7 @@ assets:
     description: "One-page sheet with the Aug. 16, 2027 deadline to file for the 2025 Minnesota Homestead Credit Refund."
     alt: "Printable Minnesota Homestead Credit Refund sheet with the August 16, 2027 filing deadline for 2025 claims"
     data:
-      target: { date: "2027-08-16", label: "Filing deadline" }
+      target: { date: "2027-08-16", label: "Due" }
       columns: ["What applies"]
       rows:
         - { date: "2027-08-16", cells: { "What applies": "Last day to file for the 2025 refund" }, src: 1, quote: "can file for the 2025 refund until August 16, 2027." }

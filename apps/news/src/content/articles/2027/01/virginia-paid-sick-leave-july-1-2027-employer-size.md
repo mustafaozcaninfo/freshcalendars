@@ -45,7 +45,7 @@ internalLinks:
     label: "July 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [free-fishing-days-2027-by-state, paid-family-leave-2027-rates-new-york-california-washington-new-jersey, minimum-wage-increases-january-1-2027-by-state]
+related: [florida-lobster-mini-season-2027-july-28-29, free-fishing-days-2027-by-state, paid-family-leave-2027-rates-new-york-california-washington-new-jersey]
 draft: false
 assets:
   overlay: false

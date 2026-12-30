@@ -6,6 +6,15 @@ publishedAt: "2027-01-12T09:10:00-05:00"
 authors: [aaron-kessler]
 category: food-menus
 keywords: ["seattle restaurant week 2027", "seattle restaurant week 2027 dates", "seattle restaurant week 2027 prices", "seattle restaurant week spring 2027"]
+downloads:
+  - group: "Seattle Restaurant Week 2027 Dates and Deadlines printables"
+    title: "Seattle Restaurant Week 2027 Dates and Deadlines"
+    description: "One-page Seattle Restaurant Week 2027 sheet: April 18 to May 1 event dates, $20 to $65 menu prices and the restaurant deadlines."
+    preview: ../../../../assets/news/seattle-restaurant-week-2027/seattle-restaurant-week-2027-dates-prices.png
+    alt: "Printable Seattle Restaurant Week 2027 dates sheet with March 28, April 4, April 18 and May 1"
+    pdf: "/news/downloads/seattle-restaurant-week-2027/seattle-restaurant-week-2027-dates-prices.pdf"
+    png: "/news/downloads/seattle-restaurant-week-2027/seattle-restaurant-week-2027-dates-prices.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/seattle-restaurant-week-2027-april-18-may-1-prices/seattle-restaurant-week-2027-april-18-may-1-prices.jpg
   alt: "Seattle menus $20 to $65: tiles reading $20 to $65 Menu prices, April 18 First day, a Sunday, May 1 Last day, a Saturday"
@@ -34,7 +43,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/may-calendars.html"
     label: "May 2027 printable calendar"
-related: [nyc-restaurant-week-winter-2027-january-19-february-11-prices, restaurant-gift-card-deals-2026-bonus-cards-cheesecake-factory-panera-red-robin]
+related: [denver-restaurant-week-2027-march-5-14-prices, nyc-restaurant-week-winter-2027-january-19-february-11-prices, restaurant-gift-card-deals-2026-bonus-cards-cheesecake-factory-panera-red-robin]
 draft: false
 assets:
   overlay: false

@@ -49,7 +49,16 @@ internalLinks:
     label: "August printable calendars"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [pokemon-go-january-2027-events-calendar-every-date-and-time, mcdonalds-pokemon-happy-meal-2026-release-date-toys-cards, video-game-release-dates-2027-calendar]
+related: [chromebook-auto-update-expiration-dates-2027, pokemon-go-january-2027-events-calendar-every-date-and-time, mcdonalds-pokemon-happy-meal-2026-release-date-toys-cards]
+downloads:
+  - group: "Pokémon World Championships 2027 Dates and Planner printables"
+    title: "Pokémon World Championships 2027 Dates and Planner"
+    description: "Pokémon World Championships 2027 weekend, Aug. 13-15 at Singapore Expo, with lines for a flight, hotel and the days you will attend."
+    preview: ../../../../assets/news/pokemon-worlds-2027/pokemon-world-championships-2027-dates-planner.png
+    alt: "Printable planner for the Pokémon World Championships 2027, Aug. 13-15 at Singapore Expo"
+    pdf: "/news/downloads/pokemon-worlds-2027/pokemon-world-championships-2027-dates-planner.pdf"
+    png: "/news/downloads/pokemon-worlds-2027/pokemon-world-championships-2027-dates-planner.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/pokemon-worlds-2027-singapore-expo-dates/pokemon-worlds-2027-singapore-expo-dates.jpg
   alt: "Aug. 13-15, 2027 in Singapore: tiles reading Dates Aug. 13-15, Venue Singapore Expo, Year 2027"

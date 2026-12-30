@@ -76,6 +76,15 @@ assets:
           quote: "Dec. 2027 | 1/3/2028 | 12/31/2027"
       note:
         - "TRS says paper checks not received within 30 days of the issue date should be reported to 877-927-5877."
+downloads:
+  - group: "Illinois TRS Pay Dates 2027 printables"
+    title: "Illinois TRS Pay Dates 2027"
+    description: "One-page table of Illinois TRS direct deposit and check mailing dates from December 2026 to December 2027 benefits."
+    preview: ../../../../assets/news/illinois-trs-pay-dates-2027/illinois-trs-pay-dates-2027.png
+    alt: "Printable table of Illinois TRS pay dates 2027 with direct deposit and check mailing dates by benefit month"
+    pdf: "/news/downloads/illinois-trs-pay-dates-2027/illinois-trs-pay-dates-2027.pdf"
+    png: "/news/downloads/illinois-trs-pay-dates-2027/illinois-trs-pay-dates-2027.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/illinois-trs-pay-dates-2027/illinois-trs-pay-dates-2027.jpg
   alt: "Illinois TRS deposit: Jan. 4: a timeline card with Jan. 4 December 2026 benefit, Feb. 1 January 2027 benefit, March 1 February 2027 benefit"
@@ -103,7 +112,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [social-security-payment-schedule-2027-every-date-pdf-chart, semi-monthly-pay-schedule-2027-15th-and-last-day-paydays, social-security-payment-schedule-january-2027-first-cola-checks]
+related: [opm-annuity-payment-dates-2027, social-security-payment-schedule-2027-every-date-pdf-chart, semi-monthly-pay-schedule-2027-15th-and-last-day-paydays]
 draft: false
 ---
 

@@ -6,6 +6,15 @@ publishedAt: "2027-01-03T11:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["purdue spring 2027 calendar", "purdue spring break 2027", "purdue finals week spring 2027", "purdue spring 2027 commencement", "purdue academic calendar 2026-27"]
+downloads:
+  - group: "Purdue Spring 2027 Academic Calendar Dates printables"
+    title: "Purdue Spring 2027 Academic Calendar Dates"
+    description: "Purdue University spring 2027 classes, spring break, graduation application, final exams and commencement dates."
+    preview: ../../../../assets/news/purdue-spring-2027/purdue-spring-2027-academic-calendar-dates.png
+    alt: "Purdue spring 2027 calendar printable with class dates, spring break, final exams and commencement"
+    pdf: "/news/downloads/purdue-spring-2027/purdue-spring-2027-academic-calendar-dates.pdf"
+    png: "/news/downloads/purdue-spring-2027/purdue-spring-2027-academic-calendar-dates.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/purdue-spring-2027-dates-spring-break-finals-commencement/purdue-spring-2027-dates-spring-break-finals-commencement.jpg
   alt: "Purdue finals: May 3-8, 2027: a timeline card with Jan. 11 Classes begin, March 15-20 Spring break, May 3-8 Final exams, May 13-15 Commencement"
@@ -31,7 +40,7 @@ internalLinks:
     label: "March printable calendars"
   - href: "/may-calendars.html"
     label: "May printable calendars"
-related: [college-spring-break-2027-dates-universities, spring-semester-2027-start-dates-colleges, college-finals-week-fall-2026-winter-break-dates-universities]
+related: [penn-state-spring-2027-dates-spring-break-finals-commencement, college-spring-break-2027-dates-universities, spring-semester-2027-start-dates-colleges]
 assets:
   overlay: false
   kicker: "Purdue University, spring 2027"

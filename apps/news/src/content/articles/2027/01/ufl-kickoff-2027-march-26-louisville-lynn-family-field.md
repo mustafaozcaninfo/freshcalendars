@@ -6,6 +6,15 @@ publishedAt: "2027-01-10T11:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["ufl 2027 kickoff", "ufl 2027 kickoff date and time", "ufl 2027 season start", "lynn family field ufl"]
+downloads:
+  - group: "UFL 2027 Kickoff Watch Guide printables"
+    title: "UFL 2027 Kickoff Watch Guide: Friday, March 26"
+    description: "Printable UFL 2027 Kickoff guide: Friday, March 26 at Lynn Family Field, with ET, CT, MT and PT start times and a score box."
+    preview: ../../../../assets/news/ufl-2027/ufl-kickoff-2027-watch-guide.png
+    alt: "Printable UFL 2027 Kickoff watch guide with the March 26 start time in four U.S. time zones and a score box"
+    pdf: "/news/downloads/ufl-2027/ufl-kickoff-2027-watch-guide.pdf"
+    png: "/news/downloads/ufl-2027/ufl-kickoff-2027-watch-guide.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/ufl-kickoff-2027-march-26-louisville-lynn-family-field/ufl-kickoff-2027-march-26-louisville-lynn-family-field.jpg
   alt: "UFL kickoff: Friday, March 26: a calendar page reading Friday 26, March 2027 Kickoff 8 p.m. ET"
@@ -33,7 +42,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [nfl-draft-2027-dates-location-washington, nfl-draft-order-2027-first-round-picks-traded]
+related: [big-ten-mens-basketball-tournament-2027-gainbridge-fieldhouse-indianapolis, nfl-draft-2027-dates-location-washington, nfl-draft-order-2027-first-round-picks-traded]
 assets:
   overlay: false
   kicker: "UFL Kickoff, March 26, 2027"

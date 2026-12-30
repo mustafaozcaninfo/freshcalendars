@@ -6,6 +6,15 @@ publishedAt: "2027-01-13T17:10:00-05:00"
 authors: [christina-gerland]
 category: elections
 keywords: ["Pennsylvania 2027 municipal primary", "Pennsylvania primary date 2027", "Pennsylvania voter registration deadline 2027", "Pennsylvania mail ballot deadline 2027", "Pennsylvania election November 2 2027"]
+downloads:
+  - group: "Pennsylvania 2027 Primary and Election Deadlines printables"
+    title: "Pennsylvania 2027 Primary and Election Deadlines"
+    description: "One-page list of Pennsylvania's 2027 municipal primary and November election dates, with registration and mail ballot deadlines."
+    preview: ../../../../assets/news/pennsylvania-elections-2027/pennsylvania-2027-primary-election-deadlines.png
+    alt: "Pennsylvania 2027 municipal primary and election deadlines printable with May 3, May 11, May 18, Oct. 18 and Nov. 2 dates"
+    pdf: "/news/downloads/pennsylvania-elections-2027/pennsylvania-2027-primary-election-deadlines.pdf"
+    png: "/news/downloads/pennsylvania-elections-2027/pennsylvania-2027-primary-election-deadlines.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/pennsylvania-2027-municipal-primary-may-18-deadlines/pennsylvania-2027-municipal-primary-may-18-deadlines.jpg
   alt: "Primary May 18: register by May 3: a timeline card with May 3 Register to vote, May 11 Mail ballot request, May 18 Municipal primary, Nov. 2 Municipal election"
@@ -37,7 +46,7 @@ internalLinks:
     label: "November printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [pennsylvania-2026-election-governor-mail-ballot-deadlines, mail-ballot-deadlines-2026-by-state, wisconsin-spring-election-2027-april-6-nomination-papers-december-1]
+related: [uk-local-elections-2027-registration-postal-vote-deadlines, pennsylvania-2026-election-governor-mail-ballot-deadlines, mail-ballot-deadlines-2026-by-state]
 draft: false
 assets:
   overlay: false

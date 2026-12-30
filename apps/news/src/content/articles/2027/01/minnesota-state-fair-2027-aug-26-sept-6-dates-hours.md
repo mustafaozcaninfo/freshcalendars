@@ -37,6 +37,15 @@ assets:
         - { text: "Sept. 6 gate ticket sales end at 5:30 p.m.", src: 1, quote: "Online ticket sales will end at 5 p.m. and in-person gate ticket sales will end at 5:30 p.m." }
       unconfirmed:
         - { label: "Daily gate hours before Sept. 6", why: "check the fair's separate hours page" }
+downloads:
+  - group: "Minnesota State Fair 2027 Visit Planner printables"
+    title: "Minnesota State Fair 2027 Visit Planner"
+    description: "One-page Minnesota State Fair 2027 planner with the fair dates, Labor Day closing times and blank rows for your visit."
+    preview: ../../../../assets/news/minnesota-state-fair-2027/minnesota-state-fair-2027-visit-planner.png
+    alt: "Printable Minnesota State Fair 2027 visit planner with fair dates, Labor Day hours and blank rows"
+    pdf: "/news/downloads/minnesota-state-fair-2027/minnesota-state-fair-2027-visit-planner.pdf"
+    png: "/news/downloads/minnesota-state-fair-2027/minnesota-state-fair-2027-visit-planner.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/minnesota-state-fair-2027-aug-26-sept-6-dates-hours/minnesota-state-fair-2027-aug-26-sept-6-dates-hours.jpg
   alt: "12 days, Aug. 26 to Sept. 6: a timeline card with Aug. 26 Fair opens, Sept. 6 Labor Day, last day"
@@ -62,7 +71,7 @@ internalLinks:
     label: "September printable calendar"
   - href: "/when-is/labor-day/"
     label: "When is Labor Day?"
-related: [long-weekends-2027-pto-planner-bridge-days, labour-day-2027-canada-september-6-whats-open]
+related: [wmata-metrorail-fare-increase-proposed-july-1-2027, long-weekends-2027-pto-planner-bridge-days, labour-day-2027-canada-september-6-whats-open]
 draft: false
 ---
 

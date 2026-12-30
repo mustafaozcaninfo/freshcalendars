@@ -33,6 +33,15 @@ assets:
       fill:
         title: "Weekly episodes in between (tick when watched)"
         labels: ["Episode 3, Feb. 17", "Episode 4, Feb. 24", "Episode 5, March 3", "Episode 6, March 10"]
+downloads:
+  - group: "Prodigies Apple TV Watch Schedule 2027 printables"
+    title: "Prodigies Apple TV Watch Schedule 2027"
+    description: "One-page Prodigies watch schedule: two episodes on Feb. 10, 2027, then weekly episodes through March 17, with boxes and lines to mark them."
+    preview: ../../../../assets/news/prodigies-apple-tv-2027/prodigies-apple-tv-2027-watch-schedule.png
+    alt: "Printable Prodigies watch schedule with the Feb. 10, 2027 premiere and the March 17 last episode on Apple TV"
+    pdf: "/news/downloads/prodigies-apple-tv-2027/prodigies-apple-tv-2027-watch-schedule.pdf"
+    png: "/news/downloads/prodigies-apple-tv-2027/prodigies-apple-tv-2027-watch-schedule.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/prodigies-apple-tv-will-sharpe-february-10-2027-premiere/prodigies-apple-tv-will-sharpe-february-10-2027-premiere.jpg
   alt: "Prodigies starts Feb. 10, 2027: a timeline card with Feb. 10 Episodes 1 and 2, Feb. 17 Episode 3, Mar. 17 Episode 7"
@@ -57,7 +66,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [new-on-apple-tv-december-2026-release-dates, midseason-tv-premiere-dates-2027-every-network-show]
+related: [fathom-big-screen-classics-2027-dates-casablanca-godfather, new-on-apple-tv-december-2026-release-dates, midseason-tv-premiere-dates-2027-every-network-show]
 draft: false
 ---
 

@@ -34,6 +34,15 @@ assets:
         - { date: "2027-03-10", title: "Early purchase bonus cutoff", platforms: ["Switch 2", "PS5", "Xbox Series X|S", "Steam"], note: "Buy by this date", src: "https://www.koeitecmoamerica.com/?p=3877", quote: "The Early Purchase Bonus is available to everyone who purchases the game by March 10, 2027." }
       unconfirmed:
         - { label: "Edition prices", why: "Not given in the Sept. 8 press release" }
+downloads:
+  - group: "Atelier Karia Release Date and Bonus Cutoff printables"
+    title: "Atelier Karia Release Date and Bonus Cutoff, 2027"
+    description: "Atelier Karia dates to tick off: the Feb. 25, 2027 release on four platforms and the March 10 cutoff for the early purchase bonus."
+    preview: ../../../../assets/news/atelier-karia-2027/atelier-karia-release-dates-2027.png
+    alt: "Printable Atelier Karia release tracker with the February 25 release and March 10 bonus cutoff"
+    pdf: "/news/downloads/atelier-karia-2027/atelier-karia-release-dates-2027.pdf"
+    png: "/news/downloads/atelier-karia-2027/atelier-karia-release-dates-2027.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/atelier-karia-release-date-february-25-2027-editions/atelier-karia-release-date-february-25-2027-editions.jpg
   alt: "Atelier Karia: Feb. 25, 2027: a timeline card with Feb. 25 Game release, March 10 Last day for bonus"
@@ -58,7 +67,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [video-game-release-dates-2027-calendar, forza-horizon-6-ps5-launch-january-26-2027]
+related: [persona-4-revival-release-date-february-18-2027-editions-prices, video-game-release-dates-2027-calendar, forza-horizon-6-ps5-launch-january-26-2027]
 draft: false
 ---
 

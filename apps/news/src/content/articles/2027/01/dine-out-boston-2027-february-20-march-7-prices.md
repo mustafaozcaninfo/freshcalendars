@@ -44,7 +44,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [chicago-restaurant-week-2027-january-22-february-7-prices, nyc-restaurant-week-winter-2027-january-19-february-11-prices, restaurant-gift-card-deals-2026-bonus-cards-cheesecake-factory-panera-red-robin]
+related: [philadelphia-restaurant-week-2027-january-24-february-6-prices, chicago-restaurant-week-2027-january-22-february-7-prices, nyc-restaurant-week-winter-2027-january-19-february-11-prices]
 draft: false
 assets:
   overlay: false

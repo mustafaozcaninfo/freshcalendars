@@ -6,6 +6,15 @@ publishedAt: "2027-01-18T08:10:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["burning man 2027 dates", "burning man 2027 ticket sale", "burning man 2027 theme", "black rock city 2027"]
+downloads:
+  - group: "Burning Man 2027 Planner printables"
+    title: "Burning Man 2027 Planner: Aug. 29 to Sept. 6"
+    description: "A one-page Burning Man 2027 planner with the Aug. 29 and Sept. 6 dates of Black Rock City, a plan column and lines for your camp."
+    preview: ../../../../assets/news/burning-man-2027/burning-man-2027-dates-planner.png
+    alt: "Burning Man 2027 planner showing Aug. 29 and Sept. 6 in the Nevada desert with space for plans"
+    pdf: "/news/downloads/burning-man-2027/burning-man-2027-dates-planner.pdf"
+    png: "/news/downloads/burning-man-2027/burning-man-2027-dates-planner.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/burning-man-2027-dates-spellbound-ticket-sale-date/burning-man-2027-dates-spellbound-ticket-sale-date.jpg
   alt: "Burning Man 2027: Aug. 29: tiles reading Dates Aug. 29 to Sept. 6, Theme Spellbound, City rises for Eight days"
@@ -36,7 +45,7 @@ internalLinks:
     label: "August 2027 printable calendar"
   - href: "/september-calendars.html"
     label: "September 2027 printable calendar"
-related: [coachella-stagecoach-2027-dates-lineup-indio, lollapalooza-2027-dates-not-announced-when-to-expect-tickets-lineup, ultra-music-festival-2027-miami-dates-march-26-28]
+related: [gracie-abrams-australia-tour-2027-dates-tickets, coachella-stagecoach-2027-dates-lineup-indio, lollapalooza-2027-dates-not-announced-when-to-expect-tickets-lineup]
 draft: false
 assets:
   overlay: false

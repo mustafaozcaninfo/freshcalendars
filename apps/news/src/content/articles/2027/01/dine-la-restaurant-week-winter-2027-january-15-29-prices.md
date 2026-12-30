@@ -43,7 +43,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [dine-out-boston-2027-february-20-march-7-prices, nyc-restaurant-week-winter-2027-january-19-february-11-prices]
+related: [seattle-restaurant-week-2027-april-18-may-1-prices, dine-out-boston-2027-february-20-march-7-prices, nyc-restaurant-week-winter-2027-january-19-february-11-prices]
 draft: false
 assets:
   overlay: false

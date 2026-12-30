@@ -7,6 +7,15 @@ authors: [jessica-hartwell]
 category: entertainment
 keywords: ["dragon con 2027 dates", "dragon con 2027", "dragon con atlanta 2027", "dragon con labor day weekend 2027"]
 dateline: "Atlanta"
+downloads:
+  - group: "Dragon Con 2027 Planner printables"
+    title: "Dragon Con 2027 Planner: Atlanta, Sept. 2-6"
+    description: "A one-page Dragon Con 2027 planner with the Sept. 2 and Sept. 6 dates in downtown Atlanta, a plan column and lines for your group."
+    preview: ../../../../assets/news/dragon-con-2027/dragon-con-2027-atlanta-planner.png
+    alt: "Dragon Con 2027 planner showing Sept. 2 and Sept. 6 in downtown Atlanta with space for plans"
+    pdf: "/news/downloads/dragon-con-2027/dragon-con-2027-atlanta-planner.pdf"
+    png: "/news/downloads/dragon-con-2027/dragon-con-2027-atlanta-planner.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/dragon-con-2027-dates-atlanta/dragon-con-2027-dates-atlanta.jpg
   alt: "Dragon Con 2027: Sept. 2-6: a calendar page reading Thursday 2, September 2027 Ends Monday, Sept. 6"
@@ -31,7 +40,7 @@ internalLinks:
     label: "September 2027 printable calendar"
   - href: "/when-is/labor-day/"
     label: "When is Labor Day?"
-related: [coachella-stagecoach-2027-dates-lineup-indio, edc-las-vegas-2027-dates-may-14-16-21-23]
+related: [burning-man-2027-dates-spellbound-ticket-sale-date, coachella-stagecoach-2027-dates-lineup-indio, edc-las-vegas-2027-dates-may-14-16-21-23]
 draft: false
 assets:
   overlay: false

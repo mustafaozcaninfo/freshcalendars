@@ -39,7 +39,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [wmata-metrorail-fare-increase-proposed-july-1-2027, toll-increases-january-2027-by-road, capmetro-austin-fares-january-10-2027]
+related: [minnesota-state-fair-2027-aug-26-sept-6-dates-hours, wmata-metrorail-fare-increase-proposed-july-1-2027, toll-increases-january-2027-by-road]
 draft: false
 assets:
   overlay: false

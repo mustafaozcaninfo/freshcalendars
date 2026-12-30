@@ -42,6 +42,15 @@ assets:
       unconfirmed:
         - { label: "Round days and tee times", why: "Not given in the announcements used for this sheet" }
         - { label: "Ticket prices", why: "Not given in the announcements used for this sheet" }
+downloads:
+  - group: "PGA Championship 2027 at PGA Frisco printables"
+    title: "PGA Championship 2027 at PGA Frisco"
+    description: "Printable 2027 PGA Championship sheet with the May 17-23 dates, the PGA Frisco course, city, defending champion and a notes area."
+    preview: ../../../../assets/news/pga-championship-2027/pga-championship-2027-printable.png
+    alt: "Printable fact sheet for the 2027 PGA Championship, May 17-23 at Fields Ranch East at PGA Frisco"
+    pdf: "/news/downloads/pga-championship-2027/pga-championship-2027-printable.pdf"
+    png: "/news/downloads/pga-championship-2027/pga-championship-2027-printable.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/pga-championship-2027/pga-championship-2027.jpg
   alt: "PGA Championship: May 17-23: tiles reading Dates in 2027 May 17-23, Course Fields Ranch East, Defending champion Aaron Rai"
@@ -78,7 +87,7 @@ internalLinks:
     label: "2027 printable yearly calendar"
   - href: "/when-is/memorial-day/"
     label: "When is Memorial Day?"
-related: [pga-tour-schedule-2027-every-event-majors-signature-events, golf-schedule-january-2027-american-express-sentry-dubai-desert-classic, lpga-schedule-2027-33-events-five-majors]
+related: [miami-grand-prix-2027-dates-race-time-tickets, pga-tour-schedule-2027-every-event-majors-signature-events, golf-schedule-january-2027-american-express-sentry-dubai-desert-classic]
 draft: false
 ---
 

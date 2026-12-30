@@ -42,7 +42,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [fiscal-year-2027-dates-federal-october-1-2026-september-30-2027, federal-pay-period-calendar-2027-pay-dates-nfc-gsa-printable, irs-mileage-rate-2027-76-5-cents]
+related: [minnesota-homestead-credit-refund-2025-deadline-august-2027, fiscal-year-2027-dates-federal-october-1-2026-september-30-2027, federal-pay-period-calendar-2027-pay-dates-nfc-gsa-printable]
 draft: false
 assets:
   overlay: false

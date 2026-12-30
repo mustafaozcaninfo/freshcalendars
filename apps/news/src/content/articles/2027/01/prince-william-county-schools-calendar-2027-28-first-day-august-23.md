@@ -41,7 +41,7 @@ internalLinks:
     label: "August printable calendars"
   - href: "/december-calendars.html"
     label: "December printable calendars"
-related: [ncaa-mens-basketball-recruiting-calendar-2027-dead-quiet-periods, fcps-calendar-2027-28-first-day-august-23-winter-break, dcps-calendar-2027-28-first-day-august-23]
+related: [ohio-state-autumn-2027-academic-calendar-first-day-august-24, ncaa-mens-basketball-recruiting-calendar-2027-dead-quiet-periods, fcps-calendar-2027-28-first-day-august-23-winter-break]
 assets:
   overlay: false
   kicker: "Prince William County, 2027-28"

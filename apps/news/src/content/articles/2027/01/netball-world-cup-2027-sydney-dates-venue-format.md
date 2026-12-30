@@ -6,6 +6,15 @@ publishedAt: "2027-01-17T16:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["netball world cup 2027", "netball world cup 2027 sydney", "netball world cup 2027 dates", "netball world cup 2027 venue"]
+downloads:
+  - group: "Netball World Cup 2027 Dates printables"
+    title: "Netball World Cup 2027 Dates, Sydney"
+    description: "One-page Netball World Cup 2027 date sheet: ticket release month, opening and final days in Sydney and the next editions."
+    preview: ../../../../assets/news/netball-world-cup-2027/netball-world-cup-2027-date-sheet.png
+    alt: "Printable Netball World Cup 2027 date sheet with the Sydney tournament dates, ticket release month and next editions"
+    pdf: "/news/downloads/netball-world-cup-2027/netball-world-cup-2027-date-sheet.pdf"
+    png: "/news/downloads/netball-world-cup-2027/netball-world-cup-2027-date-sheet.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/netball-world-cup-2027-sydney-dates-venue-format/netball-world-cup-2027-sydney-dates-venue-format.jpg
   alt: "Netball World Cup: Aug. 25, 2027: a timeline card with Feb. 2027 Second ticket release, Aug. 25 Opening day, Sept. 5 Final day"
@@ -34,7 +43,7 @@ internalLinks:
     label: "August 2027 printable calendar"
   - href: "/september-calendars.html"
     label: "September 2027 printable calendar"
-related: [womens-world-cup-2027-schedule-brazil-us-uk-canada-times, rugby-world-cup-2027-schedule-52-matches-et-uk-times, afl-fixture-2027-every-round-sydney-geelong-march-17]
+related: [invictus-games-birmingham-2027-dates-nec-venue, womens-world-cup-2027-schedule-brazil-us-uk-canada-times, rugby-world-cup-2027-schedule-52-matches-et-uk-times]
 draft: false
 assets:
   overlay: false

@@ -35,6 +35,15 @@ assets:
       unconfirmed:
         - { label: "Match start times", why: "Not confirmed" }
         - { label: "Break week dates", why: "Not confirmed; the break follows week 4" }
+downloads:
+  - group: "LEC Winter Split 2027 Schedule printables"
+    title: "LEC Winter Split 2027 Schedule"
+    description: "Printable LEC Winter 2027 dates: regular season start and end, playoff start and the March 14 Winter Finals, with a column for your pick."
+    preview: ../../../../assets/news/lec-2027/lec-winter-split-2027-schedule.png
+    alt: "Printable LEC Winter Split 2027 schedule with regular season, playoff and Winter Finals dates"
+    pdf: "/news/downloads/lec-2027/lec-winter-split-2027-schedule.pdf"
+    png: "/news/downloads/lec-2027/lec-winter-split-2027-schedule.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/lec-winter-split-2027-schedule-dates/lec-winter-split-2027-schedule-dates.jpg
   alt: "LEC Winter starts Jan. 15: a timeline card with Jan. 15 Regular season starts, Feb. 21 Regular season ends, Feb. 27 Playoffs start, March 14 Winter Finals"
@@ -63,7 +72,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [lol-worlds-2026-schedule-tickets]
+related: [windows-11-25h2-home-pro-end-of-support-october-13-2027, lol-worlds-2026-schedule-tickets]
 draft: false
 ---
 

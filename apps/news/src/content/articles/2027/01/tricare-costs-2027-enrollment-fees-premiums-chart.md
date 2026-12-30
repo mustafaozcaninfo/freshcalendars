@@ -42,7 +42,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [tricare-open-season-2026-november-9-december-8-dates, federal-benefits-open-season-2026-dates-fehb-premiums, medicare-part-d-2027-deductible-700-out-of-pocket-cap-2400]
+related: [social-security-wage-base-2027-192300, tricare-open-season-2026-november-9-december-8-dates, federal-benefits-open-season-2026-dates-fehb-premiums]
 assets:
   overlay: false
   kicker: "Tricare costs, calendar year 2027"

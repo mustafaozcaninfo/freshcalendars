@@ -6,6 +6,15 @@ publishedAt: "2027-01-15T17:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["wimbledon 2027 dates", "when is wimbledon 2027", "wimbledon 2027 qualifying", "wimbledon 2027 schedule"]
+downloads:
+  - group: "Wimbledon 2027 Dates PDF printables"
+    title: "Wimbledon 2027 Dates PDF: June 28 to July 11"
+    description: "A free two-week Wimbledon 2027 calendar, June 28 to July 11, with qualifying dates marked as still to be confirmed."
+    preview: ../../../../assets/news/wimbledon-2027/wimbledon-2027-dates-calendar.png
+    alt: "Wimbledon 2027 dates printable showing the two weeks from June 28 to July 11 by weekday"
+    pdf: "/news/downloads/wimbledon-2027/wimbledon-2027-dates-calendar.pdf"
+    png: "/news/downloads/wimbledon-2027/wimbledon-2027-dates-calendar.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/wimbledon-2027/wimbledon-2027.jpg
   alt: "Wimbledon 2027: June 28: a calendar page reading Monday 28, June 2027 Ends Sunday, July 11"
@@ -32,7 +41,7 @@ internalLinks:
     label: "June 2027 printable calendar"
   - href: "/july-calendars.html"
     label: "July 2027 printable calendar"
-related: [australian-open-2027-dates-schedule-us-uk-time-zones-tv, june-2027-important-dates-holidays-days-until, july-2027-important-dates-holidays-days-until]
+related: [world-aquatics-championships-budapest-2027-dates-by-discipline, australian-open-2027-dates-schedule-us-uk-time-zones-tv, june-2027-important-dates-holidays-days-until]
 draft: false
 assets:
   overlay: false

@@ -59,7 +59,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/february-calendars.html"
     label: "February 2027 printable calendar"
-related: [texas-sales-tax-holiday-2027-august-6-8-clothing-under-100, martin-luther-king-jr-day-2027-january-18-whats-closed, presidents-day-2027-february-15-whats-open-closed]
+related: [busch-gardens-tampa-2027-event-dates-food-wine-concerts, texas-sales-tax-holiday-2027-august-6-8-clothing-under-100, martin-luther-king-jr-day-2027-january-18-whats-closed]
 draft: false
 assets:
   overlay: false

@@ -40,7 +40,7 @@ internalLinks:
     label: "When is daylight saving time?"
   - href: "/march-calendars.html"
     label: "March printable calendar"
-related: [new-zealand-daylight-saving-ends-april-4-2027-chatham-islands, clock-changes-2027-when-does-daylight-saving-time-start-again-march-14, latest-sunrise-2027-dates-by-city-when-mornings-get-lighter]
+related: [arizona-hawaii-time-difference-march-14-2027, new-zealand-daylight-saving-ends-april-4-2027-chatham-islands, clock-changes-2027-when-does-daylight-saving-time-start-again-march-14]
 draft: false
 assets:
   noKit: "The clock-change sheet compares March 13 and 15 data, and this story covers March 14 only."

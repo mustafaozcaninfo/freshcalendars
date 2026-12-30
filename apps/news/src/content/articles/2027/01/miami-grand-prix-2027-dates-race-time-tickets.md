@@ -37,6 +37,15 @@ assets:
       unconfirmed:
         - { label: "Qualifying and practice times", why: "Not confirmed" }
         - { label: "TV channel", why: "Not confirmed" }
+downloads:
+  - group: "Miami Grand Prix 2027 Race Time printables"
+    title: "Miami Grand Prix 2027 Race Time, Sunday, May 2"
+    description: "A free Miami Grand Prix 2027 sheet: the Sunday, May 2 race start in Eastern, Central, Mountain and Pacific time, with room for your pick."
+    preview: ../../../../assets/news/miami-grand-prix-2027/miami-grand-prix-2027-race-time.png
+    alt: "Miami Grand Prix 2027 printable showing the May 2 race start in four U.S. time zones"
+    pdf: "/news/downloads/miami-grand-prix-2027/miami-grand-prix-2027-race-time.pdf"
+    png: "/news/downloads/miami-grand-prix-2027/miami-grand-prix-2027-race-time.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/miami-grand-prix-2027-dates-race-time-tickets/miami-grand-prix-2027-dates-race-time-tickets.jpg
   alt: "Miami GP: race at 4 p.m. ET: a calendar page reading Sunday 2, May 2027 Race 4 p.m. ET"
@@ -71,7 +80,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/april-calendars.html"
     label: "April 2027 printable calendar"
-related: [f1-calendar-2027-race-dates-sprint-weekends-printable, kentucky-derby-2027-may-1-post-time-triple-crown-dates, f1-2027-pre-season-testing-bahrain-february-24-27-dates]
+related: [boston-marathon-2027-qualifying-standards-registration-dates-april-19, f1-calendar-2027-race-dates-sprint-weekends-printable, kentucky-derby-2027-may-1-post-time-triple-crown-dates]
 draft: false
 ---
 

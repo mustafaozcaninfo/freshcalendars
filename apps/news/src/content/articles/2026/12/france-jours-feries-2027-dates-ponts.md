@@ -48,7 +48,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/when-is/easter/"
     label: "When is Easter?"
-related: [japan-national-holidays-2027-golden-week-dates, easter-2027-march-28-good-friday-easter-monday-whats-open, long-weekends-2027-pto-planner-bridge-days]
+related: [galveston-mardi-gras-2027-parade-dates-times-january-29-february-9, japan-national-holidays-2027-golden-week-dates, easter-2027-march-28-good-friday-easter-monday-whats-open]
 assets:
   overlay: false
   kicker: "Jours fériés 2027, France"

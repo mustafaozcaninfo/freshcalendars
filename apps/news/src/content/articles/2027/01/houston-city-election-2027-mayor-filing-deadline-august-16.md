@@ -43,7 +43,7 @@ internalLinks:
     label: "November printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [texas-election-calendar-2027-may-1-november-2-deadlines, texas-election-calendar-2026-early-voting-dates-deadlines, 2027-elections-calendar-governor-races-kentucky-louisiana-mississippi]
+related: [new-jersey-2027-election-dates-primary-june-8-general-november-2, texas-election-calendar-2027-may-1-november-2-deadlines, texas-election-calendar-2026-early-voting-dates-deadlines]
 draft: false
 assets:
   overlay: false

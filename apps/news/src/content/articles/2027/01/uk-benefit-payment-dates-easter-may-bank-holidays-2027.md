@@ -6,6 +6,23 @@ publishedAt: "2027-01-10T07:10:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["benefit payment dates easter 2027 bank holiday", "benefits paid early easter 2027", "may bank holiday benefit payments 2027"]
+downloads:
+  - group: "UK Benefit Payment Dates printables"
+    title: "UK Benefit Payment Dates, Easter and May 2027"
+    description: "One-page sheet of likely UK benefit payment dates for the Easter and May 2027 bank holidays, worked out from the GOV.UK rule."
+    preview: ../../../../assets/news/uk-benefit-payment-dates-2027/uk-benefit-payment-dates-easter-may-2027.png
+    alt: "Printable table of UK benefit payment dates around the Easter and May 2027 bank holidays"
+    pdf: "/news/downloads/uk-benefit-payment-dates-2027/uk-benefit-payment-dates-easter-may-2027.pdf"
+    png: "/news/downloads/uk-benefit-payment-dates-2027/uk-benefit-payment-dates-easter-may-2027.png"
+    pages: 1
+  - group: "UK Benefit Payment Dates printables"
+    title: "UK Benefit Payment Dates, Easter and May 2027 (A4)"
+    description: "One-page sheet of likely UK benefit payment dates for the Easter and May 2027 bank holidays, worked out from the GOV.UK rule. A4 paper."
+    preview: ../../../../assets/news/uk-benefit-payment-dates-2027/uk-benefit-payment-dates-easter-may-2027-a4.png
+    alt: "Printable table of UK benefit payment dates around the Easter and May 2027 bank holidays, A4"
+    pdf: "/news/downloads/uk-benefit-payment-dates-2027/uk-benefit-payment-dates-easter-may-2027-a4.pdf"
+    png: "/news/downloads/uk-benefit-payment-dates-2027/uk-benefit-payment-dates-easter-may-2027-a4.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/uk-benefit-payment-dates-easter-may-bank-holidays-2027/uk-benefit-payment-dates-easter-may-bank-holidays-2027.jpg
   alt: "Easter 2027 pay: likely March 25: a list card with March 25 Due March 26 or 29, April 30 Due May 3, May 28 Due May 31"
@@ -38,10 +55,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/may-calendars.html"
     label: "May 2027 printable calendar"
-related:
-  - uk-benefit-payment-dates-new-year-2027
-  - uk-bank-holidays-2027-dates-england-scotland-northern-ireland
-  - uk-annual-leave-2027-bank-holidays-double-your-days-off
+related: [crufts-2027-dates-tickets-prices-nec-birmingham, uk-benefit-payment-dates-new-year-2027, uk-bank-holidays-2027-dates-england-scotland-northern-ireland]
 draft: false
 assets:
   overlay: false

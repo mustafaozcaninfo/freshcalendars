@@ -6,6 +6,15 @@ publishedAt: "2027-01-03T09:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["penn state spring 2027", "penn state spring break 2027", "penn state spring 2027 finals", "penn state academic calendar 2026-27"]
+downloads:
+  - group: "Penn State Spring 2027 Academic Calendar Dates printables"
+    title: "Penn State Spring 2027 Academic Calendar Dates"
+    description: "Penn State spring 2027 first and last class days, spring break, final exams and commencement dates on one printable page."
+    preview: ../../../../assets/news/penn-state-spring-2027/penn-state-spring-2027-academic-calendar.png
+    alt: "Penn State spring 2027 printable date table with classes, spring break, finals and commencement"
+    pdf: "/news/downloads/penn-state-spring-2027/penn-state-spring-2027-academic-calendar.pdf"
+    png: "/news/downloads/penn-state-spring-2027/penn-state-spring-2027-academic-calendar.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/penn-state-spring-2027-dates-spring-break-finals-commencement/penn-state-spring-2027-dates-spring-break-finals-commencement.jpg
   alt: "Penn State finals May 3-7: a timeline card with Jan. 11 Classes begin, March 7 Spring break starts, April 30 Classes end, May 3 Finals begin"
@@ -41,7 +50,7 @@ internalLinks:
     label: "May printable calendar"
   - href: "/printable-school-calendar.html"
     label: "Printable school-year calendar"
-related: [college-spring-break-2027-dates-universities, spring-semester-2027-start-dates-colleges, college-finals-week-fall-2026-winter-break-dates-universities]
+related: [asu-spring-2027-dates-spring-break-finals-commencement, college-spring-break-2027-dates-universities, spring-semester-2027-start-dates-colleges]
 assets:
   overlay: false
   kicker: "Penn State spring 2027"

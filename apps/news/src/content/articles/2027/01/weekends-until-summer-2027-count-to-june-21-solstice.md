@@ -76,7 +76,7 @@ internalLinks:
     label: "June 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [nyc-trash-pickup-new-years-day-2027-no-collection-friday-january-1, seasons-2027-equinox-solstice-dates-times, long-weekends-2027-pto-planner-bridge-days]
+related: [wedding-saturdays-2027-2030-june-september-october-dates, nyc-trash-pickup-new-years-day-2027-no-collection-friday-january-1, seasons-2027-equinox-solstice-dates-times]
 draft: false
 ---
 

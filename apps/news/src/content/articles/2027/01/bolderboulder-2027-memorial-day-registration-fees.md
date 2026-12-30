@@ -6,6 +6,15 @@ publishedAt: "2027-01-14T09:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["bolderboulder 2027 registration fees", "bolderboulder 2027 date", "bolderboulder 2027", "bolderboulder 10k"]
+downloads:
+  - group: "BOLDERBoulder 2027 Registration Fees printables"
+    title: "BOLDERBoulder 2027 Registration Fees"
+    description: "Printable BOLDERBoulder 2027 registration fees for four packages by age group, with add-on prices and the May 31 race date."
+    preview: ../../../../assets/news/bolderboulder-2027/bolderboulder-2027-registration-fees.png
+    alt: "Printable table of BOLDERBoulder 2027 registration fees by package and age group, with add-on prices"
+    pdf: "/news/downloads/bolderboulder-2027/bolderboulder-2027-registration-fees.pdf"
+    png: "/news/downloads/bolderboulder-2027/bolderboulder-2027-registration-fees.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/bolderboulder-2027-memorial-day-registration-fees/bolderboulder-2027-memorial-day-registration-fees.jpg
   alt: "BOLDERBoulder May 31, from $69: a list card with $69 Short Sleeve, adult, $79 Long Sleeve, adult, $84 Tech Tee, adult, $99 Bolder, adult"
@@ -32,7 +41,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/when-is/memorial-day/"
     label: "When is Memorial Day?"
-related: [mothers-day-2027-may-9-memorial-day-2027-may-31-long-weekend, long-weekends-2027-pto-planner-bridge-days]
+related: [giro-d-italia-2027-dates-trieste-rome-route-stages, mothers-day-2027-may-9-memorial-day-2027-may-31-long-weekend, long-weekends-2027-pto-planner-bridge-days]
 assets:
   overlay: false
   kicker: "BOLDERBoulder, May 31, 2027"

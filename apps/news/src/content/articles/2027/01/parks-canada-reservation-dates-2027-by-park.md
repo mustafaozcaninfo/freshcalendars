@@ -6,6 +6,23 @@ publishedAt: "2027-01-03T15:10:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["Parks Canada 2027 reservation dates by park", "Parks Canada reservations 2027", "Banff camping reservations 2027", "Jasper camping reservations 2027"]
+downloads:
+  - group: "Parks Canada 2027 Reservation Dates by Park printables"
+    title: "Parks Canada 2027 Reservation Dates by Park"
+    description: "Parks Canada 2027 reservation opening dates and times by park, in date order, with room to tick off yours."
+    preview: ../../../../assets/news/parks-canada-reservation-dates-2027/parks-canada-reservation-dates-2027.png
+    alt: "Printable list of Parks Canada 2027 reservation opening dates and times by park"
+    pdf: "/news/downloads/parks-canada-reservation-dates-2027/parks-canada-reservation-dates-2027.pdf"
+    png: "/news/downloads/parks-canada-reservation-dates-2027/parks-canada-reservation-dates-2027.png"
+    pages: 2
+  - group: "Parks Canada 2027 Reservation Dates by Park printables"
+    title: "Parks Canada 2027 Reservation Dates by Park (A4)"
+    description: "Parks Canada 2027 reservation opening dates and times by park, in date order, with room to tick off yours. A4 paper."
+    preview: ../../../../assets/news/parks-canada-reservation-dates-2027/parks-canada-reservation-dates-2027-a4.png
+    alt: "Printable list of Parks Canada 2027 reservation opening dates and times by park, A4"
+    pdf: "/news/downloads/parks-canada-reservation-dates-2027/parks-canada-reservation-dates-2027-a4.pdf"
+    png: "/news/downloads/parks-canada-reservation-dates-2027/parks-canada-reservation-dates-2027-a4.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/parks-canada-reservation-dates-2027-by-park/parks-canada-reservation-dates-2027-by-park.jpg
   alt: "Parks Canada opens Jan. 13: a timeline card with Jan. 13 Glacier and Chilkoot, Jan. 22 Banff campgrounds, Jan. 26 Jasper campgrounds"
@@ -32,7 +49,7 @@ internalLinks:
     label: "Canada holidays calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [ontario-parks-2027-operating-dates-camping-season, canada-long-weekends-2027-by-province-vacation-planner, canada-statutory-holidays-2027-federal-general-holidays]
+related: [liverpool-school-term-dates-2026-27-2027-28, ontario-parks-2027-operating-dates-camping-season, canada-long-weekends-2027-by-province-vacation-planner]
 draft: false
 assets:
   overlay: false

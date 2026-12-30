@@ -42,7 +42,7 @@ internalLinks:
     label: "June 2027 printable calendar"
   - href: "/august-calendars.html"
     label: "August 2027 printable calendar"
-related: [windows-server-2016-end-of-support-january-13-2027]
+related: [lords-of-the-fallen-2-release-date-april-29-2027-editions, windows-server-2016-end-of-support-january-13-2027]
 draft: false
 ---
 

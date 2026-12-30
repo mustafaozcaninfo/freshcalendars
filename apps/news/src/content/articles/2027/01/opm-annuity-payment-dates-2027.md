@@ -43,7 +43,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [social-security-wage-base-2027-192300, social-security-cola-2027-3-6-percent-payment-dates, federal-pay-period-calendar-2027-pay-dates-nfc-gsa-printable]
+related: [clark-county-nv-property-tax-due-dates-2026-27-installments, social-security-wage-base-2027-192300, social-security-cola-2027-3-6-percent-payment-dates]
 draft: false
 assets:
   overlay: false

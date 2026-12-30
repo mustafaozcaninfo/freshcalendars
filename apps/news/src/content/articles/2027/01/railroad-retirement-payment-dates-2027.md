@@ -78,7 +78,7 @@ internalLinks:
     label: "2027 printable yearly calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [opm-annuity-payment-dates-2027, social-security-payment-schedule-2027-every-date-pdf-chart, social-security-payment-schedule-january-2027-first-cola-checks]
+related: [illinois-trs-pay-dates-2027, opm-annuity-payment-dates-2027, social-security-payment-schedule-2027-every-date-pdf-chart]
 draft: false
 ---
 

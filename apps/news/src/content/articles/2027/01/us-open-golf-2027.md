@@ -6,6 +6,15 @@ publishedAt: "2027-01-15T11:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["us open golf 2027", "us open golf 2027 pebble beach dates", "2027 us open pebble beach", "127th us open"]
+downloads:
+  - group: "US Open Golf 2027 at Pebble Beach printables"
+    title: "US Open Golf 2027 at Pebble Beach: Four-Day Calendar"
+    description: "A one-page calendar of the four days of the 2027 US Open at Pebble Beach, with weekdays and room for your own notes."
+    preview: ../../../../assets/news/us-open-golf-2027/us-open-golf-2027-pebble-beach-calendar.png
+    alt: "Table of the 2027 US Open days at Pebble Beach from Thursday, June 17 to Sunday, June 20"
+    pdf: "/news/downloads/us-open-golf-2027/us-open-golf-2027-pebble-beach-calendar.pdf"
+    png: "/news/downloads/us-open-golf-2027/us-open-golf-2027-pebble-beach-calendar.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/us-open-golf-2027/us-open-golf-2027.jpg
   alt: "US Open: June 17 to 20, 2027: a list card with June 17 Thursday, June 18 Friday, June 19 Saturday, June 20 Sunday"
@@ -40,7 +49,7 @@ internalLinks:
     label: "June 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [pga-tour-schedule-2027-every-event-majors-signature-events, june-2027-important-dates-holidays-days-until, lpga-schedule-2027-33-events-five-majors]
+related: [concacaf-gold-cup-2027-dates-host-venues-final-arlington, pga-tour-schedule-2027-every-event-majors-signature-events, june-2027-important-dates-holidays-days-until]
 assets:
   overlay: false
   kicker: "US Open golf 2027"

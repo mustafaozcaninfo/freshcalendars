@@ -85,7 +85,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [texas-state-offices-dps-closed-mlk-day-presidents-day-2027, detroit-auto-show-2027-dates-hours-tickets, holiday-boat-parades-2026-dates-times-by-city]
+related: [rock-the-universe-2027-dates-january-22-23, texas-state-offices-dps-closed-mlk-day-presidents-day-2027, detroit-auto-show-2027-dates-hours-tickets]
 draft: false
 ---
 

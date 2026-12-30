@@ -6,6 +6,23 @@ publishedAt: "2027-01-02T13:10:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["liverpool school term dates 2027", "liverpool half term 2027", "liverpool easter holidays 2027", "liverpool school holidays 2027-28"]
+downloads:
+  - group: "Liverpool School Term Dates 2026-27 and 2027-28 printables"
+    title: "Liverpool School Term Dates 2026-27 and 2027-28"
+    description: "A printable list of Liverpool school term dates, half terms and holidays for 2027 and 2027-28."
+    preview: ../../../../assets/news/school-holidays-2027/liverpool-school-term-dates-2027-2028.png
+    alt: "Printable table of Liverpool school term dates, half terms and holidays for 2027 and 2028"
+    pdf: "/news/downloads/school-holidays-2027/liverpool-school-term-dates-2027-2028.pdf"
+    png: "/news/downloads/school-holidays-2027/liverpool-school-term-dates-2027-2028.png"
+    pages: 1
+  - group: "Liverpool School Term Dates 2026-27 and 2027-28 printables"
+    title: "Liverpool School Term Dates 2026-27 and 2027-28 (A4)"
+    description: "A printable list of Liverpool school term dates, half terms and holidays for 2027 and 2027-28. A4 paper."
+    preview: ../../../../assets/news/school-holidays-2027/liverpool-school-term-dates-2027-2028-a4.png
+    alt: "Printable table of Liverpool school term dates, half terms and holidays for 2027 and 2028, A4"
+    pdf: "/news/downloads/school-holidays-2027/liverpool-school-term-dates-2027-2028-a4.pdf"
+    png: "/news/downloads/school-holidays-2027/liverpool-school-term-dates-2027-2028-a4.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/liverpool-school-term-dates-2026-27-2027-28/liverpool-school-term-dates-2026-27-2027-28.jpg
   alt: "Easter: 26 March to 9 April: a list card with 26 Mar. to 9 Apr. Easter break 2027, 15 to 19 Feb. February half term, 31 May to 4 June May half term"
@@ -36,7 +53,7 @@ internalLinks:
     label: "February printable calendars"
   - href: "/april-calendars.html"
     label: "April printable calendars"
-related: [uk-school-term-dates-2026-27-2027-28-half-term-easter-holidays, uk-school-christmas-holidays-2026-break-up-dates-by-council, uk-bank-holidays-2027-dates-england-scotland-northern-ireland]
+related: [reading-and-leeds-festival-2027-dates-tickets-prices, uk-school-term-dates-2026-27-2027-28-half-term-easter-holidays, uk-school-christmas-holidays-2026-break-up-dates-by-council]
 draft: false
 assets:
   overlay: false

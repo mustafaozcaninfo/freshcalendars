@@ -39,7 +39,7 @@ internalLinks:
     label: "July 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "printable yearly calendar"
-related: [college-world-series-2027-june-18-charles-schwab-field-omaha, tour-de-france-2027-route-stages-dates-edinburgh-july-2, womens-world-cup-2027-schedule-brazil-us-uk-canada-times]
+related: [leagues-cup-2027-schedule-dates-phase-one-final, college-world-series-2027-june-18-charles-schwab-field-omaha, tour-de-france-2027-route-stages-dates-edinburgh-july-2]
 draft: false
 assets:
   overlay: false

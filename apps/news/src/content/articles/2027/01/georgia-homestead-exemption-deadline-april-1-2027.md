@@ -44,7 +44,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/april-calendars.html"
     label: "April 2027 printable calendar"
-related: [maricopa-county-property-tax-due-march-1-2027, utah-property-tax-due-november-30-2026-late-penalty]
+related: [philadelphia-real-estate-tax-due-march-31-2027, maricopa-county-property-tax-due-march-1-2027, utah-property-tax-due-november-30-2026-late-penalty]
 draft: false
 assets:
   overlay: false

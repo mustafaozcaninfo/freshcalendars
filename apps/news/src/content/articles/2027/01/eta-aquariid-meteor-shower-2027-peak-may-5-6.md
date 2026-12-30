@@ -39,7 +39,7 @@ internalLinks:
     label: "May printable calendars"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [lucy-trojan-asteroid-flybys-august-september-2027, meteor-showers-2027-calendar-peak-dates-moon-phase-best-nights, moon-phases-2027-full-moon-calendar]
+related: [supermoons-2027-dates-times-january-february, lucy-trojan-asteroid-flybys-august-september-2027, meteor-showers-2027-calendar-peak-dates-moon-phase-best-nights]
 draft: false
 assets:
   noKit: "The sky-night sheet needs saved USNO city data for May 5, 2027, which the data file does not hold."

@@ -55,6 +55,15 @@ assets:
           quote: "sales of qualifying ENERGY STAR certified new appliances are exempt from all state and local sales and use taxes."
       note:
         - "In 2027, April 19 is a Monday and April 25 is a Sunday."
+downloads:
+  - group: "Missouri Show Me Green Tax Holiday 2027 printables"
+    title: "Missouri Show Me Green Tax Holiday 2027: April 19 to 25"
+    description: "One-page table of Missouri's Show Me Green sales tax holiday, April 19 to 25, 2027: start, end, price limit, eligible appliances and taxes."
+    preview: ../../../../assets/news/sales-tax-holidays-2027/missouri-show-me-green-sales-tax-holiday-2027-rules.png
+    alt: "Printable table of Missouri Show Me Green sales tax holiday 2027 rules for April 19 to 25"
+    pdf: "/news/downloads/sales-tax-holidays-2027/missouri-show-me-green-sales-tax-holiday-2027-rules.pdf"
+    png: "/news/downloads/sales-tax-holidays-2027/missouri-show-me-green-sales-tax-holiday-2027-rules.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/missouri-show-me-green-sales-tax-holiday-2027-april-19-25/missouri-show-me-green-sales-tax-holiday-2027-april-19-25.jpg
   alt: "Missouri tax holiday: April 19-25: a list card with April 19 to 25 Seven days in 2027, $1,500 Cap per appliance, Energy Star New appliances"
@@ -83,7 +92,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [black-friday-cyber-monday-2026-sales-tax-holiday]
+related: [ny-auto-show-2027-dates-hours-javits-center-tickets, black-friday-cyber-monday-2026-sales-tax-holiday]
 draft: false
 ---
 

@@ -75,6 +75,15 @@ assets:
       note:
         - "Southern California: ZIP codes beginning with 900 to 930. Northern California: 931 to 961."
         - "Quarterly supplemental pay dates match the March, June, September and December rows."
+downloads:
+  - group: "CalSTRS Pay Dates 2027 printables"
+    title: "CalSTRS Pay Dates 2027"
+    description: "One-page table of the CalSTRS mailing and direct deposit dates for the 12 benefit months of 2027."
+    preview: ../../../../assets/news/calstrs-pay-dates-2027/calstrs-pay-dates-2027.png
+    alt: "Printable table of CalSTRS pay dates 2027 with mailing and direct deposit dates by benefit month"
+    pdf: "/news/downloads/calstrs-pay-dates-2027/calstrs-pay-dates-2027.pdf"
+    png: "/news/downloads/calstrs-pay-dates-2027/calstrs-pay-dates-2027.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/calstrs-pay-dates-2027/calstrs-pay-dates-2027.jpg
   alt: "CalSTRS January pay: Feb. 1: tiles reading January deposit Feb. 1, Southern Calif. mail Jan. 27, Northern Calif. mail Jan. 28"
@@ -98,7 +107,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [social-security-payment-schedule-2027-every-date-pdf-chart, social-security-payment-schedule-january-2027-first-cola-checks, working-days-2027-business-days-by-month-federal-nyse]
+related: [harris-county-property-tax-due-january-31-2027, social-security-payment-schedule-2027-every-date-pdf-chart, social-security-payment-schedule-january-2027-first-cola-checks]
 draft: false
 ---
 

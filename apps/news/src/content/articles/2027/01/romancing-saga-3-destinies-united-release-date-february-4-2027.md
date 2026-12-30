@@ -42,7 +42,16 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-monthly-calendar.html"
     label: "Printable monthly calendar"
-related: [fable-release-date-february-23-2027-early-access-editions, video-game-release-dates-2027-calendar, video-game-release-dates-january-2027]
+related: [metro-2039-release-date-february-4-2027-platforms, fable-release-date-february-23-2027-early-access-editions, video-game-release-dates-2027-calendar]
+downloads:
+  - group: "Romancing SaGa 3 Destinies United Release Tracker printables"
+    title: "Romancing SaGa 3 Destinies United Release Tracker, 2027"
+    description: "Romancing SaGa 3 Destinies United launch day to tick off: Thursday, Feb. 4, 2027, on Switch, Switch 2, PlayStation 5, Xbox Series X|S and PC."
+    preview: ../../../../assets/news/romancing-saga-3-2027/romancing-saga-3-destinies-united-release-tracker-2027.png
+    alt: "Printable Romancing SaGa 3 Destinies United release tracker with the Feb. 4, 2027 launch date by platform"
+    pdf: "/news/downloads/romancing-saga-3-2027/romancing-saga-3-destinies-united-release-tracker-2027.pdf"
+    png: "/news/downloads/romancing-saga-3-2027/romancing-saga-3-destinies-united-release-tracker-2027.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/romancing-saga-3-destinies-united-release-date-february-4-2027/romancing-saga-3-destinies-united-release-date-february-4-2027.jpg
   alt: "Launch moves to Feb. 4, 2027: a calendar page reading Thursday 4, February 2027 12 days earlier"

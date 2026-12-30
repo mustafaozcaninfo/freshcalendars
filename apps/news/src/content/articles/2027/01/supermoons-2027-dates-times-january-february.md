@@ -35,7 +35,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/february-calendars.html"
     label: "February 2027 printable calendar"
-related: [moon-phases-2027-full-moon-calendar, eclipses-2027-dates-times-total-solar-eclipse-august-2, supermoon-2026-beaver-moon-cold-moon-geminids-solstice]
+related: [lucy-trojan-asteroid-flybys-august-september-2027, moon-phases-2027-full-moon-calendar, eclipses-2027-dates-times-total-solar-eclipse-august-2]
 draft: false
 assets:
   noKit: "The sky-night sheet needs a meteor rate and a viewing direction from a source, which these full Moon listings do not give."

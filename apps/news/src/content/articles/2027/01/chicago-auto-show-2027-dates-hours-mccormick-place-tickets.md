@@ -83,7 +83,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [miami-boat-show-2027-dates-prices-venues-february-10-14, detroit-auto-show-2027-dates-hours-tickets, quebec-winter-carnival-2027-dates-night-parades]
+related: [chicago-boat-show-2027-dates-hours-rosemont-tickets, miami-boat-show-2027-dates-prices-venues-february-10-14, detroit-auto-show-2027-dates-hours-tickets]
 draft: false
 ---
 

@@ -6,6 +6,15 @@ publishedAt: "2027-01-14T16:10:00-05:00"
 authors: [christina-gerland]
 category: elections
 keywords: ["New Jersey 2027 election dates", "New Jersey primary 2027", "New Jersey 2027 voter registration deadline", "New Jersey early voting 2027", "New Jersey general election 2027"]
+downloads:
+  - group: "New Jersey 2027 Election Dates and Deadlines printables"
+    title: "New Jersey 2027 Election Dates and Deadlines"
+    description: "One-page list of New Jersey's 2027 primary and general election dates, including voter registration and early voting."
+    preview: ../../../../assets/news/new-jersey-elections-2027/new-jersey-2027-election-deadlines.png
+    alt: "New Jersey 2027 election dates printable with the June 8 primary, Nov. 2 general election and registration deadlines"
+    pdf: "/news/downloads/new-jersey-elections-2027/new-jersey-2027-election-deadlines.pdf"
+    png: "/news/downloads/new-jersey-elections-2027/new-jersey-2027-election-deadlines.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/new-jersey-2027-election-dates-primary-june-8-general-november-2/new-jersey-2027-election-dates-primary-june-8-general-november-2.jpg
   alt: "Primary June 8, general Nov. 2: a timeline card with May 18 Register for primary, June 8 Primary Election Day, Oct. 12 Register for general"
@@ -39,7 +48,7 @@ internalLinks:
     label: "November printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [new-jersey-sample-ballot-2026-senate-early-voting, when-are-2026-election-results-certified-deadlines-by-state, 2026-midterm-elections-whats-on-the-ballot-results-tracker]
+related: [pennsylvania-2027-municipal-primary-may-18-deadlines, new-jersey-sample-ballot-2026-senate-early-voting, when-are-2026-election-results-certified-deadlines-by-state]
 draft: false
 assets:
   overlay: false

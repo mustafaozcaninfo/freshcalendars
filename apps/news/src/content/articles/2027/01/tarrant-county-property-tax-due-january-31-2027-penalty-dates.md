@@ -6,6 +6,15 @@ publishedAt: "2027-01-05T13:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["tarrant county property tax due date 2027", "tarrant county property taxes due january 31", "tarrant county property tax penalty", "tarrant county property tax payment plan"]
+downloads:
+  - group: "Tarrant County Property Tax Dates 2027 printables"
+    title: "Tarrant County Property Tax Dates 2027"
+    description: "One-page Tarrant County property tax sheet for 2027: Jan. 31 due date, Feb. 1 penalty and the payment plan dates."
+    preview: ../../../../assets/news/tarrant-county-property-tax-2027/tarrant-county-property-tax-dates-2027.png
+    alt: "Printable Tarrant County property tax dates sheet for 2027 with the Jan. 31 due date and payment plan dates"
+    pdf: "/news/downloads/tarrant-county-property-tax-2027/tarrant-county-property-tax-dates-2027.pdf"
+    png: "/news/downloads/tarrant-county-property-tax-2027/tarrant-county-property-tax-dates-2027.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/tarrant-county-property-tax-due-january-31-2027-penalty-dates/tarrant-county-property-tax-due-january-31-2027-penalty-dates.jpg
   alt: "Tarrant tax: Sun., Jan. 31: a timeline card with Jan. 31 Last day to pay, Feb. 1 Penalty and interest, July 1 To tax attorneys"
@@ -34,7 +43,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/july-calendars.html"
     label: "July 2027 printable calendar"
-related: [deadline-falls-on-weekend-rules-irs-courts-agencies, south-carolina-property-tax-due-january-15-2027-penalty-dates, kentucky-property-tax-2026-face-amount-december-31-penalty-dates]
+related: [calstrs-pay-dates-2027, deadline-falls-on-weekend-rules-irs-courts-agencies, south-carolina-property-tax-due-january-15-2027-penalty-dates]
 draft: false
 assets:
   overlay: false

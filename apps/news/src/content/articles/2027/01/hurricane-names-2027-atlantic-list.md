@@ -44,6 +44,15 @@ assets:
         - text: "The Atlantic hurricane season runs June 1 to November 30."
           src: "https://www.noaa.gov/node/16474"
           quote: "which runs June 1 to November 30"
+downloads:
+  - group: "2027 Atlantic Hurricane Names Checklist printables"
+    title: "2027 Atlantic Hurricane Names Checklist"
+    description: "A one-page checklist of the 21 Atlantic hurricane names for 2027, from Ana to Wanda, with the season dates."
+    preview: ../../../../assets/news/hurricane-names-2027/atlantic-hurricane-names-2027-checklist.png
+    alt: "Printable checklist of the 2027 Atlantic hurricane names from Ana to Wanda"
+    pdf: "/news/downloads/hurricane-names-2027/atlantic-hurricane-names-2027-checklist.pdf"
+    png: "/news/downloads/hurricane-names-2027/atlantic-hurricane-names-2027-checklist.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/hurricane-names-2027-atlantic-list/hurricane-names-2027-atlantic-list.jpg
   alt: "2027 names start with Ana: a list card with Ana Name 1 of 21, Bill Name 2 of 21, Claudette Name 3 of 21, Wanda Name 21 of 21"
@@ -78,7 +87,7 @@ internalLinks:
     label: "June 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [uk-storm-names-2026-27-list, el-nino-update-november-12-noaa-winter-outlook-november-19-2026, seasons-2027-equinox-solstice-dates-times]
+related: [real-id-full-enforcement-may-5-2027-deadline, uk-storm-names-2026-27-list, el-nino-update-november-12-noaa-winter-outlook-november-19-2026]
 draft: false
 ---
 

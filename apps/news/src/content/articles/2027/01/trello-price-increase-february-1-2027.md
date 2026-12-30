@@ -47,7 +47,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [windows-server-2016-end-of-support-january-13-2027]
+related: [until-dawn-2-release-date-january-28-2027-ps5-price, windows-server-2016-end-of-support-january-13-2027]
 draft: false
 ---
 

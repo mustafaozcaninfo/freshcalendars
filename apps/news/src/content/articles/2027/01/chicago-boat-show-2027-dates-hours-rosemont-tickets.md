@@ -48,6 +48,15 @@ assets:
           quote: "SUN 10:00 AM - 5:00 PM"
       note:
         - "Venue: Donald E. Stephens Convention & Conference Center, 5555 N. River Road, Rosemont, IL 60018."
+downloads:
+  - group: "Chicago Boat Show 2027 Hours by Day printables"
+    title: "Chicago Boat Show 2027 Hours by Day"
+    description: "One-page sheet of Chicago Boat Show 2027 hours for each day, Feb. 3-7, with the Rosemont venue address."
+    preview: ../../../../assets/news/chicago-boat-show-2027/chicago-boat-show-2027-hours-by-day.png
+    alt: "Printable table of Chicago Boat Show 2027 hours for Feb. 3-7 in Rosemont"
+    pdf: "/news/downloads/chicago-boat-show-2027/chicago-boat-show-2027-hours-by-day.pdf"
+    png: "/news/downloads/chicago-boat-show-2027/chicago-boat-show-2027-hours-by-day.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/chicago-boat-show-2027-dates-hours-rosemont-tickets/chicago-boat-show-2027-dates-hours-rosemont-tickets.jpg
   alt: "Chicago Boat Show: Feb. 3-7: a list card with 2-8 p.m. Wednesday, Feb. 3, 11 a.m.-8 p.m. Thu. and Fri., Feb. 4-5, 10 a.m.-8 p.m. Saturday, Feb. 6"
@@ -74,7 +83,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [detroit-auto-show-2027-dates-hours-tickets]
+related: [miami-boat-show-2027-dates-prices-venues-february-10-14, detroit-auto-show-2027-dates-hours-tickets]
 draft: false
 ---
 

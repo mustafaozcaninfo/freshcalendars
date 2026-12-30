@@ -71,7 +71,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [railroad-retirement-payment-dates-2027, three-paycheck-months-2027-biweekly-payday-calendar, federal-pay-period-calendar-2027-pay-dates-nfc-gsa-printable]
+related: [ohio-opers-pension-payment-dates-2027, railroad-retirement-payment-dates-2027, three-paycheck-months-2027-biweekly-payday-calendar]
 draft: false
 ---
 

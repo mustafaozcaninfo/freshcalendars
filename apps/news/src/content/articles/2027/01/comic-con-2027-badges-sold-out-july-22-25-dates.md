@@ -42,7 +42,7 @@ internalLinks:
     label: "July 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [creed-one-tour-2027-dates-cities-tickets, coachella-stagecoach-2027-dates-lineup-indio, sundance-film-festival-2027-boulder-dates]
+related: [outside-lands-2027-dates-august-6-8-golden-gate-park, creed-one-tour-2027-dates-cities-tickets, coachella-stagecoach-2027-dates-lineup-indio]
 draft: false
 assets:
   overlay: false

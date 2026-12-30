@@ -6,6 +6,23 @@ publishedAt: "2027-01-18T06:10:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["reading and leeds festival 2027 dates and tickets", "reading festival 2027 ticket prices", "leeds festival 2027 dates", "reading festival 2027 dates"]
+downloads:
+  - group: "Reading Festival 2027 Weekend Ticket Prices printables"
+    title: "Reading Festival 2027 Weekend Ticket Prices"
+    description: "One-page table of Reading Festival 2027 weekend ticket prices, the amount left after a £20 deposit, and the Aug. 26-29 dates."
+    preview: ../../../../assets/news/reading-and-leeds-festival-2027/reading-festival-2027-ticket-prices.png
+    alt: "Printable table of Reading Festival 2027 weekend ticket prices for the Aug. 26-29 festival"
+    pdf: "/news/downloads/reading-and-leeds-festival-2027/reading-festival-2027-ticket-prices.pdf"
+    png: "/news/downloads/reading-and-leeds-festival-2027/reading-festival-2027-ticket-prices.png"
+    pages: 1
+  - group: "Reading Festival 2027 Weekend Ticket Prices printables"
+    title: "Reading Festival 2027 Weekend Ticket Prices (A4)"
+    description: "One-page table of Reading Festival 2027 weekend ticket prices, the amount left after a £20 deposit, and the Aug. 26-29 dates. A4 paper."
+    preview: ../../../../assets/news/reading-and-leeds-festival-2027/reading-festival-2027-ticket-prices-a4.png
+    alt: "Printable table of Reading Festival 2027 weekend ticket prices for the Aug. 26-29 festival, A4"
+    pdf: "/news/downloads/reading-and-leeds-festival-2027/reading-festival-2027-ticket-prices-a4.pdf"
+    png: "/news/downloads/reading-and-leeds-festival-2027/reading-festival-2027-ticket-prices-a4.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/reading-and-leeds-festival-2027-dates-tickets-prices/reading-and-leeds-festival-2027-dates-tickets-prices.jpg
   alt: "Reading and Leeds: Aug. 26-29: tiles reading Non-camping £296, Weekend camping £326, Early entry camping £362"
@@ -40,7 +57,7 @@ internalLinks:
     label: "August 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [uk-bank-holidays-2027-dates-england-scotland-northern-ireland, uk-annual-leave-2027-bank-holidays-double-your-days-off]
+related: [the-open-2027-st-andrews-dates-tickets, uk-bank-holidays-2027-dates-england-scotland-northern-ireland, uk-annual-leave-2027-bank-holidays-double-your-days-off]
 assets:
   overlay: false
   kicker: "Reading and Leeds Festival 2027"

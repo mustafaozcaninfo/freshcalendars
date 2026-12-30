@@ -46,7 +46,7 @@ internalLinks:
     label: "October 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [lords-of-the-fallen-2-release-date-april-29-2027-editions, windows-server-2016-end-of-support-january-13-2027, ces-2027-dates-keynotes-las-vegas]
+related: [pokemon-worlds-2027-singapore-expo-dates, lords-of-the-fallen-2-release-date-april-29-2027-editions, windows-server-2016-end-of-support-january-13-2027]
 draft: false
 ---
 

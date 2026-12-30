@@ -6,6 +6,15 @@ publishedAt: "2027-01-19T07:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["ryder cup 2027 dates adare manor", "ryder cup 2027 dates", "ryder cup 2027 adare manor", "ryder cup 2027 schedule"]
+downloads:
+  - group: "Ryder Cup 2027 Dates at Adare Manor printables"
+    title: "Ryder Cup 2027 Dates at Adare Manor"
+    description: "A free one-page Ryder Cup 2027 date sheet: build-up days Sept. 13 to 16 and competition Sept. 17 to 19 at Adare Manor."
+    preview: ../../../../assets/news/ryder-cup-2027/ryder-cup-2027-dates-adare-manor.png
+    alt: "Ryder Cup 2027 dates printable showing build-up and competition days at Adare Manor"
+    pdf: "/news/downloads/ryder-cup-2027/ryder-cup-2027-dates-adare-manor.pdf"
+    png: "/news/downloads/ryder-cup-2027/ryder-cup-2027-dates-adare-manor.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/ryder-cup-2027/ryder-cup-2027.jpg
   alt: "Ryder Cup matches Sept. 17-19: a timeline card with Sept. 13 Build-up days begin, Sept. 17 Competition begins, Sept. 19 Final day"
@@ -36,7 +45,7 @@ internalLinks:
     label: "September 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [pga-tour-schedule-2027-every-event-majors-signature-events, lpga-schedule-2027-33-events-five-majors, golf-schedule-january-2027-american-express-sentry-dubai-desert-classic]
+related: [cricket-world-cup-2027-dates-south-africa-zimbabwe-namibia-schedule, pga-tour-schedule-2027-every-event-majors-signature-events, lpga-schedule-2027-33-events-five-majors]
 assets:
   overlay: false
   kicker: "Ryder Cup 2027, Adare Manor"

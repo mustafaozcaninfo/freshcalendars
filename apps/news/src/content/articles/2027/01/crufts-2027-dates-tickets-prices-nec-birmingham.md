@@ -7,6 +7,23 @@ authors: [christina-gerland]
 category: uk-canada
 keywords: ["crufts 2027 dates and ticket prices", "crufts 2027 tickets", "crufts 2027 dates", "crufts nec birmingham 2027"]
 dateline: "Birmingham, England"
+downloads:
+  - group: "Crufts 2027 Ticket Prices by Day printables"
+    title: "Crufts 2027 Ticket Prices by Day, March 4-7"
+    description: "One-page Crufts 2027 price list: breed group by day, adult advance and concession prices, passes and extras for March 4-7 in Birmingham."
+    preview: ../../../../assets/news/crufts-2027/crufts-2027-ticket-prices-by-day.png
+    alt: "Printable Crufts 2027 ticket price table with breed groups by day, adult advance and concession prices"
+    pdf: "/news/downloads/crufts-2027/crufts-2027-ticket-prices-by-day.pdf"
+    png: "/news/downloads/crufts-2027/crufts-2027-ticket-prices-by-day.png"
+    pages: 1
+  - group: "Crufts 2027 Ticket Prices by Day printables"
+    title: "Crufts 2027 Ticket Prices by Day, March 4-7 (A4)"
+    description: "One-page Crufts 2027 price list: breed group by day, adult advance and concession prices, passes and extras for March 4-7 in Birmingham. A4 paper."
+    preview: ../../../../assets/news/crufts-2027/crufts-2027-ticket-prices-by-day-a4.png
+    alt: "Printable Crufts 2027 ticket price table with breed groups by day, adult advance and concession prices, A4"
+    pdf: "/news/downloads/crufts-2027/crufts-2027-ticket-prices-by-day-a4.pdf"
+    png: "/news/downloads/crufts-2027/crufts-2027-ticket-prices-by-day-a4.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/crufts-2027-dates-tickets-prices-nec-birmingham/crufts-2027-dates-tickets-prices-nec-birmingham.jpg
   alt: "Crufts 2027: March 4-7: a list card with £25 Thu.: Gundog, £25 Fri.: Working, Pastoral, £34 Sat.: Terrier, Hound, £28 Sun.: Utility, Toy"
@@ -37,7 +54,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/uk-holidays/"
     label: "UK holidays calendar"
-related: [cheltenham-festival-2027-race-times-each-day, uk-bank-holidays-2027-dates-england-scotland-northern-ireland, national-dog-show-2026-thanksgiving-time-tv-channel-peacock-oaks-tickets]
+related: [parks-canada-reservation-dates-2027-by-park, cheltenham-festival-2027-race-times-each-day, uk-bank-holidays-2027-dates-england-scotland-northern-ireland]
 assets:
   overlay: false
   kicker: "Crufts 2027, March 4-7"

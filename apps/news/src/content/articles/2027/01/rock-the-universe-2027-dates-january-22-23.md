@@ -50,6 +50,15 @@ assets:
       note:
         - "The same hours apply on Friday, Jan. 22 and Saturday, Jan. 23, 2027."
         - "Separately ticketed event. Dates, times and entertainment are subject to change."
+downloads:
+  - group: "Rock the Universe 2027 Hours by Time Zone printables"
+    title: "Rock the Universe 2027 Hours by Time Zone"
+    description: "Rock the Universe 2027 nightly hours at Universal Studios Florida in Eastern, Central, Mountain and Pacific time."
+    preview: ../../../../assets/news/rock-the-universe-2027/rock-the-universe-2027-hours-by-time-zone.png
+    alt: "Printable table of Rock the Universe 2027 hours in four U.S. time zones for Jan. 22 and 23"
+    pdf: "/news/downloads/rock-the-universe-2027/rock-the-universe-2027-hours-by-time-zone.pdf"
+    png: "/news/downloads/rock-the-universe-2027/rock-the-universe-2027-hours-by-time-zone.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/rock-the-universe-2027-dates-january-22-23/rock-the-universe-2027-dates-january-22-23.jpg
   alt: "Rock the Universe: Jan. 22-23: tiles reading Jan. 22 and 23 Friday and Saturday, 4 p.m. to 1 a.m. Each night, ET, Separate ticket Not park admission"
@@ -76,7 +85,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [universal-mardi-gras-2027-february-6-march-27-dates, disney-universal-christmas-2026-dates-epcot-disneyland-universal-holidays, rolling-loud-2027-dates-orlando-california-tickets]
+related: [new-york-boat-show-2027-dates-hours-javits-tickets, universal-mardi-gras-2027-february-6-march-27-dates, disney-universal-christmas-2026-dates-epcot-disneyland-universal-holidays]
 draft: false
 ---
 

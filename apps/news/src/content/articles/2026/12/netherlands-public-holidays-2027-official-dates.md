@@ -33,7 +33,7 @@ internalLinks:
     label: "2027 printable yearly calendar"
   - href: "/when-is/easter/"
     label: "When is Easter?"
-related: [uk-bank-holidays-2027-dates-england-scotland-northern-ireland, federal-holidays-2027-observed-dates-list, canada-statutory-holidays-2027-federal-general-holidays]
+related: [mexico-dias-festivos-2027-descanso-obligatorio-lft-puentes, uk-bank-holidays-2027-dates-england-scotland-northern-ireland, federal-holidays-2027-observed-dates-list]
 assets:
   noKit: "The only official source prints Dutch month names, which the kit's quote date check cannot read."
   overlay: false

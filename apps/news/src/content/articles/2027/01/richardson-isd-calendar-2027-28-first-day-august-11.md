@@ -6,6 +6,15 @@ publishedAt: "2027-01-16T15:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["richardson isd calendar 2027-28", "richardson isd first day 2027", "risd calendar 27-28", "richardson isd last day 2028"]
+downloads:
+  - group: "Richardson ISD Calendar 2027-28 printables"
+    title: "Richardson ISD Calendar 2027-28"
+    description: "Richardson ISD 2027-28 first day, October and February days off, winter break return and last day on one page."
+    preview: ../../../../assets/news/richardson-isd-2027-28/richardson-isd-calendar-2027-28.png
+    alt: "Richardson ISD 2027-28 printable list of the first day, days off, winter break return and last day"
+    pdf: "/news/downloads/richardson-isd-2027-28/richardson-isd-calendar-2027-28.pdf"
+    png: "/news/downloads/richardson-isd-2027-28/richardson-isd-calendar-2027-28.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/richardson-isd-calendar-2027-28-first-day-august-11/richardson-isd-calendar-2027-28-first-day-august-11.jpg
   alt: "School starts Aug. 11, 2027: a timeline card with Aug. 11 First day of school, Oct. 7-11 3 days off, Jan. 5 Students return, May 24 Last day, 2028"
@@ -34,7 +43,7 @@ internalLinks:
     label: "August printable calendar"
   - href: "/may-calendars.html"
     label: "May printable calendar"
-related: [garland-isd-calendar-2027-28-first-day-august-9, plano-isd-calendar-2026-27-breaks, school-calendar-2027-28-approval-tracker]
+related: [ncaa-mens-basketball-recruiting-calendar-2027-dead-quiet-periods, garland-isd-calendar-2027-28-first-day-august-9, plano-isd-calendar-2026-27-breaks]
 assets:
   overlay: false
   kicker: "Richardson ISD 2027-28"

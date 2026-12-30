@@ -46,6 +46,15 @@ assets:
         - {"cells": {"event": "Christmas Town", "dates": "Nov. 13 to Jan. 4, 2027", "note": "Select nights"}, "src": "https://www.buschgardens.com/tampa/events/", "quote": "Select Nights; November 13 - January 4th, 2027"}
       unconfirmed:
         - { label: "Event hours", why: "The events page gave none when read Dec. 30, 2026" }
+downloads:
+  - group: "Busch Gardens Tampa Bay 2027 Events Calendar printables"
+    title: "Busch Gardens Tampa Bay 2027 Events Calendar"
+    description: "One-page calendar of nine Busch Gardens Tampa Bay event listings for 2027, from Real Music in January to Howl-O-Scream in the fall."
+    preview: ../../../../assets/news/busch-gardens-tampa-2027/busch-gardens-tampa-2027-events-calendar.png
+    alt: "Printable Busch Gardens Tampa 2027 event dates with Food & Wine concerts, Summer Nights and Howl-O-Scream"
+    pdf: "/news/downloads/busch-gardens-tampa-2027/busch-gardens-tampa-2027-events-calendar.pdf"
+    png: "/news/downloads/busch-gardens-tampa-2027/busch-gardens-tampa-2027-events-calendar.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/busch-gardens-tampa-2027-event-dates-food-wine-concerts/busch-gardens-tampa-2027-event-dates-food-wine-concerts.jpg
   alt: "Busch Gardens 2027: from Jan. 5: a timeline card with Jan. 5 Real Music, Feb. 19 Food & Wine Festival, Feb. 20 Concert Series, May to Aug. Summer Nights"
@@ -72,7 +81,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable calendar on one page"
-related: [seaworld-busch-gardens-annual-pass-holiday-sale-2026-prices, universal-mardi-gras-2027-february-6-march-27-dates, disneyland-after-dark-2027-dates-sweethearts-nite]
+related: [washington-state-parks-discover-pass-free-days-2027, seaworld-busch-gardens-annual-pass-holiday-sale-2026-prices, universal-mardi-gras-2027-february-6-march-27-dates]
 draft: false
 ---
 

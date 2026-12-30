@@ -6,6 +6,23 @@ publishedAt: "2027-01-16T11:10:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["edinburgh fringe and tattoo 2027 dates", "edinburgh festival fringe 2027 dates", "royal edinburgh military tattoo 2027 dates"]
+downloads:
+  - group: "Edinburgh Fringe and Tattoo 2027 Dates printables"
+    title: "Edinburgh Fringe and Tattoo 2027 Dates"
+    description: "A printable list of the Edinburgh Fringe and Royal Edinburgh Military Tattoo 2027 dates, from Aug. 6 to Aug. 30."
+    preview: ../../../../assets/news/edinburgh-august-2027/edinburgh-fringe-and-tattoo-2027-dates.png
+    alt: "Edinburgh Fringe and Tattoo 2027 dates printable listing Aug. 6 to Aug. 30 with weekdays and day numbers"
+    pdf: "/news/downloads/edinburgh-august-2027/edinburgh-fringe-and-tattoo-2027-dates.pdf"
+    png: "/news/downloads/edinburgh-august-2027/edinburgh-fringe-and-tattoo-2027-dates.png"
+    pages: 1
+  - group: "Edinburgh Fringe and Tattoo 2027 Dates printables"
+    title: "Edinburgh Fringe and Tattoo 2027 Dates (A4)"
+    description: "A printable list of the Edinburgh Fringe and Royal Edinburgh Military Tattoo 2027 dates, from Aug. 6 to Aug. 30. A4 paper."
+    preview: ../../../../assets/news/edinburgh-august-2027/edinburgh-fringe-and-tattoo-2027-dates-a4.png
+    alt: "Edinburgh Fringe and Tattoo 2027 dates printable listing Aug. 6 to Aug. 30 with weekdays and day numbers, A4"
+    pdf: "/news/downloads/edinburgh-august-2027/edinburgh-fringe-and-tattoo-2027-dates-a4.pdf"
+    png: "/news/downloads/edinburgh-august-2027/edinburgh-fringe-and-tattoo-2027-dates-a4.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/edinburgh-fringe-and-tattoo-2027-dates-august-6-28/edinburgh-fringe-and-tattoo-2027-dates-august-6-28.jpg
   alt: "Fringe and Tattoo: Aug. 6, 2027: a timeline card with Aug. 6 Both runs begin, Aug. 28 Tattoo run ends, Aug. 30 Fringe ends"
@@ -37,7 +54,7 @@ internalLinks:
     label: "August 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [uk-bank-holidays-2027-dates-england-scotland-northern-ireland, tour-de-france-2027-route-stages-dates-edinburgh-july-2, edinburghs-christmas-2026-dates-big-wheel-hogmanay-torchlight]
+related: [glastonbury-2027-dates-ticket-prices-sold-out, uk-bank-holidays-2027-dates-england-scotland-northern-ireland, tour-de-france-2027-route-stages-dates-edinburgh-july-2]
 assets:
   overlay: false
   kicker: "Edinburgh in August 2027"

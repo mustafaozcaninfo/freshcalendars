@@ -6,6 +6,15 @@ publishedAt: "2027-01-17T09:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["asu fall 2027 academic calendar", "asu fall 2027 start date", "asu thanksgiving break 2027", "asu session b fall 2027", "asu fall 2027 finals"]
+downloads:
+  - group: "ASU Fall 2027 Calendar Dates by Session printables"
+    title: "ASU Fall 2027 Calendar Dates by Session"
+    description: "Arizona State fall 2027 class start dates, Labor Day, Thanksgiving holiday and Session C final exams."
+    preview: ../../../../assets/news/asu-fall-2027/asu-fall-2027-academic-calendar-dates.png
+    alt: "ASU fall 2027 printable with session start dates, Labor Day, Thanksgiving and final exams"
+    pdf: "/news/downloads/asu-fall-2027/asu-fall-2027-academic-calendar-dates.pdf"
+    png: "/news/downloads/asu-fall-2027/asu-fall-2027-academic-calendar-dates.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/asu-fall-2027-academic-calendar-first-day-august-19/asu-fall-2027-academic-calendar-first-day-august-19.jpg
   alt: "ASU classes start Aug. 19: a timeline card with Aug. 19 Sessions A and C begin, Sept. 6 Labor Day, no classes, Oct. 13 Session B begins"
@@ -34,7 +43,7 @@ internalLinks:
     label: "August printable calendars"
   - href: "/when-is/thanksgiving/"
     label: "When is Thanksgiving?"
-related: [spring-semester-2027-start-dates-colleges, college-finals-week-fall-2026-winter-break-dates-universities]
+related: [richardson-isd-calendar-2027-28-first-day-august-11, spring-semester-2027-start-dates-colleges, college-finals-week-fall-2026-winter-break-dates-universities]
 draft: false
 assets:
   overlay: false

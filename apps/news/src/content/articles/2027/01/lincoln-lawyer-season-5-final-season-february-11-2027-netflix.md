@@ -33,6 +33,15 @@ assets:
       fill:
         title: "Episode log"
         labels: ["Episode 1", "Episode 2", "Episode 3", "Episode 4", "Episode 5", "Episode 6", "Episode 7", "Episode 8", "Episode 9", "Episode 10"]
+downloads:
+  - group: "The Lincoln Lawyer Season 5 Episode Log 2027 printables"
+    title: "The Lincoln Lawyer Season 5 Episode Log 2027"
+    description: "One-page log for The Lincoln Lawyer Season 5: the Feb. 11, 2027 release date and a line for each of the 10 episodes."
+    preview: ../../../../assets/news/lincoln-lawyer-2027/lincoln-lawyer-season-5-episode-log-2027.png
+    alt: "Printable episode log for The Lincoln Lawyer Season 5 with the Feb. 11 release date and 10 episode lines"
+    pdf: "/news/downloads/lincoln-lawyer-2027/lincoln-lawyer-season-5-episode-log-2027.pdf"
+    png: "/news/downloads/lincoln-lawyer-2027/lincoln-lawyer-season-5-episode-log-2027.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/lincoln-lawyer-season-5-final-season-february-11-2027-netflix/lincoln-lawyer-season-5-final-season-february-11-2027-netflix.jpg
   alt: "Final season lands Feb. 11: a calendar page reading Thursday 11, February 2027 10 episodes"
@@ -63,7 +72,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [new-on-netflix-january-2027-release-dates, midseason-tv-premiere-dates-2027-every-network-show]
+related: [prodigies-apple-tv-will-sharpe-february-10-2027-premiere, new-on-netflix-january-2027-release-dates, midseason-tv-premiere-dates-2027-every-network-show]
 draft: false
 ---
 

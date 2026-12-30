@@ -48,6 +48,15 @@ assets:
         - "UEFA says the dates are subject to change."
       unconfirmed:
         - { label: "Kick-off times for the knockout ties and the final", why: "not given on the UEFA pages used" }
+downloads:
+  - group: "Champions League 2027 Knockout Dates printables"
+    title: "Champions League 2027 Knockout Dates"
+    description: "One-page Champions League 2027 knockout dates sheet: both draws, each two-leg round and the final in Madrid on June 5, with a line for your notes."
+    preview: ../../../../assets/news/champions-league-2026-27/champions-league-2027-knockout-dates.png
+    alt: "Printable Champions League 2027 knockout dates table with draws, first and second legs and the June 5 final"
+    pdf: "/news/downloads/champions-league-2026-27/champions-league-2027-knockout-dates.pdf"
+    png: "/news/downloads/champions-league-2026-27/champions-league-2027-knockout-dates.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/champions-league-knockout-2027-dates-final-madrid-june-5/champions-league-knockout-2027-dates-final-madrid-june-5.jpg
   alt: "Final: June 5 in Madrid: a timeline card with Feb. 16 Play-offs begin, Mar. 9 Round of 16 begins, Apr. 6 Quarter-finals begin, June 5 Final in Madrid"
@@ -79,7 +88,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/june-calendars.html"
     label: "June 2027 printable calendar"
-related: [champions-league-december-2026-matchday-6-kickoff-times, champions-league-november-2026-schedule-kickoff-times-et-matchday-4-5]
+related: [nwsl-2027-schedule-season-opens-february-11-decision-day, champions-league-december-2026-matchday-6-kickoff-times, champions-league-november-2026-schedule-kickoff-times-et-matchday-4-5]
 draft: false
 ---
 

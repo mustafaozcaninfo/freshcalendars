@@ -95,7 +95,7 @@ internalLinks:
     label: "When is Juneteenth?"
   - href: "/when-is/veterans-day/"
     label: "When is Veterans Day?"
-related: [first-day-hikes-2027-state-parks, national-park-free-days-2027]
+related: [texas-sales-tax-holiday-2027-august-6-8-clothing-under-100, first-day-hikes-2027-state-parks, national-park-free-days-2027]
 draft: false
 ---
 

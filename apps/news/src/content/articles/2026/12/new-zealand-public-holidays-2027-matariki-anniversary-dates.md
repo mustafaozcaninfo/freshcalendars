@@ -46,7 +46,7 @@ internalLinks:
     label: "June 2027 printable calendar"
   - href: "/when-is/easter/"
     label: "When is Easter?"
-related: [mexico-dias-festivos-2027-descanso-obligatorio-lft-puentes, long-weekends-2027-pto-planner-bridge-days, uk-bank-holidays-2027-dates-england-scotland-northern-ireland]
+related: [netherlands-public-holidays-2027-official-dates, mexico-dias-festivos-2027-descanso-obligatorio-lft-puentes, long-weekends-2027-pto-planner-bridge-days]
 assets:
   overlay: false
   kicker: "New Zealand holidays 2027"

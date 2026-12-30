@@ -43,7 +43,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/when-is/memorial-day/"
     label: "When is Memorial Day?"
-related: [nwsl-2027-schedule-season-opens-february-11-decision-day, mls-cup-playoffs-2026-schedule-dates-mls-cup-december-18, nwsl-playoffs-2026-schedule-decision-day-quarterfinals-championship-november-21]
+related: [champions-league-knockout-2027-dates-final-madrid-june-5, nwsl-2027-schedule-season-opens-february-11-decision-day, mls-cup-playoffs-2026-schedule-dates-mls-cup-december-18]
 assets:
   overlay: false
   kicker: "MLS 2027 Sprint Season"

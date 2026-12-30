@@ -35,10 +35,10 @@ assets:
           quote: "Members' Preview Day is Friday, March 12, 12:00 pm to 4:00 pm."
         - cells: { item: "March 13-20", detail: "10 a.m. to 8 p.m., general public" }
           src: 1
-          quote: ["Saturday, March 13 through Saturday, March 20", "10:00 am - 8:00 pm"]
+          quote: "Saturday, March 13 through Saturday, March 20 ... 10:00 am - 8:00 pm"
         - cells: { item: "Sunday, March 21", detail: "10 a.m. to 6 p.m." }
           src: 1
-          quote: ["Sunday, March 21", "10:00 am - 6:00 pm"]
+          quote: "Sunday, March 21 ... 10:00 am - 6:00 pm"
         - cells: { item: "March 13-21", detail: "Preview Hours, 9 a.m. to 10 a.m." }
           src: 1
           quote: "March 13 - March 21 from 9:00 am - 10:00 am."
@@ -49,6 +49,15 @@ assets:
         - "Official ticketing site: PHSonline.org."
       unconfirmed:
         - { label: "Single-day ticket prices", why: "Not confirmed from an official page" }
+downloads:
+  - group: "Philadelphia Flower Show 2027 Hours printables"
+    title: "Philadelphia Flower Show 2027 Hours"
+    description: "One-page sheet with 2027 Philadelphia Flower Show hours, Preview Hours, Members' Preview Day and the $105 Floral Fanatic pass."
+    preview: ../../../../assets/news/philadelphia-flower-show-2027/philadelphia-flower-show-2027-hours.png
+    alt: "Printable table of Philadelphia Flower Show 2027 hours from March 12 to March 21"
+    pdf: "/news/downloads/philadelphia-flower-show-2027/philadelphia-flower-show-2027-hours.pdf"
+    png: "/news/downloads/philadelphia-flower-show-2027/philadelphia-flower-show-2027-hours.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/philadelphia-flower-show-2027-dates-hours-tickets/philadelphia-flower-show-2027-dates-hours-tickets.jpg
   alt: "Flower Show: March 13-21: a timeline card with March 12 Members' Preview Day, March 13 Public days begin, March 21 Closes at 6 p.m."
@@ -75,7 +84,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [detroit-auto-show-2027-dates-hours-tickets]
+related: [epcot-flower-garden-festival-2027-march-10-may-31-dates, detroit-auto-show-2027-dates-hours-tickets]
 draft: false
 ---
 

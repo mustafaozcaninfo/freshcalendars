@@ -46,6 +46,15 @@ assets:
         - { text: "Car parking is $10 with online pre-sale.", src: 1, quote: "$10 per Car with online presale" }
         - { text: "RV parking is $20, onsite or online.", src: 1, quote: "$20 per RV onsite or online purchase" }
         - { text: "A free shuttle travels around the outside of the show.", src: 1, quote: "FREE shuttle service that will travel around the outside of the show" }
+downloads:
+  - group: "Tampa RV Show 2027 Visit Planner printables"
+    title: "Tampa RV Show 2027 Visit Planner"
+    description: "One-page planner for the 2027 Florida RV SuperShow with the five public days, hours, ticket and parking prices and write-in lines."
+    preview: ../../../../assets/news/tampa-rv-supershow-2027/tampa-rv-supershow-2027-visit-planner.png
+    alt: "Printable Tampa RV Show 2027 visit planner with public days from Jan. 13 to Jan. 17, hours and prices"
+    pdf: "/news/downloads/tampa-rv-supershow-2027/tampa-rv-supershow-2027-visit-planner.pdf"
+    png: "/news/downloads/tampa-rv-supershow-2027/tampa-rv-supershow-2027-visit-planner.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/tampa-rv-supershow-2027-dates-hours-tickets/tampa-rv-supershow-2027-dates-hours-tickets.jpg
   alt: "Tampa RV Show: Jan. 13-17: a list card with Jan. 13-16 9 a.m. to 6 p.m., Jan. 17 9 a.m. to 4 p.m., $15 2-day pass, Free Children under 16"
@@ -71,7 +80,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [detroit-auto-show-2027-dates-hours-tickets]
+related: [texas-state-offices-dps-closed-mlk-day-presidents-day-2027, detroit-auto-show-2027-dates-hours-tickets]
 draft: false
 ---
 

@@ -43,6 +43,15 @@ assets:
         - { text: "Fridays and Saturdays: 10 a.m. to 10 p.m.", src: 1, quote: "Fridays & Saturdays 10am - 10pm" }
         - { text: "Sunday: 10 a.m. to 7 p.m.", src: 1, quote: "Sunday 10am - 7pm" }
         - { text: "The show is open on Easter Sunday.", src: 1, quote: "(Open on Easter Sunday)" }
+downloads:
+  - group: "New York Auto Show 2027 Visit Planner printables"
+    title: "New York Auto Show 2027 Visit Planner"
+    description: "One-page planner for the 2027 New York Auto Show with a tick box and opening hours for each of the 10 days, plus write-in lines."
+    preview: ../../../../assets/news/ny-auto-show-2027/new-york-auto-show-2027-visit-planner.png
+    alt: "Printable New York Auto Show 2027 visit planner with hours for each day from March 26 to April 4"
+    pdf: "/news/downloads/ny-auto-show-2027/new-york-auto-show-2027-visit-planner.pdf"
+    png: "/news/downloads/ny-auto-show-2027/new-york-auto-show-2027-visit-planner.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/ny-auto-show-2027-dates-hours-javits-center-tickets/ny-auto-show-2027-dates-hours-javits-center-tickets.jpg
   alt: "Auto Show: March 26 to April 4: a list card with 10 a.m. to 10 p.m. Fridays and Saturdays, 10 a.m. to 8 p.m. Monday to Thursday, 10 a.m. to 7 p.m. Sundays"
@@ -68,7 +77,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/when-is/easter/"
     label: "When is Easter?"
-related: [easter-2027-march-28-good-friday-easter-monday-whats-open, detroit-auto-show-2027-dates-hours-tickets]
+related: [philadelphia-flower-show-2027-dates-hours-tickets, easter-2027-march-28-good-friday-easter-monday-whats-open, detroit-auto-show-2027-dates-hours-tickets]
 draft: false
 ---
 

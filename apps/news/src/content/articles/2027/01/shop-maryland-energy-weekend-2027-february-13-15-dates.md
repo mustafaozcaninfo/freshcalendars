@@ -48,6 +48,15 @@ assets:
         - cells: { product: "Boilers", rule: "Qualifying Energy Star models: no 6 percent sales tax" }
           src: 1
           quote: "qualifying ENERGY STAR products are exempt from Maryland's 6 percent sales tax."
+downloads:
+  - group: "Shop Maryland Energy Weekend 2027 printables"
+    title: "Shop Maryland Energy Weekend 2027: Product Checklist"
+    description: "One-page checklist for Shop Maryland Energy weekend, Feb. 13-15, 2027: listed Energy Star product types and the 6 percent sales tax exemption."
+    preview: ../../../../assets/news/sales-tax-holidays-2027/shop-maryland-energy-weekend-2027-product-checklist.png
+    alt: "Printable Shop Maryland Energy weekend 2027 checklist of Energy Star product types"
+    pdf: "/news/downloads/sales-tax-holidays-2027/shop-maryland-energy-weekend-2027-product-checklist.pdf"
+    png: "/news/downloads/sales-tax-holidays-2027/shop-maryland-energy-weekend-2027-product-checklist.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/shop-maryland-energy-weekend-2027-february-13-15-dates/shop-maryland-energy-weekend-2027-february-13-15-dates.jpg
   alt: "Energy weekend: Feb. 13-15: a calendar page reading Saturday 13, February 2027 Ends Monday, Feb. 15"
@@ -72,7 +81,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [black-friday-cyber-monday-2026-sales-tax-holiday, maryland-general-assembly-2027-session-january-13-april-12]
+related: [seattle-boat-show-2027-dates-hours-lumen-field-bell-harbor, black-friday-cyber-monday-2026-sales-tax-holiday, maryland-general-assembly-2027-session-january-13-april-12]
 draft: false
 ---
 

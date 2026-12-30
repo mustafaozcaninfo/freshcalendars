@@ -41,6 +41,15 @@ assets:
         - { text: "The North Rim is anticipated to reopen on May 15, 2027.", src: 1, quote: "The North Rim is anticipated to reopen on May 15, 2027." }
         - { text: "Information, facilities and operations may change before May 15, 2027.", src: 1, quote: "Information, facilities, and operations may change before the North Rim's anticipated reopening on May 15, 2027." }
         - { text: "Services and facilities are expected to gradually return in future seasons (2027-2028 and beyond).", src: 1, quote: "Services and facilities are expected to gradually return in future seasons (2027–2028 and beyond)..." }
+downloads:
+  - group: "Grand Canyon North Rim 2027 Trip Checklist printables"
+    title: "Grand Canyon North Rim 2027 Trip Checklist"
+    description: "One-page Grand Canyon North Rim 2027 checklist: the tentative May 15, 2027, reopening date and the details to confirm before a trip."
+    preview: ../../../../assets/news/grand-canyon-north-rim-2027/grand-canyon-north-rim-2027-checklist.png
+    alt: "Printable Grand Canyon North Rim 2027 trip checklist with the tentative May 15 reopening date"
+    pdf: "/news/downloads/grand-canyon-north-rim-2027/grand-canyon-north-rim-2027-checklist.pdf"
+    png: "/news/downloads/grand-canyon-north-rim-2027/grand-canyon-north-rim-2027-checklist.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/grand-canyon-north-rim-2027-reopening-may-15/grand-canyon-north-rim-2027-reopening-may-15.jpg
   alt: "North Rim: May 15, 2027: a calendar page reading Saturday 15, May 2027 Tentative date"
@@ -65,7 +74,7 @@ internalLinks:
     label: "May printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [national-park-free-days-2027, first-day-hikes-2027-state-parks]
+related: [pennsylvania-spring-gobbler-season-2027-may-1-31, national-park-free-days-2027, first-day-hikes-2027-state-parks]
 faq:
   - q: "Is the Grand Canyon North Rim open in winter 2026-27?"
     a: "No. The National Park Service says the North Rim closed for the winter season as of Nov. 30, 2026."

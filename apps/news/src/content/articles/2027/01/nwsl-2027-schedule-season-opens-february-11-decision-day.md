@@ -43,7 +43,7 @@ internalLinks:
     label: "October 2027 printable calendar"
   - href: "/november-calendars.html"
     label: "November 2027 printable calendar"
-related: [chicago-marathon-2027-lottery-results-december-8-pay-by-december-15, womens-world-cup-2027-schedule-brazil-us-uk-canada-times, nwsl-playoffs-2026-schedule-decision-day-quarterfinals-championship-november-21]
+related: [spartan-race-2027-us-schedule-dates-by-city, chicago-marathon-2027-lottery-results-december-8-pay-by-december-15, womens-world-cup-2027-schedule-brazil-us-uk-canada-times]
 assets:
   overlay: false
   kicker: "NWSL 2027 season"

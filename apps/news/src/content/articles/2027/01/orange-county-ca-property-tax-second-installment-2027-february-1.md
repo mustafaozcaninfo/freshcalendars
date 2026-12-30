@@ -6,6 +6,15 @@ publishedAt: "2027-01-05T15:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["orange county ca property tax second installment 2027", "orange county property tax due date 2027", "orange county property tax february 1", "orange county property tax april 10 2027"]
+downloads:
+  - group: "Orange County CA Property Tax Dates 2027 printables"
+    title: "Orange County CA Property Tax Dates 2027"
+    description: "One-page Orange County CA property tax sheet for 2027: the Feb. 1 and April 10 second-installment dates and the Aug. 31 unsecured tax date."
+    preview: ../../../../assets/news/orange-county-ca-property-tax-2027/orange-county-ca-property-tax-dates-2027.png
+    alt: "Printable Orange County CA property tax 2027 date sheet with Feb. 1, April 10 and Aug. 31 rows and tick boxes"
+    pdf: "/news/downloads/orange-county-ca-property-tax-2027/orange-county-ca-property-tax-dates-2027.pdf"
+    png: "/news/downloads/orange-county-ca-property-tax-2027/orange-county-ca-property-tax-dates-2027.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/orange-county-ca-property-tax-second-installment-2027-february-1/orange-county-ca-property-tax-second-installment-2027-february-1.jpg
   alt: "Second installment due Feb. 1: a timeline card with Feb. 1 Second installment due, April 10 Last day to pay"
@@ -29,7 +38,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/april-calendars.html"
     label: "April 2027 printable calendar"
-related: [california-property-tax-december-10-2026-by-county, la-county-property-tax-due-dates-2026-27-december-10, alameda-county-property-tax-december-10-2026]
+related: [tarrant-county-property-tax-due-january-31-2027-penalty-dates, california-property-tax-december-10-2026-by-county, la-county-property-tax-due-dates-2026-27-december-10]
 draft: false
 assets:
   overlay: false

@@ -44,6 +44,15 @@ assets:
         - { text: "Fishing opener, Minnesota waters: Saturday, May 15, 2027.", src: 1, quote: ["05/15/27", "Fishing opener", "Minnesota waters"] }
         - { text: "Stream trout, statewide inland streams: Saturday, April 10, 2027.", src: 1, quote: ["04/10/27", "Stream trout", "Statewide inland streams"] }
         - { text: "A 2026-27 fishing license is effective until Feb. 28, 2027.", src: 1, quote: "A fishing license for the current 2026-27 license year is effective until Feb. 28, 2027." }
+downloads:
+  - group: "Minnesota Fishing Opener 2027 Trip Planner printables"
+    title: "Minnesota Fishing Opener 2027 Trip Planner"
+    description: "One-page planner for the May 15 Minnesota fishing opener 2027, with the April 10 stream trout date, the license end date and a checklist."
+    preview: ../../../../assets/news/minnesota-fishing-opener-2027/minnesota-fishing-opener-2027-trip-planner.png
+    alt: "Printable Minnesota fishing opener 2027 trip planner with key dates and a checklist"
+    pdf: "/news/downloads/minnesota-fishing-opener-2027/minnesota-fishing-opener-2027-trip-planner.pdf"
+    png: "/news/downloads/minnesota-fishing-opener-2027/minnesota-fishing-opener-2027-trip-planner.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/minnesota-fishing-opener-2027-may-15-governors-opener/minnesota-fishing-opener-2027-may-15-governors-opener.jpg
   alt: "Minnesota opener is May 15, 2027: a timeline card with Feb. 28 2026-27 license ends, April 10 Stream trout opens, May 15 Fishing opener"
@@ -72,7 +81,7 @@ internalLinks:
     label: "May printable calendar"
   - href: "/april-calendars.html"
     label: "April printable calendar"
-related: [deer-season-2026-opening-day-gun-season-dates-by-state, minnesota-legislature-2027-session-january-12-adjournment-may-17, first-day-hikes-2027-state-parks]
+related: [grand-canyon-north-rim-2027-reopening-may-15, deer-season-2026-opening-day-gun-season-dates-by-state, minnesota-legislature-2027-session-january-12-adjournment-may-17]
 draft: false
 ---
 

@@ -6,6 +6,15 @@ publishedAt: "2027-01-19T11:10:00-05:00"
 authors: [christina-gerland]
 category: elections
 keywords: ["virginia 2027 house of delegates election date", "virginia 2027 election date", "virginia primary 2027", "virginia senate election 2027", "virginia voter registration deadline 2027"]
+downloads:
+  - group: "Virginia 2027 House of Delegates and Senate Election Dates printables"
+    title: "Virginia 2027 House of Delegates and Senate Election Dates"
+    description: "One-page sheet of Virginia's 2027 dates: a June 15 primary if held, the Oct. 22 registration date and the Nov. 2 general election."
+    preview: ../../../../assets/news/virginia-elections-2027/virginia-2027-election-dates.png
+    alt: "Virginia 2027 election dates printable with the June 15 primary if held, Oct. 22 registration date and Nov. 2 general election"
+    pdf: "/news/downloads/virginia-elections-2027/virginia-2027-election-dates.pdf"
+    png: "/news/downloads/virginia-elections-2027/virginia-2027-election-dates.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/virginia-house-of-delegates-2027-election-dates-november-2/virginia-house-of-delegates-2027-election-dates-november-2.jpg
   alt: "Virginia votes Nov. 2, 2027: a timeline card with June 15 Primary, if held, Oct. 22 Registration date, Nov. 2 General election"
@@ -37,7 +46,7 @@ internalLinks:
     label: "June printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [virginia-general-assembly-2027-session-january-13-prefiling-deadlines, 2027-elections-calendar-governor-races-kentucky-louisiana-mississippi]
+related: [canada-provincial-elections-2027-alberta-manitoba-fixed-dates, virginia-general-assembly-2027-session-january-13-prefiling-deadlines, 2027-elections-calendar-governor-races-kentucky-louisiana-mississippi]
 draft: false
 assets:
   overlay: false

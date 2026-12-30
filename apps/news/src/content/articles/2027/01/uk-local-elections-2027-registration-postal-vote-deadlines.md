@@ -6,6 +6,15 @@ publishedAt: "2027-01-12T13:10:00-05:00"
 authors: [christina-gerland]
 category: elections
 keywords: ["local elections 2027 registration deadline", "postal vote deadline 2027", "uk local elections 6 may 2027", "voter authority certificate deadline 2027"]
+downloads:
+  - group: "UK Local Elections 2027 Deadline Calendar printables"
+    title: "UK Local Elections 2027 Deadline Calendar"
+    description: "One-page PDF of the voting deadlines for the May 6, 2027 local elections, from registration on April 19 to polling day."
+    preview: ../../../../assets/news/uk-local-elections-2027/uk-local-elections-2027-deadline-sheet.png
+    alt: "Printable deadline calendar for the UK local elections on May 6, 2027, with registration and postal vote dates"
+    pdf: "/news/downloads/uk-local-elections-2027/uk-local-elections-2027-deadline-sheet.pdf"
+    png: "/news/downloads/uk-local-elections-2027/uk-local-elections-2027-deadline-sheet.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/uk-local-elections-2027-registration-postal-vote-deadlines/uk-local-elections-2027-registration-postal-vote-deadlines.jpg
   alt: "Register by April 19: a timeline card with April 19 Register to vote, April 20 Postal vote, 5pm, April 27 Proxy and voter ID, 5pm, May 6 Polling day"
@@ -34,7 +43,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/may-calendars.html"
     label: "May 2027 printable calendar"
-related: [uk-bank-holidays-2027-dates-england-scotland-northern-ireland, uk-clocks-go-forward-2027-march-28-bst, uk-tax-year-2027-28-key-dates]
+related: [texas-election-calendar-2027-may-1-november-2-deadlines, uk-bank-holidays-2027-dates-england-scotland-northern-ireland, uk-clocks-go-forward-2027-march-28-bst]
 draft: false
 assets:
   overlay: false

@@ -6,6 +6,15 @@ publishedAt: "2027-01-16T07:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["florida lobster mini season 2027 dates", "florida lobster mini season 2027", "lobster sport season 2027", "florida spiny lobster bag limit"]
+downloads:
+  - group: "Florida Lobster Mini Season 2027 Checklist printables"
+    title: "Florida Lobster Mini Season 2027 Checklist"
+    description: "One-page Florida lobster mini season 2027 checklist with the July 28-29 dates, daily bag limits, license and permit boxes and lines for your plans."
+    preview: ../../../../assets/news/florida-lobster-season-2027/florida-lobster-mini-season-2027-checklist.png
+    alt: "Printable Florida lobster mini season 2027 checklist with dates and bag limits"
+    pdf: "/news/downloads/florida-lobster-season-2027/florida-lobster-mini-season-2027-checklist.pdf"
+    png: "/news/downloads/florida-lobster-season-2027/florida-lobster-mini-season-2027-checklist.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/florida-lobster-mini-season-2027-july-28-29/florida-lobster-mini-season-2027-july-28-29.jpg
   alt: "Lobster mini-season: July 28-29: tiles reading July 28-29 2027 mini-season, 6 per person Monroe and Biscayne, 12 per person Rest of Florida"

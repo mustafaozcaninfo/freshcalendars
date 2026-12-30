@@ -6,6 +6,15 @@ publishedAt: "2027-01-01T07:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["queensland public holidays 2027", "qld public holidays 2027", "brisbane show holiday 2027", "queensland long weekends 2027"]
+downloads:
+  - group: "Queensland Public Holidays 2027 Calendar printables"
+    title: "Queensland Public Holidays 2027 Calendar"
+    description: "One-page 2027 year calendar with Queensland public holidays marked and listed, including the Brisbane area show day."
+    preview: ../../../../assets/news/queensland-public-holidays-2027/queensland-public-holidays-2027-calendar.png
+    alt: "Printable Queensland public holidays 2027 calendar with 12 months and the holiday dates marked and listed"
+    pdf: "/news/downloads/queensland-public-holidays-2027/queensland-public-holidays-2027-calendar.pdf"
+    png: "/news/downloads/queensland-public-holidays-2027/queensland-public-holidays-2027-calendar.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/queensland-public-holidays-2027-dates/queensland-public-holidays-2027-dates.jpg
   alt: "Queensland holidays 2027: a list card with Oct. 4 King's Birthday, March 26 to 29 Easter break, April 26 Anzac Day, May 3 Labour Day"
@@ -35,7 +44,7 @@ internalLinks:
     label: "April printable calendar"
   - href: "/when-is/easter/"
     label: "When is Easter?"
-related: [uk-bank-holidays-2027-dates-england-scotland-northern-ireland, brisbane-international-2027-dates-draw-sessions, boxing-day-test-2026-australia-vs-new-zealand-mcg-start-times]
+related: [new-zealand-public-holidays-2027-matariki-anniversary-dates, uk-bank-holidays-2027-dates-england-scotland-northern-ireland, brisbane-international-2027-dates-draw-sessions]
 draft: false
 assets:
   overlay: false
@@ -74,7 +83,6 @@ assets:
         - { date: "2027-03-29", label: "Easter Monday", src: 1, quote: "Monday 29 March" }
         - { date: "2027-04-26", label: "Anzac Day", src: 1, quote: "Monday 26 April" }
         - { date: "2027-05-03", label: "Labour Day", src: 1, quote: "Monday 3 May" }
-        - { date: "2027-08-11", label: "Show day, Brisbane area only", src: 1, quote: "Wednesday 11 August" }
         - { date: "2027-10-04", label: "King's Birthday", src: 1, quote: "Monday 4 October" }
         - { date: "2027-12-24", label: "Christmas Eve (from 6pm)", src: 1, quote: "Friday 24 December" }
         - { date: "2027-12-25", label: "Christmas Day", src: 1, quote: "Saturday 25 December and Monday 27 December" }

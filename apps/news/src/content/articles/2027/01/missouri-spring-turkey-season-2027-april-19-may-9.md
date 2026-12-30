@@ -6,6 +6,15 @@ publishedAt: "2027-01-11T16:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["missouri spring turkey season 2027 dates", "missouri turkey season 2027", "missouri youth turkey season 2027", "missouri deer season 2027 dates"]
+downloads:
+  - group: "Missouri Turkey and Deer Season Dates 2027 printables"
+    title: "Missouri Turkey and Deer Season Dates 2027"
+    description: "One-page list of Missouri's 2027 spring turkey dates and the 2027-28 fall archery and firearms deer portions."
+    preview: ../../../../assets/news/missouri-turkey-season-2027/missouri-turkey-deer-season-dates-2027.png
+    alt: "Printable Missouri turkey and deer season dates for 2027, starting with the April 10-11 spring youth portion"
+    pdf: "/news/downloads/missouri-turkey-season-2027/missouri-turkey-deer-season-dates-2027.pdf"
+    png: "/news/downloads/missouri-turkey-season-2027/missouri-turkey-deer-season-dates-2027.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/missouri-spring-turkey-season-2027-april-19-may-9/missouri-spring-turkey-season-2027-april-19-may-9.jpg
   alt: "Spring turkey opens April 19: a timeline card with April 10 Youth portion opens, April 19 Regular season opens, May 9 Regular season ends"
@@ -34,7 +43,7 @@ internalLinks:
     label: "May printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [deer-season-2026-opening-day-gun-season-dates-by-state, free-fishing-days-2027-by-state]
+related: [cherry-blossom-festival-2027-centennial-dates-peak-bloom, deer-season-2026-opening-day-gun-season-dates-by-state, free-fishing-days-2027-by-state]
 draft: false
 assets:
   overlay: false

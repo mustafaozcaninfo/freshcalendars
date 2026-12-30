@@ -7,6 +7,15 @@ authors: [jessica-hartwell]
 category: entertainment
 keywords: ["star wars celebration 2027 dates los angeles", "star wars celebration 2027", "star wars celebration los angeles"]
 dateline: "Los Angeles"
+downloads:
+  - group: "Star Wars Celebration 2027 Dates printables"
+    title: "Star Wars Celebration 2027 Dates: April 1-4, Los Angeles"
+    description: "A one-page Star Wars Celebration 2027 date sheet with April 1 and April 4 in Los Angeles, a plan column and lines for your group."
+    preview: ../../../../assets/news/star-wars-celebration-2027/star-wars-celebration-2027-date-sheet.png
+    alt: "Printable Star Wars Celebration 2027 date sheet showing April 1 and April 4 at the Los Angeles Convention Center"
+    pdf: "/news/downloads/star-wars-celebration-2027/star-wars-celebration-2027-date-sheet.pdf"
+    png: "/news/downloads/star-wars-celebration-2027/star-wars-celebration-2027-date-sheet.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/star-wars-celebration-2027-los-angeles-dates/star-wars-celebration-2027-los-angeles-dates.jpg
   alt: "Celebration: April 1-4, 2027: a calendar page reading Thursday 1, April 2027 April 1-4"
@@ -35,7 +44,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [2027-movies-release-dates-calendar, coachella-stagecoach-2027-dates-lineup-indio, sundance-film-festival-2027-boulder-dates]
+related: [sxsw-2027-dates-march-15-21-austin-festival-schedule, 2027-movies-release-dates-calendar, coachella-stagecoach-2027-dates-lineup-indio]
 draft: false
 assets:
   overlay: false

@@ -42,7 +42,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/august-calendars.html"
     label: "August 2027 printable calendar"
-related: [california-property-tax-december-10-2026-by-county, la-county-property-tax-due-dates-2026-27-december-10, south-carolina-property-tax-due-january-15-2027-penalty-dates]
+related: [tricare-costs-2027-enrollment-fees-premiums-chart, california-property-tax-december-10-2026-by-county, la-county-property-tax-due-dates-2026-27-december-10]
 draft: false
 assets:
   overlay: false

@@ -45,6 +45,15 @@ assets:
         labels: ["Fri., Jan. 29", "Sat., Jan. 30", "Sun., Jan. 31", "Fri., Feb. 5", "Sat., Feb. 6", "Sun., Feb. 7", "Tue., Feb. 9"]
       unconfirmed:
         - { label: "Other parade start times", why: "Not confirmed; see the Visit Galveston parade page" }
+downloads:
+  - group: "Galveston Mardi Gras 2027 Parade Dates and Times printables"
+    title: "Galveston Mardi Gras 2027 Parade Dates and Times"
+    description: "Printable Galveston Mardi Gras 2027 sheet with the Jan. 29 and Feb. 9 parade times and a line to plan each parade day."
+    preview: ../../../../assets/news/galveston-mardi-gras-2027/galveston-mardi-gras-2027-parade-dates.png
+    alt: "Printable Galveston Mardi Gras 2027 parade planner with opening and Fat Tuesday parade times"
+    pdf: "/news/downloads/galveston-mardi-gras-2027/galveston-mardi-gras-2027-parade-dates.pdf"
+    png: "/news/downloads/galveston-mardi-gras-2027/galveston-mardi-gras-2027-parade-dates.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/galveston-mardi-gras-2027-parade-dates-times-january-29-february-9/galveston-mardi-gras-2027-parade-dates-times-january-29-february-9.jpg
   alt: "Galveston Mardi Gras: Jan. 29: a timeline card with Jan. 29 Honoree parade 7:30 p.m., Feb. 5 to 7 Second weekend, Feb. 9 Aquarius 6:30 p.m."
@@ -75,7 +84,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/february-calendars.html"
     label: "February 2027 printable calendar"
-related: [mardi-gras-2027-february-9-ash-wednesday-february-10-lent-calendar, universal-mardi-gras-2027-february-6-march-27-dates]
+related: [japan-national-holidays-2027-golden-week-dates, mardi-gras-2027-february-9-ash-wednesday-february-10-lent-calendar, universal-mardi-gras-2027-february-6-march-27-dates]
 draft: false
 ---
 

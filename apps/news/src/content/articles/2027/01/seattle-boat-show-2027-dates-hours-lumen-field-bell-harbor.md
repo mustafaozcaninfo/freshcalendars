@@ -61,6 +61,15 @@ assets:
       note:
         - "Buy tickets only from the official ticketing site linked by the organizer."
         - "Circle your visit day and write your arrival time."
+downloads:
+  - group: "Seattle Boat Show 2027 Hours by Day printables"
+    title: "Seattle Boat Show 2027 Hours by Day"
+    description: "One-page sheet of Seattle Boat Show 2027 indoor hours for all nine days, with three announced Bell Harbor Marina days."
+    preview: ../../../../assets/news/seattle-boat-show-2027/seattle-boat-show-2027-hours-by-day.png
+    alt: "Printable table of Seattle Boat Show 2027 hours by day, Feb. 5-13"
+    pdf: "/news/downloads/seattle-boat-show-2027/seattle-boat-show-2027-hours-by-day.pdf"
+    png: "/news/downloads/seattle-boat-show-2027/seattle-boat-show-2027-hours-by-day.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/seattle-boat-show-2027-dates-hours-lumen-field-bell-harbor/seattle-boat-show-2027-dates-hours-lumen-field-bell-harbor.jpg
   alt: "Seattle Boat Show: Feb. 5-13: a list card with Feb. 5 11 a.m. to 9 p.m., Feb. 6 10 a.m. to 8 p.m., Feb. 7 10 a.m. to 6 p.m., Feb. 8-11 11 a.m. to 7 p.m."
@@ -86,7 +95,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [detroit-auto-show-2027-dates-hours-tickets, holiday-boat-parades-2026-dates-times-by-city]
+related: [chicago-auto-show-2027-dates-hours-mccormick-place-tickets, detroit-auto-show-2027-dates-hours-tickets, holiday-boat-parades-2026-dates-times-by-city]
 draft: false
 ---
 

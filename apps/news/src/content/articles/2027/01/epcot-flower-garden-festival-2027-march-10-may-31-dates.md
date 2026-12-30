@@ -57,6 +57,15 @@ assets:
       unconfirmed:
         - { label: "Garden Rocks performers", why: "not named in the Sept. 10, 2026 post" }
         - { label: "Dining package reservation dates", why: "to come at a later date" }
+downloads:
+  - group: "Epcot Flower and Garden Festival 2027 Dates printables"
+    title: "Epcot Flower and Garden Festival 2027 Dates"
+    description: "One-page sheet with the 2027 Epcot Flower and Garden Festival dates, days in each month and Garden Rocks concert entry."
+    preview: ../../../../assets/news/epcot-flower-garden-festival-2027/epcot-flower-garden-festival-2027-dates-sheet.png
+    alt: "Printable table of Epcot Flower and Garden Festival 2027 dates from March 10 to May 31"
+    pdf: "/news/downloads/epcot-flower-garden-festival-2027/epcot-flower-garden-festival-2027-dates-sheet.pdf"
+    png: "/news/downloads/epcot-flower-garden-festival-2027/epcot-flower-garden-festival-2027-dates-sheet.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/epcot-flower-garden-festival-2027-march-10-may-31-dates/epcot-flower-garden-festival-2027-march-10-may-31-dates.jpg
   alt: "Epcot festival: March 10-May 31: a timeline card with March 10 Festival opens, May 31 Final day"
@@ -86,7 +95,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/when-is/memorial-day/"
     label: "When is Memorial Day?"
-related: [disneyland-after-dark-2027-dates-sweethearts-nite, disney-ride-closures-january-2027-disneyland-disney-world, disney-universal-christmas-2026-dates-epcot-disneyland-universal-holidays]
+related: [louisville-home-garden-show-2027-hours-tickets-february-26-28, disneyland-after-dark-2027-dates-sweethearts-nite, disney-ride-closures-january-2027-disneyland-disney-world]
 draft: false
 ---
 

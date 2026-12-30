@@ -35,7 +35,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/september-calendars.html"
     label: "September 2027 printable calendar"
-related: [u2-tickets-2027-tour-uk-europe-presale-general-sale-november-6-time, sam-fender-tickets-2027-stadium-tour-presale-general-sale-time, edc-las-vegas-2027-dates-may-14-16-21-23]
+related: [pax-east-2027-dates-badge-prices, u2-tickets-2027-tour-uk-europe-presale-general-sale-november-6-time, sam-fender-tickets-2027-stadium-tour-presale-general-sale-time]
 draft: false
 assets:
   noKit: "Verbatim source text is on hand for only the opening and closing European dates, too few for a dated tour sheet."

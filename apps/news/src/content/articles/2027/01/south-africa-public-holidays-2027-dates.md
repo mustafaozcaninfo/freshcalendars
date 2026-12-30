@@ -44,7 +44,7 @@ internalLinks:
     label: "December 2027 printable calendar"
   - href: "/when-is/good-friday/"
     label: "When is Good Friday?"
-related: [easter-dates-2027-2036-orthodox-easter, uk-bank-holidays-2027-dates-england-scotland-northern-ireland, what-day-of-the-week-holidays-2027-christmas-halloween-july-4]
+related: [queensland-public-holidays-2027-dates, easter-dates-2027-2036-orthodox-easter, uk-bank-holidays-2027-dates-england-scotland-northern-ireland]
 assets:
   overlay: false
   kicker: "South Africa holidays 2027"

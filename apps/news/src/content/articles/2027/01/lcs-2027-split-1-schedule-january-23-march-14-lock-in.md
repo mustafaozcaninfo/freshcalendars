@@ -76,7 +76,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [windows-11-25h2-home-pro-end-of-support-october-13-2027, lol-worlds-2026-schedule-tickets, video-game-release-dates-january-2027]
+related: [lec-winter-split-2027-schedule-dates, windows-11-25h2-home-pro-end-of-support-october-13-2027, lol-worlds-2026-schedule-tickets]
 draft: false
 ---
 

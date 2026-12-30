@@ -31,7 +31,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [singapore-public-holidays-2027-dates-in-lieu, coming-of-age-day-2027-japan-january-11-monday, us-japan-korea-china-time-difference-after-november-1-2026-tokyo-14-hours]
+related: [spain-national-holidays-2027-boe-list, singapore-public-holidays-2027-dates-in-lieu, coming-of-age-day-2027-japan-january-11-monday]
 assets:
   noKit: "The official Cabinet Office list prints its dates only in Japanese, which the kit quote check cannot read."
   overlay: false

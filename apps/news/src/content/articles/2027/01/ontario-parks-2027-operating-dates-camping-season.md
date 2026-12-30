@@ -51,7 +51,7 @@ internalLinks:
     label: "When is Thanksgiving in Canada"
   - href: "/when-is/ca-victoria-day/"
     label: "When is Victoria Day"
-related: [the-open-2027-st-andrews-dates-tickets, canada-long-weekends-2027-by-province-vacation-planner, canada-statutory-holidays-2027-federal-general-holidays]
+related: [uk-benefit-payment-dates-easter-may-bank-holidays-2027, the-open-2027-st-andrews-dates-tickets, canada-long-weekends-2027-by-province-vacation-planner]
 draft: false
 assets:
   overlay: false

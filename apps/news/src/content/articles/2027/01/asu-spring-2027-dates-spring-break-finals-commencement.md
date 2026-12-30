@@ -6,6 +6,15 @@ publishedAt: "2027-01-03T07:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["asu spring 2027 spring break and commencement dates", "asu spring break 2027", "asu commencement may 2027", "asu spring 2027 finals", "asu session b spring 2027"]
+downloads:
+  - group: "ASU Spring 2027 Dates by Session printables"
+    title: "ASU Spring 2027 Dates by Session"
+    description: "Arizona State spring 2027 session start and end dates, spring break, finals and commencement."
+    preview: ../../../../assets/news/asu-spring-2027/asu-spring-2027-academic-calendar-dates.png
+    alt: "ASU spring 2027 printable with session dates, spring break, final exams and commencement"
+    pdf: "/news/downloads/asu-spring-2027/asu-spring-2027-academic-calendar-dates.pdf"
+    png: "/news/downloads/asu-spring-2027/asu-spring-2027-academic-calendar-dates.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/asu-spring-2027-dates-spring-break-finals-commencement/asu-spring-2027-dates-spring-break-finals-commencement.jpg
   alt: "ASU spring break March 7-14: a timeline card with Jan. 11 Sessions A and C begin, March 7-14 Spring break, May 3-8 Session C finals, May 10 Commencement"
@@ -33,7 +42,7 @@ internalLinks:
     label: "March printable calendars"
   - href: "/may-calendars.html"
     label: "May printable calendars"
-related: [college-spring-break-2027-dates-universities, spring-semester-2027-start-dates-colleges, college-finals-week-fall-2026-winter-break-dates-universities]
+related: [uta-fall-2027-academic-calendar-first-day-august-23, college-spring-break-2027-dates-universities, spring-semester-2027-start-dates-colleges]
 draft: false
 assets:
   overlay: false

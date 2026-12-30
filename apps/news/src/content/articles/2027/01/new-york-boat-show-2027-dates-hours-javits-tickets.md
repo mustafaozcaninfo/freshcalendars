@@ -50,6 +50,15 @@ assets:
         - "Adult tickets are $20."
         - "Children 12 and younger get in free with a paid adult."
         - "Venue: Javits Center, 625 W 34th St., New York."
+downloads:
+  - group: "New York Boat Show 2027 Hours printables"
+    title: "New York Boat Show 2027 Hours"
+    description: "One-page sheet of New York Boat Show 2027 hours for each day from Jan. 20 to Jan. 24, with the adult ticket price and the rule for children."
+    preview: ../../../../assets/news/new-york-boat-show-2027/new-york-boat-show-2027-hours.png
+    alt: "Printable table of New York Boat Show 2027 hours from Wednesday, Jan. 20, to Sunday, Jan. 24"
+    pdf: "/news/downloads/new-york-boat-show-2027/new-york-boat-show-2027-hours.pdf"
+    png: "/news/downloads/new-york-boat-show-2027/new-york-boat-show-2027-hours.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/new-york-boat-show-2027-dates-hours-javits-tickets/new-york-boat-show-2027-dates-hours-javits-tickets.jpg
   alt: "NY Boat Show: Jan. 20-24: a list card with $20 Adult ticket, Free 12 and younger, 10 a.m. Saturday opening"
@@ -75,7 +84,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [detroit-auto-show-2027-dates-hours-tickets, nyc-restaurant-week-winter-2027-january-19-february-11-prices]
+related: [philadelphia-auto-show-2027-dates-hours-tickets, detroit-auto-show-2027-dates-hours-tickets, nyc-restaurant-week-winter-2027-january-19-february-11-prices]
 draft: false
 ---
 

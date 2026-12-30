@@ -39,7 +39,7 @@ internalLinks:
     label: "When is daylight saving time?"
   - href: "/march-calendars.html"
     label: "March printable calendar"
-related: [arizona-time-after-november-1-2026-one-hour-ahead-of-california, us-time-zones-winter-2026-27-hawaii-alaska-puerto-rico-guam-time-difference, clock-changes-2027-when-does-daylight-saving-time-start-again-march-14]
+related: [sunrise-sunset-november-7-2027-fall-back-big-us-cities, arizona-time-after-november-1-2026-one-hour-ahead-of-california, us-time-zones-winter-2026-27-hawaii-alaska-puerto-rico-guam-time-difference]
 draft: false
 assets:
   noKit: "The clock-change kit draws clocks moving, and Arizona and Hawaii keep theirs; this story is a zone difference."

@@ -43,7 +43,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/june-calendars.html"
     label: "June 2027 printable calendar"
-related: [giro-d-italia-2027-dates-trieste-rome-route-stages, australian-open-2027-dates-schedule-us-uk-time-zones-tv, the-open-2027-st-andrews-dates-tickets]
+related: [bolderboulder-2027-memorial-day-registration-fees, giro-d-italia-2027-dates-trieste-rome-route-stages, australian-open-2027-dates-schedule-us-uk-time-zones-tv]
 assets:
   overlay: false
   kicker: "French Open 2027"

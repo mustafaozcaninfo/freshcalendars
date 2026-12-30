@@ -41,6 +41,15 @@ assets:
         - { cells: { item: "Children, age 7-12", detail: "$12" }, src: 1, quote: "Children (age 7-12) | $12.00" }
         - { cells: { item: "Seniors, age 62 and up, ID required", detail: "$15" }, src: 1, quote: "Seniors (age 62+) ID required | $15.00" }
       note: ["Ticket prices increase $2 beginning Jan. 16.", "Eventim/See Tickets is the exclusive ticketing partner."]
+downloads:
+  - group: "Philadelphia Auto Show 2027 Hours and Ticket Prices printables"
+    title: "Philadelphia Auto Show 2027 Hours and Ticket Prices"
+    description: "One-page sheet with the 2027 Philadelphia Auto Show hours for each show day and the listed ticket prices by age."
+    preview: ../../../../assets/news/philadelphia-auto-show-2027/philadelphia-auto-show-2027-hours-ticket-prices.png
+    alt: "Printable Philadelphia Auto Show 2027 hours and ticket price table for Jan. 16 to Jan. 24"
+    pdf: "/news/downloads/philadelphia-auto-show-2027/philadelphia-auto-show-2027-hours-ticket-prices.pdf"
+    png: "/news/downloads/philadelphia-auto-show-2027/philadelphia-auto-show-2027-hours-ticket-prices.png"
+    pages: 1
 hero:
   src: ../../../../assets/news/philadelphia-auto-show-2027-dates-hours-tickets/philadelphia-auto-show-2027-dates-hours-tickets.jpg
   alt: "Philly Auto Show: Jan. 16-24: tiles reading Adults 13+ presale $20, Ages 7-12 $12, Seniors 62+ with ID $15, From Jan. 16 $2 more"
@@ -66,7 +75,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/when-is/martin-luther-king-jr-day/"
     label: "When is Martin Luther King Jr. Day?"
-related: [detroit-auto-show-2027-dates-hours-tickets]
+related: [tampa-rv-supershow-2027-dates-hours-tickets, detroit-auto-show-2027-dates-hours-tickets]
 draft: false
 ---
 
