@@ -19,7 +19,7 @@ assets:
     group: us-figure-skating-championships-2027
     title: "U.S. Figure Skating Championships 2027 Viewing Card"
     subtitle: "Jan. 7-10 in Utah: session times, channels and what is not yet announced"
-    note: "Source: U.S. Figure Skating event page (Dec. 28, 2026) and releases; NBC Sports release of Sept. 17, 2026. Times are Mountain Time."
+    note: "Source: U.S. Figure Skating event page (Dec. 29, 2026) and releases; NBC Sports release of Sept. 17, 2026. Times are Mountain Time."
     description: "A viewing card for the 2027 U.S. Figure Skating Championships, Jan. 7-10 in Utah, with session times, NBC Sports channels and what is not yet announced."
     alt: "Viewing card for the 2027 U.S. Figure Skating Championships with dates, channels and open items"
     data:
@@ -39,7 +39,7 @@ assets:
       fill: { title: "My skating week", labels: ["Where I watch", "with whom"] }
       unconfirmed:
         - { label: "Channel for each event", why: "NBC lists NBC, Peacock and NBCSN for Jan. 4-10 only" }
-        - { label: "Team selection for Worlds and Four Continents", why: "No official statement found as of Dec. 28, 2026" }
+        - { label: "Team selection for Worlds and Four Continents", why: "No official statement found as of Dec. 29, 2026" }
 hero:
   src: ../../../../assets/news/us-figure-skating-championships-2027-dates-utah/us-figure-skating-championships-2027-dates-utah.webp
   alt: "Exterior of the Maverik Center in the Salt Lake City area, host of the 2027 U.S. Figure Skating Championships"
