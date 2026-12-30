@@ -1,9 +1,9 @@
 ---
 title: "League One and League Two Boxing Day Fixtures 2026: All 24 Games"
-description: "All 24 League One and League Two games on Sat., Dec. 26 are on Sky Sports+, 23 at 3pm UK. Plus Dec. 29 and Jan. 1-2 fixtures, ET times and a free PDF."
+description: "All 24 League One and League Two games on Jan. 1-2, 2027 kick off at 3pm UK (10 a.m. ET). Plus Boxing Day and Dec. 29 kick-off times and a free PDF."
 type: news
 publishedAt: "2026-12-24T12:51:00-05:00"
-updatedAt: "2026-12-24T12:51:00-05:00"
+updatedAt: "2026-12-30T09:27:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["league one boxing day fixtures 2026", "league two boxing day fixtures", "efl boxing day kick off times", "league one fixtures december 29"]
@@ -19,13 +19,13 @@ assets:
     group: efl-festive-2026-27
     title: "League One and League Two Boxing Day 2026 Fixtures PDF"
     subtitle: "Dec. 26, Dec. 29 and Jan. 1-2: UK (GMT) and U.S. kickoff times, Sky channels and a score box"
-    note: "Source: Sky Sports News, All 108 EFL matches from three festive rounds exclusively live on Sky Sports (Dec. 15, 2026)."
+    note: "Sources: English Football League (EFL) match centre fixture feed, read Dec. 30, 2026 (kickoff times); Sky Sports News, Dec. 15, 2026 (Sky channels)."
     description: "Printable League One and League Two fixtures for Boxing Day, Dec. 29 and Jan. 1-2, with UK and U.S. kickoff times, Sky channels and a score box."
     alt: "Printable League One and League Two Boxing Day 2026 fixtures sheet with Dec. 29 and Jan. 1-2 games, UK and U.S. kickoff times and a score box"
     data:
       pick: "Score"
       events:
-        - {"start": "2026-12-26T14:45+00:00", "tz": "Europe/London", "title": "Peterborough United v Wycombe Wanderers", "detail": "League One", "channel": "Sky Sports Football; Sky Sports+ (Stream)", "src": 1, "quote": ["Boxing Day - Saturday December 26, 2026", "14:45 | Sky Sports Football; Sky Sports+ (Stream)"]}
+        - {"start": "2026-12-26T15:00+00:00", "tz": "Europe/London", "title": "Peterborough United v Wycombe Wanderers", "detail": "League One", "channel": "Sky Sports Football; Sky Sports+ (Stream)", "src": 3, "quote": "2026-12-26 15:00:00"}
         - {"start": "2026-12-26T15:00+00:00", "tz": "Europe/London", "title": "Bradford City v Stockport County", "detail": "League One", "channel": "Sky Sports+ (Stream)", "src": 1, "quote": ["Boxing Day - Saturday December 26, 2026", "15:00 | Sky Sports+ (Stream)"]}
         - {"start": "2026-12-26T15:00+00:00", "tz": "Europe/London", "title": "Burton Albion v Sheffield Wednesday", "detail": "League One", "channel": "Sky Sports+ (Stream)", "src": 1, "quote": ["Boxing Day - Saturday December 26, 2026", "15:00 | Sky Sports+ (Stream)"]}
         - {"start": "2026-12-26T15:00+00:00", "tz": "Europe/London", "title": "Doncaster Rovers v Wigan Athletic", "detail": "League One", "channel": "Sky Sports+ (Stream)", "src": 1, "quote": ["Boxing Day - Saturday December 26, 2026", "15:00 | Sky Sports+ (Stream)"]}
@@ -43,23 +43,23 @@ assets:
         - {"start": "2026-12-26T15:00+00:00", "tz": "Europe/London", "title": "Chesterfield v Northampton Town", "detail": "League Two", "channel": "Sky Sports+ (Stream)", "src": 1, "quote": ["Boxing Day - Saturday December 26, 2026", "15:00 | Sky Sports+ (Stream)"]}
         - {"start": "2026-12-26T15:00+00:00", "tz": "Europe/London", "title": "Crawley Town v Gillingham", "detail": "League Two", "channel": "Sky Sports+ (Stream)", "src": 1, "quote": ["Boxing Day - Saturday December 26, 2026", "15:00 | Sky Sports+ (Stream)"]}
         - {"start": "2026-12-26T15:00+00:00", "tz": "Europe/London", "title": "Exeter City v Newport County", "detail": "League Two", "channel": "Sky Sports+ (Stream)", "src": 1, "quote": ["Boxing Day - Saturday December 26, 2026", "15:00 | Sky Sports+ (Stream)"]}
-        - {"start": "2026-12-26T15:00+00:00", "tz": "Europe/London", "title": "Fleetwood Town v Crewe Alexandra", "detail": "League Two", "channel": "Sky Sports+ (Stream)", "src": 1, "quote": ["Boxing Day - Saturday December 26, 2026", "15:00 | Sky Sports+ (Stream)"]}
         - {"start": "2026-12-26T15:00+00:00", "tz": "Europe/London", "title": "Oldham Athletic v York City", "detail": "League Two", "channel": "Sky Sports+ (Stream)", "src": 1, "quote": ["Boxing Day - Saturday December 26, 2026", "15:00 | Sky Sports+ (Stream)"]}
         - {"start": "2026-12-26T15:00+00:00", "tz": "Europe/London", "title": "Rotherham United v Rochdale", "detail": "League Two", "channel": "Sky Sports+ (Stream)", "src": 1, "quote": ["Boxing Day - Saturday December 26, 2026", "15:00 | Sky Sports+ (Stream)"]}
         - {"start": "2026-12-26T15:00+00:00", "tz": "Europe/London", "title": "Salford City v Grimsby Town", "detail": "League Two", "channel": "Sky Sports+ (Stream)", "src": 1, "quote": ["Boxing Day - Saturday December 26, 2026", "15:00 | Sky Sports+ (Stream)"]}
         - {"start": "2026-12-26T15:00+00:00", "tz": "Europe/London", "title": "Shrewsbury Town v Swindon Town", "detail": "League Two", "channel": "Sky Sports+ (Stream)", "src": 1, "quote": ["Boxing Day - Saturday December 26, 2026", "15:00 | Sky Sports+ (Stream)"]}
         - {"start": "2026-12-26T15:00+00:00", "tz": "Europe/London", "title": "Tranmere Rovers v Accrington Stanley", "detail": "League Two", "channel": "Sky Sports+ (Stream)", "src": 1, "quote": ["Boxing Day - Saturday December 26, 2026", "15:00 | Sky Sports+ (Stream)"]}
-        - {"start": "2026-12-29T19:38+00:00", "tz": "Europe/London", "title": "Wycombe v Stevenage", "detail": "League One", "channel": "Sky Sports+ (Stream)", "src": 1, "quote": ["Tuesday December 29, 2026", "19:38 | Sky Sports+ (Stream)"]}
-        - {"start": "2026-12-29T19:38+00:00", "tz": "Europe/London", "title": "Leyton Orient v Leicester", "detail": "League One", "channel": "Sky Sports+ (Stream)", "src": 1, "quote": ["Tuesday December 29, 2026", "19:38 | Sky Sports+ (Stream)"]}
-        - {"start": "2026-12-29T19:38+00:00", "tz": "Europe/London", "title": "Wimbledon v Luton", "detail": "League One", "channel": "Sky Sports+ (Stream)", "src": 1, "quote": ["Tuesday December 29, 2026", "19:38 | Sky Sports+ (Stream)"]}
-        - {"start": "2026-12-29T19:38+00:00", "tz": "Europe/London", "title": "Barnsley v Burton", "detail": "League One", "channel": "Sky Sports+ (Stream)", "src": 1, "quote": ["Tuesday December 29, 2026", "19:38 | Sky Sports+ (Stream)"]}
-        - {"start": "2026-12-29T19:38+00:00", "tz": "Europe/London", "title": "Blackpool v Bradford City", "detail": "League One", "channel": "Sky Sports+ (Stream)", "src": 1, "quote": ["Tuesday December 29, 2026", "19:38 | Sky Sports+ (Stream)"]}
-        - {"start": "2026-12-29T19:38+00:00", "tz": "Europe/London", "title": "Plymouth v MK Dons", "detail": "League One", "channel": "Sky Sports+ (Stream)", "src": 1, "quote": ["Tuesday December 29, 2026", "19:38 | Sky Sports+ (Stream)"]}
-        - {"start": "2026-12-29T19:38+00:00", "tz": "Europe/London", "title": "Stockport v Huddersfield", "detail": "League One", "channel": "Sky Sports+ (Stream)", "src": 1, "quote": ["Tuesday December 29, 2026", "19:38 | Sky Sports+ (Stream)"]}
-        - {"start": "2026-12-29T19:38+00:00", "tz": "Europe/London", "title": "Wigan v Notts County", "detail": "League One", "channel": "Sky Sports+ (Stream)", "src": 1, "quote": ["Tuesday December 29, 2026", "19:38 | Sky Sports+ (Stream)"]}
-        - {"start": "2026-12-29T19:38+00:00", "tz": "Europe/London", "title": "Sheffield Wednesday v Mansfield", "detail": "League One", "channel": "Sky Sports+ (Stream)", "src": 1, "quote": ["Tuesday December 29, 2026", "19:38 | Sky Sports+ (Stream)"]}
-        - {"start": "2026-12-29T19:38+00:00", "tz": "Europe/London", "title": "Cambridge v Doncaster", "detail": "League One", "channel": "Sky Sports+ (Stream)", "src": 1, "quote": ["Tuesday December 29, 2026", "19:38 | Sky Sports+ (Stream)"]}
-        - {"start": "2026-12-29T19:38+00:00", "tz": "Europe/London", "title": "Bromley v Oxford United", "detail": "League One", "channel": "Sky Sports+ (Stream)", "src": 1, "quote": ["Tuesday December 29, 2026", "19:38 | Sky Sports+ (Stream)"]}
+        - {"start": "2026-12-26T15:30+00:00", "tz": "Europe/London", "title": "Fleetwood Town v Crewe Alexandra", "detail": "League Two", "channel": "Sky Sports+ (Stream)", "src": 3, "quote": "2026-12-26 15:30:00"}
+        - {"start": "2026-12-29T19:45+00:00", "tz": "Europe/London", "title": "Wycombe v Stevenage", "detail": "League One", "channel": "Sky Sports+ (Stream)", "src": 3, "quote": "2026-12-29 19:45:00"}
+        - {"start": "2026-12-29T19:45+00:00", "tz": "Europe/London", "title": "Leyton Orient v Leicester", "detail": "League One", "channel": "Sky Sports+ (Stream)", "src": 3, "quote": "2026-12-29 19:45:00"}
+        - {"start": "2026-12-29T19:45+00:00", "tz": "Europe/London", "title": "Wimbledon v Luton", "detail": "League One", "channel": "Sky Sports+ (Stream)", "src": 3, "quote": "2026-12-29 19:45:00"}
+        - {"start": "2026-12-29T19:45+00:00", "tz": "Europe/London", "title": "Barnsley v Burton", "detail": "League One", "channel": "Sky Sports+ (Stream)", "src": 3, "quote": "2026-12-29 19:45:00"}
+        - {"start": "2026-12-29T19:45+00:00", "tz": "Europe/London", "title": "Blackpool v Bradford City", "detail": "League One", "channel": "Sky Sports+ (Stream)", "src": 3, "quote": "2026-12-29 19:45:00"}
+        - {"start": "2026-12-29T19:45+00:00", "tz": "Europe/London", "title": "Plymouth v MK Dons", "detail": "League One", "channel": "Sky Sports+ (Stream)", "src": 3, "quote": "2026-12-29 19:45:00"}
+        - {"start": "2026-12-29T19:45+00:00", "tz": "Europe/London", "title": "Stockport v Huddersfield", "detail": "League One", "channel": "Sky Sports+ (Stream)", "src": 3, "quote": "2026-12-29 19:45:00"}
+        - {"start": "2026-12-29T19:45+00:00", "tz": "Europe/London", "title": "Wigan v Notts County", "detail": "League One", "channel": "Sky Sports+ (Stream)", "src": 3, "quote": "2026-12-29 19:45:00"}
+        - {"start": "2026-12-29T19:45+00:00", "tz": "Europe/London", "title": "Sheffield Wednesday v Mansfield", "detail": "League One", "channel": "Sky Sports+ (Stream)", "src": 3, "quote": "2026-12-29 19:45:00"}
+        - {"start": "2026-12-29T19:45+00:00", "tz": "Europe/London", "title": "Cambridge v Doncaster", "detail": "League One", "channel": "Sky Sports+ (Stream)", "src": 3, "quote": "2026-12-29 19:45:00"}
+        - {"start": "2026-12-29T19:45+00:00", "tz": "Europe/London", "title": "Bromley v Oxford United", "detail": "League One", "channel": "Sky Sports+ (Stream)", "src": 3, "quote": "2026-12-29 19:45:00"}
         - {"start": "2026-12-29T19:45+00:00", "tz": "Europe/London", "title": "Gillingham v Barnet", "detail": "League Two", "channel": "Sky Sports+ (Stream)", "src": 1, "quote": ["Tuesday December 29, 2026", "19:45 | Sky Sports+ (Stream)"]}
         - {"start": "2026-12-29T19:45+00:00", "tz": "Europe/London", "title": "Accrington v Rotherham", "detail": "League Two", "channel": "Sky Sports+ (Stream)", "src": 1, "quote": ["Tuesday December 29, 2026", "19:45 | Sky Sports+ (Stream)"]}
         - {"start": "2026-12-29T19:45+00:00", "tz": "Europe/London", "title": "Colchester v Crawley", "detail": "League Two", "channel": "Sky Sports+ (Stream)", "src": 1, "quote": ["Tuesday December 29, 2026", "19:45 | Sky Sports+ (Stream)"]}
@@ -73,7 +73,7 @@ assets:
         - {"start": "2026-12-29T19:45+00:00", "tz": "Europe/London", "title": "Walsall v Chesterfield", "detail": "League Two", "channel": "Sky Sports+ (Stream)", "src": 1, "quote": ["Tuesday December 29, 2026", "19:45 | Sky Sports+ (Stream)"]}
         - {"start": "2026-12-29T19:45+00:00", "tz": "Europe/London", "title": "York v Fleetwood", "detail": "League Two", "channel": "Sky Sports+ (Stream)", "src": 1, "quote": ["Tuesday December 29, 2026", "19:45 | Sky Sports+ (Stream)"]}
         - {"start": "2026-12-29T20:00+00:00", "tz": "Europe/London", "title": "Reading v Peterborough", "detail": "League One", "channel": "Sky Sports+ (Stream)", "src": 1, "quote": ["Tuesday December 29, 2026", "20:00 | Sky Sports+ (Stream)"]}
-        - {"start": "2027-01-01T14:45+00:00", "tz": "Europe/London", "title": "Accrington v Shrewsbury", "detail": "League Two", "channel": "Sky Sports Football; Sky Sports+", "src": 1, "quote": ["New Year's Day - Friday January 1, 2027", "14:45 | Sky Sports Football; Sky Sports+"]}
+        - {"start": "2027-01-01T15:00+00:00", "tz": "Europe/London", "title": "Accrington v Shrewsbury", "detail": "League Two", "channel": "Sky Sports Football; Sky Sports+", "src": 3, "quote": "2027-01-01 15:00:00"}
         - {"start": "2027-01-01T15:00+00:00", "tz": "Europe/London", "title": "Wimbledon v Peterborough", "detail": "League One", "channel": "Sky Sports", "src": 1, "quote": ["New Year's Day - Friday January 1, 2027", "15:00"]}
         - {"start": "2027-01-01T15:00+00:00", "tz": "Europe/London", "title": "Barnsley v Notts County", "detail": "League One", "channel": "Sky Sports", "src": 1, "quote": ["New Year's Day - Friday January 1, 2027", "15:00"]}
         - {"start": "2027-01-01T15:00+00:00", "tz": "Europe/London", "title": "Blackpool v Doncaster", "detail": "League One", "channel": "Sky Sports", "src": 1, "quote": ["New Year's Day - Friday January 1, 2027", "15:00"]}
@@ -100,7 +100,7 @@ assets:
 hero:
   src: ../../../../assets/news/league-one-league-two-boxing-day-2026-fixtures-kick-off-times/league-one-league-two-boxing-day-2026-fixtures-kick-off-times.webp
   alt: "League One Boxing Day fixtures 2026: Valley Parade, home of Bradford City, seconds before a kick-off"
-  caption: "File photo: Valley Parade, Bradford, seconds before a kick-off. Bradford City host Stockport County there on Boxing Day, Sat., Dec. 26, 2026."
+  caption: "File photo: Valley Parade, Bradford, seconds before a kick-off. Bradford City hosted Stockport County there on Boxing Day, Sat., Dec. 26, 2026."
   credit: "Photo: Matthew Hatton / Wikimedia Commons, cropped, edited"
   license:
     name: "CC BY-SA 2.0"
@@ -109,17 +109,16 @@ hero:
     author: "Matthew Hatton"
     authorUrl: "https://www.geograph.org.uk/profile/9492"
 summary:
-  - "Sky Sports lists 12 League One and 12 League Two games on Sat., Dec. 26, 2026: 23 start at 15:00 UK time (10 a.m. ET) and all 24 carry a Sky Sports+ tag."
-  - "Peterborough United v Wycombe Wanderers is the early one at 14:45 (9:45 a.m. ET), also on Sky Sports Football."
-  - "On Tue., Dec. 29, League One kicks off at 19:38 (Reading v Peterborough at 20:00) and League Two at 19:45."
-  - "The third round is split between Fri., Jan. 1 and Sat., Jan. 2, 2027."
+  - "All 24 League One and League Two games on Fri., Jan. 1 and Sat., Jan. 2, 2027 start at 15:00 UK time (10 a.m. ET)."
+  - "On Sat., Dec. 26, 2026, 23 of 24 games started at 15:00 UK time; Fleetwood Town v Crewe Alexandra was set for 15:30 (10:30 a.m. ET)."
+  - "On Tue., Dec. 29, 11 League One games and all 12 League Two games were set for 19:45 (2:45 p.m. ET), with Reading v Peterborough at 20:00."
 faq:
-  - q: "Which League One game kicks off before 3pm on Boxing Day?"
-    a: "Peterborough United v Wycombe Wanderers, at 14:45 UK time (9:45 a.m. ET), tagged Sky Sports Football and Sky Sports+."
+  - q: "What time does Accrington v Shrewsbury kick off on New Year's Day, and on which channel?"
+    a: "15:00 UK time (10 a.m. ET) on Fri., Jan. 1, 2027, on Sky Sports Football and Sky Sports+."
   - q: "Can Sky customers watch more than one of these games at once?"
     a: "Sky Sports says customers \"can watch up to four live Sky Sports events simultaneously on one screen via Your Multiview\"."
   - q: "Do League One and League Two play on New Year's Day 2027?"
-    a: "Yes. Sky's festive listing puts nine games from each division on Fri., Jan. 1, with more on Sat., Jan. 2."
+    a: "Yes. Nine League One games and 10 League Two games are on Fri., Jan. 1, followed by three and two on Sat., Jan. 2."
 sources:
   - title: "All 108 EFL matches from three festive rounds exclusively live on Sky Sports"
     url: "https://www.skysports.com/football/news/13623781/all-108-efl-matches-from-three-festive-rounds-exclusively-live-on-sky-sports"
@@ -129,6 +128,14 @@ sources:
     url: "https://skygroup.sky/article/how-to-watch-the-2026-27-efl-season-on-sky-sports"
     publisher: "Sky Group"
     date: "2026-06-25"
+  - title: "EFL match centre"
+    url: "https://www.efl.com/match-centre"
+    publisher: "English Football League"
+    date: "2026-12-30"
+  - title: "Live EFL 2026/27 fixtures on Sky Sports"
+    url: "https://www.skysports.com/football/news/13550693/live-efl-2026-27-fixtures-on-sky-sports-championship-league-one-league-two-games-dates-kick-off-times"
+    publisher: "Sky Sports"
+    date: "2026-12-21"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -147,9 +154,9 @@ downloads:
 draft: false
 ---
 
-**League One and League Two play 24 games on Boxing Day, Sat., Dec. 26, 2026, and 23 of them kick off at 15:00 UK time (10 a.m. ET), according to Sky Sports' festive listing.** The exception is Peterborough United v Wycombe Wanderers at 14:45 (9:45 a.m. ET). All 24 are tagged Sky Sports+ (Stream) in the listing.
+**All 24 League One and League Two games on Fri., Jan. 1 and Sat., Jan. 2, 2027 kick off at 15:00 UK time (10 a.m. ET), according to the English Football League (EFL) [match centre](https://www.efl.com/match-centre).** On Boxing Day, Sat., Dec. 26, 2026, 23 of 24 games started at that time; the exception, Fleetwood Town v Crewe Alexandra, was set for 15:30 (10:30 a.m. ET). Sky Sports tagged all 24 Boxing Day games Sky Sports+ (Stream).
 
-Sky Sports, the English Football League (EFL) broadcaster in the UK, announced on Dec. 15 that fans "can follow every game across the three divisions on Boxing Day and Tuesday December 29, with the third round of fixtures split between New Year's Day and Saturday January 2." UK times below are Greenwich Mean Time (GMT); ET is five hours behind. The home club is named first.
+Sky Sports, the EFL broadcaster in the UK, announced on Dec. 15 that fans "can follow every game across the three divisions on Boxing Day and Tuesday December 29, with the third round of fixtures split between New Year's Day and Saturday January 2." Its festive listing shows earlier times for some games than the EFL does; the kick-off times here are the EFL's. UK times are Greenwich Mean Time (GMT); ET is five hours behind. The home club is named first.
 
 ## League One Boxing Day fixtures 2026 and kick-off times
 
@@ -165,10 +172,10 @@ Sky Sports, the English Football League (EFL) broadcaster in the UK, announced o
 | Mansfield Town v Barnsley | 15:00 | 10 a.m. | Sky Sports+ (Stream) |
 | Notts County v Cambridge United | 15:00 | 10 a.m. | Sky Sports+ (Stream) |
 | Oxford United v Plymouth Argyle | 15:00 | 10 a.m. | Sky Sports+ (Stream) |
-| Peterborough United v Wycombe Wanderers | 14:45 | 9:45 a.m. | Sky Sports Football, Sky Sports+ (Stream) |
+| Peterborough United v Wycombe Wanderers | 15:00 | 10 a.m. | Sky Sports Football, Sky Sports+ (Stream) |
 | Stevenage v Reading | 15:00 | 10 a.m. | Sky Sports+ (Stream) |
 
-Fixtures, times and channel tags: [Sky Sports' festive listing](https://www.skysports.com/football/news/13623781/all-108-efl-matches-from-three-festive-rounds-exclusively-live-on-sky-sports).
+Kick-off times: [EFL match centre](https://www.efl.com/match-centre). Channel tags: [Sky Sports' festive listing](https://www.skysports.com/football/news/13623781/all-108-efl-matches-from-three-festive-rounds-exclusively-live-on-sky-sports).
 
 ## League Two Boxing Day fixtures 2026
 
@@ -180,37 +187,37 @@ Fixtures, times and channel tags: [Sky Sports' festive listing](https://www.skys
 | Chesterfield v Northampton Town | 15:00 | 10 a.m. | Sky Sports+ (Stream) |
 | Crawley Town v Gillingham | 15:00 | 10 a.m. | Sky Sports+ (Stream) |
 | Exeter City v Newport County | 15:00 | 10 a.m. | Sky Sports+ (Stream) |
-| Fleetwood Town v Crewe Alexandra | 15:00 | 10 a.m. | Sky Sports+ (Stream) |
+| Fleetwood Town v Crewe Alexandra | 15:30 | 10:30 a.m. | Sky Sports+ (Stream) |
 | Oldham Athletic v York City | 15:00 | 10 a.m. | Sky Sports+ (Stream) |
 | Rotherham United v Rochdale | 15:00 | 10 a.m. | Sky Sports+ (Stream) |
 | Salford City v Grimsby Town | 15:00 | 10 a.m. | Sky Sports+ (Stream) |
 | Shrewsbury Town v Swindon Town | 15:00 | 10 a.m. | Sky Sports+ (Stream) |
 | Tranmere Rovers v Accrington Stanley | 15:00 | 10 a.m. | Sky Sports+ (Stream) |
 
-Boxing Day falls on a Saturday in 2026, and the UK's [substitute bank holiday is Mon., Dec. 28](/news/uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28/).
+Boxing Day fell on a Saturday in 2026, and the UK's [substitute bank holiday was Mon., Dec. 28](/news/uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28/).
 
 ## League One fixtures on December 29
 
-Most League One games start at 19:38 UK time (2:38 p.m. ET). Reading v Peterborough is later, at 20:00 (3 p.m. ET).
+Eleven League One games were set for 19:45 UK time (2:45 p.m. ET). Reading v Peterborough was later, at 20:00 (3 p.m. ET).
 
 | Game | UK (GMT) | ET | Sky channel |
 |---|---|---|---|
-| Wycombe v Stevenage | 19:38 | 2:38 p.m. | Sky Sports+ (Stream) |
-| Leyton Orient v Leicester | 19:38 | 2:38 p.m. | Sky Sports+ (Stream) |
-| Wimbledon v Luton | 19:38 | 2:38 p.m. | Sky Sports+ (Stream) |
-| Barnsley v Burton | 19:38 | 2:38 p.m. | Sky Sports+ (Stream) |
-| Blackpool v Bradford City | 19:38 | 2:38 p.m. | Sky Sports+ (Stream) |
-| Plymouth v MK Dons | 19:38 | 2:38 p.m. | Sky Sports+ (Stream) |
-| Stockport v Huddersfield | 19:38 | 2:38 p.m. | Sky Sports+ (Stream) |
-| Wigan v Notts County | 19:38 | 2:38 p.m. | Sky Sports+ (Stream) |
-| Sheffield Wednesday v Mansfield | 19:38 | 2:38 p.m. | Sky Sports+ (Stream) |
-| Cambridge v Doncaster | 19:38 | 2:38 p.m. | Sky Sports+ (Stream) |
-| Bromley v Oxford United | 19:38 | 2:38 p.m. | Sky Sports+ (Stream) |
+| Wycombe v Stevenage | 19:45 | 2:45 p.m. | Sky Sports+ (Stream) |
+| Leyton Orient v Leicester | 19:45 | 2:45 p.m. | Sky Sports+ (Stream) |
+| Wimbledon v Luton | 19:45 | 2:45 p.m. | Sky Sports+ (Stream) |
+| Barnsley v Burton | 19:45 | 2:45 p.m. | Sky Sports+ (Stream) |
+| Blackpool v Bradford City | 19:45 | 2:45 p.m. | Sky Sports+ (Stream) |
+| Plymouth v MK Dons | 19:45 | 2:45 p.m. | Sky Sports+ (Stream) |
+| Stockport v Huddersfield | 19:45 | 2:45 p.m. | Sky Sports+ (Stream) |
+| Wigan v Notts County | 19:45 | 2:45 p.m. | Sky Sports+ (Stream) |
+| Sheffield Wednesday v Mansfield | 19:45 | 2:45 p.m. | Sky Sports+ (Stream) |
+| Cambridge v Doncaster | 19:45 | 2:45 p.m. | Sky Sports+ (Stream) |
+| Bromley v Oxford United | 19:45 | 2:45 p.m. | Sky Sports+ (Stream) |
 | Reading v Peterborough | 20:00 | 3 p.m. | Sky Sports+ (Stream) |
 
 ## League Two fixtures on December 29
 
-All 12 League Two games start at 19:45 (2:45 p.m. ET).
+All 12 League Two games were set for 19:45 (2:45 p.m. ET).
 
 | Game | UK (GMT) | ET | Sky channel |
 |---|---|---|---|
@@ -252,7 +259,7 @@ Sky's headline puts all 108 matches of the three rounds, Championship included, 
 
 | Game | Day | UK (GMT) | ET |
 |---|---|---|---|
-| Accrington v Shrewsbury | Fri., Jan. 1 | 14:45 | 9:45 a.m. |
+| Accrington v Shrewsbury | Fri., Jan. 1 | 15:00 | 10 a.m. |
 | Colchester v Rotherham | Fri., Jan. 1 | 15:00 | 10 a.m. |
 | Crewe v Oldham | Fri., Jan. 1 | 15:00 | 10 a.m. |
 | Grimsby v Tranmere | Fri., Jan. 1 | 15:00 | 10 a.m. |
@@ -265,7 +272,7 @@ Sky's headline puts all 108 matches of the three rounds, Championship included, 
 | Gillingham v Exeter | Sat., Jan. 2 | 15:00 | 10 a.m. |
 | Northampton v Bristol Rovers | Sat., Jan. 2 | 15:00 | 10 a.m. |
 
-Accrington v Shrewsbury is the 14:45 start, on Sky Sports Football and Sky Sports+.
+Accrington v Shrewsbury is on Sky Sports Football and Sky Sports+. [Sky Sports' live fixture list](https://www.skysports.com/football/news/13550693/live-efl-2026-27-fixtures-on-sky-sports-championship-league-one-league-two-games-dates-kick-off-times), dated Dec. 21, also gives 3pm for it.
 
 ## How to watch League One and League Two on Sky Sports
 
@@ -273,7 +280,7 @@ Sky Sports' article says to "Watch Sky Sports on TV, Sky Go, and the Sky Sports 
 
 Sky Group said on June 25, 2026 that "Sky Sports will broadcast over 1,000 exclusively live EFL games this season", with Boxing Day and New Year's Day among the [bank holidays with games](https://skygroup.sky/article/how-to-watch-the-2026-27-efl-season-on-sky-sports).
 
-For the division above, see the [Championship festive fixtures](/news/championship-festive-fixtures-2026-boxing-day-kick-off-times-tv/), and for the top flight the [Premier League Boxing Day fixtures](/news/premier-league-boxing-day-2026-fixtures-kickoff-times-tv/). Planning the day itself? Check [what's open around Boxing Day](/news/whats-open-boxing-day-2026-uk-bank-holiday-monday-december-28/).
+For the division above, see the [Championship festive fixtures](/news/championship-festive-fixtures-2026-boxing-day-kick-off-times-tv/), and for the top flight the [Premier League Boxing Day fixtures](/news/premier-league-boxing-day-2026-fixtures-kickoff-times-tv/). For that holiday week, see [what's open around Boxing Day](/news/whats-open-boxing-day-2026-uk-bank-holiday-monday-december-28/).
 
 ## League One and League Two Boxing Day 2026 fixtures PDF
 
