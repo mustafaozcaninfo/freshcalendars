@@ -1,13 +1,7 @@
 {
- "generatedAt": "2026-12-29T17:18:43.531Z",
+ "generatedAt": "2026-12-30T09:16:02.571Z",
  "site": "https://freshcalendars.com/",
  "daily": [
-  {
-   "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
-   "Clicks": 5,
-   "Date": "/Date(1756425600000)/",
-   "Impressions": 10141
-  },
   {
    "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
    "Clicks": 1,
@@ -2917,6 +2911,12 @@
    "Clicks": 623,
    "Date": "/Date(1798329600000)/",
    "Impressions": 26801
+  },
+  {
+   "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+   "Clicks": 676,
+   "Date": "/Date(1798416000000)/",
+   "Impressions": 40659
   }
  ],
  "queries": [
@@ -4145,19 +4145,19 @@
    "ctr": 0.10526315789473684
   },
   {
-   "key": "2028 calendar printable free",
-   "clicks": 2,
-   "impressions": 36,
-   "posW": 324,
-   "position": 9,
-   "ctr": 0.05555555555555555
-  },
-  {
    "key": "printable advent calendar 2026",
    "clicks": 2,
    "impressions": 36,
    "posW": 108,
    "position": 3,
+   "ctr": 0.05555555555555555
+  },
+  {
+   "key": "2028 calendar printable free",
+   "clicks": 2,
+   "impressions": 36,
+   "posW": 324,
+   "position": 9,
    "ctr": 0.05555555555555555
   },
   {
@@ -4497,19 +4497,19 @@
    "ctr": 0.10526315789473684
   },
   {
-   "key": "cbs holiday schedule 2026",
-   "clicks": 2,
-   "impressions": 18,
-   "posW": 54,
-   "position": 3,
-   "ctr": 0.1111111111111111
-  },
-  {
    "key": "ihsa football finals",
    "clicks": 2,
    "impressions": 18,
    "posW": 36,
    "position": 2,
+   "ctr": 0.1111111111111111
+  },
+  {
+   "key": "cbs holiday schedule 2026",
+   "clicks": 2,
+   "impressions": 18,
+   "posW": 54,
+   "position": 3,
    "ctr": 0.1111111111111111
   },
   {
@@ -4633,14 +4633,6 @@
    "ctr": 0.35714285714285715
   },
   {
-   "key": "john lewis opening times christmas",
-   "clicks": 2,
-   "impressions": 14,
-   "posW": 42,
-   "position": 3,
-   "ctr": 0.14285714285714285
-  },
-  {
    "key": "december 2026 calendar printable free pdf",
    "clicks": 2,
    "impressions": 14,
@@ -4654,6 +4646,14 @@
    "impressions": 14,
    "posW": 112,
    "position": 8,
+   "ctr": 0.14285714285714285
+  },
+  {
+   "key": "john lewis opening times christmas",
+   "clicks": 2,
+   "impressions": 14,
+   "posW": 42,
+   "position": 3,
    "ctr": 0.14285714285714285
   },
   {
@@ -4729,19 +4729,19 @@
    "ctr": 0.16666666666666666
   },
   {
-   "key": "free printable christmas trivia 2026",
-   "clicks": 2,
-   "impressions": 12,
-   "posW": 36,
-   "position": 3,
-   "ctr": 0.16666666666666666
-  },
-  {
    "key": "pga tour schedule 2027 pdf",
    "clicks": 2,
    "impressions": 12,
    "posW": 60,
    "position": 5,
+   "ctr": 0.16666666666666666
+  },
+  {
+   "key": "free printable christmas trivia 2026",
+   "clicks": 2,
+   "impressions": 12,
+   "posW": 36,
+   "position": 3,
    "ctr": 0.16666666666666666
   },
   {
@@ -4753,14 +4753,6 @@
    "ctr": 0.36363636363636365
   },
   {
-   "key": "when are the snap payments for december 2026 coming",
-   "clicks": 2,
-   "impressions": 11,
-   "posW": 33,
-   "position": 3,
-   "ctr": 0.18181818181818182
-  },
-  {
    "key": "nyt connections dec 3",
    "clicks": 2,
    "impressions": 11,
@@ -4769,11 +4761,11 @@
    "ctr": 0.18181818181818182
   },
   {
-   "key": "2027 calender with weeks",
+   "key": "when are the snap payments for december 2026 coming",
    "clicks": 2,
    "impressions": 11,
-   "posW": 11,
-   "position": 1,
+   "posW": 33,
+   "position": 3,
    "ctr": 0.18181818181818182
   },
   {
@@ -4782,6 +4774,14 @@
    "impressions": 11,
    "posW": 44,
    "position": 4,
+   "ctr": 0.18181818181818182
+  },
+  {
+   "key": "2027 calender with weeks",
+   "clicks": 2,
+   "impressions": 11,
+   "posW": 11,
+   "position": 1,
    "ctr": 0.18181818181818182
   },
   {
@@ -4921,7 +4921,7 @@
    "ctr": 0.6
   },
   {
-   "key": "10  december connection hints",
+   "key": "thursday 24 december 2026 christmas eve",
    "clicks": 2,
    "impressions": 5,
    "posW": 10,
@@ -4929,7 +4929,7 @@
    "ctr": 0.4
   },
   {
-   "key": "thursday 24 december 2026 christmas eve",
+   "key": "10  december connection hints",
    "clicks": 2,
    "impressions": 5,
    "posW": 10,
@@ -4993,19 +4993,19 @@
    "ctr": 0.75
   },
   {
-   "key": "derbion car park opening times",
-   "clicks": 3,
-   "impressions": 4,
-   "posW": 28,
-   "position": 7,
-   "ctr": 0.75
-  },
-  {
    "key": "whole foods christmas dinner prices 2026",
    "clicks": 3,
    "impressions": 4,
    "posW": 8,
    "position": 2,
+   "ctr": 0.75
+  },
+  {
+   "key": "derbion car park opening times",
+   "clicks": 3,
+   "impressions": 4,
+   "posW": 28,
+   "position": 7,
    "ctr": 0.75
   },
   {
@@ -5033,14 +5033,6 @@
    "ctr": 0.6666666666666666
   },
   {
-   "key": "when are the sens games in germany 2026",
-   "clicks": 2,
-   "impressions": 3,
-   "posW": 9,
-   "position": 3,
-   "ctr": 0.6666666666666666
-  },
-  {
    "key": "upper canada mall holiday hours",
    "clicks": 2,
    "impressions": 3,
@@ -5057,6 +5049,14 @@
    "ctr": 0.6666666666666666
   },
   {
+   "key": "bentalls kingston christmas opening times",
+   "clicks": 2,
+   "impressions": 3,
+   "posW": 6,
+   "position": 2,
+   "ctr": 0.6666666666666666
+  },
+  {
    "key": "what channel is the scottish cup final on",
    "clicks": 2,
    "impressions": 3,
@@ -5065,11 +5065,11 @@
    "ctr": 0.6666666666666666
   },
   {
-   "key": "bentalls kingston christmas opening times",
+   "key": "when are the sens games in germany 2026",
    "clicks": 2,
    "impressions": 3,
-   "posW": 6,
-   "position": 2,
+   "posW": 9,
+   "position": 3,
    "ctr": 0.6666666666666666
   },
   {
@@ -5129,22 +5129,6 @@
    "ctr": 1
   },
   {
-   "key": "m&s plymouth opening times over christmas",
-   "clicks": 2,
-   "impressions": 2,
-   "posW": 20,
-   "position": 10,
-   "ctr": 1
-  },
-  {
-   "key": "wrc calendar 2027 download",
-   "clicks": 2,
-   "impressions": 2,
-   "posW": 2,
-   "position": 1,
-   "ctr": 1
-  },
-  {
    "key": "2027 pdf",
    "clicks": 2,
    "impressions": 2,
@@ -5153,7 +5137,7 @@
    "ctr": 1
   },
   {
-   "key": "is thare free car parking over xmas",
+   "key": "wrc calendar 2027 download",
    "clicks": 2,
    "impressions": 2,
    "posW": 2,
@@ -5166,6 +5150,22 @@
    "impressions": 2,
    "posW": 8,
    "position": 4,
+   "ctr": 1
+  },
+  {
+   "key": "m&s plymouth opening times over christmas",
+   "clicks": 2,
+   "impressions": 2,
+   "posW": 20,
+   "position": 10,
+   "ctr": 1
+  },
+  {
+   "key": "is thare free car parking over xmas",
+   "clicks": 2,
+   "impressions": 2,
+   "posW": 2,
+   "position": 1,
    "ctr": 1
   },
   {
@@ -5185,7 +5185,7 @@
    "ctr": 1
   },
   {
-   "key": "how to watch naia fcs football championship dec 19",
+   "key": "december hours of yorkdale",
    "clicks": 3,
    "impressions": 2,
    "posW": 4,
@@ -5193,7 +5193,7 @@
    "ctr": 1.5
   },
   {
-   "key": "december hours of yorkdale",
+   "key": "how to watch naia fcs football championship dec 19",
    "clicks": 3,
    "impressions": 2,
    "posW": 4,
@@ -5241,19 +5241,19 @@
    "ctr": 2
   },
   {
-   "key": "december 24: dubai boxing schedule jake paul",
-   "clicks": 3,
-   "impressions": 1,
-   "posW": 1,
-   "position": 1,
-   "ctr": 3
-  },
-  {
    "key": "st davids cathedral cardiff xmas mass times",
    "clicks": 3,
    "impressions": 1,
    "posW": 4,
    "position": 4,
+   "ctr": 3
+  },
+  {
+   "key": "december 24: dubai boxing schedule jake paul",
+   "clicks": 3,
+   "impressions": 1,
+   "posW": 1,
+   "position": 1,
    "ctr": 3
   }
  ],
@@ -7230,24 +7230,6 @@
  "crawl": [
   {
    "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
-   "AllOtherCodes": 635,
-   "BlockedByRobotsTxt": 111,
-   "Code2xx": 5752,
-   "Code301": 244,
-   "Code302": 58,
-   "Code4xx": 78,
-   "Code5xx": 1,
-   "ConnectionTimeout": 0,
-   "ContainsMalware": 0,
-   "CrawledPages": 8912,
-   "CrawlErrors": 74,
-   "Date": "/Date(1795824000000)/",
-   "DnsFailures": 0,
-   "InIndex": 5174,
-   "InLinks": 451
-  },
-  {
-   "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
    "AllOtherCodes": 699,
    "BlockedByRobotsTxt": 128,
    "Code2xx": 5811,
@@ -7767,6 +7749,24 @@
    "DnsFailures": 0,
    "InIndex": 15932,
    "InLinks": 5006
+  },
+  {
+   "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+   "AllOtherCodes": 2296,
+   "BlockedByRobotsTxt": 1020,
+   "Code2xx": 17720,
+   "Code301": 1508,
+   "Code302": 56,
+   "Code4xx": 32,
+   "Code5xx": 8,
+   "ConnectionTimeout": 0,
+   "ContainsMalware": 0,
+   "CrawledPages": 12239,
+   "CrawlErrors": 44,
+   "Date": "/Date(1798502400000)/",
+   "DnsFailures": 0,
+   "InIndex": 16241,
+   "InLinks": 5262
   }
  ],
  "failed": []

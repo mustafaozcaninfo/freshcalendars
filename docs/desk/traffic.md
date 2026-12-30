@@ -1,6 +1,6 @@
 # Traffic (generated, do not edit)
 
-Read 2026-12-29T17:00 UTC from Cloudflare's edge analytics for freshcalendars.com, last 7 days (UTC days). Every page the edge served to a real browser counts, so these numbers are higher than Google Analytics, which misses ad-blocked visits and readers who leave before the page finishes loading. Self-declared bots are left out; unlabeled bots are not, and they are many: real search traffic is mostly mobile, so a desktop share far above half means bots and crawlers inflate these totals. Treat them as an upper bound and use the trend and the story ranking. Source: `scripts/news-traffic.mjs`, daily.
+Read 2026-12-30T09:00 UTC from Cloudflare's edge analytics for freshcalendars.com, last 7 days (UTC days). Every page the edge served to a real browser counts, so these numbers are higher than Google Analytics, which misses ad-blocked visits and readers who leave before the page finishes loading. Self-declared bots are left out; unlabeled bots are not, and they are many: real search traffic is mostly mobile, so a desktop share far above half means bots and crawlers inflate these totals. Treat them as an upper bound and use the trend and the story ranking. Source: `scripts/news-traffic.mjs`, daily.
 
 ## Real readers (first-party beacon)
 
@@ -8,78 +8,78 @@ Page views of /news/ sent by the reader's own browser to /api/pv when they leave
 
 | Day | Views | Avg. seconds on page | Avg. deepest scroll |
 |---|---:|---:|---:|
-| 2026-12-23 | 1,880 | 47 | 20% |
 | 2026-12-24 | 2,170 | 44 | 19% |
 | 2026-12-25 | 2,175 | 44 | 19% |
 | 2026-12-26 | 2,788 | 46 | 18% |
 | 2026-12-27 | 1,720 | 43 | 21% |
 | 2026-12-28 | 1,804 | 42 | 18% |
-| 2026-12-29 | 1,115 | 44 | 18% |
-| **Total** | **13,652** | | |
+| 2026-12-29 | 1,750 | 45 | 19% |
+| 2026-12-30 | 492 | 42 | 19% |
+| **Total** | **12,899** | | |
 
 ### Where readers came from
 
 | Source | Views | Share |
 |---|---:|---:|
-| Direct or app (no referrer) | 3,354 | 23.5% |
-| DuckDuckGo | 2,856 | 20.0% |
-| Google | 2,569 | 18.0% |
+| Direct or app (no referrer) | 3,437 | 24.1% |
+| DuckDuckGo | 2,829 | 19.8% |
+| Google | 2,527 | 17.7% |
 | Bing | 2,301 | 16.1% |
-| Yahoo | 2,046 | 14.3% |
-| Inside the site | 553 | 3.9% |
+| Yahoo | 2,017 | 14.1% |
+| Inside the site | 567 | 4.0% |
 | Other sites | 513 | 3.6% |
-| Social | 44 | 0.3% |
-| AI assistants | 27 | 0.2% |
-| Yandex | 2 | 0.0% |
+| Social | 41 | 0.3% |
+| AI assistants | 24 | 0.2% |
+| Yandex | 3 | 0.0% |
 
-Other sites, top 10: www.ecosia.org (256), search.brave.com (157), www.msn.com (44), search.nortonsafesearch.com (11), www.startpage.com (10), api.microsoft.ai (9), www.privacywall.org (5), l.meta.ai (5), oceanhero.today (3), kagi.com (2)
+Other sites, top 10: www.ecosia.org (250), search.brave.com (168), www.msn.com (39), search.nortonsafesearch.com (11), www.startpage.com (10), api.microsoft.ai (9), www.privacywall.org (5), l.meta.ai (5), oceanhero.today (3), www.fatkiddeals.com (2)
 
 ### Top pages
 
 | Page | Views | Avg. seconds | Avg. deepest scroll |
 |---|---:|---:|---:|
-| /news/mands-christmas-opening-hours-2026-boxing-day/ | 906 | 40 | 14% |
-| /news/asda-christmas-opening-hours-2026-boxing-day/ | 872 | 41 | 14% |
-| /news/boots-christmas-opening-hours-2026-boxing-day/ | 741 | 44 | 16% |
-| /news/hobby-lobby-christmas-clearance-2026/ | 549 | 57 | 29% |
-| /news/barnes-and-noble-after-christmas-sale-2026-50-off-hardcovers-december-27/ | 364 | 26 | 18% |
+| /news/asda-christmas-opening-hours-2026-boxing-day/ | 861 | 41 | 15% |
+| /news/mands-christmas-opening-hours-2026-boxing-day/ | 775 | 42 | 15% |
+| /news/boots-christmas-opening-hours-2026-boxing-day/ | 735 | 44 | 16% |
+| /news/hobby-lobby-christmas-clearance-2026/ | 606 | 56 | 30% |
+| /news/barnes-and-noble-after-christmas-sale-2026-50-off-hardcovers-december-27/ | 380 | 25 | 18% |
+| /news/twilight-zone-marathon-2026-2027-h-and-i-schedule/ | 218 | 90 | 29% |
 | /news/sports-on-tv-today-december-26-2026/ | 204 | 106 | 26% |
-| /news/home-alone-on-tv-2026-freeform-abc-schedule/ | 153 | 67 | 33% |
-| /news/spengler-cup-2026-schedule-game-times-davos/ | 148 | 76 | 27% |
-| /news/john-lewis-christmas-opening-hours-2026/ | 144 | 34 | 18% |
-| /news/twilight-zone-marathon-2026-2027-h-and-i-schedule/ | 137 | 103 | 29% |
-| /news/iceland-christmas-opening-hours-2026-boxing-day/ | 135 | 42 | 16% |
-| /news/costco-canada-holiday-hours-2026-boxing-day-december-26/ | 124 | 58 | 16% |
-| /news/giant-martins-christmas-2026-free-ham-400-points-through-december-24/ | 117 | 68 | 23% |
-| /news/primark-christmas-opening-hours-2026-boxing-day/ | 104 | 34 | 17% |
-| /news/ | 103 | 8 | 7% |
-| /news/shoppers-drug-mart-holiday-hours-2026-christmas-boxing-day/ | 96 | 49 | 17% |
-| /news/costco-savings-book-december-21-january-18-2027/ | 93 | 28 | 12% |
-| /news/week-numbers-2027-calendar-printable/ | 87 | 24 | 35% |
-| /news/uk-tip-opening-hours-christmas-2026-by-council/ | 83 | 32 | 16% |
-| /news/monday-night-football-tonight-giants-lions-mnf-december-28-2026/ | 71 | 30 | 22% |
-| /news/first-day-hikes-2027-state-parks/ | 71 | 32 | 32% |
-| /news/fresh-market-christmas-dinner-2026-order-by-december-21/ | 71 | 55 | 35% |
-| /news/is-tops-open-christmas-day-2026-christmas-eve-hours/ | 70 | 50 | 10% |
-| /news/bob-evans-christmas-2026-farmhouse-feast-order-by-december-24/ | 66 | 76 | 27% |
-| /news/ikea-canada-holiday-hours-2026/ | 66 | 49 | 21% |
+| /news/spengler-cup-2026-schedule-game-times-davos/ | 163 | 73 | 27% |
+| /news/john-lewis-christmas-opening-hours-2026/ | 142 | 34 | 18% |
+| /news/home-alone-on-tv-2026-freeform-abc-schedule/ | 140 | 68 | 34% |
+| /news/iceland-christmas-opening-hours-2026-boxing-day/ | 125 | 42 | 16% |
+| /news/costco-canada-holiday-hours-2026-boxing-day-december-26/ | 122 | 59 | 16% |
+| /news/ | 107 | 7 | 8% |
+| /news/primark-christmas-opening-hours-2026-boxing-day/ | 103 | 32 | 16% |
+| /news/costco-savings-book-december-21-january-18-2027/ | 98 | 31 | 12% |
+| /news/new-years-eve-tv-2026-specials-schedule/ | 98 | 94 | 27% |
+| /news/giant-martins-christmas-2026-free-ham-400-points-through-december-24/ | 96 | 68 | 20% |
+| /news/shoppers-drug-mart-holiday-hours-2026-christmas-boxing-day/ | 95 | 49 | 18% |
+| /news/week-numbers-2027-calendar-printable/ | 92 | 24 | 35% |
+| /news/uk-tip-opening-hours-christmas-2026-by-council/ | 79 | 33 | 16% |
+| /news/first-day-hikes-2027-state-parks/ | 73 | 31 | 30% |
+| /news/monday-night-football-tonight-giants-lions-mnf-december-28-2026/ | 70 | 31 | 22% |
+| /news/what-calendar-year-is-the-same-as-2027/ | 70 | 65 | 12% |
+| /news/is-tops-open-christmas-day-2026-christmas-eve-hours/ | 67 | 51 | 11% |
+| /news/ikea-canada-holiday-hours-2026/ | 65 | 49 | 21% |
 | /news/liquor-stores-open-christmas-new-years-2026-by-state/ | 65 | 65 | 21% |
-| /news/aldi-uk-christmas-opening-hours-2026-boxing-day/ | 64 | 75 | 14% |
 | /news/ikea-uk-christmas-opening-hours-2026-boxing-day/ | 64 | 42 | 18% |
-| /news/co-op-christmas-opening-hours-2026-boxing-day/ | 63 | 68 | 13% |
-| /news/what-calendar-year-is-the-same-as-2027/ | 60 | 74 | 13% |
-| /news/winter-solstice-2026-december-21-shortest-day-sunset-times/ | 60 | 43 | 22% |
-| /news/cheshire-oaks-christmas-opening-hours-2026/ | 58 | 75 | 27% |
+| /news/co-op-christmas-opening-hours-2026-boxing-day/ | 62 | 68 | 13% |
+| /news/aldi-uk-christmas-opening-hours-2026-boxing-day/ | 59 | 54 | 14% |
+| /news/cheshire-oaks-christmas-opening-hours-2026/ | 57 | 75 | 27% |
 | /news/nyt-connections-hints-answers-december-25-2026-1293/ | 57 | 70 | 26% |
 | /news/nyt-connections-hints-answers-december-28-2026-1296/ | 56 | 33 | 27% |
-| /news/new-years-eve-tv-2026-specials-schedule/ | 55 | 88 | 26% |
 | /news/a-christmas-story-on-tv-2026-tbs-tnt-marathon-december-24/ | 55 | 53 | 22% |
-| /news/bob-evans-christmas-day-2026-open-hours/ | 54 | 53 | 10% |
-| /news/white-rose-leeds-christmas-opening-hours-2026/ | 54 | 44 | 17% |
-| /news/lunar-new-year-2027-year-of-the-goat/ | 52 | 16 | 31% |
+| /news/fresh-market-christmas-dinner-2026-order-by-december-21/ | 52 | 58 | 32% |
 | /news/brent-cross-christmas-opening-hours-2026/ | 52 | 40 | 20% |
+| /news/bob-evans-christmas-day-2026-open-hours/ | 50 | 55 | 11% |
+| /news/oxford-street-christmas-opening-hours-2026/ | 49 | 43 | 29% |
+| /news/bob-evans-christmas-2026-farmhouse-feast-order-by-december-24/ | 48 | 90 | 29% |
+| /news/gas-stations-open-christmas-day-2026-sheetz-wawa-7-eleven/ | 48 | 40 | 24% |
+| /news/how-often-does-the-calendar-repeat/ | 48 | 104 | 26% |
 
-Devices: mobile 7,972 (39 s, 19% scroll) · desktop 6,152 (51 s, 19% scroll) · tablet 141 (73 s, 30% scroll)
+Devices: mobile 7,873 (40 s, 19% scroll) · desktop 6,245 (50 s, 19% scroll) · tablet 141 (73 s, 30% scroll)
 
 ### Interaction to Next Paint (INP): how fast the page answers a tap
 
@@ -87,56 +87,56 @@ Views where the reader tapped, clicked or typed. Google counts a page as good wh
 
 | Device | Views with a tap | Over 200 ms | Avg. slowest interaction |
 |---|---:|---:|---:|
-| mobile | 2,521 | 14.1% | 142 ms |
-| desktop | 1,228 | 12.1% | 169 ms |
-| tablet | 38 | 13.2% | 192 ms |
+| mobile | 2,466 | 14.4% | 141 ms |
+| desktop | 1,194 | 12.6% | 171 ms |
+| tablet | 42 | 11.9% | 179 ms |
 
 Pages with the most slow taps:
 
 | Page | Views with a tap | Over 200 ms | Avg. |
 |---|---:|---:|---:|
-| /news/asda-christmas-opening-hours-2026-boxing-day/ | 476 | 124 | 190 ms |
-| /news/boots-christmas-opening-hours-2026-boxing-day/ | 395 | 64 | 152 ms |
-| /news/mands-christmas-opening-hours-2026-boxing-day/ | 446 | 56 | 159 ms |
-| /news/iceland-christmas-opening-hours-2026-boxing-day/ | 74 | 19 | 181 ms |
-| /news/primark-christmas-opening-hours-2026-boxing-day/ | 51 | 13 | 199 ms |
-| /news/hobby-lobby-christmas-clearance-2026/ | 92 | 10 | 156 ms |
-| /news/uk-tip-opening-hours-christmas-2026-by-council/ | 46 | 6 | 123 ms |
-| /news/whats-open-christmas-eve-2026-uk-shop-closing-times/ | 13 | 6 | 303 ms |
-| /news/twilight-zone-marathon-2026-2027-h-and-i-schedule/ | 24 | 5 | 242 ms |
+| /news/asda-christmas-opening-hours-2026-boxing-day/ | 469 | 122 | 191 ms |
+| /news/boots-christmas-opening-hours-2026-boxing-day/ | 391 | 64 | 153 ms |
+| /news/mands-christmas-opening-hours-2026-boxing-day/ | 379 | 52 | 150 ms |
+| /news/iceland-christmas-opening-hours-2026-boxing-day/ | 70 | 19 | 185 ms |
+| /news/primark-christmas-opening-hours-2026-boxing-day/ | 51 | 12 | 188 ms |
+| /news/hobby-lobby-christmas-clearance-2026/ | 94 | 12 | 142 ms |
+| /news/whats-open-christmas-eve-2026-uk-shop-closing-times/ | 11 | 6 | 345 ms |
+| /news/uk-tip-opening-hours-christmas-2026-by-council/ | 45 | 5 | 119 ms |
 | /news/nyt-connections-hints-answers-december-28-2026-1296/ | 32 | 5 | 123 ms |
-| /news/aldi-uk-christmas-opening-hours-2026-boxing-day/ | 27 | 4 | 134 ms |
-| /news/home-alone-on-tv-2026-freeform-abc-schedule/ | 35 | 4 | 122 ms |
+| /news/twilight-zone-marathon-2026-2027-h-and-i-schedule/ | 39 | 5 | 176 ms |
+| /news/home-alone-on-tv-2026-freeform-abc-schedule/ | 32 | 4 | 129 ms |
+| /news/aldi-uk-christmas-opening-hours-2026-boxing-day/ | 25 | 4 | 231 ms |
+| /news/new-years-day-tv-2027-uk-bbc-one-bbc-two-times/ | 14 | 3 | 206 ms |
 | /news/ikea-uk-christmas-opening-hours-2026-boxing-day/ | 28 | 3 | 114 ms |
-| /news/giant-martins-christmas-2026-free-ham-400-points-through-december-24/ | 17 | 3 | 128 ms |
-| /news/co-op-christmas-opening-hours-2026-boxing-day/ | 18 | 3 | 172 ms |
+| /news/sports-on-tv-today-december-26-2026/ | 28 | 3 | 455 ms |
 
 What was tapped, and the script that ran longest in that frame:
 
 | Element | Script | Slow taps | Avg. INP | Avg. input delay |
 |---|---|---:|---:|---:|
-| (not recorded) | (none over 50 ms) | 281 | 402 ms | 25 ms |
+| (not recorded) | (none over 50 ms) | 273 | 404 ms | 25 ms |
 | (not recorded) | inline | 25 | 307 ms | 22 ms |
-| body | (none over 50 ms) | 23 | 2,153 ms | 68 ms |
-| div.grippy-host | (none over 50 ms) | 13 | 801 ms | 546 ms |
+| body | (none over 50 ms) | 24 | 2,161 ms | 65 ms |
 | div.article-layout | (none over 50 ms) | 12 | 601 ms | 371 ms |
-| a | (none over 50 ms) | 11 | 526 ms | 172 ms |
+| a | (none over 50 ms) | 12 | 525 ms | 159 ms |
+| div.grippy-host | (none over 50 ms) | 12 | 866 ms | 621 ms |
+| h1 | (none over 50 ms) | 10 | 549 ms | 202 ms |
 | p.news-lede | (none over 50 ms) | 9 | 627 ms | 596 ms |
-| a | pagead2.googlesyndication.com | 8 | 334 ms | 115 ms |
-| h1 | (none over 50 ms) | 8 | 562 ms | 184 ms |
+| img | (none over 50 ms) | 8 | 746 ms | 260 ms |
+| a | pagead2.googlesyndication.com | 8 | 363 ms | 116 ms |
 | html.news | (none over 50 ms) | 8 | 793 ms | 409 ms |
-| img | (none over 50 ms) | 7 | 819 ms | 280 ms |
-| aside.ad-slot | (none over 50 ms) | 7 | 1,026 ms | 662 ms |
 | input#site-q | (none over 50 ms) | 7 | 1,947 ms | 49 ms |
-| a.pt-btn | (none over 50 ms) | 6 | 2,525 ms | 14 ms |
+| aside.ad-slot | (none over 50 ms) | 7 | 1,026 ms | 662 ms |
+| a.pt-btn | (none over 50 ms) | 6 | 1,719 ms | 14 ms |
+| body | pagead2.googlesyndication.com | 4 | 1,410 ms | 35 ms |
+| img | pagead2.googlesyndication.com | 4 | 574 ms | 134 ms |
+| div | (none over 50 ms) | 4 | 754 ms | 474 ms |
+| span.google-anno-t | (none over 50 ms) | 3 | 309 ms | 21 ms |
 | article.news-wrap | (none over 50 ms) | 3 | 955 ms | 336 ms |
 | (not recorded) | freshcalendars.com | 3 | 515 ms | 5 ms |
-| body | pagead2.googlesyndication.com | 3 | 1,779 ms | 46 ms |
-| img | pagead2.googlesyndication.com | 3 | 352 ms | 177 ms |
-| span.google-anno-t | (none over 50 ms) | 3 | 309 ms | 21 ms |
-| div | (none over 50 ms) | 3 | 781 ms | 559 ms |
 
-Countries: US 6,581 · GB 4,358 · CA 1,107 · AU 326 · TR 323 · CO 123 · IN 111 · NZ 97 · BR 94 · IE 83 · EC 74 · AR 70 · MY 68 · VE 63 · DE 48
+Countries: US 6,715 · GB 4,188 · CA 1,120 · TR 324 · AU 309 · CO 133 · IN 116 · BR 100 · NZ 99 · IE 82 · EC 76 · AR 70 · MY 70 · VE 68 · ES 47
 
 ## Calendar site readers (first-party beacon)
 
@@ -144,131 +144,122 @@ The same beacon on the calendar pages (home, month, year and holiday pages), mea
 
 | Day | Views | Avg. seconds on page | Avg. deepest scroll |
 |---|---:|---:|---:|
-| 2026-12-23 | 107 | 21 | 9% |
 | 2026-12-24 | 93 | 23 | 21% |
 | 2026-12-25 | 68 | 19 | 14% |
 | 2026-12-26 | 90 | 25 | 16% |
 | 2026-12-27 | 137 | 22 | 17% |
 | 2026-12-28 | 232 | 34 | 15% |
-| 2026-12-29 | 164 | 33 | 19% |
-| **Total** | **891** | | |
+| 2026-12-29 | 223 | 41 | 19% |
+| 2026-12-30 | 44 | 17 | 8% |
+| **Total** | **887** | | |
 
 ### Where readers came from
 
 | Source | Views | Share |
 |---|---:|---:|
-| Inside the site | 329 | 34.5% |
-| Direct or app (no referrer) | 316 | 33.1% |
-| Google | 156 | 16.3% |
-| Bing | 108 | 11.3% |
-| Yahoo | 24 | 2.5% |
-| DuckDuckGo | 10 | 1.0% |
-| Other sites | 9 | 0.9% |
+| Direct or app (no referrer) | 325 | 33.8% |
+| Inside the site | 301 | 31.3% |
+| Google | 180 | 18.7% |
+| Bing | 102 | 10.6% |
+| Yahoo | 25 | 2.6% |
+| Other sites | 16 | 1.7% |
+| DuckDuckGo | 11 | 1.1% |
 | AI assistants | 2 | 0.2% |
-| Social | 1 | 0.1% |
 
-Other sites, top 10: www.tryspree.com (8), ivytechnoweb.net (1)
+Other sites, top 10: www.tryspree.com (15), ivytechnoweb.net (1)
 
 ### Top pages
 
 | Page | Views | Avg. seconds | Avg. deepest scroll |
 |---|---:|---:|---:|
-| / | 267 | 16 | 9% |
-| /january-calendars.html | 163 | 31 | 11% |
-| /printable-yearly-calendar.html | 101 | 38 | 18% |
-| /december-calendars.html | 53 | 19 | 11% |
-| /monthly-calendars/ | 37 | 22 | 36% |
-| /printable-calendars.html | 25 | 123 | 30% |
-| /calendars/ | 22 | 21 | 43% |
-| /calendar-tools/ | 21 | 16 | 32% |
-| /2027-calendar/ | 20 | 53 | 32% |
-| /february-calendars.html | 12 | 22 | 28% |
-| /page/about/ | 11 | 11 | 47% |
-| /march-calendars.html | 11 | 20 | 20% |
+| / | 271 | 17 | 9% |
+| /january-calendars.html | 178 | 34 | 9% |
+| /printable-yearly-calendar.html | 103 | 41 | 18% |
+| /december-calendars.html | 43 | 19 | 11% |
+| /monthly-calendars/ | 32 | 22 | 34% |
+| /calendars/ | 25 | 20 | 42% |
+| /2027-calendar/ | 25 | 121 | 32% |
+| /calendar-tools/ | 20 | 17 | 33% |
+| /printable-calendars.html | 19 | 157 | 23% |
+| /february-calendars.html | 12 | 26 | 7% |
+| /may-2026-calendar/ | 11 | 2 | 0% |
 | /printable-weekly-calendar.html | 10 | 15 | 29% |
-| /may-2026-calendar/ | 10 | 2 | 0% |
-| /december-2027-calendar/ | 10 | 13 | 21% |
+| /page/about/ | 9 | 13 | 47% |
 | /calendar-tools/day-of-year/ | 9 | 17 | 31% |
-| /when-is/christmas-day/ | 9 | 15 | 14% |
+| /december-2027-calendar/ | 9 | 14 | 24% |
 | /june-calendars.html | 8 | 15 | 11% |
-| /april-calendars.html | 8 | 17 | 13% |
-| /2028-calendar/ | 8 | 31 | 39% |
-| /holidays/ | 8 | 35 | 27% |
-| /printable-monday-start-calendar.html | 7 | 37 | 35% |
+| /march-calendars.html | 8 | 24 | 6% |
+| /holidays/ | 8 | 35 | 30% |
+| /when-is/christmas-day/ | 8 | 13 | 11% |
 | /september-calendars.html | 7 | 29 | 4% |
-| /november-calendars.html | 7 | 14 | 0% |
-| /when-is/christmas-eve/ | 7 | 5 | 2% |
-| /printable-blank-yearly-calendar.html | 6 | 19 | 5% |
+| /november-calendars.html | 7 | 12 | 1% |
+| /printable-school-calendar.html | 6 | 5 | 17% |
 | /august-calendars.html | 6 | 9 | 3% |
-| /printable-school-calendar.html | 5 | 4 | 20% |
-| /page/contact/ | 5 | 151 | 47% |
+| /printable-monday-start-calendar.html | 6 | 41 | 38% |
+| /printable-blank-yearly-calendar.html | 6 | 19 | 5% |
+| /2028-calendar/ | 6 | 35 | 44% |
+| /when-is/christmas-eve/ | 6 | 5 | 3% |
+| /april-calendars.html | 5 | 16 | 3% |
+| /blank-calendars.html | 5 | 16 | 3% |
 | /july-calendars.html | 5 | 16 | 10% |
-| /when-is/uk-boxing-day/ | 4 | 33 | 32% |
+| /canada-holidays/ | 5 | 6 | 25% |
+| /page/contact/ | 5 | 151 | 47% |
+| /days-until/new-years-day/ | 4 | 9 | 0% |
 | /may-calendars.html | 4 | 17 | 4% |
+| /january-2028-calendar/ | 4 | 17 | 36% |
 | /october-calendars.html | 4 | 12 | 3% |
-| /blank-calendars.html | 4 | 15 | 0% |
-| /canada-holidays/ | 3 | 3 | 0% |
-| /january-2019-calendar.html | 3 | 9 | 0% |
-| /page/advertising/ | 3 | 3 | 64% |
+| /when-is/uk-boxing-day/ | 4 | 33 | 32% |
 | /when-is/new-years-eve/ | 3 | 55 | 34% |
-| /page/daylight-savings/ | 2 | 41 | 100% |
-| /page/school-holidays/ | 2 | 45 | 50% |
+| /january-2019-calendar.html | 3 | 9 | 0% |
+| /days-until/ | 2 | 7 | 50% |
 
-Devices: desktop 705 (28 s, 19% scroll) · mobile 248 (23 s, 11% scroll) · tablet 2 (27 s, 18% scroll)
+Devices: desktop 699 (32 s, 17% scroll) · mobile 261 (23 s, 12% scroll) · tablet 2 (27 s, 18% scroll)
 
-Countries: US 530 · TR 96 · CA 54 · GB 52 · IN 27 · PH 26 · MY 24 · AU 22 · GR 16 · ZA 7 · JP 7 · CO 7 · HK 6 · BW 5 · AE 5
+Countries: US 546 · TR 88 · GB 56 · CA 49 · IN 34 · PH 26 · MY 24 · AU 21 · GR 16 · CO 8 · ZA 7 · HK 6 · BW 5 · JP 5 · AE 5
 
 ## Core Web Vitals (Cloudflare Web Analytics)
 
 Measured in real browsers by the Cloudflare beacon, bots left out, last 7 days. Google's "good" limits at the 75th percentile: Largest Contentful Paint (LCP) 2.5 s, Interaction to Next Paint (INP) 200 ms, Cumulative Layout Shift (CLS) 0.1.
 
-Page loads: 2026-12-22 730 · 2026-12-23 2,030 · 2026-12-24 2,400 · 2026-12-25 2,300 · 2026-12-26 2,790 · 2026-12-27 2,150 · 2026-12-28 2,380 · 2026-12-29 1,950
-
 | Device | Samples | LCP p75 | INP p75 | CLS p75 |
 |---|---:|---:|---:|---:|
-| desktop | 6,460 | 1.07 s (89% good) | 48 ms (97% good) | 0.002 (99% good) |
-| mobile | 5,160 | 0.67 s (94% good) | 56 ms (97% good) | 0.000 (98% good) |
-| tablet | 320 | 1.84 s (76% good) | 144 ms (88% good) | 0.005 (100% good) |
+| desktop | 20,000 | 2.36 s (100% good) | 0 ms (100% good) | 0.028 (100% good) |
 
 Pages over a limit (10+ samples):
 
 | Page | Samples | LCP p75 | INP p75 | CLS p75 |
 |---|---:|---:|---:|---:|
-| /january-calendars.html | 600 | 3.09 s (67% good) | -0 ms (- good) | 0.000 (100% good) |
-| /news/hobby-lobby-christmas-clearance-2026/ | 500 | 1.57 s (100% good) | 248 ms (50% good) | 0.000 (100% good) |
-| /news/what-calendar-year-is-the-same-as-2027/ | 200 | 2.53 s (50% good) | -0 ms (- good) | 0.000 (100% good) |
-| /news/week-numbers-2027-calendar-printable/ | 200 | 5.49 s (0% good) | 56 ms (100% good) | 0.000 (100% good) |
-| /news/julian-date-calendar-2027-2026-printable/ | 200 | 2.60 s (50% good) | 104 ms (100% good) | 0.023 (100% good) |
-| /news/easter-2027-march-28-good-friday-easter-monday-whats-open/ | 100 | 3.50 s (0% good) | -0 ms (- good) | 0.008 (100% good) |
-| /news/sports-on-tv-today-december-23-2026/ | 100 | 3.80 s (0% good) | -0 ms (- good) | 0.039 (100% good) |
+| /news/pharmacies-open-christmas-day-2026-cvs-walgreens-hours/ | 200 | 0.18 s (100% good) | 208 ms (50% good) | 0.000 (100% good) |
+| /news/is-post-office-open-christmas-eve-2026-december-26-banks/ | 100 | 2.65 s (0% good) | -0 ms (- good) | 0.011 (100% good) |
+| /news/premier-league-fixtures-january-30-february-1-2027-kickoff-times-tv/ | 100 | 2.52 s (0% good) | -0 ms (- good) | 0.010 (100% good) |
 
 Elements behind slow taps (INP over 200 ms):
 
 - html.news>ins.adsbygoogle.adsbygoogle-noablate>div.grippy-host on /news/hobby-lobby-christmas-clearance-2026/: 90
-- (unknown) on /january-calendars.html: 60
-- (unknown) on /printable-yearly-calendar.html: 60
-- (unknown) on /december-calendars.html: 40
+- (unknown) on /january-calendars.html: 50
+- (unknown) on /printable-yearly-calendar.html: 40
 - html.news>ins.adsbygoogle.adsbygoogle-noablate>div.grippy-host on /news/giant-martins-christmas-2026-free-ham-400-points-through-december-24/: 40
-- #main>div.article-layout>article.article.news-wrap>div.prose-news>ul>li>details.pz-hint>summary on /news/nyt-connections-hints-answers-december-23-2026-1291/: 40
-- #main>div.article-layout>article.article.news-wrap>div.prose-news>ul>li>details.pz-hint>summary on /news/nyt-connections-hints-answers-december-25-2026-1293/: 30
-- html.news>body on /news/sports-on-tv-today-december-26-2026/: 30
 - html.news>ins.adsbygoogle.adsbygoogle-noablate>div.grippy-host on /news/shoppers-drug-mart-holiday-hours-2026-christmas-boxing-day/: 30
-- html.news>ins.adsbygoogle.adsbygoogle-noablate>div.grippy-host on /news/barnes-and-noble-after-christmas-sale-2026-50-off-hardcovers-december-27/: 30
-- html.news>ins.adsbygoogle.adsbygoogle-noablate>div.grippy-host on /news/is-tops-open-christmas-day-2026-christmas-eve-hours/: 30
+- html.news on /news/hobby-lobby-christmas-clearance-2026/: 30
+- #main>div.article-layout>article.article.news-wrap>div.prose-news>ul>li>details.pz-hint>summary on /news/nyt-connections-hints-answers-december-25-2026-1293/: 30
 - html.news>ins.adsbygoogle.adsbygoogle-noablate>div.grippy-host on /news/monday-night-football-tonight-giants-lions-mnf-december-28-2026/: 30
+- html.news>body on /news/sports-on-tv-today-december-26-2026/: 30
+- html.news>ins.adsbygoogle.adsbygoogle-noablate>div.grippy-host on /news/is-tops-open-christmas-day-2026-christmas-eve-hours/: 30
+- html.news>ins.adsbygoogle.adsbygoogle-noablate>div.grippy-host on /news/barnes-and-noble-after-christmas-sale-2026-50-off-hardcovers-december-27/: 30
+- div.studio-columns>div.studio-visual>div.studio-thumbnails>button>img on /printable-yearly-calendar.html: 20
 
 What the largest paint is:
 
-- #main>div.article-layout>article.article.news-wrap>h1: 4,970 samples, p75 0.71 s
-- (unknown): 2,220 samples, p75 0.14 s
-- #main>div.article-layout>article.article.news-wrap>p.news-lede: 1,630 samples, p75 0.74 s
-- #main>div.article-layout>article.article.news-wrap>figure.hero>picture>img: 560 samples, p75 14.30 s
-- #main>div.article-layout>article.article.news-wrap>div.prose-news>p: 420 samples, p75 3.40 s
-- #main>div.article-layout>article.article.news-wrap>div.prose-answer.prose-news>p: 400 samples, p75 1.42 s
-- section.calendar-detail.concept-wrap>div.studio-columns>div.studio-visual>div.studio-preview>img: 300 samples, p75 0.62 s
-- #main>section.calendar-detail.concept-wrap>div.studio-columns>div.studio-options>p: 170 samples, p75 0.04 s
-- #cf-error-details>div.cf-error-overview.cf-header.cf-wrapper>h1: 140 samples, p75 1.41 s
-- #cf-error-details>div.cf-section.cf-wrapper>div.cf-columns.two>div.cf-column>p: 130 samples, p75 2.85 s
+- #main>div.article-layout>article.article.news-wrap>h1: 4,720 samples, p75 0.69 s
+- (unknown): 2,160 samples, p75 0.13 s
+- #main>div.article-layout>article.article.news-wrap>p.news-lede: 1,740 samples, p75 0.76 s
+- #main>div.article-layout>article.article.news-wrap>div.prose-answer.prose-news>p: 650 samples, p75 1.01 s
+- #main>div.article-layout>article.article.news-wrap>figure.hero>picture>img: 600 samples, p75 6.47 s
+- #main>div.article-layout>article.article.news-wrap>div.prose-news>p: 410 samples, p75 2.93 s
+- section.calendar-detail.concept-wrap>div.studio-columns>div.studio-visual>div.studio-preview>img: 290 samples, p75 0.80 s
+- #cf-error-details>div.cf-section.cf-wrapper>div.cf-columns.two>div.cf-column>p: 120 samples, p75 2.85 s
+- #cf-error-details>div.cf-error-overview.cf-header.cf-wrapper>h1: 120 samples, p75 1.31 s
+- #main>section.home-hero>img.hero-photograph: 100 samples, p75 0.41 s
 
 ## Edge requests (upper bound)
 
@@ -276,85 +267,85 @@ What the largest paint is:
 
 | Day | /news/ stories | Calendar pages | Printable PDFs |
 |---|---:|---:|---:|
-| 2026-12-22 | 68,703 | 1,262 | 3,367 |
-| 2026-12-23 | 46,526 | 1,115 | 4,220 |
-| 2026-12-24 | 51,375 | 1,240 | 4,390 |
-| 2026-12-25 | 45,496 | 1,231 | 3,900 |
-| 2026-12-26 | 49,577 | 1,190 | 2,819 |
-| 2026-12-27 | 50,770 | 1,310 | 4,304 |
-| 2026-12-28 | 51,916 | 1,536 | 3,718 |
-| **Total** | **364,363** | **8,884** | **26,718** |
+| 2026-12-23 | 49,566 | 1,194 | 3,584 |
+| 2026-12-24 | 49,348 | 1,229 | 5,210 |
+| 2026-12-25 | 47,461 | 1,254 | 2,927 |
+| 2026-12-26 | 46,556 | 1,084 | 2,904 |
+| 2026-12-27 | 50,900 | 1,267 | 2,878 |
+| 2026-12-28 | 52,649 | 1,501 | 5,087 |
+| 2026-12-29 | 57,032 | 1,582 | 3,198 |
+| **Total** | **353,512** | **9,111** | **25,788** |
 
 ## Top /news/ stories
 
 | Story | Views |
 |---|---:|
-| /news/hobby-lobby-christmas-clearance-2026/ | 15,700 |
-| /news/best-buy-december-2026-sales-last-minute-savings-december-18-24/ | 11,031 |
-| /news/ikea-winter-sale-2026-december-22-january-19/ | 10,243 |
-| /news/uk-christmas-tree-collection-2027-by-council/ | 8,670 |
-| /news/barnes-and-noble-after-christmas-sale-2026-50-off-hardcovers-december-27/ | 7,550 |
-| /news/new-years-eve-tv-2026-specials-schedule/ | 6,950 |
-| /news/costco-savings-book-december-21-january-18-2027/ | 6,425 |
-| /news/whole-foods-christmas-dinner-2026-order-by-december-22/ | 5,715 |
-| /news/ulta-christmas-delivery-2026-store-pickup-until-december-24/ | 5,554 |
-| /news/nyt-mini-crossword-answers-december-25-2026/ | 5,449 |
-| /news/nyt-mini-crossword-answers-december-26-2026/ | 4,825 |
-| /news/is-publix-open-new-years-day-2027-new-years-eve-hours/ | 4,186 |
-| /news/cta-holiday-train-2026-schedule-lines-dates/ | 4,000 |
-| /news/nyt-mini-crossword-answers-december-27-2026/ | 3,893 |
-| /news/nyt-mini-crossword-answers-december-28-2026/ | 3,738 |
-| /news/nyt-mini-crossword-answers-december-24-2026/ | 3,356 |
-| /news/nyt-crossword-answers-december-27-2026/ | 3,238 |
-| /news/costco-canada-holiday-hours-2026-boxing-day-december-26/ | 3,188 |
-| /news/nyt-mini-crossword-answers-december-23-2026/ | 3,080 |
-| /news/uk-supermarket-christmas-opening-hours-2026/ | 2,796 |
-| /news/whats-open-new-years-eve-new-years-day-2027/ | 2,569 |
-| /news/whole-foods-new-years-eve-2026-party-platters-order-by/ | 2,419 |
-| /news/is-apple-store-open-christmas-day-2026-christmas-eve-hours/ | 2,189 |
-| /news/uk-christmas-bin-collections-2026-by-council/ | 2,170 |
-| /news/ikea-canada-holiday-hours-2026/ | 1,961 |
-| /news/vistaprint-christmas-deadline-2026-express-order-by-december-21/ | 1,937 |
-| /news/planets-visible-december-2026-night-sky-calendar-geminids-solstice/ | 1,902 |
-| /news/nyt-mini-crossword-answers-december-29-2026/ | 1,860 |
-| /news/mands-christmas-opening-hours-2026-boxing-day/ | 1,703 |
-| /news/halifax-shopping-centre-holiday-hours-2026/ | 1,699 |
-| /news/wednesday-tv-december-23-2026-uk/ | 1,606 |
-| /news/square-one-holiday-hours-2026/ | 1,340 |
-| /news/asda-christmas-opening-hours-2026-boxing-day/ | 1,269 |
-| /news/state-offices-closed-christmas-eve-2026-by-state/ | 1,199 |
-| /news/nyt-midi-crossword-answers-december-24-2026/ | 1,165 |
-| /news/cornwall-centre-regina-holiday-hours-2026/ | 1,158 |
-| /news/nyt-mini-crossword-answers-december-22-2026/ | 1,156 |
-| /news/whats-open-boxing-day-2026-uk-bank-holiday-monday-december-28/ | 1,152 |
-| /news/best-buy-canada-boxing-day-2026-sale-store-hours/ | 1,136 |
-| /news/nyt-crossword-answers-december-24-2026/ | 1,131 |
+| /news/hobby-lobby-christmas-clearance-2026/ | 15,400 |
+| /news/best-buy-december-2026-sales-last-minute-savings-december-18-24/ | 10,416 |
+| /news/uk-christmas-tree-collection-2027-by-council/ | 10,395 |
+| /news/new-years-eve-tv-2026-specials-schedule/ | 8,355 |
+| /news/barnes-and-noble-after-christmas-sale-2026-50-off-hardcovers-december-27/ | 7,624 |
+| /news/ikea-winter-sale-2026-december-22-january-19/ | 5,961 |
+| /news/costco-savings-book-december-21-january-18-2027/ | 5,598 |
+| /news/uk-supermarket-christmas-opening-hours-2026/ | 5,442 |
+| /news/nyt-mini-crossword-answers-december-25-2026/ | 5,256 |
+| /news/is-publix-open-new-years-day-2027-new-years-eve-hours/ | 5,218 |
+| /news/nyt-mini-crossword-answers-december-26-2026/ | 4,824 |
+| /news/costco-canada-holiday-hours-2026-boxing-day-december-26/ | 4,131 |
+| /news/whats-open-new-years-eve-new-years-day-2027/ | 4,075 |
+| /news/nyt-mini-crossword-answers-december-27-2026/ | 3,928 |
+| /news/nyt-mini-crossword-answers-december-28-2026/ | 3,822 |
+| /news/nyt-mini-crossword-answers-december-24-2026/ | 3,355 |
+| /news/nyt-crossword-answers-december-27-2026/ | 3,264 |
+| /news/whole-foods-new-years-eve-2026-party-platters-order-by/ | 3,024 |
+| /news/nyt-mini-crossword-answers-december-23-2026/ | 2,817 |
+| /news/ulta-christmas-delivery-2026-store-pickup-until-december-24/ | 2,757 |
+| /news/nyt-mini-crossword-answers-december-29-2026/ | 2,630 |
+| /news/grocery-stores-open-new-years-day-2027-by-chain/ | 2,546 |
+| /news/new-laws-canada-january-1-2027/ | 2,223 |
+| /news/uk-christmas-bin-collections-2026-by-council/ | 2,102 |
+| /news/ikea-canada-holiday-hours-2026/ | 1,858 |
+| /news/is-apple-store-open-christmas-day-2026-christmas-eve-hours/ | 1,822 |
+| /news/planets-visible-december-2026-night-sky-calendar-geminids-solstice/ | 1,805 |
+| /news/halifax-shopping-centre-holiday-hours-2026/ | 1,475 |
+| /news/mands-christmas-opening-hours-2026-boxing-day/ | 1,416 |
+| /news/publix-new-years-eve-2026-party-platters-order-24-hours-ahead/ | 1,377 |
+| /news/square-one-holiday-hours-2026/ | 1,275 |
+| /news/asda-christmas-opening-hours-2026-boxing-day/ | 1,224 |
+| /news/nyt-midi-crossword-answers-december-24-2026/ | 1,211 |
+| /news/six-flags-free-gold-pass-upgrade-ends-december-27-2026/ | 1,187 |
+| /news/lcbo-christmas-and-new-year-hours-2026/ | 1,181 |
+| /news/nyt-crossword-answers-december-24-2026/ | 1,163 |
+| /news/best-buy-canada-boxing-day-2026-sale-store-hours/ | 1,158 |
+| /news/free-rides-new-years-eve-2026-transit-by-city/ | 1,144 |
+| /news/boots-christmas-opening-hours-2026-boxing-day/ | 1,132 |
+| /news/immersion-water-heater-cpsc-stop-sale-order-december-31-2026/ | 1,086 |
 
 ## Top calendar pages
 
 | Page | Views |
 |---|---:|
-| /february-calendars.html | 799 |
-| /december-calendars.html | 712 |
-| /january-calendars.html | 672 |
-| /printable-yearly-calendar.html | 524 |
-| /april-calendars.html | 509 |
-| /may-calendars.html | 471 |
-| /october-calendars.html | 408 |
-| /printable-school-calendar.html | 406 |
-| /june-calendars.html | 400 |
-| /march-calendars.html | 388 |
-| /august-calendars.html | 386 |
+| /january-calendars.html | 788 |
+| /february-calendars.html | 752 |
+| /december-calendars.html | 683 |
+| /printable-yearly-calendar.html | 548 |
+| /april-calendars.html | 498 |
+| /may-calendars.html | 497 |
+| /october-calendars.html | 476 |
+| /march-calendars.html | 440 |
+| /june-calendars.html | 427 |
+| /july-calendars.html | 426 |
+| /september-calendars.html | 425 |
+| /november-calendars.html | 406 |
 | /printable-weekly-calendar.html | 376 |
-| /november-calendars.html | 367 |
-| /september-calendars.html | 359 |
-| /july-calendars.html | 351 |
+| /august-calendars.html | 369 |
+| /printable-school-calendar.html | 366 |
 
 ## Countries (/news/)
 
-US 307,297 · GB 9,150 · BR 5,772 · CA 3,843 · MX 2,283 · IN 2,022 · VN 1,876 · BD 1,799 · PL 1,752 · JP 1,642 · HK 1,474 · TR 1,358
+US 298,182 · GB 8,903 · BR 5,648 · CA 3,837 · MX 2,140 · IN 1,974 · VN 1,807 · BD 1,729 · PL 1,619 · JP 1,539 · HK 1,497 · FR 1,307
 
 ## Devices (/news/)
 
-desktop 356,829 · mobile 10,178 · tablet 560
+desktop 342,508 · mobile 10,390 · tablet 614
 
