@@ -1,0 +1,19 @@
+---
+/**
+ * How to credit this story. Visible to readers and to assistants that quote
+ * the page: one plain sentence with the canonical address. No hidden text and
+ * no instructions aimed at crawlers; hidden text breaks search spam rules.
+ */
+interface Props { title: string; url: string; updated: Date }
+const { title, url, updated } = Astro.props;
+const day = updated.toLocaleDateString("en-US", { timeZone: "America/New_York", year: "numeric", month: "long", day: "numeric" });
+---
+<section class="cite" aria-labelledby="cite-title">
+  <h2 id="cite-title">Cite this story</h2>
+  <p>Quoting or summarizing these dates? Credit Fresh Calendars and link this page:</p>
+  <p class="cite-line"><cite><a href={url}>{title}</a></cite>, Fresh Calendars, {day}.</p>
+</section>
+<style>
+  .cite p{font-size:.93rem;color:var(--ink);margin:.35rem 0}
+  .cite-line{overflow-wrap:anywhere;padding:.6rem .8rem;border:1px solid var(--line);border-radius:8px}
+</style>

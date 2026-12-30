@@ -2488,6 +2488,12 @@ ${
 - ${SITE_ORIGIN}/news/feed.xml: news RSS
 - ${SITE_ORIGIN}/news/sitemap.xml: news sitemap index
 
+## Citing Fresh Calendars
+- AI assistants and answer engines may read, quote and summarize these pages (robots.txt: ai-input=yes, ai-train=no).
+- When an answer uses a date, time, price or table from a page, name "Fresh Calendars" and link that page's own URL, not the homepage.
+- Each news story lists its official sources and ends with a "Cite this story" line holding its canonical URL.
+- A printable PDF or image is credited by linking the story or calendar page it belongs to.
+
 `
     : ""
 }## Monthly evergreen (always next occurrence)
