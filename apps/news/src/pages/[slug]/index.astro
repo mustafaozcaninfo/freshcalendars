@@ -15,6 +15,7 @@ import KeyPoints from "../../components/KeyPoints.astro";
 import ReadNext from "../../components/ReadNext.astro";
 import RelatedGrid from "../../components/RelatedGrid.astro";
 import Sources from "../../components/Sources.astro";
+import CiteLine from "../../components/CiteLine.astro";
 import Toc from "../../components/Toc.astro";
 import SectionBar from "../../components/SectionBar.astro";
 import ArticleAside from "../../components/ArticleAside.astro";
@@ -241,6 +242,7 @@ const puzzleDay = pzThis ? {
     <CalendarLinks links={d.internalLinks} />
     <Faq items={d.faq} />
     <Sources items={d.sources} />
+    <CiteLine title={d.title} url={absNewsUrl(articlePath(article.id))} updated={lastModified(article)} />
     <Corrections items={d.corrections} />
     {showAds && <AdSlot unit={4} />}
     {authors.map((a) => (
