@@ -1,6 +1,6 @@
 ---
 title: "Shipping Rate Increases 2027: FedEx Jan. 4, USPS 5.9% Jan. 17"
-description: "Shipping rate increases for 2027: U.S. Postal Service (USPS) prices rise 5.9% on average Jan. 17. See each product in the federal filing, with a PDF."
+description: "Shipping rate increases for 2027: USPS prices rise 5.9% on average Jan. 17, FedEx rates Jan. 4. See each USPS product in the federal filing, with a PDF."
 type: news
 publishedAt: "2026-12-29T21:00:00-05:00"
 authors: [jessica-hartwell]
