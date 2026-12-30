@@ -57,7 +57,7 @@ internalLinks:
     label: "June 2027 printable calendar"
   - href: "/july-calendars.html"
     label: "July 2027 printable calendar"
-related: [sa20-2027-schedule-all-34-matches-sast-uk-et-times, six-nations-2027-fixtures-kick-off-times-uk-us-canada, county-championship-2027-fixtures-round-dates-april-2]
+related: [sa20-2027-schedule-all-34-matches-sast-uk-et-times, india-vs-zimbabwe-odi-series-2027-schedule-ist-uk-et-times, county-championship-2027-fixtures-round-dates-april-2]
 assets:
   overlay: true
   kicker: "Men's Ashes 2027, from June 18"

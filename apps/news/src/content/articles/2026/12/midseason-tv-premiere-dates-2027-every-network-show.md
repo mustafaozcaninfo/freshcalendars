@@ -148,7 +148,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/february-calendars.html"
     label: "February 2027 printable calendar"
-related: [rockford-files-nbc-premiere-january-2-8pm-et-then-thursdays, baywatch-fox-premiere-january-3-2027-wednesdays-9pm-et, golden-globes-oscars-2027-dates-nominations-how-to-watch-awards-calendar]
+related: [rockford-files-nbc-premiere-january-2-8pm-et-then-thursdays, baywatch-fox-premiere-january-3-2027-wednesdays-9pm-et, rupauls-drag-race-season-19-premiere-january-8-8pm-et-mtv]
 downloads:
   - group: "2027 TV Premiere Dates printables"
     title: "2027 TV Premiere Dates: January and February"
