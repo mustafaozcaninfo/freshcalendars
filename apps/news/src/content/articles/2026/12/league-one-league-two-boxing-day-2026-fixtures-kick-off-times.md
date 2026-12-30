@@ -134,7 +134,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [championship-festive-fixtures-2026-boxing-day-kick-off-times-tv, premier-league-boxing-day-2026-fixtures-kickoff-times-tv, whats-open-boxing-day-2026-uk-bank-holiday-monday-december-28]
+related: [championship-festive-fixtures-2026-boxing-day-kick-off-times-tv, premier-league-boxing-day-2026-fixtures-kickoff-times-tv, league-one-league-two-fixtures-january-2027-kick-off-times-tv]
 downloads:
   - group: "League One and League Two festive fixtures printables"
     title: "League One and League Two Boxing Day 2026 Fixtures PDF"
