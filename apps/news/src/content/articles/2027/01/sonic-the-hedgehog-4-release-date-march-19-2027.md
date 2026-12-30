@@ -71,7 +71,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [2027-movies-release-dates-calendar, star-wars-starfighter-release-date-may-28-2027-imax-70mm, narnia-the-magicians-nephew-release-date-imax-february-12-2027-netflix-april-2]
+related: [alpha-males-season-6-march-5-2027-netflix-final-season, 2027-movies-release-dates-calendar, star-wars-starfighter-release-date-may-28-2027-imax-70mm]
 draft: false
 ---
 

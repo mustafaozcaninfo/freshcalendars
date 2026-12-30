@@ -6,6 +6,20 @@ publishedAt: "2027-01-27T16:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["Bay to Breakers 2027", "Bay to Breakers 2027 start time", "Bay to Breakers 2027 price", "Bay to Breakers 12K"]
+hero:
+  src: ../../../../assets/news/bay-to-breakers-2027-may-16-start-times-entry-prices/bay-to-breakers-2027-may-16-start-times-entry-prices.jpg
+  alt: "Bay to Breakers on May 16: a calendar page reading Sunday 16, May 2027 12K waves from 8:00 a.m."
+  title: "Bay to Breakers 2027"
+  caption: "12K waves start from 8:00 a.m. to 8:45 a.m. on race Sunday."
+downloads:
+  - group: "Bay to Breakers 2027 printables"
+    title: "Bay to Breakers 2027: 12K Start Times and Prices"
+    description: "Race day, the 12K wave times, listed 12K release prices and the VIP add-on for Bay to Breakers on Sunday, May 16, 2027."
+    preview: ../../../../assets/news/bay-to-breakers-2027/bay-to-breakers-2027-race-facts.png
+    alt: "Printable Bay to Breakers 2027 sheet with race day, 12K wave start times, entry prices and the VIP add-on"
+    pdf: "/news/downloads/bay-to-breakers-2027/bay-to-breakers-2027-race-facts.pdf"
+    png: "/news/downloads/bay-to-breakers-2027/bay-to-breakers-2027-race-facts.png"
+    pages: 1
 summary:
   - "Bay to Breakers 2027 is on Sunday, May 16, according to the race organizer's website."
   - "The first 12K wave starts at 8:00 a.m. and the last at 8:45 a.m."
@@ -28,7 +42,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [cherry-blossom-10-mile-run-2027-lottery-dates-start-time-fee, boston-marathon-2027-qualifying-standards-registration-dates-april-19, grandmas-marathon-2027-june-19-entry-fees-registration]
+related: [fc-cincinnati-2027-home-opener-february-27-tql-stadium, cherry-blossom-10-mile-run-2027-lottery-dates-start-time-fee, boston-marathon-2027-qualifying-standards-registration-dates-april-19]
 assets:
   overlay: false
   kicker: "Bay to Breakers 2027"

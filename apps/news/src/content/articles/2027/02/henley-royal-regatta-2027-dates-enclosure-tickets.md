@@ -56,7 +56,7 @@ internalLinks:
     label: "July 2027 printable calendar"
   - href: "/uk-holidays/"
     label: "UK holidays"
-related: [chelsea-flower-show-2027-dates-times-ticket-prices, wimbledon-2027, edinburgh-fringe-and-tattoo-2027-dates-august-6-28]
+related: [notting-hill-carnival-2027-dates-august-29-30, chelsea-flower-show-2027-dates-times-ticket-prices, wimbledon-2027]
 draft: false
 assets:
   overlay: false

@@ -49,6 +49,20 @@ assets:
         - { cells: { month: "October", date: "Nov. 1", day: "Monday" }, src: 1, quote: "October November 1" }
         - { cells: { month: "November", date: "Dec. 1", day: "Wednesday" }, src: 1, quote: "November December 1" }
         - { cells: { month: "December", date: "Jan. 3, 2028", day: "Monday" }, src: 1, quote: "December January 3, 2028" }
+hero:
+  src: ../../../../assets/news/virginia-vrs-retiree-payment-dates-2027/virginia-vrs-retiree-payment-dates-2027.jpg
+  alt: "VRS 2027: April 30, July 30 early: a list card with April 30 April benefit, July 30 July benefit, Jan. 4, 2027 December 2026 benefit, Jan. 3"
+  title: "Virginia VRS 2027 deposits"
+  caption: "Two deposits move to a Friday ahead of a weekend 1st."
+downloads:
+  - group: "Virginia VRS Retiree Payment Dates 2027 printables"
+    title: "Virginia VRS Retiree Payment Dates 2027"
+    description: "One-page table of Virginia Retirement System benefit deposit dates for 2027, with the month each payment covers."
+    preview: ../../../../assets/news/virginia-vrs-payment-dates-2027/virginia-vrs-retiree-payment-dates-2027.png
+    alt: "Printable table of Virginia VRS retiree payment dates 2027 with benefit month, deposit date and weekday"
+    pdf: "/news/downloads/virginia-vrs-payment-dates-2027/virginia-vrs-retiree-payment-dates-2027.pdf"
+    png: "/news/downloads/virginia-vrs-payment-dates-2027/virginia-vrs-retiree-payment-dates-2027.png"
+    pages: 1
 summary:
   - "VRS deposits the April 2027 benefit on Friday, April 30, and the July benefit on Friday, July 30."
   - "The December 2026 benefit is listed for Monday, Jan. 4, 2027, and the December 2027 benefit for Monday, Jan. 3, 2028."
@@ -67,7 +81,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [ohio-opers-pension-payment-dates-2027, railroad-retirement-payment-dates-2027, calpers-retirement-check-paydays-2027]
+related: [va-pension-rates-2027-18069-no-dependents-aid-attendance-30141, ohio-opers-pension-payment-dates-2027, railroad-retirement-payment-dates-2027]
 draft: false
 ---
 

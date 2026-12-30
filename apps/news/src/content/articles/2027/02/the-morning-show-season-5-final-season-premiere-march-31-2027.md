@@ -71,7 +71,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [prodigies-apple-tv-will-sharpe-february-10-2027-premiere, new-on-apple-tv-december-2026-release-dates, new-on-apple-tv-november-2026-release-dates]
+related: [grenade-coco-mellors-release-date-march-30-2027, prodigies-apple-tv-will-sharpe-february-10-2027-premiere, new-on-apple-tv-december-2026-release-dates]
 draft: false
 ---
 

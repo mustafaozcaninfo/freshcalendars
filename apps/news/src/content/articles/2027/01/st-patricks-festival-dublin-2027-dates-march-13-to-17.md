@@ -46,7 +46,7 @@ internalLinks:
     label: "March printable calendars"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [st-patricks-day-2027-wednesday-march-17-parades-by-city, uk-bank-holidays-2027-dates-england-scotland-northern-ireland]
+related: [alberta-child-and-family-benefit-2027-payment-dates, st-patricks-day-2027-wednesday-march-17-parades-by-city, uk-bank-holidays-2027-dates-england-scotland-northern-ireland]
 draft: false
 assets:
   overlay: false

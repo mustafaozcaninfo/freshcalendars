@@ -6,6 +6,20 @@ publishedAt: "2027-02-04T06:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["portland rose festival 2027", "portland rose festival 2027 parade date", "portland rose parade 2027 time", "rose festival parade portland 2027"]
+hero:
+  src: ../../../../assets/news/portland-rose-festival-2027-dates-parade-june-12-times/portland-rose-festival-2027-dates-parade-june-12-times.jpg
+  alt: "Rose Festival Parade: June 12: a timeline card with June 5 Street Mile, June 12 Starlight Run, 6 p.m., June 12 Parade, 7:30 p.m."
+  title: "Portland Rose Festival 2027"
+  caption: "Saturday evening in Portland, 7:30 to 10:30 p.m. PT."
+downloads:
+  - group: "Portland Rose Festival 2027 Dates and Parade Time printables"
+    title: "Portland Rose Festival 2027 Dates and Parade Time"
+    description: "A free sheet with Portland Rose Festival 2027 dates: parade entry applications, the Street Mile, the Starlight Run and the June 12 parade."
+    preview: ../../../../assets/news/portland-rose-festival-2027/portland-rose-festival-dates-2027.png
+    alt: "Printable Portland Rose Festival 2027 table with dates from January 22 to the June 12 parade and Pacific times"
+    pdf: "/news/downloads/portland-rose-festival-2027/portland-rose-festival-dates-2027.pdf"
+    png: "/news/downloads/portland-rose-festival-2027/portland-rose-festival-dates-2027.png"
+    pages: 1
 summary:
   - "The Portland Rose Festival Foundation lists the 2027 parade for Saturday, June 12, from 7:30 to 10:30 p.m. PT."
   - "The Starlight Run is the same day, from 6:00 to 7:00 p.m. PT."
@@ -30,7 +44,7 @@ internalLinks:
     label: "June 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [portland-farmers-market-2027-season-dates-hours, rose-parade-2027-date-start-time-by-time-zone-route-floatfest, toronto-tempo-portland-fire-wnba-home-openers-2027-may-7]
+related: [fiesta-san-antonio-2027-april-15-25-dates-fiesta-fiesta-schedule, portland-farmers-market-2027-season-dates-hours, rose-parade-2027-date-start-time-by-time-zone-route-floatfest]
 assets:
   overlay: false
   kicker: "Portland Rose Festival 2027"

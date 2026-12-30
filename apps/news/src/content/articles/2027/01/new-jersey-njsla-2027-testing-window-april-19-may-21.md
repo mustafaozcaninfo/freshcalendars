@@ -6,6 +6,20 @@ publishedAt: "2027-01-22T14:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["njsla 2027 testing window", "new jersey njsla dates 2027", "njsla testing dates", "njgpa 2027 dates"]
+hero:
+  src: ../../../../assets/news/new-jersey-njsla-2027-testing-window-april-19-may-21/new-jersey-njsla-2027-testing-window-april-19-may-21.jpg
+  alt: "NJSLA 2027: April 19 to May 21: a timeline card with March 1 NJGPA opens, April 5 DLM Year End opens, April 19 NJSLA opens, May 21 NJSLA closes"
+  title: "NJSLA testing, New Jersey 2027"
+  caption: "New Jersey's spring window opens on a Monday and closes on a Friday."
+downloads:
+  - group: "NJSLA 2027 Testing Window in New Jersey printables"
+    title: "NJSLA 2027 Testing Window in New Jersey"
+    description: "NJSLA 2027 testing window by subject and grade, with the New Jersey graduation proficiency and alternate test windows."
+    preview: ../../../../assets/news/new-jersey-njsla-2027/new-jersey-njsla-2027-testing-windows.png
+    alt: "Printable table of the NJSLA 2027 testing window and other New Jersey state test windows by grade"
+    pdf: "/news/downloads/new-jersey-njsla-2027/new-jersey-njsla-2027-testing-windows.pdf"
+    png: "/news/downloads/new-jersey-njsla-2027/new-jersey-njsla-2027-testing-windows.png"
+    pages: 1
 summary:
   - "The spring 2027 NJSLA window runs from Monday, April 19 to Friday, May 21, 2027, for English language arts, math and science."
   - "English language arts covers grades 3 through 9, math grades 3 through high school, and science grades 5, 8 and 11."
@@ -27,7 +41,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/may-calendars.html"
     label: "May 2027 printable calendar"
-related: [texas-staar-2027-testing-windows-grades-3-8-eoc, florida-fast-pm3-2027-testing-windows-may-dates, ap-exam-schedule-2027-dates-times-registration-deadline]
+related: [nsw-public-school-term-dates-2027, texas-staar-2027-testing-windows-grades-3-8-eoc, florida-fast-pm3-2027-testing-windows-may-dates]
 draft: false
 assets:
   overlay: false

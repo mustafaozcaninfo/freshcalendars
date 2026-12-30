@@ -6,6 +6,20 @@ publishedAt: "2027-01-28T12:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["caaspp testing window 2027", "CAASPP 2027 dates", "California testing dates 2027", "Smarter Balanced 2027 window", "ELPAC 2027 dates"]
+hero:
+  src: ../../../../assets/news/caaspp-testing-window-2027-january-19-june-30/caaspp-testing-window-2027-january-19-june-30.jpg
+  alt: "CAASPP testing: Jan. 19: a timeline card with Jan. 19 Main window opens, Feb. 1 Summative ELPAC opens, May 31 Summative ELPAC ends, June 30 Main window closes"
+  title: "California testing, 2026-27"
+  caption: "Smarter Balanced window runs to June 30, 2027."
+downloads:
+  - group: "California CAASPP and ELPAC Testing Windows 2027 printables"
+    title: "California CAASPP and ELPAC Testing Windows 2027"
+    description: "California's 2026-27 statewide testing windows for CAASPP tests, ELPAC and the Physical Fitness Test on one page."
+    preview: ../../../../assets/news/caaspp-testing-window-2027/california-caaspp-elpac-testing-windows-2027.png
+    alt: "Printable table of California CAASPP, ELPAC and Physical Fitness Test windows for 2027"
+    pdf: "/news/downloads/caaspp-testing-window-2027/california-caaspp-elpac-testing-windows-2027.pdf"
+    png: "/news/downloads/caaspp-testing-window-2027/california-caaspp-elpac-testing-windows-2027.png"
+    pages: 1
 summary:
   - "The statewide window for Smarter Balanced English language arts and math runs January 19 through June 30, 2027."
   - "The California Science Test, California Spanish Assessment and alternate English language arts and math tests share those dates."
@@ -26,7 +40,7 @@ internalLinks:
     label: "Printable school calendar"
   - href: "/june-calendars.html"
     label: "June 2027 printable calendar"
-related: [ohio-state-tests-spring-2027-dates-windows, texas-staar-2027-testing-windows-grades-3-8-eoc, florida-fast-pm3-2027-testing-windows-may-dates]
+related: [virginia-tech-spring-2027-commencement-schedule-may-8-16-times-venues, ohio-state-tests-spring-2027-dates-windows, texas-staar-2027-testing-windows-grades-3-8-eoc]
 draft: false
 assets:
   overlay: false

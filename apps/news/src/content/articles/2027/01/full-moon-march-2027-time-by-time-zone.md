@@ -39,7 +39,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [moon-phases-2027-full-moon-calendar, supermoons-2027-dates-times-january-february, meteor-showers-2027-calendar-peak-dates-moon-phase-best-nights]
+related: [h3-flight-12-launch-february-27-2027-japan-sda-satellite-time, moon-phases-2027-full-moon-calendar, supermoons-2027-dates-times-january-february]
 draft: false
 assets:
   noKit: "The sky-night sheet needs a meteor rate and a viewing direction from a source, which these Moon phase times do not give."

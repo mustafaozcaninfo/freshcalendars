@@ -84,7 +84,7 @@ internalLinks:
     label: "July 2027 printable calendar"
   - href: "/september-calendars.html"
     label: "September 2027 printable calendar"
-related: [state-fair-dates-2027-florida-ohio-new-york, minnesota-state-fair-2027-aug-26-sept-6-dates-hours, calgary-stampede-2027-dates-parade-july-9-18]
+related: [los-angeles-travel-adventure-show-2027-april-dates-hours-tickets, state-fair-dates-2027-florida-ohio-new-york, minnesota-state-fair-2027-aug-26-sept-6-dates-hours]
 draft: false
 ---
 

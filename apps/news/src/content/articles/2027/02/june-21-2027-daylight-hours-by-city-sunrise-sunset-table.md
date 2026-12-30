@@ -64,7 +64,7 @@ internalLinks:
     label: "June printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [weekends-until-summer-2027-count-to-june-21-solstice, seasons-2027-equinox-solstice-dates-times, latest-sunrise-2027-dates-by-city-when-mornings-get-lighter]
+related: [israel-clocks-go-forward-march-26-2027, weekends-until-summer-2027-count-to-june-21-solstice, seasons-2027-equinox-solstice-dates-times]
 draft: false
 assets:
   noKit: "The only time-change kit is a clock-change sheet, and no clocks change on June 21."

@@ -76,7 +76,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [video-game-release-dates-2027-calendar, persona-4-revival-release-date-february-18-2027-editions-prices, fable-release-date-february-23-2027-early-access-editions]
+related: [exodus-release-date-april-7-2027-editions-platforms, video-game-release-dates-2027-calendar, persona-4-revival-release-date-february-18-2027-editions-prices]
 draft: false
 ---
 

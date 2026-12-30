@@ -43,7 +43,7 @@ internalLinks:
     label: "When is Labor Day?"
   - href: "/june-calendars.html"
     label: "June 2027 printable calendar"
-related: [mothers-day-2027-may-9-memorial-day-2027-may-31-long-weekend, minimum-wage-increases-january-1-2027-by-state, chicago-public-schools-calendar-2027-28-first-day-august-23]
+related: [la-county-fair-2027-may-6-31-dates-pomona-prices, mothers-day-2027-may-9-memorial-day-2027-may-31-long-weekend, minimum-wage-increases-january-1-2027-by-state]
 draft: false
 assets:
   overlay: false

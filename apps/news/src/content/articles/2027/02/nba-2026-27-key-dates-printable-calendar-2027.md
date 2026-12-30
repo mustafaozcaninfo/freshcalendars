@@ -43,7 +43,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/april-calendars.html"
     label: "April 2027 printable calendar"
-related: [nba-all-star-2027-date-phoenix-rising-stars-schedule, nba-paris-manchester-games-2027-dates-times-tv, nba-mlk-day-2027-games-times-tv]
+related: [wrestlemania-43-april-10-11-2027-riyadh-start-time, nba-all-star-2027-date-phoenix-rising-stars-schedule, nba-paris-manchester-games-2027-dates-times-tv]
 draft: false
 assets:
   overlay: false

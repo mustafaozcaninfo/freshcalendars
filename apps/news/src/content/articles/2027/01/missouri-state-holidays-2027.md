@@ -6,6 +6,20 @@ publishedAt: "2027-01-30T16:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["missouri state holidays 2027", "missouri state holidays 2027 list", "missouri truman day 2027", "missouri lincoln's birthday 2027"]
+hero:
+  src: ../../../../assets/news/missouri-state-holidays-2027/missouri-state-holidays-2027.jpg
+  alt: "Truman Day: Friday, May 7: tiles reading Truman Day May 7, 2027 dates 13, Juneteenth June 18, Christmas Dec. 24"
+  title: "Missouri state holidays 2027"
+  caption: "Missouri lists 13 state holiday dates for 2027."
+downloads:
+  - group: "Missouri State Holidays 2027 printables"
+    title: "Missouri State Holidays 2027"
+    description: "One-page 2027 calendar with the 13 Missouri state holiday dates marked and listed, plus ISO week numbers."
+    preview: ../../../../assets/news/missouri-state-holidays-2027/missouri-state-holidays-2027.png
+    alt: "Printable Missouri state holidays 2027 calendar with 13 marked days and a dated legend"
+    pdf: "/news/downloads/missouri-state-holidays-2027/missouri-state-holidays-2027.pdf"
+    png: "/news/downloads/missouri-state-holidays-2027/missouri-state-holidays-2027.png"
+    pages: 1
 summary:
   - "The Missouri Office of Administration lists 13 state holiday dates for 2027."
   - "Truman Day is observed on Friday, May 7, because May 8 is a Saturday."
@@ -27,7 +41,7 @@ internalLinks:
     label: "When is Juneteenth"
   - href: "/when-is/thanksgiving/"
     label: "When is Thanksgiving"
-related: [illinois-state-holidays-2027, alabama-state-holidays-2027, federal-holidays-2027-observed-dates-list]
+related: [indonesia-public-holidays-2027-dates, illinois-state-holidays-2027, alabama-state-holidays-2027]
 assets:
   overlay: false
   kicker: "Missouri state holidays 2027"

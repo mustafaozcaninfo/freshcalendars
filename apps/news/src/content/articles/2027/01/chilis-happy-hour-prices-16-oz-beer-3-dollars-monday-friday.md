@@ -51,7 +51,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/february-calendars.html"
     label: "February 2027 printable calendar"
-related: [chilis-gift-card-deal-2026-10-bonus-card-through-december-31, chilis-christmas-day-2026-open-hours, applebees-christmas-day-2026-open-hours]
+related: [buffalo-wild-wings-bogo-tuesday-thursday-wings-deal-2027, chilis-gift-card-deal-2026-10-bonus-card-through-december-31, chilis-christmas-day-2026-open-hours]
 draft: false
 ---
 

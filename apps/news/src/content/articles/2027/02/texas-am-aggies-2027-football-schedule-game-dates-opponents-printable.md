@@ -41,7 +41,7 @@ internalLinks:
     label: "September 2027 printable calendar"
   - href: "/november-calendars.html"
     label: "November 2027 printable calendar"
-related: [college-football-conference-championship-games-2026-schedule-times-tv, college-football-bowl-schedule-2026-27-dates-times-tv-cfp, college-football-week-12-schedule-2026-game-times-tv]
+related: [little-league-world-series-2027-dates-august-18-29-williamsport, college-football-conference-championship-games-2026-schedule-times-tv, college-football-bowl-schedule-2026-27-dates-times-tv-cfp]
 assets:
   overlay: false
   kicker: "Aggies football 2027"

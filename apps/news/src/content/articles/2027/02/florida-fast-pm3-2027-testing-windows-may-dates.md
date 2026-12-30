@@ -43,7 +43,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/april-calendars.html"
     label: "April 2027 printable calendar"
-related: [broward-county-school-calendar-2026-27, miami-dade-school-calendar-2026-27-breaks, ap-exam-schedule-2027-dates-times-registration-deadline]
+related: [qualifications-scotland-2027-exam-timetable-dates-results-day, broward-county-school-calendar-2026-27, miami-dade-school-calendar-2026-27-breaks]
 draft: false
 assets:
   overlay: false

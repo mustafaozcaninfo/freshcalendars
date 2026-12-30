@@ -38,7 +38,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/printable-school-calendar.html"
     label: "Printable school calendar"
-related: [philadelphia-school-district-calendar-2026-27-holidays, pittsburgh-public-schools-calendar-2026-27-breaks, ap-exam-schedule-2027-dates-times-registration-deadline]
+related: [cobb-county-class-of-2027-commencement-schedule-may-17-23, philadelphia-school-district-calendar-2026-27-holidays, pittsburgh-public-schools-calendar-2026-27-breaks]
 draft: false
 assets:
   overlay: false

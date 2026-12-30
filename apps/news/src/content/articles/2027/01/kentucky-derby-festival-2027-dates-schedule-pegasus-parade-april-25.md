@@ -6,6 +6,20 @@ publishedAt: "2027-01-22T17:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["kentucky derby festival 2027", "kentucky derby festival 2027 schedule dates", "pegasus parade 2027", "kentucky derby festival marathon 2027"]
+downloads:
+  - group: "Kentucky Derby Festival 2027 Dates printables"
+    title: "Kentucky Derby Festival 2027 Dates"
+    description: "One-page list of 11 Kentucky Derby Festival 2027 event dates, including the Pegasus Parade and race weekend."
+    preview: ../../../../assets/news/kentucky-derby-festival-2027/kentucky-derby-festival-2027-dates.png
+    alt: "Printable list of Kentucky Derby Festival 2027 dates from March 25 to April 29"
+    pdf: "/news/downloads/kentucky-derby-festival-2027/kentucky-derby-festival-2027-dates.pdf"
+    png: "/news/downloads/kentucky-derby-festival-2027/kentucky-derby-festival-2027-dates.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/kentucky-derby-festival-2027-dates-schedule-pegasus-parade-april-25/kentucky-derby-festival-2027-dates-schedule-pegasus-parade-april-25.jpg
+  alt: "Pegasus Parade April 25: tiles reading April 23 Festival 5K, 7 p.m., April 24 Marathon, 7 a.m., April 25 Pegasus Parade, 3 p.m."
+  title: "Derby Festival 2027"
+  caption: "Race weekend runs April 23 to April 25 in Louisville."
 summary:
   - "The Pegasus Parade is Sunday, April 25, 2027, at 3 p.m. ET on Broadway in Louisville."
   - "Race weekend puts the Festival 5K on Friday, April 23, and the Humana miniMarathon and Marathon on Saturday, April 24."
@@ -38,7 +52,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [kentucky-derby-2027-may-1-post-time-triple-crown-dates, louisville-home-garden-show-2027-hours-tickets-february-26-28, ufl-kickoff-2027-march-26-louisville-lynn-family-field]
+related: [vietnam-tet-holiday-2027-seven-days-off-feb-4-10, kentucky-derby-2027-may-1-post-time-triple-crown-dates, louisville-home-garden-show-2027-hours-tickets-february-26-28]
 draft: false
 assets:
   overlay: false
@@ -46,7 +60,8 @@ assets:
   date: "2027-04-25"
   card: { top: "Pegasus Parade", big: "April 25", bottom: "Sunday, 3 p.m. ET, Broadway" }
   art:
-    kind: timeline
+    palette: 19
+    kind: tiles
     title: "Pegasus Parade April 25"
     dek: "Race weekend runs April 23 to April 25 in Louisville."
     items:

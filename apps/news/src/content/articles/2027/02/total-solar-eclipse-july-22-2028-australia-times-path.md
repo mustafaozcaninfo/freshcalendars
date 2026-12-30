@@ -38,7 +38,7 @@ internalLinks:
     label: "July printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [total-solar-eclipse-august-2-2027-path-times-by-city-travel, next-solar-eclipse-in-the-us-after-2024-alaska-2033-total-2044-2045-dates, next-blood-moon-total-lunar-eclipse-after-2026-dates-us-times-2028-2029]
+related: [full-moon-august-2027-time-by-time-zone, total-solar-eclipse-august-2-2027-path-times-by-city-travel, next-solar-eclipse-in-the-us-after-2024-alaska-2033-total-2044-2045-dates]
 draft: false
 assets:
   noKit: "The sky-night kit is a meteor viewing log that needs saved USNO city data for 2028, which the data file does not hold."

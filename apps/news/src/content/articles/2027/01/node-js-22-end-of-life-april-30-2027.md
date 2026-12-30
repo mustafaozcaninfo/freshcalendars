@@ -21,6 +21,11 @@ assets:
       - ["Oct. 29, 2024", "Active LTS starts"]
       - ["Oct. 21, 2025", "Maintenance starts"]
       - ["April 30, 2027", "End-of-life"]
+hero:
+  src: ../../../../assets/news/node-js-22-end-of-life-april-30-2027/node-js-22-end-of-life-april-30-2027.jpg
+  alt: "Node.js 22 Ends April 30, 2027: a timeline card with April 24, 2024 22.x first released, Oct. 29, 2024 Active LTS starts, Oct. 21, 2025 Maintenance starts"
+  title: "Node.js 22 schedule dates"
+  caption: "Dates from the 22.x row of the Node.js release schedule"
 summary:
   - "The Node.js release schedule lists Friday, April 30, 2027, as the end-of-life date for 22.x, codename Jod."
   - "Maintenance for 22.x started on Oct. 21, 2025, which makes a window of 556 days, or about 18 months."
@@ -44,7 +49,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [windows-11-25h2-home-pro-end-of-support-october-13-2027, windows-server-2016-end-of-support-january-13-2027, chromebook-auto-update-expiration-dates-2027]
+related: [pokemon-go-community-day-dates-2027, windows-11-25h2-home-pro-end-of-support-october-13-2027, windows-server-2016-end-of-support-january-13-2027]
 draft: false
 ---
 

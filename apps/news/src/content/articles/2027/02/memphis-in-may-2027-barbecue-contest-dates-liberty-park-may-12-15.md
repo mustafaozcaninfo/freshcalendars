@@ -81,7 +81,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [charleston-wine-food-festival-2027-march-3-7-dates-tickets, epcot-flower-garden-festival-2027-march-10-may-31-dates]
+related: [chilis-happy-hour-prices-16-oz-beer-3-dollars-monday-friday, charleston-wine-food-festival-2027-march-3-7-dates-tickets, epcot-flower-garden-festival-2027-march-10-may-31-dates]
 draft: false
 ---
 

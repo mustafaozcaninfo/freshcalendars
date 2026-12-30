@@ -86,7 +86,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [when-does-tax-season-start-2027-irs-filing-opening-date, tax-refund-schedule-2027-when-to-expect-your-refund, w2-1099-deadline-2027-february-1-irs-due-dates]
+related: [connecticut-snap-benefit-dates-2027-client-id-calendar, when-does-tax-season-start-2027-irs-filing-opening-date, tax-refund-schedule-2027-when-to-expect-your-refund]
 draft: false
 ---
 

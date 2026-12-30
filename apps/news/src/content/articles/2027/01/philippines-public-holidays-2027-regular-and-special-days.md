@@ -50,7 +50,7 @@ internalLinks:
     label: "December 2027 printable calendar"
   - href: "/when-is/good-friday/"
     label: "When is Good Friday?"
-related: [singapore-public-holidays-2027-dates-in-lieu, hong-kong-general-holidays-2027-gazetted-dates, us-philippines-time-difference-after-november-1-2026-manila-13-hours]
+related: [alberta-statutory-holidays-2027, singapore-public-holidays-2027-dates-in-lieu, hong-kong-general-holidays-2027-gazetted-dates]
 assets:
   overlay: false
   kicker: "Philippines holidays 2027"

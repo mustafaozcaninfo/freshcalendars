@@ -44,7 +44,7 @@ internalLinks:
     label: "When is Good Friday?"
   - href: "/when-is/easter/"
     label: "When is Easter?"
-related: [uk-bank-holidays-2027-dates-england-scotland-northern-ireland, uk-annual-leave-2027-bank-holidays-double-your-days-off, uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28]
+related: [days-between-2027-federal-holidays-table, uk-bank-holidays-2027-dates-england-scotland-northern-ireland, uk-annual-leave-2027-bank-holidays-double-your-days-off]
 assets:
   overlay: false
   kicker: "England and Wales, 2028"

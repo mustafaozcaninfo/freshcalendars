@@ -38,7 +38,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [ohio-opers-pension-payment-dates-2027, calstrs-pay-dates-2027, illinois-trs-pay-dates-2027]
+related: [washington-state-employee-pay-dates-2027, ohio-opers-pension-payment-dates-2027, calstrs-pay-dates-2027]
 draft: false
 assets:
   overlay: false

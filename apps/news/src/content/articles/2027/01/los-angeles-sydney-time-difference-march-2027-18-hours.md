@@ -37,7 +37,7 @@ internalLinks:
     label: "March printable calendar"
   - href: "/april-calendars.html"
     label: "April printable calendar"
-related: [australia-daylight-saving-ends-april-4-2027-which-states, clock-changes-2027-when-does-daylight-saving-time-start-again-march-14, arizona-hawaii-time-difference-march-14-2027]
+related: [chicago-mexico-city-time-difference-march-2027, australia-daylight-saving-ends-april-4-2027-which-states, clock-changes-2027-when-does-daylight-saving-time-start-again-march-14]
 draft: false
 assets:
   noKit: "The clock-change kit draws one clock change with sunrise data; this story is a gap between two cities with two changes."

@@ -43,7 +43,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [minimum-wage-increases-january-1-2027-by-state, national-living-wage-april-2027-13-21-rates-by-age, washington-state-employee-pay-dates-2027]
+related: [irs-ip-pin-2027-online-tool-returns-mid-january, minimum-wage-increases-january-1-2027-by-state, national-living-wage-april-2027-13-21-rates-by-age]
 assets:
   overlay: false
   kicker: "Seattle minimum wage 2027"

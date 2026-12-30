@@ -50,7 +50,7 @@ internalLinks:
     label: "June 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [charleston-wine-food-festival-2027-march-3-7-dates-tickets, jazz-fest-2027-dates-april-22-may-2-lineup-tickets, busch-gardens-tampa-2027-event-dates-food-wine-concerts]
+related: [maine-lobster-festival-2027-august-4-8-dates-rockland, charleston-wine-food-festival-2027-march-3-7-dates-tickets, jazz-fest-2027-dates-april-22-may-2-lineup-tickets]
 assets:
   overlay: false
   kicker: "New Orleans food and wine"

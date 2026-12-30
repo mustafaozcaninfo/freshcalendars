@@ -44,7 +44,7 @@ internalLinks:
     label: "When is Thanksgiving in Canada"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [canada-statutory-holidays-2027-federal-general-holidays, canada-long-weekends-2027-by-province-vacation-planner, labour-day-2027-canada-september-6-whats-open]
+related: [austria-public-holidays-2027-dates, canada-statutory-holidays-2027-federal-general-holidays, canada-long-weekends-2027-by-province-vacation-planner]
 assets:
   overlay: false
   kicker: "Newfoundland and Labrador 2027"

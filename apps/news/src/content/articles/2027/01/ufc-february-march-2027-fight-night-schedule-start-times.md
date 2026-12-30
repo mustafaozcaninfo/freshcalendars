@@ -42,7 +42,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [ufc-schedule-january-2027-ufc-336-toronto-fight-nights, boxing-schedule-january-2027-fight-dates-times, ufc-335-oliveira-lopes-december-12-start-time]
+related: [wwe-february-march-2027-raw-smackdown-dates-times, ufc-schedule-january-2027-ufc-336-toronto-fight-nights, boxing-schedule-january-2027-fight-dates-times]
 assets:
   overlay: false
   kicker: "UFC schedule, February 2027"

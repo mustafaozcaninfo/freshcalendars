@@ -51,10 +51,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related:
-  - child-benefit-christmas-2026-paid-early-24-december
-  - uk-benefit-payment-dates-easter-may-bank-holidays-2027
-  - uk-tax-year-2027-28-key-dates
+related: [vancouver-school-spring-break-2027-dates-vsb, child-benefit-christmas-2026-paid-early-24-december, uk-benefit-payment-dates-easter-may-bank-holidays-2027]
 draft: false
 assets:
   overlay: false

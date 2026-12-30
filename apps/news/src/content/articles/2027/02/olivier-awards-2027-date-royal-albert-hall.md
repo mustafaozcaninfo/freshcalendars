@@ -43,7 +43,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [golden-globes-oscars-2027-dates-nominations-how-to-watch-awards-calendar, grammy-nominations-2027-date-69th-grammys-february-7, royal-variety-performance-2026-date-itv-air-date]
+related: [juno-awards-2027-date-channel-winnipeg-cbc, golden-globes-oscars-2027-dates-nominations-how-to-watch-awards-calendar, grammy-nominations-2027-date-69th-grammys-february-7]
 draft: false
 assets:
   overlay: false

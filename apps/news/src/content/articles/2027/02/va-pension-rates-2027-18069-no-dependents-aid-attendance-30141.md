@@ -6,6 +6,20 @@ publishedAt: "2027-02-02T14:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["va pension rates 2027", "maximum annual pension rate 2027", "veterans pension 2027", "va pension aid and attendance 2027", "va pension net worth limit"]
+hero:
+  src: ../../../../assets/news/va-pension-rates-2027-18069-no-dependents-aid-attendance-30141/va-pension-rates-2027-18069-no-dependents-aid-attendance-30141.jpg
+  alt: "VA pension 2027: $18,069 a year: tiles reading No dependents $18,069, Housebound $22,081, Aid and Attendance $30,141, Net worth limit $169,593"
+  title: "VA pension, from Dec. 1, 2026"
+  caption: "Yearly maximum with no dependents, from Dec. 1, 2026"
+downloads:
+  - group: "VA Pension Rates 2027 (PDF) printables"
+    title: "VA Pension Rates 2027 (PDF)"
+    description: "Printable 2027 VA pension rates for Veterans with no dependents or 1 dependent, from the Department of Veterans Affairs."
+    preview: ../../../../assets/news/va-pension-rates-2027/va-pension-rates-2027.png
+    alt: "Printable table of 2027 VA pension rates with no dependents and 1 dependent, including Housebound and Aid and Attendance"
+    pdf: "/news/downloads/va-pension-rates-2027/va-pension-rates-2027.pdf"
+    png: "/news/downloads/va-pension-rates-2027/va-pension-rates-2027.png"
+    pages: 1
 summary:
   - "The Department of Veterans Affairs (VA) lists a yearly maximum of $18,069 for a Veteran with no dependents and $23,662 with 1 dependent."
   - "With Aid and Attendance, the maximum is $30,141 with no dependents and $35,730 with 1 dependent."
@@ -29,7 +43,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [va-disability-rates-2027-chart-100-percent-4080, va-disability-payment-dates-2026-2027-november-payment-october-30, social-security-cola-2027-3-6-percent-payment-dates]
+related: [oregon-pers-pension-payment-dates-2027, va-disability-rates-2027-chart-100-percent-4080, va-disability-payment-dates-2026-2027-november-payment-october-30]
 draft: false
 assets:
   overlay: false

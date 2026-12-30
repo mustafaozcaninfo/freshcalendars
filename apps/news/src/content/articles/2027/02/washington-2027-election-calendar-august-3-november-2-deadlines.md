@@ -43,7 +43,7 @@ internalLinks:
     label: "November printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [texas-election-calendar-2027-may-1-november-2-deadlines, new-jersey-2027-election-dates-primary-june-8-general-november-2, virginia-house-of-delegates-2027-election-dates-november-2]
+related: [northern-ireland-assembly-election-2027-date-polling-hours, texas-election-calendar-2027-may-1-november-2-deadlines, new-jersey-2027-election-dates-primary-june-8-general-november-2]
 draft: false
 assets:
   overlay: false

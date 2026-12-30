@@ -50,7 +50,7 @@ internalLinks:
     label: "Printable weekly calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [ford-holiday-river-parade-2026-san-antonio-november-27-tickets, galveston-mardi-gras-2027-parade-dates-times-january-29-february-9, sxsw-2027-dates-march-15-21-austin-festival-schedule]
+related: [virginia-state-holidays-2027, ford-holiday-river-parade-2026-san-antonio-november-27-tickets, galveston-mardi-gras-2027-parade-dates-times-january-29-february-9]
 assets:
   overlay: false
   kicker: "Fiesta San Antonio 2027"

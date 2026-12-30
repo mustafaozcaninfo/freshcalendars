@@ -42,7 +42,7 @@ internalLinks:
     label: "July 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [save-plan-deadline-2027-switch-repayment-plan-rap, fafsa-2027-28-open-now-deadlines-tax-year, lifelong-learning-entitlement-applications-open-january-2027-courses]
+related: [defaulted-student-loan-rehabilitation-changes-july-1-2027, save-plan-deadline-2027-switch-repayment-plan-rap, fafsa-2027-28-open-now-deadlines-tax-year]
 draft: false
 assets:
   overlay: false

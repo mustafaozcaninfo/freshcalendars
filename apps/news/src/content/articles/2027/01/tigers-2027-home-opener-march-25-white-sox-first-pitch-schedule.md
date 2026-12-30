@@ -44,7 +44,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [mlb-opening-day-2027-date-march-25-spring-training-all-star, mlb-offseason-2026-key-dates-free-agency-awards-cba, detroit-red-wings-schedule-january-2027-game-times-tv-printable]
+related: [royals-2027-home-opener-march-25-twins-first-pitch-schedule, mlb-opening-day-2027-date-march-25-spring-training-all-star, mlb-offseason-2026-key-dates-free-agency-awards-cba]
 assets:
   overlay: false
   kicker: "Detroit Tigers, 2027 opener"

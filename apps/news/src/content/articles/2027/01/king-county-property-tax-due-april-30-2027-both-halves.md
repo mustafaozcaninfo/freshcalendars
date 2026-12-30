@@ -6,6 +6,20 @@ publishedAt: "2027-01-24T09:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["king county property tax due dates 2027", "king county property tax due april 30 2027", "king county second half property tax", "king county property tax late charges"]
+hero:
+  src: ../../../../assets/news/king-county-property-tax-due-april-30-2027-both-halves/king-county-property-tax-due-april-30-2027-both-halves.jpg
+  alt: "First half due April 30, 2027: a timeline card with April 30 First half due, May 1 Full year delinquent, Oct. 31 Second half, a Sunday"
+  title: "King County property tax 2027"
+  caption: "The second-half date, Oct. 31, is a Sunday in 2027."
+downloads:
+  - group: "King County Property Tax Due Dates 2027 printables"
+    title: "King County Property Tax Due Dates 2027"
+    description: "One-page King County property tax date sheet for 2027 with the first-half and second-half due dates and the late dates."
+    preview: ../../../../assets/news/king-county-property-tax-2027/king-county-property-tax-due-dates-2027.png
+    alt: "Printable King County property tax 2027 date sheet listing April 30, May 1, Oct. 31 and Nov. 1"
+    pdf: "/news/downloads/king-county-property-tax-2027/king-county-property-tax-due-dates-2027.pdf"
+    png: "/news/downloads/king-county-property-tax-2027/king-county-property-tax-due-dates-2027.png"
+    pages: 1
 summary:
   - "King County Treasury Operations says first-half property tax is due April 30 of each year, which is Friday, April 30, 2027."
   - "The second half is due Oct. 31, a Sunday in 2027, and the county's weekend rule points to Monday, Nov. 1, 2027, by our computation."
@@ -28,7 +42,7 @@ internalLinks:
     label: "October 2027 printable calendar"
   - href: "/november-calendars.html"
     label: "November 2027 printable calendar"
-related: [maricopa-county-property-tax-due-march-1-2027, san-diego-county-property-tax-due-february-1-2027, tax-calendar-2027-irs-deadlines]
+related: [texas-snap-benefit-dates-2027-edg-number-calendar, maricopa-county-property-tax-due-march-1-2027, san-diego-county-property-tax-due-february-1-2027]
 draft: false
 assets:
   overlay: false

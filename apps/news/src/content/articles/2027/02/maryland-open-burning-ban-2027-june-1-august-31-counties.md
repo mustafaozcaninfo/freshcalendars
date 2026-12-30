@@ -81,7 +81,7 @@ internalLinks:
     label: "June printable calendar"
   - href: "/august-calendars.html"
     label: "August printable calendar"
-related: [maryland-general-assembly-2027-session-january-13-april-12]
+related: [chicago-beach-lifeguard-jobs-2027-pay-age-season, maryland-general-assembly-2027-session-january-13-april-12]
 draft: false
 ---
 

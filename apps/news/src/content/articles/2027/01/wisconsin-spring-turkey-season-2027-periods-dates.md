@@ -6,6 +6,20 @@ publishedAt: "2027-01-22T12:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["wisconsin spring turkey season 2027 dates", "wisconsin turkey season 2027", "wisconsin youth turkey hunt 2027", "wisconsin turkey periods 2027"]
+downloads:
+  - group: "Wisconsin Spring Turkey Season Dates 2027 printables"
+    title: "Wisconsin Spring Turkey Season Dates 2027"
+    description: "One-page list of Wisconsin's 2027 youth turkey hunt and spring turkey Periods A through F."
+    preview: ../../../../assets/news/wisconsin-turkey-season-2027/wisconsin-spring-turkey-season-dates-2027.png
+    alt: "Printable Wisconsin spring turkey season dates for 2027, from the April 17-18 youth hunt to Period F"
+    pdf: "/news/downloads/wisconsin-turkey-season-2027/wisconsin-spring-turkey-season-dates-2027.pdf"
+    png: "/news/downloads/wisconsin-turkey-season-2027/wisconsin-spring-turkey-season-dates-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/wisconsin-spring-turkey-season-2027-periods-dates/wisconsin-spring-turkey-season-2027-periods-dates.jpg
+  alt: "Youth turkey hunt April 17-18: tiles reading April 17-18 Youth hunt, April 21 Period A opens, May 26 Period F opens, June 1 Period F ends"
+  title: "Wisconsin turkey season 2027"
+  caption: "Six seven-day spring periods follow, April 21 to June 1"
 summary:
   - "Wisconsin's 2027 youth turkey hunt is Saturday and Sunday, April 17-18, per the Department of Natural Resources."
   - "Six spring periods, A through F, run from Wednesday, April 21, to Tuesday, June 1."
@@ -31,7 +45,7 @@ internalLinks:
     label: "May printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [missouri-spring-turkey-season-2027-april-19-may-9, ohio-spring-turkey-season-2027-zone-dates, tennessee-spring-turkey-season-2027-april-3-may-16]
+related: [census-economic-release-dates-2027-calendar, missouri-spring-turkey-season-2027-april-19-may-9, ohio-spring-turkey-season-2027-zone-dates]
 draft: false
 assets:
   overlay: false
@@ -39,7 +53,8 @@ assets:
   date: "2027-04-17"
   card: { top: "Wisconsin youth turkey hunt", big: "April 17-18", bottom: "Period A opens April 21" }
   art:
-    kind: timeline
+    palette: 19
+    kind: tiles
     title: "Youth turkey hunt April 17-18"
     dek: "Six seven-day spring periods follow, April 21 to June 1"
     items:

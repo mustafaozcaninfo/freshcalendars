@@ -49,7 +49,7 @@ internalLinks:
     label: "August printable calendar"
   - href: "/december-calendars.html"
     label: "December printable calendar"
-related: [penn-state-fall-2027-academic-calendar-first-day-august-23, asu-fall-2027-academic-calendar-first-day-august-19, ohio-state-autumn-2027-academic-calendar-first-day-august-24]
+related: [fresno-unified-calendar-2027-28-first-day-august-16, penn-state-fall-2027-academic-calendar-first-day-august-23, asu-fall-2027-academic-calendar-first-day-august-19]
 assets:
   overlay: false
   kicker: "Clemson fall 2027 calendar"

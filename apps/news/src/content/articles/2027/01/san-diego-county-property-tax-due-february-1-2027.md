@@ -39,7 +39,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/april-calendars.html"
     label: "April 2027 printable calendar"
-related: [orange-county-ca-property-tax-second-installment-2027-february-1, california-property-tax-december-10-2026-by-county, la-county-property-tax-due-dates-2026-27-december-10]
+related: [washington-rent-cap-2027-10-percent, orange-county-ca-property-tax-second-installment-2027-february-1, california-property-tax-december-10-2026-by-county]
 draft: false
 assets:
   overlay: false

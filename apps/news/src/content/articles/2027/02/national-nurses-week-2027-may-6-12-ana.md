@@ -78,7 +78,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [nurse-practitioner-week-2026-november-8-14-aanp-events, may-2027-important-dates-holidays-days-until, mothers-day-2027-may-9-memorial-day-2027-may-31-long-weekend]
+related: [anzac-day-2027-public-holiday-by-state, nurse-practitioner-week-2026-november-8-14-aanp-events, may-2027-important-dates-holidays-days-until]
 draft: false
 ---
 

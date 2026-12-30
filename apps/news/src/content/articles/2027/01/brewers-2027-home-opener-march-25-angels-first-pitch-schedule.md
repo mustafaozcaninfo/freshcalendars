@@ -43,7 +43,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [mlb-opening-day-2027-date-march-25-spring-training-all-star, mlb-offseason-2026-key-dates-free-agency-awards-cba, brewers-world-series-parade-2026-friday-october-30-time-route-rally]
+related: [miami-open-2027, mlb-opening-day-2027-date-march-25-spring-training-all-star, mlb-offseason-2026-key-dates-free-agency-awards-cba]
 draft: false
 assets:
   overlay: false

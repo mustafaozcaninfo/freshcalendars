@@ -41,7 +41,7 @@ internalLinks:
     label: "January printable calendars"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [washington-state-parks-discover-pass-free-days-2027, ontario-parks-2027-operating-dates-camping-season, wisconsin-spring-2027-dates-recess-exams-commencement]
+related: [georgia-vegetable-planting-calendar-uga-extension-spring-fall, washington-state-parks-discover-pass-free-days-2027, ontario-parks-2027-operating-dates-camping-season]
 draft: false
 assets:
   overlay: false

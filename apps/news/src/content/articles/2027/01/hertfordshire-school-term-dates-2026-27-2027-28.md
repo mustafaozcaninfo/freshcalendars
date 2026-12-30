@@ -51,7 +51,7 @@ internalLinks:
     label: "February printable calendars"
   - href: "/october-calendars.html"
     label: "October printable calendars"
-related: [uk-school-term-dates-2026-27-2027-28-half-term-easter-holidays, uk-school-christmas-holidays-2026-break-up-dates-by-council, liverpool-school-term-dates-2026-27-2027-28]
+related: [devon-school-term-dates-2026-27-2027-28, uk-school-term-dates-2026-27-2027-28-half-term-easter-holidays, uk-school-christmas-holidays-2026-break-up-dates-by-council]
 draft: false
 assets:
   overlay: false

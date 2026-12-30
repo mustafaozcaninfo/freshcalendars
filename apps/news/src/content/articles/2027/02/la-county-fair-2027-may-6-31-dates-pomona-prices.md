@@ -82,7 +82,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [state-fair-dates-2027-florida-ohio-new-york, minnesota-state-fair-2027-aug-26-sept-6-dates-hours, mothers-day-2027-may-9-memorial-day-2027-may-31-long-weekend]
+related: [georgia-summer-burn-ban-2027-may-1-september-30-54-counties, state-fair-dates-2027-florida-ohio-new-york, minnesota-state-fair-2027-aug-26-sept-6-dates-hours]
 draft: false
 ---
 

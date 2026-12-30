@@ -60,7 +60,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [new-york-boat-show-2027-dates-hours-javits-tickets, ny-auto-show-2027-dates-hours-javits-center-tickets, ces-2027-dates-keynotes-las-vegas]
+related: [portland-farmers-market-2027-season-dates-hours, new-york-boat-show-2027-dates-hours-javits-tickets, ny-auto-show-2027-dates-hours-javits-center-tickets]
 hero:
   src: ../../../../assets/news/toy-fair-new-york-2027-dates-javits-center-february-20-23/toy-fair-new-york-2027-dates-javits-center-february-20-23.jpg
   alt: "Toy Fair 2027: Feb. 20-23: a ring around 4 show days, Feb. 20-23, 2027"

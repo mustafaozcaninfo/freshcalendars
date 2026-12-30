@@ -77,7 +77,7 @@ internalLinks:
     label: "April printable calendar"
   - href: "/june-calendars.html"
     label: "June printable calendar"
-related: [national-park-free-days-2027, ebt-snap-discounts-2026-amazon-prime-access-walmart-plus-assist-museums, chicago-restaurant-week-2027-january-22-february-7-prices]
+related: [wisconsin-spring-turkey-season-2027-periods-dates, national-park-free-days-2027, ebt-snap-discounts-2026-amazon-prime-access-walmart-plus-assist-museums]
 draft: false
 ---
 

@@ -44,7 +44,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [mlb-opening-day-2027-date-march-25-spring-training-all-star, mlb-offseason-2026-key-dates-free-agency-awards-cba]
+related: [keeneland-spring-meet-2027-april-2-23-post-time-tickets, mlb-opening-day-2027-date-march-25-spring-training-all-star, mlb-offseason-2026-key-dates-free-agency-awards-cba]
 assets:
   overlay: false
   kicker: "Twins home opener 2027"

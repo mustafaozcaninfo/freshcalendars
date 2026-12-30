@@ -82,7 +82,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [buffalo-wild-wings-gift-card-deal-2026-10-bonus-through-december-31, chipotle-bogo-november-25-2026-back-home-thanksgiving-eve, chilis-gift-card-deal-2026-10-bonus-card-through-december-31]
+related: [new-orleans-wine-food-experience-2027-june-9-13-grand-tasting-tickets, buffalo-wild-wings-gift-card-deal-2026-10-bonus-through-december-31, chipotle-bogo-november-25-2026-back-home-thanksgiving-eve]
 draft: false
 ---
 

@@ -41,7 +41,7 @@ internalLinks:
     label: "August printable calendar"
   - href: "/march-calendars.html"
     label: "March printable calendar"
-related: [school-calendar-2027-28-approval-tracker, hillsborough-county-schools-calendar-2027-28-first-day-august-10, lee-county-schools-calendar-2027-28-first-day-august-10]
+related: [tucson-unified-calendar-2027-28-first-day-august-5, school-calendar-2027-28-approval-tracker, hillsborough-county-schools-calendar-2027-28-first-day-august-10]
 assets:
   overlay: false
   kicker: "Pinellas schools 2027-28"

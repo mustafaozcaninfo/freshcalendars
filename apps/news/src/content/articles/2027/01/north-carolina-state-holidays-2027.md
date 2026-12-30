@@ -6,6 +6,20 @@ publishedAt: "2027-01-31T13:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["north carolina state holidays 2027", "nc state holidays 2027", "north carolina holiday schedule 2027", "nc christmas holiday 2027"]
+hero:
+  src: ../../../../assets/news/north-carolina-state-holidays-2027/north-carolina-state-holidays-2027.jpg
+  alt: "NC holidays: 3 for Christmas: tiles reading Christmas Dec. 23, 24 and 27, Thanksgiving Nov. 25 and 26, Veterans Day Nov. 11, 2027 dates 12"
+  title: "North Carolina holidays 2027"
+  caption: "Dec. 23, 24 and 27 are on the state's 2027 holiday schedule."
+downloads:
+  - group: "North Carolina State Holidays 2027 printables"
+    title: "North Carolina State Holidays 2027"
+    description: "Printable list of the 2027 North Carolina state holidays, with all 12 dates from New Year's Day to the three Christmas days."
+    preview: ../../../../assets/news/north-carolina-state-holidays-2027/north-carolina-state-holidays-2027.png
+    alt: "Printable North Carolina state holidays 2027 list with holiday names and dates"
+    pdf: "/news/downloads/north-carolina-state-holidays-2027/north-carolina-state-holidays-2027.pdf"
+    png: "/news/downloads/north-carolina-state-holidays-2027/north-carolina-state-holidays-2027.png"
+    pages: 1
 summary:
   - "The North Carolina Office of State Human Resources lists nine holidays on 12 dates for 2027, starting Friday, Jan. 1."
   - "Christmas takes three dates: Thursday, Dec. 23, Friday, Dec. 24 and Monday, Dec. 27."
@@ -27,7 +41,7 @@ internalLinks:
     label: "When is Thanksgiving"
   - href: "/when-is/good-friday/"
     label: "When is Good Friday"
-related: [federal-holidays-2027-observed-dates-list, alabama-state-holidays-2027, new-york-state-holidays-2027]
+related: [missouri-state-holidays-2027, federal-holidays-2027-observed-dates-list, alabama-state-holidays-2027]
 assets:
   overlay: false
   kicker: "North Carolina holidays 2027"

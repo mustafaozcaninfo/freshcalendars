@@ -74,7 +74,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/february-calendars.html"
     label: "February 2027 printable calendar"
-related: [video-game-release-dates-2027-calendar, stellar-blade-switch-2-release-time-november-5, nintendo-black-friday-2026-deals-switch-2-bundle-dates]
+related: [nvidia-gtc-2027-dates-san-jose-pass-prices, video-game-release-dates-2027-calendar, stellar-blade-switch-2-release-time-november-5]
 draft: false
 ---
 

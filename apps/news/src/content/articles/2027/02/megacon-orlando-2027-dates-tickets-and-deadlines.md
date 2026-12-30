@@ -39,7 +39,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [dragon-con-2027-dates-atlanta, comic-con-2027-badges-sold-out-july-22-25-dates, edc-las-vegas-2027-dates-may-14-16-21-23]
+related: [bridgerton-season-5-may-13-2027-netflix-release-date, dragon-con-2027-dates-atlanta, comic-con-2027-badges-sold-out-july-22-25-dates]
 draft: false
 assets:
   overlay: false

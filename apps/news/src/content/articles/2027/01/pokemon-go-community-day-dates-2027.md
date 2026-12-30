@@ -70,7 +70,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [pokemon-go-january-2027-events-calendar-every-date-and-time, pokemon-go-december-2026-events-calendar-community-day-dec-12-13, pokemon-go-november-2026-events-calendar-community-day-pawniard]
+related: [injustice-3-release-date-april-27-2027-premium-price, pokemon-go-january-2027-events-calendar-every-date-and-time, pokemon-go-december-2026-events-calendar-community-day-dec-12-13]
 draft: false
 ---
 

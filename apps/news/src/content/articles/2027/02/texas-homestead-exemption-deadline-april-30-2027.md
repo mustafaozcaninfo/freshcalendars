@@ -44,7 +44,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/may-calendars.html"
     label: "May 2027 printable calendar"
-related: [harris-county-property-tax-due-january-31-2027, georgia-homestead-exemption-deadline-april-1-2027, maricopa-county-property-tax-due-march-1-2027]
+related: [ira-contribution-deadline-april-15-2027, harris-county-property-tax-due-january-31-2027, georgia-homestead-exemption-deadline-april-1-2027]
 draft: false
 assets:
   overlay: false

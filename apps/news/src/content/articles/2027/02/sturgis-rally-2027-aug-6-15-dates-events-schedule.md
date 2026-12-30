@@ -6,6 +6,20 @@ publishedAt: "2027-02-07T08:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["sturgis rally 2027 dates", "sturgis rally 2027", "sturgis rally 2027 schedule"]
+downloads:
+  - group: "Sturgis Rally 2027 Day Planner printables"
+    title: "Sturgis Rally 2027 Day Planner, Aug. 6-15"
+    description: "One-page Sturgis Rally 2027 day planner with a write-in line for each date from Aug. 6 to Aug. 15."
+    preview: ../../../../assets/news/sturgis-rally-2027/sturgis-rally-2027-day-planner.png
+    alt: "Printable Sturgis Rally 2027 day planner with write-in lines for Aug. 6 through Aug. 15"
+    pdf: "/news/downloads/sturgis-rally-2027/sturgis-rally-2027-day-planner.pdf"
+    png: "/news/downloads/sturgis-rally-2027/sturgis-rally-2027-day-planner.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/sturgis-rally-2027-aug-6-15-dates-events-schedule/sturgis-rally-2027-aug-6-15-dates-events-schedule.jpg
+  alt: "Sturgis Rally: Aug. 6-15: tiles reading Aug. 6 Opening Friday, Aug. 7-8 First weekend, Aug. 14-15 Second weekend"
+  title: "Sturgis Rally 2027"
+  caption: "The 87th Rally runs 10 days in Sturgis, South Dakota."
 summary:
   - "The official Rally site lists the 87th Sturgis Motorcycle Rally for Aug. 6 to 15, 2027, in Sturgis, South Dakota."
   - "By our computation, the 10 days run from Friday, Aug. 6, through Sunday, Aug. 15, and include two full weekends."
@@ -30,14 +44,15 @@ internalLinks:
     label: "August 2027 printable calendar"
   - href: "/holidays/"
     label: "US holidays calendar"
-related: [august-2027-important-dates-holidays-days-until, calgary-stampede-2027-dates-parade-july-9-18, minnesota-state-fair-2027-aug-26-sept-6-dates-hours]
+related: [maryland-open-burning-ban-2027-june-1-august-31-counties, august-2027-important-dates-holidays-days-until, calgary-stampede-2027-dates-parade-july-9-18]
 assets:
   overlay: false
   kicker: "Sturgis Rally 2027"
   date: "2027-08-06"
   card: { top: "87th Rally starts", big: "Aug. 6", bottom: "Friday, 2027" }
   art:
-    kind: timeline
+    palette: 9
+    kind: tiles
     title: "Sturgis Rally: Aug. 6-15"
     dek: "The 87th Rally runs 10 days in Sturgis, South Dakota."
     items:

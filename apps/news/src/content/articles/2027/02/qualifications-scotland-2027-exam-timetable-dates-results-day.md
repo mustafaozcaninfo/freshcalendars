@@ -46,7 +46,7 @@ internalLinks:
     label: "April printable calendars"
   - href: "/may-calendars.html"
     label: "May printable calendars"
-related: [uk-school-term-dates-2026-27-2027-28-half-term-easter-holidays, uk-bank-holidays-2027-dates-england-scotland-northern-ireland, ap-exam-schedule-2027-dates-times-registration-deadline]
+related: [pennsylvania-pssa-2027-test-dates-april-may, uk-school-term-dates-2026-27-2027-28-half-term-easter-holidays, uk-bank-holidays-2027-dates-england-scotland-northern-ireland]
 draft: false
 assets:
   overlay: false

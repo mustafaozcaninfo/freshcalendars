@@ -43,7 +43,7 @@ internalLinks:
     label: "August 2027 printable calendar"
   - href: "/november-calendars.html"
     label: "November printable calendar"
-related: [minnesota-legislature-2027-session-january-12-adjournment-may-17, minnesota-ballot-2026-senate-governor-candidates-school-fund-amendment, minnesota-state-fair-2027-aug-26-sept-6-dates-hours]
+related: [washington-2027-election-calendar-august-3-november-2-deadlines, minnesota-legislature-2027-session-january-12-adjournment-may-17, minnesota-ballot-2026-senate-governor-candidates-school-fund-amendment]
 draft: false
 assets:
   overlay: false

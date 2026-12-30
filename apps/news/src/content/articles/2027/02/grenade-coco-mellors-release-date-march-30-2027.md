@@ -62,7 +62,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/april-calendars.html"
     label: "April 2027 printable calendar"
-related: [2027-movies-release-dates-calendar, barnes-noble-black-friday-2026-50-percent-off-biggest-books, childrens-book-week-november-2026-november-9-15]
+related: [kennedy-netflix-series-march-25-2027-release-date-episodes, 2027-movies-release-dates-calendar, barnes-noble-black-friday-2026-50-percent-off-biggest-books]
 draft: false
 ---
 

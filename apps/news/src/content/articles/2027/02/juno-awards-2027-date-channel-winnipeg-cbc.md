@@ -75,7 +75,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [golden-globes-oscars-2027-dates-nominations-how-to-watch-awards-calendar, grammy-nominations-2027-date-69th-grammys-february-7, latin-grammys-2026-date-las-vegas-how-to-watch]
+related: [harry-styles-together-together-tour-2027-dates-tickets, golden-globes-oscars-2027-dates-nominations-how-to-watch-awards-calendar, grammy-nominations-2027-date-69th-grammys-february-7]
 draft: false
 ---
 

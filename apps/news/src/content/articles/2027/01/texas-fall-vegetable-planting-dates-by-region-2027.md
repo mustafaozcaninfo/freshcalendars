@@ -40,7 +40,7 @@ internalLinks:
     label: "August 2027 printable calendar"
   - href: "/september-calendars.html"
     label: "September 2027 printable calendar"
-related: [louisville-home-garden-show-2027-hours-tickets-february-26-28, northwest-flower-garden-festival-2027-dates-tickets-seattle, philadelphia-flower-show-2027-dates-hours-tickets]
+related: [griffin-museum-science-industry-illinois-free-days-2027-dates, louisville-home-garden-show-2027-hours-tickets-february-26-28, northwest-flower-garden-festival-2027-dates-tickets-seattle]
 draft: false
 assets:
   overlay: false

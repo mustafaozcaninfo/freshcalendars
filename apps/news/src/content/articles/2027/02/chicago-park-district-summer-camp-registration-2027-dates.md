@@ -43,7 +43,7 @@ internalLinks:
     label: "June 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [chicago-public-schools-calendar-2027-28-first-day-august-23, chicago-public-schools-calendar-2026-27-breaks]
+related: [wisconsin-statewide-tornado-drill-2027-april-15-dates, chicago-public-schools-calendar-2027-28-first-day-august-23, chicago-public-schools-calendar-2026-27-breaks]
 draft: false
 assets:
   overlay: false

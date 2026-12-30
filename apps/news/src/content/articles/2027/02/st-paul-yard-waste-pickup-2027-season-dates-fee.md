@@ -40,7 +40,7 @@ internalLinks:
     label: "April printable calendars"
   - href: "/november-calendars.html"
     label: "November printable calendars"
-related: [christmas-tree-recycling-2027-by-city, saint-paul-public-schools-calendar-2026-27, america-recycles-day-2026-november-15]
+related: [delta-boston-reykjavik-nonstop-april-12-2027, christmas-tree-recycling-2027-by-city, saint-paul-public-schools-calendar-2026-27]
 draft: false
 assets:
   overlay: false

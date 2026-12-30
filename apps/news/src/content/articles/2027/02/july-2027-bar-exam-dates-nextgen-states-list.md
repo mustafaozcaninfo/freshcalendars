@@ -6,6 +6,20 @@ publishedAt: "2027-02-06T08:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["july 2027 bar exam dates", "july 2027 bar exam dates by state", "nextgen bar exam states july 2027", "minnesota bar exam july 2027 deadline"]
+hero:
+  src: ../../../../assets/news/july-2027-bar-exam-dates-nextgen-states-list/july-2027-bar-exam-dates-nextgen-states-list.jpg
+  alt: "Bar exam July 27-28, 2027: a timeline card with March 1 Timely filing, Minn., April 1 Late filing, Minn., May 1 After February exam, July 27-28 Bar exam"
+  title: "Bar exam · July 27-28, 2027"
+  caption: "Minnesota's timely filing deadline is Monday, March 1, 2027."
+downloads:
+  - group: "July 2027 Bar Exam Dates and Minnesota Deadlines printables"
+    title: "July 2027 Bar Exam Dates and Minnesota Deadlines"
+    description: "A one-page sheet of Minnesota's July 2027 bar exam filing deadlines and the July 27-28 exam days, with days before the exam."
+    preview: ../../../../assets/news/july-2027-bar-exam/july-2027-bar-exam-minnesota-deadlines.png
+    alt: "Printable grid of July 2027 bar exam dates and Minnesota filing deadlines in date order"
+    pdf: "/news/downloads/july-2027-bar-exam/july-2027-bar-exam-minnesota-deadlines.pdf"
+    png: "/news/downloads/july-2027-bar-exam/july-2027-bar-exam-minnesota-deadlines.png"
+    pages: 1
 summary:
   - "The National Conference of Bar Examiners (NCBE) lists July 27-28, 2027, a Tuesday and Wednesday, for both the Uniform Bar Exam (UBE) and the NextGen UBE."
   - "NCBE's NextGen page names 12 states under July 2027, from Arizona to Wyoming."
@@ -37,7 +51,7 @@ internalLinks:
     label: "2027 printable yearly calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [february-2027-bar-exam-dates-application-deadlines-by-state, lsat-test-dates-2026-27-registration-deadlines, cpa-exam-score-release-dates-2026-2027]
+related: [pennsylvania-keystone-exams-2027-dates, february-2027-bar-exam-dates-application-deadlines-by-state, lsat-test-dates-2026-27-registration-deadlines]
 draft: false
 assets:
   overlay: false

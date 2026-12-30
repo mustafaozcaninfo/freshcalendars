@@ -80,7 +80,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/may-calendars.html"
     label: "May 2027 printable calendar"
-related: [epcot-flower-garden-festival-2027-march-10-may-31-dates, northwest-flower-garden-festival-2027-dates-tickets-seattle, cherry-blossom-festival-2027-centennial-dates-peak-bloom]
+related: [palm-beach-international-boat-show-2027-dates-hours-tickets, epcot-flower-garden-festival-2027-march-10-may-31-dates, northwest-flower-garden-festival-2027-dates-tickets-seattle]
 draft: false
 ---
 

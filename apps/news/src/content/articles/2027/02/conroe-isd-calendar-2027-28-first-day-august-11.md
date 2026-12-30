@@ -48,7 +48,7 @@ internalLinks:
     label: "August printable calendar"
   - href: "/march-calendars.html"
     label: "March printable calendar"
-related: [cypress-fairbanks-isd-calendar-2027-28-first-day-august-11, austin-isd-calendar-2027-28-first-day-august-12, keller-isd-calendar-2027-28-first-day-august-18]
+related: [pinellas-county-schools-calendar-2027-28-first-day-august-10, cypress-fairbanks-isd-calendar-2027-28-first-day-august-11, austin-isd-calendar-2027-28-first-day-august-12]
 assets:
   overlay: false
   kicker: "Conroe ISD 2027-28"

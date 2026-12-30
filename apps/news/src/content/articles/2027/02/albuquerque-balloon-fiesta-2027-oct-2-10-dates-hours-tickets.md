@@ -6,6 +6,20 @@ publishedAt: "2027-02-09T07:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["albuquerque balloon fiesta 2027 dates", "balloon fiesta 2027 tickets", "albuquerque balloon fiesta 2027", "balloon fiesta 2027"]
+hero:
+  src: ../../../../assets/news/albuquerque-balloon-fiesta-2027-oct-2-10-dates-hours-tickets/albuquerque-balloon-fiesta-2027-oct-2-10-dates-hours-tickets.jpg
+  alt: "Balloon Fiesta: Oct. 2-10: tiles reading 2027 dates Oct. 2-10, Edition 55th Fiesta, Mornings end About 10 a.m., Length 9 days"
+  title: "Balloon Fiesta 2027"
+  caption: "The 55th Fiesta opens Saturday, Oct. 2, 2027."
+downloads:
+  - group: "Albuquerque Balloon Fiesta 2027 Planner printables"
+    title: "Albuquerque Balloon Fiesta 2027 Planner: Oct. 2-10"
+    description: "A one-page planner for the 2027 Albuquerque Balloon Fiesta with all 9 days, Oct. 2-10, and write-in lines for times, price and parking."
+    preview: ../../../../assets/news/albuquerque-balloon-fiesta-2027/albuquerque-balloon-fiesta-planner-2027.png
+    alt: "Printable Albuquerque Balloon Fiesta 2027 planner with tick boxes for Oct. 2-10 and write-in lines"
+    pdf: "/news/downloads/albuquerque-balloon-fiesta-2027/albuquerque-balloon-fiesta-planner-2027.pdf"
+    png: "/news/downloads/albuquerque-balloon-fiesta-2027/albuquerque-balloon-fiesta-planner-2027.png"
+    pages: 1
 summary:
   - "The 55th ExxonMobil Albuquerque International Balloon Fiesta is Oct. 2-10, 2027."
   - "The run is 9 days, from Saturday, Oct. 2, through Sunday, Oct. 10."
@@ -30,7 +44,7 @@ internalLinks:
     label: "October printable calendars"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [calgary-stampede-2027-dates-parade-july-9-18, fiesta-san-antonio-2027-april-15-25-dates-fiesta-fiesta-schedule, october-2027-important-dates-holidays-days-until]
+related: [airventure-oshkosh-2027-dates-ticket-prices, calgary-stampede-2027-dates-parade-july-9-18, fiesta-san-antonio-2027-april-15-25-dates-fiesta-fiesta-schedule]
 draft: false
 assets:
   overlay: false

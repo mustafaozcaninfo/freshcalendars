@@ -48,7 +48,7 @@ internalLinks:
     label: "June 2027 printable calendar"
   - href: "/may-calendars.html"
     label: "May 2027 printable calendar"
-related: [kentucky-derby-2027-may-1-post-time-triple-crown-dates, grand-national-2027-race-times-all-three-days-aintree, melbourne-cup-2026-time-us-uk-derby-day-oaks-carnival-schedule]
+related: [hay-festival-2027-dates-free-entry-ticket-prices, kentucky-derby-2027-may-1-post-time-triple-crown-dates, grand-national-2027-race-times-all-three-days-aintree]
 assets:
   overlay: false
   kicker: "Epsom Derby Festival 2027"

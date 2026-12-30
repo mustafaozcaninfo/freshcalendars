@@ -46,7 +46,7 @@ internalLinks:
     label: "September 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [lunar-new-year-2027-year-of-the-goat, chinese-lunar-calendar-2027-months-no-leap-month, lunar-new-year-parades-2027-san-francisco-new-york-los-angeles]
+related: [new-brunswick-statutory-holidays-2027, lunar-new-year-2027-year-of-the-goat, chinese-lunar-calendar-2027-months-no-leap-month]
 assets:
   overlay: false
   kicker: "Vietnam Tet 2027, Feb. 4 to 10"

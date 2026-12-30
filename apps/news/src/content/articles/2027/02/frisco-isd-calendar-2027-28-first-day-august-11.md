@@ -51,7 +51,7 @@ internalLinks:
     label: "August printable calendars"
   - href: "/march-calendars.html"
     label: "March printable calendars"
-related: [richardson-isd-calendar-2027-28-first-day-august-11, cypress-fairbanks-isd-calendar-2027-28-first-day-august-11, keller-isd-calendar-2027-28-first-day-august-18]
+related: [conroe-isd-calendar-2027-28-first-day-august-11, richardson-isd-calendar-2027-28-first-day-august-11, cypress-fairbanks-isd-calendar-2027-28-first-day-august-11]
 assets:
   overlay: false
   kicker: "Frisco ISD 2027-28"

@@ -43,7 +43,7 @@ internalLinks:
     label: "June 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [lpga-schedule-2027-33-events-five-majors, us-open-golf-2027, pga-championship-2027]
+related: [grandmas-marathon-2027-june-19-entry-fees-registration, lpga-schedule-2027-33-events-five-majors, us-open-golf-2027]
 assets:
   overlay: false
   kicker: "Women's PGA Championship 2027"

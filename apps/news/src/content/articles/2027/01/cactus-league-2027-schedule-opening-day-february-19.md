@@ -44,7 +44,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [mlb-opening-day-2027-date-march-25-spring-training-all-star, mlb-offseason-2026-key-dates-free-agency-awards-cba]
+related: [nfl-offseason-calendar-2027-combine-franchise-tag-league-meeting-dates, mlb-opening-day-2027-date-march-25-spring-training-all-star, mlb-offseason-2026-key-dates-free-agency-awards-cba]
 assets:
   overlay: false
   kicker: "Cactus League 2027"

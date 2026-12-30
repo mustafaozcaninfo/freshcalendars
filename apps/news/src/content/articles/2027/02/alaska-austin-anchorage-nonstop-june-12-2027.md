@@ -66,7 +66,7 @@ internalLinks:
     label: "June 2027 printable calendar"
   - href: "/august-calendars.html"
     label: "August 2027 printable calendar"
-related: [us-time-zones-winter-2026-27-hawaii-alaska-puerto-rico-guam-time-difference, real-id-full-enforcement-may-5-2027-deadline]
+related: [kentucky-state-fair-2027-aug-19-29-gate-hours-by-day, us-time-zones-winter-2026-27-hawaii-alaska-puerto-rico-guam-time-difference, real-id-full-enforcement-may-5-2027-deadline]
 draft: false
 ---
 

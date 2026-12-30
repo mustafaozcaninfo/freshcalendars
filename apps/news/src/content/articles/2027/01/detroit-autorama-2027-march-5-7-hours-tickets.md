@@ -83,7 +83,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [detroit-auto-show-2027-dates-hours-tickets, chicago-auto-show-2027-dates-hours-mccormick-place-tickets, ny-auto-show-2027-dates-hours-javits-center-tickets]
+related: [atlantic-city-boat-show-2027-dates-hours-convention-center, detroit-auto-show-2027-dates-hours-tickets, chicago-auto-show-2027-dates-hours-mccormick-place-tickets]
 draft: false
 ---
 

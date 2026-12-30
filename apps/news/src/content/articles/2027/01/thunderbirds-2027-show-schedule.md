@@ -42,7 +42,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/october-calendars.html"
     label: "October 2027 printable calendar"
-related: [indycar-schedule-2027-17-races-indy-500-may-30, nascar-cup-schedule-2027-daytona-500-february-21-full-race-list, state-fair-dates-2027-florida-ohio-new-york]
+related: [texas-spring-turkey-season-2027-zone-dates, indycar-schedule-2027-17-races-indy-500-may-30, nascar-cup-schedule-2027-daytona-500-february-21-full-race-list]
 draft: false
 assets:
   overlay: false

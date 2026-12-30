@@ -70,7 +70,7 @@ internalLinks:
     label: "January printable calendar"
   - href: "/may-calendars.html"
     label: "May 2027 printable calendar"
-related: [washington-state-parks-discover-pass-free-days-2027, ontario-parks-2027-operating-dates-camping-season, first-day-hikes-2027-state-parks]
+related: [georgia-state-park-camping-reservations-13-months-ahead, washington-state-parks-discover-pass-free-days-2027, ontario-parks-2027-operating-dates-camping-season]
 draft: false
 ---
 

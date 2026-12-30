@@ -42,7 +42,7 @@ internalLinks:
     label: "When is Easter?"
   - href: "/when-is/christmas-day/"
     label: "When is Christmas Day?"
-related: [queensland-public-holidays-2027-dates, new-zealand-public-holidays-2027-matariki-anniversary-dates, australia-daylight-saving-ends-april-4-2027-which-states]
+related: [quebec-statutory-holidays-2027, queensland-public-holidays-2027-dates, new-zealand-public-holidays-2027-matariki-anniversary-dates]
 draft: false
 assets:
   overlay: false

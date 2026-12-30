@@ -44,7 +44,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/when-is/uk-boxing-day/"
     label: "When is Boxing Day in the UK?"
-related: [uk-bank-holidays-2027-dates-england-scotland-northern-ireland, uk-annual-leave-2027-bank-holidays-double-your-days-off, working-days-2027-business-days-by-month-federal-nyse]
+related: [daylight-saving-time-dates-2028-2029-2030, uk-bank-holidays-2027-dates-england-scotland-northern-ireland, uk-annual-leave-2027-bank-holidays-double-your-days-off]
 draft: false
 assets:
   overlay: false

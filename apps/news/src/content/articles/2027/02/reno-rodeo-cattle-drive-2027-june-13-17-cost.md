@@ -41,7 +41,7 @@ internalLinks:
     label: "June printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [calgary-stampede-2027-dates-parade-july-9-18, rodeo-houston-2027-lineup-reveal-january-7-march-2-21-dates, nfr-2026-national-finals-rodeo-schedule-las-vegas-start-time-tv]
+related: [alaska-austin-anchorage-nonstop-june-12-2027, calgary-stampede-2027-dates-parade-july-9-18, rodeo-houston-2027-lineup-reveal-january-7-march-2-21-dates]
 draft: false
 assets:
   overlay: false

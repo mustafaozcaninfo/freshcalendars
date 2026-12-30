@@ -39,7 +39,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/february-calendars.html"
     label: "February 2027 printable calendar"
-related: [orange-county-ca-property-tax-second-installment-2027-february-1, california-property-tax-december-10-2026-by-county, la-county-property-tax-due-dates-2026-27-december-10]
+related: [king-county-property-tax-due-april-30-2027-both-halves, orange-county-ca-property-tax-second-installment-2027-february-1, california-property-tax-december-10-2026-by-county]
 draft: false
 assets:
   overlay: false

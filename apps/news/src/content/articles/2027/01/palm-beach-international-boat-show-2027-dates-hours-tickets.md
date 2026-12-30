@@ -86,7 +86,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [miami-boat-show-2027-dates-prices-venues-february-10-14, new-york-boat-show-2027-dates-hours-javits-tickets, chicago-boat-show-2027-dates-hours-rosemont-tickets]
+related: [dollywood-2027-season-opening-march-11-passes-dates, miami-boat-show-2027-dates-prices-venues-february-10-14, new-york-boat-show-2027-dates-hours-javits-tickets]
 draft: false
 ---
 

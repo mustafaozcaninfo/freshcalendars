@@ -64,7 +64,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/october-calendars.html"
     label: "October 2027 printable calendar"
-related: [iceland-christmas-opening-hours-2026-boxing-day, clock-changes-2027-when-does-daylight-saving-time-start-again-march-14, us-time-zones-winter-2026-27-hawaii-alaska-puerto-rico-guam-time-difference]
+related: [tennessee-spring-turkey-season-2027-april-3-may-16, iceland-christmas-opening-hours-2026-boxing-day, clock-changes-2027-when-does-daylight-saving-time-start-again-march-14]
 draft: false
 ---
 

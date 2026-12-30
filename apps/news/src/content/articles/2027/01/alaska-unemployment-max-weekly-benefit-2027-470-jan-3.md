@@ -6,6 +6,20 @@ publishedAt: "2027-01-28T11:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["alaska unemployment max weekly benefit 2027", "alaska unemployment 2027", "alaska unemployment dependent allowance 2027"]
+hero:
+  src: ../../../../assets/news/alaska-unemployment-max-weekly-benefit-2027-470-jan-3/alaska-unemployment-max-weekly-benefit-2027-470-jan-3.jpg
+  alt: "Alaska max: $470 a week: a bar chart comparing Before Jan. 3 $370, From Jan. 3 $470"
+  title: "Alaska unemployment, Jan. 3, 2027"
+  caption: "For new claims filed on or after Jan. 3, 2027, up from $370."
+downloads:
+  - group: "Alaska Unemployment Benefit Amounts 2027 printables"
+    title: "Alaska Unemployment Benefit Amounts 2027"
+    description: "One-page chart of Alaska's maximum weekly unemployment benefit and per-child dependent allowance before and after Jan. 3, 2027."
+    preview: ../../../../assets/news/alaska-unemployment-2027/alaska-unemployment-benefit-amounts-2027.png
+    alt: "Printable chart of Alaska unemployment benefit amounts by claim filing date for 2027"
+    pdf: "/news/downloads/alaska-unemployment-2027/alaska-unemployment-benefit-amounts-2027.pdf"
+    png: "/news/downloads/alaska-unemployment-2027/alaska-unemployment-benefit-amounts-2027.png"
+    pages: 1
 summary:
   - "Alaska's maximum weekly unemployment benefit is $470 for new claims filed on or after Sunday, Jan. 3, 2027, up from $370."
   - "The dependent allowance goes from $24 to $72 per child per week, for up to three children."
@@ -25,7 +39,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [new-jersey-unemployment-max-weekly-benefit-937-2027, alaska-pfd-2026-payment-dates-eligible-not-paid]
+related: [montana-homestead-reduced-rate-deadline-march-1-2027, new-jersey-unemployment-max-weekly-benefit-937-2027, alaska-pfd-2026-payment-dates-eligible-not-paid]
 assets:
   overlay: false
   kicker: "Alaska unemployment, Jan. 3, 2027"

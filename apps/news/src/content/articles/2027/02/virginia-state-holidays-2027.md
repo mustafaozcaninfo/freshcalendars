@@ -6,6 +6,20 @@ publishedAt: "2027-02-02T17:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["virginia state holidays 2027", "virginia state employee holidays 2027", "virginia holidays 2027", "virginia juneteenth holiday 2027"]
+hero:
+  src: ../../../../assets/news/virginia-state-holidays-2027/virginia-state-holidays-2027.jpg
+  alt: "Virginia: 12 state holidays: a list card with June 18 Juneteenth (observed), Jan. 1 New Year's Day, July 5 Independence Day, Nov. 26 Day After Thanksgiving"
+  title: "Virginia state holidays 2027"
+  caption: "Juneteenth is observed Friday, June 18, 2027."
+downloads:
+  - group: "Virginia State Holidays 2027 printables"
+    title: "Virginia State Holidays 2027"
+    description: "Printable list of Virginia state holidays for 2027 with weekdays, plus a note on the two December lines."
+    preview: ../../../../assets/news/virginia-state-holidays-2027/virginia-state-holidays-2027.png
+    alt: "Printable Virginia state holidays 2027 list with observed dates and holiday names"
+    pdf: "/news/downloads/virginia-state-holidays-2027/virginia-state-holidays-2027.pdf"
+    png: "/news/downloads/virginia-state-holidays-2027/virginia-state-holidays-2027.png"
+    pages: 1
 summary:
   - "The state human resources page lists 12 observed holidays for 2027, starting with New Year's Day on Friday, January 1."
   - "Juneteenth is observed Friday, June 18, and Independence Day Monday, July 5."
@@ -26,7 +40,7 @@ internalLinks:
     label: "When is Juneteenth"
   - href: "/when-is/thanksgiving/"
     label: "When is Thanksgiving"
-related: [federal-holidays-2027-observed-dates-list, alabama-state-holidays-2027, illinois-state-holidays-2027]
+related: [north-carolina-azalea-festival-2027-april-7-11-dates-wilmington, federal-holidays-2027-observed-dates-list, alabama-state-holidays-2027]
 assets:
   overlay: false
   kicker: "Virginia state holidays 2027"

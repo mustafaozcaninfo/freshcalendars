@@ -42,7 +42,7 @@ internalLinks:
     label: "When is Juneteenth"
   - href: "/when-is/thanksgiving/"
     label: "When is Thanksgiving"
-related: [federal-holidays-2027-observed-dates-list, fiscal-year-2027-dates-federal-october-1-2026-september-30-2027, federal-reserve-holidays-2027-bank-closures]
+related: [uk-bank-holidays-2028-england-wales-dates-list, federal-holidays-2027-observed-dates-list, fiscal-year-2027-dates-federal-october-1-2026-september-30-2027]
 assets:
   overlay: false
   kicker: "Federal holidays 2028"

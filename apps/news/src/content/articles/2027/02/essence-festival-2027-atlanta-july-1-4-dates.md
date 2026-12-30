@@ -43,7 +43,7 @@ internalLinks:
     label: "July 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [summerfest-2027-dates-june-24-july-10-milwaukee, cma-fest-2027-dates-june-10-13-nissan-stadium, ultra-music-festival-2027-miami-dates-march-26-28]
+related: [tony-awards-2027-date-cbs-june-13, summerfest-2027-dates-june-24-july-10-milwaukee, cma-fest-2027-dates-june-10-13-nissan-stadium]
 draft: false
 assets:
   overlay: false

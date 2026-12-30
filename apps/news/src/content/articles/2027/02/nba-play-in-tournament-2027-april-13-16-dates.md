@@ -40,7 +40,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [nba-all-star-2027-date-phoenix-rising-stars-schedule, nba-mlk-day-2027-games-times-tv, nba-paris-manchester-games-2027-dates-times-tv]
+related: [rbc-heritage-2027-dates-ticket-prices-april-12-18, nba-all-star-2027-date-phoenix-rising-stars-schedule, nba-mlk-day-2027-games-times-tv]
 draft: false
 assets:
   overlay: false

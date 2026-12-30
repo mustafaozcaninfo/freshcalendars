@@ -6,6 +6,20 @@ publishedAt: "2027-01-29T16:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["indiana state holidays 2027", "indiana state holidays 2027 dates", "indiana state employee holidays 2027", "indiana good friday holiday 2027"]
+hero:
+  src: ../../../../assets/news/indiana-state-holidays-2027/indiana-state-holidays-2027.jpg
+  alt: "Indiana 2027: 15 weekday dates: a list card with March 26 Good Friday, May 4 Primary Election Day, Nov. 2 General Election Day, Nov. 26 Lincoln's Birthday"
+  title: "Indiana state holidays 2027"
+  caption: "Good Friday and two election days are on the state list."
+downloads:
+  - group: "Indiana State Holidays 2027 printables"
+    title: "Indiana State Holidays 2027"
+    description: "Printable list of the 17 Indiana state holiday dates for 2027, with weekdays and the weekday or weekend asterisk notes."
+    preview: ../../../../assets/news/indiana-state-holidays-2027/indiana-state-holidays-2027.png
+    alt: "Printable Indiana state holidays 2027 list with dates, holiday names and asterisk notes"
+    pdf: "/news/downloads/indiana-state-holidays-2027/indiana-state-holidays-2027.pdf"
+    png: "/news/downloads/indiana-state-holidays-2027/indiana-state-holidays-2027.png"
+    pages: 1
 summary:
   - "Indiana's 2027 state holiday list has 17 date lines, and 15 of the dates apply on a Monday-to-Friday schedule."
   - "Good Friday, March 26, is on the list, as are Primary Election Day on May 4 and General Election Day on Nov. 2."
@@ -27,7 +41,7 @@ internalLinks:
     label: "When is Good Friday"
   - href: "/when-is/thanksgiving/"
     label: "When is Thanksgiving"
-related: [illinois-state-holidays-2027, alabama-state-holidays-2027, new-york-state-holidays-2027]
+related: [georgia-state-holidays-2027, illinois-state-holidays-2027, alabama-state-holidays-2027]
 assets:
   overlay: false
   kicker: "Indiana state holidays 2027"

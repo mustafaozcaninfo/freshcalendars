@@ -41,6 +41,20 @@ assets:
       unconfirmed:
         - { label: "2027 ticket prices", why: "not posted on the festival's FAQ page" }
         - { label: "Ticket sale dates", why: "not posted on the festival's FAQ page" }
+hero:
+  src: ../../../../assets/news/gilroy-garlic-festival-2027-july-23-25-dates-hours/gilroy-garlic-festival-2027-july-23-25-dates-hours.jpg
+  alt: "Garlic Festival: July 23-25: tiles reading Dates July 23-25, Hours 10 a.m. to 6 p.m., Tickets One day only"
+  title: "Gilroy Garlic Festival 2027"
+  caption: "Event hours are 10 a.m. to 6 p.m. and tickets cover one day."
+downloads:
+  - group: "Gilroy Garlic Festival 2027 Dates and Hours printables"
+    title: "Gilroy Garlic Festival 2027 Dates and Hours"
+    description: "One-page sheet with the Gilroy Garlic Festival 2027 days, hours, venue, address and one-day ticket rule."
+    preview: ../../../../assets/news/gilroy-garlic-festival-2027/gilroy-garlic-festival-2027-dates-hours.png
+    alt: "Printable Gilroy Garlic Festival 2027 dates and hours sheet with the venue, address and ticket rule"
+    pdf: "/news/downloads/gilroy-garlic-festival-2027/gilroy-garlic-festival-2027-dates-hours.pdf"
+    png: "/news/downloads/gilroy-garlic-festival-2027/gilroy-garlic-festival-2027-dates-hours.png"
+    pages: 1
 summary:
   - "The 2027 Gilroy Garlic Festival is set for Friday, July 23, through Sunday, July 25, with hours of 10 a.m. to 6 p.m."
   - "The venue is the Hecker Pass Outdoor Events Center, 3050 Hecker Pass Highway, Gilroy, CA 95020."
@@ -59,7 +73,7 @@ internalLinks:
     label: "July printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [texas-renaissance-festival-2027-dates-hours, essence-festival-2027-atlanta-july-1-4-dates]
+related: [memphis-in-may-2027-barbecue-contest-dates-liberty-park-may-12-15, texas-renaissance-festival-2027-dates-hours, essence-festival-2027-atlanta-july-1-4-dates]
 draft: false
 ---
 

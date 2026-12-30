@@ -6,6 +6,11 @@ publishedAt: "2027-02-01T17:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["south korea public holidays 2027", "korea holidays 2027", "seollal 2027", "chuseok 2027"]
+hero:
+  src: ../../../../assets/news/south-korea-public-holidays-2027-dates/south-korea-public-holidays-2027-dates.jpg
+  alt: "South Korea breaks 2027: a timeline card with Feb. 6-9 Seollal break, May 1-3 Labor Day break, Sept. 14-16 Chuseok, Dec. 25-27 Christmas break"
+  title: "South Korea holidays 2027"
+  caption: "Seollal runs Feb. 6-9 and Chuseok runs Sept. 14-16."
 summary:
   - "South Korea's Seollal break runs from Saturday, Feb. 6, through Tuesday, Feb. 9, 2027, including a substitute holiday."
   - "Chuseok runs from Tuesday, Sept. 14, through Thursday, Sept. 16, 2027, with no substitute listed."
@@ -27,7 +32,7 @@ internalLinks:
     label: "September 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [china-public-holidays-2027-spring-festival-nine-days-off, japan-national-holidays-2027-golden-week-dates, us-japan-korea-china-time-difference-after-november-1-2026-tokyo-14-hours]
+related: [north-carolina-state-holidays-2027, china-public-holidays-2027-spring-festival-nine-days-off, japan-national-holidays-2027-golden-week-dates]
 assets:
   noKit: "The official 2027 release prints its dates only in Korean, which the kit quote check cannot read."
   overlay: false

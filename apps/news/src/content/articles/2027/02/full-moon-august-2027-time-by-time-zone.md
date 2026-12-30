@@ -38,7 +38,7 @@ internalLinks:
     label: "August 2027 calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 yearly calendar"
-related: [moon-phases-2027-full-moon-calendar, meteor-showers-2027-calendar-peak-dates-moon-phase-best-nights, eclipses-2027-dates-times-total-solar-eclipse-august-2]
+related: [full-moon-july-2027-time-by-time-zone, moon-phases-2027-full-moon-calendar, meteor-showers-2027-calendar-peak-dates-moon-phase-best-nights]
 draft: false
 assets:
   noKit: "The sky-night sheet needs a meteor rate and a viewing direction from a source, which these Moon phase times do not give."

@@ -84,7 +84,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [chicago-auto-show-2027-dates-hours-mccormick-place-tickets, philadelphia-auto-show-2027-dates-hours-tickets, ny-auto-show-2027-dates-hours-javits-center-tickets]
+related: [keukenhof-2027-opening-dates-ticket-prices, chicago-auto-show-2027-dates-hours-mccormick-place-tickets, philadelphia-auto-show-2027-dates-hours-tickets]
 draft: false
 ---
 

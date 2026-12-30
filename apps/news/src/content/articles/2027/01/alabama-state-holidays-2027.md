@@ -41,7 +41,7 @@ internalLinks:
     label: "When is Juneteenth"
   - href: "/when-is/thanksgiving/"
     label: "When is Thanksgiving"
-related: [mardi-gras-2027-february-9-ash-wednesday-february-10-lent-calendar, federal-holidays-2027-observed-dates-list, martin-luther-king-jr-day-2027-january-18-whats-closed]
+related: [philippines-public-holidays-2027-regular-and-special-days, mardi-gras-2027-february-9-ash-wednesday-february-10-lent-calendar, federal-holidays-2027-observed-dates-list]
 assets:
   overlay: false
   kicker: "Alabama state holidays 2027"

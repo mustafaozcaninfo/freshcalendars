@@ -6,6 +6,11 @@ publishedAt: "2027-01-30T10:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["indonesia public holidays 2027 dates", "indonesia public holidays 2027", "cuti bersama 2027", "idul fitri 2027 indonesia"]
+hero:
+  src: ../../../../assets/news/indonesia-public-holidays-2027-dates/indonesia-public-holidays-2027-dates.jpg
+  alt: "Indonesia 2027: Idul Fitri dates: a list card with March 10-11 Idul Fitri, Feb. 6 Chinese New Year, May 17 Idul Adha, Aug. 17 Independence Day"
+  title: "Indonesia holidays 2027"
+  caption: "Idul Fitri falls on Wednesday and Thursday, March 10-11."
 summary:
   - "Indonesia's joint ministerial decree puts Idul Fitri on Wednesday and Thursday, March 10-11, 2027."
   - "The State Secretariat page counts 18 national holidays, with the two Idul Fitri days counted separately."
@@ -29,7 +34,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/when-is/good-friday/"
     label: "When is Good Friday?"
-related: [isra-and-miraj-2027-date-laylat-al-miraj, singapore-public-holidays-2027-dates-in-lieu, philippines-public-holidays-2027-regular-and-special-days]
+related: [st-patricks-day-2027-denver-parade-date-route-march-13, isra-and-miraj-2027-date-laylat-al-miraj, singapore-public-holidays-2027-dates-in-lieu]
 assets:
   noKit: "The only official source prints Indonesian month names, which the kit's quote date check cannot read."
   overlay: false

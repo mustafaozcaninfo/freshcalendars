@@ -44,7 +44,7 @@ internalLinks:
     label: "March printable calendar"
   - href: "/when-is/easter/"
     label: "When is Easter?"
-related: [queensland-public-holidays-2027-dates, new-zealand-public-holidays-2027-matariki-anniversary-dates, australia-daylight-saving-ends-april-4-2027-which-states]
+related: [new-york-state-holidays-2027, queensland-public-holidays-2027-dates, new-zealand-public-holidays-2027-matariki-anniversary-dates]
 draft: false
 assets:
   overlay: false

@@ -55,7 +55,7 @@ internalLinks:
     label: "Printable 2027 yearly calendar"
   - href: "/canada-holidays/"
     label: "Canada holidays calendar"
-related: [canada-benefit-payment-dates-2027-cpp-oas-ccb, alberta-child-and-family-benefit-november-2026-payment-date, canada-benefit-payment-dates-january-february-2027]
+related: [hertfordshire-school-term-dates-2026-27-2027-28, canada-benefit-payment-dates-2027-cpp-oas-ccb, alberta-child-and-family-benefit-november-2026-payment-date]
 draft: false
 assets:
   overlay: false

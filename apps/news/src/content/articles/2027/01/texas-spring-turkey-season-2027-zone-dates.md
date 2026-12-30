@@ -41,7 +41,7 @@ internalLinks:
     label: "April printable calendar"
   - href: "/may-calendars.html"
     label: "May printable calendar"
-related: [missouri-spring-turkey-season-2027-april-19-may-9, pennsylvania-spring-gobbler-season-2027-may-1-31, deer-season-2026-opening-day-gun-season-dates-by-state]
+related: [rodeo-austin-2027-march-12-27-dates-ticket-prices, missouri-spring-turkey-season-2027-april-19-may-9, pennsylvania-spring-gobbler-season-2027-may-1-31]
 draft: false
 assets:
   overlay: false

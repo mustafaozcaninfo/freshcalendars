@@ -41,7 +41,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/october-calendars.html"
     label: "October 2027 printable calendar"
-related: [minnesota-homestead-credit-refund-2025-deadline-august-2027, minnesota-legislature-2027-session-january-12-adjournment-may-17, deadline-falls-on-weekend-rules-irs-courts-agencies]
+related: [texas-homestead-exemption-deadline-april-30-2027, minnesota-homestead-credit-refund-2025-deadline-august-2027, minnesota-legislature-2027-session-january-12-adjournment-may-17]
 draft: false
 assets:
   overlay: false

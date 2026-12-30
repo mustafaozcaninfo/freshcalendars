@@ -41,7 +41,7 @@ internalLinks:
     label: "September 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "printable weekly calendar"
-related: [french-open-2027-dates-roland-garros-schedule-tickets, wimbledon-2027, atp-finals-2026-turin-dates-schedule-time-zones-tv-qualified-players]
+related: [texas-am-aggies-2027-football-schedule-game-dates-opponents-printable, french-open-2027-dates-roland-garros-schedule-tickets, wimbledon-2027]
 assets:
   overlay: false
   kicker: "Laver Cup · Los Angeles"

@@ -43,7 +43,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [mlb-opening-day-2027-date-march-25-spring-training-all-star, mlb-offseason-2026-key-dates-free-agency-awards-cba]
+related: [tigers-2027-home-opener-march-25-white-sox-first-pitch-schedule, mlb-opening-day-2027-date-march-25-spring-training-all-star, mlb-offseason-2026-key-dates-free-agency-awards-cba]
 assets:
   overlay: false
   kicker: "Cardinals 2027"

@@ -52,7 +52,7 @@ internalLinks:
     label: "March printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [clock-changes-2027-when-does-daylight-saving-time-start-again-march-14, canada-clocks-fall-back-november-1-2026-which-provinces-no-time-change, bc-sunrise-times-winter-2026-27-vancouver-no-fall-back-pacific-time]
+related: [texas-sunrise-sunset-march-14-2027-dallas-houston-san-antonio, clock-changes-2027-when-does-daylight-saving-time-start-again-march-14, canada-clocks-fall-back-november-1-2026-which-provinces-no-time-change]
 draft: false
 ---
 

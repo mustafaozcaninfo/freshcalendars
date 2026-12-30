@@ -39,7 +39,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/printable-school-calendar.html"
     label: "Printable school calendar"
-related: [ucf-spring-2027-dates-spring-break-finals-commencement, penn-state-spring-2027-dates-spring-break-finals-commencement, wisconsin-spring-2027-dates-recess-exams-commencement]
+related: [florida-fast-pm3-2027-testing-windows-may-dates, ucf-spring-2027-dates-spring-break-finals-commencement, penn-state-spring-2027-dates-spring-break-finals-commencement]
 draft: false
 assets:
   overlay: false

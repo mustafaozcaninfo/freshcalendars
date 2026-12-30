@@ -43,7 +43,7 @@ internalLinks:
     label: "April printable calendar"
   - href: "/when-is/easter/"
     label: "When is Easter?"
-related: [queensland-public-holidays-2027-dates, uk-school-term-dates-2026-27-2027-28-half-term-easter-holidays, australia-daylight-saving-ends-april-4-2027-which-states]
+related: [florida-bright-futures-deadline-august-31-2027, queensland-public-holidays-2027-dates, uk-school-term-dates-2026-27-2027-28-half-term-easter-holidays]
 draft: false
 assets:
   overlay: false

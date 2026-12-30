@@ -43,7 +43,7 @@ internalLinks:
     label: "April printable calendar"
   - href: "/may-calendars.html"
     label: "May printable calendar"
-related: [philadelphia-school-district-calendar-2026-27-holidays, pittsburgh-public-schools-calendar-2026-27-breaks]
+related: [texas-staar-2027-testing-windows-grades-3-8-eoc, philadelphia-school-district-calendar-2026-27-holidays, pittsburgh-public-schools-calendar-2026-27-breaks]
 assets:
   overlay: false
   kicker: "Pennsylvania PSSA 2027"

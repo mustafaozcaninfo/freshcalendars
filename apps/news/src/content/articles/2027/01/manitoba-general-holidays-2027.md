@@ -44,7 +44,7 @@ internalLinks:
     label: "When is Victoria Day"
   - href: "/when-is/ca-thanksgiving/"
     label: "When is Canadian Thanksgiving"
-related: [canada-long-weekends-2027-by-province-vacation-planner, family-day-2027-canada-february-15-provinces-whats-closed, canada-statutory-holidays-2027-federal-general-holidays]
+related: [illinois-state-holidays-2027, canada-long-weekends-2027-by-province-vacation-planner, family-day-2027-canada-february-15-provinces-whats-closed]
 draft: false
 assets:
   overlay: false

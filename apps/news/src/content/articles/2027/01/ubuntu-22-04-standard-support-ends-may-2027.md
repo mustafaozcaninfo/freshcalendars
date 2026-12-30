@@ -47,7 +47,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [windows-11-25h2-home-pro-end-of-support-october-13-2027, windows-server-2016-end-of-support-january-13-2027]
+related: [ffxiv-evercold-expansion-release-date-february-23-2027, windows-11-25h2-home-pro-end-of-support-october-13-2027, windows-server-2016-end-of-support-january-13-2027]
 draft: false
 ---
 

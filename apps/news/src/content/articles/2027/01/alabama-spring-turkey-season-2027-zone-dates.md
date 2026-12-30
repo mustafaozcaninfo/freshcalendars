@@ -6,6 +6,20 @@ publishedAt: "2027-01-20T18:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["alabama spring turkey season 2027 dates by zone", "alabama turkey season 2027", "alabama youth turkey hunt 2027", "alabama turkey zone 2 2027"]
+hero:
+  src: ../../../../assets/news/alabama-spring-turkey-season-2027-zone-dates/alabama-spring-turkey-season-2027-zone-dates.jpg
+  alt: "Zones 1 and 3 open March 20: a timeline card with March 13 Zones 1, 3 youth hunt, March 20 Zones 1 and 3 open, March 27 Zone 2 opens, May 3 All zones close"
+  title: "Alabama spring turkey 2027"
+  caption: "Zone 2 follows March 27, and all zones close May 3"
+downloads:
+  - group: "Alabama Spring Turkey Season Dates 2027 printables"
+    title: "Alabama Spring Turkey Season Dates 2027"
+    description: "One-page list of Alabama 2027 spring turkey dates by zone, with special youth and disabled hunt days."
+    preview: ../../../../assets/news/alabama-turkey-season-2027/alabama-spring-turkey-season-dates-2027.png
+    alt: "Printable Alabama spring turkey season dates for 2027 by zone, starting with the March 13-14 youth hunt"
+    pdf: "/news/downloads/alabama-turkey-season-2027/alabama-spring-turkey-season-dates-2027.pdf"
+    png: "/news/downloads/alabama-turkey-season-2027/alabama-spring-turkey-season-dates-2027.png"
+    pages: 1
 summary:
   - "Zones 1 and 3 have their spring season from March 20 to May 3, 2027, under the state's 2026-2027 season header."
   - "Zone 2 opens a week later, on Saturday, March 27, and also closes Monday, May 3."
@@ -27,7 +41,7 @@ internalLinks:
     label: "April printable calendar"
   - href: "/may-calendars.html"
     label: "May printable calendar"
-related: [texas-spring-turkey-season-2027-zone-dates, ohio-spring-turkey-season-2027-zone-dates, missouri-spring-turkey-season-2027-april-19-may-9]
+related: [san-antonio-trash-pickup-holiday-schedule-2027, texas-spring-turkey-season-2027-zone-dates, ohio-spring-turkey-season-2027-zone-dates]
 draft: false
 assets:
   overlay: false
@@ -58,8 +72,7 @@ assets:
       rows:
         - { date: "2027-03-13", cells: { "Zone and hunt": "Zones 1 and 3 youth hunt", "Dates": "March 13-14" }, src: 1, quote: "Special Youth Hunt - March 13 – 14" }
         - { date: "2027-03-19", cells: { "Zone and hunt": "Zones 1 and 3 disabled hunt", "Dates": "March 19" }, src: 1, quote: "Special Disabled Hunt - March 19" }
-        - { date: "2027-03-20", cells: { "Zone and hunt": "Zones 1 and 3 spring season", "Dates": "March 20 to May 3" }, src: 1, quote: "Spring Season - March 20 – May 3" }
-        - { date: "2027-03-20", cells: { "Zone and hunt": "Zone 2 youth hunt", "Dates": "March 20-21" }, src: 1, quote: "Special Youth Hunt - March 20 – 21, 2027" }
+        - { date: "2027-03-20", cells: { "Zone and hunt": "Zones 1 and 3 spring season; Zone 2 youth hunt", "Dates": "March 20 to May 3; March 20-21" }, src: 1, quote: "Spring Season - March 20 – May 3 | Special Youth Hunt - March 20 – 21, 2027" }
         - { date: "2027-03-26", cells: { "Zone and hunt": "Zone 2 disabled hunt", "Dates": "March 26" }, src: 1, quote: "Special Disabled Hunt - March 26, 2027" }
         - { date: "2027-03-27", cells: { "Zone and hunt": "Zone 2 spring season", "Dates": "March 27 to May 3" }, src: 1, quote: "Spring Season - March 27 – May 3, 2027" }
 ---

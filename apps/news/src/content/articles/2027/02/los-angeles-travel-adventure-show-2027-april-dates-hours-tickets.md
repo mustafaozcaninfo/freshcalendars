@@ -79,7 +79,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [star-wars-celebration-2027-los-angeles-dates, total-solar-eclipse-august-2-2027-path-times-by-city-travel, chicago-boat-show-2027-dates-hours-rosemont-tickets]
+related: [cleveland-autorama-2027-april-2-4-hours-tickets, star-wars-celebration-2027-los-angeles-dates, total-solar-eclipse-august-2-2027-path-times-by-city-travel]
 draft: false
 ---
 

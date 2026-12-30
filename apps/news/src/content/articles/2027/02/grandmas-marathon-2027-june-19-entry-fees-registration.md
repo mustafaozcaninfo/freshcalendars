@@ -44,7 +44,7 @@ internalLinks:
     label: "June 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar for training weeks"
-related: [boston-marathon-2027-qualifying-standards-registration-dates-april-19, chicago-marathon-2027-lottery-results-december-8-pay-by-december-15, berlin-marathon-2027-september-26-registration-fee-215-euros]
+related: [indianapolis-500-2027-dates-race-week-ticket-prices, boston-marathon-2027-qualifying-standards-registration-dates-april-19, chicago-marathon-2027-lottery-results-december-8-pay-by-december-15]
 assets:
   overlay: false
   kicker: "Grandma's Marathon 2027"

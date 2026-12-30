@@ -62,7 +62,7 @@ internalLinks:
     label: "December printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [seasons-2027-equinox-solstice-dates-times, winter-solstice-2026-december-21-shortest-day-sunset-times, latest-sunrise-2027-dates-by-city-when-mornings-get-lighter]
+related: [june-21-2027-daylight-hours-by-city-sunrise-sunset-table, seasons-2027-equinox-solstice-dates-times, winter-solstice-2026-december-21-shortest-day-sunset-times]
 draft: false
 assets:
   noKit: "The only time-change kit is a clock-change sheet, and no clocks change on December 21."

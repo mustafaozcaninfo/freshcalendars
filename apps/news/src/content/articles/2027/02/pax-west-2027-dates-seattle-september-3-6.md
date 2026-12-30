@@ -6,6 +6,20 @@ publishedAt: "2027-02-08T16:10:00-05:00"
 authors: [jessica-hartwell]
 category: gaming-tech
 keywords: ["pax west 2027 dates", "pax west 2027", "pax west seattle 2027"]
+hero:
+  src: ../../../../assets/news/pax-west-2027-dates-seattle-september-3-6/pax-west-2027-dates-seattle-september-3-6.jpg
+  alt: "PAX West 2027: Sept. 3-6: tiles reading First day Fri., Sept. 3, Last day Mon., Sept. 6, Arch Building 705 Pike Street, Summit Building 900 Pine Street"
+  title: "PAX West 2027, Seattle"
+  caption: "Four days in Seattle, Friday to Monday."
+downloads:
+  - group: "PAX West 2027 Planner printables"
+    title: "PAX West 2027 Planner: September 3-6 in Seattle"
+    description: "A one-page PAX West 2027 planner with the Sept. 3 and Sept. 6 dates, both venue addresses and lines for each day."
+    preview: ../../../../assets/news/pax-west-2027/pax-west-2027-planner.png
+    alt: "PAX West 2027 planner showing Sept. 3 and Sept. 6 with Seattle venue addresses and space for plans"
+    pdf: "/news/downloads/pax-west-2027/pax-west-2027-planner.pdf"
+    png: "/news/downloads/pax-west-2027/pax-west-2027-planner.png"
+    pages: 1
 summary:
   - "PAX West 2027 is set for Sept. 3-6, 2027, in Seattle, according to the organizer's home page."
   - "Sept. 3 is a Friday and Sept. 6 is a Monday, which makes four show days."
@@ -24,7 +38,7 @@ internalLinks:
     label: "September printable calendars"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [pax-east-2027-dates-badge-prices, comic-con-2027-badges-sold-out-july-22-25-dates, gdc-2027-dates-moscone-march-1-4-festival-of-gaming]
+related: [computex-2027-dates-taipei-june-1-4, pax-east-2027-dates-badge-prices, comic-con-2027-badges-sold-out-july-22-25-dates]
 draft: false
 assets:
   overlay: false

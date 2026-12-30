@@ -39,7 +39,7 @@ internalLinks:
     label: "May printable calendar"
   - href: "/printable-school-calendar.html"
     label: "Printable school-year calendar"
-related: [penn-state-spring-2027-dates-spring-break-finals-commencement, ucf-spring-2027-dates-spring-break-finals-commencement, wisconsin-spring-2027-dates-recess-exams-commencement]
+related: [university-of-alabama-spring-2027-commencement-times-by-college, penn-state-spring-2027-dates-spring-break-finals-commencement, ucf-spring-2027-dates-spring-break-finals-commencement]
 assets:
   overlay: false
   kicker: "Ohio State, spring 2027"

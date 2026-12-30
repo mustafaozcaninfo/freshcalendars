@@ -6,6 +6,20 @@ publishedAt: "2027-02-06T09:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["wnba all-star game 2027", "wnba all-star game 2027 date and time", "wnba all-star game 2027 tv", "wnba all-star 2027 chase center"]
+hero:
+  src: ../../../../assets/news/wnba-all-star-game-2027-july-31-chase-center-abc-time/wnba-all-star-game-2027-july-31-chase-center-abc-time.jpg
+  alt: "WNBA All-Star Game: July 31: a calendar page reading Saturday 31, July 2027 ABC 8:30 p.m. ET"
+  title: "WNBA All-Star 2027"
+  caption: "The game airs on ABC at 8:30 p.m. ET from Chase Center."
+downloads:
+  - group: "WNBA All-Star 2027 TV Time and Weekend Events printables"
+    title: "WNBA All-Star 2027 TV Time and Weekend Events"
+    description: "Printable 2027 WNBA All-Star events for July 30 and 31 at Chase Center, with the ABC game time in ET, CT, MT and PT."
+    preview: ../../../../assets/news/wnba-all-star-2027/wnba-all-star-weekend-2027-tv-times.png
+    alt: "Printable table of the July 30 skills events and July 31, 2027, WNBA All-Star Game with times in four zones"
+    pdf: "/news/downloads/wnba-all-star-2027/wnba-all-star-weekend-2027-tv-times.pdf"
+    png: "/news/downloads/wnba-all-star-2027/wnba-all-star-weekend-2027-tv-times.png"
+    pages: 1
 summary:
   - "The 2027 AT&T WNBA All-Star Game is Saturday, July 31, 2027, at Chase Center, according to WNBA.com."
   - "The game airs on ABC at 8:30 p.m. ET, which is 5:30 p.m. PT."

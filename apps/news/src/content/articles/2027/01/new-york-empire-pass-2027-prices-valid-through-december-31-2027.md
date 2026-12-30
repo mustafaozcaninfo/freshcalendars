@@ -44,7 +44,7 @@ internalLinks:
     label: "January printable calendars"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [first-day-hikes-2027-state-parks, washington-state-parks-discover-pass-free-days-2027, ontario-parks-2027-operating-dates-camping-season]
+related: [san-antonio-stock-show-rodeo-2027-february-11-27-schedule-tickets, first-day-hikes-2027-state-parks, washington-state-parks-discover-pass-free-days-2027]
 draft: false
 assets:
   overlay: false

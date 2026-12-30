@@ -41,7 +41,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [pga-tour-schedule-2027-every-event-majors-signature-events, pga-championship-2027, us-open-golf-2027]
+related: [nba-2026-27-key-dates-printable-calendar-2027, pga-tour-schedule-2027-every-event-majors-signature-events, pga-championship-2027]
 draft: false
 assets:
   overlay: false

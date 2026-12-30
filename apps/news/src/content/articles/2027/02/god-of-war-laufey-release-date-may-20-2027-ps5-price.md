@@ -72,7 +72,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/february-calendars.html"
     label: "February 2027 printable calendar"
-related: [video-game-release-dates-2027-calendar, until-dawn-2-release-date-january-28-2027-ps5-price, forza-horizon-6-ps5-launch-january-26-2027]
+related: [final-fantasy-vii-revelation-release-date-april-8-2027-editions-prices, video-game-release-dates-2027-calendar, until-dawn-2-release-date-january-28-2027-ps5-price]
 draft: false
 ---
 

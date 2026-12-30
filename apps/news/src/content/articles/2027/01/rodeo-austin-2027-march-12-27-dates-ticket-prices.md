@@ -41,7 +41,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [san-antonio-stock-show-rodeo-2027-february-11-27-schedule-tickets, rodeo-houston-2027-lineup-reveal-january-7-march-2-21-dates, sxsw-2027-dates-march-15-21-austin-festival-schedule]
+related: [south-carolina-statewide-tornado-drill-2027-march-10-9am, san-antonio-stock-show-rodeo-2027-february-11-27-schedule-tickets, rodeo-houston-2027-lineup-reveal-january-7-march-2-21-dates]
 assets:
   overlay: false
   kicker: "Rodeo Austin 2027"

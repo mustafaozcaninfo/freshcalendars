@@ -43,7 +43,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [social-security-cola-2027-3-6-percent-payment-dates, social-security-wage-base-2027-192300, social-security-payment-schedule-2027-every-date-pdf-chart]
+related: [minneapolis-minimum-wage-2027-17-02-january-1, social-security-cola-2027-3-6-percent-payment-dates, social-security-wage-base-2027-192300]
 draft: false
 assets:
   overlay: false

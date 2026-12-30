@@ -6,6 +6,28 @@ publishedAt: "2027-02-08T09:10:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["notting hill carnival 2027 dates", "notting hill carnival 2027", "notting hill carnival august bank holiday 2027"]
+hero:
+  src: ../../../../assets/news/notting-hill-carnival-2027-dates-august-29-30/notting-hill-carnival-2027-dates-august-29-30.jpg
+  alt: "Notting Hill Carnival: Aug. 29-30: a timeline card with Aug. 28 UK National Panorama, Aug. 29 Families and children, Aug. 30 Adults Day"
+  title: "Notting Hill Carnival 2027"
+  caption: "Panorama comes first, on Saturday, Aug. 28."
+downloads:
+  - group: "Notting Hill Carnival 2027 Day-by-Day Plan printables"
+    title: "Notting Hill Carnival 2027 Day-by-Day Plan"
+    description: "A one-page Notting Hill Carnival 2027 plan with the Panorama day, the two carnival days and the August bank holiday dates."
+    preview: ../../../../assets/news/notting-hill-carnival-2027/notting-hill-carnival-2027-day-by-day-plan.png
+    alt: "Notting Hill Carnival 2027 table listing Aug. 28, 29 and 30 and the Scotland bank holiday on Aug. 2"
+    pdf: "/news/downloads/notting-hill-carnival-2027/notting-hill-carnival-2027-day-by-day-plan.pdf"
+    png: "/news/downloads/notting-hill-carnival-2027/notting-hill-carnival-2027-day-by-day-plan.png"
+    pages: 1
+  - group: "Notting Hill Carnival 2027 Day-by-Day Plan printables"
+    title: "Notting Hill Carnival 2027 Day-by-Day Plan (A4)"
+    description: "A one-page Notting Hill Carnival 2027 plan with the Panorama day, the two carnival days and the August bank holiday dates. A4 paper."
+    preview: ../../../../assets/news/notting-hill-carnival-2027/notting-hill-carnival-2027-day-by-day-plan-a4.png
+    alt: "Notting Hill Carnival 2027 table listing Aug. 28, 29 and 30 and the Scotland bank holiday on Aug. 2, A4"
+    pdf: "/news/downloads/notting-hill-carnival-2027/notting-hill-carnival-2027-day-by-day-plan-a4.pdf"
+    png: "/news/downloads/notting-hill-carnival-2027/notting-hill-carnival-2027-day-by-day-plan-a4.png"
+    pages: 1
 summary:
   - "The organiser dates Notting Hill Carnival 2027 to Sunday, Aug. 29 and Monday, Aug. 30."
   - "The UK National Panorama, the steel band competition, is listed for Saturday, Aug. 28, 2027."
@@ -30,7 +52,7 @@ internalLinks:
     label: "August 2027 printable calendar"
   - href: "/uk-holidays/"
     label: "UK holidays"
-related: [uk-bank-holidays-2027-dates-england-scotland-northern-ireland, edinburgh-fringe-and-tattoo-2027-dates-august-6-28, henley-royal-regatta-2027-dates-enclosure-tickets]
+related: [royal-highland-show-2027-dates-ticket-prices, uk-bank-holidays-2027-dates-england-scotland-northern-ireland, edinburgh-fringe-and-tattoo-2027-dates-august-6-28]
 draft: false
 assets:
   overlay: false

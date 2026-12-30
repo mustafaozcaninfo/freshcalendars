@@ -6,6 +6,20 @@ publishedAt: "2027-02-08T19:10:00-05:00"
 authors: [jessica-hartwell]
 category: calendar-guides
 keywords: ["days between labor day and thanksgiving 2027", "days between federal holidays 2027", "memorial day to labor day 2027", "federal holidays 2027 table"]
+hero:
+  src: ../../../../assets/news/days-between-2027-federal-holidays-table/days-between-2027-federal-holidays-table.jpg
+  alt: "80 days: Labor Day to Thanksgiving: a timeline card with Sept. 6 Labor Day, Oct. 11 Columbus Day, Nov. 11 Veterans Day, Nov. 25 Thanksgiving Day"
+  title: "Federal holiday gaps, 2027"
+  caption: "Sept. 6 to Nov. 25, 2027, with two federal holidays in between."
+downloads:
+  - group: "2027 Federal Holiday Gap Table printables"
+    title: "2027 Federal Holiday Gap Table"
+    description: "All 11 federal holidays of 2027 in date order, with the number of days since the one before."
+    preview: ../../../../assets/news/federal-holiday-gaps-2027/federal-holiday-gap-table-2027.png
+    alt: "2027 federal holiday gap table printable with each date, holiday name and days since the one before"
+    pdf: "/news/downloads/federal-holiday-gaps-2027/federal-holiday-gap-table-2027.pdf"
+    png: "/news/downloads/federal-holiday-gaps-2027/federal-holiday-gap-table-2027.png"
+    pages: 1
 summary:
   - "Labor Day, Monday, Sept. 6, 2027, comes 80 days before Thanksgiving Day, Thursday, Nov. 25."
   - "Memorial Day, May 31, to Labor Day, Sept. 6, is 98 days."
@@ -28,7 +42,7 @@ internalLinks:
     label: "When is Labor Day"
   - href: "/when-is/thanksgiving/"
     label: "When is Thanksgiving"
-related: [federal-holidays-2027-observed-dates-list, federal-holidays-2028-dates-weekdays-opm-list, fiscal-year-2027-dates-federal-october-1-2026-september-30-2027]
+related: [canada-working-days-2027-by-month-federal, federal-holidays-2027-observed-dates-list, federal-holidays-2028-dates-weekdays-opm-list]
 draft: false
 assets:
   overlay: false

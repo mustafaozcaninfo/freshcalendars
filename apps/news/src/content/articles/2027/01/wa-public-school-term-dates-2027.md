@@ -30,7 +30,7 @@ faq:
     a: "Yes. The Department of Education page states that all dates are inclusive, so a term's end date is still a term date."
   - q: "Where are planned development days listed?"
     a: "The Department's term dates page does not list them. It tells families to check their school schedule."
-related: [uk-school-term-dates-2026-27-2027-28-half-term-easter-holidays, australia-daylight-saving-ends-april-4-2027-which-states, spring-break-2027-dates-school-districts]
+related: [victoria-school-term-dates-2027, uk-school-term-dates-2026-27-2027-28-half-term-easter-holidays, australia-daylight-saving-ends-april-4-2027-which-states]
 sources:
   - title: "Term dates - Department of Education"
     url: "https://www.education.wa.edu.au/term-dates"

@@ -52,7 +52,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [uk-local-elections-2027-registration-postal-vote-deadlines, uk-bank-holidays-2027-dates-england-scotland-northern-ireland, uk-clocks-go-forward-2027-march-28-bst]
+related: [denver-city-election-2027-april-6-ballot-deadlines, uk-local-elections-2027-registration-postal-vote-deadlines, uk-bank-holidays-2027-dates-england-scotland-northern-ireland]
 draft: false
 assets:
   overlay: false

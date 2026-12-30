@@ -54,7 +54,7 @@ internalLinks:
     label: "June 2027 printable calendar"
   - href: "/uk-holidays/"
     label: "UK holidays"
-related: [chelsea-flower-show-2027-dates-times-ticket-prices, edinburgh-fringe-and-tattoo-2027-dates-august-6-28, reading-and-leeds-festival-2027-dates-tickets-prices]
+related: [canadian-grand-prix-2027-montreal-dates-race-time, chelsea-flower-show-2027-dates-times-ticket-prices, edinburgh-fringe-and-tattoo-2027-dates-august-6-28]
 draft: false
 assets:
   overlay: false

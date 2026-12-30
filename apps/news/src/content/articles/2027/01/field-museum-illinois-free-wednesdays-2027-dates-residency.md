@@ -73,7 +73,7 @@ internalLinks:
     label: "January printable calendar"
   - href: "/april-calendars.html"
     label: "April printable calendar"
-related: [national-park-free-days-2027, washington-state-parks-discover-pass-free-days-2027, ebt-snap-discounts-2026-amazon-prime-access-walmart-plus-assist-museums]
+related: [yellowstone-campgrounds-2027-dates-recreation-gov, national-park-free-days-2027, washington-state-parks-discover-pass-free-days-2027]
 faq:
   - q: "Do Illinois residents need a coupon on a free day?"
     a: "No. The museum says no special coupon, ticket or pass is required to enter during Free Admission Days. Residency still has to be shown at the ticket desk."

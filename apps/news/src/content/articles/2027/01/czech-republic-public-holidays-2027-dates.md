@@ -33,7 +33,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/july-calendars.html"
     label: "July 2027 printable calendar"
-related: [netherlands-public-holidays-2027-official-dates, spain-national-holidays-2027-boe-list]
+related: [bc-statutory-holidays-2027, netherlands-public-holidays-2027-official-dates, spain-national-holidays-2027-boe-list]
 assets:
   noKit: "The only source prints Czech month names, which the kit's quote date check cannot read."
   overlay: false

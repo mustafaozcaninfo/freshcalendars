@@ -41,7 +41,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/february-calendars.html"
     label: "February 2027 printable calendar"
-related: [us-open-cup-2027-schedule-dates-rounds-final-december-15]
+related: [nba-play-in-tournament-2027-april-13-16-dates, us-open-cup-2027-schedule-dates-rounds-final-december-15]
 draft: false
 assets:
   overlay: false

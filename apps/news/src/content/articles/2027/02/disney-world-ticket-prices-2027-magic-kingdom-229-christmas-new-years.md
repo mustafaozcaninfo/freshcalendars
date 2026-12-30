@@ -46,6 +46,20 @@ assets:
         - cells: { ticket: "Animal Kingdom", date: "August 2027", price: "$119" }
           src: 1
           quote: "The lowest-priced ticket will be $119 for Disney's Animal Kingdom in August 2027."
+hero:
+  src: ../../../../assets/news/disney-world-ticket-prices-2027-magic-kingdom-229-christmas-new-years/disney-world-ticket-prices-2027-magic-kingdom-229-christmas-new-years.jpg
+  alt: "Magic Kingdom Peaks at $229: a bar chart comparing 2026 $209, 2027 $229"
+  title: "Disney World tickets, 2027"
+  caption: "Christmas Day and New Year's Eve one-day tickets, 2026 and 2027"
+downloads:
+  - group: "Disney World Ticket Prices 2027 printables"
+    title: "Disney World Ticket Prices 2027"
+    description: "Price table of reported Disney World one-day, one-park tickets for Magic Kingdom holiday dates and Animal Kingdom in August 2027."
+    preview: ../../../../assets/news/disney-world-tickets-2027/disney-world-ticket-prices-2027.png
+    alt: "Printable Disney World ticket prices 2027 table with Magic Kingdom at $229 and Animal Kingdom at $119"
+    pdf: "/news/downloads/disney-world-tickets-2027/disney-world-ticket-prices-2027.pdf"
+    png: "/news/downloads/disney-world-tickets-2027/disney-world-ticket-prices-2027.png"
+    pages: 1
 summary:
   - "A one-day, one-park Magic Kingdom ticket is priced at $229 for Christmas Day and New Year's Eve 2027."
   - "FOX 35 Orlando put the price for the same dates in 2026 at $209, a $20 difference."
@@ -71,7 +85,7 @@ internalLinks:
     label: "When is Christmas Day?"
   - href: "/when-is/new-years-eve/"
     label: "When is New Year's Eve?"
-related: [disneyland-crowd-calendar-2027-ticket-tiers-by-date, disney-ride-closures-january-2027-disneyland-disney-world, disneyland-socal-resident-ticket-2027-249-three-day-park-hopper]
+related: [127-yard-sale-2027-dates-august-5-8-route, disneyland-crowd-calendar-2027-ticket-tiers-by-date, disney-ride-closures-january-2027-disneyland-disney-world]
 draft: false
 ---
 

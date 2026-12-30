@@ -75,7 +75,7 @@ internalLinks:
     label: "October 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [louisville-home-garden-show-2027-hours-tickets-february-26-28, wisconsin-state-fair-2027-aug-5-15-dates-hours-prices, summerfest-2027-dates-june-24-july-10-milwaukee]
+related: [texas-renaissance-festival-2027-dates-hours, louisville-home-garden-show-2027-hours-tickets-february-26-28, wisconsin-state-fair-2027-aug-5-15-dates-hours-prices]
 draft: false
 ---
 

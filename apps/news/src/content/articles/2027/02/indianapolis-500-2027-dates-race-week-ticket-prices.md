@@ -85,7 +85,7 @@ internalLinks:
     label: "May printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [indycar-schedule-2027-17-races-indy-500-may-30, miami-grand-prix-2027-dates-race-time-tickets, kentucky-derby-2027-may-1-post-time-triple-crown-dates]
+related: [wnba-all-star-game-2027-july-31-chase-center-abc-time, indycar-schedule-2027-17-races-indy-500-may-30, miami-grand-prix-2027-dates-race-time-tickets]
 draft: false
 ---
 

@@ -6,6 +6,20 @@ publishedAt: "2027-01-25T16:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["yellowstone campgrounds open dates 2027", "yellowstone campgrounds 2027", "yellowstone camping reservations 2027", "madison campground opening date 2027"]
+hero:
+  src: ../../../../assets/news/yellowstone-campgrounds-2027-dates-recreation-gov/yellowstone-campgrounds-2027-dates-recreation-gov.jpg
+  alt: "Yellowstone camping from May 7: a timeline card with May 7 Madison, Bridge Bay, May 14 Fishing Bridge RV Park, May 28 Canyon, Tower Fall, June 15 Lewis Lake"
+  title: "Yellowstone camping 2027"
+  caption: "2027 campground opening dates from the National Park Service."
+downloads:
+  - group: "Yellowstone Campgrounds 2027 Trip Planner printables"
+    title: "Yellowstone Campgrounds 2027 Trip Planner"
+    description: "Yellowstone 2027 campground season dates and booking rules from the National Park Service, with a blank table for your own nights."
+    preview: ../../../../assets/news/yellowstone-campgrounds-2027/yellowstone-campground-trip-planner-2027.png
+    alt: "Printable Yellowstone 2027 campground trip planner with season dates and a blank table for nights"
+    pdf: "/news/downloads/yellowstone-campgrounds-2027/yellowstone-campground-trip-planner-2027.pdf"
+    png: "/news/downloads/yellowstone-campgrounds-2027/yellowstone-campground-trip-planner-2027.png"
+    pages: 1
 summary:
   - "Madison and Bridge Bay campgrounds open Friday, May 7, 2027, per the National Park Service; Madison runs through Saturday, Oct. 16."
   - "Eight campgrounds have 2027 season dates, Mammoth is open year-round, Pebble Creek is closed and Indian Creek is to be determined."
@@ -25,7 +39,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/june-calendars.html"
     label: "June 2027 printable calendar"
-related: [national-park-free-days-2027, parks-canada-reservation-dates-2027-by-park, georgia-state-park-camping-reservations-13-months-ahead]
+related: [virginia-4-pm-burning-law-2027-february-15-april-30, national-park-free-days-2027, parks-canada-reservation-dates-2027-by-park]
 draft: false
 assets:
   overlay: false

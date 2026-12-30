@@ -45,7 +45,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [federal-pay-raise-2027-civilian-freeze-military-raise-timeline, federal-pay-period-calendar-2027-pay-dates-nfc-gsa-printable, tsp-contribution-limit-2027-match-per-pay-period]
+related: [denver-minimum-wage-2027-19-84-january-1, federal-pay-raise-2027-civilian-freeze-military-raise-timeline, federal-pay-period-calendar-2027-pay-dates-nfc-gsa-printable]
 draft: false
 assets:
   overlay: false

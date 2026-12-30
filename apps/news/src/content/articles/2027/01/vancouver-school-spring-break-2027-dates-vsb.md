@@ -48,7 +48,7 @@ internalLinks:
     label: "March printable calendars"
   - href: "/printable-school-calendar.html"
     label: "Printable school calendar"
-related: [spring-break-2027-dates-school-districts, canada-long-weekends-2027-by-province-vacation-planner, lausd-calendar-2026-27-winter-break-spring-break]
+related: [st-patricks-festival-dublin-2027-dates-march-13-to-17, spring-break-2027-dates-school-districts, canada-long-weekends-2027-by-province-vacation-planner]
 draft: false
 assets:
   overlay: false

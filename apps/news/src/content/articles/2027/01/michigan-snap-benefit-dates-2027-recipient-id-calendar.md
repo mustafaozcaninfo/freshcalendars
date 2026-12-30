@@ -6,6 +6,20 @@ publishedAt: "2027-01-30T12:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["Michigan SNAP benefit dates 2027", "Michigan SNAP schedule by recipient ID", "Michigan SNAP deposit dates", "Michigan Bridge card dates 2027"]
+hero:
+  src: ../../../../assets/news/michigan-snap-benefit-dates-2027-recipient-id-calendar/michigan-snap-benefit-dates-2027-recipient-id-calendar.jpg
+  alt: "Michigan SNAP: Days 3 to 21: a list card with Digit 0 3rd of the month, Digit 1 5th of the month, Digit 2 7th of the month, Digit 3 9th of the month"
+  title: "Michigan SNAP 2027"
+  caption: "The last digit of your recipient ID sets the day."
+downloads:
+  - group: "Michigan SNAP Benefit Dates 2027 by Recipient ID printables"
+    title: "Michigan SNAP Benefit Dates 2027 by Recipient ID"
+    description: "Michigan SNAP benefit days by the last digit of the recipient ID, with weekdays for February to May 2027."
+    preview: ../../../../assets/news/snap-2027/michigan-snap-benefit-dates-2027.png
+    alt: "Printable table of Michigan SNAP benefit dates 2027 by recipient ID digit"
+    pdf: "/news/downloads/snap-2027/michigan-snap-benefit-dates-2027.pdf"
+    png: "/news/downloads/snap-2027/michigan-snap-benefit-dates-2027.png"
+    pages: 1
 summary:
   - "Michigan food assistance becomes available on the odd days from the 3rd to the 21st, set by the last digit of the head of household's recipient ID number."
   - "The recipient ID number is not printed on the Bridge card, and the case number does not set the day."
@@ -27,7 +41,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "printable yearly calendar"
-related: [snap-payment-schedule-january-2027-deposit-dates-by-state, connecticut-snap-benefit-dates-2027-client-id-calendar, snap-maximum-benefit-2027-allotments-income-limits-by-household-size]
+related: [florida-snap-benefit-dates-2027-case-number-calendar, snap-payment-schedule-january-2027-deposit-dates-by-state, connecticut-snap-benefit-dates-2027-client-id-calendar]
 assets:
   overlay: false
   kicker: "Michigan SNAP 2027"

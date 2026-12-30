@@ -52,6 +52,20 @@ assets:
           quote: "occasionally it can take up to 45 days"
       note:
         - "The first two times are averages. Each return is different, so your wait will vary."
+hero:
+  src: ../../../../assets/news/colorado-income-tax-refund-wait-3-5-weeks-direct-deposit-2027/colorado-income-tax-refund-wait-3-5-weeks-direct-deposit-2027.jpg
+  alt: "Colorado refunds: 3-5 weeks: a list card with 3-5 weeks E-file, direct deposit, Up to 3 months Paper return and check, 7 business days Deposit can take"
+  title: "Colorado income tax refunds"
+  caption: "Average wait for e-filed returns paid by direct deposit."
+downloads:
+  - group: "Colorado Income Tax Refund Wait Times printables"
+    title: "Colorado Income Tax Refund Wait Times, 2027 Filing"
+    description: "One-page Colorado refund sheet: e-file and paper return wait times, bank deposit timing and mailed check delivery."
+    preview: ../../../../assets/news/colorado-tax-refund-2027/colorado-income-tax-refund-wait-times-2027.png
+    alt: "Printable table of Colorado income tax refund wait times for e-filed and paper returns"
+    pdf: "/news/downloads/colorado-tax-refund-2027/colorado-income-tax-refund-wait-times-2027.pdf"
+    png: "/news/downloads/colorado-tax-refund-2027/colorado-income-tax-refund-wait-times-2027.png"
+    pages: 1
 summary:
   - "The Colorado Department of Revenue says to expect 3-5 weeks on average for an e-filed return with a direct deposit refund."
   - "A paper return with a paper refund check can take up to 3 months."
@@ -70,7 +84,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [tax-refund-schedule-2027-when-to-expect-your-refund, when-does-tax-season-start-2027-irs-filing-opening-date, tax-calendar-2027-irs-deadlines]
+related: [alaska-unemployment-max-weekly-benefit-2027-470-jan-3, tax-refund-schedule-2027-when-to-expect-your-refund, when-does-tax-season-start-2027-irs-filing-opening-date]
 draft: false
 ---
 

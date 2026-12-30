@@ -43,7 +43,7 @@ internalLinks:
     label: "June 2027 printable calendar"
   - href: "/july-calendars.html"
     label: "July 2027 printable calendar"
-related: [scorpions-tour-2027-dates-tickets-las-vegas-residency, metallica-m72-tour-2027-dates-tickets-presale, sam-fender-tickets-2027-stadium-tour-presale-general-sale-time]
+related: [megacon-orlando-2027-dates-tickets-and-deadlines, scorpions-tour-2027-dates-tickets-las-vegas-residency, metallica-m72-tour-2027-dates-tickets-presale]
 draft: false
 assets:
   noKit: "The May dates are on hand only as one comma list, which the kit quote check cannot read; a sheet without them would be incomplete."

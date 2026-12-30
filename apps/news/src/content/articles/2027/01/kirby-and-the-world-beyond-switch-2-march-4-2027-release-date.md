@@ -70,7 +70,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/printable-monthly-calendar.html"
     label: "Printable monthly calendar"
-related: [video-game-release-dates-2027-calendar, stellar-blade-switch-2-release-time-november-5, nintendo-black-friday-2026-deals-switch-2-bundle-dates]
+related: [lego-speed-champions-f1-march-1-2027-sets-prices, video-game-release-dates-2027-calendar, stellar-blade-switch-2-release-time-november-5]
 draft: false
 ---
 

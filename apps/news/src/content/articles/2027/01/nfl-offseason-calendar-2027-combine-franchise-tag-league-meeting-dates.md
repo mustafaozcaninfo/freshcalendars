@@ -113,7 +113,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/may-calendars.html"
     label: "May 2027 printable calendar"
-related: [nfl-free-agency-2027-league-year-march-11-dates, nfl-draft-2027-dates-location-washington, nfl-draft-order-2027-first-round-picks-traded]
+related: [bloomsday-2027-may-2-entry-fees-registration-opens-january-1, nfl-free-agency-2027-league-year-march-11-dates, nfl-draft-2027-dates-location-washington]
 draft: false
 ---
 

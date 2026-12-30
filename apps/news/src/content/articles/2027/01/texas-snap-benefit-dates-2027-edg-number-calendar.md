@@ -41,7 +41,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "printable yearly calendar"
-related: [snap-payment-schedule-january-2027-deposit-dates-by-state, snap-maximum-benefit-2027-allotments-income-limits-by-household-size, snap-payment-schedule-december-2026-deposit-dates-by-state]
+related: [irs-interest-rates-first-quarter-2027-8-percent, snap-payment-schedule-january-2027-deposit-dates-by-state, snap-maximum-benefit-2027-allotments-income-limits-by-household-size]
 assets:
   overlay: false
   kicker: "Texas SNAP 2027"

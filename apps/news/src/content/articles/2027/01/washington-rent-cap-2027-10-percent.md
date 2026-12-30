@@ -43,7 +43,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [exempt-salary-threshold-2027-by-state-california-washington, paid-family-leave-2027-rates-new-york-california-washington-new-jersey, minimum-wage-increases-january-1-2027-by-state]
+related: [pennsylvania-psers-pension-payment-dates-2027, exempt-salary-threshold-2027-by-state-california-washington, paid-family-leave-2027-rates-new-york-california-washington-new-jersey]
 assets:
   overlay: false
   kicker: "Washington rent cap, 2027"

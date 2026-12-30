@@ -46,7 +46,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [planets-2027-calendar-jupiter-mars-opposition-saturn-venus-elongation-dates, lucy-trojan-asteroid-flybys-august-september-2027, eclipses-2027-dates-times-total-solar-eclipse-august-2]
+related: [new-moon-dates-2027-times-by-time-zone, planets-2027-calendar-jupiter-mars-opposition-saturn-venus-elongation-dates, lucy-trojan-asteroid-flybys-august-september-2027]
 draft: false
 ---
 

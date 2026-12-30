@@ -40,7 +40,7 @@ internalLinks:
     label: "When is Martin Luther King Jr. Day?"
   - href: "/when-is/memorial-day/"
     label: "When is Memorial Day?"
-related: [long-weekends-2027-pto-planner-bridge-days, federal-holidays-2027-observed-dates-list, canada-long-weekends-2027-by-province-vacation-planner]
+related: [federal-holidays-2028-dates-weekdays-opm-list, long-weekends-2027-pto-planner-bridge-days, federal-holidays-2027-observed-dates-list]
 assets:
   overlay: false
   kicker: "Long weekends 2028"

@@ -6,6 +6,20 @@ publishedAt: "2027-01-25T18:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["virginia tech commencement 2027", "virginia tech commencement schedule", "virginia tech graduation 2027 times", "virginia tech spring 2027 commencement venues"]
+downloads:
+  - group: "Virginia Tech Spring 2027 Commencement Schedule printables"
+    title: "Virginia Tech Spring 2027 Commencement Schedule"
+    description: "Virginia Tech spring 2027 commencement days, times and venues for selected ceremonies on a printable sheet."
+    preview: ../../../../assets/news/virginia-tech-spring-2027-commencement/virginia-tech-spring-2027-commencement-schedule.png
+    alt: "Virginia Tech spring 2027 commencement printable with ceremony days, times, venues and colleges"
+    pdf: "/news/downloads/virginia-tech-spring-2027-commencement/virginia-tech-spring-2027-commencement-schedule.pdf"
+    png: "/news/downloads/virginia-tech-spring-2027-commencement/virginia-tech-spring-2027-commencement-schedule.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/virginia-tech-spring-2027-commencement-schedule-may-8-16-times-venues/virginia-tech-spring-2027-commencement-schedule-may-8-16-times-venues.jpg
+  alt: "Virginia Tech: May 8-16: tiles reading May 8 Medicine, 9 a.m., May 14 University, 8:30 a.m., May 16 D.C. Area, 1-3 p.m."
+  title: "Virginia Tech spring 2027"
+  caption: "University Commencement is Friday, May 14, at 8:30 a.m."
 summary:
   - "Virginia Tech's spring 2027 ceremonies fall between Saturday, May 8, and Sunday, May 16."
   - "University Commencement is at 8:30 a.m. Friday, May 14, in Lane Stadium."
@@ -28,7 +42,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/printable-school-calendar.html"
     label: "Printable school calendar"
-related: [university-of-alabama-spring-2027-commencement-times-by-college, penn-state-spring-2027-dates-spring-break-finals-commencement, wisconsin-spring-2027-dates-recess-exams-commencement]
+related: [university-of-florida-2027-commencement-dates-times-april-august, university-of-alabama-spring-2027-commencement-times-by-college, penn-state-spring-2027-dates-spring-break-finals-commencement]
 draft: false
 assets:
   overlay: false
@@ -36,7 +50,8 @@ assets:
   date: "2027-05-08"
   card: { top: "Commencement", big: "May 8-16", bottom: "Virginia Tech, 2027" }
   art:
-    kind: timeline
+    palette: 14
+    kind: tiles
     title: "Virginia Tech: May 8-16"
     dek: "University Commencement is Friday, May 14, at 8:30 a.m."
     items: [["May 8", "Medicine, 9 a.m."], ["May 14", "University, 8:30 a.m."], ["May 16", "D.C. Area, 1-3 p.m."]]

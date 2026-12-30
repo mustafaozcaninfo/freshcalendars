@@ -37,7 +37,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [us-dubai-saudi-israel-time-difference-after-november-1-2026, uk-clocks-go-forward-2027-march-28-bst, clock-changes-2027-when-does-daylight-saving-time-start-again-march-14]
+related: [new-york-paris-time-difference-march-2027-5-hours, us-dubai-saudi-israel-time-difference-after-november-1-2026, uk-clocks-go-forward-2027-march-28-bst]
 assets:
   noKit: "The clock-change kit needs saved U.S. Naval Observatory sunrise data, which has no Israeli city."
   overlay: false

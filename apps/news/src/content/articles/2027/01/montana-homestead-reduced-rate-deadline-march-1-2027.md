@@ -44,7 +44,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/may-calendars.html"
     label: "May 2027 printable calendar"
-related: [montana-property-tax-due-november-30-2026-yellowstone-december-3, georgia-homestead-exemption-deadline-april-1-2027, montana-legislature-2027-session-january-4-bill-request-deadlines]
+related: [bah-rates-2027-average-increase-2-3-percent-jan-1, montana-property-tax-due-november-30-2026-yellowstone-december-3, georgia-homestead-exemption-deadline-april-1-2027]
 draft: false
 assets:
   overlay: false

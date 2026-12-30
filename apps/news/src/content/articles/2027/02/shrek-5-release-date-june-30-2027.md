@@ -33,6 +33,20 @@ assets:
         - { label: "Trailer date", why: "none found" }
         - { label: "Ticket sale date", why: "none found" }
         - { label: "Runtime and rating", why: "none found" }
+hero:
+  src: ../../../../assets/news/shrek-5-release-date-june-30-2027/shrek-5-release-date-june-30-2027.jpg
+  alt: "Shrek 5 Opens June 30, 2027: a calendar page reading Wednesday 30, June 2027 In theaters"
+  title: "Shrek 5 in theaters"
+  caption: "Moved from Dec. 23, 2026, a shift of 189 days."
+downloads:
+  - group: "Shrek 5 2027 Release Date Card printables"
+    title: "Shrek 5 2027 Release Date Card"
+    description: "One-page 2027 date card for Shrek 5, set for theaters Wednesday, June 30, with tick boxes. Free to print."
+    preview: ../../../../assets/news/shrek-5-2027/shrek-5-release-date-card-2027.png
+    alt: "Printable Shrek 5 release date card for Wednesday, June 30, 2027, with tick boxes"
+    pdf: "/news/downloads/shrek-5-2027/shrek-5-release-date-card-2027.pdf"
+    png: "/news/downloads/shrek-5-2027/shrek-5-release-date-card-2027.png"
+    pages: 1
 summary:
   - "Shrek 5 is set to open on Wednesday, June 30, 2027, according to TheWrap, Variety and the Box Office Mojo calendar."
   - "The earlier date was Dec. 23, 2026, so the film moved 189 days, or 27 weeks."
@@ -64,7 +78,7 @@ internalLinks:
     label: "When is Independence Day?"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [2027-movies-release-dates-calendar, new-movies-in-theaters-december-2026-release-dates-avengers-doomsday-dune, frozen-3-release-date-november-24-2027-theaters]
+related: [the-legend-of-zelda-movie-release-date-april-30-2027, 2027-movies-release-dates-calendar, new-movies-in-theaters-december-2026-release-dates-avengers-doomsday-dune]
 draft: false
 ---
 

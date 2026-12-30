@@ -41,7 +41,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [minimum-wage-increases-january-1-2027-by-state, minimum-wage-canada-2027-by-province-next-raise-dates]
+related: [social-security-earnings-limit-2027-25560-per-year, minimum-wage-increases-january-1-2027-by-state, minimum-wage-canada-2027-by-province-next-raise-dates]
 assets:
   overlay: false
   kicker: "Denver minimum wage 2027"

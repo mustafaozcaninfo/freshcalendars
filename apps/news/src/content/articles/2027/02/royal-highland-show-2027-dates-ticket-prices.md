@@ -54,7 +54,7 @@ internalLinks:
     label: "June 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [edinburgh-fringe-and-tattoo-2027-dates-august-6-28, chelsea-flower-show-2027-dates-times-ticket-prices, uk-bank-holidays-2027-dates-england-scotland-northern-ireland]
+related: [epsom-derby-2027-date-derby-festival-june-4-5, edinburgh-fringe-and-tattoo-2027-dates-august-6-28, chelsea-flower-show-2027-dates-times-ticket-prices]
 draft: false
 assets:
   overlay: false

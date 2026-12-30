@@ -89,7 +89,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [tax-calendar-2027-irs-deadlines, 2027-tax-brackets-401k-hsa-limits-irs, 2026-required-minimum-distribution-deadline-ira-401k]
+related: [virginia-vrs-retiree-payment-dates-2027, tax-calendar-2027-irs-deadlines, 2027-tax-brackets-401k-hsa-limits-irs]
 draft: false
 ---
 

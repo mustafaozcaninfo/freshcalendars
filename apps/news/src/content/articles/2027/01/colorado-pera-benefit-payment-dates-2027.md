@@ -12,7 +12,8 @@ assets:
   date: "2027-01-29"
   card: { top: "First 2027 benefit payment", big: "Jan. 29", bottom: "Friday" }
   art:
-    kind: list
+    palette: 9
+    kind: tiles
     title: "Colorado PERA 2027: Jan. 29 first"
     dek: "Monthly benefit payment dates from Colorado PERA's event listings."
     items:
@@ -73,6 +74,20 @@ assets:
         - "May 31: the web address of this PERA event reads 2026. Check it with PERA."
       unconfirmed:
         - { label: "November 2027 payment date", why: "No event found on copera.org" }
+downloads:
+  - group: "Colorado PERA Benefit Payment Dates 2027 printables"
+    title: "Colorado PERA Benefit Payment Dates 2027"
+    description: "One-page table of Colorado PERA monthly benefit payment dates for 2027, with the weekday for each."
+    preview: ../../../../assets/news/colorado-pera-payment-dates-2027/colorado-pera-benefit-payment-dates-2027.png
+    alt: "Printable table of Colorado PERA benefit payment dates 2027 by month with weekdays"
+    pdf: "/news/downloads/colorado-pera-payment-dates-2027/colorado-pera-benefit-payment-dates-2027.pdf"
+    png: "/news/downloads/colorado-pera-payment-dates-2027/colorado-pera-benefit-payment-dates-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/colorado-pera-benefit-payment-dates-2027/colorado-pera-benefit-payment-dates-2027.jpg
+  alt: "Colorado PERA 2027: Jan. 29 first: tiles reading Jan. 29 Friday, Feb. 26 Friday, March 31 Wednesday, April 30 Friday"
+  title: "Colorado PERA payments 2027"
+  caption: "Monthly benefit payment dates from Colorado PERA's event listings."
 summary:
   - "Colorado PERA's home page lists Friday, Jan. 29, as the first monthly benefit payment of 2027."
   - "The May 31 entry is dated 2027, but its web address reads 2026."
@@ -91,7 +106,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [calpers-retirement-check-paydays-2027, calstrs-pay-dates-2027, illinois-trs-pay-dates-2027]
+related: [student-loan-earnings-test-which-programs-lose-federal-loans-2027, calpers-retirement-check-paydays-2027, calstrs-pay-dates-2027]
 draft: false
 ---
 

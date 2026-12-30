@@ -68,7 +68,7 @@ internalLinks:
     label: "Printable yearly calendar"
   - href: "/april-calendars.html"
     label: "April printable calendar"
-related: [first-day-hikes-2027-state-parks, ontario-parks-2027-operating-dates-camping-season, national-park-free-days-2027]
+related: [field-museum-illinois-free-wednesdays-2027-dates-residency, first-day-hikes-2027-state-parks, ontario-parks-2027-operating-dates-camping-season]
 faq:
   - q: "What time of day does a new booking date open?"
     a: "The Georgia State Parks reservations page states no opening hour or time zone for the window. The 4:00pm figure is the cutoff for booking a campsite on the day you arrive."

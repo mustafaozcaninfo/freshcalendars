@@ -44,7 +44,7 @@ internalLinks:
     label: "July printable calendars"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [new-laws-january-1-2027-by-state, virginia-paid-sick-leave-july-1-2027-employer-size]
+related: [reno-rodeo-cattle-drive-2027-june-13-17-cost, new-laws-january-1-2027-by-state, virginia-paid-sick-leave-july-1-2027-employer-size]
 draft: false
 assets:
   overlay: false

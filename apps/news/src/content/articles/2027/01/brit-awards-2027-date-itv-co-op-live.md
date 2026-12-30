@@ -81,7 +81,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [grammy-nominations-2027-date-69th-grammys-february-7, golden-globes-oscars-2027-dates-nominations-how-to-watch-awards-calendar, latin-grammys-2026-date-las-vegas-how-to-watch]
+related: [ll-cool-j-rock-the-bells-residency-2027-dolby-live-dates-tickets, grammy-nominations-2027-date-69th-grammys-february-7, golden-globes-oscars-2027-dates-nominations-how-to-watch-awards-calendar]
 draft: false
 ---
 

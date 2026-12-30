@@ -47,7 +47,7 @@ internalLinks:
     label: "When is Memorial Day?"
   - href: "/may-calendars.html"
     label: "May 2027 printable calendar"
-related: [mothers-day-2027-may-9-memorial-day-2027-may-31-long-weekend, federal-holidays-2027-observed-dates-list, veterans-day-parades-2026-by-city]
+related: [national-memorial-day-concert-2027-may-30-time-channel, mothers-day-2027-may-9-memorial-day-2027-may-31-long-weekend, federal-holidays-2027-observed-dates-list]
 assets:
   overlay: false
   kicker: "Memorial Day Parade 2027"

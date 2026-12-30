@@ -75,7 +75,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [cherry-blossom-festival-2027-centennial-dates-peak-bloom, boston-marathon-2027-qualifying-standards-registration-dates-april-19]
+related: [twins-2027-home-opener-april-2-rays-first-pitch-schedule, cherry-blossom-festival-2027-centennial-dates-peak-bloom, boston-marathon-2027-qualifying-standards-registration-dates-april-19]
 draft: false
 ---
 

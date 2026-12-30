@@ -41,7 +41,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "printable yearly calendar"
-related: [snap-payment-schedule-january-2027-deposit-dates-by-state, snap-maximum-benefit-2027-allotments-income-limits-by-household-size, snap-payment-schedule-december-2026-deposit-dates-by-state]
+related: [california-rent-cap-by-region-2026-2027, snap-payment-schedule-january-2027-deposit-dates-by-state, snap-maximum-benefit-2027-allotments-income-limits-by-household-size]
 assets:
   overlay: false
   kicker: "Georgia SNAP 2027"

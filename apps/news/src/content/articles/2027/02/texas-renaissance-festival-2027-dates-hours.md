@@ -87,7 +87,7 @@ internalLinks:
     label: "November printable calendar"
   - href: "/when-is/thanksgiving/"
     label: "When is Thanksgiving?"
-related: [state-fair-dates-2027-florida-ohio-new-york, minnesota-state-fair-2027-aug-26-sept-6-dates-hours]
+related: [disney-world-ticket-prices-2027-magic-kingdom-229-christmas-new-years, state-fair-dates-2027-florida-ohio-new-york, minnesota-state-fair-2027-aug-26-sept-6-dates-hours]
 draft: false
 ---
 

@@ -6,6 +6,11 @@ publishedAt: "2027-01-25T19:10:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["LL Cool J Las Vegas residency 2027", "LL Cool J 2027 dates", "LL Cool J Dolby Live", "LL Cool J tickets 2027"]
+hero:
+  src: ../../../../assets/news/ll-cool-j-rock-the-bells-residency-2027-dolby-live-dates-tickets/ll-cool-j-rock-the-bells-residency-2027-dolby-live-dates-tickets.jpg
+  alt: "LL Cool J: 5 Vegas Dates in May: tiles reading May 15 Saturday, May 16 Sunday, May 19 Wednesday, May 21 Friday, May 22 Saturday"
+  title: "LL Cool J in Las Vegas 2027"
+  caption: "May 15 to 22, 2027, at Dolby Live in Las Vegas."
 summary:
   - "LL Cool J's official website lists May 15, 16, 19, 21 and 22, 2027, at Dolby Live in Las Vegas."
   - "The first listed night is Saturday, May 15, and the fifth is Saturday, May 22."
@@ -28,7 +33,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [scorpions-tour-2027-dates-tickets-las-vegas-residency, rush-sphere-residency-2027-dates-tickets, edc-las-vegas-2027-dates-may-14-16-21-23]
+related: [age-of-innocence-netflix-february-18-2027-release-date, scorpions-tour-2027-dates-tickets-las-vegas-residency, rush-sphere-residency-2027-dates-tickets]
 draft: false
 assets:
   noKit: "The official page prints its dates only as numbers (05/15/2027), which the watch-guide quote check cannot read."
@@ -37,7 +42,8 @@ assets:
   date: "2027-05-15"
   card: { top: "First listed show", big: "Sat., May 15", bottom: "Dolby Live, Las Vegas" }
   art:
-    kind: list
+    palette: 4
+    kind: tiles
     title: "LL Cool J: 5 Vegas Dates in May"
     dek: "May 15 to 22, 2027, at Dolby Live in Las Vegas."
     items:

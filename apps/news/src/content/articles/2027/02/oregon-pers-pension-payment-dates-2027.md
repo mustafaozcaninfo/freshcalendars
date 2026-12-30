@@ -12,7 +12,8 @@ assets:
   date: "2027-01-04"
   card: { top: "First PERS deposit of 2027", big: "Jan. 4", bottom: "Monday" }
   art:
-    kind: tiles
+    palette: 4
+    kind: timeline
     title: "Oregon PERS: first deposit Jan. 4"
     dek: "May and August deposits are dated before the 1st."
     items:
@@ -49,6 +50,20 @@ assets:
         - { cells: { month: "October", mailed: "Sept. 30", date: "Oct. 1", day: "Friday" }, src: 1, quote: "October 1 September 30 October 1" }
         - { cells: { month: "November", mailed: "Oct. 29", date: "Nov. 1", day: "Monday" }, src: 1, quote: "November 1 October 29 November 1" }
         - { cells: { month: "December", mailed: "Nov. 30", date: "Dec. 1", day: "Wednesday" }, src: 1, quote: "December 1 November 30 December 1" }
+downloads:
+  - group: "Oregon PERS Pension Payment Dates 2027 printables"
+    title: "Oregon PERS Pension Payment Dates 2027"
+    description: "One-page table of the 2027 Oregon PERS monthly pension check mailing and direct deposit dates, with deposit weekdays."
+    preview: ../../../../assets/news/oregon-pers-payment-dates-2027/oregon-pers-pension-payment-dates-2027.png
+    alt: "Printable table of Oregon PERS pension payment dates 2027 with check mailing dates, direct deposit dates and weekdays"
+    pdf: "/news/downloads/oregon-pers-payment-dates-2027/oregon-pers-pension-payment-dates-2027.pdf"
+    png: "/news/downloads/oregon-pers-payment-dates-2027/oregon-pers-pension-payment-dates-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/oregon-pers-pension-payment-dates-2027/oregon-pers-pension-payment-dates-2027.jpg
+  alt: "Oregon PERS: first deposit Jan. 4: a timeline card with First 2027 deposit Jan. 4, May payment April 30, August payment July 30, December payment Dec. 1"
+  title: "Oregon PERS 2027 payments"
+  caption: "May and August deposits are dated before the 1st."
 summary:
   - "PERS lists Monday, Jan. 4, 2027, as the direct deposit date for the January pension payment."
   - "The May deposit is dated Friday, April 30, and the August deposit Friday, July 30."
@@ -67,7 +82,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [ohio-opers-pension-payment-dates-2027, pennsylvania-psers-pension-payment-dates-2027, calpers-retirement-check-paydays-2027]
+related: [michigan-snap-benefit-dates-2027-recipient-id-calendar, ohio-opers-pension-payment-dates-2027, pennsylvania-psers-pension-payment-dates-2027]
 draft: false
 ---
 

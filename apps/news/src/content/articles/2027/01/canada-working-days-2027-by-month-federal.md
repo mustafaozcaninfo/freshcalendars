@@ -43,7 +43,7 @@ internalLinks:
     label: "2027 printable yearly calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [canada-statutory-holidays-2027-federal-general-holidays, canada-long-weekends-2027-by-province-vacation-planner, working-days-2027-business-days-by-month-federal-nyse]
+related: [uk-working-days-2027-by-month-england-wales, canada-statutory-holidays-2027-federal-general-holidays, canada-long-weekends-2027-by-province-vacation-planner]
 draft: false
 assets:
   overlay: false

@@ -51,6 +51,20 @@ assets:
       unconfirmed:
         - { label: "Operating hours", why: "not listed on the 2027 event page" }
         - { label: "Festival price", why: "not given on the official pages" }
+hero:
+  src: ../../../../assets/news/knotts-boysenberry-festival-2027-dates-daily-march-12-april-11/knotts-boysenberry-festival-2027-dates-daily-march-12-april-11.jpg
+  alt: "Knott's: March 12 to April 11: a timeline card with March 12 Festival opens, April 11 Final day"
+  title: "Knott's Berry Farm 2027"
+  caption: "31 days of the Boysenberry Festival, opening on a Friday."
+downloads:
+  - group: "Knott's Boysenberry Festival 2027 Dates printables"
+    title: "Knott's Boysenberry Festival 2027 Dates"
+    description: "One-page sheet with the 2027 Knott's Boysenberry Festival dates, weekdays, length and the 2026 run for comparison."
+    preview: ../../../../assets/news/knotts-boysenberry-festival-2027/knotts-boysenberry-festival-2027-dates-sheet.png
+    alt: "Printable table of Knott's Boysenberry Festival 2027 dates from March 12 to April 11"
+    pdf: "/news/downloads/knotts-boysenberry-festival-2027/knotts-boysenberry-festival-2027-dates-sheet.pdf"
+    png: "/news/downloads/knotts-boysenberry-festival-2027/knotts-boysenberry-festival-2027-dates-sheet.png"
+    pages: 1
 summary:
   - "Knott's Boysenberry Festival 2027 runs daily from Friday, March 12, to Sunday, April 11."
   - "The run is 31 days, with 10 Saturdays and Sundays."
@@ -78,7 +92,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/april-calendars.html"
     label: "April 2027 printable calendar"
-related: [dollywood-2027-season-opening-march-11-passes-dates, busch-gardens-tampa-2027-event-dates-food-wine-concerts, six-flags-holiday-in-the-park-2026-dates-by-park]
+related: [busch-gardens-williamsburg-2027-event-dates-calendar, dollywood-2027-season-opening-march-11-passes-dates, busch-gardens-tampa-2027-event-dates-food-wine-concerts]
 draft: false
 ---
 

@@ -41,7 +41,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [wnba-draft-2027-april-12-season-start-may-7, toronto-maple-leafs-schedule-january-2027-game-times-tv-printable, portland-trail-blazers-schedule-january-2027-game-times-tv-printable]
+related: [belmont-stakes-2027-june-5-tickets-prices-belmont-park, wnba-draft-2027-april-12-season-start-may-7, toronto-maple-leafs-schedule-january-2027-game-times-tv-printable]
 draft: false
 assets:
   overlay: false

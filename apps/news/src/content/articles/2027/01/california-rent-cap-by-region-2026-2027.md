@@ -38,7 +38,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [paid-family-leave-2027-rates-new-york-california-washington-new-jersey, exempt-salary-threshold-2027-by-state-california-washington, minimum-wage-increases-january-1-2027-by-state]
+related: [seattle-minimum-wage-2027-22-14-january-1, paid-family-leave-2027-rates-new-york-california-washington-new-jersey, exempt-salary-threshold-2027-by-state-california-washington]
 assets:
   overlay: false
   kicker: "California rent cap 2026-2027"

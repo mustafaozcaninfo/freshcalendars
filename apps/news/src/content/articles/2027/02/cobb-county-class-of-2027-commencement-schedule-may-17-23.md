@@ -44,7 +44,7 @@ internalLinks:
     label: "Printable school-year calendar"
   - href: "/may-calendars.html"
     label: "May printable calendar"
-related: [cobb-county-school-calendar-2026-27-breaks-holidays, cobb-county-school-calendar-2027-28-first-day-august-2, class-of-2027-graduation-year-chart-grade-by-birth-year]
+related: [ohio-state-spring-2027-commencement-ohio-stadium-may-9, cobb-county-school-calendar-2026-27-breaks-holidays, cobb-county-school-calendar-2027-28-first-day-august-2]
 assets:
   overlay: false
   kicker: "Cobb graduations 2027"

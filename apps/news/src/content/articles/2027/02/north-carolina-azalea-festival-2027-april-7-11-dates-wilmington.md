@@ -82,7 +82,7 @@ internalLinks:
     label: "April printable calendars"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [cherry-blossom-festival-2027-centennial-dates-peak-bloom, jazz-fest-2027-dates-april-22-may-2-lineup-tickets, spring-break-2027-dates-school-districts]
+related: [south-korea-public-holidays-2027-dates, cherry-blossom-festival-2027-centennial-dates-peak-bloom, jazz-fest-2027-dates-april-22-may-2-lineup-tickets]
 draft: false
 ---
 

@@ -39,7 +39,7 @@ internalLinks:
     label: "July 2027 printable calendar"
   - href: "/august-calendars.html"
     label: "August 2027 printable calendar"
-related: [louisville-home-garden-show-2027-hours-tickets-february-26-28, philadelphia-flower-show-2027-dates-hours-tickets]
+related: [alabama-spring-turkey-season-2027-zone-dates, louisville-home-garden-show-2027-hours-tickets-february-26-28, philadelphia-flower-show-2027-dates-hours-tickets]
 draft: false
 assets:
   overlay: false

@@ -56,7 +56,7 @@ internalLinks:
     label: "February printable calendars"
   - href: "/september-calendars.html"
     label: "September printable calendars"
-related: [uk-school-term-dates-2026-27-2027-28-half-term-easter-holidays, liverpool-school-term-dates-2026-27-2027-28, uk-school-christmas-holidays-2026-break-up-dates-by-council]
+related: [canada-disability-benefit-2027-payment-dates, uk-school-term-dates-2026-27-2027-28-half-term-easter-holidays, liverpool-school-term-dates-2026-27-2027-28]
 draft: false
 assets:
   overlay: false

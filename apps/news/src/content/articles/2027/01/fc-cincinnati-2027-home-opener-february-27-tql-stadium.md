@@ -44,7 +44,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [mls-2027-sprint-season-schedule-february-19-opener, leagues-cup-2027-schedule-dates-phase-one-final, nwsl-2027-schedule-season-opens-february-11-decision-day]
+related: [cactus-league-2027-schedule-opening-day-february-19, mls-2027-sprint-season-schedule-february-19-opener, leagues-cup-2027-schedule-dates-phase-one-final]
 assets:
   overlay: false
   kicker: "FC Cincinnati 2027"

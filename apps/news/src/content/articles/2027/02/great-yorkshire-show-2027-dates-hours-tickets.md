@@ -49,7 +49,7 @@ internalLinks:
     label: "July 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [royal-highland-show-2027-dates-ticket-prices, chelsea-flower-show-2027-dates-times-ticket-prices, uk-bank-holidays-2027-dates-england-scotland-northern-ireland]
+related: [henley-royal-regatta-2027-dates-enclosure-tickets, royal-highland-show-2027-dates-ticket-prices, chelsea-flower-show-2027-dates-times-ticket-prices]
 draft: false
 assets:
   overlay: false

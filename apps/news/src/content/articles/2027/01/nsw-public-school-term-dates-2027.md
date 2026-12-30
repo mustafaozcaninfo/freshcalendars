@@ -41,7 +41,7 @@ internalLinks:
     label: "February printable calendar"
   - href: "/april-calendars.html"
     label: "April printable calendar"
-related: [uk-school-term-dates-2026-27-2027-28-half-term-easter-holidays, spring-break-2027-dates-school-districts, australia-daylight-saving-ends-april-4-2027-which-states]
+related: [wa-public-school-term-dates-2027, uk-school-term-dates-2026-27-2027-28-half-term-easter-holidays, spring-break-2027-dates-school-districts]
 assets:
   overlay: false
   kicker: "NSW public schools 2027"

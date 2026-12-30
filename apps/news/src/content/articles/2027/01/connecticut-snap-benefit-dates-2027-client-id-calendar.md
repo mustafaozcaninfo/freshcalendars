@@ -44,7 +44,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "printable yearly calendar"
-related: [snap-payment-schedule-january-2027-deposit-dates-by-state, snap-maximum-benefit-2027-allotments-income-limits-by-household-size, liheap-2026-27-heating-help-winter-shutoff-rules-by-state]
+related: [san-diego-county-property-tax-due-february-1-2027, snap-payment-schedule-january-2027-deposit-dates-by-state, snap-maximum-benefit-2027-allotments-income-limits-by-household-size]
 assets:
   overlay: false
   kicker: "Connecticut SNAP 2027"

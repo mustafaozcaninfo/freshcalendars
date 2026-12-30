@@ -77,7 +77,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/april-calendars.html"
     label: "April 2027 printable calendar"
-related: [new-on-hulu-december-2026-release-dates, new-on-hulu-november-2026-release-dates, prodigies-apple-tv-will-sharpe-february-10-2027-premiere]
+related: [the-bachelor-season-30-premiere-march-21-2027-abc, new-on-hulu-december-2026-release-dates, new-on-hulu-november-2026-release-dates]
 draft: false
 ---
 

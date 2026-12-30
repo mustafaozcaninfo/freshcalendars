@@ -42,7 +42,7 @@ internalLinks:
     label: "June printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [2027-elections-calendar-governor-races-kentucky-louisiana-mississippi, texas-election-calendar-2027-may-1-november-2-deadlines, colorado-ballot-measures-2026-amendments-propositions-explained]
+related: [minnesota-2027-township-primary-general-election-dates, 2027-elections-calendar-governor-races-kentucky-louisiana-mississippi, texas-election-calendar-2027-may-1-november-2-deadlines]
 draft: false
 assets:
   overlay: false

@@ -58,7 +58,7 @@ internalLinks:
     label: "October 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [f1-calendar-2027-race-dates-sprint-weekends-printable, miami-grand-prix-2027-dates-race-time-tickets, las-vegas-grand-prix-2026-schedule-race-time-by-time-zone]
+related: [laver-cup-2027, f1-calendar-2027-race-dates-sprint-weekends-printable, miami-grand-prix-2027-dates-race-time-tickets]
 draft: false
 hero:
   src: ../../../../assets/news/united-states-grand-prix-2027-austin-dates-race-time/united-states-grand-prix-2027-austin-dates-race-time.jpg

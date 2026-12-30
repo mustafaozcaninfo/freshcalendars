@@ -70,7 +70,7 @@ internalLinks:
     label: "November printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [zoo-lights-2026-dates-national-zoo-bronx-lincoln-park-la-denver-houston, denver-public-schools-calendar-2026-27-breaks, denver-restaurant-week-2027-march-5-14-prices]
+related: [oregon-state-parks-2027-parking-permit-prices-january-1-day-use-may-1, zoo-lights-2026-dates-national-zoo-bronx-lincoln-park-la-denver-houston, denver-public-schools-calendar-2026-27-breaks]
 draft: false
 ---
 

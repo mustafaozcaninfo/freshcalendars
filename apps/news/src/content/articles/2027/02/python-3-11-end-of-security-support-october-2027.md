@@ -20,6 +20,11 @@ assets:
       - ["Oct. 24, 2022", "3.11.0 final"]
       - ["April 2, 2024", "3.11.9 release"]
       - ["October 2027", "End of life"]
+hero:
+  src: ../../../../assets/news/python-3-11-end-of-security-support-october-2027/python-3-11-end-of-security-support-october-2027.jpg
+  alt: "Python 3.11 Ends October 2027: a timeline card with Oct. 24, 2022 3.11.0 final, April 2, 2024 3.11.9 release, October 2027 End of life"
+  title: "Python support dates, 2027"
+  caption: "Security fixes for 3.11 are source only until then."
 summary:
   - "The Python Developer's Guide schedules the end of life of Python 3.11 for October 2027 and names no day."
   - "Security fix releases for 3.11 are source only and come as needed until October 2027."
@@ -43,7 +48,7 @@ internalLinks:
     label: "Printable yearly calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [node-js-22-end-of-life-april-30-2027, ubuntu-22-04-standard-support-ends-may-2027, windows-11-25h2-home-pro-end-of-support-october-13-2027]
+related: [the-duskbloods-switch-2-march-18-2027-release-date-price, node-js-22-end-of-life-april-30-2027, ubuntu-22-04-standard-support-ends-may-2027]
 draft: false
 ---
 

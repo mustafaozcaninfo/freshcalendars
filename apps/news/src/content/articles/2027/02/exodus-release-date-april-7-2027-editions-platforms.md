@@ -67,7 +67,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/printable-monthly-calendar.html"
     label: "Printable monthly calendar"
-related: [video-game-release-dates-2027-calendar, metro-2039-release-date-february-4-2027-platforms, fable-release-date-february-23-2027-early-access-editions]
+related: [python-3-11-end-of-security-support-october-2027, video-game-release-dates-2027-calendar, metro-2039-release-date-february-4-2027-platforms]
 draft: false
 ---
 

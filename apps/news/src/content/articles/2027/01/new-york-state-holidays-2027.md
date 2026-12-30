@@ -79,7 +79,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [new-york-state-employee-paydays-2027, presidents-day-2027-february-15-whats-open-closed, martin-luther-king-jr-day-2027-january-18-whats-closed]
+related: [china-public-holidays-2027-spring-festival-nine-days-off, new-york-state-employee-paydays-2027, presidents-day-2027-february-15-whats-open-closed]
 draft: false
 ---
 

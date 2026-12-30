@@ -70,7 +70,7 @@ internalLinks:
     label: "June printable calendar"
   - href: "/july-calendars.html"
     label: "July printable calendar"
-related: [houston-isd-calendar-2026-27-holidays-breaks]
+related: [sturgis-rally-2027-aug-6-15-dates-events-schedule, houston-isd-calendar-2026-27-holidays-breaks]
 draft: false
 ---
 

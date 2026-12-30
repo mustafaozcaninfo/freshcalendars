@@ -84,7 +84,7 @@ internalLinks:
     label: "August 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [state-fair-dates-2027-florida-ohio-new-york, minnesota-state-fair-2027-aug-26-sept-6-dates-hours, august-2027-important-dates-holidays-days-until]
+related: [brimfield-antique-week-2027-dates-may-july-september, state-fair-dates-2027-florida-ohio-new-york, minnesota-state-fair-2027-aug-26-sept-6-dates-hours]
 draft: false
 ---
 

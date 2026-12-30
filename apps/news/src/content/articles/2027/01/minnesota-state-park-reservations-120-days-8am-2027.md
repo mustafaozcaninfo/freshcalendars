@@ -78,7 +78,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [parks-canada-reservation-dates-2027-by-park, washington-state-parks-discover-pass-free-days-2027, first-day-hikes-2027-state-parks]
+related: [delaware-state-parks-annual-pass-2027-prices-march-1-to-november-30, parks-canada-reservation-dates-2027-by-park, washington-state-parks-discover-pass-free-days-2027]
 draft: false
 ---
 

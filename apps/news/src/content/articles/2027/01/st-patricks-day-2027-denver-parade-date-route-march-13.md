@@ -44,7 +44,7 @@ internalLinks:
     label: "March printable calendars"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [st-patricks-day-2027-wednesday-march-17-parades-by-city, denver-restaurant-week-2027-march-5-14-prices, veterans-day-parades-2026-by-city]
+related: [indiana-state-holidays-2027, st-patricks-day-2027-wednesday-march-17-parades-by-city, denver-restaurant-week-2027-march-5-14-prices]
 draft: false
 assets:
   overlay: false

@@ -123,7 +123,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/november-calendars.html"
     label: "November printable calendar"
-related: [winterlicious-2027-dates-january-29-february-11-toronto, canada-long-weekends-2027-by-province-vacation-planner, cherry-blossom-festival-2027-centennial-dates-peak-bloom]
+related: [uk-universal-credit-rates-2027-28-standard-allowance-april, winterlicious-2027-dates-january-29-february-11-toronto, canada-long-weekends-2027-by-province-vacation-planner]
 draft: false
 ---
 

@@ -39,7 +39,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [moon-phases-2027-full-moon-calendar, moon-phase-tonight-january-2027-moon-calendar, calendar-quarters-2027-q1-q4-dates-days]
+related: [total-solar-eclipse-july-22-2028-australia-times-path, moon-phases-2027-full-moon-calendar, moon-phase-tonight-january-2027-moon-calendar]
 draft: false
 assets:
   noKit: "The sky-night sheet needs a meteor rate and a viewing direction from a source, which these Moon phase times do not give."

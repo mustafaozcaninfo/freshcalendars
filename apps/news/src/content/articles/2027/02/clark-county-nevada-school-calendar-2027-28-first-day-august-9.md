@@ -6,6 +6,20 @@ publishedAt: "2027-02-07T09:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["clark county school district calendar 2027-28", "ccsd calendar 2027-28", "clark county nv school calendar 2027-2028", "ccsd first day of school 2027"]
+downloads:
+  - group: "Clark County School District 2027-28 Key Dates printables"
+    title: "Clark County School District 2027-28 Key Dates"
+    description: "Selected 2027-28 Clark County School District dates: first day, holidays, winter break, spring break and last day, from the student calendar."
+    preview: ../../../../assets/news/clark-county-school-district-2027-28/clark-county-school-district-key-dates-2027-28.png
+    alt: "Printable table of Clark County School District 2027-28 key dates, from the first day of classes to the last day of school"
+    pdf: "/news/downloads/clark-county-school-district-2027-28/clark-county-school-district-key-dates-2027-28.pdf"
+    png: "/news/downloads/clark-county-school-district-2027-28/clark-county-school-district-key-dates-2027-28.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/clark-county-nevada-school-calendar-2027-28-first-day-august-9/clark-county-nevada-school-calendar-2027-28-first-day-august-9.jpg
+  alt: "Classes begin Aug. 9, 2027: tiles reading Aug. 9 Classes begin, Dec. 20 Winter break, March 13 Spring break, May 19 Last day"
+  title: "CCSD 2027-28 student calendar"
+  caption: "Clark County School District student calendar for 2027-28, Nevada"
 summary:
   - "Classes begin Monday, Aug. 9, 2027, in the Clark County School District in Nevada, and the school year ends Friday, May 19, 2028."
   - "Winter break has no school Dec. 20 to Dec. 31, 2027, and classes resume Tuesday, Jan. 4, 2028."
@@ -30,7 +44,7 @@ internalLinks:
     label: "August printable calendar"
   - href: "/march-calendars.html"
     label: "March printable calendar"
-related: [clark-county-school-district-calendar-2026-27-breaks, cobb-county-school-calendar-2027-28-first-day-august-2, school-calendar-2027-28-approval-tracker]
+related: [july-2027-bar-exam-dates-nextgen-states-list, clark-county-school-district-calendar-2026-27-breaks, cobb-county-school-calendar-2027-28-first-day-august-2]
 draft: false
 assets:
   overlay: false
@@ -38,7 +52,8 @@ assets:
   date: "2027-08-09"
   card: { top: "First day of classes", big: "Mon., Aug. 9", bottom: "Last day Fri., May 19, 2028" }
   art:
-    kind: timeline
+    palette: 14
+    kind: tiles
     title: "Classes begin Aug. 9, 2027"
     dek: "Clark County School District student calendar for 2027-28, Nevada"
     items:

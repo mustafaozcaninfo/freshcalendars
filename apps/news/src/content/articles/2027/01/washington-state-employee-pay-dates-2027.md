@@ -99,7 +99,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [texas-state-payroll-dates-2027, new-york-state-employee-paydays-2027, semi-monthly-pay-schedule-2027-15th-and-last-day-paydays]
+related: [colorado-pera-benefit-payment-dates-2027, texas-state-payroll-dates-2027, new-york-state-employee-paydays-2027]
 draft: false
 ---
 

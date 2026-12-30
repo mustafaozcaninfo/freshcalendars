@@ -41,7 +41,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/april-calendars.html"
     label: "April 2027 printable calendar"
-related: [college-world-series-2027-june-18-charles-schwab-field-omaha, us-open-cup-2027-schedule-dates-rounds-final-december-15]
+related: [bay-to-breakers-2027-may-16-start-times-entry-prices, college-world-series-2027-june-18-charles-schwab-field-omaha, us-open-cup-2027-schedule-dates-rounds-final-december-15]
 assets:
   overlay: false
   kicker: "Savannah Bananas 2027"

@@ -32,7 +32,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/may-calendars.html"
     label: "May 2027 printable calendar"
-related: [sam-fender-tickets-2027-stadium-tour-presale-general-sale-time, u2-tickets-2027-tour-uk-europe-presale-general-sale-november-6-time, gracie-abrams-australia-tour-2027-dates-tickets]
+related: [the-morning-show-season-5-final-season-premiere-march-31-2027, sam-fender-tickets-2027-stadium-tour-presale-general-sale-time, u2-tickets-2027-tour-uk-europe-presale-general-sale-november-6-time]
 draft: false
 assets:
   noKit: "The source lists no show times, and a watch guide would label these concert dates as Eastern Time with times unannounced."

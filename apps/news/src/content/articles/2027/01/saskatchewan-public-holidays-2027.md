@@ -44,7 +44,7 @@ internalLinks:
     label: "When is Thanksgiving in Canada"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [canada-statutory-holidays-2027-federal-general-holidays, family-day-2027-canada-february-15-provinces-whats-closed, canada-long-weekends-2027-by-province-vacation-planner]
+related: [national-memorial-day-parade-2027-may-31-start-time-route, canada-statutory-holidays-2027-federal-general-holidays, family-day-2027-canada-february-15-provinces-whats-closed]
 assets:
   overlay: false
   kicker: "Saskatchewan holidays 2027"

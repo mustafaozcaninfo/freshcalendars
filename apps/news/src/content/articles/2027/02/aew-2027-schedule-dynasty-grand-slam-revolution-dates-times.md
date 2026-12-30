@@ -44,7 +44,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/april-calendars.html"
     label: "April 2027 printable calendar"
-related: [aew-worlds-end-2026-date-start-time-minneapolis, royal-rumble-2027-date-february-6-state-farm-stadium-glendale, wwe-events-january-2027-raw-smackdown-europe-tour-dates]
+related: [marine-corps-marathon-2027-registration-fees-april-5, aew-worlds-end-2026-date-start-time-minneapolis, royal-rumble-2027-date-february-6-state-farm-stadium-glendale]
 assets:
   overlay: false
   kicker: "AEW 2027 dates and start times"

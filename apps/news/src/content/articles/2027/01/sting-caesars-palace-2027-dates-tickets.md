@@ -30,7 +30,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/october-calendars.html"
     label: "October 2027 printable calendar"
-related: [scorpions-tour-2027-dates-tickets-las-vegas-residency, latin-grammys-2026-date-las-vegas-how-to-watch, edc-las-vegas-2027-dates-may-14-16-21-23]
+related: [actor-awards-2027-date-netflix-february-28, scorpions-tour-2027-dates-tickets-las-vegas-residency, latin-grammys-2026-date-las-vegas-how-to-watch]
 draft: false
 assets:
   noKit: "The release prints each month's show dates as one list of day numbers, so no kit can quote a source line per show."

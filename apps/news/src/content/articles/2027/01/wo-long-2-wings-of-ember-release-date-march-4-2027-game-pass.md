@@ -78,7 +78,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [video-game-release-dates-2027-calendar, until-dawn-2-release-date-january-28-2027-ps5-price, xbox-game-pass-january-2027-games-reported-leaving-december-31]
+related: [kirby-and-the-world-beyond-switch-2-march-4-2027-release-date, video-game-release-dates-2027-calendar, until-dawn-2-release-date-january-28-2027-ps5-price]
 draft: false
 ---
 

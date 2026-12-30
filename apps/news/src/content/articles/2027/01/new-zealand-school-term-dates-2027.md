@@ -32,7 +32,7 @@ faq:
     a: "The Ministry gives 5 to 6 weeks, counted from the school's closing date until its opening date the following year."
   - q: "When is the mid-term start date in Term 1?"
     a: "The Ministry's 2027 cohort entry table lists March 8, 2027."
-related: [uk-school-term-dates-2026-27-2027-28-half-term-easter-holidays, australia-daylight-saving-ends-april-4-2027-which-states]
+related: [queensland-school-term-dates-2027, uk-school-term-dates-2026-27-2027-28-half-term-easter-holidays, australia-daylight-saving-ends-april-4-2027-which-states]
 sources:
   - title: "2027 School Terms and Holidays (Website Term Dates 2027 and 2028)"
     url: "https://web-assets.education.govt.nz/s3fs-public/2025-05/Website%20Term%20Dates%202027%20and%202028.docx?VersionId=V.dm950wqomb1zrLX5xKd_oTosAL2XoB"

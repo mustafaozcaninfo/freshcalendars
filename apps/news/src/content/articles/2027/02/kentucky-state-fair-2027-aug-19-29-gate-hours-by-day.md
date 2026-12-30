@@ -61,6 +61,20 @@ assets:
         - { label: "Hours for Aug. 20, 22, 24, 25 and 26", why: "Not on this sheet; see the Fair Hours page" }
         - { label: "General admission price", why: "Not posted on the Tickets page" }
         - { label: "Thrill Ville hours", why: "Not set on the Fair Hours page" }
+hero:
+  src: ../../../../assets/news/kentucky-state-fair-2027-aug-19-29-gate-hours-by-day/kentucky-state-fair-2027-aug-19-29-gate-hours-by-day.jpg
+  alt: "State fair gates open 7 a.m.: a list card with 7 a.m. Gates open daily, 11 p.m. Outside closes Aug. 21, 6 p.m. Barns close Aug. 29, Closed Barns, Mon. Aug. 23"
+  title: "Kentucky State Fair 2027"
+  caption: "Kentucky State Fair, Aug. 19 to Aug. 29, 2027, in Louisville."
+downloads:
+  - group: "Kentucky State Fair 2027 Hours printables"
+    title: "Kentucky State Fair 2027 Hours, Aug. 19-29"
+    description: "Barn, outside, South Wing, North Wing/Equine and Thrill Ville hours for six days of the 2027 Kentucky State Fair, Aug. 19 to 29."
+    preview: ../../../../assets/news/kentucky-state-fair-2027/kentucky-state-fair-2027-gate-building-hours.png
+    alt: "Printable Kentucky State Fair 2027 hours grid with barn, outside and hall times for six days from Aug. 19 to Aug. 29"
+    pdf: "/news/downloads/kentucky-state-fair-2027/kentucky-state-fair-2027-gate-building-hours.pdf"
+    png: "/news/downloads/kentucky-state-fair-2027/kentucky-state-fair-2027-gate-building-hours.png"
+    pages: 1
 summary:
   - "The 2027 Kentucky State Fair in Louisville runs 11 days, Thursday, Aug. 19, through Sunday, Aug. 29."
   - "Gates open at 7 a.m. daily, and gate entry closes one hour before the outside area does."
@@ -88,7 +102,7 @@ internalLinks:
     label: "August 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [illinois-state-fair-2027-aug-12-22-dates-prices, minnesota-state-fair-2027-aug-26-sept-6-dates-hours, wisconsin-state-fair-2027-aug-5-15-dates-hours-prices]
+related: [houston-summer-enrichment-program-2027-dates-cost, illinois-state-fair-2027-aug-12-22-dates-prices, minnesota-state-fair-2027-aug-26-sept-6-dates-hours]
 draft: false
 ---
 

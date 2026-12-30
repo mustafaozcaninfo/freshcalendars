@@ -82,7 +82,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [boston-marathon-2027-qualifying-standards-registration-dates-april-19, berlin-marathon-2027-september-26-registration-fee-215-euros, cherry-blossom-festival-2027-centennial-dates-peak-bloom]
+related: [ufc-february-march-2027-fight-night-schedule-start-times, boston-marathon-2027-qualifying-standards-registration-dates-april-19, berlin-marathon-2027-september-26-registration-fee-215-euros]
 draft: false
 ---
 

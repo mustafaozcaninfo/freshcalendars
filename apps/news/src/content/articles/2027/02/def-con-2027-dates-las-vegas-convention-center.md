@@ -43,7 +43,7 @@ internalLinks:
     label: "August 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [ces-2027-dates-keynotes-las-vegas, gdc-2027-dates-moscone-march-1-4-festival-of-gaming, pax-east-2027-dates-badge-prices]
+related: [pax-west-2027-dates-seattle-september-3-6, ces-2027-dates-keynotes-las-vegas, gdc-2027-dates-moscone-march-1-4-festival-of-gaming]
 draft: false
 ---
 

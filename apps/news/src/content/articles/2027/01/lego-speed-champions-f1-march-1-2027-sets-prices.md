@@ -77,7 +77,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [f1-calendar-2027-race-dates-sprint-weekends-printable, f1-2027-pre-season-testing-bahrain-february-24-27-dates, lego-advent-calendars-2026-prices-whats-inside]
+related: [ubuntu-22-04-standard-support-ends-may-2027, f1-calendar-2027-race-dates-sprint-weekends-printable, f1-2027-pre-season-testing-bahrain-february-24-27-dates]
 draft: false
 ---
 

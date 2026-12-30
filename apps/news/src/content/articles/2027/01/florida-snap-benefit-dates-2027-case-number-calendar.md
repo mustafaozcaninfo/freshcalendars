@@ -6,6 +6,20 @@ publishedAt: "2027-01-29T13:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["Florida SNAP benefit dates 2027 by case number", "Florida SNAP deposit dates 2027", "Florida food stamp schedule 2027"]
+hero:
+  src: ../../../../assets/news/florida-snap-benefit-dates-2027-case-number-calendar/florida-snap-benefit-dates-2027-case-number-calendar.jpg
+  alt: "Florida SNAP: Days 1 to 28: tiles reading Issue days 1st to 28th, Case number digits 8th and 9th, Weekends, holidays Included"
+  title: "Florida SNAP 2027"
+  caption: "Your Florida case number sets the day."
+downloads:
+  - group: "Florida SNAP Benefit Dates 2027 printables"
+    title: "Florida SNAP Benefit Dates 2027: Monthly Windows"
+    description: "Florida SNAP issue windows for each month of 2027, with first day, 28th day and weekend dates."
+    preview: ../../../../assets/news/snap-2027/florida-snap-benefit-dates-2027.png
+    alt: "Printable table of Florida SNAP benefit date windows for each month of 2027"
+    pdf: "/news/downloads/snap-2027/florida-snap-benefit-dates-2027.pdf"
+    png: "/news/downloads/snap-2027/florida-snap-benefit-dates-2027.png"
+    pages: 1
 summary:
   - "The Florida Department of Children and Families issues Supplemental Nutrition Assistance Program (SNAP) benefits over the first 28 calendar days of each month, weekends and holidays included."
   - "The eighth and ninth digits of the Florida case number set each group's benefit availability date."
@@ -26,7 +40,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "printable yearly calendar"
-related: [snap-payment-schedule-january-2027-deposit-dates-by-state, texas-snap-benefit-dates-2027-edg-number-calendar, snap-maximum-benefit-2027-allotments-income-limits-by-household-size]
+related: [colorado-income-tax-refund-wait-3-5-weeks-direct-deposit-2027, snap-payment-schedule-january-2027-deposit-dates-by-state, texas-snap-benefit-dates-2027-edg-number-calendar]
 assets:
   overlay: false
   kicker: "Florida SNAP 2027"

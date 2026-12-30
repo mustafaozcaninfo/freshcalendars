@@ -40,7 +40,7 @@ internalLinks:
     label: "August 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [august-2027-important-dates-holidays-days-until, college-world-series-2027-june-18-charles-schwab-field-omaha, mlb-opening-day-2027-date-march-25-spring-training-all-star]
+related: [pro-football-hall-of-fame-enshrinement-2027-aug-5-8-schedule, august-2027-important-dates-holidays-days-until, college-world-series-2027-june-18-charles-schwab-field-omaha]
 assets:
   overlay: false
   kicker: "Little League 2027, Aug. 18-29"

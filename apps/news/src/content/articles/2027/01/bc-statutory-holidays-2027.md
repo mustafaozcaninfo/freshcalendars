@@ -43,10 +43,7 @@ internalLinks:
     label: "February printable calendars"
   - href: "/when-is/ca-canada-day/"
     label: "When is Canada Day?"
-related:
-  - family-day-2027-canada-february-15-provinces-whats-closed
-  - canada-long-weekends-2027-by-province-vacation-planner
-  - canada-statutory-holidays-2027-federal-general-holidays
+related: [newfoundland-and-labrador-paid-holidays-2027, family-day-2027-canada-february-15-provinces-whats-closed, canada-long-weekends-2027-by-province-vacation-planner]
 assets:
   overlay: false
   kicker: "BC stat holidays 2027"

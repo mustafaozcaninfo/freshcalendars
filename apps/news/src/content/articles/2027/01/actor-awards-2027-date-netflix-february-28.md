@@ -49,7 +49,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [golden-globes-oscars-2027-dates-nominations-how-to-watch-awards-calendar, critics-choice-awards-2027-date-how-to-watch, grammy-nominations-2027-date-69th-grammys-february-7]
+related: [brit-awards-2027-date-itv-co-op-live, golden-globes-oscars-2027-dates-nominations-how-to-watch-awards-calendar, critics-choice-awards-2027-date-how-to-watch]
 draft: false
 assets:
   overlay: false

@@ -92,7 +92,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [f1-calendar-2027-race-dates-sprint-weekends-printable, miami-grand-prix-2027-dates-race-time-tickets, f1-2027-pre-season-testing-bahrain-february-24-27-dates]
+related: [stratford-festival-2027-season-plays-run-dates, f1-calendar-2027-race-dates-sprint-weekends-printable, miami-grand-prix-2027-dates-race-time-tickets]
 draft: false
 ---
 

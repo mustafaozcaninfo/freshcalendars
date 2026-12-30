@@ -49,7 +49,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/february-calendars.html"
     label: "February 2027 printable calendar"
-related: [ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium, ihsaa-boys-basketball-state-finals-2027-schedule, uil-basketball-state-tournament-2027-schedule]
+related: [savannah-bananas-2027-schedule-dates-cities-times, ghsa-football-state-championships-2026-schedule-mercedes-benz-stadium, ihsaa-boys-basketball-state-finals-2027-schedule]
 draft: false
 assets:
   overlay: false

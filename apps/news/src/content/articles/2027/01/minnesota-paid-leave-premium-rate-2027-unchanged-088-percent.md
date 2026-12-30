@@ -43,7 +43,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [paid-family-leave-2027-rates-new-york-california-washington-new-jersey, virginia-paid-sick-leave-july-1-2027-employer-size, minimum-wage-increases-january-1-2027-by-state]
+related: [california-homeowners-exemption-february-15-2027, paid-family-leave-2027-rates-new-york-california-washington-new-jersey, virginia-paid-sick-leave-july-1-2027-employer-size]
 draft: false
 assets:
   overlay: false

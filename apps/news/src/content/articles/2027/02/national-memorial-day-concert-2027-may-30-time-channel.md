@@ -83,7 +83,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/when-is/memorial-day/"
     label: "When is Memorial Day?"
-related: [mothers-day-2027-may-9-memorial-day-2027-may-31-long-weekend, bolderboulder-2027-memorial-day-registration-fees]
+related: [national-nurses-week-2027-may-6-12-ana, mothers-day-2027-may-9-memorial-day-2027-may-31-long-weekend, bolderboulder-2027-memorial-day-registration-fees]
 draft: false
 ---
 

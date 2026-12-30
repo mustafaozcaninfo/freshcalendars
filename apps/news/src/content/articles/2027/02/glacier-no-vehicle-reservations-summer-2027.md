@@ -37,6 +37,20 @@ assets:
       unconfirmed:
         - { label: "Shuttle operating dates", why: "The reports give no start or end date" }
         - { label: "Official park plan page", why: "These dates rest on newsroom reports" }
+hero:
+  src: ../../../../assets/news/glacier-no-vehicle-reservations-summer-2027/glacier-no-vehicle-reservations-summer-2027.jpg
+  alt: "Glacier 2027: No reservations: a calendar page reading Monday 7, June 2027 Shuttle tickets on sale"
+  title: "Glacier summer 2027 access"
+  caption: "Advance shuttle tickets go on sale June 7."
+downloads:
+  - group: "Glacier National Park 2027 Summer Access Dates printables"
+    title: "Glacier National Park 2027 Summer Access Dates"
+    description: "One-page Glacier National Park 2027 list: shuttle ticket release dates, the parking limit window and who reported each one."
+    preview: ../../../../assets/news/glacier-national-park-2027/glacier-national-park-2027-summer-access-dates.png
+    alt: "Printable list of Glacier National Park 2027 shuttle ticket and parking limit dates from June 7 to Sept. 12"
+    pdf: "/news/downloads/glacier-national-park-2027/glacier-national-park-2027-summer-access-dates.pdf"
+    png: "/news/downloads/glacier-national-park-2027/glacier-national-park-2027-summer-access-dates.png"
+    pages: 1
 summary:
   - "Vehicle reservations will not be required anywhere in Glacier National Park during the 2027 summer season, NBC Montana reports."
   - "Advance Logan Pass shuttle tickets go on sale Monday, June 7, 2027, according to NBC Montana and a second Montana station."
@@ -67,7 +81,7 @@ internalLinks:
     label: "July printable calendar"
   - href: "/september-calendars.html"
     label: "September printable calendar"
-related: [national-park-free-days-2027, montana-state-park-fees-january-1-2027, national-parks-open-thanksgiving-2026-statue-of-liberty-alcatraz]
+related: [chicago-park-district-summer-camp-registration-2027-dates, national-park-free-days-2027, montana-state-park-fees-january-1-2027]
 draft: false
 ---
 

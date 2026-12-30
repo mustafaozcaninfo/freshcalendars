@@ -71,7 +71,7 @@ internalLinks:
     label: "June 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [golden-globes-oscars-2027-dates-nominations-how-to-watch-awards-calendar, grammy-nominations-2027-date-69th-grammys-february-7, critics-choice-awards-2027-date-how-to-watch]
+related: [bottlerock-napa-valley-2027-dates-may-28-30-presale-prices, golden-globes-oscars-2027-dates-nominations-how-to-watch-awards-calendar, grammy-nominations-2027-date-69th-grammys-february-7]
 draft: false
 ---
 

@@ -40,7 +40,7 @@ internalLinks:
     label: "When is Labor Day?"
   - href: "/january-calendars.html"
     label: "January printable calendars"
-related: [christmas-new-year-trash-pickup-2026-by-city, thanksgiving-trash-pickup-2026-by-city, christmas-tree-recycling-2027-by-city]
+related: [epic-pass-2027-28-lift-ticket-credit-200-deadline-november-23-2027, christmas-new-year-trash-pickup-2026-by-city, thanksgiving-trash-pickup-2026-by-city]
 draft: false
 assets:
   overlay: false

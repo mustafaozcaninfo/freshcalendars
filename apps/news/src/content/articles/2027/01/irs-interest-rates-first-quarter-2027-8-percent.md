@@ -85,7 +85,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [estimated-tax-payment-january-15-2027-fourth-quarter, 2027-tax-brackets-401k-hsa-limits-irs, irs-mileage-rate-2027-76-5-cents]
+related: [georgia-snap-benefit-dates-2027-client-id-calendar, estimated-tax-payment-january-15-2027-fourth-quarter, 2027-tax-brackets-401k-hsa-limits-irs]
 draft: false
 ---
 

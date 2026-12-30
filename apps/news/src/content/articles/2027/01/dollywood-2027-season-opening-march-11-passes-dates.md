@@ -90,7 +90,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [hersheypark-2027-season-pass-prices-free-christmas-candylane, six-flags-holiday-in-the-park-2026-dates-by-park, epcot-flower-garden-festival-2027-march-10-may-31-dates]
+related: [maryland-home-garden-show-2027-dates-hours-timonium-tickets, hersheypark-2027-season-pass-prices-free-christmas-candylane, six-flags-holiday-in-the-park-2026-dates-by-park]
 draft: false
 ---
 

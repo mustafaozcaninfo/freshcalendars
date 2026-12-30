@@ -41,7 +41,7 @@ internalLinks:
     label: "When is Juneteenth"
   - href: "/when-is/thanksgiving/"
     label: "When is Thanksgiving"
-related: [illinois-trs-pay-dates-2027, federal-holidays-2027-observed-dates-list, martin-luther-king-jr-day-2027-january-18-whats-closed]
+related: [nsw-public-holidays-2027-dates, illinois-trs-pay-dates-2027, federal-holidays-2027-observed-dates-list]
 assets:
   overlay: false
   kicker: "Illinois state holidays 2027"

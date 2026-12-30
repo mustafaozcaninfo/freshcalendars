@@ -75,7 +75,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [midseason-tv-premiere-dates-2027-every-network-show, the-voice-celebrity-season-31-premiere-february-1-2027-nbc, the-masked-singer-season-15-premiere-january-6-8pm-et-fox]
+related: [sonic-the-hedgehog-4-release-date-march-19-2027, midseason-tv-premiere-dates-2027-every-network-show, the-voice-celebrity-season-31-premiere-february-1-2027-nbc]
 draft: false
 ---
 

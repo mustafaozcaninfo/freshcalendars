@@ -33,7 +33,7 @@ internalLinks:
     label: "When is daylight saving time?"
   - href: "/march-calendars.html"
     label: "March printable calendar"
-related: [us-uk-europe-time-difference-winter-2026-27-new-york-london-5-hours, uk-clocks-go-forward-2027-march-28-bst, clock-changes-2027-when-does-daylight-saving-time-start-again-march-14]
+related: [mexico-border-cities-daylight-saving-time-2027-tijuana-juarez, us-uk-europe-time-difference-winter-2026-27-new-york-london-5-hours, uk-clocks-go-forward-2027-march-28-bst]
 draft: false
 assets:
   noKit: "The clock-change kit draws one clock change and sun times; it has no place for a two-city time difference."

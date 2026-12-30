@@ -34,7 +34,7 @@ internalLinks:
     label: "2027 printable yearly calendar"
   - href: "/when-is/easter/"
     label: "When is Easter?"
-related: [netherlands-public-holidays-2027-official-dates, spain-national-holidays-2027-boe-list, easter-dates-2027-2036-orthodox-easter]
+related: [kentucky-derby-festival-2027-dates-schedule-pegasus-parade-april-25, netherlands-public-holidays-2027-official-dates, spain-national-holidays-2027-boe-list]
 assets:
   noKit: "The only official source prints German month names, which the kit's quote date check cannot read."
   overlay: false

@@ -33,7 +33,7 @@ internalLinks:
     label: "October 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [lunar-new-year-2027-year-of-the-goat, chinese-lunar-calendar-2027-months-no-leap-month, us-japan-korea-china-time-difference-after-november-1-2026-tokyo-14-hours]
+related: [saskatchewan-public-holidays-2027, lunar-new-year-2027-year-of-the-goat, chinese-lunar-calendar-2027-months-no-leap-month]
 assets:
   noKit: "The official State Council notice prints its dates only in Chinese, which the kit quote check cannot read."
   overlay: false

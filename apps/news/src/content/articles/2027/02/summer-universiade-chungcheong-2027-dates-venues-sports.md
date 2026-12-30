@@ -43,7 +43,7 @@ internalLinks:
     label: "printable August calendars"
   - href: "/july-calendars.html"
     label: "printable July calendars"
-related: [world-aquatics-championships-budapest-2027-dates-by-discipline, fiba-basketball-world-cup-2027-doha-dates-92-games, x-games-league-2027-winter-schedule-aspen-calgary-ruka-dates]
+related: [kpmg-womens-pga-championship-2027-dates-congressional-tickets, world-aquatics-championships-budapest-2027-dates-by-discipline, fiba-basketball-world-cup-2027-doha-dates-92-games]
 assets:
   overlay: false
   kicker: "Chungcheong 2027, Aug. 1-12"

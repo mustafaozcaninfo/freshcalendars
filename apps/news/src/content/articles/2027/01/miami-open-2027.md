@@ -43,7 +43,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "printable weekly calendar"
-related: [french-open-2027-dates-roland-garros-schedule-tickets, wimbledon-2027, australian-open-2027-dates-schedule-us-uk-time-zones-tv]
+related: [ghsa-basketball-state-championships-2027-dates-atlanta, french-open-2027-dates-roland-garros-schedule-tickets, wimbledon-2027]
 assets:
   overlay: false
   kicker: "Miami Open 2027"

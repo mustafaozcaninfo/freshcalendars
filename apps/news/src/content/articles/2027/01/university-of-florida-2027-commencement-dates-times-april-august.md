@@ -6,6 +6,20 @@ publishedAt: "2027-01-23T14:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["university of florida commencement 2027 dates times", "uf commencement 2027", "uf graduation april 2027", "uf august 2027 commencement"]
+hero:
+  src: ../../../../assets/news/university-of-florida-2027-commencement-dates-times-april-august/university-of-florida-2027-commencement-dates-times-april-august.jpg
+  alt: "UF ceremony: April 30, 7 p.m.: a timeline card with April 29 Doctoral, 9 a.m., April 30 University Wide, 7 p.m., Aug. 6 Doctoral, 2 p.m."
+  title: "UF commencement 2027"
+  caption: "Spring and August 2027 ceremony days at the University of Florida."
+downloads:
+  - group: "UF Commencement 2027 printables"
+    title: "UF Commencement 2027: Ceremony Dates and Times"
+    description: "University of Florida 2027 spring and August commencement ceremony days and times on one printable page."
+    preview: ../../../../assets/news/uf-commencement-2027/uf-commencement-2027-ceremony-times.png
+    alt: "UF commencement 2027 printable table with ceremony days, times and names"
+    pdf: "/news/downloads/uf-commencement-2027/uf-commencement-2027-ceremony-times.pdf"
+    png: "/news/downloads/uf-commencement-2027/uf-commencement-2027-ceremony-times.png"
+    pages: 1
 summary:
   - "The University of Florida's spring University Wide Commencement Ceremony is at 7 p.m. Friday, April 30, 2027."
   - "The spring Doctoral Commencement Ceremony is at 9 a.m. Thursday, April 29."
@@ -25,7 +39,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/august-calendars.html"
     label: "August 2027 printable calendar"
-related: [ucf-spring-2027-dates-spring-break-finals-commencement, penn-state-spring-2027-dates-spring-break-finals-commencement, purdue-spring-2027-dates-spring-break-finals-commencement]
+related: [new-jersey-njsla-2027-testing-window-april-19-may-21, ucf-spring-2027-dates-spring-break-finals-commencement, penn-state-spring-2027-dates-spring-break-finals-commencement]
 draft: false
 assets:
   overlay: false

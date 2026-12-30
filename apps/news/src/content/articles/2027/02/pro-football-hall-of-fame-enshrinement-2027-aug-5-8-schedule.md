@@ -72,7 +72,7 @@ internalLinks:
     label: "August 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [nfl-draft-2027-dates-location-washington, nfl-free-agency-2027-league-year-march-11-dates, printable-nfl-schedule-2026-2027-pdf]
+related: [summer-universiade-chungcheong-2027-dates-venues-sports, nfl-draft-2027-dates-location-washington, nfl-free-agency-2027-league-year-march-11-dates]
 draft: false
 ---
 

@@ -42,7 +42,7 @@ internalLinks:
     label: "March printable calendars"
   - href: "/printable-school-calendar.html"
     label: "Printable school calendar"
-related: [hurricane-names-2027-atlantic-list, el-nino-update-november-12-noaa-winter-outlook-november-19-2026]
+related: [minnesota-state-park-reservations-120-days-8am-2027, hurricane-names-2027-atlantic-list, el-nino-update-november-12-noaa-winter-outlook-november-19-2026]
 draft: false
 assets:
   overlay: false

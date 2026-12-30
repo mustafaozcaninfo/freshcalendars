@@ -46,6 +46,20 @@ assets:
         - {"cells": {"event":"Halloween Spooktacular","dates":"Sept. 18 to Oct. 31","days":"Saturday and Sunday"}, "src": "https://buschgardens.com/williamsburg/events/", "quote": "Saturday & Sunday, September 18 - October 31, 2027"}
       unconfirmed:
         - { label: "Daily event hours", why: "The events page gives none for 2027" }
+hero:
+  src: ../../../../assets/news/busch-gardens-williamsburg-2027-event-dates-calendar/busch-gardens-williamsburg-2027-event-dates-calendar.jpg
+  alt: "Williamsburg 2027: Feb. 12: a timeline card with Feb. 12 Mardi Gras, March 19 Kids' Weekends, April 22 Food & Wine Festival, Sept. 10 Howl-O-Scream"
+  title: "Busch Gardens Williamsburg 2027"
+  caption: "It is the first listed event to open in 2027."
+downloads:
+  - group: "Busch Gardens Williamsburg 2027 Events Calendar printables"
+    title: "Busch Gardens Williamsburg 2027 Events Calendar"
+    description: "One-page calendar of the nine event listings on the Busch Gardens Williamsburg events page, with date ranges and the days each one names."
+    preview: ../../../../assets/news/busch-gardens-williamsburg-2027/busch-gardens-williamsburg-2027-events-calendar.png
+    alt: "Printable Busch Gardens Williamsburg 2027 event dates with Mardi Gras, Food & Wine Festival and Howl-O-Scream"
+    pdf: "/news/downloads/busch-gardens-williamsburg-2027/busch-gardens-williamsburg-2027-events-calendar.pdf"
+    png: "/news/downloads/busch-gardens-williamsburg-2027/busch-gardens-williamsburg-2027-events-calendar.png"
+    pages: 1
 summary:
   - "Mardi Gras runs Feb. 12 to March 7, 2027, on Fridays, Saturdays, Sundays and Presidents Day, and is included with park admission."
   - "The events page lists the Food & Wine Festival on Thursdays to Sundays, April 22 to June 27."
@@ -76,7 +90,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable calendar on one page"
-related: [busch-gardens-tampa-2027-event-dates-food-wine-concerts, seaworld-busch-gardens-annual-pass-holiday-sale-2026-prices, six-flags-holiday-in-the-park-2026-dates-by-park]
+related: [milwaukee-nari-fall-home-remodeling-show-2027-october-15-17, busch-gardens-tampa-2027-event-dates-food-wine-concerts, seaworld-busch-gardens-annual-pass-holiday-sale-2026-prices]
 draft: false
 ---
 

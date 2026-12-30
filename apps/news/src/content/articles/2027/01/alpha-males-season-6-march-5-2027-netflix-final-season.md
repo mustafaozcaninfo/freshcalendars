@@ -69,7 +69,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [new-on-netflix-january-2027-release-dates, lincoln-lawyer-season-5-final-season-february-11-2027-netflix, from-season-5-release-date-mgm-plus-final-season]
+related: [world-book-day-2027-uk-4-march-book-token-14-february-21-march, new-on-netflix-january-2027-release-dates, lincoln-lawyer-season-5-final-season-february-11-2027-netflix]
 draft: false
 ---
 

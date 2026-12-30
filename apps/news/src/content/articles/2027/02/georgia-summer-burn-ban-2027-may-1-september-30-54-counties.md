@@ -80,7 +80,7 @@ internalLinks:
     label: "May printable calendar"
   - href: "/september-calendars.html"
     label: "September printable calendar"
-related: [georgia-homestead-exemption-deadline-april-1-2027]
+related: [glacier-no-vehicle-reservations-summer-2027, georgia-homestead-exemption-deadline-april-1-2027]
 draft: false
 ---
 

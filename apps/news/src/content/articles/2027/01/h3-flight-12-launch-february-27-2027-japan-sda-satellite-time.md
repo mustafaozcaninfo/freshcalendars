@@ -52,7 +52,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [total-solar-eclipse-august-2-2027-path-times-by-city-travel, moon-phases-2027-full-moon-calendar, planets-2027-calendar-jupiter-mars-opposition-saturn-venus-elongation-dates]
+related: [plato-launch-date-april-2027-ariane-6-esa-mission, total-solar-eclipse-august-2-2027-path-times-by-city-travel, moon-phases-2027-full-moon-calendar]
 draft: false
 ---
 

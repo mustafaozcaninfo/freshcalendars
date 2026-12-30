@@ -86,7 +86,7 @@ internalLinks:
     label: "November printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [epic-ikon-pass-2026-27-deadline-prices, ski-resort-opening-dates-2026-27-vail-breckenridge-park-city-whistler-aspen]
+related: [illinois-state-fair-2027-aug-12-22-dates-prices, epic-ikon-pass-2026-27-deadline-prices, ski-resort-opening-dates-2026-27-vail-breckenridge-park-city-whistler-aspen]
 draft: false
 ---
 

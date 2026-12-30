@@ -93,7 +93,7 @@ internalLinks:
     label: "June 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [portland-trail-blazers-schedule-january-2027-game-times-tv-printable, portland-menorah-lighting-2026-pioneer-courthouse-square-december-6]
+related: [dallas-blooms-2027-dates-admission-prices, portland-trail-blazers-schedule-january-2027-game-times-tv-printable, portland-menorah-lighting-2026-pioneer-courthouse-square-december-6]
 draft: false
 ---
 

@@ -76,7 +76,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-monthly-calendar.html"
     label: "Printable monthly calendar"
-related: [video-game-release-dates-january-2027, video-game-release-dates-2027-calendar, fable-release-date-february-23-2027-early-access-editions]
+related: [node-js-22-end-of-life-april-30-2027, video-game-release-dates-january-2027, video-game-release-dates-2027-calendar]
 draft: false
 ---
 

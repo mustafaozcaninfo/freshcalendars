@@ -46,7 +46,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/february-calendars.html"
     label: "February 2027 printable calendar"
-related: [kentucky-derby-2027-may-1-post-time-triple-crown-dates, breeders-cup-2026-post-times-tv-schedule-keeneland, grand-national-2027-race-times-all-three-days-aintree]
+related: [cardinals-2027-home-opener-april-1-royals-busch-stadium-schedule, kentucky-derby-2027-may-1-post-time-triple-crown-dates, breeders-cup-2026-post-times-tv-schedule-keeneland]
 assets:
   overlay: false
   kicker: "Keeneland, Lexington, Kentucky"

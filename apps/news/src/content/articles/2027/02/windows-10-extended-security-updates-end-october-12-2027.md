@@ -46,7 +46,7 @@ internalLinks:
     label: "October 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [windows-11-25h2-home-pro-end-of-support-october-13-2027, windows-server-2016-end-of-support-january-13-2027, chromebook-auto-update-expiration-dates-2027]
+related: [windows-11-24h2-enterprise-end-of-updates-october-12-2027, windows-11-25h2-home-pro-end-of-support-october-13-2027, windows-server-2016-end-of-support-january-13-2027]
 draft: false
 ---
 

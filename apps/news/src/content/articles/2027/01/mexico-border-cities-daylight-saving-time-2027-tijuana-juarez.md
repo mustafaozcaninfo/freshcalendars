@@ -38,7 +38,7 @@ internalLinks:
     label: "March printable calendar"
   - href: "/november-calendars.html"
     label: "November printable calendar"
-related: [mexico-time-difference-after-november-1-2026-us-clocks-fall-back, arizona-hawaii-time-difference-march-14-2027, clock-changes-2027-when-does-daylight-saving-time-start-again-march-14]
+related: [los-angeles-sydney-time-difference-march-2027-18-hours, mexico-time-difference-after-november-1-2026-us-clocks-fall-back, arizona-hawaii-time-difference-march-14-2027]
 draft: false
 assets:
   noKit: "The clock-change kit needs dated source quotes and city offsets; the Mexican law gives only a weekday rule."

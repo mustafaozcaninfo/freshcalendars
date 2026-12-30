@@ -94,7 +94,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [louisville-home-garden-show-2027-hours-tickets-february-26-28, philadelphia-flower-show-2027-dates-hours-tickets, ny-auto-show-2027-dates-hours-javits-center-tickets]
+related: [seaworld-seven-seas-food-festival-2027-dates-concert-schedule, louisville-home-garden-show-2027-hours-tickets-february-26-28, philadelphia-flower-show-2027-dates-hours-tickets]
 draft: false
 ---
 

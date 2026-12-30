@@ -41,7 +41,7 @@ internalLinks:
     label: "August printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [moon-phases-2027-full-moon-calendar, moon-phase-tonight-january-2027-moon-calendar, eclipses-2027-dates-times-total-solar-eclipse-august-2]
+related: [first-quarter-moon-dates-2027-times-by-time-zone, moon-phases-2027-full-moon-calendar, moon-phase-tonight-january-2027-moon-calendar]
 assets:
   noKit: "A list of thirteen moon instants has no peak night, rate or viewing direction, so the sky-night sheet does not fit."
   overlay: false

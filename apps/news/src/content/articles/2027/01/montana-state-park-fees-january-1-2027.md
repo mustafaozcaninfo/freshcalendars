@@ -38,7 +38,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/september-calendars.html"
     label: "September 2027 printable calendar"
-related: [national-park-free-days-2027, washington-state-parks-discover-pass-free-days-2027, first-day-hikes-2027-state-parks]
+related: [houston-trash-pickup-holiday-schedule-2027, national-park-free-days-2027, washington-state-parks-discover-pass-free-days-2027]
 draft: false
 assets:
   overlay: false

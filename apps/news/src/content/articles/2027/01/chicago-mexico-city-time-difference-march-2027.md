@@ -34,7 +34,7 @@ internalLinks:
     label: "When is daylight saving time?"
   - href: "/march-calendars.html"
     label: "March printable calendar"
-related: [clock-changes-2027-when-does-daylight-saving-time-start-again-march-14, mexico-time-difference-after-november-1-2026-us-clocks-fall-back, sunrise-sunset-times-march-14-2027-clock-change-day-new-york-chicago-denver-los-angeles]
+related: [bc-clocks-march-14-2027-no-change-pacific-time, clock-changes-2027-when-does-daylight-saving-time-start-again-march-14, mexico-time-difference-after-november-1-2026-us-clocks-fall-back]
 draft: false
 assets:
   noKit: "The clock-change kit draws one clock change and sun times; it has no place for a two-city time difference."

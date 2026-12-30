@@ -50,7 +50,7 @@ internalLinks:
     label: "August 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [england-cricket-fixtures-2027-ashes-dates, cricket-world-cup-2027-dates-south-africa-zimbabwe-namibia-schedule]
+related: [great-yorkshire-show-2027-dates-hours-tickets, england-cricket-fixtures-2027-ashes-dates, cricket-world-cup-2027-dates-south-africa-zimbabwe-namibia-schedule]
 assets:
   overlay: false
   kicker: "The Hundred 2027"

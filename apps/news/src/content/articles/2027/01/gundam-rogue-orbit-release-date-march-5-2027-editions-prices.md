@@ -35,6 +35,20 @@ assets:
       unconfirmed:
         - { label: "Launch and Collector's Edition US prices", why: "Not given by Bandai Namco or Gematsu" }
         - { label: "Preload and early access times", why: "Not announced in these sources" }
+hero:
+  src: ../../../../assets/news/gundam-rogue-orbit-release-date-march-5-2027-editions-prices/gundam-rogue-orbit-release-date-march-5-2027-editions-prices.jpg
+  alt: "Rogue Orbit: March 5, 2027: tiles reading Release Fri., March 5, 2027, Standard $59.99, Deluxe $79.99"
+  title: "Gundam Rogue Orbit, March 2027"
+  caption: "PlayStation 5, Xbox Series X|S and PC via Steam"
+downloads:
+  - group: "Gundam Rogue Orbit Release Date printables"
+    title: "Gundam Rogue Orbit Release Date, 2027"
+    description: "Gundam Rogue Orbit launch day, Friday, March 5, 2027, with PS5, Xbox Series X|S and PC marked and boxes to tick for a preorder and your copy."
+    preview: ../../../../assets/news/gundam-rogue-orbit-2027/gundam-rogue-orbit-release-date-2027.png
+    alt: "Printable Gundam Rogue Orbit release tracker showing March 5, 2027 and three platforms"
+    pdf: "/news/downloads/gundam-rogue-orbit-2027/gundam-rogue-orbit-release-date-2027.pdf"
+    png: "/news/downloads/gundam-rogue-orbit-2027/gundam-rogue-orbit-release-date-2027.png"
+    pages: 1
 summary:
   - "Bandai Namco Entertainment says Gundam Rogue Orbit launches on Friday, March 5, 2027."
   - "The platforms are PlayStation 5, Xbox Series X|S and PC via Steam."
@@ -60,7 +74,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [wo-long-2-wings-of-ember-release-date-march-4-2027-game-pass, kirby-and-the-world-beyond-switch-2-march-4-2027-release-date, the-duskbloods-switch-2-march-18-2027-release-date-price]
+related: [php-8-3-security-support-ends-december-31-2027, wo-long-2-wings-of-ember-release-date-march-4-2027-game-pass, kirby-and-the-world-beyond-switch-2-march-4-2027-release-date]
 draft: false
 ---
 

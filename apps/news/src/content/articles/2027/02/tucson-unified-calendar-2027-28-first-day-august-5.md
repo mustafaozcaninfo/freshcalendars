@@ -44,7 +44,7 @@ internalLinks:
     label: "August printable calendar"
   - href: "/may-calendars.html"
     label: "May printable calendar"
-related: [school-calendar-2027-28-approval-tracker, gilbert-public-schools-calendar-2026-27]
+related: [clark-county-nevada-school-calendar-2027-28-first-day-august-9, school-calendar-2027-28-approval-tracker, gilbert-public-schools-calendar-2026-27]
 assets:
   overlay: false
   kicker: "Tucson Unified 2027-28"

@@ -45,7 +45,7 @@ internalLinks:
     label: "August printable calendar"
   - href: "/april-calendars.html"
     label: "April printable calendar"
-related: [fresno-unified-calendar-2026-27-breaks, clovis-unified-calendar-2027-28-first-day-august-16, school-calendar-2027-28-approval-tracker]
+related: [new-york-tap-stem-deadlines-2027-28-august-15, fresno-unified-calendar-2026-27-breaks, clovis-unified-calendar-2027-28-first-day-august-16]
 assets:
   overlay: false
   kicker: "Fresno Unified 2027-28"

@@ -46,7 +46,7 @@ internalLinks:
     label: "Printable yearly calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [windows-11-25h2-home-pro-end-of-support-october-13-2027, windows-server-2016-end-of-support-january-13-2027]
+related: [sql-server-2017-end-of-support-october-13-2027, windows-11-25h2-home-pro-end-of-support-october-13-2027, windows-server-2016-end-of-support-january-13-2027]
 draft: false
 ---
 

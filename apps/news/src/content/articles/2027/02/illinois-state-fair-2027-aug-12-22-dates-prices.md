@@ -84,7 +84,7 @@ internalLinks:
     label: "August 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [state-fair-dates-2027-florida-ohio-new-york, minnesota-state-fair-2027-aug-26-sept-6-dates-hours, august-2027-important-dates-holidays-days-until]
+related: [albuquerque-balloon-fiesta-2027-oct-2-10-dates-hours-tickets, state-fair-dates-2027-florida-ohio-new-york, minnesota-state-fair-2027-aug-26-sept-6-dates-hours]
 draft: false
 ---
 

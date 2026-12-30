@@ -42,7 +42,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [minimum-wage-increases-january-1-2027-by-state, minimum-wage-canada-2027-by-province-next-raise-dates, three-paycheck-months-2027-biweekly-payday-calendar]
+related: [minnesota-paid-leave-premium-rate-2027-unchanged-088-percent, minimum-wage-increases-january-1-2027-by-state, minimum-wage-canada-2027-by-province-next-raise-dates]
 assets:
   overlay: false
   kicker: "Minneapolis minimum wage 2027"

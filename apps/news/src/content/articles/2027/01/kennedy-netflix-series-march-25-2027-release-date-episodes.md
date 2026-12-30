@@ -68,7 +68,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [new-on-netflix-january-2027-release-dates, lincoln-lawyer-season-5-final-season-february-11-2027-netflix, narnia-the-magicians-nephew-release-date-imax-february-12-2027-netflix-april-2]
+related: [count-my-lies-hulu-2027-premiere-march-23-episode-schedule, new-on-netflix-january-2027-release-dates, lincoln-lawyer-season-5-final-season-february-11-2027-netflix]
 draft: false
 ---
 

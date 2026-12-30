@@ -50,10 +50,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related:
-  - uk-tax-year-2027-28-key-dates
-  - state-pension-increase-april-2027-triple-lock-budget
-  - uk-benefit-payment-dates-easter-may-bank-holidays-2027
+related: [uk-child-benefit-rates-april-2027-28-weekly-amounts, uk-tax-year-2027-28-key-dates, state-pension-increase-april-2027-triple-lock-budget]
 draft: false
 assets:
   overlay: false

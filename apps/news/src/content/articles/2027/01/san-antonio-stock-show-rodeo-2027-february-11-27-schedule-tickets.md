@@ -72,7 +72,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [rodeo-houston-2027-lineup-reveal-january-7-march-2-21-dates, san-antonio-spurs-schedule-january-2027-game-times-tv-printable, nfr-2026-national-finals-rodeo-schedule-las-vegas-start-time-tv]
+related: [texas-fall-vegetable-planting-dates-by-region-2027, rodeo-houston-2027-lineup-reveal-january-7-march-2-21-dates, san-antonio-spurs-schedule-january-2027-game-times-tv-printable]
 draft: false
 ---
 

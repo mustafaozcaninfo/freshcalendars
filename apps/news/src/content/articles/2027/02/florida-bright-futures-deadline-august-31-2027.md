@@ -42,7 +42,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/printable-school-calendar.html"
     label: "Printable school calendar"
-related: [fafsa-2027-28-open-now-deadlines-tax-year, cal-grant-deadline-march-2-2027, css-profile-2027-reopen-january-15]
+related: [clemson-fall-2027-academic-calendar-first-day-august-23, fafsa-2027-28-open-now-deadlines-tax-year, cal-grant-deadline-march-2-2027]
 draft: false
 assets:
   overlay: false

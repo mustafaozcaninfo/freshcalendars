@@ -6,6 +6,20 @@ publishedAt: "2027-01-29T14:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["georgia state holidays 2027", "state of georgia holiday schedule 2027", "georgia state employee holidays 2027", "georgia holidays 2027 calendar"]
+hero:
+  src: ../../../../assets/news/georgia-state-holidays-2027/georgia-state-holidays-2027.jpg
+  alt: "Georgia holidays: 13 dates: tiles reading Christmas Dec. 24, Juneteenth June 18, Independence Day July 5, 2027 dates 13"
+  title: "Georgia state holidays 2027"
+  caption: "Christmas is observed Friday, Dec. 24, 2027."
+downloads:
+  - group: "Georgia State Holidays 2027 Calendar printables"
+    title: "Georgia State Holidays 2027 Calendar"
+    description: "Printable 2027 calendar with the 13 Georgia state holiday dates marked and listed with weekdays."
+    preview: ../../../../assets/news/georgia-state-holidays-2027/georgia-state-holidays-2027.png
+    alt: "Printable Georgia state holidays 2027 calendar with 13 marked dates"
+    pdf: "/news/downloads/georgia-state-holidays-2027/georgia-state-holidays-2027.pdf"
+    png: "/news/downloads/georgia-state-holidays-2027/georgia-state-holidays-2027.png"
+    pages: 1
 summary:
   - "The State of Georgia Holiday Schedule on Team Georgia lists 13 holiday dates for 2027."
   - "Christmas Day is observed Friday, Dec. 24, because Dec. 25, 2027 is a Saturday."

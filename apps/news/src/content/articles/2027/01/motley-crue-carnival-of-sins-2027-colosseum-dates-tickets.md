@@ -6,6 +6,20 @@ publishedAt: "2027-01-21T09:10:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["Motley Crue Las Vegas residency 2027", "Motley Crue 2027 dates", "Motley Crue Carnival of Sins tickets", "Motley Crue Colosseum Caesars Palace"]
+hero:
+  src: ../../../../assets/news/motley-crue-carnival-of-sins-2027-colosseum-dates-tickets/motley-crue-carnival-of-sins-2027-colosseum-dates-tickets.jpg
+  alt: "Eight Vegas shows in 2027: tiles reading March 19 First show, Friday, April 3 Last show, Saturday, 8 shows The Colosseum"
+  title: "Mötley Crüe in Las Vegas 2027"
+  caption: "Carnival of Sins runs March 19 to April 3 at Caesars Palace"
+downloads:
+  - group: "Mötley Crüe Las Vegas Residency 2027 Dates printables"
+    title: "Mötley Crüe Las Vegas Residency 2027 Dates"
+    description: "First and last dates of Mötley Crüe's 2027 Carnival Of Sins run at The Colosseum at Caesars Palace, with space for notes."
+    preview: ../../../../assets/news/motley-crue-2027/motley-crue-las-vegas-residency-2027-dates.png
+    alt: "Printable Mötley Crüe Las Vegas residency 2027 sheet with the March 19 and April 3 dates"
+    pdf: "/news/downloads/motley-crue-2027/motley-crue-las-vegas-residency-2027-dates.pdf"
+    png: "/news/downloads/motley-crue-2027/motley-crue-las-vegas-residency-2027-dates.png"
+    pages: 1
 summary:
   - "Mötley Crüe's Carnival Of Sins in Sin City is a limited run of eight shows at The Colosseum at Caesars Palace."
   - "The run is dated March 19 to April 3, 2027, from a Friday to a Saturday."
@@ -27,7 +41,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/april-calendars.html"
     label: "April 2027 printable calendar"
-related: [scorpions-tour-2027-dates-tickets-las-vegas-residency, pink-sphere-residency-2027-dates-tickets, metallica-m72-tour-2027-dates-tickets-presale]
+related: [austin-city-limits-festival-2027-dates-oct-1-3-8-10-tickets-presale, scorpions-tour-2027-dates-tickets-las-vegas-residency, pink-sphere-residency-2027-dates-tickets]
 draft: false
 assets:
   overlay: false

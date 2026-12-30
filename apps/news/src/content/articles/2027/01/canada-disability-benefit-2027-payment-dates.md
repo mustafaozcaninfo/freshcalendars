@@ -98,7 +98,7 @@ internalLinks:
     label: "Printable 2027 yearly calendar"
   - href: "/canada-holidays/"
     label: "Canada holidays calendar"
-related: [canada-benefit-payment-dates-2027-cpp-oas-ccb, canada-benefit-payment-dates-january-february-2027, gst-payment-dates-2027-cgeb-january-5]
+related: [ireland-school-holidays-2027-28-mid-term-christmas-easter, canada-benefit-payment-dates-2027-cpp-oas-ccb, canada-benefit-payment-dates-january-february-2027]
 draft: false
 ---
 

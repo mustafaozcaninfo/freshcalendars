@@ -84,7 +84,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [fomc-meeting-dates-2027-fed-schedule-december-2026, jobs-report-november-6-2026-time-bls-release-schedule-2027, federal-pay-period-calendar-2027-pay-dates-nfc-gsa-printable]
+related: [wisconsin-state-park-vehicle-pass-2027-prices-new-design-january-1, fomc-meeting-dates-2027-fed-schedule-december-2026, jobs-report-november-6-2026-time-bls-release-schedule-2027]
 draft: false
 ---
 

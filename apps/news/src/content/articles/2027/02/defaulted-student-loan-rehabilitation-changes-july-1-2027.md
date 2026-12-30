@@ -41,7 +41,7 @@ internalLinks:
     label: "June 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [save-plan-deadline-2027-switch-repayment-plan-rap, pslf-employer-rule-appeal-dropped-october-2026-timeline, fafsa-2027-28-open-now-deadlines-tax-year]
+related: [hennepin-county-property-tax-due-dates-2027, save-plan-deadline-2027-switch-repayment-plan-rap, pslf-employer-rule-appeal-dropped-october-2026-timeline]
 draft: false
 assets:
   overlay: false

@@ -65,7 +65,7 @@ internalLinks:
     label: "July printable calendar"
   - href: "/august-calendars.html"
     label: "August printable calendar"
-related: [state-fair-dates-2027-florida-ohio-new-york, minnesota-state-fair-2027-aug-26-sept-6-dates-hours, summerfest-2027-dates-june-24-july-10-milwaukee]
+related: [kansas-school-zone-cell-phone-ban-fines-july-1-2027, state-fair-dates-2027-florida-ohio-new-york, minnesota-state-fair-2027-aug-26-sept-6-dates-hours]
 faq:
   - q: "Does AirVenture Oshkosh 2027 have a Sunday-only ticket?"
     a: "Yes. EAA lists a Sunday-only adult ticket at $26 for members and $32 for nonmembers."

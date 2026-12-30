@@ -47,7 +47,7 @@ internalLinks:
     label: "When is Victoria Day"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [canada-statutory-holidays-2027-federal-general-holidays, family-day-2027-canada-february-15-provinces-whats-closed, canada-long-weekends-2027-by-province-vacation-planner]
+related: [wa-public-holidays-2027-dates, canada-statutory-holidays-2027-federal-general-holidays, family-day-2027-canada-february-15-provinces-whats-closed]
 assets:
   overlay: false
   kicker: "New Brunswick holidays 2027"

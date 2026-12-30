@@ -47,7 +47,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [royal-rumble-2027-date-february-6-state-farm-stadium-glendale, wwe-events-january-2027-raw-smackdown-europe-tour-dates, aew-worlds-end-2026-date-start-time-minneapolis]
+related: [aew-2027-schedule-dynasty-grand-slam-revolution-dates-times, royal-rumble-2027-date-february-6-state-farm-stadium-glendale, wwe-events-january-2027-raw-smackdown-europe-tour-dates]
 assets:
   overlay: false
   kicker: "WrestleMania 43 in Riyadh"

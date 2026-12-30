@@ -48,7 +48,7 @@ internalLinks:
     label: "April printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [nsw-public-holidays-2027-dates, new-zealand-public-holidays-2027-matariki-anniversary-dates, australia-daylight-saving-ends-april-4-2027-which-states]
+related: [portland-rose-festival-2027-dates-parade-june-12-times, nsw-public-holidays-2027-dates, new-zealand-public-holidays-2027-matariki-anniversary-dates]
 draft: false
 assets:
   overlay: false

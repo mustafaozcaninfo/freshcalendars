@@ -45,7 +45,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [childrens-book-week-november-2026-november-9-15, pancake-day-2027-february-9-mothering-sunday-2027-march-7-uk]
+related: [sting-caesars-palace-2027-dates-tickets, childrens-book-week-november-2026-november-9-15, pancake-day-2027-february-9-mothering-sunday-2027-march-7-uk]
 draft: false
 ---
 

@@ -70,7 +70,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/april-calendars.html"
     label: "April 2027 printable calendar"
-related: [video-game-release-dates-2027-calendar, video-game-release-dates-january-2027, pokemon-go-january-2027-events-calendar-every-date-and-time]
+related: [grave-seasons-release-date-march-9-2027-physical-may-14, video-game-release-dates-2027-calendar, video-game-release-dates-january-2027]
 draft: false
 ---
 

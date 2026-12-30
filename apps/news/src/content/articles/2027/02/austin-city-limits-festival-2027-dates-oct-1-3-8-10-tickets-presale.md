@@ -44,7 +44,7 @@ internalLinks:
     label: "October 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [sxsw-2027-dates-march-15-21-austin-festival-schedule, coachella-stagecoach-2027-dates-lineup-indio, summerfest-2027-dates-june-24-july-10-milwaukee]
+related: [otakon-2027-membership-prices-and-mailing-deadlines, sxsw-2027-dates-march-15-21-austin-festival-schedule, coachella-stagecoach-2027-dates-lineup-indio]
 assets:
   overlay: false
   kicker: "Austin City Limits 2027"

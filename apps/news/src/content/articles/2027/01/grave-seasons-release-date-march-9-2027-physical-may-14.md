@@ -35,6 +35,20 @@ assets:
       unconfirmed:
         - { label: "Digital price", why: "The Dec. 3 release gives none" }
         - { label: "Nintendo Switch 2 version", why: "The Dec. 3 release does not list one" }
+hero:
+  src: ../../../../assets/news/grave-seasons-release-date-march-9-2027-physical-may-14/grave-seasons-release-date-march-9-2027-physical-may-14.jpg
+  alt: "Grave Seasons: March 9, 2027: a timeline card with March 9 Digital release, May 14 Physical edition"
+  title: "Grave Seasons, 2027 release dates"
+  caption: "Digital first, then a physical edition on May 14."
+downloads:
+  - group: "Grave Seasons Release Dates printables"
+    title: "Grave Seasons Release Dates, 2027"
+    description: "Grave Seasons dates to tick off: digital release March 9, 2027, and the physical edition May 14, with platforms and boxes for your preorder and copy."
+    preview: ../../../../assets/news/grave-seasons-2027/grave-seasons-release-dates-2027.png
+    alt: "Printable Grave Seasons release tracker with the March 9 and May 14, 2027 dates"
+    pdf: "/news/downloads/grave-seasons-2027/grave-seasons-release-dates-2027.pdf"
+    png: "/news/downloads/grave-seasons-2027/grave-seasons-release-dates-2027.png"
+    pages: 1
 summary:
   - "The digital version of Grave Seasons is dated Tuesday, March 9, 2027, on PC, PlayStation, Xbox and Nintendo Switch."
   - "The physical edition is dated Friday, May 14, 2027, 66 days later, with PlayStation 5 and Nintendo Switch named."
@@ -49,7 +63,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/may-calendars.html"
     label: "May 2027 printable calendar"
-related: [video-game-release-dates-2027-calendar, video-game-release-dates-january-2027, gta-6-physical-copy-no-disc-code-in-box]
+related: [gundam-rogue-orbit-release-date-march-5-2027-editions-prices, video-game-release-dates-2027-calendar, video-game-release-dates-january-2027]
 draft: false
 ---
 

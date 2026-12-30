@@ -47,7 +47,7 @@ internalLinks:
     label: "June 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [ces-2027-dates-keynotes-las-vegas, gdc-2027-dates-moscone-march-1-4-festival-of-gaming, samsung-first-look-2027-date-time-livestream-ces]
+related: [god-of-war-laufey-release-date-may-20-2027-ps5-price, ces-2027-dates-keynotes-las-vegas, gdc-2027-dates-moscone-march-1-4-festival-of-gaming]
 draft: false
 ---
 

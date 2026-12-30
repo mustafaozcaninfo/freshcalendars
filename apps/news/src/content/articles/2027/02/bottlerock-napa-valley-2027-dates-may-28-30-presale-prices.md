@@ -34,7 +34,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [coachella-stagecoach-2027-dates-lineup-indio, rolling-loud-2027-dates-orlando-california-tickets, summerfest-2027-dates-june-24-july-10-milwaukee]
+related: [rush-sphere-residency-2027-dates-tickets, coachella-stagecoach-2027-dates-lineup-indio, rolling-loud-2027-dates-orlando-california-tickets]
 draft: false
 assets:
   noKit: "The sources give one three-day date range with no lineup, set times or daily schedule to print yet."

@@ -82,7 +82,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [new-york-boat-show-2027-dates-hours-javits-tickets, miami-boat-show-2027-dates-prices-venues-february-10-14, chicago-boat-show-2027-dates-hours-rosemont-tickets]
+related: [toy-fair-new-york-2027-dates-javits-center-february-20-23, new-york-boat-show-2027-dates-hours-javits-tickets, miami-boat-show-2027-dates-prices-venues-february-10-14]
 draft: false
 ---
 

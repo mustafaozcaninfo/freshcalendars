@@ -39,6 +39,20 @@ assets:
         - { cells: { day: "Sat., June 5", ticket: "Family Four-Pack", price: "$200" }, src: 1, quote: "Available each day of the festival, packages will be priced at $100 June 3-4, and $200 on Belmont Stakes Day, June 5." }
       unconfirmed:
         - { label: "Post time", why: "not confirmed for 2027" }
+hero:
+  src: ../../../../assets/news/belmont-stakes-2027-june-5-tickets-prices-belmont-park/belmont-stakes-2027-june-5-tickets-prices-belmont-park.jpg
+  alt: "Belmont 2027 infield: $50: a list card with $50 Infield, June 5, $75 Backyard, June 5, $200 Four-Pack, June 5, $100 Four-Pack, June 3-4"
+  title: "Belmont Stakes, June 5, 2027"
+  caption: "Belmont Stakes Day is Saturday, June 5, 2027, at Belmont Park."
+downloads:
+  - group: "Belmont Stakes 2027 Ticket Prices by Day printables"
+    title: "Belmont Stakes 2027 Ticket Prices by Day"
+    description: "Printable Belmont Stakes 2027 ticket price list by day for June 3-5 at Belmont Park, with general admission and Family Four-Pack prices."
+    preview: ../../../../assets/news/belmont-stakes-2027/belmont-stakes-2027-ticket-prices.png
+    alt: "Printable Belmont Stakes 2027 ticket prices table for June 3 to June 5 at Belmont Park"
+    pdf: "/news/downloads/belmont-stakes-2027/belmont-stakes-2027-ticket-prices.pdf"
+    png: "/news/downloads/belmont-stakes-2027/belmont-stakes-2027-ticket-prices.png"
+    pages: 1
 summary:
   - "The 2027 Belmont Stakes is Saturday, June 5, at what the New York Racing Association calls a brand-new Belmont Park."
   - "Posted general admission for Belmont Stakes Day is $75 in the backyard and $50 in the infield."
@@ -60,7 +74,7 @@ internalLinks:
     label: "June 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [kentucky-derby-2027-may-1-post-time-triple-crown-dates, epsom-derby-2027-date-derby-festival-june-4-5, indianapolis-500-2027-dates-race-week-ticket-prices]
+related: [us-open-pickleball-championships-2027-dates-naples-april-16-24, kentucky-derby-2027-may-1-post-time-triple-crown-dates, epsom-derby-2027-date-derby-festival-june-4-5]
 draft: false
 ---
 

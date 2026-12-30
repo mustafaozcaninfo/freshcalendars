@@ -44,7 +44,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [royal-rumble-2027-date-february-6-state-farm-stadium-glendale, wwe-events-january-2027-raw-smackdown-europe-tour-dates, wrestlemania-43-april-10-11-2027-riyadh-start-time]
+related: [united-states-grand-prix-2027-austin-dates-race-time, royal-rumble-2027-date-february-6-state-farm-stadium-glendale, wwe-events-january-2027-raw-smackdown-europe-tour-dates]
 assets:
   overlay: false
   kicker: "WWE February and March 2027"

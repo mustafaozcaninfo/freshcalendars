@@ -40,7 +40,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/june-calendars.html"
     label: "June 2027 printable calendar"
-related: [ap-exam-schedule-2027-dates-times-registration-deadline, austin-isd-calendar-2026-27-holidays-breaks, cypress-fairbanks-isd-calendar-2026-27-breaks]
+related: [ohio-state-tests-spring-2027-dates-windows, ap-exam-schedule-2027-dates-times-registration-deadline, austin-isd-calendar-2026-27-holidays-breaks]
 assets:
   overlay: false
   kicker: "Texas STAAR, spring 2027"

@@ -21,6 +21,11 @@ assets:
       - ["Standard", "$69.99"]
       - ["Premium", "$109.99"]
       - ["Premium access", "5 days early"]
+hero:
+  src: ../../../../assets/news/injustice-3-release-date-april-27-2027-premium-price/injustice-3-release-date-april-27-2027-premium-price.jpg
+  alt: "Injustice 3: April 27, 2027: tiles reading Release date April 27, 2027, Standard $69.99, Premium $109.99, Premium access 5 days early"
+  title: "Injustice 3"
+  caption: "PS5 store page: $69.99 Standard and $109.99 Premium editions."
 summary:
   - "The PlayStation (US) store page lists April 27, 2027, a Tuesday, as the release date for Injustice 3 on PS5."
   - "The Standard Edition costs $69.99 and the Premium Edition costs $109.99."
@@ -41,7 +46,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [video-game-release-dates-2027-calendar, lords-of-the-fallen-2-release-date-april-29-2027-editions, video-game-release-dates-january-2027]
+related: [one-piece-card-game-english-release-dates-2027, video-game-release-dates-2027-calendar, lords-of-the-fallen-2-release-date-april-29-2027-editions]
 draft: false
 ---
 

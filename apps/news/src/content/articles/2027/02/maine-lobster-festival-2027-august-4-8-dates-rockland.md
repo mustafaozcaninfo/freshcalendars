@@ -49,6 +49,20 @@ assets:
       unconfirmed:
         - { label: "Day-by-day schedule and times", why: "No times are confirmed" }
         - { label: "Ticket and admission prices", why: "The About page lists no amounts" }
+hero:
+  src: ../../../../assets/news/maine-lobster-festival-2027-august-4-8-dates-rockland/maine-lobster-festival-2027-august-4-8-dates-rockland.jpg
+  alt: "Rockland, Aug. 4-8, 2027: a calendar page reading Wednesday 4, August 2027 Through Sunday, Aug. 8"
+  title: "Maine Lobster Festival 2027"
+  caption: "Maine Lobster Festival runs Wednesday through Sunday"
+downloads:
+  - group: "Maine Lobster Festival 2027 printables"
+    title: "Maine Lobster Festival 2027: Five Festival Dates"
+    description: "One-page sheet of the five Maine Lobster Festival 2027 dates in Rockland, Maine, with weekdays and room for notes."
+    preview: ../../../../assets/news/maine-lobster-festival-2027/maine-lobster-festival-2027-five-day-dates.png
+    alt: "Printable table of the five Maine Lobster Festival 2027 dates with weekdays in Rockland, Maine"
+    pdf: "/news/downloads/maine-lobster-festival-2027/maine-lobster-festival-2027-five-day-dates.pdf"
+    png: "/news/downloads/maine-lobster-festival-2027/maine-lobster-festival-2027-five-day-dates.png"
+    pages: 1
 summary:
   - "The official Maine Lobster Festival site lists Aug. 4 to Aug. 8, 2027, which is Wednesday through Sunday."
   - "The festival is held in Rockland, Maine, and its About page mentions Harbor Park."
@@ -67,7 +81,7 @@ internalLinks:
     label: "August 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [florida-lobster-mini-season-2027-july-28-29, texas-renaissance-festival-2027-dates-hours]
+related: [gilroy-garlic-festival-2027-july-23-25-dates-hours, florida-lobster-mini-season-2027-july-28-29, texas-renaissance-festival-2027-dates-hours]
 draft: false
 ---
 

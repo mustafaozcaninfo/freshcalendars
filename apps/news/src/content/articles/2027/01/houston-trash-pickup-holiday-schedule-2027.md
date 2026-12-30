@@ -40,7 +40,7 @@ internalLinks:
     label: "When is Memorial Day?"
   - href: "/when-is/thanksgiving/"
     label: "When is Thanksgiving?"
-related: [christmas-new-year-trash-pickup-2026-by-city, thanksgiving-trash-pickup-2026-by-city, christmas-tree-recycling-2027-by-city]
+related: [new-york-empire-pass-2027-prices-valid-through-december-31-2027, christmas-new-year-trash-pickup-2026-by-city, thanksgiving-trash-pickup-2026-by-city]
 draft: false
 assets:
   overlay: false

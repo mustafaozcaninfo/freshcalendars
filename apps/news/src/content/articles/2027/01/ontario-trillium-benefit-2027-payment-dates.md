@@ -94,7 +94,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/canada-holidays/"
     label: "Canada holidays calendar"
-related: [ontario-trillium-benefit-november-2026-payment-date-otb, canada-benefit-payment-dates-january-february-2027, canada-benefit-payment-dates-2027-cpp-oas-ccb]
+related: [cardiff-school-term-dates-2026-27-2027-28, ontario-trillium-benefit-november-2026-payment-date-otb, canada-benefit-payment-dates-january-february-2027]
 draft: false
 ---
 

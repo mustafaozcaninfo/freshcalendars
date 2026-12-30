@@ -39,7 +39,7 @@ internalLinks:
     label: "April printable calendars"
   - href: "/printable-school-calendar.html"
     label: "Printable school calendar"
-related: [wisconsin-spring-2027-dates-recess-exams-commencement, hurricane-names-2027-atlantic-list]
+related: [st-paul-yard-waste-pickup-2027-season-dates-fee, wisconsin-spring-2027-dates-recess-exams-commencement, hurricane-names-2027-atlantic-list]
 draft: false
 assets:
   overlay: false

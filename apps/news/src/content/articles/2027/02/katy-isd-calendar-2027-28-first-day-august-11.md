@@ -49,7 +49,7 @@ internalLinks:
     label: "August printable calendar"
   - href: "/march-calendars.html"
     label: "March printable calendar"
-related: [katy-isd-calendar-2026-27-breaks, cypress-fairbanks-isd-calendar-2027-28-first-day-august-11, richardson-isd-calendar-2027-28-first-day-august-11]
+related: [frisco-isd-calendar-2027-28-first-day-august-11, katy-isd-calendar-2026-27-breaks, cypress-fairbanks-isd-calendar-2027-28-first-day-august-11]
 assets:
   overlay: false
   kicker: "Katy ISD 2027-28"

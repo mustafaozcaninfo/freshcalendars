@@ -40,7 +40,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [rolling-loud-2027-dates-orlando-california-tickets, summerfest-2027-dates-june-24-july-10-milwaukee, coachella-stagecoach-2027-dates-lineup-indio]
+related: [shrek-5-release-date-june-30-2027, rolling-loud-2027-dates-orlando-california-tickets, summerfest-2027-dates-june-24-july-10-milwaukee]
 draft: false
 assets:
   overlay: false

@@ -38,7 +38,7 @@ internalLinks:
     label: "April printable calendars"
   - href: "/october-calendars.html"
     label: "October printable calendars"
-related: [marine-corps-marathon-2026-start-times-road-closures-cutoffs, berlin-marathon-2027-september-26-registration-fee-215-euros, boston-marathon-2027-qualifying-standards-registration-dates-april-19]
+related: [cherry-blossom-10-mile-run-2027-lottery-dates-start-time-fee, marine-corps-marathon-2026-start-times-road-closures-cutoffs, berlin-marathon-2027-september-26-registration-fee-215-euros]
 assets:
   overlay: false
   kicker: "Marine Corps Marathon 2027"

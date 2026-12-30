@@ -51,7 +51,7 @@ internalLinks:
     label: "August 2027 printable calendar"
   - href: "/printable-school-calendar.html"
     label: "Printable school calendar"
-related: [fafsa-2027-28-open-now-deadlines-tax-year, cal-grant-deadline-march-2-2027, css-profile-2027-reopen-january-15]
+related: [katy-isd-calendar-2027-28-first-day-august-11, fafsa-2027-28-open-now-deadlines-tax-year, cal-grant-deadline-march-2-2027]
 draft: false
 assets:
   overlay: false

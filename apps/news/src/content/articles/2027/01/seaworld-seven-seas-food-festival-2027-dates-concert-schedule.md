@@ -78,7 +78,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable calendar on one page"
-related: [seaworld-busch-gardens-annual-pass-holiday-sale-2026-prices, busch-gardens-tampa-2027-event-dates-food-wine-concerts, universal-mardi-gras-2027-february-6-march-27-dates]
+related: [longwood-gardens-2027-tickets-prices-spring-fountains, seaworld-busch-gardens-annual-pass-holiday-sale-2026-prices, busch-gardens-tampa-2027-event-dates-food-wine-concerts]
 draft: false
 ---
 

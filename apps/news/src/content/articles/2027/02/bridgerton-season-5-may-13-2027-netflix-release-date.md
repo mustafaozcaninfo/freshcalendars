@@ -75,7 +75,7 @@ internalLinks:
     label: "Printable yearly calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [new-on-netflix-january-2027-release-dates, new-on-netflix-december-2026-release-dates, lincoln-lawyer-season-5-final-season-february-11-2027-netflix]
+related: [welcome-to-rockville-2027-dates-may-6-9-tickets-prices, new-on-netflix-january-2027-release-dates, new-on-netflix-december-2026-release-dates]
 draft: false
 ---
 

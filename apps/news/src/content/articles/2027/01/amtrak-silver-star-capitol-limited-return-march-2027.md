@@ -43,7 +43,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [us-time-zones-winter-2026-27-hawaii-alaska-puerto-rico-guam-time-difference, christmas-travel-2026-busiest-days-to-fly-tsa-checkpoint-counts]
+related: [american-aadvantage-2027-status-changes-march-1, us-time-zones-winter-2026-27-hawaii-alaska-puerto-rico-guam-time-difference, christmas-travel-2026-busiest-days-to-fly-tsa-checkpoint-counts]
 draft: false
 assets:
   overlay: false

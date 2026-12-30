@@ -51,7 +51,7 @@ internalLinks:
     label: "October printable calendars"
   - href: "/when-is/easter/"
     label: "When is Easter?"
-related: [uk-school-term-dates-2026-27-2027-28-half-term-easter-holidays, liverpool-school-term-dates-2026-27-2027-28, uk-bank-holidays-2027-dates-england-scotland-northern-ireland]
+related: [the-hundred-2027-dates-semi-finals-final-august-29, uk-school-term-dates-2026-27-2027-28-half-term-easter-holidays, liverpool-school-term-dates-2026-27-2027-28]
 draft: false
 assets:
   overlay: false

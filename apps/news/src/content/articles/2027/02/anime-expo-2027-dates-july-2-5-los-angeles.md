@@ -51,7 +51,7 @@ internalLinks:
     label: "July 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [comic-con-2027-badges-sold-out-july-22-25-dates, dragon-con-2027-dates-atlanta, pokemon-worlds-2027-singapore-expo-dates]
+related: [essence-festival-2027-atlanta-july-1-4-dates, comic-con-2027-badges-sold-out-july-22-25-dates, dragon-con-2027-dates-atlanta]
 draft: false
 ---
 

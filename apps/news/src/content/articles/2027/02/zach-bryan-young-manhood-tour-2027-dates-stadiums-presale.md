@@ -43,7 +43,7 @@ internalLinks:
     label: "July 2027 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2027 printable calendar"
-related: [creed-one-tour-2027-dates-cities-tickets, metallica-m72-tour-2027-dates-tickets-presale, gracie-abrams-australia-tour-2027-dates-tickets]
+related: [cinemacon-2027-dates-caesars-palace-las-vegas, creed-one-tour-2027-dates-cities-tickets, metallica-m72-tour-2027-dates-tickets-presale]
 draft: false
 assets:
   overlay: false

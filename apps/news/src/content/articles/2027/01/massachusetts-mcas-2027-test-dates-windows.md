@@ -45,7 +45,7 @@ internalLinks:
     label: "May 2027 printable calendar"
   - href: "/june-calendars.html"
     label: "June 2027 printable calendar"
-related: [boston-public-schools-calendar-2026-27-breaks, ap-exam-schedule-2027-dates-times-registration-deadline]
+related: [caaspp-testing-window-2027-january-19-june-30, boston-public-schools-calendar-2026-27-breaks, ap-exam-schedule-2027-dates-times-registration-deadline]
 draft: false
 assets:
   overlay: false

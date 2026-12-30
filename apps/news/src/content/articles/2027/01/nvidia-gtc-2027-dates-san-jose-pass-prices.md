@@ -41,7 +41,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [ces-2027-dates-keynotes-las-vegas, gdc-2027-dates-moscone-march-1-4-festival-of-gaming, sxsw-2027-dates-march-15-21-austin-festival-schedule]
+related: [wo-long-2-wings-of-ember-release-date-march-4-2027-game-pass, ces-2027-dates-keynotes-las-vegas, gdc-2027-dates-moscone-march-1-4-festival-of-gaming]
 draft: false
 assets:
   overlay: false

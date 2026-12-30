@@ -6,6 +6,11 @@ publishedAt: "2027-01-20T19:10:00-05:00"
 authors: [jessica-hartwell]
 category: time-change
 keywords: ["Texas sunset time March 14 2027", "Dallas sunset March 14 2027", "Houston sunset March 2027", "San Antonio sunrise March 2027", "Texas time change 2027"]
+hero:
+  src: ../../../../assets/news/texas-sunrise-sunset-march-14-2027-dallas-houston-san-antonio/texas-sunrise-sunset-march-14-2027-dallas-houston-san-antonio.jpg
+  alt: "Dallas sunset at 7:34 p.m.: tiles reading Dallas, March 14 7:34 p.m., Dallas, March 15 7:35 p.m., Houston, March 15 7:30 p.m., San Antonio, March 15 7:42 p.m."
+  title: "Texas clocks, March 14, 2027"
+  caption: "Clocks jump ahead in Texas on Sunday, March 14, 2027."
 summary:
   - "Dallas has sunrise at 7:39 a.m. and sunset at 7:34 p.m. on Sunday, March 14, 2027, in Central Daylight Time."
   - "From Saturday, March 13, to Monday, March 15, sunset moves 61 minutes later on the clock in Dallas, Houston and San Antonio."
@@ -46,7 +51,7 @@ internalLinks:
     label: "When is daylight saving time?"
   - href: "/march-calendars.html"
     label: "March printable calendar"
-related: [sunrise-sunset-times-march-14-2027-clock-change-day-new-york-chicago-denver-los-angeles, clock-changes-2027-when-does-daylight-saving-time-start-again-march-14, arizona-hawaii-time-difference-march-14-2027]
+related: [winter-solstice-2027-december-21-sunset-times-by-city, sunrise-sunset-times-march-14-2027-clock-change-day-new-york-chicago-denver-los-angeles, clock-changes-2027-when-does-daylight-saving-time-start-again-march-14]
 draft: false
 assets:
   noKit: "The clock-change kit needs saved observatory data for March 2027, which it lacks for these three Texas cities."

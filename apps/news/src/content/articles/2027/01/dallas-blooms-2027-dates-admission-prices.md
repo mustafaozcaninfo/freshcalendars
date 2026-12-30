@@ -87,7 +87,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/april-calendars.html"
     label: "April 2027 printable calendar"
-related: [epcot-flower-garden-festival-2027-march-10-may-31-dates, cherry-blossom-festival-2027-centennial-dates-peak-bloom, northwest-flower-garden-festival-2027-dates-tickets-seattle]
+related: [capital-remodel-garden-show-2027-dates-hours-tickets-sterling-va, epcot-flower-garden-festival-2027-march-10-may-31-dates, cherry-blossom-festival-2027-centennial-dates-peak-bloom]
 draft: false
 ---
 

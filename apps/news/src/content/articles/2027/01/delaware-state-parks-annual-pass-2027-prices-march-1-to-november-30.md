@@ -80,7 +80,7 @@ internalLinks:
     label: "March printable calendar"
   - href: "/november-calendars.html"
     label: "November printable calendar"
-related: [washington-state-parks-discover-pass-free-days-2027, national-park-free-days-2027, first-day-hikes-2027-state-parks]
+related: [amtrak-silver-star-capitol-limited-return-march-2027, washington-state-parks-discover-pass-free-days-2027, national-park-free-days-2027]
 faq:
   - q: "Does a Delaware surf fishing permit include park entry?"
     a: "Yes. The state's release says surf fishing permits serve as an annual pass for access to all state parks."

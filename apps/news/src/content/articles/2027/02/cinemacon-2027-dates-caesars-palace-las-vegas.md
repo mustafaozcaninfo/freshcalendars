@@ -43,7 +43,7 @@ internalLinks:
     label: "April printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [2027-movies-release-dates-calendar, fathom-big-screen-classics-2027-dates-casablanca-godfather, star-wars-starfighter-release-date-may-28-2027-imax-70mm]
+related: [olivier-awards-2027-date-royal-albert-hall, 2027-movies-release-dates-calendar, fathom-big-screen-classics-2027-dates-casablanca-godfather]
 draft: false
 ---
 

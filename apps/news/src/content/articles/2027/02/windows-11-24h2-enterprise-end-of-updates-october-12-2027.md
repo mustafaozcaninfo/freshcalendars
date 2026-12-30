@@ -20,6 +20,11 @@ assets:
       - ["Oct. 1, 2024", "24H2 available"]
       - ["Oct. 12, 2027", "24H2 Enterprise ends"]
       - ["Oct. 10, 2028", "25H2 Enterprise ends"]
+hero:
+  src: ../../../../assets/news/windows-11-24h2-enterprise-end-of-updates-october-12-2027/windows-11-24h2-enterprise-end-of-updates-october-12-2027.jpg
+  alt: "24H2 Enterprise ends Oct. 12, 2027: a timeline card with Oct. 1, 2024 24H2 available, Oct. 12, 2027 24H2 Enterprise ends, Oct. 10, 2028 25H2 Enterprise ends"
+  title: "Microsoft support dates, 2027"
+  caption: "End of updates for Windows 11 Enterprise and Education"
 summary:
   - "Microsoft lists Tuesday, Oct. 12, 2027, as the end of updates for Windows 11 version 24H2 Enterprise and Education."
   - "IoT Enterprise and Enterprise multi-session share the same column and date."
@@ -41,7 +46,7 @@ internalLinks:
     label: "October 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [windows-11-25h2-home-pro-end-of-support-october-13-2027, windows-server-2016-end-of-support-january-13-2027, sql-server-2017-end-of-support-october-13-2027]
+related: [def-con-2027-dates-las-vegas-convention-center, windows-11-25h2-home-pro-end-of-support-october-13-2027, windows-server-2016-end-of-support-january-13-2027]
 draft: false
 ---
 

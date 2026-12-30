@@ -31,7 +31,7 @@ faq:
     a: "The official page gives the Jan. 28 student start for government schools. Catholic and independent schools are not covered here."
   - q: "When did the summer break before the 2027 school year begin?"
     a: "The Victorian Government lists it from Monday, Dec. 21, 2026, to Wednesday, Jan. 27, 2027."
-related: [uk-school-term-dates-2026-27-2027-28-half-term-easter-holidays, spring-break-2027-dates-school-districts, australia-daylight-saving-ends-april-4-2027-which-states]
+related: [new-zealand-school-term-dates-2027, uk-school-term-dates-2026-27-2027-28-half-term-easter-holidays, spring-break-2027-dates-school-districts]
 sources:
   - title: "School term dates and holidays in Victoria"
     url: "https://www.vic.gov.au/school-term-dates-and-holidays-victoria"
