@@ -53,6 +53,10 @@ sources:
     url: "https://www.collegehockeynews.com/schedules/"
     publisher: "College Hockey News"
     date: "2026-12-29"
+  - title: "Men's college hockey scoreboard, Dec. 29, 2026"
+    url: "https://www.espn.com/mens-college-hockey/scoreboard/_/date/20261229"
+    publisher: "ESPN"
+    date: "2026-12-29"
   - title: "Minutemen Travel To Milwaukee For The Kwik Trip Holiday Face-Off"
     url: "https://umassathletics.com/news/2026/12/27/hockey-minutemen-travel-to-milwaukee-for-the-kwik-trip-holiday-faceoff"
     publisher: "UMass Athletics"
@@ -78,7 +82,7 @@ assets:
     group: holiday-face-off-2026
     title: "Holiday Face-Off 2026 Schedule, Dec. 29-30"
     subtitle: "Dec. 29 results and Dec. 30 games at Fiserv Forum in Milwaukee, with score boxes"
-    note: "Source: Fiserv Forum, Kwik Trip Holiday Face-Off page; UMass Athletics, Dec. 27 and 29, 2026; Northern Michigan University Athletics, Dec. 28, 2026; College Hockey News. Other time zones are computed by Fresh Calendars."
+    note: "Source: Fiserv Forum, Kwik Trip Holiday Face-Off page; UMass Athletics, Dec. 27 and 29, 2026; Northern Michigan University Athletics, Dec. 28, 2026; ESPN; College Hockey News. Other time zones are computed by Fresh Calendars."
     description: "Printable Holiday Face-Off 2026 schedule: Dec. 29 results and the Dec. 30 final and third-place game, with times in four U.S. time zones."
     alt: "Printable Holiday Face-Off 2026 schedule with the four games at Fiserv Forum on Dec. 29 and 30 and a score box for each"
     data:
@@ -87,7 +91,7 @@ assets:
         - { start: "2026-12-29T16:00-06:00", title: "UMass vs. Arizona State", detail: "Semifinal: Arizona State won 4-3 (OT)", stream: "B1G+", airing: live, src: 1, quote: ["Tuesday, December 29", "UMass vs Arizona State 4:00pm CT"] }
         - { start: "2026-12-29T19:30-06:00", title: "Wisconsin vs. Northern Michigan", detail: "Semifinal: Northern Michigan won 2-1", stream: "B1G+", airing: live, src: 1, quote: ["Tuesday, December 29", "Wisconsin vs Northern Michigan 7:30pm CT"] }
         - { start: "2026-12-30T16:00-06:00", title: "Arizona State vs. Northern Michigan", detail: "Championship", stream: "B1G+", airing: live, src: 1, quote: "Wednesday, December 30 – 4:00pm CT" }
-        - { start: "2026-12-30T20:30-05:00", title: "UMass vs. Wisconsin", detail: "Third place", stream: "B1G+", airing: live, src: 6, quote: "Wednesday, December 30, 2026 | 5:00 p.m. OR 8:30 p.m. ET" }
+        - { start: "2026-12-30T20:30-05:00", title: "UMass vs. Wisconsin", detail: "Third place", stream: "B1G+", airing: live, src: 7, quote: "Wednesday, December 30, 2026 | 5:00 p.m. OR 8:30 p.m. ET" }
       unconfirmed:
         - { label: "Dec. 30 TV channel", why: "none confirmed" }
 downloads:
@@ -102,7 +106,7 @@ downloads:
 draft: false
 ---
 
-**Arizona State plays Northern Michigan for the Holiday Face-Off 2026 title on Wednesday, Dec. 30, at 4 p.m. Central Time (CT), or 5 p.m. ET, at Fiserv Forum in Milwaukee.** Wisconsin and the University of Massachusetts (UMass) follow in the third-place game at 7:30 p.m. CT (8:30 p.m. ET). Arizona State beat UMass 4-3 in overtime on Tuesday, UMass Athletics reported, and College Hockey News lists Northern Michigan's 2-1 win over Wisconsin.
+**Arizona State plays Northern Michigan for the Holiday Face-Off 2026 title on Wednesday, Dec. 30, at 4 p.m. Central Time (CT), or 5 p.m. ET, at Fiserv Forum in Milwaukee.** Wisconsin and the University of Massachusetts (UMass) follow in the third-place game at 7:30 p.m. CT (8:30 p.m. ET). Arizona State beat UMass 4-3 in overtime on Tuesday, UMass Athletics reported, and ESPN and College Hockey News both list Northern Michigan's 2-1 win over Wisconsin.
 
 ## Kwik Trip Holiday Face-Off schedule and results
 
