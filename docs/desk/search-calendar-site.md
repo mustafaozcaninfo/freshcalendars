@@ -2,6 +2,12 @@
 
 Written by the search desk (`s`) for pages outside `/news/` (printable calendars, `/when-is/`, holiday pages). They come from the generator (shared code), so the desk files no update item: each entry names the page, the query, the position and click rate, and the title, description or H1 template change it suggests. Newest first. The manager makes the change in `packages/generator` and strikes the entry.
 
+## 2026-12-30 (search desk, morning)
+
+- **Gate PASS; /news/ web 2,521 clicks and 560,496 impressions (Dec. 21-27) against 2,011 and 311,232 the week before (+25% clicks, +80% impressions).** Image 186 clicks on 77,394 impressions (clicks -8% on 203, impressions flat); Discover still 0. Index sample 62 of 67 (93%); all 5 misses are noindex puzzle pages. Sitemaps 0 errors (/news/ sitemap 2,248 URLs). Manual actions and security issues need the owner's check. Much of the impression growth is NYT Midi pages at about 0.1% click rate (the Dec. 25 page alone 22,166 impressions, 20 clicks).
+- Calendar site web 504 clicks and 73,384 impressions (Dec. 21-27) against 634 and 99,622 (-21% clicks, -26% impressions), still mixed with shop.freshcalendars.com pages. "what day is it" → /calendar-tools/day-of-year/ 32,494 at 6.8, 22 clicks, and "bank holiday dates" → /uk-holidays/ 2,375 at 7.1, 0 clicks, both answered by Google itself; no new template change.
+- **Experiment file at 14**: BVSD closed flat, BPS a loss on the rule (one click); 0 started. No brief filed; nothing for the manager to decide.
+
 ## 2026-12-29 (search desk, morning)
 
 - **Gate PASS; /news/ web 2,557 clicks and 545,370 impressions (Dec. 20-26) against 1,890 and 300,971 the week before (+35% clicks, +81% impressions).** Image 176 clicks on 77,652 impressions (clicks -17% on 211); Discover still 0. Index sample 61 of 67 (91%); all 6 misses are noindex puzzle pages. Sitemaps 0 errors (/news/ sitemap 2,117 URLs). Manual actions and security issues need the owner's check.
