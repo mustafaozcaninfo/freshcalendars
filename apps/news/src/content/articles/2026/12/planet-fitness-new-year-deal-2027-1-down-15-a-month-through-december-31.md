@@ -3,7 +3,7 @@ title: "Planet Fitness New Year Deal 2027: $1 Down, $15 a Month to Dec. 31"
 description: "Planet Fitness New Year deal: $1 down, $15 a month through Thu., Dec. 31. Day-by-day table of free guest days, plus a printable January gym plan."
 type: news
 publishedAt: "2026-12-23T20:55:00-05:00"
-updatedAt: "2026-12-23T20:55:00-05:00"
+updatedAt: "2026-12-30T07:22:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["planet fitness new year deal 2027", "planet fitness $1 down december 2026", "planet fitness deal ends december 31", "planet fitness bring a guest free january 2027"]
@@ -27,7 +27,7 @@ assets:
           title: "Before you join"
           groups:
             - title: "By Thu., Dec. 31"
-              items: ["Check that my club takes part in the offer", "Ask about the annual fee and taxes", "Check my club's holiday hours", "Sign up for the Classic Card"]
+              items: ["Check that my club takes part in the offer", "Ask about the annual fee and taxes", "Ask if a 12-month commitment applies", "Check my club's holiday hours", "Sign up for the Classic Card"]
             - title: "By Sun., Jan. 3"
               items: ["Pick a guest to bring", "Go to the club with my guest"]
         - type: table
@@ -55,9 +55,11 @@ hero:
   license: { name: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0", source: "https://commons.wikimedia.org/wiki/File:Treadmill-gym.jpg", author: "GhoziSeptiandri", authorUrl: "https://commons.wikimedia.org/wiki/User:GhoziSeptiandri" }
 summary:
   - "New members pay $1 down and $15 a month for the Planet Fitness Classic Card when they join from Dec. 21 to Dec. 31, 2026."
-  - "An annual fee of up to $59 and applicable taxes may apply."
+  - "An annual fee of up to $59 and applicable taxes may apply, and the fine print says memberships may include a 12-month commitment."
   - "New Classic Card members who join in that window can bring a guest free through Sunday, Jan. 3, 2027."
 faq:
+  - q: "Does the $1 down Planet Fitness deal have a contract?"
+    a: "It may. The release's fine print says memberships may include a 12-month commitment, so ask your club for the term before you sign."
   - q: "Can a Planet Fitness Classic Card member bring a guest?"
     a: "Yes, for a limited time. The release says guest privileges are normally reserved for PF Black Card members; new Classic Card members who sign up during the promotion get free guest access through Jan. 3, 2027."
   - q: "Is the $1 down offer at every Planet Fitness?"
@@ -93,7 +95,7 @@ related: [anytime-fitness-1-enrollment-fee-deal-through-january-31-2027, oranget
 draft: false
 ---
 
-**Planet Fitness is offering new members $1 down and $15 a month for its Classic Card through Thursday, Dec. 31, 2026, according to the company's Dec. 21 news release.** An annual fee of up to $59 and applicable taxes may apply. The offer is at participating U.S. locations.
+**Planet Fitness is offering new members $1 down and $15 a month for its Classic Card through Thursday, Dec. 31, 2026, according to the company's Dec. 21 news release.** An annual fee of up to $59 and applicable taxes may apply, and the fine print says memberships may include a 12-month commitment. The offer is at participating U.S. locations.
 
 | Planet Fitness deal | Date or amount |
 |---|---|
@@ -104,6 +106,8 @@ draft: false
 | Monthly price | $15 |
 | Annual fee | Up to $59, may apply |
 | Taxes | May apply |
+| Commitment | 12 months, may apply |
+| Minimum age | 18, or 13 to 17 with a parent or guardian |
 
 The guest access goes to new Classic Card members who sign up during the promotion. A day-by-day table and a free printable gym plan follow.
 
@@ -131,12 +135,14 @@ A New Year's Eve sign-up still leaves Thursday, Dec. 31, through Sunday, Jan. 3.
 
 The release gives the promotional pricing as $1 down and $15 per month for a Classic Card membership. The annual fee, up to $59, and applicable taxes are on top where they apply, so ask your club for both amounts before you sign.
 
+The fine print adds three more terms: memberships may include a 12-month commitment, prices may vary depending on location, and clubs are independently owned and operated. New members can join in person at a participating club or online at PlanetFitness.com.
+
 The guest perk is temporary. Planet Fitness says guest privileges are normally reserved for PF Black Card members, and new Classic Card members who join during the promotion get them free through Jan. 3, 2027.
 
 ## Steps to join before the Dec. 31 deadline
 
 1. Pick a club and confirm it is taking part in the offer.
-2. Ask about the annual fee and taxes.
+2. Ask about the annual fee, taxes and whether a 12-month commitment applies.
 3. Check the club's holiday hours.
 4. Sign up for the Classic Card no later than Thursday, Dec. 31.
 5. Choose a guest and a day on or before Sunday, Jan. 3.
