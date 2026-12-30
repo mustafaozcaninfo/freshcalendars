@@ -90,3 +90,5 @@ So the same end date covers a Linux installation and a Windows one. Microsoft al
 Teams that manage several Microsoft products may have more than one deadline. [Windows 11 25H2 Home and Pro](/news/windows-11-25h2-home-pro-end-of-support-october-13-2027/) has its end of support on Oct. 13, 2027, too. [Windows Server 2016](/news/windows-server-2016-end-of-support-january-13-2027/) has an earlier date, Jan. 13, 2027.
 
 To keep the SQL Server date in view, circle Oct. 13 on an [October 2027 printable calendar](/october-calendars.html). The start, mainstream end and extended end dates can also go on a [printable yearly calendar](/printable-yearly-calendar.html).
+
+The date is fixed. Mark it now.

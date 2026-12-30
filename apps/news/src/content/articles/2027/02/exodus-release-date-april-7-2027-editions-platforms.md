@@ -56,7 +56,7 @@ faq:
     a: "It is a Wednesday. One week earlier is Wednesday, March 31."
   - q: "Is there a physical version of the Digital Deluxe Edition?"
     a: "No. The official site lists physical copies for the Standard Edition only."
-  - q: "What time does Exodus unlock?"
+  - q: "What time does Exodus go live?"
     a: "The official site gives a date and no release time or time zone."
 sources:
   - title: "EXODUS"

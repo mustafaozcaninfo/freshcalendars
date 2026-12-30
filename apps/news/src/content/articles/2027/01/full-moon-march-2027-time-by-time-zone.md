@@ -14,7 +14,6 @@ hero:
 summary:
   - "The March 2027 full moon is on Monday, March 22, at 10:44 Universal Time, according to the U.S. Naval Observatory."
   - "That is 6:44 a.m. in Eastern Time, 3:44 a.m. in Pacific time and 12:44 a.m. in Hawaii."
-  - "Daylight saving time starts on March 14, eight days before the full moon."
   - "The next new moon follows on April 6."
 faq:
   - q: "Is there a blue moon in 2027?"
