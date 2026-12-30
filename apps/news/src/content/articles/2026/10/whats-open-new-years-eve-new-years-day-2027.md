@@ -4,7 +4,7 @@ description: "New Year's Day 2027 is Friday, Jan. 1: Chase and Wells Fargo are c
 type: news
 publishedAt: "2026-10-30T15:49:00-04:00"
 featuredUntil: "2027-01-01T23:00:00-05:00"
-updatedAt: "2026-12-29T19:40:00-05:00"
+updatedAt: "2026-12-30T17:37:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["what's closed on new year's day 2027", "is mail delivered on new year's day", "stock market new year's eve 2026", "new year's eve 2026 closures"]
@@ -151,6 +151,22 @@ sources:
     url: "https://www.wholefoodsmarket.com/stores/columbuscircle"
     publisher: "Whole Foods Market"
     date: "2026-12-29"
+  - title: "What's open on New Year's 2027? And what's closed? What to know about pharmacies, grocery stores and more"
+    url: "https://abc13.com/post/whats-open-new-years-2027-closed-what-know-pharmacies-grocery-stores-more/20205819/"
+    publisher: "CNN via ABC13 Houston"
+    date: "2026-12-30"
+  - title: "40 Stores That Are Open on New Year's Day in 2027"
+    url: "https://www.aol.com/articles/40-stores-open-day-2027-205041000.html"
+    publisher: "Reader's Digest via AOL"
+    date: "2026-12-25"
+  - title: "New Year's Day 2027 store hours: When do Walmart, Target, Home Depot, Whole Foods and more stores open?"
+    url: "https://shopping.yahoo.com/general/article/new-years-day-2027-store-hours-when-do-walmart-target-home-depot-whole-foods-and-more-stores-open-115503045.html"
+    publisher: "Yahoo Shopping"
+    date: "2026-12-30"
+  - title: "Sam's Club Says \"Yes, And\" to Easier Holidays With Expanded Access and the Best Membership Deal of the Season"
+    url: "https://corporate.walmart.com/about/samsclub/news/2025/10/13/sams-club-says-yes-and-to-easier-holidays-with-expanded-access-and-the-best-membership-deal-of-the-season"
+    publisher: "Sam's Club"
+    date: "2025-10-13"
 assets:
   overlay: true
   kicker: "New Year's Day 2027"
@@ -171,6 +187,7 @@ assets:
       - ["NYSE stock market", "Dec. 31: full trading day. Jan. 1: closed."]
       - ["Bond market (industry recommendation)", "Dec. 31: early close 2:00 p.m. ET recommended. Jan. 1: closed."]
       - ["Costco (U.S. warehouses)", "Jan. 1: closed. Dec. 31: not on the closure list."]
+      - ["Sam's Club", "Dec. 31: closes 8 p.m. Jan. 1: closed (per CNN)."]
       - ["Whole Foods (9 stores we checked)", "Dec. 31: eight close 9 p.m., Bryant Park 3 p.m. Jan. 1: 9 a.m. to 8 p.m."]
       - ["Walgreens", "Both days: regular store hours, per Walgreens. Jan. 1: 11 of 19 pharmacies checked closed."]
       - ["Target", "Dec. 31: all stores open. Jan. 1: hours vary by location; use the Store Locator."]
@@ -180,9 +197,10 @@ assets:
       - ["CVS (13 stores we checked)", "Dec. 31: varies by store. Jan. 1: 12 open 8 a.m. to 9 p.m., one 24 hours."]
       - ["Home Depot", "Dec. 31: closes 6 p.m. Jan. 1: 9 a.m. to 8 p.m."]
       - ["UPS", "Dec. 31: Air delivery only, no Ground. Jan. 1: Ground, Air, International closed. UPS Store: limited locations both days."]
-      - ["Kroger, Lowe's, Starbucks", "Not yet announced; check the store locator."]
+      - ["Kroger, Lowe's (news reports)", "Jan. 1: open, hours vary. Dec. 31: check the store."]
+      - ["Starbucks (news reports)", "Jan. 1: hours vary by location. Dec. 31: check the store."]
       - ["FedEx", "Not confirmed; check fedex.com for both days."]
-    note: "Source: Office of Personnel Management, U.S. Postal Service, Federal Reserve Board, NYSE, Securities Industry and Financial Markets Association, Costco, Whole Foods Market, Walgreens, Target, Walmart, The Home Depot, JPMorgan Chase Bank, Bank of America, Wells Fargo, Citi, U.S. Bank, Capital One, TD Bank, UPS; Trader Joe's, Aldi and CVS store pages."
+    note: "Source: Office of Personnel Management, U.S. Postal Service, Federal Reserve Board, NYSE, Securities Industry and Financial Markets Association, Costco, Whole Foods Market, Walgreens, Target, Walmart, The Home Depot, JPMorgan Chase Bank, Bank of America, Wells Fargo, Citi, U.S. Bank, Capital One, TD Bank, UPS, Sam's Club; CNN via ABC13, Reader's Digest, Yahoo Shopping; Trader Joe's, Aldi and CVS store pages."
     description: "One-page checklist of what is open and closed on New Year's Eve, Dec. 31, 2026, and New Year's Day, Jan. 1, 2027."
     alt: "Printable checklist of New Year's Eve and New Year's Day 2027 closures"
 downloads:
@@ -217,6 +235,7 @@ downloads:
 | NYSE stock market | Full trading day, no early close | Closed |
 | Bond market (industry association recommendation) | Early close, 2:00 p.m. ET | Closed |
 | Costco (U.S. warehouses) | Not on the closure list | Closed |
+| [Sam's Club](https://abc13.com/post/whats-open-new-years-2027-closed-what-know-pharmacies-grocery-stores-more/20205819/) | Closes 8 p.m. (CNN report; Sam's Club's 2025 holiday release) | Closed (CNN and Yahoo Shopping reports) |
 | [Whole Foods Market](/news/is-whole-foods-open-new-years-day-2027-new-years-eve-hours/) | Eight of nine store pages read: close 9 p.m.; Bryant Park, New York: 3 p.m. | Nine store pages read: 9 a.m. to 8 p.m. |
 | [Walgreens](/news/is-walgreens-open-new-years-day-2027-new-years-eve-hours/) | Stores open regular hours, per Walgreens; many pharmacies open, hours vary by location | Stores open regular hours, per Walgreens; pharmacy closed at 11 of the 19 stores we checked |
 | Target | All stores open | Store hours vary by location; check Target's Store Locator |
@@ -226,7 +245,9 @@ downloads:
 | [CVS](/news/is-cvs-open-new-years-day-2027-new-years-eve-hours/) | Hours vary by store | 12 of 13 store pages read: 8 a.m. to 9 p.m.; one Orlando store open 24 hours |
 | [Home Depot](/news/is-home-depot-open-new-years-day-2027-new-years-eve-hours/) | Closes 6 p.m. | Open 9 a.m. to 8 p.m. |
 | [UPS](https://assets.ups.com/adobe/assets/urn:aaid:aem:4756cbe3-c3b7-4bfb-a79e-1d285308dc2e/original/as/2026-holiday-operations-schedule-us-en.pdf) | Air and international Air delivery only; no Ground | Ground, Air and International closed |
-| Kroger, Lowe's, Starbucks | Not yet announced; check the store locator | Not yet announced; check the store locator |
+| [Kroger](https://abc13.com/post/whats-open-new-years-2027-closed-what-know-pharmacies-grocery-stores-more/20205819/) | Hours not confirmed; check the store | Open; hours vary by location (newsroom reports) |
+| [Lowe's](/news/is-lowes-open-new-years-day-2027-new-years-eve-hours/) | Hours not confirmed; check the store | Open; hours vary by location (newsroom reports) |
+| [Starbucks](/news/is-starbucks-open-new-years-day-2027-new-years-eve-hours/) | Hours not confirmed; check the store | Hours vary by location (newsroom reports) |
 | FedEx | Not confirmed; check fedex.com | Not confirmed; check fedex.com |
 
 A printable version of these rows, "New Year's Eve and Day 2027 closures," is in the downloads for this story.
@@ -263,6 +284,6 @@ Costco's customer service page lists New Year's Day among the days its U.S. ware
 
 All 13 Trader Joe's store pages we checked, from [New York](https://locations.traderjoes.com/ny/new-york/542/) to Seattle, show Dec. 31 open until 5 p.m. and Jan. 1 closed. Aldi store pages we checked in [South Plainfield, N.J.](https://www.aldi.us/store/aldi/pages/locator/l/nj/south-plainfield/907-oak-tree-ave/f388), [Rensselaer, N.Y.](https://www.aldi.us/store/aldi/pages/locator/l/ny/rensselaer/500-n-greenbush-rd/fe83), and [Tampa, Fla.](https://www.aldi.us/store/aldi/pages/locator/l/fl/tampa/2100-w-swann-ave/fn41), show closed on Jan. 1; on Dec. 31 the New Jersey store lists 8:30 a.m. to 7 p.m., and the New York and Tampa stores 9 a.m. to 7 p.m. At CVS, 12 of 13 store pages read Dec. 29 list 8 a.m. to 9 p.m. on Jan. 1 and one Orlando store is open 24 hours; Dec. 31 hours vary by store. These are samples, so check your own store.
 
-[Walgreens](/news/is-walgreens-open-new-years-day-2027-new-years-eve-hours/) says in its 2026 Holiday Hub that stores are open regular hours on New Year's Eve and New Year's Day. Many pharmacies are open too, with hours that vary by location; 11 of the 19 store pages we read on Dec. 29 list the pharmacy closed on Jan. 1, and two of them list the whole store closed. Walmart's 2026 holiday hours page says its stores open and close at their regular hours on both Thursday, Dec. 31, 2026, and Friday, Jan. 1, 2027. Home Depot's 2026 holiday hours page lists New Year's Eve, Thursday, Dec. 31, with a 6 p.m. close and New Year's Day, Friday, Jan. 1, 2027, from 9 a.m. to 8 p.m.; it notes that times can vary by location. Target's 2026 holiday shopping fact sheet, updated Dec. 10, 2026, says all stores are open on New Year's Eve, Dec. 31, and that on New Year's Day, Jan. 1, store hours vary by location, with hours for any store in Target's Store Locator. Kroger, Lowe's and Starbucks have not announced 2026-27 hours, so use each store locator closer to the date. We could not confirm FedEx's schedule for the two days, so check fedex.com. The same question for the previous holiday is answered in our [Christmas Eve and Christmas Day 2026 store hours](/news/christmas-eve-christmas-day-2026-store-hours/) story, and the federal calendar for the year is in [federal holidays 2027 and observed dates](/news/federal-holidays-2027-observed-dates-list/).
+[Walgreens](/news/is-walgreens-open-new-years-day-2027-new-years-eve-hours/) says in its 2026 Holiday Hub that stores are open regular hours on New Year's Eve and New Year's Day. Many pharmacies are open too, with hours that vary by location; 11 of the 19 store pages we read on Dec. 29 list the pharmacy closed on Jan. 1, and two of them list the whole store closed. Walmart's 2026 holiday hours page says its stores open and close at their regular hours on both Thursday, Dec. 31, 2026, and Friday, Jan. 1, 2027. Home Depot's 2026 holiday hours page lists New Year's Eve, Thursday, Dec. 31, with a 6 p.m. close and New Year's Day, Friday, Jan. 1, 2027, from 9 a.m. to 8 p.m.; it notes that times can vary by location. Target's 2026 holiday shopping fact sheet, updated Dec. 10, 2026, says all stores are open on New Year's Eve, Dec. 31, and that on New Year's Day, Jan. 1, store hours vary by location, with hours for any store in Target's Store Locator. CNN, in a [report carried by ABC13](https://abc13.com/post/whats-open-new-years-2027-closed-what-know-pharmacies-grocery-stores-more/20205819/), and [Reader's Digest](https://www.aol.com/articles/40-stores-open-day-2027-205041000.html) report that Kroger and Lowe's stores are open on Jan. 1, with hours that can differ by location. Starbucks hours vary by location that day, according to Reader's Digest and [Yahoo Shopping](https://shopping.yahoo.com/general/article/new-years-day-2027-store-hours-when-do-walmart-target-home-depot-whole-foods-and-more-stores-open-115503045.html). Sam's Club closes at 8 p.m. on Dec. 31 and is closed Jan. 1, CNN reports. We could not confirm FedEx's schedule for the two days, so check fedex.com. The same question for the previous holiday is answered in our [Christmas Eve and Christmas Day 2026 store hours](/news/christmas-eve-christmas-day-2026-store-hours/) story, and the federal calendar for the year is in [federal holidays 2027 and observed dates](/news/federal-holidays-2027-observed-dates-list/).
 
 Plan the first week of the year on our [January printable calendars](/january-calendars.html). For the New Year's Eve celebration itself, see our [Times Square ball drop](/news/times-square-ball-drop-2026-time-how-to-watch-time-zones/) guide, with the time and how to watch.

@@ -3,7 +3,7 @@ title: "New Year's Eve TV 2026: 14 Specials, Times and Channels"
 description: "New Year's Eve TV 2026 on Thu., Dec. 31: CNN starts at 7 a.m. ET, Fox News at 5 p.m., and ABC, NBC and CBS at 8. 14 specials and a printable."
 type: news
 publishedAt: "2026-12-13T10:38:00-05:00"
-updatedAt: "2026-12-29T23:34:00-05:00"
+updatedAt: "2026-12-30T17:25:56-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["new years eve tv specials 2026", "new year's eve tv schedule 2026", "what channel is new year's eve on", "new year's eve countdown shows 2026"]
@@ -61,7 +61,7 @@ faq:
   - q: "Is New Year's Eve 2026 on TV in the Pacific time zone at the same hour?"
     a: "NBC and CBS list their times as ET/PT, and ABC lists Eastern/Pacific times, so the clock reads the same on the West Coast. ABC, NBC and CBS do not say whether that feed is live. Fox News' release gives Eastern times only. Nexstar lists its Coast-to-Coast Countdown 2027 as live from 7 p.m. PT, which is 10 p.m. ET."
   - q: "Can I stream a New Year's Eve show without cable?"
-    a: "ABC says Rockin' Eve streams on Disney+ and the next day on Hulu, Fox News says its channel can be live streamed on FOX One, and CBS says its show streams on Paramount+. NBC's release names no streaming service, Telemundo's listing names none, and Univision says its show is on ViX. CNN says its New Year's Eve programming streams to subscribers at CNN.com/AllAccess and on its apps, and pay TV subscribers can log in with their pay TV credentials. Nexstar says its show streams on the digital and streaming platforms of the participating local stations."
+    a: "ABC says Rockin' Eve streams on Disney+ and the next day on Hulu, Fox News says its channel can be live streamed on FOX One, and CBS says its show streams on Paramount+. NBC's release names no streaming service, Telemundo 51 says Bienvenido 2027 can be watched in the Telemundo app and on the YouTube channel @TelemundoEntretenimiento, and Univision says its show is on ViX. CNN says its New Year's Eve programming streams to subscribers at CNN.com/AllAccess and on its apps, and pay TV subscribers can log in with their pay TV credentials. Nexstar says its show streams on the digital and streaming platforms of the participating local stations."
 sources:
   - title: "'Dick Clark's New Year's Rockin' Eve with Ryan Seacrest 2027' to simulcast live on ABC and Disney+ for the first time ever"
     url: "https://www.detpress.com/abc/pressrelease/dick-clarks-new-years-rockin-eve-with-ryan-seacrest-2027-to-simulcast-live-on-abc-and-disney-for-the-first-time-ever/"
@@ -170,7 +170,7 @@ draft: false
 | Coast-to-Coast Countdown 2027 ([stations below](#where-to-watch-coast-to-coast-countdown-2027-on-local-stations)) | Local stations (Nexstar and partners) | 10 p.m.-3:30 a.m. | 7 p.m.-12:30 a.m. PT, live | Participating stations' digital and streaming platforms | Michael Yo and Nikki Novak (Las Vegas), Mario Lopez (Los Angeles), JD Roberto and Jessica Vosk (New York) |
 | A Toast to 2026! | NBC | 10:30 p.m.-12:30 a.m. | 10:30 p.m.-12:30 a.m. PT | None named by NBC | Hoda Kotb and Jenna Bush Hager |
 | Five one-hour specials ([schedule below](#what-time-are-the-fox-news-new-years-eve-specials)) | Fox News | 5, 7, 8, 9 and 11 p.m. | Not listed | FOX One (live) | Jimmy Failla, Kat Timpf, Tyrus, Trace Gallagher and others |
-| Bienvenido 2027 | Telemundo | 8 p.m.-1:30 a.m. | 7 p.m. CT | None named | Lourdes Stephen, Chef Yisus and Chiky Bombom (Times Square); also Queens, Mexico City, Puerto Rico and Miami |
+| Bienvenido 2027 | Telemundo | 8 p.m.-1:30 a.m. | 7 p.m. CT | Telemundo app; YouTube (@TelemundoEntretenimiento) | Lourdes Stephen, Chef Yisus and Chiky Bombom (Times Square); also Queens, Mexico City, Puerto Rico and Miami |
 
 Times are as the networks list them: ABC "8/7c," NBC "both ET/PT," CBS "ET/PT," Telemundo "8pm/7c," CNN "7:00 AM ET" and "8:00 PM ET," Fox News "5 PM/ET," Univision "7P/6C" and Nexstar "10 p.m. ET." NBC and CBS show the same clock time for Eastern and Pacific, so the West Coast hour matches the East. ABC, NBC and CBS do not say whether the Pacific feed is live or on tape, so check your local station. Nexstar's show is live, one feed: 10 p.m. ET is 7 p.m. PT. Dec. 31, 2026 is a Thursday.
 
@@ -188,7 +188,7 @@ Each special runs one hour, per Fox News Media's Dec. 21, 2026 release. Kevin Co
 
 ## When does Dick Clark's New Year's Rockin' Eve start on ABC?
 
-ABC says the show runs "Beginning at 8/7c on ABC and Disney+," and its Oct. 27 schedule lists 8:00 p.m. to 4:00 a.m. ET. The Oct. 7 release calls the Disney+ stream a simulcast "alongside the live broadcast on ABC, for the first time in the history of the iconic franchise." ABC's Dec. 1 release names Lainey Wilson as the Times Square headliner and says the show airs on ABC and Disney+, streaming next day on Hulu. The full lineup, hosts by city and a time zone table are in our [New Year's Rockin' Eve 2027 guide](/news/new-years-rockin-eve-2027-time-hosts-abc-disney-plus/).
+ABC says the show runs "Beginning at 8/7c on ABC and Disney+," and its Oct. 27 schedule lists 8:00 p.m. to 4:00 a.m. ET. The Oct. 7 release calls the Disney+ stream a simulcast "alongside the live broadcast on ABC, for the first time in the history of the iconic franchise." ABC's Dec. 1 release names Lainey Wilson as the Times Square headliner and says the show airs on ABC and Disney+, streaming next day on Hulu. The same release says iHeartMedia will broadcast the show live on 150 iHeartRadio stations nationwide from 8 p.m. ET on Dec. 31, with a live stream on the iHeartRadio app. The full lineup, hosts by city and a time zone table are in our [New Year's Rockin' Eve 2027 guide](/news/new-years-rockin-eve-2027-time-hosts-abc-disney-plus/).
 
 ## Where to watch Univision's ¡Feliz 2027! on Dec. 31
 
@@ -200,7 +200,7 @@ NBCUniversal's Nov. 18 lineup lists two NBC shows, with "Times listed are both E
 
 CBS's "New Year's Eve Live: Nashville's Big Bash" airs "(8:00-10:00 PM, ET/PT; 10:30 PM-1:05 AM, ET/PT) on the CBS Television Network, and streaming live on Paramount+ (Premium) and next day," per CBS's Oct. 20, 2026 release, which names Hardy, Little Big Town and The Red Clay Strays as the first performers. The show's own Paramount Press Express page rounds the end to 1:00 a.m.; the release is the more specific of the two. CBS's Dec. 8 release names Little Big Town as host and lists Blake Shelton, Keith Urban, Miranda Lambert, Brad Paisley, Darius Rucker and Ella Langley among the performers. On Dec. 15, CBS added Carly Pearce and Haley Baylee as hosts live from Times Square, performances by Jordan Davis and Tucker Wetmore, and a Broadway segment with Kristin Chenoweth and stars of "Dolly: A True Original Musical." CBS's Dec. 28 release counts more than 30 performers and guests, including Brothers Osborne, Zach Top, Russell Dickerson, Warren Haynes, Dusty Slay and Nate Burleson. It lists countdowns to "the Times Square Ball Drop at midnight Eastern Time and Nashville's signature Music Note Drop at midnight Central Time," and an ad-free audio simulcast on SiriusXM's "The Highway" (Ch. 56) from 8 p.m. to 1:05 a.m. ET. The rest of CBS's December lineup is in the [CBS holiday specials 2026 schedule](/news/cbs-holiday-specials-2026-schedule-kids-choice-awards-soul-train-new-years-eve/).
 
-Telemundo's "Bienvenido 2027" starts "a partir de las 8pm/7c" and runs until "1:30am/12:30c," according to Telemundo 51, a Telemundo station, in a listing published Nov. 23, 2026. The listing names Olga Tañón, Ozuna and Gente de Zona among the performers. A Dec. 17 Telemundo 51 page adds a lead-in, "Al Rojo Vivo Edición Especial: Adiós 2026," at 7 p.m. ET (6 p.m. CT) with Jessica Carrillo and Lourdes Stephen, and names Lourdes Stephen, Chef Yisus and Chiky Bombom as the Times Square hosts.
+Telemundo's "Bienvenido 2027" starts "a partir de las 8pm/7c" and runs until "1:30am/12:30c," according to Telemundo 51, a Telemundo station, in a listing published Nov. 23, 2026. The listing names Olga Tañón, Ozuna and Gente de Zona among the performers. A Dec. 17 Telemundo 51 page adds a lead-in, "Al Rojo Vivo Edición Especial: Adiós 2026," at 7 p.m. ET (6 p.m. CT) with Jessica Carrillo and Lourdes Stephen, and names Lourdes Stephen, Chef Yisus and Chiky Bombom as the Times Square hosts. The same page says viewers can watch on Telemundo, in the Telemundo app (Google Play Store and Apple Store) and on the YouTube channel @TelemundoEntretenimiento.
 
 CNN's Dec. 23, 2026 release puts "CNN's New Year's Eve Live: Around the World" first, from 7 a.m. to 12:30 p.m. ET (8 p.m. to 1:30 a.m. in Hong Kong), with Kristie Lu Stout and Victor Blackwell anchoring live from Victoria Harbor. It has performances by Stray Kids and i-dle and correspondents in Sydney, Bangkok, Tokyo, Seoul and Harbin.
 
