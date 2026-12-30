@@ -94,7 +94,7 @@ internalLinks:
     label: "Canada holidays calendar"
   - href: "/when-is/new-years-day/"
     label: "When is New Year's Day?"
-related: [whats-open-christmas-boxing-day-2026-canada-by-province, new-years-levee-2027-canada-every-capital, canada-christmas-garbage-collection-2026-by-city]
+related: [whats-open-christmas-boxing-day-2026-canada-by-province, new-years-levee-2027-canada-every-capital, home-depot-canada-new-years-eve-hours-2026]
 draft: false
 downloads:
   - group: "Canada New Year's Day 2027 printables"
