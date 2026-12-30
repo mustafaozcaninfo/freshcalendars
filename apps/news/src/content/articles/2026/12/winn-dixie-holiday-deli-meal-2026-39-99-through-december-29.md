@@ -1,9 +1,9 @@
 ---
 title: "Winn-Dixie Christmas Dinner 2026: $39.99 Deli Meal Through Dec. 29"
-description: "Winn-Dixie's $39.99 heat-and-serve deli meal serves three to five through Dec. 29, 2026. Price per person, what is in it, dates and a free printable."
+description: "Winn-Dixie's $39.99 deli meal offer ended Dec. 29, 2026. Stores close by 9 p.m. on New Year's Eve, and regular hours are set for Jan. 1, 2027."
 type: news
 publishedAt: "2026-12-19T14:41:00-05:00"
-updatedAt: "2026-12-27T03:34:00-05:00"
+updatedAt: "2026-12-30T01:24:00-05:00"
 authors: [aaron-kessler]
 category: food-menus
 keywords: ["winn dixie christmas dinner 2026", "winn dixie holiday meal 2026", "winn dixie $39.99 holiday meal", "winn dixie heat and serve meal"]
@@ -65,16 +65,16 @@ hero:
     source: "https://commons.wikimedia.org/wiki/File:Winn-Dixie_supermarket_interior,_Miami_Florida_14_May_2024_-_3.jpg"
     author: "Phillip Pessar"
 summary:
-  - "The Winn-Dixie Company's Heat-and-Serve Holiday Deli Meal Deal costs $39.99 and is available through Dec. 29, 2026 in the Deli department."
-  - "The release says the meal serves three to five people, which works out to about $13.33, $10.00 or $8.00 each at three, four or five."
-  - "It includes a choice of Dietz & Watson Carvers ham or turkey, four Reser's sides and a 12-count package of King's Hawaiian dinner rolls."
-  - "Stores closed at 8 p.m. on Christmas Eve, Dec. 24, and were closed Christmas Day, Dec. 25. On New Year's Eve, Dec. 31, they close at 9 p.m. or earlier if that is their regular time. No order deadline or heating instructions have been announced."
+  - "The $39.99 Heat-and-Serve Holiday Deli Meal Deal ended on Tuesday, Dec. 29, 2026. It began Nov. 4."
+  - "On New Year's Eve, Thursday, Dec. 31, stores close at 9 p.m. or at their regular closing time, if earlier. Regular hours are set for Friday, Jan. 1, 2027."
+  - "The meal served three to five people, about $13.33, $10.00 or $8.00 each at three, four or five."
+  - "It came with Dietz & Watson Carvers ham or turkey, four Reser's sides and 12 King's Hawaiian dinner rolls."
 faq:
-  - q: "Do I have to pre-order the Winn-Dixie holiday meal?"
-    a: "The release gives no pre-order or order-by date. It says the meal is available in the Deli department through Dec. 29. Ask the deli at your store."
-  - q: "Which four sides come with the meal?"
-    a: "The release says the meal includes four Reser's sides and lists six options: cornbread stuffing, homestyle stuffing, green bean casserole, mashed sweet potatoes, mashed potatoes and homestyle gravy. It does not say which four come with it."
-  - q: "How long does it take to heat?"
+  - q: "Can I still get the Winn-Dixie $39.99 holiday meal?"
+    a: "The offer was available from Nov. 4 through Dec. 29, 2026. No extension or New Year's replacement meal was found on the Winn-Dixie homepage on Dec. 30."
+  - q: "Which four sides came with the meal?"
+    a: "The release said the meal included four Reser's sides and listed six options: cornbread stuffing, homestyle stuffing, green bean casserole, mashed sweet potatoes, mashed potatoes and homestyle gravy. It did not say which four came with it."
+  - q: "How long does the meal take to heat?"
     a: "Winn-Dixie has not published heating instructions or a time for this meal. Follow the label on the package."
 sources:
   - title: "The Winn-Dixie Company celebrates Gratitude Month with affordable holiday meals and community giving (copy of the Business Wire release)"
@@ -88,7 +88,7 @@ sources:
   - title: "Winn-Dixie homepage"
     url: "https://www.winndixie.com"
     publisher: "The Winn-Dixie Company"
-    date: "2026-12-27"
+    date: "2026-12-30"
   - title: "The Winn-Dixie Company donates $100,000 to Blessings in a Backpack Donation"
     url: "https://massmarketretailers.com/the-winn-dixie-company-donates-100-000-to-blessings-in-a-backpack-donation/"
     publisher: "Mass Market Retailers"
@@ -101,6 +101,10 @@ sources:
     url: "https://www.fox13news.com/news/christmas-2026-whats-open-closed"
     publisher: "FOX 13 Tampa Bay"
     date: "2026-12-21"
+  - title: "Winn-Dixie offers Thanksgiving meal options for less than $40"
+    url: "https://massmarketretailers.com/winn-dixie-offers-thanksgiving-meal-options-for-less-than-40/"
+    publisher: "Mass Market Retailers"
+    date: "2026-10-22"
 internalLinks:
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
@@ -119,15 +123,30 @@ downloads:
 draft: false
 ---
 
-**The Winn-Dixie Company said in a Business Wire release dated Nov. 12, 2026 that its Heat-and-Serve Holiday Deli Meal Deal costs $39.99 and is "available through Dec. 29 in the Deli department."** The release says the meal serves three to five people. The last day of the offer is Tuesday, Dec. 29. The meal was on sale on Christmas Eve, Thursday, Dec. 24, and stores were closed on Christmas Day, Friday, Dec. 25.
+**Winn-Dixie's $39.99 Heat-and-Serve Holiday Deli Meal Deal ended on Tuesday, Dec. 29, 2026, the last day The Winn-Dixie Company gave in its Nov. 12 Business Wire release.** For New Year's Eve, Thursday, Dec. 31, stores close at 9 p.m. or at their regular closing time, if earlier. Regular hours are set for New Year's Day, Friday, Jan. 1, 2027. Both store-hour details come from the company's announcement as carried by [Mass Market Retailers](https://massmarketretailers.com/the-winn-dixie-company-donates-100-000-to-blessings-in-a-backpack-donation/).
 
-The Winn-Dixie homepage, checked Dec. 27, 2026, still promotes it: "Ready to heat holiday dinner, just $39.99."
+No extension of the offer and no New Year's replacement meal was found on the Winn-Dixie homepage on Dec. 30. On Dec. 27 the page had still promoted the deal: "Ready to heat holiday dinner, just $39.99."
 
-## What is in the Winn-Dixie $39.99 holiday deli meal?
+## What are Winn-Dixie's New Year's Eve and New Year's Day hours?
 
-The release names the parts of the meal. It does not give weights or portion sizes.
+| Date | Day | Winn-Dixie stores |
+|---|---|---|
+| Dec. 31, 2026 | Thursday | Close at 9 p.m. or regular closing time, if earlier |
+| Jan. 1, 2027 | Friday | Regular hours |
 
-| Part | What the release says |
+Source: Mass Market Retailers, Dec. 16, 2026, relaying the company's announcement.
+
+## When did the Winn-Dixie $39.99 meal run?
+
+The offer was [available from Nov. 4 through Dec. 29](https://massmarketretailers.com/winn-dixie-offers-thanksgiving-meal-options-for-less-than-40/), Mass Market Retailers reported on Oct. 22. The offer window covered Christmas Eve, Thursday, Dec. 24, when stores closed at 8 p.m., according to Mass Market Retailers and [NBC Miami](https://www.nbcmiami.com/news/local/christmas-day-in-south-florida-2026-whats-open-and-closed/3903406/). Stores were closed on Christmas Day, Friday, Dec. 25, according to Mass Market Retailers and [FOX 13 Tampa Bay](https://www.fox13news.com/news/christmas-2026-whats-open-closed). Regular hours resumed on Saturday, Dec. 26.
+
+The [Winn-Dixie Christmas hours story](/news/is-winn-dixie-open-christmas-day-2026-christmas-eve-hours/) covers the chain's holiday schedule. Dates are on the [December 2026 printable calendar](/december-calendars.html), and the [Christmas 2026 date page](/when-is/christmas/) has the holiday.
+
+## What was in the Winn-Dixie $39.99 holiday deli meal?
+
+The release named the parts of the meal without weights or portion sizes.
+
+| Part | What the release said |
 |---|---|
 | Price | $39.99 |
 | Serves | Three to five people |
@@ -139,11 +158,9 @@ The release names the parts of the meal. It does not give weights or portion siz
 
 Source: The Winn-Dixie Company release, Nov. 12, 2026.
 
-The release lists six side options: cornbread stuffing, homestyle stuffing, green bean casserole, mashed sweet potatoes, mashed potatoes and homestyle gravy. It does not say which four come with the meal, so ask at the deli counter before you plan the rest of the table.
+The six side options were cornbread stuffing, homestyle stuffing, green bean casserole, mashed sweet potatoes, mashed potatoes and homestyle gravy.
 
-## How much is the Winn-Dixie meal per person?
-
-Dividing the $39.99 price by the three to five servings the release gives:
+## How much was the Winn-Dixie meal per person?
 
 | People served | Price per person |
 |---|---|
@@ -151,37 +168,16 @@ Dividing the $39.99 price by the three to five servings the release gives:
 | 4 | $10.00 |
 | 5 | $8.00 |
 
-Our calculation from the $39.99 price and the "three to five people" in the release, rounded to the cent. The release does not give a per-person price.
-
-## Which days is the Winn-Dixie meal on sale?
-
-Stores closed at 8 p.m. on Christmas Eve, Thursday, Dec. 24, according to [Mass Market Retailers](https://massmarketretailers.com/the-winn-dixie-company-donates-100-000-to-blessings-in-a-backpack-donation/), which carries the company's announcement, and [NBC Miami](https://www.nbcmiami.com/news/local/christmas-day-in-south-florida-2026-whats-open-and-closed/3903406/). They were closed on Christmas Day, Friday, Dec. 25, according to Mass Market Retailers and [FOX 13 Tampa Bay](https://www.fox13news.com/news/christmas-2026-whats-open-closed), so the meal could not be bought that day. The offer runs through Tuesday, Dec. 29.
-
-Regular hours resumed on Saturday, Dec. 26. New Year's hours come from Mass Market Retailers: on New Year's Eve, Thursday, Dec. 31, stores close at 9 p.m. or at their regular closing time, if earlier, and regular hours resume on Friday, Jan. 1, 2027.
-
-| Date | Day | Status |
-|---|---|---|
-| Dec. 24 | Thursday | Christmas Eve, stores closed at 8 p.m. |
-| Dec. 25 | Friday | Christmas Day, stores closed |
-| Dec. 26 | Saturday | Regular hours |
-| Dec. 29 | Tuesday | Last day of the offer |
-| Dec. 31 | Thursday | Meal offer over; stores close at 9 p.m. or regular closing time, if earlier |
-| Jan. 1, 2027 | Friday | Regular hours |
-
-The [Winn-Dixie Christmas hours story](/news/is-winn-dixie-open-christmas-day-2026-christmas-eve-hours/) covers the chain's holiday schedule. The [Christmas 2026 date page](/when-is/christmas/) has the calendar, and Dec. 29 fits on a [December 2026 printable calendar](/december-calendars.html).
+Our calculation from the $39.99 price and the "three to five people" in the release, rounded to the cent.
 
 ## Other Winn-Dixie meal deals from the Nov. 12 release
 
-The same Nov. 12, 2026 release also listed a Thanksgiving Cook-at-Home Meal at $38.90 through Nov. 25 and Full Plates at $14.99 through Dec. 1. Both offers are over.
+The same release also listed a Thanksgiving Cook-at-Home Meal at $38.90 through Nov. 25 and Full Plates at $14.99 through Dec. 1. Both offers are over.
 
-## How does it compare with other chains?
+## Holiday meals at Publix and Stop & Shop
 
-[Publix lists heat-and-serve dinners with a 48-hour order rule](/news/publix-christmas-dinner-2026-holiday-meals-48-hours/), and [Stop & Shop put a feast for eight under $40](/news/stop-and-shop-holiday-feast-2026-feeds-8-under-40/) as a set of items to bring home. Winn-Dixie's release describes a ready-to-heat meal in the Deli and gives no order rule.
+Related coverage: [Publix heat-and-serve dinners with a 48-hour order rule](/news/publix-christmas-dinner-2026-holiday-meals-48-hours/) and [Stop & Shop's feast for eight under $40](/news/stop-and-shop-holiday-feast-2026-feeds-8-under-40/).
 
-## Print the Winn-Dixie deli meal fact sheet
+## Winn-Dixie deli meal fact sheet
 
-The free one-page sheet lists the price, servings, meat choice, rolls, the six side options and the Dec. 29 end date, each tied to the release.
-
-## What Winn-Dixie has not announced
-
-As of Dec. 27, 2026, there is no announced order or pre-order deadline and there are no published heating instructions or time. The Nov. 12 release does not say which four sides come with the meal or whether supplies are limited.
+The free one-page printable keeps a record of the price, servings, meat choice, rolls, side options and the Dec. 29 end date. As of Dec. 27, 2026, the company had announced no order deadline and published no heating instructions.
