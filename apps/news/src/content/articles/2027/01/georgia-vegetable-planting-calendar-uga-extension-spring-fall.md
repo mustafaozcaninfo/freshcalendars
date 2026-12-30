@@ -6,6 +6,20 @@ publishedAt: "2027-01-21T18:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["georgia vegetable planting calendar", "when to plant vegetables in georgia", "georgia fall planting dates", "uga vegetable garden calendar"]
+downloads:
+  - group: "Georgia Vegetable Planting Cutoffs 2027 printables"
+    title: "Georgia Vegetable Planting Cutoffs 2027"
+    description: "One-page PDF of the July and August planting cutoffs for middle Georgia vegetable gardens, with 2027 weekdays."
+    preview: ../../../../assets/news/georgia-vegetable-planting-2027/georgia-fall-vegetable-planting-cutoffs-2027.png
+    alt: "Printable Georgia vegetable planting calendar with 2027 cutoff dates"
+    pdf: "/news/downloads/georgia-vegetable-planting-2027/georgia-fall-vegetable-planting-cutoffs-2027.pdf"
+    png: "/news/downloads/georgia-vegetable-planting-2027/georgia-fall-vegetable-planting-cutoffs-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/georgia-vegetable-planting-calendar-uga-extension-spring-fall/georgia-vegetable-planting-calendar-uga-extension-spring-fall.jpg
+  alt: "Georgia cutoffs: July 20-Aug. 31: a timeline card with July 20 Tomatoes, okra, corn, Aug. 15 Snap beans, potatoes, Aug. 31 Cucumbers and squash"
+  title: "Georgia fall planting, 2027"
+  caption: "Middle Georgia planting cutoffs from University of Georgia Extension."
 summary:
   - "Middle Georgia, a belt from Columbus through Macon to Augusta, is the reference area for the University of Georgia calendar."
   - "Plant tomatoes, okra, corn, pole beans and lima beans no later than July 20 so they mature before frost."

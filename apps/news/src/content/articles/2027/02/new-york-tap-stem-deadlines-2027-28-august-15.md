@@ -6,6 +6,20 @@ publishedAt: "2027-02-10T11:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["New York TAP deadline 2027-28", "TAP application deadline", "NYS STEM Incentive Program deadline", "New York FAFSA deadline 2027-28"]
+downloads:
+  - group: "New York TAP and STEM Deadlines 2027-28 printables"
+    title: "New York TAP and STEM Deadlines 2027-28"
+    description: "One-page list of New York TAP and STEM Incentive Program deadlines for June 30, 2027, Aug. 15, 2027 and June 30, 2028."
+    preview: ../../../../assets/news/new-york-tap-2027-28/new-york-tap-stem-deadlines-2027-28.png
+    alt: "Printable New York TAP and STEM deadlines 2027-28 with three dates and Done boxes"
+    pdf: "/news/downloads/new-york-tap-2027-28/new-york-tap-stem-deadlines-2027-28.pdf"
+    png: "/news/downloads/new-york-tap-2027-28/new-york-tap-stem-deadlines-2027-28.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/new-york-tap-stem-deadlines-2027-28-august-15/new-york-tap-stem-deadlines-2027-28-august-15.jpg
+  alt: "TAP 2027-28 due June 30, 2028: a timeline card with June 30, 2027 TAP for 2026-27, Aug. 15, 2027 STEM for seniors, June 30, 2028 TAP for 2027-28"
+  title: "New York TAP deadline 2027-28"
+  caption: "High school seniors also have an Aug. 15, 2027 STEM date."
 summary:
   - "New York TAP for the 2027-28 academic year is due Friday, June 30, 2028, wnypapers.com and Finger Lakes 1 News reported."
   - "High school seniors seeking a 2027-28 New York State (NYS) Science, Technology, Engineering and Mathematics (STEM) Incentive Program award must apply by Sunday, Aug. 15, 2027."

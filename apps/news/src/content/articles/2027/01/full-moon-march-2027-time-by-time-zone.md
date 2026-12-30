@@ -6,6 +6,11 @@ publishedAt: "2027-01-31T09:10:00-05:00"
 authors: [jessica-hartwell]
 category: sky-events
 keywords: ["full moon march 2027 time", "full moon march 2027", "march 2027 full moon"]
+hero:
+  src: ../../../../assets/news/full-moon-march-2027-time-by-time-zone/full-moon-march-2027-time-by-time-zone.jpg
+  alt: "Full moon March 2027 by time zone: a list card with 6:44 a.m. EDT Eastern, 5:44 a.m. CDT Central, 4:44 a.m. MDT Mountain, 3:44 a.m. PDT Pacific"
+  title: "March full moon, 2027"
+  caption: "Monday, March 22, from Eastern clocks to Hawaii."
 summary:
   - "The March 2027 full moon is on Monday, March 22, at 10:44 Universal Time, according to the U.S. Naval Observatory."
   - "That is 6:44 a.m. in Eastern Time, 3:44 a.m. in Pacific time and 12:44 a.m. in Hawaii."

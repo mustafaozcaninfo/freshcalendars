@@ -6,6 +6,20 @@ publishedAt: "2027-02-01T10:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["cardinals 2027 home opener time", "cardinals 2027 schedule home games", "cardinals home opener 2027", "cardinals vs royals april 1 2027"]
+downloads:
+  - group: "Cardinals 2027 First Homestand Schedule printables"
+    title: "Cardinals 2027 First Homestand Schedule"
+    description: "The Cardinals' first 2027 homestand: six dates, opponents and first-pitch times at Busch Stadium, April 1 to 7."
+    preview: ../../../../assets/news/cardinals-home-opener-2027/cardinals-2027-first-homestand-schedule.png
+    alt: "Printable Cardinals 2027 first homestand schedule from the April 1 home opener to April 7"
+    pdf: "/news/downloads/cardinals-home-opener-2027/cardinals-2027-first-homestand-schedule.pdf"
+    png: "/news/downloads/cardinals-home-opener-2027/cardinals-2027-first-homestand-schedule.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/cardinals-2027-home-opener-april-1-royals-busch-stadium-schedule/cardinals-2027-home-opener-april-1-royals-busch-stadium-schedule.jpg
+  alt: "Cardinals home April 1: a calendar page reading Thursday 1, April 2027 First pitch 3:15 p.m. CT"
+  title: "Cardinals 2027"
+  caption: "Home opener vs the Royals on Thursday at 3:15 p.m. CT."
 summary:
   - "The St. Louis Cardinals' 2027 home opener is Thursday, April 1, against the Kansas City Royals at Busch Stadium, with a 3:15 p.m. CT first pitch."
   - "The first homestand has six games from April 1 through April 7: three against the Royals and three against the San Diego Padres."

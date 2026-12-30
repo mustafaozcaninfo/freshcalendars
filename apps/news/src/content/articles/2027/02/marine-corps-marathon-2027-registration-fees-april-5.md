@@ -6,6 +6,20 @@ publishedAt: "2027-02-02T06:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["marine corps marathon 2027 registration fee", "marine corps marathon 2027 registration", "marine corps marathon 2027 date", "marine corps marathon 2027"]
+downloads:
+  - group: "Marine Corps Marathon 2027 Dates and Entry Fees printables"
+    title: "Marine Corps Marathon 2027 Dates and Entry Fees"
+    description: "One-page Marine Corps Marathon 2027 sheet with the April 5 registration opening, Oct. 31 race day and the three entry rates."
+    preview: ../../../../assets/news/marine-corps-marathon-2027/marine-corps-marathon-2027-dates-entry-fees.png
+    alt: "Printable Marine Corps Marathon 2027 table of the April 5 registration opening, Oct. 31 race day and entry fees"
+    pdf: "/news/downloads/marine-corps-marathon-2027/marine-corps-marathon-2027-dates-entry-fees.pdf"
+    png: "/news/downloads/marine-corps-marathon-2027/marine-corps-marathon-2027-dates-entry-fees.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/marine-corps-marathon-2027-registration-fees-april-5/marine-corps-marathon-2027-registration-fees-april-5.jpg
+  alt: "Marine Corps Marathon 2027: a list card with April 5 Registration opens, $250 Early Bird Entry Rate, $265 Standard Entry Rate, $245 Military Entry Rate"
+  title: "Marine Corps Marathon 2027"
+  caption: "General registration starts at 10 a.m. ET; race day is Oct. 31."
 summary:
   - "General registration for the 2027 Marine Corps Marathon opens Monday, April 5, 2027, at 10 a.m. ET."
   - "The event page lists a $250 Early Bird Entry Rate, a $265 Standard Entry Rate and a $245 Military Entry Rate."

@@ -6,6 +6,20 @@ publishedAt: "2027-02-10T08:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["frisco isd calendar 2027-28", "frisco isd first day of school 2027", "frisco isd spring break 2028", "frisco isd winter break 2027"]
+downloads:
+  - group: "Frisco ISD Calendar 2027-28 printables"
+    title: "Frisco ISD Calendar 2027-28"
+    description: "Frisco ISD 2027-28 first day, fall, Thanksgiving, winter and spring breaks and last day on one page."
+    preview: ../../../../assets/news/frisco-isd-2027-28/frisco-isd-calendar-2027-28.png
+    alt: "Frisco ISD 2027-28 printable list of the first day, school breaks and last day"
+    pdf: "/news/downloads/frisco-isd-2027-28/frisco-isd-calendar-2027-28.pdf"
+    png: "/news/downloads/frisco-isd-2027-28/frisco-isd-calendar-2027-28.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/frisco-isd-calendar-2027-28-first-day-august-11/frisco-isd-calendar-2027-28-first-day-august-11.jpg
+  alt: "Frisco ISD starts Aug. 11, 2027: a timeline card with Aug. 11 First day of school, Nov. 22-26 Thanksgiving break, Dec. 20-Jan. 4 Winter break"
+  title: "Frisco ISD 2027-28"
+  caption: "Classes run through Friday, May 19, 2028."
 summary:
   - "Frisco Independent School District (ISD) students start Wednesday, Aug. 11, 2027, and finish Friday, May 19, 2028."
   - "Winter break runs Dec. 20-Jan. 4, and spring break is March 13-17, 2028."

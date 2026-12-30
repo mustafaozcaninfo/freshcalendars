@@ -35,6 +35,20 @@ assets:
       unconfirmed:
         - { label: "Single-performance ticket price", why: "Not listed on the official pages" }
         - { label: "On-sale date for single tickets", why: "Not given on the official pages" }
+downloads:
+  - group: "San Antonio Stock Show Rodeo 2027 Dates and Times printables"
+    title: "San Antonio Stock Show Rodeo 2027 Dates and Times"
+    description: "One-page San Antonio Stock Show Rodeo 2027 date sheet: the Feb. 11 start, Ranch Rodeo, Xtreme Bulls, Noche del Vaquero and Wildcard Round."
+    preview: ../../../../assets/news/san-antonio-rodeo-2027/san-antonio-stock-show-rodeo-2027-dates.png
+    alt: "Printable San Antonio Stock Show Rodeo 2027 dates and times from Feb. 11 to the Feb. 27 Wildcard Round"
+    pdf: "/news/downloads/san-antonio-rodeo-2027/san-antonio-stock-show-rodeo-2027-dates.pdf"
+    png: "/news/downloads/san-antonio-rodeo-2027/san-antonio-stock-show-rodeo-2027-dates.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/san-antonio-stock-show-rodeo-2027-february-11-27-schedule-tickets/san-antonio-stock-show-rodeo-2027-february-11-27-schedule-tickets.jpg
+  alt: "Rodeo starts Feb. 11: a timeline card with Feb. 11 Rodeo action begins, Feb. 18 Ranch Rodeo, Feb. 21 Xtreme Bulls and Noche, Feb. 27 Wildcard Round"
+  title: "San Antonio Rodeo 2027"
+  caption: "19 performances. Season tickets start at $836 per seat."
 summary:
   - "Rodeo action begins Thursday, Feb. 11, 2027, and the official site counts 19 rodeo performances."
   - "Sunday, Feb. 21 has two events: Xtreme Bulls at noon and Noche del Vaquero at 7:30 p.m."

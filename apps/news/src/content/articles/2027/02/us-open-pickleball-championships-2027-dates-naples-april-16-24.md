@@ -6,6 +6,11 @@ publishedAt: "2027-02-03T15:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["us open pickleball championships 2027 dates", "us open pickleball 2027", "us open pickleball championships naples", "us open pickleball 2027 schedule"]
+hero:
+  src: ../../../../assets/news/us-open-pickleball-championships-2027-dates-naples-april-16-24/us-open-pickleball-championships-2027-dates-naples-april-16-24.jpg
+  alt: "Pickleball US Open: April 17-24: a timeline card with Feb. 4 Ticket lottery, April 16 Tournament Kickoff, April 24 Championship Saturday"
+  title: "US Open Pickleball 2027"
+  caption: "Naples, Florida, with kickoff on Friday, April 16."
 summary:
   - "The US Open Pickleball Championships are dated April 17 to 24, 2027, in Naples, Florida, on the organizer's site."
   - "Tournament Kickoff is Friday, April 16, and Championship Saturday is April 24."

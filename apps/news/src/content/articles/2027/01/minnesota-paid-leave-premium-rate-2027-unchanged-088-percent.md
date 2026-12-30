@@ -6,6 +6,20 @@ publishedAt: "2027-01-24T16:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["minnesota paid leave premium rate 2027", "minnesota paid leave 0.88%", "minnesota paid leave employee share 2027"]
+downloads:
+  - group: "Minnesota Paid Leave Premium Rates 2027 printables"
+    title: "Minnesota Paid Leave Premium Rates 2027"
+    description: "One-page chart of the 2027 Minnesota Paid Leave premium rate, the employee maximum and the small employer share."
+    preview: ../../../../assets/news/minnesota-paid-leave-2027/minnesota-paid-leave-premium-rates-2027.png
+    alt: "Printable chart of Minnesota Paid Leave premium rates for 2027"
+    pdf: "/news/downloads/minnesota-paid-leave-2027/minnesota-paid-leave-premium-rates-2027.pdf"
+    png: "/news/downloads/minnesota-paid-leave-2027/minnesota-paid-leave-premium-rates-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/minnesota-paid-leave-premium-rate-2027-unchanged-088-percent/minnesota-paid-leave-premium-rate-2027-unchanged-088-percent.jpg
+  alt: "Paid Leave stays at 0.88% in 2027: a list card with 0.88% Total premium rate, 0.44% Most from employees, 0.22% Small employer, lowest"
+  title: "Minnesota Paid Leave, 2027"
+  caption: "Employers can collect up to 0.44% from employees."
 summary:
   - "The total premium rate for Minnesota Paid Leave stays at 0.88% of covered wages in 2027."
   - "Employers can continue to collect up to 0.44% from employees."

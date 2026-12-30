@@ -40,6 +40,20 @@ assets:
         - { date: "2027-04-08", label: "DJ Diesel concert, per WECT", src: 3, quote: "will perform Thursday, April 8, 2027" }
         - { date: "2027-04-09", label: "Avett Brothers concert, per WECT", src: 3, quote: "The Avett Brothers will follow Friday, April 9, 2027, at the same venue." }
         - { date: "2027-04-11", label: "Festival closes", src: 1, quote: "April 7 - April 11, 2027" }
+downloads:
+  - group: "North Carolina Azalea Festival 2027 Calendar printables"
+    title: "North Carolina Azalea Festival 2027 Calendar, April 7-11"
+    description: "Printable April 2027 calendar with the North Carolina Azalea Festival opening and closing days and two concert nights reported by WECT."
+    preview: ../../../../assets/news/azalea-festival-2027/north-carolina-azalea-festival-2027-april-calendar.png
+    alt: "Printable April 2027 calendar marking the North Carolina Azalea Festival in Wilmington, April 7 to April 11"
+    pdf: "/news/downloads/azalea-festival-2027/north-carolina-azalea-festival-2027-april-calendar.pdf"
+    png: "/news/downloads/azalea-festival-2027/north-carolina-azalea-festival-2027-april-calendar.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/north-carolina-azalea-festival-2027-april-7-11-dates-wilmington/north-carolina-azalea-festival-2027-april-7-11-dates-wilmington.jpg
+  alt: "Azalea Festival: April 7-11, 2027: a timeline card with April 7 Festival opens, April 8 DJ Diesel, per WECT, April 9 Avett Brothers, WECT"
+  title: "Wilmington, April 7-11, 2027"
+  caption: "Five days in Wilmington for the 80th annual festival"
 summary:
   - "The 80th annual North Carolina Azalea Festival runs Wednesday, April 7 to Sunday, April 11, 2027, in Wilmington."
   - "A Wilmington television station (WECT) reported on Oct. 26, 2026, that DJ Diesel (Shaquille O'Neal) performs April 8 and The Avett Brothers April 9."

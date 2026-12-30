@@ -32,6 +32,20 @@ assets:
       fill:
         title: "Episodes watched"
         labels: ["Episode 1", "Episode 2", "Episode 3", "Episode 4", "Episode 5", "Episode 6", "Episode 7", "Episode 8"]
+downloads:
+  - group: "Kennedy Netflix Episode Tracker 2027 printables"
+    title: "Kennedy Netflix Episode Tracker 2027"
+    description: "One-page episode tracker for Kennedy on Netflix: the March 25, 2027 release date and a line for each of the eight episodes."
+    preview: ../../../../assets/news/kennedy-netflix-2027/kennedy-netflix-episode-tracker-2027.png
+    alt: "Printable Kennedy episode tracker with the March 25, 2027 Netflix release date and eight episode lines"
+    pdf: "/news/downloads/kennedy-netflix-2027/kennedy-netflix-episode-tracker-2027.pdf"
+    png: "/news/downloads/kennedy-netflix-2027/kennedy-netflix-episode-tracker-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/kennedy-netflix-series-march-25-2027-release-date-episodes/kennedy-netflix-series-march-25-2027-release-date-episodes.jpg
+  alt: "Kennedy on Netflix: March 25: a calendar page reading Thursday 25, March 2027 Eight episodes"
+  title: "Netflix, March 2027"
+  caption: "Eight episodes, with Michael Fassbender as Joe Kennedy Sr."
 summary:
   - "Netflix's drama Kennedy arrives on Thursday, March 25, 2027, with eight episodes."
   - "Michael Fassbender plays Joe Kennedy Sr. and Laura Donnelly plays Rose Kennedy."

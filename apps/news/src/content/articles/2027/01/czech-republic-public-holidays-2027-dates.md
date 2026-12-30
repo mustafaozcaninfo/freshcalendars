@@ -6,6 +6,11 @@ publishedAt: "2027-01-24T10:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["czech republic public holidays 2027", "czech state holidays 2027", "czechia holidays 2027"]
+hero:
+  src: ../../../../assets/news/czech-republic-public-holidays-2027-dates/czech-republic-public-holidays-2027-dates.jpg
+  alt: "Czech state holidays 2027: a list card with July 5 Cyril and Methodius, July 6 Master Jan Hus, Sept. 28 Czech Statehood Day, Oct. 28 Czechoslovak state"
+  title: "Czech holidays 2027"
+  caption: "July 5 and 6 fall on a Monday and Tuesday."
 summary:
   - "Czech law names seven state holidays: Jan. 1, May 8, July 5, July 6, Sept. 28, Oct. 28 and Nov. 17."
   - "In 2027, six of the seven fall on weekdays. May 8 is a Saturday."

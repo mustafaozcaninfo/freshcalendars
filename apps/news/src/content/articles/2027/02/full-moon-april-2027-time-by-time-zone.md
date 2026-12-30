@@ -6,6 +6,11 @@ publishedAt: "2027-02-03T19:10:00-05:00"
 authors: [jessica-hartwell]
 category: sky-events
 keywords: ["full moon april 2027 time", "full moon april 2027", "april 2027 full moon"]
+hero:
+  src: ../../../../assets/news/full-moon-april-2027-time-by-time-zone/full-moon-april-2027-time-by-time-zone.jpg
+  alt: "April full moon: 6:27 p.m. ET: a list card with 6:27 p.m. EDT Eastern, 5:27 p.m. CDT Central, 4:27 p.m. MDT Mountain, 3:27 p.m. PDT Pacific"
+  title: "April full moon, 2027"
+  caption: "Tuesday, April 20, from Eastern clocks to Hawaii."
 summary:
   - "The April 2027 full moon is on Tuesday, April 20, at 22:27 Universal Time, according to the U.S. Naval Observatory."
   - "That is 6:27 p.m. in Eastern Time, 3:27 p.m. in Pacific time and 12:27 p.m. in Hawaii."

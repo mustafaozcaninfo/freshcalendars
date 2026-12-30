@@ -33,6 +33,20 @@ assets:
         - { label: "Ticket on-sale date", why: "not posted on the official site" }
         - { label: "Runtime and rating", why: "not posted on the official site" }
         - { label: "Trailer", why: "not shown on the official site" }
+downloads:
+  - group: "Sonic the Hedgehog 4 2027 Release Date Card printables"
+    title: "Sonic the Hedgehog 4 2027 Release Date Card"
+    description: "One-page 2027 date card for Sonic the Hedgehog 4 on March 19, with boxes to tick. Free to print."
+    preview: ../../../../assets/news/sonic-the-hedgehog-4-2027/sonic-the-hedgehog-4-release-date-card-2027.png
+    alt: "Printable Sonic the Hedgehog 4 release date card for Friday, March 19, 2027, with tick boxes"
+    pdf: "/news/downloads/sonic-the-hedgehog-4-2027/sonic-the-hedgehog-4-release-date-card-2027.pdf"
+    png: "/news/downloads/sonic-the-hedgehog-4-2027/sonic-the-hedgehog-4-release-date-card-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/sonic-the-hedgehog-4-release-date-march-19-2027/sonic-the-hedgehog-4-release-date-march-19-2027.jpg
+  alt: "Sonic 4 Opens March 19: a calendar page reading Friday 19, March 2027 Only in theaters"
+  title: "Sonic the Hedgehog 4"
+  caption: "The official film site lists Friday, March 19, 2027."
 summary:
   - "Sonic the Hedgehog 4 is dated Friday, March 19, 2027, on the official film website."
   - "Engadget reported on Jan. 22, 2025, citing Variety, that Paramount had announced that date."

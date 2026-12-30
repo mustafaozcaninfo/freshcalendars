@@ -6,6 +6,11 @@ publishedAt: "2027-01-24T06:10:00-05:00"
 authors: [jessica-hartwell]
 category: sky-events
 keywords: ["first quarter moon dates 2027", "first quarter moon 2027", "2027 moon phases first quarter"]
+hero:
+  src: ../../../../assets/news/first-quarter-moon-dates-2027-times-by-time-zone/first-quarter-moon-dates-2027-times-by-time-zone.jpg
+  alt: "First quarter moons of 2027: a list card with Jan. 15 3:34 p.m. EST, Apr. 13 6:56 p.m. EDT, July 10 2:39 p.m. EDT, Oct. 7 7:47 a.m. EDT, Dec. 6 12:22 a.m. EST"
+  title: "First quarter moons, 2027"
+  caption: "12 dates, from Jan. 15 to Dec. 6, shown in Eastern Time."
 summary:
   - "The U.S. Naval Observatory lists 12 first quarter moons in 2027, the first on Friday, Jan. 15 and the last on Monday, Dec. 6."
   - "In Eastern Time the January one falls at 3:34 p.m. and the December one at 12:22 a.m."

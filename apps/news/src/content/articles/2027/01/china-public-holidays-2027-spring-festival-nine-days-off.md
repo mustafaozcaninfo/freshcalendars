@@ -6,6 +6,11 @@ publishedAt: "2027-01-20T16:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["china public holidays 2027", "china spring festival holiday 2027", "china golden week 2027", "china make-up workdays 2027"]
+hero:
+  src: ../../../../assets/news/china-public-holidays-2027-spring-festival-nine-days-off/china-public-holidays-2027-spring-festival-nine-days-off.jpg
+  alt: "China: 9 days off from Feb. 5: a list card with Feb. 5 to Feb. 13 Spring Festival, Oct. 1 to Oct. 7 National Day, May 1 to May 5 Labor Day"
+  title: "China public holidays 2027"
+  caption: "Jan. 31 and Feb. 14, both Sundays, are working days."
 summary:
   - "Spring Festival runs nine days in China, from Friday, Feb. 5 to Saturday, Feb. 13, 2027."
   - "Jan. 31 and Feb. 14, both Sundays, are working days, as are May 8, Sept. 26 and Oct. 9."

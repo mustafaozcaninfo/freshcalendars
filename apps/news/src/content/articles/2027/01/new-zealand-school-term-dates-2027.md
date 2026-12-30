@@ -6,6 +6,20 @@ publishedAt: "2027-01-21T06:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["new zealand school term dates 2027", "new zealand school holidays 2027", "term 1 2027 new zealand"]
+downloads:
+  - group: "New Zealand School Term Dates 2027 printables"
+    title: "New Zealand School Term Dates 2027"
+    description: "One-page table of New Zealand's 2027 school terms and holidays, with half-days for each term."
+    preview: ../../../../assets/news/school-calendars/new-zealand-school-term-dates-2027.png
+    alt: "Printable table of New Zealand school term dates and holidays for 2027"
+    pdf: "/news/downloads/school-calendars/new-zealand-school-term-dates-2027.pdf"
+    png: "/news/downloads/school-calendars/new-zealand-school-term-dates-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/new-zealand-school-term-dates-2027/new-zealand-school-term-dates-2027.jpg
+  alt: "Term 1 starts from Jan. 28: a timeline card with Jan. 28 Earliest Term 1 start, April 27 Term 2 starts, July 19 Term 3 starts, Oct. 11 Term 4 starts"
+  title: "New Zealand schools 2027"
+  caption: "Each school's Term 1 start falls from Jan. 28 to Feb. 4, 2027."
 summary:
   - "Term 1 starts between Thursday, Jan. 28 and Thursday, Feb. 4, 2027, and ends Friday, April 9."
   - "Terms 2, 3 and 4 start on April 27, July 19 and Oct. 11, 2027."

@@ -53,6 +53,20 @@ assets:
           quote: "$168,000 for married filing joint"
       unconfirmed:
         - { label: "Exact return day", why: "The IRS page says only mid-January 2027" }
+downloads:
+  - group: "IRS IP PIN 2027 Checklist printables"
+    title: "IRS IP PIN 2027 Checklist"
+    description: "One-page IRS IP PIN 2027 checklist: online outage, viewing window, eligibility and the Form 15227 income limits."
+    preview: ../../../../assets/news/irs-ip-pin-2027/irs-ip-pin-2027-checklist.png
+    alt: "Printable IRS IP PIN 2027 checklist with the online viewing window and Form 15227 income limits"
+    pdf: "/news/downloads/irs-ip-pin-2027/irs-ip-pin-2027-checklist.pdf"
+    png: "/news/downloads/irs-ip-pin-2027/irs-ip-pin-2027-checklist.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/irs-ip-pin-2027-online-tool-returns-mid-january/irs-ip-pin-2027-online-tool-returns-mid-january.jpg
+  alt: "IP PIN tool due mid-January 2027: a timeline card with Nov. 16, 2026 Online system offline, Mid-January Online tool due back, Mid-November Viewing window ends"
+  title: "IRS IP PIN, 2027"
+  caption: "The online system outage was set for Monday, Nov. 16, 2026."
 summary:
   - "The IRS set its online identity protection PIN system to be offline for maintenance from Monday, Nov. 16, 2026, until mid-January 2027."
   - "The IP PIN is generally available to view in the IRS app or your online account from mid-January through mid-November."

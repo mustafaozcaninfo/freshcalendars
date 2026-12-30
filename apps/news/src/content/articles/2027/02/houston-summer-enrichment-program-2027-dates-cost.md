@@ -37,6 +37,11 @@ assets:
         - { label: "Registration dates", why: "The city says they will be announced" }
         - { label: "Participating community center locations", why: "The city says they will be announced" }
         - { label: "Online registration procedures", why: "The city says they will be announced" }
+hero:
+  src: ../../../../assets/news/houston-summer-enrichment-program-2027-dates-cost/houston-summer-enrichment-program-2027-dates-cost.jpg
+  alt: "Summer program: $30 a week: tiles reading Per child, per week $30, First child fee $20, Each additional child $10"
+  title: "Houston summer program 2027"
+  caption: "Houston community centers, June 7 to July 30, 2027"
 summary:
   - "Houston's Summer Enrichment Program runs at designated community centers from June 7 through July 30, 2027."
   - "The city charges $30 per child, per week, plus a one-time, non-refundable registration fee."

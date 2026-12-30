@@ -6,6 +6,11 @@ publishedAt: "2027-01-28T15:10:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["sting las vegas residency 2027 dates", "Sting Caesars Palace 2027", "Sting 3.0", "Sting 2027 tickets"]
+hero:
+  src: ../../../../assets/news/sting-caesars-palace-2027-dates-tickets/sting-caesars-palace-2027-dates-tickets.jpg
+  alt: "Sting in Las Vegas: 11 Shows: tiles reading All shows 8 p.m., March 2027 5 shows, October 2027 6 shows"
+  title: "Sting 3.0 in Las Vegas"
+  caption: "March 4 to 12 and Oct. 14 to 23, 2027, at Caesars Palace."
 summary:
   - "The official Caesars release lists five Sting shows in March 2027 and six in October 2027, 11 by our count."
   - "The first date is Thursday, March 4, and the last is Saturday, Oct. 23, at The Colosseum at Caesars Palace."

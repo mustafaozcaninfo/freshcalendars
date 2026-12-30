@@ -7,6 +7,11 @@ authors: [christina-gerland]
 category: uk-canada
 keywords: ["Alberta Child and Family Benefit payment dates 2027", "ACFB payment dates 2027", "Alberta Child and Family Benefit amounts", "ACFB February 26 2027"]
 dateline: "Edmonton"
+hero:
+  src: ../../../../assets/news/alberta-child-and-family-benefit-2027-payment-dates/alberta-child-and-family-benefit-2027-payment-dates.jpg
+  alt: "Alberta ACFB: Feb. 26 first: a timeline card with Feb. 26 Friday, May 27 Thursday, Aug. 27 Friday, Nov. 26 Friday"
+  title: "Alberta benefit dates, 2027"
+  caption: "Four payment dates for Alberta families in 2027."
 summary:
   - "Canada's benefits payment calendar lists four 2027 Alberta Child and Family Benefit dates: Feb. 26, May 27, Aug. 27 and Nov. 26."
   - "For July 2026 to June 2027, the base amount for a first child is up to $1,529 a year, or $127.41 a month."

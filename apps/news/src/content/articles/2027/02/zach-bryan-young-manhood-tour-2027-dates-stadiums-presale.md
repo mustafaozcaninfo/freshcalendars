@@ -6,6 +6,11 @@ publishedAt: "2027-02-04T11:10:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["zach bryan 2027 tour dates", "zach bryan stadium tour 2027", "zach bryan presale", "zach bryan tickets 2027"]
+hero:
+  src: ../../../../assets/news/zach-bryan-young-manhood-tour-2027-dates-stadiums-presale/zach-bryan-young-manhood-tour-2027-dates-stadiums-presale.jpg
+  alt: "Zach Bryan 2027: from April 28: a timeline card with April 28 Minneapolis, July 16 Las Vegas, Dec. 2 Melbourne"
+  title: "Zach Bryan tour 2027"
+  caption: "28 stadium dates in the U.S., Canada and Australia."
 summary:
   - "Zach Bryan's official site lists stadium dates from Wednesday, April 28, 2027 in Minneapolis to Sunday, Dec. 19 in Brisbane."
   - "The list holds 28 stadium dates at 19 stadiums in the U.S., Canada and Australia."

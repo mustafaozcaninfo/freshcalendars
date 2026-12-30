@@ -6,6 +6,20 @@ publishedAt: "2027-01-31T06:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["texas turkey season 2027 dates by zone", "texas spring turkey season 2027", "texas youth turkey season 2027", "south zone turkey season 2027", "north zone turkey season 2027"]
+downloads:
+  - group: "Texas Spring Turkey Season Dates 2027 printables"
+    title: "Texas Spring Turkey Season Dates 2027"
+    description: "One-page list of Texas 2027 spring wild turkey dates by zone, with North and South youth-only weekends."
+    preview: ../../../../assets/news/texas-turkey-season-2027/texas-spring-turkey-season-dates-2027.png
+    alt: "Printable Texas spring turkey season dates for 2027, listed by zone from the March 13-14 youth weekend"
+    pdf: "/news/downloads/texas-turkey-season-2027/texas-spring-turkey-season-dates-2027.pdf"
+    png: "/news/downloads/texas-turkey-season-2027/texas-spring-turkey-season-dates-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/texas-spring-turkey-season-2027-zone-dates/texas-spring-turkey-season-2027-zone-dates.jpg
+  alt: "South Zone opens March 20: a timeline card with March 20 South Zone opens, April 1 One-turkey counties, April 3 North Zone opens, April 22 East Zone opens"
+  title: "Texas spring turkey season 2027"
+  caption: "North Zone follows April 3, East Zone April 22"
 summary:
   - "Texas South Zone spring wild turkey season is March 20 to May 2, 2027, per the Texas Parks and Wildlife Department."
   - "The North Zone runs April 3 to May 16, and the East Zone runs April 22 to May 14."

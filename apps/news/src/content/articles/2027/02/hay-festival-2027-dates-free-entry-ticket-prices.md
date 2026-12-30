@@ -6,6 +6,11 @@ publishedAt: "2027-02-06T12:10:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["hay festival 2027 dates tickets prices", "hay festival 2027", "hay festival 2027 dates", "hay festival booking fee"]
+hero:
+  src: ../../../../assets/news/hay-festival-2027-dates-free-entry-ticket-prices/hay-festival-2027-dates-free-entry-ticket-prices.jpg
+  alt: "Hay Festival: May 27-June 6: a timeline card with March 8 Full programme due, May 27 Festival opens, June 6 Final day"
+  title: "Hay Festival 2027, Wales"
+  caption: "Free site entry. Events are ticketed or run as free drop-ins."
 summary:
   - "Hay Festival 2027 runs from Thursday, May 27 to Sunday, June 6 in Hay-on-Wye, Wales, according to the organiser."
   - "Festival sites are free to enter; programmed events are ticketed individually or run as free, drop-in sessions."

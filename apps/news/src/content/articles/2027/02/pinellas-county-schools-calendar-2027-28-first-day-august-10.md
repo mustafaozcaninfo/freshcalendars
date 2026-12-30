@@ -6,6 +6,20 @@ publishedAt: "2027-02-10T06:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["pinellas county schools calendar 2027-28", "pinellas county school calendar 2027-2028", "pinellas county schools first day 2027", "pinellas county spring break 2028"]
+downloads:
+  - group: "Pinellas County School Calendar 2027-28 printables"
+    title: "Pinellas County School Calendar 2027-28"
+    description: "Pinellas County Schools 2027-28 first day, holidays and last day on one printable page."
+    preview: ../../../../assets/news/pinellas-county-schools-2027-28/pinellas-county-schools-calendar-2027-28.png
+    alt: "Pinellas County 2027-28 printable school-year calendar with holidays and the first and last day"
+    pdf: "/news/downloads/pinellas-county-schools-2027-28/pinellas-county-schools-calendar-2027-28.pdf"
+    png: "/news/downloads/pinellas-county-schools-2027-28/pinellas-county-schools-calendar-2027-28.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/pinellas-county-schools-calendar-2027-28-first-day-august-10/pinellas-county-schools-calendar-2027-28-first-day-august-10.jpg
+  alt: "Pinellas schools start Aug. 10: a timeline card with Aug. 10 First day of school, Nov. 20-28 Thanksgiving holidays, March 11-19 Spring holidays"
+  title: "Pinellas schools 2027-28"
+  caption: "Classes begin Aug. 10, 2027 and end May 25, 2028."
 summary:
   - "Classes in Pinellas County Schools begin on Tuesday, Aug. 10, 2027, and the last day for students is Thursday, May 25, 2028."
   - "Thanksgiving holidays run Nov. 20-28, 2027, and winter holidays run Dec. 18, 2027 through Jan. 2, 2028."

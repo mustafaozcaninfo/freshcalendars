@@ -6,6 +6,11 @@ publishedAt: "2027-02-03T11:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["NBA Play-In Tournament 2027 dates", "NBA play-in 2027", "when is the NBA play-in 2027", "NBA regular season end 2027"]
+hero:
+  src: ../../../../assets/news/nba-play-in-tournament-2027-april-13-16-dates/nba-play-in-tournament-2027-april-13-16-dates.jpg
+  alt: "NBA Play-In is April 13-16: a timeline card with April 11 Regular season ends, April 12 Rosters set, April 13-16 Play-In Tournament"
+  title: "NBA Play-In 2027"
+  caption: "The regular season ends April 11, two days before it opens."
 summary:
   - "The SoFi NBA Play-In Tournament runs Tuesday, April 13, to Friday, April 16, 2027, according to NBA.com's 2026-27 key dates."
   - "The 2026-27 regular season ends Sunday, April 11, with all 30 teams playing."

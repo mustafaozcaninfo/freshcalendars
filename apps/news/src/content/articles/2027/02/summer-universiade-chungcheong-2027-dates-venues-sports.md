@@ -6,6 +6,11 @@ publishedAt: "2027-02-09T08:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["chungcheong 2027 universiade", "chungcheong 2027 universiade dates", "chungcheong 2027 schedule", "chungcheong 2027 venues", "2027 summer universiade"]
+hero:
+  src: ../../../../assets/news/summer-universiade-chungcheong-2027-dates-venues-sports/summer-universiade-chungcheong-2027-dates-venues-sports.jpg
+  alt: "Chungcheong 2027: Aug. 1-12: a timeline card with July 12 Torch relay begins, July 31 Water polo listed, Aug. 1 Games dates begin, Aug. 12 Last day of Games"
+  title: "Chungcheong 2027, Aug. 1-12"
+  caption: "18 sports, 22 competition venues, torch relay from July 12"
 summary:
   - "The Chungcheong 2027 Summer Universiade is dated Aug. 1 to 12, 2027, a Sunday to a Thursday."
   - "The official site lists 18 sports, 150 participating countries and 15,000+ participants."

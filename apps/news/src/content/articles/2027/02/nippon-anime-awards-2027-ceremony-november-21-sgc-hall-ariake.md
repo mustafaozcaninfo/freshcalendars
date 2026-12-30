@@ -6,6 +6,11 @@ publishedAt: "2027-02-11T17:10:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["nippon anime awards 2027", "nippon anime awards date", "nippon anime awards venue"]
+hero:
+  src: ../../../../assets/news/nippon-anime-awards-2027-ceremony-november-21-sgc-hall-ariake/nippon-anime-awards-2027-ceremony-november-21-sgc-hall-ariake.jpg
+  alt: "Nippon Anime Awards: Nov. 21, 2027: a calendar page reading Sunday 21, November 2027 SGC Hall Ariake"
+  title: "Anime awards, Tokyo, 2027"
+  caption: "First ceremony at SGC Hall Ariake in Tokyo"
 summary:
   - "The first Nippon Anime Awards ceremony is set for Sunday, November 21, 2027."
   - "The venue is SGC Hall Ariake, in the Ariake district of Tokyo."

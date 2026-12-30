@@ -6,6 +6,11 @@ publishedAt: "2027-02-03T10:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["st paul yard waste pickup 2027 dates", "st paul yard waste fee 2027", "saint paul yard waste subscription", "st paul yard waste season 2027"]
+hero:
+  src: ../../../../assets/news/st-paul-yard-waste-pickup-2027-season-dates-fee/st-paul-yard-waste-pickup-2027-season-dates-fee.jpg
+  alt: "Yard waste starts April 12: a timeline card with March 15 Cancel before this, April 12 Season starts, Nov. 12 Season ends"
+  title: "St. Paul yard waste 2027"
+  caption: "St. Paul's 2027 season ends Friday, Nov. 12."
 summary:
   - "St. Paul's 2027 yard waste season runs from Monday, April 12, through Friday, Nov. 12."
   - "The annual subscription rate is $165, and extra bags or bundles beyond 8 cost $6 each."

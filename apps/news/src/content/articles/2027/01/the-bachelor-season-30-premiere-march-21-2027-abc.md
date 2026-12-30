@@ -36,6 +36,20 @@ assets:
       unconfirmed:
         - { label: "Start time", why: "Not confirmed on the ABC show page" }
         - { label: "Streaming details", why: "Not confirmed on the ABC show page" }
+downloads:
+  - group: "The Bachelor Season 30 Watch Sheet printables"
+    title: "The Bachelor Season 30 Watch Sheet, 2027"
+    description: "One-page watch sheet for The Bachelor season 30 premiere on ABC, March 21, 2027, with lines for your picks."
+    preview: ../../../../assets/news/bachelor-season-30-2027/bachelor-season-30-watch-sheet-2027.png
+    alt: "Printable watch sheet for The Bachelor season 30 premiere on ABC on March 21, 2027"
+    pdf: "/news/downloads/bachelor-season-30-2027/bachelor-season-30-watch-sheet-2027.pdf"
+    png: "/news/downloads/bachelor-season-30-2027/bachelor-season-30-watch-sheet-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/the-bachelor-season-30-premiere-march-21-2027-abc/the-bachelor-season-30-premiere-march-21-2027-abc.jpg
+  alt: "Bachelor Season 30: March 21: a calendar page reading Sunday 21, March 2027 Season 30 on ABC"
+  title: "The Bachelor, Sun., March 21, 2027"
+  caption: "Sam Hartman leads the new season, premiering Sunday on ABC."
 summary:
   - "ABC lists the season 30 premiere of The Bachelor for Sunday, March 21."
   - "NFL quarterback Sam Hartman is the season's lead."

@@ -6,6 +6,20 @@ publishedAt: "2027-01-25T06:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["Quebec statutory holidays 2027", "Quebec stat holidays 2027", "Fête nationale 2027", "Saint-Jean-Baptiste Day 2027"]
+downloads:
+  - group: "Quebec 2027 Holiday Dates printables"
+    title: "Quebec 2027 Holiday Dates, March to December"
+    description: "A 2027 year calendar with week numbers and seven Quebec holiday dates from March to December marked."
+    preview: ../../../../assets/news/quebec-holidays-2027/quebec-holiday-dates-2027-calendar.png
+    alt: "Quebec statutory holidays 2027 printable year calendar with seven dates marked, including June 24"
+    pdf: "/news/downloads/quebec-holidays-2027/quebec-holiday-dates-2027-calendar.pdf"
+    png: "/news/downloads/quebec-holidays-2027/quebec-holiday-dates-2027-calendar.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/quebec-statutory-holidays-2027/quebec-statutory-holidays-2027.jpg
+  alt: "Quebec: June 24, 2027: a calendar page reading Thursday 24, June 2027 Quebec only"
+  title: "Quebec holidays 2027"
+  caption: "Saint-Jean-Baptiste Day falls on a Thursday."
 summary:
   - "Saint-Jean-Baptiste Day, the Fête nationale, is Thursday, June 24, 2027, and the Canada Revenue Agency lists it for Quebec only."
   - "The same list has Good Friday on March 26, Easter Monday on March 29 and Canada Day on Thursday, July 1."

@@ -22,6 +22,11 @@ assets:
       - ["Nov. 1, 2026", "No fall back in B.C."]
       - ["March 14, 2027", "No change in B.C."]
       - ["Nov. 7, 2027", "U.S. falls back"]
+hero:
+  src: ../../../../assets/news/bc-clocks-march-14-2027-no-change-pacific-time/bc-clocks-march-14-2027-no-change-pacific-time.jpg
+  alt: "B.C. Clocks Stay Put March 14: a timeline card with March 8, 2026 B.C. moved ahead 1 hour, Nov. 1, 2026 No fall back in B.C., March 14, 2027 No change in B.C."
+  title: "B.C. clocks, March 14, 2027"
+  caption: "Vancouver stays on UTC-7 as Seattle and Los Angeles spring forward."
 summary:
   - "British Columbia (B.C.) has no spring clock change on Sunday, March 14, 2027, after adopting year-round daylight saving time in 2026."
   - "Vancouver and Victoria stay seven hours behind Coordinated Universal Time (UTC-7) all year."

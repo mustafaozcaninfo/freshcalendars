@@ -17,6 +17,11 @@ assets:
     title: "CinemaCon Opens April 12"
     dek: "Four days at Caesars Palace in Las Vegas, through April 15."
     items: [["Monday", "12"], ["April 2027", "Through April 15"]]
+hero:
+  src: ../../../../assets/news/cinemacon-2027-dates-caesars-palace-las-vegas/cinemacon-2027-dates-caesars-palace-las-vegas.jpg
+  alt: "CinemaCon Opens April 12: a calendar page reading Monday 12, April 2027 Through April 15"
+  title: "CinemaCon 2027"
+  caption: "Four days at Caesars Palace in Las Vegas, through April 15."
 summary:
   - "CinemaCon 2027 is set for April 12-15, 2027, at Caesars Palace in Las Vegas."
   - "The four days run from Monday to Thursday, by our calendar calculation."

@@ -7,6 +7,11 @@ authors: [jessica-hartwell]
 category: entertainment
 keywords: ["megacon orlando 2027 tickets dates", "megacon orlando 2027", "megacon 2027 dates", "megacon orlando 2027 hours"]
 dateline: "Orlando"
+hero:
+  src: ../../../../assets/news/megacon-orlando-2027-dates-tickets-and-deadlines/megacon-orlando-2027-dates-tickets-and-deadlines.jpg
+  alt: "MegaCon Orlando: May 20-23, 2027: a timeline card with Feb. 11 Shipping purchase, April 21 Shipping refund, May 6 Ticket refund, May 20 Show opens"
+  title: "MegaCon Orlando 2027"
+  caption: "Shipping and refund deadlines come before the four show days."
 summary:
   - "MegaCon Orlando 2027 runs Thursday, May 20, to Sunday, May 23, at the Orange County Convention Center."
   - "Shipping must be bought with an order by Feb. 11 at 5 p.m. ET, and refunds close May 6 at 10 a.m. ET."

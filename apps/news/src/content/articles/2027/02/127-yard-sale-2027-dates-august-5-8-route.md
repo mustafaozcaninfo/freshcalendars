@@ -47,6 +47,11 @@ assets:
           quote: "2029: August 2nd-5th"
       unconfirmed:
         - { label: "Opening and closing hours", why: "The organiser's pages give no fixed time" }
+hero:
+  src: ../../../../assets/news/127-yard-sale-2027-dates-august-5-8-route/127-yard-sale-2027-dates-august-5-8-route.jpg
+  alt: "127 Yard Sale: Aug. 5-8, 2027: tiles reading 2027 dates Aug. 5-8, Route 690 miles, States 6"
+  title: "127 Yard Sale, August 2027"
+  caption: "Four days, six states, 690 miles from Addison to Gadsden."
 summary:
   - "The 127 Yard Sale 2027 runs Thursday, Aug. 5, through Sunday, Aug. 8, according to the organiser."
   - "The route covers 690 miles and six states, from Addison, Michigan, to Gadsden, Alabama."

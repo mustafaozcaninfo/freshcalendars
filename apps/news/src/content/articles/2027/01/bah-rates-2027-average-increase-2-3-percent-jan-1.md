@@ -6,6 +6,11 @@ publishedAt: "2027-01-27T11:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["bah rates 2027 increase", "2027 BAH rates", "BAH 2027", "military housing allowance 2027"]
+hero:
+  src: ../../../../assets/news/bah-rates-2027-average-increase-2-3-percent-jan-1/bah-rates-2027-average-increase-2-3-percent-jan-1.jpg
+  alt: "BAH rises 2.3% in 2027: a bar chart comparing 2026 4.2%, 2027 2.3%"
+  title: "BAH rates 2027"
+  caption: "Average increase from Jan. 1, 2027. The 2026 average was 4.2%."
 summary:
   - "BAH rates rise by an average of 2.3% on Jan. 1, 2027, Military Times and Stars and Stripes reported on Dec. 10, 2026."
   - "The 2027 average is smaller than the 4.2% increase for 2026, a gap of 1.9 percentage points."

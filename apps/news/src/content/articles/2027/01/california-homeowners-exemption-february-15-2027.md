@@ -6,6 +6,20 @@ publishedAt: "2027-01-24T12:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["california homeowners exemption deadline 2027", "california homeowners exemption", "BOE-266 claim form", "homeowners property tax exemption california"]
+downloads:
+  - group: "California Homeowners' Exemption Dates 2027 printables"
+    title: "California Homeowners' Exemption Dates 2027"
+    description: "One-page 2027 date sheet for California's Homeowners' Exemption: the Jan. 1 residence test, the Feb. 15 claim date and the Dec. 10 termination date."
+    preview: ../../../../assets/news/california-homeowners-exemption-2027/california-homeowners-exemption-dates-2027.png
+    alt: "Printable California Homeowners' Exemption 2027 sheet with the Jan. 1, Feb. 15 and Dec. 10 dates and tick boxes"
+    pdf: "/news/downloads/california-homeowners-exemption-2027/california-homeowners-exemption-dates-2027.pdf"
+    png: "/news/downloads/california-homeowners-exemption-2027/california-homeowners-exemption-dates-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/california-homeowners-exemption-february-15-2027/california-homeowners-exemption-february-15-2027.jpg
+  alt: "Claim the $7,000 by Feb. 15: a timeline card with Jan. 1 Lien date residence, Feb. 15 File for full amount, Dec. 10 End it, no penalty"
+  title: "California homeowners, 2027"
+  caption: "California's Homeowners' Exemption dates for 2027."
 summary:
   - "The claim is due no later than Monday, Feb. 15, 2027, to receive the full exemption for the year."
   - "The California Constitution provides a $7,000 reduction in the taxable value of a qualifying owner-occupied home."

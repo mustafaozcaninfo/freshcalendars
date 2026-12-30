@@ -7,6 +7,20 @@ authors: [aaron-kessler]
 category: school-calendars
 keywords: ["katy isd calendar 2027-28", "katy isd first day of school 2027", "katy isd fall break 2027", "katy isd spring break 2028"]
 dateline: "Katy, Texas"
+downloads:
+  - group: "Katy ISD Calendar 2027-28 printables"
+    title: "Katy ISD Calendar 2027-28"
+    description: "Katy ISD 2027-28 first day and fall break, with spring break and last day from one report, on one printable page."
+    preview: ../../../../assets/news/katy-isd-2027-28/katy-isd-calendar-2027-28.png
+    alt: "Katy ISD 2027-28 printable school-year calendar with the first day, fall break, spring break and last day"
+    pdf: "/news/downloads/katy-isd-2027-28/katy-isd-calendar-2027-28.pdf"
+    png: "/news/downloads/katy-isd-2027-28/katy-isd-calendar-2027-28.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/katy-isd-calendar-2027-28-first-day-august-11/katy-isd-calendar-2027-28-first-day-august-11.jpg
+  alt: "Katy ISD starts Aug. 11, 2027: a timeline card with Jan. 20, 2026 Board approval, Aug. 11, 2027 First day of school, Oct. 8-12, 2027 Fall break"
+  title: "Katy ISD 2027-28"
+  caption: "First day and fall break for the 2027-28 school year"
 summary:
   - "Katy Independent School District (ISD) sets Wednesday, Aug. 11, 2027 as the first day of the 2027-28 school year."
   - "Fall break is Oct. 8-12, 2027."

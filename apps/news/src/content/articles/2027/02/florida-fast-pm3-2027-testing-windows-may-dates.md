@@ -6,6 +6,11 @@ publishedAt: "2027-02-04T17:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["Florida FAST testing dates 2027", "Florida FAST PM3 2027 testing window", "FAST PM3 dates", "Florida EOC testing dates 2027"]
+hero:
+  src: ../../../../assets/news/florida-fast-pm3-2027-testing-windows-may-dates/florida-fast-pm3-2027-testing-windows-may-dates.jpg
+  alt: "FAST PM3: May 3-28, 2027: a timeline card with March 29 Writing window opens, April 12 K-2 PM3 window opens, May 3 Grades 3-10 PM3 opens"
+  title: "Florida FAST PM3, spring 2027"
+  caption: "Florida spring windows for writing, K-2 and grades 3-10"
 summary:
   - "FAST PM3 runs May 3-28, 2027, for grades 3-10 English Language Arts (ELA) Reading and grades 3-8 Mathematics."
   - "The K-2 window for FAST PM3 Reading and Mathematics opens earlier and runs April 12-May 28, 2027."

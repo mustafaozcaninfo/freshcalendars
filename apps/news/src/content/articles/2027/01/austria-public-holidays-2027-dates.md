@@ -6,6 +6,11 @@ publishedAt: "2027-01-22T19:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["austria public holidays 2027", "austria public holidays 2027 dates", "austria holidays 2027", "austria bridge days 2027"]
+hero:
+  src: ../../../../assets/news/austria-public-holidays-2027-dates/austria-public-holidays-2027-dates.jpg
+  alt: "Austria 2027: 8 holiday dates: a list card with May 6 Ascension Day, May 27 Corpus Christi, March 29 Easter Monday, May 17 Whit Monday, Aug. 15 Assumption"
+  title: "Austria holidays 2027"
+  caption: "Official dates from Jan. 1 to Aug. 15."
 summary:
   - "Austria's official 2026/2027 holiday calendar lists eight legal holidays in 2027, from Friday, Jan. 1 to Sunday, Aug. 15."
   - "Six of the eight fall Monday to Friday, while May 1 is a Saturday and Aug. 15 is a Sunday."

@@ -21,6 +21,11 @@ assets:
       - ["Dates", "July 2 to 5"]
       - ["Days", "Friday to Monday"]
       - ["City", "Los Angeles"]
+hero:
+  src: ../../../../assets/news/anime-expo-2027-dates-july-2-5-los-angeles/anime-expo-2027-dates-july-2-5-los-angeles.jpg
+  alt: "Anime Expo 2027: July 2 to 5: tiles reading Dates July 2 to 5, Days Friday to Monday, City Los Angeles"
+  title: "Anime Expo 2027, Los Angeles"
+  caption: "Four days at the Los Angeles Convention Center, Friday to Monday."
 summary:
   - "Anime Expo 2027 runs Friday, July 2, to Monday, July 5, at the Los Angeles Convention Center, according to the official site."
   - "The four-day run includes Sunday, July 4, US Independence Day."

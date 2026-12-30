@@ -6,6 +6,11 @@ publishedAt: "2027-01-31T17:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["tigers 2027 home opener", "tigers 2027 home opener time", "tigers 2027 schedule first homestand", "detroit tigers opening day 2027"]
+hero:
+  src: ../../../../assets/news/tigers-2027-home-opener-march-25-white-sox-first-pitch-schedule/tigers-2027-home-opener-march-25-white-sox-first-pitch-schedule.jpg
+  alt: "Tigers open Mar. 25: a calendar page reading Thursday 25, March 2027 First pitch 1:10 p.m. ET"
+  title: "Detroit Tigers, 2027 opener"
+  caption: "White Sox at Comerica Park, first pitch 1:10 p.m. ET"
 summary:
   - "The Detroit Tigers open at home Thursday, Mar. 25, 2027, against the Chicago White Sox at 1:10 p.m. ET at Comerica Park, per the MLB schedule feed."
   - "The first homestand has six games from Mar. 25 to Mar. 31: three against the White Sox and three against the Cleveland Guardians."

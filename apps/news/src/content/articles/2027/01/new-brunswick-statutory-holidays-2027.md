@@ -6,6 +6,20 @@ publishedAt: "2027-01-21T16:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["New Brunswick statutory holidays 2027", "New Brunswick stat holidays 2027", "New Brunswick Day 2027", "Family Day 2027 New Brunswick"]
+downloads:
+  - group: "New Brunswick Statutory Holidays 2027 printables"
+    title: "New Brunswick Statutory Holidays 2027"
+    description: "A 2027 year calendar with New Brunswick's 11 prescribed days of rest marked, with week numbers."
+    preview: ../../../../assets/news/new-brunswick-holidays-2027/new-brunswick-statutory-holidays-2027-calendar.png
+    alt: "New Brunswick statutory holidays 2027 printable year calendar with 11 marked days"
+    pdf: "/news/downloads/new-brunswick-holidays-2027/new-brunswick-statutory-holidays-2027-calendar.pdf"
+    png: "/news/downloads/new-brunswick-holidays-2027/new-brunswick-statutory-holidays-2027-calendar.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/new-brunswick-statutory-holidays-2027/new-brunswick-statutory-holidays-2027.jpg
+  alt: "New Brunswick holidays 2027: a list card with Feb. 15 Family Day, March 26 Good Friday, May 24 Victoria Day, Aug. 2 New Brunswick Day, Dec. 26 Boxing Day"
+  title: "New Brunswick holidays 2027"
+  caption: "Family Day is Monday, Feb. 15, 2027."
 summary:
   - "The Government of New Brunswick's 2027 table of prescribed days of rest has 11 dates, from New Year's Day on Jan. 1 to Boxing Day on Dec. 26."
   - "A second provincial page names eight public (paid) holidays, and Victoria Day, Thanksgiving Day and Boxing Day are not among them."

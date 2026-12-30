@@ -31,6 +31,11 @@ assets:
       rows:
         - { date: "2027-04-12", cells: { "What happens": "Daily Boston to Reykjavik nonstop begins", "Good to know": "Aircraft is a Boeing 757-200" }, src: 1, quote: "Delta's new daily nonstop service between Boston and Reykjavík (KEF) begins April 12, 2027," }
         - { date: "2027-10-30", cells: { "What happens": "Flights operate through this date", "Good to know": "Reykjavik is 4 hours ahead of Boston" }, src: 1, quote: "with flights operating through Oct. 30." }
+hero:
+  src: ../../../../assets/news/delta-boston-reykjavik-nonstop-april-12-2027/delta-boston-reykjavik-nonstop-april-12-2027.jpg
+  alt: "Delta flies to Reykjavik: a calendar page reading Monday 12, April 2027 Daily to Oct. 30"
+  title: "Delta Boston to Iceland, 2027"
+  caption: "Daily nonstop from Boston starts Monday, April 12, 2027"
 summary:
   - "Delta's daily nonstop between Boston and Reykjavik begins Monday, April 12, 2027."
   - "Flights operate through Saturday, Oct. 30, 2027, a window of 202 days counting both ends."

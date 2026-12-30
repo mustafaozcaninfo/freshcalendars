@@ -43,6 +43,20 @@ assets:
         - { date: "2027-11-11", label: "Veterans' Day", src: 1, quote: "November 11 | Thursday | Veterans' Day" }
         - { date: "2027-11-25", label: "Thanksgiving Day", src: 1, quote: "November 25 | Thursday | Thanksgiving Day" }
         - { date: "2027-12-25", label: "Christmas Day", src: 1, quote: "December 25 | Saturday | Christmas Day (b)" }
+downloads:
+  - group: "New York State Holidays 2027 printables"
+    title: "New York State Holidays 2027"
+    description: "A one-page 2027 year calendar marking New York State employee legal holidays from New Year's Day to Christmas Day."
+    preview: ../../../../assets/news/new-york-state-holidays-2027/new-york-state-holidays-2027-calendar.png
+    alt: "New York State holidays 2027 printable year calendar with numbered marks on the legal holiday dates for state employees"
+    pdf: "/news/downloads/new-york-state-holidays-2027/new-york-state-holidays-2027-calendar.pdf"
+    png: "/news/downloads/new-york-state-holidays-2027/new-york-state-holidays-2027-calendar.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/new-york-state-holidays-2027/new-york-state-holidays-2027.jpg
+  alt: "NY pass days: June 19, Dec. 25: a list card with June 19 Juneteenth, Saturday, Dec. 25 Christmas, Saturday, July 5 Independence Day, Nov. 2 Election Day"
+  title: "New York State holidays 2027"
+  caption: "Two 2027 state holidays fall on Saturday for New York employees."
 summary:
   - "Juneteenth, June 19, and Christmas Day, Dec. 25, fall on Saturday in 2027 and are pass day holidays for New York State employees."
   - "The state has not designated an alternate day of observance for either one; eligible employees earn 7.5 or 8 hours of holiday leave instead."

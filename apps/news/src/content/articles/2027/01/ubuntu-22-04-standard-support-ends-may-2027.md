@@ -21,6 +21,11 @@ assets:
       - ["May 2027", "Standard ends"]
       - ["May 2032", "Expanded ends"]
       - ["May 2037", "Legacy add-on ends"]
+hero:
+  src: ../../../../assets/news/ubuntu-22-04-standard-support-ends-may-2027/ubuntu-22-04-standard-support-ends-may-2027.jpg
+  alt: "Ubuntu 22.04 standard: May 2027: a timeline card with April 2022 22.04 released, May 2027 Standard ends, May 2032 Expanded ends, May 2037 Legacy add-on ends"
+  title: "Ubuntu support dates, 2027"
+  caption: "Canonical's maintenance dates for the 22.04 release"
 summary:
   - "Canonical lists May 2027 as the date for standard security maintenance on Ubuntu 22.04 LTS."
   - "Expanded security maintenance and break/bug support for 22.04 are both listed to May 2032, and the legacy add-on to May 2037."

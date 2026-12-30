@@ -6,6 +6,20 @@ publishedAt: "2027-01-25T10:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["minneapolis minimum wage 2027", "minneapolis minimum wage", "minneapolis minimum wage january 1 2027"]
+downloads:
+  - group: "Minneapolis Minimum Wage 2027 and 2026 printables"
+    title: "Minneapolis Minimum Wage 2027 and 2026"
+    description: "One-page chart of the Minneapolis hourly minimum wage for 2027 and 2026, with the 2027 Minnesota state rate."
+    preview: ../../../../assets/news/minneapolis-minimum-wage-2027/minneapolis-minimum-wage-2027-chart.png
+    alt: "Printable chart of the Minneapolis minimum wage for 2027 and 2026"
+    pdf: "/news/downloads/minneapolis-minimum-wage-2027/minneapolis-minimum-wage-2027-chart.pdf"
+    png: "/news/downloads/minneapolis-minimum-wage-2027/minneapolis-minimum-wage-2027-chart.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/minneapolis-minimum-wage-2027-17-02-january-1/minneapolis-minimum-wage-2027-17-02-january-1.jpg
+  alt: "Minneapolis: $17.02 an hour: a bar chart comparing 2026 $16.37, 2027 $17.02"
+  title: "Minneapolis minimum wage 2027"
+  caption: "Up $0.65 from $16.37, effective January 1, 2027."
 summary:
   - "The Minneapolis minimum wage is $17.02 an hour from Friday, January 1, 2027, up from $16.37 in 2026, according to the City of Minneapolis."
   - "The city says the rate applies to employers of every size and to employees of any age."

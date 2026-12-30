@@ -6,6 +6,11 @@ publishedAt: "2027-02-10T19:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["laver cup 2027", "laver cup 2027 dates", "laver cup 2027 schedule", "laver cup los angeles"]
+hero:
+  src: ../../../../assets/news/laver-cup-2027/laver-cup-2027.jpg
+  alt: "Laver Cup: Sept. 24-26: a timeline card with Sept. 23 Open Practice Day, Sept. 24 1 p.m. and 7 p.m., Sept. 25 1 p.m. and 7 p.m., Sept. 26 12 p.m."
+  title: "Laver Cup · Los Angeles"
+  caption: "Five sessions at Intuit Dome in Los Angeles"
 summary:
   - "The tenth Laver Cup is set for Friday, Sept. 24, through Sunday, Sept. 26, 2027, at Intuit Dome in Los Angeles."
   - "Five sessions: 1 p.m. and 7 p.m. on Friday and Saturday, and 12 p.m. on Sunday, local time."

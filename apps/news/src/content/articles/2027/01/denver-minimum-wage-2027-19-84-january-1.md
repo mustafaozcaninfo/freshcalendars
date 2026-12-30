@@ -6,6 +6,11 @@ publishedAt: "2027-01-26T10:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["denver minimum wage 2027", "denver minimum wage", "denver tipped minimum wage 2027"]
+hero:
+  src: ../../../../assets/news/denver-minimum-wage-2027-19-84-january-1/denver-minimum-wage-2027-19-84-january-1.jpg
+  alt: "Denver: $19.84 an hour: a bar chart comparing 2026 $19.29, 2027 $19.84"
+  title: "Denver minimum wage 2027"
+  caption: "Up $0.55 from $19.29, effective January 1, 2027."
 summary:
   - "The Denver minimum wage is $19.84 an hour from Friday, January 1, 2027, up from $19.29 in 2026, according to Denver Labor."
   - "Food and beverage employers can claim up to $3.02 an hour in tip credit, which puts the 2027 tipped wage at $16.82."

@@ -6,6 +6,28 @@ publishedAt: "2027-02-02T09:10:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["child benefit rates april 2027", "child benefit 2027-28 weekly amount", "child benefit rates uk"]
+downloads:
+  - group: "Child Benefit Weekly Rates printables"
+    title: "Child Benefit Weekly Rates, 2025-26 to 2027-28"
+    description: "One-page table of UK Child Benefit weekly rates for the eldest or only child and other children, 2025-26 to 2027-28."
+    preview: ../../../../assets/news/uk-child-benefit-2027-28/uk-child-benefit-weekly-rates-2027-28.png
+    alt: "Printable table of UK Child Benefit weekly rates for three tax years"
+    pdf: "/news/downloads/uk-child-benefit-2027-28/uk-child-benefit-weekly-rates-2027-28.pdf"
+    png: "/news/downloads/uk-child-benefit-2027-28/uk-child-benefit-weekly-rates-2027-28.png"
+    pages: 1
+  - group: "Child Benefit Weekly Rates printables"
+    title: "Child Benefit Weekly Rates, 2025-26 to 2027-28 (A4)"
+    description: "One-page table of UK Child Benefit weekly rates for the eldest or only child and other children, 2025-26 to 2027-28. A4 paper."
+    preview: ../../../../assets/news/uk-child-benefit-2027-28/uk-child-benefit-weekly-rates-2027-28-a4.png
+    alt: "Printable table of UK Child Benefit weekly rates for three tax years, A4"
+    pdf: "/news/downloads/uk-child-benefit-2027-28/uk-child-benefit-weekly-rates-2027-28-a4.pdf"
+    png: "/news/downloads/uk-child-benefit-2027-28/uk-child-benefit-weekly-rates-2027-28-a4.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/uk-child-benefit-rates-april-2027-28-weekly-amounts/uk-child-benefit-rates-april-2027-28-weekly-amounts.jpg
+  alt: "Child Benefit: £28.00 a week: a bar chart comparing 2025-26 £26.05, 2026-27 £27.05, 2027-28 £28.00"
+  title: "UK Child Benefit 2027-28"
+  caption: "Provisional 2027-28 rate for the eldest or only child"
 summary:
   - "GOV.UK's provisional 2027-28 weekly rates are £28.00 for the eldest or only child and £18.55 for other children."
   - "Compared with 2026-27, the rise is £0.95 a week for the eldest or only child and £0.65 for each other child."

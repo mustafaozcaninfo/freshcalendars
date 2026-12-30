@@ -6,6 +6,20 @@ publishedAt: "2027-01-24T15:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["houston trash holiday schedule 2027", "houston trash pickup holidays 2027", "houston recycling holiday schedule", "houston solid waste holidays"]
+downloads:
+  - group: "Houston Trash Holiday Schedule 2027 printables"
+    title: "Houston Trash Holiday Schedule 2027"
+    description: "List of the 13 Houston holidays on the city's 2027 solid waste schedule, with weekdays and the collection note for each."
+    preview: ../../../../assets/news/houston-trash-pickup-2027/houston-trash-holiday-schedule-2027.png
+    alt: "Printable Houston trash holiday schedule for 2027 with 13 holiday dates and a collection column."
+    pdf: "/news/downloads/houston-trash-pickup-2027/houston-trash-holiday-schedule-2027.pdf"
+    png: "/news/downloads/houston-trash-pickup-2027/houston-trash-holiday-schedule-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/houston-trash-pickup-holiday-schedule-2027/houston-trash-pickup-holiday-schedule-2027.jpg
+  alt: "Houston's 13 holidays in 2027: a list card with Feb. 15 President's Day, March 26 Spring Holiday, May 31 Memorial Day, June 18 Juneteenth Day"
+  title: "Houston trash schedule 2027"
+  caption: "The city list runs from Jan. 1 to Dec. 27."
 summary:
   - "Houston Solid Waste Management lists 13 holidays for 2027, from Friday, Jan. 1, to Monday, Dec. 27."
   - "For New Year's Day, the city page set Friday, Jan. 1, routes for collection on Saturday, Jan. 2."

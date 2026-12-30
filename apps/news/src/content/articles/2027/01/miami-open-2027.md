@@ -6,6 +6,20 @@ publishedAt: "2027-01-30T09:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["miami open 2027 dates", "miami open 2027", "miami open tickets", "miami open hard rock stadium"]
+downloads:
+  - group: "Miami Open 2027 Dates and Venue printables"
+    title: "Miami Open 2027 Dates and Venue"
+    description: "One-page Miami Open 2027 sheet with the first and last days, the Hard Rock Stadium address and ticket status."
+    preview: ../../../../assets/news/miami-open-2027/miami-open-2027-dates-sheet.png
+    alt: "Printable Miami Open 2027 sheet with tournament dates, venue address and ticket status"
+    pdf: "/news/downloads/miami-open-2027/miami-open-2027-dates-sheet.pdf"
+    png: "/news/downloads/miami-open-2027/miami-open-2027-dates-sheet.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/miami-open-2027/miami-open-2027.jpg
+  alt: "Miami Open: March 14-28: a timeline card with March 14 First day, a Sunday, March 28 Last day, a Sunday"
+  title: "Miami Open 2027"
+  caption: "Hard Rock Stadium in Miami Gardens, Florida"
 summary:
   - "The Miami Open's official site lists the 2027 tournament for March 14 to 28, Sunday to Sunday."
   - "The tournament will return to Hard Rock Stadium, 347 Don Shula Drive, Miami Gardens, Florida."

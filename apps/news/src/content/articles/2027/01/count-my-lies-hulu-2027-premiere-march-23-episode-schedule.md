@@ -39,6 +39,20 @@ assets:
       unconfirmed:
         - { label: "Release time of day", why: "not yet announced in either report" }
         - { label: "Total episode count", why: "not given in either report" }
+downloads:
+  - group: "Count My Lies Watch Schedule 2027 printables"
+    title: "Count My Lies Watch Schedule 2027"
+    description: "One-page Count My Lies watch schedule for 2027: the March 23 premiere and April 27 finale on Hulu, with lines for the Tuesdays in between."
+    preview: ../../../../assets/news/count-my-lies-2027/count-my-lies-2027-hulu-watch-schedule.png
+    alt: "Printable Count My Lies watch schedule with the March 23, 2027 Hulu premiere and the April 27 finale"
+    pdf: "/news/downloads/count-my-lies-2027/count-my-lies-2027-hulu-watch-schedule.pdf"
+    png: "/news/downloads/count-my-lies-2027/count-my-lies-2027-hulu-watch-schedule.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/count-my-lies-hulu-2027-premiere-march-23-episode-schedule/count-my-lies-hulu-2027-premiere-march-23-episode-schedule.jpg
+  alt: "Count My Lies: March 23, 2027: a timeline card with March 23 Three episodes, April 27 Series finale"
+  title: "Count My Lies, March 23, 2027"
+  caption: "Three episodes on premiere day; the finale is set for April 27."
 summary:
   - "TVLine and Laughing Place report that Count My Lies launches on Hulu with three episodes on Tuesday, March 23, 2027."
   - "Both outlets give April 27, 2027, a Tuesday, as the finale date."

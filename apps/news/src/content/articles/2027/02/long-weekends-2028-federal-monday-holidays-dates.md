@@ -6,6 +6,11 @@ publishedAt: "2027-02-12T09:10:00-05:00"
 authors: [jessica-hartwell]
 category: calendar-guides
 keywords: ["long weekends 2028 dates", "long weekends 2028", "3 day weekends 2028", "2028 federal holiday weekends"]
+hero:
+  src: ../../../../assets/news/long-weekends-2028-federal-monday-holidays-dates/long-weekends-2028-federal-monday-holidays-dates.jpg
+  alt: "8 long weekends in 2028: a list card with Jan. 15-17 MLK Day, Feb. 19-21 Washington's Birthday, May 27-29 Memorial Day, June 17-19 Juneteenth"
+  title: "Long weekends 2028"
+  caption: "Seven end on a Monday holiday; one starts Friday, Nov. 10"
 summary:
   - "Seven 2028 federal holidays fall on a Monday, from Jan. 17 to Dec. 25, and each makes a Saturday-to-Monday weekend."
   - "Veterans Day is Saturday, Nov. 11, 2028, and is observed Friday, Nov. 10, which gives an eighth weekend, Nov. 10-12."

@@ -76,6 +76,20 @@ assets:
         - cells: { date: "Tue., May 25 to Wed., May 26", what: "Spring League Meeting", where: "Las Colinas, Texas" }
           src: 1
           quote: "MAY 25 - MAY 26, 2027: Spring League Meeting (Las Colinas, Texas)."
+downloads:
+  - group: "NFL Offseason 2027 Dates printables"
+    title: "NFL Offseason 2027 Dates: Feb. 14 to May 26"
+    description: "NFL offseason 2027 date sheet: tag window, Combine, free agency, league meetings, offseason workouts, offer sheet deadlines and the draft."
+    preview: ../../../../assets/news/nfl-offseason-2027/nfl-offseason-2027-dates.png
+    alt: "Printable NFL offseason 2027 dates table from Super Bowl LXI on Feb. 14 to the May 26 end of the spring league meeting"
+    pdf: "/news/downloads/nfl-offseason-2027/nfl-offseason-2027-dates.pdf"
+    png: "/news/downloads/nfl-offseason-2027/nfl-offseason-2027-dates.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/nfl-offseason-calendar-2027-combine-franchise-tag-league-meeting-dates/nfl-offseason-calendar-2027-combine-franchise-tag-league-meeting-dates.jpg
+  alt: "NFL offseason 2027 dates: a timeline card with March 1-8 Scouting Combine, March 3 Tag deadline, March 11 League year begins, April 29 NFL Draft opens"
+  title: "NFL Offseason 2027"
+  caption: "Combine March 1-8, tags by March 3, draft April 29 to May 1."
 summary:
   - "The 2027 NFL Scouting Combine runs Monday, March 1, to Monday, March 8, at Lucas Oil Stadium in Indianapolis, the NFL's calendar says."
   - "Clubs may use the Franchise or Transition tag from Feb. 17 until 4 p.m. ET on Wednesday, March 3."

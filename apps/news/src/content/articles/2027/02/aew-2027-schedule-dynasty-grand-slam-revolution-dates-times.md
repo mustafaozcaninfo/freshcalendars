@@ -6,6 +6,20 @@ publishedAt: "2027-02-02T15:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["aew revolution 2027", "aew 2027 pay per view dates", "aew dynasty 2027", "aew grand slam london 2027", "aew 2027 schedule"]
+downloads:
+  - group: "AEW 2027 Schedule printables"
+    title: "AEW 2027 Schedule: Dynasty, Grand Slam and Revolution"
+    description: "Printable AEW 2027 schedule with Dynasty, Grand Slam: London and Revolution dates, venues, listed local times and ET, CT, MT and PT start times."
+    preview: ../../../../assets/news/aew-2027/aew-2027-dynasty-grand-slam-revolution-schedule.png
+    alt: "Printable AEW 2027 schedule listing Dynasty, Grand Slam: London and Revolution with start times in U.S. time zones"
+    pdf: "/news/downloads/aew-2027/aew-2027-dynasty-grand-slam-revolution-schedule.pdf"
+    png: "/news/downloads/aew-2027/aew-2027-dynasty-grand-slam-revolution-schedule.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/aew-2027-schedule-dynasty-grand-slam-revolution-dates-times/aew-2027-schedule-dynasty-grand-slam-revolution-dates-times.jpg
+  alt: "AEW Revolution: April 10, 2027: a timeline card with Feb. 7 Dynasty, Liverpool, Feb. 10 Grand Slam: London, April 10 Revolution, Los Angeles"
+  title: "AEW 2027 dates and start times"
+  caption: "4 p.m. PT at SoFi Stadium. Dynasty comes first, on Feb. 7."
 summary:
   - "AEW Revolution is listed for Saturday, April 10, 2027, at 4:00 p.m. PT (7 p.m. ET) at SoFi Stadium in Los Angeles."
   - "AEW Dynasty is listed for Sunday, Feb. 7, in Liverpool, and AEW Grand Slam: London for Wednesday, Feb. 10, both at noon ET."

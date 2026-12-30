@@ -35,6 +35,11 @@ assets:
         - { date: "2027-10-31", cells: { "Free day": "Nov. 10, 2027", "What to do": "Register online, up to five tickets" }, src: 1, quote: "tickets released Oct 31" }
         - { date: "2027-11-03", cells: { "Free day": "Nov. 13, 2027", "What to do": "Register online, up to five tickets" }, src: 1, quote: "tickets released Nov 3" }
         - { date: "2027-11-11", cells: { "Free day": "Nov. 21, 2027", "What to do": "Register online, up to five tickets" }, src: 1, quote: "tickets released Nov 11" }
+hero:
+  src: ../../../../assets/news/denver-zoo-community-free-days-2027-dates-tickets/denver-zoo-community-free-days-2027-dates-tickets.jpg
+  alt: "Denver Zoo free days: 7 in 2027: a timeline card with Feb. 11 Tickets for Feb. 21, Apr. 8 Tickets for Apr. 18, Oct. 31 Tickets for Nov. 10"
+  title: "Denver Zoo free days 2027"
+  caption: "Tickets release 10 days before each date, online only"
 summary:
   - "The Denver Zoo Conservation Alliance lists seven Community Free Days for 2027, from Jan. 8 to Nov. 21."
   - "Each free day's tickets are released 10 days ahead, by our count of the official dates."

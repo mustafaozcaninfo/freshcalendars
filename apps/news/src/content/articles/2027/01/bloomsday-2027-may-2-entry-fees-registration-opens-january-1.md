@@ -44,6 +44,20 @@ assets:
         - cells: { when: "From May 1", person: "$50.00 + fees", virtual: "$50.00 + fees" }
           src: 2
           quote: "Prices increase on May 1st to $50.00 + fees"
+downloads:
+  - group: "Bloomsday 2027 Entry Fees by Sign-Up Date printables"
+    title: "Bloomsday 2027 Entry Fees by Sign-Up Date"
+    description: "Bloomsday 2027 entry fees for in-person and virtual sign-up, with the April 1 and May 1 price increases."
+    preview: ../../../../assets/news/bloomsday-2027/bloomsday-2027-entry-fees-sheet.png
+    alt: "Printable Bloomsday 2027 entry fee sheet showing in-person and virtual prices by sign-up date"
+    pdf: "/news/downloads/bloomsday-2027/bloomsday-2027-entry-fees-sheet.pdf"
+    png: "/news/downloads/bloomsday-2027/bloomsday-2027-entry-fees-sheet.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/bloomsday-2027-may-2-entry-fees-registration-opens-january-1/bloomsday-2027-may-2-entry-fees-registration-opens-january-1.jpg
+  alt: "Bloomsday 2027: $30 to start: a list card with $30 Before April 1, $38 From April 1, $50 From May 1"
+  title: "Bloomsday 2027, Spokane"
+  caption: "In-person entry for the May 2, 2027 race, before added fees."
 summary:
   - "The 51st Running of Bloomsday is on Sunday, May 2, 2027, in Spokane."
   - "Entry opens at $30.00 plus fees in person, then costs $38.00 from April 1 and $50.00 from May 1."

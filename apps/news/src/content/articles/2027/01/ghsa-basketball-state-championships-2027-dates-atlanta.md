@@ -7,6 +7,11 @@ authors: [jessica-hartwell]
 category: sports
 keywords: ["georgia high school basketball state championships 2027", "ghsa basketball state championships 2027", "ghsa state finals basketball dates", "georgia state convocation center basketball"]
 dateline: "Atlanta"
+hero:
+  src: ../../../../assets/news/ghsa-basketball-state-championships-2027-dates-atlanta/ghsa-basketball-state-championships-2027-dates-atlanta.jpg
+  alt: "State finals March 10-13, 2027: a calendar page reading Wednesday 10, March 2027 Runs through March 13"
+  title: "GHSA basketball finals 2027"
+  caption: "Georgia's high school basketball titles are played in Atlanta."
 summary:
   - "The Georgia High School Association (GHSA) basketball state championships are March 10-13, 2027, Wednesday through Saturday."
   - "The venue is the Georgia State Convocation Center in Atlanta."

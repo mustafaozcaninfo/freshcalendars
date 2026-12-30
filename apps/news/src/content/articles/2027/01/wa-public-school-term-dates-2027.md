@@ -6,6 +6,20 @@ publishedAt: "2027-01-22T06:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["wa school term dates 2027", "wa school holidays 2027", "western australia term dates 2027"]
+downloads:
+  - group: "WA School Term Dates 2027 printables"
+    title: "WA School Term Dates 2027"
+    description: "One-page table of Western Australia's 2027 school terms and breaks, with calendar days for each."
+    preview: ../../../../assets/news/school-calendars/wa-public-school-term-dates-2027.png
+    alt: "Printable table of Western Australia school term and break dates for 2027"
+    pdf: "/news/downloads/school-calendars/wa-public-school-term-dates-2027.pdf"
+    png: "/news/downloads/school-calendars/wa-public-school-term-dates-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/wa-public-school-term-dates-2027/wa-public-school-term-dates-2027.jpg
+  alt: "WA Term 1 starts Feb. 1: a timeline card with Feb. 1 Term 1 starts, April 27 Term 2 starts, July 19 Term 3 starts, Oct. 11 Term 4 starts"
+  title: "Western Australia schools 2027"
+  caption: "Four terms in 2027, with Term 4 ending Thursday, Dec. 16."
 summary:
   - "Term 1 runs from Monday, Feb. 1 to Friday, April 9, 2027."
   - "Terms 2, 3 and 4 start on April 27, July 19 and Oct. 11."

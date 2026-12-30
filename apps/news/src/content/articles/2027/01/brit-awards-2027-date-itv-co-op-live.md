@@ -41,6 +41,11 @@ assets:
           quote: "will return to the Co-op Live Manchester on Saturday 27th February 2027"
       unconfirmed:
         - { label: "Start time", why: "Not stated in the June 10, 2026 reports" }
+hero:
+  src: ../../../../assets/news/brit-awards-2027-date-itv-co-op-live/brit-awards-2027-date-itv-co-op-live.jpg
+  alt: "Brit Awards: Feb. 27: a calendar page reading Saturday 27, February 2027 ITV1 and ITVX"
+  title: "Brit Awards 2027"
+  caption: "Manchester's Co-op Live hosts, with ITV1 and ITVX carrying the show."
 summary:
   - "The Brit Awards 2027 take place on Saturday, Feb. 27, 2027, Radio X and Yahoo News UK reported."
   - "The ceremony returns to Co-op Live in Manchester."

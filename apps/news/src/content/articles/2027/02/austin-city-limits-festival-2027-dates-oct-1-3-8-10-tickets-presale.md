@@ -6,6 +6,11 @@ publishedAt: "2027-02-11T07:10:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["Austin City Limits 2027 dates", "Austin City Limits 2027 tickets", "ACL Fest 2027", "Zilker Park October 2027"]
+hero:
+  src: ../../../../assets/news/austin-city-limits-festival-2027-dates-oct-1-3-8-10-tickets-presale/austin-city-limits-festival-2027-dates-oct-1-3-8-10-tickets-presale.jpg
+  alt: "Austin City Limits, Oct. 2027: a list card with $330 3-Day General Admission, $725 3-Day GA+, $1,670 3-Day VIP"
+  title: "Austin City Limits 2027"
+  caption: "Two weekends at Zilker Park. 3-day presale prices started at $330."
 summary:
   - "Austin City Limits Music Festival is set for Oct. 1-3 and Oct. 8-10, 2027, at Zilker Park in Austin, Texas."
   - "Both weekends run Friday through Sunday, for six festival days in all."

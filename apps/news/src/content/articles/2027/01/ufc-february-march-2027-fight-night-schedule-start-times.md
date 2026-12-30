@@ -6,6 +6,20 @@ publishedAt: "2027-01-23T07:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["ufc schedule february 2027", "ufc start times february 2027", "ufc march 6 2027", "ufc sydney february 2027 time"]
+downloads:
+  - group: "UFC Schedule February and March 2027 printables"
+    title: "UFC Schedule February and March 2027"
+    description: "A UFC fight night sheet for Feb. 6 to March 6, 2027, with prelim and main card times in ET, CT, MT and PT and a pick column."
+    preview: ../../../../assets/news/ufc-february-march-2027/ufc-schedule-february-march-2027-fight-night-sheet.png
+    alt: "Printable UFC schedule for February and March 2027 with start times in four US time zones"
+    pdf: "/news/downloads/ufc-february-march-2027/ufc-schedule-february-march-2027-fight-night-sheet.pdf"
+    png: "/news/downloads/ufc-february-march-2027/ufc-schedule-february-march-2027-fight-night-sheet.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/ufc-february-march-2027-fight-night-schedule-start-times/ufc-february-march-2027-fight-night-schedule-start-times.jpg
+  alt: "UFC February 2027: 8 p.m. ET: a list card with Feb. 6 Salkilld vs Saint Denis, Feb. 13 Pyfer vs Nickal, Feb. 20 Strickland vs Imavov 2"
+  title: "UFC schedule, February 2027"
+  caption: "Four Saturday main cards: Sydney, Cleveland, Orlando and Las Vegas."
 summary:
   - "The Ultimate Fighting Championship (UFC) events page lists cards on four February 2027 Saturdays: Feb. 6, 13, 20 and 27, each with an 8 p.m. ET main card."
   - "Prelims start at 5 p.m. ET on Feb. 6, 20 and 27, and at 6 p.m. ET on Feb. 13 in Cleveland."

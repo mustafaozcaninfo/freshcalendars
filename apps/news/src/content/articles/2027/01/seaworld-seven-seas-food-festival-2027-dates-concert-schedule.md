@@ -41,6 +41,20 @@ assets:
         - { label: "Days of the week", why: "The listing says select dates only" }
         - { label: "Number of concerts", why: "No count is given on the official page" }
         - { label: "Festival ticket prices", why: "None posted on the pages read" }
+downloads:
+  - group: "SeaWorld Orlando Seven Seas Food Festival 2027 Dates printables"
+    title: "SeaWorld Orlando Seven Seas Food Festival 2027 Dates"
+    description: "One-page sheet of the 2027 date ranges SeaWorld Orlando shows for the Seven Seas Food Festival, its Concert Series and concert upgrades."
+    preview: ../../../../assets/news/seaworld-seven-seas-2027/seaworld-seven-seas-food-festival-2027-dates.png
+    alt: "Printable SeaWorld Orlando Seven Seas Food Festival 2027 dates, Jan. 29 to May 16"
+    pdf: "/news/downloads/seaworld-seven-seas-2027/seaworld-seven-seas-food-festival-2027-dates.pdf"
+    png: "/news/downloads/seaworld-seven-seas-2027/seaworld-seven-seas-food-festival-2027-dates.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/seaworld-seven-seas-food-festival-2027-dates-concert-schedule/seaworld-seven-seas-food-festival-2027-dates-concert-schedule.jpg
+  alt: "Seven Seas 2027: Jan. 29 to May 16: a timeline card with Jan. 29 Festival listing starts, Jan. 30 Concert upgrades menu, May 16 Listed end date"
+  title: "SeaWorld Orlando 2027"
+  caption: "SeaWorld Orlando lists the food festival on select dates."
 summary:
   - "SeaWorld Orlando lists the Seven Seas Food Festival on select dates, Jan. 29 to May 16, 2027."
   - "The Concert Series listing shows the same range, while the Concert Upgrades menu says Jan. 30."

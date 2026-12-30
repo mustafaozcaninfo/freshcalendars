@@ -19,6 +19,11 @@ assets:
     items:
       - ["Tuesday", "12"]
       - ["October 2027", "$30 one-time purchase"]
+hero:
+  src: ../../../../assets/news/windows-10-extended-security-updates-end-october-12-2027/windows-10-extended-security-updates-end-october-12-2027.jpg
+  alt: "Windows 10 updates end Oct. 12: a calendar page reading Tuesday 12, October 2027 $30 one-time purchase"
+  title: "Windows 10 security updates, 2027"
+  caption: "Extended Security Updates run through Tuesday, October 12, 2027"
 summary:
   - "Microsoft's Windows 10 Extended Security Updates program ends on Tuesday, October 12, 2027."
   - "Microsoft lists a one-time purchase of $30, or the local currency equivalent, plus applicable tax."

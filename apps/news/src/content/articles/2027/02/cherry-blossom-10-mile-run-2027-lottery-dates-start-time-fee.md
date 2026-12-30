@@ -39,6 +39,20 @@ assets:
         - { cells: { item: "10 Mile entry fee", info: "$67 plus processing fee" }, src: 2, quote: "10 Mile - $67" }
         - { cells: { item: "Lottery window", info: "Dec. 14, 2026 to Jan. 5, 2027" }, src: 2, quote: "The Lottery will be open from 10 a.m. on December 14, 2026 through 11:59 p.m. on January 5, 2027." }
         - { cells: { item: "Results by email", info: "No later than Jan. 11, 2027" }, src: 2, quote: "Lottery results will be sent via email no later than Monday, January 11, 2027." }
+downloads:
+  - group: "Cherry Blossom 10 Miler 2027 printables"
+    title: "Cherry Blossom 10 Miler 2027: Start Times and Fee"
+    description: "Start times for Sunday, April 4, 2027, the $67 10 Mile fee and the lottery dates for the Cherry Blossom 10 Miler."
+    preview: ../../../../assets/news/cherry-blossom-10-miler-2027/cherry-blossom-10-miler-2027-race-facts.png
+    alt: "Printable Cherry Blossom 10 Miler 2027 sheet with race day, start times, entry fee and lottery dates"
+    pdf: "/news/downloads/cherry-blossom-10-miler-2027/cherry-blossom-10-miler-2027-race-facts.pdf"
+    png: "/news/downloads/cherry-blossom-10-miler-2027/cherry-blossom-10-miler-2027-race-facts.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/cherry-blossom-10-mile-run-2027-lottery-dates-start-time-fee/cherry-blossom-10-mile-run-2027-lottery-dates-start-time-fee.jpg
+  alt: "10 Miler Starts April 4 at 7:30: a calendar page reading Sunday 4, April 2027 10 Mile starts 7:30 a.m."
+  title: "Cherry Blossom 10 Miler"
+  caption: "Elite women start at 7:18 a.m. ET, the 10 Mile at 7:30 a.m. ET."
 summary:
   - "The Credit Union Cherry Blossom 10 Mile race day is Sunday, April 4, 2027."
   - "Elite women start at 7:18 a.m. ET and the 10 Mile starts at 7:30 a.m. ET."

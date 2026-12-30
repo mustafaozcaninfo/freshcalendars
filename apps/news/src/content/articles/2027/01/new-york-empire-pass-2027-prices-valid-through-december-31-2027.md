@@ -6,6 +6,20 @@ publishedAt: "2027-01-24T07:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["new york empire pass 2027", "empire pass 2027 price", "empire pass valid through", "new york state parks pass 2027"]
+downloads:
+  - group: "New York Empire Pass 2027 Sheet printables"
+    title: "New York Empire Pass 2027 Sheet"
+    description: "One-page New York Empire Pass 2027 sheet with season, multi-season and lifetime prices, ways to buy and lines for your pass."
+    preview: ../../../../assets/news/new-york-empire-pass-2027/new-york-empire-pass-2027-sheet.png
+    alt: "Printable New York Empire Pass 2027 sheet with pass prices, ways to buy and lines to write pass details"
+    pdf: "/news/downloads/new-york-empire-pass-2027/new-york-empire-pass-2027-sheet.pdf"
+    png: "/news/downloads/new-york-empire-pass-2027/new-york-empire-pass-2027-sheet.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/new-york-empire-pass-2027-prices-valid-through-december-31-2027/new-york-empire-pass-2027-prices-valid-through-december-31-2027.jpg
+  alt: "NY Empire Pass 2027: $80: tiles reading 2027 Season $80, 3 Season $205, 5 Season $320, Lifetime $750"
+  title: "New York State Parks, 2027"
+  caption: "Day-use vehicle entry, valid through Dec. 31, 2027."
 summary:
   - "The 2027 Season Empire Pass is $80 in the New York State Parks online store and is valid through Dec. 31, 2027."
   - "The store lists 3 seasons for $205, 5 seasons for $320 and a lifetime pass for $750."

@@ -6,6 +6,11 @@ publishedAt: "2027-01-31T18:10:00-05:00"
 authors: [jessica-hartwell]
 category: time-change
 keywords: ["israel clock change 2027", "israel summer time 2027", "israel clocks march 2027", "israel daylight saving time date"]
+hero:
+  src: ../../../../assets/news/israel-clocks-go-forward-march-26-2027/israel-clocks-go-forward-march-26-2027.jpg
+  alt: "Israel clocks jump March 26: a calendar page reading Friday 26, March 2027 UTC+2 to UTC+3"
+  title: "Israel summer time 2027"
+  caption: "Summer time returns on a Friday in 2027"
 summary:
   - "Israel's summer time returns on Friday, March 26, 2027, according to Jerusalem Local and Sada News Agency."
   - "Israel goes from Coordinated Universal Time (UTC) plus 2 hours to UTC plus 3 hours."

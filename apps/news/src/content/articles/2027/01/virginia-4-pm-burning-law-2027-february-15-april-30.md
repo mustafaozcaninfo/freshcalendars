@@ -40,6 +40,20 @@ assets:
         - { text: "The law does not apply to charcoal or gas-fired barbecue grills.", src: 1, quote: "This law does not apply to charcoal or gas-fired barbecue grills." }
         - { text: "A typical campfire is considered an open-air fire.", src: 1, quote: "For example, a typical campfire is considered an open-air fire." }
         - { text: "Open-air charcoal grills like those in a park setting are open-air fires.", src: 1, quote: "However, open-air charcoal grills like those found in a park setting are considered open-air fires" }
+downloads:
+  - group: "Virginia 4 PM Burning Law 2027 Rule Card printables"
+    title: "Virginia 4 PM Burning Law 2027 Rule Card"
+    description: "Virginia 4 PM Burning Law 2027 rule card: the 4 p.m. start, the 300 feet distance, grill and campfire rules, the fine and a burn log."
+    preview: ../../../../assets/news/virginia-burning-law-2027/virginia-4-pm-burning-law-2027-rule-card.png
+    alt: "Printable Virginia 4 PM burning law 2027 rule card with a blank burn log"
+    pdf: "/news/downloads/virginia-burning-law-2027/virginia-4-pm-burning-law-2027-rule-card.pdf"
+    png: "/news/downloads/virginia-burning-law-2027/virginia-4-pm-burning-law-2027-rule-card.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/virginia-4-pm-burning-law-2027-february-15-april-30/virginia-4-pm-burning-law-2027-february-15-april-30.jpg
+  alt: "No burning before 4 p.m.: tiles reading 4 p.m. Earliest start, 300 feet Distance from woods, $500 Maximum fine"
+  title: "Virginia burning law 2027"
+  caption: "Within 300 feet of woods, Feb. 15 to April 30, 2027"
 summary:
   - "Virginia's 4 PM Burning Law is in effect from February 15 through April 30 each year, so the 2027 season runs Monday, Feb. 15, to Friday, April 30."
   - "Open-air burning is banned before 4 p.m. if the fire is within 300 feet of the woods."

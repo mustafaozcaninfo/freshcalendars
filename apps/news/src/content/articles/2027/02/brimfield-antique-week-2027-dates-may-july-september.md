@@ -48,6 +48,11 @@ assets:
       note:
         - "Parking is cash only and between $10-$20."
         - "Most fields do not charge at the gate. Some larger shows charge $5-$10 (TBD)."
+hero:
+  src: ../../../../assets/news/brimfield-antique-week-2027-dates-may-july-september/brimfield-antique-week-2027-dates-may-july-september.jpg
+  alt: "Brimfield 2027: opens May 11: a timeline card with May 11 Tuesday to Sunday, July 13 Tuesday to Sunday, Sept. 7 Tuesday to Sunday"
+  title: "Brimfield Antique Week 2027"
+  caption: "Three shows, each Tuesday to Sunday: May, July and September."
 summary:
   - "The 2027 Brimfield shows run May 11 to 16, July 13 to 18 and Sept. 7 to 12, according to the organizer, Brimfield Antique Week."
   - "All three run from a Tuesday through a Sunday, six days each."

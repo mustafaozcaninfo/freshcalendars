@@ -33,6 +33,11 @@ assets:
       unconfirmed:
         - { label: "Launch time", why: "Not confirmed" }
         - { label: "Price", why: "Square Enix's April 2026 press release states none" }
+hero:
+  src: ../../../../assets/news/ffxiv-evercold-expansion-release-date-february-23-2027/ffxiv-evercold-expansion-release-date-february-23-2027.jpg
+  alt: "Evercold lands Feb. 23, 2027: a timeline card with Nov. 4 Pre-orders open, Feb. 19 Early access, Feb. 23 Full launch"
+  title: "Final Fantasy XIV, 2027"
+  caption: "Early access opens four days before the full launch."
 summary:
   - "Final Fantasy XIV: Evercold is scheduled to launch on Tuesday, Feb. 23, 2027, The Escapist and Gematsu reported."
   - "Early access begins Friday, Feb. 19, 2027, for players who pre-order; pre-orders start Wednesday, Nov. 4, 2026."

@@ -42,6 +42,11 @@ assets:
         - { text: "Window on the museum's page: Dec. 30, 2026 to April 28, 2027.", src: 1, quote: "Dec 30, 2026 to Apr 28, 2027" }
         - { text: "Tickets for Free Wednesdays are only available to Illinois residents.", src: 1, quote: "Tickets for Free Wednesdays are only available to Illinois residents." }
         - { text: "No special coupon, ticket or pass is required to enter on Free Admission Days.", src: 1, quote: "No special coupon, ticket, or pass is required to enter the Museum during Free Admission Days." }
+hero:
+  src: ../../../../assets/news/field-museum-illinois-free-wednesdays-2027-dates-residency/field-museum-illinois-free-wednesdays-2027-dates-residency.jpg
+  alt: "Field Museum free Wednesdays: tiles reading Window ends April 28, 2027, First 2027 listing Wed., Jan. 13, Jan. 13 hours, CST 9 a.m. to 5 p.m."
+  title: "Field Museum free Wednesdays 2027"
+  caption: "Illinois residents; the museum's window runs to April 28, 2027"
 summary:
   - "The Field Museum's Illinois Free Wednesdays page shows a window of Dec. 30, 2026 to April 28, 2027."
   - "The first 2027 listing on the page was Wednesday, Jan. 13, from 9 a.m. to 5 p.m. Central Standard Time."

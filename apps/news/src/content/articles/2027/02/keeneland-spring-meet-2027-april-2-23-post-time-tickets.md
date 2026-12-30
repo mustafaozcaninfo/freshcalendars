@@ -7,6 +7,20 @@ authors: [jessica-hartwell]
 category: sports
 keywords: ["keeneland spring meet 2027", "keeneland spring meet 2027 dates post time", "keeneland post time", "keeneland 2027 tickets"]
 dateline: "Lexington, Kentucky"
+downloads:
+  - group: "Keeneland Spring Meet 2027 Dates and Post Time PDF printables"
+    title: "Keeneland Spring Meet 2027 Dates and Post Time PDF"
+    description: "A free Keeneland Spring Meet 2027 sheet with the ticket sale date and the racing dates for each week of the April 2-23 meet."
+    preview: ../../../../assets/news/keeneland-spring-meet-2027/keeneland-spring-meet-2027-dates-post-time.png
+    alt: "Keeneland Spring Meet 2027 printable listing the ticket sale date and weekly racing dates with 1 p.m. post time"
+    pdf: "/news/downloads/keeneland-spring-meet-2027/keeneland-spring-meet-2027-dates-post-time.pdf"
+    png: "/news/downloads/keeneland-spring-meet-2027/keeneland-spring-meet-2027-dates-post-time.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/keeneland-spring-meet-2027-april-2-23-post-time-tickets/keeneland-spring-meet-2027-april-2-23-post-time-tickets.jpg
+  alt: "Keeneland: April 2-23, 2027: tiles reading First post 1 p.m. ET, Spring Meet April 2-23, Tickets on sale Feb. 17, No racing Mon. and Tue."
+  title: "Keeneland, Lexington, Kentucky"
+  caption: "Post time is 1 p.m. daily. Tickets go on sale Feb. 17."
 summary:
   - "Keeneland's 2027 Spring Meet runs April 2-23, opening and closing on a Friday."
   - "Post time is 1 p.m. daily, and there is no racing on Mondays or Tuesdays."

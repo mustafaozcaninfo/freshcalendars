@@ -6,6 +6,20 @@ publishedAt: "2027-01-24T08:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["BC statutory holidays 2027", "BC stat holidays 2027", "British Columbia statutory holidays 2027 dates", "Family Day 2027 BC"]
+downloads:
+  - group: "BC Statutory Holidays 2027 Calendar printables"
+    title: "BC Statutory Holidays 2027 Calendar"
+    description: "One-page 2027 calendar with British Columbia's 11 statutory holidays marked and listed, from New Year's Day to Christmas Day."
+    preview: ../../../../assets/news/bc-statutory-holidays-2027/bc-statutory-holidays-2027-calendar.png
+    alt: "2027 year calendar with the 11 British Columbia statutory holidays marked"
+    pdf: "/news/downloads/bc-statutory-holidays-2027/bc-statutory-holidays-2027-calendar.pdf"
+    png: "/news/downloads/bc-statutory-holidays-2027/bc-statutory-holidays-2027-calendar.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/bc-statutory-holidays-2027/bc-statutory-holidays-2027.jpg
+  alt: "BC stat holidays 2027: 11: a list card with Feb. 15 Family Day, Mar. 26 Good Friday, May 24 Victoria Day, Aug. 2 B.C. Day, Sept. 30 Truth and Reconciliation"
+  title: "BC stat holidays 2027"
+  caption: "Family Day is Monday, Feb. 15, 2027."
 summary:
   - "British Columbia's statutory holidays page lists 11 holidays for 2027, from New Year's Day on Friday, Jan. 1 to Christmas Day on Saturday, Dec. 25."
   - "Family Day is Monday, Feb. 15, B.C. Day is Monday, Aug. 2 and the National Day for Truth and Reconciliation is Thursday, Sept. 30."

@@ -6,6 +6,20 @@ publishedAt: "2027-02-10T14:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["little league world series 2027 dates", "little league world series 2027", "little league softball world series 2027", "little league world series williamsport 2027"]
+hero:
+  src: ../../../../assets/news/little-league-world-series-2027-dates-august-18-29-williamsport/little-league-world-series-2027-dates-august-18-29-williamsport.jpg
+  alt: "Little League Series: Aug. 18-29: a timeline card with Aug. 1 Softball, Greenville, Aug. 8 Junior League Baseball, Aug. 18 Baseball, Williamsport"
+  title: "Little League 2027, Aug. 18-29"
+  caption: "Softball opens Aug. 1. Baseball in Williamsport follows Aug. 18."
+downloads:
+  - group: "Little League World Series 2027 printables"
+    title: "Little League World Series 2027: Dates and Host Cities"
+    description: "Printable list of the seven 2027 Little League World Series tournaments with their August dates and host cities."
+    preview: ../../../../assets/news/little-league-world-series-2027/little-league-world-series-2027-dates-cities.png
+    alt: "Printable table of 2027 Little League World Series dates and host cities, from Williamsport to Greenville"
+    pdf: "/news/downloads/little-league-world-series-2027/little-league-world-series-2027-dates-cities.pdf"
+    png: "/news/downloads/little-league-world-series-2027/little-league-world-series-2027-dates-cities.png"
+    pages: 1
 summary:
   - "The 2027 Little League Baseball World Series is set for Aug. 18-29 in Williamsport, Pa., a Wednesday through a Sunday."
   - "The 2027 Little League Softball World Series is set for Aug. 1-8 in Greenville, N.C."

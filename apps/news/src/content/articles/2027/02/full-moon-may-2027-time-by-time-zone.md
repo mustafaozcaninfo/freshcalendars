@@ -6,6 +6,11 @@ publishedAt: "2027-02-05T18:10:00-05:00"
 authors: [jessica-hartwell]
 category: sky-events
 keywords: ["full moon may 2027 time", "full moon may 2027", "may 2027 full moon"]
+hero:
+  src: ../../../../assets/news/full-moon-may-2027-time-by-time-zone/full-moon-may-2027-time-by-time-zone.jpg
+  alt: "May full moon: 6:59 a.m. ET: a list card with 6:59 a.m. EDT Eastern, 5:59 a.m. CDT Central, 4:59 a.m. MDT Mountain, 3:59 a.m. PDT Pacific, 12:59 a.m. HST Hawaii"
+  title: "May full moon, 2027"
+  caption: "Thursday, May 20, from Eastern clocks to Hawaii."
 summary:
   - "The May 2027 full moon is on Thursday, May 20, at 10:59 Universal Time, according to the U.S. Naval Observatory."
   - "That is 6:59 a.m. in Eastern Time, 3:59 a.m. in Pacific time and 12:59 a.m. in Hawaii."

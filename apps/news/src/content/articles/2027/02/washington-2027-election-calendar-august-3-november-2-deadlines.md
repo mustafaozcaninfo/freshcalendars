@@ -6,6 +6,11 @@ publishedAt: "2027-02-09T10:10:00-05:00"
 authors: [christina-gerland]
 category: elections
 keywords: ["Washington 2027 election calendar", "Washington primary 2027", "Washington general election 2027", "Washington 2027 voter registration deadline", "Washington candidate filing week 2027"]
+hero:
+  src: ../../../../assets/news/washington-2027-election-calendar-august-3-november-2-deadlines/washington-2027-election-calendar-august-3-november-2-deadlines.jpg
+  alt: "Primary Aug. 3, general Nov. 2: a timeline card with May 3 Filing week opens, July 26 Register for primary, Aug. 3 Primary, Nov. 2 General election"
+  title: "Washington 2027 elections"
+  caption: "Online and mail registration closes 8 days before each election."
 summary:
   - "Washington's 2027 primary is Tuesday, Aug. 3, and the general election is Tuesday, Nov. 2."
   - "Candidate Filing Week opens Monday, May 3, and the final day to file is Friday, May 7."

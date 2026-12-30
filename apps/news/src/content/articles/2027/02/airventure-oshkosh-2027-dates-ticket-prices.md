@@ -36,6 +36,11 @@ assets:
         - { text: "Advance daily parking: $21.", src: 1, quote: "$21" }
       unconfirmed:
         - { label: "Price labels", why: "EAA's page lists two amounts together with no label" }
+hero:
+  src: ../../../../assets/news/airventure-oshkosh-2027-dates-ticket-prices/airventure-oshkosh-2027-dates-ticket-prices.jpg
+  alt: "AirVenture: July 26-Aug. 1: a calendar page reading Monday 26, July 2027 Runs through Aug. 1"
+  title: "AirVenture Oshkosh 2027"
+  caption: "Daily youth admission, ages 18 and under, is free."
 summary:
   - "EAA AirVenture Oshkosh 2027 runs seven days, from Monday, July 26, to Sunday, Aug. 1."
   - "Daily adult tickets are listed as $58 and $48 for EAA members and $86 and $76 for nonmembers, with no label on the two amounts."

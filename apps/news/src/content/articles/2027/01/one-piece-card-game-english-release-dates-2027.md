@@ -36,6 +36,20 @@ assets:
         - { date: "2027-04-23", title: "The Drawing of Your Dreams (PEB-01)", platforms: ["English"], note: "$7.99 per pack", src: 1, quote: "Release Date April 23, 2027" }
       unconfirmed:
         - { label: "Later 2027 set dates", why: "No date on the official products page" }
+downloads:
+  - group: "One Piece Card Game English Release Dates printables"
+    title: "One Piece Card Game English Release Dates, 2027"
+    description: "One Piece Card Game 2027 release tracker: EB-06 on Jan. 29, OP-19 on Mar. 5 and PEB-01 on Apr. 23, with tick boxes. Free to print."
+    preview: ../../../../assets/news/one-piece-card-game-2027/one-piece-card-game-english-release-dates-2027.png
+    alt: "Printable One Piece Card Game 2027 release tracker with three English booster dates and tick boxes"
+    pdf: "/news/downloads/one-piece-card-game-2027/one-piece-card-game-english-release-dates-2027.pdf"
+    png: "/news/downloads/one-piece-card-game-2027/one-piece-card-game-english-release-dates-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/one-piece-card-game-english-release-dates-2027/one-piece-card-game-english-release-dates-2027.jpg
+  alt: "EB-06 releases Jan. 29, 2027: a timeline card with Jan. 29 EB-06 East Blue, Mar. 5 OP-19 Come In, World, Apr. 23 PEB-01 premium booster"
+  title: "One Piece Card Game, 2027"
+  caption: "OP-19 follows on Mar. 5 and PEB-01 on Apr. 23."
 summary:
   - "East Blue (EB-06), an extra booster, is dated Friday, Jan. 29, 2027, at $4.99 per pack."
   - "Come In, World (OP-19) follows on Friday, Mar. 5, at $4.99 per pack."

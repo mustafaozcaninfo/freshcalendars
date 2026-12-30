@@ -6,6 +6,11 @@ publishedAt: "2027-02-12T08:10:00-05:00"
 authors: [jessica-hartwell]
 category: calendar-guides
 keywords: ["federal holidays 2028", "federal holidays 2028 list dates", "2028 federal holiday calendar", "OPM holidays 2028"]
+hero:
+  src: ../../../../assets/news/federal-holidays-2028-dates-weekdays-opm-list/federal-holidays-2028-dates-weekdays-opm-list.jpg
+  alt: "Federal Holidays 2028: a list card with Dec. 31, 2027 New Year's Day, Jan. 17 Martin Luther King Jr., July 4 Independence Day, Nov. 10 Veterans Day"
+  title: "Federal holidays 2028"
+  caption: "11 holidays, and the first day off comes on Dec. 31, 2027."
 summary:
   - "The Office of Personnel Management (OPM) lists 11 federal holidays for 2028, and the first, New Year's Day, is observed Friday, Dec. 31, 2027."
   - "Seven of the 11 dates are Mondays, two are Fridays, Independence Day is a Tuesday and Thanksgiving Day is a Thursday."

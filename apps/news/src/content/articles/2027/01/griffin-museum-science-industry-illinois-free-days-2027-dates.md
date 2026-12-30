@@ -41,6 +41,20 @@ assets:
         - { text: "February 2027: Feb. 1-4, Feb. 8-11, Feb. 16-18 and Feb. 22-25", src: 1, quote: "February 2027 | 1–4, 8–11, 16–18, 22–25" }
         - { text: "April 2027: April 18", src: 1, quote: "April 2027 | 18" }
         - { text: "June 2027: June 11 and June 18", src: 1, quote: "June 2027 | 11, 18" }
+downloads:
+  - group: "Museum of Science and Industry Free Days 2027 printables"
+    title: "Museum of Science and Industry Free Days 2027"
+    description: "One-page list of the 26 Illinois resident free days at the Museum of Science and Industry in 2027, with a visit plan to fill in."
+    preview: ../../../../assets/news/museum-science-industry-free-days-2027/museum-science-industry-free-days-2027-printable.png
+    alt: "Printable list of 2027 Illinois resident free days at the Museum of Science and Industry with a visit plan"
+    pdf: "/news/downloads/museum-science-industry-free-days-2027/museum-science-industry-free-days-2027-printable.pdf"
+    png: "/news/downloads/museum-science-industry-free-days-2027/museum-science-industry-free-days-2027-printable.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/griffin-museum-science-industry-illinois-free-days-2027-dates/griffin-museum-science-industry-illinois-free-days-2027-dates.jpg
+  alt: "26 free days for Illinois in 2027: tiles reading February 15 days, January 8 days, June 2 days, April 1 day"
+  title: "Illinois free days 2027"
+  caption: "Museum of Science and Industry dates, Jan. 11 to June 18"
 summary:
   - "The Griffin Museum of Science and Industry lists 26 free General Admission days for Illinois residents in 2027: 8 in January, 15 in February, 1 in April and 2 in June."
   - "Valid proof of Illinois residency is required."

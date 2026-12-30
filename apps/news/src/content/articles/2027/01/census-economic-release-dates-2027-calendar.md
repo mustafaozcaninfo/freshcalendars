@@ -50,6 +50,20 @@ assets:
         - { date: "2027-03-22", cells: { "Industry and business": "Quarterly financial report" }, src: 1, quote: "Quarterly Financial Report--Manufacturing, Mining, Wholesale Trade, and Selected Service Industries | March 22, 2027" }
         - { date: "2027-04-01", cells: { "Homes and building": "Construction spending" }, src: 1, quote: "Construction Spending (Construction Put in Place) | April 1, 2027" }
         - { date: "2027-04-08", cells: { "Sales and trade": "Monthly wholesale trade" }, src: 1, quote: "Monthly Wholesale Trade: Sales and Inventories | April 8, 2027" }
+downloads:
+  - group: "Census Economic Release Dates 2027 printables"
+    title: "Census Economic Release Dates 2027: Jan. 4 to April 8"
+    description: "One-page list of selected Census Bureau economic release dates from Jan. 4 to April 8, 2027, with weekdays and tick boxes."
+    preview: ../../../../assets/news/census-releases-2027/census-economic-release-dates-2027.png
+    alt: "Printable table of Census Bureau economic release dates from Jan. 4 to April 8, 2027"
+    pdf: "/news/downloads/census-releases-2027/census-economic-release-dates-2027.pdf"
+    png: "/news/downloads/census-releases-2027/census-economic-release-dates-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/census-economic-release-dates-2027-calendar/census-economic-release-dates-2027-calendar.jpg
+  alt: "Retail sales report: Feb. 17: a timeline card with Jan. 15 Retail sales, Feb. 17 Retail sales, Feb. 18 Housing starts, Feb. 25 Durable goods"
+  title: "Census releases 2027"
+  caption: "Census Bureau release dates for early 2027"
 summary:
   - "The Census Bureau lists the advance retail and food services sales report for Friday, Jan. 15, and Wednesday, Feb. 17, 2027."
   - "New residential construction, which covers building permits, housing starts and completions, is listed for Jan. 20 and Feb. 18."

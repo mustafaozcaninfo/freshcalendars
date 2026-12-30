@@ -6,6 +6,11 @@ publishedAt: "2027-02-08T12:10:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["Essence Festival 2027", "Essence Festival 2027 dates", "Essence Festival 2027 location", "Essence Fest Atlanta"]
+hero:
+  src: ../../../../assets/news/essence-festival-2027-atlanta-july-1-4-dates/essence-festival-2027-atlanta-july-1-4-dates.jpg
+  alt: "Essence Fest: Atlanta, July 1-4: tiles reading Dates July 1-4, City Atlanta, First day Thursday, July 1, Final day Sunday, July 4"
+  title: "Essence Festival 2027, Atlanta"
+  caption: "Four days, Thursday to Sunday, in 2027."
 summary:
   - "The first Atlanta edition of the Essence Festival of Culture is scheduled for July 1-4, 2027, gsmglobalnews.com and Kicks & Grips reported."
   - "The four days run from Thursday, July 1, to Sunday, July 4."

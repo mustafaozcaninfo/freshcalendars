@@ -6,6 +6,11 @@ publishedAt: "2027-02-09T09:10:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["the hundred 2027 dates", "the hundred 2027 final date", "the hundred 2027 semi-finals", "when is the hundred 2027"]
+hero:
+  src: ../../../../assets/news/the-hundred-2027-dates-semi-finals-final-august-29/the-hundred-2027-dates-semi-finals-final-august-29.jpg
+  alt: "The Hundred Final: Aug. 29, 2027: a timeline card with Aug. 3 Competition starts, Aug. 27 First semi-final, Aug. 28 Second semi-final, Aug. 29 Final"
+  title: "The Hundred 2027"
+  caption: "The competition starts Aug. 3, with semi-finals Aug. 27 and 28."
 summary:
   - "The Hundred runs from Tuesday, Aug. 3, to Sunday, Aug. 29, 2027, according to the England and Wales Cricket Board."
   - "The semi-finals are on Friday, Aug. 27, and Saturday, Aug. 28, ahead of the final on Sunday, Aug. 29."

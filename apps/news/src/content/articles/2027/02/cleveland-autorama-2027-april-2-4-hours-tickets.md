@@ -50,6 +50,20 @@ assets:
       unconfirmed:
         - { label: "Discount price for children 6-12", why: "Listed as not for sale at this time" }
         - { label: "Price asterisk", why: "The organizer page does not explain it" }
+downloads:
+  - group: "Cleveland Autorama 2027 Visit Planner printables"
+    title: "Cleveland Autorama 2027 Visit Planner"
+    description: "One-page planner for the 2027 Cleveland Autorama with the hours for all three days, listed ticket prices, tick boxes and write-in lines."
+    preview: ../../../../assets/news/cleveland-autorama-2027/cleveland-autorama-2027-visit-planner.png
+    alt: "Printable Cleveland Autorama 2027 visit planner with show hours for April 2, 3 and 4 and ticket prices"
+    pdf: "/news/downloads/cleveland-autorama-2027/cleveland-autorama-2027-visit-planner.pdf"
+    png: "/news/downloads/cleveland-autorama-2027/cleveland-autorama-2027-visit-planner.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/cleveland-autorama-2027-april-2-4-hours-tickets/cleveland-autorama-2027-april-2-4-hours-tickets.jpg
+  alt: "Cleveland Autorama: April 2-4: tiles reading Adult at the gate $28, Friday 11 a.m. to 8 p.m., Saturday 9 a.m. to 8 p.m., Sunday 9 a.m. to 5 p.m."
+  title: "Cleveland Autorama, April 2027"
+  caption: "Three days at the I-X Center, with adult gate admission at $28."
 summary:
   - "The 61st Cleveland Autorama runs Friday, April 2, through Sunday, April 4, 2027, at the I-X Center."
   - "Hours are 11 a.m. to 8 p.m. Friday, 9 a.m. to 8 p.m. Saturday and 9 a.m. to 5 p.m. Sunday."

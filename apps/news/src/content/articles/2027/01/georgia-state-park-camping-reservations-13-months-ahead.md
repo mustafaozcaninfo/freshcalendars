@@ -6,6 +6,11 @@ publishedAt: "2027-01-26T17:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["georgia state park camping reservations", "georgia state park camping reservations how far in advance", "georgia state parks campsite booking window"]
+hero:
+  src: ../../../../assets/news/georgia-state-park-camping-reservations-13-months-ahead/georgia-state-park-camping-reservations-13-months-ahead.jpg
+  alt: "Book 13 months ahead: tiles reading 13 months Booking window, 14 months Georgia residents, 4:00pm Same-day campsites"
+  title: "Georgia state park camping"
+  caption: "Georgia residents can book state parks up to 14 months ahead"
 summary:
   - "Georgia State Parks takes reservations up to 13 months in advance, and Georgia residents may book up to 14 months in advance."
   - "Campsites can be reserved until 4:00pm on the day of arrival."

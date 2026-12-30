@@ -38,6 +38,11 @@ assets:
         - { date: "2027-03-01", title: "Aston Martin Aramco AMR26 F1 Race Car", platforms: ["LEGO US shop"], note: "$29.99", src: "https://www.lego.com/en-us/categories/coming-soon?page=3", quote: "Coming soon on March 1, 2027" }
       unconfirmed:
         - { label: "Full March 2027 lineup", why: "Only the eight sets above are confirmed here" }
+hero:
+  src: ../../../../assets/news/lego-speed-champions-f1-march-1-2027-sets-prices/lego-speed-champions-f1-march-1-2027-sets-prices.jpg
+  alt: "LEGO F1 sets: March 1, $29.99: a calendar page reading Monday 1, March 2027 Eight sets, $29.99 each"
+  title: "LEGO Speed Champions F1, 2027"
+  caption: "Eight Speed Champions F1 cars listed on the LEGO US shop."
 summary:
   - "The LEGO US shop lists eight Speed Champions F1 Race Car sets for release on Monday, March 1, 2027."
   - "Each of the eight is priced at $29.99."

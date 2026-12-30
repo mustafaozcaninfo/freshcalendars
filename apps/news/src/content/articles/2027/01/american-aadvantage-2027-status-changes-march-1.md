@@ -33,6 +33,11 @@ assets:
       rows:
         - { date: "2027-03-01", cells: { "Status change": "New status requirements take effect", "Loyalty Points": "Platinum 80,000, Executive Platinum 225,000" }, src: 1, quote: "Status requirement changes take effect March 1, 2027." }
         - { date: "2027-05-04", cells: { "Status change": "AAdvantage Silverbird status arrives", "Loyalty Points": "Silverbird 10,000" }, src: 1, quote: "Coming May 4, 2027, members who earn 10,000 Loyalty Points will reach AAdvantage Silverbird℠ status" }
+hero:
+  src: ../../../../assets/news/american-aadvantage-2027-status-changes-march-1/american-aadvantage-2027-status-changes-march-1.jpg
+  alt: "Platinum needs 80,000 points: tiles reading Platinum 80,000, Executive Platinum 225,000, Silverbird from May 4 10,000"
+  title: "AAdvantage change, March 1, 2027"
+  caption: "New American Airlines requirements start March 1, 2027."
 summary:
   - "From Monday, March 1, 2027, AAdvantage Platinum takes 80,000 Loyalty Points, up from 75,000."
   - "Executive Platinum rises from 200,000 to 225,000 Loyalty Points on the same date."

@@ -6,6 +6,11 @@ publishedAt: "2027-02-05T07:10:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["Welcome to Rockville 2027 dates", "Welcome to Rockville 2027", "Welcome to Rockville 2027 tickets", "Welcome to Rockville 2027 lineup"]
+hero:
+  src: ../../../../assets/news/welcome-to-rockville-2027-dates-may-6-9-tickets-prices/welcome-to-rockville-2027-dates-may-6-9-tickets-prices.jpg
+  alt: "Rockville 2027: May 6-9: tiles reading Dates May 6-9, Artists 150+, Stages 5"
+  title: "Welcome to Rockville 2027"
+  caption: "Four days at Daytona International Speedway in Daytona Beach."
 summary:
   - "Welcome to Rockville 2027 runs Thursday, May 6 through Sunday, May 9 at Daytona International Speedway in Daytona Beach, Florida."
   - "The official site listed prices of $470, $890 and $2,400 with fees included when checked on Dec. 30, 2026."

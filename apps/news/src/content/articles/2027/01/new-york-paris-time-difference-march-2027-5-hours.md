@@ -6,6 +6,11 @@ publishedAt: "2027-01-30T11:10:00-05:00"
 authors: [jessica-hartwell]
 category: time-change
 keywords: ["new york to paris time difference march 2027", "Paris time difference from New York 2027", "what time is it in Paris from New York", "New York Paris 5 hours March 2027"]
+hero:
+  src: ../../../../assets/news/new-york-paris-time-difference-march-2027-5-hours/new-york-paris-time-difference-march-2027-5-hours.jpg
+  alt: "Paris 5 hours ahead from March 14: a timeline card with Before March 14 6 hours ahead, March 14 5 hours ahead, March 28 6 hours ahead"
+  title: "New York and Paris, 2027"
+  caption: "U.S. clocks move two weeks before Europe's do."
 summary:
   - "Paris is 5 hours ahead of New York from Sunday, March 14, through Saturday, March 27, 2027, by our computation from the U.S. and EU clock rules."
   - "U.S. clocks move on the second Sunday of March; European Union clocks move on the last Sunday of March, two weeks later in 2027."

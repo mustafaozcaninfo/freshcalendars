@@ -6,6 +6,20 @@ publishedAt: "2027-01-23T15:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["Newfoundland and Labrador paid holidays 2027", "Newfoundland holidays 2027", "St. Patrick's Day holiday 2027", "Orangeman's Day 2027"]
+downloads:
+  - group: "Newfoundland and Labrador Paid Holidays 2027 printables"
+    title: "Newfoundland and Labrador Paid Holidays 2027"
+    description: "A 2027 year calendar with the 14 Newfoundland and Labrador government paid holidays marked, with week numbers."
+    preview: ../../../../assets/news/newfoundland-and-labrador-holidays-2027/newfoundland-and-labrador-paid-holidays-2027-calendar.png
+    alt: "Newfoundland and Labrador paid holidays 2027 printable year calendar with 14 marked days"
+    pdf: "/news/downloads/newfoundland-and-labrador-holidays-2027/newfoundland-and-labrador-paid-holidays-2027-calendar.pdf"
+    png: "/news/downloads/newfoundland-and-labrador-holidays-2027/newfoundland-and-labrador-paid-holidays-2027-calendar.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/newfoundland-and-labrador-paid-holidays-2027/newfoundland-and-labrador-paid-holidays-2027.jpg
+  alt: "14 paid holiday dates for 2027: a list card with March 15 St. Patrick's Day, April 26 St. George's Day, June 21 June Holiday, July 12 Orangeman's Day"
+  title: "Newfoundland and Labrador 2027"
+  caption: "St. Patrick's Day is Monday, March 15, 2027."
 summary:
   - "The provincial Treasury Board Secretariat lists 14 paid holidays for 2027, from New Year's Day on Friday, Jan. 1, to Boxing Day on Tuesday, Dec. 28."
   - "St. Patrick's Day is Monday, March 15, St. George's Day is Monday, April 26, and Orangeman's Day is Monday, July 12."

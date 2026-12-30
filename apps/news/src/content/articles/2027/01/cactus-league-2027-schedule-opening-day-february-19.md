@@ -6,6 +6,20 @@ publishedAt: "2027-01-25T13:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["cactus league 2027 schedule", "cactus league opening day 2027", "2027 cactus league spring training"]
+downloads:
+  - group: "Cactus League 2027 Opening Day Games printables"
+    title: "Cactus League 2027 Opening Day Games"
+    description: "A one-page table of the eight Cactus League games on Friday, Feb. 19, 2027, with matchups, start times and parks."
+    preview: ../../../../assets/news/cactus-league-2027/cactus-league-2027-opening-day-games.png
+    alt: "Table of the eight Cactus League 2027 Opening Day games with start times and ballparks"
+    pdf: "/news/downloads/cactus-league-2027/cactus-league-2027-opening-day-games.pdf"
+    png: "/news/downloads/cactus-league-2027/cactus-league-2027-opening-day-games.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/cactus-league-2027-schedule-opening-day-february-19/cactus-league-2027-schedule-opening-day-february-19.jpg
+  alt: "Cactus League Opens Feb. 19: tiles reading Opening Day Fri., Feb. 19, Games 229, MLB teams 15, Stadiums 10"
+  title: "Cactus League 2027"
+  caption: "Spring training 2027: the league's schedule by the numbers."
 summary:
   - "Cactus League Opening Day is Friday, Feb. 19, 2027, according to the league's website."
   - "The league counts 229 games in February and March 2027, with 15 MLB teams at 10 stadiums."

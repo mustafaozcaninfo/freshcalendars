@@ -30,6 +30,20 @@ assets:
       releases:
         - { date: "2027-03-30", title: "Grenade", platforms: ["Hardcover", "Large print", "Audiobook"], note: "Hardcover 336 pages, large print 538 pages, audiobook 9 hours", src: "https://www.penguinrandomhouse.com/books/735554/grenade-by-coco-mellors/", quote: "Available on Mar 30, 2027 | 336 Pages" }
         - { date: "2027-04-20", title: "Grenade", platforms: ["Ebook"], note: "Ebook 336 pages", src: "https://www.penguinrandomhouse.com/books/735554/grenade-by-coco-mellors/", quote: "Available on Apr 20, 2027 | 336 Pages" }
+downloads:
+  - group: "Grenade by Coco Mellors printables"
+    title: "Grenade by Coco Mellors: 2027 Release Dates by Format"
+    description: "One-page tracker of the 2027 release dates for Grenade by Coco Mellors in four formats, with tick boxes. Free to print."
+    preview: ../../../../assets/news/books-2027/grenade-release-dates-2027.png
+    alt: "Printable tracker of Grenade by Coco Mellors 2027 release dates for hardcover, large print, audiobook and ebook"
+    pdf: "/news/downloads/books-2027/grenade-release-dates-2027.pdf"
+    png: "/news/downloads/books-2027/grenade-release-dates-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/grenade-coco-mellors-release-date-march-30-2027/grenade-coco-mellors-release-date-march-30-2027.jpg
+  alt: "Grenade arrives March 30, 2027: a calendar page reading Tuesday 30, March 2027 Hardcover $32.00"
+  title: "Grenade by Coco Mellors"
+  caption: "Coco Mellors' book, with the ebook following on April 20, 2027."
 summary:
   - "Penguin Random House lists the hardcover of \"Grenade\" for Tuesday, March 30, 2027, at $32.00 from Ballantine Books."
   - "Large print ($34.00, 538 pages) and the 9-hour audiobook share the March 30 date."

@@ -6,6 +6,20 @@ publishedAt: "2027-01-23T11:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["Georgia SNAP benefit dates 2027", "Georgia SNAP schedule by client ID", "Georgia SNAP deposit dates", "Georgia EBT dates 2027"]
+downloads:
+  - group: "Georgia SNAP Benefit Dates 2027 by Client ID printables"
+    title: "Georgia SNAP Benefit Dates 2027 by Client ID"
+    description: "Georgia SNAP posting days by the last two digits of the client ID, with weekdays for February to May 2027."
+    preview: ../../../../assets/news/snap-2027/georgia-snap-benefit-dates-2027.png
+    alt: "Printable table of Georgia SNAP benefit dates 2027 by client ID digits"
+    pdf: "/news/downloads/snap-2027/georgia-snap-benefit-dates-2027.pdf"
+    png: "/news/downloads/snap-2027/georgia-snap-benefit-dates-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/georgia-snap-benefit-dates-2027-client-id-calendar/georgia-snap-benefit-dates-2027-client-id-calendar.jpg
+  alt: "Georgia SNAP: 5th to 23rd: a list card with 00-09 5th of the month, 10-19 7th of the month, 20-29 9th of the month, 30-39 11th of the month"
+  title: "Georgia SNAP 2027"
+  caption: "The head of household's client ID sets the day."
 summary:
   - "Ongoing monthly Supplemental Nutrition Assistance Program (SNAP) benefits in Georgia post from the 5th to the 23rd, according to the Georgia Department of Human Services."
   - "The last two digits of the head of household's client ID number set the day."

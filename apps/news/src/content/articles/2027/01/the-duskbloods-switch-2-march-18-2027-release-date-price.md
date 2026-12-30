@@ -36,6 +36,20 @@ assets:
       unconfirmed:
         - { label: "Edition prices", why: "Reported by VideoGamer, not confirmed on a Nintendo page" }
         - { label: "Amiibo release day", why: "An exact date is still to come" }
+downloads:
+  - group: "The Duskbloods Release Date Tracker printables"
+    title: "The Duskbloods Release Date Tracker, 2027"
+    description: "Tick off The Duskbloods on March 18, 2027, the Limited Edition Switch 2 the same day and the Pteromus amiibo still awaiting a date."
+    preview: ../../../../assets/news/the-duskbloods-2027/the-duskbloods-release-tracker-2027.png
+    alt: "Printable The Duskbloods release tracker with the March 18, 2027 date and boxes for preorder and got it"
+    pdf: "/news/downloads/the-duskbloods-2027/the-duskbloods-release-tracker-2027.pdf"
+    png: "/news/downloads/the-duskbloods-2027/the-duskbloods-release-tracker-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/the-duskbloods-switch-2-march-18-2027-release-date-price/the-duskbloods-switch-2-march-18-2027-release-date-price.jpg
+  alt: "The Duskbloods: March 18: a calendar page reading Thursday 18, March 2027 Nintendo Switch 2"
+  title: "The Duskbloods, March 2027"
+  caption: "FromSoftware's game is coming only to Nintendo Switch 2"
 summary:
   - "The Duskbloods, from FromSoftware, is coming exclusively to Nintendo Switch 2 on Thursday, March 18, 2027, per Nintendo of America."
   - "VideoGamer reported $69.99 for the standard edition, $79.99 for Digital Deluxe and $189.99 for the Collector's Edition; these prices are not confirmed."

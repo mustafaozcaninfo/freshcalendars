@@ -6,6 +6,11 @@ publishedAt: "2027-01-28T10:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["montana homestead application deadline 2027", "montana homestead tax rate 2027", "montana homestead reduced rate", "montana principal residence application"]
+hero:
+  src: ../../../../assets/news/montana-homestead-reduced-rate-deadline-march-1-2027/montana-homestead-reduced-rate-deadline-march-1-2027.jpg
+  alt: "Montana homestead: March 1: a timeline card with May 4, 2026 Applications opened, March 1, 2027 Application deadline"
+  title: "Montana homestead, 2027"
+  caption: "Apply by March 1, 2027, to get the reduced rate for 2027."
 summary:
   - "Monday, March 1, 2027 is the date to submit the 2027 application and receive the reduced rate for 2027."
   - "Applications for the 2027 tax year opened on Monday, May 4, 2026."

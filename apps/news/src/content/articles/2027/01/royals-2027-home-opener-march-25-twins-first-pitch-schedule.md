@@ -6,6 +6,20 @@ publishedAt: "2027-01-31T16:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["royals 2027 home opener time", "royals 2027 schedule first homestand", "royals home opener 2027", "royals vs twins march 25 2027"]
+downloads:
+  - group: "Royals 2027 First Homestand Schedule printables"
+    title: "Royals 2027 First Homestand Schedule"
+    description: "The Royals' first 2027 homestand: six dates, opponents and first-pitch times at Kauffman Stadium, March 25 to 31."
+    preview: ../../../../assets/news/royals-home-opener-2027/royals-2027-first-homestand-schedule.png
+    alt: "Printable Royals 2027 first homestand schedule from the March 25 home opener to March 31"
+    pdf: "/news/downloads/royals-home-opener-2027/royals-2027-first-homestand-schedule.pdf"
+    png: "/news/downloads/royals-home-opener-2027/royals-2027-first-homestand-schedule.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/royals-2027-home-opener-march-25-twins-first-pitch-schedule/royals-2027-home-opener-march-25-twins-first-pitch-schedule.jpg
+  alt: "Royals open March 25: a calendar page reading Thursday 25, March 2027 First pitch 3:10 p.m. CT"
+  title: "Royals 2027"
+  caption: "Home opener vs the Twins on Thursday at 3:10 p.m. CT."
 summary:
   - "The Kansas City Royals' 2027 home opener is Thursday, March 25, against the Minnesota Twins at Kauffman Stadium, with a 3:10 p.m. CT first pitch."
   - "The first homestand has six games from March 25 through March 31: three against the Twins and three against the Chicago White Sox."

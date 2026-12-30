@@ -6,6 +6,11 @@ publishedAt: "2027-02-07T18:10:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["royal highland show 2027 dates tickets price", "royal highland show 2027", "royal highland show 2027 dates"]
+hero:
+  src: ../../../../assets/news/royal-highland-show-2027-dates-ticket-prices/royal-highland-show-2027-dates-ticket-prices.jpg
+  alt: "Highland Show: June 17-20: tiles reading Show dates June 17-20, Day ticket £37.00, Doors open 9:00am, Venue Ingliston"
+  title: "Royal Highland Show 2027"
+  caption: "Day tickets listed at £37.00, with doors open at 9:00am."
 summary:
   - "The Royal Highland Show runs from Thursday, June 17 to Sunday, June 20, 2027, the organiser says."
   - "The venue is the Royal Highland Centre, Ingliston, Edinburgh, EH28 8NB."

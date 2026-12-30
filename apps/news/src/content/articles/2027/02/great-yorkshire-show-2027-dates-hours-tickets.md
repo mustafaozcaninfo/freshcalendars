@@ -6,6 +6,11 @@ publishedAt: "2027-02-08T17:10:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["great yorkshire show 2027 dates hours tickets", "great yorkshire show 2027", "great yorkshire show 2027 dates"]
+hero:
+  src: ../../../../assets/news/great-yorkshire-show-2027-dates-hours-tickets/great-yorkshire-show-2027-dates-hours-tickets.jpg
+  alt: "Yorkshire Show: July 13-16: tiles reading Show dates July 13-16, Daily hours 7.45am to 6pm, Venue Harrogate, Visitors in 2026 150,000"
+  title: "Great Yorkshire Show 2027"
+  caption: "Four days in Harrogate, 7.45am to 6pm each day."
 summary:
   - "The Great Yorkshire Show runs from Tuesday, July 13 to Friday, July 16, 2027, the organiser says."
   - "Opening hours are 7.45am to 6pm on each of the four days."

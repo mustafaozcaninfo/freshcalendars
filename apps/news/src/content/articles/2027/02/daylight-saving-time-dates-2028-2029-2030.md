@@ -6,6 +6,11 @@ publishedAt: "2027-02-12T10:10:00-05:00"
 authors: [jessica-hartwell]
 category: calendar-guides
 keywords: ["daylight saving time 2028", "daylight saving time 2029", "daylight saving time 2030", "daylight saving time dates", "clock change 2028"]
+hero:
+  src: ../../../../assets/news/daylight-saving-time-dates-2028-2029-2030/daylight-saving-time-dates-2028-2029-2030.jpg
+  alt: "Clocks change March 12 in 2028: tiles reading 2028 March 12 to Nov. 5, 2029 March 11 to Nov. 4, 2030 March 10 to Nov. 3"
+  title: "Daylight saving 2028 to 2030"
+  caption: "Start and end Sundays for 2028, 2029 and 2030."
 summary:
   - "Daylight saving time runs from Sunday, March 12 to Sunday, Nov. 5, 2028, computed from the rule published by the National Institute of Standards and Technology (NIST)."
   - "The 2029 dates are March 11 and Nov. 4. The 2030 dates are March 10 and Nov. 3."

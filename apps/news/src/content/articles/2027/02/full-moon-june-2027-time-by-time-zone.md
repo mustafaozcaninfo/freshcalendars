@@ -6,6 +6,11 @@ publishedAt: "2027-02-07T19:10:00-05:00"
 authors: [jessica-hartwell]
 category: sky-events
 keywords: ["full moon june 2027 time", "full moon june 2027", "june 2027 full moon"]
+hero:
+  src: ../../../../assets/news/full-moon-june-2027-time-by-time-zone/full-moon-june-2027-time-by-time-zone.jpg
+  alt: "June full moon: 8:44 p.m. ET: a list card with 8:44 p.m. EDT Eastern, 7:44 p.m. CDT Central, 6:44 p.m. MDT Mountain, 5:44 p.m. PDT Pacific, 2:44 p.m. HST Hawaii"
+  title: "June full moon, 2027"
+  caption: "Friday, June 18, from Eastern clocks to Hawaii."
 summary:
   - "The June 2027 full moon is on Friday evening, June 18, in U.S. time zones from Eastern to Hawaii."
   - "The U.S. Naval Observatory lists it at 00:44 Universal Time on June 19, which is 8:44 p.m. Eastern Daylight Time on June 18."

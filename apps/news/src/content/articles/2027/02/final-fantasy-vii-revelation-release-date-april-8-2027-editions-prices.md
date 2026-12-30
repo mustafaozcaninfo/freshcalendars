@@ -34,6 +34,20 @@ assets:
       unconfirmed:
         - { label: "Premium Edition prices", why: "not confirmed" }
         - { label: "Story DLC dates", why: "no exact day announced" }
+downloads:
+  - group: "Final Fantasy VII Revelation Release Date printables"
+    title: "Final Fantasy VII Revelation Release Date, April 8, 2027"
+    description: "A printable Final Fantasy VII Revelation sheet with the April 8, 2027 release date, platforms and starting price."
+    preview: ../../../../assets/news/video-games-2027/final-fantasy-vii-revelation-release-date-2027.png
+    alt: "A printable Final Fantasy VII Revelation release sheet showing April 8, 2027, three platforms and a $69.99 starting price"
+    pdf: "/news/downloads/video-games-2027/final-fantasy-vii-revelation-release-date-2027.pdf"
+    png: "/news/downloads/video-games-2027/final-fantasy-vii-revelation-release-date-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/final-fantasy-vii-revelation-release-date-april-8-2027-editions-prices/final-fantasy-vii-revelation-release-date-april-8-2027-editions-prices.jpg
+  alt: "Revelation: April 8, 2027: a calendar page reading Thursday 8, April 2027 From $69.99"
+  title: "Final Fantasy VII Revelation"
+  caption: "Square Enix's e-Store lists a starting price of $69.99."
 summary:
   - "Final Fantasy VII Revelation releases Thursday, April 8, 2027, according to Square Enix's US e-Store and PlayStation Blog."
   - "The e-Store lists PS5, Xbox Series X|S and Nintendo Switch 2, with prices from $69.99."

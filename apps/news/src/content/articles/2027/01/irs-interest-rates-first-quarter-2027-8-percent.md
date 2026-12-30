@@ -52,6 +52,20 @@ assets:
         - cells: { kind: "Internal Revenue Code (IRC) 6603 deposit (federal short-term rate)", rate: "5%" }
           src: 1
           quote: "Internal Revenue Code (IRC) 6603 deposit (federal short-term rate) 5%"
+downloads:
+  - group: "IRS Interest Rates printables"
+    title: "IRS Interest Rates, First Quarter 2027"
+    description: "One-page table of the six IRS interest rates for the first quarter of 2027, for individuals, corporations and deposits."
+    preview: ../../../../assets/news/irs-interest-rates-2027/irs-interest-rates-q1-2027.png
+    alt: "Printable table of the six IRS interest rates for the first quarter of 2027"
+    pdf: "/news/downloads/irs-interest-rates-2027/irs-interest-rates-q1-2027.pdf"
+    png: "/news/downloads/irs-interest-rates-2027/irs-interest-rates-q1-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/irs-interest-rates-first-quarter-2027-8-percent/irs-interest-rates-first-quarter-2027-8-percent.jpg
+  alt: "IRS Rate: 8% for Q1 2027: a list card with 8% Individual overpayment, 8% Underpayments, 7% Corporate overpayment, 10% Large corporate (LCU)"
+  title: "IRS interest rates, Q1 2027"
+  caption: "Individual underpayments and overpayments, Jan. 1 to March 31."
 summary:
   - "The IRS lists 8% for individual overpayments and for underpayments in the first quarter of 2027."
   - "Corporate overpayments earn 7%, and large corporate underpayments are charged 10%."

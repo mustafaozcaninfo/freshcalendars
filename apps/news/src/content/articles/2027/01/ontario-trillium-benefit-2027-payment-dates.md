@@ -47,6 +47,28 @@ assets:
         - { date: "2027-12-10", cells: { Month: "December", Timing: "On the 10th" }, src: 1, quote: "December 10, 2027" }
       unconfirmed:
         - { label: "The $500 threshold after June 2027", why: "Not confirmed for the 2027-28 benefit year" }
+downloads:
+  - group: "Ontario Trillium Benefit Payment Dates 2027 printables"
+    title: "Ontario Trillium Benefit Payment Dates 2027"
+    description: "One page with all 12 Ontario Trillium Benefit payment dates of 2027, the dates that move off a weekend and the June 10 lump-sum date."
+    preview: ../../../../assets/news/ontario-trillium-benefit-2027/ontario-trillium-benefit-payment-dates-2027.png
+    alt: "Printable table of the 12 Ontario Trillium Benefit payment dates in 2027 with tick boxes"
+    pdf: "/news/downloads/ontario-trillium-benefit-2027/ontario-trillium-benefit-payment-dates-2027.pdf"
+    png: "/news/downloads/ontario-trillium-benefit-2027/ontario-trillium-benefit-payment-dates-2027.png"
+    pages: 1
+  - group: "Ontario Trillium Benefit Payment Dates 2027 printables"
+    title: "Ontario Trillium Benefit Payment Dates 2027 (A4)"
+    description: "One page with all 12 Ontario Trillium Benefit payment dates of 2027, the dates that move off a weekend and the June 10 lump-sum date. A4 paper."
+    preview: ../../../../assets/news/ontario-trillium-benefit-2027/ontario-trillium-benefit-payment-dates-2027-a4.png
+    alt: "Printable table of the 12 Ontario Trillium Benefit payment dates in 2027 with tick boxes, A4"
+    pdf: "/news/downloads/ontario-trillium-benefit-2027/ontario-trillium-benefit-payment-dates-2027-a4.pdf"
+    png: "/news/downloads/ontario-trillium-benefit-2027/ontario-trillium-benefit-payment-dates-2027-a4.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/ontario-trillium-benefit-2027-payment-dates/ontario-trillium-benefit-2027-payment-dates.jpg
+  alt: "Trillium pays Feb. 10, 2027: a timeline card with Feb. 10 Wednesday, March 10 Wednesday, April 9 Friday, before the 10th, June 10 Lump-sum date"
+  title: "Ontario Trillium Benefit 2027"
+  caption: "Ontario Trillium Benefit dates on the Government of Canada calendar"
 summary:
   - "The Government of Canada calendar lists Ontario Trillium Benefit payments on Feb. 10 and March 10, 2027, both Wednesdays."
   - "Four of the 12 dates in 2027 fall before the 10th: Jan. 8, April 9, July 9 and Oct. 8."

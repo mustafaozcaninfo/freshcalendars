@@ -6,6 +6,20 @@ publishedAt: "2027-02-02T07:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["staar 2027 testing dates", "texas staar 2027 testing calendar", "staar test dates 2027", "staar eoc 2027"]
+downloads:
+  - group: "STAAR 2027 Testing Dates by Subject printables"
+    title: "STAAR 2027 Testing Dates by Subject"
+    description: "STAAR 2027 testing windows by subject, with the summer end-of-course and STAAR Alternate 2 dates, on a printable page."
+    preview: ../../../../assets/news/texas-staar-2027/texas-staar-2027-testing-dates.png
+    alt: "Printable table of STAAR 2027 testing dates by subject with each window and last make-up day"
+    pdf: "/news/downloads/texas-staar-2027/texas-staar-2027-testing-dates.pdf"
+    png: "/news/downloads/texas-staar-2027/texas-staar-2027-testing-dates.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/texas-staar-2027-testing-windows-grades-3-8-eoc/texas-staar-2027-testing-windows-grades-3-8-eoc.jpg
+  alt: "STAAR 2027: April 5 to April 30: a timeline card with April 5 Reading window opens, April 12 Science window opens, April 19 Math window opens"
+  title: "Texas STAAR, spring 2027"
+  caption: "Three spring windows, each closing on a Friday."
 summary:
   - "Grades 3-8 reading language arts, English I and English II have the Monday, April 5 to Friday, April 16, 2027 window."
   - "Science, social studies, Biology and U.S. History run April 12 to April 23; math and Algebra I run April 19 to April 30."

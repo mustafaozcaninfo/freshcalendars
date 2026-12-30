@@ -51,6 +51,28 @@ assets:
       note:
         - "Payments may take a few days to arrive."
         - "Posted cheques: wait 5 to 10 business days before contacting the program."
+downloads:
+  - group: "Canada Disability Benefit Payment Dates 2027 printables"
+    title: "Canada Disability Benefit Payment Dates 2027"
+    description: "Printable table of the 12 Canada Disability Benefit payment dates in 2027, with the days between payments."
+    preview: ../../../../assets/news/canada-disability-benefit-2027/canada-disability-benefit-payment-dates-2027.png
+    alt: "Printable table of the 12 Canada Disability Benefit payment dates of 2027, each a Thursday"
+    pdf: "/news/downloads/canada-disability-benefit-2027/canada-disability-benefit-payment-dates-2027.pdf"
+    png: "/news/downloads/canada-disability-benefit-2027/canada-disability-benefit-payment-dates-2027.png"
+    pages: 1
+  - group: "Canada Disability Benefit Payment Dates 2027 printables"
+    title: "Canada Disability Benefit Payment Dates 2027 (A4)"
+    description: "Printable table of the 12 Canada Disability Benefit payment dates in 2027, with the days between payments. A4 paper."
+    preview: ../../../../assets/news/canada-disability-benefit-2027/canada-disability-benefit-payment-dates-2027-a4.png
+    alt: "Printable table of the 12 Canada Disability Benefit payment dates of 2027, each a Thursday, A4"
+    pdf: "/news/downloads/canada-disability-benefit-2027/canada-disability-benefit-payment-dates-2027-a4.pdf"
+    png: "/news/downloads/canada-disability-benefit-2027/canada-disability-benefit-payment-dates-2027-a4.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/canada-disability-benefit-2027-payment-dates/canada-disability-benefit-2027-payment-dates.jpg
+  alt: "First 2027 payment: Jan. 21: tiles reading First payment Jan. 21, Last payment Dec. 16, Payments in 2027 12"
+  title: "Canada Disability Benefit 2027"
+  caption: "Sent on the 3rd Thursday of each month, 12 times in 2027."
 summary:
   - "The Canada Disability Benefit has 12 payment dates in 2027, from Thursday, Jan. 21 to Thursday, Dec. 16."
   - "Payments are sent on the 3rd Thursday of each month, by direct deposit or cheque."

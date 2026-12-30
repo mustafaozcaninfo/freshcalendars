@@ -7,6 +7,20 @@ authors: [aaron-kessler]
 category: school-calendars
 keywords: ["fresno unified calendar 2027-28", "fresno unified first day of school 2027", "fresno unified winter break 2027", "fresno unified spring break 2028"]
 dateline: "Fresno, Calif."
+downloads:
+  - group: "Fresno Unified Calendar 2027-28 printables"
+    title: "Fresno Unified Calendar 2027-28: Key Dates"
+    description: "Fresno Unified 2027-28 first day, breaks, holidays, report period ends and last day on a printable page."
+    preview: ../../../../assets/news/fresno-unified-2027-28/fresno-unified-calendar-2027-28-key-dates.png
+    alt: "Fresno Unified 2027-28 printable table of key school dates from the first day to the last day"
+    pdf: "/news/downloads/fresno-unified-2027-28/fresno-unified-calendar-2027-28-key-dates.pdf"
+    png: "/news/downloads/fresno-unified-2027-28/fresno-unified-calendar-2027-28-key-dates.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/fresno-unified-calendar-2027-28-first-day-august-16/fresno-unified-calendar-2027-28-first-day-august-16.jpg
+  alt: "School starts Aug. 16: a calendar page reading Monday 16, August 2027 Last day June 9, 2028"
+  title: "Fresno Unified 2027-28"
+  caption: "Fresno Unified 2027-28 runs to June 9, 2028"
 summary:
   - "Fresno Unified School District starts school on Monday, Aug. 16, 2027, and ends it on Friday, June 9, 2028."
   - "Winter break runs Dec. 20, 2027 to Jan. 7, 2028, and spring break is April 10-17, 2028."

@@ -48,6 +48,20 @@ assets:
       unconfirmed:
         - { label: "Carnival hours", why: "Not yet announced" }
         - { label: "Gate hours", why: "Not announced" }
+downloads:
+  - group: "Illinois State Fair 2027 Visit Planner printables"
+    title: "Illinois State Fair 2027 Visit Planner, Aug. 12-22"
+    description: "All 11 dates of the Aug. 12-22, 2027 Illinois State Fair grouped by weekday, with tick boxes, posted prices and Sky Glide hours."
+    preview: ../../../../assets/news/illinois-state-fair-2027/illinois-state-fair-2027-visit-planner.png
+    alt: "Printable Illinois State Fair 2027 planner with tick boxes for Aug. 12 to 22 by weekday, posted prices and Sky Glide hours"
+    pdf: "/news/downloads/illinois-state-fair-2027/illinois-state-fair-2027-visit-planner.pdf"
+    png: "/news/downloads/illinois-state-fair-2027/illinois-state-fair-2027-visit-planner.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/illinois-state-fair-2027-aug-12-22-dates-prices/illinois-state-fair-2027-aug-12-22-dates-prices.jpg
+  alt: "Illinois State Fair: Aug. 12-22: a list card with $45 / 11 Tickets Fair Admission, $30 Senior Bundle, Free Kids 12 & under"
+  title: "Illinois State Fair 2027"
+  caption: "Thursday, Aug. 12, to Sunday, Aug. 22, 2027, in Springfield."
 summary:
   - "The 2027 Illinois State Fair in Springfield runs 11 days, from Thursday, Aug. 12, through Sunday, Aug. 22."
   - "The fair's ticket page lists Fair Admission as \"$45 / 11 Tickets\" and a Senior Bundle at $30."

@@ -6,6 +6,20 @@ publishedAt: "2027-01-24T17:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["montana state park fees 2027", "montana nonresident state park pass", "montana state park camping reservation fee", "montana 7-day nonresident pass"]
+downloads:
+  - group: "Montana State Parks 2027 Trip Cost Planner printables"
+    title: "Montana State Parks 2027 Trip Cost Planner"
+    description: "Printable Montana state parks 2027 trip planner with nonresident pass prices and the campsite reservation fee."
+    preview: ../../../../assets/news/montana-state-parks-2027/montana-state-park-trip-planner-2027.png
+    alt: "Printable Montana state parks 2027 trip cost planner with blank rows and nonresident pass prices"
+    pdf: "/news/downloads/montana-state-parks-2027/montana-state-park-trip-planner-2027.pdf"
+    png: "/news/downloads/montana-state-parks-2027/montana-state-park-trip-planner-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/montana-state-park-fees-january-1-2027/montana-state-park-fees-january-1-2027.jpg
+  alt: "Montana park fees for 2027: a list card with $70 12-month nonresident, $50 7-day nonresident, $10 Campsite reservation"
+  title: "Montana state parks, 2027 fees"
+  caption: "Nonresident passes and the campsite reservation fee."
 summary:
   - "Montana Fish, Wildlife & Parks lists camping and day-use fees effective Friday, Jan. 1, 2027."
   - "A 12-month Nonresident Pass is $70 per vehicle; a 7-Day Nonresident Entrance Pass is $50."

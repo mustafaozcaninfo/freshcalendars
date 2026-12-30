@@ -48,6 +48,11 @@ assets:
       unconfirmed:
         - { label: "2027 prices", why: "The posted price table has no year" }
         - { label: "Age groups for each price", why: "Column names are not confirmed" }
+hero:
+  src: ../../../../assets/news/dallas-blooms-2027-dates-admission-prices/dallas-blooms-2027-dates-admission-prices.jpg
+  alt: "Dallas Blooms: Feb. 20 to April 4: tiles reading Season 2027 Feb. 20 to April 4, Monday to Thursday $21.95, Friday to Sunday $25.95, Parking per vehicle $15"
+  title: "Dallas Blooms 2027"
+  caption: "Posted ticket and parking prices at the Dallas Arboretum"
 summary:
   - "Dallas Blooms 2027 runs Saturday, Feb. 20 to Sunday, April 4, a span of 44 days by our count."
   - "The visitor page posts $21.95 and $17.95 for Monday to Thursday, and $25.95 and $21.95 for Friday to Sunday; the table carries no year."

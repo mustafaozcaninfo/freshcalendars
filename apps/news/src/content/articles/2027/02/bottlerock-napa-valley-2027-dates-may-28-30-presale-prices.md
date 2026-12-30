@@ -6,6 +6,11 @@ publishedAt: "2027-02-06T13:10:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["bottlerock napa 2027 dates", "bottlerock 2027 tickets", "BottleRock Napa Valley 2027", "bottlerock presale 2027"]
+hero:
+  src: ../../../../assets/news/bottlerock-napa-valley-2027-dates-may-28-30-presale-prices/bottlerock-napa-valley-2027-dates-may-28-30-presale-prices.jpg
+  alt: "BottleRock 2027: May 28-30: a calendar page reading Friday 28, May 2027 Runs through May 30"
+  title: "BottleRock Napa Valley 2027"
+  caption: "Three festival days in Napa, Friday through Sunday."
 summary:
   - "BottleRock Napa Valley's official site lists the 2027 festival for May 28-30, which is Friday through Sunday."
   - "The official page says presales take place before the lineup announcement and offer 3-day tickets only."

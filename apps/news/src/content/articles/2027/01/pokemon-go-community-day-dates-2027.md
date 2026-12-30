@@ -33,6 +33,20 @@ assets:
         - { date: "2027-02-06", title: "Community Day", platforms: ["Pokémon GO"], note: "Start time not in the save-the-date post", src: 1, quote: "Saturday, February 6, 2027" }
       unconfirmed:
         - { label: "March to June 2027", why: "No date in the save-the-date post" }
+downloads:
+  - group: "Pokémon GO Community Day Dates printables"
+    title: "Pokémon GO Community Day Dates, 2027"
+    description: "Pokémon GO Community Day dates for 2027 to tick off: Jan. 2 Classic, Jan. 16 Charcadet and Feb. 6, all Saturdays."
+    preview: ../../../../assets/news/pokemon-go-community-day-2027/pokemon-go-community-day-dates-2027.png
+    alt: "Printable Pokémon GO Community Day dates 2027 list with Jan. 2, Jan. 16 and Feb. 6 and tick boxes"
+    pdf: "/news/downloads/pokemon-go-community-day-2027/pokemon-go-community-day-dates-2027.pdf"
+    png: "/news/downloads/pokemon-go-community-day-2027/pokemon-go-community-day-dates-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/pokemon-go-community-day-dates-2027/pokemon-go-community-day-dates-2027.jpg
+  alt: "Pokémon GO Community Days 2027: a timeline card with Jan. 2 Community Day Classic, Jan. 16 Charcadet, Feb. 6 Community Day"
+  title: "Pokémon GO Community Day, 2027"
+  caption: "Jan. 2, Jan. 16 and Feb. 6 are all Saturdays."
 summary:
   - "Pokémon GO's official news site lists a Community Day Classic on Saturday, Jan. 2, and Community Days on Saturday, Jan. 16, and Saturday, Feb. 6, 2027."
   - "Jan. 16 featured Charcadet from 2 to 5 p.m. local time, with a bonus window from 2 to 9 p.m."

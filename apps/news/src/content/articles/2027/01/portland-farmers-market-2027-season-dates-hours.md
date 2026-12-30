@@ -56,6 +56,11 @@ assets:
         - cells: { market: "Lents International", day: "Sunday", hours: "10 a.m. to 3 p.m.", season: "June to November 2027", corner: "SE 92nd & Reedway" }
           src: 1
           quote: ["Sundays, 10 am – 3 pm", "June – November 2027"]
+hero:
+  src: ../../../../assets/news/portland-farmers-market-2027-season-dates-hours/portland-farmers-market-2027-season-dates-hours.jpg
+  alt: "5 Portland farmers markets, 2027: a list card with PSU Sat., Jan. to Dec., King Sun., May to Nov., Lents Sun., June to Nov., Shemanski Park Wed., May to Oct."
+  title: "Portland Farmers Market, 2027"
+  caption: "PSU runs all year; four others open in May or June."
 summary:
   - "The PSU market runs Saturdays from January through December 2027, at SW Park & Montgomery."
   - "PSU hours are 9 a.m. to 2 p.m. through Saturday, March 27, 2027, and 8:30 a.m. to 2 p.m. starting April."

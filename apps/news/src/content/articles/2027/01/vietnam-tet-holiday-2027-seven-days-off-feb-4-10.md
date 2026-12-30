@@ -6,6 +6,20 @@ publishedAt: "2027-01-22T15:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["vietnam tet holiday 2027", "vietnam tet 2027 days off", "vietnam public holidays 2027", "vietnam lunar new year 2027"]
+downloads:
+  - group: "Vietnam Tet Holiday 2027 Calendar printables"
+    title: "Vietnam Tet Holiday 2027 Calendar: Feb. 4 to 10"
+    description: "One-page February 2027 calendar with the start of Vietnam's Tet break, the last day off and the return to work marked."
+    preview: ../../../../assets/news/vietnam-tet-2027/vietnam-tet-holiday-calendar-february-2027.png
+    alt: "Printable February 2027 calendar marking Vietnam's Tet break from Feb. 4, the last day off on Feb. 10 and the return on Feb. 11"
+    pdf: "/news/downloads/vietnam-tet-2027/vietnam-tet-holiday-calendar-february-2027.pdf"
+    png: "/news/downloads/vietnam-tet-2027/vietnam-tet-holiday-calendar-february-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/vietnam-tet-holiday-2027-seven-days-off-feb-4-10/vietnam-tet-holiday-2027-seven-days-off-feb-4-10.jpg
+  alt: "Vietnam Tet 2027: 7 days off: a timeline card with Feb. 4 Tet break begins, Feb. 6 Lunar New Year, Feb. 10 Last day off, Feb. 11 Back to work"
+  title: "Vietnam Tet 2027, Feb. 4 to 10"
+  caption: "Civil servants and public employees are off Feb. 4 to 10."
 summary:
   - "Vietnam's civil servants and public employees get seven days off for Lunar New Year, Thursday, Feb. 4 through Wednesday, Feb. 10, 2027."
   - "They return to work on Thursday, Feb. 11, the sixth day of the new lunar year."

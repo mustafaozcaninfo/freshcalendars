@@ -6,6 +6,20 @@ publishedAt: "2027-01-31T15:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["reds 2027 home opener time", "reds 2027 schedule first homestand", "reds home opener 2027"]
+downloads:
+  - group: "Reds 2027 First Homestand printables"
+    title: "Reds 2027 First Homestand"
+    description: "The Reds' 2027 first homestand: six games against the Cardinals and Pirates, March 25 to March 31, with first-pitch times."
+    preview: ../../../../assets/news/reds-2027/reds-2027-first-homestand.png
+    alt: "Printable Reds 2027 first homestand with six games from March 25 to March 31"
+    pdf: "/news/downloads/reds-2027/reds-2027-first-homestand.pdf"
+    png: "/news/downloads/reds-2027/reds-2027-first-homestand.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/reds-2027-home-opener-march-25-cardinals-first-pitch-schedule/reds-2027-home-opener-march-25-cardinals-first-pitch-schedule.jpg
+  alt: "Reds open at home March 25: a calendar page reading Thursday 25, March 2027 First pitch 4:10 p.m. ET"
+  title: "Reds 2027 Home Opener"
+  caption: "Cardinals at Great American Ball Park on Thursday, 4:10 p.m. ET."
 summary:
   - "The Cincinnati Reds' 2027 home opener is Thursday, March 25, against the St. Louis Cardinals at Great American Ball Park, with a 4:10 p.m. ET first pitch."
   - "The first homestand has six games: three with the Cardinals and three with the Pittsburgh Pirates, ending Wednesday, March 31."

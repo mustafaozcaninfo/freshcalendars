@@ -6,6 +6,20 @@ publishedAt: "2027-01-22T13:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["nsw public school term dates 2027", "nsw school holidays 2027", "nsw term 1 2027 start date"]
+downloads:
+  - group: "NSW Public School Term Dates 2027 printables"
+    title: "NSW Public School Term Dates 2027"
+    description: "NSW public school term start and end dates for 2027, with the holidays that follow each term, on one printable page."
+    preview: ../../../../assets/news/nsw-school-terms-2027/nsw-public-school-term-dates-2027.png
+    alt: "Printable table of NSW public school term dates 2027 with start dates, end dates and holidays after each term"
+    pdf: "/news/downloads/nsw-school-terms-2027/nsw-public-school-term-dates-2027.pdf"
+    png: "/news/downloads/nsw-school-terms-2027/nsw-public-school-term-dates-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/nsw-public-school-term-dates-2027/nsw-public-school-term-dates-2027.jpg
+  alt: "NSW Term 1 starts Feb. 3, 2027: a timeline card with Feb. 3 Term 1 starts, April 29 Term 2 starts, July 20 Term 3 starts, Oct. 11 Term 4 starts"
+  title: "NSW public schools 2027"
+  caption: "Start dates of the four terms, Eastern division"
 summary:
   - "Term 1 in NSW public schools starts Wednesday, Feb. 3, 2027 in the Eastern division."
   - "Terms 2, 3 and 4 start April 29, July 20 and Oct. 11, 2027, in both the Eastern and Western divisions."

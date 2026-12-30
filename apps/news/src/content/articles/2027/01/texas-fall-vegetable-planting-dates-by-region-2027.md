@@ -6,6 +6,20 @@ publishedAt: "2027-01-23T09:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["texas fall vegetable planting dates by region", "texas fall planting guide", "when to plant fall vegetables in texas", "texas fall garden dates"]
+downloads:
+  - group: "Texas Fall Vegetable Planting Dates 2027 printables"
+    title: "Texas Fall Vegetable Planting Dates 2027"
+    description: "Printable Texas fall planting dates for seven crops in five regions, with a blank planting log."
+    preview: ../../../../assets/news/texas-vegetable-planting-2027/texas-fall-vegetable-planting-dates-2027.png
+    alt: "Printable Texas fall vegetable planting dates by region with a planting log"
+    pdf: "/news/downloads/texas-vegetable-planting-2027/texas-fall-vegetable-planting-dates-2027.pdf"
+    png: "/news/downloads/texas-vegetable-planting-2027/texas-fall-vegetable-planting-dates-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/texas-fall-vegetable-planting-dates-by-region-2027/texas-fall-vegetable-planting-dates-by-region-2027.jpg
+  alt: "Texas broccoli: July 15-Nov. 1: a list card with July 15 Region I, Aug. 1 Region II, Sept. 1 Region III, Oct. 1 Region IV, Nov. 1 Region V"
+  title: "Texas fall gardens, 2027"
+  caption: "Average fall planting dates by region from Texas A&M AgriLife."
 summary:
   - "Texas A&M AgriLife Extension Service gives average fall planting dates for five growing regions, numbered from north to south."
   - "Tomato dates run from June 1 in Region I to Aug. 1 in Region V."

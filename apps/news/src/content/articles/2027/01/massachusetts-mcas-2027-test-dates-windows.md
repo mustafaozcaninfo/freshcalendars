@@ -6,6 +6,20 @@ publishedAt: "2027-01-31T10:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["MCAS 2027 test dates", "Massachusetts MCAS 2027 schedule", "MCAS testing window 2027", "MCAS 2027 ELA dates", "MCAS 2027 math dates"]
+downloads:
+  - group: "MCAS 2027 Test Dates printables"
+    title: "MCAS 2027 Test Dates: Spring Windows by Grade"
+    description: "One-page list of the spring 2027 MCAS testing windows in Massachusetts by grade and subject, from the state's initial schedule."
+    preview: ../../../../assets/news/mcas-2027/mcas-2027-testing-windows.png
+    alt: "Printable MCAS 2027 test dates table with spring testing windows by grade and subject"
+    pdf: "/news/downloads/mcas-2027/mcas-2027-testing-windows.pdf"
+    png: "/news/downloads/mcas-2027/mcas-2027-testing-windows.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/massachusetts-mcas-2027-test-dates-windows/massachusetts-mcas-2027-test-dates-windows.jpg
+  alt: "MCAS 2027 starts March 22: a timeline card with March 22 Grades 3-8 ELA opens, April 26 Math, STE, Civics open, May 18 Grade 10 Math opens"
+  title: "Massachusetts MCAS, spring 2027"
+  caption: "Grades 3-8 English language arts runs March 22 to April 16."
 summary:
   - "Spring 2027 MCAS for grades 3-8 English language arts runs Monday, March 22, to Friday, April 16, on the state's initial schedule."
   - "Grades 3-8 Mathematics and the grades 5 and 8 science test share a window of April 26 to May 21."

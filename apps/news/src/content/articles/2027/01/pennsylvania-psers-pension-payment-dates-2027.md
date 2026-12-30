@@ -6,6 +6,20 @@ publishedAt: "2027-01-21T12:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["psers pension payment dates 2027", "psers payment dates 2027", "pennsylvania teacher pension payment dates", "psers pay dates"]
+downloads:
+  - group: "PSERS Pension Payment Dates 2027 printables"
+    title: "PSERS Pension Payment Dates 2027"
+    description: "One-page table of the 12 Pennsylvania PSERS pension payment dates for 2027, with the weekday of each."
+    preview: ../../../../assets/news/psers-payment-dates-2027/pennsylvania-psers-pension-payment-dates-2027.png
+    alt: "Printable table of PSERS pension payment dates 2027 listing each benefit month, paid date and weekday"
+    pdf: "/news/downloads/psers-payment-dates-2027/pennsylvania-psers-pension-payment-dates-2027.pdf"
+    png: "/news/downloads/psers-payment-dates-2027/pennsylvania-psers-pension-payment-dates-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/pennsylvania-psers-pension-payment-dates-2027/pennsylvania-psers-pension-payment-dates-2027.jpg
+  alt: "PSERS first 2027 pay: Jan. 29: a timeline card with Jan. 29 First payment of 2027, May 28 May payment, Aug. 31 August payment, Dec. 31 December payment"
+  title: "Pennsylvania PSERS 2027"
+  caption: "12 monthly payments, from January through December."
 summary:
   - "PSERS lists Friday, Jan. 29, 2027, as the first monthly payment date of the year."
   - "The system says it pays monthly retirement benefits on the last working day of the month for which they are due."

@@ -6,6 +6,20 @@ publishedAt: "2027-01-20T11:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["Saskatchewan public holidays 2027", "Saskatchewan stat holidays 2027", "Saskatchewan Day 2027", "Family Day 2027 Saskatchewan"]
+downloads:
+  - group: "Saskatchewan Public Holidays 2027 printables"
+    title: "Saskatchewan Public Holidays 2027"
+    description: "A 2027 year calendar with Saskatchewan's 10 public holidays marked, with week numbers."
+    preview: ../../../../assets/news/saskatchewan-holidays-2027/saskatchewan-public-holidays-2027-calendar.png
+    alt: "Saskatchewan public holidays 2027 printable year calendar with 10 marked days"
+    pdf: "/news/downloads/saskatchewan-holidays-2027/saskatchewan-public-holidays-2027-calendar.pdf"
+    png: "/news/downloads/saskatchewan-holidays-2027/saskatchewan-public-holidays-2027-calendar.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/saskatchewan-public-holidays-2027/saskatchewan-public-holidays-2027.jpg
+  alt: "Saskatchewan has 10 holidays: a list card with Aug. 2 Saskatchewan Day, Feb. 15 Family Day, May 24 Victoria Day, Oct. 11 Thanksgiving"
+  title: "Saskatchewan holidays 2027"
+  caption: "Saskatchewan Day is Monday, Aug. 2, 2027."
 summary:
   - "Saskatchewan's provincial list has 10 public holidays for 2027, from New Year's Day on Jan. 1 to Christmas Day on Dec. 25."
   - "Saskatchewan Day is Monday, Aug. 2, 2027, and Family Day is Monday, Feb. 15."

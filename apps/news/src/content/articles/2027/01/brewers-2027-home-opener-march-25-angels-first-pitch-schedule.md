@@ -6,6 +6,20 @@ publishedAt: "2027-01-31T12:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["Brewers 2027 home opener time", "Brewers 2027 schedule first homestand", "Brewers 2027 home opener", "Brewers vs Angels March 25 2027"]
+downloads:
+  - group: "Brewers 2027 Home Opener and First Homestand printables"
+    title: "Brewers 2027 Home Opener and First Homestand"
+    description: "The Brewers' six first-homestand games of 2027 with opponent and first pitch in Central and Eastern time."
+    preview: ../../../../assets/news/brewers-2027/brewers-2027-first-homestand-schedule.png
+    alt: "Printable Brewers 2027 first homestand schedule with six games against the Angels and Braves"
+    pdf: "/news/downloads/brewers-2027/brewers-2027-first-homestand-schedule.pdf"
+    png: "/news/downloads/brewers-2027/brewers-2027-first-homestand-schedule.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/brewers-2027-home-opener-march-25-angels-first-pitch-schedule/brewers-2027-home-opener-march-25-angels-first-pitch-schedule.jpg
+  alt: "Brewers home opener: March 25: a calendar page reading Thursday 25, March 2027 Angels, 1:10 p.m. CT"
+  title: "Brewers 2027 home opener"
+  caption: "First pitch vs. the Angels is 1:10 p.m. CT at American Family Field."
 summary:
   - "The Milwaukee Brewers' 2027 home opener is Thursday, March 25, against the Los Angeles Angels at American Family Field, with first pitch at 1:10 p.m. CT."
   - "The first homestand has six games from March 25 to March 31: three against the Angels and three against the Atlanta Braves."

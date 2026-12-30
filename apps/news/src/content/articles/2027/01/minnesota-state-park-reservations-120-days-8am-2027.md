@@ -40,6 +40,11 @@ assets:
         - { text: "Book up to 120 days before your arrival date.", src: 1, quote: "You can make a camping or lodging reservation up to 120 days before your arrival date." }
         - { text: "On the first day, not before 8 a.m. Central Standard Time.", src: 1, quote: "On that first day, reservations cannot be made before 8 a.m. Central Standard Time." }
         - { text: "Reservation fee: $8 online, $10 by phone.", src: 1, quote: "It costs $8 to make a reservation online and $10 to make a reservation by phone." }
+hero:
+  src: ../../../../assets/news/minnesota-state-park-reservations-120-days-8am-2027/minnesota-state-park-reservations-120-days-8am-2027.jpg
+  alt: "Book Parks 120 Days Ahead: a timeline card with March 6, 2027 Book July 4 arrival, May 9, 2027 Book Sept. 6 arrival"
+  title: "Minnesota state park camping"
+  caption: "Reservations on the first day start no earlier than 8 a.m. Central."
 summary:
   - "Minnesota state park camping and lodging can be reserved up to 120 days before the arrival date."
   - "On the first day of a booking window, reservations cannot be made before 8 a.m. Central Standard Time."

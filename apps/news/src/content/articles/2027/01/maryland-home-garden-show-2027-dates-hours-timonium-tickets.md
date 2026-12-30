@@ -74,6 +74,11 @@ assets:
           quote: "will receive FREE admission with valid ID both Sundays of the show."
       note:
         - "Venue: Timonium Fairgrounds, 2200 York Rd, Lutherville-Timonium, MD 21093."
+hero:
+  src: ../../../../assets/news/maryland-home-garden-show-2027-dates-hours-timonium-tickets/maryland-home-garden-show-2027-dates-hours-timonium-tickets.jpg
+  alt: "Home Show: March 6-7 and 12-14: a list card with $5 Friday, at the door, $10 Adults online, $12 Adults at the door, Free Children 5 and under"
+  title: "Maryland Home Show, 2027"
+  caption: "Five show days at the Timonium Fairgrounds in Maryland."
 summary:
   - "The 2027 show runs Saturday and Sunday, March 6-7, then Friday through Sunday, March 12-14."
   - "Both Saturdays are open 10 a.m. to 7 p.m.; the Sundays and Friday close at 6 p.m."

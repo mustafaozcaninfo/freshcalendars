@@ -32,6 +32,11 @@ assets:
       unconfirmed:
         - { label: "Ticket on-sale date", why: "Nintendo's announcement does not give one" }
         - { label: "Runtime and age rating", why: "Nintendo's announcement does not give them" }
+hero:
+  src: ../../../../assets/news/the-legend-of-zelda-movie-release-date-april-30-2027/the-legend-of-zelda-movie-release-date-april-30-2027.jpg
+  alt: "Zelda movie: April 30, 2027: a calendar page reading Friday 30, April 2027 In theaters worldwide"
+  title: "The Legend of Zelda movie"
+  caption: "Nintendo plans a worldwide theater release through Sony Pictures."
 summary:
   - "Nintendo plans to release \"The Legend of Zelda\" in theaters worldwide on Friday, April 30, 2027."
   - "Wes Ball directs, Nintendo and Arad Productions Inc. produce, and Sony Pictures Entertainment Inc. distributes."

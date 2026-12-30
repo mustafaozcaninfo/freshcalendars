@@ -6,6 +6,11 @@ publishedAt: "2027-02-06T14:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["chicago park district lifeguard 2027", "chicago lifeguard pay 2027", "chicago lifeguard age requirement", "chicago beach lifeguard jobs"]
+hero:
+  src: ../../../../assets/news/chicago-beach-lifeguard-jobs-2027-pay-age-season/chicago-beach-lifeguard-jobs-2027-pay-age-season.jpg
+  alt: "Chicago lifeguards: $21.25 an hour: a list card with $21.25 Seasonal Lifeguard, $18.52 Shallow Water Attendant, $200 Stipend through Sept. 6"
+  title: "Chicago lifeguard jobs 2027"
+  caption: "Summer 2027 applicants must be 16 by Thursday, July 1."
 summary:
   - "Summer 2027 lifeguard applicants must be 16 years old by Thursday, July 1, 2027."
   - "The 2027 hourly rate is $21.25 for Seasonal Lifeguard and $18.52 for Shallow Water Attendant."

@@ -43,6 +43,11 @@ assets:
         - cells: { day: "Sunday, May 23", track: "Race", know: "19:00 listed, no time zone shown" }
           src: 2
           quote: "19:00"
+hero:
+  src: ../../../../assets/news/canadian-grand-prix-2027-montreal-dates-race-time/canadian-grand-prix-2027-montreal-dates-race-time.jpg
+  alt: "Montreal GP: race May 23: a timeline card with May 20 City site's first day, May 21 F1 dates begin, May 23 Race day"
+  title: "Canadian Grand Prix 2027"
+  caption: "Formula 1 lists May 21 to 23, 2027, at Circuit Gilles-Villeneuve."
 summary:
   - "Formula 1 (F1) lists the Canadian Grand Prix for May 21 to 23, 2027, as Round 7 of its calendar."
   - "The race is on Sunday, May 23, at Circuit Gilles-Villeneuve in Montreal."

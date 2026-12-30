@@ -6,6 +6,20 @@ publishedAt: "2027-01-25T11:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["social security earnings limit 2027", "social security earnings test 2027", "how much can I earn on social security in 2027"]
+downloads:
+  - group: "Social Security Earnings Limit 2027 printables"
+    title: "Social Security Earnings Limit 2027"
+    description: "One-page sheet of the 2027 Social Security earnings limits, $25,560 and $67,920 a year, with the withholding rate for each."
+    preview: ../../../../assets/news/social-security-earnings-limit-2027/social-security-earnings-limit-2027.png
+    alt: "Printable table of the Social Security earnings limit 2027 with yearly limits and withholding rates"
+    pdf: "/news/downloads/social-security-earnings-limit-2027/social-security-earnings-limit-2027.pdf"
+    png: "/news/downloads/social-security-earnings-limit-2027/social-security-earnings-limit-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/social-security-earnings-limit-2027-25560-per-year/social-security-earnings-limit-2027-25560-per-year.jpg
+  alt: "2027 earnings limit: $25,560: tiles reading 2027 yearly limit $25,560, Per month $2,130, Full retirement year $67,920"
+  title: "Social Security earnings, 2027"
+  caption: "Under full retirement age, $1 is withheld for every $2 over it."
 summary:
   - "Under full retirement age all year, the 2027 Social Security earnings limit is $25,560 a year, or $2,130 a month."
   - "Above that limit, $1 in benefits is withheld for every $2 earned."

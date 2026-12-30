@@ -17,6 +17,11 @@ assets:
     title: "Def Con 2027: Aug. 5-8"
     dek: "Four days at the Las Vegas Convention Center"
     items: [["Thursday", "5"], ["August 2027", "Ends Sunday, Aug. 8"]]
+hero:
+  src: ../../../../assets/news/def-con-2027-dates-las-vegas-convention-center/def-con-2027-dates-las-vegas-convention-center.jpg
+  alt: "Def Con 2027: Aug. 5-8: a calendar page reading Thursday 5, August 2027 Ends Sunday, Aug. 8"
+  title: "Def Con 35, Las Vegas"
+  caption: "Four days at the Las Vegas Convention Center"
 summary:
   - "Def Con 35 is set for Aug. 5-8, 2027, Thursday to Sunday, at the Las Vegas Convention Center."
   - "The 2026 edition ran Aug. 6-9 at the same venue, also Thursday to Sunday."

@@ -6,6 +6,20 @@ publishedAt: "2027-01-31T19:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["tennessee spring turkey season 2027 dates", "tennessee turkey season 2027", "tennessee young sportsman turkey hunt 2027"]
+downloads:
+  - group: "Tennessee Spring Turkey Season Dates 2027 printables"
+    title: "Tennessee Spring Turkey Season Dates 2027"
+    description: "One-page list of Tennessee's 2027 spring turkey dates, from the Young Sportsman Hunt to the close of the general season."
+    preview: ../../../../assets/news/tennessee-turkey-season-2027/tennessee-spring-turkey-season-dates-2027.png
+    alt: "Printable Tennessee spring turkey season dates for 2027, starting with the March 27-28 Young Sportsman Hunt"
+    pdf: "/news/downloads/tennessee-turkey-season-2027/tennessee-spring-turkey-season-dates-2027.pdf"
+    png: "/news/downloads/tennessee-turkey-season-2027/tennessee-spring-turkey-season-dates-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/tennessee-spring-turkey-season-2027-april-3-may-16/tennessee-spring-turkey-season-2027-april-3-may-16.jpg
+  alt: "Spring turkey opens April 3: a timeline card with March 27 Young Sportsman Hunt, April 3 General season opens, May 16 General season ends"
+  title: "Tennessee turkey season 2027"
+  caption: "Young Sportsman Hunt March 27-28, general season through May 16"
 summary:
   - "Tennessee's statewide spring turkey season is April 3 to May 16, 2027, per the Tennessee Wildlife Resources Agency."
   - "The statewide Young Sportsman Hunt is March 27-28, 2027, for ages 6-16."

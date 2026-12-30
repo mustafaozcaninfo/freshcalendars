@@ -6,6 +6,11 @@ publishedAt: "2027-01-28T14:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["savannah bananas 2027 schedule", "savannah bananas 2027", "savannah bananas 2027 dates", "banana ball 2027 schedule"]
+hero:
+  src: ../../../../assets/news/savannah-bananas-2027-schedule-dates-cities-times/savannah-bananas-2027-schedule-dates-cities-times.jpg
+  alt: "Bananas: March 4 in Baton Rouge: a list card with March 4 Baton Rouge, LA, March 18 Savannah, GA, April 3 San Diego, CA, May 7 Tampa Bay, FL"
+  title: "Savannah Bananas 2027"
+  caption: "Four 2027 games, each listed at 7 p.m. local time"
 summary:
   - "The Savannah Bananas play the Firefighters on Thursday, March 4, 2027, at 7 p.m. local time at Alex Box Stadium in Baton Rouge."
   - "Listed games also include March 18 at Grayson Stadium in Savannah, April 3 at Petco Park in San Diego and May 7 at Tropicana Field in Tampa Bay."

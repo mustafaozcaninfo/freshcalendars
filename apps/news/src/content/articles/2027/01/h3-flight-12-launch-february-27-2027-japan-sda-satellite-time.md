@@ -20,6 +20,11 @@ assets:
       - ["U.S. Eastern", "1:50 to 3:30 a.m."]
       - ["Japan time", "3:50 to 5:30 p.m."]
       - ["Day", "Sat., Feb. 27"]
+hero:
+  src: ../../../../assets/news/h3-flight-12-launch-february-27-2027-japan-sda-satellite-time/h3-flight-12-launch-february-27-2027-japan-sda-satellite-time.jpg
+  alt: "H3 launch: Feb. 27, 2027: tiles reading U.S. Eastern 1:50 to 3:30 a.m., Japan time 3:50 to 5:30 p.m., Day Sat., Feb. 27"
+  title: "H3 launch from Japan"
+  caption: "The window opens at 3:50 p.m. in Japan, 1:50 a.m. Eastern."
 summary:
   - "Japan's twelfth H3 flight is scheduled for Saturday, February 27, 2027, according to Jiji Press and New Space Economy, citing the Japan Aerospace Exploration Agency (JAXA)."
   - "The window runs from 3:50 p.m. to 5:30 p.m. Japan time, which is 1:50 a.m. to 3:30 a.m. ET."

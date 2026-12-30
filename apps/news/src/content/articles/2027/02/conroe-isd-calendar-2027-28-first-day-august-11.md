@@ -6,6 +6,20 @@ publishedAt: "2027-02-10T07:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["conroe isd calendar 2027-28", "conroe isd first day of school 2027", "conroe isd fall break 2027", "conroe isd spring break 2028"]
+downloads:
+  - group: "Conroe ISD Calendar 2027-28 printables"
+    title: "Conroe ISD Calendar 2027-28"
+    description: "Conroe ISD 2027-28 first day, last day, fall, Thanksgiving, winter and spring breaks on one printable page."
+    preview: ../../../../assets/news/conroe-isd-2027-28/conroe-isd-calendar-2027-28.png
+    alt: "Conroe ISD 2027-28 printable school-year calendar with the first day, last day and school breaks"
+    pdf: "/news/downloads/conroe-isd-2027-28/conroe-isd-calendar-2027-28.pdf"
+    png: "/news/downloads/conroe-isd-2027-28/conroe-isd-calendar-2027-28.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/conroe-isd-calendar-2027-28-first-day-august-11/conroe-isd-calendar-2027-28-first-day-august-11.jpg
+  alt: "Conroe ISD starts Aug. 11, 2027: a timeline card with Aug. 11 First day of school, Oct. 11-15 Fall break, March 13-17 Spring break, May 24 Last day of school"
+  title: "Conroe ISD 2027-28"
+  caption: "A weeklong fall break joins the 2027-28 school year."
 summary:
   - "Conroe ISD students start on Wednesday, Aug. 11, 2027, and finish on Wednesday, May 24, 2028."
   - "Fall break, Oct. 11-15, 2027, is the district's first weeklong fall break."

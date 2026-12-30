@@ -7,6 +7,28 @@ authors: [christina-gerland]
 category: uk-canada
 keywords: ["universal credit rates 2027 to 2028 standard allowance", "universal credit rates 2027", "universal credit standard allowance 2027-28", "universal credit april 2027"]
 dateline: "London"
+downloads:
+  - group: "Universal Credit Standard Allowance 2027-28 printables"
+    title: "Universal Credit Standard Allowance 2027-28"
+    description: "One-page table of the proposed 2027-28 Universal Credit standard allowance beside the 2026-27 monthly amounts for all four household types."
+    preview: ../../../../assets/news/universal-credit-rates-2027-28/universal-credit-standard-allowance-2027-28.png
+    alt: "Printable table of the Universal Credit standard allowance 2027-28 proposed monthly rates beside 2026-27"
+    pdf: "/news/downloads/universal-credit-rates-2027-28/universal-credit-standard-allowance-2027-28.pdf"
+    png: "/news/downloads/universal-credit-rates-2027-28/universal-credit-standard-allowance-2027-28.png"
+    pages: 1
+  - group: "Universal Credit Standard Allowance 2027-28 printables"
+    title: "Universal Credit Standard Allowance 2027-28 (A4)"
+    description: "One-page table of the proposed 2027-28 Universal Credit standard allowance beside the 2026-27 monthly amounts for all four household types. A4 paper."
+    preview: ../../../../assets/news/universal-credit-rates-2027-28/universal-credit-standard-allowance-2027-28-a4.png
+    alt: "Printable table of the Universal Credit standard allowance 2027-28 proposed monthly rates beside 2026-27, A4"
+    pdf: "/news/downloads/universal-credit-rates-2027-28/universal-credit-standard-allowance-2027-28-a4.pdf"
+    png: "/news/downloads/universal-credit-rates-2027-28/universal-credit-standard-allowance-2027-28-a4.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/uk-universal-credit-rates-2027-28-standard-allowance-april/uk-universal-credit-rates-2027-28-standard-allowance-april.jpg
+  alt: "Single 25+: £443.21 proposed: a bar chart comparing 2026-27 £424.90, 2027-28 £443.21"
+  title: "Universal Credit 2027-28"
+  caption: "Universal Credit monthly standard allowance, single 25 or over"
 summary:
   - "GOV.UK's proposed 2027-28 table puts the standard allowance for a single claimant 25 or over at £443.21 a month, up from £424.90 in 2026-27."
   - "The other proposed monthly amounts are £353.87 (single under 25), £551.11 (joint, both under 25) and £695.71 (joint, one or both 25 or over)."

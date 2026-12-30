@@ -6,6 +6,11 @@ publishedAt: "2027-02-05T06:10:00-05:00"
 authors: [christina-gerland]
 category: elections
 keywords: ["northern ireland assembly election 2027 date and polling hours", "northern ireland assembly election 2027", "stormont election date 2027", "northern ireland polling hours"]
+hero:
+  src: ../../../../assets/news/northern-ireland-assembly-election-2027-date-polling-hours/northern-ireland-assembly-election-2027-date-polling-hours.jpg
+  alt: "Polls open 7am to 10pm: tiles reading Polling day May 6, 2027, Polls open 7am, Polls close 10pm"
+  title: "Northern Ireland votes, May 6"
+  caption: "Northern Ireland votes on Thursday, May 6, 2027."
 summary:
   - "The Electoral Office for Northern Ireland schedules the Assembly and local council elections together on Thursday, May 6, 2027."
   - "A polling station opens on election day from 7am to 10pm, a 15-hour window."

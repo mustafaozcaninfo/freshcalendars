@@ -7,6 +7,11 @@ authors: [christina-gerland]
 category: holidays
 keywords: ["national memorial day parade 2027", "national memorial day parade start time", "national memorial day parade route", "memorial day parade washington dc 2027"]
 dateline: "Washington, DC"
+hero:
+  src: ../../../../assets/news/national-memorial-day-parade-2027-may-31-start-time-route/national-memorial-day-parade-2027-may-31-start-time-route.jpg
+  alt: "Parade May 31 at 2 p.m. ET: a calendar page reading Monday 31, May 2027 Parade at 2 p.m. ET"
+  title: "Memorial Day Parade 2027"
+  caption: "Constitution Avenue, from 7th Street to 17th Street NW"
 summary:
   - "The American Veterans Center lists the National Memorial Day Parade for Monday, May 31, 2027, at 2 p.m. ET in Washington, DC."
   - "Opening ceremonies and performances start at 1 p.m., one hour before the parade."

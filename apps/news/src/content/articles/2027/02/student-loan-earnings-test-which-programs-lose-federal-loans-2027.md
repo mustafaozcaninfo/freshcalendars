@@ -6,6 +6,11 @@ publishedAt: "2027-02-08T14:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["student loan earnings test", "programs lose federal student loans 2027", "earnings premium measure", "Direct Loan eligibility"]
+hero:
+  src: ../../../../assets/news/student-loan-earnings-test-which-programs-lose-federal-loans-2027/student-loan-earnings-test-which-programs-lose-federal-loans-2027.jpg
+  alt: "Fail 2 of 3 years, lose loans: tiles reading Failed years 2 of 3, Rule effective July 1, 2027, At stake Direct Loans"
+  title: "Student loan earnings test"
+  caption: "The federal earnings test rule is effective July 1, 2027"
 summary:
   - "The U.S. Department of Education final rule, published in the Federal Register on July 1, 2026, is effective Thursday, July 1, 2027, with stated exceptions."
   - "Programs failing the earnings premium measure in two out of three consecutive years will lose Direct Loan eligibility."

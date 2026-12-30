@@ -6,6 +6,20 @@ publishedAt: "2027-02-01T06:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["ohio state tests 2027 dates", "ohio state test schedule spring 2027", "ohio spring state testing window 2027", "ohio end-of-course exams 2027"]
+downloads:
+  - group: "Ohio State Tests Spring 2027 Dates printables"
+    title: "Ohio State Tests Spring 2027 Dates"
+    description: "Ohio State Tests spring 2027 windows, summer 2027 windows and the family report due date on one printable page."
+    preview: ../../../../assets/news/ohio-state-tests-2027/ohio-state-tests-spring-2027-dates.png
+    alt: "Printable table of Ohio State Tests spring and summer 2027 testing windows and the family report due date"
+    pdf: "/news/downloads/ohio-state-tests-2027/ohio-state-tests-spring-2027-dates.pdf"
+    png: "/news/downloads/ohio-state-tests-2027/ohio-state-tests-spring-2027-dates.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/ohio-state-tests-spring-2027-dates-windows/ohio-state-tests-spring-2027-dates-windows.jpg
+  alt: "Ohio spring tests: March 29: a timeline card with March 29 ELA window opens, April 5 Math window opens, May 14 Math window closes, July 21 Family reports due"
+  title: "Ohio State Tests, spring 2027"
+  caption: "English language arts window: March 29 to April 30, 2027."
 summary:
   - "Ohio's spring 2027 English language arts window is Monday, March 29 to Friday, April 30."
   - "The math, science and social studies window is Monday, April 5 to Friday, May 14."

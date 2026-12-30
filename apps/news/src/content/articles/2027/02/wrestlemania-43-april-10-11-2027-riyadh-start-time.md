@@ -6,6 +6,20 @@ publishedAt: "2027-02-02T16:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["wrestlemania 43 dates", "wrestlemania 43 start time", "wrestlemania 2027", "wrestlemania 43 location"]
+hero:
+  src: ../../../../assets/news/wrestlemania-43-april-10-11-2027-riyadh-start-time/wrestlemania-43-april-10-11-2027-riyadh-start-time.jpg
+  alt: "WrestleMania 43: April 10-11: tiles reading Start time 5 p.m. ET, Night one Sat., April 10, Night two Sun., April 11, City Riyadh"
+  title: "WrestleMania 43 in Riyadh"
+  caption: "Two nights in Riyadh, each starting at 5 p.m. ET."
+downloads:
+  - group: "WrestleMania 43 Watch Guide printables"
+    title: "WrestleMania 43 Watch Guide, April 10-11, 2027"
+    description: "A one-page WrestleMania 43 guide with both 2027 dates, start times in four US time zones and space for your picks."
+    preview: ../../../../assets/news/wrestlemania-43-2027/wrestlemania-43-watch-guide-2027.png
+    alt: "WrestleMania 43 watch guide listing April 10 and April 11, 2027 with start times in ET, CT, MT and PT"
+    pdf: "/news/downloads/wrestlemania-43-2027/wrestlemania-43-watch-guide-2027.pdf"
+    png: "/news/downloads/wrestlemania-43-2027/wrestlemania-43-watch-guide-2027.png"
+    pages: 1
 summary:
   - "WrestleMania 43 is set for Saturday, April 10 and Sunday, April 11, 2027, in Riyadh, Saudi Arabia, as part of Riyadh Season."
   - "WWE says both nights begin at 5 p.m. ET, which is 2 p.m. PT and midnight in Riyadh by our conversion."

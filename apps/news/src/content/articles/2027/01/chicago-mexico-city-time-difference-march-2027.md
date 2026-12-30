@@ -6,6 +6,11 @@ publishedAt: "2027-01-30T06:10:00-05:00"
 authors: [jessica-hartwell]
 category: time-change
 keywords: ["chicago to mexico city time difference march 2027", "Chicago vs Mexico City time 2027", "what time is it in Mexico City from Chicago", "does Mexico City change clocks in March 2027"]
+hero:
+  src: ../../../../assets/news/chicago-mexico-city-time-difference-march-2027/chicago-mexico-city-time-difference-march-2027.jpg
+  alt: "Chicago 1 hour ahead from March 14: a timeline card with Before March 14 Same time, March 14 Chicago 1 hour ahead, Nov. 7 Same time again"
+  title: "Chicago and Mexico City, 2027"
+  caption: "Mexico City keeps its clocks. Chicago moves its own."
 summary:
   - "From Sunday, March 14, 2027, through Saturday, Nov. 6, Chicago is 1 hour ahead of Mexico City."
   - "Chicago moves its clocks and Mexico City does not: Mexico's time zone law keeps seasonal time only on the northern border."

@@ -45,6 +45,11 @@ assets:
         - "A plus sign marks a starting price."
       unconfirmed:
         - { label: "Start times", why: "no 2027 times are confirmed yet" }
+hero:
+  src: ../../../../assets/news/indianapolis-500-2027-dates-race-week-ticket-prices/indianapolis-500-2027-dates-race-week-ticket-prices.jpg
+  alt: "Indy 500 tickets from $55: a list card with $55+ Race, May 30, $40 Carb Day, May 28, $30 Qualifying, May 22-23, $25 Opening Day, May 18, $20 Legends Day, May 29"
+  title: "Indianapolis 500, May 18-31, 2027"
+  caption: "Race day is Sunday, May 30, 2027, at Indianapolis Motor Speedway."
 summary:
   - "The 2027 Indianapolis 500 presented by Gainbridge is Sunday, May 30, and Indianapolis Motor Speedway lists race tickets from $55."
   - "Race week dates run from practice on Tuesday, May 18 to the Victory Celebration on Monday, May 31."

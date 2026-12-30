@@ -33,6 +33,20 @@ assets:
       fill:
         title: "Weekly episodes in between (tick when watched)"
         labels: ["Episode 3, April 7", "Episode 4, April 14", "Episode 5, April 21", "Episode 6, April 28", "Episode 7, May 5", "Episode 8, May 12", "Episode 9, May 19"]
+downloads:
+  - group: "The Morning Show Season 5 Watch Schedule 2027 printables"
+    title: "The Morning Show Season 5 Watch Schedule 2027"
+    description: "One-page watch schedule for The Morning Show season 5: March 31 to May 26, 2027, with boxes and lines to mark each episode."
+    preview: ../../../../assets/news/the-morning-show-season-5-2027/the-morning-show-season-5-2027-watch-schedule.png
+    alt: "Printable The Morning Show season 5 watch schedule, March 31 to May 26, 2027, on Apple TV"
+    pdf: "/news/downloads/the-morning-show-season-5-2027/the-morning-show-season-5-2027-watch-schedule.pdf"
+    png: "/news/downloads/the-morning-show-season-5-2027/the-morning-show-season-5-2027-watch-schedule.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/the-morning-show-season-5-final-season-premiere-march-31-2027/the-morning-show-season-5-final-season-premiere-march-31-2027.jpg
+  alt: "Final season starts March 31, 2027: a timeline card with March 31 Episodes 1 and 2, April 7 Episode 3, May 26 Episode 10"
+  title: "The Morning Show, season 5"
+  caption: "10 episodes on Apple TV, weekly through May 26."
 summary:
   - "Apple dates the fifth and final season of The Morning Show for Wednesday, March 31, 2027."
   - "Two episodes arrive on premiere day, then one each week through May 26, 2027."

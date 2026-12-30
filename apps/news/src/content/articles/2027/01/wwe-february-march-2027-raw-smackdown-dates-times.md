@@ -6,6 +6,20 @@ publishedAt: "2027-01-22T18:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["wwe schedule february 2027", "wwe raw smackdown february 2027", "elimination chamber 2027 start time", "wwe schedule march 2027"]
+downloads:
+  - group: "WWE February and March 2027 Dates and Times printables"
+    title: "WWE February and March 2027 Dates and Times"
+    description: "A one-page list of seven WWE dates from Feb. 5 to March 25, 2027, with show, city and listed local time."
+    preview: ../../../../assets/news/wwe-february-march-2027/wwe-february-march-2027-dates-times.png
+    alt: "Table of seven WWE dates in February and March 2027 with shows, venues, cities and listed times"
+    pdf: "/news/downloads/wwe-february-march-2027/wwe-february-march-2027-dates-times.pdf"
+    png: "/news/downloads/wwe-february-march-2027/wwe-february-march-2027-dates-times.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/wwe-february-march-2027-raw-smackdown-dates-times/wwe-february-march-2027-raw-smackdown-dates-times.jpg
+  alt: "Rumble Feb. 6, Chamber Feb. 27: a list card with Feb. 6 Royal Rumble, Feb. 27 Elimination Chamber, March 6 Main Event, Orlando, March 25 Road to WrestleMania"
+  title: "WWE February and March 2027"
+  caption: "Seven WWE dates with listed times, Feb. 5 to March 25, 2027"
 summary:
   - "Royal Rumble is Saturday, Feb. 6, 2027, in Glendale, Arizona, listed at 3:30 p.m. local time on WWE's events page."
   - "Elimination Chamber is Saturday, Feb. 27, 2027, at Prudential Center in Newark, New Jersey, listed at 5:30 p.m."

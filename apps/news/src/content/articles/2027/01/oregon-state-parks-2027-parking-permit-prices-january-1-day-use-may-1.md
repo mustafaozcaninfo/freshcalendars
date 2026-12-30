@@ -37,6 +37,11 @@ assets:
         - { date: "2027-05-01", cells: { "What changes": "Reservable day-use, yurt and cabin rates rise", "Price or size": "About 5%" }, src: 1, quote: "yurts and cabins take effect May 1." }
       unconfirmed:
         - { label: "Hang tag total price", why: "The Nov. 18 release gives only the $10 increase" }
+hero:
+  src: ../../../../assets/news/oregon-state-parks-2027-parking-permit-prices-january-1-day-use-may-1/oregon-state-parks-2027-parking-permit-prices-january-1-day-use-may-1.jpg
+  alt: "Digital permit stays $60: tiles reading Residents $60, Non-residents $75, Hang tags $10 more, From May 1 About 5% more"
+  title: "Oregon State Parks 2027"
+  caption: "Oregon residents pay $60 in 2027. Non-residents pay $75."
 summary:
   - "Digital 12-month parking permits stay at $60 for Oregon residents and $75 for non-residents in 2027."
   - "From Friday, Jan. 1, 2027, physical 12-month hang tags are sold only online and cost $10 more."

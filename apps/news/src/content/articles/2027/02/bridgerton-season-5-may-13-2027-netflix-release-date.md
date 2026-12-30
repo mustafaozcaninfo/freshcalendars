@@ -34,6 +34,11 @@ assets:
         labels: ["Episode 1", "Episode 2", "Episode 3", "Episode 4", "Episode 5", "Episode 6", "Episode 7", "Episode 8"]
       unconfirmed:
         - { label: "Release time", why: "Netflix Tudum's season 5 pages give no time of day" }
+hero:
+  src: ../../../../assets/news/bridgerton-season-5-may-13-2027-netflix-release-date/bridgerton-season-5-may-13-2027-netflix-release-date.jpg
+  alt: "Bridgerton returns May 13, 2027: a calendar page reading Thursday 13, May 2027 All eight episodes"
+  title: "Bridgerton, season 5"
+  caption: "All eight episodes of season 5 debut on Netflix."
 summary:
   - "Netflix Tudum dates Bridgerton season 5 for Thursday, May 13, 2027."
   - "All eight episodes debut on that date."

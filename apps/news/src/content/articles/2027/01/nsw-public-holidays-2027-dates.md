@@ -6,6 +6,20 @@ publishedAt: "2027-01-25T08:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["nsw public holidays 2027", "new south wales public holidays 2027", "nsw long weekends 2027", "anzac day 2027 nsw"]
+downloads:
+  - group: "NSW Public Holidays 2027 Calendar printables"
+    title: "NSW Public Holidays 2027 Calendar"
+    description: "One-page 2027 year calendar with the New South Wales public holidays marked and listed."
+    preview: ../../../../assets/news/nsw-public-holidays-2027/nsw-public-holidays-2027-calendar.png
+    alt: "Printable NSW public holidays 2027 calendar with 12 months and the holiday dates marked and listed"
+    pdf: "/news/downloads/nsw-public-holidays-2027/nsw-public-holidays-2027-calendar.pdf"
+    png: "/news/downloads/nsw-public-holidays-2027/nsw-public-holidays-2027-calendar.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/nsw-public-holidays-2027-dates/nsw-public-holidays-2027-dates.jpg
+  alt: "NSW holidays 2027: a list card with April 26 Anzac additional day, March 26 to 29 Easter, June 14 King's Birthday, Oct. 4 Labour Day"
+  title: "NSW public holidays 2027"
+  caption: "Anzac Day adds a holiday on Monday, April 26."
 summary:
   - "Anzac Day is Sunday, April 25, 2027, and the NSW Government lists an additional day on Monday, April 26."
   - "Christmas Day falls on Saturday, Dec. 25, so additional days follow on Monday, Dec. 27 and Tuesday, Dec. 28."

@@ -6,6 +6,11 @@ publishedAt: "2027-02-10T18:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["bright futures application deadline 2027", "Florida Bright Futures deadline", "FFAA deadline 2027", "Florida Financial Aid Application"]
+hero:
+  src: ../../../../assets/news/florida-bright-futures-deadline-august-31-2027/florida-bright-futures-deadline-august-31-2027.jpg
+  alt: "Bright Futures: Aug. 31, 2027: a timeline card with Oct. 1, 2026 FFAA opens to seniors, April 1, 2027 Four other programs, Aug. 31, 2027 Bright Futures"
+  title: "Florida Bright Futures 2027"
+  caption: "Four other programs on the same Florida form are due April 1."
 summary:
   - "The Florida Bright Futures Scholarship application deadline is Tuesday, Aug. 31, 2027, under the state's 2027-2028 reference guide."
   - "Four other state programs on the same application are due Thursday, April 1, 2027."

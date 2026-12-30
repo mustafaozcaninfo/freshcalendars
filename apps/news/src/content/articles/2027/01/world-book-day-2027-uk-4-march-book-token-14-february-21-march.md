@@ -20,6 +20,11 @@ assets:
       - ["Feb. 14", "Token window opens"]
       - ["March 4", "World Book Day"]
       - ["March 21", "Token window closes"]
+hero:
+  src: ../../../../assets/news/world-book-day-2027-uk-4-march-book-token-14-february-21-march/world-book-day-2027-uk-4-march-book-token-14-february-21-march.jpg
+  alt: "World Book Day is March 4: a timeline card with Feb. 14 Token window opens, March 4 World Book Day, March 21 Token window closes"
+  title: "World Book Day 2027"
+  caption: "The £1/€1.50 book token runs Feb. 14 to March 21, 2027"
 summary:
   - "World Book Day 2027 falls on Thursday, March 4, according to the World Book Day charity."
   - "The £1/€1.50 book token can be used from Sunday, Feb. 14 to Sunday, March 21, 2027, a span of 36 days."

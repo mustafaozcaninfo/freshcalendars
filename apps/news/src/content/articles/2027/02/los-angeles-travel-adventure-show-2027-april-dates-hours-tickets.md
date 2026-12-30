@@ -44,6 +44,20 @@ assets:
         - { text: "Advance online one-day adult ticket: $17.", src: 1, quote: "One Day Adult Ticket: $21 $17" }
         - { text: "Advance online two-day adult ticket: $25.", src: 1, quote: "Two Day Adult Ticket: $29 $25" }
         - { text: "Children 17 and under are free with an adult.", src: 1, quote: "Children 17 and under are free when accompanied by an adult." }
+downloads:
+  - group: "LA Travel Show 2027 Visit Planner printables"
+    title: "LA Travel Show 2027 Visit Planner"
+    description: "One-page planner for the 2027 LA Travel Show in Long Beach with both days' hours, advance adult ticket prices and write-in lines."
+    preview: ../../../../assets/news/la-travel-show-2027/la-travel-show-2027-visit-planner.png
+    alt: "Printable LA Travel Show 2027 visit planner with April 3 and April 4 hours and advance ticket prices"
+    pdf: "/news/downloads/la-travel-show-2027/la-travel-show-2027-visit-planner.pdf"
+    png: "/news/downloads/la-travel-show-2027/la-travel-show-2027-visit-planner.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/los-angeles-travel-adventure-show-2027-april-dates-hours-tickets/los-angeles-travel-adventure-show-2027-april-dates-hours-tickets.jpg
+  alt: "LA Travel Show: April 3-4: a list card with April 3 10 a.m. to 5 p.m., April 4 11 a.m. to 4 p.m., $17 One-day adult, $25 Two-day adult"
+  title: "LA Travel Show 2027"
+  caption: "Public hours and advance adult tickets for Long Beach."
 summary:
   - "The 2027 Los Angeles Travel Show is Saturday, April 3, and Sunday, April 4, at the Long Beach Convention Center."
   - "Public hours are 10 a.m. to 5 p.m. Saturday and 11 a.m. to 4 p.m. Sunday."

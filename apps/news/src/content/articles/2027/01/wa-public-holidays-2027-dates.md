@@ -6,6 +6,20 @@ publishedAt: "2027-01-21T15:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["wa public holidays 2027", "western australia public holidays 2027", "wa day 2027", "wa long weekends 2027"]
+downloads:
+  - group: "Western Australia Public Holidays 2027 Calendar printables"
+    title: "Western Australia Public Holidays 2027 Calendar"
+    description: "One-page 2027 year calendar with the Western Australia public holiday dates marked and listed."
+    preview: ../../../../assets/news/wa-public-holidays-2027/wa-public-holidays-2027-calendar.png
+    alt: "Printable Western Australia public holidays 2027 calendar with 12 months and the holiday dates marked and listed"
+    pdf: "/news/downloads/wa-public-holidays-2027/wa-public-holidays-2027-calendar.pdf"
+    png: "/news/downloads/wa-public-holidays-2027/wa-public-holidays-2027-calendar.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/wa-public-holidays-2027-dates/wa-public-holidays-2027-dates.jpg
+  alt: "WA Day 2027: Monday 7 June: a timeline card with 1 March Labour Day, 26 April Anzac Day, 7 June Western Australia Day, 27 September King's Birthday"
+  title: "Western Australia 2027"
+  caption: "Labour Day is 1 March and King's Birthday is 27 September."
 summary:
   - "Western Australia Day is Monday 7 June 2027, and Labour Day is Monday 1 March."
   - "The government table gives 14 dates for 2027, counting both days where a holiday has two."

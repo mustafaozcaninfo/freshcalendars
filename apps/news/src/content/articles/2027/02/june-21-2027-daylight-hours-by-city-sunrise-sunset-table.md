@@ -6,6 +6,11 @@ publishedAt: "2027-02-08T07:10:00-05:00"
 authors: [jessica-hartwell]
 category: time-change
 keywords: ["daylight hours June 21 2027", "sunrise June 21 2027", "sunset June 21 2027", "June solstice 2027 daylight by city"]
+hero:
+  src: ../../../../assets/news/june-21-2027-daylight-hours-by-city-sunrise-sunset-table/june-21-2027-daylight-hours-by-city-sunrise-sunset-table.jpg
+  alt: "Daylight on June 21, 2027: a list card with 15 h 59 min Seattle, 15 h 14 min Chicago, 15 h 06 min New York, 14 h 26 min Los Angeles, 13 h 45 min Miami"
+  title: "June 21, 2027 daylight hours"
+  caption: "Sunrise to sunset in US cities on the June solstice day."
 summary:
   - "On Monday, June 21, 2027, the June solstice day, Seattle gets 15 h 59 min from sunrise to sunset and Miami gets 13 h 45 min."
   - "Seattle has the latest sunset of the 12 cities, 9:11 p.m.; Phoenix has the earliest, 7:41 p.m."

@@ -60,6 +60,11 @@ internalLinks:
     label: "Printable weekly calendar"
 related: [f1-calendar-2027-race-dates-sprint-weekends-printable, miami-grand-prix-2027-dates-race-time-tickets, las-vegas-grand-prix-2026-schedule-race-time-by-time-zone]
 draft: false
+hero:
+  src: ../../../../assets/news/united-states-grand-prix-2027-austin-dates-race-time/united-states-grand-prix-2027-austin-dates-race-time.jpg
+  alt: "US GP: race October 24: a calendar page reading Sunday 24, October 2027 Race listed 20:00"
+  title: "United States Grand Prix 2027"
+  caption: "Austin race weekend runs October 22 to 24, 2027."
 summary:
   - "The United States Grand Prix 2027 race is on Sunday, October 24, listed at 20:00 by Formula 1."
   - "The weekend at the Circuit of The Americas in Austin, Texas, runs Friday, October 22 to Sunday, October 24."

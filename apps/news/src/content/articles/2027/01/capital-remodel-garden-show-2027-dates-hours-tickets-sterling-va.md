@@ -59,6 +59,20 @@ assets:
           quote: "Children 5 & Under FREE"
       note:
         - "Venue: Expo & Event Center, 21050 Dulles Town Cir, Sterling, VA 20166."
+hero:
+  src: ../../../../assets/news/capital-remodel-garden-show-2027-dates-hours-tickets-sterling-va/capital-remodel-garden-show-2027-dates-hours-tickets-sterling-va.jpg
+  alt: "Capital Remodel Show: Feb. 19-21: a list card with $12 Adults at the door, $10 Adults online, $3 Children 6-12, door, Free Children 5 and under"
+  title: "Capital Remodel Show, 2027"
+  caption: "Three days in Sterling, Virginia, Friday to Sunday."
+downloads:
+  - group: "Capital Remodel + Garden Show 2027 Hours printables"
+    title: "Capital Remodel + Garden Show 2027 Hours"
+    description: "One-page sheet with the daily hours of the 2027 Capital Remodel + Garden Show and its door and online ticket prices."
+    preview: ../../../../assets/news/capital-remodel-garden-show-2027/capital-remodel-garden-show-2027-hours-tickets.png
+    alt: "Printable table of Capital Remodel + Garden Show 2027 hours and ticket prices for Feb. 19-21"
+    pdf: "/news/downloads/capital-remodel-garden-show-2027/capital-remodel-garden-show-2027-hours-tickets.pdf"
+    png: "/news/downloads/capital-remodel-garden-show-2027/capital-remodel-garden-show-2027-hours-tickets.png"
+    pages: 1
 summary:
   - "The 2027 Capital Remodel + Garden Show runs Friday, Feb. 19, through Sunday, Feb. 21."
   - "Hours are 10 a.m. to 8 p.m. on Friday and Saturday, and 10 a.m. to 6 p.m. on Sunday."

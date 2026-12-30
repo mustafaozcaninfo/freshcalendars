@@ -6,6 +6,11 @@ publishedAt: "2027-01-30T14:10:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["vancouver school spring break 2027 dates", "vsb spring break 2027", "vancouver school calendar 2026-27", "vsb calendar 2026-27"]
+hero:
+  src: ../../../../assets/news/vancouver-school-spring-break-2027-dates-vsb/vancouver-school-spring-break-2027-dates-vsb.jpg
+  alt: "Spring break: March 15 to 25: a timeline card with March 12 Last day before break, March 15 Spring break starts, March 25 Spring break ends"
+  title: "Vancouver spring break 2027"
+  caption: "Vancouver schools go back Tuesday, March 30, 2027."
 summary:
   - "The Vancouver School Board lists spring break from March 15, 2027 to March 25, 2027."
   - "The last day of school before the break is Friday, March 12, and the first day back is Tuesday, March 30, 2027."

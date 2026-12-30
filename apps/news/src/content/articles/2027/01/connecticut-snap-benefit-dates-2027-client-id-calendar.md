@@ -6,6 +6,20 @@ publishedAt: "2027-01-22T08:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["Connecticut SNAP benefit dates 2027", "CT SNAP schedule by Client ID", "Connecticut SNAP deposit dates", "DSS SNAP issuance days 2027"]
+downloads:
+  - group: "Connecticut SNAP Benefit Dates 2027 by Client ID printables"
+    title: "Connecticut SNAP Benefit Dates 2027 by Client ID"
+    description: "Connecticut SNAP benefit days by the last two digits of the Client ID, with weekdays for February to May 2027."
+    preview: ../../../../assets/news/snap-2027/connecticut-snap-benefit-dates-2027.png
+    alt: "Printable table of Connecticut SNAP benefit dates 2027 by Client ID digits"
+    pdf: "/news/downloads/snap-2027/connecticut-snap-benefit-dates-2027.pdf"
+    png: "/news/downloads/snap-2027/connecticut-snap-benefit-dates-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/connecticut-snap-benefit-dates-2027-client-id-calendar/connecticut-snap-benefit-dates-2027-client-id-calendar.jpg
+  alt: "Connecticut SNAP: Days 1 to 8: a list card with 00-12 1st of the month, 13-24 2nd of the month, 25-37 3rd of the month, 38-49 4th of the month"
+  title: "Connecticut SNAP 2027"
+  caption: "The last two digits of your Client ID set the day."
 summary:
   - "The Connecticut Department of Social Services (DSS) issues Supplemental Nutrition Assistance Program (SNAP) benefits over the first 8 days of the month, set by the last two digits of the Client ID."
   - "Cash benefits are issued on the 1st of the month only."

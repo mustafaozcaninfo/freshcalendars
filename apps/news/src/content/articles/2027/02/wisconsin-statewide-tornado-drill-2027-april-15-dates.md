@@ -6,6 +6,11 @@ publishedAt: "2027-02-03T14:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["wisconsin statewide tornado drill 2027 date", "wisconsin tornado drill 2027", "readywisconsin tornado drill"]
+hero:
+  src: ../../../../assets/news/wisconsin-statewide-tornado-drill-2027-april-15-dates/wisconsin-statewide-tornado-drill-2027-april-15-dates.jpg
+  alt: "Wisconsin Tornado Drill: April 15: a calendar page reading Thursday 15, April 2027 No time announced"
+  title: "Wisconsin, 2027"
+  caption: "Statewide drills are scheduled for Thursday, April 15, 2027."
 summary:
   - "Wisconsin's next statewide tornado drills are scheduled for Thursday, April 15, 2027."
   - "The Wisconsin Emergency Management release that gives the date has no drill start time."

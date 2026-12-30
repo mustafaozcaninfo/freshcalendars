@@ -6,6 +6,20 @@ publishedAt: "2027-01-22T16:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["seattle minimum wage 2027", "seattle minimum wage", "seattle minimum wage january 1 2027"]
+downloads:
+  - group: "Seattle Minimum Wage 2027 and 2026 printables"
+    title: "Seattle Minimum Wage 2027 and 2026"
+    description: "One-page chart of Seattle's minimum hourly wage for 2027 and 2026, with the date the 2027 rate takes effect."
+    preview: ../../../../assets/news/seattle-minimum-wage-2027/seattle-minimum-wage-2027-chart.png
+    alt: "Printable chart of the Seattle minimum wage for 2027 and 2026"
+    pdf: "/news/downloads/seattle-minimum-wage-2027/seattle-minimum-wage-2027-chart.pdf"
+    png: "/news/downloads/seattle-minimum-wage-2027/seattle-minimum-wage-2027-chart.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/seattle-minimum-wage-2027-22-14-january-1/seattle-minimum-wage-2027-22-14-january-1.jpg
+  alt: "Seattle: $22.14 an hour: a bar chart comparing 2026 $21.30, 2027 $22.14"
+  title: "Seattle minimum wage 2027"
+  caption: "Up $0.84 from $21.30, effective January 1, 2027."
 summary:
   - "Seattle's minimum wage is $22.14 an hour starting Friday, January 1, 2027, according to the city's Office of Labor Standards."
   - "The 2026 rate was $21.30, so the hourly increase is $0.84, or 3.9% by our computation."

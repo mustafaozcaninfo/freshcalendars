@@ -35,6 +35,11 @@ assets:
         - { label: "Price", why: "none found on the pages we read" }
         - { label: "Game Pass tiers", why: "not named in the Xbox Wire post" }
         - { label: "PS5 and Switch 2", why: "named by RPGSite; not confirmed on an official page" }
+hero:
+  src: ../../../../assets/news/wo-long-2-wings-of-ember-release-date-march-4-2027-game-pass/wo-long-2-wings-of-ember-release-date-march-4-2027-game-pass.jpg
+  alt: "Wo Long 2 launches March 4: a calendar page reading Thursday 4, March 2027 Day one on Game Pass"
+  title: "Wo Long 2: Wings of Ember"
+  caption: "Day one on Xbox Game Pass, out Thursday, March 4, 2027."
 summary:
   - "Wo Long 2: Wings of Ember launches Thursday, March 4, 2027, according to the publisher's Steam news."
   - "Xbox Wire says the game is included with Game Pass and available on day one."

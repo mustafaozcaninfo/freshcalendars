@@ -6,6 +6,28 @@ publishedAt: "2027-01-23T10:10:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["cardiff school term dates 2026-27 and 2027-28", "cardiff half term february 2027", "cardiff school holidays 2027", "cardiff school term dates 2027-28"]
+downloads:
+  - group: "Cardiff School Term Dates 2026-27 and 2027-28 printables"
+    title: "Cardiff School Term Dates 2026-27 and 2027-28"
+    description: "A printable table of Cardiff school terms, half terms and listed holidays for 2026-27 and 2027-28."
+    preview: ../../../../assets/news/school-holidays-2027/cardiff-school-term-dates-2026-27-2027-28.png
+    alt: "Printable table of Cardiff school term dates and half terms for 2026-27 and 2027-28"
+    pdf: "/news/downloads/school-holidays-2027/cardiff-school-term-dates-2026-27-2027-28.pdf"
+    png: "/news/downloads/school-holidays-2027/cardiff-school-term-dates-2026-27-2027-28.png"
+    pages: 1
+  - group: "Cardiff School Term Dates 2026-27 and 2027-28 printables"
+    title: "Cardiff School Term Dates 2026-27 and 2027-28 (A4)"
+    description: "A printable table of Cardiff school terms, half terms and listed holidays for 2026-27 and 2027-28. A4 paper."
+    preview: ../../../../assets/news/school-holidays-2027/cardiff-school-term-dates-2026-27-2027-28-a4.png
+    alt: "Printable table of Cardiff school term dates and half terms for 2026-27 and 2027-28, A4"
+    pdf: "/news/downloads/school-holidays-2027/cardiff-school-term-dates-2026-27-2027-28-a4.pdf"
+    png: "/news/downloads/school-holidays-2027/cardiff-school-term-dates-2026-27-2027-28-a4.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/cardiff-school-term-dates-2026-27-2027-28/cardiff-school-term-dates-2026-27-2027-28.jpg
+  alt: "Cardiff half term: 8-12 February: a list card with 8 to 12 Feb. 2027 Spring half term, 31 May to 4 June Summer half term 2027, 20 July 2027 Summer term ends"
+  title: "Cardiff school term dates"
+  caption: "Cardiff school half terms and term dates in 2027."
 summary:
   - "Cardiff's spring half term runs from Monday 8 to Friday 12 February 2027."
   - "The 2027 summer term ends on Tuesday 20 July, and the autumn term starts on Wednesday 1 September."

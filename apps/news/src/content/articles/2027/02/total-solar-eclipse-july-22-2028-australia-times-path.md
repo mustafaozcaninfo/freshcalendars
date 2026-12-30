@@ -6,6 +6,11 @@ publishedAt: "2027-02-12T11:10:00-05:00"
 authors: [jessica-hartwell]
 category: sky-events
 keywords: ["total solar eclipse July 22 2028", "total solar eclipse 2028 Australia time", "2028 eclipse path", "Sydney solar eclipse 2028"]
+hero:
+  src: ../../../../assets/news/total-solar-eclipse-july-22-2028-australia-times-path/total-solar-eclipse-july-22-2028-australia-times-path.jpg
+  alt: "July 22, 2028 total solar eclipse: a list card with 12:55 p.m. Sydney, Saturday, 10:55 p.m. New York, Friday, 7:55 p.m. Los Angeles, Friday"
+  title: "Total solar eclipse 2028"
+  caption: "Greatest eclipse on four city clocks"
 summary:
   - "NASA's decade table lists a total solar eclipse on Saturday, July 22, 2028, with the total path over Australia and New Zealand."
   - "NASA's Sydney table lists the eclipse as total there, with 3 minutes 49 seconds of totality and a magnitude of 1.025."

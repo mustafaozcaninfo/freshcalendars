@@ -58,6 +58,20 @@ assets:
       unconfirmed:
         - { label: "Fireworks & Fountains 2027 dates and prices", why: "Not yet announced" }
         - { label: "Main Fountain Garden opening day", why: "Only the month, May 2027, is given" }
+downloads:
+  - group: "Longwood Gardens Ticket Prices printables"
+    title: "Longwood Gardens Ticket Prices, 2027"
+    description: "Longwood Gardens 2027 General Admission prices for adults, seniors, youth, children, military and members, on one printable page."
+    preview: ../../../../assets/news/longwood-gardens-2027/longwood-gardens-ticket-prices-2027.png
+    alt: "Printable table of Longwood Gardens 2027 ticket prices by visitor group"
+    pdf: "/news/downloads/longwood-gardens-2027/longwood-gardens-ticket-prices-2027.pdf"
+    png: "/news/downloads/longwood-gardens-2027/longwood-gardens-ticket-prices-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/longwood-gardens-2027-tickets-prices-spring-fountains/longwood-gardens-2027-tickets-prices-spring-fountains.jpg
+  alt: "Longwood Gardens 2027: Adult $35: a list card with $35 Adults, 16-64, $31 Seniors, 65+, $26 Military and veterans, $20 Youth, 5-15, Free Children, 4 & under"
+  title: "Longwood Gardens tickets, 2027"
+  caption: "Timed tickets are available through March 25, 2027."
 summary:
   - "General Admission for Jan. 13 to March 25, 2027 is $35 for adults, $31 for seniors and $20 for youth ages 5 to 15."
   - "Children 4 and under get in free, and active US military members and veterans pay $26 with valid ID."

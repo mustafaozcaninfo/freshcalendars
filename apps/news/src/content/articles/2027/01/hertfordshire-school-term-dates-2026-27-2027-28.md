@@ -6,6 +6,28 @@ publishedAt: "2027-01-24T14:10:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["hertfordshire school term dates 2026-27 2027-28", "hertfordshire half term february 2027", "hertfordshire school holidays 2027", "hertfordshire school term dates 2027-28"]
+downloads:
+  - group: "Hertfordshire School Term Dates 2026-27 and 2027-28 printables"
+    title: "Hertfordshire School Term Dates 2026-27 and 2027-28"
+    description: "A printable table of Hertfordshire school term starts, half terms and listed holidays for 2026-27 and 2027-28."
+    preview: ../../../../assets/news/school-holidays-2027/hertfordshire-school-term-dates-2026-27-2027-28.png
+    alt: "Printable table of Hertfordshire school term dates and half terms for 2026-27 and 2027-28"
+    pdf: "/news/downloads/school-holidays-2027/hertfordshire-school-term-dates-2026-27-2027-28.pdf"
+    png: "/news/downloads/school-holidays-2027/hertfordshire-school-term-dates-2026-27-2027-28.png"
+    pages: 1
+  - group: "Hertfordshire School Term Dates 2026-27 and 2027-28 printables"
+    title: "Hertfordshire School Term Dates 2026-27 and 2027-28 (A4)"
+    description: "A printable table of Hertfordshire school term starts, half terms and listed holidays for 2026-27 and 2027-28. A4 paper."
+    preview: ../../../../assets/news/school-holidays-2027/hertfordshire-school-term-dates-2026-27-2027-28-a4.png
+    alt: "Printable table of Hertfordshire school term dates and half terms for 2026-27 and 2027-28, A4"
+    pdf: "/news/downloads/school-holidays-2027/hertfordshire-school-term-dates-2026-27-2027-28-a4.pdf"
+    png: "/news/downloads/school-holidays-2027/hertfordshire-school-term-dates-2026-27-2027-28-a4.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/hertfordshire-school-term-dates-2026-27-2027-28/hertfordshire-school-term-dates-2026-27-2027-28.jpg
+  alt: "Half term: 15-19 February 2027: a list card with 15 to 19 Feb. 2027 February half term, 23 July to 31 Aug. Summer holiday 2027"
+  title: "Hertfordshire term dates"
+  caption: "Hertfordshire school half terms and holidays."
 summary:
   - "Hertfordshire's February half term runs from Monday 15 to Friday 19 February 2027."
   - "The 2027 summer holiday is listed as Friday 23 July to Tuesday 31 August, and term starts Wednesday 1 September."

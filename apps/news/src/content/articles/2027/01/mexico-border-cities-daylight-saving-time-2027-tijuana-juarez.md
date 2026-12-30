@@ -6,6 +6,11 @@ publishedAt: "2027-01-30T08:10:00-05:00"
 authors: [jessica-hartwell]
 category: time-change
 keywords: ["tijuana juarez daylight saving time 2027", "border cities time change 2027 Mexico", "does Tijuana change clocks 2027", "Juarez time change March 2027", "Nuevo Laredo time change 2027"]
+hero:
+  src: ../../../../assets/news/mexico-border-cities-daylight-saving-time-2027-tijuana-juarez/mexico-border-cities-daylight-saving-time-2027-tijuana-juarez.jpg
+  alt: "Border clocks change March 14: a timeline card with March 14 Seasonal time begins, Nov. 7 Seasonal time ends"
+  title: "Mexico border clocks, 2027"
+  caption: "Tijuana and Juárez follow the US dates. Mexico City does not change."
 summary:
   - "Tijuana and Juárez start seasonal time at 2 a.m. on Sunday, March 14, 2027, and end it at 2 a.m. on Sunday, Nov. 7, 2027."
   - "Mexican law keeps a seasonal schedule only for states and municipalities on the northern border, so Mexico City does not change."

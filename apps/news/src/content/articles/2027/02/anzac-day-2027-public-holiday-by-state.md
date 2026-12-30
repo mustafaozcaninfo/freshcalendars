@@ -6,6 +6,11 @@ publishedAt: "2027-02-04T07:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["anzac day 2027 public holiday by state", "anzac day 2027", "anzac day 2027 nsw", "anzac day 2027 wa"]
+hero:
+  src: ../../../../assets/news/anzac-day-2027-public-holiday-by-state/anzac-day-2027-public-holiday-by-state.jpg
+  alt: "Anzac Day 2027: Monday holiday: tiles reading NSW Monday 26 April, Western Australia Monday 26 April, New Zealand Monday 26 April"
+  title: "Anzac Day 2027"
+  caption: "NSW and WA list Monday 26 April as well as Sunday 25 April."
 summary:
   - "Anzac Day is Sunday 25 April 2027, and the NSW Government lists an additional day on Monday 26 April."
   - "The Government of Western Australia lists Anzac Day on both Sunday 25 April and Monday 26 April."

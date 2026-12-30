@@ -6,6 +6,20 @@ publishedAt: "2027-02-02T08:10:00-05:00"
 authors: [christina-gerland]
 category: elections
 keywords: ["Denver municipal election 2027", "Denver election 2027 dates", "Denver 2027 election deadlines", "Denver runoff election 2027"]
+downloads:
+  - group: "Denver Municipal Election 2027 printables"
+    title: "Denver Municipal Election 2027: Dates"
+    description: "One-page sheet of Denver's 2027 municipal election dates, from the petition deadline to the April 6 vote and the June 1 runoff, if needed."
+    preview: ../../../../assets/news/denver-election-2027/denver-municipal-election-2027-dates.png
+    alt: "Denver municipal election 2027 printable with petition, vote center, April 6 Election Day, cure and June 1 runoff dates"
+    pdf: "/news/downloads/denver-election-2027/denver-municipal-election-2027-dates.pdf"
+    png: "/news/downloads/denver-election-2027/denver-municipal-election-2027-dates.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/denver-city-election-2027-april-6-ballot-deadlines/denver-city-election-2027-april-6-ballot-deadlines.jpg
+  alt: "Denver votes April 6, 2027: a timeline card with March 22 Main vote center opens, April 6 Election Day, 7 p.m., April 14 Cure deadline, June 1 Runoff, if needed"
+  title: "Denver city election 2027"
+  caption: "Ballots are due by 7 p.m.; a June 1 runoff follows if needed."
 summary:
   - "The Denver Elections Division will run the 2027 Municipal Election on Tuesday, April 6, 2027, and ballots must be in the Clerk and Recorder's possession by 7 p.m."
   - "The main vote center at the Denver Central Library opens Monday, March 22, and additional vote centers open Monday, March 29."

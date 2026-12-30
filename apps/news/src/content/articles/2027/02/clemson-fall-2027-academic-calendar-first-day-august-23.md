@@ -6,6 +6,20 @@ publishedAt: "2027-02-10T15:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["clemson fall 2027 academic calendar", "clemson fall 2027 first day of classes", "clemson academic calendar 2027-28", "clemson fall 2027 mini sessions"]
+hero:
+  src: ../../../../assets/news/clemson-fall-2027-academic-calendar-first-day-august-23/clemson-fall-2027-academic-calendar-first-day-august-23.jpg
+  alt: "Clemson fall term: Aug. 23: a timeline card with Aug. 23 Fall Term starts, Oct. 15 First Fall ends, Oct. 20 Second Fall starts, Dec. 14 Fall Term ends"
+  title: "Clemson fall 2027 calendar"
+  caption: "The Fall Term runs Aug. 23 to Dec. 14, 2027."
+downloads:
+  - group: "Clemson Fall 2027 Academic Calendar printables"
+    title: "Clemson Fall 2027 Academic Calendar"
+    description: "Clemson fall 2027 term, First Fall, Second Fall and Fall Mini A to D dates with weekdays on one printable page."
+    preview: ../../../../assets/news/clemson-fall-2027/clemson-fall-2027-academic-calendar.png
+    alt: "Printable Clemson fall 2027 academic calendar table with term and session dates and weekdays"
+    pdf: "/news/downloads/clemson-fall-2027/clemson-fall-2027-academic-calendar.pdf"
+    png: "/news/downloads/clemson-fall-2027/clemson-fall-2027-academic-calendar.png"
+    pages: 1
 summary:
   - "Clemson University lists its 2027 Fall Term as Aug. 23 to Dec. 14."
   - "First Fall runs Aug. 23 to Oct. 15, and Second Fall runs Oct. 20 to Dec. 13."

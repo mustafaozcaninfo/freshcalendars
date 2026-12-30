@@ -21,6 +21,11 @@ assets:
       - ["Dates", "June 1 to 4, 2027"]
       - ["Opening day", "Tue., June 1"]
       - ["Halls", "TaiNEX 1 and 2"]
+hero:
+  src: ../../../../assets/news/computex-2027-dates-taipei-june-1-4/computex-2027-dates-taipei-june-1-4.jpg
+  alt: "Computex 2027: June 1 to 4: tiles reading Dates June 1 to 4, 2027, Opening day Tue., June 1, Halls TaiNEX 1 and 2"
+  title: "Computex 2027 · Taipei"
+  caption: "Four days at the Taipei Nangang Exhibition Center, Halls 1 and 2."
 summary:
   - "Computex Taipei returns June 1-4, 2027, a Tuesday through a Friday, according to the organiser."
   - "The organiser's home page names Hall 1 (TaiNEX 1) and Hall 2 (TaiNEX 2) of the Taipei Nangang Exhibition Center."

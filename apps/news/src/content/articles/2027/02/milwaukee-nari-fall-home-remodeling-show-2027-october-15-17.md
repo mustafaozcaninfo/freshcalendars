@@ -41,6 +41,11 @@ assets:
           quote: "Sunday, October 17 ... 10:00 am - 5:00 pm"
       note:
         - "Venue: Wisconsin State Fair Park Expo Center, 8200 W. Greenfield Avenue, West Allis, WI 53214."
+hero:
+  src: ../../../../assets/news/milwaukee-nari-fall-home-remodeling-show-2027-october-15-17/milwaukee-nari-fall-home-remodeling-show-2027-october-15-17.jpg
+  alt: "Fall Home Show: Oct. 15-17: a list card with 12 to 8 p.m. Friday, Oct. 15, 10 a.m. to 7 p.m. Saturday, Oct. 16, 10 a.m. to 5 p.m. Sunday, Oct. 17"
+  title: "Milwaukee NARI Fall Show, 2027"
+  caption: "Three days of show hours at State Fair Park in West Allis."
 summary:
   - "The Milwaukee NARI Fall Home & Remodeling Show runs Friday, Oct. 15, through Sunday, Oct. 17, 2027."
   - "Hours are 12 p.m. to 8 p.m. Friday, 10 a.m. to 7 p.m. Saturday and 10 a.m. to 5 p.m. Sunday."

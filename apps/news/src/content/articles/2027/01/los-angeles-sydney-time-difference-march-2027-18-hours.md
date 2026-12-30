@@ -6,6 +6,11 @@ publishedAt: "2027-01-30T07:10:00-05:00"
 authors: [jessica-hartwell]
 category: time-change
 keywords: ["los angeles to sydney time difference march 2027", "Sydney time difference Los Angeles 2027", "LA to Sydney hours ahead", "Sydney vs California time April 2027"]
+hero:
+  src: ../../../../assets/news/los-angeles-sydney-time-difference-march-2027-18-hours/los-angeles-sydney-time-difference-march-2027-18-hours.jpg
+  alt: "LA to Sydney: 18 hours in March: a timeline card with Jan. 1 19 hours ahead, March 14 18 hours ahead, April 4 17 hours ahead"
+  title: "LA and Sydney, March 2027"
+  caption: "Sydney is 19 hours ahead before March 14 and 17 hours from April 4."
 summary:
   - "Sydney is 19 hours ahead of Los Angeles until Sunday, March 14, 2027, and 18 hours ahead from then into early April."
   - "The gap drops to 17 hours when Sydney ends daylight saving on Sunday, April 4, 2027, which is Saturday, April 3, in Los Angeles."

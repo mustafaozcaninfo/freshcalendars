@@ -40,6 +40,11 @@ assets:
       unconfirmed:
         - { label: "Spectator ticket prices", why: "Not listed on the two Memphis in May pages" }
         - { label: "Team and category counts", why: "Not listed for 2027" }
+hero:
+  src: ../../../../assets/news/memphis-in-may-2027-barbecue-contest-dates-liberty-park-may-12-15/memphis-in-may-2027-barbecue-contest-dates-liberty-park-may-12-15.jpg
+  alt: "Memphis BBQ contest: May 12-15: a timeline card with Feb. 12 Team applications, March 5 Junior Barbecue, March 19 Open Fire, May 12-15 Contest"
+  title: "Memphis in May 2027"
+  caption: "Liberty Park hosts it. Team applications close Feb. 12."
 summary:
   - "The World Championship Barbecue Cooking Contest runs Wednesday, May 12, through Saturday, May 15, 2027, at Liberty Park in Memphis, Tennessee."
   - "Contest team applications are due Friday, Feb. 12, 2027."

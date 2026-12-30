@@ -6,6 +6,20 @@ publishedAt: "2027-01-20T12:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["san antonio trash pickup holiday schedule 2027", "san antonio trash pickup 2027", "san antonio garbage pickup holidays", "san antonio curbside collection holidays"]
+downloads:
+  - group: "San Antonio Trash Pickup Holidays 2027 printables"
+    title: "San Antonio Trash Pickup Holidays 2027"
+    description: "One-page list of San Antonio's 2027 holiday curbside collection changes, from New Year's Week through Labor Day."
+    preview: ../../../../assets/news/san-antonio-trash-pickup-2027/san-antonio-trash-pickup-holidays-2027.png
+    alt: "Printable San Antonio trash pickup holiday schedule for 2027 with seven dates and the curbside collection change for each."
+    pdf: "/news/downloads/san-antonio-trash-pickup-2027/san-antonio-trash-pickup-holidays-2027.pdf"
+    png: "/news/downloads/san-antonio-trash-pickup-2027/san-antonio-trash-pickup-holidays-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/san-antonio-trash-pickup-holiday-schedule-2027/san-antonio-trash-pickup-holiday-schedule-2027.jpg
+  alt: "MLK Week pickup: one day later: a list card with Jan. 18-22 One day later, Jan. 1 Friday to Saturday, May 31 No changes, Sept. 6 No changes"
+  title: "San Antonio trash pickup 2027"
+  caption: "San Antonio lists no change for Memorial Day or Labor Day 2027."
 summary:
   - "In Martin Luther King, Jr. Week, Jan. 18-22, 2027, each San Antonio weekday curbside collection slides one day later, so Friday's moves to Saturday, Jan. 23."
   - "In New Year's Week, Friday collection slid to Saturday, Jan. 2, 2027."

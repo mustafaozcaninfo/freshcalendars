@@ -6,6 +6,11 @@ publishedAt: "2027-01-29T17:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["denver st patricks day parade 2027", "denver st patricks day parade route", "denver st patricks day 2027"]
+hero:
+  src: ../../../../assets/news/st-patricks-day-2027-denver-parade-date-route-march-13/st-patricks-day-2027-denver-parade-date-route-march-13.jpg
+  alt: "Denver parade: Sat., March 13: a calendar page reading Saturday 13, March 2027 Start time TBA"
+  title: "Denver parade, March 13, 2027"
+  caption: "Route from Wynkoop Street to Blake Street at 27th Avenue"
 summary:
   - "Visit Denver lists the Denver St. Patrick's Day Parade for Saturday, March 13, 2027."
   - "The parade starts on Wynkoop Street at 19th Avenue and continues on Blake Street until 27th Avenue."

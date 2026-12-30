@@ -6,6 +6,20 @@ publishedAt: "2027-01-21T07:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["victoria school term dates 2027", "vic school terms 2027", "victorian school holidays 2027", "when does school start in victoria 2027"]
+downloads:
+  - group: "Victoria School Term Dates 2027 printables"
+    title: "Victoria School Term Dates 2027"
+    description: "A one-page table of the four 2027 Victorian school terms, with first day, last day and length in weeks."
+    preview: ../../../../assets/news/school-calendars/victoria-school-term-dates-2027.png
+    alt: "Printable table of Victoria school term dates 2027 with first and last days"
+    pdf: "/news/downloads/school-calendars/victoria-school-term-dates-2027.pdf"
+    png: "/news/downloads/school-calendars/victoria-school-term-dates-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/victoria-school-term-dates-2027/victoria-school-term-dates-2027.jpg
+  alt: "Victoria Term 1: Jan. 28, 2027: a timeline card with Jan. 28 Students start, April 12 Term 2 starts, July 12 Term 3 starts, Oct. 4 Term 4 starts"
+  title: "Victoria school terms 2027"
+  caption: "Four terms for government schools, ending Dec. 17"
 summary:
   - "Students at Victorian government schools start Term 1 on Thursday, Jan. 28, 2027; the term itself begins Wednesday, Jan. 27."
   - "Term 2 runs April 12 to June 25, Term 3 runs July 12 to Sept. 17 and Term 4 runs Oct. 4 to Dec. 17."

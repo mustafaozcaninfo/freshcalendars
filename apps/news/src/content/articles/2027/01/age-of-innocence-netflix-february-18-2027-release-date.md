@@ -32,6 +32,20 @@ assets:
       fill:
         title: "Episodes watched"
         labels: ["Episode 1", "Episode 2", "Episode 3", "Episode 4", "Episode 5", "Episode 6", "Episode 7", "Episode 8"]
+downloads:
+  - group: "The Age of Innocence Episode Tracker 2027 printables"
+    title: "The Age of Innocence Episode Tracker 2027"
+    description: "One-page episode tracker for The Age of Innocence on Netflix: the Feb. 18, 2027 premiere and a line for each of the eight episodes."
+    preview: ../../../../assets/news/the-age-of-innocence-2027/the-age-of-innocence-episode-tracker-2027.png
+    alt: "Printable The Age of Innocence episode tracker with the Feb. 18, 2027 Netflix premiere and eight episode lines"
+    pdf: "/news/downloads/the-age-of-innocence-2027/the-age-of-innocence-episode-tracker-2027.pdf"
+    png: "/news/downloads/the-age-of-innocence-2027/the-age-of-innocence-episode-tracker-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/age-of-innocence-netflix-february-18-2027-release-date/age-of-innocence-netflix-february-18-2027-release-date.jpg
+  alt: "The Age of Innocence: Feb. 18: a calendar page reading Thursday 18, February 2027 All eight episodes"
+  title: "Netflix, February 2027"
+  caption: "All eight episodes premiere on Netflix the same day."
 summary:
   - "Netflix's limited series The Age of Innocence premieres on Thursday, Feb. 18, 2027."
   - "All eight episodes arrive that day."

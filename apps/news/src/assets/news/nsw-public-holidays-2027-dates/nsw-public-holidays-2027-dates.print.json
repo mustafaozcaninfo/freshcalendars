@@ -1,0 +1,24 @@
+{
+  "v": 3,
+  "kit": "year-reference",
+  "hash": "7b4df7061fa57010",
+  "files": [
+    "/news/downloads/nsw-public-holidays-2027/nsw-public-holidays-2027-calendar.pdf"
+  ],
+  "computed": [
+    "Fri., Jan. 1",
+    "Tue., Jan. 26",
+    "Fri., Mar. 26",
+    "Sat., Mar. 27",
+    "Sun., Mar. 28",
+    "Mon., Mar. 29",
+    "Sun., Apr. 25",
+    "Mon., Apr. 26",
+    "Mon., June 14",
+    "Mon., Oct. 4",
+    "Sat., Dec. 25",
+    "Sun., Dec. 26",
+    "Mon., Dec. 27",
+    "Tue., Dec. 28"
+  ]
+}

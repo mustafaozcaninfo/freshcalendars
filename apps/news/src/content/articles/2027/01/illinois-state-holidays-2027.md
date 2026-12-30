@@ -6,6 +6,20 @@ publishedAt: "2027-01-25T17:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["illinois state holidays 2027", "illinois state employee holidays 2027", "illinois state holidays 2027 list", "illinois juneteenth 2027"]
+hero:
+  src: ../../../../assets/news/illinois-state-holidays-2027/illinois-state-holidays-2027.jpg
+  alt: "Illinois holidays: 13 dates: tiles reading 2027 dates 13, Juneteenth June 18, Christmas Dec. 24, General Election None"
+  title: "Illinois state holidays 2027"
+  caption: "State holiday dates for 2027, from Jan. 1 to Dec. 24."
+downloads:
+  - group: "Illinois State Holidays 2027 printables"
+    title: "Illinois State Holidays 2027"
+    description: "One-page 2027 calendar with the 13 Illinois state holiday dates marked and listed, plus ISO week numbers."
+    preview: ../../../../assets/news/illinois-state-holidays-2027/illinois-state-holidays-2027.png
+    alt: "Printable Illinois state holidays 2027 calendar with 13 marked days and a dated legend"
+    pdf: "/news/downloads/illinois-state-holidays-2027/illinois-state-holidays-2027.pdf"
+    png: "/news/downloads/illinois-state-holidays-2027/illinois-state-holidays-2027.png"
+    pages: 1
 summary:
   - "Illinois Central Management Services lists 13 holiday dates for 2027, counting both Thanksgiving days."
   - "Juneteenth is observed on Friday, June 18, and Christmas on Friday, Dec. 24."

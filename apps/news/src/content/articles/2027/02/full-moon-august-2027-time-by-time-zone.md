@@ -6,6 +6,11 @@ publishedAt: "2027-02-10T13:10:00-05:00"
 authors: [jessica-hartwell]
 category: sky-events
 keywords: ["full moon august 2027 time", "full moon august 2027", "august 2027 full moon"]
+hero:
+  src: ../../../../assets/news/full-moon-august-2027-time-by-time-zone/full-moon-august-2027-time-by-time-zone.jpg
+  alt: "August full moon: 3:29 a.m. ET: tiles reading Eastern 3:29 a.m. EDT, Central 2:29 a.m. CDT, Pacific 12:29 a.m. PDT, Hawaii Mon. 9:29 p.m. HST"
+  title: "August full moon, 2027"
+  caption: "Tuesday, Aug. 17, while Hawaii clocks still read Monday."
 summary:
   - "The U.S. Naval Observatory lists the August 2027 full moon at 07:29 Universal Time on Tuesday, Aug. 17."
   - "That is 3:29 a.m. Eastern Daylight Time and 12:29 a.m. Pacific Daylight Time on Tuesday."

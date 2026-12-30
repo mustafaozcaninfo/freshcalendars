@@ -45,6 +45,11 @@ assets:
         - { text: "Cooking food on other than commercial premises is also listed.", src: 1, quote: "Cooking of food on other than commercial premises or cooking of food which is subject to COMAR 26.11.18.06." }
       unconfirmed:
         - { label: "2027 state notice", why: "No 2027 notice found; the dates follow the annual rule" }
+hero:
+  src: ../../../../assets/news/maryland-open-burning-ban-2027-june-1-august-31-counties/maryland-open-burning-ban-2027-june-1-august-31-counties.jpg
+  alt: "Maryland burn ban: June 1: a timeline card with May 31 Last day before ban, June 1 Ban begins, Aug. 31 Last day of ban, Sept. 1 Ban period over"
+  title: "Maryland open burning 2027"
+  caption: "11 counties and Baltimore City, June 1 to Aug. 31, 2027"
 summary:
   - "Maryland's regulation bans open burning from June 1 through August 31 each year in 11 counties and Baltimore City."
   - "In 2027 the ban runs from Tuesday, June 1, through Tuesday, Aug. 31, which is 92 days."

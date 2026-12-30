@@ -6,6 +6,20 @@ publishedAt: "2027-01-31T07:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["thunderbirds 2027 show schedule", "thunderbirds 2027 dates", "thunderbirds 2027 locations", "air force thunderbirds 2027"]
+downloads:
+  - group: "Thunderbirds 2027 Show Schedule Planner printables"
+    title: "Thunderbirds 2027 Show Schedule Planner"
+    description: "One-page Thunderbirds 2027 planner with selected show dates and flyovers from the U.S. Air Force team's list and blank rows for travel plans."
+    preview: ../../../../assets/news/thunderbirds-2027/thunderbirds-show-planner-2027.png
+    alt: "Printable Thunderbirds 2027 show schedule planner with selected dates, locations and blank rows"
+    pdf: "/news/downloads/thunderbirds-2027/thunderbirds-show-planner-2027.pdf"
+    png: "/news/downloads/thunderbirds-2027/thunderbirds-show-planner-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/thunderbirds-2027-show-schedule/thunderbirds-2027-show-schedule.jpg
+  alt: "Thunderbirds open March 20: a timeline card with March 20-21 Arizona, May 1-2 Utah, June 26-27 Dayton, Ohio, Oct. 30-31 Sanford, Florida"
+  title: "Thunderbirds 2027 season"
+  caption: "Selected 2027 stops from the U.S. Air Force team's list."
 summary:
   - "The U.S. Air Force Thunderbirds list March 20-21, 2027, at Davis-Monthan Air Force Base in Arizona as a show date."
   - "Stops on the team's list include Augusta, Hill Air Force Base, Dayton, Chicago and Little Rock, with Sanford, Florida, as the final stop Oct. 30-31."

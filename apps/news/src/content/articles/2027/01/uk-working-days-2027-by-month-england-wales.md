@@ -6,6 +6,11 @@ publishedAt: "2027-01-27T06:10:00-05:00"
 authors: [jessica-hartwell]
 category: calendar-guides
 keywords: ["working days in 2027 uk by month", "UK working days 2027", "working days 2027 England and Wales"]
+hero:
+  src: ../../../../assets/news/uk-working-days-2027-by-month-england-wales/uk-working-days-2027-by-month-england-wales.jpg
+  alt: "253 working days in 2027: tiles reading Working days 253, Weekdays 261, Bank holidays 8, May working days 19"
+  title: "Working days · 2027"
+  caption: "England and Wales: weekdays minus eight bank holidays."
 summary:
   - "England and Wales have 253 working days in 2027: 261 weekdays minus eight bank holidays, by our count from the GOV.UK list."
   - "May has 19 working days, the fewest of 2027. April, June, July, September and November have 22 each."

@@ -6,6 +6,20 @@ publishedAt: "2027-02-01T14:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["twins 2027 home opener", "twins 2027 home opener time", "twins 2027 schedule", "twins first homestand 2027"]
+downloads:
+  - group: "Twins 2027 First Homestand Schedule printables"
+    title: "Twins 2027 First Homestand Schedule"
+    description: "Printable Twins 2027 first homestand schedule: seven Target Field games from April 2 to April 8, with first pitch in ET, CT, MT and PT."
+    preview: ../../../../assets/news/twins-2027/twins-2027-first-homestand-schedule.png
+    alt: "Printable table of the Twins 2027 first homestand with dates, opponents and first-pitch times in four U.S. time zones"
+    pdf: "/news/downloads/twins-2027/twins-2027-first-homestand-schedule.pdf"
+    png: "/news/downloads/twins-2027/twins-2027-first-homestand-schedule.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/twins-2027-home-opener-april-2-rays-first-pitch-schedule/twins-2027-home-opener-april-2-rays-first-pitch-schedule.jpg
+  alt: "Twins home opener April 2: a calendar page reading Friday 2, April 2027 First pitch 3:10 p.m. CT"
+  title: "Twins home opener 2027"
+  caption: "First pitch 3:10 p.m. CT against the Rays at Target Field."
 summary:
   - "The Minnesota Twins open at home on Friday, April 2, 2027, against the Tampa Bay Rays at Target Field, with first pitch at 3:10 p.m. CT."
   - "The first homestand is seven games from April 2 to April 8: four against the Rays, then three against the Washington Nationals."

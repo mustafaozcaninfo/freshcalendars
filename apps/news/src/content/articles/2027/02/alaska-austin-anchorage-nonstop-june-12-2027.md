@@ -31,6 +31,11 @@ assets:
       rows:
         - { date: "2027-06-12", cells: { "What happens": "Weekly Saturday nonstop begins", "Local times": "Austin 5:40 p.m. to Anchorage 10:00 p.m." }, src: 1, quote: ["Beginning June 12, 2027, the new seasonal AUS–ANC service will operate once weekly on Saturdays", "Departs at 5:40 p.m.", "Arrives at 10:00 p.m."] }
         - { date: "2027-08-07", cells: { "What happens": "Service runs through this date", "Local times": "Anchorage 8:00 p.m. to Austin 6:00 a.m." }, src: 1, quote: ["through August 7, 2027, aboard a Boeing 737.", "Departs at 8:00 p.m.", "Arrives at 6:00 a.m."] }
+hero:
+  src: ../../../../assets/news/alaska-austin-anchorage-nonstop-june-12-2027/alaska-austin-anchorage-nonstop-june-12-2027.jpg
+  alt: "Austin to Anchorage nonstop: a calendar page reading Saturday 12, June 2027 Weekly to Aug. 7"
+  title: "Austin to Anchorage, 2027"
+  caption: "Alaska Airlines' Saturday service starts June 12, 2027"
 summary:
   - "Alaska Airlines' Austin to Anchorage nonstop begins Saturday, June 12, 2027, and runs once a week through Aug. 7."
   - "The season covers 9 Saturdays on a Boeing 737."

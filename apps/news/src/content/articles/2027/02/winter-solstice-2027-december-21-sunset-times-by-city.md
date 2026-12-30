@@ -6,6 +6,11 @@ publishedAt: "2027-02-11T19:10:00-05:00"
 authors: [jessica-hartwell]
 category: time-change
 keywords: ["winter solstice 2027 sunset times", "sunset December 21 2027", "sunrise December 21 2027", "daylight hours December 21 2027"]
+hero:
+  src: ../../../../assets/news/winter-solstice-2027-december-21-sunset-times-by-city/winter-solstice-2027-december-21-sunset-times-by-city.jpg
+  alt: "Sunset times on Dec. 21, 2027: a list card with 4:20 p.m. Seattle, 4:22 p.m. Chicago, 4:32 p.m. New York, 5:35 p.m. Miami, 5:40 p.m. San Antonio"
+  title: "Winter solstice · Dec. 21, 2027"
+  caption: "Local sunset in US cities around the winter solstice."
 summary:
   - "On Tuesday, December 21, 2027, Seattle's sunset is 4:20 p.m. and San Antonio's is 5:40 p.m., both in local standard time."
   - "Miami gets 10 h 32 min from sunrise to sunset and Seattle gets 8 h 25 min, a gap of 2 h 07 min."

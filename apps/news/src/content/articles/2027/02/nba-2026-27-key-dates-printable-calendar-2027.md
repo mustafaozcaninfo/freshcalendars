@@ -6,6 +6,20 @@ publishedAt: "2027-02-02T18:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["NBA 2027 key dates", "NBA trade deadline 2027", "NBA schedule printable 2027", "NBA Play-In Tournament 2027"]
+hero:
+  src: ../../../../assets/news/nba-2026-27-key-dates-printable-calendar-2027/nba-2026-27-key-dates-printable-calendar-2027.jpg
+  alt: "NBA trade deadline is Feb. 11: a timeline card with Feb. 11 Trade deadline, Feb. 19-21 All-Star in Phoenix, April 11 Regular season ends"
+  title: "NBA 2027 key dates"
+  caption: "All-Star is Feb. 19-21 and the Play-In Tournament is April 13-16."
+downloads:
+  - group: "NBA Key Dates 2027 printables"
+    title: "NBA Key Dates 2027: February to April"
+    description: "Printable list of NBA key dates from the Feb. 3 Pioneers Classic to the April 13-16 Play-In Tournament, with weekdays."
+    preview: ../../../../assets/news/nba-key-dates-2027/nba-key-dates-february-april-2027.png
+    alt: "Printable NBA 2027 key dates list with the trade deadline, All-Star, regular season finale and Play-In Tournament"
+    pdf: "/news/downloads/nba-key-dates-2027/nba-key-dates-february-april-2027.pdf"
+    png: "/news/downloads/nba-key-dates-2027/nba-key-dates-february-april-2027.png"
+    pages: 1
 summary:
   - "The NBA Trade Deadline is Thursday, Feb. 11, 2027, according to NBA.com's 2026-27 key dates."
   - "NBA All-Star 2027 is Feb. 19-21 in Phoenix, AZ, inside an All-Star break that runs Feb. 19-24."

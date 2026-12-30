@@ -61,6 +61,11 @@ internalLinks:
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
 related: [new-york-boat-show-2027-dates-hours-javits-tickets, ny-auto-show-2027-dates-hours-javits-center-tickets, ces-2027-dates-keynotes-las-vegas]
+hero:
+  src: ../../../../assets/news/toy-fair-new-york-2027-dates-javits-center-february-20-23/toy-fair-new-york-2027-dates-javits-center-february-20-23.jpg
+  alt: "Toy Fair 2027: Feb. 20-23: a ring around 4 show days, Feb. 20-23, 2027"
+  title: "Toy Fair New York, February 2027"
+  caption: "Javits Center show with registration in advance, not at the door."
 summary:
   - "Toy Fair New York 2027 runs Saturday, Feb. 20, through Tuesday, Feb. 23, at the Javits Center."
   - "Attendees register in advance, since there is no on-site registration."

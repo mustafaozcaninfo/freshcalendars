@@ -6,6 +6,11 @@ publishedAt: "2027-02-08T13:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["kansas cell phone ban school zone", "kansas school zone phone fines 2027", "kansas construction zone phone law", "kansas SB 366"]
+hero:
+  src: ../../../../assets/news/kansas-school-zone-cell-phone-ban-fines-july-1-2027/kansas-school-zone-cell-phone-ban-fines-july-1-2027.jpg
+  alt: "Kansas zone phone fines: July 1: a timeline card with July 1, 2026 Law in effect, July 1, 2027 $60 fines start"
+  title: "Kansas zone phone ban"
+  caption: "Warnings give way to $60 fines on Thursday, July 1, 2027."
 summary:
   - "Kansas law enforcement officers issue warnings, not fines, for violations until July 1, 2027, the Kansas State Department of Education (KSDE) said."
   - "After the warning period, violators are subject to $60 fines. July 1, 2027, is a Thursday."

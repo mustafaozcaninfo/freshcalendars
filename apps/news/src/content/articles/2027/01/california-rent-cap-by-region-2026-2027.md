@@ -6,6 +6,20 @@ publishedAt: "2027-01-23T06:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["california rent cap by region 2026 2027", "california rent cap 2027", "california rent increase limit", "los angeles area rent cap", "san francisco area rent cap"]
+downloads:
+  - group: "California Rent Cap by Region printables"
+    title: "California Rent Cap by Region, 2026-2027"
+    description: "Printable table of California's statewide rent increase caps for five areas, with the 2025-26 and 2026-27 percentages side by side."
+    preview: ../../../../assets/news/california-rent-cap-2026-2027/california-rent-cap-by-region-2026-2027.png
+    alt: "Printable table of the California rent cap by region, comparing 2025-26 and 2026-27 percentages"
+    pdf: "/news/downloads/california-rent-cap-2026-2027/california-rent-cap-by-region-2026-2027.pdf"
+    png: "/news/downloads/california-rent-cap-2026-2027/california-rent-cap-by-region-2026-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/california-rent-cap-by-region-2026-2027/california-rent-cap-by-region-2026-2027.jpg
+  alt: "California rent cap: 8.1% to 8.8%: a list card with 8.8% San Francisco Area, 8.7% Los Angeles Area, 8.6% All Other Counties, 8.2% San Diego Area"
+  title: "California rent cap 2026-2027"
+  caption: "Increases starting Aug. 1, 2026 to July 31, 2027, by area."
 summary:
   - "California's statewide rent increase caps run from 8.1% to 8.8% for increases starting Aug. 1, 2026, through July 31, 2027."
   - "The San Francisco Area cap is 8.8%, up from 6.3% for the 2025-26 period."

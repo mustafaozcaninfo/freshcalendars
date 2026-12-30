@@ -6,6 +6,11 @@ publishedAt: "2027-02-08T10:10:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["henley royal regatta 2027 dates tickets", "henley royal regatta 2027", "henley regatta enclosure tickets"]
+hero:
+  src: ../../../../assets/news/henley-royal-regatta-2027-dates-enclosure-tickets/henley-royal-regatta-2027-dates-enclosure-tickets.jpg
+  alt: "Henley Regatta: June 29 to July 4: a calendar page reading Tuesday 29, June 2027 To Sunday, July 4"
+  title: "Henley Royal Regatta 2027"
+  caption: "Tuesday to Sunday. Each day is booked on its own."
 summary:
   - "Henley Royal Regatta 2027 takes place from Tuesday, June 29 to Sunday, July 4, according to the organiser."
   - "The organiser lists the Riverside, Pavilions and Boaters enclosures, Private Pavilions and Reserved Picnic Tables."

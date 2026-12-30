@@ -43,6 +43,20 @@ assets:
       note:
         - "Children ages 4 to 17, online: from €11."
         - "Last entry: 6:15 p.m."
+downloads:
+  - group: "Keukenhof 2027 Ticket and Parking Prices printables"
+    title: "Keukenhof 2027 Ticket and Parking Prices"
+    description: "One-page sheet with Keukenhof 2027 season dates, online and on-site prices for adults, groups and parking, and the online child price."
+    preview: ../../../../assets/news/keukenhof-2027/keukenhof-2027-ticket-parking-prices.png
+    alt: "Printable table of Keukenhof 2027 ticket and parking prices, online and at the site"
+    pdf: "/news/downloads/keukenhof-2027/keukenhof-2027-ticket-parking-prices.pdf"
+    png: "/news/downloads/keukenhof-2027/keukenhof-2027-ticket-parking-prices.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/keukenhof-2027-opening-dates-ticket-prices/keukenhof-2027-opening-dates-ticket-prices.jpg
+  alt: "Keukenhof Opens March 18, 2027: a list card with €21 Adults, online, €27 Adults, box office, €11 Ages 4 to 17, online, €10 Parking, online"
+  title: "Keukenhof 2027 season"
+  caption: "The season runs to May 9, with adult tickets from €21 online."
 summary:
   - "Keukenhof's 2027 season runs from Thursday, March 18, through Sunday, May 9."
   - "Online tickets start at €21 for adults and €11 for children ages 4 to 17."

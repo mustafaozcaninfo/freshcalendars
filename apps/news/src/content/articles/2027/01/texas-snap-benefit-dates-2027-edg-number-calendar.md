@@ -6,6 +6,20 @@ publishedAt: "2027-01-23T19:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["Texas SNAP benefit dates 2027 by EDG number", "Texas SNAP deposit dates 2027", "Texas SNAP schedule by EDG number"]
+downloads:
+  - group: "Texas SNAP Benefit Dates 2027 by EDG Number printables"
+    title: "Texas SNAP Benefit Dates 2027 by EDG Number"
+    description: "Texas SNAP benefit days by the last two digits of the EDG number, with weekdays for February to May 2027."
+    preview: ../../../../assets/news/snap-2027/texas-snap-benefit-dates-2027.png
+    alt: "Printable table of Texas SNAP benefit dates 2027 by EDG number digits"
+    pdf: "/news/downloads/snap-2027/texas-snap-benefit-dates-2027.pdf"
+    png: "/news/downloads/snap-2027/texas-snap-benefit-dates-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/texas-snap-benefit-dates-2027-edg-number-calendar/texas-snap-benefit-dates-2027-edg-number-calendar.jpg
+  alt: "Texas SNAP: Days 1 to 28: a list card with 00-03 1st of the month, 04-06 2nd of the month, 07-10 3rd of the month, 11-13 4th of the month"
+  title: "Texas SNAP 2027"
+  caption: "The last two digits of your EDG number set the day."
 summary:
   - "The Texas Works Handbook staggers Supplemental Nutrition Assistance Program (SNAP) benefits from the 1st through the 28th of the month by the last two digits of the Eligibility Determination Group (EDG) number."
   - "Households certified before May 1, 2023, keep their existing issuance schedule unless a break of at least six months is followed by a new application after that date."

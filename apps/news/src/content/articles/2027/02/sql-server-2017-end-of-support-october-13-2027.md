@@ -20,6 +20,11 @@ assets:
       - ["Sept. 29, 2017", "Support starts"]
       - ["Oct. 12, 2022", "Mainstream support ends"]
       - ["Oct. 13, 2027", "Extended support ends"]
+hero:
+  src: ../../../../assets/news/sql-server-2017-end-of-support-october-13-2027/sql-server-2017-end-of-support-october-13-2027.jpg
+  alt: "SQL Server 2017 ends Oct. 13, 2027: a timeline card with Sept. 29, 2017 Support starts, Oct. 12, 2022 Mainstream support ends, Oct. 13"
+  title: "Microsoft support dates, 2027"
+  caption: "Start, mainstream end and extended end dates from Microsoft"
 summary:
   - "Microsoft lists the extended end date for SQL Server 2017 as Wednesday, Oct. 13, 2027, at 6:59:59 a.m. PT."
   - "Mainstream support ended on Wednesday, Oct. 12, 2022, and support started on Friday, Sept. 29, 2017."

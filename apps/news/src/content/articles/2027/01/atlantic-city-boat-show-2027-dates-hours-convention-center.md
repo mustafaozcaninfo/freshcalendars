@@ -48,6 +48,11 @@ assets:
           quote: ["February 24-28, 2027", "Sunday: 10am-6pm"]
       note:
         - "Venue: Atlantic City Convention Center, 1 Convention Boulevard, Atlantic City, NJ 08401."
+hero:
+  src: ../../../../assets/news/atlantic-city-boat-show-2027-dates-hours-convention-center/atlantic-city-boat-show-2027-dates-hours-convention-center.jpg
+  alt: "Boat Show: Feb. 24-28, 2027: a list card with Noon-8 p.m. Wednesday to Friday, 10 a.m.-8 p.m. Saturday, Feb. 27, 10 a.m.-6 p.m. Sunday, Feb. 28"
+  title: "Atlantic City Boat Show 2027"
+  caption: "Five days at the Atlantic City Convention Center."
 summary:
   - "The 2027 Atlantic City Boat Show runs Wednesday, Feb. 24, through Sunday, Feb. 28."
   - "The venue is the Atlantic City Convention Center, 1 Convention Boulevard, Atlantic City, NJ 08401."

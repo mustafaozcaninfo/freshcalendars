@@ -6,6 +6,11 @@ publishedAt: "2027-02-08T18:10:00-05:00"
 authors: [jessica-hartwell]
 category: sky-events
 keywords: ["full moon july 2027 time", "full moon july 2027", "july 2027 full moon"]
+hero:
+  src: ../../../../assets/news/full-moon-july-2027-time-by-time-zone/full-moon-july-2027-time-by-time-zone.jpg
+  alt: "July full moon: 11:45 a.m. ET: tiles reading Eastern 11:45 a.m. EDT, Central 10:45 a.m. CDT, Pacific 8:45 a.m. PDT, Hawaii 5:45 a.m. HST"
+  title: "July full moon, 2027"
+  caption: "Sunday, July 18, with morning times from Eastern to Hawaii."
 summary:
   - "The U.S. Naval Observatory lists the July 2027 full moon at 15:45 Universal Time on Sunday, July 18."
   - "That is 11:45 a.m. Eastern Daylight Time, 8:45 a.m. Pacific Daylight Time and 5:45 a.m. in Hawaii."

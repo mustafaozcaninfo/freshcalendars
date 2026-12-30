@@ -7,6 +7,20 @@ authors: [jessica-hartwell]
 category: entertainment
 keywords: ["otakon 2027 badge prices", "otakon 2027 membership", "otakon 2027 dates", "otakon badge mailing deadline"]
 dateline: "Washington"
+downloads:
+  - group: "Otakon 2027 Planner printables"
+    title: "Otakon 2027 Planner: Washington, D.C., Aug. 6-8"
+    description: "A one-page Otakon 2027 planner with the May 21 badge mailing deadline, the Aug. 6-8 single-day prices and hours, and a plan column."
+    preview: ../../../../assets/news/otakon-2027/otakon-2027-badge-planner.png
+    alt: "Otakon 2027 planner listing the May 21 mailing deadline and the three convention days with a column for plans"
+    pdf: "/news/downloads/otakon-2027/otakon-2027-badge-planner.pdf"
+    png: "/news/downloads/otakon-2027/otakon-2027-badge-planner.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/otakon-2027-membership-prices-and-mailing-deadlines/otakon-2027-membership-prices-and-mailing-deadlines.jpg
+  alt: "Weekend $95 through May 21: a timeline card with May 21 $95, badge mailed, May 22 $105, pickup only, Aug. 6 $120 during the con"
+  title: "Otakon 2027, Washington, D.C."
+  caption: "Otakon 2027 runs Aug. 6-8 in Washington, D.C."
 summary:
   - "Otakon 2027 runs Friday, Aug. 6, to Sunday, Aug. 8, at the Walter E. Washington Convention Center."
   - "The $95 weekend badge comes with free mailing if ordered by 11 p.m. Eastern on Friday, May 21, 2027."

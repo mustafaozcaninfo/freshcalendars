@@ -6,6 +6,20 @@ publishedAt: "2027-01-22T07:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["wisconsin state park pass 2027", "wisconsin state park sticker 2027 price", "wisconsin vehicle admission pass", "wisconsin senior state park pass"]
+downloads:
+  - group: "Wisconsin State Park Pass 2027 Sheet printables"
+    title: "Wisconsin State Park Pass 2027 Sheet"
+    description: "One-page Wisconsin state park pass sheet for 2027 with resident, nonresident and senior prices, places to buy and lines for the pass dates."
+    preview: ../../../../assets/news/wisconsin-state-park-pass-2027/wisconsin-state-park-pass-2027-sheet.png
+    alt: "Printable Wisconsin state park pass 2027 sheet with prices, places to buy and lines to write pass dates"
+    pdf: "/news/downloads/wisconsin-state-park-pass-2027/wisconsin-state-park-pass-2027-sheet.pdf"
+    png: "/news/downloads/wisconsin-state-park-pass-2027/wisconsin-state-park-pass-2027-sheet.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/wisconsin-state-park-vehicle-pass-2027-prices-new-design-january-1/wisconsin-state-park-vehicle-pass-2027-prices-new-design-january-1.jpg
+  alt: "Wisconsin park pass: $28: tiles reading Residents $28, Nonresidents $50, Residents 65 or older $13"
+  title: "Wisconsin state parks, 2027"
+  caption: "The 12-month vehicle pass price for Wisconsin residents."
 summary:
   - "A 12-month vehicle admission pass costs $28 for Wisconsin residents and $50 for nonresidents, the Department of Natural Resources said on Sept. 24, 2026."
   - "Residents aged 65 or older can get a senior annual pass for $13."

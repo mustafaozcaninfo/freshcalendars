@@ -6,6 +6,11 @@ publishedAt: "2027-01-24T11:10:00-05:00"
 authors: [jessica-hartwell]
 category: sky-events
 keywords: ["new moon dates 2027", "new moon 2027", "when is the new moon in 2027", "new moon calendar 2027", "new moon times 2027"]
+hero:
+  src: ../../../../assets/news/new-moon-dates-2027-times-by-time-zone/new-moon-dates-2027-times-by-time-zone.jpg
+  alt: "13 new moons in 2027: a list card with Aug. 2 6:05 a.m. EDT, Aug. 31 1:41 p.m. EDT, Jan. 7 3:24 p.m. EST, Dec. 27 3:12 p.m. EST"
+  title: "2027 new moon dates"
+  caption: "Two of them fall in August. Times are Eastern."
 summary:
   - "2027 has 13 new moons, from Thursday, Jan. 7 to Monday, Dec. 27, based on U.S. Naval Observatory times."
   - "August has two new moons: Monday, Aug. 2 and Tuesday, Aug. 31."

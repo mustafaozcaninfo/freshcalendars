@@ -48,6 +48,11 @@ assets:
         - { text: "The Summer Open Burn Ban runs May 1 to September 30 in 54 counties.", src: 1, quote: "The Summer Open Burn Ban runs from May 1 - September 30 and includes 54 counties in Georgia." }
       unconfirmed:
         - { label: "2027 county list", why: "No 2027 notice found; the counties are from the current EPD page" }
+hero:
+  src: ../../../../assets/news/georgia-summer-burn-ban-2027-may-1-september-30-54-counties/georgia-summer-burn-ban-2027-may-1-september-30-54-counties.jpg
+  alt: "Georgia burn ban: May 1: tiles reading Ban starts May 1, Ban ends Sept. 30, Counties 54, Days in 2027 153"
+  title: "Georgia open burning ban 2027"
+  caption: "54 counties, May 1 to Sept. 30"
 summary:
   - "Georgia's summer open burning ban runs May 1 to Sept. 30 each year and covers 54 counties."
   - "In 2027 that window opens on Saturday, May 1, and closes on Thursday, Sept. 30, a span of 153 days."

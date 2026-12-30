@@ -32,6 +32,20 @@ assets:
       unconfirmed:
         - { label: "Price", why: "The official page says it varies by platform, retailer and region" }
         - { label: "Release time", why: "The official page gives no release time" }
+downloads:
+  - group: "Exodus Release Date Tracker printables"
+    title: "Exodus Release Date Tracker, 2027"
+    description: "Exodus launch day to tick off: Wednesday, April 7, 2027, on PlayStation 5, Xbox Series X|S and PC, with boxes for a pre-order and your copy."
+    preview: ../../../../assets/news/exodus-2027/exodus-release-date-tracker-2027.png
+    alt: "Printable Exodus release tracker with the April 7, 2027 launch date for PlayStation 5, Xbox Series X|S and PC"
+    pdf: "/news/downloads/exodus-2027/exodus-release-date-tracker-2027.pdf"
+    png: "/news/downloads/exodus-2027/exodus-release-date-tracker-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/exodus-release-date-april-7-2027-editions-platforms/exodus-release-date-april-7-2027-editions-platforms.jpg
+  alt: "Exodus arrives April 7, 2027: a calendar page reading Wednesday 7, April 2027 PS5, Xbox and PC"
+  title: "Exodus on PS5, Xbox and PC"
+  caption: "Physical copies are Standard Edition only, on PS5 and Xbox."
 summary:
   - "The official Exodus site gives Wednesday, April 7, 2027, as the launch date."
   - "Platforms are PlayStation 5, Xbox Series X|S and PC through Steam and the Epic Games Store."

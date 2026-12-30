@@ -6,6 +6,20 @@ publishedAt: "2027-01-20T17:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["queensland school term dates 2027", "qld school holidays 2027", "qld term dates 2027", "queensland school holidays 2027"]
+downloads:
+  - group: "Queensland School Term Dates 2027 printables"
+    title: "Queensland School Term Dates 2027"
+    description: "Queensland 2027 school terms with start and end dates, weeks in each term and the holiday that follows, on one page."
+    preview: ../../../../assets/news/queensland-school-term-dates-2027/queensland-school-term-dates-2027.png
+    alt: "Printable Queensland school term dates 2027 table with four terms, their weeks and the holidays after them"
+    pdf: "/news/downloads/queensland-school-term-dates-2027/queensland-school-term-dates-2027.pdf"
+    png: "/news/downloads/queensland-school-term-dates-2027/queensland-school-term-dates-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/queensland-school-term-dates-2027/queensland-school-term-dates-2027.jpg
+  alt: "Term 1 starts Jan. 27: a timeline card with Jan. 27 Term 1 starts, April 12 Term 2 starts, July 12 Term 3 starts, Oct. 5 Term 4 starts"
+  title: "Queensland school terms 2027"
+  caption: "Queensland's four school terms begin between January and October."
 summary:
   - "Term 1 runs from Wednesday, Jan. 27 to Thursday, March 25, 2027, and Term 4 ends Friday, Dec. 10."
   - "The four terms are 9, 11, 10 and 10 weeks long, per the Queensland Department of Education."

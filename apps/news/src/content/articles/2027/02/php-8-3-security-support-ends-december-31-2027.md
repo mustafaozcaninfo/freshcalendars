@@ -20,6 +20,11 @@ assets:
       - ["Nov. 23, 2023", "8.3 initial release"]
       - ["Dec. 31, 2025", "Active support ended"]
       - ["Dec. 31, 2027", "Security support ends"]
+hero:
+  src: ../../../../assets/news/php-8-3-security-support-ends-december-31-2027/php-8-3-security-support-ends-december-31-2027.jpg
+  alt: "PHP 8.3 Ends Dec. 31, 2027: a timeline card with Nov. 23, 2023 8.3 initial release, Dec. 31, 2025 Active support ended, Dec. 31, 2027 Security support ends"
+  title: "PHP 8.3 support dates"
+  caption: "Security support is the last date in the PHP 8.3 row."
 summary:
   - "PHP.net lists Friday, Dec. 31, 2027, as the date PHP 8.3 security support runs until."
   - "Active support for PHP 8.3 ran until Wednesday, Dec. 31, 2025, after an initial release on Nov. 23, 2023."

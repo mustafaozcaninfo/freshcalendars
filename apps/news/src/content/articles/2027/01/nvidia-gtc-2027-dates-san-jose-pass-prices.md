@@ -6,6 +6,11 @@ publishedAt: "2027-01-30T13:10:00-05:00"
 authors: [jessica-hartwell]
 category: gaming-tech
 keywords: ["nvidia gtc 2027 dates", "nvidia gtc 2027 pass prices", "gtc 2027 san jose", "nvidia gtc 2027 keynote"]
+hero:
+  src: ../../../../assets/news/nvidia-gtc-2027-dates-san-jose-pass-prices/nvidia-gtc-2027-dates-san-jose-pass-prices.jpg
+  alt: "Nvidia GTC 2027: March 15-18: a timeline card with March 14 Full-day workshops, March 15 Keynote, March 18 Final day"
+  title: "Nvidia GTC 2027, San Jose"
+  caption: "Workshops are March 14 and the keynote is March 15 in San Jose."
 summary:
   - "Nvidia GTC 2027 is set for Monday, March 15, through Thursday, March 18, in San Jose, California, per Nvidia's event page."
   - "Full-day workshops are Sunday, March 14, and the keynote is Monday, March 15. No keynote start time is listed."

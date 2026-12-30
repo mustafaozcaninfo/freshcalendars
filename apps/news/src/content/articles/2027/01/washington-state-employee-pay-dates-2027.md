@@ -67,6 +67,20 @@ assets:
         - cells: { month: "December", first: "Fri., Dec. 10", second: "Thu., Dec. 23" }
           src: 1
           quote: "Friday, December 10, 2027 ... Thursday, December 23, 2027"
+downloads:
+  - group: "Washington State Employee Pay Dates 2027 printables"
+    title: "Washington State Employee Pay Dates 2027"
+    description: "One-page sheet of the 24 Washington state employee pay dates for 2027, two for each month with weekdays."
+    preview: ../../../../assets/news/washington-state-pay-dates-2027/washington-state-employee-pay-dates-2027.png
+    alt: "Printable table of Washington state employee pay dates 2027, 24 paydays by month from Jan. 11 to Dec. 23"
+    pdf: "/news/downloads/washington-state-pay-dates-2027/washington-state-employee-pay-dates-2027.pdf"
+    png: "/news/downloads/washington-state-pay-dates-2027/washington-state-employee-pay-dates-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/washington-state-employee-pay-dates-2027/washington-state-employee-pay-dates-2027.jpg
+  alt: "24 Washington state paydays: a list card with Jan. 11 Monday, Jan. 25 Monday, Feb. 10 Wednesday, Feb. 25 Thursday"
+  title: "Washington state paydays 2027"
+  caption: "The 2027 dates open with Monday, Jan. 11."
 summary:
   - "A Washington State Register filing lists 24 state pay dates for calendar year 2027, two in each month."
   - "The first is Monday, Jan. 11, 2027, and the last is Thursday, Dec. 23, 2027."

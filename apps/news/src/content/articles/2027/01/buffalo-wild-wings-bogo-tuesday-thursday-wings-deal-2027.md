@@ -42,6 +42,20 @@ assets:
         - { label: "Tuesday discount: free or 50% off", why: "The offer text and the fine print differ" }
         - { label: "Offer in 2027", why: "The page has no date and does not say" }
         - { label: "Dine-in only line under Tuesday", why: "It differs from the channel rule for both days" }
+downloads:
+  - group: "Buffalo Wild Wings BOGO Days 2027 printables"
+    title: "Buffalo Wild Wings BOGO Days 2027: Weekly Wing Card"
+    description: "One-page card of the Buffalo Wild Wings Tuesday traditional wing and Thursday boneless wing offers, with ordering channels and fine print."
+    preview: ../../../../assets/news/buffalo-wild-wings-bogo-2027/buffalo-wild-wings-bogo-days-2027-weekly-card.png
+    alt: "Printable table of Buffalo Wild Wings BOGO days for Tuesday traditional wings and Thursday boneless wings"
+    pdf: "/news/downloads/buffalo-wild-wings-bogo-2027/buffalo-wild-wings-bogo-days-2027-weekly-card.pdf"
+    png: "/news/downloads/buffalo-wild-wings-bogo-2027/buffalo-wild-wings-bogo-days-2027-weekly-card.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/buffalo-wild-wings-bogo-tuesday-thursday-wings-deal-2027/buffalo-wild-wings-bogo-tuesday-thursday-wings-deal-2027.jpg
+  alt: "BOGO wings: Tue. and Thu.: a list card with Tuesday Traditional wings, Thursday Boneless wings, 6, 10 or 15 Tuesday counts, Excluded 3rd party delivery"
+  title: "Buffalo Wild Wings BOGO days"
+  caption: "Traditional wings on Tuesday, boneless wings on Thursday."
 summary:
   - "Tuesday is the traditional wing offer, on a 6-, 10- or 15-count order with a Buffalo Wild Wings Rewards account."
   - "Thursday is the boneless wing offer: buy one order and get one of equal or lesser value free."

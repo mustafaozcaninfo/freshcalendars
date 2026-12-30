@@ -6,6 +6,11 @@ publishedAt: "2027-02-05T09:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["university of alabama spring 2027 commencement", "alabama commencement schedule 2027", "alabama graduation may 2027", "ua spring 2027 ceremony times"]
+hero:
+  src: ../../../../assets/news/university-of-alabama-spring-2027-commencement-times-by-college/university-of-alabama-spring-2027-commencement-times-by-college.jpg
+  alt: "Alabama commencement: May 7-9: a timeline card with May 7 1:30 and 6:00 p.m., May 8 8:30, 12:30 and 4:30, May 9 Law, 2:00 p.m."
+  title: "Alabama spring 2027"
+  caption: "Six ceremony start times across Friday, Saturday and Sunday."
 summary:
   - "University of Alabama spring 2027 ceremonies are set for Friday, May 7, Saturday, May 8, and Sunday, May 9."
   - "Friday has 1:30 p.m. and 6:00 p.m. start times, and Saturday has 8:30 a.m., 12:30 p.m. and 4:30 p.m. ceremonies."

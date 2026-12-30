@@ -40,6 +40,20 @@ assets:
           quote:
             - "taking place Sunday, April 4, 2027, at Canada Life Centre in Winnipeg, MB"
             - "will air live across Canada at 8:00 p.m. ET/ 7:00 p.m. CT / 5:00 p.m. PT on CBC TV, CBC Gem,"
+downloads:
+  - group: "Juno Awards 2027 Watch Guide printables"
+    title: "Juno Awards 2027 Watch Guide"
+    description: "One-page watch guide for the Juno Awards 2027 on Sunday, April 4, in Winnipeg, with the start time by zone, CBC TV and CBC Gem."
+    preview: ../../../../assets/news/juno-awards-2027/juno-awards-2027-watch-guide.png
+    alt: "Printable watch guide for the Juno Awards 2027 on Sunday, April 4, live on CBC TV and CBC Gem"
+    pdf: "/news/downloads/juno-awards-2027/juno-awards-2027-watch-guide.pdf"
+    png: "/news/downloads/juno-awards-2027/juno-awards-2027-watch-guide.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/juno-awards-2027-date-channel-winnipeg-cbc/juno-awards-2027-date-channel-winnipeg-cbc.jpg
+  alt: "Juno Awards: April 4: a calendar page reading Sunday 4, April 2027 Live 8 p.m. ET on CBC"
+  title: "Juno Awards 2027, April 4"
+  caption: "Carly Rae Jepsen hosts from Winnipeg, live on CBC."
 summary:
   - "The 2027 Juno Awards take place Sunday, April 4, 2027, at Canada Life Centre in Winnipeg."
   - "The show airs live at 8 p.m. ET, 7 p.m. CT and 5 p.m. PT on CBC TV and CBC Gem."

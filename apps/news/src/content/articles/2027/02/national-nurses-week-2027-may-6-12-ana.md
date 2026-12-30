@@ -44,6 +44,11 @@ assets:
           labels: ["Day", "Who we are thanking", "What we are doing"]
       unconfirmed:
         - { label: "Official 2027 theme", why: "the association's page did not name one" }
+hero:
+  src: ../../../../assets/news/national-nurses-week-2027-may-6-12-ana/national-nurses-week-2027-may-6-12-ana.jpg
+  alt: "Nurses Week 2027: May 6-12: a calendar page reading Thursday 6, May 2027 Runs through May 12"
+  title: "National Nurses Week 2027"
+  caption: "Thursday to Wednesday, per the American Nurses Association."
 summary:
   - "National Nurses Week 2027 runs Thursday, May 6, through Wednesday, May 12, according to the American Nurses Association."
   - "The week has five weekdays and one weekend, May 8 and May 9, by our computation."

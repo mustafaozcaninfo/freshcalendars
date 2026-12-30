@@ -6,6 +6,28 @@ publishedAt: "2027-01-24T13:10:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["devon school term dates 2026-27 and 2027-28", "devon half term february 2027", "devon school holidays 2027", "devon easter holidays 2027", "devon school term dates 2027-28"]
+downloads:
+  - group: "Devon School Term Dates 2026-27 and 2027-28 printables"
+    title: "Devon School Term Dates 2026-27 and 2027-28"
+    description: "A printable table of Devon school terms, half terms and holidays for 2026-27 and 2027-28."
+    preview: ../../../../assets/news/school-holidays-2027/devon-school-term-dates-2026-27-2027-28.png
+    alt: "Printable table of Devon school term dates, half terms and holidays for 2026-27 and 2027-28"
+    pdf: "/news/downloads/school-holidays-2027/devon-school-term-dates-2026-27-2027-28.pdf"
+    png: "/news/downloads/school-holidays-2027/devon-school-term-dates-2026-27-2027-28.png"
+    pages: 1
+  - group: "Devon School Term Dates 2026-27 and 2027-28 printables"
+    title: "Devon School Term Dates 2026-27 and 2027-28 (A4)"
+    description: "A printable table of Devon school terms, half terms and holidays for 2026-27 and 2027-28. A4 paper."
+    preview: ../../../../assets/news/school-holidays-2027/devon-school-term-dates-2026-27-2027-28-a4.png
+    alt: "Printable table of Devon school term dates, half terms and holidays for 2026-27 and 2027-28, A4"
+    pdf: "/news/downloads/school-holidays-2027/devon-school-term-dates-2026-27-2027-28-a4.pdf"
+    png: "/news/downloads/school-holidays-2027/devon-school-term-dates-2026-27-2027-28-a4.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/devon-school-term-dates-2026-27-2027-28/devon-school-term-dates-2026-27-2027-28.jpg
+  alt: "Devon half term: 15-19 February: a list card with 15 to 19 Feb. 2027 February half term, 26 Mar. to 9 Apr. Easter holiday 2027, 27 July 2027 Summer term ends"
+  title: "Devon school term dates"
+  caption: "Devon school half terms and term dates in 2027."
 summary:
   - "Devon's February half term runs from Monday 15 to Friday 19 February 2027."
   - "The 2027 Easter holiday is Friday 26 March to Friday 9 April, and the summer term starts Monday 12 April."

@@ -50,6 +50,11 @@ assets:
         - text: "The $49 down payment option works with the offer online, not at the call center or a ticket window."
           src: 1
           quote: "Offer cannot be applied to the $49 down payment option when transacting via the call center or at a ticket window."
+hero:
+  src: ../../../../assets/news/epic-pass-2027-28-lift-ticket-credit-200-deadline-november-23-2027/epic-pass-2027-28-lift-ticket-credit-200-deadline-november-23-2027.jpg
+  alt: "Up to $200 toward an Epic Pass: a calendar page reading Tuesday 23, November 2027 11:59 p.m. Mountain"
+  title: "Epic Pass credit, 2027-28"
+  caption: "Buy an eligible 2027-28 pass by Tuesday, Nov. 23, 2027."
 summary:
   - "A lift ticket bought and scanned in 2026/27 at a Vail Resorts owned and operated North American resort may earn up to $200 toward a 2027-28 Season Pass."
   - "An eligible pass must be bought by 11:59 p.m. Mountain Time on Tuesday, Nov. 23, 2027, which is 1:59 a.m. Eastern on Wednesday, Nov. 24."

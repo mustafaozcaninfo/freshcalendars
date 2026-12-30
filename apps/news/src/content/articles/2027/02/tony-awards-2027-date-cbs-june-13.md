@@ -33,6 +33,11 @@ assets:
       unconfirmed:
         - { label: "Start time", why: "Broadway.com gives no start time" }
         - { label: "Venue", why: "Broadway.com names no venue" }
+hero:
+  src: ../../../../assets/news/tony-awards-2027-date-cbs-june-13/tony-awards-2027-date-cbs-june-13.jpg
+  alt: "Tony Awards: June 13 on CBS: a calendar page reading Sunday 13, June 2027 CBS"
+  title: "80th Annual Tony Awards"
+  caption: "The 80th Annual Tony Awards falls on a Sunday in 2027"
 summary:
   - "The 80th Annual Tony Awards are set for Sunday, June 13, 2027."
   - "CBS carries the ceremony, and Tony Awards Productions has extended its deal with the network through 2032."

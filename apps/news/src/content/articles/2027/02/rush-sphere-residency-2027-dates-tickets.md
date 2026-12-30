@@ -6,6 +6,11 @@ publishedAt: "2027-02-06T07:10:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["Rush Sphere residency 2027 dates", "Rush Sphere 2027", "Rush Las Vegas 2027", "Rush 2027 tickets"]
+hero:
+  src: ../../../../assets/news/rush-sphere-residency-2027-dates-tickets/rush-sphere-residency-2027-dates-tickets.jpg
+  alt: "Rush 2027: 13 Sphere Shows: tiles reading Shows 13, First night May 21, Last night July 3"
+  title: "Rush at Sphere 2027"
+  caption: "May 21 to July 3 at Sphere in Las Vegas."
 summary:
   - "Rush has 13 shows scheduled at Sphere in Las Vegas, from Friday, May 21 to Saturday, July 3, 2027."
   - "Three nights, June 29, July 1 and July 3, were added on Dec. 10, 2026."

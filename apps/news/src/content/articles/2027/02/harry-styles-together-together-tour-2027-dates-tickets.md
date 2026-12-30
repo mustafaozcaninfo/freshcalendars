@@ -6,6 +6,11 @@ publishedAt: "2027-02-01T12:10:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["harry styles together together tour 2027 dates", "Harry Styles tour 2027", "Harry Styles 2027 stadium dates", "Harry Styles tickets 2027"]
+hero:
+  src: ../../../../assets/news/harry-styles-together-together-tour-2027-dates-tickets/harry-styles-together-together-tour-2027-dates-tickets.jpg
+  alt: "12 stadium dates in 2027: a timeline card with April 2 Glendale, April 23 Pasadena, May 7 Toronto, May 28 Chicago"
+  title: "Harry Styles Tour 2027"
+  caption: "Ticketmaster lists April 2 to May 29, Glendale to Chicago."
 summary:
   - "Ticketmaster's Discover blog lists 12 spring 2027 stadium dates for Harry Styles in six cities, from Friday, April 2 to Saturday, May 29."
   - "Each of the six stops is a Friday and Saturday pair: Glendale, Arlington, Pasadena, Toronto, Atlanta and Chicago."

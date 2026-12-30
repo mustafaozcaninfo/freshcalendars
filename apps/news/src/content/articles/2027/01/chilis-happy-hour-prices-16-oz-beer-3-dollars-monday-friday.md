@@ -46,6 +46,11 @@ assets:
         - { label: "Other locations' hours", why: "The Chili's drinks page lists no days or hours" }
         - { label: "Food happy hour menu", why: "No official one was found" }
         - { label: "2027 prices", why: "Chili's pages do not say whether these prices stay the same" }
+hero:
+  src: ../../../../assets/news/chilis-happy-hour-prices-16-oz-beer-3-dollars-monday-friday/chilis-happy-hour-prices-16-oz-beer-3-dollars-monday-friday.jpg
+  alt: "Chili's happy hour: $3 beer: a list card with $3 Bud Light 16 oz, $4 Bud Light 22 oz, $5 House Red & White Wine, $6 Margarita of the Month"
+  title: "Chili's happy hour drink prices"
+  caption: "Fresno location: Monday to Friday, 3 to 6 PM"
 summary:
   - "Chili's drinks page offers a 16 oz Bud Light, Coors Light or Miller Lite for $3 and the Tequila Classic Marg for $7 at participating locations."
   - "The Fresno, Calif., location page shows happy hour Monday to Friday, 3 to 6 PM."

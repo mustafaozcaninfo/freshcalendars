@@ -6,6 +6,11 @@ publishedAt: "2027-02-04T09:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["sqa exam timetable 2027", "qualifications scotland exam timetable 2027", "national 5 exam dates 2027", "higher exam dates 2027", "sqa results day 2027"]
+hero:
+  src: ../../../../assets/news/qualifications-scotland-2027-exam-timetable-dates-results-day/qualifications-scotland-2027-exam-timetable-dates-results-day.jpg
+  alt: "Exams start 26 April 2027: a timeline card with 26 April Exams start, 3 June Exams finish, 10 August Results day"
+  title: "Scotland exams 2027"
+  caption: "National 5, Higher and Advanced Higher dates in Scotland"
 summary:
   - "Scotland's 2027 exams start on Monday 26 April and finish on Thursday 3 June."
   - "Results day is Tuesday 10 August 2027."

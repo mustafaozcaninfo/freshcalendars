@@ -49,6 +49,11 @@ assets:
         - { text: "Children 5 and under get in free.", src: 1, quote: "Children 5 and Under Free" }
       unconfirmed:
         - { label: "Price asterisk", why: "The organizer page does not explain it" }
+hero:
+  src: ../../../../assets/news/detroit-autorama-2027-march-5-7-hours-tickets/detroit-autorama-2027-march-5-7-hours-tickets.jpg
+  alt: "Detroit Autorama: March 5-7, 2027: a list card with $35 Adult at the gate, Friday 12 p.m. to 10 p.m., Saturday 9 a.m. to 10 p.m., Sunday 10 a.m. to 6 p.m."
+  title: "Detroit Autorama, March 2027"
+  caption: "Three days at Huntington Place, with adult gate admission at $35."
 summary:
   - "The 74th Detroit Autorama is set for Friday, March 5, through Sunday, March 7, 2027, at Huntington Place."
   - "Hours are 12 p.m. to 10 p.m. Friday, 9 a.m. to 10 p.m. Saturday and 10 a.m. to 6 p.m. Sunday."

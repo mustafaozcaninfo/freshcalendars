@@ -17,6 +17,11 @@ assets:
     title: "Plato launch: planned April 2027"
     dek: "ESA lists an Ariane 6 launch from French Guiana, with no day given."
     items: [["May 2022", "Factsheet: 2027"], ["April 2026", "ESA news: early 2027"], ["April 2027", "Planned launch"]]
+hero:
+  src: ../../../../assets/news/plato-launch-date-april-2027-ariane-6-esa-mission/plato-launch-date-april-2027-ariane-6-esa-mission.jpg
+  alt: "Plato launch: planned April 2027: a timeline card with May 2022 Factsheet: 2027, April 2026 ESA news: early 2027, April 2027 Planned launch"
+  title: "ESA Plato mission, April 2027"
+  caption: "ESA lists an Ariane 6 launch from French Guiana, with no day given."
 summary:
   - "The European Space Agency's Plato mission page says the launch is planned for April 2027, and it gives no day."
   - "The page lists an Ariane 6 rocket, Europe's Spaceport in French Guiana and a halo orbit around Sun-Earth Lagrange point L2."
