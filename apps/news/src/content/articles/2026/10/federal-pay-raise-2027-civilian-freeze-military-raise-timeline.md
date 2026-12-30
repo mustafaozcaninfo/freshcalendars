@@ -65,7 +65,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [federal-benefits-open-season-2026-dates-fehb-premiums, government-funding-deadline-december-11-2026-shutdown, federal-holidays-2027-observed-dates-list]
+related: [federal-benefits-open-season-2026-dates-fehb-premiums, gs-pay-scale-2027-frozen-at-2026-rates, federal-holidays-2027-observed-dates-list]
 downloads:
   - group: "Federal Pay 2027 printables"
     title: "Federal Pay 2027: Key Dates"
