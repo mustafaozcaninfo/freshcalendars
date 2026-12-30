@@ -89,7 +89,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [nhl-winter-classic-2027-date-time-avalanche-mammoth-salt-lake-city, nhl-global-series-2026-helsinki-dusseldorf-dates-start-times]
+related: [nhl-winter-classic-2027-date-time-avalanche-mammoth-salt-lake-city, nhl-global-series-2026-helsinki-dusseldorf-dates-start-times, tour-de-ski-2027-schedule-stage-times-et]
 assets:
   overlay: true
   kicker: "Spengler Cup · Davos"
