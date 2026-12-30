@@ -46,6 +46,11 @@ assets:
         - { text: "Car parking is $10 with online pre-sale.", src: 1, quote: "$10 per Car with online presale" }
         - { text: "RV parking is $20, onsite or online.", src: 1, quote: "$20 per RV onsite or online purchase" }
         - { text: "A free shuttle travels around the outside of the show.", src: 1, quote: "FREE shuttle service that will travel around the outside of the show" }
+hero:
+  src: ../../../../assets/news/tampa-rv-supershow-2027-dates-hours-tickets/tampa-rv-supershow-2027-dates-hours-tickets.jpg
+  alt: "Tampa RV Show: Jan. 13-17: a list card with Jan. 13-16 9 a.m. to 6 p.m., Jan. 17 9 a.m. to 4 p.m., $15 2-day pass, Free Children under 16"
+  title: "Florida RV SuperShow 2027"
+  caption: "Public hours and admission for the Florida RV SuperShow."
 summary:
   - "The 2027 Florida RV SuperShow is open to the public Wednesday, Jan. 13, through Sunday, Jan. 17, at the Florida State Fairgrounds."
   - "Hours are 9 a.m. to 6 p.m. Jan. 13-16 and 9 a.m. to 4 p.m. on Jan. 17."

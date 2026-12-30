@@ -6,6 +6,11 @@ publishedAt: "2027-01-11T16:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["missouri spring turkey season 2027 dates", "missouri turkey season 2027", "missouri youth turkey season 2027", "missouri deer season 2027 dates"]
+hero:
+  src: ../../../../assets/news/missouri-spring-turkey-season-2027-april-19-may-9/missouri-spring-turkey-season-2027-april-19-may-9.jpg
+  alt: "Spring turkey opens April 19: a timeline card with April 10 Youth portion opens, April 19 Regular season opens, May 9 Regular season ends"
+  title: "Missouri turkey season 2027"
+  caption: "Youth portion April 10-11, regular season through May 9"
 summary:
   - "Missouri's regular spring turkey season is April 19 through May 9, 2027, per the Missouri Department of Conservation."
   - "The spring youth portion is April 10-11, 2027, a Saturday and Sunday."
@@ -106,4 +111,4 @@ MDC says detailed regulations come in its 2027 spring booklet, and the date rele
 
 ## Missouri turkey season dates PDF for 2027
 
-The free printable puts the spring turkey dates and the fall portions on one sheet, in date order. A [printable yearly calendar](/printable-yearly-calendar.html) has room to mark both the spring and fall windows. Anglers can also check the [2027 free fishing days by state](/news/free-fishing-days-2027-by-state/).
+The free printable puts the spring turkey dates and the fall portions on one sheet, in date order. A [printable yearly calendar](/printable-yearly-calendar.html) has room to mark both the spring and fall windows.

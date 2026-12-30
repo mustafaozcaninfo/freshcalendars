@@ -6,6 +6,11 @@ publishedAt: "2027-01-10T07:10:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["benefit payment dates easter 2027 bank holiday", "benefits paid early easter 2027", "may bank holiday benefit payments 2027"]
+hero:
+  src: ../../../../assets/news/uk-benefit-payment-dates-easter-may-bank-holidays-2027/uk-benefit-payment-dates-easter-may-bank-holidays-2027.jpg
+  alt: "Easter 2027 pay: likely March 25: a list card with March 25 Due March 26 or 29, April 30 Due May 3, May 28 Due May 31"
+  title: "UK Benefits, Easter and May 2027"
+  caption: "Worked out from GOV.UK's working-day-before rule."
 summary:
   - "Payments due Fri., March 26 or Mon., March 29, 2027 would usually be paid Thu., March 25 in England and Wales."
   - "Payments due Mon., May 3 would usually be paid Fri., April 30, and those due Mon., May 31 on Fri., May 28."

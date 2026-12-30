@@ -6,6 +6,11 @@ publishedAt: "2027-01-10T11:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["ufl 2027 kickoff", "ufl 2027 kickoff date and time", "ufl 2027 season start", "lynn family field ufl"]
+hero:
+  src: ../../../../assets/news/ufl-kickoff-2027-march-26-louisville-lynn-family-field/ufl-kickoff-2027-march-26-louisville-lynn-family-field.jpg
+  alt: "UFL kickoff: Friday, March 26: a calendar page reading Friday 26, March 2027 Kickoff 8 p.m. ET"
+  title: "UFL Kickoff, March 26, 2027"
+  caption: "The 2027 season opens at 8 p.m. ET at Lynn Family Field."
 summary:
   - "The 2027 UFL Kickoff is Friday, March 26, 2027, at 8 p.m. ET at Lynn Family Field in Louisville, the league announced."
   - "That is 7 p.m. Central, 6 p.m. Mountain and 5 p.m. Pacific daylight time."

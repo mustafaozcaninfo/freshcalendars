@@ -75,6 +75,11 @@ assets:
       note:
         - "Southern California: ZIP codes beginning with 900 to 930. Northern California: 931 to 961."
         - "Quarterly supplemental pay dates match the March, June, September and December rows."
+hero:
+  src: ../../../../assets/news/calstrs-pay-dates-2027/calstrs-pay-dates-2027.jpg
+  alt: "CalSTRS January pay: Feb. 1: tiles reading January deposit Feb. 1, Southern Calif. mail Jan. 27, Northern Calif. mail Jan. 28"
+  title: "CalSTRS pay dates for 2027"
+  caption: "Direct deposit and mailing dates for the 2027 benefit months."
 summary:
   - "CalSTRS lists Monday, Feb. 1, 2027, as the direct deposit date for the January 2027 benefit."
   - "The Southern California and Northern California mailing dates differ in 8 of the 12 months."

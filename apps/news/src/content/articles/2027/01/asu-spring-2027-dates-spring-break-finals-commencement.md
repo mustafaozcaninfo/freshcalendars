@@ -6,6 +6,11 @@ publishedAt: "2027-01-03T07:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["asu spring 2027 spring break and commencement dates", "asu spring break 2027", "asu commencement may 2027", "asu spring 2027 finals", "asu session b spring 2027"]
+hero:
+  src: ../../../../assets/news/asu-spring-2027-dates-spring-break-finals-commencement/asu-spring-2027-dates-spring-break-finals-commencement.jpg
+  alt: "ASU spring break March 7-14: a timeline card with Jan. 11 Sessions A and C begin, March 7-14 Spring break, May 3-8 Session C finals, May 10 Commencement"
+  title: "Arizona State, Spring 2027"
+  caption: "Arizona State spring 2027, from first classes to commencement."
 summary:
   - "Arizona State University lists spring break for March 7-14, 2027, with classes excused and the university open."
   - "Classes for Sessions A and C begin Monday, Jan. 11, and Session B begins Monday, March 15."

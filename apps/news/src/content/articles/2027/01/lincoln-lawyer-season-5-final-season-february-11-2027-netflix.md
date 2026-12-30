@@ -33,6 +33,11 @@ assets:
       fill:
         title: "Episode log"
         labels: ["Episode 1", "Episode 2", "Episode 3", "Episode 4", "Episode 5", "Episode 6", "Episode 7", "Episode 8", "Episode 9", "Episode 10"]
+hero:
+  src: ../../../../assets/news/lincoln-lawyer-season-5-final-season-february-11-2027-netflix/lincoln-lawyer-season-5-final-season-february-11-2027-netflix.jpg
+  alt: "Final season lands Feb. 11: a calendar page reading Thursday 11, February 2027 10 episodes"
+  title: "The Lincoln Lawyer on Netflix"
+  caption: "The Lincoln Lawyer Season 5 arrives on Netflix on Thursday."
 summary:
   - "The Lincoln Lawyer Season 5 arrives on Netflix on Thursday, Feb. 11, 2027, according to Netflix Tudum."
   - "It is the fifth and final season of the legal drama, with 10 episodes."

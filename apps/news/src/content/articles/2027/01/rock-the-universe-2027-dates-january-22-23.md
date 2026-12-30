@@ -50,6 +50,11 @@ assets:
       note:
         - "The same hours apply on Friday, Jan. 22 and Saturday, Jan. 23, 2027."
         - "Separately ticketed event. Dates, times and entertainment are subject to change."
+hero:
+  src: ../../../../assets/news/rock-the-universe-2027-dates-january-22-23/rock-the-universe-2027-dates-january-22-23.jpg
+  alt: "Rock the Universe: Jan. 22-23: tiles reading Jan. 22 and 23 Friday and Saturday, 4 p.m. to 1 a.m. Each night, ET, Separate ticket Not park admission"
+  title: "Rock the Universe 2027"
+  caption: "Two nights at Universal Studios Florida, separately ticketed."
 summary:
   - "Rock the Universe 2027 is set for Friday, Jan. 22 and Saturday, Jan. 23 at Universal Studios Florida."
   - "Hours are 4 p.m. to 1 a.m. Eastern each night, nine hours per night."

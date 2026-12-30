@@ -6,6 +6,11 @@ publishedAt: "2027-01-09T11:10:00-05:00"
 authors: [jessica-hartwell]
 category: time-change
 keywords: ["Arizona time difference after March 14 2027", "Hawaii time difference March 2027", "Arizona vs California time 2027", "Phoenix vs New York time", "does Arizona change clocks 2027"]
+hero:
+  src: ../../../../assets/news/arizona-hawaii-time-difference-march-14-2027/arizona-hawaii-time-difference-march-14-2027.jpg
+  alt: "Arizona matches LA from March 14: tiles reading Arizona vs. LA Same time, Arizona vs. New York 3 hours behind, Hawaii vs. LA 3 hours behind"
+  title: "Arizona and Hawaii, March 2027"
+  caption: "Hawaii is 3 hours behind Los Angeles until Nov. 7, 2027."
 summary:
   - "From Sunday, March 14, 2027, Arizona on Mountain Standard Time shows the same clock time as Los Angeles and is 3 hours behind New York."
   - "Hawaii is 3 hours behind Los Angeles and 6 hours behind New York from March 14 until Nov. 7, 2027."

@@ -6,6 +6,11 @@ publishedAt: "2027-01-05T15:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["orange county ca property tax second installment 2027", "orange county property tax due date 2027", "orange county property tax february 1", "orange county property tax april 10 2027"]
+hero:
+  src: ../../../../assets/news/orange-county-ca-property-tax-second-installment-2027-february-1/orange-county-ca-property-tax-second-installment-2027-february-1.jpg
+  alt: "Second installment due Feb. 1: a timeline card with Feb. 1 Second installment due, April 10 Last day to pay"
+  title: "Orange County property tax"
+  caption: "April 10, 2027, the last day to pay, is a Saturday."
 summary:
   - "The second installment of Orange County secured property taxes is due February 1, which is a Monday in 2027."
   - "The Treasurer-Tax Collector lists April 10 as the last day to pay it; April 10, 2027 is a Saturday."

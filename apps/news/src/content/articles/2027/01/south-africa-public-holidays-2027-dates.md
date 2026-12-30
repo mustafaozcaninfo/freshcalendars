@@ -6,6 +6,20 @@ publishedAt: "2027-01-01T09:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["south africa public holidays 2027", "south africa public holidays 2027 dates", "public holidays in south africa 2027", "south africa easter 2027"]
+downloads:
+  - group: "South Africa Public Holidays 2027 Calendar printables"
+    title: "South Africa Public Holidays 2027 Calendar"
+    description: "A one-page 2027 year calendar with South Africa's listed public holidays marked and named by date."
+    preview: ../../../../assets/news/south-africa-public-holidays-2027/south-africa-public-holidays-2027-calendar.png
+    alt: "Printable South Africa public holidays 2027 calendar with 12 months and the holidays marked and listed"
+    pdf: "/news/downloads/south-africa-public-holidays-2027/south-africa-public-holidays-2027-calendar.pdf"
+    png: "/news/downloads/south-africa-public-holidays-2027/south-africa-public-holidays-2027-calendar.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/south-africa-public-holidays-2027-dates/south-africa-public-holidays-2027-dates.jpg
+  alt: "South Africa 2027 holidays: a list card with March 26-29 Easter weekend, March 22 Human Rights observed, April 27 Freedom Day, Sept. 24 Heritage Day"
+  title: "South Africa holidays 2027"
+  caption: "Family Day, March 29, follows Good Friday on March 26."
 summary:
   - "South Africa's 2027 list on gov.za has 13 dated entries, from New Year's Day on Jan. 1 to the Day of Goodwill on Dec. 26."
   - "Human Rights Day, March 21, is a Sunday, so Monday, March 22 is listed as the observed day."

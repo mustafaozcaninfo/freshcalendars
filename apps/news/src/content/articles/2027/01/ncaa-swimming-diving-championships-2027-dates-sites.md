@@ -6,6 +6,11 @@ publishedAt: "2027-01-08T16:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["ncaa swimming and diving championships 2027 dates", "ncaa swimming championships 2027", "ncaa diving championships 2027"]
+hero:
+  src: ../../../../assets/news/ncaa-swimming-diving-championships-2027-dates-sites/ncaa-swimming-diving-championships-2027-dates-sites.jpg
+  alt: "NCAA swim and dive: March 9-27: a timeline card with March 9-13 Division II, March 17-20 Div. I women, Div. III, March 24-27 Division I men"
+  title: "NCAA swimming and diving 2027"
+  caption: "Three divisions meet in Indianapolis, Austin and Greensboro."
 summary:
   - "Division II men and women compete first, March 9-13, 2027, at the IU Natatorium in Indianapolis."
   - "Division I women (Austin) and Division III men and women (Greensboro) share the March 17-20 window."
@@ -112,4 +117,4 @@ The NCAA's Division II page links a document titled "2026-27 Important Updates."
 
 The free sheet lists the four championship windows in date order with each venue and city. To see March against the rest of the year, use a [printable yearly calendar](/printable-yearly-calendar.html).
 
-For March college basketball dates, see the [March Madness 2027 printable bracket](/news/march-madness-2027-printable-bracket/) and the [college basketball 2026-27 key dates](/news/college-basketball-2026-27-key-dates-season-start-march-madness-printable/).
+For March college basketball dates, see the [college basketball 2026-27 key dates](/news/college-basketball-2026-27-key-dates-season-start-march-madness-printable/).

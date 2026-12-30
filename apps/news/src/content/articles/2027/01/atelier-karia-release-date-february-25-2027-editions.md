@@ -34,6 +34,11 @@ assets:
         - { date: "2027-03-10", title: "Early purchase bonus cutoff", platforms: ["Switch 2", "PS5", "Xbox Series X|S", "Steam"], note: "Buy by this date", src: "https://www.koeitecmoamerica.com/?p=3877", quote: "The Early Purchase Bonus is available to everyone who purchases the game by March 10, 2027." }
       unconfirmed:
         - { label: "Edition prices", why: "Not given in the Sept. 8 press release" }
+hero:
+  src: ../../../../assets/news/atelier-karia-release-date-february-25-2027-editions/atelier-karia-release-date-february-25-2027-editions.jpg
+  alt: "Atelier Karia: Feb. 25, 2027: a timeline card with Feb. 25 Game release, March 10 Last day for bonus"
+  title: "Atelier Karia, February 2027"
+  caption: "Switch 2, PS5, Xbox Series X|S and PC via Steam"
 summary:
   - "Koei Tecmo America schedules Atelier Karia: The Night Kingdom & the Guide of Memories for Thursday, Feb. 25, 2027."
   - "Platforms are Nintendo Switch 2, PlayStation 5, Xbox Series X|S and Windows PC via Steam."

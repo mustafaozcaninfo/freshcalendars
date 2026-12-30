@@ -6,6 +6,11 @@ publishedAt: "2027-01-02T13:10:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["liverpool school term dates 2027", "liverpool half term 2027", "liverpool easter holidays 2027", "liverpool school holidays 2027-28"]
+hero:
+  src: ../../../../assets/news/liverpool-school-term-dates-2026-27-2027-28/liverpool-school-term-dates-2026-27-2027-28.jpg
+  alt: "Easter: 26 March to 9 April: a list card with 26 Mar. to 9 Apr. Easter break 2027, 15 to 19 Feb. February half term, 31 May to 4 June May half term"
+  title: "Liverpool school term dates"
+  caption: "Liverpool school half terms and holidays in 2027."
 summary:
   - "Liverpool's spring term runs from Monday 4 January to Friday 26 March 2027, with half term from 15 to 19 February."
   - "The 2027 Easter break is Friday 26 March to Friday 9 April, and the summer term starts Monday 12 April."

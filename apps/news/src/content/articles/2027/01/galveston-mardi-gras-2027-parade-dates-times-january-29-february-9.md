@@ -45,6 +45,11 @@ assets:
         labels: ["Fri., Jan. 29", "Sat., Jan. 30", "Sun., Jan. 31", "Fri., Feb. 5", "Sat., Feb. 6", "Sun., Feb. 7", "Tue., Feb. 9"]
       unconfirmed:
         - { label: "Other parade start times", why: "Not confirmed; see the Visit Galveston parade page" }
+hero:
+  src: ../../../../assets/news/galveston-mardi-gras-2027-parade-dates-times-january-29-february-9/galveston-mardi-gras-2027-parade-dates-times-january-29-february-9.jpg
+  alt: "Galveston Mardi Gras: Jan. 29: a timeline card with Jan. 29 Honoree parade 7:30 p.m., Feb. 5 to 7 Second weekend, Feb. 9 Aquarius 6:30 p.m."
+  title: "Galveston Mardi Gras 2027"
+  caption: "Parades on two weekends, then a Fat Tuesday finale on Feb. 9."
 summary:
   - "Galveston's 2027 Mardi Gras runs from Friday, Jan. 29, to Tuesday, Feb. 9."
   - "The George P. Mitchell Mardi Gras Award Honoree Parade is listed for 7:30 p.m. on Jan. 29."

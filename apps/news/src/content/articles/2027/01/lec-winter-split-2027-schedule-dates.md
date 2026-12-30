@@ -35,6 +35,11 @@ assets:
       unconfirmed:
         - { label: "Match start times", why: "Not confirmed" }
         - { label: "Break week dates", why: "Not confirmed; the break follows week 4" }
+hero:
+  src: ../../../../assets/news/lec-winter-split-2027-schedule-dates/lec-winter-split-2027-schedule-dates.jpg
+  alt: "LEC Winter starts Jan. 15: a timeline card with Jan. 15 Regular season starts, Feb. 21 Regular season ends, Feb. 27 Playoffs start, March 14 Winter Finals"
+  title: "LEC Winter Split 2027"
+  caption: "Five regular-season weeks, then playoffs to the March 14 finals."
 summary:
   - "LEC Winter starts Friday, Jan. 15, 2027, and the Winter Finals are Sunday, March 14, according to Riot Games' LoL Esports site."
   - "The five-week regular season runs to Sunday, Feb. 21, with a one-week break after week 4."

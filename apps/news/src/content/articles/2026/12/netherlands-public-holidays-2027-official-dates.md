@@ -6,6 +6,11 @@ publishedAt: "2026-12-31T15:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["netherlands public holidays 2027", "netherlands public holidays 2027 dates", "dutch holidays 2027", "king's day 2027"]
+hero:
+  src: ../../../../assets/news/netherlands-public-holidays-2027-official-dates/netherlands-public-holidays-2027-official-dates.jpg
+  alt: "Netherlands 2027: 8 holidays: a list card with April 27 King's Day, March 26 to 29 Good Friday to Easter, May 5 and 6 Liberation, Ascension"
+  title: "Netherlands holidays 2027"
+  caption: "The official dates run from Jan. 1 to Dec. 26."
 summary:
   - "The Dutch government's list for 2027 has eight official holidays on 11 calendar dates, from Friday, Jan. 1 to Sunday, Dec. 26."
   - "King's Day is Tuesday, April 27, and Liberation Day, Wednesday, May 5, is followed by Ascension Day on Thursday, May 6."

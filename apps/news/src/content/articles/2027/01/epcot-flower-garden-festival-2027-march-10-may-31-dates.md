@@ -57,6 +57,11 @@ assets:
       unconfirmed:
         - { label: "Garden Rocks performers", why: "not named in the Sept. 10, 2026 post" }
         - { label: "Dining package reservation dates", why: "to come at a later date" }
+hero:
+  src: ../../../../assets/news/epcot-flower-garden-festival-2027-march-10-may-31-dates/epcot-flower-garden-festival-2027-march-10-may-31-dates.jpg
+  alt: "Epcot festival: March 10-May 31: a timeline card with March 10 Festival opens, May 31 Final day"
+  title: "Epcot Spring Festival 2027"
+  caption: "83 days, from a Wednesday opening to a Memorial Day finish."
 summary:
   - "The 2027 Epcot International Flower and Garden Festival runs March 10 to May 31, per the Disney Parks Blog."
   - "It opens on a Wednesday, ends on Memorial Day and lasts 83 days."

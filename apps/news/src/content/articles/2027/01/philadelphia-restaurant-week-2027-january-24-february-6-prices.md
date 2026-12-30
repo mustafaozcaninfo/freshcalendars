@@ -6,6 +6,11 @@ publishedAt: "2027-01-05T07:10:00-05:00"
 authors: [aaron-kessler]
 category: food-menus
 keywords: ["philadelphia restaurant week 2027", "philadelphia restaurant week 2027 dates", "philadelphia restaurant week 2027 prices", "center city restaurant week 2027"]
+hero:
+  src: ../../../../assets/news/philadelphia-restaurant-week-2027-january-24-february-6-prices/philadelphia-restaurant-week-2027-january-24-february-6-prices.jpg
+  alt: "Philly dinners $45 or $60: a list card with $45 or $60 Three-course dinner, $20 Two-course lunch, Jan. 24 First day, a Sunday, Feb. 6 Last day, a Saturday"
+  title: "Philadelphia Restaurant Week 2027"
+  caption: "Jan. 24 to Feb. 6, 2027. Some spots serve a $20 lunch."
 summary:
   - "Center City District Restaurant Week runs Sunday, Jan. 24, through Saturday, Feb. 6, 2027."
   - "Three-course dinners are $45 or $60 per person, depending on the restaurant, and some spots serve a $20 two-course lunch."

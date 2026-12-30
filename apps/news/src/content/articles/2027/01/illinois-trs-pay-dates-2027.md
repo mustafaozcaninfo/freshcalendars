@@ -76,6 +76,11 @@ assets:
           quote: "Dec. 2027 | 1/3/2028 | 12/31/2027"
       note:
         - "TRS says paper checks not received within 30 days of the issue date should be reported to 877-927-5877."
+hero:
+  src: ../../../../assets/news/illinois-trs-pay-dates-2027/illinois-trs-pay-dates-2027.jpg
+  alt: "Illinois TRS deposit: Jan. 4: a timeline card with Jan. 4 December 2026 benefit, Feb. 1 January 2027 benefit, March 1 February 2027 benefit"
+  title: "Illinois TRS pay dates 2027"
+  caption: "Teachers' Retirement System pay dates for 2027."
 summary:
   - "The first 2027 direct deposit is Monday, Jan. 4, for the December 2026 benefit."
   - "Deposits for the April and July 2027 benefits land on May 3 and Aug. 2."

@@ -6,6 +6,11 @@ publishedAt: "2027-01-05T13:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["tarrant county property tax due date 2027", "tarrant county property taxes due january 31", "tarrant county property tax penalty", "tarrant county property tax payment plan"]
+hero:
+  src: ../../../../assets/news/tarrant-county-property-tax-due-january-31-2027-penalty-dates/tarrant-county-property-tax-due-january-31-2027-penalty-dates.jpg
+  alt: "Tarrant tax: Sun., Jan. 31: a timeline card with Jan. 31 Last day to pay, Feb. 1 Penalty and interest, July 1 To tax attorneys"
+  title: "Tarrant County property tax"
+  caption: "Penalty and interest begin to accrue on Feb. 1"
 summary:
   - "Tarrant County lists January 31 as the last day to pay taxes before delinquency; in 2027 that date is a Sunday."
   - "Penalty and interest begin to accrue February 1, with the penalty starting at 6 percent and rising to 12 percent in July."

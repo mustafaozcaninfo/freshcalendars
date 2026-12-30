@@ -6,6 +6,11 @@ publishedAt: "2027-01-08T07:10:00-05:00"
 authors: [jessica-hartwell]
 category: gaming-tech
 keywords: ["Telus 3G shutdown 2027", "Telus 3G shutdown which phones", "Canada 3G shutdown March 1 2027", "Telus 3G shutdown Saskatchewan", "VoLTE Telus 3G"]
+hero:
+  src: ../../../../assets/news/canada-3g-shutdown-march-1-2027-telus-devices/canada-3g-shutdown-march-1-2027-telus-devices.jpg
+  alt: "Telus 3G ends March 1, 2027: a timeline card with April 14, 2026 Manitoba date, March 1, 2027 National date, Oct. 1, 2027 Saskatchewan date"
+  title: "Telus 3G shutdown, 2027"
+  caption: "Manitoba and Saskatchewan are listed with their own dates."
 summary:
   - "Telus will retire its 3G network nationally on Monday, March 1, 2027."
   - "After that date, non-compatible 3G devices cannot make or receive calls, send texts or use data, Telus says."

@@ -6,6 +6,11 @@ publishedAt: "2027-01-03T15:10:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["Parks Canada 2027 reservation dates by park", "Parks Canada reservations 2027", "Banff camping reservations 2027", "Jasper camping reservations 2027"]
+hero:
+  src: ../../../../assets/news/parks-canada-reservation-dates-2027-by-park/parks-canada-reservation-dates-2027-by-park.jpg
+  alt: "Parks Canada opens Jan. 13: a timeline card with Jan. 13 Glacier and Chilkoot, Jan. 22 Banff campgrounds, Jan. 26 Jasper campgrounds"
+  title: "Parks Canada reservations 2027"
+  caption: "2027 reservation openings by park run into February."
 summary:
   - "Parks Canada's 2027 openings start Wednesday, Jan. 13, with Chilkoot Trail backcountry, Glacier, Gulf Islands, Mount Revelstoke and Kluane."
   - "Reservations for Banff campgrounds open Friday, Jan. 22, at 8 am Alberta time, and Jasper campgrounds follow on Tuesday, Jan. 26."
@@ -144,4 +149,4 @@ The Banff shuttle to Moraine Lake and the Lake Louise lakeshore opens on Thursda
 
 ## Planning 2027 park trips around holidays
 
-Provincial parks run on their own calendar; see [Ontario Parks 2027 operating dates](/news/ontario-parks-2027-operating-dates-camping-season/) for that system. For trip timing, check the [Canada long weekends 2027 by province](/news/canada-long-weekends-2027-by-province-vacation-planner/) and the [Canada holidays calendar](/canada-holidays/). The [January 2027 printable calendar](/january-calendars.html) has room for the Parks Canada opening days that matter to you.
+Provincial parks run on their own calendar. For trip timing, check the [Canada long weekends 2027 by province](/news/canada-long-weekends-2027-by-province-vacation-planner/) and the [Canada holidays calendar](/canada-holidays/). The [January 2027 printable calendar](/january-calendars.html) has room for the Parks Canada opening days that matter to you.

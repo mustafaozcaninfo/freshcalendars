@@ -6,6 +6,11 @@ publishedAt: "2027-01-03T11:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["purdue spring 2027 calendar", "purdue spring break 2027", "purdue finals week spring 2027", "purdue spring 2027 commencement", "purdue academic calendar 2026-27"]
+hero:
+  src: ../../../../assets/news/purdue-spring-2027-dates-spring-break-finals-commencement/purdue-spring-2027-dates-spring-break-finals-commencement.jpg
+  alt: "Purdue finals: May 3-8, 2027: a timeline card with Jan. 11 Classes begin, March 15-20 Spring break, May 3-8 Final exams, May 13-15 Commencement"
+  title: "Purdue University, spring 2027"
+  caption: "Spring 2027 classes, break, final exams and commencement"
 summary:
   - "Purdue University's spring 2027 term classes begin Monday, Jan. 11, and end Saturday, May 1."
   - "Spring break is March 15-20, 2027, and final exams run May 3-8."

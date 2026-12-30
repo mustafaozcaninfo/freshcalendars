@@ -6,6 +6,11 @@ publishedAt: "2026-12-31T13:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["mississippi income tax rate 2027", "mississippi income tax 2027", "mississippi tax rate change 2027", "mississippi House Bill 1 income tax"]
+hero:
+  src: ../../../../assets/news/mississippi-income-tax-rate-2027-3-75-percent/mississippi-income-tax-rate-2027-3-75-percent.jpg
+  alt: "Mississippi's 2027 rate: 3.75%: a bar chart comparing 2026 4%, 2027 3.75%, 2028 3.5%, 2030 3%"
+  title: "Mississippi income tax, 2027"
+  caption: "Down from 4% in 2026, on taxable income above $10,000."
 summary:
   - "Mississippi's rate on individual taxable income above $10,000 is 3.75% for calendar year 2027, compared with 4% for 2026, under the text of House Bill 1 of 2025."
   - "The same bill lists 3.5% for 2028, 3.25% for 2029 and 3% for 2030 and later, with an exception tied to Section 2 of the act."

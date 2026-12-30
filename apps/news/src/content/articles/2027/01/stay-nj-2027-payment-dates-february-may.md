@@ -49,6 +49,11 @@ assets:
         - "Maximum benefit presented on an annualized basis assuming no changes to the Stay NJ Program."
       unconfirmed:
         - { label: "Payment days in February and May 2027", why: "The Division of Taxation page gives the months only" }
+hero:
+  src: ../../../../assets/news/stay-nj-2027-payment-dates-february-may/stay-nj-2027-payment-dates-february-may.jpg
+  alt: "Stay NJ: February and May 2027: tiles reading February 2027 2025 benefit, May 2027 2025 benefit"
+  title: "Stay NJ payments in 2027"
+  caption: "The 2025 benefit is paid in 2027. Exact days are not yet announced."
 summary:
   - "The New Jersey Division of Taxation says the 2025 Stay NJ benefit will be paid in February and May of 2027."
   - "The exact payment days have not been announced."

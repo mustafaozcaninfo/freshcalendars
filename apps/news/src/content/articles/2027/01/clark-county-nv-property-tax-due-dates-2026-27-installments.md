@@ -6,6 +6,20 @@ publishedAt: "2027-01-01T16:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["clark county nv property tax due dates 2027", "clark county property tax installments", "clark county treasurer property tax", "las vegas property tax due date 2027"]
+downloads:
+  - group: "Clark County NV Property Tax Due Dates 2026-27 printables"
+    title: "Clark County NV Property Tax Due Dates 2026-27"
+    description: "Clark County NV property tax due dates 2026-27 on one page: four installments and the end of each 10-day window."
+    preview: ../../../../assets/news/clark-county-property-tax-2026-27/clark-county-property-tax-due-dates-2026-27.png
+    alt: "Printable Clark County NV property tax due dates 2026-27 sheet with four installments"
+    pdf: "/news/downloads/clark-county-property-tax-2026-27/clark-county-property-tax-due-dates-2026-27.pdf"
+    png: "/news/downloads/clark-county-property-tax-2026-27/clark-county-property-tax-due-dates-2026-27.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/clark-county-nv-property-tax-due-dates-2026-27-installments/clark-county-nv-property-tax-due-dates-2026-27-installments.jpg
+  alt: "Clark County tax due Jan. 4: a timeline card with Aug. 17 1st installment, Oct. 5 2nd installment, Jan. 4 3rd installment, March 1 4th installment"
+  title: "Clark County property tax 2027"
+  caption: "Four installments for 2026-27, each with 10 days to pay."
 summary:
   - "Clark County's installment dates are the third Monday in August and the first Monday in October, January and March."
   - "For 2026-27 that works out to Aug. 17 and Oct. 5, 2026, then Jan. 4 and March 1, 2027, by our calculation."

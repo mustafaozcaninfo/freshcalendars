@@ -6,6 +6,11 @@ publishedAt: "2027-01-12T07:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["us open cup 2027 schedule dates", "2027 us open cup", "us open cup 2027 final", "us open cup 2027 rounds"]
+hero:
+  src: ../../../../assets/news/us-open-cup-2027-schedule-dates-rounds-final-december-15/us-open-cup-2027-schedule-dates-rounds-final-december-15.jpg
+  alt: "US Open Cup 2027 dates: a timeline card with April 13-14 First Round opens, July 8-11 Round of 64, Nov. 23-24 Quarterfinals, Dec. 15 Final"
+  title: "2027 US Open Cup"
+  caption: "First Round in April, Final on Dec. 15. Round of 16 dates are TBC."
 summary:
   - "The First Round of the 2027 Lamar Hunt U.S. Open Cup is April 13-14 and 20-21, and the Final is Wednesday, Dec. 15."
   - "All 27 U.S.-based Major League Soccer clubs enter in the Round of 64, set for July 8-11."

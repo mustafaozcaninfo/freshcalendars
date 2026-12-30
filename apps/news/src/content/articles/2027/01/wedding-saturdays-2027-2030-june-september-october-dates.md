@@ -47,6 +47,11 @@ assets:
         - { text: "Sat., June 19, 2027 follows the Juneteenth holiday observed Friday, June 18.", src: 1, quote: "Friday, June 18 ** | Juneteenth National Independence Day" }
         - { text: "Sat., Sept. 4, 2027 comes before Labor Day, Monday, Sept. 6.", src: 1, quote: "Monday, September 06 | Labor Day" }
         - { text: "Sat., Oct. 9, 2027 comes before Columbus Day, Monday, Oct. 11.", src: 1, quote: "Monday, October 11 | Columbus Day" }
+hero:
+  src: ../../../../assets/news/wedding-saturdays-2027-2030-june-september-october-dates/wedding-saturdays-2027-2030-june-september-october-dates.jpg
+  alt: "October 2027: five Saturdays: a list card with October 2, 9, 16, 23, 30, June 5, 12, 19, 26, September 4, 11, 18, 25"
+  title: "Wedding Saturdays 2027"
+  caption: "June and September 2027 have four Saturdays each."
 summary:
   - "June 2027 Saturdays are June 5, 12, 19 and 26. September has Sept. 4, 11, 18 and 25."
   - "October 2027 has five Saturdays: Oct. 2, 9, 16, 23 and 30."

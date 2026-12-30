@@ -6,6 +6,20 @@ publishedAt: "2026-12-31T07:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["per diem rates fiscal 2027 lodging meals", "fy 2027 per diem rates", "gsa per diem rates 2027", "standard lodging rate 2027"]
+downloads:
+  - group: "Per Diem Rates printables"
+    title: "Per Diem Rates, Fiscal Year 2027"
+    description: "Printable per diem rate sheet for fiscal 2027: standard lodging and meals rates, with the change from fiscal 2026."
+    preview: ../../../../assets/news/per-diem-2027/per-diem-rates-fiscal-2027.png
+    alt: "Printable per diem rates sheet for fiscal year 2027 with lodging and meals amounts"
+    pdf: "/news/downloads/per-diem-2027/per-diem-rates-fiscal-2027.pdf"
+    png: "/news/downloads/per-diem-2027/per-diem-rates-fiscal-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/gsa-per-diem-rates-fiscal-2027-lodging-meals/gsa-per-diem-rates-fiscal-2027-lodging-meals.jpg
+  alt: "$113 lodging, $68 meals: tiles reading Lodging a night $113, Meals, incidentals $68, Higher-rate areas 295"
+  title: "Federal per diem, fiscal 2027"
+  caption: "Standard federal per diem rates for travel in fiscal 2027."
 summary:
   - "The standard lodging rate for fiscal 2027 rises $3 to $113, and the standard meals and incidental expenses rate stays at $68."
   - "The rates apply to travel from Thursday, Oct. 1, 2026 through Thursday, Sept. 30, 2027."

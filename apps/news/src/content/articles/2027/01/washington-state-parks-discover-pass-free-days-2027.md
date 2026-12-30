@@ -51,6 +51,20 @@ assets:
       note:
         - "Sno-Park permits are still required when visiting Sno-Parks."
         - "Annual Discover Pass: $45. Single day pass: $10."
+downloads:
+  - group: "Washington State Parks Free Days 2027 printables"
+    title: "Washington State Parks Free Days 2027"
+    description: "One-page list of the 2027 Washington State Parks days with no Discover Pass required, with weekdays, pass prices and the Sno-Park permit rule."
+    preview: ../../../../assets/news/washington-state-parks-free-days-2027/washington-state-parks-free-days-2027-printable.png
+    alt: "Printable list of Washington State Parks free days 2027 with each date, weekday and occasion"
+    pdf: "/news/downloads/washington-state-parks-free-days-2027/washington-state-parks-free-days-2027-printable.pdf"
+    png: "/news/downloads/washington-state-parks-free-days-2027/washington-state-parks-free-days-2027-printable.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/washington-state-parks-discover-pass-free-days-2027/washington-state-parks-discover-pass-free-days-2027.jpg
+  alt: "12 days with no Discover Pass: a list card with Jan. 1 New Year's Day, Jan. 18 King Jr. Day, March 9 Billy Frank Jr., March 19 Parks' 114th birthday"
+  title: "Washington State Parks 2027"
+  caption: "Washington State Parks free days start Friday, Jan. 1, 2027."
 summary:
   - "Washington State Parks lists 2027 Discover Pass free days from Friday, Jan. 1, through Thursday, Nov. 11: 11 entries that cover 12 days."
   - "Free Fishing Weekend, Saturday and Sunday, June 12-13, counts as two days."

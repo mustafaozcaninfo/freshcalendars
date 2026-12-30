@@ -6,6 +6,11 @@ publishedAt: "2027-01-08T11:10:00-05:00"
 authors: [aaron-kessler]
 category: food-menus
 keywords: ["charleston wine and food festival 2027", "charleston wine and food festival 2027 dates", "charleston wine and food festival 2027 tickets", "culinary village 2027"]
+hero:
+  src: ../../../../assets/news/charleston-wine-food-festival-2027-march-3-7-dates-tickets/charleston-wine-food-festival-2027-march-3-7-dates-tickets.jpg
+  alt: "Charleston Wine + Food: March 3-7: a timeline card with Feb. 15 Waitlist returns close, March 3 Festival begins, March 5-7 Culinary Village"
+  title: "Charleston food festival"
+  caption: "Culinary Village tickets cover March 5, 6 and 7, 2027."
 summary:
   - "The 2027 Charleston Wine + Food Festival runs Wednesday, March 3, through Sunday, March 7."
   - "Culinary Village tickets cover Friday, March 5, Saturday, March 6, and Sunday, March 7, at Johnson Hagood Stadium, and each day is ticketed separately."

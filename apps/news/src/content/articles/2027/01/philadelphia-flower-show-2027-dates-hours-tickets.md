@@ -49,6 +49,11 @@ assets:
         - "Official ticketing site: PHSonline.org."
       unconfirmed:
         - { label: "Single-day ticket prices", why: "Not confirmed from an official page" }
+hero:
+  src: ../../../../assets/news/philadelphia-flower-show-2027-dates-hours-tickets/philadelphia-flower-show-2027-dates-hours-tickets.jpg
+  alt: "Flower Show: March 13-21: a timeline card with March 12 Members' Preview Day, March 13 Public days begin, March 21 Closes at 6 p.m."
+  title: "Philadelphia Flower Show, 2027"
+  caption: "Members' Preview Day comes first, on Friday, March 12."
 summary:
   - "The 2027 Philadelphia Flower Show is open to the general public from Saturday, March 13, through Sunday, March 21."
   - "Public hours are 10 a.m. to 8 p.m. March 13-20 and 10 a.m. to 6 p.m. on March 21."

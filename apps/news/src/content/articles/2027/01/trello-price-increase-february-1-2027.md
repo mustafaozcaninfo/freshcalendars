@@ -21,6 +21,11 @@ assets:
       - ["$7.50", "Standard, monthly"]
       - ["$12.00", "Premium, annual"]
       - ["$15.00", "Premium, monthly"]
+hero:
+  src: ../../../../assets/news/trello-price-increase-february-1-2027/trello-price-increase-february-1-2027.jpg
+  alt: "Trello prices rise Feb. 1, 2027: a list card with $6.00 Standard, annual, $7.50 Standard, monthly, $12.00 Premium, annual, $15.00 Premium, monthly"
+  title: "Trello plan prices, 2027"
+  caption: "New rates per person per month for Standard and Premium."
 summary:
   - "Atlassian says Trello Standard and Premium prices increase on Monday, Feb. 1, 2027."
   - "The new price takes effect at your first renewal on or after that date."

@@ -7,6 +7,11 @@ authors: [christina-gerland]
 category: uk-canada
 keywords: ["crufts 2027 dates and ticket prices", "crufts 2027 tickets", "crufts 2027 dates", "crufts nec birmingham 2027"]
 dateline: "Birmingham, England"
+hero:
+  src: ../../../../assets/news/crufts-2027-dates-tickets-prices-nec-birmingham/crufts-2027-dates-tickets-prices-nec-birmingham.jpg
+  alt: "Crufts 2027: March 4-7: a list card with £25 Thu.: Gundog, £25 Fri.: Working, Pastoral, £34 Sat.: Terrier, Hound, £28 Sun.: Utility, Toy"
+  title: "Crufts 2027, March 4-7"
+  caption: "Adult advance day tickets run £25 to £34, before fees"
 summary:
   - "Crufts 2027 runs Thursday, March 4 to Sunday, March 7 at The NEC Birmingham, according to organiser The Kennel Club."
   - "Adult advance tickets are £25 on Thursday and Friday, £34 on Saturday and £28 on Sunday, before AXS/NEC Birmingham fees."

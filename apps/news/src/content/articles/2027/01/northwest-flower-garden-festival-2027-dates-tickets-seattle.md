@@ -44,6 +44,11 @@ assets:
           quote: "Children (ages 12 & under): 'FREE'"
       note:
         - "Venue: Seattle Convention Center."
+hero:
+  src: ../../../../assets/news/northwest-flower-garden-festival-2027-dates-tickets-seattle/northwest-flower-garden-festival-2027-dates-tickets-seattle.jpg
+  alt: "Flower & Garden: Feb. 17-21: a list card with $25 Early bird adult, $30 During show days, Free Ages 12 and under"
+  title: "Seattle Garden Festival 2027"
+  caption: "Five days at the Seattle Convention Center, Wednesday to Sunday."
 summary:
   - "The 2027 Northwest Flower & Garden Festival runs Feb. 17-21, Wednesday through Sunday, in Seattle."
   - "Early bird general admission is $25 when bought before Feb. 17, 2027."

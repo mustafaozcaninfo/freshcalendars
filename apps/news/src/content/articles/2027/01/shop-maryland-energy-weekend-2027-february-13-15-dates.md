@@ -48,6 +48,11 @@ assets:
         - cells: { product: "Boilers", rule: "Qualifying Energy Star models: no 6 percent sales tax" }
           src: 1
           quote: "qualifying ENERGY STAR products are exempt from Maryland's 6 percent sales tax."
+hero:
+  src: ../../../../assets/news/shop-maryland-energy-weekend-2027-february-13-15-dates/shop-maryland-energy-weekend-2027-february-13-15-dates.jpg
+  alt: "Energy weekend: Feb. 13-15: a calendar page reading Saturday 13, February 2027 Ends Monday, Feb. 15"
+  title: "Shop Maryland Energy 2027"
+  caption: "Qualifying Energy Star products skip the 6 percent sales tax."
 summary:
   - "By the Comptroller of Maryland's weekend rule, the 2027 window is Saturday, Feb. 13 through Monday, Feb. 15."
   - "Qualifying Energy Star products are exempt from Maryland's 6 percent sales tax during the weekend."

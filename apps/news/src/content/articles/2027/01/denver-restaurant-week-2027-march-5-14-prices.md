@@ -6,6 +6,11 @@ publishedAt: "2027-01-08T15:10:00-05:00"
 authors: [aaron-kessler]
 category: food-menus
 keywords: ["denver restaurant week 2027", "denver restaurant week 2027 dates", "denver restaurant week prices", "denver restaurant week march 2027"]
+hero:
+  src: ../../../../assets/news/denver-restaurant-week-2027-march-5-14-prices/denver-restaurant-week-2027-march-5-14-prices.jpg
+  alt: "Denver menus, March 5-14: a list card with March 5-14, 2027 Friday to Sunday, $25 Per person, $35 and $45 Middle price points, $55 Top price point"
+  title: "Denver Restaurant Week 2027"
+  caption: "Four price points, $25 to $55, for a multi-course meal."
 summary:
   - "Denver Restaurant Week 2027 runs Friday, March 5, through Sunday, March 14."
   - "There are four price points for a multi-course meal: $25, $35, $45 and $55."

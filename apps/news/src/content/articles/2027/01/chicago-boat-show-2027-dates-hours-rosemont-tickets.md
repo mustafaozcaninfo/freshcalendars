@@ -48,6 +48,11 @@ assets:
           quote: "SUN 10:00 AM - 5:00 PM"
       note:
         - "Venue: Donald E. Stephens Convention & Conference Center, 5555 N. River Road, Rosemont, IL 60018."
+hero:
+  src: ../../../../assets/news/chicago-boat-show-2027-dates-hours-rosemont-tickets/chicago-boat-show-2027-dates-hours-rosemont-tickets.jpg
+  alt: "Chicago Boat Show: Feb. 3-7: a list card with 2-8 p.m. Wednesday, Feb. 3, 11 a.m.-8 p.m. Thu. and Fri., Feb. 4-5, 10 a.m.-8 p.m. Saturday, Feb. 6"
+  title: "Chicago Boat Show, February 2027"
+  caption: "Five days in Rosemont, opening Wednesday at 2 p.m."
 summary:
   - "The 2027 Chicago Boat Show runs Wednesday, Feb. 3, through Sunday, Feb. 7."
   - "The venue is the Donald E. Stephens Convention & Conference Center, 5555 N. River Road, Rosemont, IL 60018."

@@ -48,6 +48,11 @@ assets:
         - { cells: { month: "October", date: "Oct. 1", day: "Friday" }, src: 1, quote: "October 10/01/27" }
         - { cells: { month: "November", date: "Nov. 1", day: "Monday" }, src: 1, quote: "November 11/01/27" }
         - { cells: { month: "December", date: "Dec. 1", day: "Wednesday" }, src: 1, quote: "December 12/01/27" }
+hero:
+  src: ../../../../assets/news/ohio-opers-pension-payment-dates-2027/ohio-opers-pension-payment-dates-2027.jpg
+  alt: "Ohio OPERS first 2027 pay: Jan. 4: a timeline card with Jan. 4 First payment of 2027, April 30 May payment, July 30 August payment, Dec. 1 December payment"
+  title: "Ohio OPERS 2027 payments"
+  caption: "April 30 and July 30 payments arrive before a weekend."
 summary:
   - "OPERS lists Monday, Jan. 4, 2027, as the first benefit payment date of the year."
   - "The May payment is dated Friday, April 30, and the August payment Friday, July 30."

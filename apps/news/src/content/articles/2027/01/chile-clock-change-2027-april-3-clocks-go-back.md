@@ -6,6 +6,11 @@ publishedAt: "2027-01-11T15:10:00-05:00"
 authors: [jessica-hartwell]
 category: time-change
 keywords: ["chile clock change 2027", "chile daylight saving 2027", "chile clocks go back april 2027", "cambio de hora chile 2027"]
+hero:
+  src: ../../../../assets/news/chile-clock-change-2027-april-3-clocks-go-back/chile-clock-change-2027-april-3-clocks-go-back.jpg
+  alt: "Chile clocks go back April 3: tiles reading Saturday April 3, 2027, Continental Chile Back one hour, Magallanes No change, Aysén No change"
+  title: "Chile clock change 2027"
+  caption: "Magallanes and Aysén keep their clocks."
 summary:
   - "Chile's summer time runs to 23:59 on Saturday, April 3, 2027, and continental clocks go back one hour, 24Horas and Meganoticias report."
   - "Magallanes, including Chilean Antarctica, and Aysén stay on UTC-3 and do not move their clocks."

@@ -6,6 +6,20 @@ publishedAt: "2027-01-01T13:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["Tricare costs 2027", "Tricare enrollment fees 2027", "Tricare premiums 2027", "Tricare Prime 2027 retiree fee"]
+downloads:
+  - group: "Tricare 2027 Retiree Costs printables"
+    title: "Tricare 2027 Retiree Costs: Prime and Select Chart"
+    description: "One-page chart of 2027 Tricare retiree enrollment fees, catastrophic caps and copays for Prime and Select, Groups A and B."
+    preview: ../../../../assets/news/tricare-costs-2027/tricare-retiree-costs-chart-2027.png
+    alt: "Printable chart of Tricare retiree costs for 2027 under Prime and Select"
+    pdf: "/news/downloads/tricare-costs-2027/tricare-retiree-costs-chart-2027.pdf"
+    png: "/news/downloads/tricare-costs-2027/tricare-retiree-costs-chart-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/tricare-costs-2027-enrollment-fees-premiums-chart/tricare-costs-2027-enrollment-fees-premiums-chart.jpg
+  alt: "Tricare 2027 retiree fees: a list card with $792.96 Prime, Group A, $960 Prime, Group B, $388.92 Select, Group A, $1,233.96 Select, Group B"
+  title: "Tricare costs, calendar year 2027"
+  caption: "Annual family enrollment fee by plan and group"
 summary:
   - "A Group A retiree family pays a $792.96 annual enrollment fee for Tricare Prime in 2027, and an individual pays $396."
   - "Active duty family members pay a $0 enrollment fee under Prime and Select."

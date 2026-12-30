@@ -43,6 +43,11 @@ assets:
         - { text: "Fridays and Saturdays: 10 a.m. to 10 p.m.", src: 1, quote: "Fridays & Saturdays 10am - 10pm" }
         - { text: "Sunday: 10 a.m. to 7 p.m.", src: 1, quote: "Sunday 10am - 7pm" }
         - { text: "The show is open on Easter Sunday.", src: 1, quote: "(Open on Easter Sunday)" }
+hero:
+  src: ../../../../assets/news/ny-auto-show-2027-dates-hours-javits-center-tickets/ny-auto-show-2027-dates-hours-javits-center-tickets.jpg
+  alt: "Auto Show: March 26 to April 4: a list card with 10 a.m. to 10 p.m. Fridays and Saturdays, 10 a.m. to 8 p.m. Monday to Thursday, 10 a.m. to 7 p.m. Sundays"
+  title: "New York Auto Show, spring 2027"
+  caption: "Javits Center hours change with the day of the week."
 summary:
   - "The 2027 New York International Auto Show runs Friday, March 26, through Sunday, April 4."
   - "Doors open at 10 a.m. and close at 8 p.m. Monday to Thursday, 10 p.m. Fridays and Saturdays, and 7 p.m. Sundays."

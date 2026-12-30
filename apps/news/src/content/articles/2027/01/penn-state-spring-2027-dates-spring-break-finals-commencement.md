@@ -6,6 +6,11 @@ publishedAt: "2027-01-03T09:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["penn state spring 2027", "penn state spring break 2027", "penn state spring 2027 finals", "penn state academic calendar 2026-27"]
+hero:
+  src: ../../../../assets/news/penn-state-spring-2027-dates-spring-break-finals-commencement/penn-state-spring-2027-dates-spring-break-finals-commencement.jpg
+  alt: "Penn State finals May 3-7: a timeline card with Jan. 11 Classes begin, March 7 Spring break starts, April 30 Classes end, May 3 Finals begin"
+  title: "Penn State spring 2027"
+  caption: "Spring break is March 7-13; classes begin Jan. 11"
 summary:
   - "Penn State spring 2027 classes begin Monday, Jan. 11 and end Friday, April 30, on the University Registrar's calendar."
   - "Spring break, with no classes, runs from Sunday, March 7 through Saturday, March 13."

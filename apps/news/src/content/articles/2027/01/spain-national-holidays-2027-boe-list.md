@@ -6,6 +6,11 @@ publishedAt: "2027-01-01T11:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["spain public holidays 2027 list", "spain public holidays 2027", "spain national holidays 2027", "spain bank holidays 2027"]
+hero:
+  src: ../../../../assets/news/spain-national-holidays-2027-boe-list/spain-national-holidays-2027-boe-list.jpg
+  alt: "Spain public holidays 2027: a list card with Jan. 1 New Year's Day, March 26 Good Friday, Aug. 16 Monday after Assumption, Oct. 12 National Day of Spain"
+  title: "Spain holidays 2027"
+  caption: "National dates include Good Friday, March 26, and Monday, Aug. 16."
 summary:
   - "Spain's national dates for 2027 run from New Year's Day on Friday, Jan. 1 to Christmas Day on Saturday, Dec. 25."
   - "Monday, Aug. 16 stands in for the Assumption, which falls on Sunday, Aug. 15, and it carries a substitution note in the official table."

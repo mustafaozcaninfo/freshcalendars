@@ -6,6 +6,11 @@ publishedAt: "2027-01-10T17:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["philadelphia real estate tax due date 2027", "philadelphia property tax due date 2027", "philadelphia real estate tax installments", "philadelphia property tax rate"]
+hero:
+  src: ../../../../assets/news/philadelphia-real-estate-tax-due-march-31-2027/philadelphia-real-estate-tax-due-march-31-2027.jpg
+  alt: "Philadelphia tax due March 31: a calendar page reading Wednesday 31, March 2027 2027 bills due"
+  title: "Philadelphia property tax, 2027"
+  caption: "2027 Real Estate Tax bills are due on a Wednesday."
 summary:
   - "The City of Philadelphia says 2027 Real Estate Tax bills are due March 31, a Wednesday."
   - "The Department of Revenue mailed 2027 bills to more than 340,000 property owners, the city said on Dec. 14, 2026."

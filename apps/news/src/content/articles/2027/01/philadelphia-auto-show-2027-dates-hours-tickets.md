@@ -41,6 +41,11 @@ assets:
         - { cells: { item: "Children, age 7-12", detail: "$12" }, src: 1, quote: "Children (age 7-12) | $12.00" }
         - { cells: { item: "Seniors, age 62 and up, ID required", detail: "$15" }, src: 1, quote: "Seniors (age 62+) ID required | $15.00" }
       note: ["Ticket prices increase $2 beginning Jan. 16.", "Eventim/See Tickets is the exclusive ticketing partner."]
+hero:
+  src: ../../../../assets/news/philadelphia-auto-show-2027-dates-hours-tickets/philadelphia-auto-show-2027-dates-hours-tickets.jpg
+  alt: "Philly Auto Show: Jan. 16-24: tiles reading Adults 13+ presale $20, Ages 7-12 $12, Seniors 62+ with ID $15, From Jan. 16 $2 more"
+  title: "Philly Auto Show, January 2027"
+  caption: "Presale admission by age, with a $2 rise beginning Jan. 16."
 summary:
   - "The 2027 Philadelphia Auto Show runs Saturday, Jan. 16, through Sunday, Jan. 24."
   - "Doors open at 10 a.m. on both weekends and on Jan. 18, and at noon from Jan. 19 through Jan. 22."

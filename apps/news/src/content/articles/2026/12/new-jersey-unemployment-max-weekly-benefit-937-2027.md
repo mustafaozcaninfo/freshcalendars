@@ -6,6 +6,20 @@ publishedAt: "2026-12-31T17:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["new jersey max unemployment benefit 2027", "nj unemployment 2027", "new jersey unemployment taxable wage base 2027"]
+downloads:
+  - group: "New Jersey Unemployment and Leave Rates 2027 printables"
+    title: "New Jersey Unemployment and Leave Rates 2027"
+    description: "One-page chart of New Jersey's 2027 and 2026 maximum weekly benefits and taxable wage bases for unemployment, disability and family leave."
+    preview: ../../../../assets/news/new-jersey-benefit-rates-2027/new-jersey-unemployment-benefit-rates-2027.png
+    alt: "Printable chart of New Jersey unemployment, disability and family leave rates for 2027 and 2026"
+    pdf: "/news/downloads/new-jersey-benefit-rates-2027/new-jersey-unemployment-benefit-rates-2027.pdf"
+    png: "/news/downloads/new-jersey-benefit-rates-2027/new-jersey-unemployment-benefit-rates-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/new-jersey-unemployment-max-weekly-benefit-937-2027/new-jersey-unemployment-max-weekly-benefit-937-2027.jpg
+  alt: "New Jersey max: $937 a week: a bar chart comparing 2026 $905, 2027 $937"
+  title: "New Jersey unemployment 2027"
+  caption: "The top unemployment rate rises from $905 on Jan. 1, 2027."
 summary:
   - "New Jersey's maximum weekly Unemployment Insurance benefit rate goes from $905 to $937 on Friday, Jan. 1, 2027, a $32 or 3.5% rise by our computation."
   - "The unemployment taxable wage base rises from $44,800 in 2026 to $46,400 in 2027."

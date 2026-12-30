@@ -35,6 +35,11 @@ assets:
         - { date: "2027-02-18", title: "Persona 4 Revival", platforms: ["PS5", "Xbox Series X|S", "Windows", "Steam", "Xbox Game Pass"], note: "PS5 physical-only. Japan: 9,900 / 11,880 / 13,640 / 18,480 yen, tax included", src: 1, quote: "Persona 4 Revival Launches February 18, 2027!" }
       unconfirmed:
         - { label: "US and UK prices", why: "not confirmed; Sega's page lists yen" }
+hero:
+  src: ../../../../assets/news/persona-4-revival-release-date-february-18-2027-editions-prices/persona-4-revival-release-date-february-18-2027-editions-prices.jpg
+  alt: "Persona 4 Revival: Feb. 18: tiles reading Standard 9,900 yen, Digital Deluxe 11,880 yen, Digital Premium 13,640 yen, Limited Box 18,480 yen"
+  title: "Persona 4 Revival Release"
+  caption: "Four editions in Japan, from 9,900 to 18,480 yen with tax."
 summary:
   - "Persona 4 Revival launches Thursday, Feb. 18, 2027, according to Sega Corporation's announcement."
   - "Sega names Xbox Series X|S, Windows, Xbox Game Pass, PlayStation 5 and Steam; the PS5 version is physical-only."

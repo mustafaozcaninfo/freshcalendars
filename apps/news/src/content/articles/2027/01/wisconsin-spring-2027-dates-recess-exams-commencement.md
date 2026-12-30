@@ -6,6 +6,11 @@ publishedAt: "2027-01-04T11:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["uw madison spring 2027 spring break and exam dates", "uw madison spring break 2027", "uw madison spring 2027 exams", "uw madison commencement may 2027", "uw madison academic calendar spring 2027"]
+hero:
+  src: ../../../../assets/news/wisconsin-spring-2027-dates-recess-exams-commencement/wisconsin-spring-2027-dates-recess-exams-commencement.jpg
+  alt: "UW-Madison recess March 20-28: a timeline card with Jan. 19 Instruction begins, March 20-28 Spring recess, May 2-7 Exams, May 8 Bachelor's and law"
+  title: "UW-Madison, Spring 2027"
+  caption: "Spring 2027 classes, recess, exams and commencement in Madison."
 summary:
   - "UW-Madison spring 2027 instruction begins Tuesday, January 19, and the last class day is Friday, April 30."
   - "Spring recess runs March 20 to March 28, and classes resume Monday, March 29."

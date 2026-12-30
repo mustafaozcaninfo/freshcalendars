@@ -6,6 +6,11 @@ publishedAt: "2027-01-03T13:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["ucf spring 2027", "ucf spring break 2027", "ucf finals spring 2027", "ucf spring 2027 academic calendar", "ucf commencement spring 2027"]
+hero:
+  src: ../../../../assets/news/ucf-spring-2027-dates-spring-break-finals-commencement/ucf-spring-2027-dates-spring-break-finals-commencement.jpg
+  alt: "UCF spring break: March 15-21: a timeline card with Jan. 11 Classes begin, March 15 Spring Break starts, April 28 Finals begin, May 6 Commencement begins"
+  title: "UCF spring 2027"
+  caption: "Session 1 finals run April 28 to May 4, 2027."
 summary:
   - "Session 1 classes at UCF begin Monday, Jan. 11, 2027, and the last day to drop with a full refund is Friday, Jan. 15, at 11:59 p.m."
   - "Spring Break runs Monday, March 15, through Sunday, March 21, as a student holiday; campus offices stay open."

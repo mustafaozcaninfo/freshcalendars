@@ -6,6 +6,11 @@ publishedAt: "2027-01-04T16:10:00-05:00"
 authors: [jessica-hartwell]
 category: sky-events
 keywords: ["supermoon 2027 dates", "supermoons 2027", "january 2027 supermoon", "february 2027 supermoon"]
+hero:
+  src: ../../../../assets/news/supermoons-2027-dates-times-january-february/supermoons-2027-dates-times-january-february.jpg
+  alt: "Supermoons: Jan. 22 and Feb. 20: a timeline card with Jan. 22 7:17 a.m. EST, Feb. 20 About 6:24 p.m. EST"
+  title: "Supermoons 2027"
+  caption: "NASA's two 2027 supermoons, with peak times in Eastern Time."
 summary:
   - "NASA lists two supermoons for 2027: Friday, Jan. 22 at 12:17 UTC and Saturday, Feb. 20 at 23:24 UTC."
   - "In Eastern Standard Time (EST), the full Moon peaks at 7:17 a.m. on Jan. 22 and about 6:24 p.m. on Feb. 20."

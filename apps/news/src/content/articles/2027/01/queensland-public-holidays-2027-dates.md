@@ -6,6 +6,11 @@ publishedAt: "2027-01-01T07:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["queensland public holidays 2027", "qld public holidays 2027", "brisbane show holiday 2027", "queensland long weekends 2027"]
+hero:
+  src: ../../../../assets/news/queensland-public-holidays-2027-dates/queensland-public-holidays-2027-dates.jpg
+  alt: "Queensland holidays 2027: a list card with Oct. 4 King's Birthday, March 26 to 29 Easter break, April 26 Anzac Day, May 3 Labour Day"
+  title: "Queensland holidays 2027"
+  caption: "King's Birthday is Monday, Oct. 4 on the Queensland list."
 summary:
   - "The Queensland Government's 2027 list runs from New Year's Day on Friday, Jan. 1 to Tuesday, Dec. 28."
   - "King's Birthday is Monday, Oct. 4, and Labour Day is Monday, May 3."

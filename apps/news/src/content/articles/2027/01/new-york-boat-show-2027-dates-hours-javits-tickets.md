@@ -50,6 +50,11 @@ assets:
         - "Adult tickets are $20."
         - "Children 12 and younger get in free with a paid adult."
         - "Venue: Javits Center, 625 W 34th St., New York."
+hero:
+  src: ../../../../assets/news/new-york-boat-show-2027-dates-hours-javits-tickets/new-york-boat-show-2027-dates-hours-javits-tickets.jpg
+  alt: "NY Boat Show: Jan. 20-24: a list card with $20 Adult ticket, Free 12 and younger, 10 a.m. Saturday opening"
+  title: "New York Boat Show, January 2027"
+  caption: "Five days at the Javits Center, with $20 adult tickets."
 summary:
   - "The 2027 Discover Boating New York Boat Show runs Wednesday, Jan. 20, through Sunday, Jan. 24, at the Javits Center."
   - "Doors are open from noon to 8 p.m. Wednesday through Friday, 10 a.m. to 8 p.m. Saturday and 10 a.m. to 6 p.m. Sunday."

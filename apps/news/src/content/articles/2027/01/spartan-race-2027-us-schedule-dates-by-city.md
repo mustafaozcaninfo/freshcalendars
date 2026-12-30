@@ -6,6 +6,11 @@ publishedAt: "2027-01-04T17:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["spartan race 2027 us schedule", "spartan race 2027 dates", "spartan race 2027 dates near me", "spartan race 2027 schedule"]
+hero:
+  src: ../../../../assets/news/spartan-race-2027-us-schedule-dates-by-city/spartan-race-2027-us-schedule-dates-by-city.jpg
+  alt: "63 US Events, First on Jan. 23: a list card with Jan. 23-24 SoCal, Golden Gate, March 13-14 Atlanta, March 20-21 Houston, May 8-9 Montana"
+  title: "Spartan Race 2027 US schedule"
+  caption: "The last dated US weekend is Oct. 30 and 31 in Cleveland."
 summary:
   - "The US list starts Saturday, Jan. 23, with the SoCal weekend and the Golden Gate Trail Classic."
   - "Spartan lists 63 US events for 2027; May has 11 of them, more than any other month."

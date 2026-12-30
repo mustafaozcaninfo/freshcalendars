@@ -46,6 +46,11 @@ assets:
         - {"cells": {"event": "Christmas Town", "dates": "Nov. 13 to Jan. 4, 2027", "note": "Select nights"}, "src": "https://www.buschgardens.com/tampa/events/", "quote": "Select Nights; November 13 - January 4th, 2027"}
       unconfirmed:
         - { label: "Event hours", why: "The events page gave none when read Dec. 30, 2026" }
+hero:
+  src: ../../../../assets/news/busch-gardens-tampa-2027-event-dates-food-wine-concerts/busch-gardens-tampa-2027-event-dates-food-wine-concerts.jpg
+  alt: "Busch Gardens 2027: from Jan. 5: a timeline card with Jan. 5 Real Music, Feb. 19 Food & Wine Festival, Feb. 20 Concert Series, May to Aug. Summer Nights"
+  title: "Busch Gardens Tampa Bay 2027"
+  caption: "Food & Wine concerts run on select dates, Feb. 20 to May 23."
 summary:
   - "Real Music is listed for Jan. 5 to Feb. 14, 2027, and Wild Explorers Weekends for Jan. 23 to Feb. 15."
   - "The Food & Wine Music Festival runs select dates Feb. 19 to May 23, with its Concert Series from Feb. 20."

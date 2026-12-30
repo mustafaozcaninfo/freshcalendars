@@ -43,6 +43,11 @@ internalLinks:
   - href: "/printable-monthly-calendar.html"
     label: "Printable monthly calendar"
 related: [fable-release-date-february-23-2027-early-access-editions, video-game-release-dates-2027-calendar, video-game-release-dates-january-2027]
+hero:
+  src: ../../../../assets/news/romancing-saga-3-destinies-united-release-date-february-4-2027/romancing-saga-3-destinies-united-release-date-february-4-2027.jpg
+  alt: "Launch moves to Feb. 4, 2027: a calendar page reading Thursday 4, February 2027 12 days earlier"
+  title: "Romancing SaGa 3 Destinies United"
+  caption: "Square Enix moved the game 12 days earlier than Feb. 16."
 summary:
   - "Square Enix says Romancing SaGa 3 Destinies United will be released Thursday, Feb. 4, 2027, 12 days earlier than Feb. 16."
   - "It is coming to Nintendo Switch, Nintendo Switch 2, PlayStation 5, Xbox Series X|S and PC."
@@ -111,6 +116,6 @@ Note the date. It falls after launch, so a purchase on release week still comes 
 
 ## Other 2027 game dates near Feb. 4
 
-[Fable arrives later in February](/news/fable-release-date-february-23-2027-early-access-editions/), on the 23rd. The wider year is laid out in our [2027 video game release dates](/news/video-game-release-dates-2027-calendar/), and the month before is covered in [January 2027 releases](/news/video-game-release-dates-january-2027/).
+The wider year is laid out in our [2027 video game release dates](/news/video-game-release-dates-2027-calendar/), and the month before is covered in [January 2027 releases](/news/video-game-release-dates-january-2027/).
 
 The free printable tracker puts the Feb. 4 launch beside each platform, with boxes for a preorder and for your copy. You can also circle the day on the [February 2027 printable calendar](/february-calendars.html) or a [printable monthly calendar](/printable-monthly-calendar.html).

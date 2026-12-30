@@ -48,6 +48,11 @@ assets:
         - "UEFA says the dates are subject to change."
       unconfirmed:
         - { label: "Kick-off times for the knockout ties and the final", why: "not given on the UEFA pages used" }
+hero:
+  src: ../../../../assets/news/champions-league-knockout-2027-dates-final-madrid-june-5/champions-league-knockout-2027-dates-final-madrid-june-5.jpg
+  alt: "Final: June 5 in Madrid: a timeline card with Feb. 16 Play-offs begin, Mar. 9 Round of 16 begins, Apr. 6 Quarter-finals begin, June 5 Final in Madrid"
+  title: "Champions League 2026/27"
+  caption: "Champions League 2027 knockout rounds, from play-offs to the final."
 summary:
   - "The Champions League knockout play-offs start on Tue., Feb. 16, 2027, according to the Union of European Football Associations (UEFA)."
   - "The final is Sat., June 5, 2027, at Estadio Metropolitano in Madrid."

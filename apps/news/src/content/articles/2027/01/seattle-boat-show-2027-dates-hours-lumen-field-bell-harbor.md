@@ -61,6 +61,11 @@ assets:
       note:
         - "Buy tickets only from the official ticketing site linked by the organizer."
         - "Circle your visit day and write your arrival time."
+hero:
+  src: ../../../../assets/news/seattle-boat-show-2027-dates-hours-lumen-field-bell-harbor/seattle-boat-show-2027-dates-hours-lumen-field-bell-harbor.jpg
+  alt: "Seattle Boat Show: Feb. 5-13: a list card with Feb. 5 11 a.m. to 9 p.m., Feb. 6 10 a.m. to 8 p.m., Feb. 7 10 a.m. to 6 p.m., Feb. 8-11 11 a.m. to 7 p.m."
+  title: "Seattle Boat Show, February 2027"
+  caption: "Indoor hours at Lumen Field change by day."
 summary:
   - "The Seattle Boat Show runs Friday, Feb. 5, through Saturday, Feb. 13, 2027."
   - "The indoor show is at Lumen Field Event Center and the on-water show is at Bell Harbor Marina."

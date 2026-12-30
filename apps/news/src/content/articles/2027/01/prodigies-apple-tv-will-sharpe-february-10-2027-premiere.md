@@ -33,6 +33,11 @@ assets:
       fill:
         title: "Weekly episodes in between (tick when watched)"
         labels: ["Episode 3, Feb. 17", "Episode 4, Feb. 24", "Episode 5, March 3", "Episode 6, March 10"]
+hero:
+  src: ../../../../assets/news/prodigies-apple-tv-will-sharpe-february-10-2027-premiere/prodigies-apple-tv-will-sharpe-february-10-2027-premiere.jpg
+  alt: "Prodigies starts Feb. 10, 2027: a timeline card with Feb. 10 Episodes 1 and 2, Feb. 17 Episode 3, Mar. 17 Episode 7"
+  title: "Prodigies on Apple TV"
+  caption: "Seven episodes on Apple TV, the last on March 17."
 summary:
   - "Apple TV Press dates the Prodigies premiere for Wednesday, Feb. 10, 2027, with two episodes."
   - "The season has seven episodes, released weekly after the premiere until March 17, 2027."

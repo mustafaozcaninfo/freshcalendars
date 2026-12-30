@@ -50,6 +50,11 @@ assets:
         - cells: { date: "Sun., Sept. 19, 2027", event: "Playoffs begin", source: "NBC Sports, not confirmed" }
           src: 2
           quote: "Playoffs will begin on September 19."
+hero:
+  src: ../../../../assets/news/wnba-draft-2027-april-12-season-start-may-7/wnba-draft-2027-april-12-season-start-may-7.jpg
+  alt: "WNBA Draft 2027: April 12: a timeline card with April 12 WNBA Draft, May 7 Season start, reported, Sept. 19 Playoffs, reported"
+  title: "WNBA Draft 2027"
+  caption: "The draft is set for Monday. A May 7 season start is reported."
 summary:
   - "The 2027 WNBA Draft is scheduled for Monday, April 12, 2027, according to WNBA.com."
   - "Houston, Los Angeles, Portland, Seattle, Toronto and Washington were named for the draft lottery."

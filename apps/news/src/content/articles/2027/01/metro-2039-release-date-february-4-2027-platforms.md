@@ -35,6 +35,11 @@ assets:
       unconfirmed:
         - { label: "Price", why: "none in the Sept. 3, 2026 release" }
         - { label: "Launch hour", why: "none in the Sept. 3, 2026 release" }
+hero:
+  src: ../../../../assets/news/metro-2039-release-date-february-4-2027-platforms/metro-2039-release-date-february-4-2027-platforms.jpg
+  alt: "Metro 2039 Lands Feb. 4: a calendar page reading Thursday 4, February 2027 PS5, Xbox and PC"
+  title: "Metro 2039 release date"
+  caption: "Some territories, including Australia, are listed for Feb. 5."
 summary:
   - "Metro 2039 from developer 4A Games launches on Thursday, Feb. 4, 2027, according to a press release dated Sept. 3, 2026."
   - "A footnote lists Friday, Feb. 5 for some territories, including Asia, Australia and New Zealand."
