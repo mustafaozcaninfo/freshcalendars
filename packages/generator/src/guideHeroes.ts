@@ -9,6 +9,7 @@ import { chromium } from "playwright";
 import sharp from "sharp";
 import { fontFaces } from "./julian.js";
 import { ROOT } from "./paths.js";
+import { parse } from "yaml";
 import { rng } from "./art.js";
 
 const W = 1200, H = 675;
@@ -158,6 +159,109 @@ export async function buildGuideHeroes(only?: string): Promise<void> {
       await sharp(png).jpeg({ quality: 86, mozjpeg: true }).toFile(path.join(dir, `${g.slug}.jpg`));
       await fs.writeFile(path.join(dir, `${g.slug}.hero.json`), `${JSON.stringify({ kind: "custom" }, null, 2)}\n`);
       console.log(`${g.slug}\t${g.alt}`);
+    }
+  } finally {
+    await browser.close();
+  }
+}
+
+// ── Heroes drawn from a story's own frontmatter (assets.art) ──────────────────────────────────────
+// For date stories with no licensed photo of the subject: the writer lists the story's key facts as
+// pairs and picks a shape; the palette and the placement come from the slug, so two stories with the
+// same shape still differ.
+type StoryArt = { kind?: string; title?: string; dek?: string; items?: [string, string][]; palette?: number };
+/** [background, accent on the background, strong fill, soft fill] */
+const PALETTES: [string, string, string, string][] = [
+  ["#0c4a6e", "#fde68a", "#0369a1", "#e0f2fe"], ["#14532d", "#bbf7d0", "#15803d", "#f0fdf4"], ["#312e81", "#c7d2fe", "#4338ca", "#eef2ff"],
+  ["#27272a", "#fca5a5", "#dc2626", "#f4f4f5"], ["#450a0a", "#fecaca", "#b91c1c", "#fef2f2"], ["#042f2e", "#5eead4", "#0f766e", "#f0fdfa"],
+  ["#1e1b4b", "#ddd6fe", "#6d28d9", "#f5f3ff"], ["#082f49", "#fdba74", "#ea580c", "#fff7ed"], ["#064e3b", "#a7f3d0", "#047857", "#ecfdf5"],
+  ["#1c1917", "#fde047", "#ca8a04", "#fefce8"], ["#3b0764", "#f0abfc", "#7e22ce", "#faf5ff"], ["#0f172a", "#7dd3fc", "#0284c7", "#f8fafc"],
+  ["#500724", "#fbcfe8", "#be123c", "#fff1f2"], ["#172554", "#fde047", "#1d4ed8", "#eff6ff"], ["#422006", "#fed7aa", "#c2410c", "#fff7ed"],
+  ["#134e4a", "#fef08a", "#0d9488", "#f0fdfa"], ["#3f3f46", "#a5f3fc", "#0891b2", "#ecfeff"], ["#4a044e", "#fef3c7", "#a21caf", "#fdf4ff"],
+  ["#1a2e05", "#d9f99d", "#4d7c0f", "#f7fee7"], ["#2e1065", "#fecdd3", "#9333ea", "#faf5ff"],
+];
+const esc = (s: string) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+/** Font size that keeps `s` inside `w` px (Sora bold runs about 0.6 em a character). */
+const fit = (s: string, w: number, max: number, ratio = 0.6) => Math.max(14, Math.min(max, Math.floor(w / (ratio * Math.max(1, String(s).length)))));
+const KINDS = ["tearoff", "tiles", "timeline", "list", "bars", "ring"];
+
+const storyArt = (a: StoryArt, pal: [string, string, string, string], r: () => number): { svg: string; alt: string } => {
+  const [, accent, strong, soft] = pal, items = (a.items ?? []).map(([x, y]) => [esc(x ?? ""), esc(y ?? "")] as [string, string]);
+  const dx = Math.round((r() * 2 - 1) * 26), dy = Math.round((r() * 2 - 1) * 22), say = (a.items ?? []).map(([x, y]) => (y ? `${x} ${y}` : x));
+  const list = (lead: string) => { let out = lead; for (const [i, t] of say.entries()) { const next = `${out}${i ? ", " : " "}${t}`; if (next.length > 150) break; out = next; } return out; };
+  const g = (svg: string) => `<g transform="translate(${dx} ${dy})">${svg}</g>`;
+  if (a.kind === "tearoff") {
+    const [top, big] = items[0] ?? ["", ""], [bottom, chip] = items[1] ?? ["", ""];
+    return { alt: list("A calendar page reading"), svg: g(card(700, 105, 410, 465, soft) + `<rect x="700" y="105" width="410" height="92" rx="22" fill="${strong}"/>` + txt(905, 165, top, fit(top, 370, 34), "#fff")
+      + txt(905, big.length <= 2 ? 385 : 360, big, fit(big, 370, big.length <= 2 ? 190 : 110)) + txt(905, 455, bottom, fit(bottom, 370, 34), MUTE, 700, "middle", "Manrope")
+      + (chip ? `<rect x="745" y="485" width="320" height="56" rx="14" fill="${strong}"/>${txt(905, 522, chip, fit(chip, 290, 26), "#fff")}` : `<rect x="800" y="510" width="210" height="6" rx="3" fill="${accent}"/>`)) };
+  }
+  if (a.kind === "tiles") {
+    const n = Math.min(items.length, 4), long = Math.max(...items.slice(0, n).map(([, v]) => v.length)) > (n === 2 ? 9 : 6);
+    if (long) { // long values read better as stacked rows than as narrow columns
+      const h = n === 2 ? 170 : n === 3 ? 126 : 96, y0 = 337 - (n * h + (n - 1) * 12) / 2;
+      return { alt: list("Tiles reading"), svg: g(card(650, y0 - 24, 510, n * h + (n - 1) * 12 + 48) + items.slice(0, n).map(([l, v], i) => {
+        const y = y0 + i * (h + 12), on = i === 0;
+        return `<rect x="670" y="${y}" width="470" height="${h}" rx="18" fill="${on ? strong : soft}"/>${txt(692, y + 34, l, fit(l, 420, 22, 0.56), on ? "#fff" : MUTE, 700, "start", "Manrope")}${txt(692, y + h - 24, v, fit(v, 430, Math.min(56, h - 62)), on ? "#fff" : INK, 800, "start")}`;
+      }).join("")) };
+    }
+    const cols = n === 4 ? 2 : n, rows = n === 4 ? 2 : 1, w = (470 - (cols - 1) * 14) / cols, h = rows === 2 ? 200 : 300, y0 = rows === 2 ? 125 : 185;
+    return { alt: list("Tiles reading"), svg: g(card(650, y0 - 30, 510, rows * h + (rows - 1) * 14 + 60) + items.slice(0, n).map(([l, v], i) => {
+      const x = 670 + (i % cols) * (w + 14), y = y0 + Math.floor(i / cols) * (h + 14), on = i === 0;
+      return `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="18" fill="${on ? strong : soft}"/>${txt(x + w / 2, y + 48, l, fit(l, w - 24, 24, 0.56), on ? "#fff" : MUTE, 700, "middle", "Manrope")}${txt(x + w / 2, y + h / 2 + 44, v, fit(v, w - 24, 84), on ? "#fff" : INK)}`;
+    }).join("")) };
+  }
+  if (a.kind === "timeline") {
+    const n = Math.min(items.length, 4), gap = n > 1 ? 330 / (n - 1) : 0;
+    return { alt: list("A timeline card with"), svg: g(card(660, 110, 490, 460) + (n > 1 ? `<rect x="738" y="175" width="8" height="330" rx="4" fill="${accent}"/>` : "") + items.slice(0, n).map(([d, l], i) =>
+      `<circle cx="742" cy="${175 + i * gap}" r="20" fill="${i === n - 1 ? INK : strong}"/>${txt(785, 180 + i * gap, d, fit(d, 330, 38), INK, 800, "start")}${txt(785, 214 + i * gap, l, fit(l, 330, 22, 0.54), MUTE, 700, "start", "Manrope")}`).join("")) };
+  }
+  if (a.kind === "list") {
+    const n = Math.min(items.length, 5), step = 420 / n, cw = Math.max(...items.slice(0, n).map(([c]) => c.length)) > 9 ? 215 : 150; // wider chip for date ranges
+    return { alt: list("A list card with"), svg: g(card(655, 105, 500, 470) + items.slice(0, n).map(([c, l], i) => {
+      const y = 130 + i * step, hh = step - 14;
+      return `${i === 0 ? `<rect x="671" y="${y - 6}" width="468" height="${hh + 12}" rx="16" fill="${accent}"/>` : ""}<rect x="689" y="${y + 6}" width="${cw}" height="${hh - 12}" rx="14" fill="${strong}"/>${txt(689 + cw / 2, y + hh / 2 + 9, c, fit(c, cw - 18, 26), "#fff")}${txt(708 + cw, y + hh / 2 + 8, l, fit(l, 415 - cw, 24, 0.54), INK, 700, "start", "Manrope")}`;
+    }).join("")) };
+  }
+  if (a.kind === "bars") {
+    const n = Math.min(items.length, 4), nums = items.slice(0, n).map(([, v]) => Number(String(v).replace(/[^0-9.]/g, "")) || 0), max = Math.max(1, ...nums), min = Math.min(...nums), w = Math.min(130, 380 / n - 20);
+    return { alt: list("A bar chart comparing"), svg: g(card(680, 95, 450, 490) + `<rect x="710" y="495" width="390" height="6" rx="3" fill="${INK}"/>` + items.slice(0, n).map(([l, v], i) => {
+      const cx = 710 + (390 / n) * (i + 0.5), hh = max > min ? Math.round(110 + ((nums[i]! - min) / (max - min)) * 190) : 220; // from a raised floor, so close values still differ
+      return `<rect x="${cx - w / 2}" y="${495 - hh}" width="${w}" height="${hh}" rx="12" fill="${i === 0 ? strong : accent}"/>${txt(cx, 480 - hh, v, fit(v, 390 / n - 8, 28))}${txt(cx, 545, l, fit(l, 390 / n - 8, 24, 0.54), MUTE, 700, "middle", "Manrope")}`;
+    }).join("")) };
+  }
+  const [big, cap] = items[0] ?? ["", ""], [line] = items[1] ?? [""];
+  return { alt: list("A ring around"), svg: g(card(700, 100, 410, 480, soft) + `<circle cx="905" cy="285" r="140" fill="none" stroke="${accent}" stroke-width="24"/><path d="M905 145 A140 140 0 1 1 784 355" fill="none" stroke="${strong}" stroke-width="24" stroke-linecap="round"/>`
+    + txt(905, 285 + fit(big, 210, 110) * 0.35, big, fit(big, 210, 110)) + txt(905, 500, cap, fit(cap, 370, 38)) + (line ? txt(905, 545, line, fit(line, 370, 24, 0.54), MUTE, 700, "middle", "Manrope") : "")) };
+};
+
+/** Draws heroes for the given story slugs from each story's `assets.art` block and prints `slug<TAB>alt`. */
+export async function buildStoryHeroes(slugs: string[]): Promise<void> {
+  const fonts = await fontFaces(), base = path.join(ROOT, "apps/news/src/content/articles");
+  const files = new Map<string, string>();
+  for (const y of await fs.readdir(base)) for (const m of await fs.readdir(path.join(base, y))) for (const f of await fs.readdir(path.join(base, y, m))) files.set(f.replace(/\.md$/, ""), path.join(base, y, m, f));
+  const browser = await chromium.launch({ headless: true });
+  try {
+    for (const slug of slugs) {
+      const file = files.get(slug);
+      if (!file) throw new Error(`${slug}: no story file`);
+      const front = parse(/^---\n([\s\S]*?)\n---/.exec(await fs.readFile(file, "utf8"))![1]!) as { assets?: { kicker?: string; art?: StoryArt } };
+      const a = front.assets?.art;
+      if (!a || !KINDS.includes(a.kind ?? "") || !a.title || !a.items?.length) throw new Error(`${slug}: assets.art needs kind (${KINDS.join(", ")}), title and items`);
+      if (a.title.length > 34) throw new Error(`${slug}: assets.art.title is ${a.title.length} characters, at most 34`);
+      const r = rng(`story-hero:${slug}`), pal = PALETTES[a.palette ?? Math.floor(r() * PALETTES.length)]!;
+      const { svg, alt } = storyArt(a, pal, r);
+      const g: Guide = { slug, bg: pal[0], accent: pal[1], kicker: esc(front.assets?.kicker ?? ""), title: esc(a.title), dek: esc(a.dek ?? ""), alt, art: () => svg };
+      const p = await browser.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: 2 });
+      await p.setContent(page(fonts, g), { waitUntil: "load" });
+      await p.evaluate(() => document.fonts.ready);
+      const png = await p.screenshot({ type: "png" });
+      await p.close();
+      const dir = path.join(ROOT, "apps/news/src/assets/news", slug);
+      await fs.mkdir(dir, { recursive: true });
+      await sharp(png).jpeg({ quality: 86, mozjpeg: true }).toFile(path.join(dir, `${slug}.jpg`));
+      await fs.writeFile(path.join(dir, `${slug}.hero.json`), `${JSON.stringify({ kind: "custom" }, null, 2)}\n`);
+      console.log(`${slug}\t${alt}`);
     }
   } finally {
     await browser.close();

@@ -1,0 +1,23 @@
+{
+  "v": 3,
+  "kit": "year-reference",
+  "hash": "e28a3c98a27a349a",
+  "files": [
+    "/news/downloads/france-jours-feries-2027/france-jours-feries-2027-calendar.pdf"
+  ],
+  "computed": [
+    "Fri., Jan. 1",
+    "Fri., Mar. 26",
+    "Mon., Mar. 29",
+    "Sat., May 1",
+    "Thu., May 6",
+    "Sat., May 8",
+    "Mon., May 17",
+    "Wed., July 14",
+    "Sun., Aug. 15",
+    "Mon., Nov. 1",
+    "Thu., Nov. 11",
+    "Sat., Dec. 25",
+    "Sun., Dec. 26"
+  ]
+}
