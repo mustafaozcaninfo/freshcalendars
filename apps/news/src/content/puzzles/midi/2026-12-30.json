@@ -1,0 +1,430 @@
+{
+ "title": "Straight to the Top",
+ "publicationDate": "2026-12-30",
+ "constructors": [
+  "Ian Livengood"
+ ],
+ "width": 9,
+ "height": 9,
+ "cells": [
+  "P",
+  "E",
+  "A",
+  "K",
+  null,
+  null,
+  "S",
+  "A",
+  "T",
+  "B",
+  "A",
+  "S",
+  "I",
+  "L",
+  null,
+  "U",
+  "F",
+  "O",
+  "S",
+  "T",
+  "A",
+  "T",
+  "E",
+  "B",
+  "I",
+  "R",
+  "D",
+  null,
+  null,
+  null,
+  null,
+  "A",
+  "L",
+  "T",
+  "O",
+  "S",
+  null,
+  null,
+  "T",
+  "O",
+  "R",
+  "T",
+  "E",
+  "S",
+  null,
+  null,
+  "E",
+  "R",
+  "I",
+  "N",
+  null,
+  null,
+  null,
+  null,
+  "S",
+  "C",
+  "A",
+  "L",
+  "E",
+  "D",
+  "O",
+  "W",
+  "N",
+  "A",
+  "H",
+  "I",
+  null,
+  "D",
+  "E",
+  "L",
+  "A",
+  "Y",
+  "C",
+  "O",
+  "N",
+  null,
+  null,
+  "B",
+  "A",
+  "S",
+  "E"
+ ],
+ "clues": [
+  {
+   "direction": "Across",
+   "label": "1",
+   "text": "Where you might get off after riding this puzzle's shaded squares",
+   "cells": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "5",
+   "text": "Used this puzzle's shaded squares, say",
+   "cells": [
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "8",
+   "text": "Common pho garnish",
+   "cells": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "10",
+   "text": "Alien saucer",
+   "cells": [
+    15,
+    16,
+    17
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "11",
+   "text": "Brown pelican, for Louisiana",
+   "cells": [
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "13",
+   "text": "Some choir voices",
+   "cells": [
+    31,
+    32,
+    33,
+    34,
+    35
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "14",
+   "text": "Rich cakes",
+   "cells": [
+    38,
+    39,
+    40,
+    41,
+    42,
+    43
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "16",
+   "text": "\"___ go bragh!\" (St. Patrick's Day cheer)",
+   "cells": [
+    46,
+    47,
+    48,
+    49
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "17",
+   "text": "Cut back in size, as a business plan",
+   "cells": [
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "22",
+   "text": "Tuna option",
+   "cells": [
+    63,
+    64,
+    65
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "23",
+   "text": "Air traveler's headache",
+   "cells": [
+    67,
+    68,
+    69,
+    70,
+    71
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "24",
+   "text": "Opposite of pro",
+   "cells": [
+    72,
+    73,
+    74
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "25",
+   "text": "Where you might get on this puzzle's shaded squares",
+   "cells": [
+    77,
+    78,
+    79,
+    80
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "1",
+   "text": "TV network supported by \"Viewers Like You\"",
+   "cells": [
+    0,
+    9,
+    18
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "2",
+   "text": "Dine",
+   "cells": [
+    1,
+    10,
+    19
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "3",
+   "text": "Sly ___ fox",
+   "cells": [
+    2,
+    11,
+    20
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "4",
+   "text": "D.I.Y.er's box",
+   "cells": [
+    3,
+    12,
+    21
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "5",
+   "text": "Pack of interconnected puzzles, say",
+   "cells": [
+    6,
+    15,
+    24,
+    33,
+    42
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "6",
+   "text": "Rounded hairstyles",
+   "cells": [
+    7,
+    16,
+    25,
+    34,
+    43
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "7",
+   "text": "High-end Italian shoe maker",
+   "cells": [
+    8,
+    17,
+    26,
+    35
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "9",
+   "text": "Erudite",
+   "cells": [
+    13,
+    22,
+    31,
+    40,
+    49,
+    58,
+    67
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "12",
+   "text": "Sandwich whose initials stand for its three main ingredients, for short",
+   "cells": [
+    23,
+    32,
+    41
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "14",
+   "text": "Choo-choo",
+   "cells": [
+    38,
+    47,
+    56,
+    65,
+    74
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "15",
+   "text": "The second \"O\" of E.V.O.O.",
+   "cells": [
+    39,
+    48,
+    57
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "16",
+   "text": "Reverberate through a canyon, say",
+   "cells": [
+    46,
+    55,
+    64,
+    73
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "17",
+   "text": "___town (nickname for California's capital)",
+   "cells": [
+    54,
+    63,
+    72
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "18",
+   "text": "___ Haaland, governor of New Mexico starting in 2027",
+   "cells": [
+    59,
+    68,
+    77
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "19",
+   "text": "Hello, in Portuguese",
+   "cells": [
+    60,
+    69,
+    78
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "20",
+   "text": "Used to be",
+   "cells": [
+    61,
+    70,
+    79
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "21",
+   "text": "December 31, in brief",
+   "cells": [
+    62,
+    71,
+    80
+   ]
+  }
+ ]
+}

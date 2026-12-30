@@ -1,0 +1,1224 @@
+{
+ "editor": "Will Shortz",
+ "publicationDate": "2026-12-30",
+ "constructors": [
+  "Benjamin Panico"
+ ],
+ "width": 16,
+ "height": 15,
+ "cells": [
+  "S",
+  "P",
+  "O",
+  "I",
+  "L",
+  "S",
+  null,
+  "P",
+  "A",
+  "R",
+  "S",
+  "E",
+  null,
+  "A",
+  "M",
+  "P",
+  "T",
+  "E",
+  "N",
+  "D",
+  "O",
+  "N",
+  null,
+  "A",
+  "M",
+  "E",
+  "N",
+  "D",
+  null,
+  "G",
+  "A",
+  "L",
+  "Y",
+  "O",
+  "U",
+  "S",
+  "T",
+  "A",
+  "R",
+  "T",
+  "E",
+  "D",
+  "I",
+  "T",
+  null,
+  "O",
+  "J",
+  "O",
+  "E",
+  "N",
+  "S",
+  null,
+  "S",
+  "P",
+  "O",
+  "T",
+  "L",
+  "I",
+  "T",
+  null,
+  "B",
+  "R",
+  "O",
+  "W",
+  null,
+  null,
+  null,
+  "P",
+  "A",
+  "S",
+  "T",
+  "E",
+  "I",
+  "N",
+  null,
+  "H",
+  "E",
+  "A",
+  "R",
+  "S",
+  "J",
+  "E",
+  "D",
+  "I",
+  null,
+  null,
+  "T",
+  "R",
+  "E",
+  "K",
+  "K",
+  "I",
+  "E",
+  null,
+  null,
+  null,
+  "I",
+  "V",
+  "E",
+  "E",
+  "A",
+  "T",
+  "E",
+  "N",
+  null,
+  null,
+  "I",
+  "N",
+  "F",
+  "E",
+  "S",
+  "T",
+  "L",
+  "I",
+  "E",
+  null,
+  "C",
+  "O",
+  "N",
+  "S",
+  "O",
+  "L",
+  "E",
+  "D",
+  null,
+  "P",
+  "E",
+  "W",
+  "T",
+  "E",
+  "D",
+  "I",
+  "U",
+  "M",
+  null,
+  null,
+  "V",
+  "U",
+  "V",
+  "U",
+  "Z",
+  "E",
+  "L",
+  "A",
+  null,
+  null,
+  null,
+  "P",
+  "R",
+  "E",
+  "S",
+  "S",
+  "E",
+  "D",
+  null,
+  null,
+  "E",
+  "E",
+  "L",
+  "S",
+  "B",
+  "O",
+  "S",
+  "S",
+  "A",
+  null,
+  "B",
+  "A",
+  "R",
+  "W",
+  "A",
+  "R",
+  "E",
+  null,
+  null,
+  null,
+  "U",
+  "N",
+  "T",
+  "O",
+  null,
+  "M",
+  "A",
+  "C",
+  "H",
+  "I",
+  "N",
+  "E",
+  null,
+  "T",
+  "K",
+  "O",
+  "G",
+  "A",
+  "Y",
+  null,
+  "M",
+  "E",
+  "R",
+  "R",
+  "Y",
+  "G",
+  "O",
+  "R",
+  "O",
+  "U",
+  "N",
+  "D",
+  "L",
+  "I",
+  "L",
+  null,
+  "S",
+  "T",
+  "R",
+  "E",
+  "P",
+  null,
+  "D",
+  "A",
+  "R",
+  "T",
+  "E",
+  "D",
+  "E",
+  "R",
+  "E",
+  null,
+  "G",
+  "E",
+  "O",
+  "D",
+  "E",
+  null,
+  "E",
+  "N",
+  "S",
+  "U",
+  "E",
+  "S"
+ ],
+ "clues": [
+  {
+   "direction": "Across",
+   "label": "1",
+   "text": "Ruins, as an ending",
+   "cells": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "7",
+   "text": "Dissect, in a way",
+   "cells": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "12",
+   "text": "Band aid",
+   "cells": [
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "15",
+   "text": "Achilles, for one",
+   "cells": [
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "16",
+   "text": "Change",
+   "cells": [
+    23,
+    24,
+    25,
+    26,
+    27
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "17",
+   "text": "Guy's doll",
+   "cells": [
+    29,
+    30,
+    31
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "18",
+   "text": "Blame-shifting words in a fight",
+   "cells": [
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "20",
+   "text": "Spanish eye",
+   "cells": [
+    45,
+    46,
+    47
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "21",
+   "text": "Unconventional quartet?",
+   "cells": [
+    48,
+    49,
+    50
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "22",
+   "text": "Illuminated onstage",
+   "cells": [
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "23",
+   "text": "Head liner?",
+   "cells": [
+    60,
+    61,
+    62,
+    63
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "24",
+   "text": "Add to a scrapbook, say",
+   "cells": [
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "25",
+   "text": "Catches wind of",
+   "cells": [
+    75,
+    76,
+    77,
+    78,
+    79
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "26",
+   "text": "Wielder of the Force",
+   "cells": [
+    80,
+    81,
+    82,
+    83
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "29",
+   "text": "Fan of Spock and Kirk",
+   "cells": [
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "31",
+   "text": "\"Don't bring anything for me\"",
+   "cells": [
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "34",
+   "text": "Overrun",
+   "cells": [
+    106,
+    107,
+    108,
+    109,
+    110,
+    111
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "38",
+   "text": "A text reading \"I'm on my way\" when you haven't actually left, e.g.",
+   "cells": [
+    112,
+    113,
+    114
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "39",
+   "text": "Comforted",
+   "cells": [
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "42",
+   "text": "Seat for a service",
+   "cells": [
+    125,
+    126,
+    127
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "43",
+   "text": "Monotony",
+   "cells": [
+    128,
+    129,
+    130,
+    131,
+    132,
+    133
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "45",
+   "text": "South African horn much heard during the 2010 World Cup",
+   "cells": [
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "47",
+   "text": "Like preserved flowers",
+   "cells": [
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "50",
+   "text": "Slippery fish",
+   "cells": [
+    156,
+    157,
+    158,
+    159
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "51",
+   "text": "___ nova (Brazilian dance)",
+   "cells": [
+    160,
+    161,
+    162,
+    163,
+    164
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "54",
+   "text": "Jigger and shaker, for example",
+   "cells": [
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "57",
+   "text": "Golden rule preposition",
+   "cells": [
+    176,
+    177,
+    178,
+    179
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "58",
+   "text": "___ learning",
+   "cells": [
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "59",
+   "text": "Bout ender, in brief",
+   "cells": [
+    189,
+    190,
+    191
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "62",
+   "text": "Jolly",
+   "cells": [
+    192,
+    193,
+    194
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "63",
+   "text": "Carnival attraction, as hinted at by the circled letters",
+   "cells": [
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "65",
+   "text": "Rapper/actor ___ Yachty",
+   "cells": [
+    208,
+    209,
+    210
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "66",
+   "text": "Throat threat",
+   "cells": [
+    212,
+    213,
+    214,
+    215,
+    216
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "67",
+   "text": "Moved suddenly and quickly",
+   "cells": [
+    218,
+    219,
+    220,
+    221,
+    222,
+    223
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "68",
+   "text": "Before",
+   "cells": [
+    224,
+    225,
+    226
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "69",
+   "text": "Part of a display in a mineralogical museum",
+   "cells": [
+    228,
+    229,
+    230,
+    231,
+    232
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "70",
+   "text": "Comes after",
+   "cells": [
+    234,
+    235,
+    236,
+    237,
+    238,
+    239
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "1",
+   "text": "Lump on an eyelid",
+   "cells": [
+    0,
+    16,
+    32,
+    48
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "2",
+   "text": "Grunt",
+   "cells": [
+    1,
+    17,
+    33,
+    49
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "3",
+   "text": "Burden",
+   "cells": [
+    2,
+    18,
+    34,
+    50
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "4",
+   "text": "Recognizes, informally",
+   "cells": [
+    3,
+    19,
+    35
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "5",
+   "text": "Bunches of",
+   "cells": [
+    4,
+    20,
+    36,
+    52,
+    68
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "6",
+   "text": "Some praise at a poetry reading",
+   "cells": [
+    5,
+    21,
+    37,
+    53,
+    69
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "7",
+   "text": "Paisley and plaid",
+   "cells": [
+    7,
+    23,
+    39,
+    55,
+    71,
+    87,
+    103,
+    119
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "8",
+   "text": "2001 French film with five Oscar nods",
+   "cells": [
+    8,
+    24,
+    40,
+    56,
+    72,
+    88
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "9",
+   "text": "Debt, symbolically",
+   "cells": [
+    9,
+    25,
+    41,
+    57,
+    73,
+    89
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "10",
+   "text": "Bad mood",
+   "cells": [
+    10,
+    26,
+    42,
+    58
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "11",
+   "text": "Summer setting in S.C.",
+   "cells": [
+    11,
+    27,
+    43
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "12",
+   "text": "Greek marketplace",
+   "cells": [
+    13,
+    29,
+    45,
+    61,
+    77
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "13",
+   "text": "Focus of one's studies",
+   "cells": [
+    14,
+    30,
+    46,
+    62,
+    78
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "14",
+   "text": "Winter hookups",
+   "cells": [
+    15,
+    31,
+    47,
+    63,
+    79
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "19",
+   "text": "Like a bad apple",
+   "cells": [
+    38,
+    54,
+    70,
+    86,
+    102,
+    118
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "23",
+   "text": "Personal feud",
+   "cells": [
+    60,
+    76,
+    92,
+    108
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "24",
+   "text": "Pizza, e.g.",
+   "cells": [
+    67,
+    83,
+    99
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "25",
+   "text": "One celebrating Diwali",
+   "cells": [
+    75,
+    91,
+    107,
+    123,
+    139
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "26",
+   "text": "Abandon at the altar",
+   "cells": [
+    80,
+    96,
+    112,
+    128
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "27",
+   "text": "Woman's name that sounds like two letters of the alphabet",
+   "cells": [
+    81,
+    97,
+    113,
+    129
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "28",
+   "text": "Proof of purchase",
+   "cells": [
+    82,
+    98,
+    114,
+    130
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "30",
+   "text": "Chicken ___",
+   "cells": [
+    90,
+    106,
+    122,
+    138
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "32",
+   "text": "Integra automaker",
+   "cells": [
+    100,
+    116,
+    132,
+    148,
+    164
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "33",
+   "text": "Big pile of leaves?",
+   "cells": [
+    101,
+    117,
+    133,
+    149
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "35",
+   "text": "Fencing option",
+   "cells": [
+    109,
+    125,
+    141,
+    157
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "36",
+   "text": "List on Craigslist, say",
+   "cells": [
+    110,
+    126,
+    142,
+    158
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "37",
+   "text": "Start of a Christmas classic",
+   "cells": [
+    111,
+    127,
+    143,
+    159
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "40",
+   "text": "Pump up too much",
+   "cells": [
+    120,
+    136,
+    152,
+    168,
+    184,
+    200,
+    216,
+    232
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "41",
+   "text": "First name in classical music",
+   "cells": [
+    121,
+    137,
+    153,
+    169,
+    185,
+    201
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "44",
+   "text": "___ facto",
+   "cells": [
+    131,
+    147,
+    163,
+    179
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "46",
+   "text": "#26 of 26",
+   "cells": [
+    140,
+    156,
+    172
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "48",
+   "text": "Fast-food chain with an \"XL NY\" slice",
+   "cells": [
+    150,
+    166,
+    182,
+    198,
+    214,
+    230
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "49",
+   "text": "Holy",
+   "cells": [
+    151,
+    167,
+    183,
+    199,
+    215,
+    231
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "51",
+   "text": "\"Taps\" instrument",
+   "cells": [
+    160,
+    176,
+    192,
+    208,
+    224
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "52",
+   "text": "Broadcasting",
+   "cells": [
+    161,
+    177,
+    193,
+    209,
+    225
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "53",
+   "text": "New York Times section",
+   "cells": [
+    162,
+    178,
+    194,
+    210,
+    226
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "55",
+   "text": "Battery part",
+   "cells": [
+    170,
+    186,
+    202,
+    218,
+    234
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "56",
+   "text": "Showed again",
+   "cells": [
+    171,
+    187,
+    203,
+    219,
+    235
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "58",
+   "text": "Portion (out)",
+   "cells": [
+    181,
+    197,
+    213,
+    229
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "59",
+   "text": "Wear for Hyacinth Hippo in Disney's \"Fantasia\"",
+   "cells": [
+    189,
+    205,
+    221,
+    237
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "60",
+   "text": "Cap site",
+   "cells": [
+    190,
+    206,
+    222,
+    238
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "61",
+   "text": "Betting market figures",
+   "cells": [
+    191,
+    207,
+    223,
+    239
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "63",
+   "text": "Flavor enhancer, for short",
+   "cells": [
+    196,
+    212,
+    228
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "64",
+   "text": "Where C-sections are performed, informally",
+   "cells": [
+    204,
+    220,
+    236
+   ]
+  }
+ ]
+}
