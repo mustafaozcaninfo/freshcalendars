@@ -3,7 +3,7 @@ title: "U.S. Figure Skating Championships 2027: Jan. 7-10 Schedule in Utah"
 description: "U.S. Figure Skating Championships 2027: Jan. 7-10 in Utah, eight session times, Alysa Liu's Jan. 9 special performance, TV and tickets."
 type: news
 publishedAt: "2026-11-04T18:20:00-05:00"
-updatedAt: "2026-12-29T23:45:00-05:00"
+updatedAt: "2026-12-29T23:34:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["us figure skating championships 2027", "us nationals figure skating 2027", "figure skating championships 2027 tickets", "us figure skating championships 2027 tv"]
