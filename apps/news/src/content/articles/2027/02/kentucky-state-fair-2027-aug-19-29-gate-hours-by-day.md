@@ -142,7 +142,7 @@ General admission price: none is posted for 2027 yet. The [Tickets page](https:/
 
 ## Kentucky's dates among other 2027 state fairs
 
-Kentucky falls in the later part of August. The [Wisconsin State Fair runs Aug. 5-15](/news/wisconsin-state-fair-2027-aug-5-15-dates-hours-prices/) and the [Illinois State Fair Aug. 12-22](/news/illinois-state-fair-2027-aug-12-22-dates-prices/). Both finish before Kentucky does. The [Minnesota State Fair, Aug. 26 to Sept. 6](/news/minnesota-state-fair-2027-aug-26-sept-6-dates-hours/), overlaps Kentucky's last four days.
+Kentucky falls in the later part of August. The Wisconsin State Fair runs Aug. 5-15 and the Illinois State Fair Aug. 12-22. Both finish before Kentucky does. The [Minnesota State Fair, Aug. 26 to Sept. 6](/news/minnesota-state-fair-2027-aug-26-sept-6-dates-hours/), overlaps Kentucky's last four days.
 
 An [August 2027 printable calendar](/august-calendars.html) holds the full run on one page. A [printable weekly calendar](/printable-weekly-calendar.html) has room for arrival times.
 

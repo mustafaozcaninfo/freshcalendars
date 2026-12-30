@@ -45,7 +45,7 @@ internalLinks:
     label: "May printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [census-economic-release-dates-2027-calendar, missouri-spring-turkey-season-2027-april-19-may-9, ohio-spring-turkey-season-2027-zone-dates]
+related: [census-economic-release-dates-2027-calendar, missouri-spring-turkey-season-2027-april-19-may-9]
 draft: false
 assets:
   overlay: false
@@ -118,6 +118,6 @@ Sales dates are a separate matter. When read on Dec. 30, 2026, the DNR turkey pa
 
 ## Spring turkey season dates in Missouri, Ohio and Tennessee
 
-Hunters comparing states can check [Missouri's 2027 spring turkey dates](/news/missouri-spring-turkey-season-2027-april-19-may-9/), [Ohio's zone dates](/news/ohio-spring-turkey-season-2027-zone-dates/) and [Tennessee's season](/news/tennessee-spring-turkey-season-2027-april-3-may-16/). A [printable yearly calendar](/printable-yearly-calendar.html) holds the whole spring on one page.
+Hunters comparing states can check [Missouri's 2027 spring turkey dates](/news/missouri-spring-turkey-season-2027-april-19-may-9/), Ohio's zone dates and Tennessee's season. A [printable yearly calendar](/printable-yearly-calendar.html) holds the whole spring on one page.
 
 The printable has two columns, "Season or period" and "Dates", with one row for the youth hunt and one for each period.

@@ -114,6 +114,6 @@ Two items are still open. On Dec. 30, 2026, the festival's page listed no 2027 t
 
 ## Planning a July festival weekend
 
-A [printable weekly calendar](/printable-weekly-calendar.html) has room for travel days on either side of the festival. For another early-summer date, see the [Essence Festival 2027 dates in Atlanta](/news/essence-festival-2027-atlanta-july-1-4-dates/). Fall planners can check the [Texas Renaissance Festival 2027 dates and hours](/news/texas-renaissance-festival-2027-dates-hours/).
+A [printable weekly calendar](/printable-weekly-calendar.html) has room for travel days on either side of the festival. For another early-summer date, see the Essence Festival 2027 dates in Atlanta. Fall planners can check the Texas Renaissance Festival 2027 dates and hours.
 
 The printable has two columns, "Detail" and "What the festival says". It covers the Friday, Saturday and Sunday dates, the Hours, the Venue, the Address and the Tickets rule, and it marks 2027 ticket prices and Ticket sale dates as not yet confirmed.

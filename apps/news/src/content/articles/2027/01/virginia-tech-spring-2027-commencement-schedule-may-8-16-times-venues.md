@@ -131,6 +131,6 @@ Business graduates have two Pamplin ceremonies on Thursday, at noon and at 4 p.m
 
 Fall commencement is a different event. The university's [commencement page](https://commencement.vt.edu/index.html) lists it on Friday, Dec. 18, 2026.
 
-A [May 2027 printable calendar](/may-calendars.html) puts the dates on a month grid, and a [printable school calendar](/printable-school-calendar.html) covers the rest of the school year. Other universities set their own dates, such as [Alabama's May 7-9 ceremonies](/news/university-of-alabama-spring-2027-commencement-times-by-college/), [Penn State's spring 2027 calendar](/news/penn-state-spring-2027-dates-spring-break-finals-commencement/) and [Wisconsin's spring 2027 exam and commencement dates](/news/wisconsin-spring-2027-dates-recess-exams-commencement/).
+A [May 2027 printable calendar](/may-calendars.html) puts the dates on a month grid, and a [printable school calendar](/printable-school-calendar.html) covers the rest of the school year. Other universities set their own dates, such as Alabama's May 7-9 ceremonies, [Penn State's spring 2027 calendar](/news/penn-state-spring-2027-dates-spring-break-finals-commencement/) and [Wisconsin's spring 2027 exam and commencement dates](/news/wisconsin-spring-2027-dates-recess-exams-commencement/).
 
 The printable has four columns, "Day", "Time", "Venue" and "Ceremony".

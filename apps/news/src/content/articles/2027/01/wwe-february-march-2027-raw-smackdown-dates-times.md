@@ -139,7 +139,7 @@ The page links to Buy Tickets and to Priority Pass packages. It gives no on-sale
 
 Gaps are uneven. Our count from the dates above puts one day between Feb. 5 and Feb. 6, then two days to Raw in Anaheim on Feb. 8 and seven more to Atlanta on Feb. 15. From Atlanta to Elimination Chamber is 12 days. Orlando comes seven days after Newark, and the Allentown show on March 25 is 19 days after that.
 
-For the weeks before, see the [January 2027 WWE dates](/news/wwe-events-january-2027-raw-smackdown-europe-tour-dates/). Our [WrestleMania 43 story](/news/wrestlemania-43-april-10-11-2027-riyadh-start-time/) picks up in April. Mark the shows on the [February 2027 printable calendar](/february-calendars.html) or the [March 2027 printable calendar](/march-calendars.html).
+For the weeks before, see the [January 2027 WWE dates](/news/wwe-events-january-2027-raw-smackdown-europe-tour-dates/). Our WrestleMania 43 story picks up in April. Mark the shows on the [February 2027 printable calendar](/february-calendars.html) or the [March 2027 printable calendar](/march-calendars.html).
 
 ## Free WWE schedule PDF for February and March 2027
 

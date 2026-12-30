@@ -118,7 +118,7 @@ Two editions have no US price in either source. The Launch and Collector's Editi
 
 ## Other March 2027 game dates to compare
 
-Gundam is not the only March 2027 release with a page here. See our pages on [Wo Long 2: Wings of Ember](/news/wo-long-2-wings-of-ember-release-date-march-4-2027-game-pass/), [Kirby and the World Beyond](/news/kirby-and-the-world-beyond-switch-2-march-4-2027-release-date/) and [The Duskbloods](/news/the-duskbloods-switch-2-march-18-2027-release-date-price/). A [printable yearly calendar](/printable-yearly-calendar.html) holds all of 2027 on one sheet.
+Gundam is not the only March 2027 release with a page here. See our pages on Wo Long 2: Wings of Ember, Kirby and the World Beyond and The Duskbloods. A [printable yearly calendar](/printable-yearly-calendar.html) holds all of 2027 on one sheet.
 
 ## Print the Gundam Rogue Orbit launch date
 

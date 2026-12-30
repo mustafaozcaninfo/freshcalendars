@@ -41,7 +41,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/april-calendars.html"
     label: "April 2027 printable calendar"
-related: [austin-city-limits-festival-2027-dates-oct-1-3-8-10-tickets-presale, scorpions-tour-2027-dates-tickets-las-vegas-residency, pink-sphere-residency-2027-dates-tickets]
+related: [austin-city-limits-festival-2027-dates-oct-1-3-8-10-tickets-presale, scorpions-tour-2027-dates-tickets-las-vegas-residency]
 draft: false
 assets:
   overlay: false
@@ -121,6 +121,6 @@ The conversions are our computation, using daylight time.
 
 Showtimes are not confirmed for any of the eight nights. Ticket prices are not confirmed either. Neither turned up in the sources when checked on Dec. 30, 2026.
 
-Planning other 2027 concerts? See the [Scorpions 2027 tour dates and Las Vegas residency](/news/scorpions-tour-2027-dates-tickets-las-vegas-residency/), [Pink's 2027 Sphere residency dates](/news/pink-sphere-residency-2027-dates-tickets/) and the [Metallica M72 tour 2027 dates](/news/metallica-m72-tour-2027-dates-tickets-presale/).
+Planning other 2027 concerts? See the [Scorpions 2027 tour dates and Las Vegas residency](/news/scorpions-tour-2027-dates-tickets-las-vegas-residency/), Pink's 2027 Sphere residency dates and the [Metallica M72 tour 2027 dates](/news/metallica-m72-tour-2027-dates-tickets-presale/).
 
 A free printable PDF marks the first and last dates and leaves room for your own details under "My show notes", with lines for "Show date", "Seats", "Travel" and "Going with". Its columns are "Date (ET)", "ET", "CT", "MT", "PT", "Event" and "My plan".

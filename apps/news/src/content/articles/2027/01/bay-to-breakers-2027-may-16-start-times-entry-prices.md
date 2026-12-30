@@ -127,6 +127,6 @@ Here is how far off race day is from the start of each month, as we counted it.
 | Thursday, April 1 | 45 |
 | Saturday, May 1 | 15 |
 
-Circle the race on the [May 2027 printable calendar](/may-calendars.html), or mark it on the [2027 printable yearly calendar](/printable-yearly-calendar.html) with your other races. Other races with 2027 dates include the [Cherry Blossom 10 Mile Run 2027](/news/cherry-blossom-10-mile-run-2027-lottery-dates-start-time-fee/), the [Boston Marathon 2027](/news/boston-marathon-2027-qualifying-standards-registration-dates-april-19/) and [Grandma's Marathon 2027](/news/grandmas-marathon-2027-june-19-entry-fees-registration/).
+Circle the race on the [May 2027 printable calendar](/may-calendars.html), or mark it on the [2027 printable yearly calendar](/printable-yearly-calendar.html) with your other races. Other races with 2027 dates include the Cherry Blossom 10 Mile Run 2027, the [Boston Marathon 2027](/news/boston-marathon-2027-qualifying-standards-registration-dates-april-19/) and Grandma's Marathon 2027.
 
 The printable has two columns, "What to know" and "Date, time or price".

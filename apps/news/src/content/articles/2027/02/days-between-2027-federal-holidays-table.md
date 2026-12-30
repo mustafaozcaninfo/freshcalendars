@@ -120,7 +120,7 @@ The last row crosses into the next year's holiday list. New Year's Day 2028 is o
 
 ## Labor Day to Thanksgiving in 2028
 
-The count holds. OPM's 2028 list puts Labor Day on Sept. 4 and Thanksgiving on Nov. 23, which is again 80 days. The rest of that year is in our [2028 federal holiday dates and weekdays](/news/federal-holidays-2028-dates-weekdays-opm-list/).
+The count holds. OPM's 2028 list puts Labor Day on Sept. 4 and Thanksgiving on Nov. 23, which is again 80 days. The rest of that year is in our 2028 federal holiday dates and weekdays.
 
 ## A one-page gap table for 2027
 

@@ -141,6 +141,6 @@ Last year's numbers were different in scope. The 2026 guide advertised over 100 
 
 Operating hours are not listed on the 2027 event page. A festival price is not given either, and the official pages do not say whether the event is included with park admission.
 
-Other theme park dates for the spring include [Dollywood's March 11 season opening](/news/dollywood-2027-season-opening-march-11-passes-dates/) and the [Busch Gardens Tampa Bay 2027 event dates](/news/busch-gardens-tampa-2027-event-dates-food-wine-concerts/).
+Other theme park dates for the spring include Dollywood's March 11 season opening and the [Busch Gardens Tampa Bay 2027 event dates](/news/busch-gardens-tampa-2027-event-dates-food-wine-concerts/).
 
 The free printable PDF lists the opening day, final day, festival length, Saturdays and Sundays, new food and the 2026 run, for comparison. It has two columns, "What" and "Detail", and marks operating hours and the festival price as not confirmed.

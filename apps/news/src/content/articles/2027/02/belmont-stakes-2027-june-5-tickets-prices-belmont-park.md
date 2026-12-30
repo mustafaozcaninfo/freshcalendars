@@ -112,6 +112,6 @@ Post time is not confirmed for 2027. Neither is a time zone. The date and the ve
 
 ## Other 2027 race dates near June 5
 
-The spring calendar has more big dates. See the [Kentucky Derby 2027 post time and Triple Crown dates](/news/kentucky-derby-2027-may-1-post-time-triple-crown-dates/), the [Epsom Derby Festival on June 4 and 5](/news/epsom-derby-2027-date-derby-festival-june-4-5/) and the [Indianapolis 500 race week tickets](/news/indianapolis-500-2027-dates-race-week-ticket-prices/). Mark the festival days on the [June 2027 printable calendar](/june-calendars.html) or the [2027 printable yearly calendar](/printable-yearly-calendar.html).
+The spring calendar has more big dates. See the [Kentucky Derby 2027 post time and Triple Crown dates](/news/kentucky-derby-2027-may-1-post-time-triple-crown-dates/), the Epsom Derby Festival on June 4 and 5 and the Indianapolis 500 race week tickets. Mark the festival days on the [June 2027 printable calendar](/june-calendars.html) or the [2027 printable yearly calendar](/printable-yearly-calendar.html).
 
 The printable has three columns, "Day", "Ticket or package" and "Posted price".

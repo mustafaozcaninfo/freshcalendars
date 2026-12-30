@@ -43,7 +43,7 @@ internalLinks:
     label: "July 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [tony-awards-2027-date-cbs-june-13, summerfest-2027-dates-june-24-july-10-milwaukee, cma-fest-2027-dates-june-10-13-nissan-stadium]
+related: [tony-awards-2027-date-cbs-june-13, summerfest-2027-dates-june-24-july-10-milwaukee]
 draft: false
 assets:
   overlay: false
@@ -113,6 +113,6 @@ Atlanta is the city both reports give for the Essence Festival in 2027.
 
 ## Other 2027 festival dates near July
 
-[Summerfest 2027 in Milwaukee](/news/summerfest-2027-dates-june-24-july-10-milwaukee/) has its own summer dates, and so does [a June 2027 country festival in Nashville](/news/cma-fest-2027-dates-june-10-13-nissan-stadium/). For another Atlanta event, see the [Dragon Con 2027 dates](/news/dragon-con-2027-dates-atlanta/).
+[Summerfest 2027 in Milwaukee](/news/summerfest-2027-dates-june-24-july-10-milwaukee/) has its own summer dates, and so does a June 2027 country festival in Nashville. For another Atlanta event, see the [Dragon Con 2027 dates](/news/dragon-con-2027-dates-atlanta/).
 
 The printable sheet lists the "First day" and "Final day" of the Essence Festival of Culture in Atlanta, has a "My plan" column, and adds "My festival notes" lines for "Tickets", "Travel", "Lodging" and "Going with". It also marks "Atlanta venues" and "Lineup and ticket prices" as open.

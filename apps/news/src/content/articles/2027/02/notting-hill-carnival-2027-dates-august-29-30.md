@@ -128,6 +128,6 @@ The dates are set. The hours are not on that page.
 
 ## Edinburgh and Henley dates in summer 2027
 
-Edinburgh has its own August run. The [Edinburgh Fringe and Tattoo 2027](/news/edinburgh-fringe-and-tattoo-2027-dates-august-6-28/) dates reach Aug. 28, the same Saturday as the Panorama. Earlier in the summer, [Henley Royal Regatta 2027](/news/henley-royal-regatta-2027-dates-enclosure-tickets/) runs June 29 to July 4.
+Edinburgh has its own August run. The [Edinburgh Fringe and Tattoo 2027](/news/edinburgh-fringe-and-tattoo-2027-dates-august-6-28/) dates reach Aug. 28, the same Saturday as the Panorama. Earlier in the summer, Henley Royal Regatta 2027 runs June 29 to July 4.
 
 The printable has three columns, "Day and date", "What happens" and "Good to know".

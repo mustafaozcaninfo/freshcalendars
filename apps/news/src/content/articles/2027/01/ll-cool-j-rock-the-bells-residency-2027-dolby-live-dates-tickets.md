@@ -83,4 +83,4 @@ Two other details are still open:
 - Showtimes for any of the five nights.
 - Ticket prices.
 
-Other 2027 Las Vegas events and tours with their own dates include the [Scorpions tour and its Las Vegas shows](/news/scorpions-tour-2027-dates-tickets-las-vegas-residency/) and [Rush at Sphere](/news/rush-sphere-residency-2027-dates-tickets/).
+Other 2027 Las Vegas events and tours with their own dates include the [Scorpions tour and its Las Vegas shows](/news/scorpions-tour-2027-dates-tickets-las-vegas-residency/) and Rush at Sphere.

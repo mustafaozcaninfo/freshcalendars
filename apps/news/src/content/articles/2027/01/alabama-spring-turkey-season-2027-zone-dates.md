@@ -41,7 +41,7 @@ internalLinks:
     label: "April printable calendar"
   - href: "/may-calendars.html"
     label: "May printable calendar"
-related: [san-antonio-trash-pickup-holiday-schedule-2027, texas-spring-turkey-season-2027-zone-dates, ohio-spring-turkey-season-2027-zone-dates]
+related: [san-antonio-trash-pickup-holiday-schedule-2027, texas-spring-turkey-season-2027-zone-dates]
 draft: false
 assets:
   overlay: false
@@ -113,7 +113,7 @@ That makes March 20 a busy date on paper. It is opening day in Zones 1 and 3. It
 
 The dates here do not say which counties belong to each zone. Bag limits, shooting hours and decoy rules are not covered either.
 
-For spring turkey dates in other states, see [Texas zones](/news/texas-spring-turkey-season-2027-zone-dates/), [Ohio zones](/news/ohio-spring-turkey-season-2027-zone-dates/) and [Missouri's April 19 to May 9 season](/news/missouri-spring-turkey-season-2027-april-19-may-9/).
+For spring turkey dates in other states, see Texas zones, Ohio zones and [Missouri's April 19 to May 9 season](/news/missouri-spring-turkey-season-2027-april-19-may-9/).
 
 ## Alabama spring turkey season 2027 PDF
 

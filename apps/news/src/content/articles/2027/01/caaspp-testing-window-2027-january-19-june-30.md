@@ -120,6 +120,6 @@ A blank [printable school calendar](/printable-school-calendar.html) has room fo
 
 The Initial ELPAC and Initial Alternate ELPAC follow enrollment. They must be given within 30 calendar days of enrolling in a California public school for the first time. Their window began July 7, 2026, and lasts through June 30, 2027.
 
-Other states set their own spring ranges. See the [Ohio State Tests windows](/news/ohio-state-tests-spring-2027-dates-windows/), the [Texas 2027 testing windows](/news/texas-staar-2027-testing-windows-grades-3-8-eoc/) and the [Florida spring testing window](/news/florida-fast-pm3-2027-testing-windows-may-dates/).
+Other states set their own spring ranges. See the Ohio State Tests windows, the Texas 2027 testing windows and the Florida spring testing window.
 
 The printable has three columns, "Test", "Testing window" and "Good to know".

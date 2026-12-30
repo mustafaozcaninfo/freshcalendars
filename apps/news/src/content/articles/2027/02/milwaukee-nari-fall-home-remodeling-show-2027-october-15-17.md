@@ -75,7 +75,7 @@ internalLinks:
     label: "October 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [texas-renaissance-festival-2027-dates-hours, louisville-home-garden-show-2027-hours-tickets-february-26-28, wisconsin-state-fair-2027-aug-5-15-dates-hours-prices]
+related: [texas-renaissance-festival-2027-dates-hours, louisville-home-garden-show-2027-hours-tickets-february-26-28]
 draft: false
 ---
 
@@ -105,6 +105,6 @@ Prices are not confirmed. When NARI Milwaukee's show page was checked on Dec. 30
 
 Mark Friday, Oct. 15, on an [October 2027 printable calendar](/october-calendars.html). A [printable weekly calendar](/printable-weekly-calendar.html) also works for the week that begins Monday, Oct. 11. The free one-page PDF puts all three days and the venue address on one sheet for the fridge or the car.
 
-Planning other outings in the area? See the [Wisconsin State Fair 2027 dates, hours and prices](/news/wisconsin-state-fair-2027-aug-5-15-dates-hours-prices/) and the [Summerfest 2027 dates in Milwaukee](/news/summerfest-2027-dates-june-24-july-10-milwaukee/). For a winter home show in another state, there is the [Louisville Home + Garden Show in February 2027](/news/louisville-home-garden-show-2027-hours-tickets-february-26-28/).
+Planning other outings in the area? See the Wisconsin State Fair 2027 dates, hours and prices and the [Summerfest 2027 dates in Milwaukee](/news/summerfest-2027-dates-june-24-july-10-milwaukee/). For a winter home show in another state, there is the [Louisville Home + Garden Show in February 2027](/news/louisville-home-garden-show-2027-hours-tickets-february-26-28/).
 
 The printable has two columns, "Show day" and "Open hours".

@@ -115,6 +115,6 @@ The first gathering was in 1947, the About page says. Its account also covers ch
 
 No day-by-day schedule or event times for 2027 are confirmed here. The About page has a "Tickets" link but lists no amounts, so ticket and admission prices are left out. The five dates are listed. The hours are a separate matter, and none is confirmed for any of the five days.
 
-If your summer also includes other food or festival dates, see [Florida's 2027 lobster mini season dates](/news/florida-lobster-mini-season-2027-july-28-29/) and the [Texas Renaissance Festival 2027 dates and hours](/news/texas-renaissance-festival-2027-dates-hours/).
+If your summer also includes other food or festival dates, see [Florida's 2027 lobster mini season dates](/news/florida-lobster-mini-season-2027-july-28-29/) and the Texas Renaissance Festival 2027 dates and hours.
 
 The printable has three columns, "Date", "Weekday" and "Festival day", and it lists "Day-by-day schedule and times" and "Ticket and admission prices" as not confirmed.

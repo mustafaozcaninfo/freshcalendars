@@ -124,7 +124,7 @@ Here is what that rule means for three later arrival dates. These are our estima
 
 Check the season first. An Oct. 1 night is possible at Madison, Fishing Bridge RV Park, Lewis Lake, Slough Creek or Mammoth. Bridge Bay, Canyon, Grant Village and Tower Fall have closed by then.
 
-For trips elsewhere, the [Parks Canada 2027 reservation dates](/news/parks-canada-reservation-dates-2027-by-park/) and [Georgia state park camping reservations](/news/georgia-state-park-camping-reservations-13-months-ahead/) follow their own calendars. U.S. residents can also check the [national park free days in 2027](/news/national-park-free-days-2027/).
+For trips elsewhere, the [Parks Canada 2027 reservation dates](/news/parks-canada-reservation-dates-2027-by-park/) and Georgia state park camping reservations follow their own calendars. U.S. residents can also check the [national park free days in 2027](/news/national-park-free-days-2027/).
 
 ## Printable Yellowstone campground trip planner
 
