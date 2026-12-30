@@ -63,7 +63,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [new-on-netflix-december-2026-release-dates, 2027-movies-release-dates-calendar]
+related: [new-on-netflix-december-2026-release-dates, 2027-movies-release-dates-calendar, mark-rober-schooled-netflix-release-date-january-1-2027]
 draft: false
 ---
 
@@ -120,7 +120,7 @@ Two other series arrive with two seasons at once: Gypsy Rose: Life After Lock Up
 
 The 29 titles that all three lists date Friday, Jan. 1:
 
-- Mark Rober's Schooled!
+- [Mark Rober's Schooled!](/news/mark-rober-schooled-netflix-release-date-january-1-2027/)
 - The Twin, Atomic Blonde, Best in Show, Blade Runner 2049, The Change-Up and Get Hard
 - House Party, House Party 2 and House Party 3
 - Kingsman: The Secret Service, Kingsman: The Golden Circle and The King's Man

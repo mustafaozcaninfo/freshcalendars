@@ -75,7 +75,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [baywatch-fox-premiere-january-3-2027-wednesdays-9pm-et, midseason-tv-premiere-dates-2027-every-network-show, worst-cooks-in-america-season-31-premiere-january-3-food-network]
+related: [rupauls-drag-race-season-19-premiere-january-8-8pm-et-mtv, midseason-tv-premiere-dates-2027-every-network-show, worst-cooks-in-america-season-31-premiere-january-3-food-network]
 downloads:
   - group: "The Masked Singer 2027 Watch Schedule printables"
     title: "The Masked Singer 2027 Watch Schedule"

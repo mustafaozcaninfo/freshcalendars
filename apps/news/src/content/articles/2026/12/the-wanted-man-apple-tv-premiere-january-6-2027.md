@@ -62,7 +62,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/february-calendars.html"
     label: "February 2027 printable calendar"
-related: [the-pitt-season-3-premiere-january-7-9pm-et-hbo-max, midseason-tv-premiere-dates-2027-every-network-show]
+related: [the-pitt-season-3-premiere-january-7-9pm-et-hbo-max, midseason-tv-premiere-dates-2027-every-network-show, mark-rober-schooled-netflix-release-date-january-1-2027]
 downloads:
   - group: "The Wanted Man Episode Checklist 2027 printables"
     title: "The Wanted Man Episode Checklist 2027"
